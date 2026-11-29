@@ -1,12 +1,12 @@
 {
  "volume": 90,
  "file": "raw/pg-pdf/090.pdf",
- "work": "maximus-ps59 (pdf pp. 431–439 = cols 855–872; 430/440 bracket it) — added 2026-11-21 + maximus-theopemptus (pdf pp. 710–713 = cols 1393–1400; 709/714 bracket it) — added 2026-11-21 + maximus-capita-alia (pdf pp. 714–744, cols 1401–1462) — added 2026-11-21 + maximus-diversa-capita (pdf pp. 602–709, cols 1177–1392) — added 2026-11-22 + maximus-quaestiones-dubia (pdf pp. 396–431, cols 785–856) — added 2026-11-23 + maximus-oratio-dominica (pdf pp. 439–458, cols 871–910) — added 2026-11-28 + maximus-liber-asceticus (pdf pp. 459–472 + 483–491, cols 911–956) — added 2026-11-28",
+ "work": "maximus-ps59 (pdf pp. 431–439 = cols 855–872; 430/440 bracket it) — added 2026-11-21 + maximus-theopemptus (pdf pp. 710–713 = cols 1393–1400; 709/714 bracket it) — added 2026-11-21 + maximus-capita-alia (pdf pp. 714–744, cols 1401–1462) — added 2026-11-21 + maximus-diversa-capita (pdf pp. 602–709, cols 1177–1392) — added 2026-11-22 + maximus-quaestiones-dubia (pdf pp. 396–431, cols 785–856) — added 2026-11-23 + maximus-oratio-dominica (pdf pp. 439–458, cols 871–910) — added 2026-11-28 + maximus-liber-asceticus (pdf pp. 459–472 + 483–491, cols 911–956) — added 2026-11-28 + maximus-capita-caritate (pdf pp. 492–553, cols 957–1080) — added 2026-11-29",
  "colRange": [
   781,
   1464
  ],
- "method": "2026-11-21: the archive.org scan patrologicursus55migngoog (757 pdf pages = 757 djvu objects). Corner numbers read on the plate: p430 = 853/854 (Quaestiones et dubia, Greek left), p440 = 873/874 (Expositio orationis dominicae, Greek left) → col = 2×page − 7, no duplicate leaves between. Greek side by colLeft mod 4 (1 → left, 3 → right), as PG 91. THEOPEMPTUS (2026-11-21): the offset is different here: corners read p699 = 1371/1372, p704 = 1381/1382, p709 = 1391/1392, p710 = 1393/1394 (title ΠΡΟΣ ΘΕΟΠΕΜΠΤΟΝ, Greek left), p713 = 1399/1400, p714 = 1401/1402 (Capita alia) → col = 2×page − 27 in this stretch (10 extra leaves between p440 and p699: not located, not needed). CAPITA ALIA (2026-11-21): corners p724 = 1421/1422, p734 = 1441/1442, p743 = 1459/1460, p744 = 1461/1462 (a new piece «ΤΟΥ ΑΓΙΟΥ ΜΑΞΙΜΟΥ» mid-page, «EX OPERE LXIII DUBIORUM» head), p745 = INDICES → col = 2×page − 27 holds to the end of the volume; no duplicate leaves. DIVERSA CAPITA (2026-11-22): corners p590 = 1153/1154, p600 = 1173/1174 (ΑΝΕΠΙΓΡΑΦΟΥ ΣΧΟΛΙΑ on the Capita theologica), p605 = 1183/1184 → col = 2×page − 27 from p590 at least. QUAESTIONES ET DUBIA (2026-11-23): corners read p394 = 781/782 (Ad Thal. end), p395 = 783/784 (Ad Thal. scholia), p396 = 785/786 (Ad Thal. scholia end, then title ΤΟΥ ΑΥΤΟΥ ΠΕΥΣΕΙΣ … Greek left), p410 = 813/814, p420 = 833/834 → col = 2×page − 7 holds from p394; end p431 «Deest finis» above the Ps 59 Monitum. ORATIO DOMINICA (2026-11-28): corners read p450 = 893/894, p458 = 909/910 (Greek left; «Ἀμήν», Σχόλια αʹ–ηʹ, then Liber asceticus on p459) → col = 2×page − 7 holds to p458. LIBER ASCETICUS (2026-11-28): corners read p459 = 911/912 (title, Greek right), p481 = 935/936, p482 = 937/938, p491 = 955/956, p492 = 957/958 (Caritate). **The 10 extra leaves are pdf pp. 473–482: a RE-SCAN of pp. 463–472** (Kraken text identity 0.96–1.0 page for page; p481 = p471, p482 = p472); the text runs p472 «Τὸ γὰρ ἔκ τινος» → p483 «γεγεννημένον». So col = 2×page − 7 to p472, 2×page − 27 from p483; duplicateLeaves = leaves 472–481 (pdf 473–482).",
+ "method": "2026-11-21: the archive.org scan patrologicursus55migngoog (757 pdf pages = 757 djvu objects). Corner numbers read on the plate: p430 = 853/854 (Quaestiones et dubia, Greek left), p440 = 873/874 (Expositio orationis dominicae, Greek left) → col = 2×page − 7, no duplicate leaves between. Greek side by colLeft mod 4 (1 → left, 3 → right), as PG 91. THEOPEMPTUS (2026-11-21): the offset is different here: corners read p699 = 1371/1372, p704 = 1381/1382, p709 = 1391/1392, p710 = 1393/1394 (title ΠΡΟΣ ΘΕΟΠΕΜΠΤΟΝ, Greek left), p713 = 1399/1400, p714 = 1401/1402 (Capita alia) → col = 2×page − 27 in this stretch (10 extra leaves between p440 and p699: not located, not needed). CAPITA ALIA (2026-11-21): corners p724 = 1421/1422, p734 = 1441/1442, p743 = 1459/1460, p744 = 1461/1462 (a new piece «ΤΟΥ ΑΓΙΟΥ ΜΑΞΙΜΟΥ» mid-page, «EX OPERE LXIII DUBIORUM» head), p745 = INDICES → col = 2×page − 27 holds to the end of the volume; no duplicate leaves. DIVERSA CAPITA (2026-11-22): corners p590 = 1153/1154, p600 = 1173/1174 (ΑΝΕΠΙΓΡΑΦΟΥ ΣΧΟΛΙΑ on the Capita theologica), p605 = 1183/1184 → col = 2×page − 27 from p590 at least. QUAESTIONES ET DUBIA (2026-11-23): corners read p394 = 781/782 (Ad Thal. end), p395 = 783/784 (Ad Thal. scholia), p396 = 785/786 (Ad Thal. scholia end, then title ΤΟΥ ΑΥΤΟΥ ΠΕΥΣΕΙΣ … Greek left), p410 = 813/814, p420 = 833/834 → col = 2×page − 7 holds from p394; end p431 «Deest finis» above the Ps 59 Monitum. ORATIO DOMINICA (2026-11-28): corners read p450 = 893/894, p458 = 909/910 (Greek left; «Ἀμήν», Σχόλια αʹ–ηʹ, then Liber asceticus on p459) → col = 2×page − 7 holds to p458. LIBER ASCETICUS (2026-11-28): corners read p459 = 911/912 (title, Greek right), p481 = 935/936, p482 = 937/938, p491 = 955/956, p492 = 957/958 (Caritate). **The 10 extra leaves are pdf pp. 473–482: a RE-SCAN of pp. 463–472** (Kraken text identity 0.96–1.0 page for page; p481 = p471, p482 = p472); the text runs p472 «Τὸ γὰρ ἔκ τινος» → p483 «γεγεννημένον». So col = 2×page − 7 to p472, 2×page − 27 from p483; duplicateLeaves = leaves 472–481 (pdf 473–482). CAPITA DE CARITATE (2026-11-29): corners read p493 = 959/960, p520 = 1013/1014, p553 = 1079/1080 → col = 2×page − 27 throughout; p554 = Monitum + Photius on the Capita theologica (not this work).",
  "anchorsPlateVerified": [
   430,
   440,
@@ -34,7 +34,10 @@
   481,
   482,
   491,
-  492
+  492,
+  493,
+  520,
+  553
  ],
  "duplicateLeaves": [
   472,
@@ -670,6 +673,440 @@
    "pdfPage": 492,
    "colLeft": 957,
    "colRight": 958,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 492,
+   "pdfPage": 493,
+   "colLeft": 959,
+   "colRight": 960,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 493,
+   "pdfPage": 494,
+   "colLeft": 961,
+   "colRight": 962,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 494,
+   "pdfPage": 495,
+   "colLeft": 963,
+   "colRight": 964,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 495,
+   "pdfPage": 496,
+   "colLeft": 965,
+   "colRight": 966,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 496,
+   "pdfPage": 497,
+   "colLeft": 967,
+   "colRight": 968,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 497,
+   "pdfPage": 498,
+   "colLeft": 969,
+   "colRight": 970,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 498,
+   "pdfPage": 499,
+   "colLeft": 971,
+   "colRight": 972,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 499,
+   "pdfPage": 500,
+   "colLeft": 973,
+   "colRight": 974,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 500,
+   "pdfPage": 501,
+   "colLeft": 975,
+   "colRight": 976,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 501,
+   "pdfPage": 502,
+   "colLeft": 977,
+   "colRight": 978,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 502,
+   "pdfPage": 503,
+   "colLeft": 979,
+   "colRight": 980,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 503,
+   "pdfPage": 504,
+   "colLeft": 981,
+   "colRight": 982,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 504,
+   "pdfPage": 505,
+   "colLeft": 983,
+   "colRight": 984,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 505,
+   "pdfPage": 506,
+   "colLeft": 985,
+   "colRight": 986,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 506,
+   "pdfPage": 507,
+   "colLeft": 987,
+   "colRight": 988,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 507,
+   "pdfPage": 508,
+   "colLeft": 989,
+   "colRight": 990,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 508,
+   "pdfPage": 509,
+   "colLeft": 991,
+   "colRight": 992,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 509,
+   "pdfPage": 510,
+   "colLeft": 993,
+   "colRight": 994,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 510,
+   "pdfPage": 511,
+   "colLeft": 995,
+   "colRight": 996,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 511,
+   "pdfPage": 512,
+   "colLeft": 997,
+   "colRight": 998,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 512,
+   "pdfPage": 513,
+   "colLeft": 999,
+   "colRight": 1000,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 513,
+   "pdfPage": 514,
+   "colLeft": 1001,
+   "colRight": 1002,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 514,
+   "pdfPage": 515,
+   "colLeft": 1003,
+   "colRight": 1004,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 515,
+   "pdfPage": 516,
+   "colLeft": 1005,
+   "colRight": 1006,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 516,
+   "pdfPage": 517,
+   "colLeft": 1007,
+   "colRight": 1008,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 517,
+   "pdfPage": 518,
+   "colLeft": 1009,
+   "colRight": 1010,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 518,
+   "pdfPage": 519,
+   "colLeft": 1011,
+   "colRight": 1012,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 519,
+   "pdfPage": 520,
+   "colLeft": 1013,
+   "colRight": 1014,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 520,
+   "pdfPage": 521,
+   "colLeft": 1015,
+   "colRight": 1016,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 521,
+   "pdfPage": 522,
+   "colLeft": 1017,
+   "colRight": 1018,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 522,
+   "pdfPage": 523,
+   "colLeft": 1019,
+   "colRight": 1020,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 523,
+   "pdfPage": 524,
+   "colLeft": 1021,
+   "colRight": 1022,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 524,
+   "pdfPage": 525,
+   "colLeft": 1023,
+   "colRight": 1024,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 525,
+   "pdfPage": 526,
+   "colLeft": 1025,
+   "colRight": 1026,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 526,
+   "pdfPage": 527,
+   "colLeft": 1027,
+   "colRight": 1028,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 527,
+   "pdfPage": 528,
+   "colLeft": 1029,
+   "colRight": 1030,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 528,
+   "pdfPage": 529,
+   "colLeft": 1031,
+   "colRight": 1032,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 529,
+   "pdfPage": 530,
+   "colLeft": 1033,
+   "colRight": 1034,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 530,
+   "pdfPage": 531,
+   "colLeft": 1035,
+   "colRight": 1036,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 531,
+   "pdfPage": 532,
+   "colLeft": 1037,
+   "colRight": 1038,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 532,
+   "pdfPage": 533,
+   "colLeft": 1039,
+   "colRight": 1040,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 533,
+   "pdfPage": 534,
+   "colLeft": 1041,
+   "colRight": 1042,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 534,
+   "pdfPage": 535,
+   "colLeft": 1043,
+   "colRight": 1044,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 535,
+   "pdfPage": 536,
+   "colLeft": 1045,
+   "colRight": 1046,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 536,
+   "pdfPage": 537,
+   "colLeft": 1047,
+   "colRight": 1048,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 537,
+   "pdfPage": 538,
+   "colLeft": 1049,
+   "colRight": 1050,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 538,
+   "pdfPage": 539,
+   "colLeft": 1051,
+   "colRight": 1052,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 539,
+   "pdfPage": 540,
+   "colLeft": 1053,
+   "colRight": 1054,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 540,
+   "pdfPage": 541,
+   "colLeft": 1055,
+   "colRight": 1056,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 541,
+   "pdfPage": 542,
+   "colLeft": 1057,
+   "colRight": 1058,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 542,
+   "pdfPage": 543,
+   "colLeft": 1059,
+   "colRight": 1060,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 543,
+   "pdfPage": 544,
+   "colLeft": 1061,
+   "colRight": 1062,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 544,
+   "pdfPage": 545,
+   "colLeft": 1063,
+   "colRight": 1064,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 545,
+   "pdfPage": 546,
+   "colLeft": 1065,
+   "colRight": 1066,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 546,
+   "pdfPage": 547,
+   "colLeft": 1067,
+   "colRight": 1068,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 547,
+   "pdfPage": 548,
+   "colLeft": 1069,
+   "colRight": 1070,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 548,
+   "pdfPage": 549,
+   "colLeft": 1071,
+   "colRight": 1072,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 549,
+   "pdfPage": 550,
+   "colLeft": 1073,
+   "colRight": 1074,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 550,
+   "pdfPage": 551,
+   "colLeft": 1075,
+   "colRight": 1076,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 551,
+   "pdfPage": 552,
+   "colLeft": 1077,
+   "colRight": 1078,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 552,
+   "pdfPage": 553,
+   "colLeft": 1079,
+   "colRight": 1080,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 553,
+   "pdfPage": 554,
+   "colLeft": 1081,
+   "colRight": 1082,
    "greekSide": "left"
   },
   {
