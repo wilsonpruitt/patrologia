@@ -28,6 +28,11 @@ for r in rows:
 # result-2 p-0508 notes 39, 40: the CALL is in the Latin column (the reader's own note: «locator printed under the Greek column»): a Latin-column Scripture locator, not Greek-keyed
 for r in rows:
     if r['page'] == 'p-0508' and r.get('series') == 'numbered' and r.get('marker') in ('39', '40') and r.get('column') == 'greek' and 'call in the Latin column' in (r.get('note') or ''): r['column'] = 'latin'
+# blind-read fixes 2026-11-29 (BLIND-FIXES.md): cruces lines
+for r in rows:
+    if r['page'] == 'p-0540' and r.get('marker') == '7' and r['text'].startswith('Rom. xvii, 3'):
+        r['text'] = "Rom. xvii, 3. [Migne's note reads Rom. xvii, 3 (confirmed on the plate); the verse is John 17:3.]"
+rows.append({'page': 'p-0510', 'series': 'unread mark', 'marker': None, 'text': 'an unread bracketed mark after τὸ παράδοξον (II.29, col. 993), type worn', 'column': 'greek', '_file': '2'})
 print('per file kept:', {k: sum(1 for r in rows if r['_file'] == k) for k, _ in FILES}, '| dropped', dropped)
 # a note that runs across a page is ONE note: join the continuation to the start note (same marker, the earlier page), text and en.
 # Conventions of the readers: `continued: "from p-NNNN"` / `continuesFrom: "p-NNNN"` / `continued: True` on the later of two same-marker notes on consecutive pages /
