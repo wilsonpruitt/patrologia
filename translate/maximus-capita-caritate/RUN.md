@@ -47,3 +47,33 @@ Palmer–Sherrard–Ware, *Philokalia* vol. 2 (1981) → weak badge only.
 ## Step 2 — sweep (Sonnet, `SWEEP.md`) LAUNCHED 2026-11-29
 
 ## Step 3 — image check: `kt-sheet` → **676 rows, 29 sheets** (594 word, 82 line); 182 rows on clipped pages. Brief `IMAGE-CHECK-BRIEF.md`. Readers ONE AT A TIME (Opus), ≈5 sheets each: A 001–005 LAUNCHED (beside the Sonnet sweep).
+- ✅ Sweep DONE (Sonnet, ≈0.2M): ≈40 edits — ὀργή wrath (θυμός anger), πόνος hardship, φαντασία image (T at first use, cc-002 n29), φιλία friendship, φιλαργυρία love of money, ἀκτημοσύνη non-possession, κακοπάθεια affliction, ἀκρασία incontinence;
+  seam 003/004 «principles» doubled → fixed; clipped-page T notes added p0502 (cc-003 n4), p0528 (cc-009 n8); *Of the same.* before FOURTH CENTURY; τὸ λογικόν/λογιστικόν note cc-014 n8 cross-referenced. Sequence unbroken; 14 seams clean.
+  **Left for the fixer (clipped pages, by rule): p0502 I.76 affliction, I.80 anger; p0514 II.56 images ×2; p0516 II.66–67 hardship; p0528 III.40 images ×2, III.42 friendship; p0530 III.56 love of money ×2, wrath, III.57 friendship.**
+  `[?]`: cc-006 II.66, II.69 (clipped: witness to settle), cc-015 sch. 49 «Cedonius».
+- ✅ Reader A (sheets 001–005, 120 slots, ≈0.19M): **R 82 · P 9 · M 7 · ? 22.** M: κακίζεν, κατοκολουθῶν, καθίστασται, φίσσουσι, ἐκόπτων (2 comma-for-«;» M → coordinator: P, print convention). p0496.42 word order «ὀνειδισμόν τε καὶ φέρει ὕβριν» IS printed (P: transposition = conjecture).
+  **New: p0495 (col. 963) ink blot along the RIGHT edge of the Greek, ≈10 lines I.13–14** (`?:blotted_scan` ×8). p0502 clipped confirmed (8 `?:clipped_scan`). **Sigla (the editor's own apparatus): [Fr. τῶν λέξεων] · [edit. περιστρ.] · [edit. δύναται] · [Duo Regii ἐπιθυμίαν] ·
+  [edit. ὕλης, unusque Reg. et Fr.] · [edit et Fr. τὴν γνῶσιν· alter Reg. τὴν γνώμην] · [edit. et unus Reg. τῶν πραγμάτων] · [Duo Regii tantum πάθος] · [al. φονευόντων] · [unus Reg. δαίμονος] · [edit. et unus Reg. φέρεται] · [edit τῆς εὐχῆς] · [edit. σκευάζ.] · [ed. δῷς] · [unus Reg. καὶ πάντες οἱ ἅγιοι]**. Reader B (006–010) LAUNCHED.
+- Apparatus tasks cut (284 tiles): task-1 493–502 · 2 503–512 · 3 513–522 · 4 523–532 · 5 533–542 · 6 543–553 (run after the image check: image agents one at a time).
+- ✅ Reader B (sheets 006–010, 120 slots, ≈0.2M): **R 63 · P 4 · M 7 · ? 46.** M: **II.3 παραφρονεῖν (sense καταφρονεῖν, Latin *contemnamus*)**; ἐπισκοποῦ (sense ἐπισκόπου «bishop»); Γριθεῖται (Τριθεῖται); παράδαξος; κακῶν (κακόν); ματαγαγών;
+  p0506.28 no ὁ → coordinator: P (missing article ≠ misprint). **p0514 all 14 rows `?:clipped_scan` incl. the supplied negatives (II.49 οὐ πάντως, II.50 Οὐχ ὁ μὴ) → only the witness can settle them (WITNESS-CLIPPED.md).**
+  **New: right-edge ink smears on p0507 (col. 987), p0511 (col. 995), p0513 (col. 999)** (as p0495, col. 963) → blotted ruling. Sigla: [edit. ὥσπερ] · [Fr. ἀγαπᾷν] · [Fr. Ὅταν τοίνυν τὸν νοῦν οἱ] · [Fr. τὴν θείαν ἀγάπην] · [in uno Reg. ‹blot› ταύτας] ·
+  [edit. δολουργῶς} (brace) · [edit. περιφορ.]. Reader C (011–015) LAUNCHED.
+- ✅ Reader C (sheets 011–015, 120 slots, ≈0.2M): **R 19 · P 4 · M 1 · ? 96** (81 `?:clipped_scan` p0514/0516 — incl. the supplied negatives p0516.02 «οὐ δύναται», p0516.14 «Οὐκ ἔστιν» → WITNESS-CLIPPED.md only).
+  p0519.33 Οὐ (κλέψεις) R; p0518.38 bracket «[Fr. Ὅρα τί ἔστι κακία]» (P: siglum Fr.); p0518.34 «εἰ μήτι δ᾿ ἂν» printed; p0518.22 εὑρίσκεις printed (not εὑρήσεις); M p0517.15 ἐσφαλμένη (no subscript).
+  **New: p0515 (col. 1003) right-edge ink smear** (blotted ruling). Note calls lost by Kraken: p0515.34 (z?), p0517.15 (b), p0519.04 (c), p0519.38 (d), p0516 «κακίας (a)» (apparatus step). Reader D (016–020) LAUNCHED.
+- ✅ Reader D (sheets 016–020, 120 slots, ≈0.2M): **R 51 · P 7 · M 2 · ? 60** (37 clipped p0530). **M: p0529.14 «τὸν τόπον ὑπομένωμεν» (sense πόνον, Latin *laborem*)**; p0529.42 «τοῦ τοῖς αὐταῖς» (ταῖς). p0531.42 οὐ R (faint).
+  P: ὑπάρχεται, ἀλλήλαις, αὐτὸν printed as the OCR (translators' alternatives not on the plate). **Sigla: [Fr. αἴτιαι] · [Fr. ἐκ τοῦ νοῦ ἀπελαύνεις] (not «v.») · [Calecas ταῦτα] (new siglum) · [Fr. τὰ λογικὰ καὶ νοερὰ] · [Fr. ἀπολαύσῃ] · [Fr. καὶ γνῶναι] (close clipped).**
+  Asterisk notes «* Marg. Fr. Φοβεῖ με ταῦτα …» (p0531) and «* Fr. Σημείωσον …» (p0523): the «foot scholia» are the editor's *Marg. Fr.* notes → apparatus readers.
+  **Right-edge ink smears are common in this stretch (p0495, 0507, 0511, 0513, 0515, 0521, 0527, 0529, 0531): build = one cruces note per column with `?:blotted_scan` verdicts (derive, don't list by hand).**
+  **p0528 = smeared, not clipped (readable) → clipped list = p0502, p0514, p0516, p0530.** Reader E (021–025) LAUNCHED.
+- **Wilson 2026-11-29: "after #12 is finished lets pause for reading"** → finish #12 through preflight 10/10, then STOP: do NOT open #13; #10, #11, #12 wait for his read (DRAFT about texts), deploy, push.
+- ✅ Reader E (sheets 021–025, 120 slots, ≈0.2M): **R 58 · P 16 · M 8 · ? 38.** **IV.35 p0541.22 «οὐ οὐράνιος» printed (M: English «the heavenly» = ὁ stands)**; IV.35 ἡμῶν printed (P; English «your» + T stands); IV.27 σωτηρίαν ἀγάπην R; IV.3 ὅτι/ὅτε under the smear (?).
+  M: σὺν (σήν), «μῖσος τὸν πρὸς», σσρκίῳ, ἀναφαίνωντα, ἄτρωπον; 2 ρ→ο M (συνυποφέοων, πεοί) → coordinator `?:worn_sort` (broken tail possible). Sigla: [Fr. οὕτως ἐστὶ] · [Fr. τῇ σῇ γνώσει] · **[Reg. 1, μέσον]** · **[unus Reg. ἀποχωρίζῃ]** · [Fr. τοῦ κατακεντοῦντος] · **[unus Reg. φθονεῖν]**.
+  Smeared right edge: p0533 (severe, l.25–48), p0537, p0539, p0541, p0543; p0546 heavy ink. p0542 NOT clipped. Reader F (026–029) LAUNCHED.
+- ✅ Reader F (sheets 026–029, 76 slots, ≈0.24M): **R 40 · P 4 · M 5 · ? 27.** M: μόγος, εὐλογῇ, ἀπιστιδίας, πολεονεξίας; numeral «δ᾿» → coordinator `?:diacritic_1bit`. P: «διὰ τὰ κόσμου» (no τοῦ), ἕξῃς (real form), ταυτὸν. Sch. 34 ἐκέρδησα[ν] R; **sch. 49 name: first letter under a blot (?)**; sch. 6 τῶν ἀρετῶν R.
+  **p0553 heavily over-inked across the whole Greek column**; right-edge smears p0547, 0549, 0551; p0552 one left blot. No more clipped pages.
+- ✅ **Image check merged → `IMAGE-CHECK.tsv` (676): R 313 · M 24 · P 47 · ? 292** (clipped p0502/0514/0516/0530; blotted right edges ≈15 odd pages; breathing_1bit; worn sorts). kt-apply → `checked/`: 174 applied, 31 applied~, 30 doubt-same, 4 already, **74 NOT FOUND** (mostly cross-line joins → GREEK-PATCHES at build).
+- **Image check total ≈1.25M** (6 readers). Coordinator downgrades M → ?/P: 2 commas, 1 missing article, 2 ρ→ο, 1 keraia (no [sic] on a single scan's wear).
+
+## Step 4 — apparatus (Sonnet, 6 readers of ≈10 pages, ONE AT A TIME). Reader 1 (pp. 493–502) LAUNCHED.
