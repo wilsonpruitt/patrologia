@@ -1,12 +1,12 @@
 {
  "volume": 90,
  "file": "raw/pg-pdf/090.pdf",
- "work": "maximus-ps59 (pdf pp. 431–439 = cols 855–872; 430/440 bracket it) — added 2026-11-21 + maximus-theopemptus (pdf pp. 710–713 = cols 1393–1400; 709/714 bracket it) — added 2026-11-21 + maximus-capita-alia (pdf pp. 714–744, cols 1401–1462) — added 2026-11-21 + maximus-diversa-capita (pdf pp. 602–709, cols 1177–1392) — added 2026-11-22 + maximus-quaestiones-dubia (pdf pp. 396–431, cols 785–856) — added 2026-11-23 + maximus-oratio-dominica (pdf pp. 439–458, cols 871–910) — added 2026-11-28",
+ "work": "maximus-ps59 (pdf pp. 431–439 = cols 855–872; 430/440 bracket it) — added 2026-11-21 + maximus-theopemptus (pdf pp. 710–713 = cols 1393–1400; 709/714 bracket it) — added 2026-11-21 + maximus-capita-alia (pdf pp. 714–744, cols 1401–1462) — added 2026-11-21 + maximus-diversa-capita (pdf pp. 602–709, cols 1177–1392) — added 2026-11-22 + maximus-quaestiones-dubia (pdf pp. 396–431, cols 785–856) — added 2026-11-23 + maximus-oratio-dominica (pdf pp. 439–458, cols 871–910) — added 2026-11-28 + maximus-liber-asceticus (pdf pp. 459–472 + 483–491, cols 911–956) — added 2026-11-28",
  "colRange": [
   781,
   1464
  ],
- "method": "2026-11-21: the archive.org scan patrologicursus55migngoog (757 pdf pages = 757 djvu objects). Corner numbers read on the plate: p430 = 853/854 (Quaestiones et dubia, Greek left), p440 = 873/874 (Expositio orationis dominicae, Greek left) → col = 2×page − 7, no duplicate leaves between. Greek side by colLeft mod 4 (1 → left, 3 → right), as PG 91. THEOPEMPTUS (2026-11-21): the offset is different here: corners read p699 = 1371/1372, p704 = 1381/1382, p709 = 1391/1392, p710 = 1393/1394 (title ΠΡΟΣ ΘΕΟΠΕΜΠΤΟΝ, Greek left), p713 = 1399/1400, p714 = 1401/1402 (Capita alia) → col = 2×page − 27 in this stretch (10 extra leaves between p440 and p699: not located, not needed). CAPITA ALIA (2026-11-21): corners p724 = 1421/1422, p734 = 1441/1442, p743 = 1459/1460, p744 = 1461/1462 (a new piece «ΤΟΥ ΑΓΙΟΥ ΜΑΞΙΜΟΥ» mid-page, «EX OPERE LXIII DUBIORUM» head), p745 = INDICES → col = 2×page − 27 holds to the end of the volume; no duplicate leaves. DIVERSA CAPITA (2026-11-22): corners p590 = 1153/1154, p600 = 1173/1174 (ΑΝΕΠΙΓΡΑΦΟΥ ΣΧΟΛΙΑ on the Capita theologica), p605 = 1183/1184 → col = 2×page − 27 from p590 at least. QUAESTIONES ET DUBIA (2026-11-23): corners read p394 = 781/782 (Ad Thal. end), p395 = 783/784 (Ad Thal. scholia), p396 = 785/786 (Ad Thal. scholia end, then title ΤΟΥ ΑΥΤΟΥ ΠΕΥΣΕΙΣ … Greek left), p410 = 813/814, p420 = 833/834 → col = 2×page − 7 holds from p394; end p431 «Deest finis» above the Ps 59 Monitum. ORATIO DOMINICA (2026-11-28): corners read p450 = 893/894, p458 = 909/910 (Greek left; «Ἀμήν», Σχόλια αʹ–ηʹ, then Liber asceticus on p459) → col = 2×page − 7 holds to p458.",
+ "method": "2026-11-21: the archive.org scan patrologicursus55migngoog (757 pdf pages = 757 djvu objects). Corner numbers read on the plate: p430 = 853/854 (Quaestiones et dubia, Greek left), p440 = 873/874 (Expositio orationis dominicae, Greek left) → col = 2×page − 7, no duplicate leaves between. Greek side by colLeft mod 4 (1 → left, 3 → right), as PG 91. THEOPEMPTUS (2026-11-21): the offset is different here: corners read p699 = 1371/1372, p704 = 1381/1382, p709 = 1391/1392, p710 = 1393/1394 (title ΠΡΟΣ ΘΕΟΠΕΜΠΤΟΝ, Greek left), p713 = 1399/1400, p714 = 1401/1402 (Capita alia) → col = 2×page − 27 in this stretch (10 extra leaves between p440 and p699: not located, not needed). CAPITA ALIA (2026-11-21): corners p724 = 1421/1422, p734 = 1441/1442, p743 = 1459/1460, p744 = 1461/1462 (a new piece «ΤΟΥ ΑΓΙΟΥ ΜΑΞΙΜΟΥ» mid-page, «EX OPERE LXIII DUBIORUM» head), p745 = INDICES → col = 2×page − 27 holds to the end of the volume; no duplicate leaves. DIVERSA CAPITA (2026-11-22): corners p590 = 1153/1154, p600 = 1173/1174 (ΑΝΕΠΙΓΡΑΦΟΥ ΣΧΟΛΙΑ on the Capita theologica), p605 = 1183/1184 → col = 2×page − 27 from p590 at least. QUAESTIONES ET DUBIA (2026-11-23): corners read p394 = 781/782 (Ad Thal. end), p395 = 783/784 (Ad Thal. scholia), p396 = 785/786 (Ad Thal. scholia end, then title ΤΟΥ ΑΥΤΟΥ ΠΕΥΣΕΙΣ … Greek left), p410 = 813/814, p420 = 833/834 → col = 2×page − 7 holds from p394; end p431 «Deest finis» above the Ps 59 Monitum. ORATIO DOMINICA (2026-11-28): corners read p450 = 893/894, p458 = 909/910 (Greek left; «Ἀμήν», Σχόλια αʹ–ηʹ, then Liber asceticus on p459) → col = 2×page − 7 holds to p458. LIBER ASCETICUS (2026-11-28): corners read p459 = 911/912 (title, Greek right), p481 = 935/936, p482 = 937/938, p491 = 955/956, p492 = 957/958 (Caritate). **The 10 extra leaves are pdf pp. 473–482: a RE-SCAN of pp. 463–472** (Kraken text identity 0.96–1.0 page for page; p481 = p471, p482 = p472); the text runs p472 «Τὸ γὰρ ἔκ τινος» → p483 «γεγεννημένον». So col = 2×page − 7 to p472, 2×page − 27 from p483; duplicateLeaves = leaves 472–481 (pdf 473–482).",
  "anchorsPlateVerified": [
   430,
   440,
@@ -29,9 +29,25 @@
   410,
   420,
   450,
-  458
+  458,
+  459,
+  481,
+  482,
+  491,
+  492
  ],
- "duplicateLeaves": [],
+ "duplicateLeaves": [
+  472,
+  473,
+  474,
+  475,
+  476,
+  477,
+  478,
+  479,
+  480,
+  481
+ ],
  "pages": [
   {
    "leaf": 393,
@@ -486,6 +502,174 @@
    "pdfPage": 458,
    "colLeft": 909,
    "colRight": 910,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 458,
+   "pdfPage": 459,
+   "colLeft": 911,
+   "colRight": 912,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 459,
+   "pdfPage": 460,
+   "colLeft": 913,
+   "colRight": 914,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 460,
+   "pdfPage": 461,
+   "colLeft": 915,
+   "colRight": 916,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 461,
+   "pdfPage": 462,
+   "colLeft": 917,
+   "colRight": 918,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 462,
+   "pdfPage": 463,
+   "colLeft": 919,
+   "colRight": 920,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 463,
+   "pdfPage": 464,
+   "colLeft": 921,
+   "colRight": 922,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 464,
+   "pdfPage": 465,
+   "colLeft": 923,
+   "colRight": 924,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 465,
+   "pdfPage": 466,
+   "colLeft": 925,
+   "colRight": 926,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 466,
+   "pdfPage": 467,
+   "colLeft": 927,
+   "colRight": 928,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 467,
+   "pdfPage": 468,
+   "colLeft": 929,
+   "colRight": 930,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 468,
+   "pdfPage": 469,
+   "colLeft": 931,
+   "colRight": 932,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 469,
+   "pdfPage": 470,
+   "colLeft": 933,
+   "colRight": 934,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 470,
+   "pdfPage": 471,
+   "colLeft": 935,
+   "colRight": 936,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 471,
+   "pdfPage": 472,
+   "colLeft": 937,
+   "colRight": 938,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 482,
+   "pdfPage": 483,
+   "colLeft": 939,
+   "colRight": 940,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 483,
+   "pdfPage": 484,
+   "colLeft": 941,
+   "colRight": 942,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 484,
+   "pdfPage": 485,
+   "colLeft": 943,
+   "colRight": 944,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 485,
+   "pdfPage": 486,
+   "colLeft": 945,
+   "colRight": 946,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 486,
+   "pdfPage": 487,
+   "colLeft": 947,
+   "colRight": 948,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 487,
+   "pdfPage": 488,
+   "colLeft": 949,
+   "colRight": 950,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 488,
+   "pdfPage": 489,
+   "colLeft": 951,
+   "colRight": 952,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 489,
+   "pdfPage": 490,
+   "colLeft": 953,
+   "colRight": 954,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 490,
+   "pdfPage": 491,
+   "colLeft": 955,
+   "colRight": 956,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 491,
+   "pdfPage": 492,
+   "colLeft": 957,
+   "colRight": 958,
    "greekSide": "left"
   },
   {
