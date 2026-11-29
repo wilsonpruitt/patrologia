@@ -21338,6 +21338,418 @@
         "found": "coordinator plate read 2026-11-28; the page was not read through"
       }
     ]
+  },
+  "maximus-confessor-capita-de-caritate": {
+    "series": "pg",
+    "volume": 90,
+    "scan": "raw/pg-pdf/090.pdf (archive.org patrologicursus55migngoog, PG 90), Kraken pages rendered to raw/kraken/maximus-capita-caritate/pages/",
+    "page_map": "data/pg-column-maps/pg090.json (corner numbers read on the plate: p493 = 959/960, p520 = 1013/1014, p553 = 1079/1080; col = 2×page − 27)",
+    "note": "Greek = our Kraken read, rule pass, every flagged reading looked up at the plate in the image check. No [sic:]/[var:] marker is placed: the print-error rows are listed on the cruces page. The pages recorded here carry print-error rows, were read by the coordinator, or were opened at the build; each was read at the plate, the page was not read through. The `?` readings stay as printed, EXCEPT the ink-blotted line ends/openings and the clipped line openings (cols. 977, 1001, 1005, 1033), where the translators' supplied letters are displayed by ruling (the `?:blotted_scan` / `?:clipped_scan` rows).",
+    "reads": [
+      {
+        "page": 493,
+        "cols": [
+          "0959",
+          "0960"
+        ],
+        "from": "0959",
+        "to": "0960",
+        "depth": "read",
+        "date": "2026-11-29",
+        "corners_checked": false,
+        "found": "coordinator plate read 2026-11-29; build step 2026-11-29: the page image was opened to read title block, Migne's sigla and the century/prologue headings; the page was not read through"
+      },
+      {
+        "page": 494,
+        "cols": [
+          "0961",
+          "0962"
+        ],
+        "from": "0961",
+        "to": "0962",
+        "depth": "read",
+        "date": "2026-11-29",
+        "corners_checked": false,
+        "found": "coordinator plate read 2026-11-29; image check 2026-11-29 (IMAGE-CHECK.tsv): every flagged reading looked up at the plate; the page's print-error rows (PRINT-ERRORS.tsv) were read there; build step 2026-11-29: the page image was opened to read first-century heading and the band letters; the page was not read through"
+      },
+      {
+        "page": 496,
+        "cols": [
+          "0965",
+          "0966"
+        ],
+        "from": "0965",
+        "to": "0966",
+        "depth": "read",
+        "date": "2026-11-29",
+        "corners_checked": false,
+        "found": "image check 2026-11-29 (IMAGE-CHECK.tsv): every flagged reading looked up at the plate; the page's print-error rows (PRINT-ERRORS.tsv) were read there; build step 2026-11-29: the page image was opened to read the bracket «[edit. ὕλης, unusque Reg. et Fr.] κο-|σμικῆς» (plate line breaks); the page was not read through"
+      },
+      {
+        "page": 497,
+        "cols": [
+          "0967",
+          "0968"
+        ],
+        "from": "0967",
+        "to": "0968",
+        "depth": "read",
+        "date": "2026-11-29",
+        "corners_checked": false,
+        "found": "image check 2026-11-29 (IMAGE-CHECK.tsv): every flagged reading looked up at the plate; the page's print-error rows (PRINT-ERRORS.tsv) were read there; the page was not read through"
+      },
+      {
+        "page": 499,
+        "cols": [
+          "0971",
+          "0972"
+        ],
+        "from": "0971",
+        "to": "0972",
+        "depth": "read",
+        "date": "2026-11-29",
+        "corners_checked": false,
+        "found": "coordinator plate read 2026-11-29; the page was not read through"
+      },
+      {
+        "page": 502,
+        "cols": [
+          "0977",
+          "0978"
+        ],
+        "from": "0977",
+        "to": "0978",
+        "depth": "read",
+        "date": "2026-11-29",
+        "corners_checked": false,
+        "found": "coordinator plate read 2026-11-29; image check 2026-11-29 (IMAGE-CHECK.tsv): every flagged reading looked up at the plate; the page's print-error rows (PRINT-ERRORS.tsv) were read there; the page was not read through"
+      },
+      {
+        "page": 505,
+        "cols": [
+          "0983",
+          "0984"
+        ],
+        "from": "0983",
+        "to": "0984",
+        "depth": "read",
+        "date": "2026-11-29",
+        "corners_checked": false,
+        "found": "coordinator plate read 2026-11-29; image check 2026-11-29 (IMAGE-CHECK.tsv): every flagged reading looked up at the plate; the page's print-error rows (PRINT-ERRORS.tsv) were read there; build step 2026-11-29: the page image was opened to read second-century heading; the page was not read through"
+      },
+      {
+        "page": 507,
+        "cols": [
+          "0987",
+          "0988"
+        ],
+        "from": "0987",
+        "to": "0988",
+        "depth": "read",
+        "date": "2026-11-29",
+        "corners_checked": false,
+        "found": "coordinator plate read 2026-11-29; the page was not read through"
+      },
+      {
+        "page": 509,
+        "cols": [
+          "0991",
+          "0992"
+        ],
+        "from": "0991",
+        "to": "0992",
+        "depth": "read",
+        "date": "2026-11-29",
+        "corners_checked": false,
+        "found": "coordinator plate read 2026-11-29; image check 2026-11-29 (IMAGE-CHECK.tsv): every flagged reading looked up at the plate; the page's print-error rows (PRINT-ERRORS.tsv) were read there; the page was not read through"
+      },
+      {
+        "page": 510,
+        "cols": [
+          "0993",
+          "0994"
+        ],
+        "from": "0993",
+        "to": "0994",
+        "depth": "read",
+        "date": "2026-11-29",
+        "corners_checked": false,
+        "found": "image check 2026-11-29 (IMAGE-CHECK.tsv): every flagged reading looked up at the plate; the page's print-error rows (PRINT-ERRORS.tsv) were read there; the page was not read through"
+      },
+      {
+        "page": 511,
+        "cols": [
+          "0995",
+          "0996"
+        ],
+        "from": "0995",
+        "to": "0996",
+        "depth": "read",
+        "date": "2026-11-29",
+        "corners_checked": false,
+        "found": "image check 2026-11-29 (IMAGE-CHECK.tsv): every flagged reading looked up at the plate; the page's print-error rows (PRINT-ERRORS.tsv) were read there; the page was not read through"
+      },
+      {
+        "page": 513,
+        "cols": [
+          "0999",
+          "1000"
+        ],
+        "from": "0999",
+        "to": "1000",
+        "depth": "read",
+        "date": "2026-11-29",
+        "corners_checked": false,
+        "found": "image check 2026-11-29 (IMAGE-CHECK.tsv): every flagged reading looked up at the plate; the page's print-error rows (PRINT-ERRORS.tsv) were read there; the page was not read through"
+      },
+      {
+        "page": 514,
+        "cols": [
+          "1001",
+          "1002"
+        ],
+        "from": "1001",
+        "to": "1002",
+        "depth": "read",
+        "date": "2026-11-29",
+        "corners_checked": false,
+        "found": "coordinator plate read 2026-11-29; the page was not read through"
+      },
+      {
+        "page": 516,
+        "cols": [
+          "1005",
+          "1006"
+        ],
+        "from": "1005",
+        "to": "1006",
+        "depth": "read",
+        "date": "2026-11-29",
+        "corners_checked": false,
+        "found": "coordinator plate read 2026-11-29; the page was not read through"
+      },
+      {
+        "page": 517,
+        "cols": [
+          "1007",
+          "1008"
+        ],
+        "from": "1007",
+        "to": "1008",
+        "depth": "read",
+        "date": "2026-11-29",
+        "corners_checked": false,
+        "found": "image check 2026-11-29 (IMAGE-CHECK.tsv): every flagged reading looked up at the plate; the page's print-error rows (PRINT-ERRORS.tsv) were read there; the page was not read through"
+      },
+      {
+        "page": 521,
+        "cols": [
+          "1015",
+          "1016"
+        ],
+        "from": "1015",
+        "to": "1016",
+        "depth": "read",
+        "date": "2026-11-29",
+        "corners_checked": false,
+        "found": "coordinator plate read 2026-11-29; the page was not read through"
+      },
+      {
+        "page": 522,
+        "cols": [
+          "1017",
+          "1018"
+        ],
+        "from": "1017",
+        "to": "1018",
+        "depth": "read",
+        "date": "2026-11-29",
+        "corners_checked": false,
+        "found": "build step 2026-11-29: the page image was opened to read third-century heading «ΤΟΥ ΑΥΤΟΥ / Περὶ ἀγάπης τρίτη ἑκατοντάς.»; the page was not read through"
+      },
+      {
+        "page": 523,
+        "cols": [
+          "1019",
+          "1020"
+        ],
+        "from": "1019",
+        "to": "1020",
+        "depth": "read",
+        "date": "2026-11-29",
+        "corners_checked": false,
+        "found": "coordinator plate read 2026-11-29; the page was not read through"
+      },
+      {
+        "page": 529,
+        "cols": [
+          "1031",
+          "1032"
+        ],
+        "from": "1031",
+        "to": "1032",
+        "depth": "read",
+        "date": "2026-11-29",
+        "corners_checked": false,
+        "found": "image check 2026-11-29 (IMAGE-CHECK.tsv): every flagged reading looked up at the plate; the page's print-error rows (PRINT-ERRORS.tsv) were read there; the page was not read through"
+      },
+      {
+        "page": 534,
+        "cols": [
+          "1041",
+          "1042"
+        ],
+        "from": "1041",
+        "to": "1042",
+        "depth": "read",
+        "date": "2026-11-29",
+        "corners_checked": false,
+        "found": "image check 2026-11-29 (IMAGE-CHECK.tsv): every flagged reading looked up at the plate; the page's print-error rows (PRINT-ERRORS.tsv) were read there; the page was not read through"
+      },
+      {
+        "page": 537,
+        "cols": [
+          "1047",
+          "1048"
+        ],
+        "from": "1047",
+        "to": "1048",
+        "depth": "read",
+        "date": "2026-11-29",
+        "corners_checked": false,
+        "found": "build step 2026-11-29: the page image was opened to read fourth-century heading (italic minuscule, not capitals); the page was not read through"
+      },
+      {
+        "page": 539,
+        "cols": [
+          "1051",
+          "1052"
+        ],
+        "from": "1051",
+        "to": "1052",
+        "depth": "read",
+        "date": "2026-11-29",
+        "corners_checked": false,
+        "found": "coordinator plate read 2026-11-29; the page was not read through"
+      },
+      {
+        "page": 540,
+        "cols": [
+          "1053",
+          "1054"
+        ],
+        "from": "1053",
+        "to": "1054",
+        "depth": "read",
+        "date": "2026-11-29",
+        "corners_checked": false,
+        "found": "image check 2026-11-29 (IMAGE-CHECK.tsv): every flagged reading looked up at the plate; the page's print-error rows (PRINT-ERRORS.tsv) were read there; the page was not read through"
+      },
+      {
+        "page": 541,
+        "cols": [
+          "1055",
+          "1056"
+        ],
+        "from": "1055",
+        "to": "1056",
+        "depth": "read",
+        "date": "2026-11-29",
+        "corners_checked": false,
+        "found": "image check 2026-11-29 (IMAGE-CHECK.tsv): every flagged reading looked up at the plate; the page's print-error rows (PRINT-ERRORS.tsv) were read there; the page was not read through"
+      },
+      {
+        "page": 542,
+        "cols": [
+          "1057",
+          "1058"
+        ],
+        "from": "1057",
+        "to": "1058",
+        "depth": "read",
+        "date": "2026-11-29",
+        "corners_checked": false,
+        "found": "image check 2026-11-29 (IMAGE-CHECK.tsv): every flagged reading looked up at the plate; the page's print-error rows (PRINT-ERRORS.tsv) were read there; the page was not read through"
+      },
+      {
+        "page": 543,
+        "cols": [
+          "1059",
+          "1060"
+        ],
+        "from": "1059",
+        "to": "1060",
+        "depth": "read",
+        "date": "2026-11-29",
+        "corners_checked": false,
+        "found": "image check 2026-11-29 (IMAGE-CHECK.tsv): every flagged reading looked up at the plate; the page's print-error rows (PRINT-ERRORS.tsv) were read there; the page was not read through"
+      },
+      {
+        "page": 544,
+        "cols": [
+          "1061",
+          "1062"
+        ],
+        "from": "1061",
+        "to": "1062",
+        "depth": "read",
+        "date": "2026-11-29",
+        "corners_checked": false,
+        "found": "image check 2026-11-29 (IMAGE-CHECK.tsv): every flagged reading looked up at the plate; the page's print-error rows (PRINT-ERRORS.tsv) were read there; the page was not read through"
+      },
+      {
+        "page": 548,
+        "cols": [
+          "1069",
+          "1070"
+        ],
+        "from": "1069",
+        "to": "1070",
+        "depth": "read",
+        "date": "2026-11-29",
+        "corners_checked": false,
+        "found": "image check 2026-11-29 (IMAGE-CHECK.tsv): every flagged reading looked up at the plate; the page's print-error rows (PRINT-ERRORS.tsv) were read there; the page was not read through"
+      },
+      {
+        "page": 550,
+        "cols": [
+          "1073",
+          "1074"
+        ],
+        "from": "1073",
+        "to": "1074",
+        "depth": "read",
+        "date": "2026-11-29",
+        "corners_checked": false,
+        "found": "coordinator plate read 2026-11-29; the page was not read through"
+      },
+      {
+        "page": 551,
+        "cols": [
+          "1075",
+          "1076"
+        ],
+        "from": "1075",
+        "to": "1076",
+        "depth": "read",
+        "date": "2026-11-29",
+        "corners_checked": false,
+        "found": "image check 2026-11-29 (IMAGE-CHECK.tsv): every flagged reading looked up at the plate; the page's print-error rows (PRINT-ERRORS.tsv) were read there; the page was not read through"
+      },
+      {
+        "page": 553,
+        "cols": [
+          "1079",
+          "1080"
+        ],
+        "from": "1079",
+        "to": "1080",
+        "depth": "read",
+        "date": "2026-11-29",
+        "corners_checked": false,
+        "found": "image check 2026-11-29 (IMAGE-CHECK.tsv): every flagged reading looked up at the plate; the page's print-error rows (PRINT-ERRORS.tsv) were read there; the page was not read through"
+      }
+    ]
   }
  }
 }

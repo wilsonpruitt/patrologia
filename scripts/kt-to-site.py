@@ -79,10 +79,31 @@ CONF = {
                                              '949': 'In our scan ink damage covers the line openings of this column (most of them still legible); the hidden letters are supplied from the sense, the Septuagint and the facing Latin, and are not checked against the plate.',
                                              '953': 'In our scan ink damage covers the line openings of this column; the hidden letters are supplied from the sense, the Septuagint and the facing Latin, and are not checked against the plate.',
                                              '956': 'In our scan ink damage covers the line ends of this column; the hidden letters are supplied from the sense, the Septuagint and the facing Latin, and are not checked against the plate.'}),
+    # Maximus, Capita de caritate (2026-11-29): Kraken base, PG 90 pp. 493-553 (cmap pg090, col = 2*page-27), all Greek; 15 chunks cc-001..015; tables by scripts/cc-tables.py.
+    # BOTH mechanisms: `clippedcols` = the four columns whose LEFT margin is cut off in our only scan (977, 1001, 1005, 1033: line openings from the myriobiblos transcription and the Latin);
+    # every other column in `clipped` is INK-BLOTTED (`blotted`; derived from IMAGE-CHECK.tsv's «?» / blotted scan verdicts by `derive_clipped` below, never listed by hand).
+    'maximus-capita-caritate': dict(editor='', key='maximus-confessor-capita-de-caritate', vol=90, cmap='data/pg-column-maps/pg090.json',
+                                    xml='raw/pg090/090_djvu.xml', prefix='cc', lineinitial=True, stripcalls=True, wrapnotes=True, showen=True, anglenotes=True, blotted=True,
+                                    clippedcols=['977', '1001', '1005', '1033'], derive_clipped=True, clippedpage=[], clipped={}),
 }
 CALLRE = re.compile(r'\s*\([^()\s]{1,3}\)|\s*[⁰¹²³⁴⁵⁶⁷⁸⁹]+')
 work = sys.argv[1]; DRY = '--dry' in sys.argv
 C = CONF[work]; KEY = C['key']
+if C.get('derive_clipped'):      # Maximus Capita de caritate: the clipped / blotted columns come from the image check's verdicts (a page with no such verdict is never listed)
+    _icd = os.path.join(ROOT, 'translate', work, 'IMAGE-CHECK.tsv'); _rows = {}
+    for _r in csv.DictReader(open(_icd), delimiter='\t'):
+        _c = _r['comment'].lower()
+        if _r['verdict'] == '?' and ('blotted scan' in _c or 'clipped scan' in _c): _rows.setdefault(int(_r['tag'][1:5]), []).append((int(_r['tag'][6:]), 'clipped scan' in _c))
+    C['clippedpage'] = [f'p{_p:04d}' for _p in sorted(_rows)]; C['clipped'] = {}
+    for _p in sorted(_rows):
+        _col = str(2 * _p - 27 + (1 if _p % 2 else 0)); _ls = sorted({l for l, _ in _rows[_p]}); _rng = f'line {_ls[0]}' if len(_ls) == 1 else f'lines {_ls[0]}\u2013{_ls[-1]}'
+        _src = 'the sense, the myriobiblos transcription and the facing Latin' if _p < 550 else 'the sense and the facing Latin (the transcription stops before this page)'
+        if _p in (502, 514, 516, 530):
+            C['clipped'][_col] = 'In our scan the left margin of this column is cut off; the line openings are supplied from the myriobiblos transcription and the facing Latin, and are not checked against the plate.'
+        elif _p == 553:
+            C['clipped'][_col] = f'In our scan ink damage covers most of this column; the hidden letters are supplied from {_src}, and are not checked against the plate.'
+        else:
+            C['clipped'][_col] = f'In our scan ink damage covers some letters of this column ({_rng}, mostly at the line ends); the hidden letters are supplied from {_src}, and are not checked against the plate.'
 T = os.path.join(ROOT, 'translate', work)
 K = os.path.join(ROOT, 'raw/kraken', work)
 reg = json.load(open(os.path.join(ROOT, 'data/pg-works.json')))
@@ -455,7 +476,7 @@ if __name__ == '__main__':
                     + (f" — keyed to {n.get('latinWord') or n.get('greekWord') or ''}" if (n.get('latinWord') or n.get('greekWord')) else '')
                     + (f" — **working translation** (a first reading by the apparatus reader, not yet reviewed): {n['en']}" if C.get('showen') and n.get('en') else '') + '\n')
         for col_, txt_ in (C.get('clipped') or {}).items():          # a column our scan does not show whole: marked here, not counted among the plate reads
-            o.write(f'\n## Column {col_}: {"ink-damaged" if C.get("blotted") else "clipped"} in our scan\n\n**{col_}** \u00b7 {txt_}\n')
+            o.write(f'\n## Column {col_}: {"ink-damaged" if C.get("blotted") and col_ not in C.get("clippedcols", []) else "clipped"} in our scan\n\n**{col_}** \u00b7 {txt_}\n')
         pef = f'{T}/verify/PRINT-ERRORS.tsv'; icf = f'{T}/IMAGE-CHECK.tsv'
         if C.get('stripcalls') and os.path.exists(pef) and os.path.exists(icf):      # Maximus: the plate check's M rows are the [sic:] layer, listed here, NOT applied to the Greek
             ic = list(csv.DictReader(open(icf), delimiter='\t')); cnt = {v: sum(1 for r in ic if r['verdict'] == v) for v in 'RMP?'}
@@ -464,8 +485,9 @@ if __name__ == '__main__':
                     f'({len(ic)}) was looked up: {cnt["R"]} were slips in our own transcription and are corrected in the Greek without comment; {cnt["M"]} are Migne\'s{(" (" + C.get("editor", "Combefis") + "\'s)") if C.get("editor", "Combefis") else ""} own type, '
                     'wrong or irregular on the page itself (the Greek stands as printed; where the sense needs it the English follows the corrected reading); '
                     f'{cnt["P"]} are readings where the plate prints the form the translator doubted (Migne\'s text, kept); {cnt["?"]} were not settled at the plate'
-                    + ((lambda cl_: f' (of them {sum(1 for r in ic if r["verdict"] == "?" and "blot" in r["comment"].lower() and r["tag"].startswith(tuple(C["clippedpage"])))} stand on the ink-blotted columns {", ".join(cl_[:-1])} and {cl_[-1]}: the hidden letters are supplied from the sense, the Septuagint and the facing Latin, not checked against the plate, and not counted as plate reads)')(list(C["clipped"])) if C.get('blotted') and C.get('clippedpage') else '')
-                    + (f' (of them {sum(1 for r in ic if r["verdict"] == "?" and r["tag"].startswith(tuple(C["clippedpage"]) if isinstance(C["clippedpage"], list) else C["clippedpage"]))} stand on the clipped {"columns " + " and ".join(C["clipped"]) if isinstance(C["clippedpage"], list) else "column " + next(iter(C["clipped"]))}: not plate-checkable, supplied from another transcription, and not counted as plate reads)' if C.get('clipped') and C.get('clippedpage') and not C.get('blotted') else '') + '. '
+                    + ((lambda cl_: f' (of them {sum(1 for r in ic if r["verdict"] == "?" and "blot" in r["comment"].lower() and r["tag"].startswith(tuple(C["clippedpage"])))} stand on the ink-blotted columns {", ".join(cl_[:-1])} and {cl_[-1]}: the hidden letters are supplied from the sense, the Septuagint and the facing Latin, not checked against the plate, and not counted as plate reads)')(list(C["clipped"])) if C.get('blotted') and C.get('clippedpage') and not C.get('clippedcols') else '')
+                    + (f' (of them {sum(1 for r in ic if r["verdict"] == "?" and r["tag"].startswith(tuple(C["clippedpage"]) if isinstance(C["clippedpage"], list) else C["clippedpage"]))} stand on the clipped {"columns " + " and ".join(C["clipped"]) if isinstance(C["clippedpage"], list) else "column " + next(iter(C["clipped"]))}: not plate-checkable, supplied from another transcription, and not counted as plate reads)' if C.get('clipped') and C.get('clippedpage') and not C.get('blotted') else '')
+                    + ((lambda bl_, cl_: f' (of them {sum(1 for r in ic if r["verdict"] == "?" and "blotted scan" in r["comment"].lower() and int(r["tag"][1:5]) not in (502, 514, 516, 530))} stand on the {len(bl_)} ink-blotted columns {", ".join(bl_[:-1])} and {bl_[-1]}, and {sum(1 for r in ic if r["verdict"] == "?" and "clipped scan" in r["comment"].lower())} on the clipped columns {", ".join(cl_[:-1])} and {cl_[-1]}: the hidden letters are supplied from the sense, the transcription and the facing Latin (the transcription stops before the last four pages), not checked against the plate, and not counted as plate reads)')([c_ for c_ in C["clipped"] if c_ not in C["clippedcols"]], list(C["clippedcols"])) if C.get('clippedcols') else '') + '. '
                     'No misprint is marked `[sic:]` in the English: that mark claims a defect in Migne\'s page and waits on a full-page reading of each column. '
                     f'The {cnt["M"]} print-error rows:\n\n')
             o.write('| page.line | printed | read as | note |\n|---|---|---|---|\n')

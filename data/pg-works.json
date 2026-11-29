@@ -659,6 +659,23 @@
   "translated": "2026-11-28"
  },
  {
+  "key": "maximus-confessor-capita-de-caritate",
+  "series": "pg",
+  "volume": 90,
+  "author": "Maximus the Confessor",
+  "authorNote": "Monk and theologian (c. 580-662), the chief opponent of Monothelitism; Migne prints his four centuries of Chapters on Love, with a prologue to Elpidius, in Greek with a Latin version facing, followed by fifty anonymous scholia from a Paris manuscript.",
+  "title": "Capita de caritate",
+  "titleEn": "Chapters on Love",
+  "citRange": "PG 90, 960–1080",
+  "status": "TRANSLATED 2026-11-29 (kt method, Opus; image-checked; apparatus; LOCAL BUILD, not shipped)",
+  "greekSource": "ours-kraken",
+  "slug": "capita-de-caritate",
+  "translationStatus": "exists",
+  "translationStatusNote": "English translations exist: Polycarp Sherwood, St. Maximus the Confessor: The Ascetic Life; The Four Centuries on Charity (Ancient Christian Writers 21, Newman Press, 1955); George C. Berthold, Maximus Confessor: Selected Writings (Paulist Press, Classics of Western Spirituality, 1985); Palmer, Sherrard and Ware, The Philokalia, vol. 2 (Faber and Faber, 1981). Ships the WEAK claim 'New English translation' (never 'First'). Do NOT set 'none'.",
+  "ktRecord": "translate/maximus-capita-caritate/ (RUN.md, BUILD.md, GLOSSARY.md, CARD.md, verify/, notes/)",
+  "translated": "2026-11-29"
+ },
+ {
   "key": "maximus-confessor-ad-theopemptum",
   "series": "pg",
   "volume": 90,
