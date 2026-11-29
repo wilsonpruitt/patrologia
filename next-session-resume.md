@@ -7,6 +7,7 @@
   Ink-blotted columns 912/941/945/949/953/956 (fills marked). ✅ All steps done, polarity recorded, preflight 10/10; ≈3.6M. ⬜ Wilson as #10 (one deploy can carry both).
 - **#12** *Capita de caritate* (PG 90.960–1080, pdf 492–553, col = 2×page − 27): score `translate/maximus-capita-caritate/RUN.md`; ≈6M expected; Kraken running; witness myriobiblos onlove*.html.
 - Wilson 2026-11-28: "Keep going on Maximus next work … No need to check"; **Wilson 2026-11-29: "after #12 is finished lets pause for reading" → after #12 STOP; #13 (*Capita theologica*) NOT opened until he says.**
+- ✅ **2026-11-29: #12 *Capita de caritate* DONE locally (d2996e13): 3 Opus blind readers, 0 reversals, preflight 10/10. PAUSED for Wilson's reading.** #10, #11, #12 each await: his reading → strip DRAFT + rebuild → ONE deploy (own OK) → push (own OK) → englishState "ours" (own OK). Open for him: IV.17/18 punctuation call (English kept statement/question + T note); shared Maximus bio names Combefis.
 - Andreas of Caesarea, *Commentarius in Apocalypsin* (PG 106) queued AFTER Maximus (`translate/MAXIMUS-QUEUE.md`, row A1; English exists: Constantinou, FOTC 123, 2011).
 
 ## ▶ 2026-11-23 (latest) — #9 *Quaestiones et dubia* LIVE at migne.app/pg/90/quaestiones-et-dubia/ (deploy dpl_3DdZCHhWuJZHdiy3oUNtoVCqsrLP), englishState ours, pushed c6a79048
