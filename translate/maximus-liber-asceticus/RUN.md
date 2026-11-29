@@ -51,3 +51,15 @@ Opus image readers, Sonnet sweep / apparatus / build. English exists: Sherwood (
   M with sense: p0470.23 ἐκάθησεν (Dan 7:9); **p0484.06 ναῦν for νοῦν** (Rom 1:28); p0485.48 πονηρωτάτῳ; p0485.52 παραδόης; questions ending «.» (M ×3). **P: p0484.44 «οὐκέτι οὐ μὴ ἀνοίσω» printed; p0485/0486 no lost clause (= coordinator).**
   p0484.28 «πάλιν· Ὁρῶν» (main verb ἔλεγεν). p0483.08 Χριστοῦ `?:worn_sort`. Sigla: [Fr. Κυρίῳ ὑμῶν] · **[Sixt. συνεδρίῳ αὐτῶν παιζ.]** (no ἐν) · [Fr. περὶ ἡμῶν] · [Fr. φιλοσκῶπται] · [Fr. περιάκται] · **[Sixt. μάταιον θυμίαμα, non satis apte]** · [Fr. καὶ ἀκαθαρσίας] · [Fr. παραδῷς].
   Reader C (011–015) LAUNCHED.
+- ✅ Reader C (sheets 011–015, 118 slots, ≈0.22M): **R 64 · P 9 · M 7 · ? 38.** M with sense: **p0490.46 σεαυτὸν** (Latin *in seipso* = ἑαυτόν); **p0488.40 Ἰσραήλ** (sense + Latin Jezreel); **p0487.54 ἔτι** for ὅτι;
+  p0488.50 Ἐξαγόρευσα (LXX Ps 31:5 ἐξαγορεύσω; a real aorist — fixer: English as the LXX/Latin future? T either way). Negatives p0490.50 οὐ σώσει, p0488.02 Μὴ οὐκ, p0489.47 R. p0491.39 ἕξω-|μεν: vowel under the blot (?).
+  **Sigla corrected by the plate:** p0488.45 «ὅτι [al. πῶς] ἐνετράπη» (not [ὡς]); **p0488.45–46 «[Six. Ἑώρακας ὡς κατενύγη. Fr. εἶδες ὅτι]»** («Ἐνεῖδες» = Fr. + εἶδες); p0487.28 «[al. ὡς ἀληθῶς. Sic et Fr.]»; p0487.13 «[ἄλ. ὄντως]» (Greek type);
+  p0486.28 «[Fr. alterque M. ἀνομήματα]»; p0486.18 ἐγκαταλ[ε]ίπῃς. **More blots:** p0488 l.1–45 openings (mostly legible), **p0490 l.2–13, 16–24, 40, 45 openings**, **p0491 ≈28–40 line ends** → same ruling (cols 953, 955: cruces note).
+  The hand-restored Photius lines (p0491.47–54) had no flagged rows; the coordinator transcribed them from a 600 dpi crop.
+- ✅ **Image check merged → `IMAGE-CHECK.tsv` (358): R 193 · M 17 · P 20 · ? 128.** kt-apply → `checked/`: 144 applied, 15 applied~, 28 doubt-same, 6 already, **4 NOT FOUND** (p0463.35, p0472.21–22, p0484.28 whole period, p0488.46) → GREEK-PATCHES.
+
+## Step 4 — apparatus (Sonnet, 3 readers of 8 pages, ONE AT A TIME): tiles 70. Reader 1 (pp. 459–466) LAUNCHED.
+- ✅ Apparatus reader 1 (pp. 459–466, ≈0.19M): 43 numbered (1–43), 1 lettered ((a) p0466), 14 bracket-inline; 58 lines; 1 note without a call (Matth. xx, 57, key 25 p0463).
+  ⚠ It wrote p0459/p0460 after those images had dropped from its context → **coordinator re-read both page feet at the plate: notes 1–3 and 4–12 match exactly.**
+  **p0460.25: Migne brackets a whole stretch with no siglum «[πάσας τὰς ἐντολὰς, τοσαύτας γε οὔσας, ποιεῖν; Ἔφη ὁ γέρων· … Καὶ τίς δύναται]»** (a doubled/suspect passage?) → fixer: check la-001's English + T note.
+  Reader 2 (pp. 467–472, 483–484) LAUNCHED (told to write each page at once).
