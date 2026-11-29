@@ -36,3 +36,18 @@ Opus image readers, Sonnet sweep / apparatus / build. English exists: Sherwood (
 - **Translation burn ≈0.53M** (0.17 + 0.17 + 0.19).
 
 ## Step 2 — sweep (Sonnet, `SWEEP.md`) LAUNCHED 2026-11-28
+- ✅ Sweep DONE (Sonnet): 11 edits — «kingdom of the heavens» (βασιλεία οὐρανῶν, plural) ×2; «the brother said» (one present tense); «brothers» not «brethren» ×2; §19 closing quote added; 2 Kgdms LXX locator form;
+  ὁ ἐνεργῶν «working in them» unified; 3 verbatim S duplicates → cross-refs. §1–45 once each, in order; seams clean; one T note for p0459; one `[?]` (la-005 §37, settled at the plate → fixer). Left: Only-begotten case follows the Greek.
+
+## Step 3 — image check: `kt-sheet` → **358 rows, 15 sheets** (318 word, 39 line, 1 MISSING); 23 rows on p0459 (blot rule). Brief `IMAGE-CHECK-BRIEF.md`. Readers ONE AT A TIME (Opus): A 001–005 · B 006–010 · C 011–015, after #10's apparatus reader 2.
+- ✅ Reader A (sheets 001–005, 120 slots, ≈0.20M): **R 77 · P 7 · M 6 · ? 30** (17 `?:blotted_scan` p0459 — 2 of them blank line ends, not ink; 8 breathing_1bit). **p0465.30 ἄλλως R; negatives p0465.38, p0468.12 R.**
+  M: p0464.12 ἐνεδείκνυτα, p0466.49 «τὸ νοῦν», p0462.53 Εἶπε (imperative needed); **3 worn sorts (κ·ὶ p0462.01, ἀντίστηιε p0466.02, Θ·ῷ p0469.04) → coordinator: `?:worn_sort` (single scan: wear vs scan damage undecidable; never a [sic] on it).**
+  P: p0460.37 no ὁ (Καί φησιν Ἀδελφός). **Sigla as printed:** p0459.28 [Fr. alterque M. ἡμῖν ἐχαρίσατ-… (blot)] · p0461.06 [All.(?) ἄκουσον τί παρ᾿. Fr. ἄκουε οἷα] · p0461.48 [alt. ἅπτεσθαι] · p0461.53 [all.(?) τὴν διάνοιαν] ·
+  p0463.14 [Fr. alterque M. γεννηθεὶς] · p0463.33 [al. πᾶν τὸ ἀνθρώπινον] · p0463.35 [al. κατάγει. Fr. κατῆγε] · p0463.39 [al. τὸν διάβολον] · p0464.46 [Fr. al. M. Nob. ἔργοις] · p0465.27 [al. καὶ κρατήσαντες, τοὺς κρατεῖν ἐλπ. Fr. νικήσαντες, τοὺς κρατεῖν ἐθέλοντας] ·
+  p0465.38 [al. οὐ γὰρ] · p0466.19 [Fr. alterque M. συχνὴ] · p0466.32 [al. εὕροι] · **p0467.24 [Sixt. πιστῶν, fidelium]** · p0467.33 [al. πλημμελημάτων] · p0468.12 [Fr. μὴ ἐᾷν ἐν τῷ] · **p0468.19 [ἄλογον fort. leg. Nobil. quod amentem reddit]** · p0468.35 [al. τῷ Θεῷ] · p0469.19 [al. διηνεκῶς καὶ ἀδιαλ.].
+  Section numerals seen on the plate: ιϛʹ p0465.32, ιζʹ .51, ιθʹ p0466.45, κʹ p0467.05, κβʹ .29, κϛʹ p0469.18, κζʹ .31. Reader B (006–010) LAUNCHED.
+- ✅ Reader B (sheets 006–010, 120 slots, ≈0.21M): **R 52 · P 4 · M 7 · ? 57** (≈45 `?:blotted_scan`). ⚠ **p0484 (col. 941) lines ≈20–55 and the top of p0486 (col. 945): ink blots over the line OPENINGS** (coordinator saw p0484: confirmed).
+  la-005's ≈106 ocr rows are largely the translator's fills there (Isa 1 LXX + Latin). **Ruling: as col. 912 — fills displayed, cruces page says the line openings of cols. 941 and 945 (top) are supplied, not plate-checked. §37's numeral (p0484.50) is under the blot.**
+  M with sense: p0470.23 ἐκάθησεν (Dan 7:9); **p0484.06 ναῦν for νοῦν** (Rom 1:28); p0485.48 πονηρωτάτῳ; p0485.52 παραδόης; questions ending «.» (M ×3). **P: p0484.44 «οὐκέτι οὐ μὴ ἀνοίσω» printed; p0485/0486 no lost clause (= coordinator).**
+  p0484.28 «πάλιν· Ὁρῶν» (main verb ἔλεγεν). p0483.08 Χριστοῦ `?:worn_sort`. Sigla: [Fr. Κυρίῳ ὑμῶν] · **[Sixt. συνεδρίῳ αὐτῶν παιζ.]** (no ἐν) · [Fr. περὶ ἡμῶν] · [Fr. φιλοσκῶπται] · [Fr. περιάκται] · **[Sixt. μάταιον θυμίαμα, non satis apte]** · [Fr. καὶ ἀκαθαρσίας] · [Fr. παραδῷς].
+  Reader C (011–015) LAUNCHED.

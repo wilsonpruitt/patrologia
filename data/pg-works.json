@@ -625,6 +625,23 @@
   "englishState": "ours"
  },
  {
+  "key": "maximus-confessor-expositio-orationis-dominicae",
+  "series": "pg",
+  "volume": 90,
+  "author": "Maximus the Confessor",
+  "authorNote": "Monk and theologian (c. 580-662), the chief opponent of Monothelitism; Migne prints his brief exposition of the Lord's Prayer, addressed to a lover of Christ, in Greek with a Latin version facing.",
+  "title": "Expositio orationis dominicae",
+  "titleEn": "On the Lord's Prayer",
+  "citRange": "PG 90, 872–909",
+  "status": "TRANSLATED 2026-11-28 (kt method, Opus; image-checked; apparatus; LOCAL BUILD, not shipped)",
+  "greekSource": "ours-kraken",
+  "slug": "oratio-dominica",
+  "translationStatus": "exists",
+  "translationStatusNote": "An English translation exists: George C. Berthold, Maximus Confessor: Selected Writings (Paulist Press, Classics of Western Spirituality, 1985). Ships the WEAK claim 'New English translation' (never 'First'). Do NOT set 'none'.",
+  "ktRecord": "translate/maximus-oratio-dominica/ (RUN.md, BUILD.md, GLOSSARY.md, CARD.md, verify/, notes/)",
+  "translated": "2026-11-28"
+ },
+ {
   "key": "maximus-confessor-ad-theopemptum",
   "series": "pg",
   "volume": 90,

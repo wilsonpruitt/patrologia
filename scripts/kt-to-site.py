@@ -62,6 +62,12 @@ CONF = {
     # Maximus, Quaestiones et dubia (2026-11-23): Kraken base, PG 90 pp. 396-431 (cmap pg090, col = 2*page-7; p0396 starts at line 24, p0431 ends at line 28), all Greek; six chunks qd-001..006; tables by scripts/qd-tables.py.
     'maximus-quaestiones-dubia': dict(editor='', key='maximus-confessor-quaestiones-et-dubia', vol=90, cmap='data/pg-column-maps/pg090.json',
                                       xml='raw/pg090/090_djvu.xml', prefix='qd', lineinitial=True, stripcalls=True, wrapnotes=True, showen=True, anglenotes=True),
+    # Maximus, Expositio orationis dominicae (2026-11-28): Kraken base, PG 90 pp. 439-458 (cmap pg090, col = 2*page-7; p0439 starts at line 25, p0458 ends at line 34), all Greek; six chunks od-001..006; tables by scripts/od-tables.py.
+    # `clipped`: cols 877 (p0442) and 881 (p0444) are clipped at the left margin in our only scan (clippedpage as a LIST); line openings from the myriobiblos transcription.
+    'maximus-oratio-dominica': dict(editor='', key='maximus-confessor-expositio-orationis-dominicae', vol=90, cmap='data/pg-column-maps/pg090.json',
+                                    xml='raw/pg090/090_djvu.xml', prefix='od', lineinitial=True, stripcalls=True, wrapnotes=True, showen=True, anglenotes=True, clippedpage=['p0442', 'p0444'],
+                                    clipped={'877': 'In our scan the left edge of this column is clipped; the line openings are supplied from the myriobiblos transcription and the facing Latin, and are not checked against the plate.',
+                                             '881': 'In our scan the left edge of this column is clipped; the line openings are supplied from the myriobiblos transcription and the facing Latin, and are not checked against the plate.'}),
 }
 CALLRE = re.compile(r'\s*\([^()\s]{1,3}\)|\s*[⁰¹²³⁴⁵⁶⁷⁸⁹]+')
 work = sys.argv[1]; DRY = '--dry' in sys.argv
@@ -447,7 +453,7 @@ if __name__ == '__main__':
                     f'({len(ic)}) was looked up: {cnt["R"]} were slips in our own transcription and are corrected in the Greek without comment; {cnt["M"]} are Migne\'s{(" (" + C.get("editor", "Combefis") + "\'s)") if C.get("editor", "Combefis") else ""} own type, '
                     'wrong or irregular on the page itself (the Greek stands as printed; where the sense needs it the English follows the corrected reading); '
                     f'{cnt["P"]} are readings where the plate prints the form the translator doubted (Migne\'s text, kept); {cnt["?"]} were not settled at the plate'
-                    + (f' (of them {sum(1 for r in ic if r["verdict"] == "?" and r["tag"].startswith(C["clippedpage"]))} stand on the clipped column {next(iter(C["clipped"]))}: not plate-checkable, supplied from another transcription, and not counted as plate reads)' if C.get('clipped') and C.get('clippedpage') else '') + '. '
+                    + (f' (of them {sum(1 for r in ic if r["verdict"] == "?" and r["tag"].startswith(tuple(C["clippedpage"]) if isinstance(C["clippedpage"], list) else C["clippedpage"]))} stand on the clipped {"columns " + " and ".join(C["clipped"]) if isinstance(C["clippedpage"], list) else "column " + next(iter(C["clipped"]))}: not plate-checkable, supplied from another transcription, and not counted as plate reads)' if C.get('clipped') and C.get('clippedpage') else '') + '. '
                     'No misprint is marked `[sic:]` in the English: that mark claims a defect in Migne\'s page and waits on a full-page reading of each column. '
                     f'The {cnt["M"]} print-error rows:\n\n')
             o.write('| page.line | printed | read as | note |\n|---|---|---|---|\n')

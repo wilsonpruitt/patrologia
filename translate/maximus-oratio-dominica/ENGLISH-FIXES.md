@@ -36,3 +36,10 @@ Do not name the editor (say «the editor», «Migne prints»). Sigla are quoted,
 12. **p0444.36**: before περὶ the plate shows a note key «…)·», not «Κυρίῳ·» (line opening clipped). Check the English of that sentence and its note: the reconstruction «Κυρίῳ» came from the witness; say so.
 13. Scholia (od-006): the keys after the numerals are **sources**: αʹ Fr. · βʹ — · γʹ Ven. et Fr. · δʹ Fr. · εʹ Fr. · ϛʹ Fr. · ζʹ Fr. · ηʹ —. Add ONE T note at the heading `SCHOLIA`: «After each numeral Migne prints the source
     of the scholion: "Fr." (1, 4–7), "Ven. et Fr." (3); 2 and 8 have none.» Nothing in the scholia's English changes.
+
+## D. The editor's lettered and asterisk notes (now read: `notes/result-1.jsonl`, `result-2.jsonl`, series `lettered` / `asterisk`)
+14. Read EVERY lettered and asterisk note in both result files. Where one bears on a word the translators flagged or a T note discusses (a variant, a misprint, a conjecture, the sense of a phrase), make the
+    English and the T note agree with what the editor says, quoting him («the editor notes: …», his Latin translated). Known: **(l) p0446 «Τὴν παγίαν καὶ ἀμετάθετον»** (the Catena's παναγίαν and εὐτερψίαν are wrong:
+    our text's παγίαν and ἀτρεψίαν stand) — check od-003's notes on that sentence; **(m) p0450 «Χαροποιοῦ διαθέσεως»** (another Reg. codex χάριτι; Venet. and Fr. χαρτῆς, a misread abbreviation) — od-004.
+    Do NOT add a note for every editorial note: they are placed on the page separately at the build. Only correct the English or an existing T note that their content contradicts, or add a T note where a note settles a crux.
+15. Report every lettered/asterisk note you read and whether it changed anything.

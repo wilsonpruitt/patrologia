@@ -1,0 +1,99 @@
+{
+  "workKey": "maximus-confessor-expositio-orationis-dominicae",
+  "series": "pg",
+  "volume": 90,
+  "title": "Expositio orationis dominicae",
+  "titleEn": "On the Lord's Prayer",
+  "authors": [
+    "Maximus the Confessor"
+  ],
+  "citRange": "PG 90, 872–909",
+  "chunkCount": 6,
+  "greekSource": "ours-kraken",
+  "builtBy": "scripts/kt-to-site.py (kt method: translated before site chunking; cuts are the translators')",
+  "chunks": [
+    {
+      "chunk": 1,
+      "file": "0001.md",
+      "source": "od-001",
+      "colFirst": "0872",
+      "colLast": "0877",
+      "words": 1092,
+      "pdfPages": [
+        439,
+        440,
+        441,
+        442
+      ]
+    },
+    {
+      "chunk": 2,
+      "file": "0002.md",
+      "source": "od-002",
+      "colFirst": "0880",
+      "colLast": "0884",
+      "words": 948,
+      "pdfPages": [
+        443,
+        444,
+        445
+      ]
+    },
+    {
+      "chunk": 3,
+      "file": "0003.md",
+      "source": "od-003",
+      "colFirst": "0885",
+      "colLast": "0889",
+      "words": 1157,
+      "pdfPages": [
+        446,
+        447,
+        448
+      ]
+    },
+    {
+      "chunk": 4,
+      "file": "0004.md",
+      "source": "od-004",
+      "colFirst": "0892",
+      "colLast": "0896",
+      "words": 1111,
+      "pdfPages": [
+        449,
+        450,
+        451
+      ]
+    },
+    {
+      "chunk": 5,
+      "file": "0005.md",
+      "source": "od-005",
+      "colFirst": "0897",
+      "colLast": "0901",
+      "words": 1107,
+      "pdfPages": [
+        452,
+        453,
+        454
+      ]
+    },
+    {
+      "chunk": 6,
+      "file": "0006.md",
+      "source": "od-006",
+      "colFirst": "0904",
+      "colLast": "0909",
+      "words": 1330,
+      "pdfPages": [
+        455,
+        456,
+        457,
+        458
+      ]
+    }
+  ],
+  "colFirst": "0872",
+  "colLast": "0909",
+  "words": 6745
+}

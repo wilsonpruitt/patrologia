@@ -20826,6 +20826,210 @@
         "found": "image check 2026-11-23 (IMAGE-CHECK.tsv): every reading flagged on this page was looked up at the plate; the page's print-error rows (PRINT-ERRORS.tsv) were read there; the page was not read through"
       }
     ]
+  },
+  "maximus-confessor-expositio-orationis-dominicae": {
+    "series": "pg",
+    "volume": 90,
+    "scan": "raw/pg-pdf/090.pdf (archive.org patrologicursus55migngoog, PG 90), Kraken pages rendered to raw/kraken/maximus-oratio-dominica/pages/",
+    "page_map": "data/pg-column-maps/pg090.json (corner numbers read on the plate: p440 = 873/874, p450 = 893/894, p458 = 909/910; col = 2×page − 7 in this stretch)",
+    "note": "Greek = our Kraken read, rule pass, every flagged reading looked up at the plate in the image check. No [sic:]/[var:] marker is placed: the print-error rows are listed on the cruces page. The pages recorded here carry print-error rows (or were read by the coordinator); each was read at the plate, the page was not read through. The `?` readings stay as printed (92 on the clipped cols. 877 and 881 by ruling; the rest blotted type or breathings on a 1-bit scan, no second scan).",
+    "reads": [
+      {
+        "page": 439,
+        "cols": [
+          "0871",
+          "0872"
+        ],
+        "from": "0871",
+        "to": "0872",
+        "depth": "read",
+        "date": "2026-11-28",
+        "corners_checked": false,
+        "found": "coordinator plate read 2026-11-28"
+      },
+      {
+        "page": 440,
+        "cols": [
+          "0873",
+          "0874"
+        ],
+        "from": "0873",
+        "to": "0874",
+        "depth": "read",
+        "date": "2026-11-28",
+        "corners_checked": false,
+        "found": "image check 2026-11-28 (IMAGE-CHECK.tsv): every reading flagged on this page was looked up at the plate; the page's print-error rows (PRINT-ERRORS.tsv) were read there; the page was not read through"
+      },
+      {
+        "page": 442,
+        "cols": [
+          "0877",
+          "0878"
+        ],
+        "from": "0877",
+        "to": "0878",
+        "depth": "read",
+        "date": "2026-11-28",
+        "corners_checked": false,
+        "found": "coordinator plate read 2026-11-28"
+      },
+      {
+        "page": 444,
+        "cols": [
+          "0881",
+          "0882"
+        ],
+        "from": "0881",
+        "to": "0882",
+        "depth": "read",
+        "date": "2026-11-28",
+        "corners_checked": false,
+        "found": "coordinator plate read 2026-11-28"
+      },
+      {
+        "page": 445,
+        "cols": [
+          "0883",
+          "0884"
+        ],
+        "from": "0883",
+        "to": "0884",
+        "depth": "read",
+        "date": "2026-11-28",
+        "corners_checked": false,
+        "found": "image check 2026-11-28 (IMAGE-CHECK.tsv): every reading flagged on this page was looked up at the plate; the page's print-error rows (PRINT-ERRORS.tsv) were read there; the page was not read through"
+      },
+      {
+        "page": 446,
+        "cols": [
+          "0885",
+          "0886"
+        ],
+        "from": "0885",
+        "to": "0886",
+        "depth": "read",
+        "date": "2026-11-28",
+        "corners_checked": false,
+        "found": "coordinator plate read 2026-11-28; image check 2026-11-28 (IMAGE-CHECK.tsv): every reading flagged on this page was looked up at the plate; the page's print-error rows (PRINT-ERRORS.tsv) were read there; the page was not read through"
+      },
+      {
+        "page": 447,
+        "cols": [
+          "0887",
+          "0888"
+        ],
+        "from": "0887",
+        "to": "0888",
+        "depth": "read",
+        "date": "2026-11-28",
+        "corners_checked": false,
+        "found": "image check 2026-11-28 (IMAGE-CHECK.tsv): every reading flagged on this page was looked up at the plate; the page's print-error rows (PRINT-ERRORS.tsv) were read there; the page was not read through"
+      },
+      {
+        "page": 448,
+        "cols": [
+          "0889",
+          "0890"
+        ],
+        "from": "0889",
+        "to": "0890",
+        "depth": "read",
+        "date": "2026-11-28",
+        "corners_checked": false,
+        "found": "image check 2026-11-28 (IMAGE-CHECK.tsv): every reading flagged on this page was looked up at the plate; the page's print-error rows (PRINT-ERRORS.tsv) were read there; the page was not read through"
+      },
+      {
+        "page": 449,
+        "cols": [
+          "0891",
+          "0892"
+        ],
+        "from": "0891",
+        "to": "0892",
+        "depth": "read",
+        "date": "2026-11-28",
+        "corners_checked": false,
+        "found": "image check 2026-11-28 (IMAGE-CHECK.tsv): every reading flagged on this page was looked up at the plate; the page's print-error rows (PRINT-ERRORS.tsv) were read there; the page was not read through"
+      },
+      {
+        "page": 450,
+        "cols": [
+          "0893",
+          "0894"
+        ],
+        "from": "0893",
+        "to": "0894",
+        "depth": "read",
+        "date": "2026-11-28",
+        "corners_checked": false,
+        "found": "coordinator plate read 2026-11-28"
+      },
+      {
+        "page": 452,
+        "cols": [
+          "0897",
+          "0898"
+        ],
+        "from": "0897",
+        "to": "0898",
+        "depth": "read",
+        "date": "2026-11-28",
+        "corners_checked": false,
+        "found": "image check 2026-11-28 (IMAGE-CHECK.tsv): every reading flagged on this page was looked up at the plate; the page's print-error rows (PRINT-ERRORS.tsv) were read there; the page was not read through"
+      },
+      {
+        "page": 454,
+        "cols": [
+          "0901",
+          "0902"
+        ],
+        "from": "0901",
+        "to": "0902",
+        "depth": "read",
+        "date": "2026-11-28",
+        "corners_checked": false,
+        "found": "image check 2026-11-28 (IMAGE-CHECK.tsv): every reading flagged on this page was looked up at the plate; the page's print-error rows (PRINT-ERRORS.tsv) were read there; the page was not read through"
+      },
+      {
+        "page": 455,
+        "cols": [
+          "0903",
+          "0904"
+        ],
+        "from": "0903",
+        "to": "0904",
+        "depth": "read",
+        "date": "2026-11-28",
+        "corners_checked": false,
+        "found": "image check 2026-11-28 (IMAGE-CHECK.tsv): every reading flagged on this page was looked up at the plate; the page's print-error rows (PRINT-ERRORS.tsv) were read there; the page was not read through"
+      },
+      {
+        "page": 457,
+        "cols": [
+          "0907",
+          "0908"
+        ],
+        "from": "0907",
+        "to": "0908",
+        "depth": "read",
+        "date": "2026-11-28",
+        "corners_checked": false,
+        "found": "image check 2026-11-28 (IMAGE-CHECK.tsv): every reading flagged on this page was looked up at the plate; the page's print-error rows (PRINT-ERRORS.tsv) were read there; the page was not read through"
+      },
+      {
+        "page": 458,
+        "cols": [
+          "0909",
+          "0910"
+        ],
+        "from": "0909",
+        "to": "0910",
+        "depth": "read",
+        "date": "2026-11-28",
+        "corners_checked": false,
+        "found": "coordinator plate read 2026-11-28; image check 2026-11-28 (IMAGE-CHECK.tsv): every reading flagged on this page was looked up at the plate; the page's print-error rows (PRINT-ERRORS.tsv) were read there; the page was not read through"
+      }
+    ]
   }
  }
 }
