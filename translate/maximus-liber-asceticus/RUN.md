@@ -63,3 +63,8 @@ Opus image readers, Sonnet sweep / apparatus / build. English exists: Sherwood (
   ⚠ It wrote p0459/p0460 after those images had dropped from its context → **coordinator re-read both page feet at the plate: notes 1–3 and 4–12 match exactly.**
   **p0460.25: Migne brackets a whole stretch with no siglum «[πάσας τὰς ἐντολὰς, τοσαύτας γε οὔσας, ποιεῖν; Ἔφη ὁ γέρων· … Καὶ τίς δύναται]»** (a doubled/suspect passage?) → fixer: check la-001's English + T note.
   Reader 2 (pp. 467–472, 483–484) LAUNCHED (told to write each page at once).
+- ✅ Apparatus reader 2 (pp. 467–472, 483–484, ≈0.28M): 58 numbered (44–99, then «1», «2» on p0484 — Migne's count wraps at 100), 2 lettered ((b) p0467, (c) p0468 in full), 12 bracket-inline; 4 markers illegible; 73 lines.
+  **Coordinator: note (c) matches the p0468 plate (read earlier) word for word — the editor KEEPS ῥάβδον against Nobilius's πατρός («bene autem in lectione, quam sequor»).**
+- ✅ Apparatus reader 3 (pp. 485–492, ≈0.33M): 57 numbered (3–11 on p0485, six keys blobbed; then 12–59), 10 bracket-inline, **1 asterisk: the Photius title note «Ad superiorem librum Asceticum, et sequentia capita de charitate.»** (no codex named); 76 lines.
+  **Coordinator plate check p-0489 foot: notes 39–46 match** (incl. Migne's «III Cor. vii, 8»; 44 «Psal. xlix, 14, 15»: the reader's [...] is legible as 14 at the plate — build: use «14»).
+- **Apparatus total ≈0.80M, 0 unread pages.** ENGLISH-FIXES.md (18 rows). Opus fixer LAUNCHED. BUILD.md written.
