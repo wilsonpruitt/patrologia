@@ -1,0 +1,103 @@
+{
+  "workKey": "maximus-confessor-liber-asceticus",
+  "series": "pg",
+  "volume": 90,
+  "title": "Liber asceticus",
+  "titleEn": "The Ascetic Discourse",
+  "authors": [
+    "Maximus the Confessor"
+  ],
+  "citRange": "PG 90, 911–956",
+  "chunkCount": 6,
+  "greekSource": "ours-kraken",
+  "builtBy": "scripts/kt-to-site.py (kt method: translated before site chunking; cuts are the translators')",
+  "chunks": [
+    {
+      "chunk": 1,
+      "file": "0001.md",
+      "source": "la-001",
+      "colFirst": "0912",
+      "colLast": "0917",
+      "words": 1447,
+      "pdfPages": [
+        459,
+        460,
+        461,
+        462
+      ]
+    },
+    {
+      "chunk": 2,
+      "file": "0002.md",
+      "source": "la-002",
+      "colFirst": "0920",
+      "colLast": "0925",
+      "words": 1602,
+      "pdfPages": [
+        463,
+        464,
+        465,
+        466
+      ]
+    },
+    {
+      "chunk": 3,
+      "file": "0003.md",
+      "source": "la-003",
+      "colFirst": "0928",
+      "colLast": "0933",
+      "words": 1519,
+      "pdfPages": [
+        467,
+        468,
+        469,
+        470
+      ]
+    },
+    {
+      "chunk": 4,
+      "file": "0004.md",
+      "source": "la-004",
+      "colFirst": "0936",
+      "colLast": "0940",
+      "words": 1174,
+      "pdfPages": [
+        471,
+        472,
+        483
+      ]
+    },
+    {
+      "chunk": 5,
+      "file": "0005.md",
+      "source": "la-005",
+      "colFirst": "0941",
+      "colLast": "0948",
+      "words": 1674,
+      "pdfPages": [
+        484,
+        485,
+        486,
+        487
+      ]
+    },
+    {
+      "chunk": 6,
+      "file": "0006.md",
+      "source": "la-006",
+      "colFirst": "0949",
+      "colLast": "0957",
+      "words": 1721,
+      "pdfPages": [
+        488,
+        489,
+        490,
+        491,
+        492
+      ]
+    }
+  ],
+  "colFirst": "0912",
+  "colLast": "0957",
+  "words": 9137
+}

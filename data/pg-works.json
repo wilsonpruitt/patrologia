@@ -642,6 +642,23 @@
   "translated": "2026-11-28"
  },
  {
+  "key": "maximus-confessor-liber-asceticus",
+  "series": "pg",
+  "volume": 90,
+  "author": "Maximus the Confessor",
+  "authorNote": "Monk and theologian (c. 580-662), the chief opponent of Monothelitism; Migne prints his Ascetic Discourse, a dialogue between a brother and an old man, in Greek with a Latin version facing, followed by Photius's notice of it from the Bibliotheca.",
+  "title": "Liber asceticus",
+  "titleEn": "The Ascetic Discourse",
+  "citRange": "PG 90, 911–956",
+  "status": "TRANSLATED 2026-11-28 (kt method, Opus; image-checked; apparatus; LOCAL BUILD, not shipped)",
+  "greekSource": "ours-kraken",
+  "slug": "liber-asceticus",
+  "translationStatus": "exists",
+  "translationStatusNote": "English translations exist: Polycarp Sherwood, St. Maximus the Confessor: The Ascetic Life; The Four Centuries on Charity (Ancient Christian Writers 21, Newman Press, 1955); George C. Berthold, Maximus Confessor: Selected Writings (Paulist Press, Classics of Western Spirituality, 1985). Ships the WEAK claim 'New English translation' (never 'First'). Do NOT set 'none'.",
+  "ktRecord": "translate/maximus-liber-asceticus/ (RUN.md, BUILD.md, GLOSSARY.md, CARD.md, verify/, notes/)",
+  "translated": "2026-11-28"
+ },
+ {
   "key": "maximus-confessor-ad-theopemptum",
   "series": "pg",
   "volume": 90,

@@ -1,0 +1,2232 @@
+{
+  "generated": "scripts/index-work-pg.mjs",
+  "workKey": "maximus-confessor-liber-asceticus",
+  "slug": "liber-asceticus",
+  "series": "pg",
+  "volume": 90,
+  "title": "Liber asceticus",
+  "titleEn": "The Ascetic Discourse",
+  "authors": [
+    "Maximus the Confessor"
+  ],
+  "citRange": "PG 90, 911–956",
+  "colFirst": 912,
+  "colLast": 957,
+  "counts": {
+    "scripture": 132,
+    "fontes": 0,
+    "unparsed": 2,
+    "bands": 92
+  },
+  "columns": [
+    {
+      "col": 912,
+      "grc": "ΤΟΥ ΕΝ ΑΓΙΟΙΣ ΠΑΤΡΟΣ ΗΜΩΝ ΜΑΞΙΜΟΥ ΤΟΥ ΟΜΟΛΟΓΗΤΟΥ ΛΟΓΟΣ ΑΣΚΗΤΙΚΟΣ",
+      "en": "*Of our father among the saints, Maximus the Confessor.* THE"
+    },
+    {
+      "col": 913,
+      "grc": "[b: A] ὑπὲρ τῆς ἑαυτῶν σωτηρίας φυλάξαι τὰς ἐντολὰς αὐτοῦ.",
+      "en": "to keep his commandments. This was the aim of the"
+    },
+    {
+      "col": 916,
+      "grc": "[b: A] ἐπ᾿ αὐτόν. Καὶ μετ᾿ ὀλίγα· Ἐπὶ ἀσπίδα καὶ",
+      "en": "*in him.* [n: Psal. xc, 1, 2.] And after a"
+    },
+    {
+      "col": 917,
+      "grc": "[b: A] τῆς ἀγάπης· κἰ αὐτῶν ἀντεχόμενοι, τοῖς ἀνθρώποις μαχόμεθα·",
+      "en": "of love; and clinging to them we fight with men;"
+    },
+    {
+      "col": 920,
+      "grc": "[b: A] Καὶ ἀπεκρίθη ὁ γέρων· Ἀδύνατόν τινα ἀγαπῆσαι τὸν",
+      "en": "And the old man answered: \"It is impossible for anyone"
+    },
+    {
+      "col": 921,
+      "grc": "[b: A] παραβάτην τῆς ἐντολῆς τῆς εἰς τὸν πλησίον ἀγάπης",
+      "en": "having shown him a transgressor of the commandment of love"
+    },
+    {
+      "col": 924,
+      "grc": "[b: A] ιεʹ. Καὶ ταύτην μὲν τὴν πάλην, πρὸς τοὺς",
+      "en": "15. \"And this wrestling he wrestled against the demons who"
+    },
+    {
+      "col": 925,
+      "grc": "[b: A] λέγει ὁ ἀδελφόθεος Ἰάκωβος ἐν ταῖς Καθολικαῖς· Υποτάγητε",
+      "en": "James, the brother of God, says in the Catholic Epistles:"
+    },
+    {
+      "col": 928,
+      "grc": "[b: A] των, καὶ αὐτῷ αὐτὸν παρίστησι γυμνὸν τῷ Θεῷ.",
+      "en": "… and presents it naked to God himself. These three"
+    },
+    {
+      "col": 929,
+      "grc": "[b: A] τοῖς ἀνθρώποις θυμομαχεῖ· ποτὲ δὲ, εἰς τὸν Θεὸν",
+      "en": "he fights in anger with men, at another he blasphemes"
+    },
+    {
+      "col": 932,
+      "grc": "[b: A] Ἀπόστολος καὶ ἔψαλλεν καὶ ἀνεγίνωσκε καὶ διηκόνει, καὶ",
+      "en": "both sang psalms and read and served, and prayed unceasingly."
+    },
+    {
+      "col": 933,
+      "grc": "[b: A] καὶ οὐκ ἀκούουσιν. Ἐμὲ οὐ φοβηθήσεσθε, λέγει Κύριος;",
+      "en": "*do not hear. Will you not fear me, says the"
+    },
+    {
+      "col": 936,
+      "grc": "[b: A] ρῶν Ἱερεμίας, ἔλεγεν· Ἐπικατάρατος ὁ ποιῶν τὰ ἔργα",
+      "en": "Jeremiah said: *Cursed is he who does the works of"
+    },
+    {
+      "col": 937,
+      "grc": "[b: A] ὑπὸ τὰ χείλη αὐτῶν ὧ́ν τὸ στόμα ἀρᾶς",
+      "en": "*is under their lips; whose mouth is full of cursing"
+    },
+    {
+      "col": 940,
+      "grc": "[b: A] γεγεννημένον. ὅμοιον τοῦ γεγεννηκότος ἐστί. Δηλοῖ δὲ καὶ",
+      "en": "begotten of someone is like the one who begot it."
+    },
+    {
+      "col": 941,
+      "grc": "[b: A] Σιὼν ὡς σκηνὴ ἐν ἀμπελῶνι, καὶ ὡς ὀπωροφυλάκιον",
+      "en": "*of Zion as a tent in a vineyard, and as"
+    },
+    {
+      "col": 944,
+      "grc": "[b: A] Ἡ οὐχὶ καὶ ἡμεῖς δεσμοῦμεν φορτία βαρέα καὶ",
+      "en": "Or do we not also bind heavy burdens, hard to"
+    },
+    {
+      "col": 945,
+      "grc": "[b: A] διὰ τὸ ἔλεος τοῦ ἁγίου σου Πνεύματος. Μὴ",
+      "en": "for the mercy of thy Holy Spirit. *Remember not our"
+    },
+    {
+      "col": 948,
+      "grc": "[b: A] ὑπεναντίους· καὶ φοβερὸν ἔσται τὸ ὄνομά σου τοῖς",
+      "en": "*the adversaries; and thy name shall be fearful among the"
+    },
+    {
+      "col": 949,
+      "grc": "[b: A] στραφῇς καὶ στενάξῃς, τότε σωθήσῃ. Καὶ πάλιν· Μὴ",
+      "en": "*turnest back and groanest, then thou shalt be saved.* And"
+    },
+    {
+      "col": 952,
+      "grc": "[b: A] μαʹ. Ἐγνωκότες οὖν τὸν τοῦ Κυρίου φόβον, τήν",
+      "en": "41. \"Having come to know, then, the fear of the"
+    },
+    {
+      "col": 953,
+      "grc": "[b: A] καρδίας ἡμῶν, καὶ διαλύειν πᾶσαν στραγγαλιὰν βιαίων συναλλαγμάτων",
+      "en": "our heart, and in undoing every strangle of the violent"
+    },
+    {
+      "col": 956,
+      "grc": "[b: A] πρὸς ὑμᾶς ἐν ἐνδύμασι προβάτων· ἔσωθεν δὲ, εἰσὶ",
+      "en": "*to you in sheep's clothing, but inwardly are ravening wolves.*"
+    },
+    {
+      "col": 957,
+      "grc": "[b: A] Μάλιστα δὲ Ἀγάπης, κατὰ τὴν γνῶσιν καὶ τὴν",
+      "en": "And above all, of Love it gives many starting-points for"
+    }
+  ],
+  "heads": [],
+  "scripture": [
+    {
+      "refKey": "Isa.9.2",
+      "refDisplay": "Isa. ix, 2; Matth. iv, 16.",
+      "column": "912",
+      "chunk": 1,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c"
+      ]
+    },
+    {
+      "refKey": "Matt.4.16",
+      "refDisplay": "Isa. ix, 2; Matth. iv, 16.",
+      "column": "912",
+      "chunk": 1,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c"
+      ]
+    },
+    {
+      "refKey": "Heb.2.14",
+      "refDisplay": "Hebr. ii, 14.",
+      "column": "912",
+      "chunk": 1,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c"
+      ]
+    },
+    {
+      "refKey": "1Cor.15.24",
+      "refDisplay": "I Cor. xv, 24",
+      "column": "912",
+      "chunk": 1,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c"
+      ]
+    },
+    {
+      "refKey": "Matt.28.19-Matt.28.20",
+      "refDisplay": "Matth. xxviii, 19, 20.",
+      "column": "913",
+      "chunk": 1,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Ps.118.129",
+      "refDisplay": "Psal. cxviii, 129.",
+      "column": "913",
+      "chunk": 1,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Luke.10.19",
+      "refDisplay": "Luc. x, 19.",
+      "column": "913",
+      "chunk": 1,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Rom.8.1",
+      "refDisplay": "Rom. viii, 1.",
+      "column": "913",
+      "chunk": 1,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Gal.5.24",
+      "refDisplay": "Galat. v, 24.",
+      "column": "913",
+      "chunk": 1,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Gal.6.14",
+      "refDisplay": "Galat. vi, 14.",
+      "column": "913",
+      "chunk": 1,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Ps.90.1-Ps.90.2",
+      "refDisplay": "Psal. xc, 1, 2.",
+      "column": "916",
+      "chunk": 1,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Ps.90.11-Ps.90.13",
+      "refDisplay": "Psal. xc, 11-13.",
+      "column": "916",
+      "chunk": 1,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Matt.10.37",
+      "refDisplay": "Matth. x, 37.",
+      "column": "916",
+      "chunk": 1,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Luke.14.33-Luke.14.34",
+      "refDisplay": "Luc. xiv, 33, 34.",
+      "column": "916",
+      "chunk": 1,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Matt.6.24",
+      "refDisplay": "Matth. vi, 24.",
+      "column": "916",
+      "chunk": 1,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Luke.16.13",
+      "refDisplay": "Luc. xvi, 13.",
+      "column": "916",
+      "chunk": 1,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Gen.1.31",
+      "refDisplay": "Gen. i, 31.",
+      "column": "916",
+      "chunk": 1,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "John.14.15",
+      "refDisplay": "Joan. xiv, 15.",
+      "column": "917",
+      "chunk": 1,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Rom.13.10",
+      "refDisplay": "Rom. xiii, 10.",
+      "column": "917",
+      "chunk": 1,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Matt.5.44",
+      "refDisplay": "Matth. v, 44; Luc. vi, 27.",
+      "column": "917",
+      "chunk": 1,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Luke.6.27",
+      "refDisplay": "Matth. v, 44; Luc. vi, 27.",
+      "column": "917",
+      "chunk": 1,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Gal.4.4",
+      "refDisplay": "Galat. iv, 4.",
+      "column": "920",
+      "chunk": 2,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Phil.2.5",
+      "refDisplay": "Philipp. ii, 5.",
+      "column": "921",
+      "chunk": 2,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "2Cor.13.4",
+      "refDisplay": "II Cor. xiii, 4.",
+      "column": "921",
+      "chunk": 2,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Heb.2.14",
+      "refDisplay": "Hebr. ii, 14.",
+      "column": "921",
+      "chunk": 2,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "2Cor.12.9",
+      "refDisplay": "II Cor. xii, 9.",
+      "column": "921",
+      "chunk": 2,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Eph.6.12",
+      "refDisplay": "Ephes. vi, 12.",
+      "column": "921",
+      "chunk": 2,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "1Cor.9.26-1Cor.9.27",
+      "refDisplay": "I Cor. ix, 26, 27.",
+      "column": "921",
+      "chunk": 2,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "1Cor.4.11",
+      "refDisplay": "I Cor. iv, 11.",
+      "column": "921",
+      "chunk": 2,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "2Cor.11.27",
+      "refDisplay": "II Cor. xi, 27.",
+      "column": "921",
+      "chunk": 2,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "1Cor.4.12-1Cor.4.13",
+      "refDisplay": "I Cor. iv, 12, 13.",
+      "column": "924",
+      "chunk": 2,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Rom.12.21",
+      "refDisplay": "Rom. xii, 21.",
+      "column": "924",
+      "chunk": 2,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Luke.23.34",
+      "refDisplay": "Luc. xxiii, 34.",
+      "column": "924",
+      "chunk": 2,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Jas.4.7",
+      "refDisplay": "Jac. iv, 7.",
+      "column": "925",
+      "chunk": 2,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "1Pet.5.8",
+      "refDisplay": "I Petr. v, 8.",
+      "column": "925",
+      "chunk": 2,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Matt.26.41",
+      "refDisplay": "Matth. xxvi, 41.",
+      "column": "925",
+      "chunk": 2,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Eccl.10.4",
+      "refDisplay": "Eccle. x, 4.",
+      "column": "925",
+      "chunk": 2,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "2Cor.10.3-2Cor.10.6",
+      "refDisplay": "II Cor. x, 3-6.",
+      "column": "925",
+      "chunk": 2,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "2Sam.16.10",
+      "refDisplay": "II Reg. xvi, 10.",
+      "column": "928",
+      "chunk": 3,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Job.2.10",
+      "refDisplay": "Job. ii, 10.",
+      "column": "928",
+      "chunk": 3,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "1Thess.5.17",
+      "refDisplay": "I Thess. v, 17.",
+      "column": "929",
+      "chunk": 3,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Rom.8.35",
+      "refDisplay": "Rom. viii, 35.",
+      "column": "932",
+      "chunk": 3,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Rom.8.35",
+      "refDisplay": "ibid. 38.",
+      "antecedent": "Rom. viii, 35.",
+      "antecedentColumn": "932",
+      "ibidResolved": true,
+      "column": "932",
+      "chunk": 3,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "2Cor.4.10-2Cor.4.11",
+      "refDisplay": "II Cor. iv, 10, 11.",
+      "column": "932",
+      "chunk": 3,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "2Cor.12.9",
+      "refDisplay": "II Cor. xii, 9.",
+      "column": "932",
+      "chunk": 3,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "2Cor.12.9",
+      "refDisplay": "ibid. 10.",
+      "antecedent": "II Cor. xii, 9.",
+      "antecedentColumn": "932",
+      "ibidResolved": true,
+      "column": "932",
+      "chunk": 3,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Deut.32.22-Deut.32.25",
+      "refDisplay": "Deut. xxxii, 22, 25.",
+      "column": "932",
+      "chunk": 3,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Deut.32.22-Deut.32.25",
+      "refDisplay": "ibid. 41.",
+      "antecedent": "Deut. xxxii, 22, 25.",
+      "antecedentColumn": "932",
+      "ibidResolved": true,
+      "column": "932",
+      "chunk": 3,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Isa.33.14",
+      "refDisplay": "Isa. xxxiii, 14.",
+      "column": "932",
+      "chunk": 3,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Isa.50.11",
+      "refDisplay": "Isa. l, 11.",
+      "column": "932",
+      "chunk": 3,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Isa.66.24",
+      "refDisplay": "Isa. lxvi, 24.",
+      "column": "932",
+      "chunk": 3,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Jer.13.16",
+      "refDisplay": "Jerem. xiii, 16.",
+      "column": "932",
+      "chunk": 3,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Jer.5.21-Jer.5.22",
+      "refDisplay": "Jerem. v, 21, 22.",
+      "column": "933",
+      "chunk": 3,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Jer.2.19-Jer.2.21",
+      "refDisplay": "Jerem. ii, 19-21.",
+      "column": "933",
+      "chunk": 3,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Jer.15.17",
+      "refDisplay": "Jerem. xv, 17.",
+      "column": "933",
+      "chunk": 3,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Ezek.7.4-Ezek.7.9",
+      "refDisplay": "Ezech. vii, 4, 9.",
+      "column": "933",
+      "chunk": 3,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Dan.7.9-Dan.7.10",
+      "refDisplay": "Dan. vii, 9, 10",
+      "column": "933",
+      "chunk": 3,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Dan.7.9-Dan.7.10",
+      "refDisplay": "ibid. 12-15.",
+      "antecedent": "Dan. vii, 9, 10",
+      "antecedentColumn": "933",
+      "ibidResolved": true,
+      "column": "933",
+      "chunk": 3,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Ps.61.12-Ps.61.13",
+      "refDisplay": "Psal. lxi, 12, 13.",
+      "column": "933",
+      "chunk": 3,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "2Cor.5.10",
+      "refDisplay": "II Cor. v, 10; Rom. xiv, 10.",
+      "column": "933",
+      "chunk": 3,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Rom.14.10",
+      "refDisplay": "II Cor. v, 10; Rom. xiv, 10.",
+      "column": "933",
+      "chunk": 3,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Jer.48.10",
+      "refDisplay": "Jerem. xlviii, 10.",
+      "column": "936",
+      "chunk": 4,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Matt.25.41",
+      "refDisplay": "Matth. xxv, 41.",
+      "column": "936",
+      "chunk": 4,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Matt.25.41",
+      "refDisplay": "ibid. 20.",
+      "antecedent": "Matth. xxv, 41.",
+      "antecedentColumn": "936",
+      "ibidResolved": true,
+      "column": "936",
+      "chunk": 4,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Deut.32.15",
+      "refDisplay": "Deut. xxxii, 15.",
+      "column": "936",
+      "chunk": 4,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Mic.7.2",
+      "refDisplay": "Mich. vii, 2.",
+      "column": "936",
+      "chunk": 4,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Ps.11.2",
+      "refDisplay": "Psal. xi, 2.",
+      "column": "936",
+      "chunk": 4,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Ps.13.3",
+      "refDisplay": "Psal. xiii, 3; Rom. iii, 12-18.",
+      "column": "937",
+      "chunk": 4,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Rom.3.12-Rom.3.18",
+      "refDisplay": "Psal. xiii, 3; Rom. iii, 12-18.",
+      "column": "937",
+      "chunk": 4,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "2Tim.3.1-2Tim.3.4",
+      "refDisplay": "II Tim. iii, 1-4.",
+      "column": "937",
+      "chunk": 4,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "John.8.41",
+      "refDisplay": "Joan. viii, 41.",
+      "column": "937",
+      "chunk": 4,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "John.8.41",
+      "refDisplay": "ibid. 44.",
+      "antecedent": "Joan. viii, 41.",
+      "antecedentColumn": "937",
+      "ibidResolved": true,
+      "column": "937",
+      "chunk": 4,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Gal.5.22",
+      "refDisplay": "Galat. v, 22",
+      "column": "937",
+      "chunk": 4,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "John.3.6",
+      "refDisplay": "Joan. iii, 6.",
+      "column": "940",
+      "chunk": 4,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Gen.6.3",
+      "refDisplay": "Gen. vi, 3.",
+      "column": "940",
+      "chunk": 4,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Jas.2.19",
+      "refDisplay": "Jac. ii, 19.",
+      "column": "940",
+      "chunk": 4,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Gal.2.20",
+      "refDisplay": "Galat. ii, 20.",
+      "column": "940",
+      "chunk": 4,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Matt.5.44",
+      "refDisplay": "Matth. v, 44.",
+      "column": "940",
+      "chunk": 4,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Matt.21.13",
+      "refDisplay": "Matth. xxi, 13; Joan. ii, 16.",
+      "column": "940",
+      "chunk": 4,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "John.2.16",
+      "refDisplay": "Matth. xxi, 13; Joan. ii, 16.",
+      "column": "940",
+      "chunk": 4,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "1Pet.2.9",
+      "refDisplay": "I Petr. ii, 9.",
+      "column": "940",
+      "chunk": 4,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Isa.1.4",
+      "refDisplay": "Isa. i, 4.",
+      "column": "940",
+      "chunk": 4,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Isa.1.5-Isa.1.6",
+      "refDisplay": "Isa. i, 5, 6.",
+      "column": "940",
+      "chunk": 4,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Isa.1.8",
+      "refDisplay": "Isa. i, 8.",
+      "column": "940",
+      "chunk": 4,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Rom.1.28-Rom.1.32",
+      "refDisplay": "Rom. i, 28-32.",
+      "column": "941",
+      "chunk": 5,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Rom.1.28-Rom.1.32",
+      "refDisplay": "ibid. 18.",
+      "antecedent": "Rom. i, 28-32.",
+      "antecedentColumn": "941",
+      "ibidResolved": true,
+      "column": "941",
+      "chunk": 5,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Matt.23.37-Matt.23.38",
+      "refDisplay": "Matth. xxiii, 37, 38.",
+      "column": "941",
+      "chunk": 5,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Isa.1.10-Isa.1.15",
+      "refDisplay": "Isa. i, 10-15.",
+      "column": "941",
+      "chunk": 5,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "1John.3.15",
+      "refDisplay": "I Joan. iii, 15.",
+      "column": "941",
+      "chunk": 5,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Isa.29.13",
+      "refDisplay": "Isa. xxix, 13; Matth. xv, 8.",
+      "column": "941",
+      "chunk": 5,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Matt.15.8",
+      "refDisplay": "Isa. xxix, 13; Matth. xv, 8.",
+      "column": "941",
+      "chunk": 5,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Matt.23.3-Matt.23.32",
+      "refDisplay": "Matth. xxiii, 3-32; Luc. xi, 39, 52.",
+      "column": "944",
+      "chunk": 5,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Luke.11.39-Luke.11.52",
+      "refDisplay": "Matth. xxiii, 3-32; Luc. xi, 39, 52.",
+      "column": "944",
+      "chunk": 5,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "1Thess.5.5",
+      "refDisplay": "I Thess. v, 5.",
+      "column": "944",
+      "chunk": 5,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Ps.80.7",
+      "refDisplay": "Psal. lxxx, 7.",
+      "column": "944",
+      "chunk": 5,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Dan.3.31",
+      "openEnded": true,
+      "refDisplay": "Dan. iii, 31 seqq.",
+      "column": "944",
+      "chunk": 5,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Heb.10.28",
+      "refDisplay": "Hebr. x, 28.",
+      "column": "944",
+      "chunk": 5,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Dan.3.34-Dan.3.35",
+      "refDisplay": "Dan. iii, 34, 35.",
+      "column": "944",
+      "chunk": 5,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Ps.78.8",
+      "refDisplay": "Psal. lxxviii, 8",
+      "column": "945",
+      "chunk": 5,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Dan.9.18",
+      "refDisplay": "Dan. ix, 18.",
+      "column": "945",
+      "chunk": 5,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Ps.50.2-Ps.50.13",
+      "refDisplay": "Psal. l, 2, 13.",
+      "column": "945",
+      "chunk": 5,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "1Cor.12.6",
+      "refDisplay": "I Cor. xii, 6.",
+      "column": "945",
+      "chunk": 5,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Isa.63.15-Isa.63.17",
+      "refDisplay": "Isa. lxiii, 15-17",
+      "column": "945",
+      "chunk": 5,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Isa.64.6-Isa.64.12",
+      "refDisplay": "Isa. lxiv, 6, 12",
+      "column": "948",
+      "chunk": 5,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Ps.78.4",
+      "refDisplay": "Psal. lxxviii, 4.",
+      "column": "948",
+      "chunk": 5,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Ps.37.5",
+      "refDisplay": "Psal. xxxvii, 5.",
+      "column": "948",
+      "chunk": 5,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Matt.19.26",
+      "refDisplay": "Matth. xix, 26.",
+      "column": "948",
+      "chunk": 5,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Isa.30.15",
+      "refDisplay": "Isa. xxx, 15,",
+      "column": "948",
+      "chunk": 5,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Isa.1.16-Isa.1.19",
+      "refDisplay": "Isa. i, 16, 19.",
+      "column": "949",
+      "chunk": 6,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Joel.2.12-Joel.2.13",
+      "refDisplay": "Joel ii, 12, 13.",
+      "column": "949",
+      "chunk": 6,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Ezek.33.10-Ezek.33.14",
+      "refDisplay": "Ezech. xxxiii, 10-14.",
+      "column": "949",
+      "chunk": 6,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Ps.31.5-Ps.31.6",
+      "refDisplay": "Psal. xxxi, 5, 6.",
+      "column": "949",
+      "chunk": 6,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Matt.4.17",
+      "refDisplay": "Matth. iv, 17.",
+      "column": "949",
+      "chunk": 6,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Matt.18.21",
+      "refDisplay": "Matth. xviii, 21.",
+      "column": "949",
+      "chunk": 6,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "1Cor.9.27",
+      "refDisplay": "I Cor. ix, 27.",
+      "column": "952",
+      "chunk": 6,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Eph.4.26",
+      "refDisplay": "Ephes. iv, 26.",
+      "column": "952",
+      "chunk": 6,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "1John.2.1",
+      "refDisplay": "I Joan. ii, 1.",
+      "column": "952",
+      "chunk": 6,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Ps.144.18",
+      "refDisplay": "Psal. cxliv, 18.",
+      "column": "952",
+      "chunk": 6,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Ps.49.14-Ps.49.15",
+      "refDisplay": "Psal. xlix, 14, 15.",
+      "column": "952",
+      "chunk": 6,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Isa.58.6-Isa.58.8",
+      "refDisplay": "Isa. lviii, 6, 8.",
+      "column": "952",
+      "chunk": 6,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Rom.12.17",
+      "refDisplay": "Rom. xii, 17.",
+      "column": "953",
+      "chunk": 6,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Matt.6.14",
+      "refDisplay": "Matth. vi, 14.",
+      "column": "953",
+      "chunk": 6,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Matt.5.7",
+      "refDisplay": "Matth. v, 7.",
+      "column": "953",
+      "chunk": 6,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Matt.7.2",
+      "refDisplay": "Matth. vii, 2.",
+      "column": "953",
+      "chunk": 6,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "John.1.12",
+      "refDisplay": "Joan. i, 12.",
+      "column": "953",
+      "chunk": 6,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Ps.80.14-Ps.80.15",
+      "refDisplay": "Psal. lxxx, 14, 15.",
+      "column": "953",
+      "chunk": 6,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Ps.43.7-Ps.43.8",
+      "refDisplay": "Psal. xliii, 7, 8.",
+      "column": "953",
+      "chunk": 6,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Matt.7.15",
+      "refDisplay": "Matth. vii, 15.",
+      "column": "956",
+      "chunk": 6,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Gal.5.16",
+      "refDisplay": "Galat. v, 16.",
+      "column": "956",
+      "chunk": 6,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Phil.3.13",
+      "refDisplay": "Philipp. iii, 13.",
+      "column": "956",
+      "chunk": 6,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Heb.12.14",
+      "refDisplay": "Hebr. xii, 14.",
+      "column": "956",
+      "chunk": 6,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Phil.3.20",
+      "refDisplay": "Philipp. iii, 20.",
+      "column": "956",
+      "chunk": 6,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    }
+  ],
+  "fontes": [],
+  "unparsed": [
+    {
+      "raw": "Eccle. xii, 13. 14.",
+      "reason": "unparsed-shape",
+      "column": "933",
+      "chunk": 3
+    },
+    {
+      "raw": "Isa. lix, 1 2.",
+      "reason": "unparsed-shape",
+      "column": "949",
+      "chunk": 6
+    }
+  ],
+  "bands": [
+    {
+      "column": "912",
+      "band": "a",
+      "chunk": 1
+    },
+    {
+      "column": "912",
+      "band": "b",
+      "chunk": 1
+    },
+    {
+      "column": "912",
+      "band": "c",
+      "chunk": 1
+    },
+    {
+      "column": "913",
+      "band": "a",
+      "chunk": 1
+    },
+    {
+      "column": "913",
+      "band": "b",
+      "chunk": 1
+    },
+    {
+      "column": "913",
+      "band": "c",
+      "chunk": 1
+    },
+    {
+      "column": "913",
+      "band": "d",
+      "chunk": 1
+    },
+    {
+      "column": "916",
+      "band": "a",
+      "chunk": 1
+    },
+    {
+      "column": "916",
+      "band": "b",
+      "chunk": 1
+    },
+    {
+      "column": "916",
+      "band": "c",
+      "chunk": 1
+    },
+    {
+      "column": "916",
+      "band": "d",
+      "chunk": 1
+    },
+    {
+      "column": "917",
+      "band": "a",
+      "chunk": 1
+    },
+    {
+      "column": "917",
+      "band": "b",
+      "chunk": 1
+    },
+    {
+      "column": "917",
+      "band": "c",
+      "chunk": 1
+    },
+    {
+      "column": "917",
+      "band": "d",
+      "chunk": 1
+    },
+    {
+      "column": "920",
+      "band": "a",
+      "chunk": 2
+    },
+    {
+      "column": "920",
+      "band": "b",
+      "chunk": 2
+    },
+    {
+      "column": "920",
+      "band": "c",
+      "chunk": 2
+    },
+    {
+      "column": "920",
+      "band": "d",
+      "chunk": 2
+    },
+    {
+      "column": "921",
+      "band": "a",
+      "chunk": 2
+    },
+    {
+      "column": "921",
+      "band": "b",
+      "chunk": 2
+    },
+    {
+      "column": "921",
+      "band": "c",
+      "chunk": 2
+    },
+    {
+      "column": "921",
+      "band": "d",
+      "chunk": 2
+    },
+    {
+      "column": "924",
+      "band": "a",
+      "chunk": 2
+    },
+    {
+      "column": "924",
+      "band": "b",
+      "chunk": 2
+    },
+    {
+      "column": "924",
+      "band": "c",
+      "chunk": 2
+    },
+    {
+      "column": "924",
+      "band": "d",
+      "chunk": 2
+    },
+    {
+      "column": "925",
+      "band": "a",
+      "chunk": 2
+    },
+    {
+      "column": "925",
+      "band": "b",
+      "chunk": 2
+    },
+    {
+      "column": "925",
+      "band": "c",
+      "chunk": 2
+    },
+    {
+      "column": "925",
+      "band": "d",
+      "chunk": 2
+    },
+    {
+      "column": "928",
+      "band": "a",
+      "chunk": 3
+    },
+    {
+      "column": "928",
+      "band": "b",
+      "chunk": 3
+    },
+    {
+      "column": "928",
+      "band": "c",
+      "chunk": 3
+    },
+    {
+      "column": "928",
+      "band": "d",
+      "chunk": 3
+    },
+    {
+      "column": "929",
+      "band": "a",
+      "chunk": 3
+    },
+    {
+      "column": "929",
+      "band": "b",
+      "chunk": 3
+    },
+    {
+      "column": "929",
+      "band": "c",
+      "chunk": 3
+    },
+    {
+      "column": "929",
+      "band": "d",
+      "chunk": 3
+    },
+    {
+      "column": "932",
+      "band": "a",
+      "chunk": 3
+    },
+    {
+      "column": "932",
+      "band": "b",
+      "chunk": 3
+    },
+    {
+      "column": "932",
+      "band": "c",
+      "chunk": 3
+    },
+    {
+      "column": "932",
+      "band": "d",
+      "chunk": 3
+    },
+    {
+      "column": "933",
+      "band": "a",
+      "chunk": 3
+    },
+    {
+      "column": "933",
+      "band": "b",
+      "chunk": 3
+    },
+    {
+      "column": "933",
+      "band": "c",
+      "chunk": 3
+    },
+    {
+      "column": "933",
+      "band": "d",
+      "chunk": 3
+    },
+    {
+      "column": "936",
+      "band": "a",
+      "chunk": 4
+    },
+    {
+      "column": "936",
+      "band": "b",
+      "chunk": 4
+    },
+    {
+      "column": "936",
+      "band": "c",
+      "chunk": 4
+    },
+    {
+      "column": "936",
+      "band": "d",
+      "chunk": 4
+    },
+    {
+      "column": "937",
+      "band": "a",
+      "chunk": 4
+    },
+    {
+      "column": "937",
+      "band": "b",
+      "chunk": 4
+    },
+    {
+      "column": "937",
+      "band": "c",
+      "chunk": 4
+    },
+    {
+      "column": "937",
+      "band": "d",
+      "chunk": 4
+    },
+    {
+      "column": "940",
+      "band": "a",
+      "chunk": 4
+    },
+    {
+      "column": "940",
+      "band": "b",
+      "chunk": 4
+    },
+    {
+      "column": "940",
+      "band": "c",
+      "chunk": 4
+    },
+    {
+      "column": "940",
+      "band": "d",
+      "chunk": 4
+    },
+    {
+      "column": "941",
+      "band": "a",
+      "chunk": 5
+    },
+    {
+      "column": "941",
+      "band": "b",
+      "chunk": 5
+    },
+    {
+      "column": "941",
+      "band": "c",
+      "chunk": 5
+    },
+    {
+      "column": "941",
+      "band": "d",
+      "chunk": 5
+    },
+    {
+      "column": "944",
+      "band": "a",
+      "chunk": 5
+    },
+    {
+      "column": "944",
+      "band": "b",
+      "chunk": 5
+    },
+    {
+      "column": "944",
+      "band": "c",
+      "chunk": 5
+    },
+    {
+      "column": "944",
+      "band": "d",
+      "chunk": 5
+    },
+    {
+      "column": "945",
+      "band": "a",
+      "chunk": 5
+    },
+    {
+      "column": "945",
+      "band": "b",
+      "chunk": 5
+    },
+    {
+      "column": "945",
+      "band": "c",
+      "chunk": 5
+    },
+    {
+      "column": "945",
+      "band": "d",
+      "chunk": 5
+    },
+    {
+      "column": "948",
+      "band": "a",
+      "chunk": 5
+    },
+    {
+      "column": "948",
+      "band": "b",
+      "chunk": 5
+    },
+    {
+      "column": "948",
+      "band": "c",
+      "chunk": 5
+    },
+    {
+      "column": "948",
+      "band": "d",
+      "chunk": 5
+    },
+    {
+      "column": "949",
+      "band": "a",
+      "chunk": 6
+    },
+    {
+      "column": "949",
+      "band": "b",
+      "chunk": 6
+    },
+    {
+      "column": "949",
+      "band": "c",
+      "chunk": 6
+    },
+    {
+      "column": "949",
+      "band": "d",
+      "chunk": 6
+    },
+    {
+      "column": "952",
+      "band": "a",
+      "chunk": 6
+    },
+    {
+      "column": "952",
+      "band": "b",
+      "chunk": 6
+    },
+    {
+      "column": "952",
+      "band": "c",
+      "chunk": 6
+    },
+    {
+      "column": "952",
+      "band": "d",
+      "chunk": 6
+    },
+    {
+      "column": "953",
+      "band": "a",
+      "chunk": 6
+    },
+    {
+      "column": "953",
+      "band": "b",
+      "chunk": 6
+    },
+    {
+      "column": "953",
+      "band": "c",
+      "chunk": 6
+    },
+    {
+      "column": "953",
+      "band": "d",
+      "chunk": 6
+    },
+    {
+      "column": "956",
+      "band": "a",
+      "chunk": 6
+    },
+    {
+      "column": "956",
+      "band": "b",
+      "chunk": 6
+    },
+    {
+      "column": "956",
+      "band": "c",
+      "chunk": 6
+    },
+    {
+      "column": "956",
+      "band": "d",
+      "chunk": 6
+    },
+    {
+      "column": "957",
+      "band": "a",
+      "chunk": 6
+    }
+  ],
+  "proseNotes": [],
+  "cruces": {
+    "count": 151,
+    "file": "src/english/maximus-confessor-liber-asceticus/cruces.md"
+  },
+  "note": "Citations harvested from the ENGLISH chunks — a PG work's Greek source (Calfa, or our own plate OCR of the Greek column) carries no note layer, so Migne's footnotes reach the corpus only through the translator's [n: …] markers. Columns indexed with Greek+English incipits. Pattern-4 [f: …] locators are not harvested for PG (no validating Latin twin).",
+  "indexed": null
+}

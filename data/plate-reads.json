@@ -21030,6 +21030,314 @@
         "found": "coordinator plate read 2026-11-28; image check 2026-11-28 (IMAGE-CHECK.tsv): every reading flagged on this page was looked up at the plate; the page's print-error rows (PRINT-ERRORS.tsv) were read there; the page was not read through"
       }
     ]
+  },
+  "maximus-confessor-liber-asceticus": {
+    "series": "pg",
+    "volume": 90,
+    "scan": "raw/pg-pdf/090.pdf (archive.org patrologicursus55migngoog, PG 90), Kraken pages rendered to raw/kraken/maximus-liber-asceticus/pages/",
+    "page_map": "data/pg-column-maps/pg090.json (corner numbers read on the plate: p459 = 911/912, p471 = 935/936, p472 = 937/938, p491 = 955/956, p492 = 957/958; pdf pp. 473-482 are a duplicate scan, never used; col = 2×page − 7 to p472, 2×page − 27 from p483)",
+    "note": "Greek = our Kraken read, rule pass, every flagged reading looked up at the plate in the image check. No [sic:]/[var:] marker is placed: the print-error rows are listed on the cruces page. The pages recorded here carry print-error rows, were read by the coordinator, or were opened at the build to read Migne's bracket sigla; each was read at the plate, the page was not read through. The `?` readings stay as printed, EXCEPT the ink-blotted line ends/openings of cols. 912, 941, 945, 949, 953, 956, where the translators' supplied letters are displayed by ruling (91 `?:blotted_scan` rows).",
+    "reads": [
+      {
+        "page": 459,
+        "cols": [
+          "0911",
+          "0912"
+        ],
+        "from": "0911",
+        "to": "0912",
+        "depth": "read",
+        "date": "2026-11-28",
+        "corners_checked": false,
+        "found": "coordinator plate read 2026-11-28; build step 2026-11-28: the page image was opened to read Migne's bracketed sigla and the title block (only the lines named in translate/maximus-liber-asceticus/verify/GREEK-PATCHES.tsv HAND rows); the page was not read through"
+      },
+      {
+        "page": 460,
+        "cols": [
+          "0913",
+          "0914"
+        ],
+        "from": "0913",
+        "to": "0914",
+        "depth": "read",
+        "date": "2026-11-28",
+        "corners_checked": false,
+        "found": "coordinator plate read 2026-11-28; build step 2026-11-28: the page image was opened to read Migne's bracketed sigla (only the lines named in translate/maximus-liber-asceticus/verify/GREEK-PATCHES.tsv HAND rows); the page was not read through"
+      },
+      {
+        "page": 461,
+        "cols": [
+          "0915",
+          "0916"
+        ],
+        "from": "0915",
+        "to": "0916",
+        "depth": "read",
+        "date": "2026-11-28",
+        "corners_checked": false,
+        "found": "coordinator plate read 2026-11-28; build step 2026-11-28: the page image was opened to read Migne's bracketed sigla (only the lines named in translate/maximus-liber-asceticus/verify/GREEK-PATCHES.tsv HAND rows); the page was not read through"
+      },
+      {
+        "page": 462,
+        "cols": [
+          "0917",
+          "0918"
+        ],
+        "from": "0917",
+        "to": "0918",
+        "depth": "read",
+        "date": "2026-11-28",
+        "corners_checked": false,
+        "found": "image check 2026-11-28 (IMAGE-CHECK.tsv): every reading flagged on this page was looked up at the plate; the page's print-error rows (PRINT-ERRORS.tsv) were read there; the page was not read through"
+      },
+      {
+        "page": 463,
+        "cols": [
+          "0919",
+          "0920"
+        ],
+        "from": "0919",
+        "to": "0920",
+        "depth": "read",
+        "date": "2026-11-28",
+        "corners_checked": false,
+        "found": "build step 2026-11-28: the page image was opened to read Migne's bracketed sigla (only the lines named in translate/maximus-liber-asceticus/verify/GREEK-PATCHES.tsv HAND rows); the page was not read through"
+      },
+      {
+        "page": 464,
+        "cols": [
+          "0921",
+          "0922"
+        ],
+        "from": "0921",
+        "to": "0922",
+        "depth": "read",
+        "date": "2026-11-28",
+        "corners_checked": false,
+        "found": "coordinator plate read 2026-11-28; image check 2026-11-28 (IMAGE-CHECK.tsv): every reading flagged on this page was looked up at the plate; the page's print-error rows (PRINT-ERRORS.tsv) were read there; build step 2026-11-28: the page image was opened to read Migne's bracketed sigla (only the lines named in translate/maximus-liber-asceticus/verify/GREEK-PATCHES.tsv HAND rows); the page was not read through"
+      },
+      {
+        "page": 465,
+        "cols": [
+          "0923",
+          "0924"
+        ],
+        "from": "0923",
+        "to": "0924",
+        "depth": "read",
+        "date": "2026-11-28",
+        "corners_checked": false,
+        "found": "build step 2026-11-28: the page image was opened to read Migne's bracketed sigla and the section numeral/bracket on the page (only the lines named in translate/maximus-liber-asceticus/verify/GREEK-PATCHES.tsv HAND rows); the page was not read through"
+      },
+      {
+        "page": 466,
+        "cols": [
+          "0925",
+          "0926"
+        ],
+        "from": "0925",
+        "to": "0926",
+        "depth": "read",
+        "date": "2026-11-28",
+        "corners_checked": false,
+        "found": "image check 2026-11-28 (IMAGE-CHECK.tsv): every reading flagged on this page was looked up at the plate; the page's print-error rows (PRINT-ERRORS.tsv) were read there; build step 2026-11-28: the page image was opened to read Migne's bracketed sigla (only the lines named in translate/maximus-liber-asceticus/verify/GREEK-PATCHES.tsv HAND rows); the page was not read through"
+      },
+      {
+        "page": 467,
+        "cols": [
+          "0927",
+          "0928"
+        ],
+        "from": "0927",
+        "to": "0928",
+        "depth": "read",
+        "date": "2026-11-28",
+        "corners_checked": false,
+        "found": "build step 2026-11-28: the page image was opened to read Migne's bracketed sigla (only the lines named in translate/maximus-liber-asceticus/verify/GREEK-PATCHES.tsv HAND rows); the page was not read through"
+      },
+      {
+        "page": 468,
+        "cols": [
+          "0929",
+          "0930"
+        ],
+        "from": "0929",
+        "to": "0930",
+        "depth": "read",
+        "date": "2026-11-28",
+        "corners_checked": false,
+        "found": "coordinator plate read 2026-11-28; build step 2026-11-28: the page image was opened to read Migne's bracketed sigla and the section numeral/bracket on the page (only the lines named in translate/maximus-liber-asceticus/verify/GREEK-PATCHES.tsv HAND rows); the page was not read through"
+      },
+      {
+        "page": 469,
+        "cols": [
+          "0931",
+          "0932"
+        ],
+        "from": "0931",
+        "to": "0932",
+        "depth": "read",
+        "date": "2026-11-28",
+        "corners_checked": false,
+        "found": "build step 2026-11-28: the page image was opened to read Migne's bracketed sigla (only the lines named in translate/maximus-liber-asceticus/verify/GREEK-PATCHES.tsv HAND rows); the page was not read through"
+      },
+      {
+        "page": 470,
+        "cols": [
+          "0933",
+          "0934"
+        ],
+        "from": "0933",
+        "to": "0934",
+        "depth": "read",
+        "date": "2026-11-28",
+        "corners_checked": false,
+        "found": "image check 2026-11-28 (IMAGE-CHECK.tsv): every reading flagged on this page was looked up at the plate; the page's print-error rows (PRINT-ERRORS.tsv) were read there; build step 2026-11-28: the page image was opened to read Migne's bracketed sigla (only the lines named in translate/maximus-liber-asceticus/verify/GREEK-PATCHES.tsv HAND rows); the page was not read through"
+      },
+      {
+        "page": 471,
+        "cols": [
+          "0935",
+          "0936"
+        ],
+        "from": "0935",
+        "to": "0936",
+        "depth": "read",
+        "date": "2026-11-28",
+        "corners_checked": false,
+        "found": "build step 2026-11-28: the page image was opened to read Migne's bracketed sigla (only the lines named in translate/maximus-liber-asceticus/verify/GREEK-PATCHES.tsv HAND rows); the page was not read through"
+      },
+      {
+        "page": 472,
+        "cols": [
+          "0937",
+          "0938"
+        ],
+        "from": "0937",
+        "to": "0938",
+        "depth": "read",
+        "date": "2026-11-28",
+        "corners_checked": false,
+        "found": "image check 2026-11-28 (IMAGE-CHECK.tsv): every reading flagged on this page was looked up at the plate; the page's print-error rows (PRINT-ERRORS.tsv) were read there; the page was not read through"
+      },
+      {
+        "page": 483,
+        "cols": [
+          "0939",
+          "0940"
+        ],
+        "from": "0939",
+        "to": "0940",
+        "depth": "read",
+        "date": "2026-11-28",
+        "corners_checked": false,
+        "found": "image check 2026-11-28 (IMAGE-CHECK.tsv): every reading flagged on this page was looked up at the plate; the page's print-error rows (PRINT-ERRORS.tsv) were read there; the page was not read through"
+      },
+      {
+        "page": 484,
+        "cols": [
+          "0941",
+          "0942"
+        ],
+        "from": "0941",
+        "to": "0942",
+        "depth": "read",
+        "date": "2026-11-28",
+        "corners_checked": false,
+        "found": "coordinator plate read 2026-11-28; image check 2026-11-28 (IMAGE-CHECK.tsv): every reading flagged on this page was looked up at the plate; the page's print-error rows (PRINT-ERRORS.tsv) were read there; build step 2026-11-28: the page image was opened to read Migne's bracketed sigla (only the lines named in translate/maximus-liber-asceticus/verify/GREEK-PATCHES.tsv HAND rows); the page was not read through"
+      },
+      {
+        "page": 485,
+        "cols": [
+          "0943",
+          "0944"
+        ],
+        "from": "0943",
+        "to": "0944",
+        "depth": "read",
+        "date": "2026-11-28",
+        "corners_checked": false,
+        "found": "coordinator plate read 2026-11-28; image check 2026-11-28 (IMAGE-CHECK.tsv): every reading flagged on this page was looked up at the plate; the page's print-error rows (PRINT-ERRORS.tsv) were read there; build step 2026-11-28: the page image was opened to read Migne's bracketed sigla (only the lines named in translate/maximus-liber-asceticus/verify/GREEK-PATCHES.tsv HAND rows); the page was not read through"
+      },
+      {
+        "page": 486,
+        "cols": [
+          "0945",
+          "0946"
+        ],
+        "from": "0945",
+        "to": "0946",
+        "depth": "read",
+        "date": "2026-11-28",
+        "corners_checked": false,
+        "found": "coordinator plate read 2026-11-28; build step 2026-11-28: the page image was opened to read Migne's bracketed sigla (only the lines named in translate/maximus-liber-asceticus/verify/GREEK-PATCHES.tsv HAND rows); the page was not read through"
+      },
+      {
+        "page": 487,
+        "cols": [
+          "0947",
+          "0948"
+        ],
+        "from": "0947",
+        "to": "0948",
+        "depth": "read",
+        "date": "2026-11-28",
+        "corners_checked": false,
+        "found": "image check 2026-11-28 (IMAGE-CHECK.tsv): every reading flagged on this page was looked up at the plate; the page's print-error rows (PRINT-ERRORS.tsv) were read there; build step 2026-11-28: the page image was opened to read Migne's bracketed sigla (only the lines named in translate/maximus-liber-asceticus/verify/GREEK-PATCHES.tsv HAND rows); the page was not read through"
+      },
+      {
+        "page": 488,
+        "cols": [
+          "0949",
+          "0950"
+        ],
+        "from": "0949",
+        "to": "0950",
+        "depth": "read",
+        "date": "2026-11-28",
+        "corners_checked": false,
+        "found": "image check 2026-11-28 (IMAGE-CHECK.tsv): every reading flagged on this page was looked up at the plate; the page's print-error rows (PRINT-ERRORS.tsv) were read there; build step 2026-11-28: the page image was opened to read Migne's bracketed sigla (only the lines named in translate/maximus-liber-asceticus/verify/GREEK-PATCHES.tsv HAND rows); the page was not read through"
+      },
+      {
+        "page": 489,
+        "cols": [
+          "0951",
+          "0952"
+        ],
+        "from": "0951",
+        "to": "0952",
+        "depth": "read",
+        "date": "2026-11-28",
+        "corners_checked": false,
+        "found": "coordinator plate read 2026-11-28; build step 2026-11-28: the page image was opened to read Migne's bracketed sigla (only the lines named in translate/maximus-liber-asceticus/verify/GREEK-PATCHES.tsv HAND rows); the page was not read through"
+      },
+      {
+        "page": 490,
+        "cols": [
+          "0953",
+          "0954"
+        ],
+        "from": "0953",
+        "to": "0954",
+        "depth": "read",
+        "date": "2026-11-28",
+        "corners_checked": false,
+        "found": "image check 2026-11-28 (IMAGE-CHECK.tsv): every reading flagged on this page was looked up at the plate; the page's print-error rows (PRINT-ERRORS.tsv) were read there; the page was not read through"
+      },
+      {
+        "page": 491,
+        "cols": [
+          "0955",
+          "0956"
+        ],
+        "from": "0955",
+        "to": "0956",
+        "depth": "read",
+        "date": "2026-11-28",
+        "corners_checked": false,
+        "found": "coordinator plate read 2026-11-28; the page was not read through"
+      }
+    ]
   }
  }
 }
