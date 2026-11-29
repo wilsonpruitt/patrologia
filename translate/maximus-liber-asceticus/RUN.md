@@ -68,3 +68,9 @@ Opus image readers, Sonnet sweep / apparatus / build. English exists: Sherwood (
 - ✅ Apparatus reader 3 (pp. 485–492, ≈0.33M): 57 numbered (3–11 on p0485, six keys blobbed; then 12–59), 10 bracket-inline, **1 asterisk: the Photius title note «Ad superiorem librum Asceticum, et sequentia capita de charitate.»** (no codex named); 76 lines.
   **Coordinator plate check p-0489 foot: notes 39–46 match** (incl. Migne's «III Cor. vii, 8»; 44 «Psal. xlix, 14, 15»: the reader's [...] is legible as 14 at the plate — build: use «14»).
 - **Apparatus total ≈0.80M, 0 unread pages.** ENGLISH-FIXES.md (18 rows). Opus fixer LAUNCHED. BUILD.md written.
+- ✅ English fixer (Opus, ≈0.17M): all 18 rows. Every bracket note quotes the plate's siglum; **(c) παρὰ ῥάβδον → «receives nothing beyond the rod»** (editor's construal, Latin *nec praeter virgam aliud recipit*); p0460.25 doublet bracket T note;
+  p0484.44 printed ἀνοίσω followed («no more will I bear it»), T on LXX ἀνήσω; **p0488.50 aorist followed: «I said, I declared against myself»** (T: LXX/Latin future); p0490.46 σεαυτόν does not construe → «himself» kept, T;
+  la-005 `[?]` removed (Latin plus, T); misprint T notes (Εἶπε, ἔτι, παραδόης); §37 blotted-numeral note; blotted-stretch T notes for cols 941, 945, 953, and p0491 (no column named). Pointer la-006 n19 → «note 25, la-001».
+  Coordinator plate reads: **p0461.53 siglum = Greek «ἄλλ.»** (la-001 n33 fixed); p0461.06 «[All.» confirmed Latin italic; **p0491's Greek is col. 956** (BUILD.md fixed).
+
+## Step 5 — build (Sonnet, `BUILD.md`) LAUNCHED 2026-11-28
