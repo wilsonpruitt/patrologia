@@ -156,7 +156,7 @@ Translators' notes (kt method, 2026-10-27), moved out of the running English. Ea
 - **0952** · …stand manfully, struggling against the spirits of wickedness; — S. See note 25, la-001.
 - **0952** · …will deliver thee, and thou shalt glorify me.* — S. Ps 49:14–15 LXX (50:14–15 Heb.).
 - **0952** · …shalt not overlook those of thine own seed.* — T. Migne prints οὐ παρόψει «[Fr. οὐχ ὑπερόψει]» (the brackets lost in our Greek): «thou shalt not overlook» / «thou shalt not disdain», the second the LXX's. The English follows the main text.
-- **0953** · …with the desire that is according to God? — T. In our scan ink damage covers the line openings of this column (col. 953, lines 2–13 and 16–24); they are supplied from the sense, the Septuagint and the facing Latin, and are not checked against the plate.
+- **0953** · …with the desire that is according to God. — T. In our scan ink damage covers the line openings of this column (col. 953, lines 2–13 and 16–24); they are supplied from the sense, the Septuagint and the facing Latin, and are not checked against the plate.
 - **0953** · …we do not receive according to our sins. — S. cf. Ps 102:10 LXX (103:10 Heb.).
 - **0953** · …said: *Forgive, and it shall be forgiven you.* — S. cf. Luke 6:37.
 - **0953** · …laid my hand upon those who afflict them.* — S. Ps 80:14–15 LXX (81:13–14 Heb.).

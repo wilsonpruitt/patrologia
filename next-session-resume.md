@@ -1,10 +1,11 @@
 # Next session — resume note
 
-## ▶ 2026-11-28 (latest) — #10 *Expositio orationis dominicae* BUILT LOCALLY (preflight 10/10, NOT deployed, NOT pushed); #11 *Liber asceticus* in the build step
+## ▶ 2026-11-29 (latest) — #10 *Expositio orationis dominicae* + #11 *Liber asceticus* BUILT LOCALLY (both preflight 10/10, NOT deployed, NOT pushed); #12 *Capita de caritate* opened (Kraken)
 - **#10** (PG 90.872–909, `site/pg/90/oratio-dominica/`): score `translate/maximus-oratio-dominica/RUN.md`; ≈2.6M. English exists: Berthold 1985 (weak badge). Commit `de92c570`.
   ⬜ Wilson: read the DRAFT about (`data/work-about.json`) + RECENT line → strip DRAFT, rebuild, preflight → ONE deploy (own OK) → push (own OK) → `englishState: "ours"` (own OK). Cols 877/881: our scan clips the line openings (cruces note).
 - **#11** (PG 90.911–956, + Photius's *Bibliotheca* notice): score `translate/maximus-liber-asceticus/RUN.md`. ⚠ pdf 473–482 of `090.pdf` = a duplicate scan of 463–472 (`pg090.json` duplicateLeaves).
-  Ink-blotted columns 912/941/945/949/953/956 (fills marked). Done: translation, sweep, image check, apparatus (0 unread), fixer. ▶ build (Sonnet) → blind read (brief `data/briefs/MAXIMUS-LIBER-ASCETICUS-BLIND-READ-BRIEF.md`) → polarity record → preflight 10/10 → Wilson as #10.
+  Ink-blotted columns 912/941/945/949/953/956 (fills marked). ✅ All steps done, polarity recorded, preflight 10/10; ≈3.6M. ⬜ Wilson as #10 (one deploy can carry both).
+- **#12** *Capita de caritate* (PG 90.960–1080, pdf 492–553, col = 2×page − 27): score `translate/maximus-capita-caritate/RUN.md`; ≈6M expected; Kraken running; witness myriobiblos onlove*.html.
 - Wilson 2026-11-28: "Keep going on Maximus next work after this is done. No need to check" → no burn stops; next queue item after #11 = #12 *Capita de caritate* (PG 90.960–1080, pdf p492 ff.).
 - Andreas of Caesarea, *Commentarius in Apocalypsin* (PG 106) queued AFTER Maximus (`translate/MAXIMUS-QUEUE.md`, row A1; English exists: Constantinou, FOTC 123, 2011).
 

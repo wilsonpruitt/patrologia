@@ -86,3 +86,14 @@ Opus image readers, Sonnet sweep / apparatus / build. English exists: Sherwood (
   §25 printed «κεʹ» (Kraken κʹ) — all 45 numerals present; p0465.38 plate prints οὐχ; alignment 91.4% (5 paragraph-level: §4, §5, §19, §29 end, §39; same segmenter cause as #10) accepted.
 
 ## Step 6 — blind polarity read (2 Opus readers, `data/briefs/MAXIMUS-LIBER-ASCETICUS-BLIND-READ-BRIEF.md`) LAUNCHED 2026-11-28
+- ✅ Blind read (2 Opus readers, ≈0.31M; interrupted by the weekly limit, resumed 2026-11-29; reports `data/briefs/MAXIMUS-LIBER-ASCETICUS-BLIND-READ-R{1,2}.md`). **No dropped negative except one capacity flattened:**
+  R1 (la-002): **§17 «thou canst not be ignorant» → «thou art able not to be ignorant»** (δύνασαι μὴ ἀγνοεῖν; class 1); §11 who-did-what ×2 («when he had come» = the Lord; «the Lord was teaching» / «the devil stirred up»). 0001, 0003 clean.
+  R2 (plate-read p0484, p0490): §41 «Thou seest that …» (statement, plate «.»); §36 Matt 23:37 question restored («…; how often … and you would not?»). 0004 clean. Not taken: 4 τίς/τί questions printed with «.»/«·» keep «?» (the interrogative makes them questions); §33 «!».
+  All 6 applied by the coordinator. Rebuild + polarity record (6 chunks, 4 sites) → builder resumed.
+
+## ✅ Step 6 DONE 2026-11-29: rebuild after the blind read (Sonnet; LOCAL, nothing deployed, pushed or committed)
+Coordinator's English changes in (la-002 §17 «able not to be ignorant», §11 «working through the lawless Jews … transgress», «while the Lord was teaching», «the devil stirred up»; la-005 §36 Matt 23:37 «those who are sent to her; how often … and you would not?»; la-006 §41 «Thou seest that in loosing …», «… according to God.»); Greek unchanged. Re-ran mp-bands → la-tables (215 patches, 56 breaks) → place (198 notes, 127 mirrored) → kt-to-site → mark-sentences (58 ¶, 471 sentences) → `WIDE_PARA=1` align-sentences **91.4%** (53/58; same five paragraph-level fallbacks) → verify-english-pg OK → plate-gate OK. `polarity-record.mjs … --chunks 6 --sites 4` recorded. Then build-work-page-pg → index-work-pg → build-site → build-lookup-grc → **preflight 10 of 10**; scan-raw-markers clean; `data/volumes.json` restored.
+
+## ⬜ For Wilson (#11)
+Read the DRAFT about (`data/work-about.json`, key maximus-confessor-liber-asceticus) + RECENT line; strip DRAFT → rebuild → preflight → ONE deploy (own OK; can go together with #10) → push (own OK) → `englishState: "ours"` (own OK).
+**Burn #11 all-in ≈3.6M** (translation 0.53 · sweep 0.17 · image check 0.63 · apparatus 0.80 · fixer 0.17 · build 0.31 + rebuild ≈0.05 · blind read 0.31 · coordinator ≈0.6) vs ≈2.5–3M expected: apparatus (≈210 notes) and six ink-blotted columns.
