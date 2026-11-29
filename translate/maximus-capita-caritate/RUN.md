@@ -77,3 +77,18 @@ Palmer–Sherrard–Ware, *Philokalia* vol. 2 (1981) → weak badge only.
 - **Image check total ≈1.25M** (6 readers). Coordinator downgrades M → ?/P: 2 commas, 1 missing article, 2 ρ→ο, 1 keraia (no [sic] on a single scan's wear).
 
 ## Step 4 — apparatus (Sonnet, 6 readers of ≈10 pages, ONE AT A TIME). Reader 1 (pp. 493–502) LAUNCHED.
+- ✅ Apparatus reader 1 (pp. 493–502, ≈0.25M): 32 numbered, 12 lettered, 16 bracket-inline, 1 asterisk; 72 lines; 14 markers illegible (blobbed numerals; paired by order + content); 10 orphan Greek-column calls (1)–(10).
+  ⚠ Image display failed on most of its p0493/0494 reads → **coordinator re-read both page feet at the plate: (a), (b) p0493 and «* Idem videtur ac οἰηματίας», (c) p0494 match.**
+- ✅ Apparatus reader 2 (pp. 503–512, ≈0.19M): 18 numbered (33–50), 13 lettered (l–x), 4 asterisk, 7 bracket-inline; 50 lines; orphan calls (11)–(17). ⚠ Its pp. 503–509 rows were written before its images dropped out («media removed») and restored without re-reading;
+  call 50 read «from the sequence» (flagged). **Coordinator plate checks: p0505 (* Orat. 34, p. 542 · ** Cap. 3 De divin. nom. · (m) opening) and p0509 (41–44 + «* Eadem fere cent. I, c. ult.») match.** Reader 3 (513–522) LAUNCHED.
+- ✅ Apparatus reader 3 (pp. 513–522, ≈0.23M): 23 numbered, 13 lettered (y, z, then a new alphabet a–j), 2 bracket-inline; 40 lines; 5 numerals illegible; orphan calls (19) p0518, (20) p0521. First images lost to the request limit → re-cropped and re-read each foot before writing.
+  **Coordinator plate check p-0521 (67–72, (g), (h) with its anchor): matches.** Reader 4 (523–532) LAUNCHED.
+- ✅ Apparatus reader 4 (pp. 523–532, ≈0.18M): 21 numbered, 11 lettered (k–u; p/q on clipped p0530 keyed from the text calls), 2 asterisk, 6 bracket-inline (Fr. ×5, Calecas); 57 lines; 6 markers illegible; orphan Greek-column calls (21)–(32).
+  **Coordinator plate check p-0523 (75–79 + «* Fr. Σημείωσον …»): matches.** Note: the Greek-column «(1)…(32)» calls never have foot notes on their pages — a separate keyed series (to the anonymous scholia at the end? — check at the build: scholia numbered 1–50). Reader 5 (533–542) LAUNCHED.
+- ✅ Apparatus reader 5 (pp. 533–542, ≈0.19M): 16 numbered (the count wraps after 99: 1–12 here), 12 lettered, 4 bracket-inline; 40 lines; 2 illegible; orphan Greek calls (33)–(39) (p0535 printed «(55)»?). p0540 locator printed «Rom. xvii, 3» (= Joan.; kept as printed).
+  **Coordinator plate check p-0539 ((d) continuation, 3, 4): matches.** Reader 6 (543–553) LAUNCHED.
+- ✅ Apparatus reader 6 (pp. 543–553, ≈0.23M): 28 numbered, 8 lettered (p–x), 2 bracket-inline; 53 lines; 3 illegible; orphan Greek calls (40)–(50). **p0550 «ΑΝΕΠΙΓΡΑΦΟΥ ΣΧΟΛΙΑ (x)» keys «(x) Ex Raphaelis Dufrenii, nunc Regio, codice.»** (the scholia's source MS).
+  **Coordinator plate check p-0550 (34–38, (x)): matches.**
+- **Apparatus total ≈1.25M (6 readers), 0 unread pages.** Coordinator plate checks on every reader (p0493, 0494, 0505, 0509, 0521, 0523, 0539, 0550): all match.
+  ⚑ The Greek-column calls (1)–(50) never have a foot note: hypothesis = they key the 50 anonymous scholia → the fixer tests it (ENGLISH-FIXES §D 14).
+- ENGLISH-FIXES.md (15 rows; §A = the clipped pages reconciled with WITNESS-CLIPPED.md). Opus fixer LAUNCHED.
