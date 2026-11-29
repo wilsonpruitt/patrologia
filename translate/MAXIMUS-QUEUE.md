@@ -90,3 +90,15 @@ are the myriobiblos mirror's where it covers the work (`raw/mirrors/myriobiblos-
   and the sponsor argument ("new works are the funding lever") points at them or at the PG 90 fetch first. **Wilson's call.**
 - ⬜ The rest of `MAXIMUS-ENGLISH-STATUS.md` (Ps 59, Theopemptus, Capita alia) is still unchecked on the web.
 - ⬜ Wilson: which model and go, per work (the Opuscula ≈6M), with the Clarke finding in view.
+
+## After Maximus — queued 2026-11-28 (Wilson)
+
+| # | work | PG | Greek words | base on disk | English exists? | est. burn |
+|---|---|---|---|---|---|---|
+| A1 | **Andreas of Caesarea, *Commentarius in Apocalypsin*** (Greek + Migne's Latin facing; Notitia cols 199–206 is Latin apparatus; Arethas's *Syllogē* at 487 is a separate work, not in scope) | 106.207–≈486 | ≈53,000 (cols × 190, unmeasured) | Kraken done: `raw/kraken/pg-106/text/` (DONE); run heads `data/pg-heads/106.tsv`; column map not yet built | ⚠ **complete English exists: Constantinou, FOTC 123 (CUA Press, 2011)** (Wilson 2026-11-28; citation from memory, not web-checked) → no "New" badge; read beside it, as with Clarke/Constas | ≈6M (115K per 1,000 words) |
+
+**Why it is here.** The Scriptura Greek census (`studies/sensus/census/gr-formulas.tsv`, run 2026-11-28) found one new stated
+formula in it, at p-0114, col. ≈217: body = the letter (ἡ κατ᾽ αἴσθησιν ἱστορία), soul = tropology, spirit = anagoge and
+theoria. A three-sense scheme named in the prologue of a 6th-c. commentary on Revelation. Not a Maximus work; it waits
+behind the Maximus block (#10–18) per Wilson's order. Method as above (Kraken base → kt chain); PG 106 volume prep (duplicate
+leaves, column map) still to do. Each work gets its own go (model + burn) before it runs. With a 2011 complete English in print, this is a completeness/Greek-beside-English job, like Maximus #10–17 (rule 8: the queue is flexible), not a sponsor-lever "new work".
