@@ -92,3 +92,10 @@ Palmer–Sherrard–Ware, *Philokalia* vol. 2 (1981) → weak badge only.
 - **Apparatus total ≈1.25M (6 readers), 0 unread pages.** Coordinator plate checks on every reader (p0493, 0494, 0505, 0509, 0521, 0523, 0539, 0550): all match.
   ⚑ The Greek-column calls (1)–(50) never have a foot note: hypothesis = they key the 50 anonymous scholia → the fixer tests it (ENGLISH-FIXES §D 14).
 - ENGLISH-FIXES.md (15 rows; §A = the clipped pages reconciled with WITNESS-CLIPPED.md). Opus fixer LAUNCHED.
+- ✅ English fixer (Opus, ≈0.36M): all 15 rows. **Clipped-page negatives vs the witness: II.49, II.50, II.63, II.66 CONFIRMED; II.62 «cannot» not in the witness extract but required by the Greek (Ἐὰν μὴ … εὑρεθῆναι … [δύνατα]ι) and the Latin *non potest*.**
+  `[?]` filled from the witness: II.66 «involuntary visitations», II.69 «the materials». II.51 «When thou seest» (witness Ὅταν); II.49 ἔτι rendered. Clipped-page terms applied; one standard clipped note per page (5 per-line notes removed; cc-009's p0528 «clipped» note removed).
+  **§D14 CONFIRMED: the numerals (1)–(50) in the Greek key the 50 anonymous scholia** ((1) Prologue, (2) I.2, (10) I.79, (19) II.78, (25) III.47, (40) IV.52, (44) IV.60, (50) IV.92; the editor's notes (b), (r), (p) agree) → T note at the scholia heading (cc-015 n4).
+  Editor's notes used: (e) I.25 γνώμη; (p) → I.35; (x) II.41 ἐπιφορᾶς; (o) IV.48 «by wandering aloft»; asterisk notes p0505/p0510 to the S notes. Left: (c) I.2 περιεκτική (editor «containing», English «all-embracing»); (u) IV.70 conjecture Πνεύματος.
+  Coordinator: cc-009 p0528 «fantasies» ×2 → «images», «irrational affection» → «irrational friendship».
+
+## Step 5 — build (Sonnet, `BUILD.md`) LAUNCHED 2026-11-29 (scholia: the (1)–(50) calls are confirmed keys → keep them, link if the builder supports an anchor).
