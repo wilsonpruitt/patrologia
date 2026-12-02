@@ -108,6 +108,12 @@ Homer, Euclid, Hippocrates, Socrates, Nero, Julius Caesar). *ariopagum* = the Ar
    ("the English follows the printing that construes, no patch toward the defective one") would render *esset*, *licet*,
    *Debet*; that rule is scoped to PL 122 and was not extended here. If extended, it is three one-word edits in 0000–0001.
    Stints 2–3: same treatment for any such site; record every printing difference with which copy agrees with the TEI.
+   ⚑ **SUPERSEDED, 2026-12-02: Wilson extended E11 to PL 63 and PL 64.** At every Convention 2 site (three here, five in
+   stint 2, two in stint 3) and at the three one-witness sites (1230D *ariocopi*, 1234C *uni*, 1238B *Cante*), the TEI is now
+   **patched toward the second printing**, whose whole word construes (`data/tei-patches/7783.json`, 13 entries marked E11); the
+   English renders the whole word and each sentence construes. Still no `[sic:]` and no `[var:]` (a printing difference accuses no
+   one); each entry below keeps our printing's reading as history. Re-chunked and re-stamped with `mark-sentences --force`:
+   343 sentences, every `⟦p⟧`/`⟦s⟧` id unchanged. The many printing differences where the TEI already construes are NOT patched.
 3. **TEI digitization faults** (both printings agree against the TEI) are patched in `data/tei-patches/7783.json` and were
    applied before the one sentence-stamping run. Stint 1 found four (below). Stints 2–3 may not re-chunk or re-stamp: a fault
    found later goes in the crux and in `data/briefs/7783-PENDING-TEI-PATCHES.md`, and the English renders the plate (style file,
@@ -148,12 +154,15 @@ Homer, Euclid, Hippocrates, Socrates, Nero, Julius Caesar). *ariopagum* = the Ar
   *esset*. Carried as *es et* (Convention 2). With *esset* the sentence says Iotarius claimed he had long doubted **whose wife
   Aeneas was**: the joke is that the master took Aeneas for a woman, which the next sentence (he would not have *tanti nominis*
   shortened) pursues.
+  ⚑ **Resolved under E11 (Wilson, 2026-12-02; E11 extended to PL 64): TEI patched toward the SECOND PRINTING** (`uxor es et` → `uxor esset`, col 1225D; second printing p606 re-read at 600 dpi, 2026-12-02). English "whose wife *es et* Aeneas" → "whose wife Aeneas was".
 - **1226C** *Aristotelis quoque tota succincta brevitas, li et voce tediosa* — our printing *li et* (dropped *c*), second
   printing *licet* ("although tedious in expression"). Carried as *li et*. The second printing also spells *taediosa*; the
   vowel is illegible on our copy.
+  ⚑ **Resolved under E11 (Wilson, 2026-12-02; E11 extended to PL 64): TEI patched toward the SECOND PRINTING** (`li et voce` → `licet voce`, col 1226C; second printing p606 re-read at 600 dpi, 2026-12-02). English "*li et* tedious in expression" → "although tedious in expression". The TEI's *tediosa* is kept (our vowel illegible; not a construal question).
 - **1226D** *De et autem discipuli subjectio in tribus consistere* — our printing *De et* (dropped *b*), second printing *Debet*
   ("the subjection of the disciple ought to consist in three things"). Carried as *De et*; as printed in our TEI the sentence
   has no finite verb, and the English, carrying the run, has none either.
+  ⚑ **Resolved under E11 (Wilson, 2026-12-02; E11 extended to PL 64): TEI patched toward the SECOND PRINTING** (`De et autem` → `Debet autem`, col 1226D; second printing p606 re-read at 600 dpi, 2026-12-02). English "*De et*, moreover, the subjection of the disciple to consist in three things" → "The subjection of the disciple, moreover, ought to consist in three things". The sentence now has its main verb.
 - **1227C** *alienare, Quam* on our copy (a comma, or a worn point); TEI and second printing *alienare. Quam*. English follows
   the TEI's full stop.
 - **1228A** *Hyacintinus* (our scan, TEI) / *Hyacinthinus* (second printing). "Hyacintine". Same person/class either way.
@@ -271,16 +280,21 @@ Same treatment as stint 1: the English follows the TEI twin, no `[sic:]`, no pat
 italics, untranslated.
 - **1230D s22** *Magna vero discipuli es commoditas* — our printing *es* + a sort-width gap; 2nd *est*. Carried *es*
   ("Great, moreover, *es* the advantage of the disciple"). With *est*: "Great is the advantage of the disciple …".
+  ⚑ **Resolved under E11 (Wilson, 2026-12-02; E11 extended to PL 64): TEI patched toward the SECOND PRINTING** (`discipuli es commoditas` → `discipuli est commoditas`, col 1230D; second printing p608 re-read at 600 dpi, 2026-12-02). English "Great, moreover, *es* the advantage" → "Great, moreover, is the advantage".
 - **1231C s41** *semper al quo consorte* — our printing *al quo* (gap = dropped *i*); 2nd *aliquo*. Carried *al quo*.
   With *aliquo*: "rejoice in some special companion".
+  ⚑ **Resolved under E11 (Wilson, 2026-12-02; E11 extended to PL 64): TEI patched toward the SECOND PRINTING** (`al quo consorte` → `aliquo consorte`, col 1231C; second printing p609 re-read at 600 dpi, 2026-12-02). English "rejoice in *al quo* special companion" → "rejoice in some special companion".
 - **1231D s47** *quaesivit cuja essem* — our printing *cuja* + gap; 2nd *cujas*. *cuja* is a real Latin word (fem. of
   archaic *cujus*, "whose"), so it is rendered literally, "asked whose I was". With *cujas*: "asked of what country I was",
   which is what Favonius goes on to ask about a stranger just off the road.
+  ⚑ **Resolved under E11 (Wilson, 2026-12-02; E11 extended to PL 64): TEI patched toward the SECOND PRINTING** (`cuja essem` → `cujas essem`, col 1231D; second printing p609 re-read at 600 dpi, 2026-12-02). English "asked whose I was" → "asked of what country I was". **Why this site counts though *cuja* is a word:** *cuja* (fem. of archaic *cujus*) needs a feminine subject, and the speaker of *essem* is male in the same sentence (*me … fatigatum, … considerantem, … suspirantem*); so *cuja essem* does not construe and *cujas* ("of what country", the stranger's question) does. Our printing's sort-space after *cuja* is the dropped *s*.
 - **1232B s55** *tamen propter a finium tenacitatem* — our printing *a finium* (gap = dropped *f*); 2nd *affinium*.
   Carried *a finium*. With *affinium*: "the tenacity of kinsmen by marriage", the first of the six causes, answered
   at 1232C (*Parentum … tenacitas*) and 1232D (*Affinibus intimavit*).
+  ⚑ **Resolved under E11 (Wilson, 2026-12-02; E11 extended to PL 64): TEI patched toward the SECOND PRINTING** (`propter a finium` → `propter affinium`, col 1232B; second printing p609 re-read at 600 dpi, 2026-12-02). English "the tenacity of *a finium*" → "the tenacity of kinsmen by marriage". (glossary: *affines* "kinsmen by marriage").
 - **1232D s63** *post bi-|ma um* — our printing *bima um* (gap = dropped *t*); 2nd *bimatum*. Carried *bima um*. With
   *bimatum*: "after a two-year span".
+  ⚑ **Resolved under E11 (Wilson, 2026-12-02; E11 extended to PL 64): TEI patched toward the SECOND PRINTING** (`post bima um` → `post bimatum`, col 1232D; second printing p609 re-read at 600 dpi, 2026-12-02). English "after *bima um*" → "after two years". ("after two years" rather than "after a two-year span" to keep 0003's word ratio within verify's 1.75 bound; same sense).
 
 ### Plate where read: TEI digitization faults (both printings against the TEI) — English renders the plate
 
@@ -316,6 +330,7 @@ own slips; none changes the English except as noted.
 - **1230D s21** *ne ariocopi mucore* — TEI *ariocopi*; 2nd *artocopi* (gen. of *artocopus*, "baker"); our scan's third
   letter is a thin x-height stroke, no crossbar visible at 300 or 600 dpi. Not settled on our plate, so no patch and no
   marker; *ariocopi* carried in italics. With *artocopi*: "the mould of the baker".
+  ⚑ **Resolved under E11 (Wilson, 2026-12-02; E11 extended to PL 64): TEI patched toward the SECOND PRINTING** (`ne ariocopi mucore` → `ne artocopi mucore`, col 1230D; second printing p608 re-read at 600 dpi, 2026-12-02). English "with the mould of the *ariocopi*" → "with the baker's mould". Licensed by E11: our printing's reading (a non-word as it stands, worn *t* or *i*) does not construe, and the second printing prints *artocopi*, gen. of *artocopus* "baker". Our scan p622 re-read at 600 dpi: still unsettled, which E11 does not require.
 
 ### Marker fired
 
@@ -492,6 +507,7 @@ Filed in `data/briefs/7783-PENDING-TEI-PATCHES.md` (Convention 3; not patched by
   *uti* clean. Neither printing prints the TEI's *n*: the TEI has filled our gap with a wrong letter. Rendered *uti*, "not
   knowing how to use the things taken away" (*ablatisque … uti*). ⚑ This is the one patch resting on our printing's
   absence of a letter rather than its presence; the orchestrator may prefer to hold it with the *ariocopi*/*Cante* class.
+  ⚑ **Resolved under E11 (Wilson, 2026-12-02; E11 extended to PL 64): TEI patched toward the SECOND PRINTING** (`Fontinus uni nesciens` → `Fontinus uti nesciens`, col 1234C; second printing p610 re-read at 600 dpi, 2026-12-02). English "not knowing how to use" → unchanged (the English already rendered *uti*). Applied under E11 rather than as a digitization fault: our printing shows a gap, the second printing prints *uti*, and *uni nesciens* does not construe.
 
 ### Convention 2 sites (dropped sort in our printing, copied by the TEI; the second printing prints the full word)
 
@@ -500,8 +516,10 @@ italics, untranslated.
 - **1234C s18** *non enim discentis inte est probris affatibus* — our printing *inte est* (gap = dropped *r*); 2nd *interest*.
   Carried *inte est*; the English clause keeps its *non* ("it is not of the learner *inte est* …"). With *interest*: "for it
   is not in the learner's interest to incite the regent with reproachful and contumelious addresses."
+  ⚑ **Resolved under E11 (Wilson, 2026-12-02; E11 extended to PL 64): TEI patched toward the SECOND PRINTING** (`inte est probris` → `interest probris`, col 1234C; second printing p610 re-read at 600 dpi, 2026-12-02). English "for it is not of the learner *inte est* to incite" → "for it is not in the learner's interest to incite". The *non* is kept.
 - **1237D s64** *planeticisque favo is simulacro est congaudendum* — our printing *favo is* (gap = dropped *r*, 600 dpi); 2nd
   *favoris*. Carried *favo is*. With *favoris*: "with the wandering one must rejoice in a semblance of favour".
+  ⚑ **Resolved under E11 (Wilson, 2026-12-02; E11 extended to PL 64): TEI patched toward the SECOND PRINTING** (`favo is simulacro` → `favoris simulacro`, col 1237D; second printing p612 re-read at 600 dpi, 2026-12-02). English "with the wandering [1237D] *favo is* one must rejoice together in semblance" → "with the wandering [1237D] one must rejoice together in a semblance of favour".
 
 ### Unresolved: one witness only
 
@@ -509,6 +527,7 @@ italics, untranslated.
   stems with no arch visible above or below, so *u* and *n* cannot be told apart in this face. Not settled on our plate, so
   no patch and no marker (stint 2's *ariocopi* precedent); *Cante* carried in italics. With *Caute*: "Cautiously and
   splendidly one must smile in turn on provision". (*Caute* opens a sentence at 1234D too, s22.)
+  ⚑ **Resolved under E11 (Wilson, 2026-12-02; E11 extended to PL 64): TEI patched toward the SECOND PRINTING** (`Cante splendideque` → `Caute splendideque`, col 1238B; second printing p612 re-read at 600 dpi, 2026-12-02). English "*Cante* and splendidly" → "Cautiously and splendidly". Licensed by E11: *Cante* is not a word and does not construe; *Caute* does, and the second printing prints it (first letter slightly damaged, *aute* clean).
 
 ### Printing differences (TEI = our scan unless said; the English follows the TEI)
 
@@ -685,7 +704,7 @@ continuous statement. The lines read as an enigma; no source is offered. Wilson 
 Read 0004 and 0005 against the Latin for one thing: a sentence that contradicts its neighbour, and every negation carried.
 Negations checked in **0004**: *Nullum … unquam* (s3), *ne … committat* (s9), *Nec omnino … credat* (s11), *nil aliud quam*
 (s11), *et non inveniendis* (s12), *raro reperit*, *invitus* (s15), *ne si muta fuerit* (s17), *non enim … inte est* (s18,
-negation kept outside the carried run), *Nec licet … nisi jussus debet* (s19), *Nonne* (s20), *nesciens* (s20), *nunquam
+negation kept outside the carried run) [2026-12-02: now *non enim … interest* under E11; the *non* stands], *Nec licet … nisi jussus debet* (s19), *Nonne* (s20), *nesciens* (s20), *nunquam
 invidebit* (s20), *nunquam … confessus* (s24). In **0005**: *nec … nec* (s1), *nunquam lucidiori* (s1), *non solum … verum
 etiam* (s1), *nusquam … nisi* (s4), *ne confundantur* (s7), *nulla … res* (s10), *non dico* (s11), *non annis, non negligens,
 nec arrogans* (s12), *non annis* (s20), *Non negligens* (s21), *Non sit arrogans* (s23), *nunquam fideliter* (s23),

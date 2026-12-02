@@ -1,5 +1,5 @@
 {
- "note": "Corrections to the Corpus Corporum TEI for 7783 (De disciplina scholarium, PL 64.1223D-1238D), applied by chunk-work.mjs BEFORE the transform. These correct the DIGITIZATION only. Each site read at the plate in stint 1 (A6a, 2026-12-02) on BOTH copies of PL 64 on disk: our scan raw/scans/pl064/pl064.pdf (PDF page = (column + 15)/2) and the second printing raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (PDF page = (column - 13)/2); both print the patched reading. See src/english/7783/cruces.md (Stint 1, TEI patches).",
+ "note": "Corrections to the Corpus Corporum TEI for 7783 (De disciplina scholarium, PL 64.1223D-1238D), applied by chunk-work.mjs BEFORE the transform. These correct the DIGITIZATION only. Each site read at the plate in stint 1 (A6a, 2026-12-02) on BOTH copies of PL 64 on disk: our scan raw/scans/pl064/pl064.pdf (PDF page = (column + 15)/2) and the second printing raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (PDF page = (column - 13)/2); both print the patched reading. See src/english/7783/cruces.md (Stint 1, TEI patches). E11 extension (Wilson, 2026-12-02): the later entries marked 'E11' are NOT digitization faults but printing differences; the TEI is patched toward the printing whose reading construes (read at 600 dpi, 2026-12-02), and the cruces record the other printing. No marker is fired for them.",
  "patches": [
   {
    "col": "1227D",
@@ -55,6 +55,97 @@
    "find": "Subministrandum",
    "replace": "Subministrantium",
    "why": "TEI 'Subministrandum' departs from both printings: the -ntium ending is clear on our scan at 600 dpi and clean on the second printing. Proposed in stint 3.",
+   "work": "De disciplina scholarium (PL 64)"
+  },
+  {
+   "col": "1225D",
+   "find": "uxor es et",
+   "replace": "uxor esset",
+   "why": "Printing difference resolved under translation-style E11 as extended to PL 64 (Wilson, 2026-12-02): our scan raw/scans/pl064/pl064.pdf p620 (col + 15)/2 prints 'es et' (copied by the TEI), a dropped s, the sort-space left; the second printing raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf p606 (col - 13)/2 prints 'esset', which construes (read at 600 dpi, 2026-12-02). See src/english/7783/cruces.md.",
+   "work": "De disciplina scholarium (PL 64)"
+  },
+  {
+   "col": "1226C",
+   "find": "li et voce",
+   "replace": "licet voce",
+   "why": "Printing difference resolved under translation-style E11 as extended to PL 64 (Wilson, 2026-12-02): our scan raw/scans/pl064/pl064.pdf p620 (col + 15)/2 prints 'li et' (copied by the TEI), a dropped c; the second printing raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf p606 (col - 13)/2 prints 'licet', which construes (read at 600 dpi, 2026-12-02). See src/english/7783/cruces.md.",
+   "work": "De disciplina scholarium (PL 64)"
+  },
+  {
+   "col": "1226D",
+   "find": "De et autem",
+   "replace": "Debet autem",
+   "why": "Printing difference resolved under translation-style E11 as extended to PL 64 (Wilson, 2026-12-02): our scan raw/scans/pl064/pl064.pdf p620 (col + 15)/2 prints 'De et' (copied by the TEI), a dropped b, leaving the sentence without a finite verb; the second printing raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf p606 (col - 13)/2 prints 'Debet', which construes (read at 600 dpi, 2026-12-02). See src/english/7783/cruces.md.",
+   "work": "De disciplina scholarium (PL 64)"
+  },
+  {
+   "col": "1230D",
+   "find": "discipuli es commoditas",
+   "replace": "discipuli est commoditas",
+   "why": "Printing difference resolved under translation-style E11 as extended to PL 64 (Wilson, 2026-12-02): our scan raw/scans/pl064/pl064.pdf p622 (col + 15)/2 prints 'es' (copied by the TEI), a dropped t ('es' gives a second-person verb with a third-person subject); the second printing raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf p608 (col - 13)/2 prints 'est', which construes (read at 600 dpi, 2026-12-02). See src/english/7783/cruces.md.",
+   "work": "De disciplina scholarium (PL 64)"
+  },
+  {
+   "col": "1230D",
+   "find": "ne ariocopi mucore",
+   "replace": "ne artocopi mucore",
+   "why": "Printing difference resolved under translation-style E11 as extended to PL 64 (Wilson, 2026-12-02): our scan raw/scans/pl064/pl064.pdf p622 (col + 15)/2 prints 'ariocopi' (copied by the TEI), a non-word whose third letter is a thin stroke with no crossbar visible at 300 or 600 dpi (worn t or i: our plate cannot settle it; held in stint 2 for one-witness doubt, now licensed by E11); the second printing raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf p608 (col - 13)/2 prints 'artocopi', which construes (read at 600 dpi, 2026-12-02). See src/english/7783/cruces.md.",
+   "work": "De disciplina scholarium (PL 64)"
+  },
+  {
+   "col": "1231C",
+   "find": "al quo consorte",
+   "replace": "aliquo consorte",
+   "why": "Printing difference resolved under translation-style E11 as extended to PL 64 (Wilson, 2026-12-02): our scan raw/scans/pl064/pl064.pdf p623 (col + 15)/2 prints 'al quo' (copied by the TEI), a dropped i; the second printing raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf p609 (col - 13)/2 prints 'aliquo', which construes (read at 600 dpi, 2026-12-02). See src/english/7783/cruces.md.",
+   "work": "De disciplina scholarium (PL 64)"
+  },
+  {
+   "col": "1231D",
+   "find": "cuja essem",
+   "replace": "cujas essem",
+   "why": "Printing difference resolved under translation-style E11 as extended to PL 64 (Wilson, 2026-12-02): our scan raw/scans/pl064/pl064.pdf p623 (col + 15)/2 prints 'cuja' (copied by the TEI), a dropped s, the sort-space left; 'cuja' is a word (fem. of archaic 'cujus') but does not construe here: it needs a feminine subject and the speaker is male (fatigatum, considerantem, suspirantem in the same sentence); the second printing raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf p609 (col - 13)/2 prints 'cujas', which construes (read at 600 dpi, 2026-12-02). See src/english/7783/cruces.md.",
+   "work": "De disciplina scholarium (PL 64)"
+  },
+  {
+   "col": "1232B",
+   "find": "propter a finium",
+   "replace": "propter affinium",
+   "why": "Printing difference resolved under translation-style E11 as extended to PL 64 (Wilson, 2026-12-02): our scan raw/scans/pl064/pl064.pdf p623 (col + 15)/2 prints 'a finium' (copied by the TEI), a dropped f; the second printing raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf p609 (col - 13)/2 prints 'affinium', which construes (read at 600 dpi, 2026-12-02). See src/english/7783/cruces.md.",
+   "work": "De disciplina scholarium (PL 64)"
+  },
+  {
+   "col": "1232D",
+   "find": "post bima um",
+   "replace": "post bimatum",
+   "why": "Printing difference resolved under translation-style E11 as extended to PL 64 (Wilson, 2026-12-02): our scan raw/scans/pl064/pl064.pdf p623 (col + 15)/2 prints 'bima um' (copied by the TEI), a dropped t; the second printing raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf p609 (col - 13)/2 prints 'bimatum', which construes (read at 600 dpi, 2026-12-02). See src/english/7783/cruces.md.",
+   "work": "De disciplina scholarium (PL 64)"
+  },
+  {
+   "col": "1234C",
+   "find": "inte est probris",
+   "replace": "interest probris",
+   "why": "Printing difference resolved under translation-style E11 as extended to PL 64 (Wilson, 2026-12-02): our scan raw/scans/pl064/pl064.pdf p624 (col + 15)/2 prints 'inte est' (copied by the TEI), a dropped r; the second printing raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf p610 (col - 13)/2 prints 'interest', which construes (read at 600 dpi, 2026-12-02). See src/english/7783/cruces.md.",
+   "work": "De disciplina scholarium (PL 64)"
+  },
+  {
+   "col": "1234C",
+   "find": "Fontinus uni nesciens",
+   "replace": "Fontinus uti nesciens",
+   "why": "Printing difference resolved under translation-style E11 as extended to PL 64 (Wilson, 2026-12-02): our scan raw/scans/pl064/pl064.pdf p624 (col + 15)/2 prints 'u i' (copied by the TEI), a sort-width gap with no trace of a letter at 600 dpi; the TEI filled the gap with an n, which neither printing prints ('uni nesciens' does not construe; held in stint 3); the second printing raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf p610 (col - 13)/2 prints 'uti', which construes (read at 600 dpi, 2026-12-02). See src/english/7783/cruces.md.",
+   "work": "De disciplina scholarium (PL 64)"
+  },
+  {
+   "col": "1237D",
+   "find": "favo is simulacro",
+   "replace": "favoris simulacro",
+   "why": "Printing difference resolved under translation-style E11 as extended to PL 64 (Wilson, 2026-12-02): our scan raw/scans/pl064/pl064.pdf p626 (col + 15)/2 prints 'favo is' (copied by the TEI), a dropped r; the second printing raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf p612 (col - 13)/2 prints 'favoris', which construes (read at 600 dpi, 2026-12-02). See src/english/7783/cruces.md.",
+   "work": "De disciplina scholarium (PL 64)"
+  },
+  {
+   "col": "1238B",
+   "find": "Cante splendideque",
+   "replace": "Caute splendideque",
+   "why": "Printing difference resolved under translation-style E11 as extended to PL 64 (Wilson, 2026-12-02): our scan raw/scans/pl064/pl064.pdf p626 (col + 15)/2 prints 'Cante (u and n indistinguishable in this face at 600 dpi)' (copied by the TEI), a non-word as the TEI reads it (held in stint 3 for one-witness doubt); the second printing raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf p612 (col - 13)/2 prints 'Caute', which construes (read at 600 dpi, 2026-12-02). See src/english/7783/cruces.md.",
    "work": "De disciplina scholarium (PL 64)"
   }
  ]

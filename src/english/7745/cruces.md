@@ -37,6 +37,8 @@ The two printings each have errors the other lacks: our scan has *Geometrica* (1
 alone adds an inline query *servus (secundus?) est*, and at 1358C our scan prints *quos Nilus* where the TEI's printing has *quos
 nullus*. Which is the first printing is not settled here (the archive metadata of the witness says 1844, which cannot be right for
 PL 63; our scan's queries and corrections look like a later corrected printing). **Wilson to rule; the convention below holds until then.**
+⚑ **Ruled 2026-12-02: E11 extended to PL 63 and PL 64.** Where the two printings differ and only one construes, the English follows
+that one and the TEI is patched toward it (six sites in this work, all toward our scan: §1 convention 1, C2, C41–C45, §Z).
 
 ### Variant table, cols 1352D–1357C (our scan vs TEI = second witness)
 
@@ -57,7 +59,7 @@ PL 63; our scan's queries and corrections look like a later corrected printing).
 | 1355A | *augustinorum quae* | *augustinorum, quae* | TEI |
 | 1355A | *quae loco colliva* | *quae loca colliva* | TEI |
 | 1355B | *De domus proprietate* | *De domo proprietas* | TEI, literally ("On the house, property.") |
-| 1355B | *caeterorum ratione finis; inter plures* | *caeterorum sine rationis, inter plures* | **our scan** (the one exception, see C2) |
+| 1355B | *caeterorum ratione finis; inter plures* | *caeterorum sine rationis, inter plures* | **our scan** (the one exception, see C2); TEI patched to it under E11, 2026-12-02 |
 | 1355B | *possessiones : dum hoc* | *possessiones, dum hoc* | TEI |
 | 1355C | *haec sunt : non quod* | *haec sunt, non quod* | TEI |
 | 1355C | *habebit ; quae res* | *habebit, quae res* | TEI |
@@ -209,6 +211,9 @@ boundary-mark"). Where a name and a description are joined by *sive* or *id est*
    **One exception, by analogy with translation-style E11 (ruled for PL 122 only):** where the twin's reading does not construe and
    the other printing's PRINTED reading does, the English follows the construing printed reading, with a crux and no marker.
    Used once in stint 1 (C2). Never on a guess: the construing reading must be printed in one of the two copies.
+   ⚑ **Superseded at six sites, 2026-12-02: Wilson extended E11 to PL 63.** The six exception sites (C2, C41–C45) are now
+   **patched in the TEI toward our scan** (`data/tei-patches/7745.json`), so the Latin pane and the English agree; the crux records
+   the second printing. Every other printing difference in this work still follows the TEI as above (both readings construe).
 2. **`[sic:]`** only where BOTH printings carry the same defective type (read on our scan and on the second witness). Stint 1: one,
    1353D *quibusdem*.
 3. **Numerals.** Arabic numerals pass through exactly as our Latin prints them, including the ones our scan prints differently
@@ -257,6 +262,7 @@ design; `inject-plate-notes.mjs 7745 --dry-run`: 0 notes, 0 injected, 0 skipped.
   line of the others by the reckoning of the boundary". **The English follows our scan's printed reading** (convention 1's exception)
   with no marker. Proposed for Wilson: a TEI patch toward our scan here (`sine rationis,` → `ratione finis;`) if the E11 ruling is
   extended to PL 63. Not written: the brief licenses patches for digitization faults only, and this is a printing difference.
+  ⚑ **Resolved under E11 (Wilson, 2026-12-02; E11 extended to PL 63): TEI patched toward OUR SCAN** (`sine rationis` → `ratione finis`, `data/tei-patches/7745.json`, col 1355B); the Latin pane now prints our scan's reading and the English agrees with it. The second printing's reading is recorded here; no marker. Only the two words were patched: the TEI's comma after them stands (our scan prints a semicolon; the English has the comma). Our scan re-read at 600 dpi, p683, 2026-12-02: *ratione finis;*.
 - **C3 · 1355B *De domo proprietas.*** (twin and second witness; our scan *De domus proprietate*). Rendered literally "On the house,
   property." A list label, elliptical but not a false statement; the exception was not used.
 - **C4 · 1352D–1353A *Quoniam … cujus disciplinae magistri mensores ante dicebantur.*** The *quoniam* clause has no main clause;
@@ -395,17 +401,17 @@ sites of one column region).
 | 16 | 1360B | *hinc disputationis sumamus exordium* | *huic* | = TEI | TEI, "let us take for it" |
 | 17 | 1360B | *denominativa sunt? Hoc autem* | *sunt, hoc autem* | = TEI | TEI (Pattern 8) |
 | 18 | 1360D | *sese porrexerint* | *perrexerint* | = TEI | TEI, "have proceeded" |
-| 19 | 1361A | *summa succrescit* | *sucorescit* | = TEI | **our scan** (exception, C41) |
-| 20 | 1361B | *vel quid unquam monstruosum* | *quidun quam* | = TEI | **our scan** (exception, C42) |
+| 19 | 1361A | *summa succrescit* | *sucorescit* | = TEI | **our scan** (exception, C41); TEI patched under E11 |
+| 20 | 1361B | *vel quid unquam monstruosum* | *quidun quam* | = TEI | **our scan** (exception, C42); TEI patched under E11 |
 | 21 | 1361B | *sortiretur; inter* / *dicitur esse, virtutis* | *,* / no comma | = TEI | TEI |
-| 22 | 1361B–C | *remittitur; sed medietatem obtinet* | *remittitur. Sed medietatis obtinet* | = TEI (*medietatis*, worn but legible) | **our scan's *medietatem*** (exception, C43); TEI's stop kept |
+| 22 | 1361B–C | *remittitur; sed medietatem obtinet* | *remittitur. Sed medietatis obtinet* | = TEI (*medietatis*, worn but legible) | **our scan's *medietatem*** (exception, C43; TEI patched under E11); TEI's stop kept |
 | 23 | 1361C | *partem mediam. id est 3* ; *3, 2 1* | *mediam, id est* ; *3, 2, 1* | = TEI | TEI |
 | 24 | 1361D | *post hos 416* | *496* | = TEI | TEI numeral (numeral table) |
 | 25 | 1361D | *quinque majoris partibus* ; *superpartiens, His* | *majori* ; *superpartiens. His* | = TEI | TEI |
 | 26 | 1362A | *numerus, multiplex* ; *Minoris vero numeri* ; *subsistens atque* | no comma ; *Minores* ; *subsistens, atque* | = TEI | TEI, "the lesser numbers" |
 | 27 | 1362B–D | *perficimus. Superius* ; *28; et 12 si jungas, faciunt* ; *28 idem erit* ; *totum numerum ex* | *,* ; *28, et 12 si jungas faciunt* ; *28, idem* ; *numerum, ex* | = TEI | TEI |
 | 28 | 1362C | *24 in 96* | *546* | = TEI | TEI numeral (numeral table) |
-| 29 | 1363A–C | *clarescat, hic* ; *incipientes* ; *multiplicitatis ostenditur* ; *parallelitatis* ; *accrescunt, Quam* | *clarescat. Hic* ; *insipientes* ; *multiplicatis* ; *paralitatis* ; *accrescunt. Quam* | = TEI | TEI except **incipientes** and **parallelitatis** (exception, C44, C45); *multiplicatis* kept (C46) |
+| 29 | 1363A–C | *clarescat, hic* ; *incipientes* ; *multiplicitatis ostenditur* ; *parallelitatis* ; *accrescunt, Quam* | *clarescat. Hic* ; *insipientes* ; *multiplicatis* ; *paralitatis* ; *accrescunt. Quam* | = TEI | TEI except **incipientes** and **parallelitatis** (exception, C44, C45; TEI patched under E11); *multiplicatis* kept (C46) |
 | 30 | 1363C–D | *quidditate* ; *secundus scundum* ; *sesquiatera* | *quiditate* ; *secundum* ; *sesquialtera* | = TEI | TEI (same words; our scan's *scundum*, *sesquiatera* are its own type) |
 | 31 | 1364A–C | *deinceps, Si* ; *conservetur? Praeterea* ; *species superparticulares* ; *sunt; longilateros* ; *multiplicant; circum* ; *tertia; uni* | *deinceps. Si* ; *conservetur. Praeterea* ; *superparticularis* ; *,* ; *,* ; *tertia uni* | = TEI | TEI |
 
@@ -493,18 +499,23 @@ checked zero on all four pages again (no foot rule, no keys).
   with the subject: "as something impressed with a sign of the best figure".
 - **C41 · 1361A *summa sucorescit*** (TEI = 204): not a word. **Our scan prints *succrescit***, which construes ("grows up").
   English follows our scan (convention 1 exception, the second use in the work). Proposed for Wilson with C2.
+  ⚑ **Resolved under E11 (Wilson, 2026-12-02; E11 extended to PL 63): TEI patched toward OUR SCAN** (`summa sucorescit` → `summa succrescit`, `data/tei-patches/7745.json`, col 1361A); the Latin pane now prints our scan's reading and the English agrees with it. The second printing's reading is recorded here; no marker.
 - **C42 · 1361B *vel quidun quam monstruosum*** (TEI = 204): the division does not construe. **Our scan *vel quid unquam***.
   English follows our scan: "or anything monstrous of nature ever stole in". Exception, third use.
+  ⚑ **Resolved under E11 (Wilson, 2026-12-02; E11 extended to PL 63): TEI patched toward OUR SCAN** (`quidun quam` → `quid unquam`, `data/tei-patches/7745.json`, col 1361B); the Latin pane now prints our scan's reading and the English agrees with it. The second printing's reading is recorded here; no marker.
 - **C43 · 1361B–C *Sed medietatis obtinet*** (TEI = 204, *medietatis* worn on 204 but legible): genitive with no noun for
   *obtinet* to take. **Our scan *medietatem obtinet***: "it holds the mean". Exception, fourth use. The TEI's full stop before
   *Sed* is kept (our scan has a semicolon).
+  ⚑ **Resolved under E11 (Wilson, 2026-12-02; E11 extended to PL 63): TEI patched toward OUR SCAN** (`Sed medietatis obtinet` → `Sed medietatem obtinet`, `data/tei-patches/7745.json`, col 1361B–C); the Latin pane now prints our scan's reading and the English agrees with it. The second printing's reading is recorded here; no marker. The TEI's full stop before *Sed* still stands.
 - **C44 · 1363A *qui scilicet a 4 angulum insipientes*** (TEI = 204): *insipientes* "foolish" leaves *angulum* without a verb.
   **Our scan *incipientes***: "beginning the corner from 4". Exception, fifth use.
+  ⚑ **Resolved under E11 (Wilson, 2026-12-02; E11 extended to PL 63): TEI patched toward OUR SCAN** (`angulum insipientes` → `angulum incipientes`, `data/tei-patches/7745.json`, col 1363A); the Latin pane now prints our scan's reading and the English agrees with it. The second printing's reading is recorded here; no marker.
 - **C45 · 1363C *secundum paralitatis factam naturaliter connexionem*** (TEI = 204): *paralitatis* is not a word. **Our scan
   *parallelitatis***: "the connexion of parallelism". Exception, sixth use. (All six exception sites are the same shape: a
   non-construing reading in the second printing, a clean construing one in ours. That is evidence for stint 1's guess that our
   scan is the later, corrected printing. Wilson to rule on whether E11 extends to PL 63; if not, these six sites revert to the
   TEI with the non-word class of Pattern 7.)
+  ⚑ **Resolved under E11 (Wilson, 2026-12-02; E11 extended to PL 63): TEI patched toward OUR SCAN** (`secundum paralitatis` → `secundum parallelitatis`, `data/tei-patches/7745.json`, col 1363C); the Latin pane now prints our scan's reading and the English agrees with it. The second printing's reading is recorded here; no marker. Our scan re-read at 600 dpi on pp. 686–687, 2026-12-02, at all five of C41–C45: *succrescit*, *quid unquam*, *medietatem*, *incipientes*, *parallelitatis*, each clean.
 - **C46 · 1363B *prima species multiplicatis ostenditur*** (TEI = 204; our scan *multiplicitatis*). The TEI construes (ablative
   "in the multiplied [numbers]"), so the exception is NOT used; rendered so. Our scan's reading matches 1363B *triplex species
   multiplicitatis* two sentences later.
@@ -562,7 +573,7 @@ corpore*; 1361A *minorem summam*; *toto termino minor*; 1361B *minus oculo* ("an
 superant* (its parts surpass it); 1360A *his sublatis … tolluntur*. **Result: 0 sites. All three chunks read and clean.** The one
 polarity question in the range is between the two printings, not ours (C36, *nullus* / *Nilus*).
 
-## §Z · Blind polarity read (Opus, 2026-12-02): 6 sites, 1 ours (rule pending), 5 Migne's / the printings'
+## §Z · Blind polarity read (Opus, 2026-12-02): 6 sites, 1 ours (resolved under E11, 2026-12-02), 5 Migne's / the printings'
 
 The blind reader read all five chunks without the cruces or the scan (about 56 negation sites and about 150 comparative, ordinal
 and numeral relations). Findings, each checked against the cruces after the fact:
@@ -573,6 +584,10 @@ and numeral relations). Findings, each checked against the cruces after the fact
    1361B *quid unquam*, 1361C *medietatem*, 1363A *incipientes*, 1363C *parallelitatis*). **Two ways to close it, both small:
    (a) extend E11 to PL 63 and patch the TEI at all six sites to our scan's reading (the English then agrees with its Latin pane); or
    (b) revert the English at the six sites to the TEI's printed words, rendered literally, with the construable reading in the crux.**
+   ⚑ **CLOSED, 2026-12-02: Wilson ruled (a).** E11 extended to PL 63 and PL 64; the TEI is patched toward our scan at all six
+   sites (`data/tei-patches/7745.json`, 1355B, 1361A, 1361B, 1361B–C, 1363A, 1363C), the work re-chunked and re-stamped with
+   `mark-sentences --force` (243 sentences, every `⟦p⟧`/`⟦s⟧` id unchanged; only the six readings changed in the Latin). The English
+   needed no change: checked at each site against the new Latin pane. See C2, C41–C45.
 2. **Source: 0002 ¶5 s1, 1358C** *quos nullus … infundebat* ("which no one used to flood"); 0000 ¶1 s2 prints *Nilus*. Kept literal.
 3. **Source: 0002 ¶15 s1, 1359A** *aliquatenus post arithmeticam servus est, aliquatenus tertius*: an ordinal (*secundus*) is expected.
 4. **Source: 0003 ¶1 s6/s8, 1361D** *intra millenarium 416* against *post hos 496* (496 is the perfect number); *800 et 128* for 8128.

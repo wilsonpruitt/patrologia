@@ -500,6 +500,15 @@ toward the defective printing.** Where the plate is the sound one, patch toward 
 where the two readings are a printing difference, never on a guess: the scanned reading must be read
 at the plate, and the construing one must be printed somewhere (TEI or a copy), not conjectured.
 
+**E11 EXTENDED to PL 63 and PL 64 (Wilson, 2026-12-02).** The same rule governs the Boethius works (A5 *Ars geometriae et arithmeticae*,
+PL 63; A6 *De disciplina scholarium*, PL 64): our scan and the TEI's copy-text are two printings of Migne (PL 63: the TEI follows the second
+printing; PL 64: the TEI mostly follows our scan), and the English follows the reading that construes, printed in one of them and never
+conjectured. ⚠ **One difference from PL 122, because the TEI can side with the DEFECTIVE printing here: the TEI is patched TOWARD the construing printing**
+(`data/tei-patches/<idno>.json`, `why` naming both printings and pages), so the Latin pane and the English agree. A printing difference never takes
+`[sic:]`/`[var:]` (it accuses no one); the crux records the other printing. It applies only where the TEI's/our-scan's reading does NOT construe:
+where it construes and only the other printing differs, nothing changes. Dropped or split type that the TEI copied (*es et* for *esset*) is the
+commonest case. Worked sites: A5 1355B *ratione finis*; A6 1226D *Debet*. Unchanged: the plate is the sound one, patch toward the plate as before.
+
 ### E12. A single-letter non-word with an obvious reading — sense plus crux, no marker (Wilson, 2026-09-16)
 
 PL 122 bars a `[sic:]` resting on one letter (the witnesses can't settle letters), and Pattern 7 allows

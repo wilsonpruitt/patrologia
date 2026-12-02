@@ -1,5 +1,5 @@
 {
- "note": "Corrections to the Corpus Corporum TEI for 7745 (Ars geometriae et arithmeticae, PL 63.1353A-1364D), applied by chunk-work.mjs BEFORE the transform. These correct the DIGITIZATION only. Both sites read at the plate in stint 2 on THREE copies: our scan (pl063.pdf) and two copies of a second printing (raw/scans/pl063-w2/) agree with each other against the TEI. See src/english/7745/cruces.md (Stint 2).",
+ "note": "Corrections to the Corpus Corporum TEI for 7745 (Ars geometriae et arithmeticae, PL 63.1353A-1364D), applied by chunk-work.mjs BEFORE the transform. These correct the DIGITIZATION only. Both sites read at the plate in stint 2 on THREE copies: our scan (pl063.pdf) and two copies of a second printing (raw/scans/pl063-w2/) agree with each other against the TEI. See src/english/7745/cruces.md (Stint 2). E11 extension (Wilson, 2026-12-02): the later entries marked 'E11' are NOT digitization faults but printing differences; the TEI is patched toward the printing whose reading construes (read at 600 dpi, 2026-12-02), and the cruces record the other printing. No marker is fired for them.",
  "patches": [
   {
    "col": "1359C",
@@ -13,6 +13,48 @@
    "find": "In parte superparticularis",
    "replace": "In secunda parte superparticularis",
    "why": "TEI drops 'secunda': our scan and the second printing both print 'In secunda parte'; the English already renders 'In the second part'.",
+   "work": "Ars geometriae et arithmeticae (PL 63)"
+  },
+  {
+   "col": "1355B",
+   "find": "sine rationis",
+   "replace": "ratione finis",
+   "why": "Printing difference resolved under translation-style E11 as extended to PL 63 (Wilson, 2026-12-02): TEI 'sine rationis' transcribes the second printing (the second printing patrologiaecurs204unkngoog p685 (col + 15)/2), which prints it and does not construe (no noun for 'sine', genitive with no head); our scan raw/scans/pl063/pl063.pdf p683 (col + 11)/2 prints 'ratione finis', which construes. The English already followed our scan. See src/english/7745/cruces.md §Z. Only the two words are patched; the TEI's comma after them is kept (our scan prints a semicolon; the English has the comma).",
+   "work": "Ars geometriae et arithmeticae (PL 63)"
+  },
+  {
+   "col": "1361A",
+   "find": "summa sucorescit",
+   "replace": "summa succrescit",
+   "why": "Printing difference resolved under translation-style E11 as extended to PL 63 (Wilson, 2026-12-02): TEI 'sucorescit' transcribes the second printing (the second printing patrologiaecurs204unkngoog p688 (col + 15)/2), which prints it and does not construe (a non-word); our scan raw/scans/pl063/pl063.pdf p686 (col + 11)/2 prints 'succrescit', which construes. The English already followed our scan. See src/english/7745/cruces.md §Z.",
+   "work": "Ars geometriae et arithmeticae (PL 63)"
+  },
+  {
+   "col": "1361B",
+   "find": "quidun quam",
+   "replace": "quid unquam",
+   "why": "Printing difference resolved under translation-style E11 as extended to PL 63 (Wilson, 2026-12-02): TEI 'quidun quam' transcribes the second printing (the second printing patrologiaecurs204unkngoog p688 (col + 15)/2), which prints it and does not construe (the word division leaves two non-words); our scan raw/scans/pl063/pl063.pdf p686 (col + 11)/2 prints 'quid unquam', which construes. The English already followed our scan. See src/english/7745/cruces.md §Z.",
+   "work": "Ars geometriae et arithmeticae (PL 63)"
+  },
+  {
+   "col": "1361B",
+   "find": "Sed medietatis obtinet",
+   "replace": "Sed medietatem obtinet",
+   "why": "Printing difference resolved under translation-style E11 as extended to PL 63 (Wilson, 2026-12-02): TEI 'medietatis' transcribes the second printing (the second printing patrologiaecurs204unkngoog p688 (col + 15)/2), which prints it and does not construe (a genitive with nothing to govern it as the object of 'obtinet'); our scan raw/scans/pl063/pl063.pdf p686 (col + 11)/2 prints 'medietatem', which construes. The English already followed our scan. See src/english/7745/cruces.md §Z.",
+   "work": "Ars geometriae et arithmeticae (PL 63)"
+  },
+  {
+   "col": "1363A",
+   "find": "angulum insipientes",
+   "replace": "angulum incipientes",
+   "why": "Printing difference resolved under translation-style E11 as extended to PL 63 (Wilson, 2026-12-02): TEI 'insipientes' transcribes the second printing (the second printing patrologiaecurs204unkngoog p689 (col + 15)/2), which prints it and does not construe ('foolish' leaves 'angulum' with no verb); our scan raw/scans/pl063/pl063.pdf p687 (col + 11)/2 prints 'incipientes', which construes. The English already followed our scan. See src/english/7745/cruces.md §Z.",
+   "work": "Ars geometriae et arithmeticae (PL 63)"
+  },
+  {
+   "col": "1363C",
+   "find": "secundum paralitatis",
+   "replace": "secundum parallelitatis",
+   "why": "Printing difference resolved under translation-style E11 as extended to PL 63 (Wilson, 2026-12-02): TEI 'paralitatis' transcribes the second printing (the second printing patrologiaecurs204unkngoog p689 (col + 15)/2), which prints it and does not construe (a non-word); our scan raw/scans/pl063/pl063.pdf p687 (col + 11)/2 prints 'parallelitatis', which construes. The English already followed our scan. See src/english/7745/cruces.md §Z.",
    "work": "Ars geometriae et arithmeticae (PL 63)"
   }
  ]
