@@ -1,0 +1,36 @@
+{
+  "generated": "scripts/index-work.mjs",
+  "workIdno": 2786,
+  "textIdno": 7779,
+  "title": "Confessio fidei",
+  "authors": [
+    "Boetius"
+  ],
+  "authorsDisplay": [
+    "Boethius"
+  ],
+  "series": "pl",
+  "volume": 64,
+  "colFirst": "1333a",
+  "colLast": "1338c",
+  "counts": {
+    "scripture": 0,
+    "fontes": 0,
+    "heads": 1,
+    "headnotes": 0,
+    "unparsed": 0
+  },
+  "scripture": [],
+  "fontes": [],
+  "heads": [
+    {
+      "la": "[cn: | Opusculum hoc, quod nunc primum publici juris facimus, Boetii esse, ipse orationis stylus et mysteriorum religionis Christianæ series compendiosa sic confirmant, ut addere minime necesse sit exstare ejus nomine illud in meo, Fossatensi, Regio et S. Victoris codicib., ut eos taceam ex quibus idem jam olim monuerat Tritemius, qui librum de Fide vocat.] Confessio fidei",
+      "column": "1333a",
+      "chunk": 0,
+      "en": "[nt: That this little work, which we now make public for the first time, is Boethius's, the very style of its diction and its compendious sequence of the mysteries of the Christian religion so confirm, that it is not at all necessary to add that it exists under his name in my manuscript, and in the Fossés, the Royal and the St Victor manuscripts, to say nothing of those from which Tritemius long ago gave notice of the same, who calls the book On Faith.] Confession of Faith"
+    }
+  ],
+  "headnotes": [],
+  "unparsed": [],
+  "proseNotes": []
+}

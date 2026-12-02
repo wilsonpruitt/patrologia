@@ -35,9 +35,15 @@ Each work is its own run with its own go (model + burn), its own `translate/<slu
   A1/A2's 14 dense codex-variant notes; budget **≈ 130–190K per 1,000 words for a no-notes work, ≈ 230K when notes are dense.**
   Blind read: 4 source-side polarity sites (Migne's printing: 1075B, 1075C, 1076A, 1078C), 0 ours; all four in the cruces, English
   kept literal. One TEI patch (1078A *propositione*; plate wins over CC's *praepositione*).
-- ⬜ Wilson: read the DRAFT about texts (`data/work-about.json` 7790, 7792, 7749) + the RECENT lines; then strip DRAFT → rebuild →
+- ✅ **A4 *Confessio fidei* (7779) BUILT LOCALLY 2026-12-02**, preflight 10/10, local only. 2 chunks, pp. 684–686 of `pl064.pdf`.
+  ⚠ **THE PL 64 PAGE MAP DRIFTS: `(col + 15)/2` at cols 1217–1224 (A1/A2) but `(col + 35)/2` at cols 1313–1338 (A4); p674 = 1313/1314,
+  p684 = 1333/1334. CALIBRATE AT THE PRINTED CORNERS FOR EVERY WORK.** Second printing `pl064-w2`: page = (col − 13)/2 held at 1333–1338.
+  Two asterisk notes (Migne's editor's authorship argument on p684; Greek/Latin parallels mid-page on p686). **Measured: stint 299K +
+  blind read 75K = ≈ 374K for 1,922 words (≈ 195K per 1,000)**; blind read 0 sites. **Title question for Wilson:** plate head is
+  *Brevis fidei christianae complexio*, our records/running head say *Confessio fidei*; shipped as *Confessio fidei*, about text names both.
+- ⬜ Wilson: read the DRAFT about texts (`data/work-about.json` 7790, 7792, 7749, 7779) + the RECENT lines; then strip DRAFT → rebuild →
   ONE deploy (own OK) → push (own OK) → `englishState: "ours"` (own OK).
-- ▶ Next: A4 *Confessio fidei* (1,922 words, PL 64.1333A–1338C). Same pipeline as A3 (one combined Opus stint + blind read).
+- ▶ Next: A5 *Ars geometriae et arithmeticae* (4,670 words, PL 63.1353A–1364D; pseudo-Boethian quadrivium; diagrams/figures possible). Same pipeline (one combined Opus stint + blind read); calibrate the PL 63 map at the corners first (A3 used `(col + 7)/2` at cols 1075–1080; it may drift by 1353).
 
 ## Tier A — obscure, short (≈33,400 words)
 | # | idno | work | PL col. | words | notes (unverified) |
@@ -45,7 +51,7 @@ Each work is its own run with its own go (model + burn), its own `translate/<slu
 | A1 | 2797 | Distinctio locorum rhetoricorum | 64.1221D–1224C | 683 | rhetoric; pair with A2 |
 | A2 | 2799 | Speculatio de rhetoricae cognatione | 64.1217C–1222C | 1,470 | rhetoric; shares columns with A1 |
 | A3 | 2756 | De unitate et uno | 63.1075A–1078D | 1,748 | probably Dominicus Gundissalinus, not Boethius |
-| A4 | 2786 | Confessio fidei | 64.1333A–1338C | 1,922 | creed-type text, doubtful |
+| A4 | 2786 | Confessio fidei (plate head: *Brevis fidei christianae complexio*; = *De fide catholica*, Opuscula sacra IV) | 64.1333A–1338C | 1,922 | ✅ built; NOT obscure: genuine Boethius by current scholarship, English exists |
 | A5 | 2752 | Ars geometriae et arithmeticae | 63.1353A–1364D | 4,670 | pseudo-Boethian quadrivium |
 | A6 | 2790 | De disciplina scholarium | 64.1223D–1238D | 6,611 | pseudo-Boethius, medieval; ⚠ overlaps A1/A2's columns |
 | A7 | 2789 | De diffinitione | 64.891B–910C | 8,095 | probably Marius Victorinus |

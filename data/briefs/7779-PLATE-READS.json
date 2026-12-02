@@ -1,0 +1,43 @@
+{
+ "_note": "Stint-scoped plate-read record, single A4 stint for 7779 (Confessio fidei / plate head BREVIS FIDEI CHRISTIANAE COMPLEXIO), 2026-12-02. MERGE INTO data/plate-reads.json under works.7779. Pages 684-686 of our copy rendered at 300 dpi (600 dpi for the Greek of the p686 note and doubtful sorts), corners read FIRST, every column read in strips and COLLATED WORD BY WORD against src/latin/7779/0000.md and 0001.md, full-width foot read. p687 viewed only to confirm the bounds. Second witness patrologiaecurs12unkngoog pp. 660-662 used to confirm both notes and two worn sorts. Result: our TEI agrees with the plate everywhere; two asterisk foot notes recovered (data/plate-notes/7779.tsv); no TEI patch; no [sic:]/[var:]/[d:]/[cj:] fired.",
+ "7779": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf (archive.org patrologiaecurs16goog)",
+  "page_map": "PDF page = (column + 35)/2, confirmed this stint on the printed corners (p684 = 133[3, last digit worn, reads like 5]/[1]334; p685 = 1335/1336; p686 = 1337/[1]338; p687 = 1339/1340)",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf; PDF page = (column - 13)/2, re-calibrated this stint on the printed corners for these columns (p660 = 1333/1334, p661 = 1335/1336, p662 = 1337/1338). A different setting: line breaks differ, foot notes keyed (a).",
+  "reads": [
+   {
+    "page": "p684",
+    "from": "1333A",
+    "to": "1334D",
+    "depth": "full",
+    "date": "2026-12-02",
+    "corners_checked": true,
+    "corners_read": "133[3, last digit worn so it reads like 5; second witness p660 prints 1333] / [1]334",
+    "found": "Top three lines are the tail of the preceding work. Work opens mid-page under the full-width head 'AN. MANL. SEV. BOETII / * BREVIS FIDEI CHRISTIANÆ COMPLEXIO.' (running head 'AN. MANL. SEV. BOETII CONFESSIO FIDEI.'). Both columns collated word by word: agree with our Latin. Foot: one asterisk note keyed to the title, the attribution note 'Opusculum hoc, quod nunc primum publici juris facimus, Boetii esse, ...', recovered to data/plate-notes/7779.tsv (our copy 'S. Vjctoris' with a sunk i; 'Victoris' clean on the second witness p660)."
+   },
+   {
+    "page": "p685",
+    "from": "1335A",
+    "to": "1336D",
+    "depth": "full",
+    "date": "2026-12-02",
+    "corners_checked": true,
+    "corners_read": "1335 / 1336",
+    "found": "Both columns collated word by word: agree with our Latin. Our copy 'clareseerent' (1336C) is a worn c; 'clarescerent' clean on the second witness p661, as in our TEI: copy defect, no marker. An inked space before 'Reparatur' (1335C) is not a note key (absent on p661). No foot apparatus."
+   },
+   {
+    "page": "p686",
+    "from": "1337A",
+    "to": "1338C",
+    "depth": "full",
+    "date": "2026-12-02",
+    "corners_checked": true,
+    "corners_read": "1337 / [1]338",
+    "found": "Running head 'LIBER DE PERSONA ET NATURIS DUABUS.' Both columns collated word by word: agree with our Latin. Work ends at 1338C 'delectatio, cibus, opus *, laus perpetua Creatoris.'; the asterisk note (Athanasius, Junilius Africanus, Epictetus in Arrian, Greek with Latin version) is set mid-page under both columns, above the title of Liber de persona et duabus naturis, and recovered whole to data/plate-notes/7779.tsv (Greek at 600 dpi, checked against p662: our copy 'ὔπαυστος', second witness 'ἄπαυστος'; 'ἐφόσου ἂν δίδοται' on both). The next work's own asterisk note ('Næ quod non est somniat Martianus Rota...') at the page foot is not ours and was not recovered."
+   }
+  ],
+  "bounds_check": "p687 (corners 1339 / 1340) viewed only to confirm the bounds: Liber de persona et duabus naturis continues there; it already begins mid-page on p686 after 1338C. Not a read of 7779."
+ }
+}

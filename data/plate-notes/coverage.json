@@ -1637,6 +1637,17 @@
    "columns": "1075A-1078D (whole work)",
    "method": "Every plate page of the work read in full, 2026-12-02, by the single A3 translating stint: raw/scans/pl063/pl063.pdf (archive.org patrologiaecurs12goog), PDF page = (column + 7)/2, corners read FIRST on both pages (p541 = 1075/1076, p542 = 1077/1078), 300 dpi, columns in strips and the full-width foot. p540 (1073/1074, the Murmellius catalogue) and p543 (1079/1080, De arithmetica title) checked only to confirm the work's bounds: it opens under its own full-width title at the head of p541 and closes in col 1078 above blank space.",
    "result": "Checked zero: no foot rule and no foot-of-page apparatus of any layer (numbered, asterisk or letter) on either page, and no raised key anywhere in the text or on the title. No editor's note on authorship. data/plate-notes/7749.tsv is header-only by design (injector dry-run: 0 notes, 0 skipped)."
+  },
+  {
+   "idno": "7779",
+   "series": "pl",
+   "volume": 64,
+   "tier": 3,
+   "coverage": "full",
+   "notes_recovered": 2,
+   "notes_placed": 2,
+   "columns": "1333A-1338C (whole work)",
+   "method": "Every plate page of the work read in full, 2026-12-02, by the single A4 translating stint: raw/scans/pl064/pl064.pdf (archive.org patrologiaecurs16goog), PDF page = (column + 35)/2, corners read FIRST on all three pages (p684 = 133[3, worn]/[1]334, p685 = 1335/1336, p686 = 1337/[1]338), 300 dpi, Greek at 600 dpi, columns in strips and the full-width foot. Two asterisk notes recovered (p684 at the title, the attribution note; p686 at 1338C 'opus', mid-page above the next work's title). Second witness raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf pp. 660-662 (PDF page = (column - 13)/2, corners checked) used to confirm both notes. p687 (1339/1340) viewed only to confirm the bounds: the work ends at 1338C on p686 and Liber de persona et duabus naturis follows on the same page."
   }
  ],
  "fields": {
