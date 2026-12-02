@@ -1,0 +1,71 @@
+{
+ "_note": "Stint-scoped plate-read record, A7b (stint 2 of 3) for 7782, 2026-12-02. MERGE INTO data/plate-reads.json under works.7782 (stint 1 wrote -a, stint 3 writes -c). Corners read FIRST on every page opened. Cols 898A-904A (s106 tail at 898A, s107-s205) collated word by word at 300 dpi against chunk 0000, column by column in six bands; our scan pp. 454-457, second printing pp. 444 (898B) and 447 (all of col 903 and 904A line 1, because our p457 is worn). RESULT: 1 TEI digitization fault (898B 'quod' for 'quo', both printings) filed in data/briefs/7782-PENDING-TEI-PATCHES.md, not patched; no marker fired; no paragraph break; no foot notes.",
+ "7782": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf (archive.org patrologiaecurs16goog); PDF page = (column + 11)/2; corners read p454 = 897/898 (898 worn), p455 = 899/900, p456 = 901/902, p457 = 903 (worn) / 90[4] (clipped), confirmed on the second printing",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf, a different printing with the same line breaks; PDF page = (column - 9)/2; corners read p444 = 897/898, p447 = 903/904.",
+  "reads": [
+   {
+    "page": "p454",
+    "from": "0898A",
+    "to": "0898D",
+    "depth": "full",
+    "date": "2026-12-02",
+    "corners_checked": true,
+    "corners_read": "897 / 898 (898 worn)",
+    "found": "Col 898 collated word by word (s106 tail 'Cum autem ultra ... merita nuncupantur.', s107-s119). 898B TEI 'genus quod quid res' vs plate 'genus quo quid res' (zoomed; second printing p444 the same, clean): digitization fault, filed pending. Otherwise = TEI ('e numeratis' printed in two words; 'totus partibus'; 'quae esse a toto'). No paragraph break, no foot notes."
+   },
+   {
+    "page": "p444 (second printing)",
+    "from": "0898B",
+    "to": "0898B",
+    "depth": "full",
+    "date": "2026-12-02",
+    "corners_checked": true,
+    "corners_read": "897 / 898",
+    "found": "Read for the 898B site only (lines 'tur genus quo quid res ipsa sit ...' through '... totus partibus, sic'): prints 'quo'; 'e numeratis' and 'totus' as in our scan."
+   },
+   {
+    "page": "p455",
+    "from": "0899A",
+    "to": "0900D",
+    "depth": "full",
+    "date": "2026-12-02",
+    "corners_checked": true,
+    "corners_read": "899 / 900",
+    "found": "Cols 899-900 collated word by word (s120-s155). Agrees with the TEI throughout ('more aequitate', 'sub toti appellatione', 'praeterimus'). No paragraph break, no foot notes."
+   },
+   {
+    "page": "p456",
+    "from": "0901A",
+    "to": "0902D",
+    "depth": "full",
+    "date": "2026-12-02",
+    "corners_checked": true,
+    "corners_read": "901 / 902 (both last digits worn)",
+    "found": "Cols 901-902 collated word by word (s155-s193), the fifteen kinds' Greek zoomed: = TEI (902A 'κατα μεταφοραν' unaccented in our scan; 901D 'κατὰ ἀντίλεξιν' acute on iota). 901B a comma after ἐτυμολογίαν at 300 dpi (= TEI). No paragraph break, no foot notes."
+   },
+   {
+    "page": "p457",
+    "from": "0903A",
+    "to": "0904A",
+    "depth": "full",
+    "date": "2026-12-02",
+    "corners_checked": true,
+    "corners_read": "903 worn / 904 clipped; confirmed on second printing p447",
+    "found": "Col 903 read line by line on our scan (heavy ink; Latin legible, Greek ὑπογραφικ- and ἀντιλέξιν illegible at 300 dpi) and in full on the second printing p447. Latin = TEI; 903C our scan 'luxuriosus, et' (= TEI), second printing 'luxuriosus. et' (press difference, both construe). 904A line 1 'declaramus, haec erit quinta de qua loquimur diffinitio' = TEI (end of stint 2's range). No paragraph break, no foot notes."
+   },
+   {
+    "page": "p447 (second printing)",
+    "from": "0903A",
+    "to": "0904A",
+    "depth": "full",
+    "date": "2026-12-02",
+    "corners_checked": true,
+    "corners_read": "903 / 904",
+    "found": "All of col 903 and the first lines of col 904 read in six bands: = TEI except 903C 'luxuriosus.' (point) and 903D 'κατ' ἀντίλεξιν' (TEI ἀντιλέξιν; accent only). ὑπογραφικὴν/ὑπογραφὴ/ὑπογραφικὴ legible in letters; final accent of ὑπογραφικὴν not resolved at 300 dpi."
+   }
+  ]
+ }
+}

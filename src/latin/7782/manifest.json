@@ -1,0 +1,48 @@
+{
+  "workIdno": 2789,
+  "textIdno": 7782,
+  "title": "De diffinitione",
+  "authors": [
+    "Boetius"
+  ],
+  "series": "pl",
+  "volume": 64,
+  "colFirst": "0891B",
+  "colLast": "0910C",
+  "sourceWords": 8101,
+  "sourceNotes": 1,
+  "sourcePbMarks": 76,
+  "chunkCount": 1,
+  "chunks": [
+    {
+      "workIdno": 2789,
+      "textIdno": 7782,
+      "work": "De diffinitione",
+      "authors": [
+        "Boetius"
+      ],
+      "series": "pl",
+      "volume": 64,
+      "chunk": 0,
+      "chunkCount": 1,
+      "colContext": "0891B",
+      "colFirst": "0891B",
+      "colLast": "0910C",
+      "heads": [
+        "De diffinitione"
+      ],
+      "words": 8103,
+      "noteCount": 1,
+      "incipit": "Dicendi ac disputandi prima semper oratio est, et"
+    }
+  ],
+  "plateNotes": {
+    "source": "data/plate-notes/7782.tsv",
+    "rows": 0,
+    "injected": 0,
+    "trimmedAnchor": 0,
+    "headAnchored": 0,
+    "skipped": 0,
+    "sequenceOk": true
+  }
+}

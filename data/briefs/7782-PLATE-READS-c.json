@@ -1,0 +1,91 @@
+{
+ "_note": "Stint-scoped plate-read record, A7c (stint 3 of 3) for 7782, 2026-12-02. MERGE INTO data/plate-reads.json under works.7782 (stint 1 wrote -a, stint 2 -b). Corners read FIRST on every page opened. Cols 904A-910C (s206-s313, to the end of the work) collated word by word at 300 dpi against chunk 0000: col 904 on the second printing p447 (our p457 is heavy and clipped; read there for the doubtful lines), cols 905-910 on our scan pp. 458-460 in bands, second printing pp. 448-450 opened for every site. RESULT: 1 [sic:] fired (910B 'sorte', both printings, full reads of p460 and p450); 2 TEI faults filed in data/briefs/7782-PENDING-TEI-PATCHES.md (906B 'mnnita' E11 -> 'munita'; 907C Greek accent αἰτιωδὴς -> αἰτιωδής), not patched; no paragraph break; no foot notes; the work ends at 910C above the double rule before the Topicorum Aristotelis libri octo.",
+ "7782": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf (archive.org patrologiaecurs16goog); PDF page = (column + 11)/2; corners read p457 = 903 (worn) / 904 (clipped), p458 = 905 / 906, p459 = 907 / 908, p460 = 909 / 910",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf, a different printing with the same line breaks; PDF page = (column - 9)/2; corners read p447 = 903/904, p448 = 905/906, p449 = 907 (right corner not opened), p450 = 909/910.",
+  "reads": [
+   {
+    "page": "p447 (second printing)",
+    "from": "0904A",
+    "to": "0904D",
+    "depth": "full",
+    "date": "2026-12-02",
+    "corners_checked": true,
+    "corners_read": "903 / 904",
+    "found": "Col 904 collated word by word in four bands (s206-s222 to 'Cum igitur alterum quae-'). = TEI except 904B 'sola quaeque definitur' (TEI and our scan 'definiuntur'), 904C 'tuaba reipublicae, chaos legum' (TEI and our scan 'turba … chaos est legum'), 904D 'mellus' (TEI 'melius'); Greek accent-only differences (κατά διαφο-ράν, κατὰ μεταφοράν, ἀντίλεξιν). No paragraph break, no foot notes."
+   },
+   {
+    "page": "p457",
+    "from": "0904B",
+    "to": "0904C",
+    "depth": "read",
+    "date": "2026-12-02",
+    "corners_checked": true,
+    "corners_read": "903 worn / 904 clipped (confirmed on p447)",
+    "found": "Our scan read at the two sites where the second printing differs: 904B 'sola quaeque definiuntur' (= TEI), 904C 'ut turba reipublicae, chaos est legum' (= TEI, zoomed). The rest of col 904 is heavy and clipped at the right edge; collated on p447."
+   },
+   {
+    "page": "p458",
+    "from": "0905A",
+    "to": "0906D",
+    "depth": "full",
+    "date": "2026-12-02",
+    "corners_checked": true,
+    "corners_read": "905 / 906 (head LIBER DE DIFFINITIONE.)",
+    "found": "Cols 905-906 collated word by word in six bands (s222-s253). = TEI except 906B 'mnnita' (turned u, zoomed; TEI copied it; second printing p448 'munita'): E11, filed pending. 905A 'aliter ac debentur', 906B 'descripsisti ne' as two words: = TEI. Foot: signature 'PATROL. LXIV.' only; no notes; no paragraph break."
+   },
+   {
+    "page": "p448 (second printing)",
+    "from": "0905A",
+    "to": "0906D",
+    "depth": "read",
+    "date": "2026-12-02",
+    "corners_checked": true,
+    "corners_read": "905 / 906",
+    "found": "Read at the sites: 906B 'ista munita est' (clean, zoomed); 'descripsisti' at a line end, 'ne ejus' on the next line, no hyphen; 905A 'aliter ac debentur'. Whole page viewed at reduced scale: same line breaks as ours."
+   },
+   {
+    "page": "p459",
+    "from": "0907A",
+    "to": "0908D",
+    "depth": "full",
+    "date": "2026-12-02",
+    "corners_checked": true,
+    "corners_read": "907 / 908",
+    "found": "Cols 907-908 collated word by word in six bands (s253-s294). = TEI except 907C Greek: plate αἰτιωδής (acute, zoomed ×2.5), TEI αἰτιωδὴς (grave): filed pending. 907B 'praeter edictum legem animam', 907D 'parem potentiam exprimendae' = TEI. No paragraph break, no foot notes."
+   },
+   {
+    "page": "p449 (second printing)",
+    "from": "0907A",
+    "to": "0907C",
+    "depth": "read",
+    "date": "2026-12-02",
+    "corners_checked": true,
+    "corners_read": "907 (left corner; right not opened)",
+    "found": "Col 907A-C read: 907A 'dicitur esse postremum' (ours and TEI 'dicit'); 907B 'praeter edictum legem animam' as ours; 907C 'αἰτιώδης'."
+   },
+   {
+    "page": "p460",
+    "from": "0909A",
+    "to": "0910C",
+    "depth": "full",
+    "date": "2026-12-02",
+    "corners_checked": true,
+    "corners_read": "909 / 910 (running head TOPICORUM ARISTOTELIS INTERPRETATIO.)",
+    "found": "Cols 909-910 collated word by word in four bands (s294-s313). 910B 'nisi sorte' (zoomed ×2: round s, clearly 'sorte') = TEI: [sic: *sorte*] fired. 910A 'sed e[?] ipsa concedo' (second letter worn; TEI 'ea'). Otherwise = TEI. The work ends at 910C 'Haec acuto quoque satis esse duxi.' above a double rule; below it the Topicorum Aristotelis libri octo begin (title, AN. MANL. SEV. BOETII INTERPRETE., LIBER PRIMUS, CAPUT PRIMUM). Col 909 ends at C. No foot notes, no paragraph break."
+   },
+   {
+    "page": "p450 (second printing)",
+    "from": "0909A",
+    "to": "0910C",
+    "depth": "full",
+    "date": "2026-12-02",
+    "corners_checked": true,
+    "corners_read": "909 / 910",
+    "found": "Cols 909-910 read in full (the second printing ends the work at 910C above the same double rule). 910B 'nisi sorte,si quid memoriae' (zoomed): the [sic:] read on the second witness. 910A 'sed ea ipsa concedo' (clean). Otherwise = TEI."
+   }
+  ]
+ }
+}

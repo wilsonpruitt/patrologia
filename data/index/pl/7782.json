@@ -1,0 +1,42 @@
+{
+  "generated": "scripts/index-work.mjs",
+  "workIdno": 2789,
+  "textIdno": 7782,
+  "title": "De diffinitione",
+  "authors": [
+    "Boetius"
+  ],
+  "authorsDisplay": [
+    "Boethius"
+  ],
+  "series": "pl",
+  "volume": 64,
+  "colFirst": "891b",
+  "colLast": "910c",
+  "counts": {
+    "scripture": 0,
+    "fontes": 1,
+    "heads": 1,
+    "headnotes": 0,
+    "unparsed": 0
+  },
+  "scripture": [],
+  "fontes": [
+    {
+      "raw": "ut M. Tullius in Topicis ait",
+      "column": "891d",
+      "chunk": 0
+    }
+  ],
+  "heads": [
+    {
+      "la": "De diffinitione",
+      "column": "891b",
+      "chunk": 0,
+      "en": "On Definition"
+    }
+  ],
+  "headnotes": [],
+  "unparsed": [],
+  "proseNotes": []
+}

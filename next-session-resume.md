@@ -3,7 +3,9 @@
 ## ▶ 2026-12-02 (latest) — BOETHIUS A1–A6 LIVE (deploy dpl_CRgNcr38J3MqwvgYwCH8dCHtrUPG, pushed a6b9a1fc), with the PL verse display
 - Wilson read the drafts ("Draft works"); DRAFT stripped, rebuilt, preflight 10/10, ONE deploy, smoke-tested on migne.app (six works 200, verse rows live on 7783).
 - ✅ `englishState: "ours"` set on A1–A6 and Maximus #10–#12 (Wilson: "Mark them all now"); deploy dpl_GjLfP19aGEhuxqfAKHd1GhNdKZcd. Same commit fixed the PG builder wiping PL CSS.
-- ▶ Next: A7 *De diffinitione* (≈1.2M; "which model, and go?"). D1 *Consolatio*: scope decision owed (BOETHIUS-QUEUE "D1 scoping").
+- ✅ A7 *De diffinitione* (7782) BUILT LOCALLY (≈847K, Opus, 3 stints + blind read; preflight 10/10). ⬜ Wilson reads its DRAFT about → strip → deploy (OK) → push (OK) → englishState (OK).
+- ⬜ A6 (7783) LIVE about text is stale since E11 ("the English carries the fragment as printed"): corrected wording proposed to Wilson.
+- ▶ Next: A8 *Geometria* (figure decision first). D1 *Consolatio*: scope decision owed (BOETHIUS-QUEUE "D1 scoping").
 
 ## ▶ 2026-12-02 (latest) — MAXIMUS #10/#11/#12 LIVE (deploy dpl_3R94ViqhjvKqo11QqjzyhaY6jUtu, pushed 3a3d4d80); BOETHIUS queue opened, A1 + A2 BUILT LOCALLY
 - `translate/BOETHIUS-QUEUE.md` is the score (26 works, tiers A–D, smallest/least known first; migne.app only; donor named no work).

@@ -1,0 +1,68 @@
+{
+ "note": "Corrections to the Corpus Corporum TEI for 7782 (De diffinitione, PL 64.891B-910C), applied by chunk-work.mjs BEFORE the transform. Read at the plate in stint 1 (A7a, 2026-12-02) on BOTH copies of PL 64 on disk: our scan raw/scans/pl064/pl064.pdf (PDF page = (column + 11)/2, corners read on all ten pages 451-460) and the second printing raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (PDF page = (column - 9)/2 at these columns, corners read on pp. 441, 445, 450). PARAGRAPH BREAKS: NONE. Both printings set the whole work (891B-910C) as ONE run-on paragraph: no indented first line and no short last line anywhere in the work's 20 columns (checked by eye and by a line-geometry scan of every column of all ten pages, and of the second printing's pp. 441-450), so no paragraph patch is written; the TEI's single <p> is faithful to Migne's layout. Entries marked E11 are printing differences, patched toward the printing whose reading construes (translation-style.md E11 as extended to PL 64, 2026-12-02); the Greek entries are digitization faults (both printings agree against the TEI). See src/english/7782/cruces.md.",
+ "patches": [
+  {
+   "col": "0892B",
+   "find": "de quo quaeritur, sins\ndubio appellatur oratio",
+   "replace": "de quo quaeritur, sine\ndubio appellatur oratio",
+   "why": "E11: TEI 'sins' (a non-word) follows our printing (p451, 300 dpi, the last letter is a clear s); the second printing p441 prints 'sine' clean. Patched toward the construing printing; no marker.",
+   "work": "De diffinitione (PL 64)"
+  },
+  {
+   "col": "0895A",
+   "find": "Inimicitiae sunt,\neum contra rem meam",
+   "replace": "Inimicitiae sunt,\ncum contra rem meam",
+   "why": "Digitization fault: TEI 'eum' (does not construe). Our scan p453 (300 dpi) prints 'cum' clean; the second printing p443 prints 'cum' clean. Both printings agree against the TEI.",
+   "work": "De diffinitione (PL 64)"
+  },
+  {
+   "col": "0895C",
+   "find": "Graece <foreign xml:lang=\"greek\">ούσιῶδης</foreign>",
+   "replace": "Graece <foreign xml:lang=\"greek\">οὐσιώδης</foreign>",
+   "why": "Greek digitization fault: TEI 'ούσιῶδης' (acute on upsilon, circumflex on omega). Our scan p453 (600 dpi) prints a smooth breathing on the upsilon and an accent on the omega (worn); the second printing p443 (600 dpi) prints 'οὐσιώδης' clean. Both printings carry the breathing; the TEI's other three occurrences of the word (901D, 906D) read 'οὐσιώδης'.",
+   "work": "De diffinitione (PL 64)"
+  },
+  {
+   "col": "0896C",
+   "find": "differentiis. Ex genera\netiam",
+   "replace": "differentiis. Ex genere\netiam",
+   "why": "E11: TEI 'Ex genera' (does not construe: ex + nominative/accusative plural) follows our printing, which prints 'genera' (p453, 600 dpi, clear a); the second printing p443 prints 'Ex genere' clean, matching 'ex genere et differentiis' in the line above. Patched toward the construing printing; no marker.",
+   "work": "De diffinitione (PL 64)"
+  },
+  {
+   "col": "0896C",
+   "find": "ipsius\nqua i quaedam membra",
+   "replace": "ipsius\nquasi quaedam membra",
+   "why": "E11: TEI 'qua i' (dropped sort, the space left) follows our printing p453 (300 dpi, 'qua i quaedam'); the second printing p443 prints 'quasi quaedam' clean. Patched toward the construing printing; no marker.",
+   "work": "De diffinitione (PL 64)"
+  },
+  {
+   "col": "0901B",
+   "find": "appellant <foreign xml:lang=\"greek\">έτυμολογίαν,</foreign>",
+   "replace": "appellant <foreign xml:lang=\"greek\">ἐτυμολογίαν,</foreign>",
+   "why": "Greek digitization fault: TEI 'έτυμολογίαν' (acute on the initial epsilon). Our scan p456 and the second printing p446 (both 600 dpi) print a breathing on the epsilon, no accent: 'ἐτυμολογίαν'. The following point is a comma on the second printing and the TEI; our scan shows a point (possibly a worn comma), not patched.",
+   "work": "De diffinitione (PL 64)"
+  },
+  {
+   "col": "0898B",
+   "find": "genus quod quid res ipsa sit",
+   "replace": "genus quo quid res ipsa sit",
+   "why": "TEI 'quod' for 'quo': both printings print 'quo' (our scan p454, zoomed; second printing p444, clean). Digitization fault; found by stint 2 (A7b), applied by the orchestrator at the post-translation re-chunk. The English already rendered 'quo'.",
+   "work": "De diffinitione (PL 64)"
+  },
+  {
+   "col": "0906B",
+   "find": "ista mnnita est.",
+   "replace": "ista munita est.",
+   "why": "E11: our scan p458 prints 'mnnita' (a turned u) and the TEI copied it; the second printing p448 prints 'munita'. Patched toward the construing printing; no marker. Found by stint 3 (A7c); the English already rendered 'munita'.",
+   "work": "De diffinitione (PL 64)"
+  },
+  {
+   "col": "0907C",
+   "find": "αἰτιωδὴς.</foreign>",
+   "replace": "αἰτιωδής.</foreign>",
+   "why": "TEI grave accent printed by neither copy: our scan p459 prints 'αἰτιωδής', the second printing p449 'αἰτιώδης' (an accent-only printing difference). Patched to OUR printing's form, which the English prints. Found by stint 3 (A7c).",
+   "work": "De diffinitione (PL 64)"
+  }
+ ]
+}

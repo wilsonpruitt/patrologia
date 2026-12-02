@@ -21,7 +21,14 @@ if (!idno || !files.length) {
 }
 
 const MASTER = 'data/plate-reads.json';
-const master = JSON.parse(readFileSync(MASTER, 'utf8'));
+const masterText = readFileSync(MASTER, 'utf8');
+const master = JSON.parse(masterText);
+// ⛔ NEVER RE-SERIALIZE data/plate-reads.json (project rule). This script writes the whole file back with
+// JSON.stringify, which is only safe if that reproduces the file byte for byte. It does not: JS moves
+// integer-like keys ("7782") ahead of the rest and the file keeps insertion order ("8382" first), and parts
+// of the file were spliced by hand with other indentation. Measured 2026-12-02: one merge rewrote 29,725
+// lines (reverted). So refuse, and print the work's merged block for a TEXT splice instead.
+const roundTripSafe = JSON.stringify(master, null, 1) + '\n' === masterText;
 const work = master.works[idno];
 if (!work) { console.error(`no work ${idno} in ${MASTER} — create its header first`); process.exit(2); }
 
@@ -96,7 +103,14 @@ for (const f of files) {
   }
 }
 work.reads.sort((a, b) => String(a.from).localeCompare(String(b.from)));
-writeFileSync(MASTER, JSON.stringify(master, null, 1) + '\n');
+if (roundTripSafe) writeFileSync(MASTER, JSON.stringify(master, null, 1) + '\n');
+else {
+  const out = `data/briefs/${idno}-PLATE-READS-merged.json`;
+  writeFileSync(out, JSON.stringify({ [idno]: work }, null, 1) + '\n');
+  console.error(`⛔ ${MASTER} does not survive a JSON round trip (key order / hand-spliced indentation), so it was NOT written.`
+    + `\n   The merged block for ${idno} is in ${out}: splice it into ${MASTER} as TEXT (e.g. before an existing work's key), then check`
+    + `\n   that \`git diff --stat ${MASTER}\` shows insertions only.`);
+}
 console.log(`merged ${added} reads into ${idno} (${skipped} already present, ${bad} unusable) — ${work.reads.length} total`);
 for (const f of empty) console.error(`  ⛔ ${f}: NO READS FOUND. A stint that read nothing writes no file, so this is an unrecognized file shape, not an empty result. Merge NOT complete.`);
 if (bad || empty.length) process.exit(1);

@@ -78,7 +78,10 @@ Each work is its own run with its own go (model + burn), its own `translate/<slu
   re-chunked, English renumbered, rebuilt, preflight 10/10. **Add 7747 to `data/pl-verse.json` (with `"boldNumerals": true`) BEFORE chunking it.**
 - ⬜ Wilson: read the DRAFT about texts (`data/work-about.json` 7790, 7792, 7749, 7779, 7745, 7783) + the RECENT lines; then strip DRAFT → rebuild →
   ONE deploy (own OK) → push (own OK) → `englishState: "ours"` (own OK).
-- ▶ Next: A7 *De diffinitione* (8,095 words, PL 64.891B–910C; probably Marius Victorinus) ≈ 1.2M; A8 *Geometria* (8,188 words, PL 63.1307A–1352C; heavy DIAGRAMS: p680 is full of figures) ≈ 1.3M+ and a figure-handling decision first. Calibrate the map at the printed corners for each.
+- ✅ **A7 *De diffinitione* (7782) BUILT LOCALLY 2026-12-02**, preflight 10/10, local only. Pages 451–460 of `pl064.pdf`, **(col + 11)/2** (not A6's +15); second printing (col − 9)/2. **Migne prints the whole work as ONE paragraph** (both printings), so ONE chunk of 8,103 words, translated in three sentence-range stints (s1–106, s107–205, s206–313) appended to one `⟦p1⟧`. Opus: 329K + 202K + 199K + blind read 117K = **≈ 847K (≈ 105K per 1,000 words)**. No foot notes (checked zero). 9 TEI patches (3 E11 toward the second printing, 1 toward ours, 2 Greek breathings, *eum*/*cum*, *quod*/*quo*, a Greek accent). One `[sic: *sorte*]` (910B, both printings). Blind read: 1 source site (910B, Cicero's question printed with a full stop, plate read), 0 ours. ⚠ Stint 1 dropped the tail of its last sentence; stint 2 caught it. ⚠ `merge-stint-plate-reads.mjs` re-serializes `data/plate-reads.json` (JS reorders numeric keys: a 29,725-line rewrite, reverted); it now refuses and writes a block to splice as text.
+  ⬜ Wilson: read the DRAFT about text (`data/work-about.json` 7782) + RECENT line → strip DRAFT → rebuild → ONE deploy (OK) → push (OK) → englishState (OK).
+- ▶ Next: A8 *Geometria* (8,188 words, PL 63.1307A–1352C; heavy DIAGRAMS) needs a figure-handling decision first. (Old line kept below.)
+- ▷ Was next: A7 *De diffinitione* (8,095 words, PL 64.891B–910C; probably Marius Victorinus) ≈ 1.2M; A8 *Geometria* (8,188 words, PL 63.1307A–1352C; heavy DIAGRAMS: p680 is full of figures) ≈ 1.3M+ and a figure-handling decision first. Calibrate the map at the printed corners for each.
 
 ## Tier A — obscure, short (≈33,400 words)
 | # | idno | work | PL col. | words | notes (unverified) |
@@ -89,7 +92,7 @@ Each work is its own run with its own go (model + burn), its own `translate/<slu
 | A4 | 2786 | Confessio fidei (plate head: *Brevis fidei christianae complexio*; = *De fide catholica*, Opuscula sacra IV) | 64.1333A–1338C | 1,922 | ✅ built; NOT obscure: genuine Boethius by current scholarship, English exists |
 | A5 | 2752 | Ars geometriae et arithmeticae (plate head: *Boetii liber de Geometria*) | 63.1352D–1364D | 4,776 | ✅ built; pseudo-Boethian surveyors' handbook + number ratios |
 | A6 | 2790 | De disciplina scholarium | 64.1223D–1238D | 6,616 | ✅ built; medieval school-life treatise in 6 chapters + 8 verse lines; starts at the foot of p619 |
-| A7 | 2789 | De diffinitione | 64.891B–910C | 8,095 | probably Marius Victorinus |
+| A7 | 2789 | De diffinitione | 64.891B–910C | 8,095 | ✅ built locally 2026-12-02; Marius Victorinus per modern scholars; ONE printed paragraph |
 | A8 | 2771 | Geometria | 63.1307A–1352C | 8,188 | pseudo-Boethian; diagrams, so image care |
 
 ## Tier B — the short theological tractates (≈10,800 words; English exists, weak badge)

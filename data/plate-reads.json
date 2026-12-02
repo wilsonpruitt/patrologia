@@ -22013,6 +22013,175 @@
     }
    ]
   },
+  "7782": {
+   "series": "pl",
+   "volume": 64,
+   "scan": "raw/scans/pl064/pl064.pdf (archive.org patrologiaecurs16goog)",
+   "page_map": "PDF page = (column + 11)/2 across the whole work (891B-910C): corners read on all ten pages 451-460 (p451 = 891/892, p460 = 909/910; p457 worn/clipped, confirmed on the second printing). NOT the (column + 15)/2 of 7783 at cols 1223-1238: the map drifts.",
+   "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf, a different printing, PDF page = (column - 9)/2 at these columns (corners p441 = 891/892, p445 = 899/900, p447 = 903/904, p450 = 909/910). Same line breaks as ours; differs in a handful of letters (see src/english/7782/cruces.md).",
+   "reads": [
+    {
+     "from": "0898A",
+     "to": "0898D",
+     "depth": "read",
+     "date": "2026-12-02",
+     "page": "p454",
+     "corners_checked": true,
+     "corners_read": "897 / 898",
+     "found": "Read for paragraph breaks, foot notes, Greek and figures only: none. Not collated (stint 2)."
+    },
+    {
+     "from": "0898B",
+     "to": "0898B",
+     "depth": "full",
+     "date": "2026-12-02",
+     "page": "p444 (second printing)",
+     "corners_checked": true,
+     "corners_read": "897 / 898",
+     "found": "Read for the 898B site only (lines 'tur genus quo quid res ipsa sit ...' through '... totus partibus, sic'): prints 'quo'; 'e numeratis' and 'totus' as in our scan."
+    },
+    {
+     "from": "0899A",
+     "to": "0900D",
+     "depth": "read",
+     "date": "2026-12-02",
+     "page": "p455",
+     "corners_checked": true,
+     "corners_read": "899 / 900",
+     "found": "Read for paragraph breaks (none), foot notes (none), figures (none) and Greek.  Not collated (stints 2-3)."
+    },
+    {
+     "from": "0901A",
+     "to": "0902D",
+     "depth": "read",
+     "date": "2026-12-02",
+     "page": "p456",
+     "corners_checked": true,
+     "corners_read": "901 / 902",
+     "found": "Read for paragraph breaks (none), foot notes (none), figures (none) and Greek. Greek read at 600 dpi on both printings: 901B ἐτυμολογίαν (TEI έτυ-, patched); 901D list = TEI; 902A our scan κατα μεταφοραν unaccented (= TEI), second printing κατὰ μεταφοράν; rest of the fifteen names = TEI. Not collated (stints 2-3)."
+    },
+    {
+     "from": "0903A",
+     "to": "0904D",
+     "depth": "read",
+     "date": "2026-12-02",
+     "page": "p457",
+     "corners_checked": true,
+     "corners_read": "903 (worn; confirmed on the second printing p447) / 904",
+     "found": "Read for paragraph breaks (none), foot notes (none), figures (none) and Greek. Greek read: 903B ὑπογραφικὴν/ὑπογραφὴ = TEI; 903D-904A ἀντιλέξιν (TEI) vs ἀντίλεξιν (second printing; ours illegible). Not collated (stints 2-3)."
+    },
+    {
+     "from": "0903A",
+     "to": "0904A",
+     "depth": "full",
+     "date": "2026-12-02",
+     "page": "p457",
+     "corners_checked": true,
+     "corners_read": "903 worn / 904 clipped; confirmed on second printing p447",
+     "found": "Col 903 read line by line on our scan (heavy ink; Latin legible, Greek ὑπογραφικ- and ἀντιλέξιν illegible at 300 dpi) and in full on the second printing p447. Latin = TEI; 903C our scan 'luxuriosus, et' (= TEI), second printing 'luxuriosus. et' (press difference, both construe). 904A line 1 'declaramus, haec erit quinta de qua loquimur diffinitio' = TEI (end of stint 2's range). No paragraph break, no foot notes."
+    },
+    {
+     "from": "0904A",
+     "to": "0904D",
+     "depth": "full",
+     "date": "2026-12-02",
+     "page": "p447 (second printing)",
+     "corners_checked": true,
+     "corners_read": "903 / 904",
+     "found": "Col 904 collated word by word in four bands (s206-s222 to 'Cum igitur alterum quae-'). = TEI except 904B 'sola quaeque definitur' (TEI and our scan 'definiuntur'), 904C 'tuaba reipublicae, chaos legum' (TEI and our scan 'turba … chaos est legum'), 904D 'mellus' (TEI 'melius'); Greek accent-only differences (κατά διαφο-ράν, κατὰ μεταφοράν, ἀντίλεξιν). No paragraph break, no foot notes."
+    },
+    {
+     "from": "0904B",
+     "to": "0904C",
+     "depth": "read",
+     "date": "2026-12-02",
+     "page": "p457",
+     "corners_checked": true,
+     "corners_read": "903 worn / 904 clipped (confirmed on p447)",
+     "found": "Our scan read at the two sites where the second printing differs: 904B 'sola quaeque definiuntur' (= TEI), 904C 'ut turba reipublicae, chaos est legum' (= TEI, zoomed). The rest of col 904 is heavy and clipped at the right edge; collated on p447."
+    },
+    {
+     "from": "0905A",
+     "to": "0906D",
+     "depth": "read",
+     "date": "2026-12-02",
+     "page": "p458",
+     "corners_checked": true,
+     "corners_read": "905 / 906",
+     "found": "Read for paragraph breaks (none), foot notes (none), figures (none) and Greek. Greek read at 600 dpi: ὄντα, ἐννοιματικήν, ἐννοιματική, ἐννοηματική, ἐννοιματικής, κατὰ ὑποτύπωσιν, ἄτομα, ὑπογραφικήν, ὡς τύπος, οὐσία ἐστι ὡς ἄνθρωπος, κατ' ἔνδειαν τοῦ πλήρους ἐξ αὐτοῦ γένους, οὐσιώδης all = TEI. Foot of page = signature 'PATROL. LXIV.' only. Not collated (stints 2-3)."
+    },
+    {
+     "from": "0907A",
+     "to": "0908D",
+     "depth": "read",
+     "date": "2026-12-02",
+     "page": "p459",
+     "corners_checked": true,
+     "corners_read": "907 / 908",
+     "found": "Read for paragraph breaks (none), foot notes (none), figures (none) and Greek. Greek read: κατὰ ἀναλογίαν (ours worn), Ἄνθρωπός ἐστι μικρόκοσμός τις, κατὰ πρός τι = TEI; 907C αἰτιωδής (ours) / αἰτιώδης (second printing p449) / αἰτιωδὴς (TEI). Not collated (stints 2-3)."
+    },
+    {
+     "from": "0907A",
+     "to": "0907C",
+     "depth": "read",
+     "date": "2026-12-02",
+     "page": "p449 (second printing)",
+     "corners_checked": true,
+     "corners_read": "907 (left corner; right not opened)",
+     "found": "Col 907A-C read: 907A 'dicitur esse postremum' (ours and TEI 'dicit'); 907B 'praeter edictum legem animam' as ours; 907C 'αἰτιώδης'."
+    },
+    {
+     "from": "0909A",
+     "to": "0910C",
+     "depth": "read",
+     "date": "2026-12-02",
+     "page": "p460",
+     "corners_checked": true,
+     "corners_read": "909 / 910",
+     "found": "Read for paragraph breaks (none), foot notes (none), figures (none) and Greek. Work ends 910C 'duxi.' above a double rule; Topicorum Aristotelis libri octo begin below. 910B 'nisi sorte' printed in BOTH printings (second printing p450). No foot notes on the page. Not collated (stints 2-3)."
+    },
+    {
+     "from": "891B",
+     "to": "892D",
+     "depth": "full",
+     "date": "2026-12-02",
+     "page": "p451",
+     "corners_checked": true,
+     "corners_read": "891 / 892",
+     "found": "Cols 891B-892D collated word by word against chunk 0000 s1-s19 (300 dpi, both columns in halves). Title block AN. MANL. SEV. BOETII / LIBER DE DIFFINITIONE. under a full-width rule; preceding work ends 891A/892A. 892B 'sins dubio' printed in our scan, 'sine' in the second printing p441 (E11 patch). No paragraph break, no foot notes, no figures."
+    },
+    {
+     "from": "893A",
+     "to": "894D",
+     "depth": "full",
+     "date": "2026-12-02",
+     "page": "p452",
+     "corners_checked": true,
+     "corners_read": "893 / 894",
+     "found": "Cols 893-894 collated word by word (s19-s48). Agrees with the TEI throughout (893B 'cum' worn toward 'enm'). No paragraph break, no foot notes."
+    },
+    {
+     "from": "895A",
+     "to": "896D",
+     "depth": "full",
+     "date": "2026-12-02",
+     "page": "p453",
+     "corners_checked": true,
+     "corners_read": "895 / 896",
+     "found": "Cols 895-896 collated word by word (s48-s87); Greek at 600 dpi. 895A TEI 'eum' vs plate 'cum' (both printings; patched). 895C ousiodes breathing (patched). 896C 'Ex genera' and 'qua i' printed in our scan, 'genere' and 'quasi' in the second printing p443 (E11 patches). No paragraph break, no foot notes."
+    },
+    {
+     "from": "897A",
+     "to": "897D",
+     "depth": "full",
+     "date": "2026-12-02",
+     "page": "p454",
+     "corners_checked": true,
+     "corners_read": "897 / 898",
+     "found": "Col 897 collated word by word (s87-s106, end of stint 1's range at 897D 'fama factorum.'). Agrees with the TEI. No paragraph break, no foot notes."
+    }
+   ]
+  },
   "7783": {
    "series": "pl",
    "volume": 64,
