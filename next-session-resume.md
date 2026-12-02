@@ -2,7 +2,7 @@
 
 ## ▶ 2026-12-02 (latest) — BOETHIUS A1–A6 LIVE (deploy dpl_CRgNcr38J3MqwvgYwCH8dCHtrUPG, pushed a6b9a1fc), with the PL verse display
 - Wilson read the drafts ("Draft works"); DRAFT stripped, rebuilt, preflight 10/10, ONE deploy, smoke-tested on migne.app (six works 200, verse rows live on 7783).
-- ⬜ `englishState: "ours"` still unset on A1–A6 (7790, 7792, 7749, 7779, 7745, 7783) AND on Maximus #10–#12: each needs Wilson's own OK, then rebuild + one deploy.
+- ✅ `englishState: "ours"` set on A1–A6 and Maximus #10–#12 (Wilson: "Mark them all now"); deploy dpl_GjLfP19aGEhuxqfAKHd1GhNdKZcd. Same commit fixed the PG builder wiping PL CSS.
 - ▶ Next: A7 *De diffinitione* (≈1.2M; "which model, and go?"). D1 *Consolatio*: scope decision owed (BOETHIUS-QUEUE "D1 scoping").
 
 ## ▶ 2026-12-02 (latest) — MAXIMUS #10/#11/#12 LIVE (deploy dpl_3R94ViqhjvKqo11QqjzyhaY6jUtu, pushed 3a3d4d80); BOETHIUS queue opened, A1 + A2 BUILT LOCALLY
