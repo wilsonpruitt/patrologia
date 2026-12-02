@@ -65,6 +65,18 @@ Each work is its own run with its own go (model + burn), its own `translate/<slu
   (1225D *es et*, 1226C *li et*, 1226D *De et*, 1230D *es*, 1231C *al quo*, 1232B *a finium*, 1232D *bima um*, 1234C *inte est*, 1237D *favo is*; plus 1231D *cuja*)
   that the TEI copies from our scan and the second printing prints whole; the English carries the fragments in italics. If extended: patch the TEI (cheap) and
   the English renders whole words. (2) Titles: A4 and A5 plate heads differ from our records. (3) The verse: pilot or leave.
+- ✅ **(1) RULED AND APPLIED 2026-12-02: E11 extended to PL 63/64** (commit `27da30ae`). `translation-style.md` E11 carries the extension; the TEI
+  is patched TOWARD the construing printing (`data/tei-patches/7745.json` six sites toward our scan; `7783.json` thirteen toward the second printing:
+  *esset, licet, Debet, est, artocopi, aliquo, cujas, affinium, bimatum, interest, uti, favoris, Caute*); the English has whole words (12 edits in
+  7783, none needed in 7745); sentence ids unchanged (243 / 343); verify + plate-gate pass; both rebuilt, preflight 10/10. No `[sic:]`/`[var:]` for a
+  printing difference; the cruces record the other printing. `data/briefs/7783-PENDING-TEI-PATCHES.md` is SUPERSEDED by this (its held three are applied).
+- ✅ **(3) VERSE PILOT DONE 2026-12-02 (Fable, inline).** `translation-style.md` has a new section "Latin verse (Boethius, PL 63–64)", rules
+  **LV1–LV11** (LV, because L1–L8 are the liturgical ordines and V1–V10 Greek verse). Anchor + glossary: `translate/boethius-verse/` (*Consolatio*
+  I m.1 elegiacs, I m.7 adonics, III m.9 hexameters, all read at the plate with their ARGUMENTA; A6's eight lines). A6: ONE English line changed
+  (line 7, "I pray you, O young men"); four of its lines do not scan by classical quantities and stand as printed (cruces).
+  ⬜ **Owed, needs Wilson's go (Sonnet-shaped): `data/briefs/PL-VERSE-MODE-BRIEF.md`**: the chunker glues the first `<l>` of every verse passage to
+  the prose before it, and the PL builder flattens verse to run-in prose. Opt-in per work (`data/pl-verse.json`), 7783 first. **7747 must not be
+  chunked before this is built.**
 - ⬜ Wilson: read the DRAFT about texts (`data/work-about.json` 7790, 7792, 7749, 7779, 7745, 7783) + the RECENT lines; then strip DRAFT → rebuild →
   ONE deploy (own OK) → push (own OK) → `englishState: "ours"` (own OK).
 - ▶ Next: A7 *De diffinitione* (8,095 words, PL 64.891B–910C; probably Marius Victorinus) ≈ 1.2M; A8 *Geometria* (8,188 words, PL 63.1307A–1352C; heavy DIAGRAMS: p680 is full of figures) ≈ 1.3M+ and a figure-handling decision first. Calibrate the map at the printed corners for each.
@@ -115,6 +127,20 @@ Each work is its own run with its own go (model + burn), its own `translate/<slu
 | D3 | 2755 | De musica | 63.1167C–1300B | 34,158 |
 
 ⚠ Count includes the verse of the *Consolatio*; many English translations exist, so this would be a "New" badge.
+
+### D1 scoping, found by the verse pilot at the plate (2026-12-02): decisions for Wilson BEFORE D1 is estimated
+Migne reprints Callyus's Delphin edition, and the page has **three tiers**. Our TEI (text 7747) has only the first.
+1. **TEXT**: 39 metra (908 verse lines) + the prosae, with an italic ARGUMENTUM before each (in the TEI). The 26,419 words are this tier.
+2. **INTERPRETATIO**: a prose paraphrase of every metrum, under the verse. NOT in the TEI. ≈ the length of the verse again.
+3. **NOTAE**: a lemma-keyed, numbered commentary on prose and verse alike. NOT in the TEI. It is the bulk of most pages (the bold edition-page
+   numerals show three or four verse lines to a Delphin page), so it may well exceed the text in words. Unmeasured.
+Also on the plate: an asterisked foot note naming the metre at each metrum's head; raised letter and numeral keys in the prose; bold edition-page
+numerals (342 in the TEI, as `<emph>`), which the VARIAE LECTIONES (cols 863–870, Vallinus; in the TEI) cite by page and line.
+**To decide:** (a) translate the text tier only, with the Interpretatio used as a witness (LV7) and the Notae left unrecovered, stated on the page;
+or (b) recover and translate the Interpretatio; or (c) recover and translate the Notae too (a plate-OCR job on ≈145 pages, of the Dorotheus kind).
+The exhaustiveness rule governs passes over a layer once it is in scope; WHICH tiers are in scope is this decision. (b) and (c) each need their own
+estimate. Two glossary rows are OPEN and must be settled first: *aevum* (against *aeternitas* in V pr. 6) and *animus* beside *mens*.
+TEI faults already seen in three metra: two full stops where the plate has commas (I m.1 line 1, I m.7 line 28), one missing pentameter indent.
 
 ## Not in this queue
 - idno 3646 *Annales de gestis Caroli Magni* (Poeta Saxo, PL 99): matched "Boetius" in a note; not Boethius.

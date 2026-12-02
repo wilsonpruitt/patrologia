@@ -128,7 +128,8 @@ Homer, Euclid, Hippocrates, Socrates, Nero, Julius Caesar). *ariopagum* = the Ar
    *etc.*, so the chunk shows seven lines below it. Render one English line per printed line, eight in all, without moving text
    across a `⟦p⟧`/`⟦s⟧` boundary (keep the first hexameter on the *etc.* line if the markers require it, and say so in the
    crux). This is not a verse pilot: follow V1–V10 by analogy (no metre, no rhyme, capital at each line, punctuation as
-   printed), and flag every line that does not construe.
+   printed), and flag every line that does not construe. **Superseded 2026-12-02:** the verse pilot was run and Latin
+   verse has its own rules, LV1–LV11 (see "The verse" below for what changed here).
 6. **Second person (Pattern 17).** The dedicatee is addressed in the plural (*Vestra … vestris, o Martiane*; *o Marciane …
    creditis*, 1236B) → "you". No singular address so far.
 7. **Quotation marks.** Migne prints no « » in this work; direct speech (1227D, 1229D, 1231D, 1236A) takes our " ".
@@ -580,12 +581,28 @@ Line by line (every line flagged that does not construe, or construes without yi
 6. *Dum loquor, ex quarto capite confer opus.* "While I speak, from the fourth head bring together the work." — construes
    (imperative *confer*, addressee unnamed). *caput* is the work's word for "chapter" (the heads read CAPUT), so the line
    may point the reader to Caput IV; *confer* may be "compare". Kept literal, "head".
-7. *Vos precor, o juvenes quibus est celebranda juventus,* "You I pray, o young men, by whom youth is to be celebrated," —
-   construes; the dative of agent is rendered "by whom".
+7. *Vos precor, o juvenes quibus est celebranda juventus,* "I pray you, O young men, by whom youth is to be celebrated," —
+   construes; the dative of agent is rendered "by whom". (Until the verse pilot of 2026-12-02 this read "You I pray, o young
+   men": changed under LV2, plain English order, with the corpus's capital vocative *O*; *Vos* is plural and stays *you*.)
 8. *Suggerat innocuos nunc mea lyra modos.* "Let my lyre now supply harmless measures." — construes; *Vos precor* (7) has
    no verb of its own beyond the jussive here.
 No line fails to construe grammatically; lines 1, 2, 3, 5 and 6 yield no secure sense and the couplets do not join into a
 continuous statement. The lines read as an enigma; no source is offered. Wilson decides whether the verse needs a pilot.
+
+**The pilot was run (Wilson, 2026-12-02; Fable).** The rules are `translation-style.md`, "Latin verse (Boethius, PL 63–64)",
+LV1–LV11; these eight lines are the fourth table of the anchor, `translate/boethius-verse/ANCHOR.en.md`. What it changed
+here:
+- **One English line, line 7** (above). The other seven already satisfied LV1–LV5 and stand as the A6 stint wrote them.
+- **Scansion, recorded under LV8.** By classical quantities four of the eight lines do not scan: line 3 at *sato* (the
+  participle of *serere* has a short *a*, and the hexameter's last foot opens on a long), line 5 at *Aderat* (short *a*,
+  short *e*, at the head of a hexameter), line 6 at *capite* (a short *a* opening the second half of the pentameter,
+  where a long is wanted), line 8 at *lyra* (short *y* where the pentameter wants a long). Lines 1, 2, 4 and 7 scan. Both printings print all four words, read at 600 dpi. They
+  are the poet's quantities, not a printer's slip, and they stand: no `[sic:]`, no conjecture. The scansion is the
+  pilot's own and rests on no outside authority.
+- **Display.** The eight lines still show run-in on the built page, and line 1 still sits in the sentence ending *etc.*
+  That is the chunker and builder, not the text: `data/briefs/PL-VERSE-MODE-BRIEF.md` specifies the opt-in verse mode.
+  When it is built and 7783 is listed, the re-chunk makes line 1 its own `⟦p⟧` (chunk 0005's `⟦p2⟧`–`⟦p8⟧` become
+  `⟦p3⟧`–`⟦p9⟧`; the sentence count stays 343) and the English follows; no English word changes.
 
 ### Other cruces
 

@@ -7,6 +7,11 @@
 - ⬜ `englishState: "ours"` still unset on Maximus #10–#12 (own rebuild + deploy OK).
 - ✅ A3 *De unitate et uno* (7749) BUILT LOCALLY the same day, preflight 10/10; ≈ 322K all-in (one combined stint + blind read). A4 *Confessio fidei* (7779) built locally too (≈ 374K; plate head differs from our title, see queue). A5 *Ars geometriae et arithmeticae* (7745) built locally too (≈ 706K; TWO PRINTINGS of PL 63, E11 ruling owed, see queue). A6 *De disciplina scholarium* (7783) built locally too (≈ 985K; 3 stints; E11 ruling owed for PL 63/64; the verse flagged). Next: A7 *De diffinitione*, then A8 *Geometria* (figure-heavy).
 - All of A1–A3 await Wilson's reading of the DRAFT about texts → ONE deploy (OK) → push (OK) → englishState (OK).
+- ✅ **Later the same day: E11 EXTENDED to PL 63/64 and applied** (`27da30ae`; 7745 + 7783 TEI patched toward the construing printing, English whole words) and
+  **LATIN VERSE PILOT done (Fable)**: `translation-style.md` "Latin verse", LV1–LV11; anchor + glossary `translate/boethius-verse/`; A6's verse re-rendered (one line).
+  A1–A6 all built locally, preflight 10/10, nothing deployed or pushed. ⬜ Owed with Wilson's go: `data/briefs/PL-VERSE-MODE-BRIEF.md` (PL chunker glues the first
+  verse line to the prose; builder flattens verse; opt-in per work; Sonnet-shaped). ⬜ Wilson decides D1's scope: the *Consolatio* plates carry an INTERPRETATIO
+  and NOTAE our TEI lacks (`translate/BOETHIUS-QUEUE.md`, "D1 scoping"). ▶ Next in queue: A7 *De diffinitione* (≈1.2M, "which model, and go?").
 
 ## ▶ 2026-11-29 (latest) — #10 *Expositio orationis dominicae* + #11 *Liber asceticus* BUILT LOCALLY (both preflight 10/10, NOT deployed, NOT pushed); #12 *Capita de caritate* opened (Kraken)
 - **#10** (PG 90.872–909, `site/pg/90/oratio-dominica/`): score `translate/maximus-oratio-dominica/RUN.md`; ≈2.6M. English exists: Berthold 1985 (weak badge). Commit `de92c570`.

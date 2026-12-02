@@ -52,3 +52,5 @@ Suggested find/replace for data/tei-patches/7783.json: `"find": "meridiamus doct
 
 - 1234C (0004 s18) `inte est` (2nd *interest*); 1237D (0005 s64) `favo is` (2nd *favoris*). Listed for the Wilson decision
   in cruces.md §1 Convention 2.
+
+> **SUPERSEDED 2026-12-02** by the E11 extension (commit 27da30ae, `data/briefs/E11-EXTENSION-BRIEF.md`): the three held sites (*uti*, *artocopi*, *Caute*) are applied in `data/tei-patches/7783.json`. Kept as history.

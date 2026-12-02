@@ -917,6 +917,118 @@ makes that possible), so the sentence aligner is not run on verse.
 *ineffable* (two words, kept apart); ἀρχή said of the Father *source*, γόνος *offspring*, ἄημα *breath*; σπλάγχνα
 *compassion*; ὄφις *serpent*, δράκων *dragon* (kept apart); ψάλλειν *to sing*, ὑμνεῖν *to hymn*; κράτος *might*.
 
+## Latin verse (Boethius, PL 63–64): register rules (Fable pilot, 2026-12-02)
+
+The first Latin verse translated as verse in the corpus, and the rulebook the *Consolatio*'s 39 metra (text 7747, PL
+63.580D–870A, 908 lines) inherit. Anchor: `translate/boethius-verse/ANCHOR.en.md` (*Consolatio* I m.1 in elegiacs, I m.7
+in adonics, III m.9 in hexameters, and the eight lines that close *De disciplina scholarium*, 1238D); read it before
+translating a line. Everything in the Latin register and the Patterns still holds (Pattern 7 above all: literal; Pattern
+17: thou is the singular). The rules are numbered LV, not L (the liturgical ordines hold L1–L8) and not V (Greek verse,
+above). Where an LV rule says the same as its V twin it says so, so that neither is read without the other.
+
+### LV1. The sentence is the unit of sense; the line is the unit of the page
+As V1. **For each Latin sentence the English has exactly as many lines as the Latin**, and a sentence is what the PLATE
+closes with a full stop (not our TEI: at I m.1 line 1 and I m.7 line 28 the TEI prints a full stop where the plate has a
+comma, and each would cut a sentence in two). Never merge two lines, never split one, never carry a word across a
+sentence boundary. Inside the sentence each English line holds what its Latin line holds wherever English order bears
+it; where it does not, move the fewest words the shortest distance. Latin hyperbaton is longer than the Greek hymns':
+a subject may wait four lines for its verb (I m.7 lines 1–4), and there the English may move a word two rows, never
+further and never out of the sentence. Every move is footnoted in the anchor; a translating stint records its moves in
+the cruces only where a row ends up holding nothing of its own Latin line.
+
+### LV2. No metre, no rhyme, no padding; plain English order
+As V2. A two-word adonic gives an English line of two to four words. Inversion is not kept for its own sake: *Vos
+precor* is "I pray you", not "You I pray"; "Soon, with loosened / Mud befouled" keeps the rows and is not English. A row
+kept at the cost of plain English is a Pattern 7 defect.
+
+### LV3. What the metre made the poet do is not rendered; what he chose is
+- **Poetic plurals of nouns** (*ora*, *fata*, *fletibus*, *frigora*, *visus*) take the number English bears: *face*,
+  *fate*, *weeping*, *cold*, *sight*. A plural that is not dress stays plural (*terrarum* beside *terram* in III m.9:
+  *the lands*, *earth*; *pondera*, *weights*).
+- **The number of a PRONOUN or a verb is kept as printed.** *nostrum iter* is *our journey* even where the poem says
+  *mihi* and *mea* around it and the editor glosses *meam viam*; *jactastis* and *Vos* are plural and are *you*
+  (Pattern 17).
+- **Syncopated and archaic forms** (*jactastis*, *gnatorum*) are the plain word, with no archaism beyond the house *thou*.
+- **Interjections are words:** *heu* is *alas*, *eheu* is *ah me*, the same every time, in the row where they stand.
+- **Anaphora is the poet's and is kept** (*Da … da … da*; *Tu … Tu … Tu*; *pelle, / Pelle*). **Chiasmus is not forced:**
+  the repeated word is kept, the crossed order is not.
+- *-que … -que* and a second *et* are rendered where they join, never doubled to fill a row.
+
+### LV4. Names stay names; an epithet stays an epithet
+*Camenae* is *Camenae*, never "Muses" (that is *Musae*, and the editor's paraphrase uses it). *fortuna* and *mors* are
+lower case where the plate has them lower case and take *it*; the English personifies only where the Latin does (the
+prose's *Philosophia*; *Fortuna* where the plate capitalises her). Compound and coined epithets as V4: one English
+epithet, hyphenated where English will take it (*rumiferos*, *rumour-bearing*), the same every time (glossary).
+
+### LV5. Every line begins with a capital; the points fall where the plate's fall
+As V5. A point stands where the plate sets one and nowhere else; its WEIGHT is English's (a comma that closes a clause
+before a new main verb may be a semicolon: I m.7 line 28). The plate's own exclamation marks are kept (*heu!*, *Eheu!*);
+none is added, and no dash.
+
+### LV6. What is layout and what is text
+- **Turnovers.** Where a hexameter overruns the column Migne turns the last word up or down behind a bracket (`[mans,`
+  `[partes.`). A turnover is the end of its line, not a line.
+- **The pentameter indent** and the indents of lyric cola are layout: the Latin keeps them where the TEI has
+  `rend="indent"`, the English mirrors the Latin line for line, and nothing is said about them.
+- **Marginal line numbers** (every fifth line) are not text and are not carried; the builder may number lines.
+- **Verse printed run-in is prose** (Pattern 8a): a couplet quoted inside a prose sentence without lineation, as at
+  7783 col. 1229D, stays in the sentence. Lineate only where the plate lineates.
+- A blank line stands only where the plate divides (between a metrum and the prose that follows; at a stanza break the
+  plate sets), as V9.
+
+### LV7. The INTERPRETATIO is a witness to the editor's construal, never the base
+The *Consolatio* is printed in three tiers: the text, a prose INTERPRETATIO under it (Callyus's Delphin paraphrase,
+italic for the words that restate the poet's, roman for the words supplied), and the NOTAE. Neither lower tier is in
+our TEI. The INTERPRETATIO stands to the verse as the facing Latin stands to Greek verse in V7, one further remove
+again: it is a seventeenth-century editor's reading in prose.
+- **Use it to choose between two construals the Latin allows** (I m.1 line 14, *moestis* with *annis* and not "to the
+  sorrowful"; line 19, the subject is still *fortuna*), and cite it in the crux when it decides one.
+- **Never take an English word from it that the verse does not have.** It names what the verse leaves unnamed (III m.9
+  line 13: *inter mentes insensiles et corpora sensilia*), swaps the poet's figure for its meaning (*levibus curribus*
+  becomes *corporibus levibus*) and sometimes departs in sense (*mentem profundam* becomes *animam infimam*). The
+  English follows the verse every time; a departure of sense is recorded in the crux, and no marker is fired, because
+  the tier is not on our page.
+- Whether the INTERPRETATIO and the NOTAE are themselves recovered and translated is a scoping decision for the work
+  (Wilson's), not a register rule.
+
+### LV8. Metre is evidence about the base, never a licence to emend; and verse that will not construe is rendered as it stands
+As V8. A line that will not scan is a lead: look at the plate, in both printings where there are two (E11). If the plate
+prints it, it stays, and the crux says the line does not scan (the closing verse of 7783: *sato*, *Aderat*, *capite*,
+*lyra*, all four printed by both printings). The same holds for sense: enigmatic or corrupt verse is rendered line by
+line as each line construes, nothing is supplied to join the lines, and every line that yields no secure sense is in the
+cruces. Do not make a riddle clearer than its Latin.
+
+### LV9. What stands around a metrum
+- **The head** (*METRUM PRIMUM.*) is translated as a head.
+- **The ARGUMENTUM** printed before each metrum and each prosa is the editor's prose and is translated as prose, with
+  its numbered points (*1º … 2º …*) as *first … second …*.
+- **The asterisk at the head** (*METRUM \* IX.*) keys a foot note naming the metre. It takes the asterisk-layer
+  treatment (project `CLAUDE.md`): `[cn: * | …]` in the Latin, a translated `[nt:]` opposite. Metre names in it are
+  given in their English forms (*dactylic hexameter*, *adonic*), feet named, nothing scanned out.
+
+### LV10. The bold page numerals are text
+Migne reprints the pages of the earlier edition as bold numerals inside the text (I m.1: **4** beside line 7), and the
+VARIAE LECTIONES (cols 863–870, *Prior numerus paginam, posterior lineam notat*) are keyed to them: "4, 2, *Solantur*"
+is page 4, line 2. They are kept verbatim in bold at the plate position in the Latin and the English alike (the
+Iassy-edition precedent above, Wolbero and Gravius), at the head of the line they stand beside, and they never count as
+a word of the line.
+
+### LV11. Mechanism and vocabulary
+- In the chunk files **one printed line is one line of the file**, Latin and English alike, and `mark-sentences`
+  stamps each as its own `⟦p⟧`. The English must have the same number of lines in the same order (LV1 makes that
+  possible), so the alignment is by line, not by sentence.
+- **Lineated display is opt-in per work, after the plate confirms the lineation** (TEI `<l>` also tags lemma lines in
+  commentaries, and the completed corpus is not retrofitted). Spec: `data/briefs/PL-VERSE-MODE-BRIEF.md`. Until a work
+  is in the list its verse lines display run-in, and that is a display state, not a text state: turning it on is a
+  rebuild (8a).
+- ⚠ **Known chunker fault, fixed by the same spec:** only `</l>` breaks a line, so the FIRST `<l>` after prose is glued
+  to the end of that prose (7783: line 1 of the closing verse sits in the sentence ending *etc.*; in the *Consolatio*
+  line 1 of every metrum would sit in its ARGUMENTUM). Do not chunk 7747 before it is fixed.
+- **Fixed vocabulary:** `translate/boethius-verse/GLOSSARY.md`. One English word per Latin word, the same each time;
+  two rows are OPEN (*aevum*, *animus*) and must be settled against the prose before the *Consolatio* is translated.
+  The words for sorrow are kept apart (*moestus* sorrowful, *tristis* sad, *flebilis* tearful, *miser* wretched), and so
+  are *finis* end and *terminus* limit.
+
 ## Patterns
 
 ### 1. Partitive genitive fronted — never "of Xs some"
