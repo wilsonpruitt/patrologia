@@ -18,6 +18,8 @@ const read = f => fs.readFileSync(path.join(ROOT, f), 'utf8');
 
 // Recently Englished is editorial: newest first. Prepend when a work ships.
 const RECENT = [
+  // — 2026-12-02 session (DRAFT, Wilson to read before deploy): Boethius (as Migne prints it), The Art of Geometry and Arithmetic (plate head: Book on Geometry), a handbook of land-surveying rubrics and of odd and even numbers; two printings of Migne's volume compared.
+  'pl/63/ars-geometriae-et-arithmeticae',
   // — 2026-12-02 session (DRAFT, Wilson to read before deploy): Boethius (as Migne prints it), the Confession of Faith (plate head: A Short Compendium of the Christian Faith), with the editor's note on its authorship and a second note with Greek parallels.
   'pl/64/confessio-fidei',
   // — 2026-12-02 session (DRAFT, Wilson to read before deploy): Boethius (as Migne prints it), On Unity and the One, a short scholastic treatise: unity as that by which each thing is one, being as form joined to matter, and the ways things are called one.

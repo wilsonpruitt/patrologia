@@ -21884,6 +21884,134 @@
     }
    ],
    "bounds_check": "p687 (corners 1339 / 1340) viewed only to confirm the bounds: Liber de persona et duabus naturis continues there; it already begins mid-page on p686 after 1338C. Not a read of 7779."
+  },
+  "7745": {
+   "series": "pl",
+   "volume": 63,
+   "scan": "raw/scans/pl063/pl063.pdf (archive.org patrologiaecurs12goog); PDF page = (column + 11)/2, calibrated this stint on the printed corners of every page (p681 = 1351/1352, p682 = 1353/1354, p683 = 1355/1356, p684 = 1357/1358, p685 = 1359/1360, p686 = 1361/1362, p687 = 1363/1364, p688 = 1365/1366)",
+   "second_witness": "raw/scans/pl063-w2/patrologiaecurs204unkngoog.pdf (archive.org patrologiaecurs204unkngoog, a DIFFERENT PRINTING of PL 63, same line breaks; our Corpus Corporum TEI transcribes this printing); downloaded whole ONCE this stint; PDF page = (column + 15)/2 at these columns, corners checked (p683 = 1351/[1352], p684 = 1353/1354, p685 = 1355/1356, p686 = 1357/1358, p687 = 1359/...). Also on disk: raw/scans/pl063-w2/patrologiaecurs208unkngoog.pdf, another copy of the same printing, PDF page = (column + 7)/2 (p680 = 1353/1354). NB patrologiaecurs47unkngoog, listed under PL 063 in data/volumes.json, is an Augustine volume.",
+   "reads": [
+    {
+     "page": "p681",
+     "from": "1352D",
+     "to": "1352D",
+     "depth": "full",
+     "date": "2026-12-02",
+     "corners_checked": true,
+     "corners_read": "1351 / 1352",
+     "found": "The work begins at the FOOT of col 1352 under the full-width table that closes the preceding work: head 'BOETII LIBER DE GEOMETRIA.' and 4.5 lines to 'disciplinae magi-'. Collated word by word: agrees with our Latin except 'Geometrica est disciplina' (600 dpi, clean) where TEI and second witness print 'Geometria'. No foot notes. The figures and the letter table on p681 (mountain diagrams, figura unciarum A-M) belong to the preceding work."
+    },
+    {
+     "page": "p682",
+     "from": "1353A",
+     "to": "1354D",
+     "depth": "full",
+     "date": "2026-12-02",
+     "corners_checked": true,
+     "corners_read": "1353 / 1354",
+     "found": "Both columns collated word by word in strips at 300 dpi, numerals and 'accensum' at 600 dpi. Variants of our scan vs TEI (TEI = second witness each time): dialecti/dialectici, commas round 'si res poscit', enthymemate/enthimemate and italic 'mentis conceptio', accerrimus/acerrimus, accensum/ascensum, 360/361, 960/962, 10340/1340, 20000/2200, Alpes/alpes. 'quibusdem' 1353D printed in both copies ([sic:] fired). No foot notes, no figures. Running head INTERPRETATIO EUCLIDIS GEOMETRIAE. LIB. II."
+    },
+    {
+     "page": "p683",
+     "from": "1355A",
+     "to": "1356D",
+     "depth": "full",
+     "date": "2026-12-02",
+     "corners_checked": true,
+     "corners_read": "1355 / 1356",
+     "found": "Both columns collated word by word. Variants of our scan vs TEI (TEI = second witness each time): no comma after augustinorum, loco/loca colliva, De domus proprietate/De domo proprietas, ratione finis;/sine rationis, (punctuation at 1355B-C and 1357A), decurrit/decurrerit, conditionis/condictionis, loco/loca arida, expectant/exspectant, duos/duo, fabriciis/fabritiis, dixtinxit/distinxit, dextera/dextra. FIGURE at 1356A-B: framed rectangle, fields 'Locus.' | double circle with a three-line label (illegible on both copies at 600 dpi) | 'Locus'; not in our TEI. No foot notes."
+    },
+    {
+     "page": "p684",
+     "from": "1357A",
+     "to": "1357D",
+     "depth": "full",
+     "date": "2026-12-02",
+     "corners_checked": true,
+     "corners_read": "1357 / 1358",
+     "found": "Col 1357 collated word by word (1357A-C = end of chunk 0001; 1357D = head of chunk 0002, read but its rendering is stint 2's). Variants of our scan vs TEI (TEI = second witness): 'publicum : hi'/'publicum, hi', Severi/Severini, Arcadii/Archadii, head 'arcarum'/'archarum'. No foot notes, no figures."
+    },
+    {
+     "page": "p684",
+     "from": "1358A",
+     "to": "1358D",
+     "depth": "read",
+     "date": "2026-12-02",
+     "corners_checked": true,
+     "corners_read": "1357 / 1358",
+     "found": "Read for foot notes, keys and figures only: none. Seen in passing: our scan 1358C 'quos Nilus', second witness 'quos nullus' (= TEI). Not collated (stint 2)."
+    },
+    {
+     "page": "p685",
+     "from": "1359A",
+     "to": "1360D",
+     "depth": "read",
+     "date": "2026-12-02",
+     "corners_checked": true,
+     "corners_read": "1359 / 1360",
+     "found": "Read for foot notes, keys and figures only: none. Our scan prints an INLINE query at 1359A 'servus (secundus?) est'; the second witness (= TEI) prints 'servus est'. Not collated (stint 2)."
+    },
+    {
+     "page": "p686",
+     "from": "1361A",
+     "to": "1362D",
+     "depth": "read",
+     "date": "2026-12-02",
+     "corners_checked": true,
+     "corners_read": "1361 / 1362",
+     "found": "Read for foot notes, keys and figures only: none. No table printed although 1362A refers to 'Descriptio ... quae supposita est'. Numerals differ from our TEI in places (seen in passing, not collated: stint 2)."
+    },
+    {
+     "page": "p687",
+     "from": "1363A",
+     "to": "1364D",
+     "depth": "read",
+     "date": "2026-12-02",
+     "corners_checked": true,
+     "corners_read": "1363 / 1364",
+     "found": "Read for foot notes, keys and figures only: none; no table printed for 'talis descriptio' (1363A). Work ends 1364D with the italic colophon 'Finis lib. de Geometria Anitii Manlii Severini Boetii ...'. p688 = 1365/1366 (index to De consolatione) confirms the end."
+    },
+    {
+     "page": "p684",
+     "from": "1357D",
+     "to": "1358D",
+     "depth": "full",
+     "date": "2026-12-02",
+     "corners_checked": true,
+     "corners_read": "1357 / 1358",
+     "found": "Col 1357 from the head of 0002 and all of col 1358 collated word by word. Variants of our scan vs TEI (second printing p686 = TEI each time): head arcarum/archarum; 'Lippus. Terminus'/'Lippus.--Terminus'; 'leuca:'/'leuca;'; 'parallelo grammum'/'paralellogrammum'; 'Nilus'/'nullus' (1358C); 'geometrice'/'geometricae' and 'geometricae triplex'/'geometriae triplex' (1358D). 'quid sitacus' (1358B): our scan tight, second printing 'sit acus' with a narrow space, TEI fused (proposed TEI patch). Second printing 'centuria :' vs TEI ';'. No foot notes, no figures, no markers."
+    },
+    {
+     "page": "p685",
+     "from": "1359A",
+     "to": "1360D",
+     "depth": "full",
+     "date": "2026-12-02",
+     "corners_checked": true,
+     "corners_read": "1359 / 1360",
+     "found": "Both columns collated word by word. Our scan only: inline query 'servus (secundus?) est' (second printing p687 'servus est', line breaks differ there), 'naturae, tum', 'aliquo signo' (TEI aliqua), 'collegimus;', 'lector,', 'hinc' (TEI huic), 'sunt? Hoc' (TEI 'sunt, hoc'), 'porrexerint' (TEI perrexerint). Both printings print 'opulentia' where TEI has 'opalentia' (proposed TEI patch). Numerals 12, 114, 6, 4, 3, 2, 1 agree in all three. No foot notes, no figures, no markers."
+    },
+    {
+     "page": "p686",
+     "from": "1361A",
+     "to": "1362D",
+     "depth": "full",
+     "date": "2026-12-02",
+     "corners_checked": true,
+     "corners_read": "1361 / 1362",
+     "found": "Both columns collated word by word, numerals at 600 dpi. Numeral differences: 1361D 'post hos 416' (TEI and second printing p688: 496); 1362C '24 in 96' (TEI and second printing: 546). 1361D 'intra millenarium 416' printed alike in all three. 1362B '150': middle digit worn on our scan, clean 150 on the second printing. Word variants (second printing = TEI): succrescit/sucorescit, 'quid unquam'/'quidun quam', medietatem/medietatis, majoris/majori, Minoris/Minores, and punctuation. Both printings print 'In secunda parte' where TEI omits 'secunda' (proposed TEI patch). Raised stray mark after 'aequales' (1362B) on our scan only; not a key. No foot notes, no figures, no markers."
+    },
+    {
+     "page": "p687",
+     "from": "1363A",
+     "to": "1364D",
+     "depth": "full",
+     "date": "2026-12-02",
+     "corners_checked": true,
+     "corners_read": "1363 / 1364",
+     "found": "Both columns collated word by word at 600 dpi, to the colophon. Our scan only (second printing p689 = TEI): 'clarescat, hic', incipientes/insipientes, multiplicitatis/multiplicatis, parallelitatis/paralitatis, quidditate/quiditate, scundum/secundum, sesquiatera/sesquialtera, 'deinceps, Si', 'conservetur? Praeterea', superparticulares/superparticularis, semicolons at 1364B and 1364C. Numerals agree with TEI throughout; at 1364A the first 'ut 4 ad 3' reads as '4 ad 5' on both copies of the second printing (204 p689, 208 p685), uncertain glyph; TEI and our scan 3. No table printed for the descriptions referred to. No foot notes, no figures, no markers."
+    }
+   ]
   }
  }
 }

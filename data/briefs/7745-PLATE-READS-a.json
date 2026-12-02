@@ -1,0 +1,91 @@
+{
+ "_note": "Stint-scoped plate-read record, A5a (stint 1 of 2) for 7745, 2026-12-02. MERGE INTO data/plate-reads.json under works.7745 (stint 2 writes data/briefs/7745-PLATE-READS-b.json). Corners read FIRST on every page. Pages 681 (col 1352D only, where the work begins), 682, 683 and col 1357 of 684 collated WORD BY WORD against src/latin/7745 chunks 0000-0001 (and the head of 0002 at 1357D); every variant site re-read on the second witness. Pages 684 (col 1358), 685, 686, 687 read in full for foot notes, keys and figures only (depth 'read'): stint 2 collates them. RESULT: our scan and our TEI are two different printings of Migne; at every differing site in 1352D-1357C the second witness agrees with the TEI, so no TEI patch; one [sic:] fired (1353D quibusdem, printed in both copies); no [var:] or [d:]; checked zero on foot notes.",
+ "7745": {
+  "series": "pl",
+  "volume": 63,
+  "scan": "raw/scans/pl063/pl063.pdf (archive.org patrologiaecurs12goog); PDF page = (column + 11)/2, calibrated this stint on the printed corners of every page (p681 = 1351/1352, p682 = 1353/1354, p683 = 1355/1356, p684 = 1357/1358, p685 = 1359/1360, p686 = 1361/1362, p687 = 1363/1364, p688 = 1365/1366)",
+  "second_witness": "raw/scans/pl063-w2/patrologiaecurs204unkngoog.pdf (archive.org patrologiaecurs204unkngoog, a DIFFERENT PRINTING of PL 63, same line breaks; our Corpus Corporum TEI transcribes this printing); downloaded whole ONCE this stint; PDF page = (column + 15)/2 at these columns, corners checked (p683 = 1351/[1352], p684 = 1353/1354, p685 = 1355/1356, p686 = 1357/1358, p687 = 1359/...). Also on disk: raw/scans/pl063-w2/patrologiaecurs208unkngoog.pdf, another copy of the same printing, PDF page = (column + 7)/2 (p680 = 1353/1354). NB patrologiaecurs47unkngoog, listed under PL 063 in data/volumes.json, is an Augustine volume.",
+  "reads": [
+   {
+    "page": "p681",
+    "from": "1352D",
+    "to": "1352D",
+    "depth": "full",
+    "date": "2026-12-02",
+    "corners_checked": true,
+    "corners_read": "1351 / 1352",
+    "found": "The work begins at the FOOT of col 1352 under the full-width table that closes the preceding work: head 'BOETII LIBER DE GEOMETRIA.' and 4.5 lines to 'disciplinae magi-'. Collated word by word: agrees with our Latin except 'Geometrica est disciplina' (600 dpi, clean) where TEI and second witness print 'Geometria'. No foot notes. The figures and the letter table on p681 (mountain diagrams, figura unciarum A-M) belong to the preceding work."
+   },
+   {
+    "page": "p682",
+    "from": "1353A",
+    "to": "1354D",
+    "depth": "full",
+    "date": "2026-12-02",
+    "corners_checked": true,
+    "corners_read": "1353 / 1354",
+    "found": "Both columns collated word by word in strips at 300 dpi, numerals and 'accensum' at 600 dpi. Variants of our scan vs TEI (TEI = second witness each time): dialecti/dialectici, commas round 'si res poscit', enthymemate/enthimemate and italic 'mentis conceptio', accerrimus/acerrimus, accensum/ascensum, 360/361, 960/962, 10340/1340, 20000/2200, Alpes/alpes. 'quibusdem' 1353D printed in both copies ([sic:] fired). No foot notes, no figures. Running head INTERPRETATIO EUCLIDIS GEOMETRIAE. LIB. II."
+   },
+   {
+    "page": "p683",
+    "from": "1355A",
+    "to": "1356D",
+    "depth": "full",
+    "date": "2026-12-02",
+    "corners_checked": true,
+    "corners_read": "1355 / 1356",
+    "found": "Both columns collated word by word. Variants of our scan vs TEI (TEI = second witness each time): no comma after augustinorum, loco/loca colliva, De domus proprietate/De domo proprietas, ratione finis;/sine rationis, (punctuation at 1355B-C and 1357A), decurrit/decurrerit, conditionis/condictionis, loco/loca arida, expectant/exspectant, duos/duo, fabriciis/fabritiis, dixtinxit/distinxit, dextera/dextra. FIGURE at 1356A-B: framed rectangle, fields 'Locus.' | double circle with a three-line label (illegible on both copies at 600 dpi) | 'Locus'; not in our TEI. No foot notes."
+   },
+   {
+    "page": "p684",
+    "from": "1357A",
+    "to": "1357D",
+    "depth": "full",
+    "date": "2026-12-02",
+    "corners_checked": true,
+    "corners_read": "1357 / 1358",
+    "found": "Col 1357 collated word by word (1357A-C = end of chunk 0001; 1357D = head of chunk 0002, read but its rendering is stint 2's). Variants of our scan vs TEI (TEI = second witness): 'publicum : hi'/'publicum, hi', Severi/Severini, Arcadii/Archadii, head 'arcarum'/'archarum'. No foot notes, no figures."
+   },
+   {
+    "page": "p684",
+    "from": "1358A",
+    "to": "1358D",
+    "depth": "read",
+    "date": "2026-12-02",
+    "corners_checked": true,
+    "corners_read": "1357 / 1358",
+    "found": "Read for foot notes, keys and figures only: none. Seen in passing: our scan 1358C 'quos Nilus', second witness 'quos nullus' (= TEI). Not collated (stint 2)."
+   },
+   {
+    "page": "p685",
+    "from": "1359A",
+    "to": "1360D",
+    "depth": "read",
+    "date": "2026-12-02",
+    "corners_checked": true,
+    "corners_read": "1359 / 1360",
+    "found": "Read for foot notes, keys and figures only: none. Our scan prints an INLINE query at 1359A 'servus (secundus?) est'; the second witness (= TEI) prints 'servus est'. Not collated (stint 2)."
+   },
+   {
+    "page": "p686",
+    "from": "1361A",
+    "to": "1362D",
+    "depth": "read",
+    "date": "2026-12-02",
+    "corners_checked": true,
+    "corners_read": "1361 / 1362",
+    "found": "Read for foot notes, keys and figures only: none. No table printed although 1362A refers to 'Descriptio ... quae supposita est'. Numerals differ from our TEI in places (seen in passing, not collated: stint 2)."
+   },
+   {
+    "page": "p687",
+    "from": "1363A",
+    "to": "1364D",
+    "depth": "read",
+    "date": "2026-12-02",
+    "corners_checked": true,
+    "corners_read": "1363 / 1364",
+    "found": "Read for foot notes, keys and figures only: none; no table printed for 'talis descriptio' (1363A). Work ends 1364D with the italic colophon 'Finis lib. de Geometria Anitii Manlii Severini Boetii ...'. p688 = 1365/1366 (index to De consolatione) confirms the end."
+   }
+  ]
+ }
+}

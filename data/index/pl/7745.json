@@ -1,0 +1,72 @@
+{
+  "generated": "scripts/index-work.mjs",
+  "workIdno": 2752,
+  "textIdno": 7745,
+  "title": "Ars geometriae et arithmeticae",
+  "authors": [
+    "Boetius"
+  ],
+  "authorsDisplay": [
+    "Boethius"
+  ],
+  "series": "pl",
+  "volume": 63,
+  "colFirst": "1353a",
+  "colLast": "1364d",
+  "counts": {
+    "scripture": 0,
+    "fontes": 0,
+    "heads": 7,
+    "headnotes": 0,
+    "unparsed": 0
+  },
+  "scripture": [],
+  "fontes": [],
+  "heads": [
+    {
+      "la": "Ars geometriae et arithmeticae",
+      "column": "1353a",
+      "chunk": 0,
+      "en": "The Art of Geometry and Arithmetic"
+    },
+    {
+      "la": "De utilitate geometriae rubrica.",
+      "column": "1353a",
+      "chunk": 0,
+      "en": "Rubric on the usefulness of geometry."
+    },
+    {
+      "la": "Rubrica.",
+      "column": "1354a",
+      "chunk": 0,
+      "en": "Rubric."
+    },
+    {
+      "la": "De controversiis rubrica.",
+      "column": "1355a",
+      "chunk": 1,
+      "en": "Rubric on controversies."
+    },
+    {
+      "la": "Nomina agrimensorum rubrica.",
+      "column": "1357b",
+      "chunk": 1,
+      "en": "Rubric on the names of the land-surveyors."
+    },
+    {
+      "la": "Nomina lapidum finalium et archarum positiones rubrica.",
+      "column": "1357c",
+      "chunk": 2,
+      "en": "Rubric on the names of the boundary stones and the positions of the chests."
+    },
+    {
+      "la": "De paribus et imparibus numeris rubrica",
+      "column": "1362a",
+      "chunk": 4,
+      "en": "Rubric on even and odd numbers"
+    }
+  ],
+  "headnotes": [],
+  "unparsed": [],
+  "proseNotes": []
+}

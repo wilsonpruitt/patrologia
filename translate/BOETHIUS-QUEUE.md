@@ -41,9 +41,20 @@ Each work is its own run with its own go (model + burn), its own `translate/<slu
   Two asterisk notes (Migne's editor's authorship argument on p684; Greek/Latin parallels mid-page on p686). **Measured: stint 299K +
   blind read 75K = ≈ 374K for 1,922 words (≈ 195K per 1,000)**; blind read 0 sites. **Title question for Wilson:** plate head is
   *Brevis fidei christianae complexio*, our records/running head say *Confessio fidei*; shipped as *Confessio fidei*, about text names both.
-- ⬜ Wilson: read the DRAFT about texts (`data/work-about.json` 7790, 7792, 7749, 7779) + the RECENT lines; then strip DRAFT → rebuild →
+- ✅ **A5 *Ars geometriae et arithmeticae* (7745) BUILT LOCALLY 2026-12-02**, preflight 10/10, local only. 5 chunks, 4,776 words, TWO sequential
+  Opus stints (stint 1 notes + chunks 0–1 + whole-work glossary 323K; stint 2 chunks 2–4 276K) + blind read 107K = **≈ 706K (≈ 148K per 1,000
+  words)**. No foot notes (checked zero), one figure (F1, 1356: described in the cruces, not reproduced). Work starts at the FOOT of col 1352
+  on p681. **PL 63 page map: `(col + 11)/2` at cols 1349–1364 (it was `(col + 7)/2` at 1075–1080): it drifts, calibrate per work.**
+  ⚠ **TWO PRINTINGS: our scan (`pl063.pdf`) and the TEI's copy text are DIFFERENT PRINTINGS of Migne's PL 63** (same line breaks; 50+ small
+  differences and 3 numerals); a second printing is on disk (`raw/scans/pl063-w2/`, `204unkngoog` page = (col+15)/2, `208unkngoog` (col+7)/2) and agrees
+  with the TEI at every difference. English translates the TEI twin. **Ruling owed by Wilson: extend translation-style E11 (ruled for PL 122) to PL 63?**
+  Six sites (1355B, 1361A, 1361B, 1361C, 1363A, 1363C) follow our scan's printed reading where the TEI's does not construe. (a) extend E11 and
+  patch the TEI at all six (English then agrees with its Latin pane) or (b) revert the English to the TEI literally. Cruces §Z has the list.
+  TEI patches applied: 1359C *opulentia*, 1362A *In secunda parte* (both printings + our scan agree). Blind read: 6 sites, 1 ours (the 1355B
+  one above), 5 Migne's/the printings' (*nullus*/*Nilus*, *servus* for an ordinal, 416/496, 150/546/152 numerals).
+- ⬜ Wilson: read the DRAFT about texts (`data/work-about.json` 7790, 7792, 7749, 7779, 7745) + the RECENT lines; then strip DRAFT → rebuild →
   ONE deploy (own OK) → push (own OK) → `englishState: "ours"` (own OK).
-- ▶ Next: A5 *Ars geometriae et arithmeticae* (4,670 words, PL 63.1353A–1364D; pseudo-Boethian quadrivium; diagrams/figures possible). Same pipeline (one combined Opus stint + blind read); calibrate the PL 63 map at the corners first (A3 used `(col + 7)/2` at cols 1075–1080; it may drift by 1353).
+- ▶ Next: A6 *De disciplina scholarium* (6,611 words, PL 64.1223D–1238D; medieval pseudo-Boethius; starts at the foot of p619 under the Appendix head). Calibrate PL 64 at the printed corners (`(col + 15)/2` at 1217–1224).
 
 ## Tier A — obscure, short (≈33,400 words)
 | # | idno | work | PL col. | words | notes (unverified) |
@@ -52,7 +63,7 @@ Each work is its own run with its own go (model + burn), its own `translate/<slu
 | A2 | 2799 | Speculatio de rhetoricae cognatione | 64.1217C–1222C | 1,470 | rhetoric; shares columns with A1 |
 | A3 | 2756 | De unitate et uno | 63.1075A–1078D | 1,748 | probably Dominicus Gundissalinus, not Boethius |
 | A4 | 2786 | Confessio fidei (plate head: *Brevis fidei christianae complexio*; = *De fide catholica*, Opuscula sacra IV) | 64.1333A–1338C | 1,922 | ✅ built; NOT obscure: genuine Boethius by current scholarship, English exists |
-| A5 | 2752 | Ars geometriae et arithmeticae | 63.1353A–1364D | 4,670 | pseudo-Boethian quadrivium |
+| A5 | 2752 | Ars geometriae et arithmeticae (plate head: *Boetii liber de Geometria*) | 63.1352D–1364D | 4,776 | ✅ built; pseudo-Boethian surveyors' handbook + number ratios |
 | A6 | 2790 | De disciplina scholarium | 64.1223D–1238D | 6,611 | pseudo-Boethius, medieval; ⚠ overlaps A1/A2's columns |
 | A7 | 2789 | De diffinitione | 64.891B–910C | 8,095 | probably Marius Victorinus |
 | A8 | 2771 | Geometria | 63.1307A–1352C | 8,188 | pseudo-Boethian; diagrams, so image care |

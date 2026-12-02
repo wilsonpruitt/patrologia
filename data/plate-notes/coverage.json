@@ -1648,6 +1648,18 @@
    "notes_placed": 2,
    "columns": "1333A-1338C (whole work)",
    "method": "Every plate page of the work read in full, 2026-12-02, by the single A4 translating stint: raw/scans/pl064/pl064.pdf (archive.org patrologiaecurs16goog), PDF page = (column + 35)/2, corners read FIRST on all three pages (p684 = 133[3, worn]/[1]334, p685 = 1335/1336, p686 = 1337/[1]338), 300 dpi, Greek at 600 dpi, columns in strips and the full-width foot. Two asterisk notes recovered (p684 at the title, the attribution note; p686 at 1338C 'opus', mid-page above the next work's title). Second witness raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf pp. 660-662 (PDF page = (column - 13)/2, corners checked) used to confirm both notes. p687 (1339/1340) viewed only to confirm the bounds: the work ends at 1338C on p686 and Liber de persona et duabus naturis follows on the same page."
+  },
+  {
+   "idno": "7745",
+   "series": "pl",
+   "volume": 63,
+   "tier": 3,
+   "coverage": "full",
+   "notes_recovered": 0,
+   "notes_placed": 0,
+   "columns": "1352D-1364D (whole work)",
+   "method": "Every plate page of the work read in full, 2026-12-02, by the A5a stint (stint 1 of 2): raw/scans/pl063/pl063.pdf (archive.org patrologiaecurs12goog), PDF page = (column + 11)/2, corners read FIRST on every page (p681 = 1351/1352, p682 = 1353/1354, p683 = 1355/1356, p684 = 1357/1358, p685 = 1359/1360, p686 = 1361/1362, p687 = 1363/1364; p688 = 1365/1366 viewed only to confirm the end), 300 dpi, 600 dpi zooms, full page width and mid-page. The work begins at the FOOT of col 1352 on p681 (title BOETII LIBER DE GEOMETRIA and 4.5 lines), not at the head of col 1353, and ends 1364D on p687.",
+   "result": "Checked zero: no foot rule and no foot-of-page apparatus of any layer (numbered, asterisk or letter) on any of the seven pages, and no raised key in the text. data/plate-notes/7745.tsv is header-only by design (injector dry-run: 0 notes, 0 injected, 0 skipped). One INLINE query, 1359A 'servus (secundus?) est', is printed in our scan only; the second witness raw/scans/pl063-w2/patrologiaecurs204unkngoog.pdf (a different printing, which our TEI transcribes) prints 'servus est'. Not a foot note; logged in src/english/7745/cruces.md."
   }
  ],
  "fields": {

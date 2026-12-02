@@ -5,7 +5,7 @@
 - A1 *Distinctio locorum rhetoricorum* (7790) + A2 *Speculatio de rhetoricae cognatione* (7792): built, preflight 10/10, local commits only.
   ⬜ Wilson reads the DRAFT about + RECENT lines → ONE deploy (OK) → push (OK) → englishState "ours" (OK). Measured ≈ 230K tokens per 1,000 words.
 - ⬜ `englishState: "ours"` still unset on Maximus #10–#12 (own rebuild + deploy OK).
-- ✅ A3 *De unitate et uno* (7749) BUILT LOCALLY the same day, preflight 10/10; ≈ 322K all-in (one combined stint + blind read). A4 *Confessio fidei* (7779) built locally too (≈ 374K; plate head differs from our title, see queue). Next: A5 *Ars geometriae et arithmeticae*.
+- ✅ A3 *De unitate et uno* (7749) BUILT LOCALLY the same day, preflight 10/10; ≈ 322K all-in (one combined stint + blind read). A4 *Confessio fidei* (7779) built locally too (≈ 374K; plate head differs from our title, see queue). A5 *Ars geometriae et arithmeticae* (7745) built locally too (≈ 706K; TWO PRINTINGS of PL 63, E11 ruling owed, see queue). Next: A6 *De disciplina scholarium*.
 - All of A1–A3 await Wilson's reading of the DRAFT about texts → ONE deploy (OK) → push (OK) → englishState (OK).
 
 ## ▶ 2026-11-29 (latest) — #10 *Expositio orationis dominicae* + #11 *Liber asceticus* BUILT LOCALLY (both preflight 10/10, NOT deployed, NOT pushed); #12 *Capita de caritate* opened (Kraken)

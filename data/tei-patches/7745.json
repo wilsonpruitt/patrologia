@@ -1,0 +1,19 @@
+{
+ "note": "Corrections to the Corpus Corporum TEI for 7745 (Ars geometriae et arithmeticae, PL 63.1353A-1364D), applied by chunk-work.mjs BEFORE the transform. These correct the DIGITIZATION only. Both sites read at the plate in stint 2 on THREE copies: our scan (pl063.pdf) and two copies of a second printing (raw/scans/pl063-w2/) agree with each other against the TEI. See src/english/7745/cruces.md (Stint 2).",
+ "patches": [
+  {
+   "col": "1359C",
+   "find": "opalentia",
+   "replace": "opulentia",
+   "why": "TEI 'opalentia' is a digitization fault: our scan (clean) and both copies of the second printing (clean at 450 dpi) print 'opulentia'.",
+   "work": "Ars geometriae et arithmeticae (PL 63)"
+  },
+  {
+   "col": "1362A",
+   "find": "In parte superparticularis",
+   "replace": "In secunda parte superparticularis",
+   "why": "TEI drops 'secunda': our scan and the second printing both print 'In secunda parte'; the English already renders 'In the second part'.",
+   "work": "Ars geometriae et arithmeticae (PL 63)"
+  }
+ ]
+}

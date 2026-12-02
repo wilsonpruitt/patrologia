@@ -1,0 +1,51 @@
+{
+ "_note": "Stint-scoped plate-read record, A5b (stint 2 of 2) for 7745, 2026-12-02. MERGE INTO data/plate-reads.json under works.7745 alongside 7745-PLATE-READS-a.json (this file supersedes the depth 'read' entries of stint 1 for 1358A-1364D with depth 'full'). Corners read FIRST on every page, our scan and second printing. Cols 1357D-1364D collated WORD BY WORD against src/latin/7745 chunks 0002-0004 at 300 dpi (numeral-dense p686 and p687 at 600 dpi); every differing site re-read on the second printing. RESULT: 31 variant rows (50 sites), all our-scan-vs-TEI with the second printing = TEI; 3 numeral differences (416/496 at 1361D, 96/546 at 1362C, and the second printing's apparent 5 for 3 at 1364A); 3 TEI digitization faults against both printings (sitacus 1358B, opalentia 1359C, missing 'secunda' 1362A), proposed not written; markers fired: none; foot notes: checked zero; figures: none.",
+ "7745": {
+  "series": "pl",
+  "volume": 63,
+  "scan": "raw/scans/pl063/pl063.pdf (archive.org patrologiaecurs12goog); PDF page = (column + 11)/2, corners re-read this stint: p684 = 1357/1358, p685 = 1359/1360, p686 = 1361/1362, p687 = 1363/1364",
+  "second_witness": "raw/scans/pl063-w2/patrologiaecurs204unkngoog.pdf (the TEI's printing); PDF page = (column + 15)/2, corners re-read: p686 = 1357/1358, p687 = 1359/1360, p688 = 1361/1362, p689 = 1363/1364. Also raw/scans/pl063-w2/patrologiaecurs208unkngoog.pdf p685 = 1363/1364 ((column + 7)/2), read at 1364A only.",
+  "reads": [
+   {
+    "page": "p684",
+    "from": "1357D",
+    "to": "1358D",
+    "depth": "full",
+    "date": "2026-12-02",
+    "corners_checked": true,
+    "corners_read": "1357 / 1358",
+    "found": "Col 1357 from the head of 0002 and all of col 1358 collated word by word. Variants of our scan vs TEI (second printing p686 = TEI each time): head arcarum/archarum; 'Lippus. Terminus'/'Lippus.--Terminus'; 'leuca:'/'leuca;'; 'parallelo grammum'/'paralellogrammum'; 'Nilus'/'nullus' (1358C); 'geometrice'/'geometricae' and 'geometricae triplex'/'geometriae triplex' (1358D). 'quid sitacus' (1358B): our scan tight, second printing 'sit acus' with a narrow space, TEI fused (proposed TEI patch). Second printing 'centuria :' vs TEI ';'. No foot notes, no figures, no markers."
+   },
+   {
+    "page": "p685",
+    "from": "1359A",
+    "to": "1360D",
+    "depth": "full",
+    "date": "2026-12-02",
+    "corners_checked": true,
+    "corners_read": "1359 / 1360",
+    "found": "Both columns collated word by word. Our scan only: inline query 'servus (secundus?) est' (second printing p687 'servus est', line breaks differ there), 'naturae, tum', 'aliquo signo' (TEI aliqua), 'collegimus;', 'lector,', 'hinc' (TEI huic), 'sunt? Hoc' (TEI 'sunt, hoc'), 'porrexerint' (TEI perrexerint). Both printings print 'opulentia' where TEI has 'opalentia' (proposed TEI patch). Numerals 12, 114, 6, 4, 3, 2, 1 agree in all three. No foot notes, no figures, no markers."
+   },
+   {
+    "page": "p686",
+    "from": "1361A",
+    "to": "1362D",
+    "depth": "full",
+    "date": "2026-12-02",
+    "corners_checked": true,
+    "corners_read": "1361 / 1362",
+    "found": "Both columns collated word by word, numerals at 600 dpi. Numeral differences: 1361D 'post hos 416' (TEI and second printing p688: 496); 1362C '24 in 96' (TEI and second printing: 546). 1361D 'intra millenarium 416' printed alike in all three. 1362B '150': middle digit worn on our scan, clean 150 on the second printing. Word variants (second printing = TEI): succrescit/sucorescit, 'quid unquam'/'quidun quam', medietatem/medietatis, majoris/majori, Minoris/Minores, and punctuation. Both printings print 'In secunda parte' where TEI omits 'secunda' (proposed TEI patch). Raised stray mark after 'aequales' (1362B) on our scan only; not a key. No foot notes, no figures, no markers."
+   },
+   {
+    "page": "p687",
+    "from": "1363A",
+    "to": "1364D",
+    "depth": "full",
+    "date": "2026-12-02",
+    "corners_checked": true,
+    "corners_read": "1363 / 1364",
+    "found": "Both columns collated word by word at 600 dpi, to the colophon. Our scan only (second printing p689 = TEI): 'clarescat, hic', incipientes/insipientes, multiplicitatis/multiplicatis, parallelitatis/paralitatis, quidditate/quiditate, scundum/secundum, sesquiatera/sesquialtera, 'deinceps, Si', 'conservetur? Praeterea', superparticulares/superparticularis, semicolons at 1364B and 1364C. Numerals agree with TEI throughout; at 1364A the first 'ut 4 ad 3' reads as '4 ad 5' on both copies of the second printing (204 p689, 208 p685), uncertain glyph; TEI and our scan 3. No table printed for the descriptions referred to. No foot notes, no figures, no markers."
+   }
+  ]
+ }
+}

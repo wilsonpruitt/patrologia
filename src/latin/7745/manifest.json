@@ -1,0 +1,135 @@
+{
+  "workIdno": 2752,
+  "textIdno": 7745,
+  "title": "Ars geometriae et arithmeticae",
+  "authors": [
+    "Boetius"
+  ],
+  "series": "pl",
+  "volume": 63,
+  "colFirst": "1353A",
+  "colLast": "1364D",
+  "sourceWords": 4776,
+  "sourceNotes": 0,
+  "sourcePbMarks": 48,
+  "chunkCount": 5,
+  "chunks": [
+    {
+      "workIdno": 2752,
+      "textIdno": 7745,
+      "work": "Ars geometriae et arithmeticae",
+      "authors": [
+        "Boetius"
+      ],
+      "series": "pl",
+      "volume": 63,
+      "chunk": 0,
+      "chunkCount": 5,
+      "colContext": "1353A",
+      "colFirst": "1353A",
+      "colLast": "1355A",
+      "heads": [
+        "Ars geometriae et arithmeticae",
+        "*De utilitate geometriae rubrica.*",
+        "*Rubrica.*"
+      ],
+      "words": 960,
+      "noteCount": 0,
+      "incipit": "Geometria est disciplina magnitudinis immobilis, formarumque descriptio contemplativa,"
+    },
+    {
+      "workIdno": 2752,
+      "textIdno": 7745,
+      "work": "Ars geometriae et arithmeticae",
+      "authors": [
+        "Boetius"
+      ],
+      "series": "pl",
+      "volume": 63,
+      "chunk": 1,
+      "chunkCount": 5,
+      "colContext": "1355A",
+      "colFirst": "1355B",
+      "colLast": "1357C",
+      "heads": [
+        "*De controversiis rubrica.*",
+        "*Nomina agrimensorum rubrica.*"
+      ],
+      "words": 941,
+      "noteCount": 0,
+      "incipit": "Controversiarum materiae sunt duae, finis et locus, harum"
+    },
+    {
+      "workIdno": 2752,
+      "textIdno": 7745,
+      "work": "Ars geometriae et arithmeticae",
+      "authors": [
+        "Boetius"
+      ],
+      "series": "pl",
+      "volume": 63,
+      "chunk": 2,
+      "chunkCount": 5,
+      "colContext": "1357C",
+      "colFirst": "1357D",
+      "colLast": "1361B",
+      "heads": [
+        "*Nomina lapidum finalium et archarum positiones rubrica.*"
+      ],
+      "words": 1355,
+      "noteCount": 0,
+      "incipit": "Orthogonius rectus rectum angulum mittit. Isopleurus rectus subconstitutus.--Isosceles."
+    },
+    {
+      "workIdno": 2752,
+      "textIdno": 7745,
+      "work": "Ars geometriae et arithmeticae",
+      "authors": [
+        "Boetius"
+      ],
+      "series": "pl",
+      "volume": 63,
+      "chunk": 3,
+      "chunkCount": 5,
+      "colContext": "1361B",
+      "colFirst": "1361C",
+      "colLast": "1362A",
+      "heads": [
+        "*Nomina lapidum finalium et archarum positiones rubrica.* (cont.)"
+      ],
+      "words": 351,
+      "noteCount": 0,
+      "incipit": "Ille vero minores, ut si naturaliter quadam necessaria"
+    },
+    {
+      "workIdno": 2752,
+      "textIdno": 7745,
+      "work": "Ars geometriae et arithmeticae",
+      "authors": [
+        "Boetius"
+      ],
+      "series": "pl",
+      "volume": 63,
+      "chunk": 4,
+      "chunkCount": 5,
+      "colContext": "1362A",
+      "colFirst": "1362B",
+      "colLast": "1364D",
+      "heads": [
+        "*De paribus et imparibus numeris rubrica*"
+      ],
+      "words": 1185,
+      "noteCount": 0,
+      "incipit": "Descriptio autem quae supposita est hoc modo facta"
+    }
+  ],
+  "plateNotes": {
+    "source": "data/plate-notes/7745.tsv",
+    "rows": 0,
+    "injected": 0,
+    "trimmedAnchor": 0,
+    "headAnchored": 0,
+    "skipped": 0,
+    "sequenceOk": true
+  }
+}
