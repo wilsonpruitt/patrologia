@@ -1,0 +1,12 @@
+{
+ "note": "Corrections to the Corpus Corporum TEI for 7749 (De unitate et uno, PL 63.1075A-1078D), applied by chunk-work.mjs BEFORE the transform. These correct the DIGITIZATION, never Migne. Plate read 2026-12-02 by the single A3 stint (raw/scans/pl063/pl063.pdf pp. 541-542, corners 1075/1076 and 1077/1078).",
+ "patches": [
+  {
+   "col": "1078A",
+   "find": "acervus tritici. Alia dicuntur praepositione unum ut",
+   "replace": "acervus tritici. Alia dicuntur propositione unum ut",
+   "why": "Corpus Corporum transcription departs from the plate: Migne prints 'propositione' (p542, col 1078 line 8, read at 300 and 600 dpi, every letter clean); the TEI has 'praepositione'. The TEI's own line breaks match this setting line for line, so this is the transcriber's normalization, not another printing. Medieval pro-/prae- spelling (cf. propositus = praepositus); the English renders the printed form under Pattern 9. See src/english/7749/cruces.md.",
+   "work": "De unitate et uno (PL 63)"
+  }
+ ]
+}

@@ -28,9 +28,16 @@ Each work is its own run with its own go (model + burn), its own `translate/<slu
   A-tier page may carry lettered codex-variant notes, so the "spot check" is really a full notes read. (3) The collatinus
   venv from the Air is dead; use `~/.venvs/collatinus-arm/bin/python scripts/build-lookup.py` (pycollatinus needs the
   `collections.abc.Callable` one-line patch, already applied there).
-- ⬜ Wilson: read the DRAFT about texts (`data/work-about.json` 7790, 7792) + the RECENT lines; then strip DRAFT → rebuild →
+- ✅ **A3 *De unitate et uno* (7749) BUILT LOCALLY 2026-12-02**, preflight 10/10 (local only, `englishState` unset). Plates 541–542 of
+  `raw/scans/pl063/pl063.pdf` (**PDF page = (col + 7)/2**), checked zero for notes (no foot notes, no authorship note). ONE combined
+  Opus stint (notes + re-chunk + anchors + translate + plate read) = **234K tokens for 1,748 words (≈134K per 1,000)**, plus a blind
+  read 88K → ≈ 322K all-in (≈ 184K per 1,000). Combining the stints was ≈ half the per-word cost of A1/A2, but that gap is mostly
+  A1/A2's 14 dense codex-variant notes; budget **≈ 130–190K per 1,000 words for a no-notes work, ≈ 230K when notes are dense.**
+  Blind read: 4 source-side polarity sites (Migne's printing: 1075B, 1075C, 1076A, 1078C), 0 ours; all four in the cruces, English
+  kept literal. One TEI patch (1078A *propositione*; plate wins over CC's *praepositione*).
+- ⬜ Wilson: read the DRAFT about texts (`data/work-about.json` 7790, 7792, 7749) + the RECENT lines; then strip DRAFT → rebuild →
   ONE deploy (own OK) → push (own OK) → `englishState: "ours"` (own OK).
-- ▶ Next: A3 *De unitate et uno* (7xxx; 1,748 words, PL 63.1075A–1078D). Needs its own "which model, and go".
+- ▶ Next: A4 *Confessio fidei* (1,922 words, PL 64.1333A–1338C). Same pipeline as A3 (one combined Opus stint + blind read).
 
 ## Tier A — obscure, short (≈33,400 words)
 | # | idno | work | PL col. | words | notes (unverified) |

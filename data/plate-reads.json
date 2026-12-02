@@ -21816,6 +21816,34 @@
      "found": "Our copy: col 1221 blank above its last five lines (those five agree with our Latin), col 1222 clipped at line openings (visible text agrees). Col 1221A-C and 1222A-C collated word by word on the second witness p604: every line agrees with our Latin; 1221 note (a) key after 'species tres' confirmed on p604."
     }
    ]
+  },
+  "7749": {
+   "series": "pl",
+   "volume": 63,
+   "scan": "raw/scans/pl063/pl063.pdf (archive.org patrologiaecurs12goog)",
+   "page_map": "PDF page = (column + 7)/2, confirmed this stint on the printed corners (p541 = 1075/1076, p542 = 1077/1078; p540 = 1073/1074, p543 = 1079/1080)",
+   "reads": [
+    {
+     "page": "p541",
+     "from": "1075A",
+     "to": "1076D",
+     "depth": "full",
+     "date": "2026-12-02",
+     "corners_checked": true,
+     "corners_read": "1075 / 1076",
+     "found": "Work opens at the head of the page under the full-width title 'AN. MANL. SEV. BOETII / DE UNITATE ET UNO.' (no key on the title). Both columns collated word by word: agree with our Latin. Our copy prints 'uuitas' (1076C, 'Sed quia uuitas subsistens') and 'miuorationis' (1076D), turned/worn n, read at 600 dpi; TEI has unitas / minorationis; copy defect, no marker. Foot: blank, no apparatus."
+    },
+    {
+     "page": "p542",
+     "from": "1077A",
+     "to": "1078D",
+     "depth": "full",
+     "date": "2026-12-02",
+     "corners_checked": true,
+     "corners_read": "1077 / 1078",
+     "found": "Running head 'LIBER DE UNITATE ET UNO.' Both columns collated word by word. ONE TEI departure: 1078A the plate prints 'Alia dicuntur propositione unum' (600 dpi, clean), TEI 'praepositione' -> data/tei-patches/7749.json, applied and re-chunked before translation. Otherwise agrees with our Latin ('qnantitatem' 1077A is a worn sort of our copy, TEI quantitatem; 'tantùm' 1077C accent normalized in TEI). Work ends in col 1078 ('... et est id quod est.'); foot blank, no apparatus, no authorship note."
+    }
+   ]
   }
  }
 }

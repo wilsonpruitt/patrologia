@@ -1,0 +1,48 @@
+{
+  "workIdno": 2756,
+  "textIdno": 7749,
+  "title": "De unitate et uno",
+  "authors": [
+    "Boetius"
+  ],
+  "series": "pl",
+  "volume": 63,
+  "colFirst": "1075A",
+  "colLast": "1078D",
+  "sourceWords": 1748,
+  "sourceNotes": 0,
+  "sourcePbMarks": 16,
+  "chunkCount": 1,
+  "chunks": [
+    {
+      "workIdno": 2756,
+      "textIdno": 7749,
+      "work": "De unitate et uno",
+      "authors": [
+        "Boetius"
+      ],
+      "series": "pl",
+      "volume": 63,
+      "chunk": 0,
+      "chunkCount": 1,
+      "colContext": "1075A",
+      "colFirst": "1075A",
+      "colLast": "1078D",
+      "heads": [
+        "De unitate et uno"
+      ],
+      "words": 1749,
+      "noteCount": 0,
+      "incipit": "Unitas est qua unaquaeque res dicitur esse una:"
+    }
+  ],
+  "plateNotes": {
+    "source": "data/plate-notes/7749.tsv",
+    "rows": 0,
+    "injected": 0,
+    "trimmedAnchor": 0,
+    "headAnchored": 0,
+    "skipped": 0,
+    "sequenceOk": true
+  }
+}

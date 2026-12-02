@@ -5,7 +5,8 @@
 - A1 *Distinctio locorum rhetoricorum* (7790) + A2 *Speculatio de rhetoricae cognatione* (7792): built, preflight 10/10, local commits only.
   ⬜ Wilson reads the DRAFT about + RECENT lines → ONE deploy (OK) → push (OK) → englishState "ours" (OK). Measured ≈ 230K tokens per 1,000 words.
 - ⬜ `englishState: "ours"` still unset on Maximus #10–#12 (own rebuild + deploy OK).
-- Next: A3 *De unitate et uno*; each work needs "which model, and go".
+- ✅ A3 *De unitate et uno* (7749) BUILT LOCALLY the same day, preflight 10/10; ≈ 322K all-in (one combined stint + blind read). Next: A4 *Confessio fidei*.
+- All of A1–A3 await Wilson's reading of the DRAFT about texts → ONE deploy (OK) → push (OK) → englishState (OK).
 
 ## ▶ 2026-11-29 (latest) — #10 *Expositio orationis dominicae* + #11 *Liber asceticus* BUILT LOCALLY (both preflight 10/10, NOT deployed, NOT pushed); #12 *Capita de caritate* opened (Kraken)
 - **#10** (PG 90.872–909, `site/pg/90/oratio-dominica/`): score `translate/maximus-oratio-dominica/RUN.md`; ≈2.6M. English exists: Berthold 1985 (weak badge). Commit `de92c570`.

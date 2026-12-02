@@ -1625,6 +1625,18 @@
    "coverage": "full",
    "notes_recovered": 11,
    "notes_placed": 11
+  },
+  {
+   "idno": "7749",
+   "series": "pl",
+   "volume": 63,
+   "tier": 3,
+   "coverage": "full",
+   "notes_recovered": 0,
+   "notes_placed": 0,
+   "columns": "1075A-1078D (whole work)",
+   "method": "Every plate page of the work read in full, 2026-12-02, by the single A3 translating stint: raw/scans/pl063/pl063.pdf (archive.org patrologiaecurs12goog), PDF page = (column + 7)/2, corners read FIRST on both pages (p541 = 1075/1076, p542 = 1077/1078), 300 dpi, columns in strips and the full-width foot. p540 (1073/1074, the Murmellius catalogue) and p543 (1079/1080, De arithmetica title) checked only to confirm the work's bounds: it opens under its own full-width title at the head of p541 and closes in col 1078 above blank space.",
+   "result": "Checked zero: no foot rule and no foot-of-page apparatus of any layer (numbered, asterisk or letter) on either page, and no raised key anywhere in the text or on the title. No editor's note on authorship. data/plate-notes/7749.tsv is header-only by design (injector dry-run: 0 notes, 0 skipped)."
   }
  ],
  "fields": {
