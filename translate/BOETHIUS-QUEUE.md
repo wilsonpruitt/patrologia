@@ -1,0 +1,75 @@
+# BOETHIUS QUEUE — Boethius in Migne (PL 63–64), smallest and least known first
+
+Written 2026-12-02. Wilson: "put a queue order of Boethius starting with the smaller and lesser known" (a donor's request).
+Source: `data/works.json` (26 works attributed to Boetius; word counts are Migne's Latin from the Corpus Corporum TEI,
+already on disk, so **no OCR/Kraken step**: the Latin base is the plate-checked TEI route used for the other PL works).
+Each work is its own run with its own go (model + burn), its own `translate/<slug>/RUN.md`, shipping to `migne.app/pl/<vol>/<slug>/`.
+
+## Rules for this queue
+- **Order = tier, then size ascending.** Tier A (obscure, mostly doubtful or spurious attributions) → B (the short
+  *Opuscula sacra*, famous, English exists) → C (the logic corpus, ascending) → D (the famous trio, last).
+- **Badge:** "First English translation" only where `workStatus` is verified `none` (none is, for any of these). Every
+  entry below defaults to **"New English translation"**; do NOT go hunting to upgrade it (CLAUDE.md rule 8).
+- **Attribution is not settled for Tier A.** The Migne title says Boetius; several are probably not his. The notes
+  column is from memory and is **unverified**: check before any about-text names an author. Migne's heading is what we print.
+- **Cost is unmeasured for Boethius Latin.** Maximus Greek ran ≈250K tokens per 1,000 words, including OCR. Latin from clean
+  TEI should be cheaper; **A1 + A2 are the calibration pair** (they share columns 1217–1224). Quote a measured rate
+  after them, then cost the rest. Hard stop before each run: "which model, and go?"
+
+## Tier A — obscure, short (≈33,400 words)
+| # | idno | work | PL col. | words | notes (unverified) |
+|---|---|---|---|---|---|
+| A1 | 2797 | Distinctio locorum rhetoricorum | 64.1221D–1224C | 683 | rhetoric; pair with A2 |
+| A2 | 2799 | Speculatio de rhetoricae cognatione | 64.1217C–1222C | 1,470 | rhetoric; shares columns with A1 |
+| A3 | 2756 | De unitate et uno | 63.1075A–1078D | 1,748 | probably Dominicus Gundissalinus, not Boethius |
+| A4 | 2786 | Confessio fidei | 64.1333A–1338C | 1,922 | creed-type text, doubtful |
+| A5 | 2752 | Ars geometriae et arithmeticae | 63.1353A–1364D | 4,670 | pseudo-Boethian quadrivium |
+| A6 | 2790 | De disciplina scholarium | 64.1223D–1238D | 6,611 | pseudo-Boethius, medieval; ⚠ overlaps A1/A2's columns |
+| A7 | 2789 | De diffinitione | 64.891B–910C | 8,095 | probably Marius Victorinus |
+| A8 | 2771 | Geometria | 63.1307A–1352C | 8,188 | pseudo-Boethian; diagrams, so image care |
+
+## Tier B — the short theological tractates (≈10,800 words; English exists, weak badge)
+| # | idno | work | PL col. | words |
+|---|---|---|---|---|
+| B1 | 2793 | De praedicatione trium personarum | 64.1299D–1302C | 540 |
+| B2 | 2798 | Quomodo substantiae bonae sint (*De hebdomadibus*) | 64.1311A–1314C | 1,374 |
+| B3 | 2787 | De Trinitate | 64.1247–1256A | 2,947 |
+| B4 | 2792 | De persona et naturis duabus (*Contra Eutychen*) | 64.1338D–1354D | 5,911 |
+
+## Tier C — the logic corpus, ascending (≈ 489,000 words in all, so a long tail)
+| # | idno | work | PL col. | words |
+|---|---|---|---|---|
+| C1 | 2791 | De divisione | 64.875D–892A | 6,229 |
+| C2 | 2779 | Interpretatio Elenchorum sophisticorum | 64.1007C–1040D | 13,753 |
+| C3 | 2788 | De differentiis topicis | 64.1173B–1216D | 17,434 |
+| C4 | 2780 | Interpretatio Posteriorum analyticorum | 64.711C–762B | 22,461 |
+| C5 | 2795 | De syllogismo hypothetico | 64.831B–876C | 22,755 |
+| C6 | 2796 | Dialogi in Porphyrium | 64.9A–70D | 25,849 |
+| C7 | 2794 | De syllogismo categorico | 64.761C–832A | 27,044 |
+| C8 | 2781 | Interpretatio Priorum analyticorum | 64.639A–712C | 33,873 |
+| C9 | 2784 | Commentaria in Porphyrium | 64.71A–158D | 36,715 |
+| C10 | 2782 | Interpretatio Topicorum | 64.909D–1008C | 41,667 |
+| C11 | 2778 | In De interpretatione, ed. minor | 64.293D–392D | 43,776 |
+| C12 | 2785 | Commentaria in Topica Ciceronis | 64.1039D–1174A | 57,270 |
+| C13 | 2776 | In Categorias Aristotelis | 64.159A–294C | 58,284 |
+| C14 | 2777 | In De interpretatione, ed. maior | 64.393–640A | 108,131 |
+
+## Tier D — the famous trio, last
+| # | idno | work | PL col. | words |
+|---|---|---|---|---|
+| D1 | 2754 | De consolatione philosophiae | 63.580D–870A | 26,419 |
+| D2 | 2753 | De arithmetica | 63.1079A–1167A | 28,432 |
+| D3 | 2755 | De musica | 63.1167C–1300B | 34,158 |
+
+⚠ Count includes the verse of the *Consolatio*; many English translations exist, so this would be a "New" badge.
+
+## Not in this queue
+- idno 3646 *Annales de gestis Caroli Magni* (Poeta Saxo, PL 99): matched "Boetius" in a note; not Boethius.
+- The commentary on the *Consolatio* at 64.1239–1246 is in A6's neighbourhood but is a separate text; check its attribution
+  if it comes up.
+- Wilson to decide: if the donor wants a particular work (e.g. the *Consolatio*), it moves to the front.
+
+## Open questions for Wilson
+1. Did the donor name a work? (If so, it jumps the queue.)
+2. Shipping target: migne.app only, or also a Wroot Press book? (Tier A/B together ≈ 44K words would make a small volume.)
+3. Start with A1 + A2 as the calibration pair?
