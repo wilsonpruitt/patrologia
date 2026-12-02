@@ -21,6 +21,7 @@ Wroot Press capstone: English translation of Migne's Patrologia Latina + Graeca.
   `pg-paired-pilot.md` (2026-07-30) governs all PG work** — committed chunk-aligned
   Latin twins at `src/pg-latin/<workKey>/`, the attribution ladder, Pattern 16
   `[lat:]`, and the pilot slate. No twin, no translation.
+- `data/plate-figures/<idno>.tsv` + `<idno>/` — a work's FIGURES, a plate layer our TEI lacks: one row per figure (`id page col bbox kind anchor_words caption_la note`), `python3 scripts/trace-figure.py <idno> --all` traces each to `<id>.svg` (the plate's own lines, never redrawn; a `table` also has `<id>.html`), `chunk-work.mjs` injects `[fig: fNN | caption]` into the Latin (own block after the paragraph containing `anchor_words`; ⛔ BEFORE `mark-sentences`, the injector refuses stamped chunks), the English carries the same ids with the caption translated, `verify-english` + `preflight` gate it. Spec and test: `data/briefs/BOETHIUS-A8-BRIEF.md`.
 - `raw/` — gitignored except `raw/html/`; Bloch + Hamman PDFs/extracts live here under Zelzer rules
 - `sketch/` — APPROVED front-end design (see previews); vert `#1E3B2C`, dorure `#C3A343`, maroquin `#7E2D26`, papier `#F2EAD8`; GFS Didot + EB Garamond (modern u: `locl` off for Latin)
 

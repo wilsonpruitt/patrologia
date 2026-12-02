@@ -20,7 +20,28 @@ A5–A7), and cannot start before Stage 0, because the figure markers must be in
 
 ---
 
-## STAGE 0 — PL figure machinery (Sonnet; code + regression; no translation)
+## STAGE 0 — ✅ BUILT 2026-12-02 (Sonnet, inline; Wilson: "Sonnet for stage 0")
+Code: `scripts/trace-figure.py` (row → 400-dpi crop → 1-bit → potrace → `data/plate-figures/<idno>/<id>.svg`),
+`scripts/inject-plate-figures.mjs` (`--dir`, `--dry-run`; hooked into `chunk-work.mjs`, `--out` respected), and the readers:
+`segment.mjs` (masks `[fig:]`), `verify-english.mjs` (check 9c), `build-work-page.mjs` (`<figure class="plate-fig">`, copies the traces to
+`site/pl/<vol>/<slug>/fig/`, CSS), `scan-raw-markers.mjs`, `preflight.mjs` (gate 6b, 11 checks now). `build-lookup.py` needed no change (it already
+strips every `[...]`); `index-work`/`plate-gate` ignore the marker. **Where it differs from the spec below:**
+- **Placement:** the marker is its OWN line (own block, own `⟦p⟧` when stamped) right AFTER THE PARAGRAPH that contains `anchor_words`, not inline
+  after the words (a mid-paragraph block would split the sentence stamps). Two figures after one paragraph keep the tsv order. A figure that sits mid-way
+  through a very long paragraph shows after it; if A8 turns up such a case, say so and the injector can split.
+- **Order is load-bearing:** the injector REFUSES stamped chunks (a figure line shifts every `⟦p⟧` after it). Always `chunk-work.mjs` (which injects) →
+  `mark-sentences.mjs`, never the reverse. A figure found after stamping goes in `data/briefs/7764-PENDING-FIGURES.md` and the orchestrator re-chunks.
+- **Caption** sits in `<figcaption><p class="figcap">` with the `⟦p⟧⟦s⟧` spans inside it, so the hover-highlight pairs a figure's caption across the columns.
+  `alt` is just "Figure N" (the letters are in the caption; no duplication for a screen reader). A `table` row inlines `fNN.html` and links "plate" to the trace.
+- **An empty caption** is legal (`[fig: f04 | ]`): the Latin and English captions must be both empty or both non-empty (verify).
+- **Tested end to end on the four test figures** (trace, chunk hook, idempotent re-injection, stamp, refuse-stamped, throwaway English twin, verify
+  pass + two deliberate failures, built page rendered in a browser, preflight gate pass + three deliberate failures, injector skip report exit 2),
+  then ALL test files deleted. Regression: old vs new page builder byte-identical on 10804, 8715, 7745, 7783, 7782; no work without
+  `data/plate-figures/<idno>.tsv` is touched by any of it.
+- ⚠ **Known, not caused by figures:** the two columns of a section are independent flows and drift apart over a long section (the English font is a
+  hair larger: ~3 px per block, ~290 px over 85 blocks). Figures are the same height in both columns.
+
+### (original Stage 0 spec, kept)
 
 Pattern it copies: the plate-note layer (`data/plate-notes/<idno>.tsv` → `scripts/inject-plate-notes.mjs`, run by `chunk-work.mjs`
 as its last step, idempotent, strict anchoring; read that script first). Figures are a plate layer the TEI does not carry, exactly

@@ -106,4 +106,13 @@ if (fs.existsSync(notesTsv)) {
     console.log(`(no data/plate-notes/${idno}.tsv — coverage recorded as "${rec.coverage}")`);
   }
 }
+// Plate FIGURES (data/plate-figures/<idno>.tsv; data/briefs/BOETHIUS-A8-BRIEF.md) go into the chunks HERE too, for the
+// same reason as the notes: chunking rewrites every chunk from the TEI, so an earlier injection would be erased.
+// They are injected into the directory just written (--out respected), BEFORE mark-sentences stamps ids.
+const figTsv = path.join(ROOT, 'data/plate-figures', `${idno}.tsv`);
+if (fs.existsSync(figTsv)) {
+  const { spawnSync } = await import('node:child_process');
+  const r = spawnSync(process.execPath, [path.join(ROOT, 'scripts/inject-plate-figures.mjs'), String(idno), '--dir', outDir], { stdio: 'inherit' });
+  if (r.status !== 0) console.error('⛔ plate-figure injection reported a problem — see above; the chunks are written, the figures are not all placed.');
+}
 for (const w of warnings) console.warn(`⚠ ${w}`);

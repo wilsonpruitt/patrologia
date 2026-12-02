@@ -229,6 +229,44 @@ run('ship flags — translation lives on the WORK record, not the text', () => {
   return 'no stray text-level records';
 });
 
+// 6b. PLATE FIGURES (data/plate-figures/<idno>.tsv; data/briefs/BOETHIUS-A8-BRIEF.md). A figure that was specced, traced
+//     and gate-green can still be absent from the page: the injector skips an anchor it cannot place, and the page copies
+//     only the traces it uses. So for every work with figure rows that HAS been chunked: each row must be a [fig:] in the
+//     Latin chunks, have its trace (or table), and — where the work's page is built — have that trace beside the page.
+//     A work with no tsv is not looked at at all.
+run('plate figures — every figure row is in its chunks, traced, and beside its page', () => {
+  const dir = path.join(ROOT, 'data/plate-figures');
+  if (!fs.existsSync(dir)) return 'no figure rows';
+  const bad = []; let figs = 0, works = 0;
+  for (const f of fs.readdirSync(dir).filter(f => /^[0-9]+\.tsv$/.test(f))) {
+    const idno = f.replace('.tsv', '');
+    const ids = fs.readFileSync(path.join(dir, f), 'utf8').split('\n').filter(l => l.trim() && !l.startsWith('#')).slice(1)
+      .map(l => l.split('\t')[0].trim()).filter(Boolean);
+    const latDir = path.join(ROOT, 'src/latin', idno);
+    if (!fs.existsSync(latDir)) continue;                       // prepared but not chunked yet: a to-do, not a defect
+    works++;
+    const latin = fs.readdirSync(latDir).filter(x => /^\d{4}\.md$/.test(x)).map(x => fs.readFileSync(path.join(latDir, x), 'utf8')).join('\n');
+    let page = null;
+    const mf = path.join(latDir, 'manifest.json');
+    if (fs.existsSync(mf)) {
+      const m = JSON.parse(fs.readFileSync(mf, 'utf8'));
+      const slug = String(m.title).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+      const p = path.join(ROOT, 'site/pl', String(m.volume), slug);
+      if (fs.existsSync(path.join(p, 'index.html'))) page = p;
+    }
+    for (const id of ids) {
+      figs++;
+      if (!latin.includes(`[fig: ${id} |`)) { bad.push(`${idno} ${id} — in the tsv but not in the Latin chunks (the injector skipped it: re-chunk and read its warning)`); continue; }
+      const svg = path.join(dir, idno, `${id}.svg`), tbl = path.join(dir, idno, `${id}.html`);
+      if (!fs.existsSync(svg) && !fs.existsSync(tbl)) { bad.push(`${idno} ${id} — no trace (python3 scripts/trace-figure.py ${idno} ${id})`); continue; }
+      if (page && fs.existsSync(svg) && !fs.existsSync(path.join(page, 'fig', `${id}.svg`)))
+        bad.push(`${idno} ${id} — its page is built but ${path.relative(ROOT, path.join(page, 'fig', `${id}.svg`))} is missing (rebuild: node scripts/build-work-page.mjs ${idno})`);
+    }
+  }
+  if (bad.length) throw new Error(`figure rows without a figure on the page:\n  ${bad.join('\n  ')}`);
+  return works ? `${figs} figures in ${works} work(s)` : 'no chunked work has figure rows';
+});
+
 // 7. Optional: structural verify on the works named on the command line.
 for (const idno of argv) {
   run(`verify-english ${idno}`, () => { sub('verify-english.mjs', [idno]); return 'columns/notes/sections aligned'; });

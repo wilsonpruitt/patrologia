@@ -218,6 +218,23 @@ for (const c of manifest.chunks) {
   for (const m of [...lat.body.matchAll(fnRe)])
     if (!/^[a-z] \| \S/.test(m[1])) errs.push(`${name}: [fn: ${m[1]}] is malformed — the form is [fn: <Floss's raised letter> | <his note>]`);
 
+  // 9c. [fig: fNN | caption] — a PLATE FIGURE (data/plate-figures/<idno>.tsv, inject-plate-figures.mjs; the A8 figure
+  // brief). The Latin carries every letter, numeral and word printed inside the figure; the English carries the SAME
+  // figure ids in the SAME order, with the caption translated (letters and numerals unchanged). A figure the English
+  // lacks is a figure the English reader never sees, so the id sequence must match exactly, and a caption that has
+  // content in the Latin may not be empty in the English. A no-op for every work without a figure.
+  const figRe = /\[fig: ([^\]|]*?) ?\| ?([^\]]*)\]/g;
+  const latFigs = [...lat.body.matchAll(figRe)].map(m => ({ id: m[1].trim(), cap: m[2].trim() }));
+  const engFigs = [...eng.body.matchAll(figRe)].map(m => ({ id: m[1].trim(), cap: m[2].trim() }));
+  if (latFigs.length || engFigs.length) {
+    if (latFigs.map(f => f.id).join(',') !== engFigs.map(f => f.id).join(','))
+      errs.push(`${name}: figure markers differ — Latin [${latFigs.map(f => f.id).join(', ')}], English [${engFigs.map(f => f.id).join(', ')}]`);
+    else latFigs.forEach((f, i) => {
+      if (f.cap && !engFigs[i].cap) errs.push(`${name}: [fig: ${f.id}] has a caption in the Latin ("${f.cap}") but none in the English — translate it, keeping letters and numerals as printed`);
+      if (!f.cap && engFigs[i].cap) errs.push(`${name}: [fig: ${f.id}] has no caption in the Latin but the English supplies one ("${engFigs[i].cap}")`);
+    });
+  }
+
   // 10. Pattern-13 [ed: …] — the EDITION's own voice, used where the digitization
   // has lost text the plate carries. English-only, never empty, and its content must
   // NOT be verbatim Latin from the twin: that would mean someone wrapped Migne's own
@@ -286,7 +303,9 @@ for (const c of manifest.chunks) {
     // [cn: …] is Migne's apparatus, not his text: it must not count toward the Latin
     // word total, or every recovered note would push the ratio down and read as though
     // the English had lost words it never had.
-    .replace(cnRe, '').replace(vlRe, '').replace(fnRe, '');
+    .replace(cnRe, '').replace(vlRe, '').replace(fnRe, '')
+    // a [fig:] caption is apparatus on both sides (the Latin's letters and the English's translation of them)
+    .replace(figRe, '');
   // The English twin of a [cn: …] is apparatus on both sides: the Latin's is stripped
   // just above, so its translation must be stripped here too. Otherwise a recovered
   // note counts as English the author never wrote and pushes the ratio up — on Baruch,

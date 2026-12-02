@@ -879,6 +879,14 @@ a { color: inherit; }
   padding: .1rem .5rem; cursor: pointer; }
 .hl-toggle[aria-pressed="false"] { opacity: .6; }
 .coltext.latin { cursor: text; }
+/* plate figures (data/briefs/BOETHIUS-A8-BRIEF.md): the plate's traced lines, with the letters and numerals as a text caption */
+.plate-fig { margin: 1.1rem auto; text-align: center; }
+.plate-fig img { max-width: 100%; height: auto; }
+.plate-fig figcaption { font-size: .85rem; color: var(--encre-douce); margin-top: .3rem; }
+.plate-fig .figcap { margin: 0; text-align: center; hyphens: none; }
+.plate-fig table { margin: 0 auto; border-collapse: collapse; font-size: .8rem; line-height: 1.15; }
+.plate-fig td { border: 1px solid var(--encre); padding: 1px 4px; text-align: center; vertical-align: top; }
+.plate-fig .plate-link { font-size: .75rem; }
 /* PL verse mode (translation-style.md LV6): one printed line per row; the TEI's indent */
 .coltext p.verse .vin { display: inline-block; width: 1.5em; }
 .coltext b.edpage { font-weight: 700; }

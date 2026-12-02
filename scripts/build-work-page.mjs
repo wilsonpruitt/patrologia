@@ -299,11 +299,49 @@ function inlineHtml(s, { anchorIds, state }) {
     .replace(/[֐-׿]+(?:\s+[֐-׿]+)*/g, m => `<span class="hebrew" dir="rtl" lang="he">${m}</span>`), s);
 }
 
+// PLATE FIGURES (data/plate-figures/<idno>/; scripts/inject-plate-figures.mjs; data/briefs/BOETHIUS-A8-BRIEF.md).
+// A line `[fig: fNN | caption]` (optionally behind its ⟦pN⟧ ⟦sN⟧ stamps) is a figure block, in the Latin AND the English
+// column. The picture is the plate's own lines, traced (never redrawn): <id>.svg, shown as an <img>; a `table` figure
+// also has <id>.html, which is inlined as a real table with the trace one click away. The caption holds every letter,
+// numeral and word printed in the figure, as text. It sits in a <p> so the sentence-highlight script (which walks
+// `p, li`) pairs a figure's caption across the two columns like any other paragraph. A work with no [fig:] line
+// takes none of these paths: its page is byte-for-byte what it was before figures existed.
+const FIG_LINE = /^((?:⟦[^⟧]*⟧ ?)*)\[fig: ([a-z0-9]+) \| ?([^\]]*)\]\s*$/;
+const figSrcDir = path.join(ROOT, 'data/plate-figures', String(idno));
+const usedFigs = new Set();
+function figureHtml(m, opts) {
+  const [, stamps, id, cap] = m;
+  const svg = path.join(figSrcDir, `${id}.svg`), tbl = path.join(figSrcDir, `${id}.html`);
+  const hasSvg = fs.existsSync(svg), hasTbl = fs.existsSync(tbl);
+  if (!hasSvg && !hasTbl) {
+    console.error(`figure ${id}: neither data/plate-figures/${idno}/${id}.svg nor ${id}.html exists — run scripts/trace-figure.py ${idno} ${id}`);
+    process.exit(1);
+  }
+  if (hasSvg) usedFigs.add(id);
+  const n = id.replace(/^f0*/, '') || '0';
+  const body = hasTbl
+    ? fs.readFileSync(tbl, 'utf8').trim() + (hasSvg ? ` <a class="plate-link" href="fig/${id}.svg" title="The plate's own lines, traced">plate</a>` : '')
+    : `<img src="fig/${id}.svg" alt="Figure ${n}" loading="lazy">`;
+  const capHtml = inlineHtml(`${stamps}${cap.trim()}`, opts);
+  return `<figure class="plate-fig"${opts.anchorIds ? ` id="fig-${id}"` : ''}>${body}<figcaption><p class="figcap">${capHtml}</p></figcaption></figure>`;
+}
+
 function blockHtml(text, opts) {
   const blocks = text.split(/\n\n+/);
   const html = [];
   for (const b of blocks) {
     const lines = b.split('\n');
+    if (b.includes('[fig: ')) {
+      // split a block that mixes figure lines with text lines; each figure line is its own element
+      let cur = [];
+      const flush = () => { if (cur.length) { html.push(`<p>${inlineHtml(cur.join(' '), opts)}</p>`); cur = []; } };
+      for (const l of lines) {
+        const fm = l.match(FIG_LINE);
+        if (fm) { flush(); html.push(figureHtml(fm, opts)); } else cur.push(l);
+      }
+      flush();
+      continue;
+    }
     if (lines.every(l => l.startsWith('- ') || /^\[[0-9]{3,5}[A-D]?\]$/.test(l.trim()))) {
       html.push('<ul>' + lines.map(l =>
         l.startsWith('- ') ? `<li>${inlineHtml(l.slice(2), opts)}</li>` : `<li class="colmark">${inlineHtml(l.trim(), opts)}</li>`
@@ -523,6 +561,13 @@ document.addEventListener('DOMContentLoaded', function () {
 const outDir = path.join(ROOT, 'site/pl', String(vol), slug);
 fs.mkdirSync(outDir, { recursive: true });
 fs.writeFileSync(path.join(outDir, 'index.html'), html);
+// plate figures: copy exactly the traces this page uses beside it (site/pl/<vol>/<slug>/fig/); a page with none touches nothing
+if (usedFigs.size) {
+  const figOut = path.join(outDir, 'fig');
+  fs.rmSync(figOut, { recursive: true, force: true });
+  fs.mkdirSync(figOut, { recursive: true });
+  for (const id of [...usedFigs].sort()) fs.copyFileSync(path.join(figSrcDir, `${id}.svg`), path.join(figOut, `${id}.svg`));
+}
 
 writeWorkSiblings({
   outParentDir: path.join(ROOT, 'site/pl', String(vol)),
@@ -914,6 +959,14 @@ css += `
   padding: .1rem .5rem; cursor: pointer; }
 .hl-toggle[aria-pressed="false"] { opacity: .6; }
 .coltext.latin { cursor: text; }
+/* plate figures (data/briefs/BOETHIUS-A8-BRIEF.md): the plate's traced lines, with the letters and numerals as a text caption */
+.plate-fig { margin: 1.1rem auto; text-align: center; }
+.plate-fig img { max-width: 100%; height: auto; }
+.plate-fig figcaption { font-size: .85rem; color: var(--encre-douce); margin-top: .3rem; }
+.plate-fig .figcap { margin: 0; text-align: center; hyphens: none; }
+.plate-fig table { margin: 0 auto; border-collapse: collapse; font-size: .8rem; line-height: 1.15; }
+.plate-fig td { border: 1px solid var(--encre); padding: 1px 4px; text-align: center; vertical-align: top; }
+.plate-fig .plate-link { font-size: .75rem; }
 /* PL verse mode (translation-style.md LV6): one printed line per row; the TEI's indent */
 .coltext p.verse .vin { display: inline-block; width: 1.5em; }
 .coltext b.edpage { font-weight: 700; }
