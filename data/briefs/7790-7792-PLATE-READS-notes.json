@@ -1,0 +1,26 @@
+{
+  "_note": "Stint-scoped plate-read record for 7792 (Speculatio de rhetoricae cognatione, 64.1217C-1222C) and 7790 (Distinctio locorum rhetoricorum, 64.1221D-1224C), notes stint 2026-12-02. MERGE INTO data/plate-reads.json under works.7792 / works.7790. Every page 616-619 rendered at 300 dpi, corners read first, both columns read in strips at full resolution and the full-width foot checked. depth is 'read', not 'full': the stint's question was the foot-of-page apparatus and its keys; the running text was read line by line but NOT collated word by word against our Latin. Second witness: archive.org patrologiaecurs12unkngoog (catalogued on archive.org as Augustine; it is PL 64, a different SETTING that keys notes as (a)), single-page fetches page/n601 and page/n603 only; map n = (column + 1985)/2 for this range (n600 = 1215/1216, n601 = 1217/1218, n603 = 1221/1222), checked on the printed corners.",
+  "7792": {
+    "series": "pl",
+    "volume": 64,
+    "scan": "raw/scans/pl064/pl064.pdf (archive.org patrologiaecurs16goog)",
+    "page_map": "PDF page = (column + 15)/2. Calibrated 2026-12-02 against printed corners: p.616 = 1217/1218, p.617 = 1219/1220, p.618 = [1221 not visible]/1222, p.619 = 1223/122[4].",
+    "second_witness": "archive.org patrologiaecurs12unkngoog, page/n601 (1217/1218) and page/n603 (1221/1222), fetched 2026-12-02 as single page images. A different setting of PL 64 (notes keyed (a), same column numbers here).",
+    "reads": [
+      { "page": "p616", "from": "1217C", "to": "1218D", "depth": "read", "date": "2026-12-02", "corners_checked": true, "corners_read": "1217 / 1218", "read_in_full": "yes", "clip": "none", "notes_found": 1, "found": "One lettered note: a 'Ita loquitur auctor etiam §. 11.' keyed after 'judiciale' (§2). The upper half of the page (1217A-C, 1218A-C) is the editor's preface on the codex, not in our TEI; its 'largitus est. ' carries a dot that is a speck, not a key (no foot note for it; absent on n601). § sign blurred on our 1-bit copy, confirmed § on n601." },
+      { "page": "p617", "from": "1219A", "to": "1220D", "depth": "read", "date": "2026-12-02", "corners_checked": true, "corners_read": "1219 / 1220", "read_in_full": "yes", "clip": "none", "notes_found": 9, "found": "Nine lettered notes a-i, all keyed in col 1220 (a haec/θέσεις, b haec/intercisa, c nititur, d eisdem/inerunt, e quae/in demonstrativo, f adsint, g eae/quae, h rhetoricae./Causarum, i causa/constitutio); col 1219 carries no key. No asterisk marks." },
+      { "page": "p618", "from": "1221A", "to": "1222C", "depth": "read", "date": "2026-12-02", "corners_checked": true, "corners_read": "left corner NOT visible / 1222", "read_in_full": "yes as far as the copy allows; col 1221 read on the second witness", "clip": "SEVERE: on our copy col 1221 is blank above its last five lines (only '...causa. Partes hujus materiae ... Actor,' survives) and col 1222 loses 1-10 characters at every line opening down to the EXPLICIT. The foot and the Distinctio opening (1221D/1222D) are intact. Col 1221 and the clipped openings of 1222 read on n603: every line agrees with our TEI.", "notes_found": 1, "found": "Speculatio: one note a 'Fit epilogus. Recole autem §. 2.' (text on our copy); its key is in the blank area, placed from n603 '(a)' after 'species tres' (§11)." }
+    ]
+  },
+  "7790": {
+    "series": "pl",
+    "volume": 64,
+    "scan": "raw/scans/pl064/pl064.pdf (archive.org patrologiaecurs16goog)",
+    "page_map": "PDF page = (column + 15)/2 (calibrated as for 7792).",
+    "second_witness": "archive.org patrologiaecurs12unkngoog page/n603 (1221/1222) only.",
+    "reads": [
+      { "page": "p618", "from": "1221D", "to": "1222D", "depth": "read", "date": "2026-12-02", "corners_checked": true, "corners_read": "left corner NOT visible / 1222", "read_in_full": "yes", "clip": "the Distinctio's part of the page (title and 1221D/1222D) is intact on our copy", "notes_found": 2, "found": "a keyed to the author line 'AN. MANL. SEV. BOETII a' (on Mallius/Boecius vs Vat. 3363), b 'Confer Cic. Rhet. II, 9 sqq.' keyed after 'Cicero'. Both also on n603." },
+      { "page": "p619", "from": "1223A", "to": "1224C", "depth": "read", "date": "2026-12-02", "corners_checked": true, "corners_read": "1223 / 122? (last digit damaged; 1224 by sequence and text)", "read_in_full": "yes", "clip": "none", "notes_found": 1, "found": "One note a 'Deest sine in cod.' keyed after 'Illa vero sine' (1224A). 'Haec cum a iis' at 1224A is aliis with a lost or broken l at baseline, not a key (TEI aliis). A blot over 'in abdito' (1223B) is not a key. Below 1224C: APPENDIX, De disciplina scholarium (not ours), not recorded." }
+    ]
+  }
+}

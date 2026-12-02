@@ -1,0 +1,66 @@
+{
+  "generated": "scripts/index-work.mjs",
+  "workIdno": 2797,
+  "textIdno": 7790,
+  "title": "Distinctio locorum rhetoricorum",
+  "authors": [
+    "Boetius"
+  ],
+  "authorsDisplay": [
+    "Boethius"
+  ],
+  "series": "pl",
+  "volume": 64,
+  "colFirst": "1221d",
+  "colLast": "1224c",
+  "counts": {
+    "scripture": 0,
+    "fontes": 0,
+    "heads": 6,
+    "headnotes": 0,
+    "unparsed": 0
+  },
+  "scripture": [],
+  "fontes": [],
+  "heads": [
+    {
+      "la": "[cn: a | In cod. Mallii, et mox Boecii. Sed rectiorem horum nominum scripturam pono ex antiquissimo Boetii de Consolatione codice Vat. 3363] Distinctio locorum rhetoricorum",
+      "column": "1221d",
+      "chunk": 0,
+      "en": "[nt: In the manuscript, Mallii, and soon after, Boecii. But I set down the more correct spelling of these names from a very ancient manuscript of Boethius On the Consolation, Vat. 3363] The Distinction of the Rhetorical Topics"
+    },
+    {
+      "la": "1.",
+      "column": "1221d",
+      "chunk": 0,
+      "en": "1."
+    },
+    {
+      "la": "2.",
+      "column": "1223a",
+      "chunk": 0,
+      "en": "2."
+    },
+    {
+      "la": "3.",
+      "column": "1223c",
+      "chunk": 0,
+      "en": "3."
+    },
+    {
+      "la": "4.",
+      "column": "1224a",
+      "chunk": 0,
+      "en": "4."
+    },
+    {
+      "la": "5.",
+      "column": "1224c",
+      "chunk": 0,
+      "en": "5."
+    }
+  ],
+  "headnotes": [],
+  "unparsed": [],
+  "proseNotes": []
+}

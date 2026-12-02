@@ -1,0 +1,81 @@
+{
+  "workIdno": 2799,
+  "textIdno": 7792,
+  "title": "Speculatio de rhetoricae cognatione",
+  "authors": [
+    "Boetius"
+  ],
+  "series": "pl",
+  "volume": 64,
+  "colFirst": "1217C",
+  "colLast": "1222C",
+  "sourceWords": 1483,
+  "sourceNotes": 0,
+  "sourcePbMarks": 18,
+  "chunkCount": 2,
+  "chunks": [
+    {
+      "workIdno": 2799,
+      "textIdno": 7792,
+      "work": "Speculatio de rhetoricae cognatione",
+      "authors": [
+        "Boetius"
+      ],
+      "series": "pl",
+      "volume": 64,
+      "chunk": 0,
+      "chunkCount": 2,
+      "colContext": "1217C",
+      "colFirst": "1217C",
+      "colLast": "1221C",
+      "heads": [
+        "Speculatio de rhetoricae cognatione",
+        "1.",
+        "2.",
+        "3.",
+        "4.",
+        "5.",
+        "6.",
+        "7.",
+        "8.",
+        "9.",
+        "10."
+      ],
+      "words": 1177,
+      "noteCount": 0,
+      "incipit": "## 1. Quanta sibimet ars rhetorica cognatione jungatur,"
+    },
+    {
+      "workIdno": 2799,
+      "textIdno": 7792,
+      "work": "Speculatio de rhetoricae cognatione",
+      "authors": [
+        "Boetius"
+      ],
+      "series": "pl",
+      "volume": 64,
+      "chunk": 1,
+      "chunkCount": 2,
+      "colContext": "1221C",
+      "colFirst": "1222A",
+      "colLast": "1222C",
+      "heads": [
+        "11.",
+        "12.",
+        "13."
+      ],
+      "words": 320,
+      "noteCount": 0,
+      "incipit": "Quare est genus rhetoricae facultas. Rhetoricae vero species"
+    }
+  ],
+  "plateNotes": {
+    "source": "data/plate-notes/7792.tsv",
+    "rows": 11,
+    "injected": 11,
+    "trimmedAnchor": 0,
+    "headAnchored": 0,
+    "skipped": 0,
+    "sequenceOk": true
+  }
+}

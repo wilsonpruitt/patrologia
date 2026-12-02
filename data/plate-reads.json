@@ -21750,6 +21750,72 @@
         "found": "image check 2026-11-29 (IMAGE-CHECK.tsv): every flagged reading looked up at the plate; the page's print-error rows (PRINT-ERRORS.tsv) were read there; the page was not read through"
       }
     ]
+  },
+  "7790": {
+   "series": "pl",
+   "volume": 64,
+   "scan": "raw/scans/pl064/pl064.pdf (archive.org patrologiaecurs16goog); PDF page = (column + 15)/2, calibrated this stint on the printed corners (p616 = 1217/1218, p617 = 1219/1220, p618 = [1221 lost to the clip]/1222, p619 = 1223/122[4, last digit damaged])",
+   "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (archive.org patrologiaecurs12unkngoog, a different setting of PL 64, notes keyed (a)); downloaded whole ONCE this stint; PDF page = (column - 13)/2, calibrated on the printed corners (p604 = 1221/1222, p605 = 1223/1224). NB the archive LEAF map n = (col + 1985)/2 used by the notes stint is NOT this PDF's page number.",
+   "reads": [
+    {
+     "page": "p618",
+     "from": "1221D",
+     "to": "1222D",
+     "depth": "full",
+     "date": "2026-12-02",
+     "corners_checked": true,
+     "corners_read": "[1221 not visible on our copy] / 1222; second witness p604 = 1221 / 1222",
+     "found": "Distinctio opening (title block, 1221D, 1222D) intact on our copy, collated word by word: agrees with our Latin. Plate title 'INCIPIT LOCORUM RHETORICORUM DISTINCTIO' under 'AN. MANL. SEV. BOETII a'; TEI head normalized. Notes a, b confirmed."
+    },
+    {
+     "page": "p619",
+     "from": "1223A",
+     "to": "1224C",
+     "depth": "full",
+     "date": "2026-12-02",
+     "corners_checked": true,
+     "corners_read": "1223 / 122[4] (last digit damaged); second witness p605 = 1223 / 1224",
+     "found": "Both columns collated word by word: agree with our Latin. 1224B our copy prints 'Hæc cum a iis' (600 dpi: a gap where the l stands, a lost or unprinted sort); the second witness p605 prints 'aliis' cleanly, as does our TEI, so no marker and no patch. 1224C 'contra io' is a worn 'contrario' (clean on p605). Note a 'Deest sine in cod.' confirmed. 'revelationem'/'revelatione' (1224B, 1224C) printed on BOTH witnesses (cj only)."
+    }
+   ]
+  },
+  "7792": {
+   "series": "pl",
+   "volume": 64,
+   "scan": "raw/scans/pl064/pl064.pdf (archive.org patrologiaecurs16goog); PDF page = (column + 15)/2, calibrated this stint on the printed corners (p616 = 1217/1218, p617 = 1219/1220, p618 = [1221 lost to the clip]/1222, p619 = 1223/122[4, last digit damaged])",
+   "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (archive.org patrologiaecurs12unkngoog, a different setting of PL 64, notes keyed (a)); downloaded whole ONCE this stint; PDF page = (column - 13)/2, calibrated on the printed corners (p604 = 1221/1222, p605 = 1223/1224). NB the archive LEAF map n = (col + 1985)/2 used by the notes stint is NOT this PDF's page number.",
+   "reads": [
+    {
+     "page": "p616",
+     "from": "1217C",
+     "to": "1218D",
+     "depth": "full",
+     "date": "2026-12-02",
+     "corners_checked": true,
+     "corners_read": "1217 / 1218",
+     "found": "Text of 1217C-D / 1218C-D (lower half; upper half is the editor's preface, not in our TEI) collated word by word: agrees with our Latin. Note a 'Ita loquitur auctor etiam §. 11.' confirmed. Title on the plate reads 'SPECULATIO DE RHETHORICÆ COGNATIONE' (sic, with H); our TEI head is normalized 'rhetoricae' (Pattern 9 head, no marker)."
+    },
+    {
+     "page": "p617",
+     "from": "1219A",
+     "to": "1220D",
+     "depth": "full",
+     "date": "2026-12-02",
+     "corners_checked": true,
+     "corners_read": "1219 / 1220",
+     "found": "Both columns collated word by word: agree with our Latin (worn sorts only: 'ine,unt' = inerunt, '·oratio' speck). Notes a-i confirmed as injected."
+    },
+    {
+     "page": "p618",
+     "from": "1221A",
+     "to": "1222C",
+     "depth": "full",
+     "date": "2026-12-02",
+     "corners_checked": true,
+     "corners_read": "[1221 not visible on our copy] / 1222; second witness p604 = 1221 / 1222",
+     "found": "Our copy: col 1221 blank above its last five lines (those five agree with our Latin), col 1222 clipped at line openings (visible text agrees). Col 1221A-C and 1222A-C collated word by word on the second witness p604: every line agrees with our Latin; 1221 note (a) key after 'species tres' confirmed on p604."
+    }
+   ]
   }
  }
 }

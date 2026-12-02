@@ -1,5 +1,12 @@
 # Next session — resume note
 
+## ▶ 2026-12-02 (latest) — MAXIMUS #10/#11/#12 LIVE (deploy dpl_3R94ViqhjvKqo11QqjzyhaY6jUtu, pushed 3a3d4d80); BOETHIUS queue opened, A1 + A2 BUILT LOCALLY
+- `translate/BOETHIUS-QUEUE.md` is the score (26 works, tiers A–D, smallest/least known first; migne.app only; donor named no work).
+- A1 *Distinctio locorum rhetoricorum* (7790) + A2 *Speculatio de rhetoricae cognatione* (7792): built, preflight 10/10, local commits only.
+  ⬜ Wilson reads the DRAFT about + RECENT lines → ONE deploy (OK) → push (OK) → englishState "ours" (OK). Measured ≈ 230K tokens per 1,000 words.
+- ⬜ `englishState: "ours"` still unset on Maximus #10–#12 (own rebuild + deploy OK).
+- Next: A3 *De unitate et uno*; each work needs "which model, and go".
+
 ## ▶ 2026-11-29 (latest) — #10 *Expositio orationis dominicae* + #11 *Liber asceticus* BUILT LOCALLY (both preflight 10/10, NOT deployed, NOT pushed); #12 *Capita de caritate* opened (Kraken)
 - **#10** (PG 90.872–909, `site/pg/90/oratio-dominica/`): score `translate/maximus-oratio-dominica/RUN.md`; ≈2.6M. English exists: Berthold 1985 (weak badge). Commit `de92c570`.
   ⬜ Wilson: read the DRAFT about (`data/work-about.json`) + RECENT line → strip DRAFT, rebuild, preflight → ONE deploy (own OK) → push (own OK) → `englishState: "ours"` (own OK). Cols 877/881: our scan clips the line openings (cruces note).

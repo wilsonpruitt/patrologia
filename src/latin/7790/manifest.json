@@ -1,0 +1,53 @@
+{
+  "workIdno": 2797,
+  "textIdno": 7790,
+  "title": "Distinctio locorum rhetoricorum",
+  "authors": [
+    "Boetius"
+  ],
+  "series": "pl",
+  "volume": 64,
+  "colFirst": "1221D",
+  "colLast": "1224C",
+  "sourceWords": 688,
+  "sourceNotes": 0,
+  "sourcePbMarks": 8,
+  "chunkCount": 1,
+  "chunks": [
+    {
+      "workIdno": 2797,
+      "textIdno": 7790,
+      "work": "Distinctio locorum rhetoricorum",
+      "authors": [
+        "Boetius"
+      ],
+      "series": "pl",
+      "volume": 64,
+      "chunk": 0,
+      "chunkCount": 1,
+      "colContext": "1221D",
+      "colFirst": "1221D",
+      "colLast": "1224C",
+      "heads": [
+        "Distinctio locorum rhetoricorum",
+        "1.",
+        "2.",
+        "3.",
+        "4.",
+        "5."
+      ],
+      "words": 694,
+      "noteCount": 0,
+      "incipit": "## 1. Persona est quae in judicium vocatur;"
+    }
+  ],
+  "plateNotes": {
+    "source": "data/plate-notes/7790.tsv",
+    "rows": 3,
+    "injected": 3,
+    "trimmedAnchor": 0,
+    "headAnchored": 0,
+    "skipped": 0,
+    "sequenceOk": true
+  }
+}

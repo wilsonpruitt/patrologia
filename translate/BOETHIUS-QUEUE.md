@@ -16,6 +16,22 @@ Each work is its own run with its own go (model + burn), its own `translate/<slu
   TEI should be cheaper; **A1 + A2 are the calibration pair** (they share columns 1217–1224). Quote a measured rate
   after them, then cost the rest. Hard stop before each run: "which model, and go?"
 
+## Progress and the measured rate
+- ✅ **A1 + A2 (7790, 7792) BUILT LOCALLY 2026-12-02**, preflight 10/10, nothing deployed or pushed, `englishState` NOT set.
+  Wilson: "Opus go." Steps: chunk (3 chunks) → notes stint (Opus, pp. 616–619, 14 lettered notes) → translation + inline plate
+  read (Opus) → verify + plate-gate + build + index → blind polarity read (Opus, 48 negation sites, 0 defects, 1 construction
+  crux logged) → preflight. **Measured, subagent tokens: notes 173K + translation 245K + blind read 80K = ≈ 498K for 2,150 words
+  (≈ 230K per 1,000 words, all-in; not counting this orchestrator).** That is close to Maximus's 250K, NOT cheaper: dense
+  codex-variant notes and a clipped page cost what OCR would have. Use ≈ 230K/1,000 words for the rest of Tier A.
+- ⚠ Lessons: (1) PL 64 scan `raw/scans/pl064/pl064.pdf`, **PDF page = (col + 15)/2**; second printing
+  `raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf` (labelled Augustine, is PL 64), **page = (col − 13)/2**. (2) Every
+  A-tier page may carry lettered codex-variant notes, so the "spot check" is really a full notes read. (3) The collatinus
+  venv from the Air is dead; use `~/.venvs/collatinus-arm/bin/python scripts/build-lookup.py` (pycollatinus needs the
+  `collections.abc.Callable` one-line patch, already applied there).
+- ⬜ Wilson: read the DRAFT about texts (`data/work-about.json` 7790, 7792) + the RECENT lines; then strip DRAFT → rebuild →
+  ONE deploy (own OK) → push (own OK) → `englishState: "ours"` (own OK).
+- ▶ Next: A3 *De unitate et uno* (7xxx; 1,748 words, PL 63.1075A–1078D). Needs its own "which model, and go".
+
 ## Tier A — obscure, short (≈33,400 words)
 | # | idno | work | PL col. | words | notes (unverified) |
 |---|---|---|---|---|---|
