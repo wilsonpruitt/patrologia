@@ -448,9 +448,13 @@ writeWorkSiblings({
 // append PG-specific styles to site/styles.css once
 const cssPath = path.join(ROOT, 'site/styles.css');
 let css = fs.readFileSync(cssPath, 'utf8');
-// strip any previous PG block, then append the current one (idempotent rebuild)
-css = css.replace(/\n\/\* ---------- PG work page ---------- \*\/[\s\S]*?(?=\n\/\* ----------|$)/, '');
-css += `
+// strip any previous PG block, then append the current one (idempotent rebuild).
+// ⛔ The strip must end at the block's OWN last rule (both copies end on `.columns .colpair:first-child`).
+// It used to run to the next `/* ----------` header or END OF FILE, and the PL builder appends rules after
+// its copy of this block under other comment forms (the Phase C word-lookup dock, the PL verse mode), so a
+// PG build run after a PL build silently deleted them site-wide. Caught 2026-12-02 in a git diff of
+// site/styles.css after a mixed PL+PG build-site run, before it was deployed.
+const PG_BLOCK = `
 /* ---------- PG work page ---------- */
 /* Greek body in GFS Didot — the face Migne's Greek type descends from.
    Rows cut at sentence ends near each column anchor; anchors inline,
@@ -464,6 +468,9 @@ css += `
 .colpair { border-top: 0; padding-top: .4rem; }
 .columns .colpair:first-child { border-top: 2px solid var(--encre); padding-top: 1.4rem; }
 `;
+// Replace the block IN PLACE when present (so a rebuild never moves or grows the file); append it otherwise.
+const PG_RE = /\n\/\* ---------- PG work page ---------- \*\/[\s\S]*?\.columns \.colpair:first-child \{[^}]*\}\n?/;
+css = PG_RE.test(css) ? css.replace(PG_RE, PG_BLOCK) : css + PG_BLOCK;
 fs.writeFileSync(cssPath, css);
 
 console.log(`built site/pg/${vol}/${slug}/index.html (${nBlocks} column blocks)`);
