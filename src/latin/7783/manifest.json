@@ -34,7 +34,8 @@
       ],
       "words": 954,
       "noteCount": 0,
-      "incipit": "Vestra novit intentio de Scholarium Disciplina compendiosum postulare"
+      "incipit": "Vestra novit intentio de Scholarium Disciplina compendiosum postulare",
+      "verseIndent": []
     },
     {
       "workIdno": 2790,
@@ -55,7 +56,8 @@
       ],
       "words": 901,
       "noteCount": 0,
-      "incipit": "Visis autem scholarium rudimentis et virtutum incrementis, nunc"
+      "incipit": "Visis autem scholarium rudimentis et virtutum incrementis, nunc",
+      "verseIndent": []
     },
     {
       "workIdno": 2790,
@@ -76,7 +78,8 @@
       ],
       "words": 649,
       "noteCount": 0,
-      "incipit": "Cum autem discipulus ad perfectionem tendere teneatur, effectivam"
+      "incipit": "Cum autem discipulus ad perfectionem tendere teneatur, effectivam",
+      "verseIndent": []
     },
     {
       "workIdno": 2790,
@@ -97,7 +100,8 @@
       ],
       "words": 1696,
       "noteCount": 0,
-      "incipit": "Omnia siquidem superius expedita de scholarium informatione sunt"
+      "incipit": "Omnia siquidem superius expedita de scholarium informatione sunt",
+      "verseIndent": []
     },
     {
       "workIdno": 2790,
@@ -118,7 +122,8 @@
       ],
       "words": 584,
       "noteCount": 0,
-      "incipit": "Cum ad magistratus excellentiam bonae indolis adolescens velit"
+      "incipit": "Cum ad magistratus excellentiam bonae indolis adolescens velit",
+      "verseIndent": []
     },
     {
       "workIdno": 2790,
@@ -139,7 +144,13 @@
       ],
       "words": 1831,
       "noteCount": 0,
-      "incipit": "Expeditis his quae ad scholarium eruditionem digesta sunt,"
+      "incipit": "Expeditis his quae ad scholarium eruditionem digesta sunt,",
+      "verseIndent": [
+        5,
+        7,
+        9,
+        11
+      ]
     }
   ],
   "plateNotes": {

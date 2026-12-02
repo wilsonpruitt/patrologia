@@ -879,3 +879,6 @@ a { color: inherit; }
   padding: .1rem .5rem; cursor: pointer; }
 .hl-toggle[aria-pressed="false"] { opacity: .6; }
 .coltext.latin { cursor: text; }
+/* PL verse mode (translation-style.md LV6): one printed line per row; the TEI's indent */
+.coltext p.verse .vin { display: inline-block; width: 1.5em; }
+.coltext b.edpage { font-weight: 700; }

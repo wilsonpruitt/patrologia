@@ -15,6 +15,7 @@ import { nav } from './lib/chrome.mjs';
 import { isFirstEnglishPL, loadPlStatusByIdno, badgeHtml } from './lib/first-english.mjs';
 import { canonicalTag, jsonLdScript, workJsonLd, writeWorkSiblings } from './lib/reading-layer.mjs';
 import { stripMarkers } from './lib/sentence-markers.mjs';
+import { plVerse } from './lib/pl-verse.mjs';
 
 const idno = process.argv[2];
 if (!idno) { console.error('usage: node scripts/build-work-page.mjs <textIdno>'); process.exit(1); }
@@ -22,6 +23,23 @@ const ROOT = path.join(import.meta.dirname, '..');
 const latDir = path.join(ROOT, 'src/latin', String(idno));
 const engDir = path.join(ROOT, 'src/english', String(idno));
 const manifest = JSON.parse(fs.readFileSync(path.join(latDir, 'manifest.json'), 'utf8'));
+
+// PL verse mode (data/pl-verse.json; translation-style.md LV6, LV10, LV11). Off for every work not
+// listed, and then this builder's output is unchanged. On: a line break inside a block is a printed
+// verse line and renders as <br>; the lines the TEI indents (recorded by the chunker in the
+// manifest as `verseIndent`, body-line indexes of the Latin chunk) are keyed by their ⟦p⟧ id, and
+// the English line with the same id takes the same indent. The English never carries the indent.
+const VERSE = plVerse(idno);
+const verseIndentIds = new Set();
+if (VERSE) for (const c of manifest.chunks) {
+  if (!c.verseIndent?.length) continue;
+  const lines = fs.readFileSync(path.join(latDir, `${String(c.chunk).padStart(4, '0')}.md`), 'utf8').split('\n---\n').slice(1).join('\n---\n').split('\n');
+  for (const i of c.verseIndent) {
+    const m = (lines[i] ?? '').match(/^⟦p(\d+[a-z]?)⟧/);
+    if (!m) { console.error(`verse indent: chunk ${c.chunk} line ${i} has no ⟦p⟧ id ("${(lines[i] ?? '').slice(0, 50)}") — re-chunk and re-stamp`); process.exit(1); }
+    verseIndentIds.add(`${c.chunk}.${m[1]}`);
+  }
+}
 
 // Phase 0/B ⟦pN⟧/⟦sN⟧ markers: kept (with the chunk number folded into the paragraph id,
 // ⟦p1.4⟧ = chunk 1 paragraph 4) only for the parallel reading view, where inlineHtml turns
@@ -274,6 +292,8 @@ function inlineHtml(s, { anchorIds, state }) {
       `<span class="${noteCls(note, 'floss')}" title="${esc(`Floss's variant reading (${n}) at the foot of this page — the codex's reading; his printed text stands`)}"><span class="floss-label">Floss, var. lect.</span> ${ital(note)}</span>`)
     .replace(/\[fn: ([a-z]) \| ([^\]]*)\]/g, (_, n, note) =>
       `<span class="${noteCls(note, 'floss')}" title="${esc(`Floss's note (${n}) at the foot of this page — the editor's, not Migne's`)}"><span class="floss-label">Floss, notae</span> ${ital(note)}</span>`)
+    // LV10: the reprinted edition's bold page numerals (verse-mode works with boldNumerals only)
+    .replace(/\*\*([0-9]+)\*\*/g, (m, n) => VERSE?.boldNumerals ? `<b class="edpage">${n}</b>` : m)
     .replace(/\*([^*]+)\*/g, '<i>$1</i>')
     // wrap runs of Hebrew (incl. maqaf/niqqud, U+0590–U+05FF) for correct RTL shaping
     .replace(/[֐-׿]+(?:\s+[֐-׿]+)*/g, m => `<span class="hebrew" dir="rtl" lang="he">${m}</span>`), s);
@@ -288,6 +308,13 @@ function blockHtml(text, opts) {
       html.push('<ul>' + lines.map(l =>
         l.startsWith('- ') ? `<li>${inlineHtml(l.slice(2), opts)}</li>` : `<li class="colmark">${inlineHtml(l.trim(), opts)}</li>`
       ).join('') + '</ul>');
+    } else if (VERSE && lines.length > 1) {
+      // A verse block: one printed line per row. A prose line in the same block (the sentence before
+      // the verse) is still justified, because a line ending in a forced break is never stretched.
+      html.push(`<p class="verse">${lines.map(l => {
+        const pid = l.match(/^⟦p([0-9.]+[a-z]?)⟧/)?.[1];
+        return (pid && verseIndentIds.has(pid) ? '<span class="vin"></span>' : '') + inlineHtml(l, opts);
+      }).join('<br>\n')}</p>`);
     } else {
       html.push(`<p>${inlineHtml(b.replace(/\n/g, ' '), opts)}</p>`);
     }
@@ -887,6 +914,9 @@ css += `
   padding: .1rem .5rem; cursor: pointer; }
 .hl-toggle[aria-pressed="false"] { opacity: .6; }
 .coltext.latin { cursor: text; }
+/* PL verse mode (translation-style.md LV6): one printed line per row; the TEI's indent */
+.coltext p.verse .vin { display: inline-block; width: 1.5em; }
+.coltext b.edpage { font-weight: 700; }
 `;
 fs.writeFileSync(path.join(ROOT, 'site/styles.css'), css);
 

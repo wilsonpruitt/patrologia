@@ -9,8 +9,8 @@
 - All of A1–A3 await Wilson's reading of the DRAFT about texts → ONE deploy (OK) → push (OK) → englishState (OK).
 - ✅ **Later the same day: E11 EXTENDED to PL 63/64 and applied** (`27da30ae`; 7745 + 7783 TEI patched toward the construing printing, English whole words) and
   **LATIN VERSE PILOT done (Fable)**: `translation-style.md` "Latin verse", LV1–LV11; anchor + glossary `translate/boethius-verse/`; A6's verse re-rendered (one line).
-  A1–A6 all built locally, preflight 10/10, nothing deployed or pushed. ⬜ Owed with Wilson's go: `data/briefs/PL-VERSE-MODE-BRIEF.md` (PL chunker glues the first
-  verse line to the prose; builder flattens verse; opt-in per work; Sonnet-shaped). ⬜ Wilson decides D1's scope: the *Consolatio* plates carry an INTERPRETATIO
+  A1–A6 all built locally, preflight 10/10, nothing deployed or pushed. ✅ PL verse mode BUILT (opt-in, `data/pl-verse.json`; 7783 listed and shows its verse
+  line for line; regression identical over 1,503 works). ⬜ Wilson decides D1's scope: the *Consolatio* plates carry an INTERPRETATIO
   and NOTAE our TEI lacks (`translate/BOETHIUS-QUEUE.md`, "D1 scoping"). ▶ Next in queue: A7 *De diffinitione* (≈1.2M, "which model, and go?").
 
 ## ▶ 2026-11-29 (latest) — #10 *Expositio orationis dominicae* + #11 *Liber asceticus* BUILT LOCALLY (both preflight 10/10, NOT deployed, NOT pushed); #12 *Capita de caritate* opened (Kraken)

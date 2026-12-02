@@ -74,9 +74,8 @@ Each work is its own run with its own go (model + burn), its own `translate/<slu
   **LV1–LV11** (LV, because L1–L8 are the liturgical ordines and V1–V10 Greek verse). Anchor + glossary: `translate/boethius-verse/` (*Consolatio*
   I m.1 elegiacs, I m.7 adonics, III m.9 hexameters, all read at the plate with their ARGUMENTA; A6's eight lines). A6: ONE English line changed
   (line 7, "I pray you, O young men"); four of its lines do not scan by classical quantities and stand as printed (cruces).
-  ⬜ **Owed, needs Wilson's go (Sonnet-shaped): `data/briefs/PL-VERSE-MODE-BRIEF.md`**: the chunker glues the first `<l>` of every verse passage to
-  the prose before it, and the PL builder flattens verse to run-in prose. Opt-in per work (`data/pl-verse.json`), 7783 first. **7747 must not be
-  chunked before this is built.**
+  ✅ **PL verse mode BUILT the same day** (`data/briefs/PL-VERSE-MODE-BRIEF.md`, status block): opt-in per work in `data/pl-verse.json`; 7783 listed,
+  re-chunked, English renumbered, rebuilt, preflight 10/10. **Add 7747 to `data/pl-verse.json` (with `"boldNumerals": true`) BEFORE chunking it.**
 - ⬜ Wilson: read the DRAFT about texts (`data/work-about.json` 7790, 7792, 7749, 7779, 7745, 7783) + the RECENT lines; then strip DRAFT → rebuild →
   ONE deploy (own OK) → push (own OK) → `englishState: "ours"` (own OK).
 - ▶ Next: A7 *De diffinitione* (8,095 words, PL 64.891B–910C; probably Marius Victorinus) ≈ 1.2M; A8 *Geometria* (8,188 words, PL 63.1307A–1352C; heavy DIAGRAMS: p680 is full of figures) ≈ 1.3M+ and a figure-handling decision first. Calibrate the map at the printed corners for each.

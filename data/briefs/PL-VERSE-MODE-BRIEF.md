@@ -1,6 +1,16 @@
 # Brief: PL verse mode (chunker + builder), opt-in per work
 
-**Status: SPEC, not built. Needs Wilson's go.** Written by the Fable verse pilot, 2026-12-02, for a cheaper session
+**Status: BUILT 2026-12-02 (Wilson: "Let's work on a pl verse display"; Opus, inline).** What was built differs from the spec below in
+one way: the indent is NOT a text marker (`[in]` would have leaked into ~15 readers of the chunks, and `build-lookup.py` would have counted it
+as the word *in*). The chunker lifts it into the manifest (`verseIndent`: body-line indexes per chunk), and the builder keys it by the Latin
+line's `⟦p⟧` id, so the English line with the same id takes the same indent. Code: `scripts/lib/pl-verse.mjs` (the list loader),
+`scripts/lib/chunk-core.mjs` (`verse` option), `chunk-work.mjs` / `chunk-scan.mjs` (pass it), `build-work-page.mjs` (`<p class="verse">`,
+`.vin`, `b.edpage`). Regression: old vs new `chunkWork` with verse off over all **1,503** PL TEI containing `<l>`: identical; three unlisted built
+pages (10804, 8715, 7745) byte-identical before and after. 7783 listed, re-chunked, re-stamped (343 sentences, words unchanged), English
+renumbered (two splits, no word changed), verify + plate-gate + preflight 10/10. Section C (a verify check) was not needed: `⟦p⟧` parity
+already enforces LV1 line for line once every line is its own `⟦p⟧`.
+
+**Original spec (kept as written):** SPEC, not built. Needs Wilson's go. Written by the Fable verse pilot, 2026-12-02, for a cheaper session
 (Sonnet-shaped: three small code changes with a fixed test, then one re-chunk of a 6-chunk work). Rules it serves:
 `translation-style.md`, "Latin verse (Boethius, PL 63–64)", LV6, LV10, LV11. Anchor: `translate/boethius-verse/ANCHOR.en.md`.
 

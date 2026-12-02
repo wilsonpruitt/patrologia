@@ -129,7 +129,13 @@ Homer, Euclid, Hippocrates, Socrates, Nero, Julius Caesar). *ariopagum* = the Ar
    across a `⟦p⟧`/`⟦s⟧` boundary (keep the first hexameter on the *etc.* line if the markers require it, and say so in the
    crux). This is not a verse pilot: follow V1–V10 by analogy (no metre, no rhyme, capital at each line, punctuation as
    printed), and flag every line that does not construe. **Superseded 2026-12-02:** the verse pilot was run and Latin
-   verse has its own rules, LV1–LV11 (see "The verse" below for what changed here).
+   verse has its own rules, LV1–LV11 (see "The verse" below for what changed here). **PL verse mode ON for this work
+   (2026-12-02, `data/pl-verse.json`):** re-chunked and re-stamped; every `<l>` is now its own line and `⟦p⟧`. 1225B: the
+   *Cibariorum* line left the end of chunk 0000 `⟦p3⟧` (its `⟦s5⟧`) and is `⟦p4⟧`, the old `⟦p4⟧`–`⟦p6⟧` are `⟦p5⟧`–`⟦p7⟧`. 1238D:
+   line 1 left `⟦p1⟧` (its `⟦s82⟧`) and is `⟦p2⟧`, the old `⟦p2⟧`–`⟦p8⟧` are `⟦p3⟧`–`⟦p9⟧`. Sentence count 343, `words:`
+   unchanged; the English was split and renumbered to match, no English word changed. The page now shows both passages line for
+   line, the 1238D pentameters indented. (The plate indents the three 1225B lines too; our TEI does not mark them, so they
+   show flush. Not patched: the indent is layout, LV6.)
 6. **Second person (Pattern 17).** The dedicatee is addressed in the plural (*Vestra … vestris, o Martiane*; *o Marciane …
    creditis*, 1236B) → "you". No singular address so far.
 7. **Quotation marks.** Migne prints no « » in this work; direct speech (1227D, 1229D, 1231D, 1236A) takes our " ".
@@ -599,10 +605,9 @@ here:
   where a long is wanted), line 8 at *lyra* (short *y* where the pentameter wants a long). Lines 1, 2, 4 and 7 scan. Both printings print all four words, read at 600 dpi. They
   are the poet's quantities, not a printer's slip, and they stand: no `[sic:]`, no conjecture. The scansion is the
   pilot's own and rests on no outside authority.
-- **Display.** The eight lines still show run-in on the built page, and line 1 still sits in the sentence ending *etc.*
-  That is the chunker and builder, not the text: `data/briefs/PL-VERSE-MODE-BRIEF.md` specifies the opt-in verse mode.
-  When it is built and 7783 is listed, the re-chunk makes line 1 its own `⟦p⟧` (chunk 0005's `⟦p2⟧`–`⟦p8⟧` become
-  `⟦p3⟧`–`⟦p9⟧`; the sentence count stays 343) and the English follows; no English word changes.
+- **Display.** ~~The eight lines still show run-in on the built page, and line 1 still sits in the sentence ending *etc.*~~
+  **Done the same day:** PL verse mode built and 7783 listed (Convention 5 has the renumbering). Line 1 is its own `⟦p2⟧`,
+  the eight lines show one per row in both columns, pentameters indented.
 
 ### Other cruces
 

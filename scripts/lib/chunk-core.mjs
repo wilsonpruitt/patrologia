@@ -43,8 +43,13 @@ const ATOM = '\x04'; // pre-rendered atomic block (list/table) placeholder prefi
 // praefatio either. It stands ABOVE the first head, which is where the plate sets it.
 // Ruled by Wilson 2026-09-06, and shaped so ONE convention covers all five books.
 const BTITLE = '\x05';
+// IND — PL verse mode only (data/pl-verse.json; translation-style.md LV6/LV11): marks a verse line
+// the TEI indents (`rend="indent"` or `indent="1"`: the pentameter, a lyric colon). It never
+// reaches a chunk file: the renderer strips it and records the line in the manifest
+// (`verseIndent`), so the Latin text stays clean for every downstream reader of the chunks.
+const IND = '\x06';
 
-const words = s => s.split(/\s+/).filter(Boolean).length;
+const words = s => s.replace(/\x06/g, ' ').split(/\s+/).filter(Boolean).length;
 
 // Match candidate [X] tokens and keep only those whose value is a real pb value
 // of THIS work. Exact-set matching is what makes weird pb forms safe: prose
@@ -96,7 +101,11 @@ function unwrapStructuralNotes(body) {
   return [body, structural, selfClosing];
 }
 
-export function chunkWork({ xml, work, textRec, idno, target = 1200, max = 1600 }) {
+// `verse` (PL verse mode, opt-in per work via data/pl-verse.json; null = off). When off, the
+// output is byte-for-byte what it was before verse mode existed: that is the regression test.
+//   verse.boldNumerals — an <emph> holding only digits is the reprinted edition's page numeral
+//   (LV10) and becomes **N** (bold), not *N*.
+export function chunkWork({ xml, work, textRec, idno, target = 1200, max = 1600, verse = null }) {
   const warnings = [];
   const bodyStart = xml.indexOf('<body>'), bodyEnd = xml.indexOf('</body>');
   if (bodyStart < 0 || bodyEnd < 0) return { errors: ['no <body> element'], warnings, chunks: [], manifest: null };
@@ -187,14 +196,16 @@ export function chunkWork({ xml, work, textRec, idno, target = 1200, max = 1600 
     s = s
       .replace(/<pb n="([^"]+)"\s*\/>/g, '[$1]')
       // <emph> wrapping a <hi> or <note> is a no-op wrapper, not italics
-      .replace(/<emph>([\s\S]*?)<\/emph>/g, (_, h) => /<hi>|<note/.test(h) ? h : `*${h.replace(/\s+/g, ' ').trim()}*`);
+      .replace(/<emph>([\s\S]*?)<\/emph>/g, (_, h) => /<hi>|<note/.test(h) ? h
+        : verse?.boldNumerals && /^\s*\d+\s*$/.test(h) ? `**${h.trim()}**`
+        : `*${h.replace(/\s+/g, ' ').trim()}*`);
     // notes innermost-first (flattens nesting into sibling markers)
     let prev;
     do {
       prev = s;
       s = s.replace(/<note[^>]*>((?:(?!<note)[\s\S])*?)<\/note>/g, (_, n) => cleanNoteContent(n));
     } while (s !== prev);
-    return s
+    s = s
       .replace(/<hi>([\s\S]*?)<\/hi>/g, (_, h) => `*${h.replace(/\s+/g, ' ').trim()}*`)
       // safety net: strip any unhandled tag rather than leak it, but log it
       .replace(/<\/?([a-zA-Z][\w-]*)\b[^>]*>/g, (m, tag) => { unknownTagsSeen.add(tag); return ' '; })
@@ -205,8 +216,15 @@ export function chunkWork({ xml, work, textRec, idno, target = 1200, max = 1600 
       .replace(/&(?:gt|#0*62|#x3[eE]);/g, '>')
       .replace(/&(?:amp|#0*38|#x26);/g, '&')
       .replace(/\s+/g, ' ')
-      .trim()
-      .replace(new RegExp(`\\s*${NL}\\s*`, 'g'), '\n');
+      .trim();
+    if (!verse) return s.replace(new RegExp(`\\s*${NL}\\s*`, 'g'), '\n');
+    // Verse mode: a break is emitted at BOTH <l> and </l>, so `</l> <l>` gives two; a run of
+    // breaks (with whitespace or nothing between) is ONE line break, never a paragraph break,
+    // and a block never opens or closes on a break.
+    return s
+      .replace(new RegExp(`\\s*(?:${NL}\\s*)+`, 'g'), '\n')
+      .replace(/^\n+|\n+$/g, '')
+      .replace(new RegExp(`${IND}\\s*`, 'g'), IND);
   }
 
   // ---- lists and tables become atomic pre-rendered blocks (protected from the split) ----
@@ -245,7 +263,11 @@ export function chunkWork({ xml, work, textRec, idno, target = 1200, max = 1600 
     .replace(/<p(?:\s[^>]*)?>/g, SEN)
     .replace(/<\/?(?:lg|quote|cit|argument|sp|opener|closer|salute|dp|app)(?:\s[^>]*)?>/g, SEN)
     .replace(/<\/l>/g, NL)
-    .replace(/<l(?:\s[^>]*)?>/g, '');
+    .replace(/<l(?:\s[^>]*)?>/g, m => !verse ? ''
+      // ⭐ Verse mode breaks at the OPEN tag too. Without it the first line of every verse passage is
+      // glued to the prose before it (7783: line 1 of the closing verse ended the sentence on *etc.*;
+      // 7747: line 1 of every metrum would sit in its ARGUMENTUM). The TEI writes the indent two ways.
+      : NL + (/rend="indent"|\sindent="1"/.test(m) ? IND : ''));
 
   const segments = body.split(UNIT); // segment 0 = front matter before first div (often empty)
   const divs = [];
@@ -331,7 +353,7 @@ export function chunkWork({ xml, work, textRec, idno, target = 1200, max = 1600 
     // ⚑ Skip a leading book-title banner as well as a leading `## ` head: the incipit is what the
     // work's TEXT begins with, and a display line naming the book in Hebrew is not that. Without
     // this, 8950's incipit became "Hebraice dictus בראשית , BERESIT, id est In".
-    const incipit = colM.strip(text.replace(/^(?!## )[^\n]*\n+(?=## )/, '').replace(/^## .*\n+/, '')).replace(/\*/g, '').split(/\s+/).filter(Boolean).slice(0, 8).join(' ');
+    const incipit = colM.strip(text.replace(/^(?!## )[^\n]*\n+(?=## )/, '').replace(/^## .*\n+/, '')).replace(/\*/g, '').replace(/\x06/g, ' ').split(/\s+/).filter(Boolean).slice(0, 8).join(' ');
     const meta = {
       workIdno: Number(work.workIdno),
       textIdno: Number(idno),
@@ -351,8 +373,18 @@ export function chunkWork({ xml, work, textRec, idno, target = 1200, max = 1600 
     };
     if (cols.length) colContext = cols.at(-1);
     const fm = Object.entries(meta).map(([k, v]) => `${k}: ${JSON.stringify(v)}`).join('\n');
-    chunks.push({ name: `${String(ci).padStart(4, '0')}.md`, content: `---\n${fm}\n---\n\n${text}\n` });
-    manifest.push(meta);
+    // Verse mode: lift IND out of the text into the manifest. `verseIndent` holds 0-based line
+    // indexes into the chunk BODY (the text after the closing `---`, whose first line is blank);
+    // mark-sentences maps lines one for one, so the index survives stamping.
+    let out = text;
+    if (verse) {
+      const lines = text.split('\n');
+      const ind = [];
+      lines.forEach((l, i) => { if (l.includes(IND)) { ind.push(i + 1); lines[i] = l.replace(new RegExp(IND, 'g'), ''); } });
+      out = lines.join('\n');
+      manifest.push({ ...meta, verseIndent: ind });
+    } else manifest.push(meta);
+    chunks.push({ name: `${String(ci).padStart(4, '0')}.md`, content: `---\n${fm}\n---\n\n${out}\n` });
   });
 
   // ---- validate ----

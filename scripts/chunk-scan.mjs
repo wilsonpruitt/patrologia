@@ -9,6 +9,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { chunkWork } from './lib/chunk-core.mjs';
+import { plVerse } from './lib/pl-verse.mjs';
 
 const ROOT = path.join(import.meta.dirname, '..');
 const TEI = path.join(ROOT, 'sources/pl/tei');
@@ -31,7 +32,7 @@ for (const work of works.works) {
     let rec = { idno: Number(idno), workIdno: work.workIdno, title: textRec.title, volume: textRec.volume ?? work.volumes?.[0] ?? null };
     try {
       const xml = fs.readFileSync(teiPath, 'utf8');
-      const { errors, warnings, manifest } = chunkWork({ xml, work, textRec, idno });
+      const { errors, warnings, manifest } = chunkWork({ xml, work, textRec, idno, verse: plVerse(idno) });
       rec.ok = errors.length === 0;
       rec.errors = errors;
       rec.warnings = warnings;

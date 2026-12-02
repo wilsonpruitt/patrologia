@@ -1018,12 +1018,13 @@ a word of the line.
   stamps each as its own `⟦p⟧`. The English must have the same number of lines in the same order (LV1 makes that
   possible), so the alignment is by line, not by sentence.
 - **Lineated display is opt-in per work, after the plate confirms the lineation** (TEI `<l>` also tags lemma lines in
-  commentaries, and the completed corpus is not retrofitted). Spec: `data/briefs/PL-VERSE-MODE-BRIEF.md`. Until a work
-  is in the list its verse lines display run-in, and that is a display state, not a text state: turning it on is a
-  rebuild (8a).
-- ⚠ **Known chunker fault, fixed by the same spec:** only `</l>` breaks a line, so the FIRST `<l>` after prose is glued
-  to the end of that prose (7783: line 1 of the closing verse sits in the sentence ending *etc.*; in the *Consolatio*
-  line 1 of every metrum would sit in its ARGUMENTUM). Do not chunk 7747 before it is fixed.
+  commentaries, and the completed corpus is not retrofitted). **The list is `data/pl-verse.json`** (built 2026-12-02;
+  spec `data/briefs/PL-VERSE-MODE-BRIEF.md`; 7783 is the first entry). A listed work breaks a line at `<l>` AND `</l>`
+  (unlisted works keep the old behaviour, where the first `<l>` after prose is glued to that prose), its TEI indents are
+  carried in the manifest (`verseIndent`), never in the text, and the builder renders each line as a row with the
+  English indented to match the Latin. `"boldNumerals": true` turns the reprint's page numerals (`<emph>N</emph>`) into
+  bold (LV10). **List a work BEFORE it is chunked for translation**: listing it afterwards is a re-chunk, a
+  `mark-sentences --force`, and a renumbering of the English `⟦p⟧` ids (done for 7783, see its cruces Convention 5).
 - **Fixed vocabulary:** `translate/boethius-verse/GLOSSARY.md`. One English word per Latin word, the same each time;
   two rows are OPEN (*aevum*, *animus*) and must be settled against the prose before the *Consolatio* is translated.
   The words for sorrow are kept apart (*moestus* sorrowful, *tristis* sad, *flebilis* tearful, *miser* wretched), and so

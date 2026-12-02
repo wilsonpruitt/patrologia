@@ -15,6 +15,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { chunkWork } from './lib/chunk-core.mjs';
+import { plVerse } from './lib/pl-verse.mjs';
 
 const idno = process.argv[2];
 if (!idno) { console.error('usage: node scripts/chunk-work.mjs <workIdno>'); process.exit(1); }
@@ -61,7 +62,8 @@ if (fs.existsSync(ovPath)) {
   const ov = JSON.parse(fs.readFileSync(ovPath, 'utf8'))[String(work.workIdno)];
   if (ov) work = { ...work, attributions: (work.attributions ?? [{}]).map((a, i) => (i === 0 ? { ...a, author: ov } : a)) };
 }
-const { errors, warnings, chunks, manifest } = chunkWork({ xml, work, textRec, idno, target: TARGET, max: MAX });
+const { errors, warnings, chunks, manifest } = chunkWork({ xml, work, textRec, idno, target: TARGET, max: MAX, verse: plVerse(idno) });
+if (plVerse(idno)) console.log(`PL verse mode ON for ${idno} (data/pl-verse.json)`);
 
 if (!manifest) { console.error('FAILED:'); errors.forEach(e => console.error(' - ' + e)); process.exit(1); }
 
