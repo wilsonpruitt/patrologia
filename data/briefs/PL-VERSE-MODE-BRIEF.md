@@ -47,6 +47,9 @@ When the work is listed:
 - `<l rend="indent">` keeps its indent as a marker at the head of the line. Proposed: `[in]` (short, bracketed like the
   other markers, impossible in Migne's text). It must be stripped from word counts by `verify-english.mjs` and from the
   sentence text by `mark-sentences.mjs`, and it must be in `scan-raw-markers.mjs`'s known list.
+- ⚠ the TEI writes the indent TWO ways: `<l rend="indent">` and, on lines that carry a line number,
+  `<l n="10" indent="1">` (7747, I m.1 line 10). Both are the indent. The `n="…"` is the plate's marginal line number:
+  layout, not text (LV6); do not emit it into the chunk.
 - when `boldNumerals` is true, an `<emph>` whose whole content is digits becomes `**N**`, not `*N*`.
 - a column anchor that falls inside `<l>` opens the line it falls in (as V9; TEI line 88–89 of 7747 is the test case:
   `<l>\n<pb n="0582A"/>Ecce mihi…`).
