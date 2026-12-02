@@ -1,0 +1,72 @@
+{
+  "generated": "scripts/index-work.mjs",
+  "workIdno": 2790,
+  "textIdno": 7783,
+  "title": "De disciplina scholarium",
+  "authors": [
+    "Boetius"
+  ],
+  "authorsDisplay": [
+    "Boethius"
+  ],
+  "series": "pl",
+  "volume": 64,
+  "colFirst": "1223d",
+  "colLast": "1238d",
+  "counts": {
+    "scripture": 0,
+    "fontes": 0,
+    "heads": 7,
+    "headnotes": 0,
+    "unparsed": 0
+  },
+  "scripture": [],
+  "fontes": [],
+  "heads": [
+    {
+      "la": "PROOEMIUM.",
+      "column": "1223d",
+      "chunk": 0,
+      "en": "PROLOGUE."
+    },
+    {
+      "la": "CAPUT PRIMUM.",
+      "column": "1225a",
+      "chunk": 0,
+      "en": "CHAPTER ONE."
+    },
+    {
+      "la": "CAPUT II.",
+      "column": "1226d",
+      "chunk": 1,
+      "en": "CHAPTER II."
+    },
+    {
+      "la": "CAPUT III.",
+      "column": "1228c",
+      "chunk": 2,
+      "en": "CHAPTER III."
+    },
+    {
+      "la": "CAPUT IV.",
+      "column": "1230a",
+      "chunk": 3,
+      "en": "CHAPTER IV."
+    },
+    {
+      "la": "CAPUT V.",
+      "column": "1233c",
+      "chunk": 4,
+      "en": "CHAPTER V."
+    },
+    {
+      "la": "CAPUT VI.",
+      "column": "1234d",
+      "chunk": 5,
+      "en": "CHAPTER VI."
+    }
+  ],
+  "headnotes": [],
+  "unparsed": [],
+  "proseNotes": []
+}

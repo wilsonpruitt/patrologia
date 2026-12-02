@@ -1,0 +1,42 @@
+{
+ "_note": "Stint-scoped plate-read record, A6c (stint 3 of 3) for 7783, 2026-12-02. MERGE INTO data/plate-reads.json under works.7783 (stint 1 wrote -a, stint 2 -b). Corners read FIRST on every page of both printings. Cols 1233C-1238D (CAPUT V on p624 to the closing rule on p626) collated WORD BY WORD against src/latin/7783 chunks 0004-0005 on BOTH printings in 300-dpi strips, doubtful sites and the eight verse lines at 600 dpi. RESULT: checked zero on foot notes (pp. 624-626 and 610-612); three TEI digitization faults that both printings contradict (1234C uni->uti, 1236B meridiamus->meridianus, 1238A Subministrandum->Subministrantium), filed in data/briefs/7783-PENDING-TEI-PATCHES.md, English renders the plate; two dropped-sort readings of our printing that the TEI shares and the second printing does not (1234C inte est, 1237D favo is; no marker, Convention 2); one unresolved (1238B Cante, 2nd Caute, ours ambiguous); 43 other printing-difference entries (cruces.md, Stint 3); no [sic:], [var:], [d:] or [cj:] fired. p627 = cols 1219/1220 (a different column run), so the work ends on p626.",
+ "7783": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf (archive.org patrologiaecurs16goog)",
+  "page_map": "PDF page = (column + 15)/2, re-checked this stint on the printed corners: p624 = 1233/1234, p625 = 1235/1236, p626 = 1237/1238 (p627 prints 1219/1220, not a continuation).",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf, a DIFFERENT PRINTING, PDF page = (column - 13)/2, corners checked p610 = 1233/1234, p611 = 1235/1236, p612 = 1237/1238. Collated in full over 1233C-1238D.",
+  "reads": [
+   {
+    "page": "p624",
+    "from": "1233C",
+    "to": "1234D",
+    "depth": "full",
+    "date": "2026-12-02",
+    "corners_checked": true,
+    "corners_read": "1233 / 1234 (second printing p610 = 1233/1234)",
+    "found": "CAPUT V (foot of col 1233) through col 1234 to the CAPUT VI incipit collated word by word on both printings: our scan = TEI apart from worn/dropped sorts the TEI fills (ter ii, sun., magi tri, mi errimi, inh are, mag strari, d scipulus, s emmate). TEI fault, both printings against it: 1234C 'uni nesciens' (ours 'u i' gap, 2nd 'uti'), filed pending. Dropped sort in our printing copied by the TEI, 2nd full: 1234C 'inte est' (2nd interest). Second printing differs also: modum, stultus, redumentis, propriae, allicat, fuerit, intreseco, addendo?, conjunctis, Proprio, splendide, forte, abcessit, potentia. o. No foot notes (both printings)."
+   },
+   {
+    "page": "p625",
+    "from": "1235A",
+    "to": "1236D",
+    "depth": "full",
+    "date": "2026-12-02",
+    "corners_checked": true,
+    "corners_read": "1235 / 1236 (second printing p611 = 1235/1236)",
+    "found": "Both columns collated word by word on both printings: our scan = TEI apart from worn/dropped sorts the TEI fills (praefe antur, praesumps rit, f stinabit, secreti ri, s creta, det.actionis, d ligentia) and points (emolumenta. tum; noverca est, negligentia; Siquis). TEI fault, both printings against it: 1236B 'meridiamus' -> 'meridianus' (ours at 600 dpi, 2nd clean), filed pending. Second printing differs: seric, ut si utique, ex fetido vase (ours/TEI et), unoquoque, descipiunt, intentio?, habetet, profunditatis. studio, artifexpaucorum, egit ?. No foot notes (both printings)."
+   },
+   {
+    "page": "p626",
+    "from": "1237A",
+    "to": "1238D",
+    "depth": "full",
+    "date": "2026-12-02",
+    "corners_checked": true,
+    "corners_read": "1237 / 1238 (second printing p612 = 1237/1238)",
+    "found": "Both columns and the eight verse lines (600 dpi, both printings) collated word by word: our scan = TEI apart from worn sorts and one stroke of printer's furniture before 'Proh' (1237A). TEI fault, both printings against it: 1238A 'Subministrandum' -> 'Subministrantium', filed pending. Dropped sort in our printing copied by the TEI, 2nd full: 1237D 'favo is' (2nd favoris). Unresolved: 1238B TEI 'Cante', 2nd 'Caute', ours u/n indistinguishable at 600 dpi (no patch). Second printing differs: natura, inhiet, perfundat (ours vowel worn; TEI perfundit), delmitur, polymitae, privatur, misserimum, verse 'Dum loquor.' (ours/TEI comma). Verse: eight lines (four elegiac couplets, pentameters indented, line 7 turning over 'ju-/[ventus,'), identical to the TEI in both printings; TEI runs line 1 onto the prose. Band D at 1238D set beside 'ultima vero', one line above the TEI anchor. No foot notes; closing short rule, page blank below (both printings)."
+   }
+  ]
+ }
+}

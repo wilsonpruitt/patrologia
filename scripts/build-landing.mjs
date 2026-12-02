@@ -18,6 +18,8 @@ const read = f => fs.readFileSync(path.join(ROOT, f), 'utf8');
 
 // Recently Englished is editorial: newest first. Prepend when a work ships.
 const RECENT = [
+  // — 2026-12-02 session (DRAFT, Wilson to read before deploy): Boethius (as Migne prints it), On the Discipline of Scholars, a medieval treatise on how students and masters should conduct themselves, in six chapters with a closing set of eight verse lines; two printings of Migne's volume compared.
+  'pl/64/de-disciplina-scholarium',
   // — 2026-12-02 session (DRAFT, Wilson to read before deploy): Boethius (as Migne prints it), The Art of Geometry and Arithmetic (plate head: Book on Geometry), a handbook of land-surveying rubrics and of odd and even numbers; two printings of Migne's volume compared.
   'pl/63/ars-geometriae-et-arithmeticae',
   // — 2026-12-02 session (DRAFT, Wilson to read before deploy): Boethius (as Migne prints it), the Confession of Faith (plate head: A Short Compendium of the Christian Faith), with the editor's note on its authorship and a second note with Greek parallels.

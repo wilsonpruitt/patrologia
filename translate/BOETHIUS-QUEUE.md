@@ -52,9 +52,22 @@ Each work is its own run with its own go (model + burn), its own `translate/<slu
   patch the TEI at all six (English then agrees with its Latin pane) or (b) revert the English to the TEI literally. Cruces §Z has the list.
   TEI patches applied: 1359C *opulentia*, 1362A *In secunda parte* (both printings + our scan agree). Blind read: 6 sites, 1 ours (the 1355B
   one above), 5 Migne's/the printings' (*nullus*/*Nilus*, *servus* for an ordinal, 416/496, 150/546/152 numerals).
-- ⬜ Wilson: read the DRAFT about texts (`data/work-about.json` 7790, 7792, 7749, 7779, 7745) + the RECENT lines; then strip DRAFT → rebuild →
+- ✅ **A6 *De disciplina scholarium* (7783) BUILT LOCALLY 2026-12-02**, preflight 10/10, local only. 6 chunks, 6,616 words, THREE sequential Opus
+  stints (326.9K + 251.6K + 281.8K) + blind read 123.8K = **≈ 985K (≈ 149K per 1,000 words)**; same rate as A5, so for words-over-5K works budget
+  ≈ 150K per 1,000. Pages 619–626 of `pl064.pdf`, `(col + 15)/2` (confirmed at both ends; p627 is a stray leaf of 1219/1220). No foot notes on any
+  page (checked zero). Second printing `pl064-w2` (page = (col − 13)/2) is a DIFFERENT SETTING and was collated at every difference: the TEI follows
+  OUR scan almost everywhere. 8 TEI patches applied where both printings contradict the TEI (assistere, lascivire, Pyrrhi, assignabat, in fine,
+  libellis, meridianus, Subministrantium); held (one witness unclear): 1234C *uti*, 1238B *Caute*, 1230D *artocopi*. Two `[cj:]` (1226D *nullatenus*,
+  1233C *proba* for *probra*). Blind read ≈ 170 negation + 141 comparative sites: 3 findings, 1 ours (*si minus* → "if not", fixed), 2 the source's.
+  **The verse: eight lines, rendered line for line, literal, NOT a verse pilot; TEI runs line 1 onto the prose; Wilson decides on a pilot.**
+- ⚠ **RULINGS OWED BY WILSON (collected):** (1) **Extend translation-style E11 ("follow the printing that construes", ruled for PL 122 only) to PL 63/64?** Sites:
+  A5 six (1355B, 1361A, 1361B, 1361C, 1363A, 1363C: English follows our scan where the TEI does not construe) and A6 TEN dropped-letter fragments
+  (1225D *es et*, 1226C *li et*, 1226D *De et*, 1230D *es*, 1231C *al quo*, 1232B *a finium*, 1232D *bima um*, 1234C *inte est*, 1237D *favo is*; plus 1231D *cuja*)
+  that the TEI copies from our scan and the second printing prints whole; the English carries the fragments in italics. If extended: patch the TEI (cheap) and
+  the English renders whole words. (2) Titles: A4 and A5 plate heads differ from our records. (3) The verse: pilot or leave.
+- ⬜ Wilson: read the DRAFT about texts (`data/work-about.json` 7790, 7792, 7749, 7779, 7745, 7783) + the RECENT lines; then strip DRAFT → rebuild →
   ONE deploy (own OK) → push (own OK) → `englishState: "ours"` (own OK).
-- ▶ Next: A6 *De disciplina scholarium* (6,611 words, PL 64.1223D–1238D; medieval pseudo-Boethius; starts at the foot of p619 under the Appendix head). Calibrate PL 64 at the printed corners (`(col + 15)/2` at 1217–1224).
+- ▶ Next: A7 *De diffinitione* (8,095 words, PL 64.891B–910C; probably Marius Victorinus) ≈ 1.2M; A8 *Geometria* (8,188 words, PL 63.1307A–1352C; heavy DIAGRAMS: p680 is full of figures) ≈ 1.3M+ and a figure-handling decision first. Calibrate the map at the printed corners for each.
 
 ## Tier A — obscure, short (≈33,400 words)
 | # | idno | work | PL col. | words | notes (unverified) |
@@ -64,7 +77,7 @@ Each work is its own run with its own go (model + burn), its own `translate/<slu
 | A3 | 2756 | De unitate et uno | 63.1075A–1078D | 1,748 | probably Dominicus Gundissalinus, not Boethius |
 | A4 | 2786 | Confessio fidei (plate head: *Brevis fidei christianae complexio*; = *De fide catholica*, Opuscula sacra IV) | 64.1333A–1338C | 1,922 | ✅ built; NOT obscure: genuine Boethius by current scholarship, English exists |
 | A5 | 2752 | Ars geometriae et arithmeticae (plate head: *Boetii liber de Geometria*) | 63.1352D–1364D | 4,776 | ✅ built; pseudo-Boethian surveyors' handbook + number ratios |
-| A6 | 2790 | De disciplina scholarium | 64.1223D–1238D | 6,611 | pseudo-Boethius, medieval; ⚠ overlaps A1/A2's columns |
+| A6 | 2790 | De disciplina scholarium | 64.1223D–1238D | 6,616 | ✅ built; medieval school-life treatise in 6 chapters + 8 verse lines; starts at the foot of p619 |
 | A7 | 2789 | De diffinitione | 64.891B–910C | 8,095 | probably Marius Victorinus |
 | A8 | 2771 | Geometria | 63.1307A–1352C | 8,188 | pseudo-Boethian; diagrams, so image care |
 

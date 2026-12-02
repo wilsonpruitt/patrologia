@@ -1,0 +1,61 @@
+{
+ "note": "Corrections to the Corpus Corporum TEI for 7783 (De disciplina scholarium, PL 64.1223D-1238D), applied by chunk-work.mjs BEFORE the transform. These correct the DIGITIZATION only. Each site read at the plate in stint 1 (A6a, 2026-12-02) on BOTH copies of PL 64 on disk: our scan raw/scans/pl064/pl064.pdf (PDF page = (column + 15)/2) and the second printing raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (PDF page = (column - 13)/2); both print the patched reading. See src/english/7783/cruces.md (Stint 1, TEI patches).",
+ "patches": [
+  {
+   "col": "1227D",
+   "find": "studuit assitere",
+   "replace": "studuit assistere",
+   "why": "TEI 'assitere' is a digitization fault: our scan p621 (clean, 300 dpi) and the second printing p607 both print 'assistere'.",
+   "work": "De disciplina scholarium (PL 64)"
+  },
+  {
+   "col": "1228B",
+   "find": "seriatim lascivere",
+   "replace": "seriatim lascivire",
+   "why": "TEI 'lascivere' is a digitization fault: our scan p621 (600 dpi) and the second printing p607 (clean) both print 'lascivire'.",
+   "work": "De disciplina scholarium (PL 64)"
+  },
+  {
+   "col": "1228C",
+   "find": "Pyrrhr dictatoris",
+   "replace": "Pyrrhi dictatoris",
+   "why": "TEI 'Pyrrhr' is a digitization fault (a non-word): the second printing p607 prints 'Pyrrhi' clean; our scan p621 at 600 dpi shows 'Pyrrh' + a worn final stroke consistent with i, not r.",
+   "work": "De disciplina scholarium (PL 64)"
+  },
+  {
+   "col": "1228D",
+   "find": "assiguabat",
+   "replace": "assignabat",
+   "why": "TEI 'assiguabat' is a digitization fault (a non-word, n read as u across the line break assi-|gnabat): the second printing p607 prints 'assi-|gnabat' clean; our scan p621 is consistent (its n's fill toward u throughout the column, cf. 'fortuna', 'inconstantiam' on the same lines).",
+   "work": "De disciplina scholarium (PL 64)"
+  },
+  {
+   "col": "1231D",
+   "find": "in line vero inebrians",
+   "replace": "in fine vero inebrians",
+   "why": "TEI 'line' is a digitization fault: the second printing has the curved head of f (fine); our scan is worn but its glyph matches 'fine' at 1233B. Both copies read 'in fine'. Proposed in stint 2, applied by the orchestrator.",
+   "work": "De disciplina scholarium (PL 64)"
+  },
+  {
+   "col": "1231C",
+   "find": "libeliis gaudeant",
+   "replace": "libellis gaudeant",
+   "why": "TEI 'libeliis' departs from both printings: the second printing prints 'libellis' cleanly; on our scan the fifth letter is ascender-height at 600 dpi (an l). Proposed in stint 2.",
+   "work": "De disciplina scholarium (PL 64)"
+  },
+  {
+   "col": "1236B",
+   "find": "meridiamus",
+   "replace": "meridianus",
+   "why": "TEI 'meridiamus' departs from both printings: our scan at 600 dpi and the second printing both read 'meridianus'. Proposed in stint 3.",
+   "work": "De disciplina scholarium (PL 64)"
+  },
+  {
+   "col": "1238A",
+   "find": "Subministrandum",
+   "replace": "Subministrantium",
+   "why": "TEI 'Subministrandum' departs from both printings: the -ntium ending is clear on our scan at 600 dpi and clean on the second printing. Proposed in stint 3.",
+   "work": "De disciplina scholarium (PL 64)"
+  }
+ ]
+}

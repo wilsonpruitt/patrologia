@@ -1,0 +1,52 @@
+{
+ "_note": "Stint-scoped plate-read record, A6b (stint 2 of 3) for 7783, 2026-12-02. MERGE INTO data/plate-reads.json under works.7783 (stint 1 wrote -a, stint 3 writes -c). Corners read FIRST on every page of both printings. Cols 1228D-1233C (end of p621 to mid p624) collated WORD BY WORD against src/latin/7783 chunks 0002-0003 on BOTH printings in 300-dpi strips, doubtful sites at 600 dpi. RESULT: checked zero on foot notes (pp. 621-624, both printings); two TEI digitization faults that both printings contradict (1231C libeliis->libellis, 1231D line->fine), filed in data/briefs/7783-PENDING-TEI-PATCHES.md, English renders the plate; five further dropped-sort readings of our printing that the TEI shares and the second printing does not (1230D es, 1231C al quo, 1231D cuja, 1232B a finium, 1232D bima um; no marker, Convention 2); 39 other printing differences (cruces.md, Stint 2); no [sic:], [var:] or [d:] fired; one [cj:] (1233C proba, English-side, not gated).",
+ "7783": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf (archive.org patrologiaecurs16goog)",
+  "page_map": "PDF page = (column + 15)/2, re-checked this stint on the printed corners: p621 = 1227/1228, p622 = 1229/1230, p623 = 1231/1232, p624 = 1233/1234.",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf, a DIFFERENT PRINTING (line breaks diverge from 1228D; col 1229 ends at 'visu com-'), PDF page = (column - 13)/2, corners checked p607 = 1227/1228, p608 = 1229/1230, p609 = 1231/1232, p610 = 1233/1234. Collated in full over 1228D-1233C.",
+  "reads": [
+   {
+    "page": "p621",
+    "from": "1228D",
+    "to": "1228D",
+    "depth": "full",
+    "date": "2026-12-02",
+    "corners_checked": true,
+    "corners_read": "1227 / 1228 (second printing p607 = 1227/1228)",
+    "found": "Col 1228D (CAPUT III to 'indulsisset,') collated word by word on both printings: our scan = TEI (with stint 1's patch assignabat). Both print 'colligit, secunda' (TEI omits the comma). Second printing differs: 'affectivam' (ours/TEI effectivam), 'editionibus, philosophicis', 'exetiterat'. No foot notes."
+   },
+   {
+    "page": "p622",
+    "from": "1229A",
+    "to": "1230D",
+    "depth": "full",
+    "date": "2026-12-02",
+    "corners_checked": true,
+    "corners_read": "1229 / 1230 (second printing p608 = 1229/1230)",
+    "found": "Both columns collated word by word on both printings; our scan = TEI word for word. Dropped sort in our printing copied by the TEI, second printing full: 1230D 'es commoditas' (2nd 'est'). Not settled: 1230D 'ariocopi' (TEI; 2nd 'artocopi'; our third letter a thin stroke without crossbar at 300 and 600 dpi). Both printings print a mark after 'commoditas' (ours point or worn comma, 2nd comma) that the TEI omits. Second-printing-only readings: 'per horum', 'commendabat. Cratonisque', 'aqua, accidentalem', 'Secunda; an', 'proportionalis, Nona', 'faciam ? Miserum', 'infixa, nunc'. The couplet at 1229D printed run-in in both. No foot notes."
+   },
+   {
+    "page": "p623",
+    "from": "1231A",
+    "to": "1232D",
+    "depth": "full",
+    "date": "2026-12-02",
+    "corners_checked": true,
+    "corners_read": "1231 / 1232 (second printing p609 = 1231/1232)",
+    "found": "Both columns collated word by word on both printings. TEI digitization faults, both printings against the TEI (filed pending, English renders the plate): 1231C 'libeliis' -> 'libellis' (2nd clean; ours worn, ascender visible at 600 dpi), 1231D 'in line' -> 'in fine' (2nd curved f; ours worn, same glyph as 'fine' 1233B). Dropped sorts in our printing copied by the TEI, second printing full: 1231C 'al quo' (2nd aliquo), 1231D 'cuja essem' (2nd cujas), 1232B 'a finium' (2nd affinium), 1232D 'bima um' (2nd bimatum). Our printing ' uid praeclarius' (dropped q) where TEI and 2nd have 'quid'. Second printing differs also: 'vigent', 'theoremata', 'scritinia', 'legem', 'Favoni', 'tum propter' (ours/TEI tamen), 'nobilitatis' (TEI nubilitatis; our vowel illegible), 'stemate', 'permolitur', 'intectio', and points (munda et; plura?; commercia,; certatim,). No foot notes."
+   },
+   {
+    "page": "p624",
+    "from": "1233A",
+    "to": "1233C",
+    "depth": "full",
+    "date": "2026-12-02",
+    "corners_checked": true,
+    "corners_read": "1233 / 1234 (second printing p610 = 1233/1234)",
+    "found": "Col 1233A-C (to 'exterminatis', end of chunk 0003) collated word by word on both printings: our scan = TEI. Both print 'proba' at 1233C ([cj:] fired, English-side). Second printing differs: 'comminantur', 'sorori', 'deturpantis, pudore', 'insigna', 'canis', 'simulacra', 'fiat. caute', 'Lesione', 'fremo', 'nullus', 'anno', 'circulo ?'. 1233D-1234D not collated (stint 3). No foot notes on the page (both printings)."
+   }
+  ]
+ }
+}
