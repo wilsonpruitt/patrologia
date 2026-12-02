@@ -18,17 +18,17 @@ const read = f => fs.readFileSync(path.join(ROOT, f), 'utf8');
 
 // Recently Englished is editorial: newest first. Prepend when a work ships.
 const RECENT = [
-  // — 2026-12-02 session (DRAFT, Wilson to read before deploy): Boethius (as Migne prints it), On the Discipline of Scholars, a medieval treatise on how students and masters should conduct themselves, in six chapters with a closing set of eight verse lines; two printings of Migne's volume compared.
+  // — 2026-12-02 session: Boethius (as Migne prints it), On the Discipline of Scholars, a medieval treatise on how students and masters should conduct themselves, in six chapters with a closing set of eight verse lines; two printings of Migne's volume compared.
   'pl/64/de-disciplina-scholarium',
-  // — 2026-12-02 session (DRAFT, Wilson to read before deploy): Boethius (as Migne prints it), The Art of Geometry and Arithmetic (plate head: Book on Geometry), a handbook of land-surveying rubrics and of odd and even numbers; two printings of Migne's volume compared.
+  // — 2026-12-02 session: Boethius (as Migne prints it), The Art of Geometry and Arithmetic (plate head: Book on Geometry), a handbook of land-surveying rubrics and of odd and even numbers; two printings of Migne's volume compared.
   'pl/63/ars-geometriae-et-arithmeticae',
-  // — 2026-12-02 session (DRAFT, Wilson to read before deploy): Boethius (as Migne prints it), the Confession of Faith (plate head: A Short Compendium of the Christian Faith), with the editor's note on its authorship and a second note with Greek parallels.
+  // — 2026-12-02 session: Boethius (as Migne prints it), the Confession of Faith (plate head: A Short Compendium of the Christian Faith), with the editor's note on its authorship and a second note with Greek parallels.
   'pl/64/confessio-fidei',
-  // — 2026-12-02 session (DRAFT, Wilson to read before deploy): Boethius (as Migne prints it), On Unity and the One, a short scholastic treatise: unity as that by which each thing is one, being as form joined to matter, and the ways things are called one.
+  // — 2026-12-02 session: Boethius (as Migne prints it), On Unity and the One, a short scholastic treatise: unity as that by which each thing is one, being as form joined to matter, and the ways things are called one.
   'pl/63/de-unitate-et-uno',
-  // — 2026-12-02 session (DRAFT, Wilson to read before deploy): Boethius, the short treatise on the topics of rhetoric (persons, business, circumstances, consequence), with Migne's three foot notes; the Latin and English are shown side by side.
+  // — 2026-12-02 session: Boethius, the short treatise on the topics of rhetoric (persons, business, circumstances, consequence), with Migne's three foot notes; the Latin and English are shown side by side.
   'pl/64/distinctio-locorum-rhetoricorum',
-  // — 2026-12-02 session (DRAFT, Wilson to read before deploy): Boethius, a short outline of the art of rhetoric in thirteen sections (its three species, five parts and instrument), with Migne's fourteen manuscript-variant notes.
+  // — 2026-12-02 session: Boethius, a short outline of the art of rhetoric in thirteen sections (its three species, five parts and instrument), with Migne's fourteen manuscript-variant notes.
   'pl/64/speculatio-de-rhetoricae-cognatione',
   // — 2026-11-29 session: Maximus the Confessor's Chapters on Love, four centuries (four hundred short chapters) with a prologue to Elpidius, sent along with the Ascetic Discourse: love of God and of neighbour, the passions and the thoughts, the powers of the soul, pure prayer, knowledge; Migne prints after them fifty anonymous scholia from a Paris manuscript (one mentions iconoclasts burning images, so the scholiast writes long after Maximus). Our scan clips four columns and is ink-damaged along many others (hidden letters supplied and marked); English exists (Sherwood, Berthold, the Philokalia); this is a new translation.
   'pg/90/capita-de-caritate',
