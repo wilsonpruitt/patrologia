@@ -40,8 +40,8 @@ like the notes.
 - `scripts/trace-figure.py <idno> <id>`: reads the row, renders the page at 400 dpi from the work's scan (path from the tsv header
   or `data/plate-reads.json`), crops `bbox`, thresholds at 150 (the test's value), trims to content + 20 px, writes a PBM and runs
   `potrace -s --turdsize 8` → `data/plate-figures/<idno>/fNN.svg`. Deterministic; `--all` does every row. (potrace is installed at
-  /opt/homebrew/bin; PIL is available to `python3`; numpy is NOT, so do not use it.) The test's `make_compare.py` in the scratchpad
-  (`.../scratchpad/a8/`) has working crop/threshold code to lift.
+  /opt/homebrew/bin; PIL is available to `python3`; numpy is NOT, so do not use it.) The test's generator `translate/boethius-figures/make_compare.py`
+  has working crop/threshold code to lift.
 - `scripts/inject-plate-figures.mjs <idno> [--dry-run]`: puts `[fig: fNN | caption_la]` into the Latin chunk after `anchor_words`;
   idempotent (strips existing `[fig: …]` first); a row whose anchor is missing or not unique is REPORTED AND SKIPPED, never guessed;
   called by `chunk-work.mjs` after `inject-plate-notes.mjs` when the tsv exists.
@@ -66,7 +66,7 @@ translator writes the English caption: letters and numerals unchanged, Latin wor
 - With no `data/plate-figures/*.tsv` present, chunk output for every PL work and the built pages of three shipped works are
   byte-identical before and after (method: the PL verse-mode regression of 2026-12-02, `data/briefs/PL-VERSE-MODE-BRIEF.md`:
   old vs new `chunkWork` over the corpus; cmp of built pages).
-- A test tsv for 7764 with the four test figures (their bboxes are in the scratchpad `make_compare.py`: page 670 f1 = quarter-scale
+- A test tsv for 7764 with the four test figures (their bboxes, from the test: page 670 f1 = quarter-scale
   `(195,905,385,1055)`, f2 `(150,165,430,345)`; page 681 hill `(195,785,440,947)`, table `(512,598,735,908)`; ×4 for 400 dpi), chunked
   to a scratch `--out` dir, injected, rendered by a throwaway English twin: figures appear in both columns, verify passes, scan-raw-markers
   is clean. Then DELETE the test tsv (Stage 1 writes the real one).
