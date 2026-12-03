@@ -1,0 +1,264 @@
+{
+  "generated": "scripts/index-work.mjs",
+  "workIdno": 2771,
+  "textIdno": 7764,
+  "title": "Geometria",
+  "authors": [
+    "Boetius"
+  ],
+  "authorsDisplay": [
+    "Boethius"
+  ],
+  "series": "pl",
+  "volume": 63,
+  "colFirst": "1307a",
+  "colLast": "1352c",
+  "counts": {
+    "scripture": 0,
+    "fontes": 0,
+    "heads": 39,
+    "headnotes": 0,
+    "unparsed": 0
+  },
+  "scripture": [],
+  "fontes": [],
+  "heads": [
+    {
+      "la": "LIBER PRIMUS.",
+      "column": "1307a",
+      "chunk": 0,
+      "en": "BOOK ONE."
+    },
+    {
+      "la": "De mensura.",
+      "column": "1307a",
+      "chunk": 0,
+      "en": "On measure."
+    },
+    {
+      "la": "De generibus linearum.",
+      "column": "1307a",
+      "chunk": 0,
+      "en": "On the kinds of lines."
+    },
+    {
+      "la": "De generibus angulorum.",
+      "column": "1307b",
+      "chunk": 0,
+      "en": "On the kinds of angles."
+    },
+    {
+      "la": "De modis figurarum.",
+      "column": "1308a",
+      "chunk": 0,
+      "en": "On the modes of figures."
+    },
+    {
+      "la": "De triangulis.",
+      "column": "1309a",
+      "chunk": 0,
+      "en": "On triangles."
+    },
+    {
+      "la": "De quadratis.",
+      "column": "1310a",
+      "chunk": 0,
+      "en": "On squares."
+    },
+    {
+      "la": "De petitionibus quae sunt in geometrica.",
+      "column": "1310d",
+      "chunk": 0,
+      "en": "On the petitions which are in geometry."
+    },
+    {
+      "la": "De communibus animi conceptionibus quae sunt in geometrica.",
+      "column": "1311c",
+      "chunk": 1,
+      "en": "On the common conceptions of the mind which are in geometry."
+    },
+    {
+      "la": "De figuris geometricis.",
+      "column": "1329b",
+      "chunk": 3,
+      "en": "On geometric figures."
+    },
+    {
+      "la": "De ratione abaci.",
+      "column": "1333c",
+      "chunk": 4,
+      "en": "On the reckoning of the abacus."
+    },
+    {
+      "la": "De divisionibus rubrica.",
+      "column": "1335b",
+      "chunk": 4,
+      "en": "Rubric on divisions."
+    },
+    {
+      "la": "LIBER SECUNDUS.",
+      "column": "1336b",
+      "chunk": 4,
+      "en": "BOOK TWO."
+    },
+    {
+      "la": "De mensuris rubrica.",
+      "column": "1335c",
+      "chunk": 4,
+      "en": "Rubric on measures."
+    },
+    {
+      "la": "De mensura et tribus dimensionibus rubrica.",
+      "column": "1336d",
+      "chunk": 5,
+      "en": "Rubric on measure and the three dimensions."
+    },
+    {
+      "la": "De podismis rubrica.",
+      "column": "1337b",
+      "chunk": 5,
+      "en": "Rubric on podismi."
+    },
+    {
+      "la": "De trigonis rubrica.",
+      "column": "1337d",
+      "chunk": 5,
+      "en": "Rubric on trigons."
+    },
+    {
+      "la": "De isopleuro rubrica.",
+      "column": "1337d",
+      "chunk": 5,
+      "en": "Rubric on the isopleurus."
+    },
+    {
+      "la": "De scaleno rubrica.",
+      "column": "1339b",
+      "chunk": 5,
+      "en": "Rubric on the scalene."
+    },
+    {
+      "la": "De orthogonio rubrica.",
+      "column": "1339d",
+      "chunk": 5,
+      "en": "Rubric on the orthogonium."
+    },
+    {
+      "la": "De eodem rubrica.",
+      "column": "1340b",
+      "chunk": 6,
+      "en": "Rubric on the same."
+    },
+    {
+      "la": "Item de eodem rubrica.",
+      "column": "1341c",
+      "chunk": 6,
+      "en": "Likewise, rubric on the same."
+    },
+    {
+      "la": "Idem de eodem rubrica.",
+      "column": "1342a",
+      "chunk": 6,
+      "en": "The same, rubric on the same."
+    },
+    {
+      "la": "De orthogonio circulo inscripto rubrica.",
+      "column": "1342c",
+      "chunk": 6,
+      "en": "Rubric on the orthogonium with a circle inscribed."
+    },
+    {
+      "la": "De amblygonio rubrica.",
+      "column": "1343a",
+      "chunk": 6,
+      "en": "Rubric on the amblygonium."
+    },
+    {
+      "la": "De oxygonio rubrica.",
+      "column": "1343c",
+      "chunk": 7,
+      "en": "Rubric on the oxygonium."
+    },
+    {
+      "la": "De parte altera longiori rubrica.",
+      "column": "1344d",
+      "chunk": 7,
+      "en": "Rubric on [the tetragon] longer on one side."
+    },
+    {
+      "la": "De rhombo rubrica.",
+      "column": "1345b",
+      "chunk": 7,
+      "en": "Rubric on the rhombus."
+    },
+    {
+      "la": "De rhombon rubrica.",
+      "column": "1345d",
+      "chunk": 7,
+      "en": "Rubric on the rhombon."
+    },
+    {
+      "la": "De diagono adinveniendo rubrica.",
+      "column": "1346c",
+      "chunk": 7,
+      "en": "Rubric on finding the diagonal."
+    },
+    {
+      "la": "De multiangulis figuris rubrica.",
+      "column": "1346d",
+      "chunk": 7,
+      "en": "Rubric on many-angled figures."
+    },
+    {
+      "la": "De hexagono rubrica.",
+      "column": "1347b",
+      "chunk": 7,
+      "en": "Rubric on the hexagon."
+    },
+    {
+      "la": "De heptagono rubrica.",
+      "column": "1347d",
+      "chunk": 7,
+      "en": "Rubric on the heptagon."
+    },
+    {
+      "la": "De octogono rubrica.",
+      "column": "1348b",
+      "chunk": 7,
+      "en": "Rubric on the octagon."
+    },
+    {
+      "la": "De hennagono rubrica.",
+      "column": "1348d",
+      "chunk": 7,
+      "en": "Rubric on the hennagon."
+    },
+    {
+      "la": "De decagono rubrica.",
+      "column": "1349a",
+      "chunk": 7,
+      "en": "Rubric on the decagon."
+    },
+    {
+      "la": "De circulo rubrica.",
+      "column": "1349d",
+      "chunk": 8,
+      "en": "Rubric on the circle."
+    },
+    {
+      "la": "De hemicyclo rubrica.",
+      "column": "1350b",
+      "chunk": 8,
+      "en": "Rubric on the hemicycle."
+    },
+    {
+      "la": "De minutiis rubrica.",
+      "column": "1351d",
+      "chunk": 8,
+      "en": "Rubric on fractions."
+    }
+  ],
+  "headnotes": [],
+  "unparsed": [],
+  "proseNotes": []
+}

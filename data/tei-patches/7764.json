@@ -1,0 +1,163 @@
+{
+ "note": "Corrections to the Corpus Corporum TEI for 7764 (Geometria / Euclidis Megarensis Geometriae libri duo, PL 63.1307A-1352C), applied by chunk-work.mjs BEFORE the transform. Read at the plate in stint 1 (A8a, 2026-12-02) on our scan raw/scans/pl063/pl063.pdf (archive.org patrologiaecurs12goog), PDF page = (column + 11)/2 (corners read on all 23 pages 659-681), against the second printing raw/scans/pl063-w2/patrologiaecurs204unkngoog.pdf, PDF page = (column + 15)/2 (corners read at p661 = 1307/1308, p662, p664, p666, p668-p683; p683 = 1351/1352). Only cols 1307A-1329B (pp. 659-670) were collated word by word in this stint; faults in later columns go to stints 2-3 via data/briefs/7764-PENDING-TEI-PATCHES.md. Entries marked E11 are printing differences, patched toward the printing whose reading construes (translation-style.md E11 as extended to PL 63, 2026-12-02). Printing differences where the TEI construes are NOT patched (see src/english/7764/cruces.md). Paragraphing: the TEI's paragraphs agree with the plate in the collated columns (each definition and proposition its own paragraph); no paragraph patch.",
+ "patches": [
+  {
+   "col": "1307A",
+   "find": "Linea vero sive\nlatitudine longitudo est",
+   "replace": "Linea vero sine\nlatitudine longitudo est",
+   "why": "E11: TEI 'sive latitudine longitudo' follows the second printing (p661, 600 dpi, 'sive' clear) and does not construe ('a line is either breadth length'); our scan p659 (300/400 dpi, clean) prints 'sine latitudine longitudo est' ('length without breadth'). Patched toward the construing printing; no marker."
+  },
+  {
+   "col": "1308A",
+   "find": "perpendicularis dicitur. Subtusus\nangulus major recto est.",
+   "replace": "perpendicularis dicitur. Obtusus\nangulus major recto est, acutus autem angulus recto minor est.",
+   "why": "E11 + an omitted sentence: TEI 'Subtusus' (a non-word) follows the second printing p661, which sets 'Subtusus angulus major recto est.' and then 'Acutus autem angulus recto minor est.' as a separate italic line just above the figure (the TEI dropped that line, presumably as a caption); our scan p659 prints in the running text 'Obtusus angulus major recto est, acutus autem angulus recto minor est.' Both printings print the acute-angle sentence; only ours prints the construing 'Obtusus'. Patched toward our scan; no marker."
+  },
+  {
+   "col": "1312B",
+   "find": "a centro dictare aequaliter",
+   "replace": "a centro distare aequaliter",
+   "why": "E11: TEI 'dictare' does not construe (the next sentence has 'Plus vero a centro distare dicitur'); our scan p661 prints 'distare' (spelled 'æqqualiter' after it, an extra q of our printing, not adopted). Patched toward the construing printing; no marker."
+  },
+  {
+   "col": "1314D",
+   "find": "sub quibus aequalia latera subtenditur.",
+   "replace": "sub quibus aequalia latera subtenduntur.",
+   "why": "E11: TEI 'aequalia latera subtenditur' does not agree; our scan p662 prints 'subtenduntur' (clear, 400 dpi). Patched toward the construing printing; no marker."
+  },
+  {
+   "col": "1316B",
+   "find": "Si duo triangul duo latera",
+   "replace": "Si duo triangula duo latera",
+   "why": "Digitization fault: our scan p663 prints 'Si duo triangula duo latera' (clean, 400 dpi); 'triangul' is a non-word of the TEI (a dropped letter). Patched."
+  },
+  {
+   "col": "1318A",
+   "find": "Omnium triangulorum major angulos sub latere",
+   "replace": "Omnium triangulorum major angulus sub latere",
+   "why": "Digitization fault: BOTH printings print 'major angulus' (our scan p664, the second printing p666 at 600 dpi); TEI 'angulos' does not agree. Patched."
+  },
+  {
+   "col": "1319A",
+   "find": "habebunt aequa alteram\nalteri",
+   "replace": "habebunt aequa alterum\nalteri",
+   "why": "E11: TEI 'alteram' follows the second printing p666 ('alte-|ram alteri', 600 dpi) and does not agree with 'latera'; our scan p664 prints 'alterum alteri' (as the same proposition's 'alterum alteri' a line above). Patched toward the construing printing; no marker."
+  },
+  {
+   "col": "1320A",
+   "find": "quae alterius alteribus continentur",
+   "replace": "quae alterius lateribus continentur",
+   "why": "E11 / digitization: TEI 'alteribus' is a non-word; our scan p665 prints 'alterius lateribus continentur' (clean, 400 dpi). The second printing's reading at this site was not settled (its page p667 sets this proposition in a different layout and was not read at this word). Patched toward the construing printed reading; no marker."
+  },
+  {
+   "col": "1325D",
+   "find": "linea quaedam dirigatus,",
+   "replace": "linea quaedam dirigatur,",
+   "why": "Digitization fault: our scan p668 prints 'dirigatur' (clean, 400 dpi); TEI 'dirigatus' is a non-word. Patched."
+  },
+  {
+   "col": "1327D",
+   "find": "Intra datum triangulum circulum designare necesse </p>",
+   "replace": "Intra datum triangulum circulum designare necesse est. </p>",
+   "why": "Digitization fault: our scan p669 prints 'designare necesse / est.' with 'est.' alone on the next line at 1327D (400 dpi); the TEI dropped the short last line. Patched."
+  },
+  {
+   "col": "1331C",
+   "find": "quod sint genera angulorum, et linaearum, et",
+   "replace": "quod sint genera angulorum, et linearum, et",
+   "why": "TEI 'linaearum' (a non-word); our scan p671 (300 dpi, clean) prints 'linearum'. Second printing not read at this word. Digitization; patched toward the plate; no marker.",
+   "work": null
+  },
+  {
+   "col": "1332D",
+   "find": "<p>Omnium autem summitatum in vintiundo duae",
+   "replace": "<p>Omnium autem summitatum in vinciundo duae",
+   "why": "E11: TEI 'vintiundo' (no word) follows the second printing p673 (clear); our scan p671 (300 dpi, clear) prints 'vinciundo' (archaic gerund of vincio, 'in binding'). Patched toward the construing printing; no marker. Crux S9.",
+   "work": null
+  },
+  {
+   "col": "1333C",
+   "find": "curiosi, totum philosophiae culmen innumerorum",
+   "replace": "curiosi, totum philosophiae culmen in numerorum",
+   "why": "Our scan p672 (300 dpi) sets 'culmen in-' at the line end and 'numerorum vi' on the next line; the TEI fused it to 'innumerorum', which does not construe with 'vi'. The English renders 'in the power of numbers'. A line-break fusion (CLAUDE.md, the hyphen class); second printing not read at this word. Orchestrator's call; no marker. Crux S12.",
+   "work": null
+  },
+  {
+   "col": "1335A",
+   "find": "et articulos in centenis et millenis. Multipliplicans",
+   "replace": "et articulos in centenis et millenis. Multiplicans",
+   "why": "E11: the second printing p675 sets 'Multipli-|plicans' (a doubling across the line break, 500 dpi, clear) and the TEI copied it; our scan p673 (300 dpi, clean) prints 'Multipli-|cans' = 'Multiplicans'. Patched toward the construing printing; no marker.",
+   "work": null
+  },
+  {
+   "col": "1335C",
+   "find": "quaestionarius et omnium podismal um quaestionum",
+   "replace": "quaestionarius et omnium podismalium quaestionum",
+   "why": "TEI 'podismal um' (a dropped letter and a space); our scan p673 (300 dpi, clean) prints 'podismalium'. Digitization; patched toward the plate; no marker.",
+   "work": null
+  },
+  {
+   "col": "1336C",
+   "find": "Enodatiusque cum dempnentorum minutorumque",
+   "replace": "Enodatiusque cum de elementorum minutorumque",
+   "why": "E11: TEI 'dempnentorum' (no word) follows the second printing p675 (500 dpi, clear: 'cum dempnentorum minutorumque'); our scan p673 (300 dpi, clear) prints 'cum de elementorum minutorumque'. Patched toward the construing printing; no marker.",
+   "work": null
+  },
+  {
+   "col": "1339C",
+   "find": "explicabis; quibus si summa basis vel 25 mataps",
+   "replace": "explicabis; quibus si summa basis vel 25 pedes",
+   "why": "E11: TEI 'mataps' (no word) follows the second printing p677 (500 dpi, clear: 'vel 25 mataps'); our scan p675 (300 dpi, clear) prints 'vel 25 pedes'. Patched toward the construing printing; no marker.",
+   "work": null
+  },
+  {
+   "col": "1342B",
+   "find": "summas utrasque\nbasi et catheci comprobabis.",
+   "replace": "summas utrasque\nbasis et catheci comprobabis.",
+   "why": "E11: TEI 'basi et catheci' (a dative coordinated with a genitive; does not construe with 'summas utrasque') follows the second printing p678 (600 dpi: 'basi et catheci'); our scan p676 (300/400 dpi, clean) prints 'summas utrasque basis et catheti'. Patched toward the construing printing; no marker.",
+   "work": null
+  },
+  {
+   "col": "1342C",
+   "find": "<p>Num etiam quod Architae judicio in hoc eodem",
+   "replace": "<p>Nunc etiam quod Architae judicio in hoc eodem",
+   "why": "E11: TEI 'Num' (an interrogative in a declarative sentence: '... operae pretium duximus non esse praetermittendum.') follows the second printing p678 ('Num etiam', clear); our scan p676 (300 dpi, clean) prints 'Nunc etiam quod Archytae'. Patched toward the construing printing; no marker. (Our 'Archytae' spelling not adopted.)",
+   "work": null
+  },
+  {
+   "col": "1343B",
+   "find": "aream reperiri constituit, non hanc sumpta est summam",
+   "replace": "aream reperiri constituit, non hanc sumptam esse summam",
+   "why": "E11: TEI 'non hanc sumpta est summam ... sed minorem posse contineri existimans' does not construe (a finite verb inside the accusative-infinitive of 'existimans', and 'sumpta' with 'summam'); it follows the second printing p679 ('sumpta est summam', clear). Our scan p677 (400 dpi, clean) prints 'non hanc sumptam esse summam'. Patched toward the construing printing; no marker.",
+   "work": null
+  },
+  {
+   "col": "1348D",
+   "find": "dictam nostrae institutionis regulam per si",
+   "replace": "dictam nostrae institutionis regulam per se",
+   "why": "Digitization: TEI 'per si' (does not construe: 'si ... per si multiplicaveris'); our scan p679 (400 dpi) prints 'per se' and the second printing p681 'per se' (the e worn, 600 dpi). Patched toward both printings; no marker.",
+   "work": null
+  },
+  {
+   "col": "1350C",
+   "find": "summam, et in 392 pervenitur, et hoc summa",
+   "replace": "summam, et in 392 pervenitur, et haec summa",
+   "why": "E11: TEI 'hoc summa' (no agreement) follows the second printing p682 ('et hoc summa', 600 dpi, clear); our scan p680 (400 dpi, clean) prints 'et hæc summa'. Patched toward the construing printing; no marker.",
+   "work": null
+  },
+  {
+   "col": "1352A",
+   "find": "palmum per quod dividerent id quod palmo esse\nminus",
+   "replace": "palmum per quod dividerent id quod palmo esset\nminus",
+   "why": "Digitization: TEI 'esse' (an infinitive inside the relative clause 'id quod palmo ... minus'; does not construe); our scan p681 (400 dpi) and the second printing p683 (600 dpi) both print 'esset'. Patched toward both printings; no marker.",
+   "work": null
+  },
+  {
+   "col": "1317B",
+   "find": "<p>Omnium triangulorum uno latere producto, dexterior",
+   "replace": "<p>Omnium triangulorum uno latere producto, exterior",
+   "why": "E11 (orchestrator's call, 2026-12-02, crux C12): TEI and the second printing (p666, clear) print 'dexterior'; our scan p664 prints 'exterior'. 'dexterior' is grammatical but makes the proposition (Euclid I.16) false, and Boethius's own 1319D has 'exterior angulus'; patched toward the printing whose reading construes in SENSE. No marker.",
+   "work": null
+  }
+ ]
+}

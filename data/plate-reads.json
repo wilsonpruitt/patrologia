@@ -22013,6 +22013,275 @@
     }
    ]
   },
+  "7764": {
+   "series": "pl",
+   "volume": 63,
+   "scan": "raw/scans/pl063/pl063.pdf (archive.org patrologiaecurs12goog)",
+   "page_map": "PDF page = (column + 11)/2 across the whole work (1307A-1352C): corners read on all 23 pages 659-681 (p659 = 1307/1308, p670 = 1329/1330, p681 = 1351/1352; worn corners p666, p669, p673 read with the second printing).",
+   "second_witness": "raw/scans/pl063-w2/patrologiaecurs204unkngoog.pdf, a different printing (sets and letters the figures differently; the TEI follows it), PDF page = (column + 15)/2 (p661 = 1307/1308, p683 = 1351/1352).",
+   "reads": [
+    {
+     "from": "1307A",
+     "to": "1308D",
+     "depth": "full",
+     "date": "2026-12-02",
+     "page": "p659",
+     "corners_checked": true,
+     "corners_read": "1307 / 1308",
+     "found": "Cols 1307A-1308D collated word by word (chunk 0000 p1-p20). Title block EUCLIDIS MEGARENSIS GEOMETRIAE LIBRI DUO ... LIBER PRIMUS. Diffs: 1307A 'sine' (TEI 'sive' = 2nd printing p661; E11 patch); 1308A 'Obtusus ... acutus autem angulus recto minor est' (TEI 'Subtusus', acute sentence dropped; E11 patch). Figures f01-f07. No foot notes."
+    },
+    {
+     "from": "1309A",
+     "to": "1310D",
+     "depth": "full",
+     "date": "2026-12-02",
+     "page": "p660",
+     "corners_checked": true,
+     "corners_read": "1309 / 1310",
+     "found": "Cols 1309A-1310D collated (0000 p21-p48). Foot notes a, b (letter layer). 1310A Quadrilaterarum (TEI Quadrilaterum, construes, crux); 1310D utrinque (TEI utrique, construes, crux). Figures f08-f19."
+    },
+    {
+     "from": "1311A",
+     "to": "1312D",
+     "depth": "full",
+     "date": "2026-12-02",
+     "page": "p661",
+     "corners_checked": true,
+     "corners_read": "1311 / 1312",
+     "found": "Cols 1311A-1312D collated (0000 p49-0001 p15). 1312B 'distare' (TEI 'dictare'; E11 patch). Figures f20-f26. No foot notes."
+    },
+    {
+     "from": "1313A",
+     "to": "1314D",
+     "depth": "full",
+     "date": "2026-12-02",
+     "page": "p662",
+     "corners_checked": true,
+     "corners_read": "1313 / 1314",
+     "found": "Cols 1313A-1314D collated (0001 p16-p33). 1314C our 'aequum' vs TEI 'aequam' (TEI followed); 1314D 'subtenduntur' (TEI 'subtenditur'; E11 patch). Figures f27-f34. No foot notes."
+    },
+    {
+     "from": "1315A",
+     "to": "1316D",
+     "depth": "full",
+     "date": "2026-12-02",
+     "page": "p663",
+     "corners_checked": true,
+     "corners_read": "1315 / 1316",
+     "found": "Cols 1315A-1316D collated (0001 p34-p51). 1316B 'triangula' (TEI 'triangul'; patched). Figures f35-f43. No foot notes."
+    },
+    {
+     "from": "1317A",
+     "to": "1318D",
+     "depth": "full",
+     "date": "2026-12-02",
+     "page": "p664",
+     "corners_checked": true,
+     "corners_read": "1317 / 1318",
+     "found": "Cols 1317A-1318D collated (0001 p52-p70). 1317B our 'exterior' vs TEI = 2nd printing 'dexterior' (crux); 1318A 'angulus' (TEI 'angulos'; patched, both printings); 1319A 'alterum' (TEI 'alteram' = 2nd p666; E11 patch). Figures f44-f52. No foot notes."
+    },
+    {
+     "from": "1319A",
+     "to": "1320D",
+     "depth": "full",
+     "date": "2026-12-02",
+     "page": "p665",
+     "corners_checked": true,
+     "corners_read": "1319 / 1320",
+     "found": "Cols 1319A-1320D collated (0001 p71-p90). 1320A 'lateribus' (TEI 'alteribus'; patched). Figures f53-f62. No foot notes."
+    },
+    {
+     "from": "1321A",
+     "to": "1322D",
+     "depth": "full",
+     "date": "2026-12-02",
+     "page": "p666",
+     "corners_checked": true,
+     "corners_read": "[1]321 (worn) / 1322",
+     "found": "Cols 1321A-1322D collated (0001 p91-p105). Agrees with the TEI. Signature PATROL. LXIII. at the foot of col 1321 (not a note). Figures f63-f70."
+    },
+    {
+     "from": "1323A",
+     "to": "1324D",
+     "depth": "full",
+     "date": "2026-12-02",
+     "page": "p667",
+     "corners_checked": true,
+     "corners_read": "1323 / 1324",
+     "found": "Cols 1323A-1324D collated (0001 p106-p123). 1324D our scan lacks the TEI's ', et quadratum quod describitur ab ea quae adjecta est' (TEI followed, crux). Figures f71-f78. No foot notes."
+    },
+    {
+     "from": "1325A",
+     "to": "1326D",
+     "depth": "full",
+     "date": "2026-12-02",
+     "page": "p668",
+     "corners_checked": true,
+     "corners_read": "1325 / 1326",
+     "found": "Cols 1325A-1326D collated (0001 p124-0002 p2). 1325D 'dirigatur' (TEI 'dirigatus'; patched). Figures f79-f86. No foot notes."
+    },
+    {
+     "from": "1327A",
+     "to": "1328D",
+     "depth": "full",
+     "date": "2026-12-02",
+     "page": "p669",
+     "corners_checked": true,
+     "corners_read": "1327 / 132[8] (worn)",
+     "found": "Cols 1327A-1328D collated (0002 p3-p19). 1327D 'necesse / est.' (TEI drops 'est.'; patched). Figures f87-f93. No foot notes."
+    },
+    {
+     "from": "1329A",
+     "to": "1329B",
+     "depth": "full",
+     "date": "2026-12-02",
+     "page": "p670",
+     "corners_checked": true,
+     "corners_read": "1329 / 1330",
+     "found": "Cols 1329A-1329B collated (0002 p20-p22): agrees with the TEI. Figure f94 at the head of col 1329."
+    },
+    {
+     "from": "1329C",
+     "to": "1330D",
+     "depth": "read",
+     "date": "2026-12-02",
+     "page": "p670",
+     "corners_checked": true,
+     "corners_read": "1329 / 1330",
+     "found": "Read for notes and figures only (chunk 0003, stint 2): figures f95-f97; no foot notes."
+    },
+    {
+     "from": "1331A",
+     "to": "1332D",
+     "depth": "read",
+     "date": "2026-12-02",
+     "page": "p671",
+     "corners_checked": true,
+     "corners_read": "1331 / 1332",
+     "found": "Read in full for foot notes, figures and tables (not collated word by word): figures f98-f100; no foot notes unless stated."
+    },
+    {
+     "from": "1333A",
+     "to": "1334D",
+     "depth": "read",
+     "date": "2026-12-02",
+     "page": "p672",
+     "corners_checked": true,
+     "corners_read": "1333 / 1334",
+     "found": "Read in full for foot notes, figures and tables (not collated word by word): figures f101 (table, Pythagorean table); no foot notes unless stated."
+    },
+    {
+     "from": "1335A",
+     "to": "1336D",
+     "depth": "read",
+     "date": "2026-12-02",
+     "page": "p673",
+     "corners_checked": true,
+     "corners_read": "1335 / 133[6] (worn)",
+     "found": "Read in full for foot notes, figures and tables (not collated word by word): figures f102; no foot notes unless stated."
+    },
+    {
+     "from": "1337A",
+     "to": "1338D",
+     "depth": "read",
+     "date": "2026-12-02",
+     "page": "p674",
+     "corners_checked": true,
+     "corners_read": "1337 / 1338",
+     "found": "Read in full for foot notes, figures and tables (not collated word by word): figures f103-f107; no foot notes unless stated."
+    },
+    {
+     "from": "1339A",
+     "to": "1340D",
+     "depth": "read",
+     "date": "2026-12-02",
+     "page": "p675",
+     "corners_checked": true,
+     "corners_read": "1339 / 1340",
+     "found": "Read in full for foot notes, figures and tables (not collated word by word): figures f108-f112; no foot notes unless stated. UNKEYED foot note in our scan only (Pro hypotenusa ... ; data/plate-notes/7764.tsv, not injected); our scan prints 'hypotenusae' in the text where the TEI and 2nd printing have 'hypotemisae'."
+    },
+    {
+     "from": "1339A",
+     "to": "1340B",
+     "depth": "full",
+     "date": "2026-12-02",
+     "page": "p675",
+     "corners_checked": true,
+     "corners_read": "1339 / 1340",
+     "found": "Cols 1339A-1340B collated (0005 p15-p20; the rest of p675 is stint 3's). 1339A our '23' vs TEI/2nd p677 '25' (600 dpi; TEI followed, crux S20); 1339B 'si movendo' vs TEI/2nd 'se' (TEI followed); 1339C 'vel 25 pedes' (TEI/2nd p677 'mataps'; E11 patch); 'cathetus' and 'hypotenusae' on ours vs TEI 'cathecus', 'hypotemisae' (English per cruces §0/§3). Figure f108 caption '?' read 25 at 600 dpi (PENDING-FIGURES); f109, f110 correct. The unkeyed foot note of our printing (stint 1 §3) seen at the foot; nothing new."
+    },
+    {
+     "from": "1340C",
+     "to": "1340D",
+     "depth": "full",
+     "date": "2026-12-02",
+     "page": "p675",
+     "corners_checked": true,
+     "corners_read": "1339 / 1340",
+     "found": "Cols 1340C-D collated (0006 p1-p4). 'catheto'/'hypotenusae' on ours vs TEI 'catheco'/'hypothemisae' (English per cruces). 1340C broken period on both (crux T1). Figures f111 correct; f112 crop clips the foot of the 4 (PENDING-FIGURES). Stint-2 unkeyed foot note seen; nothing new."
+    },
+    {
+     "from": "1341A",
+     "to": "1342D",
+     "depth": "read",
+     "date": "2026-12-02",
+     "page": "p676",
+     "corners_checked": true,
+     "corners_read": "1341 / 1342",
+     "found": "Read in full for foot notes, figures and tables (not collated word by word): figures f113-f115; no foot notes unless stated."
+    },
+    {
+     "from": "1343A",
+     "to": "1344D",
+     "depth": "read",
+     "date": "2026-12-02",
+     "page": "p677",
+     "corners_checked": true,
+     "corners_read": "1343 / 1344",
+     "found": "Read in full for foot notes, figures and tables (not collated word by word): figures f116-f119; no foot notes unless stated."
+    },
+    {
+     "from": "1345A",
+     "to": "1346D",
+     "depth": "read",
+     "date": "2026-12-02",
+     "page": "p678",
+     "corners_checked": true,
+     "corners_read": "1345 / 1346",
+     "found": "Read in full for foot notes, figures and tables (not collated word by word): figures f120-f125; no foot notes unless stated."
+    },
+    {
+     "from": "1347A",
+     "to": "1348D",
+     "depth": "read",
+     "date": "2026-12-02",
+     "page": "p679",
+     "corners_checked": true,
+     "corners_read": "1347 / 1348",
+     "found": "Read in full for foot notes, figures and tables (not collated word by word): figures f126-f129; no foot notes unless stated."
+    },
+    {
+     "from": "1349A",
+     "to": "1350D",
+     "depth": "read",
+     "date": "2026-12-02",
+     "page": "p680",
+     "corners_checked": true,
+     "corners_read": "1349 / 1350",
+     "found": "Read in full for foot notes, figures and tables (not collated word by word): figures f130-f133; no foot notes unless stated. Our scan prints '770' at 1349C where the TEI and the 2nd printing (p682) print '370' (the figure f131 prints 370)."
+    },
+    {
+     "from": "1351A",
+     "to": "1352C",
+     "depth": "read",
+     "date": "2026-12-02",
+     "page": "p681",
+     "corners_checked": true,
+     "corners_read": "1351 / 1352",
+     "found": "Read in full for foot notes, figures and tables (not collated word by word): figures f134-f137 (f137 the counter table); no foot notes unless stated. The work ends at 1352C above the title BOETII LIBER DE GEOMETRIA (7745)."
+    }
+   ]
+  },
   "7782": {
    "series": "pl",
    "volume": 64,

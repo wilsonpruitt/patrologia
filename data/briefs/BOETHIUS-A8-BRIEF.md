@@ -38,6 +38,7 @@ strips every `[...]`); `index-work`/`plate-gate` ignore the marker. **Where it d
   pass + two deliberate failures, built page rendered in a browser, preflight gate pass + three deliberate failures, injector skip report exit 2),
   then ALL test files deleted. Regression: old vs new page builder byte-identical on 10804, 8715, 7745, 7783, 7782; no work without
   `data/plate-figures/<idno>.tsv` is touched by any of it.
+- ⚠ **Figure SIZE (found on the first real A8 build, fixed same day):** potrace's default (1 pt per pixel) plus `max-width: 100%` blew every small figure up to the full column (~10x print). `trace-figure.py` now traces with `--resolution 267` (400 dpi / 1.5): every SVG is 1.5x the size Migne printed it. Re-trace after changing `DISPLAY_SCALE`.
 - ⚠ **Known, not caused by figures:** the two columns of a section are independent flows and drift apart over a long section (the English font is a
   hair larger: ~3 px per block, ~290 px over 85 blocks). Figures are the same height in both columns.
 

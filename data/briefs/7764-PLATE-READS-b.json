@@ -1,0 +1,71 @@
+{
+ "_note": "Stint-scoped plate-read record, A8b (stint 2 of 3) for 7764, 2026-12-02. MERGE INTO data/plate-reads.json under works.7764 (alongside -a; stint 3 writes -c). Corners read FIRST on every page. Pages 670-675 (cols 1329C-1340B) collated word by word against chunks 0003-0005, all layers in the same visit (text, foot notes, figures f95-f110, table f101). RESULT: no foot note in range; 7 TEI patches proposed (4 E11 printing, 2 digitization, 1 line-break fusion, orchestrator's call) in data/briefs/7764-PENDING-TEI-PATCHES.md; 2 figure items in data/briefs/7764-PENDING-FIGURES.md (f103 crop, f108 caption); table f101 transcribed, no [?]; no marker fired.",
+ "7764": {
+  "series": "pl",
+  "volume": 63,
+  "scan": "raw/scans/pl063/pl063.pdf (archive.org patrologiaecurs12goog); PDF page = (column + 11)/2, corners read on p670 = 1329/1330 ... p675 = 1339/1340",
+  "second_witness": "raw/scans/pl063-w2/patrologiaecurs204unkngoog.pdf, a DIFFERENT PRINTING (the TEI's copy-text); PDF page = (column + 15)/2, corners read on p672 = 1329 (worn)/1330, p673 = 1331/1332, p674 = [left corner not in frame]/1334, p675 = 1335/1336, p676 = 1337/1338, p677 = 1339/1340. Used for every differing site in 1329C-1340B that bore on the English, and for table f101 (its table is a 150-dpi grayscale insert in the PDF, extracted natively).",
+  "reads": [
+   {
+    "page": "p670",
+    "from": "1329C",
+    "to": "1330D",
+    "depth": "full",
+    "date": "2026-12-02",
+    "corners_checked": true,
+    "corners_read": "1329 / 1330",
+    "found": "Cols 1329C-1330D collated word by word (chunk 0003 p1-p8 opening). Diffs: 1330A our 'D E' vs TEI/2nd 'D F' (TEI followed, crux S2); spacing/fusion only otherwise ('qna]', 'sibiinvicem'). 1329D both printings lack 'aequales' (crux S1). Figures f95-f97 checked against traces: correct. No foot notes."
+   },
+   {
+    "page": "p671",
+    "from": "1331A",
+    "to": "1332D",
+    "depth": "full",
+    "date": "2026-12-02",
+    "corners_checked": true,
+    "corners_read": "1331 / 1332",
+    "found": "Cols 1331A-1332D collated (0003 p8-p26). 1332D 'vinciundo' (TEI/2nd p673 'vintiundo'; E11 patch filed); 1331C 'linearum' (TEI 'linaearum'; patch filed); 1331B 'oporteba' (TEI construes). Band letter C (1331C) stands beside figure f98 (no TEI anchor; not a fault). Figures f98-f100 correct. No foot notes."
+   },
+   {
+    "page": "p672",
+    "from": "1333A",
+    "to": "1334D",
+    "depth": "full",
+    "date": "2026-12-02",
+    "corners_checked": true,
+    "corners_read": "1333 / 1334",
+    "found": "Cols 1333A-1334D collated (0003 p27-0004 p6). 1333C 'in-|numerorum' at a line break (TEI 'innumerorum'; patch proposed, orchestrator's call); 1333B 'quod' (TEI 'quos', followed). Table f101 transcribed cell by cell at 600 dpi, all 100 cells and all labels, against the second printing p674: a correct 10x10 multiplication table, no [?]. Band letter 1334B falls beside the table (no TEI anchor). No foot notes."
+   },
+   {
+    "page": "p673",
+    "from": "1335A",
+    "to": "1336D",
+    "depth": "full",
+    "date": "2026-12-02",
+    "corners_checked": true,
+    "corners_read": "1335 / 133[6] (last digit worn)",
+    "found": "Cols 1335A-1336D collated (0004 p6-p10). LIBER SECUNDUS printed across the page under a rule between 1336B and 1335C (both printings; corrects stint 1's 'no head printed'). 1335A 'Multiplicans' (TEI/2nd p675 'Multipliplicans'; E11 patch); 1335C 'podismalium' (TEI 'podismal um'; patch); 1336C 'cum de elementorum' (TEI/2nd p675 'dempnentorum'; E11 patch); 1336A worn small capital read M on both printings (TEI M). Figure f102 correct. Corner 133[6] worn. No foot notes."
+   },
+   {
+    "page": "p674",
+    "from": "1337A",
+    "to": "1338D",
+    "depth": "full",
+    "date": "2026-12-02",
+    "corners_checked": true,
+    "corners_read": "1337 / 1338",
+    "found": "Cols 1337A-1338D collated (0005 p1-p15). Spelling only ('dignoscitur', 'milliaria'). Figures f103-f107 checked: f103's crop cuts the rule under 'Rectum.' (PENDING-FIGURES); the rest correct. Band letter 1337C beside figure f105 (no TEI anchor). Second printing p676 read at the corners only. No foot notes."
+   },
+   {
+    "page": "p675",
+    "from": "1339A",
+    "to": "1340B",
+    "depth": "full",
+    "date": "2026-12-02",
+    "corners_checked": true,
+    "corners_read": "1339 / 1340",
+    "found": "Cols 1339A-1340B collated (0005 p15-p20; the rest of p675 is stint 3's). 1339A our '23' vs TEI/2nd p677 '25' (600 dpi; TEI followed, crux S20); 1339B 'si movendo' vs TEI/2nd 'se' (TEI followed); 1339C 'vel 25 pedes' (TEI/2nd p677 'mataps'; E11 patch); 'cathetus' and 'hypotenusae' on ours vs TEI 'cathecus', 'hypotemisae' (English per cruces §0/§3). Figure f108 caption '?' read 25 at 600 dpi (PENDING-FIGURES); f109, f110 correct. The unkeyed foot note of our printing (stint 1 §3) seen at the foot; nothing new."
+   }
+  ]
+ }
+}

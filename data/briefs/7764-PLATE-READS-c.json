@@ -1,0 +1,81 @@
+{
+ "_note": "Stint-scoped plate-read record, A8c (stint 3 of 3) for 7764, 2026-12-02. MERGE INTO data/plate-reads.json under works.7764 (alongside -a and -b). Corners read FIRST on every page. Pages 675 (cols 1340C-D only; 1339A-1340B are stint 2's) to 681 (cols 1340C-1352C) collated word by word against chunks 0006-0008, all layers in the same visit (text, foot notes, figures f111-f137, table f137), every differing site read on the second printing. RESULT: no foot note in range; 6 TEI patches proposed (4 E11, 2 digitization) + 1 orchestrator's call (Migne's own '(sic)' at 1341C, our printing only) in data/briefs/7764-PENDING-TEI-PATCHES.md; 4 figure items in data/briefs/7764-PENDING-FIGURES.md (f112 crop, f117 caption, f118 crop+caption, f137 note); table f137 transcribed, no [?]; no marker fired. The work ends at 1352C above BOETII LIBER DE GEOMETRIA on both printings.",
+ "7764": {
+  "series": "pl",
+  "volume": 63,
+  "scan": "raw/scans/pl063/pl063.pdf (archive.org patrologiaecurs12goog); PDF page = (column + 11)/2, corners read on p675 = 1339/1340 ... p681 = 1351/1352. p681's table is a separate 150-ppi grayscale insert (pdfimages image 1, 316x464), extracted natively.",
+  "second_witness": "raw/scans/pl063-w2/patrologiaecurs204unkngoog.pdf, a DIFFERENT PRINTING (the TEI's copy-text); PDF page = (column + 15)/2, corners read on p678 = 1341/1342 (both worn), p679 = 1343/1344, p680 = 1345/1346, p681 = 1347/1348, p682 = 1349/1350, p683 = 1351/1352 (native 600-ppi JBIG2 extracted with pdfimages; no grayscale insert for the table).",
+  "reads": [
+   {
+    "page": "p675",
+    "from": "1340C",
+    "to": "1340D",
+    "depth": "full",
+    "date": "2026-12-02",
+    "corners_checked": true,
+    "corners_read": "1339 / 1340",
+    "found": "Cols 1340C-D collated (0006 p1-p4). 'catheto'/'hypotenusae' on ours vs TEI 'catheco'/'hypothemisae' (English per cruces). 1340C broken period on both (crux T1). Figures f111 correct; f112 crop clips the foot of the 4 (PENDING-FIGURES). Stint-2 unkeyed foot note seen; nothing new."
+   },
+   {
+    "page": "p676",
+    "from": "1341A",
+    "to": "1342D",
+    "depth": "full",
+    "date": "2026-12-02",
+    "corners_checked": true,
+    "corners_read": "1341 / 1342",
+    "found": "Cols 1341A-1342D collated (0006 p5-p17). Migne's own '(sic)' after 'iteritatis' at 1341C on ours only (2nd p678 none; orchestrator's call, T5). E11 patches: 1342B 'basis' (TEI/2nd 'basi'), 1342C 'Nunc' (TEI/2nd 'Num'). TEI followed (construes): 'hanc', 'cautissima', 'Hunc', '23' (ours 25), 'Idem de eodem' (ours Item), 'et aliis' (ours ex). Figures f113-f115 correct. No foot notes."
+   },
+   {
+    "page": "p677",
+    "from": "1343A",
+    "to": "1344D",
+    "depth": "full",
+    "date": "2026-12-02",
+    "corners_checked": true,
+    "corners_read": "1343 / 1344",
+    "found": "Cols 1343A-1344D collated (0006 p18-0007 p8). E11 patch 1343B 'sumptam esse' (TEI/2nd 'sumpta est'). TEI followed: 'colligeret', 'basis 20' (ours 28), 1344A '25','84','areale' (ours 23, 85, areales), 'latitudinem'. Figures: f116, f119 correct; f117 sideways numerals read 13 and 12 on both printings (tsv 9, 4); f118 crop cuts base, corners and 18, sideways numeral 14 on both printings (tsv 11) (PENDING-FIGURES). No foot notes."
+   },
+   {
+    "page": "p678",
+    "from": "1345A",
+    "to": "1346D",
+    "depth": "full",
+    "date": "2026-12-02",
+    "corners_checked": true,
+    "corners_read": "1345 / 1346",
+    "found": "Cols 1345A-1346D collated (0007 p9-p20). TEI followed: 'professio' (ours processio), head 'De rhombon' (ours De rhomboide), 'reserabimus', head 'adinveniendo' (ours adveniendo), 'quot'. Figures f120-f125 correct (f122 upper-left 40 on both printings). No foot notes."
+   },
+   {
+    "page": "p679",
+    "from": "1347A",
+    "to": "1348D",
+    "depth": "full",
+    "date": "2026-12-02",
+    "corners_checked": true,
+    "corners_read": "1347 / 1348",
+    "found": "Cols 1347A-1348D collated (0007 p21-p31). 1348D 'per se' on both printings (TEI 'per si': digitization patch). TEI followed: 'hos ... 108' (ours hoc ... 107); head 'De hennagono' (ours adds '(enneagono)'). 'octogonus 7' and '109' on both (cruces T20). Figures f126-f129 correct. No foot notes."
+   },
+   {
+    "page": "p680",
+    "from": "1349A",
+    "to": "1350D",
+    "depth": "full",
+    "date": "2026-12-02",
+    "corners_checked": true,
+    "corners_read": "1349 / 1350",
+    "found": "Cols 1349A-1350D collated (0007 p31-0008 p5). E11 patch 1350C 'haec summa' (TEI/2nd 'hoc'). TEI followed: '370' (ours 770; figure 370 both), head 'hemicyclo' (ours emicyclo), 'habeas'. Figures f130-f133 correct. No foot notes."
+   },
+   {
+    "page": "p681",
+    "from": "1351A",
+    "to": "1352C",
+    "depth": "full",
+    "date": "2026-12-02",
+    "corners_checked": true,
+    "corners_read": "1351 / 1352",
+    "found": "Cols 1351A-1352C collated (0008 p6-p14). 1352A 'esset' on both printings (TEI 'esse': digitization patch). TEI followed: '700' (ours 790), 'geometricae' (ours geometrae); head 'De minutiis rubrica.' printed only in the 2nd printing (p683). Work ends at 1352C with table f137 directly above 'BOETII LIBER DE GEOMETRIA.' (7745) on both printings. Table f137 transcribed from our 150-ppi insert, compared with 2nd p683: letters agree in all 144 cells; marks agree where legible; row 5 under F prints A (ours; 2nd a blob); no [?]. Figures f134-f136 correct. No foot notes."
+   }
+  ]
+ }
+}

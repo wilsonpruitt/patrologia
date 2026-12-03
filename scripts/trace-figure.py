@@ -22,6 +22,7 @@ from PIL import Image, ImageOps
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DPI = 400
 MARGIN = 20
+DISPLAY_SCALE = 1.5   # SVG drawn at 1.5x the size Migne printed it
 
 
 def die(msg):
@@ -95,8 +96,12 @@ def trace(row, scan, thr, outdir):
         bw.save(pbm)
         os.makedirs(outdir, exist_ok=True)
         out = os.path.join(outdir, f"{row['id']}.svg")
+        # SIZE: potrace's default writes one point per pixel, i.e. ~5.5x the printed size for a 400-dpi crop, and
+        # `max-width: 100%` then blows every small figure up to the full column (a two-line figure 3/4 inch high on the
+        # page rendered ~10x; caught in the first built A8 page, 2026-12-02). --resolution 267 = 400 dpi / 1.5, so the
+        # SVG's width/height are 1.5x the PRINTED size: figure letters come out about the height of the body text.
         subprocess.run(['potrace', '-s', '--turdsize', '8', '--alphamax', '1.0', '--opttolerance', '0.4',
-                        '-o', out, pbm], check=True)
+                        '--resolution', str(round(DPI / DISPLAY_SCALE)), '-o', out, pbm], check=True)
     return out, bw.size
 
 
