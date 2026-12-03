@@ -1,0 +1,48 @@
+{
+  "workIdno": 2793,
+  "textIdno": 7786,
+  "title": "De praedicatione trium personarum",
+  "authors": [
+    "Boetius"
+  ],
+  "series": "pl",
+  "volume": 64,
+  "colFirst": "1299D",
+  "colLast": "1302C",
+  "sourceWords": 540,
+  "sourceNotes": 0,
+  "sourcePbMarks": 8,
+  "chunkCount": 1,
+  "chunks": [
+    {
+      "workIdno": 2793,
+      "textIdno": 7786,
+      "work": "De praedicatione trium personarum",
+      "authors": [
+        "Boetius"
+      ],
+      "series": "pl",
+      "volume": 64,
+      "chunk": 0,
+      "chunkCount": 1,
+      "colContext": "1299D",
+      "colFirst": "1299D",
+      "colLast": "1302C",
+      "heads": [
+        "De praedicatione trium personarum"
+      ],
+      "words": 541,
+      "noteCount": 0,
+      "incipit": "Quaero an Pater et Filius ac Spiritus sanctus"
+    }
+  ],
+  "plateNotes": {
+    "source": "data/plate-notes/7786.tsv",
+    "rows": 2,
+    "injected": 2,
+    "trimmedAnchor": 0,
+    "headAnchored": 0,
+    "skipped": 0,
+    "sequenceOk": true
+  }
+}

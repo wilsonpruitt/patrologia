@@ -1,0 +1,32 @@
+{
+ "_note": "Stint-scoped plate-read record, stint B-3 (first of two) for 7785 De persona et naturis duabus / Contra Eutychen, 2026-12-02. MERGE INTO data/plate-reads.json under works.7785. Every page of the work (pp. 686-694 of our copy) opened at the plate, corners read first: the whole work read for foot notes, note keys and Greek; cols 1338C-1347C (chunks 0000-0002, pp. 686-691) COLLATED WORD BY WORD against src/latin/7785/0000-0002 (depth full); cols 1347D-1354D (pp. 691-694) read for notes, keys, Greek and bounds only (depth read; the B-4 stint collates them). Second printing patrologiaecurs12unkngoog pp. 662-666 used for every Greek word and for the doubtful sorts of the notes. Result: 3 letter-keyed foot notes recovered (data/plate-notes/7785.tsv), all placed; 2 TEI punctuation patches (Greek stops) in data/tei-patches/7785.json; no [sic:]/[var:]/[d:]/[cj:] fired.",
+ "7785": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf (archive.org patrologiaecurs16goog)",
+  "page_map": "PDF page = (column + 35)/2, confirmed this stint on the printed corners of every page 686-694 (p686 = 1337/[1]338 ... p694 = 1353/1354)",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf; PDF page = (column - 13)/2 at these columns, corners read on pp. 664 (1341/1342), 665 (1343/1344), 666 (1345/1346); pp. 662-663 used for the first note. A different setting (line breaks differ); the Greek agrees letter for letter with ours except the accents noted in src/english/7785/cruces.md.",
+  "reads": [
+   {"page": "p686", "from": "1338C", "to": "1338C", "depth": "full", "date": "2026-12-02", "corners_checked": true, "corners_read": "1337 / [1]338",
+    "found": "Tail of Confessio fidei (7779) above; then the title block 'AN. MANL. SEV. BOETII / LIBER DE PERSONA ET DUABUS NATURIS / CONTRA EUTYCHEN ET NESTORIUM, / AD JOANNEM DIACONUM ECCLESIÆ ROMANÆ.' under a rule, head 'PROŒMIUM.', and the first lines of the work in both columns (to 'Christum'), collated: agree with our Latin. Raised letter a after 'legeretur'; its note ('Næ quod non est somniat Martianus Rota...') at the page foot under both columns, continuing over the whole foot of p687, recovered."},
+   {"page": "p687", "from": "1339A", "to": "1340B", "depth": "full", "date": "2026-12-02", "corners_checked": true, "corners_read": "1339 / 1340",
+    "found": "Both columns collated word by word: agree with our Latin. Raised letter a before 'Assederam' (1339A); its note ('Symmacho nimirum socero suo...') at the foot of the right column after the end of the p686 note; recovered."},
+   {"page": "p688", "from": "1341A", "to": "1342D", "depth": "full", "date": "2026-12-02", "corners_checked": true, "corners_read": "1341 / 1342",
+    "found": "Both columns collated word by word: agree with our Latin. Raised letter a before 'Deus et materia' (1341B); its note ('Ita omnes libri vett. mss., non Deus et natura...', with Greek from John, Paul, Plato, Zeno, Plato's Timaeus, Aristotle) under both columns; recovered, Greek read at 600 dpi and checked against the second printing p664."},
+   {"page": "p689", "from": "1343A", "to": "1344D", "depth": "full", "date": "2026-12-02", "corners_checked": true, "corners_read": "134[3, worn] / 1344",
+    "found": "Both columns collated word by word, every Greek word at 600 dpi on both printings (second printing p665): agree with our Latin except the stop after 'ὑφίστανται', a spaced Latin colon on both printings where the TEI has '·' (patched). No foot apparatus."},
+   {"page": "p690", "from": "1345A", "to": "1346D", "depth": "full", "date": "2026-12-02", "corners_checked": true, "corners_read": "1[3]45 (worn) / 1346",
+    "found": "Both columns collated word by word, Greek at 600 dpi on both printings (second printing p666): agree with our Latin except the stop after 'οὐσιώσεις' (colon on both printings, '·' in the TEI; patched). 'οὐσίῶσθαι' (1345B) is printed with the stray acute in our copy as in the TEI; the second printing prints 'οὐσιῶσθαι' (printing difference, not patched). No foot apparatus."},
+   {"page": "p691", "from": "1347A", "to": "1347C", "depth": "full", "date": "2026-12-02", "corners_checked": true, "corners_read": "1347 / 1348",
+    "found": "Left column to the end of CAPUT IV ('sufficiat.') collated word by word: agrees with our Latin. Rest of the page (CAPUT V, 1347C-1348D) read for notes and keys only: no foot apparatus."},
+   {"page": "p691", "from": "1347D", "to": "1348D", "depth": "read", "date": "2026-12-02", "corners_checked": true, "corners_read": "1347 / 1348",
+    "found": "Read for foot notes, keys and Greek only (not collated; B-4's range): no foot apparatus, no Greek."},
+   {"page": "p692", "from": "1349A", "to": "1350D", "depth": "read", "date": "2026-12-02", "corners_checked": true, "corners_read": "1349 / 1350",
+    "found": "Read for foot notes, keys and Greek only: none. CAPUT VI begins in the left column."},
+   {"page": "p693", "from": "1351A", "to": "1352D", "depth": "read", "date": "2026-12-02", "corners_checked": true, "corners_read": "1351 / 1:52 (worn 3)",
+    "found": "Read for foot notes, keys and Greek only: none. CAPUT VII begins in the left column. Running head 'AN. MANL. SEV. BOETII LIB. DE PERSON. ET DUAB. NATURIS.'"},
+   {"page": "p694", "from": "1353A", "to": "1354D", "depth": "read", "date": "2026-12-02", "corners_checked": true, "corners_read": "1353 / 1354",
+    "found": "Read for foot notes, keys and Greek only: none. CAPUT VIII at the head of the left column; the work ends at 1354D '...omnium bonorum causa perscribit.' Under a rule follows 'GILBERTI PORRETÆ COMMENTARIA / IN LIBRUM DE DUABUS NATURIS ET UNA PERSONA CHRISTI.' (not ours; running head already Gilbert's: 'IN LIB. DE DUAB. NATUR. ET UNA PERSONA CHRISTI COMMENT.'). Signature 'PATROL. LXIV. 43' at the foot. Boethius's text is printed whole, not as lemmata."}
+  ]
+ }
+}

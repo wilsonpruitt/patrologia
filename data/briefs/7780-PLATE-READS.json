@@ -1,0 +1,63 @@
+{
+ "_note": "Stint-scoped plate-read record, single B-2 stint for 7780 (De Trinitate, Opuscula sacra I; plate title QUOMODO TRINITAS UNUS DEUS AC NON TRES DII), 2026-12-02. MERGE INTO data/plate-reads.json under works.7780. Pages 641-645 of our copy rendered at 300 dpi (600 dpi for the Greek, the note key and doubtful sorts), corners read FIRST, every column read in strips and COLLATED WORD BY WORD against src/latin/7780/, full-width foot read. Second printing patrologiaecurs12unkngoog pp. 617-621 used for the note and every doubtful sort. Result: one letter-keyed foot note recovered (data/plate-notes/7780.tsv); seven TEI patches (data/tei-patches/7780.json); two [cj:] fired (1249A ne, 1251C differentia); no [sic:]/[var:]/[d:].",
+ "7780": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf (archive.org patrologiaecurs16goog)",
+  "page_map": "PDF page = (column + 35)/2 for cols 1247-1256, confirmed this stint on the printed corners of every page (p641 = 1247/1248; p642 = 1249/1250; p643 = 1251/1252; p644 = 1253/1254; p645 = 1255/1256, the 6 blotted). Already (col + 35)/2 at p636 = 1237/1238 (calibration render, not a read of this work).",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf; PDF page = (column - 13)/2, calibrated this stint on the printed corners (p617 = 1247/1248, p618 = 1249/1250, p619 = 1251/1252, p620 = 1253/1254, p621 = 1255/1256). A different setting: line breaks differ, the foot note keyed (a), dedication line without MEMM.",
+  "reads": [
+   {
+    "page": "p641",
+    "from": "1247",
+    "to": "1248",
+    "depth": "full",
+    "date": "2026-12-02",
+    "corners_checked": true,
+    "corners_read": "1247 / 1248",
+    "found": "Upper two thirds: OPERUM PARS SECUNDA. OPERA THEOLOGICA. IN LIBROS SEQUENTES MONITUM (italic, 'Libros quaestionum Anitii ...', not in our TEI, not ours). Then the title block QUOMODO TRINITAS UNUS DEUS / AC NON TRES DII. / [raised key] AD Q. AUR. MEMM. SYMMACHUM V. C. ET ILLUSTRISSIMUM EXCONSULEM ORD. / ATQUE PATRICIUM SOCERUM SUUM. (not in our TEI), head PROOEMIUM., and the work's first lines in two columns (Investigatam ... Qua | in re ... spe-), collated word by word: agree with our Latin. Foot: one note under both columns keyed to the dedication line, 'Titulum hunc integrum ex bibl. Regiae vetustiori et ex S. Victoris optimae fidei codd. descripsimus et praefiximus, qui ex omnibus scripturam hanc soli retinuerant.' (worn on our copy, every word clean on w2 p617), recovered to data/plate-notes/7780.tsv."
+   },
+   {
+    "page": "p642",
+    "from": "1249A",
+    "to": "1250D",
+    "depth": "full",
+    "date": "2026-12-02",
+    "corners_checked": true,
+    "corners_read": "1249 / 1250",
+    "found": "Running head DE TRINITATE LIBER. Both columns collated word by word: agree with our Latin. Greek read at 600 dpi and against w2 p618: ἀνεπεξαίρετος, (1250A) and κατὰ τὴν ὕλην (1250B) as in our TEI. 1249A 'Sed ne tantum a nobis quaeri oportet' printed so on both printings ([cj:] fired). No foot apparatus."
+   },
+   {
+    "page": "p643",
+    "from": "1251A",
+    "to": "1252D",
+    "depth": "full",
+    "date": "2026-12-02",
+    "corners_checked": true,
+    "corners_read": "1251 / 1252",
+    "found": "Both columns collated word by word. 1251C our copy 'numera io' (blank for t; TEI copied the gap), w2 p619 'numeratio': patched (E11). 1251C 'Catholicis vero in differentia constituentibus' printed so on both printings ([cj:] fired, read indifferentia). 1252B 'divise quidem in / caeteris' across a line break on both printings, TEI fused 'incaeteris': patched. Otherwise agree. No foot apparatus."
+   },
+   {
+    "page": "p644",
+    "from": "1253A",
+    "to": "1254D",
+    "depth": "full",
+    "date": "2026-12-02",
+    "corners_checked": true,
+    "corners_read": "1253 / 1254",
+    "found": "Running head DE TRINITATE LIBER. Both columns collated word by word. 1253D our copy 'qu’' (worn), w2 p620 'qui', TEI 'quo': patched. 1254A our copy 'comparati ne' (blank for o), w2 'comparatione': patched (E11). 1254B 'me accedente fit dexter' without comma on both printings, TEI supplied one: patched. 1254D our copy 'referri' (600 dpi, worn r), w2 'referri', TEI 'referii': patched. Otherwise agree. No foot apparatus."
+   },
+   {
+    "page": "p645",
+    "from": "1255A",
+    "to": "1256A",
+    "depth": "full",
+    "date": "2026-12-02",
+    "corners_checked": true,
+    "corners_read": "1255 / 1256 (6 blotted; w2 p621 prints 1256)",
+    "found": "Running head IN LIBRUM DE TRINITATE. Top third: the end of De Trinitate in two columns (1255A 'secundum se dicitur praedicationis ...' to 1256A 'vota supplebunt.'), collated word by word. 1256A both printings 'Sed de proposita', TEI 'Se de': patched. 1256A our copy 'st?iu?t' (two letters worn, illegible at 600 dpi), w2 'statuet', TEI 'statuit': TEI construes, left (E11), crux. 1256A our copy 'humani as' (worn t), w2 and TEI 'humanitas'. Below a full-width rule: GILBERTI PORRETAE COMMENTARIA / IN LIBRUM DE TRINITATE, Gilbert's commentary beginning 'Omnium quae rebus percipiendis suppeditant rationum ...' in two columns to the foot: not ours, not read for notes. No foot apparatus on the page."
+   }
+  ],
+  "bounds_check": "The work begins mid-page on p641 under the MONITUM and its title block, and ends at the top of col 1256A on p645, followed on the same page by Gilbert of Poitiers' commentary (printed whole after the text, not as lemmata). p646 not opened."
+ }
+}

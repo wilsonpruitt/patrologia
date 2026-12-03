@@ -1,0 +1,33 @@
+{
+ "_note": "Stint-scoped plate-read record, single B-1 stint for 7791 (Quomodo substantiae bonae sint / De hebdomadibus), 2026-12-02. MERGE INTO data/plate-reads.json under works.7791. Pages 673-674 of our copy at 300 dpi (600 dpi on doubtful sorts), corners read FIRST, both columns read in strips and COLLATED WORD BY WORD against src/latin/7791/0000.md, full-width foot read. p672 viewed only for the bounds. Second witness p649 used for the note and two sorts. Result: our TEI agrees with the plate everywhere; one letter-keyed foot note recovered; no TEI patch; no [sic:]/[var:]/[d:]/[cj:] fired. The axioms are running prose on the plate, not a list.",
+ "7791": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf (archive.org patrologiaecurs16goog)",
+  "page_map": "PDF page = (column + 35)/2, confirmed this stint on the printed corners (p672 = 1309/1310 bounds only; p673 = 1311/131[2, last digit worn]; p674 = 1313/1314)",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf; PDF page = (column - 13)/2, re-calibrated this stint on the printed corners (p649 = 1311/1312). A different setting from 1312A on (line breaks differ; own faults, e.g. 'nullo moda sunt'); note keyed (a).",
+  "reads": [
+   {
+    "page": "p673",
+    "from": "1311A",
+    "to": "1312D",
+    "depth": "full",
+    "date": "2026-12-02",
+    "corners_checked": true,
+    "corners_read": "1311 / 131[2, last digit worn; p649 prints 1312]",
+    "found": "Work opens at the top under its full-width title QUOMODO SUBSTANTIAE IN EO QUOD SINT, BONAE SINT, / CUM NON SINT SUBSTANTIALIA BONA, LIBER, / AD JOANNEM DIACONUM ECCLESIAE ROMANAE. Both columns collated word by word: agree with our Latin. Axioms set as running prose; paragraph breaks at Omne quod est, Quaestio vero, Huic quaestioni as in the TEI. Our copy 'sun[t] ;' at 1312A (t lost; p649 'sunt'), and a full point after 'album non est' at 1312A (comma on p649 and in the TEI): copy defects, no marker. Foot: note a keyed after 'Postulas ut,' (Nimirum partiturus erat ... per hebdomadas ...), recovered to data/plate-notes/7791.tsv."
+   },
+   {
+    "page": "p674",
+    "from": "1313A",
+    "to": "1314C",
+    "depth": "full",
+    "date": "2026-12-02",
+    "corners_checked": true,
+    "corners_read": "1313 / 1314",
+    "found": "Both columns collated word by word to the end of the work at 1314C 'omnia vero bona.': agree with our Latin. Then a rule, the title GILBERTI PORRETAE COMMENTARIA / IN LIBRUM QUOMODO SUBSTANTIAE BONAE SINT and Gilbert's commentary to the foot (not ours). No foot note belonging to Boethius."
+   }
+  ],
+  "bounds_check": "p672 (corners 1309 / 1310) viewed only for the bounds: Gilbert of Poitiers' commentary on De praedicatione trium personarum, ending at the foot of 1310. Not a read of 7791."
+ }
+}

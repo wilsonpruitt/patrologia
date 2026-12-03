@@ -1696,6 +1696,42 @@
    "columns": "1307A-1352C (whole work)",
    "method": "Every plate page of the work read in full, 2026-12-02, by the A8a stint (stint 1 of 3): raw/scans/pl063/pl063.pdf (archive.org patrologiaecurs12goog), PDF page = (column + 11)/2, corners read FIRST on all 23 pages (p659 = 1307/1308 ... p681 = 1351/1352; p666's left corner prints '321' and p669's right '132', worn), rendered at 400 dpi, full page width, the foot strips of all 23 pages also checked side by side. Second printing raw/scans/pl063-w2/patrologiaecurs204unkngoog.pdf (PDF page = (column + 15)/2 for these columns, corners read at p661 = 1307/1308 and on every second-printing page viewed, p662-p673 and p676-p683) checked for the notes found.",
    "result": "Letter layer on p660: keys a and b (1309B, 1309C), Migne's prose on the triangle species, the same on the second printing (p662); injected as [cn: a | ...], [cn: b | ...]. One UNKEYED full-width note on p675 (cols 1339/1340), 'Pro hypotenusa, hic et infra ubique criptum erat hypothemisa ...', printed in OUR SCAN ONLY (the second printing p677 and the TEI have hypothemisa and no note): recorded in data/plate-notes/7764.tsv with anchor_in_our_latin = no, deliberately not injected (injector: 2 injected, 1 skipped). Every other page a checked zero. Figures are a separate plate layer: data/plate-figures/7764.tsv (137 rows)."
+  },
+  {
+   "idno": "7780",
+   "series": "pl",
+   "volume": 64,
+   "tier": 3,
+   "coverage": "full",
+   "notes_recovered": 1,
+   "notes_placed": 1
+  },
+  {
+   "idno": "7786",
+   "series": "pl",
+   "volume": 64,
+   "tier": 3,
+   "coverage": "full",
+   "notes_recovered": 2,
+   "notes_placed": 2
+  },
+  {
+   "idno": "7791",
+   "series": "pl",
+   "volume": 64,
+   "tier": 3,
+   "coverage": "full",
+   "notes_recovered": 1,
+   "notes_placed": 1
+  },
+  {
+   "idno": "7785",
+   "series": "pl",
+   "volume": 64,
+   "tier": 3,
+   "coverage": "full",
+   "notes_recovered": 3,
+   "notes_placed": 3
   }
  ],
  "fields": {

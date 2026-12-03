@@ -22013,6 +22013,274 @@
     }
    ]
   },
+  "7780": {
+   "series": "pl",
+   "volume": 64,
+   "scan": "raw/scans/pl064/pl064.pdf (archive.org patrologiaecurs16goog)",
+   "page_map": "PDF page = (column + 35)/2 for cols 1247-1256, confirmed this stint on the printed corners of every page (p641 = 1247/1248; p642 = 1249/1250; p643 = 1251/1252; p644 = 1253/1254; p645 = 1255/1256, the 6 blotted). Already (col + 35)/2 at p636 = 1237/1238 (calibration render, not a read of this work).",
+   "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf; PDF page = (column - 13)/2, calibrated this stint on the printed corners (p617 = 1247/1248, p618 = 1249/1250, p619 = 1251/1252, p620 = 1253/1254, p621 = 1255/1256). A different setting: line breaks differ, the foot note keyed (a), dedication line without MEMM.",
+   "bounds_check": "The work begins mid-page on p641 under the MONITUM and its title block, and ends at the top of col 1256A on p645, followed on the same page by Gilbert of Poitiers' commentary (printed whole after the text, not as lemmata). p646 not opened.",
+   "reads": [
+    {
+     "page": "p641",
+     "from": "1247A",
+     "to": "1248D",
+     "depth": "full",
+     "date": "2026-12-02",
+     "corners_checked": true,
+     "corners_read": "1247 / 1248",
+     "found": "Upper two thirds: OPERUM PARS SECUNDA. OPERA THEOLOGICA. IN LIBROS SEQUENTES MONITUM (italic, 'Libros quaestionum Anitii ...', not in our TEI, not ours). Then the title block QUOMODO TRINITAS UNUS DEUS / AC NON TRES DII. / [raised key] AD Q. AUR. MEMM. SYMMACHUM V. C. ET ILLUSTRISSIMUM EXCONSULEM ORD. / ATQUE PATRICIUM SOCERUM SUUM. (not in our TEI), head PROOEMIUM., and the work's first lines in two columns (Investigatam ... Qua | in re ... spe-), collated word by word: agree with our Latin. Foot: one note under both columns keyed to the dedication line, 'Titulum hunc integrum ex bibl. Regiae vetustiori et ex S. Victoris optimae fidei codd. descripsimus et praefiximus, qui ex omnibus scripturam hanc soli retinuerant.' (worn on our copy, every word clean on w2 p617), recovered to data/plate-notes/7780.tsv."
+    },
+    {
+     "page": "p642",
+     "from": "1249A",
+     "to": "1250D",
+     "depth": "full",
+     "date": "2026-12-02",
+     "corners_checked": true,
+     "corners_read": "1249 / 1250",
+     "found": "Running head DE TRINITATE LIBER. Both columns collated word by word: agree with our Latin. Greek read at 600 dpi and against w2 p618: ἀνεπεξαίρετος, (1250A) and κατὰ τὴν ὕλην (1250B) as in our TEI. 1249A 'Sed ne tantum a nobis quaeri oportet' printed so on both printings ([cj:] fired). No foot apparatus."
+    },
+    {
+     "page": "p643",
+     "from": "1251A",
+     "to": "1252D",
+     "depth": "full",
+     "date": "2026-12-02",
+     "corners_checked": true,
+     "corners_read": "1251 / 1252",
+     "found": "Both columns collated word by word. 1251C our copy 'numera io' (blank for t; TEI copied the gap), w2 p619 'numeratio': patched (E11). 1251C 'Catholicis vero in differentia constituentibus' printed so on both printings ([cj:] fired, read indifferentia). 1252B 'divise quidem in / caeteris' across a line break on both printings, TEI fused 'incaeteris': patched. Otherwise agree. No foot apparatus."
+    },
+    {
+     "page": "p644",
+     "from": "1253A",
+     "to": "1254D",
+     "depth": "full",
+     "date": "2026-12-02",
+     "corners_checked": true,
+     "corners_read": "1253 / 1254",
+     "found": "Running head DE TRINITATE LIBER. Both columns collated word by word. 1253D our copy 'qu’' (worn), w2 p620 'qui', TEI 'quo': patched. 1254A our copy 'comparati ne' (blank for o), w2 'comparatione': patched (E11). 1254B 'me accedente fit dexter' without comma on both printings, TEI supplied one: patched. 1254D our copy 'referri' (600 dpi, worn r), w2 'referri', TEI 'referii': patched. Otherwise agree. No foot apparatus."
+    },
+    {
+     "page": "p645",
+     "from": "1255A",
+     "to": "1256A",
+     "depth": "full",
+     "date": "2026-12-02",
+     "corners_checked": true,
+     "corners_read": "1255 / 1256 (6 blotted; w2 p621 prints 1256)",
+     "found": "Running head IN LIBRUM DE TRINITATE. Top third: the end of De Trinitate in two columns (1255A 'secundum se dicitur praedicationis ...' to 1256A 'vota supplebunt.'), collated word by word. 1256A both printings 'Sed de proposita', TEI 'Se de': patched. 1256A our copy 'st?iu?t' (two letters worn, illegible at 600 dpi), w2 'statuet', TEI 'statuit': TEI construes, left (E11), crux. 1256A our copy 'humani as' (worn t), w2 and TEI 'humanitas'. Below a full-width rule: GILBERTI PORRETAE COMMENTARIA / IN LIBRUM DE TRINITATE, Gilbert's commentary beginning 'Omnium quae rebus percipiendis suppeditant rationum ...' in two columns to the foot: not ours, not read for notes. No foot apparatus on the page."
+    }
+   ]
+  },
+  "7785": {
+   "series": "pl",
+   "volume": 64,
+   "scan": "raw/scans/pl064/pl064.pdf (archive.org patrologiaecurs16goog)",
+   "page_map": "PDF page = (column + 35)/2, confirmed this stint on the printed corners of every page 686-694 (p686 = 1337/[1]338 ... p694 = 1353/1354)",
+   "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf; PDF page = (column - 13)/2 at these columns, corners read on pp. 664 (1341/1342), 665 (1343/1344), 666 (1345/1346); pp. 662-663 used for the first note. A different setting (line breaks differ); the Greek agrees letter for letter with ours except the accents noted in src/english/7785/cruces.md.",
+   "reads": [
+    {
+     "page": "p686",
+     "from": "1338C",
+     "to": "1338C",
+     "depth": "full",
+     "date": "2026-12-02",
+     "corners_checked": true,
+     "corners_read": "1337 / [1]338",
+     "found": "Tail of Confessio fidei (7779) above; then the title block 'AN. MANL. SEV. BOETII / LIBER DE PERSONA ET DUABUS NATURIS / CONTRA EUTYCHEN ET NESTORIUM, / AD JOANNEM DIACONUM ECCLESIÆ ROMANÆ.' under a rule, head 'PROŒMIUM.', and the first lines of the work in both columns (to 'Christum'), collated: agree with our Latin. Raised letter a after 'legeretur'; its note ('Næ quod non est somniat Martianus Rota...') at the page foot under both columns, continuing over the whole foot of p687, recovered."
+    },
+    {
+     "page": "p687",
+     "from": "1339A",
+     "to": "1340B",
+     "depth": "full",
+     "date": "2026-12-02",
+     "corners_checked": true,
+     "corners_read": "1339 / 1340",
+     "found": "Both columns collated word by word: agree with our Latin. Raised letter a before 'Assederam' (1339A); its note ('Symmacho nimirum socero suo...') at the foot of the right column after the end of the p686 note; recovered."
+    },
+    {
+     "page": "p688",
+     "from": "1341A",
+     "to": "1342D",
+     "depth": "full",
+     "date": "2026-12-02",
+     "corners_checked": true,
+     "corners_read": "1341 / 1342",
+     "found": "Both columns collated word by word: agree with our Latin. Raised letter a before 'Deus et materia' (1341B); its note ('Ita omnes libri vett. mss., non Deus et natura...', with Greek from John, Paul, Plato, Zeno, Plato's Timaeus, Aristotle) under both columns; recovered, Greek read at 600 dpi and checked against the second printing p664."
+    },
+    {
+     "page": "p689",
+     "from": "1343A",
+     "to": "1344D",
+     "depth": "full",
+     "date": "2026-12-02",
+     "corners_checked": true,
+     "corners_read": "134[3, worn] / 1344",
+     "found": "Both columns collated word by word, every Greek word at 600 dpi on both printings (second printing p665): agree with our Latin except the stop after 'ὑφίστανται', a spaced Latin colon on both printings where the TEI has '·' (patched). No foot apparatus."
+    },
+    {
+     "page": "p690",
+     "from": "1345A",
+     "to": "1346D",
+     "depth": "full",
+     "date": "2026-12-02",
+     "corners_checked": true,
+     "corners_read": "1[3]45 (worn) / 1346",
+     "found": "Both columns collated word by word, Greek at 600 dpi on both printings (second printing p666): agree with our Latin except the stop after 'οὐσιώσεις' (colon on both printings, '·' in the TEI; patched). 'οὐσίῶσθαι' (1345B) is printed with the stray acute in our copy as in the TEI; the second printing prints 'οὐσιῶσθαι' (printing difference, not patched). No foot apparatus."
+    },
+    {
+     "page": "p691",
+     "from": "1347A",
+     "to": "1347C",
+     "depth": "full",
+     "date": "2026-12-02",
+     "corners_checked": true,
+     "corners_read": "1347 / 1348",
+     "found": "Left column to the end of CAPUT IV ('sufficiat.') collated word by word: agrees with our Latin. Rest of the page (CAPUT V, 1347C-1348D) read for notes and keys only: no foot apparatus."
+    },
+    {
+     "page": "p691",
+     "from": "1347D",
+     "to": "1348D",
+     "depth": "read",
+     "date": "2026-12-02",
+     "corners_checked": true,
+     "corners_read": "1347 / 1348",
+     "found": "Read for foot notes, keys and Greek only (not collated; B-4's range): no foot apparatus, no Greek."
+    },
+    {
+     "page": "p692",
+     "from": "1349A",
+     "to": "1350D",
+     "depth": "read",
+     "date": "2026-12-02",
+     "corners_checked": true,
+     "corners_read": "1349 / 1350",
+     "found": "Read for foot notes, keys and Greek only: none. CAPUT VI begins in the left column."
+    },
+    {
+     "page": "p693",
+     "from": "1351A",
+     "to": "1352D",
+     "depth": "read",
+     "date": "2026-12-02",
+     "corners_checked": true,
+     "corners_read": "1351 / 1:52 (worn 3)",
+     "found": "Read for foot notes, keys and Greek only: none. CAPUT VII begins in the left column. Running head 'AN. MANL. SEV. BOETII LIB. DE PERSON. ET DUAB. NATURIS.'"
+    },
+    {
+     "page": "p694",
+     "from": "1353A",
+     "to": "1354D",
+     "depth": "read",
+     "date": "2026-12-02",
+     "corners_checked": true,
+     "corners_read": "1353 / 1354",
+     "found": "Read for foot notes, keys and Greek only: none. CAPUT VIII at the head of the left column; the work ends at 1354D '...omnium bonorum causa perscribit.' Under a rule follows 'GILBERTI PORRETÆ COMMENTARIA / IN LIBRUM DE DUABUS NATURIS ET UNA PERSONA CHRISTI.' (not ours; running head already Gilbert's: 'IN LIB. DE DUAB. NATUR. ET UNA PERSONA CHRISTI COMMENT.'). Signature 'PATROL. LXIV. 43' at the foot. Boethius's text is printed whole, not as lemmata."
+    },
+    {
+     "page": "p691",
+     "from": "1347C",
+     "to": "1348D",
+     "depth": "full",
+     "date": "2026-12-02",
+     "corners_checked": true,
+     "corners_read": "1347 / 1348",
+     "found": "CAPUT V (head and text from 'Transeundum', left column) and the whole right column collated word by word: agree with our Latin. 1347D 'sacrilege confitetur duas esse naturas' printed so (also second printing p667): [cj:]. 1348C 'quem vestita divinitas est' printed so (also p667). Second printing p667 prints 'caro illo qua' where ours and the TEI have 'caro illa qua' (printing difference, ours construes). No foot apparatus."
+    },
+    {
+     "page": "p692",
+     "from": "1349A",
+     "to": "1350D",
+     "depth": "full",
+     "date": "2026-12-02",
+     "corners_checked": true,
+     "corners_read": "1349 / 1350",
+     "found": "Both columns collated word by word (CAPUT VI head and text): agree with our Latin except 1350B 'materiæ fundamento' (TEI 'materia'; second printing p668 also 'materiæ'): pending TEI patch. 1350D 'Ex utrisque vero hujusmodi constare non poterit' printed so (also p668): [cj:]. 1350A 'immista' on both printings. No foot apparatus."
+    },
+    {
+     "page": "p693",
+     "from": "1351A",
+     "to": "1352D",
+     "depth": "full",
+     "date": "2026-12-02",
+     "corners_checked": true,
+     "corners_read": "1351 / 1:52 (worn 3)",
+     "found": "Both columns collated word by word (end of CAPUT VI, CAPUT VII): agree with our Latin. No foot apparatus."
+    },
+    {
+     "page": "p694",
+     "from": "1353A",
+     "to": "1354D",
+     "depth": "full",
+     "date": "2026-12-02",
+     "corners_checked": true,
+     "corners_read": "1353 / 1354",
+     "found": "Both columns of Boethius collated word by word (CAPUT VIII to '...omnium bonorum causa perscribit.' at 1354D): agree with our Latin. Under a rule, 'GILBERTI PORRETÆ COMMENTARIA / IN LIBRUM DE DUABUS NATURIS ET UNA PERSONA CHRISTI.' begins (not ours); signature 'PATROL. LXIV.' and '43' at the foot. No foot apparatus to the work."
+    }
+   ]
+  },
+  "7786": {
+   "series": "pl",
+   "volume": 64,
+   "scan": "raw/scans/pl064/pl064.pdf (archive.org patrologiaecurs16goog)",
+   "page_map": "PDF page = (column + 35)/2, confirmed this stint on the printed corners (p667 = 1299/1300; p668 = 1301/[1]302)",
+   "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf; PDF page = (column - 13)/2, re-calibrated this stint on the printed corners (p643 = 1299/[1]300, p644 = 1301/1302). A different fount; same line breaks as ours in Boethius's text on p644, its own faults (subtantia, occurit, dubitraverit, ulo); notes keyed (a).",
+   "reads": [
+    {
+     "page": "p667",
+     "from": "1299D",
+     "to": "1300D",
+     "depth": "full",
+     "date": "2026-12-02",
+     "corners_checked": true,
+     "corners_read": "1299 / 1300",
+     "found": "Gilbert of Poitiers' commentary (running head IN LIBRUM DE PRAEDIC. TRIUM PERSONARUM) fills the page down to the full-width title AN. MANL. SEV. BOETII / UTRUM PATER ET FILIUS AC SPIRITUS SANCTUS / DE DIVINITATE SUBSTANTIALITER PRAEDICENTUR LIBER, / AD S. JOANNEM DIACONUM ECCLESIAE ROMANAE (raised a). Boethius's first three lines in each column (1299D, 1300D) collated: agree with our Latin. Foot: note a (on John the Deacon) begins under both columns and runs on to p668; recovered to data/plate-notes/7786.tsv (our copy worn at d.aconum, Theode[r]ici, o[b]iter; clean on p643). Gilbert's text above is not ours and was not read for collation."
+    },
+    {
+     "page": "p668",
+     "from": "1301A",
+     "to": "1302C",
+     "depth": "full",
+     "date": "2026-12-02",
+     "corners_checked": true,
+     "corners_read": "1301 / [1]302",
+     "found": "Boethius's text whole in both columns, collated word by word. Divergences from the TEI: 1301A plate 'dicitur :' (TEI semicolon; p644 also colon) -> TEI patch; 1301B plate 'Lonitate' (TEI 'bonitate'; p644 also 'Lonitate', different fount) -> TEI patch + [sic: *Lonitate*]; 1301B plate 'mani-/festum' (TEI 'manisfestum'; p644 same as plate) -> TEI patch. Everything else agrees. Foot: tail of note a, then note a keyed before 'Ita' at 1301B (Gilbert's error at Reims 1148, Bernard Serm. 80 in Cant., Fulgentius), recovered; our copy 'unius De:' last letter worn (read Dei; p644 omits the phrase by eye-skip). Below the notes: title GILBERTI PORRETAE COMMENTARIA IN LIBRUM DE PRAEDICATIONE TRIUM PERSONARUM and Gilbert's commentary, not ours."
+    }
+   ]
+  },
+  "7791": {
+   "series": "pl",
+   "volume": 64,
+   "scan": "raw/scans/pl064/pl064.pdf (archive.org patrologiaecurs16goog)",
+   "page_map": "PDF page = (column + 35)/2, confirmed this stint on the printed corners (p672 = 1309/1310 bounds only; p673 = 1311/131[2, last digit worn]; p674 = 1313/1314)",
+   "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf; PDF page = (column - 13)/2, re-calibrated this stint on the printed corners (p649 = 1311/1312). A different setting from 1312A on (line breaks differ; own faults, e.g. 'nullo moda sunt'); note keyed (a).",
+   "bounds_check": "p672 (corners 1309 / 1310) viewed only for the bounds: Gilbert of Poitiers' commentary on De praedicatione trium personarum, ending at the foot of 1310. Not a read of 7791.",
+   "reads": [
+    {
+     "page": "p673",
+     "from": "1311A",
+     "to": "1312D",
+     "depth": "full",
+     "date": "2026-12-02",
+     "corners_checked": true,
+     "corners_read": "1311 / 131[2, last digit worn; p649 prints 1312]",
+     "found": "Work opens at the top under its full-width title QUOMODO SUBSTANTIAE IN EO QUOD SINT, BONAE SINT, / CUM NON SINT SUBSTANTIALIA BONA, LIBER, / AD JOANNEM DIACONUM ECCLESIAE ROMANAE. Both columns collated word by word: agree with our Latin. Axioms set as running prose; paragraph breaks at Omne quod est, Quaestio vero, Huic quaestioni as in the TEI. Our copy 'sun[t] ;' at 1312A (t lost; p649 'sunt'), and a full point after 'album non est' at 1312A (comma on p649 and in the TEI): copy defects, no marker. Foot: note a keyed after 'Postulas ut,' (Nimirum partiturus erat ... per hebdomadas ...), recovered to data/plate-notes/7791.tsv."
+    },
+    {
+     "page": "p674",
+     "from": "1313A",
+     "to": "1314C",
+     "depth": "full",
+     "date": "2026-12-02",
+     "corners_checked": true,
+     "corners_read": "1313 / 1314",
+     "found": "Both columns collated word by word to the end of the work at 1314C 'omnia vero bona.': agree with our Latin. Then a rule, the title GILBERTI PORRETAE COMMENTARIA / IN LIBRUM QUOMODO SUBSTANTIAE BONAE SINT and Gilbert's commentary to the foot (not ours). No foot note belonging to Boethius."
+    }
+   ]
+  },
   "7764": {
    "series": "pl",
    "volume": 63,

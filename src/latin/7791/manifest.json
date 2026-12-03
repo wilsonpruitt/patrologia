@@ -1,0 +1,48 @@
+{
+  "workIdno": 2798,
+  "textIdno": 7791,
+  "title": "Quomodo substantiae bonae sint",
+  "authors": [
+    "Boetius"
+  ],
+  "series": "pl",
+  "volume": 64,
+  "colFirst": "1311A",
+  "colLast": "1314C",
+  "sourceWords": 1374,
+  "sourceNotes": 0,
+  "sourcePbMarks": 14,
+  "chunkCount": 1,
+  "chunks": [
+    {
+      "workIdno": 2798,
+      "textIdno": 7791,
+      "work": "Quomodo substantiae bonae sint",
+      "authors": [
+        "Boetius"
+      ],
+      "series": "pl",
+      "volume": 64,
+      "chunk": 0,
+      "chunkCount": 1,
+      "colContext": "1311A",
+      "colFirst": "1311A",
+      "colLast": "1314C",
+      "heads": [
+        "Quomodo substantiae bonae sint"
+      ],
+      "words": 1375,
+      "noteCount": 0,
+      "incipit": "Postulas ut, ex hebdomadibus nostris, ejus quaestionis obscuritatem,"
+    }
+  ],
+  "plateNotes": {
+    "source": "data/plate-notes/7791.tsv",
+    "rows": 1,
+    "injected": 1,
+    "trimmedAnchor": 0,
+    "headAnchored": 0,
+    "skipped": 0,
+    "sequenceOk": true
+  }
+}

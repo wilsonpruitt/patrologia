@@ -1,0 +1,54 @@
+{
+ "note": "Corrections to the Corpus Corporum TEI for 7780 (De Trinitate, PL 64.1247-1256A), applied by chunk-work.mjs BEFORE the transform. These correct the DIGITIZATION toward what Migne prints, never Migne. Plate read 2026-12-02 by the single B-2 stint: our copy raw/scans/pl064/pl064.pdf (archive.org patrologiaecurs16goog) pp. 641-645, PDF page = (column + 35)/2, corners read on every page; second printing raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf pp. 617-621, PDF page = (column - 13)/2, corners read. The TEI follows our copy line for line, including two places where a worn or missing sort leaves a gap inside a word (1251C, 1254A); E11 (translation-style.md, extended to PL 64 on 2026-12-02) patches toward the printing that construes.",
+ "patches": [
+  {
+   "col": "1251C",
+   "find": "numera io diversorum",
+   "replace": "numeratio diversorum",
+   "why": "Our copy (p643, col 1251 line 'est ejusdem, non numera io diversorum') shows a blank where the t should stand (a dropped or unlinked sort); the TEI copied the gap as a word break. The second printing (w2 p619, col 1251) prints 'numeratio diversorum' cleanly; 'numera io' is not Latin and the sentence sets 'repetitio … ejusdem' against 'numeratio diversorum' (cf. 'iteratio potius est, non numeratio' two lines above). E11: patched toward the printing that construes.",
+   "work": "De Trinitate (PL 64)"
+  },
+  {
+   "col": "1252B",
+   "find": "divise quidem incaeteris",
+   "replace": "divise quidem in caeteris",
+   "why": "Both printings set 'divise quidem in' at the end of a line and 'caeteris' at the head of the next (our copy p643 col 1252; w2 p619 col 1252). The TEI fused the two words across the line break. Digitization artifact.",
+   "work": "De Trinitate (PL 64)"
+  },
+  {
+   "col": "1253D",
+   "find": "de Deo, quo\nsubjectus",
+   "replace": "de Deo, qui\nsubjectus",
+   "why": "Our copy (p644, col 1253 line 'cum vero de Deo, qu’') has the last letter of the relative worn to a speck, read at 600 dpi; the second printing (w2 p620, col 1253) prints 'qui' cleanly. 'quo subjectus non est' does not construe (no antecedent for an ablative); 'qui subjectus non est' (God, who is not a subject) does. The TEI's 'quo' is not what either printing shows. Patched toward the plate.",
+   "work": "De Trinitate (PL 64)"
+  },
+  {
+   "col": "1254A",
+   "find": "in comparati ne aliquo",
+   "replace": "in comparatione aliquo",
+   "why": "Our copy (p644, col 1254 line 'quod est in comparati ne aliquo modo se habere') shows a blank where the o should stand; the TEI copied the gap as a word break. The second printing (w2 p620, col 1254) prints 'in comparatione aliquo modo se habere' cleanly. E11: patched toward the printing that construes.",
+   "work": "De Trinitate (PL 64)"
+  },
+  {
+   "col": "1254B",
+   "find": "me accedente, fit dexter",
+   "replace": "me accedente fit dexter",
+   "why": "Neither printing sets a comma after 'accedente' (our copy p644 col 1254; w2 p620 col 1254: 'me accedente fit dexter, atque id quod est'). The TEI supplied one. Punctuation follows the plate (style Pattern 8).",
+   "work": "De Trinitate (PL 64)"
+  },
+  {
+   "col": "1254D",
+   "find": "referii",
+   "replace": "referri",
+   "why": "Our copy (p644, col 1254 line 'Sed quoniam nulla relatio ad seipsum referri po-', read at 600 dpi) prints 'referri' with a worn second r; the second printing (w2 p620) prints 'referri' cleanly. The TEI's 'referii' is a transcription fault.",
+   "work": "De Trinitate (PL 64)"
+  },
+  {
+   "col": "1256A",
+   "find": "Se de proposita",
+   "replace": "Sed de proposita",
+   "why": "Both printings print 'Sed de proposita quaestione satis dictum est' (our copy p645 col 1256, read at 600 dpi; w2 p621 col 1256). The TEI dropped the d.",
+   "work": "De Trinitate (PL 64)"
+  }
+ ]
+}

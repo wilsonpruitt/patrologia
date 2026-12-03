@@ -1,0 +1,176 @@
+{
+  "workIdno": 2792,
+  "textIdno": 7785,
+  "title": "De persona et naturis duabus",
+  "authors": [
+    "Boetius"
+  ],
+  "series": "pl",
+  "volume": 64,
+  "colFirst": "1338D",
+  "colLast": "1354D",
+  "sourceWords": 5913,
+  "sourceNotes": 0,
+  "sourcePbMarks": 61,
+  "chunkCount": 7,
+  "chunks": [
+    {
+      "workIdno": 2792,
+      "textIdno": 7785,
+      "work": "De persona et naturis duabus",
+      "authors": [
+        "Boetius"
+      ],
+      "series": "pl",
+      "volume": 64,
+      "chunk": 0,
+      "chunkCount": 7,
+      "colContext": "1338D",
+      "colFirst": "1338D",
+      "colLast": "1342C",
+      "heads": [
+        "PROOEMIUM.",
+        "CAPUT I. *Natura quid sit.*"
+      ],
+      "words": 869,
+      "noteCount": 0,
+      "incipit": "Anxie te quidem diuque sustinui, ut de ea"
+    },
+    {
+      "workIdno": 2792,
+      "textIdno": 7785,
+      "work": "De persona et naturis duabus",
+      "authors": [
+        "Boetius"
+      ],
+      "series": "pl",
+      "volume": 64,
+      "chunk": 1,
+      "chunkCount": 7,
+      "colContext": "1342C",
+      "colFirst": "1342D",
+      "colLast": "1345B",
+      "heads": [
+        "CAPUT II. *Persona quid sit.*",
+        "CAPUT III. *Differentia naturae et personae.*"
+      ],
+      "words": 1069,
+      "noteCount": 0,
+      "incipit": "Sed de persona maxime dubitari potest, quaenam ei"
+    },
+    {
+      "workIdno": 2792,
+      "textIdno": 7785,
+      "work": "De persona et naturis duabus",
+      "authors": [
+        "Boetius"
+      ],
+      "series": "pl",
+      "volume": 64,
+      "chunk": 2,
+      "chunkCount": 7,
+      "colContext": "1345B",
+      "colFirst": "1345C",
+      "colLast": "1347C",
+      "heads": [
+        "CAPUT IV. *Contra Nestorium, unam esse personam.*"
+      ],
+      "words": 872,
+      "noteCount": 0,
+      "incipit": "Sed haec omnia idcirco sint dicta, ut differentiam"
+    },
+    {
+      "workIdno": 2792,
+      "textIdno": 7785,
+      "work": "De persona et naturis duabus",
+      "authors": [
+        "Boetius"
+      ],
+      "series": "pl",
+      "volume": 64,
+      "chunk": 3,
+      "chunkCount": 7,
+      "colContext": "1347C",
+      "colFirst": "1347D",
+      "colLast": "1349B",
+      "heads": [
+        "CAPUT V. *Contra Eutychen, corpus Christi ex Maria vere assumptum.*"
+      ],
+      "words": 769,
+      "noteCount": 0,
+      "incipit": "Transeundum quippe est ad Eutychen, qui cum a"
+    },
+    {
+      "workIdno": 2792,
+      "textIdno": 7785,
+      "work": "De persona et naturis duabus",
+      "authors": [
+        "Boetius"
+      ],
+      "series": "pl",
+      "volume": 64,
+      "chunk": 4,
+      "chunkCount": 7,
+      "colContext": "1349B",
+      "colFirst": "1349C",
+      "colLast": "1351A",
+      "heads": [
+        "CAPUT VI. *Quod nec divinitas in humanitatem, nec humanitas in divinitatem translata est, nec utraque permixta.*"
+      ],
+      "words": 832,
+      "noteCount": 0,
+      "incipit": "Sed satis de ea parte dictum videtur, si"
+    },
+    {
+      "workIdno": 2792,
+      "textIdno": 7785,
+      "work": "De persona et naturis duabus",
+      "authors": [
+        "Boetius"
+      ],
+      "series": "pl",
+      "volume": 64,
+      "chunk": 5,
+      "chunkCount": 7,
+      "colContext": "1351A",
+      "colFirst": "1351B",
+      "colLast": "1352D",
+      "heads": [
+        "CAPUT VII. *Christum in utrisque et ex utrisque naturis consistere.*"
+      ],
+      "words": 748,
+      "noteCount": 0,
+      "incipit": "Restat ut, quemadmodum catholica fides dicat, et in"
+    },
+    {
+      "workIdno": 2792,
+      "textIdno": 7785,
+      "work": "De persona et naturis duabus",
+      "authors": [
+        "Boetius"
+      ],
+      "series": "pl",
+      "volume": 64,
+      "chunk": 6,
+      "chunkCount": 7,
+      "colContext": "1352D",
+      "colFirst": "1353A",
+      "colLast": "1354D",
+      "heads": [
+        "CAPUT VIII. *Quis fuerit status vitae Christi.*"
+      ],
+      "words": 763,
+      "noteCount": 0,
+      "incipit": "Verumtamen est etiam nunc et alia quaestio quae"
+    }
+  ],
+  "plateNotes": {
+    "source": "data/plate-notes/7785.tsv",
+    "rows": 3,
+    "injected": 3,
+    "trimmedAnchor": 0,
+    "headAnchored": 0,
+    "skipped": 0,
+    "sequenceOk": true
+  }
+}

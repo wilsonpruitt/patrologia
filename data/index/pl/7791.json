@@ -1,0 +1,36 @@
+{
+  "generated": "scripts/index-work.mjs",
+  "workIdno": 2798,
+  "textIdno": 7791,
+  "title": "Quomodo substantiae bonae sint",
+  "authors": [
+    "Boetius"
+  ],
+  "authorsDisplay": [
+    "Boethius"
+  ],
+  "series": "pl",
+  "volume": 64,
+  "colFirst": "1311a",
+  "colLast": "1314c",
+  "counts": {
+    "scripture": 0,
+    "fontes": 0,
+    "heads": 1,
+    "headnotes": 0,
+    "unparsed": 0
+  },
+  "scripture": [],
+  "fontes": [],
+  "heads": [
+    {
+      "la": "Quomodo substantiae bonae sint",
+      "column": "1311a",
+      "chunk": 0,
+      "en": "How Substances Are Good"
+    }
+  ],
+  "headnotes": [],
+  "unparsed": [],
+  "proseNotes": []
+}

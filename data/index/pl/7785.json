@@ -1,0 +1,84 @@
+{
+  "generated": "scripts/index-work.mjs",
+  "workIdno": 2792,
+  "textIdno": 7785,
+  "title": "De persona et naturis duabus",
+  "authors": [
+    "Boetius"
+  ],
+  "authorsDisplay": [
+    "Boethius"
+  ],
+  "series": "pl",
+  "volume": 64,
+  "colFirst": "1338d",
+  "colLast": "1354d",
+  "counts": {
+    "scripture": 0,
+    "fontes": 0,
+    "heads": 9,
+    "headnotes": 0,
+    "unparsed": 0
+  },
+  "scripture": [],
+  "fontes": [],
+  "heads": [
+    {
+      "la": "PROOEMIUM.",
+      "column": "1338d",
+      "chunk": 0,
+      "en": "PROLOGUE."
+    },
+    {
+      "la": "CAPUT I. Natura quid sit.",
+      "column": "1341a",
+      "chunk": 0,
+      "en": "CHAPTER I. What nature is."
+    },
+    {
+      "la": "CAPUT II. Persona quid sit.",
+      "column": "1342c",
+      "chunk": 1,
+      "en": "CHAPTER II. What person is."
+    },
+    {
+      "la": "CAPUT III. Differentia naturae et personae.",
+      "column": "1343c",
+      "chunk": 1,
+      "en": "CHAPTER III. The difference of nature and person."
+    },
+    {
+      "la": "CAPUT IV. Contra Nestorium, unam esse personam.",
+      "column": "1345b",
+      "chunk": 2,
+      "en": "CHAPTER IV. Against Nestorius, that there is one person."
+    },
+    {
+      "la": "CAPUT V. Contra Eutychen, corpus Christi ex Maria vere assumptum.",
+      "column": "1347c",
+      "chunk": 3,
+      "en": "CHAPTER V. Against Eutyches, that the body of Christ was truly assumed from Mary."
+    },
+    {
+      "la": "CAPUT VI. Quod nec divinitas in humanitatem, nec humanitas in divinitatem translata est, nec utraque permixta.",
+      "column": "1349b",
+      "chunk": 4,
+      "en": "CHAPTER VI. That neither was divinity transferred into humanity, nor humanity into divinity, nor both intermingled."
+    },
+    {
+      "la": "CAPUT VII. Christum in utrisque et ex utrisque naturis consistere.",
+      "column": "1351a",
+      "chunk": 5,
+      "en": "CHAPTER VII. That Christ consists in both and of both natures."
+    },
+    {
+      "la": "CAPUT VIII. Quis fuerit status vitae Christi.",
+      "column": "1352d",
+      "chunk": 6,
+      "en": "CHAPTER VIII. What the state of the life of Christ was."
+    }
+  ],
+  "headnotes": [],
+  "unparsed": [],
+  "proseNotes": []
+}

@@ -1,0 +1,114 @@
+{
+  "workIdno": 2787,
+  "textIdno": 7780,
+  "title": "De Trinitate",
+  "authors": [
+    "Boetius"
+  ],
+  "series": "pl",
+  "volume": 64,
+  "colFirst": "1247",
+  "colLast": "1256A",
+  "sourceWords": 2946,
+  "sourceNotes": 0,
+  "sourcePbMarks": 28,
+  "chunkCount": 4,
+  "chunks": [
+    {
+      "workIdno": 2787,
+      "textIdno": 7780,
+      "work": "De Trinitate",
+      "authors": [
+        "Boetius"
+      ],
+      "series": "pl",
+      "volume": 64,
+      "chunk": 0,
+      "chunkCount": 4,
+      "colContext": "1247",
+      "colFirst": "1247",
+      "colLast": "1251A",
+      "heads": [
+        "PROOEMIUM.",
+        "CAPUT PRIMUM. *Sententia catholica de Trinitate et unitate Dei.*",
+        "CAPUT II. *Substantia divina forma est.*"
+      ],
+      "words": 954,
+      "noteCount": 0,
+      "incipit": "Investigatam diutissime quaestionem, quantum nostrae mentis igniculum illustrare"
+    },
+    {
+      "workIdno": 2787,
+      "textIdno": 7780,
+      "work": "De Trinitate",
+      "authors": [
+        "Boetius"
+      ],
+      "series": "pl",
+      "volume": 64,
+      "chunk": 1,
+      "chunkCount": 4,
+      "colContext": "1251A",
+      "colFirst": "1251B",
+      "colLast": "1251D",
+      "heads": [
+        "CAPUT III. *In divina substantia non est numerus.*"
+      ],
+      "words": 416,
+      "noteCount": 0,
+      "incipit": "Deus vero a Deo nullo differt, ne vel"
+    },
+    {
+      "workIdno": 2787,
+      "textIdno": 7780,
+      "work": "De Trinitate",
+      "authors": [
+        "Boetius"
+      ],
+      "series": "pl",
+      "volume": 64,
+      "chunk": 2,
+      "chunkCount": 4,
+      "colContext": "1251D",
+      "colFirst": "1252A",
+      "colLast": "1253D",
+      "heads": [
+        "CAPUT IV. *Quomodo Deus sit in praedicamentis.*"
+      ],
+      "words": 864,
+      "noteCount": 0,
+      "incipit": "Decem omnino praedicamenta traduntur quae de rebus omnibus"
+    },
+    {
+      "workIdno": 2787,
+      "textIdno": 7780,
+      "work": "De Trinitate",
+      "authors": [
+        "Boetius"
+      ],
+      "series": "pl",
+      "volume": 64,
+      "chunk": 3,
+      "chunkCount": 4,
+      "colContext": "1253D",
+      "colFirst": "1254A",
+      "colLast": "1256A",
+      "heads": [
+        "CAPUT V. *Quomodo Deus in relatione.*",
+        "CAPUT VI. *Quomodo unitas et trinitas in Deo.*"
+      ],
+      "words": 719,
+      "noteCount": 0,
+      "incipit": "Age nunc de relativis speculemur, pro quibus omne"
+    }
+  ],
+  "plateNotes": {
+    "source": "data/plate-notes/7780.tsv",
+    "rows": 1,
+    "injected": 1,
+    "trimmedAnchor": 0,
+    "headAnchored": 0,
+    "skipped": 0,
+    "sequenceOk": true
+  }
+}

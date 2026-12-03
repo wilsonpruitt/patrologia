@@ -1,0 +1,72 @@
+{
+  "generated": "scripts/index-work.mjs",
+  "workIdno": 2787,
+  "textIdno": 7780,
+  "title": "De Trinitate",
+  "authors": [
+    "Boetius"
+  ],
+  "authorsDisplay": [
+    "Boethius"
+  ],
+  "series": "pl",
+  "volume": 64,
+  "colFirst": "1247",
+  "colLast": "1256a",
+  "counts": {
+    "scripture": 0,
+    "fontes": 0,
+    "heads": 7,
+    "headnotes": 0,
+    "unparsed": 0
+  },
+  "scripture": [],
+  "fontes": [],
+  "heads": [
+    {
+      "la": "[cn: a | Titulum hunc integrum ex bibl. Regiæ vetustiori et ex S. Victoris optimæ fidei codd. descripsimus et præfiximus, qui ex omnibus scripturam hanc soli retinuerant.] PROOEMIUM.",
+      "column": "1247",
+      "chunk": 0,
+      "en": "[nt: This full title we have copied from the older manuscript of the Royal library and from the manuscripts of St Victor, of the best faith, and have set it at the head, since of all the manuscripts these alone had kept this writing.] PROLOGUE."
+    },
+    {
+      "la": "CAPUT PRIMUM. Sententia catholica de Trinitate et unitate Dei.",
+      "column": "1249b",
+      "chunk": 0,
+      "en": "CHAPTER ONE. The Catholic judgment on the Trinity and the unity of God."
+    },
+    {
+      "la": "CAPUT II. Substantia divina forma est.",
+      "column": "1249d",
+      "chunk": 0,
+      "en": "CHAPTER II. The divine substance is form."
+    },
+    {
+      "la": "CAPUT III. In divina substantia non est numerus.",
+      "column": "1251a",
+      "chunk": 1,
+      "en": "CHAPTER III. In the divine substance there is no number."
+    },
+    {
+      "la": "CAPUT IV. Quomodo Deus sit in praedicamentis.",
+      "column": "1251d",
+      "chunk": 2,
+      "en": "CHAPTER IV. How God is in the categories."
+    },
+    {
+      "la": "CAPUT V. Quomodo Deus in relatione.",
+      "column": "1253d",
+      "chunk": 3,
+      "en": "CHAPTER V. How God is in relation."
+    },
+    {
+      "la": "CAPUT VI. Quomodo unitas et trinitas in Deo.",
+      "column": "1254d",
+      "chunk": 3,
+      "en": "CHAPTER VI. How unity and trinity are in God."
+    }
+  ],
+  "headnotes": [],
+  "unparsed": [],
+  "proseNotes": []
+}

@@ -1,0 +1,32 @@
+{
+ "_note": "Stint-scoped plate-read record, single B-1 stint for 7786 (De praedicatione trium personarum / plate head UTRUM PATER ET FILIUS AC SPIRITUS SANCTUS DE DIVINITATE SUBSTANTIALITER PRAEDICENTUR LIBER), 2026-12-02. MERGE INTO data/plate-reads.json under works.7786. Pages 667-668 of our copy at 300 dpi (600 dpi on worn sorts), corners read FIRST, every line of Boethius's text read and COLLATED WORD BY WORD against src/latin/7786/0000.md, full-width foot read. Second witness pp. 643-644 used for the notes, the title key and three readings. Result: two letter-keyed foot notes recovered; three TEI patches (1301A colon, 1301B Lonitate, 1301B manifestum); one [sic:] fired (1301B Lonitate, both printings).",
+ "7786": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf (archive.org patrologiaecurs16goog)",
+  "page_map": "PDF page = (column + 35)/2, confirmed this stint on the printed corners (p667 = 1299/1300; p668 = 1301/[1]302)",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf; PDF page = (column - 13)/2, re-calibrated this stint on the printed corners (p643 = 1299/[1]300, p644 = 1301/1302). A different fount; same line breaks as ours in Boethius's text on p644, its own faults (subtantia, occurit, dubitraverit, ulo); notes keyed (a).",
+  "reads": [
+   {
+    "page": "p667",
+    "from": "1299D",
+    "to": "1300D",
+    "depth": "full",
+    "date": "2026-12-02",
+    "corners_checked": true,
+    "corners_read": "1299 / 1300",
+    "found": "Gilbert of Poitiers' commentary (running head IN LIBRUM DE PRAEDIC. TRIUM PERSONARUM) fills the page down to the full-width title AN. MANL. SEV. BOETII / UTRUM PATER ET FILIUS AC SPIRITUS SANCTUS / DE DIVINITATE SUBSTANTIALITER PRAEDICENTUR LIBER, / AD S. JOANNEM DIACONUM ECCLESIAE ROMANAE (raised a). Boethius's first three lines in each column (1299D, 1300D) collated: agree with our Latin. Foot: note a (on John the Deacon) begins under both columns and runs on to p668; recovered to data/plate-notes/7786.tsv (our copy worn at d.aconum, Theode[r]ici, o[b]iter; clean on p643). Gilbert's text above is not ours and was not read for collation."
+   },
+   {
+    "page": "p668",
+    "from": "1301A",
+    "to": "1302C",
+    "depth": "full",
+    "date": "2026-12-02",
+    "corners_checked": true,
+    "corners_read": "1301 / [1]302",
+    "found": "Boethius's text whole in both columns, collated word by word. Divergences from the TEI: 1301A plate 'dicitur :' (TEI semicolon; p644 also colon) -> TEI patch; 1301B plate 'Lonitate' (TEI 'bonitate'; p644 also 'Lonitate', different fount) -> TEI patch + [sic: *Lonitate*]; 1301B plate 'mani-/festum' (TEI 'manisfestum'; p644 same as plate) -> TEI patch. Everything else agrees. Foot: tail of note a, then note a keyed before 'Ita' at 1301B (Gilbert's error at Reims 1148, Bernard Serm. 80 in Cant., Fulgentius), recovered; our copy 'unius De:' last letter worn (read Dei; p644 omits the phrase by eye-skip). Below the notes: title GILBERTI PORRETAE COMMENTARIA IN LIBRUM DE PRAEDICATIONE TRIUM PERSONARUM and Gilbert's commentary, not ours."
+   }
+  ]
+ }
+}

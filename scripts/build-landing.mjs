@@ -18,6 +18,14 @@ const read = f => fs.readFileSync(path.join(ROOT, f), 'utf8');
 
 // Recently Englished is editorial: newest first. Prepend when a work ships.
 const RECENT = [
+  // — 2026-12-02 session (DRAFT, Wilson to read before deploy): Boethius, Against Eutyches and Nestorius, on one person and two natures in Christ, with the definitions of nature and person and their Greek equivalents; three of Migne's notes translated.
+  'pl/64/de-persona-et-naturis-duabus',
+  // — 2026-12-02 session (DRAFT, Wilson to read before deploy): Boethius, On the Trinity, to Symmachus: how the Trinity is one God and not three gods, argued from the categories of substance and relation.
+  'pl/64/de-trinitate',
+  // — 2026-12-02 session (DRAFT, Wilson to read before deploy): Boethius, the tractate known as De hebdomadibus, to John the Deacon: how substances are good in that they are, though they are not substantial goods.
+  'pl/64/quomodo-substantiae-bonae-sint',
+  // — 2026-12-02 session (DRAFT, Wilson to read before deploy): Boethius, whether Father, Son and Holy Spirit are predicated of the divinity substantially, to John the Deacon; with Migne's note on Gilbert of Poitiers at Reims in 1148.
+  'pl/64/de-praedicatione-trium-personarum',
   // — 2026-12-02 session: Boethius (as Migne prints it), Geometry, Euclid's first book in Latin with its figures and a book of surveying, the abacus and measures; 137 figures traced from Migne's own plates, two tables transcribed.
   'pl/63/geometria',
   // — 2026-12-02 session: Boethius (as Migne prints it; modern scholars give it to Marius Victorinus), On Definition, a treatise on what a definition is and its fifteen kinds, Greek and Latin, illustrated from Cicero; printed by Migne as one unbroken paragraph.

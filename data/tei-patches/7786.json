@@ -1,0 +1,26 @@
+{
+ "note": "Corrections to the Corpus Corporum TEI for 7786 (De praedicatione trium personarum / plate head UTRUM PATER ET FILIUS AC SPIRITUS SANCTUS DE DIVINITATE SUBSTANTIALITER PRAEDICENTUR, PL 64.1299D-1302C), applied by chunk-work.mjs BEFORE the transform. These correct the DIGITIZATION toward Migne's plate, never Migne. Plate read 2026-12-02 by the single B-1 stint: our copy raw/scans/pl064/pl064.pdf pp. 667-668 (corners 1299/1300, 1301/[1]302), second witness raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf pp. 643-644 (corners 1299/[1]300, 1301/1302). Our TEI follows our copy's setting line for line on p668.",
+ "patches": [
+  {
+   "col": "1301A",
+   "find": "quaeram an Filius substantia sit, idem dicitur; Spiritum",
+   "replace": "quaeram an Filius substantia sit, idem dicitur: Spiritum",
+   "why": "Corpus Corporum transcription departs from the plate in punctuation: Migne prints a colon, 'idem dicitur : Spiritum' (our copy p668 col 1301 line 2, read at 300 and 600 dpi; the second printing p644 also prints 'dicitur : Spi-'). The TEI has a semicolon. Both printings agree, so this is the transcriber's, not a printing difference. Pattern 8: punctuation follows the plate.",
+   "work": "De praedicatione trium personarum (PL 64)"
+  },
+  {
+   "col": "1301B",
+   "find": "bonitate, de incommutabilitate",
+   "replace": "Lonitate, de incommutabilitate",
+   "why": "Corpus Corporum silently corrected Migne's type. BOTH printings print the non-word 'Lonitate' at the head of the line ('praedicari : de / Lonitate, de incommutabilitate'): our copy p668 col 1301 (300 and 600 dpi) and the second printing p644, which is set in a different fount (its own errors 'subtantia', 'occurit', 'dubitraverit' elsewhere on the page) and still prints 'Lonitate'. The plate is the text where read (translation-style 'What the English translates'); the English renders the sense beside [sic: *Lonitate*]. See src/english/7786/cruces.md.",
+   "work": "De praedicatione trium personarum (PL 64)"
+  },
+  {
+   "col": "1301B",
+   "find": "manisfestum",
+   "replace": "manifestum",
+   "why": "Corpus Corporum transcription departs from the plate: Migne prints 'mani-/festum' across a line break (our copy p668 col 1301, 600 dpi, the s worn but the word 'festum' with no second s; second printing p644 'mani-/festum' clean). The TEI's 'manisfestum' is a digitization fault at the hyphen.",
+   "work": "De praedicatione trium personarum (PL 64)"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "note": "Corrections to the Corpus Corporum TEI for 7785 (De persona et naturis duabus / Contra Eutychen, PL 64.1338C-1354D), applied by chunk-work.mjs BEFORE the transform. Read at the plate in stint B-3 (2026-12-02) on our scan raw/scans/pl064/pl064.pdf (PDF page = (column + 35)/2; corners read on pp. 686-694) and, for every Greek word, on the second printing raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (PDF page = (column - 13)/2; corners read on pp. 662-666). Every Greek word of the work (all of it in cols 1343D-1345D) was read at 600 dpi on both printings: letters, accents and breathings agree with the TEI everywhere; the only Greek-side faults are two stops, below. A printing difference that does not touch construal (1345B: our printing and the TEI 'οὐσίῶσθαι' with a stray acute on the iota, the second printing 'οὐσιῶσθαι') is NOT patched (E11 as extended to PL 64) and is recorded in src/english/7785/cruces.md. No other TEI fault was found in cols 1338C-1347C, collated word by word in this stint.",
+ "patches": [
+  {
+   "col": "1344A",
+   "find": "μόνοις ὑφίστανται·</foreign> id est",
+   "replace": "μόνοις ὑφίστανται</foreign> : id est",
+   "why": "Digitization fault: the TEI closes the Greek sentence with a Greek ano teleia (·). Our scan p689 (600 dpi) prints a spaced Latin colon 'ὑφίστανται : id est'; the second printing p665 (600 dpi) prints the same colon. Both printings agree against the TEI.",
+   "work": "De persona et naturis duabus (PL 64)"
+  },
+  {
+   "col": "1345A",
+   "find": "id est <foreign xml:lang=\"greek\">οὐσιώσεις·</foreign> est",
+   "replace": "id est <foreign xml:lang=\"greek\">οὐσιώσεις</foreign> : est",
+   "why": "Digitization fault: TEI 'οὐσιώσεις·' (ano teleia). Our scan p690 (600 dpi) prints 'οὐσιώσεις : est πρόσωπον' with a spaced Latin colon; the second printing p666 (600 dpi) prints the same colon. Both printings agree against the TEI.",
+   "work": "De persona et naturis duabus (PL 64)"
+  },
+  {
+   "col": "1350B",
+   "find": "sed cum alia res materia fundamento\n",
+   "replace": "sed cum alia res materiae fundamento\n",
+   "why": "Digitization fault: TEI 'materia fundamento'. Our scan p692 prints 'materiæ fundamento'; the second printing p668 prints the same. Both printings agree against the TEI. Found in stint B-4 (data/briefs/7785-PENDING-TEI-PATCHES.md), applied by the orchestrator 2026-12-02 as a one-word change to the stamped chunk (no re-stamp).",
+   "work": "De persona et naturis duabus (PL 64)"
+  }
+ ]
+}

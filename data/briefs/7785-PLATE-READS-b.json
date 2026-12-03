@@ -1,0 +1,20 @@
+{
+ "_note": "Stint-scoped plate-read record, stint B-4 (second of two) for 7785 De persona et naturis duabus / Contra Eutychen, 2026-12-02. MERGE INTO data/plate-reads.json under works.7785 (alongside 7785-PLATE-READS-a.json). Cols 1347C-1354D (chunks 0003-0006, pp. 691-694 of our copy) COLLATED WORD BY WORD against src/latin/7785/0003-0006, corners read first on every page; whole page width checked for foot apparatus (none). Second printing patrologiaecurs12unkngoog pp. 667-668 consulted at the divergent and contradicting sites. Result: 1 TEI fault (1350B materia -> materiae, both printings) filed in data/briefs/7785-PENDING-TEI-PATCHES.md, not applied; 2 [cj:] fired on Migne's text read on both printings (1347D naturas, 1350D Ex); no [sic:]/[var:]/[d:].",
+ "7785": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf (archive.org patrologiaecurs16goog)",
+  "page_map": "PDF page = (column + 35)/2, confirmed on the printed corners of pp. 691-694 this stint",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf; PDF page = (column - 13)/2, corners read on p667 (1347 / 134[8]) and p668 (1349 / 1350)",
+  "reads": [
+   {"page": "p691", "from": "1347C", "to": "1348D", "depth": "full", "date": "2026-12-02", "corners_checked": true, "corners_read": "1347 / 1348",
+    "found": "CAPUT V (head and text from 'Transeundum', left column) and the whole right column collated word by word: agree with our Latin. 1347D 'sacrilege confitetur duas esse naturas' printed so (also second printing p667): [cj:]. 1348C 'quem vestita divinitas est' printed so (also p667). Second printing p667 prints 'caro illo qua' where ours and the TEI have 'caro illa qua' (printing difference, ours construes). No foot apparatus."},
+   {"page": "p692", "from": "1349A", "to": "1350D", "depth": "full", "date": "2026-12-02", "corners_checked": true, "corners_read": "1349 / 1350",
+    "found": "Both columns collated word by word (CAPUT VI head and text): agree with our Latin except 1350B 'materiæ fundamento' (TEI 'materia'; second printing p668 also 'materiæ'): pending TEI patch. 1350D 'Ex utrisque vero hujusmodi constare non poterit' printed so (also p668): [cj:]. 1350A 'immista' on both printings. No foot apparatus."},
+   {"page": "p693", "from": "1351A", "to": "1352D", "depth": "full", "date": "2026-12-02", "corners_checked": true, "corners_read": "1351 / 1:52 (worn 3)",
+    "found": "Both columns collated word by word (end of CAPUT VI, CAPUT VII): agree with our Latin. No foot apparatus."},
+   {"page": "p694", "from": "1353A", "to": "1354D", "depth": "full", "date": "2026-12-02", "corners_checked": true, "corners_read": "1353 / 1354",
+    "found": "Both columns of Boethius collated word by word (CAPUT VIII to '...omnium bonorum causa perscribit.' at 1354D): agree with our Latin. Under a rule, 'GILBERTI PORRETÆ COMMENTARIA / IN LIBRUM DE DUABUS NATURIS ET UNA PERSONA CHRISTI.' begins (not ours); signature 'PATROL. LXIV.' and '43' at the foot. No foot apparatus to the work."}
+  ]
+ }
+}
