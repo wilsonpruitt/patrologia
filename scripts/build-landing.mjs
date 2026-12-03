@@ -18,7 +18,7 @@ const read = f => fs.readFileSync(path.join(ROOT, f), 'utf8');
 
 // Recently Englished is editorial: newest first. Prepend when a work ships.
 const RECENT = [
-  // — 2026-12-02 session (DRAFT, Wilson to read before deploy): Boethius (as Migne prints it), Geometry, Euclid's first book in Latin with its figures and a book of surveying, the abacus and measures; 137 figures traced from Migne's own plates, two tables transcribed.
+  // — 2026-12-02 session: Boethius (as Migne prints it), Geometry, Euclid's first book in Latin with its figures and a book of surveying, the abacus and measures; 137 figures traced from Migne's own plates, two tables transcribed.
   'pl/63/geometria',
   // — 2026-12-02 session: Boethius (as Migne prints it; modern scholars give it to Marius Victorinus), On Definition, a treatise on what a definition is and its fifteen kinds, Greek and Latin, illustrated from Cicero; printed by Migne as one unbroken paragraph.
   'pl/64/de-diffinitione',
