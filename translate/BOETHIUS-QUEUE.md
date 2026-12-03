@@ -93,7 +93,7 @@ Each work is its own run with its own go (model + burn), its own `translate/<slu
 | A5 | 2752 | Ars geometriae et arithmeticae (plate head: *Boetii liber de Geometria*) | 63.1352D–1364D | 4,776 | ✅ built; pseudo-Boethian surveyors' handbook + number ratios |
 | A6 | 2790 | De disciplina scholarium | 64.1223D–1238D | 6,616 | ✅ built; medieval school-life treatise in 6 chapters + 8 verse lines; starts at the foot of p619 |
 | A7 | 2789 | De diffinitione | 64.891B–910C | 8,095 | ✅ built locally 2026-12-02; Marius Victorinus per modern scholars; ONE printed paragraph |
-| A8 | 2771 | Geometria | 63.1307A–1352C | 8,188 | pseudo-Boethian; diagrams, so image care |
+| A8 | 2771 | Geometria (✅ built locally 2026-12-02, 137 traced figures + 2 tables; DRAFT about) | 63.1307A–1352C | 8,188 | pseudo-Boethian; diagrams, so image care |
 
 ## Tier B — the short theological tractates (≈10,800 words; English exists, weak badge)
 | # | idno | work | PL col. | words |
