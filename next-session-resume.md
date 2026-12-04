@@ -1,6 +1,6 @@
 # Next session — resume note
 
-## ▶ 2026-12-04 (latest) — TIER C1–C7 ALL BUILT LOCALLY, preflight 11/11 "Clear to deploy"; NOTHING deployed or pushed (60 local commits on master)
+## ▶ 2026-12-04 (latest) — TIER C1–C7 LIVE on migne.app (deploy dpl_AxqsWYeXT8u9YZehLFD4ivP8dT9p), englishState ours, pushed 02d7eecb. Next: C8–C14 need "which model, and go".
 - Wilson 2026-12-03: "Let's do C1-7 tonight" (Opus, ≈15M). All seven works translated, blind-read, plate reads merged, DRAFT about + RECENT,
   lookup rebuilt (~/.venvs/collatinus-arm/bin/python scripts/build-lookup.py), preflight OK (0a31eae5). C8–C14 NOT approved.
   | work | idno | blind read (sites/ours) |
@@ -12,10 +12,10 @@
   | C5 De syllogismo hypothetico | 7788 | 26/3 (860C Latin non; 855B–C, 859C English re-pointed) |
   | C6 Dialogi in Porphyrium | 7789 | 9/3 (*hoc esse A quod B* inverted ×3) |
   | C7 Introductio + De syllogismo categorico | 7787 | 25/1 (798A) |
-- ⬜ **Wilson owes:** read the 7 DRAFT about texts (data/work-about.json) + RECENT lines → strip DRAFT → ONE deploy (its own OK) → push
-  (its own OK) → englishState "ours" (its own OK). Decisions: 7784 s316 "gender"; 7772 1032B *negando non esse*; 7781 "from effects";
-  7773 doubled negatives carried literally (726A reads as a "yes"); 7788 line-break word joins (*inaequimoda*, 859B/863B/864A);
-  7787: 14 logged printed reversals rendered WITHOUT `[cj:]` (list in 7787 cruces "after the blind read") — mark them as C5/C6 did?
+- ✅ Wilson's rulings 2026-12-04 (all recommended options): "gender" kept; "from effects" kept; joins kept; doubled negatives literal + `[cj:]`
+  where the English flips (726A, 749C, 756D); printed reversals take `[cj:]` in C2 (1024A, 1026C, 1032B), C4 (725D, 731B, 755A), C7 (all 14).
+  C4 753C reclassified OUR defect, fixed. Then DRAFT stripped, ONE deploy, push, englishState ours (Wilson: "about the texts okay deploy
+  push and mark translations as ours").
 - Tier rulings recorded in BOETHIUS-TIER-C-BRIEF.md "Orchestrator rulings" (inline brackets translated; word joins; *hoc esse A quod B*).
 - ⚠ chunk-work.mjs REWRITES data/plate-notes/coverage.json even with --out: back it up and restore around any dry run.
 - ⚠ fold2.py chained with `;` let two commits claim patches that had not applied (fixed by follow-ups ba5c2773, 75bbd45c): chain with `&&`.
