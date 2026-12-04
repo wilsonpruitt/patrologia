@@ -1,0 +1,33 @@
+{
+ "note": "Corrections to the Corpus Corporum TEI for 7772 (Interpretatio Elenchorum sophisticorum Aristotelis, PL 64.1007C-1040D), applied by chunk-work.mjs BEFORE the transform. Read at the plate in stint 1 (C2a, 2026-12-03) on our scan raw/scans/pl064/pl064.pdf (PDF page = (column + 15)/2, corners read on all seventeen pages 511-527, p528 = 1041/1042 is the next work) and, at the four sites below, on the second printing raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (PDF page = (column - 13)/2 at these columns, corners read on pp. 500 = 1013/1014, 501 = 1015/[1016], 502 = 1017/1018). PARAGRAPH BREAKS: the TEI's 24 paragraphs are the plate's (the 23 chapter openings, plus the one break inside Lib. II cap. IV at 1033B 'Nam possibile est ostendere', which the TEI already carries); no further break is set anywhere in pp. 511-527 (checked by eye and by a line-geometry scan of every column), so no paragraph patch is written. GREEK: none printed, none in the TEI. Entries marked E11 are printing differences, patched toward the printing whose reading construes (translation-style.md E11 as extended to PL 64, 2026-12-02); the others are digitization faults (both printings agree against the TEI). See src/english/7772/cruces.md.",
+ "patches": [
+  {
+   "col": "1013C",
+   "find": "atrum terra mare est an coelum?",
+   "replace": "utrum terra mare est an coelum?",
+   "why": "Digitization fault: TEI 'atrum' (does not construe as the disjunctive question it opens: 'utrum ... an'). Our scan p514 (300 dpi, zoomed) prints 'utrum' with the left stroke of the u worn, not an a; the second printing p500 prints 'utrum' clean. Both printings agree against the TEI.",
+   "work": "Interpretatio Elenchorum sophisticorum (PL 64)"
+  },
+  {
+   "col": "1013D",
+   "find": "falsum. Quandoque: autem assumptis",
+   "replace": "falsum. Quandoque autem assumptis",
+   "why": "Digitization fault: TEI 'Quandoque: autem'. Our scan p514 (300 dpi, zoomed) prints 'Quandoque' and then 'autem' with its a broken to two dots (':utem'), no separate colon; the second printing p500 prints 'Quandoque autem assumptis' clean, no point. The TEI's colon is the broken a.",
+   "work": "Interpretatio Elenchorum sophisticorum (PL 64)"
+  },
+  {
+   "col": "1014C",
+   "find": "aut cum non dant; arbitrantur",
+   "replace": "aut cum non dant, arbitrantur",
+   "why": "Digitization fault (punctuation): TEI semicolon splits the clause 'cum non dant, arbitrantur dedisse'. Our scan p514 (300 dpi, zoomed) prints a comma; the second printing p500 prints a comma. Both printings agree against the TEI.",
+   "work": "Interpretatio Elenchorum sophisticorum (PL 64)"
+  },
+  {
+   "col": "1015D",
+   "find": "in ensa, et remissa oratio in aliquo",
+   "replace": "intensa, et remissa oratio in aliquo",
+   "why": "E11: TEI 'in ensa' (a non-word, does not construe against 'remissa') follows our printing, p515 (300 dpi, zoomed), where the t has dropped out leaving 'in ensa'; the second printing p501 prints 'intensa, et remissa oratio' clean. Patched toward the construing printing; no marker.",
+   "work": "Interpretatio Elenchorum sophisticorum (PL 64)"
+  }
+ ]
+}

@@ -1,0 +1,181 @@
+{
+ "_note": "Stint-scoped plate-read record, C2a (stint 1 of 4) for 7772, 2026-12-03. MERGE INTO data/plate-reads.json under works.7772 (later stints write -b/-c/-d). Corners read FIRST on every page. Pages 511-515 (cols 1007C-1016C) collated word by word against chunks 0000-0003; pp. 516-527 read in full for paragraph breaks, foot notes, Greek and figures (depth 'read'); p528 = 1041/1042 checked only to confirm the work's end (next work). RESULT: the plate's 24 paragraphs are the TEI's; checked zero on foot notes; no Greek; no figures; 4 TEI patches (3 digitization, 1 E11); no marker fired.",
+ "7772": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf (archive.org patrologiaecurs16goog); PDF page = (column + 15)/2 across the whole work, corners read on every page p511 (1007/1008) to p527 (1039/1040), and p528 = 1041/1042",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf, a different printing of PL 64 with the same line breaks; PDF page = (column - 13)/2 at these columns, corners read on p498 (1009/1010), p500 (1013/1014), p501 (1015/...), p502 (1017/1018); consulted at 1010A, 1013C, 1013D, 1014C, 1014D, 1015B, 1015D",
+  "reads": [
+   {
+    "page": "p511",
+    "from": "1007C",
+    "to": "1008D",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "1007 / 1008",
+    "found": "Work begins at 1007C under the title block ELENCHORUM SOPHISTICORUM ARISTOTELIS / LIBRI DUO / AN. MANL. SEV. BOETIO INTERPRETE. / LIBER PRIMUS (not in TEI). Lower halves of both columns collated word by word against chunk 0000: agrees with our Latin (worn i in 'sophistic s'). No foot notes, no Greek, no figures; one paragraph (cap. I) as in TEI."
+   },
+   {
+    "page": "p512",
+    "from": "1009A",
+    "to": "1010D",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "1009 / 1010",
+    "found": "Both columns collated word by word against chunks 0000-0001: agrees. 1010A 'ex numero' printed (also second printing p498): crux, no marker. No foot notes, no Greek, no figures; paragraph breaks only at capp. II and III, as in TEI."
+   },
+   {
+    "page": "p513",
+    "from": "1011A",
+    "to": "1012D",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "1011 / 1012",
+    "found": "Both columns collated word by word against chunks 0001-0002: agrees (the Virgil lines, 'omneis', 'pentemimeri' as TEI). No foot notes, no Greek, no figures; break only at cap. IV, as in TEI."
+   },
+   {
+    "page": "p514",
+    "from": "1013A",
+    "to": "1014D",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "1013 / 1014",
+    "found": "Both columns collated word by word against chunks 0002-0003. Three TEI faults, each confirmed on the second printing p500: 1013C 'atrum' (plate utrum, worn u), 1013D 'Quandoque: autem' (plate Quandoque autem, a broken to two dots), 1014C 'dant;' (plate comma). 'albi' 1014D printed on both printings. No foot notes, no Greek, no figures; break only at cap. V."
+   },
+   {
+    "page": "p515",
+    "from": "1015A",
+    "to": "1016C",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "1015 / 1016",
+    "found": "Both columns collated word by word against chunk 0003 to 1016C (end of the stint's range). 1015D our printing 'in ensa', second printing p501 'intensa': E11 patch. Right column below 1016C (cap. VII, chunk 0004) read only. No foot notes, no Greek, no figures; breaks only at capp. VI and VII."
+   },
+   {
+    "page": "p516",
+    "from": "1017A",
+    "to": "1018D",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "1017 / 1018",
+    "found": "Read in full for paragraph breaks, foot notes of every layer, Greek and figures: no foot notes, no Greek, no figures; capp. VIII, IX open here; no other break."
+   },
+   {
+    "page": "p517",
+    "from": "1019A",
+    "to": "1020D",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "1019 / 1020",
+    "found": "Read in full for paragraph breaks, foot notes of every layer, Greek and figures: no foot notes, no Greek, no figures; capp. X, XI open here; no other break. 1019B 'ut s:c?' worn i, for the stint that collates it."
+   },
+   {
+    "page": "p518",
+    "from": "1021A",
+    "to": "1022D",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "1021 / 1022",
+    "found": "Read in full for paragraph breaks, foot notes of every layer, Greek and figures: no foot notes, no Greek, no figures; capp. XII, XIII open here; no other break."
+   },
+   {
+    "page": "p519",
+    "from": "1023A",
+    "to": "1024D",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "1023 / 1024",
+    "found": "Read in full for paragraph breaks, foot notes of every layer, Greek and figures: no foot notes, no Greek, no figures; cap. XIV opens at the head of 1024; no other break."
+   },
+   {
+    "page": "p520",
+    "from": "1025A",
+    "to": "1026D",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "1025 / 1026",
+    "found": "Read in full for paragraph breaks, foot notes of every layer, Greek and figures: no foot notes, no Greek, no figures; Lib. I ends 1026A; LIBER SECUNDUS head under a full-width rule; Lib. II capp. I, II open at 1025B, 1025D; no other break."
+   },
+   {
+    "page": "p521",
+    "from": "1027A",
+    "to": "1028D",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "1027 / 1028",
+    "found": "Read in full for paragraph breaks, foot notes of every layer, Greek and figures: no foot notes, no Greek, no figures; cap. III opens 1028D; no other break."
+   },
+   {
+    "page": "p522",
+    "from": "1029A",
+    "to": "1030D",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "1029 / 1030",
+    "found": "Read in full for paragraph breaks, foot notes of every layer, Greek and figures: no foot notes, no Greek, no figures; no break; a tiny raised speck after 'Quibuscunque' 1029B is not a key (nothing at the foot)."
+   },
+   {
+    "page": "p523",
+    "from": "1031A",
+    "to": "1032D",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "1031 / 1032",
+    "found": "Read in full for paragraph breaks, foot notes of every layer, Greek and figures: no foot notes, no Greek, no figures; cap. IV opens 1032D; no other break."
+   },
+   {
+    "page": "p524",
+    "from": "1033A",
+    "to": "1034D",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "1033 / 1034",
+    "found": "Read in full for paragraph breaks, foot notes of every layer, Greek and figures: no foot notes, no Greek, no figures; one paragraph break INSIDE cap. IV at 1033B ('Nam possibile est ostendere', indented after a short line), already in the TEI; cap. V opens 1034B. Foot carries only the signature 'PATROL. LXIV.' / '33'."
+   },
+   {
+    "page": "p525",
+    "from": "1035A",
+    "to": "1036D",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "1035 / 1036",
+    "found": "Read in full for paragraph breaks, foot notes of every layer, Greek and figures: no foot notes, no Greek, no figures; cap. VI opens 1036D; no other break. 1035C 'f rte' worn o."
+   },
+   {
+    "page": "p526",
+    "from": "1037A",
+    "to": "1038D",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "1037 / 1038",
+    "found": "Read in full for paragraph breaks, foot notes of every layer, Greek and figures: no foot notes, no Greek, no figures; cap. VII opens 1037D; no other break."
+   },
+   {
+    "page": "p527",
+    "from": "1039A",
+    "to": "1040D",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "1039 / 1040",
+    "found": "Read in full for paragraph breaks, foot notes of every layer, Greek and figures: no foot notes, no Greek, no figures; capp. VIII, IX; work ends 1040D above a double rule and the title of In Topica Ciceronis commentaria. Ink blot over three lines of 1039B-C (accidit, et quis, quid utiles, respondere, nobis, principio erat, quispiam): to be read on the second printing (about p513)."
+   }
+  ]
+ }
+}
