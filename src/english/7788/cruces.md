@@ -861,3 +861,17 @@ division at s25), no polarity reversal found.
 All thirteen chunks are translated; `node scripts/verify-english.mjs 7788` → `verify OK: 13 chunks, columns/notes/sections aligned,
 no duplicate paragraphs`. **Apparatus across the work (stints 1–7): 2 `[sic:]` · 0 `[var:]` · 1 `[d:]` · 21 `[cj:]` · 0 `[ed:]` ·
 0 `[nt:]`** (3 + 2 + 2 + 4 + 2 + 6 + 2 `[cj:]`).
+
+## Orchestrator, after the blind read (2026-12-04)
+- **860C (0007 s15), OUR Latin-file defect, fixed.** The TEI dropped *non* in *dico quia si non est b, non est c*; the plate (third copy
+  p436) prints it and the English already rendered it. TEI patched (data/tei-patches/7788.json).
+- **855B–C (0004 s35), OUR English, re-pointed.** Following Migne's commas, the English attached each *non* to the wrong term and reversed
+  the term polarity of examples 3, 4, 6, 7, 8 against the scheme at 853B–854B. Re-pointed by attaching each *non … est* to the letter that
+  follows it (*cum sit a animatum, non est b animal, non est c homo*); no Latin word added or dropped.
+- **859C (0007 s5), OUR English, re-pointed:** "is not posited in one mode in both; but…" (the plate's semicolon falls after *non*;
+  the English had made the sentence assert the equimodal case).
+- **New `[cj:]` (reversals the English had carried unmarked):** 852D list lines 3 and 4 *animatum* → *inanimatum* (850B–C set *b* as
+  *inanimatum*); 873 list line 10 *inanimatum* → *animatum* (870C sets *c* as *animatum*); 865A *si enim non sit, est b* → *non sit b*
+  (E13: the step runs from not-*b*). Supersede the "rendered literally" entries for these sites.
+- Plate map: for cols 841–858 our scan runs (col + 7)/2, not (col + 11)/2 (blind reader; p428 = 849/850).
+- Blind read verified all 24 earlier markers; none unwarranted.

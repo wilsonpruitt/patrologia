@@ -236,6 +236,12 @@
    "find": "negahitur hoc modo:",
    "replace": "negabitur hoc modo:",
    "why": "TEI typo: both printings negabitur (C5g). Folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0860C",
+   "find": " dico quia si non est <hi>b,</hi> est <hi>c,</hi> propositum",
+   "replace": " dico quia si non est <hi>b,</hi> non est <hi>c,</hi> propositum",
+   "why": "The TEI dropped non: first printing (third copy p436, 300 dpi) dico quia si non est b, non est c; the proof's own conclusion agrees (blind read 2026-12-04). The English already rendered the plate. Folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
   }
  ]
 }
