@@ -43,14 +43,14 @@
   },
   {
    "col": "1036B",
-   "find": "bonum: malum",
-   "replace": "bonum et malum",
+   "find": "bonum:\nmalum",
+   "replace": "bonum et\nmalum",
    "why": "broken et read as colon on our scan; second printing p511 prints et. Found by C2d; folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
   },
   {
    "col": "1038D",
-   "find": "si int valde",
-   "replace": "si sint valde",
+   "find": "si\nint valde",
+   "replace": "si\nsint valde",
    "why": "E11: s dropped at line head on our scan; second printing p512 sint. Found by C2d; folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
   },
   {
