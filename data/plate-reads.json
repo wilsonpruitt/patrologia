@@ -22550,6 +22550,445 @@
     }
    ]
   },
+  "7773": {
+   "series": "pl",
+   "volume": 64,
+   "scan": "raw/scans/pl064/pl064.pdf (archive.org patrologiaecurs16goog)",
+   "page_map": "PDF page = (column + 11)/2 across the whole work (p361 = 711/712 ... p386 = 761/762), corners read on every page.",
+   "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf, a different printing, PDF page = (column - 7)/2 at these columns",
+   "reads": [
+    {
+     "from": "0711C",
+     "to": "0712D",
+     "depth": "full",
+     "date": "2026-12-03",
+     "page": "p361",
+     "corners_checked": true,
+     "corners_read": "711 / 712",
+     "found": "Preceding work (Prior Analytics, CAPUT XXVII-XXVIII) in the upper part; double rule; title block POSTERIORUM ANALYTICORUM ARISTOTELIS / LIBRI DUO, / AN. MANL. SEV. BOETIO INTERPRETE. / LIBER PRIMUS. (not in TEI). Work begins at 711C. Lower halves of both columns collated word by word against chunk 0000: agrees. No foot notes, no Greek, no figures; cap. I paragraph as in TEI."
+    },
+    {
+     "from": "0713A",
+     "to": "0714D",
+     "depth": "full",
+     "date": "2026-12-03",
+     "page": "p362",
+     "corners_checked": true,
+     "corners_read": "713 / 714",
+     "found": "Collated word by word against chunk 0000 (all four quadrants): agrees except 713A TEI 'numque' = plate 'namque' (patched; second printing p353 'namque' clean). 713C 'dualitas fit' printed (crux). 714B break 'Dico autem ad nos' as in TEI. Speck over 714A 'indemonstrabilibus' not a key. Foot: signature PATROL. LXIV. / 23 only. No notes, no Greek type (epistemonicon, symeter in Latin letters), no figures."
+    },
+    {
+     "from": "0715A",
+     "to": "0716D",
+     "depth": "full",
+     "date": "2026-12-03",
+     "page": "p363",
+     "corners_checked": true,
+     "corners_read": "715 / 716",
+     "found": "Collated word by word against chunks 0000-0001: agrees. 715A speck after 'est' not a key. 715B break 'Ponentes autem non' as in TEI. No foot notes, no Greek, no figures."
+    },
+    {
+     "from": "0717A",
+     "to": "0718D",
+     "depth": "full",
+     "date": "2026-12-03",
+     "page": "p364",
+     "corners_checked": true,
+     "corners_read": "717 / 718",
+     "found": "Collated word by word against chunks 0001-0002: agrees except 718C TEI 'ipsit' = plate 'insit' (300 and 600 dpi; patched; second printing p355 'insit' clean). 717C '[inest enim]' printed bracket (Migne's own). 718B 'monstrari, sed': comma with ink spur, TEI comma kept. isopleurum/isopleuron/scalenon in Latin letters. No foot notes, no Greek type, no figures."
+    },
+    {
+     "from": "0719A",
+     "to": "0720D",
+     "depth": "full",
+     "date": "2026-12-03",
+     "page": "p365",
+     "corners_checked": true,
+     "corners_read": "719 / 720",
+     "found": "Collated word by word against chunk 0002 to 720A 'quae insunt.' (end of chunk 0002, above CAPUT VII); rest of the page read. Agrees. 719B 'syllogismum, manifestum': comma with spur, kept. Left column scans as all-indented from page skew; no extra break. No foot notes, no Greek, no figures."
+    },
+    {
+     "from": "0720A",
+     "to": "0720D",
+     "depth": "full",
+     "date": "2026-12-03",
+     "page": "p365",
+     "corners_checked": true,
+     "corners_read": "719 / 720",
+     "found": "Right column from 720A 'Quoniam autem' (CAPUT VII) to the foot collated word by word against chunk 0003: agrees. 720C 'aritmethicam' printed ([sic:] fired; second printing p356 also 'aritmethicam'). No foot notes, no Greek, no figures."
+    },
+    {
+     "from": "0720C",
+     "to": "0720C",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "w2 p356",
+     "corners_checked": true,
+     "corners_read": "719 / 720",
+     "found": "Second printing, consulted at 720C: 'aritmethicam' printed (as our scan); 'perspectivo' where our scan has 'perspectiva' (our scan construes; nothing changes)."
+    },
+    {
+     "from": "0721A",
+     "to": "0722D",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "p366",
+     "corners_checked": true,
+     "corners_read": "721 / 722",
+     "found": "Read in full for paragraph breaks, foot notes of every layer, Greek and figures. 721A break 'Quoniam autem manifestum' as in TEI. Inline '[F. quoad]' (721D) and '[an. quaedam?]' (722A), Migne's own, in TEI. 'Bryson tetragonismon' (721B) in Latin letters. No foot notes, no Greek type, no figures; paragraphs as in TEI."
+    },
+    {
+     "from": "0722A",
+     "to": "0722C",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "w2 p357",
+     "corners_checked": true,
+     "corners_read": "(left clipped) / 722",
+     "found": "Second printing, consulted at 721A-722C: left margin clipped at 721A 'quod'. 722A 'esse | tem unitatem' (as our scan); 'communis' and 'aritmeticae' where our scan has 'communia', 'arithmeticae' (our scan construes). 722B 'ex iisque' (as our scan)."
+    },
+    {
+     "from": "0723A",
+     "to": "0724D",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "p367",
+     "corners_checked": true,
+     "corners_read": "723 / 724",
+     "found": "Read in full for paragraph breaks, foot notes of every layer, Greek and figures. 'arithmon' (724B) in Latin letters. No foot notes, no Greek type, no figures; paragraphs as in TEI."
+    },
+    {
+     "from": "0725A",
+     "to": "0726D",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "p368",
+     "corners_checked": true,
+     "corners_read": "725 / 726",
+     "found": "Read in full for paragraph breaks, foot notes of every layer, Greek and figures. No foot notes, no Greek type, no figures; paragraphs as in TEI."
+    },
+    {
+     "from": "0725C",
+     "to": "0725C",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "w2 p359",
+     "corners_checked": true,
+     "corners_read": "725 / 726",
+     "found": "Second printing, consulted at 725C: 'est igitur b in c, quod est non scintillare, quare et in c' (as our scan)."
+    },
+    {
+     "from": "0727A",
+     "to": "0728D",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "p369",
+     "corners_checked": true,
+     "corners_read": "727 / 728",
+     "found": "Read in full for paragraph breaks, foot notes of every layer, Greek and figures. No foot notes, no Greek type, no figures; paragraphs as in TEI."
+    },
+    {
+     "from": "0727A",
+     "to": "0727C",
+     "depth": "full",
+     "date": "2026-12-03",
+     "page": "p369",
+     "corners_checked": true,
+     "corners_read": "727 / 728",
+     "found": "Left column 727A-727C to 'quo modo diximus.' (end of chunk 0006) collated word by word: agrees. The rest of the page (CAPUT XII on, 727C-728D) is chunk 0007, not collated in this stint (stint 1 read it at depth 'read'). No foot notes in the part collated."
+    },
+    {
+     "from": "0727C",
+     "to": "0728D",
+     "depth": "full",
+     "date": "2026-12-03",
+     "page": "p369",
+     "corners_checked": true,
+     "corners_read": "727 / 728",
+     "found": "Left column from 727C 'Ignorantia autem' (CAPUT XII) to the foot, and the whole right column 728A-728D, collated word by word against chunk 0007: agrees. Band letters A-D on the TEI's anchor lines. No foot notes, no Greek, no figures."
+    },
+    {
+     "from": "0729A",
+     "to": "0730D",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "p370",
+     "corners_checked": true,
+     "corners_read": "729 / 730",
+     "found": "Read in full for paragraph breaks, foot notes of every layer, Greek and figures. Speck before 'CAPUT XV' not a key. No foot notes, no Greek type, no figures; paragraphs as in TEI."
+    },
+    {
+     "from": "0731A",
+     "to": "0732D",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "p371",
+     "corners_checked": true,
+     "corners_read": "731 / 732",
+     "found": "Read in full for paragraph breaks, foot notes of every layer, Greek and figures. No foot notes, no Greek type, no figures; paragraphs as in TEI."
+    },
+    {
+     "from": "0733A",
+     "to": "0734D",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "p372",
+     "corners_checked": true,
+     "corners_read": "733 / 734",
+     "found": "Read in full for paragraph breaks, foot notes of every layer, Greek and figures. No foot notes, no Greek type, no figures; paragraphs as in TEI."
+    },
+    {
+     "from": "0734A",
+     "to": "0734D",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "w2 p363",
+     "corners_checked": true,
+     "corners_read": "- / 734",
+     "found": "Second printing, consulted at 734A-D: 'in demonstrativi scientiis' (as our scan); 'si impar illud insit' where our scan has 'aliud' (our scan construes); 'et demonstratio non quod' (as our scan)."
+    },
+    {
+     "from": "0735A",
+     "to": "0736D",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "p373",
+     "corners_checked": true,
+     "corners_read": "735 / 736",
+     "found": "Read in full for paragraph breaks, foot notes of every layer, Greek and figures. 736C break 'Amplius, si universale' as in TEI (indented on the plate after a full line). No foot notes, no Greek type, no figures; paragraphs as in TEI."
+    },
+    {
+     "from": "0735A",
+     "to": "0735A",
+     "depth": "full",
+     "date": "2026-12-03",
+     "page": "p373",
+     "corners_checked": true,
+     "corners_read": "735 / 736",
+     "found": "Left column 735A from 'pium, si enim principia sunt' to 'analytice vero nunc.' (end of chunk 0010) collated word by word: agrees. The rest of the page (CAPUT XIX on) is chunk 0011, not collated in this stint. No foot matter in the part collated."
+    },
+    {
+     "from": "0735B",
+     "to": "0736D",
+     "depth": "full",
+     "date": "2026-12-03",
+     "page": "p373",
+     "corners_checked": true,
+     "corners_read": "735 / 736",
+     "found": "Left column from 735B (CAPUT XIX head, 'Monstratis autem his') to the foot, and the whole right column 736A-736D including CAPUT XX ('Cum autem sit omnis demonstratio ... de universali et particulari. Ostendentes ... dicemus. Videbitur ... ut quoniam isosceles ... indignior utique erit universalis particulari. Et primum ... altera ratio est,'), collated word by word against chunks 0011-0012: agrees with the TEI except 735B 'secundum quod u' (italic u, 600 dpi; second printing and TEI 'a': E11, English follows a) and 736B 'demonstratio;' (semicolon, 600 dpi; TEI and second printing comma; punctuation only). 735C 'iis quae per sunt' and 736B 'cathegorica' printed. 735B 'in-rit' worn e. Bands on the TEI anchor lines except 736C (letter one line above the TEI anchor; filed as observation). The top of the left column (735A, chunk 0010) was read in stint 3. No foot notes, no Greek, no figures."
+    },
+    {
+     "from": "0735B",
+     "to": "0736B",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "w2 p364",
+     "corners_checked": true,
+     "corners_read": "735 / 736",
+     "found": "Second printing, consulted at 735B-736B: 'secundum quod a' (our scan u); 'isoscelis' (our scan 'isosceli'; ours construes); 'iis quae per sunt' (as our scan); 'cathegorica' (as our scan); 'demonstratio,' comma (our scan semicolon)."
+    },
+    {
+     "from": "0737A",
+     "to": "0738D",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "p374",
+     "corners_checked": true,
+     "corners_read": "737 / 738",
+     "found": "Read in full for paragraph breaks, foot notes of every layer, Greek and figures. 738A break 'Amplius, si magis' as in TEI. No foot notes, no Greek type, no figures; paragraphs as in TEI."
+    },
+    {
+     "from": "0739A",
+     "to": "0740D",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "p375",
+     "corners_checked": true,
+     "corners_read": "739 / 740",
+     "found": "Read in full for paragraph breaks, foot notes of every layer, Greek and figures. No foot notes, no Greek type, no figures; paragraphs as in TEI."
+    },
+    {
+     "from": "0739A",
+     "to": "0740C",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "w2 p366",
+     "corners_checked": true,
+     "corners_read": "739 / 740",
+     "found": "Second printing, consulted at 740B-C: 'in demonstrabilia veniant' and 'et de d praedicari' (as our scan)."
+    },
+    {
+     "from": "0741A",
+     "to": "0742D",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "p376",
+     "corners_checked": true,
+     "corners_read": "741 / 742",
+     "found": "Read in full for paragraph breaks, foot notes of every layer, Greek and figures. No foot notes, no Greek type, no figures; paragraphs as in TEI."
+    },
+    {
+     "from": "0741A",
+     "to": "0742C",
+     "depth": "full",
+     "date": "2026-12-03",
+     "page": "p376",
+     "corners_checked": true,
+     "corners_read": "741 / 742 (both blotted; sequence and second printing p367 corner 742)",
+     "found": "Left column whole and right column to 742C 'ut numerus, magnitudo.' collated word by word against chunk 0014: agrees with the TEI. 741B 'demonstratorum' heavily inked on our scan (reads like 'demonstraterum'); second printing p367 'demonstratorum' clean; not a reading. Bands on the TEI anchor lines. Our work's range ends at 742C; CAPUT XXVI below it on the right column is chunk 0015 (not collated here). No foot notes, no Greek, no figures."
+    },
+    {
+     "from": "0742C",
+     "to": "0742D",
+     "depth": "full",
+     "date": "2026-12-03",
+     "page": "p376",
+     "corners_checked": true,
+     "corners_read": "741 / 742 (both blotted; second printing p367 742)",
+     "found": "Right column lower half only, from CAPUT XXVI ('Quod scientia et scibile ab opinatione et opinabili discrepent.') 'Scibile autem et scientia differunt' to the foot 'consequitur enim hic', collated word by word against chunk 0015 p1 s1-s8: agrees with the TEI except 742D 'et scire? et quare' (question mark on both printings, TEI none; punctuation observation) and the head's small 's' in 'scibile' (case only). 'perneces-|saria' printed as one word. Band D on the TEI anchor line ('lectus, et scientia'). Everything above CAPUT XXVI is stint 4's (chunk 0014). No foot notes, no Greek, no figures."
+    },
+    {
+     "from": "0743A",
+     "to": "0744D",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "p377",
+     "corners_checked": true,
+     "corners_read": "743 / 744",
+     "found": "Read in full for paragraph breaks, foot notes of every layer, Greek and figures. Lib. I ends; LIBER SECUNDUS head mid-page (744B); TEI 0743C/0744B order is the two-column order. 'ethicae'' speck not a key. Short right-column lines are chapter ends, not a figure. No foot notes, no Greek type, no figures; paragraphs as in TEI."
+    },
+    {
+     "from": "0745A",
+     "to": "0746D",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "p378",
+     "corners_checked": true,
+     "corners_read": "745 / 746",
+     "found": "Read in full for paragraph breaks, foot notes of every layer, Greek and figures. Foot: signature PATROL. LXIV. / 24 only. No foot notes, no Greek type, no figures; paragraphs as in TEI."
+    },
+    {
+     "from": "0747A",
+     "to": "0748D",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "p379",
+     "corners_checked": true,
+     "corners_read": "747 / 748",
+     "found": "Read in full for paragraph breaks, foot notes of every layer, Greek and figures. No foot notes, no Greek type, no figures; paragraphs as in TEI."
+    },
+    {
+     "from": "0749A",
+     "to": "0750D",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "p380",
+     "corners_checked": true,
+     "corners_read": "749 / 750",
+     "found": "Read in full for paragraph breaks, foot notes of every layer, Greek and figures. No foot notes, no Greek type, no figures; paragraphs as in TEI."
+    },
+    {
+     "from": "0749A",
+     "to": "0749D",
+     "depth": "full",
+     "date": "2026-12-03",
+     "page": "p380",
+     "corners_checked": true,
+     "corners_read": "749 / 750 (blotted; second printing p371 750)",
+     "found": "Left column only, 749A 'hominem, aliud est.' to 749D 'sed est syllogismus logicus ipsius quid est.' (incl. CAPUT VIII), collated word by word against chunk 0017: agrees with the TEI except 749A 'et montis | aenei' (two words across a line break on both printings; TEI fuses 'montisaenei'; pending patch). CAPUT IX below and the right column (750A-D) are chunk 0018, not collated here. Bands on the TEI anchor lines. No foot notes, no Greek, no figures."
+    },
+    {
+     "from": "0749D",
+     "to": "0750D",
+     "depth": "full",
+     "date": "2026-12-03",
+     "page": "p380",
+     "corners_checked": true,
+     "corners_read": "749 / 750 (blotted; second printing p371 750)",
+     "found": "Left column foot only: CAPUT IX 'De quid est, et quod est.' and 'Quo autem modo contingat dicemus, iterum di-' (everything above it is stint 5's, chunk 0017). Right column whole, 750A 'centes ex principio' to 750D CAPUT X 'et quae quid sunt,', collated word by word against chunk 0018: agrees with the TEI except 750C 'lunae, aut' (comma; TEI point; second printing p371 'lunae aut aut'; punctuation observation). 750B 'luna e' ink-filled, e/c not decidable; second printing p371 prints e clean (= TEI). Bands A, B, C, D on the TEI anchor lines ([0750A] inside di-|centes). No foot notes, no Greek, no figures."
+    },
+    {
+     "from": "0751A",
+     "to": "0752D",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "p381",
+     "corners_checked": true,
+     "corners_read": "751 / 752",
+     "found": "Read in full for paragraph breaks, foot notes of every layer, Greek and figures. No foot notes, no Greek type, no figures; paragraphs as in TEI."
+    },
+    {
+     "from": "0753A",
+     "to": "0754D",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "p382",
+     "corners_checked": true,
+     "corners_read": "753 / 754",
+     "found": "Read in full for paragraph breaks, foot notes of every layer, Greek and figures. No foot notes, no Greek type, no figures; paragraphs as in TEI."
+    },
+    {
+     "from": "0755A",
+     "to": "0756D",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "p383",
+     "corners_checked": true,
+     "corners_read": "755 / 756",
+     "found": "Read in full for paragraph breaks, foot notes of every layer, Greek and figures. No foot notes, no Greek type, no figures; paragraphs as in TEI."
+    },
+    {
+     "from": "0757A",
+     "to": "0758D",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "p384",
+     "corners_checked": true,
+     "corners_read": "757 / 758",
+     "found": "Read in full for paragraph breaks, foot notes of every layer, Greek and figures. No foot notes, no Greek type, no figures; paragraphs as in TEI."
+    },
+    {
+     "from": "0757A",
+     "to": "0757B",
+     "depth": "full",
+     "date": "2026-12-03",
+     "page": "p384",
+     "corners_checked": true,
+     "corners_read": "757 / 758",
+     "found": "Left column upper part only, 757A 'ctum est non differre. Quaerere autem' to 757B 'aut in omni, aut in specie determinans.', collated word by word against chunk 0021: agrees with the TEI. CAPUT XV below it ('Species facilius quam genera finiri.', 757B-C) and the right column are chunk 0022, not collated here. Bands A, B on the TEI anchor lines. No foot notes, no Greek, no figures in the part read."
+    },
+    {
+     "from": "0757B",
+     "to": "0758D",
+     "depth": "full",
+     "date": "2026-12-03",
+     "page": "p384",
+     "corners_checked": true,
+     "corners_read": "757 / 758",
+     "found": "Left column from CAPUT XV 'Species facilius quam genera finiri.' (757B) to the foot 'eadem est ratio. Nunc' (everything above CAPUT XV is stint 6's, chunk 0021); right column whole, 758A 'quidem secundum ea quae assignantur' to 'quare manifestum est quod' (758D), collated word by word against chunks 0022-0023: agrees with the TEI. 757C 'methaphoris' printed with h (both printings; attested spelling). 757D 'sunt c d e' first letter ink-filled, c/e not decidable at 600 dpi; second printing p375 open c (= TEI). 758C 'Si enim non,' mark under ink at the margin; second printing comma (= TEI). Bands C (757C), D (757D, beside the CAPUT XVI head's last line), A, B, C, D (758) on the TEI anchor lines; 758C and 758D at line ends (band observations). No foot notes, no Greek, no figures."
+    },
+    {
+     "from": "0759A",
+     "to": "0760D",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "p385",
+     "corners_checked": true,
+     "corners_read": "759 / 760",
+     "found": "Read in full for paragraph breaks, foot notes of every layer, Greek and figures. CAPUT XVIII begins 760C; letter schemes (a, b, c, d, e) are text. No foot notes, no Greek type, no figures; paragraphs as in TEI."
+    },
+    {
+     "from": "0761A",
+     "to": "0762B",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "p386",
+     "corners_checked": true,
+     "corners_read": "761 / 762",
+     "found": "Read in full for paragraph breaks, foot notes of every layer, Greek and figures. Work ends 762B 'omne autem similiter se habet ad rem omnem.' above a double rule; below it AN. MANL. SEV. BOETII / INTRODUCTIO AD SYLLOGISMOS CATEGORICOS begins at 761C (C7, 7787, not ours; its Greek 'prolegomena' at 761C belongs to C7). Only the upper half (761A-B, 762A-B) is 7773. No foot notes (either work's), no figures in 7773's part; no paragraph break in 761A-762B."
+    }
+   ]
+  },
   "7781": {
    "series": "pl",
    "volume": 64,

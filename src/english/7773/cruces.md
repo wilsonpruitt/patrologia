@@ -1198,3 +1198,17 @@ negations kept as printed are cruces 17 and 30. No negation was dropped or added
 ### Clean sentences
 
 Every stamp in 0022–0024 not named in a crux above construed as printed without a choice worth recording.
+
+## Orchestrator, after the blind read (2026-12-04)
+- **744B (0015 ⟦p3⟧ ⟦s2⟧), OUR defect, fixed.** *aut propter id quod amici sunt, quia inimici ejusdem sunt* parallels the first example of
+  the sentence: *propter id quod* names what is explained, *quia* gives the middle. Was "on account of the fact that they are friends, that
+  they are enemies" (middle and extreme swapped, against ⟦s3⟧); now "or that on account of which they are friends: that they are enemies of
+  the same man". Supersedes crux 13's construal.
+- **725D (0006 ⟦p1⟧ ⟦s11⟧), crux 31 expanded:** with the plate's commas the English says the wherefore IS shown in the non-convertible case,
+  which contradicts ⟦s3⟧ and *etenim in his … non propter quid*. The sense wants *propter quid non. Amplius in quibus …*. Plate p368 prints
+  the commas as the TEI; the English stays with the plate. A polarity site of the printed Latin.
+- 731B *inconvertibilibus*, 753C *factum esse posterius*, 755A *at non vero*: confirmed as polarity sites of the printed Latin (cruces 15, 20, 30).
+- *nihil … contingit esse* / *nihil erit accipere* (728B, 729C, 762A): reworded "nothing can …" (was "it is possible for nothing to …",
+  which weakens the claim).
+- Doubled negatives (*neque … non*, *neque … nullo*) are carried as printed throughout (convention); 726A *neque b in c nullo est* reads as
+  an affirmative in English and contradicts *non igitur respirat paries* (crux 33).

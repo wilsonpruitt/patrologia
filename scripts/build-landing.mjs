@@ -18,6 +18,8 @@ const read = f => fs.readFileSync(path.join(ROOT, f), 'utf8');
 
 // Recently Englished is editorial: newest first. Prepend when a work ships.
 const RECENT = [
+  // — 2026-12-04 session: Boethius's Latin translation of Aristotle, Posterior Analytics, two books on demonstration, scientific knowledge, definition and the first principles. DRAFT (Wilson to read).
+  'pl/64/interpretatio-posteriorum-analyticorum-aristotelis',
   // — 2026-12-03 session: Boethius, On the Different Topics, four books on the places of argument, dialectical and rhetorical, Themistius's division set beside Cicero's; Migne's diagrams traced, his table transcribed. DRAFT (Wilson to read).
   'pl/64/de-differentiis-topicis',
   // — 2026-12-03 session: Boethius's Latin translation of Aristotle, Sophistical Refutations, two books: the fallacies that only seem to refute, and how each is answered. DRAFT (Wilson to read).
