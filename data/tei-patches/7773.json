@@ -1,0 +1,19 @@
+{
+ "note": "Corrections to the Corpus Corporum TEI for 7773 (Interpretatio Posteriorum analyticorum Aristotelis, PL 64.711C-762B), applied by chunk-work.mjs BEFORE the transform. Read at the plate in stint 1 (C4a, 2026-12-03) on our scan raw/scans/pl064/pl064.pdf (PDF page = (column + 11)/2, corners read on all twenty-six pages p361 = 711/712 to p386 = 761/762) and, at both sites below, on the second printing raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (PDF page = (column - 7)/2 at these columns, corners read on p352 = 711/712, p353 = 713/..., p355 = .../718). PARAGRAPH BREAKS: the TEI's paragraphs are the plate's (the chapter openings of both books, plus the five breaks inside chapters at 714B 'Dico autem ad nos', 715B 'Ponentes autem non', 721A 'Quoniam autem manifestum', 736C 'Amplius, si universale', 738A 'Amplius, si magis', all already in the TEI); no further break is set anywhere in pp. 361-386 (every column checked by eye and by a line-geometry scan), so no paragraph patch is written. GREEK: none printed in this work (Greek terms appear in Latin letters: epistemonicon, isopleurum, tetragonismon, arithmon); none in the TEI. FOOT NOTES: checked zero, every layer. Both entries are digitization faults (both printings agree against the TEI). See src/english/7773/cruces.md.",
+ "patches": [
+  {
+   "col": "0713A",
+   "find": "alia numque quia sunt",
+   "replace": "alia namque quia sunt",
+   "why": "Digitization fault: TEI 'numque' (a non-word). Our scan p362 (300 dpi) prints 'alia namque quia sunt'; the second printing p353 prints 'alia namque quia sunt' clean. Both printings agree against the TEI.",
+   "work": "Interpretatio Posteriorum analyticorum (PL 64)"
+  },
+  {
+   "col": "0718C",
+   "find": "isosceles ipsit, et quando",
+   "replace": "isosceles insit, et quando",
+   "why": "Digitization fault: TEI 'ipsit' (a non-word). Our scan p364 (300 dpi and 600 dpi on the word, heavy ink but no descender) prints 'isosceles insit, et quando', the same verb as 'remotis insit primum' two lines below; the second printing p355 prints 'isosceles insit' clean. Both printings agree against the TEI.",
+   "work": "Interpretatio Posteriorum analyticorum (PL 64)"
+  }
+ ]
+}

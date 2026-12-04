@@ -1,0 +1,271 @@
+{
+ "_note": "Stint-scoped plate-read record, C4a (stint 1 of 7) for 7773, 2026-12-03. MERGE INTO data/plate-reads.json under works.7773 (later stints write -b/-c...). Corners read FIRST on every page. Pages 361-365 (cols 711C-720D) collated word by word against chunks 0000-0002 (to 720A); pp. 366-386 read in full for paragraph breaks, foot notes, Greek and figures (depth 'read'); p386 shared with C7 (7787), which begins at 761C. RESULT: the plate's paragraphs are the TEI's; checked zero on foot notes, every layer; no Greek type; no figures; 2 TEI patches (both digitization, both confirmed on the second printing); no marker fired.",
+ "7773": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 11)/2 across the whole work, corners read on every page p361 (711/712) to p386 (761/762)",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf, a different printing of PL 64; PDF page = (column - 7)/2 at these columns, corners read on p352 (711/712), p353 (713/...), p355 (.../718); consulted at 713A and 718C",
+  "reads": [
+   {
+    "page": "p361",
+    "from": "0711C",
+    "to": "0712D",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "711 / 712",
+    "found": "Preceding work (Prior Analytics, CAPUT XXVII-XXVIII) in the upper part; double rule; title block POSTERIORUM ANALYTICORUM ARISTOTELIS / LIBRI DUO, / AN. MANL. SEV. BOETIO INTERPRETE. / LIBER PRIMUS. (not in TEI). Work begins at 711C. Lower halves of both columns collated word by word against chunk 0000: agrees. No foot notes, no Greek, no figures; cap. I paragraph as in TEI."
+   },
+   {
+    "page": "p362",
+    "from": "0713A",
+    "to": "0714D",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "713 / 714",
+    "found": "Collated word by word against chunk 0000 (all four quadrants): agrees except 713A TEI 'numque' = plate 'namque' (patched; second printing p353 'namque' clean). 713C 'dualitas fit' printed (crux). 714B break 'Dico autem ad nos' as in TEI. Speck over 714A 'indemonstrabilibus' not a key. Foot: signature PATROL. LXIV. / 23 only. No notes, no Greek type (epistemonicon, symeter in Latin letters), no figures."
+   },
+   {
+    "page": "p363",
+    "from": "0715A",
+    "to": "0716D",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "715 / 716",
+    "found": "Collated word by word against chunks 0000-0001: agrees. 715A speck after 'est' not a key. 715B break 'Ponentes autem non' as in TEI. No foot notes, no Greek, no figures."
+   },
+   {
+    "page": "p364",
+    "from": "0717A",
+    "to": "0718D",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "717 / 718",
+    "found": "Collated word by word against chunks 0001-0002: agrees except 718C TEI 'ipsit' = plate 'insit' (300 and 600 dpi; patched; second printing p355 'insit' clean). 717C '[inest enim]' printed bracket (Migne's own). 718B 'monstrari, sed': comma with ink spur, TEI comma kept. isopleurum/isopleuron/scalenon in Latin letters. No foot notes, no Greek type, no figures."
+   },
+   {
+    "page": "p365",
+    "from": "0719A",
+    "to": "0720D",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "719 / 720",
+    "found": "Collated word by word against chunk 0002 to 720A 'quae insunt.' (end of chunk 0002, above CAPUT VII); rest of the page read. Agrees. 719B 'syllogismum, manifestum': comma with spur, kept. Left column scans as all-indented from page skew; no extra break. No foot notes, no Greek, no figures."
+   },
+   {
+    "page": "p366",
+    "from": "0721A",
+    "to": "0722D",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "721 / 722",
+    "found": "Read in full for paragraph breaks, foot notes of every layer, Greek and figures. 721A break 'Quoniam autem manifestum' as in TEI. Inline '[F. quoad]' (721D) and '[an. quaedam?]' (722A), Migne's own, in TEI. 'Bryson tetragonismon' (721B) in Latin letters. No foot notes, no Greek type, no figures; paragraphs as in TEI."
+   },
+   {
+    "page": "p367",
+    "from": "0723A",
+    "to": "0724D",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "723 / 724",
+    "found": "Read in full for paragraph breaks, foot notes of every layer, Greek and figures. 'arithmon' (724B) in Latin letters. No foot notes, no Greek type, no figures; paragraphs as in TEI."
+   },
+   {
+    "page": "p368",
+    "from": "0725A",
+    "to": "0726D",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "725 / 726",
+    "found": "Read in full for paragraph breaks, foot notes of every layer, Greek and figures. No foot notes, no Greek type, no figures; paragraphs as in TEI."
+   },
+   {
+    "page": "p369",
+    "from": "0727A",
+    "to": "0728D",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "727 / 728",
+    "found": "Read in full for paragraph breaks, foot notes of every layer, Greek and figures. No foot notes, no Greek type, no figures; paragraphs as in TEI."
+   },
+   {
+    "page": "p370",
+    "from": "0729A",
+    "to": "0730D",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "729 / 730",
+    "found": "Read in full for paragraph breaks, foot notes of every layer, Greek and figures. Speck before 'CAPUT XV' not a key. No foot notes, no Greek type, no figures; paragraphs as in TEI."
+   },
+   {
+    "page": "p371",
+    "from": "0731A",
+    "to": "0732D",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "731 / 732",
+    "found": "Read in full for paragraph breaks, foot notes of every layer, Greek and figures. No foot notes, no Greek type, no figures; paragraphs as in TEI."
+   },
+   {
+    "page": "p372",
+    "from": "0733A",
+    "to": "0734D",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "733 / 734",
+    "found": "Read in full for paragraph breaks, foot notes of every layer, Greek and figures. No foot notes, no Greek type, no figures; paragraphs as in TEI."
+   },
+   {
+    "page": "p373",
+    "from": "0735A",
+    "to": "0736D",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "735 / 736",
+    "found": "Read in full for paragraph breaks, foot notes of every layer, Greek and figures. 736C break 'Amplius, si universale' as in TEI (indented on the plate after a full line). No foot notes, no Greek type, no figures; paragraphs as in TEI."
+   },
+   {
+    "page": "p374",
+    "from": "0737A",
+    "to": "0738D",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "737 / 738",
+    "found": "Read in full for paragraph breaks, foot notes of every layer, Greek and figures. 738A break 'Amplius, si magis' as in TEI. No foot notes, no Greek type, no figures; paragraphs as in TEI."
+   },
+   {
+    "page": "p375",
+    "from": "0739A",
+    "to": "0740D",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "739 / 740",
+    "found": "Read in full for paragraph breaks, foot notes of every layer, Greek and figures. No foot notes, no Greek type, no figures; paragraphs as in TEI."
+   },
+   {
+    "page": "p376",
+    "from": "0741A",
+    "to": "0742D",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "741 / 742",
+    "found": "Read in full for paragraph breaks, foot notes of every layer, Greek and figures. No foot notes, no Greek type, no figures; paragraphs as in TEI."
+   },
+   {
+    "page": "p377",
+    "from": "0743A",
+    "to": "0744D",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "743 / 744",
+    "found": "Read in full for paragraph breaks, foot notes of every layer, Greek and figures. Lib. I ends; LIBER SECUNDUS head mid-page (744B); TEI 0743C/0744B order is the two-column order. 'ethicae'' speck not a key. Short right-column lines are chapter ends, not a figure. No foot notes, no Greek type, no figures; paragraphs as in TEI."
+   },
+   {
+    "page": "p378",
+    "from": "0745A",
+    "to": "0746D",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "745 / 746",
+    "found": "Read in full for paragraph breaks, foot notes of every layer, Greek and figures. Foot: signature PATROL. LXIV. / 24 only. No foot notes, no Greek type, no figures; paragraphs as in TEI."
+   },
+   {
+    "page": "p379",
+    "from": "0747A",
+    "to": "0748D",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "747 / 748",
+    "found": "Read in full for paragraph breaks, foot notes of every layer, Greek and figures. No foot notes, no Greek type, no figures; paragraphs as in TEI."
+   },
+   {
+    "page": "p380",
+    "from": "0749A",
+    "to": "0750D",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "749 / 750",
+    "found": "Read in full for paragraph breaks, foot notes of every layer, Greek and figures. No foot notes, no Greek type, no figures; paragraphs as in TEI."
+   },
+   {
+    "page": "p381",
+    "from": "0751A",
+    "to": "0752D",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "751 / 752",
+    "found": "Read in full for paragraph breaks, foot notes of every layer, Greek and figures. No foot notes, no Greek type, no figures; paragraphs as in TEI."
+   },
+   {
+    "page": "p382",
+    "from": "0753A",
+    "to": "0754D",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "753 / 754",
+    "found": "Read in full for paragraph breaks, foot notes of every layer, Greek and figures. No foot notes, no Greek type, no figures; paragraphs as in TEI."
+   },
+   {
+    "page": "p383",
+    "from": "0755A",
+    "to": "0756D",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "755 / 756",
+    "found": "Read in full for paragraph breaks, foot notes of every layer, Greek and figures. No foot notes, no Greek type, no figures; paragraphs as in TEI."
+   },
+   {
+    "page": "p384",
+    "from": "0757A",
+    "to": "0758D",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "757 / 758",
+    "found": "Read in full for paragraph breaks, foot notes of every layer, Greek and figures. No foot notes, no Greek type, no figures; paragraphs as in TEI."
+   },
+   {
+    "page": "p385",
+    "from": "0759A",
+    "to": "0760D",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "759 / 760",
+    "found": "Read in full for paragraph breaks, foot notes of every layer, Greek and figures. CAPUT XVIII begins 760C; letter schemes (a, b, c, d, e) are text. No foot notes, no Greek type, no figures; paragraphs as in TEI."
+   },
+   {
+    "page": "p386",
+    "from": "0761A",
+    "to": "0762B",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "761 / 762",
+    "found": "Read in full for paragraph breaks, foot notes of every layer, Greek and figures. Work ends 762B 'omne autem similiter se habet ad rem omnem.' above a double rule; below it AN. MANL. SEV. BOETII / INTRODUCTIO AD SYLLOGISMOS CATEGORICOS begins at 761C (C7, 7787, not ours; its Greek 'prolegomena' at 761C belongs to C7). Only the upper half (761A-B, 762A-B) is 7773. No foot notes (either work's), no figures in 7773's part; no paragraph break in 761A-762B."
+   }
+  ]
+ }
+}
