@@ -1,0 +1,111 @@
+{
+ "_note": "Stint-scoped plate-read record, C6b (stint 2) for 7789 (Dialogi in Porphyrium), chunks 0002-0003 (cols 15C-25C), 2026-12-03/04. MERGE INTO data/plate-reads.json under works.7789 (alongside -a). Corners read FIRST on every page; every page in range collated word by word at 300 dpi (column crops). Second printing read at the candidate sites. No notes of any layer in range.",
+ "7789": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf: (col+9)/2 for cols 15-26 (p12 = 15/16 ... p17 = 25/26), corners confirmed on each page.",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing): (col+9)/2, corners confirmed on p12 (15/16), p14 (19/20), p15 (21/22), p16 (23/24).",
+  "reads": [
+   {
+    "page": "p12",
+    "from": "0015",
+    "to": "0016",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "15 / 16",
+    "found": "15C-16D collated word by word = TEI (stint 2 range begins 15B 'Tunc ego: Praediximus', after the lemma). 16C 'colligetur', 16C 'utilitate promisit' as TEI. Greek 15C γενικώτατα = TEI. No notes."
+   },
+   {
+    "page": "p13",
+    "from": "0017",
+    "to": "0018",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "17 / 18",
+    "found": "17A-18D collated word by word = TEI. 17C comma 'sub eisdem, differentiis segregabis' as TEI. No notes."
+   },
+   {
+    "page": "p14",
+    "from": "0019",
+    "to": "0020",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "19 / 20",
+    "found": "19A-20D collated word by word = TEI. 19D 'nisi prius esset constaret' (= TEI; E11 against second printing 'esse', pending patch). 20A 'Animadvertere ... quam nunquam quidquam' = TEI. Greek 19B Φαντασίας (capital) = TEI. Reader's handwritten marks in the margin, not print. No notes."
+   },
+   {
+    "page": "p15",
+    "from": "0021",
+    "to": "0022",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "21 / 22",
+    "found": "21A-22D collated word by word = TEI except 22C 'appellentur' (TEI 'apellentur': pending patch). 21B 'ut animal vel Deus' (zoomed), 21C 'circa corporalia versantur' = TEI. 22B 'incipit' set without a stop; head DE GENERE.; lemma italic. No notes."
+   },
+   {
+    "page": "p16",
+    "from": "0023",
+    "to": "0024",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "23 / 24",
+    "found": "23A-24D collated word by word = TEI. 24A 'stricto et sentuoso' (non-word; [sic:] fired after the second printing confirmed it), 24B 'collationem' = TEI. Greek σχήματα, εἴδη 23C, σχήματα 24C = TEI. No notes."
+   },
+   {
+    "page": "p17",
+    "from": "0025",
+    "to": "0025",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "25 / 26",
+    "found": "25A-25C collated word by word = TEI, to the end of the lemma '... in eo quod quid sit, praedicetur.' (end of chunk 0003); the rest of the page (from 'Quod dicit toties') belongs to chunk 0004 and was not collated by this stint. No notes on the page."
+   },
+   {
+    "page": "w2 p12",
+    "from": "0015",
+    "to": "0016",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "15 / 16",
+    "found": "Second printing. 16C 'colligetur' and 'utilitate promisit' = first printing."
+   },
+   {
+    "page": "w2 p14",
+    "from": "0019",
+    "to": "0020",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "19 / 20",
+    "found": "Second printing. 19D 'nisi prius esse constaret' (construes; E11 source); 'inquisito' (defect; first printing 'inquisitio'). 19B 'finguntur, Φαντασίας Græci dicunt, generibus' omitting the line 'a nobis visa poterunt nominari. Ita ergo nunc de' (eye-skip)."
+   },
+   {
+    "page": "w2 p15",
+    "from": "0021",
+    "to": "0022",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "21 / 22",
+    "found": "Second printing. 22C 'appellentur' (= first printing; TEI typo). 21B 'ut anima vel Deus' (first printing 'animal'), 'ut prima post terminos incorporalia', 'incorporaliter sint genere'; 22D 'participio generis', 'aquivocum'."
+   },
+   {
+    "page": "w2 p16",
+    "from": "0023",
+    "to": "0024",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "23 / 24",
+    "found": "Second printing. 24A 'stricto et sentuoso' (= first printing: Migne's own type, [sic:] stands). 24B 'collationem' = first printing."
+   }
+  ]
+ }
+}

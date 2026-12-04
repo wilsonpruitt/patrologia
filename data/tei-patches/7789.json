@@ -35,6 +35,18 @@
    "replace": "alias esse separabiles, alias inseparabiles,</hi></p>\n<p>Hoc est quod hic nunc divisio",
    "why": "paragraph break the plate sets at col. 49C, p. 28 (the italic lemma ends on a short line and 'Hoc est quod hic nunc divisio' begins a new line); the TEI runs it on",
    "work": "Dialogi in Porphyrium (PL 64)"
+  },
+  {
+   "col": "0019D",
+   "find": "nisi prius esset constaret",
+   "replace": "nisi prius esse constaret",
+   "why": "E11: our scan p14 esset does not construe; second printing p14 esse (C6b). Folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0022C",
+   "find": "quae uno vocabulo apellentur,",
+   "replace": "quae uno vocabulo appellentur,",
+   "why": "TEI typo: both printings print appellentur (C6b). Folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
   }
  ]
 }

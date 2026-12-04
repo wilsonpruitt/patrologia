@@ -327,3 +327,169 @@ Every negation in the Latin of s1–s130 and of the lemma was checked against th
 | s129 | *non absurde* | not absurdly |
 
 There are no reversals and no dropped or added negations. The English supplies no negation the Latin lacks.
+
+## Stint 2 (chunks 0002–0003)
+
+**Stint 2 (C6b, Opus, 2026-12-03/04).** Translated chunks **0002** (15C–22B, the one printed paragraph of 2,954 words) and **0003**
+(22B–25C, 1,415 words) against the plate, collated word by word on `raw/scans/pl064/pl064.pdf` pp. 12–17 (corners 15/16, 17/18,
+19/20, 21/22, 23/24, 25/26; the range ends at 25C with the lemma *… in eo quod quid sit, praedicetur.*, and chunk 0004 begins at
+*Quod dicit toties*). The second printing (`raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf`, (col + 9)/2) was read at pp. 12, 14,
+15 and 16 for every candidate site. No foot note of any layer on pp. 12–17 (stint 1's checked zero holds). Greek in range
+(γενικώτατα 15C, Φαντασίας 19B, σχήματα and εἴδη 23C, σχήματα 24C) = TEI. Every glossary rendering and convention of §0–§1 is kept;
+nothing of §2–§4 is changed.
+
+**Apparatus fired in chunks 0002–0003: 1 `[sic:]` (0003 s29) · 0 `[var:]` · 0 `[d:]` · 0 `[cj:]` · 0 `[ed:]` · 0 `[nt:]`.**
+**Pending TEI patches: 2** (`data/briefs/7789-PENDING-TEI-PATCHES.md`): 19D *esset constaret* → *esse constaret* (E11), 22C
+*apellentur* → *appellentur* (TEI typo). The English renders the patched readings.
+
+**Printing differences in this range that change nothing** (the first printing = TEI construes; the English follows it):
+
+| Col. | First printing / TEI | Second printing |
+|---|---|---|
+| 19B | *finguntur. Φαντασίας … dicunt, a nobis visa poterunt nominari. Ita ergo nunc de generibus* | *finguntur, Φαντασίας … dicunt, generibus*: the line *a nobis visa … nunc de* is omitted (eye-skip) |
+| 19D | *inquisitio* | *inquisito* |
+| 21B | *ut prima post terminos incorporalitas* | *incorporalia* |
+| 21B | *ex quo incorporalitatis sint genere* | *incorporaliter* |
+| 22B | *ut placet, inquit, simulque sic incipit* (no stop; TEI adds a period) | *Ut placet … incipit :* |
+| 22D | *participatio generis*; *non aequivocum* | *participio generis*; *non aquivocum* |
+
+### Cruces, chunks 0002–0003
+
+1. **0002 s2 *quo elucubratior animus auditoris exercitatiorque*.** *elucubratior* (worked out by lamplight) is rendered "more worked
+   up by study", beside "more exercised".
+2. **0002 s3 *cum omnium sermonum significantium varietatem diversa rerum summa divideret*.** *diversa rerum summa* is read as ablative
+   ("by the diverse sum of things"), with Aristotle as the unexpressed subject of *divideret, secaret, secuit, nominavit*. *sermo* is
+   logical here: "utterances" (glossary).
+3. **0002 s10 *Quod Aristotelica subtilitas … tractavit, definit vero*.** The sentence opens with *Quod* and has no governing clause
+   (after *Amplius.*, s9). Rendered "That the Aristotelian subtlety …", kept unresolved. *veniretur* is impersonal: "before the order
+   of the predicaments was come to".
+4. **0002 s12.** The stamp holds two sentences, the second after the column mark: *[0016A] Animal enim et homo univocum est.* Kept
+   inside s12 as stamped. *genus vero speciesque convertitur* (singular verb) is rendered "genus and species are converted".
+5. **0002 s16 *Aequivoca vero qui fuerint, …*.** An anacoluthon: the subject is dropped for *in his eisdem aequivocis constat*. Kept.
+6. **0002 s26 *ad aliquid relationis propria*.** Both the category name *ad aliquid* and the noun *relatio* are printed, so the English
+   gives 'of the relation "to something"' and does not collapse them into the glossary's single "relation".
+7. **0002 s27 *Videsne ut … interserat, et … colligetur?*** The future indicative after a subjunctive is printed in both printings
+   (p12; w2 p12). Rendered "will be bound".
+8. **0002 s28 *Non mendax igitur Porphyrius de hac cognitione, harum quinque rerum nobis in categorias, utilitate promisit*.**
+   *utilitate* is ablative in both printings (p12; w2 p12), where *utilitatem* is expected as the object of *promisit*. Rendered as an
+   ablative of manner, "with usefulness", and the sentence kept close to the Latin order. A real word, sound type: no marker.
+9. **0002 s31 *Hoc ita posito ad generalissimorum generum definitionem nihil genera et species utilitatis habere*.** The opponent's
+   inference in accusative and infinitive, with no verb of saying. Kept as a fragment ("This being so laid down, that …").
+10. **0002 s34 *nullius unquam terminus definitionis aptabitur*.** Rendered "the boundary of definition of none will ever be fitted".
+    The sense wanted is probably "of no [higher genus]", since the same sentence goes on to say that differences and properties form the
+    boundary of the definition. The plate (p13) = TEI. *terminus definitionis* = "boundary of definition" (cf. 7764 *terminus*
+    "boundary").
+11. **0002 s48 *res quae sunt sub eisdem, differentiis segregabis*.** The plate (p13) sets a comma after *eisdem*. s54 shows that the
+    sense is "the things which are under the same differences", and the English reads it so. The comma is noted here.
+12. **0002 s49–s53 *hinnibile*.** Rendered "hinnible" (an English word: able to neigh), so that it pairs with "risible".
+13. **0002 s52 *Nam cum sub eadem differentia sint irrationalia …, nec est ulla alia …*.** A fragment closed by its own period on the
+    plate. s53 completes the thought. Kept as stamped. *irrationabilia* (s50) and *irrationalia* (s52) are both "irrational".
+14. **0002 s57 *Hermagorae in prima Rhetoricorum disputatione*.** This is Cicero, *De inventione* I. As in §3.17, the English names only
+    what Boethius names: "the first disputation of the *Rhetorics*".
+15. **0002 s73–s128 *corporalis / corporeus*.** Both are "corporeal" (and *incorporalis / incorporeus* both "incorporeal"). Boethius
+    alternates them without distinction (s93–s96). s78 *incorporabili intelligentia* (a late form of the same adjective) is
+    "incorporeal intelligence". *incorporalitas* = "incorporeality".
+16. **0002 s81–s82.** s81 is a fragment (*Has igitur mentis considerationes, quae … finguntur.*). The plate (p14) sets a period, and s82
+    supplies the verb (*Φαντασίας Graeci dicunt*). *visa* = "appearances". The second printing's comma and its omitted line are in the
+    table above.
+17. **0002 s83, Horace.** The verse (*Humano capiti cervicem pictor equinam jungere si velit*) is roman in the plate and the TEI, and
+    roman in the English. It is not identified beyond Boethius's "that verse of Horace".
+18. **0002 s92 *nisi prius esse constaret*** (E11; pending patch 1). The TEI and the first printing (p14) read *esset constaret*, two
+    finite verbs, which does not construe. The second printing (w2 p14) prints *esse constaret*. The English, "unless it first stood
+    that they were", follows the second printing. No marker.
+19. **0002 s97 *Animadvertere igitur vehementissime, quam nunquam quidquam a te animadversum fuit*.** Rendered "Take notice, then, most
+    vehemently, as never anything was noticed by you". *quam* is read as "(more) than", with the comparison carried by the
+    superlative. The plate (p14) = TEI.
+20. **0002 s98.** A fragment of two *quoniam* clauses with no main verb. The question follows in s99 (*Quaeritur*). Kept.
+21. **0002 s109 *si incorporalibus quidem accidit incorporale esse*.** Rendered literally: "if it befalls incorporeal things indeed that
+    it is incorporeal". The sense is "what befalls incorporeal things is incorporeal" (cf. s110).
+22. **0002 s112 *hoc ipsum integrum videri possit*.** *integrum* = "whole" (sound, complete), as printed.
+23. **0002 s120 *quae manifeste incorporalia esse indubitatum est*.** Rendered "and that these are manifestly incorporeal is not to be
+    doubted". *indubitatum* is kept as a negative.
+24. **0002 s122 *quae omnino corpora non patiuntur, ut animal vel Deus*.** The first printing (p15, read zoomed) prints *animal*; the
+    second printing (w2 p15) prints *anima*. Neither fits the argument well. *anima* is the example of the THIRD class in the same
+    sentence (*ut anima*), and s128 gives *animus* for the class that is never joined to body. *animal* construes, so E11 does not
+    apply: the English has "an animal", and there is no marker. Flagged for the blind read.
+25. **0002 s122/s128/s132 *prima post terminos incorporalitas*.** Rendered "the first incorporeality after the boundaries". s134
+    glosses *termini* as "the extremities of those figures which are in geometry" (*terminus* = "boundary", as in 7764).
+26. **0002 s125 *circa corporalia versantur*.** Both printings (p15; w2 p15) read *corporalia*, where the argument (incorporeal things,
+    divided through things that lack body) seems to want *incorporalia*. The English renders the print, "they are occupied about
+    corporeal things". No marker: it is a real word and the type is sound. Flagged for the blind read (Pattern 18 may apply).
+27. **0002 s129 *habita in res alia consideratione aut conjectura*.** Boethius re-quotes the lemma (0001 s2, §3.25). The English reuses
+    the lemma's words: "another consideration or conjecture into the matters being held".
+28. **0002 s134 *Macrobii Theodosii … librum quem de Somno Scipionis composuit*.** Name as printed. The title is italic in the English
+    only (§1): *On the Dream of Scipio*.
+29. **0002 s136 *Tunc Fabius, ut placet, inquit*.** The plate has a comma, not a colon, after *Fabius*. The English uses the §1 formula
+    "Then Fabius:". The plate (p15) sets no stop after *incipit*; the TEI and the stamp end the sentence there.
+30. **0003 p1, the lemma *DE GENERE*.**
+    - *ad se invicem, et ad aliquem quodam modo se habentium* = "holding themselves in a certain way toward one another and toward
+      someone". The phrase is kept the same at s25 and s27, where Boethius parses it.
+    - *Dardanidum genus*: "the genus of the Dardanidae". In this chapter *genus* stays "genus" even where it means race or stock,
+      because the argument is about the equivocity of the name.
+    - The lemma breaks off at *genitus est* without a stop (plate p15 = TEI).
+31. **0003 p2 s4 *ut si quis hanc, verbi gratia, statuam Veneris appellet*.** Rendered word for word: "as if anyone should call this,
+    for example, the statue of Venus". s6 *vere Veneris* is an adverb on the first printing ("truly … of Venus").
+32. **0003 s7 *appellentur*** (pending patch 2). The TEI reads *apellentur*; both printings (p15; w2 p15) print *appellentur*. *praevisa*
+    is kept as a bare participle: "which Porphyry made, foreseen".
+33. **0003 s12.** *aries* = "ram" (equivocal: the animal, the sign, the engine). The second half (*quidquid aequivocum est, ut aries,
+    namque … non est in eis*) is an anacoluthon and is kept.
+34. **0003 s14 *vocari semel genus*.** *semel* = "first" (once, in the first place), against *Secundo … loco* (s15) and *Tertium* (s16).
+35. **0003 s29 *stricto et sentuoso brevitatis vinculo*: `[sic: *sentuoso*]`.** Read on BOTH printings (p16 col. 24A; w2 p16): each
+    prints *sentuoso*. This is not a Latin word. The likely reading is *sentoso* ("thorny", from *sentis*); *sinuoso* ("winding") is
+    possible. The English renders the sense, "tight and thorny", with Migne's type in the marker.
+36. **0003 s31 *Sed rursus particula, si ad hoc connectatur …, ut sit ordo.*** "the particle 'again'" (= *rursus*). The plate sets a
+    period after *ordo*, and the reordered text follows as s32. Kept as stamped.
+37. **0003 s32 *collationem*.** Both printings (p16 24B; w2 p16) print *collationem* ("collation", a bringing together) where the lemma
+    and s27 have *collectio*. It is a real word with sound type. Rendered "collation". No marker.
+38. **0003 s35 *Proprie tamen et simplicissimae expositionis est*.** Rendered "Yet it belongs properly to the simplest exposition, too".
+    The *et* is taken as "too".
+39. **0003 s43 *Aliter dicitur genus …*.** Porphyry is quoted in roman (plate p16 = TEI) and is roman in the English.
+40. **0003 s52 *Quisquis enim fuit Capis pater, qui Capuam condidit, si solum filium Capim progenuit*.** *Capis pater* is read as "the
+    father Capys", who begot a son Capys. The second half (*quod quoniam est idoneum genus illud …*) has no main verb and is kept.
+41. **0003 s56 / p3.** *His igitur expeditis sequitur* runs straight into the lemma with no stop (plate p17 = TEI). In the lemma,
+    *Toties* = "so many times". *ad plurimas differentias specie distantes* is rendered as printed, "of very many differences differing
+    in species". *in eo quod quid sit* = "in respect of what it is".
+
+**Cruces (stint 2): 41.**
+
+### Polarity read (chunks 0002–0003)
+
+Every negation in the Latin of 0002 s1–s136 and 0003 p1–p3 was checked against the English. All are kept as printed. These are the
+sites where a reversal would be easiest:
+
+| Site | Latin | Kept as |
+|---|---|---|
+| 0002 s19 | *nisi … nullo nunquam tempore* | unless … at no time ever |
+| 0002 s28 | *Non mendax* | Not lying |
+| 0002 s30 | *nihil omnino prodesse, quod non sit …, … non possit, … non haberet, … non esset* | of no profit at all … is not to be … cannot … had no … would not be |
+| 0002 s34 | *nullius unquam … aptabitur* | of none will ever be fitted |
+| 0002 s35 | *non poteris … non labores* | will not be able … should not labour |
+| 0002 s38 | *nihil prodesse non dubium est* | is of no profit … is not doubtful |
+| 0002 s42 | *supersedere* | to forbear |
+| 0002 s60 | *nullius unquam rei* | of no thing … ever |
+| 0002 s64 | *nullas unquam res* | never … any things |
+| 0002 s65 | *si non … perspicias* | if you do not look into |
+| 0002 s68 | *Non … fungeretur, si* | would not discharge … if |
+| 0002 s85 | *nec esset … si non sint* | nor would there be … if they were not |
+| 0002 s87 | *non possint … non dubites* | cannot … should not doubt |
+| 0002 s93 | *nullus dubitat … nullis sensibus* | no one doubts … by no senses |
+| 0002 s97 | *quam nunquam quidquam* | as never anything |
+| 0002 s99 | *neque … neque … non fuerant* | neither … nor … had not been |
+| 0002 s101 | *non genus utrumque … nihil horum* | not both … none of these |
+| 0002 s116 | *nulla … nisi* | no … unless |
+| 0002 s120 | *indubitatum* | not to be doubted |
+| 0002 s122 | *non patiuntur … non possunt* | do not allow … cannot |
+| 0002 s127–128 | *nunquam … nunquam … nunquam* | never (three times) |
+| 0002 s129 | *non quatenus* | not so far as |
+| 0002 s131 | *non omnino* | not altogether |
+| 0002 s133 | *nihil … profuturus* | will profit … nothing |
+| 0003 s10 | *non discrepant* | do not disagree |
+| 0003 s12 | *non sunt sub una …, non censetur, non est* | are not under one … is not reckoned … there is not |
+| 0003 s19 | *non putant* | do not think |
+| 0003 s31 | *non titubat* | does not stagger |
+| 0003 s47 | *neutrum neutro* | neither … to the other |
+| 0003 s52 | *numquam … nisi …, non potest, nisi* | never … but only … cannot … unless |
+| 0003 s54 | *non aequali … non convenit* | not … equal … does not fit |
+| 0003 s55 | *nisi … non merito, sed natura, … non possunt* | unless … not by merit but by nature … cannot |
+
+There are no reversals and no dropped or added negations.
