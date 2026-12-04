@@ -296,3 +296,119 @@ Latin of 1016C–1026A checked against the English, sentence by sentence. One pl
 polarity sites (1020A *apparens est secundum rem*, 1024A *juste agere*) are rendered as printed (cruces 15, 27).
 
 **Cruces count, stint 2: 30** (plus two pending TEI patches).
+
+## Stint 3 (chunks 0008–0010, cols 1025B–1032C): cruces
+
+Stint 3 (C2c, Opus, 2026-12-03): chunks **0008–0010** (Lib. II capp. I–III, 3,076 Latin words) translated and collated word by word at
+the plate: our scan pp. 520 (from 1025B, below the rule) – 523 (to 1032C, above the head of cap. IV), corners read first on each
+(1025/1026, 1027/1028 [right corner ink-damaged, read by sequence], 1029/1030, 1031/1032); second printing pp. 506 (1025/1026) and
+508 (1029/1030) at the sites below. §0–§2 and every stint-1/stint-2 rendering kept.
+
+**Apparatus fired in 0008–0010: 0 `[sic:]` · 0 `[var:]` · 0 `[d:]` · 0 `[cj:]` · 0 `[ed:]` · 0 `[nt:]` (no `[cn:]` exists).**
+No digitization fault found: the TEI agrees with our scan word for word on all four pages, and where our scan is damaged
+(1030A, 1030B) the TEI agrees with the clean second printing. No pending TEI patch. No foot notes, no Greek, no figures on
+pp. 520–523 (stint 1's checked zero confirmed); paragraph breaks only at Lib. II capp. I, II, III, as in the TEI. Cap. III
+(1028D–1032C) is one printed paragraph of 1,779 words, kept whole.
+
+**Glossary additions (stint 3; later stints keep these):**
+
+| Latin | English | note |
+|---|---|---|
+| *sic* (as an answer); *sic vel non (dicere / respondere)* | Yes; yes or no | 1026C, 1027C, 1028A, 1029C, 1030C; *quod est ut sic, est autem ut non* (1029B) "that it is in one way so, and in another way not"; *quod sic, et quod non sic* (0007) stays "so" |
+| *conscire* | to be privy (to) | 1029A–C *non conscire scientem* "the knower not to be privy" |
+| *peccatum* | error | 1027A *peccatum est* |
+| *sententia* | sentence | 1028C *vocant enim sententias, et veras opiniones, et totas negationes* |
+| *hoc aliquid; quale quid* | a this-something; a what-sort | 1032A–B; *quid est* "what it is" |
+| *exponere; expositum* | to set out; what was set out | 1032A–B |
+| *tertius homo* | the third man | 1032A |
+| *calculus* | counter | as 0000 |
+| *citharizare* | to play the cithara | 1030A–B |
+| *pessundare* | to trample down | 1031D, 1032C |
+| *annuere* | to nod assent | 1031B, as stint-1 *innuere* |
+| *praeinstare* | to bring the instance first | 1028C, as 0007 *prius instare* |
+| *operae pretium afferre* | to be worth the effort | 1027C |
+| *transferre nomina; metaphora* | to transfer names; metaphor | 1028C |
+
+1. **1025C** *nam si is qui in orationibus est consocius*: *consocius* "a partner in speeches".
+2. **1025D** *id quod citius et tardius, ex exercitatione sit magis*: both printings print *sit* (our scan p520, the s matching *sic*
+   on the same line; second printing p506 *sit*); *fit* would be the expected verb and is not printed. *sit* construes ("is more from
+   exercise"); rendered as printed.
+3. **1025D** *si manifestum quidem sit nobis, immediati autem simus*: *immediati* (literally "without a middle") is rendered by the
+   sense the sentence fixes against *ex exercitatione*, "but we are unpractised". Both printings agree.
+4. **1025D** *nam et illic solventes quandoque componere verum non possumus*: *verum* taken as the noun ("what is true"), the
+   participle *solventes* kept to §0 "solve": "for there too, solving, we sometimes cannot compose what is true".
+5. **1026B** *quare ut non videantur, emendandi sunt*: "so that they must be corrected so as not to seem to".
+6. **1026C** *quamvis quam maxime contingit in idem ferat*: does not construe smoothly; rendered close to the words, "however much it
+   happens to bear upon the same thing". Not emended; both printings agree.
+7. **1026C** *Si vero dividens interrogasset … non certa esset redargutio*: printed *non certa* (both printings); rendered as printed,
+   "the refutation would not be certain". Not a polarity change.
+8. **1026C** *sic vel non respondere eum qui interrogatur*: our scan p520 and TEI *interrogatur*; second printing p506 *qui interrogant*.
+   Printing difference, ours construes; nothing changes.
+9. **1026C** *quia diviso sufficienter*: our scan p520 and TEI *diviso*; second printing p506 *divisio*. Printing difference, ours
+   construes (ablative absolute); nothing changes.
+10. **1026D** *Eadem namque erit oratio Coriscum, ei quae est hunc Coriscum musicum esse*: the accusative *Coriscum* is the example;
+    rendered "the speech 'Coriscus' will be the same as that which is 'this Coriscus to be musical'".
+11. **1027A–B** *Si autem duas interrogationes non unam facit quisquam interrogationem … nonne redargutio an non?*: printed as one
+    question; rendered "And if someone does not make two questions one question, the captious inference will not come about on account of
+    equivocation or amphiboly: is it not a refutation, or not?"
+12. **1027D** *addendum videri*: "one must add 'to seem'" (the word to be added is the infinitive itself).
+13. **1027D** *Quia autem quo pacto petitur quod est in principio, manifestum putant omnino (si sint propinquae) interimendum, et non
+    concedenda esse ulla*: the sentence has no main clause as printed, and *propinquae* has no noun (propositions understood); rendered
+    close to the words, the anacoluthon kept.
+14. **1028A** *In iis igitur quae proprie dicuntur nominibus*: "which are said by names properly".
+15. **1028A** *quae autem subintelligentes proponimus*: "the things we propose understanding something beneath".
+16. **1028B–C** *Quoniam autem quaedam quidem eorum quae dicuntur plures eum qui non concedit falsum dicere aiunt … in quibus igitur
+    incertum est …; utrum in iis quae sunt ut sententiae*: anacoluthic as printed (no main verb for *Quoniam*); *plures* "the many";
+    rendered close to the words. Both printings agree.
+17. **1028C** *praeinstandum est et praedicendum*: "he must bring the instance first and say it beforehand" (as 0007).
+18. **1029A** *Differt autem plurimum, et interrogantem, et non, solvere orationem*: *interrogantem* (active) as printed: "both when
+    questioning and when not".
+19. **1029A** our scan p522 *Earum … redargutionum*, *utrum vera sit conclusio*; second printing p508 *redargutionem*, *vera si
+    conclusio*. Printing differences, ours construes; nothing changes.
+20. **1029B** *Et duplex quidem quandoque est ens, quandoque non est ens, et quandoque significat duplex; hoc quidem ens, illud vero non
+    ens*: *ens* "a being"; rendered as printed.
+21. **1029C** *Sed non sic scientes, non enim est idem, quod non est conscire, atque sic quidem non esse scientes*: rendered close to
+    the words, "But not those who know thus; for it is not the same, what it is not to be privy, and thus not to be knowers".
+22. **1029D** *ora et hora*: kept in Latin (§1, the example turns on the aspirate and accent), with the plain senses "shores" / "hour";
+    *et illic autem jam signa faciunt* "and there, moreover, they already make signs".
+23. **1030A** *videre oculis percussum / oculis percussum videre*: the amphiboly is in the order; kept in Latin with both senses (§1).
+24. **1030A** *Pyraeo*: the plate's spelling stands, "the Pyraeus" (§1 names as printed).
+25. **1030A** *Putasne quorum scientiae bonae … quare mala disciplina, malum.*: printed without a question mark; the English keeps none.
+    *malum* "evil" (noun) here, *malus sutor* "bad shoemaker".
+26. **1030A** *An aliud significat divisum?*: our scan p522 and TEI *significat*; second printing p508 *significabat*. Printing
+    difference; nothing changes.
+27. **1030A** *sic et ipsa fa-|cies?*: our scan p522 prints *fa-|c e·?* (the i and s of *facies* not inked; read at 300 and 600 dpi);
+    second printing p508 *fa-|cies?* clean; TEI *facies*. Damaged type on our copy; the TEI agrees with the clean printing; nothing changes.
+28. **1030B** *non idem autem esse ut potest, et omnino ut potest facere*: on our scan p522 the second *ut* (end of the line, before
+    *potest facere*) reads as *et* at 600 dpi (worn or turned type cannot be excluded); second printing p508 *omnino ut* clean; TEI *ut*.
+    Our printing's *et* does not construe, the other does: E11 reading, and the TEI already carries it; no patch, no marker.
+29. **1030C–D** *putasne est quod habitas domus? … ne est quod habitas … ne esse quod habitas domum*: kept in Latin (§1), since the
+    catch turns on *-ne* / *ne*, with the plain sense in parentheses; the question-mark count kept with the Latin.
+30. **1030D** *secatur, uritur, operatur … currere, videre … operari aliquid*: kept in Latin with the plain senses (§1): the argument
+    turns on *operatur / operari*, passive in form and active in sense.
+31. **1030D** *et secari fieri aliquid*: "and that to be cut is for something to be done".
+32. **1031A** *si ad unam aspiciens dicat aequivocum*: "whether he says the equivocal looking to one meaning" (*unam* has no noun;
+    "meaning" supplied).
+33. **1031A** *quantum autem habet aliquot, non necesse est tot amittere*: "but however much he has, some number, it is not necessary to
+    lose so many"; *aliquot* "some number" also in *nam decem aliquot*.
+34. **1031C** *quidam autem et ut quod habet accepit*: "and some also as: what he has, he received".
+35. **1031C** *ut si est quidem quod est, est etiam quod non est solutio*: hard to construe as printed; rendered "as, if the solution is
+    'what is', it is also 'what is not'". Not emended.
+36. **1032A** *ambo haec neutrum* "both these: neither"; *An haec quidem omne, quod autem non omne?* "Or is this indeed 'every', but that
+    'not every'?" Rendered as printed.
+37. **1032A** *Et quoniam est quis tertius homo a se, et ab unoquoque*: "And that there is some third man, from himself and from each one".
+38. **1032B** *neque si quis expositum … dicat, … nihil referet*: *neque … nihil* taken as the emphatic negation, not as a double
+    negative that cancels: "nor, if someone should say …, will it make any difference". The polarity this fixes is the one the next
+    clause argues (*nam erit a multis unum quiddam*).
+39. **1032B–C** *ut si animatum accidit dicere, negando non esse, manifestum quod est inanimatum*: rendered close to the words, "as, if
+    one happens to say 'animate', by denying that it is not, it is manifest that it is inanimate".
+40. **Sentence anchors.** 0010 ⟦s41⟧ runs two Latin sentences across [1030D] (*contingit. [1030D] Putasne*): the English repeats the id
+    (`⟦s41⟧ … ⟦s41⟧ [1030D] …`), per §1. 0010 ⟦s70⟧ ends with [1032A] after *ambulat* and has no question
+    mark in the Latin; the English keeps a full point.
+
+**Polarity read (stint 3, my own, chunks 0008, 0009, 0010):** every *non / nec / neque / nihil / nullus / nisi / nondum / nonne /
+ne* in the Latin of 1025B–1032C checked against the English, sentence by sentence; none dropped, none added. The one double-negative
+site (1032B *neque … nihil referet*) is taken as an emphatic single negation (crux 38); 1026C *non certa esset* is rendered as printed
+(crux 7). No sentence contradicts its neighbour.
+
+**Cruces count, stint 3: 40** (no pending TEI patch).

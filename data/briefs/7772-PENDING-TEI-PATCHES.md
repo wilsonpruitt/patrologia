@@ -24,3 +24,11 @@ Suggested patches (for `data/tei-patches/7772.json` at the next re-chunk; both `
 Not patches (printing differences where the TEI follows our scan and construes; nothing changes; recorded in `cruces.md`):
 1017D first printing `secundum unamquamque artem est falsus syllogismus` (TEI agrees), second printing p502 `artem et falsus`;
 1022B first printing `quam divitiis affluere` (TEI agrees), second printing p504 `quam divitis affluere`.
+
+## Stint 3 (C2c, chunks 0008–0010, cols 1025B–1032C), read at the plate 2026-12-03
+
+None. The TEI agrees with our scan pp. 520–523 word for word; at the two sites where our copy's type is damaged (1030A *fa-|c e·?*,
+1030B *omnino et potest*) the TEI already reads with the clean second printing (p508 *facies*, *omnino ut*). Printing differences
+where ours construes (nothing changes; recorded in `cruces.md`, stint 3): 1026C *interrogatur* / w2 *interrogant*; 1026C *diviso* /
+w2 *divisio*; 1029A *redargutionum* / w2 *redargutionem*; 1029A *sit conclusio* / w2 *si conclusio*; 1030A *significat* / w2
+*significabat*.

@@ -1,0 +1,73 @@
+{
+ "_note": "Stint-scoped plate-read record, C2c (stint 3 of 4) for 7772, 2026-12-03. MERGE INTO data/plate-reads.json under works.7772. Corners read FIRST on every page. Our scan pp. 520 (from 1025B, below the rule) - 523 (to 1032C) collated word by word against chunks 0008-0010; second printing consulted at the sites named. RESULT: no digitization fault (no pending TEI patch); two damaged-type sites on our copy where the TEI already follows the clean second printing (1030A facies, 1030B omnino ut); five printing differences where ours construes (crux only); no foot notes, no Greek, no figures; no marker fired.",
+ "7772": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf (archive.org patrologiaecurs16goog); PDF page = (column + 15)/2, corners read on p520 (1025/1026) to p523 (1031/1032)",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf; PDF page = (column - 13)/2, corners read on p506 (1025/1026), p508 (1029/1030)",
+  "reads": [
+   {
+    "page": "p520",
+    "from": "1025B",
+    "to": "1026D",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "1025 / 1026",
+    "found": "Lower halves of both columns, below the full-width rule and the LIBER SECUNDUS head (Lib. II cap. I from 1025B, cap. II from the foot of the left column; right column 1026B-1026D), collated word by word against chunks 0008-0009: agrees. 1025D 'ex exercitatione sit magis' (s as in 'sic'; second printing p506 'sit' too). 1026D 'assiguet' worn n = assignet. Upper halves are stint 2's. No foot notes, no Greek, no figures; breaks only at Lib. II capp. I, II."
+   },
+   {
+    "page": "p521",
+    "from": "1027A",
+    "to": "1028D",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "1027 / 102[8] (right corner ink-damaged, read by sequence)",
+    "found": "Both columns collated word by word against chunks 0009-0010 (to 1028D, the opening of cap. III): agrees. 1027A 'quidem :st' worn e = est. No foot notes, no Greek, no figures; break only at cap. III."
+   },
+   {
+    "page": "p522",
+    "from": "1029A",
+    "to": "1030D",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "1029 / 1030",
+    "found": "Both columns collated word by word against chunk 0010: agrees with the TEI except at two damaged-type sites: 1030A 'fa-|c e·?' (i and s not inked, 300 + 600 dpi), second printing p508 'facies' clean, TEI 'facies'; 1030B 'et omnino et potest facere' (second 'ut' reads as 'et' at 600 dpi), second printing p508 'omnino ut' clean, TEI 'ut': E11, TEI already construing, nothing changes. 1029B raised speck after 'Quibuscunque' not a key (stint 1). 1030C 'ut h e' worn i = hic. No foot notes, no Greek, no figures; no break."
+   },
+   {
+    "page": "p523",
+    "from": "1031A",
+    "to": "1032C",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "1031 / 1032",
+    "found": "Left column and right column to the end of cap. III (1032C 'Similiter autem et in aliis.') collated word by word against chunk 0010: agrees. Below (cap. IV, 1032C-D) is stint 4's; read only. No foot notes, no Greek, no figures; break only at cap. IV."
+   },
+   {
+    "page": "w2 p506",
+    "from": "1025B",
+    "to": "1026D",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "1025 / 1026",
+    "found": "Consulted at 1025D 'sit magis' (sit), 1026C 'qui interrogant' (ours 'interrogatur') and 'quia divisio' (ours 'diviso'): printing differences, ours construes.",
+    "scan": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf"
+   },
+   {
+    "page": "w2 p508",
+    "from": "1029A",
+    "to": "1030B",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "1029 / 1030",
+    "found": "Consulted at 1030A 'fa-|cies?' (clean), 1030B 'omnino ut potest facere' (clean); printing differences 1029A 'redargutionem', 'vera si conclusio', 1030A 'significabat' (ours 'redargutionum', 'sit', 'significat'); typos 'putasme', 'Nom enim'.",
+    "scan": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf"
+   }
+  ]
+ }
+}
