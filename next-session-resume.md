@@ -10,7 +10,10 @@
   half-englished (polarity unread) — a deploy waits until the in-flight works finish or are set aside. Our pl064 scan lacks cols 859–878:
   third copy raw/scans/pl064-w3/. ⬜ Wilson: read DRAFT about (work-about 7784) + RECENT; s316 *genus* → "gender" (grammar sense), keep?
 - Scripts now accept `**`/`***` foot-note keys (857ff5ea; C3's p614 note).
-- In flight: C2 stint 3 (0008–0010), C3 stint 2 (Book II), C4 stint 1. C5–C7 not started.
+- ✅ C2 *Elenchi* (7772) + C3 *De differentiis topicis* (7781) BUILT LOCALLY 2026-12-03 (b4472162, 9e69f9a6), DRAFT about + RECENT each.
+  ⬜ Wilson: C2 1032B *negando non esse* — literal "by denying that it is not" reads opposite to its conclusion; render as redundant negative?
+  ⬜ C3 *ab effectibus*/*ab effectis* both "from effects" (split?). 7773 band-D anchor at 730D one line off (pending file; left as is).
+- In flight: C4 stint 4 (0011–0014; 0015–0024 remain, ≈3 more stints), C5 stint 1 (needs third copy for 859–876C), C6 stint 1. C7 not started.
 - Kraken: the run died silently mid-PG 148 (started 12-03 05:51, no DONE, no process). Restarted 12-03 21:51 (Wilson OK); it resumes
   from the first tome without DONE, so it takes gap tome 067 first, then the other hand-downloaded gap tomes, then 148 onwards.
 
