@@ -1,0 +1,119 @@
+{
+ "_note": "Stint-scoped plate-read record, C7b (stint 2) for 7787, 2026-12-04: chunks 0002 (770C-775A, with figure f01) and 0003 (775B-780B). MERGE INTO data/plate-reads.json under works.7787. Corners read FIRST on every page. 'full' = collated word by word against the TEI for the range named; 'sites' = read only at candidate sites; 'corners' = page identity only. Every page also read for notes of every layer: none in 770C-780B. Second printing wanting for cols 775/776 (third copy read instead).",
+ "7787": {
+  "series": "pl",
+  "volume": 64,
+  "reads": [
+   {
+    "page": "p390",
+    "copy": "our scan (first printing)",
+    "from": "0770",
+    "to": "0770",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "769 / 770",
+    "found": "Collated from 770C (after the square of four propositions, chunk 0001) 'Harum igitur affirmatio' to the foot of 770D ('quod praedicatur non'). Agrees with the TEI word for word; 'D' at 'veram, alteram falsam'. No note, no figure, no paragraph break in the range."
+   },
+   {
+    "page": "p391",
+    "copy": "our scan (first printing)",
+    "from": "0771",
+    "to": "0772",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "771 / 772",
+    "found": "Collated 771A-772D word by word. Two first-printing type faults, both copied by the TEI: 771B 'quod præ er ea esse' (the t dropped, a gap; read at 600 dpi) and 771C 'hominem do-|struat' (line-end hyphen, 'do' read at 600 dpi). Both E11 (second printing clean, below) -> data/briefs/7787-PENDING-TEI-PATCHES.md, no marker. 772B 'sci icet' broken l on the plate (TEI 'scilicet', nothing to do). No note, no figure."
+   },
+   {
+    "page": "p392",
+    "copy": "our scan (first printing)",
+    "from": "0773",
+    "to": "0774",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "773 / 774",
+    "found": "Collated 773A-774D word by word: agrees with the TEI, incl. 773C 'omnem hominem animal' (no esse), 774A 'esse lapidem At si' (no stop on the plate), 773D 'particulares veras esse non necesse est' (polarity crux, as printed). Work text ends 774D 'descriptio proponatur.' with the rest of col. 774 blank. No note."
+   },
+   {
+    "page": "p393",
+    "copy": "our scan (first printing)",
+    "from": "0775",
+    "to": "0776",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "775 / 776",
+    "found": "Figure f01 (typeset square of opposition) at the head of 775A: every label read and agrees with the f01 caption in data/plate-figures/7787.tsv (right side, outer to inner: Subalternae, Vera universali..., Falsa particulari...). Then 775B 'Ex his ergo' to 776D 'Exemplum vero hujusmodi prae-': agrees with the TEI word for word (776C 'quorum neutrum impossibile non esse', 776C 'Nunc de infinitis', both as printed: cruces). No note."
+   },
+   {
+    "page": "p394",
+    "copy": "our scan (first printing)",
+    "from": "0777",
+    "to": "0778",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "777 / 778",
+    "found": "Collated 777A-778D word by word: agrees with the TEI (777D 'Rursus indefinitas primum falsas constet', no si; 778A 'ut ea quae nullum animal esse proponit'). Foot of 777: signature 'PATROL. LXIV.'; foot of 778: signature '25'. No note."
+   },
+   {
+    "page": "p395",
+    "copy": "our scan (first printing)",
+    "from": "0779",
+    "to": "0780",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "779 / 780",
+    "found": "Collated 779A to 780B 'adversis frontibus collocentur.' (end of chunk 0003): agrees with the TEI. The text of 779 breaks off at 'si non ad alium affirmatio,' above the table (chunk 0004, not collated in this stint) and resumes at 780A 'ad alium negatio referatur'. No note."
+   },
+   {
+    "page": "p382",
+    "copy": "patrologiaecurs12unkngoog (second printing)",
+    "from": "0771",
+    "to": "0772",
+    "depth": "sites",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "771 / 772",
+    "found": "Read at the two E11 sites: 771B 'quod præter ea esse pos-' (clean) and 771C 'hominem de-|struat' (clean). So both faults are the first printing's (and the TEI's), not Migne's text: E11. In passing: the second printing at 771B reads 'medium est ; autem simul' (no ut), where the first printing and the TEI have 'ut autem simul' (construes; nothing changes)."
+   },
+   {
+    "page": "p383",
+    "copy": "patrologiaecurs12unkngoog (second printing)",
+    "from": "0773",
+    "to": "0774",
+    "depth": "corners",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "773 / 774",
+    "found": "Corners only, to confirm the gap: p383 = 773/774 (running head, oddly, PRIORUM ANALYTICORUM ARISTOTELIS INTERPRETATIO). Next leaf p384 = 777/778: the second printing has NO LEAF for cols 775/776."
+   },
+   {
+    "page": "p384",
+    "copy": "patrologiaecurs12unkngoog (second printing)",
+    "from": "0777",
+    "to": "0778",
+    "depth": "corners",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "777 / 778",
+    "found": "Corners and first line: 778A 'Hujus universalis negatio mentietur,cum quis dixe-' (comma; the first printing's stop there is indistinct; the English follows the TEI comma)."
+   },
+   {
+    "page": "p394",
+    "copy": "pl64-w3 (third copy, first printing)",
+    "from": "0775",
+    "to": "0775",
+    "depth": "sites",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "775 (left corner; right head AN. MANL. SE[V.])",
+    "found": "Calibrated: (col + 13)/2 holds, p394 = 775. Read in place of the wanting second printing for f01: the same setting as our scan; every label of the square agrees (Subcontrariae clean here). No candidate site on 775/776 needed a second reading."
+   }
+  ]
+ }
+}

@@ -189,3 +189,125 @@ rendered as printed (⟦s49⟧: as the sense requires, the printed letters being
   (col + 13)/2, p394) is the alternative.
 - `chunk-work.mjs` rewrote `data/plate-notes/coverage.json` (adding 7787); it was restored byte-identical from a snapshot, per the brief.
   The orchestrator records: notes recovered 1, placed 1 (asterisk layer), coverage full (tier 3), 2 figures.
+
+## Stint 2 (chunks 0002–0003, cols 770C–780B)
+
+Stint 2 (C7b, Opus, 2026-12-04). Chunks **0002** (770C–775A, 1,817 words, s1–s41 + figure f01) and **0003** (775B–780B, 1,835 words,
+s1–s74) translated. Every column collated word by word at the plate on our scan (pp. 390–395, corners read first); the two
+candidate sites read on the second printing (p382); f01 and cols 775/776 read on the third copy (pl64-w3 p394) because **the second
+printing is wanting there** (no leaf for 775/776: p383 = 773/774, p384 = 777/778). Plate reads: `data/briefs/7787-PLATE-READS-b.json`.
+No foot note of any layer in 770C–780B. ⚑ Correction to the chunk table above: f01 stands at the END of chunk 0002 (its ⟦p2⟧, at
+775A), not at the head of 0003.
+
+**Apparatus fired in 0002–0003: 0 `[sic:]` · 0 `[var:]` · 0 `[d:]` · 0 `[cj:]` · 0 `[ed:]` · 0 `[nt:]`.**
+
+### Plate and printing sites
+
+- **771B ⟦s7⟧ *prae er ea* (TEI) → "besides these". E11, PENDING TEI PATCH 1.** First printing (our p391) *præ er ea*, the t dropped
+  (read at 600 dpi); second printing (p382) *præter ea*. The English renders *praeter*; no marker.
+- **771C ⟦s10⟧ *dostruat* (TEI) → "destroy". E11, PENDING TEI PATCH 2.** First printing (our p391) *do-|struat* across a line end
+  (600 dpi); second printing (p382) *de-|struat*. The English renders *destruat*; no marker. Both patches are in
+  `data/briefs/7787-PENDING-TEI-PATCHES.md`.
+- 771B: the second printing reads *medium est ; autem simul* (no *ut*); the first printing and the TEI have *ut autem simul*, which
+  construes. Nothing changes (E11 applies only where our reading fails).
+- 772B *sci icet*: a broken *l* on our plate; the TEI has *scilicet*. Nothing to do.
+- **774A ⟦s33⟧ *esse lapidem At si***: no stop on the plate (our p392) or in the TEI; the English keeps the run-on as printed
+  ("is a stone But if"). Second printing not read at this site (no construal turns on it).
+- 776C ⟦s16⟧ *quibus tametsi ut, dictum est,*: so pointed on the plate (p393); the English points "although, as has been said,".
+- 778A ⟦s38⟧ *mentietur, cum*: our p394 stop indistinct; second printing p384 *mentietur,cum*. TEI comma kept.
+- **f01** (0002 ⟦p2⟧): labels read on our p393 and the third copy p394 (same setting), agreeing with the tsv caption; translated in the
+  same order. *Contrariae / Subcontrariae / Subalternae* → "Contraries / Subcontraries / Subalternates" (glossary); *Hae tum dividunt
+  verum et falsum, tum falsae sunt utraeque, verae nunquam* → "These now divide true and false, now are both false, true never";
+  *Falsa particulari, falsa est universalis, sed non convertitur* → "The particular false, the universal is false, but it is not
+  converted"; *Hae semper dividunt verum et falsum* → "These always divide true and false". ⚑ The tsv note says the right side runs
+  "inner to outer"; the plate and the caption actually run outer to inner there (Subalternae outermost, then *Vera universali*, then
+  *Falsa particulari* innermost). The caption order is right; only the note's wording is off.
+
+### Translation cruces
+
+1. **0002 ⟦s5⟧ *neque omnis homo justus est, neque omnis homo justus non est*** "neither is every man just, nor is every man not just":
+   the argument is about the contraries, so the second member wants *nullus homo justus est*; *omnis … non est* read as a universal
+   negative. As printed (both on the plate, p390).
+2. **0002 ⟦s14⟧ *quod neque separari, neque possit adesse subjecto*** "what can neither be separated from, nor be present to, the
+   subject": the two impossible cases (⟦s15⟧) are run into one clause. Literal.
+3. **0002 ⟦s15⟧ *veritatis calculum tenet*** "holds the pebble of truth" (the voting pebble), kept literal.
+4. **0002 ⟦s22⟧ *Sive enim de his quae a subjecto abesse non possunt*** opens a *sive* with no second member, and its example
+   (*justus*) is a predicate that CAN be absent. Clause by clause, as printed.
+5. **0002 ⟦s26⟧ *consertam a singulari consideratione committas*** "if only thou pit … knit together by a singular consideration"
+   (*committere* "to match against"). *Thou* per §1.
+6. **0002 ⟦s29⟧ *intra se particularem negationem [0773C] claudit et continet***: the column mark falls before the verbs; the English
+   "has within itself the particular negation, and [0773C] encloses and contains it" keeps the mark before the verbs.
+7. **0002 ⟦s30⟧ *proponat, omnem hominem animal*** (no *esse*, so printed): "propose every man an animal".
+8. **0002 ⟦s32⟧ *falsis universalibus, particulares veras esse non necesse est*** "the universals being false, it is not necessary
+   that the particulars be true": the argument (and ⟦s32⟧'s own example) wants *falsas*. As printed. **Polarity-type site.**
+9. **0002 ⟦s34⟧ *contraria eis universalis propositionis ratione conveniunt***: no nominative subject; *universalis propositionis*
+   taken as a genitive of the class: "those of the universal proposition agree with them by a contrary reason".
+10. **0002 ⟦s35⟧ *Nam si sint falsae, particulares falsas esse necesse est*** "For if they be false, it is necessary that the
+    particulars be false": the sense (⟦s36⟧–⟦s37⟧) is "if the PARTICULARS are false, the universals must be false". The roles are
+    swapped as printed; rendered as printed.
+11. **0002 ⟦s38⟧ *his suppositas universales*** "the universals set under these": the universals stand ABOVE the particulars in the
+    square; as printed.
+12. **0002 ⟦s40⟧ *sicut ne vera quidem particularibus proponentibus, veram universalium necesse est esse sententiam***: *ne … quidem*
+    read as negating the whole clause: "just as, not even when the particulars propose true things, is it necessary that the sentence
+    of the universals be true".
+13. **0002 ⟦s41⟧ *utilis ad evidentiam rerum descriptio*** "a description of the things, useful for evidence" (§0 *descriptio*).
+14. **0003 ⟦s3⟧ *nam si falsam quis dixerit universalem affirmationem, quae est ei opposita veram***: the plate sets the comma after
+    *affirmationem*, so *falsam* is taken with the unexpressed particular negation: "for if anyone shall have said it false, he will
+    confess that the universal affirmation, which is opposed to it, is of necessity true".
+15. **0003 ⟦s4⟧ *At si universalis negatio vera esse proposita est, simul igitur …***: *si* with an indicative and an *igitur*
+    apodosis; "But if the universal negation has been proposed to be true, it happens therefore …". The step is compressed; literal.
+16. **0003 ⟦s12⟧ *sed si falsa sit particularis, negationem veram esse necesse est*** "but if the particular be false": the sense
+    wants the UNIVERSAL affirmation (the particular affirmation was posited true). As printed.
+17. **0003 ⟦s15⟧ *affirmatio particularis vera vel falsa sit*** (the sense wants the universal negation) and ***quorum neutrum
+    impossibile non esse*** "of which … neither is not impossible" (double negative; the sense is "neither is impossible"). As
+    printed. **Polarity site.**
+18. **0003 ⟦s16⟧ *Nunc de infinitis ac singularibus*** "Now … of the infinite and the singular ones": the next words treat the
+    *indefinitae*; §0 keeps *infinitus* "infinite" apart from *indefinitus* "indefinite", so "infinite" as printed.
+19. **0003 ⟦s19⟧ *una semper veritatis, altera sit semper plena mendacii*** "the one is always of truth, the other always full of
+    falsehood" (*plena* governs both).
+20. **0003 ⟦s21⟧, ⟦s22⟧, ⟦s24⟧ example lists**: the sentence stamps split Migne's running examples (*… homo lapis non est. Nullus homo
+    lapis est, homo lapis est, in his …*); each English stamp carries exactly its Latin's words, so ⟦s22⟧ and ⟦s24⟧ open with the
+    second pair of examples.
+21. **0003 ⟦s24⟧ *indefinitae particularibus immutatae sunt*** "the indefinites are exchanged for the particulars".
+22. **0003 ⟦s36⟧ *Rursus indefinitas primum falsas constet*** (no *si*, so printed): "Again, let it stand that the indefinites are first
+    false: the universals too must be lying".
+23. **0003 ⟦s40⟧ *ut ea quae nullum animal esse proponit*** "as that which proposes that no animal is": the example wants *nullum
+    hominem lapidem esse*. As printed (our p394).
+24. **0003 ⟦s52⟧–⟦s56⟧ *Nocte lucet*** "By night it shines"; *lucere aequivocum est* "to shine is equivocal" (a cited verb translated,
+    §1).
+25. **0003 ⟦s63⟧–⟦s65⟧ *dexter*** "on the right"; ⟦s65⟧ *cujus laevo lateris pars Socratis dextra conjungitur* "to whose left side the
+    right part of Socrates is joined".
+26. **0003 ⟦s66⟧, ⟦s68⟧ *potestate … actu*** "in potency … in act"; *actum … potestatemve* "the act or the potency".
+27. **0003 ⟦s67⟧** a loosely built conditional (*si neque … confusum ad idem tempus … eamdemque rem … afferatur*): rendered clause by
+    clause.
+28. **0003 ⟦s73⟧ *homo, non homo … animal, non animal*** "man, not man … animal, not animal" (§1, 795C *non homo*).
+29. **0003 ⟦s74⟧ *adversis frontibus collocentur*** "are placed with opposite fronts" (0000 ⟦s143⟧ "from the opposite front").
+
+### Polarity read (stint 2)
+
+Every negative in 0002 s1–s41 and 0003 s1–s74 checked against the Latin and carried with its own sign. 0002: ⟦s2⟧ *nequeunt*,
+*neutra*; ⟦s3⟧ *nullus* ×2; ⟦s5⟧ *non … nullo modo*, *neque … neque … non est* (crux 1), *non possit*, *nunquam*, *non potest* ×2;
+⟦s6⟧ *non ab homine potest*, *non potest fieri*, *nullum*, *nulla*; ⟦s7⟧ *neque … neque*, *nihil*, *nequit*; ⟦s8⟧ *nulla*; ⟦s9⟧ *non
+… nec … semper*; ⟦s10⟧ *non necesse*, *neutra*, *non est consequens … nullus*; ⟦s12⟧ *non in falsitate*; ⟦s13⟧ *non potest*; ⟦s14⟧
+*neque … neque* (crux 2); ⟦s15⟧ *non potest*, *non est* ×2; ⟦s17⟧ *non est*, *nulla*; ⟦s18⟧ *ne … quidem*; ⟦s19⟧ *neque … unquam,
+neque*; ⟦s21⟧ *neque … neque … unquam*; ⟦s22⟧ *non possunt*, *non adesse*, *non est*, *nullus*; ⟦s23⟧ *nequeant*, *non esse*; ⟦s24⟧
+*nullum*, *nunquam*; ⟦s25⟧ *non esse*, *nullus*, *non caret*; ⟦s28⟧ *nulla*, *non de … sed*; ⟦s31⟧ *nullum*, *nec mentitur*, *non
+esse*; ⟦s32⟧ *non necesse*, *nullum*, *non ex necessitate*, *veras esse non necesse* (crux 8); ⟦s33⟧ *nullum*, *non idcirco*, *non
+esse*, *non potest* ×2; ⟦s37⟧ *non esse*, *nullum*; ⟦s38⟧ *non est dubium*, *non esse*, *nullus*; ⟦s39⟧ *non possit*; ⟦s40⟧
+*nequeat*, *non esse*, *nullum*, *non subsequatur*, *non sit necesse*, *ne … quidem* (crux 12). 0003: ⟦s1⟧ *non posse* ×2,
+*nunquam*, *neque … unquam, neque*, *non falsa*; ⟦s2⟧ *non posse*, *non … potest*; ⟦s4⟧ *non posse*; ⟦s5⟧ *nihil*; ⟦s6⟧ *non esse
+impossibile*; ⟦s7⟧ *neque*; ⟦s8⟧ *impossibile non est*; ⟦s11⟧ *non posse*; ⟦s13⟧ *nihil … impossibile*; ⟦s15⟧ *neutrum impossibile
+non esse* (crux 17); ⟦s16⟧ *nulla* ×2; ⟦s17⟧ *non est*, *nunquam*; ⟦s18⟧ *non suscipit*, *non est*, *non potest*; ⟦s20⟧ *non est*,
+*nullus*; ⟦s21⟧ *nunquam*, *non est*; ⟦s22⟧ *Nullus*; ⟦s23⟧ *non est*; ⟦s24⟧ *Nullus*, *nullum*, *non esse*; ⟦s27⟧ *non habet*;
+⟦s28⟧ *nullus*, *non discrepat*; ⟦s29⟧ *non justus*, *non mentietur*, *non justum*; ⟦s31⟧ *nullum*, *non esse*; ⟦s34⟧ *nec … nec*;
+⟦s36⟧ *non capit*, *non fuerit*; ⟦s37⟧ *non esse*, *non habebit*, *non potest*; ⟦s38⟧ *non careat*; ⟦s38⟧–⟦s39⟧ *nullum*, *non possit*;
+⟦s40⟧ *non recipit*, *non esse*, *nihil*, *nullum* (crux 23); ⟦s41⟧ *Nihil … dubium*; ⟦s42⟧ *nihil … similes*; ⟦s45⟧ *non possunt*;
+⟦s46⟧ *si non*; ⟦s48⟧ *non ad idem*; ⟦s49⟧ *non peremit*; ⟦s51⟧ *minime*; ⟦s52⟧ *non lucet*; ⟦s54⟧ *nihil … quominus*; ⟦s58⟧–⟦s59⟧
+*non sedet*, *non sedere*; ⟦s60⟧ *non esse*; ⟦s63⟧ *non est*; ⟦s65⟧ *non est*; ⟦s66⟧ *non dissonant*, *non est*; ⟦s67⟧ *neque …
+neque*; ⟦s67⟧ *non est*; ⟦s68⟧ *nulla*, *non ad alium*; ⟦s73⟧ *non homo*, *non animal*. The sites where the printed sign or role may
+not be the author's (0002 ⟦s5⟧, ⟦s32⟧, ⟦s35⟧; 0003 ⟦s12⟧, ⟦s15⟧) are rendered as printed and listed above for the blind read.
+
+
+## Orchestrator note (2026-12-04)
+- Correction to the chunk table above: figure f01 ENDS chunk 0002 (775A); chunk 0003 does not open with it (C7b).
+- f01's right side runs outer to inner on the plate (the plate-figures tsv note says inner to outer; the caption order is right).
