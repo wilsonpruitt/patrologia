@@ -1,0 +1,61 @@
+{
+ "_note": "Stint-scoped plate-read record, C4f (stint 6 of 7) for 7773, 2026-12-03. MERGE INTO data/plate-reads.json under works.7773 (stints 1-5 wrote -a to -e). Corners read FIRST on every page. Our scan p380 (left column foot from CAPUT IX, right column whole) to p384 (left column, to 757B) collated word by word against chunks 0018-0021; second printing consulted at every defect or difference site. RESULT: 0 [sic:]/[var:] fired; one text fault (754B necesso -> necesse, E11-style as 738D), one punctuation observation (750C), two band observations (755D, 756D), all in 7773-PENDING-TEI-PATCHES.md; no foot notes, no Greek type, no figures, no paragraph break the TEI lacks in the range.",
+ "7773": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 11)/2, corners read on p380 (749/750) to p384 (757/758)",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf, a different printing of PL 64; PDF page = (column - 7)/2 at these columns; corners read on p371 (750), p373 (754); consulted at 750B, 750C, 752D, 754A, 754B",
+  "reads": [
+   {
+    "page": "p380",
+    "from": "0749D",
+    "to": "0750D",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "749 / 750 (blotted; second printing p371 750)",
+    "found": "Left column foot only: CAPUT IX 'De quid est, et quod est.' and 'Quo autem modo contingat dicemus, iterum di-' (everything above it is stint 5's, chunk 0017). Right column whole, 750A 'centes ex principio' to 750D CAPUT X 'et quae quid sunt,', collated word by word against chunk 0018: agrees with the TEI except 750C 'lunae, aut' (comma; TEI point; second printing p371 'lunae aut aut'; punctuation observation). 750B 'luna e' ink-filled, e/c not decidable; second printing p371 prints e clean (= TEI). Bands A, B, C, D on the TEI anchor lines ([0750A] inside di-|centes). No foot notes, no Greek, no figures."
+   },
+   {
+    "page": "p381",
+    "from": "0751A",
+    "to": "0752D",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "751 / 752",
+    "found": "Whole page: left column 751A-751D ('supponere oportet' to CAPUT XI '... Sit ergo rectus in quo a, me-'), right column 752A-752D ('dia duorum rectorum' to 'sed propter hoc. Alia vero a'), collated word by word against chunks 0018-0019: agrees with the TEI. 'Erethriis', 'sizire' printed (sizire also on second printing p372; real Greek-in-Latin-letters word, crux, nothing fired). Bands on the TEI anchor lines; 751D is the gutter letter beside the CAPUT XI head (lone anchor). No foot notes, no Greek, no figures."
+   },
+   {
+    "page": "p382",
+    "from": "0753A",
+    "to": "0754D",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "753 / 754 (blotted; second printing p373 754)",
+    "found": "Whole page: left column 753A-753D ('fortuna sunt' to '... quoniam c factum est,', incl. CAPUT XII), right column 754A-754D ('posterius autem c factum' to CAPUT XIV '... Quomodo au-', incl. CAPUT XIII), collated word by word against chunks 0019-0021: agrees with the TEI except 754B 'factos necesse' (our scan last letter heavily inked, e/o not decidable; second printing p373 'necesse' clean; TEI 'necesso'; pending patch, English renders necesse). 754A 'necesse est a prius' with a roman a on both printings. 753C 'hoc verum est dicere factum esse posterius' printed without negation. Bands on the TEI anchor lines. No foot notes, no Greek, no figures."
+   },
+   {
+    "page": "p383",
+    "from": "0755A",
+    "to": "0756D",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "755 / 756",
+    "found": "Whole page: left column 755A-755D ('tem oportet venari' to 'necesse est dividentem petere. Am-'), right column 756A-756D ('plius, nihil relinquendum' to 'hoc autem di-'), collated word by word against chunk 0021: agrees with the TEI. 755A 'at non vero et alii' printed with non (crux, carried). Bands A, B, C on the TEI anchor lines; the shared gutter letter D stands beside the lines ending 'omnium' (left) and 'aliorum' (right), the TEI anchors at those line ends (band observations). No foot notes, no Greek, no figures."
+   },
+   {
+    "page": "p384",
+    "from": "0757A",
+    "to": "0757B",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "757 / 758",
+    "found": "Left column upper part only, 757A 'ctum est non differre. Quaerere autem' to 757B 'aut in omni, aut in specie determinans.', collated word by word against chunk 0021: agrees with the TEI. CAPUT XV below it ('Species facilius quam genera finiri.', 757B-C) and the right column are chunk 0022, not collated here. Bands A, B on the TEI anchor lines. No foot notes, no Greek, no figures in the part read."
+   }
+  ]
+ }
+}

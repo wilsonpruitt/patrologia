@@ -57,3 +57,30 @@ Two punctuation observations, for the orchestrator to decide (the English punctu
 Every band in 742D–749D falls on the TEI's anchor line (lone anchors after heads as recorded in the cruces).
 
 ✅ 2026-12-03 orchestrator: stint-5 entries 746D, 749A, 742D, 744C folded in (chunks edited in place).
+
+## Stint 6 (C4f, chunks 0018–0021, cols 749D–757B), read at the plate 2026-12-03
+
+One text fault. The English already renders the patched reading; no marker. Each `find` is given exactly as it stands in
+`sources/pl/tei/7773.xml` and matches there once (checked by grep).
+
+| idno | col | chunk / sentence | find (TEI) | replace | plate | pages |
+|---|---|---|---|---|---|---|
+| 7773 | 0754B | 0020 / p1 s16 | `factos necesso` | `factos necesse` | our scan: heavily inked last letter, *e*/*o* not decidable at 300 dpi; second printing: *factos necesse*, clean (as 738D *hoe*) | our scan p382 right column; second printing p373 right column |
+
+One punctuation observation, for the orchestrator to decide (the English punctuates with our scan; no sentence id would change):
+
+| idno | col | chunk / sentence | find (TEI) | plate | pages |
+|---|---|---|---|---|---|
+| 7773 | 0750C | 0018 / p1 s10 | `lunae. aut exstinctio` (one line; the TEI breaks the line before *lunae*) | our scan *lunæ, aut exstinctio* (comma); the second printing sets *lunæ aut aut exstinctio* (its own doubling, no point) → `lunae, aut exstinctio` | our scan p380 right column; second printing p371 right column |
+
+Band-position observations (as 739D in stint 4; the English keeps the anchors where the Latin has them; no sentence id would change):
+
+| idno | col | chunk / sentence | TEI | plate | pages |
+|---|---|---|---|---|---|
+| 7773 | 0755D | 0021 / p1 s13 | `[0755D]` before *definitio* | the gutter letter D (shared by both columns) beside the line ending *principium est omnium*, i.e. the anchor stands at that line's end | p383 |
+| 7773 | 0756D | 0021 / p1 s28 | `[0756D]` before *primum erit* | the same gutter letter D beside the line *remoto enim quod est sursum, continuum aliorum*, i.e. the anchor stands at that line's end | p383 |
+
+Every other band in 750A–757B falls on the TEI's anchor line ([0750A] inside *di-|centes* at the column break; the lone [0751D] after the
+CAPUT XI head, as earlier stints record).
+
+✅ 2026-12-03 orchestrator: stint-6 754B necesse + 750C comma folded in.

@@ -879,3 +879,167 @@ The double and multiple negations kept as printed are cruces 24 and 42. No negat
 ### Clean sentences
 
 Every stamp in 0015–0017 not named in a crux above construed as printed without a choice worth recording.
+
+## Stint 6 (chunks 0018–0021)
+
+**Stint 6 (C4f, Opus, 2026-12-03).** Translated chunks **0018–0021** (cols 749D–757B, 3,563 Latin words, Lib. II capp. IX–XIV). §0–§2
+and stints 2–5 are kept unchanged. Collated word by word at the plate on our scan pp. 380 (left column foot, CAPUT IX head and *Quo autem
+modo contingat dicemus, iterum di-*; then the whole right column, 750A–D), 381, 382, 383 and 384 (left column only, to 757B *aut in
+specie determinans.*; CAPUT XV below it and the right column are chunk 0022). Corners read first on every page: 749/750 (750 blotted),
+751/752, 753/754 (754 blotted), 755/756, 757/758. The blotted corners are fixed by the sequence and by the second printing's corners:
+p371 (750), p373 (754). Second printing (`pl064-w2`, page = (col − 7)/2, as §2) consulted at each site below: p371 (left margin clipped),
+p372, p373; its running head misprints *PRIORUM* on all three (head only).
+
+**Apparatus fired in 0018–0021: 0 `[sic:]` · 0 `[var:]` · 0 `[d:]` · 0 `[cj:]` · 0 `[ed:]` · 0 `[nt:]` (no `[cn:]` exists).** One text
+fault (754B *necesso*, the English renders *necesse*) and one punctuation fault (750C *lunae. aut*), both filed in
+`data/briefs/7773-PENDING-TEI-PATCHES.md` with two band observations. No foot notes on pp. 380–384, no Greek type, no figures, and no
+paragraph break the TEI lacks.
+
+### Glossary additions (stint 6)
+
+| Latin | English | note |
+|---|---|---|
+| *fieri; factum esse; futurus* | to come to be; to have come about; to come / about to be | capp. XI–XIII. *facta, factis* "things which have come about"; *futura* "things to come"; *futurum esse* "to be about to be" |
+| *tonitruus / tonitruum; tonare* | thunder; to thunder | 750A–751B |
+| *nubes; nebula* | cloud; mist | kept apart: 750A *sonus nebularum* "a sound of the mists" |
+| *exstinctio; exstingui* | extinction; to be extinguished | 750C, 751B |
+| *objectio* | setting in the way | 750C, after stint 5's *objectus* |
+| *conversio* (of the moon) | turning | 750C *conversio lunae*. Split by sense from §0/stint 5 *conversio* "conversion" (logic), which holds at 754C *convertuntur conclusiones* "are converted" |
+| *casus* | case | 751C *casu differens* "differing by case" |
+| *trinitas; dualitas; quinarius; unitas* | trinity; duality; the five; unit | cap. XIV. *trinitas* is the number three, parallel to stint 1's *dualitas* "duality"; lower case, not the theological Trinity |
+| *atomus* | atom; atomic | 753D *termini sunt atomi* "are atoms"; 755C *atomis trinitatibus* "the atomic trinities", *in atomis* "in the atoms"; as 0011 |
+| *principium* (temporal) | beginning | cap. XII (753C, 754A–B) and 754C *ex principio*: the starting point in time. §0's split by sense; elsewhere "principle" (755D *principium est omnium definitio*) |
+| *continens; continuus* | the containing; continuous | 753C–D |
+| *decisio; decidere* | cutting; to cut | 754B |
+| *eminere; supereminere* | to rise up; to rise up above | 752B–C (of food in the stomach); *os ventris* "the mouth of the belly" |
+| *sanativus; sanari; salvari; salus* | healthful; to be healed; to be kept safe; safety | 752B–753A |
+| *partibilis; disgredi* | partible; to pass out | 752C |
+| *crystallus; congelare* | crystal; to congeal | 753A–B |
+| *deplui* | to be rained upon | 754C |
+| *praedicantia* | the things predicating | 755A, 755B: the active participle kept |
+| *venari; vestigare; departiri; negotiari* | to hunt; to track down; to divide; to deal with | cap. XIV |
+| *in plus* | in more | cap. XIV, after stint 4's *in plus est* "is in more" |
+| *vadere* | to go | 756A–757A, beside stint 3's *ire* |
+| *conjecturare* | to conjecture | 756C |
+| *indifferens* | undiffering (of things); indifferent (of men) | 757A *in similia, et indifferentia*; 757B *indifferentes* of Lysander and Socrates. Split by sense |
+| *magnanimitas; magnanimus* | magnanimity; magnanimous | 757A–B |
+| *tolerare; tolerantia; injuriari* | to tolerate; tolerating; to be wronged | 757B |
+| *impassibilitas* | impassibility | 757B |
+| *sizire* | *sizire*, kept italic as printed | 752D. Greek in Latin letters (§0 rule): the verb "to hiss" |
+
+### Observed at the plate, no change
+
+- **750C *conversio lunae. aut exstinctio*:** our scan p380 sets a comma after *lunae*; the TEI has a point. The second printing p371 sets
+  *conversio lunæ aut aut exstinctio* (its own doubling, no point). The English punctuates with our scan. Filed as a punctuation
+  observation.
+- **752D *contingit*:** the second printing p372 prints *contigit*. Our scan (= TEI) construes, so nothing changes.
+- **Bands:** every band in 750A–757B falls on the TEI's anchor line, with three exceptions. Nothing in the English moves.
+  - [0750A] stands inside *di-|centes* (p380), where the plate's column breaks.
+  - 755D and 756D share one gutter letter on p383, beside the lines ending *omnium* (left) and *aliorum* (right). The TEI anchors
+    stand at the ends of those lines (*omnium [0755D] definitio*, *aliorum [0756D] primum*), as stint 4 recorded for 739D. Filed as
+    observations.
+  - 0019 ⟦p1⟧ ⟦s1⟧ [0751D] stands alone after the CAPUT XI head, as earlier stints record. The gutter letter D stands beside that head.
+
+### Cruces, chunks 0018–0021
+
+1. **0018 ⟦p1⟧ ⟦s9⟧ (750B) *Sit ergo luna e*:** our scan p380 (right column) prints an ink-filled italic letter that cannot be told as *e*
+   or *c* at a 300-dpi zoom. The second printing p371 prints *e*, clean, and the TEI has *e*. ⟦s5⟧ had set *luna in quo c*, and ⟦s9⟧
+   goes on *si ergo in c est b*. The scheme is rendered as printed, "Let, then, the moon be *e*", and nothing is corrected. It is a
+   real letter of a term scheme, so nothing is fired.
+2. **0018 ⟦p1⟧ ⟦s4⟧ (750A–B) *neque enim quia sunt scimus, quaerere aut quid est, non habentes quia est, nihil quaerere est*:** printed
+   thus (p380). The stray *aut* is kept in place: "and to seek, or what it is, not having [0750B] that it is, is to seek nothing".
+3. **0018 ⟦p1⟧ ⟦s3⟧ (750A) *habentes quid ipsius rei*:** "having something of the thing itself". *nebularum* is rendered "of the mists",
+   kept apart from *nubes* "cloud" (glossary above).
+4. **0018 ⟦p1⟧ ⟦s9⟧ (750B–C) *nullo nostrum in medio existente manifesto*:** "none of us existing manifest in the middle", close to the
+   words. *nostrum* is the genitive of *nos*. *lunam plenam, umbram non posse facere* is rendered "for the full moon not to be able to
+   make a shadow".
+5. **0018 ⟦p1⟧ ⟦s10⟧ (750C):** *conversio lunae* is rendered "a turning of the moon" (glossary above). The plate's comma after *lunae*
+   is followed, not the TEI's point.
+6. **0018 ⟦p2⟧ ⟦s3⟧ (751A) *ut quid significat quod quid est secundum quod triangulus est*:** construed as printed: "as, what signifies
+   what it is according as it is triangle".
+7. **0018 ⟦p2⟧ ⟦s5⟧ (751B) *una quidem igitur terminus est termini, quae dicta est*:** *terminus* keeps §0's "term" (the definition, as
+   0017's "the present modes of terms"): "one, then, indeed, is a term of term, the one which has been said".
+8. **0018 ⟦p2⟧ ⟦s10⟧ (751C) *casu differens a demonstratione*:** "differing by case from demonstration". *positio est ipsius quid est*
+   is rendered "a position of what it is" (§0).
+9. **0018 ⟦p2⟧ ⟦s12⟧ (751C):** the *Amplius autem* run has no main verb as printed. It is rendered as printed, and not completed.
+10. **0019 ⟦p2⟧ ⟦s1⟧ (751D) *quarta vero cujus gratia omnes hae per medium monstrant*:** *monstrant* is active: "the fourth, that for the
+    sake of which: all these exhibit through the middle". *opinamur* is rendered "we opine" (§0).
+11. **0019 ⟦p2⟧ ⟦s4⟧ (751D–752A) *media [0752A] duorum rectorum*:** printed *me-|dia* across the column break (p381). Rendered "the
+    middle [0752A] of two right angles" (§0 *medium*), not "half". ⟦s5⟧'s *dimidium* is "the half". Nothing supplied.
+12. **0019 ⟦p2⟧ ⟦s7⟧ (752A) *in Sardes cum Erethriis commiserunt*:** *Erethriis* is printed with *h* (p381). The name is kept in the
+    printed form, "Erethrians", as stint 2's *Anarcharsis*. *Sardes* is rendered "Sardis". *committere* is rendered "to attack".
+13. **0019 ⟦p2⟧ ⟦s8⟧ (752A–B):** the scheme is kept to the plate's commas. *debellaverunt enim prius injustos* is rendered "for they made
+    war upon those first unjust"; *debellari prius incipientes* "those beginning first are warred upon".
+14. **0019 ⟦p2⟧ ⟦s13⟧ (752B–C) *in eo quod est post coenam ambulat*:** the finite *ambulat* inside the phrase is printed thus (p381). The
+    English sets the phrase in quotation marks, "after supper he walks", so that it stands. That is punctuation only; nothing is
+    supplied. *juxta os ventris* is rendered "beside the mouth of the belly".
+15. **0019 ⟦p2⟧ ⟦s15⟧ (752C) *hoc sic habere*:** "to be disposed thus" (§0 *se habere*).
+16. **0019 ⟦p2⟧ ⟦s19⟧ (752D) *sizire*:** printed on both printings (our scan p381; second printing p372). It is the Greek verb for
+    "to hiss" in Latin letters. Per §0 it is kept italic as printed: "it is necessary to *sizire* and to sound". Not a defect of type;
+    nothing fired.
+17. **0019 ⟦p2⟧ ⟦s20⟧ (752D) *in constantibus*:** "in things that consist".
+18. **0019 ⟦p2⟧ ⟦s26⟧–⟦s27⟧ (753A) *Ut propter quid factus est defectus*; *Ut quid est crystallus*:** both are printed as statements, with
+    no question mark (p382). The English sets none: "As: wherefore the eclipse has come about, …"; "As: what crystal is, …".
+19. **0019 ⟦p2⟧ ⟦s28⟧ (753B) *factus est autem facto, erit autem futuro b*:** the ablatives absolute are rendered "*b* having come
+    about", "*b* being to come". *defectus caloris penitus* is rendered "a failing of heat thoroughly" (stint 5's *defectus* split).
+20. **0020 ⟦p1⟧ ⟦s2⟧ (753C) *quare quoniam hoc verum est dicere factum esse, hoc verum est dicere factum esse posterius*:** printed
+    without a negation (p382, left column). It is rendered as printed, and nothing is supplied. *principium autem et horum quae facta
+    sunt* is rendered "and the beginning too is of these things which have come about" (glossary above).
+21. **0020 ⟦p1⟧ ⟦s4⟧ (753C) *sed futurum esse, et esse, non contingit simul esse genitum*:** "but to be about to be, and to be, cannot be
+    generated at once".
+22. **0020 ⟦p1⟧ ⟦s7⟧ (753D) *Termini enim sunt atomi*:** *terminus* is rendered "boundary" (§0's split: the limits set beside points);
+    *atomi* "atoms".
+23. **0020 ⟦p1⟧ ⟦s11⟧ (753D) *necesse enim et in his mediam, et primam immediata esse*:** feminine *mediam, primam* with the neuter
+    plural *immediata*, printed thus (p382). Rendered "that the middle, and the first, be immediate".
+24. **0020 ⟦p1⟧ ⟦s12⟧ (754A) *necesse est a prius fuisse*:** *a* is set in roman, not italic, on both printings (our scan p382; second
+    printing p373). It is the term letter, and the English sets it italic with the others (§1).
+25. **0020 ⟦p1⟧ ⟦s13⟧ (754A) *Si autem accipiens aliquod medium stabit alicui immediatum, an semper extra cadet*:** *si … an* is rendered
+    "whether … or": "But whether one, taking some middle, will come to a stand at something immediate to something, or will it always
+    fall outside".
+26. **0020 ⟦p1⟧ ⟦s14⟧ (754A–B):** the segmenter ran two Latin sentences together across [0754B] (*Similiter autem est … prius a erit.*
+    and *Similiter autem et infinita …*). The English keeps both under the one id, per §1. *decisio* is rendered "cutting".
+27. **0020 ⟦p1⟧ ⟦s16⟧ (754B) *factos necesso est*:** the TEI has *necesso*. On our scan p382 (right column) the word's last letter is
+    heavily inked and cannot be told as *e* or *o* at a 300-dpi zoom. The second printing p373 prints *necesse*, clean. As stint 4's 738D
+    *hoe*, the English renders *necesse*, "it is necessary", and nothing is fired. Patch *necesso* → *necesse* filed as pending.
+    *et factum esse hoc propter quid est* is rendered "and that this has come about, wherefore it is:", with no question mark, as printed.
+28. **0020 ⟦p2⟧ ⟦s1⟧ (754C) *ostensum autem est hoc imprimis*:** "this was shown in the first place". *converti est* is rendered "it is
+    possible to be converted" (§0 *est* + infinitive).
+29. **0020 ⟦p2⟧ ⟦s3⟧ (754C) *quare circulo circuivit*:** "wherefore it has gone round in a circle".
+30. **0021 ⟦p1⟧ ⟦s4⟧ (755A) *quaecunque insunt quidem unicuique universaliter, at non vero et alii*:** printed with *non* (our scan p383,
+    left column). The negation is carried: "but indeed not, and also in another". The sense wanted is "but also in another"; the *non* is
+    not removed (7a).
+31. **0021 ⟦p1⟧ ⟦s8⟧ (755B) *Horum enim unumquodque illa quidem imparibus omnibus insunt*:** the change of subject is kept: "For of these,
+    each: those indeed are in all the odd".
+32. **0021 ⟦p1⟧ ⟦s9⟧ (755B) *sic ex necessitate quidem erit trinitas haec*:** "thus from necessity indeed the trinity will be this".
+33. **0021 ⟦p1⟧ ⟦s10⟧–⟦s11⟧ (755B–C) *trinitatis esse*:** "the to be of the trinity". *sic demonstratorum quidem, illi esse erit* is
+    construed as printed: "so, of the things demonstrated indeed, to that it will be its to be".
+34. **0021 ⟦p1⟧ ⟦s13⟧ (755C–D) *propterea quod principium est omnium [0755D] definitio, et quod simplex est*:** "on account of the fact that
+    the principle of all is [0755D] definition, and the simple". *passiones* "affections" (stint 2).
+35. **0021 ⟦p1⟧ ⟦s14⟧ (755D) *ut tamen monstrant, dictum est prius*:** *ut* is taken as "how": "yet how they exhibit has been said before".
+36. **0021 ⟦p1⟧ ⟦s16⟧ (755D) *Differt autem aliquid primum et posterius praedicamentorum praedicari*:** *praedicamentorum* keeps §0's
+    "categories": "that of the categories the first and the later be predicated". *petere* is rendered "to postulate" (§0 *petitio*).
+37. **0021 ⟦p1⟧ ⟦s17⟧ (756A) *sed pennatum, animal omne*:** "but winged animal, every one", with the plate's comma.
+38. **0021 ⟦p1⟧ ⟦s25⟧ (756C) *si sint opposita quibus nihil interest*:** "if they are opposites between which there is nothing".
+39. **0021 ⟦p1⟧ ⟦s30⟧ (756D) *quoniam neque plus hoc opponitur*:** "since neither is more opposed to this", close to the words.
+40. **0021 ⟦p1⟧ ⟦s31⟧ (756D) *neque deficit nihil*:** both negations are carried: "nor is nothing lacking" (7a). The sense is "nothing is
+    lacking".
+41. **0021 ⟦p1⟧ ⟦s33⟧ (757A) *in similia, et indifferentia … quousque in unam conveniant rationem*:** *indifferentia* is rendered
+    "undiffering"; *conveniant* "fit together" (stint 2 *convenire* "to fit").
+42. **0021 ⟦p1⟧ ⟦s37⟧ (757B) *non tolerare injuriati*:** "not to tolerate, being wronged".
+43. **0021 ⟦p1⟧ ⟦s39⟧ (757B) *si jam indifferentes esse, et fortunati, et infortunati*:** the infinitive has no governing verb as printed
+    (p384). Rendered "if now to be indifferent, both fortunate and unfortunate", and not completed. *intendas* is rendered "thou mayest
+    attend" (Pattern 17).
+
+### Polarity read (7a), chunks 0018–0021
+
+The negators were counted per stamp (Latin against English), by script, then read by eye. Every count difference is construction:
+
+- *sine* → "without" is not counted on the Latin side: 0018 ⟦p1⟧ ⟦s2⟧, ⟦s15⟧, ⟦p2⟧ ⟦s1⟧; 0020 ⟦p1⟧ ⟦s14⟧, ⟦p2⟧ ⟦s7⟧; 0021 ⟦s15⟧, ⟦s22⟧.
+- 0020 ⟦p1⟧ ⟦s2⟧ *neque … aut* → "neither … nor".
+- 0021 ⟦s10⟧ *nisi* → "unless" (not counted by the script).
+
+The double negations kept as printed are cruces 30 and 40. No negation was dropped or added.
+
+### Clean sentences
+
+Every stamp in 0018–0021 not named in a crux above construed as printed without a choice worth recording.

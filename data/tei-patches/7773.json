@@ -44,6 +44,18 @@
    "find": "aut non post\nhaec",
    "replace": "aut non, post\nhaec",
    "why": "both printings print the comma (p377, p368). Found by C4e; folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0754B",
+   "find": "esse factos necesso\n",
+   "replace": "esse factos necesse\n",
+   "why": "Our scan p382 last letter inked (e/o undecidable); second printing p373 necesse clean (E11). Folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0750C",
+   "find": "lunae. aut exstinctio",
+   "replace": "lunae, aut exstinctio",
+   "why": "Punctuation: our scan p380 prints a comma (second printing p371 has its own doubling, lunae aut aut). Folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
   }
  ]
 }
