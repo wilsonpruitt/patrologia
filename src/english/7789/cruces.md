@@ -1378,3 +1378,160 @@ sites where a reversal would be easiest:
 | 0017 p10 s16–s18, s20–s21 | *nunquam*; *nulla*; *non ita est*; *nulla … unquam*; *Neque … si …, idcirco*; *non posse* | never; no; it is not so; no … ever; neither, if …, for this reason; cannot |
 
 There are no reversals and no dropped or added negations.
+
+## Stint 8 (chunks 0018–0019)
+
+**Stint 8 (C6h, Opus, 2026-12-04), the last stint.** Translated chunks **0018** (66B–69C, 1,435 words) and **0019** (69C–70D, 488),
+collated word by word at the plate, every column in full, in 300-dpi column crops:
+- our scan `raw/scans/pl064/pl064.pdf` p36 (corners 65 / 66; only col. 66 from the subhead *DE COMMUNIBUS DIFFERENTIÆ ET PROPRII.* at
+  66B, below stint 7's *… communia veniamus.*), p37 (67 / 68) and p38 (69 / 70; running head *IN PORPHYRIUM DIOLOGUS II.*, the misprint
+  §0 records). The map (col + 7)/2 holds.
+- the second printing `raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf` p37 (65 / 66), p38 (67 / 68) and p39 (69 / 70), (col + 9)/2,
+  corners read on each, every column of the range read at column scale.
+- **Where the work ends.** On both printings the work ends at 70D with *… diligentiore postea consideratione tractabitur.*, the last
+  line of col. 70, and a short closing rule under it; the foot of col. 69 below *… accidentis venire* is blank to the same rule. Nothing
+  else is printed on p38 (w2 p39). The next page (our p39 = cols 71 / 72, read at its head only) opens a new work under its own title
+  block: *AN. MANL. SEV. BOETII / COMMENTARIA / IN PORPHYRIUM A SE TRANSLATUM. / LIBER PRIMUS.*, beginning *Secundus hic arreptæ
+  expositionis labor …*. That is the second commentary on the *Isagoge*, a different TEI text, and not ours.
+
+No foot note of any layer on pp. 36–38 or w2 pp. 37–39 (stint 1's checked zero holds). No Greek and no figure in range. The band
+letters A–D of cols. 66–70 stand on the plate exactly where the TEI puts each column mark (66C *ita etiam*, 66D *homine*, 67A
+*tractatis*, 67B at the subhead, 67C *crispus*, 67D *Immistae*, 68A *priique*, 68B *quae magis*, 68C *ideo prius*, 68D *quae ejusdem*,
+69A *disputationem*, 69B *Item*, 69C *et quoniam*, 69D *dentisque tractare*, 70A *videatur*, 70B *quemadmodum*, 70C *cere id*, 70D *dem
+unquam*). Every glossary rendering and convention of §0–§1 and every stint 1–7 crux is kept; nothing above is changed. *ad* = "to",
+*de* = "of" in predication; *distare* = "stand apart", *distantia* = "distance"; *communio / communitas* = "communion / community";
+*participare* = "participate (in)"; *rationabilitas* = "rationability"; *candidus* = "fair"; *in eo quod quale sit* = "in respect of
+of-what-quality it is"; *se habere* = "hold itself"; *interitus* = "perishing"; *intentio / remissio* family as stint 5 crux 29;
+subheads as §1.
+
+**Apparatus fired in chunks 0018–0019: 0 `[sic:]` · 0 `[var:]` · 0 `[d:]` · 0 `[cj:]` · 0 `[ed:]` · 0 `[nt:]`.**
+**Pending TEI patches: 0.** The TEI = the first printing word for word over 66B–70D; no digitization fault was found.
+
+**Printing differences in this range that change nothing** (the first printing = TEI construes; the English follows it):
+
+| Col. | First printing / TEI | Second printing |
+|---|---|---|
+| 66C | first printing *eornm* (a turned u; TEI *eorum*) | *eorum* |
+| 66C | *discedunt* | *discedent* |
+| 66C | *consideratur* | *consideretur* |
+| 67C | *ad substantiam plus rationalis* | *ab substantiam* |
+| 67D | *differentiæ ad speciem* | *differentæ* |
+| 69B | *aquilinum caput* | *æquilinum* |
+| 69B | *sed etiam separabile* | *sed etiam superabile* |
+| 69C | *tamen non æqualiter participant* | *tamen æqualiter participant*: **the second printing drops *non***, reversing the sense; see crux 13 |
+| 70C | *soli æqualis est.* | *soli æqualis. est* |
+| 70C–D | *Fabi, omnia*; *polliceris;* | *Fabi omnia*; *polliceris:* |
+
+### Cruces, chunks 0018–0019
+
+1. **0018 p1 s1 *quod quibus differentia est et a quibus ipsa differentia participatur, aequaliter participatur*.** The impersonal
+   passive is kept: "that by those to whom the difference belongs, and by whom the difference itself is participated, it is participated
+   equally". *rationabili differentia* = "the rational difference" (*rationabilis* = "rational", stint 2, crux 13).
+2. **0018 p1 s3 *non enim quod est dicitur, sed quod esse possit*** = "for it is not what is that is said, but what can be". *uno pede
+   minuatur* = "is lessened by one foot". The second half (*quod ille duos pedes habere possit, bipes*) is elliptical; no verb supplied.
+3. **0018 p1 s4 *in quibus sederint*** = "in which they have settled"; *discedere* = "depart" (kept apart from *recedere* "withdraw",
+   0016 p12 s1).
+4. **0018 p3 s4 and 0019 p3 s4 *continens est*** = "is containing of" (as 0003 p3 / stint 3). **p3 s8 *aequa vice atque appellatione
+   convertitur*** = "is converted with equal turn and appellation". The question-and-answer *quid est homo? risibile* is kept as printed,
+   lower case after the question mark (p36 66D = TEI).
+5. **0018 p5 s5 *Namque inseparabiliter accidens quod est nigrum, corvo inseparabiliter accidit*.** The adverb is printed twice, the
+   first where the adjective *inseparabile* is expected; both printings (p37 67A; w2 p38) = TEI. Rendered as printed, "For inseparably
+   the accident which is black befalls the raven inseparably". A real word in sound type: no marker. The sense ("the inseparable accident
+   black") is not in doubt.
+6. **0018 p5 s7 *semper et omnibus hominibus est esse bipedibus*** = "it belongs always and to all men to be bipeds" (dative predicate
+   kept as a plural noun).
+7. **0018 p7 s9 *quamlibet plurima*** = "as very many as you like". **s10 *glaucus*** = "grey-eyed", *crispus* = "curly-haired",
+   *procerus* = "tall"; *unus cui accesserunt* = "the one to whom they have come".
+8. **0018 p7 s11 *accidentis illius complexiva est*** = "is complexive of that accident". *complexivus* is kept Latin-shaped, from the
+   family of *complexio* "embrace" (stint 7, crux 18); "embracing" would lose the term. The sentence (species contains the individual,
+   which contains the accidents, so the species "embraces" the accident) is rendered as printed; plate p37 67C = TEI.
+9. **0018 p8–p9, the lemma *Dehinc differentia nunquam intenditur neque relaxatur*** = "Next, difference is never intensified nor
+   relaxed"; p9 s3 *intenditur et remittitur* = "is both intensified and remitted" (stint 5, crux 29 *intentio / remissio* = "intension /
+   remission"; stint 7, crux 35). p9 s1 *Quod dicit hoc est rationale …* = "What he says is this: rational is …"; *ad substantiam* = "as to
+   substance" (the second printing's *ab substantiam* is in the table).
+10. **0018 p10–p11 *immistae / immiscibiles*** = "unmixed / immiscible". p11 s1 gives *Immistae* in quotation marks in the English only.
+    p11 s6 *cum de generis ad speciem, et differentiae ad speciem distantia diceremus* = "when we spoke of the distance of genus to species,
+    and of difference to species".
+11. **0018 p15 s4 *Namque mortale cum rationalis generis sit species, hominis genus est*** = "For mortal, though it is a species of the
+    genus rational, is the genus of man", the constitutive chain of 0016 s6–s7 (stint 7, crux 3). **s6 *quae nulli alii nisi ad unam
+    speciem semper aptantur*** mixes the dative and *ad*; rendered "which are fitted to no other except always to one species".
+12. **0018 p15 s12–s17 *in opere / in actu / potestate*** = "in work / in act / in potency". s12 *species semper in opere intelligitur
+    cujuscunque subjecti* = "species is always understood in the work of whatever subject". s20 *eadem substantia praedicantur* =
+    "they are predicated as the same substance" (ablative read as manner). s24 *ad plurima numero differentia* = "to very many things
+    differing in number" (*differentia* = neuter plural participle, as stint 6, crux 29).
+13. **0018 p19 s17 *tamen non aequaliter participant*: a printing difference that reverses the sense.** The first printing (p38 69C,
+    column crop) prints *tamen non æqualiter participant*, as the TEI does; the second printing (w2 p39) prints *tamen æqualiter
+    participant*, without *non*. The first printing is right by the argument (s15 species is participated equally, accident not; s18
+    some Ethiopians are blacker) and by Porphyry. The English follows the first printing = TEI: "yet do not participate equally". No patch,
+    no marker; recorded for the blind read's polarity pass.
+14. **0018 p19 s4: two sentences in one stamp** (*appellabitur. [0069B] Item in hoc differunt …*), kept inside the one stamp as stamped
+    (cf. stint 3, crux 20). *quomodo se habens* = "how holding himself"; s1 *quodammodo se habens* = "holding itself in some manner".
+15. **0018 p19 s6 *Substantia vero aeque unam solius equi speciem habet*.** Both printings print *æque* (p38 69B; w2 p39), the adverb
+    "equally"; the parallel with s5 (*hominis substantia*) wants *equi substantia*, and the æ-spelling of *equus* is printed elsewhere in
+    this work (58C *de æquo*, stint 6, crux 39). But *æque* construes as printed ("But substance equally has the one species of horse
+    alone"), so no patch and no marker; rendered as printed.
+16. **0018 p19 s9 *aquilinum caput*** = "an aquiline head" (second printing *æquilinum*). *proceritas* = "tallness", *altitudo* =
+    "height". **s11 *sagittator*** = "archer". **s12 *praenoscuntur … praeintelliguntur*** = "are foreknown … pre-understood".
+17. **0018 p19 s13 *Et prius erit aliqua res ubi accidat, quam illa quae accidit*** = "And some thing where it may befall will be prior to
+    that which befalls"; *ideoque* after the *quoniam* clause is rendered "therefore" (the *-que* is not rendered twice).
+18. **0018 p19 s14 *a qualibet illa substantia*** = "from any substance whatever"; *a foris venientia et extranea* = "coming from outside
+    and extraneous".
+19. **0019 s3 *quod sine his nunquam consistunt ea quae eorum participant, et in quibus ipsa considerantur*** = "that the things which
+    participate in them, and in which they themselves are considered, never consist without them" (*consistere* = "consist", kept apart
+    from *constare* "stand", s5, s8–s9).
+20. **0019 s5 *ne forte contra superiorem definitionem accidentis venire videatur ista communio*** = "lest perhaps this communion should
+    seem to come against the definition of accident above". s7 quotes the definition in roman (plate p38 70A = TEI) and the English
+    reuses 0015 p1: "Accident is what is brought in and taken away without the perishing of that in which it is."
+21. **0019 s8 *Quod nunc dici videtur sine his constare non posse, …*** has no main verb; it states the apparent contradiction ("That it
+    is now seen to be said that they cannot stand without these, when above …"), and s9 answers it. Kept.
+22. **0019 s10 *sicut et omni et semper inest proprium cui inest*** = "just as property is in all and always in that in which it is";
+    *et omnis homo* = "every man".
+23. **0019 p3 s2 *ebeno nigrum*** = "black is to ebony". **s6 *Non enim potest dicere … cum dicas*** shifts from the third person to the
+    second, as printed on both printings (p38 70C; w2 p39); the first is rendered impersonally, "one cannot say", the second "when you may
+    say". The point (black cannot be converted with ebony) is clear.
+24. **0019 p3 s12 *Quod scilicet illud separabile est accidens, illud inseparabile*** = "That is to say, the one is a separable accident,
+    the other inseparable" (*Quod scilicet* read as "that is to say").
+25. **0019 p3 s15 *Fabi*** = "Fabius" (vocative, as *Menanti* = "Menantius", §3.25). *plenius uberiusque* = "rather fully and richly".
+26. **0019 p3 s16 *libens animo hortatorque ad easdem cupiditates parebo*** = "I will be at your service, willing in mind, and an
+    encourager toward the same desires" (*parere* = "be at hand / at service"). *studiis … quae nulla unquam honestate caruerunt* = "which
+    have never lacked any honour".
+27. **0019 p3 s17 *Hic Fabius: Tu, inquit, …*** = "Here Fabius: You, he said, …" (§1). *paterno … animo* = "with a fatherly mind";
+    *logicae Aristotelis* = "of the logic of Aristotle" (glossary *logica*).
+28. **0019 p3 s18 *Et ego faciam, inquam, libentissime*.** Here *ego* is the subject of *faciam*, not the §1 formula *Et ego:*; rendered "And
+    I will do it, I said, most gladly".
+29. **0019 p3 s19 *jam matutinus (ut ait Petronius) sol tectis arrisit*** = "already the morning sun (as Petronius says) has smiled on
+    the roofs". Petronius as printed (§1); not identified further. *si quid est illud* = "if there is anything more". The dialogue closes as
+    the night's discussion ends at dawn (cf. stint 3, crux 13).
+
+**Cruces (stint 8): 29.**
+
+### Polarity read (chunks 0018–0019)
+
+Every negation in the Latin of 0018 p1–p20 and 0019 p1–p3 was checked against the English. All are kept as printed. These are the
+sites where a reversal would be easiest:
+
+| Site | Latin | Kept as |
+|---|---|---|
+| 0018 p1 s1 | *non est dubium quin* | there is no doubt that |
+| 0018 p1 s3, s5–s7 | *etiamsi non rideat* (twice); *non enim quod est …, sed*; *non quod vere sit* | even if it does not laugh; it is not what is that is said, but; not what truly is |
+| 0018 p1 s4 | *nunquam … discedunt* | never depart |
+| 0018 p3 s5–s7 | *praedicari non potest: neque enim … potest*; *non contra*; *non homo, sed Deus* | cannot be predicated: for neither can it; not … contrariwise; not man, but God |
+| 0018 p7 s1, s3–s4, s6 | *non contra*; *nunquam … continet*; *nunquam poterit*; *non continet* | not contrariwise; never contains; can never; does not contain |
+| 0018 p8–p9 | *nunquam … neque*; *neque plus neque minus*; *Nullus … neque minus*; *non dubium est* | never … nor; neither more nor less; no man … nor less; there is no doubt |
+| 0018 p11 s1–s4 | *misceri non possunt*; *Neque … neque*; *non modo …, sed* | cannot be mixed; neither … nor; not only …, but |
+| 0018 p13 s3 | *neque … nisi …, neque … nisi* | neither … except …, nor … except |
+| 0018 p15 s1–s2 | *esse non potest*; *non illam*; *nunquam potest* | cannot be; not that; can never |
+| 0018 p15 s5–s6 | *de nulla unquam alia …, neque*; *nulli alii nisi* | never … of any other …, nor; to no other except |
+| 0018 p15 s9–s10 | *non prius*; *non constat, nisi* | not … first; does not stand, unless |
+| 0018 p15 s13–s16 | *non solum*; *nunquam … non homo*; *etiamsi actu non sit*; *non ridere* | not only; never … not man; even if it is not in act; not laugh |
+| 0018 p17 s4 | *esse … non potest* | cannot be |
+| 0018 p19 s10, s17–s18 | *non solum …, sed etiam*; *tamen non aequaliter* (second printing drops *non*: crux 13); *nec … aequaliter* | not only …, but also; yet do not … equally; nor do all … equally |
+| 0019 s3–s5 | *nunquam consistunt*; *neque … nec*; *constare non possunt* | never consist; neither … nor; cannot stand |
+| 0019 s8–s9 | *non posse*; *non quod …, sed*; *separari non potest*; *non possit* | cannot; not that …, but; cannot be separated; cannot |
+| 0019 p3 s3, s5–s7 | *nulli, nisi*; *praedicari non potest*; *Non … potest*; *non esse* | to none, except; cannot be predicated; one cannot; not be |
+| 0019 p3 s10 | *non semper* | not always |
+| 0019 p3 s16–s17 | *nulla unquam … caruerunt*; *nunquam deficiam* | have never lacked any; I will never fall away |
+
+There are no reversals and no dropped or added negations.
+
+**The work is complete: chunks 0000–0019, cols. 9A–70D.**

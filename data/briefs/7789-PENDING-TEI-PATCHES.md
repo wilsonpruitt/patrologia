@@ -134,3 +134,9 @@ The swap is Migne's text in both printings; the English carries it with two `[cj
    - Grepped: matches once (line 3464).
 
 ✅ 2026-12-04 orchestrator: stint-7 entries folded in.
+
+## Stint 8 (C6h, chunks 0018–0019)
+
+**None.** Cols. 66B–70D were collated word by word on the first printing (our scan pp. 36–38) and read on the second (w2 pp. 37–39);
+the TEI = the first printing throughout. The second printing's variants (incl. 69C *tamen æqualiter* without *non*) are printing
+differences recorded in cruces, Stint 8; no patch.

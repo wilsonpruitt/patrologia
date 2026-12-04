@@ -1,0 +1,88 @@
+{
+ "_note": "Stint-scoped plate-read record, C6h (stint 8, last) for 7789 (Dialogi in Porphyrium), chunks 0018-0019 (cols 66B-70D), 2026-12-04. MERGE INTO data/plate-reads.json under works.7789 (alongside -a to -g). Corners read FIRST on every page; every column in range collated word by word at 300 dpi (column crops) on the first printing; the second printing read at column scale over the whole range. No notes of any layer in range.",
+ "7789": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf: p36 = 65/66, p37 = 67/68, p38 = 69/70, p39 = 71/72 ((col+7)/2). Corners confirmed on each page.",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing): (col+9)/2, corners confirmed p37 = 65/66, p38 = 67/68, p39 = 69/70.",
+  "reads": [
+   {
+    "page": "p36",
+    "copy": "first printing (our scan)",
+    "from": "0066",
+    "to": "0066",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "65 / 66",
+    "found": "Col. 66 from the subhead DE COMMUNIBUS DIFFERENTIÆ ET PROPRII (66B) to the foot (66D) collated word by word at 300 dpi = TEI, except 66C 'eornm' (a turned u; TEI 'eorum'; w2 'eorum'). Band letters C at 'ita etiam', D at 'homine' = TEI marks. No notes. Col. 65 and 66A-B above the subhead are stint 7's."
+   },
+   {
+    "page": "p37",
+    "copy": "first printing (our scan)",
+    "from": "0067",
+    "to": "0068",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "67 / 68",
+    "found": "67A-68D collated word by word at 300 dpi = TEI throughout (67A 'Namque inseparabiliter accidens' as TEI; 68C 'quilibet ille non ridere' blotted but legible). Subheads DE COMMUNIBUS DIFFERENTIÆ ET ACCIDENTIS, DE PROPRIIS EORUMDEM (67B), DE COMMUNIBUS SPECIEI ET PROPRII (67D), DE PROPRIIS EORUMDEM (68A), DE COMMUNIBUS SPECIEI ET ACCIDENTIS (68D); lemmas 'Dehinc differentia ...' and 'Præterea immistæ ...' italic. Band letters A-D in both columns = TEI marks. No notes."
+   },
+   {
+    "page": "p38",
+    "copy": "first printing (our scan)",
+    "from": "0069",
+    "to": "0070",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "69 / 70",
+    "found": "69A-70D collated word by word at 300 dpi = TEI throughout (69B 'Substantia vero æque unam solius equi'; 69C 'tamen non æqualiter participant'). Running head 'IN PORPHYRIUM DIOLOGUS II.'. Band letters = TEI marks. The work ends at 70D '... consideratione tractabitur.' above a closing rule; nothing else on the page. No notes."
+   },
+   {
+    "page": "p39",
+    "copy": "first printing (our scan)",
+    "from": "0071",
+    "to": "0071",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "71 / 72",
+    "found": "Head only: a new work begins under its own title block 'AN. MANL. SEV. BOETII / COMMENTARIA / IN PORPHYRIUM A SE TRANSLATUM. / LIBER PRIMUS.', 'Secundus hic arreptæ expositionis labor ...'. Not 7789."
+   },
+   {
+    "page": "p37",
+    "copy": "second printing (w2)",
+    "from": "0066",
+    "to": "0066",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "65 / 66",
+    "found": "Col. 66 read at column scale from 66B: 'eorum', 'discedent' (first 'discedunt'), 'consideretur' (first 'consideratur'); otherwise = first printing. No notes."
+   },
+   {
+    "page": "p38",
+    "copy": "second printing (w2)",
+    "from": "0067",
+    "to": "0068",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "67 / 68",
+    "found": "Cols 67-68 read at column scale: 'ab substantiam' (first 'ad'), 'differentæ' (first 'differentiæ'); 68C 'non ridere' clean; otherwise = first printing. No notes."
+   },
+   {
+    "page": "p39",
+    "copy": "second printing (w2)",
+    "from": "0069",
+    "to": "0070",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "69 / 70",
+    "found": "Cols 69-70 read at column scale: 'æquilinum' (first 'aquilinum'), 'superabile' (first 'separabile'), 69C 'tamen æqualiter participant' WITHOUT 'non' (first printing and TEI 'tamen non æqualiter'), 'æque unam solius equi' (= first), 'soli æqualis. est', 'Fabi omnia', 'polliceris:'. Work ends at 70D above a closing rule. No notes."
+   }
+  ]
+ }
+}
