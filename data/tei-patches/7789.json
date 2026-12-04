@@ -53,6 +53,36 @@
    "find": "accidentibus quae\ncum principaliter individuis fuerint, in speciebus",
    "replace": "accidentibus quae\ncum principaliter in individuis fuerint, in speciebus",
    "why": "The TEI drops in; both printings print it (p18 zoomed; w2 p18) (C6c). Folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0035C",
+   "find": "aptaverit, curam et",
+   "replace": "aptaverit, curtam et",
+   "why": "E11: first printing p21 curam does not construe; second printing p22 curtam (C6d). Folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0036A",
+   "find": "risibile: quiquid est",
+   "replace": "risibile: quidquid est",
+   "why": "E11: first printing p21 quiquid; second printing p22 quidquid (C6d). Folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0038A",
+   "find": "ejus difinitio haberi",
+   "replace": "ejus diffinitio haberi",
+   "why": "TEI typo: both printings diffinitio (C6d). Folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0042A",
+   "find": "sit, nunquam species. et quo superius nullum",
+   "replace": "sit, nunquam species, et quo superius nullum",
+   "why": "Punctuation: both printings comma (C6d). Folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0043D",
+   "find": "At vero individua quae\nub magis speciebus sunt",
+   "replace": "At vero individua quae\nsub magis speciebus sunt",
+   "why": "E11: first printing ub; second printing p26 sub (C6d). Folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
   }
  ]
 }

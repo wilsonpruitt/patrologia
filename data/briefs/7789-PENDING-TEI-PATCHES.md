@@ -37,3 +37,41 @@ decides to. Each `find` is given exactly as it stands in `sources/pl/tei/7789.xm
    - Grepped: the two-line `find` matches `sources/pl/tei/7789.xml` exactly once (lines 1290–1291).
 
 ✅ 2026-12-04 orchestrator: stint-3 28C in folded in. 28A proprietatem/unitatem left for the blind read.
+
+## Stint 4 (C6d, chunks 0007–0009)
+
+1. **Col. 0035C, chunk 0007 s12** (E11).
+   - `find`: `aptaverit, curam et`
+   - `replace`: `aptaverit, curtam et`
+   - `why`: "E11: TEI 'curam et diminutam quodammodo facit rationem' does not construe ('makes the account a care and diminished'). It follows the FIRST printing, which prints 'curam et' at 35C (our scan raw/scans/pl064/pl064.pdf p21, read zoomed at 300 dpi). The SECOND printing (raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf p22) prints 'curtam et'. Patch toward the construing printing; no marker."
+   - Grepped: matches `sources/pl/tei/7789.xml` once (line 1742).
+2. **Col. 0036A, chunk 0007 s20** (E11).
+   - `find`: `risibile: quiquid est`
+   - `replace`: `risibile: quidquid est`
+   - `why`: "E11: TEI 'quiquid' is a non-word. It follows the FIRST printing, which prints 'quiquid' at 36A (our scan p21, read zoomed). The SECOND printing (w2 p22) prints 'quidquid'. Patch toward the construing printing; no marker."
+   - Grepped: matches once (line 1767).
+3. **Col. 0038A, chunk 0008 s16** (digitization).
+   - `find`: `ejus difinitio haberi`
+   - `replace`: `ejus diffinitio haberi`
+   - `why`: "Digitization: TEI 'difinitio'. The FIRST printing (our scan p22, col. 38A, read zoomed) and the SECOND printing (w2 p23) both print 'diffinitio'. Patch to the plate; no marker."
+   - Grepped: matches once (line 1897).
+4. **Col. 0042A, chunk 0009 s41** (digitization: punctuation).
+   - `find`: `sit, nunquam species. et quo superius nullum`
+   - `replace`: `sit, nunquam species, et quo superius nullum`
+   - `why`: "Digitization: the TEI sets a period before lower-case 'et' inside the definition. The FIRST printing (our scan p24, col. 42A) and the SECOND printing (w2 p25) both print 'nunquam species, et quo superius'. Patch to the plate; no marker. (One stamp, s41, already holds both halves: no re-stamp is caused.)"
+   - Grepped: matches once (line 2116).
+5. **Col. 0043D, chunk 0009 p3 s3, the lemma** (E11).
+   - `find` (two TEI lines, one line break):
+     ```
+     At vero individua quae
+     ub magis speciebus sunt, infinita sunt semper.
+     ```
+   - `replace`:
+     ```
+     At vero individua quae
+     sub magis speciebus sunt, infinita sunt semper.
+     ```
+   - `why`: "E11: TEI 'ub' is a non-word. It follows the FIRST printing, which prints 'ub magis' at the head of the line at 43D (our scan p25, read zoomed). The SECOND printing (w2 p26) prints 'sub magis'. Patch toward the construing printing; no marker."
+   - Grepped: the two-line `find` matches once (lines 2192–2193).
+
+✅ 2026-12-04 orchestrator: stint-4 entries 1–5 folded in.

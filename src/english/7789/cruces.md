@@ -678,3 +678,172 @@ printed. These are the sites where a reversal would be easiest:
 | 0006 p10 | *nullo minus aut plus* | in nothing less or more |
 
 There are no reversals and no dropped or added negations.
+
+## Stint 4 (chunks 0007–0009)
+
+**Stint 4 (C6d, Opus, 2026-12-04).** Translated chunks **0007** (35A–37B, 937 words), **0008** (37B–39D, 1,148) and **0009** (39D–43D,
+1,296, with figure f01), collated word by word at the plate, every column in full, in 300-dpi column crops, sites zoomed:
+- our scan `raw/scans/pl064/pl064.pdf` p21 (corners 35 / 36; the range begins at 35A *Perfectam plenamque*, below stint 3's lemma),
+  p22 (37 / 38), p23 (39 / 40), p24 (41 / 42; the right-hand corner is broken in the scan, a smudged "4?": 42 rests on the text
+  sequence and on the second printing's p25, whose corners read 41 / 42; the tree fills the head of the page above 41A/42A) and p25
+  (43 / 44; only col. 43 is in range, ending with the lemma *… infinita sunt semper.* at 43D; col. 44 is chunk 0010 and was not
+  collated);
+- the second printing `raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf` p22 (35 / 36), p23 (37 / 38), p24 (39 / 40), p25 (41 / 42)
+  and p26 (43 / 44), at every candidate site.
+
+No foot note of any layer on pp. 21–25 (stint 1's checked zero holds). No Greek in range. One figure, f01 (below). Every glossary
+rendering and convention of §0–§1 and every stint 1–3 crux is kept; nothing above is changed. *ad* = "to", *de* = "of" (stint 3,
+crux 5); *distare* = "stand apart" (stint 3, crux 4); *subscriptio* = "subscription" (stint 3, crux 10); *magis genus / magis
+species* = "more a genus / more a species" (§0), and the plurals "more genera / more species".
+
+**Apparatus fired in chunks 0007–0009: 1 `[sic:]` (0009 s62) · 0 `[var:]` · 1 `[d:]` (0009 s13) · 1 `[cj:]` (0007 s29) · 0 `[ed:]` ·
+0 `[nt:]`.**
+**Pending TEI patches: 5** (`data/briefs/7789-PENDING-TEI-PATCHES.md`, stint 4): 35C *curam* → *curtam* (E11), 36A *quiquid* →
+*quidquid* (E11), 38A *difinitio* → *diffinitio* (digitization), 42A *species. et* → *species, et* (digitization), 43D *ub* → *sub*
+(E11). The English renders the patched readings.
+
+**Printing differences in this range that change nothing** (the first printing = TEI construes; the English follows it):
+
+| Col. | First printing / TEI | Second printing |
+|---|---|---|
+| 36B | *substantia animata* (twice) | *subtantia* (twice) |
+| 37B | *Et Fabius: Hic (ut opinor) ordo est.* | *Et sequitur: Hic (ut opinor) ordo est:* |
+| 37B | *Tunc ego speciei quoque* (no colon) | *Tunc ego: Speciei quoque* |
+| 40B | *alteri species appellentur* | *appellantur* |
+| 43C | *non univoce* … *utrisque* | *utriusque* |
+
+### Cruces, chunks 0007–0009
+
+1. **0007 s1 *aequaliter ad genus pariliterque composita*** = "composed equally and evenly to the genus" (*ad* = "to").
+2. ***perceptibilis* / *capax*.** Boethius alternates *risus et disciplinae perceptibile* and *risus et disciplinae capax* in the same
+   definition (s7, s13, s25–s27, s35–s38, s47–s48). They are kept apart: *perceptibilis* = "perceptive of", *capax* = "capable of".
+3. **0007 s5 *si quis ad quamlibet rem abundantem fecerit, majoremque definitionem*.** *abundantem* is read with *definitionem*: "makes
+   for any thing whatever an abounding definition, and greater". *terminus* = "boundary" (stint 2, crux 10).
+4. **0007 s12 *curtam*** (E11; pending patch 1). The first printing (p21, zoomed) prints *curam*, as the TEI does, which does not
+   construe; the second printing (w2 p22) prints *curtam*. The English, "curtailed", follows the second printing. No marker.
+5. **0007 s15 *Sola igitur relinquantur bene definiri, quaecunque …*** = "Only those things, then, are left to be defined well which …".
+   *Praedicamenta* = "predicaments" (§0 ⚠).
+6. **0007 s20 *quidquid*** (E11; pending patch 2). The first printing (p21, zoomed) prints *quiquid* (six letters, no *d*), as the TEI
+   does; the second printing (w2 p22) prints *quidquid*. The two dicta (*quidquid est homo, risibile: quidquid est risibile, homo*)
+   are kept without a verb, as printed.
+7. **0007 s29 *utrum est*: `[cj: *utrum*; read *verum*, "it is true"]`.** BOTH printings print *utrum est* (p21 36B; w2 p22). The
+   sentence is the first of three parallel verdicts (s32 *non omnino verum est*, s35 *vera est*), and s30 gives its reason (*Homo enim
+   necessario est substantia animata sensibilis*). *utrum* is a real word in sound type, so not `[sic:]`; rendered literally ("whether
+   it is"), which drops the verdict the argument turns on, so Pattern 18 glosses it.
+8. **0007 s29, s32, s38: the quoted halves are kept in the order of saying** ("man is", "is man", "animal is"), since the whole
+   passage is about which is said first, the thing or the definition.
+9. **0007 s47 *Itaque si prius definitionem dixeris, postea rem subjeceris, vera erit, ut est: homo est animal …*.** The rule prints
+   definition-first, but its own example puts the thing first, and s48 (*Sin vero converteris*, the converse) again prints
+   definition-first. The sense wants *prius rem dixeris, postea definitionem* in s47. Both printings agree (p22 37A; w2 p23).
+   Rendered as printed; **no marker**: the English asserts nothing false (for an equal definition both orders are true, which is the
+   point of s45). Flagged for the blind read.
+10. **0007 s49 *Quod Porphyrius scilicet non ignorans ait, se …*** = "Which Porphyry, plainly not ignorant of it, says: that he …".
+11. **0007 s51 *Dic, inquam, quid sequitur?*** = "Tell me, I said, what follows?" s52: see the printing table.
+12. **0008 p1 s3 *speciosos*** = "specious", in its old sense (good-looking), kept for the echo of *species*.
+13. **0008 p2 s1 *Tunc ego speciei quoque nomen sicut generis aequivocum puta*.** *puta* is read as an imperative to Fabius:
+    "consider". The first printing sets no colon after *ego* (the second printing does); the English uses the §1 formula "Then I:".
+14. **0008 p2 s3 *inquit*** here introduces Porphyry, not a turn of the dialogue: "he says".
+15. **0008 p2 s5 *nam si quispiam pulcher fuerit toto corpore, etiam vultu*.** The English supplies "he is" in the elliptical close: "he
+    is also in the face". The Latin has no verb.
+16. **0008 s10 *Quod enim ait; Et album*.** The first printing (p22 37D) sets a colon after *ait* where the TEI has a semicolon; the
+    English quotes the lemma.
+17. **0008 s11 is a fragment** (*Sed, quoniam … esse non possint: nihil enim …*), with no main clause for *quoniam*. Kept.
+    *alterutrum* = "each of the two".
+18. **0008 s12 barely construes.** *Nam si substantia generis speciei supposita, speciei vero substantia genere superposito, et ad ipsam
+    praedicatio perficitur, …* is rendered word for word, including the elliptical *jure speciem* ("rightly species"). Plate p22 = TEI.
+19. **0008 s14 *ad distantes species*** = "to species standing apart" (*distare*, stint 3 crux 4).
+20. **0008 s16 *diffinitio*** (pending patch 3; both printings print *diffinitio*; "definition").
+21. **0008 s21 *Genus ab eo aliquid in eo quod quid sit praedicatur*.** Rendered word for word: "Genus, something from it, is predicated
+    in respect of what it is". Plate p22 = TEI.
+22. **0008 s26 *ex superiore genere*** = "from the genus above", i.e. from the definition of genus already given.
+23. **0008 s27 *Sed ego non quantum castigata permittit brevitas explicabo*** = "But I will unfold it not so far as a chastened brevity
+    permits". The negation is kept on *quantum*.
+24. **0008 s29 *descendentes iterum species ad aliquem quodammodo calcem offenso termino consistamus*.** *species* is the object of
+    *descendentes* ("descending the species again"); *calx* is the chalk line at the end of a course: "at a certain finishing-line, as
+    it were, the boundary being struck".
+25. **0008 s31 is kept as printed**: *quoniam species aliquorum est continens (si … continens esset), non magis species, sed genus merito
+    vocaretur*. The *quoniam* clause and the parenthesis do not quite agree; nothing is supplied.
+26. **0008 s36 *superiores duae*** = "the two former".
+27. **0008 s40, s45: *magis species* as a noun** = "what is more a species".
+28. **0008 p3, the lemma.** *sunt quaedam magis generum et magis specierum* is genitive: "certain things of the more genera and of the
+    more species". *Magis species rursus, sub qua* is singular: "More a species, again, under which".
+29. **0009 s13 *corpus et in incorporeum*: `[d: in]`.** Both printings print *in incorporeum* (p23 40B, zoomed; w2 p24): the syllable
+    *in* is set twice, once as a word. The English carries it ("body and [d: in] incorporeal") with the marker on the intrusive copy.
+    A compositor's doubling, by the look of it.
+30. **0009 s19 *et eos qui jam in partes sunt singuli*.** On our scan (p23 40C) the line ends *in partes* followed by broken type that
+    cannot be read. The second printing (w2 p24) prints *in partes sunt singuli* clearly, as the TEI does, and the English renders it:
+    "those who are now single ones into parts". The sense is obscure. *Virgilium* = Vergil (§1).
+31. **0009 s29 *Quod autem magis species, non super differentes specie res poni*** has no governing verb (it leans on s29's *Oportet*).
+    Rendered "not to be placed", kept.
+32. **0009 s36 *generis quodammodo parentelam*** = "a certain parentage of genus, in a manner". **s39 *specialitatis*** =
+    "specialness".
+33. **0009 s41 *nunquam species, et quo superius nullum genus sit*** (pending patch 4). Both printings print a comma; the TEI's period
+    falls inside the one stamp. The English follows the plate.
+34. **0009 s45–s49.** *genus* stays "genus" where it means race or stock (stint 2, crux 30), since the passage contrasts it with logical
+    genus. *gens* = "race", *cognatio* = "kinship", *nationes* = "nations". s48 *deduci* stands after the column mark [0043A]; the English
+    word order puts the mark before "origin" ("their proper [0043A] origin"), inside the same phrase.
+35. **0009 s51 *ortum quodammodo nationemque profuderunt*** = "poured forth rising and nativity, in a manner".
+36. **0009 s57 *At dicat quis: Haec omnia decem genera … quodammodo substantia vel entia dici posse*.** The objector's words are an
+    accusative and infinitive; the English gives them as direct speech, "can … be called". *subsistentia* = "subsisting" (§0).
+37. **0009 s58 *in participii abusione*** = "into a misuse of the participle" (*ens*).
+38. **0009 s62 *eademnam*: `[sic: *eademnam*]`.** Read on BOTH printings (p25 43C, zoomed at 300 dpi; w2 p26): each sets *eademnam* as
+    one word with normal spacing on either side. Not a Latin word; *eadem nam* (with a postponed *nam*) or *eadem* is meant. The English
+    renders the sense, "the same", with Migne's type in the marker.
+39. **0009 s65 *Abundanter haec, inquit, omnia, et …*** has no verb in its first half. Kept elliptical.
+40. **0009 p3 s3 *sub magis speciebus*** (E11; pending patch 5). The first printing (p25 43D, zoomed) prints *ub* at the head of the line,
+    as the TEI does; the second printing (w2 p26) prints *sub*.
+41. **0009 ⟦p2⟧, figure f01 (Porphyry's tree, p24; second printing w2 p25).** The English `[fig: f01 | …]` keeps the Latin caption's
+    order, ids and letters a–e. Latin words are translated by the glossary: *Differentia* = Difference, *gen. subalternum* = "subaltern
+    gen.", *species subalterna* = subaltern species, *generalissimum* = most general, *specialissima* = most special, *Diuisiua* =
+    Divisive, *Co(n)stitutiua* = Constitutive, *Corporea / Incorporea* = Corporeal / Incorporeal, *Animatū / Inanimatum* = Animate /
+    Inanimate, *Viuens* = Living, *Sensibile / Insensibile* = Sensible / Insensible, *Ratiōale / Irrationale* = Rational / Irrational,
+    *Homo / Asinus / Leo* = Man / Ass / Lion. Every abbreviated, suspended or line-broken label keeps its printed Latin in parentheses
+    (e.g. "Animate (Animatū)", "Constit. (Cōstitut.)", "Incorporeal (Incorpo-rea)"). **The three gothic root circles** are rendered as
+    one item each, English first and the printed abbreviations in parentheses: "Individuals, some man, some ass (Indiuidua Aliqs hō
+    aliqs asin)", "supposits, Socr., Plato, Brunellus (supp osita sor plato brunellus)" (*sor* = the usual short form of Socrates;
+    Brunellus, the ass's proper name, kept), "singulars, this man, this ass (singularia iste homo iste asinus)". The commas there are
+    the English's; the circles print none. The gothic labels were read on both printings and agree with the tsv reading (stint 1).
+
+**Cruces (stint 4): 41.**
+
+### Polarity read (chunks 0007–0009)
+
+Every negation in the Latin of 0007 s1–s52, 0008 p1–p3 and 0009 p1–p3 was checked against the English. All are kept as printed.
+These are the sites where a reversal would be easiest:
+
+| Site | Latin | Kept as |
+|---|---|---|
+| 0007 s1 | *neque plus neque minus* | neither more nor less |
+| 0007 s5 | *non erit integra*; *non solam … sed etiam* | will not be whole; not … alone, but also |
+| 0007 s10–s11 | *non solum … sed etiam*; *non est plena*; *non sunt* | not only … but also; is not full; are not |
+| 0007 s13–s14 | *non erit integra*; *neque … neque* | will not be whole; neither … nor |
+| 0007 s15–s17 | *converti non potest*; *Semper … nunquam*; *non poterit*; *nihil aliud … nisi*; *non homo* | cannot be converted; always … never; will not be able; nothing else … than; not man |
+| 0007 s21 | *non potes*; *inveniri non possunt* | cannot; cannot be found |
+| 0007 s23–s27 | *non omnino verum* (twice); *homo non esse*; *non esse rationale* | not … altogether true; not be man; not be rational |
+| 0007 s31–s33 | *esse non potest omnino*; *non omnino verum*; *non tamen homo* | cannot be true at all; not altogether true; yet not man |
+| 0007 s37–s39 | *esse non potest*; *non omnino*; *non esse* | cannot be true at all; not altogether; not be |
+| 0007 s44, s46 | *esse non potest*; *non est aliud* | cannot be true at all; there is no other thing |
+| 0007 s48–s49 | *neque plus, neque minus* (twice); *non ignorans* | neither more nor less; not ignorant |
+| 0008 p2 s4 | *nullus tractatus* | no treatment |
+| 0008 p2 s5 | *quasi vero non perinde* | as if indeed … were not just as |
+| 0008 s7–s8 | *nullo … nomine … nisi*; *non idcirco …, sed*; *neque … nisi* | by no name … unless; not for this reason …, but; neither … unless |
+| 0008 s9 | *non in solis …, sed etiam*; *non solius …, sed etiam* | not in … alone, but also; not of … alone, but also |
+| 0008 s11–s12 | *esse non possint*; *nihil … nisi*; *non est dubium* | cannot be; nothing … unless; there is no doubt |
+| 0008 s20–s23 | *non talis*; *non dubium*; *nullus … error, quin*; *Nihil … differt*; *non … poneretur, nisi* | not such; no doubt; no error … but that; differs in nothing; would not be set … unless |
+| 0008 s27–s28 | *non quantum*; *non est dubium*; *nihil sit*; *nulla ratione*; *non possumus* | not so far as; there is no doubt; there is nothing; by no reasoning; we cannot |
+| 0008 s29–s32 | *non est dubium*; *species nullas*; *non magis …, sed*; *non specie differentes* | there is no doubt; no species; not more …, but; not differing in species |
+| 0008 s36, s39 | *non tantum …, sed etiam*; *neque … aliquando …, nec* | not only …, but also; neither … ever …, nor |
+| 0008 s42–s45 | *nunquam genus*; *nunquam conveniet*; *non tantum …, sed etiam*; *non evenit* | never genus; will never fit; not only …, but also; does not happen |
+| 0008 s47, p3 | *non sunt magis species*; *nullum aliud genus*; *nulla species* | are not more species; no other genus; no species |
+| 0009 s1–s6 | *inveniri non possunt*; *non potest*; *nullum*; *nihil* (twice); *non sunt*; *nunquam* (twice) | cannot be found; cannot; no; nothing; are not; never |
+| 0009 s9–s10 | *non ut*; *non est dubium*; *poni non possit*; *nequaquam* | not so that; there is no doubt; cannot be set; in no way |
+| 0009 s15 | *non etiam sentiendi* | not also of sensing |
+| 0009 s21–s22 | *non etiam*; *nunquam*; *nullas*; *non specie, … sed numero* | not also; never; no; not in species, … but in number |
+| 0009 s26–s29 | *nihil*; *inveniri non potest*; *nulla species*; *non super …, nunquam aliter* | nothing; cannot be found; no species; not … above …, never otherwise |
+| 0009 s30–s34 | *nullum*; *non habet*; *non ejusdem*; *non sunt*; *nunquam* (three times) | no; has no; not of the same; are not; never |
+| 0009 s39–s43 | *nunquam … immutat*; *nulla … proprietate*; *nulla unquam specie*; *nunquam* (four times); *nullum genus* | never changes; in no property; never … in any species; never; no genus |
+| 0009 s49–s56 | *non fit*; *Nunquam*; *nullum aliud*; *reduci non poterunt* (twice); *nec*; *duci non possunt*; *non est dubium*; *non patiantur*; *poni non possunt*; *nec*; *Nunquam* | does not happen; never; no other; cannot be reduced; neither; cannot be led; there is no doubt; do not allow; cannot be set; neither; never |
+| 0009 s60–s64 | *nunquam*; *non est dubium* (twice); *non univoce, sed aequivoce* (twice); *non poterit*; *poni non poterunt*; *Non est* | never; there is no doubt; not univocally, but equivocally; cannot; cannot be set; there is not |
+| 0009 p3 | *non tamen in infinito* | yet not in an infinite one |
+
+There are no reversals and no dropped or added negations.

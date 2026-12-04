@@ -1,0 +1,111 @@
+{
+ "_note": "Stint-scoped plate-read record, C6d (stint 4) for 7789 (Dialogi in Porphyrium), chunks 0007-0009 (cols 35A-43D), 2026-12-04. MERGE INTO data/plate-reads.json under works.7789 (alongside -a, -b, -c). Corners read FIRST on every page; every column in range collated word by word at 300 dpi (column crops, candidate sites zoomed). Second printing read at every candidate site. No notes of any layer in range.",
+ "7789": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf: p21 = 35/36, p22 = 37/38, p23 = 39/40, p24 = 41/42, p25 = 43/44 ((col+7)/2). Corners confirmed on each page (p24 right corner broken; 42 by sequence and w2 p25).",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing): (col+9)/2, corners confirmed p22 = 35/36, p23 = 37/38, p24 = 39/40, p25 = 41/42, p26 = 43/44.",
+  "reads": [
+   {
+    "page": "p21",
+    "from": "0035",
+    "to": "0036",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "35 / 36",
+    "found": "Stint 4 range begins 35A 'Perfectam plenamque' (below stint 3's lemma). 35A-36D collated word by word = TEI except: 35C plate prints 'curam et diminutam' = TEI (does not construe; w2 'curtam': E11 pending patch); 36A plate prints 'quiquid est risibile' = TEI (non-word; w2 'quidquid': E11 pending patch); 36B plate prints 'utrum est' = TEI (also w2: [cj:] 0007 s29). 36C 'ot sit' worn u = 'ut sit'. No notes."
+   },
+   {
+    "page": "p22",
+    "from": "0037",
+    "to": "0038",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "37 / 38",
+    "found": "37A-38D collated word by word = TEI except 38A plate prints 'multiplex ejus diffinitio', TEI 'difinitio' (pending digitization patch). 37A s47 'si prius definitionem dixeris, postea rem subjeceris' = TEI (crux). 37B 'Tunc ego speciei ... puta' no colon after ego = TEI. 37D plate 'Quod enim ait :' where TEI has ';'. No notes."
+   },
+   {
+    "page": "p23",
+    "from": "0039",
+    "to": "0040",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "39 / 40",
+    "found": "39A-40D collated word by word = TEI. 40B 'corpus et in incorporeum' = TEI (zoomed; [d:] 0009 s13). 40C line end after 'in partes' is broken type, illegible on this copy (read on w2 p24: 'sunt'). No notes."
+   },
+   {
+    "page": "p24",
+    "from": "0041",
+    "to": "0042",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "41 / 42 (right corner broken in the scan; 42 by sequence and w2 p25)",
+    "found": "Figure f01 (Porphyry's tree) across the head of the page, read against data/plate-figures/7789.tsv (labels and gothic root circles agree). 41A-42B collated word by word = TEI except 42A plate prints 'nunquam species, et quo superius' where TEI has a period (pending digitization patch); 42A plate 'possunt;' where TEI has a comma. No notes."
+   },
+   {
+    "page": "p25",
+    "from": "0043",
+    "to": "0043",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "43 / 44",
+    "found": "Col. 43 only (43A-43D, to the lemma '... infinita sunt semper.'); col. 44 is chunk 0010, corners only. = TEI except 43D lemma prints 'ub magis' at line head = TEI (non-word; w2 'sub': E11 pending patch). 43C 'eademnam' set as one word with normal spacing (zoomed) = TEI ([sic:] 0009 s62). No notes."
+   },
+   {
+    "page": "w2 p22",
+    "from": "0035",
+    "to": "0036",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "35 / 36",
+    "found": "Second printing, sites 35C and 36A-36B. 35C prints 'curtam et diminutam' (first printing 'curam'). 36A prints 'quidquid est risibile' (first printing 'quiquid'). 36B prints 'utrum est' (= first printing). 36B 'subtantia' twice (printing difference)."
+   },
+   {
+    "page": "w2 p23",
+    "from": "0037",
+    "to": "0038",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "37 / 38",
+    "found": "Second printing, sites 37A, 37B, 38A. 37A s47 = first printing. 37B 'Et sequitur: Hic (ut opinor) ordo est:' (first printing 'Et Fabius:'); 'Tunc ego : Speciei ... puta'. 38A 'diffinitio' (= first printing; TEI 'difinitio')."
+   },
+   {
+    "page": "w2 p24",
+    "from": "0039",
+    "to": "0040",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "39 / 40",
+    "found": "Second printing, sites 40B-40C. 40B 'corpus et in incorporeum' (= first printing); 'appellantur' for 'appellentur'. 40C 'in partes sunt singuli' clearly printed (our scan illegible there)."
+   },
+   {
+    "page": "w2 p25",
+    "from": "0041",
+    "to": "0042",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "41 / 42",
+    "found": "Second printing: corners (confirm p24's 42); the woodcut (same block, worse impression); 42A 'nunquam species, et quo superius' (comma, = first printing)."
+   },
+   {
+    "page": "w2 p26",
+    "from": "0043",
+    "to": "0043",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "43 / 44",
+    "found": "Second printing, sites 43C-43D. 43C 'eademnam utriusque' (fused 'eademnam' = first printing; 'utriusque' for 'utrisque'). 43D lemma 'sub magis speciebus' (first printing 'ub')."
+   }
+  ]
+ }
+}
