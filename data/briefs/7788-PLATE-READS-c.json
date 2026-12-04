@@ -1,0 +1,99 @@
+{
+ "_note": "Stint-scoped plate-read record, C5c (stint 3) for 7788, 2026-12-03/04, chunks 0002-0004 (cols 849C-856A). MERGE INTO data/plate-reads.json under works.7788 alongside -a and -b. Corners read FIRST on every page. 'full' = collated word by word against the TEI; 'read' = the listed sites only. Our scan p428-p431 legible; re-photographs p440-p443 not used. Result: zero notes, zero figures, zero Greek; 2 PENDING TEI patches (850C, 853A); 2 [cj:] fired (851D s35, s36), both read on both printings; 0 [sic:].",
+ "7788": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf: p428 = 849/850, p429 = 851/852, p430 = 853/854, p431 = 855/856 (corners read this stint); re-photographs p440-p443 of the same columns not used.",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing): PDF page = (column - 9)/2; corners read p420 = 849/850, p421 = 851/852, p422 = 853/854, p423 = 855/856.",
+  "reads": [
+   {
+    "page": "p428",
+    "copy": "our scan (first printing)",
+    "from": "0849",
+    "to": "0850",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "849 / 850",
+    "found": "Collated letter by letter from 849C 'Ac primum' (0002 s1) to 850D 'fieri autem potest ut vivat' (s23): = TEI except 850C TEI 'c.' where the plate has 'c cum' with no point (PENDING). Band letters A-D at the TEI's anchors. No notes, no figure, no Greek."
+   },
+   {
+    "page": "p429",
+    "copy": "our scan (first printing)",
+    "from": "0851",
+    "to": "0852",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "851 / 852",
+    "found": "Collated letter by letter 851A-852D (0002 s23-s53) and the list 852D (0003 lines 1-6): = TEI, letters. 851D s35 'atqui est a, cum igitur non sit b, non est c' and s36 '... est c' = TEI ([cj:] both, second printing p421 agrees). 852A 'igitur est a, Ex septima' and 852B 'est igitur a, In his' set with a comma (600 dpi); TEI point = second printing (E11, not filed). 851A s24 'c autem si non sit, b esse' = TEI. No notes, no figure."
+   },
+   {
+    "page": "p430",
+    "copy": "our scan (first printing)",
+    "from": "0853",
+    "to": "0854",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "853 (worn) / 854",
+    "found": "Collated letter by letter: list 853A lines 7-8, 'Expeditis' (0003 p10), the second list, 0004 s1-s28 to 854D 'non est b.': = TEI except 853A 'lector agno-|sca' (no t, no point; TEI 'agnosca.'; second printing 'agnoscat.', E11 PENDING). No band B printed in the gutter of this page (A, C, D only). No notes, no figure."
+   },
+   {
+    "page": "p431",
+    "copy": "our scan (first printing)",
+    "from": "0855",
+    "to": "0856",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "855 / 856 (running head 'AN MAL. SEV. BOETII')",
+    "found": "Collated letter by letter 855A-855D (0004 s29-s40, the first-figure list lines 1-2) and 856A list lines 3-8 (end of chunk 0004): = TEI. 856A list line 2 final mark ambiguous (point/comma), second printing point = TEI. Rest of col. 856 not in this stint's range. No notes, no figure."
+   },
+   {
+    "page": "p420",
+    "copy": "second printing",
+    "from": "0849",
+    "to": "0850",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "849 / 850",
+    "found": "Site 850C: 'tum c cum non fuerit b' with no point (confirms PENDING). Own resettings 849D 'consequitur in ipsum', 850C 'insibile', 850D 'insensile' (not ours)."
+   },
+   {
+    "page": "p421",
+    "copy": "second printing",
+    "from": "0851",
+    "to": "0852",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "851 / 852",
+    "found": "851D s35 'non est c' and s36 'est c' as first printing (both [cj:] read on both printings); 852A 'est a.Ex septima', 852B 'est igitur a.In his' with points (= TEI); 851A s24 'c autem si non sit, b esse' as first printing; 852B s45 'si quidem a non est esse assumatur' as first printing."
+   },
+   {
+    "page": "p422",
+    "copy": "second printing",
+    "from": "0853",
+    "to": "0854",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "853 / 854",
+    "found": "853A 'ponendus est, ut de quibus loquamur lector agno-|scat.' (E11 source for PENDING). Band B printed beside col. 854 only. List line 8 'non c.' (own resetting)."
+   },
+   {
+    "page": "p423",
+    "copy": "second printing",
+    "from": "0855",
+    "to": "0856",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "855 / 856",
+    "found": "855B-C examples (s35) as first printing; 856A list line 2 'non est c.' with a point (= TEI); 856A list lines 5-8 garbled and one line dropped in this printing (first printing complete, = TEI)."
+   }
+  ]
+ }
+}

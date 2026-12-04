@@ -140,6 +140,18 @@
    "find": "<item>Si sit, <hi>a,</hi>",
    "replace": "<item>Si sit <hi>a,</hi>",
    "why": "Punctuation: the plate prints no comma after sit (C5b). Folded in by orchestrator 2026-12-03, chunk edited in place."
+  },
+  {
+   "col": "0850C",
+   "find": "<pb n=\"0850C\"/> <hi>c.</hi>",
+   "replace": "<pb n=\"0850C\"/> <hi>c</hi>",
+   "why": "Punctuation: neither printing has a point after c (p428, p420) (C5c). The pb is kept. Folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0853A",
+   "find": "lector agnosca.",
+   "replace": "lector agnoscat.",
+   "why": "E11: first printing p430 agno-|sca without t; second printing p422 agnoscat. (C5c). Folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
   }
  ]
 }

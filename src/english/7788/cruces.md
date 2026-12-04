@@ -307,3 +307,100 @@ the mode), s183–s186 (*nunquam … dissimiliter*; *nec connectuntur*; *ne … 
 modes: each *non est igitur a*, *erit igitur a*, *idem b erit et non erit*, s255 *non igitur si b non fuerit, erit a*, s269–s270, s272
 *si a fuerit, b non esse*, s277 *possit non esse a*), and the eight list lines of 0001 against the plate one by one. Apart from the
 two `[cj:]` sites, no polarity reversal found.
+
+## Stint 3 (chunks 0002–0004)
+
+C5c, Opus, 2026-12-03/04. Translated chunk 0002 (849D–852D, `⟦s1⟧`–`⟦s53⟧`), chunk 0003 (the two lists, 852D–853A, and the
+sentence between them) and chunk 0004 (853A–856A, `⟦s1⟧`–`⟦s40⟧` and the eight-line list of the first figure, ending at 856A *Si non
+est a, non est b, et si non est b, non est c.*). Collated word by word at the plate on **our scan p428 (849/850), p429 (851/852),
+p430 (853/854), p431 (855/856)**, all legible at 300 dpi (600 dpi at the sites below), so the re-photographs p440–p443 were not
+needed. Second printing read at every site below: **p420 (849/850), p421 (851/852), p422 (853/854), p423 (855/856)**, corners read
+on each. §0–§2 and Stint 2 kept unchanged.
+
+**Apparatus fired in 0002–0004: 0 `[sic:]` · 0 `[var:]` · 0 `[d:]` · 2 `[cj:]` · 0 `[ed:]` · 0 `[nt:]`.** No notes, no figures, no
+Greek on these pages (a checked zero).
+
+### Glossary additions (keep)
+
+| Latin | English | Notes |
+|---|---|---|
+| *vel ita / vel sic* | or thus / or so | the two formulas kept apart throughout the syllogism catalogues |
+| *subsequi* | to follow after | beside *sequi* "follow" and *consequi* "follow on to" (§0) |
+| *praedictus esse* | to have been said before to be | 850A–D *quia homo esse praedictus est* |
+| *contexere; texere; nectere* | to weave (together); to weave; to knit | *contextus* "woven", *contexenda* "to be woven" |
+| *membra* | members | 854A |
+| *immediata contraria; medietatibus carere* | immediate contraries; to lack middles | cf. stint 2 s272 "immediate ones" |
+| *perimere; interimere; interemptio* | to do away with; to destroy; destruction | as §0 / stint 2 |
+| *utrobique; in utrisque partibus* | both ways; in both parts | |
+| *ratio* | ratio (the rule: *communis est ratio*, *haec ratio est*); reasoning (*ratione solum*, *quaque ratione*, *tali ratione*) | §0 s2 precedent "the ratio of the consequence" |
+| *vitale; vivens; invitale* | vital; living; lifeless | 852D list line 6 prints *vivens* where the text has *vitale* |
+| *tractatus* | treatment | 855D |
+| *perspicuus* | clear | stint 2 s279 precedent |
+| *denegare* | to deny utterly | §0 kept. ⚠ Stint 2 rendered 839C s160 *denegatur / denegant* as "is denied / deny": a two-way rendering for the orchestrator to reconcile (not touched here) |
+
+### Plate and printing sites (PENDING patches: `data/briefs/7788-PENDING-TEI-PATCHES.md`; the English renders the plate)
+
+- **850C (0002 s16) TEI *Sed tunc tantum c. cum non fuerit b* → plate *c cum*.** No point after *c* in either printing (our scan p428;
+  second printing p420). A digitization fault; the English has no stop there.
+- **853A (0003 p10) *lector agnosca.* → *agnoscat.* (E11).** First printing (our scan p430, 600 dpi) sets *agno-|sca* with no *t* and
+  no point (the line ends on *sca*); second printing p422 *agno-|scat.* The first printing's *agnosca* is not a word; the second's
+  construes, so the TEI is patched toward it (no marker, a printing difference accuses no one). English "so that the reader may know".
+- **853A *numerus ponendus est, ut*:** the first printing's mark after *est* is a low worn point or comma (p430, 600 dpi); second
+  printing p422 a comma, = TEI. Kept.
+- **852A (0002 s41) *igitur est a, Ex septima* and 852B (s44) *est igitur a, In his*:** the first printing (our scan p429, 600 dpi)
+  sets a COMMA after *a* at both sites before a capital; the second printing (p421) a point at both, = TEI. The TEI construes, so under
+  E11 nothing changes; the English has the point.
+- **856A list line 2 *non est c.*:** first printing's final mark is ambiguous (point or comma); second printing p423 a point, = TEI.
+- **Band letters:** the first printing (p430) prints **no B in the gutter of 853/854** (A, C, D only), so the TEI's lack of `0853B`
+  and `0854B` is the plate's, not a fault; the second printing (p422) sets a B beside col. 854 (*et non esse possit. Tunc vero necesse
+  est, si animal*, s13–s14) and none beside 853. Nothing filed; flagged for the orchestrator (no `[0853B]`/`[0854B]` anchor exists).
+- **The second printing's own resettings in this range (= TEI not affected):** 849D *consequitur in ipsum*, 850C *insibile*,
+  850D *insensile*, 852A *si non est a cum si b*, *non igitur a*, 853A list line 8 *non c.*, 856A list (line 5 garbled
+  *Si non est a, et si non est b, est c.*, one line dropped). None changes our text.
+
+### `[cj:]` fired (both printings read)
+
+- **851D (0002 s35) *Ex tertia, si est a, cum non sit b, est c; atqui est a, cum igitur non sit b, non est c*. `[cj:]`.** Both printings
+  print *non est c* (our scan p429; second printing p421). The third proposition's consequent is *est c*; positing *a* must yield it,
+  as s32 (first: *est c*) and s34 (second: *non est c*) yield their own consequents and s37 states the rule (*si assumptum fuerit eumdem
+  a terminum esse, c terminus vel esse vel non esse monstratur*, i.e. as proposed). "*c* is not [cj: *non est c*; read *est c*, "*c* is"]".
+- **851D (0002 s36) *Ex quarta, si est a, cum non sit b, non est c; atqui est a, cum igitur non sit b, est c*. `[cj:]`.** Both printings
+  *est c* (p429; p421). The mirror of s35: the fourth proposition's consequent is *non est c*. The two conclusions of the third and
+  fourth look exchanged between the propositions. "*c* is [cj: *est c*; read *non est c*, "*c* is not"]".
+
+### Sense sites rendered literally (no marker)
+
+- **851A (0002 s24) *c autem si non sit, b esse et non esse possit*** = both printings (p429; p421). Every other mode states the freedom
+  of *c* given *b* (s27, the eighth: *cum vero non sit b, terminus c et non esse et esse possit*), and s26's example does the same (if not
+  sensible, it can be lifeless or not); the printed clause has *b* and *c* exchanged. But it is not false of the terms (if not lifeless,
+  a thing can be sensible or not), and a swap of two letters argued only from parallelism stays a crux (E13). Rendered as printed.
+- **852B (0002 s45) *si quidem a non est esse assumatur*** = both printings. The sense (*a* assumed not to be, as proposed in the fifth
+  to eighth) is clear from s37 and s46; the printed *non est esse* does not construe as it stands. Rendered word for word, "if indeed *a*
+  is not is assumed to be".
+- **852D–853A list (0003) against the text:** line 3 and line 4 print *cum non sit b animatum*, where the text gives the third and fourth
+  propositions' *b* as *inanimatum* (850B, 850C: *b inanimatum*); line 6 prints *c vivens* where the text has *c vitale* (850D). The list
+  is Migne's, rendered as printed ("animate", "living").
+- **855B–C (0004 s35), the eight examples:** printed with the commas and *est/non est* displaced against their terms (*si cum sit a,
+  animatum est, b homo est, c animal*; *si cum sit a, animatum non est, b animal, est c insensibile* …), so that, read as printed, some
+  negations attach to the wrong term (e.g. the third: "when *a* is, it is not animate", for *si cum sit a animatum, non est b animal*).
+  = both printings (p431; p423, with its own further slips). Rendered word for word with the printed commas; not a single-word
+  substitution, so no `[cj:]`.
+- **853C (0004 s4) *Animatum quippe, ut et homo, vel equus sit fieri potest*** = plate: "For it can come about that the animate is, as
+  both a man, or a horse."
+- **854A (0004 s11) carries two printed sentences under one stamp** (the segmenter did not split at *subsequatur. [0854A] Sextam*);
+  both kept under ⟦s11⟧, as §1 did for 837A–B s98.
+- **854C (0004 s20) *cognoscimus poterat enim*:** no point in the plate between the two (p430); none supplied: "we know from the nature
+  of the propositions described above for the term *a* could be; and not be with *b*".
+- **854D (0004 s28) *non est b.***: the last *b* is set roman on the plate (= TEI), and stays roman in the English.
+- **850A–B (0002 s9) *insensibile vero potest esse animatum et non esse***: "while the insensible can be animate and not be" (= both
+  can and cannot be animate), as printed.
+- **0002 s3 *animal esse necesse [0849D] est*:** the D falls beside *est, homo namque* on the plate (p428), as the TEI has it.
+
+### Polarity read (own, stint 3)
+
+Every negation in 0002–0004 checked against the Latin after drafting: 0002 s2–s3, s4 (*b non esse non possit* "cannot not be"),
+s8–s10, s11–s17 (each *non sit / non est / non erit* of the inanimate examples), s18–s28 (the lifeless/vital examples, s20 *potest vero
+non esse invitale*, s27 *et non esse et esse*), the syllogism catalogue s32–s46 one conclusion at a time against the logic of each
+proposition (which is how the two `[cj:]` at s35–s36 were found; every other conclusion is valid), the list lines of 0003 against the
+plate one by one, and 0004 s1–s17, s19–s30 (each conclusion checked as above: all valid), s35's eight examples, and the eight first-
+figure lines. Apart from the two `[cj:]` sites, no polarity reversal found.

@@ -21,3 +21,18 @@ Not filed (kept as the TEI has it): 839D *ullas* (stint 1's patch stands; the se
 845A *protinus* (first printing's *o* filled with ink, second printing clean *protinus*).
 
 ✅ 2026-12-03 orchestrator: all seven stint-2 entries folded in (finds span the TEI line breaks; re-chunk dry run matches every chunk).
+
+## Stint 3 (C5c, 2026-12-03/04; chunks 0002–0004)
+
+Finds are given EXACTLY as they stand in `sources/pl/tei/7788.xml` (each checked to occur once).
+
+| col. | sentence | TEI (find) | patch to (replace) | evidence | kind |
+|---|---|---|---|---|---|
+| 0850C | 0002 s16 | `<pb n="0850C"/> <hi>c.</hi> ` (TEI line 1275, trailing space included) | `<pb n="0850C"/> <hi>c</hi> ` | no point after *c* in either printing: our scan p428 (*tum c cum non fuerit b*), second printing p420 | punctuation, plate clean |
+| 0853A | 0003 p10 | `ponendus est, ut de quibus loquamur lector agnosca.` (TEI line 1446) | `ponendus est, ut de quibus loquamur lector agnoscat.` | first printing (our scan p430, 600 dpi) *agno-\|sca*, no *t*, no point; second printing p422 *agno-\|scat.* | E11, toward the construing printing |
+
+Not filed (kept as the TEI has it): 852A *igitur est a.* and 852B *est igitur a.* (first printing p429 sets a comma at both, second
+printing p421 a point = TEI; the TEI construes); 853A *ponendus est, ut* (first printing's mark ambiguous, second printing comma = TEI).
+No `0853B`/`0854B` anchor is proposed: the first printing (p430) prints no B on 853/854.
+
+✅ 2026-12-04 orchestrator: stint-3 entries folded in. 850C: the proposed find would have DELETED the <pb n="0850C"/> anchor; folded instead as <pb …/> <hi>c</hi>, anchor kept. 853A agnoscat. denegare: s160 "is denied" left (sense is plain negation there).
