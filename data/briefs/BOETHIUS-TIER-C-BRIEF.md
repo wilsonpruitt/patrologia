@@ -56,3 +56,5 @@ C1 0.75M · C2 ≈1.5M · C3 ≈1.9M · C4 ≈2.5M · C5 ≈2.6M · C6 ≈2.8M �
   7773 does ("[perhaps: they are pronounced]"). 7781 carries them untranslated: reconcile 7781 to this rule before it ships.
 - 2026-12-04 **Line-break and column-break word divisions** with no hyphen (*in | aequimoda*): joined where only the one word construes
   (7788 859B, 863B, 864A).
+- 2026-12-04 **The idiom *hoc/id esse A quod B*** means "what is B is A" (the subject sits in the *quod* clause): render it subject-first,
+  "what is B is A". C6's blind read found three inversions of ours from the English cleft "that is A which is B".
