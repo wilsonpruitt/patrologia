@@ -1,0 +1,75 @@
+{
+ "_note": "Stint-scoped plate-read record, C7e (stint 5) for 7787, 2026-12-04: chunk 0010 (800B-808A). MERGE INTO data/plate-reads.json under works.7787. Corners read FIRST on every page. 'full' = collated word by word against the TEI for the range named; 'sites' = read only at the sites named. Every page also read for notes of every layer: none in 800B-808A. Markers fired: 0 [sic:], 0 [var:], 1 [cj:] (808A s161). One pending TEI patch (E1, 800C contrariis).",
+ "7787": {
+  "series": "pl",
+  "volume": 64,
+  "reads": [
+   {
+    "page": "p405",
+    "copy": "our scan (first printing)",
+    "from": "0800B",
+    "to": "0800D",
+    "depth": "full",
+    "corners_read": "799 / 800",
+    "found": "Stint-5 range only: 800B 'In superiori igitur' (under figure f02) to the foot of 800D 'illa universalis' word by word: agrees with the TEI except 800C 'contrariis' (TEI 'contraiis', a digitization fault, plate clean: pending TEI patch E1). 800B 'hæc affirmat ; hæc negat' (stop indistinct, TEI comma kept); 800D 'explicabitor' a broken sort. No note of any layer, no Greek, no figure in the range.",
+    "date": "2026-12-04",
+    "corners_checked": true
+   },
+   {
+    "page": "p406",
+    "copy": "our scan (first printing)",
+    "from": "0801A",
+    "to": "0802D",
+    "depth": "full",
+    "corners_read": "801 / 802",
+    "found": "801A 'est. Nam qualitatis' to 802D 'verum falsumque' word by word: agrees with the TEI ('jus us' 801C a broken sort). Gutter letters B, C, D where the TEI sets the marks. No note.",
+    "date": "2026-12-04",
+    "corners_checked": true
+   },
+   {
+    "page": "p407",
+    "copy": "our scan (first printing)",
+    "from": "0803A",
+    "to": "0804D",
+    "depth": "full",
+    "corners_read": "8?3 (blotted) / 804",
+    "found": "803A 'valent' to 804D 'sibi ips?' word by word: agrees with the TEI. 803B 'falsumque . hoc' (TEI comma); 804C 'Si vero quis' read at 600 dpi, agrees; 804C 'anidial' a broken sort; 804D foot 'ips?' blotted at 600 dpi (ipsa/ipsi; TEI ipsi), English unaffected. No note.",
+    "date": "2026-12-04",
+    "corners_checked": true
+   },
+   {
+    "page": "p408",
+    "copy": "our scan (first printing)",
+    "from": "0805A",
+    "to": "0806D",
+    "depth": "full",
+    "corners_read": "8?5 (blotted) / 806",
+    "found": "805A 'convertitur. Si quis enim' to 806D 'quod autem habet uni-' word by word: agrees with the TEI ('materiebus' so printed; 'ris bile' 805D a broken sort). No note.",
+    "date": "2026-12-04",
+    "corners_checked": true
+   },
+   {
+    "page": "p409",
+    "copy": "our scan (first printing)",
+    "from": "0807A",
+    "to": "0808A",
+    "depth": "full",
+    "corners_read": "807 / 808",
+    "found": "Stint-5 range only: the two top blocks, 807A '-versalis negatio' to 'om-' and 808A 'nis homo animal est' to 'quod demonstrat subjecta descriptio:', word by word: agree with the TEI. 808A prints 'quoddam non animal non homo est' for the contrapositive of the particular negation, while the table directly below (chunk 0011) prints row 4 'Quoddam non animal non homo non est': [cj:] fired in 0010 s161. The table and 807B on are chunk 0011's. No note on the page.",
+    "date": "2026-12-04",
+    "corners_checked": true
+   },
+   {
+    "page": "p399",
+    "copy": "second printing (patrologiaecurs12unkngoog)",
+    "from": "0808A",
+    "to": "0808A",
+    "depth": "sites",
+    "corners_read": "807 / 808",
+    "found": "Read at 808A s161 (marker site): 'quoddam non animal non homo est, quod demonstrat subjecta descriptio:' and the table row 4 'Quoddam non animal non homo non est', as in the first printing. Map (col - 9)/2 holds.",
+    "date": "2026-12-04",
+    "corners_checked": true
+   }
+  ]
+ }
+}
