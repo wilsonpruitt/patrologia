@@ -1,0 +1,91 @@
+{
+ "_note": "Stint-scoped plate-read record, C6c (stint 3) for 7789 (Dialogi in Porphyrium), chunks 0004-0006 (cols 25C-35A), 2026-12-04. MERGE INTO data/plate-reads.json under works.7789 (alongside -a, -b). Corners read FIRST on every page; every column in range collated word by word at 300 dpi (column crops). Cols 29/30 (missing leaf in our scan) read on BOTH the second printing (w2 p19) and the third copy (w3 p21, first printing). No notes of any layer in range.",
+ "7789": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf: p17 = 25/26, p18 = 27/28 ((col+9)/2); leaf for 29/30 missing; p19 = 31/32, p20 = 33/34, p21 = 35/36 ((col+7)/2). Corners confirmed on each page.",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing): (col+9)/2, corners confirmed on p18 (27/28) and p19 (29/30). Third copy raw/scans/pl064-w3/pl64-w3.pdf (first printing): p21 = 29/30, corners confirmed.",
+  "reads": [
+   {
+    "page": "p17",
+    "from": "0025",
+    "to": "0026",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "25 / 26",
+    "found": "Stint 3 range begins 25C 'Quod dicit toties' (after the lemma). 25C-26D collated word by word = TEI (26A plate sets 'omnia;' where TEI has a comma). No notes."
+   },
+   {
+    "page": "p18",
+    "from": "0027",
+    "to": "0028",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "27 / 28 (right corner broken in the scan, reads '_3'; 28 by text sequence and w2 p18)",
+    "found": "27A-28D collated word by word = TEI except 28C: plate prints 'cum principaliter in individuis fuerint', TEI drops 'in' (pending TEI patch, stint 3). 27A stray 'plurimas genus differentias' = TEI. 28A lemma 'alia ad proprietatem dicuntur' = TEI. Greek 27B ὑπογραφοὺς λόγους = TEI. No notes."
+   },
+   {
+    "page": "w2 p18",
+    "from": "0027",
+    "to": "0028",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "27 / 28",
+    "found": "Second printing, sites 28A and 28C. 28A lemma prints 'alia ad unitatem dicuntur' (first printing 'ad proprietatem': printing difference, crux). 28C prints 'cum principaliter in individuis fuerint' (= first printing; confirms the TEI omission)."
+   },
+   {
+    "page": "w2 p19",
+    "from": "0029",
+    "to": "0030",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "29 / 30",
+    "found": "Second printing; cols 29/30 are missing from our scan. 29A-30D read in full. Differences from TEI/first printing: 29A 'subjecta species', 29B 'fuernt', 29C 'distribere', 'invididuum', 30A 'nominari quod si', 30B 'ad individuo'. Greek 29C ἄτομον = TEI. No notes."
+   },
+   {
+    "page": "w3 p21",
+    "from": "0029",
+    "to": "0030",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "29 / 30 (worn: '2)' / '3U')",
+    "found": "Third copy = FIRST printing; cols 29/30 collated word by word = TEI (29A 'subjecta specie', 29C 'distribuere', 'individuum', 'subalterius', 30B 'ad individua', 30B 'homo aethiops' lower case). The English renders this copy. No notes."
+   },
+   {
+    "page": "p19",
+    "from": "0031",
+    "to": "0032",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "31 / 32",
+    "found": "31A-32D collated word by word = TEI. 31C 'ab illis ipsis aliis differentiis', 31C 'quae prior est a genere' = TEI. No notes."
+   },
+   {
+    "page": "p20",
+    "from": "0033",
+    "to": "0034",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "33 / 34",
+    "found": "33A-34D collated word by word = TEI (33A lemma 'juxta quamque speciem'; 33D lemma: raised point after 'responsio' where TEI has ';'; 34B 'et rationale animal est'). No notes."
+   },
+   {
+    "page": "p21",
+    "from": "0035",
+    "to": "0035",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "35 / 36",
+    "found": "Only 35A down to the lemma 'Hoc si ita est, nullo minus aut plus effecta est generis diffinitio.' (stint 3 range ends; chunk 0007 begins 'Perfectam plenamque'). = TEI. No notes in that stretch."
+   }
+  ]
+ }
+}

@@ -493,3 +493,188 @@ sites where a reversal would be easiest:
 | 0003 s55 | *nisi … non merito, sed natura, … non possunt* | unless … not by merit but by nature … cannot |
 
 There are no reversals and no dropped or added negations.
+
+## Stint 3 (chunks 0004–0006)
+
+**Stint 3 (C6c, Opus, 2026-12-04).** Translated chunks **0004** (25D–28B, 1,153 words), **0005** (28C–31C, 1,501) and **0006**
+(31D–35A, 1,569), collated word by word at the plate, every column in full, in 300-dpi column crops:
+- our scan `raw/scans/pl064/pl064.pdf` p17 (corners 25 / 26; 25C–26D), p18 (27 / 28: the right-hand corner is broken in the scan and
+  reads as a smudged "_3"; 28 rests on the text sequence and on the second printing's p18, whose corners read 27 / 28), p19 (31 / 32),
+  p20 (33 / 34) and p21 (35 / 36; only 35A, down to the lemma *… effecta est generis diffinitio.*; chunk 0007 begins *Perfectam
+  plenamque*);
+- **cols 29/30 (the leaf missing from our scan)** on BOTH the second printing `raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf` p19
+  (corners 29 / 30) and the third copy `raw/scans/pl064-w3/pl64-w3.pdf` p21 (first printing; corners worn, "2)" / "3U", = 29 / 30 by
+  the text). The English renders the third copy, the first printing;
+- the second printing at p18 (corners 27 / 28) for the candidate sites 28A and 28C.
+
+No foot note of any layer on any page read (stint 1's checked zero holds). Greek in range: ὑπογραφοὺς λόγους (27B), ἄτομον (29C)
+= TEI; no figure. Every glossary rendering and convention of §0–§1 is kept, and nothing above is changed.
+
+**Apparatus fired in chunks 0004–0006: 0 `[sic:]` · 0 `[var:]` · 0 `[d:]` · 0 `[cj:]` · 0 `[ed:]` · 0 `[nt:]`.**
+**Pending TEI patches: 1** (`data/briefs/7789-PENDING-TEI-PATCHES.md`, stint 3): 28C *principaliter individuis* → *principaliter in
+individuis* (the TEI drops *in*; both printings print it). The English renders the plate.
+
+**Printing differences in this range that change nothing** (the first printing = TEI construes; the English follows it):
+
+| Col. | First printing / TEI | Second printing |
+|---|---|---|
+| 28A (lemma) | *alia ad proprietatem dicuntur* (our scan p18) | *alia ad unitatem dicuntur* (w2 p18): see crux 15 |
+| 29A | *subjecta specie praedicatur* (w3 p21) | *subjecta species praedicatur* (w2 p19) |
+| 29B | *aequalia fuerint* | *fuernt* |
+| 29C | *distribuere*; *individuum* | *distribere*; *invididuum* |
+| 30A | *nominari. Quod si* | *nominari quod si* |
+| 30B | *proprium ad individua recte dicitur* | *ad individuo* |
+
+### Cruces, chunks 0004–0006
+
+1. **0004 s1 *Quod dicit toties, tertio demonstrare vult*.** *toties* keeps the lemma's "so many times" (0003 p3), and *tertio* is
+   "three times".
+2. **0004 s2 is an anacoluthon.** *cum toties … dicatur apud philosophos unde ipse tractaturus est de postrema generis significatione
+   quam dixit, id est de illo genere quod sub se species habet disputatio consideratioque vertitur*. The *unde* clause sits inside the
+   *cum* clause. The English keeps the Latin order and supplies only "the disputation and consideration turns on". Plate p17 = TEI.
+3. **0004 s7 *ejus tractatus vacuus modo speculationis habebitur*.** *vacuus* is read with the ablative: "empty of the manner of
+   speculation". "Empty, in the manner of (mere) speculation" is possible. Plate p17 = TEI.
+4. **0004 s8 *distare* / *differre*.** Boethius pairs the two verbs (*qua distare et differre videntur*), so the English keeps them
+   apart in these chunks: *distare* = "stand apart", *differre* = "differ", *distantia* = "distance". The one exception is
+   Porphyry's formula *specie distantes*, which keeps stint 2's "differing in species" (0003 p3).
+5. **⚠ *praedicari / dici / appellari / nominari* AD versus DE.** Throughout 0004–0006, *ad* is rendered "to" and *de* "of". The
+   reason is 0006 p3 s7–s9, where Boethius says it makes no difference "whether one thing is predicated to another, or one thing of
+   another". That sentence needs both prepositions in the English. Stint 2 rendered the lemma's *ad plurimas differentias* (0003 p3)
+   "of very many differences". **For the orchestrator:** harmonize 0003 p3 to "to", or accept the difference. Later stints should keep
+   "to" for *ad* and "of" for *de*.
+6. ***in eo quod quid sit*** = "in respect of what it is" (as 0003). ***in eo quod quale (sit)*** = "in respect of of-what-quality it
+   is". The question *qualis est …?* = "of what quality is …?", and *quale quid sit* = "of what quality something is".
+7. **0004 s18 *species autem ut non aequali modo generibus suis species sint, nihil vetat*.** Rendered "but that species are not
+   species of their genera in an equal manner, nothing forbids". The negation is kept on *aequali*.
+8. **0004 s24 *ad plurimas genus differentias specie distantes*.** The first printing (p18, 27A) prints the stray *genus* as the TEI
+   does, and the English renders it: "to very many genus differences". These are real words in sound type, so there is no marker. The
+   second printing was not read at this site.
+9. **0004 s29–s30.** *Sed quoniam sunt quaedam genera magis* = "since there are certain things more genera" (glossary *magis genus*).
+   s29 has no main verb (*eorum igitur definitio quae haberi potest …*), and s30's *reddemus* takes it up. Kept as stamped. Plate p18 =
+   TEI, including the semicolon after *constituit*.
+10. **0004 s30–s42 *subscriptivae rationes* (ὑπογραφοὺς λόγους).** Rendered "subscriptive accounts", with *subscriptio* =
+    "subscription", *insignitivus* = "insignitive", *designativus* = "designative" and *demonstrativus* = "demonstrative". The
+    Latin-shaped rendering keeps Boethius's calque on ὑπογραφή visible, and it stays apart from the glossary's *descriptio* =
+    "description", which is a different word. The Greek is kept verbatim in the accusative, as printed (plate p18 = TEI).
+11. **0004 s31 *proprietatem quamdam et demonstrationem subscriptionemque ipsius rei dicit esse subjectum*.** Rendered "says that a
+    certain property and demonstration and subscription of the thing itself is 'subject'", with the predicate in quotation marks. s32
+    (*Substantia enim omnibus subjecta est*) glosses it.
+12. **0004 s38 *ad alterius participationem*** = "with respect to the participation of another". **s41 *subteriores*** = "the lower" (also
+    0005 s38, s40 *subteriora*).
+13. **0004 s43–s44.** *mehercle* = "by Hercules". *Jam enim certant sidera quodammodo, et nox luce superatur* = "for already the stars
+    are in a manner contending, and night is overcome by light". Dawn is coming on the night's dialogue. Plate p18 = TEI.
+14. **0004 p2 and 0005 s76, *Haec enim communiter non unius propriae appellationis sunt*** = "For these in common are not of one proper
+    appellation", the same both times.
+15. **0004 p2 s1, the lemma *alia ad proprietatem dicuntur* (28A): a printing difference.**
+    - The first printing (our scan p18) prints *ad proprietatem*, as the TEI does.
+    - The second printing (w2 p18) prints *ad unitatem*. That is the reading of the lemma's own close (s5 *ab his … quae ad unitatem
+      dicuntur*) and of both of Boethius's re-quotations (0005 s2, s74).
+    - *ad proprietatem* construes ("with respect to property", i.e. individual property), so E11 does not apply: no patch and no
+      marker. The English follows the first printing.
+    - **Flagged for the blind read.** If the orchestrator prefers the second printing, the patch is the lemma's *ad proprietatem*
+      → *ad unitatem*, and the English becomes "with respect to unity".
+16. **0005 s4 is a fragment.** *Omne genus, quoniam sub se species habet, species vero differentiis disjunguntur, et proprietatibus
+    explicantur.* It has no main verb for *genus*, and the plate (p18) sets a period. Kept.
+17. **0005 s7 *principaliter in individuis*** (pending patch 1). The English, "principally in individuals", renders the plate (p18 and
+    w2 p18 both print *in*). *tripedalis* = "three-feet-tall".
+18. **0005 s10 *de speciei differentia nihilominus dicis genus*** = "you no less say the genus of the difference of the species".
+19. **0005 s25–s27.** *superesse* = "be over and above". *abundare* = "abound" (*abundare … speciebus* = "abound over species").
+    *plus habere … virtutis* = "have more of power".
+20. **0005 s30 and 0006 p5 s5: two sentences in one stamp.** Each stamp holds two sentences, divided by a period before a column mark
+    (*praedicatur. [0029B] Alia vero sunt …*; *adhibetur. [0033B] Distat igitur …*). Both are kept inside the one stamp, as stamped.
+21. **0005 s40 *de superioribus et abundantibus ut sunt genera et species*.** Ambiguous: the higher things "as are genera" over the
+    lower "species", or both together. Rendered literally ("as are genera and species"). s41 gives the sense: species is never
+    predicated of genus. Plate w3 p21 = TEI.
+22. **0005 s43 is an anacoluthon.** *Sed quoniam sub speciebus sigillatim individua sunt: …* never reaches a main clause, and s44
+    (*Species ergo …*) resumes. Kept. ἄτομον on w3 p21 and w2 p19 = TEI.
+23. **0005 s44 *ut superius ad id quod est subalterius*.** Both printings (w3 p21; w2 p19) print *subalterius*, an irregular
+    comparative of *subalternus*. Rendered "more subaltern". It is a formation, not broken type, so there is no marker. The sense
+    wanted is "lower".
+24. **0005 s63 *quippe si equus et homo aethiops nigri sunt*** = "since the horse and the Ethiopian man are black". The first printing
+    (w3 p21) sets *æthiops* in lower case, and the second printing (w2 p19) sets *Æthiops*.
+25. **0005 s72 barely construes.** *ut genus, species, differentia, ad propria, vel accidentia, quamvis ad se invicem dici possunt, ad
+    individua tamen aequaliter praedicantur*. It is rendered word for word, *ad propria* included. Both printings agree (w3 p21; w2
+    p19).
+26. **0005 s82 *quaedam coelestium potestatum animalia rationabilia*** = "certain animals of the heavenly powers are rational"
+    (*rationabilis* = "rational", as stint 2's crux 13).
+27. **0005 s84 *Accidens, album, nigrum et sedere*** = "Accident: white, black and to sit". **s89 *candidus*** = "fair" against *niger*
+    "black". *alterutra* = "either of the two".
+28. **0005 s92 *ab illis ipsis aliis differentiis genus dividit atque disjungit*.** *ab illis ipsis* is read as "from those very ones",
+    and *aliis differentiis* as an ablative of means: "he divides and disjoins genus from those very ones by other differences".
+29. **0006 s1 *generis specieique distantiam monstrat, quae prior est a genere*.** The relative takes *species*: "which is first from
+    genus". s2–s4 then place difference between genus and the most special species. Rendered literally. Plate p19 = TEI.
+30. **0006 s7 *integra species*** = "whole species". **s13** is a fragment (*Atque ideo, quoniam …*), and s14 (*Congruunt igitur*) draws
+    the conclusion. Kept.
+31. **0006 p2 s2 *quoniam species, et si de pluribus praedicentur*.** A singular subject takes a plural verb, as printed (p19 = TEI).
+    Rendered "even if they are predicated".
+32. **0006 p4 s1 *proprium juxta quamque speciem proprium appellatur*** = "property is called property beside each species".
+    *juxta* = "beside" (in the sense "with reference to"). Plate p20 = TEI (*quamque*).
+33. **0006 p5 s14–s18.** Boethius says that genus and property agree in that both are predicated *in eo quod quid sit* (*Item proprium
+    in eo quod quid sit praedicatur … merito risibile praedicabis*). This sits uneasily with p6–p8, where only genus is predicated in
+    respect of what it is. Plate p20 = TEI. Rendered as printed; flagged for the blind read.
+34. **0006 p6 *cum interrogantibus nobis fit secundum ea responsio*** = "when the answer is made to us asking according to them". The
+    plate (p20) sets a raised point after *responsio* where the TEI has a semicolon.
+35. **0006 p7 s1 *unam differentiam erat distantiamque dicturus*** = "he was about to tell one difference and distance of them".
+    **s8 *in accidentis partibus componatur*** = "is composed among the parts of accident".
+36. **0006 p7 s17 *Nam si Cicero animal est, quod est genus, et rationale animal est, quod est differentia*.** Rendered "he is also a
+    rational animal, which is difference". The plate (p20) prints *rationale animal est*, as the TEI does.
+37. **0006 p9 s3–s5.**
+    - s3 is a fragment (*Nam, quoniam species … proprium vero … praedicatur.*).
+    - s4 *tamen aequa est illi cum specie a genere differentia de pluribus specie differentibus non praedicari* = "yet it has, with
+      species, an equal difference from genus: not to be predicated of several things differing in species". *est illi* is rendered
+      "it has".
+    - s5 *de una tantum cujus est specie* = "of one only, the species whose it is". Plate p20 = TEI.
+38. **0006 p10, the lemma *nullo minus aut plus effecta est generis diffinitio*** = "the definition of genus has been effected in
+    nothing less or more". *diffinitio* is printed thus (p21 = TEI) and is "definition" (glossary).
+
+**Cruces (stint 3): 38.**
+
+### Polarity read (chunks 0004–0006)
+
+Every negation in the Latin of 0004 s1–p2 s5, 0005 s1–p2 s2 and 0006 s1–p10 s1 was checked against the English. All are kept as
+printed. These are the sites where a reversal would be easiest:
+
+| Site | Latin | Kept as |
+|---|---|---|
+| 0004 s7 | *nisi … constiterit* | unless it has first stood |
+| 0004 s9 | *unius speciei genus esse non potest* | there cannot be a genus of one species |
+| 0004 s10–s11 | *aliter … non possunt*; *si nihil distent, non erunt* | otherwise … cannot; if they stand apart in nothing, there will not be |
+| 0004 s18 | *ut non aequali modo …, nihil vetat* | that … not … in an equal manner, nothing forbids |
+| 0004 s29 | *non possunt*; *inveniri non potest* | cannot; cannot be found |
+| 0004 s31 | *genus ejus nullum reperiri possit*; *nullum genus poterat invenire* | no genus of it can be found; could find no genus |
+| 0004 s33 | *praeter substantiam esse non potest*; *si genus non habeant* | cannot be apart from substance; if they do not have a genus |
+| 0004 s34 | *non duxit a genere …, sed* | did not draw … from a genus, but |
+| 0004 s36 | *si nullum erit supra genus, quod genus non habeat* | if there will be no genus above which has no genus |
+| 0004 s38–s40 | *non animal animali, neque …*; *nulli … neque … ulli … neque … ulli*; *non ad seipsum …, sed*; *non ad equum …, sed* | not animal to animal, nor …; to nothing … nor to anything … nor to anything; not to itself, but; not to horse …, but |
+| 0004 s41–s42 | *non ipsas substantias …, sed*; *inveniri … non poterat*; *non a genere …, sed* | not the substances …, but; could not be found; not from a genus, but |
+| 0004 s43 | *quod nunquam fere antehac audivimus* | what we have almost never heard before |
+| 0004 p2 s3 | *non unius propriae appellationis* | not of one proper appellation |
+| 0005 s13 | *non absurdum* | not absurd |
+| 0005 s20 | *Nihil … nisi animal* | nothing … except an animal |
+| 0005 s24 | *non jam de genere, neque …, sed* | no longer of genus, nor …, but |
+| 0005 s29 | *non solum … sed et* | not only … but also |
+| 0005 s34 | *neque … neque …, sed* | neither … nor …, but |
+| 0005 s40–s41 | *praedicari non possunt*; *Nunquam … recte* | cannot be predicated; never rightly |
+| 0005 s43 | *in nullas …, neque …*; *in nullis partibus*; *in nullos alios* | into no …, nor …; into no parts; into no others |
+| 0005 s45–s46 | *non solus*; *non praedicatur, neque* | not … alone; is not predicated, nor |
+| 0005 s57 | *non est dubium quin* | there is no doubt that |
+| 0005 s70, s73 | *sub se nihil habet*; *ad nihil aliud …, nisi* | has nothing under it; to nothing else … except |
+| 0005 s77 | *non ad unitatem* | not to unity |
+| 0005 s80–s82 | *nullum aliud … neque … neque*; *Nullum … nisi solus*; *non est, quoniam non rident* | no other … neither … nor; no animal … except man alone; is not, since they do not laugh |
+| 0005 s84 | *in substantia hominum non sunt* | are not in the substance of men |
+| 0005 s89–s90 | *neque omnis …, neque omnis*; *non peribit*; *non innata …, sed* | neither is every …, nor every one; will not perish; not inborn …, but |
+| 0005 p2 s2 | *non tamen specie …, sed numero* | yet not … in species, but in number |
+| 0006 s2 | *non super subalternam tamen, sed* | yet not above the subaltern, but |
+| 0006 s5–s9 | *non jam …, sed*; *non possit / non possint*; *nunquam genus*; *species nullae*; *non habebit* | no longer …, but; cannot; never a genus; no species; will not have |
+| 0006 s10–s12 | *non ejus species, sed*; *specie non differunt*; *non praedicatur … sed*; *tantum non specie* | not his species, but; do not differ in species; is not predicated … but; only … not in species |
+| 0006 p2 | *non tamen specie …, sed numero*; *non specie, sed numero*; *non numero solo* | yet not … in species, but in number; not in species, but in number; not in number alone |
+| 0006 p3 s6–s7 | *quod species non habent*; *Nihil … differre arbitror* | which species do not have; I think it makes no difference |
+| 0006 p4 s3 | *non ad unam …, sed* | not to one …, but |
+| 0006 p5 s2 | *si … non fuerit, sed …, … non proprium, sed* | if it does not belong …, but …, … not property, but |
+| 0006 p5 s22–s23 | *non est … eadem differentia*; *de nulla omnino specie*; *licet non ad plures* | there is not … the same difference; of no species at all; though not to several |
+| 0006 p6 | *non tamen in eo quod quid sit* | yet … not … in respect of what it is |
+| 0006 p7 s2, s8 | *non substantiae*; *non in eo quod quid sit, sed*; *non dubium est* | not of substance; not in respect of what it is, but; there is no doubt |
+| 0006 p9 s3–s5 | *non specie, sed numero*; *non praedicari*; *neque … poterit: neque proprium*; *non de pluribus …, sed* | not in species but in number; not to be predicated; neither will … be able: nor property; not of several …, but |
+| 0006 p10 | *nullo minus aut plus* | in nothing less or more |
+
+There are no reversals and no dropped or added negations.

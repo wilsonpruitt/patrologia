@@ -19,3 +19,21 @@ decides to. Each `find` is given exactly as it stands in `sources/pl/tei/7789.xm
      both print 'appellentur'. Patch to the plate; no marker."
 
 ✅ 2026-12-04 orchestrator: stint-2 entries 19D esse, 22C appellentur folded in.
+
+## Stint 3 (C6c, chunks 0004–0006)
+
+1. **Col. 0028C, chunk 0005 s7** (digitization: a word dropped).
+   - `find` (two TEI lines, one line break):
+     ```
+     accidentibus quae
+     cum principaliter individuis fuerint, in speciebus
+     ```
+   - `replace`:
+     ```
+     accidentibus quae
+     cum principaliter in individuis fuerint, in speciebus
+     ```
+   - `why`: "Digitization: the TEI drops 'in' before 'individuis'. The FIRST printing (our scan raw/scans/pl064/pl064.pdf p18, col. 28C, read zoomed at 300 dpi) prints 'cum principaliter in individuis fuerint, in speciebus'; the SECOND printing (raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf p18) prints the same. Patch to the plate; no marker."
+   - Grepped: the two-line `find` matches `sources/pl/tei/7789.xml` exactly once (lines 1290–1291).
+
+✅ 2026-12-04 orchestrator: stint-3 28C in folded in. 28A proprietatem/unitatem left for the blind read.
