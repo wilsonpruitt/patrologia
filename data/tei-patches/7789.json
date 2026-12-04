@@ -47,6 +47,12 @@
    "find": "quae uno vocabulo apellentur,",
    "replace": "quae uno vocabulo appellentur,",
    "why": "TEI typo: both printings print appellentur (C6b). Folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0028C",
+   "find": "accidentibus quae\ncum principaliter individuis fuerint, in speciebus",
+   "replace": "accidentibus quae\ncum principaliter in individuis fuerint, in speciebus",
+   "why": "The TEI drops in; both printings print it (p18 zoomed; w2 p18) (C6c). Folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
   }
  ]
 }
