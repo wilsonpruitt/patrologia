@@ -28,6 +28,18 @@
    "replace": "intensa, et remissa oratio in aliquo",
    "why": "E11: TEI 'in ensa' (a non-word, does not construe against 'remissa') follows our printing, p515 (300 dpi, zoomed), where the t has dropped out leaving 'in ensa'; the second printing p501 prints 'intensa, et remissa oratio' clean. Patched toward the construing printing; no marker.",
    "work": "Interpretatio Elenchorum sophisticorum (PL 64)"
+  },
+  {
+   "col": "1017C",
+   "find": "goemetria",
+   "replace": "geometria",
+   "why": "TEI goemetria; plate geometria (our scan p516, t worn; second printing p502 clean). Found by C2b; folded in by orchestrator 2026-12-03, chunk 0004 edited in place."
+  },
+  {
+   "col": "1022A",
+   "find": "agero",
+   "replace": "agere",
+   "why": "TEI agero; both printings agere (p518, p504, 600 dpi). Found by C2b; folded in by orchestrator 2026-12-03, chunk 0006 edited in place."
   }
  ]
 }

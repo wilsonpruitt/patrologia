@@ -198,3 +198,101 @@ read and found clean of polarity defects.
 | 0012 | 1,132 | 1034B–1036C | cap. V |
 | 0013 | 1,083 | 1036D–1039A | capp. VI–VII |
 | 0014 | 580 | 1039B–1040D | capp. VIII–IX |
+
+## Stint 2 (chunks 0004–0007, cols 1016D–1026A): cruces
+
+Stint 2 (C2b, Opus, 2026-12-03): chunks **0004–0007** (Lib. I capp. VII–XIV and the LIBER SECUNDUS head, 3,689 Latin words)
+translated and collated word by word at the plate: our scan pp. 515 (from 1016C) – 520 (to 1026A, above the rule), corners read
+first on each; second printing pp. 502–504 (corners 1017/1018, 1019/1020, 1021/1022) at the sites below. §0–§2 and every stint-1
+rendering kept.
+
+**Apparatus fired in 0004–0007: 0 `[sic:]` · 0 `[var:]` · 0 `[d:]` · 0 `[cj:]` · 0 `[ed:]` · 0 `[nt:]` (no `[cn:]` exists).**
+Two digitization faults found (pending TEI patches, not applied: `data/briefs/7772-PENDING-TEI-PATCHES.md`); the English renders the
+plate. No foot notes, no Greek, no figures on pp. 515–520 (stint 1's checked zero confirmed).
+
+**Glossary additions (stint 2; later stints keep these):**
+
+| Latin | English | note |
+|---|---|---|
+| *ad nomen; ad intellectum* | directed to the name; directed to the understanding | cap. IX throughout; *ad intellectum interrogantis disputata* "disputed directed to the understanding of the questioner" |
+| *tentare; experimentum (periculum) sumere* | to try; to take a trial | the testing art's act (1019D, 1021A) |
+| *scius* | a knower | 1017C *omnium oportebit esse scium* |
+| *allucinatorius* | misleading | 1019D, once |
+| *pseudographa / pseudographus* | the pseudographic (art) / the pseudographer | with §0 *pseudographia* "pseudography" |
+| *quadratura; quadrare* | quadrature; to square | Hippocrates' *per lunulas* "by the lunules"; Brysso, Antiphon |
+| *litium amatores* | lovers of strife | 1020A–B, beside *contentiosi* "contentious" |
+| *aucupativa* | an art of fowling | 1020B *pecuniarum quaedam aucupativa* "a certain art of fowling for money" |
+| *speculatio* | speculation | 1021C |
+| *propositum* | the thing proposed; purpose | 1021C *secundum propositum* "according to the purpose"; 1021C–D *nihil habent propositum* "have nothing proposed" |
+| *voluntates; manifestae / immanifestae (absconsae) opiniones* | wishes; manifest / unmanifest (hidden) opinions | 1022A–B |
+| *occultatio; occultare; latere* | concealment; to conceal; to escape notice | cap. XIV |
+| *prolixitas; festinatio* | length; haste | 1024A |
+| *concertatorius* | competitive | 1026A *in concertatoriis exercitationibus* |
+| *concupiscentia; appetitus; delectatio* | desire; appetite; delight | 1023A |
+
+1. **1017A** *ut quod propter non accidens, propter orationem, quae ad impossibile*: *accidens* here is the participle of *accidere*
+   ("follow, result"), not the §0 noun: "that which is on account of what does not follow on account of the speech, the one which
+   leads to the impossible". Rendered so; the §0 noun stands everywhere else.
+2. **1017A** *apparens autem propter particulas veri*: both printings (p516; p502) *veri*; rendered literally, "on account of the parts
+   of the true" (*particula* "part", as 0003 *particula sunt accidentis*).
+3. **1017C** (pending TEI patch) TEI *goemetria*; both printings *geometria* (p516 t worn; p502 clean). English "geometry".
+4. **1017C** *quaecunque est demonstrare*: *est* + infinitive "it is possible": "whatever it is possible to demonstrate". Same at
+   1020C *non est transferre* and 1021C *De aliquo est falsum quidpiam ostendere* ("It is possible to show something false about
+   something").
+5. **1017D** *secundum unamquamque artem est falsus syllogismus*: our scan p516 and the TEI *est*; second printing p502 *et*. A printing
+   difference where ours construes: nothing changes (E11 applies only where ours does not construe).
+6. **1017D** *sive cum non est, apparet*: our scan p516 prints *cnm* (a turned u, the same type fault as 1019B *utrnm*); second printing
+   p502 *cum* clean; TEI *cum*. Nothing changes.
+7. **1018B** head *Orationes ad nomen et ad intellectum non bene diduci*: *diduci* "divided" ("That speeches are not well divided into
+   those directed to the name and those directed to the understanding"). Our scan *aa nomen* (worn d).
+8. **1018C** *haec ad nomen est, aut ad intellectum interrogantis disputata*: printed as a statement (no question mark); rendered so.
+9. **1019A** *De eo autem quod est quod non habet aliquis dare … quod Homeri poema est figura per circulum*: the named catches,
+   rendered "that about someone's giving what he does not have … that about Homer's poem being a figure through the circle".
+10. **1019B** (stint-1 flag) *ut s:c?*: worn i on our scan p517; second printing p503 *ut sic?* clean; TEI *sic* stands.
+11. **1019B** *quod di • quidem*: our scan p517 sets a blot for the o of *dico*; second printing p503 *dico* clean; TEI *dico* stands.
+12. **1019B** *utrum non ad intellectum disputat, quamvis … ad nomen sunt.*: printed with a full point, not a question mark; rendered as an
+    indirect question, "whether he does not dispute directed to the understanding, although …" (question-mark parity kept with the
+    Latin, 9 = 9 in 0005).
+13. **1019B–C** *ut putas aequales sunt unitates binariis, in quaternariis? Sunt autem hi binarii quidem inexistentes, illi autem non
+    sic*: *inexistentes* "are in them" (the twos present in the fours); *putas* takes *thou* (§1).
+14. **1019D** *nam ejus quod est propter quid, allucinatorius est*: "for it is misleading as to the wherefore" (*propter quod/quid* "the
+    wherefore", as 0003).
+15. **1020A** *nam apparens est secundum rem*: printed so on our scan p517 (no *non*); rendered literally, "for it is apparent according to
+    the thing".
+16. **1020C** *vel si quis non dicat melius esse post coenam deambulare*: the negation is on *dicat*: "or if someone should deny that it
+    is better to walk after supper". *per Zenonis rationem* "through the reason of Zeno".
+17. **1021B** *nam sine arte quidem eo participant, cujus artificialiter est dialectica, et arte syllogistica, tentativus, dialecticus*:
+    elliptical as printed; rendered "for without art they share in that of which dialectic is the artful possession, and he who tests
+    by syllogistic art is the dialectician". Not emended.
+18. **1021D** *nam repetunt aliquid ad id quod in principio*: "for they refer something back to that which is in the beginning".
+19. **1021D** *Et si interrogatus affirmet aut neget illorum aliquid ducere ad ea ad quae promptus est argumentari*: the infinitive
+    *ducere* is rendered as a precept, "one may lead him to those things against which one is ready to argue".
+20. **1022A** (pending TEI patch) TEI *agero*; both printings *agere* (p518 heavy ink; p504; both at 600 dpi, the last letter the shape of
+    the final e of *oportere* on the same line). English "to act justly".
+21. **1022B** *quam divitiis affluere prave*: our scan p518 and TEI *divitiis*; second printing p504 *divitis*. Printing difference, ours
+    construes; nothing changes.
+22. **1022B** *Callicles in Gorgia*: *Gorgias* italicised as the title of the dialogue; Callicles' words run on as printed (no quotation
+    marks on the plate; none added beyond the colon).
+23. **1022D** foot of p518 right column ink-blotted (*nomen*, *duplum dimidii*); second printing p504 clean, agrees with the TEI.
+24. **1023A–B** *et in quibuscunque quae (cum substantia non sint) ad aliquid omnino eorum sunt quorum sunt habitus, aut affectus, aut
+    aliquid hujusmodi, in oratione ipsorum de illis praedicatorum declaratur*: does not construe smoothly; rendered close to the words
+    ("are altogether relative to something, of those things of which they are habits … it is declared in the speech of the things
+    themselves predicated of them"). Not emended; nothing on either printing differs.
+25. **1023B** *erit ergo naris naris cava*: word order kept, "there will be a nose nose concave", so the babbling is visible.
+26. **1023B–D** language-dependent examples kept in Latin (§1): *almam / almum* (Levinus, *si Venus masculinum est*), *hic / haec /
+    hoc / hunc*, *est / esse*, *est Coriscus / esse Coriscum*, each with the plain sense in parentheses or quotation marks. The list
+    *Calliope, lignum, Coriscus* is translated ("Calliope, wood, Coriscus"): the words answer *quid est hoc?* and are not themselves
+    case forms.
+27. **1024A** *Manifestum quoque eum facere qui vult juste agere*: printed so (no negative); rendered "Also to make it manifest that he is
+    one who wishes to act justly". Not emended.
+28. **1025A** *contra instantes, si sic quidem accidat, sic autem non, quoniam si sumpserit, ut facit Cleophon in Mandrobulo, oportet
+    etiam …*: one printed sentence, run on as printed; *Mandrobulus* italicised as a title.
+29. **1026A** *ex arte lyram commendare* "to commend the lyre by art"; *in concertatoriis exercitationibus* "in the competitive exercises".
+30. **1023D** our scan p519 ends Lib. I cap. XIII *dicti sunt,* (a comma or a worn point); TEI *sunt.*; nothing changes.
+
+**Polarity read (stint 2, my own, chunks 0004, 0005, 0006, 0007):** every *non / nec / neque / nihil / nullus / nisi / nescire* in the
+Latin of 1016C–1026A checked against the English, sentence by sentence. One placement corrected in drafting (1020C *non dicat*, crux
+16); none dropped, none added. No sentence contradicts its neighbour; the two places where the printed words are odd but not
+polarity sites (1020A *apparens est secundum rem*, 1024A *juste agere*) are rendered as printed (cruces 15, 27).
+
+**Cruces count, stint 2: 30** (plus two pending TEI patches).

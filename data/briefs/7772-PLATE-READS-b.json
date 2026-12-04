@@ -1,0 +1,104 @@
+{
+ "_note": "Stint-scoped plate-read record, C2b (stint 2 of 4) for 7772, 2026-12-03. MERGE INTO data/plate-reads.json under works.7772. Corners read FIRST on every page. Our scan pp. 515 (from 1016C) - 520 (to 1026A) collated word by word against chunks 0004-0007; second printing consulted at the sites named. RESULT: 2 digitization faults (pending TEI patches, not applied); 2 printing differences (crux only); no foot notes, no Greek, no figures; no marker fired.",
+ "7772": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf (archive.org patrologiaecurs16goog); PDF page = (column + 15)/2, corners read on p515 (1015/1016) to p520 (1025/1026)",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf; PDF page = (column - 13)/2, corners read on p502 (1017/1018), p503 (1019/1020), p504 (1021/1022)",
+  "reads": [
+   {
+    "page": "p515",
+    "from": "1016C",
+    "to": "1016D",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "1015 / 1016",
+    "found": "Right column from CAPUT VII (1016C, mid-column) to the foot (1016D) collated word by word against chunk 0004 to 'Verum in qui-': agrees ('omni:' worn a, 'ponet' worn). Upper part of the page (to 1016C) is stint 1's. No foot notes, no Greek, no figures; break only at cap. VII, as in TEI."
+   },
+   {
+    "page": "p516",
+    "from": "1017A",
+    "to": "1018D",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "1017 / 1018",
+    "found": "Both columns collated word by word against chunks 0004-0005. 1017C TEI 'goemetria': plate 'geometria' (t worn), second printing p502 'geometria' clean: digitization fault, pending patch (data/briefs/7772-PENDING-TEI-PATCHES.md), English renders the plate. 1017D our scan 'cnm' (turned u) for 'cum', second printing p502 'cum' clean, TEI 'cum': nothing changes. 1017D 'artem est falsus' (TEI agrees); second printing p502 'artem et falsus': printing difference, TEI construes, crux only. 1017B 'unumquodqùe borum' = horum (worn h). Right-corner 8 worn. No foot notes, no Greek, no figures; breaks only at capp. VIII, IX."
+   },
+   {
+    "page": "p517",
+    "from": "1019A",
+    "to": "1020D",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "1019 / 1020",
+    "found": "Both columns collated word by word against chunks 0005-0006 (to the head and opening of cap. XI, 1020D). 1019B 'ut s:c?' (stint-1 flag): worn i, second printing p503 'ut sic?' clean, TEI 'sic' stands. 1019B 'quod di • quidem': the o of 'dico' a blot, second printing p503 'dico' clean, TEI 'dico' stands. 'utrnm' (turned u) 1019B = utrum. Otherwise agrees. No foot notes, no Greek, no figures; breaks only at capp. X, XI."
+   },
+   {
+    "page": "p518",
+    "from": "1021A",
+    "to": "1022D",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "1021 / 1022",
+    "found": "Both columns collated word by word against chunks 0006-0007 (to 1022D, the opening lines of cap. XIII). 1022A TEI 'agero': plate 'agere' (heavy ink, checked at 600 dpi), second printing p504 'agere' (600 dpi): digitization fault, pending patch; English renders 'agere'. 1022B 'divitiis' (TEI agrees), second printing p504 'divitis': printing difference, crux only. 1022B 'abeconsas' worn s = absconsas (second printing clean). Foot of the right column (1022D 'nomen', 'duplum dimidii') ink-blotted; second printing p504 clean and agrees with TEI. No foot notes, no Greek, no figures; breaks only at capp. XII, XIII."
+   },
+   {
+    "page": "p519",
+    "from": "1023A",
+    "to": "1024D",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "1023 / 1024",
+    "found": "Both columns collated word by word against chunk 0007: agrees. Cap. XIV opens at the head of the right column (1024A). 1023D ends 'dicti sunt,' (point worn or a comma), TEI 'sunt.': nothing changes. No foot notes, no Greek, no figures; break only at cap. XIV."
+   },
+   {
+    "page": "p520",
+    "from": "1025A",
+    "to": "1026A",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "1025 / 1026",
+    "found": "Upper halves of both columns, above the full-width rule and the LIBER SECUNDUS head, collated word by word against chunk 0007 (Lib. I ends at 1026A '... exercitationibus dictum est.'): agrees. Below the rule (Lib. II cap. I, 1025B-) is stint 3's; read only. No foot notes, no Greek, no figures."
+   },
+   {
+    "page": "w2 p502",
+    "from": "1017C",
+    "to": "1017D",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "1017 / 1018",
+    "found": "Consulted at 1017C 'geometria' (clean), 1017D 'cum non est' (clean) and 'artem et falsus' (printing difference).",
+    "scan": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf"
+   },
+   {
+    "page": "w2 p503",
+    "from": "1019A",
+    "to": "1019B",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "1019 / 1020",
+    "found": "Consulted at 1019B 'ut sic?' and 'quod dico quidem' (both clean).",
+    "scan": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf"
+   },
+   {
+    "page": "w2 p504",
+    "from": "1022A",
+    "to": "1022D",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "1021 / 1022",
+    "found": "Consulted at 1022A 'agere' (600 dpi), 1022B 'divitis' (printing difference), 'absconsas', and 1022D 'nomen', 'duplum di-' (clean).",
+    "scan": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf"
+   }
+  ]
+ }
+}

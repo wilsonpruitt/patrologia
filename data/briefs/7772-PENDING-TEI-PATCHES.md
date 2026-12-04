@@ -1,0 +1,26 @@
+✅ 2026-12-03 orchestrator: 1017C and 1022A folded into data/tei-patches/7772.json, chunks edited in place. Later stints append below.
+
+# 7772 *Interpretatio Elenchorum sophisticorum*: pending TEI patches
+
+Corpus Corporum transcription errors against BOTH printings of PL 64 (our scan `raw/scans/pl064/pl064.pdf`, page = (col + 15)/2;
+second printing `raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf`, page = (col − 13)/2), not Migne defects. Not applied (later
+stints may not re-chunk or re-stamp). The English renders the plate reading; no marker fired.
+
+## Stint 2 (C2b, chunks 0004–0007, cols 1016D–1026A), read at the plate 2026-12-03
+
+| idno | col | chunk / sentence | TEI reads | plate reads (both printings) | pages |
+|---|---|---|---|---|---|
+| 7772 | 1017C | 0004 / p2 s3 | `propter ea quae in goemetria` | `… in geometria` (ours: the t worn, `geome:ria`, but g-e-o; second printing clean) | p516 (300 dpi); w2 p502 (clean) |
+| 7772 | 1022A | 0006 / p3 s12 | `dicunt oportere, et agero` | `… et agere` (ours heavy-inked, the last letter the same shape as the final e of `oportere` on the line; second printing `agere`, final e matching `oportere`, at 600 dpi) | p518 (300 + 600 dpi); w2 p504 (600 dpi) |
+
+Suggested patches (for `data/tei-patches/7772.json` at the next re-chunk; both `find` strings sit on one TEI line):
+- `col` = `1017C`, `find` = `propter ea quae in goemetria`, `replace` = `propter ea quae in geometria`, `why` = "Digitization fault:
+  TEI 'goemetria' (a non-word). Our scan p516 col 1017C prints 'geometria' (t worn); the second printing p502 prints 'geometria'
+  clean. Both printings agree against the TEI."
+- `col` = `1022A`, `find` = `dicunt oportere, et agero`, `replace` = `dicunt oportere, et agere`, `why` = "Digitization fault: TEI
+  'agero' (a non-word against 'agere juste magis quam divitiis affluere'). Our scan p518 col 1022A prints 'agere' (heavy ink); the
+  second printing p504 prints 'agere'. Both printings agree against the TEI."
+
+Not patches (printing differences where the TEI follows our scan and construes; nothing changes; recorded in `cruces.md`):
+1017D first printing `secundum unamquamque artem est falsus syllogismus` (TEI agrees), second printing p502 `artem et falsus`;
+1022B first printing `quam divitiis affluere` (TEI agrees), second printing p504 `quam divitis affluere`.
