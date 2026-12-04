@@ -335,3 +335,9 @@ printed; 892A *Posterior … Antiquiores*. **No polarity site in this range.** O
 
 Clean, no crux beyond those listed: s185–s187, s189–s198, s200–s201, s203–s205, s207–s209, s211–s212, s214–s225, s227–s231,
 s233–s244, s246–s249, s251–s273, s275–s280, s282–s294, s297–s313, s315, s317–s318, s320–s330, s332–s333, s335–s337.
+
+
+## Orchestrator, after the blind read (2026-12-03)
+- **s49 @0879A, OUR defect, fixed.** *universalior significata re*: ablative of comparison. Was "more universal by the thing signified" (which makes equivocation a whole in nature, against the same sentence); now "more universal than the thing signified". Found by the blind Opus reader.
+- s130 @0882A–B (Migne's, logged above) confirmed at the plate on both printings by the blind reader. s147 rejected by the blind reader as a polarity site (s148 can explain it); left as logged.
+- Housekeeping: the English carried ⟦s23⟧ and ⟦s95⟧ twice (split at a column anchor); the second stamp of each removed so the English has one stamp per Latin stamp.

@@ -22550,6 +22550,175 @@
     }
    ]
   },
+  "7784": {
+   "series": "pl",
+   "volume": 64,
+   "scan": "raw/scans/pl064/pl064.pdf (archive.org patrologiaecurs16goog); LACKS cols 859-878, so 875D-878D from raw/scans/pl064-w3/pl64-w3.pdf (archive.org PatrologiaLatina, first printing)",
+   "page_map": "Our scan: PDF page = (column + 11)/2 for cols 879-892 (p445 = 879/880 ... p451 = 891/892; p443 = 855/856, p444 = 857/858). Third copy: PDF page = (column + 13)/2 (p444 = 875/876, p445 = 877/878).",
+   "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf, a different printing, PDF page = (column - 9)/2 (p433 = 875/876, p441 = 891/892; p434 clips the left margin of col 877)",
+   "reads": [
+    {
+     "from": "0855",
+     "to": "0856",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "p443",
+     "corners_checked": true,
+     "corners_read": "855 / 856",
+     "found": "Calibration only: De syllogismo hypothetico (TEI 7788 cols 856C-D agree), not this work. The brief's 'p443 = 875/876' is wrong for this scan."
+    },
+    {
+     "from": "0857",
+     "to": "0858",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "p444",
+     "corners_checked": true,
+     "corners_read": "857 / 858",
+     "found": "Calibration only (header strip): running head DE SYLLOGISMO HYPOTHETICO. The next leaf in the PDF, p445, is 879/880: cols 859-878 are absent from our scan."
+    },
+    {
+     "from": "0875D",
+     "to": "0876D",
+     "depth": "full",
+     "date": "2026-12-03",
+     "page": "third-copy p444",
+     "corners_checked": true,
+     "corners_read": "875 / 876",
+     "found": "First printing. The work begins at the foot of the page under a full-width rule and the title AN. MANL. SEV. BOETII / LIBER DE DIVISIONE., opening line indented. Both columns' five lines collated: agree with the TEI ('necessariam generis, speciei, differentiae'). Second printing p433 (corners 875/876) prints 'necessarium' and no comma after 'speciei' (printing difference; TEI construes; nothing changes). No foot notes."
+    },
+    {
+     "from": "0877A",
+     "to": "0878D",
+     "depth": "full",
+     "date": "2026-12-03",
+     "page": "third-copy p445",
+     "corners_checked": true,
+     "corners_read": "877 / 878",
+     "found": "First printing. Both columns collated word by word in strips at 300 dpi; the Greek at 600 dpi (ἀμφιβολίαν, breathing on alpha, acute on iota: = TEI). Agrees with the TEI throughout (punctuation trivia only: 'est · quam' 878A, 'candidorum. alia' 878B). No paragraph break, no foot notes, no figure. Second printing p434 consulted for the Greek (ἀμφιβολίαν) and right column; its left column is clipped."
+    },
+    {
+     "from": "0879A",
+     "to": "0880D",
+     "depth": "full",
+     "date": "2026-12-03",
+     "page": "p445",
+     "corners_checked": true,
+     "corners_read": "879 / 880",
+     "found": "Both columns collated word by word in strips at 300 dpi: agree with the TEI. 880D ends 'quadam extrinsecus debili-' (hyphen). No paragraph break, no foot notes, no figure."
+    },
+    {
+     "from": "0881A",
+     "to": "0882D",
+     "depth": "full",
+     "date": "2026-12-03",
+     "page": "p446",
+     "corners_checked": true,
+     "corners_read": "881 / 882",
+     "found": "Both columns collated word by word. 881A head '.ate turbati' (600 dpi: t of -tate missing, a blot), = third copy p447; second printing p436 'tate turbati' clean -> E11 patch debiliate -> debilitate. 882C 'Divisio verc' (600 dpi, last letter worn; TEI vere), third copy p447 'verc', second printing p436 'vero' (TEI construes; nothing changes). 882B 'Non enim esse hominem, species est' and 882D 'cognitionem facilem pollicentem' printed so on both printings (polarity cruces, rendered literally, no marker). 882D 'peripatetice disciplinae' both printings. No paragraph break, no foot notes, no figure."
+    },
+    {
+     "from": "0883A",
+     "to": "0884D",
+     "depth": "full",
+     "date": "2026-12-03",
+     "page": "p447",
+     "corners_checked": true,
+     "corners_read": "883 / 884 (884 worn, reads '684')",
+     "found": "Both columns collated word by word (884B-884D collated too though stint 2 translates them). Agrees with the TEI. 883C 'duabus terminis'; 884A 'Figurarum quaedam sunt trilaterae, aliae sunt aequilaterae' as printed; 884D 'convenit in differentias separare' with no point, next line 'Hoc autem' not indented (600 dpi). No paragraph break, no foot notes, no figure."
+    },
+    {
+     "from": "0884B",
+     "to": "0884D",
+     "depth": "full",
+     "date": "2026-12-03",
+     "page": "p447",
+     "corners_checked": true,
+     "corners_read": "883 / 884",
+     "found": "Right column from 884B ('Quartam vero opposi-|tionem') to the foot collated word by word (repeating stint 1's collation): agrees with the TEI. 884B 'medium' over-inked (second printing p437 'medium' clean). 884D 'separare Hoc autem' no point. No foot notes."
+    },
+    {
+     "from": "0884B",
+     "to": "0884C",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "second-printing p437",
+     "corners_checked": true,
+     "corners_read": "883 / 884",
+     "found": "884B-884C: 'duplex, medium, sensibile' and 'numeri medium aut duplum' clean = TEI."
+    },
+    {
+     "from": "0885A",
+     "to": "0886D",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "p448",
+     "corners_checked": true,
+     "corners_read": "885 / [886 not printed]",
+     "found": "Read for paragraph breaks, foot notes, keys, Greek and figures: none, except the Greek 885B τομεῖς (600 dpi: circumflex on iota, = TEI). Seen in passing, not collated: 885A 'corporum alia sunt animata' (TEI 'animala')."
+    },
+    {
+     "from": "0885A",
+     "to": "0885A",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "second-printing p438",
+     "corners_checked": true,
+     "corners_read": "885",
+     "found": "885A top: 'substantiarum alia sunt animata, alia inanimata' and 'corporum alia sunt animata ... alia inanimata' clean."
+    },
+    {
+     "from": "0887A",
+     "to": "0888D",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "p449",
+     "corners_checked": true,
+     "corners_read": "887 / 888",
+     "found": "Read for paragraph breaks, foot notes, keys, Greek and figures: none."
+    },
+    {
+     "from": "0889A",
+     "to": "0890D",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "p450",
+     "corners_checked": true,
+     "corners_read": "889 / 890 (both worn)",
+     "found": "Read for paragraph breaks, foot notes, keys, Greek and figures: none (890C 'pone, ponè' carries a Latin grave accent, not Greek). Last line ends 'ipsorum dividitu-' (TEI 'dividitus'), not collated."
+    },
+    {
+     "from": "0890C",
+     "to": "0890D",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "second-printing p440",
+     "corners_checked": true,
+     "corners_read": "889 / 890",
+     "found": "Difference sites only: 890C 'pone,pone.' (no accent); 890D 'quidquid ipsorum dividitur' clean (600 dpi)."
+    },
+    {
+     "from": "0890D",
+     "to": "0890D",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "third-copy p451",
+     "corners_checked": true,
+     "corners_read": "889 / 890 (worn)",
+     "found": "890D last line 'ipsorum dividitu' + blotted last letter (600 dpi), as our scan."
+    },
+    {
+     "from": "0891A",
+     "to": "0892A",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "p451",
+     "corners_checked": true,
+     "corners_read": "891 / 892",
+     "found": "The work's last ten lines of each column (891A, 892A) above a full-width rule and the title block of Liber de diffinitione (7782). Ends 'diligenter expressimus.' (short last line: end of work). No foot notes, no figure."
+    }
+   ]
+  },
   "7782": {
    "series": "pl",
    "volume": 64,
