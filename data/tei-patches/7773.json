@@ -23,8 +23,8 @@
   },
   {
    "col": "0746D",
-   "find": "et primis, e immediatis",
-   "replace": "et primis, et immediatis",
+   "find": "et primis, e\nimmediatis",
+   "replace": "et primis, et\nimmediatis",
    "why": "E11: our scan p378 prints e (= TEI); second printing p369 et, clean; only et construes. Found by C4e; folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
   },
   {
@@ -35,14 +35,14 @@
   },
   {
    "col": "0742D",
-   "find": "opinari, et scire et quare non",
-   "replace": "opinari, et scire? et quare non",
+   "find": "opinari, et scire et\nquare non",
+   "replace": "opinari, et scire? et\nquare non",
    "why": "both printings print scire? (p376, p367). Found by C4e; folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
   },
   {
    "col": "0744C",
-   "find": "aut non post haec",
-   "replace": "aut non, post haec",
+   "find": "aut non post\nhaec",
+   "replace": "aut non, post\nhaec",
    "why": "both printings print the comma (p377, p368). Found by C4e; folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
   }
  ]
