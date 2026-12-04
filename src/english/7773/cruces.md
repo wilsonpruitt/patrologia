@@ -1043,3 +1043,158 @@ The double negations kept as printed are cruces 30 and 40. No negation was dropp
 ### Clean sentences
 
 Every stamp in 0018–0021 not named in a crux above construed as printed without a choice worth recording.
+
+## Stint 7 (chunks 0022–0024)
+
+**Stint 7 (C4g, Opus, 2026-12-03/04).** Translated chunks **0022–0024** (cols 757B–762B, 1,976 Latin words, Lib. II capp. XV–XVIII, the
+end of the work). §0–§2 and stints 2–6 are kept unchanged. Collated word by word at the plate on our scan pp. 384 (left column from CAPUT
+XV, 757B; the right column whole, 758A–D; everything above CAPUT XV is stint 6's), 385 (whole page, 759A–760D) and 386 (upper half only,
+761A–B and 762A–B, to *ad rem omnem.* above the double rule; *AN. MANL. SEV. BOETII / INTRODUCTIO AD SYLLOGISMOS CATEGORICOS.* below it is
+C7, 7787, and was not collated). Corners read first on every page: 757/758, 759/760, 761/762 (both blotted on p386; fixed by the sequence and
+by the second printing's p377, which reads 761/762 clean). p386's running head is C7's *INTRODUCTIO AD SYLLOGISMOS CATEGORICOS* (head only).
+Second printing (`pl064-w2`, page = (col − 7)/2, as §2) read at its corners and consulted at each site below: p375 (757/758), p376
+(759/760), p377 (761/762); its running head misprints *PRIORUM* on p375 and p377 (head only).
+
+**Apparatus fired in 0022–0024: 0 `[sic:]` · 0 `[var:]` · 0 `[d:]` · 0 `[cj:]` · 0 `[ed:]` · 0 `[nt:]` (no `[cn:]` exists).** One E11 site
+(760A), already construing in the TEI: no patch, no marker. No text fault pending. Three band observations filed in
+`data/briefs/7773-PENDING-TEI-PATCHES.md`. No foot notes on pp. 384–386 (p386's foot is C7's text; nothing keyed into ours), no Greek type,
+no figures, and no paragraph break the TEI lacks.
+
+`verify-english 7773`: **PASS** for the whole work (25 chunks).
+
+### Glossary additions (stint 7)
+
+| Latin | English | note |
+|---|---|---|
+| *aequivocatio* | equivocation | 757C, after §0 *aequivocus* "equivocal" |
+| *metaphora / methaphora* | metaphor | 757C. *methaphoris* is printed with *h* once on both printings (p384, p375); attested elsewhere in the PL TEI, so a spelling, not a defect |
+| *decisio; divisio* | cutting; division | 757D, after stint 6's *decisio* "cutting" |
+| *propositum* | thing proposed | cap. XVI–XVII |
+| *inhaerere* | to inhere | 758A |
+| *analogum; analogia* | the analogous; analogy | §0 |
+| *spina; os* | spine; bone | 758A |
+| *status contrarius* | contrary state | 758A *contrarii status* |
+| *resonare; iris; repercussio* | to resound; rainbow; repercussion | 758B |
+| *subalternus* | subaltern | 758B |
+| *hibernus (hibernior)* | wintry (more wintry) | 758B |
+| *deficere; defectus* | to be eclipsed (the eclipse cases, cap. XVII); to fail (758B, the waning moon at month's end) | split by sense, as stint 5's *defectus* |
+| *folio fluere; folia fluunt; fluens folio* | to shed leaf; leaves are shed; shedding leaf | cap. XVII. Kept apart from *folia cadere* "leaves falling" (758C) |
+| *causatum* | the caused | 758B |
+| *densitas; densari* | thickness; to be thickened | 759B, 759D, after stint 4's *densetur* |
+| *commutabiliter* | interchangeably | 759B. Kept apart from stint 1's *communicabiliter* "communicably" |
+| *augmentum* | increase | 759C, after *augere* "to increase" |
+| *consequi; consecutio* | to follow; following | 759C, 759D |
+| *cholera* | choler | 760A |
+| *volatilia; quadrupedia* | flying things; quadrupeds | 760A |
+| *mansio* | abiding | 760D *mansio sensibilis* "a sensible abiding" |
+| *connaturalis; judicativus* | connatural; judicative | 760D |
+| *certitudo* | certitude | 760D |
+| *addiscere; praeexistens* | to learn; pre-existing | 760C |
+| *generatio; ens* | generation; being | 761A |
+| *eversio* | rout | 761A |
+| *impartibilis* | impartible | 761B, after stint 6's *partibilis* "partible" |
+| *falsitas* | falsity | 762A |
+| *ratio* (760D, 762A) | reason | §0's split: the faculty formed from memory (*fieri rationem*) and *ut opinio: et ratio*, *cum ratione*. "account" holds where it is the defining speech (757D *eadem est ratio*, 759B *ratio extremi*, 759D *ratio primi extremi*, *ratio fluendi foliis*) |
+
+### Observed at the plate, no change
+
+- **757D *in quibus autem sunt c d e*:** our scan p384 (left column, fourth line from the foot) prints the first letter ink-filled; *c* or *e*
+  cannot be told at 600 dpi. The second printing p375 prints an open *c* (no eye) before *d e*. The TEI's *c* stands; nothing fired.
+- **758C *Si enim non, aliqua*:** a mark after *non* on our scan p384 at the right margin looks like a semicolon under heavy ink; the second
+  printing p375 has a comma, as the TEI. The TEI comma is kept.
+- **759A *sed. non hoc per illud*:** a speck after *sed* on our scan p385; the second printing p376 sets *sed, non*. Punctuation only.
+- **760B *demonstrativa*** is printed `demoiistrativa` (worn type) on our scan p385; the TEI's word is what the type carries.
+- **760A *non omni sit e?*:** the second printing p376 sets *non omni sit? e?*, its own extra point. Our scan (= TEI) construes.
+- **Bands:** every band in 757C–762B falls on the TEI's anchor line, with three line-end placements filed as observations (as stint 6's
+  755D): [0758C] (*ut si [0758C] folia*), [0758D] (*In f [0758D] igitur*), [0759D] (*similiter [0759D] est*). [0757D] stands at the
+  start of cap. XVI's text, with the gutter letter beside the head's last line *tum habere.*; 0024 ⟦p1⟧ ⟦s1⟧ [0760C] stands alone after the
+  CAPUT XVIII head, the letter C beside *sit habitus.*, as earlier stints record for lone anchors. Nothing in the English moves.
+
+### Cruces, chunks 0022–0024
+
+1. **0024 ⟦p1⟧ ⟦s1⟧ [0760C]:** a lone-anchor paragraph, kept as in the Latin (one English stamp per Latin stamp).
+2. **0023 ⟦p1⟧ ⟦s23⟧ (760A) *quoniam in quo est e sit a, omni*: E11 site.** Our scan p385 (right column, eighth line) prints an italic
+   **c** here, open, no eye (600 dpi), beside a clean *e* two lines below (*sit e?*). The second printing p376 prints *e*, clean, and the TEI
+   has *e*. The TEI already carries the reading the scheme needs (*e* is the term of ⟦s22⟧), so there is no patch and no marker, as stint 4's
+   735B. The English follows *e*.
+3. **0022 head (CAPUT XVI) *Anatomen*:** kept in the printed form (§0). Inside the italic subtitle it is set roman, so that it still stands
+   apart: "*That* anatomen *and analogy have weight for problems to be bounded.*" *terminandis problematis* "for problems to be bounded"
+   (§0 *terminus* "boundary").
+4. **0022 ⟦p1⟧ ⟦s1⟧ (757B–C) *in universalia [0757C] ascendere*:** the English keeps the verb after the anchor, as the plate sets it: "from the
+   singulars into the universals [0757C] ascend".
+5. **0022 ⟦p1⟧ ⟦s3⟧ (757C) *oportet syllogizari inesse, sic et in terminis clarum*:** "one must syllogize being in, so also in terms
+   clarity", no verb supplied for the second member. *sit … definiri* "it is possible to define" (§0 *est* + infinitive). *ut simile non
+   omne* "as the like not every one". *timentem ne* "fearing lest": *ne* is not a negation in sense (7a read).
+6. **0022 ⟦p1⟧ ⟦s4⟧ (757C) *neque definire metaphoris, neque quaecunque dicuntur in metaphoris*:** the second member has no verb of its own;
+   "nor whatever things are said in metaphors", with *definire* understood from the first.
+7. **0022 ⟦p2⟧ ⟦s7⟧ (758A) *et non utrobique dentes esse*:** "and that teeth are not on both sides". *item habere cornua quibus sequitur* is
+   rendered "again, in which things having horns follows", as printed.
+8. **0022 ⟦p2⟧ ⟦s8⟧ (758A) *unum enim accipere non est idem, quod oportet vocare seipsum, et spinam, et os*:** construed as printed: "for to
+   take one is not the same, which one must call itself, both the spine and the bone". Nothing supplied.
+9. **0022 ⟦p2⟧ ⟦s9⟧ (758A–B) *ex quo aliorum aut aliter sunt*:** "from that which they are of others or otherwise", close to the words.
+10. **0022 ⟦p2⟧ ⟦s10⟧–⟦s11⟧ (758B):** the plate's question marks inside the sentences are kept. *luna deficit* "the moon fails" (glossary
+    split).
+11. **0023 ⟦p1⟧ ⟦s1⟧ (758B–C) *ut si hujus est lata habere folia*:** "as, if of this it is to have broad leaves": the cause of the one and of
+    the other, kept as printed.
+12. **0023 ⟦p1⟧ ⟦s3⟧ (758C) *c autem inest b*:** printed thus on both printings (p384, p375): "and *c* is in *b*". The scheme is rendered as
+    printed (the sense wanted is *b* in *c*), nothing corrected, as stint 2's crux 30.
+13. **0023 ⟦p1⟧ ⟦s4⟧ (758C) *est … demonstrare*:** "it is possible to demonstrate" (§0).
+14. **0023 ⟦p1⟧ ⟦s6⟧ (758D) *omne enim fluens folio, latum est folium habens*:** "everything shedding leaf is having a broad leaf", the
+    participle kept.
+15. **0023 ⟦p1⟧ ⟦s7⟧ (758D) *Si autem non contingit casus esse ad invicem*:** the *si* clause has no apodosis as printed, as stint 1's crux
+    12. *casus* "cases" (stint 6). Not completed.
+16. **0023 ⟦p1⟧ ⟦s8⟧ (758D) *quia, quoniam quidem terra in medio est cognovit*:** "of the that: that the earth is in the middle indeed he has
+    come to know". *quoniam* is "that" (§0).
+17. **0023 ⟦p1⟧ ⟦s9⟧ (758D–759A) *Quod autem non, deficere causa sit in medio esse, sed hoc, deficiendi*:** the *non* is carried as "it is not
+    so". *inest quod est in medio* "that which is in the middle is in". *cognoscetur* "will be come to know" (§0 *cognoscere*).
+18. **0023 ⟦p1⟧ ⟦s10⟧ (759A) *rem omnem esse*:** "that the whole thing be"; likewise 0024 ⟦p2⟧ ⟦s20⟧ *ad rem omnem* "towards the whole
+    thing" and *omne* "the whole". *et in c alio primo* "and in *c*, another, first".
+19. **0023 ⟦p1⟧ ⟦s12⟧ (759B) *est folio fluere*:** the bare *est* is kept as "to shed leaf is", parallel to *oportet esse densitatem*. Not §0's
+    "it is possible", which would change the claim.
+20. **0023 ⟦p1⟧ ⟦s13⟧ (759B) *an siquidem per se demonstretur, aut non secundum signum aut accidens? non potest esse.*:** the plate's question
+    mark is kept: "or, if indeed it is demonstrated per se, or not according to sign or accident? it cannot be."
+21. **0023 ⟦p1⟧ ⟦s14⟧ (759B) *Ratio enim extremi, medium*:** no verb, as printed: "For the account of the extreme, the middle".
+22. **0023 ⟦p1⟧ ⟦s15⟧ (759B–C) *ut propter quid commutabiliter, analogum*:** "as the wherefore interchangeably, analogous" (glossary).
+23. **0023 ⟦p1⟧ ⟦s17⟧ (759C–D) *ut quatuor aequales qui sunt extra … quaecunque enim, quatuor aequales qui sunt extra, et medium similiter
+    [0759D] est*:** "the four equal which are outside", as stint 4's crux 15 (nothing supplied); the second member keeps the plate's commas.
+24. **0023 ⟦p1⟧ ⟦s18⟧ (759D) *et excellit, et ficui, et excellit*:** "and passes beyond" (stint 5 *excellere*). *si vero accipias* "if thou
+    takest" (Pattern 17). *omnes scientiae* is plural: "all the sciences" (§0).
+25. **0023 ⟦p1⟧ ⟦s20⟧ (759D–760A) *cui unumquodque quidem non convertitur*:** "that with which each indeed is not converted".
+26. **0023 ⟦p1⟧ ⟦s23⟧ (760A) *sed non eisdem specie*:** the dative plural is kept: "but not for things the same in species".
+27. **0023 ⟦p1⟧ ⟦s24⟧ (760A) *Ut longae vitae quadrupedia, non habere choleram causa est, volatilia autem, sicca esse aut altera aliqua*:**
+    the nominatives are kept with the plate's commas: "As, of long life, quadrupeds: not to have choler is the cause; but flying things: to
+    be dry, or some other things".
+28. **0024 ⟦p2⟧ ⟦s1⟧ (760C) *dubitantibus primum*:** "for those doubting first". *quis est cognoscens habitus* "which is the habit that comes
+    to know them".
+29. **0024 ⟦p2⟧ ⟦s5⟧ (760C–D) *ex non [0760D] praeexistenti cognitione*:** "from a not [0760D] pre-existing cognition", the anchor where the
+    plate sets it. *in demonstratione diximus* "we said in demonstration".
+30. **0024 ⟦p2⟧ ⟦s6⟧ (760D) *neque habere possibile est (neque ignorantibus) et neque non habentibus habitum fieri*:** all four negations
+    carried, Migne's parenthesis kept: "neither is it possible to have them (nor for those who are ignorant), and that neither for those not
+    having one does a habit come to be" (7a).
+31. **0024 ⟦p2⟧ ⟦s9⟧ (760D–761A):** a long run kept to the plate's commas. *nec est in his cognitio* "nor is there cognition in these", which
+    carries the *nec*. *in quibus autem inest sentientibus habere* "but in those in which it is in them, as they sense, to have". *quamdam sit
+    fieri rationem* "it is possible for a certain reason to come to be" (glossary *ratio*).
+32. **0024 ⟦p2⟧ ⟦s14⟧ (761A) *quousque in principium veniant*:** *principium* is the starting formation: "until they come to the beginning"
+    (stint 6's split, "beginning").
+33. **0024 ⟦p2⟧ ⟦s15⟧ (761A–B) *Quod autem dictum est, ante, sed non clare dictum [0761B] est*:** the plate's comma after *est* is kept: "And
+    what has been said, before, but has not clearly been said [0761B]". *sensus autem universalis est* "but sense is universal", the
+    adjective as printed. *non Calliae hominis* "not of Callias the man".
+34. **0024 ⟦p2⟧ ⟦s16⟧ (761B–762A) *quousque uti impartibilia stent et universalia*:** *uti* is rendered "as it were": "until, as it were, the
+    impartibles stand, and the universals". *Iterum in his statur* "Again, in these a stand is made" (stint 3).
+35. **0024 ⟦p2⟧ ⟦s18⟧ (762A) *alii recipiunt falsitatem, ut opinio: et ratio*:** the plate's colon is kept. *nihil est scientia certius aliud
+    genus quam intellectus* is construed with both comparatives: "there is nothing more certain than knowledge, another genus, than
+    understanding".
+36. **0024 ⟦p2⟧ ⟦s19⟧ (762A) *nihil verius contingit esse scientia quam intellectum*:** the ablative *scientia* and *quam intellectum* both
+    kept: "it is possible for nothing to be truer than knowledge than understanding".
+37. **0024 ⟦p2⟧ ⟦s20⟧ (762A–B) *quare neque scientiae scientia*:** no *principium* in the second member, both printings: "wherefore neither of
+    knowledge, knowledge". Nothing supplied. The *si igitur* clause follows the anchor as printed.
+
+### Polarity read (7a), chunks 0022–0024
+
+The negators were counted per stamp (Latin against English), by script, then read by eye. One count difference remains, and it is
+construction: 0022 ⟦p1⟧ ⟦s3⟧ *timentem ne* → "fearing lest" (*ne* after a verb of fearing is not a negation in sense). The multiple
+negations kept as printed are cruces 17 and 30. No negation was dropped or added.
+
+### Clean sentences
+
+Every stamp in 0022–0024 not named in a crux above construed as printed without a choice worth recording.

@@ -1,0 +1,41 @@
+{
+ "_note": "Stint-scoped plate-read record, C4g (stint 7 of 7, last) for 7773, 2026-12-03/04. MERGE INTO data/plate-reads.json under works.7773 (stints 1-6 wrote -a to -f). Corners read FIRST on every page. Our scan p384 (left column from CAPUT XV, 757B; right column whole) to p386 (upper half only, to 762B above the double rule; C7 7787 below it not ours, not collated) collated word by word against chunks 0022-0024; second printing consulted at every defect or difference site. RESULT: 0 [sic:]/[var:] fired; one E11 site (760A c/e, TEI already e); no text fault pending; three band observations in 7773-PENDING-TEI-PATCHES.md; no foot notes, no Greek type, no figures, no paragraph break the TEI lacks in the range. verify-english 7773 PASS.",
+ "7773": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 11)/2, corners read on p384 (757/758) to p386 (761/762)",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf, a different printing of PL 64; PDF page = (column - 7)/2 at these columns; corners read on p375 (757/758), p376 (759/760), p377 (761/762); consulted at 757C, 757D, 758C, 759A, 760A",
+  "reads": [
+   {
+    "page": "p384",
+    "from": "0757B",
+    "to": "0758D",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "757 / 758",
+    "found": "Left column from CAPUT XV 'Species facilius quam genera finiri.' (757B) to the foot 'eadem est ratio. Nunc' (everything above CAPUT XV is stint 6's, chunk 0021); right column whole, 758A 'quidem secundum ea quae assignantur' to 'quare manifestum est quod' (758D), collated word by word against chunks 0022-0023: agrees with the TEI. 757C 'methaphoris' printed with h (both printings; attested spelling). 757D 'sunt c d e' first letter ink-filled, c/e not decidable at 600 dpi; second printing p375 open c (= TEI). 758C 'Si enim non,' mark under ink at the margin; second printing comma (= TEI). Bands C (757C), D (757D, beside the CAPUT XVI head's last line), A, B, C, D (758) on the TEI anchor lines; 758C and 758D at line ends (band observations). No foot notes, no Greek, no figures."
+   },
+   {
+    "page": "p385",
+    "from": "0759A",
+    "to": "0760D",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "759 / 760",
+    "found": "Whole page: left column 759A 'per hoc illud cognoscetur' to 'hoc autem dico universale, quod non' (759D), right column 760A 'convertitur, primum autem universale' to 'multis quidem factis hujusmodi jam differentia' (760D), incl. CAPUT XVIII, collated word by word against chunks 0023-0024: agrees with the TEI except 760A 'in quo est c sit a' (our scan italic c, open, at 600 dpi; second printing p376 'e' clean; TEI e: E11 site, TEI already construes, no patch, no marker). 760B 'demoiistrativa' worn type. Second printing p376 sets its own 'non omni sit? e?'. Gutter bands A-D on the TEI anchor lines; 759D at a line end (band observation); 760C beside the CAPUT XVIII head (lone anchor). No foot notes, no Greek, no figures."
+   },
+   {
+    "page": "p386",
+    "from": "0761A",
+    "to": "0762B",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "761 / 762 (both blotted; second printing p377 761/762 clean)",
+    "found": "Upper half only: left column 761A 'quaedam fit, ut in his quamdam sit' to 761B 'statur, quousque uti impartibilia stent et universalia,', right column 762A 'ut hujusmodi animal' to 762B 'omne autem similiter se habet ad rem omnem.' (end of the work), above an ornament and a double rule; collated word by word against chunk 0024: agrees with the TEI. Running head INTRODUCTIO AD SYLLOGISMOS CATEGORICOS is C7's. Below the double rule, AN. MANL. SEV. BOETII / INTRODUCTIO AD SYLLOGISMOS CATEGORICOS (C7, 7787) begins at 761C: not ours, not collated. Bands A, B on the TEI anchor lines. No foot notes, no Greek, no figures in the part read."
+   }
+  ]
+ }
+}

@@ -84,3 +84,21 @@ Every other band in 750A–757B falls on the TEI's anchor line ([0750A] inside *
 CAPUT XI head, as earlier stints record).
 
 ✅ 2026-12-03 orchestrator: stint-6 754B necesse + 750C comma folded in.
+
+## Stint 7 (C4g, chunks 0022–0024, cols 757B–762B), read at the plate 2026-12-03/04
+
+No text fault: the TEI agrees with our scan pp. 384–386 word for word, except one E11 site where the TEI already carries the construing
+reading (760A *in quo est e sit*: our scan p385 prints *c*, the second printing p376 prints *e* = TEI). No patch is proposed.
+
+Band-position observations (as 755D in stint 6; the gutter letter stands beside the line at whose END the TEI sets the anchor; the English
+keeps the anchors where the Latin has them; no sentence id would change; no change proposed). Each `find` is the TEI's `<pb>` line in
+`sources/pl/tei/7773.xml`, which occurs there once:
+
+| idno | col | chunk / sentence | find (TEI) | plate | pages |
+|---|---|---|---|---|---|
+| 7773 | 0758C | 0023 / p1 s1 | `<pb n="0758C"/>` (after the line ending *et causa est, ut si*) | letter C beside *quis, nunquid cum causatum est, et causa est, ut si* | our scan p384 right column; second printing p375 |
+| 7773 | 0758D | 0023 / p1 s6 | `<pb n="0758D"/>` (after the line ending *In f*) | letter D beside *lium, e autem folio fluere, vitis vero in quo f. In f* | our scan p384 right column |
+| 7773 | 0759D | 0023 / p1 s17 | `<pb n="0759D"/>` (after the line ending *et medium similiter*) | the gutter letter D (shared with 760D) beside *quatuor aequales qui sunt extra, et medium similiter* | our scan p385 |
+
+Every other band in 757C–762B falls on the TEI's anchor line ([0757D] at the start of cap. XVI's text, the letter beside the head's last
+line; the lone [0760C] after the CAPUT XVIII head).
