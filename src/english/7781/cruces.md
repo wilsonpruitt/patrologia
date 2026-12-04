@@ -204,3 +204,137 @@ Clean, no crux beyond those listed: ⟦s1⟧–⟦s9⟧, ⟦s11⟧–⟦s38⟧, 
   after the END of that TEI paragraph, *… integrum quarti voluminis spatium reservemus.*, three lines below the plate's position and
   just above *LIBER QUARTUS.* Nothing is lost or reordered across a head; reported for the orchestrator.
 - **The TEI's own comparison table** (1204C, chunk 0006, pipe rows) is Migne's text, not a figure; it stays text (patched above).
+
+## Stint 2 (chunks 0001–0002)
+
+C3b (Opus, 2026-12-03). **Chunk 0001** (the bare head *LIBER SECUNDUS.*, `## BOOK TWO.`, anchor `[1181]` as the Latin) and **chunk 0002
+(Book II, cols 1181D–1196B, ⟦s1⟧–⟦s296⟧, 5,516 Latin words, one printed paragraph ⟦p1⟧)** translated, and every column collated word by
+word at the plate while translating: first printing pp. 598 (foot: Book II's first lines under *LIBER SECUNDUS.*), 599, 600, 601, 602, 603,
+604, 605 (top: Book II's last lines in 1195A–B and 1196A–B, above the rule and *LIBER TERTIUS.*), corners read on every page; second printing
+consulted at every site where the first printing was defective or the TEI differed (pp. 585, 587, 588, 589). §0–§2 kept throughout.
+
+**Apparatus fired in chunks 0001–0002: 0 `[sic:]` · 0 `[var:]` · 0 `[d:]` · 2 `[cj:]` · 0 `[ed:]` · 0 `[nt:]` (no `[cn:]`). One `[n:]`
+carried verbatim (1185A *(ut M. Tullio placet)*, Migne's inline parenthesis, printed so on p600).** No foot note, no figure, no paragraph
+break on any page of the range (the plate indents only *Omnia quidem* at the book's head; Book II = 5,516 words, kept whole).
+
+### Bounds and layout (reported)
+
+- **1181D / 1182D.** Book II opens at the foot of p598 under the rule and *LIBER SECUNDUS.* across both columns: four lines in each
+  column (*Omnia quidem … librorum* | *titulum legerint … hi quoque qui*), no band letter printed beside them. The TEI's `[1181D]` and
+  `[1182D]` match that layout; chunk 0001's bare `[1181]` is the chunker's, kept.
+- **1195B → 1196A.** Book II ends in the TOP band of both columns of p605 (*… de quibus in* | *quaestione dubitatur … divisionem
+  transeamus.*), then the rule and *LIBER TERTIUS.*; Book III fills 1195C–D / 1196C–D below. So the jump from `[1195B]` to `[1196A]` inside
+  ⟦s292⟧ is the plate's layout, not a lost column. Checked at the plate.
+- **Greek.** 1188A ὀνοματικός ὅρος read again at p601 zoomed: acute on -κός as the TEI; kept in Greek script.
+
+### TEI faults found while collating (filed in `data/briefs/7781-PENDING-TEI-PATCHES.md`; English renders the plate; no marker)
+
+1. **1184A ⟦s24⟧ *acquam*.** Both printings *aequam* (first p599 worn ligature, second p585 clean). Rendered "a firmness equal to the syllogism".
+2. **1184A ⟦s26⟧ *habet probabilitatem*.** Both printings print *habet maximam probabilitatem*; the TEI dropped *maximam*. Rendered "has the
+   greatest probability". ⚑ The Latin pane lacks the word until the patch is applied.
+3. **1188B ⟦s110⟧ *sappeditat*.** First printing a worn vowel (neither *u* nor *a* legible), second printing *suppediat* (its own dropped *t*).
+   Not settled; no patch proposed. Rendered "supplies" (the sense on any reading).
+4. **1189C ⟦s138⟧ *nataralia*.** First printing worn vowel; second printing *naturalia* clean (E11: patch toward it). Rendered "natural".
+
+### Markers
+
+- **1189B ⟦s131⟧ `[cj: *notum*; read *totum*, "a whole"]`.** *Eodem modo et in loco quod ubique est, notum est quod alicubi, pars.* BOTH
+  printings print *notum* clean (first p602 zoomed at 300 dpi; second p588), so it is Migne's text, not ours. *notum* is a real word and the
+  faithful English ("what is everywhere is known") breaks the series of ⟦s126⟧–⟦s130⟧ (*semper … totum*, *aliquando … pars*, *simpliciter
+  … totum*, *omnia … totum*, *aliquid … partem*), which the clause's own *pars* closes: what is everywhere is the WHOLE in place. Pattern 18:
+  Migne's word kept, the conjecture beside it. Not `[sic:]`: one letter, and the type is sound in both printings.
+- **1191C–D ⟦s199⟧ `[cj: *abesse*; read *adesse*, "be present"]`.** POLARITY. *Maxima propositio: ubi privatio abesse potest, habitus
+  proprium non est.* Both printings print *abesse* (first p603 left col.; second p589). The argument it closes says the opposite:
+  ⟦s196⟧ *in quibus est habitus, in eisdem etiam poterit esse privatio*, ⟦s197⟧ *veniente caecitate visus abscedit*: sight is not a
+  property because privation CAN COME. As printed the maxim says "where privation can be absent", which licenses nothing. The faithful
+  English stands, the marker carries *adesse*; the blind read should weigh it.
+
+### Sense, as printed (no marker)
+
+- **⟦s1⟧ *quasi dependentia*:** "as it were dangling" (hanging loose from the work, superfluous).
+- **⟦s9⟧ *institutionem in Categoricos … Syllogismos*:** "an instruction in Categorical Syllogisms", not italicised (a description of the
+  work, not a title as printed).
+- **⟦s13⟧ *sequentia … conclusionis*:** "the sequence of the conclusion" (*sequentia* a noun here; kept apart from *consecutio* "sequel").
+- **⟦s22⟧ *non sorte ductum, sed arte principem*:** *sorte ducere* "to draw by lot"; "a prince … not drawn by lot but by art".
+- **⟦s42⟧ *ex syllogismo vires quam maxime fidem capit*:** no conjunction between *vires* and *fidem*; rendered "takes its strength from
+  syllogism, its assurance most of all". Same in both printings (p599 / p585).
+- **⟦s45⟧ `[n: (ut M. Tullio placet)]`:** Migne's inline parenthesis, carried verbatim and untranslated (as 7782's `[n: (ut M. Tullius in
+  Topicis ait)]`).
+- **⟦s66⟧ the anchor `[1186B]`** falls in *esse [1186B] necesse est*; the English sets it inside "must of [1186B] necessity".
+- **⟦s89⟧ *Loci superior differentia, qui locus nihilominus nuncupatur a diffinitione*:** a verbless label, as ⟦s99⟧ and the *Quaestio de …
+  / Maxima propositio … / Locus …* tags throughout (⟦s96⟧, ⟦s111⟧–⟦s116⟧, ⟦s138⟧–⟦s210⟧); kept as labels.
+- **⟦s115⟧ *Quaestio de accidenti locus: …*:** printed with no stop between the two tags (p601, both printings); rendered "A question about the
+  accident; place: …".
+- **⟦s126⟧–⟦s127⟧ *Id enim quod dicimus, semper … Id quod dicimus, aliquando*:** the words *semper*, *aliquando* are the things named;
+  rendered "that which we say, *always*", "*sometimes*", italic as words. ⟦s129⟧ *omnia* "*all*" likewise; ⟦s245⟧ *fuisse* "*was*".
+- **⟦s137⟧ *justitia vero congregatio hominum fecit*:** nominative *justitia* (both printings, p602 / p588) where the sense wants the
+  accusative; English keeps the Latin order, "but justice the gathering of men made", which still reads as the argument requires.
+- **⟦s146⟧ *Dedalum*:** so printed; English "Daedalus".
+- **⟦s174⟧ *ea quae dicit alias gressibile bipes*:** both printings *alias* (p603, p589), where the definition just named is *animal
+  gressibile bipes*. *alias* "otherwise" construes ("which says, otherwise, walking two-footed"), so no marker; possibly *animal*.
+- **⟦s183⟧ *habitudinis comparatio*:** "a comparison of habitude" (*habitudo* kept apart from *relatio* "relation", ⟦s188⟧).
+- **⟦s195⟧ *eos namque qui vident, alios etiam caecos esse contingit*:** both printings *alios*; rendered "of those who see, others also are
+  blind". *alias* "at other times" would give the cleaner sense (the seeing are at other times blind); the printed form construes, no marker.
+- **⟦s209⟧ *oppositorum opposita propria esse oportere*:** "that the properties of opposites must be opposite" (*opposita* predicative).
+- **⟦s246⟧–⟦s247⟧ *principium*:** "beginning" here (the origin of time), not the glossary's "principle", which ⟦s136⟧ *principium motus*
+  "the principle of motion" keeps. Split by sense.
+- **⟦s269⟧ *praeter hanc quidem diffinitionem*:** so printed (p604), though what precedes is a division; "this definition".
+- **⟦s289⟧ *mistos*:** "mixed", Boethius's own second name for the *medii* ("intermediate") places.
+- **⟦s295⟧ *et his jure differre*:** an infinitive with no governing verb; rendered as finite, "and by these they rightly differ".
+
+### Glossary additions (stint 2; later stints keep)
+
+| Latin | English | note |
+|---|---|---|
+| *concedere* | to grant | ⟦s8⟧ *positis et concessis* "posited and granted" |
+| *vires; vis* | strength; force | ⟦s42⟧, ⟦s49⟧ *vires* "strength"; ⟦s61⟧, ⟦s63⟧ *vis* "force" |
+| *supplere; suppeditare; subministrare; ministrare* | to fill up; to supply; to furnish; to minister | ⟦s48⟧–⟦s49⟧; ⟦s110⟧; ⟦s58⟧, ⟦s61⟧, ⟦s63⟧, ⟦s156⟧, ⟦s291⟧; ⟦s177⟧ |
+| *convenire; congruere* | to fit; to suit | ⟦s88⟧ *cui generis diffinitio non convenit* "which the definition of the genus does not fit"; ⟦s115⟧ |
+| *inesse; inhaerere; adhaerere; adhaerescere* | to be in; to inhere; to adhere; to cleave | ⟦s73⟧–⟦s78⟧, ⟦s103⟧, ⟦s270⟧ |
+| *integrum* | the entire | ⟦s109⟧, ⟦s116⟧, ⟦s117⟧ (*totum* stays "whole") |
+| *vox* | utterance | as 7784: ⟦s231⟧ *vocis in proprias significationes*, ⟦s256⟧ |
+| *notitia; cognitio; scientia* | acquaintance; cognition; knowledge | ⟦s28⟧, ⟦s237⟧; ⟦s233⟧; ⟦s71⟧ (7772 *scientia* "knowledge") |
+| *repugnantia; consequentia* | incompatibility; consequence | ⟦s290⟧ (§0 *a repugnantibus* "from incompatibles"; 7772 *consequentia*) |
+| *transumptio / transsumptio* | transumption | both spellings as printed (⟦s157⟧, ⟦s287⟧) |
+| *casus; conjugata; medii (misti)* | case; conjugates; intermediate (mixed) | §0 "from cases" confirmed by ⟦s220⟧ (*casus* = the adverbial inflection) |
+| *habitudo* | habitude | ⟦s183⟧ |
+| *Prioribus Resolutoriis; prioribus analyticis* | the *Prior Resolutories*; the *Prior Analytics* | ⟦s42⟧, ⟦s259⟧; ⟦s236⟧, each as printed |
+| *Decem Praedicamenta* | the Ten *Predicaments* | ⟦s189⟧, as 7784 *Praedicamenta* |
+| *Hortensius* | the *Hortensius* | ⟦s100⟧ |
+| *institutio* | instruction | ⟦s9⟧ |
+| *Quaestio de accidente / proprio / diffinitione / genere* | a question about the accident / property / definition / genus | |
+
+### Plate and printing sites (no marker)
+
+- **1181D ⟦s1⟧–⟦s3⟧** agree with the TEI word for word (p598 foot).
+- **1183C ⟦s17⟧ *connectuntur, ut is*:** the first printing (p599) sets a semicolon after *connectuntur*; the TEI a comma. Punctuation only,
+  no effect on sense; not filed.
+- **1186A ⟦s63⟧ *principalis que*:** so printed with a space (p600); *principalisque*, rendered "and principal".
+- **1186B ⟦s71⟧ *Et id o*** on our scan (a worn *e*): *ideo*, as the TEI.
+- **1188B ⟦s110⟧ *sappeditat*** and **1189C ⟦s138⟧ *nataralia***: see the PENDING entries above.
+
+### Polarity read (own, stint 2)
+
+Read the English of ⟦s1⟧–⟦s296⟧ against the Latin, each negative carried and checked one by one: ⟦s3⟧ *nisi … non possit*; ⟦s24⟧ *etsi non
+aequam*; ⟦s26⟧–⟦s28⟧ *deficit … non procedit … deesse … non potest … nec … nisi*; ⟦s29⟧ *non tamen aut … aut*; ⟦s31⟧–⟦s33⟧ *non omnibus*;
+⟦s37⟧ *ac non universalia*; ⟦s39⟧ *non plures*; ⟦s48⟧ *nihil ulterius … nihil notius … non egeant*; ⟦s53⟧ *non egeat*; ⟦s56⟧–⟦s58⟧ the envious
+syllogism (*non est … non affligitur … non est … non videtur*); ⟦s60⟧ *non venit*; ⟦s71⟧ *non est*; ⟦s73⟧ *Nil … nisi*; ⟦s74⟧–⟦s78⟧ *non inesse …
+nihil … non inest … nec … nec … neque … neque*; ⟦s86⟧ *non est … non est*; ⟦s88⟧, ⟦s89⟧ *non convenit … non est … negat*; ⟦s93⟧ *nullo modo*;
+⟦s95⟧–⟦s98⟧ *nullis … non est … non convenit … non est*; ⟦s100⟧ *non … sed … nemo dubitat … non diffinitio*; ⟦s124⟧ *non est … desunt*;
+⟦s140⟧–⟦s141⟧ *non habere … minime … desit … deest … desit*; ⟦s146⟧ *non potuisse … nullas*; ⟦s152⟧–⟦s155⟧ *vel non possunt vel non solent
+… non poenitebit … non convenit … ne … quidem … non inest … nec*; ⟦s162⟧ *non oportere*; ⟦s164⟧–⟦s166⟧ *non est … non est … non est … nec*;
+⟦s169⟧–⟦s171⟧, ⟦s174⟧, ⟦s176⟧ the *magis / minus* pairs (which member is more, which less, checked against each example); ⟦s178⟧–⟦s179⟧
+*minime … ne … quidem*; ⟦s183⟧ *non … sed*; ⟦s190⟧ *minime … nec … quidem*; ⟦s195⟧–⟦s197⟧ *non … non potest … non esse*; **⟦s199⟧ *abesse*
+(marker above)**; ⟦s207⟧ *nec … non moveri*; ⟦s214⟧ *non inhaeret*; ⟦s215⟧–⟦s216⟧ *incognitum … non invidere*; ⟦s226⟧ *neque … neque … neque*;
+⟦s229⟧ *aut habet … aut non habet*; ⟦s239⟧–⟦s248⟧ the time syllogisms (*nullo modo … aut non … non habet … aut non … non fuit … non fuit … non
+potest … Non est … non fuerit*), each step checked; ⟦s249⟧ *nequit*; ⟦s254⟧ *non in eo permanet*; ⟦s257⟧ *non possunt*; ⟦s258⟧ *vel non adest … vel
+non adesse … aut minime*; ⟦s262⟧–⟦s263⟧ the four healthy/sick syllogisms, each premise and conclusion checked; ⟦s269⟧ *nihil*; ⟦s270⟧ *vel non
+possunt, vel non solent*; ⟦s275⟧ *non potest*; ⟦s277⟧ *non … ut non* (double negative kept); ⟦s285⟧ *nullo modo*; ⟦s286⟧ *nec … potius quam*;
+⟦s293⟧ *neque … eget*; ⟦s295⟧ *non differunt*. Direction checked in ⟦s110⟧–⟦s116⟧ (genus/species, whole/part), ⟦s132⟧–⟦s134⟧ (whole → part,
+part → whole), ⟦s148⟧–⟦s151⟧ (each *et econverso*; ⟦s151⟧'s corruption clause *mala … ipsum quoque bonum* is what the plate prints and is the
+right sense), ⟦s202⟧ and ⟦s204⟧ (father/son, procreator/procreated). Two printed sites read against their neighbours: **⟦s131⟧ *notum*** and
+**⟦s199⟧ *abesse*** (both marked). No defect of ours found in the English.
+
+Clean, no crux beyond those listed: ⟦s2⟧–⟦s8⟧, ⟦s10⟧–⟦s12⟧, ⟦s14⟧–⟦s21⟧, ⟦s23⟧, ⟦s25⟧, ⟦s27⟧–⟦s41⟧, ⟦s43⟧–⟦s44⟧, ⟦s46⟧–⟦s65⟧, ⟦s67⟧–⟦s88⟧,
+⟦s90⟧–⟦s109⟧, ⟦s111⟧–⟦s114⟧, ⟦s116⟧–⟦s125⟧, ⟦s128⟧, ⟦s130⟧, ⟦s132⟧–⟦s136⟧, ⟦s139⟧–⟦s145⟧, ⟦s147⟧–⟦s173⟧, ⟦s175⟧–⟦s182⟧, ⟦s184⟧–⟦s194⟧,
+⟦s196⟧–⟦s198⟧, ⟦s200⟧–⟦s208⟧, ⟦s210⟧–⟦s244⟧, ⟦s248⟧–⟦s268⟧, ⟦s270⟧–⟦s288⟧, ⟦s290⟧–⟦s294⟧, ⟦s296⟧.

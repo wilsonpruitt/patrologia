@@ -1,0 +1,133 @@
+{
+ "_note": "Stint-scoped plate-read record, C3b (stint 2) for 7781 De differentiis topicis, 2026-12-03. MERGE INTO data/plate-reads.json under works.7781 alongside 7781-PLATE-READS-a.json. Corners read FIRST on every page. First printing pp. 598 (foot) and 599-604 and 605 (top band) = chunk 0002 (Book II, cols 1181D-1196B) collated WORD BY WORD against src/latin/7781/0002.md while translating (depth 'full'; p598 and p605 cover only Book II's lines on them). Second printing pages were read at the defect sites only (depth 'site'). RESULT: 4 TEI faults filed in data/briefs/7781-PENDING-TEI-PATCHES.md (1184A acquam, 1184A maximam dropped, 1188B sappeditat [unsettled], 1189C nataralia [E11]); 2 [cj:] fired (1189B notum, 1191C abesse), both printings read at each; 0 [sic:] / [var:]; no foot notes, no figures, no paragraph breaks in the range.",
+ "7781": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 15)/2, corners read on p598 = 1181/1182 ... p605 = 1195/1196",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing, a different setting); PDF page = (column - 13)/2, corners read on p585 = 1183/1184, p587 = 1187/1188, p588 = 1189/1190, p589 = 1191/1192",
+  "reads": [
+   {
+    "page": "p598",
+    "from": "1181D",
+    "to": "1182D",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "1181 / 1182",
+    "found": "Book II's opening lines only (the foot of the page under the rule and 'LIBER SECUNDUS.'; Book I above was collated by stint 1): four lines per column collated word by word against src/latin/7781/0002.md ⟦s1⟧-⟦s3⟧; agrees with the TEI. No band letter printed beside them; no foot note."
+   },
+   {
+    "page": "p599",
+    "from": "1183A",
+    "to": "1184D",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "1183 / 1184",
+    "found": "Both columns collated word by word (chunk 0002 ⟦s3⟧-⟦s42⟧). Agrees with the TEI except: 1184A 'etsi non æquam' (worn ligature, 'a:quam'; TEI 'acquam') and 1184A 'habet maximam probabilitatem' (TEI omits 'maximam'): both confirmed on the second printing p585 and filed in data/briefs/7781-PENDING-TEI-PATCHES.md; 1183C semicolon after 'connectuntur' (TEI comma; not filed). No foot notes, no Greek, no figure, no paragraph break."
+   },
+   {
+    "page": "p600",
+    "from": "1185A",
+    "to": "1186D",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "1185 / 1186",
+    "found": "Both columns collated word by word (⟦s42⟧-⟦s83⟧): agrees with the TEI. 1185A '(ut M. Tullio placet)' printed inline in parentheses (the TEI's [n:]). 1186B worn 'id o' = ideo. No foot notes, no Greek, no figure."
+   },
+   {
+    "page": "p601",
+    "from": "1187A",
+    "to": "1188D",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "1187 / 1188",
+    "found": "Both columns collated word by word (⟦s83⟧-⟦s122⟧): agrees with the TEI except 1188B 'argumenta s?ppeditat', the first vowel a worn sort not legible as u or a (TEI 'sappeditat'; second printing p587 'suppediat'); filed, not settled. 1188A Greek ὀνοματικός ὅρος read zoomed, agrees with the TEI. No foot notes, no figure."
+   },
+   {
+    "page": "p602",
+    "from": "1189A",
+    "to": "1190D",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "1189 / 1190",
+    "found": "Both columns collated word by word (⟦s122⟧-⟦s169⟧): agrees with the TEI except 1189C 'nat?ralia' worn vowel (TEI 'nataralia'; second printing p588 'naturalia': E11, filed). 1189B 'notum est quod alicubi' printed clean (also second printing p588): [cj: *notum*] fired in the English on this read. 1189C 'justitia vero congregatio hominum fecit' as the TEI. 1189D 'Dedalum' as the TEI. No foot notes."
+   },
+   {
+    "page": "p603",
+    "from": "1191A",
+    "to": "1192D",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "1191 / 1192",
+    "found": "Both columns collated word by word (⟦s169⟧-⟦s235⟧): agrees with the TEI. 1191A 'ea quae dicit alias gressibile bipes', 1191C 'alios etiam caecos' and 1191C 'ubi privatio abesse potest' all printed so (also second printing p589); [cj: *abesse*] fired in the English on this read. No foot notes, no figure."
+   },
+   {
+    "page": "p604",
+    "from": "1193A",
+    "to": "1194D",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "1193 / 1194",
+    "found": "Both columns collated word by word (⟦s235⟧-⟦s284⟧): agrees with the TEI. Signatures 'PATROL. LXIV.' (left foot) and '38' (right foot) are printer's marks, not notes. No foot notes, no Greek, no figure."
+   },
+   {
+    "page": "p605",
+    "from": "1195A",
+    "to": "1196B",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "1195 / 1196",
+    "found": "Book II's end only, the top band of both columns (⟦s284⟧-⟦s296⟧), collated word by word: agrees with the TEI. Book II ends 1196B 'transeamus.', then the rule and 'LIBER TERTIUS.' across both columns; Book III (1195C-D / 1196C-D, chunks 0003-0004) read only, for the layout. The TEI's jump [1195B] -> [1196A] inside ⟦s292⟧ is this layout, not a lost column. No foot note in the Book II band."
+   }
+  ],
+  "second_printing_reads": [
+   {
+    "page": "p585",
+    "from": "1183A",
+    "to": "1184D",
+    "depth": "site",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "1183 / 1184",
+    "found": "Second printing: 1184A 'etsi non æquam' and 'habet maximam probabilitatem' read clean (sites of the TEI faults at p599)."
+   },
+   {
+    "page": "p587",
+    "from": "1187A",
+    "to": "1188D",
+    "depth": "site",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "1187 / 1188",
+    "found": "Second printing: 1188B 'argumenta suppediat' (a t dropped) at the site of the first printing's worn 'sappeditat'."
+   },
+   {
+    "page": "p588",
+    "from": "1189A",
+    "to": "1190D",
+    "depth": "site",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "1189 / 1190",
+    "found": "Second printing: 1189B 'notum est quod alicubi' (as the first printing); 1189C 'naturalia' clean (the first printing's vowel worn, TEI 'nataralia'); 1189C 'justitia vero congregatio hominum fecit' as the first printing."
+   },
+   {
+    "page": "p589",
+    "from": "1191A",
+    "to": "1192D",
+    "depth": "site",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "1191 / 1192",
+    "found": "Second printing: 1191A 'alias gressibile bipes', 1191C 'alios etiam cæcos', 1191C 'ubi privatio abesse potest' all as the first printing."
+   }
+  ]
+ }
+}

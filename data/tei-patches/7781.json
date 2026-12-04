@@ -34,6 +34,24 @@
    "find": "vocant partes, sum simplices propositiones,",
    "replace": "vocant partes, sunt simplices propositiones,",
    "why": "Digitization fault: the plate (our scan p595) prints sunt; TEI sum does not construe. Found by C3a after chunking (data/briefs/7781-PENDING-TEI-PATCHES.md); folded in by the orchestrator 2026-12-03, chunk 0000 edited in place (stamps unchanged)."
+  },
+  {
+   "col": "1184A",
+   "find": "etsi non acquam syllogismo",
+   "replace": "etsi non aequam syllogismo",
+   "why": "TEI acquam; both printings aequam (p599 worn ligature; second printing p585 clean). Found by C3b after chunking; folded in by orchestrator 2026-12-03, chunk 0002 edited in place (stamps unchanged)."
+  },
+  {
+   "col": "1184A",
+   "find": "quidem habet probabilitatem, sed interdum",
+   "replace": "quidem habet maximam probabilitatem, sed interdum",
+   "why": "TEI dropped maximam; both printings print habet maximam probabilitatem (p599; second printing p585). Found by C3b after chunking; folded in by orchestrator 2026-12-03, chunk 0002 edited in place (stamps unchanged)."
+  },
+  {
+   "col": "1189C",
+   "find": "nataralia. Locus ab efficientibus",
+   "replace": "naturalia. Locus ab efficientibus",
+   "why": "E11: first printing p602 vowel worn (nat?ralia); second printing p588 naturalia clean. Found by C3b after chunking; folded in by orchestrator 2026-12-03, chunk 0002 edited in place (stamps unchanged)."
   }
  ]
 }
