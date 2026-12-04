@@ -1214,3 +1214,14 @@ Every stamp in 0022–0024 not named in a crux above construed as printed withou
   an affirmative in English and contradicts *non igitur respirat paries* (crux 33).
 
 - **Wilson 2026-12-04:** doubled negatives stay literal (convention kept); 726A, where the English reads as an affirmative, marked `[cj: *neque*; read *quare b in c nullo est*, "wherefore *b* is in no *c*"]`.
+
+- **Wilson 2026-12-04: printed reversals take `[cj:]`.**
+  - 0006 ⟦p1⟧ ⟦s11⟧ (725D): `[cj: *propter quid, non amplius*; read *propter quid non. Amplius*, "but not the wherefore. Further"]` (the plate's comma puts the negation on *amplius*; ⟦s3⟧ and *etenim in his … non propter quid* refute it).
+  - 0006 ⟦p1⟧ ⟦s16⟧ (726A): already marked `[cj: *neque*; …]` (above); not touched.
+  - 0009 ⟦p1⟧ ⟦s14⟧ (731B): `[cj: *inconvertibilibus*; read *in convertibilibus*, "with convertibles"]` (the same sentence: *in aeque praedicabilibus*, *omnia ad omnia sic similiter*).
+  - 0021 ⟦p1⟧ ⟦s4⟧ (755A): `[cj: *at non vero et alii*; read *at vero et alii*, "but also in another"]` (the sentence's own examples: *sed et non trinitati*, *et in plus est … quinario inest*).
+  - 0020 ⟦p1⟧ ⟦s2⟧ (753C) *factum esse posterius*: not marked: the printed Latin is not reversed; *neque enim … erit tempore, quare …* carries the negation over the *quare* clause ("it will not be, in any time, such that …"). The English's comma ("will it be, wherefore, …") makes the clause read as a positive assertion against ⟦s3⟧: an English construal for Wilson, not a `[cj:]`.
+  - 0015 ⟦p3⟧ ⟦s2⟧ (744B): our defect, already fixed (above); no marker.
+  - Doubled negatives (cruces 13, 33, 39, 40, 42 etc.: 722C, 727B, 749C, 756D, 760D): not marked under the convention kept above; Latin reinforcing negatives, not printed reversals.
+- **Wilson 2026-12-04:** 749C (0017 ⟦s17⟧) and 756D (0021 ⟦s31⟧), doubled negatives that read as affirmatives in English, marked as 726A.
+- **Orchestrator 2026-12-04, OUR defect fixed:** 753C (0020 ⟦s2⟧) *neque enim … erit tempore, quare …*: the negation governs the *quare* clause; "will it be, wherefore, since …" read as a positive claim against ⟦s3⟧. Now "will it be so that, since …".

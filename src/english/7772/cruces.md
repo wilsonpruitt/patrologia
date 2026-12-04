@@ -570,3 +570,9 @@ is not an evil") are rendered with the negation where the Latin sets its scope. 
   negative. Recorded as a site, not as ours.
 
 - **Wilson 2026-12-04:** 1032B *negando non esse* kept literal and marked `[cj: *non esse*; read *esse*, "that it is"]`.
+
+- **Wilson 2026-12-04: printed reversals take `[cj:]`.**
+  - 0007 ⟦p3⟧ ⟦s7⟧ (1024A): `[cj: *juste*; read *injuste*, "unjustly"]` (an element of anger, beside "to be shameless about everything").
+  - 0009 ⟦p1⟧ ⟦s5⟧ (1026C): `[cj: *non certa*; read *non incerta*, "would not be uncertain"]` (⟦s4⟧: undivided, "it is uncertain whether he has been refuted").
+  - 0010 ⟦s81⟧ (1032B): already marked `[cj: *non esse*; read *esse*, "that it is"]` (above); not touched.
+  - 0005 ⟦s4⟧ (1020A) *apparens est secundum rem*: not marked: not a reversal ("apparent according to the thing" = only seeming to accord with the subject, whence "fallacious and unjust"); stint 2's reading stands.
