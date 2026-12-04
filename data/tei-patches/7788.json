@@ -200,6 +200,24 @@
    "find": "tali demonstratur exemplo; si sit",
    "replace": "tali demonstratur exemplo: si sit",
    "why": "Punctuation: colon in both printings (C5e). Folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0868B",
+   "find": "<item>Si cum est <hi>a,</hi> est <hi>b,</hi> sit <hi>c,</hi> est <hi>d.</hi> </item>",
+   "replace": "<item>Si cum est <hi>a,</hi> est <hi>b,</hi> cum sit <hi>c,</hi> est <hi>d.</hi> </item>",
+   "why": "TEI dropped cum; both printings (third copy p440, second printing p429) cum sit c (C5f). Folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0872A",
+   "find": "hoc igitur superius positatarum",
+   "replace": "hoc igitur superius positarum",
+   "why": "E11: first printing posita-|tarum doubles a syllable; second printing p431 positarum (C5f). Folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0874A",
+   "find": " non est <hi>d,</hi> cum igitur non sit <hi>a,</hi> est <hi>b;</hi> vel ita,",
+   "replace": " non est <hi>d,</hi> cum igitur non sit <hi>a,</hi> est <hi>c;</hi> vel ita,",
+   "why": "The TEI's b is not on the plate: first printing (third copy p443) a filled x-height letter, no ascender; second printing p432 c. The English carries [cj: *c*; read *b*] (C5f). Folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
   }
  ]
 }

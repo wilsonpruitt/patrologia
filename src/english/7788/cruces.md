@@ -621,3 +621,131 @@ proposition: the five list lines of 0008 against the plate one by one; 0009 s6 a
 failed assumptions), s29–s40 (second), s41–s54 (third), s55–s67 (fourth), s71–s78 (fifth), s79–s83 (sixth), s84–s90 (seventh),
 s91–s96 (eighth: the `[cj:]` at s91; every other step valid), s97–s100. Every *ne … quidem* / *neque … neque* / *nihil necessarium*
 rendered as a negation of necessity, never of being. Apart from the two `[cj:]` sites, no polarity reversal found.
+
+## Stint 6 (chunks 0010–0011)
+
+C5f, Opus, 2026-12-04. Translated chunk 0010 (the eight-line list of the third figure's equimodal propositions, 867C–D; 867D–868B,
+`⟦p10⟧ ⟦s1⟧`–`⟦s7⟧`; the sixteen-line list of propositions from two hypotheticals, 868B–C) and chunk 0011 (868C–874B, `⟦s1⟧`–`⟦s98⟧`,
+the sixteen propositions' terms and their forty syllogisms, ending *cum propriis proposuimus exemplis.* above the full-width list that
+is chunk 0012). **Our scan lacks these columns**: collated word by word on the **third copy (first printing) p440 (867/868, from the
+867C list), p441 (869/870), p442 (871/872), p443 (873/874, the top half to 874B *exemplis.*; the list and the bottom half are chunk
+0012's, read only for the layout question below)**, corners read on each (867/868, 869/870, 871/872, 873/874), so page = (col + 13)/2
+holds through 874. **Second printing** read at every site below: **p429 (printed 967/968, = 867/868), p430 (869/870), p431 (871/872),
+p432 (873/874)**. §0–§2 and Stints 2–5 kept unchanged.
+
+**Apparatus fired in 0010–0011: 0 `[sic:]` · 0 `[var:]` · 0 `[d:]` · 6 `[cj:]` · 0 `[ed:]` · 0 `[nt:]`.** No notes, no figures, no
+Greek on these pages (a checked zero). Band letters: the first printing sets ONE set of letters in the gutter, serving both columns
+at that height; every TEI anchor in this range stands at its letter (867D beside list line 5 of 0010; 868A–D, 869A–D, 870A–D,
+871A–D, 872A–D, 873A, 873B, 874A, 874B).
+
+### ⚠ 873/874: the TEI's repeated `[0873B]` (and `[0874B]`) — MARKS repeat, the Latin does NOT
+Read at the plate on both printings (third copy p443; second printing p432, the same layout). The page is set in three tiers:
+(1) two columns at the head, col. 873 *duodecima, si cum non sit a* … *atqui cum non sit* (873A, 873B) and col. 874 *c, non est d,
+cum igitur* … *cum propriis propo-|suimus exemplis.* (874A, 874B); (2) the sixteen-line list set FULL WIDTH across both columns;
+(3) two columns again, col. 873 *Ac de his quidem qui per connexionem* (indented) … and col. 874 *in contrariis medietate
+carentibus* …. The text runs straight on: tier 1 left → tier 1 right → the list → tier 3 left → tier 3 right. **No word is
+printed twice; 0011's tail and 0012's head do not overlap.** The gutter carries A and B in tier 1 only (B beside 873 *hoc modo : si
+cum non est a* and 874 *ut in propositione fuerant collocatae*) and C, D in tier 3 (first printing: C beside *ficta sint*, D beside
+*faciet syllogismum*; second printing: C beside *Ac de his*). **No second B is printed** at *Ac de his* or at *in contrariis*: the
+TEI's second `<pb n="0873B"/>` (line 2780) and second `<pb n="0874B"/>` (line 2806), and the bare `<pb n="0873"/>` before the list
+(line 2761), are the digitizer's way of resuming each column below the full-width block. The Latin of 0011 was translated exactly
+as it stands; nothing filed (anchors are the orchestrator's: hard rule 1).
+
+### Glossary additions (keep)
+
+| Latin | English | Notes |
+|---|---|---|
+| *praeter; sine; cum; simul esse* | apart from; without; with; to be at the same time | the term relations of 868D–871D: *a praeter c esse non possit* "*a* cannot be apart from *c*" |
+| *astruere* | to establish | 868A, opposite *destruere* "to destroy" (§0) |
+| *continuo* | straightway | 868D (*protinus* stays "forthwith", stint 5) |
+| *copulare; connectere; texere / contexere; conjugatus* | to couple; to connect; to weave / to weave together; conjugated | stint 3 kept |
+| *medicus, medicina; artifex, artificium; aeger, aegritudo; sanus, sanitas* | physician, medicine; craftsman, craft; sick, sickness; healthy, health | the terms of 868D–874B |
+| *rationale / rationabile; irrationale / irrationabile* | rational; irrational | both forms are printed (871A–C) and English has one word for each pair; recorded, not distinguished |
+| *invitale; inanimatum; niger / nigrum; albus / album* | lifeless; inanimate; black; white | §1 |
+| *differentiae propositionum* | the differences of the propositions | 868B |
+| *hoc pacto* | on this agreement | 870A |
+| *desiderare* | to desire | 869D |
+| *per exempla currentes* | running through the examples | 867D |
+| *proferre; collocare* | to bring forth; to place | 874A–B |
+
+### Plate and printing sites (PENDING patches: `data/briefs/7788-PENDING-TEI-PATCHES.md`; the English renders the plate)
+
+- **868B (0010 list line 1, `⟦p11⟧`) TEI *Si cum est a, est b, sit c, est d.* → plate *cum sit c*.** First printing (third copy p440,
+  600 dpi) *Si cum est a, est b, cum sit c, est d.*; second printing p429 the same. The TEI dropped *cum*; digitization fault. English
+  "when *c* is".
+- **872A (0011 s57) *superius positatarum propositionum*: E11, NO `[sic:]`.** First printing (p442): *posita-|tarum*, the syllable
+  *ta* set twice across the line break; second printing p431: *posi-|tarum*, clean. A printing difference, not Migne's text: under E11
+  the TEI is filed toward *positarum* and the English reads "set out above", no marker.
+- **874A (0011 s90, the third syllogism of the fifteenth) TEI *cum igitur non sit a, est b;* → plate *est c;*.** First printing (p443,
+  600 dpi): an x-height italic letter with a filled bowl and NO ascender, not *b* (every italic *b* on the page has its ascender);
+  stint 1 flagged it as damaged. Second printing p432: ***c***, clean (*cum igitur non sit, a, est c ;*). The plate prints *c*; the
+  TEI's *b* is the digitizer's. Filed toward *c*; the English renders *c* with a `[cj:]` (below), since the syllogism requires *b*.
+- **Read and kept (= TEI):** 873A–B (s86) *Atqui cum non sit a, non est b, cum sit c, est d* without *igitur* in BOTH printings
+  (p443; p432): rendered without "therefore", no marker (nothing false is asserted). 873B (s88) *est d, cum igitur*: the first
+  printing's mark is a point or a comma (p443, 600 dpi), the second printing a comma (p432), = TEI. 873A (s87) *quarta-decima*
+  hyphenated in the first printing, *quarta decima* in the second, = TEI. 867D *agnosce:e* (worn *r*), 868A *pos:erior*, 868B
+  *proposi:ione* (worn sorts, first printing), all = TEI. 868D *animatum est, ani-|mal est* (both printings): see sense sites.
+- **The second printing's own resettings in this range (= TEI not affected):** 868B list line 5 *est non b*; 868C list line 12 (*Si
+  cum non sit a, est b, cum non sit c, non est d.*) DROPPED (15 lines); 870D *et b sine b* (first printing *sine d*); 872C (s76) *cum
+  igitur sit c, est b* (first printing *sit a*); 874A *non sit, a,*.
+
+### `[cj:]` fired (both printings read)
+
+- **870C–D (0011 s40) *ita enim si cum a sit negatum, b sequatur, cum a negabitur, d esse necesse est*. `[cj: *a*; read *c*]` on the
+  second *a*.** First printing p441 (600 dpi) *cum a nega-|bitur*, an italic *a*; second printing p430 the same. The eleventh
+  proposition is *si cum non est a, est b, cum non sit c, est d*: the second condition denies *c*, which s41 says in its own terms
+  (*cum negabitur esse invitale*, and *c* is *invitale*). With *a* the clause denies again the term already denied. "when *a* [cj: *a*;
+  read *c*, "*c*"] shall be denied".
+- **871A (0011 s43) *Si tamen inanimatum homo sit, et sit album*. `[cj: *homo*; read *non*]`.** Both printings *homo sit* (p442;
+  p431). The twelfth proposition is *si cum non sit a, est b, cum non sit c, non est d* with *a* inanimate; its instance is "if the
+  inanimate is NOT, and it is white, when it is not lifeless, it will not be black", as every other proposition's closing example runs
+  (s22, s26, s31, s35, s49). "the inanimate is a man" is a real phrase that misleads. "If however the inanimate is a man [cj: *homo*;
+  read *non*, "is not"]".
+- **872B–C (0011 s71) the sixth: *vel ita, atqui cum sit c, non est d. Cum igitur sit a, est b*. `[cj: *non est d*; read *est d*]`.**
+  Both printings (p442; p431). The sixth is *si cum est a, non est b, cum sit c, non est d*; the destroying syllogism assumes the
+  opposite of the second condition (*cum sit c, est d*) and concludes the opposite of the first (*cum sit a, est b*), as every other
+  proposition's second syllogism does (s60, s63, s65, s67, s79, s81, s83, s84, s88, s92). As printed it assumes the consequent itself.
+- **872C (0011 s76) the eighth: *atqui cum sit a, non est b, cum igitur non sit c, est d*. `[cj: *est d*; read *non est d*]`.** Both
+  printings (p442; p431). The eighth is *si cum est a, non est b, cum non sit c, non est d*; positing its first condition must yield
+  its second as proposed. A swapped conclusion, as stints 3–5.
+- **873B (0011 s90) the fifteenth, second syllogism: *atqui cum non sit a, est b, cum igitur non sit c, est d*. `[cj: *est d*; read
+  *non est d*]`.** Both printings (p443; p432). The fifteenth is *si cum non est a, non est b, cum non sit c, est d*; its four
+  collections run in pairs (as the fifth's, s69, and the seventh's, s74): the reversed first condition yields the reversed second
+  (*cum non sit c, non est d*). As printed it yields the same conclusion as the first syllogism.
+- **874A (0011 s90) the fifteenth, third syllogism: *cum igitur non sit a, est c* (plate). `[cj: *c*; read *b*]`.** See the plate site
+  above: both printings print a letter that is not *b* (second printing *c*). The conclusion of a destroying syllogism is about *b*
+  (*atqui cum non sit c, non est d, cum igitur non sit a, est b*), as the fourth syllogism of the same sentence shows (*… non est b*).
+  "therefore when *a* is not, *c* [cj: *c*; read *b*, "*b*"] is".
+
+### Sense sites rendered literally (no marker)
+
+- **868D (0011 s4) *Neque enim idcirco quod animatum est, ani-|mal est, quia qui homo est, animal est*** = both printings (p440; p429).
+  The example of s3 is *cum sit animatum, corpus est*, so the point wants *quod animatum est, corpus est* ("it is not because a man is
+  an animal that the animate is a body"); the printed *animal* may be an anticipation of the next clause. Not a polarity reversal, and
+  the sentence's point (condition does not follow condition) stands either way, so no `[cj:]`: "For neither is what is animate an
+  animal on this account, because he who is a man is an animal".
+- **869A–B (0011 s13) *homo vero praeter animatum nigrum aut cum albo esse non possit*** = both printings: the second relation (black
+  with white) is run into the first with *aut*. Rendered with the printed order: "but a man could not be apart from the animate, black or
+  with white".
+- **869B (0011 s14), 870A (s23), 871C (s50): the term relations as printed** do not always state the one the proposition needs (s14
+  *c vero vel cum a vel cum d esse non possit*, where *b → d* is wanted; s23 *b etiam cum c*; s50 *a quidem si non sit, c non esse
+  necesse sit*); the examples carry the needed relations. Rendered as printed.
+- **870D (0011 s40) *quocirca ne invitale quidem artifex*** has no verb: "wherefore not even the lifeless a craftsman".
+- **871D (0011 s55) *non quo aliter inesse termini esse non possint*** (two infinitives): "not because otherwise the terms could not be
+  in, to be".
+- **873A (0011 s84) and 872D (s77)** each carry two printed sentences under one stamp (*non est d, atqui* with a comma in the plate;
+  *syllogismi. [0872D] Nunc*); both kept under their single stamp, as §1 did for s98.
+- **0011 s1 *in omnibus a terminus*:** the first *a* is set roman on the plate (p440), = TEI; kept roman ("the term a"), as stint 3
+  kept 854D's roman *b*.
+- **0010 s5 *Sive autem prima denegetur*:** "is denied utterly" (§0 *denegare*).
+- **0011 s95 *ita ut in prima propositione est posita*:** "as it is posited in the first proposition", as printed.
+
+### Polarity read (own, stint 6)
+
+Every negation in 0010–0011 checked against the Latin after drafting, and every syllogism checked for validity against its own
+proposition: the eight list lines of 0010 (867C–D) and the sixteen (868B–C) against the plate one by one; 0010 s4–s5; 0011 s7–s54
+(each proposition's *esse / non esse / praeter / cum / sine* and each closing example: the `[cj:]` at s40 and s43); s59–s93, the
+forty conclusions one by one (for each proposition (A→B)→(C→D): the positing syllogism (A→B) ⊢ (C→D), the destroying syllogism
+(C→¬D) ⊢ (A→¬B), and for the fifth, seventh, thirteenth and fifteenth also (A→¬B) ⊢ (C→¬D) and (C→D) ⊢ (A→B) in their
+reversed forms): the `[cj:]` at s71, s76 and the two at s90 were found so; every other step valid; s94–s97 (16 + 16 + 8 = 40).
+Apart from the six `[cj:]` sites, no polarity reversal found.

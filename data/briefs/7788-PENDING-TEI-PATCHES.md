@@ -73,3 +73,22 @@ lines 3–5 (= both printings); 865B *inanimatnm* on the first printing (turned 
 (first printing = TEI; second printing a colon).
 
 ✅ 2026-12-04 orchestrator: stint-5 entries folded in (864A inaequimodas with the pb kept, 864A primo, 867C colon).
+
+## Stint 6 (C5f, 2026-12-04; chunks 0010–0011)
+
+Finds are given EXACTLY as they stand in `sources/pl/tei/7788.xml` (each checked to occur ONCE; no find contains a `<pb …/>`; a
+leading or trailing space is part of the find where shown).
+
+| col. | sentence | TEI (find) | patch to (replace) | evidence | kind |
+|---|---|---|---|---|---|
+| 0868B | 0010 `⟦p11⟧` (list line 1) | `<item>Si cum est <hi>a,</hi> est <hi>b,</hi> sit <hi>c,</hi> est <hi>d.</hi> </item>` (TEI line 2418) | `<item>Si cum est <hi>a,</hi> est <hi>b,</hi> cum sit <hi>c,</hi> est <hi>d.</hi> </item>` | first printing (third copy p440, 600 dpi) *Si cum est a, est b, cum sit c, est d.*; second printing p429 the same | digitization fault (*cum* dropped) |
+| 0872A | 0011 s57 | `hoc igitur superius positatarum` (TEI line 2656) | `hoc igitur superius positarum` | first printing (third copy p442) *posita-\|tarum*, syllable doubled across the line break; second printing p431 *posi-\|tarum* clean | E11, toward the construing printing |
+| 0874A | 0011 s90 | ` non est <hi>d,</hi> cum igitur non sit <hi>a,</hi> est <hi>b;</hi> vel ita,` (TEI line 2739, leading space included) | ` non est <hi>d,</hi> cum igitur non sit <hi>a,</hi> est <hi>c;</hi> vel ita,` | first printing (third copy p443, 600 dpi): an x-height italic letter, filled, no ascender (not *b*); second printing p432 *est c ;* clean | digitization fault (the TEI's *b* is not on the plate; the English carries `[cj: *c*; read *b*]`) |
+
+Not filed (kept as the TEI has it): 873A–B (s86) the first syllogism of the thirteenth without *igitur* (both printings); 873B (s88)
+*est d, cum* (first printing point or comma, second printing comma = TEI); 873A *quarta decima* (first printing hyphenated). The five
+`[cj:]` sites other than 874A (870D *a*, 871A *homo*, 872C s71 *non est d*, 872C s76 *est d*, 873B s90 *est d*) are Migne's in both
+printings and stay. **The repeated `0873B` / `0874B` anchors and the bare `0873`** (TEI lines 2733/2780, 2755/2806, 2761): only the
+marks repeat, the Latin does not (crux, "Stint 6"); no patch proposed.
+
+✅ 2026-12-04 orchestrator: stint-6 entries folded in. The repeated 0873/0873B/0874B anchors are the digitizer resuming columns below the full-width list (plate tiers): left as they are.

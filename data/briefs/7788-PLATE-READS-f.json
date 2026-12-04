@@ -1,0 +1,100 @@
+{
+ "_note": "Stint-scoped plate-read record, C5f (stint 6) for 7788, 2026-12-04, chunks 0010-0011 (cols 867C-874B). MERGE INTO data/plate-reads.json under works.7788 alongside -a .. -e. Our scan lacks cols 867-878; these columns were collated on the THIRD COPY (first printing). Corners read FIRST on every page. 'full' = collated word by word against the TEI; 'read' = the listed sites only. Result: zero notes, zero figures, zero Greek; 3 PENDING TEI patches (868B list line 1 'cum sit c', 872A positarum (E11), 874A 'est c'); fired 6 [cj:] (870D s40 a, 871A s43 homo, 872C s71 non est d, 872C s76 est d, 873B s90 est d, 874A s90 c), all read on both printings; no [sic:], [var:] or [d:]. 873/874: the TEI's repeated 0873B/0874B anchors repeat MARKS only; the Latin does not overlap.",
+ "7788": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf: cols 867-878 absent; not used this stint.",
+  "third_witness": "raw/scans/pl064-w3/pl64-w3.pdf (THIRD COPY, first printing): page = (col + 13)/2 confirmed at the corners, p440 = 867/868, p441 = 869/870, p442 = 871/872, p443 = 873/874.",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing): page = (col - 9)/2; corners read p429 printed '967 / 968' (misprint; text = 867/868), p430 = 869/870, p431 = 871/872, p432 = 873/874.",
+  "reads": [
+   {
+    "page": "p440",
+    "copy": "third copy (first printing)",
+    "from": "0867",
+    "to": "0868",
+    "depth": "full",
+    "corners_read": "867 / 868",
+    "found": "Collated word by word from the 867C list (chunk 0010) to the foot of 868D: = TEI except 868B list line 1 'Si cum est a, est b, cum sit c, est d.' where the TEI drops 'cum' (PENDING). Worn sorts 'agnosce:e', 'pos:erior', 'proposi:ione' (= TEI). Gutter letters serve both columns: 867D beside list line 5, 868C beside list line 12, 868D beside 'mal est' (the TEI's anchors). No notes, no figure, no Greek.",
+    "date": "2026-12-04",
+    "corners_checked": true
+   },
+   {
+    "page": "p441",
+    "copy": "third copy (first printing)",
+    "from": "0869",
+    "to": "0870",
+    "depth": "full",
+    "corners_read": "869 / 870",
+    "found": "Collated word by word, 869A-870D: = TEI. 870C-D s40 'cum a nega-|bitur' printed (600 dpi; [cj:] read c). 869A-B s13 'praeter animatum nigrum aut cum albo' printed (sense crux). Band letters at the TEI's anchors. No notes, no figure, no Greek.",
+    "date": "2026-12-04",
+    "corners_checked": true
+   },
+   {
+    "page": "p442",
+    "copy": "third copy (first printing)",
+    "from": "0871",
+    "to": "0872",
+    "depth": "full",
+    "corners_read": "871 / 872",
+    "found": "Collated word by word, 871A-872D: = TEI. 871A s43 'Si tamen inanimatum homo sit' printed ([cj:]); 872A s57 'posita-|tarum' (syllable doubled at the line break; second printing clean, E11 PENDING); 872C s71 'atqui cum sit c, non est d. Cum igitur sit a, est b' and s76 'cum igitur non sit c, est d' printed ([cj:] each). Band letters at the TEI's anchors. No notes, no figure, no Greek.",
+    "date": "2026-12-04",
+    "corners_checked": true
+   },
+   {
+    "page": "p443",
+    "copy": "third copy (first printing)",
+    "from": "0873",
+    "to": "0874",
+    "depth": "full",
+    "corners_read": "873 / 874",
+    "found": "Top tier collated word by word (873A-B 'duodecima' to 'atqui cum non sit'; 874A-B 'c, non est d' to 'proposuimus exemplis.'): = TEI except 874A 'est [x-height letter, filled, no ascender]' where the TEI has b (second printing c; PENDING). 873B s90 'cum igitur non sit c, est d' (second syllogism) printed ([cj:]). 873A-B s86 no 'igitur' (= TEI); 'quarta-decima' hyphenated. Layout: two columns / full-width list of sixteen lines / two columns; gutter A, B in the top tier only, C, D in the bottom tier; no second B printed at 'Ac de his' or 'in contrariis'. The list and the bottom tier are chunk 0012's (read for layout only, not collated). No notes, no figure, no Greek.",
+    "date": "2026-12-04",
+    "corners_checked": true
+   },
+   {
+    "page": "p429",
+    "copy": "second printing",
+    "from": "0867",
+    "to": "0868",
+    "depth": "read",
+    "corners_read": "967 / 968 (misprinted; text = 867/868)",
+    "found": "Sites: 868B list (line 1 'cum sit c', = first printing; own resettings: line 5 'est non b', line 12 dropped, 15 lines); 868D 'animatum est, ani-|mal est' (= first printing).",
+    "date": "2026-12-04",
+    "corners_checked": true
+   },
+   {
+    "page": "p430",
+    "copy": "second printing",
+    "from": "0870",
+    "to": "0870",
+    "depth": "read",
+    "corners_read": "869 / 870",
+    "found": "Site: 870D s40 'cum a nega-|bitur' (= first printing). Own resetting: 'et b sine b' (first printing 'sine d').",
+    "date": "2026-12-04",
+    "corners_checked": true
+   },
+   {
+    "page": "p431",
+    "copy": "second printing",
+    "from": "0871",
+    "to": "0872",
+    "depth": "read",
+    "corners_read": "871 / 872",
+    "found": "Sites: 871A s43 'inanimatum homo sit' (= first printing); 872A 'posi-|tarum' (clean; first printing 'posita-|tarum'); 872C s71 'sit c, non est d. Cum igitur sit a, est b' and s76 'cum igitur non sit c, est d' (= first printing). Own resetting: s76 'cum igitur sit c, est b' (first printing 'sit a').",
+    "date": "2026-12-04",
+    "corners_checked": true
+   },
+   {
+    "page": "p432",
+    "copy": "second printing",
+    "from": "0873",
+    "to": "0874",
+    "depth": "read",
+    "corners_read": "873 / 874",
+    "found": "Sites: 873A-B s86 no 'igitur' (= first printing); 873B s88 'est d,cum igitur' (comma, = TEI); s90 'cum igitur non sit c, est d' (= first printing); 874A 'cum igitur non sit, a, est c ;' (c clean). Same three-tier layout as the first printing; C beside 'Ac de his'.",
+    "date": "2026-12-04",
+    "corners_checked": true
+   }
+  ]
+ }
+}
