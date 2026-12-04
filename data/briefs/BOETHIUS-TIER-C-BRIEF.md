@@ -12,10 +12,14 @@ glossary). Exceptions and additions are written here.
 | C2 | 7772 | Interpretatio Elenchorum sophisticorum | 64.1007C–1040D | 13,753 | 4 | **(col + 15)/2**: p509 = 1003/1004, p525 = 1035/1036 → pp. 511–528 |
 | C3 | 7781 | De differentiis topicis | 64.1173B–1216D | 17,434 | 5 | **(col + 15)/2**: p592 = 1169/1170, p613 = 1211/1212 → pp. 594–615 |
 | C4 | 7773 | Interpretatio Posteriorum analyticorum | 64.711C–762B | 22,461 | 7 | **(col + 11)/2**: p361 = 711/712, p386 = 761/762 → pp. 361–386 |
-| C5 | 7788 | De syllogismo hypothetico | 64.831B–876C | 22,755 | 7 | **(col + 11)/2**: p421 = 831/832, p443 = 875/876 → pp. 421–443 (C1 begins at 875D on p443) |
+| C5 | 7788 | De syllogismo hypothetico | 64.831B–876C | 22,755 | 7 | **(col + 11)/2**: p421 = 831/832, p443 = 875/876 → pp. 421–(≈)432 in our scan, then cols 859–876C from the THIRD COPY (see below) |
 | C6 | 7789 | Dialogi in Porphyrium (In Isagogen ed. prima) | 64.9A–70D | 25,849 | 8 | **DRIFTS**: p10 = 11/12 (col + 9)/2, p40 = 73/74 (col + 7)/2 → ≈ pp. 9–39; find the break |
 | C7 | 7787 | De syllogismo categorico | 64.761C–832A | 27,044 | 8 | **(col + 11)/2**: p386 = 761/762 (C4 ends above it), p421 = 831/832 → pp. 386–421 |
 
+⛔ **OUR SCAN LACKS COLS 859–878** (found by C1 stint 1, 2026-12-03): `pl064.pdf` p443 = 855/856, p444 = 857/858, p445 = 879/880.
+The orchestrator's p443 = 875/876 above was a misread. **C5's last columns (859–876C) are not in our scan**: use the THIRD COPY
+`raw/scans/pl064-w3/pl64-w3.pdf` (archive.org `PatrologiaLatina`, a Google scan of the FIRST printing; page = (col + 13)/2 at
+875–878: calibrate at the corners for 859 onward). The second printing clips the left margin of col 877 on its p434.
 Scan `raw/scans/pl064/pl064.pdf`; second printing `raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf` (page = (col − 9)/2 at 875,
 (col − 13)/2 at 1217–1338: calibrate at the corners for your range before use). **Read the printed corners of every page anyway.**
 E11 as in C1. Scratch `/private/tmp/claude-501/s/926854119007/scratchpad/c<N>-<stint>/`.

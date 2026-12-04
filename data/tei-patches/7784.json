@@ -1,0 +1,12 @@
+{
+ "note": "Corrections to the Corpus Corporum TEI for 7784 (De divisione, PL 64.875D-892A), applied by chunk-work.mjs BEFORE the transform. Read at the plate in stint 1 (C1a, 2026-12-03). ⚠ OUR SCAN raw/scans/pl064/pl064.pdf (archive.org patrologiaecurs16goog) LACKS THE LEAVES FOR COLS 859-878: its p443 = cols 855/856 and p444 = 857/858 (corners read), then p445 = 879/880, so the brief's p443 = 875/876 does not hold; from p445 on, PDF page = (column + 11)/2 (p445 = 879/880 ... p451 = 891/892, corners read on every page). Cols 875D-878D were therefore read on a THIRD copy downloaded this stint to scratch only (archive.org item PatrologiaLatina, file 'Patrologia Latina Vol. 64.pdf', a Google scan of the FIRST printing, same type and setting as our scan; PDF page = (column + 13)/2, p444 = 875/876, p445 = 877/878, corners read) and on the second printing raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (PDF page = (column - 9)/2, p433 = 875/876, p435 = 879/880, p436 = 881/882, corners read; its p434 clips the left margin of col 877). PARAGRAPH BREAKS: NONE. Both printings set the whole work (875D-892A) as ONE run-on paragraph: no indented first line and no short last line anywhere after the opening line (every column read by eye and by a line-geometry scan, first printing pp. 445-451 + the third copy's pp. 444-445, second printing pp. 433-441), so no paragraph patch is written; the TEI's single <p> is faithful to Migne's layout. GREEK: the two Greek words (878A ἀμφιβολίαν, 885B τομεῖς) agree with the first printing at 600 dpi; no Greek patch. The entry below is E11 (translation-style.md E11 as extended to PL 64): a printing difference, patched toward the printing whose reading construes. See src/english/7784/cruces.md.",
+ "patches": [
+  {
+   "col": "0880D",
+   "find": "quadam extrinsecus debiliate",
+   "replace": "quadam extrinsecus debilitate",
+   "why": "E11: TEI 'debiliate' (a non-word) follows the FIRST printing, which sets 'debili-' at the foot of 880D and '.ate turbati' at the head of 881A with the t of -tate missing (our scan p446 and the third copy's p447, both at 600 dpi: a blot before 'ate', no t). The SECOND printing (raw/scans/pl064-w2 p435 foot 'debili-', p436 head 'tate turbati', 600 dpi) prints 'debilitate' clean. Patched toward the construing printing; no marker.",
+   "work": "De divisione (PL 64)"
+  }
+ ]
+}

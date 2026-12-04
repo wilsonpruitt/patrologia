@@ -1,0 +1,48 @@
+{
+  "workIdno": 2791,
+  "textIdno": 7784,
+  "title": "De divisione",
+  "authors": [
+    "Boetius"
+  ],
+  "series": "pl",
+  "volume": 64,
+  "colFirst": "0875D",
+  "colLast": "0892A",
+  "sourceWords": 6229,
+  "sourceNotes": 0,
+  "sourcePbMarks": 60,
+  "chunkCount": 1,
+  "chunks": [
+    {
+      "workIdno": 2791,
+      "textIdno": 7784,
+      "work": "De divisione",
+      "authors": [
+        "Boetius"
+      ],
+      "series": "pl",
+      "volume": 64,
+      "chunk": 0,
+      "chunkCount": 1,
+      "colContext": "0875D",
+      "colFirst": "0875D",
+      "colLast": "0892A",
+      "heads": [
+        "De divisione"
+      ],
+      "words": 6230,
+      "noteCount": 0,
+      "incipit": "Quam magnos studiosis afferat fructus scientia dividendi, quamque"
+    }
+  ],
+  "plateNotes": {
+    "source": "data/plate-notes/7784.tsv",
+    "rows": 0,
+    "injected": 0,
+    "trimmedAnchor": 0,
+    "headAnchored": 0,
+    "skipped": 0,
+    "sequenceOk": true
+  }
+}

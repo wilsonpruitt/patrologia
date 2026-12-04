@@ -1674,6 +1674,18 @@
    "result": "Checked zero: no foot-of-page apparatus of any layer (numbered, asterisk or letter) on any of the eight pages, and no raised key in the text. The one foot note on p619 ('* Deest sine in cod.') stands ABOVE the rule that closes the preceding work and belongs to it (7790, Distinctio locorum rhetoricorum, already recovered in data/plate-notes/7790.tsv). data/plate-notes/7783.tsv is header-only by design (injector dry-run: 0 notes, 0 injected, 0 skipped)."
   },
   {
+   "idno": "7784",
+   "series": "pl",
+   "volume": 64,
+   "tier": 3,
+   "coverage": "full",
+   "notes_recovered": 0,
+   "notes_placed": 0,
+   "columns": "875D-892A (whole work)",
+   "method": "Every plate page of the work read in full, 2026-12-03, by the C1a stint (stint 1 of 2), corners read FIRST on every page, 300 dpi, 600 dpi zooms, full page width, plus a line-geometry scan of every column for indents and short lines. Our scan raw/scans/pl064/pl064.pdf (archive.org patrologiaecurs16goog) LACKS the leaves for cols 859-878 (p443 = 855/856, p444 = 857/858, p445 = 879/880, all corners read), so cols 875D-878D were read on a third copy of the FIRST printing downloaded to scratch only (archive.org item PatrologiaLatina, 'Patrologia Latina Vol. 64.pdf', PDF page = (column + 13)/2: p444 = 875/876, p445 = 877/878) and on the second printing raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (PDF page = (column - 9)/2: p433 = 875/876, p434 = [877]/878 with the left margin clipped). Cols 879-892A read on our scan pp. 445-451, PDF page = (column + 11)/2 (p445 = 879/880, p446 = 881/882, p447 = 883/884, p448 = 885/[886, right corner not printed], p449 = 887/888, p450 = 889/890, p451 = 891/892); second printing pp. 435-441 checked by line geometry and at variant sites.",
+   "result": "Checked zero: no foot-of-page apparatus of any layer (numbered, asterisk or letter) on any of the nine pages, and no raised key in the text. The work begins under its title at the foot of 875/876 (875D/876D) and ends at 891A/892A on p451 above the rule that opens Liber de diffinitione (7782). data/plate-notes/7784.tsv is header-only by design (injector dry-run: 0 notes, 0 injected, 0 skipped). No paragraph break anywhere in the work on either printing (one run-on paragraph, one chunk of 6,230 words); no figure, diagram or table."
+  },
+  {
    "idno": "7782",
    "series": "pl",
    "volume": 64,
