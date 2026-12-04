@@ -64,6 +64,18 @@
    "find": "Si Calum",
    "replace": "Si Caium",
    "why": "TEI Calum; both printings Caium (p607; second printing). Found by C3c after chunking; folded in by orchestrator 2026-12-03, chunk 0004 edited in place (stamps unchanged)."
+  },
+  {
+   "col": "1208C",
+   "find": "inest, ei dem inerunt",
+   "replace": "inest, eisdem inerunt",
+   "why": "E11: first printing p611 sort uninked; second printing p597 eisdem. Found by C3d; folded in by orchestrator 2026-12-03, chunk 0007 edited in place (stamps unchanged)."
+  },
+  {
+   "col": "1210D",
+   "find": "impermistasibimet\n<pb n=\"1211A\"/>\nvariantur",
+   "replace": "impermistae\n<pb n=\"1211A\"/>\nsibimet variantur",
+   "why": "TEI fused impermistae + sibimet and set the 1211A anchor one word late; both printings end col. 1210 with impermistae and open 1211 with sibimet (p613; second printing p599). Found by C3d; folded in by orchestrator 2026-12-03, chunk 0007 edited in place (stamps unchanged)."
   }
  ]
 }

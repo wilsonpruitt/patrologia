@@ -1,0 +1,121 @@
+{
+ "_note": "Stint-scoped plate-read record, C3d (stint 4, the last) for 7781 De differentiis topicis, 2026-12-03. MERGE INTO data/plate-reads.json under works.7781 alongside 7781-PLATE-READS-a.json, -b.json and -c.json. Corners read FIRST on every page. First printing pp. 610 (below the rule) to 615 (above the rule) = chunk 0007 (Book IV, cols 1205C-1216D), collated WORD BY WORD while translating (depth 'full'). Second printing pp. 597-601 read at the sites (depth 'site'). RESULT: 2 TEI faults filed in data/briefs/7781-PENDING-TEI-PATCHES.md (1208C ei dem; 1210D/1211A impermistasibimet with the anchor one word late); 3 [cj:] fired (1211A constitutionis, 1211B sine, 1216A exeat), both printings read at each; 0 [sic:] / [var:] / [d:]; the two asterisk-layer foot notes (1214C *, 1214D **) rendered as translated [nt:]; no new foot notes, no figures, no paragraph break in the range.",
+ "7781": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 15)/2, corners read on p610 = 1205/1206 ... p615 = 1215/1216",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing, a different setting); PDF page = (column - 13)/2, corners read on p597 = 1207/1208 ... p601 = 1215/1216",
+  "reads": [
+   {
+    "page": "p610",
+    "from": "1205C",
+    "to": "1206D",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "1205 / 1206",
+    "found": "Book IV below the rule and 'LIBER QUARTUS.' (the upper half, Book III and table f04, was collated by stint 3): both columns collated word by word against src/latin/7781/0007.md ⟦s1⟧-⟦s17⟧. Agrees with the TEI. Band letters: C at 'Si quis operis' / 'pothesim trahit', D at 'Circumstantiae' / 'subjecta est', as the TEI's [1205C] [1205D] [1206C] [1206D]. No foot note, no Greek, no figure, no paragraph break."
+   },
+   {
+    "page": "p611",
+    "from": "1207A",
+    "to": "1208D",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "1207 / 1208",
+    "found": "Both columns collated word by word (⟦s17⟧-⟦s62⟧). Agrees with the TEI except 1208C 'ei dem inerunt': the plate prints a blank where the s should be (a sort that did not ink); second printing p597 'eisdem' clean: filed in data/briefs/7781-PENDING-TEI-PATCHES.md. Worn sorts read as the TEI: 1207B 'faeultas' = facultas; 1208D 'e sdem inerit' = eisdem. 1207A 'de generis artis', 1207D 'utilem finem ceperunt', 1208A 'memoratio' (and 1208B 'memoria'), 1208B 'adhibentur … informatur' printed so. Band letters as the TEI. No foot note, no figure, no paragraph break."
+   },
+   {
+    "page": "p612",
+    "from": "1209A",
+    "to": "1210D",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "1209 / 1210",
+    "found": "Both columns collated word by word (⟦s62⟧-⟦s109⟧). Agrees with the TEI. 1209A 'ordinamur', 1209B 'finis vel inscriptio', 1210A 'incessitur', 1210B 'propter meliorem utilioremve' printed so; 1210B Migne's inline 'rectae [F. recte]' printed (his apparatus, Pattern 19). The right column ends 'causae tamen impermistae' (col. 1210 ends here; see p613). Band letters as the TEI. No foot note, no figure, no paragraph break."
+   },
+   {
+    "page": "p613",
+    "from": "1211A",
+    "to": "1212D",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "1211 / 1212",
+    "found": "Both columns collated word by word (⟦s109⟧-⟦s150⟧). Col. 1211 opens 'sibimet variantur': the TEI's 'impermistasibimet [1211A] variantur' fuses the two words across the page break and sets the anchor one word late (both printings: p612/p613, p598/p599): filed in the PENDING file. 1211A 'Sunt autem constitutionis partes' printed so (second printing p599 the same, zoomed): [cj: *constitutionis*] fired. 1211B 'partim conjectura, partim sine, partim qualitate' printed clean (zoomed at 500 dpi; second printing p599 the same): [cj: *sine*] fired. 1211D 'Sed illata materia infert' printed so. Band letters as the TEI. No foot note, no figure, no paragraph break."
+   },
+   {
+    "page": "p614",
+    "from": "1213A",
+    "to": "1214D",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "1213 / 1214",
+    "found": "Both columns collated word by word (⟦s150⟧-⟦s178⟧): agrees with the TEI. Worn sorts read as the TEI: 1213B 'p rs' = pars; 1214A 'adiuncta' (i for j), '!lae' = Hae; 1214D 'en m' = enim. 1214B 'disperatum' printed so. Foot notes, both asterisk-layer, read again: '*' after 'negotio' (1214C) and '**' after 'non relinquit' (1214D), texts as data/plate-notes/7781.tsv (our copy 'EX R VELATIONE', 'in..'); both rendered as translated [nt:] in the English. No figure, no paragraph break."
+   },
+   {
+    "page": "p615",
+    "from": "1215A",
+    "to": "1216D",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "1215 / 1216",
+    "found": "Both columns collated word by word (⟦s178⟧-⟦s207⟧) down to 'expeditum est.' (1216D) and the rule; the heading 'DE BOETII OPUSCULIS DUOBUS INEDITIS / ET DE (a) COMMENTARIO AD NONNULLA BOETII CARMINA.', its two lines of text and its note (a) belong to the NEXT piece, not ours. Agrees with the TEI. 1216A 'ut semper exeat rhetor dialecticis locis' printed clean (second printing p601 the same): [cj: *exeat*] fired. 1216A 'persumet' printed (second printing p601 the same): crux only. 1216C 'genus species non relinquit' printed so. Band letters as the TEI. No foot note of ours, no figure, no paragraph break."
+   },
+   {
+    "page": "p597",
+    "from": "1207A",
+    "to": "1208D",
+    "depth": "site",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "1207 / 1208",
+    "found": "Second printing, whole page viewed; zoomed at 1208C-D: 'inest,eisdem inerunt' and 'eisdem inerit' clean (first printing's 'ei dem' is a dropped sort; TEI fault filed)."
+   },
+   {
+    "page": "p598",
+    "from": "1209A",
+    "to": "1210D",
+    "depth": "site",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "1209 / 1210",
+    "found": "Second printing, whole page viewed: 'ordinamur', 'rectae [F.recte]', and the column ends 'causae tamen impermistae', as the first printing."
+   },
+   {
+    "page": "p599",
+    "from": "1211A",
+    "to": "1212D",
+    "depth": "site",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "1211 / 1212",
+    "found": "Second printing, whole page viewed; zoomed at 1211A-B: col. 1211 opens 'sibimet variantur'; 'Sunt autem constitutionis partes' and 'partim conjectura, partim sine, partim qualitate' as the first printing."
+   },
+   {
+    "page": "p600",
+    "from": "1213A",
+    "to": "1214D",
+    "depth": "site",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "1213 / 1214",
+    "found": "Second printing, whole page viewed: the two asterisk-layer foot notes as recorded by stint 1 ('EX REVELATIONE' clean; '** Sensus esse videtur: nequi i. ip. in red., quod enim ipsis in. red. inest rerum subs., etc.'). No new site."
+   },
+   {
+    "page": "p601",
+    "from": "1215A",
+    "to": "1216D",
+    "depth": "site",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "1215 / 1216",
+    "found": "Second printing, whole page viewed; zoomed at 1216A: 'ut semper exeat rhetor' and 'argumenta persumet' as the first printing."
+   }
+  ]
+ }
+}

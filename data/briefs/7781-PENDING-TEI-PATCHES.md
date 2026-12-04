@@ -86,3 +86,31 @@ First printing = our scan `raw/scans/pl064/pl064.pdf` (page = (col + 15)/2); sec
 
 
 ✅ 2026-12-03 orchestrator: stint-3 entries 1199A Tune, 1199B Caium folded in (chunk 0004 edited in place).
+
+## Stint 4 (C3d, 2026-12-03): Book IV, chunk 0007 (cols 1205C–1216D). Open entries; the English renders the plate in each case, no marker.
+
+First printing = our scan p611 = 1207/1208, p612 = 1209/1210, p613 = 1211/1212 (corners read); second printing p597 = 1207/1208, p598 =
+1209/1210, p599 = 1211/1212 (corners read).
+
+### 1208C, chunk 0007 ⟦s51⟧: *ei dem* → *eisdem* (E11)
+
+- TEI (line 2309): `suis speciebus inest, ei dem inerunt. Nec potius`
+- Plate: first printing p611 right col. prints `inest, ei dem inerunt` with a blank where the *s* should be (a sort that did not ink;
+  the same column has `e sdem inerit` at 1208D, which the TEI reads correctly as *eisdem*); second printing p597 right col. prints
+  `inest,eisdem inerunt` clean (zoomed). The construing reading is printed in the second printing; E11 patches toward it.
+- Proposed: `{"col": "1208C", "find": "inest, ei dem inerunt", "replace": "inest, eisdem inerunt", "why": "first printing p611 a blank sort (ei dem); second printing p597 eisdem clean"}` (unique, line 2309).
+- English: "they will be in the same".
+
+### 1210D/1211A, chunk 0007 ⟦s109⟧: *impermistasibimet* → *impermistae* / *sibimet*, and the column anchor one word early
+
+- TEI (lines 2459–2461): `causae tamen impermistasibimet` / `<pb n="1211A"/>` / `variantur:`
+- Plate: BOTH printings end col. 1210 with `causæ tamen impermistæ` (first printing p612, last line of the right column; second printing
+  p598, same) and open col. 1211 with `sibimet variantur` (first printing p613, first line of the left column; second printing p599).
+  The TEI has fused the two words across the page break (*æ* lost) and set the `<pb/>` after *sibimet* instead of before it.
+- Proposed: `{"col": "1210D", "find": "causae tamen impermistasibimet\n<pb n=\"1211A\"/>\nvariantur:", "replace": "causae tamen impermistae\n<pb n=\"1211A\"/>\nsibimet variantur:"}`
+  (check the line breaks at lines 2459–2461 of `sources/pl/tei/7781.xml`). ⚑ Moves a column anchor by one word: chunk 0007's
+  `[1211A]` would then fall before *sibimet*; the English sets `[1211A]` after "unmixed with one another," (= after *sibimet*, as the
+  chunk now has it) and would move with it.
+- English renders the plate: "the cases nevertheless, unmixed with one another, [1211A] vary".
+
+✅ 2026-12-03 orchestrator: stint-4 entries 1208C eisdem and 1210D/1211A impermistae | sibimet (anchor moved) folded in, chunk 0007 edited in place.

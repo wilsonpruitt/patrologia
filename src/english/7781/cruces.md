@@ -484,3 +484,161 @@ Clean, no crux beyond those listed: 0003; 0004 ⟦s1⟧–⟦s6⟧, ⟦s8⟧–�
 ⟦s60⟧–⟦s66⟧, ⟦s68⟧, ⟦s70⟧, ⟦s72⟧–⟦s74⟧, ⟦s76⟧–⟦s79⟧, ⟦s81⟧–⟦s87⟧, ⟦s89⟧–⟦s102⟧, ⟦s104⟧–⟦s118⟧, ⟦s120⟧–⟦s141⟧, ⟦s143⟧–⟦s145⟧,
 ⟦s147⟧–⟦s149⟧, ⟦s151⟧, ⟦s153⟧–⟦s154⟧; 0005 all; 0006 ⟦p1⟧, ⟦p2⟧ ⟦s1⟧–⟦s6⟧, ⟦s8⟧–⟦s13⟧, ⟦s15⟧–⟦s20⟧, ⟦s22⟧–⟦s23⟧, ⟦s26⟧, ⟦s28⟧,
 ⟦p3⟧–⟦p18⟧, ⟦p22⟧ ⟦s1⟧–⟦s4⟧, ⟦s6⟧–⟦s17⟧, ⟦s19⟧–⟦s28⟧, ⟦s30⟧, ⟦p23⟧–⟦p24⟧.
+
+## Stint 4 (chunk 0007)
+
+C3d (Opus, 2026-12-03). **Chunk 0007 (Book IV, cols 1205C–1216D, ⟦s1⟧–⟦s207⟧, 4,414 Latin words, one printed paragraph ⟦p1⟧)** translated,
+and every column collated word by word at the plate while translating: first printing pp. 610 (below the rule and *LIBER QUARTUS.*), 611,
+612, 613, 614, 615 (to *expeditum est.* above the rule), corners read on every page; second printing pp. 597–601 at every site (whole page
+viewed on each). §0–§2 and stints 2–3 kept throughout.
+
+**Apparatus fired in chunk 0007: 0 `[sic:]` · 0 `[var:]` · 0 `[d:]` · 3 `[cj:]` · 0 `[ed:]` · 2 `[nt:]` (opposite the two asterisk-layer
+`[cn:]`, 1214C `*` and 1214D `**`).** No other foot note, no figure, no paragraph break on any page of the range (the plate indents only
+*Si quis operis* under the head); Book IV = 4,414 words, kept whole.
+
+### Bounds and layout (reported)
+
+- **1205C / 1206C.** Book IV opens on p610 under the rule and *LIBER QUARTUS.* across both columns, in bands C and D of each column, as the
+  TEI's `[1205C] [1205D] [1206C] [1206D]`; the jump 1205D → 1206C inside ⟦s8⟧ is the plate's layout. Checked at the plate.
+- **1216D.** The work ends *expeditum est.* on p615, above the double rule; *DE BOETII OPUSCULIS DUOBUS INEDITIS* and its note (a) are the
+  next piece.
+- **Band letters** checked on every page against the chunk's anchors: all agree (the one misplaced anchor is the TEI fault at 1211A below).
+
+### The asterisk-layer notes (both read at the plate, p614, and on the second printing, p600)
+
+- **1214C ⟦s175⟧ `*`** after *ex adjunctis negotio*: rendered `[nt: This passage is taken up again below, at col. 1224, …]`. *Hic locus*
+  is "this passage" (a place in the book; the topical "place" of §0 is not meant). Migne's capitals and italics are kept as he sets
+  them: the Latin words of col. 1224 stay in Latin (they are a reading, and the capitals mark where they differ from our *ex relatione …
+  sed ex adjunctis*), followed by an English rendering in quotation marks. The key itself is not carried into the English (Pattern 19).
+- **1214D ⟦s176⟧ `**`** after *non relinquit*: rendered `[nt: The sense appears to be: *neque i. ip. in. reb., …*, etc., that is, "nor is it in
+  the things themselves, for what is in the things themselves … the substance of the things", etc.]`. Migne's abbreviated reading is kept
+  as he prints it; the English after it expands only what the abbreviations plainly stand for (*ip.* *ipsis*, *reb.* *rebus*, *subs.*
+  *substantiam*); the ellipsis stands for his *etc.*'s *non relinquit*, not supplied. This note is Migne's own witness to the crux at
+  ⟦s176⟧ below.
+
+### Markers
+
+- **1211A ⟦s112⟧ `[cj: *constitutionis*; read *constitutiones*, "the constitutions"]`.** *Sunt autem constitutionis partes causae generalis
+  hoc modo.* BOTH printings *constitutionis* (p613; p599 zoomed). The sentence it opens and ⟦s113⟧ that closes it (*Sunt igitur partes ut
+  species constitutiones causae generalis*) both want the nominative plural; the genitive singular leaves *partes* with two genitives and no
+  sense. Faithful English kept ("the parts of the constitution are of the general case"), the conjecture beside it.
+- **1211B ⟦s112⟧ `[cj: *sine*; read *fine*, "by definition"]`.** *partim conjectura, partim sine, partim qualitate, partim translatione causae
+  omnes tenentur.* BOTH printings *sine* clean, a round *s* (p613 at 500 dpi; p599 zoomed). The four are the four constitutions (conjectural,
+  definitive, general quality, translation: ⟦s74⟧–⟦s76⟧, and ⟦s70⟧ *finis vel inscriptio*), each in the ablative; *sine* "without" governs
+  nothing. As printed: "partly without".
+- **1216A ⟦s192⟧ `[cj: *exeat*; read *egeat*, "needs"]`.** POLARITY. *Itaque fit ut semper exeat rhetor dialecticis locis, dialecticus suis
+  possit esse contentus.* BOTH printings *exeat* clean (p615; p601 zoomed). The sentence contrasts the rhetor with the dialectician who
+  "can be content with his own", and ⟦s193⟧–⟦s194⟧ give the reason (the rhetor's arguments *must be confirmed* by the dialectical places;
+  the dialectician *non eget* "does not need" the rhetorical): the rhetor always NEEDS them. As printed, "goes out from the dialectical
+  places", which can be read as "leaves" them, the opposite. Faithful English kept, the marker carries *egeat*; the blind read should weigh it.
+
+### TEI faults found while collating (filed in `data/briefs/7781-PENDING-TEI-PATCHES.md`; English renders the plate; no marker)
+
+1. **1208C ⟦s51⟧ *ei dem*.** First printing p611 a blank sort (the *s* did not ink); second printing p597 *eisdem* clean (E11). Rendered "they
+   will be in the same". (1208D *e sdem inerit* on our copy is a worn *i*; the TEI already reads *eisdem*.)
+2. **1210D/1211A ⟦s109⟧ *impermistasibimet [1211A] variantur*.** Both printings end col. 1210 with *impermistae* and begin col. 1211 with
+   *sibimet variantur*: the TEI fused the words across the page break and set the anchor one word late. Rendered "the cases nevertheless,
+   unmixed with one another, [1211A] vary" (the anchor where the chunk has it, after *sibimet*; it moves with the patch).
+
+### Sense, as printed (no marker)
+
+- **⟦s16⟧ *haec … illa* twice:** in *in usibus* *haec* is dialectic (interrogation, syllogisms) and *illa* rhetoric; in *in fine* *haec
+  persuadere judici* is rhetoric and *illa … ab adversario extorquere* dialectic. Both printed so; "the one … the other" keeps the reversal
+  without choosing.
+- **⟦s23⟧ *de generis artis*:** genitive *generis* (both printings) after *de*; "of the genus of the art" serves either way.
+- **⟦s41⟧ *omnium vero quae constituta sunt in civili quaestione, honestum vel utilem finem ceperunt*:** two verbs and one relative, printed
+  so; rendered with the asyndeton kept ("which are constituted …, have taken"). The deliberative takes *honestum vel utilem*, the
+  demonstrative *honesti tantum bonive*: as printed.
+- **⟦s44⟧ *memoratio*, ⟦s47⟧ ⟦s117⟧ *memoria*:** "remembrance", "memory", kept apart as printed.
+- **⟦s47⟧ *adhibentur, quae … informatur*:** singular *informatur* after plural *negotiis*; "which is informed" as printed (the treating).
+- **⟦s56⟧ *eisdem inerit*:** singular; "it will be in the same" as printed.
+- **⟦s62⟧ *Neque enim si … finis non est consecutus*:** the double negative kept: "it is not so that … the end has not been attained", then
+  *sed is … consequitur* "but that end … is attained". Direction checked: the end contiguous to the office (speaking well) is attained;
+  the one outside (persuading) often is not.
+- **⟦s64⟧ *ordinamur*:** both printings (p612, p598); the deponent form rendered "we set in order".
+- **⟦s70⟧ *finis vel inscriptio*:** the name of the definitional state; "definition or inscription" (*finis* here = the definition, split
+  by sense from ⟦s60⟧ ⟦s119⟧ *finis* "end"). This is also why ⟦s112⟧'s *fine* reads "by definition".
+- **⟦s71⟧ *verum rhetorici*:** "but to the rhetorical [work]", the genitive matched to *nostri operis*; *rhetoricus* "the rhetorician" is
+  the other reading. Rendered "it belongs not to our work but to the rhetorical to show".
+- **⟦s88⟧ ⟦s149⟧ *casus*:** "chance" (the excusing cause; *casum ut exsul* "chance, as an exile"), split by sense from §0's grammatical
+  *casus* "case". **⟦s90⟧ ⟦s91⟧ *causa removetur*:** "the cause" (the responsibility), as §0's split.
+- **⟦s99⟧ *rectae [F. recte] partis*:** Migne's inline conjecture, carried as printed, `[ *F.* recte]`, untranslated (as 9004's *[Forte,
+  priusquam]*); "a right part" renders *rectae*. Pattern 19: his, not ours.
+- **⟦s100⟧ *designans*:** a participle with no expressed subject (Cicero); "designating" kept.
+- **⟦s101⟧, ⟦s107⟧:** printed with points, not question marks; the English keeps them as statements.
+- **⟦s125⟧ *Sed illata materia infert secum instrumentum suum*:** read as an ablative absolute, "the matter being brought in, it brings in
+  with it its instrument" (the faculty brings the instrument, ⟦s48⟧); the nominative reading ("the matter brought in brings its
+  instrument") gives the matter an instrument, which ⟦s48⟧ does not.
+- **⟦s156⟧ *Nam cum … alias in gestione negotii*:** a *cum* clause with no main verb, printed so with a point; rendered as a fragment.
+- **⟦s157⟧ *prolationis*:** "of the expression" (kept apart from *vox* "utterance").
+- **⟦s170⟧ *siquidem ad se continens referatur*:** *se* taken as the circumstance (the subject *Hae*); "if indeed what contains be referred to
+  it". The singular *referatur* against plural *Hae*, as printed.
+- **⟦s173⟧ *disperatum*:** both printings; "disparate". *ad aliquid* "towards something" (the category, kept literal).
+- **⟦s176⟧ *neque in ipsis inest rebus quae rerum substantiam non relinquit*:** singular *relinquit* after plural *rebus* (both printings);
+  rendered with the singular kept, "neither is in the very things which does not leave the substance of the things". Migne's own `**`
+  note (above) proposes the sense; per Pattern 19 the English renders the printed text and the note says the rest.
+- **⟦s193⟧ *persumet*:** both printings (p615; p601); not a classical form (*per-* + *sumet*); rendered "will take up". No marker (the sense
+  is not in doubt).
+- **⟦s196⟧ *ab eo genere, quod illic genus est de quo agitur*:** "from that genus which is there the genus of what is at issue".
+- **⟦s202⟧ *quoniam genus species non relinquit*:** POLARITY. Singular verb; either "the genus does not leave the species" or "the species does
+  not leave the genus". The argument (where the genus is absent the species must be absent) needs the second, and the Latin allows it
+  (*species* nominative singular, *genus* accusative); rendered "the species does not leave the genus".
+- **Second person** (Pattern 17): ⟦s31⟧ *accipias* "thou take"; ⟦s86⟧–⟦s87⟧ *depreceris, purges, deprecaris, attuleris, purgas*; ⟦s121⟧
+  *invenies, queas*.
+
+### Glossary additions (stint 4)
+
+| Latin | English | note |
+|---|---|---|
+| *rhetorica; dialectica; rhetor; dialecticus* | rhetoric; dialectic; rhetor; dialectician | *orator* stays "orator" (⟦s45⟧, ⟦s59⟧); *rhetorum … libri* "books … by rhetors" |
+| *interrogatio; responsio* | interrogation; response | ⟦s9⟧, ⟦s15⟧, ⟦s49⟧ |
+| *perpetua / continua / intercisa oratio* | unbroken / continuous / broken speech | ⟦s10⟧, ⟦s16⟧; ⟦s50⟧ |
+| *disceptare* | to arbitrate (of the judge, ⟦s13⟧); to debate (⟦s16⟧) | split by sense from §0 "to debate" |
+| *sententia* | sentence (a verdict, ⟦s14⟧–⟦s15⟧, ⟦s177⟧); meaning (⟦s66⟧, ⟦s68⟧) | split by sense |
+| *judiciale, demonstrativum, deliberativum* | judicial, demonstrative, deliberative | the three species / genera of cases |
+| *civilis quaestio* | civil question | |
+| *inventio, dispositio, elocutio, memoria / memoratio, pronuntiatio* | discovery, disposition, elocution, memory / remembrance, delivery | *inventio* as §0 |
+| *prooemium, exordium, narratio, partitio, confirmatio, reprehensio, peroratio* | proem, exordium, narration, partition, confirmation, reprehension, peroration | *reprehendere* "to reprehend" |
+| *opus; opera; officium; actor; effector* | work; labour; office; agent; effector | ⟦s54⟧, ⟦s126⟧, ⟦s59⟧, ⟦s119⟧ |
+| *constitutio conjecturalis, diffinitiva, generalis qualitas, juridicialis, negotialis, absoluta, assumptiva* | conjectural, definitive constitution, general quality, juridicial, negotial, absolute, assumptive | ⟦s74⟧–⟦s83⟧ |
+| *scriptum et voluntas; leges contrariae; ambiguitas; ratiocinatio; finis vel inscriptio; translatio* | the written and the will; contrary law; ambiguity; reasoning; definition or inscription; translation | |
+| *crimen; facinus; conceditur, removetur, refertur, comparatur; remotio* | charge; crime; is granted, removed, referred, compared; removal | ⟦s84⟧–⟦s95⟧ |
+| *deprecari; purgare; venia* | to entreat; to purge (oneself); pardon | |
+| *persona; attributa personae; attributa negotio; continentia cum ipso negotio; gestio negotii; adjuncta negotio; consecutio* | person; attributes of the person; things attributed to the business; continuous with the business itself; the doing of the business; adjoined to the business; sequel | §0 for *negotium, gestio, consecutio* |
+| *nomen, natura, victus, fortuna, studium, casus, affectio, habitus, consilium, facta, orationes* | name, nature, way of life, fortune, pursuit, chance, affection, habit, counsel, deeds, speeches | ⟦s149⟧ |
+| *tempus, occasio, locus, modus, facultas* | time, occasion, place, mode, faculty | ⟦s153⟧–⟦s166⟧ |
+| *summa facti; ante factum; dum fit; post factum* | the sum of the deed; before the deed; while it is done; after the deed | ⟦s151⟧ |
+| *ambitus; contractio* | compass; contraction | ⟦s190⟧–⟦s191⟧ |
+| *luxuries; ebrietas* | luxury; drunkenness | ⟦s197⟧–⟦s200⟧ |
+
+### Plate and printing sites (no marker)
+
+- Worn sorts on our copy, read as the TEI: 1207B *faeultas*, 1208D *e sdem*, 1213B *p rs*, 1214A *!lae*, 1214D *en m*. 1214A *adiuncta*
+  (i for j) as *adjuncta*.
+
+### Polarity read (own, stint 4)
+
+Read the English of ⟦s1⟧–⟦s207⟧ against the Latin, every negative carried and checked one by one: ⟦s1⟧ *non id … tantum*; ⟦s7⟧ *non
+principaliter, sed*; ⟦s19⟧ *non facile … vix … nedum*; ⟦s20⟧ *nihil*; ⟦s21⟧ *nihil de communi*; ⟦s39⟧ *non potest … quam si*; ⟦s40⟧
+*Absentibus … absens*; ⟦s45⟧ *si … defuerit … imperfecta*; ⟦s48⟧ *partim minime*; ⟦s49⟧ *quae non est in civilibus*; ⟦s52⟧ *Nec potius …
+quam*; ⟦s57⟧ *nisi … nihil agit*; ⟦s58⟧ *nisi … frustra*; ⟦s62⟧ *Neque … non est consecutus … saepe non consequitur, neque tamen … vacuavit*
+(above); ⟦s69⟧ *aliud non scriptum*; ⟦s70⟧ *non facile … nisi*; ⟦s71⟧ *non est nostri operis, verum … non rudibus*; ⟦s85⟧ *nulla … sed*;
+⟦s87⟧ *nihil … non possit, neque tamen*; ⟦s93⟧ *quod non fecerimus*; ⟦s99⟧ *non possunt … multo minus*; ⟦s104⟧ *non sunt igitur … nulla
+species*; ⟦s105⟧ *Nec … nullum*; ⟦s108⟧ *Neque … non sit principalis, sed*; ⟦s110⟧ *neque … neque*; ⟦s111⟧ *non generaliter, sed*; ⟦s112⟧
+*nec alius … non esset … non ejus … sed* (and *sine*, marked); ⟦s113⟧ *non ejus*; ⟦s127⟧ *non poterunt, nisi*; ⟦s136⟧ *nisi omnino*; ⟦s137⟧
+*neque … ullum … non poterit*; ⟦s138⟧ *Nec … si … non exstet*; ⟦s139⟧ *non possunt*; ⟦s141⟧ *nequeunt*; ⟦s143⟧ *non in eo … sed in eo*; ⟦s146⟧
+*Nisi … si desunt … non stabit*; ⟦s152⟧ *non sunt ea facta*; ⟦s158⟧ *non est ita*; ⟦s161⟧ *non sunt facta, sed*; ⟦s162⟧ *Nullus … nullo modo*;
+⟦s163⟧–⟦s165⟧ which can be without which (the circumstances of the doing without the deed: yes; the deed without them: no), checked
+against ⟦s166⟧; ⟦s164⟧ *etiamsi nemo*; ⟦s166⟧ *non poterit*; ⟦s174⟧ *non possint … non relinquunt … non adhaerent … sed*; ⟦s175⟧ *non ex …
+sed ex* four times; ⟦s176⟧ *neque … non relinquit … neque … sed* (crux above); ⟦s177⟧ *non de re, sed*; ⟦s191⟧ *non modo … verum
+etiam*; **⟦s192⟧ *exeat* (marked)**; ⟦s194⟧ *non eget, nisi*; ⟦s196⟧ *nec a natura … sed*; ⟦s197⟧ *non fuisse … nulla*; ⟦s198⟧ *nulla … nec*;
+⟦s200⟧ *non fuit … non potuit*; **⟦s202⟧ *non relinquit*** (direction above); ⟦s206⟧ *non eo modo … sed*. Direction checked in ⟦s16⟧ (which
+faculty does what, both *haec / illa* pairs), ⟦s36⟧–⟦s38⟧ ⟦s41⟧ (which end makes which genus), ⟦s80⟧–⟦s83⟧ (past → juridicial; present or
+future → negotial), ⟦s89⟧–⟦s95⟧ (the four ways of meeting a charge), ⟦s167⟧ ⟦s182⟧–⟦s187⟧ (each rhetorical class to its dialectical class,
+Themistius's and Cicero's), ⟦s170⟧–⟦s171⟧, ⟦s190⟧–⟦s194⟧ (which places are wider, who needs whom), ⟦s203⟧–⟦s205⟧ (dialectic from the quality,
+rhetoric from the thing). Three printed sites read against their context and marked (⟦s112⟧ *constitutionis*, *sine*; ⟦s192⟧ *exeat*);
+⟦s176⟧, ⟦s202⟧ noted. No defect of ours found in the English.
+
+Clean, no crux beyond those listed: ⟦s2⟧–⟦s15⟧, ⟦s17⟧–⟦s22⟧, ⟦s24⟧–⟦s40⟧, ⟦s42⟧–⟦s43⟧, ⟦s45⟧–⟦s46⟧, ⟦s48⟧–⟦s50⟧, ⟦s52⟧–⟦s55⟧, ⟦s57⟧–⟦s61⟧,
+⟦s63⟧, ⟦s65⟧–⟦s69⟧, ⟦s72⟧–⟦s87⟧, ⟦s89⟧, ⟦s92⟧–⟦s98⟧, ⟦s102⟧–⟦s106⟧, ⟦s108⟧, ⟦s110⟧–⟦s111⟧, ⟦s113⟧–⟦s124⟧, ⟦s126⟧–⟦s148⟧, ⟦s150⟧–⟦s155⟧,
+⟦s158⟧–⟦s169⟧, ⟦s171⟧–⟦s172⟧, ⟦s174⟧–⟦s175⟧, ⟦s177⟧–⟦s191⟧, ⟦s194⟧–⟦s195⟧, ⟦s197⟧–⟦s201⟧, ⟦s203⟧–⟦s207⟧.
