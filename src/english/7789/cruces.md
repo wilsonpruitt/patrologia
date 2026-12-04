@@ -1211,3 +1211,170 @@ These are the sites where a reversal would be easiest:
 | 0015 p15 | *non quibus* | not those by which |
 
 There are no reversals and no dropped or added negations.
+
+## Stint 7 (chunks 0016–0017)
+
+**Stint 7 (C6g, Opus, 2026-12-04).** Translated chunks **0016** (58D–62B, 1,540 words) and **0017** (62C–66B, 1,557, with figure
+f02), collated word by word at the plate, every column in full, in 300-dpi column crops, sites zoomed:
+- our scan `raw/scans/pl064/pl064.pdf` p32 (corners 57 / 58; only the last two lines of 58D, *Hoc autem est : Quoniam duas diximus
+  differen-|tiarum esse formas, ut aliæ sunt divisibiles, aliæ*, below stint 6's lemma), p33 (59 / 60), p34 (61 / 62), p35 (63 / 64;
+  f02 in col. 64 between C and D) and p36 (65 / 66; col. 65 whole and col. 66 down to the subhead *DE COMMUNIBUS DIFFERENTIÆ ET
+  PROPRII.* at 66B; chunk 0018 begins *Differentia et proprium*). The map (col + 7)/2 holds.
+- the second printing `raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf` p34 (59 / 60), p35 (61 / 62), p36 (63 / 64) and p37 (65 / 66),
+  (col + 9)/2, corners read on each; zoomed at 60D, 61B, 61D, 63C (two sites).
+
+No foot note of any layer on pp. 32–36 (stint 1's checked zero holds). No Greek in range. One figure, f02. Every glossary rendering
+and convention of §0–§1 and every stint 1–6 crux is kept; nothing above is changed. *ad* = "to", *de* = "of" in predication (stint 3,
+crux 5); *distare* = "stand apart", *distantia* = "distance", *discrepare* = "disagree"; *interimere / interire* = "destroy / perish";
+*abundare* = "abound over", *superesse* = "be over and above"; *communio / communitas* = "communion / community"; *magis genus /
+magis species* = "more a genus / more a species" (plural "more species"); *in eo quod quale sit* = "in respect of of-what-quality it
+is"; *natatile* = "swimming"; *candidus* = "fair"; *hinnibile* = "hinnible"; *supersedere* = "forbear"; *subheads* as §1.
+
+**Apparatus fired in chunks 0016–0017: 1 `[sic:]` (0016 p11) · 0 `[var:]` · 0 `[d:]` · 1 `[cj:]` (0017 p5 s5) · 0 `[ed:]` · 0 `[nt:]`.**
+**Pending TEI patches: 2** (`data/briefs/7789-PENDING-TEI-PATCHES.md`, stint 7): 60D *nor* → *non* (E11), 63C *Hunc accedit* → *Huc
+accedit* (digitization). The English renders the patched readings.
+
+**Printing differences in this range that change nothing** (the TEI construes; the English follows it). Rows marked † were read
+zoomed on both printings; the rest on the second printing at page scale:
+
+| Col. | First printing / TEI | Second printing |
+|---|---|---|
+| 61B † | first printing *Omne qnod* (a turned u; TEI *quod*) | *Omne quod* |
+| 64B † | *differt a genere* followed by a raised broken mark, TEI no stop, *proprio* | *differt o genere, proprio* |
+| 65B | *videamus* | *viedamus* |
+| 65B | *species a proprio differret* | *differet* |
+| 66B | *transactis ad differentiæ et propria* | *transactis ab differentiæ* |
+
+### Cruces, chunks 0016–0017
+
+1. **0016 s1–s3, *divisibiles / constitutivae*** = "divisible / constitutive" (stint 5, crux 35, keeps *divisibilis* "divisible").
+   s1 is the subordinate *Quoniam* clause with no main verb (the definitions follow in s2–s3); kept as printed. s2 *sub eodem filo
+   positae* = "set under the same thread". s3 *quae genus dividunt, non speciem informant* is rendered with the asyndeton kept.
+2. **0016 s5 *in differentiarum integro loco*** = "in the whole place of differences" (*integer* = "whole", as 0006 s7).
+3. **0016 s6–s7 *rationale mortalis genus est … mortale hominis genus est*.** As printed (p33 59A = TEI): along the constitutive
+   chain each difference is called the "genus" of the next. Rendered literally.
+4. **0016 s9.** The mark [0059B] stands after *immortalis* in the Latin; the English keeps it after "of immortal".
+5. **0016 s10 *quantum ad genus est speciemque*** = "so far as regards genus and species".
+6. **0016 s11 *Est etiam generis differentia*** = "There is also a difference of genus", i.e. a difference between genus and
+   difference; nothing supplied.
+7. **0016 s19 *priora sunt illis quae possunt interimere*.** *quae* is read as the object (subject *ipsa*): "prior to those which
+   they can destroy". Read as subject ("those which can destroy") the sentence would make the posterior things the destroyers, against
+   s12–s18. Plate p33 59C = TEI.
+8. **0016 s24 *quibus scilicet omnibus aliis differt*** = "by all which, namely, he differs from the others"; s25 gives the
+   three contrasts, each with *ab*, set off by semicolons in the English. *irrationabilibus* = "irrational" (stint 2, crux 13).
+9. **0016 s28 *pecudis*** = "of beast" (also 0016 p7 s9 *pecudem*, 0017 s15 *pecudi*). *aeris materiem* = "the matter of bronze"
+   (stint 6, crux 8).
+10. **0016 p3 s7 and 0017 p1 s2 *primum (est) a*** = "first from", as stint 3, crux 29; *prius / prior … ab* = "prior to" (0016 s12,
+    p7 s4–s5, p7 s12, 0017 p5 s2).
+11. **0016 p3 s8–s10, p7 s9 and 0017 *auferre / tollere, sustollere*.** Kept apart: *auferre* (*abstulisti*) = "take away", *tollere /
+    sustollere* (*sustuleris*) = "remove".
+12. **0016 p6, the lemma *Differre inter se genus et species …*** is an accusative and infinitive, rendered "That genus and species
+    differ …" (as stint 6, crux 28, p7).
+13. **0016 p7 s4 *Insuper omnia genera praejacent*** is Porphyry quoted in roman (plate p33 60C–D = TEI), roman in the English.
+    *praejacere* = "lie before"; s7 *praesunt* = "preside".
+14. **0016 p7 s11 *non*** (E11; pending patch 1). The first printing (p33 60D, zoomed) prints *animal continuo nor* at the end of the
+    line, as the TEI does; the second printing (w2 p34, zoomed) prints *non*. The English, "has not at once been destroyed", follows
+    the second printing. No marker.
+15. **0016 p7 s12 *et quod omnia genera univoce de speciebus praedicentur*** = "and that all genera are predicated univocally of
+    species": the *quod* clause takes up the lemma's next point; nothing supplied.
+16. **0016 p7 s13 *hesterna lucubratione*** = "in yesterday's lucubration" (cf. 0012 p3 s7 *hesterna dissertio*, "discourse").
+17. **0016 p7 s19 *quod non absurdum est in homine dici*** = "which it is not absurd to say in man" (*in homine* kept; s20 has *de
+    homine* "of man").
+18. **0016 p8, the lemma *abundant complexione …; ipsae species abundant generum suorum propriis differentiis*.** *complexio* =
+    "embrace". *generum suorum* is read as a genitive of comparison with *abundant* ("abound over their genera in proper differences"),
+    as s4–s6 expound it (*Species … superant genera sua*); "abound in the proper differences of their genera" would say the opposite.
+    Plate p34 61B = TEI; both printings.
+19. **0016 p9 s1 *omne vero quod species sub se plures habet, differentias habet*** barely construes. Rendered "but everything which,
+    being species, has several under it, has differences". Plate p34 61B = TEI.
+20. **0016 p9 s5 *potestate … non etiam re*** = "in potency, not also in fact" (*potestas* = "potency", §0).
+21. **0016 p9 s7 *rationis expers*** = "devoid of reason". **s8** is a fragment (*Illud etiam quod …, et ut sciremus …*), kept.
+22. **0016 p11, the lemma *et eas amplectari*: `[sic: *amplectari*]`.** Read on BOTH printings: the first printing (p34 61D, zoomed)
+    sets *…plectari* with the first letters blotted and *-ari* clean; the second printing (w2 p35, zoomed) prints *amplectari* clean.
+    Not a Latin form (the deponent infinitive is *amplecti*). The English renders the sense, "to embrace", with Migne's type in the
+    marker.
+23. **0016 p12 s6 *quae sui participantia sunt … quae sui participari possunt*** = "which are participant of it … which can
+    participate of them" (the passive *participari* rendered as the active deponent sense; real word, no marker).
+24. **0016 p12 s7 *animantibus*** = "animate beings" (also 0017 s15).
+25. **0016 p12 s12 *propria univoce praedicant*** (active) = "predicate univocally", kept active as printed (p34 62B = TEI).
+26. **0017 s4 *propriis et differentiis primo erit genus, ubi illa conveniant*** = "genus will first be there for properties and
+    differences, where they may come together"; "there" supplied once for *erit*.
+27. **0017 s7 *ut semper propria de speciebus suis conversim praedicari possint, species autem de genere nunquam*** is rendered as
+    printed. s10–s11 give the point (property and species convert; genus and species do not).
+28. **0017 s8 *Neque enim quod animal est, homo est*** = "For neither is that which is animal man". *Neque* negates the universal
+    ("not whatever is animal is man"); the English keeps the Latin shape. *sibiipsa* (s11, one word on both printings) = "with one
+    another".
+29. **0017 s17** is elliptical in its second half (*genera vero omnibus quidem individuis …, non tamen uni soli speciei*); no verb is
+    supplied.
+30. **0017 p3 s1 *praedicat*** = "declares" (as 0015 p10 s18). s3 *illud … illud* = "the one … the other".
+31. **0017 p4, the subhead *QUID INTER GENUS ET ACCIDENS.*** = "WHAT IS BETWEEN GENUS AND ACCIDENT." ("is" supplied).
+32. **0017 p5 s1 *Semper genera super species, et his praejacere et esse majora superius demonstratum est*** has no subject for
+    *demonstratum est* but the infinitives; the English supplies "That … are".
+33. **0017 p5 s5 *propter illud*: `[cj: *propter*; read *praeter*, "apart from"]`.** BOTH printings print *propter* (p35 63C;
+    w2 p36, zoomed). The argument (s3–s7: accident is later than what it befalls, since it cannot exist without it) wants *praeter*;
+    rendered faithfully, "every accident cannot be because of that which it befalls" says something else. A real word in sound type,
+    so not `[sic:]`; Pattern 18.
+34. **0017 p5 s8 *Huc accedit*** (pending patch 2; both printings print *Huc*; TEI *Hunc*) = "To this is added" (as s15). *suo generi
+    participant* (dative) = "participate in their genus"; the mark [0063D] follows "genus" (Latin *generi [0063D] participant*).
+35. **0017 p5 s12 *Est enim ut aliquis nigrioribus oculis sit, et alius quamvis nigris, tamen ita purpureis*** = "For it happens that
+    someone is with blacker eyes, and another with eyes though black, yet so purple". Plate p35 63D (*pur-|pureis*) = TEI.
+36. **0017 p5 s17–s18 *quomodo se habeat*** = "how it holds itself" (cf. stint 2, crux 30, *se habentium*); the answers *jacet / sedet*
+    are put in quotation marks in the English only. *simus* = "snub-nosed".
+37. **0017 p5 s20–s36, the count of the differences.** *supercrescunt* = "grow on over them", *crescentibus* = "growing over",
+    *cumulus* = "heap". s21 *a genere proprio* (TEI no comma): the first printing sets a raised broken mark after *genere*, the second a
+    comma; the English lists with commas. Migne's Arabic numerals (*4*, *7*, *7, 9*) are kept as numerals.
+38. **0017 p5 s30 *et est superioris generis ad alia, 4 differentiae fuerint, nunc vero differentiae ad alia, tres distantiae
+    videantur, 7 hae distantiae fiunt*** barely construes (both printings, p35 64D / p36 65A; w2 p36–37). Rendered word for word: "and
+    it is: of the above genus to the others, 4 differences there were, but now of difference to the others, three distances may be
+    seen, 7 these distances come to be". The sense is 4 + 3 = 7.
+39. **0017 p5 s32 *Quid autem differentia discreparet*** = "But how it disagreed with difference": *differentia* is read as an
+    ablative, with species (s31) as the subject; read as the nominative, "what difference disagreed" contradicts the second half
+    (*in quo differentia a specie discerneretur*).
+40. **0017 p5 s37 *quemadmodum differentia a specie, proprio accidentique discernitur*.** After s34 (*Restat … una proprii et
+    accidentis differentia*) one expects property against accident, but the sentence announces difference, and the next subheads
+    (*DE COMMUNIBUS DIFFERENTIÆ ET SPECIEI*, …) follow it. Rendered as printed (both printings).
+41. **0017 ⟦p6⟧, figure f02 (the arcs of the ten differences, p35 col. 64 between C and D; w2 p36).** The caption is numerals only
+    (*1 · 1 · 1 · 1 · 2 · 2 · 2 · 3 · 3 · 4*) and is carried unchanged in the English. Read on the plate: four arcs 1, three 2, two 3,
+    one 4, as the tsv row; the stray mark to the right on our scan is excluded, as stint 1 ruled.
+42. **0017 p8 s1 *species sub se individuis se permittit*** = "species gives itself over to the individuals under it";
+    *rationabilitas* = "rationability" (against *rationalitas*, not printed here). *hominis participatione aeque participant* =
+    "participate equally in the participation of man".
+43. **0017 p10 s2 *Nam dicitur Socrates quale animal sit*** = "For it is said of what quality an animal Socrates is". s6 *hoc etiam in
+    eorum est differentiis* = "this too is among their differences".
+44. **0017 p10 s8, s13 *angeli*** = "of angel" (*rationalis hominis et angeli*; s13 *rationalis angeli differentia* = "the rational
+    difference of angel").
+45. **0017 p10 s15 *unius hominis speciem*** = "the species of one, man". **s21 *quod differentiae junctae … constitutivae sint*** =
+    "as joined differences are constitutive"; *alterutram* = "either" (stint 3, crux 27).
+46. **0017 p10 s22 *ad differentiae et propria communia*** = "to the common features of difference and properties" (*propria*, not
+    *proprii*, as printed on both printings; the subhead that follows has *PROPRII*).
+
+**Cruces (stint 7): 46.**
+
+### Polarity read (chunks 0016–0017)
+
+Every negation in the Latin of 0016 p1–p13 and 0017 p1–p11 was checked against the English. All are kept as printed. These are the
+sites where a reversal would be easiest:
+
+| Site | Latin | Kept as |
+|---|---|---|
+| 0016 s3–s4 | *non speciem informant*; *non quae speciem constituunt* | do not inform the species; not those which constitute the species |
+| 0016 s8–s10 | *species non est, neque genus*; *neque genus neque species*; *neque genera neque species*; *nulla … communitas* | is not the species, nor the genus; either genus or species; neither genera nor species; no community |
+| 0016 s14, s18–s19 | *non remanent*; *non interimunt*; *non simul … interimantur* | do not remain; do not destroy; are not … destroyed together |
+| 0016 p3 s4–s5, s9 | *non magis species quam genera*; *absurdum … inconveniens*; *non peribunt* | not more species than genera; absurd … unfitting; will not perish |
+| 0016 p6 | *nunquam rursus … continentur* | are never … contained |
+| 0016 p7 s1, s3 | *non subalternas, sed*; *non est dubium quin … contineri non possint* | not the subaltern but; there is no doubt that … cannot be contained |
+| 0016 p7 s6, s10–s12 | *Nisi … nunquam*; *non continuo … interibit*; *non … interemptum est*; *nunquam* | unless … never; will not at once perish; has not … been destroyed; never |
+| 0016 p7 s19–s24 | *non absurdum* (twice); *non modo … non …, sed nec omnino*; *Nulla … res*; *neque … neque aliquo modo* | not absurd; not only not …, but … not at all; no … thing; neither … nor in any manner |
+| 0016 p9 s3–s8 | *non solum …, sed etiam*; *non habent*; *non etiam re*; *neque … neque*; *rationis expers*; *nunquam* (twice); *non de …, sed* | not only …, but also; do not have; not also in fact; neither … nor; devoid of reason; never; not of …, but |
+| 0016 p9 s10–s14 | *nunquam possunt, neque*; *nunquam genus*; *non erit, neque … erit*; *non etiam*; *nunquam … possunt* | can never …, nor; never genus; will not be, nor will … be; not also; can never |
+| 0016 p12 s1, s11 | *nunquam recedit*; *non errabit* | never withdraws; will not err |
+| 0017 s2 | *non est dubium quin* | there is no doubt that |
+| 0017 s7–s8 | *nunquam*; *Neque … neque omne* | never; neither … nor … everything |
+| 0017 s14–s15, s17 | *non tamen soli*; *non soli tamen*; *non tamen uni soli* | yet not in it alone; yet not in … alone; yet not to one single |
+| 0017 s18, s22 | *non auferant*; *non auferentur* | do not take away; will not be taken away |
+| 0017 p5 s2, s5 | *non interimunt*; *esse non potest* | do not destroy; cannot be |
+| 0017 p5 s9–s10, s14 | *neque … plus, neque … plus*; *non aequaliter* (twice) | neither … more, nor … more; not equally |
+| 0017 p5 s15 | *non modo …, sed …; non modo …, sed etiam* | not only …, but …; not only …, but also |
+| 0017 p10 s4, s8–s9 | *non simpliciter*; *nunquam … nisi*; *Nunquam … nisi* | not simply; never … than; never … than |
+| 0017 p10 s16–s18, s20–s21 | *nunquam*; *nulla*; *non ita est*; *nulla … unquam*; *Neque … si …, idcirco*; *non posse* | never; no; it is not so; no … ever; neither, if …, for this reason; cannot |
+
+There are no reversals and no dropped or added negations.

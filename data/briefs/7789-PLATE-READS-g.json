@@ -1,0 +1,110 @@
+{
+ "_note": "Stint-scoped plate-read record, C6g (stint 7) for 7789 (Dialogi in Porphyrium), chunks 0016-0017 (cols 58D-66B), 2026-12-04. MERGE INTO data/plate-reads.json under works.7789 (alongside -a to -f). Corners read FIRST on every page; every column in range collated word by word at 300 dpi (column crops; candidate sites zoomed). Second printing read at every candidate site, corners read on each page. No notes of any layer in range.",
+ "7789": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf: p32 = 57/58, p33 = 59/60, p34 = 61/62, p35 = 63/64, p36 = 65/66 ((col+7)/2). Corners confirmed on each page.",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing): (col+9)/2, corners confirmed p34 = 59/60, p35 = 61/62, p36 = 63/64, p37 = 65/66.",
+  "reads": [
+   {
+    "page": "p32",
+    "copy": "first printing (our scan)",
+    "from": "0058",
+    "to": "0058",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "57 / 58",
+    "found": "Only the last two lines of 58D are in range: 'Hoc autem est : Quoniam duas diximus differen-|tiarum esse formas, ut aliæ sunt divisibiles, aliæ' = TEI. Nothing below them; no notes."
+   },
+   {
+    "page": "p33",
+    "copy": "first printing (our scan)",
+    "from": "0059",
+    "to": "0060",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "59 / 60",
+    "found": "59A-60D collated word by word = TEI except: 60D 'animal continuo nor' (zoomed; = TEI 'nor', non-word; w2 'non': pending E11 patch). Subheads DE COMMUNIBUS GENERIS ET SPECIEI (60A), DE PROPRIIS GENERIS ET SPECIEI (60C); lemma 'Differre inter se ...' italic at 60C. No notes."
+   },
+   {
+    "page": "p34",
+    "copy": "first printing (our scan)",
+    "from": "0061",
+    "to": "0062",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "61 / 62",
+    "found": "61A-62D collated word by word = TEI except: 61B 'Omne qnod' (zoomed; a turned u; TEI 'quod', w2 'quod'). 61D lemma 'et eas ...plectari' (zoomed; initial letters blotted, '-plectari' clean; w2 'amplectari': [sic:]). Subheads DE COMMUNIBUS GENERIS ET PROPRII (61D), DE PROPRIIS GENERIS ET PROPRII (62C). 'sibiipsa' one word (62D). No notes."
+   },
+   {
+    "page": "p35",
+    "copy": "first printing (our scan)",
+    "from": "0063",
+    "to": "0064",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "63 / 64",
+    "found": "63A-64D collated word by word = TEI except: 63C 'Huc accedit quod generis' (TEI 'Hunc': pending digitization patch); 64B 'differt a genere' + a raised broken mark (zoomed; TEI no stop). 63C 'propter illud cui accidit esse non potest' = TEI ([cj:]). Figure f02 in col. 64 between C and D: arcs numbered 1 1 1 1 / 2 2 2 / 3 3 / 4 (fourth 1 with a flagged top), stray mark to the right = tsv row. Subheads DE COMMUNIBUS GENERIS ET ACCIDENTIS (63B), QUID INTER GENUS ET ACCIDENS (63B). Numerals '4' (64D) as TEI. No notes."
+   },
+   {
+    "page": "p36",
+    "copy": "first printing (our scan)",
+    "from": "0065",
+    "to": "0066",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "65 / 66",
+    "found": "65A-65D and 66A-66B (to the subhead DE COMMUNIBUS DIFFERENTIÆ ET PROPRII) collated word by word = TEI. Numerals '7' (65A), '7, 9' (65A) as TEI. 65D 'jungi potest' with a damaged s (= TEI). Subheads DE COMMUNIBUS DIFFERENTIÆ ET SPECIEI (65B), DE PROPRIIS DIFFERENTIÆ ET SPECIEI (65C). Rest of col. 66 (chunk 0018) not collated. No notes on the page."
+   },
+   {
+    "page": "p34",
+    "copy": "second printing (w2)",
+    "from": "0059",
+    "to": "0060",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "59 / 60",
+    "found": "Site: 60D 'animal continuo non' (zoomed; E11 basis for the pending patch)."
+   },
+   {
+    "page": "p35",
+    "copy": "second printing (w2)",
+    "from": "0061",
+    "to": "0062",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "61 / 62",
+    "found": "Sites: 61B 'Omne quod' (zoomed; first printing 'qnod'); 61D lemma 'et eas amplectari' (zoomed; = first printing: [sic:])."
+   },
+   {
+    "page": "p36",
+    "copy": "second printing (w2)",
+    "from": "0063",
+    "to": "0064",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "63 / 64",
+    "found": "Sites: 63C 'propter illud cui accidit' (zoomed; = first printing: [cj:]); 63C 'Huc accedit quod generis' (zoomed; = first printing; TEI 'Hunc'); 64B 'differt o genere, proprio' (page scale); f02 printed, same numerals."
+   },
+   {
+    "page": "p37",
+    "copy": "second printing (w2)",
+    "from": "0065",
+    "to": "0066",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "65 / 66",
+    "found": "Page scale over 65A-66B: 'viedamus' (first 'videamus'), 'differet' (first 'differret'), 'transactis ab differentiæ' (first 'ad'); no candidate site."
+   }
+  ]
+ }
+}

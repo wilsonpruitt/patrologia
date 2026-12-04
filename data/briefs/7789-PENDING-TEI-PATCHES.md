@@ -119,3 +119,18 @@ second printing (w2 p31) all print *Porphyrius ἄλογον dixit, id est propo
 The swap is Migne's text in both printings; the English carries it with two `[cj:]` (cruces, Stint 6, crux 9).
 
 ✅ 2026-12-04 orchestrator: stint-6 58C aequo folded in.
+
+## Stint 7 (C6g, chunks 0016–0017)
+
+1. **Col. 0060D, chunk 0016 p7 s11** (E11).
+   - `find`: `animal continuo nor`
+   - `replace`: `animal continuo non`
+   - `why`: "E11: TEI 'nor' is a non-word. It follows the FIRST printing, which prints 'animal continuo nor' at the end of a line at 60D (our scan raw/scans/pl064/pl064.pdf p33, read zoomed at 300 dpi). The SECOND printing (raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf p34, zoomed) prints 'animal continuo non'. Patch toward the construing printing; no marker."
+   - Grepped: matches `sources/pl/tei/7789.xml` once (line 3285).
+2. **Col. 0063C, chunk 0017 p5 s8** (digitization).
+   - `find`: `possit accidere. Hunc accedit`
+   - `replace`: `possit accidere. Huc accedit`
+   - `why`: "Digitization: TEI 'Hunc accedit' (the idiom is 'Huc accedit', 'to this is added', as at 63D 'Huc accedit quod genera'). The FIRST printing (our scan p35, col. 63C) and the SECOND printing (w2 p36, zoomed) both print 'Huc accedit quod generis'. Patch to the plate; no marker."
+   - Grepped: matches once (line 3464).
+
+✅ 2026-12-04 orchestrator: stint-7 entries folded in.
