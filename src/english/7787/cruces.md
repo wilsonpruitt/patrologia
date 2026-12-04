@@ -1046,3 +1046,30 @@ printed).
 - Blind read: all 10 earlier markers warranted. 14 further printed reversals logged in these cruces stay rendered literally WITHOUT a
   marker (0000 s29, s37, s110, s126; 0002 s32, s35, s38; 0003 s12, s15, s16, s40; 0008 s5; 0016 p49, p56): Wilson to rule whether they
   take `[cj:]` as the C5/C6 reversals did after their blind reads.
+- **Wilson 2026-12-04: the 14 take `[cj:]`.** Each confirmed against the work's own argument before marking; all 14 marked, the
+  literal English untouched, the marker added after the words rendering the printed word(s).
+  - 0000 ⟦s29⟧ 764A: `[cj: *non nihil*; read *nihil*, "nothing"]` (the parts of a composite name designate nothing: ⟦s23⟧, ⟦s37⟧).
+  - 0000 ⟦s37⟧ 764C: `[cj: *non homo non fuerit*; read *homo non fuerit*, "shall not have been man"]` (⟦s34⟧ *quidquid homo non fuerit*).
+  - 0000 ⟦s110⟧ 768B: `[cj: *qualitatem*; read *quantitatem*, "a quantity"]` (particularity is a quantity; ⟦s128⟧).
+  - 0000 ⟦s126⟧ 769B: `[cj: *qualitatem*; read *quantitatem*, "the quantity"]` (the sentence opens *differentias … quantitatum*; ⟦s128⟧).
+  - 0002 ⟦s32⟧ 773D: `[cj: *veras*; read *falsas*, "false"]` (the sentence's own example shows the particulars need not be false).
+  - 0002 ⟦s35⟧ 774B: `[cj: *particulares falsas*; read *universales falsas*, "that the universals be false"]` (⟦s34⟧ particulars in the
+    principal place; ⟦s36⟧–⟦s37⟧ false particular → false universal).
+  - 0002 ⟦s38⟧ 774C: `[cj: *suppositas*; read *superpositas*, "set above"]` (⟦s39⟧ *superposita affirmatio universalis*).
+  - 0003 ⟦s12⟧ 776B: `[cj: *sit particularis*; read *sit universalis*, "the universal"]` (the particular affirmation was posited true;
+    the clause runs on the universal affirmation and its contradictory, the particular negation).
+  - 0003 ⟦s15⟧ 776C: `[cj: *impossibile non esse*; read *impossibile esse*, "neither is impossible"]` (⟦s13⟧ *nihil est impossibile*).
+    The crux's other half (*affirmatio particularis vera vel falsa sit*, sense "universal negation") NOT marked: it construes as
+    printed (given the particular negation true, the particular affirmation is true or false as the universal negation is false or
+    true, per the clause just before). ⚑ *neutrum impossibile non esse* could also be construed "neither is impossible not to be";
+    marked on the crux's reading, which ⟦s13⟧ supports.
+  - 0003 ⟦s16⟧ 776C: `[cj: *infinitis*; read *indefinitis*, "indefinite"]` (the section treats the *indefinitae* ⟦s16⟧–⟦s41⟧, then the
+    singulars ⟦s42⟧; infinite propositions are a separate later topic, ⟦s70⟧).
+  - 0003 ⟦s40⟧ 778A: `[cj: *nullum animal esse*; read *nullum hominem lapidem esse*, "that no man is a stone"]` (the indefinite is
+    *hominem lapidem non esse*).
+  - 0008 ⟦s5⟧ 794A: `[cj: *participantibus falsitatem*; read *non participantibus falsitatem*, "to those not sharing falsity in
+    common"]` (subcontraries are never false together, 0003 ⟦s17⟧; cf. ⟦s4⟧ *communis … non possint esse participes*).
+  - 0016 ⟦p49⟧ ⟦s2⟧ (829/830, scheme): `[cj: *Nullum bonum virtus est*; read *Quoddam bonum virtus non est*, "Some good thing is not
+    virtue"]` (contrajacent of *Omne bonum virtus est*; the premises ⟦p50⟧, ⟦p51⟧ ⟦s2⟧ conclude it).
+  - 0016 ⟦p56⟧ ⟦s2⟧ (829/830, scheme): `[cj: *Nullum bonum justum est*; read *Omne bonum malum est*, "Every good thing is evil"]`
+    (*Omne justum malum est* + *Omne bonum justum est*, ⟦p57⟧–⟦p58⟧; the contrary of *Nullum bonum malum est*, as ⟦p55⟧ requires).
