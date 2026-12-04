@@ -255,3 +255,143 @@ Every stamp in 0000–0002 not named in a crux above construed as printed withou
 | 0024 | 509 | 0760C–0762B | cap. XVIII |
 
 Total 22,465 words. Stint 1 = 0000–0002 (3,190 words).
+
+## Stint 2 (chunks 0003–0006)
+
+**Stint 2 (C4b, Opus, 2026-12-03).** Translated chunks **0003–0006** (cols 720A–727C, 3,423 Latin words, Lib. I capp. VII–XI). §0–§2
+above are kept unchanged. Collated word by word at the plate on our scan pp. 365 (from 720A *Quoniam autem*), 366, 367, 368 and 369 (to 727C
+*quo modo diximus.*; the rest of p369, CAPUT XII on, is chunk 0007). Corners read first on every page: 719/720, 721/722, 723/724, 725/726,
+727/728. The right-hand corner digit of p366 and p368 is blotted; the second printing's p357 (722) and p359 (725/726) confirm them. Second
+printing (`pl064-w2`, page = (col − 7)/2, as §2) consulted at each site below: p356 (corners 719/720), p357 (right corner 722; its left
+margin is clipped), p359 (corners 725/726).
+
+**Apparatus fired in 0003–0006: 2 `[sic:]` · 0 `[var:]` · 0 `[d:]` · 0 `[cj:]` · 0 `[ed:]` · 0 `[nt:]` (no `[cn:]` exists).** No TEI patch
+is pending: at every site the TEI is the plate. No `7773-PENDING-TEI-PATCHES.md` was written. No E11 site, because at every place where the
+two printings differ, our scan (= TEI) construes.
+
+### Glossary additions (stint 2; adopted from siblings where they exist)
+
+| Latin | English | note |
+|---|---|---|
+| *passio* | affection | 7772 §0 (1037A). 720B, 721C, 722B–C |
+| *convenire* | to fit | 7781 |
+| *instare* | to bring an instance | 7772. 722C |
+| *recipere* | to accept | 722B–C, 724C. Kept apart from *accipere* "to take" |
+| *speculari; speculativus* | to contemplate; contemplative | 722B, 726A, 726D |
+| *scientificus; scientialis* | scientific; sciential | 720A; 723D (*interrogationes scientiales*). Kept apart |
+| *congeneus* | congeneric | 721B, 721D |
+| *signum* (geometry) | point | 722B *geometria autem signa et lineas*. Boethius's geometric term for a point; "signs" would mislead. Elsewhere (720A *per signa syllogismi*) "signs" |
+| *perspectiva; perspectivus* | perspective (the science); the perspectivist | 720C, 721D, 726B–D. Literal, not "optics" |
+| *harmonica; machinativa; stereometria; astrologia* | harmonics; mechanics; stereometry; astrology | 721C–D, 726B. *astrologia* kept literal (§0 lists it among the sciences) |
+| *apparentia* | the appearances | 726B |
+| *coordinatio; commutari* | co-ordination; to be interchanged | 727B |
+| *indivisibiliter* | indivisibly | 727A–C |
+| *demere; auferre* | to take away; to take from | 722A, 722C, 723C |
+
+### Observed at the plate, no change
+
+- **721A *quod hoc quidem erit*:** our scan p366 prints `quo!` (a d with a broken bowl, 600-dpi zoom). The TEI's *quod* is what the broken
+  sort carries. The second printing p357 clips the left margin at that line. Not a reading; nothing fired.
+- **723A *falsa … quidam*:** printed `talsa … quioam`, worn type, on our scan p367. The TEI's readings are what the type carries.
+- **CAPUT IX head *interrogationes*:** the initial i is lost from the italic on p367; the TEI's form is kept.
+- **Printing differences where our scan (= TEI) construes, so nothing changes:** 720C *perspectiva* (second printing p356 *perspectivo*);
+  722A *alia vero communia* (p357 *communis*); 722A *arithmeticae* (p357 *aritmeticae*); 722B *recipiunt esse, et hoc esse* (p357
+  *recipiunt, esse et hoc esse*); 722B *unaquaeque* (p357 *unaquaque*).
+- **Migne's inline brackets, per §1:** 721D *quod [F. quoad]* → "that [perhaps: as regards]"; 722A *quidem [an. quaedam?]* → "indeed [or
+  certain ones?]". The column anchor [0722A] stands inside the second bracket, where the plate's band A falls (p366, right column, first line
+  *quaedam?]*), and the English keeps it there. Pattern 19: no marker of ours.
+
+### Cruces, chunks 0003–0006
+
+1. **0003 ⟦p1⟧ ⟦s11⟧ (720C) *consonantia ad aritmethicam*: `[sic: *aritmethicam*]`.** Both printings print *aritmethicam*: our scan p365
+   right column, C band, and the second printing p356, C band. Neither prints *arithmeticam*, though the same column
+   prints *arithmeticam* at 720B and *arithmeticae* at 720B–C. The form occurs nowhere else in the PL TEI (one hit in 5,276 files: this
+   one), so it is not an attested spelling (Pattern 9) but a form unique to this plate. Carried untranslated under Pattern 7. Read as
+   "arithmetic".
+2. **0004 ⟦p1⟧ ⟦s2⟧ (722A) *esse tem unitatem accipere*: `[sic: *tem*]`.** Both printings print *esse* at a line end and *tem* at the
+   start of the next line, with no hyphen: our scan p366 right column, lines 2–3; second printing p357 right column, lines 3–4 (a different
+   setting, same words). *tem* is the second half of *autem* with the *au-* lost; "and to take being for the unit" reads the clause as
+   *esse autem unitatem accipere*. Carried untranslated under Pattern 7. Not a hyphenation fault of ours: the plate itself sets the fragment.
+3. **0003 ⟦p1⟧ ⟦s3⟧ (720A–B) *hoc enim per se, non per se sciet*:** rendered "for he will know this, which is per se, not per se".
+4. **0003 ⟦p1⟧ ⟦s11⟧ (720C) *quod duo cubi sit unus cubus*:** *sit* agrees with the predicate *unus cubus*. This is Latin agreement, not a
+   defect; "that two cubes are one cube". *sed aut quaecunque* is kept as "but either whatever things", as stint 1's crux 22.
+5. **0003 ⟦p1⟧ ⟦s13⟧ (720D–721A) *hoc quidem erit; hoc autem non erit ex quibus est*:** "this one indeed will be, but that one will not
+   be, of those from which it is". The plate's semicolons are kept as the English's commas within the clause.
+6. **0003 ⟦p1⟧ ⟦s15⟧ (721A) *demonstrationes et scientiae*:** plural, rendered "sciences" by §0's rule. *lunae defectus* "the eclipse of
+   the moon".
+7. **0003 ⟦p2⟧ ⟦s1⟧ (721A–B):** the *Quoniam* clause has no apodosis as printed, like stint 1's crux 12. *sed aut ex unoquoque
+   principiorum* "but either from each of the principles"; *non autem est scire hoc* "but it is not possible to know this".
+8. **0003 ⟦p2⟧ ⟦s3⟧ (721B) *non enim convenit demonstratio et in aliud genus*:** rendered as printed, "for the demonstration does not fit
+   into another genus too". The sense wanted is counterfactual ("otherwise it would not fit"); the plate's indicative is kept.
+9. **0003 ⟦p2⟧ ⟦s9⟧ (721C) *cum non ex causatis sciat causis*:** "when he knows from causes not caused".
+10. **0003 ⟦p2⟧ ⟦s11⟧ (721D) *et primis scire*:** "to be knowing". The infinitive hangs on *opinamur*.
+11. **0004 head (CAPUT VIII) *vagis … addictis*:** "wandering … appropriated", close to the words.
+12. **0004 ⟦p1⟧ ⟦s10⟧ (722B) *demonstrant per communia, et ex iisque demonstrantur*:** printed thus on both printings (p366, p357). *iisque*
+    is *iis* + *-que*, doubling the *et*. Rendered "and from these too they are demonstrated". *inflecti* "to be deflected", *concurrere*
+    "to meet".
+13. **0004 ⟦p1⟧ ⟦s13⟧ (722C) *passiones non est recipere … sicut neque communia non recipit*:** carried as printed, two negations in the
+    second member: "it is not possible to accept what the affections signify, … just as neither does it not accept, for the common things,
+    what they signify". The sense wanted is "need not accept"; the plate's *non … neque … non* is kept (7a).
+14. **0004 ⟦p1⟧ ⟦s16⟧ (722C–D):** the segmenter ran two Latin sentences together across [0722D] (*Semper enim … non semper.* and
+    *Quaecunque ergo …*). The English keeps both under the one id, per §1. *si vero neque unius opinionis* "when there is not even a single
+    opinion"; *idem petit* "he postulates the same thing".
+15. **0004 ⟦p1⟧ ⟦s19⟧ (722D) *sed quibuscunque existentibus in eo quod illa sunt, fit conclusio*:** "but those are, which existing, the
+    conclusion comes about in that they are". The clause has no main subject as printed.
+16. **0004 ⟦p1⟧ ⟦s20⟧ (723A) *dicentes quod oportet non falso ut geometram*:** no verb for *falso*. Rendered "saying that one ought not
+    with the false, as the geometer", as printed.
+17. **0004 ⟦p1⟧ ⟦s26⟧ (723B):** a dense run, kept to the words and the plate's commas. *neque una recipit demonstratio* "no demonstration
+    accepts"; *sed aut si* "but either if" (stint 1's crux 22); *medium autem nihil differt esse, et non est accipere* "it makes no
+    difference that the middle is, and is not, to take".
+18. **0004 ⟦p1⟧ ⟦s28⟧ (723B) *quare neque si … ad conclusionem nihil differt*:** both negations carried: "wherefore not even if the middle
+    both is the same and is not the same: to the conclusion it makes no difference".
+19. **0004 ⟦p1⟧ ⟦s29⟧ (723B–C) *quae [0723C] est ad impossibile demonstratio*:** the English puts the anchor after "which", as the plate
+    sets it between *quae* and *est*.
+20. **0004 ⟦p1⟧ ⟦s32⟧ (723D) *propter id quod oppositorum esse non monstrat idem*:** "on account of the fact that he does not exhibit the
+    same thing from opposites being", close to the words.
+21. **0005 head (CAPUT IX) *proprietas, accommodatasque esse interrogationes*:** "the property of each discipline, and that the questions
+    are accommodated". Nothing supplied.
+22. **0005 ⟦p1⟧ ⟦s3⟧ (724A) *secundum quod est geometria*:** printed *geometria*, not *geometra*. Rendered "according as it is geometry".
+23. **0005 ⟦p1⟧ ⟦s5⟧ (724A) *si vere non, non bene*:** printed *vere* (our scan p367); it construes. "if truly not, not well". *sed aut
+    secundum accidens* "but either according to accident" (stint 1's crux 22).
+24. **0005 ⟦p1⟧ ⟦s8⟧ (724B) *qualis geometrica est?*:** the question is construed as printed: "of what sort the geometrical is?".
+25. **0005 ⟦p1⟧ ⟦s10⟧ (724B) *arithmon*:** kept italic, in Latin letters (§0). *in doctrinis* (⟦s11⟧) "in the teachings" (§0 *doctrina*).
+26. **0005 ⟦p1⟧ ⟦s13⟧ (724C) *carmina*:** "songs".
+27. **0005 ⟦p1⟧ ⟦s15⟧ (724C–D) *non syllogistice [0724D] dicere*:** the anchor falls between the adverb and the verb on the plate. The
+    English keeps it there: "some, not syllogistically, [0724D] speak". *analogia* "analogy" (§0).
+28. **0005 ⟦p1⟧ ⟦s23⟧ (725A):** the term scheme is rendered as printed. *in quo c* has no term of its own, and nothing is supplied.
+    *quantus* "of some size", as ⟦s22⟧.
+29. **0006 ⟦p1⟧ ⟦s1⟧ (725A) *Sed quia differt, et propter quid scire*:** "But the that differs, and to know the wherefore". The pair is
+    construed as printed.
+30. **0006 ⟦p1⟧ ⟦s7⟧ (725C) *est igitur b in c, quod est non scintillare, quare et in c*:** printed thus on both printings (our scan p368;
+    second printing p359). The scheme reads oddly against ⟦s4⟧–⟦s5⟧ (one expects *a* in *b*). It is rendered as printed, with nothing
+    corrected.
+31. **0006 ⟦p1⟧ ⟦s11⟧ (725D):** construed with the plate's commas: "the that is exhibited, but also the wherefore, not further in those in
+    which the middle is placed outside".
+32. **0006 ⟦p1⟧ ⟦s12⟧ (725D) *Ut propter quid non respirat paries, quia non est animal*:** printed as a statement, not a question. Rendered
+    "As, the wherefore a wall does not breathe, because it is not an animal", with no question mark.
+33. **0006 ⟦p1⟧ ⟦s16⟧ (726A) *quare neque b in c nullo est*:** both negations carried: "wherefore neither is *b* in no *c*". The sense is
+    "*b* is in no *c*"; the plate's *neque … nullo* is kept (7a).
+34. **0006 ⟦p1⟧ ⟦s17⟧ (726A) *Anarcharsidis*:** the name is kept in the printed form, "Anarcharsis's", not normalized. *sibilatores*
+    "pipers". *secundum excellentiam dictis* "to things said according to excess".
+35. **0006 ⟦p1⟧ ⟦s25⟧ (726B–C) *si enim de aliquo subjecto geometrica sunt, sed non sunt secundum quod geometrica sunt*:** the *sed* after the
+    protasis is kept: "for if geometrical things are about some subject, but they are not according as they are geometrical".
+36. **0006 head (CAPUT XI) *maximae scientiae*:** "to the greatest knowledge".
+37. **0006 ⟦p2⟧ ⟦s6⟧ (727A) *sic enim non erit secundum aliud esse*:** "for thus it will not be according to another to be".
+38. **0006 ⟦p2⟧ ⟦s9⟧ (727A) *ut in b, d enim in omni b est, in a autem nullo, d*:** printed thus (our scan p369). Rendered as printed.
+39. **0006 ⟦p2⟧ ⟦s11⟧ (727B) *si enim nihil eorum … de nullo praedicatur*:** both negations carried: "if nothing of those … is predicated
+    of none of those".
+40. **0006 ⟦p2⟧ ⟦s12⟧ (727B) *Si vero neutrum sit in toto aliquo nullo*:** both negations carried: "if neither is in some whole, in none".
+
+### Polarity read (7a), chunks 0003–0006
+
+The negators were counted per stamp (Latin) against the English, by script, then read by eye. Before release three mismatches were found,
+and all three were fixed in the English: 0004 ⟦s16⟧ and ⟦s17⟧ *non demonstrans* had become "without demonstrating", and 0004 ⟦s28⟧
+had lost *nihil*. The one remaining count difference is construction:
+
+- 0005 ⟦p1⟧ ⟦s7⟧ *nonne sunt et non geometricae?* → "are there not also non-geometrical ones?" (*nonne* is not counted by the script).
+
+The double negations kept as printed are cruces 13, 18, 33, 39 and 40. No negation was dropped or added.
+
+### Clean sentences
+
+Every stamp in 0003–0006 not named in a crux above construed as printed without a choice worth recording.

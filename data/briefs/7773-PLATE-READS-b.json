@@ -1,0 +1,91 @@
+{
+ "_note": "Stint-scoped plate-read record, C4b (stint 2 of 7) for 7773, 2026-12-03. MERGE INTO data/plate-reads.json under works.7773 (stint 1 wrote -a). Corners read FIRST on every page. Our scan pp. 365-369 collated word by word against chunks 0003-0006 (cols 720A 'Quoniam autem' to 727C 'quo modo diximus.'); second printing consulted at every defect or difference site. RESULT: TEI = plate throughout the range; 2 [sic:] fired, each read on both printings (720C aritmethicam, 722A tem); no TEI patch pending; no foot notes, no Greek type, no figures in the range.",
+ "7773": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 11)/2, corners read on p365 (719/720) to p369 (727/728)",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf, a different printing of PL 64; PDF page = (column - 7)/2 at these columns; corners read on p356 (719/720), p357 (722; left corner clipped), p359 (725/726); consulted at 720C, 721A, 722A, 722B, 725C",
+  "reads": [
+   {
+    "page": "p365",
+    "from": "0720A",
+    "to": "0720D",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "719 / 720",
+    "found": "Right column from 720A 'Quoniam autem' (CAPUT VII) to the foot collated word by word against chunk 0003: agrees. 720C 'aritmethicam' printed ([sic:] fired; second printing p356 also 'aritmethicam'). No foot notes, no Greek, no figures."
+   },
+   {
+    "page": "p366",
+    "from": "0721A",
+    "to": "0722D",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "721 / 722 (last digit of 722 blotted; second printing p357 reads 722)",
+    "found": "Collated word by word against chunks 0003-0004: agrees. 721A 'quod' printed with a broken d ('quo!', 600 dpi); TEI quod kept, second printing clips that margin. 721D '[F. quoad]' and 722A '[an. quaedam?]' printed (Migne's own brackets; band A at 'quaedam?]'). 722A 'esse | tem unitatem' printed ([sic:] fired on 'tem'; second printing p357 also 'esse | tem'). 722B 'ex iisque' printed, both printings. No foot notes, no Greek, no figures."
+   },
+   {
+    "page": "p367",
+    "from": "0723A",
+    "to": "0724D",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "723 / 724",
+    "found": "Collated word by word against chunks 0004-0005: agrees. 723A 'talsa ... quioam' worn type for falsa/quidam. CAPUT IX head 'nterrogationes' (initial i lost). 724A 'si vere non' printed (construes). No foot notes, no Greek type (arithmon in Latin letters), no figures."
+   },
+   {
+    "page": "p368",
+    "from": "0725A",
+    "to": "0726D",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "725 / 726 (726 blotted; second printing p359 reads 725 / 726)",
+    "found": "Collated word by word against chunks 0005-0006: agrees. 725C 'est igitur b in c ... quare et in c' printed, both printings (crux). 726A 'Anarcharsidis' printed. No foot notes, no Greek, no figures."
+   },
+   {
+    "page": "p369",
+    "from": "0727A",
+    "to": "0727C",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "727 / 728",
+    "found": "Left column 727A-727C to 'quo modo diximus.' (end of chunk 0006) collated word by word: agrees. The rest of the page (CAPUT XII on, 727C-728D) is chunk 0007, not collated in this stint (stint 1 read it at depth 'read'). No foot notes in the part collated."
+   },
+   {
+    "page": "w2 p356",
+    "from": "0720C",
+    "to": "0720C",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "719 / 720",
+    "found": "Second printing, consulted at 720C: 'aritmethicam' printed (as our scan); 'perspectivo' where our scan has 'perspectiva' (our scan construes; nothing changes)."
+   },
+   {
+    "page": "w2 p357",
+    "from": "0722A",
+    "to": "0722C",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "(left clipped) / 722",
+    "found": "Second printing, consulted at 721A-722C: left margin clipped at 721A 'quod'. 722A 'esse | tem unitatem' (as our scan); 'communis' and 'aritmeticae' where our scan has 'communia', 'arithmeticae' (our scan construes). 722B 'ex iisque' (as our scan)."
+   },
+   {
+    "page": "w2 p359",
+    "from": "0725C",
+    "to": "0725C",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "725 / 726",
+    "found": "Second printing, consulted at 725C: 'est igitur b in c, quod est non scintillare, quare et in c' (as our scan)."
+   }
+  ]
+ }
+}
