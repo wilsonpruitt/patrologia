@@ -1,0 +1,130 @@
+{
+ "_note": "Stint-scoped plate-read record, C7h (stint 8, the last) for 7787, 2026-12-04: chunks 0015 (821A-826C), 0016 (825C-829) and 0017 (829D-832A). MERGE INTO data/plate-reads.json under works.7787. Corners read FIRST on every page. 'full' = collated word by word against the TEI for the range named; 'sites' = read only at the sites named. Every page also read for notes of every layer: none. Markers fired: 0 [sic:], 0 [var:], 2 [cj:] (825 scheme, 827A; both read on both printings). Eight pending TEI patches (h1-h8).",
+ "7787": {
+  "series": "pl",
+  "volume": 64,
+  "reads": [
+   {
+    "page": "p416",
+    "copy": "our scan (first printing)",
+    "from": "0821A",
+    "to": "0822D",
+    "depth": "full",
+    "corners_read": "821 / 822",
+    "found": "Stint-8 range from 821A 'His igitur expeditis' (below the third figure's sixth-mode example, chunk 0014's) through both columns and the full-width table 'Primae figurae modi' rows Primus-Septimus at the foot: word by word, agrees with the TEI except 821B 'negatio vora' (a non-word; TEI the same): E11, pending patch h1, read on p406. 822C 'Omne homo animal est' (so printed; second printing the same). Every table cell (7 modes x 3 propositions + head) agrees. No note, no figure.",
+    "date": "2026-12-04",
+    "corners_checked": true
+   },
+   {
+    "page": "p417",
+    "copy": "our scan (first printing)",
+    "from": "0823",
+    "to": "0824B",
+    "depth": "full",
+    "corners_read": "823 / 82[4] (right corner blotted, reads 821; the sequence settles it)",
+    "found": "Page set in TIERS: the table continues full width (Octavus, Nonus; Secundae figurae modi 1-4; Tertiae figurae modi 1-7, every cell agrees with the TEI), then text in two short columns (823A left, 824A right), a full-width three-column scheme, two more tiers (823B/824B) each followed by a scheme. 824A 'de-|scripti·ne' (TEI 'descripti ne'): E11, pending patch h2; 824B 'octavi m'o-|di', a broken m (600 dpi; TEI 'nodi'): pending patch h3; both read on p407. Scheme row 'cadem' a broken e (TEI eadem). No note.",
+    "date": "2026-12-04",
+    "corners_checked": true
+   },
+   {
+    "page": "p418",
+    "copy": "our scan (first printing)",
+    "from": "0825",
+    "to": "0826D",
+    "depth": "full",
+    "corners_read": "825 / 826",
+    "found": "Tiered as p417 (schemes full width between two-column tiers; 825 left, 826 right). Agrees with the TEI except: 826A 'man at' (E11, patch h4); 825D 'impossib litatem' (E11, patch h5); the second-mode-of-the-second-figure scheme is crossed with an X and the label 'ma-|net' split across rows 1-2 (the TEI reads the diagonals but inserts 'malum': patch h6); the closing scheme labels only row 1 'eadem', rows 2-3 bare (600 dpi; TEI supplies eadem twice: patches h7-h8). 825 octavus scheme row 3 'Universaliter conversa, Omne bonum justum est.' -> [cj: Universaliter; read Particulariter]. All read on p408. No note.",
+    "date": "2026-12-04",
+    "corners_checked": true
+   },
+   {
+    "page": "p419",
+    "copy": "our scan (first printing)",
+    "from": "0827",
+    "to": "0828D",
+    "depth": "full",
+    "corners_read": "827 / 82[8] (right corner blotted, reads 823; the sequence settles it)",
+    "found": "Tiered (827 left, 828 right). Agrees with the TEI word by word. Four schemes crossed with an X (labels split along the diagonals: contra-|jacen., permut. ... contrajacen.); the TEI linearizes each diagonal as a line, which the English follows. 827A 'conclusionem quoque concedit, quae est, igitur justum bonum est' -> [cj: read nullum igitur justum bonum est], read on p409. No note.",
+    "date": "2026-12-04",
+    "corners_checked": true
+   },
+   {
+    "page": "p420",
+    "copy": "our scan (first printing)",
+    "from": "0829",
+    "to": "0830D",
+    "depth": "full",
+    "corners_read": "8[2]9 / 830 (left corner blotted)",
+    "found": "Tiered (829 left, 830 right). Agrees with the TEI word by word, every scheme row and label (seven crossed schemes, X between the rows, labels contra-|jacen./contra-|riae. split along the diagonals, decrossed by the TEI). Second printing p410 read at the schemes: same words; its sextus scheme row 3 right prints 'Quoddam bonum justum est.' where the first printing and the TEI have 'Quoddam justum malum non est.' (press variant; ours construes, nothing changes). No note.",
+    "date": "2026-12-04",
+    "corners_checked": true
+   },
+   {
+    "page": "p421",
+    "copy": "our scan (first printing)",
+    "from": "0831A",
+    "to": "0832A",
+    "depth": "full",
+    "corners_read": "831 / 832",
+    "found": "Top four lines of each column: 831A 'turbet, si quae hic' ... 832A 'mendaciumque meditabitur.' agree with the TEI. The work ends at 832A above a double rule; the title AN. MANL. SEV. BOETII DE SYLLOGISMO HYPOTHETICO LIBRI DUO. LIBER PRIMUS. and everything below is 7788 (C5's), not read here. No note.",
+    "date": "2026-12-04",
+    "corners_checked": true
+   },
+   {
+    "page": "p406",
+    "copy": "second printing (patrologiaecurs12unkngoog)",
+    "from": "0821B",
+    "to": "0822C",
+    "depth": "sites",
+    "corners_read": "821 / 822",
+    "found": "821B 'conceditur autem aequaliter et negatio vera.' (no 'et affirmatio'; 'vera' clean): patch h1. 822C 'Omne homo animal est' as the first printing. Table rows Primus-Septimus seen, agree.",
+    "date": "2026-12-04",
+    "corners_checked": true
+   },
+   {
+    "page": "p407",
+    "copy": "second printing (patrologiaecurs12unkngoog)",
+    "from": "0824A",
+    "to": "0824B",
+    "depth": "sites",
+    "corners_read": "823 / 824",
+    "found": "824A 'descriptione' clean (h2); 824B 'octavi modi' clean (h3). Same tiered setting.",
+    "date": "2026-12-04",
+    "corners_checked": true
+   },
+   {
+    "page": "p408",
+    "copy": "second printing (patrologiaecurs12unkngoog)",
+    "from": "0825",
+    "to": "0826D",
+    "depth": "sites",
+    "corners_read": "825 / 826",
+    "found": "825 octavus scheme row 3 'Universaliter conversa, Omne bonum justum est.' as the first printing ([cj:] fired). 826A 'maneat' (h4); 825D 'impossibilitatem' (h5); the crossed scheme 'ma-/net' with row 1 right 'Omne justum bonum est.' (h6); closing scheme labels: row 1 'eadem', rows 2-3 bare (h7-h8).",
+    "date": "2026-12-04",
+    "corners_checked": true
+   },
+   {
+    "page": "p409",
+    "copy": "second printing (patrologiaecurs12unkngoog)",
+    "from": "0827A",
+    "to": "0827A",
+    "depth": "sites",
+    "corners_read": "827 / 828",
+    "found": "827A 'conclusionem quoque concedit, quae est, igitur justum bonum est.' as the first printing ([cj:] fired).",
+    "date": "2026-12-04",
+    "corners_checked": true
+   },
+   {
+    "page": "p410",
+    "copy": "second printing (patrologiaecurs12unkngoog)",
+    "from": "0829",
+    "to": "0830C",
+    "depth": "sites",
+    "corners_read": "829 / 830",
+    "found": "Schemes of 829/830: same words as the first printing, incl. 830 row 'ria. Nullum bonum justum est.' (crux, rendered as printed); sextus scheme row 3 right 'Quoddam bonum justum est.' (press variant, see p420).",
+    "date": "2026-12-04",
+    "corners_checked": true
+   }
+  ]
+ }
+}

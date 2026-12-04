@@ -154,6 +154,54 @@
    "find": "Quartus modus tertiae figurae est quoties universali",
    "replace": "Quartus modus tertiae figurae est quoties ex universali",
    "why": "The TEI drops ex; both printings print it (C7g). Folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0821B",
+   "find": "vora. Caetera vero in syllogismi diffinitione",
+   "replace": "vera. Caetera vero in syllogismi diffinitione",
+   "why": "E11: first printing p416 vora; second printing p406 vera (C7h). Folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0824A",
+   "find": "declaratur descripti ne:",
+   "replace": "declaratur descriptione:",
+   "why": "TEI typo; plate descriptione (C7h). Folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0824B",
+   "find": "propositione octavi nodi",
+   "replace": "propositione octavi modi",
+   "why": "TEI typo; first printing broken m at 600 dpi, second printing modi (C7h). Folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0826A",
+   "find": "eadem conclusio man at negatio",
+   "replace": "eadem conclusio maneat negatio",
+   "why": "TEI typo; plate maneat (C7h). Folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0825D",
+   "find": "per impossib litatem, tertius in secundum,",
+   "replace": "per impossibilitatem, tertius in secundum,",
+   "why": "TEI typo; plate impossibilitatem (C7h). Folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0826",
+   "find": "<p>Omne justum bonum est manet Omne justum malum bonum est.</p>",
+   "replace": "<p>Omne justum bonum est manet Omne justum bonum est.</p>",
+   "why": "Crossed scheme: neither printing has malum (C7h). Folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0826",
+   "find": "<p>Quoddam justum virtus non est eadem Omne justum bonum est.</p>",
+   "replace": "<p>Quoddam justum virtus non est Omne justum bonum est.</p>",
+   "why": "Crossed scheme: neither printing labels this row eadem (C7h). Folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0826",
+   "find": "<p>Quoddam igitur justum bonum non est eadem Omne igitur justum virtus est.</p>",
+   "replace": "<p>Quoddam igitur justum bonum non est Omne igitur justum virtus est.</p>",
+   "why": "Crossed scheme: neither printing labels this row eadem (C7h). Folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
   }
  ]
 }
