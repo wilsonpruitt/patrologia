@@ -52,6 +52,18 @@
    "find": "nataralia. Locus ab efficientibus",
    "replace": "naturalia. Locus ab efficientibus",
    "why": "E11: first printing p602 vowel worn (nat?ralia); second printing p588 naturalia clean. Found by C3b after chunking; folded in by orchestrator 2026-12-03, chunk 0002 edited in place (stamps unchanged)."
+  },
+  {
+   "col": "1199A",
+   "find": "Tunc eum dicas vigilare",
+   "replace": "Tune eum dicas vigilare",
+   "why": "TEI Tunc; both printings Tune (p607; second printing). Found by C3c after chunking; folded in by orchestrator 2026-12-03, chunk 0004 edited in place (stamps unchanged)."
+  },
+  {
+   "col": "1199B",
+   "find": "Si Calum",
+   "replace": "Si Caium",
+   "why": "TEI Calum; both printings Caium (p607; second printing). Found by C3c after chunking; folded in by orchestrator 2026-12-03, chunk 0004 edited in place (stamps unchanged)."
   }
  ]
 }

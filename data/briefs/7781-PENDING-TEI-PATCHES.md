@@ -65,3 +65,24 @@ First printing = our scan `raw/scans/pl064/pl064.pdf` (page = (col + 15)/2); sec
 - Plate: first printing p602 left col. prints `nat?ralia`, the vowel worn (not legible as *u* or *a*); second printing p588 left col.
   prints `naturalia` clean. *nataralia* is no word; the construing reading is printed in the second printing, so E11 patches toward it.
 - Proposed: `{"col": "1189C", "find": "nataralia. Locus ab efficientibus", "replace": "naturalia. Locus ab efficientibus", "why": "... both printings named ..."}`.
+
+## Stint 3 (C3c, 2026-12-03): Book III, chunks 0003–0006 (cols 1195B–1206B). Open entries; the English renders the plate in each case, no marker.
+
+### 1199A, chunk 0004 ⟦s88⟧: *Tunc* → *Tune*
+
+- TEI (line 1659): `Tunc eum dicas vigilare, qui stertat? Quaestio de`
+- Plate: BOTH printings print `Tune eum dicas vigilare, qui stertat?` (first printing p607 left col., zoomed at 300 dpi; second printing
+  p593 left col.). *Tu-ne*, the interrogative the question mark asks for; the TEI's *Tunc* "then" is a digitization fault.
+- Proposed: `{"col": "1199A", "find": "Tunc eum dicas vigilare", "replace": "Tune eum dicas vigilare"}` (unique, line 1659).
+- English renders the plate: "Dost thou say that he is awake who snores?"
+
+### 1199B, chunk 0004 ⟦s103⟧: *Calum* → *Caium*
+
+- TEI (line 1686): `ex ea capitur argumentum hoc modo: Si Calum`
+- Plate: BOTH printings print `Si Caium` / `Gracchum` (first printing p607 left col., zoomed; second printing p593 left col.). *Calum* is no
+  name; the *i* read as *l*.
+- Proposed: `{"col": "1199B", "find": "hoc modo: Si Calum", "replace": "hoc modo: Si Caium"}` (unique, line 1686).
+- English renders the plate: "Caius Gracchus".
+
+
+✅ 2026-12-03 orchestrator: stint-3 entries 1199A Tune, 1199B Caium folded in (chunk 0004 edited in place).

@@ -338,3 +338,149 @@ right sense), ⟦s202⟧ and ⟦s204⟧ (father/son, procreator/procreated). Two
 Clean, no crux beyond those listed: ⟦s2⟧–⟦s8⟧, ⟦s10⟧–⟦s12⟧, ⟦s14⟧–⟦s21⟧, ⟦s23⟧, ⟦s25⟧, ⟦s27⟧–⟦s41⟧, ⟦s43⟧–⟦s44⟧, ⟦s46⟧–⟦s65⟧, ⟦s67⟧–⟦s88⟧,
 ⟦s90⟧–⟦s109⟧, ⟦s111⟧–⟦s114⟧, ⟦s116⟧–⟦s125⟧, ⟦s128⟧, ⟦s130⟧, ⟦s132⟧–⟦s136⟧, ⟦s139⟧–⟦s145⟧, ⟦s147⟧–⟦s173⟧, ⟦s175⟧–⟦s182⟧, ⟦s184⟧–⟦s194⟧,
 ⟦s196⟧–⟦s198⟧, ⟦s200⟧–⟦s208⟧, ⟦s210⟧–⟦s244⟧, ⟦s248⟧–⟦s268⟧, ⟦s270⟧–⟦s288⟧, ⟦s290⟧–⟦s294⟧, ⟦s296⟧.
+
+## Stint 3 (chunks 0003–0006)
+
+C3c (Opus, 2026-12-03). **Chunk 0003** (the bare head *LIBER TERTIUS.*, `## BOOK THREE.`, anchor `[1195]` as the Latin), **chunk 0004 (Book III,
+cols 1195B–1202B, ⟦s1⟧–⟦s154⟧, 2,614 Latin words, one printed paragraph)**, **chunk 0005 (the two diagram lists, figures f01–f03)** and **chunk
+0006 (the comparison, 1203A–1206B, the TEI's comparison table, table f04, the head *LIBER QUARTUS.*)** translated, and every column collated
+word by word at the plate while translating: first printing pp. 605 (below the rule) to 610 (above the rule), corners read on every page;
+second printing pp. 591–596 at every site (whole page viewed on 591, 593, 595, 596). §0–§2 and stint 2 kept throughout.
+
+**Apparatus fired in chunks 0003–0006: 0 `[sic:]` · 0 `[var:]` · 1 `[d:]` · 4 `[cj:]` · 0 `[ed:]` · 0 `[nt:]` (no `[cn:]`).** No foot note,
+no new figure, no paragraph break on any page of the range (the plate indents only the book's head and the two TEI paragraphs of the
+comparison, 1203A and 1203D, as §0 says). Book III's first paragraph = 2,614 words (chunk 0004), kept whole.
+
+### Bounds and layout (reported)
+
+- **1195B / 1196B.** Book III opens on p605 under the rule and *LIBER TERTIUS.* across both columns; the right column below the rule
+  is in band B (*tem ea dicuntur …*), so the TEI's `[1196B]` inside ⟦s11⟧ is the plate's layout. Checked at the plate.
+- **Figures.** f01–f03 sit in the full-width block below 1201B/1202B on p608 exactly where chunk 0005 has them; f04 on p610 (see §1
+  and stint 1). The English carries the same ids: f01, f02 caption *loci* → "places"; f03 empty; f04 *Themistii., Ciceronis.* →
+  "Themistius's., Cicero's." **Table f04: done as A8 did its tables (7764 f101, f137).** The table is inlined from
+  `data/plate-figures/7781/f04.html` in BOTH columns, so its cells stay in Migne's Latin; only the caption is translated. No English
+  table file was made (the figure files are not ours to touch). For the orchestrator, should an English table be wanted, the cells in
+  this file's renderings: *Ab usibus.* "From uses." / *Si ipse usus aliquid efficit.* "If the use itself effects something." → *Ab
+  efficientibus.* "From efficient causes."; *Si ipse usus efficitur.* "If the use itself is effected." → *Ab effectis.* "From effects.";
+  *Ab effectibus.* "From effects." / *Si effectus aliquid efficit.* "If the effect effects something." → "From efficient causes."; *Si
+  effectus efficitur.* "If the effect is effected." → "From effects."; *A corruptionibus* "From corruptions" → "From efficient causes.";
+  *A proportione.* "From proportion." → *A similibus.* "From likes."; *A transumptione.* "From transumption." / *Si sit ad majus. / ad
+  minus. / ad par.* "If it be to the greater. / to the less. / to the equal." → *A comparatione majorum. / Minorum. / Parium.* "From the
+  comparison of greater things. / Of lesser. / Of equal." The table's cells were checked against the plate p610 (and p596): they agree.
+- **The TEI's comparison table** (0006 ⟦p3⟧–⟦p21⟧) is text: the English keeps the pipe rows, Cicero's column left, Themistius's right,
+  as printed; ⟦p19⟧ *minorum.* / ⟦p20⟧ *parium.* "of lesser things." / "of equal things." (lower-case, as the plate sets them under
+  *A comparatione majorum.*); ⟦p21⟧ *A rei judicio* without a point, as printed.
+- **f04's position**: as stint 1 reported, the plate sets the table after *exemplum.* (1206B); the chunk sets it after *reservemus.*
+  The English follows the chunk.
+
+### TEI faults found while collating (filed in `data/briefs/7781-PENDING-TEI-PATCHES.md`; English renders the plate; no marker)
+
+1. **1199A ⟦s88⟧ *Tunc*.** Both printings *Tune* (p607 zoomed; p593). Rendered "Dost thou say that he is awake who snores?"
+2. **1199B ⟦s103⟧ *Calum*.** Both printings *Caium* (p607 zoomed; p593). Rendered "Caius Gracchus".
+
+### Markers
+
+- **1196B ⟦s12⟧ `[cj: *effectis*; read *affectis*, "from the things disposed"]`.** *Post haec eum locum qui ab effectis ducitur, in
+  convenientia membra partitus est.* Both printings *effectis* clean (p605 at 500 dpi; p591). The place Cicero now subdivides is the
+  fourth of ⟦s10⟧, *ex his rebus quae quodammodo affectae sunt*, and Boethius names it so again at ⟦s142⟧–⟦s143⟧ (*Ipsa vero quae affecta
+  sunt … inter affecta*); *ab effectis* is itself one of the subdivisions listed in the same sentence. Faithful "from effects" kept.
+- **1196C ⟦s19⟧ `[d: is]`.** *Dicam: Animal est* | *est substantia animata sensibilis*: *est* at the end of one line and the head of the
+  next, in BOTH printings (same line break, p605 / p591); the TEI carries both. A compositor's doubling at a line break; the second copy
+  marked. "An animal is [d: is] an animate sensible substance".
+- **1198B ⟦s75⟧ `[cj: *suscipiamur*; read *suspicemur*, "we suspect"]`.** *vel cum amare aliquem suscipiamur, quia fuerit ante congressus*.
+  Both printings *suscipiamur* (p606; p592). A real form (passive of *suscipio*), which does not construe with the infinitive clause;
+  the argument (a sign leads us to infer love) wants *suspicemur* (or *suspicamur*). Rendered as near the printed verb as English allows,
+  "when we take it up that someone loves", the conjecture beside it.
+- **1204B ⟦s25⟧ and 1205A ⟦p22⟧ ⟦s18⟧ `[cj: *partium*; read *parium*, "of equals"]`.** *A comparatione partium inter eos qui a simili
+  ducuntur esse putandus est*; *A comparatione partium Ciceronis, a similibus Themistii*. Both printings *partium* at both sites (p609 /
+  p595; p610 / p596). The place is Cicero's *a comparatione … parium* (0005 ⟦p48⟧ *Vel parium*, the tables' *parium.*, ⟦s28⟧ *a parium
+  comparatione*), and ⟦s26⟧ gives the reason (*in quantitate similitudinem esse paritatem*). "From the comparison of parts" kept.
+
+### Printing differences (second printing defective, first printing and TEI construe; crux only, nothing filed)
+
+- 1200A *maxima est differentiae* (p593; first p607 *differentia*); 1199D *medico in medicino* (p593; first *medicina*); 1200C *in
+  accidentibus vero et consequentibus* and *necessitus* (p593; first *antecedentibus*, *necessitas*); 1203B *communis est locus, cum
+  Themistius* (p595; first *eum*); 1204A *pluribus misus est* (p595; first *mistus*); 1204A *Ipsa enim consequentiae locum* without
+  *conditio* (p595; first *Ipsa enim conditio consequentiae*); 1206A *aptandus est quia ab efficientibus* (p596; first *qui*).
+
+### Plate and printing sites (no marker)
+
+- **1197A ⟦s32⟧ *cıementum*** on our scan (worn *r*): *crementum*, as the TEI; "increase".
+- **1198C ⟦s80⟧ *si sit antecedens, esse*:** the plate a comma, the TEI a semicolon. Punctuation only; the English follows the plate's
+  construction. Not filed.
+- **1204D ⟦p22⟧ ⟦s5⟧ *Themistii a substantia A partium*:** the plate a comma after *substantia* (second printing a point); the TEI no
+  point. The English sets a semicolon. Not filed.
+
+### Sense, as printed (no marker)
+
+- **⟦s16⟧ *diffinitione quoque totum esse necesse est, id est, quae totam rei … substantiam claudat*:** ablative *diffinitione* (both
+  printings, p605 zoomed) with a following *quae* that wants *diffinitionem*; rendered "by definition too the whole must be, that is, by
+  one which encloses …".
+- **⟦s17⟧ *quae uniuscujusque rei quidem esse designat*:** both printings *quidem*; the formula is surely *quid esse* (what it is to be).
+  *quidem* construes as a particle; rendered "designates the being indeed of each thing". A candidate for the blind read; no marker
+  (the faithful English is thin rather than false).
+- **⟦s47⟧, ⟦s52⟧ *in eo quod quid (sit) praedicatur*:** "in respect of what they are" (the plural of the things predicated of).
+- **⟦s59⟧ *rector … rector*:** "ruler" both times, so the likeness of ⟦s60⟧ holds; *gubernator* "steersman".
+- **⟦s69⟧ *a negantibus*, ⟦s71⟧ *negantibus*:** "from negating things"; ⟦s67⟧ *negativa* "negative". *adversa* "adverse", *privantia*
+  "privative".
+- **⟦s7⟧ ff. *haerere*:** "to be fixed" (not in §0; kept apart from *inhaerere* "inhere", *adhaerere* "adhere", *adhaerescere* "cleave").
+- **⟦s119⟧ *Hoc enim significat, illa significatur*:** "this signifies, that is signified" (*hoc* the name, *illa* the thing).
+- **⟦s142⟧ *pluresque partes eorum quae in divisione Themistii posita sunt substantiae consequentia*:** no verb of its own; read with
+  *partitus est*, "and more parts of those which … are posited as the consequents of the substance". As printed.
+- **⟦s150⟧ *oxygonium … vel tribus lateribus aequalibus, vel duobus inaequalibus*** and **⟦s152⟧ the scalene *vel orthogonium, vel
+  ambligonium*** (no *oxygonium*): geometrically short (an acute triangle can be isosceles or scalene; a scalene can be acute), but both
+  printings so (p608 / p594), and the series ⟦s148⟧–⟦s151⟧ is otherwise sound. Boethius's own looseness or an early fault; no
+  single-word conjecture settles ⟦s150⟧ (*aequalibus* or *tribus inaequalibus*). As printed, no marker.
+- **⟦s146⟧ *orthogoniae, oxygoniae, ambligoniae*** (and the singulars): Greek names in Latin letters, italic as §1.
+- **0006 ⟦s14⟧** runs two Latin sentences across `[1203C] … [1204A]` under one stamp (the segmenter's), kept as two English sentences
+  under ⟦s14⟧ with both anchors where the Latin has them; likewise ⟦s21⟧ across `[1206A]` and ⟦s29⟧ across `[1205B]`.
+- **0006 ⟦s27⟧ *quem Cicero, sicut Themistius, a rei judicio esse proposuit*:** Cicero's name for it is *ab auctoritate* (⟦p21⟧); as
+  printed, "which Cicero, as Themistius, set forth to be from judgement of the thing".
+- **0006 ⟦s24⟧ *ab effectibus … ab effectis*:** §0 renders Themistius's *ab effectibus* and Cicero's *ab effectis* both "from effects";
+  kept, so here "From effects … is the place which Tullius called from effects" (the Latin pane and table f04 keep the two forms apart).
+  ⚑ For the orchestrator: if the tier wants the two told apart in English, the place is §0.
+- **0006 ⟦s7⟧ *dolus malus*:** "malicious fraud"; *persequare, arguas* second person, "thou pursuest", "thou arguest" (Pattern 17), as
+  ⟦s88⟧, ⟦s92⟧, ⟦s96⟧ in 0004.
+
+### Glossary additions (stint 3; later stints keep)
+
+| Latin | English | note |
+|---|---|---|
+| *haerere* | to be fixed | 0004 ⟦s7⟧–⟦s9⟧, ⟦s14⟧, ⟦s73⟧, ⟦s134⟧ |
+| *affectus (ad id); affecta* | disposed (towards it); the things disposed | 0004 ⟦s10⟧, ⟦s141⟧–⟦s143⟧; Cicero's fourth source |
+| *adjunctum; adjungere; conjunctum* | adjunct; to adjoin; thing conjoined | ⟦s12⟧ *ex conjunctis* "from things conjoined" |
+| *adversa; privantia; relativa; negativa / negantia* | adverse; privative; relative; negative / negating | ⟦s67⟧–⟦s71⟧ |
+| *subsequi; subsequens* | to follow after; subsequent | ⟦s78⟧, ⟦s86⟧, ⟦s129⟧ |
+| *effector; efficere; efficiens; effectus; effectum / effecta* | effector; to effect; efficient; effect; effect / effects | |
+| *partitio; partiri* | partition; to partition | kept apart from *divisio* "division" |
+| *descriptio* (of the tables) | description | 0006 ⟦s28⟧, ⟦p22⟧: the word, not "table" |
+| *formula* | formula | 0006 ⟦p22⟧ ⟦s1⟧, ⟦s20⟧ |
+| *tractatio* | treatment | 0006 ⟦s6⟧, ⟦s21⟧ |
+| *reducere* | to bring back | 0006 ⟦p22⟧ |
+| *Tulliana divisio; Themistiana divisio* | the Tullian division; the Themistian division | |
+| *orthogonius, oxygonius, ambligonius* | *orthogonium* etc., italic as printed | ⟦s146⟧–⟦s152⟧ |
+| *dolus malus* | malicious fraud | 0006 ⟦s7⟧ |
+
+### Polarity read (own, stint 3)
+
+Read the English of 0004 ⟦s1⟧–⟦s154⟧ and 0006 against the Latin, every negative carried and checked one by one: 0004 ⟦s1⟧ *nihil mirum*;
+⟦s2⟧ *non una, sed plures*; ⟦s4⟧ *nihil extra … nihil ultra*; ⟦s19⟧ *arbor non est … Non sunt igitur*; ⟦s21⟧ *abest … abesse*; ⟦s26⟧–⟦s27⟧
+*neque … neque … neque … nulla … non esse*; ⟦s29⟧ *absunt … abesse*; ⟦s32⟧ *neque … neque … neque … non igitur*; ⟦s37⟧ *non diffinivimus, sed*;
+⟦s49⟧ *substantia non est … non est*; ⟦s55⟧ *esse vel non esse*; ⟦s59⟧ *ne … quidem … sed*; ⟦s64⟧ *minime*; ⟦s66⟧ *non idem*; ⟦s67⟧ *vivere,
+non vivere*; ⟦s69⟧ *non me accusas … non fecisse*; ⟦s71⟧ *non posse … absque se … non posse*; ⟦s74⟧ *Neque … necessaria, sed*; ⟦s75⟧ each of the
+six cases (met/not loved, not met/loved, walking/no noise, not walking/noise, nothing atrocious/trembles, done it/not tremble), checked
+pair by pair; ⟦s78⟧ *Neque … nec*; ⟦s80⟧ *neque*; ⟦s84⟧ *non concubuit … non igitur peperit*; ⟦s91⟧ *non semper … sed*; ⟦s94⟧, ⟦s98⟧ *abesse
+non posse*, *non abfuit*; ⟦s100⟧ *cur non*; ⟦s103⟧ *cur non*; ⟦s110⟧ *nihil … necessarium*; ⟦s113⟧ *non de his … sed … non sibi … sed*;
+⟦s117⟧ *non diffinit, sed*; ⟦s121⟧ *neque aliter … nisi … non potest, nisi*; ⟦s128⟧ *nulla … maxima*; ⟦s130⟧ *nihil … non habita … non fuerit*;
+⟦s144⟧ *non eadem parte*. The comparatives checked against their examples: ⟦s99⟧–⟦s105⟧ (comparison of the greater = the less compared to
+the greater, maxim greater → lesser; of the lesser = the greater compared to the lesser, maxim lesser → greater; each example runs the
+maxim's way); ⟦s148⟧–⟦s152⟧ each triangle class (*aequalibus / inaequalibus*, *duobus / tribus*) as printed. 0006: ⟦s5⟧ *esse vel non
+esse*; ⟦s21⟧ *non tam … quam*; ⟦s19⟧ *fieri non potest ut non* (double negative kept: "it cannot be that … are not"); ⟦s20⟧ *non videatur*;
+direction in ⟦s17⟧–⟦s21⟧ (which goes before, which follows on) and ⟦s22⟧–⟦s28⟧ (each Themistius place to its Cicero place), against the
+tables and f04. Four printed sites read against their context and marked (⟦s12⟧ *effectis*, ⟦s75⟧ *suscipiamur*, 0006 ⟦s25⟧ and ⟦p22⟧ ⟦s18⟧
+*partium*); ⟦s17⟧ *quidem* and ⟦s150⟧ noted. No defect of ours found in the English.
+
+Clean, no crux beyond those listed: 0003; 0004 ⟦s1⟧–⟦s6⟧, ⟦s8⟧–⟦s11⟧, ⟦s13⟧–⟦s15⟧, ⟦s18⟧, ⟦s20⟧–⟦s46⟧, ⟦s48⟧–⟦s51⟧, ⟦s53⟧–⟦s58⟧,
+⟦s60⟧–⟦s66⟧, ⟦s68⟧, ⟦s70⟧, ⟦s72⟧–⟦s74⟧, ⟦s76⟧–⟦s79⟧, ⟦s81⟧–⟦s87⟧, ⟦s89⟧–⟦s102⟧, ⟦s104⟧–⟦s118⟧, ⟦s120⟧–⟦s141⟧, ⟦s143⟧–⟦s145⟧,
+⟦s147⟧–⟦s149⟧, ⟦s151⟧, ⟦s153⟧–⟦s154⟧; 0005 all; 0006 ⟦p1⟧, ⟦p2⟧ ⟦s1⟧–⟦s6⟧, ⟦s8⟧–⟦s13⟧, ⟦s15⟧–⟦s20⟧, ⟦s22⟧–⟦s23⟧, ⟦s26⟧, ⟦s28⟧,
+⟦p3⟧–⟦p18⟧, ⟦p22⟧ ⟦s1⟧–⟦s4⟧, ⟦s6⟧–⟦s17⟧, ⟦s19⟧–⟦s28⟧, ⟦s30⟧, ⟦p23⟧–⟦p24⟧.

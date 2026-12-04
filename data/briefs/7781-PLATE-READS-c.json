@@ -1,0 +1,131 @@
+{
+ "_note": "Stint-scoped plate-read record, C3c (stint 3) for 7781 De differentiis topicis, 2026-12-03. MERGE INTO data/plate-reads.json under works.7781 alongside 7781-PLATE-READS-a.json and -b.json. Corners read FIRST on every page. First printing pp. 605 (below the rule) to 610 (above the rule) = chunks 0003-0006 (Book III, cols 1195B-1206B, and the head LIBER QUARTUS), collated WORD BY WORD while translating (depth 'full'). Second printing pp. 591-596 read at the sites (depth 'site'). RESULT: 2 TEI faults filed in data/briefs/7781-PENDING-TEI-PATCHES.md (1199A Tunc, 1199B Calum); 4 [cj:] fired (1196B effectis, 1198B suscipiamur, 1204B partium, 1205B partium) and 1 [d:] (1196C est est), both printings read at each; 0 [sic:] / [var:]; no foot notes, no new figures, no paragraph break in the range.",
+ "7781": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 15)/2, corners read on p605 = 1195/1196 ... p610 = 1205/1206",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing, a different setting); PDF page = (column - 13)/2, corners read on p591 = 1195/1196 ... p596 = 1205/1206",
+  "reads": [
+   {
+    "page": "p605",
+    "from": "1195B",
+    "to": "1196D",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "1195 / 1196",
+    "found": "Book III's opening under the rule and 'LIBER TERTIUS.' (both columns; Book II above was collated by stint 2): collated word by word against src/latin/7781/0004.md ⟦s1⟧-⟦s28⟧. Agrees with the TEI. 1196B 'eum locum qui ab effectis ducitur' printed clean, zoomed at 500 dpi: [cj: *effectis*] fired. 1196C 'diffinitione quoque totum esse necesse est' (zoomed; ablative, as the TEI). 1196C 'quidem esse designat' as the TEI. 1196C 'Dicam : Animal est' at a line end, 'est substantia animata' at the head of the next line: the plate doubles 'est' (TEI the same): [d:] fired. Band letters: left C at 'vero quod alii primi', D at 'bere partes proposuerit'; right C at 'omnium et natura', D at 'propositio: Unde diffinitio'; the right column below the rule opens in band B ('tem ea dicuntur'), as the TEI's [1196B]. No foot note, no Greek, no figure, no paragraph break."
+   },
+   {
+    "page": "p606",
+    "from": "1197A",
+    "to": "1198D",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "1197 / 1198",
+    "found": "Both columns collated word by word (⟦s28⟧-⟦s87⟧): agrees with the TEI. 1197A worn 'cıementum' = crementum. 1198B 'vel cum amare aliquem suscipiamur' printed clean (also second printing p592): [cj: *suscipiamur*] fired. 1198C 'si sit antecedens, esse necesse est' with a comma (TEI semicolon; punctuation only, not filed). No foot note, no figure, no paragraph break."
+   },
+   {
+    "page": "p607",
+    "from": "1199A",
+    "to": "1200D",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "1199 / 1200",
+    "found": "Both columns collated word by word (⟦s87⟧-⟦s137⟧). Agrees with the TEI except: 1199A 'Tune eum dicas vigilare' (zoomed; TEI 'Tunc') and 1199B 'Si Caium Gracchum' (zoomed; TEI 'Calum'): both also on the second printing p593, filed in data/briefs/7781-PENDING-TEI-PATCHES.md. 1200C 'in antecedentibus vero et consequentibus maxima' and 'nulla est necessitas' as the TEI. No foot note, no figure, no paragraph break."
+   },
+   {
+    "page": "p608",
+    "from": "1201A",
+    "to": "1202B",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "1201 / 1202",
+    "found": "Both columns collated word by word (⟦s137⟧-⟦s154⟧, the triangle divisions read as printed: 1202A oxygonium 'vel duobus inaequalibus', 1202B the scalene 'vel orthogonium, vel ambligonium' only; also so on the second printing p594). Then the full-width diagram block below 1201B/1202B collated against src/latin/7781/0005.md: title 'Themistii divisio.', tree f01 (circle 'loci'), the three lists 'In ipso.' (1-14, '13 A corruptionibus.' with 'Ab usibus.' unnumbered under it), 'Extrinsecus.' (1-7), 'Medii.' (unnumbered), title 'M. Tullii divisio.', tree f02 (circle 'loci'), labels 'Ab ipso.' / 'Extrinsecus.', f03 (inverted V; vertical stroke), and the first lines of Cicero's lists 'A toto. Ab antecedentibus. / A partibus. A consequentibus. Ab auctoritate.': all as the TEI chunk. No foot note."
+   },
+   {
+    "page": "p609",
+    "from": "1203A",
+    "to": "1204D",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "1203 / 1204",
+    "found": "Top: the rest of Cicero's two lists ('A nota. … Ab adjunctis.' | 'A repugnantibus. … Vel parium.'), as chunk 0005. Both columns of text collated word by word (chunk 0006 ⟦p2⟧ ⟦s1⟧-⟦s28⟧), the TEI's comparison table ('Tulliana divisio.' | 'Themistii divisio.', 18 rows, '… majorum. / minorum. / parium.' and 'A rei judicio' with no point) and ⟦p22⟧ ⟦s1⟧-⟦s5⟧: agrees with the TEI (as patched by stint 1). 1204B 'A comparatione partium inter eos qui a simili' printed clean (also second printing p595): [cj: *partium*] fired. 1204D 'Themistii a substantia, A partium' with a comma (TEI no point). No foot note."
+   },
+   {
+    "page": "p610",
+    "from": "1205A",
+    "to": "1206B",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "1205 / 1206",
+    "found": "Both columns above table f04 collated word by word (⟦s5⟧-⟦s29⟧), the table f04 checked cell by cell against data/plate-figures/7781/f04.html (agrees), and the two lines per column below it ('Ac de dialecticis … reservemus.') above the rule and 'LIBER QUARTUS.': agrees with the TEI. 1205B 'A comparatione partium Ciceronis' printed clean (also second printing p596): [cj: *partium*] fired. Book IV's text below the rule is chunk 0007, not collated here. No foot note."
+   },
+   {
+    "page": "p591",
+    "from": "1195B",
+    "to": "1196D",
+    "depth": "site",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "1195 / 1196",
+    "found": "Second printing: 1196B 'qui ab effectis ducitur' and 1196C 'Animal est' / 'est substantia' at the line break, both as the first printing; same line breaks there."
+   },
+   {
+    "page": "p592",
+    "from": "1197A",
+    "to": "1198D",
+    "depth": "site",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "— / 1198 (left corner outside the crop read)",
+    "found": "Second printing: 1198B 'vel cum amare aliquem suscipiamur' as the first printing."
+   },
+   {
+    "page": "p593",
+    "from": "1199A",
+    "to": "1200D",
+    "depth": "site",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "1199 / 1200",
+    "found": "Second printing, whole page viewed: 1199A 'Tune eum dicas', 1199B 'Si Caium Gracchum' as the first printing (against the TEI). Printing differences, the first printing construing, crux only: 1200C 'in accidentibus vero et consequentibus' and 'nulla est necessitus' (first printing 'antecedentibus', 'necessitas'); 1200A 'maxima est differentiae' (first 'differentia'); 1199D 'medico in medicino' (first 'medicina')."
+   },
+   {
+    "page": "p594",
+    "from": "1201A",
+    "to": "1202B",
+    "depth": "site",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "1201 / 1202",
+    "found": "Second printing, text above the diagrams: 1202A oxygonium 'vel duobus inaequalibus continetur' and 1202B 'vel orthogonium, vel ambligonium esse necesse est' as the first printing."
+   },
+   {
+    "page": "p595",
+    "from": "1203A",
+    "to": "1204D",
+    "depth": "site",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "1203 / 1204",
+    "found": "Second printing, whole page viewed: 1204B 'A comparatione partium' as the first printing. Printing differences, the first printing construing, crux only: 1203B 'communis est locus, cum Themistius' (first 'eum'); 1204A 'pluribus misus est' (first 'mistus'); 1204A 'Ipsa enim consequentiae locum' without 'conditio' (first 'Ipsa enim conditio consequentiae'); 1204D 'a substantia. A partium' with a point."
+   },
+   {
+    "page": "p596",
+    "from": "1205A",
+    "to": "1206B",
+    "depth": "site",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "1205 / 1206",
+    "found": "Second printing, whole page viewed: 1205B 'A comparatione partium Ciceronis' as the first printing; table as f04.html. Printing difference, crux only: 1206A 'aptandus est quia ab efficientibus' (first 'qui')."
+   }
+  ]
+ }
+}
