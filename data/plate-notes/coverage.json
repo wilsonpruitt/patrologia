@@ -1686,16 +1686,28 @@
    "result": "Checked zero: no foot-of-page apparatus of any layer (numbered, asterisk or letter) on any of the nine pages, and no raised key in the text. The work begins under its title at the foot of 875/876 (875D/876D) and ends at 891A/892A on p451 above the rule that opens Liber de diffinitione (7782). data/plate-notes/7784.tsv is header-only by design (injector dry-run: 0 notes, 0 injected, 0 skipped). No paragraph break anywhere in the work on either printing (one run-on paragraph, one chunk of 6,230 words); no figure, diagram or table."
   },
   {
-     "idno": "7772",
+   "idno": "7772",
+   "series": "pl",
+   "volume": 64,
+   "tier": 3,
+   "coverage": "full",
+   "notes_recovered": 0,
+   "notes_placed": 0,
+   "columns": "1007C-1040D (whole work)",
+   "method": "Every plate page read in full, 2026-12-03, by the C2a stint (stint 1 of Tier C C2), corners read first on every page: our scan raw/scans/pl064/pl064.pdf pp. 511-527, PDF page = (column + 15)/2; second printing raw/scans/pl064-w2 PDF page = (column - 13)/2 (p498, 500-502 corners read). Line-geometry scan of every column for paragraph breaks.",
+   "result": "Checked zero: no foot-of-page apparatus of any layer on any of the 17 pages (foot of p524 carries only the signature PATROL. LXIV. 33; a raised speck at 1029B is not a key). No Greek, no figure or table. Plate paragraphs = the TEI's 24."
+  },
+  {
+     "idno": "7781",
      "series": "pl",
      "volume": 64,
      "tier": 3,
      "coverage": "full",
-     "notes_recovered": 0,
-     "notes_placed": 0,
-     "columns": "1007C-1040D (whole work)",
-     "method": "Every plate page read in full, 2026-12-03, by the C2a stint (stint 1 of Tier C C2), corners read first on every page: our scan raw/scans/pl064/pl064.pdf pp. 511-527, PDF page = (column + 15)/2; second printing raw/scans/pl064-w2 PDF page = (column - 13)/2 (p498, 500-502 corners read). Line-geometry scan of every column for paragraph breaks.",
-     "result": "Checked zero: no foot-of-page apparatus of any layer on any of the 17 pages (foot of p524 carries only the signature PATROL. LXIV. 33; a raised speck at 1029B is not a key). No Greek, no figure or table. Plate paragraphs = the TEI's 24."
+     "notes_recovered": 2,
+     "notes_placed": 2,
+     "columns": "1173B-1216D (whole work)",
+     "method": "Every plate page read in full, 2026-12-03, by the C3a stint, corners read first on every page: our scan raw/scans/pl064/pl064.pdf pp. 594-615, PDF page = (column + 15)/2; second printing raw/scans/pl064-w2 PDF page = (column - 13)/2 (p580, 594-596, 600 corners read).",
+     "result": "Two asterisk-layer notes, both at the foot of p614: * after negotio (1214C) and ** after non relinquit (1214D); both injected (the ** key taught to the scripts by the orchestrator 2026-12-03). No numbered notes. Four figures (f01-f03 the Themistius/Cicero trees and stroke; f04 the comparison table, transcribed) in data/plate-figures/7781. Migne's inline [F. recte] at 1210B is in the TEI."
   },
   {
    "idno": "7782",
@@ -1756,6 +1768,15 @@
    "coverage": "full",
    "notes_recovered": 3,
    "notes_placed": 3
+  },
+  {
+   "idno": "7781",
+   "series": "pl",
+   "volume": 64,
+   "tier": 3,
+   "coverage": "full",
+   "notes_recovered": 2,
+   "notes_placed": 2
   }
  ],
  "fields": {

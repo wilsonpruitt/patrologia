@@ -1,4 +1,6 @@
-# 7781 *De differentiis topicis*: TEI faults found AFTER chunking (not applied; later stints may not re-chunk)
+# 7781 *De differentiis topicis*: TEI faults found AFTER chunking (later stints may not re-chunk)
+
+✅ 2026-12-03 orchestrator: BOTH entries below RESOLVED (1176A *sunt* in tei-patches + chunk 0000 edited in place; ** key taught to the scripts and the note injected). Later stints append new entries below.
 
 Each entry: column, sentence, what the TEI has, what the plate prints, evidence. The English renders the plate; the crux is in
 `src/english/7781/cruces.md`. The orchestrator decides whether to fold these into `data/tei-patches/7781.json` and re-chunk (which
