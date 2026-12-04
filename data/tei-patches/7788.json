@@ -152,6 +152,36 @@
    "find": "lector agnosca.",
    "replace": "lector agnoscat.",
    "why": "E11: first printing p430 agno-|sca without t; second printing p422 agnoscat. (C5c). Folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0857D",
+   "find": "qui ita proponitur; si non est",
+   "replace": "qui ita proponitur: si non est",
+   "why": "Punctuation: colon in both printings (our scan p432, second printing p424) (C5d). Folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0859A",
+   "find": "complexio nullam faciet\ncessitatem:",
+   "replace": "complexio nullam faciet\nnecessitatem:",
+   "why": "E11: first printing (our p433, third copy p436) faciet | cessitatem; second printing p425 necessitatem (C5d). Folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0859B",
+   "find": "syllogismum. In\naequimoda vero",
+   "replace": "syllogismum.\nInaequimoda vero",
+   "why": "Word division at a line break: both printings set In | aequimoda with no hyphen; only Inaequimoda construes (s5 non aequimode praedicari) (C5d; orchestrator confirms). Folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0862C",
+   "find": "dico quia si <hi>b,</hi> \nerit <hi>c,</hi> nam quoniam ita propositum est, si est non esset <hi>a,</hi> ",
+   "replace": "dico quia si est <hi>b,</hi> \nerit <hi>c,</hi> nam quoniam ita propositum est, si non esset <hi>a,</hi> ",
+   "why": "Digitization moved est between clauses; both printings (our p434, second printing p426) si est b ... si non esset a (C5d). Folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0863B",
+   "find": "secundae quidem figurae in\naequimodas complexiones",
+   "replace": "secundae quidem figurae\ninaequimodas complexiones",
+   "why": "Word division at a line break: both printings (third copy p438, second printing p427) in | aequimodas, no hyphen; only inaequimodas construes (C5d; orchestrator confirms). Folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
   }
  ]
 }

@@ -36,3 +36,23 @@ printing p421 a point = TEI; the TEI construes); 853A *ponendus est, ut* (first 
 No `0853B`/`0854B` anchor is proposed: the first printing (p430) prints no B on 853/854.
 
 ✅ 2026-12-04 orchestrator: stint-3 entries folded in. 850C: the proposed find would have DELETED the <pb n="0850C"/> anchor; folded instead as <pb …/> <hi>c</hi>, anchor kept. 853A agnoscat. denegare: s160 "is denied" left (sense is plain negation there).
+
+## Stint 4 (C5d, 2026-12-04; chunks 0005–0007)
+
+Finds are given EXACTLY as they stand in `sources/pl/tei/7788.xml` (`\n` = the TEI's line break; a trailing space is part of the find
+where shown; each find checked to occur ONCE; no find contains a `<pb …/>`).
+
+| col. | sentence | TEI (find) | patch to (replace) | evidence | kind |
+|---|---|---|---|---|---|
+| 0857D | 0005 s30 | `qui ita proponitur; si non est` (TEI line 1757) | `qui ita proponitur: si non est` | colon in both printings: our scan p432, second printing p424 | punctuation, plate clean |
+| 0859A | 0005 s45 | `complexio nullam faciet\ncessitatem:` (TEI lines 1828–1829) | `complexio nullam faciet\nnecessitatem:` | first printing (our scan p433; third copy p436): *faciet \| cessitatem*, no hyphen, no *ne-*; second printing p425 *necessitatem* clean | E11, toward the construing printing |
+| 0859B | 0007 s4 | `syllogismum. In\naequimoda vero` (TEI lines 1862–1863) | `syllogismum.\nInaequimoda vero` | both printings (our scan p433 at 600 dpi; second printing p425): *In* ends the line, *aequimoda* begins the next, no hyphen; only *Inaequimoda* construes (s5 *non aequimode praedicari*) | word division at a line break |
+| 0862C | 0007 s41 | `dico quia si <hi>b,</hi> \nerit <hi>c,</hi> nam quoniam ita propositum est, si est non esset <hi>a,</hi> ` (TEI lines 2046–2047, trailing spaces included) | `dico quia si est <hi>b,</hi> \nerit <hi>c,</hi> nam quoniam ita propositum est, si non esset <hi>a,</hi> ` | our scan p434 *dico quia si est b, erit c, … si non esset a*; second printing p426 the same | digitization fault (*est* moved from one clause to the other) |
+| 0863B | 0007 s49 | `secundae quidem figurae in\naequimodas complexiones` (TEI lines 2096–2097) | `secundae quidem figurae\ninaequimodas complexiones` | both printings (third copy p438; second printing p427): *in* ends the line, *aequimodas* begins the next, no hyphen; only *inaequimodas* construes (*si vero aequimodae sint, nullus omnino fit syllogismus*) | word division at a line break |
+
+Not filed (kept as the TEI has it): 856A *talis sit, ut* (first printing a comma with a speck, second printing a comma = TEI); 861A *qui
+medietate* (first printing = TEI; second printing *quia*; both construe). The `[sic:]` sites 857A *lapsis* and 858B *ut si vel* are
+Migne's in both printings and stay. ⚠ The two word-division entries (0859B, 0863B) are a judgement on an undecided plate: the
+orchestrator confirms or declines; the English already reads "non-equimodal" at both.
+
+✅ 2026-12-04 orchestrator: stint-4 entries folded in (all five; the two line-break word divisions 859B/863B confirmed as single words).

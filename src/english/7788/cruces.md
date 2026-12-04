@@ -404,3 +404,132 @@ non esse invitale*, s27 *et non esse et esse*), the syllogism catalogue s32–s4
 proposition (which is how the two `[cj:]` at s35–s36 were found; every other conclusion is valid), the list lines of 0003 against the
 plate one by one, and 0004 s1–s17, s19–s30 (each conclusion checked as above: all valid), s35's eight examples, and the eight first-
 figure lines. Apart from the two `[cj:]` sites, no polarity reversal found.
+
+## Stint 4 (chunks 0005–0007)
+
+C5d, Opus, 2026-12-04. Translated chunk 0005 (856A–860A, `⟦s1⟧`–`⟦s48⟧`, the close of Book I), chunk 0006 (the head *LIBER
+SECUNDUS.*, "BOOK TWO.") and chunk 0007 (859B–863C, `⟦s1⟧`–`⟦s52⟧`, ending *Sunt autem omnes aequimodae complexiones hae:* above the
+list that is chunk 0008). Collated word by word at the plate: **our scan p431 (855/856, from 856A *Ergo si ratio*), p432 (857/858),
+p433 (859/860), p434 (861/862)**; cols 863A–C on the **third copy p438 (863/864, first printing; corners 863 / 864 read, so page =
+(col + 13)/2 holds here)**. Second printing read at every site below: **p423 (855/856), p424 (857/858), p425 (859/860), p426
+(861/862), p427 (863/864)**, corners read on each. §0–§2 and Stints 2–3 kept unchanged.
+
+**Apparatus fired in 0005–0007: 2 `[sic:]` · 0 `[var:]` · 1 `[d:]` · 4 `[cj:]` · 0 `[ed:]` · 0 `[nt:]`.** No notes, no figures, no
+Greek on these pages (a checked zero).
+
+**Layout of p433 (859/860).** Book I ends across the top of the page in two short columns (859A *tas invenitur* … *non ne-*, then
+860A *cesse est vel esse irrationale* … *tractabitur.*), a rule, the head *LIBER SECUNDUS.* set full width, and Book II begins below
+it in col. 859 (859B *Conditionalium propositionum*, indented: one of the three indented first lines of §"chunk 0000"), running on
+into 860B–D. That is why the TEI goes 0859A → 0860A → `[0859]` (chunk 0006) → 0859B. Band letters at the TEI's anchors throughout
+(the first printing sets A only beside 860 at the head of p433, as the TEI's `[0860A]`).
+
+### Glossary additions (keep)
+
+| Latin | English | Notes |
+|---|---|---|
+| *colligentia* | the collecting | 856A *ratio colligentiae* "the ratio of the collecting"; beside *collectio* "collection" (§0) |
+| *imperfectus syllogismus; testimonium probationis* | imperfect syllogism; the testimony of a proof | 856B |
+| *ponendo / auferendo assumere; auferre; tollere* | to assume by positing; to remove; to take away | 858A–B |
+| *volumen* | volume | 860A *sequenti vero volumine* "in the following volume" (= Book II) |
+| *aequimodus / inaequimodus / non aequimodus; aequimode praedicari* | equimodal / non-equimodal; to be predicated equimodally | §0 kept; *in aequimodas* at 859B and 863B rendered "non-equimodal" (below) |
+| *complectibilis* | complectible | §0 kept (863C) |
+| *ratus* | fixed | §0 kept; 861D *consequentiae ratus esse constabat* "it stood agreed that [the order] of the consequence was fixed" (*ratus* masculine with no expressed noun; *ordo consequentiae*, s11/s15, supplied in brackets) |
+| *nihil ad b* | nothing to *b* | 860B, 861D, 862B, 862D: the idiom kept literally |
+| *lapis, lignum, corpus animatum, risibile, vivere, arbores, herbae, vegetari* | stone, wood, animate body, risible, to live, trees, grasses, to be quickened | the examples of 856D–863B; *c vivere* "*c* to live" |
+
+### Plate and printing sites (PENDING patches: `data/briefs/7788-PENDING-TEI-PATCHES.md`; the English renders the plate)
+
+- **859A (0005 s45) *complexio nullam faciet | cessitatem*. E11, NO `[sic:]`.** First printing, read on BOTH its photographs (our scan
+  p433, third copy p436 per stint 1): *faciet* ends the line, *cessitatem* begins the next, no hyphen, no *ne-*. **Second printing p425:
+  *necessitatem*, clean.** So this is a printing difference, not Migne's text: under E11 the English follows the construing printing
+  ("the complexion will make no necessity"), no marker (a printing difference accuses no one), and the TEI is filed toward *necessitatem*.
+  Stint 1's `[sic:]` candidate is therefore withdrawn.
+- **859B (0007 s4) *In | aequimoda vero secundae figurae propositio* and 863B (s49) *secundae quidem figurae in | aequimodas complexiones*.
+  Read "non-equimodal", no marker; filed as one word.** On BOTH printings (first: our scan p433, 600 dpi, and third copy p438; second:
+  p425, p427), *In* / *in* is the last word of its line and *aequimoda(s)* the first of the next, with **no hyphen and no point**: the
+  plate does not decide the word division, and the TEI's space is a transcription choice at a line break (CLAUDE.md, "a hyphen at a
+  line or column break": the break is the first hypothesis). Only *inaequimoda(s)* construes: s4's example (*si est a, est b, si autem
+  non est a, est c*) is the one s5 calls *non aequimode praedicari*, s3 has just said equimodals make no syllogism, and s49 closes the
+  survey of the syllogisms (all non-equimodal) with *si vero aequimodae sint, nullus omnino fit syllogismus*. Same class as 853A
+  *agnosca*; for the orchestrator to confirm.
+- **862C (0007 s41) TEI *dico quia si b, erit c, … si est non esset a* → plate *dico quia si est b, erit c, … si non esset a*.** Our scan
+  p434 (300 dpi; the *t* of the first *est* damaged but present) and second printing p426 both: *si est b* and *si non esset a*. The TEI
+  dropped *est* from the first clause and inserted it into the second. Digitization fault; English renders the plate ("if *b* is, *c*
+  will be"; "if *a* were not").
+- **857D (0005 s30) *qui ita proponitur; si non est a* → *proponitur: si*.** Colon in both printings (our scan p432; second printing
+  p424). Digitization fault; the English has the plate's colon.
+- **856A (0005 s1) *talis sit, ut*:** first printing (our scan p431, 600 dpi) shows a comma with a speck above it (reads like *sit;*);
+  second printing p423 a plain comma, = TEI. Kept.
+- **858B *esse neoesse est* (0005 s38):** first printing p432 *neoesse* (worn *c*); = TEI *necesse*. Nothing.
+- **861A (0007 s17) *qui medietate privati sunt*:** first printing *qui* (p434, = TEI); second printing p426 *quia*. Both construe; E11,
+  nothing changes.
+- **Corners:** p434's right corner is ink-damaged (*8?2*); 861 at the left and the sequence fix it as 862; the second printing p426 reads
+  861 / 862 cleanly.
+- **The second printing's own resettings in this range (= TEI not affected):** 859D last scheme *si est b, non est c* (first printing
+  *si est a*); 861A *si vero non sit a, c* (drops *sit*); 862C *sit est a*; 863A *et si a, non est c* (drops *est*); 858B *necessse*.
+
+### `[sic:]` fired (both printings read)
+
+- **857A (0005 s15) *potest enim si lapsis non sit esse lignum*. `[sic: *lapsis*]`.** Both printings *lapsis* (our scan p432; second
+  printing p424). The clause is the stone example of the sentence before (*non est lapis, at non est lapis*): *lapsis* (dat./abl. pl. of
+  *lapsus*) has no grammatical slot as the subject of *non sit*. Sense rendered beside the marker: "if it is not a stone [sic: *lapsis*]".
+- **858B (0005 s38) *non igitur necesse erit ut si vel non sit animatum*. `[sic: *si*]`.** Both printings *ut si vel non sit* (our scan p432;
+  second printing p424). The work's formula everywhere is *ut sit vel non sit* / *vel esse vel non esse*; *si* ("if") has no slot between
+  *ut* and *vel* (the *t* of *sit* dropped). Sense rendered: "that it is [sic: *si*] or is not animate".
+
+### `[d:]` fired
+
+- **859D (0007 s8) *si non est a, non est b, b si est a, est c*. `[d: *b*]` on the second *b*.** Both printings set *b, b si est* on one
+  line (our scan p433; second printing p425, *b, b, si est*): not a line-break artefact. The two copies are identical; the second is
+  the intrusion (the list's pattern is *…, non est b, si est a, est c*), marked per Pattern 11.
+
+### `[cj:]` fired (both printings read)
+
+- **858B (0005 s35) *octo vero in quibus id quod praecedit aufertur, necessitatem in eadem ratione conservant*. `[cj: *conservant*; read
+  *non conservant*]`.** Both printings (our scan p432; second printing p424). The faithful English says the eight complexions that remove
+  the preceding term PRESERVE necessity; s37–s47 then show every one of them yielding nothing (*nihil eveniet necessarium*, *nulla
+  necessitas invenitur*, eight times), and the parallel sentences say so in the negative (s1 *nihil idoneum*, s33 *nullus efficitur
+  syllogismus*). A missing negative, glossed additively.
+- **860D (0007 s15) *nam quoniam si est a, erit b, si non est a, erit c, si est c, erit a*. `[cj: *erit c*; read *non erit c*]`.** Both
+  printings (our scan p433; second printing p425). The recapitulated proposition is the SECOND (*si est a, est b, si non est a, non est
+  c*, stated at the head of the same sentence), and *si est c, erit a* follows only from *si non est a, non erit c*; with *erit c* the
+  English misstates the proposition the syllogism rests on.
+- **862A (0007 s32) *si igitur c, non est b*. `[cj: *c, non est b*; read *non c, est b*]` (E13, a displaced negative).** Both printings (our
+  scan p434; second printing p426). The sentence before has just derived *si non est c, non est a* and *si non est a, est b*; the
+  conclusion is *si non c, est b*, and the very next clause (*quod si sit c, … ne b quidem esse vel non esse necesse sit*) says nothing
+  follows from *c*. The printed form asserts what the next clause denies.
+- **862D (0007 s44) *Nam si non est c, erit a, si non est a, non erit b*. `[cj: *erit a*; read *non erit a*]`.** Both printings (our scan
+  p434; second printing p426). The seventh proposition is *si non est a, non est b, si est a, est c*; denying *c* removes *a* (s43 *si
+  quidem negemus, erit syllogismi perfecta necessitas*), and the chain's own next link begins *si non est a*. With *erit a* the chain
+  does not connect.
+
+### Sense sites rendered literally (no marker)
+
+- **857B (0005 s17) *ita dicetur, atqui est igitur a, est igitur c*** = plate (p432): "it will be said thus, but therefore *a* is,
+  therefore *c* is" (the first *igitur* is surplus; rendered).
+- **856B (0005 s6) *si sit b, consequi necessario ut c*** = plate: "that it follows necessarily that *c*" (no verb after *c*, as printed).
+- **0005 s32 *fiant*** (subjunctive) "let sixteen … complexions come about".
+- **0007 s5 *hic igitur animal quod est, a non est; uno modo propositum in utrisque*** = both printings (p433; p425): the semicolon splits
+  what reads as one clause (*a* is not posited in one mode in both). Rendered with the printed point: "here therefore animal, which is
+  *a*, is not; posited in one mode in both, but …".
+- **0007 s8 carries two printed sentences under one stamp** (*cum c. [0859D] Rursus*); both kept under ⟦s8⟧, as §1 did for s98.
+- **0007 s15 *atqui est, animatum non necesse est esse animal*** = both printings (comma after *est*): "but it is, it is not necessary
+  that the animate is an animal".
+- **0007 s14 *nihil animatum vel esse vel non esse necesse erit*:** "nothing animate will be necessary either to be or not to be" (the
+  sense: nothing about *animate* is necessary).
+- **0007 s31 *Sed non animatum quidem vel esse vel non esse necesse est*:** "But it is not necessary indeed that the animate either is or
+  is not" (*non* taken with *necesse est*, as the argument requires; not "the non-animate").
+- **0007 s32 *cum vero animal non sit, non necesse est insensibile vel esse vel non esse*** = both printings. On the proposition (*si animal
+  non est, insensibile est*) "not an animal" yields "insensible"; the clause means "since it is not necessary that it is an animal (or not)",
+  but it is not a one-word substitution, so it stays a crux. Rendered as printed.
+- **0007 s44 *non necesse est tantum esse animal vel non esse*** = plate: "it is not necessary only that it is an animal or is not".
+- **0007 s49 *omnes, (ut arbitror) explicuimus*:** the comma before the parenthesis is the plate's; kept.
+
+### Polarity read (own, stint 4)
+
+Every negation in 0005–0007 checked against the Latin after drafting, and every syllogism checked for validity against its own
+proposition: 0005 s1–s2 (*nihil idoneum*), s5–s31 (the eight positing modes: each conclusion valid; each "nothing necessary" example
+checked), s33, s35 (the `[cj:]`), s37–s47 (the eight destroying modes: each valid; each failed assumption checked), 0007 s3–s8 (the
+equimodal/non-equimodal schemes, line by line against the plate), s11–s24 (modes 1–4, each conclusion and each *c*-assumption), s26–s47
+(modes 5–8, where the three `[cj:]` at s15, s32, s44 were found; every other step valid), s48–s51. Apart from the four `[cj:]` sites, no
+polarity reversal found.

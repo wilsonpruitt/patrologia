@@ -1,0 +1,122 @@
+{
+ "_note": "Stint-scoped plate-read record, C5d (stint 4) for 7788, 2026-12-04, chunks 0005-0007 (cols 856A-863C). MERGE INTO data/plate-reads.json under works.7788 alongside -a, -b, -c. Corners read FIRST on every page. 'full' = collated word by word against the TEI; 'read' = the listed sites only. Result: zero notes, zero figures, zero Greek; 5 PENDING TEI patches (857D, 859A, 859B, 862C, 863B); fired 2 [sic:] (857A lapsis, 858B si), 1 [d:] (859D b), 4 [cj:] (858B conservant, 860D erit c, 862A c, non est b, 862D erit a), every one read on both printings; stint 1's [sic: cessitatem] candidate withdrawn under E11 (second printing necessitatem).",
+ "7788": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf: p431 = 855/856, p432 = 857/858, p433 = 859/860, p434 = 861/862 (corners read this stint); cols 863/864 absent from it.",
+  "third_witness": "raw/scans/pl064-w3/pl64-w3.pdf (first printing): p438 = 863/864, page = (col + 13)/2 confirmed at the corners.",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing): PDF page = (column - 9)/2; corners read p423 = 855/856, p424 = 857/858, p425 = 859/860, p426 = 861/862, p427 = 863.",
+  "reads": [
+   {
+    "page": "p431",
+    "copy": "our scan (first printing)",
+    "from": "0856",
+    "to": "0856",
+    "depth": "full",
+    "corners_read": "855 / 856",
+    "found": "Col. 856 collated from 856A 'Ergo si ratio colligentiae' (0005 s1, after the first-figure list that is stint 3's) to 856D foot: = TEI. 856A 'talis sit, ut': comma with a speck above (600 dpi), = TEI per second printing. Band letters A-D at the TEI's anchors. No notes, no figure, no Greek.",
+    "date": "2026-12-04",
+    "corners_checked": true
+   },
+   {
+    "page": "p432",
+    "copy": "our scan (first printing)",
+    "from": "0857",
+    "to": "0858",
+    "depth": "full",
+    "corners_read": "857 / 858",
+    "found": "Collated word by word: = TEI except 857D 'proponitur;' where the plate sets a colon (PENDING). Migne's 'lapsis' (857A) and 'ut si vel' (858B) = TEI ([sic:] both, second printing agrees); 858B 'conservant' printed ([cj:]); 858B 'neoesse' worn c. Band letters at the TEI's anchors. No notes, no figure, no Greek.",
+    "date": "2026-12-04",
+    "corners_checked": true
+   },
+   {
+    "page": "p433",
+    "copy": "our scan (first printing)",
+    "from": "0859",
+    "to": "0860",
+    "depth": "full",
+    "corners_read": "859 / 860",
+    "found": "Book I ends across the top (859A, 860A), rule, head LIBER SECUNDUS. full width, Book II from 859B (indented) into 860B-D. Collated word by word: = TEI. 859A 'faciet | cessitatem' (no hyphen, no ne-; second printing 'necessitatem': E11, PENDING); 859B 'In | aequimoda' at a line end, no hyphen (600 dpi; PENDING word division); 859D 'non est b, b si est' doubled on one line ([d:]); 860D 'si non est a, erit c' ([cj:]). No notes, no figure, no Greek.",
+    "date": "2026-12-04",
+    "corners_checked": true
+   },
+   {
+    "page": "p434",
+    "copy": "our scan (first printing)",
+    "from": "0861",
+    "to": "0862",
+    "depth": "full",
+    "corners_read": "861 / 86? (right corner ink-damaged; 862 by sequence, confirmed on second printing p426)",
+    "found": "Collated word by word: = TEI except 862C, where the plate has 'dico quia si est b, erit c, ... si non esset a' and the TEI 'si b, erit c, ... si est non esset a' (PENDING). 862A 'si igitur c, non est b' and 862D 'si non est c, erit a' printed ([cj:] both). Band letters at the TEI's anchors. No notes, no figure, no Greek.",
+    "date": "2026-12-04",
+    "corners_checked": true
+   },
+   {
+    "page": "p438",
+    "copy": "third copy pl64-w3 (first printing)",
+    "from": "0863",
+    "to": "0863",
+    "depth": "full",
+    "corners_read": "863 / 864",
+    "found": "Col. 863A to 863C 'Sunt autem omnes aequimodae complexiones hae:' collated word by word (cols 863/864 are not in our scan): = TEI. 863B 'figurae in | aequimodas' at a line end, no hyphen (PENDING word division). Band letters A-C at the TEI's anchors. The list below (chunk 0008) not collated. No notes, no figure, no Greek in this range.",
+    "date": "2026-12-04",
+    "corners_checked": true
+   },
+   {
+    "page": "p423",
+    "copy": "second printing (patrologiaecurs12unkngoog)",
+    "from": "0856",
+    "to": "0856",
+    "depth": "read",
+    "corners_read": "855 / 856",
+    "found": "Site 856A: 'talis sit, ut' with a plain comma (= TEI).",
+    "date": "2026-12-04",
+    "corners_checked": true
+   },
+   {
+    "page": "p424",
+    "copy": "second printing (patrologiaecurs12unkngoog)",
+    "from": "0857",
+    "to": "0858",
+    "depth": "read",
+    "corners_read": "857 / 858",
+    "found": "Sites: 857A 'si lapsis non sit' (= first printing; [sic:]); 857D 'proponitur :' colon; 858B 'necessitatem in eadem ratione conservant' (= first; [cj:]); 858B 'ut si vel non sit' (= first; [sic:]); own 'necessse'.",
+    "date": "2026-12-04",
+    "corners_checked": true
+   },
+   {
+    "page": "p425",
+    "copy": "second printing (patrologiaecurs12unkngoog)",
+    "from": "0859",
+    "to": "0860",
+    "depth": "read",
+    "corners_read": "859 / 860",
+    "found": "Sites: 859A 'complexio nullam faciet | necessitatem' clean (E11 source); 859B 'In | aequimoda' at a line end, no hyphen; 859D 'non est b, b, si est a' doubled (and own resetting 'si est b, non est c' at the end of the scheme); 860D 'si non est a, erit c' (= first; [cj:]).",
+    "date": "2026-12-04",
+    "corners_checked": true
+   },
+   {
+    "page": "p426",
+    "copy": "second printing (patrologiaecurs12unkngoog)",
+    "from": "0861",
+    "to": "0862",
+    "depth": "read",
+    "corners_read": "861 / 862",
+    "found": "Sites: 861A 'quia medietate' (first 'qui', = TEI); 862A 'si igitur c, non est b' (= first; [cj:]); 862C 'dico quia si est b, erit c, ... si non esset a' (= first; TEI fault); 862D 'Nam si non est c, erit a' (= first; [cj:]).",
+    "date": "2026-12-04",
+    "corners_checked": true
+   },
+   {
+    "page": "p427",
+    "copy": "second printing (patrologiaecurs12unkngoog)",
+    "from": "0863",
+    "to": "0863",
+    "depth": "read",
+    "corners_read": "863 / (left page read only)",
+    "found": "Col. 863A-C read: = first printing except its own resettings ('et si a, non est c', 'termimun'); 863B 'figurae in | aequimodas' at a line end, no hyphen.",
+    "date": "2026-12-04",
+    "corners_checked": true
+   }
+  ]
+ }
+}
