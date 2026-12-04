@@ -652,3 +652,7 @@ Clean, no crux beyond those listed: ⟦s2⟧–⟦s15⟧, ⟦s17⟧–⟦s22⟧,
 - 1191C *abesse*/*adesse* and 1216A *exeat*/*egeat*: the blind reader confirms both as reversals in the printed Latin and both conjectures as right.
 - 1181A (0000 ⟦s144⟧) *quae in opinione hominum neque in veritate*: the first *neque* is elliptical (⟦s142⟧ prints *neque … neque*); the
   English "neither … nor" carries the printed *neque* as a correlative. Plate p598 = TEI.
+
+
+## Orchestrator (2026-12-04)
+- 1210B *[F. recte]* now translated in square brackets, "[perhaps: rightly]", per the Tier C ruling on Migne's inline brackets (as 7773).
