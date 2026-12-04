@@ -1,0 +1,56 @@
+{
+ "_note": "Stint-scoped plate-read record, C5g (stint 7, the last) for 7788, 2026-12-04, chunk 0012 (cols 873/874 below the full-width list, then 875-876C, the end of the work). MERGE INTO data/plate-reads.json under works.7788 alongside -a .. -f. Our scan lacks cols 867-878; these columns were collated on the THIRD COPY (first printing). Corners read FIRST on every page. 'full' = collated word by word against the TEI; 'read' = the listed sites only. Result: zero notes, zero figures, zero Greek; 3 PENDING TEI patches (873C dicta (E11), 874C 'affirmativo,', 875A negabitur); fired 2 [cj:] (874D s15 'non fuerit', 875B s25 'in collectibiles'), both read on both printings; no [sic:], [var:] or [d:]. The work ends at 876C 'Hic operis longitudinem terminemus.' above the rule and the title of De divisione (7784).",
+ "7788": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf: cols 867-878 absent; not used this stint.",
+  "third_witness": "raw/scans/pl064-w3/pl64-w3.pdf (THIRD COPY, first printing): page = (col + 13)/2 confirmed at the corners, p443 = 873/874, p444 = 875/876 (right corner's last digit ink-blotted; 875 at the left and the sequence fix it).",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing): page = (col - 9)/2; corners read p432 = 873/874, p433 = 875/876.",
+  "reads": [
+   {
+    "page": "p443",
+    "copy": "third copy (first printing)",
+    "from": "0873",
+    "to": "0874",
+    "depth": "full",
+    "corners_read": "873 / 874",
+    "found": "The full-width list of sixteen lines and the bottom tier (873B 'Ac de his quidem' to 873D 'velut'; 874B 'in contrariis' to 874D 'vel') collated word by word: = TEI except 873C 's1 [ink-filled sort]icta sint' where the TEI has 'ficta' (second printing 'dicta'; E11 PENDING) and 874C 'sive affirmativo,' (comma; TEI point; PENDING). 874D s15 'si b non fuerit, non erit a' printed ([cj:]). Gutter C beside 'ficta sint ... positi' and 'propositioni quae dicit', D beside 'enuntiatarum ... si ex' and 'faciet syllogismum' (the TEI's anchors); no second B printed. List lines 7 'a animal' and 10 'c inanimatum' differ from the text of 0011 (Migne's; sense crux). Top tier collated by stint 6. No notes, no figure, no Greek.",
+    "date": "2026-12-04",
+    "corners_checked": true
+   },
+   {
+    "page": "p444",
+    "copy": "third copy (first printing)",
+    "from": "0875",
+    "to": "0876",
+    "depth": "full",
+    "corners_read": "875 / 87[6] (last digit blotted)",
+    "found": "Collated word by word, 875A 'negabitur' to 876C 'longitudinem terminemus.': = TEI except 875A 'negabitur' (TEI 'negahitur'; PENDING). 875B s25 'in collectibi-|les' two words with a mid-line word space ([cj:]). Worn sorts 'es· sanus', 'ca propositio', 'in ais terminis' (= TEI). 876A 'sit b,' (comma before 'Sed'; second printing point = TEI) and 'accidere' + blotted mark. Gutter B beside 'Et in ea igitur ... aut', C beside 'venias quoque ... quae' (TEI anchors at the start of the following lines). Then a rule, 'AN. MANL. SEV. BOETII / LIBER DE DIVISIONE.' and 7784 below (not ours). No notes, no figure, no Greek.",
+    "date": "2026-12-04",
+    "corners_checked": true
+   },
+   {
+    "page": "p432",
+    "copy": "second printing",
+    "from": "0873",
+    "to": "0874",
+    "depth": "read",
+    "corners_read": "873 / 874",
+    "found": "Sites: the sixteen list lines (= first printing except its own resetting of line 12 'cum sit c invitale'); 873C 'dicta sint' clean; 874C 'sive affirmativo,' (comma); 874D s15 'si b non fuerit, non erit a' (= first printing).",
+    "date": "2026-12-04",
+    "corners_checked": true
+   },
+   {
+    "page": "p433",
+    "copy": "second printing",
+    "from": "0875",
+    "to": "0876",
+    "depth": "read",
+    "corners_read": "875 / 876",
+    "found": "Sites: 875A 'negabitur'; 875B 'in collectibi-|les' (two words, mid-line space, = first printing); 876A 'sit b. Sed' (point, = TEI); 876A 'accidere.' (point, = TEI). Own resetting: 875B 'et si sit a, non erit b' (first printing 'si sit b, non erit a'). Same end-of-work layout (rule, title of De divisione).",
+    "date": "2026-12-04",
+    "corners_checked": true
+   }
+  ]
+ }
+}

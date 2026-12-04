@@ -218,6 +218,24 @@
    "find": " non est <hi>d,</hi> cum igitur non sit <hi>a,</hi> est <hi>b;</hi> vel ita,",
    "replace": " non est <hi>d,</hi> cum igitur non sit <hi>a,</hi> est <hi>c;</hi> vel ita,",
    "why": "The TEI's b is not on the plate: first printing (third copy p443) a filled x-height letter, no ascender; second printing p432 c. The English carries [cj: *c*; read *b*] (C5f). Folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0873C",
+   "find": "ficta sint. Hi vero",
+   "replace": "dicta sint. Hi vero",
+   "why": "E11: first printing (third copy p443) first letter ink-filled, f/d not certifiable; second printing p432 dicta clean (C5g). Folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0874C",
+   "find": "sive negativo modo, sive affirmativo.",
+   "replace": "sive negativo modo, sive affirmativo,",
+   "why": "Punctuation: both printings comma (C5g). Folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0875A",
+   "find": "negahitur hoc modo:",
+   "replace": "negabitur hoc modo:",
+   "why": "TEI typo: both printings negabitur (C5g). Folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
   }
  ]
 }

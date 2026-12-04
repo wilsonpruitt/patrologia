@@ -92,3 +92,21 @@ printings and stay. **The repeated `0873B` / `0874B` anchors and the bare `0873`
 marks repeat, the Latin does not (crux, "Stint 6"); no patch proposed.
 
 ✅ 2026-12-04 orchestrator: stint-6 entries folded in. The repeated 0873/0873B/0874B anchors are the digitizer resuming columns below the full-width list (plate tiers): left as they are.
+
+## Stint 7 (C5g, 2026-12-04; chunk 0012)
+
+Finds are given EXACTLY as they stand in `sources/pl/tei/7788.xml` (each checked with `grep -F` to occur ONCE; no find contains a
+`<pb …/>`).
+
+| col. | sentence | TEI (find) | patch to (replace) | evidence | kind |
+|---|---|---|---|---|---|
+| 0873C | 0012 s1 | `ficta sint. Hi vero` (TEI line 2782) | `dicta sint. Hi vero` | first printing (third copy p443, 600 dpi): first letter an ink-filled sort, not certifiable as *f* or *d*; second printing p432 *dicta sint* clean; *dicta* is the work's section-closing formula (876B *dicta sunt*, 876C *dictum est*) | E11, toward the clear printing (as 839D *ea*); orchestrator to confirm |
+| 0874C | 0012 s12 | `sive negativo modo, sive affirmativo.` (TEI line 2821) | `sive negativo modo, sive affirmativo,` | a comma in both printings: third copy p443 (600 dpi), second printing p432; the point leaves *faciet syllogismum* without a subject | punctuation, plate clean |
+| 0875A | 0012 s16 | `negahitur hoc modo:` (TEI line 2834) | `negabitur hoc modo:` | third copy p444 *negabitur*; second printing p433 *negabitur* | digitization fault |
+
+Not filed (kept as the TEI has it): 875B *in collectibiles* (two words mid-line in BOTH printings: Migne's division; the English
+carries `[cj: *in collectibiles*; read *incollectibiles*]`); 874D *si b non fuerit, non erit a* (both printings; `[cj:]`); 876A
+*sit b. Sed* (first printing a comma, second printing a point = TEI; construes) and *accidere. Et* (second printing a point = TEI);
+the list at 873/874 (= TEI on the first printing in all sixteen lines). The repeated `0873`/`0873B`/`0874B` anchors: as ruled.
+
+✅ 2026-12-04 orchestrator: stint-7 entries folded in (873C dicta confirmed under E11).

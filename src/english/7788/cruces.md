@@ -749,3 +749,115 @@ forty conclusions one by one (for each proposition (A→B)→(C→D): the positi
 (C→¬D) ⊢ (A→¬B), and for the fifth, seventh, thirteenth and fifteenth also (A→¬B) ⊢ (C→¬D) and (C→D) ⊢ (A→B) in their
 reversed forms): the `[cj:]` at s71, s76 and the two at s90 were found so; every other step valid; s94–s97 (16 + 16 + 8 = 40).
 Apart from the six `[cj:]` sites, no polarity reversal found.
+
+## Stint 7 (chunk 0012)
+
+C5g, Opus, 2026-12-04. Translated chunk 0012 (873/874 below the full-width list, to the end of the work): the sixteen-line list
+(`⟦p1⟧`–`⟦p16⟧`, set full width across 873/874) and `⟦p17⟧ ⟦s1⟧`–`⟦s55⟧` (873B *Ac de his quidem* … 876C *Hic operis longitudinem
+terminemus.*). **Our scan lacks these columns**: collated word by word on the **third copy (first printing) p443 (873/874: the list
+and the bottom tier) and p444 (875/876)**, corners read on each (p443 873 / 874; p444 875 / 87‹6›, the last digit ink-blotted, fixed by
+875 at the left and the sequence); 600 dpi at every site below. **Second printing** read at every site below: **p432 (873/874)** and
+**p433 (875/876)**, corners read on each. §0–§2 and Stints 2–6 kept unchanged.
+
+**Where the work ends.** p444 (first printing): col. 876 closes at 876C on *Hic operis | longitudinem terminemus.*; a full-width rule;
+the title *AN. MANL. SEV. BOETII / LIBER DE DIVISIONE.*; then *De divisione* (7784) in two columns below (*Quam magnos studiosis* …,
+gutter D beside *probatus*). Col. 875 ends above the rule at *Si vero sit b, erit a ; quod si sit a, vel non sit b,* (875D). Nothing of
+7784 is translated here. The second printing p433 sets the same layout.
+
+**Apparatus fired in 0012: 0 `[sic:]` · 0 `[var:]` · 0 `[d:]` · 2 `[cj:]` · 0 `[ed:]` · 0 `[nt:]`.** No notes, no figures, no Greek on
+these pages (a checked zero: p443 and p444 carry no foot apparatus).
+
+### Glossary additions (keep)
+
+| Latin | English | Notes |
+|---|---|---|
+| *aut … aut* | either … or | the disjunctive schemes: *aut est a, aut est b* "either *a* is, or *b* is" |
+| *conjunctio quae disjunctiva ponitur* | that conjunction *or*, which is put as disjunctive | 876C s52: *aut* cited as a word (§1), so the English word stands in italics |
+| *disjunctus; disjunctivus; connexus* | disjoined; disjunctive; connected | §0 kept |
+| *sibimet adhaerentia; de majoribus ad minora / a minoribus ad majora* | things adhering to one another; from greater to lesser / from lesser to greater | 875C, 876A |
+| *intelligere; sentire* | to understand; to intend | 874C s8, 876C s50 *intelligit* "understands"; 875A s18, 876C s52 *sentit* "intends" |
+| *statim* | at once | 876A s39, 876C s50 (*continuo* stays "straightway", *protinus* "forthwith") |
+| *accidere; cadere* | to happen; to befall | 876A s42; 876B s46 (stint 5 *cadere* "befall" kept) |
+| *segregare; procreare; praemittere* | to segregate; to produce; to premise | 876B s47; 875B s21; 875C s33 |
+| *incollectibilis* | uncollectible | §0 kept; 875B s25 (printed *in collectibiles*, below) |
+| *aeger, sanus; album, nigrum* | sick, healthy; white, black | the disjunctive examples 874D–875C |
+
+### The list (873/874, `⟦p1⟧`–`⟦p16⟧`)
+
+Collated line by line on the first printing (p443): = TEI in all sixteen lines (line 1 *Sj* worn *i*). Second printing p432: = first
+printing except its own resetting of line 12 *cum sit c invitale* (first printing *cum non sit c*). English: one line per printed line;
+the scheme *Si cum sit a homo, est b medicus* is rendered "If, when *a* man is, *b* physician is", the letter labelling the term as at
+0011 s8 ("as if the terms are *a* man, *b* physician"). **Against the text of 0011** the list prints, in both printings, line 7 *a
+animal* (text 870A s23: *a* animate) and line 10 *c inanimatum* (text 870C s36: *c* animate; with *a* inanimate the proposition wants
+*c* animate). Migne's list, rendered as printed ("animal", "inanimate"), as stint 3 did for 852D–853A; no marker.
+
+### Plate and printing sites (PENDING patches: `data/briefs/7788-PENDING-TEI-PATCHES.md`; the English renders the plate)
+
+- **873C (s1) TEI *haec ficta sint* → *dicta sint*. E11.** First printing (third copy p443, 600 dpi and enlarged): the first letter is
+  an ink-filled sort, bowl-heavy on the left, not certifiable as *f* or *d*; *icta* clean. Second printing p432: ***dicta sint***,
+  clean. *haec dicta sint* is the work's closing formula for a section (876B s47 *quae superius dicta sunt*, 876C s54 *sufficienter
+  dictum est*); the TEI's *ficta* ("let these have been devised") construes only loosely. Filed toward *dicta* as stint 2 did for
+  839D *et*/*ea*; English "let these things have been said". No marker (a printing difference accuses no one). For the orchestrator to
+  confirm.
+- **874C–D (s12) TEI *sive affirmativo. [0874D] faciet syllogismum.* → *affirmativo,*.** A comma in both printings (first p443 at 600
+  dpi, the same tailed mark as after *consequentem* and *modo*; second p432 *affirmativo,*). The TEI's point leaves *faciet syllogismum*
+  without a subject; digitization fault. English comma.
+- **875A (s16) TEI *negahitur* → *negabitur*.** First printing p444 *negabitur* (top line of col. 875), second printing p433
+  *negabitur*. Digitization fault; English "denied".
+- **Read and kept (= TEI):** 875A *es· sanus* (first printing, worn *t*); 875A *Item ca propositio* (worn *e*); 876A *in ais terminis*
+  (worn *h*); 875B *in collectibi-|les* (see `[cj:]` below); 876A (s39) *ut sit b,* *Sed*: first printing a tailed comma before the
+  capital, second printing p433 a point, = TEI (the TEI construes; E11, nothing changes); 876A (s42) *accidere* + a blotted mark
+  (first printing), point in the second printing, = TEI.
+- **Band letters:** at the TEI's anchors, except that the first printing sets **B beside the line *Et in ea igitur … dicit, aut*
+  and C beside *venias quoque … quae***, while the TEI puts `0876B` before *non est a* and `0876C` before *id intelligi*, i.e. at the
+  start of the next line: the digitizer's habit throughout this work. Nothing filed (anchors are the orchestrator's: hard rule 1).
+  The repeated `[0873B]` (873B *Ac de his*) and `[0874B]` (874B *in contrariis*) and the bare `[0873]` before the list are kept as the
+  Latin has them (Stint 6 crux; orchestrator ruling 2026-12-04).
+- **The second printing's own resettings in this range (= TEI not affected):** list line 12 *cum sit c invitale*; 875B *et si sit a,
+  non erit b* (first printing *si sit b, non erit a*).
+
+### `[cj:]` fired (both printings read)
+
+- **874D (s15) *et si b non sit, erit a; si b non fuerit, non erit a*. `[cj: *non fuerit*; read *fuerit*]`.** Both printings *si b non
+  fuerit, non erit a* (first printing p443; second printing p432). The disjunction *aut est a, aut est b* is of contraries lacking a
+  middle (s7), and its four consequences run *a → not b; not a → b; not b → a; b → not a*, as s13 sets them out for the connected
+  proposition (*sive sit b, non erit a*) and s14 says the disjunctive is the same. As printed the fourth clause contradicts the third
+  (*b* not being, *a* both will and will not be). "if *b* shall not have been [cj: *non fuerit*; read *fuerit*, "if *b* shall have
+  been"], *a* will not be".
+- **875B (s25) *totidem vero in collectibiles complexiones*. `[cj: *in collectibiles*; read *incollectibiles*]`.** Both printings set
+  *in* and *collectibi-|les* as two words with an ordinary word space MID-LINE (first printing p444 at 600 dpi; second printing p433),
+  so this is the plate's division, not a line-break transcription (the 2026-12-04 ruling covers breaks only). As printed, "as many in
+  collectible complexions" says the opposite of the argument: s21–s24 have just counted two complexions that produce syllogisms and
+  two that make nothing necessary, and the disjunctive has "as many syllogisms, but as many uncollectible complexions"; §0 already
+  carries *incollectibilis* "uncollectible". Glossed additively: "but as many in collectible [cj: …] complexions".
+
+### Sense sites rendered literally (no marker)
+
+- **873C (s3)** is loosely built (*Si … propositarum propositionum ad causarum similitudinem monstravero quae in connexione positae …,
+  quot modi, qualescunque conclusiones …, tot etiam in his esse necesse est*): rendered clause by clause with no words supplied.
+- **874B (s6) *Quarum quidem ea quae prima est et proponit, aut est a, aut est b.*** has no main verb and is closed by a point in both
+  printings; s7 *In his tantum dici potest* supplies it. Kept as two sentences, as printed.
+- **875A (s19) *cum si assumatur esse a, non erit b*** = both printings: "when, if it is assumed that *a* is, *b* will not be".
+- **875A (s20) *si sit a, non esse b*** (infinitive): "if *a* is, that *b* is not" (§1).
+- **875C (s31) *aut est a, aut non b*** (no *est*) = plate: "either *a* is, or not *b*".
+- **875C (s33) *in hac vero*:** "but in this one", i.e. the connected proposition *si non est a, non est b*; the imperfects of s33–s34
+  and s40–s41 recall what was shown earlier, kept as imperfects.
+- **876A (s37) *approbabimur*** (passive form) = plate: "we shall approve".
+- **876C (s54) *Et quoniam … sufficienter dictum est.*** a subordinate clause closed by a point, as printed; s55 completes it.
+- **s12 *assumpseris*, s49 *Invenias*:** the generic second singular, "thou" (§1).
+
+### Polarity read (own, stint 7)
+
+Every negation in 0012 checked against the Latin after drafting: the sixteen list lines against the plate one by one (each *sit /
+non sit / est / non est*); s4–s5 (the four connected and four disjunctive forms); s7–s13 (*si non est a, est b* and its four modes);
+s15 (the `[cj:]`), s16 (the sick/healthy example, all four valid); s17–s29 (*aut non a, aut non b* ≈ *si a, non b*: two syllogisms,
+two failed assumptions, each *non necesse … vel esse vel non esse*); s30–s37 (*aut a, aut non b* ≈ *si non a, non b*: valid steps
+s31–s32, s35–s36; s33–s34 against the connected form; the animal/man example); s38–s46 (*aut non a, aut b* ≈ *si a, b*: s39–s43
+valid, s42 and s44 the failed assumptions; the man/animal example s45–s46); s48–s52. Apart from the `[cj:]` at s15 (and the word
+division at s25), no polarity reversal found.
+
+### The work is complete
+
+All thirteen chunks are translated; `node scripts/verify-english.mjs 7788` → `verify OK: 13 chunks, columns/notes/sections aligned,
+no duplicate paragraphs`. **Apparatus across the work (stints 1–7): 2 `[sic:]` · 0 `[var:]` · 1 `[d:]` · 21 `[cj:]` · 0 `[ed:]` ·
+0 `[nt:]`** (3 + 2 + 2 + 4 + 2 + 6 + 2 `[cj:]`).
