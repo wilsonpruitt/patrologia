@@ -22550,6 +22550,408 @@
     }
    ]
   },
+  "7789": {
+   "series": "pl",
+   "volume": 64,
+   "scan": "raw/scans/pl064/pl064.pdf (archive.org patrologiaecurs16goog); LACKS the leaf for cols 29/30",
+   "page_map": "Our scan: p9 = 9/10, (col + 9)/2 to col 28, (col + 7)/2 from col 31. Cols 29/30 read on the second printing p19 and the third copy raw/scans/pl064-w3/pl64-w3.pdf p21 (first printing). Corners read on every page.",
+   "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf, a different printing, PDF page = (column + 9)/2 throughout",
+   "reads": [
+    {
+     "from": "0009",
+     "to": "0010",
+     "depth": "full",
+     "date": "2026-12-03",
+     "page": "p9",
+     "corners_checked": true,
+     "corners_read": "9 / 10 (unnumbered; read from the title block and p10)",
+     "found": "Title block AN. MANL. SEV. BOETII / IN PORPHYRIUM DIALOGI / A VICTORINO TRANSLATI. / DIALOGUS PRIMUS.; corners unnumbered (foot: PATROL. LXIV., signature 1). Collated word by word. 9C 'Quarum' (first printing) vs 'Quartum' (second printing p9) -> E11 patch. Greek 9B-C = TEI. Paragraphs = TEI; no notes."
+    },
+    {
+     "from": "0011",
+     "to": "0012",
+     "depth": "full",
+     "date": "2026-12-03",
+     "page": "p10",
+     "corners_checked": true,
+     "corners_read": "11 / 12",
+     "found": "Collated. 11D 'me-|rito' with broken type (TEI 'interito') and 12D 'dixeri ,' (dropped sort) -> E11 patches against second printing p10. Greek 11A-12B = TEI. Reader's handwritten brackets/arrows in the margin (not print). Paragraphs = TEI; no notes."
+    },
+    {
+     "from": "0013",
+     "to": "0014",
+     "depth": "full",
+     "date": "2026-12-03",
+     "page": "p11",
+     "corners_checked": true,
+     "corners_read": "13 / 14",
+     "found": "Collated. 13C prints 'syllogismi' (TEI 'syllogisimi') -> patch. Greek 13C-14A = TEI. Paragraphs = TEI; no notes."
+    },
+    {
+     "from": "0015",
+     "to": "0016",
+     "depth": "full",
+     "date": "2026-12-03",
+     "page": "p12",
+     "corners_checked": true,
+     "corners_read": "15 / 16",
+     "found": "Collated (15B lemma 'Cum sit necessarium Menanti' italic, own paragraph; 15B-22B 'Tunc ego: Praediximus' one printed paragraph of ~2,954 words). Greek 15C = TEI. No notes."
+    },
+    {
+     "from": "0017",
+     "to": "0018",
+     "depth": "full",
+     "date": "2026-12-03",
+     "page": "p13",
+     "corners_checked": true,
+     "corners_read": "17 / 18",
+     "found": "Collated. Paragraph runs on (= TEI). Greek 19B = TEI. No notes."
+    },
+    {
+     "from": "0019",
+     "to": "0020",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "p14",
+     "corners_checked": true,
+     "corners_read": "19 / 20",
+     "found": "Paragraph runs on (= TEI). No notes. Reader's marginalia (handwritten), not print."
+    },
+    {
+     "from": "0021",
+     "to": "0022",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "p15",
+     "corners_checked": true,
+     "corners_read": "21 / 22",
+     "found": "22B head DE GENERE. (= TEI head). Paragraphs = TEI. No notes."
+    },
+    {
+     "from": "0023",
+     "to": "0024",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "p16",
+     "corners_checked": true,
+     "corners_read": "23 / 24",
+     "found": "Greek σχήματα, εἴδη (23C) = TEI, checked in crops on both printings (second printing p16). Paragraphs = TEI. No notes."
+    },
+    {
+     "from": "0025",
+     "to": "0026",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "p17",
+     "corners_checked": true,
+     "corners_read": "25 / 26",
+     "found": "Paragraphs = TEI (25C lemma + 'Quod dicit toties'). Greek 24C = TEI. No notes."
+    },
+    {
+     "from": "0025",
+     "to": "0025",
+     "depth": "full",
+     "date": "2026-12-03",
+     "page": "p17",
+     "corners_checked": true,
+     "corners_read": "25 / 26",
+     "found": "25A-25C collated word by word = TEI, to the end of the lemma '... in eo quod quid sit, praedicetur.' (end of chunk 0003); the rest of the page (from 'Quod dicit toties') belongs to chunk 0004 and was not collated by this stint. No notes on the page."
+    },
+    {
+     "from": "0027",
+     "to": "0028",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "p18",
+     "corners_checked": true,
+     "corners_read": "27 / [28, corner damaged]",
+     "found": "Right corner damaged. Greek ὑπογραφοὺς λόγους (27B, worn) consistent with TEI. Paragraphs = TEI. No notes."
+    },
+    {
+     "from": "0029",
+     "to": "0030",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "w2 p19 + w3 p21",
+     "corners_checked": true,
+     "corners_read": "29 / 30 on both",
+     "found": "THE LEAF FOR COLS 29/30 IS MISSING FROM OUR SCAN (p18 = 27/28, p19 = 31/32). Read on the second printing (raw/scans/pl064-w2 p19) and the third copy (raw/scans/pl064-w3/pl64-w3.pdf p21, first printing, (col+13)/2 here). No paragraph break, no notes, no figure; Greek ἄτομον (29C) = TEI."
+    },
+    {
+     "from": "0031",
+     "to": "0032",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "p19",
+     "corners_checked": true,
+     "corners_read": "31 / 32",
+     "found": "Map shifts: from here PDF page = (col + 7)/2. Paragraphs = TEI (31C lemma + commentary). No notes."
+    },
+    {
+     "from": "0033",
+     "to": "0034",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "p20",
+     "corners_checked": true,
+     "corners_read": "33 / 34",
+     "found": "Paragraphs = TEI (32C-33A lemmas; TEI pb 0033A at the lemma is right). No notes."
+    },
+    {
+     "from": "0035",
+     "to": "0036",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "p21",
+     "corners_checked": true,
+     "corners_read": "35 / 36",
+     "found": "Paragraphs = TEI. No notes."
+    },
+    {
+     "from": "0035",
+     "to": "0035",
+     "depth": "full",
+     "date": "2026-12-04",
+     "page": "p21",
+     "corners_checked": true,
+     "corners_read": "35 / 36",
+     "found": "Only 35A down to the lemma 'Hoc si ita est, nullo minus aut plus effecta est generis diffinitio.' (stint 3 range ends; chunk 0007 begins 'Perfectam plenamque'). = TEI. No notes in that stretch."
+    },
+    {
+     "from": "0037",
+     "to": "0038",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "p22",
+     "corners_checked": true,
+     "corners_read": "37 / 38",
+     "found": "37B head DE SPECIE. (= TEI). Paragraphs = TEI. No notes."
+    },
+    {
+     "from": "0039",
+     "to": "0040",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "p23",
+     "corners_checked": true,
+     "corners_read": "39 / 40",
+     "found": "Paragraphs = TEI. Last line full: the paragraph 39D-43D runs on over the page into the tree. No notes."
+    },
+    {
+     "from": "0041",
+     "to": "0042",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "p24",
+     "corners_checked": true,
+     "corners_read": "41 / 42",
+     "found": "FIGURE f01 Porphyry's tree (woodcut, full width, top half, above 41A/42A), mid-paragraph; read at 400 dpi on both printings (second printing p25). Paragraphs = TEI. No notes."
+    },
+    {
+     "from": "0043",
+     "to": "0044",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "p25",
+     "corners_checked": true,
+     "corners_read": "43 / 44",
+     "found": "Paragraphs = TEI (43D lemma + commentary). No notes."
+    },
+    {
+     "from": "0043",
+     "to": "0043",
+     "depth": "full",
+     "date": "2026-12-04",
+     "page": "p25",
+     "corners_checked": true,
+     "corners_read": "43 / 44",
+     "found": "Col. 43 only (43A-43D, to the lemma '... infinita sunt semper.'); col. 44 is chunk 0010, corners only. = TEI except 43D lemma prints 'ub magis' at line head = TEI (non-word; w2 'sub': E11 pending patch). 43C 'eademnam' set as one word with normal spacing (zoomed) = TEI ([sic:] 0009 s62). No notes."
+    },
+    {
+     "from": "0044",
+     "to": "0044",
+     "depth": "full",
+     "date": "2026-12-04",
+     "page": "p25",
+     "corners_checked": true,
+     "corners_read": "43 / 44",
+     "found": "Col. 44 only (stint 4 read col. 43); range begins 43D 'Hoc enim dicere vult' (bottom of col. 43, re-read). 43D-44D collated word by word = TEI except: 44A first printing 'gitur omnis' with the initial I dropped (TEI 'Igitur' = w2); 44A 'Specilicæ' broken fi (= 'Specificæ'). 44D 'Et ego.' with a period (= TEI). No notes."
+    },
+    {
+     "from": "0045",
+     "to": "0046",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "p26",
+     "corners_checked": true,
+     "corners_read": "45 / 46",
+     "found": "Paragraphs = TEI (44D). No notes."
+    },
+    {
+     "from": "0047",
+     "to": "0048",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "p27",
+     "corners_checked": true,
+     "corners_read": "47 / 48",
+     "found": "Dialogus I ends top half; rule; DIALOGUS SECUNDUS. / DE DIFFERENTIA. The TEI's 0047B/0048B at the head of the lower half are unprinted band marks (known false-positive class); no action. Paragraphs = TEI. No notes."
+    },
+    {
+     "from": "0049",
+     "to": "0050",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "p28",
+     "corners_checked": true,
+     "corners_read": "49 / 50",
+     "found": "PARAGRAPH BREAK at 49C the TEI runs on: italic lemma 'Repetenti nunc ... alias inseparabiles,' ends on a short line; 'Hoc est quod hic nunc divisio' starts a new line -> patch. No notes."
+    },
+    {
+     "from": "0051",
+     "to": "0052",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "p29",
+     "corners_checked": true,
+     "corners_read": "51 / 52",
+     "found": "Paragraphs = TEI. Greek ἐνέργειαν (52B) = TEI (crop). No notes."
+    },
+    {
+     "from": "0051",
+     "to": "0051",
+     "depth": "full",
+     "date": "2026-12-04",
+     "page": "p29",
+     "corners_checked": true,
+     "corners_read": "51 / 52 (both corners broken in the scan, smudged; by sequence and w2 p30)",
+     "found": "Col. 51A-51B only, to the lemma '... constitutivasque differentias contemplabere.' (chunk 0013 begins 'At vero de illis'); col. 52 and 51C-D not collated. = TEI. No notes in the range read."
+    },
+    {
+     "from": "0053",
+     "to": "0054",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "p30",
+     "corners_checked": true,
+     "corners_read": "53 / 54",
+     "found": "Greek ἄλογον, ἀνάλογον (53B-C) = TEI. 54D head DE PROPRIO. Paragraphs = TEI. No notes."
+    },
+    {
+     "from": "0055",
+     "to": "0056",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "p31",
+     "corners_checked": true,
+     "corners_read": "55 / 56",
+     "found": "55C head DE ACCIDENTI. Paragraphs = TEI. No notes."
+    },
+    {
+     "from": "0057",
+     "to": "0058",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "p32",
+     "corners_checked": true,
+     "corners_read": "57 / 58",
+     "found": "56D small-caps subhead DE COMMUNIBUS GENERIS, DIFFERENTIAE, SPECIEI, PROPRII, ACCIDENTIS (TEI <p><emph>). Paragraphs = TEI. No notes."
+    },
+    {
+     "from": "0058",
+     "to": "0058",
+     "depth": "full",
+     "date": "2026-12-04",
+     "page": "p32",
+     "copy": "first printing (our scan)",
+     "corners_checked": true,
+     "corners_read": "57 / 58",
+     "found": "Only the last two lines of 58D are in range: 'Hoc autem est : Quoniam duas diximus differen-|tiarum esse formas, ut aliæ sunt divisibiles, aliæ' = TEI. Nothing below them; no notes."
+    },
+    {
+     "from": "0059",
+     "to": "0060",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "p33",
+     "corners_checked": true,
+     "corners_read": "59 / 60",
+     "found": "Small-caps subheads DE COMMUNIBUS GENERIS ET SPECIEI. / DE PROPRIIS GENERIS ET SPECIEI. (= TEI emph paragraphs). Paragraphs = TEI. No notes."
+    },
+    {
+     "from": "0061",
+     "to": "0062",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "p34",
+     "corners_checked": true,
+     "corners_read": "61 / 62",
+     "found": "Subheads DE COMMUNIBUS GENERIS ET PROPRII. / DE PROPRIIS GENERIS ET PROPRII.; lemmas 61B, 61D. Paragraphs = TEI. No notes, no Greek."
+    },
+    {
+     "from": "0063",
+     "to": "0064",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "p35",
+     "corners_checked": true,
+     "corners_read": "63 / 64",
+     "found": "Subheads DE COMMUNIBUS GENERIS ET ACCIDENTIS. / QUID INTER GENUS ET ACCIDENS. FIGURE f02 (the ten differences, arcs numbered 1-4) in col. 64 between C and D, mid-sentence; read at 400 dpi, second printing p36. Paragraphs = TEI. No notes."
+    },
+    {
+     "from": "0065",
+     "to": "0066",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "p36",
+     "corners_checked": true,
+     "corners_read": "65 / 66 (left corner worn)",
+     "found": "Subheads DE COMMUNIBUS/PROPRIIS DIFFERENTIAE ET SPECIEI, ... ET PROPRII, DE PROPRIIS EORUMDEM. Paragraphs = TEI. No notes."
+    },
+    {
+     "from": "0066",
+     "to": "0066",
+     "depth": "full",
+     "date": "2026-12-04",
+     "page": "p36",
+     "copy": "first printing (our scan)",
+     "corners_checked": true,
+     "corners_read": "65 / 66",
+     "found": "Col. 66 from the subhead DE COMMUNIBUS DIFFERENTIÆ ET PROPRII (66B) to the foot (66D) collated word by word at 300 dpi = TEI, except 66C 'eornm' (a turned u; TEI 'eorum'; w2 'eorum'). Band letters C at 'ita etiam', D at 'homine' = TEI marks. No notes. Col. 65 and 66A-B above the subhead are stint 7's."
+    },
+    {
+     "from": "0067",
+     "to": "0068",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "p37",
+     "corners_checked": true,
+     "corners_read": "67 / 68",
+     "found": "Subheads ...DIFFERENTIAE ET ACCIDENTIS, DE PROPRIIS EORUMDEM (x2), DE COMMUNIBUS SPECIEI ET PROPRII, ... SPECIEI ET ACCIDENTIS; lemmas 67C (x2). Paragraphs = TEI. No notes."
+    },
+    {
+     "from": "0069",
+     "to": "0070",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "p38",
+     "corners_checked": true,
+     "corners_read": "69 / 70",
+     "found": "Running head misprinted IN PORPHYRIUM DIOLOGUS II. Subheads DE PROPRIIS EORUM (x2), DE COMMUNIBUS PROPRII ET ACCIDENTIS. Work ends at 70D (...consideratione tractabitur.) above a closing rule; nothing else on the page. Paragraphs = TEI. No notes."
+    },
+    {
+     "from": "0071",
+     "to": "0071",
+     "depth": "read",
+     "date": "2026-12-04",
+     "page": "p39",
+     "copy": "first printing (our scan)",
+     "corners_checked": true,
+     "corners_read": "71 / 72",
+     "found": "Head only: a new work begins under its own title block 'AN. MANL. SEV. BOETII / COMMENTARIA / IN PORPHYRIUM A SE TRANSLATUM. / LIBER PRIMUS.', 'Secundus hic arreptæ expositionis labor ...'. Not 7789."
+    }
+   ]
+  },
   "7788": {
    "series": "pl",
    "volume": 64,

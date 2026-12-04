@@ -1539,3 +1539,14 @@ There are no reversals and no dropped or added negations.
 
 ## Orchestrator (2026-12-04)
 - *ad* "to" / *de* "of" (stint 3 crux 5) applied back to stint 2's 0003 ⟦p3⟧ ⟦s1⟧ lemma: *ad plurimas differentias* → "predicated to very many differences".
+
+## Orchestrator, after the blind read (2026-12-04)
+- **OUR defects, fixed (3): the idiom *hoc/id esse A quod B* = "what is B is A"** (subject in the *quod* clause): 70B–C *id esse nigrum
+  quod ebenum … hoc esse ebenum quod nigrum* now "that what is black is ebony … that what is ebony is black" (crux 23 had it inverted,
+  against s7); 29D *id esse risibile, quod rationale* now "what is risible is rational" (against s49, s51 before); 45D *hoc esse animal
+  quod hominem* now "what is animal is man" (the conversion). Later readers: this idiom recurs; render it subject-first.
+- **New `[cj:]` (Migne's reversals the English had carried unmarked):** 21B *animal* → *animus* (s128 *animus, qui nunquam corpori
+  copulatur*); 21C *corporalia* → *incorporalia*; 37A *definitionem … rem* → *rem … definitionem* (E13: the rule's own example puts the
+  thing first, and s48's converse repeats the definition-first order); 45B *divisae* → *divisivae* (paired with *collectivum*).
+  Supersede the "flagged for the blind read" entries.
+- All earlier markers verified; none withdrawn. *caecitas* (49D, 51C) stays a crux (a misleading real word, not a reversal).

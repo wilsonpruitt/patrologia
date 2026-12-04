@@ -18,6 +18,8 @@ const read = f => fs.readFileSync(path.join(ROOT, f), 'utf8');
 
 // Recently Englished is editorial: newest first. Prepend when a work ships.
 const RECENT = [
+  // — 2026-12-04 session: Boethius's first commentary on Porphyry's Isagoge, two dialogues with Fabius on genus, species, difference, property and accident. DRAFT (Wilson to read).
+  'pl/64/dialogi-in-porphyrium',
   // — 2026-12-04 session: Boethius on hypothetical syllogisms, two books: conditional propositions, their three figures, and which combinations conclude. DRAFT (Wilson to read).
   'pl/64/de-syllogismo-hypothetico',
   // — 2026-12-04 session: Boethius's Latin translation of Aristotle, Posterior Analytics, two books on demonstration, scientific knowledge, definition and the first principles. DRAFT (Wilson to read).
