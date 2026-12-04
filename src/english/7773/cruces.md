@@ -703,3 +703,179 @@ the matches were then read by eye. No negation was dropped or added. The double 
 ### Clean sentences
 
 Every stamp in 0011–0014 not named in a crux above construed as printed without a choice worth recording.
+
+## Stint 5 (chunks 0015–0017)
+
+**Stint 5 (C4e, Opus, 2026-12-03).** Translated chunks **0015–0017** (cols 742C–749D, 3,287 Latin words: Lib. I capp. XXVI–XXVII, the
+LIBER SECUNDUS head, Lib. II capp. I–VIII). §0–§2 and stints 2–4 are kept unchanged. Collated word by word at the plate on our scan pp. 376
+(from 742C, CAPUT XXVI, right column lower half; everything above it is stint 4's), 377, 378, 379 and 380 (left column only, to 749D
+*syllogismus logicus ipsius quid est.*; CAPUT IX below it and the right column, 750A–D, are chunk 0018). Corners read first on every page:
+741/742 (both blotted, as stint 4 found), 743/744, 745/746, 747 (blotted)/748, 749/750 (750 blotted). The blotted corners are fixed by the
+sequence and by the second printing's corners: p367 (742), p368 (743/744), p369 (746), p370 (747/748), p371 (750). Second printing
+(`pl064-w2`, page = (col − 7)/2, as §2) consulted at each site below: p367, p368, p369, p370, p371 (left margin clipped on p369 and p371;
+its running head misprints *PRIORUM* on p369 and p371, head only).
+
+**Apparatus fired in 0015–0017: 0 `[sic:]` · 0 `[var:]` · 0 `[d:]` · 0 `[cj:]` · 0 `[ed:]` · 0 `[nt:]` (no `[cn:]` exists).** One E11 site
+(746D *e immediatis*, the English follows the second printing's *et*) and one digitization fusion (749A *montisaenei*), both filed in
+`data/briefs/7773-PENDING-TEI-PATCHES.md` with two punctuation observations. No foot notes (p378's foot carries only the signature
+`PATROL. LXIV.` / `24`), no Greek type, no figures, and no paragraph break the TEI lacks on pp. 376–380.
+
+### Glossary additions (stint 5)
+
+| Latin | English | note |
+|---|---|---|
+| *pernecessarius* | thoroughly necessary | 742C, printed as one word (*perneces-\|saria*, p376) |
+| *subtilitas* | subtlety | 744B, the definition of *solertia* (§0 "shrewdness") |
+| *prudentia; sapientia* | prudence; wisdom | 744A |
+| *physicus; ethicus; speculatio* | physical; ethical; contemplation | 744A. *speculatio* after stint 2's *speculari* "to contemplate" |
+| *commodare* | to lend | 744B |
+| *pausare* | to come to rest | 743C |
+| *centaurus; tragelaphus* | centaur; *tragelaphus* | 743C; 748D. *tragelaphus* is kept italic in the printed form (§0 rule for Greek in Latin letters) |
+| *consonantia; consonare; acutum / grave* | consonance; to consonate; the high / the low | 744D–745A |
+| *ratio* (numerical) | ratio | 744D–745A *ratio numerorum* "a ratio of numbers". A third split of §0 *ratio*, by sense; "account" would mislead here. Elsewhere in the range §0 holds ("account") |
+| *defectus* | eclipse; failing (of light) | §0/stint 4 "eclipse"; 744D *propter defectum luminis* "on account of the failing of the light", split by sense |
+| *objectus; objicere* | being set in the way; to be set in the way | 744D–745A, after stint 4's *objectam terram* |
+| *introductio* | introduction | 745B |
+| *addubitare; dubitatio; dubitare* | to be doubted; doubt; to doubt | 745B, 746B, 748B–C |
+| *conditio* | condition | 747D–748B *ex conditione* "from a condition" |
+| *conversio; converti* | conversion; to be converted | 746C, 746D, 748C |
+| *duplicare; duplans* | to double; doubling | head of cap. IV; 746C |
+| *gressibilis; aquaticus* | walking; aquatic | 747B–C, 748C |
+| *excellere* | to pass beyond | 747C |
+| *dimittere* | to let go | 747C |
+| *individuus* | indivisible | 747D *individuum … specie* "indivisible in species", beside §0 *indivisibiliter* |
+| *obviare* | to make answer | 748B |
+| *mons aeneus* | bronze mountain | 749A |
+
+### Observed at the plate, no change
+
+- **742D *et scire? et quare*:** both printings set a question mark after *scire* (our scan p376 right column, last lines; second printing
+  p367 likewise). The TEI has no point there. The English follows the plate's question mark (one extra `?` against the Latin in 0015 ⟦p1⟧
+  ⟦s8⟧; the verifier's warning is this site). Punctuation only; filed as an observation.
+- **744C *aut non, post haec*:** both printings set a comma after *non* (our scan p377; second printing p368); the TEI has none. The English
+  punctuates with the plate. Filed as an observation.
+- **CAPUT XXVI head:** the plate prints *scientia et scibile* with a small *s*; the TEI capitalizes *Scibile*. Case only; nothing changes.
+- **743B *est autem ut non*:** heavily inked on our scan p377, the *u* reading like *a*; the TEI's *ut* is what the type carries.
+- **747D *in conclusionibus*:** a worn *c* on our scan p379 (`con lusionibus`). The TEI's word is what the type carries.
+- **Printing differences where our scan (= TEI) construes, so nothing changes:** 745A *acutum et grave?* (second printing p369 *acutum est
+  grave?*); 748A *definitio, quare* (p370 *definitio; quare*).
+- **Bands:** every band in 742D–749D falls on the TEI's anchor line, except the lone anchors after the heads, as earlier stints record:
+  0015 ⟦p2⟧ ⟦s1⟧ [0744B] (the gutter letter B, shared by both columns, stands beside *De solertia*), ⟦p4⟧ ⟦s1⟧ [0743C] (C stands at the top
+  of the right column, level with *CAPUT PRIMUM* in the left), and 0016 ⟦p2⟧ ⟦s1⟧ [0746C] (C stands beside *sunt.*, the last line of cap.
+  III, just above *CAPUT IV*). Reproduced as is.
+- **The Book II order.** On p377 Lib. I ends at the foot of both columns' upper halves (743B left, 744B right), a rule follows, then *LIBER
+  SECUNDUS* across the page; Lib. II runs down the lower left (743C–D) and on into the lower right (744C–D). The TEI's order 0744B → 0743C
+  → 0744C is the plate's, as §Titles says.
+- **0015 ⟦p6⟧ ⟦s11⟧:** the segmenter ran *… et grave et acutum.* and *Utrum est consonare acutum et grave?* together across [0745A]. The
+  English keeps both under the one id, per §1.
+
+### Cruces, chunks 0015–0017
+
+1. **0016 ⟦p3⟧ ⟦s6⟧ (746D) *et primis, e immediatis*: E11 site.** Our scan p378 (right column, second line from the foot) prints *e* at the
+   line end, with nothing after it (300 dpi, zoomed). The second printing p369 prints *et primis, et* at the same line end, clean. The TEI
+   has our scan's *e*. *e immediatis* ("from immediates") does not construe beside *et primis*; the pair *primis … immediatis* does. By
+   E11 the English follows *et*: "both the first, and the immediate". No marker. Patch *e* → *et* filed as pending.
+2. **0017 ⟦p3⟧ ⟦s11⟧ (749A) *et montisaenei dicere ipsum*:** the TEI fuses two words. Our scan p380 sets *et montis* at a line end and
+   *aenei dicere* at the start of the next, with no hyphen; the second printing p371 sets the same break. A fusion at a line break in our
+   file, not Migne's. The English renders *montis aenei*, "of a bronze mountain". Patch *montisaenei* → *montis aenei* filed as pending.
+3. **0017 ⟦p3⟧ ⟦s7⟧ (748D) *definito enim unum aliquid, et demonstratio*:** printed *definito* on both printings (our scan p379, right
+   column foot; second printing p370). It is a real form (dative/ablative of *definitum*), so nothing is fired, and it is rendered as
+   printed: "for to the defined, one something, and demonstration". The sense wanted is *definitio* ("for definition shows one something,
+   and demonstration another"); that is not supplied. The plate sets no question mark after *demonstrabit*, and the English sets none.
+4. **0015 ⟦p1⟧ ⟦s1⟧ (742C) *pernecessaria*:** printed as one word (p376), "thoroughly necessary". The reading *per necessaria* ("through
+   necessary things") is not supplied.
+5. **0015 ⟦p1⟧ ⟦s4⟧ (742D) *contingens autem est et aliter se habere*:** "but contingent, and it is possible also to be otherwise disposed":
+   *contingens est* is read both as the adjective and as §0's *contingere* "to be possible". Close to the words.
+6. **0015 ⟦p1⟧ ⟦s6⟧ (742D) *opinio ei incertum est*** and **⟦s11⟧ (743A) *et opinionem ei veram*:** printed *ei* both times (p376, p377).
+   A real word, rendered "to it" both times. The reading *et* is not supplied.
+7. **0015 ⟦p1⟧ ⟦s8⟧ (742D–743A):** *consequitur enim hic [0743A] quidem sciens, ille vero opinans per media* is kept to the words, with the
+   anchor between *hic* and *quidem*: "for this one [0743A] indeed, knowing, follows, and that one, opining, through the middles". *sicut
+   enim et quia opinari, et propter quid* has no verb; rendered "for just so is opining both the that, and the wherefore".
+8. **0015 ⟦p1⟧ ⟦s11⟧ (743A–B) *et opinionem ei veram, et falsam (sicut dicunt quidam) ejusdem esse, inconvenientia accidunt appetere
+   aliaque, et non opinari quae opinantur falsae*:** printed thus (p377). Rendered close to the words: "and for opinion, true to it, and
+   false (as certain people say), to be of the same, inconveniences befall: to desire, and other things, and not to opine the things which
+   they opine, false". *falsae* is left hanging, as printed.
+9. **0015 ⟦p1⟧ ⟦s12⟧ (743B) *commensuratam enim diametrum esse vere, opinari inconveniens est*:** the plate's comma is kept: "for that the
+   diagonal is commensurable truly, to opine, is inconvenient".
+10. **0015 ⟦p1⟧ ⟦s13⟧ (743D–744A) *idem enim est, quia homo, hoc [0744A] autem sicut non idem*:** *sicut* is taken as a noun ("the 'as'",
+    the manner), with the anchor where the plate sets it: "for it is the same, in that it is man, but this [0744A] 'as' is not the same".
+11. **0015 ⟦p1⟧ ⟦s16⟧ (744A) *haec quidem physicae est, illa vero ethicae speculationis magis*:** "this indeed is of physical, but that of
+    ethical contemplation rather".
+12. **0015 ⟦p3⟧ ⟦s1⟧ (744B) *subtilitas quaedam in non perspecto tempore medii*:** "a certain subtlety, in a time not looked into, of the
+    middle". Close to the words; nothing supplied.
+13. **0015 ⟦p3⟧ ⟦s2⟧ (744B) *aut disputantem cum divite, cognovit quoniam commodatum est, aut propter id quod amici sunt, quia inimici ejusdem
+    sunt*:** *disputantem* hangs on *videns*: "or, seeing one disputing with a rich man, came to know that it has been lent; or, on account of
+    the fact that they are friends, that they are enemies of the same man". "man" is supplied for the masculine *ejusdem*.
+14. **0015 ⟦p3⟧ ⟦s4⟧ (744B) the term scheme:** kept to the plate's punctuation, *b:* and *c,* included: "Let to be bright towards the sun be
+    that in which *a*; to shine from the sun, *b:* the moon, *c,* …".
+15. **0015 ⟦p5⟧ ⟦s3⟧ (743C) *in numerum ponentes*:** "placing them in number", close to the words.
+16. **0015 ⟦p5⟧ ⟦s5⟧ (743C) *Cum autem sciamus ipsum, quia ipsum propter quid quaerimus*:** "But when we know it, the that itself, we seek
+    the wherefore itself". The run of *et … et … et propter quid … et propter quid* is kept in the plate's order, before *quaerimus haec quidem
+    sic*.
+17. **0015 ⟦p6⟧ ⟦s7⟧ (744D) *quid autem esse defectum, aequalitatem aut inaequalitatem*:** "but the what, to be: eclipse, equality or
+    inequality". Construed as printed.
+18. **0015 ⟦p6⟧ ⟦s18⟧ (745A–B) *quod quid est scire idem est et propter quid est*:** "to know what it is is the same as the wherefore it is".
+    *ut quoniam duo recti [0745B] sunt* "as that two right angles [0745B] are", with the anchor where the plate sets it.
+19. **0016 ⟦p1⟧ ⟦s1⟧ (745B) *primum opponentes de ipsis*:** "first raising objections about them".
+20. **0016 ⟦p1⟧ ⟦s2⟧ (745B) *quod quidem sit maxime proprium habitis rationibus*:** "which indeed is most proper to the accounts we have had".
+21. **0016 ⟦p1⟧ ⟦s8⟧ (745C) *nihil enim definientes aliquando cognoscemus*:** "for, defining, we shall come to know nothing at any time".
+    *fides* is §0's "assurance".
+22. **0016 ⟦p1⟧ ⟦s12⟧ (746A) *ut mathematicae quid unitas*:** "as the mathematical ones what the unit is". "ones" stands for the plural
+    adjective, nothing more; *unitas* is "the unit", as stint 2 (722A).
+23. **0016 ⟦p1⟧ ⟦s16⟧ (746B) *neque cujus definitio, omnis hujus demonstratio, neque cujus omnis sit demonstratio, et hujus omnis sit
+    definitio*:** kept to the plate's commas and both *neque*: "neither of what there is definition, of all this is there demonstration, nor
+    of what there is demonstration of all, of all this too is there definition".
+24. **0016 ⟦p1⟧ ⟦s18⟧ (746B) *quod neque definitio et demonstratio neque idem erunt, neque alterum in altero*:** all three negations carried:
+    "that neither definition and demonstration, neither will they be the same, nor the one in the other" (7a).
+25. **0016 head (CAPUT IV) *Syllogismo duplante*:** the ablative absolute is kept: "the syllogism doubling".
+26. **0016 ⟦p3⟧ ⟦s3⟧ (746C–D) *quare omnia sunt ad invicem*:** "wherefore all are towards one another"; "proper" is not supplied. *ipsum autem
+    quid est utraque habebunt, de hoc erit utique et b de c*: "but both will have what it is itself: of this *b* too will indeed be of *c*".
+27. **0016 ⟦p3⟧ ⟦s7⟧ (747A) *quod est ex principio petunt*:** "ask for that which is from the beginning", after §0's *quod in principio
+    petere* (here *ex*, as printed). *petere animam hoc esse* "to ask that the soul be this".
+28. **0016 ⟦p3⟧ ⟦s9⟧ (747A) *animalis esse … de hominis esse*:** "the being of animal … of the being of man".
+29. **0017 ⟦p1⟧ ⟦s3⟧ (747B–C):** *neque in concedendo esse* "nor that it be in conceding"; *et si non dicat respondens* "even if the respondent
+    does not say it"; the plate's question mark after *inanimatum* is kept.
+30. **0017 ⟦p1⟧ ⟦s5⟧ (747C) *Non syllogisticus quidem igitur et usus fit sic procedentibus, et de contingentibus syllogizari*:** the second
+    member has no finite verb as printed. Rendered "Not syllogistic, then, indeed does the use too become for those proceeding thus, and to
+    be syllogized about contingent things", and not completed.
+31. **0017 ⟦p1⟧ ⟦s6⟧–⟦s7⟧ (747C):** both are printed as statements, with no question mark (p379). The English keeps the plate's points:
+    "For what prevents this too … nor what it was to be." and "Further, what prevents … : these things, then, are let go." *excellere* "to
+    pass beyond".
+32. **0017 ⟦p1⟧ ⟦s8⟧ (747C–D) *et quod est consequenter divisionem facere quaesitum prius*:** "and, as is consequent, making the division,
+    the prior being sought". Close to the words. *individuum enim specie* "for it must be indivisible in species".
+33. **0017 ⟦p1⟧ ⟦s10⟧ (747D) *sic et in divisis terminis?*:** the plate's question mark is kept.
+34. **0017 ⟦p1⟧ ⟦s11⟧ (747D–748A) *Propter quid scit unamquamque appositionem*:** printed as a statement (p379). Rendered "Wherefore he knows
+    each apposition", not as a question. *hujusmodi autem oratio [0748A] omnis non est definitio* "but a speech of this kind, every one,
+    [0748A] is not definition".
+35. **0017 ⟦p2⟧ ⟦s4⟧ (748A–B) *sic neque quod quid [0748B] est esse*:** the anchor stands where the plate sets it: "so neither must what it
+    [0748B] is to be be in the syllogism".
+36. **0017 ⟦p2⟧ ⟦s5⟧ (748B) *obviandum, quoniam, hoc enim erat syllogismus … quoniam utique*:** the bare *quoniam* is rendered "that it is"
+    and *quoniam utique* "that indeed it has"; these are the least the English needs to stand. *obviare* "to make answer".
+37. **0017 ⟦p2⟧ ⟦s7⟧ (748B) *accipiens quod erat esse*:** printed without *quid*; rendered "taking what was to be", as printed.
+38. **0017 ⟦p2⟧ ⟦s10⟧ (748C) *est eadem dubitatio propter quid est homo animal gressibile bipes*:** printed as a statement; rendered "there is
+    the same doubt, the wherefore man is animal, walking, biped". *neque una necessitas est* "neither is there one necessity", as stint 4's
+    crux 14.
+39. **0017 ⟦p3⟧ ⟦s8⟧ (749A) *esse autem non substantia ulla est*:** "but to be is not any substance" (*non … ulla* as one negation in
+    English). *scientiae* is plural: "the sciences" (§0).
+40. **0017 ⟦p3⟧ ⟦s10⟧ (749A) *secundum nunc modos terminorum*:** "according to the present modes of terms".
+41. **0017 ⟦p3⟧ ⟦s15⟧ (749B) *neque una scientia demonstrat utique quia hoc nomen ejus quod quid est esse ostendit*:** "not one knowledge
+    indeed demonstrates that this name shows what it is to be of that which is". *scientia* is singular: "knowledge" (§0).
+42. **0017 ⟦p3⟧ ⟦s17⟧ (749C) *quod neque definitio nihil demonstrat, neque monstrat, neque quod quid est, neque definitione, neque
+    demonstratione cognoscere est*:** all six negations carried: "that neither does definition demonstrate nothing, nor exhibit, nor is it
+    possible to come to know what it is, neither by definition, nor by demonstration" (7a).
+43. **0017 ⟦p4⟧ ⟦s3⟧–⟦s4⟧ (749D):** *horum enim quod quid est necesse est medium esse quid est* "for of these the middle of what it is must
+    be a what it is"; *illud vero non eorum quod quid erat esse ejusdem rei* "but that one not, of the what it was to be of the same thing".
+
+### Polarity read (7a), chunks 0015–0017
+
+The negators were counted per stamp (Latin against English), by script, then read by eye. Two count differences remain; both are
+construction:
+
+- 0015 ⟦p6⟧ ⟦s16⟧ *non … neque … neque* → "would not seek either … or" (*neque* as "either … or" under "not", as stint 3).
+- 0017 ⟦p3⟧ ⟦s8⟧ *non substantia ulla* → "not any substance" (crux 39).
+
+The double and multiple negations kept as printed are cruces 24 and 42. No negation was dropped or added.
+
+### Clean sentences
+
+Every stamp in 0015–0017 not named in a crux above construed as printed without a choice worth recording.

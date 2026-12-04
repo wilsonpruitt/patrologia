@@ -37,3 +37,23 @@ no sentence id would change):
 Every other band in 735B–742C falls on the TEI's anchor line.
 
 ✅ 2026-12-03 orchestrator: 738D hoe → hoc folded in (chunk 0013 edited in place). Band-position observations left as is.
+
+## Stint 5 (C4e, chunks 0015–0017, cols 742C–749D), read at the plate 2026-12-03
+
+Two text faults. The English already renders the patched reading; no marker.
+
+| idno | col | chunk / sentence | TEI | plate | pages |
+|---|---|---|---|---|---|
+| 7773 | 0746D | 0016 / p3 s6 | *et primis, e immediatis* | E11: our scan prints *e* at the line end (= TEI); the second printing prints *et primis, et*, clean, and only *et* construes → patch **e immediatis → et immediatis** (`why` naming both printings) | our scan p378 right column, second line from the foot; second printing p369 right column, same line |
+| 7773 | 0749A | 0017 / p3 s11 | *et montisaenei dicere* | both printings set *et montis* at a line end and *aenei dicere* on the next line, no hyphen: a fusion at a line break in our file → patch **montisaenei → montis aenei** | our scan p380 left column; second printing p371 left column |
+
+Two punctuation observations, for the orchestrator to decide (the English punctuates with the plate; no sentence id would change):
+
+| idno | col | chunk / sentence | TEI | plate | pages |
+|---|---|---|---|---|---|
+| 7773 | 0742D | 0015 / p1 s8 | *opinari, et scire et quare non erit* | *et scire? et quare*, both printings | our scan p376 right column foot; second printing p367 right column foot |
+| 7773 | 0744C | 0015 / p6 s5 | *aut non post haec* | *aut non, post haec*, both printings | our scan p377 right column; second printing p368 right column |
+
+Every band in 742D–749D falls on the TEI's anchor line (lone anchors after heads as recorded in the cruces).
+
+✅ 2026-12-03 orchestrator: stint-5 entries 746D, 749A, 742D, 744C folded in (chunks edited in place).

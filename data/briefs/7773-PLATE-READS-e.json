@@ -1,0 +1,61 @@
+{
+ "_note": "Stint-scoped plate-read record, C4e (stint 5 of 7) for 7773, 2026-12-03. MERGE INTO data/plate-reads.json under works.7773 (stints 1-4 wrote -a to -d). Corners read FIRST on every page. Our scan pp. 376 (from 742C) to 380 (left column, to 749D) collated word by word against chunks 0015-0017; second printing consulted at every defect or difference site. RESULT: 0 [sic:]/[var:] fired; one E11 site (746D e -> et), one line-break fusion (749A montisaenei), two punctuation observations (742D, 744C), all in 7773-PENDING-TEI-PATCHES.md; no foot notes, no Greek type, no figures in the range.",
+ "7773": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 11)/2, corners read on p376 (741/742) to p380 (749/750)",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf, a different printing of PL 64; PDF page = (column - 7)/2 at these columns; corners read on p367 (742), p368 (743/744), p369 (746), p370 (747/748), p371 (750); consulted at 742D, 744C, 745A, 746D, 748A, 748D, 749A",
+  "reads": [
+   {
+    "page": "p376",
+    "from": "0742C",
+    "to": "0742D",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "741 / 742 (both blotted; second printing p367 742)",
+    "found": "Right column lower half only, from CAPUT XXVI ('Quod scientia et scibile ab opinatione et opinabili discrepent.') 'Scibile autem et scientia differunt' to the foot 'consequitur enim hic', collated word by word against chunk 0015 p1 s1-s8: agrees with the TEI except 742D 'et scire? et quare' (question mark on both printings, TEI none; punctuation observation) and the head's small 's' in 'scibile' (case only). 'perneces-|saria' printed as one word. Band D on the TEI anchor line ('lectus, et scientia'). Everything above CAPUT XXVI is stint 4's (chunk 0014). No foot notes, no Greek, no figures."
+   },
+   {
+    "page": "p377",
+    "from": "0743A",
+    "to": "0744D",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "743 / 744",
+    "found": "Whole page. Upper half: left column 743A-743B ('quidem sciens, ille vero opinans' to 'quia homo, hoc'), right column 744A-744B ('autem sicut non idem' to the end of Lib. I, CAPUT XXVII 'De solertia', 'et ipsi c, inest a per b.'); rule; LIBER SECUNDUS across the page; lower left 743C-743D (CAPUT PRIMUM, CAPUT II to 'iterum propter quid quaeri-'); lower right 744C-744D ('mus, aut quid est' to 'et grave et acutum.'). Collated word by word against chunk 0015: agrees with the TEI except 744C 'aut non, post' (comma on both printings, TEI none; punctuation observation). 743B 'ut non' heavily inked. Bands on the TEI anchor lines; 744B and 743C are the shared gutter letters beside the heads (lone anchors). No foot notes, no Greek, no figures."
+   },
+   {
+    "page": "p378",
+    "from": "0745A",
+    "to": "0746D",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "745 / 746",
+    "found": "Whole page: left column 745A-745D ('Utrum est consonare acutum et grave?' to 'aut primae definitiones', incl. CAPUT III), right column 746A-746D ('erunt indemonstrabiles' to 'maxime enim manifestum', incl. CAPUT IV), collated word by word against chunks 0015-0016: agrees with the TEI except 746D 'et primis, e' (our scan e at the line end = TEI; second printing p369 'et'; E11, English follows et; pending patch). Band 746C stands beside 'sunt.' just above CAPUT IV (lone anchor after the head, reproduced as is); every other band on the TEI anchor line. Foot: signature 'PATROL. LXIV.' / '24' only. No foot notes, no Greek, no figures."
+   },
+   {
+    "page": "p379",
+    "from": "0747A",
+    "to": "0748D",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "747 (blotted; second printing p370 747) / 748",
+    "found": "Whole page: left column 747A-747D ('quod dicitur, fit.' to 'hujusmodi autem oratio', incl. CAPUT V), right column 748A-748D ('omnis non est definitio' to 'et esse', incl. CAPUT VI, VII), collated word by word against chunks 0016-0017: agrees with the TEI. 748D 'definito enim' printed (both printings; real form, crux, nothing fired). 747D 'con lusionibus' worn c. 747C s6-s7 and 747D s11 set as statements (no question marks). Bands on the TEI anchor lines. No foot notes, no Greek, no figures."
+   },
+   {
+    "page": "p380",
+    "from": "0749A",
+    "to": "0749D",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "749 / 750 (blotted; second printing p371 750)",
+    "found": "Left column only, 749A 'hominem, aliud est.' to 749D 'sed est syllogismus logicus ipsius quid est.' (incl. CAPUT VIII), collated word by word against chunk 0017: agrees with the TEI except 749A 'et montis | aenei' (two words across a line break on both printings; TEI fuses 'montisaenei'; pending patch). CAPUT IX below and the right column (750A-D) are chunk 0018, not collated here. Bands on the TEI anchor lines. No foot notes, no Greek, no figures."
+   }
+  ]
+ }
+}

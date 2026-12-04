@@ -20,6 +20,30 @@
    "find": "oportet et hoe accipere",
    "replace": "oportet et hoc accipere",
    "why": "TEI hoe; our scan p374 too heavily inked to tell c from e at 600 dpi; second printing p365 prints hoc clean (E11). Found by C4d; folded in by orchestrator 2026-12-03, chunk 0013 edited in place."
+  },
+  {
+   "col": "0746D",
+   "find": "et primis, e immediatis",
+   "replace": "et primis, et immediatis",
+   "why": "E11: our scan p378 prints e (= TEI); second printing p369 et, clean; only et construes. Found by C4e; folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0749A",
+   "find": "montisaenei",
+   "replace": "montis aenei",
+   "why": "fusion at a line break in our file; both printings (p380, p371) set montis | aenei, no hyphen. Found by C4e; folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0742D",
+   "find": "opinari, et scire et quare non",
+   "replace": "opinari, et scire? et quare non",
+   "why": "both printings print scire? (p376, p367). Found by C4e; folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0744C",
+   "find": "aut non post haec",
+   "replace": "aut non, post haec",
+   "why": "both printings print the comma (p377, p368). Found by C4e; folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
   }
  ]
 }
