@@ -82,6 +82,12 @@
    "find": "hominem dostruat,",
    "replace": "hominem destruat,",
    "why": "E11: first printing p391 do-|struat; second printing p382 de-|struat (C7b). Folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0787B",
+   "find": "negationem convertionem",
+   "replace": "negationem conversionem",
+   "why": "TEI typo: both printings conversionem (first printing conver-|sionem, 600 dpi) (C7c). Folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
   }
  ]
 }

@@ -1,0 +1,86 @@
+{
+ "_note": "Stint-scoped plate-read record, C7c (stint 3) for 7787, 2026-12-04: chunks 0004 (779 table, 779C-784A, tables 781-783), 0005 (783 table, 783B-785A, the Conveniunt table) and 0006 (785A-788C, the 787 table). MERGE INTO data/plate-reads.json under works.7787. Corners read FIRST on every page. 'full' = collated word by word (and every table cell) against the TEI for the range named; 'sites' = read only at candidate sites. Every page also read for notes of every layer: none in 779-788C. Markers fired: 2 [cj:] (0004 p22 'finitis', 0006 p6 'animal'), each read on both printings.",
+ "7787": {
+  "series": "pl",
+  "volume": 64,
+  "reads": [
+   {
+    "page": "p395",
+    "copy": "our scan (first printing)",
+    "from": "0779",
+    "to": "0780",
+    "depth": "full",
+    "corners_read": "779 / 780",
+    "found": "Top half (779A-780B) is chunk 0003 (stint 2). Collated the full-width table under it (20 rows, rationalis / grammaticus / lapis / justus / risibilis, no head row) cell for cell: agrees with the TEI incl. row 4 left 'Quidam homo rationalis non est' (no stop) and row 7 left 'grammaticus est,' (comma); then 779C 'Harum igitur talis' to the foot of 780C 'non justus est. Nam' word by word: agrees with the TEI ('l.omo', 'sed l pis' broken sorts on the plate, TEI clean). No note, no figure.",
+    "date": "2026-12-04",
+    "corners_checked": true
+   },
+   {
+    "page": "p396",
+    "copy": "our scan (first printing)",
+    "from": "0781",
+    "to": "0782",
+    "depth": "full",
+    "corners_read": "781 / 782",
+    "found": "Collated 781A 'divinis substantiis' to 782D 'respiciant.' word by word: agrees with the TEI ('risibi is' broken l on the plate). Then the table head 'Simplices. | Ex subjectis finitis.' and rows rationalis / risibilis / justus (12 rows) cell for cell: agree. 'Ex subjectis finitis' read: a [cj:] site (0004 p22), so also read on the second printing. No note.",
+    "date": "2026-12-04",
+    "corners_checked": true
+   },
+   {
+    "page": "p397",
+    "copy": "our scan (first printing)",
+    "from": "0783",
+    "to": "0784",
+    "depth": "full",
+    "corners_read": "78[3] (last digit blotted, read at 600 dpi; p398 = 785/786 settles it) / 784",
+    "found": "Table continued at the head (rows grammaticus / lapis, 8 rows) cell for cell: agree. 783A 'In harum' to 784A 'denegantur praedicato.' word by word: agrees. Table 'Simplices. | Ex infinito praedicato.' (20 rows) cell for cell: agrees. 783B 'Harum igitur affirmationes' to 784C 'quarum universalis est propositio,' word by word: agrees ('minns', 'consone t' broken sorts; TEI clean). Specks beside 'sequetur' and 'virtus' read at 600 dpi: ink, no key, no note at the foot.",
+    "date": "2026-12-04",
+    "corners_checked": true
+   },
+   {
+    "page": "p398",
+    "copy": "our scan (first printing)",
+    "from": "0785",
+    "to": "0786",
+    "depth": "full",
+    "corners_read": "785 / 786",
+    "found": "785A 'itemque particulares' / 786A 'venientium autem' to 'conversas.' agree; the Conveniunt table (4 rows x 3 cells) agrees cell for cell; 785A 'Quod idcirco' to 786D 'particularis affir-' word by word: agrees with the TEI. The plate prints A only at the head of each column: the TEI's second 0785A (before 'Quod idcirco') and second 0786A (before 'eamque') stand where the plate prints no letter (crux; marks untouched). No note.",
+    "date": "2026-12-04",
+    "corners_checked": true
+   },
+   {
+    "page": "p399",
+    "copy": "our scan (first printing)",
+    "from": "0787",
+    "to": "0788",
+    "depth": "full",
+    "corners_read": "787 / 788",
+    "found": "787A 'matio quae pronuntiat' to 787C 'copulatur adverbium.' and 788A 'Atque in his' to 788C 'non homo non est.' word by word: agrees with the TEI except 787B 'conver-|sionem' (600 dpi) where the TEI has 'convertionem' (pending TEI patch 3). Table 'Simplices. | Conversae utrisque infinitis.' (4 rows) cell for cell: agrees, incl. row 4 right 'Quoddam animal non homo non est.' ([cj:] site, 0006 p6; read on the second printing too). Chunk 0006 ends with the table; 787D/788D below it are chunk 0007 (not collated here). No note in the part read.",
+    "date": "2026-12-04",
+    "corners_checked": true
+   },
+   {
+    "page": "p386",
+    "copy": "second printing (patrologiaecurs12unkngoog)",
+    "from": "0781",
+    "to": "0782",
+    "depth": "sites",
+    "corners_read": "(left corner clipped) / 782",
+    "found": "Calibration: (col - 9)/2 holds. Read at the [cj:] site: table head 'Ex subjectis finitis.' printed as in the first printing. Also seen: 782C 'est eas in veritatis significationem convenire' as in the first printing. Not collated in full.",
+    "date": "2026-12-04",
+    "corners_checked": true
+   },
+   {
+    "page": "p389",
+    "copy": "second printing (patrologiaecurs12unkngoog)",
+    "from": "0787",
+    "to": "0788",
+    "depth": "sites",
+    "corners_read": "787 / 788",
+    "found": "Read at the sites: table row 4 right 'Quoddam animal non homo non est.' as in the first printing ([cj:] stands); 787B 'conversionem' clean (supports pending patch 3); 788B 'huic terminus atque ex adverso referatur' as in the first printing; 787A 'Per accidens autem idem quoniam' (first printing and TEI 'ideo', which construes: nothing changes); table row 3 right without stop. A different setting from the first printing. Not collated in full.",
+    "date": "2026-12-04",
+    "corners_checked": true
+   }
+  ]
+ }
+}
