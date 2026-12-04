@@ -6,6 +6,11 @@
   Shared brief `data/briefs/BOETHIUS-TIER-C-BRIEF.md` (page maps for C2–C7 calibrated at the corners; A8 figure machinery for diagrams).
   Max 3 works at once. Running: C1 stint 1, C2 stint 1 (7772), C3 stint 1 (7781). Then C4 (7773), C5 (7788), C6 (7789), C7 (7787) as slots free.
   ⬜ Orchestrator writes coverage.json for C2–C7 (agents told not to) and reconciles the tier glossary before each work's stint 2.
+- ✅ **C1 *De divisione* (7784) BUILT LOCALLY 2026-12-03** (64979270): 2 stints + blind read ≈ 0.7M; preflight 9/11 ONLY because C2/C3 are
+  half-englished (polarity unread) — a deploy waits until the in-flight works finish or are set aside. Our pl064 scan lacks cols 859–878:
+  third copy raw/scans/pl064-w3/. ⬜ Wilson: read DRAFT about (work-about 7784) + RECENT; s316 *genus* → "gender" (grammar sense), keep?
+- Scripts now accept `**`/`***` foot-note keys (857ff5ea; C3's p614 note).
+- In flight: C2 stint 3 (0008–0010), C3 stint 2 (Book II), C4 stint 1. C5–C7 not started.
 - Kraken: the run died silently mid-PG 148 (started 12-03 05:51, no DONE, no process). Restarted 12-03 21:51 (Wilson OK); it resumes
   from the first tome without DONE, so it takes gap tome 067 first, then the other hand-downloaded gap tomes, then 148 onwards.
 
