@@ -568,3 +568,5 @@ is not an evil") are rendered with the negation where the Latin sets its scope. 
   own conclusion ("it is inanimate"). The blind reader takes *non* as a redundant negative carried by *negando* ("having denied that
   it is"). Kept literal for now under 7a (every printed negation carried); **Wilson's call** whether to render it as the redundant
   negative. Recorded as a site, not as ours.
+
+- **Wilson 2026-12-04:** 1032B *negando non esse* kept literal and marked `[cj: *non esse*; read *esse*, "that it is"]`.

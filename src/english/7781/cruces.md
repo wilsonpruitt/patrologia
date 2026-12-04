@@ -656,3 +656,5 @@ Clean, no crux beyond those listed: ⟦s2⟧–⟦s15⟧, ⟦s17⟧–⟦s22⟧,
 
 ## Orchestrator (2026-12-04)
 - 1210B *[F. recte]* now translated in square brackets, "[perhaps: rightly]", per the Tier C ruling on Migne's inline brackets (as 7773).
+
+- **Wilson 2026-12-04:** *ab effectibus* (Themistius) and *ab effectis* (Cicero) both "from effects": KEPT.

@@ -875,3 +875,5 @@ no duplicate paragraphs`. **Apparatus across the work (stints 1–7): 2 `[sic:]`
   (E13: the step runs from not-*b*). Supersede the "rendered literally" entries for these sites.
 - Plate map: for cols 841–858 our scan runs (col + 7)/2, not (col + 11)/2 (blind reader; p428 = 849/850).
 - Blind read verified all 24 earlier markers; none unwarranted.
+
+- **Wilson 2026-12-04:** the line-break joins *inaequimoda(s)* (859B, 863B, 864A), "non-equimodal", no marker: KEPT.

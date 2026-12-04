@@ -1212,3 +1212,5 @@ Every stamp in 0022–0024 not named in a crux above construed as printed withou
   which weakens the claim).
 - Doubled negatives (*neque … non*, *neque … nullo*) are carried as printed throughout (convention); 726A *neque b in c nullo est* reads as
   an affirmative in English and contradicts *non igitur respirat paries* (crux 33).
+
+- **Wilson 2026-12-04:** doubled negatives stay literal (convention kept); 726A, where the English reads as an affirmative, marked `[cj: *neque*; read *quare b in c nullo est*, "wherefore *b* is in no *c*"]`.
