@@ -1,0 +1,144 @@
+{
+ "_note": "Stint-scoped plate-read record, C5b (stint 2) for 7788, 2026-12-03, s125-s287 of chunk 0000 + chunk 0001 (cols 839B-849C). MERGE INTO data/plate-reads.json under works.7788 alongside -a. Corners read FIRST on every page. 'full' = collated word by word against the TEI; 'read' = the listed sites only. Result: zero notes, zero figures; 7 PENDING TEI patches (data/briefs/7788-PENDING-TEI-PATCHES.md); 2 [cj:] fired (843D, 844D), both read on both printings; 0 [sic:].",
+ "7788": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf: p421 = 831/832, p422 = 833/834, [835-838 absent], p423 = 839/840, p424-p432 = 841/842 ... 857/858, p433 = 859/860, p434 = 861/862, then re-photographs p435 = 843/844, p436 = 845/846, p437 = 843/844, p438 = 865/866, p439-p444 = 847/848 ... 857/858. Absent: 835-838, 863-864, 867-878.",
+  "third_copy": "raw/scans/pl064-w3/pl64-w3.pdf (first printing): PDF page = (column + 13)/2; corners read p424 = 835/836, p425 = 837/838, p436-p444 = 859/860 ... 875/876.",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing): PDF page = (column - 9)/2; corners read p415 = 839/840, p416 = 841/842, p417 = 843/844, p418 = 845/846, p420 = 849/850.",
+  "reads": [
+   {
+    "page": "p423",
+    "copy": "our scan (first printing)",
+    "from": "0839",
+    "to": "0840",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "839 / 840",
+    "found": "Collated letter by letter 839B (from s125 Disjunctivae) to 840D: = TEI except 839C 'ita proponuntur : Socrates' (colon; TEI semicolon; PENDING) and 839D 'quarum quidem e‹worn›' (TEI 'et'; E11 to second printing 'ea', PENDING). 839D 'in u‹worn l›las' re-read at 600 dpi = 'ullas' (five letter-places, no room for an initial n). 840C 's146 quolibet modo ex utrisque qui dicit, sunt' = TEI (garbled as printed). No notes, no figure."
+   },
+   {
+    "page": "p426",
+    "copy": "third copy (first printing)",
+    "from": "0839",
+    "to": "0840",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "839 / 840",
+    "found": "839D only, at 600 dpi: 'quarum quidem e‹worn› quæ inesse significat simplex est, neque in u‹worn›las partes' = our scan p423 (same setting): 'ullas' confirmed; the letter after 'e' not certifiable."
+   },
+   {
+    "page": "p415",
+    "copy": "second printing",
+    "from": "0839",
+    "to": "0840",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "839 / 840",
+    "found": "839C colon after 'proponuntur'; 839D at 600 dpi 'quarum quidem ea quæ inesse significat simplex est, neque in nullas partes alias deduci potest.'"
+   },
+   {
+    "page": "p424",
+    "copy": "our scan (first printing)",
+    "from": "0841",
+    "to": "0842",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "841 / 842",
+    "found": "Collated 841A-842D: = TEI except 841D 'quinquies' (s worn to a comma-like mark, 600 dpi; TEI 'quinquie,'; PENDING). 841C Greek Περὶ ἑρμηνείας as stint 1. 841D 'contingere esse simpliciter', 'quae erat ex categoricis' and 842A-B 'quinque modos centum efficit complexiones', 'Itemque totidem negabitur modis simul non amplius quam decies proponetur' = TEI (cruces). No notes, no figure."
+   },
+   {
+    "page": "p416",
+    "copy": "second printing",
+    "from": "0841",
+    "to": "0842",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "841 / 842",
+    "found": "841D 'quinquies,affirmativa enuntiatione proponuntur' (first printing 'proponentur', = TEI)."
+   },
+   {
+    "page": "p425",
+    "copy": "our scan (first printing)",
+    "from": "0843",
+    "to": "0844",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "843 / 844",
+    "found": "Collated 843A-844D: = TEI except 843B 'ad tertium versum' (TEI 'termium'; PENDING) and 844A 'enuntiat:e' worn (TEI 'enuntiate'; PENDING 'enuntiatae'). 843D 'si a non est, non est b' among the affirmatives = TEI ([cj:]); 844D 'vel probationi vel assumptioni' = TEI ([cj:]); 844C 'cui non sentit auditor' = TEI. No notes, no figure."
+   },
+   {
+    "page": "p417",
+    "copy": "second printing",
+    "from": "0843",
+    "to": "0844",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "843 / 844",
+    "found": "843B 'tertium'; 843D 'si a non est,non est b' (= first printing; [cj:] stands); 844A 'enuntiatæ'; 844D 'vel probationi vel assumptioni' (= first printing); 844C 'tribus partibus cum' (first 'eum', = TEI)."
+   },
+   {
+    "page": "p426",
+    "copy": "our scan (first printing)",
+    "from": "0845",
+    "to": "0846",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "845 / 846",
+    "found": "Collated 845A-846D: = TEI except 845D 'atqui non est a, est igitur b ; igitur hæc conclusio rursus' (TEI lost 'b; igitur' by eye-skip; PENDING). 845A 'protinus' with a filled o (600 dpi). 845C 'cum sit alias hoc' = TEI. No notes, no figure."
+   },
+   {
+    "page": "p418",
+    "copy": "second printing",
+    "from": "0845",
+    "to": "0846",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "[left corner clipped] / 846",
+    "found": "845A 'protinus' clean; 845C 'cum sit alias hoc vel esse vel non esse' (= first printing). Left margin of col. 845 clipped in this copy."
+   },
+   {
+    "page": "p427",
+    "copy": "our scan (first printing)",
+    "from": "0847",
+    "to": "0848",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "847 / 848",
+    "found": "Collated 847A-848D: = TEI. 847A 'interimetur' as printed; 847B Migne's bracket '[pars]'. No notes, no figure."
+   },
+   {
+    "page": "p428",
+    "copy": "our scan (first printing)",
+    "from": "0849",
+    "to": "0849",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "849 / 850",
+    "found": "Collated 849A-849C (to the end of the eight-line list; the rest of the page belongs to later stints): = TEI except list line 1 'Si sit a, cum sit b, est c.' (no comma after 'sit'; TEI 'Si sit, a,'; PENDING). Band letter C set beside list line 8. 849A 's282 nulla erit necessitas syllogismi, in tertio tantum modo' = TEI (no 'nisi'). No notes, no figure."
+   },
+   {
+    "page": "p420",
+    "copy": "second printing",
+    "from": "0849",
+    "to": "0850",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "849 / 850",
+    "found": "849C list: line 1 'Si sit a, cum sit b, est c.' (no comma after 'sit', = first printing); all eight lines = first printing."
+   }
+  ]
+ }
+}

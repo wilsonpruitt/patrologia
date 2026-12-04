@@ -98,6 +98,48 @@
    "replace": "hominem necesse est cor habere",
    "why": "Digitization fault: TEI 'eor'; the plate prints 'cor' (our scan p423, 840A).",
    "work": "De syllogismo hypothetico (PL 64)"
+  },
+  {
+   "col": "0839C",
+   "find": "proponuntur; Socrates vere",
+   "replace": "proponuntur: Socrates vere",
+   "why": "Punctuation: the plate prints a colon (C5b). Folded in by orchestrator 2026-12-03, chunk edited in place."
+  },
+  {
+   "col": "0839D",
+   "find": "quarum\nquidem et quae inesse",
+   "replace": "quarum\nquidem ea quae inesse",
+   "why": "E11: first printing worn, second printing p415 ea; next sentence answers with Ea vero quae (C5b). Folded in by orchestrator 2026-12-03, chunk edited in place."
+  },
+  {
+   "col": "0841D",
+   "find": "quinquie,",
+   "replace": "quinquies",
+   "why": "Worn s read as a comma in the TEI; plate quinquies (C5b). Folded in by orchestrator 2026-12-03, chunk edited in place."
+  },
+  {
+   "col": "0843B",
+   "find": "termium",
+   "replace": "tertium",
+   "why": "Digitization fault; plate tertium (C5b). Folded in by orchestrator 2026-12-03, chunk edited in place."
+  },
+  {
+   "col": "0844A",
+   "find": "enuntiate",
+   "replace": "enuntiatae",
+   "why": "Worn sort; plate enuntiatae (C5b). Folded in by orchestrator 2026-12-03, chunk edited in place."
+  },
+  {
+   "col": "0845D",
+   "find": "est igitur haec conclusio",
+   "replace": "est igitur b; igitur haec conclusio",
+   "why": "The TEI's copyist skipped from one igitur to the next and lost 'b; igitur'; the plate prints them (C5b). Folded in by orchestrator 2026-12-03, chunk edited in place."
+  },
+  {
+   "col": "0849C",
+   "find": "<item>Si sit, <hi>a,</hi>",
+   "replace": "<item>Si sit <hi>a,</hi>",
+   "why": "Punctuation: the plate prints no comma after sit (C5b). Folded in by orchestrator 2026-12-03, chunk edited in place."
   }
  ]
 }

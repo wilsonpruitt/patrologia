@@ -185,3 +185,125 @@ b / non erit a / non necesse est* checked one by one; s89 *Non vero si homo non 
 s90 *non necesse est ut non sit secundum, nec vero necesse est ut sit*; s91 *nec id dico … necesse est non esse b, sed tantum non
 necesse est esse b*), s98, s103, s116 (*non ex simplicibus utrisque* "not from simple ones on both sides"), s122–s123 (*si non est a,
 est c*; *si est c, non est a*). No polarity reversal found; nothing marked.
+
+## Stint 2 (s125–s287 + chunk 0001)
+
+C5b, Opus, 2026-12-03. Translated chunk 0000 `⟦s125⟧`–`⟦s287⟧` (839B–849B), APPENDED to the same `⟦p1⟧` line (no second
+paragraph opened), and chunk 0001 (the eight-line list, 849C). Collated word by word at the plate: our scan p423 (839/840),
+p424 (841/842), p425 (843/844), p426 (845/846), p427 (847/848), p428 (849/850, to the end of the list); second printing
+p415, p416, p417, p418, p420 at every site below; third copy (first printing) p426 at 839D. §0–§2 kept unchanged.
+
+**Apparatus fired in s125–s287 and 0001: 0 `[sic:]` · 0 `[var:]` · 0 `[d:]` · 2 `[cj:]` · 0 `[ed:]` · 0 `[nt:]`.**
+
+### Glossary additions (keep)
+
+| Latin | English | Notes |
+|---|---|---|
+| *inesse; inesse significare; necessario inesse; contingenter inesse* | to be in; to signify being in; being in necessarily; being in contingently | 7781 *inesse* "to be in" |
+| *contingit esse a; contingens; contingenter* | it is contingent that *a* is; contingent; contingently | *contingere posse* (s134, s139) "can happen" |
+| *possibilis; possibilitas; necessarius* | possible; possibility; necessary | |
+| *cum modo / praeter modum* | with a mode / apart from a mode | |
+| *universalis, particularis, indefinita, singularis; subalternus* | universal, particular, indefinite, singular; subalternate | 7781 |
+| *oppositus; contrarius; objectus* | opposite; contrary; set against | s145 *una contraria, altera vero opposita* |
+| *ad esse* (the verb cited) | to the *to be* | s155–s158, italic as a cited word |
+| *propositio vel sumptum* | the proposition or the thing taken | s201–s202 |
+| *approbatio; probatio; probabilis* | approbation; proof; probable | s203, s216, s248 |
+| *repugnare* | to resist | s194 |
+| *perimere; auferre; interimere* | to do away with; to remove; to destroy | §0 *interimere* "destroy" kept |
+| *complicare; complexae* | to fold together; complexed | s170, s175, s177 |
+| *quinquepartitus / quadripartitus / tripartitus* | five-part / four-part / three-part | s205–s207 |
+| *M. Tullius; In Rhetoricis* | M. Tullius; in the Rhetorics | as printed (§1's names list now also: Socrates, M. Tullius) |
+| *Categoricorum Syllogismorum institutio* | the instruction of Categorical Syllogisms | s160, capitals as printed |
+
+### ⚠ 839D (s134) — *ullas* vs *nullas*, and *et quae* vs *ea quae* (read at 600 dpi on all three copies)
+
+- **First printing, our scan p423 and the third copy p426 (two photographs of one setting):** *quarum quidem e‹›* | *quæ inesse
+  significat simplex est, | neque in u‹›las partes alias deduci potest.* At *u‹›las* the line shows **u**, a worn sort one letter wide,
+  then **las**: five letter-places, which is *ullas* with the first *l* worn. There is no room for an initial *n*, and the space before
+  *u* is ordinary word spacing after *in*. Both photographs agree.
+- **Second printing p415:** *quarum quidem ea quæ inesse significat simplex est, neque in nullas partes alias deduci potest.*
+- **Decision: *ullas* (the first printing; stint 1's patch stands; no change filed).** *neque … ullas* is the classical negative ("nor
+  … any"), and it is what the context requires. The point of s134–s141 is that the proposition *signifying being in* is the ONE
+  that has no partition: the necessary and the possible are each said "in three modes" (s135 *tribus dicitur modis*, s139), and s140
+  says so in as many words: *quarum necessariarum contingentiumque cum sit trina partitio, singulae … ad eas quae inesse significant
+  referuntur*, which is why s141 counts *quinque* differences (1 + 2 + 2). *neque in nullas* would double the negative and make the
+  simple proposition divisible into some other parts, contradicting both *simplex est* in the same clause and the count of s141.
+  Rendered "and cannot be drawn out into any other parts". The second printing's *nullas* is a resetting error (or the late-Latin
+  pleonastic negative, which would still mean "any"); under E11 the TEI's construing reading stays and the crux records the other.
+- ***et quae* (TEI) → *ea quae*: E11, filed in PENDING.** At *e‹›* both first-printing photographs show **e** and a narrow worn stub
+  that cannot be certified as *t* (or as *a*); the second printing prints ***ea***. The TEI's *et* ("of which indeed also that which
+  signifies being in is simple") does not construe in context: *et* "also" implies the others are simple too, the opposite of the
+  argument, and nothing answers it. *ea quae* construes and is answered by the next sentence's *Ea vero quae ex necessitate …*
+  (s135). The English follows *ea*: "of which indeed that one which signifies being in is simple". No marker (a printing
+  difference accuses no one).
+
+### Plate and printing sites (PENDING patches: `data/briefs/7788-PENDING-TEI-PATCHES.md`; the English renders the plate)
+
+- **843B (s191) *ad termium versum* → *tertium*.** Plate *tertium* (our scan p425; second printing p417 *tertium*). Digitization
+  fault. "the third line".
+- **845D (s238) TEI *atqui non est a, est igitur haec conclusio rursus* → plate *atqui non est a, est igitur b; igitur haec conclusio
+  rursus*.** Our scan p426, col. 845D (last line of the column), reads *non est a, est igitur b ; igitur hæc conclusio rursus*: the TEI's eye skipped
+  from the first *igitur* to the second and lost *b; igitur*. English renders the plate: "but *a* is not, therefore *b* is; therefore
+  this conclusion again …".
+- **841D (s165) *quinquie,* → *quinquies*.** First printing (our scan p424, 600 dpi): *quinquies* with the *s* damaged to a comma-like
+  mark and no comma after it; second printing p416: *quinquies,*. "five times".
+- **844A (s203) *enuntiate* → *enuntiatae*.** First printing p425 *enuntiat:e* (worn *æ*); second printing p417 *enuntiatæ*.
+- **839C (s132) *ita proponuntur; Socrates* → *proponuntur : Socrates*.** Both printings set a colon (p423; p415). English colon.
+- **849C (0001 line 1) *Si sit, a, cum sit b* → *Si sit a, cum sit b*.** Neither printing (p428; p420) has a comma after *sit*; English
+  follows the plate.
+- **845A (s224) *protinus*:** first printing p426 has a filled *o* that reads like *pretinus* at 300 and 600 dpi; second printing p418
+  *protinus* clean. = TEI. No change.
+- **Other two-printing differences seen, none changing the text:** 841D *proponentur* (first, = TEI) / *proponuntur* (second); 844D
+  *qui tribus partibus eum* (first, = TEI) / *cum* (second); 845C *alias* in both (see below).
+- **The `[0849C]` anchor** stands in its own paragraph (`⟦p8⟧ ⟦s1⟧ [0849C]`) between list lines seven and eight of chunk 0001, as the
+  chunker emitted it; the plate's band letter C is set beside the eighth line. Mirrored verbatim in the English (hard rule 1).
+
+### `[cj:]` fired (both printings read)
+
+- **843D (s196) *affirmativa quidem, ut cum dicimus, si est a, est b, si a non est, non est b*. `[cj:]`.** Both printings print *non est
+  b* (our scan p425; second printing p417), so the list of AFFIRMATIVE hypotheticals contains *si a non est, non est b*, which is then
+  listed again, verbatim in substance, among the NEGATIVES (*si non est a, non est b*). The very next sentence (s197) gives the rule:
+  *Ad consequentem enim propositionem respiciendum est*, a hypothetical is affirmative or negative by its consequent, so *non est b*
+  makes it negative by the author's own test; and s228 lists the four forms with *si non est a, est b* as the second affirmative.
+  The faithful English asserts something false. "if *a* is not, *b* is not [cj: *non est b*; read *est b*, "*b* is"]".
+- **844D (s212) *quaelibet probatio quae vel probationi vel assumptioni copulatur, propositionis esse vel assumptionis probatio
+  dicitur*. `[cj:]`.** Both printings *probationi* (p425; p417). A proof "coupled to a proof or to an assumption" which "is said to be
+  the proof of the proposition or of the assumption": the same sentence's genitive pair and s213 (*ad propositionem vel assumptionem
+  referatur*) fix the dative as *propositioni*. "coupled either to a proof [cj: *probationi*; read *propositioni*, "to a
+  proposition"] or to an assumption".
+
+### Sense sites rendered literally (no marker)
+
+- **840C (s146) *quolibet modo ex utrisque qui dicit, sunt*** = plate (p423) and second printing (p415). Does not construe; rendered word
+  for word, "in whatever mode out of both he who says it, they are"; the sense (the two negations of *necesse esse a*) is given by
+  the rest of the sentence and by s147–s150.
+- **841D (s165) *vel contingere esse simpliciter, vel necesse esse dupliciter*** = plate. With *quinquies* the count wants the contingent
+  *dupliciter* as well (s141, s172 *contingenter inesse dupliciter*); *simpliciter* is a real adverb ("simply") and may qualify the
+  phrase rather than count it, so no `[cj:]`: rendered "or being contingent simply, or being necessary doubly".
+- **841D (s164) *quae erat ex categoricis poterit invenire*** = plate. Rendered "he will be able to find what it was from the
+  categoricals".
+- **842A–B (s172–s173)** are garbled in both printings (= TEI): *quinque modos centum efficit complexiones*; *Itemque totidem negabitur
+  modis simul non amplius quam decies proponetur* (no point in either printing; the English puts a comma after "modes", the only
+  punctuation supplied in this range). Rendered as close to the words as English allows.
+- **843A (s185) *infinito … modo*** "in an infinite mode": the word printed; in the logical sense, unquantified (cf. s186 *determinate*).
+- **843B (s187) *etenim terminus applicatur*** = plate: "for indeed the term is applied".
+- **845C (s234) *potest enim cum sit alias hoc vel esse vel non esse*** = both printings (p426; p418), *alias* in each. Rendered "for it
+  is possible, when it is, otherwise for this either to be or not to be"; the sense (an animal may or may not be a man) is plain.
+- **846D–847A (s252) *ut a terminus … interimetur*** (future after *ut*) = plate: "so that the term *a* … will be destroyed".
+- **847B (s257) *prima [pars]***: Migne's own bracket (stint 1 noted it), kept: "the first [part]".
+- **847B (s260) *Hic enim rursus secunda pars propositionis interempta*** has no verb; "is destroyed" (the elided *est*).
+- **849A (s282) *nulla erit necessitas syllogismi, in tertio tantum modo ubi …*** = plate: s280 has *nisi in tertio*; here no *nisi* is
+  printed. Rendered literally ("no necessity of syllogism, in the third mode only, where …"); the sense is "except in the third", as
+  s280 and s283 make plain. Not a real-word substitution, so not a `[cj:]`; recorded here.
+- **839D (s133) *Hic enim vere modus est propositionis***: *vere* is cited as the mode of s132's example, so it stands in italics
+  (§1 "words cited as words"): "For here *truly* is the mode of the proposition".
+
+### Polarity read (own, stint 2)
+
+Every negation in s125–s287 and 0001 checked against the Latin after drafting: s125–s128 (the disjunction), s148–s154 (*nulla ne legat
+necessitate*; *non dicuntur esse contrariae*; *non contingit*), s155–s162 (each negation's placement: before the *to be* or before
+the mode), s183–s186 (*nunquam … dissimiliter*; *nec connectuntur*; *ne … quidem*; *non convenit*; *nec … quidem*), s194–s197 (the
+`[cj:]` above), s209, s213, s216, s218, s225–s226, s232–s247 (every *non necesse … vel esse vel non esse*), s251–s283 (the destroying
+modes: each *non est igitur a*, *erit igitur a*, *idem b erit et non erit*, s255 *non igitur si b non fuerit, erit a*, s269–s270, s272
+*si a fuerit, b non esse*, s277 *possit non esse a*), and the eight list lines of 0001 against the plate one by one. Apart from the
+two `[cj:]` sites, no polarity reversal found.
