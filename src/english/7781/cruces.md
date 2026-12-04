@@ -642,3 +642,13 @@ rhetoric from the thing). Three printed sites read against their context and mar
 Clean, no crux beyond those listed: ⟦s2⟧–⟦s15⟧, ⟦s17⟧–⟦s22⟧, ⟦s24⟧–⟦s40⟧, ⟦s42⟧–⟦s43⟧, ⟦s45⟧–⟦s46⟧, ⟦s48⟧–⟦s50⟧, ⟦s52⟧–⟦s55⟧, ⟦s57⟧–⟦s61⟧,
 ⟦s63⟧, ⟦s65⟧–⟦s69⟧, ⟦s72⟧–⟦s87⟧, ⟦s89⟧, ⟦s92⟧–⟦s98⟧, ⟦s102⟧–⟦s106⟧, ⟦s108⟧, ⟦s110⟧–⟦s111⟧, ⟦s113⟧–⟦s124⟧, ⟦s126⟧–⟦s148⟧, ⟦s150⟧–⟦s155⟧,
 ⟦s158⟧–⟦s169⟧, ⟦s171⟧–⟦s172⟧, ⟦s174⟧–⟦s175⟧, ⟦s177⟧–⟦s191⟧, ⟦s194⟧–⟦s195⟧, ⟦s197⟧–⟦s201⟧, ⟦s203⟧–⟦s207⟧.
+
+## Orchestrator, after the blind read (2026-12-03)
+- **NEW, 1204C (0006 ⟦p2⟧ ⟦s28⟧), polarity site of the printed Latin:** *M. Tullii quidem divisio superiorem Themistii partitionem … potuerit
+  includere* says Cicero's division contains Themistius's, but 1203D (⟦p22⟧ ⟦s1⟧) says Cicero's is *conclusa* in Themistius's, the table maps
+  each Tullian place onto a Themistian one, and the next sentence sets up the converse as the next step. The sense wants something like
+  *superiori Themistii partitioni … includi*; the exact restoration is uncertain, so no `[cj:]`. Plate p609 prints *includere* (blind reader).
+  The English renders it as printed.
+- 1191C *abesse*/*adesse* and 1216A *exeat*/*egeat*: the blind reader confirms both as reversals in the printed Latin and both conjectures as right.
+- 1181A (0000 ⟦s144⟧) *quae in opinione hominum neque in veritate*: the first *neque* is elliptical (⟦s142⟧ prints *neque … neque*); the
+  English "neither … nor" carries the printed *neque* as a correlative. Plate p598 = TEI.

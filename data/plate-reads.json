@@ -22550,6 +22550,295 @@
     }
    ]
   },
+  "7781": {
+   "series": "pl",
+   "volume": 64,
+   "scan": "raw/scans/pl064/pl064.pdf (archive.org patrologiaecurs16goog)",
+   "page_map": "PDF page = (column + 15)/2 across the whole work (p594 = 1173/1174 ... p615 = 1215/1216), corners read on every page.",
+   "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf, a different printing, PDF page = (column - 13)/2 at these columns",
+   "reads": [
+    {
+     "from": "1173B",
+     "to": "1174D",
+     "depth": "full",
+     "date": "2026-12-03",
+     "page": "p594",
+     "corners_checked": true,
+     "corners_read": "1173 / 1174",
+     "found": "Work begins 1173B under its title block below the end of the preceding piece (the page top is not ours). Both columns collated word by word in strips at 300 dpi: agrees with the TEI except a point for the TEI's comma at 1174B 'comparetur, et' (the TEI construes; no patch). First line 'Omnis ratio disserendi' indented (book opening). No foot notes, no Greek, no figure."
+    },
+    {
+     "from": "1175A",
+     "to": "1176D",
+     "depth": "full",
+     "date": "2026-12-03",
+     "page": "p595",
+     "corners_checked": true,
+     "corners_read": "1175 / 1176",
+     "found": "Both columns collated word by word. 1176A Greek Περὶ ἑρμηνείας agrees with the TEI. 1176A the plate prints 'partes, sunt simplices' where the TEI has 'sum' (digitization fault found after chunking; filed in data/briefs/7781-PENDING-TEI-PATCHES.md; English renders 'sunt'). 1175C 'in cor-|poreis' set across a line break (crux: incorporeis?). No foot notes."
+    },
+    {
+     "from": "1177A",
+     "to": "1178D",
+     "depth": "full",
+     "date": "2026-12-03",
+     "page": "p596",
+     "corners_checked": true,
+     "corners_read": "1177 / 1178",
+     "found": "Both columns collated word by word: agrees with the TEI. No paragraph break, no foot notes, no Greek."
+    },
+    {
+     "from": "1179A",
+     "to": "1180D",
+     "depth": "full",
+     "date": "2026-12-03",
+     "page": "p597",
+     "corners_checked": true,
+     "corners_read": "1179 / 1180",
+     "found": "Both columns collated word by word: agrees with the TEI except 1179D 'si homo est, albedo non est' (plate comma, TEI semicolon: TEI patched before chunking). No foot notes."
+    },
+    {
+     "from": "1181A",
+     "to": "1182D",
+     "depth": "full",
+     "date": "2026-12-03",
+     "page": "p598",
+     "corners_checked": true,
+     "corners_read": "1181 / 1182",
+     "found": "Both columns collated word by word to the end of Book I (1182D 'Nunc de reliquis explicemus', no point), then the rule, 'LIBER SECUNDUS.' across both columns, and Book II's first lines (1181D/1182D, read only). 1181B worn 'nec sse est' = necesse est. No foot notes."
+    },
+    {
+     "from": "1181D",
+     "to": "1182D",
+     "depth": "full",
+     "date": "2026-12-03",
+     "page": "p598",
+     "corners_checked": true,
+     "corners_read": "1181 / 1182",
+     "found": "Book II's opening lines only (the foot of the page under the rule and 'LIBER SECUNDUS.'; Book I above was collated by stint 1): four lines per column collated word by word against src/latin/7781/0002.md ⟦s1⟧-⟦s3⟧; agrees with the TEI. No band letter printed beside them; no foot note."
+    },
+    {
+     "from": "1183A",
+     "to": "1184D",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "p599",
+     "corners_checked": true,
+     "corners_read": "1183 / 1184",
+     "found": "Read in full (Book II): no foot notes, no Greek, no figure, no paragraph break."
+    },
+    {
+     "from": "1185A",
+     "to": "1186D",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "p600",
+     "corners_checked": true,
+     "corners_read": "1185 / 1186",
+     "found": "Read in full (Book II): no foot notes, no Greek, no figure, no paragraph break."
+    },
+    {
+     "from": "1187A",
+     "to": "1188D",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "p601",
+     "corners_checked": true,
+     "corners_read": "1187 / 1188",
+     "found": "Read in full (Book II); right corner worn, '1.88' = 1188. 1188A Greek ὀνοματικός ὅρος agrees with the TEI. No foot notes, no figure."
+    },
+    {
+     "from": "1189A",
+     "to": "1190D",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "p602",
+     "corners_checked": true,
+     "corners_read": "1189 / 1190",
+     "found": "Read in full (Book II): no foot notes, no Greek, no figure, no paragraph break."
+    },
+    {
+     "from": "1191A",
+     "to": "1192D",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "p603",
+     "corners_checked": true,
+     "corners_read": "1191 / 1192",
+     "found": "Read in full (Book II): no foot notes, no Greek, no figure."
+    },
+    {
+     "from": "1193A",
+     "to": "1194D",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "p604",
+     "corners_checked": true,
+     "corners_read": "1193 / 1194",
+     "found": "Read in full (Book II); left corner worn, '11C3' = 1193. Printer's signature 'PATROL. LXIV. 38' at the foot (not text). No foot notes."
+    },
+    {
+     "from": "1195A",
+     "to": "1196D",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "p605",
+     "corners_checked": true,
+     "corners_read": "1195 / 1196",
+     "found": "Read in full (Book III opening at 1195B under 'LIBER TERTIUS.'): no foot notes, no Greek, no figure."
+    },
+    {
+     "from": "1195A",
+     "to": "1196B",
+     "depth": "full",
+     "date": "2026-12-03",
+     "page": "p605",
+     "corners_checked": true,
+     "corners_read": "1195 / 1196",
+     "found": "Book II's end only, the top band of both columns (⟦s284⟧-⟦s296⟧), collated word by word: agrees with the TEI. Book II ends 1196B 'transeamus.', then the rule and 'LIBER TERTIUS.' across both columns; Book III (1195C-D / 1196C-D, chunks 0003-0004) read only, for the layout. The TEI's jump [1195B] -> [1196A] inside ⟦s292⟧ is this layout, not a lost column. No foot note in the Book II band."
+    },
+    {
+     "from": "1195B",
+     "to": "1196D",
+     "depth": "full",
+     "date": "2026-12-03",
+     "page": "p605",
+     "corners_checked": true,
+     "corners_read": "1195 / 1196",
+     "found": "Book III's opening under the rule and 'LIBER TERTIUS.' (both columns; Book II above was collated by stint 2): collated word by word against src/latin/7781/0004.md ⟦s1⟧-⟦s28⟧. Agrees with the TEI. 1196B 'eum locum qui ab effectis ducitur' printed clean, zoomed at 500 dpi: [cj: *effectis*] fired. 1196C 'diffinitione quoque totum esse necesse est' (zoomed; ablative, as the TEI). 1196C 'quidem esse designat' as the TEI. 1196C 'Dicam : Animal est' at a line end, 'est substantia animata' at the head of the next line: the plate doubles 'est' (TEI the same): [d:] fired. Band letters: left C at 'vero quod alii primi', D at 'bere partes proposuerit'; right C at 'omnium et natura', D at 'propositio: Unde diffinitio'; the right column below the rule opens in band B ('tem ea dicuntur'), as the TEI's [1196B]. No foot note, no Greek, no figure, no paragraph break."
+    },
+    {
+     "from": "1197A",
+     "to": "1198D",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "p606",
+     "corners_checked": true,
+     "corners_read": "1197 / 1198",
+     "found": "Read in full (Book III): no foot notes, no Greek, no figure."
+    },
+    {
+     "from": "1199A",
+     "to": "1200D",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "p607",
+     "corners_checked": true,
+     "corners_read": "1199 / 1200",
+     "found": "Read in full (Book III): no foot notes, no Greek, no figure."
+    },
+    {
+     "from": "1201A",
+     "to": "1202D",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "p608",
+     "corners_checked": true,
+     "corners_read": "1201 / 1202",
+     "found": "Read in full (Book III, 1201-1202): the Themistius and Cicero diagrams at 1202B: figures f01 (Themistius tree, circle 'loci'), f02 (Cicero tree, circle 'loci'), f03 (inverted V under 'Ab ipso.' and stroke under 'Extrinsecus.'), traced from this page; 'Ab ipso.' printed ONCE (TEI patched); second printing p594 agrees. No foot notes."
+    },
+    {
+     "from": "1201A",
+     "to": "1202B",
+     "depth": "full",
+     "date": "2026-12-03",
+     "page": "p608",
+     "corners_checked": true,
+     "corners_read": "1201 / 1202",
+     "found": "Both columns collated word by word (⟦s137⟧-⟦s154⟧, the triangle divisions read as printed: 1202A oxygonium 'vel duobus inaequalibus', 1202B the scalene 'vel orthogonium, vel ambligonium' only; also so on the second printing p594). Then the full-width diagram block below 1201B/1202B collated against src/latin/7781/0005.md: title 'Themistii divisio.', tree f01 (circle 'loci'), the three lists 'In ipso.' (1-14, '13 A corruptionibus.' with 'Ab usibus.' unnumbered under it), 'Extrinsecus.' (1-7), 'Medii.' (unnumbered), title 'M. Tullii divisio.', tree f02 (circle 'loci'), labels 'Ab ipso.' / 'Extrinsecus.', f03 (inverted V; vertical stroke), and the first lines of Cicero's lists 'A toto. Ab antecedentibus. / A partibus. A consequentibus. Ab auctoritate.': all as the TEI chunk. No foot note."
+    },
+    {
+     "from": "1203A",
+     "to": "1204D",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "p609",
+     "corners_checked": true,
+     "corners_read": "1203 / 1204",
+     "found": "Read in full (1203-1204): paragraph openings 'Quibus ita descriptis' (1203A) and 'Omnis quidem M. Tullii' (1203D), both in the TEI; the comparison table at 1204C prints 'A comparatione majorum. / minorum. / parium.' (TEI patched; second printing p595 agrees). No foot notes."
+    },
+    {
+     "from": "1205A",
+     "to": "1206D",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "p610",
+     "corners_checked": true,
+     "corners_read": "1205 / 1206",
+     "found": "Read in full (1205-1206): table f04 (Themistii / braces / Ciceronis) after 'tale satis est descriptionis exemplum.' at 1205B, NOT in the TEI: traced and transcribed to data/plate-figures/7781/f04.html (second printing p596 agrees); 'LIBER QUARTUS.' head. No foot notes."
+    },
+    {
+     "from": "1205A",
+     "to": "1206B",
+     "depth": "full",
+     "date": "2026-12-03",
+     "page": "p610",
+     "corners_checked": true,
+     "corners_read": "1205 / 1206",
+     "found": "Both columns above table f04 collated word by word (⟦s5⟧-⟦s29⟧), the table f04 checked cell by cell against data/plate-figures/7781/f04.html (agrees), and the two lines per column below it ('Ac de dialecticis … reservemus.') above the rule and 'LIBER QUARTUS.': agrees with the TEI. 1205B 'A comparatione partium Ciceronis' printed clean (also second printing p596): [cj: *partium*] fired. Book IV's text below the rule is chunk 0007, not collated here. No foot note."
+    },
+    {
+     "from": "1205C",
+     "to": "1206D",
+     "depth": "full",
+     "date": "2026-12-03",
+     "page": "p610",
+     "corners_checked": true,
+     "corners_read": "1205 / 1206",
+     "found": "Book IV below the rule and 'LIBER QUARTUS.' (the upper half, Book III and table f04, was collated by stint 3): both columns collated word by word against src/latin/7781/0007.md ⟦s1⟧-⟦s17⟧. Agrees with the TEI. Band letters: C at 'Si quis operis' / 'pothesim trahit', D at 'Circumstantiae' / 'subjecta est', as the TEI's [1205C] [1205D] [1206C] [1206D]. No foot note, no Greek, no figure, no paragraph break."
+    },
+    {
+     "from": "1207A",
+     "to": "1208D",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "p611",
+     "corners_checked": true,
+     "corners_read": "1207 / 1208",
+     "found": "Read in full (Book IV): no foot notes, no Greek, no figure."
+    },
+    {
+     "from": "1209A",
+     "to": "1210D",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "p612",
+     "corners_checked": true,
+     "corners_read": "1209 / 1210",
+     "found": "Read in full (Book IV): 1210B Migne's inline bracketed conjecture 'rectae [F. recte] partis', carried by the TEI. No foot notes."
+    },
+    {
+     "from": "1211A",
+     "to": "1212D",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "p613",
+     "corners_checked": true,
+     "corners_read": "1211 / 1212",
+     "found": "Read in full (Book IV): no foot notes, no Greek, no figure."
+    },
+    {
+     "from": "1213A",
+     "to": "1214D",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "p614",
+     "corners_checked": true,
+     "corners_read": "1213 / 1214",
+     "found": "Read in full (Book IV): TWO asterisk-layer foot notes under both columns: '*' after 'negotio' (1214C) and '**' after 'non relinquit' (1214D), transcribed to data/plate-notes/7781.tsv; worn letters supplied from the second printing p600 (corners 1213/1214). The '*' note is injected; the '**' key is not supported by the injector (reported)."
+    },
+    {
+     "from": "1215A",
+     "to": "1216D",
+     "depth": "read",
+     "date": "2026-12-03",
+     "page": "p615",
+     "corners_checked": true,
+     "corners_read": "1215 / 1216",
+     "found": "Read in full: the work ends at 1216D 'expeditum est.'; below it the heading 'DE BOETII OPUSCULIS DUOBUS INEDITIS' and its note (a), which belong to the next piece, not to 7781. No foot note of ours."
+    }
+   ]
+  },
   "7772": {
    "series": "pl",
    "volume": 64,
