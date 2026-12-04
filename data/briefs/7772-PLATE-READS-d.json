@@ -1,0 +1,94 @@
+{
+ "_note": "Stint-scoped plate-read record, C2d (stint 4 of 4) for 7772, 2026-12-03. MERGE INTO data/plate-reads.json under works.7772. Corners read FIRST on every page. Our scan pp. 523 (from the head of Lib. II cap. IV, 1032C) - 527 (to 1040D, above the double rule; IN TOPICA CICERONIS below it is not ours) collated word by word against chunks 0011-0014; second printing pp. 511-513 consulted at the sites named. RESULT: four TEI faults (pending TEI patches 1036B bonum: -> bonum et; 1038D si int -> si sint [E11]; 1039B ratiscinativam -> ratiocinativam; 1039C tu emur -> tutemur [E11]); the English renders the construing printing; stint-1 flags settled (1035C f rte = forte, clean on w2 p511; 1039B ink blot: w2 p513 clean, agrees with the TEI); six printing differences where ours construes (crux only); no foot notes, no Greek, no figures; no marker fired.",
+ "7772": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf (archive.org patrologiaecurs16goog); PDF page = (column + 15)/2, corners read on p523 (1031/1032) to p527 (1039/1040)",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf; PDF page = (column - 13)/2, corners read on p511 (1035/1036), p512 (.../1038, left corner clipped), p513 (1039/1040)",
+  "reads": [
+   {
+    "page": "p523",
+    "from": "1032C",
+    "to": "1032D",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "1031 / 1032",
+    "found": "Right column from the head CAPUT IV. De diluendis argutiis accidentis. (1032C) to the foot (1032D, 'bono autem non') collated word by word against chunk 0011: agrees. Above the head is stint 3's. No foot notes, no Greek, no figures; break only at cap. IV."
+   },
+   {
+    "page": "p524",
+    "from": "1033A",
+    "to": "1034D",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "1033 / 1034",
+    "found": "Both columns collated word by word against chunks 0011-0012: agrees. 1033C 'ven entem quod venicns' worn type (= venientem, veniens). Breaks at 1033B 'Nam possibile est' (inside cap. IV) and at cap. V (1034A-B), as in the TEI. Foot: signature 'PATROL. LXIV.' / '33' only; no notes, no Greek, no figures."
+   },
+   {
+    "page": "p525",
+    "from": "1035A",
+    "to": "1036D",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "103[5] / 1036 (the left 5 prints like a 3; read by sequence and the right corner)",
+    "found": "Both columns collated word by word against chunks 0012-0013 (300 dpi; 600 dpi at the sites): agrees except 1036B 'quare idem bonum .: malum', a broken sort the width of 'et' where the TEI reads a colon (pending TEI patch, toward w2 p511 'bonum et'). 1035C 'non sic ut F·rte' (stint-1 flag): the o not inked, = forte (w2 clean, TEI forte). 1035C 'manifestum s.t' worn i. Break at cap. VI (1036C). No foot notes, no Greek, no figures."
+   },
+   {
+    "page": "p526",
+    "from": "1037A",
+    "to": "1038D",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "1037 / 103[8] (right corner blotted; read by sequence)",
+    "found": "Both columns collated word by word against chunk 0013 (300 dpi; 600 dpi at the site): agrees except 1038D 'si | ·int valde' (s of 'sint' dropped at the head of the line; TEI 'si int'; E11 pending TEI patch toward w2 p512 'sint'). 1038D 'inopinal·ilia' worn b. Heavy inking on the right column, every word read. Break at cap. VII (1037D). No foot notes, no Greek, no figures."
+   },
+   {
+    "page": "p527",
+    "from": "1039A",
+    "to": "1040D",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "1039 / 1040",
+    "found": "Both columns to 1040D 'multa prosequi gratia.' above the double rule (IN TOPICA CICERONIS below: not ours) collated word by word against chunks 0013-0014 (300 dpi; 600 dpi at the sites): agrees except 1039B 'rati·cinativam' (o worn; TEI 'ratiscinativam'; pending TEI patch) and 1039C 'tu emur' (t dropped; TEI 'tu emur'; E11 pending TEI patch toward w2 p513 'tutemur'). Ink blot over the left column at 1039B (stint-1 flag) read on w2 p513. 1040A: the TEI's [1040A] stands alone under the cap. IX head (top of the right column). Breaks at capp. VIII, IX. No foot notes, no Greek, no figures."
+   },
+   {
+    "page": "w2 p511",
+    "from": "1035A",
+    "to": "1036D",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "1035 / 1036",
+    "found": "Consulted at 1035C 'non sic ut forte sit' (clean) and 1036B 'quare idem bonum et malum' (clean); printing differences 1035C 'inpossibile', 1036B 'utrumque utique', 1036C head 'Dilationes negationis' (ours 'impossibile', 'utrique', 'Dilutiones nugationis').",
+    "scan": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf"
+   },
+   {
+    "page": "w2 p512",
+    "from": "1038C",
+    "to": "1038D",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "[left clipped] / 1038",
+    "found": "Consulted at 1038D 'facilis est, si | sint valde inopinabilia' (clean); printing difference 1038D 'talium interrogationem' (ours 'interrogationum'). Left margin clipped on this copy.",
+    "scan": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf"
+   },
+   {
+    "page": "w2 p513",
+    "from": "1039B",
+    "to": "1039C",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "1039 / 1040",
+    "found": "Consulted over the blot lines of our p527 (1039B: 'accidit', 'quis ordo', 'sunt utiles', 'de responsione', 'a nobis', 'a principio erat', 'quidpiam'), all clean and agreeing with the TEI; 'ratiocinativam' clean; 'tutemur positionem' clean (600 dpi). Printing differences 'proposito de iis', 'sophistice vicinitatem' (ours 'ex iis', 'sophistices').",
+    "scan": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf"
+   }
+  ]
+ }
+}

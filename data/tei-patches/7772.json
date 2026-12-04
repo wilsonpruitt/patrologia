@@ -40,6 +40,30 @@
    "find": "agero",
    "replace": "agere",
    "why": "TEI agero; both printings agere (p518, p504, 600 dpi). Found by C2b; folded in by orchestrator 2026-12-03, chunk 0006 edited in place."
+  },
+  {
+   "col": "1036B",
+   "find": "bonum: malum",
+   "replace": "bonum et malum",
+   "why": "broken et read as colon on our scan; second printing p511 prints et. Found by C2d; folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "1038D",
+   "find": "si int valde",
+   "replace": "si sint valde",
+   "why": "E11: s dropped at line head on our scan; second printing p512 sint. Found by C2d; folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "1039B",
+   "find": "ratiscinativam",
+   "replace": "ratiocinativam",
+   "why": "o worn on our scan; second printing p513 clean. Found by C2d; folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "1039C",
+   "find": "tu emur",
+   "replace": "tutemur",
+   "why": "E11: t dropped on our scan; second printing p513 tutemur. Found by C2d; folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
   }
  ]
 }

@@ -32,3 +32,26 @@ None. The TEI agrees with our scan pp. 520–523 word for word; at the two sites
 where ours construes (nothing changes; recorded in `cruces.md`, stint 3): 1026C *interrogatur* / w2 *interrogant*; 1026C *diviso* /
 w2 *divisio*; 1029A *redargutionum* / w2 *redargutionem*; 1029A *sit conclusio* / w2 *si conclusio*; 1030A *significat* / w2
 *significabat*.
+
+## Stint 4 (C2d, chunks 0011–0014, cols 1032C–1040D), read at the plate 2026-12-03
+
+| idno | col | chunk / sentence | TEI reads | plate reads | pages | class |
+|---|---|---|---|---|---|---|
+| 7772 | 1036B | 0012 / p1 s49 | `quare idem bonum: malum` | ours: a broken sort after `bonum` at the line end (a low bowl and a dotted stroke, the width of `et`, not a colon; 300 + 600 dpi); second printing `quare idem bonum et malum`, clean | p525; w2 p511 | digitization of a broken `et` (cf. stint 1's 1013D `Quandoque: autem`) |
+| 7772 | 1038D | 0013 / p2 s19 | `si int valde inopinabilia` | ours: `si` ends the line, the next line begins with a blank where the `s` of `sint` should be (`·int`, 600 dpi); second printing `si \| sint valde inopinabilia`, clean | p526; w2 p512 | E11 (dropped sort on our printing; the TEI copied it) |
+| 7772 | 1039B | 0014 / p1 s3 | `quamdam ratiscinativam de` | ours: `rati·cinativam`, the o worn to fragments, no s (600 dpi); second printing `ratiocinativam`, clean | p527; w2 p513 | digitization of a worn `o` |
+| 7772 | 1039C | 0014 / p1 s4 | `sustinentes, tu emur positionem` | ours: `tu emur`, a blank where the second `t` should be (600 dpi); second printing `tutemur`, clean (600 dpi) | p527; w2 p513 (600 dpi) | E11 (dropped sort on our printing; the TEI copied it) |
+
+Suggested patches (for `data/tei-patches/7772.json` at the next re-chunk; each `find` sits on one line of `sources/pl/tei/7772.xml`):
+- `col` = `1036B`, `find` = `quare idem bonum:`, `replace` = `quare idem bonum et`, `why` = "TEI 'bonum: malum'. Our scan p525 col 1036B sets a broken sort after 'bonum' at the line end (the shape and width of 'et', not a colon; 300 and 600 dpi); the second printing p511 prints 'quare idem bonum et malum' clean, as the clause's own model 'haec bonum et malum' a line above. The TEI's colon is the broken et."
+- `col` = `1038D`, `find` = `int valde inopinabilia`, `replace` = `sint valde inopinabilia`, `why` = "E11: TEI 'si int' (a non-word) follows our printing, p526 col 1038D, where the s of 'sint' has dropped out at the head of the line (blank visible at 600 dpi); the second printing p512 prints 'si | sint valde inopinabilia' clean. Patched toward the construing printing; no marker."
+- `col` = `1039B`, `find` = `quamdam ratiscinativam de`, `replace` = `quamdam ratiocinativam de`, `why` = "TEI 'ratiscinativam' (a non-word). Our scan p527 col 1039B prints 'rati·cinativam' with the o worn to fragments (no s; 600 dpi); the second printing p513 prints 'ratiocinativam' clean."
+- `col` = `1039C`, `find` = `sustinentes, tu emur positionem`, `replace` = `sustinentes, tutemur positionem`, `why` = "E11: TEI 'tu emur' (not a word) follows our printing, p527 col 1039C, where the second t has dropped out (blank visible at 600 dpi); the second printing p513 prints 'tutemur positionem' clean (600 dpi). Patched toward the construing printing; no marker."
+
+The English (0012, 0013, 0014) already renders the patched readings: "good and evil", "if the things taken are very inopinable", "ratiocinative", "we should defend".
+
+Not patches (printing differences where the TEI follows our scan and construes; nothing changes; recorded in `cruces.md`, stint 4):
+1035C w2 p511 `inpossibile` (ours `impossibile`); 1036B w2 `utrumque utique` (ours `utrique`); 1036C head w2 `Dilationes negationis` (ours `Dilutiones nugationis`); 1038D w2 `talium interrogationem` (ours `interrogationum`); 1039B w2 `proposito de iis` (ours `ex iis`); 1039C w2 `sophistice vicinitatem` (ours `sophistices`).
+
+
+✅ 2026-12-03 orchestrator: stint-4 entries (1036B, 1038D, 1039B, 1039C) folded in, chunks edited in place.

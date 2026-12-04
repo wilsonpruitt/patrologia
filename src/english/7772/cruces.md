@@ -412,3 +412,150 @@ site (1032B *neque … nihil referet*) is taken as an emphatic single negation (
 (crux 7). No sentence contradicts its neighbour.
 
 **Cruces count, stint 3: 40** (no pending TEI patch).
+
+## Stint 4 (chunks 0011–0014, cols 1032C–1040D): cruces
+
+Stint 4 (C2d, Opus, 2026-12-03): chunks **0011–0014** (Lib. II capp. IV–IX, 3,454 Latin words) translated and collated word by word at
+the plate: our scan pp. 523 (from the head of cap. IV, 1032C, right column) – 527 (to 1040D, above the double rule under which *IN
+TOPICA CICERONIS* begins: not ours), corners read first on each (1031/1032, 1033/1034, 103[5]/1036 [the left 5 prints like a 3, read by
+sequence and the right corner], 1037/103[8] [right corner blotted, read by sequence], 1039/1040); second printing pp. 511 (1035/1036),
+512 (…/1038, left corner clipped), 513 (1039/1040) at the sites below. §0–§2 and every stint 1–3 rendering kept.
+
+**Apparatus fired in 0011–0014: 0 `[sic:]` · 0 `[var:]` · 0 `[d:]` · 0 `[cj:]` · 0 `[ed:]` · 0 `[nt:]` (no `[cn:]` exists).**
+Four TEI faults found (pending TEI patches, not applied: `data/briefs/7772-PENDING-TEI-PATCHES.md`); the English renders the
+construing printing. No foot notes on pp. 523–527 (p524 foot carries only the signature `PATROL. LXIV.` / `33`), no Greek, no figures;
+paragraph breaks only at capp. IV, V, VI, VII, VIII, IX and inside cap. IV at 1033B, as in the TEI (stint 1's count confirmed).
+
+**Glossary additions (stint 4):**
+
+| Latin | English | note |
+|---|---|---|
+| *vitiositas* | fault | 1033B *plures vitiositates*; 1035D *ob vitiositatem* |
+| *quaestio* | inquiry | 1039C, once; kept apart from *interrogatio* "question" |
+| *passio* | affection | 1037A *ut passio* |
+| *acutus; acutissimus; mordere* | sharp; sharpest; to bite | cap. VII (the "sharp speech") |
+| *construere* | to construct | 1037A (of solecisms), 1038C (*interimit et construit* "does away with and constructs") |
+| *explorare* | to ascertain | 1038D, 1040B |
+| *translatitius* | transferred | 1038A, as stint 3 *transferre* |
+| *Romane loqui / dicere* | to speak / be said in Roman | 1037B, 1037C; literal, the point is the Latin case |
+| *genitus / ingenitus* | generated / ungenerated | 1036A (Melissus) |
+| *insudare* | to toil over | 1040C |
+| *ediscere* | to learn by heart | 1040B |
+
+1. **1032D** *cum quidpiam accidenti inest*: "when something belongs to the accident"; *quo refellat dicendo id quod perinde est* "that by
+   which he may refute it, by saying that which is equivalent".
+2. **1032D** *quod debeo te interrogare*: "that which I ought to ask thee" (*debeo* literal).
+3. **1032D–1033A** *bono autem non idem est bonum esse, et venturum esse interrogare*: rendered as printed, "for the good it is not the same
+   to be good and to be going to question" (the active *interrogare* kept). Not emended.
+4. **1033B** *si quis non in cognoscere, sed in quod est esse, aut aliquo modo se habere ipsum quod approbant, sumat*: "if someone should
+   take the very thing which they approve not in 'to know' but in 'that which is to be,' or in 'to be disposed in some way'".
+5. **1033B** *Zenonis orationem quod non est moveri*: "Zeno's speech, that to be moved is not".
+6. **1033C** *id omittentes, verum conclusum esse dicunt*: *verum* taken as the noun ("say that something true has been concluded"), not
+   as the conjunction; the parenthesis that follows (*omnia enim esse et multum et paucum*) is what they conclude.
+7. **1033D–1034A** *Hoc autem horum esse non dicitur multipliciter, sed possessio … et si quid ad mala dicitur ut aliquorum propter id
+   malorum est, sed non malorum*: rendered close to the words, with "of evils" in quotation marks for the genitive of relation and "one of
+   the evils" for the genitive of possession the sentence denies. *mancipium … bonum mali* "some slave … the good of an evil man".
+8. **1034A** *nam et dimidium dicentes versus da mihi, Iliada significamus, Iram pande dea*: rendered "for saying half a verse too, 'give
+   me,' we signify the Iliad, 'The wrath unfold, goddess'"; the printed order and punctuation kept, nothing supplied.
+9. **1034A–B** *propter id quod praecipue, illud autem, vel qua, vel ubi …*: §0 *praecipue* "principally": "on account of that which is
+   said principally, and that which is said either in which respect, or where …"; *passas esse* (fem. pl.) "whether it happens that they
+   have undergone any of these".
+10. **1034B** *nam non erit aliquid cum sunt*: rendered as printed, "for it will not be something when they are". Not emended.
+11. **1034C** *An neque esse quid, et esse, idem?*: "Or is it not the same, either, to be something and to be?"
+12. **1034D** *Putasne quod non vult sapiens, malum … malum igitur bonum*: printed without a question mark (the English keeps none);
+    *Non enim idem est dicere malum est bonum, et amittere bonum* "to say 'evil is the good' and 'to lose the good'", rendered as printed.
+13. **1034D–1035A** *non enim si malum est fur, etiam capere est malum, ergo vult malum, sed potius bonum*: *ergo vult malum* taken inside
+    the denied consequence: "to take him is also an evil, so that he wishes an evil; but rather a good".
+14. **1035A** *utrum oportet judicare eum qui justa dicit*: "must one judge for him who says just things".
+15. **1035A–B** *hoc autem nihil prohibet si injuste, an juste*: *an* taken as "rather than": "yet nothing prevents this one, if unjustly,
+    rather than justly"; rendered close to the words.
+16. **1035B** *nihil prohibet dicere ea justum esse*: "nothing prevents its being just to say them" (the next sentence, *si dicere justum
+    est*, fixes the construction). *simpliciter autem et quae pati injusta* "but simply, and to suffer, unjust".
+17. **1035B** *propter definitionem*: §0 *definitio* "definition", as printed.
+18. **1035C** (stint-1 flag) *non sic ut f rte*: our scan p525 prints `F·rte`, the o not inked (300 + 600 dpi); second printing p511
+    *forte* clean; TEI *forte* stands. *sed dicendum, non sic ut forte sit redarguere confitentem*: *sit* + infinitive "it would be
+    possible" (as stint 2 crux 4): "but one must say: not thus, so that it would perhaps be possible to refute one who confesses".
+19. **1035C** *Putas qui novit quidque, quod quamque cognovit rem*: "that he who knows each thing has known each thing as that which it is".
+20. **1035C–D** *si interroganti quidem manifestum sit … neque si probabile sit dicentem esse veracem*: "if indeed it is manifest to the
+    one questioning … not even if it be probable that the one saying it is truthful".
+21. **1035D** *ut in non semotis redargutionibus*: "as in refutations not set apart".
+22. **1035D** *Et eas quae propter consequens sunt conjectantes, in ipsa oratione monstrandum*: "And those which are on account of the
+    consequent one must, conjecturing, point out in the speech itself".
+23. **1035D** *ut particulare sequitur universale, ut hominem animal*: the two neuters are ambiguous in case; *hominem* (accusative) fixes
+    the example as "animal follows man", and the clause is rendered by the sense it fixes, "as the universal follows the particular".
+24. **1035D–1036A** ⟦s39⟧ runs two Latin sentences across [1036A] (*oratio. [1036A] Nam si genitum*), and ⟦s46⟧ across [1036B]
+    (*inest. [1036B] Quare*): both kept inside one id, the English full point where the Latin has one.
+25. **1036B** (pending TEI patch) TEI *quare idem bonum: malum*; our scan p525 sets a broken sort after *bonum* at the line end (low bowl
+    and a dotted stroke, the width of *et*, no colon; 300 + 600 dpi); second printing p511 *bonum et malum* clean, as the clause's own
+    model a line above (*haec bonum et malum*). English "the same thing is good and evil".
+26. **1036B** *non enim inest utrumque utrique*: our scan and TEI *utrique*; second printing p511 *utique*. Printing difference, ours
+    construes; nothing changes.
+27. **1036C** head: our scan p525 and TEI *Dilutiones nugationis et soloecismi*; second printing p511 *Dilationes negationis et solaecismi*.
+    Printing difference, ours construes; nothing changes ("Dispellings of babbling and of solecism", §0 *dilutio*, *nugatio*).
+28. **1036C–D** *non dandum eorum quae ad aliquid dicuntur significare, aliquid separatas per se praedicationes, ut duplum, sine eo quod
+    est dimidii quid inesse apparet*: does not construe smoothly; rendered close to the words ("as 'double,' without that which is 'of a
+    half'; it appears that something is in it"). Not emended; both printings agree in the words.
+29. **1037A** *in simo et curvo*: "in the snub and in the bowed" (of nose and leg); *cavum* "concave", as stint 2 crux 25.
+30. **1037A** *non danda est dictio secundum rectum*: "the diction must not be granted according to the direct"; *rectum* kept literal (the
+    direct case is meant, but the English does not decide it).
+31. **1037A–D** the solecism examples kept in Latin in italics with the plain sense in parentheses (§1): *lapidem / lapis*, *quod / quem*,
+    *hoc / hunc / hic*, *iste / ista / istud / istum / istam*, *illa / illius / illud*, *aspis / aspidem*, *Cleonem*, *lignum*, *lapidis*,
+    *scientia habes* (as printed). *Romane loqui* "to speak in Roman". Question-mark parity with the Latin kept (14 = 14 in 0013); 1037C
+    *Putasne verum est dicere …* printed without a question mark, the English keeps none.
+32. **1037B** *ita dicat*: "he should say so" (the answer granted).
+33. **1037B** *neque in eo quod est esse aliquid, neque ad eum qui interrogatus est*: "neither in that which is being something, nor directed
+    to the one who was questioned"; rendered close to the words.
+34. **1038A** *Ut vir ferebatur curru in scalas, ubi venit servus, apud Ceream?* and *Boreas purusne? … perdit enim pauperem, et
+    ementem*: the equivocation jests rendered word for word ("a man was carried by chariot onto the ladders; where did the slave come, at
+    Cerea?"; "is he pure? … he destroys the poor man and the buyer"), the doubleness left in the Latin; not explained, not emended.
+    *Et utra boum ante pariet? neutra, sed retro ambae* "which of the cows will give birth in front? neither, but both behind". *Evarchus*,
+    *Apollonides*, *Cerea* as printed (§1).
+35. **1038B** *aliis enim videtur significare ens et unum*: printed without *idem*; rendered as printed, "for to some it seems to signify
+    'being' and 'one'". Not supplied.
+36. **1038B–C** *quam eligat quis interrogationum*: *eligat* "choose", as printed.
+37. **1038C** *id autem difficile est? nam interimendum quidem, quid autem interimendum, dubium*: the question mark is the plate's (both
+    printings); "and this is difficult? for that something must be done away with is so, but what must be done away with is doubtful"
+    ("is so" supplies the ellipsis of the first member).
+38. **1038D** (pending TEI patch, E11) TEI *si int valde inopinabilia*; our scan p526 *si | ·int* (the s dropped at the head of the line,
+    600 dpi); second printing p512 *si | sint valde* clean. English "if the things which are taken are very inopinable".
+39. **1038D** *talium interrogationum*: our scan and TEI; second printing p512 *interrogationem*. Printing difference, ours construes.
+40. **1039B** Lib. II cap. VIII head *Epilogus octo praecedentium et duorum praesentium librorum*: "Epilogue of the eight preceding and of the
+    two present books", as printed.
+41. **1039B** (stint-1 flag, the blot) our scan p527 left column: an ink blot covers *accidit*, *quis*, *sunt utiles*, *responsione*,
+    *nobis*, *principio erat*, *quidpiam* over the lines from 1039B; second printing p513 clean at every one and agrees with the TEI word
+    for word (*ex quibus accidit syllogismus, et quomodo interrogandum, et quis ordo … ad quid sunt utiles … de responsione simpliciter
+    omni … a nobis haec … a principio erat propositum … quidpiam de ea re*). Nothing changes.
+42. **1039B** *et quomodo ostendemus, falsum et inopinabilia dicere faciemus*: the plate's comma after *ostendemus* kept in sense by taking
+    *falsum et inopinabilia* with both verbs: "how we shall show, and shall make one say, the false and the inopinable".
+43. **1039B** (pending TEI patch) TEI *ratiscinativam*; our scan p527 *rati·cinativam* (o worn to fragments, no s; 600 dpi); second
+    printing p513 *ratiocinativam*. English "ratiocinative". *Praemisimus igitur, inveniendi facultatem quamdam ratiocinativam* "We set
+    forth beforehand, then, a certain ratiocinative faculty of finding".
+44. **1039B–C** printing differences, ours construes: second printing p513 *proposito de iis* (ours and TEI *ex iis*), *sophistice
+    vicinitatem* (ours *sophistices*). Nothing changes.
+45. **1039C** (pending TEI patch, E11) TEI *tu emur*; our scan p527 *tu emur* (the second t dropped, a blank at 600 dpi); second printing
+    p513 *tutemur* clean (600 dpi). English "we should defend the position". *quasi scientifico* "as though in the manner of one who
+    knows" (§0 *scientia* "knowledge").
+46. **1040A** the TEI's ⟦p2⟧ ⟦s1⟧ `[1040A]` stands alone under the cap. IX head (the plate sets the head at the top of the right column,
+    1040A): reproduced as is, as at 1007C and 1025B.
+47. **1040A** *Quanto enim potestate validissimum, tanto mole minimum, difficillimum est videri*: "For the more it is most powerful in
+    power, the more it is least in bulk, and most difficult to see" (the superlatives kept).
+48. **1040B** *qui principia invenere*: "those who found the beginnings", kept to "beginning" as in *Maximum … principium omnium* two
+    sentences above (§0 *principium* split by sense: here the sense is the starts of the art). *vindicantes a multis* "claiming them from
+    many".
+49. **1040C** *quam mora perquirentes, multo tempore insudaverimus*: "than that, searching at length, we have toiled over them for a long
+    time"; *mora* taken as "at length", rendered close to the words.
+50. **1040C–D** *haec habere, disciplina sufficienter supra alia negotia quae ex traditione inducta sunt*: does not construe smoothly
+    (*disciplina* without a verb); rendered close to the words, "that these things hold, the discipline sufficiently, beyond the other
+    businesses which have been brought in from tradition". Not emended; both printings agree in the words. *omissa quidem artis, venia
+    dignari, inventa autem, multa prosequi gratia* "to deem the omissions of the art worthy of pardon, but to follow its discoveries with
+    much thanks".
+
+Plate observations (our scan, damaged type where the TEI already reads correctly; nothing changes): 1033C *ven entem quod venicns*
+(worn i, e); 1035C *manifestum s.t* (worn i = *sit*); 1038D *inopinal·ilia* (worn b); 1040A *sumpta suut* (worn n).
+
+**Polarity read (stint 4, my own, chunks 0011, 0012, 0013, 0014):** every *non / nec / neque / nihil / nemo / nondum / nonne / neutra /
+neuter / nisi* in the Latin of 1032C–1040D checked against the English, sentence by sentence; none dropped, none added. The denied
+consequences at 1034D–1035A (*non enim si … ergo vult malum*, crux 13) and 1034D (*sed non amittere aegritudinem malum* "to lose sickness
+is not an evil") are rendered with the negation where the Latin sets its scope. No sentence contradicts its neighbour.
+
+**Cruces count, stint 4: 50** (plus four pending TEI patches). **Whole work: `verify-english 7772` PASSES (15 chunks).**
