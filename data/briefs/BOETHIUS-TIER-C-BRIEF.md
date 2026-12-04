@@ -58,7 +58,7 @@ C1 0.75M · C2 ≈1.5M · C3 ≈1.9M · C4 ≈2.5M · C5 ≈2.6M · C6 ≈2.8M �
   (7788 859B, 863B, 864A).
 - 2026-12-04 **The idiom *hoc/id esse A quod B*** means "what is B is A" (the subject sits in the *quod* clause): render it subject-first,
   "what is B is A". C6's blind read found three inversions of ours from the English cleft "that is A which is B".
-- 2026-12-04 **Wilson's rulings on the owed decisions:** (1) a printed reversal the work itself refutes takes `[cj:]` in every Tier C
-  work (C7's 14 unmarked ones marked); (2) doubled negatives stay literal, with `[cj:]` where the English flips the sense (7773 726A);
+- 2026-12-04 **Wilson's rulings on the owed decisions:** (1) C7's 14 logged printed reversals take `[cj:]`, as C5/C6 (C2 1024A/1026C and
+  C4's other logged reversals NOT yet ruled); (2) doubled negatives stay literal, with `[cj:]` where the English flips the sense (7773 726A);
   (3) 7772 1032B *negando non esse* literal + `[cj:]`; (4) line-break joins confirmed; (5) 7784 s316 "gender" kept as the one exception;
   (6) 7781 *ab effectibus* / *ab effectis* both "from effects".
