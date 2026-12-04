@@ -1,0 +1,97 @@
+{
+ "_note": "Stint-scoped plate-read record, C7g (stint 7) for 7787, 2026-12-04: chunks 0013 (814B-818A) and 0014 (818A-821A). MERGE INTO data/plate-reads.json under works.7787. Corners read FIRST on every page. 'full' = collated word by word against the TEI for the range named; 'sites' = read only at the sites named. Every page also read for notes of every layer: none. Markers fired: 0 [sic:], 0 [var:], 2 [cj:] (815C, 820B, both read on both printings). Three pending TEI patches (g1-g3).",
+ "7787": {
+  "series": "pl",
+  "volume": 64,
+  "reads": [
+   {
+    "page": "p412",
+    "copy": "our scan (first printing)",
+    "from": "0814B",
+    "to": "0814D",
+    "depth": "full",
+    "corners_read": "813 / 814",
+    "found": "Stint-7 range only: right column from 814B 'Omne bonum virtus est.' (the fourth mode's example lines) to the foot of 814D 'illud' word by word: agrees with the TEI except 814C 'consensis e' (plate 'consensis·e', an s dropped, read at 600 dpi; the TEI copies it): E11, pending patch g1, read on the second printing p402. Broken sorts 'fignræ', 'doplici' (TEI right). No note, no figure.",
+    "date": "2026-12-04",
+    "corners_checked": true
+   },
+   {
+    "page": "p413",
+    "copy": "our scan (first printing)",
+    "from": "0815A",
+    "to": "0816D",
+    "depth": "full",
+    "corners_read": "815 / 81[6] (right corner clipped; the sequence settles it)",
+    "found": "Both columns word by word: agree with the TEI except 815B 'particularemc olligens' (space displaced; TEI 'particulareme olligens'): E11, pending patch g2, read on p403; and 815C 'Quoddam bonum justus est.' (TEI the same): [cj: justus; read virtus], read on p403. Greek 815B κατὰ ἀνάκλασιν agrees. 816C plate 'prædicabitur, ut sit sic' (TEI no comma). No note, no figure.",
+    "date": "2026-12-04",
+    "corners_checked": true
+   },
+   {
+    "page": "p414",
+    "copy": "our scan (first printing)",
+    "from": "0817A",
+    "to": "0818D",
+    "depth": "full",
+    "corners_read": "817 / 818",
+    "found": "Both columns word by word: agree with the TEI ('Sit enim a bonum ...'; 818A 'Hic quoque syllogismus' begins chunk 0014). No note, no figure.",
+    "date": "2026-12-04",
+    "corners_checked": true
+   },
+   {
+    "page": "p415",
+    "copy": "our scan (first printing)",
+    "from": "0819A",
+    "to": "0820D",
+    "depth": "full",
+    "corners_read": "819 / 820",
+    "found": "Both columns word by word: agree with the TEI except 820A 'quoties ex univer-|sali' (TEI drops 'ex'): digitization fault, pending patch g3; and 820B 'Igitur b terminus in quodam b.' (TEI the same, zoomed): [cj: b; read a], read on p405. No note, no figure.",
+    "date": "2026-12-04",
+    "corners_checked": true
+   },
+   {
+    "page": "p416",
+    "copy": "our scan (first printing)",
+    "from": "0821A",
+    "to": "0821A",
+    "depth": "full",
+    "corners_read": "821 / 822",
+    "found": "Stint-7 range only: 821A 'minus de quodam b termino prædicetur' to 'Quoddam justum malum non est.' word by word: agrees. The foot of the page (table of moods, chunk 0015) read for notes: none. Quintus row prints 'Quoddam igitur bonum virtus est' (supports the 815C [cj:]).",
+    "date": "2026-12-04",
+    "corners_checked": true
+   },
+   {
+    "page": "p402",
+    "copy": "second printing (patrologiaecurs12unkngoog)",
+    "from": "0814",
+    "to": "0814",
+    "depth": "sites",
+    "corners_read": "[813] / 814 (left corner clipped)",
+    "found": "Read at 814C: 'consensisse' clean (E11, pending patch g1). Map (col - 9)/2 holds.",
+    "date": "2026-12-04",
+    "corners_checked": true
+   },
+   {
+    "page": "p403",
+    "copy": "second printing (patrologiaecurs12unkngoog)",
+    "from": "0815",
+    "to": "0816",
+    "depth": "sites",
+    "corners_read": "815 / 816",
+    "found": "Read at 815B: 'particularem colligens' clean (E11, pending patch g2); at 815C: 'Quoddam bonum justus est.' (as the first printing: [cj:] stands).",
+    "date": "2026-12-04",
+    "corners_checked": true
+   },
+   {
+    "page": "p405",
+    "copy": "second printing (patrologiaecurs12unkngoog)",
+    "from": "0819",
+    "to": "0820",
+    "depth": "sites",
+    "corners_read": "819 / 820",
+    "found": "Read at 820A: 'quoties ex univer-|sali' (patch g3); at 820B: 'Igitur b terminus in quodam b.' (as the first printing: [cj:] stands).",
+    "date": "2026-12-04",
+    "corners_checked": true
+   }
+  ]
+ }
+}

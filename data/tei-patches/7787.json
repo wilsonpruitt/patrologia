@@ -136,6 +136,24 @@
    "find": "ipsis contraiis positae",
    "replace": "ipsis contrariis positae",
    "why": "TEI typo: plate p405 contrariis (C7e). Folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0814C",
+   "find": "consensis e, qui sunt",
+   "replace": "consensisse, qui sunt",
+   "why": "E11: first printing p412 drops the s; second printing p402 consensisse (C7g). Folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0815B",
+   "find": "particulareme olligens",
+   "replace": "particularem colligens",
+   "why": "E11: first printing p413 particularemc olligens (space displaced); second printing p403 clean (C7g). Folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0820A",
+   "find": "Quartus modus tertiae figurae est quoties universali",
+   "replace": "Quartus modus tertiae figurae est quoties ex universali",
+   "why": "The TEI drops ex; both printings print it (C7g). Folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
   }
  ]
 }
