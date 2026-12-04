@@ -83,6 +83,24 @@
    "find": "At vero individua quae\nub magis speciebus sunt",
    "replace": "At vero individua quae\nsub magis speciebus sunt",
    "why": "E11: first printing ub; second printing p26 sub (C6d). Folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0045B",
+   "find": "ait multitado capienda",
+   "replace": "ait multitudo capienda",
+   "why": "TEI typo: both printings multitudo (C6e). Folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0045D",
+   "find": "converte, et die hoc",
+   "replace": "converte, et dic hoc",
+   "why": "TEI typo: both printings dic (C6e). Folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0049A",
+   "find": "substantia, veniens\nnationale disgregavit",
+   "replace": "substantia, veniens\nrationale disgregavit",
+   "why": "TEI typo: both printings rationale (C6e). Folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
   }
  ]
 }

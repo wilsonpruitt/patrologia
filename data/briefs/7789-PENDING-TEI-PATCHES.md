@@ -75,3 +75,33 @@ decides to. Each `find` is given exactly as it stands in `sources/pl/tei/7789.xm
    - Grepped: the two-line `find` matches once (lines 2192–2193).
 
 ✅ 2026-12-04 orchestrator: stint-4 entries 1–5 folded in.
+
+## Stint 5 (C6e, chunks 0010–0012)
+
+1. **Col. 0045B, chunk 0011 s14** (digitization).
+   - `find`: `ait multitado capienda`
+   - `replace`: `ait multitudo capienda`
+   - `why`: "Digitization: TEI 'multitado' is a non-word. The FIRST printing (our scan raw/scans/pl064/pl064.pdf p26, col. 45B, read zoomed at 300 dpi) prints 'multitudo' with a worn u (it reads ':ı' at the u, never an a); the SECOND printing (raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf p27) prints 'multitudo' clean. The next line, and s14 itself, has 'multitudo facienda'. Patch to the plate; no marker."
+   - Grepped: matches `sources/pl/tei/7789.xml` once (line 2287).
+2. **Col. 0045D, chunk 0011 s26** (digitization).
+   - `find`: `converte, et die hoc`
+   - `replace`: `converte, et dic hoc`
+   - `why`: "Digitization: TEI 'die' (a c read as e). The FIRST printing (our scan p26, col. 45D, read zoomed) and the SECOND printing (w2 p27, zoomed) both print 'et dic hoc esse'. The imperative pairs with 'converte'. Patch to the plate; no marker."
+   - Grepped: matches once (line 2319).
+3. **Col. 0049A, chunk 0012 p5 s11** (digitization).
+   - `find` (two TEI lines, one line break):
+     ```
+     substantia, veniens
+     nationale disgregavit
+     ```
+   - `replace`:
+     ```
+     substantia, veniens
+     rationale disgregavit
+     ```
+   - `why`: "Digitization: TEI 'nationale' (r read as n). The FIRST printing (our scan p28, col. 49A, 300-dpi crop) and the SECOND printing (w2 p29, zoomed) both print 'veniens rationale disgregavit'. The sentence is about the difference rational setting man apart from horse. Patch to the plate; no marker."
+   - Grepped: the two-line `find` matches once (lines 2527–2528).
+
+**Column marks 47B–48B (chunk 0011 end / 0012 start): NOT a TEI fault; no patch.** See cruces, Stint 5, crux 1.
+
+✅ 2026-12-04 orchestrator: stint-5 entries 1–3 folded in. 47/48 two-tier layout confirmed: TEI marks are the plate.

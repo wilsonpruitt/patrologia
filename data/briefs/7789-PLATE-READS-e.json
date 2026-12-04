@@ -1,0 +1,111 @@
+{
+ "_note": "Stint-scoped plate-read record, C6e (stint 5) for 7789 (Dialogi in Porphyrium), chunks 0010-0012 (cols 43D-51B), 2026-12-04. MERGE INTO data/plate-reads.json under works.7789 (alongside -a, -b, -c, -d). Corners read FIRST on every page; every column in range collated word by word at 300 dpi (column crops, candidate sites zoomed). Second printing read at every candidate site and for the two-tier layout of cols 47/48. No notes of any layer in range.",
+ "7789": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf: p25 = 43/44, p26 = 45/46, p27 = 47/48, p28 = 49/50, p29 = 51/52 ((col+7)/2). Corners confirmed on each page (p29 both corners broken; 51/52 by sequence and w2 p30).",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing): (col+9)/2, corners confirmed p26 = 43/44, p27 = 45/46, p28 = 47/48, p29 = 49/50, p30 = 51/52.",
+  "reads": [
+   {
+    "page": "p25",
+    "from": "0044",
+    "to": "0044",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "43 / 44",
+    "found": "Col. 44 only (stint 4 read col. 43); range begins 43D 'Hoc enim dicere vult' (bottom of col. 43, re-read). 43D-44D collated word by word = TEI except: 44A first printing 'gitur omnis' with the initial I dropped (TEI 'Igitur' = w2); 44A 'Specilicæ' broken fi (= 'Specificæ'). 44D 'Et ego.' with a period (= TEI). No notes."
+   },
+   {
+    "page": "p26",
+    "from": "0045",
+    "to": "0046",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "45 / 46",
+    "found": "45A-46D collated word by word = TEI except: 45B plate 'multitudo capienda' with a worn u (zoomed), TEI 'multitado' (pending digitization patch); 45D plate 'et dic hoc esse' (zoomed), TEI 'die' (pending digitization patch). 45B 'Species vero divisæ' = TEI (crux). No notes."
+   },
+   {
+    "page": "p27",
+    "from": "0047",
+    "to": "0048",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "47 / 48",
+    "found": "Two-tier page: top tier = end of Dialogus I, col. 47 (47A-47B) then col. 48 (48A-48B, to 'transferamus.'); full-width rule; head DIALOGUS SECUNDUS across both columns; lower tier = Dialogus II, col. 47 under the subhead DE DIFFERENTIA (band B, then C, D) then col. 48 (band B, then C, D). Gutter letters A (top), B (upper tier), C, D (lower tier) serve both columns: the TEI's marks 47A 47B 48A 48B / 47 47B 47C 47D 48B 48C 48D are the plate's. All four blocks collated word by word = TEI ('et oe magis' 47A broken d = 'de'). No notes."
+   },
+   {
+    "page": "p28",
+    "from": "0049",
+    "to": "0050",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "49 / 50",
+    "found": "49A-50D collated word by word = TEI except 49A plate 'veniens rationale disgregavit', TEI 'nationale' (pending digitization patch). 49D 'ut cæcitas oculorum' = TEI (crux). 50A first printing 'adduntur,' (TEI period). Running head DIALOGUS II. No notes."
+   },
+   {
+    "page": "p29",
+    "from": "0051",
+    "to": "0051",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "51 / 52 (both corners broken in the scan, smudged; by sequence and w2 p30)",
+    "found": "Col. 51A-51B only, to the lemma '... constitutivasque differentias contemplabere.' (chunk 0013 begins 'At vero de illis'); col. 52 and 51C-D not collated. = TEI. No notes in the range read."
+   },
+   {
+    "page": "w2 p26",
+    "from": "0043",
+    "to": "0044",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "43 / 44",
+    "found": "Second printing, col. 44 at page scale plus sites: 44A 'Igitur omnis' (first printing 'gitur'); 'concludentur' for 'concluduntur'; 44D lemma 'cœperint'; 'Et ego : Hoc,inquam'. Same line breaks as the first printing on this page."
+   },
+   {
+    "page": "w2 p27",
+    "from": "0045",
+    "to": "0046",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "45 / 46",
+    "found": "Second printing, sites 45B (zoomed: 'ait multitudo capienda', a broken a; 'multitudo facienda'), 45D (zoomed: 'et dic hoc esse'), 45B 'Species vero divisæ' (= first printing), 46D 'ut magis' (first printing 'mag s')."
+   },
+   {
+    "page": "w2 p28",
+    "from": "0047",
+    "to": "0048",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "47 / 48",
+    "found": "Second printing, a different setting with the SAME two-tier layout (Dialogus I across the top of 47 and 48, rule, DIALOGUS SECUNDUS head, Dialogus II in the lower tier). Zoomed: 47C 'quæ cum se ibi adjunxerit' (first printing 'se sibi'); 47D 'hesterna dissertatio' (first printing 'dissertio'); 48D 'sunt quocum ista nascuntur' (first printing 'quo cum')."
+   },
+   {
+    "page": "w2 p29",
+    "from": "0049",
+    "to": "0050",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "49 / 50",
+    "found": "Second printing, site 49A zoomed: 'veniens rationale disgregavit' (= first printing; TEI 'nationale'). Page scale: 49B 'aliis alteratum'; 49D 'ut cæcitas oculorum' (= first printing); 50A 'adduntur.'"
+   },
+   {
+    "page": "w2 p30",
+    "from": "0051",
+    "to": "0052",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "51 / 52",
+    "found": "Second printing, corners (confirm p29's 51/52) and 51A-51B at page scale: 'alio modo acceptæ fiunt' (first printing 'accepta'); lemma 51B = first printing."
+   }
+  ]
+ }
+}

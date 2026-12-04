@@ -847,3 +847,178 @@ These are the sites where a reversal would be easiest:
 | 0009 p3 | *non tamen in infinito* | yet not in an infinite one |
 
 There are no reversals and no dropped or added negations.
+
+## Stint 5 (chunks 0010–0012)
+
+**Stint 5 (C6e, Opus, 2026-12-04).** Translated chunks **0010** (43D–44D, 416 words), **0011** (44D–48B, 1,275) and **0012**
+(47B–51B, 1,469), collated word by word at the plate, every column in full, in 300-dpi column crops, sites zoomed:
+- our scan `raw/scans/pl064/pl064.pdf` p25 (corners 43 / 44; the range begins at 43D *Hoc enim dicere vult*, below stint 4's lemma,
+  and runs through col. 44), p26 (45 / 46), p27 (47 / 48), p28 (49 / 50) and p29 (corners broken in the scan, a smudged "ƒ1" / "ƀ2":
+  51 / 52 rests on the text sequence and on the second printing's p30, whose corners read 51 / 52; only 51A–51B are in range, ending
+  with the lemma *… constitutivasque differentias contemplabere.*; chunk 0013 begins *At vero de illis*). The map (col + 7)/2 holds.
+- the second printing `raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf` p26 (43 / 44), p27 (45 / 46), p28 (47 / 48), p29 (49 / 50)
+  and p30 (51 / 52), (col + 9)/2, at every candidate site and for the layout of p27/p28.
+
+No foot note of any layer on pp. 25–29 (stint 1's checked zero holds). No Greek in range. No figure. Every glossary rendering and
+convention of §0–§1 and every stint 1–4 crux is kept; nothing above is changed. *ad* = "to", *de* = "of" (stint 3, crux 5);
+*distare* = "stand apart" (stint 3, crux 4); *coercere* = "confine", *subteriores* = "the lower", *collectio/collectivus* =
+"collection/collective", *habitudo* = "habitude" (stints 2–4); 7784's *disgregare* "set apart", *segregare* "segregate",
+*disjungere* "disjoin", *per se / per accidens* "per se / by accident", *gemina duplexque* "twin and double".
+
+**Apparatus fired in chunks 0010–0012: 0 `[sic:]` · 0 `[var:]` · 0 `[d:]` · 0 `[cj:]` · 0 `[ed:]` · 0 `[nt:]`.**
+**Pending TEI patches: 3** (`data/briefs/7789-PENDING-TEI-PATCHES.md`, stint 5): 45B *multitado* → *multitudo*, 45D *die* → *dic*,
+49A *nationale* → *rationale* (all digitization; both printings print the patched reading). The English renders the plate.
+
+**Printing differences in this range that change nothing** (the first printing = TEI construes; the English follows it). Rows marked
+† were read at 300 dpi zoomed on both printings; the rest were read on the second printing at page scale:
+
+| Col. | First printing / TEI | Second printing |
+|---|---|---|
+| 44A | *concluduntur* | *concludentur* |
+| 44A | first printing *gitur omnis* (initial dropped; TEI *Igitur*) | *Igitur omnis* |
+| 44D | *ceperint* (lemma) | *cœperint* |
+| 44D | *Et ego. Hoc, inquam* | *Et ego : Hoc,inquam* |
+| 47C † | *quæ cum se sibi adjunxerit* | *quæ cum se ibi adjunxerit* |
+| 47D † | *hesterna dissertio* | *hesterna dissertatio* |
+| 48D † | *sunt quo cum ista nascuntur* | *sunt quocum ista nascuntur* |
+| 49B | *alias alteratum* | *aliis alteratum* |
+| 50A | *adduntur,* (first printing comma; TEI period) | *adduntur.* |
+| 51A | *alio modo accepta fiunt* | *alio modo acceptæ fiunt* |
+
+### Cruces, chunks 0010–0012
+
+1. **⚠ THE COLUMN MARKS RUN BACKWARDS AT 0011/0012 (48A, 48B, then 47, 47B, 47C …): Migne's page is set in two tiers. Not a TEI
+   fault; no patch.** Read on BOTH printings (p27 = 47/48; w2 p28 = 47/48, a different setting with the same layout):
+   - The END of the first dialogue runs across the TOP of the page in two short columns: col. 47 (top) = 47A–47B (*subalternis, et
+     de magis specie … Hæc autem quorum pro-*), then col. 48 (top) = 48A–48B (*-prietas in aliis non convenit … quod est reliquum
+     transferamus.*).
+   - A full-width rule follows, then the head *DIALOGUS SECUNDUS.* centred across both columns, then the second dialogue in the
+     LOWER tier: col. 47 (bottom), under the subhead *DE DIFFERENTIA.*, = 47B–47D (*Multa tam nobis … alterius ex-*), then col. 48
+     (bottom) = 48B–48D (*-positionis principium … Harum ergo com-*).
+   - The band letters in the gutter serve both columns: A at the top line, B in the upper tier at *aliquando conveniet* / *species
+     illa non est*, C and D in the lower tier. So the lower tier begins in band B of each column, and the TEI's marks are right:
+     47A, 47B, 48A, 48B in the first dialogue; 47B, 47C, 47D, 48B, 48C, 48D in the second. There is no 48A in the second dialogue
+     because its col. 48 begins below B.
+   - The reading order is 47-top → 48-top → 47-bottom → 48-bottom, so citations 47B and 48B each name two passages, one per tier.
+     For the orchestrator / builder: a column-anchor continuity check will see 48B → 47 → 47B → … → 47D → 48B; that is the plate.
+   - The bare `[0047]` (0012 p1) and the `[0047B]` (0012 p2) are the TEI's marks at the head and subhead; each is its own stamp, and
+     the English carries each as its own stamp under the translated heads (*THE SECOND DIALOGUE.*, *ON DIFFERENCE.*).
+2. **0010 s9 *ut ponat sub substantia, corpus sub corpore, animatum corpus sub animato corpore, animal …*.** The plate (p25) and the
+   TEI set the commas after each *sub X* phrase's noun, which would read "under substance, body under body". The sense is the chain
+   "under substance, body; under body, animate body …", and the English punctuates for it. *informabitur* = "will be informed".
+3. **0010 s12 *animal rhetoricorum*** = "animal of rhetoricians" (genitive plural of *rhetoricus*, as printed on both printings),
+   the example of a non-specific difference. *rhetor* = "rhetor".
+4. **0010 p2, the lemma *ceperint*** (= *coeperint*; second printing *cœperint*): "have begun". *rationem ad percipiendum* = "a reason
+   for perceiving" (*ratio* = reason here, not the defining account).
+5. **0011 s1 *Et ego.*** The first printing sets a period (= TEI), the second a colon. The English uses the §1 formula "And I:", as
+   stint 4 did at 0008 p2 s1.
+6. **0011 s2** is rendered as printed: *Hoc … est quod cum artes … in individua venerint, id est, … sese dispertiunt* ("This … is
+   what happens when … have come …, that is, they part themselves out …"); "happens" is supplied once for *est quod*.
+7. **0011 s10–s15 *adunativus / adunare / adunatio*** = "unitive / unite / union". *multiplicativus* = "multiplicative",
+   *progenitivus* = "progenitive", *dispertire* = "part out".
+8. **0011 s11 *Species vero divisae generis quodammodo et multiplicativae*.** Both printings print *divisæ* (p26 45B; w2 p27), where
+   the parallel with *collectivum … adunativum* (s10) wants *divisivae* ("divisive"). *divisae* is a real word in sound type, so no
+   marker; rendered as printed, "divided, in a manner, of the genus". Flagged for the blind read.
+9. **0011 s14 *multitudo*** (pending patch 1). The English renders the plate: "the multitude is to be taken".
+10. **0011 s24 *major ab homine*** = "greater than man" (*ab* with the comparative). *torquentur* = "are turned".
+    *Praedicamenta* = "predicaments" (§0 ⚠), though here the word is near "predications".
+11. **0011 s25 *quantum convenit animal partem esse super hominem*** = "so far as it fits that animal is a part above man".
+    Rendered literally.
+12. **0011 s26 *dic*** (pending patch 2). *dic hoc esse animal quod hominem* = "say that this is animal which is man".
+13. **0011 s28 *Nam si dicas animal, hoc est, quod homo in illa parte in qua equus est non erit homo*.** The plate (p26 46A) and w2
+    set the commas so. Read as "if you say 'animal, this is that which man is': in that part in which horse is, it will not be man";
+    the English adds a colon for that reading and supplies "is" once. Nothing else is supplied.
+14. **0011 s39 *substantia habet sibi vicinum ad subteriora genus, ad se vero speciem, quod est corpus*** = "substance has neighbouring
+    it a genus to the lower things, but to itself a species, which is body": body is genus to the lower, species to substance.
+15. **0011 s47** is one long period, kept in the Latin order ("the genus too of that genus which could be predicated to that to which
+    the species was predicated, that too can also be predicated of that of which …").
+16. **0011 s49 *species de individuo praedicatur ut magis*** = "species is predicated of the individual as 'more'" (sc. more a
+    species); the first printing sets *mag s* with a dropped i, the second *magis*. Nothing is supplied.
+17. **0011 s52 *quae sunt idem rationale, mortale, risibile*.** *idem* is taken adverbially, "likewise".
+18. **0011 s59 *Namque genus et unum est, et plures species unius rei, id est, unius generis species pars est*.** Barely construes;
+    rendered word for word. Plate p27 = TEI.
+19. **0012 p3 s1 *rationem repertam proloquendi conferret*** = "conferred the speaking of it out, reason having been found" (the
+    genitive gerund has no head noun). *aeterni generis* = "of an eternal genus" (*genus* stays "genus": stint 2, crux 30).
+    *coelestium virtutum* (s4) = "the heavenly virtues".
+20. **0012 p3 s6 *vel qua ipse est cupiditate discendi audiendique studio*** = "or by the desire of learning that is in him, by zeal for
+    hearing"; *postquam consalutatus* (no *est*) = "after being greeted". *alterius noctis* = "of the second night".
+21. **0012 p3 s7 *dissertio*** = "discourse" (second printing *dissertatio*; table). *de sequenti differentia* = "on the difference
+    following", i.e. the next predicable.
+22. **0012 p5 s5 *Etenim propria uniuscujusque singuli hominis sunt quo cum ista nascuntur*.** Read with the second printing's
+    *quocum* (the same letters): "For these are proper to each single man, with whom they are born".
+23. **0012 p5 s9–s15 *alterum facere / alteratum facere*** = "make other / make altered"; *alterum facientes* = "making other",
+    *alterantes* = "altering", *alteritas* = "otherness", *integre* = "wholly", *discrepantia* = "discrepancy", *distantia* =
+    "distance", *perfectrices* = "perfecters".
+24. **0012 p5 s11 *veniens rationale*** (pending patch 3) = "rational, coming, set apart the species".
+25. **0012 p5 s18 *sed constitutas jam et effectas magis propriis suis qualitatibus ipsae discriminant*.** No comma on either printing.
+    *magis propriis* is read with *constitutas … effectas* ("constituted and effected by the more proper"), and *suis qualitatibus*
+    as the means of *discriminant* ("by their own qualities"). "By their own more proper qualities" is the other construal; it would
+    give the non-specific differences "more proper" qualities, which s9–s15 deny them.
+26. **0012 p6, the lemma *Repetenti nunc a superioribus dicendum est*** = "To one repeating now from the above, it must be said".
+27. **0012 p7 s3 *ut caecitas oculorum*.** Both printings print *cæcitas* (p28 49D; w2 p29), "blindness of the eyes", as an example of a
+    PROPER, INSEPARABLE difference, beside *caesiis oculis* "grey eyes" at 48D (s4). The sense wants *caesitas* ("greyness of the
+    eyes"). *caecitas* is a real word in sound type and recurs at 51C (TEI line 2674, chunk 0013), so no marker; rendered as
+    printed. Flagged for the blind read and for the stint that translates 0013.
+28. **0012 p7 s8 *nunquam tamen illam superiorem formam naturamque commutant*.** Said of proper AND more proper together, though s9
+    gives the more proper "always other". Rendered as printed; the plate (p28 50A) = TEI.
+29. **0012 p7 s11–s15 *intentio / remissio*** = "intension / remission"; *cumulis intentionis* = "by accumulations of intension".
+    s12 *deductioribus … capillis* = "with more drawn-out hair"; *flavioribus* "with yellower" (s3 *flava caesaries* "yellow hair").
+30. **0012 p7 s15 *Nam si genus plus minusve esse possit genus, possunt etiam differentiae …*** is rendered with the indicative kept
+    ("differences too can"); the conditional is counterfactual in sense (s16).
+31. **0012 p7 s21 *speculamur*** = "we speculate on" (glossary *speculatio*). **s25 *de superioribus*** = "of the above".
+32. **0012 p7 s29–s30.** s29 *Si subalternorum generum sit, specierum constitutio* supplies "it is" twice. s30 is an anacoluthon: the
+    *Si enim genus dividamus …* clause runs into the list of differences and never reaches a main verb; s31 resumes. *summa* = "the
+    summit" (cf. 0009 s34).
+33. **0012 p7 s31 *Hae igitur differentiae eaedem species sunt*** = "These differences, then, are the same species", as printed.
+34. **0012 p7 s33–s34 *aspicere / respicere*** are kept apart: *aspicere* = "regard", *respicere* = "look at".
+35. **0012 p7 s37 and p9 s2 *generis divisibiles*** = "divisible of genus", glossed by Boethius as *genera dividentes* "dividing
+    genera". The sense is "divisive"; the print is kept.
+36. **0012 p10, the lemma *ad subjectum hominem*** = "to the subject, man" (*subjectum* = "subject", stint 3, crux 11).
+
+**Cruces (stint 5): 36.**
+
+### Polarity read (chunks 0010–0012)
+
+Every negation in the Latin of 0010 s1–p2, 0011 s1–s62 and 0012 p1–p10 was checked against the English. All are kept as printed.
+These are the sites where a reversal would be easiest:
+
+| Site | Latin | Kept as |
+|---|---|---|
+| 0010 s1 | *non solum … sed plures, non tamen infinitae* | not only … but more, yet not infinite |
+| 0010 s2–s3 | *nulla unquam … scientia*; *nullo scientiae termino* | never … by any knowledge; by no boundary of knowledge |
+| 0010 s13 | *non specifica*; *non perficit, sed* | not a specific; does not complete, but |
+| 0010 s15–s16 | *nec … aliqua scientia*; *non solum …, sed etiam* | nor … any knowledge; not only …, but also |
+| 0010 s19 | *nullus unquam … finis* | never any end |
+| 0010 p2 | *omnino non possunt* | cannot at all |
+| 0011 s2 | *non neglexit* | did not neglect |
+| 0011 s8 | *non est dubium* | there is no doubt |
+| 0011 s15 | *non discrepant* | do not disagree |
+| 0011 s21 | *non est singulum …; non per se ipsum magis …, quam* | is not single …; does not through itself … more than |
+| 0011 s23 | *non est dubium* | there is no doubt |
+| 0011 s24 | *minus … de majore non dicitur* | the less is not said of the greater |
+| 0011 s27–s28 | *non convenit*; *non erit homo*; *non convertuntur* | does not fit; will not be man; are not converted |
+| 0011 s31–s32 | *non praedicantur*; *non est dubium*; *neque … neque*; *nulli alii*; *nulla alia* | are not predicated; there is no doubt; neither … nor; to no other; no other |
+| 0011 s39 | *non est dubium* | there is no doubt |
+| 0011 s44 | *non solum …, sed etiam* | not only …, but also |
+| 0011 s47–s48 | *non est dubium*; *non erit absurdum*; *non erit inconveniens*; *non inconvenienter* | there is no doubt; will not be absurd; will not be unfitting; not unfittingly |
+| 0011 s49–s50 | *de nullis aliis, nisi*; *de nullo alio … nisi*; *in nullis aliis*; *de nullis aliis* | of no others except; of no other except; into no others; of no others |
+| 0011 s51 | *neque … neque … neque* | neither … nor … nor |
+| 0011 s55 | *non convenit, nisi*; *praedicari non possunt* | does not fit, except; cannot be predicated |
+| 0011 s56 | *nunquam est pars*; *nunquam est totum* | is never a part; never a whole |
+| 0011 s58, s60 | *non est partis, sed*; *non est unius …, non est partis …, sed* | not of a part, but; not the whole of one …, not of a part …, but |
+| 0012 p3 s1 | *non corporis sensibus …, sed*; *non discesserit* | not by the senses of the body, but; has not departed |
+| 0012 p3 s3–s4 | *nihil … remanet*; *non ea re …, sed*; *nihil distare* | nothing … remains; not in that …, but; in nothing stand apart |
+| 0012 p3 s7 | *non invitus*; *nec … quidquam melius* | not unwillingly; nothing better |
+| 0012 p3 s10 | *Non … immerito* | Not undeservedly |
+| 0012 p5 s9 | *non permutant, sed*; *non integrum*; *non integre*; *non vocantur …, sed*; *non integre* | do not change, but; not … wholly; not … wholly; are not called …, but; not wholly |
+| 0012 p5 s14 | *non est dubium* | there is no doubt |
+| 0012 p5 s15 | *nihil aliud …, nisi* | nothing else than |
+| 0012 p5 s17–s18 | *nihil ad substantiam, sed*; *Nihil … praeter*; *non constituunt …, sed* | nothing toward substance, but; nothing … besides; do not constitute …, but |
+| 0012 p7 s3 | *non possunt unquam* | can never |
+| 0012 p7 s8 | *nunquam tamen … commutant* | yet they never change |
+| 0012 p7 s11 | *nec … augent, nec … decrescunt* | neither increase … nor decrease |
+| 0012 p7 s13 | *neque plus, neque minus* | neither more nor less |
+| 0012 p7 s16–s18 | *non est plus …, neque … plus*; *non capiunt*; *non est dubium*; *nulli neque plus neque minus* | is not more …, nor more; do not take; there is no doubt; none either more or less |
+| 0012 p7 s18 (50C), s20 | *nulli neque plus neque minus, sed*; *non capiunt* | to none either more or less, but; do not take |
+
+There are no reversals and no dropped or added negations.
