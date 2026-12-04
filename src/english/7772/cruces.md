@@ -559,3 +559,12 @@ consequences at 1034D–1035A (*non enim si … ergo vult malum*, crux 13) and 1
 is not an evil") are rendered with the negation where the Latin sets its scope. No sentence contradicts its neighbour.
 
 **Cruces count, stint 4: 50** (plus four pending TEI patches). **Whole work: `verify-english 7772` PASSES (15 chunks).**
+
+## Orchestrator, after the blind read (2026-12-03)
+- **1024A (0007 ⟦p3⟧ ⟦s7⟧) *juste agere*** and **1026C (0009 ⟦p1⟧ ⟦s5⟧) *non certa*** are RECLASSIFIED as polarity sites of the printed
+  Latin (class a): each reverses the sense its neighbours need (*injuste*; *non incerta*), and both printings print them so (blind reader,
+  p519/p505 and p520). The English renders them as printed, which stands; cruces 27 and 7 above called them "not a polarity site".
+- **1032B–C (0010 ⟦s81⟧) *negando non esse*** — ⚠ the literal English "by denying that it is not" reads as the OPPOSITE of the clause's
+  own conclusion ("it is inanimate"). The blind reader takes *non* as a redundant negative carried by *negando* ("having denied that
+  it is"). Kept literal for now under 7a (every printed negation carried); **Wilson's call** whether to render it as the redundant
+  negative. Recorded as a site, not as ours.

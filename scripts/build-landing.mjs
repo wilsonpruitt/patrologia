@@ -18,6 +18,8 @@ const read = f => fs.readFileSync(path.join(ROOT, f), 'utf8');
 
 // Recently Englished is editorial: newest first. Prepend when a work ships.
 const RECENT = [
+  // — 2026-12-03 session: Boethius's Latin translation of Aristotle, Sophistical Refutations, two books: the fallacies that only seem to refute, and how each is answered. DRAFT (Wilson to read).
+  'pl/64/interpretatio-elenchorum-sophisticorum-aristotelis',
   // — 2026-12-03 session: Boethius, On Division, the four kinds of division (genus into species, whole into parts, word into meanings, by accident) and the rules for dividing well; printed by Migne as one unbroken paragraph. DRAFT (Wilson to read).
   'pl/64/de-divisione',
   // — 2026-12-02 session: Boethius, Against Eutyches and Nestorius, on one person and two natures in Christ, with the definitions of nature and person and their Greek equivalents; three of Migne's notes translated.
