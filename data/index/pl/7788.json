@@ -1,0 +1,42 @@
+{
+  "generated": "scripts/index-work.mjs",
+  "workIdno": 2795,
+  "textIdno": 7788,
+  "title": "De syllogismo hypothetico",
+  "authors": [
+    "Boetius"
+  ],
+  "authorsDisplay": [
+    "Boethius"
+  ],
+  "series": "pl",
+  "volume": 64,
+  "colFirst": "831b",
+  "colLast": "876c",
+  "counts": {
+    "scripture": 0,
+    "fontes": 0,
+    "heads": 2,
+    "headnotes": 0,
+    "unparsed": 0
+  },
+  "scripture": [],
+  "fontes": [],
+  "heads": [
+    {
+      "la": "LIBER PRIMUS.",
+      "column": "831b",
+      "chunk": 0,
+      "en": "BOOK ONE."
+    },
+    {
+      "la": "LIBER SECUNDUS.",
+      "column": "860a",
+      "chunk": 6,
+      "en": "BOOK TWO."
+    }
+  ],
+  "headnotes": [],
+  "unparsed": [],
+  "proseNotes": []
+}

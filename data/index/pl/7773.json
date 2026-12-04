@@ -1,0 +1,312 @@
+{
+  "generated": "scripts/index-work.mjs",
+  "workIdno": 2780,
+  "textIdno": 7773,
+  "title": "Interpretatio Posteriorum analyticorum Aristotelis",
+  "authors": [
+    "Boetius"
+  ],
+  "authorsDisplay": [
+    "Boethius"
+  ],
+  "series": "pl",
+  "volume": 64,
+  "colFirst": "711c",
+  "colLast": "762b",
+  "counts": {
+    "scripture": 0,
+    "fontes": 0,
+    "heads": 47,
+    "headnotes": 0,
+    "unparsed": 0
+  },
+  "scripture": [],
+  "fontes": [],
+  "heads": [
+    {
+      "la": "LIBER PRIMUS.",
+      "column": "711c",
+      "chunk": 0,
+      "en": "BOOK ONE."
+    },
+    {
+      "la": "CAPUT PRIMUM. De praecognitis.",
+      "column": "711c",
+      "chunk": 0,
+      "en": "CHAPTER ONE. Of things foreknown."
+    },
+    {
+      "la": "CAPUT II. De modis sciendi, et demonstratione.",
+      "column": "713d",
+      "chunk": 0,
+      "en": "CHAPTER II. Of the modes of knowing, and of demonstration."
+    },
+    {
+      "la": "CAPUT III. Quod non omnium sit demonstrativa scientia.",
+      "column": "715b",
+      "chunk": 1,
+      "en": "CHAPTER III. That there is not demonstrative knowledge of all things."
+    },
+    {
+      "la": "CAPUT IV. Quid de omni, quid per se, et per universale.",
+      "column": "716b",
+      "chunk": 1,
+      "en": "CHAPTER IV. What of every, what per se, and through the universal."
+    },
+    {
+      "la": "CAPUT V. Quo pacto contingat allucinatio circa universale primum.",
+      "column": "717d",
+      "chunk": 2,
+      "en": "CHAPTER V. In what manner being misled about the first universal may happen."
+    },
+    {
+      "la": "CAPUT VI. Demonstrationem ex necessariis et propositionibus per se esse.",
+      "column": "718d",
+      "chunk": 2,
+      "en": "CHAPTER VI. That demonstration is from necessary and per se propositions."
+    },
+    {
+      "la": "CAPUT VII. Demonstrationes ex iis quae per se sunt et ex perpetuis esse.",
+      "column": "720a",
+      "chunk": 3,
+      "en": "CHAPTER VII. That demonstrations are from those things which are per se, and from perpetual things."
+    },
+    {
+      "la": "CAPUT VIII. De principiis tum vagis communibusque, tum propriis ac addictis.",
+      "column": "721d",
+      "chunk": 4,
+      "en": "CHAPTER VIII. Of principles, both wandering and common, and proper and appropriated."
+    },
+    {
+      "la": "CAPUT IX. Cujusque disciplinae proprietas, accommodatasque esse interrogationes.",
+      "column": "723d",
+      "chunk": 5,
+      "en": "CHAPTER IX. The property of each discipline, and that the questions are accommodated."
+    },
+    {
+      "la": "CAPUT X. De demonstratione propter quid, et quod est.",
+      "column": "725a",
+      "chunk": 6,
+      "en": "CHAPTER X. Of demonstration of the wherefore, and of that it is."
+    },
+    {
+      "la": "CAPUT XI. Primam figuram maximae scientiae esse accommodatam.",
+      "column": "726c",
+      "chunk": 6,
+      "en": "CHAPTER XI. That the first figure is accommodated to the greatest knowledge."
+    },
+    {
+      "la": "CAPUT XII. De ignorantia et syllogismo imperitiae eorum quae primo immediateque insunt.",
+      "column": "727c",
+      "chunk": 7,
+      "en": "CHAPTER XII. Of ignorance, and of the syllogism of unskilfulness concerning those things which are in first and immediately."
+    },
+    {
+      "la": "CAPUT XIII. De syllogismo imperitiae eorum quae insunt mediate.",
+      "column": "728d",
+      "chunk": 8,
+      "en": "CHAPTER XIII. Of the syllogism of unskilfulness concerning those things which are in mediately."
+    },
+    {
+      "la": "CAPUT XIV. Si sensus a natura deficit, et scientiam propriorum sensibilium illius deficere.",
+      "column": "730a",
+      "chunk": 8,
+      "en": "CHAPTER XIV. If a sense fails from nature, that the knowledge of the sensibles proper to it fails too."
+    },
+    {
+      "la": "CAPUT XV. Ex quot et qualibus constat syllogismus, et an sursum deorsumve fiat in infinitum abitio.",
+      "column": "730b",
+      "chunk": 9,
+      "en": "CHAPTER XV. Of how many and of what sort of things a syllogism consists, and whether a going-off to infinity comes about upward or downward."
+    },
+    {
+      "la": "CAPUT XVI. Determinatis extremis, summo imoque, media non esse infinita.",
+      "column": "731b",
+      "chunk": 9,
+      "en": "CHAPTER XVI. That, the extremes, highest and lowest, being determined, the middles are not infinite."
+    },
+    {
+      "la": "CAPUT XVII. Propositionis negativae mediatae media, quibus revocetur ad immediatam, non esse infinita.",
+      "column": "731d",
+      "chunk": 9,
+      "en": "CHAPTER XVII. That the middles of a mediate negative proposition, by which it is brought back to an immediate one, are not infinite."
+    },
+    {
+      "la": "CAPUT XVIII. Propositionis affirmativae mediatae, media non esse infinita.",
+      "column": "732c",
+      "chunk": 10,
+      "en": "CHAPTER XVIII. That the middles of a mediate affirmative proposition are not infinite."
+    },
+    {
+      "la": "CAPUT XIX. Elementa monstrandarum mediatarum non infinita esse.",
+      "column": "735a",
+      "chunk": 11,
+      "en": "CHAPTER XIX. That the elements of mediates to be exhibited are not infinite."
+    },
+    {
+      "la": "CAPUT XX. Quod demonstratio universalis praestantior sit particulari.",
+      "column": "736a",
+      "chunk": 12,
+      "en": "CHAPTER XX. That universal demonstration is more excellent than particular."
+    },
+    {
+      "la": "CAPUT XXI. Quod demonstratio affirmativa praestantior evadat negativa.",
+      "column": "738c",
+      "chunk": 13,
+      "en": "CHAPTER XXI. That affirmative demonstration turns out more excellent than negative."
+    },
+    {
+      "la": "CAPUT XXII. Demonstrationem ostensivam potiorem esse ea quae ducit ad incommodum.",
+      "column": "739b",
+      "chunk": 13,
+      "en": "CHAPTER XXII. That ostensive demonstration is better than that which leads to the inconvenient."
+    },
+    {
+      "la": "CAPUT XXIII. Quae scientia certior, quae una, quae altera, et ejusdem plures esse posse demonstrationes.",
+      "column": "740a",
+      "chunk": 13,
+      "en": "CHAPTER XXIII. Which knowledge is more certain, which is one, which other; and that there can be several demonstrations of the same thing."
+    },
+    {
+      "la": "CAPUT XXIV. Non esse scientiam fortuitorum, neque in sensuum functione.",
+      "column": "740c",
+      "chunk": 14,
+      "en": "CHAPTER XXIV. That there is no knowledge of fortuitous things, nor in the function of the senses."
+    },
+    {
+      "la": "CAPUT XXV. Non omnium syllogismorum eadem principia esse posse.",
+      "column": "741c",
+      "chunk": 14,
+      "en": "CHAPTER XXV. That the principles of all syllogisms cannot be the same."
+    },
+    {
+      "la": "CAPUT XXVI. Quod scientia et Scibile ab opinatione et opinabili discrepent.",
+      "column": "742c",
+      "chunk": 15,
+      "en": "CHAPTER XXVI. That knowledge and the knowable differ from opining and the opinable."
+    },
+    {
+      "la": "CAPUT XXVII. De solertia.",
+      "column": "744a",
+      "chunk": 15,
+      "en": "CHAPTER XXVII. Of shrewdness."
+    },
+    {
+      "la": "LIBER SECUNDUS.",
+      "column": "744b",
+      "chunk": 15,
+      "en": "BOOK TWO."
+    },
+    {
+      "la": "CAPUT PRIMUM. Quot quaeri solent in disciplinis.",
+      "column": "744b",
+      "chunk": 15,
+      "en": "CHAPTER ONE. How many things are wont to be sought in the disciplines."
+    },
+    {
+      "la": "CAPUT II. Omnem quaestionem medii esse.",
+      "column": "743d",
+      "chunk": 15,
+      "en": "CHAPTER II. That every question is of a middle."
+    },
+    {
+      "la": "CAPUT III. Discrepatio quod demonstratio et definitio non ejusdem sint.",
+      "column": "745b",
+      "chunk": 16,
+      "en": "CHAPTER III. A discrepancy: that demonstration and definition are not of the same thing."
+    },
+    {
+      "la": "CAPUT IV. Syllogismo duplante non demonstrari quid est de eo cujus est.",
+      "column": "746b",
+      "chunk": 16,
+      "en": "CHAPTER IV. That, the syllogism doubling, what it is is not demonstrated of that of which it is."
+    },
+    {
+      "la": "CAPUT V. Neque idem effici posse per divisionem syllogismo.",
+      "column": "747b",
+      "chunk": 17,
+      "en": "CHAPTER V. That neither can the same be effected through division as by syllogism."
+    },
+    {
+      "la": "CAPUT VI. Non monstrari definitionem sumendo definitionem definitionis, neque definitione contrarii.",
+      "column": "748a",
+      "chunk": 17,
+      "en": "CHAPTER VI. That definition is not exhibited by taking a definition of the definition, nor by the definition of the contrary."
+    },
+    {
+      "la": "CAPUT VII. Contendit quid est non posse monstrari.",
+      "column": "748c",
+      "chunk": 17,
+      "en": "CHAPTER VII. He contends that what it is cannot be exhibited."
+    },
+    {
+      "la": "CAPUT VIII. Quid est, monstrari per aliud quid est.",
+      "column": "749c",
+      "chunk": 17,
+      "en": "CHAPTER VIII. That what it is is exhibited through another what it is."
+    },
+    {
+      "la": "CAPUT IX. De quid est, et quod est.",
+      "column": "749d",
+      "chunk": 18,
+      "en": "CHAPTER IX. Of what it is, and that it is."
+    },
+    {
+      "la": "CAPUT X. De definitione quid est, et propter quid.",
+      "column": "750d",
+      "chunk": 18,
+      "en": "CHAPTER X. Of definition, what it is, and the wherefore."
+    },
+    {
+      "la": "CAPUT XI. Per quodlibet genus causae demonstrari posse.",
+      "column": "751c",
+      "chunk": 19,
+      "en": "CHAPTER XI. That it can be demonstrated through any genus of cause whatever."
+    },
+    {
+      "la": "CAPUT XII. De fieri et facto esse.",
+      "column": "753b",
+      "chunk": 20,
+      "en": "CHAPTER XII. Of to come to be, and to have come about."
+    },
+    {
+      "la": "CAPUT XIII. In iis quae circulo gignuntur demonstrationem esse circularem.",
+      "column": "754b",
+      "chunk": 20,
+      "en": "CHAPTER XIII. That in those things which are begotten in a circle, demonstration is circular."
+    },
+    {
+      "la": "CAPUT XIV. Quo pacto definitio vestiganda sit.",
+      "column": "754d",
+      "chunk": 21,
+      "en": "CHAPTER XIV. In what way definition is to be tracked down."
+    },
+    {
+      "la": "CAPUT XV. Species facilius quam genera finiri.",
+      "column": "757b",
+      "chunk": 22,
+      "en": "CHAPTER XV. That species are limited more easily than genera."
+    },
+    {
+      "la": "CAPUT XVI. Anatomen et analogiam terminandis problematis momentum habere.",
+      "column": "757c",
+      "chunk": 22,
+      "en": "CHAPTER XVI. That anatomen and analogy have weight for problems to be bounded."
+    },
+    {
+      "la": "CAPUT XVII. De causis et effectis, et an unius plures sint causae.",
+      "column": "758b",
+      "chunk": 23,
+      "en": "CHAPTER XVII. On causes and things effected, and whether there are several causes of one thing."
+    },
+    {
+      "la": "CAPUT XVIII. Quomodo principia cognoscantur, et quis principiorum sit habitus.",
+      "column": "760b",
+      "chunk": 24,
+      "en": "CHAPTER XVIII. How the principles come to be known, and what the habit of the principles is."
+    }
+  ],
+  "headnotes": [],
+  "unparsed": [],
+  "proseNotes": []
+}

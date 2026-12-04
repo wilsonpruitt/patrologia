@@ -1,0 +1,90 @@
+{
+  "generated": "scripts/index-work.mjs",
+  "workIdno": 2788,
+  "textIdno": 7781,
+  "title": "De differentiis topicis",
+  "authors": [
+    "Boetius"
+  ],
+  "authorsDisplay": [
+    "Boethius"
+  ],
+  "series": "pl",
+  "volume": 64,
+  "colFirst": "1173b",
+  "colLast": "1216d",
+  "counts": {
+    "scripture": 0,
+    "fontes": 1,
+    "heads": 9,
+    "headnotes": 0,
+    "unparsed": 0
+  },
+  "scripture": [],
+  "fontes": [
+    {
+      "raw": "ut M. Tullio placet",
+      "column": "1185a",
+      "chunk": 2
+    }
+  ],
+  "heads": [
+    {
+      "la": "LIBER PRIMUS.",
+      "column": "1173b",
+      "chunk": 0,
+      "en": "BOOK ONE."
+    },
+    {
+      "la": "LIBER SECUNDUS.",
+      "column": "1182d",
+      "chunk": 1,
+      "en": "BOOK TWO."
+    },
+    {
+      "la": "LIBER TERTIUS.",
+      "column": "1196b",
+      "chunk": 3,
+      "en": "BOOK THREE."
+    },
+    {
+      "la": "In ipso.",
+      "column": "1202b",
+      "chunk": 5,
+      "en": "In the thing itself."
+    },
+    {
+      "la": "Extrinsecus.",
+      "column": "1202b",
+      "chunk": 5,
+      "en": "From without."
+    },
+    {
+      "la": "Medii.",
+      "column": "1202b",
+      "chunk": 5,
+      "en": "Intermediate."
+    },
+    {
+      "la": "Ab ipso.",
+      "column": "1202b",
+      "chunk": 5,
+      "en": "From the thing itself."
+    },
+    {
+      "la": "Extrinsecus.",
+      "column": "1202b",
+      "chunk": 6,
+      "en": "From without."
+    },
+    {
+      "la": "LIBER QUARTUS.",
+      "column": "1206b",
+      "chunk": 6,
+      "en": "BOOK FOUR."
+    }
+  ],
+  "headnotes": [],
+  "unparsed": [],
+  "proseNotes": []
+}

@@ -1,0 +1,54 @@
+{
+  "generated": "scripts/index-work.mjs",
+  "workIdno": 2794,
+  "textIdno": 7787,
+  "title": "De syllogismo categorico",
+  "authors": [
+    "Boetius"
+  ],
+  "authorsDisplay": [
+    "Boethius"
+  ],
+  "series": "pl",
+  "volume": 64,
+  "colFirst": "761c",
+  "colLast": "832a",
+  "counts": {
+    "scripture": 0,
+    "fontes": 0,
+    "heads": 4,
+    "headnotes": 0,
+    "unparsed": 0
+  },
+  "scripture": [],
+  "fontes": [],
+  "heads": [
+    {
+      "la": "AN. MANL. SEV. BOETII INTRODUCTIO AD SYLLOGISMOS CATEGORICOS.",
+      "column": "761c",
+      "chunk": 0,
+      "en": "AN. MANL. SEV. BOETHIUS, INTRODUCTION TO CATEGORICAL SYLLOGISMS."
+    },
+    {
+      "la": "AN. MANL. SEV. BOETII DE SYLLOGISMO CATEGORICO LIBRI DUO.",
+      "column": "794b",
+      "chunk": 8,
+      "en": "AN. MANL. SEV. BOETHIUS, ON THE CATEGORICAL SYLLOGISM, IN TWO BOOKS."
+    },
+    {
+      "la": "LIBER PRIMUS.",
+      "column": "793",
+      "chunk": 8,
+      "en": "BOOK ONE."
+    },
+    {
+      "la": "LIBER SECUNDUS.",
+      "column": "810b",
+      "chunk": 11,
+      "en": "BOOK TWO."
+    }
+  ],
+  "headnotes": [],
+  "unparsed": [],
+  "proseNotes": []
+}

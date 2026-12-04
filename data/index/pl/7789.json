@@ -1,0 +1,72 @@
+{
+  "generated": "scripts/index-work.mjs",
+  "workIdno": 2796,
+  "textIdno": 7789,
+  "title": "Dialogi in Porphyrium",
+  "authors": [
+    "Boetius"
+  ],
+  "authorsDisplay": [
+    "Boethius"
+  ],
+  "series": "pl",
+  "volume": 64,
+  "colFirst": "9a",
+  "colLast": "70d",
+  "counts": {
+    "scripture": 0,
+    "fontes": 0,
+    "heads": 7,
+    "headnotes": 0,
+    "unparsed": 0
+  },
+  "scripture": [],
+  "fontes": [],
+  "heads": [
+    {
+      "la": "DIALOGUS PRIMUS.",
+      "column": "9a",
+      "chunk": 0,
+      "en": "THE FIRST DIALOGUE."
+    },
+    {
+      "la": "DE GENERE.",
+      "column": "22b",
+      "chunk": 3,
+      "en": "ON GENUS."
+    },
+    {
+      "la": "DE SPECIE.",
+      "column": "37b",
+      "chunk": 8,
+      "en": "ON SPECIES."
+    },
+    {
+      "la": "DIALOGUS SECUNDUS.",
+      "column": "48b",
+      "chunk": 12,
+      "en": "THE SECOND DIALOGUE."
+    },
+    {
+      "la": "DE DIFFERENTIA.",
+      "column": "47",
+      "chunk": 12,
+      "en": "ON DIFFERENCE."
+    },
+    {
+      "la": "DE PROPRIO.",
+      "column": "54d",
+      "chunk": 14,
+      "en": "ON PROPERTY."
+    },
+    {
+      "la": "DE ACCIDENTI.",
+      "column": "55c",
+      "chunk": 15,
+      "en": "ON ACCIDENT."
+    }
+  ],
+  "headnotes": [],
+  "unparsed": [],
+  "proseNotes": []
+}

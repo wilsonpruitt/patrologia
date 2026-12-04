@@ -18,6 +18,8 @@ const read = f => fs.readFileSync(path.join(ROOT, f), 'utf8');
 
 // Recently Englished is editorial: newest first. Prepend when a work ships.
 const RECENT = [
+  // — 2026-12-04 session: Boethius's Introduction to Categorical Syllogisms and On the Categorical Syllogism (two books): the square of opposition, conversion, the three figures and their moods. DRAFT (Wilson to read).
+  'pl/64/de-syllogismo-categorico',
   // — 2026-12-04 session: Boethius's first commentary on Porphyry's Isagoge, two dialogues with Fabius on genus, species, difference, property and accident. DRAFT (Wilson to read).
   'pl/64/dialogi-in-porphyrium',
   // — 2026-12-04 session: Boethius on hypothetical syllogisms, two books: conditional propositions, their three figures, and which combinations conclude. DRAFT (Wilson to read).

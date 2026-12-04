@@ -1037,3 +1037,12 @@ potest*; ⟦s5⟧ *nullum*; ⟦p21⟧ *non putat*; ⟦p41⟧ ⟦s8⟧ *non est*;
 *Nunquam*; ⟦p63⟧ *Nec*, *non possunt unquam*; schemes line by line. 0017: ⟦p1⟧ *Nullum*; ⟦p2⟧ ⟦s4⟧ *Nec*, *non veritates … sed*. The sites
 where the printed sign or quantity may not be the author's: the two `[cj:]` above, and cruces 14–15 (whole propositions, rendered as
 printed).
+
+## Orchestrator, after the blind read (2026-12-04)
+- **798A (0009 s89), OUR defect, fixed.** *non magis termini sunt quam … designativa sunt* = "are not terms so much as signs designative
+  of …"; the English "no more terms than they are designative" denied both halves.
+- **New `[cj:]`:** 781A *majora* → *minora* (the work sets *grammaticus* as LESS than man: s2, s7/s20, 0005 s4/s7; plate p396 prints
+  *majora*); 808C *et non homines non sunt* → *et homines non sunt* (the refuting instances are things neither stones nor men; plate p409).
+- Blind read: all 10 earlier markers warranted. 14 further printed reversals logged in these cruces stay rendered literally WITHOUT a
+  marker (0000 s29, s37, s110, s126; 0002 s32, s35, s38; 0003 s12, s15, s16, s40; 0008 s5; 0016 p49, p56): Wilson to rule whether they
+  take `[cj:]` as the C5/C6 reversals did after their blind reads.

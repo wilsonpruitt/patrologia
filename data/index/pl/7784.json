@@ -1,0 +1,36 @@
+{
+  "generated": "scripts/index-work.mjs",
+  "workIdno": 2791,
+  "textIdno": 7784,
+  "title": "De divisione",
+  "authors": [
+    "Boetius"
+  ],
+  "authorsDisplay": [
+    "Boethius"
+  ],
+  "series": "pl",
+  "volume": 64,
+  "colFirst": "875d",
+  "colLast": "892a",
+  "counts": {
+    "scripture": 0,
+    "fontes": 0,
+    "heads": 1,
+    "headnotes": 0,
+    "unparsed": 0
+  },
+  "scripture": [],
+  "fontes": [],
+  "heads": [
+    {
+      "la": "De divisione",
+      "column": "875d",
+      "chunk": 0,
+      "en": "On Division"
+    }
+  ],
+  "headnotes": [],
+  "unparsed": [],
+  "proseNotes": []
+}

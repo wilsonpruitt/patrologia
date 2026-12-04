@@ -1,0 +1,180 @@
+{
+  "generated": "scripts/index-work.mjs",
+  "workIdno": 2779,
+  "textIdno": 7772,
+  "title": "Interpretatio Elenchorum sophisticorum Aristotelis",
+  "authors": [
+    "Boetius"
+  ],
+  "authorsDisplay": [
+    "Boethius"
+  ],
+  "series": "pl",
+  "volume": 64,
+  "colFirst": "1007c",
+  "colLast": "1040d",
+  "counts": {
+    "scripture": 0,
+    "fontes": 0,
+    "heads": 25,
+    "headnotes": 0,
+    "unparsed": 0
+  },
+  "scripture": [],
+  "fontes": [],
+  "heads": [
+    {
+      "la": "LIBER PRIMUS.",
+      "column": "1007c",
+      "chunk": 0,
+      "en": "BOOK ONE."
+    },
+    {
+      "la": "CAPUT PRIMUM. Quid intendit, et aliquem syllogismum sophisticum esse.",
+      "column": "1007c",
+      "chunk": 0,
+      "en": "CHAPTER ONE. What he intends, and that there is a certain sophistical syllogism."
+    },
+    {
+      "la": "CAPUT II. De generibus disputationum.",
+      "column": "1009a",
+      "chunk": 0,
+      "en": "CHAPTER II. On the genera of disputations."
+    },
+    {
+      "la": "CAPUT III. Fines sophistae, et loci sophistici in dictione.",
+      "column": "1009d",
+      "chunk": 1,
+      "en": "CHAPTER III. The ends of the sophist, and the sophistical places in diction."
+    },
+    {
+      "la": "CAPUT IV. De locis redargutionum sophisticarum extra dictionem.",
+      "column": "1011c",
+      "chunk": 2,
+      "en": "CHAPTER IV. On the places of sophistical refutations outside diction."
+    },
+    {
+      "la": "CAPUT V. Omnes sophisticas redargutiones in ignorantiam redargutionis revocatum iri.",
+      "column": "1013d",
+      "chunk": 3,
+      "en": "CHAPTER V. That all sophistical refutations will be brought back to ignorance of refutation."
+    },
+    {
+      "la": "CAPUT VI. Causae deceptionum, captionum sophisticarum.",
+      "column": "1015d",
+      "chunk": 3,
+      "en": "CHAPTER VI. Causes of deceptions, of sophistical catches."
+    },
+    {
+      "la": "CAPUT VII. Ex quibus locis captiones falsae.",
+      "column": "1016c",
+      "chunk": 4,
+      "en": "CHAPTER VII. From what places false catches come."
+    },
+    {
+      "la": "CAPUT VIII. De veris et falsis redargutionibus.",
+      "column": "1017c",
+      "chunk": 4,
+      "en": "CHAPTER VIII. On true and false refutations."
+    },
+    {
+      "la": "CAPUT IX. Orationes ad nomen et ad intellectum non bene diduci.",
+      "column": "1018a",
+      "chunk": 5,
+      "en": "CHAPTER IX. That speeches are not well divided into those directed to the name and those directed to the understanding."
+    },
+    {
+      "la": "CAPUT X. De interrogatione tentativae, et quid inter contentiosum sophisticumque intersit.",
+      "column": "1019c",
+      "chunk": 5,
+      "en": "CHAPTER X. On the question of the testing art, and what difference there is between the contentious and the sophistical."
+    },
+    {
+      "la": "CAPUT XI. Orationes dialecticorum tentativorumque non esse ad determinatum genus.",
+      "column": "1020c",
+      "chunk": 6,
+      "en": "CHAPTER XI. That the speeches of dialecticians and of testers are not about a determinate genus."
+    },
+    {
+      "la": "CAPUT XII. Loci sophistici interrogantium ad falsum aut inopinabile.",
+      "column": "1021c",
+      "chunk": 6,
+      "en": "CHAPTER XII. The sophistical places of questioners, toward the false or the inopinable."
+    },
+    {
+      "la": "CAPUT XIII. De captionibus nugationis et soloecismi.",
+      "column": "1022d",
+      "chunk": 7,
+      "en": "CHAPTER XIII. On the catches of babbling and of solecism."
+    },
+    {
+      "la": "CAPUT XIV. De occultatione sophistica, et contra moleste respondentes.",
+      "column": "1023d",
+      "chunk": 7,
+      "en": "CHAPTER XIV. On sophistical concealment, and against those who answer troublesomely."
+    },
+    {
+      "la": "LIBER SECUNDUS.",
+      "column": "1026a",
+      "chunk": 7,
+      "en": "BOOK TWO."
+    },
+    {
+      "la": "CAPUT PRIMUM. De utilitate cognoscendi sophisticas orationes et apparatu ad eas diluendas.",
+      "column": "1026a",
+      "chunk": 8,
+      "en": "CHAPTER ONE. On the usefulness of knowing sophistical speeches, and on the equipment for dispelling them."
+    },
+    {
+      "la": "CAPUT II. De apparenti solutione respondentis.",
+      "column": "1025d",
+      "chunk": 9,
+      "en": "CHAPTER II. On the answerer's apparent solution."
+    },
+    {
+      "la": "CAPUT III. De recta solutione loci.",
+      "column": "1028c",
+      "chunk": 10,
+      "en": "CHAPTER III. On the right solution of the place."
+    },
+    {
+      "la": "CAPUT IV. De diluendis argutiis accidentis.",
+      "column": "1032c",
+      "chunk": 11,
+      "en": "CHAPTER IV. On dispelling the subtleties of the accident."
+    },
+    {
+      "la": "CAPUT V. De solutione sex ultimorum locorum extra dictionem.",
+      "column": "1034a",
+      "chunk": 12,
+      "en": "CHAPTER V. On the solution of the last six places outside diction."
+    },
+    {
+      "la": "CAPUT VI. Dilutiones nugationis et soloecismi.",
+      "column": "1036c",
+      "chunk": 13,
+      "en": "CHAPTER VI. Dispellings of babbling and of solecism."
+    },
+    {
+      "la": "CAPUT VII. De oratione facili, difficili et acuta.",
+      "column": "1037d",
+      "chunk": 13,
+      "en": "CHAPTER VII. On the easy, the difficult and the sharp speech."
+    },
+    {
+      "la": "CAPUT VIII. Epilogus octo praecedentium et duorum praesentium librorum.",
+      "column": "1039a",
+      "chunk": 14,
+      "en": "CHAPTER VIII. Epilogue of the eight preceding and of the two present books."
+    },
+    {
+      "la": "CAPUT IX. Peroratio.",
+      "column": "1039d",
+      "chunk": 14,
+      "en": "CHAPTER IX. Peroration."
+    }
+  ],
+  "headnotes": [],
+  "unparsed": [],
+  "proseNotes": []
+}
