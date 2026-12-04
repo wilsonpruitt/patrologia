@@ -1,0 +1,91 @@
+{
+ "_note": "Stint-scoped plate-read record, C4d (stint 4 of 7) for 7773, 2026-12-03. MERGE INTO data/plate-reads.json under works.7773 (stints 1-3 wrote -a, -b, -c). Corners read FIRST on every page. Our scan pp. 373-376 collated word by word against chunks 0011-0014 (cols 735B 'Monstratis autem his' to 742C 'ut numerus, magnitudo.'); second printing consulted at every defect or difference site. RESULT: 1 [sic:] fired (737A cognoscensa, both printings); one E11 site (735B u/a, TEI already construing); one pending TEI patch (738D hoe -> hoc); band-position observations 736C, 739D, 740D; no foot notes, no Greek type, no figures in the range.",
+ "7773": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 11)/2, corners read on p373 (735/736) to p376 (741/742)",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf, a different printing of PL 64; PDF page = (column - 7)/2 at these columns; corners read on p364 (735/736), p365 (737), p366 (739/740), p367 (742); consulted at 735B, 735C, 736B, 737A, 737B, 738D, 740B, 740C, 741B",
+  "reads": [
+   {
+    "page": "p373",
+    "from": "0735B",
+    "to": "0736D",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "735 / 736",
+    "found": "Left column from 735B (CAPUT XIX head, 'Monstratis autem his') to the foot, and the whole right column 736A-736D including CAPUT XX ('Cum autem sit omnis demonstratio ... de universali et particulari. Ostendentes ... dicemus. Videbitur ... ut quoniam isosceles ... indignior utique erit universalis particulari. Et primum ... altera ratio est,'), collated word by word against chunks 0011-0012: agrees with the TEI except 735B 'secundum quod u' (italic u, 600 dpi; second printing and TEI 'a': E11, English follows a) and 736B 'demonstratio;' (semicolon, 600 dpi; TEI and second printing comma; punctuation only). 735C 'iis quae per sunt' and 736B 'cathegorica' printed. 735B 'in-rit' worn e. Bands on the TEI anchor lines except 736C (letter one line above the TEI anchor; filed as observation). The top of the left column (735A, chunk 0010) was read in stint 3. No foot notes, no Greek, no figures."
+   },
+   {
+    "page": "p374",
+    "from": "0737A",
+    "to": "0738D",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "737 / 738 (738 blotted; sequence)",
+    "found": "Whole page collated word by word against chunks 0012-0013 (737A 'si enim quod duobus rectis' to 738D '... praedicativas enim augmentata demonstratio-'): agrees with the TEI except 738D TEI 'hoe' where our scan is heavily inked (600 dpi, c/e not decidable) and the second printing prints 'hoc' (pending TEI patch). 737A 'cognoscensa' printed (sic, both printings); 737B 'augere' printed; 738B 'potentia.,' a stray point. CAPUT XXI head at 738C. Bands on the TEI anchor lines. No foot notes, no Greek, no figures."
+   },
+   {
+    "page": "p375",
+    "from": "0739A",
+    "to": "0740D",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "739 / 740 (740 blotted)",
+    "found": "Whole page collated word by word against chunks 0013-0014 (739A 'necesse est fieri plures' to 740D '... neque utique esset universale,'): agrees with the TEI. CAPUT XXII (739C), XXIII (740A), XXIV (740C) heads. 'in demonstrabilia veniant' (740B) and 'et de d praedicari' (740C) printed. One gutter letter D serves both columns and stands one line above the TEI's [0739D] and [0740D] (observation filed). No foot notes, no Greek, no figures."
+   },
+   {
+    "page": "p376",
+    "from": "0741A",
+    "to": "0742C",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "741 / 742 (both blotted; sequence and second printing p367 corner 742)",
+    "found": "Left column whole and right column to 742C 'ut numerus, magnitudo.' collated word by word against chunk 0014: agrees with the TEI. 741B 'demonstratorum' heavily inked on our scan (reads like 'demonstraterum'); second printing p367 'demonstratorum' clean; not a reading. Bands on the TEI anchor lines. Our work's range ends at 742C; CAPUT XXVI below it on the right column is chunk 0015 (not collated here). No foot notes, no Greek, no figures."
+   },
+   {
+    "page": "w2 p364",
+    "from": "0735B",
+    "to": "0736B",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "735 / 736",
+    "found": "Second printing, consulted at 735B-736B: 'secundum quod a' (our scan u); 'isoscelis' (our scan 'isosceli'; ours construes); 'iis quae per sunt' (as our scan); 'cathegorica' (as our scan); 'demonstratio,' comma (our scan semicolon)."
+   },
+   {
+    "page": "w2 p365",
+    "from": "0737A",
+    "to": "0738D",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "737 / -",
+    "found": "Second printing, consulted at 737A-738D: 'cognoscensa' (as our scan); 'omnimo' (our scan 'omnino'; ours construes); 'augere' (as our scan); 'et hoc accipere' clean (TEI 'hoe')."
+   },
+   {
+    "page": "w2 p366",
+    "from": "0739A",
+    "to": "0740C",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "739 / 740",
+    "found": "Second printing, consulted at 740B-C: 'in demonstrabilia veniant' and 'et de d praedicari' (as our scan)."
+   },
+   {
+    "page": "w2 p367",
+    "from": "0741A",
+    "to": "0742C",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "- / 742 (left margin clipped)",
+    "found": "Second printing, consulted at 741B: 'demonstratorum' clean."
+   }
+  ]
+ }
+}

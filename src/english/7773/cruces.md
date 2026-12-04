@@ -533,3 +533,173 @@ The double negations kept as printed are cruces 1, 3, 6, 9, 16, 17, 18, 27 and 3
 ### Clean sentences
 
 Every stamp in 0007–0010 not named in a crux above construed as printed without a choice worth recording.
+
+## Stint 4 (chunks 0011–0014)
+
+**Stint 4 (C4d, Opus, 2026-12-03).** Translated chunks **0011–0014** (cols 735B–742C, 3,323 Latin words, Lib. I capp. XIX–XXV). §0–§2
+and stints 2–3 are kept unchanged. Collated word by word at the plate on our scan pp. 373 (from 735B, CAPUT XIX; the top of its left
+column, 735A, is stint 3's), 374, 375 and 376 (to 742C *ut numerus, magnitudo.*; CAPUT XXVI below it is chunk 0015). Corners read first
+on every page: 735/736, 737/738 (738 blotted), 739/740 (740 blotted), 741/742 (both blotted). The blotted corners are fixed by the sequence
+and by the second printing's corners: p365 (737), p366 (739/740), p367 (742). Second printing (`pl064-w2`, page = (col − 7)/2, as §2)
+consulted at each site below: p364 (735/736), p365, p366, p367 (left margin clipped).
+
+**Apparatus fired in 0011–0014: 1 `[sic:]` · 0 `[var:]` · 0 `[d:]` · 0 `[cj:]` · 0 `[ed:]` · 0 `[nt:]` (no `[cn:]` exists).** One E11 site
+(735B), already construing in the TEI. One text patch pending (738D *hoe* → *hoc*) and three band-position observations (736C, 739D, 740D),
+all filed in `data/briefs/7773-PENDING-TEI-PATCHES.md`. No foot notes, no Greek type, no figures, and no paragraph break the TEI lacks on
+pp. 373–376.
+
+### Glossary additions (stint 4)
+
+| Latin | English | note |
+|---|---|---|
+| *monstrativus* | exhibitive | 738C–739B (*monstrativa … privativa*). After §0 *monstrare* "to exhibit"; kept apart from *demonstrativus* "demonstrative" |
+| *cathegoricus* | categorical | 736B, printed with *h* on both printings |
+| *potior; potius* | better | capp. XX–XXII |
+| *dignior; indignior* | worthier; unworthier | capp. XX–XXII |
+| *praestantior; praecipuus* | more excellent; more eminent | heads of capp. XX–XXI; 738B |
+| *certior; credibilior; appetibilior* | more certain; more credible; more desirable | 738A–D, 740A |
+| *eligendus* | to be chosen | 738A |
+| *honorabilis* | honourable | 741B |
+| *principalior* | more principal | 739B |
+| *intendere* | to attend | 736B *intendamus*; 740C *intendere autem est* "it is possible to attend" |
+| *incommodum* | the inconvenient | head of cap. XXII |
+| *fortuna; fortuitus* | fortune; fortuitous | cap. XXIV |
+| *frequenter; sicut frequenter* | frequently; as frequently | 740C–D, as 0006 |
+| *appositio; additio* | apposition; addition | 740A–B, kept apart |
+| *ordo* | order | 740B–C. Kept apart from *ordinatio* "ordering" and *coordinatio* "co-ordination" |
+| *augere; augmentare* | to increase | 737B, 738D–739A, as 0006 |
+| *derisio; insipiens* | derision; foolish | 742A–B |
+| *uncia; diesis* | ounce; diesis | 735D. *diesis* is the naturalized English music term and takes no italic, like *isosceles* |
+
+### Observed at the plate, no change
+
+- **735B *inerit*:** our scan p373 prints `in·rit` (a worn *e*). The TEI's word is what the type carries.
+- **735D *uncia*:** set *un* | *cia* across a line break with no visible hyphen (p373). A line break, not a reading.
+- **736B *Cum autem sit omnis demonstratio, alia quidem*:** our scan p373 sets a semicolon after *demonstratio* (600 dpi); the second
+  printing p364 and the TEI have a comma. Punctuation only, and the English is the same either way.
+- **738B *habemus potentia., ut*:** a stray point before the comma on our scan p374. The TEI comma is kept.
+- **741B *demonstratorum*:** heavily inked on our scan p376, where it reads like *demonstraterum*; the second printing p367 prints
+  *demonstratorum* clean. Not a reading; nothing fired.
+- **Printing differences where our scan (= TEI) construes, so nothing changes:** 735B *isosceli* (second printing p364 *isoscelis*); 737A
+  *omnino* (p365 *omnimo*).
+- **Bands:** 736C, 739D and 740D stand one line above the TEI's anchors. 739D and 740D share one gutter letter on p375. These are filed as
+  observations, and the English keeps the anchors where the Latin has them. 0012 ⟦p1⟧ ⟦s1⟧ [0736B], 0013 ⟦p1⟧ ⟦s1⟧ [0738C] and ⟦p3⟧
+  ⟦s1⟧ [0739C] stand alone after the chapter heads, as stint 3 records for 729A and 731C. The plate prints the band letter beside the head.
+
+### Cruces, chunks 0011–0014
+
+1. **0011 ⟦p1⟧ ⟦s1⟧ (735B) *ut isosceli, et scaleno, aequales duobus rectis habere*:** "angles" is supplied for *aequales*, as stint 1's
+   crux 16. The sentence's *quod non semper … inerit* is kept with its *quod* after the *si* clause: "it is manifest that, if …, that it
+   will not always be in them".
+2. **0011 ⟦p1⟧ ⟦s3⟧ (735B) *Sit enim b secundum quod a*: E11 site.** Our scan p373 prints an italic **u** here (*secundum quod u*), seen at
+   300 and 600 dpi. The second printing p364 prints *a*, and the TEI has *a*. The TEI already carries the reading that construes, so there
+   is no patch and no marker. The English follows *a*: "let *b* be that according to which *a* is in *c* and *d*". *medii infiniti …
+   inciderunt termini* is rendered "infinite terms would have fallen in as middles".
+3. **0011 ⟦p1⟧ ⟦s4⟧ (735C) *siquidem iis quae per sunt*:** both printings print *per sunt* (our scan p373; second printing p364), with no
+   *se*. Each word is a real word, so nothing is fired. The phrase is rendered as printed, "those which are per", and is not completed.
+   *non enim erat … descendere* is rendered "it was not possible … to descend" (§0 *est* + infinitive).
+4. **0011 ⟦p1⟧ ⟦s10⟧ (735D) *et sic semper eunti nunquam extra, erit propositio*:** the plate's comma is kept: "for one always going,
+   never outside, there will be the proposition". *densetur* is rendered "is thickened", as 0006.
+5. **0011 ⟦p1⟧ ⟦s13⟧ (736A) *ubi quidem quod oportet esse*:** the clause has no verb of its own. Rendered "where indeed what must be".
+6. **0011 ⟦p1⟧ ⟦s14⟧ (736A) *si indigeat quod in c, a nullo sit*:** the plate's comma is kept: "that in *c*, *a* be in none".
+7. **0011 ⟦p1⟧ ⟦s16⟧ (736A) *neque … neque … nequaquam extra ibit*:** all three negations are carried: "neither … nor … will by no means
+   go outside" (7a).
+8. **0012 ⟦p2⟧ ⟦s1⟧ (736B) *cathegorica*:** printed thus on both printings (p373, p364). It is a spelling, not a defect. Rendered
+   "categorical" (glossary above).
+9. **0012 ⟦p2⟧ ⟦s4⟧ (736B) *si enim … potior demonstratio est, haec enim virtus demonstrationis*:** the *si* clause has no apodosis as
+   printed, as stint 1's crux 12. It is not completed.
+10. **0012 ⟦p2⟧ ⟦s7⟧ (736C) *quoniam aliud, non quoniam ipsum … non quoniam isosceles, sed quoniam triangulus*:** *quoniam* is split by
+    sense. With *demonstrat* it is "that" ("that it is another, not that it is itself"). In the parenthetic pair it is "because" ("not
+    because isosceles, but because triangle").
+11. **0012 ⟦p3⟧ ⟦s1⟧ (736D) *si igitur universalis magis haec est, et de eo quidem quod est minus, universalis quam particularis*:** kept to
+    the plate's commas: "if, then, the universal is more this, and is about that indeed which is less, the universal than the particular".
+    *ut trianguli praeter quosdam* is rendered "as of triangle beyond certain ones".
+12. **0012 ⟦p3⟧ ⟦s2⟧ (737A) *minus cognovit quam cognoscensa*: `[sic: *cognoscensa*]`.** Both printings print *cognoscensa,* as one word.
+    Our scan p374 (left column, line 4) has normal spacing either side. The second printing p365 is a different setting, with the same word
+    at the same line end. The form occurs once in the 5,276 PL TEI files: here. It is not a hyphen or a line-break fusion. It is carried
+    untranslated under Pattern 7, as stint 2's *tem*, and is read as "one knowing" (*cognoscens*). *altera ratio* is rendered "the other
+    account" (§0 *ratio*). *triangulus in plus est* is rendered "triangle is in more".
+13. **0012 ⟦p3⟧ ⟦s2⟧ (737A) *non utique est triangulus inquantum isosceles, sed isosceles secundum quod triangulus hujusmodi habet tres
+    angulos*:** "so" is supplied for the bare *est*: "the triangle is not so inasmuch as isosceles, but the isosceles, according as
+    triangle, has three angles of this kind".
+14. **0012 ⟦p3⟧ ⟦s5⟧ (737B) *aut quale, aut ad aliquid, aut augere*:** *augere* is printed on both printings (our scan p374; second printing
+    p365). It is a real word, and it is not corrected toward the Greek (tier brief). Rendered "to increase". *si ergo, non demonstratio
+    causa est, sed audiens* keeps the plate's comma: "if, then: the demonstration is not the cause, but the hearer". *nec una necessitas*
+    is rendered "neither is there one necessity", which carries the *nec*.
+15. **0012 ⟦p3⟧ ⟦s7⟧–⟦s9⟧ (737C) *argentum*:** "silver". *quatenus reddat cui debuit* is rendered "so that he may render it to whom he
+    owed". *sicut quae est cujus causa* is rendered "as that which is the for-the-sake-of-which". *quatuor qui extra sunt* is rendered "the
+    four which are outside" (the external angles; nothing supplied).
+16. **0012 ⟦p3⟧ ⟦s11⟧ (737D) *quam quae sunt secundum partem demonstrabilia, ergo magis universalia*:** the plate's comma falls after
+    *demonstrabilia*. Rendered "than the things which are demonstrable according to part; therefore the universals more".
+17. **0012 ⟦p3⟧ ⟦s12⟧ (738A) *simul enim magis ad aliquid sunt*:** "for at once they are more towards something" (§0 *ad aliquid*).
+18. **0012 ⟦p4⟧ ⟦s3⟧ (738A) *Universale enim magis scire est eo quod est per medium demonstrare*:** "For to know the universal more is by
+    this, that it is to demonstrate through a middle", close to the words.
+19. **0012 ⟦p4⟧ ⟦s4⟧ (738B) *quare si per b magis est universalis*:** the clause has no apodosis of its own. Rendered "wherefore, if
+    through *b*, it is more universal".
+20. **0012 ⟦p4⟧ ⟦s5⟧ (738B) *quod isosceles duobus rectis potentia sit*:** "that the isosceles is to two right angles in potency". Nothing
+    is supplied.
+21. **0013 ⟦p2⟧ ⟦s1⟧ (738C) *monstrativa*:** "exhibitive" (glossary above), and likewise in ⟦s14⟧–⟦s16⟧. *sit enim haec demonstratio
+    dignior … aut ex minoribus* is rendered "for let this demonstration be worthier (the others being the same): either from fewer
+    questions …", keeping Migne's parenthesis.
+22. **0013 ⟦p2⟧ ⟦s3⟧ (738C) *si enim contingit similiter cognita esse mediae*:** the *si* clause has no apodosis as printed. The feminine
+    *mediae* (propositions) is rendered "the middle ones".
+23. **0013 ⟦p2⟧ ⟦s8⟧ (738D):** the *quoniam* clause has no main clause as printed. It is not completed.
+24. **0013 ⟦p2⟧ ⟦s9⟧ (738D) *praeter hoc oportet et hoe accipere*:** the TEI has *hoe*. Our scan p374 (right column, second line from the
+    foot) is heavily inked at this word. At 600 dpi the last letter cannot be told as *c* or *e*; the same inking fills the *o* of *quo-*
+    one line above. The second printing p365 prints *hoc*, clean. By E11 the English renders *hoc*, "this", and nothing is fired. The TEI
+    patch *hoe* → *hoc* is filed in `7773-PENDING-TEI-PATCHES.md`, because a later stint may not re-chunk.
+25. **0013 head (CAPUT XXII) *ad incommodum*:** "to the inconvenient" (glossary above). Kept apart from *ad impossibile* "to the
+    impossible" in the text.
+26. **0013 ⟦p4⟧ ⟦s1⟧ (739C) *Et ad impossibile ducente*:** an elliptical ablative of comparison, continuing cap. XXI's *dignior*. Rendered
+    "And than the one leading to the impossible", with nothing supplied.
+27. **0013 ⟦p4⟧ ⟦s6⟧ (739C–D) *utrum igitur quia a b non inest, an quia a c … quoniam non est, quod est impossibile, fit demonstratio*:**
+    the letter pairs are kept as printed, "whether, then, that *a b* [0739D] is not in, or that *a c*". *quod est impossibile* (no *ad*) is
+    rendered as printed: "which is impossible, demonstration comes about". The sense wanted is "the demonstration to the impossible"; that
+    is not supplied.
+28. **0013 ⟦p4⟧ ⟦s8⟧ (739D) *Non enim si contingit removeri aliquid, hoc conclusio est*:** "For it is not, if it happens that something is
+    removed, that this is the conclusion". Close to the words.
+29. **0013 ⟦p5⟧ ⟦s1⟧ (740A) *Certior autem est scientia, scientia et prior*:** the second *scientia* is the ablative of comparison: "a
+    knowledge is more certain than a knowledge, and prior". *extra eam quae est propter quid* is rendered "apart from that which is of the
+    wherefore".
+30. **0013 ⟦p5⟧ ⟦s3⟧ (740A–B) *ex appositione … dico autem ex additione … hoc autem ex appositione*:** the plate changes from *appositio* to
+    *additio* and back. The English keeps the two words apart: "apposition", "addition" (glossary above).
+31. **0013 ⟦p5⟧ ⟦s6⟧ (740B) *cum in demonstrabilia veniant*:** printed *demonstrabilia*, not *indemonstrabilia*, on both printings (our
+    scan p375; second printing p366). Rendered as printed: "when they come into the demonstrables".
+32. **0013 ⟦p5⟧ ⟦s7⟧ (740C) *verum igitur est et d de b, et de d praedicari*:** both printings (p375; p366) print *et de d* with no *a*. The
+    scheme is rendered as printed, "that *d* is predicated of *b*, and of *d*", and nothing is supplied. *ex eodem ordine* is rendered "from
+    the same order". *non tamen est neutrum de neutro dici mediorum* is rendered "yet it is not that neither of the middles is said of
+    neither", with every negation carried.
+33. **0013 ⟦p5⟧ ⟦s8⟧ (740C) *Necesse est enim idem e alicui utraque inesse*:** "For it is necessary that both be in something, the same
+    *e*". The word order is eased for *idem e*, and nothing is supplied.
+34. **0014 ⟦p1⟧ ⟦s2⟧–⟦s4⟧ (740C–D) *sicut frequenter*:** "as frequently", as 0006. *demonstratio alterius horum* is rendered "demonstration
+    is of one or other of these".
+35. **0014 ⟦p1⟧ ⟦s5⟧ (740D) *si enim est sensus talis hujus, et non hujus alicujus*:** "for if sense is of a such, and not of a this
+    something", close to the words. *sed* is rendered "yet".
+36. **0014 ⟦p1⟧ ⟦s9⟧ (741A) *objectam terram*:** "the earth set in the way". *defectus*, *deficeret* are rendered "eclipse", "was being
+    eclipsed", as stint 2's *lunae defectus*.
+37. **0014 ⟦p1⟧ ⟦s11⟧ (741B) *sed de primis alia ratio est*:** "another account" (§0 *ratio*).
+38. **0014 ⟦p1⟧ ⟦s12⟧ (741B) *aliud demonstratorum … nisi aliquis dicat sentire, scientiam habere per demonstrationem*:** "another of the
+    things demonstrated". The plate's comma is read as an apposition: "unless someone says that to sense is to have knowledge through
+    demonstration".
+39. **0014 ⟦p1⟧ ⟦s14⟧ (741B–C) *intelligere autem simul [0741C] est*:** *est* + infinitive (§0), with the anchor where the plate sets it:
+    "but to understand at once [0741C] is possible".
+40. **0014 ⟦p2⟧ ⟦s3⟧ (741C) *est enim falsa ad invicem, et contraria, et impossibilia simul esse*:** "for there are things false towards
+    one another, and contrary, and impossible to be at once".
+41. **0014 ⟦p2⟧ ⟦s4⟧ (741D) *Ex oppositis autem sic est*:** "And from opposites it is thus", close to the words. *hae … illa* are
+    rendered "these … those" (units … points).
+42. **0014 ⟦p2⟧ ⟦s7⟧ (742A) *propositiones autem assumpti termini, aut immissi termini sunt*:** construed as nominative plural: "the
+    propositions are terms taken on besides, or terms sent in" (stint 3's *assumere*, *immittere*).
+43. **0014 ⟦p2⟧ ⟦s12⟧ (742A–B) *At vero neque quod est ex omnibus demonstrare quodlibet, est quaerere*:** "But indeed neither, as to that
+    which is to demonstrate anything whatever from all things, is it possible to seek" (§0 *est* + infinitive).
+44. **0014 ⟦p2⟧ ⟦s15⟧ (742B) *tanquam erunt uniuscujusque scientiae altera*:** the neuter *altera* is rendered "as though those of each
+    science will be other". *proxima* is rendered "nearest", as 0013 ⟦p5⟧ ⟦s6⟧.
+
+### Polarity read (7a), chunks 0011–0014
+
+The negators were counted per stamp (Latin against English), by script, with *neutrum/neutro* and *nonne* counted. Every stamp matched;
+the matches were then read by eye. No negation was dropped or added. The double and triple negations kept as printed are cruces 7, 14
+(*nec … nihil … non … non*) and 32.
+
+### Clean sentences
+
+Every stamp in 0011–0014 not named in a crux above construed as printed without a choice worth recording.

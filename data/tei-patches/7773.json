@@ -14,6 +14,12 @@
    "replace": "isosceles insit, et quando",
    "why": "Digitization fault: TEI 'ipsit' (a non-word). Our scan p364 (300 dpi and 600 dpi on the word, heavy ink but no descender) prints 'isosceles insit, et quando', the same verb as 'remotis insit primum' two lines below; the second printing p355 prints 'isosceles insit' clean. Both printings agree against the TEI.",
    "work": "Interpretatio Posteriorum analyticorum (PL 64)"
+  },
+  {
+   "col": "0738D",
+   "find": "oportet et hoe accipere",
+   "replace": "oportet et hoc accipere",
+   "why": "TEI hoe; our scan p374 too heavily inked to tell c from e at 600 dpi; second printing p365 prints hoc clean (E11). Found by C4d; folded in by orchestrator 2026-12-03, chunk 0013 edited in place."
   }
  ]
 }
