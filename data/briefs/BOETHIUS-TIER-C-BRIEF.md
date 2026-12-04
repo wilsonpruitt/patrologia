@@ -50,3 +50,9 @@ E11 as in C1. Scratch `/private/tmp/claude-501/s/926854119007/scratchpad/c<N>-<s
 
 ## Estimate (A7 measured ≈105K per 1,000 words multi-stint, incl. blind read; up to ≈120K with figures)
 C1 0.75M · C2 ≈1.5M · C3 ≈1.9M · C4 ≈2.5M · C5 ≈2.6M · C6 ≈2.8M · C7 ≈3.0M → **≈ 15M for C1–C7** (range 14–17M).
+
+## Orchestrator rulings during the run
+- 2026-12-04 **Migne's inline square brackets** (an editor's *[forte …]* etc. inside the text): TRANSLATED, kept in square brackets, as
+  7773 does ("[perhaps: they are pronounced]"). 7781 carries them untranslated: reconcile 7781 to this rule before it ships.
+- 2026-12-04 **Line-break and column-break word divisions** with no hyphen (*in | aequimoda*): joined where only the one word construes
+  (7788 859B, 863B, 864A).
