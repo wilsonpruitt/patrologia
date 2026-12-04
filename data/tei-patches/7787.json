@@ -88,6 +88,42 @@
    "find": "negationem convertionem",
    "replace": "negationem conversionem",
    "why": "TEI typo: both printings conversionem (first printing conver-|sionem, 600 dpi) (C7c). Folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0787D",
+   "find": "in nominis\ntis faitione praediximus, quae quidem sese ad veritadiffinlsitatisve rationem",
+   "replace": "in nominis\ndiffinitione praediximus, quae quidem sese ad veritatis falsitatisve rationem",
+   "why": "E11: first printing p399 sets letters swapped between lines; second printing p389 diffinitione ... veritatis falsitatisve (C7d). Folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0794A",
+   "find": "particularium proprietalibus",
+   "replace": "particularium proprietatibus",
+   "why": "TEI typo; plate proprietatibus (C7d). Folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0794B",
+   "find": "praetreundum videtur.",
+   "replace": "praetereundum videtur.",
+   "why": "TEI typo; plate praetereundum (C7d). Folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0794C",
+   "find": "eloquentiae compositones,",
+   "replace": "eloquentiae compositiones,",
+   "why": "TEI typo; plate compositiones (C7d). Folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0796D",
+   "find": "quodammodo figaturae sunt",
+   "replace": "quodammodo ligaturae sunt",
+   "why": "TEI typo; plate ligaturae, 600 dpi (C7d). Folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0798B",
+   "find": "abundat et superesi",
+   "replace": "abundat et superest",
+   "why": "TEI typo; plate superest, 600 dpi; second printing p394 the same (C7d). Folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
   }
  ]
 }

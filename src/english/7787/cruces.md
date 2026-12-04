@@ -442,3 +442,131 @@ non potest*; ⟦s20⟧ *non fuerit, non potest*; ⟦s21⟧ *nunquam*; ⟦s23⟧ 
 - **Infinite names hyphenated throughout** ("not-man", "not-animal", "not-rational"), as the sibling works do: 0000 (11 × "not man") and
   0003 ⟦s73⟧ reconciled to the convention stint 3 adopted. Later stints follow it.
 - 787B *convertionem* → *conversionem* folded into the TEI.
+
+## Stint 4 (chunks 0007–0009, cols 787C–800A)
+
+Stint 4 (C7d, Opus, 2026-12-04). Chunks **0007** (787C–792A: s1–s40, the table *Simplices | Conversae de praedicato infinito* of
+789–791, 20 rows + head, then 791A–792A s1–s10), **0008** (the table *Simplices | Conversae de subjecto infinito.* of 791/792, 20 rows +
+head; 793A–794B s1–s10, the end of the *Introductio*; the heads *DE SYLLOGISMO CATEGORICO LIBRI DUO.* / *LIBER PRIMUS.*) and **0009**
+(793C–800A, s1–s122, the 794C asterisk note, figure f02) translated. Every column collated word by word at the plate on our scan,
+corners first: p399 = 787/788 (from 787C *Sed quanquam*, left foot, and 788C *In illis*, right foot under the table), p400 = 789/790,
+p401 = 791/792, p402 = 793/794, p403 = 795/796 (left corner blotted, *7?5*; right *796*), p404 = 797/798, p405 = 799/800 (to the
+figure at the head of 800A; 800B on is stint 5's). **Every table cell** read against the plate (the 789/791 table: 4 rows on p400 + 16
+on p401; the 791/792 table: 20 rows on p401): all agree with the TEI cell for cell, both heads included (*Conversae de praedicato
+infinito* with no stop, *Conversae de subjecto infinito.* with one). The *Introductio* ends at 794B *prætereundum videtur.* above a
+rule; the title *AN. MANL. SEV. BOETII / DE SYLLOGISMO CATEGORICO / LIBRI DUO. / LIBER PRIMUS.* is set full width across p402 and
+*Multa Græci* begins at 793C under it. Second printing read at the 787D garble (p389 = 787/788, corners 787 / 788) and at 798B
+(p394, right corner 798, left clipped). Plate reads: `data/briefs/7787-PLATE-READS-d.json`. **One foot note** (the 794C asterisk,
+p402, under the left column), no other note of any layer, no Greek beyond 793C προλεγόμενα and 795C περὶ Ἑρμηνείας (read, agree),
+figure f02 read at p405 (agrees with the tsv caption).
+
+**Apparatus fired in 0007–0009: 0 `[sic:]` · 0 `[var:]` · 0 `[d:]` · 0 `[cj:]` · 0 `[ed:]` · 1 `[nt:]` (opposite the 794C `[cn: *]`).**
+
+### Plate and printing sites (six PENDING TEI PATCHES, 4–9 in `data/briefs/7787-PENDING-TEI-PATCHES.md`)
+
+- **787D ⟦s5⟧ the garbled lines, E11, PENDING PATCH 4.** First printing (p399, 300 and 600 dpi): *in nominis | tis faitione
+  prædiximus, quæ quidem sese ad verita- | diffinlsitatisve rationem*: the groups *diffin* and *tis fa* have swapped lines (pied type);
+  the TEI copies it (it reads *faitione*, not stint 1's *faltione*). Second printing (p389): *in nominis | diffinitione prædiximus, quæ
+  quidem sese ad verita- | tis falsitatisve rationem*, clean. The English renders *in nominis diffinitione … ad veritatis falsitatisve
+  rationem* ("in the definition of the name … toward the reason of truth or falsity"); no marker. The second printing also reads
+  *propositionum contrario* where the first and the TEI have *econtrario*; both construe, nothing changes.
+- **Digitization faults, plate clean, PENDING PATCHES 5–9:** 794A *proprietalibus* → *proprietatibus* (p402); 794B *praetreundum* →
+  *praetereundum* (p402); 794C *compositones* → *compositiones* (p402); 796D *figaturae* → *ligaturae* (p403, 600 dpi: an *l*); 798B
+  *superesi* → *superest* (p404 at 600 dpi, final *t* heavily inked; second printing p394 *superest* clean). The English renders the plate.
+- 794A *quando quidem* (TEI, two words): the plate sets *quandoquidem*; the English is the same either way, no patch.
+- 794D/795A *ut si difinias* (TEI): the plate's *dif?-|nias* at the line end of 794D is blotted (600 dpi), *diffi-* or *difi-*
+  cannot be told. Not settled; no patch, no marker ("as if thou define").
+- Broken sorts on our plate where the TEI is right, nothing to do: 789B *termluis*, 790A *cert.e*, 797B *Peribermenias*, 798A
+  *Termin:*.
+- **Column marks repeated by the TEI (no patch: marks are not touched).** 0007 opens with a second `[0787C]` (the plate prints its
+  787C at *Affirmatio-|nem* in chunk 0006) and carries a second `[0788C]` before *In illis* (the plate's 788C is at *quoddam non animal*
+  in 0006); `[0788D]` stands where the plate prints the D. Table anchors `[0789]`, `[0791]` and the closing `[0791]` of 0007 ⟦s40⟧, the
+  `[0800A]` after 0009 ⟦s122⟧, and the bare `[0793]` stamp between the two heads of 0008 (⟦p23⟧ ⟦s1⟧, empty in the Latin and the English)
+  are the TEI's own. 0009 ⟦s85⟧ carries `[0798A]` before *Quos diffinimus*, where the plate begins 798 at *-nantur.*: carried as the
+  Latin carries it. All other marks fall where the plate prints the letter.
+
+### Translation cruces
+
+1. **0007 ⟦s1⟧ *de hac tantum proposuisse [0787D] sufficiat*** "to have proposed concerning this one only [0787D] may suffice": the
+   English keeps the mark before the verb.
+2. **0007 ⟦s5⟧** holds two sentences (*… habebatur. [0788C] In illis enim …*) under one stamp, as the Latin does.
+3. **0007 ⟦s8⟧ *Universalis namque affirmatio et particularis negatio … sibi ipsa convertitur*** (singular verb, two subjects):
+   "are converted to themselves".
+4. **0007 ⟦s10⟧ *quod verum [0789A] esse nullus ignorat*** "which no one is unaware [0789A] is true" (mark between *verum* and *esse*).
+5. **0007 ⟦s12⟧ *terminorum oppositionem conversa*** (accusative, no *per*): "converted by opposition of the terms".
+6. **0007 ⟦s22⟧ *quoniam omne quod animal non est, id homo est, hominem esse significat, quidquid animal non sit, quae proponit,
+   nullum esse non hominem, qui animal non sit*** (two clauses run together, the subject *quae proponit* at the end): rendered clause by
+   clause in the printed order.
+7. **0007 ⟦s30⟧ *ut lapis simul et animalis et hominis natura deficiat*** "as a stone falls short at once of the nature both of animal
+   and of man"; the question has no question mark on the plate (p400), none added.
+8. **0007 ⟦p23⟧ ⟦s6⟧ *communis affirmationes veritas obtinebit*** "a common truth will hold the affirmations".
+9. **0007 table** right column: *justus*, *grammaticus* as substantives "just one", "grammatical one" (stint 3's "grammatical one");
+   neuter *risibile* "risible thing" (0006 ⟦s22⟧); head *Conversae de praedicato infinito* "Converted, from an infinite predicate" (no
+   stop, as printed); 0008 head *Conversae de subjecto infinito.* "Converted, from an infinite subject." (stint 3's *Ex infinito
+   praedicato* "From an infinite predicate").
+10. **0008 ⟦s3⟧ *At in negationibus quidem universalia et majora praedicentur*** (no *si*; *universalia* where *universalibus* is
+    wanted beside *negationibus*, with *si*): plate p402 reads *universalia*. Rendered as printed, the subjunctive kept without a
+    conjunction: "But in the negations indeed universal and greater things be predicated, … falsity will inhere in both". Not read on
+    the second printing (no marker fired).
+11. **0008 ⟦s5⟧ *veritatem propositionibus falsitatemve distribuunt in commune participantibus falsitatem*** "distribute truth or
+    falsity to the propositions, falsity to those participating in common": as printed (p402); the clause wants "never falsity in
+    common", but the printed words are rendered.
+12. **0008 ⟦s3⟧, ⟦s5⟧ *ut animal hominem … ut justitia hominem*; *ut animal homine*** (accusative / ablative without a governing word):
+    "as animal man … as justice man"; "as animal than man".
+13. **0009 ⟦s2⟧ *summa tantum tangens designatione monstravit*** "touching only the chief points, he has shown by designation"
+    (*summa* taken as neuter plural object).
+14. **0009 ⟦s4⟧ *Si quid vero in his non videbitur*** (elliptical): "But if anything in these shall not seem so".
+15. **0009 ⟦s6⟧ the 794C sentence** (Migne's note: *Phrasis turbata, vel etiam manca videtur*). Rendered in the printed order with the
+    seam shown: "For we, as I think, have sufficed: those commentaries, from which we have brought forth these things, let them taste …".
+    The note: `[nt: *We .... will acquiesce.* The phrasing seems disordered, or even maimed.]`, opposite the `[cn: *]`, the lemma in
+    italics as Migne sets it.
+16. **0009 ⟦s7⟧ *ut forum nostrum nemo … inspiciat*** "that no one look into our forum": *forum* so printed (p402); literal.
+17. **0009 ⟦s12⟧ *genus est Omnis autem diffinitio*** no stop on the plate (p402) or in the TEI: "the genus of names Every definition",
+    kept run-on: "the genus of names But every definition is drawn from the genus as if thou define".
+18. **0009 ⟦s28⟧ *non homo [ leg. non-homo]*** → "not man [read: not-man]" (§1's planned rendering of Migne's bracket); every later
+    *non homo* in ⟦s28⟧ is the infinite name under discussion and takes the hyphen ("not-man") per the orchestrator's ruling after stint 3.
+19. **0009 ⟦s32⟧ *diei est*** "of day is" (as 0000 *Catonis est* "of Cato is"); ⟦s36⟧ *circo circum … circus* kept "circus".
+20. **0009 ⟦s42⟧ *non albet … Albet … quod enim non albet*** "is not white … is white … for what is not white" (cited verbs translated,
+    §1); *rubere, nigrescere, pallere* "be red, grow black, be pale". ⟦s43⟧ *Faciebat autem et facturus* "was making and about to make".
+21. **0009 ⟦s43⟧ *sed casus verborum [0796C] sunt*** "but cases of verbs [0796C]": the mark kept at the end of the clause.
+22. **0009 ⟦s48⟧ *ligaturae*** (plate; TEI *figaturae*) "ligatures"; *colligamenta* "bindings".
+23. **0009 ⟦s69⟧** holds *Optativa … [0797C] Vocativa …* under one stamp, as the Latin; *Vocativa* "Vocative" (0000's five species
+    have *invocativus* "invocative"; here the word is *vocativa*).
+24. **0009 ⟦s96⟧ *omnis homo risibile est*** (neuter, so printed p404): "every man is a risible thing".
+25. **0009 ⟦s103⟧ *in posteriore praedicatur ad animal animatum*** "in the posterior animate is predicated to animal".
+26. **0009 ⟦s105⟧ *omnis nix candida, et omnis margarita candida*** (no *est*): "every snow white, and every pearl white".
+27. **0009 ⟦s110⟧ *aut cum in una communis terminus praedicatur, in illa subjectus est*** "in one … in that": as printed (the sense is
+    "in the other").
+28. **0009 ⟦s113⟧ *vel affirmative vel negative, vel aliter, vel particulariter*** "or otherwise": the examples want *universaliter*
+    ("universally"); *aliter* so printed (p405). Literal.
+29. **0009 ⟦s119⟧ *nonnullorum*** "of some". ⟦s120⟧ *Ex his ergo quinque differentiis … sex conjunctiones*: as printed.
+30. **f02** (0009 ⟦p2⟧): the woodcut's labels in the tsv order, translated: *omnis homo iustus est* "every man is just", *Contraria*
+    "Contraries", *Subalternae* "Subalternates", *Cōtradictoria* "Contradictories", *Subcōtrariae* "Subcontraries" (§0); the word-breaks
+    inside the circles (*ho mo*) are not carried, as the English labels are whole words.
+
+### Polarity read (stint 4)
+
+Every negative in 0007 (s1–s40, the 20 rows, p23 s1–s10), 0008 (the 20 rows, p22 s1–s10) and 0009 (s1–s122) checked against the
+Latin and carried with its own sign: every *non* bound to a term "not-" (*non animal, non homo, non lapis, non risibile, non justus,
+non grammaticus*), every *non est* "is not". 0007: ⟦s4⟧ *non animal non hominem*; ⟦s5⟧ *non animal … non homo*, *non tenebant*; ⟦s8⟧
+*non est … fida*; ⟦s9⟧ *non animal non homo*; ⟦s10⟧ *non est homo … non est … nullus ignorat*; ⟦s11⟧ *non animal non lapis*; ⟦s12⟧
+*non fuerit … non est … non sit … non est dubium*; ⟦s14⟧ *non est*, *non animal non homo non est*; ⟦s15⟧ *non sit*; ⟦s16⟧ *non esse non
+hominem*; ⟦s17⟧ *non est … non deerit … non animal non lapidem non esse*; ⟦s18⟧ *non sit … non esse non lapidem … non est dubium*;
+⟦s19⟧ *non … neque*; ⟦s21⟧ *nullum … nullum non animal non homo*; ⟦s22⟧ *non est … non sit … nullum … non hominem … non sit* (crux 6);
+⟦s23⟧ *non pervenit*; ⟦s24⟧ *nullus … non vera … nullus non lapis non homo*; ⟦s25⟧ *non fuerit … non sit … nullum … non hominem … non
+est … non sint*; ⟦s26⟧ *nec … non habere*; ⟦s28⟧ *non ad*; ⟦s29⟧ *non animal non homo … non discrepat*; ⟦s30⟧ *non sit, ne … quidem*;
+⟦s31⟧ *non tendit*; ⟦s32⟧ *non erit … non lapis non homo*; ⟦s33⟧ *non sit, ne … quidem … neque … neque*; ⟦s34⟧ *non teneant*; ⟦s35⟧
+*minime*; ⟦s39⟧–⟦s40⟧ none beyond *negationem*. p23: ⟦s1⟧ *non possunt*; ⟦s2⟧ *nunquam*; ⟦s5⟧ *Nunquam*; ⟦s7⟧ *nunquam*; ⟦s8⟧ *non
+possunt*; ⟦s9⟧ *non evenit*. 0008: ⟦s1⟧ *nunquam … nullo modo*; ⟦s2⟧ *non poterit*; ⟦s3⟧ *nequeant*; ⟦s4⟧ *non possint*; ⟦s5⟧
+*nunquam*; ⟦s7⟧ *nequeant*; ⟦s10⟧ *nihil*. 0009: ⟦s3⟧ *ne … nunquam … neve*; ⟦s4⟧ *non videbitur, ne*; ⟦s7⟧ *nemo non*; ⟦s8⟧ *ne …
+nihil … ne*; ⟦s9⟧ *Non … sed*; ⟦s12⟧ *nulla*; ⟦s13⟧ *nihil*; ⟦s15⟧ *nullum*; ⟦s17⟧ *non sunt … non sunt*; ⟦s19⟧ *nulla … minime*;
+⟦s20⟧ *nulla … neque … neque … neque*; ⟦s21⟧ *Neque*; ⟦s22⟧ *non significat*; ⟦s24⟧ *non erit*; ⟦s25⟧ *non naturaliter*; ⟦s28⟧ *non
+homo* (crux 18), *non potest* ×3, *neque … neque*, *non continetur*, *non fuerit*, *nihil*, *non erunt*; ⟦s31⟧ *neque … neque*; ⟦s32⟧
+*nihil … non sit*; ⟦s33⟧ *nihil … neque … neque*; ⟦s38⟧ *non nominis*; ⟦s39⟧ *nihil* ×2; ⟦s40⟧ *nulla*; ⟦s42⟧ *nulla*, *nihil*, *non
+albet* ×3, *non junctum … non significat*, *nihil definitum*; ⟦s43⟧ *non verba*; ⟦s44⟧ *non significativis*; ⟦s46⟧ *nisi*; ⟦s47⟧
+*nesciatur*; ⟦s48⟧ *non partes* ×3, *non etiam*; ⟦s50⟧ *non flectitur, nihil*; ⟦s51⟧ *Non*; ⟦s52⟧ *non possunt*; ⟦s53⟧ *non ut*;
+⟦s59⟧ *ne … non sunt*; ⟦s60⟧ *nihil*; ⟦s64⟧ *non significet*; ⟦s70⟧ *nulla neque … neque*; ⟦s77⟧ *non est*; ⟦s79⟧ *non esse*; ⟦s80⟧,
+⟦s82⟧ *non simplices*; ⟦s84⟧ *nullus*, *non est*, *neque … aut … neque*, *non est*; ⟦s89⟧ *non est, non magis* ×2, *nullus*; ⟦s92⟧
+*nunquam*; ⟦s95⟧ *Non*; ⟦s96⟧ *nequit*; ⟦s99⟧ *in nullo*; ⟦s113⟧ *nulla*, *non est*; ⟦s118⟧ *non sit*; ⟦s119⟧ *nullorum vel
+nonnullorum*; ⟦s120⟧ *nullus*, *non est* ×2; ⟦s121⟧ *nullus*; ⟦s122⟧ *non est*. No site in 0007–0009 where the printed sign looks
+other than the author's; the role and case sites (0008 ⟦s3⟧, ⟦s5⟧; 0009 ⟦s110⟧, ⟦s113⟧) are listed above.

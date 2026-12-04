@@ -1,0 +1,108 @@
+{
+ "_note": "Stint-scoped plate-read record, C7d (stint 4) for 7787, 2026-12-04: chunks 0007 (787C-792A, the 789-791 table), 0008 (the 791/792 table, 793A-794B, the heads) and 0009 (793C-800A, the 794C asterisk note, figure f02). MERGE INTO data/plate-reads.json under works.7787. Corners read FIRST on every page. 'full' = collated word by word (and every table cell) against the TEI for the range named; 'sites' = read only at the sites named. Every page also read for notes of every layer: one note (794C asterisk, p402). Markers fired: 0 [sic:], 0 [var:], 0 [cj:]; 1 [nt:] opposite the [cn: *]. Six pending TEI patches (4-9).",
+ "7787": {
+  "series": "pl",
+  "volume": 64,
+  "reads": [
+   {
+    "page": "p399",
+    "copy": "our scan (first printing)",
+    "from": "0787C",
+    "to": "0788D",
+    "depth": "full",
+    "corners_read": "787 / 788",
+    "found": "Stint-4 range only: 787C 'Sed quanquam' (left foot, under the 787 table) to 787D 'habebatur.' and 788C 'In illis' (right foot, under the table) to 788D 'quod verum' word by word: agrees with the TEI except the garbled lines of 787D, 'in nominis | tis faitione prædiximus ... verita- | diffinlsitatisve rationem' (pied type; read at 600 dpi), the TEI copying it: E11, pending TEI patch 4, read on the second printing p389. No note, no figure.",
+    "date": "2026-12-04",
+    "corners_checked": true
+   },
+   {
+    "page": "p389",
+    "copy": "second printing (patrologiaecurs12unkngoog)",
+    "from": "0787",
+    "to": "0788",
+    "depth": "sites",
+    "corners_read": "787 / 788",
+    "found": "Read at 787D: 'in nominis | diffinitione prædiximus, quæ quidem sese ad verita- | tis falsitatisve rationem' clean (E11, pending patch 4); 'propositionum contrario' (first printing 'econtrario'). The page's other text in our range seen in passing; nothing else turns on it.",
+    "date": "2026-12-04",
+    "corners_checked": true
+   },
+   {
+    "page": "p400",
+    "copy": "our scan (first printing)",
+    "from": "0789A",
+    "to": "0790D",
+    "depth": "full",
+    "corners_read": "789 / 790",
+    "found": "789A 'esse nullus ignorat' to 790D 'conferantur.' word by word: agrees with the TEI ('termluis' 789B and 'cert.e' 790A broken sorts on the plate, TEI clean). Table at the foot: 'Simplices.' | 'Conversae de prædicato infinito' (no stop) and 4 rows (animal) cell for cell: agree. No note, no figure.",
+    "date": "2026-12-04",
+    "corners_checked": true
+   },
+   {
+    "page": "p401",
+    "copy": "our scan (first printing)",
+    "from": "0791",
+    "to": "0792A",
+    "depth": "full",
+    "corners_read": "791 / 792",
+    "found": "Table continued at the head, 16 rows (justus / grammaticus / lapis / risibilis) cell for cell: agree. 791A 'Harum igitur' to 792A 'contraria fronte constituat.' word by word: agrees. Table 'Simplices.' | 'Conversae de subjecto infinito.' and 20 rows (animal / risibilis / lapis / justus / grammaticus) cell for cell: agree. No note.",
+    "date": "2026-12-04",
+    "corners_checked": true
+   },
+   {
+    "page": "p402",
+    "copy": "our scan (first printing)",
+    "from": "0793A",
+    "to": "0794D",
+    "depth": "full",
+    "corners_read": "793 / 794",
+    "found": "793A 'Superius igitur' to 794B 'prætereundum videtur.' (end of the Introductio), the full-width title 'AN. MANL. SEV. BOETII / DE SYLLOGISMO CATEGORICO / LIBRI DUO. / LIBER PRIMUS.', 793C 'Multa Græci' to 794D 'ut si dif?-' word by word: agrees with the TEI except three digitization faults, plate clean: 794A 'proprietatibus' (TEI proprietalibus), 794B 'prætereundum' (TEI praetreundum), 794C 'compositiones' (TEI compositones): pending patches 5-7. 'quandoquidem' one word (TEI 'quando quidem'). 794D 'dif?-|nias' blotted at 600 dpi (TEI 'difinias'), unsettled. Greek 'προλεγόμενα' agrees. FOOT NOTE (asterisk layer) under the left column: '*Nos.... acquiescent. Phrasis turbata, vel etiam manca videtur.', key after 'acquiescent;' (794C): agrees with the [cn: *] in chunk 0009; English [nt:] set opposite.",
+    "date": "2026-12-04",
+    "corners_checked": true
+   },
+   {
+    "page": "p403",
+    "copy": "our scan (first printing)",
+    "from": "0795A",
+    "to": "0796D",
+    "depth": "full",
+    "corners_read": "7?5 (blotted) / 796",
+    "found": "795A 'nias hominem' to 796D 'quae flecti' word by word: agrees with the TEI except 796D 'ligaturæ' (TEI figaturae; read at 600 dpi, an l): pending patch 8. Greek 'περὶ Ἑρμηνείας' agrees; '[leg. non-homo]' printed in brackets as the TEI. No note.",
+    "date": "2026-12-04",
+    "corners_checked": true
+   },
+   {
+    "page": "p404",
+    "copy": "our scan (first printing)",
+    "from": "0797A",
+    "to": "0798D",
+    "depth": "full",
+    "corners_read": "797 / 798",
+    "found": "797A 'non possunt' to 798D 'aut cum in utrisque' word by word: agrees with the TEI except 798B 'superest' (TEI superesi; 600 dpi, final t heavily inked; second printing p394 clean): pending patch 9. 'Peribermenias' 797B and 'Termin:' 798A broken sorts, TEI clean. 'Idonior' 798B so printed. No note.",
+    "date": "2026-12-04",
+    "corners_checked": true
+   },
+   {
+    "page": "p394",
+    "copy": "second printing (patrologiaecurs12unkngoog)",
+    "from": "0797",
+    "to": "0798",
+    "depth": "sites",
+    "corners_read": "clipped / 798",
+    "found": "Read at 798B: 'aut abundat et superest' clean (pending patch 9).",
+    "date": "2026-12-04",
+    "corners_checked": true
+   },
+   {
+    "page": "p405",
+    "copy": "our scan (first printing)",
+    "from": "0799A",
+    "to": "0800A",
+    "depth": "full",
+    "corners_read": "799 / 800",
+    "found": "799A 'subjectus est' to 799D 'quod demonstrat sequens descriptio.' word by word: agrees with the TEI ('vel aliter' 799A so printed). Figure f02 (woodcut square, head of 800A, right column): labels agree with the tsv caption. 800B 'In superiori' onward is stint 5's (not collated here). No note.",
+    "date": "2026-12-04",
+    "corners_checked": true
+   }
+  ]
+ }
+}
