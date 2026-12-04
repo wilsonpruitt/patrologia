@@ -1722,16 +1722,28 @@
    "result": "Checked zero on every layer (foot matter = signatures on p362, p378 only). Migne's inline brackets 717C [inest enim], 721D [F. quoad], 722A [an. quaedam?] are in the TEI. No Greek type, no figures. Plate paragraphs = the TEI's. p386 shared with 7787 (C7 begins 761C below a double rule)."
   },
   {
-     "idno": "7788",
+   "idno": "7788",
+   "series": "pl",
+   "volume": 64,
+   "tier": 3,
+   "coverage": "full",
+   "notes_recovered": 0,
+   "notes_placed": 0,
+   "columns": "831B-876C (whole work)",
+   "method": "Every plate page read, 2026-12-03, by the C5a stint, corners first. Our scan raw/scans/pl064/pl064.pdf is incomplete and out of order here: p421 = 831/832, p422 = 833/834, p423 = 839/840, p424-p432 = 841-858, p433 = 859/860, p434 = 861/862, re-photographs p435-p437, p438 = 865/866, p439-p444 = 847-857; it LACKS 835-838, 863-864, 867-878. Those read on the third copy raw/scans/pl064-w3/pl64-w3.pdf (first printing, page = (col + 13)/2). Second printing raw/scans/pl064-w2 page = (col - 9)/2 for site checks.",
+   "result": "Checked zero on every layer (numbered, asterisk, letter). No figures (letter schemes and set-off lists are text). One Greek phrase (841C) = TEI. Plate paragraphs = the TEI's (three indented openings; the rest are lists)."
+  },
+  {
+     "idno": "7789",
      "series": "pl",
      "volume": 64,
      "tier": 3,
      "coverage": "full",
      "notes_recovered": 0,
      "notes_placed": 0,
-     "columns": "831B-876C (whole work)",
-     "method": "Every plate page read, 2026-12-03, by the C5a stint, corners first. Our scan raw/scans/pl064/pl064.pdf is incomplete and out of order here: p421 = 831/832, p422 = 833/834, p423 = 839/840, p424-p432 = 841-858, p433 = 859/860, p434 = 861/862, re-photographs p435-p437, p438 = 865/866, p439-p444 = 847-857; it LACKS 835-838, 863-864, 867-878. Those read on the third copy raw/scans/pl064-w3/pl64-w3.pdf (first printing, page = (col + 13)/2). Second printing raw/scans/pl064-w2 page = (col - 9)/2 for site checks.",
-     "result": "Checked zero on every layer (numbered, asterisk, letter). No figures (letter schemes and set-off lists are text). One Greek phrase (841C) = TEI. Plate paragraphs = the TEI's (three indented openings; the rest are lists)."
+     "columns": "9A-70D (whole work)",
+     "method": "Every plate page read, 2026-12-03, by the C6a stint, corners first on every page. Our scan raw/scans/pl064/pl064.pdf: p9 = 9/10, p10-p18 page = (col + 9)/2, LEAF FOR COLS 29/30 MISSING (read on second printing w2 p19 and third copy w3 p21), p19-p38 page = (col + 7)/2. Second printing raw/scans/pl064-w2 page = (col + 9)/2 throughout.",
+     "result": "Checked zero on every layer (numbered, asterisk, letter). Two figures (f01 Porphyry's tree p24; f02 the arcs of the ten differences p35) in data/plate-figures/7789. Speaker turns run on inside paragraphs on the plate. One paragraph break patched (49C)."
   },
   {
    "idno": "7782",

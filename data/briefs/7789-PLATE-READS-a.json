@@ -1,0 +1,332 @@
+{
+ "_note": "Stint-scoped plate-read record, C6a (stint 1) for 7789 (Dialogi in Porphyrium, PL 64.9A-70D), 2026-12-03. MERGE INTO data/plate-reads.json under works.7789 (later stints write -b, -c ...). Corners read FIRST on every page. Our scan LACKS the leaf for cols 29/30 (read on the second printing and the third copy). Map: p9-p18 (col+9)/2; p19-p38 (col+7)/2. Every page of the work read for paragraphs, notes (all layers), Greek and figures: a CHECKED ZERO for notes; two figures; one paragraph break patched.",
+ "7789": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf: p9 = cols 9/10 ... p18 = 27/28 ((col+9)/2); leaf for 29/30 missing; p19 = 31/32 ... p38 = 69/70 ((col+7)/2). Corners read on every page.",
+  "third_copy": "raw/scans/pl064-w3/pl64-w3.pdf (first printing): p21 = 29/30 ((col+13)/2 here), used for the missing leaf.",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing, different setting): (col+9)/2 throughout this range (p9 = 9/10, p10 = 11/12, p19 = 29/30, p25 = 41/42, p36 = 63/64).",
+  "reads": [
+   {
+    "page": "p1-p8",
+    "from": "",
+    "to": "",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "front matter, no column numbers",
+    "found": "p1 Google notice; p6 Migne's title page (PATROLOGIAE TOMUS LXIV, BOETII TOMUS POSTERIOR, Paris 1847); p7 library shelf-mark leaf; p8 ELENCHUS OPERUM + printer's imprint. No Migne preface: nothing precedes 9A but the title page and contents."
+   },
+   {
+    "page": "p9",
+    "from": "0009",
+    "to": "0010",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "9 / 10 (unnumbered; read from the title block and p10)",
+    "found": "Title block AN. MANL. SEV. BOETII / IN PORPHYRIUM DIALOGI / A VICTORINO TRANSLATI. / DIALOGUS PRIMUS.; corners unnumbered (foot: PATROL. LXIV., signature 1). Collated word by word. 9C 'Quarum' (first printing) vs 'Quartum' (second printing p9) -> E11 patch. Greek 9B-C = TEI. Paragraphs = TEI; no notes."
+   },
+   {
+    "page": "p10",
+    "from": "0011",
+    "to": "0012",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "11 / 12",
+    "found": "Collated. 11D 'me-|rito' with broken type (TEI 'interito') and 12D 'dixeri ,' (dropped sort) -> E11 patches against second printing p10. Greek 11A-12B = TEI. Reader's handwritten brackets/arrows in the margin (not print). Paragraphs = TEI; no notes."
+   },
+   {
+    "page": "p11",
+    "from": "0013",
+    "to": "0014",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "13 / 14",
+    "found": "Collated. 13C prints 'syllogismi' (TEI 'syllogisimi') -> patch. Greek 13C-14A = TEI. Paragraphs = TEI; no notes."
+   },
+   {
+    "page": "p12",
+    "from": "0015",
+    "to": "0016",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "15 / 16",
+    "found": "Collated (15B lemma 'Cum sit necessarium Menanti' italic, own paragraph; 15B-22B 'Tunc ego: Praediximus' one printed paragraph of ~2,954 words). Greek 15C = TEI. No notes."
+   },
+   {
+    "page": "p13",
+    "from": "0017",
+    "to": "0018",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "17 / 18",
+    "found": "Collated. Paragraph runs on (= TEI). Greek 19B = TEI. No notes."
+   },
+   {
+    "page": "p14",
+    "from": "0019",
+    "to": "0020",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "19 / 20",
+    "found": "Paragraph runs on (= TEI). No notes. Reader's marginalia (handwritten), not print."
+   },
+   {
+    "page": "p15",
+    "from": "0021",
+    "to": "0022",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "21 / 22",
+    "found": "22B head DE GENERE. (= TEI head). Paragraphs = TEI. No notes."
+   },
+   {
+    "page": "p16",
+    "from": "0023",
+    "to": "0024",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "23 / 24",
+    "found": "Greek σχήματα, εἴδη (23C) = TEI, checked in crops on both printings (second printing p16). Paragraphs = TEI. No notes."
+   },
+   {
+    "page": "p17",
+    "from": "0025",
+    "to": "0026",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "25 / 26",
+    "found": "Paragraphs = TEI (25C lemma + 'Quod dicit toties'). Greek 24C = TEI. No notes."
+   },
+   {
+    "page": "p18",
+    "from": "0027",
+    "to": "0028",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "27 / [28, corner damaged]",
+    "found": "Right corner damaged. Greek ὑπογραφοὺς λόγους (27B, worn) consistent with TEI. Paragraphs = TEI. No notes."
+   },
+   {
+    "page": "w2 p19 + w3 p21",
+    "from": "0029",
+    "to": "0030",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "29 / 30 on both",
+    "found": "THE LEAF FOR COLS 29/30 IS MISSING FROM OUR SCAN (p18 = 27/28, p19 = 31/32). Read on the second printing (raw/scans/pl064-w2 p19) and the third copy (raw/scans/pl064-w3/pl64-w3.pdf p21, first printing, (col+13)/2 here). No paragraph break, no notes, no figure; Greek ἄτομον (29C) = TEI."
+   },
+   {
+    "page": "p19",
+    "from": "0031",
+    "to": "0032",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "31 / 32",
+    "found": "Map shifts: from here PDF page = (col + 7)/2. Paragraphs = TEI (31C lemma + commentary). No notes."
+   },
+   {
+    "page": "p20",
+    "from": "0033",
+    "to": "0034",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "33 / 34",
+    "found": "Paragraphs = TEI (32C-33A lemmas; TEI pb 0033A at the lemma is right). No notes."
+   },
+   {
+    "page": "p21",
+    "from": "0035",
+    "to": "0036",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "35 / 36",
+    "found": "Paragraphs = TEI. No notes."
+   },
+   {
+    "page": "p22",
+    "from": "0037",
+    "to": "0038",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "37 / 38",
+    "found": "37B head DE SPECIE. (= TEI). Paragraphs = TEI. No notes."
+   },
+   {
+    "page": "p23",
+    "from": "0039",
+    "to": "0040",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "39 / 40",
+    "found": "Paragraphs = TEI. Last line full: the paragraph 39D-43D runs on over the page into the tree. No notes."
+   },
+   {
+    "page": "p24",
+    "from": "0041",
+    "to": "0042",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "41 / 42",
+    "found": "FIGURE f01 Porphyry's tree (woodcut, full width, top half, above 41A/42A), mid-paragraph; read at 400 dpi on both printings (second printing p25). Paragraphs = TEI. No notes."
+   },
+   {
+    "page": "p25",
+    "from": "0043",
+    "to": "0044",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "43 / 44",
+    "found": "Paragraphs = TEI (43D lemma + commentary). No notes."
+   },
+   {
+    "page": "p26",
+    "from": "0045",
+    "to": "0046",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "45 / 46",
+    "found": "Paragraphs = TEI (44D). No notes."
+   },
+   {
+    "page": "p27",
+    "from": "0047",
+    "to": "0048",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "47 / 48",
+    "found": "Dialogus I ends top half; rule; DIALOGUS SECUNDUS. / DE DIFFERENTIA. The TEI's 0047B/0048B at the head of the lower half are unprinted band marks (known false-positive class); no action. Paragraphs = TEI. No notes."
+   },
+   {
+    "page": "p28",
+    "from": "0049",
+    "to": "0050",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "49 / 50",
+    "found": "PARAGRAPH BREAK at 49C the TEI runs on: italic lemma 'Repetenti nunc ... alias inseparabiles,' ends on a short line; 'Hoc est quod hic nunc divisio' starts a new line -> patch. No notes."
+   },
+   {
+    "page": "p29",
+    "from": "0051",
+    "to": "0052",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "51 / 52",
+    "found": "Paragraphs = TEI. Greek ἐνέργειαν (52B) = TEI (crop). No notes."
+   },
+   {
+    "page": "p30",
+    "from": "0053",
+    "to": "0054",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "53 / 54",
+    "found": "Greek ἄλογον, ἀνάλογον (53B-C) = TEI. 54D head DE PROPRIO. Paragraphs = TEI. No notes."
+   },
+   {
+    "page": "p31",
+    "from": "0055",
+    "to": "0056",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "55 / 56",
+    "found": "55C head DE ACCIDENTI. Paragraphs = TEI. No notes."
+   },
+   {
+    "page": "p32",
+    "from": "0057",
+    "to": "0058",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "57 / 58",
+    "found": "56D small-caps subhead DE COMMUNIBUS GENERIS, DIFFERENTIAE, SPECIEI, PROPRII, ACCIDENTIS (TEI <p><emph>). Paragraphs = TEI. No notes."
+   },
+   {
+    "page": "p33",
+    "from": "0059",
+    "to": "0060",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "59 / 60",
+    "found": "Small-caps subheads DE COMMUNIBUS GENERIS ET SPECIEI. / DE PROPRIIS GENERIS ET SPECIEI. (= TEI emph paragraphs). Paragraphs = TEI. No notes."
+   },
+   {
+    "page": "p34",
+    "from": "0061",
+    "to": "0062",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "61 / 62",
+    "found": "Subheads DE COMMUNIBUS GENERIS ET PROPRII. / DE PROPRIIS GENERIS ET PROPRII.; lemmas 61B, 61D. Paragraphs = TEI. No notes, no Greek."
+   },
+   {
+    "page": "p35",
+    "from": "0063",
+    "to": "0064",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "63 / 64",
+    "found": "Subheads DE COMMUNIBUS GENERIS ET ACCIDENTIS. / QUID INTER GENUS ET ACCIDENS. FIGURE f02 (the ten differences, arcs numbered 1-4) in col. 64 between C and D, mid-sentence; read at 400 dpi, second printing p36. Paragraphs = TEI. No notes."
+   },
+   {
+    "page": "p36",
+    "from": "0065",
+    "to": "0066",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "65 / 66 (left corner worn)",
+    "found": "Subheads DE COMMUNIBUS/PROPRIIS DIFFERENTIAE ET SPECIEI, ... ET PROPRII, DE PROPRIIS EORUMDEM. Paragraphs = TEI. No notes."
+   },
+   {
+    "page": "p37",
+    "from": "0067",
+    "to": "0068",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "67 / 68",
+    "found": "Subheads ...DIFFERENTIAE ET ACCIDENTIS, DE PROPRIIS EORUMDEM (x2), DE COMMUNIBUS SPECIEI ET PROPRII, ... SPECIEI ET ACCIDENTIS; lemmas 67C (x2). Paragraphs = TEI. No notes."
+   },
+   {
+    "page": "p38",
+    "from": "0069",
+    "to": "0070",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "69 / 70",
+    "found": "Running head misprinted IN PORPHYRIUM DIOLOGUS II. Subheads DE PROPRIIS EORUM (x2), DE COMMUNIBUS PROPRII ET ACCIDENTIS. Work ends at 70D (...consideratione tractabitur.) above a closing rule; nothing else on the page. Paragraphs = TEI. No notes."
+   }
+  ]
+ }
+}

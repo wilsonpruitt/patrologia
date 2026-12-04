@@ -1,0 +1,40 @@
+{
+ "note": "Boethius, Dialogi in Porphyrium (In Isagogen ed. prima), PL 64.9A-70D. Stint C6a, 2026-12-03: plate collation pp. 9-38 of raw/scans/pl064/pl064.pdf (cols 29/30 from the second printing and the third copy: the leaf is missing from our scan), with raw/scans/pl064-w2 as second printing.",
+ "patches": [
+  {
+   "col": "0009C",
+   "find": "Quarum si ejus cujus esse opus dicitur,",
+   "replace": "Quartum si ejus cujus esse opus dicitur,",
+   "why": "E11: TEI 'Quarum' does not construe (the fourth of the six things Boethius lists: intentio, utilitas, ordo, quartum …). It follows the FIRST printing, which prints 'Quarum' at 9C (our scan raw/scans/pl064/pl064.pdf p9). The SECOND printing (raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf p9, 300 dpi) prints 'Quartum'. Patched toward the construing printing; no marker.",
+   "work": "Dialogi in Porphyrium (PL 64)"
+  },
+  {
+   "col": "0011D",
+   "find": "intelligibilium substantia, interito\nin medio collocata est,",
+   "replace": "intelligibilium substantia, merito\nin medio collocata est,",
+   "why": "E11/digitization: TEI 'interito' is a non-word. The FIRST printing (our scan p10, col. 11D) sets 'me-|rito' over a line break with broken type at the m (reads 'n e-|rito' on the 1-bit scan); the SECOND printing (w2 p10) prints 'me-|rito' clean. Patched to 'merito'; no marker.",
+   "work": "Dialogi in Porphyrium (PL 64)"
+  },
+  {
+   "col": "0012D",
+   "find": "illud dixeri, speciem facis.",
+   "replace": "illud dixeris, speciem facis.",
+   "why": "E11: TEI 'dixeri' does not construe (parallel to 'genus dixeris' in the line above). It follows the FIRST printing, which prints 'dixeri ,' with a dropped sort at 12D (our scan p10). The SECOND printing (w2 p10) prints 'dixeris'. Patched toward the construing printing; no marker.",
+   "work": "Dialogi in Porphyrium (PL 64)"
+  },
+  {
+   "col": "0013C",
+   "find": "uno syllogisimi ordine",
+   "replace": "uno syllogismi ordine",
+   "why": "Digitization: TEI 'syllogisimi' is a non-word; the FIRST printing (our scan p11, col. 13C) prints 'syllogismi'. Patched to the plate; no marker.",
+   "work": "Dialogi in Porphyrium (PL 64)"
+  },
+  {
+   "col": "0049C",
+   "find": "alias esse separabiles, alias inseparabiles,</hi> Hoc est quod hic nunc divisio",
+   "replace": "alias esse separabiles, alias inseparabiles,</hi></p>\n<p>Hoc est quod hic nunc divisio",
+   "why": "paragraph break the plate sets at col. 49C, p. 28 (the italic lemma ends on a short line and 'Hoc est quod hic nunc divisio' begins a new line); the TEI runs it on",
+   "work": "Dialogi in Porphyrium (PL 64)"
+  }
+ ]
+}
