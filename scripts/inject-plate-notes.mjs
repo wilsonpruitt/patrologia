@@ -60,12 +60,12 @@ if (!fs.existsSync(latDir)) { console.error(`no Latin chunks for ${idno} — chu
 // ⚑ And unlike either other layer, OUR TEI CARRIES THE ANCHOR: Corpus Corporum keeps the
 // raised letter (`col. 13 ª`, `« pectus ª »`) while dropping the note it points to — so on
 // this book the anchors are findable mechanically and the layer need not be sampled for.
-const NOTE_NO = /^(?:[0-9]+(?:-[0-9]+)?\*?|\*|[a-z])$/;
+const NOTE_NO = /^(?:[0-9]+(?:-[0-9]+)?\*?|\*{1,3}|[a-z])$/;
 const MARKER_IN_ANCHOR = /\s*\(([0-9]+(?:-[0-9]+)?\*?)\)/;
 // The asterisk layer is not parenthesised: Migne sets a raised * directly against the
 // word. Kept as a separate pattern rather than an alternation so that the numeric path
 // is byte-for-byte what it was before this class existed.
-const MARKER_ASTERISK = /\s*(\*)(?![\w*])/;
+const MARKER_ASTERISK = /\s*(\*{1,3})(?![\w*])/;
 // The letter layer as our TEI spells it: Migne's raised `a` arrives as the ordinal
 // indicator ª or as a true superscript letter, depending on the transcription. Both are
 // mapped to the plain letter before the key is compared, so the TSV always records the
@@ -182,7 +182,7 @@ for (const r of rows) {
   const letterAbsent = r.layer === 'cn' && /^[a-z]$/.test(r.note_no) && !MARKER_LETTER.test(r.anchor) && MARKER_FN.test(r.anchor);
   const isLetterKey = r.layer === 'cn' && /^[a-z]$/.test(r.note_no) && !letterAbsent;
   const m = r.layer === 'fn' || letterAbsent ? r.anchor.match(MARKER_FN)
-          : r.note_no === '*' ? r.anchor.match(MARKER_ASTERISK)
+          : /^\*{1,3}$/.test(r.note_no) ? r.anchor.match(MARKER_ASTERISK)
           : isLetterKey ? r.anchor.match(MARKER_LETTER)
           : r.anchor.match(MARKER_IN_ANCHOR);
   if (!m) { skipped.push({ ...r, why: 'anchor does not show Migne\'s (n) marker, so the note has no place to attach' }); continue; }

@@ -281,10 +281,10 @@ function inlineHtml(s, { anchorIds, state }) {
     // the first two shapes, so the note SHIPPED AS A RAW BRACKET onto the built page and was
     // caught by preflight's raw-marker scan, which is exactly the check that exists for it:
     // teaching one script a new marker shape does not teach the others.
-    .replace(/\[cn: ([0-9]+(?:-[0-9]+)?\*?|\*|[a-z]) \| ([^\]]*)\]/g, (_, n, note) =>
+    .replace(/\[cn: ([0-9]+(?:-[0-9]+)?\*?|\*{1,3}|[a-z]) \| ([^\]]*)\]/g, (_, n, note) =>
       `<span class="${noteCls(note, 'conj')}" title="${esc(/^[0-9]/.test(n)
         ? `Migne's own note (${n}) at the foot of this page — a conjecture; his printed reading stands in the text`
-        : `Migne's own note at the foot of this page, keyed to this word by ${n === '*' ? 'an asterisk' : `the letter (${n})`} — his editorial cross-reference, not a conjecture`)}">${ital(note)}</span>`)
+        : `Migne's own note at the foot of this page, keyed to this word by ${n === '*' ? 'an asterisk' : n === '**' ? 'a double asterisk' : n === '***' ? 'a triple asterisk' : `the letter (${n})`} — his editorial cross-reference, not a conjecture`)}">${ital(note)}</span>`)
     // [vl: n | …] / [fn: a | …]: FLOSS'S apparatus in PL 122 (his 1853 edition, which Migne
     // reprints). Not Migne's voice, so NOT .conj: a class of its own and a visible label,
     // "Floss, var. lect." / "Floss, notae", so no reader takes it for Migne's (ruling 2026-09-16).

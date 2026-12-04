@@ -1,0 +1,206 @@
+{
+  "workIdno": 2788,
+  "textIdno": 7781,
+  "title": "De differentiis topicis",
+  "authors": [
+    "Boetius"
+  ],
+  "series": "pl",
+  "volume": 64,
+  "colFirst": "1173B",
+  "colLast": "1216D",
+  "sourceWords": 17453,
+  "sourceNotes": 1,
+  "sourcePbMarks": 177,
+  "chunkCount": 8,
+  "chunks": [
+    {
+      "workIdno": 2788,
+      "textIdno": 7781,
+      "work": "De differentiis topicis",
+      "authors": [
+        "Boetius"
+      ],
+      "series": "pl",
+      "volume": 64,
+      "chunk": 0,
+      "chunkCount": 8,
+      "colContext": "1173B",
+      "colFirst": "1173B",
+      "colLast": "1182D",
+      "heads": [
+        "LIBER PRIMUS."
+      ],
+      "words": 3762,
+      "noteCount": 0,
+      "incipit": "Omnis ratio disserendi, quam logicen Peripatetici veteres appellavere,"
+    },
+    {
+      "workIdno": 2788,
+      "textIdno": 7781,
+      "work": "De differentiis topicis",
+      "authors": [
+        "Boetius"
+      ],
+      "series": "pl",
+      "volume": 64,
+      "chunk": 1,
+      "chunkCount": 8,
+      "colContext": "1182D",
+      "colFirst": "1181",
+      "colLast": "1181",
+      "heads": [
+        "LIBER SECUNDUS."
+      ],
+      "words": 3,
+      "noteCount": 0,
+      "incipit": ""
+    },
+    {
+      "workIdno": 2788,
+      "textIdno": 7781,
+      "work": "De differentiis topicis",
+      "authors": [
+        "Boetius"
+      ],
+      "series": "pl",
+      "volume": 64,
+      "chunk": 2,
+      "chunkCount": 8,
+      "colContext": "1181",
+      "colFirst": "1181D",
+      "colLast": "1196B",
+      "heads": [
+        "LIBER SECUNDUS. (cont.)"
+      ],
+      "words": 5516,
+      "noteCount": 1,
+      "incipit": "Omnia quidem quae superioris serie voluminis expedita sunt,"
+    },
+    {
+      "workIdno": 2788,
+      "textIdno": 7781,
+      "work": "De differentiis topicis",
+      "authors": [
+        "Boetius"
+      ],
+      "series": "pl",
+      "volume": 64,
+      "chunk": 3,
+      "chunkCount": 8,
+      "colContext": "1196B",
+      "colFirst": "1195",
+      "colLast": "1195",
+      "heads": [
+        "LIBER TERTIUS."
+      ],
+      "words": 3,
+      "noteCount": 0,
+      "incipit": ""
+    },
+    {
+      "workIdno": 2788,
+      "textIdno": 7781,
+      "work": "De differentiis topicis",
+      "authors": [
+        "Boetius"
+      ],
+      "series": "pl",
+      "volume": 64,
+      "chunk": 4,
+      "chunkCount": 8,
+      "colContext": "1195",
+      "colFirst": "1195B",
+      "colLast": "1202B",
+      "heads": [
+        "LIBER TERTIUS. (cont.)"
+      ],
+      "words": 2614,
+      "noteCount": 0,
+      "incipit": "Quod locorum differentias multipliciter varieque tractamus, nihil mirum"
+    },
+    {
+      "workIdno": 2788,
+      "textIdno": 7781,
+      "work": "De differentiis topicis",
+      "authors": [
+        "Boetius"
+      ],
+      "series": "pl",
+      "volume": 64,
+      "chunk": 5,
+      "chunkCount": 8,
+      "colContext": "1202B",
+      "colFirst": "1202B",
+      "colLast": "1202B",
+      "heads": [
+        "LIBER TERTIUS. (cont.)",
+        "In ipso.",
+        "Extrinsecus.",
+        "Medii.",
+        "Ab ipso."
+      ],
+      "words": 192,
+      "noteCount": 0,
+      "incipit": "Themistii divisio. ## In ipso. - 1 A"
+    },
+    {
+      "workIdno": 2788,
+      "textIdno": 7781,
+      "work": "De differentiis topicis",
+      "authors": [
+        "Boetius"
+      ],
+      "series": "pl",
+      "volume": 64,
+      "chunk": 6,
+      "chunkCount": 8,
+      "colContext": "1202B",
+      "colFirst": "1203A",
+      "colLast": "1205",
+      "heads": [
+        "Extrinsecus.",
+        "LIBER QUARTUS."
+      ],
+      "words": 1038,
+      "noteCount": 0,
+      "incipit": "- Ab auctoritate Quibus ita descriptis, nunc quemadmodum"
+    },
+    {
+      "workIdno": 2788,
+      "textIdno": 7781,
+      "work": "De differentiis topicis",
+      "authors": [
+        "Boetius"
+      ],
+      "series": "pl",
+      "volume": 64,
+      "chunk": 7,
+      "chunkCount": 8,
+      "colContext": "1205",
+      "colFirst": "1205C",
+      "colLast": "1216D",
+      "heads": [
+        "LIBER QUARTUS. (cont.)"
+      ],
+      "words": 4414,
+      "noteCount": 0,
+      "incipit": "Si quis operis titulum diligens examinator inspiciat, cum"
+    }
+  ],
+  "plateNotes": {
+    "source": "data/plate-notes/7781.tsv",
+    "rows": 2,
+    "injected": 2,
+    "trimmedAnchor": 0,
+    "headAnchored": 0,
+    "skipped": 0,
+    "sequenceOk": true
+  },
+  "plateFigures": {
+    "source": "data/plate-figures/7781.tsv",
+    "rows": 4,
+    "injected": 4,
+    "skipped": 0
+  }
+}

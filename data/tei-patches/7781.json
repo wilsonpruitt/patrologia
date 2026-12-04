@@ -1,0 +1,39 @@
+{
+ "note": "Corrections to the Corpus Corporum TEI for 7781 (De differentiis topicis, PL 64.1173B-1216D), applied by chunk-work.mjs BEFORE the transform. Stint 1 (C3a, 2026-12-03) read ALL 22 pages of the work on our scan raw/scans/pl064/pl064.pdf (PDF page = (column + 15)/2; corners read on every page, pp. 594-615) and collated Book I (cols 1173B-1182D, pp. 594-598) word by word; the figure and table pages (608-610) were also read on the second printing raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (page = (column - 13)/2, calibrated at the corners: p580 = 1173/1174, p594 = 1201/1202, p595 = 1203/1204, p596 = 1205/1206, p600 = 1213/1214). PARAGRAPH BREAKS: NONE written. The plate sets new paragraphs only at the four book openings and at 'Quibus ita descriptis' (1203A) and 'Omnis quidem M. Tullii' (1203D), all of which the TEI already has; each book is otherwise one printed paragraph (Book I = 3,759 words, over 1,600, kept whole and reported). GREEK: none patched; both Greek phrases (1176A, 1188A) match the plate. Later TEI faults go to data/briefs/7781-PENDING-TEI-PATCHES.md (later stints may not re-chunk). See src/english/7781/cruces.md.",
+ "patches": [
+  {
+   "col": "1179D",
+   "find": "abnuatur hoc modo: si homo est; albedo non est",
+   "replace": "abnuatur hoc modo: si homo est, albedo non est",
+   "why": "Punctuation fault in the TEI: our printing p597 (col. 1179D, 300 dpi, strip read 2026-12-03) prints 'si homo est, albedo non est' with a comma; the TEI's semicolon splits the conditional's antecedent from its consequent, so it does not construe as the example it is (cf. the parallel 'si substantia est, qualitas non est' on the next line). Second printing not consulted for this point: the patch is toward Migne as read, not a printing difference.",
+   "work": "De differentiis topicis (PL 64)"
+  },
+  {
+   "col": "1202B",
+   "find": "        </list>\n\n</div1>\n\n<div1>\n        <head>Ab ipso.</head>\n<list>\n<item>Ab antecedentibus.",
+   "replace": "        </list>\n<list>\n<item>Ab antecedentibus.",
+   "why": "Structural fault in the TEI: the TEI repeats the head 'Ab ipso.' over Cicero's second list of intrinsic loci. Both printings (ours p608, second printing p594) print 'Ab ipso.' ONCE, with the two lists (A toto ... Ab adjunctis; Ab antecedentibus ... Vel parium) set side by side under an inverted V drawn from it (figure f03 in data/plate-figures/7781.tsv). The second head is removed so the two lists stand under the one head the plate prints.",
+   "work": "De differentiis topicis (PL 64)"
+  },
+  {
+   "col": "1204C",
+   "find": "<cell>A comparatione minorum.</cell>",
+   "replace": "<cell>minorum.</cell>",
+   "why": "Digitization expansion in the TEI table: both printings (ours p609, second printing p595) print the cell as 'A comparatione majorum. / minorum. / parium.', the phrase printed once and understood in the two cells below it. The TEI fills it out to 'A comparatione minorum.'; patched to what the plate prints.",
+   "work": "De differentiis topicis (PL 64)"
+  },
+  {
+   "col": "1204C",
+   "find": "<cell>A comparatione parium.</cell>",
+   "replace": "<cell>parium.</cell>",
+   "why": "As the preceding entry: both printings (ours p609, second printing p595) print 'parium.' alone under 'A comparatione majorum. / minorum.'; the TEI's 'A comparatione parium.' is the digitizer's expansion.",
+   "work": "De differentiis topicis (PL 64)"
+  },
+  {
+   "col": "1176A",
+   "find": "vocant partes, sum simplices propositiones,",
+   "replace": "vocant partes, sunt simplices propositiones,",
+   "why": "Digitization fault: the plate (our scan p595) prints sunt; TEI sum does not construe. Found by C3a after chunking (data/briefs/7781-PENDING-TEI-PATCHES.md); folded in by the orchestrator 2026-12-03, chunk 0000 edited in place (stamps unchanged)."
+  }
+ ]
+}

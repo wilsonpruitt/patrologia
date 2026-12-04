@@ -114,7 +114,7 @@ for (const c of manifest.chunks) {
   // So the split is by WHAT THE NOTE SAYS, not by which glyph keys it: numbered conjectures
   // stay Latin-only; the asterisk and letter layers get a translated [nt: …] twin.
   // A [vl:] joins only when its key carries `+` (a prose variant note, Wilson 2026-09-17); a bare reading stays Latin-only.
-  const inSequence = n => n.kind === 'vl' ? /^[0-9]+\+\s*\|/.test(n.text) : (n.kind !== 'cn' || /^(?:\*|[a-z])\s*\|/.test(n.text));
+  const inSequence = n => n.kind === 'vl' ? /^[0-9]+\+\s*\|/.test(n.text) : (n.kind !== 'cn' || /^(?:\*{1,3}|[a-z])\s*\|/.test(n.text));
   const latNotes = [...lat.body.matchAll(anyNoteRe)].map(m => ({ kind: m[1], text: m[2].replace(/\s+/g, ' ').trim() })).filter(inSequence);
   const engNotes = [...eng.body.matchAll(anyNoteRe)].map(m => ({ kind: m[1], text: m[2].replace(/\s+/g, ' ').trim() })).filter(n => n.kind !== 'vl');
 
@@ -205,7 +205,7 @@ for (const c of manifest.chunks) {
   for (const m of [...lat.body.matchAll(cnRe)]) {
     // The key has three shapes, all attested: a number (11613), an asterisk (9005), and a
     // letter (8950, whose sequence restarts on every page).
-    if (!/^(?:[0-9]+(?:-[0-9]+)?\*?|\*|[a-z]) \| \S/.test(m[1]))
+    if (!/^(?:[0-9]+(?:-[0-9]+)?\*?|\*{1,3}|[a-z]) \| \S/.test(m[1]))
       errs.push(`${name}: [cn: ${m[1]}] is malformed — the form is [cn: <Migne's note key: a number, * or a letter> | <his note>]`);
   }
   // 9b. Floss's apparatus (PL 122): [vl: <number> | …] VARIAE LECTIONES and [fn: <letter> | …] NOTAE.
