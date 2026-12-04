@@ -124,6 +124,12 @@
    "find": "abundat et superesi",
    "replace": "abundat et superest",
    "why": "TEI typo; plate superest, 600 dpi; second printing p394 the same (C7d). Folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0808B",
+   "find": "nulla res est quae nor",
+   "replace": "nulla res est quae non",
+   "why": "E11: first printing p409 nor; second printing p399 non (C7f). Folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
   }
  ]
 }

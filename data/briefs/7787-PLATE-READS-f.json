@@ -1,0 +1,64 @@
+{
+ "_note": "Stint-scoped plate-read record, C7f (stint 6) for 7787, 2026-12-04: chunks 0011 (807B-0809, the 807 contraposition table, end of Book I, head LIBER SECUNDUS) and 0012 (809C-814B). MERGE INTO data/plate-reads.json under works.7787. Corners read FIRST on every page. 'full' = collated word by word (and every table cell) against the TEI for the range named; 'sites' = read only at the sites named. Every page also read for notes of every layer: none. Markers fired: 0 [sic:], 0 [var:], 2 [cj:] (0011 s11, s15), each read on both printings. One pending TEI patch (f1, 808B nor -> non, E11).",
+ "7787": {
+  "series": "pl",
+  "volume": 64,
+  "reads": [
+   {
+    "page": "p409",
+    "copy": "our scan (first printing)",
+    "from": "0807B",
+    "to": "0808D",
+    "depth": "full",
+    "corners_read": "807 / 808",
+    "found": "Stint-6 range only (the top tier 807A/808A above the table is chunk 0010's): the table of four contrapositions at full width (4 rows, two columns, no stops), cell for cell: agrees. 807B 'His ergo ita positis' to 807D '... conversio, non' (left) and 808B 'est dubium quin' to 808D '... quæ dicit, quidam' (right) word by word: agrees with the TEI except 808B 'quæ nor' (line end; 600 dpi: printed 'nor'), the TEI copying it: E11, pending TEI patch f1, read on the second printing p399. 807C 'quoddam non animal non homo est' (0011 s11) and 807D 'per compositionem conversio' (s15) as the TEI: [cj:] sites, read on p399. No note of any layer, no figure, no Greek.",
+    "date": "2026-12-04",
+    "corners_checked": true
+   },
+   {
+    "page": "p399",
+    "copy": "second printing (patrologiaecurs12unkngoog)",
+    "from": "0807",
+    "to": "0808",
+    "depth": "sites",
+    "corners_read": "807 / 808",
+    "found": "Map (col - 9)/2 holds. 808B 'quæ non' clean (E11, pending patch f1). 807C 'quoddam non animal non homo est' and 807D 'per compositio-|nem conversio' printed as in the first printing and the TEI (both [cj:] sites stand on both printings).",
+    "date": "2026-12-04",
+    "corners_checked": true
+   },
+   {
+    "page": "p410",
+    "copy": "our scan (first printing)",
+    "from": "0809A",
+    "to": "0810D",
+    "depth": "full",
+    "corners_read": "809 / 810",
+    "found": "Top tier 809A 'non homo non lapis est' to 809B '... vera est.' and 810A 'Repetendum' to 810B '... tractata sunt.' (end of Book I), a rule, the head 'LIBER SECUNDUS.' full width, then the lower tier 809C-D 'Superioris series' to '... quoties non potest' (left) and the right column 'inveniri aliquid subjecti' to '... ut prope se et sibi' (no letter printed where the TEI repeats 0810B; C and D printed beside the lower tier): word by word, agrees with the TEI. No note (foot: signature 'PATROL. LXIV. 26'), no figure, no Greek.",
+    "date": "2026-12-04",
+    "corners_checked": true
+   },
+   {
+    "page": "p411",
+    "copy": "our scan (first printing)",
+    "from": "0811A",
+    "to": "0812D",
+    "depth": "full",
+    "corners_read": "811 / 812",
+    "found": "811A 'connexi sint' to 811D 'Sed ne forte erremus' and 812A 'quod videtur universalis' to 812D 'Si ergo convertatur, et fiat' word by word: agrees with the TEI ('lib erit' 812C and 'd·habens' 812C broken sorts on the plate, TEI 'libuerit', 'dehabens'). 812A 'conversa, Nam' (600 dpi: a comma-like stop before capital N; the TEI 'conversa. Nam'): no construal turns on it, nothing changes. No note, no figure, no Greek.",
+    "date": "2026-12-04",
+    "corners_checked": true
+   },
+   {
+    "page": "p412",
+    "copy": "our scan (first printing)",
+    "from": "0813A",
+    "to": "0814B",
+    "depth": "full",
+    "corners_read": "813 / 814",
+    "found": "Stint-6 range: 813A 'ut b terminus de a termino' to 813D '... ex prima universali negativa et' (left) and 814A 'secunda universali affirmativa' to 814B '... particulariter, ut sit :' (right) word by word: agrees with the TEI, incl. 813D 'conclusio?' with the question mark. The three-line scheme 'Omne bonum virtus est. ...' and 'Quartus modus' below it are chunk 0013's. No note at the foot, no figure, no Greek.",
+    "date": "2026-12-04",
+    "corners_checked": true
+   }
+  ]
+ }
+}
