@@ -224,3 +224,114 @@ posterius* (genus prior to species, whole posterior to parts), 879C *in posterio
 
 Clean, no crux beyond those listed: s1–s21, s27–s57, s59–s94, s97–s98, s100–s129, s131–s133, s135–s146, s148, s150–s176,
 s178–s183.
+
+## Stint 2 (s184–s337)
+
+Stint 2 (C1b, Opus, 2026-12-03): sentences s184–s337 of chunk 0000 (cols 884B–892A, from *Quartam vero oppositionem [0884B]* to
+*diligenter expressimus.*), APPENDED to the single `⟦p1⟧` line of `0000.md` (no new paragraph, no re-stamp). Collated word by word
+at the plate on our scan (first printing): p447 right column (884B–884D, stint 1's collation repeated), p448 (885/886), p449
+(887/888), p450 (889/890), p451 top band (891A, 892A); corners read on each. Difference sites checked on the second printing
+(p437 884B, p438 885A, p440 890C and 890D; corners read p437 883/884, p438 885, p439 887/888, p440 889/890, p441 891/892) and, for
+890D, on the third copy of the first printing (`raw/scans/pl064-w3/pl64-w3.pdf` p451 = 889/890, page = (col + 13)/2). §0 and §1 kept;
+the stint-2 items §1 named are carried as it says (*Graecos vicisse Trojanos*, *Canna*, *pone, pone*, *queror / quaeror* in Latin;
+889C's spelled-out senses rendered; *Videsne* "Seest thou", *divides* "thou wilt divide", *quod dare debeas* "thou oughtest").
+
+**Apparatus fired in s184–s337: 0 `[sic:]` · 0 `[var:]` · 0 `[d:]` · 0 `[cj:]` · 0 `[ed:]` · 0 `[nt:]` (no `[cn:]` exists).**
+No foot notes, figures or paragraph breaks on pp. 447–451 (stint 1's checked zero confirmed while collating). Greek: 885B τομεῖς
+only (= TEI; stint 1's 600 dpi read stands).
+
+### Plate and printing sites
+
+- **885A, s206 *corporum alia sunt animala*. TEI FAULT, PENDING PATCH.** Our scan p448 (300 dpi, and 600 dpi on the word: the letter
+  has the short crossed *t* of *inanimata* and *ut* on the same line, not a tall *l*) prints *animata*; the second printing p438 prints
+  *animata* clean. The TEI's *animala* is a digitization fault against both printings. Filed in `data/briefs/7784-PENDING-TEI-PATCHES.md`;
+  the English renders the plate ("animate"). The next word on the first printing, 885A *alie* / *alia inanimata*, is over-inked on our
+  scan; the second printing prints *alia* (= TEI); nothing changes.
+- **890D–891A, s331 *quidquid ipsorum dividitus in opposita disgregari*. E11, PENDING PATCH.** The first printing's line ends
+  *dividitu* + one letter lost in a blot (our scan p450 at 600 dpi; the third copy p451 at 600 dpi, the same blot): the last letter
+  cannot be read as either *r* or *s* on either copy, and there is no hyphen (891A begins *in opposita*). The second printing p440
+  prints *dividitur* clean. The TEI's *dividitus* is a non-word; patch toward the construing printing (E11), filed as pending (stint 2
+  may not re-chunk). The English renders *dividitur* ("whatever of them is divided, to be set apart into opposites").
+- **890C, s319 *Secundum accentum quidem ut pone, pone*.** Our scan p450 sets a mark over the final *e* of the second word (*ponè*,
+  stint 1's read), inside the heavily over-inked right edge of that column; the second printing p440 prints *pone,pone.* with no mark;
+  the TEI has *pone, pone*. The TEI construes and agrees with the second printing; under E11 nothing changes, and the English carries
+  *pone, pone* (Latin kept, §1). The first printing's accent, if it is one, is the example's point (adverb *pone* vs imperative *pone*).
+- **884B, s184 *duplex, medium, sensibile*.** Our scan p447 over-inks *medium* (reads like *mediam*); the second printing p437 prints
+  *medium* clean, and 884B *numeri medium aut duplum* is clean on both. = TEI; nothing changes.
+- **884D, s199 *convenit in differentias separare Hoc autem fit*.** No point after *separare* on our scan p447 (stint 1 at 600 dpi;
+  re-read this stint at 300 dpi; the second printing was not read at this line). Pattern 8: the English supplies none and keeps the capital ("into
+  differences But this comes about"), so the run-on reads as printed.
+- **887B, s245 *Videsne … constituta sit?*** and **889B, s295 *Quod enim quisque auditor intelligat … concludit?*** Both question marks
+  are printed (p449, p450) and both are carried; these were the two `?` sites verify counted as pending after stint 1.
+
+### Sense and polarity (all rendered literally; no marker)
+
+- **884B, s188 *Cum igitur quatuor sunt differentiae oppositionum affirmationis et negationis, si non necesse est, semper tamen
+  relationis rejicienda est divisio, privationis et habitus, et contrariorum sumendae*.** The list of the four oppositions is fused with
+  the verdicts: affirmation/negation is to be rejected "if it is not necessary", relation "always", privation/habit and contraries are
+  "to be taken up". Rendered in that order with the single *rejicienda est* governing both of the first two.
+- **885B, s210 *Sic etiam divisio, omne genus aliquid eorum erit quae sunt, species proprium genus est; rursus, quaelibet species
+  proprium genus est*.** The conversion of a division (genus = the sum of its species, and back) is printed in a form that does not
+  state it: as printed it says the species "is its proper genus" twice. Both printings agree at the clauses read (p448; p438 in passing).
+  Rendered word for word.
+- **885A, s202 *hic non recte substantias differentias segregavit*.** Both accusatives are printed (p448; p438). Rendered "has not
+  rightly segregated the substances' differences" (the sense of 885A *substantiae … differentiae* just above); no word supplied beyond
+  the possessive.
+- **885C, s213 *Sic igitur generis unius sit divisio multiplex*:** *sit* printed (p448), rendered as a jussive ("let … be manifold").
+- **886B, s226 *quod si minor fuerit species*:** the species "smaller" than genus + difference, i.e. the definiens still too wide;
+  consistent, rendered literally. *sin minus fuerit* "if it falls short".
+- **886C, s232 *aliae quae animi passiones naturaliter*:** no verb printed in the second member; "designate" is understood from the
+  first member and given once more in the English (ellipsis, not a supplied reading).
+- **887C, s250 *animal rationalis totum est, et rursus rationale mortale*:** *rationalis* (genitive) then *rationale mortale* (two
+  nominatives) as printed (p449). Rendered "animal is a whole of rational, and again rational of mortal".
+- **888D, s281 *Nam quod quaelibet pars cujus fuerit ejus animae praedicatio eam sequitur … cujus ubicunque species fuerit, ipsum mox
+  consequitur genus*:** the relative chain is printed as it stands; rendered keeping the column anchor before *genus* ("itself at once
+  follows [0888D] as genus").
+- **889B, s296 *et hoc nomine si ita contingit designet*:** construed as printed ("and designates by this name, if it so happens").
+- **890B, s314 *Dividuntur autem significationes aequivocorum vel secundum aequivocationem orationum aut diffinitione*:** the *vel*
+  joins the two objects, the *aut* opens the first means (definition), the second means following at s316 *Dividitur etiam qualibet
+  adjectione*. Rendered so.
+- **890C, s316 *hic Canna* / *Canna … plenus*:** the example is kept in Latin (§1); the masculine article and adjective are the point
+  (the river), which the English cannot carry.
+- **892A, s334 *Posterior quidem peripateticae secta prudentiae*** "The later sect of Peripatetic wisdom" against s335 *Antiquiores*
+  "the more ancient": order checked, carried.
+
+### Vocabulary decisions new in this range (glossary §0 otherwise kept)
+
+- ***medium*** (884B, 884C, in the relatives *duplex, medium* / *medium aut duplum*) "half", the correlate of "double"; s197 *media*
+  genera and s221 *mediae* stay "middle". Two senses of one word, decided by the correlate.
+- ***genus*** **in s316 *vel generis, vel casus* and *vel genere*: "gender".** The one departure from §0's "genus stays genus": here it
+  is the grammatical category beside case, number and article, and "by genus, as *Canna … plenus*" would be unreadable. ⚑ Orchestrator:
+  if §0 is to hold without exception, change the two words in s316 back to "genus".
+- ***species*** **in s274 *ex aere et specie*** kept "species" (the statue "of bronze and species"): the sense is shape/form, but the
+  Latin's own pun (*species* = form = εἶδος) is the point of the matter-form division, so §0 holds.
+- ***virtus*** (888A, 888C *ex quibusdam virtutibus constat*, *in aliqua potestate et virtute*) "virtue" as §0's 879D, though the sense
+  is "power, faculty"; ***potentia*** "potency" (888A, 888C *ex his potentiis*); ***potestas*** "power". Three words, three renderings.
+- ***sermo*** "saying" throughout (888B *in sermones*, 889C *dicentis ipsius sermonibus*, *ex ipsis sermonibus*, 890D *ad eum sermonem*):
+  888B's list (*versus … sermones … syllabas … litteras*) is restated at s271 with *nomina*, so the "sayings" there are words; "word"
+  stays §0's *vocabulum*. ***versus*** "verses".
+- ***modus*** "mode" where it names a way of dividing or of signifying (889A–890D: *tribus modis*, *secundum modum*, *multis modis*,
+  *utroque modo*, *quolibet eorum modo*); "way" in the idioms *hoc modo*, *eodem modo*, *quodam modo*.
+- ***multiplex; multipliciter*** "manifold; in many ways". ***animatus*** "animate". ***proximus*** (884C *species proximas*) "nearest".
+  ***intellectus*** "understanding"; ***intelligentia*** "intelligence". ***ambiguus; dubitabilis*** "ambiguous; doubtful".
+  ***adjectio; diminutio; transmutatio*** "adjection; diminution; transmutation". ***articulus*** "article". ***orthographia***
+  "orthography". ***particula*** "particle". ***communio*** "community" (892A *communiones*).
+
+### Polarity read (own, stint 2)
+
+Read the English of s184–s337 against the Latin, every negative one by one: 884B *nullam*; *non est … sed*; *Neque … nec*; *si non
+necesse*; 884C *nec non etiam* (carried as "and … too as well", the double negative being affirmative); *nequit*; *non sunt nomina*;
+884D *neque … sic neque … non genus*; *si … non sit … si … non abundamus*; *non in posterioris* (twice); *Neque eaedem*; 885A *non
+recte*; *non substantiae … non primi*; *non secundum*; *non abundat*; 885B *neque … neque* (twice); 886A *nulla … non possunt*; 886C
+*minime*; *nihil ad nomen* (twice); *nondum*; *non esse nomen*; *non sunt*; 886D *non aequatur*; *Non igitur*; *non conjungitur …
+minime*; 887A *non plena … non esse unum*; *nihil* (twice); 887B *nulla pars*; *non significativis*; *nihil*; *non dubites*; 888A *sed
+non species*; *non fit*; *non habent*; 888B *non partes*; *non omnia*; *non possunt*; *non sunt*; 888C *non est … sed non ut*; 888D *non
+omnis*; *non significant*; *non possit* (three times); 889A *non plura*; 889B *Nulla*; *nulla*; *Nisi … non habet*; *nullus … nisi …
+nisi … non cognoscitur*; 889C *non omne*; *non tamen*; *nullus*; *non dixi … non est*; 889D *non solum*; *nulla qualitate*; *nulla …
+non dicitur*; *ne*; 890D *Non tamen*; 891A *non dicimus … non sunt*; *ne quid*; *Non … non … neque … non possit*. All carried; none
+contradicts its neighbour. Comparatives and order: 884D *antiquior … speciei divisio*, *posterioris* / *priorum generum*; 886A
+*superiores / inferiores / mediae*; 886B *minor … sin minus*; 887C–D whole/part reversed between division and definition, as
+printed; 892A *Posterior … Antiquiores*. **No polarity site in this range.** Odd sense carried literally: s188, s202, s210 (above).
+
+Clean, no crux beyond those listed: s185–s187, s189–s198, s200–s201, s203–s205, s207–s209, s211–s212, s214–s225, s227–s231,
+s233–s244, s246–s249, s251–s273, s275–s280, s282–s294, s297–s313, s315, s317–s318, s320–s330, s332–s333, s335–s337.

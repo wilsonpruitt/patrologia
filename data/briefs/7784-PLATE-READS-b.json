@@ -1,0 +1,102 @@
+{
+ "_note": "Stint-scoped plate-read record, C1b (stint 2 of 2) for 7784 (De divisione, PL 64.875D-892A), 2026-12-03. MERGE INTO data/plate-reads.json under works.7784 beside 7784-PLATE-READS-a.json (splice as text). Corners read FIRST on every page. Cols 884B-892A (s184-s337) collated WORD BY WORD against src/latin/7784/0000.md at 300 dpi in column strips, 600 dpi at the difference sites; second printing and the third copy of the first printing consulted at the difference sites. RESULT: no foot notes, keys, figures or paragraph breaks (stint 1's zero confirmed); Greek 885B τομεῖς = TEI; two TEI faults filed as pending (885A animala -> animata, both printings; 890D dividitus -> dividitur, E11) in data/briefs/7784-PENDING-TEI-PATCHES.md; no [sic:], [var:], [d:] or [cj:] fired.",
+ "7784": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf (archive.org patrologiaecurs16goog), PDF page = (column + 11)/2 for p445-p451 (stint 1 calibration confirmed: p447 = 883/884, p448 = 885/[886 not printed], p449 = 887/888, p450 = 889/890, p451 = 891/892).",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf, SECOND printing, PDF page = (column - 9)/2; corners read p437 = 883/884, p438 = 885/[886], p439 = 887/888, p440 = 889/890, p441 = 891/892. Read at difference sites only (884B, 885A, 890C, 890D).",
+  "third_copy": "raw/scans/pl064-w3/pl64-w3.pdf (first printing, now on disk), PDF page = (column + 13)/2; p451 = 889/890 (corners read, worn), read at 890D only.",
+  "reads": [
+   {
+    "page": "p447",
+    "from": "0884B",
+    "to": "0884D",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "883 / 884",
+    "found": "Right column from 884B ('Quartam vero opposi-|tionem') to the foot collated word by word (repeating stint 1's collation): agrees with the TEI. 884B 'medium' over-inked (second printing p437 'medium' clean). 884D 'separare Hoc autem' no point. No foot notes."
+   },
+   {
+    "page": "p448",
+    "from": "0885A",
+    "to": "0886D",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "885 / [886 not printed]",
+    "found": "Both columns collated word by word. 885A 'alia sunt animata' (600 dpi; TEI 'animala'; second printing p438 'animata') -> pending TEI patch. 885B τομεῖς = TEI. 885A 'alie/alia inanimata' over-inked (second printing 'alia' = TEI). Otherwise agrees with the TEI. No paragraph break, no foot notes, no figure."
+   },
+   {
+    "page": "p449",
+    "from": "0887A",
+    "to": "0888D",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "887 / 888",
+    "found": "Both columns collated word by word: agrees with the TEI (worn sorts 'syll.bas', 'ver.us' = syllabas, versus). 887B 'constituta sit?' question mark printed. No paragraph break, no foot notes, no figure."
+   },
+   {
+    "page": "p450",
+    "from": "0889A",
+    "to": "0890D",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "889 / 890 (both worn)",
+    "found": "Both columns collated word by word: agrees with the TEI except: 890C 'pone, ponè' (mark over e in an over-inked band; second printing p440 'pone,pone.' no mark; TEI construes, nothing changes); 890D last line 'dividitu' + blotted last letter at 600 dpi (third copy p451 the same; second printing p440 'dividitur' clean; TEI 'dividitus') -> pending E11 patch. 889B 'concludit?' question mark printed. No paragraph break, no foot notes, no figure."
+   },
+   {
+    "page": "p451",
+    "from": "0891A",
+    "to": "0892A",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "891 / 892",
+    "found": "Top band of both columns (891A, 892A, the work's last eleven lines each) collated word by word: agrees with the TEI; ends 'diligenter expressimus.' above the rule and title of Liber de diffinitione. No foot notes."
+   },
+   {
+    "page": "second-printing p440",
+    "from": "0890C",
+    "to": "0890D",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "889 / 890",
+    "found": "Difference sites only: 890C 'pone,pone.' (no accent); 890D 'quidquid ipsorum dividitur' clean (600 dpi)."
+   },
+   {
+    "page": "second-printing p438",
+    "from": "0885A",
+    "to": "0885A",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "885",
+    "found": "885A top: 'substantiarum alia sunt animata, alia inanimata' and 'corporum alia sunt animata ... alia inanimata' clean."
+   },
+   {
+    "page": "second-printing p437",
+    "from": "0884B",
+    "to": "0884C",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "883 / 884",
+    "found": "884B-884C: 'duplex, medium, sensibile' and 'numeri medium aut duplum' clean = TEI."
+   },
+   {
+    "page": "third-copy p451",
+    "from": "0890D",
+    "to": "0890D",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "889 / 890 (worn)",
+    "found": "890D last line 'ipsorum dividitu' + blotted last letter (600 dpi), as our scan."
+   }
+  ]
+ }
+}

@@ -7,6 +7,18 @@
    "replace": "quadam extrinsecus debilitate",
    "why": "E11: TEI 'debiliate' (a non-word) follows the FIRST printing, which sets 'debili-' at the foot of 880D and '.ate turbati' at the head of 881A with the t of -tate missing (our scan p446 and the third copy's p447, both at 600 dpi: a blot before 'ate', no t). The SECOND printing (raw/scans/pl064-w2 p435 foot 'debili-', p436 head 'tate turbati', 600 dpi) prints 'debilitate' clean. Patched toward the construing printing; no marker.",
    "work": "De divisione (PL 64)"
+  },
+  {
+   "col": "0885A",
+   "find": "alia sunt animala",
+   "replace": "alia sunt animata",
+   "why": "TEI animala for animata: both printings print animata (our scan p448 at 600 dpi; second printing p438). Found by C1b; folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0890D",
+   "find": "ipsorum dividitus",
+   "replace": "ipsorum dividitur",
+   "why": "E11 (PL 64): TEI dividitus is a non-word; both first-printing copies (our scan p450, third copy p451) end dividitu- with the last letter lost in a blot; the second printing p440 prints dividitur clean. Found by C1b; folded in by orchestrator 2026-12-03, chunk edited in place."
   }
  ]
 }
