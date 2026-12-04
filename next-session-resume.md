@@ -1,5 +1,14 @@
 # Next session — resume note
 
+## ▶ 2026-12-03 (latest) — TIER C OPENED: Wilson "opus go for all of C"; C1 *De divisione* (7784) stint 1 RUNNING
+- Brief `data/briefs/BOETHIUS-C1-BRIEF.md` (e6728122): two stints + blind read, ≈0.75M; maps calibrated pl064 (col+11)/2, w2 (col−9)/2.
+- Wilson, shown the Tier C total (515K words ≈ 54–62M): **"Let's do C1-7 tonight"** → C1–C7 approved, Opus, ≈15M. C8–C14 NOT approved.
+  Shared brief `data/briefs/BOETHIUS-TIER-C-BRIEF.md` (page maps for C2–C7 calibrated at the corners; A8 figure machinery for diagrams).
+  Max 3 works at once. Running: C1 stint 1, C2 stint 1 (7772), C3 stint 1 (7781). Then C4 (7773), C5 (7788), C6 (7789), C7 (7787) as slots free.
+  ⬜ Orchestrator writes coverage.json for C2–C7 (agents told not to) and reconciles the tier glossary before each work's stint 2.
+- Kraken: the run died silently mid-PG 148 (started 12-03 05:51, no DONE, no process). Restarted 12-03 21:51 (Wilson OK); it resumes
+  from the first tome without DONE, so it takes gap tome 067 first, then the other hand-downloaded gap tomes, then 148 onwards.
+
 ## ▶ 2026-12-02 (latest) — BOETHIUS A1–A6 LIVE (deploy dpl_CRgNcr38J3MqwvgYwCH8dCHtrUPG, pushed a6b9a1fc), with the PL verse display
 - Wilson read the drafts ("Draft works"); DRAFT stripped, rebuilt, preflight 10/10, ONE deploy, smoke-tested on migne.app (six works 200, verse rows live on 7783).
 - ✅ `englishState: "ours"` set on A1–A6 and Maximus #10–#12 (Wilson: "Mark them all now"); deploy dpl_GjLfP19aGEhuxqfAKHd1GhNdKZcd. Same commit fixed the PG builder wiping PL CSS.
