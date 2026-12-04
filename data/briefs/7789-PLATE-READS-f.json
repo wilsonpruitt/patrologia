@@ -1,0 +1,99 @@
+{
+ "_note": "Stint-scoped plate-read record, C6f (stint 6) for 7789 (Dialogi in Porphyrium), chunks 0013-0015 (cols 51B-58D), 2026-12-04. MERGE INTO data/plate-reads.json under works.7789 (alongside -a to -e). Corners read FIRST on every page; every column in range collated word by word at 300 dpi (column crops; candidate sites zoomed at 600 dpi). Second printing read at every candidate site, corners read on each page. No notes of any layer in range.",
+ "7789": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf: p29 = 51/52, p30 = 53/54, p31 = 55/56, p32 = 57/58 ((col+7)/2). Corners confirmed on each page (p29 both corners broken; 51/52 by sequence and w2 p30).",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing): (col+9)/2, corners confirmed p30 = 51/52, p31 = 53/54, p32 = 55/56, p33 = 57/58.",
+  "reads": [
+   {
+    "page": "p29",
+    "copy": "first printing (our scan)",
+    "from": "0051",
+    "to": "0052",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "broken ('ƒ1' / 'ß2') = 51 / 52 by sequence and w2 p30",
+    "found": "Range begins 51B 'At vero de illis' below stint 5's lemma (51A-51B re-read in the same crop). 51B-52D collated word by word = TEI except: 51C 'de communibus:' (colon/semicolon; TEI period). 51C 'cæcitas oculorum' = TEI (crux). 52B ἐνέργειαν = TEI. No notes."
+   },
+   {
+    "page": "p30",
+    "copy": "first printing (our scan)",
+    "from": "0053",
+    "to": "0054",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "53 / 54",
+    "found": "53A-54D collated word by word = TEI. 53B-C 'Porphyrius ἄλογον dixit, id est proportionale, ille sic accepit quasi ἀνάλογον diceret, id est irrationaliter' read at 600 dpi = TEI (the two Greek words transposed against the sense: [cj:] pair, crux 9). 53C lemma 'genus est' with no stop. 54D 'Tunc Fabius, ut arbitror, consequens est.', head DE PROPRIO, lemma, 'Et ego :'. No notes."
+   },
+   {
+    "page": "p31",
+    "copy": "first printing (our scan)",
+    "from": "0055",
+    "to": "0056",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "55 / 56",
+    "found": "55A-56D collated word by word = TEI. Head DE ACCIDENTI at 55C; subhead DE COMMUNIBUS GENERIS, DIFFERENTIÆ, SPECIEI, PROPRII, ACCIDENTISQUE (small caps) at 56D. No notes."
+   },
+   {
+    "page": "p32",
+    "copy": "first printing (our scan)",
+    "from": "0057",
+    "to": "0058",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "57 / 58",
+    "found": "57A-58D collated word by word = TEI except: 58C 'homo de æqu' + filled last letter (600 dpi; notch reads as e = TEI 'aeque'); w2 'æquo' (pending E11 patch). 58B 'proprietas eorum differentiasque' = TEI (crux). Subheads DE COMMUNIBUS GENERIS ET DIFFERENTIÆ (57B), DE PROPRIIS GENERIS ET DIFFERENTIÆ (58B). Range ends 58D with the lemma '... non quibus species informantur.'; 'Hoc autem est' (chunk 0016) not collated. No notes."
+   },
+   {
+    "page": "p30",
+    "copy": "second printing (w2)",
+    "from": "0051",
+    "to": "0052",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "51 / 52",
+    "found": "Sites: 51C 'cæcitas oculorum' (= first printing); 51C 'substantia,ut sint' (first printing 'et sint'); 51C 'socia a' (first 'sociata'); 51C 'communibus.' period; 51D 'non enim habere' (first 'haberet'); 52B ἐνέργειαν clean (= TEI)."
+   },
+   {
+    "page": "p31",
+    "copy": "second printing (w2)",
+    "from": "0053",
+    "to": "0054",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "53 / 54",
+    "found": "Sites: 53B-C ἄλογον ... ἀνάλογον (= first printing and TEI); 53B 'materiæ est figuræ' (first 'et'); 53C 'tollendum est irrationale' (first 'irrationalis'); 53C 'Jam omnes genus' (first 'omne')."
+   },
+   {
+    "page": "p32",
+    "copy": "second printing (w2)",
+    "from": "0055",
+    "to": "0056",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "55 / 56",
+    "found": "Corners only (calibration); no candidate site on these columns."
+   },
+   {
+    "page": "p33",
+    "copy": "second printing (w2)",
+    "from": "0057",
+    "to": "0058",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "57 / 58",
+    "found": "Sites: 58C 'homo de æquo' clean (E11 basis for the pending patch); 58B 'proprietas eorum' (= first printing); 58B 'communionem' (first 'communionum'); 58B 'de natali' (first 'natatili')."
+   }
+  ]
+ }
+}

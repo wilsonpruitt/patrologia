@@ -1022,3 +1022,192 @@ These are the sites where a reversal would be easiest:
 | 0012 p7 s18 (50C), s20 | *nulli neque plus neque minus, sed*; *non capiunt* | to none either more or less, but; do not take |
 
 There are no reversals and no dropped or added negations.
+
+## Stint 6 (chunks 0013–0015)
+
+**Stint 6 (C6f, Opus, 2026-12-04).** Translated chunks **0013** (51B–54D, 1,532 words), **0014** (55A–55C, 355) and **0015**
+(55C–58D, 1,405), collated word by word at the plate, every column in full, in 300-dpi column crops, sites zoomed to 600 dpi:
+- our scan `raw/scans/pl064/pl064.pdf` p29 (corners broken in the scan, a smudged "ƒ1" / "ß2": 51 / 52 by the text sequence and by
+  the second printing's p30, whose corners read 51 / 52; the range begins at 51B *At vero de illis*, below stint 5's lemma), p30
+  (53 / 54), p31 (55 / 56) and p32 (57 / 58; the range ends at 58D with the lemma *… non quibus species informantur.*; chunk 0016
+  begins *Hoc autem est*). The map (col + 7)/2 holds.
+- the second printing `raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf` p30 (51 / 52), p31 (53 / 54), p32 (55 / 56) and p33
+  (57 / 58), (col + 9)/2, corners read on each; read at every candidate site (51C, 51D, 52B, 53B–C, 58B–C).
+
+No foot note of any layer on pp. 29–32 (stint 1's checked zero holds). Greek in range: ἐνέργειαν (52B), ἄλογον and ἀνάλογον (53B–C),
+each = TEI on both printings. No figure. Every glossary rendering and convention of §0–§1 and every stint 1–5 crux is kept; nothing
+above is changed. *ad* = "to", *de* = "of" in predication (stint 3, crux 5); *distare* = "stand apart"; *discrepare* = "disagree";
+*abundare* = "abound over" (stint 3, crux 19); *actus / potestas* = "act / potency" (§0); *communio / communitas* = "communion /
+community" (§0); *in eo quod quale (sit)* = "in respect of of-what-quality (it is)" (stint 3, crux 6); *specie distantes* =
+"differing in species"; *candidus* = "fair"; *hinnibile* = "hinnible"; *abusus est* = "misused" (cf. 0009 s58 *abusio*).
+
+**Apparatus fired in chunks 0013–0015: 0 `[sic:]` · 0 `[var:]` · 0 `[d:]` · 2 `[cj:]` (0013 s58, one pair) · 0 `[ed:]` · 0 `[nt:]`.**
+**Pending TEI patches: 1** (`data/briefs/7789-PENDING-TEI-PATCHES.md`, stint 6): 58C *de aeque* → *de aequo* (E11). The English
+renders the patched reading.
+
+**Printing differences in this range that change nothing** (the first printing = TEI construes; the English follows it):
+
+| Col. | First printing / TEI | Second printing |
+|---|---|---|
+| 51C | *Hæc differentia animata atque sensibilis sociata substantiæ* | *socia a substantiæ* |
+| 51C | *substantia, et sint ejus differentiæ divisibiles* | *substantia,ut sint* |
+| 51C | *id est de communibus: Separabile* (first printing a colon or semicolon; TEI period) | *communibus.Separabile* |
+| 51D | *non enim haberet differentias species* | *habere* |
+| 53B | *comparatio materiæ et figuræ* | *materiæ est figuræ* |
+| 53C | *tollendum est irrationalis* (after *forma irrationalis est*) | *tollendum est irrationale* |
+| 53C | *Jam omne genus simile materiæ est* | *Jam omnes genus* |
+| 58B | *demonstrationem igitur communionum* | *communionem* |
+| 58B | *de natatili, id est de pisce* | *de natali* |
+
+### Cruces, chunks 0013–0015
+
+1. **0013 s1 *de illis aliis inseparabilibus … cadunt*.** *cadere de* = "fall from"; the *de* = "of" convention governs predication
+   only.
+2. **0013 s2 *caecitas oculorum* (51C), the site stint 5 flagged (stint 5, crux 27).** Both printings print *cæcitas* (p29 51C, the
+   line *rabile namque est accidens, cæcitas oculorum, et*; w2 p30). Here it is an example of an inseparable ACCIDENT (falling from the
+   proper differences), beside *nasi curvitas*. "Blindness of the eyes" fits less badly here than at 49D, but Porphyry's example is
+   the grey-eyed (*caesitas*, cf. *caesiis oculis* 48D). Real word, sound type, both printings: rendered "blindness of the eyes", no
+   marker, as stint 5. Flagged again for the blind read, which should rule on both sites together.
+3. **0013 s5 and s6, Porphyry quoted in roman.** *Sic igitur composita sit super omnia substantia …* and *Haec differentia animata …*
+   are roman on the plate (p29 51C) and in the TEI, so roman in the English (stint 2, crux 39). *contrarias differentias in species
+   monstrat* is kept literally, "shows the contrary differences into species" (i.e. dividing genus into species).
+4. **0013 s7 *varias virtutes formasque sortitae sunt*** = "they have been allotted various powers and forms" (*virtus* = "power"
+   here, as *vires* "powers" at 0012 p3 s10; "virtues" at 0012 p3 s4 is the heavenly virtues).
+5. **0013 s9 *Caeterae vero inseparabiles per accidens, inutiles*** has no verb in its first half; kept elliptical ("But the rest,
+   inseparable by accident, useless;"). Plate p29 = TEI (the plate capitalises *Inutiles* after the comma).
+6. **0013 s21 ἐνέργειαν.** Printed in the accusative after *vocant* (p29 52B; w2 p30, ἐνέργειαν clean). The English gives the
+   nominative ἐνέργεια, the name of the term (§1 Greek rule; §0 glossary row).
+7. **0013 s23 *castigatius*** = "in a more chastened way" (cf. stint 4, crux 23, *castigata brevitas*). **s24 *Tantum interest actus
+   a potestate, quantum …*** = "There is as much between act and potency as between …"; *interest* is not *differre* or *distare*,
+   so neither "differ" nor "stand apart" is used.
+8. **0013 s44–s61 *materia, forma, figura, fictor, fictio, effingere, fingere*** = "matter, form, figure, fashioner, fashioning, to
+   fashion, to fashion"; *aes* = "bronze"; *proportio / proportionaliter / proportionale* = "proportion / proportionally /
+   proportional"; *sibi proportionaliter sunt* = "stand proportionally to one another" (s52, s56). s51 *cujuscunque illius species
+   statuae fit* = "the species of a statue of whomever it may be comes about".
+9. **0013 s58 ἄλογον / ἀνάλογον: two `[cj:]`, a transposition (E13).** The TEI, the first printing (p30 53B–C, read at 600 dpi:
+   *Porphyrius ἄλογον dixit, id est proportio-|nale, ille sic accepit quasi ἀνάλογον diceret, id est irrationaliter*) and the second
+   printing (w2 p31, same words) all set the two Greek words the wrong way round. The author's own text settles it: each word's gloss
+   is the other's (*ἄλογον … id est proportionale*, *ἀνάλογον … id est irrationaliter*), and s59–s60 say that Victorinus's version has
+   *irrationalis / irrationale*, which must be struck out and *proportionale* put, i.e. Victorinus read ἄλογον where Porphyry wrote
+   ἀνάλογον. Both Greek words are real and the type is sound, so not `[sic:]`; rendered faithfully, the English would state that
+   ἄλογον means "proportional". The printed Greek stays and each word carries its gloss: `ἄλογον [cj: *ἄλογον*; read *ἀνάλογον*,
+   "proportional"]` and `ἀνάλογον [cj: *ἀνάλογον*; read *ἄλογον*, "irrational"]`. No TEI patch (it is Migne's text).
+10. **0013 s59–s60, Victorinus quoted in roman.** The plate (p30 53C) sets the quoted Victorinus (*Omnes namque res ex forma et
+    materia consistunt …*, *Jam omne genus simile materiae est, et consistit irrationale*) in roman, so roman in the English; the
+    words struck and put (*irrationalis*, *irrationale*, *proportionale*) are given in quotation marks in the English only. s59 *tollendum
+    est irrationalis* keeps the nominative of the quoted phrase (first printing = TEI; the second printing has *irrationale*: table).
+11. **0013 s63 *dividunt atque discernunt*** (plural) has *rationale vel irrationale* as its subject; rendered "they divide and
+    discern". The mark [0053D] follows "genus", as in the Latin (*sub eodem genere [0053D] sit*).
+12. **0013 p2, the lemma *quia per seipsum genus est*** = "because through itself it is genus". It breaks off at *genus est* without a
+    stop (plate p30 53D = TEI). In p3 s1 the two phrases Boethius exchanges are put in quotation marks in the English.
+13. **0013 p3 s6 *quae ad substantiam prosint, et quae ad id quod est et quaecunque speciei possunt esse aliquae partes quae hujusmodi
+    est*** is rendered as printed, "which are of profit to substance, and which to that which is, and whichever can be some parts of the
+    species, which is of this kind:". The singular *quae … est* has no clear antecedent. Plate p30 54A–B = TEI.
+14. **0013 p3 s8 and s17 *ad aliquid esse*** is NOT the category *ad aliquid* (§0 "relation"): it is *ad* + *aliquid esse*, "toward
+    being something" (s17 "of profit toward being something"; s8 "of profit to that species …, toward its being something").
+15. **0013 p3 s11 *specificae differentiae dici non habent*** = "cannot be called specific differences" (*habere* + infinitive).
+    *quamvis sola hoc una species habeat* = "although one species alone has this".
+16. **0013 p3 s12 *animal navigabile*** = "a navigable animal", kept beside "risible" and "hinnible", though here the *-bilis* is
+    active (able to sail), as Boethius's gloss *nullum possit animal navigare* (s14) shows.
+17. **0013 p3 s20 *Tunc Fabius, ut arbitror, consequens est.*** The plate (p30 54D) sets a comma after *Fabius*, as at 22B (stint 2,
+    crux 29); the English uses the §1 formula "Then Fabius:". There is no *inquit*.
+18. **0014 p2 s1 *Et ego:*** = "And I:" (§1). The plate (p30 54D) sets the colon. *geometer* = "geometer".
+19. **0014 p2 s4 *quae est omnibus, etiamsi non soli*** = "which belongs to all, even if not to it alone" (*soli*: to that species
+    alone).
+20. **0014 p2 s7–s9 *pubescere / canescere*** = "to become pubescent / to grow grey". s9 *nisi forte aliquid accidat [0055B] novi*:
+    the English puts the mark where the Latin does, between the verb and its genitive ("there befalls [0055B] something new").
+21. **0014 p2 s12 *Nunquam enim tempus fuit, ut quicunque ridere non possit*** = "there never was a time such that anyone whatever
+    could not laugh" (both negations kept).
+22. **0014 p2 s16 *speciebus suis converti*** = "be converted with their species"; s24 *ad suam speciem converti* = "be converted to
+    its species".
+23. **0014 p2 s23 *magis proprium equi*** = "more a property of horse", on the pattern of *magis genus* "more a genus" (§0).
+24. **0015 p1 and p2 s6, the definition *sine ejus in quo est interitu*** = "without the perishing of that in which it is";
+    *interitus* = "perishing" so as to keep the family of *interire* "perish" (0015 p12 s22–s23). The definition re-quoted in p2 s6 is
+    roman on the plate (p31 55D–56A) and in the English.
+25. **0015 p2 s1 *constare*** = "stand" (as 0002 s92, "it stood"). **s3 *corvus*** = "raven", *cygnus* = "swan", *Aethiops* =
+    "Ethiopian" (as 0005 s63).
+26. **0015 p2 s12 *At vero hominis, id est Aethiopis, … erit ejus species candida*** keeps the hanging genitive: "But of the man, that
+    is, of the Ethiopian, … his species will be fair".
+27. **0015 p3, the lemma *subintelligi*** = "be understood beneath". *sine interitu suo in quo color fuit* = "without the perishing of
+    itself, in which the colour was".
+28. **0015 p5, the lemma *Accidens est quod contingit alicui, et inesse et non inesse*** = "Accident is what happens to something,
+    both to be in and not to be in". **p6 s2 *Erga ea quae contingunt*** = "As regards those things which happen". **p7** is an
+    accusative and infinitive (*Accidens esse illud, quod …*), rendered "That accident is that which …".
+29. **0015 p8 s2 *nunc exsequitur illa quae inter haec omnia communia sunt, et quae differentia*.** *differentia* is read as the
+    neuter plural of the participle *differens*, parallel to *communia*: "those things which are common among all these, and which are
+    differing". *quae proposuit, id est genere, specie, … tractare* (ablatives with *tractare*) = "which he proposed, that is, to treat
+    of genus, species, …".
+30. **0015 p9, p11, p13, the subheads** (small caps on the plate, p31 56D, p32 57B and 58B): *DE COMMUNIBUS …* = "ON THE COMMON
+    FEATURES OF …" and *DE PROPRIIS GENERIS ET DIFFERENTIAE* = "ON THE PROPERTIES OF GENUS AND DIFFERENCE" (§0, §1).
+31. **0015 p10 s1 *Et primo omnium simul inter se communiones explicat, post etiam singulorum*** = "And first he unfolds the communions
+    of all together among themselves, afterwards also of the single ones" (*omnium* read with *communiones*, against "first of all").
+32. **0015 p10 s4 and s12 *de solis tantum individuis*** = "of individuals alone, only", both words kept. s6 *animalia praedicantur*
+    (plural) = "is predicated animals", as printed.
+33. **0015 p10 s15 *ut dicat, quoniam Cicero sedet*** = "so as to say that Cicero sits" (*quoniam* = "that", as elsewhere in this
+    work after verbs of saying); s16 *Cicero autem homo est, homo sedet* completes the inference and is kept as printed.
+34. **0015 p12 s7 *Genus enim, id est animal rationale atque irrationale, continet …*** is punctuated as printed (no comma after
+    *animal*) and rendered "For genus, that is, animal, rational and irrational, contains …", the English comma marking the apposition.
+35. **0015 p12 s10–s20.** *si quid … ita praedicatur, ut ejus genus sit* = "if anything is so predicated … as to be its genus"; s14
+    *de illis quae sunt specie individuis* = "of those which are, in species, individuals"; s17 *ratione uti* = "to use reason";
+    *cognata differentia* = "a kindred difference"; s17's mark [0058A] stands after "difference", the Latin's *differentia [0058A]
+    praedicatur*, the English verb having moved forward. s20 *de genere speciei* = "of the genus of a species".
+36. **0015 p12 s21–s23 *interimere / interire*** = "destroy / perish". s22 *homo atque equus continuo periturus est* (singular) is
+    rendered "man and horse are at once to perish"; the mark [0058B] follows "has perished" (Latin *interierit [0058B] animal*).
+37. **0015 p14 s1 *proprietas eorum differentiasque designat*.** Both printings print *proprietas* (p32 58B; w2 p33), a nominative in
+    the object's place beside *differentiasque*. A real word in sound type, and the English ("their property and differences")
+    asserts nothing false: no marker (cf. stint 2, crux 8, *utilitate*).
+38. **0015 p14 s3–s5 *quadrupes, bipes, reptile, natatile*** = "quadruped, biped, creeping, swimming". s5 *unde genus aequaliter
+    praedicatur, appellari non potest* = "of which genus is equally predicated, it cannot be called" (*unde* = "of which").
+39. **0015 p14 s6 *de aequo*** (E11; pending patch 1). The TEI reads *de aeque*, which does not construe. The first printing (p32
+    58C, 600 dpi) sets *æqu* with a filled last letter that reads as an e; the second printing (w2 p33) prints *de æquo* clean, the
+    æ-spelling of *equo*. The English, "of horse", follows the second printing. No marker. **s6, s10 *Plus … a speciebus*, *Ab …
+    accidentibus … magis*** = "more than species", "beyond accidents … more" (*a/ab* with the comparative, as 0011 s24).
+40. **0015 p14 s11 *de solis tantum illis quibus inseparabiliter continetur, vel quibus separabiliter*** has no verb; kept elliptical,
+    "But accident only of those alone by which it is contained inseparably, or by which separably".
+41. **0015 p15, the lemma *Sed nunc illas differentias accipiamus …*** stands as printed (italic, p32 58D = TEI) and ends the range.
+
+**Cruces (stint 6): 41.**
+
+### Polarity read (chunks 0013–0015)
+
+Every negation in the Latin of 0013 p1–p3, 0014 p1–p2 and 0015 p1–p15 was checked against the English. All are kept as printed.
+These are the sites where a reversal would be easiest:
+
+| Site | Latin | Kept as |
+|---|---|---|
+| 0013 s12–s13 | *an minime*; *an non habeat* | or not at all; or does not have them |
+| 0013 s14–s16 | *neque … neque*; *non habebunt*; *non habebit*; *non enim haberet …, nisi* | neither … nor; will not have; will not have; would not have … unless |
+| 0013 s17 | *neque … prius …, neque …, sed* | neither … prior nor …, but |
+| 0013 s19 | *non est dubium*; *quod fieri nequit* | there is no doubt; which cannot be done |
+| 0013 s21–s22 | *non habet*; *non vacat* | does not have; is not empty |
+| 0013 s24–s25 | *non tamen rideat*; *non etiam agit* | yet does not laugh; does not also do it |
+| 0013 s28–s29 | *nihil aliud*; *non ipsum agit, neque …, sed* | nothing else; does not itself do, nor …, but |
+| 0013 s32 | *non solum …, sed etiam* | not only …, but also |
+| 0013 s36, s38 | *non in eo quod quid sit, sed*; *non absurde* | not in respect of what it is, but; not absurdly |
+| 0013 p3 s3 | *nullus … error* | no error |
+| 0013 p3 s6 | *non simpliciter, sed* | not simply, but |
+| 0013 p3 s7 | *neque … sine …, neque … sine* | neither … without …, nor … without |
+| 0013 p3 s10 | *non est dubium quin* | there is no doubt that |
+| 0013 p3 s11 | *non prosunt …, neque …; dici non habent* | are not of profit …, nor …; cannot be called |
+| 0013 p3 s13–s14 | *non vertitur*; *Neque … subsistit*; *nullum aliud*; *nullum … animal* | does not turn; neither does … subsist; no other; no animal |
+| 0013 p3 s16, s18 | *non prosunt, sed*; *non ponimus*; *non prosunt*; *non ponamus* | are not of profit, but; we do not set down; are not of profit; let us not set down |
+| 0014 p1, p2 s1–s4 | *etiamsi non omnibus*; *non tamen omnibus*; *Neque … omnes*; *etiamsi non soli* | even if not all; yet not all; neither are all; even if not to it alone |
+| 0014 p2 s6 | *non soli …, sed etiam* | not … alone, but … too |
+| 0014 p2 s8–s9 | *nulli alii … nisi*; *Neque … nisi* | to no other … except; no one … unless |
+| 0014 p2 s12–s14 | *Nunquam … non possit*; *non actu*; *etsi non rideat* | never … could not; not in act; even if … does not laugh |
+| 0014 p2 s20–s22 | *converti non possunt*; *non semper*; *non econtra* | cannot be converted; not always; not conversely |
+| 0015 p2 s1 | *non laesa est* | was not harmed |
+| 0015 p2 s3, s5–s7 | *separari non possunt*; *convenire non posse*; *non est … vera*; *auferri non possunt* | cannot be separated; unable to fit; is not true; cannot be taken away |
+| 0015 p2 s8–s10 | *non actu*; *non veritate*; *Non quia …, sed*; *nunquam deserit* | not in act; not in truth; not because …, but; never deserts |
+| 0015 p2 s13 | *non ideo …, sed*; *non periret* | not because …, but; would not perish |
+| 0015 p4 s1, p5 | *Nihil … impedit*; *et non inesse* | nothing hinders; and not to be in |
+| 0015 p6 s1–s4 | *non vertitur*; *non in substantia …, sed*; *non accipiuntur*; *nunquam non essent*; *si non essent, nunquam*; *nunquam … poterit*; *non est* | does not turn; not implanted in substance, but; are not taken; would never not be; if they were not, … never; will never be able; is not |
+| 0015 p7, p8 s1 | *neque … neque … neque … neque*; *aliquid non fuerit* | neither … nor … nor … nor; has not been some one |
+| 0015 p12 s8 | *non continet, sed tantum* | does not contain, but only |
+| 0015 p12 s23 | *nihil eorum erit* | there will be nothing of them |
+| 0015 p14 s1 | *non solum …, sed etiam* | not only …, but also |
+| 0015 p14 s5–s6 | *appellari non potest*; *non praedicatur* | cannot be called; is not predicated |
+| 0015 p14 s10 | *non solum …, sed etiam*; *non albis* | not only …, but also; not-white |
+| 0015 p15 | *non quibus* | not those by which |
+
+There are no reversals and no dropped or added negations.

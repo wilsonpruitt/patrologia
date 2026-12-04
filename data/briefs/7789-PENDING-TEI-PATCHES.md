@@ -105,3 +105,17 @@ decides to. Each `find` is given exactly as it stands in `sources/pl/tei/7789.xm
 **Column marks 47B–48B (chunk 0011 end / 0012 start): NOT a TEI fault; no patch.** See cruces, Stint 5, crux 1.
 
 ✅ 2026-12-04 orchestrator: stint-5 entries 1–3 folded in. 47/48 two-tier layout confirmed: TEI marks are the plate.
+
+## Stint 6 (C6f, chunks 0013–0015)
+
+1. **Col. 0058C, chunk 0015 p14 s6** (E11).
+   - `find`: `homo de aeque`
+   - `replace`: `homo de aequo`
+   - `why`: "E11: TEI 'de aeque' does not construe (an adverb governed by 'de', in a list of species 'vel bove vel cane'). The FIRST printing (our scan raw/scans/pl064/pl064.pdf p32, col. 58C, read at 600 dpi) sets 'æqu' with the last letter filled in at the line end; its notch reads as an e, as the TEI has it. The SECOND printing (raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf p33, col. 58C) prints 'de æquo' clean, the æ-spelling of 'equo' (horse); the next sentence has 'de equo'. Patch toward the construing printing; no marker."
+   - Grepped: matches `sources/pl/tei/7789.xml` once (line 3132).
+
+**Col. 0053B–C, chunk 0013 s58, ἄλογον / ἀνάλογον: NOT a TEI fault; no patch.** The TEI, the first printing (p30, 600 dpi) and the
+second printing (w2 p31) all print *Porphyrius ἄλογον dixit, id est proportionale, … quasi ἀνάλογον diceret, id est irrationaliter*.
+The swap is Migne's text in both printings; the English carries it with two `[cj:]` (cruces, Stint 6, crux 9).
+
+✅ 2026-12-04 orchestrator: stint-6 58C aequo folded in.

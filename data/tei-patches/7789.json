@@ -101,6 +101,12 @@
    "find": "substantia, veniens\nnationale disgregavit",
    "replace": "substantia, veniens\nrationale disgregavit",
    "why": "TEI typo: both printings rationale (C6e). Folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0058C",
+   "find": "homo de aeque",
+   "replace": "homo de aequo",
+   "why": "E11: first printing p32 aequ? with a filled last letter (= TEI e); second printing p33 aequo clean (C6f). Folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
   }
  ]
 }
