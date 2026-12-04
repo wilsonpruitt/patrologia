@@ -1,0 +1,91 @@
+{
+ "_note": "Stint-scoped plate-read record, C4c (stint 3 of 7) for 7773, 2026-12-03. MERGE INTO data/plate-reads.json under works.7773 (stints 1-2 wrote -a, -b). Corners read FIRST on every page. Our scan pp. 369-373 collated word by word against chunks 0007-0010 (cols 727C 'Ignorantia autem' to 735A 'analytice vero nunc.'); second printing consulted at every defect or difference site. RESULT: TEI = plate throughout the range; 0 markers fired; no text patch pending; one anchor-position observation (730D) in 7773-PENDING-TEI-PATCHES.md; no foot notes, no Greek type, no figures in the range.",
+ "7773": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 11)/2, corners read on p369 (727/728) to p373 (735/736)",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf, a different printing of PL 64; PDF page = (column - 7)/2 at these columns; corners read on p362 (731), p363 (734); p361 clipped; consulted at 729/730, 731A, 731B, 732C, 732D, 734C, 734D",
+  "reads": [
+   {
+    "page": "p369",
+    "from": "0727C",
+    "to": "0728D",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "727 / 728",
+    "found": "Left column from 727C 'Ignorantia autem' (CAPUT XII) to the foot, and the whole right column 728A-728D, collated word by word against chunk 0007: agrees. Band letters A-D on the TEI's anchor lines. No foot notes, no Greek, no figures."
+   },
+   {
+    "page": "p370",
+    "from": "0729A",
+    "to": "0730D",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "729 (blotted; same page top as second printing p361) / 730",
+    "found": "Collated word by word against chunks 0008-0009 (to 730D 'Et iterum si de a quidem' at the foot of the right column, 0009 s9): agrees. 729A band beside the CAPUT XIII head (TEI's lone [0729A]). 730D band letter one line above the TEI's [0730D] (pending file). No foot notes, no Greek, no figures."
+   },
+   {
+    "page": "p371",
+    "from": "0731A",
+    "to": "0732D",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "731 / 732",
+    "found": "Collated word by word against chunks 0009-0010: agrees. 731A 'a in c sit': the italic letter is worn and looks barred (e?) at 300 and 600 dpi, read uncertain; second printing p362 'c' clean; TEI c kept, nothing fired. 731B 'inconvertibilibus' one word (600 dpi). 732C 'inesse statim' printed. 732D 'subjectum signo' printed. Foot: ink blots only, no notes. No Greek, no figures."
+   },
+   {
+    "page": "p372",
+    "from": "0733A",
+    "to": "0734D",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "733 / 734 (blotted; second printing p363 reads 734)",
+    "found": "Collated word by word against chunk 0010: agrees. Running head misprints 'ORISTOTELIS'. 734A 'Haec autem omnia' flush at the column head (no paragraph break). 734C 'in demonstrativi scientiis' printed. 734D 'et demonstratio non quod' printed. No foot notes, no Greek, no figures."
+   },
+   {
+    "page": "p373",
+    "from": "0735A",
+    "to": "0735A",
+    "depth": "full",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "735 / 736",
+    "found": "Left column 735A from 'pium, si enim principia sunt' to 'analytice vero nunc.' (end of chunk 0010) collated word by word: agrees. The rest of the page (CAPUT XIX on) is chunk 0011, not collated in this stint. No foot matter in the part collated."
+   },
+   {
+    "page": "w2 p361",
+    "from": "0729A",
+    "to": "0730D",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "(left clipped) / -",
+    "found": "Second printing, consulted for p370's blotted corner: same page top (CAPUT XIII / 'A tia autem'); left margin and gutter clipped, so the 730D band cannot be read there."
+   },
+   {
+    "page": "w2 p362",
+    "from": "0731A",
+    "to": "0732D",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "731 / -",
+    "found": "Second printing, consulted at 731A ('a in c sit', c clean), 731B ('in-|convertibilibus'), 732C ('inesse statim'; 'et si' for 'etsi'; head 'quod qui erat esse'), 732D ('subjectum signo'; 'alteram est' where our scan has 'alterum', our scan construes)."
+   },
+   {
+    "page": "w2 p363",
+    "from": "0734A",
+    "to": "0734D",
+    "depth": "read",
+    "date": "2026-12-03",
+    "corners_checked": true,
+    "corners_read": "- / 734",
+    "found": "Second printing, consulted at 734A-D: 'in demonstrativi scientiis' (as our scan); 'si impar illud insit' where our scan has 'aliud' (our scan construes); 'et demonstratio non quod' (as our scan)."
+   }
+  ]
+ }
+}

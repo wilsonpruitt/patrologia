@@ -395,3 +395,141 @@ The double negations kept as printed are cruces 13, 18, 33, 39 and 40. No negati
 ### Clean sentences
 
 Every stamp in 0003–0006 not named in a crux above construed as printed without a choice worth recording.
+
+## Stint 3 (chunks 0007–0010)
+
+**Stint 3 (C4c, Opus, 2026-12-03).** Translated chunks **0007–0010** (cols 727C–735A, 3,750 Latin words, Lib. I capp. XII–XVIII). §0–§2
+and stint 2 are kept unchanged. Collated word by word at the plate on our scan pp. 369 (from 727C *Ignorantia autem*, CAPUT XII), 370, 371,
+372 and 373 (to 735A *analytice vero nunc.*; the rest of p373, CAPUT XIX on, is chunk 0011). Corners read first on every page: 727/728,
+729 (blotted)/730, 731/732, 733/734 (734 blotted), 735/736. p370's blotted 729 is fixed by the sequence and by the second printing's p361,
+which sets the same page top (*CAPUT XIII* / *A tia autem*); p372's blotted 734 is confirmed by the second printing's p363 (right corner
+734). p372's running head misprints *ORISTOTELIS* (head only, not text). Second printing (`pl064-w2`, page = (col − 7)/2, as §2)
+consulted at each site below: p361 (left margin clipped), p362 (corner 731), p363 (corner 734).
+
+**Apparatus fired in 0007–0010: 0 `[sic:]` · 0 `[var:]` · 0 `[d:]` · 0 `[cj:]` · 0 `[ed:]` · 0 `[nt:]` (no `[cn:]` exists).** No text
+patch is pending: at every site the TEI is the plate. One anchor-position observation is filed in `data/briefs/7773-PENDING-TEI-PATCHES.md`
+(730D). No E11 site: at every place where the two printings differ, our scan (= TEI) construes. No foot notes, no Greek type, no figures,
+no paragraph break the TEI lacks on pp. 369–373 (734A *Haec autem omnia* opens the right column flush, no indent; the TEI runs it on
+inside 0010 ⟦s18⟧, which is the plate).
+
+### Glossary additions (stint 3)
+
+| Latin | English | note |
+|---|---|---|
+| *imperitia* | unskilfulness | heads of capp. XII–XIII |
+| *deceptio; deceptivus; decipere* | deception; deceptive; to deceive | §0 *deceptio* |
+| *dispositio* | disposition | 727C |
+| *indivisio* | indivision | 728D *in indivisionibus*. Kept beside §0's *indivisibiliter* "indivisibly" |
+| *e contrario; e converso* | contrariwise; conversely | 727D, 729A; 728C, 729A |
+| *transponere* | to transpose | 728D |
+| *ordinatio* | ordering | 729D. Kept apart from stint 2's *coordinatio* "co-ordination" (729A) |
+| *stare; statur* | to stand / to come to a stand; a stand is made | capp. XV–XVIII |
+| *ire; abire; abitio* | to go; to go off; going-off | *in infinitum* "to infinity" |
+| *sursum; deorsum* | upward; downward | *in superius / in inferius* (735A) "above / below" |
+| *spatium* | interval | 732A, 735A |
+| *via* | way | 732A–C |
+| *finire; finitus; finite* | to limit; finite; finitely | 732C, 732D |
+| *transire; pertransire* | to pass through | 732D, 733C, 734B |
+| *quale; quantum; ad aliquid; facere / pati; ubi; quando* | of what sort; how much; towards something; to do / to undergo; where; when | the categories, 733A, 733D |
+| *substantia* | substance | 7784 |
+| *qualitas* | quality | 733B–C |
+| *acceptio* | taking | 734B |
+| *intentio* | intention | 734C |
+| *excedens* | exceeding | 734D |
+| *immittere; assumere* | to send in; to take on besides | 735A |
+
+### Observed at the plate, no change
+
+- **731A *ut si a in c sit*:** our scan p371 at 300 and 600 dpi shows an italic letter with what looks like a bar (*e*?); the type is worn and
+  the read is not certain. The second printing p362 prints *c* clean. The TEI's *c* construes; nothing changes, nothing fired.
+- **Printing differences where our scan (= TEI) construes, so nothing changes:** 732D *sed alterum est sic dicere* (second printing p362
+  *alteram*); 734C *si impar aliud insit* (p363 *illud*); 732C *etsi non una via* (p362 *et si*); CAPUT XVIII head *quod quid erat esse*
+  (732C; p362 *quod qui erat esse*).
+- **730D band:** on our scan p370 the band letter D stands at the line *autem non esse per hoc syllogizans, syllogizat dialec-*; the TEI's
+  [0730D] stands one line lower, before *Ad veritatem*. The English keeps the anchor where the Latin has it (no re-stamp). Filed in
+  `7773-PENDING-TEI-PATCHES.md`. Every other band in the range falls on the TEI's anchor line.
+- **0008 ⟦p1⟧ ⟦s1⟧ [0729A] and 0009 ⟦p2⟧ ⟦s1⟧ [0731C]** stand alone after the chapter heads, as stint 1's [0711C]. The plate prints the
+  band letter beside the head (729A beside *CAPUT XIII* at the top of p370; 731C beside *tum.* just above *CAPUT XVI*). Reproduced as is.
+
+### Cruces, chunks 0007–0010
+
+1. **0007 ⟦p1⟧ ⟦s3⟧ (727D) *Non sit enim a in nullo b indivisibiliter*; *si enim neque a in nullo c erit, neque c in nullo b erit*:** both
+   negations carried, as stint 2's crux 33: "let *a* not be in no *b* indivisibly"; "if neither will *a* be in no *c*, nor *c* be in no *b*".
+   The sense is "*a* is in no *b*". Printed thus (p369, left column).
+2. **0007 ⟦p1⟧ ⟦s4⟧ (727D) *primum enim dictum est in ipso a b non esse*:** construed "for it has been said that *a* is first not in *b*
+   itself", taking *primum* with the earlier "indivisibly".
+3. **0007 ⟦p1⟧ ⟦s5⟧ (728A) *neutrum in neutro erit*:** "neither will be in neither", as printed (sense: neither in the other).
+4. **0007 ⟦p1⟧ ⟦s8⟧ (728B):** a long run kept to the plate's commas. *quoniam impossibile est esse in b c, in quo nullo est a* "since it is
+   impossible for *c* to be in *b*, in none of which is *a*"; *non enim etiam vera erit, quae est a c propositio* "for the proposition which
+   is *a c* will not also be true", as printed.
+5. **0007 ⟦p1⟧ ⟦s11⟧ (728C) *In aliquo … sed in aliquo*:** "in something", close to the word (partly true and partly false), both times.
+6. **0007 ⟦p1⟧ ⟦s13⟧–⟦s14⟧ (728C–D) *neque in a omni erit*; *neque in b nullo erit*:** "will not be in every *a* either"; "will not be in no
+   *b* either": both negations carried in ⟦s14⟧ (7a).
+7. **0007 ⟦p1⟧ ⟦s16⟧ (728D) *in indivisionibus*:** "in indivisions" (glossary above).
+8. **0008 ⟦p2⟧ ⟦s14⟧ (729D) *affirmativa enim accipiatur*:** the subjunctive rendered "for it is to be taken affirmative".
+9. **0008 ⟦p2⟧ ⟦s15⟧ (729D–730A) *ut animal in scientia, scientia autem ut in musica, neque utique a in nullo d, neque d in nullo b esse*:**
+   the second *ut* is kept where Migne sets it ("but knowledge, as, in music"). The *neque … nullo … neque … nullo* pair hangs on *nihil
+   prohibet* and is carried with every negation: "nor, again, *a* being in no *d*, nor *d* in no *b*".
+10. **0009 ⟦p1⟧ ⟦s1⟧ (730C) *et quidem monstrare possibilis est*:** *possibilis* has no noun but *syllogismus*; rendered "and indeed the one
+    is able to exhibit", the affirmative being set against *Sed privativus* in ⟦s2⟧. Nothing supplied beyond "the one".
+11. **0009 ⟦p1⟧ ⟦s5⟧ (730D):** the segmenter ran *Quare … dialectice.* and *Ad veritatem … sic.* together across [0730D]. The English keeps
+    both under the one id, per §1.
+12. **0009 ⟦p1⟧ ⟦s6⟧ (730D) *Quoniam autem est quod ipsum quidem de alia praedicatur, non secundum accidens*:** printed *de alia* (both our
+    scan and the TEI); the clause has no apodosis as printed (stint 1's crux 12). "of another".
+13. **0009 ⟦p1⟧ ⟦s7⟧ (730D) *cum enim non sit alterum, aliquod album est*:** "for when it is not some other thing, it is some white thing".
+    *secundum se* "according to themselves".
+14. **0009 ⟦p1⟧ ⟦s9⟧ (731A) *et f in a, et hoc in b*:** printed thus; rendered as printed.
+15. **0009 ⟦p1⟧ ⟦s14⟧ (731B) *Sed inconvertibilibus non similiter se habet*:** printed as one word on our scan p371 (600 dpi, no space after
+    *in*) and on the second printing p362 (*in-|convertibilibus*, hyphenated at the line end). Both printings agree with the TEI, and the
+    word construes, so nothing is fired and the English renders it: "But with inconvertibles". The same sentence goes on to things "equally
+    predicable"; the plate's word is kept.
+16. **0009 ⟦p1⟧ ⟦s13⟧ (731B) *ut si a non inest b nulli aut primo*:** "as if *a* is not in *b*, in none, either first", as stint 2's crux 40.
+17. **0009 ⟦p3⟧ ⟦s5⟧ (731D) *Neque enim si … contingentia sunt ad invicem … nihil differt*:** *contingentia* here is from *contingere* "to
+    touch", "touching one another" (the terms with no middle between). This is a split from §0's *contingere* "to be possible / to happen".
+    *Neque … nihil* is kept as "not even if … : it makes no difference", as stint 2's crux 18.
+18. **0009 ⟦p3⟧ ⟦s7⟧ (731D) *An non a quo jam prima sint infinita … nihil differt?*:** all three negations carried: "Or is it not so, that
+    from which they are already first infinite, whether at once or not at once, makes no difference?"
+19. **0009 ⟦p4⟧ ⟦s1⟧ (731D) *in privata demonstratione*:** printed *privata*, not *privativa*; rendered "privative" (the sense of *privata*
+    as an adjective of demonstration).
+20. **0009 ⟦p4⟧ ⟦s4⟧ (732A) *ipsum igitur b c, et semper alterum spatium necesse est ire in immediata*:** "this *b c* itself, then, and always
+    the one interval, must go to immediates", as printed.
+21. **0009 ⟦p4⟧ ⟦s17⟧ (732C) *si quidem et inesse statim*:** printed *statim* on both printings (our scan p371; second printing p362), not
+    *statur*, the chapter's word. It is a real word, so nothing is fired; rendered "at once", as printed.
+22. **0010 ⟦p1⟧ ⟦s1⟧ (732C) *Sed quid in illis qui quidem logice speculantur*:** "But what it is in those who indeed contemplate logically".
+23. **0010 ⟦p1⟧ ⟦s3⟧ (732D) *sed non quod subjectum signo, album sit*:** printed *signo* on both printings (our scan p371; second printing
+    p362). Construed as the verb, "I mark": "but not that the subject I mark is white". Not geometry's *signum* "point" (stint 2's glossary).
+24. **0010 ⟦p1⟧ ⟦s9⟧–⟦s11⟧ (733A–B):** the run of *quod quidem illud est … aliquod illud* is kept to the words: "that very thing, or some that
+    very thing"; ⟦s10⟧ carries *non … neque … neque* as "not, neither … nor".
+25. **0010 ⟦p1⟧ ⟦s13⟧ (733B) *Species enim valeant, et genera, monstra enim sunt*:** *valeant* "let them fare well" (a dismissal); *monstra*
+    "monsters". *species* keeps §0's "species". *nihil ad rationem* "nothing to reason" (§0's split: not the defining account here).
+26. **0010 ⟦p1⟧ ⟦s15⟧ (733C) *An enim sicut substantia praedicabitur, aut ut genus, aut ut differentia praedicari?*:** the change from future to
+    infinitive is kept: "For will it be predicated as substance, or to be predicated either as genus or as difference?"
+27. **0010 ⟦p1⟧ ⟦s16⟧ (733D) *sed quoniam neque in sursum, infinita sunt*:** "but that neither upward are they infinite", the plate's comma
+    not followed into the English. *aut aliorum nullo, nisi* "or of none of the others, except": both negations carried.
+28. **0010 ⟦p1⟧ ⟦s18⟧ (733D–734A):** the segmenter ran two sentences together across [0734A] (*Suppositum … modum.* and *Haec autem omnia …*).
+    The English keeps both under the one id, per §1. *non quod alterum aliquod esse dicitur, sed ipsum de aliis* kept to the words.
+29. **0010 ⟦p1⟧ ⟦s26⟧ (734C) *in demonstrativi scientiis*:** printed *demonstrativi* on both printings (our scan p372; second printing p363),
+    not *demonstrativis*. It is a real form and construes as a genitive, so nothing is fired: "in the sciences of the demonstrative".
+30. **0010 ⟦p1⟧ ⟦s27⟧ (734C–D) *Iterum enim si impar aliud insit, cui inerat existenti hoc … erit iis quae insunt ipsi*:** *impar* taken as
+    subject: "if the odd is in something else, in which this was in, existing"; *erit iis* "it will be to those things which are in it".
+    The second printing p363 has *illud* for *aliud*; our scan (= TEI) construes, so nothing changes.
+31. **0010 ⟦p1⟧ ⟦s29⟧ (734D) *Neque tamen quaecunque … neque haec … neque esset definire*:** all three negations carried.
+32. **0010 ⟦p1⟧ ⟦s30⟧ (734D) *et demonstratio non quod necesse est principia esse*:** printed thus on both printings (our scan p372; second
+    printing p363). Construed as printed: "both that demonstration not, that it is necessary that there be principles". The clause is
+    defective as printed and is not completed. *juxta principium* "at the beginning" (of the treatise).
+33. **0010 ⟦p1⟧ ⟦s32⟧ (735A) *Intus enim immittendo terminum, sed non assumendo*:** "by sending a term within, but not by taking one on
+    besides". *interius media* "the middles further within".
+
+### Polarity read (7a), chunks 0007–0010
+
+The negators were counted per stamp (Latin) against the English, by script, then read by eye. Two count differences remain; both are
+construction:
+
+- 0009 ⟦p4⟧ ⟦s2⟧ *non contingens neque … neque* → "not possible either … nor" (*neque* as "either" under "not").
+- 0010 ⟦p1⟧ ⟦s22⟧ *nescimus, neque … neque* → "do not know, nor … nor" (*nescimus* is not counted by the script).
+
+The double negations kept as printed are cruces 1, 3, 6, 9, 16, 17, 18, 27 and 31. No negation was dropped or added.
+
+### Clean sentences
+
+Every stamp in 0007–0010 not named in a crux above construed as printed without a choice worth recording.
