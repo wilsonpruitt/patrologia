@@ -1698,28 +1698,40 @@
    "result": "Checked zero: no foot-of-page apparatus of any layer on any of the 17 pages (foot of p524 carries only the signature PATROL. LXIV. 33; a raised speck at 1029B is not a key). No Greek, no figure or table. Plate paragraphs = the TEI's 24."
   },
   {
-     "idno": "7781",
-     "series": "pl",
-     "volume": 64,
-     "tier": 3,
-     "coverage": "full",
-     "notes_recovered": 2,
-     "notes_placed": 2,
-     "columns": "1173B-1216D (whole work)",
-     "method": "Every plate page read in full, 2026-12-03, by the C3a stint, corners read first on every page: our scan raw/scans/pl064/pl064.pdf pp. 594-615, PDF page = (column + 15)/2; second printing raw/scans/pl064-w2 PDF page = (column - 13)/2 (p580, 594-596, 600 corners read).",
-     "result": "Two asterisk-layer notes, both at the foot of p614: * after negotio (1214C) and ** after non relinquit (1214D); both injected (the ** key taught to the scripts by the orchestrator 2026-12-03). No numbered notes. Four figures (f01-f03 the Themistius/Cicero trees and stroke; f04 the comparison table, transcribed) in data/plate-figures/7781. Migne's inline [F. recte] at 1210B is in the TEI."
+   "idno": "7781",
+   "series": "pl",
+   "volume": 64,
+   "tier": 3,
+   "coverage": "full",
+   "notes_recovered": 2,
+   "notes_placed": 2,
+   "columns": "1173B-1216D (whole work)",
+   "method": "Every plate page read in full, 2026-12-03, by the C3a stint, corners read first on every page: our scan raw/scans/pl064/pl064.pdf pp. 594-615, PDF page = (column + 15)/2; second printing raw/scans/pl064-w2 PDF page = (column - 13)/2 (p580, 594-596, 600 corners read).",
+   "result": "Two asterisk-layer notes, both at the foot of p614: * after negotio (1214C) and ** after non relinquit (1214D); both injected (the ** key taught to the scripts by the orchestrator 2026-12-03). No numbered notes. Four figures (f01-f03 the Themistius/Cicero trees and stroke; f04 the comparison table, transcribed) in data/plate-figures/7781. Migne's inline [F. recte] at 1210B is in the TEI."
   },
   {
-     "idno": "7773",
+   "idno": "7773",
+   "series": "pl",
+   "volume": 64,
+   "tier": 3,
+   "coverage": "full",
+   "notes_recovered": 0,
+   "notes_placed": 0,
+   "columns": "711C-762B (whole work)",
+   "method": "Every plate page read in full, 2026-12-03, by the C4a stint, corners read first on all 26 pages: our scan raw/scans/pl064/pl064.pdf pp. 361-386, PDF page = (column + 11)/2; second printing raw/scans/pl064-w2 PDF page = (column - 7)/2 at these columns (p352 = 711/712).",
+   "result": "Checked zero on every layer (foot matter = signatures on p362, p378 only). Migne's inline brackets 717C [inest enim], 721D [F. quoad], 722A [an. quaedam?] are in the TEI. No Greek type, no figures. Plate paragraphs = the TEI's. p386 shared with 7787 (C7 begins 761C below a double rule)."
+  },
+  {
+     "idno": "7788",
      "series": "pl",
      "volume": 64,
      "tier": 3,
      "coverage": "full",
      "notes_recovered": 0,
      "notes_placed": 0,
-     "columns": "711C-762B (whole work)",
-     "method": "Every plate page read in full, 2026-12-03, by the C4a stint, corners read first on all 26 pages: our scan raw/scans/pl064/pl064.pdf pp. 361-386, PDF page = (column + 11)/2; second printing raw/scans/pl064-w2 PDF page = (column - 7)/2 at these columns (p352 = 711/712).",
-     "result": "Checked zero on every layer (foot matter = signatures on p362, p378 only). Migne's inline brackets 717C [inest enim], 721D [F. quoad], 722A [an. quaedam?] are in the TEI. No Greek type, no figures. Plate paragraphs = the TEI's. p386 shared with 7787 (C7 begins 761C below a double rule)."
+     "columns": "831B-876C (whole work)",
+     "method": "Every plate page read, 2026-12-03, by the C5a stint, corners first. Our scan raw/scans/pl064/pl064.pdf is incomplete and out of order here: p421 = 831/832, p422 = 833/834, p423 = 839/840, p424-p432 = 841-858, p433 = 859/860, p434 = 861/862, re-photographs p435-p437, p438 = 865/866, p439-p444 = 847-857; it LACKS 835-838, 863-864, 867-878. Those read on the third copy raw/scans/pl064-w3/pl64-w3.pdf (first printing, page = (col + 13)/2). Second printing raw/scans/pl064-w2 page = (col - 9)/2 for site checks.",
+     "result": "Checked zero on every layer (numbered, asterisk, letter). No figures (letter schemes and set-off lists are text). One Greek phrase (841C) = TEI. Plate paragraphs = the TEI's (three indented openings; the rest are lists)."
   },
   {
    "idno": "7782",

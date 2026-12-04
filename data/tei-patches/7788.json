@@ -1,0 +1,103 @@
+{
+ "note": "Corrections to the Corpus Corporum TEI for 7788 (De syllogismo hypothetico, PL 64.831B-876C), applied by chunk-work.mjs BEFORE the transform. Read at the plate in stint 1 (C5a, 2026-12-03). SCAN MAP (corners read on every page): OUR SCAN raw/scans/pl064/pl064.pdf has p421 = 831/832, p422 = 833/834, then NO LEAVES FOR COLS 835-838 (p423 = 839/840), p424-p432 = 841/842 ... 857/858, p433 = 859/860, p434 = 861/862, then re-photographs out of order (p435 = 843/844, p436 = 845/846, p437 = 843/844, p438 = 865/866, p439 = 847/848, p440 = 849/850 ... p444 = 857/858); it lacks cols 835-838, 863-864 and 867-878. THIRD COPY raw/scans/pl064-w3/pl64-w3.pdf (a Google scan of the FIRST printing, same setting as our scan): PDF page = (column + 13)/2, corners read on p424 = 835/836, p425 = 837/838 and p436-p444 = 859/860 ... 875/876; cols 835-838 and 859-876C were read on it. SECOND PRINTING raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf: PDF page = (column - 9)/2 (p411 = 831/832, p412 = 833/834, p413 = 835/836, p414 = 837/838, p415 = 839/840, corners read). PARAGRAPH BREAKS: the plate sets only three indented first lines in the work: the opening 'Cum in omnibus' (831B), Book II's 'Conditionalium propositionum' (859B, under the head LIBER SECUNDUS.), and 'Ac de his quidem' (873B, after the full-width list of sixteen propositions); all three are already paragraph starts in the TEI, so no paragraph patch is written. The other set-off blocks (849C, 852D-853A, 853A-B, 855D-856A, 863C-D, 867D, 868B-C, 873A-874B) are lists of propositions, set flush with the text resuming flush after them, and the TEI carries each as a <list>. Book I (831B-859A/860A) is therefore ONE printed paragraph of ~8,000 words. NOTES: none, of any layer (numbered, asterisk, letter), on any page 831-876. FIGURES: none (the letter schemes and the lists are text). GREEK: one phrase, 841C Περὶ ἑρμηνείας, read at 900 dpi on our scan p424: agrees with the TEI.",
+ "patches": [
+  {
+   "col": "0832C",
+   "find": "sed ni sola praedicatione",
+   "replace": "sed in sola praedicatione",
+   "why": "Digitization fault: TEI 'ni sola'; the plate prints 'in sola' (our scan p421, 832C; second printing p411 the same).",
+   "work": "De syllogismo hypothetico (PL 64)"
+  },
+  {
+   "col": "0832C",
+   "find": "nisi ex praedicativi propositionibus",
+   "replace": "nisi ex praedicativis propositionibus",
+   "why": "E11: TEI 'praedicativi propositionibus' (does not agree) follows the FIRST printing, which sets 'praedicativi' at line end with a mark where the s should stand (our scan p421, 832C, 600 dpi). The SECOND printing (p411, 832C) prints 'praedicativis propositionibus' clean. Patched toward the construing printing; no marker.",
+   "work": "De syllogismo hypothetico (PL 64)"
+  },
+  {
+   "col": "0833A",
+   "find": "veluti cum diciamus: si peperit",
+   "replace": "veluti cum dicimus: si peperit",
+   "why": "Digitization fault: TEI 'diciamus' (a non-word); the plate prints 'dicimus' (our scan p422, 833A; second printing p412 the same).",
+   "work": "De syllogismo hypothetico (PL 64)"
+  },
+  {
+   "col": "0833A",
+   "find": "si homo est, anima, est,",
+   "replace": "si homo est, anima est,",
+   "why": "E11: TEI 'anima, est' (a comma splitting subject from verb) follows the FIRST printing, which sets 'anima. est,' with a low point after 'anima' (our scan p422, 833A, 600 dpi). The SECOND printing (p412, 833A) prints 'anima est,' with no point. Patched toward the construing printing. Both printings print 'anima', not 'animal': that is Migne's word and is left to the English (crux, [cj:]).",
+   "work": "De syllogismo hypothetico (PL 64)"
+  },
+  {
+   "col": "0834C",
+   "find": "in contraris, et in contrariorum",
+   "replace": "in contrariis, et in contrariorum",
+   "why": "TEI 'contraris' (a non-word): the first printing's type is worn here ('contr.ri's', our scan p422, 834C, 600 dpi: the a worn and a gap with a tick before the s, room for -rii-); the SECOND printing (p412, 834C) prints 'contrariis' clean. Patched toward the clean printing; no marker.",
+   "work": "De syllogismo hypothetico (PL 64)"
+  },
+  {
+   "col": "0835C",
+   "find": "consequentia per teminorum",
+   "replace": "consequentia per terminorum",
+   "why": "Digitization fault: TEI 'teminorum'; the plate prints 'terminorum' (third copy p424, 835C; second printing p413 the same).",
+   "work": "De syllogismo hypothetico (PL 64)"
+  },
+  {
+   "col": "0836B",
+   "find": "<hi>b</hi> e se consequentiam",
+   "replace": "<hi>b</hi> esse consequentiam",
+   "why": "TEI 'e se' (split non-word): the first printing's first s is worn to a faint stroke ('e-se', third copy p424, 836B, 600 dpi); the SECOND printing (p413, 836B) prints 'a et b esse consequentiam' clean. Patched; no marker.",
+   "work": "De syllogismo hypothetico (PL 64)"
+  },
+  {
+   "col": "0837A",
+   "find": "igitur selae duae",
+   "replace": "igitur solae duae",
+   "why": "Digitization fault: TEI 'selae'; the plate prints 'solae' (third copy p425, 837A).",
+   "work": "De syllogismo hypothetico (PL 64)"
+  },
+  {
+   "col": "0837D",
+   "find": "tantum termini-dupli antur.",
+   "replace": "tantum termini duplicantur.",
+   "why": "TEI 'termini-dupli antur' (an invented hyphen and a split non-word): the first printing sets 'termini dupli antur' with no hyphen and a gap where the c is worn away (third copy p425, 837D); the SECOND printing (p414, 837D) prints 'termini duplicantur' clean. Patched; no marker.",
+   "work": "De syllogismo hypothetico (PL 64)"
+  },
+  {
+   "col": "0838D",
+   "find": "ante converso prima simplex",
+   "replace": "an e converso prima simplex",
+   "why": "Digitization fault: TEI 'ante converso'; the plate prints 'an e converso' (third copy p425, 838D).",
+   "work": "De syllogismo hypothetico (PL 64)"
+  },
+  {
+   "col": "0839B",
+   "find": "Per primam hoe modo",
+   "replace": "Per primam hoc modo",
+   "why": "Digitization fault: TEI 'hoe'; the plate prints 'hoc' (our scan p423, 839B).",
+   "work": "De syllogismo hypothetico (PL 64)"
+  },
+  {
+   "col": "0839C",
+   "find": "contradict one dissentiant",
+   "replace": "contradictione dissentiant",
+   "why": "TEI 'contradict one' (split non-word): the first printing's i is worn ('contradict'one', our scan p423, 839C); the SECOND printing (p415, 839C) prints 'contradictione' clean. Patched; no marker.",
+   "work": "De syllogismo hypothetico (PL 64)"
+  },
+  {
+   "col": "0839D",
+   "find": "neque in u las partes",
+   "replace": "neque in ullas partes",
+   "why": "TEI 'u las' (split non-word): the first printing sets 'in u'las' with a worn l between u and las (our scan p423, 839D, the width of one letter); 'neque in ullas partes' construes. The SECOND printing (p415, 839D) resets it as 'neque in nullas partes' (a double negative with neque); the crux records it. Patched to the first printing's letters; no marker.",
+   "work": "De syllogismo hypothetico (PL 64)"
+  },
+  {
+   "col": "0840A",
+   "find": "hominem necesse est eor habere",
+   "replace": "hominem necesse est cor habere",
+   "why": "Digitization fault: TEI 'eor'; the plate prints 'cor' (our scan p423, 840A).",
+   "work": "De syllogismo hypothetico (PL 64)"
+  }
+ ]
+}
