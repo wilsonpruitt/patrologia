@@ -1,6 +1,26 @@
 # Next session — resume note
 
-## ▶ 2026-12-03 (latest) — TIER C OPENED: Wilson "opus go for all of C"; C1 *De divisione* (7784) stint 1 RUNNING
+## ▶ 2026-12-04 (latest) — TIER C1–C7 ALL BUILT LOCALLY, preflight 11/11 "Clear to deploy"; NOTHING deployed or pushed (60 local commits on master)
+- Wilson 2026-12-03: "Let's do C1-7 tonight" (Opus, ≈15M). All seven works translated, blind-read, plate reads merged, DRAFT about + RECENT,
+  lookup rebuilt (~/.venvs/collatinus-arm/bin/python scripts/build-lookup.py), preflight OK (0a31eae5). C8–C14 NOT approved.
+  | work | idno | blind read (sites/ours) |
+  |---|---|---|
+  | C1 De divisione | 7784 | 2/1 |
+  | C2 Elenchi sophistici | 7772 | 3/0 |
+  | C3 De differentiis topicis | 7781 | 3/0 |
+  | C4 Posteriora analytica | 7773 | 5/1 (744B fixed) |
+  | C5 De syllogismo hypothetico | 7788 | 26/3 (860C Latin non; 855B–C, 859C English re-pointed) |
+  | C6 Dialogi in Porphyrium | 7789 | 9/3 (*hoc esse A quod B* inverted ×3) |
+  | C7 Introductio + De syllogismo categorico | 7787 | 25/1 (798A) |
+- ⬜ **Wilson owes:** read the 7 DRAFT about texts (data/work-about.json) + RECENT lines → strip DRAFT → ONE deploy (its own OK) → push
+  (its own OK) → englishState "ours" (its own OK). Decisions: 7784 s316 "gender"; 7772 1032B *negando non esse*; 7781 "from effects";
+  7773 doubled negatives carried literally (726A reads as a "yes"); 7788 line-break word joins (*inaequimoda*, 859B/863B/864A);
+  7787: 14 logged printed reversals rendered WITHOUT `[cj:]` (list in 7787 cruces "after the blind read") — mark them as C5/C6 did?
+- Tier rulings recorded in BOETHIUS-TIER-C-BRIEF.md "Orchestrator rulings" (inline brackets translated; word joins; *hoc esse A quod B*).
+- ⚠ chunk-work.mjs REWRITES data/plate-notes/coverage.json even with --out: back it up and restore around any dry run.
+- ⚠ fold2.py chained with `;` let two commits claim patches that had not applied (fixed by follow-ups ba5c2773, 75bbd45c): chain with `&&`.
+
+## ▶ 2026-12-03 — TIER C OPENED: Wilson "opus go for all of C"; C1 *De divisione* (7784) stint 1 RUNNING
 - Brief `data/briefs/BOETHIUS-C1-BRIEF.md` (e6728122): two stints + blind read, ≈0.75M; maps calibrated pl064 (col+11)/2, w2 (col−9)/2.
 - Wilson, shown the Tier C total (515K words ≈ 54–62M): **"Let's do C1-7 tonight"** → C1–C7 approved, Opus, ≈15M. C8–C14 NOT approved.
   Shared brief `data/briefs/BOETHIUS-TIER-C-BRIEF.md` (page maps for C2–C7 calibrated at the corners; A8 figure machinery for diagrams).
