@@ -18,19 +18,19 @@ const read = f => fs.readFileSync(path.join(ROOT, f), 'utf8');
 
 // Recently Englished is editorial: newest first. Prepend when a work ships.
 const RECENT = [
-  // — 2026-12-04 session: Boethius's Introduction to Categorical Syllogisms and On the Categorical Syllogism (two books): the square of opposition, conversion, the three figures and their moods. DRAFT (Wilson to read).
+  // — 2026-12-04 session: Boethius's Introduction to Categorical Syllogisms and On the Categorical Syllogism (two books): the square of opposition, conversion, the three figures and their moods.
   'pl/64/de-syllogismo-categorico',
-  // — 2026-12-04 session: Boethius's first commentary on Porphyry's Isagoge, two dialogues with Fabius on genus, species, difference, property and accident. DRAFT (Wilson to read).
+  // — 2026-12-04 session: Boethius's first commentary on Porphyry's Isagoge, two dialogues with Fabius on genus, species, difference, property and accident.
   'pl/64/dialogi-in-porphyrium',
-  // — 2026-12-04 session: Boethius on hypothetical syllogisms, two books: conditional propositions, their three figures, and which combinations conclude. DRAFT (Wilson to read).
+  // — 2026-12-04 session: Boethius on hypothetical syllogisms, two books: conditional propositions, their three figures, and which combinations conclude.
   'pl/64/de-syllogismo-hypothetico',
-  // — 2026-12-04 session: Boethius's Latin translation of Aristotle, Posterior Analytics, two books on demonstration, scientific knowledge, definition and the first principles. DRAFT (Wilson to read).
+  // — 2026-12-04 session: Boethius's Latin translation of Aristotle, Posterior Analytics, two books on demonstration, scientific knowledge, definition and the first principles.
   'pl/64/interpretatio-posteriorum-analyticorum-aristotelis',
-  // — 2026-12-03 session: Boethius, On the Different Topics, four books on the places of argument, dialectical and rhetorical, Themistius's division set beside Cicero's; Migne's diagrams traced, his table transcribed. DRAFT (Wilson to read).
+  // — 2026-12-03 session: Boethius, On the Different Topics, four books on the places of argument, dialectical and rhetorical, Themistius's division set beside Cicero's; Migne's diagrams traced, his table transcribed.
   'pl/64/de-differentiis-topicis',
-  // — 2026-12-03 session: Boethius's Latin translation of Aristotle, Sophistical Refutations, two books: the fallacies that only seem to refute, and how each is answered. DRAFT (Wilson to read).
+  // — 2026-12-03 session: Boethius's Latin translation of Aristotle, Sophistical Refutations, two books: the fallacies that only seem to refute, and how each is answered.
   'pl/64/interpretatio-elenchorum-sophisticorum-aristotelis',
-  // — 2026-12-03 session: Boethius, On Division, the four kinds of division (genus into species, whole into parts, word into meanings, by accident) and the rules for dividing well; printed by Migne as one unbroken paragraph. DRAFT (Wilson to read).
+  // — 2026-12-03 session: Boethius, On Division, the four kinds of division (genus into species, whole into parts, word into meanings, by accident) and the rules for dividing well; printed by Migne as one unbroken paragraph.
   'pl/64/de-divisione',
   // — 2026-12-02 session: Boethius, Against Eutyches and Nestorius, on one person and two natures in Christ, with the definitions of nature and person and their Greek equivalents; three of Migne's notes translated.
   'pl/64/de-persona-et-naturis-duabus',
