@@ -182,6 +182,24 @@
    "find": "secundae quidem figurae in\naequimodas complexiones",
    "replace": "secundae quidem figurae\ninaequimodas complexiones",
    "why": "Word division at a line break: both printings (third copy p438, second printing p427) in | aequimodas, no hyphen; only inaequimodas construes (C5d; orchestrator confirms). Folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0864A",
+   "find": "omnes figurae tertiae in\n<pb n=\"0864A\"/>\naequimodas propositiones:",
+   "replace": "omnes figurae tertiae\n<pb n=\"0864A\"/>\ninaequimodas propositiones:",
+   "why": "Word division at a column break: neither printing hyphenates in | aequimodas; only inaequimodas construes (C5e; as 859B/863B). The pb is kept unchanged. Folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0864A",
+   "find": "a secundae, figurae primodo\nmodo.",
+   "replace": "a secundae figurae primo\nmodo.",
+   "why": "Digitization fault: both printings secundae figurae pri-|mo (C5e). Folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0867C",
+   "find": "tali demonstratur exemplo; si sit",
+   "replace": "tali demonstratur exemplo: si sit",
+   "why": "Punctuation: colon in both printings (C5e). Folded in by orchestrator 2026-12-03, chunk edited in place (stamps unchanged)."
   }
  ]
 }

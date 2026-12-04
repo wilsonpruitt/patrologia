@@ -56,3 +56,20 @@ Migne's in both printings and stay. ⚠ The two word-division entries (0859B, 08
 orchestrator confirms or declines; the English already reads "non-equimodal" at both.
 
 ✅ 2026-12-04 orchestrator: stint-4 entries folded in (all five; the two line-break word divisions 859B/863B confirmed as single words).
+
+## Stint 5 (C5e, 2026-12-04; chunks 0008–0009)
+
+Finds are given EXACTLY as they stand in `sources/pl/tei/7788.xml` (`\n` = the TEI's line break; each find checked to occur ONCE;
+the one `<pb …/>` in a find is kept unchanged in its replacement).
+
+| col. | sentence | TEI (find) | patch to (replace) | evidence | kind |
+|---|---|---|---|---|---|
+| 0863D/0864A | 0009 s6 | `omnes figurae tertiae in\n<pb n="0864A"/>\naequimodas propositiones:` (TEI lines 2137–2139) | `omnes figurae tertiae\n<pb n="0864A"/>\ninaequimodas propositiones:` | first printing (third copy p438): *in* ends col. 863D, *æquimodas* begins col. 864A, no hyphen; second printing p427: *tertiæin* ends the line, *æquimodas* begins the next, no hyphen; only *inaequimodas* construes (s5 *ut non aequimodae propositiones ponantur*; s8–s96 are the non-equimodal modes) | word division at a column break (same class as stint 4's 859B/863B) |
+| 0864A | 0009 s9 | `a secundae, figurae primodo\nmodo.` (TEI lines 2150–2151) | `a secundae figurae primo\nmodo.` | third copy p438: *a secundæ figuræ pri-\|mo modo.*, no comma; second printing p427 the same | digitization fault (comma inserted; *primo* + *modo* run together) |
+| 0867C | 0009 s96 | `tali demonstratur exemplo; si sit` (TEI line 2360) | `tali demonstratur exemplo: si sit` | colon in both printings: third copy p440, second printing p429 | punctuation, plate clean |
+
+Not filed (kept as the TEI has it): the list 863C (0008), whose printed line breaks run the four *si non est a* complexions across
+lines 3–5 (= both printings); 865B *inanimatnm* on the first printing (turned *u*; = TEI *inanimatum*); 867A *firma conclusio;*
+(first printing = TEI; second printing a colon).
+
+✅ 2026-12-04 orchestrator: stint-5 entries folded in (864A inaequimodas with the pb kept, 864A primo, 867C colon).

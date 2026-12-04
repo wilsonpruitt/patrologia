@@ -533,3 +533,91 @@ checked), s33, s35 (the `[cj:]`), s37–s47 (the eight destroying modes: each va
 equimodal/non-equimodal schemes, line by line against the plate), s11–s24 (modes 1–4, each conclusion and each *c*-assumption), s26–s47
 (modes 5–8, where the three `[cj:]` at s15, s32, s44 were found; every other step valid), s48–s51. Apart from the four `[cj:]` sites, no
 polarity reversal found.
+
+## Stint 5 (chunks 0008–0009)
+
+C5e, Opus, 2026-12-04. Translated chunk 0008 (the five-line list of equimodal complexions, 863C) and chunk 0009 (863C–867C,
+`⟦s1⟧`–`⟦s101⟧`, the third figure, ending *Omnes autem aequimodae propositiones sunt hujusmodi:* above the list that is chunk 0010).
+**Our scan lacks these columns**: collated word by word on the **third copy (first printing) p438 (863/864, from the 863C list), p439
+(865/866), p440 (867/868, to 867C)**, corners read on each (p439's left corner ink-damaged, *8?5*; 866 at the right and the sequence
+fix it), so page = (col + 13)/2 holds. **Second printing** read at every site below: **p427 (863/864), p428 (865/866), p429 (867/868)**;
+p429's corners are misprinted **967 / 968** (the text is 867/868, = page = (col − 9)/2). §0–§2 and Stints 2–4 kept unchanged.
+
+**Apparatus fired in 0008–0009: 0 `[sic:]` · 0 `[var:]` · 0 `[d:]` · 2 `[cj:]` · 0 `[ed:]` · 0 `[nt:]`.** No notes, no figures, no
+Greek on these pages (a checked zero). Band letters at the TEI's anchors throughout (863D, 864A–D, 865A–D, 866A–D, 867A–C).
+
+### Glossary additions (keep)
+
+| Latin | English | Notes |
+|---|---|---|
+| *constantia* | constancy | 863C s1 |
+| *imbecillus* | weak | s1 *imbecillam conclusionem* |
+| *mortuus; corporeus; canis vivens* | dead; corporeal; a living dog | the examples of 864B–866B |
+| *protinus* | forthwith | s61, s96 *fiet protinus syllogismus* |
+| *adesse* | to be present | s81 |
+| *constringere; perducere; cadere* | to bind; to bring through; to befall | s89, s78, s96 |
+| *firma conclusio; perfecta conclusio; rata conclusio* | firm / perfect / fixed conclusion | s87, s77, s82 (§0 *ratus* kept) |
+
+### Plate and printing sites (PENDING patches: `data/briefs/7788-PENDING-TEI-PATCHES.md`; the English renders the plate)
+
+- **863D/864A (0009 s6) *omnes figurae tertiae in | aequimodas propositiones*. Read "non-equimodal", no marker; filed as one word.**
+  First printing (third copy p438): *in* is the last word of col. 863D and *æquimodas* the first of col. 864A, no hyphen; second
+  printing (p427, a different setting): *tertiæin* closes its line and *æquimodas* opens the next, no hyphen. The plate does not decide
+  the division (the break is the first hypothesis, as stint 4's 859B/863B). Only *inaequimodas* construes: s5 has just said the third
+  figure's syllogisms come about *ita ut non aequimodae propositiones ponantur*, and the list is the eight non-equimodal propositions
+  that s13–s96 work through. English: "all the third figure's [0864A] non-equimodal propositions".
+- **864A (0009 s9) TEI *a secundae, figurae primodo modo* → plate *a secundae figurae primo modo*.** Both printings (p438; p427):
+  *secundæ figuræ pri-|mo modo*, no comma. Digitization fault. "from the first mode of the second figure".
+- **867C (0009 s96) *exemplo; si sit* → *exemplo: si sit*.** Colon in both printings (p440; p429). English colon.
+- **863C list (0008).** = TEI in both printings (p438; p427, its own comma in *non est, c*). Lines 1–2 carry four clauses each (the
+  four *si est a* complexions in pairs); lines 3–5 carry 3 + 3 + 2 clauses, so the *si non est a* complexions run across the printed
+  line breaks (*b, c | b, non c | non b, c | non b, non c*: line 3 ends after the first clause of the second pair). Migne's setting;
+  English keeps the printed lines (one English list line per printed line), no marker.
+- **The second printing's own resettings in this range (= TEI not affected):** 864A *Rursus vero a quidem b non esse* (drops *cum*);
+  864A *Illic enim si c esset* (first printing *a*, = TEI); 867A *firma conclusio :* (first printing a semicolon, = TEI).
+- **865B *inanimatnm*** (first printing, s53): turned *u*; = TEI *inanimatum*. Nothing.
+
+### `[cj:]` fired (both printings read)
+
+- **864A (0009 s8) the eighth non-equimodal proposition of the list, *si non est b, non est a, si non est c, non est a*. `[cj: *non est
+  a*; read *est a*]` on the last clause.** Both printings *non est a* (third copy p438; second printing p427). s8 introduces the four
+  propositions in which *a* is NOT with *b* but IS with *c* (*a quidem cum b non esse, cum c vero esse proponatur*); the other three
+  give *est a* to every *c*-clause, and with *non est a* the proposition is equimodal (*a* denied to both), which s100 defines as making
+  no syllogism. The eighth mode is then worked at s91 as *si non est b, non est a, et si non est c, est a*. A swapped conclusion in a
+  letter scheme, as stints 3–4. "if *c* is not, *a* is not [cj: *non est a*; read *est a*, "*a* is"]".
+- **867A (0009 s91) *dico quia si non est b, non est c*. `[cj: *non est c*; read *est c*]`.** Both printings *non est c* (third copy
+  p440; second printing p429). The eighth proposition is *si non est b, non est a, et si non est c, est a*; *b* denied removes *a*, and
+  *a* denied gives *c* (s92 *Quod si non sit a, erit c*), so the conclusion is *si non sit b, erit c*, which s93 states in as many words.
+  The printed conclusion contradicts the sentence after it. "if *b* is not, *c* is not [cj: *non est c*; read *est c*, "*c* is"]".
+
+### Sense sites rendered literally (no marker)
+
+- **865A (0009 s39) *Si affirmetur, c nulla est necessitas*** = both printings (p439; p428): the comma stands before *c*, which is the
+  subject of *affirmetur*. Rendered with the printed comma: "If it is affirmed, *c* there is no necessity".
+- **865A (0009 s41) *si enim non sit, est b, est a*** = both printings (p439; p428). The step wanted is *si non sit b, est a* (the third
+  proposition's first part); *est* stands before *b*. Not a reversal of sense (nothing false is asserted), so no `[cj:]`: "for if it
+  is not, *b* is, *a* is".
+- **866C–D (0009 s83) *neque enim si sit c, … ad b terminum necessitas nulla perveniet*:** a doubled negative (*neque … nulla*) whose
+  sense is plainly "no necessity" (the sentence opens *nihil est necessarium*; the example ends *non necesse est esse mortuum*). Taken as
+  the pleonastic negative (cf. stint 2 on *neque in nullas*): "for neither, if *c* is, … will any necessity come to the term *b*". The
+  literal "will no necessity come" would assert, with *neither*, that some necessity comes.
+- **Term-borne inferences (s44, s60, s83, s96):** where the *b*- or *c*-assumption is said to make *a* necessary or not (*necesse est
+  quidem non esse a*; *Sequitur enim ut non sit a*; *quamvis a non esse necesse sit*; *nam et si a terminum non esse necesse est*) the
+  proposition alone does not yield it; the terms chosen do (animate/inanimate, insensible/animal). Boethius argues from the example;
+  rendered as printed.
+- **0009 s15 *est enim, si b non sit, …*** "for it is so, if *b* is not, …" (*est enim* taken absolutely, comma as printed).
+- **0009 s17 *non necesse est esse, vel non esse animatum*** keeps the printed comma: "it is not necessary that it is, or is not animate".
+- **0009 s63 *si non est b est a*:** no comma in either printing (p439); none supplied.
+- **0009 s73 *quae si esset c, terminus a quoque esse dicebat*:** the comma after *c* is the plate's (p439); "which if *c* were, said
+  that the term *a* also is".
+- **0009 s87 *At si per c [0867A] terminum fiat assumptio*:** the anchor falls between *c* and *terminum*; English "if through the *c*
+  [0867A] term the assumption is made" keeps it there.
+
+### Polarity read (own, stint 5)
+
+Every negation in 0008–0009 checked against the Latin after drafting, and every syllogism checked for validity against its own
+proposition: the five list lines of 0008 against the plate one by one; 0009 s6 and s8 (the eight non-equimodal propositions, each
+*c*-clause against s7/s8's rule: the `[cj:]` at s8), s13–s28 (first proposition: *b* → *a* → not *c*; *c* → not *a* → not *b*; the
+failed assumptions), s29–s40 (second), s41–s54 (third), s55–s67 (fourth), s71–s78 (fifth), s79–s83 (sixth), s84–s90 (seventh),
+s91–s96 (eighth: the `[cj:]` at s91; every other step valid), s97–s100. Every *ne … quidem* / *neque … neque* / *nihil necessarium*
+rendered as a negation of necessity, never of being. Apart from the two `[cj:]` sites, no polarity reversal found.
