@@ -1535,3 +1535,7 @@ sites where a reversal would be easiest:
 There are no reversals and no dropped or added negations.
 
 **The work is complete: chunks 0000–0019, cols. 9A–70D.**
+
+
+## Orchestrator (2026-12-04)
+- *ad* "to" / *de* "of" (stint 3 crux 5) applied back to stint 2's 0003 ⟦p3⟧ ⟦s1⟧ lemma: *ad plurimas differentias* → "predicated to very many differences".
