@@ -1,0 +1,33 @@
+{
+ "note": "Corrections to the Corpus Corporum TEI for 7775 (Interpretatio Topicorum Aristotelis, PL 64.909D-1008C), applied by chunk-work.mjs BEFORE the transform. Read at the plate in stint 1 (C10, 2026-12-04) on our scan raw/scans/pl064/pl064.pdf. PAGE MAP: corners read on every page; PDF page = (column + 11)/2 for cols 909-982 (pp. 460-496) and 991-1002 (pp. 501-506), (column + 15)/2 for 1003-1008 (pp. 509-511). Our scan DUPLICATES leaves: pp. 497-500 re-photograph 959/960-965/966 (= pp. 485-488) and pp. 507-508 re-photograph 999/1000-1001/1002, and it LACKS cols 983-990 entirely. Cols 983-990 were read on the third copy raw/scans/pl064-w3/pl64-w3.pdf (first printing; PDF page = (column + 13)/2, corners read pp. 498-501) and their corners confirmed on the second printing raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (pp. 485 = 983/984, 488 = 989/990). Second printing at our first columns: p452 = 913/914, p453 = 917/918 (it lacks 915/916 there), p454 = 919/920. PARAGRAPH BREAKS: every break the plate sets in 909D-1008C (chapter and book openings, and the internal breaks at 930A, 950B, 952B, 961B, 968A, 968C, 981B, 986A, 989C, 1004C) is already in the TEI; no paragraph patch is written. NOTES: none printed on any page (foot of every page read). GREEK: none printed, none in the TEI (the Greek terms at 1004C are set in Latin letters). FIGURES: none. Stint 1 collated 909D-917D word by word; patches from later stints are appended.",
+ "patches": [
+  {
+   "col": "0910D",
+   "find": "Dialecticus autem syllogismus est qui ex probabilibus\nest collectus. Sunt autem vera et prima quae non\n<pb n=\"0910C\"/>\n",
+   "replace": "Dialecticus autem syllogismus est qui ex probabilibus\n<pb n=\"0910D\"/>\nest collectus. Sunt autem vera et prima quae non\n",
+   "why": "Digitization fault (column anchor): the TEI sets <pb n=\"0910C\"/> twice, the second one line late. Our scan p460 (300 dpi) prints the band letter D in the gutter beside the line 'est collectus. Sunt autem vera et prima quae non' (level with the chapter subtitle 'quid intendit, et' in col. 909); C is printed above the title, at the end of the preceding work. The anchor is renamed 0910D and set before the line the D stands beside, the TEI's own placement rule elsewhere (e.g. 0911B before 'neque omnibus').",
+   "work": "Interpretatio Topicorum Aristotelis (PL 64)"
+  },
+  {
+   "col": "0912A",
+   "find": "considerantum",
+   "replace": "considerandum",
+   "why": "Digitization fault: TEI 'considerantum' (a non-word). Our scan p461 (300 dpi) prints 'Primum igitur considerandum ex quibus est me-thodus' clean.",
+   "work": "Interpretatio Topicorum Aristotelis (PL 64)"
+  },
+  {
+   "col": "0916A",
+   "find": "offeret, quid mentem",
+   "replace": "offeret, qui mentem",
+   "why": "Digitization fault: TEI 'quid mentem habeat' (does not construe as the subject of 'offeret'). Our scan p463 (300 dpi, zoomed) prints 'Nullus enim offeret, qui mentem habeat' clean.",
+   "work": "Interpretatio Topicorum Aristotelis (PL 64)"
+  },
+  {
+   "col": "0969B",
+   "find": "<pb n=\"0969\"/>",
+   "replace": "<pb n=\"0969B\"/>",
+   "why": "Digitization fault (column anchor): the TEI's anchor at the opening of LIBER SEXTUS has no band letter. Our scan p490 (300 dpi) sets the book's opening in col. 969 below the band letter B (printed in the gutter beside 'non tamen cum non est animal', at the end of Lib. V) and above the C printed beside 'tes sunt quinque. Nam aut quod omnino non verum'; the opening therefore stands in band B. Anchor completed to 0969B.",
+   "work": "Interpretatio Topicorum Aristotelis (PL 64)"
+  }
+ ]
+}

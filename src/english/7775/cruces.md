@@ -1,0 +1,204 @@
+# *Interpretatio Topicorum Aristotelis* (text 7775, work 2782; PL 64.909D–1008C), cruces
+
+Boethius's Latin translation of Aristotle's *Topics*, eight books, printed by Migne among the logical works (running heads
+*AN. MANL. SEV. BOETII* / *TOPICORUM ARISTOTELIS INTERPRETATIO.*). The English translates Boethius's Latin as Latin (tier brief: no
+English Aristotle read or followed, nothing "corrected" toward the Greek; a `[cj:]` stands only on Latin-internal grounds).
+Stint 1 (C10, Opus, 2026-12-04): plate read of the whole work (every page, corners first; the leaves our scan lacks read on a third
+copy) for paragraph breaks, foot notes of every layer, Greek, figures and tables; four TEI patches; chunk (39 chunks, 41,667 words);
+sentence anchors (stamped once: 70 paragraphs, 1,698 sentences); chunks **0000–0002** (cols 909D–917D, 3,123 Latin words, Lib. I
+capp. I–X) translated and collated word by word at the plate (pp. 460–463 and col. 917 on p464). Later stints append below under
+their own headings and KEEP §0–§2.
+
+**Apparatus fired in 0000–0002: 0 `[sic:]` · 0 `[var:]` · 0 `[d:]` · 2 `[cj:]` · 0 `[ed:]` · 0 `[nt:]` (no `[cn:]` exists).**
+
+## Titles, bounds, layout (reported, NOT changed)
+
+- **Plate title block (p460, under a double rule closing the preceding work, which ends at 910C):** `TOPICORUM ARISTOTELIS / LIBRI
+  OCTO, / AN. MANL. SEV. BOETII INTERPRETE. / LIBER PRIMUS.` Our TEI carries only `LIBER PRIMUS.` (→ `## BOOK ONE.`); the title block
+  is not in our Latin and is not added. Wilson decides the site title and byline.
+- The work begins at **909D** (left column, under the title; the band letter D stands beside the chapter subtitle) and continues in
+  the right column at **910C** (one line, *Dialecticus autem … probabilibus*) and **910D**. It ends at **1008C** (*quidpiam
+  adinvenire difficile est.*) on p511, above a double rule under which *ELENCHORUM SOPHISTICORUM ARISTOTELIS* (text 7772, C2, live)
+  begins; its opening stands in col. 1007 below that title. We translate only ours.
+- **Book divisions fall mid-page** under a full-width rule, so each new book starts in the LEFT column at a band above the old
+  book's last band in the right column: chunk ranges step back at 924B→923B, 934C→933C, 942A→941B, 954B→953B, 970B→969B, 988C→987D,
+  994B→993C. That is the plate's two-column order, not a fault. (Each back-step letter checked on the plate; 969B was patched, see §2.)
+- **Scan map (our copy, raw/scans/pl064/pl064.pdf):** PDF page = (column + 11)/2 for cols 909–982 (pp. 460–496) and 991–1002 (pp.
+  501–506); (column + 15)/2 for 1003–1008 (pp. 509–511). ⚠ The "shift" is not a pagination change: **pp. 497–500 re-photograph
+  959/960–965/966 and pp. 507–508 re-photograph 999/1000–1001/1002, and the scan LACKS cols 983–990 altogether.** Cols 983–990 were
+  read on the third copy `raw/scans/pl064-w3/pl64-w3.pdf` (first printing; PDF page = (column + 13)/2 there, pp. 498–501), corners
+  confirmed on the second printing too (p485 = 983/984, p488 = 989/990). **A collating stint at 983–990 must use w3 (and w2).**
+- **Second printing** `raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf`: p451 = 911/912, p452 = 913/914, p453 = 917/918 (915/916
+  is NOT at p453), p454 = 919/920, p485 = 983/984, p488 = 989/990. Its map drifts; read the corners every time.
+- **Pages for the collating stints to handle with care:** p472 (934D last line inked/damaged), p475 (lower right heavily inked),
+  p483 (left lower inked), p487 (ink blot on the last line of 963D: read the second printing), p490 (left margin clipped at 969D:
+  read the second printing), p510 (heavy inking).
+- **Paragraphs:** the plate sets the chapter and book openings plus **ten internal breaks**, at 930A, 950B, 952B, 961B, 968A, 968C,
+  981B, 986A, 989C, 1004C — **all already in the TEI**. Every column of 909D–1008C checked by eye (pp. 460–496, 501–511, w3
+  498–501); no paragraph patch written. 975A *Universaliter igitur dicendo* heads its column flush, 974D ending on a full line: not
+  a break. **Printed paragraphs over 1,600 words stay whole:** Lib. VI cap. III, 973A–980A, **3,184 words** (chunk 0027, one
+  paragraph); Lib. II cap. II, 924C–929C, 2,225 words (chunk 0006); Lib. V cap. II, 955B–959B, 1,858 words (chunk 0020); Lib. V
+  cap. IV, 963C–967A, 1,697 words (chunk 0023).
+- **Foot notes: CHECKED ZERO** on every page, every layer (numbers, letters, asterisks, marks). Foot signatures only: p474
+  `PATROL. LXIV.` / `30`, p490 `… / 31`, p506 `… / 32`. Specks not keys: 914A after *definitione*, 978C *aliquis,\*attamen*, 998A
+  after *dictas*, 913D after *non erit.* (nothing at the foot of any of these pages).
+- **Greek: none** printed on any page; none in the TEI (no `<foreign>`). At 1004C *philosophema, epichirema, sophisma, aporema* are
+  set in Latin letters, in the running text: they are Latin words of the text, not Greek.
+- **Figures / tables: none** on any page.
+
+## §0. GLOSSARY (whole work; read ahead across all 39 chunks by term counts; later stints keep these renderings)
+
+Inherited from C2 (7772), C3 (7781), 7773 and the Tier B logic where named. New renderings for this work are marked NEW.
+
+| Latin | English | note |
+|---|---|---|
+| *negotium* | business | 7772. *propositum negotium* "the proposed business" |
+| *methodus* | method | |
+| *syllogismus; syllogizare; paralogismus; pseudographus* | syllogism; to syllogize; paralogism; pseudographer | *pseudographia* "pseudography" (995D) |
+| *colligere; collectus* | to infer; collected | 910C–D *qui ex probabilibus est collectus* "which from probable things is collected" (the participle kept concrete) |
+| *probabilis; probabilia; improbabilis; probabilior* | probable; probable things; improbable; more probable | 7772 |
+| *opinabilis; inopinabilis; opinio* | opinable; inopinable; opinion | 7772 |
+| *litigiosus; contentiosus; dialecticus; sophisticus* | litigious; contentious; dialectical; sophistical | 7772 |
+| *apparens; phantasia* | apparent; appearance | |
+| *fides* | assurance | 7781 |
+| *disciplina; disciplinaris; scientia* | discipline; disciplinary; knowledge | *disciplinaribus principiis* "in disciplinary principles" |
+| *ars; facultas* | art; faculty | |
+| *oratio* | speech | 7772: one word for every use (the defining formula included), so *nomen / oratio* stays visible |
+| *ratio* | account / reason | split by sense (7772): *exactam rationem assignare* "give an exact account"; *rationes suasibiles* "persuasive reasons" |
+| *propositio; problema; positio* | proposition; problem; position | *positio* is the work's word for a thesis (917A defines it) |
+| *terminus; definitio; definire* | term; definition; to define | 7772/7773: *terminus* "term" even where it means the defining formula (912C *terminus … oratio quid erat esse significans*); *definitio* kept apart as "definition" |
+| *proprium; genus; species; differentia; accidens* | property; genus; species; difference; accident | |
+| *quod quid erat esse; quid est esse; in eo quod quid est; quod quid est* | what it was to be; what it is to be; in what it is; what it is | 7773 |
+| *praedicamentum; praedicare; conversim* | category; to predicate; convertibly | the ten at 915C: *quod est, quantum, quale, ad aliquid, ubi, quando, situm esse, habere, facere, pati* "what it is, how much, of what kind, relative to something, where, when, to be situated, to have, to do, to undergo" |
+| *ad aliquid; aliquando; simpliciter* | relative to something; at some time; simply | |
+| *idem; diversum; numero / specie / genere* | the same; diverse; in number / in species / in genus | |
+| *construere; destruere; astruere* | to construct; to destroy; to establish | NEW. *construere*/*destruere* are the work's paired operations (≈100 each): "construct"/"destroy" throughout, *construenti … destruenti* "for one constructing … for one destroying". *astruere* (14×) kept apart: "establish" |
+| *interimere; interemptio* | to do away with; doing away | 7772 |
+| *instantia; instare* | instance; to bring an instance | 7772/7773 |
+| *interrogare; interrogans; respondere; respondens* | to question; the questioner; to answer; the answerer | |
+| *locus* | place | 7781 |
+| *eligibilis; eligibilior / eligibilius; eligendum; fugiendum; expetibilius* | choiceworthy; more choiceworthy; to be chosen; to be avoided; more to be sought | NEW (Libb. III–IV) |
+| *effectivus; corruptivus; generativus; dissolutivus* | effective; corruptive; generative; dissolutive | NEW: the -ive kept |
+| *susceptivus; susceptibilis* | receptive; susceptible | NEW: kept apart, as the plate alternates them in one sentence (913A) |
+| *casus; conjugata; coordinata* | cases; conjugates; coordinates | 7781 "from cases"; *ex casibus et conjugatis* "from cases and conjugates" |
+| *contrarium; oppositum; privatio / habitus; affirmatio / negatio; contradictio* | contrary; opposite; privation / habit; affirmation / negation; contradiction | |
+| *aequivocus; univocus; multipliciter* | equivocal; univocal; in many ways | |
+| *metaphora; transsumere* | metaphor; to transfer | 914D *ex transsumentibus nuncupationes* "from those who transfer appellations" |
+| *figuraliter; figura* | in outline | NEW: *ut figuraliter sit complecti* "so far as one may embrace them in outline" |
+| *inductio; syllogismus* | induction; syllogism | 917D |
+| *exercitatio; exercitativus; colloquium* | exercise; exercising; conversation | 911C |
+| *in principio (petere)* | (to beg) in the beginning | Lib. VIII: *quod in principio* "what is in the beginning" |
+| *protervire; protervia* | to be perverse; perversity | NEW (Lib. VIII) |
+| *suasibilis* | persuasive | 917A |
+| *admirabilis; admirandus* | to be wondered at | NEW. 917A *opinio admirabilis* "an opinion to be wondered at" (the Latin's sense, not "admirable") |
+| *adminiculans* | assisting | 916D |
+| *philosophema, epichirema, sophisma, aporema* | philosopheme, epicheireme, sophism, aporeme | 1004C, Latin words: anglicized, not glossed |
+
+## §1. CONVENTIONS
+
+- Heads: `## BOOK ONE.` … `## BOOK EIGHT.`; `## CHAPTER ONE.`, then `## CHAPTER II.` etc. (roman, as the plate prints), the italic
+  subtitle translated on the same line.
+- Column anchors reproduced where the Latin has them (inside a sentence where the Latin's falls inside one); ⟦pN⟧ ⟦sN⟧ stamps one for
+  one with the Latin's.
+- Examples run on without quotation marks; quoted questions put to an answerer (*putasne …?*) take quotation marks and keep the
+  second person singular: **thou** for the singular, **you** for the plural (Pattern 17).
+- Every *non / nec / neque / nisi* carried (7a). Litotes and doubled negatives literal.
+- Migne's parentheses kept as parentheses.
+- No English Aristotle. Where the Latin is odd, it is rendered as Latin and the oddity goes here; a `[cj:]` fires only on
+  Latin-internal grounds (a word that does not construe in its slot), with the alternative named.
+
+## §2. TEI PATCHES (`data/tei-patches/7775.json`)
+
+1. **0910D** — the TEI sets `<pb n="0910C"/>` twice, the second a line late; the plate prints D beside *est collectus. Sunt autem …*
+   (p460). Renamed 0910D and moved before that line.
+2. **0912A** *considerantum* → *considerandum* (p461 clean).
+3. **0916A** *offeret, quid mentem habeat* → *qui mentem* (p463, zoomed, clean).
+4. **0969B** — the TEI's Lib. VI anchor is a bare `0969`; the opening stands between the gutter B (end of Lib. V) and the C beside
+   *tes sunt quinque* (p490). Completed to 0969B.
+
+All four are digitization faults; no E11 printing-difference patch was needed in 909D–917D.
+
+## Stint 1 cruces (chunks 0000–0002, 909D–917D)
+
+1. **0000 ⟦p2⟧ ⟦s9⟧ (910D) *Et qui ex probabilibus quidem, aut ex iis quae videntur probabilia, est apparens*:** both printings
+   (ours p460) print it so; rendered as printed, "And the one which is from probable things, or from things which seem probable, is
+   apparent". It construes; no marker. (Read in context the sentence calls *apparent* a syllogism *from probable things*, which the
+   next sentence then qualifies; the Latin is let stand.)
+2. **0000 ⟦p4⟧ ⟦s4⟧ (911C) `[cj: *modis*; read *nobis*, "to us"]`.** *transmutantes quidquid non bene videntur modis dicere*: our
+   plate p461 and the second printing p451 both print *modis*. A bare ablative *modis* gives "seem in modes not to say well", and
+   *videntur* wants the person to whom it seems; *nobis* differs by one letter. Rendered as printed with the marker. Polarity
+   unaffected (*non bene* carried).
+3. **0000 ⟦p6⟧ ⟦s7⟧ (912B) *putasne animal gressibile bipes? definitio est hominis; et putasne animal genus est hominis? propositio
+   fit*:** the plate's question mark stands after *bipes*, splitting *definitio est hominis* off the question it belongs to (the
+   parallel second limb, and ⟦s8⟧ *Si autem utrum animal gressibile bipes definitio est hominis, an non*, show the shape). Construed
+   across Migne's point: "Dost thou think walking two-footed animal is the definition of man?" The single *propositio fit* serves
+   both questions. Punctuation only; no marker.
+4. **0001 ⟦p1⟧ ⟦s4⟧ (912C–D) *omnis definitio oratio quaedam est, accommodatum tamen termino, et hujusmodi ponendum est*:** as
+   printed (p461 clean): "every definition is a certain speech; yet such a thing too must be posited as suited to a term". The
+   neuter *accommodatum* is taken with *hujusmodi … ponendum*. No marker.
+5. **0001 ⟦p1⟧ ⟦s18⟧ (913B) `[cj: *bonus*; read *bovis*, "of the ox"]`.** *disputantes enim quod animal genus hominis, similiter et
+   bonus*: both printings (ours p462, second p452) print *bonus*. The clause needs a second genitive parallel to *hominis* (that
+   animal is the genus of X), and the nominative adjective *bonus* cannot fill it; the sentence then reasons that "these are in the
+   same genus", which wants a second animal. Rendered as printed, "and likewise good", with the marker.
+6. **0001 ⟦p1⟧ ⟦s23⟧ (913D) *quando quis solus sedet, tunc aliquando proprium erit; solo vero sedente, ad non sedentes proprium*:**
+   as printed (p462 clean): the second limb repeats *solo … sedente*. It construes ("but when he alone is sitting, a property relative
+   to those not sitting") and the Latin is let stand; no polarity marker, because no negation is printed to be lost or kept.
+7. **0001 ⟦p1⟧ ⟦s9⟧–⟦s10⟧ (913A) *susceptivum … susceptibilis … susceptivum*:** the plate alternates the two adjectives in one
+   argument; kept apart, "receptive … susceptible … receptive" (§0).
+8. **0002 ⟦p2⟧ ⟦s12⟧ (916C) *apparebit et contrarium hoc quod est amicis benefacere, et quod inimicis male*:** as printed, "this
+   contrary too will appear, that one is to do good to friends, and evil to enemies". No marker.
+9. **0002 ⟦p3⟧ ⟦s6⟧, ⟦s13⟧ (917A–B), two printings:** ours prints *eo quod de utrisque sunt rationes suasibiles* and *Quod autem est
+   et positio problema*; the second printing (p453) *eo quod utrisque* and *Quod autem est positio problema*. Both readings construe
+   in both places: press variants, no patch, no marker; ours translated. (The second printing also misprints *derminata* at 917A and
+   *propositio* for *proposito* at 911C, and reads *ultero* for *altero* at 913B; ours is clean at all three.)
+10. **0002 ⟦p3⟧ ⟦s9⟧ (917A) *opinio admirabilis*:** "an opinion to be wondered at" (§0), and ⟦s13⟧ *opinio quaedam admiranda* the
+    same.
+11. **0002 ⟦p3⟧ ⟦s10⟧ (917B) *Nam musicum, grammaticum esse, neque factum, neque esse aeternum*:** "For that a musical man is
+    grammatical is neither made nor eternal." Both negatives carried.
+
+**Polarity read, own (0000–0002):** every *non / nec / neque / nisi / nullus / nihil / nemo / minime* in the three chunks checked
+against the English; none dropped, none added. The two `[cj:]` above leave polarity untouched.
+
+## Chunk table (stamped 2026-12-04)
+
+| chunk | words | columns | opens with |
+|---|---|---|---|
+| 0000 | 857 | 909D–912C | Lib. I capp. I–III — **translated, stint 1** |
+| 0001 | 1067 | 912D–915A | capp. IV–VI — **translated, stint 1** |
+| 0002 | 1199 | 915B–917D | capp. VII–X — **translated, stint 1** |
+| 0003 | 450 | 918A–919A | capp. XI–XII |
+| 0004 | 1285 | 919B–922A | cap. XIII |
+| 0005 | 906 | 922B–924B | cap. XIV … Lib. II cap. I |
+| 0006 | 2225 | 924C–929C | Lib. II cap. II (one printed paragraph) |
+| 0007 | 1247 | 929D–932B | cap. III |
+| 0008 | 792 | 932C–934C | cap. IV … LIBER TERTIUS |
+| 0009 | 707 | 933C–935D | Lib. III cap. I |
+| 0010 | 800 | 936A–937C | cap. II |
+| 0011 | 471 | 937D–938D | cap. III |
+| 0012 | 1124 | 939A–942A | cap. IV … LIBER QUARTUS |
+| 0013 | 813 | 941B–943B | Lib. IV cap. I |
+| 0014 | 1002 | 943C–945C | cap. II |
+| 0015 | 579 | 945D–947A | cap. III |
+| 0016 | 1023 | 947B–949B | cap. IV |
+| 0017 | 1018 | 949C–951C | cap. V |
+| 0018 | 912 | 951D–954B | cap. VI … LIBER QUINTUS |
+| 0019 | 540 | 953B–955A | Lib. V cap. I |
+| 0020 | 1858 | 955B–959B | cap. II (one printed paragraph) |
+| 0021 | 886 | 959C–961B | cap. III |
+| 0022 | 890 | 961C–963B | cap. III (cont.) |
+| 0023 | 1697 | 963C–967A | cap. IV (one printed paragraph) |
+| 0024 | 1096 | 967B–970B | cap. V … LIBER SEXTUS |
+| 0025 | 291 | 969B–970C | Lib. VI cap. I |
+| 0026 | 1017 | 970D–972D | cap. II |
+| 0027 | 3184 | 973A–980A | cap. III (one printed paragraph) |
+| 0028 | 1119 | 980B–982D | cap. IV |
+| 0029 | 1132 | 983A–985B | cap. V (**our scan lacks 983–990: use w3/w2**) |
+| 0030 | 1265 | 985C–988C | cap. VI |
+| 0031 | 685 | 987D–990A | LIBER SEPTIMUS cap. I |
+| 0032 | 888 | 990B–992A | cap. II |
+| 0033 | 766 | 992B–994B | cap. III … LIBER OCTAVUS |
+| 0034 | 996 | 993C–996B | Lib. VIII cap. I |
+| 0035 | 1394 | 996C–999C | cap. II |
+| 0036 | 1264 | 999D–1002C | cap. III |
+| 0037 | 1016 | 1002D–1005A | cap. IV |
+| 0038 | 1269 | 1005B–1008C | cap. V |
