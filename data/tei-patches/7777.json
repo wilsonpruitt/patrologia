@@ -1,0 +1,143 @@
+{
+ "note": "Corrections to the Corpus Corporum TEI for 7777 (Boethius, Commentaria in Porphyrium, PL 64.71-158), applied by chunk-work.mjs BEFORE the transform. Read at the plate on our scan raw/scans/pl064/pl064.pdf (PDF page = (column + 7)/2) and the second printing raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (PDF page = (column + 9)/2), stints 2-11. Digitization faults and E11 cases only; see each why.",
+ "patches": [
+  {
+   "col": "0081D",
+   "find": "speciem sine genera et differentia",
+   "replace": "speciem sine genere et differentia",
+   "why": "TEI 'sine genera' (ablative required after 'sine'). Our scan p44, col. 81D, read at 600 dpi, prints 'sine genere'; the second printing w2 p45 also prints 'sine genere'. Digitization fault; patched toward both printings; no marker. Crux 7777 stint 2 no. 1. Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0083A",
+   "find": "divelli nequeant aut,\nseparari, aut si",
+   "replace": "divelli nequeant aut\nseparari, aut si",
+   "why": "TEI has a comma after 'aut' that neither printing sets: our scan p45, col. 83A, prints 'divelli nequeant aut | separari,', and w2 p46 prints 'nequeant aut | separari,aut si'. Punctuation only (digitization); no marker. Crux 7777 stint 2 no. 2. Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0091C",
+   "find": "cum supponitur illice species fit",
+   "replace": "cum supponitur illico species fit",
+   "why": "E11 (PL 64): our scan p49, col. 91C, prints the non-word 'illice' (as the TEI); the second printing w2 p50 prints 'illico'. Patched toward the printing that construes; no marker. Crux 7777 stint 3 no. 9. Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0091D",
+   "find": "significemus evemplo, hoc modo",
+   "replace": "significemus exemplo, hoc modo",
+   "why": "E11 (PL 64): our scan p49, col. 91D, prints the non-word 'evemplo' (as the TEI); the second printing w2 p50 prints 'exemplo'. Patched toward the printing that construes; no marker. Crux 7777 stint 3 no. 10. Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0099A",
+   "find": "eum ordinem, collocavit quem",
+   "replace": "eum ordinem collocavit quem",
+   "why": "TEI has a comma after 'ordinem' that neither printing sets: our scan p53, col. 99A, prints 'in quo eum ordinem collocavit quem', and w2 p54 prints the same. Punctuation only (digitization); no marker. Crux 7777 stint 4 no. 2. Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0100A",
+   "find": "propter obsecuritatem ejus",
+   "replace": "propter obscuritatem ejus",
+   "why": "TEI non-word 'obsecuritatem'. Our scan p53, col. 100A, prints 'propter obscuritatem ejus'; the second printing w2 p54 also prints 'obscuritatem'. Digitization fault; patched toward both printings; no marker. Crux 7777 stint 4 no. 3. Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0102D",
+   "find": "collatae sunt species; inferioribus",
+   "replace": "collatae sunt species, inferioribus",
+   "why": "TEI has a semicolon that neither printing sets: our scan p54, col. 102D, prints 'collatæ sunt species, inferioribus vero' (600 dpi), and w2 p55 prints the same comma. Punctuation only (digitization); no marker. Crux 7777 stint 5 no. 3. Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0105B",
+   "find": "ab illis contincatur",
+   "replace": "ab illis contineatur",
+   "why": "E11 (PL 64): our scan p56, col. 105B (lemma, italic), prints the non-word 'contincatur' (600 dpi), as the TEI; the second printing w2 p57 prints 'contineatur'. Patched toward the printing that construes; no marker. Crux 7777 stint 5 no. 4. Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0110C",
+   "find": "usque ac specialissima",
+   "replace": "usque ad specialissima",
+   "why": "E11 (PL 64): our scan p58, col. 110C (lemma, italic), prints 'usque ac specialissima' (600 dpi), as the TEI, which does not construe; the second printing w2 p59 prints 'usque ad specialissima'. Patched toward the printing that construes; no marker. Crux 7777 stint 5 no. 5. Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0112D",
+   "find": "hic veniens Sophronisci,\nfilius",
+   "replace": "hic veniens Sophronisci\nfilius",
+   "why": "TEI has a comma that neither printing sets: our scan p59, col. 112D (lemma, italic), prints 'et hic veniens Sophro-|nisci filius, si solus' (600 dpi), and w2 p60 prints the same with no comma. Punctuation only (digitization); no marker. Crux 7777 stint 6 no. 3. Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0116D",
+   "find": "internarium",
+   "replace": "in ternarium",
+   "why": "E11 (PL 64): our scan p61, col. 116D, prints 'internarium' fused mid-line (300 dpi), as the TEI, which does not construe; the second printing w2 p62 prints 'in' at a line end and 'ternarium' at the head of the next line. Patched toward the printing that construes ('in ternarium numerum ... colligit', 'gathers into a threefold number'; cf. 120A 'in ternarium' in both); no marker. Crux 7777 stint 6 no. 2. Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0126A",
+   "find": "non habere; et unde",
+   "replace": "non habere: et unde",
+   "why": "TEI has a semicolon that neither printing sets: our scan p66, col. 126A, prints 'non habere : et unde', and w2 p67 prints 'non habere: et unde'. Punctuation only (digitization); no marker. Crux 7777 stint 7 no. 5. Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0126C",
+   "find": "quia sedere potest;",
+   "replace": "quia sedere potest:",
+   "why": "TEI has a semicolon that neither printing sets: our scan p66, col. 126C, read at 600 dpi, prints 'sed quia sedere potest :', and w2 p67 prints 'sedere potest :'. Punctuation only (digitization); no marker. Crux 7777 stint 7 no. 5. Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0127C",
+   "find": "quidem est aerae, forma",
+   "replace": "quidem est aerea, forma",
+   "why": "E11 (PL 64): our scan p67, col. 127C (lemma, italic), prints 'est æræ' (600 dpi), as the TEI, which does not construe ('of a counter'); the second printing w2 p68 prints 'est ærea' ('is bronze'). Patched toward the printing that construes; no marker. Crux 7777 stint 7 no. 4. Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0130D",
+   "find": "et differentia\nGenus quidem",
+   "replace": "et differentia.\nGenus quidem",
+   "why": "E11 (PL 64): our scan p68, col. 130D, read at 600 dpi, prints 'nisi genus, species, et differentia | Genus quidem' with NO point, as the TEI, which strands the capital 'Genus'; the second printing w2 p69 prints 'et differentia. | Genus quidem'. Patched toward the printing that construes; no marker. Crux 7777 stint 8 no. 2. Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0138C",
+   "find": "continent differentiam, lice. cum aliis",
+   "replace": "continent differentiam, licet cum aliis",
+   "why": "E11 (PL 64): our scan p72, col. 138C, read at 600 dpi, prints 'lice. cum aliis' (a point for the final t), as the TEI, which is not a word; the second printing w2 p73 prints 'licet cum aliis'. Patched toward the printing that construes; no marker. Crux 7777 stint 9 no. 1. Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0146A",
+   "find": "nigrum; et si",
+   "replace": "nigrum: et si",
+   "why": "Punctuation (PL 64): our scan p76, col. 146A, read at 600 dpi, sets a colon 'nigrum : et si'; the second printing w2 p77 sets nothing ('nigrum et si'); the TEI's semicolon is in neither. Patched to the first printing. Crux 7777 stint 10 no. 4. Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0147D",
+   "find": "quatuor\ndifferentia, quas supra",
+   "replace": "quatuor\ndifferentiis, quas supra",
+   "why": "Digitization fault (PL 64): both printings print 'quatuor differentiis, quas supra jam diximus' (our scan p77, col. 147D, read at 600 dpi; w2 p78); the TEI's 'differentia' is in neither. No marker. Crux 7777 stint 10 no. 1. Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0148A",
+   "find": "diflerat\nigitur",
+   "replace": "differat\nigitur",
+   "why": "E11 (PL 64): our scan p77, col. 148A, read at 600 dpi, prints the non-word 'diflerat' (a broken ff), as the TEI; the second printing w2 p78 prints 'differat'. Patched toward the printing that construes; no marker. Crux 7777 stint 10 no. 2. Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0149D",
+   "find": "quater multiplico\nfient duodecim",
+   "replace": "quater multiplico,\nfient duodecim",
+   "why": "Punctuation (PL 64): both printings set a comma after 'multiplico' (our scan p78, col. 149D; w2 p79 'multiplico,fiunt'); the TEI has none. Crux 7777 stint 10 no. 5. Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0155C",
+   "find": "itaque species;\nut proprium",
+   "replace": "itaque species\nut proprium",
+   "why": "E11 (PL 64), punctuation: our scan p81, col. 155C, sets 'Natura itaque species; ut proprium semper subjectis adest', as the TEI, which leaves 'Natura itaque species' without a verb; the second printing w2 p82 sets no point ('species ut proprium'), which construes ('by nature species, as property, is always present to subjects'). Patched toward the printing that construes; no marker. Crux 7777 stint 11 no. 4. Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0156A",
+   "find": "quod es\naccidens",
+   "replace": "quod est\naccidens",
+   "why": "E11 (PL 64): our scan p81, col. 156A, read at 600 dpi, sets 'et ejus quod es' at the line end (the t not printed), as the TEI; the second printing w2 p82 prints 'et ejus quod est accidens'. Patched toward the printing that construes; no marker. Crux 7777 stint 11 no. 1. Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0158C",
+   "find": "atque intersionibus",
+   "replace": "atque intensionibus",
+   "why": "E11 (PL 64): our scan p82, col. 158C, read at 600 dpi, sets 'in-|ter sionibus' (a broken n), and the TEI has the non-word 'intersionibus'; the second printing w2 p83 prints 'intensionibus'. Patched toward the printing that construes; no marker. Crux 7777 stint 11 no. 2. Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  }
+ ]
+}
