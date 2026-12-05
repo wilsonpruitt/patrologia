@@ -28,3 +28,7 @@ Stated burn: ≈4–6M (≈12–16K Greek words new, at the measured Maximus rat
 
 ## Step 1 — translation (Opus; card `CARD.md`; chunks `CHUNKS.tsv`, 13 × ≈1,600 Greek words)
 Briefs: A = dq-001–003, B = dq-004–006, C = dq-007–009 (3 at once); then D = dq-010–011, E = dq-012–013.
+- ✅ A dq-001–003 (50d9d846), ✅ C dq-007–009 (7cdc18e0), ✅ B dq-004–006 (this commit's successor). Sweep items so far:
+  πρόληψις prepossession (A) vs preconception (B); σχῆμα form/shapes; σύστασις constitution/sustaining; ἀναγωγή
+  "bringing-up" once (C, Qu. 122); map: Qu. 92 ends l. 31, not 30. Unchecked identifications: Gregory Or. 16 for Qu. 101 (C);
+  Job "like rust" behind Qu. 48 (B, not found).
