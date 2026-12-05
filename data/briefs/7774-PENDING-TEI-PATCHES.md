@@ -120,3 +120,29 @@ second printing omits `inerit, sed nulli inerat. Rursum quoniam alicui e` (an ey
 `astrologica disciplinae` (first `astrologicae`); 676B `ut duximus` (first `ut diximus`), `quam est syllogismus` (first `quam et
 syllogismus`); 679A `nominis causam` (first `nominis casum`). One where the first printing is worn and the TEI follows the second: 676A
 first `du-|sunt` (the vowel not settled in the 1-bit scan), second `desunt` clean, TEI `desunt`; nothing changes.
+
+## Stint 7 (C8g, chunks 0018–0021, cols 680A–686B), read at the plate 2026-12-04
+
+Second printing calibrated at the corners for this range: w2 p336 = 679/680, p337 = (681, clipped)/682, p338 = 683/684, p339 = 685/686
+(page = (col − 7)/2 holds). Third copy w3 p347 = 681/682 read at 681B as a legibility fallback.
+
+| idno | col | chunk / sentence | TEI reads | plate reads | pages |
+|---|---|---|---|---|---|
+| 7774 | 0681B | 0018 / p3 s3 | `hic enim fortassee` (TEI line 2777) | first printing `fortasse` (also w3 p347); second printing `fortasse` | p346 (300 dpi); w2 p337; w3 p347 |
+| 7774 | 0681B | 0018 / p3 s5 | `dian etro symetro` (TEI line 2788) | first printing `di?? etro`, the *am* worn to fragments (also w3 p347, 400 dpi); second printing clipped at the left, `…metro` one word with no gap. *dian etro* does not construe; *diametro* with *symetro* does | p346 (300 dpi); w2 p337; w3 p347 |
+| 7774 | 0682B | 0019 / p1 s14 | `Eorum autem sy logismorum` (TEI line 2840) | first printing `sy logismorum`, a broken *l* leaving a gap; second printing `syllogismorum` clean | p346 (300 dpi); w2 p337 |
+| 7774 | 0682B | 0019 / p1 s15 | `cadem ratio` (TEI line 2847) | first printing `cadem`, the bar of the *e* worn; second printing `eadem` clean. *cadem* is no word | p346 (300 dpi); w2 p337 |
+| 7774 | 0684A | 0020 / p2 s2 | `Similiter autem` ⏎ `tem se habent` (TEI lines 2953–2954) | first printing `Similiter au` at the line end with no hyphen, `tem se habent` on the next line; second printing `au-|tem`. One word; the TEI doubles *tem* | p347 (300 dpi); w2 p338 |
+
+Suggested patches (for `data/tei-patches/7774.json` at the next re-chunk; each `find` confirmed unique in `sources/pl/tei/7774.xml`):
+- `col` = `0681B`, `find` = `hic enim fortassee`, `replace` = `hic enim fortasse`, `why` = "Both printings print `fortasse` (p346 col 681B; w2 p337; w3 p347); the TEI's doubled *e* is a digitization fault."
+- `col` = `0681B`, `find` = `dian etro symetro`, `replace` = `diametro symetro`, `why` = "Our scan p346 col 681B wears the *am* of `diametro` to fragments (so too w3 p347); the second printing p337, clipped at the left, prints `…metro` as one word. *dian etro* is a digitization of the worn sort; patched toward the construing printing (E11)."
+- `col` = `0682B`, `find` = `autem sy logismorum`, `replace` = `autem syllogismorum`, `why` = "Our scan p346 col 682B breaks the first *l* of `syllogismorum`; the second printing p337 prints it clean. Digitization of a broken sort (E11)."
+- `col` = `0682B`, `find` = `cadem ratio`, `replace` = `eadem ratio`, `why` = "Our scan p346 col 682B wears the bar of the *e*; the second printing p337 prints `eadem` clean. *cadem* does not construe (E11)."
+- `col` = `0684A`, `find` = `Similiter autem\ntem se habent` (spans the TEI line break), `replace` = `Similiter autem se habent`, `why` = "Line-break division: our scan p347 col 684A sets `au` at the line end and `tem` on the next line (no hyphen); the second printing p338 sets `au-|tem`. One word; the TEI doubles *tem*."
+
+Printing differences where the TEI follows the first printing and construes (nothing changes; recorded in `cruces.md`, stint 7): 683B second
+printing `quare est opposita` (first `quare et`); 684A `a quale` (first `aequale`), `in quod b`, `in quod d` (first `in quo`); 685D `In
+secunda aut figura` (first `autem`), `inest b quod est e` (first `inest b ei quod est e`), `syllogismun`, `proper` (first `propter`).
+One where the first printing is defective and no printing on hand construes, so nothing is patched: 681B `es e eamdem` (first printing and
+w3; the second printing is clipped there).

@@ -722,3 +722,142 @@ class falls in these columns. The deliberate double negative of 677C (*non … v
 nullo* (678C) keep both negatives without a marker. 0017 ⟦s8⟧ *contingebant et sibi invicem* is read as printed: it restates the
 third-figure rule that produces the false conclusion the chapter is diagnosing, not the contraries' incompatibility of ⟦s7⟧. Two word sites
 (673B *manifestus*, 676B *secundum*) are cruces only. No sense was flipped silently.
+
+## Stint 7 (chunks 0018–0021)
+
+**C8g, Opus, 2026-12-04.** Translated chunks **0018–0021** (cols 680A–686B, 3,065 Latin words, Lib. I capp. XXXIX–XLII and Lib. II cap.
+I), collated word by word at the plate on pp. 345 (right column, from 680A), 346, 347 and 348 (to 686B), corners first on every page
+(679/680, 681/682, 683/684, 685/686; p348's corners are worn to `(83` / `(85` even at 600 dpi and are settled by sequence, by content and by
+the second printing). Second printing calibrated at the corners: **w2 p336 = 679/680, p337 = (681)/682, p338 = 683/684, p339 = 685/686**, so
+(column − 7)/2 still holds; its left margin is clipped on p337. It was read at every marker, crux and patch site, not in full. The third copy
+(w3 p347 = 681/682) was opened at 681B only, for legibility. No foot notes, no Greek type, no figures in these columns; paragraph breaks as
+in the TEI (the chapter openings and 684A *Palam autem quoniam*). **Lib. II begins mid-p348**, full width under a rule: above it the
+plate sets the end of Lib. I in two short columns (685A left, 686A right); below it CAPUT PRIMUM runs down the left column (685A–685D)
+and into the right (686A–686B *in illis.*), where CAPUT II follows. The TEI's anchor order (`0685A` … `0686A` in 0020, then `0685A` …
+`0686A`, `0686B` in 0021) is the plate's two-column order, as stint 1 found; reproduced as is. Plate reads:
+`data/briefs/7774-PLATE-READS-g.json`. Five pending TEI patches, appended to `data/briefs/7774-PENDING-TEI-PATCHES.md`.
+
+**Apparatus fired in 0018–0021: 0 `[sic:]` · 0 `[var:]` · 0 `[d:]` · 2 `[cj:]` · 0 `[ed:]` · 0 `[nt:]`.**
+
+### Pending TEI patches (the English renders the plate; no marker)
+
+125. **0018 ⟦p3⟧ ⟦s3⟧ (681B) *hic enim fortassee*:** both printings (and w3) print *fortasse*. English "perhaps". Pending patch.
+126. **0018 ⟦p3⟧ ⟦s5⟧ (681B) *dian etro symetro*:** our scan (p346; w3 p347 the same plate) wears the *am* to fragments; the second printing
+     (p337, clipped at the left) prints `…metro` as one word. English "the diameter being posited *symetro*" (*symetro* italic in its printed
+     case, §0 Greek in Latin letters, as crux 118). Pending patch toward the second printing.
+127. **0019 ⟦p1⟧ ⟦s14⟧ (682B) *sy logismorum*:** a broken *l* in our scan (p346); the second printing (p337) prints *syllogismorum* clean.
+     Pending patch.
+128. **0019 ⟦p1⟧ ⟦s15⟧ (682B) *cadem ratio*:** our scan (p346) wears the bar of the *e*; the second printing (p337) prints *eadem* clean.
+     English "the same reason [holds]" (*ratio* "reason", §0 split, as crux 90). Pending patch.
+129. **0020 ⟦p2⟧ ⟦s2⟧ (684A) *Similiter autem tem se habent*:** a line-break division. Our scan (p347) sets `au` at the line end with no
+     hyphen and `tem` on the next line; the second printing (p338) sets `au-|tem`. The TEI doubles *tem*; the English renders *autem* once
+     ("And privations too stand likewise"). Pending patch.
+
+### `[cj:]` sites (printed so in BOTH printings)
+
+130. **0019 ⟦p1⟧ ⟦s9⟧ (682A) *ut si a nulli b, b autem alicui c*:** printed *b autem alicui c* in both printings (p346; w2 p337). The
+     sentence is about the particular syllogism of the **second** figure, where the middle *a* is predicated of both extremes (as ⟦s7⟧ *Insit
+     enim a b quidem nulli, c vero omni*). Its own conversion then gives *b quidem nulli a, a autem alicui c*, which needs the premise
+     *a alicui c*. As printed, *a nulli b, b alicui c* is a first-figure pair (it is the pair of ⟦s5⟧, correctly there), and the converted
+     *a autem alicui c* does not follow from it. Literal "and *b* in some *c*" + `[cj: *b autem alicui c*; read *a autem alicui c*, "and *a*
+     in some *c*"]`. A letter site, as crux 98 (671B *e a*); not a polarity.
+131. **0021 ⟦p2⟧ ⟦s10⟧ (685D) *quare nec per syllogismum accidit b non inesse c*:** printed *c* in both printings (p348, an italic *c* with
+     no bar, read at 600 dpi; w2 p339). The same sentence has just said *inesse quidem b nulli c per syllogismum ostensum est*: that *b* is
+     in no *c* WAS shown through the syllogism. What was not reached by the syllogism is the case of *e*, under *a* (*et si non inest b ei quod
+     est e, si est e sub a*). As printed the conclusion contradicts its own premise. Literal "that *b* is not in *c*" + `[cj: *accidit b non
+     inesse c*; read *accidit b non inesse e*, "that *b* is not in *e*"]`. A letter site, as crux 130.
+
+### Renderings and observations (no marker)
+
+132. **0018 ⟦p2⟧ ⟦s2⟧ (680A–B) *voluptatem esse bonum, et esse voluptatem quod bonum*:** the *hoc esse A quod B* idiom (tier ruling),
+     rendered subject-first: "for pleasure to be good, and for what is good to be pleasure"; *si est syllogismus quoniam voluptas quod bonum*
+     "if the syllogism is that what is good [is] pleasure"; the term to be posited is then *what is good* (*quod bonum*), against *good*
+     (*bonum*). The term words are italic as mentions (§1).
+133. **0018 ⟦p2⟧ ⟦s1⟧ (680A) *suspicabile; opinabilis; idem quiddam … quod*:** "the suspicable" (**new**), "the opinable" (crux 121);
+     *non esse idem quiddam suspicabile, quod opinabile* is the *idem … quod* "same as" construction, not the *hoc esse A quod B* idiom:
+     "that the suspicable is not some same thing as the opinable".
+134. **0018 ⟦p2⟧ ⟦s3⟧, ⟦s5⟧–⟦s8⟧ (680B–C) the formulas *cui b inest, huic quoque omni a inest*, *de quo omni b dicitur*:** kept word for
+     word, relative before antecedent as printed ("that in what *b* is in, in every one of this *a* also is in"). ⟦s5⟧ *non quia non omni,
+     sed nec inesse* keeps both negatives: "not because [it is] not in every one, but [it is] not even [necessary] for it to be in"; the
+     two negatives are the point, not a §1 doubled negative.
+135. **0018 ⟦s9⟧–⟦s10⟧ (680C–D):** *non enim laboramus in eo quod aliquid sit hoc* "for we do not labour over this, that something be
+     this"; *geometer pedalem* "the geometer says that this [line] is a foot long"; *ut eis syllogizans* "as syllogizing from them";
+     *ut et sentiat qui discit dicentes* "that he too who learns may perceive us speaking"; *non enim sic ut sine his non possibile sit
+     demonstrare* "not so, as though without these it were not possible to demonstrate" (two negatives meant: it is false that one cannot
+     demonstrate without the setting out); *quemadmodum ex quibus est syllogismus* is elliptical: "as [it is not without] those from which the
+     syllogism is". *demonstrator* "the demonstrator" (**new**).
+136. **0018 ⟦p3⟧ ⟦s1⟧–⟦s3⟧ (681A–B) *ad placitum; sanativus / aegrotativus; potestas*:** "by agreement"; "healing / sickening"; "potency"
+     (**new**). *disciplina* "discipline" (§0).
+137. **0018 ⟦p3⟧ ⟦s3⟧ (681B) *hoc igitur non est reducere, quoniam non una potestas est: hic enim fortasse erat syllogismus, illud autem
+     hypothesis*:** printed so (p346; w2 p337; w3 p347), with the colon after *est*. Rendered as pointed, *quoniam* causal: "this, then, it
+     is not [possible] to reduce, since there is not one potency: for here perhaps there was a syllogism, but that a hypothesis". The
+     following *hic … syllogismus* fits better if *quoniam non una potestas* is the object of a second, positive *est* [*reducere*] ("that
+     there is not one potency, [it] is [possible to reduce]"), the reading the same words bear with a comma before *est*. No marker: no
+     word is wrong, only the construal, and the plate's pointing is followed. ⚑ For the blind reader.
+138. **0018 ⟦p3⟧ ⟦s5⟧ (681B) *et disciplinam es e eamdem*:** first printing *es e* with a gap (a dropped sort), so also w3 (the same plate);
+     the second printing is clipped at this line (p337). The TEI follows the first printing. *es e* does not construe and *esse* is the only
+     word the sentence can hold; rendered "that the discipline too is the same", crux only. No patch, because no printing on hand prints
+     *esse* here (E11 needs the construing reading printed somewhere); the stint at the re-chunk may read a fuller second-printing copy.
+139. **0018 ⟦p3⟧ ⟦s5⟧–⟦s6⟧ (681B–C) *eo quod imparia esse aequalia paribus*; *Plures autem et diversi terminantur ex conditione*:** "that odd
+     things are equal to even"; "and many and diverse [syllogisms] are terminated from a condition". *conditio* "condition" (**new**);
+     *terminari* "to be terminated" (crux 90); *prospicere* "to look ahead to"; *notare* "to mark".
+140. **0019 ⟦p1⟧ ⟦s19⟧ (682C) *Similiter autem et si privativa quidem si universalis, praedicativa autem particularis*:** printed *si* (for
+     the *sit* the clause wants) in both printings (p346; w2 p337). Rendered as printed: "if the privative indeed, if universal, but the
+     predicative particular". A lost letter, not a polarity; crux only (as crux 114).
+141. **0019 letter roles (§1, unmarked):** ⟦s10⟧ *si a quidem omni b, c vero non omni* "*a* in every *b*, but not in every *c*"; ⟦s23⟧ *c
+     autem alicui non insit* "and not in some *c*"; ⟦s4⟧ *Nam b a quidem nulli, c autem omni inerit* "*b* will be in no *a*, and in every
+     *c*"; ⟦s24⟧ *nam c, a quidem nulli, b autem alicui inerit* "*c* will be in no *a*, and in some *b*". *transitio* "passage" (**new**);
+     *clauduntur* "are closed" (crux 90).
+142. **0020 ⟦p1⟧ ⟦s1⟧–⟦s10⟧ (683A–D) the infinite forms:** *non album, non bonum, non aequale* in the infinite sense are hyphenated ("not-white",
+     "not-good", "not-equal"), after §0 *est non bonum* "is not-good"; *non esse album* "not to be white" keeps the negation unhyphenated.
+     Where the Latin is the negation of an infinite form both stand: *non est non album* "it is not not-white" (⟦s9⟧); ⟦s5⟧ *ea quae est non
+     est, non bonum* "the one which is *is not not-good*" (the plate's comma after *est* not followed). ⟦s20⟧ *boni non bonum negatio* "of *good*
+     the negation [is] *not good*", unhyphenated, because the sentence then sets that *not good* against *neither good nor not-good*.
+     *inaequale* "unequal"; *privatio / praedicatio* "privation / predication" (7784; §0); *proportionalia* "proportionals" (**new**).
+143. **0020 ⟦p1⟧ ⟦s2⟧ (683A) *similiter enim se habet possibile est ambulare ad possibile non ambulare, id quae est esse album ad esse non
+     album*:** printed *id quae* in both printings (p347; w2 p338). It agrees with nothing; the sense is the comparison "[as] the one which
+     is *to be white* to *to be not-white*". Rendered so: "as the one which is *to be white*". A lost or wrong word, not a polarity; crux only.
+     ⟦s2⟧ ends elliptically: *quare et opposita, non potest ambulare et non est potens ambulare* "so that the opposites too, *cannot walk*
+     and *is not able to walk*" (*nihil differt* understood); kept so.
+144. **0020 ⟦p1⟧ ⟦s4⟧ (683B) *Affirmatio autem et negatio non sunt oppositae simul in eodem*:** "But affirmation and negation, opposed, are
+     not at once in the same": *oppositae* taken as apposition, so that the sentence states the rule that ⟦s3⟧ appeals to.
+145. **0020 ⟦p1⟧ ⟦s6⟧ (683C) *et nulli eidem*:** "and [both] in no one same thing", the two of each pair never in one subject.
+146. **0020 ⟦p2⟧ ⟦s3⟧ (684A) *negatio quidem similiter vera fit, ut quoniam non sunt alba omnia, aut quoniam non est album unumquodque, aut
+     quoniam est non album unumquodque, aut quoniam omnia sunt non alba, falsum est*:** the plate (both printings) points the four *quoniam*
+     clauses with commas only. The first two are the negation said true; the last two (infinite forms) are what *falsum est* governs. The
+     English sets a semicolon after the second clause so that "is false" does not take all four: "as that not all are white, or that each
+     is not white; or that each is not-white, or that all are not-white, is false". Punctuation only; every word is carried.
+147. **0020 ⟦p2⟧ ⟦s4⟧ (684A–B) *sed es, non omne animal album*:** printed *es* in both printings (p347; w2 p338), for the *est* the sentence
+     wants (the negation *est non omne animal album*, set against *est non album omne animal*). Rendered "but [it is] *not every animal is
+     white*", the sense of *est*; crux only, as crux 114 (*manifestus*). Not a polarity: both negations are carried.
+148. **0020 ⟦p2⟧ ⟦s11⟧–⟦s19⟧ (684C–686A) *sequi*:** *id quod est X sequitur Y* is "*Y* follows that which is *X*" throughout (the accusative
+     *id quod est* is the object): ⟦s11⟧ *Sequitur autem id quod est c, a* "*a* follows that which is *c*"; *id quod est b sequetur d* "*d*
+     will follow that which is *b*"; ⟦s18⟧ *Sequitur autem g id quod est f* "*g* follows that which is *f*"; *id quod est d sequitur b* "*b*
+     follows that which is *d*". This is what the proof needs: ⟦s12⟧ concludes *d sequetur b*, and ⟦s19⟧ calls the inference to *b* following
+     *d* false, the reverse of the consequence (*e contrario … erat … consequentia*). ⟦s16⟧ *cui c omni a subjacet* "*a* lies under every one
+     to which *c* [belongs]". *consequentia* "consequence"; *subjacere* "to lie under" (**new**).
+149. **0020 ⟦p2⟧ ⟦s10⟧, ⟦s15⟧ fragments:** ⟦s10⟧ *Simpliciter autem quando sic se habent a et b …* has no main verb (the rule is stated in
+     ⟦s11⟧); ⟦s15⟧ ends on a protasis, *si sumatur enim negatio … ea quae est in quibus g*, whose consequence is ⟦s16⟧. Both kept as printed,
+     inside their stamps.
+150. **0021 (685A–686B) Lib. II cap. I:** CAPUT PRIMUM has no subtitle on the plate (p348) or in the TEI; `## CHAPTER ONE.` *in toto*
+     "as in a whole" (§0). ⟦s1⟧ *per quales, et quot propositiones* "through what kind of and how many propositions". ⟦s12⟧ *quando ea
+     sumpta fuerit particularis* "when this has been taken particular" (the premise). ⟦s13⟧ *quare neque hic erit, vel et in illis* "so that
+     neither will there be here, or [there will be] also in those", kept elliptical. *indemonstratus* "undemonstrated" (**new**).
+151. **Negatives apposed or deliberate, every one kept, no `[cj:]`:** 0018 ⟦s3⟧ *Non est autem idem neque esse, neque dicere* ("it is not the
+     same, neither to be nor to say"); 0019 ⟦s10⟧ *neque cum fit, erit syllogismus* (single); ⟦s26⟧ *non resolvuntur …, qui nec in primam
+     resolvebantur*; 0020 ⟦s8⟧ *neque lignum erit album, nec non album*; ⟦s10⟧ *non verum est dicere*; ⟦s20⟧ *Non enim fortasse necessarium …
+     nec f aut b*; 0021 ⟦s5⟧ *non necesse est et b alicui a non inesse* (the two negatives are the point: the particular negative does not
+     convert); ⟦s10⟧ *et si non inest b*; ⟦s13⟧ *quare neque hic erit*.
+152. **Printing differences, first printing construes, nothing changes:** 683B second printing *quare est opposita* (first *et*); 684A *a
+     quale* (*aequale*), *in quod b*, *in quod d* (*in quo*); 685D *In secunda aut figura* (*autem*), *inest b quod est e* (*ei quod est e*),
+     *syllogismun*, *proper* (*propter*); 682C *c, c, autem* (punctuation). Listed in `7774-PENDING-TEI-PATCHES.md` (stint 7).
+
+### Polarity read (0018–0021)
+
+Every *non / nec / neque / nullus / nihil* is carried. Two `[cj:]`, both letter sites read on both printings where the printed letter
+breaks the argument its own sentence states (682A *b autem alicui c*, whose conversion yields *a alicui c*; 685D *b non inesse c*, against
+*inesse b nulli c per syllogismum ostensum est* in the same sentence); neither emends the Latin and neither is a polarity flip. No doubled
+negative of the §1 class falls in these columns: the double negatives of 680B (*non quia non omni*), 680D (*sine his non possibile*),
+683D (*non est non album*) and 685B (*non necesse … non inesse*) are deliberate and read right. 681B *quoniam non una potestas est*
+(crux 137) is the one place the construal, not a word, is in doubt; rendered as the plate points it. Four word sites (681B *es e*, 682C
+*si*, 683A *id quae*, 684A *es*) are cruces only. No sense was flipped silently.

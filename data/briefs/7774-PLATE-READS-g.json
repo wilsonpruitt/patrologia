@@ -1,0 +1,51 @@
+{
+ "_note": "Stint-scoped plate-read record, C8g (stint 7) for 7774, 2026-12-04. MERGE INTO data/plate-reads.json under works.7774. Corners read FIRST on every page. Page 345 right column (680A-680D, CAPUT XXXIX), pages 346 and 347 in full, and page 348 (685A-686B: the top band 685A/686A above the rule, the LIBER SECUNDUS head, the left column of Lib. II cap. I and the right column to 686B 'in illis.') collated WORD BY WORD against chunks 0018-0021 (depth 'full'); second printing calibrated at the corners (w2 p336 = 679/680, p337 = (681, clipped)/682, p338 = 683/684, p339 = 685/686; page = (col - 7)/2 holds) and read at the marker, crux and patch sites; third copy w3 p347 = 681/682 read at 681B (legibility fallback). RESULT: TEI agrees with our scan word for word except five pending patches (681B 'fortassee', 681B 'dian etro', 682B 'sy logismorum', 682B 'cadem', 684A 'autem tem'); no foot notes, no Greek type, no figures; paragraph breaks as in the TEI. 2 [cj:] fired, 0 [sic:]/[var:]/[d:]/[ed:]/[nt:].",
+ "7774": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 11)/2, corners read on p345 = 679/680, p346 = 681/682, p347 = 683/684, p348 = 685/686 (p348 corners worn to '(83' / '(85' at 300 and 600 dpi; settled by sequence, by content and by w2 p339 = 685/686)",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing). Calibrated at the corners: p336 = 679/680, p337 = (681, clipped)/682, p338 = 683/684, p339 = 685/686; page = (col - 7)/2. Left margin clipped on p337. Read at 681B (p337), 682A-C (p337), 683A-B, 684A-B (p338), 685D (p339). Third copy raw/scans/pl064-w3/pl64-w3.pdf p347 = 681/682 ((col + 13)/2), read at 681B only.",
+  "reads": [
+   {
+    "page": "p345",
+    "from": "0680A",
+    "to": "0680D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "679 / 680",
+    "found": "Right column: CAPUT XXXIX (head as TEI) from 'Oportet autem accipere' to the foot ('propter longitudi-'), collated word by word against chunk 0018: agrees. The left column was collated by stint 6. No foot notes, no Greek, no figures."
+   },
+   {
+    "page": "p346",
+    "from": "0681A",
+    "to": "0682D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "681 / 682",
+    "found": "CAPUT XL, XLI (heads as TEI). Collated word by word against chunks 0018-0019: agrees, except 681B plate 'fortasse' (TEI 'fortassee'; w2 p337 and w3 p347 'fortasse'): pending patch; 681B plate 'di?? etro', a worn sort (TEI 'dian etro'; w2 p337 clipped at the left, '...metro' one word): pending patch; 682B plate 'sy logismorum', a broken sort (w2 'syllogismorum' clean): pending patch; 682B plate 'cadem', worn e (w2 'eadem' clean): pending patch. Printed so in both printings: 682A 'b autem alicui c' ([cj:]); 682C 'privativa quidem si universalis' (crux). 681B plate 'es e eamdem' (also w3; w2 clipped): crux, no patch. Foot: signature 'PATROL. LXIV.' (left) and '22' (right). No foot notes, no Greek, no figures."
+   },
+   {
+    "page": "p347",
+    "from": "0683A",
+    "to": "0684D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "683 / 684",
+    "found": "CAPUT XLII (head as TEI); paragraph break at 684A 'Palam autem quoniam' as TEI. Collated word by word against chunk 0020: agrees, except 684A plate 'Similiter au-|tem' with no hyphen (w2 p338 'au-|tem'; TEI 'Similiter autem tem'): pending patch. Printed so in both printings: 683A 'id quae est esse album' (crux); 684A 'sed es, non omne' (crux). Second printing p338: 683B 'quare est opposita' (first 'et'); 684A 'a quale' (first 'aequale'), 'in quod b', 'in quod d' (first 'in quo'). No foot notes, no Greek, no figures."
+   },
+   {
+    "page": "p348",
+    "from": "0685A",
+    "to": "0686B",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "685 / 686 (worn; see scan note)",
+    "found": "Top band above a rule: left column 685A ('g. Necesse est igitur' to 'sequetur b, hoc') and right column 686A ('autem falsum' to 'duae sunt.'), the end of Lib. I; then LIBER SECUNDUS full width; then CAPUT PRIMUM in the left column (685A-685D) and the right column to 686B 'in illis.', above CAPUT II (chunk 0022, not collated this stint). The TEI order 0686A ... 0685A at the book boundary is the plate's. Collated word by word against chunks 0020-0021: agrees. Printed so in both printings: 685D 'accidit b non inesse c' (italic c, no bar, read at 600 dpi; [cj:]). Second printing p339: 685D 'In secunda aut figura' (first 'autem'), 'inest b quod est e' (first 'ei quod'), 'syllogismun', 'proper' (first 'propter'). No foot notes, no Greek, no figures."
+   }
+  ]
+ }
+}
