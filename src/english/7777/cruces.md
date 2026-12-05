@@ -228,3 +228,172 @@ Every negation in the Latin of 71A–77B was read against the English.
 
 No negation was dropped, added or moved. There are no *hoc esse A quod B* sentences in 71A–77B. s73 *idem … quod* "the same as" is a
 comparison, not that idiom.
+
+## Stint 2 (chunks 0002–0004)
+
+**Stint 2 (C9b, Opus, 2026-12-04).** This stint translated chunks **0002–0004** (cols 77B–86A, 3,851 Latin words). It read §0–§4 and
+the stint-1 cruces first and keeps them. Corners were read first on every page: p42 = 77/78, p43 = 79/80, p44 = 81/82, p45 = 83/84,
+p46 = 85/86 (all (col + 7)/2). Columns 77B–86A were collated word by word at the plate, at 300 dpi, and at 600 dpi at 81D, 82C and
+86A. Second printing corners: w2 p43 = 77/78, p45 = 81/82, p46 = 83/84, p47 = 85/86 (all (col + 9)/2). The second printing was read
+at every site below. There are no notes on pp. 42–46. On p46, col. 85 ends *in-* above the rule of the *LIBER SECUNDUS* head;
+86A resumes *telliguntur*. Chunk 0004 ends at 86A *auctor est.*
+
+**Apparatus fired in chunks 0002–0004: 4 `[cj:]` (0004 s9, s35, s49, s50) · 0 `[sic:]` · 0 `[var:]` · 0 `[d:]` · 0 `[ed:]` · 0 `[nt:]`.**
+**Pending TEI patches: 2** (`data/briefs/7777-PENDING-TEI-PATCHES.md`: 81D *sine genera*, 83A *aut,*).
+
+### Conventions added
+
+- **Book titles named by Boethius are italic in the English:** the *Predicaments* (0002 s28, s32 *in praedicamentis*), *On the Ten
+  Predicaments* (s28), the later *Resolutories* (s76 *postremi resolutorii*, = the *Posterior Analytics*; C6's *Resolutories*).
+  ⚠ Stint 1's 0000 s66 gives "On the Ten Predicaments" in roman. The orchestrator should make one of them match the other. *ad
+  praedicamenta* "for the predicaments" (0004 s51) is the subject matter, not the title, so it stays roman.
+- **The lemma quoted in the exposition** (0002 s15, s23, s24 *Cum sit necessarium, Chrysaori …*; s6 Boethius's paraphrase; s35 *et ad
+  assignationem diffinitionum*) is roman, without quotation marks, after a colon where the plate has one (§1).
+- **Cited words** are italic in the English, as in stint 1's *is*: *necessary* (s11, s13–s15, s24, s26), *useful* (s24), *dog*
+  (s45), *necesse* (s24, kept in Latin because the sentence contrasts it with *necessarium*).
+- ***secundum se*** = "in itself / in themselves" (7784). ***per se*** = "per se" (7784, 7773). ***per accidens*** = "by accident".
+  ***cogitatio*** = "thought" (C6). ***similitudo*** = "likeness". ***abstractio*** = "abstraction". ***subsistere*** = "to subsist".
+
+### Cruces
+
+1. **0002 s74 (81D) *speciem sine genera et differentia*.** The TEI's *genera* is a digitization fault. The plate (p44, 600 dpi)
+   and w2 p45 both print *sine genere*. The English "without genus and difference" is the same either way. Pending TEI patch, no marker.
+2. **0004 s10 (83A) *divelli nequeant aut, separari*.** Neither printing sets the TEI's comma after *aut* (p45; w2 p46). The English
+   has none. Pending TEI patch (punctuation only), no marker.
+3. **0004 s3 (82C) *et secretae; et tentatae*.** The plate (p44, 600 dpi) sets a semicolon. w2 p45 and the TEI set a comma. This is a
+   printing difference and both construe, so nothing is patched (E11). The English follows the plate: "very useful and secret; and
+   attempted".
+4. **0004 s9 (82D) *in sua corporalitate perdurent* → `[cj:]`.** Both printings print it (p44; w2 p45). The sentence names "two forms of
+   **incorporeal** things", and this first form is those that can be apart from bodies, "as God, mind, soul". The faithful "endure in
+   their own corporeality" says the opposite of the sentence it stands in. This is the *in in-* haplography of crux 5. Marker:
+   `[cj: *corporalitate*; read *incorporalitate*, "incorporeality"]`.
+5. **0004 s35 (84D) *vel in corporeis rebus, vel in his quae sunt corporea* → `[cj:]`.** Both printings print it (p45; w2 p46). As
+   printed, both members say "corporeal". The next words settle it: *et si ea in rebus incorporeis invenit … Si vero corporalium
+   rerum* (s35–s36) take the two cases in turn, incorporeal first. Marker on the printed words *in corporeis*, read *in
+   incorporeis*.
+6. **0004 s49 (86A) *sensibilibus juncta subsistunt insensibilibus* → `[cj:]`.** The plate sets *insensibilibus* as one word, with
+   normal spacing either side (p46, 600 dpi). w2 p47 does the same. The real word gives "subsist in insensibles", which contradicts
+   the passage's own conclusion: *Subsistunt ergo circa sensibilia* (s46), *res in corporalibus atque in sensibilibus rebus* (s41), and
+   Aristotle *subsistere in sensibilibus* (s50). Read *in sensibilibus*. This is a word-division case (7a⁗-b), and it is fused on both
+   printings, so it is not our fusion.
+7. **0004 s50 (86A) *esse atque propter corpora subsistere* → `[cj:]`.** Both printings print *propter* (p46, 600 dpi; w2 p47).
+   "Plato thinks they subsist on account of bodies" inverts the contrast Boethius draws. The sentence before says *Intelliguntur
+   vero praeter corpora, ut per semetipsa subsistentia*, and Aristotle has them subsisting *in sensibilibus*. Read *praeter* "apart
+   from".
+8. **0004 s46 (85C) *neque enim interclusum est ut duae res eodem in subjecto non sint ratione diversae*.** *ut … non* after a negated
+   verb of hindering stands for *quin*. The English carries both negatives as English does with *quin*: "it is not shut off but that
+   two things in the same subject are diverse in account". This is not a doubled negative that flips the sense (ruling 2), so there
+   is no marker. A word-for-word "not shut off that … are not diverse" would invert the example that follows (curved and concave:
+   diverse in account, one subject).
+9. **0004 s32 (84C–D) *coepit* (twice)** = *cepit* "took". This is the medieval *oe/e* spelling (Pattern 9), and the plate prints
+   *cœpit* both times. Rendered "took", "has taken": "began" would make nonsense of *quis … sensu ullo … lineam coepit?*. No marker.
+10. **0004 s25 (84B) *id est enim falsum quod aliter atque res est intelligitur*.** This is the *hoc esse A quod B* idiom, given
+    subject-first under the ruling: "for what is understood otherwise than the thing is, is false". **0004 s23 *vanus est qui de
+    nullo subjecto capitur*** is the same shape: "the understanding which is grasped of no subject is vain".
+11. **0004 s2 (82B) *ne de his minime obscure penitusque tractando lectori quidquam obscuritatis effunderet*.** The scope of *minime*
+    is uncertain: it may cover only *obscure* or both *obscure penitusque*. The English keeps the Latin order, "lest, by treating of
+    these things in no way obscurely and deeply, he should pour any obscurity upon the reader". Porphyry only names the questions, so
+    the sense is "not treating them obscurely or at depth".
+12. **0004 s40 (85B) *verum etiam solus intellectus id … invenire potest*.** The subject changes to the nominative *solus intellectus*:
+    "but also understanding alone can find that which is true in the property". *assumptibus* is given as "assumptions" (the taking-up
+    of a feature from its subject).
+13. **0004 s44 (85B–C) *Cogitantur vero universalia*.** *universalia* is the predicate: "But they are thought as universals". The
+    subject is *haec* of s43.
+14. **0002 s12 (77D) *necessarium suum esse aliquem atque nostrum*.** Here *necessarius* is the noun "an intimate, a kinsman". The
+    English keeps the word ("his necessary one, and ours"), because Boethius's point is that it is one of the word's several senses.
+15. **0002 s14 (78A) *solem necessarium esse moveri, id est necesse esse*.** Kept literal: "that the sun is necessary to be moved, that
+    is, that it must be". The second sense is necessity, as against s13's utility.
+16. **0002 s5 (77B–C) *illam … utilitatem … ad quod ejus refertur intentio*.** The neuter *quod* after the feminine *utilitatem* has
+    no English exponent (Pattern 9). *ipso libro quem sumpsimus exponente* is an ablative absolute: "as the very book which we have
+    taken up sets forth".
+17. **0002 s33 (79A) *Diversorum generum et non subalternatim positorum …*** is Aristotle, *Categories* 3, in Boethius's Latin. It is
+    roman on the plate and in the English, with no quotation marks (§1). *secundum se* = "in themselves".
+18. **0002 s76–s77 (81D) *demonstrantibus*.** In s76 *in syllogismis posita demonstrantibus* is "placed in syllogisms by those
+    demonstrating". In s77 *et demonstrantibus comprobare* is "to prove it by things that demonstrate": the participle is
+    substantival and its noun is not supplied. s76 *Idcirco enim species sunt quia genera earum et differentiae sunt* keeps the
+    existential *sunt*: "For species are for this reason, because their genera and differences are".
+19. **0002 s78 (82A) *neque ultra quam institutionis modus est formam tractatus egredi*.** "and not to go beyond the form of a treatise
+    further than the mode of instruction is". *meminit* governs both infinitives.
+20. **0003 s1 (82A–B) lemma *et utrum separata a sensibilibus an in sensibilibus posita: et circa haec consistentia dicere recusabo*.**
+    The plate's colon is kept, as Pattern 8 requires: "or placed in sensibles: and consisting about these, I shall refuse to say". The
+    italic runs through both sentences and across the anchor, as in the Latin.
+21. **Column anchors that cannot sit at their Latin word in English order:** 0002 s34 [0079C] (*novem praedicamenta [C] circumdat*)
+    stands after "nine predicaments,"; s41 [0080A] (*editione [A] dictum est*) after "in the first edition"; s45 [0080B] after "by that
+    utterance". 0004 s3 [0082C] (*rerum [C] natura*) is placed "in the nature of [0082C] things"; s20 [0083D] "either by parts [0083D]
+    is common"; s28 [0084C] "which through conjunction [0084C] come about"; s35 [0085A] before "the mind" (*invenit [A] animus*). At
+    86A the plate breaks *in-|telliguntur* across the columns, and the TEI puts the anchor after the word. The English follows the TEI
+    ("understood [0086A] in another way").
+22. **Second-printing differences noticed in passing (w2; the plate is our base, the TEI agrees with the plate, nothing patched):** 81C
+    *qualumlibet* and *incida* for *quantumlibet*, *lucida* (w2 p45, broken sorts); 82B *occultum idipsum* with no comma; 84D
+    *incorporeum* for *incorporeorum* (w2 p46); 86A *probaremus;* for *probaremus,* (w2 p47).
+
+### Polarity read (chunks 0002–0004)
+
+| Site | Latin | English |
+|---|---|---|
+| 0002 s1 | *non tamen minor* | yet no less |
+| 0002 s5 | *non dubium est quin; licet non minores* | there is no doubt that; although … no lesser |
+| 0002 s7 | *Neque … esset …, nisi* | it would not be … unless |
+| 0002 s17 | *nisi sint …, … non possunt* | unless these are …, … cannot |
+| 0002 s18 | *neque praeter cognitionem* | neither … apart from the cognition |
+| 0002 s19 | *Nec diffinitio … relinquit* | Nor does definition leave behind |
+| 0002 s20 | *non tamen …, ac non potius* | yet … not …, and not rather |
+| 0002 s21 | *Nec … quisquam* | no one |
+| 0002 s24 | *non convenit* | does not agree |
+| 0002 s25 | *immorandum non est* | one must not linger |
+| 0002 s26 | *non posse …; non tamen …, sed potius* | cannot …; yet … not …, but rather |
+| 0002 s30 | *neque … ullo modo …, nec … nisi* | by no means …, nor … unless |
+| 0002 s33 | *non potest ignorari; nisi …, nullus … intellectus; non subalternatim; ignorat* | cannot be unknown; unless …, no understanding; not placed subalternately; is ignorant |
+| 0002 s35 | *ac non modo …, verum etiam* | and not only …, but also |
+| 0002 s38 | *propria non colligit* | does not gather proper things |
+| 0002 s41 | *nec … haerentibus* | and not sticking |
+| 0002 s51 | *neque … ullo modo …, neque vero* | by no means …, nor indeed |
+| 0002 s53 | *nec ipsa quidem … discreta est* | is not itself indeed severed … either |
+| 0002 s55 | *non possunt (twice); nemo dubitat; nec communis* | cannot (twice); no one doubts; and not common |
+| 0002 s57 | *ac non potius …, nisi* | and not rather …, unless |
+| 0002 s58 | *Cur … non quisquam dicat* | why should someone not say |
+| 0002 s59 | *convenire non posse* | cannot agree |
+| 0002 s61 | *Neque … neque … aut* | neither … nor … or |
+| 0002 s63 | *nullus ignorat, quin* | no one is unaware that |
+| 0002 s64 | *ne … haereat* | lest he should stick |
+| 0002 s70 | *minime proxima* | least near |
+| 0002 s74 | *nullus dubitat; esse non posse* | no one doubts; cannot be |
+| 0002 s76 | *non rei solum, verum etiam* | not only of the thing but also |
+| 0002 s77 | *neque … neque; nullum … aditum* | neither … nor; no access |
+| 0002 s78 | *neque ultra … egredi* | and not to go beyond |
+| 0004 s1 | *ne … perturbem* | lest … I disturb |
+| 0004 s2 | *ne … faceret; nihil; ne … minime …* | so as not to make; nothing; lest … in no way … |
+| 0004 s3 | *nec a pluribus dissolutae; id quod non est* | and not dissolved by most; that which is not |
+| 0004 s4 | *ea quae non sunt* | things which are not |
+| 0004 s7 | *neque … nisi* | not … unless |
+| 0004 s8 | *neque … omne excluditur* | not even … is every ambiguity excluded |
+| 0004 s10 | *esse non possunt; minime distendantur; nequeant; nullo modo* | cannot be; are in no way extended; cannot; in no way |
+| 0004 s11 | *renuente; nec …, nec* | refusing; neither …, nor |
+| 0004 s13 | *esse non possunt* | cannot be |
+| 0004 s15, s16 | *non poterit; non quod …, sed; non possit; neque … potest* | cannot; not that …, but; cannot; neither can |
+| 0004 s17 | *non poterit; nihil* | will not be able; nothing |
+| 0004 s19 | *non sunt; non erit; non est; nullus … terminus* | are not; will not be; is not; no term |
+| 0004 s20 | *non poterit; non jam; non tamen* | will not be able; and then not; yet not |
+| 0004 s21 | *secundum nullum* | according to none |
+| 0004 s22 | *neque …, neque; omnino non esse* | neither …, nor; not to be at all |
+| 0004 s23 | *non habet; de nullo; ex nullo … non potest* | does not hold; of no subject; cannot … from no subject |
+| 0004 s24 | *non tantum …, sed … etiam* | not only …, but also |
+| 0004 s25 | *neque ita; non tamen* | yet not as; yet not as |
+| 0004 s26 | *nec …, nec; non est ambiguum quin; neque …, neque* | neither …, nor; there is no ambiguity but that; neither …, nor |
+| 0004 s27 | *Non … necesse esse dicimus; non tamen* | we say that it is not necessary; yet not |
+| 0004 s28 | *ac non potius* | and not rather |
+| 0004 s29 | *non patiatur; nullus ignorat* | does not suffer; no one is unaware |
+| 0004 s30 | *non ita* | does not … hold itself as |
+| 0004 s31 | *minime falsus; non possunt; nulla ratione* | in no way false; cannot; by no reason |
+| 0004 s32 | *non subsistit* | does not subsist |
+| 0004 s34 | *etiamsi* | even if |
+| 0004 s38 | *Nemo; esse non possit* | no one; cannot be |
+| 0004 s39 | *Non … omnis … falsus* | not every … false |
+| 0004 s40 | *non modo falsus non est, verum etiam* | not only is not false, but also |
+| 0004 s44 | *nihilque aliud … nisi* | nothing other than |
+| 0004 s46 | *neque … interclusum est ut … non sint* | it is not shut off but that … are (crux 8) |
+| 0004 s50 | *ac non …; non modo …, verum etiam; non duxi* | and not …; not only …, but also; I have not thought |
+| 0004 s51 | *non quod …, sed quod* | not because …, but because |
+
+No negation was dropped, added or moved. The four `[cj:]` are additive: each carries the printed word in its English sense, with the
+conjecture beside it. Two sentences have the *hoc esse A quod B* shape (crux 10), and both are given subject-first.

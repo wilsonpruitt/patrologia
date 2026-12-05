@@ -1,0 +1,61 @@
+{
+ "_note": "Stint-scoped plate-read record, C9b (stint 2) for 7777, 2026-12-04. MERGE INTO data/plate-reads.json under works.7777. Corners read FIRST on every page (p42 = 77/78, p43 = 79/80, p44 = 81/82, p45 = 83/84, p46 = 85/86), all (col+7)/2. Cols 77B-86A collated WORD BY WORD at 300 dpi (600 dpi at the doubtful sites) against src/latin/7777 chunks 0002-0004. Second printing read at the corners (w2 p43 = 77/78, p45 = 81/82, p46 = 83/84, p47 = 85/86, all (col+9)/2) and at every candidate site. No foot notes of any layer on pp. 42-46.",
+ "7777": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 7)/2, corners read on p42-p46",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf, a DIFFERENT PRINTING; PDF page = (column + 9)/2, corners read on w2 p43, p45, p46, p47; consulted at 81D, 82C, 82D, 83A, 84D, 86A",
+  "reads": [
+   {
+    "page": "p42",
+    "from": "0077B",
+    "to": "0078D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "77 / 78",
+    "found": "77B-78D collated word by word against chunk 0002 s1-s30: agrees. No notes."
+   },
+   {
+    "page": "p43",
+    "from": "0079A",
+    "to": "0080D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "79 / 80",
+    "found": "79A-80D collated word by word (0002 s30-s57): agrees; 79D 'Definitio' as printed. No notes."
+   },
+   {
+    "page": "p44",
+    "from": "0081A",
+    "to": "0082D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "81 / 82",
+    "found": "81A-82D collated word by word (0002 s57-s80, lemma 0003, 0004 s1-s10). 81D plate 'sine genere' (600 dpi; w2 p45 same), TEI 'sine genera': pending TEI patch. 82C plate 'et secretae; et tentatae' (600 dpi), w2 p45 and TEI a comma: printing difference, English follows the plate. 82D 'in sua corporalitate' on both printings: [cj:]. No notes."
+   },
+   {
+    "page": "p45",
+    "from": "0083A",
+    "to": "0084D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "83 / 84",
+    "found": "83A-84D collated word by word (0004 s10-s35). 83A TEI comma in 'nequeant aut, separari' is in neither printing (w2 p46): pending TEI patch. 84D 'coepit' twice as printed (= cepit). 84D 'vel in corporeis rebus' on both printings (w2 p46): [cj:]. w2 p46 has 'incorporeum' for the plate's 'incorporeorum' (84D). No notes."
+   },
+   {
+    "page": "p46",
+    "from": "0085A",
+    "to": "0086A",
+    "depth": "full (85A-86A); rest of col. 86 not collated",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "85 / 86",
+    "found": "85A-86A collated word by word (0004 s35-s51); col. 85 ends 'in-' above the LIBER SECUNDUS rule and 86A resumes 'telliguntur'. 86A 'subsistunt insensibilibus' (fused, 600 dpi) and 'propter corpora' on both printings (w2 p47): [cj:] each. w2 p47 'probaremus;' for the plate's 'probaremus,'. Below 86A (the 86A-86B lemma and chunk 0005's text, the LIBER SECUNDUS head and prologue at the page foot) NOT collated: viewed at the head and the foot of the page only, for notes. No notes."
+   }
+  ]
+ }
+}
