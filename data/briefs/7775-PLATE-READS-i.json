@@ -1,0 +1,71 @@
+{
+ "_note": "Stint-scoped plate-read record, C10 stint 9 for 7775, 2026-12-04. MERGE INTO data/plate-reads.json under works.7775 (stints 1-8 wrote -a to -h). Corners read FIRST on every page. Cols 970C-980A collated word by word against chunks 0026-0027 (depth 'full'). Second printing calibrated at the corners (w2 p478 = 969/970, p479 = 971/972, p480 = 973/974, p481 = 975/976, p482 = 977/978, p483 = 979/980) and consulted at 970C-D, 971C, 972D, 973A-974D (overview), 976B, 977A, 977C, 978B. RESULT: three [cj:] (971C oppositum -> appositum; 972D expedientiam -> expedientium; 976B non est -> est, polarity-bearing); one TEI punctuation fault (977A comma; both printings agree against the TEI), filed as a pending TEI patch; no E11 printing difference that changes the text (970C w2-only 'manifeetum' recorded); foot notes checked zero on all six pages; no Greek; no figures.",
+ "7775": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 11)/2 here (p490 = 969/970, p491 = 971/972, p492 = 973/974, p493 = 975/976, p494 = 977/978, p495 = 979/980, corners read)",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing): p478 = 969/970, p479 = 971/972, p480 = 973/974, p481 = 975/976, p482 = 977/978, p483 = 979/980 (corners read)",
+  "reads": [
+   {
+    "page": "p490",
+    "from": "0970C",
+    "to": "0970D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "969 / 970",
+    "found": "Right col. from CAPUT II (head 'De definitione loci a.ıl.', the last word worn on ours; w2 p478 prints 'alii.' clean) to the foot, collated word by word against chunk 0026 (970C-970D). TEI agrees word for word. 970C ours 'nam immanifestum utrius definitionem', w2 p478 'nam manifeetum utrius' (w2-only misprint, which drops the privative; ours construes and the TEI follows ours: nothing changes, crux). w2-only misprints 'nutricum', 'sanis'. notes none (foot signature 'PATROL. LXIV.' / '31' only)."
+   },
+   {
+    "page": "p491",
+    "from": "0971A",
+    "to": "0972D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "971 / 972",
+    "found": "Both columns collated word by word against chunk 0026 (971A-972D) and the opening line of chunk 0027 (CAPUT III 'De definitione loci alii.', 'Utrum vero definivit ... an non'). 971C 'quare supervacaneum hujusmodi oppositum' on both printings (w2 p479) -> [cj: oppositum; read appositum]. 972D 'clementiam imminutionem, expedientiam et justorum' on both printings (w2 p479) -> [cj: expedientiam; read expedientium]. TEI agrees word for word. notes none (foot clean)."
+   },
+   {
+    "page": "p492",
+    "from": "0973A",
+    "to": "0974D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "973 / 974",
+    "found": "Both columns collated word by word against chunk 0027 (973A-974D). TEI agrees word for word. w2 p480 (973/974; its left margin clipped) agrees at the points compared. notes none (foot clean)."
+   },
+   {
+    "page": "p493",
+    "from": "0975A",
+    "to": "0976D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "975 / 976",
+    "found": "Both columns collated word by word against chunk 0027 (975A-976D). 975A 'Universaliter igitur dicendo' heads the column flush (not a break; stint 1). 976B 'nam si non est ipsa longitudo, quodam modo praedicabitur' on both printings (w2 p481) -> [cj: non est; read est], polarity-bearing. TEI agrees word for word. notes none."
+   },
+   {
+    "page": "p494",
+    "from": "0977A",
+    "to": "0978D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "977 / 978",
+    "found": "Both columns collated word by word against chunk 0027 (977A-978D). 977A 'si praedicatur de genere differentia' with no comma on both printings (w2 p482); TEI 'si praedicatur, de genere' -> punctuation pending patch. 977C 'si autem non accidet' with no comma on both printings (w2 p482), as the TEI. 978B 'non aliud quid' on both printings (w2 p482): crux. 978C speck 'aliquis,*attamen' (stint 1: not a key). TEI otherwise agrees word for word. notes none."
+   },
+   {
+    "page": "p495",
+    "from": "0979A",
+    "to": "0980A",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "979 / 980",
+    "found": "Left col. whole and right col. 980A to 'si quidquam dissonet.' above CAPUT IV collated word by word against chunk 0027 (979A-980A). 979A 'alterum alterius' inked on ours, legible. TEI agrees word for word. w2 p483 = 979/980 (corners read). notes none."
+   }
+  ]
+ }
+}

@@ -129,3 +129,19 @@ on one line, confirmed with `grep -c -F` and `grep -o -F | wc -l`):
   'quiscere'."
 - `col` = `0968B`, `find` = `concupiscibilis concuspiscere`, `replace` = `concupiscibilis concupiscere`, `why` = "digitization fault:
   pl064.pdf p489 col. 968B and w2 p477 both print 'proprium concupiscibilis concupiscere'; the TEI has the non-word 'concuspiscere'."
+
+## Stint 9 (C10, chunks 0026–0027, cols 970C–980A), read at the plate 2026-12-04
+
+One digitization fault: BOTH printings agree against the TEI (our scan `raw/scans/pl064/pl064.pdf`, second printing
+`raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf`). Not an E11 printing difference. The English is unaffected (punctuation only).
+
+| idno | col | chunk / sentence | TEI reads | our scan (first printing) | second printing | kind |
+|---|---|---|---|---|---|---|
+| 7775 | 0977A | 0027 / p1 s72 | `Amplius, si praedicatur, de genere differentia` | `si prædicatur de genere differentia`, no comma (p494 left col.) | `si prædicatur de genere differentia`, no comma (w2 p482) | comma added by the digitization; punctuation only, no re-stamp consequence |
+
+Suggested patch (for `data/tei-patches/7775.json` at the next re-chunk; the `find` string occurs once in `sources/pl/tei/7775.xml`,
+on one line, confirmed with `grep -c -F` and `grep -o -F | wc -l`):
+- `col` = `0977A`, `find` = `si praedicatur, de genere differentia`, `replace` = `si praedicatur de genere differentia`, `why` =
+  "digitization fault (punctuation): raw/scans/pl064/pl064.pdf p494 col. 977A and the second printing
+  raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf p482 both print 'Amplius, si praedicatur de genere differentia' with no comma; the
+  TEI adds one."
