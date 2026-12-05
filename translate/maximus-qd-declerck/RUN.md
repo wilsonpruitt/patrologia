@@ -20,3 +20,11 @@ Stated burn: ≈4–6M (≈12–16K Greek words new, at the measured Maximus rat
   ONLY the units Migne lacks; in print they follow Migne's 79 as their own section, under Declerck's numbers.
 
 ## Step 0 — map (Sonnet): DECLERCK-MAP.tsv, his 239 units → PG column or "not in Migne"
+- ✅ Map DONE (Sonnet, bb30619a): 239 units in 4 series (main 1–195; selections I 1–83, II 1–27, III 1–26, mostly stubs);
+  79 in Migne (all found, one-to-one); **160 not in Migne, 2,692 lines ≈ 20,400 Greek words** (7.6 words/line, measured on
+  Migne's 79 = 1,090 lines = 8,269 words). Burn re-stated ≈6.5–8M; **Wilson 2026-12-05: "Opus go"** on it.
+  Odd: lacunae `***` Qu. 1, 167, 168, 188 (breaks off l. 14), 195 (breaks off l. 4); Qu. 32 titled to Cyril of Alexandria;
+  I,69–71 bracketed whole, = Comb. 68–70 (Isidore of Pelusium per Declerck; IN Migne, not ours here).
+
+## Step 1 — translation (Opus; card `CARD.md`; chunks `CHUNKS.tsv`, 13 × ≈1,600 Greek words)
+Briefs: A = dq-001–003, B = dq-004–006, C = dq-007–009 (3 at once); then D = dq-010–011, E = dq-012–013.
