@@ -1,0 +1,51 @@
+{
+ "_note": "Stint-scoped plate-read record, C8h (stint 8) for 7774, 2026-12-04. MERGE INTO data/plate-reads.json under works.7774. Corners read FIRST on every page. Page 348 right column (686B 'Est ergo sic se habere' under the CAPUT II head, to the foot of 686D), pages 349 and 350 in full, and page 351 left column and right column to 692A 'ut per tria.' (above the CAPUT V head) collated WORD BY WORD against chunks 0022-0024 (depth 'full'); second printing calibrated at the corners (w2 p339 = 685/686, p340 = 687/688, p341 = 689/690, p342 = 691/692; page = (col - 7)/2 holds) and read at every marker, crux and patch site. RESULT: TEI agrees with our scan word for word except three pending patches (688D 'alicui c' dropped, 689C 'to i', 689C 'sumator'); no foot notes, no Greek type, no figures; paragraph breaks as in the TEI. 9 [cj:] fired, 0 [sic:]/[var:]/[d:]/[ed:]/[nt:].",
+ "7774": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 11)/2, corners read on p348 = 685/686 (worn to '(83' / '(85'; settled by sequence and by w2 p339), p349 = 687/688, p350 = 689/690, p351 = 691/692",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing). Calibrated at the corners: p339 = 685/686, p340 = 687/688, p341 = 689/690, p342 = 691/692; page = (col - 7)/2. Read at 686C-D (p339), 687A, 687C-D, 688D (p340), 689C, 690A, 690C-D (p341), 691D (p342).",
+  "reads": [
+   {
+    "page": "p348",
+    "from": "0686B",
+    "to": "0686D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "685 / 686 (worn)",
+    "found": "Right column below 'in illis.': CAPUT II (head as TEI) from 'Est ergo sic se habere' to the foot ('Si'), collated word by word against chunk 0022: agrees. Printed so in both printings: 686D 'insit enim c nulli, nec a, nec b' and 'lapidi enim nec animal, nec homo nulli inest' ([cj:] x2); 686C 'ergo a ut unum, positum est' (crux). Second printing p339: 686D 'a onni c' (first 'omni'). The rest of the page was collated by stint 7. No foot notes, no Greek, no figures."
+   },
+   {
+    "page": "p349",
+    "from": "0687A",
+    "to": "0688D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "687 / 688",
+    "found": "Collated word by word against chunk 0022: agrees, except 688D plate 'b autem alicui c a alicui c non inerit' (read at 600 dpi; w2 p340 the same; TEI drops the second 'alicui c'): pending patch. Printed so in both printings: 687A 'Similiter autem nec si' (crux, ellipsis); 687C 'contingit enim a neque b, neque c nulli inesse' ([cj:]); 687D 'contingit enim a nec b, nec c nulli inesse', 'nam animal nec sapientiae nulli inest' ([cj:] x2), 'at genus ex alio genere' (crux); 688D 'et neque b nulli c' ([cj:]). Second printing p340: 687A 'eorum quae sunt c' (first 'earum'). Column 688 ends 'propositiones autem falsae,' with CAPUT III at the head of p350. No foot notes, no Greek, no figures."
+   },
+   {
+    "page": "p350",
+    "from": "0689A",
+    "to": "0690D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "689 / 690",
+    "found": "CAPUT III and CAPUT IV (heads as TEI). Collated word by word against chunks 0023-0024: agrees, except 689C plate 'to i' (second t worn, 600 dpi; w2 p341 'toti'): pending patch; 689C plate 'sumatur' (600 dpi; w2 p341 'sumatur'; TEI 'sumator'): pending patch. 690B 'conclusio autem vera' ends the chapter with no point, as TEI. Printed so in both printings: 690A 'nihil enim prohibet a nec b nec c nullum sequi' ([cj:]); 690C 'nec a nec b nulli c inesse' and 'ut nec homo, nec gressibile, nullum inanimatum sequitur' ([cj:] x2); 690D 'ut album alicui animali non inesse. Pulchrum autem', 'c b autem omni' (cruces). Second printing p341: 690D 'similite. ;' (first 'similiter :'), 691A 'utraque' (first 'utraeque'). No foot notes, no Greek, no figures."
+   },
+   {
+    "page": "p351",
+    "from": "0691A",
+    "to": "0692A",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "691 / 692",
+    "found": "Left column (691A-691D) and right column to 692A 'ut per tria.' collated word by word against chunk 0024: agrees. Paragraph break at 691D 'Sed est cum nullum' as TEI. CAPUT V follows at 692B (chunk 0025, not collated this stint). Second printing p342 read at 691D (agrees). No foot notes, no Greek, no figures."
+   }
+  ]
+ }
+}

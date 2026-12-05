@@ -146,3 +146,23 @@ printing `quare est opposita` (first `quare et`); 684A `a quale` (first `aequale
 secunda aut figura` (first `autem`), `inest b quod est e` (first `inest b ei quod est e`), `syllogismun`, `proper` (first `propter`).
 One where the first printing is defective and no printing on hand construes, so nothing is patched: 681B `es e eamdem` (first printing and
 w3; the second printing is clipped there).
+
+## Stint 8 (C8h, chunks 0022–0024, cols 686B–692A), read at the plate 2026-12-04
+
+Second printing calibrated at the corners for this range: w2 p339 = 685/686, p340 = 687/688, p341 = 689/690, p342 = 691/692 (page =
+(col − 7)/2 holds).
+
+| idno | col | chunk / sentence | TEI reads | plate reads | pages |
+|---|---|---|---|---|---|
+| 7774 | 0688D | 0022 / p1 s45 | `autem alicui <hi>c a</hi> non inerit; ergo conclusio` (TEI line 3266) | both printings `autem alicui c a alicui c non inerit ; ergo conclusio` (first printing read at 600 dpi). The TEI drops the second `alicui c` inside the line | p349 (300 and 600 dpi); w2 p340 |
+| 7774 | 0689C | 0023 / p2 s10 | `si sumatur <hi>a</hi> to i <hi>b</hi> inesse` (TEI line 3309) | first printing `to i`, the second *t* worn away (300 and 600 dpi); second printing `toti` clean | p350; w2 p341 |
+| 7774 | 0689C | 0023 / p2 s12 | `ergo sumator <hi>a b</hi>` (TEI line 3315) | both printings `sumatur` (first printing at 600 dpi, the *a* clear) | p350; w2 p341 |
+
+Suggested patches (for `data/tei-patches/7774.json` at the next re-chunk; each `find` confirmed unique in `sources/pl/tei/7774.xml`):
+- `col` = `0688D`, `find` = `autem alicui <hi>c a</hi> non inerit`, `replace` = `autem alicui <hi>c a</hi> alicui <hi>c</hi> non inerit`, `why` = "Both printings print `alicui c a alicui c non inerit` (our scan p349 col 688D, read at 600 dpi; second printing p340). The TEI drops the second `alicui c`, a digitization eye-skip."
+- `col` = `0689C`, `find` = `<hi>a</hi> to i <hi>b</hi>`, `replace` = `<hi>a</hi> toti <hi>b</hi>`, `why` = "Our scan p350 col 689C wears the second *t* of `toti` away; the second printing p341 prints `toti` clean. Digitization of a worn sort (E11)."
+- `col` = `0689C`, `find` = `ergo sumator`, `replace` = `ergo sumatur`, `why` = "Both printings print `sumatur` (our scan p350 col 689C at 600 dpi; second printing p341). The TEI's `sumator` is a digitization fault."
+
+Printing differences where the TEI follows the first printing and construes (nothing changes; recorded in `cruces.md`, stint 8): 686D second
+printing `a onni c` (first `omni`); 687A `nulli enim inerat a eorum quae sunt c` (first `earum`); 690D `similite. ;` (first `similiter :`);
+691A `utraque` (first `utraeque`). Printed so in both printings, no patch: 687D `at genus ex alio genere` (crux 164).

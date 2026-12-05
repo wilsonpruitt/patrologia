@@ -861,3 +861,108 @@ negative of the §1 class falls in these columns: the double negatives of 680B (
 683D (*non est non album*) and 685B (*non necesse … non inesse*) are deliberate and read right. 681B *quoniam non una potestas est*
 (crux 137) is the one place the construal, not a word, is in doubt; rendered as the plate points it. Four word sites (681B *es e*, 682C
 *si*, 683A *id quae*, 684A *es*) are cruces only. No sense was flipped silently.
+
+## Stint 8 (chunks 0022–0024)
+
+**C8h, Opus, 2026-12-04.** Translated chunks **0022–0024** (cols 686B–692A, 3,141 Latin words, Lib. II capp. II–IV), collated word by
+word at the plate on pp. 348 (right column, from 686B *Est ergo sic se habere*, under the CAPUT II head), 349, 350 and 351 (to 692A *ut
+per tria.*, above the CAPUT V head), corners first on every page (p348 worn to `(83` / `(85`, settled by sequence and by w2 p339; p349
+687/688; p350 689/690; p351 691/692). Second printing calibrated at the corners: **w2 p339 = 685/686, p340 = 687/688, p341 = 689/690,
+p342 = 691/692**, so (column − 7)/2 still holds. It was read at every marker, crux and patch site, not in full. No foot notes, no Greek
+type, no figures in these columns; paragraph breaks as in the TEI (the chapter openings and 691D *Sed est cum nullum*). Plate reads:
+`data/briefs/7774-PLATE-READS-h.json`. Three pending TEI patches, appended to `data/briefs/7774-PENDING-TEI-PATCHES.md`.
+
+**Apparatus fired in 0022–0024: 0 `[sic:]` · 0 `[var:]` · 0 `[d:]` · 9 `[cj:]` · 0 `[ed:]` · 0 `[nt:]`.**
+
+### Pending TEI patches (the English renders the plate; no marker)
+
+153. **0022 ⟦p1⟧ ⟦s45⟧ (688D) *b autem alicui c a non inerit*:** both printings print `alicui c a alicui c non inerit` (p349, read at 600
+     dpi; w2 p340). The TEI drops the second *alicui c* inside the line. English "*a* will not be in some *c*". Pending patch.
+154. **0023 ⟦p2⟧ ⟦s10⟧ (689C) *si sumatur a to i b inesse*:** our scan (p350, 300 and 600 dpi) wears the second *t* to nothing, `to i`; the
+     second printing (p341) prints *toti* clean. English "to be wholly in *b*". Pending patch.
+155. **0023 ⟦p2⟧ ⟦s12⟧ (689C) *Si ergo sumator*:** both printings print *sumatur* (p350 at 600 dpi, the *a* clear; w2 p341). The TEI's *o*
+     is a digitization fault. English "is taken". Pending patch.
+
+### `[cj:]` sites (printed so in BOTH printings)
+
+All nine are the §1 doubled negative. This range is Aristotle's catalogue of true conclusions from false premisses, and its term
+examples set the privative universal again and again as *nec … nec … nulli* ("in none, neither … nor …"). Each is rendered literally,
+"neither *a* nor *b* … in no *c*", which flips in English, and each `[cj:]` reads the plain *et … et … nulli* ("in none both of … and of
+…"), or drops the *neque* where only one negative is doubled. The letters' roles are settled each time by the term example that follows
+(stone, animal, man; music, medicine; wisdom, contemplation; number, inanimate; man, walking, inanimate; swan, black).
+
+156. **0022 ⟦p1⟧ ⟦s11⟧ (686D) *insit enim c nulli, nec a, nec b* and *lapidi enim nec animal, nec homo nulli inest*:** two `[cj:]`. The
+     example is animal and man in no stone, with animal in every man (p348; w2 p339).
+157. **0022 ⟦p1⟧ ⟦s21⟧ (687C) *contingit enim a neque b, neque c nulli inesse*:** one `[cj:]`. The example *animal nec musicae, nec
+     medicinae inest, neque musica medicinae* is single negatives in series and reads right in English, so it is NOT marked (p349; w2 p340).
+158. **0022 ⟦p1⟧ ⟦s25⟧ (687D) *contingit enim a nec b, nec c nulli inesse* and *nam animal nec sapientiae nulli inest, nec contemplationi*:**
+     two `[cj:]` (p349; w2 p340).
+159. **0022 ⟦p1⟧ ⟦s45⟧ (688D) *et neque b nulli c*:** one `[cj:]`, read *et b nulli c*. The example is *cygnus vero nulli nigro* (p349; w2
+     p340).
+160. **0023 ⟦p2⟧ ⟦s17⟧ (690A) *nihil enim prohibet a nec b nec c nullum sequi*:** one `[cj:]`. The example *animal nulli numero nec
+     inanimato* ("animal [is in] no number nor inanimate") reads right in English and is not marked (p350; w2 p341).
+161. **0024 ⟦p2⟧ ⟦s2⟧ (690C) *nec a nec b nulli c inesse* and *ut nec homo, nec gressibile, nullum inanimatum sequitur*:** two `[cj:]`. The
+     premisses are then taken *a et b omni c* and called wholly false, so *a* and *b* were in no *c* (p350; w2 p341).
+
+### Renderings and observations (no marker)
+
+162. **0022 ⟦p1⟧ ⟦s16⟧ (687A) *Similiter autem nec si a omni b inest, … et nulli, cui b inest a, conclusio falsa erit*:** printed *nec*
+     in both printings (p349; w2 p340). Taken alone, "nor if …, will the conclusion be false" contradicts the reason given (*omni enim c
+     inest a*) and ⟦s17⟧'s summary (*non fit vera conclusio*). But *Similiter … nec* carries on from ⟦s15⟧'s *impossibile est a c conclusionem
+     veram esse*: "likewise neither [will it be true] if …", with *conclusio falsa erit* as the restatement. Rendered so, with the
+     supplied words in brackets and the plate's comma before *conclusio* set as a colon. Every negative is carried, so no `[cj:]`. ⚑ The
+     blind reader should weigh whether this ellipsis is a quiet repair; the alternative is a `[cj: *nec si*; read *et si*]`. In the same
+     sentence *siquidem cui b omni c et a* construes as printed (both printings): "since indeed in what *b* [is in], in every *c*, *a* too
+     [is in]".
+163. **0022 ⟦p1⟧ ⟦s7⟧ (686C) *ergo a ut unum, positum est duas propositiones colligere*:** both printings (p348; w2 p339). Rendered
+     "therefore *a*, as one, has been posited to collect two propositions": the single term *a* of ⟦s4⟧ stands for the two premisses
+     together. *colligere* "to collect" (§0). In the same sentence *cui omni inest b et a, cui autem c et b, cui c, necesse est a inesse* is
+     kept relative-first, as crux 134.
+164. **0022 ⟦p1⟧ ⟦s25⟧ (687D) *at genus ex alio genere speciei et differentiae*:** printed *at* in both printings (p349; w2 p340). Every
+     parallel reads *ut genus …* (⟦s24⟧ *ut genus speciei*; ⟦s35⟧, ⟦s42⟧ *ut genus ex alio genere*). *at* is a real word, so it is rendered as
+     printed, "but a genus from another genus to the species and the difference". A lost letter, not a polarity; crux only (as crux 140).
+165. **0022 ⟦p1⟧ ⟦s2⟧ (686B) *tamen non propter quid, sed quia*:** "yet not the wherefore, but the that" (§0 *propter quid* "the wherefore";
+     *quia* "the that", **new**).
+166. **New or confirmed terms in 0022–0024:**
+     - *tota falsa / vera* "wholly false / true"; *in aliquo falsa* "false in part" (**new**); *simpliciter vera* "simply true" (crux 90).
+     - *toti inesse* "to be wholly in" (the dative *toti* agrees with the term); *toti non inesse* "wholly not to be in" (0023 ⟦s10⟧, 0024
+       ⟦s9⟧, ⟦s11⟧), which means "in none" (0023 ⟦s10⟧'s example *pici autem nulli*). "Not to be in the whole of" would suggest "not in
+       every", so the English keeps *toti* as "wholly" both ways. *totum gressibile* "the whole of walking". **New.**
+     - *utralibet* "either one you please"; *ad quodlibet* "to whichever you please"; *e converso* "conversely"; *transumere* "to transume"
+       (crux 85); *transpositus* "transposed" (§0 *transponere*); *assumere affirmative* "to assume affirmatively".
+     - *subalternus* "subaltern" (0022 ⟦s20⟧ *species non subalternae*; 0023 ⟦s5⟧ *non subalternis speciebus*). ⚑ Tier inconsistency:
+       7789 (glossary of record for genus and species) has "subaltern", 7787 has "subalternate" for propositions. This work follows 7789,
+       since the word qualifies species here.
+     - Term words: *gressibile* "walking" (7773); *bipes* "two-footed"; *pix* "pitch" (*pici*); *corvus* "raven"; *cygnus* "swan"; *nix*
+       "snow"; *niger* "black"; *pulcher* "beautiful"; *magnus* "great"; *musica* "music"; *medicina* "medicine"; *sapientia* "wisdom";
+       *contemplatio* "contemplation"; *numerus* "number"; *inanimatum* "inanimate"; *disciplina* "discipline" (§0).
+     - Heads: *identidem* (0024's head) "again"; *colligatur* "is collected" (§0).
+167. **0024 ⟦p2⟧ ⟦s6⟧–⟦s7⟧ (690D) *ut album alicui animali non inesse. Pulchrum autem alicui inest*:** the infinitive and the point are
+     printed in both printings (p350; w2 p341). Kept: "as white not to be in some animal. But beautiful is in some".
+168. **0024 ⟦p2⟧ ⟦s7⟧ (690D) *si sumatur a quidem nulli, c b autem omni*:** printed *c b* in both printings. Rendered "*b* in every *c*" by
+     the letter roles (§1; *a c* is the privative, *b c* the affirmative). Unmarked.
+169. **0024 ⟦p2⟧ ⟦s19⟧ (691C) *nam iidem termini sumendi, et quando universales fuerint propositiones*:** "the same terms are to be taken,
+     [as] also when the propositions are universal".
+170. **0023 ⟦p2⟧ ⟦s23⟧ (690B) *conclusio autem vera*:** the chapter ends with no point (p350; the TEI the same). The English adds none.
+171. **0024 ⟦p3⟧ ⟦s2⟧–⟦s4⟧ (691D–692A):** the reductio *ut per tria* "as through three" is kept with the plate's commas (⟦s4⟧ runs eight
+     clauses on commas before the colon); *(ut a)*, *(ut b)* keep the printed parentheses, "(as *a*)", "(as *b*)". ⟦s2⟧ *idem autem cum sit,
+     et non sit, impossibile ex necessitate esse idem* "and it is impossible that, when the same is, and is not, the same be of necessity".
+172. **Negatives single, apposed or deliberate, every one kept, no `[cj:]`:** 0022 ⟦s10⟧ *nec b insit c* ("nor let *b* be in *c*");
+     ⟦s21⟧ *nec musicae, nec medicinae inest, neque musica medicinae*; 0023 ⟦s17⟧ *nulli numero nec inanimato*; 0024 ⟦s20⟧ *non necesse
+     est verum esse nec aliquod quidem, nec omne* (apposed, as crux 25: "it is not necessary [for them] to be true, neither some one indeed
+     nor every one"); ⟦p3⟧ ⟦s2⟧ *hoc cum non sit quidem, nec alterum erit*; ⟦s3⟧–⟦s4⟧ the *non … non* pairs of the reductio (each a separate
+     clause).
+173. **Italics.** The TEI sets *a* roman at 688D *si sumatur a nulli* and 690A *prohibet a nec*; the plate sets it italic. The English
+     italicizes it (§1); formatting only, no patch.
+174. **Printing differences, first printing construes, nothing changes:** 686D second printing *a onni c* (first *omni*); 687A *eorum
+     quae sunt c* (first *earum*); 690D *similite. ;* (first *similiter :*); 691A *utraque* (first *utraeque*). Listed in
+     `7774-PENDING-TEI-PATCHES.md` (stint 8).
+
+### Polarity read (0022–0024)
+
+Every *non / nec / neque / nullus / nihil* is carried. Nine `[cj:]`, all of the §1 doubled-negative class (*nec … nec … nulli* in
+686D ×2, 687C, 687D ×2, 690A, 690C ×2; *et neque b nulli c* at 688D). Each flips only in the English reading and none emends the Latin.
+The series *nec … nec … neque* (687C) and *nulli … nec* (690A), which read right in English, are not marked. 687A *Similiter autem nec
+si … conclusio falsa erit* (crux 162) is the one place where a reading could be argued, either a dropped *et* or an ellipsis carried from
+the sentence before. It is rendered as the ellipsis, with every negative kept, and left for the blind read. One word site (687D *at*)
+is a crux only. No sense was flipped silently.
