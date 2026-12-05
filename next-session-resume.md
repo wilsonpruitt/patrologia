@@ -1,18 +1,20 @@
 # Next session — resume note
 
-## ▶ 2026-12-04 (later) — TIER C8–C10 OPENED: Wilson "C8-10" (Opus, ≈12.5M). C11–C14 NOT approved.
-- Brief `data/briefs/BOETHIUS-TIER-C8-C10-BRIEF.md` (51740455). Idnos: C8 = 7774 (pp. 325–361, (col+11)/2), C9 = 7777 (pp. 39–82,
-  (col+7)/2), C10 = 7775 (pp. 460–≈511; (col+11)/2 through 962, (col+15)/2 by 1003: stint 1 finds the shift).
-- ✅ Stint 1 done ×3 (9c24ad6c, 89849ba8, dd78000a; ≈205K/164K/249K): coverage full for all three (7774: 1 asterisk note;
-  7777, 7775: checked zero). C8 36 chunks, C9 33 (figs f01 tree, f02), C10 39 (our scan LACKS cols 983–990 → read on w3).
-  Progress (latest commits): C8 7774 0000–0021 done (8fa1f2f1), stint 8 running 0022–0024; C9 7777 0000–0020 (453fd42d), stint 8
-  running 0021–0024; C10 7775 0000–0022 (8a2bea01), stint 8 running 0023–0025. Spend ≈5.8M. Plate-reads letters: C8/C9/C10 next = i.
-  Pending TEI patches accumulate in data/briefs/<idno>-PENDING-TEI-PATCHES.md: fold at build (fold2.py-style, chain with &&;
-  7775 930A point = text-only, NO re-stamp). Orchestrator sweep: 7777 habitudo → "habitude" (C6).
-- Rulings: *colligere* "to collect" (7772 live uses "to infer": ⬜ Wilson, tier inconsistency); 7775 913B [cj: bovis] stands.
-- ⚠ three stint-1s back up/restore coverage.json around chunk-work concurrently: check `git diff data/plate-notes/coverage.json` after.
+## ▶ 2026-12-04 (latest) — TIER C8–C10 BUILT LOCALLY, preflight 11/11 (860f9f7a). NOT deployed, NOT pushed (49+ commits ahead). C11–C14 NOT approved.
+- Wilson "C8-10" (Opus, ≈12.5M; spent ≈12.6M). Brief `data/briefs/BOETHIUS-TIER-C8-C10-BRIEF.md`.
+  | work | idno | chunks | TEI patches folded | blind read (sites/ours) |
+  |---|---|---|---|---|
+  | C8 Interpretatio Priorum analyticorum | 7774 | 36 | 30 (eddb702a) | 9/3 (697D letters; 649D + 658C modal scope; 664B bracket); [cj:] 661D, 659D, 655B |
+  | C9 Commentaria in Porphyrium | 7777 | 33 | 23 (7fb96a21) | 2/0; 103A [cj:] now gives *animatum et insensibile* first |
+  | C10 Interpretatio Topicorum | 7775 | 39 | 32 incl. 2 heads (d963f860) | 8/5 (933A, 975A, 978A, 949C, 996D); [cj:] 913D |
+- Plate reads merged for all three (text splice); 7 w2 page records in 7775-PLATE-READS-j.json have no column range, left out.
+- ⬜ Wilson: read the three DRAFT about texts (`data/work-about.json` 7774, 7777, 7775) + RECENT lines → strip DRAFT, rebuild, preflight → ONE
+  deploy (own OK) → push (own OK) → `englishState: "ours"` (own OK).
+- ⬜ Wilson, tier glossary inconsistencies (live works): *colligere* 7772 "to infer" vs others "to collect"; *subalternus* 7787 "subalternate"
+  vs C8/C9 "subaltern".
+- Open, low confidence, logged no marker: 7775 936A–B (crux 11), 978B (crux 13); 7774 681B pointing (crux 137).
 
-## ▶ 2026-12-04 (latest) — TIER C1–C7 LIVE on migne.app (deploy dpl_AxqsWYeXT8u9YZehLFD4ivP8dT9p), englishState ours, pushed 02d7eecb. Next: C8–C14 need "which model, and go".
+## ▶ 2026-12-04 — TIER C1–C7 LIVE on migne.app (deploy dpl_AxqsWYeXT8u9YZehLFD4ivP8dT9p), englishState ours, pushed 02d7eecb. Next: C8–C14 need "which model, and go".
 - Wilson 2026-12-03: "Let's do C1-7 tonight" (Opus, ≈15M). All seven works translated, blind-read, plate reads merged, DRAFT about + RECENT,
   lookup rebuilt (~/.venvs/collatinus-arm/bin/python scripts/build-lookup.py), preflight OK (0a31eae5). C8–C14 NOT approved.
   | work | idno | blind read (sites/ours) |
