@@ -5,7 +5,10 @@
   (col+7)/2), C10 = 7775 (pp. 460–≈511; (col+11)/2 through 962, (col+15)/2 by 1003: stint 1 finds the shift).
 - ✅ Stint 1 done ×3 (9c24ad6c, 89849ba8, dd78000a; ≈205K/164K/249K): coverage full for all three (7774: 1 asterisk note;
   7777, 7775: checked zero). C8 36 chunks, C9 33 (figs f01 tree, f02), C10 39 (our scan LACKS cols 983–990 → read on w3).
-  Stint 2 RUNNING ×3: C8 0003–0005, C9 0002–0004, C10 0003–0005. Plate-reads letters: next = c.
+  Progress (latest commits): C8 7774 0000–0021 done (8fa1f2f1), stint 8 running 0022–0024; C9 7777 0000–0020 (453fd42d), stint 8
+  running 0021–0024; C10 7775 0000–0022 (8a2bea01), stint 8 running 0023–0025. Spend ≈5.8M. Plate-reads letters: C8/C9/C10 next = i.
+  Pending TEI patches accumulate in data/briefs/<idno>-PENDING-TEI-PATCHES.md: fold at build (fold2.py-style, chain with &&;
+  7775 930A point = text-only, NO re-stamp). Orchestrator sweep: 7777 habitudo → "habitude" (C6).
 - Rulings: *colligere* "to collect" (7772 live uses "to infer": ⬜ Wilson, tier inconsistency); 7775 913B [cj: bovis] stands.
 - ⚠ three stint-1s back up/restore coverage.json around chunk-work concurrently: check `git diff data/plate-notes/coverage.json` after.
 
