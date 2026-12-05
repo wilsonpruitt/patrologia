@@ -28,6 +28,174 @@
    "replace": "<pb n=\"0969B\"/>",
    "why": "Digitization fault (column anchor): the TEI's anchor at the opening of LIBER SEXTUS has no band letter. Our scan p490 (300 dpi) sets the book's opening in col. 969 below the band letter B (printed in the gutter beside 'non tamen cum non est animal', at the end of Lib. V) and above the C printed beside 'tes sunt quinque. Nam aut quod omnino non verum'; the opening therefore stands in band B. Anchor completed to 0969B.",
    "work": "Interpretatio Topicorum Aristotelis (PL 64)"
+  },
+  {
+   "col": "0923B",
+   "find": "et nulla valuptas bonum;",
+   "replace": "et nulla voluptas bonum;",
+   "why": "E11 printing difference (PL 64): our scan raw/scans/pl064/pl064.pdf p467 col. 923B prints the non-word 'valuptas' (clean type, read at 300 and 600 dpi) and the TEI follows it; the second printing raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf p456 prints 'voluptas', as both printings do for the same word three more times in the sentence. Patched toward the construing printing; no [sic:]. Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0926A",
+   "find": "similiter autem et si ostenderimus inesse,",
+   "replace": "similiter autem et si uni ostenderimus inesse,",
+   "why": "digitization omission: raw/scans/pl064/pl064.pdf p468 col. 926A (300 and 600 dpi) and the second printing raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf p457 both print 'si uni ostenderimus inesse'; the TEI drops 'uni'. Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0929D",
+   "find": "neque quod id est amicis",
+   "replace": "neque id quod est amicis",
+   "why": "digitization transposition: pl064.pdf p470 col. 929D (600 dpi) and w2 p458 both print 'neque id quod est ami-|cis male', as the parallel 'id quod est amicis benefacere' in the same sentence. Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0930B",
+   "find": "impossibile es immobiles esse.",
+   "replace": "impossibile est immobiles esse.",
+   "why": "digitization fault: pl064.pdf p470 col. 930B (600 dpi) and w2 p458 both print 'impossibile est'; the TEI drops the t. Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0930A",
+   "find": "hoc autem spernendum",
+   "replace": "hoc autem spernendum.",
+   "why": "pl064.pdf p470 col. 930A prints a full point after 'spernendum' before 'Similiter autem et in aliis.'; the TEI drops it. (At a re-stamp this point would split 0007 p1 s7 into two sentences and renumber s8-s9 of that paragraph; the stamps are left as they are.) Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0942B",
+   "find": "genus paticipare speciem",
+   "replace": "genus participare speciem",
+   "why": "digitization fault: raw/scans/pl064/pl064.pdf p476 col. 942B and the second printing raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf p464 both print 'assignatum genus participare speciem'; the TEI drops the r. Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0945C",
+   "find": "De genera loci alii.",
+   "replace": "De genere loci alii.",
+   "why": "digitization fault: pl064.pdf p478 and w2 p466 both print the CAPUT III subtitle 'De genere loci alii.', as the subtitles of CAPP. II and IV. Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0946D",
+   "find": "tripliciter, primum quidem sit",
+   "replace": "tripliciter, primum quidem si",
+   "why": "digitization fault: pl064.pdf p478 col. 946D (600 dpi) and w2 p466 both print 'primum quidem si contrarium speciei sit in dicto genere'; the TEI has 'sit' for 'si'. Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0955D",
+   "find": "vei etiam tota oratio",
+   "replace": "vel etiam tota oratio",
+   "why": "E11 printing difference (PL 64): raw/scans/pl064/pl064.pdf p483 col. 955D prints the non-word 'vei' (600 dpi) and the TEI follows it; the second printing raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf p471 prints 'vel'. Patched toward the construing printing; no [sic:]. Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0956C",
+   "find": "rugari videntur",
+   "replace": "nugari videntur",
+   "why": "digitization fault: pl064.pdf p483 col. 956C (600 dpi) and w2 p471 both print 'praeter id nugari videntur'; the TEI has the non-word 'rugari'. Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0961B",
+   "find": "stare a se, quatetenus",
+   "replace": "stare a se, quatenus",
+   "why": "E11 printing difference (PL 64): pl064.pdf p486 col. 961B sets 'quate-|tenus' across a line break (the syllable doubled) and the TEI joins it to the non-word 'quatetenus'; the second printing w2 p474 sets 'quate-|nus'. Patched toward the construing printing; no [d:]/[sic:]. Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0963C",
+   "find": "erit decens, honesti proprium",
+   "replace": "erit decens honesti proprium",
+   "why": "digitization fault (punctuation): raw/scans/pl064/pl064.pdf p487 col. 963C and the second printing raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf p475 both print 'non utique erit decens honesti proprium' with no comma; the TEI adds one. Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0966B",
+   "find": "eo quod disciplina utrisque eorum est",
+   "replace": "eo quod disciplina utriusque eorum est",
+   "why": "digitization fault: pl064.pdf p488 col. 966B (600 dpi) and w2 p476 both print 'disciplina utriusque eorum est'; the TEI has 'utrisque'. Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0967A",
+   "find": "proprium quiscere",
+   "replace": "proprium quiescere",
+   "why": "digitization fault: pl064.pdf p489 col. 967A and w2 p477 both print 'non erit hominis proprium quiescere', as 'quiescere' two lines before; the TEI has the non-word 'quiscere'. Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0968B",
+   "find": "concupiscibilis concuspiscere",
+   "replace": "concupiscibilis concupiscere",
+   "why": "digitization fault: pl064.pdf p489 col. 968B and w2 p477 both print 'proprium concupiscibilis concupiscere'; the TEI has the non-word 'concuspiscere'. Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0977A",
+   "find": "si praedicatur, de genere differentia",
+   "replace": "si praedicatur de genere differentia",
+   "why": "digitization fault (punctuation): raw/scans/pl064/pl064.pdf p494 col. 977A and the second printing raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf p482 both print 'Amplius, si praedicatur de genere differentia' with no comma; the TEI adds one. Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0980C",
+   "find": "egisse et generasse finis;",
+   "replace": "egisse et generasse finis,",
+   "why": "digitization fault (punctuation): raw/scans/pl064/pl064.pdf p495 col. 980C and the second printing raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf p483 both print 'quod est egisse et generasse finis, quam fieri et agere'; the TEI has a semicolon. Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0986C",
+   "find": "neque in syllabis: nulli enim elementorum",
+   "replace": "neque in syllabis; nulli enim elementorum",
+   "why": "digitization fault (punctuation): the first printing (third copy raw/scans/pl064-w3/pl64-w3.pdf p499, col. 986C; our scan lacks cols 983-990) and the second printing raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf p486 both print 'ut neque in syllabis ; nulli enim elementorum'; the TEI has a colon. Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0989D",
+   "find": "quare supposito aliquo sine vero, sive",
+   "replace": "quare supposito aliquo sive vero, sive",
+   "why": "E11 printing difference (PL 64): the first printing (third copy raw/scans/pl064-w3/pl64-w3.pdf p501, col. 989D, 600 dpi; our scan lacks cols 983-990) prints 'supposito aliquo sine vero, sive falso (nihil enim refert)', which does not construe with the correlative; the second printing raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf p488 prints 'sive vero, sive falso'. The TEI follows the first printing; patched toward the construing printing. Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0993C",
+   "find": "Loci ad instruendum interrogatem.",
+   "replace": "Loci ad instruendum interrogantem.",
+   "why": "digitization fault (head): raw/scans/pl064/pl064.pdf p502 (Lib. VIII cap. I head, col. 993C) and the second printing raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf p490 both print 'Loci ad instruendum interrogantem.'; the TEI has the non-word 'interrogatem'. Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0997B",
+   "find": "quoniam sanitari minori bono",
+   "replace": "quoniam sanitati minori bono",
+   "why": "digitization fault: raw/scans/pl064/pl064.pdf p504 col. 997B and the second printing raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf p492 both print 'proferunt enim quoniam sanitati minori bono'; the TEI has 'sanitari'. Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0999A",
+   "find": "utrum in contrarium, an plura",
+   "replace": "utrum uni contrarium, an plura",
+   "why": "digitization fault: raw/scans/pl064/pl064.pdf p505 col. 999A and the second printing raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf p493 both print 'ut utrum uni contrarium, an plura?'; the TEI has 'in contrarium'. Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0999B",
+   "find": "utrum ponenda sint alia, an non",
+   "replace": "utrum ponenda sint talia, an non",
+   "why": "digitization fault: raw/scans/pl064/pl064.pdf p505 col. 999B and the second printing raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf p493 both print 'utrum ponenda sint talia, an non'; the TEI has 'alia'. Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0999C",
+   "find": "Quare manisfestum",
+   "replace": "Quare manifestum",
+   "why": "digitization fault (non-word): raw/scans/pl064/pl064.pdf p505 col. 999C and the second printing raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf p493 both print 'Quare manifestum'. Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "1000B",
+   "find": "demonstrat, manisfestum est quod",
+   "replace": "demonstrat, manifestum est quod",
+   "why": "digitization fault (non-word): raw/scans/pl064/pl064.pdf p505 col. 1000B and the second printing raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf p493 both print 'manifestum est quod'. Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "1000D",
+   "find": "respondens, manisfestum quoniam ad illius",
+   "replace": "respondens, manifestum quoniam ad illius",
+   "why": "digitization fault (non-word): raw/scans/pl064/pl064.pdf p505 col. 1000D and the second printing raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf p493 both print 'respondens, manifestum quoniam'. Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "1000D",
+   "find": "qui ponit; manisfestum igitur",
+   "replace": "qui ponit; manifestum igitur",
+   "why": "digitization fault (non-word): raw/scans/pl064/pl064.pdf p505 col. 1000D prints 'qui ponit; manifestum igitur' and the second printing raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf p493 'qui ponit. Manifestum igitur'; the TEI has 'manisfestum'. The point is left as ours prints it (the TEI follows ours). Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "1003D",
+   "find": "non conciuditur,",
+   "replace": "non concluditur,",
+   "why": "digitization fault (non-word): raw/scans/pl064/pl064.pdf p509 col. 1003D and the second printing raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf p495 both print 'Prima quidem quando ex interrogatis non concluditur'; the TEI has 'conciuditur'. Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
   }
  ]
 }
