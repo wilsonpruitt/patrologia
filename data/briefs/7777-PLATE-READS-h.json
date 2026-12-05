@@ -1,0 +1,61 @@
+{
+ "_note": "Stint-scoped plate-read record, C9h (stint 8) for 7777, 2026-12-04. MERGE INTO data/plate-reads.json under works.7777. Corners read FIRST on every page (p67 = 127/128 with a broken '1' in '128', p68 = 129/130, p69 = 131/132, p70 = 133/134, p71 = 135/136), all (col+7)/2. Cols 128D ('Vitiosa ratione', below 'disjunxit nos ab illis.') to 136D ('utatur ratione.', end of chunk 0024) collated WORD BY WORD at 300 dpi (600 dpi at 130D) against src/latin/7777 chunks 0021-0024. Second printing corners read on w2 p68 = 127/128, p69 = 129/130, p70 = 131/132, p71 = 133/134 (broken '4'), p72 = 135/136 (all (col+9)/2), consulted at 128D, 130C, 130D, 131A, 133C-133D, 135A-135C. No foot notes of any layer on pp. 67-71.",
+ "7777": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 7)/2, corners read on p67-p71",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf, a DIFFERENT PRINTING; PDF page = (column + 9)/2, corners read on w2 p68-p72; consulted at 128D, 130C ('fuere'), 130D ('differentia. Genus'), 131A ('nulli animalium'), 133C-133D (Book Five opening and lemma 'Cum igitur'), 135A-135C ('si de aliquo')",
+  "reads": [
+   {
+    "page": "p67",
+    "from": "0128D",
+    "to": "0128D",
+    "depth": "full for 128D from 'Vitiosa ratione' to the column foot ('attulit ad'); everything above was stint 7's",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "127 / 128",
+    "found": "128D collated word by word (0021 p1 s1-s3 to 'attulit ad'): agrees with the TEI. 'agnoscere? ita' printed with '?' before lower case (kept). No notes."
+   },
+   {
+    "page": "p68",
+    "from": "0129A",
+    "to": "0130D",
+    "depth": "full (both columns)",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "129 / 130",
+    "found": "129A-130D collated word by word (0021 p1 s3 end to p3 s12; 0022 p1 lemma, p2 s1-s6 to 'quadrifariam dividuntur,'): agree with the TEI but for one point. 130D 'et differentia Genus quidem' has NO point on our scan (600 dpi), as the TEI; w2 p69 prints 'differentia. Genus': E11, the English has the stop; pending TEI patch. 130C 'quodcunque substantialiter fuere' on both printings: crux, no marker. Broken sorts 'e:it' (erit), 'D.ffinitio'. No notes."
+   },
+   {
+    "page": "p69",
+    "from": "0131A",
+    "to": "0132D",
+    "depth": "full (both columns)",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "131 / 132",
+    "found": "131A-132D collated word by word (0022 p2 s6 end to s39; 0023 p1 lemma, p2 s1-s2 to 'quorum naturam,'): agree with the TEI. 131A 'idcirco quod nulli animalium inesse potest' on both printings (w2 p70): crux, no marker. No notes."
+   },
+   {
+    "page": "p70",
+    "from": "0133A",
+    "to": "0134D",
+    "depth": "full (both columns above and below the LIBER QUINTUS head, which is set across the page at mid-height)",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "133 / 134",
+    "found": "133A-133B and 134A-134B (0023 p2 s2 end to s22) above the head; 133C-133D and 134C-134D (0024 p2 s1-s3, p3 lemma, p4 s1-s4 to 'de differen-') below it: agree with the TEI. 133D lemma 'Cum igitur omnibus est de pluribus praedicari' on both printings (w2 p71): crux, no marker. 'osten | dit' split at a line end without hyphen (TEI 'ostendit'). w2 p71 'praeposuit' for our 'proposuit' (both construe, ours kept). No notes."
+   },
+   {
+    "page": "p71",
+    "from": "0135A",
+    "to": "0136D",
+    "depth": "full for 135A-136D to 'utatur ratione.' (end of chunk 0024); 'Post eam quae cunctis' below it is stint 9's",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "135 / 136",
+    "found": "135A-136D collated word by word (0024 p4 s4 end to s32, p5 lemma): agree with the TEI. 135B 'neque enim esset proprium alicujus si de aliquo praedicaretur' printed so on both printings (w2 p72, with a comma for our semicolon after 'praedicaretur'): [cj:] (read 'nisi'). No notes."
+   }
+  ]
+ }
+}

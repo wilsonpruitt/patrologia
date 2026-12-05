@@ -170,3 +170,24 @@ patched reading at each site, with no marker. Each find string is copied from `s
  }
 ]
 ```
+
+## Stint 8 (C9h, 2026-12-04), chunks 0021–0024 (128D–136D)
+
+Read at the plate on our scan `raw/scans/pl064/pl064.pdf` (PDF page = (column + 7)/2; corners read first on pp. 67–71) and on the
+second printing `raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf` (PDF page = (column + 9)/2; corners read on w2 pp. 68–72). 130D is an
+E11 case: our scan (p68, read at 600 dpi) sets NO point after *differentia*, as the TEI, which leaves the capital *Genus* stranded and
+two sentences run together; the second printing (w2 p69) prints *differentia. Genus*. The English (`src/english/7777/0022.md` s3)
+ALREADY has the stop, with no marker. The find string is copied from `sources/pl/tei/7777.xml`, with the line break as in the TEI, and
+occurs exactly once there (checked in Python with `xml.count(find)` = 1). The patch adds a point inside sentence s3, so a re-chunk shifts
+no `⟦p⟧`; ⚠ the segmenter MAY then split s3 at the new point (the English already gives two sentences under one ⟦s3⟧).
+
+```json
+[
+ {
+  "col": "0130D",
+  "find": "et differentia\nGenus quidem",
+  "replace": "et differentia.\nGenus quidem",
+  "why": "E11 (PL 64): our scan p68, col. 130D, read at 600 dpi, prints 'nisi genus, species, et differentia | Genus quidem' with NO point, as the TEI, which strands the capital 'Genus'; the second printing w2 p69 prints 'et differentia. | Genus quidem'. Patched toward the printing that construes; no marker. Crux 7777 stint 8 no. 2."
+ }
+]
+```

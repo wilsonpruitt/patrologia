@@ -1260,3 +1260,201 @@ a negated word (*inseparabilis*) that the printing lost, crux 2 a reversal of *d
 p4 s12 *quod non omnes … nec … nec … videtur admittere*) is not cancelling: the English says the natures do not admit that not all men are
 equally rational, which is Boethius's point, so ruling 2 gives no `[cj:]`. The *hoc esse A quod B* sentences are given subject-first;
 definitions keep the defined term first, and 0019 p1 s29 keeps *immortale* first for the reason given (crux 14). **Cruces this stint: 21.**
+
+## Stint 8 (chunks 0021–0024)
+
+**Stint 8 (C9h, Opus, 2026-12-04).** This stint translated chunks **0021–0024** (cols 128D–136D, 3,504 Latin words by the chunk counts:
+0021 743, 0022 948, 0023 569, 0024 1,244). It read §0–§4, the stint 1–7 cruces and the orchestrator's *habitudo* note first and keeps
+them. Corners were read first on every page: p67 = 127/128 (the broken *1* stint 7 saw), p68 = 129/130, p69 = 131/132, p70 = 133/134,
+p71 = 135/136 (all (col + 7)/2). Second printing corners: w2 p68 = 127/128, p69 = 129/130, p70 = 131/132, p71 = 133/134 (a broken *4*),
+p72 = 135/136 (all (col + 9)/2). Columns 128D (*Vitiosa ratione*, below *disjunxit nos ab illis.*) to 136D (the lemma's *utatur
+ratione.*) were collated word by word at 300 dpi, and at 600 dpi at 130D. There are no notes on pp. 67–71. Chunk 0024 ends at 136D;
+*Post eam quae cunctis* below it is stint 9's. **Book Five's head** (p70) is set across the page at mid-height, under the last lines of
+Book Four's *DE ACCIDENTI* (133A–B, 134A–B); the book's opening paragraph runs in two columns below it (133C–D, 134C–D), as at Book
+Four (stint 6). The English carries the bare anchor [0133] and then [0133C] where the Latin has them, and the anchor order [0133A],
+[0133B], [0134A], [0134B] (0023) then [0133C], [0133D], [0134C], [0134D] (0024) is the plate's.
+
+**Apparatus fired in chunks 0021–0024: 1 `[cj:]` (0024 p4 s9) · 0 `[sic:]` · 0 `[var:]` · 0 `[d:]` · 0 `[ed:]` · 0 `[nt:]`.**
+**Pending TEI patches: 1** (`data/briefs/7777-PENDING-TEI-PATCHES.md`: 130D *et differentia | Genus*, E11).
+
+### Conventions added
+
+- ***proprium*** = "property" (§0) throughout *DE PROPRIO*; *proprietas* "property" (abstract, 0022 s6 *nuncupatio proprietatis*).
+  ***quadrifariam*** = "in four ways"; *quadrifaria appellatio* = "fourfold appellation"; *nuncupatio* = "naming"; *nuncupare* = "to
+  name"; *significatio* = "signification" (§0).
+- **The four properties** (C6 7789 0014, adopted): *soli* = "to it alone / of it alone", *omni* = "to all (of it) / of all", *semper* =
+  "always", *aliquando* = "at some time". Boethius's quoted formulas (*omni*, *non soli*, *omni et soli*, *aliquando*) are italic as
+  cited words (0022 s12–s13, s16–s17, s19), as stint 2's cited words. *medicus* = "physician"; *geometra* = "geometer"; *bipes* =
+  "biped"; *canescere* = "to grow grey"; *pubescere* = "to become pubescent"; *risibile / hinnibile* = "risible / hinnible" (C6).
+  *coaequari* = "to be made equal"; *converti* = "to be converted"; *reciprocari* = "to be reciprocated".
+- ***esse rei*** = "the being of the thing"; *quod est esse* = "that which is being"; *ad esse conducere* = "to conduce to being";
+  *ad esse proficere* = "to profit towards being"; *quid esse sit* = "what it is to be"; *in eo quod quid est esse rei* = "in respect of
+  what it is to be the thing" (the lemma). *completivus* "completive" (stint 7); *aptum natum* "naturally apt" (stint 7); *navigare*
+  "to sail"; *aptitudo* "aptitude".
+- ***accidens*** (DE ACCIDENTI): *adesse / abesse* = "to be present / to be absent"; *praeter subjecti corruptionem* = "apart from the
+  corruption of the subject"; *perimere / interimere* = "to destroy"; *privatio* = "privation"; *descriptio terminans et circumclusa* =
+  "a terminating and enclosed description"; *nigredo* "blackness"; *calvitium* "baldness"; *ebenus* "ebony"; *Aethiops* "the
+  Ethiopian".
+- **Book Five:** *relatio* = "relation" (0024 p2 s1, ruling); *habitudo* = "habitude" (0024 p4 s1, ruling); *communio / communitas* =
+  "communion / community" (§0); *continentia* = "containing"; *rectus / obliquus ordo* = "direct / oblique order"; *conversa locutio* =
+  "a converted locution"; *prolatio* = "utterance"; *subterior* = "lower"; *ingredientes* = "beginners"; *inhaerescere* = "to inhere".
+- **Heads:** *DE PROPRIO.* ON PROPERTY., *DE ACCIDENTI.* ON ACCIDENT., *LIBER QUINTUS.* BOOK FIVE. (§1).
+
+### Cruces
+
+1. **0024 p4 s9 (135B) *neque enim esset proprium alicujus si de aliquo praedicaretur* → `[cj:]`.** Both printings print *si* (p71; w2 p72,
+   which sets a comma after *praedicaretur* where ours sets a semicolon). The sentence is proving that property is predicated of the
+   species whose property it is, and the next clause gives the ground in the same terms: *de quo enim quaeque res … dicitur, ejusdem
+   proprium esse monstratur*. "For it would not be the property of something if it were predicated of something" says the opposite of
+   the claim it supports. Marker: `[cj: *si*; read *nisi*, "unless"]`, after the printed word, which keeps its English. The loss of
+   *ni-* before *si* is the same mechanical shape as the *in in-* haplographies of stints 2 and 7. ⚠ The other repair the context
+   allows, *si de alio* ("if it were predicated of another", i.e. not of it alone), also restores a true sentence; it fits *soli* in the
+   next clause but not the sentence's own point (*de specie praedicatur*), and it changes a different word. The marker gives *nisi*;
+   the alternative is recorded here. Polarity: a lost negation.
+2. **0022 s3 (130D) *nisi genus, species, et differentia Genus quidem et differentia, speciei*.** Our scan (p68, read at 600 dpi) sets
+   **no point** after *differentia*, as the TEI; the second printing (w2 p69) prints *differentia. Genus*. Without the point the
+   capital *Genus* is stranded and the two sentences run together, so under E11 (as stint 4 crux 4, 102A *sumpta. Sit*) the English
+   follows the printing that construes and has the stop ("… and difference. Genus indeed …", the second English sentence repeating
+   ⟦s3⟧). Pending TEI patch toward w2's point; no marker.
+3. **0021 p3 s12 (130C) *nam si unicuique id est esse, quodcunque substantialiter fuere*.** Both printings print *fuere* (p68; w2 p69). The
+   plural perfect has no plural subject in its clause; *fuerit* ("whatever it substantially was") is probably meant. Rendered as printed,
+   with the plural kept: "for if for each thing whatever they were substantially is being". The clause is the *hoc esse A quod B* shape
+   and is given subject-first. No marker: no polarity is in play and the English does not assert a reversal.
+4. **0022 s7 (131A) *idcirco quod nulli animalium inesse potest*.** Both printings (p69; w2 p70). As printed, "because it can be in none
+   of the animals", while the subject is man, who is an animal; *nulli alii animalium* ("in no other of the animals") is meant, as
+   s8 says at once (*de nullo alio nisi de homine*). Rendered as printed. No marker: the reading would ADD a word, not gloss a printed
+   one, and Pattern 18 glosses only a printed word; the next sentence corrects the reader.
+5. **0024 p3 s1 (133D, lemma) *Cum igitur omnibus est de pluribus praedicari.*** Both printings print *Cum* (p70; w2 p71). Porphyry's
+   sentence is the first community (*commune*, as Boethius's exposition says at once: *haec autem est una communio … est eorum una
+   atque indiscreta communio de pluribus praedicari*, and the next lemma opens *Commune est autem generi et differentiae*). As printed it
+   is a *cum* clause standing alone. Rendered as printed: "Since, then, it belongs to all to be predicated of many." No marker: the
+   English asserts what Porphyry asserts (it belongs to all), and only the syntax dangles.
+6. **0021 p1 s3 (128D) *quomodo possumus agnoscere? ita nihil*** and **s7 (129B) *distiterit? nullo autem*.** Both printed `?` before a
+   lower-case word (p67, p68; w2 p68 the same at s3). Kept (§1, Pattern 8). **0023 p2 s15 (133B) *Num idcirco species consumptae sunt?***
+   is printed and kept.
+7. **0021 p3 s5 (129D) *Quid est autem esse rei nihil aliud nisi diffinitio.*** The plate (p68) ends with a full stop, not `?`. *Quid est*
+   is read as an indirect question standing as subject: "But what the being of a thing is, is nothing other than definition." No question
+   mark is supplied.
+8. **0021 p3 s9 (130A) *aptum esse ad navigandum homo autem aptus est ad navigandum*.** No point on either printing (p68; w2 p69) or in the
+   TEI. Kept (Pattern 8): "to be apt for sailing man moreover is apt for sailing". *et cum sit equus atque homo sub eodem genere …,
+   addita differentia …, equum distinxit ab homine* has no subject for *distinxit*; the English supplies none ("the difference being
+   added, … has distinguished horse from man").
+9. **0021 p2 s4 (129C, lemma) *Idcirco quia non est talis differentia … , erunt ergo specificae differentiae*.** The plate sets a full stop
+   before *Idcirco* (p68), so the *quia* clause opens a new sentence whose main clause is *erunt ergo*. Rendered as printed: "For this
+   reason, because it is not such a difference …, those then will be specific differences".
+10. **0021 p1 s8 (129B) *Id erit differentia secundum superioris terminum diffinitionis*.** *Id* resumes the accidents of s7 (*nisi
+    accidentibus*); kept as "That will be difference according to the term of the former definition", with no noun supplied.
+11. **0022 s36 (132B) *(nisi forte non sit pubescere hominis proprium)*.** The parenthesis is on both printings. *nisi … non* is not a
+    cancelling pair: "unless perhaps to become pubescent is not the property of man". Kept literal; ruling 2 gives no `[cj:]` (the
+    English does not flip).
+12. **0022 s11 (131B) *omni etiam non soli*.** Both printings print *etiam* where *etiamsi* (as everywhere else in this paragraph) is
+    meant. Rendered "of all of it, even not of it alone"; no marker (the negation stands, the sense is not reversed).
+13. **0022 s17 (131C) *Sed dempsimus aliquid secundum tempus, si ei adjiciatur aliquando*.** "But we have taken away something according
+    to time, if *at some time* is added to it": the perfect *dempsimus* beside a present conditional is printed on both printings; kept.
+14. **0023 p2 s13 (133B) *accidentes esse intelliguntur*.** The plural participle agrees with *qualitates*. Rendered "they are understood to
+    be accidental", not "accidents" (*accidentia*, the noun, which Boethius uses elsewhere in the paragraph).
+15. **0023 p2 s1 (132D) *Quoniam, ut superius dictum est, omnia … dicuntur.*** A *quoniam* clause standing as its own sentence on the plate
+    (p69), its consequence following only in s2's *quae cum ita sint, necesse est*. Kept as printed (stint 5 crux 17).
+16. **0024 p4 s4 (135A) *atque id jure: quoniam enim species differentiae informant. Cum igitur*.** The *quoniam* clause closes with a full
+    stop on both printings (p71; w2 p72). Kept: "and that rightly: since differences inform species." *species* is the object, by the
+    sense of the whole work (differences inform species; stint 7).
+17. **0024 p4 s11 (135C) *Est enim Socrates, Plato, et Cicero risibilis*.** Singular verb and adjective on both printings. Kept: "For
+    Socrates, Plato, and Cicero is risible".
+18. **0024 p4 s23 (135D–136A).** The plate's semicolons fall after each example's predicate and before its label, so that each label
+    (*genus de differentia*, …) stands at the head of the NEXT example: *ut cum dicimus quod rationale est, animal est; genus de
+    differentia, quod homo est, animal est; genus de specie, …*. The English keeps the plate's punctuation and order; it does not move
+    the labels.
+19. **0024 p4 s29 (136A–B) *converti autem ad totum accidens potest, ut quoniam individuis singulorum esse praeponitur, idcirco de
+    superioribus etiam praedicatur*.** Both printings. The subject is not expressed and *individuis singulorum esse praeponitur* is
+    obscure; rendered literally: "but it can be converted to the whole accident, so that, since it is placed before the individuals of
+    single things in being, for this reason it is predicated of the higher things also". s30 shows the sense: an accident of the
+    individual (Socrates's baldness) is predicated of all four that are above him.
+20. **0024 p4 s32 (136C).** The Latin sentence anchor covers two printed sentences (*sumpsit. [0136C] Quod si quis*). The English gives
+    two sentences, repeating ⟦s32⟧ after the anchor. Likewise 0022 s3 (crux 2) and 0024 p3 s4 (*praedicatur. [0134C] Homo praeterea*).
+21. **0024 p2 s1 (133C) *quae proposuit*.** Ours prints *proposuit*, w2 p71 *praeposuit*: both construe, ours kept ("which he proposed").
+22. **The *hoc esse A quod B* sentences, given subject-first under the ruling:** 0021 p1 s2 *Id enim dicit esse differentiam, qua
+    unaquaeque res ab alia distat* "For it says that that by which each thing stands apart from another is difference"; p3 s12
+    *Concludit igitur eas esse specificas differentias quae …* "He concludes, then, that those which make species differ … are specific
+    differences" (stint 5 crux 10, same shape); 0023 p2 s19 *ut id dicatur accidens quod neque genus sit …* "so that what is neither
+    genus, nor species, … is called accident" (stint 4 crux 7, *dicitur A quod B*); s21 *cum longe sit ab definitionis integritate
+    sejunctum, quod … demonstrat* "since what shows the form … is far severed from the integrity of definition". **Definitions with a noun
+    subject keep it first** (stint 4 crux 8): 0021 p3 s1 *differentiam esse qua …*, s8 *Diffinitio est quidem quae …*; 0022 p1 s1 lemma
+    and s19 *proprium est quod …*; 0022 s7 *Dicit ergo quod proprium primo est, accidens quod …* "that property in the first place is an
+    accident which …"; 0023 p1 s1, s4 and p2 s4, s9, s11 *accidens est quod …*; 0024 p4 s1 *est eorum una atque indiscreta communio de
+    pluribus praedicari* "their one and undivided communion is to be predicated of many".
+23. **Column anchors that cannot sit at their Latin word in English order:** 0021 p1 s3 [0129A] (*ad [A] agnitionem*) "to [0129A] the
+    recognition"; s7 [0129B] (*differentiam [B] diffinitio*) "this difference [0129B] also"; p3 s10 [0130B] (*hominis [B] formare
+    substantiam*) "the substance [0130B] of man"; 0023 p1 s4 [0132D] (*eidem [D] inesse*) "to the same thing [0132D] to be in it"; 0024 p4
+    s29 [0136B] (*Aethiopis [B] demonstratione*) "in the pointing out of an [0136B] Ethiopian". The rest stand at their Latin word.
+24. **Second-printing differences noticed in passing (w2; our scan is the base, the TEI agrees with it, nothing patched unless named
+    above):** 128D *agnosere* (broken, w2 p68); 130D *differentia.* (crux 2, w2 p69); 133C *praeposuit*, *dissimulitudine* (broken) (w2
+    p71); 135B *praedicaretur,* for our *praedicaretur;* (w2 p72). Broken sorts on our scan with a clean TEI: 129A *e:it* (*erit*), 130A
+    *D.ffinitio*; 135D *osten | dit* is split at the line end with no hyphen, as the TEI's *ostendit*.
+
+### Polarity read (chunks 0021–0024)
+
+| Site | Latin | English |
+|---|---|---|
+| 0021 p1 s1 | *et non sana* | and not a sound one |
+| 0021 p1 s2 | *nihil interest* | it makes no difference |
+| 0021 p1 s3 | *nescitur, nisi; nihil amplius* | is not known, unless; nothing more |
+| 0021 p1 s4 | *nec includens* | and does not enclose |
+| 0021 p1 s6 | *substantialis non est* | is not substantial |
+| 0021 p1 s7 | *nullo … alio modo … nisi* | in no other way except |
+| 0021 p2 s1 | *non quodlibet …, sed* | not whatever …, but |
+| 0021 p2 s2 | *Neque … erit* | will not be |
+| 0021 p2 s3 | *illa vero minime; non erit; nec ejus pars* | but those in no way; will not be; nor a part of it |
+| 0021 p2 s4 | *non est talis* | it is not such |
+| 0021 p3 s1 | *non fuisse arbitratos* | did not think |
+| 0021 p3 s2 | *Neque … omnia* | not all |
+| 0021 p3 s3 | *minime conforment; non videntur …, nisi* | in no way conform; are not seen …, except |
+| 0021 p3 s4 | *nisi …; nullo modo poterit* | unless …; will in no way be able |
+| 0021 p3 s5 | *nihil aliud nisi* | nothing other than |
+| 0021 p3 s9 | *non ad substantiam …, sed; non dicuntur; equus vero minime* | do not conduce to substance, but; are not called; but horse in no way |
+| 0021 p3 s10 | *non est hujusmodi; vel non faciendum; non dicitur* | is not of this kind; or not doing; is not called |
+| 0021 p3 s11 | *non omnis* | not every |
+| 0022 p1 s1, s2 | *et si non omni; et si non soli* | even if not all of it; even if not it alone |
+| 0022 p1 s4 | *etsi non rideat; non quod …, sed* | even if he does not laugh; not because …, but |
+| 0022 s3 | *Nihil … nisi* | nothing … except |
+| 0022 s6 | *non tanquam* | not as though |
+| 0022 s7 | *nullo modo; nulli animalium* | in no way; in none of the animals (crux 4) |
+| 0022 s8 | *Nec …; de nullo alio nisi* | Nor …; of no other except |
+| 0022 s9, s10 | *etiamsi non omni (twice); sed non omnibus* | even if not of / to all; but … not to all |
+| 0022 s11, s13 | *etiam non soli; non soli* | even not of it alone; not of it alone |
+| 0022 s12 | *nihil …, quod … non utatur* | nothing … which does not use |
+| 0022 s15 | *etiamsi non solus* | even if not alone |
+| 0022 s16 | *quod non omni; quod non soli* | that it is not of all; that it is not of it alone |
+| 0022 s18 | *neque enim in omni tempore* | for not at every time |
+| 0022 s21 | *Neque …; non rideat; non enim ridere; non in actu; etiamsi non rideat* | Nor …; does not … laugh; for to laugh is not; not in act; even if he does not laugh |
+| 0022 s22 | *nulla ratione* | by no account |
+| 0022 s24, s25 | *etiamsi non omni; soli quidem non adest* | even if not to all; is indeed not present to it alone |
+| 0022 s28, s29 | *converti non possunt; Neque … coaequatur; sed non omni* | cannot be converted; is not made equal; but not to all |
+| 0022 s30, s33, s34 | *minime; etiamsi non soli; minime; nullo modo* | in no way; even if not to it alone; in no way; in no way |
+| 0022 s32 | *non dicitur* | is not … called |
+| 0022 s35 | *nec simpliciter; non poterit* | and is not … simply; will not be able |
+| 0022 s36 | *non tamen; minime; nec pubescere; nisi forte non sit* | yet … not; in no way; not … either; unless perhaps … is not (crux 11) |
+| 0022 s37 | *nondum; non tale; non in omne tempus; non dicitur* | not yet; not such; not … into all time; is not said |
+| 0022 s39 | *non sit semper; non ei adest; nulla … diffinitio* | is not always; it is not present to him; no definition |
+| 0023 p1 s4 | *vel non inesse; neque …, neque …, neque …, neque* | or not to be in it; neither …, nor …, nor …, nor |
+| 0023 p2 s2 | *minime informant* | in no way inform |
+| 0023 p2 s3 | *non efficiunt; nec … nec* | do not effect; neither … nor |
+| 0023 p2 s10, s11 | *abesse non poterit; non valeant* | will not be able to be absent; cannot |
+| 0023 p2 s12, s13 | *non valeant; non ea perimunt* | cannot; do not destroy them |
+| 0023 p2 s14, s16 | *auferri non potest; Minime* | cannot be taken away; In no way |
+| 0023 p2 s17 | *nec interiit; non re; non possunt; non possumus; non fit* | nor has … perished; not in reality; can in no way; we cannot; does not come about |
+| 0023 p2 s19, s20 | *neque … (four); neque …, neque …, neque …, nec* | neither … nor (four); neither …, nor …, nor …, nor |
+| 0023 p2 s21, s22 | *non est terminans; non solum …, verum etiam* | is not a terminating; not only …, but also |
+| 0024 p2 s1, s2 | *non … de natura, sed; non ut sunt …, sed* | no longer of the nature, but; not as they are …, but |
+| 0024 p4 s5 | *ac non de una, sed* | and not of one, but |
+| 0024 p4 s8 | *neque enim fieri potest* | for it cannot come about |
+| 0024 p4 s9 | *neque enim esset …, si* (cj) | for it would not be …, if [cj: read *nisi*] (crux 1) |
+| 0024 p4 s17 | *non dixerit; nec …, nec* | he did not say; nor …, nor |
+| 0024 p4 s31 | *nec … satis est* | nor is there enough |
+| 0024 p5 s1 | *etsi non tot; etsi non contineat* | even if not as many; even if it does not contain |
+| 0024 p5 s4, s5 | *non solum …, sed etiam (twice)* | not only …, but also |
+| 0024 p5 s6 | *si non sit; non est … neque; si non sit; nullum erit* | if there is not; there is not … nor; if there is not; there will be no |
+
+No negation was dropped, added or moved. The one `[cj:]` (crux 1) restores a negation (*nisi*) that both printings lack, additive, after
+the printed *si*, which keeps its English. No doubled negative in 128D–136D flips in the English (crux 11). The *hoc esse A quod B*
+sentences are given subject-first; definitions keep the defined term first (crux 22). Every `?` in the English is on the plate.
+**Cruces this stint: 24.**
