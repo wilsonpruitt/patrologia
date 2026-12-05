@@ -1,0 +1,152 @@
+{
+ "_note": "Stint-scoped plate-read record, C10 stint 10 for 7775, 2026-12-04. MERGE INTO data/plate-reads.json under works.7775 (stints 1-9 wrote -a to -i). Corners read FIRST on every page. Cols 980B-988C collated word by word against chunks 0028-0030 (depth 'full'): 980-982 on our scan raw/scans/pl064/pl064.pdf (p495-p496), 983-988 on the THIRD COPY raw/scans/pl064-w3/pl64-w3.pdf (first printing; our scan lacks 983-990), the second printing read in full over the whole range. RESULT: two [cj:] (980D successio -> succussio; 981C multiplex -> submultiplex), neither polarity-bearing; two TEI punctuation faults (980C, 986C; both printings agree against the TEI), filed as pending TEI patches; no E11 printing difference that changes the text; foot notes checked zero on every page; no Greek; no figures.",
+ "7775": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 11)/2 here (p495 = 979/980, p496 = 981/982, corners read); cols 983-990 absent from this scan",
+  "third_witness": "raw/scans/pl064-w3/pl64-w3.pdf (first printing): PDF page = (column + 13)/2 (p497 = 981/982, p498 = 983/984, p499 = 985/986, p500 = 987/988, p501 = 989/990, p502 = 991/992, corners read)",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing): p483 = 979/980, p484 = 981/982, p485 = 983/984, p486 = 985/986, p487 = 987/988, p488 = 989/990, p489 = 991/992 (corners read)",
+  "reads": [
+   {
+    "page": "p495",
+    "scan": "raw/scans/pl064/pl064.pdf",
+    "from": "0980B",
+    "to": "0980D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "979 / 980",
+    "found": "Right col. from CAPUT IV ('De definitione loci alii.') to the foot, collated word by word against chunk 0028 (980B-980D). 980C 'generasse finis, quam fieri' with a comma on both printings (w2 p483); TEI 'finis;' -> punctuation pending patch. 980D 'neque quantacunque successio erit' on both printings (w2 p483), against 'succussionem motum terrae' (980D, both) -> [cj: successio; read succussio]. 980B 'opinio-' ink blob over the hyphen, not a key; 980C 'generassé' speck. TEI otherwise agrees word for word. w2-only misprints 'aut ad ipsum dicitur', 'concupiscentia non'. notes none (foot clean)."
+   },
+   {
+    "page": "p496",
+    "scan": "raw/scans/pl064/pl064.pdf",
+    "from": "0981A",
+    "to": "0982D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "981 / 982",
+    "found": "Both columns collated word by word against chunk 0028 (981A-982D) and the CAPUT V head and opening lines of chunk 0029 (982D, right col. foot). 981C 'et si multiplex ad multiplex, et quoddam multiplex ad quoddam submultiplex' on both printings (w2 p484) -> [cj: multiplex; read submultiplex]. 981B paragraph break ('Universaliter autem dicendo') on the plate, in the TEI. 982C 'non secundum negationem' on both printings (crux). TEI agrees word for word. w2-only misprints 'concupiscentia,autem', 'uosterius', 'defininientem neoesse'. notes none."
+   },
+   {
+    "page": "p497",
+    "scan": "raw/scans/pl064-w3/pl64-w3.pdf",
+    "from": "0981A",
+    "to": "0982D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "981 / 982",
+    "found": "Third copy (first printing): corners read to calibrate the map ((col + 13)/2) only; cols 981-982 collated on our scan p496."
+   },
+   {
+    "page": "p498",
+    "scan": "raw/scans/pl064-w3/pl64-w3.pdf",
+    "from": "0983A",
+    "to": "0984D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "983 / 984",
+    "found": "Third copy (first printing; our scan lacks 983-990). Both columns collated word by word against chunk 0029 (983A-984D). TEI agrees word for word. 984A 'fecerit' smudged on w3, clean on w2 p485. w2 p485 agrees in the words ('nota Si', point dropped, w2-only). notes none (foot: Google stamp only)."
+   },
+   {
+    "page": "p499",
+    "scan": "raw/scans/pl064-w3/pl64-w3.pdf",
+    "from": "0985A",
+    "to": "0986D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "985 / 986",
+    "found": "Third copy (first printing). Both columns collated word by word against chunk 0029 (985A-985B) and chunk 0030 (CAPUT VI head 985C to 986D). 986A paragraph break ('Si autem et partes') on the plate, in the TEI. 986C 'neque in syllabis ; nulli enim' with a semicolon on both printings (w2 p486); TEI colon -> punctuation pending patch. 986D ours 'in domo ;', w2 'in domo :' (press variant; TEI follows ours). 986A 'quare nor' worn = 'non' (w2 p486, TEI). TEI otherwise agrees word for word. notes none."
+   },
+   {
+    "page": "p500",
+    "scan": "raw/scans/pl064-w3/pl64-w3.pdf",
+    "from": "0987A",
+    "to": "0988C",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "987 / 988",
+    "found": "Third copy (first printing). Book VI's end collated word by word against chunk 0030 (987A-987C left col. and 988A-988C right col., both above a full-width rule); LIBER SEPTIMUS and its CAPUT PRIMUM begin under the rule in the left col. at 987D (chunk 0031, not collated here: read for the boundary and the foot only). TEI agrees word for word. w2 p487 misprints 'non tota sit tota' (988A; ours 'nota') and 'quod oppositum est superflue' (988C; ours 'appositum'), 'dictorum,modorum, Rursum'; ours 988C 'dicta s·nt' worn (TEI 'sunt'). notes none (foot: Google stamp only)."
+   },
+   {
+    "page": "p501",
+    "scan": "raw/scans/pl064-w3/pl64-w3.pdf",
+    "from": "0989A",
+    "to": "0990D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "989 / 990",
+    "found": "Third copy: corners read only (calibration; cols 989-990 belong to chunks 0031-0032, a later stint)."
+   },
+   {
+    "page": "w2 p483",
+    "scan": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "979 / 980",
+    "found": "Second printing. 980B-980D read in full; agrees in the words with ours except the w2-only misprints recorded on p495."
+   },
+   {
+    "page": "w2 p484",
+    "scan": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "981 / 982",
+    "found": "Second printing. 981A-982D read in full; agrees in the words except w2-only misprints (p496 entry)."
+   },
+   {
+    "page": "w2 p485",
+    "scan": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "983 / 984",
+    "found": "Second printing. 983A-984D read in full; agrees in the words."
+   },
+   {
+    "page": "w2 p486",
+    "scan": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "985 / 986",
+    "found": "Second printing. 985A-986D read in full; agrees in the words; 986D 'in domo :' press variant."
+   },
+   {
+    "page": "w2 p487",
+    "scan": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "987 / 988",
+    "found": "Second printing. 987A-988C read in full; w2-only misprints 'non tota sit tota', 'oppositum' (988A, 988C)."
+   },
+   {
+    "page": "w2 p488",
+    "scan": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "989 / 990",
+    "found": "Second printing. corners read only (calibration)."
+   },
+   {
+    "page": "w2 p489",
+    "scan": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "991 / 992",
+    "found": "Second printing. corners read only (calibration)."
+   }
+  ]
+ }
+}

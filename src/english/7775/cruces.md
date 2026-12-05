@@ -1126,3 +1126,159 @@ not-pleasant" (hyphened term-negation, stint 3).
 "unmanifest", *indigestum* "undigested", *insuetum* "unaccustomed", *impotentia* "inability", *inanimata* "inanimate" carry their
 privatives; *non bonum* "not-good", *non ens* "non-being"). Of the three `[cj:]`, crux 3 is polarity-bearing (a printed *non* the
 argument does not want; the English carries it); cruces 1 and 2 are not; none swallows a printed negative.
+
+## Stint 10 (chunks 0028–0030)
+
+C10 stint 10 (Opus, 2026-12-04). Chunks **0028–0030** (cols 980B–988C, 3,516 Latin words by the chunk table: Lib. VI capp. IV–VI,
+to the end of Book VI) translated and collated word by word at the plate, corners read first on every page. **First printing:** our
+scan `raw/scans/pl064/pl064.pdf` p495 (979/980; right col. from CAPUT IV, 980B–D) and p496 (981/982); ⚠ **our scan lacks 983–990**, so
+cols 983–988 were read on the THIRD COPY `raw/scans/pl064-w3/pl64-w3.pdf` (first printing): **w3 p497 = 981/982, p498 = 983/984,
+p499 = 985/986, p500 = 987/988, p501 = 989/990, p502 = 991/992** ((col + 13)/2 confirmed at the corners). **Second printing**
+`raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf` calibrated at the corners: **w2 p483 = 979/980, p484 = 981/982, p485 = 983/984,
+p486 = 985/986, p487 = 987/988, p488 = 989/990, p489 = 991/992**, no missing leaf; read in full over the whole range (every column of
+980B–988C), a different setting (its line breaks and band letters differ from ours). CAPUT V opens at the foot of the right column of
+p496 (982D, under *utiles sunt.*); CAPUT VI in the left column of w3 p499 (985C). **Book VI ends / Book VII opens on w3 p500 (and w2
+p487):** Book VI's last lines stand above a full-width rule in BOTH columns, the left (987A–C) to *dictorum autem neutri, nihil. Am-*,
+the right (988A–C) from *plius, si similiter* to *in tantum dicta sunt.*; *LIBER SEPTIMUS.* and its CAPUT PRIMUM run beneath the rule
+from 987D in the left column: the plate's two-column order, as stint 1 reported (988C→987D). Our range ends at 988C above the rule.
+The paragraph breaks at 981B (*Universaliter autem dicendo*) and 986A (*Si autem et partes*) are on the plate and in the TEI. Foot of
+every page: no notes (stint 1's checked zero confirmed; w3 feet carry only the Google stamp). No Greek, no figures.
+
+**Apparatus fired in 0028–0030: 0 `[sic:]` · 0 `[var:]` · 0 `[d:]` · 2 `[cj:]` · 0 `[ed:]` · 0 `[nt:]`.** Two TEI digitization
+faults (punctuation; both printings agree against the TEI), filed in `data/briefs/7775-PENDING-TEI-PATCHES.md`. No E11 printing
+difference that changes the text.
+
+**Glossary additions (§0 kept):** *finis* "end" where it is the end aimed at (980C *ad finem*, 987A *ad eumdem finem*, 987B
+*fortitudinis finem*), kept from stint 9's geometrical *finis* "limit", which 0029 ⟦s14⟧ keeps (*finem plani* "the limit of a plane");
+*finalis* "finite"; *infinitus* "infinite"; *ambitiosus; avarus; intemperans* "the ambitious man; the avaricious man; the intemperate
+man"; *umbra; succussio; nubes; densitas* "shadow; a shaking; cloud; density"; *ventus* "wind" (⚠ stint 6 also gives *spiritus*
+"wind", 951B; the two never meet in one chapter, recorded here only); *juvantia; juvabile* "a pleasing; pleasing" (NEW), kept apart
+from *adjutivus; adjutive; adjuvans* "helpful; helpfully; one helping" (NEW) and *nocivus* "harmful"; *scius; inscius* "the knowing;
+the unknowing"; *opinatum* "the opined" (stint 4); *multiplex; submultiplex* "multiple; submultiple" (stint 5 *multiplum*);
+*complexio* "combination" (stint 3); *ex principio* "from the beginning"; *impassibilis; immobilis* "impassible; immobile";
+*aptare; adaptare; accommodare* "to fit; to adapt; to suit" (kept apart: the plate alternates *adaptari* and *accommodari* in one
+argument, 983A–C); *praeconfessio; confessio* "agreement beforehand; agreement" (stint 3 *praeconfitendum*); *praecolligere* "to infer
+beforehand" (§0 *colligere* "to infer"); *praevidere* "to foresee"; *nominatio* "naming" (stint 2); *dimovere* "to remove";
+*complexa; complecti* "combined things; to be combined" (stint 3); *superaddi* "to be superadded" (stint 8 *superadjectum*);
+*compositum; compositio; componere; dissolutio* "compound; composition; to compose; dissolution"; *aequimembris* "equal-membered"
+(NEW); *commutatio; commutare* "exchange; to exchange" (NEW); *vestis; tunica* "garment; tunic"; *terrigena candens* "glowing
+earth-born" (stint 7 *terrigena* "earth-born"); *reprehensio* "reproof"; *coassumere* "to co-assume" (stint 9 *coassumi*);
+*incorporeum* "the incorporeal"; *mendax* "lying"; *rhetor; fur; clam sumere* "rhetor; thief; to take secretly"; *conservativus*
+"conservative" (stint 2); *sapientia* "wisdom"; *timiditas; prodigalitas* "timidity; prodigality"; *imprudentia* "imprudence";
+*morbificus; medicamentum; medicativus* "disease-making; drug; medicative"; *cognominis* "cognominous" (NEW); *syllaba; elementum*
+"syllable; element" (stint 9); *mel; aqua* "honey; water"; *audacia; recta intelligentia; spoliare* "daring; right understanding;
+to plunder"; *praelium; periculum* "battle; peril"; *opinio parvipendendi* "the opinion of being slighted" (stint 3 *parvipendentia*
+"slighting"); *caro; os* "flesh; bone"; *congregatio* "assembly"; *legem inducere* "to bring in a law"; *emendare; conformare* "to
+emend; to conform"; *temere* "rashly"; *solerter* "skilfully"; *exemplar* "pattern"; *superflue* "superfluously" (stint 9 *superfluus*).
+
+### Stint 10 cruces
+
+1. **0028 ⟦p1⟧ ⟦s14⟧ (980D) `[cj: *successio*; read *succussio*, "a shaking"]`.** *Non enim quolibet modo terra mota, neque quantacunque
+   successio erit*: both printings print ***successio*** (ours p495 right col., 300 dpi, clean; w2 p483 right col., clean). Latin-internal
+   grounds: the example is the definition laid down two sentences before, ⟦s12⟧ *succussionem motum terrae* (printed so on both), and
+   the same clause states it in those terms (*terra mota*); the parallel limb that follows names its own defined thing (*neque aere …
+   moto, ventus erit*), so this limb wants the defined thing of *motum terrae*, the shaking, not a "succession". One letter. Rendered
+   as printed, "it will not be a succession", with the marker. Not polarity-bearing (both negatives carried).
+2. **0028 ⟦p2⟧ ⟦s4⟧ (981C) `[cj: *multiplex*; read *submultiplex*, "submultiple"]`.** *et si multiplex ad multiplex, et quoddam
+   multiplex ad quoddam submultiplex*: both printings print the second ***multiplex*** (ours p496 left col., 300 dpi, clean; w2 p484
+   left col., clean). Latin-internal grounds: the place requires that the species be assigned relative to a species of what the genus
+   is relative to (*si ad quod genus assignatur, et species ad illud quoddam assignetur*), and the species limb of the same sentence
+   prints *ad quoddam submultiplex*; the parallel limb before it is built the same way (*opinio ad opinatum … quaedam opinio ad
+   quoddam opinatum*), so the genus limb wants *multiplex ad submultiplex*. One word, which the text itself prints in the next limb
+   (stint 8 *aliquid / ad aliquid* precedent). Rendered as printed, "if multiple relative to multiple", with the marker. Not
+   polarity-bearing.
+3. **0028 ⟦p1⟧ ⟦s8⟧ (980C) *generasse finis, quam fieri*: punctuation, plate reading.** Both printings (ours p495 right col.; w2 p483)
+   print a comma after *finis*; the TEI has a semicolon. The English is unaffected. Pending TEI patch (punctuation only; the point sits
+   inside stamped sentence ⟦s8⟧, no re-stamp consequence).
+4. **0030 ⟦p3⟧ ⟦s14⟧ (986C) *neque in syllabis; nulli enim*: punctuation, plate reading.** Both printings (w3 p499 right col.; w2 p486
+   right col.) print a semicolon after *syllabis*; the TEI has a colon. The English (a colon) is unaffected. Pending TEI patch
+   (punctuation only, inside ⟦s14⟧).
+5. **0028 ⟦p1⟧ ⟦s2⟧ (980B) *eo quod idem sit unicuique eorum quae sunt ad aliquid esse, idipsum quod est ad aliquid quodam modo se
+   habere*:** as stint 9 crux 18 (subject-first): "in that for each of the things which are relative to something, to be is the same as
+   the very thing that is to stand in a certain mode relative to something". *omnis enim ejus quod est ad aliquid, substantia ad
+   alterum* "for the substance of everything which is relative to something is relative to another".
+6. **0028 ⟦p1⟧ ⟦s6⟧ (980C) *ut concupiscentiam non delectabilis, sed delectationis*:** the accusative taken with *dicendum*: "as that
+   concupiscence is not of the pleasant, but of delight". As printed (w2 p483 prints *concupiscentia non*, a misprint; ours
+   *concupiscentiam*, as the TEI).
+7. **0028 ⟦p1⟧ ⟦s9⟧ (980C) *An non in omnibus verum hujusmodi? pene enim plurimi*:** the plate's question mark kept (both printings), the
+   next word lower-case as printed; *pene … plurimi* "very nearly most men".
+8. **0028 ⟦p1⟧ ⟦s15⟧ (980D–981A) *sed non apparentis boni vel delectationis*:** the faulty definition reported, not the place's
+   correction: "but not of the apparent good or delight". *et in quibuslibet aliis congruit* "and in any others you please where it
+   fits", nothing supplied beyond the "where" the clause's *et … congruit* carries.
+9. **0028 ⟦p2⟧ ⟦s9⟧ (981D) *reliquum vero non jam oportet, per id quod secundum privationem dicitur*:** no infinitive printed with
+   *oportet*; rendered "but with the remaining one it is no longer needful, through that which is said according to privation", the
+   *definire* of the first limb not repeated, the *non* carried as "no longer".
+10. **0028 ⟦p2⟧ ⟦s11⟧ (981D–982A): column anchor inside a stamped sentence.** ⟦s11⟧ carries [0982A] and the next place's opening
+    sentence (*Amplius, sic definientem necesse est eo quod definitur uti*), as the TEI stamps it; the English keeps both inside ⟦s11⟧
+    (stint 5 crux 17), nothing re-stamped.
+11. **0028 ⟦p2⟧ ⟦s12⟧, ⟦s14⟧ (982A) *nil refert dicere inaequalitatem privationem aequalitatis*; *malum autem nihil differt, vel quod
+    est bono contrarium*:** rendered in the Latin's apposition, "it makes no difference to say inequality, privation of equality"; "it
+    differs in nothing, the evil or what is contrary to the good". *eodem erit usus* "he will have used the same" (the *idem* that is
+    the defined term), likewise ⟦s15⟧.
+12. **0028 ⟦p2⟧ ⟦s19⟧ (982B) *aut addens non in quo primo assignavit, ut quod non in rationali, sed in homine vel in anima*:** rendered
+    "or, adding it, has assigned not that in which it first is, as, not in the rational, but in man or in the soul"; both *non*
+    carried where the Latin sets them.
+13. **0028 ⟦p2⟧ ⟦s22⟧ (982C) *iis qui non secundum negationem ignorantiam dicunt*:** both printings (ours p496 right col.; w2 p484)
+    print *negationem*. It construes ("for those who do not say ignorance according to negation"), and the reason clause and conclusion
+    (*non secundum privationem scientiae ignorantia dicitur*) are the Latin's; not fired.
+14. **0028 ⟦p1⟧ ⟦s20⟧; ⟦p2⟧ ⟦s7⟧, ⟦s23⟧:** *juvantia / juvabile* "a pleasing / pleasing" (the sense of *juvare* with *delectatio*), kept
+    apart from *adjutivum / adjutive / adjuvans* "helpful / helpfully / one helping" (⟦s23⟧ is an argument from cases: the English keeps
+    adjective, adverb and participle visible).
+15. **0029 ⟦p1⟧ ⟦s3⟧ (982D) *siquidem ea motus est generi nutriendi naturaliter inserviens*:** both printings. Rendered "since indeed it is
+    a motion naturally serving the genus of nourishing", the dative *generi* kept as the thing served; *Passus autem hoc est, et Dionysii
+    vitae terminus* "And Dionysius's term of life too has undergone this".
+16. **0029 ⟦p1⟧ ⟦s8⟧ (983B) *aut praecolligendum quod aequivocum, vel univocum, aut utrumque fuerit*:** rendered "or infer beforehand that
+    it is equivocal, or univocal, or both, as it may turn out", *utrumque* kept as "both".
+17. **0029 ⟦p1⟧ ⟦s12⟧ (983C) *tametsi nonnulla dicenda non sint similiter multitudini*:** *nonnulla* is the lexical "some" and is rendered
+    so ("even if some things are not to be said in the same way as by the multitude"); the sentence negative *non* is carried. *quoniam
+    nec oratio* "since neither is the speech".
+18. **0029 ⟦p1⟧ ⟦s14⟧ (983C–D):** *lineam finalem rectam* "a finite straight line"; *cujus medium superadditur finibus* "whose middle is
+    superadded to the limits", twice as printed; the anchor kept at its Latin word, *rectae [0983D] oportet esse reliquum* "of the
+    straight [0983D] the remainder must be". *sed infinita neque medium neque fines habet, recta autem est* as printed (both printings).
+19. **0029 ⟦p1⟧ ⟦s37⟧ (985B) *An nihil quidem prohibet … eligendum; attamen nihil minus peccavit*:** the plate prints no question mark
+    (both printings: a semicolon after *eligendum*), so the English adds none: "Or else nothing indeed prevents …; yet in no way less has
+    he been at fault". *nihil minus* "in no way less" (stint 4 crux 13).
+20. **0029 ⟦p1⟧ ⟦s31⟧ (984D) *Omne enim disciplinatum, ad aliquid*:** verbless as printed, "For every disciplined thing, relative to
+    something."
+21. **The *hoc esse A quod B* ruling, subject-first:** 0030 ⟦p2⟧ ⟦s7⟧ (985D–986A) *Si autem non haec, sed quod ex his est, dixit id esse
+    quod definitur* "But if he has said that what is defined is, not these, [0986A] but what is from these"; ⟦p3⟧ ⟦s18⟧ *si cuilibet
+    eorum … idem confitebitur esse hoc cum illo* "if he confesses that this with that is the same as any of the things which have been
+    stated"; ⟦s24⟧ *si horum compositionem dixit totum: ut animae et corporis compositionem animal* "if he has said that the whole is
+    the composition of these: as that animal is the composition of soul and body"; ⟦s29⟧ *verisimile omne compositum compositionem
+    esse, vel nullum* "likely that every compound is a composition, or none"; ⟦s23⟧ *non est idem ei quod est hoc quidem cum illo esse*
+    "is not the same as what is for this to be with that" (stint 9 crux 18).
+22. **0030 ⟦p3⟧ ⟦s28⟧ (987C) *Videtur autem neque esse omnino compositioni idem neutrum eorum quae dicta sunt … dictorum autem neutri,
+    nihil*:** both printings. Two doubled negatives, literal (tier ruling): "And it seems not to be at all the same as composition,
+    neither of the things which have been stated, for to every composition dissolution is contrary, but to neither of the things
+    stated, nothing." The English keeps the Latin's apposition, so neither pair flips the sense (the stated things are not the same as
+    composition; nothing is contrary to them); no `[cj:]`.
+23. **0030 ⟦p3⟧ ⟦s7⟧ (986B) *ut si imprudentia ex fortitudine et falsa opinione*:** both printings (w3 p499; w2 p486) print
+    *imprudentia*; rendered "imprudence", as printed (tier rule: nothing corrected toward the Greek; it construes).
+24. **0030 ⟦p3⟧ ⟦s13⟧–⟦s14⟧ (986C–D) *si cognomine est totum alteri … nulli enim elementorum ex quibus componitur syllaba cognominis
+    est*:** *cognomine* (ablative, as printed on both) and *cognominis* both rendered "cognominous", *alteri* "with one of the two".
+25. **Column anchors inside sentences.** 0030 ⟦p2⟧ ⟦s3⟧ *videbitur [0985D] esse* "will seem [0985D] to be"; ⟦p3⟧ ⟦s3⟧ *si cum toto
+    corrumpuntur [0986B] partes* "if with the whole are corrupted [0986B] the parts"; ⟦s19⟧ *alterum cum [0987A] altero* "one thing is
+    said with [0987A] another"; 0030 ⟦p1⟧ ⟦s1⟧ [0985C], the empty stamped paragraph on the CAPUT VI head, mirrored as in 0019.
+26. **Heads.** CAPP. IV, V and VI all print *De definitione loci alii.* (both printings; w2 sets *CAPUT IV* without its point), rendered
+    "Other places on definition." (stint 9's CAPP. II–III).
+27. **Doubled negatives, literal (tier ruling), none flips the English:** 0030 ⟦p2⟧ ⟦s6⟧ *nihil prohibet totum non esse* "nothing prevents
+    the whole from not being"; ⟦p3⟧ ⟦s12⟧ *nihil prohibet totum non fieri bonum* "nothing prevents the whole from not becoming good";
+    0029 ⟦s5⟧ *Nihil autem prohibet … latere non propriam* "nothing prevents … from failing to notice that he is assigning a speech not
+    proper"; 0028 ⟦p2⟧ ⟦s9⟧ *inaequalia enim, quae non aequalia sunt* "those are called unequal which are not equal"; 0030 ⟦s20⟧
+    *contingit non ad eumdem utrumque dici finem* "it is possible for both not to be said relative to the same end".
+28. **Two printings (980B–988C).** No difference in the words that changes the English. Press variant, both construing: 986D ours (w3
+    p499) *ut in domo ;*, w2 p486 *ut in domo :* (the TEI follows ours). Second-printing-only misprints: w2 p483 *aut ad ipsum dicitur*
+    (drops *quod*; ours *aut ad quod ipsum dicitur*), *concupiscentia non* (980C); w2 p484 *concupiscentia,autem* (981A), *manifestum,
+    quoniam* (981C), *uosterius* (981D), *defininientem neoesse* (982A); w2 p485 *nota Si* (point dropped, 984B); w2 p487 *dictorum,
+    modorum, Rursum* (987B), and on its right column **988A *non tota sit tota*** (ours w3 p500 *non nota sit tota*, as the TEI) and
+    **988C *quod oppositum est superflue*** (ours w3 p500 *appositum*, as the TEI: the w2 swap of the stint 9 crux 1 kind, here only on
+    w2), *dicta sint* (988C; ours worn *s·nt*, the TEI *sunt*). Specks and wear on our copies, all read on the other printing: p495
+    980B *opinio-* (an ink blob over the hyphen, not a key: the foot is clean; w2 *opinionem*), 980C *generassé* (speck; w2
+    *generasse*); w3 p498 984A *fecerit* smudged (w2 clean); w3 p499 986A *quare nor* (w2 *non*, as the TEI).
+
+**Polarity read, own (0028–0030):** every *non / nec / neque / nisi / nullus (all cases) / nihil / nil / neuter / neutrum / neutra /
+nondum / ne* counted sentence by sentence against the English (script count, then by eye): one mismatch in the draft, 0029 ⟦s10⟧ *non
+facta confessione*, first rendered "without an agreement having been made", re-rendered "an agreement not having been made"; after
+that none dropped, none added (*ne quidquam dissonet* "lest anything be discordant"; *nonnulla* "some", crux 17; the privatives
+*inscius, inaequalitas, impassibilis, immobilis, inanimata, infinita, incorporeum, injustitia, imprudentia, ignotior* carried). Neither
+`[cj:]` is polarity-bearing, and neither swallows a printed negative.

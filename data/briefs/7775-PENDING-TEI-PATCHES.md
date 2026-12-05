@@ -145,3 +145,24 @@ on one line, confirmed with `grep -c -F` and `grep -o -F | wc -l`):
   "digitization fault (punctuation): raw/scans/pl064/pl064.pdf p494 col. 977A and the second printing
   raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf p482 both print 'Amplius, si praedicatur de genere differentia' with no comma; the
   TEI adds one."
+
+## Stint 10 (C10, chunks 0028–0030, cols 980B–988C), read at the plate 2026-12-04
+
+Two digitization faults: BOTH printings agree against the TEI (first printing: our scan `raw/scans/pl064/pl064.pdf` for 980–982 and
+the third copy `raw/scans/pl064-w3/pl64-w3.pdf` for 983–988, which our scan lacks; second printing
+`raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf`). Not E11 printing differences. The English is unaffected (punctuation only).
+
+| idno | col | chunk / sentence | TEI reads | first printing | second printing | kind |
+|---|---|---|---|---|---|---|
+| 7775 | 0980C | 0028 / p1 s8 | `egisse et generasse finis;` | `generasse finis, quam fieri` (pl064.pdf p495 right col.) | `generasse finis, quam fieri` (w2 p483) | semicolon for the plate's comma; punctuation only, inside one stamped sentence, no re-stamp consequence |
+| 7775 | 0986C | 0030 / p3 s14 | `neque in syllabis: nulli enim elementorum` | `in syllabis ; nulli enim` (w3 p499 right col.) | `in syllabis ; nulli enim` (w2 p486) | colon for the plate's semicolon; punctuation only, inside one stamped sentence, no re-stamp consequence |
+
+Suggested patches (for `data/tei-patches/7775.json` at the next re-chunk; each `find` string occurs once in `sources/pl/tei/7775.xml`,
+on one line (lines 4547 and 4942), confirmed with `grep -c -F` and `grep -o -F | wc -l`):
+- `col` = `0980C`, `find` = `egisse et generasse finis;`, `replace` = `egisse et generasse finis,`, `why` = "digitization fault
+  (punctuation): raw/scans/pl064/pl064.pdf p495 col. 980C and the second printing raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf
+  p483 both print 'quod est egisse et generasse finis, quam fieri et agere'; the TEI has a semicolon."
+- `col` = `0986C`, `find` = `neque in syllabis: nulli enim elementorum`, `replace` = `neque in syllabis; nulli enim elementorum`,
+  `why` = "digitization fault (punctuation): the first printing (third copy raw/scans/pl064-w3/pl64-w3.pdf p499, col. 986C; our scan
+  lacks cols 983-990) and the second printing raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf p486 both print 'ut neque in syllabis ;
+  nulli enim elementorum'; the TEI has a colon."
