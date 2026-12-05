@@ -77,3 +77,36 @@ shifts no `⟦p⟧`/`⟦s⟧`.
  }
 ]
 ```
+
+## Stint 5 (C9e, 2026-12-04), chunks 0012–0014 (102B–111C)
+
+Read at the plate on our scan `raw/scans/pl064/pl064.pdf` (PDF page = (column + 7)/2; corners read first on pp. 54–59) and on the
+second printing `raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf` (PDF page = (column + 9)/2; corners read on w2 pp. 55–60). 102D is a
+digitization fault (both printings print the comma; only the TEI has the semicolon). 105B and 110C are E11 cases: our scan prints the
+same reading as the TEI, which does not construe, and the second printing prints the word that does; the TEI is patched TOWARD the
+construing printing. The English (`src/english/7777/0012.md`, `0014.md`) ALREADY follows the patched reading at each site, with no marker.
+Each find string is copied from `sources/pl/tei/7777.xml` and occurs exactly once there (checked with `grep -o … | wc -l` = 1). ⚠ Each
+patch touches a single word or point inside a sentence, so a re-chunk shifts no `⟦p⟧`/`⟦s⟧`.
+
+```json
+[
+ {
+  "col": "0102D",
+  "find": "collatae sunt species; inferioribus",
+  "replace": "collatae sunt species, inferioribus",
+  "why": "TEI has a semicolon that neither printing sets: our scan p54, col. 102D, prints 'collatæ sunt species, inferioribus vero' (600 dpi), and w2 p55 prints the same comma. Punctuation only (digitization); no marker. Crux 7777 stint 5 no. 3."
+ },
+ {
+  "col": "0105B",
+  "find": "ab illis contincatur",
+  "replace": "ab illis contineatur",
+  "why": "E11 (PL 64): our scan p56, col. 105B (lemma, italic), prints the non-word 'contincatur' (600 dpi), as the TEI; the second printing w2 p57 prints 'contineatur'. Patched toward the printing that construes; no marker. Crux 7777 stint 5 no. 4."
+ },
+ {
+  "col": "0110C",
+  "find": "usque ac specialissima",
+  "replace": "usque ad specialissima",
+  "why": "E11 (PL 64): our scan p58, col. 110C (lemma, italic), prints 'usque ac specialissima' (600 dpi), as the TEI, which does not construe; the second printing w2 p59 prints 'usque ad specialissima'. Patched toward the printing that construes; no marker. Crux 7777 stint 5 no. 5."
+ }
+]
+```

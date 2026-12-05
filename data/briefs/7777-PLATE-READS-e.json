@@ -1,0 +1,71 @@
+{
+ "_note": "Stint-scoped plate-read record, C9e (stint 5) for 7777, 2026-12-04. MERGE INTO data/plate-reads.json under works.7777. Corners read FIRST on every page (p54 = 101/102, p55 = 103/104, p56 = 105/106, p57 = 107/108, p58 = 109/110, p59 = 111/112), all (col+7)/2. Cols 102B (below the lemma's 'non etiam genus.') to 111C (the lemma ending 'collectivum autem et adunativum quod commune est.') collated WORD BY WORD at 300 dpi (600 dpi at 102D, 105B, 110C) against src/latin/7777 chunks 0012-0014. Second printing corners read on w2 p55 = 101/102, p56 = 103/104, p57 = 105/106, p58 = 107/108, p59 = 109/110, p60 = 111/112 (all (col+9)/2), consulted at every candidate site. No foot notes of any layer on pp. 54-59. Figure f01 (p55, col. 103B-D) read against data/plate-figures/7777.tsv: the circles' labels agree.",
+ "7777": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 7)/2, corners read on p54-p59",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf, a DIFFERENT PRINTING; PDF page = (column + 9)/2, corners read on w2 p55-p60; consulted at 102D, 103A, 105B, 107C, 110A, 110C, 111A",
+  "reads": [
+   {
+    "page": "p54",
+    "from": "0102B",
+    "to": "0102D",
+    "depth": "full for 102B (below 'non etiam genus.') to the foot of col. 102; 101A-102B was stint 4's",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "101 / 102",
+    "found": "102B-102D collated word by word (0012 p1 s1-s11 to 'in caeteris quoque'): agree with the TEI but for two points. 102D 'generalissima. et species' (600 dpi: a point, lower-case 'et'; w2 p55 and the TEI a comma): read as a broken comma, the comma followed. 102D 'collatae sunt species, inferioribus' (comma on both printings; TEI semicolon): pending TEI patch, punctuation only. No notes."
+   },
+   {
+    "page": "p55",
+    "from": "0103A",
+    "to": "0104D",
+    "depth": "full (both columns and the woodcut f01 in col. 103)",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "103 / 104",
+    "found": "103A-104D collated word by word (0012 p1 s11-s12, f01, p3 s1-s11, p4 s1 to 'quae vero in medio'): agree with the TEI. 103A 'continet inanimatum et sensibile corpus' printed so on both printings (w2 p56): [cj:] (read 'animatum'). f01 labels as the TSV caption. No notes."
+   },
+   {
+    "page": "p56",
+    "from": "0105A",
+    "to": "0106D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "105 / 106",
+    "found": "105A-106D collated word by word (0012 p4 s1 to p5 s12; 0013 p1 s1-s4; p2 s1 to 'speciem non'). 105B lemma 'ab illis contincatur' (600 dpi: non-word, as the TEI); w2 p57 'contineatur': E11, pending TEI patch, no marker. Otherwise agree with the TEI. No notes."
+   },
+   {
+    "page": "p57",
+    "from": "0107A",
+    "to": "0108D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "107 / 108",
+    "found": "107A-108D collated word by word (0013 p2 s1 to p3 s3; 0014 p1 s1-s7 to 'Graeco'): agree with the TEI. 107C 'ratio generis genus esse non poterit' printed so on both printings (w2 p58, which also has broken 'defferentibus'): crux, no marker. 108B lemma 'non sic se ha'et' (broken b). No notes."
+   },
+   {
+    "page": "p58",
+    "from": "0109A",
+    "to": "0110D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "109 / 110",
+    "found": "109A-110D collated word by word (0014 p1 s7 to p3 s3). 110C lemma 'usque ac specialissima' (600 dpi, as the TEI); w2 p59 'usque ad specialissima': E11, pending TEI patch, no marker. 109A 'pati quod vero occurrebat' with no point (as the TEI and w2). w2 p59 differs where ours construes: 110A 'genus autem est species', 110C 'usque enim eorum' for 'neque enim eorum'. No notes."
+   },
+   {
+    "page": "p59",
+    "from": "0111A",
+    "to": "0111C",
+    "depth": "full for 111A-111C (to the lemma's 'quod commune est.'); the rest of col. 111 and col. 112 are stint 6's",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "111 / 112",
+    "found": "111A-111C collated word by word (0014 p3 s4 to p4 s3): agree with the TEI. 111A 'easque specialissime nuncupantur' and 'a speciebus idem specialissimis' printed so on both printings (w2 p60): cruces, no marker. No notes."
+   }
+  ]
+ }
+}
