@@ -72,3 +72,28 @@ et ea quae est` (an eye-skip between two `et ea quae est ex necessitate alicui`;
 663A `alicui,b et` (`alicui b, et`); 663B `quemodmodum`; 664C `quemadmodum est` (`et`); 665C `illud de illo c` (`aliud de illo c`). And
 one where only the second printing is legible and the TEI follows it: 660B first printing `affir-|mativ?` (final letter indeterminate in
 the heavy type, an *e* by its shape), second printing and TEI `affirmativo`; both construe, nothing changes.
+
+## Stint 5 (C8e, chunks 0012–0014, cols 666A–672C), read at the plate 2026-12-04
+
+Second printing calibrated at the corners for this range: w2 p329 = (665)/666, p330 = 667/668, p331 = (669)/670, p332 = 671/672
+(page = (col − 7)/2; left margin clipped on p329 and p331).
+
+| idno | col | chunk / sentence | TEI reads | plate reads | pages |
+|---|---|---|---|---|---|
+| 7774 | 0670B | 0013 / p2 s15 | `in illo omni esse dicitur,` ⏎ `Quando autem` (TEI lines 2067–2068) | both printings `dicitur. Quando` (point, capital) | p340 (300 dpi); w2 p331 |
+| 7774 | 0670D | 0014 / p1 s6 | `utrorumque, nulli contingi` (TEI line 2109) | first printing `conting` + a worn final sort (600 dpi; *i* or *t* not settled); second printing `contingit` clean. *contingi* does not construe with *alteri alterum inesse* | p340 (300, 600 dpi); w2 p331 |
+| 7774 | 0672B | 0014 / p1 s33 | `aut non contigentia eidem inesse` (TEI line 2201) | both printings `contingentia` | p341 (300 dpi); w2 p332 |
+
+Suggested patches (for `data/tei-patches/7774.json` at the next re-chunk; each `find` confirmed unique in `sources/pl/tei/7774.xml`):
+- `col` = `0670B`, `find` = `in illo omni esse dicitur,\nQuando autem` (spans the TEI line break), `replace` = `in illo omni esse dicitur.\nQuando
+  autem`, `why` = "Both printings print a point after *dicitur* before the capital *Quando* (p340 col 670B; w2 p331); the TEI's comma is
+  a digitization fault."
+- `col` = `0670D`, `find` = `utrorumque, nulli contingi`, `replace` = `utrorumque, nulli contingit`, `why` = "Our scan p340 col 670D
+  prints `conting` with a worn final sort; the second printing p331 prints `contingit` clean. *contingi* does not construe; digitization
+  of a worn sort, patched toward the clean printing (E11)."
+- `col` = `0672B`, `find` = `non contigentia eidem`, `replace` = `non contingentia eidem`, `why` = "Both printings print `contingentia`
+  (p341 col 672B; w2 p332); the TEI drops the *n*. Digitization fault."
+
+Printing differences where the TEI follows the first printing and construes (nothing changes; recorded in `cruces.md` crux 108): 667C
+second `itaque` (first `est itaque`), `c ad p` (`c ad d`), `fit conclusio` (`fiat`); 667D `o esse` (`e esse`); 670D no point after
+`sequentia`; 671A `c, autem omni a`; 671B omits `id` before `vero quod est g e`.

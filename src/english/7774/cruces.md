@@ -527,3 +527,99 @@ own parallels (crux 87). 659D *quoniam contingit c omni d* (crux 73) is the one 
 printed and is left unmarked for the blind read. Three letter or word sites (661B *e*, 663B *unum*, 665D *a de c et de b*) are cruces only,
 because the polarity is not at stake; 661B could not take a `[cj:]` because the second printing is clipped there. No sense was flipped
 silently.
+
+## Stint 5 (chunks 0012–0014)
+
+**C8e, Opus, 2026-12-04.** Translated chunks **0012–0014** (cols 666A–672C, 3,036 Latin words, Lib. I capp. XXIII–XXIX), collated word
+by word at the plate on pp. 338 (right column, from 666A), 339, 340 and 341 (to 672C), corners first on every page (665/666, 667/668,
+669/670, 671/672). Second printing calibrated at the corners: **w2 p329 = (665)/666, p330 = 667/668, p331 = (669)/670, p332 = 671/672**,
+so (column − 7)/2 still holds; its left margin is clipped on p329 and p331. It was read at every marker, crux and patch site, not in full.
+No foot notes, no Greek, no figures in these columns; paragraph breaks as in the TEI (the chapter openings only). Plate reads:
+`data/briefs/7774-PLATE-READS-e.json`. Three pending TEI patches, appended to `data/briefs/7774-PENDING-TEI-PATCHES.md`.
+
+**Apparatus fired in 0012–0014: 0 `[sic:]` · 0 `[var:]` · 0 `[d:]` · 3 `[cj:]` · 0 `[ed:]` · 0 `[nt:]`.**
+
+### Stint 5: 661B/661C on w3
+
+The third copy `raw/scans/pl064-w3/pl64-w3.pdf` was read at **p337 = 661/662** (corners read; (col + 13)/2 holds here), at 400 and 600 dpi.
+- **661B (crux 79) *a autem omni e contingebat*:** w3 prints an italic ***e***, with its bar, at the head of the line (`e contingebat`).
+  The *c* of *c autem omni contingere* two lines above is bare by comparison. This confirms the first printing's *e*. But w3 is another
+  photograph of the **first** printing, so the `[cj:]` condition (a plate read on both printings) is still unmet: the second printing
+  remains clipped there. Crux 79 stands as written; 0010 is unchanged.
+- **661C (crux 81) *in quo autem b, homo*:** w3 prints ***quo*** clean (`quo autem b, homo`). The TEI's *quo* is confirmed and the
+  rendering in 0010 ("that in which *b*, man") stands. 0010 is unchanged.
+
+### Pending TEI patches (the English renders the plate; no marker)
+
+93. **0013 ⟦p2⟧ ⟦s15⟧ (670B) *in illo omni esse dicitur, Quando autem*:** the TEI sets a comma before the capital *Quando*; both
+    printings print a point, `dicitur. Quando` (p340; w2 p331). The English breaks the sentence there and repeats ⟦s15⟧ (one-to-many),
+    inside the one stamp. Pending patch.
+94. **0014 ⟦p1⟧ ⟦s6⟧ (670D) *nulli contingi alteri alterum inesse*:** the TEI's *contingi*. Our scan (p340, read at 600 dpi) prints
+    `conting` + a worn final sort, not settled between *i* and *t*; the second printing (p331) prints *contingit* clean. *contingi* does
+    not construe with *alteri alterum inesse*. English "it is possible for the one to be in none of the other". Pending patch.
+95. **0014 ⟦p1⟧ ⟦s33⟧ (672B) *aut non contigentia eidem inesse*:** the TEI drops the *n*. Both printings print *contingentia* (p341; w2
+    p332). Digitization fault; English "things not possible to be in the same". Pending patch.
+
+### `[cj:]` sites (printed so in BOTH printings)
+
+96. **0012 ⟦p3⟧ ⟦s6⟧ (667C) *ut sit hoc quidem ut notum, illud vero ut pars*:** printed *notum* in both printings (p339; w2 p330).
+    The pair is the whole-and-part of ⟦s4⟧ two sentences up, *hoc quidem ut totum, illud vero ut pars*, which ⟦s6⟧ restates for *c d*;
+    "as known" opposite "as a part" gives the argument nothing. Literal "the one is as known" + `[cj: *ut notum*; read *ut totum*, "as a
+    whole"]`. Not a polarity; a lost letter where the printed word gives no sense, as stint 1's crux 1 (*sive* / *sine*).
+97. **0012 ⟦p3⟧ ⟦s10⟧ (667D) *Si autem non fiat ex c d nulla conclusio*:** *non … nulla*, the §1 doubled negative. The case is the one
+    where *c d* yield nothing (so they were taken idly). Literal "if from *c d* there does not come about no conclusion" + `[cj: *non fiat
+    ex c d nulla conclusio*; read *fiat ex c d nulla conclusio*, "no conclusion comes about from *c d*"]`. Both printings (p339; w2 p330).
+98. **0014 ⟦p1⟧ ⟦s11⟧ (671B) *nam id quod est e a, id vero quod est g e, omne ei sequitur*:** printed *e a* in both printings (p341 at
+    600 dpi, an italic *e* with its bar; w2 p332 `e a`, which also omits the second *id*). By ⟦s9⟧'s definitions *c* is "those which
+    *a* follows" and *g* "those which *e* follows"; with *c* and *g* the same the proof needs "*a* follows every *c*, *e* every *g*" (third
+    figure, ⟦s22⟧ *medium enim fit g*). As printed, "*a* follows every *e*" states the universal conclusion the sentence denies.
+    Literal + `[cj: *id quod est e a*; read *id quod est c a*, "*a* follows every *c*"]`. The same letter slip as stint 4's crux 79
+    (661B *e* for *c*), here read on both printings.
+
+### Renderings and observations (no marker)
+
+99. **0014 ⟦s10⟧ (671A) *Si ergo eidem aliquid eorum quae sunt c, alicui eorum quae sunt f*:** printed *eidem* in both printings (p341;
+    w2 p332). The parallel ⟦s21⟧ reads *eorum quae sunt c f idem*. Rendered "something of those which are *c* is the same to some one of
+    those which are *f*": *eidem* is taken as "the same", its dative drawn to *alicui*. No polarity at stake; crux only. ⚑ The blind reader
+    may judge whether this is a quiet repair (the alternative is an unconstruable "to the same").
+100. **0014 ⟦s10⟧ (671A) *c autem omni a*:** rendered "*a* in every *c*" by §1 (letter roles by the argument; *c* = "those which it
+     follows", ⟦s9⟧ *quae autem ipsum sequitur*, where *ipsum* is *a*). Likewise ⟦s6⟧ (671A) *cui … non inesse, quae consequitur* "those
+     which it follows", and ⟦s13⟧, ⟦s16⟧, ⟦s34⟧–⟦s35⟧ *b a quidem omni* "*b* [is] in every *a*" as printed (*b*, the followers of *a*).
+101. **0012 ⟦p3⟧ ⟦s2⟧ (667B) *sed et si plures erunt syllogismi*:** *si* has no clause of its own (both printings). Rendered "but also if
+     so, there will be several syllogisms". Crux only.
+102. **0013 ⟦p1⟧ ⟦s9⟧ (669A) *horum autem alicui quidem non in omnibus figuris monstratur, nulli autem in duabus*:** the *non* goes with
+     *alicui* ("*not in some*"), set against *nulli* ("*in none*"): ⟦s7⟧ says the particular privative is exhibited in all the figures,
+     and the universal privative in two (⟦s4⟧). Rendered "*not in some* is exhibited in all the figures, and *in none* in two". Read as
+     "is not exhibited in all the figures", it would contradict ⟦s7⟧. One negative, carried.
+103. **0014 ⟦s37⟧ (672C) *considerare viam aliam necessariam*:** first printing only (w2 not opened at this line). Rendered literally,
+     "to consider another necessary way". Crux only.
+104. **0012 ⟦p1⟧ ⟦s5⟧ (666B) *falsus fit syllogismus ostensivus*:** "the ostensive syllogism comes about false" (*falsus* agrees with
+     *syllogismus*).
+105. **New terms or confirmed renderings in 0012–0014:**
+     - *abundans / perfectus* (of numbers, terms, propositions): "abundant / perfect", kept as §0 *perfectus* and not turned to "odd /
+       even". *asymeter / symeter*: italic, as §0.
+     - *aequicruris* "of an equal-legged [triangle]"; *incisio* "section"; *semicirculus* "semicircle" (7781).
+     - *celatio* "concealment"; *inconjunctus* "unconjoined"; *dimidietas* "halves"; *confessio* "admission"; *praedicamenta*
+       "predicaments"; *argumentabilis* "arguable"; *casus* "case"; *principalis* "principal".
+     - *construere / destruere* "to construct / to destroy" (7781's paired operations). *interimere* "to do away with" (7772),
+       kept apart from *destruere*.
+     - *inspicere / inspectio* "to look / inspection"; *perspicere* "to look"; *electio* "choice"; *identitas* "identity".
+     - *adjacere* "to lie beside"; *intercidere* "to fall between / fall in"; *continuus* "continuous"; *problema* "problem" (§0).
+     - *rationes et considerationes* (669D) "the accounts and considerations" (§0 *ratio* "account"), beside 0006's *orationes et
+       considerationes* "speeches and considerations".
+106. **Apposed negatives, every one kept, no `[cj:]`:** 0012 ⟦p4⟧ ⟦s7⟧ *non etiam eum habebunt ordinem neque ad terminos, neque ad
+     propositiones* ("will not have that order too, neither toward … nor toward …"); 0014 ⟦s35⟧ *nam non contingere … nihil differt*
+     (two clauses, each with its own negative). 0014 ⟦s31⟧ *nullo modo erit syllogismus* is a single negative.
+107. **Plate punctuation not followed:** 667A–B the plate sets semicolons at *per tres terminos; et non* and *aut per a b; et a c*
+     (TEI commas). 666D *uni | versale* is a line-break division with no hyphen, which the TEI already joins. No change.
+108. **Printing differences, first printing construes, nothing changes:** 667C second printing *itaque* (first *est itaque*); *c ad p*
+     (*c ad d*); *fit conclusio* (*fiat*); 667D *o esse* (*e esse*); 670D no point after *sequentia*; 671A *c, autem omni a*; 671B omits
+     *id* before *vero quod est g e*.
+
+### Polarity read (0012–0014)
+
+Every *non / nec / neque / nullus / nihil / nunquam* is carried. Three `[cj:]`. One is of the §1 doubled-negative class (667D *non fiat …
+nulla*); it flips only in the English reading and emends nothing. Two are letter or word sites read on both printings, where the
+printed word breaks the argument the sentence states (667C *notum* for *totum*; 671B *e* for *c*). 669A *alicui quidem non* is the one
+place a negative could be misplaced in English; it is read with *alicui*, as the chapter's own count requires (crux 102). No sense
+was flipped silently. 671A *eidem* (crux 99) and 672C *aliam necessariam* (crux 103) are cruces only.

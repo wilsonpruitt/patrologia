@@ -1,0 +1,52 @@
+{
+ "_note": "Stint-scoped plate-read record, C8e (stint 5) for 7774, 2026-12-04. MERGE INTO data/plate-reads.json under works.7774. Corners read FIRST on every page. Page 338 right column (666A-666D) and pages 339, 340, 341 (to 672C) collated WORD BY WORD against chunks 0012-0014 (depth 'full'); second printing calibrated at the corners (w2 p329 = (665)/666, p330 = 667/668, p331 = (669)/670, p332 = 671/672; page = (col - 7)/2 holds; left margin clipped on p329 and p331) and read at the marker, crux and patch sites. Third copy w3 (first printing) read at p337 = 661/662 for stint 4's open sites 661B/661C. RESULT: TEI agrees with our scan word for word except three pending patches (670B comma for point before 'Quando'; 670D 'contingi' for 'contingit'; 672B 'contigentia' for 'contingentia'); no foot notes, no Greek, no figures; paragraph breaks as in the TEI. 3 [cj:] fired, 0 [sic:]/[var:]/[d:]/[ed:]/[nt:].",
+ "7774": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 11)/2, corners read on p338 = 665/666, p339 = 667/668, p340 = 669/670, p341 = 671/672",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing). Calibrated at the corners: p329 = (665, clipped)/666, p330 = 667/668, p331 = (669, clipped)/670, p332 = 671/672; page = (col - 7)/2. Read at 667C-D (p330), 670B, 670D (p331), 671A-B, 672B (p332).",
+  "third_witness": "raw/scans/pl064-w3/pl64-w3.pdf (another photograph of the FIRST printing). p337 = 661/662 (corners read; (col + 13)/2). Read at 661B (italic 'e contingebat', confirmed) and 661C ('quo autem b', confirmed).",
+  "reads": [
+   {
+    "page": "p338",
+    "from": "0666A",
+    "to": "0666D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "665 / 666",
+    "found": "Right column from 666A 'Quoniam autem et qui ad impossibile' (CAPUT XXIII; CAPUT XXIV heads as TEI) to the foot of 666D, collated word by word against chunk 0012: agrees. 666D 'uni | versale' line-break division without hyphen (TEI joined). Left column read by stint 4. No foot notes, no Greek, no figures."
+   },
+   {
+    "page": "p339",
+    "from": "0667A",
+    "to": "0668D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "667 / 668",
+    "found": "CAPUT XXV, XXVI, XXVII (heads as TEI). Collated word by word against chunks 0012-0013: agrees (plate semicolons at 667A-B 'per tres terminos;' and 'aut per a b;' where TEI has commas). Printed as in TEI, both printings: 667C 'ut notum' ([cj:]); 667D 'Si autem non fiat ex c d nulla conclusio' ([cj:]); 667B 'sed et si plures erunt syllogismi' (crux). Second printing differences, first construes: 667C 'itaque', 'c ad p', 'fit conclusio'; 667D 'o esse'. No foot notes, no Greek, no figures."
+   },
+   {
+    "page": "p340",
+    "from": "0669A",
+    "to": "0670D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "669 / 670",
+    "found": "CAPUT XXVIII, XXIX (heads as TEI). Collated word by word against chunks 0013-0014: agrees, except 670B plate 'dicitur. Quando' (TEI comma; w2 p331 also a point): pending patch; 670D 'nulli conting?' final sort worn at 600 dpi (TEI 'contingi'; w2 p331 'contingit' clean): pending patch. No foot notes, no Greek, no figures."
+   },
+   {
+    "page": "p341",
+    "from": "0671A",
+    "to": "0672C",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "671 / 672",
+    "found": "Left column 671A-671D and right column 672A-672C ('... horum quae sunt b et h.') collated word by word against chunk 0014: agrees, except 672B plate 'non contingentia' (TEI 'contigentia'; w2 p332 the same as the plate): pending patch. Printed as in TEI, both printings: 671A 'Si ergo eidem aliquid' (crux); 671B 'id quod est e a' (italic e, 600 dpi; [cj:]). First printing only: 672C 'viam aliam necessariam' (crux). Second printing differences, first construes: 671A 'c, autem', 671B omits 'id' before 'vero quod est g e'. CAPUT XXX (chunk 0015) follows at 672D; the rest of the right column not collated this stint. No foot notes, no Greek, no figures on the page."
+   }
+  ]
+ }
+}
