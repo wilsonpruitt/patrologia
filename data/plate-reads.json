@@ -22550,6 +22550,767 @@
     }
    ]
   },
+  "7775": {
+   "series": "pl",
+   "volume": 64,
+   "scan": "raw/scans/pl064/pl064.pdf (archive.org patrologiaecurs16goog)",
+   "page_map": "PDF page = (column + 11)/2 from p460 = 909/910 to p506 = 1001/1002 (pp. 497-500 and 507-508 are duplicate leaves / re-photographs; our scan LACKS cols 983-990, read on the third copy), then (column + 15)/2 from p509 = 1003/1004 to p511 = 1007/1008; corners read on every page.",
+   "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf, a different printing, map drifts (w2 p491 = 995/996, p497 = 1007/1008); third copy raw/scans/pl064-w3/pl64-w3.pdf (first printing, (col + 13)/2) for cols 983-990 and legibility",
+   "reads": [
+    {
+     "from": "0909D",
+     "to": "0910D",
+     "depth": "full",
+     "date": "2026-12-04",
+     "page": "p460",
+     "corners_checked": true,
+     "corners_read": "909 / 910",
+     "found": "A7 ends 910C; double rule; title TOPICORUM ARISTOTELIS / LIBRI OCTO, / AN. MANL. SEV. BOETII INTERPRETE. / LIBER PRIMUS. CAPUT PRIMUM + italic subtitle; text from 909D. paras: cap I only. notes none. greek none. figs none. Collated word by word against chunk 0000 (909D-911B, title and cap I); 910C/910D anchor fault patched (second 0910C -> 0910D, set before 'est collectus')."
+    },
+    {
+     "from": "0911A",
+     "to": "0912D",
+     "depth": "full",
+     "date": "2026-12-04",
+     "page": "p461",
+     "corners_checked": true,
+     "corners_read": "911 / 912",
+     "found": "caps II, III, IV openings only. notes none. Collated word by word against chunks 0000-0001 (911B-912D); 912A 'considerandum' (TEI 'considerantum', patched); 911C 'modis' (both printings; [cj:] fired, see cruces)."
+    },
+    {
+     "from": "0913A",
+     "to": "0914D",
+     "depth": "full",
+     "date": "2026-12-04",
+     "page": "p462",
+     "corners_checked": true,
+     "corners_read": "913 / 914",
+     "found": "caps V, VI openings only. notes none. (speck after definitione' 914A not a key) Collated word by word against chunk 0001 (913A-915A); 913B 'similiter et bonus' (both printings, second printing p452; [cj:] fired)."
+    },
+    {
+     "from": "0915A",
+     "to": "0916D",
+     "depth": "full",
+     "date": "2026-12-04",
+     "page": "p463",
+     "corners_checked": true,
+     "corners_read": "915 / 916",
+     "found": "caps VII, VIII, IX openings only. notes none. Collated word by word against chunks 0001-0002 (915A-916D); 916A 'qui mentem habeat' (TEI 'quid', patched)."
+    },
+    {
+     "from": "0917A",
+     "to": "0918D",
+     "depth": "full",
+     "date": "2026-12-04",
+     "page": "p464",
+     "corners_checked": true,
+     "corners_read": "917 / 918",
+     "found": "caps X, XI, XII openings only. notes none. Col. 917 collated word by word against chunk 0002 (917A-917D); col. 918 read (depth 'read' for 918). 917A second printing p453 checked: 'eo quod utrisque' (ours 'eo quod de utrisque'), 'est positio' (ours 'est et positio'): press variants, both construe, crux only."
+    },
+    {
+     "from": "0918A",
+     "to": "0918D",
+     "depth": "full",
+     "date": "2026-12-04",
+     "page": "p464",
+     "corners_checked": true,
+     "corners_read": "917 / 918",
+     "found": "Col. 918 (caps XI, XII) collated word by word against chunk 0003 (918A-918D); TEI agrees with the plate throughout. A, B, C, D letters in the gutter. 918C 'nam ponunt qui non conspiciunt, in aliquo non sic habet' read on both printings (w2 p453): same. notes none."
+    },
+    {
+     "from": "0919A",
+     "to": "0920D",
+     "depth": "read",
+     "date": "2026-12-04",
+     "page": "p465",
+     "corners_checked": true,
+     "corners_read": "919 / 920",
+     "found": "cap XIII opening only. notes none."
+    },
+    {
+     "from": "0921A",
+     "to": "0922D",
+     "depth": "read",
+     "date": "2026-12-04",
+     "page": "p466",
+     "corners_checked": true,
+     "corners_read": "921 / 922",
+     "found": "cap XIV opening only. notes none."
+    },
+    {
+     "from": "0923A",
+     "to": "0924D",
+     "depth": "read",
+     "date": "2026-12-04",
+     "page": "p467",
+     "corners_checked": true,
+     "corners_read": "923 / 924",
+     "found": "Lib I ends 924B 'ii sunt qui dicendi sunt.'; rule; LIBER SECUNDUS; cap I, cap II openings only. notes none."
+    },
+    {
+     "from": "0923A",
+     "to": "0924B",
+     "depth": "full",
+     "date": "2026-12-04",
+     "page": "p467",
+     "corners_checked": true,
+     "corners_read": "923 / 924",
+     "found": "Collated word by word against chunk 0005 (923A-924B): Book I ends 924B ('ii sunt qui dicendi sunt.') above a full-width rule; LIBER SECUNDUS / CAPUT PRIMUM in the left column at 923B; Book II continues in the right column under the rule to 'positam nominationem.', where CAPUT II (chunk 0006) begins. 923B 'nulla valuptas bonum': our plate prints 'valuptas' (clean, 600 dpi), the TEI follows it; second printing w2 p456 'voluptas' -> E11, pending TEI patch, English follows 'voluptas', no marker. w2 head misprint 'uuiversalibus' (ours clean). notes none."
+    },
+    {
+     "from": "0924C",
+     "to": "0924D",
+     "depth": "full",
+     "date": "2026-12-04",
+     "page": "p467",
+     "corners_checked": true,
+     "corners_read": "923 / 924",
+     "found": "Right column from CAPUT II (Loci problematum ...) to the foot collated word by word against chunk 0006 (924C-924D): TEI agrees with the plate. C beside 'aliquem alium modum', D beside 'nitionem, nam definitio'. notes none."
+    },
+    {
+     "from": "0925A",
+     "to": "0926D",
+     "depth": "read",
+     "date": "2026-12-04",
+     "page": "p468",
+     "corners_checked": true,
+     "corners_read": "925 / 926",
+     "found": "no break, notes none."
+    },
+    {
+     "from": "0927A",
+     "to": "0928D",
+     "depth": "read",
+     "date": "2026-12-04",
+     "page": "p469",
+     "corners_checked": true,
+     "corners_read": "927 / 928",
+     "found": "no break, notes none."
+    },
+    {
+     "from": "0929A",
+     "to": "0930D",
+     "depth": "read",
+     "date": "2026-12-04",
+     "page": "p470",
+     "corners_checked": true,
+     "corners_read": "929 / 930",
+     "found": "cap III opening (929C); break 930A 'Similiter autem et aliorum' (TEI has it). notes none."
+    },
+    {
+     "from": "0931A",
+     "to": "0932D",
+     "depth": "read",
+     "date": "2026-12-04",
+     "page": "p471",
+     "corners_checked": true,
+     "corners_read": "931 / 932",
+     "found": "cap IV opening (932C) only. notes none."
+    },
+    {
+     "from": "0931A",
+     "to": "0932B",
+     "depth": "full",
+     "date": "2026-12-04",
+     "page": "p471",
+     "corners_checked": true,
+     "corners_read": "931 / 932",
+     "found": "Collated word by word against chunk 0007 (931A-932B), to 'ipsa mala.' above CAPUT IV in the right column (0008 begins there). 932A 'quod injuste est, ignoranter et experienter est': both printings (600 dpi ours; w2 p459) print 'experienter' -> [cj: read inexperienter], Latin-internal (contrary-in-contrary pairing; next sentence 'injuste experienter quam inexperienter'). 931B 'in seipsa consequentia' read on w2 p459: same. w2-only misprint 'contrariam' (932A). Otherwise TEI agrees. notes none."
+    },
+    {
+     "from": "0932C",
+     "to": "0932D",
+     "depth": "full",
+     "date": "2026-12-04",
+     "page": "p471",
+     "corners_checked": true,
+     "corners_read": "931 / 932",
+     "found": "Right column from CAPUT IV (Ex similibus ...) to the foot collated word by word against chunk 0008 (932C-932D): TEI agrees with the plate. 933A-line 'neque quod minus; aut' prints a semicolon (600 dpi) where TEI and w2 p459 have a comma: press variant, no patch. C beside the chapter subtitle, D beside 'quod in uno quod scire est cogitare'. notes none."
+    },
+    {
+     "from": "0933A",
+     "to": "0934D",
+     "depth": "read",
+     "date": "2026-12-04",
+     "page": "p472",
+     "corners_checked": true,
+     "corners_read": "933 / 934",
+     "found": "Lib II ends 934C 'simpliciter dicetur.'; rule; LIBER TERTIUS; cap I. notes none. (last line right col damaged/inked: 'eligimus(?), et si nihil' — for the collating stint)"
+    },
+    {
+     "from": "0935A",
+     "to": "0936D",
+     "depth": "read",
+     "date": "2026-12-04",
+     "page": "p473",
+     "corners_checked": true,
+     "corners_read": "935 / 936",
+     "found": "cap II opening only. notes none."
+    },
+    {
+     "from": "0937A",
+     "to": "0938D",
+     "depth": "read",
+     "date": "2026-12-04",
+     "page": "p474",
+     "corners_checked": true,
+     "corners_read": "937 / 938",
+     "found": "caps III, IV openings only. foot: signature 'PATROL. LXIV.' / '30' only, no note."
+    },
+    {
+     "from": "0939A",
+     "to": "0940D",
+     "depth": "read",
+     "date": "2026-12-04",
+     "page": "p475",
+     "corners_checked": true,
+     "corners_read": "939 / 940",
+     "found": "no break. notes none. (lower right col heavily inked: collating stint use 2nd printing)"
+    },
+    {
+     "from": "0941A",
+     "to": "0942D",
+     "depth": "read",
+     "date": "2026-12-04",
+     "page": "p476",
+     "corners_checked": true,
+     "corners_read": "941 / 942",
+     "found": "Lib III ends 942A 'argumentandum.'; rule; LIBER QUARTUS; cap I. notes none."
+    },
+    {
+     "from": "0941A",
+     "to": "0942A",
+     "depth": "full",
+     "date": "2026-12-04",
+     "page": "p476",
+     "corners_checked": true,
+     "corners_read": "941 / 942",
+     "found": "Left column 941A to the rule above LIBER QUARTUS, and right column 942A to 'argumentandum.' above the rule, collated word by word against chunk 0012: TEI agrees. Left margin clipped at 941A (first letters of 'virtutum', 'ostenso', 'generibus'): w2 p464 read, the two together give every letter. Lib. IV (941B on, not ours) not collated. notes none."
+    },
+    {
+     "from": "0941B",
+     "to": "0942D",
+     "depth": "full",
+     "date": "2026-12-04",
+     "page": "p476",
+     "corners_checked": true,
+     "corners_read": "941 / 942 (left corner clipped to '-41')",
+     "found": "LIBER QUARTUS under a full-width rule; left column from CAPUT PRIMUM (941B) and right column from 'nus, et si quale' (942B) to the foot collated word by word against chunk 0013. 942B 'assignatum genus participare speciem' (clean; w2 p464 the same) where the TEI has 'paticipare' -> pending TEI patch. Gutter B beside CAPUT PRIMUM serves both columns. TEI otherwise agrees. notes none."
+    },
+    {
+     "from": "0943A",
+     "to": "0944D",
+     "depth": "read",
+     "date": "2026-12-04",
+     "page": "p477",
+     "corners_checked": true,
+     "corners_read": "943 / 944",
+     "found": "cap II opening only. notes none."
+    },
+    {
+     "from": "0945A",
+     "to": "0946D",
+     "depth": "read",
+     "date": "2026-12-04",
+     "page": "p478",
+     "corners_checked": true,
+     "corners_read": "945 / 946",
+     "found": "cap III opening only. notes none."
+    },
+    {
+     "from": "0947A",
+     "to": "0948D",
+     "depth": "read",
+     "date": "2026-12-04",
+     "page": "p479",
+     "corners_checked": true,
+     "corners_read": "947 / 948",
+     "found": "cap IV opening only. notes none."
+    },
+    {
+     "from": "0949A",
+     "to": "0950D",
+     "depth": "read",
+     "date": "2026-12-04",
+     "page": "p480",
+     "corners_checked": true,
+     "corners_read": "949 / 950",
+     "found": "cap V opening; break 950B 'Videndum autem si quid vituperandorum' (TEI has it). notes none."
+    },
+    {
+     "from": "0949A",
+     "to": "0949B",
+     "depth": "full",
+     "date": "2026-12-04",
+     "page": "p480",
+     "corners_checked": true,
+     "corners_read": "949 / 950",
+     "found": "Left column from the head of the page to 'de ipsa ratio.' above CAPUT V collated word by word against chunk 0016. Upper left heavily inked: read on w2 p468, every word agreeing with the TEI. 949A 'omnis immansio in mente, et circa illud' (w2 p468 the same) -> [cj:] fired (0016 p1 s43). 949B 'locus et accidens communis' (both printings) -> crux, no marker. CAPUT V onward (949B-950, not ours) not collated. notes none."
+    },
+    {
+     "from": "0949B",
+     "to": "0950D",
+     "depth": "full",
+     "date": "2026-12-04",
+     "page": "p480",
+     "corners_checked": true,
+     "corners_read": "949 / 950 (left corner inked)",
+     "found": "From CAPUT V (left col., under 'de ipsa ratio.') to the foot of both columns collated word by word against chunk 0017 (949B-950D). TEI agrees with the plate word for word. 949D 'in aliquo' first letter worn/clipped on ours ('; liquo'), clean on w2 p468. 950B paragraph break 'Videndum autem' on the plate and in the TEI. 950D 'sed differentia · videtur enim': a raised mark after 'differentia', not a baseline point (600 dpi); w2 p468 and the TEI print none -> crux, no patch. Two printings: ours 'ordinant' / w2 'ordinat' (949B), ours 'genus ponunt : ut tristitiam' / w2 without 'ut' (949C): ours construes, TEI follows ours, crux only. No marker. notes none (foot clean)."
+    },
+    {
+     "from": "0951A",
+     "to": "0952D",
+     "depth": "read",
+     "date": "2026-12-04",
+     "page": "p481",
+     "corners_checked": true,
+     "corners_read": "951 / 952",
+     "found": "cap VI opening (951C); break 952B 'Nam accidet reliquum' (TEI has it). notes none."
+    },
+    {
+     "from": "0953A",
+     "to": "0954D",
+     "depth": "read",
+     "date": "2026-12-04",
+     "page": "p482",
+     "corners_checked": true,
+     "corners_read": "953 / 954",
+     "found": "Lib IV ends 954B 'transeundum.'; rule; LIBER QUINTUS; cap I. notes none."
+    },
+    {
+     "from": "0955A",
+     "to": "0956D",
+     "depth": "read",
+     "date": "2026-12-04",
+     "page": "p483",
+     "corners_checked": true,
+     "corners_read": "955 / 956",
+     "found": "cap II opening only. notes none. (left col lower half heavily inked)"
+    },
+    {
+     "from": "0955A",
+     "to": "0955A",
+     "depth": "full",
+     "date": "2026-12-04",
+     "page": "p483",
+     "corners_checked": true,
+     "corners_read": "955 / 956 (right corner inked, legible at 2x)",
+     "found": "Left column from the head to 'per haec considerandum.' above CAPUT II collated word by word against chunk 0019; TEI agrees. CAPUT II onward (chunk 0020, stint 7) read only for the boundary, not collated. notes none."
+    },
+    {
+     "from": "0955B",
+     "to": "0956D",
+     "depth": "full",
+     "date": "2026-12-04",
+     "page": "p483",
+     "corners_checked": true,
+     "corners_read": "955 / 956 (right corner inked, legible)",
+     "found": "Left col. from CAPUT II 'De locis proprii.' and right col. whole collated word by word against chunk 0020 (955B-956D). 955D 'vei etiam tota oratio': ours prints 'vei' (600 dpi; w3 p484 the same impression), w2 p471 'vel' -> E11, English 'or', pending patch toward w2. 956C 'praeter id nugari videntur': both printings 'nugari' (ours 600 dpi, inked), TEI 'rugari' -> digitization fault, pending patch. 955D ours 'sensum uti ;' / w2 'uti,' (TEI follows w2): punctuation press variant, not filed. 956A 'in dissidente' both printings. TEI otherwise agrees word for word. notes none (foot clean)."
+    },
+    {
+     "from": "0957A",
+     "to": "0958D",
+     "depth": "read",
+     "date": "2026-12-04",
+     "page": "p484",
+     "corners_checked": true,
+     "corners_read": "957 / 958",
+     "found": "no break. notes none."
+    },
+    {
+     "from": "0959A",
+     "to": "0960D",
+     "depth": "read",
+     "date": "2026-12-04",
+     "page": "p485",
+     "corners_checked": true,
+     "corners_read": "959 / 960",
+     "found": "cap III opening (959B) only. notes none."
+    },
+    {
+     "from": "0961A",
+     "to": "0962D",
+     "depth": "read",
+     "date": "2026-12-04",
+     "page": "p486",
+     "corners_checked": true,
+     "corners_read": "961 / 962",
+     "found": "break 961B 'Quoniam autem idem et diversum' (TEI has it). notes none."
+    },
+    {
+     "from": "0963A",
+     "to": "0964D",
+     "depth": "read",
+     "date": "2026-12-04",
+     "page": "p487",
+     "corners_checked": true,
+     "corners_read": "963 / 964",
+     "found": "cap IV opening (963B) only. notes none. INK BLOT on last line of left col (963D, '... verum est, de [blot] erit'): collating stint must read 2nd printing."
+    },
+    {
+     "from": "0963A",
+     "to": "0963B",
+     "depth": "full",
+     "date": "2026-12-04",
+     "page": "p487",
+     "corners_checked": true,
+     "corners_read": "963 / 964",
+     "found": "Left col. from the head to 'quomodo ponit proprium.' above CAPUT IV collated word by word against chunk 0022 (963A-963B), and read on w2 p475 as well: both agree with the TEI word for word (963A 'quando non, et nomen' comma on both). The ink blot at 963D is below our range (stint 8's). CAPUT IV onward (chunk 0023) read only for the boundary, not collated. notes none."
+    },
+    {
+     "from": "0963C",
+     "to": "0964D",
+     "depth": "full",
+     "date": "2026-12-04",
+     "page": "p487",
+     "corners_checked": true,
+     "corners_read": "963 / 964",
+     "found": "Left col. from CAPUT IV 'De proprio loci alii.' and right col. whole collated word by word against chunk 0023 (963C-964D). 963C ours and w2 p475 'decens honesti' with no comma (TEI 'decens, honesti') -> punctuation pending patch. 963D ink blot over 'de toto autem non dicitur (non enim' read on w2 p475, as the TEI. 964C 'et ejus quod est aliquid' (no 'ad') on both printings -> [cj: aliquid; read ad aliquid]. 963C ours 'in iis', w2 'in his' (press variant, TEI follows ours). TEI otherwise agrees word for word. notes none (foot clean)."
+    },
+    {
+     "from": "0965A",
+     "to": "0966D",
+     "depth": "read",
+     "date": "2026-12-04",
+     "page": "p488",
+     "corners_checked": true,
+     "corners_read": "965 / 966",
+     "found": "no break. notes none."
+    },
+    {
+     "from": "0967A",
+     "to": "0968D",
+     "depth": "read",
+     "date": "2026-12-04",
+     "page": "p489",
+     "corners_checked": true,
+     "corners_read": "967 / 968",
+     "found": "cap V opening (967B); breaks 968A 'Quartum, destruenti' and 968C 'Secundum autem, destruenti' (TEI has both). notes none."
+    },
+    {
+     "from": "0969A",
+     "to": "0970D",
+     "depth": "read",
+     "date": "2026-12-04",
+     "page": "p490",
+     "corners_checked": true,
+     "corners_read": "969 / 970",
+     "found": "Lib V ends 970B 'prium.'; rule; LIBER SEXTUS; cap I (no point after PRIMUM on the plate, as TEI), cap II (970C). foot: signature 'PATROL. LXIV.' / '31' only. LEFT MARGIN CLIPPED at 969D ('[sp?]endum', '[qu]odlibet'): 2nd printing for collation."
+    },
+    {
+     "from": "0969A",
+     "to": "0970C",
+     "depth": "full",
+     "date": "2026-12-04",
+     "page": "p490",
+     "corners_checked": true,
+     "corners_read": "969 / 970",
+     "found": "Book V's end above the full-width rule (969A-B left, 970A-B right) and Book VI under 'LIBER SEXTUS.' (969B-D left col. CAPUT PRIMUM 'De locis definitionis.', 970B-C right col. to 'superfluum est.' above CAPUT II) collated word by word against chunks 0024-0025. 969D left margin clipped: 'in-|veniendum', 'quodlibet' read on w2 p478, as the TEI. 969C 'rei definite' on both printings. 970B 'ob-|scura' split across the column break; 'Oportet' worn on ours, clean on w2. TEI agrees word for word. notes none (foot signature 'PATROL. LXIV.' / '31' only)."
+    },
+    {
+     "from": "0970C",
+     "to": "0970D",
+     "depth": "full",
+     "date": "2026-12-04",
+     "page": "p490",
+     "corners_checked": true,
+     "corners_read": "969 / 970",
+     "found": "Right col. from CAPUT II (head 'De definitione loci a.ıl.', the last word worn on ours; w2 p478 prints 'alii.' clean) to the foot, collated word by word against chunk 0026 (970C-970D). TEI agrees word for word. 970C ours 'nam immanifestum utrius definitionem', w2 p478 'nam manifeetum utrius' (w2-only misprint, which drops the privative; ours construes and the TEI follows ours: nothing changes, crux). w2-only misprints 'nutricum', 'sanis'. notes none (foot signature 'PATROL. LXIV.' / '31' only)."
+    },
+    {
+     "from": "0971A",
+     "to": "0972D",
+     "depth": "read",
+     "date": "2026-12-04",
+     "page": "p491",
+     "corners_checked": true,
+     "corners_read": "971 / 972",
+     "found": "cap III opening (972D, at foot of right col) only. notes none."
+    },
+    {
+     "from": "0973A",
+     "to": "0974D",
+     "depth": "read",
+     "date": "2026-12-04",
+     "page": "p492",
+     "corners_checked": true,
+     "corners_read": "973 / 974",
+     "found": "no break. notes none."
+    },
+    {
+     "from": "0975A",
+     "to": "0976D",
+     "depth": "read",
+     "date": "2026-12-04",
+     "page": "p493",
+     "corners_checked": true,
+     "corners_read": "975 / 976",
+     "found": "no break ('Universaliter igitur dicendo' heads col 975, not indented; 974D ends on a full line). notes none."
+    },
+    {
+     "from": "0977A",
+     "to": "0978D",
+     "depth": "read",
+     "date": "2026-12-04",
+     "page": "p494",
+     "corners_checked": true,
+     "corners_read": "977 / 978",
+     "found": "no break. notes none. (speck '*' at 978C 'aliquis,*attamen' — nothing at foot: not a key)"
+    },
+    {
+     "from": "0979A",
+     "to": "0980D",
+     "depth": "read",
+     "date": "2026-12-04",
+     "page": "p495",
+     "corners_checked": true,
+     "corners_read": "979 / 980",
+     "found": "cap IV opening (980B) only. notes none."
+    },
+    {
+     "from": "0979A",
+     "to": "0980A",
+     "depth": "full",
+     "date": "2026-12-04",
+     "page": "p495",
+     "corners_checked": true,
+     "corners_read": "979 / 980",
+     "found": "Left col. whole and right col. 980A to 'si quidquam dissonet.' above CAPUT IV collated word by word against chunk 0027 (979A-980A). 979A 'alterum alterius' inked on ours, legible. TEI agrees word for word. w2 p483 = 979/980 (corners read). notes none."
+    },
+    {
+     "from": "0980B",
+     "to": "0980D",
+     "depth": "full",
+     "date": "2026-12-04",
+     "page": "p495",
+     "scan": "raw/scans/pl064/pl064.pdf",
+     "corners_checked": true,
+     "corners_read": "979 / 980",
+     "found": "Right col. from CAPUT IV ('De definitione loci alii.') to the foot, collated word by word against chunk 0028 (980B-980D). 980C 'generasse finis, quam fieri' with a comma on both printings (w2 p483); TEI 'finis;' -> punctuation pending patch. 980D 'neque quantacunque successio erit' on both printings (w2 p483), against 'succussionem motum terrae' (980D, both) -> [cj: successio; read succussio]. 980B 'opinio-' ink blob over the hyphen, not a key; 980C 'generassé' speck. TEI otherwise agrees word for word. w2-only misprints 'aut ad ipsum dicitur', 'concupiscentia non'. notes none (foot clean)."
+    },
+    {
+     "from": "0981A",
+     "to": "0982D",
+     "depth": "read",
+     "date": "2026-12-04",
+     "page": "p496",
+     "corners_checked": true,
+     "corners_read": "981 / 982",
+     "found": "break 981B 'Universaliter autem dicendo' (TEI has it); cap V opening (982D). notes none."
+    },
+    {
+     "from": "0983A",
+     "to": "0984D",
+     "depth": "read",
+     "date": "2026-12-04",
+     "page": "w3 p498",
+     "corners_checked": true,
+     "corners_read": "983 / 984",
+     "found": "no break. notes none. (984A 'commutationem [smudge] :' — w2 p485 prints 'fecerit') Our scan lacks this leaf (see scan note).",
+     "scan": "raw/scans/pl064-w3/pl64-w3.pdf"
+    },
+    {
+     "from": "0985A",
+     "to": "0986D",
+     "depth": "read",
+     "date": "2026-12-04",
+     "page": "w3 p499",
+     "corners_checked": true,
+     "corners_read": "985 / 986",
+     "found": "cap VI opening (985B/C); break 986A 'Si autem et partes et totum' (TEI has it). notes none. Our scan lacks this leaf (see scan note).",
+     "scan": "raw/scans/pl064-w3/pl64-w3.pdf"
+    },
+    {
+     "from": "0987A",
+     "to": "0988D",
+     "depth": "read",
+     "date": "2026-12-04",
+     "page": "w3 p500",
+     "corners_checked": true,
+     "corners_read": "987 / 988",
+     "found": "Lib VI ends 988C 'in tantum dicta sunt.'; rule; LIBER SEPTIMUS; cap I. notes none. Our scan lacks this leaf (see scan note).",
+     "scan": "raw/scans/pl064-w3/pl64-w3.pdf"
+    },
+    {
+     "from": "0987A",
+     "to": "0988C",
+     "depth": "full",
+     "date": "2026-12-04",
+     "page": "p500",
+     "scan": "raw/scans/pl064-w3/pl64-w3.pdf",
+     "corners_checked": true,
+     "corners_read": "987 / 988",
+     "found": "Third copy (first printing). Book VI's end collated word by word against chunk 0030 (987A-987C left col. and 988A-988C right col., both above a full-width rule); LIBER SEPTIMUS and its CAPUT PRIMUM begin under the rule in the left col. at 987D (chunk 0031, not collated here: read for the boundary and the foot only). TEI agrees word for word. w2 p487 misprints 'non tota sit tota' (988A; ours 'nota') and 'quod oppositum est superflue' (988C; ours 'appositum'), 'dictorum,modorum, Rursum'; ours 988C 'dicta s·nt' worn (TEI 'sunt'). notes none (foot: Google stamp only)."
+    },
+    {
+     "from": "0987D",
+     "to": "0988D",
+     "depth": "full",
+     "date": "2026-12-04",
+     "page": "p500",
+     "scan": "raw/scans/pl064-w3/pl64-w3.pdf",
+     "corners_checked": true,
+     "corners_read": "987 / 988",
+     "found": "Third copy (first printing; our scan lacks 983-990). Below the full-width rule and the title LIBER SEPTIMUS.: left col. CAPUT PRIMUM / 'De eodem et diverso loci.' (987D, band D beside the first text line) and right col. from 'autem et quorum alterum' (988C) to the foot (988D, D beside 'dicitur. Sicut Xenocrates'), collated word by word against chunk 0031. TEI agrees word for word. Above the rule (987A-C, 988A-C) is stint 10's. notes none (foot: Google stamp only)."
+    },
+    {
+     "from": "0989A",
+     "to": "0990D",
+     "depth": "read",
+     "date": "2026-12-04",
+     "page": "w3 p501",
+     "corners_checked": true,
+     "corners_read": "989 / 990",
+     "found": "break 989C 'Considerandum autem non solum' (TEI has it); cap II opening (990A). notes none. Our scan lacks this leaf (see scan note).",
+     "scan": "raw/scans/pl064-w3/pl64-w3.pdf"
+    },
+    {
+     "from": "0991A",
+     "to": "0992D",
+     "depth": "read",
+     "date": "2026-12-04",
+     "page": "p501",
+     "corners_checked": true,
+     "corners_read": "991 / 992",
+     "found": "cap III opening (992A) only. notes none."
+    },
+    {
+     "from": "0993A",
+     "to": "0994D",
+     "depth": "read",
+     "date": "2026-12-04",
+     "page": "p502",
+     "corners_checked": true,
+     "corners_read": "993 / 994",
+     "found": "Lib VII ends 994B 'annumerati sunt.'; rule; LIBER OCTAVUS; cap I. notes none."
+    },
+    {
+     "from": "0995A",
+     "to": "0996D",
+     "depth": "read",
+     "date": "2026-12-04",
+     "page": "p503",
+     "corners_checked": true,
+     "corners_read": "995 / 996",
+     "found": "cap II opening (996B) only. notes none."
+    },
+    {
+     "from": "0995A",
+     "to": "0996B",
+     "depth": "full",
+     "date": "2026-12-04",
+     "page": "p503",
+     "scan": "raw/scans/pl064/pl064.pdf",
+     "corners_checked": true,
+     "corners_read": "995 / 996",
+     "found": "Left col. (995A-D) and right col. to 'dictis est utendum.' (996B, above CAPUT II) collated word by word against chunk 0034. TEI agrees word for word. w2 p491 press variant 995A 'omni ratione' (ours 'oratione', as the TEI; both construe). The rest of the right col. (CAPUT II, 996B-D) is stint 12's. notes none (foot clean)."
+    },
+    {
+     "from": "0996B",
+     "to": "0996D",
+     "depth": "full",
+     "date": "2026-12-04",
+     "page": "p503",
+     "scan": "raw/scans/pl064/pl064.pdf",
+     "corners_checked": true,
+     "corners_read": "995 / 996",
+     "found": "Right col. from CAPUT II / 'Pro instructione respondentis loci alii.' (996B) to the foot ('ut dualitas parium', 996D), collated word by word against chunk 0035. TEI agrees word for word. Speck over 'non' at 996D (w2 clean). Left col. (995A-D) and the right col. above CAPUT II are stint 11's. notes none (foot clean)."
+    },
+    {
+     "from": "0997A",
+     "to": "0998D",
+     "depth": "read",
+     "date": "2026-12-04",
+     "page": "p504",
+     "corners_checked": true,
+     "corners_read": "997 / 998",
+     "found": "no break. notes none. (speck after 'dictas'' 998A not a key)"
+    },
+    {
+     "from": "0999A",
+     "to": "1000D",
+     "depth": "read",
+     "date": "2026-12-04",
+     "page": "p505",
+     "corners_checked": true,
+     "corners_read": "999 / 1000",
+     "found": "cap III opening (999C) only. notes none."
+    },
+    {
+     "from": "1001A",
+     "to": "1002D",
+     "depth": "read",
+     "date": "2026-12-04",
+     "page": "p506",
+     "corners_checked": true,
+     "corners_read": "1001 / 1002",
+     "found": "cap IV opening (1002C) only. foot: signature 'PATROL. LXIV.' / '32' only."
+    },
+    {
+     "from": "1001A",
+     "to": "1002C",
+     "depth": "full",
+     "date": "2026-12-04",
+     "page": "p506",
+     "scan": "raw/scans/pl064/pl064.pdf",
+     "corners_checked": true,
+     "corners_read": "1001 / 1002",
+     "found": "Left col. (1001A-D) and right col. to 'facit instantiam.' (1002C, above CAPUT IV) collated word by word against chunk 0036. TEI agrees word for word. 'determiñando' (1001A) a mark over the n, w2 clean. The rest of the right col. (CAPUT IV, 1002C-D) is stint 13's. notes none (foot: signature PATROL. LXIV. / 32 only)."
+    },
+    {
+     "from": "1002C",
+     "to": "1002D",
+     "depth": "full",
+     "date": "2026-12-04",
+     "page": "p506",
+     "scan": "raw/scans/pl064/pl064.pdf",
+     "corners_checked": true,
+     "corners_read": "1001 / 1002",
+     "found": "Right col. from CAPUT IV / 'Loci communes pro interrogante et respondente.' (under 'facit instantiam.', 1002C) to the foot ('Inculpatio vero orationis et secundum ipsam oratio-'), collated word by word against chunk 0037. TEI agrees word for word; D beside 'saepe enim non solvit'. Everything above CAPUT IV is stint 12's. notes none (foot: signature 'PATROL. LXIV.' / '32' only)."
+    },
+    {
+     "from": "1003A",
+     "to": "1004D",
+     "depth": "read",
+     "date": "2026-12-04",
+     "page": "p509",
+     "corners_checked": true,
+     "corners_read": "1003 / 1004",
+     "found": "break 1004C 'Sed si hoc quidem videatur' (TEI has it). notes none. Greek terms in LATIN letters 1004C (philosophema, epichirema, sophisma, aporema): text, not Greek type."
+    },
+    {
+     "from": "1005A",
+     "to": "1006D",
+     "depth": "read",
+     "date": "2026-12-04",
+     "page": "p510",
+     "corners_checked": true,
+     "corners_read": "1005 / 1006",
+     "found": "cap V opening (1005A) only. notes none. (heavy inking in right col and lower left)"
+    },
+    {
+     "from": "1007A",
+     "to": "1008C",
+     "depth": "read",
+     "date": "2026-12-04",
+     "page": "p511",
+     "corners_checked": true,
+     "corners_read": "1007 / 1008",
+     "found": "our work ends 1008C 'adinvenire difficile est.'; double rule; ELENCHORUM SOPHISTICORUM ARISTOTELIS / LIBRI DUO / AN. MANL. SEV. BOETIO INTERPRETE. / LIBER PRIMUS. CAPUT PRIMUM (= C2 7772), which begins in col. 1007 below the title (1007C/D). no break in ours. notes none."
+    },
+    {
+     "from": "1009A",
+     "to": "1010D",
+     "depth": "read",
+     "date": "2026-12-04",
+     "page": "p512",
+     "scan": "raw/scans/pl064/pl064.pdf",
+     "corners_checked": true,
+     "corners_read": "1009 / 1010",
+     "found": "Corners only: 7772 continues. Confirms nothing of 7775 stands beyond p511."
+    }
+   ]
+  },
   "7777": {
    "series": "pl",
    "volume": 64,
