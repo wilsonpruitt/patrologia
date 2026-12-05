@@ -1,0 +1,61 @@
+{
+ "_note": "Stint-scoped plate-read record, C8f (stint 6) for 7774, 2026-12-04. MERGE INTO data/plate-reads.json under works.7774. Corners read FIRST on every page. Page 341 right column (672D, CAPUT XXX to the foot), pages 342, 343, 344 in full, and page 345 left column (679A-679D) collated WORD BY WORD against chunks 0015-0017 (depth 'full'); second printing calibrated at the corners (w2 p332 = 671/672, p333 = (673)/674, p334 = 675/676 by content, corner numbers cut off, p335 = (677)/678, p336 = 679/680; page = (col - 7)/2 holds) and read at the marker, crux and patch sites, and at 672C for stint 5's crux 103. RESULT: TEI agrees with our scan word for word except two pending patches (677B 'sapitas' for 'sanitas'; 678A 'aliquot es' for 'aliquoties'); no foot notes, no Greek type, no figures; paragraph breaks as in the TEI. 1 [cj:] fired, 0 [sic:]/[var:]/[d:]/[ed:]/[nt:].",
+ "7774": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 11)/2, corners read on p341 = 671/672, p342 = 673/674, p343 = 675/676, p344 = 677/678, p345 = 679/680",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing). Calibrated at the corners: p332 = 671/672, p333 = (673, clipped)/674, p334 = 675/676 (by content; corner numbers cut off above the running head), p335 = (677, clipped)/678, p336 = 679/680; page = (col - 7)/2. Read at 672C-D (p332), 674B (p333), 676A-B (p334), 677B, 678A (p335), 679A (p336).",
+  "reads": [
+   {
+    "page": "p341",
+    "from": "0672D",
+    "to": "0672D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "671 / 672",
+    "found": "CAPUT XXX head and the right column from 'Eodem autem modo se habent' to the foot ('... in aliis propositis, sem-') collated word by word against chunk 0015: agrees. The rest of the page was collated by stint 5. Second printing p332: 672C 'considerare viam aliam necessariam,eo quod' as the first printing (crux 103 / 109); 672D omits 'inerit, sed nulli inerat. Rursum quoniam alicui e' (eye-skip). No foot notes, no Greek, no figures."
+   },
+   {
+    "page": "p342",
+    "from": "0673A",
+    "to": "0674D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "673 / 674",
+    "found": "CAPUT XXX (cont.), XXXI, XXXII (heads as TEI); paragraph break at 673B 'In aliis autem syllogismis' as TEI. Collated word by word against chunks 0015-0016: agrees. Printed as in TEI, both printings: 674B '(cujus quidem non est demonstratio)' ([cj:]); 673B 'sit manifestus' (crux). Second printing p333: 674B 'astrologica dis-' (first 'astrologicae'). No foot notes, no Greek, no figures."
+   },
+   {
+    "page": "p343",
+    "from": "0675A",
+    "to": "0676D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "675 / 676",
+    "found": "CAPUT XXXIII, XXXIV, XXXV (heads as TEI). Heavy, 1-bit type; collated word by word against chunk 0016: agrees. 675B plate prints the question mark after 'asymeter'. 676A 'sed du-|sunt' vowel not settled at 600 dpi; second printing p334 'desunt' clean, as TEI. Printed as in TEI, both printings: 676B 'sed primum secundum est duas propositiones' (crux). Second printing p334: 'ut duximus' (first 'diximus'), 'quam est syllogismus' (first 'quam et'). No foot notes, no Greek, no figures."
+   },
+   {
+    "page": "p344",
+    "from": "0677A",
+    "to": "0678D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "677 / 678",
+    "found": "CAPUT XXXVI, XXXVII (heads as TEI). Collated word by word against chunks 0016-0017: agrees, except 677B plate 'sa?itas' with a broken sort (300, 600 dpi; w2 p335 'sanitas' clean; TEI 'sapitas'): pending patch; 678A plate 'aliquot:es', worn i (w2 p335 'aliquoties'; TEI 'aliquot es'): pending patch. The blot in the right margin at 678D is not a key. No foot notes, no Greek, no figures."
+   },
+   {
+    "page": "p345",
+    "from": "0679A",
+    "to": "0679D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "679 / 680",
+    "found": "Left column 679A-679D (CAPUT XXXVIII; head as TEI) collated word by word against chunk 0017: agrees; the plate ends the column on 'terminos,' (comma; TEI point, not changed). Second printing p336: 679A 'nominis causam' (first 'casum'). Right column (CAPUT XXXIX, chunk 0018) not collated this stint. No foot notes, no Greek, no figures on the left column."
+   }
+  ]
+ }
+}

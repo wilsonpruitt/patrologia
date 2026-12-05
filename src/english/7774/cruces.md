@@ -623,3 +623,102 @@ nulla*); it flips only in the English reading and emends nothing. Two are letter
 printed word breaks the argument the sentence states (667C *notum* for *totum*; 671B *e* for *c*). 669A *alicui quidem non* is the one
 place a negative could be misplaced in English; it is read with *alicui*, as the chapter's own count requires (crux 102). No sense
 was flipped silently. 671A *eidem* (crux 99) and 672C *aliam necessariam* (crux 103) are cruces only.
+
+## Stint 6 (chunks 0015–0017)
+
+**C8f, Opus, 2026-12-04.** Translated chunks **0015–0017** (cols 672D–679D, 3,085 Latin words, Lib. I capp. XXX–XXXVIII), collated word
+by word at the plate on pp. 341 (right column, from 672D), 342, 343, 344 and 345 (left column, to 679D), corners first on every page
+(671/672, 673/674, 675/676, 677/678, 679/680). Second printing calibrated at the corners: **w2 p332 = 671/672, p333 = (673)/674, p334 =
+675/676 (by content: the corner numbers are cut off on this leaf), p335 = (677)/678, p336 = 679/680**, so (column − 7)/2 still holds; its
+left margin is clipped on p333 and p335. It was read at every marker, crux and patch site, not in full. No foot notes, no Greek type, no
+figures in these columns; paragraph breaks as in the TEI (the chapter openings and 673B *In aliis autem syllogismis*). Plate reads:
+`data/briefs/7774-PLATE-READS-f.json`. Two pending TEI patches, appended to `data/briefs/7774-PENDING-TEI-PATCHES.md`.
+
+**Apparatus fired in 0015–0017: 0 `[sic:]` · 0 `[var:]` · 0 `[d:]` · 1 `[cj:]` · 0 `[ed:]` · 0 `[nt:]`.**
+
+### Stint 6: crux 103 (672C) on the second printing
+
+109. **0014 ⟦s37⟧ (672C) *considerare viam aliam necessariam*:** the second printing (w2 p332) prints `considerare viam aliam
+     necessariam,eo quod quan-|doque`, the same words as the first printing (p341). Both printings agree; crux 103 stands, and 0014 is
+     unchanged.
+
+### Pending TEI patches (the English renders the plate; no marker)
+
+110. **0017 ⟦p1⟧ ⟦s1⟧ (677B) *nulli enim aegritudini sapitas inest*:** the TEI's *sapitas*. Our scan (p344, 300 and 600 dpi) breaks the
+     third sort (the same 1-bit page renders *nulli* as `pulli`); the second printing (p335) prints *sanitas* clean, the term *a* of the
+     same sentence. English "health". Pending patch.
+111. **0017 ⟦p2⟧ ⟦s1⟧ (678A) *aliquot es autem*:** one word, *aliquoties*: our scan (p344) `aliquot:es` with a worn *i*, the second printing
+     (p335) `aliquoties` clean. English "sometimes". Pending patch.
+
+### `[cj:]` site (printed so in BOTH printings)
+
+112. **0015 ⟦p4⟧ ⟦s9⟧ (674B) *habebimus de omni (cujus quidem non est demonstratio) hanc invenire et demonstrare, cujus autem non nata est
+     demonstratio, hoc facere manifestum*:** printed *non est* in both printings (p342; w2 p333). The sentence sets two cases against each
+     other with *quidem … autem*: the second is "of which a demonstration is not naturally so" (*non nata est*), and of it we make the
+     thing manifest. As printed, the first case is the same negative, and "to find and to demonstrate" the demonstration of what has
+     none defeats itself. Literal "(of which indeed there is not a demonstration)" + `[cj: *cujus quidem non est demonstratio*; read *cujus
+     quidem est demonstratio*, "of which indeed there is a demonstration"]`. An added *non*, the converse of stint 2's crux 23; the grounds
+     are the sentence's own antithesis.
+
+### Renderings and observations (no marker)
+
+113. **0015 ⟦p2⟧ ⟦s8⟧ (673A) *Si sumptum sit e quidem nulli b, a autem omni b inesse*:** rendered "*b* is in no *e*, but in every *a*" by §1
+     (letter roles by the argument): the ostensive proof of *a nulli e* (⟦s7⟧) needs *b* in every *a* and in no *e* (second figure), as ⟦s3⟧
+     set it up (*b omni a*). Unmarked, per §1.
+114. **0015 ⟦p2⟧ ⟦s12⟧ (673B) *nunc autem tantum nobis sit manifestus*:** printed *manifestus* in the first printing (p342), agreeing with
+     nothing. Rendered "let only this be manifest to us", the sense of *manifestum*. No polarity at stake; crux only.
+115. **0015 ⟦p3⟧ ⟦s3⟧ (673C) *solum g autem sumatur e inesse*:** "but *e* be taken to be in *g* alone", read with its parallel *solum autem
+     de g praedicetur e* "*e* be predicated of *g* alone".
+116. **0015 ⟦p4⟧ ⟦s7⟧ (674B) *principia … experimento est crescere*:** "the principles …, it is by experience [that they] grow"; *ut
+     astrologicam quidem experientiam astrologicae disciplinae* is elliptical and is kept so ("as astrological experience [those] of the
+     astrological discipline"). *astrologicus* "astrological"; *apparentia* "the appearances" (§0 *apparens*).
+117. **0016 ⟦p1⟧ ⟦s11⟧ (675B) *etenim aliam viam faciunt omnem, non quidem contingentes idoneitates, opinantes esse*:** printed so (p343).
+     Rendered as printed, "for indeed they make all the other way too, not opining that the aptnesses are possible". *idoneitas*
+     "aptness": **new**. *contingentes* "possible" (§0). Crux only.
+118. **0016 ⟦p1⟧ ⟦s12⟧–⟦s13⟧ *symeter / asymeter; symetros / asymetros; symetrum / asymetrum*:** italic, in each printed case form (§0,
+     Greek in Latin letters). *incommensurabile* is Latin and is rendered "the incommensurable". *putasne* "dost thou think" (Pattern 17);
+     the question mark is the plate's own (*asymeter?*, p343).
+119. **0016 ⟦p2⟧ terms and ellipses:** ⟦s2⟧ *ipsum sibi ipsi manifestum esse* "be wholly manifest itself to itself", as printed. ⟦s5⟧ *Et si non
+     ambae sumptae sint, eum qui ponit alteram* has no verb: "[to consider] him who posits the other", the infinitive drawn from ⟦s4⟧. ⟦s8⟧
+     *quod minus est* "what is lacking". ⟦s10⟧ *non tamen syllogizatum est quod ea quae sumpta sunt, sed desunt, propositiones* "yet it has not
+     been syllogized by the things which were taken, but propositions are lacking": *quod* is taken as the ablative of means (*quod ea* =
+     *per ea*); the plate (p343) is too worn to settle *du-|sunt* vs *de-|sunt*, and the second printing (p334) prints *desunt*, as the TEI.
+     ⟦s12⟧ *quam et syllogismus, necessarium est* "as the syllogism too is necessary" (second printing *quam est syllogismus*).
+     *protendere* "to put forward"; *vane* "idly"; *superfluus* "superfluous": **new**.
+120. **0016 ⟦p2⟧ ⟦s13⟧ (676B) *sed primum secundum est duas propositiones*:** printed *secundum* in both printings (p343; w2 p334). The sense
+     wants a verb of taking (cf. ⟦s3⟧ *tentare duas propositiones accipere*). Rendered as printed, "but first it is according to the two
+     propositions". A lost word, not a polarity; crux only.
+121. **0016–0017 new or confirmed terms:** *divisio* "division" (7784); *infirmus syllogismus* "a weak syllogism"; 674D *cujus terminum
+     oportet sumere* "whose term one must take": *terminus* here means the definition, but §0's "term" is kept (one Latin word, one English). *Aristomenes, Micalus* as printed; *intelligibilis* "intelligible"; *corruptibilis*
+     "corruptible". *fallacia* "fallacy" (7772). *in eo quod pene* "in that which is *almost*" (crux 46, *pene* "almost"). *habitudo*
+     "habitude" (7781), kept apart from *habitus* "habit" (§0). *susceptibilis* "receptive"; *locutio* "expression"; *sanum / aeger*
+     "healthy / sick". *immediatus* "immediate"; *duo recti* "two right [angles]"; *aequicrurus* "equal-legged" (crux 105). *hoc aliquid* "a this
+     something". *sophia* italic (Greek in Latin letters; the plate sets it roman in an italic-free run, and §0's convention is kept).
+     *qualis / quale* "of some kind" / "the of-some-kind"; *secundum rectum* "according to the direct". *occasio* "occasion"; *tempus
+     opportunum* "opportune time"; *conferens* "advantageous". *casus* "case" (crux 105); *declinatio* "declension"; *praedicamenta*
+     "predicaments" (crux 105). *reduplicatum / reduplicatio* "what is reduplicated / reduplication"; *disciplinatum* "disciplined thing"
+     (7772/7773); *hircocervus* "goat-stag"; *opinabilis* "opinable"; *salubre* "the healthful"; *ens; quid ens / ens quid* "being; some
+     being / being something". *quoniam* in the reduplicative formula (*disciplina quoniam bonum*) "insofar as [it is] good": "that" would not
+     construe in English, and the formula is glossed by ⟦s6⟧'s *in eo quod bonum* "in that it is good".
+122. **Printing differences, first printing construes, nothing changes:** 672D second printing omits *inerit, sed nulli inerat. Rursum quoniam
+     alicui e* (an eye-skip from *alicui e in-* to *alicui e inest a*); 674B *astrologica disciplinae*; 676B *ut duximus* (*diximus*), *quam
+     est syllogismus* (*quam et*); 679A *nominis causam* (*casum*). Listed in `7774-PENDING-TEI-PATCHES.md` (stint 6).
+123. **Sentence stamps the TEI does not set:** 0016 ⟦p4⟧ ⟦s2⟧ runs on past *neque syllogismus.* into *[0677A] Sit enim …*, and 0017 ⟦p2⟧
+     ⟦s12⟧ past *non dicuntur.* into *[0678D] Eodem autem modo …*. The English keeps each inside the one stamp (as stint 2's crux 29).
+     The plate sets no paragraph break at either (p343, p344). 679D: the plate ends the chapter on *terminos,* (comma); the TEI's point is
+     not changed.
+124. **Negatives apposed or deliberate, every one kept, no `[cj:]`:** 0016 ⟦p1⟧ ⟦s2⟧ *neque quoniam … neque quoniam*; ⟦s12⟧ *neque destruere …
+     neque … neque … neque*; ⟦s14⟧ *neque ad omnem … neque in quibus*; ⟦p4⟧ ⟦s2⟧ *non fit autem neque necessarium quidquam, neque
+     syllogismus* ("there comes about neither anything necessary nor a syllogism"). 0017 ⟦p1⟧ ⟦s3⟧ *non enim verum est dicere quoniam non
+     contingit* (the two negatives are the point: the premise denied is the negative one). ⟦p2⟧ ⟦s8⟧–⟦s9⟧ *non est … neque … neque* (both
+     sentences printed, the second a near-repeat of the first, as on both printings). ⟦s12⟧ *Praedicatur autem nullum de nullo* "but none is
+     predicated of none" (no term of the triple is said of another: the point of the example, not a doubled negative).
+
+### Polarity read (0015–0017)
+
+Every *non / nec / neque / nullus / nihil* is carried. One `[cj:]`: 674B *cujus quidem non est demonstratio*, an added *non* set against the
+sentence's own *cujus autem non nata est demonstratio*; it emends nothing and flips only the English reading. No doubled negative of the §1
+class falls in these columns. The deliberate double negative of 677C (*non … verum … quoniam non contingit*) and the formula *nullum de
+nullo* (678C) keep both negatives without a marker. 0017 ⟦s8⟧ *contingebant et sibi invicem* is read as printed: it restates the
+third-figure rule that produces the false conclusion the chapter is diagnosing, not the contraries' incompatibility of ⟦s7⟧. Two word sites
+(673B *manifestus*, 676B *secundum*) are cruces only. No sense was flipped silently.

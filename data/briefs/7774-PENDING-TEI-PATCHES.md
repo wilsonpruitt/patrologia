@@ -97,3 +97,26 @@ Suggested patches (for `data/tei-patches/7774.json` at the next re-chunk; each `
 Printing differences where the TEI follows the first printing and construes (nothing changes; recorded in `cruces.md` crux 108): 667C
 second `itaque` (first `est itaque`), `c ad p` (`c ad d`), `fit conclusio` (`fiat`); 667D `o esse` (`e esse`); 670D no point after
 `sequentia`; 671A `c, autem omni a`; 671B omits `id` before `vero quod est g e`.
+
+## Stint 6 (C8f, chunks 0015–0017, cols 672D–679D), read at the plate 2026-12-04
+
+Second printing calibrated at the corners for this range: w2 p332 = 671/672, p333 = (673, clipped)/674, p334 = 675/676 by content (the
+corner numbers are cut off above the running head on this leaf), p335 = (677, clipped)/678, p336 = 679/680 (page = (col − 7)/2 holds).
+
+| idno | col | chunk / sentence | TEI reads | plate reads | pages |
+|---|---|---|---|---|---|
+| 7774 | 0677B | 0017 / p1 s1 | `nulli enim aegritudini sapitas inest;` (TEI line 2531) | first printing `sa?itas`, the third sort broken in the 1-bit scan (the same page renders *nulli* as `pulli`; read at 300 and 600 dpi); second printing `sanitas` clean. *sapitas* is no word; *sanitas* is the term *a* of the same sentence | p344 (300, 600 dpi); w2 p335 |
+| 7774 | 0678A | 0017 / p2 s1 | `aliquot es autem et falli accidet` (TEI line 2569) | first printing `aliquot:es` (one word, the *i* worn to a speck); second printing `aliquoties` clean. One word | p344 (300 dpi); w2 p335 |
+
+Suggested patches (for `data/tei-patches/7774.json` at the next re-chunk; each `find` confirmed unique in `sources/pl/tei/7774.xml`):
+- `col` = `0677B`, `find` = `aegritudini sapitas inest`, `replace` = `aegritudini sanitas inest`, `why` = "Our scan p344 col 677B prints
+  `sa?itas` with a broken third sort; the second printing p335 prints `sanitas` clean. *sapitas* is a digitization fault; the English
+  renders *sanitas* (\"health\")."
+- `col` = `0678A`, `find` = `aliquot es autem`, `replace` = `aliquoties autem`, `why` = "One word: our scan p344 col 678A `aliquot:es`
+  (worn *i*), the second printing p335 `aliquoties` clean. The TEI's space splits the word; digitization fault."
+
+Printing differences where the TEI follows the first printing and construes (nothing changes; recorded in `cruces.md` crux 122): 672D
+second printing omits `inerit, sed nulli inerat. Rursum quoniam alicui e` (an eye-skip from `alicui e in-` to `alicui e inest a`); 674B
+`astrologica disciplinae` (first `astrologicae`); 676B `ut duximus` (first `ut diximus`), `quam est syllogismus` (first `quam et
+syllogismus`); 679A `nominis causam` (first `nominis casum`). One where the first printing is worn and the TEI follows the second: 676A
+first `du-|sunt` (the vowel not settled in the 1-bit scan), second `desunt` clean, TEI `desunt`; nothing changes.
