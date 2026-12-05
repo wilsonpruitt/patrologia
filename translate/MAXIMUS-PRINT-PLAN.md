@@ -173,7 +173,7 @@ only after its own check (`MAXIMUS-ENGLISH-STATUS.md` grades that row "medium").
 1. ✅ English only in print, pointing to migne.app (Wilson 2026-12-05). Declerck's Greek is never printed or transcribed ("a bridge too far"); translating from it is "open and fair use".
 2. Four volumes as in §3, or two? (recommended: four)
 3. Documents volume C in or out? (recommended: in, as an appendix to IV)
-4. ✅ Rights: option 2 (ruled 2026-12-05, §4). New call it opens: **4a.** in print, is the whole *Quaestiones et dubia* set from Declerck's text and order, with our 79 revised against it (recommended), or Migne's 79 as they stand plus the other ≈160 from Declerck?
+4. ✅ Rights: option 2 (ruled 2026-12-05, §4). ✅ **4a ruled (Wilson 2026-12-05): our 79 are NOT revised against Declerck: "the mission of migne.app is to print migne."** Volume II prints Migne's 79 as they stand (our migne.app English), then the questions Migne lacks, translated from Declerck, as their own section, each headed with his number. Whether that section also gets a migne.app page is a later call (it is not Migne).
 5. Go for Step 0 (Sonnet, ≈0.3–0.5M)?
 6. Print licence: conventional copyright or CC BY-NC?
 

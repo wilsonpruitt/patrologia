@@ -16,7 +16,7 @@ Stated burn: ≈4–6M (≈12–16K Greek words new, at the measured Maximus rat
 - Tags: each English unit = his question number; each paragraph tagged with his page.line (e.g. `[D46.10]`), the role a
   PG column plays elsewhere.
 - Glossary + card inherited from `../maximus-quaestiones-dubia/{GLOSSARY,CARD}.md` and its SWEEP rulings.
-- Open (Wilson, plan §7 4a): our existing 79 revised against Declerck, or kept as Migne's? Not decided; this run
-  translates only the units Migne LACKS.
+- ✅ Wilson 2026-12-05: Migne's 79 are NOT revised ("the mission of migne.app is to print migne"). This run translates
+  ONLY the units Migne lacks; in print they follow Migne's 79 as their own section, under Declerck's numbers.
 
 ## Step 0 — map (Sonnet): DECLERCK-MAP.tsv, his 239 units → PG column or "not in Migne"
