@@ -3,7 +3,10 @@
 ## ▶ 2026-12-04 (later) — TIER C8–C10 OPENED: Wilson "C8-10" (Opus, ≈12.5M). C11–C14 NOT approved.
 - Brief `data/briefs/BOETHIUS-TIER-C8-C10-BRIEF.md` (51740455). Idnos: C8 = 7774 (pp. 325–361, (col+11)/2), C9 = 7777 (pp. 39–82,
   (col+7)/2), C10 = 7775 (pp. 460–≈511; (col+11)/2 through 962, (col+15)/2 by 1003: stint 1 finds the shift).
-- Stint 1 of all three RUNNING (3 at once). ≈10/11/12 stints each, then blind read per work.
+- ✅ Stint 1 done ×3 (9c24ad6c, 89849ba8, dd78000a; ≈205K/164K/249K): coverage full for all three (7774: 1 asterisk note;
+  7777, 7775: checked zero). C8 36 chunks, C9 33 (figs f01 tree, f02), C10 39 (our scan LACKS cols 983–990 → read on w3).
+  Stint 2 RUNNING ×3: C8 0003–0005, C9 0002–0004, C10 0003–0005. Plate-reads letters: next = c.
+- Rulings: *colligere* "to collect" (7772 live uses "to infer": ⬜ Wilson, tier inconsistency); 7775 913B [cj: bovis] stands.
 - ⚠ three stint-1s back up/restore coverage.json around chunk-work concurrently: check `git diff data/plate-notes/coverage.json` after.
 
 ## ▶ 2026-12-04 (latest) — TIER C1–C7 LIVE on migne.app (deploy dpl_AxqsWYeXT8u9YZehLFD4ivP8dT9p), englishState ours, pushed 02d7eecb. Next: C8–C14 need "which model, and go".
