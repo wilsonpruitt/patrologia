@@ -1,0 +1,90 @@
+{
+  "generated": "scripts/index-work.mjs",
+  "workIdno": 2784,
+  "textIdno": 7777,
+  "title": "Commentaria in Porphyrium",
+  "authors": [
+    "Boetius"
+  ],
+  "authorsDisplay": [
+    "Boethius"
+  ],
+  "series": "pl",
+  "volume": 64,
+  "colFirst": "71a",
+  "colLast": "158d",
+  "counts": {
+    "scripture": 0,
+    "fontes": 0,
+    "heads": 10,
+    "headnotes": 0,
+    "unparsed": 0
+  },
+  "scripture": [],
+  "fontes": [],
+  "heads": [
+    {
+      "la": "LIBER PRIMUS.",
+      "column": "71a",
+      "chunk": 0,
+      "en": "BOOK ONE."
+    },
+    {
+      "la": "LIBER SECUNDUS.",
+      "column": "86d",
+      "chunk": 5,
+      "en": "BOOK TWO."
+    },
+    {
+      "la": "DE GENERE.",
+      "column": "87b",
+      "chunk": 6,
+      "en": "ON GENUS."
+    },
+    {
+      "la": "LIBER TERTIUS.",
+      "column": "98d",
+      "chunk": 10,
+      "en": "BOOK THREE."
+    },
+    {
+      "la": "DE SPECIE.",
+      "column": "99b",
+      "chunk": 11,
+      "en": "ON SPECIES."
+    },
+    {
+      "la": "LIBER QUARTUS.",
+      "column": "116b",
+      "chunk": 16,
+      "en": "BOOK FOUR."
+    },
+    {
+      "la": "DE DIFFERENTIA.",
+      "column": "115c",
+      "chunk": 17,
+      "en": "ON DIFFERENCE."
+    },
+    {
+      "la": "DE PROPRIO.",
+      "column": "130c",
+      "chunk": 22,
+      "en": "ON PROPERTY."
+    },
+    {
+      "la": "DE ACCIDENTI.",
+      "column": "132c",
+      "chunk": 23,
+      "en": "ON ACCIDENT."
+    },
+    {
+      "la": "LIBER QUINTUS.",
+      "column": "134b",
+      "chunk": 24,
+      "en": "BOOK FIVE."
+    }
+  ],
+  "headnotes": [],
+  "unparsed": [],
+  "proseNotes": []
+}
