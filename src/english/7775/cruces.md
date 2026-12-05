@@ -610,3 +610,120 @@ p468, every word agreeing with the TEI.
 counted sentence by sentence against the English (script count, then by eye on the four mismatches: *non ens* → "non-being",
 *neutrum neutrius* → "neither … the other" twice, *nisi* → "except"); none dropped, none added. Of the three `[cj:]`, cruces 1 and 2
 are polarity-bearing (privative *in-* lost to a word division), crux 3 not; none swallows a printed negative.
+
+## Stint 6 (chunks 0017–0019)
+
+C10 stint 6 (Opus, 2026-12-04). Chunks **0017–0019** (cols 949B–955A, 2,470 Latin words: Lib. IV capp. V–VI, Lib. V cap. I)
+translated and collated word by word at the plate: our scan pp. 480 (col. 949 from CAPUT V, col. 950), 481, 482, 483 (col. 955 down
+to *per haec considerandum.* above CAPUT II), corners read first on each (949/950, 951/952, 953/954, 955/956; p480's left and p483's
+right corner inked but legible). Second printing calibrated at the corners: **w2 p468 = 949/950, p469 = 951/952, p470 = 953/954,
+p471 = 955/956**, no missing leaf; its line breaks differ from ours on p468–p469 (a different setting). w2 consulted at 949B, 949C,
+949D, 950D, 952B, 953A, 954A, 954C and 955A. Book V opens in the LEFT column of p482 under a full-width rule at 953B, Book IV's last
+lines standing in the right column (954A–B) above it; Book V continues in the right column under the rule from *quod secundum omne
+tempus* (954B), and the gutter letters C and D below the rule serve both columns. The plate's paragraph breaks at 950B (*Videndum
+autem*) and 952B (*Nam accidet*) are in the TEI (stint 1's list). Foot of every page: no notes (stint 1's checked zero confirmed). No
+Greek, no figures.
+
+**Apparatus fired in 0017–0019: 0 `[sic:]` · 0 `[var:]` · 0 `[d:]` · 0 `[cj:]` · 0 `[ed:]` · 0 `[nt:]`.** No TEI fault: the TEI agrees
+with our plate word for word over the whole range. No pending patch filed (a "None" entry is appended to the pending file).
+
+**Glossary additions (§0 kept):** *habitus; actus* "habit; act" (stint 5); *continentia; continens; continere; continentivus*
+"continence; the continent man; to be continent; continentive" (*continere* in its moral sense here, 949C; the -ive kept, §0);
+*mansuetudo; mansuetus* "gentleness; gentle" (also 953C *animal mansuetum natura* "an animal gentle by nature", one word through
+both books); *fortis; fortitudo* "brave; courage"; *perturbatio; perturbari; duci* "perturbation; to be perturbed; to be led";
+*tristitia; contristari* "sadness; to be saddened" (stint 3); *fides; fidere; credere* "assurance; to be assured; to believe" (§0
+*fides*); *fidem facere* "to make assurance"; *verecundia; timor* "shame; fear"; *rationale; irascibile; concupiscibile* "the
+rational; the irascible; the concupiscible" (stint 3); *voluntas; amicitia* "will; friendship"; *vituperandus; vituperabilis*
+"to be blamed; blameworthy"; *potestas* "power" (as 0010/0012; *potentia* "power" as 0016: the Latin alternates them at 949B–950C and
+the English, following the earlier stints, does not keep them apart); *potens* "able" (*in potestate aut potente* "in power or in the
+able"; *Potentes … esse prava agere* "able to do depraved things"); *impotens* "unable"; *sophista; calumniator; fur; fraudulentus*
+"sophist; slanderer; thief; fraudulent man"; *stupor; stupefacere; admiratio* "stupor; to stupefy; wonder" (§0 *admirabilis*);
+*superabundantia; superabundans* "superabundance; superabundant" (stint 3); *vehementia; vehemens* "vehemence; vehement";
+*inanimata* "inanimate things"; *passio; passum* "affection; what has been affected" (7772/7773 *passio* "affection"); *immortalitas;
+vita sempiterna* "immortality; everlasting life"; *spiritus* "wind" (crux 9); *aer* "air"; *lutum; nix; coagulatus* "mud; snow;
+congealed"; *humido temperatus* "blended with moisture" (stint 5 *temperamentum* "blending"); *putrefactus; putrescere* "putrefied;
+to putrefy"; *unda* "wave"; *verificari* "to be verified"; *ens; unum; non ens* "being; one; non-being" (stint 5); *univocus; univoce*
+"univocal; univocally" (§0); *melior; pejor; deterior* "better; worse; inferior" (*pejor* and *deterior* kept apart); *agitatio;
+agitatus; agitativus; stativus; statio* "agitation; agitated; agitative; stative; standing" (stint 5 *agitatum*); *suscipere magis*
+"to receive more" (§0 *susceptivus* "receptive"); *parvipendentia; parvipendi* "slighting; to be slighted"; *comparatio; comparare*
+"comparison; to compare"; *elementa* "elements" (stint 5); *qualitas* "quality"; *musicus; musica; sciens* "musical; music; knowing";
+*ambulans; ambulare; ambulatio* "one walking; to walk; walking" (stint 5), kept apart from *gressibilis* "walking" (stint 1) by
+construction, never in one clause; *tranquillitas; quies; divisibilis* "tranquillity; rest; divisible"; *obsequendum* "one must go
+along with it"; *quod fit* "what comes to be"; *transeundum* "one must pass on"; *per se* "through itself" (as 0000, 0006, 0009);
+*ad aliud; ad alterum* "relative to another; relative to the other"; *imperare; parere; principare* "to command; to obey; to rule";
+*statutum* "fixed thing"; *relinqui* "to be left behind"; *ut multum et in plurimis* "commonly and in the most" (crux 17);
+*flagitiosus* "wicked"; *logicus* "logical"; *observare* "to observe"; *crebrae* "frequent"; *ut pote cui* "inasmuch as it is that to
+which"; *gymnasium; forum* "gymnasium; forum".
+
+### Stint 6 cruces
+
+1. **0018 ⟦p2⟧ ⟦s13⟧ (953A) *Amplius*: worn type on our copy, no marker, no patch.** Our scan p482 (left col., first line; 300 +
+   600 dpi) prints the word with broken sorts, reading *Ampınıs*; the second printing w2 p470 prints ***Amplius*** clean, and the TEI
+   has *Amplius*. Not a printing difference in the words (a worn sort), and the TEI already carries the construing reading. "Further".
+2. **0017 ⟦p2⟧ ⟦s9⟧ (950D) *sed differentia · videtur enim stupor*:** our scan p480 (right col.; 600 dpi) sets a raised mark after
+   *differentia*, above the baseline and not shaped as a point; w2 p468 (*sed differentia videturenim*) and the TEI print nothing. The
+   *enim* opens a new clause either way; the English carries it with a comma ("but a difference, for stupor seems …"), no point
+   supplied. No patch.
+3. **0017 ⟦p1⟧ ⟦s9⟧ (949D) *in aliquo*:** our p480 (left col., near the foot) shows the *a* worn or clipped (*; liquo*); w2 p468
+   prints *aliquo* clean, as the TEI. "in some one thing".
+4. **Two printings (949B–955A).** Different settings (line breaks differ on p468–469). Where the words differ, ours construes and the
+   TEI follows ours, so nothing changes (E11 applies only where ours fails): 949B ours *qui … ordinant* / w2 *qui … ordinat* (with
+   *Peccant*, the plural construes); 949C ours *genus ponunt : ut tristitiam irae* / w2 without *ut*. Second-printing-only misprints:
+   *constristatur* (949C), *agitionem* for *agitationem* (952B), *qui* for *quies* (954A), *Proprium* for *Propriorum* (954C).
+5. **0017 ⟦p1⟧ ⟦s4⟧ (949B–C) *verum continere non hoc est, hunc quidem fortem, illum autem mansuetum esse, sed omnino perturbari ab
+   hujusmodi nihil*:** both printings. Rendered "but to be continent is not this, that this one is brave and that one gentle, but
+   to be perturbed by things of this kind not at all"; the Latin's turn (the brave and gentle man is the one *not* perturbed,
+   the continent man the one perturbed but not led) is left as printed. *talis potentia sequitur utrumque* "such a power follows both".
+   No marker.
+6. **0017 ⟦p2⟧ ⟦s3⟧ (950C) *nam pravorum potestates eligendae*:** both printings, no *et* ("even of the depraved"). It construes as
+   printed, "for the powers of the depraved are to be chosen", and the reason clause (God and the worthy man have them) carries the
+   argument. No marker.
+7. **0017 ⟦p2⟧ ⟦s13⟧ (951A) *Similiter autem et stupor quidem et superabundans*:** both printings. No verb; parallel to ⟦s12⟧ *est enim
+   quaedam fides vehemens*, but no word fails in its slot, so nothing is supplied: "And likewise also stupor indeed, and
+   superabundant". No marker.
+8. **0017 ⟦p2⟧ ⟦s17⟧ (951B) *est etenim et non moto aere spiritus, siquidem idem aer permanet, qui quidem erat spiritus*:** both
+   printings. Read as the consequence that refutes the definition (if wind were the air, there would be wind with the air unmoved,
+   since the same air remains): rendered as printed, "for there is wind even when the air is not moved, since indeed the same air
+   remains which was wind". No marker.
+9. **0017 ⟦p2⟧ ⟦s17⟧–⟦s19⟧ (951B–C) *spiritus*:** the chapter defines it as *aer motus*; rendered "wind", the Latin's sense of a moving
+   breath of air ("spirit" would mislead). One word through the passage.
+10. **0017 ⟦p2⟧ ⟦s21⟧ (951C) *(sicut Empedocles dicit: In ligno putruit unda)*:** the plate sets the line after a colon, capital *In*,
+    no quotation marks; rendered so, "(as Empedocles says: In the wood the wave putrefied)". *putruit* "putrefied" keeps the link to
+    *putrefacta*.
+11. **0017 ⟦p1⟧ ⟦s2⟧, ⟦s18⟧; ⟦p2⟧ ⟦s9⟧, ⟦s17⟧:** the examples are verbless pairs of accusatives (*Ut si sensum, motum per corpus*; *ut
+    animal, corpus animatum*; *ut stuporem superabundantiam admirationis*; *ut spiritum aerem motum*); rendered in the Latin's
+    apposition ("As, if sense, motion through the body"), *posuit* not repeated. ⟦p1⟧ ⟦s17⟧ *ut si animal quod sensibile vel visibile
+    dicitur* (no *id/hoc*): "as, if animal is said to be what is sensible or visible" (stint 5 crux 13).
+12. **0018 ⟦p1⟧ ⟦s8⟧ (951D) *De nullo enim genus quam de speciebus praedicatur*:** *quam* with no comparative printed; "For the genus is
+    predicated of nothing other than of the species", the "other" being the English of *quam* after a negative. As printed.
+13. **0018 ⟦p1⟧ ⟦s11⟧ (952A) *de subjecta enim specie solum genus dicitur*:** both printings. As printed, "for the genus is said only of
+    the subject species" (against being *in* it, as the white is in the snow). No marker.
+14. **0018 ⟦p2⟧ ⟦s7⟧ (952C) *ut de ira, tristitia, et opinio parvipendentiae, in eo quod quid est praedicari videntur*:** the
+    nominatives are the subjects of *videntur*, *de ira* "of anger": "as, of anger, sadness and the opinion of slighting seem to be
+    predicated in what it is". The indirect question *quodnam eorum genus* takes no question mark (none printed).
+15. **0018 ⟦p2⟧ ⟦s2⟧ (952B) *ut animam ipsum quod est agitationem, aut agitatum*; ⟦s22⟧ (954A) *Ut si scientiam ipsum quod est fidem*:**
+    the stint 5 convention for *X ipsum/idipsum quod est Y*, subject-first: "the soul, the very thing that agitation is"; "knowledge,
+    the very thing that assurance is". The argument confirms the direction both times (the genus put forward is *agitatio*, *fides*).
+16. **0018 ⟦p2⟧ ⟦s16⟧ (953A) *Si autem in assignato species est*; ⟦s24⟧ (954A) *Ut tranquillitatem quies, et numerum divisibile*:** both
+    printings (w2 p470 *qui* for *quies*, crux 4). Elliptical as printed; rendered "But if the species is in the assigned" and "As rest
+    tranquillity, and the divisible number", the *sequitur* of ⟦s23⟧ understood, not supplied.
+17. **0019 ⟦p2⟧ ⟦s10⟧, ⟦s12⟧ (954C) *ut multum et in plurimis*:** "commonly and in the most", kept apart from stint 3's *ut in pluribus*
+    "for the most part".
+18. **0019 ⟦p2⟧ ⟦s7⟧ (953D) *et quod esse quadrupes natus est*:** both printings. "and that he is naturally apt to be four-footed" (*natus
+    est* as 953C *imperare nata* "naturally apt to command"). As printed.
+19. **0019 ⟦p2⟧ ⟦s9⟧ (953D) *ut virtutis ad disciplinam*:** "as of virtue relative to discipline" (§0 *disciplina*), the next clause
+    *illa quidem in pluribus, haec in rationali solo* "the former … in more things, the latter in the rational alone" as printed.
+20. **0019 ⟦p1⟧ ⟦s1⟧ [0953B]:** the empty stamped paragraph carrying Book V's back-step anchor is mirrored as in 0013.
+21. **0018 ⟦p1⟧ ⟦s1⟧ (951C–D), ⟦s14⟧ (952A–B); 0019 ⟦p2⟧ ⟦s16⟧ (954D–955A):** the column anchors are kept inside their sentences, with
+    the English word order bent to keep them near their Latin words (*nullius [0951D] est genus* "of nothing [0951D] the genus"; *in
+    pejori genere [0952B] ponit*; *tempus, [0955A] consideramus*).
+22. **Doubled negatives, literal (tier ruling), none flips the English:** 0018 ⟦p2⟧ ⟦s10⟧ *nihil enim prohibet utrorumque suscipientium
+    non esse alterum alterius genus* "nothing prevents … the one not being the genus of the other"; 0017 ⟦p2⟧ ⟦s8⟧ *neque … impotens …
+    neque … at non eligens* "neither he who chooses but is unable, nor he who is able but not choosing"; 0019 ⟦p2⟧ ⟦s15⟧ *sive non
+    inest, sive non infuerit, sive non inerit, non erit proprium* "whether it does not belong, or will not have belonged, or will not
+    belong, it will not be a property".
+
+**Polarity read, own (0017–0019):** every *non / nec / neque / nisi / nullus (all cases) / nihil / nemo / neutrum / neutrius / nunquam /
+impotens* counted sentence by sentence against the English (script count, then by eye on the two mismatches: *perturbatione vacans*
+"free of perturbation", which is no negative, and *neutrum neutrius* "neither … the other"); none dropped, none added. No marker
+fired, so none can have swallowed a negative.

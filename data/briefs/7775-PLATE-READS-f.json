@@ -1,0 +1,51 @@
+{
+ "_note": "Stint-scoped plate-read record, C10 stint 6 for 7775, 2026-12-04. MERGE INTO data/plate-reads.json under works.7775 (stints 1-5 wrote -a to -e). Corners read FIRST on every page. Cols 949B-955A collated word by word against chunks 0017-0019 (depth 'full'). Second printing calibrated at the corners (w2 p468 = 949/950, p469 = 951/952, p470 = 953/954, p471 = 955/956) and consulted at 949B, 949C, 949D, 950D, 952B, 953A, 954A, 954C, 955A. RESULT: no marker fired; no TEI fault (the TEI agrees with our plate word for word over the range); no E11 patch (where the printings differ ours construes and the TEI follows it); foot notes checked zero on all four pages; no Greek; no figures.",
+ "7775": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 11)/2 here (p480 = 949/950, p481 = 951/952, p482 = 953/954, p483 = 955/956, corners read)",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing): p468 = 949/950, p469 = 951/952, p470 = 953/954, p471 = 955/956 (corners read); consulted at 949B, 949C, 949D, 950D, 952B, 953A, 954A, 954C, 955A",
+  "reads": [
+   {
+    "page": "p480",
+    "from": "0949B",
+    "to": "0950D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "949 / 950 (left corner inked)",
+    "found": "From CAPUT V (left col., under 'de ipsa ratio.') to the foot of both columns collated word by word against chunk 0017 (949B-950D). TEI agrees with the plate word for word. 949D 'in aliquo' first letter worn/clipped on ours ('; liquo'), clean on w2 p468. 950B paragraph break 'Videndum autem' on the plate and in the TEI. 950D 'sed differentia · videtur enim': a raised mark after 'differentia', not a baseline point (600 dpi); w2 p468 and the TEI print none -> crux, no patch. Two printings: ours 'ordinant' / w2 'ordinat' (949B), ours 'genus ponunt : ut tristitiam' / w2 without 'ut' (949C): ours construes, TEI follows ours, crux only. No marker. notes none (foot clean)."
+   },
+   {
+    "page": "p481",
+    "from": "0951A",
+    "to": "0952D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "951 / 952",
+    "found": "Both columns collated word by word against chunks 0017 (951A-951C) and 0018 (951D-952D). CAPUT VI head 'De genere loci alii.' as the TEI. 952B paragraph break 'Nam accidet' on the plate and in the TEI. TEI agrees word for word. w2 p469 consulted at 952B: w2-only misprint 'agitionem' (ours 'agitationem', clean). No marker. notes none."
+   },
+   {
+    "page": "p482",
+    "from": "0953A",
+    "to": "0954D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "953 / 954",
+    "found": "Lib. IV's end (953A-953B left col., 954A-954B right col.) collated against chunk 0018; LIBER QUINTUS under a full-width rule, CAPUT PRIMUM 'De modis proprii.' in the left col. (953B-953D) and the right col. under the rule (954B-954D) collated against chunk 0019. 953A 'Amplius' printed with worn type on ours (600 dpi reads 'Ampınıs'), clean 'Amplius' on w2 p470 and in the TEI -> crux, no patch. Gutter C and D under the rule serve both columns. TEI agrees otherwise word for word. w2-only misprints: 'qui' for 'quies' (954A), 'Proprium' for 'Propriorum' (954C). No marker. notes none."
+   },
+   {
+    "page": "p483",
+    "from": "0955A",
+    "to": "0955A",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "955 / 956 (right corner inked, legible at 2x)",
+    "found": "Left column from the head to 'per haec considerandum.' above CAPUT II collated word by word against chunk 0019; TEI agrees. CAPUT II onward (chunk 0020, stint 7) read only for the boundary, not collated. notes none."
+   }
+  ]
+ }
+}

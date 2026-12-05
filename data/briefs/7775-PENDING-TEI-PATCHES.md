@@ -72,3 +72,11 @@ on one line, confirmed with `grep -c -F`):
 - `col` = `0946D`, `find` = `tripliciter, primum quidem sit`, `replace` = `tripliciter, primum quidem si`, `why` = "digitization fault:
   pl064.pdf p478 col. 946D (600 dpi) and w2 p466 both print 'primum quidem si contrarium speciei sit in dicto genere'; the TEI has
   'sit' for 'si'."
+
+## Stint 6 (C10, chunks 0017–0019, cols 949B–955A), read at the plate 2026-12-04
+
+**None.** The TEI agrees with our scan (`raw/scans/pl064/pl064.pdf` pp. 480–483) word for word over 949B–955A. Where the second
+printing (`raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf` pp. 468–471) differs (949B *ordinat*, 949C no *ut*, 952B *agitionem*,
+954A *qui*, 954C *Proprium*), our scan's reading construes and the TEI follows it: no E11 patch. Our worn *Amplius* at 953A is
+already *Amplius* in the TEI (w2 p470 clean). The raised mark after *differentia* at 950D is not a printed point on either printing:
+no punctuation patch. Cruces 1–4 of stint 6 in `src/english/7775/cruces.md`.
