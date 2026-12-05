@@ -80,3 +80,26 @@ printing (`raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf` pp. 468–471) diff
 954A *qui*, 954C *Proprium*), our scan's reading construes and the TEI follows it: no E11 patch. Our worn *Amplius* at 953A is
 already *Amplius* in the TEI (w2 p470 clean). The raised mark after *differentia* at 950D is not a printed point on either printing:
 no punctuation patch. Cruces 1–4 of stint 6 in `src/english/7775/cruces.md`.
+
+## Stint 7 (C10, chunks 0020–0022, cols 955B–963B), read at the plate 2026-12-04
+
+One digitization fault (both printings agree against the TEI) and two E11 printing differences (our scan's reading is a non-word, the
+TEI copies it, and the construing reading is printed in the second printing). The English renders the construing printed reading in
+all three, with no marker. Our scan `raw/scans/pl064/pl064.pdf`; second printing `raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf`.
+
+| idno | col | chunk / sentence | TEI reads | our scan (first printing) | second printing | kind |
+|---|---|---|---|---|---|---|
+| 7775 | 0955D | 0020 / p1 s13 | `vei etiam tota oratio` | `vei` (p483 left col., 300 + 600 dpi: the last letter is x-height with a dot; the third copy `raw/scans/pl064-w3/pl64-w3.pdf` p484 shows the same impression) | `vel` (w2 p471 left col., clean) | **E11** (PL 64): patch TOWARD the second printing; no marker |
+| 7775 | 0956C | 0020 / p1 s24 | `rugari videntur` | `nugari` (p483 right col., 600 dpi: inked but an n, beside the gutter C) | `nugari` (w2 p471, clean) | letter changed by the digitization (non-word) |
+| 7775 | 0961B | 0021 / p1 s33 | `stare a se, quatetenus` | `quate-` \| `tenus` at a line break (p486 left col., beside the gutter B): the syllable *te* set twice | `quate-` \| `nus` (w2 p474, clean) | **E11** (PL 64): our printing's line-break dittography, which the TEI joins; patch TOWARD the second printing; no marker |
+
+Suggested patches (for `data/tei-patches/7775.json` at the next re-chunk; each `find` string occurs once in `sources/pl/tei/7775.xml`,
+on one line, confirmed with `grep -c -F`):
+- `col` = `0955D`, `find` = `vei etiam tota oratio`, `replace` = `vel etiam tota oratio`, `why` = "E11 printing difference (PL 64):
+  raw/scans/pl064/pl064.pdf p483 col. 955D prints the non-word 'vei' (600 dpi) and the TEI follows it; the second printing
+  raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf p471 prints 'vel'. Patched toward the construing printing; no [sic:]."
+- `col` = `0956C`, `find` = `rugari videntur`, `replace` = `nugari videntur`, `why` = "digitization fault: pl064.pdf p483 col. 956C
+  (600 dpi) and w2 p471 both print 'praeter id nugari videntur'; the TEI has the non-word 'rugari'."
+- `col` = `0961B`, `find` = `stare a se, quatetenus`, `replace` = `stare a se, quatenus`, `why` = "E11 printing difference (PL 64):
+  pl064.pdf p486 col. 961B sets 'quate-|tenus' across a line break (the syllable doubled) and the TEI joins it to the non-word
+  'quatetenus'; the second printing w2 p474 sets 'quate-|nus'. Patched toward the construing printing; no [d:]/[sic:]."

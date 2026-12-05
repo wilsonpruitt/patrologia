@@ -1,0 +1,61 @@
+{
+ "_note": "Stint-scoped plate-read record, C10 stint 7 for 7775, 2026-12-04. MERGE INTO data/plate-reads.json under works.7775 (stints 1-6 wrote -a to -f). Corners read FIRST on every page. Cols 955B-963B collated word by word against chunks 0020-0022 (depth 'full'). p485 used for 959/960 (pp. 497-500 re-photograph the same leaves). Second printing calibrated at the corners (w2 p471 = 955/956, p472 = 957/958, p473 = 959/960, p474 = 961/962, p475 = 963/964) and consulted at 955D, 956A, 956C, 958B, 959D, 961A-B, 963A-B; third copy w3 p484 at 955D. RESULT: one [cj:] (958B non -> nunc, polarity-bearing); one TEI digitization fault (956C rugari, both printings nugari) and two E11 printing differences (955D ours vei / w2 vel; 961B ours quate-|tenus / w2 quate-|nus), all filed as pending TEI patches; foot notes checked zero on all five pages; no Greek; no figures.",
+ "7775": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 11)/2 here (p483 = 955/956, p484 = 957/958, p485 = 959/960, p486 = 961/962, p487 = 963/964, corners read)",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing): p471 = 955/956, p472 = 957/958, p473 = 959/960, p474 = 961/962, p475 = 963/964 (corners read); consulted at 955D, 956A, 956C, 958B, 959D, 961A-B, 963A-B",
+  "reads": [
+   {
+    "page": "p483",
+    "from": "0955B",
+    "to": "0956D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "955 / 956 (right corner inked, legible)",
+    "found": "Left col. from CAPUT II 'De locis proprii.' and right col. whole collated word by word against chunk 0020 (955B-956D). 955D 'vei etiam tota oratio': ours prints 'vei' (600 dpi; w3 p484 the same impression), w2 p471 'vel' -> E11, English 'or', pending patch toward w2. 956C 'praeter id nugari videntur': both printings 'nugari' (ours 600 dpi, inked), TEI 'rugari' -> digitization fault, pending patch. 955D ours 'sensum uti ;' / w2 'uti,' (TEI follows w2): punctuation press variant, not filed. 956A 'in dissidente' both printings. TEI otherwise agrees word for word. notes none (foot clean)."
+   },
+   {
+    "page": "p484",
+    "from": "0957A",
+    "to": "0958D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "957 / 958",
+    "found": "Both columns collated word by word against chunk 0020 (957A-958D). 958B 'non determinaverit quod non proprium assignat': both printings print the second 'non' (ours clean; w2 p472 clean) -> [cj: non; read nunc] on Latin-internal grounds (958B s52-s54 'quod nunc'), polarity-bearing. 957A 'tenuissimum ... subtilissimum' as the TEI (kept apart). TEI agrees word for word. notes none."
+   },
+   {
+    "page": "p485",
+    "from": "0959A",
+    "to": "0960D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "959 / 960 (pp. 497-500 re-photograph these leaves; p485 used)",
+    "found": "Left col. 959A-959B (end of chunk 0020), CAPUT III 'De proprio loci alii.', 959C-959D, and right col. 960A-960D collated word by word against chunks 0020-0021. 959D s8/s10 same two conditions in reversed order: so on both printings (w2 p473). 960C 'neque quod quid esse indicans' (no 'est') as the TEI. TEI agrees word for word. No marker. notes none."
+   },
+   {
+    "page": "p486",
+    "from": "0961A",
+    "to": "0962D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "961 / 962 (right corner worn, legible)",
+    "found": "Both columns collated word by word against chunks 0021 (961A-961B) and 0022 (961B-962D). 961B ours 'quate-|tenus' (syllable doubled at the line break; TEI 'quatetenus'), w2 p474 'quate-|nus' -> E11, English 'in so far as', pending patch toward w2. 961B paragraph break 'Quoniam autem idem' on the plate and in the TEI. 962D 'uni solt' worn (= soli, TEI soli). w2-only misprints 'stere' (961A), 'dtxit' (962A). TEI otherwise agrees word for word. notes none."
+   },
+   {
+    "page": "p487",
+    "from": "0963A",
+    "to": "0963B",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "963 / 964",
+    "found": "Left col. from the head to 'quomodo ponit proprium.' above CAPUT IV collated word by word against chunk 0022 (963A-963B), and read on w2 p475 as well: both agree with the TEI word for word (963A 'quando non, et nomen' comma on both). The ink blot at 963D is below our range (stint 8's). CAPUT IV onward (chunk 0023) read only for the boundary, not collated. notes none."
+   }
+  ]
+ }
+}
