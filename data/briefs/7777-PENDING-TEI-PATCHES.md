@@ -253,3 +253,39 @@ from `sources/pl/tei/7777.xml`, with the line breaks as in the TEI, and occurs e
  }
 ]
 ```
+
+## Stint 11 (C9k, 2026-12-04), chunks 0030–0032 (150D–158D, end of the work)
+
+Read at the plate on our scan `raw/scans/pl064/pl064.pdf` (PDF page = (column + 7)/2; corners read first on pp. 78–82) and on the
+second printing `raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf` (PDF page = (column + 9)/2; corners read on w2 pp. 80–83). Three
+patches, all E11 (our scan and the TEI share a reading that does not construe; the second printing prints the one that does). 156A:
+our scan (p81, 600 dpi) sets *ejus quod es* at the line end, as the TEI; w2 p82 prints *ejus quod est accidens*. 158C: our scan (p82,
+600 dpi) sets *in-|ter sionibus* (a broken *n*), and the TEI has the non-word *intersionibus*; w2 p83 prints *intensionibus*. 155C:
+our scan (p81) sets *Natura itaque species; ut proprium*, as the TEI, which cuts the sentence; w2 p82 sets no point (*Natura itaque
+species ut proprium semper subjectis adest*). The English (`src/english/7777/0031.md` p5 s6, p3 s9; `0032.md` p1 s7) ALREADY renders
+the construing reading, with no marker. Each find string is copied from `sources/pl/tei/7777.xml`, with the line breaks as in the TEI,
+and occurs exactly once there (checked in Python with `xml.count(find)` = 1 for each). No patch adds or removes a sentence-ending
+point, so a re-chunk shifts no `⟦p⟧`/`⟦s⟧`.
+
+```json
+[
+ {
+  "col": "0155C",
+  "find": "itaque species;\nut proprium",
+  "replace": "itaque species\nut proprium",
+  "why": "E11 (PL 64), punctuation: our scan p81, col. 155C, sets 'Natura itaque species; ut proprium semper subjectis adest', as the TEI, which leaves 'Natura itaque species' without a verb; the second printing w2 p82 sets no point ('species ut proprium'), which construes ('by nature species, as property, is always present to subjects'). Patched toward the printing that construes; no marker. Crux 7777 stint 11 no. 4."
+ },
+ {
+  "col": "0156A",
+  "find": "quod es\naccidens",
+  "replace": "quod est\naccidens",
+  "why": "E11 (PL 64): our scan p81, col. 156A, read at 600 dpi, sets 'et ejus quod es' at the line end (the t not printed), as the TEI; the second printing w2 p82 prints 'et ejus quod est accidens'. Patched toward the printing that construes; no marker. Crux 7777 stint 11 no. 1."
+ },
+ {
+  "col": "0158C",
+  "find": "atque intersionibus",
+  "replace": "atque intensionibus",
+  "why": "E11 (PL 64): our scan p82, col. 158C, read at 600 dpi, sets 'in-|ter sionibus' (a broken n), and the TEI has the non-word 'intersionibus'; the second printing w2 p83 prints 'intensionibus'. Patched toward the printing that construes; no marker. Crux 7777 stint 11 no. 2."
+ }
+]
+```

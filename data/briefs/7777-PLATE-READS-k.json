@@ -1,0 +1,61 @@
+{
+ "_note": "Stint-scoped plate-read record, C9k (stint 11, the last) for 7777, 2026-12-04. MERGE INTO data/plate-reads.json under works.7777. Corners read FIRST on every page (p78 = 149/150 with a blotted '149', p79 = 151/152, p80 = 153/154, p81 = 155/156, p82 = 157/158), all (col+7)/2. Cols 150D ('Expositis communitatibus', below 'nunquam perficeret mulum.') to 158D (the end of the work, 'ad praedicamenta servienti.') collated WORD BY WORD at 300 dpi (600 dpi at 152D, 156A, 158C) against src/latin/7777 chunks 0030-0032. Second printing corners read on w2 p80 = 151/152, p81 = 153/154, p82 = 155/156 (a heavily inked '155'), p83 = 157/158 (both numerals blotted; 157/158 by sequence and running head), all (col+9)/2; consulted at 151B-C, 152D, 153D, 154A-B, 155C-D, 156A-B, 158C. No foot notes of any layer on pp. 78-82; p82 ends with the work at 158D, nothing set below it.",
+ "7777": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 7)/2, corners read on p78-p82",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf, a DIFFERENT PRINTING; PDF page = (column + 9)/2, corners read on w2 p80-p83; consulted at 151B-C ('speciei' clean; w2 'rationabilitem', 'vera' for 'vero'), 152D ('similiter.' full stop / our scan 'similiter,'), 153D ('differentia quidem non contineantur' and 'species est, quae est homo' on both), 154A ('Illa quoque eorum differentia' without 'est'; 'donontur' for 'dicuntur'; 'differentia contrariae' on both), 154B ('distantis'), 155C ('species ut proprium' no point; 'proprium est quod et omni et semper' without 'uni'), 156A ('quod est accidens'; 'species et accidentis inseparabilis'; 'singuli individuis'), 158C ('intensionibus')",
+  "reads": [
+   {
+    "page": "p78",
+    "from": "0150D",
+    "to": "0150D",
+    "depth": "full for col. 150 below 'nunquam perficeret mulum.' (the lemma's end, stint 10's) to the foot of the column; the rest of the page was stint 10's",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "149 / 150 (the '149' blotted)",
+    "found": "150D collated word by word (0030 p1 s1 to s4 'Differentia enim su-'): agrees with the TEI. s2 'cur dicatur ... videatur.' printed with a full stop, no '?'. No notes."
+   },
+   {
+    "page": "p79",
+    "from": "0151A",
+    "to": "0152D",
+    "depth": "full (both columns)",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "151 / 152",
+    "found": "151A-152D collated word by word (0030 p1 s4 to p7 s3 'et de his individuis'): agree with the TEI. Broken sorts with a clean TEI: 151C 'specici' (w2 'speciei'), 152B 'quiaem' (quidem), 152D 'differeiitiae', 'communia' worn. 152D the lemma ends 'nigrum similiter,' with a comma on our scan (600 dpi); w2 p80 and the TEI have a full stop: both construe, nothing patched (crux). No notes."
+   },
+   {
+    "page": "p80",
+    "from": "0153A",
+    "to": "0154D",
+    "depth": "full (both columns)",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "153 / 154",
+    "found": "153A-154D collated word by word (0030 p7 s3 end to 0031 p2 s1 'proprium vero aliarum'): agree with the TEI. 153D 'species est, quae est homo' and 'differentia quidem non contineantur' printed as the TEI on both printings: cruces, no marker. 154A 'quod differentia contrariae permisceri ... non queunt' on both printings: crux, no marker. w2 p81 omits 'est' in 'Illa quoque eorum est differentia' (both construe; ours kept). No notes."
+   },
+   {
+    "page": "p81",
+    "from": "0155A",
+    "to": "0156D",
+    "depth": "full (both columns)",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "155 / 156",
+    "found": "155A-156D collated word by word (0031 p2 s1 'specierum esse impossibile' to p7 s5 'idem convenit'): agree with the TEI except 155C 'Natura itaque species; ut proprium' (our scan as the TEI; w2 p82 no point): E11, pending TEI patch (punctuation); and 156A 'ejus quod es | accidens' (600 dpi; our scan as the TEI; w2 p82 'est'): E11, pending TEI patch. w2 p82 omits 'uni' at 155D ('proprium est quod et omni et semper'): ours construes and is kept. No notes."
+   },
+   {
+    "page": "p82",
+    "from": "0157A",
+    "to": "0158D",
+    "depth": "full (both columns), to the end of the work at 158D",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "157 / 158",
+    "found": "157A-158D collated word by word (0031 p7 s5 'dicere' to 0032 p1 s10, the end): agree with the TEI except 158C 'in-|ter sionibus' (600 dpi, a broken n), TEI 'intersionibus', w2 p83 'intensionibus': E11, pending TEI patch. 157A-B heavily inked, every word legible. 158D 'Fortasse autem' set without an indent (stint 1's finding confirmed). The work ends at 158D 'ad praedicamenta servienti.'; nothing is set below it on the page. No notes."
+   }
+  ]
+ }
+}

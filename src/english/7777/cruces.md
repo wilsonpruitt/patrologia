@@ -1785,3 +1785,190 @@ No negation was dropped, added or moved. No marker was fired: no printed word in
 non-word (crux 2) is a printing difference under E11 and the one wrong word (crux 1) a digitization fault, both pending patches. The one
 doubled negative (*nec non*, crux 10) affirms and is rendered so; the English does not flip. No *hoc esse A quod B* sentence occurs (crux
 19). Every `?` in the English is on the plate (crux 14). **Cruces this stint: 21.**
+
+## Stint 11 (chunks 0030–0032)
+
+**Stint 11 (C9k, Opus, 2026-12-04), the last.** This stint translated chunks **0030–0032** (cols 150D–158D, 3,379 Latin words by the
+chunk counts: 0030 1,543, 0031 1,529, 0032 307), to the end of the work. It read §0–§4, the stint 1–10 cruces and the orchestrator's
+*habitudo* note first and keeps them. Corners were read first on every page: p78 = 149/150 (the blotted *149* stint 10 saw), p79 =
+151/152, p80 = 153/154, p81 = 155/156, p82 = 157/158 (all (col + 7)/2). Second printing corners: w2 p80 = 151/152, p81 = 153/154, p82 =
+155/156 (a heavily inked *155*), p83 = 157/158 (both numerals blotted, read by sequence and running head) (all (col + 9)/2). Columns
+150D (*Expositis communitatibus*, below the lemma's *nunquam perficeret mulum.*) to 158D (*ad praedicamenta servienti.*, the end of the
+work) were collated word by word at 300 dpi, and at 600 dpi at 152D, 156A and 158C. There are no notes on pp. 78–82. 158D *Fortasse
+autem* is set without an indent (stint 1's finding confirmed), and nothing is set below the work's last line on p82; *In Categorias*
+begins on p83. `verify-english 7777` passes for the whole work (33 chunks).
+
+**Apparatus fired in chunks 0030–0032: 0 `[cj:]` · 0 `[sic:]` · 0 `[var:]` · 0 `[d:]` · 0 `[ed:]` · 0 `[nt:]`.**
+**Pending TEI patches: 3** (`data/briefs/7777-PENDING-TEI-PATCHES.md`: 155C *species; ut*, 156A *quod es*, 158C *intersionibus*, all E11).
+
+### Conventions added
+
+- ***posterioris generis*** (0031 p6 s3, p7 s7, s8, Porphyry's phrase and Boethius's repetition of it) = "of a posterior kind". This is
+  the idiom "of a later sort", beside *adventitiae naturae* "of an adventitious nature", not the predicable, so it departs from §0's
+  *genus* = "genus" here only. Where *genus* is the predicable it stays "genus" (0032 s1 *diversi generis substantias* "substances … of
+  diverse genus", s2 *differunt generibus* "differ in genera").
+- ***proprium*** where Boethius thematizes the word (0031 p6 s1 lemma *Propria vero utriusque sunt* "But the properties of each are";
+  p7 s1 *proprium speciei et accidentis … tale proprium* "the property of species and accident … such a property") = "property", as §0.
+  0030 p4 s1 *Proprium autem differentiae est, quod …* keeps stint 10's form for the same lemma head (0029 p5 s1): "But it is proper to
+  difference that …".
+- ***advenientis naturae*** (0031 p5 s4) = "of an arriving nature"; ***adventitiae naturae*** (p6 s3, p7 s7–s8) = "of an adventitious
+  nature": two words, kept apart.
+- *curtari* = "to be cut short" (0030 p2 s2, p3 s4, s6, s9); *glaucus* = "grey-eyed" (C6 7789 0018 s10); *propenso ventre* = "with a
+  protruding belly"; *calvus* "bald"; *simus* "snub-nosed" (stint 6); *crispus* "curly-haired" (C6); *fuscis proxima* = "nearest to the
+  dusky"; *nigerrima* = "blackest"; *teterrimus* = "the darkest"; *carbo* "coal"; *ebenus* "ebony" (stint 8).
+- *inintensibilis / irremissibilis* = "unintensible / irremissible" (0030 p8 s2); *impermistus* = "unmingled"; *medietas* = "middle";
+  *contrarietas* = "contrariety"; *susceptibilis* = "susceptible"; *propinquitas* = "nearness"; *adaequari* = "to be made equal";
+  *supervadere* "to go beyond" (stint 9); *supergressa* "going beyond" (stint 9 *supergredi*); *praeesse* "to be over / be set over"
+  (stint 6).
+- *discretio* = "discernment" (stint 9); *traditio* = "tradition" (stint 1 crux 17); *communitas / communio* = "community / communion"
+  (§0).
+- **The close** (0032 s10): *a rhetore Victorino* = "by Victorinus the rhetor"; *gemina expositione* = "by a twin exposition" (the two
+  editions of the commentary); *ad praedicamenta servienti* = "serving for the predicaments", roman, as the subject matter (stint 2
+  rule).
+- **Cited word:** 0030 p3 s8 *Ipsum … semper* = "the *always* itself", italic as stint 2's cited words.
+
+### Cruces
+
+1. **0031 p5 s6 (156A) *et ejus quod es accidens*.** Our scan (p81, 600 dpi) sets *es* at the end of the line (no *t*), as the TEI;
+   w2 p82 prints *quod est accidens*. E11: the English renders *est*, "that which is accident"; pending TEI patch; no marker.
+2. **0032 p1 s7 (158C) *remissionibus atque intersionibus*.** Our scan (p82, 600 dpi) sets *in-|ter sionibus*, a broken *n* that reads
+   as *r* with a gap; the TEI has the non-word *intersionibus*; w2 p83 prints *intensionibus*. E11: the English renders "by remissions
+   and intensions"; pending TEI patch; no marker.
+3. **0031 p3 s9 (155C) *Natura itaque species; ut proprium semper subjectis adest, sed actu species, proprium vero non semper actu*.**
+   Our scan (p81) sets the semicolon, as the TEI, which leaves *Natura itaque species* without a verb; w2 p82 sets no point (*species
+   ut proprium semper subjectis adest*), which construes. E11 (punctuation): the English follows w2, "By nature, therefore, species,
+   as property, is always present to subjects, but in act species, and property not always in act"; pending TEI patch; no marker.
+4. **0030 p6 s1 (152D) *et nigrum similiter*.** The lemma ends with a comma on our scan (p79, 600 dpi); w2 p80 and the TEI have a full
+   stop. Under E11 the TEI already has the construing printing's reading, so nothing is patched; the English ends with a full stop.
+5. **0030 p9 s5 (153D) *quae cuncta accidentia sunt Aethiopis, species est, quae est homo, intra se plurima accidentia videtur
+   includere*.** Both printings (p80; w2 p81) print *species est, quae est homo*. The first *est* has no clause to stand in (*species …
+   videtur includere* is the main clause). Rendered as printed, every word kept: "species is, which is man, seems to include within
+   itself very many accidents". No marker: no polarity is in play.
+6. **0030 p9 s7 (153D) *quo fit ut differentia quidem non contineantur a specie*.** Both printings (p80; w2 p81) print *differentia*
+   with the plural *contineantur*. *differentia* is taken as the plural it governs (the sentence is about the differences, and *plures
+   differentiae* follows): "the differences indeed are not contained by species". The negation is carried. No marker: the number
+   changes nothing in the sense.
+7. **0030 p9 s11 (154A) *quod differentia contrariae permisceri, ut ex eis fiat aliquid, non queunt*.** Both printings (p80; w2 p81)
+   print *differentia contrariae* with *queunt*. As crux 6, rendered as the plural the sentence requires: "that contrary differences
+   cannot be mingled". The lemma it expounds has *contrariae differentiae* (0030 p8 s3). No marker.
+8. **0030 p9 s11 (154A) *Illa quoque eorum est differentia*.** w2 p81 omits *est* (*eorum differentia, quod*). Both construe; our scan
+   (the TEI's reading) is kept.
+9. **0031 p3 s12 (155D) *proprium est quod uni et omni et semper speciei adest*.** w2 p82 omits *uni* (*quod et omni et semper*). Our
+   scan (the TEI's reading) construes and is kept: "property is that which is present to one, and to all, and always, to the species".
+10. **0030 p1 s2 (150D) *cur dicatur species … praedicari, cum … quaedam qualitas esse videatur.*** The plate sets a full stop, not a
+    `?` (p78). The English keeps the question's words and the plate's full stop (stint 1 crux 12).
+11. **0031 p1 s4 (154D) *An magis intelligendum est hoc modo dictum, tanquam si diceret, …*** The plate (p80; w2 p81) sets no `?` at the
+    end of this long alternative. The English keeps the question's form, "Or is it rather to be understood …", and the plate's full
+    stop, as crux 10.
+12. **0030 p1 s1 (150D) *dicens: Differunt quidem species in eo quod quid sit praedicatur, differentia autem in eo quod quale sit*.**
+    Boethius's paraphrase of the lemma (0029 p5 s1), roman after the colon as §1 requires: "saying: They differ indeed, species is
+    predicated in respect of what it is, but difference in respect of of-what-quality it is."
+13. **0030 p1 s3 (150D) *humanitas vero non solum est qualitas, sed tantum qualitate perficitur*.** "but humanity is not only quality,
+    but is only perfected by quality": the *non solum … sed tantum* is kept as printed (both printings), though the sense is "not
+    merely a quality, but a thing perfected by quality". One negation, carried.
+14. **0030 p1 s4 (151A) *qualitas vero ipsa pura simplexque nullo modo est*.** The subject is *species* (from the clause before):
+    "but it is in no way itself pure and simple quality, but a substance effected from qualities".
+15. **0030 p9 s9 (154A) *una enim quaeque substantia neque contrahi neque remitti potest*.** Both printings print *contrahi* (not
+    *intendi*): "for each one substance can be neither contracted nor remitted". Kept (cf. 0029 p4 s1 *nec … remissione contrahuntur*).
+16. **0030 p9 s11 (154A) *accidentia vero contraria, et quaedam medietas ex alterutra contrarietate conjunguntur*.** Two subjects with
+    one verb, kept: "but contrary accidents, and a certain middle out of either contrariety, are conjoined".
+17. **0031 p5 s6 (156B) *et quod sicut species de his quae continet individua, aeque de pluribus, ut accidentia individuis
+    praedicantur*.** The comparison is set twice (*sicut … ut*) and the first member has no verb of its own; rendered as printed:
+    "and that, just as species is predicated of the individuals which it contains, equally of many, as accidents are predicated to
+    individuals". s7 *quibus accidit* keeps the singular: "which it befalls".
+18. **0031 p7 s1 (156C) *Quod nunc proprium speciei et accidentis se exsequi pollicetur, tale proprium intelligendum est, quod superius
+    dictum est, ad comparationem dicatur differentium rerum*.** The relative *quod* answers *tale* and the clause *quod superius dictum
+    est* stands inside it: "The property of species and accident which he now promises that he will follow out is to be understood as
+    such a property as was said above, that it is said with respect to the comparison of differing things" (stint 9 *ad alterius
+    comparationem*).
+19. **0031 p9 s2 and 0032 p1 s9: one ⟦s⟧ over two printed sentences.** The stamp runs *participant. [0157D] Quod si proprium* and
+    *assignavimus. [0158D] Fortasse autem* inside one sentence each. The English repeats the id after each anchor (⟦s2⟧ … ⟦s2⟧ [0157D],
+    ⟦s9⟧ … ⟦s9⟧ [0158D]), as stint 10 did with ⟦s4⟧.
+20. ***hoc esse A quod B*.** 0032 p1 s4 *Nam quod risibile est, homo est: et quod homo, risibile* is the idiom and is given
+    subject-first: "For what is risible is man: and what is man, risible". 0031 p1 s2 *ut est homo risibilis, ita est risibile homo* is a
+    comparison of two predications, "as man is risible, so the risible is man". No other instance in 150D–158D.
+21. **0030 p3 s9 (152A–B) *Nunquam enim fieri potest, ut per naturae ipsius proprietatem non semper homo bipes sit*.** A doubled
+    negative, kept literal (ruling 2): "For it can never come about that, by the property of nature itself, man is not always biped".
+    The English does not flip (the sense is "man is by nature always biped"), so no `[cj:]`.
+22. **Column anchors that cannot sit at their Latin word in English order:** 0030 p3 s3 [0152A] (*subjectis [A] adest*) "always present
+    to subjects, [0152A] as property is"; p9 s12 [0154B] (*jungi [B] potest*) "can be joined into one: [0154B] but"; 0031 p3 s5 [0155C]
+    (*vim [C] propriae praedicationis*) after "it holds the force"; p7 s5 [0157A] (*convenit [A] dicere*) "it is fitting to say [0157A]
+    the same"; 0032 p1 s1 [0158B] (*specie [B] dicitur*) "said of one species [0158B] only". The rest stand at their Latin word.
+23. **Second-printing differences noticed in passing (w2; our scan is the base, the TEI agrees with it, nothing patched unless named
+    above):** 151B *rationabilitem*, 151B *species vera nullo* (broken), 154A *donontur* for *dicuntur* (broken), *eorum differentia*
+    without *est* (crux 8), 154B *distantis* for *distantiis* (w2 p80–p81); 155C no point after *species* (crux 3), 155D *quod et omni*
+    without *uni* (crux 9), 156A *quod est* (crux 1), *species et accidentis inseparabilis* for *speciei*, *singuli individuis* for
+    *singulis* (w2 p82); 158C *intensionibus* (crux 2) (w2 p83). Broken sorts on our scan with a clean TEI: 151C *specici* (*speciei*,
+    clean on w2 p80), 152B *quiaem* (*quidem*), 152D *differeiitiae*.
+
+### Polarity read (chunks 0030–0032)
+
+| Site | Latin | English |
+|---|---|---|
+| 0030 p1 s3 | *non solum est qualitas, sed tantum* | is not only quality, but is only |
+| 0030 p1 s4 | *nullo modo est, sed* | is in no way …, but |
+| 0030 p1 s5 | *non simplex, sed* | not simple, but |
+| 0030 p1 s9 | *species vero nullo modo* | but species in no way |
+| 0030 p1 s10 | *nulla speciei substantia* | no substance of a species |
+| 0030 p1 s11 | *nulla unquam species* | no species is ever |
+| 0030 p1 s12 | *non recte dixerit* | will not have spoken rightly |
+| 0030 p1 s13 | *neque … neque* | neither … nor |
+| 0030 p1 s14 | *nullo modo posse* | can in no way |
+| 0030 p2 s2 | *sed non in eo quod semper rideat* | but not in that it always laughs |
+| 0030 p3 s2 | *non relinquit* | does not leave |
+| 0030 p3 s4 | *non semper esse bipedem* | man is not always biped |
+| 0030 p3 s5 | *non in eo …, sed* | not in that …, but |
+| 0030 p3 s6 | *nihil attinet; nihil … valet; non rideat* | touches nothing; avails nothing; does not laugh |
+| 0030 p3 s7 | *non in eo …, sed* | not in that …, but |
+| 0030 p3 s8 | *non actu …, sed natura* | not in act, but by nature |
+| 0030 p3 s9 | *Nunquam … ut … non semper; non speciei …, sed* | it can never come about that … not always (crux 21); not the species …, but |
+| 0030 p4 s2 | *sed non convertitur* | but is not converted |
+| 0030 p5 s3 | *species vero differentiam minime* | but species upon difference in no way |
+| 0030 p5 s5 | *non tenet; nulla ratione* | does not hold; by no account |
+| 0030 p7 s5 | *nunquam videntur deserere; nunquam … derelinquit; ita nec; non relinquit; non potest; neque enim posset* | are seen never to desert; never abandons; so neither does; does not leave; cannot; for neither could it be |
+| 0030 p8 s1 | *non continetur; non unius …, sed plurimorum* | is not contained; not of one …, but of very many |
+| 0030 p8 s2 | *inintensibilis … irremissibilis* | unintensible … irremissible |
+| 0030 p8 s3 | *impermistae* | unmingled |
+| 0030 p9 s6 | *non solum …, verum etiam* | not only …, but also |
+| 0030 p9 s7 | *non poterunt; non contineantur* | will not be able; are not contained |
+| 0030 p9 s8 | *nulla praedicatione; nec proprie* | by no predication; neither … properly |
+| 0030 p9 s9 | *neque contrahi neque remitti* | neither contracted nor remitted |
+| 0030 p9 s10 | *nullam constitutionem* | no constitution |
+| 0030 p9 s11 | *non queunt* | cannot |
+| 0030 p9 s12 | *nihil* | nothing |
+| 0031 p1 s2 | *non videtur* | does not seem |
+| 0031 p1 s4 | *neque … neque* | neither … nor |
+| 0031 p2 s1 | *impossibile est* | is impossible |
+| 0031 p2 s3 | *non vero semper ridet* | but he does not always laugh |
+| 0031 p3 s1 | *non de his … loquitur; nullo modo* | he is not speaking of; in no way |
+| 0031 p3 s2 | *nequeunt, nec … permittuntur* | cannot, neither … permitted |
+| 0031 p3 s3 | *nisi …, … non poterit* | unless …, there will not be able to be |
+| 0031 p3 s6 | *non est dubium quin* | there is no doubt but that |
+| 0031 p3 s7 | *non semper, sed* | not always, but |
+| 0031 p3 s8 | *non vero semper; tametsi non rideant* | do not always; although they do not laugh |
+| 0031 p3 s9 | *non semper actu* | not always in act |
+| 0031 p3 s11 | *non opus est* | there is no need |
+| 0031 p3 s13 | *non est dubium* | there is no doubt |
+| 0031 p6 s4 | *non aequaliter* | not equally |
+| 0031 p7 s2 | *non … solum, verum etiam; nec solum …, verum etiam* | not … alone, but also; and not … alone, but also |
+| 0031 p7 s5 | *non unum accidens* | not one accident |
+| 0031 p7 s6 | *nisi …, … non poterit; nisi …, non erit* | unless …, will not be able; unless …, there will not be |
+| 0031 p7 s8 | *non informant* | do not inform |
+| 0031 p7 s9 | *non suscipit* | does not undergo |
+| 0031 p8 s1 | *nunquam consistant; non subsistit; ita nec* | never stand; does not subsist; so neither does |
+| 0031 p9 s1 | *nec … ullo modo relinquit; non potest; non possunt* | does not leave … in any way; cannot; cannot |
+| 0031 p9 s2 | *nullo alio nisi; nullas* | nothing else except; no likenesses |
+| 0031 p10 s1 | *non solum …, sed etiam* | not only …, but also |
+| 0031 p10 s2 | *non praedicatur* | is not predicated |
+| 0032 p1 s1 | *minime; de nullo alio nisi* | in no way; of nothing else except |
+| 0032 p1 s2 | *non tantum; minime* | not only; in no way |
+| 0032 p1 s4 | *non ita* | not so |
+| 0032 p1 s5 | *non possunt; minime* | cannot; in no way |
+| 0032 p1 s6 | *nullo modo* | in no way |
+| 0032 p1 s7 | *non aequaliter* | not equally |
+
+No negation was dropped, added or moved. No marker was fired: no printed word in 150D–158D reverses the sense of its sentence. The three
+readings that do not construe on our scan (cruces 1–3) are printing differences under E11, rendered from the second printing and filed as
+pending patches. The one doubled negative (0030 p3 s9, crux 21) does not flip in English and is kept literal. The two number slips
+(cruces 6–7) and the doubled *est* (crux 5) touch no polarity. The *hoc esse A quod B* sentence is subject-first (crux 20). Every `?` in
+the English is on the plate (there are none in this range). **Cruces this stint: 23.**
