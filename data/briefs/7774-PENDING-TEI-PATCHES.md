@@ -42,3 +42,33 @@ Suggested patch (for `data/tei-patches/7774.json` at the next re-chunk):
 Printing differences where the TEI follows the first printing and construes (nothing changes; recorded in `cruces.md`): 651D second
 `manifestam` (first `manifestum`); 655A second `porpositiones` (first `propositiones`), second `simul esse necessario, sed etiam
 necessarium possibile` (first `simul esse necessarium, sed etiam possibili possibile`).
+
+## Stint 4 (C8d, chunks 0009–0011, cols 659B–666A), read at the plate 2026-12-04
+
+Second printing calibrated at the corners for this range: w2 p326 = 659/660, p327 = (661)/662, p328 = 663/664, p329 = (665)/666
+(page = (col − 7)/2; left margin clipped on p327 and p329).
+
+| idno | col | chunk / sentence | TEI reads | plate reads | pages |
+|---|---|---|---|---|---|
+| 7774 | 0662C | 0010 / p2 s25 | `non fit syllogismus Palam et quoniam imperfecti` (TEI line 1566) | first printing `syllogismus  Palam` with no point (the TEI follows it); second printing `syllogismus. Palam` | p336 (300 dpi); w2 p327 |
+| 7774 | 0662D/0663A | 0010 / p3 s8 | `necesse est <hi>a</hi> alicui` ⏎ `<pb n="0663A"/>` ⏎ `cui <hi>b</hi>` (TEI lines 1590–1592) | first printing `necesse est a ali-` at the foot of col. 662 and `cui b contingere` at the head of col. 663 (one word, *alicui*); second printing the same (`a ali-` / `cui b`). The TEI writes the whole word before the page break and keeps the second half after it, so *cui* is doubled | p336, p337 (300 dpi); w2 p327, p328 |
+| 7774 | 0664C | 0011 / p2 s11 | `quemadmodum! et in prioribus` (TEI line 1704) | first printing `quemadmodum et in prioribus` (no mark); second printing `quemadmodum est in prioribus` | p337 (300 dpi); w2 p328 |
+
+Suggested patches (for `data/tei-patches/7774.json` at the next re-chunk; each `find` confirmed unique in `sources/pl/tei/7774.xml`):
+- `col` = `0662C`, `find` = `non fit syllogismus Palam`, `replace` = `non fit syllogismus. Palam`, `why` = "E11 (PL 64): our scan p336
+  col 662C and the TEI set no point between *syllogismus* and *Palam*, and the run-on does not construe; the second printing p327
+  prints `syllogismus. Palam`. Patched toward the construing printing."
+- `col` = `0663A`, `find` = `alicui\n<pb n="0663A"/>\ncui <hi>b</hi>`, `replace` = `alicui\n<pb n="0663A"/>\n<hi>b</hi>`, `why` =
+  "Page-break word division: both printings set `ali-` at the foot of col. 662 (p336; w2 p327) and `cui` at the head of col. 663
+  (p337; w2 p328). One word, *alicui*; the TEI wrote it whole before the break and kept *cui* after it. Digitization fault."
+- `col` = `0664C`, `find` = `quemadmodum! et`, `replace` = `quemadmodum et`, `why` = "Our scan p337 col 664C prints `quemadmodum et`
+  with no mark (second printing p328 `quemadmodum est`); the TEI's `!` is a digitization fault."
+
+Printing differences where the TEI follows the first printing and construes (nothing changes; recorded in `cruces.md`): 659B second
+`in eo quo est` (first `in eo quod est`); 659C `illud vera` (`vero`); 659D second printing OMITS `ex necessitate alicui inesse, opponitur,
+et ea quae est` (an eye-skip between two `et ea quae est ex necessitate alicui`; first printing and TEI full); 659D `continges`
+(`contingens`); 661A `indefinitiae` (`indefinitae`); 661B head `necessari` (`necessarii`); 661B omits `c` before `autem omni contingere`;
+661C `necessari` (`necessarii`); 661D `ut si quidem` (`ut sit quidem`); 662D `syllogismo` (`syllogismus`), `necesse et` (`necesse est`);
+663A `alicui,b et` (`alicui b, et`); 663B `quemodmodum`; 664C `quemadmodum est` (`et`); 665C `illud de illo c` (`aliud de illo c`). And
+one where only the second printing is legible and the TEI follows it: 660B first printing `affir-|mativ?` (final letter indeterminate in
+the heavy type, an *e* by its shape), second printing and TEI `affirmativo`; both construe, nothing changes.

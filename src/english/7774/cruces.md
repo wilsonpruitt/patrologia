@@ -407,3 +407,123 @@ each flips only in the English reading and none emends the Latin. Two are a miss
 of the contingent (652A *contingens necessarium*; 654A *uno* for *non*). Crux 41 is the less certain. Resumptive *nec … nec* (657B)
 and the apposed *neque … neque … neque … neque non* (653D ⟦s16⟧) keep every negative without a marker. No sense was flipped silently.
 Three letter or word sites (655A *sic*, 655B *omni c*, 656A *sed necesse est*) are cruces only, because the polarity is not at stake.
+
+## Stint 4 (chunks 0009–0011)
+
+**C8d, Opus, 2026-12-04.** Translated chunks **0009–0011** (cols 659B–666A, 3,082 Latin words, Lib. I capp. XVI–XXII), collated word
+by word at the plate on pp. 335 (from 659A), 336, 337 and 338 (to 666A), corners first on every page (659/660, 661/662, 663/664,
+665/666). Second printing calibrated at the corners: **w2 p326 = 659/660, p327 = (661)/662, p328 = 663/664, p329 = (665)/666**, so
+(column − 7)/2 holds through this range; its left margin is clipped on p327 and p329, and the right edge of p328 is blotted. It was
+read in full on p326 and at every marker, crux and patch site after that. No foot notes, no Greek, no figures in these columns; paragraph
+breaks as in the TEI (659D *Quare ei quod est*; 662B *Quando autem fuerit* is flush in the run, as stint 1 found). Plate reads:
+`data/briefs/7774-PLATE-READS-d.json`. Three pending TEI patches, appended to `data/briefs/7774-PENDING-TEI-PATCHES.md`.
+
+**Apparatus fired in 0009–0011: 0 `[sic:]` · 0 `[var:]` · 0 `[d:]` · 2 `[cj:]` · 0 `[ed:]` · 0 `[nt:]`.**
+
+### Pending TEI patches (the English renders the reading that construes; no marker)
+
+64. **0010 ⟦p2⟧ ⟦s25⟧ (662C) *fit et non fit syllogismus Palam et quoniam*:** the first printing (p336) and the TEI set no point after
+    *syllogismus*; the second printing (p327) prints *syllogismus. Palam*. E11: the English breaks the sentence there ("… a syllogism
+    comes about and does not come about. It is plain too …"), inside the one stamp. Pending patch toward the second printing.
+65. **0010 ⟦p3⟧ ⟦s8⟧ (662D/663A) *necesse est a alicui [0663A] cui b*:** both printings set `ali-` at the foot of col. 662 and `cui` at the
+    head of col. 663 (p336/p337; w2 p327/p328): one word, *alicui*. The TEI doubles *cui*. The English renders *alicui* once ("it is
+    necessary that it be possible for *a* not to be in some [0663A] *b*"). Pending patch.
+66. **0011 ⟦p2⟧ ⟦s11⟧ (664C) *quemadmodum! et in prioribus*:** the plate prints no mark (p337; w2 p328 *quemadmodum est*). The TEI's `!`
+    is a digitization fault; the English ignores it. Pending patch.
+
+### `[cj:]` sites (printed so in BOTH printings)
+
+67. **0010 ⟦p2⟧ ⟦s4⟧ (661B) *Simul autem manifestum quoniam neque inest b nulli c*:** *neque … nulli*, the §1 doubled negative. The
+    reductio that follows (*ponatur enim inesse … sed omni ponebatur contingere*) proves that *b* is in no *c*. Literal "that neither is
+    *b* in no *c*" + `[cj: *neque inest b nulli c*; read *inest b nulli c*, "*b* is in no *c*"]`. Both printings (p336; w2 p327).
+68. **0011 ⟦p3⟧ ⟦s10⟧ (665C) *Omnino enim dicimus quoniam nullus nunquam erit syllogismus alius de alio, non sumpto aliquo medio*:**
+    *nullus nunquam*, the §1 doubled negative (the chapter's thesis is that no syllogism comes about without a middle). Literal "that no
+    syllogism will never be of one about another" + `[cj: *nullus nunquam erit syllogismus*; read *nullus unquam erit syllogismus*, "no
+    syllogism will ever be"]`. Both printings (p338; w2 p329). *non sumpto aliquo medio* is the condition and keeps its own negative.
+
+### Renderings and observations (no marker)
+
+69. **0009 ⟦p1⟧ ⟦s2⟧ (659B) *affirmativa quidem inesse significante, nunquam erit syllogismus, privativa universali existente, semper*:**
+    two ablative absolutes, rendered "with the affirmative signifying *to be in*, there will never be a syllogism; with the privative
+    universal, always".
+70. **0009 ⟦s5⟧ (659B) *et contrariae, et contrajacentes*:** "both the contraries and the contrajacents". *contrajacens* "contrajacent" is
+    the tier's rendering (7787 §0); **new to this work's §0.**
+71. **0009 ⟦s7⟧ (659C) *Non enim si hoc huic omni contingit, et hoc huic contingat necessarium*:** printed so, both printings (p335; w2
+    p326). *necessarium* is the predicate of the whole clause ("[it is] necessary that this too be possible to this"); rendered "For it is
+    not, if this is possible to every this, necessary that this too be possible to this". Both negatives of the argument are carried.
+72. **0009 ⟦s8⟧ (659C) *necessarium autem non inerat contingens*:** printed *inerat* in both printings. The same formula reads *non erat
+    contingens* at 660B ⟦p2⟧ ⟦s10⟧ and 661C (0010 ⟦s9⟧ *ex necessitate non erat contingens*). Rendered as printed, "the necessary was not
+    in as contingent". The polarity is the same either way; crux only.
+73. **0009 ⟦s13⟧ (659D) *Si ergo aliquis putet quoniam contingit c omni d inesse, ex necessitate alicui non inesse ipsum, falsum sumet*:**
+    printed *contingit* in both printings (p335; w2 p326). The closing clause *propter hoc dicimus non omni contingere* and ⟦s11⟧ (*non
+    contingere … dicitur dupliciter*) could be read as wanting *non contingit*. But as printed the sentence construes and argues soundly
+    (that it is possible to every does not yield that it is necessarily not in some, *omni enim inest, si contingat*), so it is rendered as
+    printed and NOT marked. ⚑ The blind reader should weigh it.
+74. **0009 ⟦s9⟧–⟦s11⟧ *non contingere nulli; non contingit nulli*:** the contradictory of *contingere nulli*, a formula the argument
+    names ("*not to be possible to none* is said in two ways"). Rendered literally; it is not the §1 doubled negative, because the two
+    negatives are the point. No `[cj:]`.
+75. **0009 ⟦p2⟧ ⟦s1⟧ (659D) *Quare ei quod est contingere omni inesse, et ea quae est ex necessitate alicui inesse, opponitur, et ea quae est
+    ex necessitate alicui non inesse*:** first printing and TEI as here. ⚠ The second printing (p326) OMITS *ex necessitate alicui inesse,
+    opponitur, et ea quae est*, an eye-skip from one *et ea quae est ex necessitate alicui* to the next, which leaves its sentence without a
+    verb. The first printing construes; nothing changes.
+76. **0009 ⟦p2⟧ ⟦s8⟧ (660B) *affirmativo enim posito*:** the TEI and the second printing (p326) print *affirmativo*. In the first printing
+    (p335, 300 and 600 dpi) the final letter of *affir-|mativ?* is too heavy to settle (an *e* by its shape). Both forms construe
+    ("the affirmative being posited" / "it being posited affirmatively"), so the TEI stands; no patch.
+77. **0009 ⟦p3⟧ ⟦s3⟧ (660C) *c vero omnia contingere*:** printed *omnia* in both printings, for the *omni* of every parallel. Rendered "to
+    be possible to all *c*"; the sense of quantity is unchanged. Crux only.
+78. **0009 ⟦p3⟧ ⟦s7⟧ (660D) *Termini quidem inesse sanitas, equus, homo*:** only the triple for being in is printed (both printings).
+    Rendered as printed.
+79. **0010 ⟦p2⟧ ⟦s2⟧ (661B) *a autem omni e contingebat*:** the first printing (p336, read at 600 dpi) prints an italic *e*, with its bar,
+    beside the bare *c* of the line above; the TEI follows it. The proof needs *c* (the premise *c autem omni contingere* in the same
+    sentence). The second printing is clipped at the left margin on this line (p327: `…ingebat`), so the letter cannot be read there, and
+    the `[cj:]` rule (a plate read on both printings) is not met. Rendered as printed, "*a* was possible to every *e*". Crux only; the
+    stint at the re-chunk may re-read the second printing from a fuller copy.
+80. **0010 ⟦s7⟧ (661C) *accidit enim b ex necessitate non inesse*:** no dative is printed (both printings); "for it befalls that *b* of
+    necessity is not in". Kept elliptical. *accidit* "befalls" (§0).
+81. **0010 ⟦s8⟧ (661C) *in quo autem b, homo*:** TEI *quo*. In the first printing (p336) the final letter is too heavy to settle between
+    *quo* and *que* (cf. stint 2's crux 17 at 648D, where the first printing clearly sets *que*); the second printing is clipped here
+    (p327). The TEI's *quo* construes and is rendered ("that in which *b*, man"). No patch.
+82. **0010 ⟦s10⟧ (661C) *necessarium aut ex utrisque necessariis, aut ex privativa necessaria contingebat*:** §0's split of *contingere*
+    by sense: "the necessary came about either from both necessary or from the privative necessary". "Was possible" would be
+    self-defeating here. Likewise 0011 ⟦p3⟧ ⟦s12⟧ (665D) *hoc autem contingit tripliciter* "this happens in three ways".
+83. **0010 ⟦p3⟧ ⟦s14⟧ (663B) *erit unum rursum prima figura per conversionem*:** printed *unum* in both printings (p337; w2 p328); the
+    parallels read *erit enim rursum prima figura* (662D, 663A). Rendered as printed, "there will be one, again the first figure, through
+    conversion". It is a lost word, not a polarity; crux only.
+84. **0010 ⟦s16⟧ (663B) *non inesse, equus, homo, medium album*:** printed so, both printings (as stint 1's crux 11 at 643D). Rendered
+    "horse, man, middle white".
+85. **0010 ⟦s10⟧ (663A) *si transmutatur contingere non inesse*:** "if *to be possible not to be in* is transmuted". *transmutare* "to
+    transmute": **new.** 0011 ⟦p2⟧ ⟦s11⟧ (664C) *transsumpta propositione* "the proposition being transumed", after 7787's
+    *transumptio* "transumption": **new to this work.**
+86. **0011 ⟦p1⟧ ⟦s4⟧ (663C) *insit autem alterutra utrinque*:** "and either one of the two, whichever it be, is of being in".
+87. **0011 ⟦p2⟧ ⟦s3⟧ (664B) *et a alicui b contingens erit, et non inerit*:** printed so, both printings. Taken word for word, *et non inerit*
+    would assert that *a* is not in some *b*, which the chapter denies (⟦s1⟧: a syllogism *ejus quod est contingere*; ⟦s5⟧ *conclusio
+    contingens, sed non inesse*; 663C *conclusio quidem erit quoniam contingit, et non quoniam inest*). Rendered "*a* too will be
+    contingent to some *b*, and not that it will be in": the negation is kept and governs the mode, as in those parallels. No marker.
+88. **0011 ⟦p2⟧ ⟦s8⟧ and ⟦s10⟧ (664C) *quoniam non inesse; et non inesse*:** "and that it is not to be in"; "and is not in". These are
+    the privative conclusions of a necessary privative and are meant as printed.
+89. **0011 ⟦p3⟧ ⟦s12⟧ (665D) *aut enim a de c et de b praedicantes*:** printed so, both printings. The first figure wants *a* of *c* and *c*
+    of *b*; rendered as printed, "either predicating *a* of *c* and of *b*". Crux only.
+90. **0011 ⟦p3⟧ new or confirmed terms:** *copulare* "to couple" (tier); *clauduntur* "are closed"; *terminantur* "are terminated";
+    *simpliciter* "simply"; *monstrare* "to exhibit" (§0); *ostensive / ostensivus* (§0); *quod ex principio* "that which is from the
+    beginning" (§0, *in principio petere*). *ratio* (666A *eadem ratio est*) "reason" (§0 split). Heads: *absolutum* "the absolute" as in
+    0007's head; *Mixtio* "Mixture" as in 0008's head.
+91. **Apposed or resumptive negatives, every one kept, no `[cj:]`:** 0009 ⟦p3⟧ ⟦s12⟧ *non erit syllogismus, neque praedicativa, neque
+    privativa existente* ("neither when … nor when …"); 0010 ⟦p3⟧ ⟦s4⟧ *non erit conclusio, neque necessaria, neque inesse* (as stint 2's
+    crux 25); 0010 ⟦s18⟧ *non sumpta sit privativa propositio, neque in eo … neque in eo …*; 0011 ⟦p3⟧ ⟦s8⟧ *c autem de nullo alio, nec
+    aliud de illo c, neque … neque …, nullus erit syllogismus*; ⟦s9⟧ *nec quando …, nec sic erit* (resumptive, as stint 3's crux 58);
+    ⟦s11⟧ *nihil neque praedicantes de eo, neque negantes* ("predicating nothing of it, neither predicating nor denying"). Each reads
+    right in English.
+92. **Printing differences, first printing construes, nothing changes:** listed in `7774-PENDING-TEI-PATCHES.md` (stint 4): 659B *in eo
+    quo est*; 659C *illud vera*; 659D the eye-skip (crux 75), *continges*; 661A *indefinitiae*; 661B *necessari* (head), *c* omitted;
+    661C *necessari*; 661D *ut si quidem*; 662D *syllogismo*, *necesse et*; 663A *alicui,b et*; 663B *quemodmodum*; 664C *quemadmodum
+    est*; 665C *illud de illo c*.
+
+### Polarity read (0009–0011)
+
+Every *non / nec / neque / nullus / nihil / nunquam* is carried. Two `[cj:]`, both of the §1 doubled-negative class (661B *neque inest b
+nulli c*; 665C *nullus nunquam*); each flips only in the English reading and none emends the Latin. The formula *non contingere nulli*
+(659C–D) is a named contradictory and is not marked. 664B *et non inerit* keeps its negative, made to govern the mode by the chapter's
+own parallels (crux 87). 659D *quoniam contingit c omni d* (crux 73) is the one place a dropped *non* could be argued; it construes as
+printed and is left unmarked for the blind read. Three letter or word sites (661B *e*, 663B *unum*, 665D *a de c et de b*) are cruces only,
+because the polarity is not at stake; 661B could not take a `[cj:]` because the second printing is clipped there. No sense was flipped
+silently.

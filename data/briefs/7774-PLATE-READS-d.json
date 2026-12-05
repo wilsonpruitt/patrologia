@@ -1,0 +1,51 @@
+{
+ "_note": "Stint-scoped plate-read record, C8d (stint 4) for 7774, 2026-12-04. MERGE INTO data/plate-reads.json under works.7774. Corners read FIRST on every page. Pages 335 (from 659A), 336, 337, 338 (to 666A) collated WORD BY WORD against chunks 0009-0011 (depth 'full'); second printing calibrated at the corners (w2 p326 = 659/660, p327 = (661)/662, p328 = 663/664, p329 = (665)/666; page = (col - 7)/2 holds; left margin clipped on p327 and p329, right edge of p328 blotted) and read in full on p326 and at the marker, crux and patch sites on pp. 327-329. RESULT: TEI agrees with our scan word for word except three pending patches (662C missing point after 'syllogismus', w2 prints it; 662D/663A doubled 'cui' at the page break; 664C stray '!'); no foot notes, no Greek, no figures; paragraph breaks as in the TEI. 2 [cj:] fired, 0 [sic:]/[var:]/[d:]/[ed:]/[nt:].",
+ "7774": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 11)/2, corners read on p335 = 659/660, p336 = 661/662, p337 = 663/664, p338 = 665/666",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing). Calibrated at the corners: p326 = 659/660, p327 = (661, clipped)/662, p328 = 663/664, p329 = (665, clipped)/666; page = (col - 7)/2. Read in full on p326; at 661B-D, 662C-D, 663A-B, 664C, 665C on pp. 327-329.",
+  "reads": [
+   {
+    "page": "p335",
+    "from": "0659A",
+    "to": "0660D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "659 / 660",
+    "found": "CAPUT XVI, CAPUT XVII (heads as TEI). Collated word by word against chunk 0009: agrees. 660B first printing 'affir-|mativ?' final letter indeterminate in heavy type (an e by its shape), second printing and TEI 'affirmativo'; both construe, no change. Printed as in TEI, both printings: 659C 'contingat necessarium', 659C 'non inerat contingens', 659D 'quoniam contingit c omni d', 660C 'c vero omnia contingere', 660D 'Termini quidem inesse sanitas, equus, homo' (cruces). Second printing differences, first construes: 659B 'in eo quo est', 659C 'illud vera', 659D omits 'ex necessitate alicui inesse, opponitur, et ea quae est' (eye-skip), 'continges'. Paragraph break 659D 'Quare ei quod est' as in TEI. No foot notes, no Greek, no figures."
+   },
+   {
+    "page": "p336",
+    "from": "0661A",
+    "to": "0662D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "661 / 662",
+    "found": "CAPUT XVIII, CAPUT XIX (heads as TEI). Collated word by word against chunks 0009-0010: agrees, except 662C 'fit syllogismus Palam' (first printing and TEI no point; second printing p327 'syllogismus. Palam'): pending TEI patch; and 662D/663A 'a ali-' at the foot of the right column continuing 'cui b' on p337 (TEI 'alicui <pb/> cui'): pending TEI patch. Printed as in TEI, both printings: 661B 'neque inest b nulli c' ([cj:]). First printing only (w2 clipped at the left): 661B 'a autem omni e contingebat' (italic e, read at 600 dpi; crux); 661C 'in quo/que autem b' (final letter indeterminate in heavy type; TEI 'quo'; crux). Second printing differences, first construes: 661A 'indefinitiae', 661B head 'necessari', 661B omits 'c' before 'autem omni contingere', 661C 'necessari', 661D 'ut si quidem', 662D 'syllogismo', 'necesse et'. No foot notes, no Greek, no figures."
+   },
+   {
+    "page": "p337",
+    "from": "0663A",
+    "to": "0664D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "663 / 664",
+    "found": "CAPUT XX, CAPUT XXI (heads as TEI). Collated word by word against chunks 0010-0011: agrees, except 664C TEI 'quemadmodum! et' where the plate prints 'quemadmodum et' (second printing 'quemadmodum est'): pending TEI patch. Printed as in TEI, both printings: 663B 'erit unum rursum prima figura' (crux); 663B 'medium album' (crux); 664B 'et non inerit' (crux). Second printing differences, first construes: 663A 'alicui,b et', 663B 'quemodmodum', 664C 'quemadmodum est'. No foot notes, no Greek, no figures."
+   },
+   {
+    "page": "p338",
+    "from": "0665A",
+    "to": "0666A",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "665 / 666",
+    "found": "End of CAPUT XXI, CAPUT XXII (head as TEI). Left column 665A-D collated word by word against chunk 0011: agrees. Printed as in TEI, both printings: 665C 'nullus nunquam erit syllogismus' ([cj:]); 665D 'aut enim a de c et de b praedicantes' (crux). Second printing difference, first construes: 665C 'illud de illo c'. Right column 666A 'Quoniam igitur ostensivi ... manifestum est.' collated (end of chunk 0011); CAPUT XXIII follows (chunk 0012, next stint); the rest of the page not collated this stint. No foot notes, no Greek, no figures on the page."
+   }
+  ]
+ }
+}
