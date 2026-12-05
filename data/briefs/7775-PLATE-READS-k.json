@@ -1,0 +1,122 @@
+{
+ "_note": "Stint-scoped plate-read record, C10 stint 11 for 7775, 2026-12-04. MERGE INTO data/plate-reads.json under works.7775 (stints 1-10 wrote -a to -j). Corners read FIRST on every page. Cols 987D-996B collated word by word against chunks 0031-0034 (depth 'full'): 987-990 on the THIRD COPY raw/scans/pl064-w3/pl64-w3.pdf (first printing; our scan lacks 983-990), 991-996 on our scan raw/scans/pl064/pl064.pdf (p501-p503), the second printing read in full over the whole range. RESULT: one [cj:] (992D si -> sic); one E11 printing difference (989D sine/sive, English follows the second printing) and one TEI head fault (993C interrogatem/interrogantem, both printings), both filed as pending TEI patches; one printed proper-name misspelling on both printings (989A Poloponnesiis, E12 class: sense + crux); foot notes checked zero on every page; no Greek; no figures.",
+ "7775": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 11)/2 here (p501 = 991/992, p502 = 993/994, p503 = 995/996, corners read); cols 983-990 absent from this scan",
+  "third_witness": "raw/scans/pl064-w3/pl64-w3.pdf (first printing): PDF page = (column + 13)/2 (p500 = 987/988, p501 = 989/990, corners read)",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing): p487 = 987/988, p488 = 989/990, p489 = 991/992, p490 = 993/994, p491 = 995/996 (corners read)",
+  "reads": [
+   {
+    "page": "p500",
+    "scan": "raw/scans/pl064-w3/pl64-w3.pdf",
+    "from": "0987D",
+    "to": "0988D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "987 / 988",
+    "found": "Third copy (first printing; our scan lacks 983-990). Below the full-width rule and the title LIBER SEPTIMUS.: left col. CAPUT PRIMUM / 'De eodem et diverso loci.' (987D, band D beside the first text line) and right col. from 'autem et quorum alterum' (988C) to the foot (988D, D beside 'dicitur. Sicut Xenocrates'), collated word by word against chunk 0031. TEI agrees word for word. Above the rule (987A-C, 988A-C) is stint 10's. notes none (foot: Google stamp only)."
+   },
+   {
+    "page": "p501",
+    "scan": "raw/scans/pl064-w3/pl64-w3.pdf",
+    "from": "0989A",
+    "to": "0990D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "989 / 990",
+    "found": "Third copy (first printing). Both columns collated word by word against chunks 0031 (989A-990A) and 0032 (990A-990D). 989A 'Polopon-|nesiis' printed (both printings; = Peloponnesiis, E12 class, sense + crux, no marker). 989D 'quare supposito aliquo sine vero, sive falso' (zoomed at 600 dpi, clean 'sine'); the second printing w2 p488 prints 'sive vero' -> E11, English follows 'sive', pending TEI patch toward w2. Paragraph break at 989C ('Considerandum autem non solum') on the plate, in the TEI. CAPUT II head 'De eadem definitione loci alii.' at 990A. notes none (foot: Google stamp only)."
+   },
+   {
+    "page": "p501",
+    "scan": "raw/scans/pl064/pl064.pdf",
+    "from": "0991A",
+    "to": "0992D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "991 / 992",
+    "found": "Our scan (cols 991 on; (col + 11)/2 confirmed). Both columns collated word by word against chunks 0032 (991A-992A) and 0033 (992A-992D). 991A question mark after 'contraria' printed (kept). 991A 'Quare id quod est anima, differentia' (both printings; crux). 992D 'etiam si destructum fit' (both printings, w2 p489) -> [cj: si; read sic]. CAPUT III head 'De constructione et destructione praedicatorum loci.' at 992A. TEI agrees word for word. notes none (foot clean)."
+   },
+   {
+    "page": "p502",
+    "scan": "raw/scans/pl064/pl064.pdf",
+    "from": "0993A",
+    "to": "0994D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "993 / 994",
+    "found": "Both columns collated word by word against chunks 0033 (993A-B left, 994A-B right, above the full-width rule) and 0034 (LIBER OCTAVUS. / CAPUT PRIMUM under the rule: 993C-D left, 994C-D right). Head prints 'Loci ad instruendum interrogantem.' (both printings, w2 p490); the TEI has 'interrogatem' -> pending TEI patch (heads value of chunk 0034). 993A-B 'non inesse, vel alicui, vel nulli' and 992D 'sive nulli, sive alicui ostensum sit non inesse' are distributive (crux), carried without a marker. TEI otherwise agrees word for word. notes none (foot clean)."
+   },
+   {
+    "page": "p503",
+    "scan": "raw/scans/pl064/pl064.pdf",
+    "from": "0995A",
+    "to": "0996B",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "995 / 996",
+    "found": "Left col. (995A-D) and right col. to 'dictis est utendum.' (996B, above CAPUT II) collated word by word against chunk 0034. TEI agrees word for word. w2 p491 press variant 995A 'omni ratione' (ours 'oratione', as the TEI; both construe). The rest of the right col. (CAPUT II, 996B-D) is stint 12's. notes none (foot clean)."
+   },
+   {
+    "page": "w2 p487",
+    "scan": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf",
+    "from": "0987D",
+    "to": "0988D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "987 / 988",
+    "found": "Second printing. Below the rule collated against chunk 0031: agrees in the words; its D a line lower (beside 'assignavit'); 'esse meliores si non' without the comma (988D)."
+   },
+   {
+    "page": "w2 p488",
+    "scan": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf",
+    "from": "0989A",
+    "to": "0990D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "989 / 990",
+    "found": "Second printing, read in full. 989D prints 'supposito aliquo sive vero, sive falso' (E11 against the first printing's 'sine'). 'Poloponnesiis' as the first printing. Otherwise agrees in the words; 'Rursum si genus' without the comma (989B)."
+   },
+   {
+    "page": "w2 p489",
+    "scan": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf",
+    "from": "0991A",
+    "to": "0992D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "991 / 992",
+    "found": "Second printing, read in full. Agrees in the words with ours p501 ('id quod est anima', 'etiam si destructum fit' both as ours); its D bands a line lower in both columns."
+   },
+   {
+    "page": "w2 p490",
+    "scan": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf",
+    "from": "0993A",
+    "to": "0994D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "993 / 994",
+    "found": "Second printing, read in full. 'interrogantem' in the CAPUT PRIMUM head, as ours. w2-only misprints: 'Loci igitur inde oporteat' (993D; ours 'unde'), 'per hac augere' (993D; ours 'has'), 'aut hac quidem inductione' (994C; ours 'has')."
+   },
+   {
+    "page": "w2 p491",
+    "scan": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf",
+    "from": "0995A",
+    "to": "0996B",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "995 / 996",
+    "found": "Second printing, read to 996B. Press variant 995A 'omni ratione' (ours 'oratione'). w2-only misprints: 'sumere in quibus possibile est)' (opening parenthesis dropped, 995A), 'census' for 'sensus' (995C), 'utantur' for 'utuntur' (995D), 'utile ponent magis Amplius' (point dropped, 995D)."
+   }
+  ]
+ }
+}

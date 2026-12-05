@@ -166,3 +166,27 @@ on one line (lines 4547 and 4942), confirmed with `grep -c -F` and `grep -o -F |
   `why` = "digitization fault (punctuation): the first printing (third copy raw/scans/pl064-w3/pl64-w3.pdf p499, col. 986C; our scan
   lacks cols 983-990) and the second printing raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf p486 both print 'ut neque in syllabis ;
   nulli enim elementorum'; the TEI has a colon."
+
+## Stint 11 (C10, chunks 0031–0034, cols 987D–996B), read at the plate 2026-12-04
+
+One E11 printing difference (the first printing does not construe; the second printing does) and one digitization fault in a head
+(BOTH printings agree against the TEI). First printing: the third copy `raw/scans/pl064-w3/pl64-w3.pdf` for 987–990 (our scan lacks
+983–990) and our scan `raw/scans/pl064/pl064.pdf` for 991–996; second printing `raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf`.
+The English renders the construing printed reading in both.
+
+| idno | col | chunk / sentence | TEI reads | first printing | second printing | kind |
+|---|---|---|---|---|---|---|
+| 7775 | 0989D | 0031 / p2 s2 | `quare supposito aliquo sine vero, sive` | `aliquo sine vero, sive` (w3 p501 left col., 600 dpi, clean) | `aliquo sive vero,sive` (w2 p488 left col., clean) | E11 printing difference: the first printing's `sine` does not construe with the correlative `sive … sive`; patch TOWARD the second printing |
+| 7775 | 0993C | 0034 / head | `Loci ad instruendum interrogatem.` | `interrogantem` (pl064.pdf p502 left col., under LIBER OCTAVUS.) | `interrogantem` (w2 p490) | letter dropped by the digitization (non-word); ⚠ changes the `heads` value and the Latin `## ` line of chunk 0034 |
+
+Suggested patches (for `data/tei-patches/7775.json` at the next re-chunk; each `find` string occurs once in `sources/pl/tei/7775.xml`,
+on one line (lines 5135 and 5403), confirmed with `grep -c -F` and `grep -o -F | wc -l`):
+- `col` = `0989D`, `find` = `quare supposito aliquo sine vero, sive`, `replace` = `quare supposito aliquo sive vero, sive`, `why` = "E11
+  printing difference (PL 64): the first printing (third copy raw/scans/pl064-w3/pl64-w3.pdf p501, col. 989D, 600 dpi; our scan lacks
+  cols 983-990) prints 'supposito aliquo sine vero, sive falso (nihil enim refert)', which does not construe with the correlative; the
+  second printing raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf p488 prints 'sive vero, sive falso'. The TEI follows the first
+  printing; patched toward the construing printing."
+- `col` = `0993C`, `find` = `Loci ad instruendum interrogatem.`, `replace` = `Loci ad instruendum interrogantem.`, `why` =
+  "digitization fault (head): raw/scans/pl064/pl064.pdf p502 (Lib. VIII cap. I head, col. 993C) and the second printing
+  raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf p490 both print 'Loci ad instruendum interrogantem.'; the TEI has the non-word
+  'interrogatem'."
