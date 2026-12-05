@@ -1347,3 +1347,15 @@ doubled-negative class:
 Neither emends the Latin. Each flips only the English reading, and each was read on both printings. No doubled negative of the §1
 class falls in these columns. Five word sites are cruces only: 706C *et*, 708B *sequendum*, 708D *ergo si*, 710A *syllogismus*, 712A
 *veram*. No sense was flipped silently. **This completes the work: 0000–0035 translated, `verify-english 7774` passes.**
+
+## Orchestrator, blind read 2026-12-04 (Opus, all 36 chunks, findings written before cruces opened)
+9 sites, 3 of them ours; 2 new (661D, 697D).
+- 661D (0010 p2 s12) NEW, Migne's: *a autem b quidem omni contingere* printed *omni* on both printings (orchestrator read p336 and w2 p327); the premise (661C *a b contingat nulli*) and the example (661D *animali autem nulli contingit*) need *nulli*. [cj:] added; English keeps "every".
+- 697D (0028 p1 s7) NEW, OURS: letter roles inverted. Dative first, as 648C and 671A: *a omni inest c* = "*c* is in every *a*", which is first figure (the parenthesis) and agrees with s9 and s14. Fixed.
+- 649D–650A (0005 s15) and 658C (0008 s21), OURS: crux 31's infinitive split put "no" inside the infinitive ("possible for *a* to be in no *b*" = the contingent negative), which then converts against 659B. Re-rendered with the dative outside: "possible to no *b* for *a* to be in it". 0005 s4 already reads "possible to no *c*" and stands.
+- 664B (0011, crux 87), OURS (mild): supplied "that" now bracketed, "and not [that] it will be in".
+- 659D (crux 73), Migne's: the reader agrees with the flag. As printed, *omni enim inest, si contingat* is false, and the close names the premise "not possible to every". [cj:] added (both printings were read by stint 3).
+- 655B (crux 53), Migne's: the reductio contradicts the premise about *b*. Promoted from a crux to a [cj:] (both printings were read by stint 2).
+- 661B (crux 79) and 694A (crux 185): no change (the second printing is clipped at 661B; 694A is a lost letter with no reversal).
+- 681B (crux 137): our English stands as a rendering of the plate's colon. The reader would add a pointing [cj:]; NOT added, because pointing is the editor's, and the crux records both readings.
+- 654A *uno* [cj: non], 669A, 671A, 687A, 695C: confirmed as they stand.

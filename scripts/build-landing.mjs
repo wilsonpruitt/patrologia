@@ -18,6 +18,8 @@ const read = f => fs.readFileSync(path.join(ROOT, f), 'utf8');
 
 // Recently Englished is editorial: newest first. Prepend when a work ships.
 const RECENT = [
+  // — 2026-12-04 session: Boethius's Latin translation of Aristotle, Prior Analytics, two books: the figures and moods of the syllogism, modal syllogisms, reduction.
+  'pl/64/interpretatio-priorum-analyticorum-aristotelis',
   // — 2026-12-04 session: Boethius's second commentary on Porphyry's Isagoge, five books on his own translation: whether genera and species exist, and the five predicables.
   'pl/64/commentaria-in-porphyrium',
   // — 2026-12-04 session: Boethius's Introduction to Categorical Syllogisms and On the Categorical Syllogism (two books): the square of opposition, conversion, the three figures and their moods.

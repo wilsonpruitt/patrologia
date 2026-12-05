@@ -1,0 +1,462 @@
+{
+  "generated": "scripts/index-work.mjs",
+  "workIdno": 2781,
+  "textIdno": 7774,
+  "title": "Interpretatio Priorum analyticorum Aristotelis",
+  "authors": [
+    "Boetius"
+  ],
+  "authorsDisplay": [
+    "Boethius"
+  ],
+  "series": "pl",
+  "volume": 64,
+  "colFirst": "639a",
+  "colLast": "712c",
+  "counts": {
+    "scripture": 0,
+    "fontes": 0,
+    "heads": 72,
+    "headnotes": 0,
+    "unparsed": 0
+  },
+  "scripture": [],
+  "fontes": [],
+  "heads": [
+    {
+      "la": "LIBER PRIMUS",
+      "column": "639a",
+      "chunk": 0,
+      "en": "BOOK ONE"
+    },
+    {
+      "la": "CAPUT PRIMUM. De propositione, termino et syllogismo.",
+      "column": "639a",
+      "chunk": 0,
+      "en": "CHAPTER ONE. Of the proposition, the term and the syllogism."
+    },
+    {
+      "la": "CAPUT II. De conversione absolutarum propositionum.",
+      "column": "640b",
+      "chunk": 0,
+      "en": "CHAPTER II. Of the conversion of absolute propositions."
+    },
+    {
+      "la": "CAPUT III. De conversione propositionum de modo",
+      "column": "640d",
+      "chunk": 0,
+      "en": "CHAPTER III. Of the conversion of propositions of mode"
+    },
+    {
+      "la": "CAPUT IV. De modis syllogisticis et asyllogistis absolutis primae figurae.",
+      "column": "641c",
+      "chunk": 1,
+      "en": "CHAPTER IV. Of the syllogistic and asyllogistic absolute modes of the first figure."
+    },
+    {
+      "la": "CAPUT V. De syllogismis absolutis in secunda figura.",
+      "column": "643b",
+      "chunk": 2,
+      "en": "CHAPTER V. Of absolute syllogisms in the second figure."
+    },
+    {
+      "la": "CAPUT VI. De syllogismis absolutis tertiae figurae.",
+      "column": "645b",
+      "chunk": 3,
+      "en": "CHAPTER VI. Of absolute syllogisms of the third figure."
+    },
+    {
+      "la": "CAPUT VII. De tribus figuris et indirectis syllogismis ad invicem.",
+      "column": "647a",
+      "chunk": 4,
+      "en": "CHAPTER VII. Of the three figures and of indirect syllogisms in relation to one another."
+    },
+    {
+      "la": "CAPUT VIII. De syllogismis ex necessario in tribus figuris.",
+      "column": "648a",
+      "chunk": 4,
+      "en": "CHAPTER VIII. Of syllogisms from the necessary in the three figures."
+    },
+    {
+      "la": "CAPUT IX. De mixtis ex una necessaria et altera absoluta in prima figura.",
+      "column": "648c",
+      "chunk": 4,
+      "en": "CHAPTER IX. Of mixed syllogisms from one necessary and the other absolute in the first figure."
+    },
+    {
+      "la": "CAPUT X. De mixtis ex una necessaria et altera absoluta in secunda figura.",
+      "column": "649a",
+      "chunk": 5,
+      "en": "CHAPTER X. Of mixed syllogisms from one necessary and the other absolute in the second figure."
+    },
+    {
+      "la": "CAPUT XI. De syllogismis mixtis ex altera necessaria et altera absoluta in tertia figura.",
+      "column": "650a",
+      "chunk": 5,
+      "en": "CHAPTER XI. Of mixed syllogisms from the one necessary and the other absolute in the third figure."
+    },
+    {
+      "la": "CAPUT XII. De contingenti non necessario.",
+      "column": "651c",
+      "chunk": 6,
+      "en": "CHAPTER XII. Of the contingent not necessary."
+    },
+    {
+      "la": "CAPUT XIII. De syllogismis ex ambabus contingentibus in prima figura.",
+      "column": "652d",
+      "chunk": 6,
+      "en": "CHAPTER XIII. Of syllogisms from both contingent in the first figure."
+    },
+    {
+      "la": "CAPUT XIV. De syllogismis ex una absoluta et altera contingente in prima figura.",
+      "column": "654b",
+      "chunk": 7,
+      "en": "CHAPTER XIV. Of syllogisms from one absolute and the other contingent in the first figure."
+    },
+    {
+      "la": "CAPUT XV. Mixtio necessarii et contingentis in prima figura.",
+      "column": "657b",
+      "chunk": 8,
+      "en": "CHAPTER XV. Mixture of the necessary and the contingent in the first figure."
+    },
+    {
+      "la": "CAPUT XVI. De syllogismis ex ambabus contingentibus in secunda figura.",
+      "column": "659a",
+      "chunk": 9,
+      "en": "CHAPTER XVI. Of syllogisms from both contingent in the second figure."
+    },
+    {
+      "la": "CAPUT XVII. Mixtio absoluti et contingentis in secunda figura",
+      "column": "660c",
+      "chunk": 9,
+      "en": "CHAPTER XVII. Mixture of the absolute and the contingent in the second figure"
+    },
+    {
+      "la": "CAPUT XVIII. Mixtio necessarii et contingentis in secunda figura.",
+      "column": "661a",
+      "chunk": 10,
+      "en": "CHAPTER XVIII. Mixture of the necessary and the contingent in the second figure."
+    },
+    {
+      "la": "CAPUT XIX. De syllogismis ex ambabus contingentibus in tertia figura.",
+      "column": "662c",
+      "chunk": 10,
+      "en": "CHAPTER XIX. Of syllogisms from both contingent in the third figure."
+    },
+    {
+      "la": "CAPUT XX. Mixtio contingentis et inesse in tertia figura.",
+      "column": "663b",
+      "chunk": 11,
+      "en": "CHAPTER XX. Mixture of the contingent and of being in in the third figure."
+    },
+    {
+      "la": "CAPUT XXI. Mixtio necessarii et contingentis in tertia figura.",
+      "column": "664a",
+      "chunk": 11,
+      "en": "CHAPTER XXI. Mixture of the necessary and the contingent in the third figure."
+    },
+    {
+      "la": "CAPUT XXII. De syllogismo ostensivo.",
+      "column": "665a",
+      "chunk": 11,
+      "en": "CHAPTER XXII. Of the ostensive syllogism."
+    },
+    {
+      "la": "CAPUT XXIII. De syllogismo ex hypothesi.",
+      "column": "666a",
+      "chunk": 12,
+      "en": "CHAPTER XXIII. Of the syllogism from hypothesis."
+    },
+    {
+      "la": "CAPUT XXIV. De qualitate et quantitate terminorum syllogismi.",
+      "column": "666c",
+      "chunk": 12,
+      "en": "CHAPTER XXIV. Of the quality and quantity of the terms of the syllogism."
+    },
+    {
+      "la": "CAPUT XXV. De numero terminorum syllogismi.",
+      "column": "667a",
+      "chunk": 12,
+      "en": "CHAPTER XXV. Of the number of the terms of the syllogism."
+    },
+    {
+      "la": "CAPUT XXVI. De numero propositionum et prosyllogismis.",
+      "column": "667d",
+      "chunk": 12,
+      "en": "CHAPTER XXVI. Of the number of the propositions, and of prosyllogisms."
+    },
+    {
+      "la": "CAPUT XXVII. De problematis, hoc est propositis in unaquaque figura facile et difficile construendis et destruendis.",
+      "column": "668c",
+      "chunk": 13,
+      "en": "CHAPTER XXVII. Of problems, that is, of things proposed, to be constructed and destroyed easily and with difficulty in each figure."
+    },
+    {
+      "la": "CAPUT XXVIII. De abundantia propositionum.",
+      "column": "669b",
+      "chunk": 13,
+      "en": "CHAPTER XXVIII. Of the abundance of propositions."
+    },
+    {
+      "la": "CAPUT XXIX. Medii syllogismorum inveniendi regulae.",
+      "column": "670c",
+      "chunk": 14,
+      "en": "CHAPTER XXIX. Rules for finding the middle of syllogisms."
+    },
+    {
+      "la": "CAPUT XXX. De syllogismis assertoriis ad impossibile, et reliquis qui ex hypothesi.",
+      "column": "672c",
+      "chunk": 15,
+      "en": "CHAPTER XXX. Of assertoric syllogisms to the impossible, and of the rest which are from hypothesis."
+    },
+    {
+      "la": "CAPUT XXXI. Quod omnium scientiarum syllogismi superioribus praeceptis efficiantur.",
+      "column": "673d",
+      "chunk": 15,
+      "en": "CHAPTER XXXI. That the syllogisms of all the sciences are brought about by the precepts above."
+    },
+    {
+      "la": "CAPUT XXXII. De divisione et ejus syllogismo.",
+      "column": "674c",
+      "chunk": 16,
+      "en": "CHAPTER XXXII. Of division and its syllogism."
+    },
+    {
+      "la": "CAPUT XXXIII. De resolutione syllogismorum in propositiones.",
+      "column": "675c",
+      "chunk": 16,
+      "en": "CHAPTER XXXIII. Of the resolution of syllogisms into propositions."
+    },
+    {
+      "la": "CAPUT XXXIV. De resolutione in terminos.",
+      "column": "676b",
+      "chunk": 16,
+      "en": "CHAPTER XXXIV. Of resolution into terms."
+    },
+    {
+      "la": "CAPUT XXXV. De necessario et thesi terminorum.",
+      "column": "676d",
+      "chunk": 16,
+      "en": "CHAPTER XXXV. Of the necessary and of the thesis of terms."
+    },
+    {
+      "la": "CAPUT XXXVI. De ecthesi terminorum.",
+      "column": "677b",
+      "chunk": 17,
+      "en": "CHAPTER XXXVI. Of the ecthesis of terms."
+    },
+    {
+      "la": "CAPUT XXXVII. De ecthesi terminorum compositorum et obliquorum syllogismi.",
+      "column": "677d",
+      "chunk": 17,
+      "en": "CHAPTER XXXVII. Of the ecthesis of composite terms, and of oblique syllogisms."
+    },
+    {
+      "la": "CAPUT XXXVIII. De anadiplosi et thesi syllogismorum, hoc est de geminatione et positione.",
+      "column": "679a",
+      "chunk": 17,
+      "en": "CHAPTER XXXVIII. Of the anadiplosis and the thesis of syllogisms, that is, of the doubling and the position."
+    },
+    {
+      "la": "CAPUT XXXIX. Pro debita resolutione praecepta.",
+      "column": "679d",
+      "chunk": 18,
+      "en": "CHAPTER XXXIX. Precepts for due resolution."
+    },
+    {
+      "la": "CAPUT XL. De resolutione syllogismorum ad impossibile et ex hypothesi.",
+      "column": "681a",
+      "chunk": 18,
+      "en": "CHAPTER XL. Of the resolution of syllogisms to the impossible and from hypothesis."
+    },
+    {
+      "la": "CAPUT XLI. De reciproca reductione syllogismorum unius figurae in aliam.",
+      "column": "681c",
+      "chunk": 19,
+      "en": "CHAPTER XLI. Of the reciprocal reduction of the syllogisms of one figure into another."
+    },
+    {
+      "la": "CAPUT XLII. De syllogismis infinitis, et regulis consequentiarum.",
+      "column": "683a",
+      "chunk": 20,
+      "en": "CHAPTER XLII. Of infinite syllogisms, and of the rules of consequences."
+    },
+    {
+      "la": "LIBER SECUNDUS.",
+      "column": "686a",
+      "chunk": 20,
+      "en": "BOOK TWO"
+    },
+    {
+      "la": "CAPUT PRIMUM.",
+      "column": "686a",
+      "chunk": 21,
+      "en": "CHAPTER ONE."
+    },
+    {
+      "la": "CAPUT II. Quod ex falsis in prima figura verum colligatur.",
+      "column": "686b",
+      "chunk": 22,
+      "en": "CHAPTER II. That from the false the true is collected in the first figure."
+    },
+    {
+      "la": "CAPUT III. Quod colligatur verum ex falsis in secunda figura.",
+      "column": "688d",
+      "chunk": 23,
+      "en": "CHAPTER III. That the true is collected from the false in the second figure."
+    },
+    {
+      "la": "CAPUT IV. Quod ex falsis verum identidem colligatur in tertia figura.",
+      "column": "690b",
+      "chunk": 24,
+      "en": "CHAPTER IV. That from the false the true is again collected in the third figure."
+    },
+    {
+      "la": "CAPUT V. De circulari ostensione in prima figura",
+      "column": "692a",
+      "chunk": 25,
+      "en": "CHAPTER V. On circular showing in the first figure"
+    },
+    {
+      "la": "CAPUT VI. De eadem cyclica circulari ostensione in secunda figura.",
+      "column": "693c",
+      "chunk": 25,
+      "en": "CHAPTER VI. On the same cyclic circular showing in the second figure."
+    },
+    {
+      "la": "CAPUT VII. De cyclica ratiocinatione in tertia figura.",
+      "column": "694a",
+      "chunk": 26,
+      "en": "CHAPTER VII. On cyclic reasoning in the third figure."
+    },
+    {
+      "la": "CAPUT VIII. De syllogismo conversivo.",
+      "column": "695a",
+      "chunk": 26,
+      "en": "CHAPTER VIII. On the conversive syllogism."
+    },
+    {
+      "la": "CAPUT IX. De syllogismo conversivo in secunda figura.",
+      "column": "695d",
+      "chunk": 26,
+      "en": "CHAPTER IX. On the conversive syllogism in the second figure."
+    },
+    {
+      "la": "CAPUT X. De syllogismo conversivo in tertia figura.",
+      "column": "696c",
+      "chunk": 27,
+      "en": "CHAPTER X. On the conversive syllogism in the third figure."
+    },
+    {
+      "la": "CAPUT XI. De syllogismo per impossibile.",
+      "column": "697c",
+      "chunk": 28,
+      "en": "CHAPTER XI. On the syllogism through the impossible."
+    },
+    {
+      "la": "CAPUT XII. De syllogismo per impossibile in secunda figura.",
+      "column": "699a",
+      "chunk": 28,
+      "en": "CHAPTER XII. On the syllogism through the impossible in the second figure."
+    },
+    {
+      "la": "CAPUT XIII. De ostensione per impossibile in tertia figura.",
+      "column": "699c",
+      "chunk": 28,
+      "en": "CHAPTER XIII. On showing through the impossible in the third figure."
+    },
+    {
+      "la": "CAPUT XIV. Quo justa, et quae ad impossibile ducit demonstratio, differant.",
+      "column": "699d",
+      "chunk": 29,
+      "en": "CHAPTER XIV. In what the just demonstration, and that which leads to the impossible, differ."
+    },
+    {
+      "la": "CAPUT XV. De ratiocinatione ex oppositis.",
+      "column": "701b",
+      "chunk": 29,
+      "en": "CHAPTER XV. On reasoning from opposites."
+    },
+    {
+      "la": "CAPUT XVI. De ratiocinatione ex oppositis in secunda figura.",
+      "column": "701c",
+      "chunk": 29,
+      "en": "CHAPTER XVI. On reasoning from opposites in the second figure."
+    },
+    {
+      "la": "CAPUT XVII. De syllogismo ex oppositis in tertia figura.",
+      "column": "702a",
+      "chunk": 30,
+      "en": "CHAPTER XVII. On the syllogism from opposites in the third figure."
+    },
+    {
+      "la": "CAPUT XVIII. De petitione principii.",
+      "column": "703a",
+      "chunk": 30,
+      "en": "CHAPTER XVIII. On the asking for the beginning."
+    },
+    {
+      "la": "CAPUT XIX. De non propter hoc accidere falsum.",
+      "column": "704a",
+      "chunk": 31,
+      "en": "CHAPTER XIX. On the false befalling not on account of this."
+    },
+    {
+      "la": "CAPUT XX. De falsa ratiocinatione, catasyllogismo, hoc est corratiocinatione, et elencho.",
+      "column": "705a",
+      "chunk": 31,
+      "en": "CHAPTER XX. On false reasoning, the catasyllogismus, that is, corratiocination, and the elenchus."
+    },
+    {
+      "la": "CAPUT XXI. De fallacia secundum opinionem.",
+      "column": "706a",
+      "chunk": 32,
+      "en": "CHAPTER XXI. On fallacy according to opinion."
+    },
+    {
+      "la": "CAPUT XXII. De conversionibus terminorum.",
+      "column": "707c",
+      "chunk": 33,
+      "en": "CHAPTER XXII. On the conversions of the terms."
+    },
+    {
+      "la": "CAPUT XXIII. De epagoge, id est inductione.",
+      "column": "708c",
+      "chunk": 33,
+      "en": "CHAPTER XXIII. On the epagoge, that is, induction."
+    },
+    {
+      "la": "CAPUT XXIV. De paradigmate, hoc est exemplo.",
+      "column": "709a",
+      "chunk": 33,
+      "en": "CHAPTER XXIV. On the paradigma, that is, example."
+    },
+    {
+      "la": "CAPUT XXV. De apagoge deductioneque.",
+      "column": "709c",
+      "chunk": 34,
+      "en": "CHAPTER XXV. On the apagoge and deduction."
+    },
+    {
+      "la": "CAPUT XXVI. De instantia, quam enstasin dicunt.",
+      "column": "710a",
+      "chunk": 34,
+      "en": "CHAPTER XXVI. On the instance, which they call enstasis."
+    },
+    {
+      "la": "CAPUT XXVII. De eicote, hoc est consentaneo signo, indicio, et enthymemate.",
+      "column": "710d",
+      "chunk": 34,
+      "en": "CHAPTER XXVII. On the eicos, that is, the consentaneous, the sign, the indication, and the enthymeme."
+    },
+    {
+      "la": "CAPUT XXVIII. De syllogismo physiognomico.",
+      "column": "712a",
+      "chunk": 35,
+      "en": "CHAPTER XXVIII. On the physiognomic syllogism."
+    }
+  ],
+  "headnotes": [],
+  "unparsed": [],
+  "proseNotes": []
+}
