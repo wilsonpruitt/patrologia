@@ -1,0 +1,61 @@
+{
+ "_note": "Stint-scoped plate-read record, C8c (stint 3) for 7774, 2026-12-04. MERGE INTO data/plate-reads.json under works.7774. Corners read FIRST on every page. Pages 331 (from 651D), 332, 333, 334, 335 (to 659A) collated WORD BY WORD against chunks 0006-0008 (depth 'full'); second printing calibrated at the corners (w2 p323 = (651)/652, p324 = (653)/654, p325 = 655/656, p326 = 659/660; the w2 scan has no leaf for cols 657/658) and consulted at the marker, crux and patch sites. RESULT: TEI agrees with our scan word for word except one pending patch (651D 'opposito' -> plate 'opposita'); no foot notes, no Greek, no figures; paragraph breaks as in the TEI. 3 [cj:] fired, 0 [sic:]/[var:]/[d:]/[ed:]/[nt:].",
+ "7774": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 11)/2, corners read on p331 = 651/652, p332 = 653/654, p333 = 655/656, p334 = 657/658, p335 = 659/660",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing). Calibrated at the corners: p323 = (651)/652, p324 = (653)/654 (left corner clipped), p325 = 655/656, p326 = 659/660 (page = (col - 7)/2 from 659). NO leaf for 657/658 in this scan. Consulted at 651D-652A, 654A, 655A-B, 656A, 656C.",
+  "reads": [
+   {
+    "page": "p331",
+    "from": "0651D",
+    "to": "0652D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "651 / 652",
+    "found": "CAPUT XII (head as TEI) at 651D; collated word by word against chunk 0006 to the end of 652D: agrees, except 651D 'quare et opposita his' (first printing final letter worn; second printing p323 'opposita' clean; TEI 'opposito'): pending TEI patch, English 'the opposites to these'. Printed as in TEI, both printings: 652A 'Erit ergo contingens necessarium, et non necessarium contingens' ([cj:]). Second printing difference, first construes: 651D 'manifestam'. No foot notes, no Greek, no figures; no paragraph break the TEI lacks."
+   },
+   {
+    "page": "p332",
+    "from": "0653A",
+    "to": "0654D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "653 / 654",
+    "found": "CAPUT XIII, CAPUT XIV (heads as TEI). Collated word by word against chunks 0006-0007: agrees. Printed as in TEI, both printings (w2 p324): 654A 'nam necessarium uno erat contingens' ([cj:]). 654D 'Primum autem dicendum' sits flush in the run of the paragraph (no break). No foot notes, no Greek, no figures."
+   },
+   {
+    "page": "p333",
+    "from": "0655A",
+    "to": "0656D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "655 / 656",
+    "found": "Collated word by word against chunk 0007: agrees. Paragraph break 656B 'Si autem privativum' as in TEI. Printed as in TEI, both printings (w2 p325): 655A 'nam sic dicitur de d' (crux); 655B 'Sed positum erat omni c contingere inesse' (crux); 656A 'sed necesse est aliquem' (crux); 656C 'non erit syllogismus nullo modo' ([cj:]). Second printing differences, first construes: 655A 'porpositiones', 'simul esse necessario, sed etiam necessarium possibile'. No foot notes, no Greek, no figures."
+   },
+   {
+    "page": "p334",
+    "from": "0657A",
+    "to": "0658D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "657 / 658",
+    "found": "End of CAPUT XIV, CAPUT XV (head as TEI). Collated word by word against chunks 0007-0008: agrees. Printed as in TEI: 658D 'Nec quando indefinitae sumuntur propositiones, aut utraeque particulares, non sic erit syllogismus' ([cj:]); first printing only, the second-printing scan lacks this leaf. No foot notes, no Greek, no figures."
+   },
+   {
+    "page": "p335",
+    "from": "0659A",
+    "to": "0659A",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "659 / 660",
+    "found": "Top of the left column 659A to 'per praedictas figuras.' collated word by word against the end of chunk 0008: agrees. CAPUT XVI follows (chunk 0009, next stint); the rest of the page not collated this stint."
+   }
+  ]
+ }
+}

@@ -23,3 +23,22 @@ Suggested patches (for `data/tei-patches/7774.json` at the next re-chunk):
 Printing differences where the TEI follows the first printing and construes (nothing changes; recorded in `cruces.md`): 646A
 first `necesse est fieri`, second `necesse et fieri`; 646D first `p omni r insit`, second `p omnis r in-|sit`; 648D first `tale esse b`,
 second `tale esset b`; 650C first `privativa et non necessaria`, second `… non necessario`.
+
+## Stint 3 (C8c, chunks 0006–0008, cols 651D–659A), read at the plate 2026-12-04
+
+Second printing calibrated at the corners for this range: w2 p323 = (651)/652, p324 = (653)/654 (left corner clipped), p325 =
+655/656, **p326 = 659/660**. ⚠ The second-printing scan has NO leaf for cols 657/658 (p325 ends at 656D, p326 begins at 659A):
+from 659 on its map is page = (col − 7)/2.
+
+| idno | col | chunk / sentence | TEI reads | plate reads | pages |
+|---|---|---|---|---|---|
+| 7774 | 0651D | 0006 / p2 s5 | `quare et opposito` ⏎ `his contingit esse` (TEI line 883–884) | first printing `opposit` + a worn final letter (an *a* by its shape, not clean); second printing `opposita` clean. *opposita his* "the opposites to these" construes with *eadem erunt*; *opposito* does not agree with anything. Digitization fault | p331 (300 dpi); w2 p323 |
+
+Suggested patch (for `data/tei-patches/7774.json` at the next re-chunk):
+- `col` = `0651D`, `find` = `quare et opposito` (unique in `sources/pl/tei/7774.xml`, confirmed), `replace` = `quare et opposita`,
+  `why` = "Our scan p331 col 651D prints `opposita` (final letter worn); the second printing p323 prints `opposita` clean. The TEI's
+  `opposito` is a digitization fault; the English renders the plate (\"the opposites to these\")."
+
+Printing differences where the TEI follows the first printing and construes (nothing changes; recorded in `cruces.md`): 651D second
+`manifestam` (first `manifestum`); 655A second `porpositiones` (first `propositiones`), second `simul esse necessario, sed etiam
+necessarium possibile` (first `simul esse necessarium, sed etiam possibili possibile`).
