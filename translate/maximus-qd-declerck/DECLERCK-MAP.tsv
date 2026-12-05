@@ -1,0 +1,332 @@
+unit	series	pdf_page	ed_page	line_start	pdf_page_end	ed_page_end	line_end	lines	pg_col	migne_q	crossrefs	note
+1	main	257	3	1	257	3	11	11	-	-	-	-
+2	main	257	3	1	258	4	20	20	-	-	-	-
+3	main	258	4	1	258	4	7	7	817AB	38	I,38	-
+4	main	258	4	1	259	5	9	9	-	-	-	-
+5	main	259	5	1	259	5	27	27	-	-	-	-
+6	main	260	6	1	260	6	15	15	817BC	39	I,39	-
+7	main	260	6	1	261	7	12	12	817CD	40	I,40	-
+8	main	261	7	1	261	7	16	16	-	-	III,3	-
+9	main	262	8	1	263	9	35	35	-	-	-	-
+10	main	263	9	1	263	9	19	19	-	-	-	-
+11	main	263	9	1	264	10	11	11	-	-	-	-
+12	main	264	10	1	264	10	9	9	-	-	III,4	-
+13	main	264	10	1	265	11	10	10	820A	41	I,41	-
+14	main	265	11	1	265	11	12	12	820BC	42	I,42 III,5	-
+15	main	266	12	1	266	12	13	13	820C	43	I,43	-
+16	main	266	12	1	267	13	15	15	820C-821A	44	I,44	textus selectoris variant in apparatus
+17	main	267	13	1	270	16	91	91	852C-856B	79	I,80	-
+18	main	270	16	1	271	17	27	27	-	-	-	-
+19	main	271	17	1	272	18	21	21	796AC	13	I,13	-
+20	main	272	18	1	273	19	16	16	-	-	-	-
+21	main	273	19	1	274	20	15	15	-	-	III,6	-
+22	main	274	20	1	274	20	18	18	-	-	-	-
+23	main	274	20	1	275	21	14	14	-	-	-	-
+24	main	275	21	1	275	21	7	7	-	-	II,26	-
+25	main	275	21	1	276	22	21	21	-	-	-	-
+26	main	276	22	1	276	22	7	7	-	-	-	-
+27	main	276	22	1	277	23	15	15	-	-	-	-
+28	main	277	23	1	277	23	17	17	-	-	III,7	-
+29	main	278	24	1	279	25	44	44	-	-	-	-
+30	main	279	25	1	280	26	39	39	-	-	-	-
+31	main	280	26	1	280	26	10	10	-	-	-	-
+32	main	281	27	1	281	27	10	10	-	-	-	attributed to Cyril of Alexandria in title
+33	main	281	27	1	282	28	14	14	821BC	46	I,46	-
+34	main	282	28	1	282	28	12	12	-	-	-	-
+35	main	282	28	1	283	29	40	40	-	-	-	-
+36	main	284	30	1	284	30	13	13	821C-824A	47	I,47 III,8	-
+37	main	284	30	1	285	31	21	21	-	-	-	-
+38	main	285	31	1	286	32	28	28	-	-	III,9	bracketed variant [Peri tou autou allos] at lines 24-28 (ed32)
+39	main	286	32	1	287	33	34	34	-	-	III,10	-
+40	main	287	33	1	288	34	15	15	796C-797A	14	I,14 II,16	-
+41	main	288	34	1	289	35	42	42	-	-	-	-
+42	main	290	36	1	290	36	8	8	-	-	-	-
+43	main	290	36	1	291	37	15	15	-	-	II,19	-
+44	main	291	37	1	292	38	27	27	-	-	II,22	-
+45	main	292	38	1	292	38	10	10	-	-	-	-
+46	main	292	38	1	293	39	25	25	-	-	-	-
+47	main	293	39	1	294	40	27	27	-	-	-	-
+48	main	294	40	1	296	42	47	47	-	-	-	-
+49	main	296	42	1	296	42	20	20	-	-	-	-
+50	main	297	43	1	297	43	5	5	797AB	15	I,15 III,11	-
+51	main	297	43	1	297	43	4	4	824B	48	I,48	-
+52	main	297	43	1	298	44	10	10	-	-	-	-
+53	main	298	44	1	298	44	16	16	-	-	-	-
+54	main	298	44	1	299	45	9	9	-	-	-	-
+55	main	299	45	1	299	45	11	11	-	-	-	-
+56	main	299	45	1	300	46	11	11	-	-	-	-
+57	main	300	46	1	300	46	9	9	-	-	-	-
+58	main	300	46	1	300	46	7	7	-	-	-	-
+59	main	300	46	1	301	47	20	20	824BD	49	I,49 III,12	-
+60	main	302	48	1	302	48	7	7	797B-800A	16	I,16 I,50	-
+61	main	302	48	1	302	48	11	11	-	-	-	-
+62	main	303	49	1	303	49	6	6	-	-	-	-
+63	main	303	49	1	304	50	28	28	-	-	-	-
+64	main	304	50	1	305	51	36	36	-	-	-	-
+65	main	305	51	1	305	51	7	7	-	-	-	-
+66	main	305	51	1	306	52	8	8	-	-	-	-
+67	main	306	52	1	306	52	17	17	-	-	-	-
+68	main	306	52	1	307	53	22	22	-	-	-	-
+69	main	307	53	1	307	53	7	7	-	-	-	-
+70	main	308	54	1	308	54	8	8	824D-825A	50	I,51	-
+71	main	308	54	1	308	54	11	11	-	-	-	-
+72	main	309	55	1	309	55	5	5	800A	17	I,17 III,13	-
+73	main	309	55	1	310	56	30	30	-	-	-	-
+74	main	310	56	1	310	56	3	3	800B	18	I,18	-
+75	main	310	56	1	311	57	12	12	825AB	51	I,52	-
+76	main	311	57	1	312	58	20	20	-	-	-	-
+77	main	312	58	1	312	58	17	17	825B	52	I,53	-
+78	main	313	59	1	314	60	22	22	800B-801A	19	I,19 III,14	-
+79	main	314	60	1	314	60	20	20	-	-	-	-
+80	main	314	60	1	318	64	134	134	-	-	-	-
+81	main	318	64	1	319	65	6	6	-	-	III,15	-
+82	main	319	65	1	319	65	16	16	-	-	-	-
+83	main	319	65	1	320	66	7	7	801AB	20	I,20 III,16	-
+84	main	320	66	1	321	67	15	15	825BD	53	I,54	-
+85	main	321	67	1	321	67	7	7	801BC	21	I,21	-
+86	main	321	67	1	322	68	3	3	801CD	22	I,22 II,4 III,17	-
+87	main	322	68	1	322	68	12	12	-	-	III,18	-
+88	main	322	68	1	322	68	7	7	-	-	-	-
+89	main	323	69	1	323	69	9	9	-	-	-	-
+90	main	323	69	1	324	70	23	23	825D-828B	54	I,55	-
+91	main	324	70	1	325	71	14	14	801D-804A	23	I,23 III,19	-
+92	main	325	71	1	326	72	30	30	-	-	-	-
+93	main	326	72	1	326	72	10	10	-	-	-	-
+94	main	326	72	1	327	73	20	20	-	-	-	-
+95	main	327	73	1	327	73	12	12	-	-	-	-
+96	main	327	73	1	328	74	9	9	-	-	III,20	-
+97	main	328	74	1	328	74	9	9	-	-	III,21	-
+98	main	328	74	1	329	75	14	14	-	-	-	-
+99	main	329	75	1	330	76	35	35	-	-	-	-
+100	main	330	76	1	330	76	10	10	-	-	III,22	-
+101	main	331	77	1	331	77	9	9	-	-	-	-
+102	main	331	77	1	331	77	14	14	828BC	55	I,56	-
+103	main	332	78	1	332	78	11	11	-	-	-	-
+104	main	332	78	1	333	79	20	20	-	-	-	-
+105	main	333	79	1	334	80	26	26	-	-	-	-
+106	main	334	80	1	334	80	5	5	828D	56	I,57	-
+107	main	334	80	1	334	80	14	14	-	-	-	-
+108	main	335	81	1	335	81	8	8	-	-	III,23	-
+109	main	335	81	1	335	81	13	13	-	-	-	-
+110	main	336	82	1	336	82	12	12	829AB	57	I,58	-
+111	main	336	82	1	336	82	8	8	-	-	-	-
+112	main	337	83	1	337	83	12	12	-	-	III,24	-
+113	main	337	83	1	338	84	20	20	-	-	-	-
+114	main	338	84	1	338	84	12	12	-	-	-	-
+115	main	338	84	1	338	84	12	12	-	-	-	-
+116	main	339	85	1	339	85	24	24	-	-	-	-
+117	main	339	85	1	340	86	7	7	-	-	-	-
+118	main	340	86	1	341	87	31	31	-	-	-	-
+119	main	341	87	1	341	87	25	25	-	-	-	-
+120	main	342	88	1	342	88	20	20	812B-813A	32	I,32	-
+121	main	343	89	1	343	89	29	29	-	-	-	-
+122	main	344	90	1	345	91	35	35	-	-	-	-
+123	main	345	91	1	345	91	8	8	829B-832A	58	I,59 III,25	-
+124	main	345	91	1	346	92	13	13	-	-	-	-
+125	main	346	92	1	346	92	7	7	-	-	-	-
+126	main	346	92	1	347	93	20	20	832AB	59	I,60 III,26	-
+127	main	347	93	1	348	94	19	19	832C-833A	60	I,61	-
+128	main	348	94	1	348	94	8	8	-	-	-	-
+129	main	348	94	1	349	95	20	20	-	-	-	-
+130	main	349	95	1	349	95	5	5	-	-	-	-
+131	main	349	95	1	349	95	10	10	-	-	-	-
+132	main	350	96	1	350	96	11	11	-	-	-	-
+133	main	350	96	1	350	96	9	9	-	-	II,15	-
+134	main	350	96	1	351	97	11	11	-	-	-	-
+135	main	351	97	1	351	97	5	5	-	-	II,24	-
+136	main	351	97	1	351	97	12	12	-	-	-	-
+137	main	352	98	1	352	98	23	23	-	-	-	-
+138	main	352	98	1	353	99	11	11	-	-	-	-
+139	main	353	99	1	353	99	16	16	-	-	-	-
+140	main	353	99	1	354	100	12	12	-	-	II,20	-
+141	main	354	100	1	354	100	12	12	-	-	-	-
+142	main	355	101	1	355	101	21	21	833AC	61	I,62 II,21	-
+143	main	356	102	1	356	102	9	9	845AB	72	I,73	-
+144	main	356	102	1	356	102	9	9	-	-	-	-
+145	main	357	103	1	357	103	17	17	-	-	-	-
+146	main	357	103	1	358	104	21	21	-	-	-	-
+147	main	358	104	1	358	104	20	20	-	-	-	-
+148	main	359	105	1	359	105	21	21	-	-	-	-
+149	main	359	105	1	360	106	8	8	833CD	62	I,63 II,25	-
+150	main	360	106	1	360	106	9	9	-	-	-	-
+151	main	360	106	1	361	107	11	11	833D-836A	63	I,64	-
+152	main	361	107	1	361	107	9	9	-	-	-	-
+153	main	361	107	1	361	107	11	11	-	-	-	-
+154	main	362	108	1	362	108	12	12	-	-	-	-
+155	main	362	108	1	363	109	18	18	-	-	-	-
+156	main	363	109	1	363	109	5	5	-	-	-	-
+157	main	363	109	1	364	110	13	13	-	-	II,2	-
+158	main	364	110	1	364	110	16	16	-	-	-	-
+159	main	364	110	1	365	111	22	22	845B-848A	73	I,74 II,10	-
+160	main	365	111	1	366	112	6	6	848AB	74	I,75	-
+161	main	366	112	1	367	113	22	22	848B-849B	75	I,76	-
+162	main	367	113	1	367	113	15	15	836A-837B	64	I,65	-
+163	main	368	114	1	368	114	21	21	-	-	-	-
+164	main	368	114	1	369	115	21	21	837BC	65	I,66	-
+165	main	369	115	1	370	116	16	16	-	-	-	-
+166	main	370	116	1	370	116	5	5	-	-	-	-
+167	main	370	116	1	370	116	11	11	-	-	-	lacuna (***) marked at end of ed116 line 11
+168	main	371	117	1	371	117	25	25	-	-	-	question lost in lacuna (*** at ed117 line 1)
+169	main	372	118	1	372	118	18	18	-	-	-	-
+170	main	372	118	1	373	119	10	10	-	-	-	-
+171	main	373	119	1	373	119	10	10	-	-	-	-
+172	main	373	119	1	373	119	7	7	-	-	-	-
+173	main	374	120	1	374	120	16	16	-	-	-	-
+174	main	374	120	1	374	120	8	8	-	-	-	-
+175	main	375	121	1	375	121	13	13	-	-	-	-
+176	main	375	121	1	375	121	9	9	-	-	-	-
+177	main	375	121	1	376	122	12	12	-	-	-	-
+178	main	376	122	1	376	122	9	9	-	-	-	-
+179	main	376	122	1	377	123	6	6	804AB	24	I,24	-
+180	main	377	123	1	377	123	16	16	-	-	-	-
+181	main	377	123	1	378	124	11	11	-	-	-	-
+182	main	378	124	1	378	124	10	10	-	-	-	-
+183	main	378	124	1	379	125	19	19	-	-	-	-
+184	main	379	125	1	379	125	19	19	-	-	-	-
+185	main	380	126	1	380	126	20	20	-	-	-	-
+186	main	380	126	1	381	127	7	7	-	-	II,1	-
+187	main	381	127	1	382	128	33	33	-	-	-	-
+188	main	382	128	1	382	128	14	14	-	-	-	breaks off in lacuna (*** *** ***) at ed128 line 14; no answer completed
+189	main	383	129	1	385	131	44	44	805A-808A	26	I,26	-
+190	main	385	131	1	386	132	45	45	-	-	-	-
+191	main	386	132	1	388	134	63	63	-	-	-	-
+192	main	388	134	1	389	135	15	15	-	-	-	-
+193	main	389	135	1	390	136	23	23	-	-	-	-
+194	main	390	136	1	390	136	14	14	-	-	-	-
+195	main	390	136	1	390	136	4	4	-	-	-	question breaks off in lacuna (*** *** ***) at ed136 line 4; end of main series; no answer printed
+I,1	I	391	137	1	391	137	8	8	785C	1	-	-
+I,2	I	392	138	1	392	138	5	5	788A	2	-	-
+I,3	I	392	138	1	393	139	13	13	788AB	3	II,3	-
+I,4	I	393	139	1	393	139	8	8	788B-789A	4	II,12	-
+I,5	I	394	140	1	394	140	7	7	789AB	5	-	-
+I,6	I	394	140	1	394	140	7	7	789B	6	-	-
+I,7	I	395	141	1	395	141	5	5	789C	7	-	-
+I,8	I	395	141	1	395	141	6	6	792A	8	-	-
+I,9	I	395	141	1	396	142	9	9	792AB	9	-	-
+I,10	I	396	142	1	397	143	13	13	792B-793A	10	-	-
+I,11	I	397	143	1	397	143	7	7	793A	11	-	-
+I,12	I	397	143	1	398	144	19	19	793B-796A	12	-	-
+I,13	I	398	144	0	398	144	0	0	-	-	19	STUB (cross-ref to main Qu. 19)
+I,14	I	398	144	0	398	144	0	0	-	-	40 II,16	STUB (cross-ref to main Qu. 40)
+I,15	I	398	144	0	398	144	0	0	-	-	50 III,11	STUB (cross-ref to main Qu. 50)
+I,16	I	398	144	0	398	144	0	0	-	-	60 I,50	STUB (cross-ref to main Qu. 60)
+I,17	I	398	144	0	398	144	0	0	-	-	72 III,13	STUB (cross-ref to main Qu. 72)
+I,18	I	399	145	0	399	145	0	0	-	-	74	STUB (cross-ref to main Qu. 74)
+I,19	I	399	145	0	399	145	0	0	-	-	78 III,14	STUB (cross-ref to main Qu. 78)
+I,20	I	399	145	0	399	145	0	0	-	-	83 III,16	STUB (cross-ref to main Qu. 83)
+I,21	I	399	145	0	399	145	0	0	-	-	85	STUB (cross-ref to main Qu. 85)
+I,22	I	399	145	0	399	145	0	0	-	-	86 II,4 III,17	STUB (cross-ref to main Qu. 86)
+I,23	I	399	145	0	399	145	0	0	-	-	91 III,19	STUB (cross-ref to main Qu. 91)
+I,24	I	399	145	0	399	145	0	0	-	-	179	STUB (cross-ref to main Qu. 179)
+I,25	I	399	145	1	399	145	12	12	804B-805A	25	II,17	-
+I,26	I	400	146	0	400	146	0	0	-	-	189	STUB (cross-ref to main Qu. 189)
+I,27	I	400	146	1	400	146	11	11	808AB	27	-	-
+I,28	I	401	147	1	402	148	20	20	808B-809B	28	II,5	-
+I,29	I	402	148	1	402	148	2	2	809B	29	-	-
+I,30	I	402	148	1	403	149	10	10	809B-812A	30	-	-
+I,31	I	403	149	1	404	150	10	10	812AB	31	-	-
+I,32	I	404	150	0	404	150	0	0	-	-	120	STUB (cross-ref to main Qu. 120)
+I,33	I	404	150	1	404	150	10	10	813AB	33	-	-
+I,34	I	405	151	1	405	151	7	7	813B	34	-	-
+I,35	I	405	151	1	406	152	18	18	813B-816A	35	-	-
+I,36	I	406	152	1	406	152	6	6	816AB	36	-	-
+I,37	I	406	152	1	407	153	14	14	816B-817A	37	II,13	-
+I,38	I	407	153	0	407	153	0	0	-	-	3	STUB (cross-ref to main Qu. 3)
+I,39	I	407	153	0	407	153	0	0	-	-	6	STUB (cross-ref to main Qu. 6)
+I,40	I	407	153	0	407	153	0	0	-	-	7	STUB (cross-ref to main Qu. 7)
+I,41	I	407	153	0	407	153	0	0	-	-	13	STUB (cross-ref to main Qu. 13)
+I,42	I	407	153	0	407	153	0	0	-	-	14 III,5	STUB (cross-ref to main Qu. 14)
+I,43	I	407	153	0	407	153	0	0	-	-	15	STUB (cross-ref to main Qu. 15)
+I,44	I	407	153	0	407	153	0	0	-	-	16	STUB (cross-ref to main Qu. 16)
+I,45	I	407	153	1	408	154	10	10	821AB	45	-	-
+I,46	I	408	154	0	408	154	0	0	-	-	33	STUB (cross-ref to main Qu. 33)
+I,47	I	408	154	0	408	154	0	0	-	-	36 III,8	STUB (cross-ref to main Qu. 36)
+I,48	I	408	154	0	408	154	0	0	-	-	51	STUB (cross-ref to main Qu. 51)
+I,49	I	408	154	0	408	154	0	0	-	-	59 III,12	STUB (cross-ref to main Qu. 59)
+I,50	I	408	154	0	408	154	0	0	-	-	60 I,16	STUB (cross-ref to main Qu. 60)
+I,51	I	408	154	0	408	154	0	0	-	-	70	STUB (cross-ref to main Qu. 70)
+I,52	I	408	154	0	408	154	0	0	-	-	75	STUB (cross-ref to main Qu. 75)
+I,53	I	408	154	0	408	154	0	0	-	-	77	STUB (cross-ref to main Qu. 77)
+I,54	I	408	154	0	408	154	0	0	-	-	84	STUB (cross-ref to main Qu. 84)
+I,55	I	408	154	0	408	154	0	0	-	-	90	STUB (cross-ref to main Qu. 90)
+I,56	I	408	154	0	408	154	0	0	-	-	102	STUB (cross-ref to main Qu. 102)
+I,57	I	408	154	0	408	154	0	0	-	-	106	STUB (cross-ref to main Qu. 106)
+I,58	I	408	154	0	408	154	0	0	-	-	110	STUB (cross-ref to main Qu. 110)
+I,59	I	408	154	0	408	154	0	0	-	-	123 III,25	STUB (cross-ref to main Qu. 123)
+I,60	I	408	154	0	408	154	0	0	-	-	126 III,26	STUB (cross-ref to main Qu. 126)
+I,61	I	408	154	0	408	154	0	0	-	-	127	STUB (cross-ref to main Qu. 127)
+I,62	I	408	154	0	408	154	0	0	-	-	142 II,21	STUB (cross-ref to main Qu. 142)
+I,63	I	408	154	0	408	154	0	0	-	-	149 II,25	STUB (cross-ref to main Qu. 149)
+I,64	I	408	154	0	408	154	0	0	-	-	151	STUB (cross-ref to main Qu. 151)
+I,65	I	408	154	0	408	154	0	0	-	-	162	STUB (cross-ref to main Qu. 162)
+I,66	I	408	154	0	408	154	0	0	-	-	164	STUB (cross-ref to main Qu. 164)
+I,67	I	409	155	1	409	155	17	17	837D-840A	66	-	-
+I,68	I	409	155	1	412	158	51	51	840B-841C	67	II,27	-
+I,69	I	412	158	1	412	158	9	9	841D-844A	[68]	-	entire unit printed in square brackets
+I,70	I	413	159	1	413	159	4	4	844A	[69]	-	entire unit printed in square brackets
+I,71	I	413	159	1	413	159	11	11	844B	[70]	-	entire unit printed in square brackets
+I,72	I	414	160	1	415	161	30	30	844C-845A	71	II,11	-
+I,73	I	415	161	0	415	161	0	0	-	-	143	STUB (cross-ref to main Qu. 143)
+I,74	I	415	161	0	415	161	0	0	-	-	159 II,10	STUB (cross-ref to main Qu. 159)
+I,75	I	415	161	0	415	161	0	0	-	-	160	STUB (cross-ref to main Qu. 160)
+I,76	I	415	161	0	415	161	0	0	-	-	161	STUB (cross-ref to main Qu. 161)
+I,77	I	415	161	1	415	161	5	5	849B	76	-	-
+I,78	I	415	161	1	416	162	17	17	849C-852A	77	-	-
+I,79	I	416	162	1	417	163	16	16	852BC	78	-	-
+I,80	I	417	163	0	417	163	0	0	-	-	17	STUB (cross-ref to main Qu. 17)
+I,81	I	417	163	1	417	163	17	17	-	-	-	-
+I,82	I	418	164	1	418	164	3	3	-	-	-	-
+I,83	I	418	164	1	418	164	3	3	-	-	-	-
+II,1	II	419	165	0	419	165	0	0	-	-	186	STUB (cross-ref to main Qu. 186)
+II,2	II	419	165	0	419	165	0	0	-	-	157	STUB (cross-ref to main Qu. 157)
+II,3	II	419	165	0	419	165	0	0	-	-	I,3	STUB (cross-ref to Qu. I,3)
+II,4	II	419	165	0	419	165	0	0	-	-	86 I,22 III,17	STUB (cross-ref to main Qu. 86)
+II,5	II	419	165	0	419	165	0	0	-	-	I,28	STUB (cross-ref to Qu. I,28)
+II,6	II	419	165	1	419	165	9	9	-	-	-	-
+II,7	II	420	166	1	420	166	10	10	-	-	-	-
+II,8	II	420	166	1	421	167	8	8	-	-	-	-
+II,9	II	421	167	1	421	167	6	6	-	-	-	-
+II,10	II	421	167	0	421	167	0	0	-	-	159 I,74	STUB (cross-ref to main Qu. 159)
+II,11	II	421	167	0	421	167	0	0	-	-	I,72	STUB (cross-ref to Qu. I,72)
+II,12	II	421	167	0	421	167	0	0	-	-	I,4	STUB (cross-ref to Qu. I,4)
+II,13	II	421	167	0	421	167	0	0	-	-	I,37	STUB (cross-ref to Qu. I,37)
+II,14	II	421	167	1	422	168	6	6	-	-	-	-
+II,15	II	422	168	0	422	168	0	0	-	-	133	STUB (cross-ref to main Qu. 133)
+II,16	II	422	168	0	422	168	0	0	-	-	40 I,14	STUB (cross-ref to main Qu. 40)
+II,17	II	422	168	0	422	168	0	0	-	-	I,25	STUB (cross-ref to Qu. I,25)
+II,18	II	422	168	1	422	168	13	13	-	-	-	-
+II,19	II	422	168	0	422	168	0	0	-	-	43	STUB (cross-ref to main Qu. 43)
+II,20	II	422	168	0	422	168	0	0	-	-	140	STUB (cross-ref to main Qu. 140)
+II,21	II	422	168	0	422	168	0	0	-	-	142 I,62	STUB (cross-ref to main Qu. 142)
+II,22	II	422	168	0	422	168	0	0	-	-	44	STUB (cross-ref to main Qu. 44)
+II,23	II	423	169	1	423	169	10	10	-	-	III,2	-
+II,24	II	423	169	0	423	169	0	0	-	-	135	STUB (cross-ref to main Qu. 135)
+II,25	II	423	169	0	423	169	0	0	-	-	149 I,63	STUB (cross-ref to main Qu. 149)
+II,26	II	423	169	0	423	169	0	0	-	-	24	STUB (cross-ref to main Qu. 24)
+II,27	II	423	169	0	423	169	0	0	-	-	I,68	STUB (cross-ref to Qu. I,68)
+III,1	III	424	170	1	424	170	20	20	-	-	-	-
+III,2	III	424	170	0	424	170	0	0	-	-	II,23	STUB (cross-ref to Qu. II,23)
+III,3	III	424	170	0	424	170	0	0	-	-	8	STUB (cross-ref to main Qu. 8)
+III,4	III	424	170	0	424	170	0	0	-	-	12	STUB (cross-ref to main Qu. 12)
+III,5	III	424	170	0	424	170	0	0	-	-	14 I,42	STUB (cross-ref to main Qu. 14)
+III,6	III	424	170	0	424	170	0	0	-	-	21	STUB (cross-ref to main Qu. 21)
+III,7	III	424	170	0	424	170	0	0	-	-	28	STUB (cross-ref to main Qu. 28)
+III,8	III	424	170	0	424	170	0	0	-	-	36 I,47	STUB (cross-ref to main Qu. 36)
+III,9	III	424	170	0	424	170	0	0	-	-	38	STUB (cross-ref to main Qu. 38)
+III,10	III	425	171	0	425	171	0	0	-	-	39	STUB (cross-ref to main Qu. 39)
+III,11	III	425	171	0	425	171	0	0	-	-	50 I,15	STUB (cross-ref to main Qu. 50)
+III,12	III	425	171	0	425	171	0	0	-	-	59 I,49	STUB (cross-ref to main Qu. 59)
+III,13	III	425	171	0	425	171	0	0	-	-	72 I,17	STUB (cross-ref to main Qu. 72)
+III,14	III	425	171	0	425	171	0	0	-	-	78 I,19	STUB (cross-ref to main Qu. 78)
+III,15	III	425	171	0	425	171	0	0	-	-	81	STUB (cross-ref to main Qu. 81)
+III,16	III	425	171	0	425	171	0	0	-	-	83 I,20	STUB (cross-ref to main Qu. 83)
+III,17	III	425	171	0	425	171	0	0	-	-	86 I,22 II,4	STUB (cross-ref to main Qu. 86)
+III,18	III	425	171	0	425	171	0	0	-	-	87	STUB (cross-ref to main Qu. 87)
+III,19	III	425	171	0	425	171	0	0	-	-	91 I,23	STUB (cross-ref to main Qu. 91)
+III,20	III	425	171	0	425	171	0	0	-	-	96	STUB (cross-ref to main Qu. 96)
+III,21	III	425	171	0	425	171	0	0	-	-	97	STUB (cross-ref to main Qu. 97)
+III,22	III	425	171	0	425	171	0	0	-	-	100	STUB (cross-ref to main Qu. 100)
+III,23	III	425	171	0	425	171	0	0	-	-	108	STUB (cross-ref to main Qu. 108)
+III,24	III	425	171	0	425	171	0	0	-	-	112	STUB (cross-ref to main Qu. 112)
+III,25	III	425	171	0	425	171	0	0	-	-	123 I,59	STUB (cross-ref to main Qu. 123)
+III,26	III	425	171	0	425	171	0	0	-	-	126 I,60	STUB (cross-ref to main Qu. 126)
