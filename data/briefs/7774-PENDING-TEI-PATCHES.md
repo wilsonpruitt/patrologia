@@ -166,3 +166,26 @@ Suggested patches (for `data/tei-patches/7774.json` at the next re-chunk; each `
 Printing differences where the TEI follows the first printing and construes (nothing changes; recorded in `cruces.md`, stint 8): 686D second
 printing `a onni c` (first `omni`); 687A `nulli enim inerat a eorum quae sunt c` (first `earum`); 690D `similite. ;` (first `similiter :`);
 691A `utraque` (first `utraeque`). Printed so in both printings, no patch: 687D `at genus ex alio genere` (crux 164).
+
+## Stint 9 (C8i, chunks 0025–0028, cols 692B–699D), read at the plate 2026-12-04
+
+Second printing calibrated at the corners for this range: w2 p342 = 691/692, p343 = 693/694, p344 = 695/696, p345 = 697/698, p346 =
+699/700 (page = (col − 7)/2 holds throughout; no shift).
+
+| idno | col | chunk / sentence | TEI reads | plate reads | pages |
+|---|---|---|---|---|---|
+| 7774 | 0699A | 0028 / p1 s24 | `neutro modo contingit ratum facere. enim necessarium,` (TEI line 3920) | both printings `ratum facere. Neque enim ne-|cessarium` (first printing p355, left column, first line; second printing p346, first line `… ratum facere. Neque enim`). The TEI drops *Neque*, a printed negative; *enim* after a point with no word before it does not construe | p355 (300 dpi); w2 p346 |
+| 7774 | 0695B | 0026 / p2 s5 | `similiter: ostendatur, enim <hi>a</hi>` (TEI line 3687) | both printings `similiter : ostendatur enim a`, no comma | p353 (300 dpi); w2 p344 |
+| 7774 | 0695D | 0026 / p2 s12 | `quod ex principio, contingit, enim alicui inesse,` (TEI line 3715) | both printings `contingit enim alicui in-|esse`, no comma after *contingit* | p353 (300 dpi); w2 p344 |
+
+Suggested patches (for `data/tei-patches/7774.json` at the next re-chunk; each `find` confirmed unique in `sources/pl/tei/7774.xml`):
+- `col` = `0699A`, `find` = `ratum facere. enim necessarium`, `replace` = `ratum facere. Neque enim necessarium`, `why` = "Both printings print `ratum facere. Neque enim necessarium` (our scan p355 col 699A; second printing p346). The TEI drops *Neque*, a printed negative; the English renders the plate (\"For it is neither necessary …, nor probable …\")."
+- `col` = `0695B`, `find` = `ostendatur, enim`, `replace` = `ostendatur enim`, `why` = "Both printings set no comma after *ostendatur* (our scan p353 col 695B; second printing p344). Digitization fault."
+- `col` = `0695D`, `find` = `contingit, enim alicui`, `replace` = `contingit enim alicui`, `why` = "Both printings set no comma after *contingit* (our scan p353 col 695D; second printing p344). Digitization fault."
+
+Printing differences where the TEI follows the first printing and construes (nothing changes; recorded in `cruces.md`, stint 9): 694A second
+printing `quemadmodum et universalibus` (first `et in universalibus`); 695B `detruere` (first `destruere`); 696C `prædictiva` (first
+`prædicativa`); 696C `neutra propositionem` (first `propositionum`); 697A `nam si a omni, b, et omni c` (first `a omni b, et b omni c`); 697A
+`particularis et in prædicativa` (first `et prædicativa`); 698C `altera proposito` (first `propositio`). Printed so in both printings, no patch:
+694A `non ostenditur a propositio`; 694B `quandoque vero non inerit`; 695C `b autem omni b, non omni c` and `b autem omni a, non omni b`
+([cj:]); 696C `non si b omni c` ([cj:]) and `a erit autem alicui`; 698C `si a d b sumatur`.

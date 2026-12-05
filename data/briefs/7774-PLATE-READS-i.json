@@ -1,0 +1,61 @@
+{
+ "_note": "Stint-scoped plate-read record, C8i (stint 9) for 7774, 2026-12-04. MERGE INTO data/plate-reads.json under works.7774. Corners read FIRST on every page. Page 351 right column from the CAPUT V head (692B) to the foot, pages 352, 353 and 354 in full, and page 355 left column (to 699D, above the CAPUT XIV head at the top of the right column) collated WORD BY WORD against chunks 0025-0028 (depth 'full'); second printing calibrated at the corners (w2 p342 = 691/692, p343 = 693/694, p344 = 695/696, p345 = 697/698, p346 = 699/700; page = (col - 7)/2 holds, no shift) and read at every marker, crux and patch site. RESULT: TEI agrees with our scan word for word except three pending patches (699A 'Neque' dropped; 695B and 695D a comma the plate does not set); ONE foot note, the asterisk at 696C (already recovered by stint 1, [cn: *] in chunk 0026), confirmed on both printings; no Greek type, no figures; paragraph breaks as in the TEI (the chapter openings only). 6 [cj:], 1 [nt:], 0 [sic:]/[var:]/[d:]/[ed:].",
+ "7774": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 11)/2, corners read on p351 = 691/692, p352 = 693/694, p353 = 695/696, p354 = 697/698, p355 = 699/700",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing). Calibrated at the corners: p342 = 691/692, p343 = 693/694, p344 = 695/696, p345 = 697/698, p346 = 699/700; page = (col - 7)/2. Read at 694A-B (p343), 695B-D, 696C-D incl. the asterisk note (p344), 697A, 698C (p345), 699A (p346).",
+  "reads": [
+   {
+    "page": "p351",
+    "from": "0692B",
+    "to": "0692D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "691 / 692",
+    "found": "Right column from the CAPUT V head ('De circulari ostensione in prima figura', no point, as TEI) to the foot ('quare conclu-'), collated word by word against chunk 0025: agrees. The rest of the page was collated by stint 8. No foot notes, no Greek, no figures."
+   },
+   {
+    "page": "p352",
+    "from": "0693A",
+    "to": "0694D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "693 / 694",
+    "found": "Both columns collated word by word against chunks 0025-0026: agree. CAPUT VI (693C) and CAPUT VII (694A) heads as TEI. Printed so in both printings (w2 p343): 694A 'non ostenditur a propositio' (crux); 694B 'quandoque vero non inerit' (crux). Second printing p343: 694A 'quemadmodum et universalibus' (first 'et in'). No foot notes, no Greek, no figures."
+   },
+   {
+    "page": "p353",
+    "from": "0695A",
+    "to": "0696D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "695 / 696",
+    "found": "Both columns collated word by word against chunks 0026-0027: agree, except 695B 'ostendatur enim' and 695D 'contingit enim' with no comma (TEI sets one; both printings agree with the plate): pending patches. FOOT NOTE: 696C 'alicui b, a *.' keyed to '* Hic locus aliquo gravi mendo laborat' (our scan wears 'mendo' and drops the point; w2 p344 prints it clean, with the point), already in data/plate-notes/7774.tsv: [nt:] written opposite. Printed so in both printings (w2 p344): 695C 'b autem omni b, non omni c' and 'b autem omni a, non omni b' ([cj:] x2); 696C 'utraeque, non si b omni c' ([cj:]) and 'a erit autem alicui' (crux); 696C 'secundum nullum syllogismorum' ([cj:]); 696C 'Neque si a b alicui non inest, c autem omni, non erit' ([cj:]). Second printing p344: 695B 'detruere'; 696C 'praedictiva', 'propositionem'. CAPUT VIII (695A), IX (696A), X (696C) heads as TEI."
+   },
+   {
+    "page": "p354",
+    "from": "0697A",
+    "to": "0698D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "697 / 698",
+    "found": "Both columns collated word by word against chunks 0027-0028: agree. CAPUT XI head (697C) as TEI. Printed so in both printings (w2 p345): 697A 'Neque si a alicui b, nulli autem c, non fuit' ([cj:]); 698C 'si a d b sumatur' (italic d; crux). Second printing p345: 697A 'a omni, b, et omni c' (first 'a omni b, et b omni c'), 'particularis et in praedicativa'; 698C 'altera proposito'. No foot notes, no Greek, no figures."
+   },
+   {
+    "page": "p355",
+    "from": "0699A",
+    "to": "0699D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "699 / 700",
+    "found": "Left column collated word by word against chunk 0028: agrees, except 699A plate 'ratum facere. Neque enim ne-|cessarium' (w2 p346 the same); the TEI drops 'Neque': pending patch, English renders the plate. CAPUT XII (699A) and XIII (699C) heads as TEI. The left column ends at 699D 'et in postrema universale.'; CAPUT XIV heads the right column (chunk 0029, not collated this stint). No foot notes, no Greek, no figures."
+   }
+  ]
+ }
+}

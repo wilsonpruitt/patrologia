@@ -966,3 +966,118 @@ The series *nec … nec … neque* (687C) and *nulli … nec* (690A), which read
 si … conclusio falsa erit* (crux 162) is the one place where a reading could be argued, either a dropped *et* or an ellipsis carried from
 the sentence before. It is rendered as the ellipsis, with every negative kept, and left for the blind read. One word site (687D *at*)
 is a crux only. No sense was flipped silently.
+
+## Stint 9 (chunks 0025–0028)
+
+**C8i, Opus, 2026-12-04.** Translated chunks **0025–0028** (cols 692B–699D, 3,730 Latin words, Lib. II capp. V–XIII), collated word by
+word at the plate on pp. 351 (right column, from the CAPUT V head at 692B), 352, 353, 354 and 355 (left column, to 699D *et in postrema
+universale.*; CAPUT XIV heads the right column), corners first on every page (691/692, 693/694, 695/696, 697/698, 699/700). Second
+printing calibrated at the corners: **w2 p342 = 691/692, p343 = 693/694, p344 = 695/696, p345 = 697/698, p346 = 699/700**, so (column − 7)/2
+holds through this range (the shift stint 8 feared does not occur here: stint 1's p344 = 695/696 and p346 = 699/700 are the same map). It was
+read at every marker, crux and patch site, not in full. The one foot note of the work (696C, asterisk) was confirmed on both printings; no
+Greek type, no figures; paragraph breaks as in the TEI (the chapter openings only). Plate reads: `data/briefs/7774-PLATE-READS-i.json`.
+Three pending TEI patches, appended to `data/briefs/7774-PENDING-TEI-PATCHES.md`.
+
+**Apparatus fired in 0025–0028: 0 `[sic:]` · 0 `[var:]` · 0 `[d:]` · 6 `[cj:]` · 0 `[ed:]` · 1 `[nt:]`.**
+
+### Pending TEI patches (the English renders the plate; no marker)
+
+175. **0028 ⟦p1⟧ ⟦s24⟧ (699A) *contrariam vero neutro modo contingit ratum facere. enim necessarium*:** both printings print `facere. Neque
+     enim ne-|cessarium` (p355, first line of the left column; w2 p346). The TEI drops *Neque*, a printed negative, and leaves *enim* with no
+     word before it. The English renders the plate: "For it is neither necessary, if *in none* [is] false, [that] *in every* [is] true, nor
+     probable …" (the *neque … neque* pair, apposed, reads right). Pending patch. The TEI sets no sentence stamp at the point, so the
+     sentence stays inside ⟦s24⟧.
+176. **0026 ⟦p2⟧ ⟦s5⟧ (695B) *ostendatur, enim*** and **⟦s12⟧ (695D) *contingit, enim alicui*:** both printings set no comma (p353; w2 p344).
+     The English follows the plate's pointing. Two pending patches (punctuation only).
+
+### `[cj:]` sites (printed so in BOTH printings)
+
+177. **0026 ⟦p2⟧ ⟦s8⟧ (695C) *ergo si a non omni c, b autem omni b, non omni c*:** *b … omni b* ("*b* in every *b*") is no premiss, and the
+     conclusion repeats the converted conclusion it starts from. The chapter's own control is two sentences up, 695B ⟦s3⟧: with the
+     conclusion converted and the minor kept, *si a quidem nulli c, b autem omni c, a non omni b*. Literal "but *b* in every *b*, not in
+     every *c*" + `[cj: *b autem omni b, non omni c*; read *b autem omni c, non omni b*, …]`. A letter transposition (E13), read on both
+     printings (p353; w2 p344).
+178. **0026 ⟦p2⟧ ⟦s9⟧ (695C) *Et si a quidem non omni c, b autem omni a, non omni b*:** the other case, with the major kept (*b … omni a*
+     read as "*a* in every *b*" by §1). Its conclusion must be of *b* and *c*, as 695B ⟦s3⟧ *omni autem b, nulli c inerit b*; the printed
+     *non omni b* gives *a* or *b* "not in every *b*". Literal + `[cj: *b autem omni a, non omni b*; read *b autem omni a, non omni c*, …]`.
+     Both printings. ⚑ The two sentences look as if their last letters were exchanged; the blind reader should weigh whether one
+     transposition across the pair is the better account. The polarity is not at stake in either.
+179. **0026 ⟦p4⟧ ⟦s12⟧ (696C) *interimuntur utraeque, non si b omni c*:** printed *non si* in both printings (p353; w2 p344). The clause is
+     the proof of *interimuntur utraeque* (the opposite conversion does away with both), and it argues as the chapter's other proofs do,
+     introduced by *nam si* (696B *nam si b alicui c*; 695D *nam si a alicui c*). As printed, "not if …" denies the proof it gives.
+     Literal "not if" + `[cj: *utraeque, non si*; read *utraeque, nam si*, "both …: for if"]`. An added negative, as stint 6's crux 112.
+     The asterisk note falls one sentence later (crux 183).
+180. **0027 ⟦p1⟧ ⟦s1⟧ (696C) *neutra propositionum interimitur secundum nullum syllogismorum*:** *neutra … nullum*, the §1 doubled
+     negative (the thesis is that the contrary conversion does away with neither proposition in any syllogism of the third figure, set
+     against *utraeque in omnibus*). Literal "according to none of the syllogisms" + `[cj: …; read *secundum ullum syllogismorum*, …]`.
+     Both printings (p353; w2 p344, which prints *propositionem*).
+181. **0027 ⟦p1⟧ ⟦s3⟧ (696C) *Neque si a b alicui non inest, c autem omni, non erit ejus quod est b c syllogismus*:** *Neque … non*, §1, as
+     stint 2's crux 18. Literal "will there not be" + `[cj:]` read *erit*. Both printings.
+182. **0027 ⟦p1⟧ ⟦s11⟧ (697A) *Neque si a alicui b, nulli autem c, non fuit ejus quod est a b et c syllogismus*:** *Neque … non*, §1; the
+     sentence concludes *quare non interimuntur propositiones*. Literal "was there not" + `[cj:]` read *fuit*. Both printings (p354; w2
+     p345). *a b et c* is rendered as printed.
+
+### The asterisk note (696C)
+
+183. **0026 ⟦p4⟧ ⟦s13⟧ (696C) *Rursum si b omni c, a autem alicui c, alicui b, a [cn: * | Hic locus aliquo gravi mendo laborat.]*:** the
+     key stands after *a* and before the point on both printings (p353; w2 p344, *a\**.); the note at the foot of the right column, *\* Hic
+     locus aliquo gravi mendo laborat* (our scan wears *mendo* and drops the point; w2 p344 clean, with the point). The sentence is
+     rendered word for word, broken as it stands: "Again, if *b* [is] in every *c*, but *a* in some *c*, in some *b*, *a*". English note
+     at the same point: **`[nt: This place labours under some grave fault.]`** (stint 1's suggested wording; *mendum* "fault", *gravis*
+     "grave"). verify-english checks the parity and passes on 0026.
+
+### Renderings and observations (no marker)
+
+184. **0026 ⟦p1⟧ ⟦s3⟧ (694B) *quandoque quidem erit, quandoque vero non inerit*:** printed *inerit* in both printings (p352; w2 p343), where
+     the same sentence then says *erit … non erit* twice. Rendered as printed, "sometimes it will be, but sometimes it will not be in". A
+     word site; the negative is carried; crux only.
+185. **0025 ⟦p3⟧ ⟦s6⟧ (694A) *non ostenditur a propositio, conversa a b*:** printed *a* (italic) in both printings (p352; w2 p343). The sense
+     wants the major premiss *a b*. Rendered as printed, "the proposition *a* is not shown, with *a b* converted". Crux only.
+186. **0026 ⟦p4⟧ ⟦s12⟧ (696C) *nulli c, a erit autem alicui*:** "in no *c*, *a*; but it will be in some". The pattern of 696D *nulli c, b*
+     (0027 ⟦s8⟧) settles the pointing. *erit* is printed in both printings, where the parallels have *inerat* ("but it was in none", 695B,
+     697A). A word site, not a polarity; crux only.
+187. **0028 ⟦p1⟧ ⟦s17⟧ (698C) *Similiter autem et si a d b sumatur altera propositio*:** printed with an italic *d* between *a* and *b* in both
+     printings (p354; w2 p345). Four lines on the same column prints *si ad b sumpta sit altera propositio* with a roman *ad*, so the sense
+     may be the preposition. As printed it is three letters, and the English keeps them: "if the other proposition, *a d b*, is taken".
+     Crux only (the polarity is not at stake).
+188. **0025 ⟦s12⟧–⟦s13⟧, ⟦s17⟧; 0026 ⟦s10⟧–⟦s12⟧; 0028 the relative formulas *cui a nulli inest, huic b omni inesse*, *cui a alicui non
+     insit, b alicui inesse*:** kept relative-first, as crux 134 ("of that in none of which *a* is, *b* is in every one"; "that in what *a*
+     is not in some, *b* is in some").
+189. **Letter roles (§1, unmarked):** 0025 ⟦p3⟧ ⟦s2⟧ *insit enim a omni b, c autem nulli* "let *a* be in every *b*, but in no *c*"; ⟦s3⟧
+     *nam c quidem omni a, b autem nulli c* "*c* [is] in every *a*, but *b* in no *c*"; 0026 ⟦s9⟧ *assumatur c b omni inesse* "*c* is assumed to
+     be in every *b*"; ⟦s10⟧ *b autem nulli* "and in no *b*" (the major of the privative syllogism); ⟦p4⟧ ⟦s9⟧ *a b quidem nulli inesse, c autem
+     alicui* "*a* … in no *b*, but in some *c*"; 0027 ⟦s6⟧, ⟦s8⟧; 0028 ⟦p2⟧ ⟦s6⟧, ⟦s8⟧, ⟦s9⟧ *c autem omni / nulli* "but be in every / no *c*".
+190. **New or confirmed terms in 0025–0028:** *ostensio* "showing" (as 0016 and 7773); *circulo* "in a circle"; *circularis* "circular";
+     *cyclicus* "cyclic"; *ratiocinatio* "reasoning"; *conversivus* "conversive"; *ex se invicem / per se invicem* "from one another / through
+     one another"; *probatus / approbatus* "proved / approved"; *opposite / contrarie* "oppositely / contrarily"; *subcontrarium*
+     "subcontrary"; *deducere ad impossibile* "to deduce to the impossible" (§0 *deductio*); *confessus* "admitted" (crux 105 *confessio*
+     "admission"); *axioma* "axiom" (**new**); *ratum facere* "to make ratified" (**new**); *quomodolibet* "in whatever manner"; *utrolibet*
+     "either way you please" (crux 166 *utralibet*); *deficiens* "falling short"; *sublatus* "removed"; *interimere* "to do away with" (crux 105);
+     *destruere* "to destroy" (crux 105). Heads: `## CHAPTER V.` … `## CHAPTER XIII.` with the italic subtitle; 692B's head has no point
+     and the English adds none.
+191. **0028 ⟦s22⟧ (698D) *non tam propter hypothesin accidit impossibile*:** printed *tam* (p354); "it is not so much on account of the
+     hypothesis that the impossible befalls", as printed.
+192. **0028 ⟦s24⟧ (699A) *neque probabile ut sit alterum falsum, quoniam alterum verum*:** "nor probable that the one is false because the
+     other [is] true", *quoniam* causal, as printed.
+193. **0028 ⟦p2⟧ ⟦s7⟧ (699B) *Si autem supponatur alicui non esse*:** printed *esse*, not *inesse* (p355): "not to be [in] some", the *in*
+     bracketed as supplied.
+194. **Negatives single, apposed or deliberate, every one kept, no `[cj:]`:** 0025 ⟦p3⟧ ⟦s3⟧ *quare b nulli a, ergo nec a b* ("therefore not
+     *a* [in] *b* either"); 0026 ⟦p2⟧ ⟦s3⟧ *a non omni b, et non omnino nulli* ("not in every *b*, and not in none at all": the two negatives are
+     the point, the conclusion is not universal); ⟦s11⟧ *sed nec omnino interimere*; ⟦p4⟧ ⟦s8⟧ *quemadmodum nec in prima figura*; 0027 ⟦s4⟧ *non
+     fiet syllogismus, nec in prima figura, nec in media* (apposed); ⟦s17⟧ *Neque si …, nec sic* (resumptive, as crux 58); 0028 ⟦s8⟧, ⟦p2⟧ ⟦s5⟧
+     *sed non si nulli falsum, omni verum*; ⟦s9⟧, ⟦s13⟧ *non fit / non erit syllogismus, nec / neque quando …*; ⟦s17⟧ *nondum erit
+     necessarium, si non omni, nulli inesse*; ⟦s24⟧ *Neque enim necessarium …, neque probabile* (the restored *Neque*, crux 175).
+195. **Printing differences, first printing construes, nothing changes:** 694A second printing *quemadmodum et universalibus* (first *et
+     in*); 695B *detruere* (*destruere*); 696C *prædictiva* (*prædicativa*), *neutra propositionem* (*propositionum*); 697A *a omni, b, et omni
+     c* (*a omni b, et b omni c*), *particularis et in prædicativa* (*et prædicativa*); 698C *altera proposito* (*propositio*). Listed in
+     `7774-PENDING-TEI-PATCHES.md` (stint 9).
+
+### Polarity read (0025–0028)
+
+Every *non / nec / neque / nullus / nihil* is carried, and the plate's *Neque* at 699A, which the TEI drops, is restored in the English
+(crux 175, pending patch). Six `[cj:]`. Three are of the §1 doubled-negative class (696C *neutra … secundum nullum*; 696C *Neque … non erit*;
+697A *Neque … non fuit*); each flips only in the English reading and none emends the Latin. One is an added negative argued from the
+chapter's own proof formula (696C *non si* for *nam si*). Two are letter sites read on both printings, where the printed letters break the
+conversion the chapter states two sentences earlier (695C ⟦s8⟧ *b autem omni b, non omni c*; ⟦s9⟧ *non omni b*). The 696C asterisk note
+is carried as a translated `[nt:]`; the sentence it marks is rendered as broken as the plate prints it. Four word sites (694A *a
+propositio*, 694B *non inerit*, 696C *erit*, 698C *a d b*) are cruces only. No sense was flipped silently.
