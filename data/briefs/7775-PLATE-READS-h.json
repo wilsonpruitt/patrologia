@@ -1,0 +1,51 @@
+{
+ "_note": "Stint-scoped plate-read record, C10 stint 8 for 7775, 2026-12-04. MERGE INTO data/plate-reads.json under works.7775 (stints 1-7 wrote -a to -g). Corners read FIRST on every page. Cols 963C-970C collated word by word against chunks 0023-0025 (depth 'full'). pp. 497-500 re-photograph 959-966: the first set (p487, p488) used, corners confirmed. Second printing calibrated at the corners (w2 p475 = 963/964, p476 = 965/966, p477 = 967/968, p478 = 969/970) and consulted at 963C-D, 964C, 966B, 966D, 967A, 968B, 968D, 969D, 970B-C. RESULT: two [cj:] (964C aliquid -> ad aliquid; 967A idem -> ideam; neither polarity-bearing); four TEI digitization faults (963C comma, 966B utrisque, 967A quiscere, 968B concuspiscere; both printings agree against the TEI), filed as pending TEI patches; no E11 printing difference; foot notes checked zero on all four pages; no Greek; no figures.",
+ "7775": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 11)/2 here (p487 = 963/964, p488 = 965/966, p489 = 967/968, p490 = 969/970, corners read)",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing): p475 = 963/964, p476 = 965/966, p477 = 967/968, p478 = 969/970 (corners read); consulted at 963C-D, 964C, 966B, 966D, 967A, 968B, 968D, 969D, 970B-C",
+  "reads": [
+   {
+    "page": "p487",
+    "from": "0963C",
+    "to": "0964D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "963 / 964",
+    "found": "Left col. from CAPUT IV 'De proprio loci alii.' and right col. whole collated word by word against chunk 0023 (963C-964D). 963C ours and w2 p475 'decens honesti' with no comma (TEI 'decens, honesti') -> punctuation pending patch. 963D ink blot over 'de toto autem non dicitur (non enim' read on w2 p475, as the TEI. 964C 'et ejus quod est aliquid' (no 'ad') on both printings -> [cj: aliquid; read ad aliquid]. 963C ours 'in iis', w2 'in his' (press variant, TEI follows ours). TEI otherwise agrees word for word. notes none (foot clean)."
+   },
+   {
+    "page": "p488",
+    "from": "0965A",
+    "to": "0966D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "965 / 966 (first set; p497-500 re-photograph 959-966)",
+    "found": "Both columns collated word by word against chunk 0023 (965A-966D). 966B 'disciplina utriusque eorum est' on both printings (ours 600 dpi; w2 p476), TEI 'utrisque' -> digitization fault, pending patch. 966D 'et corrumpi.' point on w2, ours inked. TEI otherwise agrees word for word. notes none."
+   },
+   {
+    "page": "p489",
+    "from": "0967A",
+    "to": "0968D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "967 / 968",
+    "found": "Left col. 967A (end of chunk 0023), CAPUT V 'De proprio loci alii.', 967B-967D, and right col. 968A-968D collated word by word against chunks 0023-0024. 967A 'ad idem suppositi' on both printings (w2 p477) -> [cj: idem; read ideam]. 967A 'proprium quiescere' on both printings, TEI 'quiscere' -> pending patch. 968B 'concupiscibilis concupiscere' on both printings, TEI 'concuspiscere' -> pending patch. Paragraph breaks 968A 'Quartum' and 968C 'Secundum autem' on the plate and in the TEI. 968D 'urere' + inked mark (comma or semicolon unsettled; w2 comma, TEI semicolon): not filed. w2-only misprint 'Deinds' (967A). notes none."
+   },
+   {
+    "page": "p490",
+    "from": "0969A",
+    "to": "0970C",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "969 / 970",
+    "found": "Book V's end above the full-width rule (969A-B left, 970A-B right) and Book VI under 'LIBER SEXTUS.' (969B-D left col. CAPUT PRIMUM 'De locis definitionis.', 970B-C right col. to 'superfluum est.' above CAPUT II) collated word by word against chunks 0024-0025. 969D left margin clipped: 'in-|veniendum', 'quodlibet' read on w2 p478, as the TEI. 969C 'rei definite' on both printings. 970B 'ob-|scura' split across the column break; 'Oportet' worn on ours, clean on w2. TEI agrees word for word. notes none (foot signature 'PATROL. LXIV.' / '31' only)."
+   }
+  ]
+ }
+}

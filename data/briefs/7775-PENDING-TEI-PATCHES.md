@@ -103,3 +103,29 @@ on one line, confirmed with `grep -c -F`):
 - `col` = `0961B`, `find` = `stare a se, quatetenus`, `replace` = `stare a se, quatenus`, `why` = "E11 printing difference (PL 64):
   pl064.pdf p486 col. 961B sets 'quate-|tenus' across a line break (the syllable doubled) and the TEI joins it to the non-word
   'quatetenus'; the second printing w2 p474 sets 'quate-|nus'. Patched toward the construing printing; no [d:]/[sic:]."
+
+## Stint 8 (C10, chunks 0023–0025, cols 963C–970C), read at the plate 2026-12-04
+
+All four are digitization faults: BOTH printings agree against the TEI (our scan `raw/scans/pl064/pl064.pdf`, second printing
+`raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf`). None is an E11 printing difference. The English renders the plate.
+
+| idno | col | chunk / sentence | TEI reads | our scan (first printing) | second printing | kind |
+|---|---|---|---|---|---|---|
+| 7775 | 0963C | 0023 / p1 s2 | `erit decens, honesti proprium.` | `erit decens honesti proprium.` (p487 left col., no comma) | `erit decens honesti proprium.` (w2 p475) | comma added by the digitization; punctuation only, no re-stamp consequence |
+| 7775 | 0966B | 0023 / p1 s50 | `eo quod disciplina utrisque eorum est,` | `utriusque` (p488 right col., 600 dpi, clean) | `utriusque` (w2 p476, clean) | letter dropped by the digitization |
+| 7775 | 0967A | 0023 / p1 s60 | `erit hominis proprium quiscere.` | `quiescere` (p489 left col., clean) | `quiescere` (w2 p477, clean) | letter dropped by the digitization (non-word) |
+| 7775 | 0968B | 0024 / p3 s6 | `concupiscibilis concuspiscere,` | `concupiscere` (p489 right col., clean) | `concupiscere` (w2 p477, clean) | letter added by the digitization (non-word) |
+
+Suggested patches (for `data/tei-patches/7775.json` at the next re-chunk; each `find` string occurs once in `sources/pl/tei/7775.xml`,
+on one line, confirmed with `grep -c -F` and `grep -o -F | wc -l`):
+- `col` = `0963C`, `find` = `erit decens, honesti proprium`, `replace` = `erit decens honesti proprium`, `why` = "digitization fault
+  (punctuation): raw/scans/pl064/pl064.pdf p487 col. 963C and the second printing raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf
+  p475 both print 'non utique erit decens honesti proprium' with no comma; the TEI adds one."
+- `col` = `0966B`, `find` = `eo quod disciplina utrisque eorum est`, `replace` = `eo quod disciplina utriusque eorum est`, `why` =
+  "digitization fault: pl064.pdf p488 col. 966B (600 dpi) and w2 p476 both print 'disciplina utriusque eorum est'; the TEI has
+  'utrisque'."
+- `col` = `0967A`, `find` = `proprium quiscere`, `replace` = `proprium quiescere`, `why` = "digitization fault: pl064.pdf p489 col.
+  967A and w2 p477 both print 'non erit hominis proprium quiescere', as 'quiescere' two lines before; the TEI has the non-word
+  'quiscere'."
+- `col` = `0968B`, `find` = `concupiscibilis concuspiscere`, `replace` = `concupiscibilis concupiscere`, `why` = "digitization fault:
+  pl064.pdf p489 col. 968B and w2 p477 both print 'proprium concupiscibilis concupiscere'; the TEI has the non-word 'concuspiscere'."

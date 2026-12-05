@@ -850,3 +850,139 @@ correlatives (⟦s15⟧, ⟦s17⟧) where *non … neque … neque* had been fol
 carry every printed negative (crux 19). After that none dropped, none added. *immanifestum* "unmanifest", *non immanifestum* "not
 unmanifest", *ignotior* "less known", *indeceptibilis* "undeceivable" carry their privatives. The one `[cj:]` (crux 1) is
 polarity-bearing (a printed *non* the argument does not want); it swallows no printed negative, the English carrying the *non*.
+
+## Stint 8 (chunks 0023–0025)
+
+C10 stint 8 (Opus, 2026-12-04). Chunks **0023–0025** (cols 963C–970C, 3,084 Latin words by the chunk table: Lib. V capp. IV–V, Lib.
+VI cap. I to 970C) translated and collated word by word at the plate: our scan pp. 487 (col. 963 from CAPUT IV, col. 964), 488, 489,
+490 (cols 969–970 to *superfluum est.* above CAPUT II), corners read first on each (963/964, 965/966, 967/968, 969/970). ⚠ pp. 497–500
+re-photograph 959–966: the first set (p487, p488) used, its corners confirmed. Second printing calibrated at the corners: **w2 p475 =
+963/964, p476 = 965/966, p477 = 967/968, p478 = 969/970**, no missing leaf; different settings (its band letters and line breaks
+differ from ours on p475–p478). w2 consulted at 963C–D (whole lower left, through our ink blot), 964C, 966B, 966D, 967A, 968B, 968D,
+969D (whole lower left, through our clipped margin) and 970B–C. The third copy (w3) was not needed. Foot of every page: no notes
+(stint 1's checked zero confirmed; p490 signature `PATROL. LXIV.` / `31` only). No Greek, no figures. The one printed paragraph of
+0023 (963C–967A, 1,697 words) kept whole; the 968A (*Quartum*) and 968C (*Secundum autem*) breaks are on the plate and in the TEI.
+**Book VI opens** under a full-width rule and the title *LIBER SEXTUS.* on p490: Book V's last lines stand above the rule in both
+columns (969A–B left, 970A–B right, to *bene positum proprium.*), and Book VI runs beneath it in the left column (969B–D, CAPUT
+PRIMUM) and on in the right column (970B–C) to CAPUT II: the plate's two-column order, as stint 1 reported (970B→969B).
+
+**Apparatus fired in 0023–0025: 0 `[sic:]` · 0 `[var:]` · 0 `[d:]` · 2 `[cj:]` · 0 `[ed:]` · 0 `[nt:]`.** Three TEI digitization
+faults and one dropped/added point (both printings agree against the TEI), filed in `data/briefs/7775-PENDING-TEI-PATCHES.md`; the
+English renders the plate. No E11 printing difference.
+
+**Glossary additions (§0 kept):** *similium partium* "of similar parts" (stint 2 *similia* "similar things"); *quae ex opposito
+dividuntur* "the things which are divided from the opposite" (literal; *ex opposito divisa* "things divided from the opposite");
+*decens* "the seemly" (*honestum* "the honourable", §0; *inhonestum* "the dishonourable"); *conversim praedicatum* "predicated
+convertibly" (§0); *substantia animata* "animate substance"; *respirabilis; respirari; spirare; respirare* "breathable; to be
+breathed; to breathe; to breathe"; *aqua salsa* "salt water"; *deorsum / sursum ferri* "to be borne downward / upward" (stint 7);
+*surditas; auditus* "deafness; hearing"; *nati habere* "being naturally apt to have" (stint 6 *natus*); *animal intelligibile*
+"intelligible animal"; *idea* "idea"; *ipse homo; ipsum animal* "man himself; animal itself"; *quiescere* "to rest"; *aedificator;
+exstruere aedificium* "builder; to build up a building" (*exstruere* kept apart from §0 *construere* "to construct"); *efficere;
+effectivus* "to effect; effective" (§0); *ludimagister; magister ludi* "school-master; master of the school" (the plate alternates the
+compound and the phrase in one sentence, 966B; kept apart); *bona habitudo* "good condition" (stint 2 *habitudo*); *ordinatum*
+"ordered"; *generari; corrumpi* "to be generated; to be corrupted" (stint 4 *generatio; corruptio*); *colorari* "to be coloured"
+(stint 7 *coloratus*); *partibilis* "partible"; *concupiscere; ratiocinari* "to concupisce; to reason" (stint 3 *concupiscentia*
+"concupiscence"); *urere* "to burn"; *secundum proportionem* "according to proportion"; *per superabundantiam; superabundantia
+(abl.)* "through superabundance; by superabundance" (stint 7 *secundum superabundantiam* "according to superabundance"); *potentia*
+(abl.) "in power" (§ stint 6 *potentia* "power": one word kept, so the place's *potentia inesse* reads "to belong in power"); *ad ens /
+ad non esse / ad non ens* "relative to being / relative to not being / relative to not being"; *non ens* (dat. *non enti*) "what is not
+a being"; *possibile pati aut facere* "possible to undergo, or to do" (stint 5 *pati* "to undergo"); *interpretatio* "interpretation"
+(NEW); *superadjectum; superfluum* "superadded; superfluous"; *quam par sit* "than is fitting"; *(ut contingit)* "(as is possible)";
+*laboriosius* "more laborious" (stint 7 *labor est* "it is a labour"); *aggredi* "to undertake"; *prospicere* "to look ahead";
+*definiens; definitum; definite* "the one defining; what is defined; definitely".
+
+### Stint 8 cruces
+
+1. **0023 ⟦p1⟧ ⟦s17⟧ (964C) `[cj: *aliquid*; read *ad aliquid*, "relative to something"]`.** *si ejus quod est ad aliquid, hoc quod
+   ad aliquid est proprium, et ejus quod est aliquid, id quod est ad aliquid erit proprium*: both printings print ***ejus quod est
+   aliquid*** without *ad* (ours p487 right col., 300 dpi, clean; w2 p475 right col., clean). Latin-internal grounds: the place is
+   *ex iis quae ad aliquid sunt* (⟦s15⟧); the protasis of the same sentence, the destroyer's rule ⟦s15⟧–⟦s16⟧ (*ejus quod est ad
+   aliquid … ejus quod ad aliquid est*), and the example that follows (the half, *ad duplum*) all have the correlative as a relative;
+   "that which is something" names no relative at all. Rendered as printed, "of that which is something", with the marker. Not
+   polarity-bearing.
+2. **0023 ⟦p1⟧ ⟦s59⟧ (967A) `[cj: *idem*; read *ideam*, "the idea"]`.** *Deinde inspiciendum ad idem suppositi*: both printings print
+   ***idem*** (ours p489 left col., third line, clean; w2 p477 clean). Latin-internal grounds: the place is worked out in the next
+   three sentences wholly in terms of the idea (*si ideae non inest … sed qua idea … si ideae inest*), and *ad idem suppositi* ("to the
+   same of the thing supposed") states no place; *ideam* differs by one letter and is the word the text itself supplies. Rendered as
+   printed, "the same of what is supposed", with the marker. Not polarity-bearing.
+3. **0023 ⟦p1⟧ ⟦s50⟧ (966B) *eo quod disciplina utriusque eorum est*: plate reading, no marker.** Both printings print ***utriusque***
+   (ours p488 right col., 600 dpi, clean; w2 p476, clean); the TEI has *utrisque*. English from the plate, "in that it is the
+   discipline of each of them". Pending TEI patch.
+4. **0023 ⟦p1⟧ ⟦s60⟧ (967A) *non erit hominis proprium quiescere*: plate reading, no marker.** Both printings print ***quiescere***
+   (ours p489 left col., clean; w2 p477, clean), as the same sentence has *quiescere* two lines before; the TEI has the non-word
+   *quiscere*. English "to rest". Pending TEI patch.
+5. **0024 ⟦p3⟧ ⟦s6⟧ (968B) *ut quia similiter est proprium concupiscibilis concupiscere*: plate reading, no marker.** Both printings
+   print ***concupiscere*** (ours p489 right col., clean; w2 p477, clean); the TEI has the non-word *concuspiscere*. English "to
+   concupisce". Pending TEI patch.
+6. **0023 ⟦p1⟧ ⟦s2⟧ (963C) *non utique erit decens honesti proprium*: punctuation, plate reading.** Both printings (ours p487 left
+   col.; w2 p475) set no comma after *decens*; the TEI has *decens, honesti*. The English is unaffected. Pending TEI patch (punctuation
+   only, no re-stamp consequence).
+7. **0023 ⟦p1⟧ ⟦s8⟧ (963D) *tale autem assignavit quod de quo aere verum est, de toto autem non dicitur (non enim erit*: the ink blot.**
+   Our p487 blots the last line of 963D from *de toto* to *erit*; *de* and *erit* stand clear either side. Read on w2 p475 (clean):
+   *verum est, de toto autem non dicitur (non enim erit*, as the TEI. *de quo aere* (both printings) is taken with *quo* as the
+   indefinite, "such a thing as is true of some air", against *de toto* "of the whole"; nothing supplied, no marker.
+8. **0023 ⟦p1⟧ ⟦s2⟧ (963B–C) *nam idem eidem omne, quid est esse indicat*:** rendered "for everything the same to the same thing
+   indicates what it is to be", *omne* the subject. As printed.
+9. **0023 ⟦p1⟧ ⟦s11⟧ (964A), ⟦s24⟧ (965A):** the destroyer's conditions are printed elliptically (*si contrarii non est contrarium*;
+   *si affirmationis affirmatio non est proprium*); the first has no *proprium* and is rendered "if of the contrary the contrary is
+   not", nothing supplied.
+10. **0023 ⟦p1⟧ ⟦s31⟧ (965B) *nam affirmatio negationis, et negatio affirmationis non est proprium*:** one *non* serving both pairs;
+    rendered "for the affirmation of the negation, and the negation of the affirmation, is not a property". The draft's "is not …
+    nor …" added a negative and was re-rendered (polarity read).
+11. **0023 ⟦p1⟧ ⟦s17⟧ and ⟦s31⟧: column anchors inside stamped sentences.** ⟦s17⟧ carries an unstamped sentence after [0964C] (*Ut quia
+    dicitur duplum …*) and ⟦s31⟧ carries the next place's opening after [0965C] (*Deinde ex iis quae ex opposito dividuntur …*); the
+    English keeps both inside their stamped sentences (stint 5 crux 17), nothing re-stamped.
+12. **0023 ⟦p1⟧ ⟦s17⟧ (964C) *dicitur duplum quidem ad dimidium id esse quod duo ad unum*:** the subject *duplum* is expressed, so
+    "the double is said, relative to the half, to be that which two is relative to one" (the *hoc esse A quod B* ruling's direction
+    is fixed here by the expressed subject).
+13. **0023 ⟦p1⟧ ⟦s56⟧–⟦s57⟧ (966D) *Construenti autem, si ejus quod est secundum esse ordinatum est. Est autem per se, ordinatum
+    proprium*:** both printings (w2 p476 the same words and points). Elliptical as printed; rendered "if it is ordered of what is
+    according to being. And it is through itself, the ordered property", nothing supplied.
+14. **0023 ⟦p1⟧ ⟦s62⟧ (967A) *Erit enim proprium quod positum est non inesse proprium*:** both printings (ours p489; w2 p477) print
+    *non inesse* where the formula elsewhere is *non esse proprium*. It construes: "what has been posited not to belong as a property
+    will be a property". No marker; the *non* carried.
+15. **0023 ⟦p1⟧ ⟦s38⟧ (965D) *et homini erit proprium gressibili bipedi dici*:** the dative case carried, "to be called walking
+    two-footed will also be the property for man"; ⟦s40⟧ *neque injuste erit proprium quod male* "neither will what is evilly be
+    the property of unjustly" (the adverbs as the cases themselves, §0 *male* "evil").
+16. **0024 ⟦p2⟧ ⟦s10⟧ (967D) *Secundum autem, destruenti quidem, si quod magis est, non est ejus quod magis est proprium*:** both
+    printings print the second place's condition in the first place's words, though its example (⟦s11⟧) is a comparison of two
+    properties (*magis … quam*). No single word fails in its slot; rendered as printed, no marker. ⟦s14⟧ *si cujus magis est, proprium
+    non est* "if, of that of which it is more, it is not the property", as printed.
+17. **0024 ⟦p2⟧ ⟦s9⟧ (967D) *et magis ignis erit magis proprium sursum ferri secundum naturam*:** rendered "of more fire too, to be
+    borne upward according to nature will be more the property", keeping both *magis* where the Latin puts them.
+18. **0024 ⟦p4⟧ ⟦s2⟧ (968C–D) *non est hominis proprium videre, non utique hominis proprium audire*:** no *autem*, no verb in the second
+    limb; rendered "to see is not the property of man, surely not of man the property to hear", nothing supplied.
+19. **0024 ⟦p3⟧ ⟦s8⟧ (968C) *est autem rationalis primum prudens*:** no *proprium* printed; rendered "and first prudent is of the
+    rational". As printed.
+20. **0024 ⟦p4⟧ ⟦s9⟧ (969A–B) *quare neque aeris erit proprium hujusmodi possibile respirari tunc*:** rendered "therefore neither will
+    such a possible-to-be-breathed be the property of air then", the phrase taken as the noun the Latin makes of it.
+21. **0024 ⟦p4⟧ ⟦s13⟧ (970A) *non de quo orationem et nomen verificari … nihil minus erit oratio*:** stint 7's idiom, "that the name is
+    not verified of that of which the speech is"; *nihil minus* "in no way less" (stint 4 crux 13, *nihil* adverbial). 0025 ⟦s2⟧
+    *dicere de quo nomen et orationem* "to say the speech also of that of which the name is", ⟦s3⟧ the same.
+22. **0025 ⟦p2⟧ ⟦s2⟧ (969C) *neque dixit quid est esse rei definite*:** both printings (ours p490 left col.; w2 p478) print the adverb
+    *definite*; rendered "nor said definitely what it is to be for the thing". A reader may think of *definitae* "of the thing
+    defined"; not fired, because *definite* construes in its slot (stint 3 *dicens/decens* precedent).
+23. **0025 ⟦p2⟧ ⟦s11⟧ (969D–970B) *obscura [0970B] interpretatione*:** the plate divides *ob-|scura* at the foot of the left column, the
+    word finishing at the head of the right column under the rule, where the TEI sets the 970B anchor after *obscura*; the English
+    keeps the anchor at the Latin's point ("an obscure [0970B] interpretation").
+24. **0025 heads.** CAPUT IV and V print *De proprio loci alii.* (rendered "Other places on property.", as stint 7's CAPUT III);
+    *LIBER SEXTUS.* "BOOK SIX."; *CAPUT PRIMUM / De locis definitionis.* (no point after PRIMUM on either printing) "CHAPTER ONE. *On
+    the places of definition.*"
+25. **Our scan's damage, read on w2.** p487 963D ink blot (crux 7). p490 left margin clipped at 969D: *in-|[ve]niendum* and
+    *[qu]odlibet* read on w2 p478 (*in-|veniendum*, *quodlibet*), as the TEI. p490 970B *Oportet* with a broken *p* on ours, clean on
+    w2, as the TEI.
+26. **Doubled negatives, literal (tier ruling), none flips the English:** 0023 ⟦s25⟧ *neque non hominis non animal; si autem non hominis
+    non videtur proprium non animal* "neither not-animal of not-man; but if not-animal does not seem the property of not-man"; ⟦s29⟧
+    *non animalis non erit proprium animatum* "animate will not be the property of not-animal"; ⟦s21⟧ *caecitatis proprium non videre,
+    secundum quod non habemus visum*; 0024 ⟦s3⟧, ⟦s7⟧ *neque … neque …* each carried as "neither … nor …" with the Latin's count; 0025
+    ⟦s4⟧ *quando autem quod non inest, quod non verum* "but when that it does not belong, that it is not true".
+27. **Two printings (963C–970C).** No difference in the words that changes the English. Press variant, both construing: 963C ours *in
+    iis quae similium*, w2 *in his quae* (the TEI follows ours). Punctuation unsettled: 968D ours *urere* followed by an inked mark
+    (comma or semicolon; 600 dpi does not settle it), w2 a comma, the TEI a semicolon; the English is unaffected; not filed.
+    Second-printing-only misprints: *atqua salsa* (963D; ours *aqua*), *Deinds* (967A; ours *Deinde*).
+
+**Polarity read, own (0023–0025):** every *non / nec / neque / nisi / nullus (all cases) / nihil / nemo / neutrum / nunquam /
+impossibile* counted sentence by sentence against the English (script count, then by eye): one mismatch in the draft (crux 10, a
+"nor" added at 965B), re-rendered; after that none dropped, none added (*not-animal*, *not-man* hyphened as stint 3; *nihil minus*
+"in no way less"; *inhonestum* "dishonourable" carries its privative). Neither `[cj:]` is polarity-bearing, and neither swallows a
+printed negative.
