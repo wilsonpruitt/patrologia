@@ -51,3 +51,29 @@ there. ⚠ Each patch touches a single word inside a sentence, so a re-chunk shi
  }
 ]
 ```
+
+## Stint 4 (C9d, 2026-12-04), chunks 0009–0011 (95B–102B)
+
+Read at the plate on our scan `raw/scans/pl064/pl064.pdf` (PDF page = (column + 7)/2; corners read first on pp. 51–54) and on the
+second printing `raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf` (PDF page = (column + 9)/2; corners read on w2 pp. 52–55). Both are
+digitization faults: BOTH printings print the patched reading and only the TEI differs. The English (`src/english/7777/0010.md`,
+`0011.md`) ALREADY follows the plate at each site, with no marker. Each find string is copied from `sources/pl/tei/7777.xml` and occurs
+exactly once there (checked with `grep -o … | wc -l` = 1). ⚠ Each patch touches a single word or point inside a sentence, so a re-chunk
+shifts no `⟦p⟧`/`⟦s⟧`.
+
+```json
+[
+ {
+  "col": "0099A",
+  "find": "eum ordinem, collocavit quem",
+  "replace": "eum ordinem collocavit quem",
+  "why": "TEI has a comma after 'ordinem' that neither printing sets: our scan p53, col. 99A, prints 'in quo eum ordinem collocavit quem', and w2 p54 prints the same. Punctuation only (digitization); no marker. Crux 7777 stint 4 no. 2."
+ },
+ {
+  "col": "0100A",
+  "find": "propter obsecuritatem ejus",
+  "replace": "propter obscuritatem ejus",
+  "why": "TEI non-word 'obsecuritatem'. Our scan p53, col. 100A, prints 'propter obscuritatem ejus'; the second printing w2 p54 also prints 'obscuritatem'. Digitization fault; patched toward both printings; no marker. Crux 7777 stint 4 no. 3."
+ }
+]
+```

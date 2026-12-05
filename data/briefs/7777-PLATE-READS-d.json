@@ -1,0 +1,51 @@
+{
+ "_note": "Stint-scoped plate-read record, C9d (stint 4) for 7777, 2026-12-04. MERGE INTO data/plate-reads.json under works.7777. Corners read FIRST on every page (p51 = 95/96, p52 = 97/98, p53 = 99/100, p54 = 101/102), all (col+7)/2. Cols 95B (below 'genus hominis animal.') to 102B ('non etiam genus.') collated WORD BY WORD at 300 dpi (600 dpi at 101B and 102A) against src/latin/7777 chunks 0009-0011. Second printing corners read on w2 p52 = 95/96, p53 = 97/98, p54 = 99/100, p55 = 101/102 (all (col+9)/2), consulted at every candidate site. No foot notes of any layer on pp. 51-54.",
+ "7777": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 7)/2, corners read on p51-p54",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf, a DIFFERENT PRINTING; PDF page = (column + 9)/2, corners read on w2 p52-p55; consulted at 96D, 99A, 99B, 100A, 101B, 102A",
+  "reads": [
+   {
+    "page": "p51",
+    "from": "0095B",
+    "to": "0096D",
+    "depth": "full (from 95B 'Nunc genus a caeteris' to the foot of col. 96; the lemma above it was stint 3's)",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "95 / 96",
+    "found": "95B-96D collated word by word (0009 p1 s1-s19): agree with the TEI. 96D 'et caeteris de sub hominis nomine continentur' printed so on both printings (w2 p52 'de sub … continetur'): crux, no marker. 96D 'differentiae atque accidentis' (w2 p52 'differentia', w2 'dicpitur' broken). No notes."
+   },
+   {
+    "page": "p52",
+    "from": "0097A",
+    "to": "0098D",
+    "depth": "full (both columns above the rule, the LIBER TERTIUS head, and the Book III prologue's two columns below it)",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "97 / 98",
+    "found": "97A-98D collated word by word (0009 p1 s19 to p5 s3; 0010 p2 s1-s3 to 'etenim prooemio etiam'): agree with the TEI. 98A 'Restant igitur quatuor'; 98D 'nec plus nec minus continet' as printed. No notes."
+   },
+   {
+    "page": "p53",
+    "from": "0099A",
+    "to": "0100D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "99 / 100",
+    "found": "99A-100D collated word by word (0010 p2 s3-s5; 0011 p1-p7 s1 to 'Species est quae sub'). Two TEI faults: 99A TEI 'eum ordinem, collocavit' (no comma on either printing, w2 p54) and 100A TEI 'obsecuritatem' (plate and w2 p54 'obscuritatem'): pending TEI patches, no marker. 99B 'longae autem plures' on both printings (= longe). w2 p54 'Specie autem dicitur' (lemma) and 'confuderet' (broken). No notes."
+   },
+   {
+    "page": "p54",
+    "from": "0101A",
+    "to": "0102B",
+    "depth": "full for 101A-102B ('non etiam genus.'); rest of col. 102 is stint 5's",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "101 / 102",
+    "found": "101A-102B collated word by word (0011 p7 s1 to p9 s9): agree with the TEI except 102A 'sumpta Sit autem' with NO point (600 dpi), where the TEI and w2 p55 print 'sumpta. Sit': printing difference, the construing reading (TEI, w2) is followed, nothing patched. 101B 'ponitur, eam vim' (a comma with a stray speck above; w2 p55 a clean comma). 102A italic 'corporis animali' / 'animalum corpus' read even at 600 dpi as l for t, but this italic fount's t is l-shaped on the same lines ('esl' for 'est'): read as 'animati', 'animatum', as the TEI; not a difference. No notes."
+   }
+  ]
+ }
+}
