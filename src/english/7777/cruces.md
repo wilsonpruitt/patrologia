@@ -890,3 +890,174 @@ cancelling). The *hoc esse A quod B* sentences are given subject-first (crux 10)
 
 ## Orchestrator, 2026-12-04: *habitudo* reconciled
 *habitudo* = "habitude" throughout (C6 glossary of record). Swept 0006 (p3 s1, p4 s6, p4 s7 ×2, p6 s18) and 0012 (p4 s1, p4 s2 ×3, p5 s3 ×2, p5 s5, p5 s6 ×2, p5 s7, p5 s9, p5 s12): English "relation" count matched Latin *habitud-* count in every sentence. Answers crux 9 of stint 5.
+
+## Stint 6 (chunks 0015–0017)
+
+**Stint 6 (C9f, Opus, 2026-12-04).** This stint translated chunks **0015–0017** (cols 111C–119D, 3,381 Latin words by the chunk counts:
+0015 1,397, 0016 415, 0017 1,569). It read §0–§4, the stint 1–5 cruces and the orchestrator's *habitudo* note first and keeps them.
+Corners were read first on every page: p59 = 111/112, p60 = 113/114, p61 = 115/116, p62 = 117/118, p63 = 119/120 (all (col + 7)/2).
+Second printing corners: w2 p60 = 111/112, p61 = 113/114, p62 = 115/116, p63 = 117/118, p64 = 119/120 (all (col + 9)/2). Columns 111C
+(below the lemma's *quod commune est.*) to 119D (*disjunctae sunt.*) were collated word by word at 300 dpi, and at 600 dpi at 112C–D.
+There are no notes on pp. 59–63. Chunk 0017 ends at 119D; the lemma *A superioribus rursus inchoanti* below it is stint 7's.
+
+**Apparatus fired in chunks 0015–0017: 1 `[cj:]` (0017 p2 s4) · 0 `[sic:]` · 0 `[var:]` · 0 `[d:]` · 0 `[ed:]` · 0 `[nt:]`.**
+**Pending TEI patches: 2** (`data/briefs/7777-PENDING-TEI-PATCHES.md`: 112D *Sophronisci, filius*, 116D *internarium*).
+
+### Conventions added
+
+- **Book Four's head** (p61) is set across the page at MID-height, under the last lines of Book Three (115A–B, 116A–B); the book's
+  opening paragraph runs in two columns below it (115B–D, 116B–D), not in full width as at the other book heads. The English carries
+  the bare anchor [0115] and then [0115B] where the Latin has them (as 0010 did for [0097]).
+- **The difference vocabulary (C6 7789, stint 5 crux 23, adopted):** *alteratum facere* = "to make altered", *aliud facere* = "to make
+  other" (§0); *alteritas* = "otherness"; *alteratio* = "alteration"; *alterum* (0017 p4 s8 *ut non alterum solum sit*) = "another", kept
+  apart from *aliud* "other"; *distare* = "to stand apart"; *distantia* = "distance"; *discrepare / discrepantia* = "to be discrepant /
+  discrepancy"; *segregare* = "to segregate"; *disgregare* = "to set apart", *disgregativus* = "disgregative"; *dissociare* = "to
+  dissociate"; *adunatio / adunare / adunativus* = "union / to unite / unitive" (C6 stint 5 crux 17).
+- *caesius / caesitas* = "grey / greyness (of the eyes)" (C6); *nasi curvitas* = "the curvature of the nose"; *incurvus* = "curved";
+  *cicatrix … occalluerit* = "a scar … has grown callous"; *simus* = "snub-nosed" (C6); *virgulta* = "shrubs"; *rationabilitas* =
+  "rationability", *rationalitas* = "rationality", *rationabilis* = "rational" (C6).
+- *figura* = "figure" (C6); *ex generis suppositione* = "from the placing under genus" (stint 5 *suppositio*); *notitia* = "acquaintance"
+  (§0); *dictio* = "saying"; *praeesse / superesse* = "to be set over / to be over"; *coercere* = "to confine" (C6).
+- **Porphyry's *dicis*** in the lemma (0015 p2 s2) is "thou dost say / thou sayest" (Pattern 17, §1).
+
+### Cruces
+
+1. **0017 p2 s4 (116C) *Addita enim sensibilis qualitas animato, animal facit: eidem detracta facit inanimatum atque insensibile, quae
+   virgulta sunt* → `[cj:]`.** Both printings print *inanimatum* (p61; w2 p62). *eidem* is the animate to which sensible was just
+   added; taking sensible away from the animate leaves the animate and insensible, which are the shrubs (living things). Boethius's own
+   tree sets *Insensibile* under *Corpus animatum* beside *Animal* (f01, 0012), and stint 5 met the same reversal at 103A (*continet
+   inanimatum et sensibile corpus*, stint 5 crux 1). "It makes the inanimate and insensible, which are shrubs" asserts that taking
+   sensibility from a living body makes it lifeless. Marker: `[cj: *inanimatum*; read *animatum*, "animate"]`, after the printed word,
+   which keeps its English. Polarity: a reversal of *animatum*, not of a negation.
+2. **0017 p2 s9 (116D) *internarium numerum … colligit*.** Our scan (p61) fuses *internarium* mid-line with normal spacing, as the TEI;
+   it is not a word. The second printing (w2 p62) prints *in* at a line end and *ternarium* at the head of the next. E11: the English
+   renders "gathers … into a threefold number"; pending TEI patch toward *in ternarium*; no marker. 120A (stint 7's) prints *in
+   ternarium* on both printings.
+3. **0015 p2 s4 (112D, lemma) *et hic veniens Sophronisci, filius*.** Neither printing sets the TEI's comma after *Sophronisci* (p59,
+   600 dpi; w2 p60). The English, "and this one coming, the son of Sophroniscus", has none. Pending TEI patch (punctuation only), no
+   marker.
+4. **0015 p1 s5 (111D) *Specierum vero genus similitudo autem nihil est aliud nisi quaedam unitas qualitatis*.** Our scan (p59) sets
+   no point after *genus*, as the TEI; w2 p60 prints *genus. Similitudo autem*. The plate's run-on construes as two clauses joined by
+   *autem* (the verb of the first, *colligit*, understood), so the plate is kept, as at 88D (stint 3 crux 5), and nothing is patched:
+   "But genus that of species likeness, moreover, is nothing other than a certain unity of quality, therefore …". The commas around
+   "moreover" are English punctuation for the adverb; no stop is supplied.
+5. **0015 p2 s2 (112C, lemma) *quemadmodum dicis hominem animal ; de quibus*.** Our scan (p59, 600 dpi) sets a semicolon; the TEI and
+   w2 p60 set a comma. Both construe; printing difference, nothing patched. The English follows the plate: "as thou sayest man is
+   animal; but of what things species is predicated …" (cf. stint 2 crux 3).
+6. **0016 p3 s3 (115C) *quid est quod possit quisque mirari, si eamdem differentiam ante proprium atque accidens collocaverit.*** Our scan
+   (p61) ends the sentence with a full stop; w2 p62 prints *collocaverit?*. The TEI has the stop. The English keeps the plate's stop
+   and the question's words: "what is there that anyone could wonder at, if he has set the same difference before property and
+   accident." (stint 1 crux 12; no question mark the Latin of our base does not print). The sense, "nothing", is the same either way.
+7. **0015 p5 s1 (114B) *quorumque naturam ac similationem continet*.** Both printings print *similationem* (p60; w2 p61). *similatio* is
+   a rare real form beside *similitudo*, which Boethius uses everywhere else in this range; rendered "likening", no marker (no sense is
+   reversed).
+8. **0017 p2 s25 (117C) *atque haec sunt separabiles accidentis extrinsecus venientis exempla*.** Both printings print *separabiles*
+   (p62; w2 p63), which agrees with nothing in the clause; *separabilis* (genitive, with *accidentis*, as in s23 and s26) is very
+   probably meant. Rendered as printed, the adjective standing with the examples: "and these are separable examples of accident coming
+   from outside". The examples are of separable accident either way, so the English does not mislead; no marker.
+9. **0016 p1 s2 (115A) *Genus enim in eo quod totum est, continet totum, et si species esse potest*.** Both printings. *et si* may be
+   *etsi* ("even if"), and *continet totum* is odd beside s3 *totum est speciebus*. Rendered as printed: "contains the whole, and if
+   species can be:". No marker.
+10. **0015 p1 s12 (112A) *genus quidem species distribuunt*.** The plural verb makes *species* the subject and *genus* the object: "species
+    indeed distribute genus" (parallel to s7, where differences distribute the union of genus into species). The opening *Specierum vero
+    genera, ut ita dicendum sit,* is a verbless member (s11's *collectiva* understood): "But genera of species, so to speak,".
+11. **0015 p1 s15–s17 (112B).** *unus, id est millia hominum in eo quod sunt homines, unus homo est* "one, that is, thousands of men, in
+    that they are men, are one man" (the singular *est* agrees with *unus homo*; English needs "are"). s16 is kept as one sentence with
+    the plate's commas. s17 *Et specialis, unus est in pluribus infinitus* is rendered "And the special, is one infinite in many", keeping
+    the plate's one comma.
+12. **0015 p3 s17 (113D) *nam neque individua de speciebus, et de generibus praedicantur, nec species de generibus*.** Both printings.
+    The second member is joined by *et*, not *neque*, but stands inside the *neque … nec* frame. Rendered "for neither are individuals
+    predicated of species, and of genera, nor species of genera"; the English keeps the negation over both, as the Latin does. No marker.
+13. **0017 p4 s12–s13 (118D–119A) *dupliciter quidem alteratum, semel vero aliud. Alteratum est, quod omnino specie diversum est, et est
+    aliud.*** s13 is not a definition: *quod* is "in that", giving the first of the two ways the horse is altered (s14 gives the second,
+    *vel quod accidentibus distat*). Rendered "It is altered, in that it is wholly diverse in species, and is other." s15 *Semel vero est
+    aliud, quod …* likewise: "But it is once other, in that …".
+14. ***hoc esse A quod B* and definitions.** 0015 p3 s4 *Quod enim de pluribus … praedicaretur, esse diffinivit genus* is the idiom,
+    given subject-first: "For what was predicated of many things differing in species in respect of what it is, he defined to be genus."
+    0015 p3 s8 *Quae superiora sunt, substantialia ea genera esse praediximus* keeps the Latin order with its resumptive *ea*: "What things
+    are higher, we said before that these are substantial genera". **Definitions with the defined term first keep it first** (stint 4 crux
+    8): 0017 p2 s19 *propria vero est quae inseparabilia significat accidentia* "but the proper is that which signifies inseparable
+    accidents"; p4 s10 *aliud est quod tota speciei ratione diversum est* "other is what is diverse by the whole account of species"; p4
+    s16 *Est igitur alteratum, quod …* "Altered, then, is what is diverse …"; p6 s8 *Specificae vero differentiae illae sunt quae …* "But
+    specific differences are those which …"; 0015 p3 s19 *Ultimum vero genus id autem est quod …* "But the last genus, and this is what is
+    set before …".
+15. **0015 p2 s1 (112B, lemma) *Assignato autem genere, specie quid sit utrumque*.** Both printings set no *et* between *genere* and
+    *specie*. Rendered in asyndeton: "But genus being assigned, species, what each is".
+16. **0017 p1 s4 (115D, lemma) *Inseparabile vero accidens est, ut nasi curvitas*** = "And an inseparable accident is, as the curvature
+    of the nose, …": the plate's *est, ut* is kept rather than smoothed to "is such as".
+17. **0017 p2 s20 (117B) *ille caesius, ille semper erit incurvus*** = "the one grey, the other will always be curved": *semper* stands
+    in the second member and governs both; the English keeps it where the Latin sets it.
+18. **0017 p6 s7 (119C) *accidens diversi generis ferunt*** = "they bear an accident of a diverse genus": *genus* keeps its glossary
+    English even in this looser sense ("kind").
+19. **Column anchors that cannot sit at their Latin word in English order:** 0015 p3 s12 [0113C] (*generis [C] vocabulo*) stands "to
+    the [0113C] word of genus"; p3 s15 [0113D] (*inferius est [D] homo*) "lower than animal is [0113D] man"; p3 s19 [0114A] "of single
+    [0114A] things"; 0017 p1 s1 [0115D] (*magis proprie [D] dicitur*) at the end of the lemma's first sentence, inside the italic, as the
+    Latin's italic runs across it; p6 s1 [0119B] (*specieique [B] differentiae*) "genus, species, [0119B] difference".
+20. **Second-printing differences noticed in passing (w2; our scan is the base, the TEI agrees with it, nothing patched unless named
+    above):** 111D *componitur, Ut* (comma before a capital), *genus. Similitudo* (crux 4), *ad seipsas* for *ad seipsa* (w2 p60); 112C
+    comma for our semicolon (crux 5); 115C *collocaverit?* (crux 6, w2 p62); 116C *distet.* for *distet,*, *quisdam* (broken), 116D *in |
+    ternarium* (crux 2), *statutæ* (broken), *sæpe aliquis* for our *sane aliquis* (w2 p62; both construe, the plate kept: "indeed").
+    Broken sorts on our scan with a clean TEI: 113B *i'a* (*ita*), 116D *d'fferat* (*differat*); stray points 113A *docuerimusque ,*
+    and 115D *ab alio :.*, read as nothing and as the colon.
+
+### Polarity read (chunks 0015–0017)
+
+| Site | Latin | English |
+|---|---|---|
+| 0015 p1 s5 | *nihil est aliud nisi* | is nothing other than |
+| 0015 p2 s1 | *neque de proximo …, neque de superioribus, neque enim convertitur* | neither of the genus next …, nor of the higher ones, for neither is it converted |
+| 0015 p2 s2 | *minime; nec enim … dicis* | in no way; for thou dost not say |
+| 0015 p3 s1, s6 | *minime; nullo modo* | in no way (twice) |
+| 0015 p3 s5 | *Nihil … nisi* | nothing except |
+| 0015 p3 s9 | *Neque … divideretur …, nisi* | would not be divided … unless |
+| 0015 p3 s10 | *non … solum …, verumetiam* | not only …, but also |
+| 0015 p3 s12 | *nullus dixerit; non … pervenit; nullo modo* | no one would say; does not reach; in no way |
+| 0015 p3 s13 | *non convertuntur* | are not converted |
+| 0015 p3 s14 | *neque … nisi …, neque … nisi* | neither … unless …, nor … unless |
+| 0015 p3 s15 | *non modo …, verumetiam* | not only …, but also |
+| 0015 p3 s17 | *converti non potest; neque …, et …, nec* | cannot be converted; neither …, and …, nor (crux 12) |
+| 0015 p3 s18 | *de ipso vero nihil* | but nothing of it |
+| 0015 p3 s19 | *non dicat …, ne sit …; tacito nomine; non transeat* | let him not say …, lest there be …; the name being silent; does not pass |
+| 0015 p4 s1, s2 | *nunquam* (twice) | never (twice) |
+| 0015 p5 s3, s6 | *nulli communis* | common to none |
+| 0015 p5 s4 | *non conveniebat; in nullum alium* | did not agree; with no one else |
+| 0015 p5 s5 | *in nullum alium; nulli* | with no one else; to none |
+| 0015 p5 s6 | *nihil est quod* | there is nothing which |
+| 0015 p5 s7 | *nullus participet; non participat; non potest; non conveniunt* | no one participates; do not participate; cannot; do not agree |
+| 0015 p5 s8 | *nulla ratione* | by no account |
+| 0015 p6 s2 | *non alterius sed* | not of another but |
+| 0016 p1 s2 | *non ut genus …, sed* | not as genus is, but |
+| 0016 p1 s4 | *nunquam* | never |
+| 0016 p1 s7 | *non est uni …, sed* | is not … to one …, but |
+| 0016 p1 s8 | *esse non poterit* | will not be able to be |
+| 0016 p1 s9 | *nullum aliud; nulla; nequeunt* | no other; no; cannot |
+| 0016 p3 s1 | *non aeque* | not equally |
+| 0016 p3 s2 | *cur non ante* | why … not before |
+| 0016 p3 s4 | *nec omnino* | and is not … at all |
+| 0017 p1 s3, s4 | *inseparabili; inseparabile* | inseparable |
+| 0017 p2 s4 | *poni non possunt* | cannot be placed |
+| 0017 p2 s8 | *hic minime* | this one in no way |
+| 0017 p2 s11 | *nullius … esse possunt* | can be … of nothing |
+| 0017 p2 s12 | *ac non facere* | and not to do it |
+| 0017 p2 s18 | *nec … potest agnoscere* | not even … can recognize |
+| 0017 p2 s21 | *ille vero minime* | but that one in no way |
+| 0017 p2 s24 | *non natura, sed* | not nature but |
+| 0017 p2 s25 | *non etiam facere* | not also to do |
+| 0017 p2 s27 | *non accidens, sed* | not an accident but |
+| 0017 p2 s29 | *separari non possunt (twice); non modo …, verum etiam* | cannot be separated (twice); not only …, but also |
+| 0017 p4 s3 | *non alteratum solum, verum etiam* | not only to be altered, but also |
+| 0017 p4 s4 | *sed non omne* | but not everything |
+| 0017 p4 s6 | *non fit, nisi* | does not come about unless |
+| 0017 p4 s7 | *aliud vero minime; non modo …, sed etiam* | but other in no way; not only …, but also |
+| 0017 p4 s8 | *ut non alterum solum …, verum etiam* | that it is not only another, but also |
+| 0017 p4 s11 | *non efficietur …, sed* | is not made …, but |
+| 0017 p4 s12 | *nihil … permutatum est* | nothing … has been changed |
+| 0017 p6 s1 | *quae vero minime* | but which in no way |
+| 0017 p6 s2 | *non probat; non possunt* | he does not approve; cannot |
+| 0017 p6 s7 | *nihil … conformant* | conform nothing |
+| 0017 p6 s11 | *neque …, sed …, neque omnino* | neither …, but …, nor … at all |
+
+No negation was dropped, added or moved. The one `[cj:]` (crux 1) is a reversal of a non-negated word (*inanimatum*), additive, with the
+printed word kept in its English. No doubled negative occurs in 111C–119D (0015 p3 s17's *neque … et … nec* keeps one negation over all
+its members, crux 12). The *hoc esse A quod B* sentence is given subject-first; definitions keep the defined term first (crux 14).
+**Cruces this stint: 20.**

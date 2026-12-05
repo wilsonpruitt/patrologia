@@ -110,3 +110,30 @@ patch touches a single word or point inside a sentence, so a re-chunk shifts no 
  }
 ]
 ```
+
+## Stint 6 (C9f, 2026-12-04), chunks 0015–0017 (111C–119D)
+
+Read at the plate on our scan `raw/scans/pl064/pl064.pdf` (PDF page = (column + 7)/2; corners read first on pp. 59–63) and on the
+second printing `raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf` (PDF page = (column + 9)/2; corners read on w2 pp. 60–64). 112D is a
+digitization fault (neither printing sets the comma). 116D is an E11 case: our scan fuses *internarium* mid-line, as the TEI, which does
+not construe; the second printing prints *in | ternarium* across a line end. The English (`src/english/7777/0015.md`, `0017.md`) ALREADY
+follows the patched reading at each site, with no marker. Each find string is copied from `sources/pl/tei/7777.xml` and occurs exactly
+once there (checked in Python with `xml.count(find)` = 1). ⚠ The 112D find string contains the TEI's line break (`\n`) between
+*Sophronisci,* and *filius*. Each patch touches a single word or point inside a sentence, so a re-chunk shifts no `⟦p⟧`/`⟦s⟧`.
+
+```json
+[
+ {
+  "col": "0112D",
+  "find": "hic veniens Sophronisci,\nfilius",
+  "replace": "hic veniens Sophronisci\nfilius",
+  "why": "TEI has a comma that neither printing sets: our scan p59, col. 112D (lemma, italic), prints 'et hic veniens Sophro-|nisci filius, si solus' (600 dpi), and w2 p60 prints the same with no comma. Punctuation only (digitization); no marker. Crux 7777 stint 6 no. 3."
+ },
+ {
+  "col": "0116D",
+  "find": "internarium",
+  "replace": "in ternarium",
+  "why": "E11 (PL 64): our scan p61, col. 116D, prints 'internarium' fused mid-line (300 dpi), as the TEI, which does not construe; the second printing w2 p62 prints 'in' at a line end and 'ternarium' at the head of the next line. Patched toward the printing that construes ('in ternarium numerum ... colligit', 'gathers into a threefold number'; cf. 120A 'in ternarium' in both); no marker. Crux 7777 stint 6 no. 2."
+ }
+]
+```

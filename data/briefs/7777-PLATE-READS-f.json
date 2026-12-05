@@ -1,0 +1,61 @@
+{
+ "_note": "Stint-scoped plate-read record, C9f (stint 6) for 7777, 2026-12-04. MERGE INTO data/plate-reads.json under works.7777. Corners read FIRST on every page (p59 = 111/112, p60 = 113/114, p61 = 115/116, p62 = 117/118, p63 = 119/120), all (col+7)/2. Cols 111C (below the lemma ending 'quod commune est.') to 119D ('disjunctae sunt.') collated WORD BY WORD at 300 dpi (600 dpi at 112C-D) against src/latin/7777 chunks 0015-0017. Second printing corners read on w2 p60 = 111/112, p61 = 113/114, p62 = 115/116, p63 = 117/118, p64 = 119/120 (all (col+9)/2), consulted at every candidate site. No foot notes of any layer on pp. 59-63.",
+ "7777": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 7)/2, corners read on p59-p63",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf, a DIFFERENT PRINTING; PDF page = (column + 9)/2, corners read on w2 p60-p64; consulted at 111D, 112C, 112D, 114B, 115C, 116C, 116D, 117C",
+  "reads": [
+   {
+    "page": "p59",
+    "from": "0111C",
+    "to": "0112D",
+    "depth": "full for 111C (below the lemma's 'quod commune est.') to the foot of both columns; 111A-111C was stint 5's",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "111 / 112",
+    "found": "111C-112D collated word by word (0015 p1 s1-s18, p2 lemma s1-s4, p3 s1 to 'assignaverimus quid'): agree with the TEI but for two points. 112C 'hominem animal ; de quibus' (600 dpi: a semicolon; TEI and w2 p60 a comma): printing difference, both construe, the English follows the plate, nothing patched. 112D 'hic veniens Sophronisci filius' with NO comma (600 dpi; w2 p60 the same): the TEI's comma after 'Sophronisci' is in neither printing, pending TEI patch, punctuation only. 111D 'Specierum vero genus similitudo autem' with no point (w2 p60 'genus. Similitudo'): TEI = plate, kept. No notes."
+   },
+   {
+    "page": "p60",
+    "from": "0113A",
+    "to": "0114D",
+    "depth": "full (both columns)",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "113 / 114",
+    "found": "113A-114D collated word by word (0015 p3 s1-s19, p4 lemma, p5 s1-s8, p6 lemma to 'et species eadem sunt,'): agree with the TEI. 114B 'naturam ac similationem' printed so on both printings (w2 p61): crux, no marker. Broken 't' in 113B 'i'a' (ita). No notes."
+   },
+   {
+    "page": "p61",
+    "from": "0115A",
+    "to": "0116D",
+    "depth": "full (both columns above the LIBER QUARTUS head, the head, and both columns below it)",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "115 / 116",
+    "found": "115A-116D collated word by word (0015 p6 s4 end, 0016 entire, 0017 p1 lemma, p2 s1-s10 to 'cum prius te-'). Book Four's head is set across the page at mid-height; the book's opening runs in two columns below it. Agrees with the TEI. 115C 'collocaverit.' a full stop (w2 p62 'collocaverit?'): the plate's stop kept, no question mark. 116C 'facit inanimatum atque insensibile' printed so on both printings (w2 p62): [cj:] (read 'animatum'). 116D 'internarium' fused mid-line on our scan, as the TEI; w2 p62 prints 'in | ternarium' across a line end: E11, pending TEI patch, no marker. No notes."
+   },
+   {
+    "page": "p62",
+    "from": "0117A",
+    "to": "0118D",
+    "depth": "full (both columns)",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "117 / 118",
+    "found": "117A-118D collated word by word (0017 p2 s10 end to s31, p3 lemma, p4 s1-s12 to 'dupliciter quidem alteratum, se-'): agree with the TEI. 117C 'separabiles accidentis ... exempla' printed so on both printings (w2 p63): crux, no marker. No notes."
+   },
+   {
+    "page": "p63",
+    "from": "0119A",
+    "to": "0119D",
+    "depth": "full for col. 119 to 'disjunctae sunt.' (end of chunk 0017); col. 119D lemma 'A superioribus rursus' and col. 120 are stint 7's (read for corners and notes only)",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "119 / 120",
+    "found": "119A-119D collated word by word (0017 p4 s12 end to s16, p5 lemma, p6 s1-s11): agree with the TEI. No notes."
+   }
+  ]
+ }
+}
