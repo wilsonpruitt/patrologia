@@ -32,3 +32,11 @@ Briefs: A = dq-001–003, B = dq-004–006, C = dq-007–009 (3 at once); then D
   πρόληψις prepossession (A) vs preconception (B); σχῆμα form/shapes; σύστασις constitution/sustaining; ἀναγωγή
   "bringing-up" once (C, Qu. 122); map: Qu. 92 ends l. 31, not 30. Unchecked identifications: Gregory Or. 16 for Qu. 101 (C);
   Job "like rust" behind Qu. 48 (B, not found).
+
+## Status 2026-12-05: COMPLETE
+All 160 units translated (dq-001–013, ~27,800 body words), swept (147da775), blind-read by three Opus readers against the page and
+fixed (R3 b2a7a59d, R1 ce400553, R2 cf4971a5: 35 findings, 0 polarity defects among the counted negatives, all applied).
+Open for Wilson: Series II heading («From the works of our holy father Maximus the Confessor») — lean: omit. Print layout: dq-004
+notes «From the same» point to units in Migne's 79 → cross-reference. Notes still tagged «(identification not verified)»: Gregory
+Or. 16 (Qu. 101), Job (Qu. 48), Damascene/Nemesius (I,82), Dionysius DN 4 (II,14). Not yet on migne.app (no Greek is shown; how
+these 160 appear online is a separate decision).
