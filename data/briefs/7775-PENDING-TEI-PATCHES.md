@@ -190,3 +190,45 @@ on one line (lines 5135 and 5403), confirmed with `grep -c -F` and `grep -o -F |
   "digitization fault (head): raw/scans/pl064/pl064.pdf p502 (Lib. VIII cap. I head, col. 993C) and the second printing
   raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf p490 both print 'Loci ad instruendum interrogantem.'; the TEI has the non-word
   'interrogatem'."
+
+## Stint 12 (C10, chunks 0035–0036, cols 996B–1002C), read at the plate 2026-12-04
+
+Seven digitization faults: BOTH printings agree against the TEI (first printing: our scan `raw/scans/pl064/pl064.pdf` pp. 504–505;
+second printing `raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf` pp. 492–493). Not E11 printing differences. The English renders the
+plate at every site (crux 2–5 of stint 12).
+
+| idno | col | chunk / sentence | TEI reads | our scan (first printing) | second printing | kind |
+|---|---|---|---|---|---|---|
+| 7775 | 0997B | 0035 / p1 s18 | `quoniam sanitari minori bono` | `sanitati` (p504 left col., 600 dpi) | `sanitati` (w2 p492) | letter changed by the digitization (does not construe in the slot) |
+| 7775 | 0999A | 0035 / p1 s48 | `utrum in contrarium, an plura` | `utrum uni contrarium, an plura` (p505 left col., 600 dpi) | `utrum uni contrarium,an plura` (w2 p493) | word changed by the digitization |
+| 7775 | 0999B | 0035 / p1 s56 | `utrum ponenda sint alia, an non` | `talia` (p505 left col., 600 dpi) | `talia` (w2 p493) | letter dropped by the digitization (both words construe; the plate is read on both printings) |
+| 7775 | 0999C | 0035 / p1 s59 | `Quare manisfestum` | `Quare mani-\|festum` (p505 left col.) | `Quare mani-\|festum` (w2 p493) | letter added (non-word) |
+| 7775 | 1000B | 0036 / p1 s7 | `demonstrat, manisfestum est quod` | `manifestum` (p505 right col., 600 dpi) | `manifestum` (w2 p493) | letter added (non-word) |
+| 7775 | 1000D | 0036 / p1 s17 | `respondens, manisfestum quoniam ad illius` | `manifestum` (p505 right col.) | `manifestum` (w2 p493) | letter added (non-word) |
+| 7775 | 1000D | 0036 / p1 s18 | `qui ponit; manisfestum igitur` | `manifestum` (p505 right col.) | `Manifestum` (w2 p493, after a full point: press variant in the point only) | letter added (non-word) |
+
+Suggested patches (for `data/tei-patches/7775.json` at the next re-chunk; each `find` string occurs once in `sources/pl/tei/7775.xml`,
+on one line (lines 5617, 5723, 5746, 5754, 5806, 5835, 5843), confirmed with `grep -c -F` and `grep -o -F | wc -l`; *manisfestum*
+occurs exactly four times in the file, all four here). None changes a sentence boundary, so no re-stamp consequence:
+- `col` = `0997B`, `find` = `quoniam sanitari minori bono`, `replace` = `quoniam sanitati minori bono`, `why` = "digitization fault:
+  raw/scans/pl064/pl064.pdf p504 col. 997B and the second printing raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf p492 both print
+  'proferunt enim quoniam sanitati minori bono'; the TEI has 'sanitari'."
+- `col` = `0999A`, `find` = `utrum in contrarium, an plura`, `replace` = `utrum uni contrarium, an plura`, `why` = "digitization fault:
+  raw/scans/pl064/pl064.pdf p505 col. 999A and the second printing raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf p493 both print 'ut
+  utrum uni contrarium, an plura?'; the TEI has 'in contrarium'."
+- `col` = `0999B`, `find` = `utrum ponenda sint alia, an non`, `replace` = `utrum ponenda sint talia, an non`, `why` = "digitization
+  fault: raw/scans/pl064/pl064.pdf p505 col. 999B and the second printing raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf p493 both
+  print 'utrum ponenda sint talia, an non'; the TEI has 'alia'."
+- `col` = `0999C`, `find` = `Quare manisfestum`, `replace` = `Quare manifestum`, `why` = "digitization fault (non-word):
+  raw/scans/pl064/pl064.pdf p505 col. 999C and the second printing raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf p493 both print
+  'Quare manifestum'."
+- `col` = `1000B`, `find` = `demonstrat, manisfestum est quod`, `replace` = `demonstrat, manifestum est quod`, `why` = "digitization
+  fault (non-word): raw/scans/pl064/pl064.pdf p505 col. 1000B and the second printing raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf
+  p493 both print 'manifestum est quod'."
+- `col` = `1000D`, `find` = `respondens, manisfestum quoniam ad illius`, `replace` = `respondens, manifestum quoniam ad illius`,
+  `why` = "digitization fault (non-word): raw/scans/pl064/pl064.pdf p505 col. 1000D and the second printing
+  raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf p493 both print 'respondens, manifestum quoniam'."
+- `col` = `1000D`, `find` = `qui ponit; manisfestum igitur`, `replace` = `qui ponit; manifestum igitur`, `why` = "digitization fault
+  (non-word): raw/scans/pl064/pl064.pdf p505 col. 1000D prints 'qui ponit; manifestum igitur' and the second printing
+  raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf p493 'qui ponit. Manifestum igitur'; the TEI has 'manisfestum'. The point is
+  left as ours prints it (the TEI follows ours)."

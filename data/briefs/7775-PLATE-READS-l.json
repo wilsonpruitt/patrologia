@@ -1,0 +1,99 @@
+{
+ "_note": "Stint-scoped plate-read record, C10 stint 12 for 7775, 2026-12-04. MERGE INTO data/plate-reads.json under works.7775 (stints 1-11 wrote -a to -k). Corners read FIRST on every page. Cols 996B-1002C collated word by word against chunks 0035-0036 (depth 'full') on our scan raw/scans/pl064/pl064.pdf p503-p506 (pp. 507-508 re-photograph 999-1002 and were not used), the second printing read in full over the whole range. RESULT: one [cj:] (997C differenti -> disserenti); seven TEI digitization faults (both printings agree against the TEI: 997B sanitari/sanitati, 999A in/uni contrarium, 999B alia/talia, manisfestum/manifestum x4 at 999C, 1000B, 1000D, 1000D), filed as pending TEI patches, the English rendering the plate; no E11 printing difference; foot notes checked zero on every page; no Greek; no figures.",
+ "7775": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 11)/2 here (p503 = 995/996, p504 = 997/998, p505 = 999/1000, p506 = 1001/1002, corners read)",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing): p491 = 995/996, p492 = 997/998, p493 = 999/1000, p494 = 1001/1002 (corners read; p494's left corner clipped, right corner read)",
+  "reads": [
+   {
+    "page": "p503",
+    "scan": "raw/scans/pl064/pl064.pdf",
+    "from": "0996B",
+    "to": "0996D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "995 / 996",
+    "found": "Right col. from CAPUT II / 'Pro instructione respondentis loci alii.' (996B) to the foot ('ut dualitas parium', 996D), collated word by word against chunk 0035. TEI agrees word for word. Speck over 'non' at 996D (w2 clean). Left col. (995A-D) and the right col. above CAPUT II are stint 11's. notes none (foot clean)."
+   },
+   {
+    "page": "p504",
+    "scan": "raw/scans/pl064/pl064.pdf",
+    "from": "0997A",
+    "to": "0998D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "997 / 998",
+    "found": "Both columns collated word by word against chunk 0035. 997B 'quoniam sanitati minori bono' (600 dpi; w2 the same) -> TEI 'sanitari', pending TEI patch. 997C 'differenti autem non est utendum' (both printings, as the TEI) -> [cj: differenti; read disserenti]. 997A-B 'eum qui amisit' zoomed at 600 dpi, as the TEI. Question marks at 998A (homo? bonum? dicitur?) and 998B (discedit?) printed, kept. notes none (foot clean)."
+   },
+   {
+    "page": "p505",
+    "scan": "raw/scans/pl064/pl064.pdf",
+    "from": "0999A",
+    "to": "1000D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "999 / 1000",
+    "found": "Both columns collated word by word against chunks 0035 (999A-C) and 0036 (CAPUT III 'Loci pro respondente.' 999C to 1000D). 999A 'utrum uni contrarium, an plura?' (600 dpi) -> TEI 'in contrarium', pending patch. 999B 'ponenda sint talia' (600 dpi) -> TEI 'alia', pending patch. 'manifestum' printed at 999C, 1000B (600 dpi), 1000D twice -> TEI 'manisfestum' x4, pending patches. Question marks at 999A and 999C printed, kept. notes none (foot clean)."
+   },
+   {
+    "page": "p506",
+    "scan": "raw/scans/pl064/pl064.pdf",
+    "from": "1001A",
+    "to": "1002C",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "1001 / 1002",
+    "found": "Left col. (1001A-D) and right col. to 'facit instantiam.' (1002C, above CAPUT IV) collated word by word against chunk 0036. TEI agrees word for word. 'determiñando' (1001A) a mark over the n, w2 clean. The rest of the right col. (CAPUT IV, 1002C-D) is stint 13's. notes none (foot: signature PATROL. LXIV. / 32 only)."
+   },
+   {
+    "page": "w2 p491",
+    "scan": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf",
+    "from": "0996B",
+    "to": "0996D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "995 / 996",
+    "found": "Second printing, read from CAPUT II to the foot. Agrees in the words; 'dicitur neque interroganti' without the comma (996D)."
+   },
+   {
+    "page": "w2 p492",
+    "scan": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf",
+    "from": "0997A",
+    "to": "0998D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "997 / 998",
+    "found": "Second printing, read in full. 'sanitati' (997B) and 'differenti' (997C) as ours. w2-only misprints: 'ponot' (997B), 'esse ut quid' (998A, comma dropped), 'ei quae valde propinqua' (998C). D of col. 998 a line lower than ours."
+   },
+   {
+    "page": "w2 p493",
+    "scan": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf",
+    "from": "0999A",
+    "to": "1000D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "999 / 1000",
+    "found": "Second printing, read in full. 'uni contrarium', 'talia', 'manifestum' x4 as ours. w2-only misprints: 'propositioem' (999B), 'oporlat' (1000A); punctuation 'positiones ; conjectant', 'ponit. Manifestum', 'inquit,)' (1000D)."
+   },
+   {
+    "page": "w2 p494",
+    "scan": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf",
+    "from": "1001A",
+    "to": "1002C",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "1002 (left corner and the left column's first letters clipped in the scan)",
+    "found": "Second printing, read in full where not clipped (ours clean there). Word variant 1002A-B 'pejoris majoris' (ours 'pejoris moris', as the TEI; ours construes, nothing changes). w2-only misprints: 'singularis igitur' (1001D), 'complureso rationes' (1001D); 'sufficiat;' and 'contraria, consiliis' punctuation."
+   }
+  ]
+ }
+}

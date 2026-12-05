@@ -1435,3 +1435,154 @@ site): no mismatch; none dropped, none added (*neutiquam* "by no means"; *minime
 *nihil curae* "no care"; *nihil sunt usui* "of no use"; the privatives *immanifestum, immanifestius, ignota, irrationabiliter,
 insuspecte, injustitia, impossibile* carried). The one `[cj:]` (crux 4) is not polarity-bearing and swallows no printed negative; the
 distributive negatives of crux 5 are carried once each, in the polarity each limb has.
+
+## Stint 12 (chunks 0035–0036)
+
+C10 stint 12 (Opus, 2026-12-04). Chunks **0035–0036** (cols 996B–1002C, 2,658 Latin words by the chunk table: Lib. VIII capp. II–III)
+translated and collated word by word at the plate, corners read first on every page. **First printing, our scan**
+`raw/scans/pl064/pl064.pdf`: **p503 = 995/996, p504 = 997/998, p505 = 999/1000, p506 = 1001/1002** ((col + 11)/2 confirmed at the
+corners; pp. 507–508 re-photograph 999–1002 and were not used). **Second printing** `raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf`
+calibrated at the corners: **w2 p491 = 995/996, p492 = 997/998, p493 = 999/1000, p494 = 1001/1002** (p494's left margin clipped: its
+corner 1001 and the first letters of the left column cut off; its right corner 1002 read, and the clipped column is clean on ours), no
+missing leaf; read in full over the whole range (a different setting: its band letters D of cols 998, 1000 and 1001 stand a line or
+two lower than ours; its line breaks agree with ours on p491–p493). The third copy (w3) was not needed. CAPUT II opens in the right
+column of p503 under *dictis est utendum.* (996B); CAPUT III in the left column of p505 (999C); our range ends at 1002C (*facit
+instantiam.*) above CAPUT IV in the right column of p506. Foot of every page: no notes (stint 1's checked zero confirmed; p506 signature
+`PATROL. LXIV.` / `32` only). No Greek, no figures. No internal paragraph break in 996B–1002C on the plate, none in the TEI.
+
+**Apparatus fired in 0035–0036: 0 `[sic:]` · 0 `[var:]` · 0 `[d:]` · 1 `[cj:]` · 0 `[ed:]` · 0 `[nt:]`.** Seven TEI digitization faults
+(BOTH printings agree against the TEI), filed in `data/briefs/7775-PENDING-TEI-PATCHES.md`; the English renders the plate. No E11
+printing difference.
+
+**Glossary additions (§0 kept):** *ornatus; coornare* "adornment; to adorn"; *diluciditas* "plainness" (stint 5 *dilucidum* "plain");
+*exemplum* "example"; *Homerus; Cherilus* "Homer; Cherilus" (as printed); *effingere (nomina)* "to fashion (names)"; *efflagitare*
+"to demand" (NEW), kept apart from *postulare* "to require" (stint 4) and *poscere* "to ask"; *dualitas* "duality"; *pictor; cocus*
+"painter; cook"; *praepedire* "to hinder"; *prohibere (orationem)* "to hinder (the speech)"; *oblivio; oblitum esse* "forgetfulness;
+to have forgotten" (stint 11); *sanitas; bona / mala habitudo; aegritudo* "health; good / evil condition; sickness" (stints 2, 8, 9);
+*renuere* "to decline" (stint 11); *redargui* "to be refuted" (stint 7 *redargutio*); *nugari* "to babble" (stint 7); *increpare* "to
+rebuke" (stint 9); *discedere* "to go away" (kept apart from stint 11's *abscedere* "to withdraw"); *suppositio* "supposition" (stint 4);
+*connectere* "to connect"; *nihili ducere* "to count as of no worth"; *advertere* "to attend", kept apart from *animadvertere* "to
+notice"; *difficile argumentabilis* "hard to argue" (stint 3 *argumentabilis* "arguable"); *media* "the intermediates"; *describi;
+falso describi* "to be described; to be falsely described" (§0 *pseudographia*); *ablatio* "removal" (stint 4); *latus* "side";
+*circulus* "circle"; *dignitas* "dignity" (stint 11 crux 6); *praecipere* "to prescribe" (stint 11 *praecepta*); *credibilis*
+"credible"; *exercitatus* "one exercised" (§0 *exercitatio* "exercise"); *experientia; experimentum* "experience; trial"; *concertare;
+concertatio* "to contend; contention" (NEW; kept apart from stint 11's *certamen* "contest"); *congressio* "encounter"; *inspectio*
+"inspection"; *enucleare* "to work out"; *conjectare* "to conjecture" (NEW; 1000A and 1000D, one word); *servare positionem* "to keep
+the position"; *tutari* "to guard"; *extraneus* "foreign"; *consignificare* "to co-signify" (stint 11); *devitatio; absurditas*
+"avoidance; absurdity"; *cunctari* "to hesitate"; *ambiguus; ambiguitas; dubium* "ambiguous (the ambiguity); ambiguity; the doubtful";
+*protervire; protervia* "to be perverse; perversity" (§0); *stadium* "the stadium"; *Zeno; Heraclitus; Socrates* as printed;
+*praeargumentari* "to argue beforehand"; *absonus* "incongruous" (kept apart from stint 5 *dissonare* "to be discordant"); *mos*
+"character" (stint 3); *consilium* "counsel"; *injuria* "injury" (stint 9); *solvere; solutio* "to solve; solution"; *attinere ad
+orationem* "to pertain to the speech", and the bare *ad orationem* "to the speech" (§0 *oratio* "speech" kept).
+
+### Stint 12 cruces
+
+1. **0035 ⟦p1⟧ ⟦s26⟧ (997C) `[cj: *differenti*; read *disserenti*, "for one discoursing"]`.** *demonstranti quidem et non disserenti,
+   nihil refert vel sic vel illo modo syllogismo colligere, differenti autem non est utendum per impossibile syllogismo*: both
+   printings print ***differenti*** (ours p504 left col., 300 dpi, clean; w2 p492 left col., clean), as the TEI. Latin-internal grounds:
+   the same sentence sets the two parties in its first limb, *demonstranti … et non disserenti*, the one for whom the mode makes no
+   difference; the *autem* limb is the other party, the one discoursing, and the next sentence speaks of him as the questioner in a
+   disputation (*quare non fit interrogantibus quod volunt*). "One differing" names no party of the sentence. The printed word construes
+   in grammar (a participle), so the marker rests on the reading the text itself prints in the same sentence (the stint 4
+   *sacrificare*, stint 7 *nunc* precedent). Rendered as printed, "for one differing", with the marker. Not polarity-bearing (*non est
+   utendum* carried).
+2. **0035 ⟦p1⟧ ⟦s18⟧ (997B) *quoniam sanitati minori bono*: plate reading, no marker.** Both printings print ***sanitati*** (ours p504
+   left col., 600 dpi, clean; w2 p492, clean); the TEI has *sanitari*, which does not construe in the slot (the dative of the thing to
+   which the evil is opposed, as *majori bono* before it). English "to health, a lesser good than good condition". Pending TEI patch.
+3. **0035 ⟦p1⟧ ⟦s48⟧ (999A) *ut utrum uni contrarium, an plura?*: plate reading, no marker.** Both printings print ***uni***
+   (ours p505 left col., line 2, 600 dpi, clean; w2 p493, clean); the TEI has *in contrarium*. The next sentence takes it up in those
+   terms (*utrum contingit plura eidem esse contraria, an non*). English "as whether there is a contrary to one thing, or several?", the
+   plate's question mark kept. Pending TEI patch.
+4. **0035 ⟦p1⟧ ⟦s56⟧ (999B) *utrum ponenda sint talia, an non*: plate reading, no marker.** Both printings print ***talia*** (ours p505
+   left col., 600 dpi, clean; w2 p493, clean); the TEI has *alia*. Both words construe, but the plate is read on both printings, so the
+   English follows it ("whether such things are to be posited"; house rule, the plate where read). Pending TEI patch.
+5. **0035 ⟦s59⟧ (999C), 0036 ⟦s7⟧ (1000B), ⟦s17⟧ (1000D), ⟦s18⟧ (1000D) *manifestum*: plate reading, no marker.** Both printings
+   print ***manifestum*** at all four sites (ours p505, the 1000B site zoomed at 600 dpi; w2 p493); the TEI has the non-word
+   *manisfestum* four times, and nowhere else in the work. English "manifest". Four pending TEI patches (each `find` unique).
+6. **0035 ⟦p1⟧ ⟦s33⟧ (998A) *Non autem omne universale dialectica propositio esse*:** both printings. The infinitive has no governing
+   verb printed; rendered as a statement, "And not every universal is a dialectical proposition", nothing supplied. The plate's three
+   question marks (*homo? … bonum? … dicitur?*) are kept; the question put to the answerer, *putasne bonum sic vel non sic dicitur?*,
+   takes quotation marks and "thou" (§1). The other two are examples and run on without quotation marks.
+7. **0035 ⟦p1⟧ ⟦s36⟧ (998A–B) *Nam si respondeat quidem ei interrogatio quod interrogatur*:** both printings print the nominative
+   *interrogatio*; rendered as printed, "For if indeed the questioning answers to him what is questioned". No marker: no single word
+   fails in its slot.
+8. **0035 ⟦p1⟧ ⟦s37⟧ (998B) *Si vero non respondeat, quid aut non increpat, aut discedit?*:** the plate prints the question mark (both
+   printings); kept. The *non* stands in the first limb only, so the English keeps its scope there: "why does he either not rebuke, or
+   go away?" (no word order that would deny both).
+9. **0035 ⟦p1⟧ ⟦s44⟧ (998C–D):** ⟦s44⟧ carries [0998D] and the unstamped sentence *Nam quia obscura sunt …*, as the TEI stamps it; the
+   English keeps both inside ⟦s44⟧ (stint 5 crux 17), nothing re-stamped. *non habet argumenta … non habet quod increpet*: no subject
+   printed; rendered "he does not have arguments … he does not have what he may rebuke". *ignorantur* "it is unknown" (no negative
+   added; the polarity read caught a draft "it is not known").
+10. **0035 ⟦p1⟧ ⟦s18⟧ (997B) *Similiter autem et contra instantes, quoniam majori bono majus opponitur malum*:** the *quoniam* clause is
+    what the instance is brought against; rendered "against those who bring an instance to this, that to a greater good a greater
+    evil is opposed", no quotation marks (§1, examples run on). ⟦s19⟧ *nisi conferat alterum ad alterum* "unless it compares the one to
+    the other", the subject unexpressed as printed.
+11. **0035 ⟦p1⟧ ⟦s51⟧–⟦s52⟧ (999A) *quae ad latus secat planum linea, similiter dividit et lineam et locum … eamdem ablationem habent loca
+    et lineae*:** *locus* kept "place" (§0) in its geometrical sense, *ablatio* "removal" (stint 4), *ad latus* "to the side". As printed.
+12. **0035 ⟦p1⟧ ⟦s58⟧ (999B–C) *An discenti quidem non ponendum … si verum solum videatur?*:** the plate's question mark kept (both
+    printings); the English opens it as a question, "Or is it that …?".
+13. **0035 ⟦p1⟧ ⟦s12⟧ (996D–997A) *ut dualitas parium [0997A] numerorum solus primus*:** "as duality, alone of the even [0997A] numbers,
+    is first", the masculine *solus primus* as printed; the anchor kept at its Latin word.
+14. **0036 ⟦p1⟧ ⟦s2⟧ (999C–D) *nam [0999D] alterum fortasse peccatum, ponere primum quod non oportet, et positum non servare aliquo
+    modo*:** *alterum* taken as "a different (fault)": "for [0999D] perhaps it is a different fault to posit first what one ought not, and
+    not to keep in some mode what has been posited". Both *non* carried.
+15. **0036 ⟦p1⟧ ⟦s28⟧, ⟦s31⟧ (1001B–C): the answerer's words.** *dicere non disco* "to say 'I do not learn'" (*disco* kept "learn", the
+    Latin's word; nothing corrected toward the Greek), *ut dicat haud intelligo* "to say 'I do not understand'", and ⟦s31⟧ *quoniam non
+    ad id aspiciens dedi, sed ad alterum eorum* "'I gave it not looking to that, but to the other of them.'": first-person speech put in
+    the answerer's mouth takes quotation marks (§1). *respondenti, non discenti* "to the answerer, not learning".
+16. **0036 ⟦p1⟧ ⟦s25⟧ (1001A–B):** ⟦s25⟧ carries [1001B] and the unstamped sentence *Nam sic et qui respondet …*, as the TEI stamps it;
+    kept inside ⟦s25⟧, nothing re-stamped.
+17. **0036 ⟦p1⟧ ⟦s41⟧ (1002A) *Sustinere autem et positionem et definitionem, ipsum sibi ipsi oportet praeargumentando*:** both printings.
+    No infinitive printed with *oportet* beyond the opening *sustinere*; rendered "And to sustain both a position and a definition, one
+    must, oneself to oneself, by arguing beforehand", nothing supplied.
+18. **0036 ⟦p1⟧ ⟦s44⟧ (1002A–B) *Erit autem inopinabilis multipliciter nam … et quaecunque pejoris moris [1002B] esse eligenda*:** both
+    printings set no point after *multipliciter* (the TEI agrees); the English gives a colon. The accusative-and-infinitive *pejoris moris
+    esse eligenda* has no verb of saying printed; rendered "whichever hold that things of a worse character are to be chosen", "hold"
+    carrying the bare content clause (nothing else supplied). The second printing reads *pejoris majoris esse eligenda*, which does not
+    construe; ours does and the TEI follows ours (E11 changes nothing). *ut quod voluptas bonum* "as that pleasure is a good".
+19. **0036 ⟦p1⟧ ⟦s17⟧–⟦s18⟧ (1000D):** *non dant non adesse simul contraria eidem* "do not grant that contraries are not present at once
+    to the same thing" (doubled negative, literal; the English keeps the Latin's sense: the followers of Heraclitus withhold the denial);
+    *non videntur eis haec, sed quia* "these things do not seem so to them, but because". *conjectare* "to conjecture" (glossary), as in
+    ⟦s3⟧.
+20. **0036 ⟦p1⟧ ⟦s19⟧–⟦s25⟧ *ad orationem*:** "to the speech" (relevant to it), *attinere ad orationem* "to pertain to the speech"; *quod in
+    principio (est)* "what is in the beginning" (§0); the plate's parentheses *(posito eo) / (eo posito)* kept as "(that being
+    posited)".
+21. **Column anchors inside sentences.** 0035 ⟦s3⟧ *Ad diluciditatem [0996C] autem* "for plainness [0996C]"; ⟦s8⟧ *alii quidem [0996D]
+    dicentes* "some [0996D] saying"; ⟦s17⟧ *transeunte re [0997B] amisit* "the thing passing away, [0997B] he has lost"; ⟦s21⟧ *ponere,
+    [0997C] eo quod*; ⟦s27⟧ *minime [0997D] fiet* "it will least [0997D] come about"; ⟦s32⟧ *non dicens [0998A] quidem*; ⟦s36⟧
+    *interrogatur, [0998B] manifestum*; ⟦s40⟧ *non [0998C] facto*; ⟦s48⟧ *(…definitione) [0999A] non facile*; ⟦s53⟧ *non sunt [0999B]
+    multa*; ⟦s58⟧ *exercitato vero [0999C] ponendum*; 0036 ⟦s3⟧ *quo [1000A] pacto*; ⟦s6⟧ *si autem [1000B]*; ⟦s11⟧ *simpliciter [1000C]
+    improbabilis*; ⟦s17⟧ *alterius opinionem tutetur [1000D] respondens*; ⟦s19⟧ *si sit quidem [1001A] quod videtur*; ⟦s29⟧ *Si autem
+    [1001C]*; ⟦s34⟧ *Quoniam [1001D] autem*; ⟦s38⟧ *opinionibus [1002A] contrarias*; ⟦s47⟧ *quare [1002C] non*. Each kept at its Latin word
+    as nearly as the English allows.
+22. **Heads.** CAPUT II *Pro instructione respondentis loci alii.* "CHAPTER II. *Other places for the instruction of the answerer.*"
+    (as *De genere loci alii* "Other places on genus"); CAPUT III *Loci pro respondente.* "CHAPTER III. *Places for the answerer.*" (ours
+    prints a speck between *Loci* and *pro*; w2 clean).
+23. **Doubled negatives, literal (tier ruling), none flips the English:** 0036 ⟦s7⟧ *non dandum est respondenti, nec quod non videtur
+    simpliciter, nec quod videtur quidem* "there must not be given by the answerer, neither what does not seem simply, nor what seems
+    indeed" (the draft's "either … or" re-rendered to carry *nec … nec*, stint 7 crux 19 precedent); ⟦s10⟧ *si neque tale est quidpiam …
+    non ponendum* "if not any one either … is such, it is not to be posited"; ⟦s38⟧ *sed non propter id quae sunt opposita his non
+    ponendum* "but not on that account are the things which are opposite to these not to be posited"; ⟦s38⟧ *si neque contra argumentari
+    habeat quod non verum … quamvis nec hoc sufficiat* "if he is not able either to argue against it that it is not true … although
+    this does not suffice either"; 0035 ⟦s27⟧ *non impossibile dicunt esse* "they say that it is not impossible"; ⟦s10⟧ *non dicente autem
+    ipso in aliquibus sic, non justum est efflagitare, in aliquibus non sic* "he himself not saying in which cases it is so, it is not just
+    to demand in which cases it is not so".
+24. **Two printings (996B–1002C).** No difference in the words that changes the English. Word variant, ours construing: 1002A–B w2 p494
+    *pejoris majoris* (ours *pejoris moris*, as the TEI; crux 18). Punctuation press variants (the TEI follows ours): 1000D w2 *positiones ;
+    conjectant* (ours comma), *ponit. Manifestum* (ours *ponit; manifestum*), *inquit,)*; 1001D w2 *sufficiat;* (ours colon); 1002B w2
+    *contraria, consiliis*. Second-printing-only misprints: w2 p491 *dicitur neque interroganti* (comma dropped, 996D); w2 p492 *ponot* for
+    *ponet* (997B), *esse ut quid* (comma dropped, 998A), *ei quae valde propinqua* for *et* (998C); w2 p493 *propositioem* (999B),
+    *oporlat* (1000A); w2 p494 *singularis igitur* for *singularia* (1001D), *complureso rationes* for *complures orationes* (1001D).
+    Worn type and specks on ours, read on the other printing: p503 996D *nōn* (a mark over the word; w2 *non*); p504 998C *propos'tum*
+    (w2 *propositum*); p505 1000A *e. qualia* (w2 *et qualia*); p506 1001A *determiñando* (a mark over the *n*; w2 clean). Our p504 997A–B
+    *eum qui amisit* (zoomed at 600 dpi: the *e* has its bar; w2 *eum*), as the TEI.
+
+**Polarity read, own (0035–0036):** every *non / nec / neque / nisi / nullus (all cases) / nihil / nihili / haud / minime / ne quidem*
+counted sentence by sentence against the English (script count over all 108 stamped sentences, then by eye at every negative site):
+three mismatches in the draft, all re-rendered: 0035 ⟦s8⟧ *dubitantes quae sunt similia non esse similia*, where the draft had dropped
+the *non* ("doubting that things which are similar are not similar" now); 0035 ⟦s44⟧ *ignorantur*, where the draft had added one ("it is
+not known" → "it is unknown"); 0036 ⟦s7⟧ *nec … nec*, folded to "either … or" in the draft (crux 23). After that none dropped, none added
+(*minime* "least"; *nihil refert* "it makes no difference"; *nihili ducunt* "count as of no worth"; *nullo modo* "in no mode"; *haud
+intelligo* "I do not understand"; *ne quidem* "not even"; *nondum* "not yet"; *neutram* "neither"; the privatives *improbabilis,
+inopinabilis, immanifestus, indeterminatus, impossibile, inopinabiliora* carried). The one `[cj:]` (crux 1) is not polarity-bearing
+and swallows no printed negative.
