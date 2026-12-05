@@ -214,3 +214,42 @@ printing `hapothesis`, `nrn inesse` (first `hypothesis`, `non`); 701A `possibila
 semper` (first `nec sic`); 705B second `falsum: aut` (first `falsum ; aut`), `non detur his idem` (first `bis`). Printed so in both
 printings, no patch: 701A `non hypothesis quidem erit` ([cj:]); 703C `petat autem i inesse b` ([cj:]); 705B `ut sic quidem per a b`;
 705C `a d e f`, `b e d e`, `non si b e` (crux).
+
+## Stint 11 (C8k, chunks 0032–0035, cols 706A–712C), read at the plate 2026-12-04
+
+Second printing calibrated at the corners for this range: w2 p349 = 705/706, p350 = 707/708, p351 = 709/710, p352 = 711/712
+(page = (col − 7)/2 holds to the end of the work).
+
+| idno | col | chunk / sentence | TEI reads | plate reads | pages |
+|---|---|---|---|---|---|
+| 7774 | 0706B | 0032 / p1 s5 | `sit medium; secundum utrumque` (TEI line 4405) | both printings `sit medium , secundum` / `sit medium, secundum`: a comma | p358 (600 dpi); w2 p349 |
+| 7774 | 0707B | 0032 / p1 s16 | `ac um disciplinam` (TEI line 4466) | first printing `ac·um`, the *t* worn; second printing `actum` clean | p359 (600 dpi); w2 p350 |
+| 7774 | 0707B | 0032 / p1 s16 | `fallacis in universali` (TEI line 4468) | first printing `fallaci` + a worn last sort with the shape of an *a*; second printing `fallacia` clean. *fallacis* does not construe | p359 (600 dpi); w2 p350 |
+| 7774 | 0707D | 0033 / p1 s5 | `cui <hi>a b,</hi> e cui <hi>c d,</hi>` (TEI line 4505) | first printing `e` + a worn sort; second printing `et cui` clean | p359 (600 dpi); w2 p350 |
+| 7774 | 0708A | 0033 / p1 s8 | `b et idem dese et de c` | first printing `de se` as two words, with the *s* worn; second printing set tight (`deseetde`), so it does not settle the spacing. *dese* is no word | p359 (600 dpi); w2 p350 |
+
+Suggested patches (for `data/tei-patches/7774.json` at the next re-chunk; each `find` confirmed unique in `sources/pl/tei/7774.xml`):
+- `col` = `0706B`, `find` = `sit medium; secundum`, `replace` = `sit medium, secundum`, `why` = "Both printings set a comma after *medium* (our scan p358 col 706B; second printing p349). Digitization fault."
+- `col` = `0707B`, `find` = `ac um disciplinam`, `replace` = `actum disciplinam`, `why` = "Our scan p359 col 707B wears the *t* of `actum`; the second printing p350 prints `actum` clean. Digitization of a worn sort (E11)."
+- `col` = `0707B`, `find` = `fallacis in universali`, `replace` = `fallacia in universali`, `why` = "Our scan p359 col 707B wears the last letter (shape of an *a*); the second printing p350 prints `fallacia` clean. *fallacis* does not construe (E11); the English renders `fallacia` (\"the contrary fallacy\")."
+- `col` = `0707D`, `find` = `b,</hi> e cui`, `replace` = `b,</hi> et cui`, `why` = "Our scan p359 col 707D prints `e` and a worn sort; the second printing p350 prints `et cui` clean (E11)."
+- `col` = `0708A`, `find` = `idem dese et`, `replace` = `idem de se et`, `why` = "Our scan p359 col 708A sets `de se` as two words (the *s* worn); the second printing p350 runs the line tight. *dese* is no word; the English renders *de se* (\"of itself\")."
+
+NOT patched (crux 226): 709A `necesse est <hi>c</hi> inesse`. The second printing p351 prints a clean italic *e*. Our scan p360 (600 dpi;
+w3 p361 is the same plate) has an italic sort not settled between *c* and *e*. Neither letter construes, so E11 gives no patch. The English
+renders the TEI's *c* with a `[cj:]` reading *a*. If a re-chunk patches *c* → *e*, change the `[cj:]` printed form in `src/english/7774/0033.md`
+in the same pass.
+
+Printing differences where the TEI follows a printing and construes (nothing changes; recorded in `cruces.md`, stint 11):
+- 706C: first printing `contrarium e t;` (a gap the width of one sort); second printing `et;`, as the TEI. Neither printing prints
+  `est`, so no patch (crux 227).
+- 707A: second printing `nisi et in universali` (first printing `ut`).
+- 707B: second printing `et e a` (first printing `c a`).
+- 708D: second printing `per prædialectici` (first printing `prædictas`), `simplicitea` (`simpliciter`), `est, ex inductione` (omits
+  *et*), `per alterum extremitatem` (`alteram`).
+- 712A: first printing `ver?m`, the vowel worn; second printing `veram`, as the TEI (crux 233).
+- 712C: first printing `b omni. sed` (a worn comma or a point); second printing `omni, sed`, as the TEI.
+- 712C: first printing ends `signum` with no point; second printing `signum.`, as the TEI.
+
+Printed so in both printings, no patch: 708B `Similiter enim sequendum a`; 708D `omne enim quod sibi cholera est` ([cj:]); 708D `ergo si
+inductio`; 710A `non in universalibus syllogismus`; 712C `sed; convertitur si autem non, non erit`.

@@ -1194,3 +1194,156 @@ flips only the English reading. The other is a letter site read on both printing
 doubled negative of the §1 class falls in these columns: the formula *non propter hoc* and its denials (704A–B) are deliberate double
 negatives and read right. Two word or letter sites (705B *sic*; 705C the scheme *a d e f … b e*) are cruces only. No sense was flipped
 silently.
+
+## Stint 11 (chunks 0032–0035)
+
+**C8k, Opus, 2026-12-04. The last stint.** Translated chunks **0032–0035** (cols 706A–712C, 3,115 Latin words, Lib. II capp.
+XXI–XXVIII, to the end of the work). They were collated word by word at the plate on pp. 358 (right column, from the CAPUT XXI head
+under 706A *elenchi.*), 359, 360 and 361 (to 712C *non erit unum unius signum*, above the double rule and the *Posteriora* title; C4
+begins below it and is not ours). Corners were read first on every page: 705/706, 707/708, 709/710, 711/712. Second printing
+calibrated at the corners: **w2 p349 = 705/706, p350 = 707/708, p351 = 709/710, p352 = 711/712**, so (column − 7)/2 holds to the
+end of the work. It was read at every marker, crux and patch site, not in full. The third copy (w3 p361 = 709/710, (col + 13)/2)
+was opened at 709A only, for legibility. No foot notes: a checked zero on all four pages, every layer, including the foot of p361
+under C4's opening. No Greek type, no figures. Paragraph breaks are as in the TEI (the chapter openings only). Plate reads:
+`data/briefs/7774-PLATE-READS-k.json`. Five pending TEI patches, appended to `data/briefs/7774-PENDING-TEI-PATCHES.md`.
+
+**Apparatus fired in 0032–0035: 0 `[sic:]` · 0 `[var:]` · 0 `[d:]` · 2 `[cj:]` · 0 `[ed:]` · 0 `[nt:]`.**
+
+### Pending TEI patches (the English renders the plate; no marker)
+
+220. **0032 ⟦p1⟧ ⟦s5⟧ (706B) *si non ex eadem conjugatione sit medium; secundum*:** both printings print a comma after *medium*
+     (p358 at 600 dpi; w2 p349). The English follows the comma, so the conditional runs on into the main clause. Punctuation; pending
+     patch.
+221. **0032 ⟦p1⟧ ⟦s16⟧ (707B) *non habet secundum ac um disciplinam*:** our scan (p359, 600 dpi) wears the *t*; the second printing
+     (p350) prints *actum* clean. English "according to act" (as ⟦s14⟧–⟦s15⟧ *in actum*, *in actu*). Pending patch.
+222. **0032 ⟦p1⟧ ⟦s16⟧ (707B) *syllogismus enim est contraria fallacis in universali*:** our scan (p359, 600 dpi) wears the last
+     letter of `fallaci?`; its shape is that of the *a* of *contraria* in the line above. The second printing (p350) prints *fallacia*
+     clean. *fallacis* does not construe. E11: English "for the syllogism is the contrary fallacy in the universal". Pending patch.
+223. **0033 ⟦p1⟧ ⟦s5⟧ (707D) *quoniam enim cui a b, e cui c d*:** our scan (p359, 600 dpi) prints `e` and a worn sort; the second
+     printing (p350) prints *et cui* clean. English "and in what [is] *c*, *d*". Pending patch.
+224. **0033 ⟦p1⟧ ⟦s8⟧ (708A) *praedicatur autem b et idem dese et de c*:** our scan (p359, 600 dpi) sets *de se* as two words, with
+     the *s* worn. The second printing (p350) runs the whole line tight (`deseetde`), so it does not settle the spacing. *dese* is no
+     word. English "both of itself and of *c*". Pending patch.
+
+### `[cj:]` sites (both printings read)
+
+225. **0033 ⟦p2⟧ ⟦s5⟧ (708D) *omne enim quod sibi cholera est, longaevum*:** printed *sibi* in both printings (p359 at 600 dpi; w2
+     p350). The term *b* has just been defined (⟦s4⟧) as *choleram non habere*, "not to have bile", and the sentence gives the reason
+     for *toti b inest a*. As printed, "everything to which there is bile" is long-lived, the opposite of the term the reason is
+     for. Literal + `[cj: *sibi cholera est*; read *sine cholera est*, "which is without bile"]`. A one-letter word site where the
+     printed word reverses the sense; the grounds are the sentence's own term definition.
+226. **0033 ⟦p2⟧ ⟦s5⟧ (709A) *necesse est c inesse b*:** the chapter states its own conclusion at ⟦s3⟧: *per c ostendere a inesse b*,
+     "to show through *c* that *a* is in *b*". ⟦s6⟧ then gives the reason, conversion of the extreme. Printed *c inesse b* gives only
+     the conversion of *b omni c* that the sentence assumes. Literal "that *c* be in *b*" + `[cj: *necesse est c inesse b*; read
+     *necesse est a inesse b*, …]`. ⚠ **Which letter is printed.** The TEI has *c*. Our scan (p360, 600 dpi; w3 p361 is the same
+     plate) sets an italic sort that is not settled between *c* and *e*. Its top terminal is heavier than the bare *c* of
+     *intelligere c* six lines below, but no bar is visible. The second printing (p351) prints a clean italic ***e***. No printing
+     prints *a*. Neither *c* nor *e* construes, so E11 licenses no patch: the TEI's *c* stands, and the English and the `[cj:]`
+     render it. ⚑ If a later re-chunk patches *c* → *e* on the second printing's evidence, the `[cj:]` printed form must change in the
+     same pass, or `verify-english` fails.
+
+### Renderings and observations (no marker)
+
+227. **0032 ⟦p1⟧ ⟦s6⟧ (706C) *aut simpliciter, aut in aliquo contrarium et; sic ergo*:** our scan (p358, 600 dpi) prints `e t` with a
+     gap the width of one sort, which might be a dropped *s* (*est*). The second printing (p349) prints `et;`, as the TEI. Neither
+     printing prints *est*, so E11 gives no patch. Rendered with *et* as an adverb, "is either simply or in part contrary too". Crux
+     only. In the same sentence *si rursum cui c nulli, putat a inesse* is read as one clause, "if again he thinks that *a* is in none
+     of that in which *c* [is]", with *nulli* governing *inesse*.
+228. **0032 letter roles (§1, unmarked):** ⟦s2⟧ *b quidem putet omni a inesse … c autem nulli a* "he thinks that *a* is in every
+     *b* … but in no *c*" (the case of ⟦s1⟧, *a* in *b* and *c*); ⟦s5⟧ *a b quidem omni, c autem nulli* "*a* in every *b*, but in
+     no *c*". The relative formulas of ⟦s6⟧ (*cui b inest omni a*) are kept relative-first, as crux 134.
+229. **0033 ⟦p1⟧ ⟦s11⟧ (708B) *Similiter enim sequendum a, et fugiendum b*:** printed *sequendum* in both printings (p359; w2 p350).
+     Every parallel in the chapter pairs *eligendum* with *fugiendum*. Rendered as printed, "to be followed" (§0 *sequi*). It is a
+     word, not a polarity; crux only. ⟦s11⟧ *utrumque enim utrique similiter fugiendum eligendo* is kept word for word: "for each
+     [is] likewise to be fled to each, to the one to be chosen".
+230. **0033 ⟦p2⟧ ⟦s2⟧ (708D) *ergo si inductio quidem est, et ex inductione syllogismus per alteram extremitatem medio syllogizare*:**
+     printed *si* in our scan (p359). The second printing (p350) also prints *si*, but omits *et* (`est, ex inductione`). The
+     conditional has no finite apodosis, and the infinitive stands in its place. Rendered literally, with the object supplied in
+     brackets: "through the other extremity to syllogize [the extremity] of the middle". Crux only.
+231. **0033 ⟦p4⟧ ⟦s2⟧ (709B) *Oportet autem et medium tertio, et primum simili notius esse, inesse*:** "it is necessary that it be
+     better known both that the middle [is in] the third, and that the first [is in] the similar". *notius esse* is taken as the
+     predicate over both *inesse* clauses. ⟦s4⟧ *Thebanis pugnare* "to fight the Thebans" (a dative of hostility); ⟦s6⟧
+     *Thebanis … non fuit utile* "was not useful to the Thebans".
+232. **0034 ⟦p2⟧ ⟦s2⟧ (710A) *aut non in universalibus syllogismus*:** printed in the nominative in both printings (p360 at 600 dpi,
+     one sort in the *-mus* broken; w2 p351 clean). The sense may want *syllogismis*. Rendered as printed, "or not in universals, the
+     syllogism". Crux only.
+233. **0034 ⟦p4⟧ ⟦s17⟧ (712A) *probabilissimum enim et maxime veram est*:** in our scan (p361, 600 dpi) the vowel is a worn, thin
+     sort, not settled between *u* and *a*. The second printing (p352) prints *veram*, which agrees with nothing. Rendered "most true",
+     which reads the same for either form. Crux only, as crux 114 (*manifestus*); no patch, because no printing on hand prints
+     *verum* clean.
+234. **Question marks:** 712A *signum ?* and *indicium ?*; 712C *sequuntur ?* and *non ?*. All four are printed in both printings
+     and carried. The English adds none.
+235. **0035 end (712C) *non erit unum unius signum*:** our scan sets no point (the work's last word, above the double rule). The
+     second printing (p352) and the TEI both print *signum.* The English ends the sentence, as stint 10 did at 704A. ⟦s9⟧ *et non
+     pluribus, sed; convertitur si autem non, non erit* is printed so in both printings, with the semicolon after *sed*. Rendered as
+     pointed: "and not in more, but; it is converted; but if not, there will not be one sign of one". Both *non* are carried. 712C:
+     our scan has *b omni. sed* (a worn comma or a point); the second printing has *omni, sed*, as the TEI. The comma is followed.
+236. **0034 heads:** *De apagoge deductioneque* "On the apagoge and deduction"; *De instantia, quam enstasin dicunt* "On the instance,
+     which they call enstasis"; *De eicote, hoc est consentaneo signo, indicio, et enthymemate* is rendered as pointed on the plate
+     (p361, *consentaneo signo ,*): "On the eicos, that is, the consentaneous, the sign, the indication, and the enthymeme". *eicos* is
+     italic in the text (§0). ⟦s4⟧ *ex eicotibus* keeps the printed case, *eicotibus*, by §0's rule. The nominative there would be
+     *eicota*.
+237. **New or confirmed terms in 0032–0035:**
+     - *fallacia* "fallacy"; *fallere / falli* "to deceive / to be deceived"; *decipere / decipi / deceptus* "to beguile / to be
+       beguiled / beguiled": kept apart.
+     - *ignorantia / ignorare* "ignorance / to be ignorant of". *scire* "to know" (§0). *novisse* "to know", with no English
+       distinction, because the argument never sets it against *scire*. *cognoscere* "to come to know", kept apart from both.
+       *recognoscere* "to recognize".
+     - *putare* "to think"; *existimare* "to esteem"; *arbitrari* "to judge"; *opinari* "to opine" (§0); *speculari* "to
+       contemplate"; *conspicere* "to observe"; *pertractare* "to go through"; *perspicere* "to look" (crux 105).
+     - *principaliter* "principally" (crux 105 *principalis*); *conjugatio* "conjugation" (§0); *reminiscentia* "reminiscence";
+       *Meno* italic (book titles); *mula* "mule"; *sterilis* "sterile"; *in utero habere* "to have [young] in the womb".
+     - *ingenitum / factum* "the ungenerated / what has been made"; *incorruptibile / corruptibile* "incorruptible / corruptible"
+       (crux 121).
+     - *amans; amor; diligere; amicitia* "lover; love; to cherish; friendship" (*diligere* kept apart from *amare*); *concedere* "to
+       grant"; *convenire / conventio* "to come together / the coming together"; *concupiscentia* "desire"; *eligendus / fugiendus*
+       (§0).
+     - *longaevum* "long-lived"; *cholera* "bile"; *transcendere* "to go beyond"; *singularis* "singular" (§0); *individuum*
+       "individual".
+     - *fides / credere / credibilis* "belief / to believe / credible"; *confines* "neighbours"; *Athenienses, Thebani, Phocenses*
+       "Athenians, Thebans, Phocians".
+     - *docibilis* "teachable"; *justitia* "justice"; *quadrangulare, rectilineum, circulus* "quadrangular, rectilinear, circle";
+       *lunares figurae* "lunular figures".
+     - *instantia / instare* "instance / to instance" (§0); *postulare* "to postulate" (crux 208); *ferre* "to bring".
+     - *consentaneus* "consentaneous"; *indicium* "indication" (§0); *parere* "to give birth"; *lac* "milk"; *pallor / pallidus*
+       "pallor / pale"; *studiosus* "worthy" (§0); *liberalis* "liberal"; *ambitiosus* "ambitious"; *solubilis / insolubilis* "soluble
+       / insoluble"; *ad rem* "to the matter".
+     - *passio* "passion"; *transmutare* "to transmute" (crux 85); *compati* "to suffer together"; *fortitudo / fortis* "courage /
+       courageous"; *communicativus* "communicative".
+     - *summitates* "tips": kept apart from *extremitas* "extremity" and *extremum* "extreme" (§0), the logical terms in the same
+       sentence (712C *priori extremitati*).
+     - *colligere* "to collect" (§0).
+238. **Negatives single, apposed or deliberate, every one kept, no `[cj:]`:**
+     - 0032: ⟦s5⟧ *non possibile est opinari*; ⟦s6⟧ *huic non putat … rursum alicui non putare … sic ergo non contingit*; ⟦s9⟧ *in
+       singulari autem non novit, quare non habebit*; ⟦s12⟧ *propria autem non scimus … verum non contrarie*; ⟦s13⟧ *non enim
+       contraria …, nec quae est …*, *putare non inesse*, *non enim scit … qui non conspicit*; ⟦s14⟧ *nullum … scimus, nec si … scimus,
+       nisi … sed non in eo* ("none … do we know, not even if …").
+     - 0033: ⟦s2⟧ *a vero non inest b, neque a inerit c*; ⟦s3⟧ *ergo neque c*; ⟦s5⟧–⟦s7⟧ *et non simul*, *simul autem non insunt*,
+       *alicui non inest*; ⟦s13⟧ *nunc autem non est*; ⟦s14⟧ *non concedere … non tale esse*; ⟦s15⟧ *aut non est omnino*; ⟦p4⟧ ⟦s6⟧
+       *non fuit utile*; ⟦s8⟧ *neque ut totum …, neque ut pars* (apposed); ⟦s9⟧ *non copulabat … non ex omnibus*.
+     - 0034: ⟦p1⟧ ⟦s4⟧ *prius non habentes*; ⟦s7⟧ *neque … neque … non dico … neque quando* (apposed); ⟦p2⟧ ⟦s2⟧ *aut omnino non
+       contingit, aut non in universalibus*; ⟦s4⟧–⟦s9⟧ the instances *alicui non*, *omnino non est eadem*, *non una*, *non esse*;
+       ⟦s10⟧ *si non unam*, *non eamdem*; ⟦s11⟧ *non fuit affirmare*; ⟦s12⟧ *si non concedant … non sequitur … non oportet*; ⟦s13⟧
+       *non est*; ⟦p4⟧ ⟦s1⟧ *non idem est*; ⟦s2⟧ *vel non factum … vel non esse*; ⟦s7⟧ *non dicunt*; ⟦s14⟧ *non universalis, … nec ad
+       rem syllogismus, non enim si … necesse est*; ⟦s15⟧ *nunquam*; ⟦s16⟧ *Non enim si …, necesse est*. In the two *non enim si …
+       necesse est* sentences the English sets the negative on "necessary" ("for it is not necessary, if …, that …"). That is the
+       Latin's own scope, and nothing is flipped.
+     - 0035: ⟦s1⟧ *sed non earum*; ⟦s3⟧ *non totis*; ⟦s4⟧ *non solius*; ⟦s8⟧ *non toti … non totis … illud autem non … liberalis
+       autem non*; ⟦s9⟧ *non convertitur … non pluribus … si autem non, non erit*.
+239. **Printing differences, first printing construes, nothing changes:** 707A second printing *nisi et in universali* (first *ut*);
+     707B *et e a* (first *c a*); 708D *per prædialectici* (first *prædictas*), *simplicitea* (*simpliciter*), *est, ex inductione*
+     (*est, et ex*), *per alterum extremitatem* (*alteram*); 709A *e inesse* (crux 226). Listed in `7774-PENDING-TEI-PATCHES.md`
+     (stint 11).
+
+### Polarity read (0032–0035)
+
+Every *non / nec / neque / nullus / nihil / nunquam* is carried and none is added (crux 238). Two `[cj:]`, neither of the §1
+doubled-negative class:
+- 708D *sibi cholera est* for *sine*. One letter turns the sentence's own term (*choleram non habere*) into its contrary. The grounds
+  are the definition one sentence up.
+- 709A *necesse est c inesse b*. A letter site against the chapter's stated conclusion (⟦s3⟧ *a inesse b*). The second printing's
+  clean *e* is recorded, and so is the TEI's *c*, against our scan's unsettled sort.
+
+Neither emends the Latin. Each flips only the English reading, and each was read on both printings. No doubled negative of the §1
+class falls in these columns. Five word sites are cruces only: 706C *et*, 708B *sequendum*, 708D *ergo si*, 710A *syllogismus*, 712A
+*veram*. No sense was flipped silently. **This completes the work: 0000–0035 translated, `verify-english 7774` passes.**
