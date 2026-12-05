@@ -1,6 +1,6 @@
 # Next session — resume note
 
-## ▶ 2026-12-04 (latest) — TIER C8–C10 BUILT LOCALLY, preflight 11/11 (860f9f7a). NOT deployed, NOT pushed (49+ commits ahead). C11–C14 NOT approved.
+## ▶ 2026-12-05 — TIER C8–C10 LIVE on migne.app (deploy dpl_RFQckZUfoZ6oHCpEaeoFd5FHv3Bc), englishState ours, pushed 9bcc90d2. Next: C11–C14 need "which model, and go".
 - Wilson "C8-10" (Opus, ≈12.5M; spent ≈12.6M). Brief `data/briefs/BOETHIUS-TIER-C8-C10-BRIEF.md`.
   | work | idno | chunks | TEI patches folded | blind read (sites/ours) |
   |---|---|---|---|---|
@@ -8,8 +8,8 @@
   | C9 Commentaria in Porphyrium | 7777 | 33 | 23 (7fb96a21) | 2/0; 103A [cj:] now gives *animatum et insensibile* first |
   | C10 Interpretatio Topicorum | 7775 | 39 | 32 incl. 2 heads (d963f860) | 8/5 (933A, 975A, 978A, 949C, 996D); [cj:] 913D |
 - Plate reads merged for all three (text splice); 7 w2 page records in 7775-PLATE-READS-j.json have no column range, left out.
-- ⬜ Wilson: read the three DRAFT about texts (`data/work-about.json` 7774, 7777, 7775) + RECENT lines → strip DRAFT, rebuild, preflight → ONE
-  deploy (own OK) → push (own OK) → `englishState: "ours"` (own OK).
+- ✅ Wilson 2026-12-05: "Deploy push and mark as ours" → DRAFT stripped, englishState ours, ONE deploy, push.
+  ⚠ works.json: the `translation` block sits BEFORE its `texts` — search backward from the text idno, not forward (a forward search hit the next work).
 - ⬜ Wilson, tier glossary inconsistencies (live works): *colligere* 7772 "to infer" vs others "to collect"; *subalternus* 7787 "subalternate"
   vs C8/C9 "subaltern".
 - Open, low confidence, logged no marker: 7775 936A–B (crux 11), 978B (crux 13); 7774 681B pointing (crux 137).
