@@ -1,0 +1,61 @@
+{
+ "_note": "Stint-scoped plate-read record, C9g (stint 7) for 7777, 2026-12-04. MERGE INTO data/plate-reads.json under works.7777. Corners read FIRST on every page (p63 = 119/120, p64 = 121/122, p65 = 123/124, p66 = 125/126, p67 = 127/128, the last with a broken '1' in '128'), all (col+7)/2. Cols 119D (the lemma 'A superioribus rursus inchoanti') to 128D ('disjunxit nos ab illis.') collated WORD BY WORD at 300 dpi (600 dpi at 121D, 125D, 126C, 127C) against src/latin/7777 chunks 0018-0020. Second printing corners read on w2 p64 = 119/120, p65 = 121/122, p66 = 123/124, p67 = 125/126, p68 = 127/128 (all (col+9)/2), consulted at every candidate site. No foot notes of any layer on pp. 63-67.",
+ "7777": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 7)/2, corners read on p63-p67",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf, a DIFFERENT PRINTING; PDF page = (column + 9)/2, corners read on w2 p64-p68; consulted at 119D-120D (whole col. 120), 121A-121D (left col.), 124A, 124D, 126A, 126B, 126C, 127C",
+  "reads": [
+   {
+    "page": "p63",
+    "from": "0119D",
+    "to": "0120D",
+    "depth": "full for the lemma at 119D ('A superioribus rursus inchoanti') and the whole of col. 120; 119A-119D above the lemma was stint 6's",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "119 / 120",
+    "found": "119D-120D collated word by word (0018 p1 lemma, p2 s1-s13, p3 lemma to 'magis et minus prae-'): agree with the TEI. 120C 'caeteras vero inter separabilis differentiae vocabulum claudit' printed so on both printings (w2 p64 the same): [cj:] (read 'inseparabilis'). 120A 'dicens alias esse separabiles, posse autem' (no 'alias inseparabiles') on both printings: crux, no marker. No notes."
+   },
+   {
+    "page": "p64",
+    "from": "0121A",
+    "to": "0122D",
+    "depth": "full (both columns)",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "121 / 122",
+    "found": "121A-122D collated word by word (0018 p3 lemma end, p4 s1-s12, p5 lemma; 0019 p1 s1-s10 to 'animata sensi-'): agree with the TEI but for one point. 121D 'videtur admittere,' ends the paragraph with a COMMA on our scan (600 dpi); the TEI and w2 p65 print a full stop. E11: the English follows the stop; nothing patched. No notes."
+   },
+   {
+    "page": "p65",
+    "from": "0123A",
+    "to": "0124D",
+    "depth": "full (both columns)",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "123 / 124",
+    "found": "123A-124D collated word by word (0019 p1 s10 end to s30, p2 lemma, p3 s1-s10, p4 lemma, p5 s1-s6 to 'Igitur eaedem'): agree with the TEI. 124A 'Itaque quae divisae sunt generum' printed so on both printings (w2 p66): [cj:] (read 'divisivae'). 124D 'rectissime divisivae nominantur' on both printings (w2 p67): crux, no marker. No notes."
+   },
+   {
+    "page": "p66",
+    "from": "0125A",
+    "to": "0126D",
+    "depth": "full (both columns)",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "125 / 126",
+    "found": "125A-126D collated word by word (0019 p5 s6 end to s13, p6 lemma; 0020 p1 s1-s21 to 'omnia'): agree with the TEI but for two points. 126A 'non habere : et unde' and 126C 'sedere potest : ita' are COLONS on our scan (126C at 600 dpi) and on w2 p67; the TEI prints semicolons at both: pending TEI patches, punctuation only. 125D 'homo ; habet' a semicolon (600 dpi), as the TEI. No notes."
+   },
+   {
+    "page": "p67",
+    "from": "0127A",
+    "to": "0128D",
+    "depth": "full for cols 127A-128D to 'disjunxit nos ab illis.' (end of chunk 0020); 'Vitiosa ratione' below it is stint 8's",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "127 / 128",
+    "found": "127A-128D collated word by word (0020 p1 s21 end, p2 lemma, p3 s1-s9, p4 lemma, p5 s1-s13, p6 lemma, p7 s1-s4, p8 lemma): agree with the TEI. 127C (lemma) 'statua ex materia quidem est aerae' (our scan, 600 dpi: 'æræ', as the TEI) against w2 p68 'ærea': E11, the English follows 'aerea' ('bronze'); pending TEI patch toward 'aerea'; no marker. Same lemma: ours 'proportionabiliter', w2 'proportionaliter': both construe, ours kept. No notes."
+   }
+  ]
+ }
+}

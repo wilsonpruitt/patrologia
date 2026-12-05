@@ -1061,3 +1061,202 @@ No negation was dropped, added or moved. The one `[cj:]` (crux 1) is a reversal 
 printed word kept in its English. No doubled negative occurs in 111C–119D (0015 p3 s17's *neque … et … nec* keeps one negation over all
 its members, crux 12). The *hoc esse A quod B* sentence is given subject-first; definitions keep the defined term first (crux 14).
 **Cruces this stint: 20.**
+
+## Stint 7 (chunks 0018–0020)
+
+**Stint 7 (C9g, Opus, 2026-12-04).** This stint translated chunks **0018–0020** (cols 119D–128D, 3,730 Latin words by the chunk counts:
+0018 990, 0019 1,343, 0020 1,397). It read §0–§4, the stint 1–6 cruces and the orchestrator's *habitudo* note first and keeps them.
+Corners were read first on every page: p63 = 119/120, p64 = 121/122, p65 = 123/124, p66 = 125/126, p67 = 127/128 (a broken *1* in
+*128*) (all (col + 7)/2). Second printing corners: w2 p64 = 119/120, p65 = 121/122, p66 = 123/124, p67 = 125/126, p68 = 127/128 (all
+(col + 9)/2). Columns 119D (the lemma *A superioribus rursus inchoanti*) to 128D (*disjunxit nos ab illis.*) were collated word by word
+at 300 dpi, and at 600 dpi at 121D, 125D, 126C and 127C. There are no notes on pp. 63–67. Chunk 0020 ends at 128D; *Vitiosa ratione*
+below it is stint 8's.
+
+**Apparatus fired in chunks 0018–0020: 2 `[cj:]` (0018 p2 s10, 0019 p3 s2) · 0 `[sic:]` · 0 `[var:]` · 0 `[d:]` · 0 `[ed:]` · 0 `[nt:]`.**
+**Pending TEI patches: 3** (`data/briefs/7777-PENDING-TEI-PATCHES.md`: 126A *non habere;*, 126C *sedere potest;*, 127C *aerae*).
+
+### Conventions added
+
+- ***aquilus / aquilinus*** = "aquiline" (both; C6 *aquilinum caput* "an aquiline head"). The nose, not the colour. *simus* "snub-nosed"
+  (C6, stint 6).
+- ***intendi / remitti*** = "to be intended / remitted" (§0 *intensio / remissio*); *magis et minus* = "more and less"; *suscipere* =
+  "to undergo", *recipere / accipere* = "to receive"; *crementum / decrementum* = "increment / decrement"; *augmentum / detrimentum* =
+  "augment / detriment"; *imminutio* = "diminution".
+- ***actu / potestate*** = "in act / in potency" (C6 §0 *actus / potestas*), also where *potestas* stands with *mentis ratiocinatio*
+  (0019 p5 s13 "in potency and by the reasoning of the mind").
+- ***abundare a*** = "to abound over" (C6); *plus habet ab animali* = "has more than animal"; *determinare* = "to define" (the lemma's
+  *determinantes*), beside *diffinire* "to define" and *describere* "to describe", *assignare* "to assign".
+- ***completivus*** = "completive"; *specificari* = "to be specified"; *aptum natum* = "naturally apt"; *distributim* = "distributively";
+  *vivificatio* = "vivification"; *pecus* = "beast" (C6); *aes* = "bronze" (C6); *figura* "figure" (C6); *paries* = "house wall"
+  beside *murus* "wall".
+- ***divisibilis*** = "divisible" (C6 7789 stint 5 crux 35, kept), even where Boethius uses it for the dividing differences (0019 p5 s3
+  *divisibiles generum*, s10 *quae divisibiles sunt, substantiam generis dividunt*): the active sense is plain from the sentence, and C6
+  keeps the word.
+- ***superponere*** = "to place over" (stint 5); 0020 p5 s7 *superpositas … naturas* "natures placed over", *super quas differentiae
+  venientes* "upon which differences coming": kept, since Boethius sets genus *over* species in the same terms (0018 p4 s8 *genus …
+  superponitur*).
+
+### Cruces
+
+1. **0018 p2 s10 (120C) *caeteras vero inter separabilis differentiae vocabulum claudit* → `[cj:]`.** Both printings print *inter
+   separabilis*, two words with normal spacing (p63; w2 p64). The third division joins ONE of the alteratum-making differences (the
+   common) to the separable, and the rest go under the other member; the same sentence says at once that the proper and the more
+   proper *inseparabiles differentiae esse dicuntur*, and the lemma it expounds sets *separabiles … inseparabiles* (p1 s1). "Encloses
+   the rest within the word of separable difference" asserts the opposite. Marker: `[cj: *separabilis*; read *inseparabilis*,
+   "inseparable"]`, after the printed word, which keeps its English. The *in in-* haplography of stint 2 cruces 4–5. Polarity: a
+   reversal of *inseparabilis*, which is a negated word.
+2. **0019 p3 s2 (124A) *Itaque quae divisae sunt generum, fiunt constitutivae specierum* → `[cj:]`.** Both printings print *divisae*
+   (p65; w2 p66). The lemma being expounded reads *quae divisivae sunt differentiae generum, completivae fiunt et constitutivae
+   specierum* (p2 s1), and the paragraph closes on the same words, *quae divisivae sunt differentiae generum, easdem constitutivas esse
+   specierum* (s10). "Those which are divided of genera become constitutive of species" makes the things divided (the species) the
+   constituents, the reverse of the argument. Marker: `[cj: *divisae*; read *divisivae*, "divisive"]`.
+3. **0018 p4 s12 (121D) *natura videtur admittere,*.** Our scan (p64, 600 dpi) ends the paragraph with a comma; the TEI and w2 p65 print
+   a full stop. Under E11 the English follows the stop (the reading that construes, at a paragraph end), as stint 5 crux 2. Nothing
+   patched.
+4. **0020 p4 (127C, lemma) *quemadmodum statua ex materia quidem est aerae, forma autem figura*.** Our scan (p67, 600 dpi) prints
+   *æræ*, as the TEI; that is the genitive of *aera* "counter", which does not construe. w2 p68 prints *ærea* "of bronze", and the
+   exposition says *aes* throughout (p5 s6, s8, s10–s11). E11: the English renders "as a statue from matter indeed is bronze, but from
+   form, figure"; pending TEI patch toward *aerea*; no marker. In the same lemma our scan and the TEI print *proportionabiliter*, w2
+   *proportionaliter*: both construe, ours kept ("proportionably").
+5. **0020 p1 s8 (126A) *non habere; et unde* and s13 (126C) *sedere potest; ita*.** Both printings set a colon at each (p66, 126C at
+   600 dpi; w2 p67); the TEI's semicolons are in neither. The English has the colons. Pending TEI patches, punctuation only, no marker.
+6. **0018 p2 s2 (120A) *dicens alias esse separabiles, posse autem de unoquoque …*.** Both printings (p63; w2 p64) give only the first
+   member; *alias inseparabiles* is understood from the lemma. Rendered as printed: "saying that some are separable, but that of each one
+   whose differences are many, very many divisions can come about". No marker.
+7. **0019 p5 s5 (124D) *hae differentiae quae genus dividunt, rectissime divisivae nominantur*.** Both printings (p65; w2 p66). The
+   syllogism that follows (*quae enim constituunt speciem specificae nuncupantur, sed constituunt speciem hae …*) concludes that the
+   divisive differences are *specificae*, which s6 then says; *specificae* may have been meant here too. As printed the sentence is
+   true (what divides genus is divisive), so the English does not mislead: rendered "are most rightly named divisive", no marker.
+8. **0020 p1 s9 (126B) *Neque enim in corpore solet esse alia pars alba, alia nigra, ita fieri in genere potest*.** Both printings.
+   The *neque* governs the main clause (*ita fieri … potest*), and the *in corpore* clause is a comparison with its *ut/sicut* left
+   unexpressed (*ita* answers it). A word-for-word "for neither is one part wont to be white, another black in a body" would deny what
+   the sentence takes as given. Rendered with the negation first, as the Latin has it, and the comparison marked by "as … so": "For
+   neither, as in a body one part is wont to be white, another black, can it so come about in genus". One negation in the Latin, one in
+   the English; no marker (ruling 2 does not apply: there is no doubled negative).
+9. **0019 p1 s3 (122B) *quod in prima differentiarum divisione, partim eas communes dicit esse, partim proprias, partim magis proprias
+   dixit*.** Two verbs of saying for one report, *dicit* and *dixit*, on both printings. Both are rendered: "that in the first division of
+   differences he says they are partly common, partly proper, partly more proper, he said". *quas rursus tres differentias, alias
+   separabiles esse monstravit, alias inseparabiles* keeps its object-first order.
+10. **0019 p1 s25 (123C) *Quia non ejusdem sunt generis, quae alicujus possunt constituere et conformare substantiam*.** The *quae*
+    clause is the grammatical subject: "Because those which can constitute and conform the substance of something are not of the same
+    genus". The sense may be "because [the common differences] are not of the same genus as those which can constitute …"; the English
+    keeps the grammar and supplies no "as". No polarity is in play; no marker.
+11. **0019 p2 s2 (124A, lemma) *Sic et suprema substantia, cum divisiva sit animati et inanimati differentia, sensibili et
+    insensibili*.** The ablatives *sensibili et insensibili* show *differentia* to be ablative too, so *divisiva* goes with *suprema
+    substantia*: "So also the supreme substance, since it is divisive by the difference of animate and inanimate, by sensible and
+    insensible". The highest substance is what the differences divide; "divisive" is kept as printed (§0 *divisivus*), the loose
+    sense being Porphyry's Latin, not ours.
+12. **0018 p4 s3 (121B) *ab his quae accidens*.** Elliptical on both printings (*secundum* or *sunt* understood). Rendered "from those
+    which are accident", supplying only the copula English needs.
+13. **0020 p1 s11 (126B–C) *Potest quidlibet id quod est non esse, sed alio modo esse, alio vero non esse*.** "Anything whatever can
+    not be that which it is, but be in one way, and in another not be": the infinitive *non esse* is kept together, as the next
+    sentences (Socrates standing *sedet et non sedet*) require.
+14. **The *hoc esse A quod B* sentences, given subject-first under the ruling:** 0018 p2 s10 *per se autem aliquid inesse dicitur, quod
+    alicujus substantiam informat* "but what informs the substance of something is said to be in it per se"; 0020 p3 s5 *illud proprium
+    dici potest, quod de una specie praedicatur* "that what is predicated of one species can be called property"; p3 s9 *Quod igitur de
+    pluribus … praedicatur …, ea est differentia* "What, then, is predicated of many species … that is difference"; p1 s4 *Quo igitur
+    abundat species a genere, … hoc est specifica differentia?* "That, then, by which species abounds over genus, … this is the
+    specific difference?"; p5 s10–s11 *Quod est igitur in statua aes, hoc est in specie genus* and *Quod in statua est ipsa statua, …
+    id in specie est ipsa species* (already subject-first). **Definitions with a noun subject keep it first** (stint 4 crux 8): 0020 p1
+    s2 *Differentia specifica est qua …*; s7 *differentiam esse id qua …*; p2, p6, p8 lemmas *Differentia est quae / quod / qua …*; p5 s1
+    *differentias esse quae in qualitate speciei praedicarentur* "that differences are those which are predicated in the quality of the
+    species". ⚠ **0019 p1 s29 *Est igitur immortale quod speciem format*** is given "Immortal, then, is what forms a species": it is the
+    conclusion about *immortale*, exactly parallel to s27 *Est igitur constitutiva irrationalis differentia* "The irrational difference,
+    then, is constitutive". Reversed ("what forms a species is immortal") it would claim something Boethius does not argue.
+15. **0018 p2 s11 (120C–D) *ut hominem rationalitas*** has no verb (*informat* is understood from the clause before). The English supplies
+    none: "as rationality, man". *idcirco homo est, quia rationabilitas adest* keeps the existential *est*: "for this reason man is,
+    because rationability is present" (stint 2 crux 18).
+16. **0020 p1 s2 (125C) *fit enim genus animal, species homo*** = "for the genus becomes animal, the species man": *fit* is kept
+    indicative, not turned into "let … be".
+17. **0019 p3 s7 (124B) *quas dividere genus habita partitio paulo monstravit*** = "which the partition held a little before showed to
+    divide the genus" (*paulo* = *paulo ante*). s8 *quae cum … Plato esse confirmat, tum … probantur assumpta, de primo quoque genere …
+    demonstrantur venire differentiae*: the plate's comma runs a new statement on after *assumpta*; kept (Pattern 8), with *cum … tum*
+    as "while … also".
+18. **0020 p5 s4 (127D) *Si enim lapides non fuissent tanti*** = "For if the stones had not been so great" (both printings); *tanti* is
+    kept, not "so many".
+19. **Questions as printed:** 0019 p1 s23 (123A) *constituitur? minime.* "is his substance therefore constituted by these? in no way."; p6
+    lemma s2 (125C) *differentias? nec enim* "differences? nor indeed"; 0020 p1 s4 (125D) *specifica differentia?* (printed, kept); s8
+    (126A) *Quid igitur? dicendumne est … non habet? nisi enim* "What then? must it be said … does not have? for unless". Every `?` in
+    the English is on the plate (p65, p66; w2 p67 the same at 126A).
+20. **Column anchors.** All stand at or beside their Latin word: 0018 p2 s11 [0120D] "are inseparable, [0120D] no one is unaware" (*esse
+    [D] nullus ignorat*); p4 s2 [0121B] "and [0121B] perfect them"; 0019 p1 s10 [0123A] opens the verbless sentence *Substantia quidem
+    est genus* inside s10, as in the Latin; s15 [0123B] "by a fitting coupling [0123B] constitute their substance" (*copulatione [B]
+    constituunt*); p3 s8 [0124C] "into the word of gods [0124C] by the veneration of antiquity"; p5 s1 [0124D] and 0020 p7 s1 [0128C]
+    stand at the sentence head with no space, as the Latin's do; 0020 p5 s9 [0128B] "a certain matter of species is [0128B] genus".
+21. **Second-printing differences noticed in passing (w2; our scan is the base, the TEI agrees with it, nothing patched unless named
+    above):** 120B *communes; proprias* (w2 p64); 120C *alias inparabiles* and *diffe-|tiarum* (broken), *quo alicujus* for *quod
+    alicujus*; 120D *adest. quae*, *nuncupatur* for *nuncupantur*, lemma *non sunt suscipiunt* (an intruded *sunt*) and *quae accidens,
+    per etsi* for *quae per accidens, etsi* (w2 p64); 121B *propriis erservavit* (broken), 121C *potest;* for *potest :* (w2 p65); 121D
+    *admittere.* (crux 3); 124B *differentiis. quae dudum* (w2 p66); 127C *ærea*, *proportionaliter* (crux 4, w2 p68). Broken sorts on
+    our scan with a clean TEI: 121C *intensioncm* (*intensionem*) and *i..formant* (*informant*), the corner *128* with a broken *1* (p67).
+
+### Polarity read (chunks 0018–0020)
+
+| Site | Latin | English |
+|---|---|---|
+| 0018 p1 s1, s3, s4 | *inseparabiles; inseparabilia; inseparabilium* | inseparable |
+| 0018 p1 s5 | *et non per se* | and not per se |
+| 0018 p2 s6 | *alia minime* | others in no way |
+| 0018 p2 s8 | *nihil mirum* | nothing … a wonder |
+| 0018 p2 s10 | *inseparabiles; inter separabilis* (cj); *inseparabiles; inseparabilium* | inseparable; within … separable [cj: read inseparable]; inseparable (twice) |
+| 0018 p2 s11 | *neque per accidens; non manebit; inseparabiles; nullus ignorat* | and not by accident; will not remain; inseparable; no one is unaware |
+| 0018 p2 s12 | *non poterunt, nisi* | will not be able …, unless |
+| 0018 p2 s13 | *inseparabiles; nihil … accommodantes* | inseparable; accommodating nothing |
+| 0018 p3 s1 | *nec …, nec …, sed* | neither …, nor …, but |
+| 0018 p3 s2 | *non suscipiunt; etsi inseparabiles; neque …, neque; nec … nec* | do not undergo; even if … inseparable; neither …, nor; neither … nor |
+| 0018 p4 s2 | *aliud vero minime; inseparabiles (twice); neque …, neque …, sed tantum* | but other in no way; inseparable; neither …, nor …, but only |
+| 0018 p4 s3 | *non possunt; neque … neque; nec …, nec* | cannot; neither … nor; neither … nor |
+| 0018 p4 s4 | *neque …, nec* | neither …, nor |
+| 0018 p4 s6 | *nec …, nec; nulla; non est dubium quin; nec …, nec* | neither …, nor; no; there is no doubt that; neither …, nor |
+| 0018 p4 s7 | *neque …, neque; non suscipit* | neither …, nor; does not undergo |
+| 0018 p4 s8 | *non potest* | cannot |
+| 0018 p4 s9 | *nec …, nec* | neither …, nor |
+| 0018 p4 s10 | *inseparabiles* | inseparable |
+| 0018 p4 s12 | *quod non omnes …, nec …, nec … videtur admittere* | that not all …, neither … nor … is seen to admit |
+| 0018 p5 | *inseparabiles; inseparabilium* | inseparable |
+| 0019 p1 s1, s3–s5 | *inseparabiles; inseparabilium* | inseparable |
+| 0019 p1 s16 | *nullam speciem* | no species |
+| 0019 p1 s17 | *animata non esse* | are not animate |
+| 0019 p1 s18 | *non sit; non posse; non sit; nec … concedi* | is not; cannot; is not; is not granted … either |
+| 0019 p1 s20 | *nullum … subjectum* | no subject |
+| 0019 p1 s21 | *non poterit* | will not be able |
+| 0019 p1 s22 | *nulla ratione* | by no account |
+| 0019 p1 s23 | *minime* | in no way |
+| 0019 p1 s25 | *non ejusdem; non possunt* | not of the same; cannot |
+| 0019 p1 s30 | *nequeunt; non idcirco* | cannot; not for that reason |
+| 0019 p3 s1 | *neque … solum …, verumetiam* | do not … this alone, but also |
+| 0019 p4 | *sed non his; nec magis his* | but not of those; nor more of those |
+| 0019 p5 s1 | *nullus ignorat* | no one is unaware |
+| 0019 p5 s10 | *inseparabilia; nihil; nullius* | inseparable; nothing; of no |
+| 0019 p5 s12 | *inseparabilia; non relinquunt, sicut nec* | inseparable; do not leave, as neither do |
+| 0019 p5 s13 | *nec hoc quidem; non tantum …, sed … etiam* | not even this; not only …, but also |
+| 0019 p6 s2 | *nihil horum; nec … omnes; nullam* | none of these; nor … all; none |
+| 0019 p6 s3 | *nec …, nec; quae non sunt* | neither …, nor; which are not |
+| 0020 p1 s2 | *nec … potest* | and cannot |
+| 0020 p1 s5 | *non possunt; ex nihilo nihil* | cannot; from nothing nothing |
+| 0020 p1 s6 | *neque …, nec* | neither …, nor |
+| 0020 p1 s8 | *non habere; non habet; nisi …, … non possunt; non habet; non posse; non potest* | does not have; does not have; unless …, … cannot; does not have; cannot; cannot |
+| 0020 p1 s9 | *Neque … ita; partes non habet, nisi; non partibus, sed* | neither, as …, can it so; has no parts, unless; not by parts, but (crux 8) |
+| 0020 p1 s10 | *Nec … dubium est quin* | nor is there any doubt … that |
+| 0020 p1 s11 | *non de speciebus …, sed; non esse; non esse; non sedet (twice)* | not about species, but; not be; not be; does not sit |
+| 0020 p1 s12 | *non agere* | is not doing |
+| 0020 p1 s13 | *non quia …, sed; non sedet* | not because …, but; does not sit |
+| 0020 p1 s14 | *non est (twice); nec … processit* | is not; and has not proceeded |
+| 0020 p1 s15, s16 | *non habet (three times)* | does not have |
+| 0020 p1 s17 | *nihil … contrarium* | nothing contrary |
+| 0020 p1 s18 | *nec …, nec; non habeat; non posse; non possunt* | neither …, nor; does not have; cannot; cannot |
+| 0020 p1 s19 | *et non actu; nihil impedit* | and not in act; nothing prevents |
+| 0020 p2 | *sed non in eo quod quid* | but not in respect of what |
+| 0020 p3 s5 | *quae non substantiam* | which does not signify substance |
+| 0020 p3 s8 | *nunquam … tantum …, sed* | never … only, but |
+| 0020 p5 s3 | *Nisi …, nihil* | unless …, nothing |
+| 0020 p5 s4 | *non fuissent; non essent* | had not been; would not be |
+| 0020 p5 s5 | *non fuisset; nec … quidem* | had been no; not even |
+| 0020 p7 s2, s3 | *nullo modo* (twice) | in no way |
+| 0020 p8 s1 | *non differunt* | do not differ |
+
+No negation was dropped, added or moved. The two `[cj:]` are additive, each after the printed word, which keeps its English: crux 1 restores
+a negated word (*inseparabilis*) that the printing lost, crux 2 a reversal of *divisivae* (not a negation). The one doubled negative (0018
+p4 s12 *quod non omnes … nec … nec … videtur admittere*) is not cancelling: the English says the natures do not admit that not all men are
+equally rational, which is Boethius's point, so ruling 2 gives no `[cj:]`. The *hoc esse A quod B* sentences are given subject-first;
+definitions keep the defined term first, and 0019 p1 s29 keeps *immortale* first for the reason given (crux 14). **Cruces this stint: 21.**

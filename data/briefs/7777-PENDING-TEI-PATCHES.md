@@ -137,3 +137,36 @@ once there (checked in Python with `xml.count(find)` = 1). ⚠ The 112D find str
  }
 ]
 ```
+
+## Stint 7 (C9g, 2026-12-04), chunks 0018–0020 (119D–128D)
+
+Read at the plate on our scan `raw/scans/pl064/pl064.pdf` (PDF page = (column + 7)/2; corners read first on pp. 63–67) and on the
+second printing `raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf` (PDF page = (column + 9)/2; corners read on w2 pp. 64–68). 126A and
+126C are digitization faults (BOTH printings print a colon; only the TEI has a semicolon). 127C is an E11 case: our scan prints *æræ*,
+as the TEI, which does not construe; the second printing prints *ærea*. The English (`src/english/7777/0020.md`) ALREADY follows the
+patched reading at each site, with no marker. Each find string is copied from `sources/pl/tei/7777.xml` and occurs exactly once there
+(checked in Python with `xml.count(find)` = 1). Each patch touches a single word or point inside a sentence, so a re-chunk shifts no
+`⟦p⟧`/`⟦s⟧`.
+
+```json
+[
+ {
+  "col": "0126A",
+  "find": "non habere; et unde",
+  "replace": "non habere: et unde",
+  "why": "TEI has a semicolon that neither printing sets: our scan p66, col. 126A, prints 'non habere : et unde', and w2 p67 prints 'non habere: et unde'. Punctuation only (digitization); no marker. Crux 7777 stint 7 no. 5."
+ },
+ {
+  "col": "0126C",
+  "find": "quia sedere potest;",
+  "replace": "quia sedere potest:",
+  "why": "TEI has a semicolon that neither printing sets: our scan p66, col. 126C, read at 600 dpi, prints 'sed quia sedere potest :', and w2 p67 prints 'sedere potest :'. Punctuation only (digitization); no marker. Crux 7777 stint 7 no. 5."
+ },
+ {
+  "col": "0127C",
+  "find": "quidem est aerae, forma",
+  "replace": "quidem est aerea, forma",
+  "why": "E11 (PL 64): our scan p67, col. 127C (lemma, italic), prints 'est æræ' (600 dpi), as the TEI, which does not construe ('of a counter'); the second printing w2 p68 prints 'est ærea' ('is bronze'). Patched toward the printing that construes; no marker. Crux 7777 stint 7 no. 4."
+ }
+]
+```
