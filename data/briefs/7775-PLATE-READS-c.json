@@ -1,0 +1,61 @@
+{
+ "_note": "Stint-scoped plate-read record, C10 stint 3 for 7775, 2026-12-04. MERGE INTO data/plate-reads.json under works.7775 (stints 1-2 wrote -a, -b). Corners read FIRST on every page. Cols 924C-932B collated word by word against chunks 0006-0007 (depth 'full'). Second printing calibrated at the corners (w2 p456 = 923/924, p457 = 925/926, p458 = 929/930, p459 = 931/932, p460 = 933/934; the w2 scan has NO leaf for 927/928) and consulted at 925A, 926A, 926B, 929D, 930B, 932A. RESULT: 1 [cj:] fired (932A experienter/inexperienter, both printings); 4 TEI digitization faults (926A uni dropped, 929D id quod transposed, 930B est->es, 930A point dropped), both printings agreeing against the TEI, filed in data/briefs/7775-PENDING-TEI-PATCHES.md; no E11 printing difference; foot notes checked zero on all five pages; no Greek; no figures.",
+ "7775": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 11)/2 here (p467 = 923/924, p468 = 925/926, p469 = 927/928, p470 = 929/930, p471 = 931/932, corners read)",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing): p456 = 923/924, p457 = 925/926, p458 = 929/930, p459 = 931/932, p460 = 933/934 (corners read); NO leaf for 927/928 in this scan; consulted at 925A, 926A, 926B, 929D, 930B, 932A",
+  "reads": [
+   {
+    "page": "p467",
+    "from": "0924C",
+    "to": "0924D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "923 / 924",
+    "found": "Right column from CAPUT II (Loci problematum ...) to the foot collated word by word against chunk 0006 (924C-924D): TEI agrees with the plate. C beside 'aliquem alium modum', D beside 'nitionem, nam definitio'. notes none."
+   },
+   {
+    "page": "p468",
+    "from": "0925A",
+    "to": "0926D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "925 / 926",
+    "found": "Collated word by word against chunk 0006 (925A-926D). 926A: plate 'similiter autem et si uni ostenderimus inesse' (300 + 600 dpi, clean), w2 p457 the same; TEI drops 'uni' -> pending TEI patch, English follows the plate. 925A 'nihil in pluribus' and 926B 'Ut si dicens est utile' read on both printings: same. 926D 'ut in vino amicum dulce' as TEI. Otherwise TEI agrees. notes none."
+   },
+   {
+    "page": "p469",
+    "from": "0927A",
+    "to": "0928D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "927 / 928",
+    "found": "Collated word by word against chunk 0006 (927A-928D): TEI agrees with the plate throughout. 927C 'considerandum est secundum aliquam specierum motus contingit' (no si) and 927D 'quoniam existente necesse est' read clean; the second printing has no leaf for these columns. notes none."
+   },
+   {
+    "page": "p470",
+    "from": "0929A",
+    "to": "0930D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "929 / 930",
+    "found": "Collated word by word against chunks 0006 (929A-929C) and 0007 (929C-930D); CAPUT III in the left column at 929C. 929D: plate 'neque id quod est ami-|cis' (600 dpi), w2 p458 the same; TEI 'neque quod id est' -> pending patch. 930A: plate 'spernendum.' with a point; TEI drops it -> pending patch. 930B: plate 'impossibile est immobiles esse' (600 dpi), w2 p458 the same; TEI 'es' -> pending patch. Paragraph break at 930B 'Similiter autem et aliorum' on the plate (already in TEI). notes none."
+   },
+   {
+    "page": "p471",
+    "from": "0931A",
+    "to": "0932B",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "931 / 932",
+    "found": "Collated word by word against chunk 0007 (931A-932B), to 'ipsa mala.' above CAPUT IV in the right column (0008 begins there). 932A 'quod injuste est, ignoranter et experienter est': both printings (600 dpi ours; w2 p459) print 'experienter' -> [cj: read inexperienter], Latin-internal (contrary-in-contrary pairing; next sentence 'injuste experienter quam inexperienter'). 931B 'in seipsa consequentia' read on w2 p459: same. w2-only misprint 'contrariam' (932A). Otherwise TEI agrees. notes none."
+   }
+  ]
+ }
+}

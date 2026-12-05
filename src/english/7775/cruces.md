@@ -278,3 +278,105 @@ settings: the C letter of col. 918 stands a line lower on w2 p453 than on ours.
 **Polarity read, own (0003–0005):** every *non / nec / neque / necne / nisi / nullus / nihil* in the three chunks counted sentence by
 sentence against the English (script count, then by eye); none dropped, none added (*necne* → "or not"; *in non subalternis* →
 "in non-subaltern"). No marker fired, so none can have swallowed a negative.
+
+## Stint 3 (chunks 0006–0007)
+
+C10 stint 3 (Opus, 2026-12-04). Chunks **0006–0007** (cols 924C–932B, 3,472 Latin words: Lib. II capp. II–III) translated and
+collated word by word at the plate: our scan pp. 467 (col. 924, right column from CAPUT II), 468, 469, 470, 471 (col. 931, and col.
+932 down to *ipsa mala.* above CAPUT IV), corners read first on each (923/924, 925/926, 927/928, 929/930, 931/932). Second printing
+calibrated at the corners: **w2 p456 = 923/924, p457 = 925/926, p458 = 929/930, p459 = 931/932, p460 = 933/934: the w2 scan has NO
+leaf for 927/928** (p457 → p458 jumps from 926 to 929), so cols 927–928 stand on our scan alone. w2 consulted at 925A (*nihil in
+pluribus*), 926A, 926B, 929D, 930B, 932A. Foot of every page: no notes (stint 1's checked zero confirmed). No Greek, no figures. The
+one printed paragraph of 0006 (924C–929C, 2,225 words) kept whole, as stint 1 reported; the 930B break (⟦p2⟧) is on the plate.
+
+**Apparatus fired in 0006–0007: 0 `[sic:]` · 0 `[var:]` · 0 `[d:]` · 1 `[cj:]` · 0 `[ed:]` · 0 `[nt:]`.** Four TEI faults (both
+printings agree against the TEI), filed in `data/briefs/7775-PENDING-TEI-PATCHES.md`; the English renders the plate.
+
+**Glossary additions (§0 kept):** *studiosus* "worthy" (7774); *pravus* "depraved"; *probus* "upright"; *invidus; invidia; indignans*
+"envious; envy; indignant"; *ut in pluribus* "for the most part"; *in paucioribus* "in the fewer"; *utrumlibet* "either way" (0002);
+*ex necessitate* "of necessity"; *denominative* "denominatively"; *univoce* "univocally"; *consequentia; consequens; sequi*
+"consequence; consequent; to follow" (7781/7788); *econverso* "conversely" (*econverso consequentia* "the consequence is converse");
+*contra seipsa / contra ipsum (consequentia)* "over against themselves / over against itself" (kept apart from *in seipsa* "in
+themselves", 931B); *complecti; complexio; complexa* "to be combined; combination; combined"; *conjugatio* "conjugation" (§0
+*conjugata* "conjugates"); *casus* "cases" (§0); *sanativus; habituativus; sanative; habitative* "sanative; habituative; sanatively;
+habitatively" (the -ive kept, §0); *superabundantia; defectus* "superabundance; defect"; *mos* "character"; *spernendus* "to be
+spurned"; *argumentatio; argumentari; argumentum; argumentabilis* "argumentation; to argue; argument; arguable"; *ingeniosus; genius*
+"ingenious; genius"; *magnanimus* "magnanimous" (*magnum animum habentem* "having a great spirit", §2 *animus* "spirit"); *ira;
+furor; odium; concupiscentia; concupiscibile* "anger; fury; hatred; concupiscence; the concupiscible"; *verisimilis* "likely";
+*praeconfitendum* "it must be agreed beforehand"; *malus; male* "evil" (one word, as 0002, *mala habitudo* "evil condition" included);
+*tristis* "sad".
+
+### Stint 3 cruces
+
+1. **0006 ⟦p1⟧ ⟦s24⟧ (926A) *si uni ostenderimus inesse*: plate reading, no marker.** Our scan p468 (right col., line 2; 300 + 600
+   dpi, clean) and w2 p457 (400 dpi) both print ***uni***; the TEI drops it (*et si ostenderimus inesse*). The English follows the
+   plate, "if we show that it belongs to one, we shall do away with its belonging to none" (house rule: the plate where read). Pending
+   TEI patch filed. Not a conjecture and not a printing difference.
+2. **0007 ⟦p1⟧ ⟦s3⟧ (929D) *neque id quod est amicis male*: plate reading, no marker.** Both printings (ours p470 left col. foot, 600
+   dpi; w2 p458) print *neque id quod est ami-|cis*, matching *id quod est amicis benefacere* earlier in the sentence; the TEI
+   transposes to *neque quod id est*. English from the plate ("nor is evil to friends contrary to good to enemies"). Pending patch.
+3. **0007 ⟦p2⟧ ⟦s7⟧ (930B) *impossibile est immobiles esse*: plate reading, no marker.** Both printings (ours p470, 600 dpi; w2 p458)
+   print *est*; the TEI has *es*. "it is impossible for them to be immobile". Pending patch.
+4. **0007 ⟦p1⟧ ⟦s7⟧ (930A) *spernendum. Similiter*:** the plate sets a full point the TEI drops; the English joins the two clauses
+   inside the one stamped sentence with a semicolon. Pending patch (punctuation; see the re-stamp warning there).
+5. **0007 ⟦p2⟧ ⟦s39⟧ (932A) `[cj: *experienter*; read *inexperienter*, "inexpertly"]`.** *et si quod juste est, scienter et
+   experienter est, quod injuste est, ignoranter et experienter est*: both printings print the second ***experienter*** (ours p471
+   right col., 600 dpi, clean; w2 p459, 400 dpi). Latin-internal grounds: the place being illustrated is "the contrary in the
+   contrary" (⟦s38⟧), and the first pair *scienter / ignoranter* is contraried while the second is not; and the very next sentence
+   names the contrary at issue, *quod injuste experienter quam inexperienter*, so the second limb wants *inexperienter*. Rendered as
+   printed, "ignorantly and expertly", with the marker. **Polarity-bearing**: the marker is what stops the English asserting that the
+   unjust act is done expertly by the rule (the printed word drops the privative *in-*).
+6. **0006 ⟦p1⟧ ⟦s11⟧ (925A) *Si enim in omnibus videatur cum divisionem proferimus, nihil in pluribus*:** both printings (ours p468,
+   w2 p457). *nihil in pluribus* has no verb and no clear construction with what precedes; no single Latin word offers itself as the
+   reading, so no `[cj:]` (the tier rule forbids correcting toward the Greek). Rendered "nothing in many", the words as printed. The
+   *nihil* is carried, so the polarity of the clause is the Latin's.
+7. **0006 ⟦p1⟧ ⟦s28⟧ (926B) *Ut si dicens est utile, aut honestum*:** both printings (ours p468 clean; w2 p457) print *dicens*. It
+   construes as a participle introducing the words said ("As, if one is saying it is useful, or honourable"), so no marker. A reader
+   may think of *decens* "the fitting" (one letter); not fired, because *dicens* construes and the case for *decens* rests on the
+   sense of the example, not on a word that fails in its slot.
+8. **0006 ⟦p1⟧ ⟦s31⟧–⟦s32⟧ (926B–C):** *ut medicina ejus quod sanitatem facit, ut quod cibat* "as medicine is of what makes health, as
+   of what feeds" (the second *ut* rendered as the first); *quoniam enim accidit triangulo aequilaterum triangulum esse* "for since it
+   is accidental to the triangle that the equilateral is a triangle" (accusative subject *aequilaterum*, predicate *triangulum*:
+   subject-first). As printed.
+9. **0006 ⟦p1⟧ ⟦s37⟧ (926D) *ut in vino amicum dulce, non quia vinum, sed quia dulce est, nam per se dulce desiderat*:** both
+   printings. *amicum* taken as the neuter predicate "dear" ("as in wine the sweet is dear"); *desiderat* has no expressed subject and
+   is rendered "he desires". Nothing supplied.
+10. **0006 ⟦p1⟧ ⟦s50⟧ (927C) *considerandum est secundum aliquam specierum motus contingit animam moveri*:** our scan p469 (w2 lacks
+    the leaf) prints no *si*/*an*; the indicative clause is rendered as it stands, "one must consider according to some one of the
+    species of motion it is possible for the soul to be moved", nothing supplied, and no question mark added (the Latin has none).
+11. **0006 ⟦p1⟧ ⟦s54⟧–⟦s55⟧ (927D) *quoniam existente necesse est positum esse*:** our scan only (w2 lacks 927/928); clean. The
+    ablative absolute has no expressed noun; rendered "that, something existing, what is posited must of necessity be", and ⟦s55⟧ *quo
+    existente* "what it is which existing". As printed, no marker (it construes with *quoniam* as "that").
+12. **0006 ⟦p1⟧ ⟦s65⟧ (928C) *et quod mentis, et disciplinae susceptivum*:** "and that it is receptive of mind and of discipline" (the
+    single *susceptivum* serves both genitives).
+13. **0006 ⟦p1⟧ ⟦s73⟧ (929A) *aut ipsum aut contrarium ei quod est ut in pluribus semper dat locum argumentationis*:** kept as one run,
+    "either itself or the contrary of what is for the most part, it always gives a place of argumentation"; the Latin's ambiguity (is
+    *aut ipsum aut contrarium* part of the condition or the subject of *dat*?) is left standing.
+14. **0006 ⟦p1⟧ ⟦s77⟧ (929C) *si ergo aliquis gaudere ei quod est laetari ponat accidere*:** subject-first, "if someone posits that to
+    rejoice is accidental to what is to be glad" (the *ei quod est* construction).
+15. **0007 ⟦p2⟧ ⟦s11⟧ (930C) *in furoris specie … an in concupiscentia … sed in concupiscibili*:** the plate alternates
+    *concupiscentia* and *concupiscibile*; kept apart, "concupiscence" and "the concupiscible". *furoris specie* "the species of
+    fury" (*ira* "anger" kept apart).
+16. **0007 ⟦p2⟧ ⟦s18⟧ (930D–931A) *non hominem autem, non animal nequaquam; sed econverso, non animal, non homo*:** rendered in the
+    Latin's terse order, "but not-man, not-animal by no means; but conversely: not-animal, not-man". Every negative carried; the
+    hyphened "not-man" keeps the term-negation apart from the sentence negative *nequaquam*.
+17. **0007 ⟦p2⟧ ⟦s24⟧ (931B) *sed in pluribus in seipsa consequentia*:** both printings (w2 p459 agrees) print *in seipsa*, not the
+    *contra seipsa* of the surrounding sentences; kept apart, "the consequence in themselves" (glossary above). No marker: it
+    construes.
+18. **0007 ⟦p2⟧ ⟦s26⟧ (931B–C) *veluti visum sequi sensum, caecitatem autem insensibilitatem*:** an accusative-and-infinitive with two
+    accusatives; rendered "as sense follows sight, but insensibility blindness", taking the example the way the habit/privation
+    pairing of the next clause sets it out. The order of the Latin admits the other reading; recorded here only.
+19. **0007 ⟦p2⟧ ⟦s35⟧ (931D) *habitative*:** the plate prints the adverb without the *u* of *habituativa* in ⟦s34⟧; kept apart,
+    "habituative" (adjective) / "habitatively" (adverb).
+20. **Doubled negatives, literal (tier ruling), none flips the English:** 0006 ⟦p1⟧ ⟦s48⟧ (927B) *quaecunque vero speciei non insunt,
+    non necesse est generi non inesse* "whatever do not belong to the species, it is not necessary that they not belong to the genus";
+    0007 ⟦p2⟧ ⟦s39⟧ (932A) *si autem haec non nec illa* "but if not these, not those either"; 0006 ⟦p1⟧ ⟦s24⟧ *si non ambo … si ambo
+    non poterimus* both "if we shall not be able to show both" (the plate varies the order; the sense does not change).
+
+**Two printings (924C–932B):** no difference in the words wherever consulted (925A, 926A, 926B, 929D, 930B, 932A). Second-printing-only
+misprint: w2 p459 *contrariam* for *contrarium* at 932A (*et in contrario contrarium*); ours clean. w2 lacks cols 927–928 entirely.
+
+**Polarity read, own (0006–0007):** every *non / nec / neque / nisi / nullus / nihil / nequaquam / neutrum / nondum* counted sentence
+by sentence against the English (script count, then by eye on the two count mismatches, both "cannot" / "without determining"
+carrying the Latin's *non*); none dropped, none added. The one `[cj:]` (crux 5) is polarity-bearing in the sense described there;
+it swallows no printed negative.

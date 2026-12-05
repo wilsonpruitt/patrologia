@@ -15,3 +15,30 @@ on one line):
   our scan raw/scans/pl064/pl064.pdf p467 col. 923B prints the non-word 'valuptas' (clean type, read at 300 and 600 dpi) and the TEI
   follows it; the second printing raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf p456 prints 'voluptas', as both printings do for
   the same word three more times in the sentence. Patched toward the construing printing; no [sic:]."
+
+## Stint 3 (C10, chunks 0006–0007, cols 924C–932B), read at the plate 2026-12-04
+
+All four are digitization faults: BOTH printings agree against the TEI (our scan `raw/scans/pl064/pl064.pdf`, second printing
+`raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf`). None is an E11 printing difference. The English renders the plate.
+
+| idno | col | chunk / sentence | TEI reads | our scan (first printing) | second printing | kind |
+|---|---|---|---|---|---|---|
+| 7775 | 0926A | 0006 / p1 s24 | `similiter autem et si ostenderimus inesse,` | `si uni ostenderimus inesse,` (p468 right col., line 2; 300 + 600 dpi, clean) | `si uni ostenderimus inesse,` (w2 p457, 400 dpi) | word dropped by the digitization; patch toward the plate |
+| 7775 | 0929D | 0007 / p1 s3 | `neque quod id est amicis` | `neque id quod est ami-` (p470 left col., foot; 600 dpi, clean) | `neque id quod est ami-` (w2 p458, 400 dpi) | transposition by the digitization; patch toward the plate |
+| 7775 | 0930B | 0007 / p2 s7 | `impossibile es immobiles esse.` | `impossibile est immobiles esse.` (p470 right col.; 600 dpi, clean) | `impossibile est immobiles esse.` (w2 p458, 400 dpi) | letter dropped by the digitization; patch toward the plate |
+| 7775 | 0930A | 0007 / p1 s7 | `hoc autem spernendum` (line end; next line `Similiter autem et in aliis.`) | `spernendum.` with a full point (p470 right col., line 7) | (not consulted) | point dropped by the digitization; punctuation only |
+
+Suggested patches (for `data/tei-patches/7775.json` at the next re-chunk; each `find` string occurs once in
+`sources/pl/tei/7775.xml`, on one line, confirmed with `grep -c -F`):
+- `col` = `0926A`, `find` = `similiter autem et si ostenderimus inesse,`, `replace` = `similiter autem et si uni ostenderimus inesse,`,
+  `why` = "digitization omission: raw/scans/pl064/pl064.pdf p468 col. 926A (300 and 600 dpi) and the second printing
+  raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf p457 both print 'si uni ostenderimus inesse'; the TEI drops 'uni'."
+- `col` = `0929D`, `find` = `neque quod id est amicis`, `replace` = `neque id quod est amicis`, `why` = "digitization transposition:
+  pl064.pdf p470 col. 929D (600 dpi) and w2 p458 both print 'neque id quod est ami-|cis male', as the parallel 'id quod est amicis
+  benefacere' in the same sentence."
+- `col` = `0930B`, `find` = `impossibile es immobiles esse.`, `replace` = `impossibile est immobiles esse.`, `why` = "digitization
+  fault: pl064.pdf p470 col. 930B (600 dpi) and w2 p458 both print 'impossibile est'; the TEI drops the t."
+- `col` = `0930A`, `find` = `hoc autem spernendum`, `replace` = `hoc autem spernendum.`, `why` = "pl064.pdf p470 col. 930A prints a
+  full point after 'spernendum' before 'Similiter autem et in aliis.'; the TEI drops it." ⚠ At a re-stamp this point would split
+  0007 ⟦p1⟧ ⟦s7⟧ into two sentences and renumber ⟦s8⟧–⟦s9⟧ of that paragraph; the orchestrator decides whether it is worth it (the
+  English already carries the two clauses inside ⟦s7⟧ joined by a semicolon).
