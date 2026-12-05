@@ -199,3 +199,11 @@ only after its own check (`MAXIMUS-ENGLISH-STATUS.md` grades that row "medium").
   9781501755354. Migne's 79: ccel.org Schaff–Herzog, s.v. Maximus.
 - Jankowiak–Booth 2015, pp. 19–83: bibbase.org record (the list itself NOT read: Step 0).
 - KDP limits: kdp.amazon.com help G201834180 (limit varies by trim/paper); 828 / 550 from kindlepreneur.com (third party).
+
+## 9. Series design rulings
+- **Endnotes, not footnotes** (Wilson 2026-12-05: "so it is more readable"). All translator notes go to a Notes section at the
+  back of each volume, grouped by work and then by letter / opusculum, with numbers restarting at each letter or opusculum.
+  The running head in the Notes reads "Notes to pages N–M", so a reader holding a page number finds its notes. Every note
+  still has its numbered marker at the word it was written for (anchored from the quote in `cruces.md`).
+- Volume I front matter: half-title, title page, copyright page, Wilson's preface, contents. No introduction or headnotes.
+- Cover: canvas board "A + C · Watermark" (FenMark).
