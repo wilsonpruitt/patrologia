@@ -232,3 +232,20 @@ occurs exactly four times in the file, all four here). None changes a sentence b
   (non-word): raw/scans/pl064/pl064.pdf p505 col. 1000D prints 'qui ponit; manifestum igitur' and the second printing
   raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf p493 'qui ponit. Manifestum igitur'; the TEI has 'manisfestum'. The point is
   left as ours prints it (the TEI follows ours)."
+
+## Stint 13 (C10, chunks 0037–0038, cols 1002C–1008C), read at the plate 2026-12-04
+
+One digitization fault: BOTH printings agree against the TEI (first printing: our scan `raw/scans/pl064/pl064.pdf` p509; second
+printing `raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf` p495). Not an E11 printing difference. The English renders the plate
+(stint 13 crux 1).
+
+| idno | col | chunk / sentence | TEI reads | our scan (first printing) | second printing | kind |
+|---|---|---|---|---|---|---|
+| 7775 | 1003D | 0037 / p1 s18 | `quidem quando ex interrogatis non conciuditur,` | `non concluditur ,` (p509 left col., clean) | `non concluditur,` (w2 p495 left col.) | letter changed by the digitization (non-word) |
+
+Suggested patch (for `data/tei-patches/7775.json` at the next re-chunk; the `find` string occurs once in `sources/pl/tei/7775.xml`,
+on one line (line 6033), confirmed with `grep -c -F`; *conciud* occurs nowhere else in the file). It changes no sentence boundary, so
+no re-stamp consequence:
+- `col` = `1003D`, `find` = `non conciuditur,`, `replace` = `non concluditur,`, `why` = "digitization fault (non-word):
+  raw/scans/pl064/pl064.pdf p509 col. 1003D and the second printing raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf p495 both print
+  'Prima quidem quando ex interrogatis non concluditur'; the TEI has 'conciuditur'."

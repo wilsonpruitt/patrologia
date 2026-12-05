@@ -1586,3 +1586,161 @@ not known" → "it is unknown"); 0036 ⟦s7⟧ *nec … nec*, folded to "either 
 intelligo* "I do not understand"; *ne quidem* "not even"; *nondum* "not yet"; *neutram* "neither"; the privatives *improbabilis,
 inopinabilis, immanifestus, indeterminatus, impossibile, inopinabiliora* carried). The one `[cj:]` (crux 1) is not polarity-bearing
 and swallows no printed negative.
+
+## Stint 13 (chunks 0037–0038)
+
+C10 stint 13, the final stint (Opus, 2026-12-04). Chunks **0037–0038** (cols 1002C–1008C, 2,285 Latin words by the chunk table: Lib.
+VIII capp. IV–V, the end of the work) translated and collated word by word at the plate, corners read first on every page. **First
+printing, our scan** `raw/scans/pl064/pl064.pdf`: **p506 = 1001/1002** (CAPUT IV in its right column under *facit instantiam.*, 1002C),
+**pp. 507–508 re-photograph 999/1000 and 1001/1002** (corners read; not used), then **(col + 15)/2: p509 = 1003/1004, p510 = 1005/1006,
+p511 = 1007/1008**, and p512 = 1009/1010 (7772 continuing). **Second printing** `raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf`
+calibrated at the corners: **w2 p494 = 1001/1002 (left corner clipped), p495 = 1003/1004, p496 = 1005/1006, p497 = 1007/1008**, no
+missing leaf; read in full over the whole range (a different setting: its band letters C and D of cols 1005–1007 stand a line lower
+than ours; its line breaks agree with ours). The third copy (w3) was not needed: p510 is heavily inked but every word is legible, and
+every hard spot was checked on w2. CAPUT V opens in the left column of p510 under *id mittitur quod valde probabile est.* (1005A).
+**The end of the work: confirmed at the plate.** On p511 our text runs in the left column 1007A–C (*Tentandum autem et ea* … *sine
+uni-*) and on in the right column 1008A–C (*versali. Exercitatio autem facienda* … *quidpiam adinvenire difficile est.*), and ends there
+above a full-width double rule; under the rule *ELENCHORUM SOPHISTICORUM ARISTOTELIS / LIBRI DUO / AN. MANL. SEV. BOETIO INTERPRETE. /
+LIBER PRIMUS.* (text 7772) begins in col. 1007 and runs on in 1008 (D beside *et redargutio*). So 7775 ends at 1008C and 7772's first
+column is 1007 below the rule; the TEI's chunk 0038 carries [1007C] and then [1008A], the plate's two-column order, not a fault. The
+paragraph break at 1004C (*Sed si hoc quidem videatur*) is on the plate (indented) and in the TEI (0037 ⟦p2⟧); no other internal break
+in 1002C–1008C. Foot of every page: no notes (stint 1's checked zero confirmed; p506 signature `PATROL. LXIV.` / `32` only). No Greek
+(*philosophema, epichirema, sophisma, aporema* at 1004C are in Latin letters, stint 1), no figures.
+
+**Apparatus fired in 0037–0038: 0 `[sic:]` · 0 `[var:]` · 0 `[d:]` · 1 `[cj:]` · 0 `[ed:]` · 0 `[nt:]`.** One TEI digitization fault
+(both printings agree against the TEI), filed in `data/briefs/7775-PENDING-TEI-PATCHES.md`; the English renders the plate. No E11
+printing difference.
+
+**Glossary additions (§0 kept):** *inculpatio; inculpare* "censure; to censure" (NEW), kept apart from *vituperabilis* "blameworthy"
+(stint 6) and *laudabilis* "praiseworthy" (stint 4), which stand beside it at 1004B; *prohibere (orationem concludi)* "to hinder (a
+speech from being concluded)" (stint 12); *prohibitio; impedimentum; impedire* "hindrance; impediment; to impede"; *producere (longius)*
+"to draw (it) out (further)"; *solvere; solutio* "to solve; solution" (stint 12); *absolvere (commune opus)* "to complete (the common
+work)"; *particeps* "partner"; *altercatorius; altercatio* "altercative; altercation" (7772 *altercatorius*); *corroborans*
+"corroborating"; *observare; observatio* "to observe; observation" (stint 6); *doctrina* "teaching" (stint 9); *experimentum* "trial"
+(stint 12); *perspicuum* "clear" (7788); *suasus; adjutus* "persuaded; helped"; ***transferre* "to carry over"** (NEW, kept apart from
+§0 *transsumere* "to transfer", which stands in the same chapter at 1006B *transsumentem conclusionem* "transferring the conclusion");
+*concertantes* "those contending" (stint 12); *disceptare; disceptantes* "to dispute; those who dispute" (as stint 12, 1000C
+*disceptatum*); *prave; pravus* "depravedly; depraved" (stint 3); *obedire* "to comply with" (kept apart from stint 6's *parere* "to
+obey"); *abnuere* "to refuse" (stint 11); *consistere* "to stand" (1003D *in quibus consistere debet conclusio*, 1008B *adversus
+quoslibet facile consistere* "to take one's stand", one verb); *deterior* "inferior" (stint 6); *opera* "pains"; *conjecturam facere*
+"to make one's conjecture" (stint 12 *conjectare*); *e diverso* "from the other side" (stint 9); *philosophema, epichirema, sophisma,
+aporema* "philosopheme, epicheireme, sophism, aporeme" (§0); *neutra parte* "in neither direction"; *nequitia* "wickedness" (7783);
+*accuratius* "more accurately"; *publicissimus* "most public"; *mittere* "to let go"; *opponens* "the opponent" (NEW, CAPUT V head);
+*medicinalis; geometricus* "medicinal; geometrical"; *rationabilis* "reasonable"; *petere* "to beg" (§0 *in principio (petere)*: every
+*petere* of capp. IV–V, including 1004D *si quis petat … Petitum est*), kept apart from *postulare* "to require" (stint 4), which the
+plate alternates with it at 1005D–1006A; *monstrare* "to point out", kept apart from *ostendere* "to show" and *demonstrare* "to
+demonstrate"; *synonyma* "synonyms"; *incommensurabilis; diameter; latus* "incommensurable; diameter; side"; *tantillum* "so little";
+*gymnasia* "gymnastic" (the noun; stint 6 *gymnasium* "gymnasium"); *convertere* "to convert" (§0 *conversim*); *copiosus; copia*
+"well supplied; supply" (stint 11); *redarguere* "to refute" (stint 7); *adjumentum* "help"; *peritia* "skill"; *conspicere* "to
+perceive" (stint 2); *instrumentum* "instrument" (stint 9); *ingenium* "wit" (NEW, kept apart from stint 3's *genius* "genius" and
+*ingeniosus* "ingenious"); *diffugere* "to flee from"; *nati* "those who have been born" (*qui nati sunt bene* "those who have been born
+well"); *incidere* "to fall in"; *fastidire* "to grow disdainful"; *capitales* "the capitals" (in numbers); *multiplicatus* "multiplied";
+*memoriae sensorium* "the sensorium of memory"; *loci* "places" (§0, the places of the memory art kept as the work's word); *memorare*
+"to call to mind", kept apart from *reminisci* "to recollect" (stint 5); *suppositio* "supposition" (stint 4); *mediocriter*
+"moderately"; *assuescere* "to grow accustomed" (stint 2 *assuetudo*); *abscondere; occultissime* "to hide; most covertly" (stint 11
+*occulte* "covertly"); *abscedere* "to withdraw" (stint 11); *affinitas* "affinity"; *potior* "preferable"; *rhetores; enthymemata*
+"rhetors; enthymemes" (stint 10 *rhetor*); *rudis; expertus* "the untrained; the experienced"; *tritus* "practised"; *similitudines*
+"likenesses" (stint 12); *accipere* "to accept", kept apart from *sumere* "to take" and *suscipere* "to receive"; *afferre* "to adduce",
+kept apart from *proferre* "to bring forward"; *perperam* "wrongly"; *facultas* "faculty" (§0); *propositivus; instantivus* "propositive;
+instantive" (NEW, the -ive kept, §0); *pulcher* "beautiful" (stint 5); *parviloquium* "petty talk" (NEW, crux 6); *in promptu*
+"readily"; *adinvenire* "to find out"; *comparare* "to procure" at 1006C only (crux 9).
+
+### Stint 13 cruces
+
+1. **0037 ⟦p1⟧ ⟦s18⟧ (1003D) *non concluditur*: plate reading, no marker.** Both printings print ***concluditur*** (ours p509 left col.,
+   clean; w2 p495 left col., clean); the TEI has the non-word *conciuditur*. English "it is not concluded". Pending TEI patch.
+2. **0038 ⟦p1⟧ ⟦s5⟧ (1005B) `[cj: *non concludit*; read *concludit*, "it concludes"]`.** *Alio autem modo, si per falsa non concludit,
+   hujus autem erit quandoque quidem conclusio falsa, quandoque autem vera*: both printings print ***non concludit*** (ours p510 left
+   col., heavily inked but legible; w2 p496 left col., clean), as the TEI. Latin-internal grounds: the clause is the fourth way a speech
+   is called false, and the same sentence goes on to give it a conclusion (*hujus autem erit … conclusio*), which a speech that does
+   not conclude has not; the reason clause (*nam falsum quidem semper per falsa concludit*) is about one that concludes through false
+   things; and the text takes the case up at once in those terms, ⟦s7⟧ *Si autem verum concludat per falsa*, as it did at 1004A (0037
+   ⟦s25⟧ *qui per falsa verum concludunt*). The printed negative is the one word that fails. Rendered as printed, "if through false
+   things it does not conclude", with the marker. **Polarity-bearing:** the marker sits on a printed negative; the English carries the
+   *non* (rule: every printed negative carried, none added) and the marker says the place reads without it.
+3. **0037 ⟦p1⟧ ⟦s18⟧ (1003D) *cum sint vel falsa, vel inopinabilia, quo omnia, aut plurima, in quibus consistere debet conclusio*:**
+   both printings print ***quo*** (ours p509, w2 p495), as the TEI. *quo* has no clear construction (the subject of *sint* is *omnia,
+   aut plurima, in quibus …*), but no single Latin word offers itself in its place (*quae* would not mend the clause either), so no
+   `[cj:]` (stint 3 crux 6 precedent, *nihil in pluribus*). Rendered as printed, "whereby", nothing supplied: "since there are either
+   false or inopinable, whereby all, or most, of the things in which the conclusion ought to stand".
+4. **0038 ⟦p1⟧ ⟦s6⟧ (1005B) *at ne quid dicentis semper*:** both printings (ours p510, w2 p496), as the TEI. One expects *ne quidem*
+   ("but not even the speaker's always"), but *ne quid* construes with *quid* as an adverbial accusative ("not in anything, not at
+   all"), so no marker (the stint 3 *dicens/decens* precedent). Rendered "but not at all the speaker's always"; the one negative
+   carried.
+5. **0037 ⟦p1⟧ ⟦s17⟧ (1003D) *Orationis autem secundum seipsas quinque sunt inculpationes*: two printings.** Ours prints
+   ***Orationis*** (p509, clean), as the TEI; w2 p495 ***Orationes***. The plural *seipsas* agrees with neither the genitive singular
+   nor anything else in the clause, but ours construes ("And of a speech according to themselves there are five censures") and the
+   nominative *Orationes* construes no better with *sunt inculpationes*; E11 changes nothing (it applies only where ours fails).
+   Rendered as ours prints it.
+6. **0038 ⟦p1⟧ ⟦s48⟧ (1008B) *parviloquium*:** both printings (ours p511 right col.; w2 p497), as the TEI. A real formation (*parvus* +
+   *loquium*), rendered "petty talk"; it construes as the subject of *emergere*, so no marker. The sentence's sense (the exercised cannot
+   keep their disputation free of altercation) is let stand as printed.
+7. **0038 ⟦p1⟧ ⟦s14⟧ (1006A) *si oporteat ostendere quod diameter lateri*:** the clause is elliptical (the predicate *incommensurabile*
+   of the preceding *latus incommensurabile esse diametro* understood); rendered "if one must show that the diameter is so to the side",
+   "so" carrying the ellipsis, nothing else supplied. *diameter* kept "diameter" (the Latin word). ⟦s14⟧ also carries [1006A] and the
+   next mode (*Rursus, si quis dividens …*) as the TEI stamps it; nothing re-stamped (stint 5 crux 17).
+8. **0037 ⟦p2⟧ ⟦s3⟧–⟦s4⟧ (1004D):** *Ut quod est opinio magis altera quam altera … an erit accuratius, quam par sit exigens quaedam?*
+   rendered in the Latin's order, the accusative-and-infinitives under *petat* one for one; the *hoc esse A quod B* ruling applied to
+   *esse autem opinabile, ipsum quod vere est*, subject-first: "and that what truly is itself is opinable". The plate's two question
+   marks kept (both printings); *an* "or", no negative added ("or will he be demanding …?"). ⟦s4⟧ *ac si ipsa opinio vera, certior sit*
+   "as if the opinion itself, true, were more certain", as printed.
+9. **0038 ⟦p1⟧ ⟦s24⟧ (1006C) *apud nosipsos sensim comparanda sunt … argumenta*:** *comparare* here is "to procure", not stint 6's "to
+   compare" (the sense differs; the glossary's one-word rule binds one sense). *et si ad nullum alium habemus* "and if we have it relative
+   to no other one", literal; *non parvum instrumentum* "not a small instrument" (the *non* carried as "not", not folded into "no small").
+10. **0037 ⟦p1⟧ ⟦s1⟧, ⟦s12⟧, ⟦s26⟧ and 0038 ⟦s37⟧: *est* / *non est* + infinitive** ("it is possible" / "it is not possible") rendered so
+    throughout (*Est autem orationem prohibere concludi quadrupliciter* "And it is possible to hinder a speech from being concluded in four
+    ways"; *his autem non est eumdem utrisque finem assequi*; *verum autem est quandoque per falsa syllogizare*; *non est syllogizare
+    quidquam sine universali*): the idiom's sense, no polarity changed.
+11. **0038 ⟦p1⟧ ⟦s34⟧–⟦s35⟧ (1007B):** *Sic enim et plures licebit unam facere* "For so it will be allowed also to make one many", read
+    with ⟦s31⟧ *orationem unam plures facere* (the same pair of words, *unam* the object, *plures* the predicate); the Latin's order admits
+    the reverse, recorded here only. ⟦s35⟧ *Eumdem autem quam maxime fugere, contra universale ferre syllogismos* has no governing verb
+    printed; rendered "And the same one is to flee as much as possible bringing syllogisms against the universal", the infinitive of
+    obligation carried on from ⟦s33⟧ *Oportet*, nothing else supplied.
+12. **0038 ⟦p1⟧ ⟦s40⟧–⟦s41⟧ (1008A):** *Ex his enim facultas* has no verb printed; "For from these comes faculty" (the copula of a
+    verbless clause only). *Est enim (ut simpliciter dicam) dialecticus, propositivus et instantivus* "For the dialectician is (to speak
+    simply) propositive and instantive", the parenthesis kept.
+13. **0037 ⟦p1⟧ ⟦s11⟧ (1003B) *Oportet autem eum qui bene transfert, dialectice et non contentiose transferre: ut geometram geometrice*:**
+    both printings. *transferre* "to carry over" (glossary: kept apart from *transsumere*); the accusative *geometram* taken with the
+    same *oportet … transferre*, "as the geometer geometrically".
+14. **0037 ⟦p1⟧ ⟦s2⟧ (1002C–D), ⟦s16⟧ (1003C–D):** *saepe enim non solvit quidem, qui tamen interrogat non potest longius producere*: the
+    subject of *solvit* unexpressed (the answerer), "for often he does not indeed solve it"; ⟦s16⟧ *haec quidem non dans, illa autem talia
+    dans* "not giving these things indeed, but giving those such things", as printed.
+15. **Titles.** *ex Analyticis* (1004A), *in Analyticis* (1005C): "the *Analytics*", italic (brief ruling: book titles italic).
+16. **Column anchors inside sentences.** 0037 ⟦s2⟧ *dicendo: [1002D] saepe*; ⟦s7⟧ *ipsam orationem, [1003A] et quando*; ⟦s10⟧ *quare
+    [1003B] proponenda*; ⟦s13⟧ *fiat, [1003C] nam*; ⟦s16⟧ *et quae [1003D] in principio*; ⟦s20⟧ *Tertia [1004A] vero*; ⟦s22⟧ *ad problema,
+    [1004B] et secundum se*; ⟦s27⟧ *demonstratio [1004C] sit*; ⟦p2⟧ ⟦s2⟧ *ad syllogismos [1004D] peccatum*; ⟦s5⟧ *uno [1005A] autem*; 0038
+    ⟦s4⟧ *quae non [1005B] est*; ⟦s7⟧ *per falsa, [1005C]*; ⟦s12⟧ *quidem [1005D] et primo*; ⟦s14⟧ *petere. [1006A] Rursus*; ⟦s18⟧
+    *contrarium [1006B] ei*; ⟦s21⟧ *eorum [1006C] quae*; ⟦s24⟧ *philosophiam [1006D] est*; ⟦s27⟧ *syllogismi. [1007A] Tentandum*; ⟦s31⟧ *unam
+    [1007B] plures*; ⟦s37⟧ *inest in [1007C] particularibus … universali. [1008A] Exercitatio*; ⟦s43⟧ *sumere [1008B] ad quod*; ⟦s49⟧
+    *utiles [1008C] habeamus*. Each kept at its Latin word as nearly as the English allows. ⟦s27⟧ and ⟦s37⟧ carry an unstamped sentence
+    each (*Tentandum autem …*; *Exercitatio autem …*) as the TEI stamps them; nothing re-stamped.
+17. **Heads.** CAPUT IV *Loci communes pro interrogante et respondente.* "CHAPTER IV. *Common places for the questioner and the
+    answerer.*"; CAPUT V *Pro opponente et respondente loci communes.* "CHAPTER V. *Common places for the opponent and the answerer.*"
+    (both printings agree; the plate's word order differs between the two heads and the English keeps one order, the Latin being the
+    arbiter).
+18. **Doubled negatives, literal (tier ruling), none flips the English:** 0037 ⟦s18⟧ *non concluditur, neque …, neque omnino quidquam …
+    et neque ablatis quibusdam, neque additis, neque his quidem ablatis … fit conclusio* "it is not concluded, neither …, nor anything at
+    all … and neither, certain things having been taken away, nor, having been added, nor, … does the conclusion come about" (six
+    negatives, six carried; stint 12 crux 23 precedent); ⟦s13⟧ *non dat … neque suscipit quicquam* "does not give … nor receives
+    anything"; 0038 ⟦s37⟧ *non est syllogizare quidquam sine universali* "it is not possible to syllogize anything without the universal";
+    ⟦s48⟧ *non possunt abstinere a disputatione sine altercatione* "are not able to abstain from disputation without altercation" (the
+    sense, that they cannot keep disputation free of altercation, is the Latin's; no word moved); ⟦s46⟧ *Non … neque* "not … nor".
+19. **Two printings (1002C–1008C).** No difference in the words that changes the English; no E11. Word variants, ours construing (the
+    TEI follows ours): 1003D w2 *Orationes* (crux 5); 1004B w2 *et rursum diverso* (ours *e diverso*); 1005B w2 *cum pluribus veri* (ours
+    *veris*); 1005D w2 *si quid quod universaliter … petit* (ours *si quis … petat*); 1006A w2 *aut si qui eorum* (ours *si quis*).
+    Second-printing-only misprints: w2 p496 *synonimis* (1005D), *unum aliquam* (1006C; ours *unam*), *nos ipsos* (1006C, spaced); w2
+    p497 *hac faciunt* (1007A; ours *haec*), *rethores* (1007B), *Syllogismis* (1008A, capital). Punctuation: 1002D w2 *instantia, si
+    autem* (ours semicolon). Worn type on ours, read on the other printing: p509 *quanuo .iterrogatur* (1003A; w2 *quando interrogatur*,
+    as the TEI); p511 *indnctivarum* (1008A; w2 *inductivarum*, as the TEI).
+
+**Polarity read, own (0037–0038):** every *non / nec / neque / nisi / nullus (all cases) / nihil / nondum / ne / neutra / sine* counted
+sentence by sentence against the English (script count over all 84 stamped sentences, the `[cj:]` text excluded, then by eye at every
+negative site): no mismatch; none dropped, none added (*nihil prohibet* "nothing prevents"; *nihil differt* "it differs in nothing";
+*nullo modo* "in no mode"; *nondum* "not yet"; *neutra parte* "in neither direction"; *ne quid* "not at all"; *non parvum* "not a
+small"; *nullum alium* "no other one"; *sine* "without"; the privatives *indeterminatum, inopinabilis, inopinabilior, impossibile,
+incommensurabile* carried; *minus probabilia, minus credibilibus* "less probable, less credible", not negatives). Scope checked by eye at
+⟦s7⟧ (0037: *non eadem* governs both limbs, "both … and … is not the same"), ⟦s14⟧ and ⟦s16⟧ (*non similiter* "not … alike"), ⟦s21⟧
+(*non oportet … existimare* "one ought not to think"). The one `[cj:]` (crux 2) is polarity-bearing in the way described there: it
+names a printed negative as the faulty word, and the English carries that negative.
+
+**Work complete.** All 39 chunks translated; `node scripts/verify-english.mjs 7775` → verify OK (39 chunks).

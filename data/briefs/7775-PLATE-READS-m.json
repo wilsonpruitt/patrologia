@@ -1,0 +1,132 @@
+{
+ "_note": "Stint-scoped plate-read record, C10 stint 13 (final) for 7775, 2026-12-04. MERGE INTO data/plate-reads.json under works.7775 (stints 1-12 wrote -a to -l). Corners read FIRST on every page. Cols 1002C-1008C collated word by word against chunks 0037-0038 (depth 'full') on our scan raw/scans/pl064/pl064.pdf p506, p509-p511 (pp. 507-508 re-photograph 999-1002; p509 = 1003/1004, (col + 15)/2 from here), the second printing read in full over the whole range (w2 p494-p497). The work ends at 1008C on p511 above the double rule under which 7772 begins. RESULT: one [cj:] (1005B non concludit -> concludit, polarity-bearing, English keeps the printed negative); one TEI digitization fault (1003D conciuditur/concluditur, both printings agree against the TEI), filed as a pending TEI patch, the English rendering the plate; no E11 printing difference (w2 variants all at sites where ours construes); foot notes checked zero on every page; no Greek; no figures.",
+ "7775": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; p506 = 1001/1002 ((col + 11)/2), pp. 507-508 re-photograph 999/1000 and 1001/1002, then (col + 15)/2: p509 = 1003/1004, p510 = 1005/1006, p511 = 1007/1008, p512 = 1009/1010 (corners read)",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing): p494 = 1001/1002 (left corner clipped), p495 = 1003/1004, p496 = 1005/1006, p497 = 1007/1008 (corners read)",
+  "reads": [
+   {
+    "page": "p506",
+    "scan": "raw/scans/pl064/pl064.pdf",
+    "from": "1002C",
+    "to": "1002D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "1001 / 1002",
+    "found": "Right col. from CAPUT IV / 'Loci communes pro interrogante et respondente.' (under 'facit instantiam.', 1002C) to the foot ('Inculpatio vero orationis et secundum ipsam oratio-'), collated word by word against chunk 0037. TEI agrees word for word; D beside 'saepe enim non solvit'. Everything above CAPUT IV is stint 12's. notes none (foot: signature 'PATROL. LXIV.' / '32' only)."
+   },
+   {
+    "page": "p507",
+    "scan": "raw/scans/pl064/pl064.pdf",
+    "from": "0999A",
+    "to": "1000D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "999 / 1000",
+    "found": "Corners only: a re-photograph of 999/1000 (p505). Not used."
+   },
+   {
+    "page": "p508",
+    "scan": "raw/scans/pl064/pl064.pdf",
+    "from": "1001A",
+    "to": "1002D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "1001 / 1002",
+    "found": "Corners only: a re-photograph of 1001/1002 (p506). Not used."
+   },
+   {
+    "page": "p509",
+    "scan": "raw/scans/pl064/pl064.pdf",
+    "from": "1003A",
+    "to": "1004D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "1003 / 1004",
+    "found": "Both columns collated word by word against chunk 0037. 1003D 'Prima quidem quando ex interrogatis non concluditur' (clean; w2 the same) -> TEI 'conciuditur', pending TEI patch. 1003D 'cum sint vel falsa, vel inopinabilia, quo omnia, aut plurima' (both printings, as the TEI): crux, no marker. 1003D 'Orationis autem secundum seipsas' (w2 'Orationes'; ours construes, as the TEI). 1003A 'quando interrogatur' worn on ours ('quanuo .iterrogatur'), w2 clean. Paragraph break at 1004C 'Sed si hoc quidem videatur' printed (indented), in the TEI. Question marks at 1004D (exigens quaedam? / causam?) printed, kept. philosophema, epichirema, sophisma, aporema in Latin letters (1004C). notes none (foot clean)."
+   },
+   {
+    "page": "p510",
+    "scan": "raw/scans/pl064/pl064.pdf",
+    "from": "1005A",
+    "to": "1006D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "1005 / 1006 (heavily inked, legible)",
+    "found": "Both columns collated word by word against chunks 0037 (1005A) and 0038 (CAPUT V 'Pro opponente et respondente loci communes.' from 1005A). Heavy inking throughout; every word legible, all hard spots checked on w2. 1005B 'si per falsa non concludit' (both printings, as the TEI) -> [cj: non concludit; read concludit]. 1005B 'at ne quid dicentis semper' (both printings, as the TEI): crux, no marker. TEI agrees word for word elsewhere. notes none (foot clean)."
+   },
+   {
+    "page": "p511",
+    "scan": "raw/scans/pl064/pl064.pdf",
+    "from": "1007A",
+    "to": "1008C",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "1007 / 1008",
+    "found": "Upper half collated word by word against chunk 0038: left col. 1007A-C ('Tentandum autem et ea' ... 'sine uni-'), right col. 1008A-C ('versali.' ... 'quidpiam adinvenire difficile est.'). THE WORK ENDS at 1008C above a full-width double rule; below it 'ELENCHORUM SOPHISTICORUM ARISTOTELIS / LIBRI DUO / AN. MANL. SEV. BOETIO INTERPRETE. / LIBER PRIMUS.' (text 7772) begins in col. 1007 (left) and runs on in 1008 (right, D beside 'et redargutio'). We translate only ours. 1008A 'indnctivarum' worn (w2 'inductivarum', as the TEI). 1008B 'parviloquium' (both printings, as the TEI). TEI agrees word for word. notes none."
+   },
+   {
+    "page": "p512",
+    "scan": "raw/scans/pl064/pl064.pdf",
+    "from": "1009A",
+    "to": "1010D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "1009 / 1010",
+    "found": "Corners only: 7772 continues. Confirms nothing of 7775 stands beyond p511."
+   },
+   {
+    "page": "w2 p494",
+    "scan": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf",
+    "from": "1002C",
+    "to": "1002D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "1002 (left corner clipped)",
+    "found": "Second printing, right col. under CAPUT IV read: agrees with ours ('instantia, si autem' comma for our semicolon at 1002D)."
+   },
+   {
+    "page": "w2 p495",
+    "scan": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf",
+    "from": "1003A",
+    "to": "1004D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "1003 / 1004",
+    "found": "Second printing read in full. 'concluditur' (1003D), 'quo omnia' (1003D) as ours. Word variants, ours construing: 'Orationes autem secundum seipsas' (1003D; ours 'Orationis'), 'et rursum diverso' (1004B; ours 'e diverso'). Line breaks agree with ours on this page."
+   },
+   {
+    "page": "w2 p496",
+    "scan": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf",
+    "from": "1005A",
+    "to": "1006D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "1005 / 1006",
+    "found": "Second printing read in full. 'si per falsa non concludit' and 'at ne quid dicentis' (1005B) as ours. w2-only misprints/variants: 'cum pluribus veri' (1005B; ours 'veris'), 'synonimis' (1005D), 'si quid quod universaliter ... petit' (1005D; ours 'si quis ... petat'), 'aut si qui eorum' (1006A; ours 'si quis'), 'unum aliquam' (1006C; ours 'unam'), 'nos ipsos' (1006C; ours 'nosipsos'). Its band letters C (1005) and D (1005, 1006) stand a line lower than ours."
+   },
+   {
+    "page": "w2 p497",
+    "scan": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf",
+    "from": "1007A",
+    "to": "1008C",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "1007 / 1008",
+    "found": "Second printing read in full over our range; ends 1008C above the double rule, as ours. 'parviloquium' as ours. w2-only misprints: 'hac faciunt' (1007A; ours 'haec'), 'rethores' (1007B), 'Syllogismis' (1008A, capital). Its C of col. 1007 a line lower than ours."
+   }
+  ]
+ }
+}
