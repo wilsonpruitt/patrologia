@@ -6,6 +6,186 @@
    "find": "<head>CAPUT XIV. <hi>Quo rusta, et quae",
    "replace": "<head>CAPUT XIV. <hi>Quo justa, et quae",
    "why": "Digitization fault: TEI 'rusta' (a non-word) in the head of CAPUT XIV. Our scan p355 (600 dpi crop) prints the j worn to a dotless stroke, 'ıusta', which the digitizer took for r; the second printing (patrologiaecurs12unkngoog p346, head of col 700) prints 'Quo justa' clean. Both printings read justa; patched, no marker."
+  },
+  {
+   "col": "0646D",
+   "find": "animal, inani\nmatum",
+   "replace": "animal, inanimatum",
+   "why": "Line-break word division with no hyphen in the first printing (p328 col 646D, `inani` | `matum`); the second printing p320 sets `inani-` | `matum` with the hyphen. One word; joined per the orchestrator's line-break ruling (2026-12-04). Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0648D",
+   "find": "autem sit animal, in que",
+   "replace": "autem sit animal, in quo",
+   "why": "E11 (PL 64): our scan p329 col 648D and the TEI read `in que`, which does not construe; the second printing p321 prints `in quo`. Patched toward the construing printing. Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0651D",
+   "find": "quare et opposito",
+   "replace": "quare et opposita",
+   "why": "Our scan p331 col 651D prints `opposita` (final letter worn); the second printing p323 prints `opposita` clean. The TEI's `opposito` is a digitization fault; the English renders the plate (\"the opposites to these\"). Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0662C",
+   "find": "non fit syllogismus Palam",
+   "replace": "non fit syllogismus. Palam",
+   "why": "E11 (PL 64): our scan p336 col 662C and the TEI set no point between *syllogismus* and *Palam*, and the run-on does not construe; the second printing p327 prints `syllogismus. Palam`. Patched toward the construing printing. Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0663A",
+   "find": "alicui\n<pb n=\"0663A\"/>\ncui <hi>b</hi>",
+   "replace": "alicui\n<pb n=\"0663A\"/>\n<hi>b</hi>",
+   "why": "Page-break word division: both printings set `ali-` at the foot of col. 662 (p336; w2 p327) and `cui` at the head of col. 663 (p337; w2 p328). One word, *alicui*; the TEI wrote it whole before the break and kept *cui* after it. Digitization fault. Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0664C",
+   "find": "quemadmodum! et",
+   "replace": "quemadmodum et",
+   "why": "Our scan p337 col 664C prints `quemadmodum et` with no mark (second printing p328 `quemadmodum est`); the TEI's `!` is a digitization fault. Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0670B",
+   "find": "in illo omni esse dicitur,\nQuando autem",
+   "replace": "in illo omni esse dicitur.\nQuando autem",
+   "why": "Both printings print a point after *dicitur* before the capital *Quando* (p340 col 670B; w2 p331); the TEI's comma is a digitization fault. Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0670D",
+   "find": "utrorumque, nulli contingi",
+   "replace": "utrorumque, nulli contingit",
+   "why": "Our scan p340 col 670D prints `conting` with a worn final sort; the second printing p331 prints `contingit` clean. *contingi* does not construe; digitization of a worn sort, patched toward the clean printing (E11). Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0672B",
+   "find": "non contigentia eidem",
+   "replace": "non contingentia eidem",
+   "why": "Both printings print `contingentia` (p341 col 672B; w2 p332); the TEI drops the *n*. Digitization fault. Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0677B",
+   "find": "aegritudini sapitas inest",
+   "replace": "aegritudini sanitas inest",
+   "why": "Our scan p344 col 677B prints `sa?itas` with a broken third sort; the second printing p335 prints `sanitas` clean. *sapitas* is a digitization fault; the English renders *sanitas* (\"health\"). Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0678A",
+   "find": "aliquot es autem",
+   "replace": "aliquoties autem",
+   "why": "One word: our scan p344 col 678A `aliquot:es` (worn *i*), the second printing p335 `aliquoties` clean. The TEI's space splits the word; digitization fault. Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0681B",
+   "find": "hic enim fortassee",
+   "replace": "hic enim fortasse",
+   "why": "Both printings print `fortasse` (p346 col 681B; w2 p337; w3 p347); the TEI's doubled *e* is a digitization fault. Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0681B",
+   "find": "dian etro symetro",
+   "replace": "diametro symetro",
+   "why": "Our scan p346 col 681B wears the *am* of `diametro` to fragments (so too w3 p347); the second printing p337, clipped at the left, prints `…metro` as one word. *dian etro* is a digitization of the worn sort; patched toward the construing printing (E11). Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0682B",
+   "find": "autem sy logismorum",
+   "replace": "autem syllogismorum",
+   "why": "Our scan p346 col 682B breaks the first *l* of `syllogismorum`; the second printing p337 prints it clean. Digitization of a broken sort (E11). Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0682B",
+   "find": "cadem ratio",
+   "replace": "eadem ratio",
+   "why": "Our scan p346 col 682B wears the bar of the *e*; the second printing p337 prints `eadem` clean. *cadem* does not construe (E11). Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0684A",
+   "find": "Similiter autem\ntem se habent",
+   "replace": "Similiter autem se habent",
+   "why": "Line-break division: our scan p347 col 684A sets `au` at the line end and `tem` on the next line (no hyphen); the second printing p338 sets `au-|tem`. One word; the TEI doubles *tem*. Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0688D",
+   "find": "autem alicui <hi>c a</hi> non inerit",
+   "replace": "autem alicui <hi>c a</hi> alicui <hi>c</hi> non inerit",
+   "why": "Both printings print `alicui c a alicui c non inerit` (our scan p349 col 688D, read at 600 dpi; second printing p340). The TEI drops the second `alicui c`, a digitization eye-skip. Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0689C",
+   "find": "<hi>a</hi> to i <hi>b</hi>",
+   "replace": "<hi>a</hi> toti <hi>b</hi>",
+   "why": "Our scan p350 col 689C wears the second *t* of `toti` away; the second printing p341 prints `toti` clean. Digitization of a worn sort (E11). Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0689C",
+   "find": "ergo sumator",
+   "replace": "ergo sumatur",
+   "why": "Both printings print `sumatur` (our scan p350 col 689C at 600 dpi; second printing p341). The TEI's `sumator` is a digitization fault. Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0695B",
+   "find": "ostendatur, enim",
+   "replace": "ostendatur enim",
+   "why": "Both printings set no comma after *ostendatur* (our scan p353 col 695B; second printing p344). Digitization fault. Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0695D",
+   "find": "contingit, enim alicui",
+   "replace": "contingit enim alicui",
+   "why": "Both printings set no comma after *contingit* (our scan p353 col 695D; second printing p344). Digitization fault. Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0699A",
+   "find": "ratum facere. enim necessarium",
+   "replace": "ratum facere. Neque enim necessarium",
+   "why": "Both printings print `ratum facere. Neque enim necessarium` (our scan p355 col 699A; second printing p346). The TEI drops *Neque*, a printed negative; the English renders the plate (\"For it is neither necessary …, nor probable …\"). Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0700D",
+   "find": "ter ia figura",
+   "replace": "tertia figura",
+   "why": "Our scan p355 col 700D wears the second *t* of `tertia` away; the second printing p346 prints `tertia` clean. Digitization of a worn sort (E11). Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0704D",
+   "find": "hypothes in erit",
+   "replace": "hypothesin erit",
+   "why": "Both printings set `hypothesin` as one word (our scan p357 col 704D, the *s* worn; second printing p348). The TEI's split is a digitization fault. Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0705D",
+   "find": "est syllogismus esse;",
+   "replace": "est syllogismum esse;",
+   "why": "Both printings print `necesse est syllogismum esse` (our scan p358 col 705D; second printing p349). The TEI's nominative is a digitization fault; the English renders the plate (\"it is necessary that there be a syllogism\"). Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0706B",
+   "find": "sit medium; secundum",
+   "replace": "sit medium, secundum",
+   "why": "Both printings set a comma after *medium* (our scan p358 col 706B; second printing p349). Digitization fault. Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0707B",
+   "find": "ac um disciplinam",
+   "replace": "actum disciplinam",
+   "why": "Our scan p359 col 707B wears the *t* of `actum`; the second printing p350 prints `actum` clean. Digitization of a worn sort (E11). Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0707B",
+   "find": "fallacis in universali",
+   "replace": "fallacia in universali",
+   "why": "Our scan p359 col 707B wears the last letter (shape of an *a*); the second printing p350 prints `fallacia` clean. *fallacis* does not construe (E11); the English renders `fallacia` (\"the contrary fallacy\"). Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0707D",
+   "find": "b,</hi> e cui",
+   "replace": "b,</hi> et cui",
+   "why": "Our scan p359 col 707D prints `e` and a worn sort; the second printing p350 prints `et cui` clean (E11). Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
+  },
+  {
+   "col": "0708A",
+   "find": "idem dese et",
+   "replace": "idem de se et",
+   "why": "Our scan p359 col 708A sets `de se` as two words (the *s* worn); the second printing p350 runs the line tight. *dese* is no word; the English renders *de se* (\"of itself\"). Folded in by orchestrator 2026-12-04, chunk edited in place (stamps unchanged)."
   }
  ]
 }
