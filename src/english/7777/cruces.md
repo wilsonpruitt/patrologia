@@ -397,3 +397,150 @@ at every site below. There are no notes on pp. 42–46. On p46, col. 85 ends *in
 
 No negation was dropped, added or moved. The four `[cj:]` are additive: each carries the printed word in its English sense, with the
 conjecture beside it. Two sentences have the *hoc esse A quod B* shape (crux 10), and both are given subject-first.
+
+## Stint 3 (chunks 0005–0008)
+
+**Stint 3 (C9c, Opus, 2026-12-04).** This stint translated chunks **0005–0008** (cols 86B–95B, 3,917 Latin words by the chunk counts:
+0005 475, 0006 1,545, 0007 717, 0008 1,180). It read §0–§4 and the stint 1–2 cruces first and keeps them. Corners were read first on every page: p46 = 85/86,
+p47 = 87/88, p48 = 89/90, p49 = 91/92, p50 = 93/94, p51 = 95/96 (all (col + 7)/2). Second printing corners: w2 p47 = 85/86,
+p48 = 87/88, p49 = 89/90, p50 = 91/92, p51 = 93/94, p52 = 95/96 (all (col + 9)/2). Columns 86A (below *auctor est.*, which stint 2 did
+not collate) to 95B were collated word by word at 300 dpi, and at 600 dpi at 88D. The TEI agrees with the first printing at every word.
+There are no notes on pp. 46–51. Chunk 0008 ends at 95B *est autem genus hominis animal.* Book Two begins at the foot of p46, under
+the head set across the page (§ Scan notes), and the English carries the bare anchors [0085], [0085D] and the second [0086D] where the
+Latin has them.
+
+**Apparatus fired in chunks 0005–0008: 1 `[cj:]` (0005 s5 of p4) · 0 `[sic:]` · 0 `[var:]` · 0 `[d:]` · 0 `[ed:]` · 0 `[nt:]`.**
+**Pending TEI patches: 2** (`data/briefs/7777-PENDING-TEI-PATCHES.md`: 91C *illice*, 91D *evemplo*, both E11).
+
+### Conventions added
+
+- ***in eo quod quid sit*** = "in respect of what it is"; ***in eo quod quale sit / est*** = "in respect of of-what-quality it is"; *qualis
+  est …?* = "of what quality is …?" (C6 7789, stint 3 crux 6, adopted). *quantus sit homo* = "how great man is".
+- ***supponere*** = "to place under" (*cui supponitur species* "to which species is placed under", keeping Porphyry's dative frame);
+  *subjectum / subjectus* = "subject"; *collocare* = "to set".
+- ***singularitas / pluralitas*** = "singularity / plurality"; *individuus* (adj.) = "individual"; *particularitas* = "particularity";
+  *accidentia communiter* = "accidents commonly" (§0); *proprie alicui* = "properly to something".
+- ***habitudo*** = "relation"; *cognatio* = "kinship"; *societas* = "fellowship"; *collectio* = "collection"; *procreans* = "the
+  procreator", *generans* = "the begetter"; *patria* = "fatherland"; *principium* = "beginning" (the four *principia*/causes at 88D as
+  well: "beginnings"); *causa effectiva* = "effective cause".
+- ***descriptio*** = "description", *describentes / diffinientes* = "describing / defining" (cited words, italic at 0007 s4);
+  *informatio* = "informing"; *depictio* = "depicting"; *character* = "character".
+- **Names** as printed: *Orestes, Tantalus, Pelops, Atreus, Agamemnon, Hylus* (acc. *Hylum*), *Hercules, Pindarus* Pindar, *Plato,
+  Romulus, Cecrops, Cecropidae, Scipio, Scipiadae*. Greek forms of name are not normalized.
+- **Cited words** (*probably*, *rationally*, 0005 s3, s5, s8) are italic, as stint 2. Words answered to a question inside a lemma (0008
+  p2 s8–s10 *rational*, *black*, *animal*) stay roman, because the lemma is italic and italic cannot be nested.
+
+### Cruces
+
+1. **0005 p4 s5 (87A) *Praeterea illa semper propria putanda sunt, quae si auferat quis caetera perimuntur, illa posteriora …* →
+   `[cj:]`.** Both printings print *propria* (p47; w2 p48). The sentence sets *illa … illa posteriora* against each other, and the
+   paragraph ends by drawing the conclusion in those very terms: *prior est igitur natura generis, posterior caeterorum* (s9). The
+   faithful "those things are always to be thought proper" is a real word in the wrong pair and misleads (it reads as the predicable
+   *property*). Marker: `[cj: *propria*; read *priora*, "prior"]`. The printed word keeps its English ("proper").
+2. **0005 p2 s3–s4 (86C) *apud Boetium et apud Alexan.*** Both printings (p46; w2 p47). The name is printed *Boetium*, which a reader
+   takes for Boethius himself citing himself. It is very probably Boethus (of Sidon), the Peripatetic commentator, beside Alexander.
+   The English keeps the printed name, "Boetius", and expands the printed abbreviation *Alexan.* to "Alexander" (§0 Persons). No marker:
+   the grounds are not internal to the Latin.
+3. **0005 p2 s2 (86B) *Cum mediocritatem … promittit …, animum lectoris invitat ut vero acquiescat ac sileat ad id quod picturus est,
+   Peripateticorum auctoritate confirmat.*** As printed on both printings (p46; w2 p47): two main verbs in asyndeton after the *cum*
+   clause. Rendered as it stands, with the plate's commas. *vero* is read as the dative "to what is true". *picturus* "is going to
+   depict" is kept; *dicturus* "is going to say" would be easier, but *depictio* is Boethius's own figure for a description at 91C
+   (0007 s6). No marker.
+4. **0005 p2 s5 (86C) *quod nos scilicet in translatione, quod ait λογικώτερον ita interpretari, ut rationabiliter diceremus,
+   omisimus*.** Construed: "which we omitted to interpret so that we should say *rationally*", the inner *quod ait λογικώτερον* being
+   "where he says λογικώτερον". The Greek words at 86C are as stint 1 recorded (§ Scan notes).
+5. **0006 p6 s3 (88D) *Quoniam enim omne quod nascitur et sit in loco ac tempore est*.** Our scan (p47, read at 600 dpi: a round *s*)
+   prints *sit*; the second printing (w2 p48) prints *fit*, which matches *natum factumve* in the next clause. *sit* construes ("which
+   is born and is"), so under E11 nothing is patched and the English follows the plate: "everything which is born and is, is in place
+   and time". The same sentence ends *habere principium* with **no point** on our scan (600 dpi) before 89A *Horum omnium* (w2 sets
+   *principium.*). The English supplies no point: "as its beginning [0089A] Of all these" (Pattern 8).
+6. **0006 p6 s17 (89D) *ut in Romanorum genere Scipiadarum genus, natura cum sunt Romani Scipiadae sunt*.** Both printings. Read as
+   "since by nature the Scipiadae are Romans"; *nam cum* ("for since …") may have been meant. The English is not misled either way, so
+   no marker.
+7. **0006 p6 s11 (89B) *dicens, hanc esse promptissimam generis significationem, quae a procreante deducta sit*** is the *hoc esse A
+   quod B* idiom: "saying that what is derived from the procreator is the readiest signification of genus" (ruling). **0007 s1 *hoc
+   enim solum est quod substantiam monstrat*** likewise: "for what shows substance is this alone".
+8. **0007 s3 (91B) *idcirco rejectis caeteris de hoc genere quo maxime apud philosophos sermo est, quod etiam describentes
+   assignaverunt ea descriptione quam subter annexuit.*** Both printings (p49; w2 p50). The main clause has no verb (*tractat* or the
+   like is understood). The English supplies none: "therefore, the rest being rejected, about this genus, about which there is most
+   talk among the philosophers, which also, describing it, they assigned by that description which he has attached below." The
+   parenthesis *tunc enim … agnoscimus* is set between commas on the plate and in the English.
+9. **0007 s5 (91C) *illice*.** Our scan (p49) prints the non-word *illice*, as the TEI; w2 p50 prints *illico*. E11: the English renders
+   "at once"; pending TEI patch toward *illico*; no marker.
+10. **0007 s9 (91D) *evemplo*.** Our scan (p49) prints the non-word *evemplo*, as the TEI; w2 p50 prints *exemplo*. E11: the English
+    renders "by an example"; pending TEI patch; no marker. **0007 s10 *Sit enim nobis*** (plate, TEI) against w2 p50 *Si enim nobis*:
+    the plate construes and is kept.
+11. **0007 s13 (92B) *Et quoniam generis haec diffinitio est*.** Boethius has just insisted (s4–s6) that Porphyry gives a description,
+    not a definition, and here calls it *diffinitio*. Both printings. Rendered "definition", as printed; no marker (loose usage, as at
+    s14 *haec … diffinitio* of animal's own definition).
+12. **0008 s5 (93A) *plurimos habet individuos equos de quibus praedicantur*.** Plural verb where the subject (*equus*) is singular;
+    both printings (p50; w2 p51). Rendered "of which they are predicated"; *praedicatur* may have been meant. The sense is not changed.
+13. **0008 s7 (93B) *homo enim sedit, simia sedet*.** Perfect *sedit* beside present *sedet*, on both printings. Rendered "a man has
+    sat, an ape sits".
+14. **0008 s16 (94B) *praedicantur. alia quidem*.** The plate sets a full stop and then lower-case *alia* (w2 p51 a comma). Kept:
+    "it is. some indeed …" (Pattern 8). The clause before it (*eorum vero quae … praedicantur*) is the genitive frame of what follows.
+15. **0008 p2 s5 (95A, lemma) *A differentia vero ab iis quae communiter sunt accidentia differt genus*** and **s6 *differentias autem et
+    communiter et accidentia non respondebimus*.** Both printings (p51; w2 p52). The first lacks a connective between the two *ab*
+    phrases ("from difference, from those which are commonly accidents"); the second has one *et* too many against the lemma's own
+    *differentiae, et communiter accidentia* (s5). Both are rendered as printed: "but differences and commonly and accidents we shall
+    not answer". Neither changes a polarity, so no marker.
+16. **0006 p3 and p4 s3, s6–s7 (87C–88C), the first signification.** Porphyry's *Genus enim dicitur et aliquorum … ad unum aliquod et
+    ad se invicem collectio* is "genus is called both the collection of certain things … to some one thing and to one another", so
+    that Boethius's grammatical analysis (the first *et* = "both"; *collectio* understood again with *ad se invicem*: hyperbaton and
+    zeugma) still has its object in the English. *dicitur* in this definitional sense is "is called"; *Romanorum dicitur genus* "the
+    genus of the Romans is spoken of".
+17. **0006 p6 s3 (88D) *quarta quamobrem geritur*** = "the fourth, that for the sake of which a thing is carried on" (the final cause);
+    *effectiva* = "effective" (the efficient cause), as Boethius names them.
+18. **0007 p2 (92C, lemma) *ut Socrates, et hic et hoc*** = "as Socrates, and this one and this": the Latin pronouns are masculine and
+    neuter, which English cannot show.
+19. **Column anchors that cannot sit at their Latin word in English order:** 0005 p1 [0086B] (*propositis [B] probabiliter*) stands
+    before "probably"; p4 s2 [0086D] (*jure [D] factum*) after "to have been done"; p4 s4 [0087A] (*et [A] species*) after "has
+    both"; 0006 p7 [0090A] (*uniuscujusque [A] generationis*) "each one's [0090A] generation"; 0008 p1 s1 [0092D] before "he does it".
+20. **Second-printing differences noticed in passing (w2; the plate is our base, the TEI agrees with the plate, nothing patched):** 86C
+    *de his, est de generibus* (no *id*) and *ad de propositis* for *ac de* (w2 p47); 88D *fit*, *principium.* (w2 p48, crux 5); 90A
+    *devidentes* (w2 p49, broken); 91C *illico*, 91D *exemplo* (cruces 9–10), *Si enim* (w2 p50); 94B *praedicantur,alia* (w2 p51); 95B
+    *et qualis et corvus* for *qualis est corvus* (w2 p52). Broken sorts on our scan with a clean TEI: 86C *Lenge* (*Longe*), 86D *se l*
+    (*sed*), 94C *in ec* (*in eo*).
+
+### Polarity read (chunks 0005–0008)
+
+| Site | Latin | English |
+|---|---|---|
+| 0005 p2 s1 | *ne … daretur* | lest … should be imputed |
+| 0005 p2 s6, s7 | *non praeter opinionem; ut praeter opinionem … non sit* | not outside the opinion; that it is not outside the opinion |
+| 0005 p4 s2 | *ipsum vero non clauditur* | but is itself not enclosed |
+| 0005 p4 s3 | *nequeat* | cannot |
+| 0005 p4 s6 | *non manebit* | will not remain |
+| 0005 p4 s8 | *non recedit* | does not recede |
+| 0006 p2 s1 | *non est simplex* | is not simple |
+| 0006 p2 s2 | *neque …, neque …, neque …, nec …, nec; non simpliciter* | neither …, nor …; not simply |
+| 0006 p2 s3 | *ne solum* | lest … alone |
+| 0006 p4 s4 | *Hoc vero minime est* | But this is in no way so |
+| 0006 p4 s5 | *non est putandus …, sed* | he is not to be thought …, but |
+| 0006 p6 s10 | *ne videretur* | lest … should seem |
+| 0006 p6 s15 | *non in multa diffundi; nonnisi* | not be spread into many; not otherwise than |
+| 0006 p6 s16 | *non quaerit, sed; nullam vim nisi* | does not seek, but; no force except |
+| 0006 p8 s2 | *non de se …, sed* | not of himself, but |
+| 0007 s1 | *non demonstrat, sed tantum* | does not show, but only |
+| 0007 s2 | *non … monstrat, sed tantum* | does not show …, but only |
+| 0007 s4 | *non diffinientes; non poterit; non quasi genus, sed* | not *defining*; will not be able; not as a genus, but |
+| 0007 s5 | *non in eo quod genus est …, sed; habere non posse* | cannot … in that it is a genus, but; cannot have |
+| 0007 s6 | *nullo modo potuisset; non haberet; non diffinitionem* | could in no way; would not have; not a definition |
+| 0007 s7 | *nisi* | unless |
+| 0007 s10 | *nec qualibet mediocri re, sed; non enim quidquid …, mox; non enim si …; non ad substantiam* | and not by some middling thing, but; it is not whatever you ask that … at once; for if … will not be answered; not to substance |
+| 0007 s11 | *ne huic quidem; nisi* | not even to this; unless |
+| 0007 s14 | *non tanquam; non … de re ipsa …, sed* | not as though; we do not … of the thing itself, but |
+| 0008 s2 | *non omne scamnum; nec album; non potest* | not every bench; nor the white; cannot |
+| 0008 s3, s7 | *non proprie* | not properly |
+| 0008 s7 | *non est communiter* | is not commonly |
+| 0008 s13 | *alia minime; de nullis* | others in no way; of none |
+| 0008 s16, s18 | *alia minime; minime specie differentibus* | others in no way; in no way differing in species |
+| 0008 s20, s21 | *non in substantia* | not in substance |
+| 0008 s24 | *Non … festinabat, sed tantum* | he was not … hastening, but only |
+| 0008 p2 s2 | *non tamen …, sed numero; non specie …, sed numero* | yet not …, but in number; not in species, but in number |
+| 0008 p2 s3, s4 | *non numero solum; non de una solum …, sed* | not in number only; not of one only, but |
+| 0008 p2 s5–s7 | *non tamen …, sed potius; non respondebimus; Non …, sed magis* | yet not …, but rather; we shall not answer; not …, but rather |
+
+No negation was dropped, added or moved. The one `[cj:]` (crux 1) is additive: the printed word keeps its English sense, with the
+conjecture beside it. Two sentences have the *hoc esse A quod B* shape (crux 7), and both are given subject-first. No doubled negative
+occurs in 86B–95B.

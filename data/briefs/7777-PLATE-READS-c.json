@@ -1,0 +1,71 @@
+{
+ "_note": "Stint-scoped plate-read record, C9c (stint 3) for 7777, 2026-12-04. MERGE INTO data/plate-reads.json under works.7777. Corners read FIRST on every page (p46 = 85/86, p47 = 87/88, p48 = 89/90, p49 = 91/92, p50 = 93/94, p51 = 95/96), all (col+7)/2. Cols 86A (below 'auctor est.')-95B collated WORD BY WORD at 300 dpi (600 dpi at 88D) against src/latin/7777 chunks 0005-0008. Second printing corners read on w2 p47 = 85/86, p48 = 87/88, p49 = 89/90, p50 = 91/92, p51 = 93/94, p52 = 95/96 (all (col+9)/2), each page viewed whole and zoomed at every candidate site. No foot notes of any layer on pp. 46-51.",
+ "7777": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 7)/2, corners read on p46-p51",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf, a DIFFERENT PRINTING; PDF page = (column + 9)/2, corners read on w2 p47-p52; consulted at 86C, 87A, 88D, 89D, 91C, 91D, 93A, 93B, 94B, 95A, 95B",
+  "reads": [
+   {
+    "page": "p46",
+    "from": "0086A",
+    "to": "0086D",
+    "depth": "full (86A 'vero studiosius' to the foot of col. 86, the LIBER SECUNDUS head and the prologue's first five lines across both columns); col. 85 not ours",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "85 / 86",
+    "found": "86A-86D (the lemma 'Hoc vero…' and chunk 0005 p2) and the Book II prologue's first lines (0005 p4 s1-s4 to 'Genus igitur et') collated word by word at 300 dpi: agree with the TEI. 86C 'apud Boetium et apud Alexan.' and 86B 'ad id quod picturus est' as printed; 86C 'Lenge' for 'Longe' and 86D 'se l' for 'sed' are broken sorts (w2 p47 clean 'Longe', 'sed'). w2 p47 differs: 'de his, est de generibus' (no 'id') and 'ad de propositis' for 'ac de'. No notes (pencil '11', '12' in the margin are a reader's)."
+   },
+   {
+    "page": "p47",
+    "from": "0087A",
+    "to": "0088D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "87 / 88",
+    "found": "87A-88D collated word by word (0005 s4-s10, 0006 p1-p6 s3): agree. 87A 'illa semper propria putanda sunt' on both printings (w2 p48): [cj:]. 88D 'nascitur et sit' read at 600 dpi (round s; w2 p48 'et fit'): printing difference, plate kept. 88D ends 'habere principium' with NO point (600 dpi); w2 p48 sets 'principium.'. No notes."
+   },
+   {
+    "page": "p48",
+    "from": "0089A",
+    "to": "0090D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "89 / 90",
+    "found": "89A-90D collated word by word (0006 p6 s3-p10 s6): agree. 89D 'natura cum sunt Romani Scipiadae sunt' on both printings (w2 p49). 89C 'descendat;.' (stray point). w2 p49 'devidentes' in the 90A lemma (broken). No notes."
+   },
+   {
+    "page": "p49",
+    "from": "0091A",
+    "to": "0092D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "91 / 92",
+    "found": "91A-92D collated word by word (0006 p10 s6-p11, 0007, 0008 s1-s2): agree. 91C 'illice' and 91D 'evemplo' are on the plate as in the TEI; w2 p50 prints 'illico', 'exemplo' (E11: 2 pending TEI patches). 91D 'Sit enim nobis' (w2 p50 'Si enim'): plate kept. 91B 'quod etiam describentes assignaverunt ea descriptione quam subter annexuit.' has no main verb on both printings. No notes."
+   },
+   {
+    "page": "p50",
+    "from": "0093A",
+    "to": "0094D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "93 / 94",
+    "found": "93A-94D collated word by word (0008 s2-p2 s4): agree. 93A 'de quibus praedicantur' and 93B 'homo enim sedit' on both printings (w2 p51). 94B 'praedicantur. alia' (point, lower case; w2 p51 'praedicantur,alia'): plate kept. 94A 'Fieri autem' unindented at the column head, as stint 1 recorded. No notes."
+   },
+   {
+    "page": "p51",
+    "from": "0095A",
+    "to": "0095B",
+    "depth": "full (95A-95B to 'animal.' only); the rest of the page not ours",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "95 / 96",
+    "found": "95A-95B lemma collated word by word (0008 p2 s4-s10): agrees. 95A 'A differentia vero ab iis' and 'differentias autem et communiter et accidentia' on both printings (w2 p52). w2 p52 'et qualis et corvus' for the plate's 'qualis est corvus'. No notes on the page."
+   }
+  ]
+ }
+}
