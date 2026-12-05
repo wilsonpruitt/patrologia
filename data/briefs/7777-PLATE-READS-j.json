@@ -1,0 +1,41 @@
+{
+ "_note": "Stint-scoped plate-read record, C9j (stint 10) for 7777, 2026-12-04. MERGE INTO data/plate-reads.json under works.7777. Corners read FIRST on every page (p76 = 145/146, p77 = 147/148 with a heavily inked '147', p78 = 149/150 with a blotted '149'), all (col+7)/2. Cols 145B (the lemma 'Differt autem genus ab accidenti', below 'separabilis accidentis exempla.') to 150D ('nunquam perficeret mulum.', end of chunk 0029) collated WORD BY WORD at 300 dpi (600 dpi at 146A, 147D, 148A, 148B) against src/latin/7777 chunks 0028-0029. Figure f02 (p77, across both columns under 148B) read in the plate and agrees with data/plate-figures/7777.tsv. Second printing corners read on w2 p77 = 145/146, p78 = 147/148, p79 = 149/150 (all (col+9)/2), consulted at 145B-C (lemma), 146A, 146C, 147D, 148A-B, f02, 149D, 150C. No foot notes of any layer on pp. 76-78.",
+ "7777": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 7)/2, corners read on p76-p78",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf, a DIFFERENT PRINTING; PDF page = (column + 9)/2, corners read on w2 p77-p79; consulted at 145B-C, 146A ('nigrum : et si' / 'nigrum et si'), 146C ('permanere substantia, ita de specie permanere substantiam idem' / w2 'permanere,substantia,ita ... idam'), 147D ('differentiis'), 148A ('diflerat' / 'differat'), 148B ('xii', 'xvi', 'xx' in small capitals on both), f02 (w2 has no top letters), 149D ('fient' / 'fiunt'), 150C ('differenti eum' on both)",
+  "reads": [
+   {
+    "page": "p76",
+    "from": "0145B",
+    "to": "0146D",
+    "depth": "full for 145B from the lemma 'Differt autem genus ab accidenti' to the foot of col. 145, and all of col. 146; everything above the lemma in col. 145 was stint 9's",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "145 / 146",
+    "found": "145B-146D collated word by word (0028 p1, p2, p3 s1 to 'differat dictum'): agree with the TEI except 146A 'nigrum : et si' (colon, 600 dpi), where the TEI has a semicolon and w2 p77 nothing: pending TEI patch (punctuation). 146C 'ita de specie permanere substantiam idem de speciebus dictum sit' printed as the TEI (w2 'permanere,substantia,ita ... idam'): crux, no marker. No notes."
+   },
+   {
+    "page": "p77",
+    "from": "0147A",
+    "to": "0148D",
+    "depth": "full (both columns, and f02 across both)",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "147 / 148 (the '147' heavily inked; w2 p78 = 147/148 clean)",
+    "found": "Reading order as the TEI: 147A-B, 148A-B, figure f02 across the page, 147C-D, 148C-D. Collated word by word (0028 p3 s1 end to s6; 0029 p1 s1 to s21 'differentiae propriique'): agree with the TEI except 147D 'quatuor differentiis, quas supra' (both printings, 600 dpi) where the TEI has 'differentia': pending TEI patch; and 148A 'diflerat' (600 dpi, a broken ff), as the TEI, w2 p78 'differat': E11, pending TEI patch. 148B the numerals are set in small capitals 'xii', 'xvi', 'xx' on both printings (600 dpi; w2 p78); the TEI has 'XII', 'XVI', 'XX' (typographic, no patch). f02: five fans, top letters a-e over the apexes, bottom groups 'b c d e· a c d e. a b d e, a b c e a b c d', as the TSV; w2 p78 the same fans and bottom letters, no top letters. No notes."
+   },
+   {
+    "page": "p78",
+    "from": "0149A",
+    "to": "0150D",
+    "depth": "full for col. 149, and col. 150 from the head to 'nunquam perficeret mulum.' (end of chunk 0029); 'Expositis communitatibus' below it is stint 11's",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "149 / 150 (the '149' blotted; w2 p79 = 149/150 clean)",
+    "found": "149A-150D collated word by word (0029 p1 s21 end to p5 s4): agree with the TEI except 149D 'multiplico, fient' (comma on both printings; w2 p79 'multiplico,fiunt'), TEI no comma: pending TEI patch (punctuation); w2 'fiunt' for our 'fient' (both construe, ours kept). 149D s28 printed verbless ('dimidium ... coaequaliter ei pluralitati quam ... continebant.') on both: crux, no marker. 150C lemma 'generi advenientes differenti eum constituerunt' on both printings: crux, no marker. No notes."
+   }
+  ]
+ }
+}

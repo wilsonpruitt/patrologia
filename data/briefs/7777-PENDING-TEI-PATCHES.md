@@ -212,3 +212,44 @@ re-chunk shifts no `⟦p⟧`/`⟦s⟧`.
  }
 ]
 ```
+
+## Stint 10 (C9j, 2026-12-04), chunks 0028–0029 (145B–150D)
+
+Read at the plate on our scan `raw/scans/pl064/pl064.pdf` (PDF page = (column + 7)/2; corners read first on pp. 76–78) and on the
+second printing `raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf` (PDF page = (column + 9)/2; corners read on w2 pp. 77–79). Four
+patches. 147D is a digitization fault: BOTH printings print *differentiis* (p77 at 600 dpi; w2 p78) where the TEI has *differentia*.
+148A is an E11 case: our scan (p77, 600 dpi) prints the non-word *diflerat*, as the TEI; w2 p78 prints *differat*. 146A and 149D are
+punctuation only: at 146A our scan (p76, 600 dpi) sets a colon *nigrum : et si*, w2 p77 nothing, and the TEI's semicolon is in neither;
+at 149D both printings set a comma *multiplico, fient* (p78; w2 p79 *multiplico,fiunt*) that the TEI lacks. The English
+(`src/english/7777/0028.md` p2 s6, `0029.md` p1 s3, s14, s29) ALREADY renders the plate, with no marker. Each find string is copied
+from `sources/pl/tei/7777.xml`, with the line breaks as in the TEI, and occurs exactly once there (checked in Python with
+`xml.count(find)` = 1 for each). No patch adds or removes a sentence-ending point, so a re-chunk shifts no `⟦p⟧`/`⟦s⟧`.
+
+```json
+[
+ {
+  "col": "0146A",
+  "find": "nigrum; et si",
+  "replace": "nigrum: et si",
+  "why": "Punctuation (PL 64): our scan p76, col. 146A, read at 600 dpi, sets a colon 'nigrum : et si'; the second printing w2 p77 sets nothing ('nigrum et si'); the TEI's semicolon is in neither. Patched to the first printing. Crux 7777 stint 10 no. 4."
+ },
+ {
+  "col": "0148A",
+  "find": "diflerat\nigitur",
+  "replace": "differat\nigitur",
+  "why": "E11 (PL 64): our scan p77, col. 148A, read at 600 dpi, prints the non-word 'diflerat' (a broken ff), as the TEI; the second printing w2 p78 prints 'differat'. Patched toward the printing that construes; no marker. Crux 7777 stint 10 no. 2."
+ },
+ {
+  "col": "0147D",
+  "find": "quatuor\ndifferentia, quas supra",
+  "replace": "quatuor\ndifferentiis, quas supra",
+  "why": "Digitization fault (PL 64): both printings print 'quatuor differentiis, quas supra jam diximus' (our scan p77, col. 147D, read at 600 dpi; w2 p78); the TEI's 'differentia' is in neither. No marker. Crux 7777 stint 10 no. 1."
+ },
+ {
+  "col": "0149D",
+  "find": "quater multiplico\nfient duodecim",
+  "replace": "quater multiplico,\nfient duodecim",
+  "why": "Punctuation (PL 64): both printings set a comma after 'multiplico' (our scan p78, col. 149D; w2 p79 'multiplico,fiunt'); the TEI has none. Crux 7777 stint 10 no. 5."
+ }
+]
+```

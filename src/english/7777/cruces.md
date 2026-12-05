@@ -1639,3 +1639,149 @@ No negation was dropped, added or moved. No marker was fired: no printed word in
 one non-word (crux 1) is a printing difference under E11. No doubled negative occurs (0026 s14 *non … nisi* limits, crux 5). The *hoc esse
 A quod B* sentences are given subject-first; definitions keep the defined term first (crux 15). Every `?` in the English is on the plate
 (crux 16). **Cruces this stint: 18.**
+
+## Stint 10 (chunks 0028–0029)
+
+**Stint 10 (C9j, Opus, 2026-12-04).** This stint translated chunks **0028–0029** (cols 145B–150D, 2,126 Latin words by the chunk counts:
+0028 868, 0029 1,258). It read §0–§4, the stint 1–9 cruces and the orchestrator's *habitudo* note first and keeps them. Corners were
+read first on every page: p76 = 145/146, p77 = 147/148 (a heavily inked *147*), p78 = 149/150 (a blotted *149*) (all (col + 7)/2).
+Second printing corners: w2 p77 = 145/146, p78 = 147/148, p79 = 149/150 (all (col + 9)/2). Columns 145B (the lemma *Differt autem
+genus ab accidenti*, below *separabilis accidentis exempla.*) to 150D (*nunquam perficeret mulum.*) were collated word by word at 300
+dpi, and at 600 dpi at 146A, 147D, 148A and 148B. There are no notes on pp. 76–78. Chunk 0029 ends at 150D; *Expositis communitatibus*
+below it is stint 11's.
+
+**Apparatus fired in chunks 0028–0029: 0 `[cj:]` · 0 `[sic:]` · 0 `[var:]` · 0 `[d:]` · 0 `[ed:]` · 0 `[nt:]`.**
+**Pending TEI patches: 4** (`data/briefs/7777-PENDING-TEI-PATCHES.md`: 146A *nigrum;*, 147D *differentia*, 148A *diflerat*, 149D
+*multiplico* with no comma).
+
+### Figure f02
+
+- **0029 ⟦p2⟧** carries `[fig: f02 | a · b · c · d · e · b c d e· · a c d e. · a b d e, · a b c e · a b c d]`, the Latin caption
+  copied exactly, with its stray points, as §1 requires (letters only; nothing to translate). The plate (p77) was read in the woodcut
+  and agrees with the TSV: five fans of four lines, the letters a–e over the apexes, and under the fans *b c d e·  a c d e.  a b d e,
+  a b c e  a b c d*. The figure stands at the plate's point in the Latin's own order: the plate sets it across both columns under 148B
+  *et sit quidem hujusmodi descriptio.*, and the text resumes unindented at 147C *Quae cum ita sint*. The TEI's bare anchor [0147] and
+  then [0147C] mark that resumption, and the English carries both where the Latin has them, inside ⟦s4⟧ (which then covers two printed
+  sentences, so ⟦s4⟧ is repeated after the anchors, stint 8 crux 20). The injector placed the figure after the paragraph (⟦p2⟧), as
+  §1 records; nothing is moved.
+- **Second printing.** w2 p78 prints the same fans and the same bottom letters but **no top letters a–e** over the apexes (read on the
+  page; stint 1's finding confirmed). The text says the five things are *veluti quinque litterae a, b, c, d, e* (148A), so the top
+  row on our printing is the labels of the five things; the bottom groups are each one's four others.
+- **The numerals at 148B.** Both printings set *xii*, *xvi*, *xx* in **small capitals** (p77 at 600 dpi; w2 p78): it is the same
+  typographic form on both, not a printing difference. The TEI's capitals *XII*, *XVI*, *XX* are the same numerals. The English keeps
+  them as roman numerals, "XII", "XVI", "XX", where the Latin uses numerals, beside the words *octo*, *duodecim* it spells out.
+  Nothing is patched.
+
+### Cruces
+
+1. **0029 p1 s14 (147D) *quatuor differentia, quas supra jam diximus*.** The TEI's *differentia* is a digitization fault: both
+   printings print *differentiis* (p77, 600 dpi; w2 p78). The English renders the plate, "by four differences, which we have already
+   spoken of above". Pending TEI patch, no marker.
+2. **0029 p1 s3 (148A) *diflerat igitur a quidem*.** Our scan (p77, 600 dpi) prints the non-word *diflerat* (a broken *ff*), as the
+   TEI; w2 p78 prints *differat*. E11: the English renders "let *a* then differ"; pending TEI patch; no marker.
+3. **0028 p2 s11 (146C) *non est dubium quin genus etiam pereuntibus speciebus possit in propria permanere substantia, ita de specie
+   permanere substantiam idem de speciebus dictum sit*.** Both printings print the last clause (p76; w2 p77, which sets *permanere,
+   substantia, ita de specie permanere substantiam idam*, *idam* a broken *idem*). The clause does not construe cleanly: *ita* answers
+   nothing, and *de specie* and *de speciebus* stand in the same clause. The sense of s12–s13 is plain (species, like genus, keep their
+   substance before individuals, being formed by the higher differences), and the clause seems to say "so let the same be said of
+   species, that their substance remains". Rendered as printed, every word kept: "so of species, that the substance remains, let the
+   same be said of species." No marker: no polarity is in play and the English asserts nothing the paragraph denies.
+4. **0028 p2 s6 (146A) *et paulo amplius nigrum : et si*.** Our scan (p76, 600 dpi) sets a colon; w2 p77 sets nothing; the TEI's
+   semicolon is in neither. The English has the plate's colon. Pending TEI patch (punctuation only), no marker.
+5. **0029 p1 s29 (149D) *quater multiplico, fient duodecim*.** Both printings set a comma after *multiplico* (p78; w2 p79), which
+   the TEI lacks; the English has it. Pending TEI patch (punctuation only), no marker. w2 prints *fiunt* for our *fient*: both
+   construe, ours kept ("they will become twelve").
+6. **0029 p1 s1 (148A) *Quoniam differentias atque communitates generis ad differentiam, speciem, proprium atque accidens, idem quoque
+   de caeteris facere contendens praedicit*.** Both printings (p77; w2 p78). The *quoniam* clause has no verb of its own for its
+   accusatives (*exposuit* or the like is understood: "since [he has set out] the differences …"), and the main verb *praedicit* follows
+   without a break. The English supplies none: "Since the differences and communities of genus with respect to difference, species,
+   property and accident, striving to do the same about the rest too, he says beforehand how many differences …". No marker.
+7. **0029 p1 s28 (149D) *dimidium ejus quod ex multiplicatione factum est, coaequaliter ei pluralitati quam propositarum rerum
+   differentiae continebant.*** The rule's main clause has no verb on either printing (p78; w2 p79); *erit* ("will be") is understood.
+   The English supplies none: "half of that which has been made from the multiplication, co-equally to that plurality which the
+   differences of the things proposed contained." (stint 5 crux 19, verbless members kept).
+8. **0029 p5 s1 (150C, lemma) *sed secundum id quod generi advenientes differenti eum constituerunt*.** Both printings print *differenti*
+   (p78; w2 p79). The participle *advenientes* and the verb *constituerunt* have no expressed subject; *differentiae* ("differences
+   coming to genus constituted him") is very probably meant, and *differenti* reads as its corruption. Rendered as printed, with
+   *differenti* as an ablative: "but according to that which, coming to genus, they have constituted him by the different." No marker:
+   no polarity is in play, and the sense (man is a quality only by what the differences make him) still stands.
+9. **0029 p4 s4 (150B) *quoniam ita differentiae sui participantia non relinquunt ut species*.** *ita … ut* is a comparison under one
+   negation: the differences, like species, do not leave their participants (s5 says it outright: *ut … differentiae … non relinquunt,
+   ita species … semper adjuncta est*). A word-for-word "differences do not so leave … as species" would suggest a contrast. Rendered
+   with the one negation first and the comparison after: "since differences do not leave the things participating in them, in the
+   same way as species". One negation in the Latin, one in the English; no marker.
+10. **0028 p2 s4 (146A) *nec non inter se homo atque equus …*** *nec non* is the affirming idiom "and also", not a cancelling pair to be
+    flipped: rendered "and also", as the sense (all animals are equally animals) requires. Ruling 2 gives no `[cj:]`: the English does
+    not flip.
+11. **0029 p1 s21 (148D–149A) *Rursus quid proprium a differentia discrepet … superius demonstratum est: nam quid proprium differat a
+    specie, tunc expositum est*.** The *nam* introduces the third of property's comparisons, not a ground for the second; it is printed
+    on both printings (p78; w2 p79) and kept as "for". No marker.
+12. **0029 p1 s19 (148D) *proprii vero si ad numerum differentiae considerentur, quatuor erunt scilicet ad genus, … comparati*.**
+    *differentiae* is the nominative subject (not a genitive with *numerum*), and *comparati* agrees with *proprii*: "but if the
+    differences of property are considered with respect to number, there will be four, namely of it compared to genus, …".
+13. **0028 p1 s5 (145C, lemma) *qualis est enim Aethiops interrogatus, dicis, niger*.** "For the Ethiopian, asked of what quality he is,
+    thou sayest, black": *interrogatus* governs the question; Porphyry's *dicis* is "thou sayest" (§1, Pattern 17). The plate sets no
+    `?` here, and the English has none.
+14. **0028 p2 s15–s16 (146D) *ut si qualis est corvus? niger. Si quomodo se habet? aliud rursus accidens*.** The plate's `?` (both
+    printings) stand after indirect questions; under Pattern 8b each becomes a colon and a direct question: "as if: of what quality is
+    the crow? black. If: how does it hold itself? again another accident". Every `?` in the English is on the plate.
+15. **0028 p2 s3 (145D) *Quod si genus quidem speciebus subjectum est*** = "But if genus indeed is subject to species": the dative is
+    kept (stint 1 crux 7); the sense is that genus lies under species as their matter, as the sentence goes on to say (*nisi eis genus,
+    velut materia supponatur*).
+16. **0028 p2 s17 (146D) the nine predicaments** keep the plate's order, *qualitatem, quantitatem, ad aliquid, ubi, situm, habitum,
+    quando, facere, pati*, in §1's forms: "quality, quantity, relation, where, position, having, when, doing, undergoing".
+17. **0029 p4 s3 (150B) *si idem est esse homini quod est esse rationale*** is a comparison (*idem … quod* "the same as"), not the
+    *hoc esse A quod B* idiom: "if being to man is the same as that which is being rational" (stint 9 crux 9, *esse* with the dative).
+    *Omnes enim individui mortales sunt atque rationales sicut homines* keeps *sicut homines* unexpanded: "just as men".
+18. **0029 p5 s4 (150C–D, lemma) *rationale enim et mortale compositum est in substantiam hominis*** keeps the singular *compositum est*
+    with two subjects (stint 9 crux 12): "for rational and mortal is compounded into the substance of man". *ut gignant alteram speciem*
+    keeps the plural: "so that they beget another species". *quadrupedes* (s2) is plural on both printings: "as quadrupeds".
+19. **No *hoc esse A quod B* sentence** occurs in 145B–150D. 0028 p2 s10 *genus non ex his sumere substantiam de quibus praedicatur, sed
+    de eo potius quo …* is a source, not that idiom: "genus takes its substance not from those of which it is predicated, but rather
+    from that whereby …".
+20. **Column anchors that cannot sit at their Latin word in English order:** 0028 p1 s1 [0145C] (*tamen [C] natura prius*) "yet [0145C]
+    by nature"; p3 s1 [0147A] (*dictum [A] est*) "has been [0147A] said"; p3 s6 [0148A] after "and one of property to accident,"; 0029 p1
+    s21 [0149A] (*propriique [A] superius*) "was shown [0149A] above"; s26 [0149C] (*una [C] tantum*) "by one [0149C] only"; s27 [0149D]
+    (*dissimilitudinem [D] in qualibet*) "of differences [0149D] in any plurality". The rest stand at their Latin word.
+21. **Second-printing differences noticed in passing (w2; our scan is the base, the TEI agrees with it, nothing patched unless named
+    above):** 146A *nigrum et si* (crux 4), *aequaliter ejus, nomen* (a comma) (w2 p77); 146C *eumque* (*cumque*, broken),
+    *constitutum* (*constituunt*, broken), *permanere,substantia,* and *idam* (crux 3) (w2 p77); 147C *sint;in* for our *sint, in*,
+    147D *sumanus* (broken) (w2 p78); f02 without top letters (w2 p78); 149D *fiunt* (crux 5) (w2 p79). Broken sorts on our scan with a
+    clean TEI: 145D *supe venire* (*supervenire*), 148D *jom* (*jam*), 148A *diflerat* (crux 2).
+
+### Polarity read (chunks 0028–0029)
+
+| Site | Latin | English |
+|---|---|---|
+| 0028 p1 s1 | *inseparabile* | inseparable |
+| 0028 p1 s2 | *accidentia vero non aequaliter* | but accidents not equally |
+| 0028 p1 s3 | *generum vero minime* | but that of genera in no way |
+| 0028 p2 s2 | *si subjectum non sit; esse non poterit* | if there is not a subject; will not be able to be |
+| 0028 p2 s3 | *non possunt … nisi; esse non possunt nisi* | cannot be unless; cannot be unless |
+| 0028 p2 s4 | *neque … neque; nec non* | neither … nor; and also (crux 10) |
+| 0028 p2 s6 | *omnes non aeque* | all not equally |
+| 0028 p2 s7 | *nisi …; nullo modo* | unless …; in no way |
+| 0028 p2 s8 | *non est dubium* | there is no doubt |
+| 0028 p2 s9 | *nisi …, … non possunt; nisi …, … non poterit* | unless …, … cannot; unless …, … will not be able |
+| 0028 p2 s10 | *non ex his …, sed* | not from those …, but |
+| 0028 p2 s11 | *non perimitur, sed; non est dubium quin* | does not perish, but; there is no doubt but that |
+| 0028 p2 s12 | *non posterioribus* | not by the posterior |
+| 0028 p2 s13 | *nisi sint …, esse non possunt; nullis … prius* | unless there are …, cannot be; none sooner |
+| 0028 p3 s2 | *non sic* | does not hold itself so |
+| 0029 p1 s22 | *nisi … probarentur* | unless all were proved |
+| 0029 p1 s23 | *nec sunt plus diversae* | nor are … more diverse |
+| 0029 p1 s25 | *nullam … novam; nulla* | no new …; none |
+| 0029 p1 s26 | *nullam … novam* | no new difference |
+| 0029 p1 s27 | *non in quinario tantum …, verum* | not in the number five alone, but |
+| 0029 p1 s31 | *sine demonstratione* | without demonstration |
+| 0029 p4 s1 | *nec … nec* | neither … nor |
+| 0029 p4 s4 | *ita … non relinquunt ut species* | do not leave …, in the same way as species (crux 9) |
+| 0029 p4 s5 | *non relinquunt* | do not leave |
+| 0029 p5 s1 | *non erit tamen simpliciter* | yet he will not be … simply |
+| 0029 p5 s3 | *non aufert* | does not take away |
+| 0029 p5 s4 | *non componitur; nunquam* | is not compounded; never |
+
+No negation was dropped, added or moved. No marker was fired: no printed word in 145B–150D reverses the sense of its sentence; the one
+non-word (crux 2) is a printing difference under E11 and the one wrong word (crux 1) a digitization fault, both pending patches. The one
+doubled negative (*nec non*, crux 10) affirms and is rendered so; the English does not flip. No *hoc esse A quod B* sentence occurs (crux
+19). Every `?` in the English is on the plate (crux 14). **Cruces this stint: 21.**
