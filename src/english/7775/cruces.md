@@ -202,3 +202,79 @@ against the English; none dropped, none added. The two `[cj:]` above leave polar
 | 0036 | 1264 | 999D–1002C | cap. III |
 | 0037 | 1016 | 1002D–1005A | cap. IV |
 | 0038 | 1269 | 1005B–1008C | cap. V |
+
+## Stint 2 (chunks 0003–0005, 918A–924B)
+
+C10 stint 2 (Opus, 2026-12-04). Chunks **0003–0005** (cols 918A–924B, 2,641 Latin words: Lib. I capp. XI–XIV and Lib. II cap. I to
+924B) translated and collated word by word at the plate: our scan pp. 464 (col. 918), 465, 466, 467, corners read first on each
+(917/918, 919/920, 921/922, 923/924). Second printing calibrated at the corners: **w2 p453 = 917/918, p454 = 919/920, p455 = 921/922
+(right corner; its left margin is clipped in the scan), p456 = 923/924**; consulted at 918C, 920B, 920C, 921A and 923B. Book II opens
+in the LEFT column of p467 under a full-width rule at 923B, Book I's last lines standing above it in the right column (924A–B), and
+Book II continues in the right column under the rule (*dicunt, vel in eo quod transgrediuntur …*) down to *positam nominationem.*,
+where CAPUT II (chunk 0006) begins. Foot of every page: no notes (stint 1's checked zero confirmed). No Greek, no figures.
+
+**Apparatus fired in 0003–0005: 0 `[sic:]` · 0 `[var:]` · 0 `[d:]` · 0 `[cj:]` · 0 `[ed:]` · 0 `[nt:]`.** One E11 printing
+difference (crux 1), filed in `data/briefs/7775-PENDING-TEI-PATCHES.md`.
+
+**Glossary additions (§0 kept; these are new terms of capp. XI–XIV and Lib. II cap. I):** *similitudo* "likeness" (*similia* "similar
+things"); *habitudo* "condition" (kept apart from *habitus* "habit"); *habilis* "fit"; *salubris; salubriter* "healthful; healthfully";
+*conservativus; significativus; congregativus; disgregativus* "conservative; significative; congregative; disgregative" (the -ive kept,
+§0); *constructivus; destructivus* "constructive; destructive" (§0 *construere/destruere*); *acutus; gravis; obtusus; levis* "sharp;
+heavy; blunt; light" (one word each through every sense, voice, magnitude, angle, sword, humour, because the chapter's argument IS
+the equivocation); *clarus; obscurus* "clear; obscure"; *candidus* "white"; *humor* "humour"; *medium* "intermediate"; *fuscum*
+"dusky"; *raucus* "hoarse"; *quotupliciter* "in how many ways" (*ipsum quotupliciter* "the 'in how many ways' itself"); *negotiari*
+"to deal with" (cf. §0 *negotium* "business"); *assuetudo* "habituation"; *disceptatio* "disputation" (as stint 1's head to cap. III);
+*descriptio* "description"; *subalternus; subalternatim* "subaltern; subalternately"; *anima* "soul", *animus* "spirit", *mens* "mind"
+(the three kept apart); *peccatum; peccare* "fault; to be at fault"; *nominatio* "naming"; *locutio* "locution"; *sermo* "discourse";
+*ratiocinatio* "reasoning"; *rationes inductivae* "inductive reasons" (§0 *ratio* split by sense); *inesse* "to belong (to)"; *secundum
+quid* "in a certain respect".
+
+### Stint 2 cruces
+
+1. **0005 ⟦p3⟧ ⟦s1⟧ (923B) *nulla valuptas bonum*: E11, no marker.** Our scan p467 (left col., Book II's third text line; zoomed at
+   600 dpi) prints ***valuptas***, clean type, and the TEI follows it. The second printing w2 p456 prints ***voluptas*** (*et nulla
+   voluptas bonum ;*), and the same sentence has *voluptas* three times besides on both printings. The non-word does not construe; the
+   construing reading is printed in the second printing, so under E11 (PL 64) the English follows it ("no pleasure good") with no
+   `[sic:]`, and the TEI is to be patched TOWARD the second printing: filed as a pending patch (this stint may not re-chunk). It is not
+   a conjecture: the word is printed in a printing of Migne.
+2. **0004 ⟦p1⟧ ⟦s37⟧ (921A) *ut equus, hoc autem animal, et hoc vas*:** both printings (ours p466, w2 p455) print *equus*. Rendered as
+   printed, "as horse: this one an animal, and this one a vessel". The clause construes, and no word internal to the Latin offers
+   another reading, so no `[cj:]` (the tier rule: nothing corrected toward the Greek). The oddity of a "horse" that is a vessel is
+   recorded here only.
+3. **0004 ⟦p1⟧ ⟦s39⟧ (921A) *quando autem corvum, dicimus autem esse et animal, quid dicimus eumdem esse*:** both printings, same
+   words and points. The first limb has no verb of its own; it is construed with the *dicimus* that follows: "and when we say raven,
+   and we say that it is also animal, we say what the same thing is". *ut corvi animal, et avis genus est* "as animal, and bird, is
+   genus of the raven". No marker.
+4. **0004 ⟦p1⟧ ⟦s24⟧ (920B) *ut ei quidem quod est non habere visum, habere; illi autem quod non est operari visu, operari*:** both
+   printings (ours p465, w2 p454) set the second limb *quod non est operari*, not *quod est non operari* as the first limb has it.
+   Rendered "to that which is not to have sight, to have; but to that which is not to operate with sight, to operate": the English
+   carries the one *non* in each limb and lets the order stand; polarity unaffected.
+5. **0004 ⟦p1⟧ ⟦s29⟧ (920C) *secundum utrumque enim justorum est justum … secundum sui cognitionem judicare*:** both printings.
+   "for according to each of the justs there is a just … to judge according to one's own cognition". As printed; no marker.
+6. **0004 ⟦p1⟧ ⟦s26⟧–⟦s27⟧ (920B) *secundum animam et corpus … secundum animum et secundum corpus*:** the plate prints *animam* twice
+   and then *animum*; kept apart, "soul" and "spirit" (glossary above).
+7. **0004 ⟦p1⟧ ⟦s47⟧ (921B–C) *Ut si quis significativum vel effectivum sanitatis quod moderate se habet ad sanitatem dicat esse*:**
+   the *hoc esse A quod B* ruling, subject-first: "if someone should say that what stands moderately towards health is significative
+   or effective of health". Likewise 0003 ⟦p2⟧ ⟦s7⟧ (918A) *ut quod eligendum est honestum, vel delectabile, vel utile* "that what is
+   to be chosen is the honourable, or the pleasant, or the useful".
+8. **0004 ⟦p1⟧ ⟦s34⟧ (920D) *aliquoties autem et quando … plerumque autem quantum*:** *quando* and *quantum* here are category names
+   (§0 "when", "how much"), rendered "a when", "a how much" so that they read as nouns.
+9. **0004 ⟦p1⟧ ⟦s51⟧ (921D) *Nam ejus qui est in corporibus congregativum et disgregativum visus*:** no noun printed in the first limb;
+   rendered "there is the congregative and the disgregative of sight", nothing supplied; *non eaedem differentiae* closes the second.
+10. **0005 ⟦p3⟧ ⟦s9⟧ (923D) *Nam nihil horum contingit secundum quid inesse, vel non esse, sed simpliciter vel inesse, vel non
+    inesse*:** the plate (p467) prints *non esse* in the first pair and *non inesse* in the second. Rendered as printed, "or not to
+    be … or not to belong". No marker: the clause construes and the polarity is carried.
+11. **0005 ⟦p3⟧ ⟦s13⟧ (924B) *(ut Platanum hominem)*:** the plate prints the capital P (p467 right col.); rendered "(as the
+    Plane-tree a man)", the capital kept, the order of the two accusatives kept.
+12. **Doubled negatives, literal (tier ruling), none flips the English:** 0003 ⟦p3⟧ ⟦s5⟧ (918C) *nam ponunt qui non conspiciunt, in
+    aliquo non sic habet* "for those posit them who do not perceive that in some case it does not hold so" (both printings, w2 p453);
+    0005 ⟦p1⟧ ⟦s10⟧ (922D) *nisi quis aliter non possit* "unless someone is not able otherwise".
+13. **0005 ⟦p3⟧ ⟦s5⟧ (923C) *Est autem difficillimum converti*:** both words clean on p467; "it is most difficult". As printed.
+
+**Two printings (918A–924B):** apart from crux 1, the second printing agrees word for word wherever consulted (918C, 920B, 920C, 921A,
+923B). Second-printing-only misprint: its Lib. II cap. I head reads *uuiversalibus* (w2 p456); ours *universalibus*. Different
+settings: the C letter of col. 918 stands a line lower on w2 p453 than on ours.
+
+**Polarity read, own (0003–0005):** every *non / nec / neque / necne / nisi / nullus / nihil* in the three chunks counted sentence by
+sentence against the English (script count, then by eye); none dropped, none added (*necne* → "or not"; *in non subalternis* →
+"in non-subaltern"). No marker fired, so none can have swallowed a negative.

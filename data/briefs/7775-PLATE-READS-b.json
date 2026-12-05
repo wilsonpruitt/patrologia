@@ -1,0 +1,51 @@
+{
+ "_note": "Stint-scoped plate-read record, C10 stint 2 for 7775, 2026-12-04. MERGE INTO data/plate-reads.json under works.7775 (stint 1 wrote -a). Corners read FIRST on every page. Cols 918A-924B collated word by word against chunks 0003-0005 (depth 'full'); col. 917 on p464 was collated by stint 1. Second printing calibrated at the corners for this range and consulted at 918C, 920B, 920C, 921A, 923B. RESULT: 0 markers fired; 1 E11 printing difference (923B valuptas/voluptas) filed in data/briefs/7775-PENDING-TEI-PATCHES.md; foot notes checked zero again on all four pages; no Greek; no figures.",
+ "7775": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 11)/2 here (p464 = 917/918, p465 = 919/920, p466 = 921/922, p467 = 923/924, corners read)",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing): p453 = 917/918, p454 = 919/920, p455 = 921/922 (right corner; left margin clipped in the scan), p456 = 923/924 (corners read); consulted at 918C, 920B, 920C, 921A, 923B",
+  "reads": [
+   {
+    "page": "p464",
+    "from": "0918A",
+    "to": "0918D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "917 / 918",
+    "found": "Col. 918 (caps XI, XII) collated word by word against chunk 0003 (918A-918D); TEI agrees with the plate throughout. A, B, C, D letters in the gutter. 918C 'nam ponunt qui non conspiciunt, in aliquo non sic habet' read on both printings (w2 p453): same. notes none."
+   },
+   {
+    "page": "p465",
+    "from": "0919A",
+    "to": "0920D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "919 / 920",
+    "found": "Collated word by word against chunks 0003 (919A) and 0004 (919B-920D); TEI agrees with the plate throughout. cap XIII opening 919A. 920B 'quod non est operari visu' and 920C 'justorum est justum ... sui cognitionem' read on both printings (w2 p454): same. notes none."
+   },
+   {
+    "page": "p466",
+    "from": "0921A",
+    "to": "0922D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "921 / 922",
+    "found": "Collated word by word against chunks 0004 (921A-922A) and 0005 (922A-922D); TEI agrees with the plate throughout. cap XIV opening 922A. 921A 'ut equus, hoc autem animal, et hoc vas' and 'quando autem corvum, dicimus autem esse et animal' read on both printings (w2 p455): same. notes none."
+   },
+   {
+    "page": "p467",
+    "from": "0923A",
+    "to": "0924B",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "923 / 924",
+    "found": "Collated word by word against chunk 0005 (923A-924B): Book I ends 924B ('ii sunt qui dicendi sunt.') above a full-width rule; LIBER SECUNDUS / CAPUT PRIMUM in the left column at 923B; Book II continues in the right column under the rule to 'positam nominationem.', where CAPUT II (chunk 0006) begins. 923B 'nulla valuptas bonum': our plate prints 'valuptas' (clean, 600 dpi), the TEI follows it; second printing w2 p456 'voluptas' -> E11, pending TEI patch, English follows 'voluptas', no marker. w2 head misprint 'uuiversalibus' (ours clean). notes none."
+   }
+  ]
+ }
+}
