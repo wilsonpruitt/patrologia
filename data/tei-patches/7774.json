@@ -1,0 +1,11 @@
+{
+ "note": "Corrections to the Corpus Corporum TEI for 7774 (Interpretatio Priorum analyticorum Aristotelis, PL 64.639A-712C), applied by chunk-work.mjs BEFORE the transform. Read at the plate in stint 1 (C8a, 2026-12-04) on our scan raw/scans/pl064/pl064.pdf (PDF page = (column + 11)/2; corners read on all thirty-seven pages, p325 = 639/640, where the title block stands under the end of the preceding work, to p361 = 711/712, where the work ends at 712C above the title of the Posteriora). SECOND PRINTING raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf: the page map drifts (p316 = 635/636, p318 = 641/642, p319 = 643/644, p344 = 695/696, p346 = 699/700); calibrate at the corners before each use. PARAGRAPH BREAKS: the TEI's paragraphs are the plate's (chapter openings, plus the internal breaks already in the TEI); none added. GREEK: no Greek type anywhere in pp. 325-361. FIGURES: none. FOOT NOTES: one, asterisk layer, p353 col 696C (data/plate-notes/7774.tsv). Collated word by word in stint 1: cols 639A-645B (pp. 325-328), no fault found there. The entry below is a digitization fault in a chapter head.",
+ "patches": [
+  {
+   "col": "0699D",
+   "find": "<head>CAPUT XIV. <hi>Quo rusta, et quae",
+   "replace": "<head>CAPUT XIV. <hi>Quo justa, et quae",
+   "why": "Digitization fault: TEI 'rusta' (a non-word) in the head of CAPUT XIV. Our scan p355 (600 dpi crop) prints the j worn to a dotless stroke, 'ıusta', which the digitizer took for r; the second printing (patrologiaecurs12unkngoog p346, head of col 700) prints 'Quo justa' clean. Both printings read justa; patched, no marker."
+  }
+ ]
+}

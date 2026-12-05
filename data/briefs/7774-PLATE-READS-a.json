@@ -1,0 +1,381 @@
+{
+ "_note": "Stint-scoped plate-read record, C8a (stint 1 of ~10) for 7774, 2026-12-04. MERGE INTO data/plate-reads.json under works.7774. Corners read FIRST on every page, pp. 325-361 (all 37). Pages 325-328 (cols 639A-645B, chunks 0000-0002) collated WORD BY WORD (depth 'full'); pages 329-361 read for foot notes of every layer, keys, Greek, figures, tables and paragraph breaks only (depth 'read'): later stints collate them. RESULT: one TEI patch (700A head 'rusta' -> 'justa'); one foot note, asterisk layer (696C); no Greek type; no figures; paragraph breaks as in the TEI.",
+ "7774": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 11)/2, calibrated on the printed corners of every page p325 = 639/640 to p361 = 711/712",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing, different type and line breaks). Page map drifts across the work: p316 = 635/636 ((column - 3)/2); p318 = 641/642, p319 = 643/644 ((column - 5)/2); p344 = 695/696, p346 = 699/700 ((column - 7)/2): calibrate at the corners before every use. Consulted at 643D, 696C, 700A.",
+  "reads": [
+   {
+    "page": "p325",
+    "from": "0639A",
+    "to": "0640D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "639 / 640",
+    "found": "Preceding work (C14) ends above a double rule; title block PRIORUM ANALYTICORUM ARISTOTELIS / LIBRI DUO / AN. MANL. SEV. BOETIO INTERPRETE. / LIBER PRIMUS (not in TEI). Work begins at 639A/B. Collated word by word against chunk 0000: agrees. Specks at 640B 'inesse,' not keys. No foot notes, no Greek, no figures; cap. I-II paragraphs as in TEI."
+   },
+   {
+    "page": "p326",
+    "from": "0641A",
+    "to": "0642D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "641 / 642",
+    "found": "Collated word by word against chunks 0000-0001: agrees. 641C speck after 'hoc.' not a key. No notes, no Greek, no figures; cap. III/IV breaks as in TEI."
+   },
+   {
+    "page": "p327",
+    "from": "0643A",
+    "to": "0644D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "643 / 644",
+    "found": "Collated word by word against chunks 0001-0002: agrees. 643B 'nullo [modo] fit' printed (Migne's bracket). 643D 'neque x nulli n inerit' printed n (also second printing p319; [cj:] in English); 643D 'Termini ... lapis, medium, substantia' as printed; 644C 'et m nulli, / n etiam m nulli x inerit' as printed (crux). No notes, no Greek, no figures; cap. V break as in TEI."
+   },
+   {
+    "page": "p328",
+    "from": "0645A",
+    "to": "0646D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "645 / 646",
+    "found": "Collated word by word against chunk 0002 (to 645B) and read for the rest: agrees. No notes, no Greek, no figures."
+   },
+   {
+    "page": "p329",
+    "from": "0647A",
+    "to": "0648D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "647 / 648",
+    "found": "Read for foot notes of every layer, keys, Greek, figures and paragraph breaks. Breaks are the TEI's (chapter openings). No notes, no Greek, no figures."
+   },
+   {
+    "page": "p330",
+    "from": "0649A",
+    "to": "0650D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "649 / 650",
+    "found": "Read for notes/keys/figures/breaks. Foot: signature PATROL. LXIV. / 21 only. No notes, no Greek, no figures."
+   },
+   {
+    "page": "p331",
+    "from": "0651A",
+    "to": "0652D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "651 / 652",
+    "found": "Read for foot notes of every layer, keys, Greek, figures and paragraph breaks. Breaks are the TEI's (chapter openings). No notes, no Greek, no figures."
+   },
+   {
+    "page": "p332",
+    "from": "0653A",
+    "to": "0654D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "653 / 654",
+    "found": "Read for foot notes of every layer, keys, Greek, figures and paragraph breaks. Breaks are the TEI's (chapter openings). No notes, no Greek, no figures."
+   },
+   {
+    "page": "p333",
+    "from": "0655A",
+    "to": "0656D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "655 / 656",
+    "found": "Read. 656B internal paragraph break as in TEI. No notes, no Greek, no figures."
+   },
+   {
+    "page": "p334",
+    "from": "0657A",
+    "to": "0658D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "657 / 658",
+    "found": "Read for foot notes of every layer, keys, Greek, figures and paragraph breaks. Breaks are the TEI's (chapter openings). No notes, no Greek, no figures."
+   },
+   {
+    "page": "p335",
+    "from": "0659A",
+    "to": "0660D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "659 / 660",
+    "found": "Read (very heavy ink). 659D internal break as in TEI. No notes, no Greek, no figures."
+   },
+   {
+    "page": "p336",
+    "from": "0661A",
+    "to": "0662D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "661 / 662",
+    "found": "Read for foot notes of every layer, keys, Greek, figures and paragraph breaks. Breaks are the TEI's (chapter openings). No notes, no Greek, no figures."
+   },
+   {
+    "page": "p337",
+    "from": "0663A",
+    "to": "0664D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "663 / 664",
+    "found": "Read for foot notes of every layer, keys, Greek, figures and paragraph breaks. Breaks are the TEI's (chapter openings). No notes, no Greek, no figures."
+   },
+   {
+    "page": "p338",
+    "from": "0665A",
+    "to": "0666D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "665 / 666",
+    "found": "Read for foot notes of every layer, keys, Greek, figures and paragraph breaks. Breaks are the TEI's (chapter openings). No notes, no Greek, no figures."
+   },
+   {
+    "page": "p339",
+    "from": "0667A",
+    "to": "0668D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "667 / 668",
+    "found": "Read for foot notes of every layer, keys, Greek, figures and paragraph breaks. Breaks are the TEI's (chapter openings). No notes, no Greek, no figures."
+   },
+   {
+    "page": "p340",
+    "from": "0669A",
+    "to": "0670D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "669 / 670",
+    "found": "Read for foot notes of every layer, keys, Greek, figures and paragraph breaks. Breaks are the TEI's (chapter openings). No notes, no Greek, no figures."
+   },
+   {
+    "page": "p341",
+    "from": "0671A",
+    "to": "0672D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "671 / 672",
+    "found": "Read for foot notes of every layer, keys, Greek, figures and paragraph breaks. Breaks are the TEI's (chapter openings). No notes, no Greek, no figures."
+   },
+   {
+    "page": "p342",
+    "from": "0673A",
+    "to": "0674D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "673 / 674",
+    "found": "Read. 673B internal break as in TEI. No notes, no Greek, no figures."
+   },
+   {
+    "page": "p343",
+    "from": "0675A",
+    "to": "0676D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "675 / 676",
+    "found": "Read for foot notes of every layer, keys, Greek, figures and paragraph breaks. Breaks are the TEI's (chapter openings). No notes, no Greek, no figures."
+   },
+   {
+    "page": "p344",
+    "from": "0677A",
+    "to": "0678D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "677 / 678",
+    "found": "Read for foot notes of every layer, keys, Greek, figures and paragraph breaks. Breaks are the TEI's (chapter openings). No notes, no Greek, no figures."
+   },
+   {
+    "page": "p345",
+    "from": "0679A",
+    "to": "0680D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "679 / 680",
+    "found": "Read for foot notes of every layer, keys, Greek, figures and paragraph breaks. Breaks are the TEI's (chapter openings). No notes, no Greek, no figures."
+   },
+   {
+    "page": "p346",
+    "from": "0681A",
+    "to": "0682D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "681 / 682",
+    "found": "Read. Foot: signature PATROL. LXIV. / 22 only. No notes, no Greek, no figures."
+   },
+   {
+    "page": "p347",
+    "from": "0683A",
+    "to": "0684D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "683 / 684",
+    "found": "Read (worn). 684A internal break as in TEI. No notes, no Greek, no figures."
+   },
+   {
+    "page": "p348",
+    "from": "0685A",
+    "to": "0686D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "685 / 686",
+    "found": "Read. LIBER SECUNDUS full width mid-page, as in TEI. No notes, no Greek, no figures."
+   },
+   {
+    "page": "p349",
+    "from": "0687A",
+    "to": "0688D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "687 / 688",
+    "found": "Read for foot notes of every layer, keys, Greek, figures and paragraph breaks. Breaks are the TEI's (chapter openings). No notes, no Greek, no figures."
+   },
+   {
+    "page": "p350",
+    "from": "0689A",
+    "to": "0690D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "689 / 690",
+    "found": "Read for foot notes of every layer, keys, Greek, figures and paragraph breaks. Breaks are the TEI's (chapter openings). No notes, no Greek, no figures."
+   },
+   {
+    "page": "p351",
+    "from": "0691A",
+    "to": "0692D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "691 / 692",
+    "found": "Read. 691D internal break as in TEI. No notes, no Greek, no figures."
+   },
+   {
+    "page": "p352",
+    "from": "0693A",
+    "to": "0694D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "693 / 694",
+    "found": "Read for foot notes of every layer, keys, Greek, figures and paragraph breaks. Breaks are the TEI's (chapter openings). No notes, no Greek, no figures."
+   },
+   {
+    "page": "p353",
+    "from": "0695A",
+    "to": "0696D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "695 / 696",
+    "found": "Read. FOOT NOTE, asterisk layer: 696C '...alicui b, a *. Eadem autem demonstratio' keyed to '* Hic locus aliquo gravi mendo laborat' at the foot under the right column ('mendo' worn to 'ncndo' here; second printing p344 clean, with final point). Recovered to data/plate-notes/7774.tsv, injected as [cn: * | ...]. No Greek, no figures."
+   },
+   {
+    "page": "p354",
+    "from": "0697A",
+    "to": "0698D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "697 / 698",
+    "found": "Read for foot notes of every layer, keys, Greek, figures and paragraph breaks. Breaks are the TEI's (chapter openings). No notes, no Greek, no figures."
+   },
+   {
+    "page": "p355",
+    "from": "0699A",
+    "to": "0700D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "699 / 700",
+    "found": "Read. Head of CAPUT XIV (700A) prints 'Quo ıusta' (j worn dotless); TEI 'rusta' patched to 'justa' (second printing p346 'Quo justa' clean). No notes, no Greek, no figures."
+   },
+   {
+    "page": "p356",
+    "from": "0701A",
+    "to": "0702D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "701 / 702",
+    "found": "Read for foot notes of every layer, keys, Greek, figures and paragraph breaks. Breaks are the TEI's (chapter openings). No notes, no Greek, no figures."
+   },
+   {
+    "page": "p357",
+    "from": "0703A",
+    "to": "0704D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "703 / 704",
+    "found": "Read for foot notes of every layer, keys, Greek, figures and paragraph breaks. Breaks are the TEI's (chapter openings). No notes, no Greek, no figures."
+   },
+   {
+    "page": "p358",
+    "from": "0705A",
+    "to": "0706D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "705 / 706",
+    "found": "Read for foot notes of every layer, keys, Greek, figures and paragraph breaks. Breaks are the TEI's (chapter openings). No notes, no Greek, no figures."
+   },
+   {
+    "page": "p359",
+    "from": "0707A",
+    "to": "0708D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "707 / 708",
+    "found": "Read for foot notes of every layer, keys, Greek, figures and paragraph breaks. Breaks are the TEI's (chapter openings). No notes, no Greek, no figures."
+   },
+   {
+    "page": "p360",
+    "from": "0709A",
+    "to": "0710D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "709 / 710",
+    "found": "Read for foot notes of every layer, keys, Greek, figures and paragraph breaks. Breaks are the TEI's (chapter openings). No notes, no Greek, no figures."
+   },
+   {
+    "page": "p361",
+    "from": "0711A",
+    "to": "0712C",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "711 / 712",
+    "found": "Read. Work ends at 712C 'erit unum unius signum' (right column); double rule; title block POSTERIORUM ANALYTICORUM ARISTOTELIS / LIBRI DUO, / AN. MANL. SEV. BOETIO INTERPRETE. / LIBER PRIMUS. and C4 (7773) begins at 711C below. Upper part of both columns (711A-712C) is ours. No notes, no Greek, no figures."
+   }
+  ]
+ }
+}
