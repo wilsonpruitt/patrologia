@@ -1,0 +1,360 @@
+{
+  "generated": "scripts/index-work.mjs",
+  "workIdno": 2782,
+  "textIdno": 7775,
+  "title": "Interpretatio Topicorum Aristotelis",
+  "authors": [
+    "Boetius"
+  ],
+  "authorsDisplay": [
+    "Boethius"
+  ],
+  "series": "pl",
+  "volume": 64,
+  "colFirst": "909d",
+  "colLast": "1008c",
+  "counts": {
+    "scripture": 0,
+    "fontes": 0,
+    "heads": 55,
+    "headnotes": 0,
+    "unparsed": 0
+  },
+  "scripture": [],
+  "fontes": [],
+  "heads": [
+    {
+      "la": "LIBER PRIMUS.",
+      "column": "909d",
+      "chunk": 0,
+      "en": "BOOK ONE."
+    },
+    {
+      "la": "CAPUT PRIMUM. Primi Topicorum libri Aristotelis, quid intendit, et quae ratiocinandi species.",
+      "column": "909d",
+      "chunk": 0,
+      "en": "CHAPTER ONE. What the first book of Aristotle's Topics intends, and the species of reasoning."
+    },
+    {
+      "la": "CAPUT II. Ad quot utilis dialectica disserendique disciplina.",
+      "column": "911b",
+      "chunk": 0,
+      "en": "CHAPTER II. To how many things dialectic and the discipline of discoursing are useful."
+    },
+    {
+      "la": "CAPUT III. Ex quibus et quot disceptatio dialectica constet.",
+      "column": "911d",
+      "chunk": 0,
+      "en": "CHAPTER III. From what things and how many dialectical disputation consists."
+    },
+    {
+      "la": "CAPUT IV. De termino, proprio, genere, et accidente.",
+      "column": "912c",
+      "chunk": 1,
+      "en": "CHAPTER IV. On term, property, genus, and accident."
+    },
+    {
+      "la": "CAPUT V. Quod caetera praedicata aliquid claudant eorum quae definitio continet.",
+      "column": "913d",
+      "chunk": 1,
+      "en": "CHAPTER V. That the other predicates enclose something of the things which the definition contains."
+    },
+    {
+      "la": "CAPUT VI. De eodem.",
+      "column": "914b",
+      "chunk": 1,
+      "en": "CHAPTER VI. On the same."
+    },
+    {
+      "la": "CAPUT VII. Omnem disputationem dialecticam esse ex termino, proprio, genere, aut accidente, et ubi illa reperiantur.",
+      "column": "915a",
+      "chunk": 2,
+      "en": "CHAPTER VII. That every dialectical disputation is from term, property, genus, or accident, and where those are found."
+    },
+    {
+      "la": "CAPUT VIII. De propositione dialectica.",
+      "column": "915d",
+      "chunk": 2,
+      "en": "CHAPTER VIII. On the dialectical proposition."
+    },
+    {
+      "la": "CAPUT IX. De problemate dialectico et positione dialectica.",
+      "column": "916c",
+      "chunk": 2,
+      "en": "CHAPTER IX. On the dialectical problem and the dialectical position."
+    },
+    {
+      "la": "CAPUT X. De speciebus disserendi, dialecticaeque disputationis.",
+      "column": "917c",
+      "chunk": 2,
+      "en": "CHAPTER X. On the species of discoursing, and of dialectical disputation."
+    },
+    {
+      "la": "CAPUT XI. De instrumentis quibus syllogismorum copiam nobis ad disserendum suppeditamus.",
+      "column": "917d",
+      "chunk": 3,
+      "en": "CHAPTER XI. On the instruments by which we supply ourselves with an abundance of syllogisms for discoursing."
+    },
+    {
+      "la": "CAPUT XII. De sumptione propositionum.",
+      "column": "918b",
+      "chunk": 3,
+      "en": "CHAPTER XII. On the taking of propositions."
+    },
+    {
+      "la": "CAPUT XIII. De multiplicis distinctione.",
+      "column": "919a",
+      "chunk": 4,
+      "en": "CHAPTER XIII. On the distinguishing of the manifold."
+    },
+    {
+      "la": "CAPUT XIV. De differentiarum inventione, similium consideratione, et utilitatibus instrumentorum.",
+      "column": "922a",
+      "chunk": 5,
+      "en": "CHAPTER XIV. On the finding of differences, the consideration of similar things, and the utilities of the instruments."
+    },
+    {
+      "la": "LIBER SECUNDUS.",
+      "column": "924b",
+      "chunk": 5,
+      "en": "BOOK TWO."
+    },
+    {
+      "la": "CAPUT PRIMUM. De problematis universalibus et in quibus praedicatis inesse et esse convertuntur.",
+      "column": "924b",
+      "chunk": 5,
+      "en": "CHAPTER ONE. On universal problems, and in which predicates to belong and to be are converted."
+    },
+    {
+      "la": "CAPUT II. Loci problematum quod quidquam insit vel non insit.",
+      "column": "924b",
+      "chunk": 6,
+      "en": "CHAPTER II. Places of problems, that anything belongs or does not belong."
+    },
+    {
+      "la": "CAPUT III. De eisdem terminandis problematis loci alii.",
+      "column": "929c",
+      "chunk": 7,
+      "en": "CHAPTER III. Other places for determining the same problems."
+    },
+    {
+      "la": "CAPUT IV. Ex similibus, appositione, magis, minus, simpliciter, et secundum quid loci.",
+      "column": "932b",
+      "chunk": 8,
+      "en": "CHAPTER IV. Places from similar things, from apposition, from more, from less, from simply, and from in a certain respect."
+    },
+    {
+      "la": "LIBER TERTIUS.",
+      "column": "934c",
+      "chunk": 8,
+      "en": "BOOK THREE."
+    },
+    {
+      "la": "CAPUT PRIMUM. De meliorum eligibiliorumque problematumque locis.",
+      "column": "934c",
+      "chunk": 9,
+      "en": "CHAPTER ONE. On the places of better and more choiceworthy problems."
+    },
+    {
+      "la": "CAPUT II. Alii pro eisdem problematis loci.",
+      "column": "935d",
+      "chunk": 10,
+      "en": "CHAPTER II. Other places for the same problems."
+    },
+    {
+      "la": "CAPUT III. Alii meliorum eligibiliorumque loci.",
+      "column": "937c",
+      "chunk": 11,
+      "en": "CHAPTER III. Other places of better and more choiceworthy things."
+    },
+    {
+      "la": "CAPUT IV. De eligendis et fugiendis documenta, loci communes.",
+      "column": "938d",
+      "chunk": 12,
+      "en": "CHAPTER IV. Teachings on things to be chosen and to be avoided: common places."
+    },
+    {
+      "la": "LIBER QUARTUS.",
+      "column": "942a",
+      "chunk": 12,
+      "en": "BOOK FOUR."
+    },
+    {
+      "la": "CAPUT PRIMUM. De quo discutiendum, et problematum generis loci decem.",
+      "column": "942a",
+      "chunk": 13,
+      "en": "CHAPTER ONE. On what is to be discussed, and ten places of problems of genus."
+    },
+    {
+      "la": "CAPUT II. De genere loci alii.",
+      "column": "943b",
+      "chunk": 14,
+      "en": "CHAPTER II. Other places on genus."
+    },
+    {
+      "la": "CAPUT III. De genere loci alii.",
+      "column": "945c",
+      "chunk": 15,
+      "en": "CHAPTER III. Other places on genus."
+    },
+    {
+      "la": "CAPUT IV. De genere loci alii.",
+      "column": "947a",
+      "chunk": 16,
+      "en": "CHAPTER IV. Other places on genus."
+    },
+    {
+      "la": "CAPUT V. De re eadem loci alii.",
+      "column": "949b",
+      "chunk": 17,
+      "en": "CHAPTER V. Other places on the same matter."
+    },
+    {
+      "la": "CAPUT VI. De genere loci alii.",
+      "column": "951c",
+      "chunk": 18,
+      "en": "CHAPTER VI. Other places on genus."
+    },
+    {
+      "la": "LIBER QUINTUS.",
+      "column": "954b",
+      "chunk": 18,
+      "en": "BOOK FIVE."
+    },
+    {
+      "la": "CAPUT PRIMUM. De modis proprii.",
+      "column": "954b",
+      "chunk": 19,
+      "en": "CHAPTER ONE. On the modes of property."
+    },
+    {
+      "la": "CAPUT II. De locis proprii.",
+      "column": "955a",
+      "chunk": 20,
+      "en": "CHAPTER II. On the places of property."
+    },
+    {
+      "la": "CAPUT III. De proprio loci alii.",
+      "column": "959b",
+      "chunk": 21,
+      "en": "CHAPTER III. Other places on property."
+    },
+    {
+      "la": "CAPUT IV. De proprio loci alii.",
+      "column": "963b",
+      "chunk": 23,
+      "en": "CHAPTER IV. Other places on property."
+    },
+    {
+      "la": "CAPUT V. De proprio loci alii.",
+      "column": "967a",
+      "chunk": 24,
+      "en": "CHAPTER V. Other places on property."
+    },
+    {
+      "la": "LIBER SEXTUS.",
+      "column": "970b",
+      "chunk": 24,
+      "en": "BOOK SIX."
+    },
+    {
+      "la": "CAPUT PRIMUM De locis definitionis.",
+      "column": "970b",
+      "chunk": 25,
+      "en": "CHAPTER ONE. On the places of definition."
+    },
+    {
+      "la": "CAPUT II. De definitione loci alii.",
+      "column": "970c",
+      "chunk": 26,
+      "en": "CHAPTER II. Other places on definition."
+    },
+    {
+      "la": "CAPUT III. De definitione loci alii.",
+      "column": "972d",
+      "chunk": 27,
+      "en": "CHAPTER III. Other places on definition."
+    },
+    {
+      "la": "CAPUT IV. De definitione loci alii.",
+      "column": "980a",
+      "chunk": 28,
+      "en": "CHAPTER IV. Other places on definition."
+    },
+    {
+      "la": "CAPUT V. De definitione loci alii.",
+      "column": "982d",
+      "chunk": 29,
+      "en": "CHAPTER V. Other places on definition."
+    },
+    {
+      "la": "CAPUT VI. De definitione loci alii.",
+      "column": "985b",
+      "chunk": 30,
+      "en": "CHAPTER VI. Other places on definition."
+    },
+    {
+      "la": "LIBER SEPTIMUS.",
+      "column": "988c",
+      "chunk": 31,
+      "en": "BOOK SEVEN."
+    },
+    {
+      "la": "CAPUT PRIMUM. De eodem et diverso loci.",
+      "column": "988c",
+      "chunk": 31,
+      "en": "CHAPTER ONE. Places on the same and the diverse."
+    },
+    {
+      "la": "CAPUT II. De eadem definitione loci alii.",
+      "column": "990a",
+      "chunk": 32,
+      "en": "CHAPTER II. Other places on the same definition."
+    },
+    {
+      "la": "CAPUT III. De constructione et destructione praedicatorum loci.",
+      "column": "992a",
+      "chunk": 33,
+      "en": "CHAPTER III. Places on the construction and destruction of predicates."
+    },
+    {
+      "la": "LIBER OCTAVUS.",
+      "column": "994b",
+      "chunk": 33,
+      "en": "BOOK EIGHT."
+    },
+    {
+      "la": "CAPUT PRIMUM. Loci ad instruendum interrogantem.",
+      "column": "994b",
+      "chunk": 34,
+      "en": "CHAPTER ONE. Places for instructing the questioner."
+    },
+    {
+      "la": "CAPUT II. Pro instructione respondentis loci alii.",
+      "column": "996b",
+      "chunk": 35,
+      "en": "CHAPTER II. Other places for the instruction of the answerer."
+    },
+    {
+      "la": "CAPUT III. Loci pro respondente.",
+      "column": "999c",
+      "chunk": 36,
+      "en": "CHAPTER III. Places for the answerer."
+    },
+    {
+      "la": "CAPUT IV. Loci communes pro interrogante et respondente.",
+      "column": "1002c",
+      "chunk": 37,
+      "en": "CHAPTER IV. Common places for the questioner and the answerer."
+    },
+    {
+      "la": "CAPUT V. Pro opponente et respondente loci communes.",
+      "column": "1005a",
+      "chunk": 38,
+      "en": "CHAPTER V. Common places for the opponent and the answerer."
+    }
+  ],
+  "headnotes": [],
+  "unparsed": [],
+  "proseNotes": []
+}

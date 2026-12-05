@@ -1744,3 +1744,13 @@ incommensurabile* carried; *minus probabilia, minus credibilibus* "less probable
 names a printed negative as the faulty word, and the English carries that negative.
 
 **Work complete.** All 39 chunks translated; `node scripts/verify-english.mjs 7775` → verify OK (39 chunks).
+
+## Orchestrator, blind read 2026-12-04 (Opus, all 39 chunks, findings written before cruces opened)
+8 sites, 5 of them ours; 2 fully new (933A, 975A).
+- 933A (0008 p2 s14) NEW, OURS: *in posterioribus tribus dictis locis* looks back to the three places just stated; "stated later" pointed forward. Now "in the latter three places stated".
+- 975A (0027 p1 s33) NEW, OURS: subject and predicate swapped. The argument needs "bipartitely" to mean "into two" (and two is even). Now "to be cut bipartitely signifies to be cut into two".
+- 978A (0027 p1 s87), OURS at a logged site: our added semicolon made the aquatic animal on dry land "also terrestrial". The plate has a comma. Re-attached: "and likewise also the terrestrial, even if it is in the moist, is likewise terrestrial, but will not be aquatic".
+- 949C (0017 p1 s4), OURS at a logged site: as rendered, continence was "not perturbed at all", against the same sentence's *qui perturbatur, sed non ducitur*. The *sed* clause attaches to the brave/gentle pair: "but [that is] to be perturbed … not at all". No marker.
+- 996D (0035 p1 s8), OURS at a logged site: "doubting that … are not similar" flips in English (doubt that not = hold that are). Now "others in their doubt maintaining that things which are similar are not similar". Every printed *non* is still carried.
+- 913D (0001 p1 s23, crux 6), Migne's: [cj:] added (read *non solo*). The orchestrator read the second printing (w2 p452, 913D: *solo vero sedente*, clean); crux 6 records our p462 clean.
+- 936A–B (crux 11) and 978B (crux 13): low confidence; left as logged, no marker.
