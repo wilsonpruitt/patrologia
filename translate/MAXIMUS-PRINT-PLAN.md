@@ -139,7 +139,7 @@ This also governs whether the cover may say "complete" (§5).
 - **The site:** migne.app's page stays what Migne prints (79, Greek beside English). Whether the other ≈160 also go on the
   site as English with no Greek is a separate call, after the translation exists.
 - Burn: ≈12–16K Greek words new ≈ 4–6M tokens at the measured Maximus rate, plus the collation of our 79 if 4a = yes.
-  Needs Wilson's "which model, and go".
+  ✅ **Wilson 2026-12-05: "Opus go for the translation."** Run: `translate/maximus-qd-declerck/RUN.md`.
 
 ## 5. The claim
 
@@ -170,7 +170,7 @@ only after its own check (`MAXIMUS-ENGLISH-STATUS.md` grades that row "medium").
 
 ## 7. Decisions owed by Wilson (each answerable in a word)
 
-1. English only in print, Greek on the site? (recommended: yes)
+1. ✅ English only in print, pointing to migne.app (Wilson 2026-12-05). Declerck's Greek is never printed or transcribed ("a bridge too far"); translating from it is "open and fair use".
 2. Four volumes as in §3, or two? (recommended: four)
 3. Documents volume C in or out? (recommended: in, as an appendix to IV)
 4. ✅ Rights: option 2 (ruled 2026-12-05, §4). New call it opens: **4a.** in print, is the whole *Quaestiones et dubia* set from Declerck's text and order, with our 79 revised against it (recommended), or Migne's 79 as they stand plus the other ≈160 from Declerck?
