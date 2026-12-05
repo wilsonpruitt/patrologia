@@ -1,0 +1,451 @@
+{
+ "_note": "Stint-scoped plate-read record, C9a (stint 1 of ~11) for 7777, 2026-12-04. MERGE INTO data/plate-reads.json under works.7777. Corners read FIRST on every page, p39-p82 = cols 71-158, all (col+7)/2. Pages 39-41 and 77A-77B of p42 collated WORD BY WORD against src/latin/7777 chunks 0000-0001; every other page read at the plate for corners, paragraph breaks, foot notes of every layer (checked zero on all 44 pages), Greek and figures, NOT collated word by word. Book prologues print full-width at the page foot below the LIBER heads on p46 (85/86), p52 (97/98), p61 (115/116), p70 (133/134).",
+ "7777": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 7)/2, corners read on every page p39-p82",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf, a DIFFERENT PRINTING (different setting); PDF page = (column + 9)/2, calibrated at p40 = 71/72, p56 = 103/104, p59 = 109/110, p78 = 147/148, p84 = 159/160; consulted at w2 p41-43, 56, 59, 78",
+  "reads": [
+   {
+    "page": "p39",
+    "from": "0071A",
+    "to": "0072D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "71 / 72",
+    "found": "71A-72D collated word by word against chunk 0000: agrees. No notes."
+   },
+   {
+    "page": "p40",
+    "from": "0073A",
+    "to": "0074D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "73 / 74",
+    "found": "73A-74D collated word by word: agrees. 73D 1-bit 'Ili' = broken H (w2 p41 'Hi'). 73D 'indubitanter habere partes' as TEI; w2 p41 adds 'duas' (printing difference, no patch). No notes."
+   },
+   {
+    "page": "p41",
+    "from": "0075A",
+    "to": "0076D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "75 / 76",
+    "found": "75A-76D collated word by word: agrees. 76D 'perscripsit' as TEI; w2 p42 'prescripsit' (printing difference). No notes."
+   },
+   {
+    "page": "p42",
+    "from": "0077A",
+    "to": "0078D",
+    "depth": "full (77A-77B), read (77C-78D)",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "77 / 78",
+    "found": "77A-77B collated word by word (end of 0000, lemma 0001): agrees, except 77A lemma 'quae est' carries a stray point on the plate and nothing on w2 p43, TEI has a comma (no patch, crux). 77D Greek ἀναγκαῖον read at 600 dpi, agrees (w2 p43 same). 77C-78D read for notes, paragraphs and Greek only. No notes."
+   },
+   {
+    "page": "p43",
+    "from": "0079A",
+    "to": "0080D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "79 / 80",
+    "found": "Read for corners, paragraph breaks, notes of every layer, Greek and figures. Indents agree with TEI <p>. No notes."
+   },
+   {
+    "page": "p44",
+    "from": "0081A",
+    "to": "0082D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "81 / 82",
+    "found": "Read for corners, paragraph breaks, notes of every layer, Greek and figures. Indents agree with TEI <p>. No notes."
+   },
+   {
+    "page": "p45",
+    "from": "0083A",
+    "to": "0084D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "83 / 84",
+    "found": "Read for corners, paragraph breaks, notes of every layer, Greek and figures. Indents agree with TEI <p>. No notes."
+   },
+   {
+    "page": "p46",
+    "from": "0085A",
+    "to": "0086D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "85 / 86",
+    "found": "86C Greek λογικῶς vel ἐνδόξως, λογικῶς, λογικώτερον read at 600 dpi, agrees ('vei' = broken sort). Book II head with prologue below at page foot. No notes."
+   },
+   {
+    "page": "p47",
+    "from": "0087A",
+    "to": "0088D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "87 / 88",
+    "found": "Read for corners, paragraph breaks, notes of every layer, Greek and figures. Indents agree with TEI <p>. No notes."
+   },
+   {
+    "page": "p48",
+    "from": "0089A",
+    "to": "0090D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "89 / 90",
+    "found": "Read for corners, paragraph breaks, notes of every layer, Greek and figures. Indents agree with TEI <p>. No notes."
+   },
+   {
+    "page": "p49",
+    "from": "0091A",
+    "to": "0092D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "91 / 92",
+    "found": "Read for corners, paragraph breaks, notes of every layer, Greek and figures. Indents agree with TEI <p>. No notes."
+   },
+   {
+    "page": "p50",
+    "from": "0093A",
+    "to": "0094D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "93 / 94",
+    "found": "Read for corners, paragraph breaks, notes of every layer, Greek and figures. Indents agree with TEI <p>. No notes."
+   },
+   {
+    "page": "p51",
+    "from": "0095A",
+    "to": "0096D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "95 / 96",
+    "found": "Read for corners, paragraph breaks, notes of every layer, Greek and figures. Indents agree with TEI <p>. No notes."
+   },
+   {
+    "page": "p52",
+    "from": "0097A",
+    "to": "0098D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "97 / 98",
+    "found": "Read for corners, paragraph breaks, notes of every layer, Greek and figures. Indents agree with TEI <p>. No notes."
+   },
+   {
+    "page": "p53",
+    "from": "0099A",
+    "to": "0100D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "99 / 100",
+    "found": "Read for corners, paragraph breaks, notes of every layer, Greek and figures. Indents agree with TEI <p>. No notes."
+   },
+   {
+    "page": "p54",
+    "from": "0101A",
+    "to": "0102D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "101 / 102",
+    "found": "Read for corners, paragraph breaks, notes of every layer, Greek and figures. Indents agree with TEI <p>. No notes."
+   },
+   {
+    "page": "p55",
+    "from": "0103A",
+    "to": "0104D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "103 / 104",
+    "found": "Figure f01 (Porphyry's tree) at 103B/103C, traced. Paragraphs, notes, Greek read. No notes."
+   },
+   {
+    "page": "p56",
+    "from": "0105A",
+    "to": "0106D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "105 / 106",
+    "found": "Read for corners, paragraph breaks, notes of every layer, Greek and figures. Indents agree with TEI <p>. No notes."
+   },
+   {
+    "page": "p57",
+    "from": "0107A",
+    "to": "0108D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "107 / 108",
+    "found": "Read for corners, paragraph breaks, notes of every layer, Greek and figures. Indents agree with TEI <p>. No notes."
+   },
+   {
+    "page": "p58",
+    "from": "0109A",
+    "to": "0110D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "109 / 110",
+    "found": "Read for corners, paragraph breaks, notes of every layer, Greek and figures. Indents agree with TEI <p>. No notes."
+   },
+   {
+    "page": "p59",
+    "from": "0111A",
+    "to": "0112D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "111 / 112",
+    "found": "109A Greek ὄν heavily inked; agrees with TEI (w2 p59 clean). No notes."
+   },
+   {
+    "page": "p60",
+    "from": "0113A",
+    "to": "0114D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "113 / 114",
+    "found": "Read for corners, paragraph breaks, notes of every layer, Greek and figures. Indents agree with TEI <p>. No notes."
+   },
+   {
+    "page": "p61",
+    "from": "0115A",
+    "to": "0116D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "115 / 116",
+    "found": "Read for corners, paragraph breaks, notes of every layer, Greek and figures. Indents agree with TEI <p>. No notes."
+   },
+   {
+    "page": "p62",
+    "from": "0117A",
+    "to": "0118D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "117 / 118",
+    "found": "Read for corners, paragraph breaks, notes of every layer, Greek and figures. Indents agree with TEI <p>. No notes."
+   },
+   {
+    "page": "p63",
+    "from": "0119A",
+    "to": "0120D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "119 / 120",
+    "found": "Read for corners, paragraph breaks, notes of every layer, Greek and figures. Indents agree with TEI <p>. No notes."
+   },
+   {
+    "page": "p64",
+    "from": "0121A",
+    "to": "0122D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "121 / 122",
+    "found": "Read for corners, paragraph breaks, notes of every layer, Greek and figures. Indents agree with TEI <p>. No notes."
+   },
+   {
+    "page": "p65",
+    "from": "0123A",
+    "to": "0124D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "123 / 124",
+    "found": "Read for corners, paragraph breaks, notes of every layer, Greek and figures. Indents agree with TEI <p>. No notes."
+   },
+   {
+    "page": "p66",
+    "from": "0125A",
+    "to": "0126D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "125 / 126",
+    "found": "Read for corners, paragraph breaks, notes of every layer, Greek and figures. Indents agree with TEI <p>. No notes."
+   },
+   {
+    "page": "p67",
+    "from": "0127A",
+    "to": "0128D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "127 / 128",
+    "found": "Read for corners, paragraph breaks, notes of every layer, Greek and figures. Indents agree with TEI <p>. No notes."
+   },
+   {
+    "page": "p68",
+    "from": "0129A",
+    "to": "0130D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "129 / 130",
+    "found": "Read for corners, paragraph breaks, notes of every layer, Greek and figures. Indents agree with TEI <p>. No notes."
+   },
+   {
+    "page": "p69",
+    "from": "0131A",
+    "to": "0132D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "131 / 132",
+    "found": "Read for corners, paragraph breaks, notes of every layer, Greek and figures. Indents agree with TEI <p>. No notes."
+   },
+   {
+    "page": "p70",
+    "from": "0133A",
+    "to": "0134D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "133 / 134",
+    "found": "Read for corners, paragraph breaks, notes of every layer, Greek and figures. Indents agree with TEI <p>. No notes."
+   },
+   {
+    "page": "p71",
+    "from": "0135A",
+    "to": "0136D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "135 / 136",
+    "found": "Read for corners, paragraph breaks, notes of every layer, Greek and figures. Indents agree with TEI <p>. No notes."
+   },
+   {
+    "page": "p72",
+    "from": "0137A",
+    "to": "0138D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "137 / 138",
+    "found": "Read for corners, paragraph breaks, notes of every layer, Greek and figures. Indents agree with TEI <p>. No notes."
+   },
+   {
+    "page": "p73",
+    "from": "0139A",
+    "to": "0140D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "139 / 140",
+    "found": "Read for corners, paragraph breaks, notes of every layer, Greek and figures. Indents agree with TEI <p>. No notes."
+   },
+   {
+    "page": "p74",
+    "from": "0141A",
+    "to": "0142D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "141 / 142",
+    "found": "Read for corners, paragraph breaks, notes of every layer, Greek and figures. Indents agree with TEI <p>. No notes."
+   },
+   {
+    "page": "p75",
+    "from": "0143A",
+    "to": "0144D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "143 / 144",
+    "found": "Read for corners, paragraph breaks, notes of every layer, Greek and figures. Indents agree with TEI <p>. No notes."
+   },
+   {
+    "page": "p76",
+    "from": "0145A",
+    "to": "0146D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "145 / 146",
+    "found": "Read for corners, paragraph breaks, notes of every layer, Greek and figures. Indents agree with TEI <p>. No notes."
+   },
+   {
+    "page": "p77",
+    "from": "0147A",
+    "to": "0148D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "147 / 148",
+    "found": "Figure f02 (five fans of letters) at 148B, traced; w2 p78 lacks top letters a-e. No notes."
+   },
+   {
+    "page": "p78",
+    "from": "0149A",
+    "to": "0150D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "149 / 150",
+    "found": "Read for corners, paragraph breaks, notes of every layer, Greek and figures. Indents agree with TEI <p>. No notes."
+   },
+   {
+    "page": "p79",
+    "from": "0151A",
+    "to": "0152D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "151 / 152",
+    "found": "Read for corners, paragraph breaks, notes of every layer, Greek and figures. Indents agree with TEI <p>. No notes."
+   },
+   {
+    "page": "p80",
+    "from": "0153A",
+    "to": "0154D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "153 / 154",
+    "found": "Read for corners, paragraph breaks, notes of every layer, Greek and figures. Indents agree with TEI <p>. No notes."
+   },
+   {
+    "page": "p81",
+    "from": "0155A",
+    "to": "0156D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "155 / 156",
+    "found": "Read for corners, paragraph breaks, notes of every layer, Greek and figures. Indents agree with TEI <p>. No notes."
+   },
+   {
+    "page": "p82",
+    "from": "0157A",
+    "to": "0158D",
+    "depth": "read",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "157 / 158",
+    "found": "Read for corners, paragraph breaks, notes of every layer, Greek and figures. Indents agree with TEI <p>. No notes."
+   }
+  ]
+ }
+}
