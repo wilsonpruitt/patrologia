@@ -1,0 +1,51 @@
+{
+ "_note": "Stint-scoped plate-read record, C8b (stint 2) for 7774, 2026-12-04. MERGE INTO data/plate-reads.json under works.7774. Corners read FIRST on every page. Pages 328 (from 645B), 329, 330, 331 (to 651C) collated WORD BY WORD against chunks 0003-0005 (depth 'full'); second printing pp. 320-323 calibrated at the corners and consulted at the marker and printing-difference sites. RESULT: TEI agrees with our scan word for word except two pending patches (646D 'inani matum' line-break join; 648D 'in que' -> second printing 'in quo'); no foot notes, no Greek, no figures; paragraph breaks as in the TEI. 6 [cj:] fired, 0 [sic:]/[var:]/[d:]/[ed:].",
+ "7774": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 11)/2, corners read on p328 = 645/646, p329 = 647/648, p330 = 649/650, p331 = 651/652",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing). Page = (column - 5)/2 here, calibrated at the corners: p320 = (645)/646 (left corner clipped), p321 = 647/648, p322 = (649)/650 (left margin clipped), p323 = 651/652. Consulted at 645C-646D, 648D, 649A-D, 650C.",
+  "reads": [
+   {
+    "page": "p328",
+    "from": "0645B",
+    "to": "0646D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "645 / 646",
+    "found": "CAPUT VI begins 645B (left col). Collated word by word against chunk 0003 to the foot of 646D: agrees, except 646D 'inani | matum' (line-break division, no hyphen; second printing p320 'inani-|matum'): pending TEI patch, English 'inanimate'. Printed as in TEI: 645D 'neque quando ambo de nullo s dicuntur, non erit syllogismus' ([cj:]); 645D 'homo, equus inanimatum, medium, inanimatum'; 646D 'Neque si uterque ... nullo modo erit syllogismus' (both printings; [cj:]). No foot notes, no Greek, no figures; no paragraph break the TEI lacks. Second printing differences, first construes: 646A 'necesse et fieri', 646D 'p omnis r'."
+   },
+   {
+    "page": "p329",
+    "from": "0647A",
+    "to": "0648D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "647 / 648",
+    "found": "End of cap. VI, capp. VII, VIII, IX (heads as TEI). Collated word by word against chunks 0003-0004: agrees, except 648D 'in que autem c homo' (first printing and TEI; second printing p321 'in quo'): pending TEI patch (E11), English 'that in which'. No foot notes, no Greek, no figures. Second printing difference, first construes: 648D 'tale esset b'."
+   },
+   {
+    "page": "p330",
+    "from": "0649A",
+    "to": "0650D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "649 / 650",
+    "found": "Capp. IX end, X, XI (heads as TEI). Collated word by word against chunks 0004-0005: agrees. Printed as in TEI, both printings (w2 p322): 649A 'b autem omni a inerat' (letters by the argument, unmarked); 649B 'Rursum non ergo neque b ipsi c' ([cj:]); 649C 'neque c nulli b inerit' ([cj:]); 649D 'non inerit ergo nec homo nulli albo' ([cj:]); 650C 'privativa propositione necessaria, nec conclusio erit necessaria' ([cj:]). Foot: signature 'PATROL. LXIV.' (left) and '21' (right): not notes. No Greek, no figures. Second printing difference, first construes: 650C 'non necessario'."
+   },
+   {
+    "page": "p331",
+    "from": "0651A",
+    "to": "0651C",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "651 / 652",
+    "found": "Left column 651A-C collated word by word against chunk 0005 to its end ('sufficienter pene dictum est'): agrees. CAPUT XII ('De contingenti non necessario') follows at 651C/D: chunk 0006, next stint; col 652 not collated this stint. No foot notes in col 651, no Greek, no figures."
+   }
+  ]
+ }
+}

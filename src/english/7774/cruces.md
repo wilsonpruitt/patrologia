@@ -222,3 +222,83 @@ Second printing (`raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf`): **the page
 
 Every *non / nec / neque / nullus / nihil* carried. The thirteen `[cj:]` above are all of the doubled-negative class (plus the *sive*
 site), and each flips only in the English reading; none emends the Latin.
+
+## Stint 2 (chunks 0003–0005)
+
+**C8b, Opus, 2026-12-04.** Translated chunks **0003–0005** (cols 645B–651C, 2,971 Latin words, Lib. I capp. VI–XI), collated word
+by word at the plate on pp. 328 (from 645B), 329, 330 and 331 (to 651C), corners first on every page. Second printing calibrated at
+the corners: **w2 p320 = 645/646, p321 = 647/648, p322 = 649/650, p323 = 651/652** ((column − 5)/2 still holds here); its left margin
+is clipped on p320 and p322. No foot notes, no Greek, no figures in these columns; paragraph breaks as in the TEI. Plate reads:
+`data/briefs/7774-PLATE-READS-b.json`. Two pending TEI patches: `data/briefs/7774-PENDING-TEI-PATCHES.md`.
+
+**Apparatus fired in 0003–0005: 0 `[sic:]` · 0 `[var:]` · 0 `[d:]` · 6 `[cj:]` · 0 `[ed:]` · 0 `[nt:]`.**
+
+### Pending TEI patches (the English follows the construing reading; no marker)
+
+16. **0003 ⟦p1⟧ ⟦s40⟧ (646D) *inani matum*:** a line-break division. The first printing (p328) sets `inani` at the line end with no
+    hyphen; the second printing (p320) sets `inani-|matum`. One word, joined per the line-break ruling: "inanimate". Pending patch.
+17. **0004 ⟦p3⟧ ⟦s5⟧ (648D) *in que autem c homo*:** the first printing (p329) and the TEI print *in que*, which does not construe. The
+    second printing (p321) prints *in quo*, the formula of 650C *in quo b animal* and 651A *in quo autem c animal*. E11: rendered "and
+    that in which *c*, man". Pending patch toward the second printing.
+
+### `[cj:]` sites (all printed so in BOTH printings unless said)
+
+18. **0003 ⟦p1⟧ ⟦s13⟧ (645D) *neque quando ambo de nullo s dicuntur, non erit syllogismus*:** *neque … non*, the §1 doubled negative.
+    Literal + `[cj:]` (read *erit syllogismus*). The second printing was not opened at this line.
+19. **0003 ⟦p1⟧ ⟦s39⟧ (646D) *Neque si uterque … nullo modo erit syllogismus*:** *Neque … nullo modo*. Literal "Nor if …, will there in
+    no manner be a syllogism" + `[cj: *Neque si*; read *Et si*, …]`, as 0001 ⟦s33⟧ / 0002 ⟦s4⟧. Both printings (p328, p320).
+20. **0005 ⟦p1⟧ ⟦s6⟧ (649B) *Rursum non ergo neque b ipsi c*:** *non … neque*. Rendered "Again, then, not neither *b* to *c*" +
+    `[cj: *non ergo neque*; read *ergo neque*, …]`. The sense: by conversion *b* is possible to no *c*. Both printings (w2 p322 clipped
+    at the left, *Rursum non ergo* | *…psi c* legible).
+21. **0005 ⟦p1⟧ ⟦s9⟧ (649C) *neque c nulli b inerit ex necessitate*:** the conversion formula (§1). `[cj:]` read *c nulli b inerit*.
+22. **0005 ⟦p1⟧ ⟦s11⟧ (649D) *non inerit ergo nec homo nulli albo*:** three negatives for "man too will be in no white". Rendered
+    "then man too will not be in no white" + `[cj: *non inerit ergo nec homo nulli*; read *inerit ergo et homo nulli*, …]`. Both
+    printings.
+23. **0005 ⟦p2⟧ ⟦s11⟧ (650C) *Ostensum est enim in prima figura quoniam privativa propositione necessaria, nec conclusio erit
+    necessaria*:** printed so in both printings (p330; w2 p322). As printed it contradicts this very chapter: 650B ⟦s2⟧ says that when the
+    privative is necessary the conclusion IS necessary. It also contradicts the first-figure result it cites, restated at 649C ⟦s8⟧ *cum
+    non est necessaria quae ad majorem est privativa, nec conclusio erit necessaria*. The argument here (privative not necessary, by
+    ⟦s9⟧) needs *non necessaria*. Pattern 18 with the author's own control: `[cj: *privativa propositione necessaria*; read *privativa
+    propositione non necessaria*, …]`. This is a dropped *non*, not a doubled negative.
+
+### Renderings and observations (no marker)
+
+24. **0003 ⟦s2⟧ (645B) *Medium autem in hac dico, quo ambo praedicamus*:** "that of which we predicate both". *quo* stands for *de quo*:
+    the third figure's middle is the subject of both (⟦s5⟧ *p et r inerunt omni s*).
+25. **0003 ⟦s4⟧ (645B) *Perfectus igitur non fit syllogismus, nec in hac figura*:** "does not come to be, not in this figure either".
+    Both negatives carried, and the English does not flip. Likewise 0003 ⟦s43⟧ *non erit, neque privativum, neque affirmativum* and 0005
+    ⟦s35⟧ *non erit conclusio neque necessaria, neque inesse*: the *neque … neque* is set in apposition ("there will not be a
+    conclusion, neither necessary nor of being in"), which keeps every negative and reads right. No `[cj:]`.
+26. **0003 ⟦s14⟧ (645D) *homo, equus inanimatum, medium, inanimatum*:** printed so, with no comma after *equus* (p328). Rendered as
+    printed, as stint 1's crux 11.
+27. **0003 ⟦s8⟧, ⟦s20⟧; 0004 ⟦s6⟧–⟦s9⟧ *expositio; exponere; expositum*:** "setting out; to set out; what was set out" (7772 glossary).
+    0004 ⟦s6⟧ (648B) *necesse est exponentes, cui alicui utrumque non inest, de hoc facere syllogismum* is rendered "it is necessary that
+    those who set out that some one in which each is not in make the syllogism about this". **New to §0:** *expositio* "setting out".
+28. **0003 ⟦s22⟧ (646B) *sine deductione*:** "without deduction" (§0 *deductio*).
+29. **0004 ⟦p1⟧ ⟦s10⟧ (647C) *Similiter autem in aliis*:** the TEI sets no sentence stamp after the anchor, so it stays inside ⟦s10⟧.
+30. **0004 ⟦p3⟧ ⟦s8⟧ (649A) *nam c sub b est, b autem omni a inerat ex necessitate*:** printed so in both printings (p330; w2 p322).
+    The proof needs "*a* was in every *b*" (the premise of the same sentence, *a quidem omni b insit ex necessitate*). Rendered that way:
+    the letters do not decline, and *b … omni* can stand as a fronted dative (§1, letter roles by the argument, unmarked).
+31. **0005 *contingere* in the mixed-necessary chapters (capp. X–XI).** §0's rendering is kept: "to be possible". With a dative and no
+    infinitive, the necessary privative premise reads *a b quidem nulli contingat* (649B ⟦s3⟧) "let *a* be possible to no *b*", and
+    likewise ⟦s3⟧–⟦s5⟧ "possible to no …". "Possible to none" is the Latin's own sense of the necessary negative. With an infinitive
+    (⟦s15⟧ *nulli contingat inesse*) it is "let it be possible for *a* to be in no *b*". **Split (logged, per §0):** 651B ⟦s27⟧ *si enim a
+    nulli c ex necessitate contingit* "if *a* happens to no *c* of necessity". "Is of necessity possible to none" would be self-defeating
+    English. 651B ⟦s30⟧ *vigilatio autem contingit nulli* is elliptical after *inesse* in the same sentence, so it reads "it is possible
+    for waking to be in none" (the contingent premise). 651A ⟦s24⟧ *a autem omni c contingit* "*a* is possible to every *c*".
+32. **0005 ⟦s11⟧ (649C) *Et his existentibus, necessarium ut sit a animal*:** "And these being so, it is necessary: as let *a* be
+    animal …", kept as Boethius's compressed transition.
+33. **0005 ⟦p2⟧ ⟦s6⟧ (650B) *convertitur enim c alicui a*:** "for it is converted, *c* to some *a*".
+34. **0005 ⟦p2⟧ ⟦s7⟧ (650C) *neque a alicui b inerit ex necessitate*:** a single negative ("nor will *a* be in some *b* of necessity").
+35. **0005 ⟦p2⟧ ⟦s24⟧ (651A) *et a non necessario b*:** elliptical, "and *a* not necessarily to *b*".
+36. **0005 ⟦p2⟧ ⟦s34⟧ (651C) *inexistentem*:** "in-existing", the adjective of *inesse*.
+37. **0005 ⟦p1⟧ ⟦s15⟧ (650A) *quae sunt, c non inerit b*:** the plate's comma after *sunt* is not followed ("of those which are *c*").
+38. **Printing differences, first printing construes, nothing changes:** 646A second printing *necesse et fieri* (first *necesse est*);
+    646D *p omnis r* (*omni*); 648D *tale esset b* (*esse*); 650C *privativa et non necessario* (*necessaria*).
+
+### Polarity read (0003–0005)
+
+Every *non / nec / neque / nullus / nihil* is carried. Six `[cj:]`. Five are of the doubled-negative class (§1); each flips only in the
+English reading and none emends the Latin. The sixth (650C) is a missing *non*, argued from two statements of the same rule in the
+author's own text. No sense was flipped silently. The single-negative *neque* clauses (650C ⟦s7⟧) and the apposed *non … neque …
+neque* (⟦s4⟧, ⟦s43⟧ of 0003; ⟦s35⟧ of 0005) keep every negative without a marker.
