@@ -1,0 +1,71 @@
+{
+ "_note": "Stint-scoped plate-read record, C10 stint 4 for 7775, 2026-12-04. MERGE INTO data/plate-reads.json under works.7775 (stints 1-3 wrote -a, -b, -c). Corners read FIRST on every page. Cols 932C-942A collated word by word against chunks 0008-0012 (depth 'full'). Second printing calibrated at the corners (w2 p459 = 931/932, p460 = 933/934, p461 = 935/936, p462 = 937/938, p463 = 939/940, p464 = 941/942, left corner clipped) and consulted at 933A, 934B, 934C, 934D, 936C, 939C, 940C-D, 941A. RESULT: 3 [cj:] fired (934B significare/sacrificare, 936C adjectionibus/abjectionibus, 939C injuste/juste), each on both printings; no TEI fault; one punctuation press variant (933A semicolon/comma), no patch; foot notes checked zero on all six pages; no Greek; no figures.",
+ "7775": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 11)/2 here (p471 = 931/932, p472 = 933/934, p473 = 935/936, p474 = 937/938, p475 = 939/940, p476 = 941/942, corners read)",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing): p459 = 931/932, p460 = 933/934, p461 = 935/936, p462 = 937/938, p463 = 939/940, p464 = 941/942 (corners read; p464 left corner clipped); consulted at 933A, 934B, 934C, 934D, 936C, 939C, 940C-D, 941A",
+  "reads": [
+   {
+    "page": "p471",
+    "from": "0932C",
+    "to": "0932D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "931 / 932",
+    "found": "Right column from CAPUT IV (Ex similibus ...) to the foot collated word by word against chunk 0008 (932C-932D): TEI agrees with the plate. 933A-line 'neque quod minus; aut' prints a semicolon (600 dpi) where TEI and w2 p459 have a comma: press variant, no patch. C beside the chapter subtitle, D beside 'quod in uno quod scire est cogitare'. notes none."
+   },
+   {
+    "page": "p472",
+    "from": "0933A",
+    "to": "0934D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "933 / 934",
+    "found": "Collated word by word against chunks 0008 (933A-934C) and 0009 (933C-934D); LIBER TERTIUS under a full-width rule, Lib. III cap. I in the left column at 933C. 934B 'patrem significare' (clean; w2 p460 the same) against 934B-C 'patrem sacrificare' -> [cj:] fired (0008 p2 s32). 934D last line damaged ('quidem justos esse propter se eligimus, et si nihil'): read on w2 p460, agrees with the TEI. TEI agrees with the plate throughout. notes none."
+   },
+   {
+    "page": "p473",
+    "from": "0935A",
+    "to": "0936D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "935 / 936",
+    "found": "Collated word by word against chunks 0009 (935A-935D) and 0010 (935D-936D). 936C 'ex corruptionibus et adjectionibus' (600 dpi, clean; w2 p461 the same) against 'abjectionibus / abjectio' in the next sentence -> [cj:] fired (0010 p1 s16). TEI agrees with the plate throughout. notes none."
+   },
+   {
+    "page": "p474",
+    "from": "0937A",
+    "to": "0938D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "937 / 938",
+    "found": "Collated word by word against chunks 0010 (937A-937C), 0011 (937D-938D) and the head of 0012 (938D, CAPUT IV). 937A 'magis incommunius' read clean (crux). TEI agrees with the plate throughout. Foot: signature 'PATROL. LXIV.' and '30' only; notes none."
+   },
+   {
+    "page": "p475",
+    "from": "0939A",
+    "to": "0940D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "939 / 940",
+    "found": "Collated word by word against chunk 0012 (939A-940D). 939C 'aliquod eorum quae injuste malum, et aliquod eorum quae injuste bonum' (clean; w2 p463 the same) -> [cj:] fired on the first injuste (0012 p1 s22). Lower right column (940C-D) heavily inked: every word read on w2 p463, agreeing with the TEI. TEI agrees with the plate throughout. notes none."
+   },
+   {
+    "page": "p476",
+    "from": "0941A",
+    "to": "0942A",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "941 / 942",
+    "found": "Left column 941A to the rule above LIBER QUARTUS, and right column 942A to 'argumentandum.' above the rule, collated word by word against chunk 0012: TEI agrees. Left margin clipped at 941A (first letters of 'virtutum', 'ostenso', 'generibus'): w2 p464 read, the two together give every letter. Lib. IV (941B on, not ours) not collated. notes none."
+   }
+  ]
+ }
+}

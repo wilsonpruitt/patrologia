@@ -380,3 +380,124 @@ misprint: w2 p459 *contrariam* for *contrarium* at 932A (*et in contrario contra
 by sentence against the English (script count, then by eye on the two count mismatches, both "cannot" / "without determining"
 carrying the Latin's *non*); none dropped, none added. The one `[cj:]` (crux 5) is polarity-bearing in the sense described there;
 it swallows no printed negative.
+
+## Stint 4 (chunks 0008–0012)
+
+C10 stint 4 (Opus, 2026-12-04). Chunks **0008–0012** (cols 932C–942A, 3,894 Latin words: Lib. II cap. IV, Lib. III capp. I–IV)
+translated and collated word by word at the plate: our scan pp. 471 (col. 932 from CAPUT IV), 472, 473, 474, 475, 476 (col. 941 above
+LIBER QUARTUS and col. 942 down to *argumentandum.*), corners read first on each (931/932, 933/934, 935/936, 937/938, 939/940,
+941/942). Second printing calibrated at the corners: **w2 p459 = 931/932, p460 = 933/934, p461 = 935/936, p462 = 937/938, p463 =
+939/940, p464 = 941/942 (its left corner and the left column's first letters clipped; 942 read)**, no missing leaf in this range.
+w2 consulted at 933A, 934B (twice), 934C, 934D (the damaged last line), 936C, 939C, 940C–D (the heavily inked lower right of our p475:
+every word there confirmed on w2) and 941A (our left margin clipped there; the two scans together give every letter). Book III opens in
+the LEFT column of p472 under a full-width rule at 933C, Book II's last lines standing in the right column (934A–C) above it; Book IV
+opens likewise in the left column of p476 at 941B, ours continuing in the right column to 942A. Foot of every page: no notes (stint
+1's checked zero confirmed; p474 signature `PATROL. LXIV.` and `30` only). No Greek, no figures.
+
+**Apparatus fired in 0008–0012: 0 `[sic:]` · 0 `[var:]` · 0 `[d:]` · 3 `[cj:]` · 0 `[ed:]` · 0 `[nt:]`.** No TEI fault found: the TEI
+agrees with our plate word for word over the whole range (one comma/semicolon press variant, crux 7). No pending patch filed.
+
+**Glossary additions (§0 kept):** *appositio; apponere; appositum* "apposition; to appose; what is apposed" (0008, 0011; kept apart
+from *additio; addere* "addition; to add", 0012, and *adjectio* "adjection", 0010; *adjiciuntur* "are added besides"); *ablatio;
+auferre* "removal; to take away"; *abjectio* "casting-off"; *sumptio* "taking"; *corruptio; generatio* "corruption; generation";
+*praeeminentia* "pre-eminence"; *diuturnus; stabilis* "lasting; stable"; *expetibilis* "to be sought" (§0); *fugibilius* "more to be
+avoided" (§0 *fugiendum*); *honorabilis; laudabilis; honestus; turpis* "honourable; praiseworthy; honourable; base" (*honestum* and
+*honorabile* both "honourable" where the plate alternates them in one sentence only at 938C, *honesti* "of the honourable"; the
+Latin is the arbiter); *delectabilis; delectatio; voluptas* "pleasant; delight; pleasure"; *indolentia* "freedom from pain";
+*tristitia* "sadness" (stint 3 *tristis* "sad"); *ex circumstantia* "from circumstance" (literal; the contrast is with *necessaria*
+"necessary things", 937B); *cooperativus* "co-operative"; *consociatus* "associated"; *conscius* "aware"; *impermixtus* "unmixed";
+*suppositio; hypothesis* "supposition; hypothesis"; *indefinitum; determinata positio* "indefinite; determined position";
+*particulariter; universaliter* "particularly; universally"; *disserere* "to discourse"; *postulare; confiteri* "to require; to
+agree" (stint 3 *praeconfitendum*); *instantia* "instance" (§0); *observantia victus* "observance of diet"; *medicari* "to take
+medicine"; *aedificatoria* "the builder's art"; *ars fabrilis* "the carpenter's art"; *opinatum; disciplinatum* "opined thing;
+disciplined thing"; proper names as printed: *Tribali* "the Tribali", *Indi* "the Indians", *Ajax, Ulysses, Achilles, Nestor*.
+
+### Stint 4 cruces
+
+1. **0008 ⟦p2⟧ ⟦s32⟧ (934B) `[cj: *significare*; read *sacrificare*, "to sacrifice"]`.** *alicubi bonum est quidem patrem
+   significare, ut in Tribalis*: both printings print ***significare*** (ours p472 right col., 300 dpi, clean; w2 p460, 300 dpi).
+   Latin-internal grounds: four sentences later, ⟦s36⟧ (934B–C), the text takes up the same example in the same terms, *ut patrem
+   sacrificare non dicis bonum esse, sed quibusdam bonum esse*, and *quibusdam* there answers *in Tribalis* here (⟦s33⟧ *sed
+   quibusdam … in Tribalis*); so the example is one act, and the printed *significare* ("to signify the father") does not fit the
+   *bonum est … simpliciter autem non bonum* it is judged by. One word, sharing the ending *-ificare* with the reading the text
+   itself supplies. Rendered as printed, "to signify the father", with the marker. Not polarity-bearing.
+2. **0010 ⟦p1⟧ ⟦s16⟧ (936C) `[cj: *adjectionibus*; read *abjectionibus*, "castings-off"]`.** *Amplius ex corruptionibus et
+   adjectionibus, et generationibus, et sumptionibus, et contrariis*: both printings print ***adjectionibus*** (ours p473 right col.,
+   600 dpi, clean; w2 p461, 300 dpi). Latin-internal grounds: the next sentence works the list through in order and names the
+   second item ***abjectionibus*** (*similiter autem et in abjectionibus, et in contrariis, nam si abjectio …*), grouping it with
+   *corruptiones* as the things whose being evil makes the thing itself choiceworthy, against *generationes* and *sumptiones*, which
+   go *e contrario*. An "adding-to" would belong with the takings, not the losses. Rendered as printed, "adjections", with the marker;
+   ⟦s17⟧ renders the plate's *abjectionibus / abjectio* "castings-off / the casting-off". Polarity of the place depends on it (which
+   way the inference runs), so it is marked rather than left to a crux.
+3. **0012 ⟦p1⟧ ⟦s22⟧ (939C) `[cj: *injuste*; read *juste*, "justly"]`.** *rursum si aliquod injustorum bonum, et justorum aliquod
+   malum, et aliquod eorum quae injuste malum, et aliquod eorum quae injuste bonum*: both printings print ***injuste*** twice (ours
+   p475 left col., 300 dpi, clean; w2 p463, 300 dpi). Latin-internal grounds: the place is *ex oppositis, et conjugatis, et casibus*
+   (⟦s20⟧), and every other pair in the sentence sets a term against its opposite (*voluptas / tristitia*, *sensus / insensibilitas*,
+   *potestas / impotentia*, *injustorum / justorum*); the adverbial pair, the *casus* of the same two, must run *juste … injuste*.
+   With *injuste* twice the clause sets a thing done unjustly against a thing done unjustly, which is no opposite. The marker stands on
+   the first *injuste*: the pair before it runs *injustorum* "good", *justorum* "evil", so the adverbial pair must give "evil" to
+   the just side (*juste malum*) and "good" to the unjust (*injuste bonum*), which the second limb as printed already does. **Polarity-bearing**: the printed word carries the privative *in-* the argument does not want.
+   Rendered as printed, "the things done unjustly", with the marker.
+4. **0008 ⟦p2⟧ ⟦s28⟧ (934A) *Nam si secundum quid contingit, et simpliciter contingit*:** both printings. As printed, "if it is
+   possible in a certain respect, it is also possible simply"; the clause after the colon (*quod simpliciter est impossibile, neque
+   secundum quid … contingit*) is its contrapositive, so the Latin is self-consistent and stands. No marker.
+5. **0008 ⟦p2⟧ ⟦s18⟧ (933A–B), ⟦s31⟧ (934B):** the English keeps the column anchors inside their sentences: *tot modis [0933B]
+   contingit argumentari* "in so many manners [0933B] is it possible to argue"; *observantia victus [0934B] uti* "observance of diet
+   [0934B] as in sickly places" (the *uti* "to use" drawn forward to its verb).
+6. **0008 ⟦p2⟧ ⟦s29⟧ (934A) *nam nullius natura prudens*:** "for no one's nature is prudent". ⟦s36⟧ *dicis* (second person singular,
+   twice): "thou sayest", "thou dost not say" (§1, Pattern 17).
+7. **0008 ⟦p2⟧ ⟦s12⟧ (932D–933A) *neque quod minus; aut si quod minus*: press variant, punctuation, no patch.** Our scan p471 (right
+   col. foot, 600 dpi) prints a semicolon after *minus*; w2 p459 a comma, which the TEI follows. Both construe, the sentence is one
+   unit either way, and the English (a semicolon) is unaffected. Not filed.
+8. **0009 ⟦p2⟧ ⟦s2⟧ (933D) *… nullam videmus alterius ad alterum praeeminentiam?*:** the plate (p472 left col.) prints the question
+   mark, though the sentence is declarative (*Primum autem determinetur quod …*). Kept, as printed (question-mark parity); the
+   English carries it at the same point.
+9. **0009 ⟦p2⟧ ⟦s9⟧–⟦s10⟧ (934C–D) *quod idipsum quod est (eo quod non) in genere est, ut justitia justo*:** "what is in the genus as
+   the very thing that it is (than what is not), as justice than the just man"; ⟦s26⟧ (935A) repeats the pair *justitia justo* for
+   "by nature … not by nature", and ⟦s26⟧'s *acquisitivum* is rendered "acquisitive" (the -ive kept, §0), meaning what is acquired.
+   0010 ⟦s21⟧ *ut justitia justo* the same.
+10. **0009 ⟦p2⟧ ⟦s36⟧ (935C):** the long proportion is rendered clause for clause, *superabat* kept as a past ("surpassed"); *effectivum
+    felicitatis* "the effective of happiness" (§0 *effectivus*), *salubre* "the healthful" (stint 2).
+11. **0010 ⟦p1⟧ ⟦s6⟧ (936A–B) *Et non bona, bonis nihil prohibet eligibiliora esse, ut felicitatem, et aliud aliquid quod non est
+    bonum, justitia et fortitudine*:** our scan p473 (clean; w2 not consulted here). Rendered as printed, "nothing
+    prevents things not good from being more choiceworthy than goods, as happiness, and some other thing which is not good, than
+    justice and courage". The Latin calls the compound "not good" and the English lets it; no marker, as no single word fails in its
+    slot. Both negatives carried.
+12. **0010 ⟦p1⟧ ⟦s30⟧ (937A) *Et quod magis incommunius*:** the plate (p474 left col., clean) prints *incommunius*; rendered "what is
+    more uncommon". The reason clause that follows (*quod nulla molestia sequitur*) explains it in terms of trouble, which the word does
+    not obviously name; no other Latin word offers itself, so no `[cj:]` (tier rule). Recorded here only.
+13. **0010 ⟦p1⟧ ⟦s5⟧ (936A) *nihil enim eligibiliora utraque quam unum*:** *nihil* adverbial, "both are in no way more choiceworthy
+    than one"; likewise ⟦s14⟧–⟦s15⟧ *nihil altero indigeremus … nihil utilis fortitudo* "we should in no way need … in no way
+    useful".
+14. **0010 ⟦p1⟧ ⟦s18⟧ (936C) *Quorum enim sumptiones, et generationes et eligibiliores*:** the plate (p473 clean) prints the second
+    *et*; rendered "things whose takings and generations are more choiceworthy too", the *et* taken as "too".
+15. **0011 ⟦p1⟧ ⟦s15⟧ (938A–B) *in quibus altero quidem appositorum utitur commune*:** our scan p474 (clean; w2 not consulted here) prints
+    *commune*; taken as the subject, "in which the common thing uses the one of the apposed things". As printed.
+16. **0011 ⟦p1⟧ ⟦s22⟧ (938B) *Honorabilius utique fuerit secundum se, quod nihil aliud debeat esse, propter se eligimus magis*:** the
+    relative clause has no expressed antecedent of its own; rendered "That will surely be more honourable according to itself which,
+    though nothing else is to come of it, we choose more for its own sake" (cf. 0009 ⟦s38⟧ *et si nihil nobis debeat aliud ab ea
+    esse* "even if nothing else is to come to us from it").
+17. **0012 ⟦p1⟧ ⟦s8⟧ (939A) *Et si hoc quidem facit, illud autem non facit quod habet tale cuicunque insit, magis tale quod interdum
+    facit, tale quam quod non facit*:** both printings, as the TEI. Rendered "if this one makes whatever it belongs to have such a
+    thing, but that one does not make it so, what at times makes it such is more such than what does not make it so"; *interdum*
+    "at times" as printed.
+18. **0012 ⟦p1⟧ ⟦s34⟧ (940B), ⟦s29⟧ (940A):** the hypothesis inferences are rendered as the Latin runs them (*ostendendum quoniam alicui
+    non inest, nam consequetur per hypothesin nulli inesse*), and ⟦s29⟧'s run of *si … est autem …* conditionals is kept as the Latin
+    sets it, the apodoses *et disciplina* "a discipline is too".
+19. **Doubled negatives, literal (tier ruling), none flips the English:** 0008 ⟦s26⟧ (934A) *sed non propter hoc non est homo* "but it
+    is not on that account not man"; ⟦s30⟧ *simpliciter autem non contingit non corrumpi* "simply it is not possible for it not to be
+    corrupted"; ⟦s22⟧ *si non facit … nondum manifestum, si ipsum non bonum* "if … does not make it good, it is not yet manifest
+    whether it itself is not good"; 0012 ⟦s29⟧ *non necesse est et disciplinam nullam esse bonum* "it is not necessary that no
+    discipline be a good either".
+
+**Two printings (932C–942A):** apart from crux 7 (punctuation), no difference in the words wherever consulted. Second-printing-only
+misprints: w2 p460 *bonum dictis* for *dicis* (934C) and *Est aut hoc idem* for *Est autem* (934D); w2 p461 *sint eligendo* for
+*eligenda* (936A). Different settings: the w2 band letters B and C of col. 934 stand a line lower than ours; w2's D of col. 939 a
+line lower. Our p472's damaged last line of 934D (*quidem justos esse propter se eligimus, et si nihil*) read on w2 p460, clean, and
+agrees with the TEI; our p475 right column's heavy inking (940C–D) read on w2 p463, every word agreeing with the TEI.
+
+**Polarity read, own (0008–0012):** every *non / nec / neque / nisi / nullus (all cases) / nihil / nemo / nondum / impossibilis*
+counted sentence by sentence against the English (script count, then by eye on the six count mismatches, every one the script's
+missing *nullo/nullam/nulla* forms or "no one" for *nullus*); none dropped, none added. *nihil* adverbial → "in no way" (crux 13).
+Of the three `[cj:]`, crux 3 is polarity-bearing (privative *in-*), crux 2 bears on the direction of the inference, crux 1 not; none
+swallows a printed negative.

@@ -42,3 +42,11 @@ Suggested patches (for `data/tei-patches/7775.json` at the next re-chunk; each `
   full point after 'spernendum' before 'Similiter autem et in aliis.'; the TEI drops it." ⚠ At a re-stamp this point would split
   0007 ⟦p1⟧ ⟦s7⟧ into two sentences and renumber ⟦s8⟧–⟦s9⟧ of that paragraph; the orchestrator decides whether it is worth it (the
   English already carries the two clauses inside ⟦s7⟧ joined by a semicolon).
+
+## Stint 4 (C10, chunks 0008–0012, cols 932C–942A), read at the plate 2026-12-04
+
+**None.** The TEI agrees with our scan (`raw/scans/pl064/pl064.pdf` pp. 471–476) word for word over 932C–942A. The one difference
+found, a semicolon on our scan p471 at 933A (*neque quod minus; aut*) where the TEI has a comma, is a press variant (the second
+printing, w2 p459, prints the comma the TEI follows); both construe, the stamped sentence is one unit either way: no patch (crux 7 of
+stint 4 in `src/english/7775/cruces.md`). The three `[cj:]` of this stint (934B, 936C, 939C) stand on both printings and are not
+TEI faults.
