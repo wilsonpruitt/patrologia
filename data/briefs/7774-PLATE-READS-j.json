@@ -1,0 +1,51 @@
+{
+ "_note": "Stint-scoped plate-read record, C8j (stint 10) for 7774, 2026-12-04. MERGE INTO data/plate-reads.json under works.7774. Corners read FIRST on every page. Page 355 right column (CAPUT XIV head, 700A, to the foot, 700D/701A 'sumptum'), pages 356 and 357 in full, and page 358 left column plus the head of the right column (705A to 706A 'elenchi.', above the CAPUT XXI head) collated WORD BY WORD against chunks 0029-0031 (depth 'full'); second printing calibrated at the corners (w2 p346 = 699/700, p347 = 701/702, p348 = 703/704, p349 = 705/706; page = (col - 7)/2 holds, no shift) and read at every marker, crux and patch site. RESULT: TEI agrees with our scan word for word except three pending patches (700D 'ter ia' for 'tertia'; 704D 'hypothes in' for 'hypothesin'; 705D 'syllogismus esse' where both printings print 'syllogismum esse'); NO foot notes (checked zero, every layer, on all four pages); no Greek type, no figures; paragraph breaks as in the TEI (the chapter openings only). 2 [cj:], 0 [sic:]/[var:]/[d:]/[ed:]/[nt:].",
+ "7774": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 11)/2, corners read on p355 = 699/700, p356 = 701/702, p357 = 703/704, p358 = 705/706",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing). Calibrated at the corners: p346 = 699/700, p347 = 701/702, p348 = 703/704, p349 = 705/706; page = (col - 7)/2. Read at 700D (p346), 701A-B (p347), 703A, 703C, 704A, 704D (p348), 705B-D (p349).",
+  "reads": [
+   {
+    "page": "p355",
+    "from": "0700A",
+    "to": "0700D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "699 / 700",
+    "found": "Right column from the CAPUT XIV head ('Quo ıusta', the j worn dotless; stint 1's TEI patch 'justa' already applied) to the foot ('sumptum'), collated word by word against chunk 0029: agrees, except 700D/701A 'Rursum in | ter ia figura' (the t worn; TEI 'ter ia'): w2 p346 prints 'tertia' clean: pending patch. Left column collated by stint 9. No foot notes, no Greek, no figures."
+   },
+   {
+    "page": "p356",
+    "from": "0701A",
+    "to": "0702D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "701 / 702",
+    "found": "Both columns collated word by word against chunks 0029-0030: agree. CAPUT XV (701B), XVI (701C), XVII (702A) heads as TEI. Printed so in both printings (w2 p347): 701A 'non hypothesis quidem erit' (read at 600 dpi; [cj:] read 'nam hypothesis'). 701A first printing 'syllogismi. ad' (a worn comma or a point, read at 600 dpi), w2 'syllogismi,ad' as TEI: no change. No foot notes, no Greek, no figures."
+   },
+   {
+    "page": "p357",
+    "from": "0703A",
+    "to": "0704D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "703 / 704",
+    "found": "Both columns collated word by word against chunks 0030-0031: agree, except 704D 'propter hypothe-in' (one word, the s worn; TEI 'hypothes in'); w2 p348 one word: pending patch. Printed so in both printings (w2 p348): 703C 'petat autem i inesse b' (first printing an italic i, read at 600 dpi; w2 a clean italic i; [cj:] read 'a'); 704D 'erit falsum ? nam' (the question mark printed). 703A first printing 'quidem est., nulla' (TEI the same), w2 'est, nulla'. 704A first printing 'secundum opinionem' with NO point at the chapter end; w2 'opinionem.' as TEI. CAPUT XVIII (703A) and XIX (704A) heads as TEI. No foot notes, no Greek, no figures."
+   },
+   {
+    "page": "p358",
+    "from": "0705A",
+    "to": "0706A",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "705 / 706",
+    "found": "Left column (705A-D) and the head of the right column (706A 'si nihil positum ... elenchi.') collated word by word against chunk 0031: agree, except 705D 'necesse est syllogismum esse' (TEI 'syllogismus'); w2 p349 the same as the first printing: pending patch. Printed so in both printings (w2 p349): 705C 'concludere a d e f, media b e d e ... non si b e, sed si d e, deinde si b c' (first printing at 600 dpi; crux); 705B 'ut sic quidem per a b'. CAPUT XX head (705B) as TEI. The work continues below with CAPUT XXI (chunk 0032, not collated this stint). No foot notes, no Greek, no figures."
+   }
+  ]
+ }
+}

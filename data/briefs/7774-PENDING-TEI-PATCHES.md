@@ -189,3 +189,28 @@ printing `quemadmodum et universalibus` (first `et in universalibus`); 695B `det
 `particularis et in prædicativa` (first `et prædicativa`); 698C `altera proposito` (first `propositio`). Printed so in both printings, no patch:
 694A `non ostenditur a propositio`; 694B `quandoque vero non inerit`; 695C `b autem omni b, non omni c` and `b autem omni a, non omni b`
 ([cj:]); 696C `non si b omni c` ([cj:]) and `a erit autem alicui`; 698C `si a d b sumatur`.
+
+## Stint 10 (C8j, chunks 0029–0031, cols 700A–706A), read at the plate 2026-12-04
+
+Second printing calibrated at the corners for this range: w2 p346 = 699/700, p347 = 701/702, p348 = 703/704, p349 = 705/706
+(page = (col − 7)/2 holds throughout; no shift).
+
+| idno | col | chunk / sentence | TEI reads | plate reads | pages |
+|---|---|---|---|---|---|
+| 7774 | 0700D | 0029 / p2 s16 | `Rursum in` ⏎ `ter ia figura ostensum sit` (TEI lines 4048–4049) | first printing `in` at the line end, `ter ia figura` with the second *t* worn away; second printing `Rursum in` ⏎ `tertia figura` clean | p355 (300 dpi); w2 p346 |
+| 7774 | 0704D | 0031 / p1 s10 | `propter hypothes in erit falsum?` (TEI line 4312) | first printing `hypothe-in` set as one word, the *s* worn; second printing `hypothesin` one word | p357 (300 dpi); w2 p348 |
+| 7774 | 0705D | 0031 / p3 s7 | `necesse` ⏎ `est syllogismus esse; cum autem` (TEI lines 4375–4376) | both printings `ne-|cesse est syllogismum esse ;` | p358 (300 dpi); w2 p349 |
+
+Suggested patches (for `data/tei-patches/7774.json` at the next re-chunk; each `find` confirmed unique in `sources/pl/tei/7774.xml`):
+- `col` = `0700D`, `find` = `ter ia figura`, `replace` = `tertia figura`, `why` = "Our scan p355 col 700D wears the second *t* of `tertia` away; the second printing p346 prints `tertia` clean. Digitization of a worn sort (E11)."
+- `col` = `0704D`, `find` = `hypothes in erit`, `replace` = `hypothesin erit`, `why` = "Both printings set `hypothesin` as one word (our scan p357 col 704D, the *s* worn; second printing p348). The TEI's split is a digitization fault."
+- `col` = `0705D`, `find` = `est syllogismus esse;`, `replace` = `est syllogismum esse;`, `why` = "Both printings print `necesse est syllogismum esse` (our scan p358 col 705D; second printing p349). The TEI's nominative is a digitization fault; the English renders the plate (\"it is necessary that there be a syllogism\")."
+
+Printing differences where the TEI follows a printing and construes (nothing changes; recorded in `cruces.md`, stint 10): 700D second
+printing `hapothesis`, `nrn inesse` (first `hypothesis`, `non`); 701A `possibila` (first `possibile`), `syllogismi. iis` (first no point);
+701A first printing `syllogismi. ad` (worn comma or point), second `syllogismi,ad` as TEI; 703A first `quidem est., nulla` as TEI, second
+`est, nulla`; 703C second `Si autem b ad sic se` (omits *c*), `principum` (first `principium`); 704A first printing no point after
+`opinionem` at the chapter end, second `opinionem.` as TEI; 704A second `negativos syllogismus` (first `syllogismos`); 704D second `nec si
+semper` (first `nec sic`); 705B second `falsum: aut` (first `falsum ; aut`), `non detur his idem` (first `bis`). Printed so in both
+printings, no patch: 701A `non hypothesis quidem erit` ([cj:]); 703C `petat autem i inesse b` ([cj:]); 705B `ut sic quidem per a b`;
+705C `a d e f`, `b e d e`, `non si b e` (crux).

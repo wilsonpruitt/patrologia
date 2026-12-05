@@ -1081,3 +1081,116 @@ chapter's own proof formula (696C *non si* for *nam si*). Two are letter sites r
 conversion the chapter states two sentences earlier (695C ⟦s8⟧ *b autem omni b, non omni c*; ⟦s9⟧ *non omni b*). The 696C asterisk note
 is carried as a translated `[nt:]`; the sentence it marks is rendered as broken as the plate prints it. Four word sites (694A *a
 propositio*, 694B *non inerit*, 696C *erit*, 698C *a d b*) are cruces only. No sense was flipped silently.
+
+## Stint 10 (chunks 0029–0031)
+
+**C8j, Opus, 2026-12-04.** Translated chunks **0029–0031** (cols 700A–706A, 2,792 Latin words, Lib. II capp. XIV–XX), collated word by
+word at the plate on pp. 355 (right column, from the CAPUT XIV head at 700A), 356, 357 and 358 (left column, and the head of the right
+column to 706A *elenchi.*, above the CAPUT XXI head), corners first on every page (699/700, 701/702, 703/704, 705/706). Second printing
+calibrated at the corners: **w2 p346 = 699/700, p347 = 701/702, p348 = 703/704, p349 = 705/706**, so (column − 7)/2 holds through this
+range. It was read at every marker, crux and patch site, not in full. No foot notes (a checked zero on all four pages, every layer), no
+Greek type, no figures; paragraph breaks as in the TEI (the chapter openings only). Plate reads: `data/briefs/7774-PLATE-READS-j.json`.
+Three pending TEI patches, appended to `data/briefs/7774-PENDING-TEI-PATCHES.md`.
+
+**Apparatus fired in 0029–0031: 0 `[sic:]` · 0 `[var:]` · 0 `[d:]` · 2 `[cj:]` · 0 `[ed:]` · 0 `[nt:]`.**
+
+### Pending TEI patches (the English renders the plate; no marker)
+
+196. **0029 ⟦p2⟧ ⟦s16⟧ (700D) *Rursum in ter ia figura*:** our scan (p355) wears the second *t*; the second printing (p346) prints *tertia*
+     clean. English "in the third figure". Pending patch.
+197. **0031 ⟦p1⟧ ⟦s10⟧ (704D) *propter hypothes in erit falsum*:** both printings set one word, *hypothesin* (p357, the *s* worn; w2 p348).
+     English "on account of the hypothesis". Pending patch.
+198. **0031 ⟦p3⟧ ⟦s7⟧ (705D) *necesse est syllogismus esse*:** both printings print *syllogismum* (p358; w2 p349). English "it is necessary
+     that there be a syllogism". Pending patch.
+
+### `[cj:]` sites (printed so in BOTH printings)
+
+199. **0029 ⟦p2⟧ ⟦s17⟧ (701A) *Similiter autem et si in aliquo sit demonstratio, non hypothesis quidem erit nulli b inesse a*:** printed
+     *non* in both printings (p356, read at 600 dpi; w2 p347). The sentence gives the hypothesis of the particular case, and every
+     parallel in the chapter introduces it with *nam* (⟦s9⟧ *nam hypothesis quidem est*, ⟦s13⟧ *nam hypothesis quidem fuit*, ⟦s15⟧, ⟦s19⟧
+     *nam hypothesis quidem erit*). As printed, "not the hypothesis will be that *a* is in no *b*" denies the very hypothesis the reductio
+     needs to prove *a* in some *b* (the proof that follows, *c alicui b, et a omni c*, contradicts *a nulli b*). Literal "not the
+     hypothesis will be" + `[cj: *non hypothesis quidem erit*; read *nam hypothesis quidem erit*, "for the hypothesis will be"]`. An
+     added negative where *nam* stood, as stint 9's crux 179 (696C *non si* for *nam si*).
+200. **0030 ⟦p2⟧ ⟦s5⟧ (703C) *petat autem i inesse b*:** printed *i* in both printings (p357 at 600 dpi, an italic *i* whose dot is
+     not clear; w2 p348 a clean italic *i*). No term *i* stands anywhere in the argument, which runs on *a, b, c* only; the case is that *a*
+     is doubted of *c* and likewise of *b* (*similiter et quoniam b*), and the next sentence restates what is asked as *quoniam a inest b*.
+     Literal "asks that *i* be in *b*" + `[cj: *petat autem i inesse b*; read *petat autem a inesse b*, "asks that *a* be in *b*"]`. A
+     letter site, as stint 7's crux 130; not a polarity.
+
+### Renderings and observations (no marker)
+
+201. **0029 head (700A) *Quo justa, et quae ad impossibile ducit demonstratio, differant*:** stint 1's patch (*justa*) stands; the plate
+     wears the *j* (p355), w2 p346 *justa*. Rendered as printed: "In what the just demonstration, and that which leads to the impossible,
+     differ". *justa* agrees with *demonstratio*, the direct (ostensive) demonstration of ⟦s1⟧. No marker.
+202. **0029 letter roles (§1, unmarked):** ⟦s7⟧ *c autem sumebatur a quidem omni inesse, b autem nulli* "*c* was taken to be in every *a*,
+     but in no *b*" (the first-figure reductio from *a alicui b* needs *c omni a*; ⟦s8⟧ then sets the same premisses in the middle figure,
+     *si c a quidem omni, b autem nulli inest*). ⟦s9⟧ *omni b a inesse* "that *a* is in every *b*". ⟦s10⟧ *b autem sumebatur omni c inesse, et
+     a vel omni vel alicui c* "*b* … in every *c*, and *a* in either every or some *c*". ⟦s18⟧–⟦s19⟧ *c a quidem nulli, b autem omni / alicui*
+     "*c* [is] in no *a*, but in every / some *b*". 0029 ⟦p5⟧ ⟦s3⟧ *a b quidem omni, c autem nulli* "*a* [is] in every *b*, but in no *c*";
+     0030 ⟦s3⟧ *b omni a sumpsit, et c nulli a* "he has taken *b* [to be] in every *a*, and *c* in no *a*".
+203. **0029 ⟦p2⟧ ⟦s4⟧ (700B) *Omnis enim quae ostensive concluditur, et per impossibile monstrabitur, et quae per impossibile
+     ostensive*:** elliptical; rendered with the supplied words in brackets ("and that which [is concluded] through the impossible [will be
+     exhibited] ostensively").
+204. **0029 ⟦p3⟧ ⟦s3⟧ (701C) *affirmativus quidem, quoniam …; privativus autem, quoniam …*:** "the affirmative, because …; and the
+     privative, because …". The denial is carried by the sentence's own *neque … neque*; the English adds no "not" to the two reasons.
+205. **0029 ⟦p5⟧ ⟦s7⟧ (702A) *sed sic se habeant, quae sunt sub medio*:** the subjunctive has no *si* (both printings); rendered "but [if]
+     those which are under the middle stand so". ⟦s5⟧ *Differt autem a priore in terminis converti* "it differs from the former in being
+     converted in the terms".
+206. **0030 ⟦p1⟧ ⟦s11⟧ (703A) *medicina disciplina quidem est., nulla autem opinio*:** the first printing prints *est.,* (p357), as the
+     TEI; the second printing *est,* (w2 p348). The stray point is not followed into the English. No patch (the TEI follows the first
+     printing and construes). ⟦s11⟧ *ut sit conclusio quoniam non est bonum, bonum* "so that the conclusion is that *good is not good*".
+207. **0030 ⟦p1⟧ ⟦s12⟧ (703A) *Quare esse quidem contraria secundum veritatem quae sumpta sunt, non est alio modo quam hoc*:** rendered
+     word for word, "So that for the things which have been taken to be contraries according to truth is not [possible] in another manner
+     than this". *redargutio* (⟦s11⟧) "refutation"; *paralogismus* (⟦s10⟧) "paralogism"; *interrogatio* "question" (§0). **New.**
+208. **0030 ⟦p2⟧ (703A–704A) Lib. II cap. XVIII, *De petitione principii*:** §0 throughout: *petitio principii* "the asking for the
+     beginning" (head); *in principio petere* "to ask for that which is in the beginning"; *quod ex principio est* "that which is from the
+     beginning" (crux 90). ⟦s8⟧ *nam ex principio quod valet* "for what *from the beginning* means" (the phrase mentioned, italic).
+     ⟦s8⟧ *a sequitur ei quod est b* "*a* follows that which is *b*" (the dative object; crux 148 has the accusative form). ⟦s9⟧
+     *utrorumque* "in both ways"; the long sentence is kept as one, inside its stamp. *transgredi* "to pass over"; *postulare* "to
+     postulate"; *parallelae* "parallels" (**new**).
+209. **0030 ⟦p2⟧ ⟦s6⟧ (703C) *nunc autem hoc prohibet, sed non modus*:** "but now this prevents it, but not the mode", as printed.
+210. **0031 (704A–705A) Lib. II cap. XIX, *non propter hoc*:** the disputants' formula is italic as a mention (§1): "that the false befalls
+     *not on account of this*"; the head "On the false befalling not on account of this". *suppositio / positio / hypothesis* kept apart
+     (§0): "supposition / position / hypothesis". *continuus* "continuous" (crux 105); *inconjunctus* "unconjoined" (crux 105); *superior /
+     inferior* "the upper / the lower"; *sursum* "upward"; *locutio* "expression" (crux 121); *copulare* "to couple" (crux 90).
+211. **0031 ⟦p1⟧ ⟦s5⟧ (704C) *Zenonis ratione; asymeter; in Topicis*:** "by Zeno's reason" (§0 *ratio* "reason", the split); *asymeter*
+     italic as printed (§0, crux 118); *Topics* italic (book titles ruling; likewise 0030 ⟦s6⟧).
+212. **0031 ⟦p1⟧ ⟦s11⟧ (705A) *ut parallelas, contingere*:** "as that parallels touch". *contingere* here is neither "to be possible" nor
+     "to happen" but the meeting of lines; split by sense and logged here, per §0. The plate's comma after *parallelas* (both printings) is
+     not followed. *inconveniens* "unfitting" (**new**); *duo recti* "two right [angles]" (crux 121).
+213. **0031 ⟦p1⟧ ⟦s10⟧ (704D) *an nec sic semper propter hypothesin erit falsum?*:** the question mark is printed in both printings (p357;
+     w2 p348) and kept: "or not even so will the false always be on account of the hypothesis?". ⟦s10⟧ ends elliptically, *aut cum non est
+     hoc, nihilominus fieri falsum*, rendered "or, when this is not, the false nonetheless [is] to come about".
+214. **0031 ⟦p3⟧ ⟦s1⟧ (705B) *ut sic quidem per a b, hoc autem per d f g*:** printed *sic* in both printings (p358; w2 p349), where the
+     sense may want *hic … hoc*. Rendered as printed, "as thus indeed through *a b*, but this through *d f g*". Crux only.
+215. **0031 ⟦p3⟧ ⟦s5⟧ (705C) *concludere a d e f, media b e d e … non si b e, sed si d e, deinde si b c*:** printed so in both printings
+     (p358 at 600 dpi, every letter italic; w2 p349). The scheme may mean *a de f* ("*a* of *f*") with middles *b c d e*, and *b c* for
+     the first *b e*; but it cannot be restored from the Latin with the certainty a `[cj:]` needs. Rendered as printed; crux only.
+216. **0031 ⟦p3⟧ cap. XX terms:** *catasyllogizare* "to *catasyllogize*" (italic, Greek in Latin letters, as §0 *catasyllogismus*);
+     *corratiocinatio* "corratiocination" (§0); *elenchus* italic (§0); *falsa ratiocinatio* "false reasoning" (crux 190 *ratiocinatio*);
+     *responsio* "answer"; *respondens* "the one answering"; *argumentari* "to argue"; *submittere orationem* "to put forward the speech";
+     *observare* "to watch"; *custodire* "to guard"; *inquirere* "to inquire"; *permutatim* "alternately" (§0). **New**, except where cited.
+217. **0029 ⟦p3⟧–⟦p5⟧ *studiosus*:** "worthy" (§0): *omnem disciplinam esse studiosam* "that every discipline is worthy".
+218. **Negatives single, apposed or deliberate, every one kept, no `[cj:]`:** 0029 ⟦s3⟧ *non necesse est … neque prius opinari*; ⟦p3⟧ ⟦s3⟧
+     *non est … syllogismus, neque affirmativus, neque negativus*; ⟦p5⟧ ⟦s7⟧ *non autem semper, neque omnino*; *non enim erunt propositiones
+     ullo modo, neque contrariae, neque oppositae* (apposed, as crux 25). 0030 ⟦p2⟧ ⟦s7⟧ *nondum quod ex principio petit, sed neque
+     demonstrat*. 0031 ⟦s2⟧ *Nam neque qui non contradicit dicit non propter hoc, …, neque in ostensiva* (the formula is the point: the
+     one who does not contradict does not say *not on account of this*); ⟦s3⟧ *non est dicere quoniam non propter quod positum est* (two
+     negatives meant: the formula is denied of ostensive syllogisms); ⟦s3⟧ *nec qui ad hanc est erit syllogismus*; ⟦s11⟧ *Nec sic
+     sumendum*; ⟦p3⟧ ⟦s7⟧ *quare nec elenchus*. Each reads right in English.
+219. **Printing differences, first printing construes, nothing changes:** 700D second printing *hapothesis*, *nrn inesse*; 701A
+     *possibila*, *syllogismi. iis*; 703C *Si autem b ad sic se* (omits *c*), *principum*; 704A *negativos syllogismus*; 704D *nec si
+     semper* (first *nec sic*); 705B *non detur his idem* (first *bis*). 704A the first printing sets no point after *opinionem* at the
+     chapter end; the second printing and the TEI do, and the English ends the sentence. 701A the first printing's *syllogismi. ad* (a worn
+     comma or a point, read at 600 dpi) against the second printing's comma and the TEI: the comma is followed. Listed in
+     `7774-PENDING-TEI-PATCHES.md` (stint 10).
+
+### Polarity read (0029–0031)
+
+Every *non / nec / neque / nullus / nihil / nunquam* is carried, and none is added (0029 ⟦p3⟧ ⟦s3⟧, crux 204). Two `[cj:]`. One is an added
+negative where the chapter's own formula has *nam* (701A *non hypothesis*, crux 199), as stint 9's 696C *non si*; it emends nothing and
+flips only the English reading. The other is a letter site read on both printings (703C *i* for *a*, crux 200); not a polarity. No
+doubled negative of the §1 class falls in these columns: the formula *non propter hoc* and its denials (704A–B) are deliberate double
+negatives and read right. Two word or letter sites (705B *sic*; 705C the scheme *a d e f … b e*) are cruces only. No sense was flipped
+silently.
