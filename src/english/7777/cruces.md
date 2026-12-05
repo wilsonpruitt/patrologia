@@ -1972,3 +1972,8 @@ readings that do not construe on our scan (cruces 1–3) are printing difference
 pending patches. The one doubled negative (0030 p3 s9, crux 21) does not flip in English and is kept literal. The two number slips
 (cruces 6–7) and the doubled *est* (crux 5) touch no polarity. The *hoc esse A quod B* sentence is subject-first (crux 20). Every `?` in
 the English is on the plate (there are none in this range). **Cruces this stint: 23.**
+
+## Orchestrator, blind read 2026-12-04 (Opus, all 33 chunks, findings written before cruces opened)
+2 sites, both already logged; 0 new; 0 of ours.
+- 103A (0012 p1 s12): the blind reader argues the "remaining part" of animate body set against animal is the plants (f01 sets Insensibile beside Animal under Corpus animatum; 116C *animatum atque insensibile, quae virgulta sunt*; 124A *animata vero et insensibilis perfecerunt plantam*). RULING: the [cj:] now gives the two-word repair first and keeps stint 5's one-word repair as the alternative; the English still renders the printed words.
+- 123C (0019 p1 s25): blind reader would supply "as" ("not of the same genus as those which…"). RULING: kept as stint 7 ruled (crux 10). The printed grammar construes and suits the conclusion (irrational and immortal, from different divisions, could jointly constitute a substance); no polarity.
