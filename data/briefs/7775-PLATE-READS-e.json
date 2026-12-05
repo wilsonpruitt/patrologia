@@ -1,0 +1,61 @@
+{
+ "_note": "Stint-scoped plate-read record, C10 stint 5 for 7775, 2026-12-04. MERGE INTO data/plate-reads.json under works.7775 (stints 1-4 wrote -a to -d). Corners read FIRST on every page. Cols 941B-949B collated word by word against chunks 0013-0016 (depth 'full'). Second printing calibrated at the corners (w2 p464 = 941/942, p465 = 943/944, p466 = 945/946, p467 = 947/948, p468 = 949/950) and consulted at 942B, 943A, 943B, 945C (x2), 946D, 949A-B. RESULT: 3 [cj:] fired (943A in differentium/indifferentium, 943B in secabiles/insecabiles, 949A mente/manente), each on both printings; 3 TEI faults (942B paticipare, 945C head De genera, 946D sit) filed as pending patches; no printing difference; foot notes checked zero on all five pages; no Greek; no figures.",
+ "7775": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 11)/2 here (p476 = 941/942, p477 = 943/944, p478 = 945/946, p479 = 947/948, p480 = 949/950, corners read)",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing): p464 = 941/942, p465 = 943/944, p466 = 945/946, p467 = 947/948, p468 = 949/950 (corners read); consulted at 942B, 943A, 943B, 945C, 946D, 949A-B",
+  "reads": [
+   {
+    "page": "p476",
+    "from": "0941B",
+    "to": "0942D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "941 / 942 (left corner clipped to '-41')",
+    "found": "LIBER QUARTUS under a full-width rule; left column from CAPUT PRIMUM (941B) and right column from 'nus, et si quale' (942B) to the foot collated word by word against chunk 0013. 942B 'assignatum genus participare speciem' (clean; w2 p464 the same) where the TEI has 'paticipare' -> pending TEI patch. Gutter B beside CAPUT PRIMUM serves both columns. TEI otherwise agrees. notes none."
+   },
+   {
+    "page": "p477",
+    "from": "0943A",
+    "to": "0944D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "943 / 944",
+    "found": "Collated word by word against chunks 0013 (943A-943B) and 0014 (943B-944D). 943A 'alicujus in differentium specie' set as two words mid-line (300 + 600 dpi; w2 p465 the same) -> [cj:] fired (0013 p2 s24); 943B 'si quis in secabiles ponens lineas' (w2 p465 the same) -> [cj:] fired (0013 p2 s25). TEI agrees with the plate throughout. Foot: specks only; notes none."
+   },
+   {
+    "page": "p478",
+    "from": "0945A",
+    "to": "0946D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "945 / 946",
+    "found": "Collated word by word against chunks 0014 (945A-945C) and 0015 (945C-946D). CAPUT III subtitle 'De genere loci alii.' (w2 p466 the same) where the TEI has 'De genera' -> pending TEI patch. 946D 'primum quidem si contrarium' (last letter inked, 600 dpi; w2 p466 clean 'si') where the TEI has 'sit' -> pending TEI patch. 945C 'acci-|dere' first letter of the second line worn: w2 p466 'acci-|dere'. TEI otherwise agrees. notes none."
+   },
+   {
+    "page": "p479",
+    "from": "0947A",
+    "to": "0948D",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "947 / 948",
+    "found": "Collated word by word against chunks 0015 (947A) and 0016 (947A-948D), CAPUT IV head included. Heavy inking in parts of both columns, every word legible at 300 dpi. 948A 'videbitur?' question mark printed, kept. TEI agrees with the plate throughout. notes none."
+   },
+   {
+    "page": "p480",
+    "from": "0949A",
+    "to": "0949B",
+    "depth": "full",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "949 / 950",
+    "found": "Left column from the head of the page to 'de ipsa ratio.' above CAPUT V collated word by word against chunk 0016. Upper left heavily inked: read on w2 p468, every word agreeing with the TEI. 949A 'omnis immansio in mente, et circa illud' (w2 p468 the same) -> [cj:] fired (0016 p1 s43). 949B 'locus et accidens communis' (both printings) -> crux, no marker. CAPUT V onward (949B-950, not ours) not collated. notes none."
+   }
+  ]
+ }
+}

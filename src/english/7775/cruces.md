@@ -501,3 +501,112 @@ counted sentence by sentence against the English (script count, then by eye on t
 missing *nullo/nullam/nulla* forms or "no one" for *nullus*); none dropped, none added. *nihil* adverbial → "in no way" (crux 13).
 Of the three `[cj:]`, crux 3 is polarity-bearing (privative *in-*), crux 2 bears on the direction of the inference, crux 1 not; none
 swallows a printed negative.
+
+## Stint 5 (chunks 0013–0016)
+
+C10 stint 5 (Opus, 2026-12-04). Chunks **0013–0016** (cols 941B–949B, 3,417 Latin words: Lib. IV capp. I–IV) translated and
+collated word by word at the plate: our scan pp. 476 (col. 941 from LIBER QUARTUS, col. 942 from *nus, et si quale*), 477, 478, 479,
+480 (col. 949 down to *de ipsa ratio.* above CAPUT V), corners read first on each (941/942, 943/944, 945/946, 947/948, 949/950; p476's
+left corner clipped to *-41*, read with the right). Second printing calibrated at the corners: **w2 p464 = 941/942, p465 = 943/944,
+p466 = 945/946, p467 = 947/948, p468 = 949/950**, no missing leaf; its line breaks match ours on p465–p466 at the points consulted.
+w2 consulted at 942B (*participare*), 943A (*in differentium*), 943B (*in secabiles*), 945C (*accidere*, our first letter worn), the
+CAPUT III head (945C), 946D (*primum quidem si*), 949A (*in mente*) and 949A–B (our upper left of p480 heavily inked: every word there
+agrees). Book IV opens in the LEFT column of p476 under a full-width rule; the gutter B beside CAPUT PRIMUM serves both columns (941B
+/ 942B). Foot of every page: no notes (stint 1's checked zero confirmed; specks only on p477). No Greek, no figures.
+
+**Apparatus fired in 0013–0016: 0 `[sic:]` · 0 `[var:]` · 0 `[d:]` · 3 `[cj:]` · 0 `[ed:]` · 0 `[nt:]`.** Three TEI faults (both
+printings agree against the TEI), filed in `data/briefs/7775-PENDING-TEI-PATCHES.md`; the English renders the plate. No E11
+printing difference.
+
+**Glossary additions (§0 kept):** *participare* "to participate (in)"; *communicare* "to share" (*communicant enim loci* "for the
+places communicate"); *latio* "conveyance" (NEW; *secundum locum mutatio* "change according to place"); *ambulatio* "walking";
+*augmentatio; diminutio; alteratio* "augmentation; diminution; alteration"; *contiguitas; contiguum; continuitas; continuari*
+"contiguity; contiguous; continuity; to be continued"; *mixtura; temperamentum* "mixture; blending"; *temperantia* "temperance";
+*consonantia* "consonance" (7784 glossary); *translatitie* "by transference" (§0 *transsumere* "to transfer"); *agitatum (a seipso)*
+"agitated (by itself)"; *ens; non ens; unum; primum; principium* "being; non-being; one; first; principle"; *scibile; opinabile;
+sensibile; intelligibilia* "knowable; opinable; sensible; intelligibles"; *secabilis; indivisibilis; divisio* "secable; indivisible;
+division"; *indifferens (specie)* "indifferent (in species)"; *elementum* "element"; *dissonare* "to be discordant"; *dilucidum*
+"plain"; *pulcher* "beautiful"; *gressibilis; bipes* "walking; two-footed" (stint 1); *medium; extrema; mediocre* "intermediate;
+extremes; the mean" (stint 2 *medium*); *privatio; caecitas; visus; insensibilitas* "privation; blindness; sight; insensibility";
+*duplum; dimidium; multiplum; submultiplum; abundans; majus* "double; half; multiple; submultiple; exceeding; greater"; *donum;
+datio; irreddibilis* "gift; giving; unreturnable"; *differens; contrarium; diversum* "differing; contrary; diverse"; *commensuratio*
+"commensuration"; *immansio* "abiding"; *memoria* "memory"; *aedificare; operari; discere; reminisci; recordari* "to build; to operate;
+to learn; to recollect; to remember"; *dissolvi; dissolutio; factio* "to be dissolved; dissolution; making"; *potentia; usus; actus;
+dispositio; habitus* "power; use; act; disposition; habit"; *grammatica* "grammar". The construction *X idipsum quod est Y* (stint 4
+crux 9) is rendered "X is the very thing that Y is" throughout (0014 ⟦s24⟧, ⟦s27⟧, ⟦s28⟧; 0016 ⟦s23⟧, ⟦s40⟧), and the
+argument confirms the direction each time (Y is the genus put forward for X: 0016 ⟦s41⟧ *Quare non est genus sensibile scibilis*).
+
+### Stint 5 cruces
+
+1. **0013 ⟦p2⟧ ⟦s24⟧ (943A) `[cj: *in differentium*; read *indifferentium*, "of things indifferent"]`.** *Videndum autem et si
+   alicujus in differentium specie non sit genus quod dictum est genus*: both printings set ***in differentium*** as two words with a
+   clear space, mid-line (ours p477 left col., 300 + 600 dpi; w2 p465, 300 dpi), so the line-break join ruling does not reach it.
+   Latin-internal grounds: the next sentence restates the place in the same words, *idem enim omnium indifferentium specie genus*
+   (one word on both printings, *indifferen-|tium*), and the example closes on *cum sint indifferentes secundum speciem,
+   indifferentes enim sibi invicem secundum speciem*. Rendered as printed, "in the species of differing things", with the marker.
+   **Polarity-bearing**: the printed division turns "not differing" into "differing".
+2. **0013 ⟦p2⟧ ⟦s25⟧ (943B) `[cj: *in secabiles*; read *insecabiles*, "insecable"]`.** *ut si quis in secabiles ponens lineas,
+   indivisibile genus earum dicat esse*: both printings set ***in secabiles*** apart, mid-line (ours p477 left col.; w2 p465).
+   Latin-internal grounds: the genus put forward for these lines is *indivisibile*, and the clause after sets them against *linearum
+   habentium divisionem*; lines "into secable ones" would be the lines having division, of which *indivisibile* cannot be offered as
+   genus. Rendered as printed, "positing lines into secable ones", with the marker. **Polarity-bearing** (privative *in-*), as crux 1.
+3. **0016 ⟦p1⟧ ⟦s43⟧ (949A) `[cj: *mente*; read *manente*, "the thing abiding"]`.** *nam omnis immansio in mente, et circa illud,
+   quare et scientiae immansio in scientia*: both printings print ***in mente*** (ours p480 left col., heavily inked but legible at
+   300 dpi; w2 p468, clean). Latin-internal grounds: the neuter *illud* in *et circa illud* has no antecedent in the feminine
+   *mente*; the inference *quare … in scientia* follows only if every abiding is in the thing that abides; and the place was laid
+   down one sentence before in exactly these terms, *in eis aut circa ea sunt ad quae dicuntur*. Rendered as printed, "in the mind",
+   with the marker. Not polarity-bearing.
+4. **0013 ⟦p2⟧ ⟦s13⟧ (942B) *assignatum genus participare speciem*: plate reading, no marker.** Both printings (ours p476 right col.,
+   clean; w2 p464) print ***participare***; the TEI has the non-word *paticipare*. English "participate". Pending TEI patch.
+5. **0015 head (945C) *De genere loci alii*: plate reading, no marker.** Both printings (ours p478 left col.; w2 p466) print
+   ***genere*** in the CAPUT III subtitle, as CAPP. II and IV do; the TEI (and so our Latin chunk's `heads`) has *De genera loci
+   alii*. The English head follows the plate, "Other places on genus", the same as CAPP. II and IV. Pending TEI patch (⚠ it changes a
+   `heads` value and the Latin `## ` line of chunk 0015).
+6. **0015 ⟦p1⟧ ⟦s26⟧ (946D) *primum quidem si contrarium speciei sit in dicto genere*: plate reading, no marker.** Our p478 right col.
+   (the word's last letter inked; 600 dpi shows two letters) and w2 p466 (clean) print ***si***; the TEI has *sit*, which leaves the
+   clause with two verbs (*sit … sit*). English from the plate, "first indeed if the contrary of the species is in the stated genus".
+   Pending TEI patch.
+7. **0016 ⟦p1⟧ ⟦s46⟧ (949A–B) *Est autem qui dictus est locus et accidens communis*:** both printings (ours p480, inked; w2 p468, clean)
+   print the nominative ***accidens***. *communis* is left without the thing the place is common to, and the reason clause (*nihil
+   enim refert, memoriae genus immansionem dicere, aut accidere dicere illi hoc*) argues that the place serves genus and accident
+   alike, which a dative *accidenti* would say. Not fired: *accidens* construes in its slot as a predicate noun, and the following
+   sentence does not print the other form (the stint 3 *dicens/decens* precedent). Rendered as printed, "the place which has been
+   stated is also a common accident".
+8. **0014 ⟦p1⟧ ⟦s15⟧ (944B) *Rursum, de quibus species quae posita est ut genus praedicatur*:** both printings, same words. Rendered in
+   the Latin's order, "of the things of which the species posited as genus is predicated"; the sense (the species for which the
+   genus has been posited) is not supplied. No marker: no single word fails in its slot.
+9. **0015 ⟦p1⟧ ⟦s13⟧ (946B) *nam ipsi hoc non in genere, nec contrarium hujus in genere erit*:** both printings (w2 p466 the same).
+   No verb and no *si* in the first limb; rendered "for to it this is not in a genus, nor will the contrary of this be in a genus",
+   nothing supplied. Both negatives carried.
+10. **0015 ⟦p1⟧ ⟦s3⟧ (945D) *ut si anima communicat*:** *communicat* has no object printed; rendered "as, if the soul shares", nothing
+    supplied (the *vivere* of the next clause is not drawn forward).
+11. **0015 ⟦p1⟧ ⟦s6⟧ (945D) *Quoniam inspiciendum autem omnis generis plures species, inspiciendum si …*:** both printings print
+    *inspiciendum* twice. It construes (*plures species* the object of the first): "since one must look into several species of
+    every genus, one must look into whether …". Not a `[d:]` (not an adjacent doubling); as printed.
+12. **0013 ⟦p2⟧ ⟦s4⟧ (941B) *Nam si hoc manifestum est quoniam*:** printed without a point after *hoc* (p476 clean); rendered "For if
+    this, it is manifest that", the protasis left elliptical as the Latin leaves it.
+13. **0016 ⟦p1⟧ ⟦s13⟧ (947D) *ut si delectabile quod bonum, quod non bonum non delectabile*:** no *id/hoc*, so not the *hoc esse A
+    quod B* idiom; rendered "if the pleasant is what is good, what is not good is not pleasant", which is the contrapositive the place
+    requires (⟦s15⟧ *si bonum genus est delectabilis*). Likewise 0016 ⟦s7⟧ *Si autem sit privatio id quod opponitur speciei*
+    subject-first (the ruling): "if what is opposed to the species is a privation".
+14. **0016 ⟦p1⟧ ⟦s23⟧ (948A) *An nec quod prius dictum est verum videbitur?*:** the plate prints the question mark (both printings);
+    kept at the same point, the next word *nam* lower-case as printed.
+15. **0016 ⟦p1⟧ ⟦s42⟧ (949A) *quemadmodum scibile est in anima*:** both printings print *scibile*. It construes ("as the knowable is in
+    the soul", the soul being knowable to itself, as the reason clause says); not fired. As printed.
+16. **0016 ⟦p1⟧ ⟦s30⟧ (948B) *nam ut species et genus, velut in duplo et in superioribus, alicujus, enim et duplum et multiplum*:** the
+    plate's comma before *enim* kept in effect; rendered "for as the species, so the genus, as in the double and in the higher ones,
+    of something, for both double and multiple are". *alicujus* printed once, not repeated.
+17. **0014 ⟦p1⟧ ⟦s24⟧ (945A):** the column anchor [0945A] falls inside stamped sentence ⟦s24⟧ before *Amplius, si genus in specie
+    posuit*; the English keeps it there and runs on inside ⟦s24⟧ (no new marker invented).
+18. **Doubled negatives, literal (tier ruling), none flips the English:** 0016 ⟦s13⟧ *quod non bonum non delectabile* "what is not
+    good is not pleasant"; ⟦s18⟧ *si non bonum, non delectabile* "if what is not good is not pleasant"; 0013 ⟦s24⟧ *si … non sit genus
+    …, vel non videatur* "is not, or does not seem to be".
+
+**Two printings (941B–949B):** no difference in the words wherever consulted. Different settings: w2's line breaks agree with ours on
+pp. 465–466 (943–946); its punctuation is tighter (no space before commas). Our p480's heavily inked upper left (949A–B) read on w2
+p468, every word agreeing with the TEI.
+
+**Polarity read, own (0013–0016):** every *non / nec / neque / nisi / nullus (all cases) / nihil / neutrum / nunquam / impossibile*
+counted sentence by sentence against the English (script count, then by eye on the four mismatches: *non ens* → "non-being",
+*neutrum neutrius* → "neither … the other" twice, *nisi* → "except"); none dropped, none added. Of the three `[cj:]`, cruces 1 and 2
+are polarity-bearing (privative *in-* lost to a word division), crux 3 not; none swallows a printed negative.

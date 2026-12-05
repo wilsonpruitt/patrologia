@@ -50,3 +50,25 @@ found, a semicolon on our scan p471 at 933A (*neque quod minus; aut*) where the 
 printing, w2 p459, prints the comma the TEI follows); both construe, the stamped sentence is one unit either way: no patch (crux 7 of
 stint 4 in `src/english/7775/cruces.md`). The three `[cj:]` of this stint (934B, 936C, 939C) stand on both printings and are not
 TEI faults.
+
+## Stint 5 (C10, chunks 0013–0016, cols 941B–949B), read at the plate 2026-12-04
+
+All three are digitization faults: BOTH printings agree against the TEI (our scan `raw/scans/pl064/pl064.pdf`, second printing
+`raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf`). None is an E11 printing difference. The English renders the plate.
+
+| idno | col | chunk / sentence | TEI reads | our scan (first printing) | second printing | kind |
+|---|---|---|---|---|---|---|
+| 7775 | 0942B | 0013 / p2 s13 | `genus paticipare speciem,` | `genus participare speciem,` (p476 right col., clean) | `genus participare speciem,` (w2 p464) | letter dropped by the digitization (non-word) |
+| 7775 | 0945C | 0015 head | `<hi>De genera loci alii.</hi>` | `De genere loci alii.` (p478 left col., CAPUT III subtitle) | `De genere loci alii.` (w2 p466) | letter changed by the digitization; ⚠ changes chunk 0015's `heads` and its Latin `## ` line |
+| 7775 | 0946D | 0015 / p1 s26 | `primum quidem sit` (next line `contrarium speciei sit in dicto genere`) | `primum quidem si` (p478 right col.; last letter inked, 600 dpi shows two letters) | `primum quidem si` (w2 p466, clean) | letter added by the digitization |
+
+Suggested patches (for `data/tei-patches/7775.json` at the next re-chunk; each `find` string occurs once in `sources/pl/tei/7775.xml`,
+on one line, confirmed with `grep -c -F`):
+- `col` = `0942B`, `find` = `genus paticipare speciem`, `replace` = `genus participare speciem`, `why` = "digitization fault:
+  raw/scans/pl064/pl064.pdf p476 col. 942B and the second printing raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf p464 both print
+  'assignatum genus participare speciem'; the TEI drops the r."
+- `col` = `0945C`, `find` = `De genera loci alii.`, `replace` = `De genere loci alii.`, `why` = "digitization fault: pl064.pdf p478
+  and w2 p466 both print the CAPUT III subtitle 'De genere loci alii.', as the subtitles of CAPP. II and IV."
+- `col` = `0946D`, `find` = `tripliciter, primum quidem sit`, `replace` = `tripliciter, primum quidem si`, `why` = "digitization fault:
+  pl064.pdf p478 col. 946D (600 dpi) and w2 p466 both print 'primum quidem si contrarium speciei sit in dicto genere'; the TEI has
+  'sit' for 'si'."
