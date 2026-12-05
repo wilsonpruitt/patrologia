@@ -1,5 +1,11 @@
 # Next session — resume note
 
+## ▶ 2026-12-04 (later) — TIER C8–C10 OPENED: Wilson "C8-10" (Opus, ≈12.5M). C11–C14 NOT approved.
+- Brief `data/briefs/BOETHIUS-TIER-C8-C10-BRIEF.md` (51740455). Idnos: C8 = 7774 (pp. 325–361, (col+11)/2), C9 = 7777 (pp. 39–82,
+  (col+7)/2), C10 = 7775 (pp. 460–≈511; (col+11)/2 through 962, (col+15)/2 by 1003: stint 1 finds the shift).
+- Stint 1 of all three RUNNING (3 at once). ≈10/11/12 stints each, then blind read per work.
+- ⚠ three stint-1s back up/restore coverage.json around chunk-work concurrently: check `git diff data/plate-notes/coverage.json` after.
+
 ## ▶ 2026-12-04 (latest) — TIER C1–C7 LIVE on migne.app (deploy dpl_AxqsWYeXT8u9YZehLFD4ivP8dT9p), englishState ours, pushed 02d7eecb. Next: C8–C14 need "which model, and go".
 - Wilson 2026-12-03: "Let's do C1-7 tonight" (Opus, ≈15M). All seven works translated, blind-read, plate reads merged, DRAFT about + RECENT,
   lookup rebuilt (~/.venvs/collatinus-arm/bin/python scripts/build-lookup.py), preflight OK (0a31eae5). C8–C14 NOT approved.
