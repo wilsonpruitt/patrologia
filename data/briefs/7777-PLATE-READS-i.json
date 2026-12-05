@@ -1,0 +1,71 @@
+{
+ "_note": "Stint-scoped plate-read record, C9i (stint 9) for 7777, 2026-12-04. MERGE INTO data/plate-reads.json under works.7777. Corners read FIRST on every page (p71 = 135/136, p72 = 137/138, p73 = 139/140 with a blotted '140', p74 = 141/142 with both numerals heavily inked: the left reads like '144' even at 600 dpi and is 141 by sequence, running head and w2 p75; p75 = 143/144, p76 = 145/146), all (col+7)/2. Cols 136D ('Post eam quae cunctis', below 'utatur ratione.') to 145B ('separabilis accidentis exempla.', end of chunk 0027) collated WORD BY WORD at 300 dpi (600 dpi at 138C and at the p74 corners) against src/latin/7777 chunks 0025-0027. Second printing corners read on w2 p72 = 135/136, p73 = 137/138, p74 = 139/140, p75 = 141/142, p76 = 143/144, p77 = 145/146 (all (col+9)/2), consulted at 136D, 138C, 139C, 142B, 142D-143A, 144C. No foot notes of any layer on pp. 71-76.",
+ "7777": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 7)/2, corners read on p71-p76",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf, a DIFFERENT PRINTING; PDF page = (column + 9)/2, corners read on w2 p72-p77; consulted at 136D, 138C ('lice.' / 'licet', 'quid sit' / 'quod sit', 'sensibilis'), 139C ('cum sint' / 'dum sint'), 142B ('e converso, diffinitionem; quippe'), 142D-143A ('fiat' / 'fiat :'), 144C ('aeque praedicatur atque praeponitur')",
+  "reads": [
+   {
+    "page": "p71",
+    "from": "0136D",
+    "to": "0136D",
+    "depth": "full for 136D from 'Post eam quae cunctis' to the column foot ('proposita ge-'); everything above was stint 8's",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "135 / 136",
+    "found": "136D collated word by word (0025 p1 s1-s2 to 'proposita ge-'): agrees with the TEI. No notes."
+   },
+   {
+    "page": "p72",
+    "from": "0137A",
+    "to": "0138D",
+    "depth": "full (both columns)",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "137 / 138",
+    "found": "137A-138D collated word by word (0025 whole; 0026 p1 s1-s4 to 'et soli, et'): agree with the TEI. 138C 'lice. cum aliis' on our scan (600 dpi), as the TEI, a non-word; w2 p73 'licet cum aliis': E11, the English has 'although'; pending TEI patch. 138C our 'quid sit', w2 'quod sit' (both construe, ours kept); 'sens bilis' a gap in the sort (TEI 'sensibilis'; w2 clean). No notes."
+   },
+   {
+    "page": "p73",
+    "from": "0139A",
+    "to": "0140D",
+    "depth": "full (both columns)",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "139 / 140 (blotted 140)",
+    "found": "139A-140D collated word by word (0026 p1 s4 end to s39 'sufficiant nunc, inquit,'): agree with the TEI. 139C our 'cum sint', w2 p74 'dum sint' (both construe, ours kept). 140A 'genus ?' printed. 140D 'c·tera' a broken sort (TEI 'cetera'). No notes."
+   },
+   {
+    "page": "p74",
+    "from": "0141A",
+    "to": "0142D",
+    "depth": "full (both columns)",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "141 / 142 (both heavily inked; left reads like '144' at 300 and 600 dpi; 141 by sequence, running head and w2 p75 = 141/142)",
+    "found": "141A-142D collated word by word (0026 p1 s39 end to p4; 0027 p1 s1-s17 to 'ut suprema omnium fiat'): agree with the TEI. 142B 'sed non e converso, diffinitionem; quippe speciei genus suscipere non videtur' on both printings (w2 p75): crux, no marker. 142D ends 'ut suprema omnium fiat' with NO point on our scan, as the TEI; w2 p75 'fiat :'. No notes."
+   },
+   {
+    "page": "p75",
+    "from": "0143A",
+    "to": "0144D",
+    "depth": "full (both columns)",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "143 / 144",
+    "found": "143A-144D collated word by word (0027 p1 s17 end 'nunquam igitur' (lower case, run on) to p5 s13 'nam si non sit ani-'): agree with the TEI. 144C 'aeque praedicatur atque praeponitur' on both printings (w2 p76): crux, no marker. No notes."
+   },
+   {
+    "page": "p76",
+    "from": "0145A",
+    "to": "0145B",
+    "depth": "full for 145A-145B to 'separabilis accidentis exempla.' (end of chunk 0027); the lemma 'Differt autem genus ab accidenti' below it is stint 10's",
+    "date": "2026-12-04",
+    "corners_checked": true,
+    "corners_read": "145 / 146",
+    "found": "145A-145B collated word by word (0027 p5 s13 end to p7 s3): agree with the TEI. No notes."
+   }
+  ]
+ }
+}

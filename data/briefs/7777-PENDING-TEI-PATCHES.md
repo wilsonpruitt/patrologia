@@ -191,3 +191,24 @@ no `⟦p⟧`; ⚠ the segmenter MAY then split s3 at the new point (the English 
  }
 ]
 ```
+
+## Stint 9 (C9i, 2026-12-04), chunks 0025–0027 (136D–145B)
+
+Read at the plate on our scan `raw/scans/pl064/pl064.pdf` (PDF page = (column + 7)/2; corners read first on pp. 71–76) and on the
+second printing `raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf` (PDF page = (column + 9)/2; corners read on w2 pp. 72–77). 138C is an
+E11 case: our scan (p72, read at 600 dpi) prints *lice.* (a point where the *t* should stand), as the TEI, which is not a word; the
+second printing (w2 p73) prints *licet cum aliis*. The English (`src/english/7777/0026.md` s2) ALREADY renders "although", with no
+marker. The find string is copied from `sources/pl/tei/7777.xml` and occurs exactly once there (checked in Python with `xml.count(find)`
+= 1). The patch replaces one word inside sentence s2 and removes a point before a lower-case word the segmenter did not split at, so a
+re-chunk shifts no `⟦p⟧`/`⟦s⟧`.
+
+```json
+[
+ {
+  "col": "0138C",
+  "find": "continent differentiam, lice. cum aliis",
+  "replace": "continent differentiam, licet cum aliis",
+  "why": "E11 (PL 64): our scan p72, col. 138C, read at 600 dpi, prints 'lice. cum aliis' (a point for the final t), as the TEI, which is not a word; the second printing w2 p73 prints 'licet cum aliis'. Patched toward the printing that construes; no marker. Crux 7777 stint 9 no. 1."
+ }
+]
+```
