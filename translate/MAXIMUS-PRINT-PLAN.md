@@ -47,7 +47,7 @@ measured from the built pages where we have the work, else Greek × 1.27 (our me
 | 7691 | Expositio orationis dominicae | PG 90.872–909 | 9,000 | ✅ live | H |
 | 7690 | Expositio in Psalmum LIX | PG 90.856–872 | 3,300 | ✅ live | H |
 | 7696 | Quaestiones ad Theopemptum | PG 90.1393–1400 | 2,000 | ✅ live | H |
-| 7689 | Quaestiones et dubia | PG 90.785–856 prints 79; Declerck (CCSG 10, 1982) has 239 | 10,800 (the 79) + ≈15–22,000 (the rest) | ✅ the 79 live; ⬜ the other ≈160 | H that Migne is partial (web-checked 2026-12-05); L on the size of the rest |
+| 7689 | Quaestiones et dubia | PG 90.785–856 prints 79; Declerck (CCSG 10, 1982) has 239 | 10,800 (the 79) + ≈15–22,000 (the rest) | ✅ the 79 live; ⬜ the other ≈160 | H that Migne is partial (web-checked 2026-12-05). Declerck on disk: Greek text = his pp. 3–171 (pdf 257–425), ≈20–25K Greek words in all by page count, so ≈12–16K beyond Migne's 8.3K → ≈15–20K English to add |
 | 7688 | Quaestiones ad Thalassium (with its scholia) | PG 90.244–785 | ≈126,000 | ⬜ queue #16 | H |
 | 7705 | Ambigua ad Thomam, ad Iohannem | PG 91.1031–1417 | ≈92,000 | ⬜ queue #17 | H |
 | 7706 | Computus ecclesiasticus | PG 19.1217–1280 | ≈15,000 | ⬜ not queued (PG 19 scan: `raw/pg-pdf/019.pdf`, Kraken done) | M |
@@ -104,7 +104,13 @@ recommended (gutter, spine, and volume two would wait on everything).
 trim, paper (cream), type, footnote style, running heads (work title + PG columns), spine and cover system in the Wroot
 palette. Take the Christian Library trade spec as the starting point and decide deliberately.
 
-## 4. The rights question that decides how complete "complete" is  ⚠ Wilson's call
+## 4. The rights question that decides how complete "complete" is — ✅ RULED 2026-12-05
+
+**Wilson, 2026-12-05: "I am confident in the different copyright between transcription of Greek and translation. The
+notes are out of scope."** So: option 2 below. We translate from the critical editions' Greek, publish the English only,
+and do not reproduce the editors' Greek text, apparatus, notes or introductions. The first such source is on disk:
+`raw/maximus-qd-declerck/declerck-ccsg10.pdf` (Declerck, CCSG 10, 1982; 507 pp., gitignored, never published). The rest
+of this section is the question as it stood.
 
 Three genuine pieces have no public-domain Greek: the ≈160 *Quaestiones et dubia* outside Migne (Declerck 1982), the
 *Epistula secunda ad Thomam* (Canart 1964 / Janssens 2002), and possibly the end of Ep. 8 (Devreesse 1937). We would be
@@ -118,6 +124,22 @@ Options:
    the canon; needs the editions in hand (library) and a method note for works with no plate.
 3. Option 1 now, option 2 as a later supplement or second printing.
 This also governs whether the cover may say "complete" (§5).
+
+### 4b. Method for a work with no plate (Quaestiones et dubia from Declerck; later Ep. 2 ad Thomam)
+- **The scan:** a Google Books copy, 575 × 911 px a page, NO text layer. The Greek is a clean modern face and reads at
+  native size (extract with `pdfimages`, not `pdftoppm` upsampling); breathings are the weak point, so a doubtful word is
+  settled from sense and from Migne where Migne has the question.
+- **Declerck's own apparatus is the map:** the margin gives the PG column of every question Migne prints (e.g. Qu. 59 =
+  824BD), the heading gives the other recensions' numbers, and pdf 428 ff. is the *Inter recensiones concordantiae*
+  (his number ↔ Combefis). First job: a table `translate/maximus-quaestiones-dubia/DECLERCK-MAP.tsv`, his 239 units →
+  PG column or "not in Migne". That table says exactly which units are new and gives volume II its order.
+- **No Greek base is transcribed or published.** Translators and blind readers work from the page images, question by
+  question; each English unit carries Declerck's number and page.line as its tag (the role the PG column plays elsewhere).
+  We translate his text, not his notes: `[n:]` notes are ours (scripture references), numbered and anchored as everywhere.
+- **The site:** migne.app's page stays what Migne prints (79, Greek beside English). Whether the other ≈160 also go on the
+  site as English with no Greek is a separate call, after the translation exists.
+- Burn: ≈12–16K Greek words new ≈ 4–6M tokens at the measured Maximus rate, plus the collation of our 79 if 4a = yes.
+  Needs Wilson's "which model, and go".
 
 ## 5. The claim
 
@@ -151,7 +173,7 @@ only after its own check (`MAXIMUS-ENGLISH-STATUS.md` grades that row "medium").
 1. English only in print, Greek on the site? (recommended: yes)
 2. Four volumes as in §3, or two? (recommended: four)
 3. Documents volume C in or out? (recommended: in, as an appendix to IV)
-4. Rights option 1, 2 or 3 in §4? (recommended: 3)
+4. ✅ Rights: option 2 (ruled 2026-12-05, §4). New call it opens: **4a.** in print, is the whole *Quaestiones et dubia* set from Declerck's text and order, with our 79 revised against it (recommended), or Migne's 79 as they stand plus the other ≈160 from Declerck?
 5. Go for Step 0 (Sonnet, ≈0.3–0.5M)?
 6. Print licence: conventional copyright or CC BY-NC?
 
