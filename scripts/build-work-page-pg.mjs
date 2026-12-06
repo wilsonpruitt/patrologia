@@ -513,7 +513,10 @@ const PG_BLOCK = `
    on, while the PG builder strips+re-adds this block by the header line above,
    so there is never a duplicate. Keep the two copies in sync or every rebuild
    flips the file back and forth. */
-.coltext.greek { font-family: var(--didot); font-size: .98rem; line-height: 1.72; }
+.coltext.greek { font-family: var(--didot); font-size: .9rem; line-height: 1.6; }
+.col-rules:has(.coltext.greek) { grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); } /* Greek runs wider than Latin: its own split */
+.col-rules:has(.coltext.greek)::before { left: calc((100% - 3rem) / 2.2 + 1.5rem); }
+@media (max-width: 760px) { .col-rules:has(.coltext.greek) { grid-template-columns: minmax(0, 1fr); } }
 .colpair { border-top: 0; padding-top: .4rem; }
 .columns .colpair:first-child { border-top: 2px solid var(--encre); padding-top: 1.4rem; }
 `;

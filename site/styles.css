@@ -276,13 +276,13 @@ a { color: inherit; }
 .columns {
   max-width: 72rem; margin: 2.4rem auto 0; padding: 0 2rem;
 }
-.col-rules {
-  display: grid; grid-template-columns: 1fr 1fr; gap: 3.4rem;
+.col-rules { /* uneven split (Wilson 2026-12-06, the Wyclif measure): the English runs ~1.3x the source's words, so it gets the wider column */
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); gap: 3rem;
   border-top: 2px solid var(--encre);
   position: relative;
 }
 .col-rules::before { /* Migne's center rule */
-  content: ""; position: absolute; top: 0; bottom: 0; left: 50%;
+  content: ""; position: absolute; top: 0; bottom: 0; left: calc((100% - 3rem) / 2.35 + 1.5rem);
   border-left: 1px solid var(--rule);
 }
 .col-head {
@@ -292,7 +292,7 @@ a { color: inherit; }
 }
 .coltext p { margin-bottom: 1em; text-align: justify; hyphens: auto; }
 .coltext .praef { font-variant: small-caps; letter-spacing: .12em; }
-.coltext.latin { font-size: 1.02rem; font-feature-settings: "locl" 0; } /* modern u, as Migne printed */
+.coltext.latin { font-size: .93rem; line-height: 1.6; font-feature-settings: "locl" 0; } /* modern u, as Migne printed */
 .coltext.english { font-size: 1.05rem; }
 .coltext .draft-note { font-size: .85rem; font-style: italic; color: var(--encre-douce); }
 
@@ -321,7 +321,7 @@ a { color: inherit; }
   .bar nav { gap: .5rem .9rem; flex-wrap: wrap; }
   .titlepage, .resolver, .recent, .ledger, .columns, .apparatus { padding-left: 1rem; padding-right: 1rem; }
   .ledger { grid-template-columns: 1fr; gap: 1.4rem; }
-  .col-rules { grid-template-columns: 1fr; gap: 0; }
+  .col-rules { grid-template-columns: minmax(0, 1fr); gap: 0; }
   .col-rules::before { display: none; }
   .coltext.latin { border-bottom: 1px solid var(--rule); padding-bottom: 1.5rem; margin-bottom: 1.5rem; }
   .anchor { float: none; display: inline-block; margin: 0 .5em 0 0; border-right: 0; border-bottom: 2px solid var(--dorure); width: auto; padding: 0 .1rem; }
@@ -855,7 +855,10 @@ a { color: inherit; }
    on, while the PG builder strips+re-adds this block by the header line above,
    so there is never a duplicate. Keep the two copies in sync or every rebuild
    flips the file back and forth. */
-.coltext.greek { font-family: var(--didot); font-size: .98rem; line-height: 1.72; }
+.coltext.greek { font-family: var(--didot); font-size: .9rem; line-height: 1.6; }
+.col-rules:has(.coltext.greek) { grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); } /* Greek runs wider than Latin: its own split */
+.col-rules:has(.coltext.greek)::before { left: calc((100% - 3rem) / 2.2 + 1.5rem); }
+@media (max-width: 760px) { .col-rules:has(.coltext.greek) { grid-template-columns: minmax(0, 1fr); } }
 .colpair { border-top: 0; padding-top: .4rem; }
 .columns .colpair:first-child { border-top: 2px solid var(--encre); padding-top: 1.4rem; }
 
