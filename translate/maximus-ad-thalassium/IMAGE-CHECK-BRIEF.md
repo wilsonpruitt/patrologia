@@ -57,8 +57,8 @@ No other files to edit, no web, no agents. Final message, short: sheets done, co
 
 ## Migne's apparatus in this text
 - Square brackets are printed text with Latin sigla («[Fr. …]», «[al. …]», «[ἄλλ. …]», supplements «[… δηλονότι]», deletions): settle a bracket row by reading the
-  whole bracket on the plate and give it all as `plate=`, siglum included (e.g. `plate=[Fr._ἀναβιβάζει]`). A lone «]» at a line end with nothing on the plate
-  = **P if the plate has no bracket** (comment `no_bracket`), R if the plate prints one.
+  whole bracket on the plate and give it all as `plate=`, siglum included (e.g. `plate=[Fr._ἀναβιβάζει]`). A lone «]» at a line end: if the plate has NO bracket and the
+  reading leaves it out = **R** (comment `no_bracket`); if the plate prints a bracket = P (or R with `plate=` if the reading kept it).
 - **Question and scholion numerals** (kind `heading`): read the numeral on the plate. Q23 and Q48 heads, «ερΟτησιΣ Δʹ» (Q64), «eρτσις sε»» (Q65), and scholion
   numerals κʹ twice / κθαʹ / ϛʹ etc. — if the plate prints a WRONG numeral it is M (`plate=<numeral>`); if the plate prints the sequence number, R.
 - **Settled by the coordinator, don't re-argue:** p364 «Τὸ λεῖπον ὧδε χεὶρ χαράττει Μαξίμου …» is in Migne's Latin foot note (apparatus); the two colophons
