@@ -42,10 +42,10 @@ sheet	slot	chunk	tag	printed	reading	kind	verdict	comment
 011	1	cp-001	p0618.56	πρώτου	πρύτου	witness	P	alt clear πρώτου
 011	2	cp-001	p0619.01	Α	—	stray	R	own crop band A in gutter line 1
 011	3	cp-001	p0619.02	καὶκύκλον	καὶ κύκλον	space	R	
-011	4	cp-001	p0619.06	Τίς ἡ ἀπὸ ιθʹ … ἀπὸ πρώτης	Τίς ἡ ἀπὸ ιθʹ (ἀρχή?) … ἀπὸ πρώτου?	doubt	P	plate prints Τίς+call 58 ἡ ἀπὸ ιθʹ…πρώτης; FOOT p619 reads 58 Deest αἰτία (Migne supplies the missing noun: αἰτία not ἀρχή) → apparatus+English heading
+011	4	cp-001	p0619.06	Τίς ἡ ἀπὸ ιθʹ … ἀπὸ πρώτης	Τίς ἡ ἀπὸ ιθʹ (ἀρχή?) … ἀπὸ πρώτου?	doubt	P	plate prints Τίς+call ἡ ἀπὸ ιθʹ…πρώτης; FOOT p619 first note Deest αἰτία (call digits blotted; by sequence 55, p620 has 57, p621 58-62): Migne supplies the missing noun αἰτία → apparatus+English heading
 012	1	cp-001	p0619.06	ἀλλ᾿	ἀλλλ´	witness	P	
 012	2	cp-001	p0619.12	προτελεύτῳ	προτελευταίῳ	ocr	M	both scans clear plate=προτελεύτῳ
-012	3	cp-001	p0619.17	τὰ μὲν	κατὰ μὲν	doubt	P	plate prints τὰ+call (digits blotted; by foot order 59) μὲν; FOOT 59 f. κατά = Migne's own conjecture supports κατὰ → apparatus
+012	3	cp-001	p0619.17	τὰ μὲν	κατὰ μὲν	doubt	P	plate prints τὰ+call (blotted; by sequence 56) μὲν; FOOT p619 second note f. κατά = Migne's own conjecture supports κατὰ → apparatus
 012	4	cp-001	p0619.18	εἰσιέναν	εἰσιέναι	ocr	R	final ι heavy but ι
 013	1	cp-001	p0619.22	παρείσβασιν	παρείσβαπον	witness	P	
 013	2	cp-001	p0619.25	ἀπλῶς	ἁπλῶς	ocr	?	breathing 1bit
@@ -83,3 +83,67 @@ sheet	slot	chunk	tag	printed	reading	kind	verdict	comment
 021	2	cp-002	p0621.09	περιττῆς	περττῆς	witness	P	
 021	3	cp-002	p0621.11	περιττεύουσα	περττεύουσα	witness	P	
 021	4	cp-002	p0621.13	Γʹ.	Ιʹ.	heading	R	chapter numeral Iʹ. printed, both copies
+022	1	cp-002	p0621.15	συλλείψεως»	ἐλλείψεως	doubt	P	plate prints συλλείψεως+call 59 (the » is the call); FOOT p621 59 f. ἐλλείψεως = Migne's conjecture supports the reading → apparatus
+022	2	cp-002	p0621.15	σθʹ	σθʹ	doubt	R	both copies σθʹ
+022	3	cp-002	p0621.17	μῖαν	μίαν	ocr	R	gray (sheet 023 slot 1) shows an acute on μίαν; the alt bar is a 1bit artefact
+022	4	cp-002	p0621.17	τνγʹ	τνγʹ	doubt	R	both copies τνγʹ
+023	1	cp-002	p0621.18	ἐμβολίμοις	ἐμβολέμοις	witness	P	
+023	2	cp-002	p0621.20	δ᾿	δʹ	ocr	R	numeral sign same shape as χβʹ on the next line, both copies; Latin iv die Aprilis
+023	3	cp-002	p0621.21	(τῆς τε)	τῆς τε	doubt	P	BRACKET both copies print round parentheses Ἐξ οὗ (τῆς τε) τῶν ἐμβολίμων ἡ ἀρτιότης; no siglum plate=(τῆς τε)
+023	4	cp-002	p0621.21	ἐμβολίμων	ἑμβολέμων	witness	P	
+024	1	cp-002	p0621.27	κὰν	κἂν	ocr	R	
+024	2	cp-002	p0621.29	ΙΑʹ.	(nothing)	witness	P	chapter numeral ΙΑʹ. printed both copies
+024	3	cp-002	p0621.29	πεντάπλωσιν καὶ ἑξάπλωσιν	πεντάπλωιν καὶἐξάπλωιν	witness	P	
+024	4	cp-002	p0621.30	αυ-τῆς	αὐ-τῆς	ocr	R	breathing visible; call 60 after αὐτῆς (foot 60 f. οὕται τὴν αὐτήν)
+025	1	cp-002	p0621.34	κέκτηται	κέκτηνται	doubt	P	plate prints κέκτη-ται+call 62; FOOT p621 62 f. κέκτηνται = Migne's conjecture → apparatus
+025	2	cp-002	p0621.35	Τʹ γὰρ νγʹ	τνγʹ γὰρ	doubt	P	both copies print Τʹ γὰρ νγʹ (numeral split by γάρ as set; value 353 stands) plate=Τʹ γὰρ νγʹ
+025	3	cp-002	p0621.37	Δεκεμβρί͂ου	Δεκεμβρίου	ocr	R	
+025	4	cp-002	p0621.40	ἐκεῖνων	ἐκείνων	ocr	R	gray shows acute; alt bar is 1bit
+026	1	cp-002	p0621.46	ΠΒʹ.	ΙΒʹ.	heading	R	chapter numeral ΙΒʹ. both copies
+026	2	cp-002	p0621.47	τρόπον	τρόπον·	ocr	R	raised point visible on gray, faint or lost on alt
+026	3	cp-002	p0621.51	ἑνδεκαιδέκατον	ἑνδέκατον	doubt	M	both copies print the word whole; sense ἑνδέκατον (Latin undecimo) plate=ἑνδεκαιδέκατον
+026	4	cp-002	p0621.56	ιθʹ·	(nothing)	witness	P	
+027	1	cp-002	p0621.57	τοῦ	οῦ	witness	P	
+027	2	cp-002	p0622.01	πράγματι.Πῶς	πράγματι. Πῶς	space	R	
+027	3	cp-002	p0622.01	ἡΑ	ἡ	stray	R	ἡ then band A in gutter
+027	4	cp-002	p0622.05	ψ̔ῆφον	ψῆφον	ocr	R	no breathing on ψ
+028	1	cp-002	p0622.05	ἐκ]	ἐκ	doubt	R	BRACKET both copies print ἐκ at line end with NO bracket; the ] is OCR noise plate=ἐκ
+028	2	cp-002	p0622.06	ἐπικλήσεως«	ἐπικλήσεως (ἐπιθήκης?)	doubt	P	plate prints ἐπικλήσεως+call 63 (the « is the call); FOOT p622 63 f. ἐπικτίσεως (Migne's conjecture, not ἐπιθήκης) → apparatus+T note
+028	3	cp-002	p0622.07	τὸ «	τῷ	doubt	P	plate prints τὸ+call 64 (the « is the call); FOOT p622 64 f. τῷ supports reading → apparatus
+028	4	cp-002	p0622.12	ἑξηκοστῶν	ἑξηκστῶν	witness	P	
+029	1	cp-002	p0622.14	ἑξηκοστὰ,	ἑξηκστὰ,	witness	P	
+029	2	cp-002	p0622.16	Β	—	stray	R	
+029	3	cp-002	p0622.18	ζ	ζʹ	ocr	R	numeral sign printed both copies
+029	4	cp-002	p0622.18	λεʹ·	λεʹ	ocr	R	alt shows a speck after λεʹ, gray shows no point
+030	1	cp-002	p0622.22	ἀναστασίαν	ἀκαταστασίαν	doubt	P	both copies print ἀναστασίαν+call 65; FOOT p622 65 f. ἀστασίαν (Migne's conjecture is ἀστασίαν, not ἀκαταστασίαν) → apparatus+T note
+030	2	cp-002	p0622.23	σφάλμα. Λό-γος	σφάλμα.ό- γος	witness	P	
+030	3	cp-002	p0622.28	ιϛʹ	ιϛʹ	doubt	R	both copies ιϛʹ (ϛ glyph)
+030	4	cp-002	p0622.29	ἐπαδρομὴν	ἐπιδρομὴν	ocr	R	
+031	1	cp-002	p0622.31	τοῖςΣ	τοῖς	stray	R	τοῖς then band C
+031	2	cp-002	p0622.31	αἰτίαν	τίαν	witness	P	
+031	3	cp-002	p0622.37	Πʹ.	ΙΓʹ.	heading	R	chapter numeral ΙΓʹ. both copies
+031	4	cp-002	p0622.38	ψηφί-ζεσθαι	ψηφί- ζασθαι	witness	P	
+032	1	cp-002	p0622.39	ἄλλως	ἄλλω	witness	P	
+032	2	cp-002	p0622.44	Ἀπρίλιος,	Λπρίλιος,	witness	P	
+032	3	cp-002	p0622.47	[ἥλιον]	—	doubt	P	BRACKET both copies print κατὰ τὸν ζωδιακὸν [ἥλιον] ὁ λεγόμενος παρὰ τοῖς ἔξω Κριός. square brackets, no siglum, no note call plate=[ἥλιον]
+032	4	cp-002	p0622.47	ζωδιακὸν	ζωδιαὸν	witness	P	
+033	1	cp-002	p0622.48	ἐ̔́τος	ἔτος	ocr	R	
+033	2	cp-002	p0622.48	αὐτοῖς	αὐτοῖς (αὐτῆς?)	doubt	P	both copies αὐτοῖς
+033	3	cp-002	p0622.49	ἐλλείψει	ἐλλέψει	witness	P	
+033	4	cp-002	p0622.50	ἕναs̔	ἕνα	ocr	R	the intrusion is note call 66 after ἕνα; FOOT p622 66 f. οὐ καθ' ἕνα, 67 (after ἀρχὴν) f. τὴν ἀρ. → apparatus
+034	1	cp-002	p0622.51	ἀρχὴν̔	ἀρχὴν	ocr	R	the mark is call 67
+034	2	cp-002	p0622.54	νεομηνίας	νεομηνίαν	ocr	P	both copies print λοιπὸν τὴν+call 68 τῶν αὐτῆς νεομηνίας ἐτῶν; FOOT p622 68 f. τὴν ἀρχήν = Migne supplies ἀρχήν, which keeps νεομηνίας genitive → apparatus; English should follow
+034	3	cp-002	p0622.56	ἐμβολίμων	εμβολέμων	witness	P	
+034	4	cp-002	p0623.02	ψηφίζηται.Καὶ	ψηφίζηται. Καὶ	space	R	
+035	1	cp-002	p0623.03	ἡλίου	ἡλο	witness	P	
+035	2	cp-002	p0623.04	ἑαυτὸν»	ἑαυτῷ	ocr	P	both copies print ἑαυτὸν+call 69 (the » is the call); FOOT p623 69 f. ἑαυτῷ = Migne's conjecture supports reading → apparatus
+035	3	cp-002	p0623.04	ὅμοιος	̔́μιος	witness	P	
+035	4	cp-002	p0623.09	εἰκάδι τρίτῃ	εἰκάδι τρίτῃ	doubt	R	both copies εἰκάδι τρίτῃ
+036	1	cp-002	p0623.11	εἰκάδα δευτέραν	εἰκάδα δευτέραν	doubt	R	both copies
+036	2	cp-002	p0623.12	ἐμβολίμων.	gray has + DεPα. after this word	witness	P	nothing after ἐμβολίμων. then heading Περὶ τοῦ Πασχαλίου μηνός.
+036	3	cp-002	p0623.14	Λεῖ	Δεῖ	ocr	R	alt Δ blotted, gray clear Δεῖ; chapter numeral ΙΔʹ.
+036	4	cp-002	p0623.19	δὲ	δ̓̀	witness	P	
+037	1	cp-002	p0623.21	ὁλόκληρος, τουτ-ἐστι	ὁ̓λόκεληρος, τουτ- έ̓στι	witness	P	
+037	2	cp-002	p0623.23	τε	τι	witness	P	
+037	3	cp-002	p0623.29	ʹἔχουσι	ἔχουσι	stray	R	no prime; band C in gutter
+037	4	cp-002	p0623.29	δὲ	(nothing)	witness	P	τὸ δὲ printed both copies
