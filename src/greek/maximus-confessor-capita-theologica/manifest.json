@@ -1,0 +1,186 @@
+{
+  "workKey": "maximus-confessor-capita-theologica",
+  "series": "pg",
+  "volume": 90,
+  "title": "Capita theologica et oeconomica",
+  "titleEn": "Chapters on Theology and the Economy",
+  "authors": [
+    "Maximus the Confessor"
+  ],
+  "citRange": "PG 90, 1083–1176",
+  "chunkCount": 12,
+  "greekSource": "ours-kraken",
+  "builtBy": "scripts/kt-to-site.py (kt method: translated before site chunking; cuts are the translators')",
+  "chunks": [
+    {
+      "chunk": 1,
+      "file": "0001.md",
+      "source": "ct-001",
+      "colFirst": "1084",
+      "colLast": "1089",
+      "words": 1120,
+      "pdfPages": [
+        555,
+        556,
+        557,
+        558
+      ]
+    },
+    {
+      "chunk": 2,
+      "file": "0002.md",
+      "source": "ct-002",
+      "colFirst": "1092",
+      "colLast": "1097",
+      "words": 1255,
+      "pdfPages": [
+        559,
+        560,
+        561,
+        562
+      ]
+    },
+    {
+      "chunk": 3,
+      "file": "0003.md",
+      "source": "ct-003",
+      "colFirst": "1100",
+      "colLast": "1105",
+      "words": 1407,
+      "pdfPages": [
+        563,
+        564,
+        565,
+        566
+      ]
+    },
+    {
+      "chunk": 4,
+      "file": "0004.md",
+      "source": "ct-004",
+      "colFirst": "1108",
+      "colLast": "1113",
+      "words": 1317,
+      "pdfPages": [
+        567,
+        568,
+        569,
+        570
+      ]
+    },
+    {
+      "chunk": 5,
+      "file": "0005.md",
+      "source": "ct-005",
+      "colFirst": "1116",
+      "colLast": "1121",
+      "words": 1094,
+      "pdfPages": [
+        571,
+        572,
+        573,
+        574
+      ]
+    },
+    {
+      "chunk": 6,
+      "file": "0006.md",
+      "source": "ct-006",
+      "colFirst": "1124",
+      "colLast": "1129",
+      "words": 1530,
+      "pdfPages": [
+        575,
+        576,
+        577,
+        578
+      ]
+    },
+    {
+      "chunk": 7,
+      "file": "0007.md",
+      "source": "ct-007",
+      "colFirst": "1132",
+      "colLast": "1137",
+      "words": 1412,
+      "pdfPages": [
+        579,
+        580,
+        581,
+        582
+      ]
+    },
+    {
+      "chunk": 8,
+      "file": "0008.md",
+      "source": "ct-008",
+      "colFirst": "1140",
+      "colLast": "1145",
+      "words": 1410,
+      "pdfPages": [
+        583,
+        584,
+        585,
+        586
+      ]
+    },
+    {
+      "chunk": 9,
+      "file": "0009.md",
+      "source": "ct-009",
+      "colFirst": "1148",
+      "colLast": "1153",
+      "words": 1288,
+      "pdfPages": [
+        587,
+        588,
+        589,
+        590
+      ]
+    },
+    {
+      "chunk": 10,
+      "file": "0010.md",
+      "source": "ct-010",
+      "colFirst": "1156",
+      "colLast": "1161",
+      "words": 1490,
+      "pdfPages": [
+        591,
+        592,
+        593,
+        594
+      ]
+    },
+    {
+      "chunk": 11,
+      "file": "0011.md",
+      "source": "ct-011",
+      "colFirst": "1164",
+      "colLast": "1169",
+      "words": 1471,
+      "pdfPages": [
+        595,
+        596,
+        597,
+        598
+      ]
+    },
+    {
+      "chunk": 12,
+      "file": "0012.md",
+      "source": "ct-012",
+      "colFirst": "1172",
+      "colLast": "1176",
+      "words": 811,
+      "pdfPages": [
+        599,
+        600,
+        601
+      ]
+    }
+  ],
+  "colFirst": "1084",
+  "colLast": "1176",
+  "words": 15605
+}

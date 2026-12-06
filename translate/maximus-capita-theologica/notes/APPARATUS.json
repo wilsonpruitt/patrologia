@@ -1721,23 +1721,6 @@
   },
   {
    "page": "p-0600",
-   "series": "numbered",
-   "marker": "72",
-   "markerState": "read",
-   "text": "Psal. lxxxi, 1.",
-   "where": "foot",
-   "column": "latin",
-   "anchorWord": "deorum",
-   "anchorLine": "7. Deus stetit in synagoga deorum ⁷². Ac vide an-",
-   "note": "speckled page; digits small but read",
-   "_file": "5",
-   "latinWord": "deorum",
-   "chunks": [
-    "ct-012"
-   ]
-  },
-  {
-   "page": "p-0600",
    "series": "asterisk",
    "marker": "*",
    "markerState": "read",
@@ -1923,10 +1906,11 @@
   },
   "ct-012": {
    "4": "Psal. c, 8.",
-   "5": "ibid. 2.",
-   "6": "ibid. 1.",
-   "10": "Matth. v, 8.",
-   "13": "Joan. i, 10."
+   "6": "ibid. 2.",
+   "7": "ibid. 1.",
+   "11": "Matth. v, 8.",
+   "14": "Joan. i, 10.",
+   "18": "Psal. lxxxi, 1."
   }
  }
 }

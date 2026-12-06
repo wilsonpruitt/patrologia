@@ -39,8 +39,9 @@ p-0588	35	χω-]	χω-	HAND (coordinator/plate or table, not a table row): stray
 p-0588	45	αἰνι-]	αἰνι-	HAND (coordinator/plate or table, not a table row): stray column rule «]» at the line end (image check: stray, mark at line end)
 p-0589	1	Αλίας συντ	λίας συντ	HAND (coordinator/plate or table, not a table row): band letter A glued to the line (ποικι-|λίας)
 p-0589	17	δυ-]	δυ-	HAND (coordinator/plate or table, not a table row): stray column rule «]» at the line end (image check: stray, mark at line end)
-p-0590	34	[r.	[Fr. et quidam Regii	HAND (coordinator/plate or table, not a table row): bracket as the plate prints it (siglum from the image check plate= comment / the apparatus readers): 
+p-0590	34	[r.	φρυσσομένοις [Fr. et quidam Regii	HAND (coordinator/plate or table, not a table row): bracket as the plate prints it (siglum from the image check plate= comment / the apparatus readers): plate prints «φρυσ-|σομένοις [Fr. et quidam Regii φυσσωμένοις]»: the printed participle φρυσσομένοις restored (blind read R3 on p0590; BLIND-FIXES R3 F1)
 p-0590	39	σο-]	σο-	HAND (coordinator/plate or table, not a table row): stray column rule «]» at the line end (image check: stray, mark at line end)
+p-0559	19	φαινομένῳ».	φαινομένω.	HAND (coordinator/plate or table, not a table row): I.21: stray guillemet out; the plate (p0559.19, seen 2026-12-06) prints ω then a raised stub, no full ν, no subscript: kept as the dative ending printed, listed in PRINT-ERRORS (M) — sense φαινομένων (BLIND-FIXES R1 lead)
 p-0592	32	[τεθεᾶσθαι]	[unus Reg. τεθεᾶσθαι]	HAND (coordinator/plate or table, not a table row): bracket as the plate prints it (siglum from the image check plate= comment / the apparatus readers): 
 p-0593	9	[νόημα]	[unus Reg. νόημα]	HAND (coordinator/plate or table, not a table row): bracket as the plate prints it (siglum from the image check plate= comment / the apparatus readers): 
 p-0563	30	[r. ἐνεργουμένοις]	[Fr. ἐνεργουμένοις]	HAND (coordinator/plate or table, not a table row): bracket as the plate prints it (siglum from the image check plate= comment / the apparatus readers): siglum Fr. (the plate= comment)
@@ -48,6 +49,7 @@ p-0598	43	τὴν προ	τὴν προσ-	HAND (coordinator/plate or table, not
 p-0596	52	συντήρης	συντήρη-	HAND (coordinator/plate or table, not a table row): image-check R / plate (kt-apply NOT FOUND): συντήρη-|σιν
 p-0596	22	πέφυxεν	πέφυκεν	HAND (coordinator/plate or table, not a table row): Latin x for κ
 p-0600	9	πρὸς ἐπι	πρὸς ἐπί-	HAND (coordinator/plate or table, not a table row): image-check R / plate (kt-apply NOT FOUND): ἐπί-|δειξιν
+p-0600	30	δαϊός ἐστι	δαῖός ἐστι	HAND (coordinator/plate or table, not a table row): HAND: plate p0600 seen by coordinator (Migne prints δαῖός, circumflex on the iota; Ἰρυ-δαῖός)
 p-0600	51	θʹ. Er.	θʹ. Fr.	HAND (coordinator/plate or table, not a table row): siglum Fr. (plate seen, image check: sch. 9 «Fr.»)
 p-0599	1	(μετάπ)τωσιν	μετάπτωσιν	HAND (coordinator/plate or table, not a table row): image check R: μετάπτωσιν (witness)
 p-0557	33	καιό·	κατα-	HAND (coordinator/plate or table, not a table row): image-check R / plate (kt-apply NOT FOUND): κατα-|στήσειε (right-edge blot)
@@ -348,6 +350,7 @@ p-0599	25	Ϟ	ϟ	HAND (plate seen, applied after the table rows): koppa numeral (
 p-0599	33	Ϟ	ϟ	HAND (plate seen, applied after the table rows): koppa numeral (90-99) in the plate's form ϟ (the table rows wrote the capital Ϟ)
 p-0599	43	Ϟ	ϟ	HAND (plate seen, applied after the table rows): koppa numeral (90-99) in the plate's form ϟ (the table rows wrote the capital Ϟ)
 p-0600	8	ΣΧΟΛΙΑ	ΣΧΟΛΙΑ.	HAND (plate seen, applied after the table rows): heading as the plate prints it (the asterisk call stripped; the foot note is on the cruces page)
+p-0600	9	ἐπιτυγχανόντων τῶν	ἐπιτυγχανόντων τινῶν τῶν	HAND (plate seen, applied after the table rows): scholion 1: the plate prints τινῶν (blind read R3 on p0600; BLIND-FIXES R3 F6)
 p-0582	37	. κθʹ.	.¶κθʹ.	paragraph break before a chapter / scholion numeral that stands mid-line (placed from the numeral)
 p-0568	1	κόσμος,ἰδίοις	κόσμος ἰδίοις	HAND (plate seen, applied after the table rows): the lettered call (m) after κόσμος was read as a comma
 p-0559	1	γνώσεως,	γνώσεως (1),	scholion key (1) as printed in the Greek text (kept: it keys anonymous scholion; apparatus reader orphanCall row; position chosen by the reader's anchorLine; see ct-calls.py)

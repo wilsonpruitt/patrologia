@@ -13,7 +13,7 @@
   "colFirst": 1084,
   "colLast": 1176,
   "counts": {
-    "scripture": 134,
+    "scripture": 135,
     "fontes": 0,
     "unparsed": 0,
     "bands": 174
@@ -1868,6 +1868,17 @@
         "b",
         "c"
       ]
+    },
+    {
+      "refKey": "Ps.81.1",
+      "refDisplay": "Psal. lxxxi, 1.",
+      "column": "1173",
+      "chunk": 12,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c"
+      ]
     }
   ],
   "fontes": [],
@@ -2746,7 +2757,7 @@
   ],
   "proseNotes": [],
   "cruces": {
-    "count": 206,
+    "count": 207,
     "file": "src/english/maximus-confessor-capita-theologica/cruces.md"
   },
   "note": "Citations harvested from the ENGLISH chunks — a PG work's Greek source (Calfa, or our own plate OCR of the Greek column) carries no note layer, so Migne's footnotes reach the corpus only through the translator's [n: …] markers. Columns indexed with Greek+English incipits. Pattern-4 [f: …] locators are not harvested for PG (no validating Latin twin).",

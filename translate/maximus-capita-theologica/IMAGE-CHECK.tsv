@@ -40,7 +40,7 @@ sheet	slot	chunk	tag	printed	reading	kind	verdict	comment
 002	22	ct-002	p0562.22	Ιορδάνην	Ἰορδάνην	ocr	R	
 002	23	ct-002	p0562.26	καʃ τὰ	κα-τὰ	ocr	R	
 002	24	ct-002	p0562.28	ἅμαρτίας	ἁμαρτίας	ocr	R	
-002	3	ct-002	p0559.19	φαινομένῳ».	φαινομένων.	ocr	?	worn sort omega then raised stub no full nu
+002	3	ct-002	p0559.19	φαινομένῳ».	φαινομένων.	ocr	M	plate (seen 2026-12-06, blind-fix pass) prints omega then a raised stub, no full nu, no subscript: Migne prints φαινομένω for φαινομένων (worn final nu); earlier verdict ? superseded
 002	4	ct-002	p0559.46	κακου-γίαν.	κακουρ-γίαν.	ocr	R	
 002	5	ct-002	p0560.02	διέφθει·	διέφθειρε·	ocr	R	
 002	6	ct-002	p0560.13	ε-Β ριδρόμους	περι-δρόμους	ocr	R	
@@ -364,8 +364,8 @@ sheet	slot	chunk	tag	printed	reading	kind	verdict	comment
 016	11	ct-012	p0600.27	Κα-σαρος	Καί-σαρος	ocr	R	iota present mark type unclear
 016	12	ct-012	p0600.28	Ηρώδῃ	Ἡρώδῃ	ocr	R	breathing present type by word
 016	13	ct-012	p0600.28	ὁπόκειται	ὑπόκειται	ocr	M	first letter closed round like omicron
-016	14	ct-012	p0600.29	Ἰρυ-δαϊός	Ἰου-δαῖός	ocr	?	diacritic 1bit on iota but Iou visible not Iru
-016	15	ct-012	p0600.30	προδιδρὺς	προδιδοὺς	ocr	?	speckle below omicron or rho descender p0600
+016	14	ct-012	p0600.29	Ἰρυ-δαϊός	Ἰου-δαῖός	ocr	M	Migne prints Iru (ρυ for ου); plate-read by blind reader R3 2026-12-06 (p0600); earlier verdict ? superseded; plate=Ἰρυ-δαῖός (coordinator)
+016	15	ct-012	p0600.30	προδιδρὺς	προδιδοὺς	ocr	M	Migne prints rho for omicron; plate-read by blind reader R3 2026-12-06 (p0600); earlier verdict ? superseded
 016	16	ct-012	p0600.35	τοῦτων	τούτων	ocr	R	
 016	17	ct-012	p0600.35	ἐ̔́ξω	ἔξω	ocr	R	
 016	18	ct-012	p0600.39	ὣς	ὡς	ocr	?	breathing 1bit single blob
