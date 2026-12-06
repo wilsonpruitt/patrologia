@@ -13,7 +13,7 @@ Each row still needs its own "which model, and go?".
 | # | work | PG | Greek words | for | est. burn |
 |---|---|---|---|---|---|
 | R1 | #13 Capita theologica et oeconomica | 90.1084–1173 | 14,708 | vol. II | ≈ 5–6M |
-| R2 | Computus ecclesiasticus (CPG 7706) | 19.1217–1280 (Kraken text on disk) | ≈ 12,000 (measure) | vol. II | ≈ 4–5M |
+| R2 | Computus ecclesiasticus (CPG 7706) | 19.1217–1280 (alt scan pp. 616–647; the grayscale scan lacks 3 pages; SCOPED 2026-12-06, blocked on figures: `maximus-computus/RUN.md`) | 12,637 (measured) | vol. II | ≈ 4.3M chain + tables/port ≈ 5.1–5.6M |
 | R3 | #16 Quaestiones ad Thalassium (+ scholia) | 90.244–785 | 99,443 | vol. III | ≈ 33–40M |
 | R4 | #17 Ambigua ad Thomam + ad Iohannem | 91.1031–1417 | 72,766 | vol. IV | ≈ 24–29M (run Eriugena's *Versio Ambiguorum*, `ERIUGENA-QUEUE.md` E6, beside it) |
 | R5 | Additamenta (Epifanovich 1917, CPG 7707) | not on disk | ≈ 8,000? | vol. IV | ≈ 3M; fetch first, item-by-item authenticity |

@@ -1,0 +1,415 @@
+{
+ "volume": 19,
+ "file": "raw/pg-alt/019--patrologia-volumes.pdf",
+ "work": "maximus-computus (pdf pp. 616–647 = cols 1217–1280; p615 / p648 bracket it) — added 2026-12-06",
+ "colRange": [
+  1213,
+  1286
+ ],
+ "method": "2026-12-06 (Opus, scoping the Computus). TWO SCANS of PG 19 are on disk and they are NOT interchangeable. (1) raw/pg-pdf/019.pdf = archive.org patrologicursus04migngoog (Google, grayscale, 750 pp.; whole-volume Kraken at raw/kraken/pg-019/). Corners read at the plate, every page 630–672: p636 = 1217/1218 (title of the Computus below the index of authors to Gaza's De mensibus) … p654 = 1253/1254 → col = 2×page − 55 for pp. 630–654; then p655 = 1257/1258, p663 = 1273/1274, p664 = 1277/1278, p665 = 1281/1282 (ISAACI), p667 = 1285/1286, p668 = 1289/1290. So this scan LACKS FOUR PAGES: cols 1255–1256, 1275–1276, 1279–1280 (all inside the Computus) and 1287–1288 (Isaac Argyrus). Each gap shows as two running heads of the same kind in a row (S. MAXIMI … / S. MAXIMI …), and the alternation is otherwise unbroken. Not duplicate leaves: missing ones. (2) raw/pg-alt/019--patrologia-volumes.pdf = archive.org patrologia-volumes/019.pdf (Google, 1-bit, 749 pp.; its djvu xml at raw/pg-djvu-xml/019-alt_djvu.xml, 749 objects, object k = pdf page k checked on pp. 616, 635, 645, 647). Corners read at the plate on EVERY page 614–650: p614 = 1213/1214 … p635 = 1255/1256 (the table page the other scan lacks), p645 = 1275/1276, p647 = 1279/1280 (end of the Computus, then ΙΣΑΑΚ ΜΟΝΑΧΟΥ mid-page), p648 = 1281/1282, p650 = 1285/1286 → col = 2×page − 15 throughout, no gaps, no duplicate leaves. THIS file maps scan (2), which is the base for the Computus because it alone is complete. Greek side by colLeft mod 4 (1 → left, 3 → right), as PG 90/91, confirmed on the plate at pp. 616, 617, 634, 635, 639, 643–647 (on the AD EUSEBII CHRONICON APPENDIX pages the Greek stands right). Main-scan map, for the cross-scan witness: main pdf = alt pdf + 20 for pp. 616–634 (cols 1217–1254), + 19 for alt 636–644 (cols 1257–1274), + 18 for alt 646 (cols 1277–1278).",
+ "anchorsPlateVerified": [
+  614,
+  615,
+  616,
+  617,
+  618,
+  619,
+  620,
+  621,
+  622,
+  623,
+  624,
+  625,
+  626,
+  627,
+  628,
+  629,
+  630,
+  631,
+  632,
+  633,
+  634,
+  635,
+  636,
+  637,
+  638,
+  639,
+  640,
+  641,
+  642,
+  643,
+  644,
+  645,
+  646,
+  647,
+  648,
+  649,
+  650
+ ],
+ "duplicateLeaves": [],
+ "otherScan": {
+  "file": "raw/pg-pdf/019.pdf",
+  "archiveId": "patrologicursus04migngoog",
+  "anchorsPlateVerified": [
+   630,
+   631,
+   632,
+   633,
+   634,
+   635,
+   636,
+   637,
+   638,
+   639,
+   640,
+   641,
+   642,
+   643,
+   644,
+   645,
+   646,
+   647,
+   648,
+   649,
+   650,
+   651,
+   652,
+   653,
+   654,
+   655,
+   656,
+   657,
+   658,
+   659,
+   660,
+   661,
+   662,
+   663,
+   664,
+   665,
+   666,
+   667,
+   668,
+   669,
+   670,
+   671,
+   672
+  ],
+  "missingColumns": [
+   [
+    1255,
+    1256
+   ],
+   [
+    1275,
+    1276
+   ],
+   [
+    1279,
+    1280
+   ],
+   [
+    1287,
+    1288
+   ]
+  ],
+  "segments": [
+   {
+    "pdfPages": [
+     630,
+     654
+    ],
+    "colLeft": "2×page − 55"
+   },
+   {
+    "pdfPages": [
+     655,
+     663
+    ],
+    "colLeft": "2×page − 53"
+   },
+   {
+    "pdfPages": [
+     664,
+     664
+    ],
+    "colLeft": "2×page − 51"
+   },
+   {
+    "pdfPages": [
+     665,
+     667
+    ],
+    "colLeft": "2×page − 49"
+   },
+   {
+    "pdfPages": [
+     668,
+     672
+    ],
+    "colLeft": "2×page − 47"
+   }
+  ]
+ },
+ "pages": [
+  {
+   "leaf": 613,
+   "pdfPage": 614,
+   "colLeft": 1213,
+   "colRight": 1214,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 614,
+   "pdfPage": 615,
+   "colLeft": 1215,
+   "colRight": 1216,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 615,
+   "pdfPage": 616,
+   "colLeft": 1217,
+   "colRight": 1218,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 616,
+   "pdfPage": 617,
+   "colLeft": 1219,
+   "colRight": 1220,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 617,
+   "pdfPage": 618,
+   "colLeft": 1221,
+   "colRight": 1222,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 618,
+   "pdfPage": 619,
+   "colLeft": 1223,
+   "colRight": 1224,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 619,
+   "pdfPage": 620,
+   "colLeft": 1225,
+   "colRight": 1226,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 620,
+   "pdfPage": 621,
+   "colLeft": 1227,
+   "colRight": 1228,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 621,
+   "pdfPage": 622,
+   "colLeft": 1229,
+   "colRight": 1230,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 622,
+   "pdfPage": 623,
+   "colLeft": 1231,
+   "colRight": 1232,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 623,
+   "pdfPage": 624,
+   "colLeft": 1233,
+   "colRight": 1234,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 624,
+   "pdfPage": 625,
+   "colLeft": 1235,
+   "colRight": 1236,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 625,
+   "pdfPage": 626,
+   "colLeft": 1237,
+   "colRight": 1238,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 626,
+   "pdfPage": 627,
+   "colLeft": 1239,
+   "colRight": 1240,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 627,
+   "pdfPage": 628,
+   "colLeft": 1241,
+   "colRight": 1242,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 628,
+   "pdfPage": 629,
+   "colLeft": 1243,
+   "colRight": 1244,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 629,
+   "pdfPage": 630,
+   "colLeft": 1245,
+   "colRight": 1246,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 630,
+   "pdfPage": 631,
+   "colLeft": 1247,
+   "colRight": 1248,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 631,
+   "pdfPage": 632,
+   "colLeft": 1249,
+   "colRight": 1250,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 632,
+   "pdfPage": 633,
+   "colLeft": 1251,
+   "colRight": 1252,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 633,
+   "pdfPage": 634,
+   "colLeft": 1253,
+   "colRight": 1254,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 634,
+   "pdfPage": 635,
+   "colLeft": 1255,
+   "colRight": 1256,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 635,
+   "pdfPage": 636,
+   "colLeft": 1257,
+   "colRight": 1258,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 636,
+   "pdfPage": 637,
+   "colLeft": 1259,
+   "colRight": 1260,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 637,
+   "pdfPage": 638,
+   "colLeft": 1261,
+   "colRight": 1262,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 638,
+   "pdfPage": 639,
+   "colLeft": 1263,
+   "colRight": 1264,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 639,
+   "pdfPage": 640,
+   "colLeft": 1265,
+   "colRight": 1266,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 640,
+   "pdfPage": 641,
+   "colLeft": 1267,
+   "colRight": 1268,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 641,
+   "pdfPage": 642,
+   "colLeft": 1269,
+   "colRight": 1270,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 642,
+   "pdfPage": 643,
+   "colLeft": 1271,
+   "colRight": 1272,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 643,
+   "pdfPage": 644,
+   "colLeft": 1273,
+   "colRight": 1274,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 644,
+   "pdfPage": 645,
+   "colLeft": 1275,
+   "colRight": 1276,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 645,
+   "pdfPage": 646,
+   "colLeft": 1277,
+   "colRight": 1278,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 646,
+   "pdfPage": 647,
+   "colLeft": 1279,
+   "colRight": 1280,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 647,
+   "pdfPage": 648,
+   "colLeft": 1281,
+   "colRight": 1282,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 648,
+   "pdfPage": 649,
+   "colLeft": 1283,
+   "colRight": 1284,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 649,
+   "pdfPage": 650,
+   "colLeft": 1285,
+   "colRight": 1286,
+   "greekSide": "left"
+  }
+ ]
+}
