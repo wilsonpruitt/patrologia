@@ -53,3 +53,9 @@ Opened 2026-12-06 (Opus coordinator) under **Wilson's go ("opus go for maximus")
 
 ## Step 2 — sweep (Sonnet, `SWEEP.md`: coordinator term rulings) LAUNCHED 2026-12-06
 ## Step 3 — image check: `kt-sheet` → **380 rows, 16 sheets** (316 word, 63 line, 1 MISSING). Brief `IMAGE-CHECK-BRIEF.md`. Readers ONE AT A TIME (Opus): A 001–005 LAUNCHED (beside the sweep); then B 006–010, C 011–016.
+- ✅ Reader A (sheets 001–005, 120 slots): **R 70 · P 5 · M 6 · ? 39** (18 blotted, 9 breathing, 5 worn, 4 diaeresis-or-circumflex bars, 2 blot, 1 subscript).
+  M: p0574.02 οὖν (= coordinator's I.91 read, confirmed); p0573.34 «πνευματικῶς» (Rom 7:14 -ός); p0571.14 εἶνυι; p0570.46 ὤμοῖς; p0558.02 ἀραδιούργητον; p0563.16 ἀπὺ.
+  I.19 μόνον R; I.21 φαινομένων `?:worn_sort` (not -ῳ; Latin *minime conspicuis* agrees with the English: stands). p0569.14 numeral 76 «ος᾿» P (print convention). p0572.27 raised asterisk after καθαρὸν = note key → apparatus.
+  **Sigla:** p0558.22 [unus Reg. τὴν αἰσθητὸν] (P: αἰσθητόν printed); p0563.30 [Fr. ἐνεργουμένοις]; p0569.02 [lego κατέσπευσεν ut est in Sixt.]; p0569.04–05 [alii Regii, πτοήσεως. Fr. πτήσεως]; p0573.06 [unus Reg. εὐμίμητον]; p0573.16 [unus Reg. γενναιότητος] (u); p0573.20 [ἴσ. κτηθέντες, primam nacti incorruptionem]; p0574.03 [unus Reg. ὅλως].
+  **New damaged pages:** right-edge smears p0557, p0563, p0567 (heavy); left-edge blots p0562, p0574. Diaeresis can print as a circumflex-like bar on this scan → `?`, never M.
+  Reader B (006–010) LAUNCHED with these additions.
