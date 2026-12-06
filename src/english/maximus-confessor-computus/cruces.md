@@ -50,7 +50,7 @@ Translators' notes (kt method, 2026-10-27), moved out of the running English. Ea
 - **1233** · …the Hebrews as the fifteenth and the sixteenth.* — T. Migne prints «Ἐκ ποῖον Ῥωμαϊκὸν μῆνα», which does not construe; his note: «it seems one should read κατὰ ποῖον, or ἐκ ποίου Ῥωμαϊκοῦ μηνός», and the English follows the second («From which Roman month»).
 - **1233** · …gathering sixtieths equal in number to the 90 — T. 90: the plate prints ϟʹ (koppa), as the Latin (*nonaginta*).
 - **1233** · …Hebrews as the 15th, or even the 16th. — T. The Greek has no verb for «count»; Migne's note: a verb is missing. Supplied from the sense (Latin *computent*).
-- **1233** · …and 14th and 15th and 16th and 19th; — T. The list as printed runs from the 5th to the 16th and then the 19th: no 17th or 18th is printed. Migne's note: «καὶ ιϛʹ seems to be deleted» (the 16th year is the one given the sixteenth, next).
+- **1233** · …and 14th and 15th and 16th and 19th; — T. The list as printed runs from the 5th to the 16th and then the 19th: no 17th is printed in this passage, and the 18th appears only in the next clause, among the years that keep the 14th. Migne's note: «καὶ ιϛʹ seems to be deleted» (the 16th year is the one given the sixteenth, next).
 - **1233** · …the reign of Heraclius our most pious emperor, — P. Heraclius, emperor 610–641; his 31st year, in the 14th indiction, is AD 640/41: Maximus's own date for the treatise.
 - **1236** · …moon or of the bissextile in this indiction — T. «Indiction» here renders ἐπινέμησις, a synonym of ἰνδικτιών (Latin *indictione*).
 - **1236** · …day of the entry and of the resurrection. — T. The Greek has no finite verb here; Migne's note: δυνησόμεθα («we shall be able») is missing, and the English follows it.

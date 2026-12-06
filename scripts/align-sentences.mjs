@@ -108,7 +108,10 @@ const stat = { la: [0, 0], grc: [0, 0] };   // [paragraphs, sentence-level] per 
 
 const rows = [];
 let nFallback = 0, nRagged = 0, wideBeads = 0;
-const fb = (ids, first) => `⟦s${ids.map((x, i) => (i === 0 ? x : `s${x}`)).join('+')}⟧`;
+// DEDUP_LABELS=1 (Maximus Computus, 2026-12-06): one label per bead per English paragraph (a 1:n / n:m bead stamped its tag before EVERY English
+// sentence: ⟦s2⟧ A. ⟦s2⟧ B.), and the paragraph-level fallback in the same short form as the beads (⟦s1+2+3⟧, not ⟦s1+s2+s3⟧). Off by default so a shipped work cannot change.
+const DEDUP = process.env.DEDUP_LABELS === '1';
+const fb = (ids, first) => DEDUP ? `⟦s${ids.join('+')}⟧` : `⟦s${ids.map((x, i) => (i === 0 ? x : `s${x}`)).join('+')}⟧`;
 for (const ch of chunks) {
   LATIN_CHUNK = ch.la; const Cc = ch.la ? CLA : C;
   const outLines = ch.eng.body.split('\n');
@@ -189,6 +192,7 @@ for (const ch of chunks) {
     const worstZ = beads ? Math.max(...beads.map(b => Math.abs(b.z))).toFixed(2) : '';
     const ragged = l1 - l0 !== 1 || e1 - e0 !== 1;
     const outE = EP.map(() => []); // per English paragraph: marked pieces
+    const lastTag = EP.map(() => null);
     if (conf) {
       let cur = -1; // Latin paragraph (within the group) currently open
       for (const b of beads) {
@@ -198,7 +202,9 @@ for (const ch of chunks) {
         for (let x = b.e[0]; x < b.e[1]; x++) {
           let pre = '';
           if (pi !== cur) { pre = `⟦p${LP[pi].pid}⟧ `; cur = pi; }
-          outE[emap[x]].push(`${pre}${tag} ${E[x]}`);
+          const same = DEDUP && !pre && lastTag[emap[x]] === tag;
+          lastTag[emap[x]] = tag;
+          outE[emap[x]].push(same ? E[x] : `${pre}${tag} ${E[x]}`);
         }
       }
     } else {
