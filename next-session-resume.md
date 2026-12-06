@@ -1,5 +1,11 @@
 # Next session — resume note
 
+## ▶ 2026-12-06 — MAXIMUS R1 + R2 LIVE on migne.app (deploy dpl_GkksPgkuS5u2s7NQU6sEszj91Mth), englishState ours, pushed a4c994c2
+- R1 *Capita theologica et oeconomica* (PG 90.1083–1176, `site/pg/90/capita-theologica/`; score `translate/maximus-capita-theologica/RUN.md`) and R2 *Computus ecclesiasticus* (PG 19.1217–1280, `site/pg/19/computus-ecclesiasticus/`; score `translate/maximus-computus/RUN.md`; the first PG work with figures, f01–f05). Both: blind read 0 polarity findings; preflight 12/12.
+- Open calls left as built (Wilson shipped without changing them): I.74 «rested» (Migne's bracket: hastened); lower-case «word» places; Computus III.6 «June» / III.8 «11» as printed + T (sense July / 13).
+- ⬜ Offered: re-trace Computus f03 from the grayscale scan `raw/pg-pdf/019.pdf` p654 (the alt scan cuts its left rim). Small; needs a rebuild + its own deploy OK.
+- Next per the queue: Eriugena E1–E3 (3 decisions owed in `ERIUGENA-QUEUE.md`), or Maximus R3: each needs "which model, and go".
+
 ## ▶ 2026-12-06 — QUEUED: the rest of Maximus, Eriugena, Boethius, the Victorines (nothing started; each run needs "which model, and go")
 Wilson: "queue up the rest of maximus, eriugena, boethius, and the victorines." Scores:
 - `translate/MAXIMUS-QUEUE.md` "REMAINING" (R1–R8, print-plan order; ≈ 240K Greek words ≈ 80–95M)
