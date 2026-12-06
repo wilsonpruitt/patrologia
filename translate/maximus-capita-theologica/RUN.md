@@ -69,3 +69,8 @@ Opened 2026-12-06 (Opus coordinator) under **Wilson's go ("opus go for maximus")
   New blots: p0574 l.46, p0575 l.37, p0576 l.46–56, p0577 l.35–41, p0583 l.39.
   Reader C (011–016) LAUNCHED.
 ## R2 Computus — scoping DONE (bfaf5370), BLOCKED on figures: 3 decisions put to Wilson 2026-12-06 (PG figure port; continuation list labelled; go ≈5.1–5.6M). See translate/maximus-computus/RUN.md.
+- ✅ Reader C (sheets 011–016, 140 slots): **R 63 · P 3 · M 9 · ? 65.** II.67 ποιότητα PRINTED (R; English follows the Greek, T note gives the Latin *pinguedinem*). M: II.99 «ἀυδῇ» (sense αὐδᾷ, Latin *alloquatur*); p0589.51 λογισθὲν (λογωθέν, *ratione imbutum*); p0592.01 ὃν for ἄν (John 13:20); p0600.28 ὁπόκειται? (least sure); p0587.24 μέγαλου; p0595.03 comma for full stop; p0599.03 «;»; p0599.41 double accent; p0589.50 stray «[» (M, not apparatus).
+  Sch. 4 Ἰου- (not Ἰρυ-) `?` on the last diacritic; p0597.30 οὐ present under smear. Sigla: p0590.35 [Fr. et quidam Regii φυσσωμένοις]; p0592.32 [unus Reg. τεθεᾶσθαι]; p0593.09 νέωμα [unus Reg. νόημα]; sch. 9 «Fr.».
+  Note keys: (f) p0588, (i) (k) p0595, «ἈΝΕΠΙΓΡΑΦΟΥ ΣΧΟΛΙΑ*» → foot p0600 «* Ex V. Cl. Raphaelis Dufrenii cod., nunc Regio.»; ⁶⁸ ⁶⁹ p0599. New smears: p0587, 0593, 0594 (from l.31), 0595, 0597, 0599; p0600 speckled.
+- **Image check merged → `IMAGE-CHECK.tsv` (380): R 187 · M 16 · P 11 · ? 166.** kt-apply → checked/: 118 applied, 36 applied~, 9 doubt-same, 6 already, **18 NOT FOUND** (line-break joins → GREEK-PATCHES at build).
+## Step 4 — apparatus (Sonnet, 5 readers ≈10 pages, ONE AT A TIME; `notes/task-1…5.md`, 242 tiles via mp-note-crops.py). Reader 1 (555–564) LAUNCHED.
