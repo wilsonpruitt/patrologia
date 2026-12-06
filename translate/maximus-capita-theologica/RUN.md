@@ -84,3 +84,6 @@ Opened 2026-12-06 (Opus coordinator) under **Wilson's go ("opus go for maximus")
   Coordinator plate check p0583 foot: «(c) Ὁ κρατῶν ἄδυτον. Est Marci νηπτικῶν cap. 45» — matches (cap. 45 confirmed). ⚠ **(b) never found** (a p0581 → c p0583); c/e look alike in this type → FIXER: read the text call at «ὁ κρατῶν ἄδυτον» on p0583 and the clipped p0582 foot («…ec pluribus Gregorius Naz.») before keying (c).
   Text calls (1)–(12): no foot notes on their pages so far — reader 5 told to check whether the scholia key them.
 - Apparatus reader 5 (595–601) LAUNCHED (last).
+- ✅ Apparatus reader 5 (pp. 595–601): 27 numbered (13 illegible), lettered j, k, l, m, asterisk p0600 (keyed to the scholia heading), siglum «Fr.» in scholion 9; no calls (1)–(12) on these pages. Coordinator plate check p0600 foot (⁷⁰ Matth. v, 8. ⁷¹ Joan. i, 10. ⁷² Psal. lxxxi, 1. * Ex V. Cl. Raphaelis Dufrenii cod., nunc Regio.): matches. **Apparatus complete (5 readers ≈1.25M).**
+  Coordinator plate check p0583 Greek: the call at «ὁ κρατῶν ἄδυτον» is clearly «(c)» → the lettered series skips (b) as well as (w).
+## Step — English fixer (Opus) LAUNCHED 2026-12-06 with `ENGLISH-FIXES.md` (clipped p0582 vs witness; M/P rows; 18 NOT FOUND → GREEK-PATCHES list; brackets quoted exactly; the 12 calls vs the 12 scholia).
