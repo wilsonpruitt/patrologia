@@ -1,0 +1,48 @@
+# Maximus, *Computus ecclesiasticus*: blind read R2 (chunks 0005–0008), 2026-12-06
+
+Reader R2 (Opus). Scope: Part One chs. 31–34 and the closing address (0005), Part Two (0005–0006), Part Three chs. 1–11 (0006–0007), the list of rulers (0007–0008), the six millennia, the eleven 532-year periods, and the dated events (0008).
+Method: every sentence of the Greek against the English, in order. Every numeral in the prose was checked for value and operation. For the lists, every row was checked (name, years, running total), not a sample of 30: rulers from Adam to Constantine and Romanus, all 6 millennia, all 11 periods, all 16 dated events.
+
+## Findings
+
+### F1. Part Three ch. 6 (col. 1268 B): «April and June» where the row and the sense need July (class 2, which month)
+- **Greek (plate-read, p. 641):** τὰς δηλωθείσας ἓξ ἐπακτὰς τῇ τοῦ Ἀπριλίου καὶ Ἰουνίου μηνὸς ποσταίᾳ μετὰ τῶν ἀπὸ σηρικοῦ παρακειμένων τῷ Ἀπριλίῳ. The plate prints Ἰουνίου, so this is not an OCR defect in our file.
+- **Latin:** *epactas 6, quas jam reperimus, ad datam diem Aprilis, aut Julii, una cum epactis ad Aprilem rubro colore pictis*.
+- **English as it stands:** «we add the said six epacts to the date of the month April and June, together with the days set beside April in red»
+- **Proposed English:** «we add the said six epacts to the date of the month April and July, together with the days set beside April in red», with a T note: «Migne prints Ἰουνίου (June); the first row holds April and July (ch. 4), the next clause uses the red days beside July, and the Latin has *Julii*.»
+- **Why:** The clause is about «the months set in the first row». In ch. 4 (col. 1265 C) Maximus names those months as April and July. The next clause of this same sentence uses «the days set beside July in red», and June belongs to no row named here. A wrong month in a table rule is the main risk class in this text. If the editors decide to keep Migne's June as printed, a T note is still owed.
+- **Confidence:** probable. The plate reading is certain. That Migne's June is a slip is probable.
+- **Already in the cruces?** See the after-check below.
+
+### F2. Part Three ch. 8.2 (col. 1269 B): «11» stands without a note where Migne's note and the Latin give 13 (class 2, a number)
+- **Greek (file):** Καὶ οὕτως καθεξῆς ὑπὲρ τῶν ζʹ, καὶ τῶν ιʹ, καὶ τῶν ιαʹ [n: f. ιγʹ.]· καὶ τῶν μετὰ τὰς τριετηρίδας ψηφιζομένων.
+- **Latin:** *Atque ita deinceps pro vii ac x, dies x adjiciuntur; uti et pro xiii ac reliquis, qui supra triennium quodlibet excurrunt.*
+- **English as it stands:** «And so in order for 7, and 10, and 11, and for those reckoned after the three-year cycles.»
+- **Proposed English:** «And so in order for 7, and 10, and 13, and for those reckoned after the three-year cycles.», with a T note: «Migne prints ιαʹ (11); his note proposes ιγʹ (13), which the Latin (*xiii*) supports.»
+- **Why:** The rule goes by three-year cycles. A remainder of 1, or one more than a multiple of 3 (4, 7, 10, 13 …), takes 10 days. A remainder of 2, or two more than a multiple of 3 (5, 8, 11 …), takes 20. The sentence continues the 10-day series («again 10» for 4) with 7 and 10, so its next member is 13. A remainder of 11 would take 20 days, not 10. The brief's convention is that the English follows the sense or Migne's conjecture and says so in a T note. Here the English keeps the misprint, and nothing in the chunk marks it.
+- **Confidence:** probable. This is certain if no T note already explains why 11 was kept.
+- **Already in the cruces?** See the after-check below.
+
+## After-check against `cruces.md` (opened only after the findings above were written)
+- **F1: logged.** cruces.md, line «1268 · …April and June», gives the same evidence: both copies, row 1 = April/July, Latin *Aprilis, aut Julii*. The ruling there is «Translated as printed», and plate-read table row p0641.17 says «keep as printed with T note». So the T note exists. The question left for the editors is the policy one: print June with a note, or July with a note. F1 stands as a proposal to follow the sense; it is not a missed item.
+- **F2: logged.** cruces.md, line «1269 · …7, and 10, and 11», has a T note: printed ιαʹ, Migne's note ιγʹ, Latin *xiii*. As with F1, the English keeps the print and has the note. The finding is downgraded to an editorial choice: the 10-day series requires 13.
+- **R3: logged.** cruces.md, line «1257 · …the 13th», has the T note «13, as printed; Migne's note: perhaps δʹ». This is consistent with my rejection. The note could add that the sense (14th on Monday) confirms the print.
+
+## Chunks clean
+- **0005:** clean. Checked: all numerals of chs. 31–34 (5501, 13/10, 2/4, 5530, 14/1/3, 5534, 18/5, 31, 633, 604/601, 5460, 15, 11/12, 10/11, 14/15, 43, 42, 6134, 674, 14, 12/9, Sept. 27, 5, June 24, 2, 17/4, Aug. 29, 3, 33 y 89 d, 33 y 67 d, 22), Part Two ch. 1 (22nd/23rd, 21st/15th, 28, 532) and ch. 2 opening (nine zones, 13th/14th, 1st→13th, 2nd→14th, 5 circles). Polarity checked: οὐδαμῶς, μηδαμῶς, οὐ θέμις … ὥσπερ οὐδέ, οὐκ ἀπὸ πρώτου … ἀλλά, ἵνα μή.
+- **0006:** clean. Checked: 15th/16th, the five years, 13 years plus 1 year, 21st, 16+6=22, two and three points, «13th» (see R3 below), 19 cycles, 7, the rows of the left and right tables (7 intercalary months, from the 4th, Jan. 1 epacts, 14, 31 March, March/April), ch. 5 (19th↔16th, April 17, 107+80+3+96=286, ÷30 → 16, epacts 6, 17+6 ÷7 rem. 2, 27th year of the 4th 28-year cycle, epacts 5, 22 ÷7 rem. 1, 23rd/22nd). Polarity checked: οὐδὲ μιᾷ … ἀλλ᾿ ἢ … πλείω δὲ οὐδαμῶς, οὐ διαμαρτάνουσι, οὐχ ὑπερβαίνουσιν … ὥσπερ οὐδέ, ὅπερ οὐ θέμις, μηδεμίαν στιγμήν, οὐ μόνον ἀλλὰ καί; the question in s11 is kept.
+- **0007:** clean except F1 and F2. Checked: the wheel (3 zones, 28 years, 7 rows, 12 months, March twice), ch. 4 (28th year, 6 epacts, April/July, May/January, «the one», 2 + 6 rows), ch. 5 (no bissextile → February, bissextile → December), ch. 6 (6 red days beside April, 5 beside July, 7 beside January, 27th year bissextile, left = without bissextile, right = with), ch. 7 (December's four, «neither September nor February»), ch. 8.1–8 (30, under/over 30, subtract 30; less one year, ÷19, 10/20/none/10/20; from September one day each, two general; epacts less one, the 60th part; half the months from April, the 31st days; ×11, the 60th part, subtract 3; full / less one in March / full plus one / two for August; ÷29½), ch. 9 (357, ×22, +13, 23, 24, ÷19), ch. 10 (31 March / 28 August, less one year, ÷19, ×11, ÷30; ×11 less 2 ÷30), ch. 11 (Aug. 29); list rows Adam to Phaleg.
+- **0008:** clean. Every row from Ragau to Constantine and Romanus was checked, name and figures, Greek against English (about 165 rows, including the year-and-month rows of Irene and Nicephorus). All 6 millennia and all 11 periods, the 16 dated events with every from-Adam and from-Christ figure, and the polarity of p196 (οὐ πρότερον ἢ … «which had not been devised by them before that point of time») were checked.
+
+## Plate pages opened
+- **p. 641** (cols. 1267/1268; the Greek is the right-hand column): a thumbnail of the whole page, then two crops of col. 1268 B, the lines «οὐ προσχρώμενοι … ζητοῦ-» and «-μεν, τὰς δηλωθείσας ἓξ ἐπακτὰς τῇ τοῦ Ἀπριλίου | καὶ Ἰουνίου μηνὸς ποσταίᾳ μετὰ τῶν ἀπὸ σηρικοῦ». All displayed. The plate reads **Ἰουνίου**.
+
+## Candidates considered and rejected
+- **R1.** Part Three ch. 8.7 list in 0008: «The 9th — in the 70th year of Hezekiah — 4788». The plate's οʹ cannot be right, because Hezekiah reigns 29 years and 4788 falls in his 9th year (θʹ). This is list arithmetic, which the brief says is logged in LIST-FINDINGS and is not for R2. The English renders the printed figure.
+- **R2.** Part Three ch. 7 (col. 1268 D) says «not by those of September, nor by those of February, as we said one does in the reckoning in sequence», while ch. 5 named February and December for that reckoning. The Greek and the Latin (*neque Septembri, nec Februario*) agree, and the English follows them. Any inconsistency is the author's or Migne's, not the translator's.
+- **R3.** Part Two ch. 2 (col. 1257 B), «τὴν παρ᾿ ἡμῖν γʹ [n: f. δʹ·] καὶ ιʹ, εʹ καὶ ιʹ». The English «what is with us the 13th as the 15th» follows the print against Migne's note. The print is right in sense, so I reject this as a finding: s10 puts the 14th on the next day, Monday, which makes Sunday the 13th, and Part Two ch. 5 s7–8 is the same case. Migne's δʹ should not be adopted. If a T note exists it should say the print is kept because the sense requires it.
+- **R4.** Part Three ch. 6 s4 (col. 1268 B). The Latin says the left red days are used *in anno bissextili*, the reverse of the Greek βισσέξτου χωρίς. This is the Latin's paraphrase going wrong. The English correctly follows the Greek.
+- **R5.** 0005 p10 «may receive thee in succession» for σε διαδεχομένην … χοροστασίαν (a ἵνα clause with no finite verb). The sense is kept and nothing is reversed.
+- **R6.** 0008 p82 «Ptolemy son of Physcon» for Πτολεμαῖος Φύσκωνος (genitive). «Son of» interprets the genitive, but it is the historically right reading (Soter II after Euergetes II Physcon). It changes no figure.
+- **R7.** Sentence-marker misalignments in the English (0005: a doubled ⟦s1⟧ at «Amen» and a doubled ⟦s7⟧ in Part Two ch. 2; 0006: «⟦s12+13⟧»; 0007: doubled ⟦s2⟧/⟦s4⟧/⟦s5⟧ in Part Three ch. 4, «⟦s2+3⟧» in ch. 6, a doubled ⟦s5⟧ there, and «⟦s1⟧ … ⟦s1⟧» in ch. 9). The brief excludes markers. I list them only in case a check on marker parity is wanted. No text is missing at any of them: the sentence count matches the Greek in every paragraph.
+- **R8.** Part One ch. 34 s5, ζιʹ rendered 17. The value is ιζʹ. The order of the letters is our file's or the plate's and changes no meaning.
