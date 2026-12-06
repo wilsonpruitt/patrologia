@@ -29,3 +29,9 @@ Opened 2026-12-06 (Opus coordinator) under **Wilson's go ("opus go for maximus")
 - Go: Wilson "opus go for maximus" on R1 + R2 (≈9–11M stated); this work's revised ≈5.5M sits inside it.
 - Setup agent's calls ACCEPTED: GLOSSARY § X (caritate sweep rulings), p582 witness extract in ct-007_009, «SECOND CENTURY, OF GNOSTIC CHAPTERS» + T note.
 - Step 1 (Opus, three at a time incl. the Computus scoping agent): ct-001_003 + ct-004_006 LAUNCHED; ct-007_009, ct-010_012 as slots free.
+- ✅ ct-001_003 DONE: ct-001 1,165 → ≈1,424, 15 notes, 46 rows, cols 1084–1089, title + I.1–19; ct-002 1,297 → ≈1,686, 30 notes, 43 rows, cols 1092–1097, I.20–42 (mid); ct-003 1,456 → ≈1,744, 24 notes, 27 rows, cols 1100–1105, I.42–65 (mid).
+  Numerals lost I.1, I.15, I.20 (by sequence); I.18 «τηʹ». Brackets: p0558.22 [τὴν αἰσθητὸν] (variant, T); p0563.30 [r. ἐνεργουμένοις] (variant, T). Least sure: I.7 «οὐκ ἤρνηται» construal; I.47 καταπαύει; I.20 «ὡς προστέτακται» (S unlocated).
+  Negatives: I.48 Latin lacks «non», Greek kept (ἄναρχος); I.19 «μὴ μόνον» rests on «ψόνον» = μόνον; I.21 «μὴ φαινομένων» rests on φαινομένῳ» → -ων. None supplied, none dropped.
+  SWEEP: ἔννοια notion / νόημα concept (card § Terms vs GLOSSARY § VIII conflict); ἔμφασις reflection, διάστασις interval, ὀντότης true being, ἵδρυσις establishment, λόγος «reason» in the triad, ὁ λόγος = Scripture «the word».
+  Seam 002/003: κατ᾿ ἀρετὴν (foot of col. 1097) rendered at the head of ct-003 (T note).
+- ct-007_009 LAUNCHED (sibling terms passed on; p0582 negatives: witness only).
