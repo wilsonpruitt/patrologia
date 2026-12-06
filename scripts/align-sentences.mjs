@@ -78,7 +78,11 @@ function align(L, E, c, bounds = null, beadSet = BEADS, extra = null) {
 
 // ---- per chunk ----
 const paraOf = line => { const lead = line.startsWith('- ') ? '- ' : ''; return { lead, text: line.slice(lead.length) }; };
-const isLatPara = l => l.trim() && !/^##\s/.test(l);
+// A plate-figure block (`[fig: fNN | caption]` alone on its line; data/briefs/PG-FIGURES.md) is NOT a paragraph to align: it has no sentences
+// to pair, so it is left out of both sides (no bead, no row in the report) and the English figure line is stamped afterwards with the
+// ⟦pN⟧ ⟦s1⟧ of the Greek figure line in the same position. A work without a figure never meets this.
+const isFig = l => /^\s*(?:⟦[^⟧\n]*⟧ ?)*\[fig: [^\]]*\]\s*$/.test(l);
+const isLatPara = l => l.trim() && !/^##\s/.test(l) && !isFig(l);
 const isEngPara = l => isLatPara(l) && !isEditorialOnly(l);
 const anchorsOf = s => (s.match(/\[\d{3,5}[A-D]?\]/g) || []).join(',');
 const notesOf = s => (s.match(/\[(?:n|nt): /g) || []).length;
@@ -208,6 +212,17 @@ for (const ch of chunks) {
     LP.forEach(() => { stat[ch.la ? 'la' : 'grc'][0]++; if (conf) stat[ch.la ? 'la' : 'grc'][1]++; });
     LP.forEach((p, pi) => rows.push([`${idno}.${ch.c.chunk}.${p.pid}`, p.sents.length, E.length, shape, worstZ, conf ? 'sentence' : 'paragraph', ragged ? `${l1 - l0}:${e1 - e0}` : ''].join('\t')));
   }
+  // figure lines: the English one takes the Greek one's ⟦pN⟧ ⟦s1⟧, in order (verify-english-pg checks the ids match)
+  const gFig = ch.lat.body.split('\n').filter(isFig), eFigIdx = outLines.map((l, i) => (isFig(l) ? i : -1)).filter(i => i >= 0);
+  const figId = l => (l.match(/\[fig: ([^\]|]*?) ?\|/) || [])[1];
+  if (gFig.length !== eFigIdx.length || gFig.some((l, k) => figId(l) !== figId(outLines[eFigIdx[k]]))) {
+    console.error(`${ch.name}: figure blocks differ — Greek [${gFig.map(figId)}], English [${eFigIdx.map(i => figId(outLines[i]))}]`); process.exit(1);
+  }
+  gFig.forEach((l, k) => {
+    const pid = l.match(/⟦p(\d+[a-z]?)⟧/)?.[1];
+    if (!pid) { console.error(`${ch.name}: figure ${figId(l)} is not stamped in the Greek — run mark-sentences.mjs first`); process.exit(1); }
+    outLines[eFigIdx[k]] = `⟦p${pid}⟧ ⟦s1⟧ ${outLines[eFigIdx[k]].trim()}`;
+  });
   ch.out = ch.eng.fm + outLines.join('\n');
 }
 const dir = path.join(ROOT, 'data/sentence-align');

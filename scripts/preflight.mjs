@@ -267,6 +267,50 @@ run('plate figures — every figure row is in its chunks, traced, and beside its
   return works ? `${figs} figures in ${works} work(s)` : 'no chunked work has figure rows';
 });
 
+// 6b-PG. PLATE FIGURES OF PG WORKS (data/plate-figures/<name>.tsv, <name> = the kt work name or the source key; data/briefs/PG-FIGURES.md).
+//     Same question as 6b, asked of the Greek: every row must be a [fig:] in the work's Greek chunks AND (once the English exists) its English,
+//     have its trace or table, and — where the page is built — have the trace beside the page. A tsv that names no PG work is a defect unless
+//     the work is merely not set up yet (translate/<name>/ exists, no src/greek yet: a to-do). Numeric tsvs are 6b's.
+run('plate figures (PG) — every figure row is in the Greek + English chunks, traced, and beside its page', () => {
+  const dir = path.join(ROOT, 'data/plate-figures');
+  if (!fs.existsSync(dir)) return 'no figure rows';
+  const bad = []; let figs = 0, works = 0;
+  const reg = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/pg-works.json'), 'utf8')).works;
+  const kt = new Map([...fs.readFileSync(path.join(ROOT, 'scripts/kt-to-site.py'), 'utf8').matchAll(/^\s*'([a-z0-9-]+)':\s*dict\([^\n]*?\bkey='([^']+)'/gm)].map(m => [m[1], m[2]]));
+  for (const f of fs.readdirSync(dir).filter(f => f.endsWith('.tsv') && !/^[0-9]+\.tsv$/.test(f))) {
+    const name = f.replace('.tsv', '');
+    const ids = fs.readFileSync(path.join(dir, f), 'utf8').split('\n').filter(l => l.trim() && !l.startsWith('#')).slice(1)
+      .map(l => l.split('\t')[0].trim()).filter(Boolean);
+    const key = fs.existsSync(path.join(ROOT, 'src/greek', name)) ? name : kt.get(name);
+    const grcDir = key ? path.join(ROOT, 'src/greek', key) : null;
+    if (!grcDir || !fs.existsSync(grcDir)) {
+      if (!fs.existsSync(path.join(ROOT, 'translate', name))) bad.push(`${name}.tsv — names no PG work (no src/greek/${name}, not in kt-to-site.py's CONF, no translate/${name}/)`);
+      continue;                                                  // set up but not chunked yet: a to-do, not a defect
+    }
+    works++;
+    const cat = d => fs.existsSync(d) ? fs.readdirSync(d).filter(x => /^\d{4}\.md$/.test(x)).map(x => fs.readFileSync(path.join(d, x), 'utf8')).join('\n') : null;
+    const greek = cat(grcDir), english = cat(path.join(ROOT, 'src/english', key));
+    let page = null;
+    const w = reg.find(w => w.key === key), mf = path.join(grcDir, 'manifest.json');
+    if (w && fs.existsSync(mf)) {
+      const slug = w.slug ?? w.titleEn.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+      const p = path.join(ROOT, 'site/pg', String(JSON.parse(fs.readFileSync(mf, 'utf8')).volume), slug);
+      if (fs.existsSync(path.join(p, 'index.html'))) page = p;
+    }
+    for (const id of ids) {
+      figs++;
+      if (!greek.includes(`[fig: ${id} |`)) { bad.push(`${name} ${id} — in the tsv but not in the Greek chunks (the injector skipped it, or kt-to-site was not re-run: python3 scripts/kt-to-site.py ${name})`); continue; }
+      if (english && !english.includes(`[fig: ${id} |`)) { bad.push(`${name} ${id} — in the Greek but not in the English chunks (the translator must mirror every [fig:])`); continue; }
+      const svg = path.join(dir, name, `${id}.svg`), tbl = path.join(dir, name, `${id}.html`);
+      if (!fs.existsSync(svg) && !fs.existsSync(tbl)) { bad.push(`${name} ${id} — no trace (python3 scripts/trace-figure.py ${name} ${id} --scan <pdf>)`); continue; }
+      if (page && fs.existsSync(svg) && !fs.existsSync(path.join(page, 'fig', `${id}.svg`)))
+        bad.push(`${name} ${id} — its page is built but ${path.relative(ROOT, path.join(page, 'fig', `${id}.svg`))} is missing (rebuild: node scripts/build-work-page-pg.mjs ${key})`);
+    }
+  }
+  if (bad.length) throw new Error(`PG figure rows without a figure on the page:\n  ${bad.join('\n  ')}`);
+  return works ? `${figs} figures in ${works} PG work(s)` : 'no chunked PG work has figure rows';
+});
+
 // 7. Optional: structural verify on the works named on the command line.
 for (const idno of argv) {
   run(`verify-english ${idno}`, () => { sub('verify-english.mjs', [idno]); return 'columns/notes/sections aligned'; });

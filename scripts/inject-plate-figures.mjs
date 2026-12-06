@@ -23,9 +23,16 @@
 // Strict, like the notes: an anchor that is missing or occurs more than once is REPORTED AND SKIPPED, never
 // guessed at. preflight.mjs then fails any work whose tsv names a figure that is not in its chunks.
 // Idempotent on unstamped chunks: existing [fig:] lines are removed before injection.
+//
+// PG MODE (data/briefs/PG-FIGURES.md): a non-numeric <name> (or --pg) is a PG figure set. <name> is the kt work name
+// (`maximus-computus`) or the source key; the rows are data/plate-figures/<name>.tsv, the chunks src/greek/<srcKey>/ (the
+// GREEK carries the marker; the English twin mirrors it by hand). kt-to-site.py calls this after it writes a work. The
+// matching view also skips the PG markers ([b:] bands, [sic:] [ed:] [var:] [lat:] [cj:]), folds ς→σ and NFC-normalises.
+// A PL run (numeric idno) takes none of these paths.
 
 import fs from 'node:fs';
 import path from 'node:path';
+import { srcKeyFor } from './lib/pg-figures.mjs';
 
 const ROOT = path.join(import.meta.dirname, '..');
 const args = process.argv.slice(2);
@@ -35,8 +42,11 @@ const DRY = flag('--dry-run'), QUIET = flag('--quiet');
 const dirArg = flag('--dir') ? args[args.indexOf('--dir') + 1] : null;
 if (!idno) { console.error('usage: node scripts/inject-plate-figures.mjs <textIdno> [--dir <chunk dir>] [--dry-run]'); process.exit(1); }
 
+const PG = flag('--pg') || !/^[0-9]+$/.test(idno);
+const srcKey = PG ? srcKeyFor(idno) : null;
+if (PG && !dirArg && !srcKey) { console.error(`${idno}: names no PG work (no src/greek/${idno}, and not in the CONF table of scripts/kt-to-site.py)`); process.exit(1); }
 const tsvPath = path.join(ROOT, 'data/plate-figures', `${idno}.tsv`);
-const latDir = dirArg ? path.resolve(dirArg) : path.join(ROOT, 'src/latin', String(idno));
+const latDir = dirArg ? path.resolve(dirArg) : PG ? path.join(ROOT, 'src/greek', srcKey) : path.join(ROOT, 'src/latin', String(idno));
 const figDir = path.join(ROOT, 'data/plate-figures', String(idno));
 if (!fs.existsSync(tsvPath)) { console.error(`no plate figures for ${idno} (${path.relative(ROOT, tsvPath)})`); process.exit(1); }
 if (!fs.existsSync(latDir)) { console.error(`no Latin chunks at ${latDir} — chunk the work first`); process.exit(1); }
@@ -44,9 +54,11 @@ if (!fs.existsSync(latDir)) { console.error(`no Latin chunks at ${latDir} — ch
 // ── matching view: same idea as inject-plate-notes.mjs. Apparatus can fall in the middle of an anchor phrase
 // and is invisible to the plate reader, so it is invisible to the search; whitespace is dropped (Migne's French
 // spacing before ; : ? is not in the TEI); ligatures fold.
-const fold = s => s.replace(/æ/g, 'ae').replace(/Æ/g, 'Ae').replace(/œ/g, 'oe').replace(/Œ/g, 'Oe')
+const fold = s => (PG ? s.normalize('NFC').replace(/ς/g, 'σ') : s).replace(/æ/g, 'ae').replace(/Æ/g, 'Ae').replace(/œ/g, 'oe').replace(/Œ/g, 'Oe')
   .replace(/[‘’]/g, "'").replace(/[“”]/g, '"').toLowerCase();
-const APPARATUS = /\[(?:[0-9]{3,5}[A-D]?|n: [^\]]*|nt: [^\]]*|f: [^\]]*|cn: [^\]]*|vl: [^\]]*|fn: [^\]]*|fig: [^\]]*)\]/g;
+const APPARATUS = PG
+  ? /\[(?:[0-9]{3,5}[A-D]?|n: [^\]]*|nt: [^\]]*|f: [^\]]*|cn: [^\]]*|vl: [^\]]*|fn: [^\]]*|fig: [^\]]*|b: *[A-D]|bid:[a-z0-9]+|sic: [^\]]*|ed: [^\]]*|var: [^\]]*|lat: [^\]]*|cj: [^\]]*|d: [^\]]*)\]/g
+  : /\[(?:[0-9]{3,5}[A-D]?|n: [^\]]*|nt: [^\]]*|f: [^\]]*|cn: [^\]]*|vl: [^\]]*|fn: [^\]]*|fig: [^\]]*)\]/g;
 function searchView(body) {
   const skip = new Uint8Array(body.length);
   for (const m of body.matchAll(APPARATUS)) skip.fill(1, m.index, m.index + m[0].length);
@@ -87,7 +99,7 @@ for (const f of files) {
   const raw = fs.readFileSync(path.join(latDir, f), 'utf8');
   if (/⟦[ps]\d/.test(raw)) {
     console.error(`⛔ ${path.join(latDir, f)} carries ⟦p⟧/⟦s⟧ stamps. A figure becomes its own ⟦p⟧, so injecting now would shift every id after it.`
-      + `\n   Re-chunk (node scripts/chunk-work.mjs ${idno}; it injects figures itself) and stamp afterwards.`);
+      + `\n   ${PG ? `Regenerate (python3 scripts/kt-to-site.py ${idno}; it injects figures itself)` : `Re-chunk (node scripts/chunk-work.mjs ${idno}; it injects figures itself)`} and stamp afterwards.`);
     process.exit(1);
   }
   bodies.set(f, raw.replace(/\n\n\[fig: [^\]]*\](?=\n|$)/g, ''));
@@ -131,12 +143,12 @@ if (!DRY) {
   const mfPath = path.join(latDir, 'manifest.json');
   if (fs.existsSync(mfPath)) {
     const mf = JSON.parse(fs.readFileSync(mfPath, 'utf8'));
-    mf.plateFigures = { source: `data/plate-figures/${idno}.tsv`, rows: rows.length, injected: injected.length, skipped: skipped.length };
+    mf.plateFigures = { ...(PG ? { name: idno } : {}), source: `data/plate-figures/${idno}.tsv`, rows: rows.length, injected: injected.length, skipped: skipped.length };
     fs.writeFileSync(mfPath, JSON.stringify(mf, null, 2));
   }
 }
 
 console.log(`${DRY ? '(dry run) ' : ''}${idno}: ${rows.length} plate figures — ${injected.length} injected, ${skipped.length} skipped`);
 if (!QUIET) for (const s of skipped) console.log(`  ⚠ ${s.id} (col ${s.col}): ${s.why}`);
-if (!QUIET) for (const r of missingFiles) console.log(`  ⚠ ${r.id}: no data/plate-figures/${idno}/${r.id}.svg yet — run python3 scripts/trace-figure.py ${idno} ${r.id}`);
+if (!QUIET) for (const r of missingFiles) console.log(`  ⚠ ${r.id}: no data/plate-figures/${idno}/${r.id}.svg yet — run python3 scripts/trace-figure.py ${idno} ${r.id}${PG ? ' --scan <pdf>' : ''}`);
 if (skipped.length) process.exit(2);

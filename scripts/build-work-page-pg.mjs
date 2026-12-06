@@ -15,6 +15,7 @@ import { nav } from './lib/chrome.mjs';
 import { isFirstEnglishPG } from './lib/first-english.mjs';
 import { canonicalTag, jsonLdScript, workJsonLd, writeWorkSiblings } from './lib/reading-layer.mjs';
 import { stripMarkers } from './lib/sentence-markers.mjs';
+import { figNameFor, FIG_DIR, FIG_LINE, PLATE_FIG_CSS } from './lib/pg-figures.mjs';
 
 const key = process.argv[2];
 if (!key) { console.error('usage: node scripts/build-work-page-pg.mjs <workKey>'); process.exit(1); }
@@ -65,7 +66,7 @@ const anchorRe = /\[(\d{4})\]/g;
 // No words are dropped by the tear, which is why it survived every gate — the
 // word counts, the ratios and the parity all check out on a torn marker.
 // PG-only in practice: build-work-page.mjs (PL) never calls sentenceRows.
-const MARKER_SPAN = /\[(?:n|nt|f|sic|ed|var|lat|b):(?:[^\][]|\[\d{3,5}[A-D]?\])*\]/g;
+const MARKER_SPAN = /\[(?:n|nt|f|sic|ed|var|lat|b|fig):(?:[^\][]|\[\d{3,5}[A-D]?\])*\]/g;
 const markerSpans = text => [...text.matchAll(MARKER_SPAN)]
   .map(m => [m.index, m.index + m[0].length]);
 
@@ -73,6 +74,8 @@ function sentenceRows(text, terminalRe) {
   const anchors = [...text.matchAll(anchorRe)];
   const spans = markerSpans(text);
   const insideMarker = i => spans.some(([a, b]) => i > a && i < b);
+  // a plate figure (data/briefs/PG-FIGURES.md) is a block of its own, so the end of one is a boundary as good as a sentence end
+  const figEnds = [...text.matchAll(/\[fig: [^\]]*\]\s*/g)].map(m => m.index + m[0].length);
   const cuts = anchors.map((m, i) => {
     if (i === 0) return 0;
     // VERSE (work.verse, hy-to-site.py): a column's anchor sits on the same printed line in the Greek and the English, so the row is cut AT the
@@ -87,6 +90,7 @@ function sentenceRows(text, terminalRe) {
     }
     // a sentence that spans TWO anchors (Maximus Opuscula mo-015: Opusc. 12's last sentence runs over cols 0145-0146): the cut would
     // fall before the previous anchor and leave that column's row without its anchor; cut at the anchor itself instead
+    for (const e of figEnds) if (e <= m.index && e > last) last = e;
     if (i > 0 && last <= anchors[i - 1].index) last = m.index;
     // the anchor's own fallback position can sit inside a marker too — back the
     // cut out to the marker's start rather than through its middle
@@ -186,8 +190,33 @@ const seenIds = new Set();
 // (e.g. id="c2825a" twice) and the spec requires them to rebuild byte-identical, so their ids are left exactly as they were.
 let dedupeIds = false;
 const idOnce = id => { if (!dedupeIds) return true; if (seenIds.has(id)) return false; seenIds.add(id); return true; };
-function paras(text, { anchorIds }) {
-  return text.split(/\n\n+/).map(p => {
+
+// PLATE FIGURES (data/plate-figures/<name>.tsv; data/briefs/PG-FIGURES.md; the PL twin is build-work-page.mjs's figureHtml). A line
+// `[fig: fNN | caption]` (behind its ⟦q…⟧ stamps) is a figure block in the Greek AND the English column. The picture is the plate's own
+// lines, traced: <id>.svg as an <img>; a `table` figure also has <id>.html, inlined as a real table with the trace one click away.
+// The caption (every letter, numeral and word printed in the figure) sits in a <p class="figcap"> so the sentence-highlight script
+// pairs it across the columns. A work with no [fig:] line takes none of these paths: its page is byte-for-byte what it was.
+const figName = figNameFor(key);
+const figSrcDir = path.join(FIG_DIR, figName ?? key);
+const usedFigs = new Set();
+function figureHtml(m, anchorIds) {
+  const [, stamps, id, cap] = m;
+  const svg = path.join(figSrcDir, `${id}.svg`), tbl = path.join(figSrcDir, `${id}.html`);
+  const hasSvg = fs.existsSync(svg), hasTbl = fs.existsSync(tbl);
+  if (!hasSvg && !hasTbl) {
+    console.error(`figure ${id}: neither data/plate-figures/${figName ?? key}/${id}.svg nor ${id}.html exists (is there a data/plate-figures/${figName ?? key}.tsv? — python3 scripts/trace-figure.py <name> ${id} --scan <pdf>)`);
+    process.exit(1);
+  }
+  if (hasSvg) usedFigs.add(id);
+  const n = id.replace(/^f0*/, '') || '0';
+  const body = hasTbl
+    ? fs.readFileSync(tbl, 'utf8').trim() + (hasSvg ? ` <a class="plate-link" href="fig/${id}.svg" title="The plate's own lines, traced">plate</a>` : '')
+    : `<img src="fig/${id}.svg" alt="Figure ${n}" loading="lazy">`;
+  const capHtml = inlineHtml(`${stamps}${cap.trim()}`, anchorIds);
+  return `<figure class="plate-fig"${anchorIds ? ` id="fig-${id}"` : ''}>${body}<figcaption><p class="figcap">${capHtml}</p></figcaption></figure>`;
+}
+
+function inlineHtml(p, anchorIds) {
     // work.verse (hy-to-site.py): a sentence's printed lines stay lines — a newline inside a paragraph becomes <br>, everywhere else it is a space
     const inline = assertWellNested(esc(p.replace(/\n/g, work.verse ? '\u0001' : ' ')).replace(/\u0001/g, '<br>')
       // Phase B sentence boundaries (empty spans; see qualifyMarkers): data-p = paragraph, data-s = source sentences
@@ -234,7 +263,20 @@ function paras(text, { anchorIds }) {
         anchorIds ? (idOnce(id) ? `<span class="band" id="${id}"></span>` : '<span class="band"></span>') : '')
       .replace(/\*([^*]+)\*/g, '<i>$1</i>')
       .replace(/[֐-׿]+(?:\s+[֐-׿]+)*/g, m => `<span class="hebrew" dir="rtl" lang="he">${m}</span>`), p);
-    return `<p>${inline}</p>`;
+    return inline;
+}
+
+function paras(text, { anchorIds }) {
+  return text.split(/\n\n+/).map(p => {
+    if (p.includes('[fig: ')) {
+      // a block that mixes figure lines with text lines: each figure line is its own element
+      const out = []; let cur = [];
+      const flush = () => { if (cur.length) { out.push(`<p>${inlineHtml(cur.join(' '), anchorIds)}</p>`); cur = []; } };
+      for (const l of p.split('\n')) { const fm = l.match(FIG_LINE); if (fm) { flush(); out.push(figureHtml(fm, anchorIds)); } else cur.push(l); }
+      flush();
+      return out.join('\n');
+    }
+    return `<p>${inlineHtml(p, anchorIds)}</p>`;
   }).join('\n');
 }
 
@@ -436,6 +478,13 @@ document.addEventListener('DOMContentLoaded', function () {
 const outDir = path.join(ROOT, 'site/pg', String(vol), slug);
 fs.mkdirSync(outDir, { recursive: true });
 fs.writeFileSync(path.join(outDir, 'index.html'), html);
+// plate figures: copy exactly the traces this page uses beside it (site/pg/<vol>/<slug>/fig/); a page with none touches nothing
+if (usedFigs.size) {
+  const figOut = path.join(outDir, 'fig');
+  fs.rmSync(figOut, { recursive: true, force: true });
+  fs.mkdirSync(figOut, { recursive: true });
+  for (const id of [...usedFigs].sort()) fs.copyFileSync(path.join(figSrcDir, `${id}.svg`), path.join(figOut, `${id}.svg`));
+}
 
 writeWorkSiblings({
   outParentDir: path.join(ROOT, 'site/pg', String(vol)),
@@ -471,6 +520,8 @@ const PG_BLOCK = `
 // Replace the block IN PLACE when present (so a rebuild never moves or grows the file); append it otherwise.
 const PG_RE = /\n\/\* ---------- PG work page ---------- \*\/[\s\S]*?\.columns \.colpair:first-child \{[^}]*\}\n?/;
 css = PG_RE.test(css) ? css.replace(PG_RE, PG_BLOCK) : css + PG_BLOCK;
+// the figure rules live in build-work-page.mjs's stylesheet (a PL build rewrites the whole file); a page with figures ensures they are there
+if (html.includes('class="plate-fig"') && !css.includes('.plate-fig {')) css += PLATE_FIG_CSS;
 fs.writeFileSync(cssPath, css);
 
 console.log(`built site/pg/${vol}/${slug}/index.html (${nBlocks} column blocks)`);

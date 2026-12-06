@@ -67,6 +67,7 @@ function colIncipits(text, n = 10) {
   const out = {};
   for (let i = 1; i < parts.length; i += 2)
     if (!(parts[i] in out)) out[parts[i]] = (parts[i + 1] || '')   // a shared column (two chunks share it) keeps its FIRST occurrence
+     .replace(/\[fig: [^\]]*\]/g, ' ')   // a plate figure (data/briefs/PG-FIGURES.md) is not the column's first words
      .replace(/\s+/g, ' ').trim().split(' ').slice(0, n).join(' ');
   return out;
 }

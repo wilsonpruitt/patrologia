@@ -452,6 +452,13 @@ if __name__ == '__main__':
                'role': 'WITNESS for adjudication and vocabulary. Not authority, not the apparatus source.',
                'chunks': [{'chunk': c['chunk'], 'pdfPages': c['pdfPages']} for c in man['chunks']]},
               open(f'{ldir}/manifest.json', 'w'), ensure_ascii=False, indent=2)
+    # PLATE FIGURES (data/briefs/PG-FIGURES.md): a work with data/plate-figures/<work>.tsv gets its `[fig: fNN | caption]` blocks injected into the
+    # fresh, unstamped Greek (before mark-sentences, which is why it lives here). The English is NOT touched: the translator's card carries the same
+    # markers. A work with no tsv never reaches this branch (its output is byte-identical to before figures existed).
+    FIGFAIL = 0
+    if os.path.exists(os.path.join(ROOT, 'data/plate-figures', f'{work}.tsv')):
+        import subprocess
+        FIGFAIL = subprocess.run(['node', os.path.join(ROOT, 'scripts/inject-plate-figures.mjs'), work, '--pg'], cwd=ROOT).returncode
     with open(f'{edir}/cruces.md', 'w') as o:
         o.write(f'# Cruces — {KEY}\n\nTranslators\' notes (kt method, 2026-10-27), moved out of the running English. Each is keyed by '
                 'chunk, column and band, and quotes the English words it follows. Plate verdicts: '
@@ -547,3 +554,4 @@ if __name__ == '__main__':
                 cell = lambda x: x.replace('|', '/').replace('\n', ' ')
                 o.write(f"| {r['tag']} | {cell(r['printed'])} | {cell(r['latin'])} | {r['verdict']} |\n")
     print(f'{N} chunks -> {gdir}, {ldir}, {edir}; {len(allcrux)} cruces')
+    if FIGFAIL: print(f'⛔ plate figures: the injector exited {FIGFAIL} (a row skipped or malformed: read its warning above; preflight 6b fails the work until fixed)'); sys.exit(2)

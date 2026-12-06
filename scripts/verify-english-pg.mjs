@@ -52,9 +52,23 @@ for (const c of manifest.chunks) {
   const eCols = [...eng.body.matchAll(colRe)].map(m => m[1]);
   if (gCols.join(',') !== eCols.join(','))
     errs.push(`${n}: anchor sequence mismatch (grc ${gCols.length}: ${gCols.join(' ')} | eng ${eCols.length}: ${eCols.join(' ')})`);
+  // 2b. [fig: fNN | caption] — a PLATE FIGURE (data/briefs/PG-FIGURES.md; same rule as verify-english.mjs 9c). The Greek carries every
+  // letter, numeral and word printed inside the figure; the English the SAME ids in the SAME order, caption translated (letters and
+  // numerals as printed). Both captions empty or both non-empty. A no-op for every work without a figure.
+  const figRe = /\[fig: ([^\]|]*?) ?\| ?([^\]]*)\]/g;
+  const gFigs = [...grc.body.matchAll(figRe)].map(m => ({ id: m[1].trim(), cap: m[2].trim() }));
+  const eFigs = [...eng.body.matchAll(figRe)].map(m => ({ id: m[1].trim(), cap: m[2].trim() }));
+  if (gFigs.length || eFigs.length) {
+    if (gFigs.map(f => f.id).join(',') !== eFigs.map(f => f.id).join(','))
+      errs.push(`${n}: figure markers differ — Greek [${gFigs.map(f => f.id).join(', ')}], English [${eFigs.map(f => f.id).join(', ')}]`);
+    else for (const [i, f] of gFigs.entries()) {
+      if (f.cap && !eFigs[i].cap) errs.push(`${n}: [fig: ${f.id}] has a caption in the Greek ("${f.cap}") but none in the English — translate it, keeping letters and numerals as printed`);
+      if (!f.cap && eFigs[i].cap) errs.push(`${n}: [fig: ${f.id}] has no caption in the Greek but the English supplies one ("${eFigs[i].cap}")`);
+    }
+  }
   // Migne's apparatus ([n: …] variants, [sic: …], [b: X] bands) is not translated running text: a work whose pages carry many
   // variant readings (Moschus: 48 in one chunk, 155 Greek words) would otherwise read as under-translated.
-  const noApp = t => t.replace(/\[(?:n|nt|sic|var|b|d|cj|lat|f): [^\]]*\]/g, ' ');
+  const noApp = t => t.replace(/\[(?:n|nt|sic|var|b|d|cj|lat|f|fig): [^\]]*\]/g, ' ');
   const gw = words(noApp(grc.body).replace(colRe, ''));
   const ew = words(noApp(eng.body).replace(colRe, ''));
   const ratio = ew / gw;
