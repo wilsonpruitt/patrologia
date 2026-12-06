@@ -1,3 +1,5 @@
+⏸ **UI change ready, deploy held** (Wilson 2026-12-06): uneven column split (PL 1:1.35, PG 1:1.2; source .93/.9rem) + Computus table overrun fix, committed locally (d0683d22, 103a17bd); ships with the next work's deploy (R3 Ad Thalassium), which still needs its own OK.
+
 # Next session — resume note
 
 ## ▶ 2026-12-06 — MAXIMUS R1 + R2 LIVE on migne.app (deploy dpl_GkksPgkuS5u2s7NQU6sEszj91Mth), englishState ours, pushed a4c994c2
