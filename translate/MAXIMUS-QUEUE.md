@@ -5,6 +5,26 @@ complete works of Maximus in Migne." This file is the score; `MAXIMUS-ENGLISH-ST
 companion table of what already exists in English. Each work is its own kt-method run with its own go (model + burn),
 its own RUN.md under `translate/<work>/`, and ships to `migne.app/pg/9N/<slug>/`.
 
+## ▶ REMAINING, queued 2026-12-06 (Wilson: "queue up the rest of maximus") — in the print plan's order
+Live: #1–#12, plus the 160 *Quaestiones et dubia* Migne lacks (Declerck; translated, not on the site). The order below is
+`MAXIMUS-PRINT-PLAN.md` §8 (it replaces #13–#18 here). Rate: the measured Maximus ≈ 330–400K tokens per 1,000 Greek words.
+Each row still needs its own "which model, and go?".
+
+| # | work | PG | Greek words | for | est. burn |
+|---|---|---|---|---|---|
+| R1 | #13 Capita theologica et oeconomica | 90.1084–1173 | 14,708 | vol. II | ≈ 5–6M |
+| R2 | Computus ecclesiasticus (CPG 7706) | 19.1217–1280 (Kraken text on disk) | ≈ 12,000 (measure) | vol. II | ≈ 4–5M |
+| R3 | #16 Quaestiones ad Thalassium (+ scholia) | 90.244–785 | 99,443 | vol. III | ≈ 33–40M |
+| R4 | #17 Ambigua ad Thomam + ad Iohannem | 91.1031–1417 | 72,766 | vol. IV | ≈ 24–29M (run Eriugena's *Versio Ambiguorum*, `ERIUGENA-QUEUE.md` E6, beside it) |
+| R5 | Additamenta (Epifanovich 1917, CPG 7707) | not on disk | ≈ 8,000? | vol. IV | ≈ 3M; fetch first, item-by-item authenticity |
+| R6 | #15 Acta (Relatio motionis, Disputatio Bizyae, Ep. Anastasii, Hypomnesticon) + Ep. ad Anastasium (CPG 7701) | 90.109–222 | ≈ 21,000 | vol. IV appendix | ≈ 7–8M |
+| R7 | #14 Vita (BHG 1234) | 90.67–110 | 7,914 | vol. IV appendix | ≈ 2.6–3.2M |
+| R8 | Small letters: Ep. 2 ad Thomam (CPG 7700), Ep. ad Thalassium (Latin, PL 129, 7702), end of Ep. 8 (7703) | Canart / PL 129 / Devreesse | ≈ 4,000 | vol. I reprint | ≈ 1.5M; sources not on disk |
+| ✗ | #18 Loci communes | 91.721–1017 | ≈ 56,000 | — | dropped (not Maximus) |
+
+**Remaining ≈ 240K Greek words ≈ 80–95M tokens.** Step 0 of the print plan (canon verification) is still owed and may
+add or drop rows.
+
 ## What Migne prints (CPG 7688–7721), what is on disk, and what each would cost
 
 Costing rule, measured on the *Epistulae* (55K Greek words → 6.4M tokens all-in: Fable anchor, Opus translation, Sonnet

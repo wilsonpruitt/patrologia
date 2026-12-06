@@ -16,6 +16,22 @@ Each work is its own run with its own go (model + burn), its own `translate/<slu
   TEI should be cheaper; **A1 + A2 are the calibration pair** (they share columns 1217–1224). Quote a measured rate
   after them, then cost the rest. Hard stop before each run: "which model, and go?"
 
+## ▶ REMAINING, queued 2026-12-06 (Wilson: "queue up the rest of … boethius")
+Live: A1–A8, B1–B4, C1–C10. Measured tier C rate ≈ 111K tokens per 1,000 words (C1–C7 ≈ 15M; C8–C10 ≈ 12.6M).
+Each row still needs its own "which model, and go?".
+
+| # | work | words | est. burn | before it runs |
+|---|---|---|---|---|
+| C11 | In De interpretatione, ed. minor | 43,776 | ≈ 5M | settle the open tier glossary rows (*colligere*, *subalternus*: resume note 2026-12-05) |
+| C12 | Commentaria in Topica Ciceronis | 57,270 | ≈ 6.5M | |
+| C13 | In Categorias Aristotelis | 58,284 | ≈ 6.5M | |
+| C14 | In De interpretatione, ed. maior | 108,131 | ≈ 12M | multi-stint; share C11's glossary |
+| D1 | De consolatione philosophiae | 26,419 (text tier) | ≈ 3.5M text tier; Interpretatio/Notae unestimated | ⚠ **scope decision owed** ("D1 scoping" below) + glossary rows *aevum*, *animus*; add 7747 to `data/pl-verse.json` |
+| D2 | De arithmetica | 28,432 | ≈ 3.5M | tables/figures: A8 machinery |
+| D3 | De musica | 34,158 | ≈ 4M | diagrams: A8 machinery |
+
+**Remaining ≈ 356K words ≈ 40–45M tokens** (more if D1 takes the Interpretatio or Notae).
+
 ## Progress and the measured rate
 - ✅ **A1 + A2 (7790, 7792) BUILT LOCALLY 2026-12-02**, preflight 10/10, nothing deployed or pushed, `englishState` NOT set.
   Wilson: "Opus go." Steps: chunk (3 chunks) → notes stint (Opus, pp. 616–619, 14 lettered notes) → translation + inline plate

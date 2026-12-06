@@ -1,5 +1,16 @@
 # Next session — resume note
 
+## ▶ 2026-12-06 — QUEUED: the rest of Maximus, Eriugena, Boethius, the Victorines (nothing started; each run needs "which model, and go")
+Wilson: "queue up the rest of maximus, eriugena, boethius, and the victorines." Scores:
+- `translate/MAXIMUS-QUEUE.md` "REMAINING" (R1–R8, print-plan order; ≈ 240K Greek words ≈ 80–95M)
+- `translate/BOETHIUS-QUEUE.md` "REMAINING" (C11–C14, D1–D3; ≈ 356K words ≈ 40–45M; D1 scope decision owed)
+- `translate/ERIUGENA-QUEUE.md` (NEW; E1–E9; E1–E8 ≈ 157K words ≈ 15–22M, *Periphyseon* ≈ 20–30M; 3 decisions owed)
+- `translate/VICTORINE-QUEUE.md` (NEW; tiers A–D; ≈ 1.03M words ≈ 115–155M; 3 decisions owed)
+**All four ≈ 270–350M tokens.** Recommended order across queues (new works first, the funding lever):
+1. Maximus R1 + R2 (finishes print vol. II) · 2. Eriugena E1–E3 (the only no-English Eriugena left) · 3. Victorine tier A
+(minor Victorines; Adam's verse pilot first) · 4. Boethius C11–C14 (pipeline warm) · then rotate: Boethius D (after the D1
+ruling), Victorine B, Maximus R3, Eriugena E4–E8 (E6 beside Maximus R4), Victorine C/D, Eriugena E9 last.
+
 ## ▶ 2026-12-05 — TIER C8–C10 LIVE on migne.app (deploy dpl_RFQckZUfoZ6oHCpEaeoFd5FHv3Bc), englishState ours, pushed 9bcc90d2. Next: C11–C14 need "which model, and go".
 - Wilson "C8-10" (Opus, ≈12.5M; spent ≈12.6M). Brief `data/briefs/BOETHIUS-TIER-C8-C10-BRIEF.md`.
   | work | idno | chunks | TEI patches folded | blind read (sites/ours) |
