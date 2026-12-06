@@ -27529,6 +27529,262 @@
      "found": "Both columns and the eight verse lines (600 dpi, both printings) collated word by word: our scan = TEI apart from worn sorts and one stroke of printer's furniture before 'Proh' (1237A). TEI fault, both printings against it: 1238A 'Subministrandum' -> 'Subministrantium', filed pending. Dropped sort in our printing copied by the TEI, 2nd full: 1237D 'favo is' (2nd favoris). Unresolved: 1238B TEI 'Cante', 2nd 'Caute', ours u/n indistinguishable at 600 dpi (no patch). Second printing differs: natura, inhiet, perfundat (ours vowel worn; TEI perfundit), delmitur, polymitae, privatur, misserimum, verse 'Dum loquor.' (ours/TEI comma). Verse: eight lines (four elegiac couplets, pentameters indented, line 7 turning over 'ju-/[ventus,'), identical to the TEI in both printings; TEI runs line 1 onto the prose. Band D at 1238D set beside 'ultima vero', one line above the TEI anchor. No foot notes; closing short rule, page blank below (both printings)."
     }
    ]
+  },
+  "maximus-confessor-capita-theologica": {
+    "series": "pg",
+    "volume": 90,
+    "scan": "raw/pg-pdf/090.pdf (archive.org patrologicursus55migngoog, PG 90), Kraken pages rendered to raw/kraken/maximus-capita-theologica/pages/",
+    "page_map": "data/pg-column-maps/pg090.json (corner numbers read on the plate: p578 = 1129/1130, p590 = 1153/1154, p600 = 1173/1174, p601 = 1175/1176; p555's corners are ink-blotted, placed by sequence; col = 2×page − 27)",
+    "note": "Greek = our Kraken read, rule pass, every flagged reading looked up at the plate in the image check. No [sic:]/[var:] marker is placed: the print-error rows (16 M rows) are listed on the cruces page. The pages recorded here carry print-error rows, were read by the coordinator, or were opened at the build; each was read at the plate, the page was not read through. The `?` readings stay as printed, EXCEPT the ink-blotted line ends/openings and the clipped line openings of col. 1137 (p0582), where the translators' supplied letters are displayed by ruling (the `?:blotted_scan` / `?:clipped_scan` rows).",
+    "reads": [
+      {
+        "page": 555,
+        "cols": [
+          "1083",
+          "1084"
+        ],
+        "from": "1083",
+        "to": "1084",
+        "depth": "read",
+        "date": "2026-12-06",
+        "corners_checked": false,
+        "found": "build step 2026-12-06: the page image was opened to read the title block and the century heading; the page was not read through"
+      },
+      {
+        "page": 558,
+        "cols": [
+          "1089",
+          "1090"
+        ],
+        "from": "1089",
+        "to": "1090",
+        "depth": "read",
+        "date": "2026-12-06",
+        "corners_checked": false,
+        "found": "image check; print-error row p0558.02 (ἀραδιούργητον, M); the page was not read through"
+      },
+      {
+        "page": 563,
+        "cols": [
+          "1099",
+          "1100"
+        ],
+        "from": "1099",
+        "to": "1100",
+        "depth": "read",
+        "date": "2026-12-06",
+        "corners_checked": false,
+        "found": "image check; print-error row p0563.16 (ἀπὺ, M); the page was not read through"
+      },
+      {
+        "page": 566,
+        "cols": [
+          "1105",
+          "1106"
+        ],
+        "from": "1105",
+        "to": "1106",
+        "depth": "read",
+        "date": "2026-12-06",
+        "corners_checked": false,
+        "found": "coordinator plate check of the foot (³⁰ Joan. xx, 5; ³¹ Matth. xxvii, 57): matches; the page was not read through"
+      },
+      {
+        "page": 569,
+        "cols": [
+          "1111",
+          "1112"
+        ],
+        "from": "1111",
+        "to": "1112",
+        "depth": "read",
+        "date": "2026-12-06",
+        "corners_checked": false,
+        "found": "coordinator plate check of the I.75 call (printed «(3)») and the bracket «[lego κατέσπευσεν ut est in Sixt.]»; the page was not read through"
+      },
+      {
+        "page": 570,
+        "cols": [
+          "1113",
+          "1114"
+        ],
+        "from": "1113",
+        "to": "1114",
+        "depth": "read",
+        "date": "2026-12-06",
+        "corners_checked": false,
+        "found": "image check; print-error row p0570.46 (ὤμοῖς, M); the page was not read through"
+      },
+      {
+        "page": 571,
+        "cols": [
+          "1115",
+          "1116"
+        ],
+        "from": "1115",
+        "to": "1116",
+        "depth": "read",
+        "date": "2026-12-06",
+        "corners_checked": false,
+        "found": "image check; print-error row p0571.14 (εἶνυι, M); the page was not read through"
+      },
+      {
+        "page": 573,
+        "cols": [
+          "1119",
+          "1120"
+        ],
+        "from": "1119",
+        "to": "1120",
+        "depth": "read",
+        "date": "2026-12-06",
+        "corners_checked": false,
+        "found": "image check; print-error row p0573.34 (πνευματικῶς, M); the koppa numeral (90) read at the plate in the build; the page was not read through"
+      },
+      {
+        "page": 574,
+        "cols": [
+          "1121",
+          "1122"
+        ],
+        "from": "1121",
+        "to": "1122",
+        "depth": "read",
+        "date": "2026-12-06",
+        "corners_checked": false,
+        "found": "image check; print-error row p0574.02 (οὖν, M; coordinator plate read of I.91); the page was not read through"
+      },
+      {
+        "page": 575,
+        "cols": [
+          "1123",
+          "1124"
+        ],
+        "from": "1123",
+        "to": "1124",
+        "depth": "read",
+        "date": "2026-12-06",
+        "corners_checked": false,
+        "found": "coordinator plate check of the foot and the call; build: the second century heading and the bracket «deest τὸ, μονὰς, in tribus Regiis» read at the plate; the page was not read through"
+      },
+      {
+        "page": 582,
+        "cols": [
+          "1137",
+          "1138"
+        ],
+        "from": "1137",
+        "to": "1138",
+        "depth": "read",
+        "date": "2026-12-06",
+        "corners_checked": false,
+        "found": "coordinator plate read (the clipped column); the line openings are NOT plate readings; the page was not read through"
+      },
+      {
+        "page": 583,
+        "cols": [
+          "1139",
+          "1140"
+        ],
+        "from": "1139",
+        "to": "1140",
+        "depth": "read",
+        "date": "2026-12-06",
+        "corners_checked": false,
+        "found": "coordinator plate check of the foot (c) and the call at ὁ κρατῶν ἄδυτον; the page was not read through"
+      },
+      {
+        "page": 585,
+        "cols": [
+          "1143",
+          "1144"
+        ],
+        "from": "1143",
+        "to": "1144",
+        "depth": "read",
+        "date": "2026-12-06",
+        "corners_checked": false,
+        "found": "image check; print-error row p0585.10 (Πίνε, M); the page was not read through"
+      },
+      {
+        "page": 587,
+        "cols": [
+          "1147",
+          "1148"
+        ],
+        "from": "1147",
+        "to": "1148",
+        "depth": "read",
+        "date": "2026-12-06",
+        "corners_checked": false,
+        "found": "image check; print-error row p0587.24 (μέγαλου, M); the page was not read through"
+      },
+      {
+        "page": 589,
+        "cols": [
+          "1151",
+          "1152"
+        ],
+        "from": "1151",
+        "to": "1152",
+        "depth": "read",
+        "date": "2026-12-06",
+        "corners_checked": false,
+        "found": "image check; print-error rows p0589.50 (stray «[», M) and p0589.51 (λογισθὲν, M); the dropped line after p0589.34 read by the coordinator; the page was not read through"
+      },
+      {
+        "page": 592,
+        "cols": [
+          "1157",
+          "1158"
+        ],
+        "from": "1157",
+        "to": "1158",
+        "depth": "read",
+        "date": "2026-12-06",
+        "corners_checked": false,
+        "found": "image check; print-error row p0592.01 (ὃ́ν, M); the page was not read through"
+      },
+      {
+        "page": 595,
+        "cols": [
+          "1163",
+          "1164"
+        ],
+        "from": "1163",
+        "to": "1164",
+        "depth": "read",
+        "date": "2026-12-06",
+        "corners_checked": false,
+        "found": "image check; print-error row p0595.03 (comma, M); the page was not read through"
+      },
+      {
+        "page": 599,
+        "cols": [
+          "1171",
+          "1172"
+        ],
+        "from": "1171",
+        "to": "1172",
+        "depth": "read",
+        "date": "2026-12-06",
+        "corners_checked": false,
+        "found": "image check; print-error rows p0599.03, 0599.41, 0599.49 (M); the page was not read through"
+      },
+      {
+        "page": 600,
+        "cols": [
+          "1173",
+          "1174"
+        ],
+        "from": "1173",
+        "to": "1174",
+        "depth": "read",
+        "date": "2026-12-06",
+        "corners_checked": false,
+        "found": "coordinator plate check of the foot; build: the scholia heading and the scholia read at the plate for the heading and the sigla (Fr.); print-error row p0600.28 (ὁπόκειται, M); the page was not read through"
+      }
+    ]
   }
  }
 }

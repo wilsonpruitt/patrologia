@@ -679,6 +679,23 @@
   "englishState": "ours"
  },
  {
+  "key": "maximus-confessor-capita-theologica",
+  "series": "pg",
+  "volume": 90,
+  "author": "Maximus the Confessor",
+  "authorNote": "Monk and theologian (c. 580-662), the chief opponent of Monothelitism; Migne prints his two centuries of Chapters on Theology and the Economy of the Son of God in Greek with a Latin version facing, followed by twelve anonymous scholia.",
+  "title": "Capita theologica et oeconomica",
+  "titleEn": "Chapters on Theology and the Economy",
+  "citRange": "PG 90, 1083–1176",
+  "status": "TRANSLATED 2026-12-06 (kt method, Opus; image-checked; apparatus; LOCAL BUILD, not shipped)",
+  "greekSource": "ours-kraken",
+  "slug": "capita-theologica",
+  "translationStatus": "exists",
+  "translationStatusNote": "English translations exist: George C. Berthold, Maximus Confessor: Selected Writings (Paulist Press, Classics of Western Spirituality, 1985), as \"Chapters on Knowledge\"; Palmer, Sherrard and Ware, The Philokalia, vol. 2 (Faber and Faber, 1981), as \"Two Hundred Texts on Theology and the Incarnate Dispensation of the Son of God\". Ships the WEAK claim 'New English translation' (never 'First'). Do NOT set 'none'.",
+  "ktRecord": "translate/maximus-capita-theologica/ (RUN.md, BUILD.md, GLOSSARY.md, CARD.md, verify/, notes/)",
+  "translated": "2026-12-06"
+ },
+ {
   "key": "maximus-confessor-ad-theopemptum",
   "series": "pg",
   "volume": 90,
