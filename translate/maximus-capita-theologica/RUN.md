@@ -35,3 +35,9 @@ Opened 2026-12-06 (Opus coordinator) under **Wilson's go ("opus go for maximus")
   SWEEP: ἔννοια notion / νόημα concept (card § Terms vs GLOSSARY § VIII conflict); ἔμφασις reflection, διάστασις interval, ὀντότης true being, ἵδρυσις establishment, λόγος «reason» in the triad, ὁ λόγος = Scripture «the word».
   Seam 002/003: κατ᾿ ἀρετὴν (foot of col. 1097) rendered at the head of ct-003 (T note).
 - ct-007_009 LAUNCHED (sibling terms passed on; p0582 negatives: witness only).
+- ✅ ct-004_006 DONE: ct-004 1,364 → ≈1,667, 21 notes, 41 rows, cols 1108–1113, I.65 (tail)–80 (mid); ct-005 1,142 → ≈1,415, 20 notes, 54 rows, cols 1116–1121, I.80–97 (mid); ct-006 1,582 → ≈1,927, 23 notes, 36 rows, cols 1124–1129, I.97–100 + SECOND CENTURY + II.1–13 (mid).
+  Numerals: koppa (90s) systematically misread; 70, 71, 75, 85, 90–99 numbered by sequence, logged. Brackets ×8 (I.74 κατέσπευσεν followed; I.74 «[ , πτοήσεως. ν. πτήσεως]» unconstrued; I.85, 86, 87 [ἴσ. κτηθέντες], 91, 99 [Reg. θεωρητικῆς], II.1 [τὸ, μονὰς, i]).
+  Foot note p0567.49 «Marg. Fr. τοῦ πρὸ τούτου κεφαλαίου σχόλιον…» (I.69 = scholion of I.68) → apparatus step.
+  ⚑ **I.91 PLATE-READ by coordinator (p0574.01–02, col. 1121): Migne PRINTS «τῆς ἀληθείας οὖν ἁμαρτήσεται»; facing Latin «is a veritate nihil aberraverit».** οὖν = misprint for οὐχ (sense + Latin). English «will not miss the truth» + T note STANDS (caritate II.3 precedent); row = M (print), no [sic:] on a single scan.
+  Least sure: I.100 ἁρμῶν «suited» (witness agrees; ἁρμόζων?); I.78 apposition. SWEEP: ἐνσωμάτωσις embodiment; ἀειδής invisible / ἀνείδεος formless; ὁ κατὰ Κύριον Λόγος «the Word, as Lord»; ὁ τοῦ Θεοῦ λόγος case (Scripture lower-case vs the Son).
+- ct-010_012 LAUNCHED (told: never flip a negative in the English on sense alone; translate as given + row + T).
