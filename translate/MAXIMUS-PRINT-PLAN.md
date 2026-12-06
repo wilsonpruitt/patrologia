@@ -207,3 +207,4 @@ only after its own check (`MAXIMUS-ENGLISH-STATUS.md` grades that row "medium").
   still has its numbered marker at the word it was written for (anchored from the quote in `cruces.md`).
 - Volume I front matter: half-title, title page, copyright page, Wilson's preface, contents. No introduction or headnotes.
 - Cover: canvas board "A + C · Watermark" (FenMark).
+- Print licence (Wilson 2026-12-05): **all rights reserved** for the print volumes (migne.app keeps CC BY-NC). Preface: Wilson's, one text for every volume. Back cover: per-volume works text + short author note on Maximus. Dispute: our title only, Migne's heading dropped.
