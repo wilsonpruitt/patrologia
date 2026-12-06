@@ -146,3 +146,8 @@ GLOSSARY.md (from `maximus-capita-caritate/GLOSSARY.md` + computus terms) → CH
    translators; model and burn.
 6. Badge: «New English translation» unless a verified none-status exists (none in hand; do not hunt).
 7. The go: ≈4.3M chain + ≈0.8–1.3M for tables and the port ≈ **5.1–5.6M**, "which model, and go?".
+
+## ✅ WILSON 2026-12-06: "1. yes on port, 2. keep the rulers list, and go for computus"
+- (1) Port the PL figure path to PG first (Sonnet, guarded, byte-identical on live PG works). (2) Rulers list L1 kept in full, the post-Heraclius entries labelled a later continuation (T note at the first entry after Heraclius + one About sentence). (3) Go, Opus, ≈5.1–5.6M.
+- Coordinator calls (technical, as recommended): alt scan `raw/pg-alt/019--patrologia-volumes.pdf` = base, grayscale `raw/pg-pdf/019.pdf` = second witness; L1/L2 ship as text lines; T1, T2, F1–F3 as traced figures (+ transcribed .html for T1, T2).
+- Figure format shared with the port: PL's — `data/plate-figures/maximus-computus.tsv` (id page col bbox kind anchor_words caption_la note) + `data/plate-figures/maximus-computus/<id>.svg|.html`; `[fig: fNN | caption]` own line in the Greek (src/greek) and the same id in the English with the caption translated.
