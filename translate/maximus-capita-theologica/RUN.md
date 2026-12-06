@@ -104,3 +104,4 @@ Opened 2026-12-06 (Opus coordinator) under **Wilson's go ("opus go for maximus")
 ⬜ Next: blind polarity read (Opus), then Wilson: DRAFT About/RECENT → deploy (own OK) → push (own OK) → `englishState: "ours"` (own OK).
 - Coordinator committed the build (d62a01d6). Notes: clipped column is **1137** (not 1143); the plate prints «ΚΕΦΑΛΑΙΑ Σʹ»; II.63 line appended by patch; calls (1)–(12) kept as text (no anchor support), I.75 «(3)» as printed.
 ## Blind polarity read (Opus; brief `data/briefs/MAXIMUS-CAPITA-THEOLOGICA-BLIND-READ-BRIEF.md`): R1 (0001–0004) LAUNCHED; R2 (0005–0008), R3 (0009–0012) as slots free.
+- ✅ Blind read R1 (0001–0004, I.1–80): 0 polarity; F1 I.21 ἑαυτῶν = the contemplations («comprehension of those contemplations»); F2 I.19 ἀφυῶς «ungraciously» → «witlessly» (Migne's note c *stulte, inepte*). Lead: I.21 Greek «μὴ φαινομένῳ»» (stray guillemet; sense φαινομένων) — plate-check at the fix. R3 LAUNCHED.
