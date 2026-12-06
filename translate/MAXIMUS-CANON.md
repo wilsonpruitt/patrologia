@@ -281,3 +281,16 @@ with minimum and maximum page counts (kdp.amazon.com)":
 - Clarke 2026: https://www.bibliovault.org/p/cua/9780813240831 ; Hasiakos 2026: https://svspress.com/christological-letters-st-maximus-the-confessor
 - Bodleian catalogue (403 on fetch; search results only): https://medieval.bodleian.ox.ac.uk/catalog/work_141
 - KDP: https://kdp.amazon.com/en_US/help/topic/G201857950 and https://kdp.amazon.com/en_US/help/topic/G201834180
+
+## 9. Jankowiak–Booth 2015 READ (Wilson supplied the Handbook PDF, 2026-12-05) — supersedes §1's "unreached" for Vol. I
+Source: Jankowiak & Booth, "A New Date-List of the Works of Maximus the Confessor", *Oxford Handbook of Maximus the Confessor*
+(2015), pp. 19–83, Table 2.1 (pp. 78–81) and §90 (p. 74 area). Read by the coordinator (Opus) from the PDF text layer.
+- **Letters 1–45: all accepted and dated.** No letter is marked spurious. **Ep. 24 = Ep. 43**: the same letter (to Constantine
+  sacellarius or John cubicularius, probably 628–9) printed twice by Migne (608B–613A and 637B–641C).
+- **Opuscula 1–22, 24–27: all accepted and dated** (Opusc. 2–3 = one work, *De operationibus et voluntatibus*; Opusc. 14 =
+  Add. 21; 26a = Add. 20 + 38; 26b = Add. 24; 27 = Add. 25). Opusc. 11 and 12 dated (649–53; c.645) without doubt.
+- **Opusc. 23a–c (= Add. 22; PG 91.260D–268A): "spurious".** The only Vol. I piece J–B reject.
+- **Dispute with Pyrrhus**: not dated as a work; §90 "Trial literature": "it is possible that Maximus is the author" of the DP,
+  RM and DB (n. 9 → Noret 1999). Keep, as the plan says, as the record of his debate.
+- **Genuine letters NOT in Vol. I**: Ep. A (PL 129.583D–586B, Latin), Ep. B (Epifanovich 84–5), Ep. C (CCSG 39: 160–3, 658),
+  Ep. D (unedited), Ep. E (Gitlbauer 1878: 84), Ep. secunda ad Thomam (CCSG 48). Candidates for a later volume / reprint.
