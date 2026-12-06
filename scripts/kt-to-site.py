@@ -85,6 +85,11 @@ CONF = {
     'maximus-capita-caritate': dict(editor='', key='maximus-confessor-capita-de-caritate', vol=90, cmap='data/pg-column-maps/pg090.json',
                                     xml='raw/pg090/090_djvu.xml', prefix='cc', lineinitial=True, stripcalls=True, wrapnotes=True, showen=True, anglenotes=True, blotted=True,
                                     clippedcols=['977', '1001', '1005', '1033'], derive_clipped=True, clippedpage=[], clipped={}),
+    # Maximus, Computus ecclesiasticus (setup 2026-12-06): Kraken base, PG 19 ALT scan raw/pg-alt/019--patrologia-volumes.pdf pp. 616-647 (cmap pg019, col = 2*page-15; p0616 starts at
+    # line 14, p0647 ends at line 35), all Greek; eight chunks cp-001..008; figures f01-f05 in data/plate-figures/maximus-computus.tsv (PG-FIGURES.md). Tables script owed (cp-tables.py):
+    # drop list in translate/maximus-computus/RUN.md §9.
+    'maximus-computus': dict(editor='', key='maximus-confessor-computus', vol=19, cmap='data/pg-column-maps/pg019.json',
+                             xml='raw/pg-djvu-xml/019-alt_djvu.xml', prefix='cp', lineinitial=True, stripcalls=True, wrapnotes=True, showen=True, anglenotes=True),
 }
 CALLRE = re.compile(r'\s*\([^()\s]{1,3}\)|\s*[⁰¹²³⁴⁵⁶⁷⁸⁹]+')
 work = sys.argv[1]; DRY = '--dry' in sys.argv

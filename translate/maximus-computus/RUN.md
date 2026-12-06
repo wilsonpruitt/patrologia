@@ -152,3 +152,90 @@ GLOSSARY.md (from `maximus-capita-caritate/GLOSSARY.md` + computus terms) → CH
 - Coordinator calls (technical, as recommended): alt scan `raw/pg-alt/019--patrologia-volumes.pdf` = base, grayscale `raw/pg-pdf/019.pdf` = second witness; L1/L2 ship as text lines; T1, T2, F1–F3 as traced figures (+ transcribed .html for T1, T2).
 - Figure format shared with the port: PL's — `data/plate-figures/maximus-computus.tsv` (id page col bbox kind anchor_words caption_la note) + `data/plate-figures/maximus-computus/<id>.svg|.html`; `[fig: fNN | caption]` own line in the Greek (src/greek) and the same id in the English with the caption translated.
 - ✅ PG figure port DONE (Sonnet, b7c4f5ba; `data/briefs/PG-FIGURES.md`): injector PG mode via kt-to-site.py (after write, before stamping), figure rendering + fig/ copy + CSS in build-work-page-pg.mjs, id/caption parity in verify-english-pg.mjs, align passes figures through, index skips them, preflight 6b-PG (now 12 checks). Regression: caritate / liber-asceticus / oratio-dominica rebuilt old vs new, diff 0. Toy work end-to-end OK; preflight bites on a renamed id and a missing svg. ⬜ T1 width at half-column unseen in a browser: check at build.
+
+## 9. SETUP DONE 2026-12-06 (Opus coordinator's setup agent): ready-to-launch, NOT launched
+**Chain run** (all on the alt scan, Kraken text in `raw/kraken/maximus-computus/`, gitignored):
+1. `kt-rules.py maximus-computus` → `ruled/` (403 changes: glyph 231, accent 90, lexical 82).
+2. **`scripts/cp-numerals.py` (new, Computus only)**, after kt-rules: kt-rules' glyph rule turns a numeral's sign into an elision
+   (κα᾿ for καʹ). Restores ʹ on every unaccented token of ≥2 letters that parses as a descending Greek numeral (hundreds, tens, units):
+   **7 restorations** (p0619.41 τπδʹ, p0623.45 ιδʹ, p0624.05, p0624.51, p0626.27 καʹ, p0630.33 ρνδʹ, p0633.21 ιδʹ; rows `numeral` in
+   `ruled/CHANGES.tsv`). A ONE-letter token + mark (δ᾿ = δέ or δʹ = 4) is never touched: **33 such rows** go to
+   `ruled/NUMERAL-DOUBTS.tsv` and on into the doubts (kind `numeral?`), for the translator to decide by sense + Latin.
+3. `kt-witness.py` with the grayscale Kraken (pp. 636–664 of `raw/pg-pdf/019.pdf` = alt 616–646 minus the three missing pages,
+   concatenated as `witness-grayscale.txt`), label «the grayscale scan (Kraken)»: **398 witness doubts** (2 spurious rows on the
+   witness-less pages 635/645/647 removed by hand) + the 33 numeral doubts = `checked/DOUBTS.tsv` (431 rows). The grayscale witness
+   block for the end of the list (≈p664) could not be located: cp-008 rests on the Latin for its numerals (the plate stint, §10, fills them).
+4. `kt-scaffold.py` WORKS entry `maximus-computus` (pg019.json + `raw/pg-djvu-xml/019-alt_djvu.xml`); scaffolds cp-001…008 `--checked`.
+5. **`scripts/cp-figlines.py` (new, Computus only)**, after kt-scaffold (idempotent; rerun after any scaffold regeneration): replaces the
+   figures' Kraken noise by `FIGURE | [fig: fNN | ]` lines at the plate's place: f01+f02 after p0617.09 (noise p0617.10–143 removed),
+   f03 after p0634.14 (noise 15–18), f04 before p0635.92 (noise p0635.01–91 incl. the running head), f05 after p0639.23.
+6. `CARD.md` (computus terms; NUMERALS ARE DATA; the ʹ/᾿ doubts; the `[fig:]` rule per `data/briefs/PG-FIGURES.md`: own block, same
+   ids, same order, caption empty until the plate stint; L1/L2 one row per line `name — years — year from Adam`, unreadable Greek
+   numerals as `{Latin figure}` in braces; **the continuation T note at p0645.89** «Κωνσταντῖνος», the first entry after «Ἡράκλειος»
+   p0645.87; Part headings Latin-only; title as read at the plate, below), `GLOSSARY.md` (computus table first, then the *Capita de
+   caritate* glossary whole), `CHUNKS.tsv`, briefs `_briefs/cp-001_003.md` (20,813 words), `cp-004_006.md` (21,251), `cp-007_008.md` (15,542).
+7. `scripts/kt-to-site.py` CONF entry `maximus-computus` → key **`maximus-confessor-computus`** (the key `scripts/lib/pg-figures.mjs`
+   already names), vol 19, cmap pg019, prefix `cp`, the Maximus flags. Resolves: `srcKeyFor('maximus-computus')` = maximus-confessor-computus.
+- **Title read at the plate** (alt p616, 300–400 dpi; Kraken lost line 1): «ΤΟΥ ΕΝ ΑΓΙΟΙΣ ΠΑΤΡΟΣ ΗΜΩΝ ΜΑΞΙΜΟΥ / ΜΟΝΑΧΟΥ ΚΑΙ ΜΑΡΤΥΡΟΣ /
+  ΕΞΗΓΗΣΙΣ ΚΕΦΑΛΑΙΩΔΗΣ ΠΕΡΙ ΤΟΥ ΚΑΤΑ ΧΡΙΣΤΟΝ ΤΟΝ ΘΕΟΝ ΗΜΩΝ ΣΩΤΗΡΙΟΝ ΠΑΣΧΑ, / Τὸ διαγραφὲν κανόνιον ἑρμηνεύουσα.»; address
+  «Τῷ πανευφήμῳ Πατρικίῳ κυρίῳ Πέτρῳ Μάξιμος ταπεινὸς μονάζων.» (μονάζων confirmed). The build's title table (cp-tables.py) carries these.
+
+**Chunks** (Greek words after the figure noise is removed; total **12,372**):
+| chunk | range | Greek | doubts | figures |
+|---|---|---|---|---|
+| cp-001 | p-0616:14 – p-0619:56 | 1,138 | 19 | f01, f02 |
+| cp-002 | p-0620:1 – p-0623:55 | 1,749 | 55 | |
+| cp-003 | p-0624:1 – p-0627:58 | 1,926 | 72 | |
+| cp-004 | p-0628:1 – p-0631:57 | 1,839 | 77 | |
+| cp-005 | p-0632:1 – p-0635:124 | 1,306 | 34 | f03, f04 |
+| cp-006 | p-0636:1 – p-0639:23 | 1,652 | 76 | f05 |
+| cp-007 | p-0640:1 – p-0643:84 | 1,753 | 44 | (L1 opens p0643.44) |
+| cp-008 | p-0644:1 – p-0647:35 | 1,009 | 52 | (continuation p0645.89) |
+(CHUNKS.tsv's `greek_words` column keeps kt-scaffold's count, which includes the removed noise: cp-001 1,296, cp-005 1,413.)
+
+**Figures** (`data/plate-figures/maximus-computus.tsv`, bboxes in 400-dpi pixels of the ALT pdf; measured from row ink profiles,
+each crop rendered with pdftoppm and looked at, then traced with `trace-figure.py maximus-computus --all --scan raw/pg-alt/019--patrologia-volumes.pdf`
+and the svg looked at again):
+| id | page | col | bbox | kind | anchor_words | check |
+|---|---|---|---|---|---|---|
+| f01 | 617 | 1220 | 600,905,2300,2400 | figure | τὴν ἐξήγησιν, ἔχουσαν οὕτως. | F1 wheel whole (both rings, 8 spokes, hub); no text caught |
+| f02 | 617 | 1220 | 120,2405,2480,3805 | table | (same) | T1 whole: both halves, headers to last row; foot notes excluded |
+| f03 | 634 | 1253 | 20,1280,2530,3875 | figure | τῶν φλβʹ ἐτῶν πληροῦται περίοδος. | F2 whole incl. its arched heading «Ἡλίου ἔτη …»; ⚠ the wheel is drawn wider than the type area: the left rim runs to the page edge (x≈20) and the bottom rim to y≈3870, both inside the crop on this scan |
+| f04 | 635 | 1256 | 120,265,2480,1710 | table | (same as f03) | T2 whole; prose below excluded |
+| f05 | 639 | 1264 | 120,1990,2480,3900 | figure | πρὸ αὐτῶν φερομένους. | F3 whole (two rings + the month grid + «ΒΙΣΕΞ.»); the last prose line excluded |
+Anchors are copied from the Kraken lines exactly (p0617.08–09 «ἔχου-/σαν οὕτως.» joins to «ἔχουσαν οὕτως.»). f01/f02 and f03/f04
+share an anchor and keep tsv order (PG-FIGURES.md). **`caption_la` is EMPTY in all five rows, and the English captions are empty too**
+(legal per PG-FIGURES.md only as a pair). The plate stint (§10) must fill BOTH, `caption_la` in the tsv and the English caption in the
+`cp-NNN.en.md` files, **before** `kt-to-site.py` runs (an empty/non-empty mismatch fails verify).
+
+## 10. The plate stint (tables, wheels, lists) — NOT done; how to cut it
+Separate from the translators, after translation and before the build, on Opus, both scans side by side wherever both exist (1-bit alt
++ grayscale: grayscale page = alt + 20 for alt 616–634, + 19 for 636–644; p635, p645, p647 alt only), every cell read, never inferred
+from the cycle arithmetic (a cell that the arithmetic predicts and the plate does not show is a finding, logged, not a correction).
+- **Stint A, the two tables + the lists** (text-like, row by row): T1 (p617, 19 rows × 12 columns), T2 (p635, alt only, 19 × 10) →
+  `f02.html`, `f04.html` (bare `<table>`, the svg stays as «plate»); then L1 (p643.44 – p646.47, ≈230 rows) and L2 (p646.48–87):
+  every numeral read at the plate replaces the translators' `{braced}` Latin figures in cp-007/008 `.en.md` and the `[?]`s; a
+  numeral is fixed in the Greek through the OCR table, never only in the English. Crops: each table in 2 halves (left/right) at
+  400 dpi, the lists a column-third at a time (≈25 rows per crop). ≈1,700 cells.
+- **Stint B, the three wheels** (radial, slow): F1 (p617), F2 (p634; the densest: three lettered outer rings and several numeral rings, ring and sector counts to be taken at the plate), F3 (p639: 2 rings + the 7-row
+  month grid). Crops by quadrant at 400–600 dpi; each ring read clockwise from a stated origin, written ring by ring into the
+  caption (or an `.html` key) as the build allows. ≈470 cells. Captions for all five figures, Greek and English, are written here.
+- Two stints because the reading modes differ and to keep each context small; A first (it settles cp-007/008's numerals).
+
+## 11. For the build (after the translators, sweep, image check and apparatus)
+- **`scripts/cp-tables.py` is owed** (as every Maximus work has its `xx-tables.py`): title lines (§9), the Part breaks (p0633.53
+  «Ἐξήγησις τοῦ δευτέρου κανονίου.», p0639.09 «Ἐξήγησις τοῦ ὑποκειμένου τροχοῦ.»), the chapter-heading breaks, and **the drop list**:
+  p0616.18–19 (leaked Latin title), p0633.51–52 and p0639.08 (the Latin-only PARS heads, garbled), p0617.10–143 (F1+T1 cells),
+  p0634.15–18 (F2), p0635.01–91 (T2 + running head); plus every translator `stray` row (band letters at line ends: «Α», «Β», Petavius's
+  page numbers «170» …). The L1/L2 lines whose Greek is only garbled numerals are replaced, not dropped, once stint A has read them.
+- Chain order (PG-FIGURES.md): `kt-to-site.py maximus-computus` (injects f01–f05 from the tsv) → `mark-sentences.mjs maximus-confessor-computus`
+  → `WIDE_PARA=1 align-sentences.mjs maximus-confessor-computus --write` → `verify-english-pg.mjs` → `build-work-page-pg.mjs`. ⛔ Never inject after stamping.
+- ⬜ **T1 (12 × 19) at half-column width has never been seen in a browser**: look at it on the built page; if too tight, a PG-only
+  rule (e.g. `overflow-x:auto` on `.plate-fig` in PG pages), never a change to the PL look. Same check for F2, the densest wheel.
+- About page: one sentence on the continuation of L1 (Wilson's ruling, §8 block above).
+
+## 12. Revised burn (2026-12-06, after setup)
+- Translation chain: **12,372 Greek words × ≈340K per 1,000 ≈ 4.2M** (Opus translators 3 briefs, run 3 at a time = one round; then
+  Sonnet sweep, image check, apparatus, build, blind read).
+- Plate stint A ≈0.4–0.5M, stint B ≈0.3–0.4M (image-check rate; two Opus stints).
+- The port is spent (done, Sonnet). **Remaining all-in ≈ 4.9–5.1M**, inside the approved ≈5.1–5.6M.
