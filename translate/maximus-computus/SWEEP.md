@@ -1,6 +1,8 @@
 # SWEEP — Maximus *Computus ecclesiasticus* (8 chunks, 3 translators) — coordinator rulings 2026-12-06 (Sonnet sweeper)
 
-**Pass 1 = cp-001 … cp-006 ONLY.** cp-007 and cp-008 are being filled at the plate (the rulers list) by another agent at the same time:
+**Pass 2 = cp-007 and cp-008 ONLY** (pass 1 on cp-001…006 is done: read them for the renderings it settled, do not edit them). The lists in cp-007/008 were filled at the plate: never change a list row, a figure or a braced value. Extra pass-2 rulings: ἐπινέμησις «indiction»; ἑβδομαδικός «weekday» where it qualifies the day; στίχος «row», σελίς «column»; thou/thee for σύ. Check the seam 006/007.
+
+(Pass 1, kept for reference:) **Pass 1 = cp-001 … cp-006 ONLY.** cp-007 and cp-008 are being filled at the plate (the rulers list) by another agent at the same time:
 do not open them for editing (reading them for consistency is fine). They get the same rulings in a short pass 2 afterwards.
 
 Work in `~/patrologia/translate/maximus-computus/`: edit ONLY `cp-001.en.md` … `cp-006.en.md` (English and `## Notes`; never the `## OCR` tables). Read `CARD.md` and `GLOSSARY.md` first, then the files whole.
