@@ -1,0 +1,756 @@
+{
+  "generated": "scripts/index-work-pg.mjs",
+  "workKey": "maximus-confessor-computus",
+  "slug": "computus-ecclesiasticus",
+  "series": "pg",
+  "volume": 19,
+  "title": "Computus ecclesiasticus",
+  "titleEn": "Ecclesiastical Computus",
+  "authors": [
+    "Maximus the Confessor"
+  ],
+  "citRange": "PG 19, 1217–1280",
+  "colFirst": 1217,
+  "colLast": 1280,
+  "counts": {
+    "scripture": 0,
+    "fontes": 0,
+    "unparsed": 0,
+    "bands": 112
+  },
+  "columns": [
+    {
+      "col": 1217,
+      "grc": "ΤΟΥ ΕΝ ΑΓΙΟΙΣ ΠΑΤΡΟΣ ΗΜΩΝ ΜΑΞΙΜΟΥ ΜΟΝΑΧΟΥ ΚΑΙ ΜΑΡΤΥΡΟΣ ΕΞΗΓΗΣΙΣ",
+      "en": "*Of our father among the saints, Maximus, monk and martyr.*"
+    },
+    {
+      "col": 1220,
+      "grc": "[b: A] προδρόμου καὶ κήρυκος. Διὸ μάλιστα καὶ ταύτην ἐπισημήνασθαι",
+      "en": "forerunner and herald of the truth. For this reason above"
+    },
+    {
+      "col": 1221,
+      "grc": "[b: A] Τί τὸ κανόνιον, καὶ τί περιέχει ἡ τούτου",
+      "en": "*What the table is, and what its force comprises.* 2."
+    },
+    {
+      "col": 1224,
+      "grc": "[b: A] καθ᾿ εἱρμὸν καὶ δευτέρου μέχρι τὰ κηʹ διαγεγραμένα·",
+      "en": "in the second row and circle, the epacts of these"
+    },
+    {
+      "col": 1225,
+      "grc": "[b: A] ποσταῖα κατὰ τὴν τῶν Ῥωμαϊκῶν διαγραφήν· ὥσπερ ἑνὶ",
+      "en": "date against the drawing of the Roman months, as we"
+    },
+    {
+      "col": 1228,
+      "grc": "[b: A] δηλαδὴ τῶν ἐμβολίμων μηνῶν, ἰσάριθμοι τυγχάνουσιν ἡμέραι αἱ",
+      "en": "with the intercalary months, that is, taken in together, turn"
+    },
+    {
+      "col": 1229,
+      "grc": "[b: A] μέθοδον, οὐ μὴν ἀληθείᾳ καὶ πράγματι. Πῶς γὰρ",
+      "en": "method, but not in truth and in fact. For how"
+    },
+    {
+      "col": 1232,
+      "grc": "[b: A] ὡς ἂν ἐξ ἑνὸς καὶ τοῦ αὐτοῦ μηνὸς,",
+      "en": "months, so that from one and the same month, as"
+    },
+    {
+      "col": 1233,
+      "grc": "[b: A] Ἐκ ποῖον Ρωμαικὸν μῆνα [n: Leg. videtur κατὰ",
+      "en": "*From which Roman month those who multiply them by five"
+    },
+    {
+      "col": 1236,
+      "grc": "[b: A] ταύτης τοσαῦτα, καθὼς ἔφην, εἰσίν. Οὕτω δὲ καὶ",
+      "en": "are so many, as I said. So too that of"
+    },
+    {
+      "col": 1237,
+      "grc": "[b: A] Ἀπριλίου τὰς ἐπακτὰς τοῦ εἰσιέναι μέλλοντος ἡλιακοῦ ἔτους,",
+      "en": "year about to come in, that is, the first, which"
+    },
+    {
+      "col": 1240,
+      "grc": "[b: A] ἤγουν τὴν δʹ, καὶ ἐμβάλλων αὐτῇ τὰς παρακειμένας",
+      "en": "that is, the 4th, and adding to it the 4"
+    },
+    {
+      "col": 1241,
+      "grc": "[b: A] τὸν ἐὰν συμφθάσῃ, Κυριακὴ προδήλως ἐν τῷ δεξιῷ",
+      "en": "… if it coincides, the Lord's Day is plainly reckoned"
+    },
+    {
+      "col": 1244,
+      "grc": "πάντως συνέχεια, καὶ ἡ τῶν ἡλιακῶν ἐτῶν ὡς ἀπὸ ἀρχῆς",
+      "en": "in every case, and the movement of the solar years"
+    },
+    {
+      "col": 1245,
+      "grc": "[b: A] καὶ τὰς ιεʹ τηρῆσαι, καὶ μόνας τὰς ϛʹ",
+      "en": "the 13 and the 15, and to set down only"
+    },
+    {
+      "col": 1248,
+      "grc": "[b: A] Περὶ τῶν ἐπακτῶν τοῦ ἡλίου, πῶς καὶ αὗται",
+      "en": "*On the epacts of the sun: how these too are"
+    },
+    {
+      "col": 1249,
+      "grc": "[b: A] τάρτου· ἢ ἡμίσεος, ἢ ἡμίσεος τετάρτου· ἅπερ οὐδαμῶς",
+      "en": "a quarter, or a half, or a half-quarter; which contribute"
+    },
+    {
+      "col": 1252,
+      "grc": "[b: A] ψηφιζομένην ἰνδικτιῶνα, τῆς ἀπὸ κτίσεως κόσμου ψηφιζομένης, κατὰ",
+      "en": "runs one year ahead of the one reckoned from the"
+    },
+    {
+      "col": 1253,
+      "grc": "[b: A] σελήνης πεντεκαιδεκάτην ἢ ἑξκαιδεκάτην τὴν τοῦ πρώτου καθ᾿",
+      "en": "moon those who multiply these (I mean the years of"
+    },
+    {
+      "col": 1256,
+      "grc": "[b: A] Ἔστιν οὖν ἡ τοῦ κανονίου διαγραφὴ τοιαύτη. Κατὰ",
+      "en": "2. Such, then, is the drawing of the table. In"
+    },
+    {
+      "col": 1257,
+      "grc": "[b: A] δεκαετηρίδος τετηρήκαμεν ἔτη· ἐπειδὴ οὐδὲ μιᾷ περαιτέρω τῶν",
+      "en": "cycle we have kept; since in no (cycle) have we"
+    },
+    {
+      "col": 1260,
+      "grc": "[b: A] αὐτῶν δὴ τῶν ἐννεαδεκαετηρίδων· ἵνα γνωσθῇ πάσης ἐννεακαιδεκαετηρίδος",
+      "en": "the nineteen-year cycles themselves being written in red; so that"
+    },
+    {
+      "col": 1261,
+      "grc": "[b: A] εἰς ὑπόδειξιν τῶν ἐντυγχανόντων, τὸ παρ᾿ ἐκείνοις ἓξ",
+      "en": "19th. For in this year the 14th of the first"
+    },
+    {
+      "col": 1264,
+      "grc": "Ῥωμαϊκοῦ μηνὸς, εἰς ὃν πίπτει τοῦ ζητουμένου αὐτῷ τῆς σελήνης",
+      "en": "Roman month on which falls, in the year of the"
+    },
+    {
+      "col": 1265,
+      "grc": "[b: A] Περὶ τῆς διαγραφῆς τοῦ τροχοῦ. Βʹ. Ἔστιν οὖν",
+      "en": "*On the drawing of the wheel.* 2. The drawing of"
+    },
+    {
+      "col": 1268,
+      "grc": "[b: A] ἡμερῶν· ὅτε βίσσεξτόν ἐστι, διὰ τῶν τοῦ Δεκεμβρίου·",
+      "en": "days of February, and when there is a bissextile day,"
+    },
+    {
+      "col": 1269,
+      "grc": "[b: A] τοῦ ἐνεστῶτος Αἰγυπτιακοῦ μηνὸς ποσταίαν, καὶ τὸ ἥμισυ",
+      "en": "date of the current Egyptian month, and half the months"
+    },
+    {
+      "col": 1272,
+      "grc": "[b: A] τεσσαρεσκαιδεκάτης ἰνδικτιῶνος, ἔτους λαʹ τοῦ εὐσεβεστάτου ἡμῶν Ἡρακλείου",
+      "en": "fourteenth indiction, the 31st year of our most pious emperor"
+    },
+    {
+      "col": 1273,
+      "grc": "Ῥαγαῦ — ρλβʹ Σεροὺχ — ρλʹ Ναχὼρ — σοʹ Θάρῥα",
+      "en": "Ragau — 132 Seruch — 130 Nachor — 270 Thara"
+    },
+    {
+      "col": 1276,
+      "grc": "[b: A] Πτολεμαῖος Φιλάδελφος — λʹ — ͵εσλθʹ Πτολεμαῖος Εὐεργέτης",
+      "en": "Ptolemy Philadelphus — 30 — 5239 Ptolemy Euergetes — 25"
+    },
+    {
+      "col": 1277,
+      "grc": "[b: A] Κωνσταντῖνος υἱὸς Λέοντος — λαʹ — ͵ϛσξθ Λέων",
+      "en": "Constantine son of Leo — 31 — 6269 Leo son"
+    },
+    {
+      "col": 1280,
+      "grc": "[b: A] Ἐν ἔτει γʹ τῆς βασιλείας Δαρείου τοῦ Μήδου",
+      "en": "In the 3rd year of the reign of Darius the"
+    }
+  ],
+  "heads": [],
+  "scripture": [],
+  "fontes": [],
+  "unparsed": [],
+  "bands": [
+    {
+      "column": "1217",
+      "band": "b",
+      "chunk": 1
+    },
+    {
+      "column": "1217",
+      "band": "c",
+      "chunk": 1
+    },
+    {
+      "column": "1220",
+      "band": "a",
+      "chunk": 1
+    },
+    {
+      "column": "1221",
+      "band": "a",
+      "chunk": 1
+    },
+    {
+      "column": "1221",
+      "band": "b",
+      "chunk": 1
+    },
+    {
+      "column": "1221",
+      "band": "b",
+      "chunk": 1
+    },
+    {
+      "column": "1221",
+      "band": "c",
+      "chunk": 1
+    },
+    {
+      "column": "1221",
+      "band": "d",
+      "chunk": 1
+    },
+    {
+      "column": "1224",
+      "band": "a",
+      "chunk": 1
+    },
+    {
+      "column": "1224",
+      "band": "b",
+      "chunk": 1
+    },
+    {
+      "column": "1224",
+      "band": "c",
+      "chunk": 1
+    },
+    {
+      "column": "1224",
+      "band": "d",
+      "chunk": 1
+    },
+    {
+      "column": "1225",
+      "band": "a",
+      "chunk": 2
+    },
+    {
+      "column": "1225",
+      "band": "b",
+      "chunk": 2
+    },
+    {
+      "column": "1225",
+      "band": "c",
+      "chunk": 2
+    },
+    {
+      "column": "1225",
+      "band": "d",
+      "chunk": 2
+    },
+    {
+      "column": "1228",
+      "band": "a",
+      "chunk": 2
+    },
+    {
+      "column": "1228",
+      "band": "b",
+      "chunk": 2
+    },
+    {
+      "column": "1228",
+      "band": "c",
+      "chunk": 2
+    },
+    {
+      "column": "1228",
+      "band": "d",
+      "chunk": 2
+    },
+    {
+      "column": "1229",
+      "band": "a",
+      "chunk": 2
+    },
+    {
+      "column": "1229",
+      "band": "b",
+      "chunk": 2
+    },
+    {
+      "column": "1229",
+      "band": "c",
+      "chunk": 2
+    },
+    {
+      "column": "1229",
+      "band": "d",
+      "chunk": 2
+    },
+    {
+      "column": "1232",
+      "band": "a",
+      "chunk": 2
+    },
+    {
+      "column": "1232",
+      "band": "b",
+      "chunk": 2
+    },
+    {
+      "column": "1232",
+      "band": "c",
+      "chunk": 2
+    },
+    {
+      "column": "1232",
+      "band": "d",
+      "chunk": 2
+    },
+    {
+      "column": "1233",
+      "band": "a",
+      "chunk": 3
+    },
+    {
+      "column": "1233",
+      "band": "b",
+      "chunk": 3
+    },
+    {
+      "column": "1233",
+      "band": "c",
+      "chunk": 3
+    },
+    {
+      "column": "1233",
+      "band": "d",
+      "chunk": 3
+    },
+    {
+      "column": "1236",
+      "band": "a",
+      "chunk": 3
+    },
+    {
+      "column": "1236",
+      "band": "b",
+      "chunk": 3
+    },
+    {
+      "column": "1236",
+      "band": "c",
+      "chunk": 3
+    },
+    {
+      "column": "1236",
+      "band": "d",
+      "chunk": 3
+    },
+    {
+      "column": "1237",
+      "band": "a",
+      "chunk": 3
+    },
+    {
+      "column": "1237",
+      "band": "b",
+      "chunk": 3
+    },
+    {
+      "column": "1237",
+      "band": "b",
+      "chunk": 3
+    },
+    {
+      "column": "1237",
+      "band": "c",
+      "chunk": 3
+    },
+    {
+      "column": "1237",
+      "band": "d",
+      "chunk": 3
+    },
+    {
+      "column": "1240",
+      "band": "a",
+      "chunk": 3
+    },
+    {
+      "column": "1240",
+      "band": "b",
+      "chunk": 3
+    },
+    {
+      "column": "1240",
+      "band": "c",
+      "chunk": 3
+    },
+    {
+      "column": "1240",
+      "band": "d",
+      "chunk": 3
+    },
+    {
+      "column": "1241",
+      "band": "a",
+      "chunk": 4
+    },
+    {
+      "column": "1241",
+      "band": "b",
+      "chunk": 4
+    },
+    {
+      "column": "1241",
+      "band": "c",
+      "chunk": 4
+    },
+    {
+      "column": "1241",
+      "band": "d",
+      "chunk": 4
+    },
+    {
+      "column": "1244",
+      "band": "a",
+      "chunk": 4
+    },
+    {
+      "column": "1245",
+      "band": "a",
+      "chunk": 4
+    },
+    {
+      "column": "1245",
+      "band": "b",
+      "chunk": 4
+    },
+    {
+      "column": "1245",
+      "band": "c",
+      "chunk": 4
+    },
+    {
+      "column": "1245",
+      "band": "d",
+      "chunk": 4
+    },
+    {
+      "column": "1248",
+      "band": "a",
+      "chunk": 4
+    },
+    {
+      "column": "1248",
+      "band": "b",
+      "chunk": 4
+    },
+    {
+      "column": "1248",
+      "band": "c",
+      "chunk": 4
+    },
+    {
+      "column": "1248",
+      "band": "d",
+      "chunk": 4
+    },
+    {
+      "column": "1249",
+      "band": "a",
+      "chunk": 5
+    },
+    {
+      "column": "1249",
+      "band": "b",
+      "chunk": 5
+    },
+    {
+      "column": "1249",
+      "band": "c",
+      "chunk": 5
+    },
+    {
+      "column": "1249",
+      "band": "d",
+      "chunk": 5
+    },
+    {
+      "column": "1252",
+      "band": "a",
+      "chunk": 5
+    },
+    {
+      "column": "1252",
+      "band": "b",
+      "chunk": 5
+    },
+    {
+      "column": "1252",
+      "band": "c",
+      "chunk": 5
+    },
+    {
+      "column": "1252",
+      "band": "d",
+      "chunk": 5
+    },
+    {
+      "column": "1253",
+      "band": "a",
+      "chunk": 5
+    },
+    {
+      "column": "1256",
+      "band": "a",
+      "chunk": 5
+    },
+    {
+      "column": "1256",
+      "band": "b",
+      "chunk": 5
+    },
+    {
+      "column": "1256",
+      "band": "c",
+      "chunk": 5
+    },
+    {
+      "column": "1257",
+      "band": "a",
+      "chunk": 6
+    },
+    {
+      "column": "1257",
+      "band": "b",
+      "chunk": 6
+    },
+    {
+      "column": "1257",
+      "band": "c",
+      "chunk": 6
+    },
+    {
+      "column": "1257",
+      "band": "d",
+      "chunk": 6
+    },
+    {
+      "column": "1260",
+      "band": "a",
+      "chunk": 6
+    },
+    {
+      "column": "1260",
+      "band": "b",
+      "chunk": 6
+    },
+    {
+      "column": "1260",
+      "band": "c",
+      "chunk": 6
+    },
+    {
+      "column": "1260",
+      "band": "d",
+      "chunk": 6
+    },
+    {
+      "column": "1261",
+      "band": "a",
+      "chunk": 6
+    },
+    {
+      "column": "1261",
+      "band": "b",
+      "chunk": 6
+    },
+    {
+      "column": "1261",
+      "band": "c",
+      "chunk": 6
+    },
+    {
+      "column": "1261",
+      "band": "d",
+      "chunk": 6
+    },
+    {
+      "column": "1264",
+      "band": "a",
+      "chunk": 6
+    },
+    {
+      "column": "1264",
+      "band": "b",
+      "chunk": 6
+    },
+    {
+      "column": "1265",
+      "band": "a",
+      "chunk": 7
+    },
+    {
+      "column": "1265",
+      "band": "b",
+      "chunk": 7
+    },
+    {
+      "column": "1265",
+      "band": "c",
+      "chunk": 7
+    },
+    {
+      "column": "1265",
+      "band": "d",
+      "chunk": 7
+    },
+    {
+      "column": "1268",
+      "band": "a",
+      "chunk": 7
+    },
+    {
+      "column": "1268",
+      "band": "b",
+      "chunk": 7
+    },
+    {
+      "column": "1268",
+      "band": "c",
+      "chunk": 7
+    },
+    {
+      "column": "1268",
+      "band": "d",
+      "chunk": 7
+    },
+    {
+      "column": "1269",
+      "band": "a",
+      "chunk": 7
+    },
+    {
+      "column": "1269",
+      "band": "b",
+      "chunk": 7
+    },
+    {
+      "column": "1269",
+      "band": "c",
+      "chunk": 7
+    },
+    {
+      "column": "1269",
+      "band": "d",
+      "chunk": 7
+    },
+    {
+      "column": "1272",
+      "band": "a",
+      "chunk": 7
+    },
+    {
+      "column": "1272",
+      "band": "b",
+      "chunk": 7
+    },
+    {
+      "column": "1272",
+      "band": "c",
+      "chunk": 7
+    },
+    {
+      "column": "1272",
+      "band": "d",
+      "chunk": 7
+    },
+    {
+      "column": "1276",
+      "band": "a",
+      "chunk": 8
+    },
+    {
+      "column": "1276",
+      "band": "b",
+      "chunk": 8
+    },
+    {
+      "column": "1276",
+      "band": "c",
+      "chunk": 8
+    },
+    {
+      "column": "1276",
+      "band": "d",
+      "chunk": 8
+    },
+    {
+      "column": "1277",
+      "band": "a",
+      "chunk": 8
+    },
+    {
+      "column": "1277",
+      "band": "b",
+      "chunk": 8
+    },
+    {
+      "column": "1277",
+      "band": "b",
+      "chunk": 8
+    },
+    {
+      "column": "1277",
+      "band": "c",
+      "chunk": 8
+    },
+    {
+      "column": "1277",
+      "band": "d",
+      "chunk": 8
+    },
+    {
+      "column": "1280",
+      "band": "a",
+      "chunk": 8
+    },
+    {
+      "column": "1280",
+      "band": "b",
+      "chunk": 8
+    },
+    {
+      "column": "1280",
+      "band": "c",
+      "chunk": 8
+    }
+  ],
+  "proseNotes": [],
+  "cruces": {
+    "count": 123,
+    "file": "src/english/maximus-confessor-computus/cruces.md"
+  },
+  "note": "Citations harvested from the ENGLISH chunks — a PG work's Greek source (Calfa, or our own plate OCR of the Greek column) carries no note layer, so Migne's footnotes reach the corpus only through the translator's [n: …] markers. Columns indexed with Greek+English incipits. Pattern-4 [f: …] locators are not harvested for PG (no validating Latin twin).",
+  "indexed": null
+}

@@ -1,0 +1,138 @@
+{
+  "workKey": "maximus-confessor-computus",
+  "series": "pg",
+  "volume": 19,
+  "title": "Computus ecclesiasticus",
+  "titleEn": "Ecclesiastical Computus",
+  "authors": [
+    "Maximus the Confessor"
+  ],
+  "citRange": "PG 19, 1217–1280",
+  "chunkCount": 8,
+  "greekSource": "ours-kraken",
+  "builtBy": "scripts/kt-to-site.py (kt method: translated before site chunking; cuts are the translators')",
+  "chunks": [
+    {
+      "chunk": 1,
+      "file": "0001.md",
+      "source": "cp-001",
+      "colFirst": "1217",
+      "colLast": "1224",
+      "words": 1106,
+      "pdfPages": [
+        616,
+        617,
+        618,
+        619
+      ]
+    },
+    {
+      "chunk": 2,
+      "file": "0002.md",
+      "source": "cp-002",
+      "colFirst": "1225",
+      "colLast": "1232",
+      "words": 1702,
+      "pdfPages": [
+        620,
+        621,
+        622,
+        623
+      ]
+    },
+    {
+      "chunk": 3,
+      "file": "0003.md",
+      "source": "cp-003",
+      "colFirst": "1233",
+      "colLast": "1240",
+      "words": 1863,
+      "pdfPages": [
+        624,
+        625,
+        626,
+        627
+      ]
+    },
+    {
+      "chunk": 4,
+      "file": "0004.md",
+      "source": "cp-004",
+      "colFirst": "1241",
+      "colLast": "1248",
+      "words": 1837,
+      "pdfPages": [
+        628,
+        629,
+        630,
+        631
+      ]
+    },
+    {
+      "chunk": 5,
+      "file": "0005.md",
+      "source": "cp-005",
+      "colFirst": "1249",
+      "colLast": "1256",
+      "words": 1273,
+      "pdfPages": [
+        632,
+        633,
+        634,
+        635
+      ]
+    },
+    {
+      "chunk": 6,
+      "file": "0006.md",
+      "source": "cp-006",
+      "colFirst": "1257",
+      "colLast": "1264",
+      "words": 1608,
+      "pdfPages": [
+        636,
+        637,
+        638,
+        639
+      ]
+    },
+    {
+      "chunk": 7,
+      "file": "0007.md",
+      "source": "cp-007",
+      "colFirst": "1265",
+      "colLast": "1272",
+      "words": 1730,
+      "pdfPages": [
+        640,
+        641,
+        642,
+        643
+      ]
+    },
+    {
+      "chunk": 8,
+      "file": "0008.md",
+      "source": "cp-008",
+      "colFirst": "1273",
+      "colLast": "1280",
+      "words": 1546,
+      "pdfPages": [
+        644,
+        645,
+        646,
+        647
+      ]
+    }
+  ],
+  "colFirst": "1217",
+  "colLast": "1280",
+  "words": 12665,
+  "plateFigures": {
+    "name": "maximus-computus",
+    "source": "data/plate-figures/maximus-computus.tsv",
+    "rows": 5,
+    "injected": 5,
+    "skipped": 0
+  }
+}

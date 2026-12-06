@@ -72,7 +72,9 @@ for (const c of manifest.chunks) {
   const gw = words(noApp(grc.body).replace(colRe, ''));
   const ew = words(noApp(eng.body).replace(colRe, ''));
   const ratio = ew / gw;
-  if (ratio < 1.1 || ratio > 2.0) errs.push(`${n}: EN/GRC ratio ${ratio.toFixed(2)} outside [1.1, 2.0] (${ew}/${gw})`);
+  // a chunk that is mostly a table of list rows («name — years — year from Adam»; Maximus Computus 8) carries names and numerals that need no extra English words: floor 1.0 there only
+  const lo = (grc.body.match(/ — /g) || []).length >= 100 ? 1.0 : 1.1;
+  if (ratio < lo || ratio > 2.0) errs.push(`${n}: EN/GRC ratio ${ratio.toFixed(2)} outside [${lo.toFixed(1)}, 2.0] (${ew}/${gw})`);
   engBodies.push({ n, body: eng.body });
 }
 

@@ -213,7 +213,7 @@ function figureHtml(m, anchorIds) {
     ? fs.readFileSync(tbl, 'utf8').trim() + (hasSvg ? ` <a class="plate-link" href="fig/${id}.svg" title="The plate's own lines, traced">plate</a>` : '')
     : `<img src="fig/${id}.svg" alt="Figure ${n}" loading="lazy">`;
   const capHtml = inlineHtml(`${stamps}${cap.trim()}`, anchorIds);
-  return `<figure class="plate-fig"${anchorIds ? ` id="fig-${id}"` : ''}>${body}<figcaption><p class="figcap">${capHtml}</p></figcaption></figure>`;
+  return `<figure class="plate-fig" style="overflow-x:auto"${anchorIds ? ` id="fig-${id}"` : ''}>${body}<figcaption><p class="figcap">${capHtml}</p></figcaption></figure>`;
 }
 
 function inlineHtml(p, anchorIds) {

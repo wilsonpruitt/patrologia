@@ -18,6 +18,8 @@ const read = f => fs.readFileSync(path.join(ROOT, f), 'utf8');
 
 // Recently Englished is editorial: newest first. Prepend when a work ships.
 const RECENT = [
+  // — 2026-12-06 session (DRAFT line, Wilson to read before any deploy; LOCAL BUILD): Maximus the Confessor's Ecclesiastical Computus: a reckoning of Easter for the patrician Peter (AD 640/41), the tables and wheels of the sun and moon, then the chronological lists from Adam.
+  'pg/19/computus-ecclesiasticus',
   // — 2026-12-06 session (DRAFT line, Wilson to read before any deploy; LOCAL BUILD): Maximus the Confessor's Chapters on Theology and the Economy, two hundred short chapters in two centuries on God, the Word's embodiment in Scripture and in creation, the ascent of the mind from the letter to the spirit, the sabbaths and the Transfiguration; Migne prints after them twelve anonymous scholia keyed by numbers in the text (two name the iconoclasts, so the scholiast wrote long after Maximus), and a number of the chapters are also Mark the Monk's, as his notes say; the Greek is our own OCR of Migne's plates, every doubtful reading checked against the page image, with our only scan clipping one column and damaged along many others, where the hidden letters are supplied and marked.
   'pg/90/capita-theologica',
   // — 2026-12-04 session: Boethius's Latin translation of Aristotle, Topics, eight books: the predicables, the places for establishing and overturning, and the conduct of a disputation.

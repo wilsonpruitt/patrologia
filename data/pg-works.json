@@ -767,6 +767,23 @@
    "latinVerifier": "src/pg-latin/maximus-confessor-hymni/",
    "ktRecord": "translate/maximus-hymni/ (RUN.md, ANCHOR.en.md, GLOSSARY.md, PLATE-CHECKS.tsv, base/)",
    "translated": "2026-11-15"
+  },
+  {
+   "key": "maximus-confessor-computus",
+   "series": "pg",
+   "volume": 19,
+   "author": "Maximus the Confessor",
+   "authorNote": "Monk and theologian (c. 580-662), the chief opponent of Monothelitism; Migne prints his Computus ecclesiasticus, the reckoning of Easter with its tables and wheels, in Greek with a Latin version facing; it stands in volume 19, among the works of Eusebius of Caesarea and others.",
+   "title": "Computus ecclesiasticus",
+   "titleEn": "Ecclesiastical Computus",
+   "citRange": "PG 19, 1217–1280",
+   "status": "TRANSLATED 2026-12-06 (kt method, Opus; image-checked; lists and figures read at the plate; apparatus; LOCAL BUILD, not shipped)",
+   "greekSource": "ours-kraken",
+   "slug": "computus-ecclesiasticus",
+   "translationStatus": "unclear",
+   "translationStatusNote": "No check for an earlier English translation was made (rule 8: do not hunt); no verified none-status is held. Ships the WEAK claim 'New English translation' (never 'First').",
+   "ktRecord": "translate/maximus-computus/ (RUN.md, BUILD.md, GLOSSARY.md, CARD.md, verify/, notes/)",
+   "translated": "2026-12-06"
   }
  ]
 }
