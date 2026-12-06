@@ -239,3 +239,6 @@ from the cycle arithmetic (a cell that the arithmetic predicts and the plate doe
   Sonnet sweep, image check, apparatus, build, blind read).
 - Plate stint A ≈0.4–0.5M, stint B ≈0.3–0.4M (image-check rate; two Opus stints).
 - The port is spent (done, Sonnet). **Remaining all-in ≈ 4.9–5.1M**, inside the approved ≈5.1–5.6M.
+- ✅ Setup DONE (Opus, d91e23da): 8 chunks, 12,372 Greek words, 431 doubts; f01–f05 traced (alt scan) and placed; burn remaining ≈4.9–5.1M.
+- **Coordinator ruling (captions):** a figure's caption = only what Migne PRINTS as its heading/legend; ring and cell numerals live in the traced svg (and T1/T2's .html), never in the caption. Plate stints A/B fill `caption_la` and the English captions together before kt-to-site.
+## Step 1 — translation (Opus, 3 briefs). cp-001_003 + cp-004_006 LAUNCHED 2026-12-06 (apparatus reader 2 of Capita theologica holds the third slot); cp-007_008 next.
