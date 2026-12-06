@@ -24,3 +24,8 @@ Opened 2026-12-06 (Opus coordinator) under **Wilson's go ("opus go for maximus")
 **≈16,170 Greek words × ≈340K tokens / 1,000 words (caritate's measured all-in) ≈ 5.5M tokens**, of which translation ≈0.8M (4 Opus briefs ≈0.2M each), sweep ≈0.2M, image check ≈0.9–1.0M (≈24 sheets, readers one at a time), apparatus ≈0.9M (5 Sonnet readers of ≈10 pages), English fixer ≈0.3M, build ≈0.4M, blind read ≈0.4M, plus coordinator work. Fewer Greek words than caritate (20,718 → ≈7M), same per-word cost.
 
 ## Step 1 — translation (Opus, 4 briefs, THREE AT A TIME). NOT LAUNCHED. Awaiting coordinator.
+
+## Coordinator 2026-12-06 — launch
+- Go: Wilson "opus go for maximus" on R1 + R2 (≈9–11M stated); this work's revised ≈5.5M sits inside it.
+- Setup agent's calls ACCEPTED: GLOSSARY § X (caritate sweep rulings), p582 witness extract in ct-007_009, «SECOND CENTURY, OF GNOSTIC CHAPTERS» + T note.
+- Step 1 (Opus, three at a time incl. the Computus scoping agent): ct-001_003 + ct-004_006 LAUNCHED; ct-007_009, ct-010_012 as slots free.
