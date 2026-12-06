@@ -62,3 +62,10 @@ Opened 2026-12-06 (Opus coordinator) under **Wilson's go ("opus go for maximus")
 - ✅ Sweep DONE (Sonnet): ≈40 edits — thou/thee for Greek singulars (I.17, 30, 65, 72, 79; II.35, 36, 40, 55, 64, 66, 98, 99); προσβολή «encounter» throughout (all instances are the knowing sense; no «assault» occurs); κατανόησις, ἵδρυσις, λῆξις «lot», δικαιώματα «statutes», μονάς lower case, πόνος hardship (sch. 1); 7 duplicate S/P notes → cross-references; I.91 n14 rewritten (Migne prints οὖν, plate-settled); bracket notes open «Migne prints …».
   **Seam 009/010 fixed:** «right» (ὀρ-|θήν) was rendered twice and the verb προχέουσι nowhere → «pour forth the pious and right» once, end of ct-009.
   Left for Wilson/coordinator: I.100 and II.10 ὁ τοῦ Θεοῦ λόγος lower case «the word of God» (Son or Scripture: ambiguous, translators' lower case kept); I.97 «the Word» for lower-case λόγου (context). No [?] in any English.
+- ✅ Reader B (sheets 006–010, 120 slots): **R 54 · P 3 · M 1 · ? 62** (44 `?:clipped_scan` on p0582; p0582.01 ἀψευδής: only «-ὴς» visible, privative in the cut margin → witness only).
+  II.45 προσερχόμενον R. II.22 γεννητῶν printed (P; coordinator: Byzantine spelling for γενητῶν, English «things that have come to be» stands). I.100 ἁρμῶν printed (P, participle of ἁρμόω). II.33 αὐτῇ/αὐτῷ `?:blotted`. M: p0585.10 Πίνε (accent only).
+  **Sigla:** p0575.27 [unus Reg. θεωρητικῆς]; p0575.52 [deest τὸ, μονὰς, in tribus Regiis]; p0579.28 [unus Reg. παρ᾿ αὐτῷ]; p0580.09 [duo Regii, ποιεῖσθαι, ut et Fr.]; p0580.35 [Regii quidam et Fr. συνετὸς] («Er.» = Fr.).
+  Asterisk note p0575.26 συνεχῶς* → foot: «* Unus Reg. σαφῶς· alter, συχνῶς, quæ et videatur melior lectio.» Note keys seen: (b) p0579, (8) (a) p0581, (9) p0582.29, (10) p0586.39, (11) p0587 → apparatus. p0586.29 «Σ» = band letter C.
+  New blots: p0574 l.46, p0575 l.37, p0576 l.46–56, p0577 l.35–41, p0583 l.39.
+  Reader C (011–016) LAUNCHED.
+## R2 Computus — scoping DONE (bfaf5370), BLOCKED on figures: 3 decisions put to Wilson 2026-12-06 (PG figure port; continuation list labelled; go ≈5.1–5.6M). See translate/maximus-computus/RUN.md.
