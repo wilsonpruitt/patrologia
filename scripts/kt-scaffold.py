@@ -38,6 +38,7 @@ WORKS = {  # work -> (column map, copyA djvu xml)
     'maximus-capita-caritate': ('data/pg-column-maps/pg090.json', 'raw/pg090/090_djvu.xml'),  # Kraken base, PG 90 pp. 492–553 (2026-11-29)
     'maximus-computus': ('data/pg-column-maps/pg019.json', 'raw/pg-djvu-xml/019-alt_djvu.xml'),  # Kraken base, PG 19 ALT scan (raw/pg-alt/019--patrologia-volumes.pdf) pp. 616–647 (2026-12-06)
     'maximus-capita-theologica': ('data/pg-column-maps/pg090.json', 'raw/pg090/090_djvu.xml'),  # Kraken base, PG 90 pp. 555–601 (2026-12-06)
+    'maximus-ad-thalassium': ('data/pg-column-maps/pg090.json', 'raw/pg090/090_djvu.xml'),  # Kraken base, PG 90 pp. 125–396 (2026-12-06); pp. 147–148 + 299–316 SPLICED, see translate/maximus-ad-thalassium/SPLICE.tsv
 }
 
 SRC = None
@@ -72,10 +73,40 @@ SKIP = {l + 1 for l in _m.get('duplicateLeaves', [])}   # re-scanned duplicate l
 regions = json.load(open(os.path.join(ROOT, 'raw/kraken', work, 'regions.json')))
 xml = open(os.path.join(ROOT, xml_path)).read().split('<OBJECT ')   # xml[k] = djvu page k (1-based) = pdf page k
 
+# SPLICE.tsv (Ad Thalassium): Kraken page -> where its leaf really comes from. «ours pNNN» = our own scan's pdf page NNN
+# (the djvu Latin of THAT page); «merton pNN» = raw/pg-alt/090--merton-bellarmine-1.pdf page NN (its own text layer, pdftotext -bbox).
+SPLICE = {}
+_sp = os.path.join(ROOT, 'translate', work, 'SPLICE.tsv')
+if os.path.exists(_sp):
+    for _l in open(_sp).read().split('\n')[1:]:
+        _c = _l.split('\t')
+        if len(_c) > 3 and _c[0].isdigit():
+            _m2 = re.match(r'(ours|merton) p(\d+)', _c[2])
+            if not (_m2.group(1) == 'ours' and int(_m2.group(2)) == int(_c[0])): SPLICE[int(_c[0])] = (_m2.group(1), int(_m2.group(2)))
+
+def merton_words(n, pdf):
+    import subprocess
+    from PIL import Image
+    t = subprocess.run(['pdftotext', '-f', str(n), '-l', str(n), '-bbox', os.path.join(ROOT, 'raw/pg-alt/090--merton-bellarmine-1.pdf'), '-'],
+                       capture_output=True).stdout.decode('utf8', 'ignore')
+    pw = float(re.search(r'<page width="([\d.]+)"', t).group(1))
+    iw = Image.open(os.path.join(ROOT, 'raw/kraken', work, 'pages', f'p-{pdf:04d}.png')).width
+    k = iw / pw
+    return [(float(a) * k, float(b) * k, float(c) * k, float(d) * k, w) for a, b, c, d, w in
+            re.findall(r'<word xMin="([\d.]+)" yMin="([\d.]+)" xMax="([\d.]+)" yMax="([\d.]+)">([^<]*)</word>', t)]
+
 def latin(pdf):
     """Words of copyA's page whose centre falls in a Kraken MainText_ColLatin box, in reading order."""
     boxes = [r['box'] for r in regions.get(f'p-{pdf:04d}', []) if r['class'] == 'MainText_ColLatin']
     out = []
+    src = SPLICE.get(pdf)
+    if src and src[0] == 'merton':
+        ws = [(y1, x1, w) for x1, y1, x2, y2, w in merton_words(src[1], pdf)
+              if any(b[0] <= (x1 + x2) / 2 <= b[2] and b[1] <= (y1 + y2) / 2 <= b[3] for b in boxes)]
+        rows = {}
+        for y1, x1, w in sorted(ws): rows.setdefault(round(y1 / 25), []).append((x1, w))
+        return '\n'.join(' '.join(w for _, w in sorted(r)) for _, r in sorted(rows.items())) + '\n(Latin from the Merton copy text layer)'
+    if src: pdf = src[1]   # our own scan's page that carries this leaf: its djvu page
     for line in re.findall(r'<LINE[^>]*>(.*?)</LINE>', xml[pdf], re.S):
         ws = []
         for c, w in re.findall(r'<WORD coords="([^"]+)"[^>]*>([^<]*)</WORD>', line):
@@ -101,6 +132,10 @@ for pdf in range(fp, lp + 1):
     body = [f'p{pdf:04d}.{i:02d} | {lines[i-1]}' for i in range(a, b + 1) if lines[i - 1].strip()]
     words += sum(len(lines[i - 1].split()) for i in range(a, b + 1))
     note = '' if (a == 1 and b == len(lines)) else f' · lines {a}–{b} only'
+    if pdf in SPLICE:
+        _s = SPLICE[pdf]
+        note += (f' · ⚠ SPLICED leaf: image = MERTON pdf p{_s[1]} (raw/pg-alt/090--merton-bellarmine-1.pdf; pencil marks are Merton\'s, never Migne\'s)'
+                 if _s[0] == 'merton' else f' · ⚠ SPLICED leaf: image = our pdf p{_s[1]} (raw/pg-pdf/090.pdf), NOT p{pdf}')
     dz = [d for d in DOUBTS if d[0] == f'p-{pdf:04d}' and a <= int(d[1]) <= b]
     dtxt = ('\nOpen doubts from the plate check on this page (settle where the English depends on it; log in the OCR table):\n' +
             '\n'.join(f'- p{pdf:04d}.{int(d[1]):02d}: kept `{d[3]}` (blind read `{d[2]}`): {d[5] if len(d) > 5 else ""}' for d in dz) + '\n') if dz else ''

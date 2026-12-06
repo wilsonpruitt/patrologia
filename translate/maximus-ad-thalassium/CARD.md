@@ -1,6 +1,6 @@
 # TRANSLATOR CARD — one chunk of Maximus the Confessor, *Quaestiones ad Thalassium* (65 Questions on difficulties of Scripture, with Migne's scholia; PG 90.244–785)
 
-Adapted 2026-12-06 by the Sonnet setup agent (part 1, structure) from `translate/maximus-capita-theologica/CARD.md` (same author, same method, same printer's habits). **Nothing in this card rules a term or a layout the coordinator has not ruled: open points are marked «⬜ coordinator» here and in `GLOSSARY.md` § XI.** Facts below come from the scan `raw/pg-pdf/090.pdf` only (see `STRUCTURE.tsv`).
+Adapted 2026-12-06 by the Sonnet setup agent (part 1, structure) from `translate/maximus-capita-theologica/CARD.md` (same author, same method, same printer's habits). **The coordinator's rulings (2026-12-06) are in `GLOSSARY.md` § XI «RULED»: they bind you.** Facts below come from the scan `raw/pg-pdf/090.pdf` only (see `STRUCTURE.tsv`).
 **The Greek you are given is a machine reading** of Migne's plate (Kraken, polytonic OCR), passed through the rule script. Nobody has checked it against the page. Two jobs, equally weighted: **translate**, and **report every place the Greek you were given is not what the plate must say** (the OCR table below).
 
 ## Work lean (each tool call re-sends your whole context)
@@ -12,22 +12,21 @@ Adapted 2026-12-06 by the Sonnet setup agent (part 1, structure) from `translate
 Migne's title (p125, cols 243/244; Greek right, Latin left): «ΜΑΞΙΜΟΥ ΤΑΠΕΙΝΟΥ ΜΟΝΑΧΟΥ ΠΡΟΣ ΘΑΛΑΣΣΙΟΝ ΤΟΝ ΟΣΙΩΤΑΤΟΝ ΠΡΕΣΒΥΤΕΡΟΝ ΚΑΙ ΗΓΟΥΜΕΝΟΝ ΠΕΡΙ ΔΙΑΦΟΡΩΝ ΑΠΟΡΩΝ ΤΗΣ ΘΕΙΑΣ ΓΡΑΦΗΣ» (Latin «Maximi humilis monachi ad sanctissimum presbyterum ac praepositum Thalassium de variis Scripturae sacrae quaestionibus ac dubiis»: «Of Maximus, humble monk, to the most holy presbyter and abbot Thalassius, on various difficulties of Holy Scripture»). Before it, the end of Migne's Latin *Monitum* (not the work).
 Then **Maximus's address and prologue** («Τῷ ὁσιωτάτῳ δούλῳ τοῦ Θεοῦ, κυρίῳ Θαλασσίῳ πρεσβυτέρῳ … Μάξιμος ταπεινὸς μονάχων χαίρειν»; Latin «Sanctissimo Dei servo, domino Thalassio presbytero ac praeposito, Maximus humilis monachus, salutem») to about p136. **There is no separate letter from Thalassius in this scan; the prologue is Maximus's.**
 Then **65 Questions**, each printed: heading «ΕΡΩΤΗΣΙΣ Αʹ» … «ΕΡΩΤΗΣΙΣ ΞΕʹ» (Greek numerals), then the Scripture lemma (italic, the difficulty put by Thalassius), then «Ἀπόκρισις» (Maximus's answer). **Thalassius is addressed «thou/thee»** throughout the answers; Maximus is his «humble» respondent.
-**Scholia.** After the Answer of many (not all) Questions Migne prints **«ΣΧΟΛΙΑ»** (or «ΣΧΟΛΙΟΝ» for one), Greek, numbered αʹ βʹ γʹ …, with a parallel Latin version (*SCHOLIA 1, 2 …*). They are in the Greek column, directly after the Answer they belong to, never collected at the end (Q22: αʹ–θʹ; Q55: to about νβʹ; Q54 to λβʹ; the last set, Q65's, ends on p396 at «οʹ»). They are **part of the work as Migne prints it: translate every one**, under the heading ⬜ coordinator (see GLOSSARY § XI), each its own paragraph beginning with its number in bold, with a T note at the first set: Migne's head for them is «ΠΡΟΛΟΓΟΣ Τῶν παρακειμένων τοῖς μετωπίοις σχολίων» (p134, G262: «prologue of the scholia set beside the headings») and the Latin «PROLOGUS AD SCHOLIA, Quae in sequentibus habentur». **I read no author's name on the plate: say only what the text shows** («Migne's scholia», author unspecified).
+**Scholia.** After the Answer of many (not all) Questions Migne prints **«ΣΧΟΛΙΑ»** (or «ΣΧΟΛΙΟΝ» for one), Greek, numbered αʹ βʹ γʹ …, with a parallel Latin version (*SCHOLIA 1, 2 …*). They are in the Greek column, directly after the Answer they belong to, never collected at the end (Q22: αʹ–θʹ; Q55: to about νβʹ; Q54 to λβʹ; the last set, Q65's, ends on p396 at «οʹ»). They are **part of the work as Migne prints it: translate every one**, under the heading `SCHOLIA` (`SCHOLION` where the plate prints the singular; GLOSSARY § XI), each its own paragraph beginning with its number in bold, with a T note at the first set: Migne's head for them is «ΠΡΟΛΟΓΟΣ Τῶν παρακειμένων τοῖς μετωπίοις σχολίων» (p134, G262: «prologue of the scholia set beside the headings») and the Latin «PROLOGUS AD SCHOLIA, Quae in sequentibus habentur». **No author's name is on the plate: the T note at the first heading is the one in GLOSSARY § XI, word for word; never «Maximus's scholia», never «anonymous».**
 **Also in the range:** the prologue's own scholia (pp. 136–137), and Migne's excerpt «Ἐκ τῶν Φωτίου» (p137, Photius on the work; Latin «ex ipso Photio teste»): translate as printed under its heading.
 **A single dropped or added negative reverses an argument.** Keep every antithesis (μὲν … δέ; not … but). A Question may run over many pages: a chunk then begins or ends mid-answer. Q54 and Q55 and Q63–65 are very long.
 
 **What is NOT the work.** p125's Latin *Monitum* (left column, before the title). p396 below the scholia's last item («οʹ», about 42% down the Greek column): the rule, then «ΤΟΥ ΑΥΤΟΥ ΕΡΩΤΗΣΕΙΣ ΚΑΙ ΑΠΟΚΡΙΣΕΙΣ» / *Quaestiones et dubia* (Q «ΕΡΩΤΗΣΙΣ Αʹ» there) is a different work and is not in your scaffold. Latin heads («QUAESTIONES AD THALASSIUM», «CONFESSORIS», signature «PATROL. GR. XC», margins numerals) leak into the Greek: kind `stray`.
 
-⚠ **OUR SCAN HAS DEFECTS** (corner-number check of all 272 pages, 2026-12-06; the coordinator must find replacement leaves):
-- **pp. 147–148 are duplicates of pp. 137–138** (cols 267–270 printed twice). **Cols 287–290 are missing**: the heading «ΕΡΩΤΗΣΙΣ Ιʹ» and most of Question 10's answer are not on any page we hold. Your chunk of p146 ends where Q9 is mid-answer; the next chunk (p149) opens with Q10's last lines and Q10's scholion.
-- **pp. 299–316 are a scrambled cluster** (misplaced and duplicated leaves: the cols 595/6, 601/2, 603/4, 607/8 are each printed two to four times; 591/2, 599/600, 611–614, 617–622, 625/6 are absent). Questions 58 («ΝΗʹ») and 60 («Ξʹ») and the heading of Q61 are not in the scan. **These pages are on HOLD (see CHUNKS-PLAN.tsv): do not translate them until the leaves are replaced.** p317 opens mid-question (lemma 1 Pet 4:17–18) with its heading lost.
-- Headings blurred: Q23 prints «ΚΒʹ» (by sequence ΚΓʹ) and Q48 looks like «ΜΚʹ» (by sequence ΜΗʹ). Number by the sequence and log kind `heading`.
+⚠ **SPLICED LEAVES (setup part 2, 2026-12-06).** Our scan (`raw/pg-pdf/090.pdf`) lacked ten leaves and repeated others: pdf pp. 147–148 were duplicates of 137–138 (cols 287–290 absent: the heading «ΕΡΩΤΗΣΙΣ Ιʹ» and Q10's answer) and pp. 299–316 were a scrambled cluster (Q58 «ΝΗʹ», Q60 «Ξʹ», Q61's heading). **These are now repaired**: the page numbers p = (col+7)/2 are true for every page 125–396, and the leaves come from a second physical copy (Thomas Merton's own PG 90, `raw/pg-alt/090--merton-bellarmine-1.pdf`) or from elsewhere in our scan; the table is `SPLICE.tsv`. The Kraken text of every spliced page is in your scaffold like any other; the page header says «SPLICED leaf: image = …» where the plate to be read is not our pdf page of the same number. **Pencil marks on the Merton leaves (underlines, ticks, marginal words, a bold «204» on p309) are Merton's, never Migne's: ignore them; if one has leaked into the Greek, kind `stray`.** The Merton leaves are a bitonal scan with shaded gutters: a faint letter there is a scan effect, not a different reading. (The image check, done by the coordinator, reads the Merton pdf page for those leaves.)
+
+- Headings blurred: Q23 prints «ΚΒʹ» (by sequence ΚΓʹ) and Q48 looks like «ΜΚʹ» (by sequence ΜΗʹ). Number by the sequence and log kind `heading`; no T note claiming a misprint (the image check decides that).
 - Damage candidates (80 dpi screen, not yet confirmed at the plate; full list in RUN.md): dark smears/streaks on pp. 229, 274–283, 298, 342–346; skew on p266; smears at the right edge of pp. 330, 331. Where a letter is under a blot, **never write a reading you cannot support** (`[?]` plus a T note, log `doubt`, `why` «blotted scan»).
-- Gaps in the second witness (myriobiblos): cols 481–488, 516–524, 565–572, and the scholia (which it may not carry): read those lines against the Latin only; **never supply a NEGATIVE from the Latin alone without a T note.**
+- The second witness (myriobiblos `prosthalassion1–4`) was located against our Kraken throughout, **scholia included** (blocks of 500 words, mostly 94–99 % letter agreement, nine blocks lower: RUN.md); the gaps at cols 481–488, 516–524, 565–572 reported earlier were NOT found in the copy we hold. Where a page has no witness rows that proves nothing: read it. **Never supply a NEGATIVE from the Latin alone without a T note.**
 - The witness interleaves its own page-head words and writes numerals as «ιστ΄»: ignore both.
 
 ## House shape
-- ⬜ coordinator: exact layout and headings for Questions, Answers and scholia (GLOSSARY § XI). Until ruled, use: `QUESTION 1` (own line, caps), the Scripture lemma in italics, `ANSWER` (own line), the body in paragraphs as the plate paragraphs; scholia: `SCHOLIA` then `**1.**` `**2.**` …
+- **Layout (RULED, GLOSSARY § XI):** `QUESTION 1` (own line, caps, arabic) → Thalassius's question as its own paragraph(s) → `ANSWER` (own line, caps) → the body in the plate's paragraphs; scholia: `SCHOLIA` (own line) then `**1.**` `**2.**` … one paragraph each. Scholiast's prologue: `PROLOGUE TO THE SCHOLIA SET BESIDE THE HEADINGS`; «Ἐκ τῶν Φωτίου»: `FROM PHOTIUS`. Colophons (p256, p282): own line, italic, T note as § XI. p364 «Τὸ λεῖπον …»: translate what your Greek has, own line, italic, T note «reading and placement to be checked at the plate», log kind `doubt`.
 - Scripture quoted verbatim: italics + S note (LXX numbering for the Psalms: `Ps 79:14 LXX (80:13 Heb.)`); an allusion: S note «cf. …». A Father named (Gregory, Dionysius, Evagrius, Origen): S note where you can locate it, else «cf.»; never guess a locator.
 - Every Question number is the plate's Greek numeral (αʹ=1 … ξεʹ=65); a break in the sequence, or a misread numeral, is kind `heading`.
 
@@ -59,7 +58,17 @@ Each page block gives the Greek column's lines tagged `pNNNN.LL`, then the facin
     ---
     [245] (the Greek column anchor at the start, and where each new page's Greek begins)
 
-    QUESTION 1 …   (⬜ coordinator: layout)
+    QUESTION 1
+
+    (Thalassius's question)
+
+    ANSWER
+
+    (the answer, in the plate's paragraphs)
+
+    SCHOLIA
+
+    **1.** …
 
     ## Notes
     [^1]: T. …

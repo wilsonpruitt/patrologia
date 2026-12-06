@@ -13,8 +13,8 @@ pdf_page	col	what begins there
 144	281/282	[G281] Q6 answer ends; Q6's ΣΧΟΛΙΑ mid-page
 145	283/284	[G284] Q7 «ΕΡΩΤΗΣΙΣ Ζʹ» (top); Q8 «ΕΡΩΤΗΣΙΣ Ηʹ» (foot)
 146	285/286	[G285] Q9 «ΕΡΩΤΗΣΙΣ Θʹ» (mid)
-147	267/268	DEFECT: duplicate of p137 (cols 267/268), not 287/288
-148	269/270	DEFECT: duplicate of p138 (cols 269/270), not 289/290. Cols 287-290 are therefore ABSENT from the scan: Q10 «ΕΡΩΤΗΣΙΣ Ιʹ» heading and most of Q10's answer are lost
+147	267/268	[SUPERSEDED 2026-12-06: leaf spliced, see SPLICE.tsv; the cols in column 2 now read p=(col+7)/2; what-begins text below is from the old scrambled scan] DEFECT: duplicate of p137 (cols 267/268), not 287/288
+148	269/270	[SUPERSEDED 2026-12-06: leaf spliced, see SPLICE.tsv; the cols in column 2 now read p=(col+7)/2; what-begins text below is from the old scrambled scan] DEFECT: duplicate of p138 (cols 269/270), not 289/290. Cols 287-290 are therefore ABSENT from the scan: Q10 «ΕΡΩΤΗΣΙΣ Ιʹ» heading and most of Q10's answer are lost
 149	291/292	[G292] Q10 answer ends (top, fragment only); Q10's one scholion (ΣΧΟΛΙΟΝ αʹ); Q11 «ΕΡΩΤΗΣΙΣ ΙΑʹ» (mid)
 150	293/294	[G293] Q12 «ΙΒʹ» (mid); Q13 «ΙΓʹ» (foot)
 151	295/296	[G296] Q13's ΣΧΟΛΙΟΝ αʹ; Q14 «ΙΔʹ» (low)
@@ -77,24 +77,24 @@ pdf_page	col	what begins there
 291	575/576	[G576] Q55's scholia end; Q56 «ΝϚʹ» (foot)
 296	585/586	[G585] Q56's ΣΧΟΛΙΑ (mid), αʹ-ιθʹ+
 298	589/590	[G589] Q57 «ΝΖʹ» (foot)
-299	595/596	DEFECT: corner reads 595/6 (slot expects 591/2). Cluster of misplaced/duplicate leaves 299-316, see below
-300	593/4	corner 593/4 (slot ok by number but the page is a duplicate of p308): Cluster 299-316, see DEFECT rows
-301	595/6	slot ok but duplicate of p299 and p309
-302	601/2	DEFECT: slot expects 597/8; duplicate of 304, 306, 312
-303	603/4	DEFECT: slot expects 599/600; [G604] Q59 «ΝΘʹ» (mid) (identical to p313)
-304	601/2	slot ok; [G601] Q57/58 scholia ηʹ-ιηʹ («Τίνα λέγει τέλειον»); duplicate of 302/306/312
-305	607/8	DEFECT: slot expects 603/4; duplicate of 307
-306	601/2	DEFECT: slot expects 605/6; duplicate of 302/304/312
-307	607/8	slot ok; running text
-308	593/4	DEFECT: slot expects 609/10; duplicate of p300
-309	595/6	DEFECT: slot expects 611/2; duplicate of p299/p301
-310	597/8	DEFECT: slot expects 613/4; unique but misplaced (597/8)
-311	615/16	slot ok; running text
-312	601/2	DEFECT: slot expects 617/8; duplicate of 302/304/306
-313	603/4	DEFECT: slot expects 619/20; duplicate of p303 (Q59 heading)
-314	605/6	DEFECT: slot expects 621/2; unique, misplaced
-315	623/4	slot ok
-316	609/10	DEFECT: slot expects 625/6; unique, misplaced
+299	595/596	[SUPERSEDED 2026-12-06: leaf spliced, see SPLICE.tsv; the cols in column 2 now read p=(col+7)/2; what-begins text below is from the old scrambled scan] DEFECT: corner reads 595/6 (slot expects 591/2). Cluster of misplaced/duplicate leaves 299-316, see below
+300	593/4	[SUPERSEDED 2026-12-06: leaf spliced, see SPLICE.tsv; the cols in column 2 now read p=(col+7)/2; what-begins text below is from the old scrambled scan] corner 593/4 (slot ok by number but the page is a duplicate of p308): Cluster 299-316, see DEFECT rows
+301	595/6	[SUPERSEDED 2026-12-06: leaf spliced, see SPLICE.tsv; the cols in column 2 now read p=(col+7)/2; what-begins text below is from the old scrambled scan] slot ok but duplicate of p299 and p309
+302	601/2	[SUPERSEDED 2026-12-06: leaf spliced, see SPLICE.tsv; the cols in column 2 now read p=(col+7)/2; what-begins text below is from the old scrambled scan] DEFECT: slot expects 597/8; duplicate of 304, 306, 312
+303	603/4	[SUPERSEDED 2026-12-06: leaf spliced, see SPLICE.tsv; the cols in column 2 now read p=(col+7)/2; what-begins text below is from the old scrambled scan] DEFECT: slot expects 599/600; [G604] Q59 «ΝΘʹ» (mid) (identical to p313)
+304	601/2	[SUPERSEDED 2026-12-06: leaf spliced, see SPLICE.tsv; the cols in column 2 now read p=(col+7)/2; what-begins text below is from the old scrambled scan] slot ok; [G601] Q57/58 scholia ηʹ-ιηʹ («Τίνα λέγει τέλειον»); duplicate of 302/306/312
+305	607/8	[SUPERSEDED 2026-12-06: leaf spliced, see SPLICE.tsv; the cols in column 2 now read p=(col+7)/2; what-begins text below is from the old scrambled scan] DEFECT: slot expects 603/4; duplicate of 307
+306	601/2	[SUPERSEDED 2026-12-06: leaf spliced, see SPLICE.tsv; the cols in column 2 now read p=(col+7)/2; what-begins text below is from the old scrambled scan] DEFECT: slot expects 605/6; duplicate of 302/304/312
+307	607/8	[SUPERSEDED 2026-12-06: leaf spliced, see SPLICE.tsv; the cols in column 2 now read p=(col+7)/2; what-begins text below is from the old scrambled scan] slot ok; running text
+308	593/4	[SUPERSEDED 2026-12-06: leaf spliced, see SPLICE.tsv; the cols in column 2 now read p=(col+7)/2; what-begins text below is from the old scrambled scan] DEFECT: slot expects 609/10; duplicate of p300
+309	595/6	[SUPERSEDED 2026-12-06: leaf spliced, see SPLICE.tsv; the cols in column 2 now read p=(col+7)/2; what-begins text below is from the old scrambled scan] DEFECT: slot expects 611/2; duplicate of p299/p301
+310	597/8	[SUPERSEDED 2026-12-06: leaf spliced, see SPLICE.tsv; the cols in column 2 now read p=(col+7)/2; what-begins text below is from the old scrambled scan] DEFECT: slot expects 613/4; unique but misplaced (597/8)
+311	615/16	[SUPERSEDED 2026-12-06: leaf spliced, see SPLICE.tsv; the cols in column 2 now read p=(col+7)/2; what-begins text below is from the old scrambled scan] slot ok; running text
+312	601/2	[SUPERSEDED 2026-12-06: leaf spliced, see SPLICE.tsv; the cols in column 2 now read p=(col+7)/2; what-begins text below is from the old scrambled scan] DEFECT: slot expects 617/8; duplicate of 302/304/306
+313	603/4	[SUPERSEDED 2026-12-06: leaf spliced, see SPLICE.tsv; the cols in column 2 now read p=(col+7)/2; what-begins text below is from the old scrambled scan] DEFECT: slot expects 619/20; duplicate of p303 (Q59 heading)
+314	605/6	[SUPERSEDED 2026-12-06: leaf spliced, see SPLICE.tsv; the cols in column 2 now read p=(col+7)/2; what-begins text below is from the old scrambled scan] DEFECT: slot expects 621/2; unique, misplaced
+315	623/4	[SUPERSEDED 2026-12-06: leaf spliced, see SPLICE.tsv; the cols in column 2 now read p=(col+7)/2; what-begins text below is from the old scrambled scan] slot ok
+316	609/10	[SUPERSEDED 2026-12-06: leaf spliced, see SPLICE.tsv; the cols in column 2 now read p=(col+7)/2; what-begins text below is from the old scrambled scan] DEFECT: slot expects 625/6; unique, misplaced
 317	627/8	slot ok; [G628] top = Scripture lemma of the 1 Pet 4:17-18 question (heading, presumably «ΞΑʹ», sits on missing leaf 625/6); Q58 «ΝΗʹ», Q60 «Ξʹ» and Q61's heading never seen
 318	629/30	normal sequence resumes (corner check clean through p396)
 324	641/642	[G641] Q61's ΣΧΟΛΙΑ (mid)
