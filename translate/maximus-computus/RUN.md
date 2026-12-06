@@ -256,3 +256,7 @@ from the cycle arithmetic (a cell that the arithmetic predicts and the plate doe
   Greek-vs-Latin, printed Greek: p0641.17 Ἰουνίου (Latin *Julii*); p0642.24 «from September» (Latin *ab Aprili*); p0646.105 «to Babylon» (Latin *in Ægyptum*); p0647.13 5501 / 5301; p0647.32 443 / 445.
 - **Translation total ≈0.90M** (0.248 + 0.246 + 0.204 + setup). 
 ## Step 2 — plate stint A2 (LISTS; Opus) + sweep pass 1 (cp-001–006; Sonnet) LAUNCHED 2026-12-06. Tables f02/f04 (stint A1) move to the wheels stint (B). Sweep pass 2 (cp-007/008) after A2.
+- ✅ Sweep pass 1 (cp-001–006, Sonnet ≈0.20M): στίχος → row throughout; σελίδιον → column; Apokreos feast; παρείσβασις entry (ἐγγραφή → inscription to keep «entry» reserved); thou/thee for σύ (cp-001 1.1, cp-005 1.34), you for ὑμεῖς; duplicate P/T notes → cross-refs; seams all clean; chapters I.1–34 + address, II.1–5, III.1.
+  Coordinator: fixed the sweep's tautology at I.33 (p0632.47 «τὴν ἐπινέμησιν, ἣν ἰνδικτιῶνα οἱ Ῥωμαῖοι προσαγορεύουσι») → «the *epinemesis*, which the Romans call the indiction» (the one place the Greek names both). Accepted as left: εἴσοδος «entrance» where the Greek has it for the fasts; ἑβδομαδικός «weekly» where it qualifies an order/account; μετάθεσις transposition; one Latin-only T note per Part heading.
+  ⬜ For the fixer: φέγγος first-use T note (cp-002 1.15); ἰνδικτιών p0624.51 (cp-003 ch. 17) note placement; [?] cp-004 1.26, 1.28 (×3), cp-006 II.1–2.
+  Sweep pass 2 (cp-007/008) waits for the list plate stint.
