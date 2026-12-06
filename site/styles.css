@@ -887,6 +887,7 @@ a { color: inherit; }
 .plate-fig table { margin: 0 auto; border-collapse: collapse; font-size: .8rem; line-height: 1.15; }
 .plate-fig td { border: 1px solid var(--encre); padding: 1px 4px; text-align: center; vertical-align: top; }
 .plate-fig .plate-link { font-size: .75rem; }
+.col-rules:has(.plate-fig) > div { min-width: 0; } /* a wide table scrolls inside its own column instead of widening the grid */
 /* PL verse mode (translation-style.md LV6): one printed line per row; the TEI's indent */
 .coltext p.verse .vin { display: inline-block; width: 1.5em; }
 .coltext b.edpage { font-weight: 700; }

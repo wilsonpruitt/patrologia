@@ -23,6 +23,7 @@ Then **65 Questions**, each printed: heading «ΕΡΩΤΗΣΙΣ Αʹ» … «Ε�
 - Headings blurred: Q23 prints «ΚΒʹ» (by sequence ΚΓʹ) and Q48 looks like «ΜΚʹ» (by sequence ΜΗʹ). Number by the sequence and log kind `heading`; no T note claiming a misprint (the image check decides that).
 - Damage candidates (80 dpi screen, not yet confirmed at the plate; full list in RUN.md): dark smears/streaks on pp. 229, 274–283, 298, 342–346; skew on p266; smears at the right edge of pp. 330, 331. Where a letter is under a blot, **never write a reading you cannot support** (`[?]` plus a T note, log `doubt`, `why` «blotted scan»).
 - The second witness (myriobiblos `prosthalassion1–4`) was located against our Kraken throughout, **scholia included** (blocks of 500 words, mostly 94–99 % letter agreement, nine blocks lower: RUN.md); the gaps at cols 481–488, 516–524, 565–572 reported earlier were NOT found in the copy we hold. Where a page has no witness rows that proves nothing: read it. **Never supply a NEGATIVE from the Latin alone without a T note.**
+- **Third witness for the image check (coordinator only): Google Books PG 90, `raw/pg-alt/wilson-dl/090--content.pdf`, page = (col+11)/2.** It is complete where our p151 (col 296) is clipped at the right edge.
 - The witness interleaves its own page-head words and writes numerals as «ιστ΄»: ignore both.
 
 ## House shape

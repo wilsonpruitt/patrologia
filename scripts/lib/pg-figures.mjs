@@ -48,4 +48,5 @@ export const PLATE_FIG_CSS = `/* plate figures (data/briefs/BOETHIUS-A8-BRIEF.md
 .plate-fig table { margin: 0 auto; border-collapse: collapse; font-size: .8rem; line-height: 1.15; }
 .plate-fig td { border: 1px solid var(--encre); padding: 1px 4px; text-align: center; vertical-align: top; }
 .plate-fig .plate-link { font-size: .75rem; }
+.col-rules:has(.plate-fig) > div { min-width: 0; } /* a wide table scrolls inside its own column instead of widening the grid */
 `;
