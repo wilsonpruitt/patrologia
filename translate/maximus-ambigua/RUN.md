@@ -206,3 +206,6 @@ Nothing translated, no translator started, nothing committed, pushed or deployed
 ## ✅ Rebuild after Wilson's rulings DONE (builder, 2026-12-07; LOCAL, not deployed/pushed/committed)
 - Chain: am-tables (996 patches, 424 breaks, unchanged) → place (706 unplaced) → kt-to-site → mark-sentences (430 ¶, 1690 s) → align 97.2% (418/430) → verify OK → plate-gate OK → build-work-page-pg (194 blocks) → index-work-pg → build-site → build-lookup-grc → preflight 12/12 exit 0 → scan-raw-markers clean (224 pages) → volumes.json restored (date only).
 - Page: «toward the least honoured» ×1 (appears after the col 1312 anchor in the HTML), «of essence» at col 1400 present, «make it rational» col 1092, «The divine word deemed him worthy» col 1140; cruces page 96 print-error rows, no p0716.30; About begins «The Ambigua of Maximus the Confessor», no DRAFT; landing lists the work under Recently Englished.
+
+## ✅ SHIPPED 2026-12-07 (Wilson: «Mark ours and then deploy and push»)
+- englishState «ours» set in data/pg-works.json; build-site → preflight 12/12 → ONE deploy (migne-2gg1gi7p4…, Production https://migne.app). Live checks 200: /pg/91/ambigua/, /cruces/pg/91/ambigua/, /, /graeca/; badge «New English translation»; ruled changes present; listed on the landing page; Ad Thalassium /sources/ entry live. Pushed to origin/master.
