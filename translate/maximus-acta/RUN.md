@@ -268,3 +268,13 @@ Scaffolds `ac-013/014/015/017/018.md` + `.lines.tsv` patched IN PLACE (backups o
   New damage: p106.37–38; p110.5, 38–44, 51; p112 line starts 7, 15, 25, 30, 35.
 
 ## Step 4 — apparatus (Sonnet, 5 readers by page range; `notes/task-1…5.md`, 198 tiles via mp-note-crops.py). Two at a time.
+- ✅ L2 (ac-015–017, 21 sheets, 380 rows): ac-015 R145 P4 M6 ?13 · ac-016 R91 P4 M6 ?6 · ac-017 R91 P1 M8 ?5.
+  **LATIN IMAGE CHECK COMPLETE (965 rows: R 866 · P 34 · M 30 · ? 35).**
+  English changes: **p0098.R.19 «puri / per hoc hominis … matrem»: «mother of a MERE man» (not «per»)**; p0098.L.48 «autem» (not solum);
+  p0098.L.12 «divinis» printed; p0097.L.30 «deitas,»; p0099.R.40 «futurum» (not «fictorum»); p0099.L.37 «quæ»; p0099.L.29 «id» fill
+  withdrawn; p0101.R.25 «et ipsis» fill withdrawn; p0099.R.47 III Reg. = foot locator. M: p0097.R.29 «eumdem» (eamdem); p0099.R.08
+  «templi» (Vulg. templo); p0100.L.12 doublet «illius sacræ illius sacri epistolæ»; p0101.L.50 «Octimbrii»; «theodorus». p0100.L.32–R.01
+  no word lost (drop «[?]» before «cauterio»: L.33–34 restored lines run on); p0101.L.01 «lo-|quebatur»; p0100.L.25 «ab in-|tus»;
+  p0101.R.01 «videlicet et Mezembriæ». Long fill p0098.L.56–R.01 printed but: NO «taliter», «et absque», no comma after «prophetas».
+  «pene» R + note (a) text. ? numerals «tertio» p0101.L.35, «nono» p0101.R.39 → pass 2. Edge dots on p98/p99 R = scan specks (?).
+- Apparatus reader 3 (pp. 82–93) LAUNCHED (1, 2 running).
