@@ -61,3 +61,9 @@ Badge: weak «New» (`data/pg-toc/english-prior.tsv` row 941: Neil & Allen, *Lif
 - **Coordinator rulings after translation:** (1) ἐνέργεια = **operation** everywhere (setup's § XIV line said «activity», against the corpus rule at GLOSSARY l.73 and the *Acta*:
   both translators followed it, 15 «activit-» hits → the sweep converts); (2) CARD's ΜΑʹ–ΜΒʹ addressee corrected: Maximus is «thou» (T2 right).
 - Sweep (Sonnet) LAUNCHED.
+- ✅ Sweep (Sonnet): `SWEEP.md`. 20 «activity» → operation; ὅσιος venerable / ὁ ἱερὸς ἀνήρ «the sacred man» (8); Schimaris → Schemaris (the *Acta* form); 4 duplicate P notes dropped;
+  notes hygiene ≈15. **Rulings on its 7 questions:** (1) title ὁσίου → **«venerable»**: English title becomes *On the Life and Contest of Our Venerable Father and Confessor Maximus*
+  (fixer applies in vi-001 and the registry); (2) generic «you» left; (3) «sacred man» adopted; (4) p37/p39 reader note: decided AFTER the image check (if the second copy reads them,
+  the Greek is Migne's and no note is owed); (5) Byzantium: P note at first use (fixer); (6) «[president]» stays; (7) dates: fixer checks against the *Acta* notes.
+## Step 3 — image check: `kt-sheet` → 289 rows, 13 sheets (265 word, 24 line). Brief `IMAGE-CHECK-BRIEF.md` (p37/p39 on the second copy, page = ours + 2).
+Readers (Opus): A sheets 1–7, B sheets 8–13 LAUNCHED.
