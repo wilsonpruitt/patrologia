@@ -295,3 +295,6 @@ Scaffolds `ac-013/014/015/017/018.md` + `.lines.tsv` patched IN PLACE (backups o
   p92 (a) Theodosius of Gangra = author of the Hypomnesticon; p93 (a) «Mutila Sirm. edita, nec sensu sana…». **GAPS → resumed same
   agent:** it took p93 as Latin-only (ac-009 has 51 Greek lines there: Greek column unchecked) and did not scan p87's body for calls;
   retry the blotted p91 (a), p92 (a).
+- ✅ Apparatus 3 repair: p93 Greek column read whole at 600 dpi: NO marks (its apparatus is Latin-side only: ⁴⁴ Isa. i, 22; (a) Mutila
+  Sirm.); p87 body both columns checked: none; p90, p92 Latin-only confirmed; p91 (a) stays «De di[...]n. [...]m.» and p92 (a) [...]
+  (not completed from sense). ACCEPTED.
