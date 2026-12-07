@@ -39,4 +39,4 @@ At each seam read the last paragraph of the one and the first of the next agains
 - A sentence that has lost a clause against its neighbours' standard: flag only, never invent.
 - **Proper names: the usual English Bible form** with a P note at first use in your range giving Migne's Greek form; **Ἰησοῦς for Joshua stays «Jesus»** with its P note «Joshua».
 - **Unsigned brackets:** the editor's own correction; where the printed word does not construe and the Latin agrees with the bracket, the English may follow the bracket, with a T note. Signed brackets keep the rule: the English follows the printed word.
-- The facing Latin is Eriugena's version: call it «the Latin (Eriugena)» in notes, never «the Vulgate» or «Migne's Latin».
+- The facing Latin: **p564–584 (Letter to Thomas, Amb 1–5) = Thomas Gale's version** («the Latin (Gale's version)»: corrected 2026-12-07 from the title note «Interprete Thoma Gale»); **from p585 on = Eriugena's** («the Latin (Eriugena)»). Never «the Vulgate» or «Migne's Latin».
