@@ -346,3 +346,6 @@ Scaffolds `ac-013/014/015/017/018.md` + `.lines.tsv` patched IN PLACE (backups o
 ## Step 7 — blind polarity read (Opus ×4; `data/briefs/MAXIMUS-ACTA-BLIND-READ-BRIEF.md`): R1 0001–0005, R2 0006–0010, R3 0011–0015 LAUNCHED; R4 0016–0020 when a slot frees.
 - ✅ Blind R2 (0006–0010: Dispute to §33, doxology, letter to Theodosius opening): **0 findings, all five chunks clean**; every negative listed per chunk in
   the report; 12 candidates rejected (6 already in the cruces). R4 (0016–0020) LAUNCHED.
+- ✅ Blind R3 (0011–0015): 3 findings, ALL ACCEPTED → BLIND-FIXES.md: **F1 §XXVII «solum … non abnegant» = «all but deny» (μόνον οὐ calque; the English had
+  «not only … but»)**; F2 §XXX *qui* = the adversaries; F3 *tantum* untranslated. Term: «phantasm» in the heresy triad. **Build bug: our Latin 0014 repeats the p98 foot
+  lines (restored twice) and [0190] is 4 lines late** → fix at source, check all Latin-only chunks.
