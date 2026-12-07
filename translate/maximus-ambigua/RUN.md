@@ -195,3 +195,14 @@ Nothing translated, no translator started, nothing committed, pushed or deployed
 - **Screen (built Greek):** 0 Latin, 0 non-Greek, 0 «ʃ», 0 lone «(»/«[». Left: unbalanced «(» in one paragraph at cols 1133, 1173, 1177, 1204, 1205 (close only), 1208, 1232; legitimate repeats ἀκίνητον 1184, ἄποσον/ἄποιον/ἁπλοῦν/ἄπειρον 1232, ἀκίνητον 1260, ἔλλαμψις 1301.
 - Wilson 2026-12-07: both bracket supplements STAND (am-026 p679; am-044 p758 «[well-]being»). Rule: where Migne's omission makes the printed English say something false, supply in brackets + T note.
 - Wilson 2026-12-07: About APPROVED as written (DRAFT prefix dropped; RECENT comment updated). Rebuild owed before deploy (build-site step of the ship).
+- Wilson 2026-12-07: p0716.30 ἀτιμιώτατα — PRINT STANDS (not a misprint: the two members are parallel, each extreme within its own rank; Eriugena *vilissima*). am-034 «toward the least honoured» + n23 rewritten; PRINT-ERRORS row removed; IMAGE-CHECK M→P. Rebuild owed.
+- Wilson 2026-12-07: p0762.36 ἐξουσίας → read ἐξ οὐσίας «of essence» (word division only; parallel ἐξ ὕλης; Eriugena *de* potestatis); am-045 n22 rewritten. No Greek patch (Migne's spacing stands in the Greek), no PRINT-ERRORS row (not a misprint of letters). Rebuild owed.
+- Wilson 2026-12-07: p0743.04 «whole, and by the whole» KEPT.
+- Wilson 2026-12-07: λογίσαι = active λογίζω «make rational» in BOTH places; am-008 «make it rational» + n23, am-006 n2 aligned. Rebuild owed.
+- Wilson 2026-12-07: p0626.26 italic phrase → «The divine word deemed him worthy» (Scripture, cf. Heb 7:3; no ὡς, as the plate); am-014 n8 rewritten.
+- Wilson 2026-12-07: the eight open λόγος places (am-009, 011, 012, 017, 021, 032, 033, 044) CONFIRMED as rendered.
+- Wilson 2026-12-07: six remaining items (μέλος, διηρμένην, συνεκφανίζεσθαι, «this light, God», φανταστόν, ἐπίσκηψον) CONFIRMED as rendered. Reading list CLOSED. Rebuild owed for: am-006/008 (λογίσαι), am-014 (n8), am-034 (ἀτιμιώτατα), am-045 (ἐξ οὐσίας), PRINT-ERRORS (-p0716.30).
+
+## ✅ Rebuild after Wilson's rulings DONE (builder, 2026-12-07; LOCAL, not deployed/pushed/committed)
+- Chain: am-tables (996 patches, 424 breaks, unchanged) → place (706 unplaced) → kt-to-site → mark-sentences (430 ¶, 1690 s) → align 97.2% (418/430) → verify OK → plate-gate OK → build-work-page-pg (194 blocks) → index-work-pg → build-site → build-lookup-grc → preflight 12/12 exit 0 → scan-raw-markers clean (224 pages) → volumes.json restored (date only).
+- Page: «toward the least honoured» ×1 (appears after the col 1312 anchor in the HTML), «of essence» at col 1400 present, «make it rational» col 1092, «The divine word deemed him worthy» col 1140; cruces page 96 print-error rows, no p0716.30; About begins «The Ambigua of Maximus the Confessor», no DRAFT; landing lists the work under Recently Englished.
