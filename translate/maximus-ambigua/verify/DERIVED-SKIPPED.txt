@@ -38,16 +38,28 @@
   SKIP am-014 626 1 stray 'Α' -> '—' | no reading
   SKIP am-014 626 16 stray 'B Εξ' -> 'Ἐξ' | printed form not in the (stripped, patched) line: Εξ ὧν ἡ θεία ὁμοίωσις δείκνυται, γνώσεώς τέ
   SKIP am-014 627 16 stray 'Β' -> '—' | no reading
+  SKIP am-014 627 44 stray 'λεγομένωνΝ ΕααῖΜ́σ́' -> 'λεγομένων' | ALREADY WRITTEN by an earlier (base) row: Ἐξήγησις εἰς τὸν Κύριον, περὶ τῶν λεγομένων
   SKIP am-016 633 1 stray 'Α' -> '—' | no reading
+  SKIP am-016 633 43 stray 'Εὐαγγελίου.»' -> 'Εὐαγγελίου.' | ALREADY WRITTEN by an earlier (base) row: λῃστὰς ῥητὸν τοῦ Εὐαγγελίου.
+  SKIP am-016 634 29 stray 'ΣΑ[ʃΘεωρία' -> 'Θεωρία' | ALREADY WRITTEN by an earlier (base) row: Θεωρία τοῦ τρόπου καθ᾿ ὃν γέγονε τοῦ Ἀδὰμ ἡ
+  SKIP am-016 634 29 space 'Αδὰμἡ' -> 'Ἀδὰμ ἡ' | ALREADY WRITTEN by an earlier (base) row: Θεωρία τοῦ τρόπου καθ᾿ ὃν γέγονε τοῦ Ἀδὰμ ἡ
   SKIP am-016 635 14 space 'Ὅτιἐκ' -> 'Ὅτι ἐκ' | ALREADY WRITTEN by an earlier (base) row: Ὅτι ἐκ τῆς ἀστάτου περιφορᾶς τῆς παρού-
   SKIP am-017 638 2 space 'εἶναιδιὰ' -> 'εἶναι διὰ' | ALREADY WRITTEN by an earlier (base) row: παντελῶς παρ᾿ αὐτῷ νεκρὸν εἶναι διὰ τῶν αὐτῶν
   SKIP am-017 640 33 stray 'ΙΘεωρία' -> 'Θεωρία' | ALREADY WRITTEN by an earlier (base) row: Θεωρία ἄλλη εἰς τὸν Ἠλίαν.
   SKIP am-017 641 1 stray 'Α' -> '—' | no reading
+  SKIP am-017 641 20 stray '.τὸν' -> 'τὸν' | ALREADY WRITTEN by an earlier (base) row: τὸν κόσμον.
+  SKIP am-017 641 51 space 'αἰῶν ος' -> 'αἰῶνος' | ALREADY WRITTEN by an earlier (base) row: Θεωρία σύντομος περὶ τοῦ μέλλοντος αἰῶνος,
+  SKIP am-018 643 17 space 'θεωρίαεἰς' -> 'θεωρία εἰς' | ALREADY WRITTEN by an earlier (base) row: Ἄλλη θεωρία εἰς τὸ, «Ἐὰν σταυρωθῇς ὡς
   SKIP am-018 643 17 stray 'Α «ιβι' -> '—' | no reading
+  SKIP am-018 644 1 stray 'x' -> '—' | no reading
+  SKIP am-018 644 42 space 'Θεωρίαφυσικὴ' -> 'Θεωρία φυσικὴ' | ALREADY WRITTEN by an earlier (base) row: Θεωρία φυσικὴ περὶ τοῦ ἀρχὴν ἔχειν τὸν κόσμον
   SKIP am-019 646 41 stray 'DΘεὸν' -> 'Θεὸν' | ALREADY WRITTEN by an earlier (base) row: Θεὸν τὸ εἶναι ἔχει. Καὶ διὰ τοῦτοοὐκ ἄναρχα. Πᾶν
   SKIP am-019 648 1 stray 'Α' -> '—' | no reading
+  SKIP am-020 650 35 stray '(Θεωρία' -> 'Θεωρία' | ALREADY WRITTEN by an earlier (base) row: Θεωρία ἀποδεικτικὴ τοῦ εἶναι κατὰ
   SKIP am-020 653 1 stray 'κατὰψυ-Α' -> 'κατὰ ψυ-' | printed form not in the (stripped, patched) line: χρείαις καὶ ἐπιτηδεύμασι καὶ αὐτοῖς τοῖς κατὰψυ-
+  SKIP am-020 653 36 stray 'ἑνότης (.' -> 'ἑνότης.' | ALREADY WRITTEN by an earlier (base) row: νοουμένη ἑνότης.
   SKIP am-021 655 1 stray 'Α μιζόμενα,' -> 'νομιζόμενα,' | printed form not in the (stripped, patched) line: περὶ μὲν τὰ καλὰ, εἴτε τὰ ὁ̓́ντως ὄντα, εἴτε τὰ
+  SKIP am-021 657 50 stray 'βαστάζειν,»' -> 'βαστάζειν.' | ALREADY WRITTEN by an earlier (base) row: ματα χρῆναι τοὺς ἀποστόλους βαστάζειν.»
   SKIP am-022 661 1 stray 'Α' -> '—' | no reading
   SKIP am-022 663 1 stray 'πε-Α' -> 'πε-' | ALREADY WRITTEN by an earlier (base) row: σιν ὁ διδάσκαλος. Ὁ δὲ μᾶλλον ἀπορεῖν ὑμᾶς πε-
   SKIP am-023 664 1 space 'μεγάλουθεολογικοῦ' -> 'μεγάλου θεολογικοῦ' | ALREADY WRITTEN by an earlier (base) row: Τοῦ αὐτοῦ, ἐκ τοῦ μεγάλου θεολογικοῦ, εἰς τὸ,
@@ -70,6 +82,7 @@
   SKIP am-029 689 29 space 'καὶἐνεργείας' -> 'καὶ ἐνεργείας' | ALREADY WRITTEN by an earlier (base) row: «Ἔστω δὲ καὶ ἐνεργείας, εἰ δοκεῖ, οὐδὲ οὕτως
   SKIP am-030 693 6 space 'Ἐκτοῦ' -> 'Ἐκ τοῦ' | ALREADY WRITTEN by an earlier (base) row: Ἐκ τοῦ αὐτοῦ λόγου, εἰς τὸ, «Ἔχεις τὰς τοῦ
   SKIP am-030 695 1 stray 'Α' -> '—' | no reading
+  SKIP am-030 696 38 space 'Ἄλληθεωρία' -> 'Ἄλλη θεωρία' | ALREADY WRITTEN by an earlier (base) row: Ἄλλη θεωρία, εἰς τό· «Πληρωθῆναι δεῖ τὸν ἄνω
   SKIP am-031 697 1 stray 'θέ- Α' -> 'θέ-' | ALREADY WRITTEN by an earlier (base) row: τῇ κατ᾿ ἀρετὴν ἐγγύτητι τὴν πρέπουσαν αὐτῷ θέ-
   SKIP am-031 697 16 stray 'κατὰ Β' -> 'κατὰ' | ALREADY WRITTEN by an earlier (base) row: ἤδη ἐν Χριστῷ, πληρωθησόμενος δὲ ἐν τοῖς κατὰ
   SKIP am-031 701 14 stray 'δύνασθαι(.' -> 'δύνασθαι.' | printed form not in the (stripped, patched) line: νασθαι(. Καὶ τοῦτο ἂν εἴη τυχὸν, κατὰ τὴν ἐμὴν
@@ -84,11 +97,13 @@
   SKIP am-035 717 29 space 'Ἄλληεἰς' -> 'Ἄλλη εἰς' | ALREADY WRITTEN by an earlier (base) row: Ἄλλη εἰς τὸ αὐτὸ ἄπορον θεωρία.
   SKIP am-035 717 29 stray 'θεωρία.Σ' -> 'θεωρία.' | ALREADY WRITTEN by an earlier (base) row: Ἄλλη εἰς τὸ αὐτὸ ἄπορον θεωρία.
   SKIP am-035 718 7 space 'βάπτισμαβʹ' -> 'βάπτισμα βʹ' | ALREADY WRITTEN by an earlier (base) row: Τοῦ αὐτοῦ, ἐκ τοῦ εἰς τὸ βάπτισμα βʹ λόγου,
+  SKIP am-036 721 47 space 'Θεωρίασύντομος' -> 'Θεωρία σύντομος' | ALREADY WRITTEN by an earlier (base) row: Θεωρία σύντομος πρὸς τοὺς λέγοντας
   SKIP am-036 722 5 stray 'ἕνωσιν͂' -> 'ἕνωσιν' | printed form not in the (stripped, patched) line: σιν͂, καὶ διὰ τοῦτο μηδέποτε τὴν σὺν ἄλλῳ κατὰ
   SKIP am-036 723 1 stray 'Α' -> '—' | no reading
   SKIP am-036 723 16 stray 'Β' -> '—' | no reading
   SKIP am-037 727 1 stray 'Α' -> '(none)' | no reading
   SKIP am-038 732 1 stray 'Α' -> '(none)' | no reading
+  SKIP am-038 733 38 space 'γίνεταιτῶν' -> 'γίνεται τῶν' | ALREADY WRITTEN by an earlier (base) row: Περὶ τοῦ πῶς καινοτομία γίνεται τῶν καινοτο-
   SKIP am-038 734 2 space 'τιπερὶ … ὁΘεὸς' -> 'τι περὶ … ὁ Θεὸς' | multi-part
   SKIP am-038 735 1 stray 'Α' -> '(none)' | no reading
   SKIP am-038 735 6 space 'Ὅτιπᾶσα' -> 'Ὅτι πᾶσα' | ALREADY WRITTEN by an earlier (base) row: Ὅτι πᾶσα φύσις τῷ οἰκείῳ λόγῳ διαπαντὸς ἔχει

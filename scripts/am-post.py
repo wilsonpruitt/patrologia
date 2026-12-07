@@ -17,4 +17,6 @@ POST += [
  (669, 47, ' ΟΙsἰ  εb ci', '', 'HAND (builder): leaked marks at the line end (OCR table am-024 p0669.47 stray, high)'),
  (742, 13, 'τό· τό· Οὐδὲν', 'τό· Οὐδὲν', 'HAND (builder, built-Greek screen): OCR doubling of «τό·»; IMAGE-CHECK p0742.13 reading BIM plate=«τό· Οὐδὲν ἔκρινα εἰδέναι ἐν ὑμῖν» (one τό)'),
  (742, 14, 'ἐσταυρωμένον· ἐσταυρωμένον.', 'ἐσταυρωμένον.', 'HAND (builder, built-Greek screen): OCR doubling; IMAGE-CHECK p0742.14 comment plate=«ἐσταυρωμένον. Ὥσπερ» (one word, full stop)'),
+ (576, 10, '(iς μεταδέ-', 'μεταδέ-', _F + '; POST-G7 row 1 (built «(iς μεταδέδωκεν» → «μεταδέδωκεν»; the line text is «(iς μεταδέ-», word runs on «μεταδέ-|δωκεν»), plate read 2026-12-07 [BIM]: folio marker «(… b)», digits blotted'),
+ (633, 55, 'Ιv,', '', 'HAND (builder): POST-G7 row 4 (built «καΙv,» → «κα»; the line text is «Ιv,» after «κα-» at col 1153), plate read 2026-12-07 [BIM]: «Ιv,» is a stray, not printed in the Greek column; the word runs on «κα-|ταστήσας» at col 1156'),
 ]

@@ -70,5 +70,36 @@ for k in sorted(inrange):
             SUBS.append(k)
             nx_ = _kept_after(*k)
             if nx_ and nx_[0] == k[0] and t_.endswith('.') and len(t_) <= 100: _hb.setdefault(nx_, 'sub-end')
+# ---- sub-headings from verify/SUBHEADS.tsv (114 rows, one to one with the English's sub-headings; read at the plate 2026-12-07): every row not already a break gets kind `sub`, and each sub-heading's last line is followed by a `sub-end` break so the heading is its own paragraph (the heading ends at the first line ending . ; · » or .»; the rule above only caught one-line headings) ----
+def _next_any(k_):
+    n_ = _kept_after(*k_)
+    if n_: return n_
+    q_ = k_[0] + 1
+    while page_lines(q_) is not None:
+        for x_ in range(1, len(page_lines(q_)) + 1):
+            if (q_, x_) in inrange and (q_, x_) not in drops and cur(q_, x_).strip(): return (q_, x_)
+        q_ += 1
+    return None
+SUBHEAD_ROWS = []
+for r_ in csv.DictReader(open(f'{T}/verify/SUBHEADS.tsv'), delimiter='\t'):
+    k_ = (int(r_['page'][2:]), int(r_['line']))
+    assert k_ in inrange and k_ not in drops, ('SUBHEADS row not a kept line', k_)
+    SUBHEAD_ROWS.append(k_)
+    if k_ not in _hb: _hb[k_] = 'sub'; SUBS.append(k_); print('  sub break added from SUBHEADS.tsv:', k_, cur(*k_)[:50])
+SUBEND_ADDED = []
+for k_ in SUBHEAD_ROWS:
+    if _hb.get(k_) == 'hand-amb63': continue
+    j_ = k_
+    for _ in range(5):
+        t_ = cur(*j_).rstrip()
+        if re.search(r'[.;·]$|[.;·]»$|»$', t_) and not t_.endswith('-'): break
+        n_ = _next_any(j_)
+        if not n_: break
+        j_ = n_
+    else: print('  SUB-HEADING END NOT FOUND', k_)
+    nx_ = _next_any(j_)
+    if nx_ and nx_ not in _hb: _hb[nx_] = 'sub-end'; SUBEND_ADDED.append((k_, j_, nx_))
+print('sub-heading rows', len(SUBHEAD_ROWS), '| sub-end breaks added by the heading-end rule', len(SUBEND_ADDED))
+for k_, j_, nx_ in SUBEND_ADDED: print('   SUBEND', k_, '->', j_, '|', ' / '.join(cur(*x_)[:40] for x_ in [k_] + ([j_] if j_ != k_ else [])), '| next:', cur(*nx_)[:30])
 print('sub-heading lines (Θεωρία / Ἄλλη … / Ἀπόδειξις …):', len(SUBS))
 HAND_BREAKS = [(p_, i_, c_) for (p_, i_), c_ in sorted(_hb.items())]

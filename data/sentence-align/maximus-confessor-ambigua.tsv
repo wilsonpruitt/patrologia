@@ -1,0 +1,431 @@
+paraId	latSents	engSents	beads	worstZ	level	group
+maximus-confessor-ambigua.1.1	1	2	1:1 1:1	2.23	paragraph	2:2
+maximus-confessor-ambigua.1.2	1	2	1:1 1:1	2.23	paragraph	2:2
+maximus-confessor-ambigua.1.3	1	2	1:2	0.16	sentence	1:2
+maximus-confessor-ambigua.1.4	12	13	1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:2	1.04	sentence	1:3
+maximus-confessor-ambigua.1.5	2	2	1:1 1:1	0.39	sentence	
+maximus-confessor-ambigua.1.6	8	9	1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:2	1.25	sentence	1:2
+maximus-confessor-ambigua.1.7	1	1	1:1	0.24	sentence	
+maximus-confessor-ambigua.1.8	6	7	1:1 1:1 1:1 1:1 1:1 1:2	1.28	sentence	1:2
+maximus-confessor-ambigua.1.9	1	1	1:1	0.16	sentence	
+maximus-confessor-ambigua.2.1	1	4	none		paragraph	1:2
+maximus-confessor-ambigua.2.2	7	7	1:1 1:1 1:1 1:1 1:1 1:1 1:1	0.43	sentence	
+maximus-confessor-ambigua.2.3	6	23	5:6 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:2 1:1 1:1	1.16	sentence	2:6
+maximus-confessor-ambigua.2.4	15	23	5:6 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:2 1:1 1:1	1.16	sentence	2:6
+maximus-confessor-ambigua.3.1	11	12	1:2 1:1 1:1 1:1 1:1 2:1 1:1 1:1 1:1 1:2	1.50	sentence	1:3
+maximus-confessor-ambigua.3.2	2	2	1:1 1:1	0.89	sentence	
+maximus-confessor-ambigua.3.3	31	32	1:1 1:1 1:1 2:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:2 1:1 1:1 1:1 1:1 1:1 1:2 1:1 1:1	1.42	sentence	
+maximus-confessor-ambigua.4.1	36	40	1:1 1:2 1:2 1:2 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:2 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1	1.53	sentence	1:4
+maximus-confessor-ambigua.5.1	1	2	1:2	0.11	sentence	1:2
+maximus-confessor-ambigua.5.2	1	2	1:2	0.37	sentence	
+maximus-confessor-ambigua.5.3	11	13	2:1 1:1 1:1 1:1 1:1 1:2 1:1 1:1 1:2 1:2	1.30	sentence	1:2
+maximus-confessor-ambigua.5.4	1	1	1:1	0.49	sentence	
+maximus-confessor-ambigua.5.5	7	9	1:2 1:2 1:1 1:1 1:1 1:1 1:1	1.07	sentence	
+maximus-confessor-ambigua.6.1	8	8	1:1 1:1 2:1 1:1 1:1 1:1 1:2	0.98	sentence	1:2
+maximus-confessor-ambigua.6.2	2	2	1:1 1:1	0.55	sentence	
+maximus-confessor-ambigua.6.3	44	38	1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 2:1 2:1 1:1 11:8 1:1 1:1 1:1 1:1 1:1 1:1 2:1 1:1 1:1	1.89	sentence	1:3
+maximus-confessor-ambigua.7.1	28	26	1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 2:1 1:1 1:1 1:1 6:7 1:1 1:1 1:1 2:1 2:1 1:1 1:1	1.59	sentence	1:2
+maximus-confessor-ambigua.8.1	21	22	2:2 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 3:3 1:1 1:1 1:2	1.00	sentence	1:3
+maximus-confessor-ambigua.8.2	7	5	1:1 6:4	0.81	sentence	1:2
+maximus-confessor-ambigua.9.1	28	27	1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 2:1 1:1 1:1 1:1 1:1 2:2 1:1 1:1 1:1 1:1 1:1	1.69	sentence	1:2
+maximus-confessor-ambigua.10.1	18	20	1:2 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:2	1.58	sentence	1:3
+maximus-confessor-ambigua.10.2	1	1	1:1	0.09	sentence	
+maximus-confessor-ambigua.10.3	10	12	1:1 1:1 1:2 1:1 1:1 1:1 1:1 1:1 1:1 1:2	1.11	sentence	1:2
+maximus-confessor-ambigua.10.4	1	1	1:1	0.15	sentence	
+maximus-confessor-ambigua.10.5	2	2	1:1 1:1	0.91	sentence	
+maximus-confessor-ambigua.10.6	1	2	1:2	0.23	sentence	1:2
+maximus-confessor-ambigua.10.7	13	15	5:6 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:2	1.09	sentence	
+maximus-confessor-ambigua.11.1	1	2	1:2	0.50	sentence	1:2
+maximus-confessor-ambigua.11.2	1	1	1:1	0.30	sentence	
+maximus-confessor-ambigua.11.3	3	4	1:1 1:1 1:2	0.48	sentence	
+maximus-confessor-ambigua.11.4	1	1	1:1	0.50	sentence	
+maximus-confessor-ambigua.11.5	4	4	1:1 1:1 1:1 1:1	0.96	sentence	
+maximus-confessor-ambigua.11.6	1	1	1:1	0.57	sentence	
+maximus-confessor-ambigua.11.7	7	12	1:2 1:1 1:2 1:2 1:1 1:2 1:2	2.00	sentence	
+maximus-confessor-ambigua.11.8	1	2	1:2	0.01	sentence	1:2
+maximus-confessor-ambigua.11.9	1	2	1:2	1.39	sentence	
+maximus-confessor-ambigua.11.10	1	1	1:1	0.04	sentence	
+maximus-confessor-ambigua.11.11	1	2	1:2	0.10	sentence	
+maximus-confessor-ambigua.11.12	1	1	1:1	0.23	sentence	
+maximus-confessor-ambigua.11.13	1	1	1:1	0.39	sentence	
+maximus-confessor-ambigua.12.1	1	2	1:2	0.49	sentence	1:2
+maximus-confessor-ambigua.12.2	1	1	1:1	0.11	sentence	
+maximus-confessor-ambigua.12.3	3	3	1:1 1:1 1:1	0.18	sentence	
+maximus-confessor-ambigua.12.4	1	1	1:1	0.41	sentence	
+maximus-confessor-ambigua.12.5	1	1	1:1	0.73	sentence	
+maximus-confessor-ambigua.12.6	1	2	1:2	0.03	sentence	1:2
+maximus-confessor-ambigua.12.7	1	1	1:1	0.40	sentence	
+maximus-confessor-ambigua.12.8	1	1	1:1	0.32	sentence	
+maximus-confessor-ambigua.12.9	2	2	1:1 1:1	0.34	sentence	
+maximus-confessor-ambigua.12.10	1	1	1:1	0.10	sentence	
+maximus-confessor-ambigua.12.11	3	3	1:1 1:1 1:1	0.32	sentence	
+maximus-confessor-ambigua.12.12	1	1	1:1	0.61	sentence	
+maximus-confessor-ambigua.12.13	1	1	1:1	0.45	sentence	
+maximus-confessor-ambigua.12.14	1	1	1:1	0.36	sentence	
+maximus-confessor-ambigua.12.15	2	2	2:2	0.00	sentence	
+maximus-confessor-ambigua.12.16	1	1	1:1	0.22	sentence	
+maximus-confessor-ambigua.12.17	2	2	1:1 1:1	0.64	sentence	
+maximus-confessor-ambigua.12.18	1	1	1:1	0.11	sentence	
+maximus-confessor-ambigua.12.19	1	1	1:1	0.19	sentence	
+maximus-confessor-ambigua.12.20	1	1	1:1	0.31	sentence	
+maximus-confessor-ambigua.12.21	1	1	1:1	0.39	sentence	
+maximus-confessor-ambigua.13.1	4	6	1:2 1:2 1:1 1:1	0.27	sentence	1:2
+maximus-confessor-ambigua.13.2	1	1	1:1	0.19	sentence	
+maximus-confessor-ambigua.13.3	12	13	1:2 1:1 1:1 1:1 2:1 1:1 1:1 1:2 1:1 1:1 1:1	0.65	sentence	1:2
+maximus-confessor-ambigua.13.4	1	1	1:1	0.37	sentence	
+maximus-confessor-ambigua.13.5	12	14	5:7 1:1 1:1 1:1 1:1 1:1 1:1 1:1	1.81	sentence	1:2
+maximus-confessor-ambigua.14.1	1	2	1:2	0.81	sentence	1:2
+maximus-confessor-ambigua.14.2	1	1	1:1	0.05	sentence	
+maximus-confessor-ambigua.14.3	11	12	1:1 1:1 1:2 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1	1.23	sentence	
+maximus-confessor-ambigua.14.4	1	1	1:1	0.11	sentence	
+maximus-confessor-ambigua.14.5	4	4	1:1 1:1 1:1 1:1	0.62	sentence	
+maximus-confessor-ambigua.14.6	1	1	1:1	0.18	sentence	
+maximus-confessor-ambigua.14.7	1	1	1:1	0.18	sentence	
+maximus-confessor-ambigua.14.8	1	1	1:1	0.66	sentence	
+maximus-confessor-ambigua.14.9	1	1	1:1	0.38	sentence	
+maximus-confessor-ambigua.14.10	1	1	1:1	0.42	sentence	
+maximus-confessor-ambigua.14.11	1	1	1:1	0.82	sentence	
+maximus-confessor-ambigua.15.1	2	3	1:2 1:1	0.62	sentence	1:2
+maximus-confessor-ambigua.15.2	1	1	1:1	0.10	sentence	
+maximus-confessor-ambigua.15.3	2	2	1:1 1:1	0.18	sentence	
+maximus-confessor-ambigua.15.4	1	1	1:1	0.05	sentence	
+maximus-confessor-ambigua.15.5	2	2	1:1 1:1	0.49	sentence	
+maximus-confessor-ambigua.15.6	1	1	1:1	0.07	sentence	
+maximus-confessor-ambigua.15.7	1	1	1:1	0.12	sentence	
+maximus-confessor-ambigua.15.8	1	1	1:1	0.14	sentence	
+maximus-confessor-ambigua.15.9	1	1	1:1	0.20	sentence	
+maximus-confessor-ambigua.15.10	1	1	1:1	0.50	sentence	
+maximus-confessor-ambigua.15.11	2	2	1:1 1:1	0.70	sentence	
+maximus-confessor-ambigua.15.12	1	1	1:1	0.32	sentence	
+maximus-confessor-ambigua.15.13	1	1	1:1	0.21	sentence	
+maximus-confessor-ambigua.16.1	1	2	1:2	0.31	sentence	1:2
+maximus-confessor-ambigua.16.2	1	1	1:1	0.06	sentence	
+maximus-confessor-ambigua.16.3	1	1	1:1	0.08	sentence	
+maximus-confessor-ambigua.16.4	6	6	1:1 1:1 1:1 1:1 1:1 1:1	1.20	sentence	
+maximus-confessor-ambigua.16.5	1	1	1:1	0.29	sentence	
+maximus-confessor-ambigua.16.6	6	6	1:1 1:1 1:1 1:1 1:1 1:1	0.94	sentence	
+maximus-confessor-ambigua.16.7	1	1	1:1	0.00	sentence	
+maximus-confessor-ambigua.16.8	5	7	1:2 1:1 1:2 1:1 1:1	0.44	sentence	
+maximus-confessor-ambigua.16.9	1	1	1:1	0.04	sentence	
+maximus-confessor-ambigua.16.10	2	2	1:1 1:1	0.33	sentence	
+maximus-confessor-ambigua.16.11	1	1	1:1	0.27	sentence	
+maximus-confessor-ambigua.16.12	4	4	1:1 1:1 1:1 1:1	1.97	sentence	
+maximus-confessor-ambigua.17.1	1	2	1:2	0.35	sentence	1:2
+maximus-confessor-ambigua.17.2	2	2	1:1 1:1	0.73	sentence	
+maximus-confessor-ambigua.17.3	3	3	1:1 1:1 1:1	0.72	sentence	
+maximus-confessor-ambigua.17.4	3	4	1:1 1:1 1:2	0.88	sentence	
+maximus-confessor-ambigua.17.5	2	2	1:1 1:1	0.43	sentence	
+maximus-confessor-ambigua.17.6	3	4	1:1 1:1 1:2	0.31	sentence	1:2
+maximus-confessor-ambigua.17.7	2	2	1:1 1:1	0.31	sentence	
+maximus-confessor-ambigua.17.8	2	2	1:1 1:1	0.63	sentence	
+maximus-confessor-ambigua.17.9	7	7	1:1 1:1 1:1 1:1 1:1 1:1 1:1	0.87	sentence	
+maximus-confessor-ambigua.17.10	7	7	1:1 1:1 1:1 1:1 1:1 1:1 1:1	0.66	sentence	
+maximus-confessor-ambigua.17.11	1	1	1:1	0.64	sentence	
+maximus-confessor-ambigua.17.12	3	4	1:1 1:2 1:1	0.69	sentence	
+maximus-confessor-ambigua.17.13	1	1	1:1	0.31	sentence	
+maximus-confessor-ambigua.17.14	2	2	1:1 1:1	0.33	sentence	
+maximus-confessor-ambigua.17.15	1	1	1:1	0.70	sentence	
+maximus-confessor-ambigua.17.16	1	1	1:1	0.06	sentence	
+maximus-confessor-ambigua.17.17	1	1	1:1	0.37	sentence	
+maximus-confessor-ambigua.17.18	1	2	1:2	0.21	sentence	
+maximus-confessor-ambigua.17.19	1	1	1:1	0.17	sentence	
+maximus-confessor-ambigua.17.20	1	1	1:1	0.45	sentence	
+maximus-confessor-ambigua.17.21	1	1	1:1	0.33	sentence	
+maximus-confessor-ambigua.17.22	2	2	1:1 1:1	0.30	sentence	
+maximus-confessor-ambigua.17.23	1	1	1:1	0.10	sentence	
+maximus-confessor-ambigua.17.24	1	2	1:2	0.04	sentence	
+maximus-confessor-ambigua.17.25	1	1	1:1	0.02	sentence	
+maximus-confessor-ambigua.17.26	6	6	1:1 1:1 1:1 1:1 1:1 1:1	0.90	sentence	
+maximus-confessor-ambigua.17.27	1	1	1:1	0.69	sentence	
+maximus-confessor-ambigua.17.28	1	1	1:1	0.14	sentence	
+maximus-confessor-ambigua.18.1	6	8	1:2 1:1 1:1 1:1 1:2 1:1	1.05	sentence	1:2
+maximus-confessor-ambigua.18.2	1	1	1:1	0.72	sentence	
+maximus-confessor-ambigua.18.3	6	5	2:1 1:1 1:1 1:1 1:1	0.46	sentence	
+maximus-confessor-ambigua.18.4	1	1	1:1	0.59	sentence	
+maximus-confessor-ambigua.18.5	4	4	1:1 1:1 1:1 1:1	0.68	sentence	
+maximus-confessor-ambigua.18.6	1	1	1:1	0.24	sentence	
+maximus-confessor-ambigua.18.7	2	2	1:1 1:1	0.32	sentence	
+maximus-confessor-ambigua.18.8	1	1	1:1	0.19	sentence	
+maximus-confessor-ambigua.18.9	1	2	1:2	0.19	sentence	
+maximus-confessor-ambigua.18.10	1	1	1:1	0.25	sentence	
+maximus-confessor-ambigua.18.11	6	6	2:2 1:1 1:1 1:1 1:1	0.85	sentence	
+maximus-confessor-ambigua.18.12	1	1	1:1	0.09	sentence	
+maximus-confessor-ambigua.18.13	5	5	1:1 1:1 1:1 1:1 1:1	1.63	sentence	
+maximus-confessor-ambigua.19.1	3	3	1:1 1:1 1:1	0.79	sentence	
+maximus-confessor-ambigua.19.2	1	1	1:1	1.07	sentence	
+maximus-confessor-ambigua.19.3	13	13	1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1	1.64	sentence	
+maximus-confessor-ambigua.19.4	1	1	1:1	0.32	sentence	
+maximus-confessor-ambigua.19.5	15	15	1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1	1.57	sentence	
+maximus-confessor-ambigua.19.6	1	1	1:1	1.09	sentence	
+maximus-confessor-ambigua.19.7	15	15	1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1	1.20	sentence	
+maximus-confessor-ambigua.20.1	6	6	1:1 1:1 1:1 1:1 1:1 1:1	0.90	sentence	
+maximus-confessor-ambigua.20.2	1	1	1:1	0.45	sentence	
+maximus-confessor-ambigua.20.3	26	28	1:1 1:1 1:1 1:1 1:1 1:2 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:2 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1	1.25	sentence	
+maximus-confessor-ambigua.20.4	1	1	1:1	0.06	sentence	
+maximus-confessor-ambigua.20.5	2	2	1:1 1:1	0.49	sentence	
+maximus-confessor-ambigua.21.1	3	3	1:1 1:1 1:1	0.34	sentence	
+maximus-confessor-ambigua.21.2	1	1	1:1	0.32	sentence	
+maximus-confessor-ambigua.21.3	24	24	1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1	1.40	sentence	
+maximus-confessor-ambigua.21.4	1	1	1:1	0.18	sentence	
+maximus-confessor-ambigua.21.5	2	2	1:1 1:1	0.48	sentence	
+maximus-confessor-ambigua.21.6	1	1	1:1	0.14	sentence	
+maximus-confessor-ambigua.21.7	1	1	1:1	0.41	sentence	
+maximus-confessor-ambigua.21.8	1	1	1:1	0.79	sentence	
+maximus-confessor-ambigua.21.9	1	1	1:1	1.14	sentence	
+maximus-confessor-ambigua.21.10	1	1	1:1	0.32	sentence	
+maximus-confessor-ambigua.21.11	2	2	1:1 1:1	1.08	sentence	
+maximus-confessor-ambigua.21.12	1	1	1:1	0.58	sentence	
+maximus-confessor-ambigua.21.13	6	6	1:1 1:1 1:1 1:1 1:1 1:1	1.12	sentence	
+maximus-confessor-ambigua.21.14	1	1	1:1	0.45	sentence	
+maximus-confessor-ambigua.21.15	1	1	1:1	0.95	sentence	
+maximus-confessor-ambigua.21.16	1	1	1:1	0.33	sentence	
+maximus-confessor-ambigua.21.17	3	3	1:1 2:2	1.16	sentence	1:2
+maximus-confessor-ambigua.22.1	4	5	1:1 1:1 1:2 1:1	0.34	sentence	
+maximus-confessor-ambigua.22.2	1	7	1:2 1:1 2:2 1:2	2.31	paragraph	2:4
+maximus-confessor-ambigua.22.3	4	7	1:2 1:1 2:2 1:2	2.31	paragraph	2:4
+maximus-confessor-ambigua.22.4	1	1	1:1	0.25	sentence	
+maximus-confessor-ambigua.22.5	3	3	2:1 1:2	0.99	sentence	1:2
+maximus-confessor-ambigua.22.6	1	1	1:1	0.32	sentence	
+maximus-confessor-ambigua.22.7	8	11	1:2 1:2 1:1 1:1 1:1 1:1 1:1 1:2	1.76	sentence	1:2
+maximus-confessor-ambigua.22.8	1	1	1:1	0.06	sentence	
+maximus-confessor-ambigua.22.9	16	17	6:8 1:1 1:1 1:1 1:1 2:1 1:1 1:1 1:1 1:1	0.82	sentence	
+maximus-confessor-ambigua.23.1	1	2	1:2	0.56	sentence	1:2
+maximus-confessor-ambigua.23.2	31	37	1:1 1:2 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:2 1:2 4:7	1.94	sentence	1:2
+maximus-confessor-ambigua.23.3	1	1	1:1	0.06	sentence	
+maximus-confessor-ambigua.23.4	2	3	1:1 1:2	0.56	sentence	
+maximus-confessor-ambigua.24.1	3	4	1:1 1:1 1:2	1.17	sentence	1:2
+maximus-confessor-ambigua.24.2	1	1	1:1	0.46	sentence	
+maximus-confessor-ambigua.24.3	31	34	1:1 1:1 1:1 1:1 2:1 1:1 1:1 1:1 1:1 9:12 1:2 1:1 1:1 1:1 1:1 2:1 1:1 1:1 1:1 2:3	1.24	sentence	1:3
+maximus-confessor-ambigua.24.4	1	2	1:2	0.92	sentence	
+maximus-confessor-ambigua.24.5	3	3	2:2 1:1	0.28	sentence	
+maximus-confessor-ambigua.25.1	2	7	2:1 1:1 2:1 1:1 2:2 2:1	4.94	paragraph	3:1
+maximus-confessor-ambigua.25.2	4	7	2:1 1:1 2:1 1:1 2:2 2:1	4.94	paragraph	3:1
+maximus-confessor-ambigua.25.3	4	7	2:1 1:1 2:1 1:1 2:2 2:1	4.94	paragraph	3:1
+maximus-confessor-ambigua.25.4	1	2	1:1 1:1	5.30	paragraph	2:2
+maximus-confessor-ambigua.25.5	1	2	1:1 1:1	5.30	paragraph	2:2
+maximus-confessor-ambigua.25.6	2	16	2:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:2	1.48	sentence	2:4
+maximus-confessor-ambigua.25.7	14	16	2:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:2	1.48	sentence	2:4
+maximus-confessor-ambigua.25.8	1	1	1:1	0.12	sentence	
+maximus-confessor-ambigua.25.9	18	19	1:1 1:2 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1	0.72	sentence	1:4
+maximus-confessor-ambigua.26.1	5	6	1:1 1:1 1:1 1:1 1:2	1.01	sentence	1:3
+maximus-confessor-ambigua.26.2	1	1	1:1	0.11	sentence	
+maximus-confessor-ambigua.26.3	17	19	1:1 1:1 1:1 1:1 1:1 1:1 1:2 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 2:3	0.99	sentence	1:6
+maximus-confessor-ambigua.27.1	30	33	1:1 1:2 1:1 1:1 1:1 1:1 1:2 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:2	1.39	sentence	1:8
+maximus-confessor-ambigua.27.2	1	1	1:1	0.56	sentence	
+maximus-confessor-ambigua.27.3	4	4	1:1 1:1 1:1 1:1	1.87	sentence	
+maximus-confessor-ambigua.28.1	3	3	1:1 1:1 1:1	0.65	sentence	
+maximus-confessor-ambigua.28.2	1	20	1:2 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:2	1.60	sentence	2:6
+maximus-confessor-ambigua.28.3	17	20	1:2 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:2	1.60	sentence	2:6
+maximus-confessor-ambigua.28.4	3	3	1:1 1:1 1:1	1.57	sentence	
+maximus-confessor-ambigua.28.5	14	11	8:4 1:1 1:1 1:1 1:1 1:1 1:2	0.93	sentence	1:3
+maximus-confessor-ambigua.28.6	1	1	1:1	1.07	sentence	
+maximus-confessor-ambigua.28.7	5	4	1:1 1:1 2:1 1:1	0.53	sentence	
+maximus-confessor-ambigua.29.1	8	9	1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:2	1.26	sentence	1:5
+maximus-confessor-ambigua.29.2	2	2	1:1 1:1	0.67	sentence	
+maximus-confessor-ambigua.29.3	10	9	2:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1	0.94	sentence	
+maximus-confessor-ambigua.29.4	5	27	1:2 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:2 1:1 1:1 1:1 1:1 1:1 1:1	1.44	sentence	2:4
+maximus-confessor-ambigua.29.5	20	27	1:2 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:2 1:1 1:1 1:1 1:1 1:1 1:1	1.44	sentence	2:4
+maximus-confessor-ambigua.29.6	1	8	1:2 1:1 2:1 1:1 1:1 1:2	4.84	paragraph	2:4
+maximus-confessor-ambigua.29.7	6	8	1:2 1:1 2:1 1:1 1:1 1:2	4.84	paragraph	2:4
+maximus-confessor-ambigua.29.8	1	1	1:1	0.14	sentence	
+maximus-confessor-ambigua.29.9	6	6	1:1 1:1 1:1 1:1 1:1 1:1	0.80	sentence	
+maximus-confessor-ambigua.30.1	1	1	1:1	0.13	sentence	
+maximus-confessor-ambigua.30.2	1	6	1:2 1:2 1:2	1.60	sentence	2:4
+maximus-confessor-ambigua.30.3	2	6	1:2 1:2 1:2	1.60	sentence	2:4
+maximus-confessor-ambigua.30.4	2	2	1:1 1:1	0.19	sentence	
+maximus-confessor-ambigua.30.5	12	12	1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1	0.80	sentence	
+maximus-confessor-ambigua.30.6	1	1	1:1	0.13	sentence	
+maximus-confessor-ambigua.30.7	6	9	1:1 4:7 1:1	0.64	sentence	
+maximus-confessor-ambigua.30.8	1	1	1:1	0.58	sentence	
+maximus-confessor-ambigua.30.9	6	6	1:1 1:1 1:1 1:1 1:1 1:1	1.52	sentence	
+maximus-confessor-ambigua.30.10	1	1	1:1	0.50	sentence	
+maximus-confessor-ambigua.30.11	3	3	1:1 1:1 1:1	0.77	sentence	
+maximus-confessor-ambigua.31.1	2	2	1:1 1:1	0.69	sentence	
+maximus-confessor-ambigua.31.2	1	14	1:2 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:2	1.12	sentence	2:6
+maximus-confessor-ambigua.31.3	11	14	1:2 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:2	1.12	sentence	2:6
+maximus-confessor-ambigua.31.4	1	1	1:1	0.37	sentence	
+maximus-confessor-ambigua.31.5	1	1	1:1	0.57	sentence	
+maximus-confessor-ambigua.31.6	1	7	1:2 1:1 1:1 1:1 1:2	1.57	sentence	2:4
+maximus-confessor-ambigua.31.7	4	7	1:2 1:1 1:1 1:1 1:2	1.57	sentence	2:4
+maximus-confessor-ambigua.31.8	1	1	1:1	0.16	sentence	
+maximus-confessor-ambigua.31.9	2	3	1:1 1:2	0.65	sentence	1:2
+maximus-confessor-ambigua.31.10	1	1	1:1	0.11	sentence	
+maximus-confessor-ambigua.31.11	3	4	1:1 1:1 1:2	0.48	sentence	1:2
+maximus-confessor-ambigua.31.12	1	1	1:1	0.46	sentence	
+maximus-confessor-ambigua.31.13	1	1	1:1	0.66	sentence	
+maximus-confessor-ambigua.32.1	19	19	1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1	1.13	sentence	1:6
+maximus-confessor-ambigua.33.1	6	6	1:1 1:1 1:1 1:1 1:1 1:1	0.88	sentence	
+maximus-confessor-ambigua.33.2	2	17	1:2 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 3:5	1.30	sentence	2:6
+maximus-confessor-ambigua.33.3	12	17	1:2 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 3:5	1.30	sentence	2:6
+maximus-confessor-ambigua.33.4	1	1	1:1	0.53	sentence	
+maximus-confessor-ambigua.33.5	3	4	1:1 1:1 1:2	0.61	sentence	1:2
+maximus-confessor-ambigua.33.6	1	1	1:1	1.94	sentence	
+maximus-confessor-ambigua.33.7	1	1	1:1	0.71	sentence	
+maximus-confessor-ambigua.34.1	6	6	1:1 1:1 1:1 1:1 1:1 1:1	0.99	sentence	
+maximus-confessor-ambigua.34.2	1	33	1:2 1:2 1:1 10:16 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1	1.10	sentence	2:6
+maximus-confessor-ambigua.34.3	24	33	1:2 1:2 1:1 10:16 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1	1.10	sentence	2:6
+maximus-confessor-ambigua.35.1	3	3	1:1 1:1 1:1	0.91	sentence	
+maximus-confessor-ambigua.35.2	1	1	1:1	0.69	sentence	
+maximus-confessor-ambigua.35.3	4	6	1:1 1:1 1:2 1:2	0.86	sentence	1:3
+maximus-confessor-ambigua.35.4	1	1	1:1	0.06	sentence	
+maximus-confessor-ambigua.35.5	14	14	1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1	0.90	sentence	
+maximus-confessor-ambigua.35.6	1	1	1:1	0.50	sentence	
+maximus-confessor-ambigua.35.7	5	8	1:2 4:6	0.04	sentence	
+maximus-confessor-ambigua.36.1	2	4	2:4	0.00	sentence	
+maximus-confessor-ambigua.36.2	1	1	1:1	0.58	sentence	
+maximus-confessor-ambigua.36.3	4	4	1:1 1:1 1:1 1:1	0.60	sentence	
+maximus-confessor-ambigua.36.4	1	1	1:1	0.34	sentence	
+maximus-confessor-ambigua.36.5	17	18	1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:2 1:1 1:1 1:1 1:1 1:1	1.19	sentence	1:4
+maximus-confessor-ambigua.36.6	1	1	1:1	0.48	sentence	
+maximus-confessor-ambigua.36.7	20	21	1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:2 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1	1.07	sentence	1:2
+maximus-confessor-ambigua.37.1	25	27	1:2 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:2 1:1 1:1 1:1 1:1 1:1 1:1 3:3 1:1	1.47	sentence	1:5
+maximus-confessor-ambigua.37.2	1	1	1:1	0.37	sentence	
+maximus-confessor-ambigua.37.3	17	17	1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1	0.89	sentence	1:2
+maximus-confessor-ambigua.38.1	11	12	1:1 1:1 1:2 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1	1.17	sentence	1:3
+maximus-confessor-ambigua.38.2	1	1	1:1	0.69	sentence	
+maximus-confessor-ambigua.38.3	5	5	1:1 1:1 1:1 1:1 1:1	0.69	sentence	
+maximus-confessor-ambigua.38.4	1	1	1:1	0.14	sentence	
+maximus-confessor-ambigua.38.5	6	6	1:1 1:1 1:1 1:1 1:1 1:1	0.51	sentence	
+maximus-confessor-ambigua.38.6	1	1	1:1	0.48	sentence	
+maximus-confessor-ambigua.38.7	7	7	2:1 1:2 1:1 1:1 1:1 1:1	1.78	sentence	1:2
+maximus-confessor-ambigua.39.1	4	5	1:1 1:1 1:1 1:2	0.70	sentence	1:2
+maximus-confessor-ambigua.39.2	1	2	1:2	0.77	sentence	
+maximus-confessor-ambigua.39.3	3	5	1:1 1:2 1:2	0.64	sentence	1:2
+maximus-confessor-ambigua.39.4	1	1	1:1	0.25	sentence	
+maximus-confessor-ambigua.39.5	3	4	1:1 1:1 1:2	0.50	sentence	1:2
+maximus-confessor-ambigua.39.6	2	2	1:1 1:1	1.21	sentence	
+maximus-confessor-ambigua.39.7	6	5	1:1 1:1 2:1 1:1 1:1	1.04	sentence	
+maximus-confessor-ambigua.39.8	1	1	1:1	0.68	sentence	
+maximus-confessor-ambigua.39.9	5	5	1:1 1:1 1:1 1:1 1:1	0.56	sentence	
+maximus-confessor-ambigua.39.10	1	1	1:1	0.68	sentence	
+maximus-confessor-ambigua.39.11	3	4	1:1 1:1 1:2	1.68	sentence	1:2
+maximus-confessor-ambigua.39.12	1	1	1:1	0.82	sentence	
+maximus-confessor-ambigua.39.13	4	4	1:1 1:1 1:1 1:1	1.10	sentence	
+maximus-confessor-ambigua.40.1	5	6	1:1 1:1 1:1 1:1 1:2	0.97	sentence	1:2
+maximus-confessor-ambigua.40.2	1	1	1:1	0.02	sentence	
+maximus-confessor-ambigua.40.3	5	7	5:7	0.00	sentence	1:2
+maximus-confessor-ambigua.40.4	1	1	1:1	0.46	sentence	
+maximus-confessor-ambigua.40.5	12	13	1:1 1:1 1:1 1:1 1:1 1:1 1:2 1:1 1:1 1:1 1:1 1:1	1.72	sentence	1:2
+maximus-confessor-ambigua.41.1	8	9	1:1 1:1 1:1 3:3 1:1 1:2	0.54	sentence	1:2
+maximus-confessor-ambigua.41.2	1	1	1:1	0.45	sentence	
+maximus-confessor-ambigua.41.3	4	4	1:1 1:1 1:1 1:1	0.99	sentence	
+maximus-confessor-ambigua.41.4	1	2	1:2	1.39	sentence	1:2
+maximus-confessor-ambigua.41.5	2	2	1:1 1:1	1.02	sentence	
+maximus-confessor-ambigua.41.6	1	1	1:1	1.20	sentence	
+maximus-confessor-ambigua.41.7	10	11	1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:2	1.05	sentence	1:2
+maximus-confessor-ambigua.41.8	1	1	1:1	0.59	sentence	
+maximus-confessor-ambigua.41.9	4	4	1:1 1:1 1:1 1:1	0.42	sentence	
+maximus-confessor-ambigua.42.1	4	6	1:1 1:1 1:2 1:2	0.96	sentence	1:2
+maximus-confessor-ambigua.42.2	1	1	1:1	0.09	sentence	
+maximus-confessor-ambigua.42.3	2	3	1:1 1:2	0.36	sentence	1:2
+maximus-confessor-ambigua.42.4	1	1	1:1	0.59	sentence	
+maximus-confessor-ambigua.42.5	3	3	1:1 1:1 1:1	0.30	sentence	
+maximus-confessor-ambigua.42.6	1	1	1:1	1.20	sentence	
+maximus-confessor-ambigua.42.7	2	2	1:1 1:1	0.73	sentence	
+maximus-confessor-ambigua.42.8	1	1	1:1	1.20	sentence	
+maximus-confessor-ambigua.42.9	1	1	1:1	0.53	sentence	
+maximus-confessor-ambigua.42.10	1	1	1:1	1.20	sentence	
+maximus-confessor-ambigua.42.11	4	6	1:1 1:1 1:2 1:2	0.61	sentence	1:2
+maximus-confessor-ambigua.42.12	1	1	1:1	0.01	sentence	
+maximus-confessor-ambigua.42.13	6	6	1:1 1:1 1:1 1:1 1:1 1:1	0.78	sentence	
+maximus-confessor-ambigua.42.14	1	1	1:1	1.20	sentence	
+maximus-confessor-ambigua.42.15	1	1	1:1	0.84	sentence	
+maximus-confessor-ambigua.42.16	1	1	1:1	1.27	sentence	
+maximus-confessor-ambigua.42.17	1	2	1:2	0.39	sentence	1:2
+maximus-confessor-ambigua.42.18	1	1	1:1	0.56	sentence	
+maximus-confessor-ambigua.42.19	1	2	1:2	0.11	sentence	1:2
+maximus-confessor-ambigua.42.20	2	2	1:1 1:1	0.33	sentence	
+maximus-confessor-ambigua.42.21	2	2	1:1 1:1	0.37	sentence	
+maximus-confessor-ambigua.43.1	6	7	1:2 1:1 1:1 1:1 1:1 1:1	0.56	sentence	1:2
+maximus-confessor-ambigua.43.2	1	1	1:1	0.75	sentence	
+maximus-confessor-ambigua.43.3	3	3	1:1 1:1 1:1	1.31	sentence	
+maximus-confessor-ambigua.43.4	1	1	1:1	0.80	sentence	
+maximus-confessor-ambigua.43.5	2	2	1:1 1:1	0.47	sentence	
+maximus-confessor-ambigua.43.6	1	2	1:2	0.06	sentence	1:2
+maximus-confessor-ambigua.43.7	3	3	1:1 1:1 1:1	1.55	sentence	
+maximus-confessor-ambigua.43.8	1	1	1:1	0.80	sentence	
+maximus-confessor-ambigua.43.9	1	2	1:2	0.05	sentence	1:2
+maximus-confessor-ambigua.43.10	3	3	1:1 1:1 1:1	0.82	sentence	
+maximus-confessor-ambigua.43.11	3	3	1:1 1:1 1:1	0.79	sentence	
+maximus-confessor-ambigua.43.12	1	1	1:1	1.20	sentence	
+maximus-confessor-ambigua.43.13	1	2	1:2	0.65	sentence	1:2
+maximus-confessor-ambigua.43.14	2	2	1:1 1:1	0.70	sentence	
+maximus-confessor-ambigua.43.15	2	2	1:1 1:1	0.34	sentence	
+maximus-confessor-ambigua.43.16	1	1	1:1	1.20	sentence	
+maximus-confessor-ambigua.43.17	2	3	1:1 1:2	0.96	sentence	1:2
+maximus-confessor-ambigua.43.18	2	2	1:1 1:1	0.84	sentence	
+maximus-confessor-ambigua.43.19	1	1	1:1	0.46	sentence	
+maximus-confessor-ambigua.43.20	1	1	1:1	1.20	sentence	
+maximus-confessor-ambigua.43.21	1	1	1:1	0.82	sentence	
+maximus-confessor-ambigua.43.22	1	1	1:1	1.20	sentence	
+maximus-confessor-ambigua.43.23	1	1	1:1	0.45	sentence	
+maximus-confessor-ambigua.43.24	1	2	1:2	0.31	sentence	1:2
+maximus-confessor-ambigua.43.25	2	2	1:1 1:1	0.30	sentence	
+maximus-confessor-ambigua.43.26	1	1	1:1	1.20	sentence	
+maximus-confessor-ambigua.43.27	1	1	1:1	0.44	sentence	
+maximus-confessor-ambigua.44.1	2	4	1:2 1:2	0.97	sentence	1:3
+maximus-confessor-ambigua.44.2	1	1	1:1	0.25	sentence	
+maximus-confessor-ambigua.44.3	2	3	1:1 1:2	0.94	sentence	1:2
+maximus-confessor-ambigua.44.4	2	1	2:1	0.00	sentence	
+maximus-confessor-ambigua.44.5	2	3	1:2 1:1	1.04	sentence	
+maximus-confessor-ambigua.44.6	1	1	1:1	1.20	sentence	
+maximus-confessor-ambigua.44.7	1	1	1:1	0.34	sentence	
+maximus-confessor-ambigua.44.8	1	1	1:1	1.20	sentence	
+maximus-confessor-ambigua.44.9	2	3	1:1 1:2	0.40	sentence	1:2
+maximus-confessor-ambigua.44.10	1	1	1:1	0.51	sentence	
+maximus-confessor-ambigua.44.11	1	1	1:1	0.41	sentence	
+maximus-confessor-ambigua.44.12	2	3	1:2 1:1	0.27	sentence	1:2
+maximus-confessor-ambigua.44.13	11	13	1:1 1:1 1:1 1:1 1:1 1:1 4:6 1:1	0.96	sentence	
+maximus-confessor-ambigua.44.14	1	2	1:2	1.20	sentence	1:2
+maximus-confessor-ambigua.44.15	2	1	2:1	0.62	sentence	
+maximus-confessor-ambigua.44.16	1	1	1:1	0.58	sentence	
+maximus-confessor-ambigua.44.17	3	2	2:1 1:1	0.33	sentence	
+maximus-confessor-ambigua.44.18	1	2	1:2	0.41	sentence	1:2
+maximus-confessor-ambigua.44.19	10	10	1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1 1:1	1.17	sentence	
+maximus-confessor-ambigua.45.1	2	3	1:2 1:1	0.14	sentence	1:2
+maximus-confessor-ambigua.45.2	1	1	1:1	1.20	sentence	
+maximus-confessor-ambigua.45.3	3	4	1:1 1:1 1:2	0.23	sentence	1:2
+maximus-confessor-ambigua.45.4	2	2	1:1 1:1	0.61	sentence	
+maximus-confessor-ambigua.45.5	5	4	1:1 1:1 2:1 1:1	0.75	sentence	
+maximus-confessor-ambigua.45.6	1	1	1:1	0.38	sentence	
+maximus-confessor-ambigua.45.7	5	3	1:1 2:1 2:1	1.11	sentence	
+maximus-confessor-ambigua.45.8	1	1	1:1	1.20	sentence	
+maximus-confessor-ambigua.45.9	4	4	1:1 1:1 1:1 1:1	0.36	sentence	
+maximus-confessor-ambigua.45.10	1	1	1:1	1.03	sentence	
+maximus-confessor-ambigua.45.11	4	2	4:2	0.00	sentence	
+maximus-confessor-ambigua.45.12	1	1	1:1	1.03	sentence	
+maximus-confessor-ambigua.45.13	1	1	1:1	0.07	sentence	
+maximus-confessor-ambigua.45.14	1	1	1:1	1.03	sentence	
+maximus-confessor-ambigua.45.15	1	1	1:1	0.09	sentence	
+maximus-confessor-ambigua.45.16	1	2	1:2	1.03	sentence	1:2
+maximus-confessor-ambigua.45.17	6	6	1:1 1:1 1:1 1:1 1:1 1:1	1.27	sentence	
+maximus-confessor-ambigua.45.18	1	1	1:1	1.03	sentence	
+maximus-confessor-ambigua.45.19	6	6	1:1 1:1 1:1 1:1 1:1 1:1	0.36	sentence	
+maximus-confessor-ambigua.45.20	1	1	1:1	1.03	sentence	
+maximus-confessor-ambigua.45.21	6	4	2:1 1:1 1:1 2:1	0.97	sentence	
+maximus-confessor-ambigua.45.22	1	1	1:1	0.13	sentence	
+maximus-confessor-ambigua.45.23	1	1	1:1	0.64	sentence	
+maximus-confessor-ambigua.45.24	1	1	1:1	1.01	sentence	
+maximus-confessor-ambigua.45.25	1	1	1:1	0.55	sentence	
+maximus-confessor-ambigua.45.26	1	1	1:1	0.14	sentence	
+maximus-confessor-ambigua.45.27	1	1	1:1	0.83	sentence	
+maximus-confessor-ambigua.46.1	2	2	1:1 1:1	0.52	sentence	
+maximus-confessor-ambigua.46.2	1	1	1:1	0.13	sentence	
+maximus-confessor-ambigua.46.3	3	4	1:1 1:2 1:1	1.09	sentence	
+maximus-confessor-ambigua.46.4	1	1	1:1	0.56	sentence	
+maximus-confessor-ambigua.46.5	2	3	1:1 1:2	0.06	sentence	1:2
+maximus-confessor-ambigua.46.6	1	1	1:1	0.01	sentence	
+maximus-confessor-ambigua.46.7	9	9	1:1 1:1 2:2 1:1 2:1 1:1 1:2	1.08	sentence	1:2
+maximus-confessor-ambigua.46.8	1	1	1:1	0.25	sentence	
+maximus-confessor-ambigua.46.9	3	4	1:1 1:1 1:2	0.56	sentence	1:2
+maximus-confessor-ambigua.46.10	1	1	1:1	0.03	sentence	
+maximus-confessor-ambigua.46.11	5	6	1:1 1:1 1:1 1:2 1:1	0.51	sentence	
+maximus-confessor-ambigua.46.12	1	12	1:2 4:7 1:1 2:2	0.90	sentence	2:6
+maximus-confessor-ambigua.46.13	7	12	1:2 4:7 1:1 2:2	0.90	sentence	2:6
+maximus-confessor-ambigua.47.1	4	4	1:1 1:1 1:1 1:1	1.10	sentence	
+maximus-confessor-ambigua.47.2	1	1	1:1	0.58	sentence	
+maximus-confessor-ambigua.47.3	11	13	1:1 1:1 1:1 3:5 1:1 1:1 1:1 1:1 1:1	0.92	sentence	
+maximus-confessor-ambigua.47.4	1	1	1:1	0.58	sentence	
+maximus-confessor-ambigua.47.5	1	1	1:1	0.32	sentence	
+maximus-confessor-ambigua.47.6	1	1	1:1	0.58	sentence	
+maximus-confessor-ambigua.47.7	8	10	1:2 4:5 1:1 1:1 1:1	2.12	sentence	1:2
