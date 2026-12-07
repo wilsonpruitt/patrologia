@@ -133,3 +133,12 @@ words. Never invent: where the plate leaves a gap, the gap stays.
     p0091.L.35–36 «utilitates», «illum» (M «iilum») stand.
 49. **ac-015 p0097.R.05 «Qua operatus et passus, quæ erant carnis»**: ALT2 prints «Qua» clean. If it construes («by which he worked and suffered the things of the flesh»), render it as printed, no note;
     if not, follow «Quæ» with T «Migne prints *Qua*». p0098.L.41 «habeat»; p0098.L.26 «ac» (not «et»). ac-017 p0101.R.39 «nono» (ninth) and p0101.L.35 «tertio» are read: drop any doubt on them.
+
+## G. Greek pass 2 (`IMAGE-CHECK.tsv`, comments «pass2:»; ALT2 = the second copy) and the kt-apply leftovers
+50. **p0064.40 «εὖτε ἔστιν, οὔτε γινώσκεται»: M** (coordinator viewed: the first οὔτε is misprinted εὖτε; the second is printed): the English «neither is … nor is known» STANDS; no note needed
+    unless one discusses the word (then «Migne prints εὖτε»).
+51. **p0082.03–04 «ξει … πάντως» and p0108.49 «οκείαις»: M** (the ἕ / ι did not print in either copy): the English follows ἕξει («will have») and οἰκείαις («own»); no note.
+52. p0072.13 plate «ἀπεκέκλειστο» (pluperfect, «had been shut out»); p0072.15 «Βιζύης» (Bizya); p0096.38 «ἰδίωμα» («property»); p0060.39 «βυτία (b) ποιῶν καὶ λαιβία» (P: the «bracket» is note call (b):
+    the βυτία note, item 42); p0094.37 Κἀμοὶ still `?` (no change). Other R rows restore letters only: check the English matches.
+53. **The 10 NOT FOUND rows** (`verify/NOT-FOUND.txt`: corrections kt-apply could not place, words split at a line break, and the p0089 bracket): make sure the ENGLISH follows each verdict
+    (notably p0064.31 «νομοθετοῦντας» with note (a) «Forte νεωτερίζοντας», p0072.36 with note (a) «κἂν αἱ ποιητικαὶ τούτων», p0089.10–12 the bracket); list them in your report as GREEK-PATCHES for the build.

@@ -317,3 +317,7 @@ Scaffolds `ac-013/014/015/017/018.md` + `.lines.tsv` patched IN PLACE (backups o
   RULED: not M unless it fails to construe; the fixer renders «Qua operatus et passus, quæ erant carnis» as printed if it construes; p0091.L.36 M
   «iilum» (illum); p0101.R.39 «nono» R; p0098.L.41 «habeat». ? left: p0098.L.02, p0099.R.04 (worn in both copies), p0098.L.26 («ac», not «et»).
   No press variants.
+- ✅ Greek pass 2 (73 rows): **R 40 · P 1 · M 1 · ? 31** (all settled rows on ALT2; ALT1 = our copy, never used). Coordinator: **p0064.40 «εὖτε … οὔτε» viewed: M (the
+  second οὔτε is printed; English negative correlative stands)**; p0082.03 ἕξει and p0108.49 οἰκείαις: letter uninked in both copies → RULED M. Final IMAGE-CHECK.tsv
+  (549): **R 434 · P 38 · M 48 · ? 29**. kt-apply → checked/ (57 pages): applied 375, applied~ 38, doubt-same 13, already 4, **NOT FOUND 10** (verify/NOT-FOUND.txt → GREEK-PATCHES).
+- ENGLISH-FIXES.md complete (A–G, 53 items). English fixer (Opus) LAUNCHED.

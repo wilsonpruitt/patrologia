@@ -10,7 +10,7 @@ sheet	slot	chunk	tag	printed	reading	kind	verdict	comment
 001	17	ac-001	p0060.09	κέλασιν	κόλασιν	ocr	R	
 001	18	ac-001	p0060.10	ρέῳ	ρίῳ	ocr	R	
 001	19	ac-001	p0060.14	νύμος	νόμος	ocr	R	
-001	2	ac-001	p0058.27	σύσῃ	ούσῃ	ocr	?	blotted scan
+001	2	ac-001	p0058.27	σύσῃ	ούσῃ	ocr	R	pass2: ALT2 initial ο clean
 001	20	ac-001	p0060.15	Πάζεις	Παίζεις	ocr	R	
 001	21	ac-001	p0060.16	δέ- Ου	δέ· Οὐ	ocr	R	
 001	22	ac-001	p0060.16	ἀλλ̀πενθῶ	ἀλλὰ πενθῶ	ocr	R	
@@ -44,10 +44,10 @@ sheet	slot	chunk	tag	printed	reading	kind	verdict	comment
 002	4	ac-001	p0060.33	Ζεργίου	Σεργίου	ocr	R	
 002	5	ac-001	p0060.35	δωρν	δωρον	ocr	R	
 002	6	ac-001	p0060.36	[,	[,	doubt	P	no square bracket on plate it is footnote call a then comma Migne foot note a Anast legit genomenou
-002	7	ac-001	p0060.39	βυτία ποιῶν καὶ λαιβία	?	doubt	?	note call b after first word second word initial blotted Migne foot note b discusses both words plate=βυτία
+002	7	ac-001	p0060.39	βυτία ποιῶν καὶ λαιβία	?	doubt	P	pass2: ALT2 note call b after first word plate=βυτία ποιῶν καὶ λαιβία
 002	8	ac-001	p0060.39	λένος	λέως	ocr	R	
 002	9	ac-001	p0060.41	τοῦ, ὁσιωτάτου	τοῦ ὁσιωτάτου	ocr	M	plate prints comma after tou
-003	1	ac-001	p0061.07	ἡσπασάμην	ἠσπασάμην	ocr	?	breathing 1bit
+003	1	ac-001	p0061.07	ἡσπασάμην	ἠσπασάμην	ocr	R	pass2: ALT2 4x head top tail down as smooth ref ἐγὼ
 003	10	ac-001	p0061.49	ἑ̓ν	ἐν	ocr	R	
 003	11	ac-002	p0062.01	ἕνωθῶμεν	ἑνωθῶμεν	ocr	R	
 003	12	ac-002	p0062.02	περτομὴν	περιτομὴν	ocr	R	
@@ -58,7 +58,7 @@ sheet	slot	chunk	tag	printed	reading	kind	verdict	comment
 003	17	ac-002	p0062.40	Ααρὼν	Ἀαρὼν	ocr	R	
 003	18	ac-002	p0062.41	ὑμῶν	ὑμῶν	doubt	R	printed and reading both wrong first letter is eta with descender agrees with Latin nostram plate=ἡμῶν
 003	19	ac-002	p0062.44	ἀφχιερέας	ἀρχιερέας	ocr	R	
-003	2	ac-001	p0061.08	ἢ	ἡ	ocr	?	breathing 1bit
+003	2	ac-001	p0061.08	ἢ	ἡ	ocr	?	pass2: breathing 1bit ALT2 too
 003	20	ac-002	p0062.44	τὰγ-	τάγ-	ocr	R	
 003	21	ac-002	p0062.44	—	πρεσβυτέρους?	doubt	P	no word missing on plate
 003	22	ac-002	p0062.46	λάγοντος	λέγοντος	ocr	R	
@@ -68,10 +68,10 @@ sheet	slot	chunk	tag	printed	reading	kind	verdict	comment
 003	4	ac-001	p0061.20	Εἴπερ οἶδας	Εἴπερ οἶδας	doubt	R	
 003	5	ac-001	p0061.21	οἷμαι	οἶμαι	ocr	R	
 003	6	ac-001	p0061.26	εἶ	εἰ	ocr	R	
-003	7	ac-001	p0061.33	ἅκούονται	ἀκούονται	ocr	?	breathing 1bit
+003	7	ac-001	p0061.33	ἅκούονται	ἀκούονται	ocr	R	pass2: ALT2 4x smooth no accent ref οἱ differs
 003	8	ac-001	p0061.35	βάλης	βάλῃς	ocr	R	
-003	9	ac-001	p0061.35	ἁρκοῦμαι	ἀρκοῦμαι	ocr	?	breathing 1bit
-004	1	ac-002	p0063.15	Ὡριγένους	Ὠριγένους	ocr	?	breathing 1bit
+003	9	ac-001	p0061.35	ἁρκοῦμαι	ἀρκοῦμαι	ocr	R	pass2: ALT2 4x smooth ref ἐγὼ
+004	1	ac-002	p0063.15	Ὡριγένους	Ὠριγένους	ocr	R	pass2: ALT2 smooth same as Ἀνάθεμα
 004	10	ac-002	p0063.44	διὰ τοῦτο	διὰ τοῦ	ocr	M	plate prints touto clearly
 004	11	ac-002	p0063.45	τὺ-	τύ-	ocr	R	
 004	12	ac-002	p0063.50	Ῥωημαίων	Ῥωμαίων	ocr	R	
@@ -95,7 +95,7 @@ sheet	slot	chunk	tag	printed	reading	kind	verdict	comment
 004	7	ac-002	p0063.28	̔νοντο	νοντο	ocr	R	
 004	8	ac-002	p0063.29	ἰσαντες	θίσαντες	ocr	P	theta ends previous line kath- this line begins isantes
 004	9	ac-002	p0063.43	ων	νων	ocr	R	
-005	1	ac-002	p0064.40	εὖτε	οὔτε	ocr	?	blotted scan first ou-te initial letter blotted second oute clean
+005	1	ac-002	p0064.40	εὖτε	οὔτε	ocr	M	pass2: ALT2 initial ε whole οὔτε clean beside it coord_viewed_2nd_οὔτε_printed_plate=εὖτε
 005	10	ac-002	p0065.08	θέχιε-	θέμε-	ocr	R	
 005	11	ac-002	p0065.11	διὰ	Διὰ	ocr	R	own crop word after stop capital delta
 005	12	ac-002	p0065.43	ἀγωνιάσης	ἀγωνιάσῃς	ocr	R	
@@ -136,13 +136,13 @@ sheet	slot	chunk	tag	printed	reading	kind	verdict	comment
 006	22	ac-003	p0069.44	Θείῳ	Θείῳ	doubt	R	capital theta clear
 006	23	ac-003	p0069.45	Μxvι,	?	doubt	P	not a Greek line it is Latin footnote a Mesopentek legit Anastasius left column
 006	24	ac-004	p0071.01	ΤΟMΟΣ Bʹ	ΤΟΜΟΣ Βʹ	ocr	R	own crop
-006	3	ac-003	p0068.14	ἐπίσκαψιν	ἐπίσκεψιν	ocr	?	blotted scan
+006	3	ac-003	p0068.14	ἐπίσκαψιν	ἐπίσκεψιν	ocr	R	pass2: ALT2 ε clean
 006	4	ac-003	p0068.19	οἶ	οἱ	ocr	R	own crop
 006	5	ac-003	p0068.30	παρ	παρα-	ocr	R	
 006	6	ac-003	p0068.37	φέροῦσα	φέρουσα	ocr	R	
 006	7	ac-003	p0068.39	εἱ̓ς οὐρανοὺ́ς	εἰς οὐρανοὺς	ocr	R	
 006	8	ac-003	p0068.42	πητος	τητος	ocr	R	
-006	9	ac-003	p0068.44	ἁπαντες	ἅπαντες	ocr	?	blotted scan
+006	9	ac-003	p0068.44	ἁπαντες	ἅπαντες	ocr	R	pass2: ALT2 combined breathing accent
 007	1	ac-004	p0071.07	xριστιανῶν	χριστιανῶν	ocr	R	plate=Χριστιανῶν
 007	10	ac-004	p0072.37	Οἰον	Οἷον	ocr	R	
 007	11	ac-004	p0072.47	θλάψεως	θλίψεως	ocr	R	
@@ -161,8 +161,8 @@ sheet	slot	chunk	tag	printed	reading	kind	verdict	comment
 007	23	ac-004	p0074.14	αὒὸν	αὐτὸν	ocr	R	
 007	24	ac-004	p0074.15	τητς	τητος	ocr	R	
 007	3	ac-004	p0072.07	ἑξορία	ἐξορίᾳ	ocr	R	
-007	4	ac-004	p0072.13	ἀπεκεέκελειστο	ἀποκέκλειστο	ocr	?	blotted scan second vowel
-007	5	ac-004	p0072.15	Βυζύης	Βιζύης	doubt	?	blotted scan second letter of name
+007	4	ac-004	p0072.13	ἀπεκεέκελειστο	ἀποκέκλειστο	ocr	R	pass2: ALT2 plate=ἀπεκέκλειστο
+007	5	ac-004	p0072.15	Βυζύης	Βιζύης	doubt	R	pass2: ALT2 ι clean
 007	6	ac-004	p0072.16	ς ἔχεις	Πῶς ἔχεις	ocr	R	
 007	7	ac-004	p0072.19	ὥρισεν [προώρισεν]	ὥρισεν [προώρισεν]	doubt	R	bracket opens and closes on this line plate=ὥρισεν
 007	8	ac-004	p0072.21	Προώρισεν:	Προώρισεν;	ocr	M	plate prints colon
@@ -206,17 +206,17 @@ sheet	slot	chunk	tag	printed	reading	kind	verdict	comment
 009	20	ac-005	p0078.11	ἐρευνήσης	ἐρευνήσῃς	ocr	M	own crop subscript clear on dexei same line absent here plate=ἐρευνήσης
 009	21	ac-005	p0078.16	Ἠκοὺ-	Ἠκού-	ocr	R	own crop
 009	22	ac-005	p0078.31	διδάσκω	διδάσκων	ocr	R	
-009	23	ac-005	p0078.41	ἑξομοιω-	ἐξομοιω-	ocr	?	breathing 1bit
+009	23	ac-005	p0078.41	ἑξομοιω-	ἐξομοιω-	ocr	?	pass2: breathing 1bit ALT2 too
 009	24	ac-005	p0078.47	γράμμματι	γράμματι	ocr	M	own crop three mu plate=γράμμματι
 009	3	ac-005	p0076.23	ἡμῶν	ὑμῶν	doubt	M	Latin servum vestrum plate=ἡμῶν
 009	4	ac-005	p0076.28	ἀνανεύψας	ἀνανεύσας	ocr	R	reading wrong plate prints a real word plate=ἀνακύψας
 009	5	ac-005	p0076.32	ἀλλήλεν	ἀλλήλων	ocr	R	
 009	6	ac-005	p0076.33	βεβανωθείσης	βεβαιωθείσης	ocr	R	
 009	7	ac-005	p0076.37	νυερῶν	νοερῶν	ocr	R	
-009	8	ac-005	p0076.52	ἀθεῖαν	ἀθεΐαν	ocr	?	own crop diacritic on iota one blob diaeresis or circumflex 1bit
+009	8	ac-005	p0076.52	ἀθεῖαν	ἀθεΐαν	ocr	?	pass2: diaeresis blob ALT2 too
 009	9	ac-005	p0077.01	καὶιονυσίου	καὶ Διονυσίου	ocr	R	
 010	1	ac-005	p0078.48	ἀποκτένει	ἀποκτείνει	ocr	M	own crop plate=ἀποκτένει
-010	10	ac-006	p0079.53	Ού	Οὔ	ocr	?	own crop one mark over upsilon breathing not separable breathing 1bit
+010	10	ac-006	p0079.53	Ού	Οὔ	ocr	R	pass2: ALT2 two part mark
 010	11	ac-006	p0079.56	Πάντως καὶ οἱ Πατέρες	Πάντως· [?] καὶ οἱ Πατέρες	doubt	P	own crop no point and no gap after Pantos
 010	12	ac-006	p0080.01	ἐναργιῶν	ἐνεργειῶν	ocr	R	blotted but legible
 010	13	ac-006	p0080.01	διάρεσιν	διαίρεσιν	ocr	R	
@@ -224,7 +224,7 @@ sheet	slot	chunk	tag	printed	reading	kind	verdict	comment
 010	15	ac-006	p0080.18	ε / πραγμένων	πεπραγμένων	ocr	R	own crop pe ends line 17
 010	16	ac-006	p0080.25	Θευδόσιος	Θεοδόσιος	ocr	R	
 010	17	ac-006	p0080.27	αὐτην	αὐτήν	ocr	R	
-010	18	ac-006	p0080.32	συγκατόθεσιν	συγκατάθεσιν	ocr	?	own crop blotted scan synka ends line 31
+010	18	ac-006	p0080.32	συγκατόθεσιν	συγκατάθεσιν	ocr	R	pass2: ALT2 τάθεσιν clean
 010	19	ac-006	p0080.34	ψ̔ιλὸς	ψιλὸς	ocr	R	
 010	2	ac-005	p0078.49	ζωοκοιεῖ	ζωοποιεῖ	ocr	M	own crop italic kappa matches kappa of apoktenei not pi plate=κοιεῖ
 010	20	ac-006	p0080.40	οῦν	τῶν	ocr	R	initial blotted ending clear
@@ -235,19 +235,19 @@ sheet	slot	chunk	tag	printed	reading	kind	verdict	comment
 010	3	ac-005	p0078.51	ἐνέργειαν (p0078.52)	ἐνέργειαν	doubt	R	own crop line51 ends Mian line52 opens energeian
 010	4	ac-005	p0078.52	λὲ-]	λέ-	ocr	R	no bracket on plate
 010	5	ac-005	p0078.55	πολυεούντων	πολυθεούντων	ocr	R	
-010	6	ac-006	p0079.03	αίιῳ	Υἱῷ	ocr	?	blotted scan
+010	6	ac-006	p0079.03	αίιῳ	Υἱῷ	ocr	R	pass2: ALT2 Υ visible
 010	7	ac-006	p0079.10	Ουσικὴν	Φυσικὴν	ocr	R	
 010	8	ac-006	p0079.11	οὖχ	οὐχ	ocr	R	
 010	9	ac-006	p0079.30	̔ἵστασθαι	ἵστασθαι	ocr	R	
-011	1	ac-006	p0081.10	ἕκβασις	ἔκβασις	ocr	?	breathing 1bit
-011	10	ac-007	p0082.06	Θέλησις	θέλησις	ocr	?	own crop blotted left stripe case not readable
-011	11	ac-007	p0082.08	ἕφασαν	ἔφασαν	ocr	?	breathing 1bit
+011	1	ac-006	p0081.10	ἕκβασις	ἔκβασις	ocr	?	pass2: breathing 1bit ALT2 too
+011	10	ac-007	p0082.06	Θέλησις	θέλησις	ocr	?	pass2: left stripe blotted ALT2 too
+011	11	ac-007	p0082.08	ἕφασαν	ἔφασαν	ocr	?	pass2: breathing 1bit ALT2 too
 011	12	ac-007	p0082.09–10	γεγενῆ- / αὕαι	γεγενῆσθαι	ocr	R	own crop sthai opens line 10
 011	13	ac-007	p0082.11	φαῖαν	φαῖεν	ocr	R	
 011	14	ac-007	p0082.15	Θελὰς	θελὴς	ocr	R	left stripe but eta legible
 011	15	ac-007	p0082.17	τάθος	πάθος	ocr	R	
 011	16	ac-007	p0082.18	θυλήσεων	θελήσεων	ocr	R	
-011	17	ac-007	p0082.20	ἑπορίσατο	ἐπορίσατο	ocr	?	breathing 1bit
+011	17	ac-007	p0082.20	ἑπορίσατο	ἐπορίσατο	ocr	?	pass2: blotted ALT2 too
 011	18	ac-007	p0082.21	ἀπέφηνε [ἐπέφηνε]	ἀπέφηνε	doubt	P	own crop bracket printed and closed on same line plate=ἀπέφηνε [ἐπέφηνε],
 011	19	ac-007	p0082.26	ἅναρχuς	ἄναρχος	ocr	R	
 011	2	ac-006	p0081.33	Πνού-	Πνεύ-	ocr	R	
@@ -256,12 +256,12 @@ sheet	slot	chunk	tag	printed	reading	kind	verdict	comment
 011	22	ac-007	p0082.30	γέγον φύσις.]	γέγονε φύσις.	ocr	R	own crop no bracket on plate
 011	23	ac-007	p0082.32	ὃ	ὁ	ocr	R	own crop single mark
 011	24	ac-007	p0082.33	γέγυνεν	γέγονεν	ocr	R	
-011	3	ac-006	p0081.40	πολυθεῖ́αν	πολυθεΐαν	ocr	?	diacritic on iota one blob diaeresis or circumflex 1bit
+011	3	ac-006	p0081.40	πολυθεῖ́αν	πολυθεΐαν	ocr	?	pass2: diaeresis blob ALT2 too
 011	4	ac-006	p0081.43	ἐστὶ, / Κʹ.	ἐστὶ, καθὼς οἱ Πατέρες εἰρήκασι. / Κʹ.	doubt	R	own crop plate has full line after esti kathos hoi Pateres eirekasi then numeral K
 011	5	ac-007	p0082.01	Υὸν	Υἱὸν	ocr	R	own crop blotted left stripe but four sorts
 011	6	ac-007	p0082.01	ταυτόν	ταὐτόν	ocr	P	own crop no coronis print convention plate=ταυτόν
 011	7	ac-007	p0082.03	Ξτῆρος	Σωτῆρος	ocr	R	
-011	8	ac-007	p0082.03–04	ξι / πάντις	ἕξει / πάντως	ocr	?	own crop gap before xei no epsilon visible and pantos under left stripe
+011	8	ac-007	p0082.03–04	ξι / πάντις	ἕξει / πάντως	ocr	M	pass2: ε space blank in OURS and ALT2 sort unprinted πάντως ω clean ALT2_coord_RULED_M_letter_uninked_in_both_copies
 011	9	ac-007	p0082.05	γύσιν	φύσιν	ocr	R	
 012	1	ac-007	p0082.34	Ἔνσαραον	Ἔνσαρκον	ocr	R	left stripe but legible
 012	10	ac-007	p0082.44	μένυντα	μένοντα	ocr	R	
@@ -282,16 +282,16 @@ sheet	slot	chunk	tag	printed	reading	kind	verdict	comment
 012	24	ac-007	p0084.31	πάντεν	πάντων	ocr	R	
 012	3	ac-007	p0082.35	Θτόν	Θεόν	ocr	R	
 012	4	ac-007	p0082.37	αύσεωως	φύσεως	ocr	R	
-012	5	ac-007	p0082.39	παῦς	ποῦς	ocr	?	blotted scan left stripe vowel not readable
+012	5	ac-007	p0082.39	παῦς	ποῦς	ocr	R	pass2: ALT2 ο visible
 012	6	ac-007	p0082.39	ἀνθρωτοότητος	ἀνθρωπότητος	ocr	R	own crop
 012	7	ac-007	p0082.40	φυσιν	φύσιν	ocr	R	
-012	8	ac-007	p0082.42	ἐνθρωπίνοις	ἀνθρωπίνοις	ocr	?	blotted scan left stripe initial vowel
-012	9	ac-007	p0082.43	Ιέων	ἰδίων	ocr	?	blotted scan left stripe
+012	8	ac-007	p0082.42	ἐνθρωπίνοις	ἀνθρωπίνοις	ocr	R	pass2: ALT2 initial α visible
+012	9	ac-007	p0082.43	Ιέων	ἰδίων	ocr	R	pass2: ALT2 ιδίων letters
 013	1	ac-007	p0084.33	οὐκε	οὐκ	ocr	R	negative ouk clear
-013	10	ac-007	p0084.44–45	ἀκούσαν- / τος	ἀκούσαντας	ocr	?	own crop blotted scan left stripe vowel of tas
+013	10	ac-007	p0084.44–45	ἀκούσαν- / τος	ἀκούσαντας	ocr	R	pass2: ALT2 τας clean
 013	11	ac-007	p0084.45–46	πατρί- / ποο͂ς	πατρίκιος	ocr	R	own crop left stripe
 013	12	ac-007	p0084.46	ἡμων	ἡμῶν	ocr	M	own crop no circumflex on plate plate=ἡμων
-013	13	ac-007	p0084.46–47	λέ- / γον	λέγων	ocr	?	own crop blotted scan left stripe
+013	13	ac-007	p0084.46–47	λέ- / γον	λέγων	ocr	R	pass2: ALT2 γων clean
 013	14	ac-007	p0084.52	δ̔αυτῶν	ἑαυτῶν	ocr	R	
 013	15	ac-007	p0084.55–56	συ- / ἤθειαν	συνήθειαν	ocr	R	
 013	16	ac-007	p0085.07	ἀποσνίσαντες	ἀποσχίσαντες	ocr	R	
@@ -316,10 +316,10 @@ sheet	slot	chunk	tag	printed	reading	kind	verdict	comment
 014	11	ac-008	p0086.02	Τἂν	Ἐὰν	ocr	R	
 014	12	ac-008	p0086.03–04	κοιω- / νῆσαι	κοινωνῆσαι	ocr	R	
 014	13	ac-008	p0086.12	συῆναι	σθῆναι	ocr	R	
-014	14	ac-008	p0086.12	ἑ̓κέλευσεν	ἐκέλευσεν	ocr	?	breathing 1bit
+014	14	ac-008	p0086.12	ἑ̓κέλευσεν	ἐκέλευσεν	ocr	?	pass2: breathing 1bit ALT2 too
 014	15	ac-008	p0086.12	εἰρηνεύουιμεν	εἰρηνεύοιμεν	ocr	R	plate shows subjunctive third form plate=εἰρηνεύωμεν
 014	16	ac-008	p0086.16	ὁ͂ν	ὧν	ocr	R	
-014	17	ac-008	p0086.18–19	οὐδείς / τε	οὐδείς / σε	ocr	?	own crop blotted scan left stripe se or te
+014	17	ac-008	p0086.18–19	οὐδείς / τε	οὐδείς / σε	ocr	R	pass2: ALT2 σε clean
 014	18	ac-008	p0086.19–20	περι- / ύρισεν	περιώρισεν	ocr	R	own crop orisen opens line 20
 014	19	ac-008	p0086.21	Ὁόμολογῶν	Ὁ ὁμολογῶν	ocr	R	own crop italic tight spacing breathing on second omicron
 014	2	ac-007	p0085.39–40	Ἐπὶφὰ- / νιος	Ἐπιφάνιος	ocr	R	
@@ -331,7 +331,7 @@ sheet	slot	chunk	tag	printed	reading	kind	verdict	comment
 014	3	ac-007	p0085.40	αἱρετινοὸς	αἱρετικοὺς	ocr	R	blotted but legible
 014	4	ac-007	p0085.41	βασιλέαι	βασιλέα	ocr	R	
 014	5	ac-007	p0085.43	ἡμωῦν	ἡμῶν	ocr	R	
-014	6	ac-007	p0085.44	θεῖκὴν	θεϊκὴν	ocr	?	diacritic on iota one blob diaeresis or circumflex 1bit
+014	6	ac-007	p0085.44	θεῖκὴν	θεϊκὴν	ocr	?	pass2: diaeresis blob ALT2 too
 014	7	ac-007	p0085.45	παῖσαι	πᾶσα	ocr	R	
 014	8	ac-007	p0085.46	φύσειως	φύσεως	ocr	R	
 014	9	ac-007	p0085.47	νοδὸς	νοὸς	ocr	R	
@@ -359,11 +359,11 @@ sheet	slot	chunk	tag	printed	reading	kind	verdict	comment
 015	7	ac-008	p0086.45	δόοὰς	δύο	doubt	R	own crop left stripe three sorts ascender first width of duo not five letters
 015	8	ac-008	p0086.45–46	ἀλή- / θαὰν	ἀλήθειαν	ocr	R	own crop left stripe
 015	9	ac-008	p0086.47	δέσπουτα	δέσποτα	ocr	R	
-016	1	ac-008	p0088.12–13	ἀνάρ- / ααῖστον	ἀνάρπαστον	ocr	?	own crop blotted scan line 13 opening only ston clear
-016	10	ac-008	p0088.29	κακεῖνος	κἀκεῖνος	ocr	?	own crop coronis breathing 1bit
+016	1	ac-008	p0088.12–13	ἀνάρ- / ααῖστον	ἀνάρπαστον	ocr	R	pass2: ALT2 παστον clean
+016	10	ac-008	p0088.29	κακεῖνος	κἀκεῖνος	ocr	R	pass2: ALT2 coronis mark present
 016	11	ac-008	p0088.40	νύτως	οὕτως	ocr	R	
 016	12	ac-008	p0088.41	ἀναθημάτων	ἀναθεμάτων	ocr	M	curse context needs anathematon late spelling possible plate=ἀναθημάτων
-016	13	ac-008	p0088.47	πιλατικοῖς	πολιτικοῖς	ocr	?	own crop blotted scan first syllables
+016	13	ac-008	p0088.47	πιλατικοῖς	πολιτικοῖς	ocr	R	pass2: ALT2 πολιτικοῖς clean
 016	14	ac-008	p0088.48	αὐτοὶ	αὐτὴ	ocr	M	subject is synkletos singular optative plate=αὐτοὶ
 016	15	ac-008	p0089.06	ψηφηζόμεθα	ψηφιζόμεθα	ocr	M	own crop eta clear plate=ψηφηζόμεθα
 016	16	ac-008	p0089.09	βετάφρενα	μετάφρενα	ocr	M	own crop ascender of beta no mu descender plate=βετάφρενα
@@ -373,16 +373,16 @@ sheet	slot	chunk	tag	printed	reading	kind	verdict	comment
 016	2	ac-008	p0088.15	ἔλβασιν	ἔλθωσιν	ocr	R	
 016	20	ac-009	p0093.11	Ἀπειραδυνάμῳ	Ἀπειροδυνάμῳ	ocr	M	own crop alpha clear apeirodynamo with omicron three lines below plate=Ἀπειραδυνάμῳ
 016	21	ac-009	p0093.14	τῶνο	τῶν	ocr	R	
-016	22	ac-009	p0093.15	ᾖ	ᾗ	ocr	?	own crop subscript present breathing 1bit
+016	22	ac-009	p0093.15	ᾖ	ᾗ	ocr	?	pass2: breathing 1bit ALT2 too
 016	23	ac-009	p0093.20	κεινεῖσθαι	κινεῖσθαι	ocr	R	
 016	24	ac-009	p0093.20	μὴν	μὴ	doubt	R	own crop plate me no nu tail is eta descender
 016	3	ac-008	p0088.16	Πὴν	Πλὴν	ocr	R	
 016	4	ac-008	p0088.17	μίλι	μίλια	ocr	R	
 016	5	ac-008	p0088.20	εἷς	εἰς	ocr	R	
-016	6	ac-008	p0088.22	ἰστέον	ἱστέον	ocr	?	breathing 1bit
+016	6	ac-008	p0088.22	ἰστέον	ἱστέον	ocr	?	pass2: breathing 1bit ALT2 too
 016	7	ac-008	p0088.22	Ρηγίῳ	Ῥηγίῳ	ocr	R	
-016	8	ac-008	p0088.27	δε	δὲ	ocr	?	own crop blotted scan line start
-016	9	ac-008	p0088.28–29	μονα- / χὺν	μοναχὸν	ocr	?	own crop blotted scan vowel unreadable
+016	8	ac-008	p0088.27	δε	δὲ	ocr	R	pass2: ALT2 grave visible
+016	9	ac-008	p0088.28–29	μονα- / χὺν	μοναχὸν	ocr	R	pass2: ALT2 χὸν clean
 017	1	ac-009	p0093.24–25	πα- / ριγραφῆς	περιγραφῆς	ocr	R	
 017	10	ac-009	p0093.50–51	ἀπειροσθε- / vὲς	ἀπειροσθενὲς	ocr	R	own crop
 017	11	ac-009	p0094.07	ἐμποιοῦσα	ἐμποιῶν?	doubt	P	
@@ -393,7 +393,7 @@ sheet	slot	chunk	tag	printed	reading	kind	verdict	comment
 017	16	ac-009	p0094.29	ὀ̔λουν ἀνακοεφαλαίωσις	ὅλων ἀνακεφαλαίωσις	ocr	R	
 017	17	ac-009	p0094.31–32	Θεὸ-𐅵 / τητς	Θεότητος	ocr	R	
 017	18	ac-009	p0094.33	σαραὸς	σαρκὸς	ocr	R	
-017	19	ac-009	p0094.37	Κάμοὶ	Κἀμοὶ	ocr	?	breathing 1bit
+017	19	ac-009	p0094.37	Κάμοὶ	Κἀμοὶ	ocr	?	pass2: ALT2 mark looks like acute stroke not coronis unconfirmed
 017	2	ac-009	p0093.26	ταύτόν	ταὐτόν	ocr	R	
 017	20	ac-009	p0094.40	ἢν	τὴν	ocr	R	
 017	21	ac-009	p0094.42	φυσιναῶς	φυσικῶς	ocr	R	
@@ -402,7 +402,7 @@ sheet	slot	chunk	tag	printed	reading	kind	verdict	comment
 017	24	ac-009	p0095.07	διαδείκνυταο	διαδείκνυται	ocr	R	
 017	3	ac-009	p0093.29	θεῖκῶς	θεϊκῶς	ocr	R	
 017	4	ac-009	p0093.31	θεῖκῶς	θεϊκῶς	ocr	R	
-017	5	ac-009	p0093.37	ὣς	ὡς	ocr	?	accent blotted
+017	5	ac-009	p0093.37	ὣς	ὡς	ocr	?	pass2: accent breathing blob ALT2 too
 017	6	ac-009	p0093.39	τὸ ἑαυτὸ	ταὐτὸ	ocr	M	own crop plate=τὸ ἑαυτὸ,
 017	7	ac-009	p0093.46	γεννητοῦ	γεννητοῦ	doubt	R	
 017	8	ac-009	p0093.46–47	Τὰ / γὰρ Θεῖον	Τὸ γὰρ Θεῖον	ocr	R	
@@ -422,8 +422,8 @@ sheet	slot	chunk	tag	printed	reading	kind	verdict	comment
 018	20	ac-009	p0096.34	ἐκεφανθεῖσαν	ἐκφανθεῖσαν	ocr	R	
 018	21	ac-009	p0096.35	ἦ	ᾗ	ocr	R	
 018	22	ac-009	p0096.37	ἑτεροφανοῦς	ἑτεροφυοῦς	ocr	M	own crop
-018	23	ac-009	p0096.38	Μένομα	ἰδίωμα	ocr	?	blotted scan only ωμα clear
-018	24	ac-009	p0096.39	Ιδιόν	ἴδιόν	ocr	?	blotted scan only ιόν clear
+018	23	ac-009	p0096.38	Μένομα	ἰδίωμα	ocr	R	pass2: ALT2 ίωμα clean initial blot two letters wide not Μέν
+018	24	ac-009	p0096.39	Ιδιόν	ἴδιόν	ocr	R	pass2: ALT2 ἴδιόν letters
 018	3	ac-009	p0095.10	φύσεν	φύσιν	ocr	R	
 018	4	ac-009	p0095.14	μένει	μένῃ	ocr	P	
 018	5	ac-009	p0095.15	ἡς	ἡ	ocr	R	raised dot or blot after plate=ἡ·
@@ -445,12 +445,12 @@ sheet	slot	chunk	tag	printed	reading	kind	verdict	comment
 019	2	ac-009	p0096.44	ἐκφαίνοο	ἐκφαίνω	ocr	R	
 019	20	ac-010	p0106.05	xριστοῦ	Χριστοῦ	ocr	R	
 019	21	ac-010	p0106.10	Μακαρίου [Ἀναστασίου]	Μακαρίου	doubt	P	bracket printed own crop plate=Μακαρίου [Ἀναστασίου].
-019	22	ac-010	p0106.10	Ἠχος	Ἦχος	ocr	?	mark over capital blotted
+019	22	ac-010	p0106.10	Ἠχος	Ἦχος	ocr	?	pass2: mark over capital blob ALT2 too
 019	23	ac-010	p0106.11	ὁμοια	όμοια	ocr	R	
 019	24	ac-010	p0106.16	εβδελύξασθε	ἐβδελύξασθε	ocr	R	
 019	3	ac-009	p0096.46	φυσινεῶς	φυσικῶς	ocr	R	
 019	4	ac-009	p0096.48	Ελῶσσαν	Γλῶσσαν	ocr	R	
-019	5	ac-009	p0096.49	ουδείς	οὐδείς	ocr	?	blotted scan
+019	5	ac-009	p0096.49	ουδείς	οὐδείς	ocr	R	pass2: ALT2 breathing mark present
 019	6	ac-009	p0096.50	δεὰ	διὰ	ocr	R	
 019	7	ac-009	p0097.01	ὅημιουργὸς	δημιουργὸς	ocr	R	own crop
 019	8	ac-009	p0097.15–16	ὄν- / ως	ὄντως	ocr	R	
@@ -468,39 +468,39 @@ sheet	slot	chunk	tag	printed	reading	kind	verdict	comment
 020	19	ac-010	p0107.51	ἐνερνεῖς	ἐναργεῖς	ocr	M	own crop ενε clear not ενα 5th letter worn ν or γ
 020	2	ac-010	p0106.23	δόγματα	δόγματα.	ocr	P	no point on plate
 020	20	ac-010	p0107.55	Παρθένε. τὸν	Παρθένε, τὸν	ocr	P	own crop period on plate
-020	21	ac-010	p0108.03	Ἠχ.	Ἦχ.	ocr	?	mark over capital blotted
+020	21	ac-010	p0108.03	Ἠχ.	Ἦχ.	ocr	?	pass2: mark over capital blob ALT2 too
 020	22	ac-010	p0108.09	Συναξάριον,	Συναξάριον.	ocr	R	own crop
 020	23	ac-010	p0108.14	διοκήσεσι	διοικήσεσι	ocr	R	own crop
 020	24	ac-010	p0108.16	πρωτοασηκρήτις	πρωτοασηκρῆτις	ocr	P	own crop acute on plate plate=πρωτοασηκρήτις
-020	3	ac-010	p0106.24	Η͂χος	Ἦχος	ocr	?	mark over capital blotted
+020	3	ac-010	p0106.24	Η͂χος	Ἦχος	ocr	?	pass2: mark over capital blob ALT2 too
 020	4	ac-010	p0106.24	Ισραὴλ	Ἰσραὴλ	ocr	R	
 020	5	ac-010	p0106.31	κὰ	καὶ	ocr	R	
 020	6	ac-010	p0106.36	Χαῖρα	Χαῖρε	ocr	R	
-020	7	ac-010	p0106.36	ἄγνὴ	ἁγνὴ	ocr	?	breathing 1bit
-020	8	ac-010	p0106.37	τανοῦσα	τεκοῦσα	ocr	?	blotted scan
-020	9	ac-010	p0106.38	σνέπη	σκέπη	ocr	?	blotted scan
+020	7	ac-010	p0106.36	ἄγνὴ	ἁγνὴ	ocr	?	pass2: breathing 1bit ALT2 too
+020	8	ac-010	p0106.37	τανοῦσα	τεκοῦσα	ocr	R	pass2: ALT2 τεκοῦσα κ visible scratch line across
+020	9	ac-010	p0106.38	σνέπη	σκέπη	ocr	R	pass2: ALT2 σκέπη clean
 021	1	ac-010	p0108.29	ὑστερον	ὕστερον	ocr	R	own crop
 021	10	ac-011	p0109.45	Εῦ	Εὖ	ocr	R	own crop
 021	11	ac-011	p0109.55	ῥ̓ύσασθαι	ῥύσασθαι	ocr	R	own crop
 021	12	ac-011	p0110.01	Μωσῆς. Θεομῆτερ	Μωσῆς, Θεομῆτερ	ocr	R	own crop
 021	13	ac-011	p0110.02	ὑποδεχομένη	ὑποδεχομένην	doubt	R	own crop
-021	14	ac-011	p0110.05	Σάλπεγξ	Σάλπιγξ	ocr	?	blotted scan
+021	14	ac-011	p0110.05	Σάλπεγξ	Σάλπιγξ	ocr	R	pass2: ALT2 ι clean
 021	15	ac-011	p0110.11	γεναῖον	γενναῖον	ocr	R	own crop
-021	16	ac-011	p0110.27	ἅγία	ἁγία	ocr	?	breathing 1bit
+021	16	ac-011	p0110.27	ἅγία	ἁγία	ocr	?	pass2: breathing 1bit ALT2 too
 021	17	ac-011	p0110.32	Λόξα	Δόξα	ocr	R	own crop
-021	18	ac-011	p0110.38	δκαίων	δικαίων	ocr	?	blotted scan
-021	19	ac-011	p0110.39	ψηχὰς	ψυχὰς	ocr	?	blotted scan
-021	2	ac-010	p0108.41	ιέως	λέως	ocr	?	worn sort λ reads like ι
-021	20	ac-011	p0110.43	Ἑτρεψας	ἔτρεψας	ocr	?	blotted scan
-021	21	ac-011	p0110.44	εάγματα	τάγματα	ocr	?	blotted scan
+021	18	ac-011	p0110.38	δκαίων	δικαίων	ocr	R	pass2: ALT2 ι visible
+021	19	ac-011	p0110.39	ψηχὰς	ψυχὰς	ocr	R	pass2: ALT2 υ clean
+021	2	ac-010	p0108.41	ιέως	λέως	ocr	?	pass2: worn sort λ ALT2 too
+021	20	ac-011	p0110.43	Ἑτρεψας	ἔτρεψας	ocr	?	pass2: initial blotted ALT2 too
+021	21	ac-011	p0110.44	εάγματα	τάγματα	ocr	?	pass2: initial worn ALT2 too
 021	22	ac-011	p0110.49	Ὀφθοδοξίας	Ὀρθοδοξίας	ocr	R	own crop
 021	23	ac-011	p0110.49	ὁδηγέ̀	ὁδηγὲ	ocr	R	own crop
-021	24	ac-011	p0110.51	Θεόπνευστον	θεόπνευστον	ocr	?	blotted scan
-021	3	ac-010	p0108.43	ἁποστασίαν	ἀποστασίαν	ocr	?	breathing 1bit
+021	24	ac-011	p0110.51	Θεόπνευστον	θεόπνευστον	ocr	R	pass2: ALT2 lowercase θ
+021	3	ac-010	p0108.43	ἁποστασίαν	ἀποστασίαν	ocr	?	pass2: breathing 1bit ALT2 too
 021	4	ac-010	p0108.47	κἀνιεῖθεν	κἀκεῖθεν	ocr	R	own crop
-021	5	ac-010	p0108.49	οκείαις	οἰκείαις	ocr	?	gap where ι should be uninked sort
-021	6	ac-011	p0109.05	ἕν τινι	ἔν τινι	ocr	?	breathing 1bit
-021	7	ac-011	p0109.22	Σινᾶ̀	Σινᾷ	ocr	?	blotted scan
+021	5	ac-010	p0108.49	οκείαις	οἰκείαις	ocr	M	pass2: ι blank in OURS and ALT2 breathing dot only_coord_RULED_M_letter_uninked_in_both_copies
+021	6	ac-011	p0109.05	ἕν τινι	ἔν τινι	ocr	?	pass2: breathing 1bit ALT2 too
+021	7	ac-011	p0109.22	Σινᾶ̀	Σινᾷ	ocr	?	pass2: blotted ALT2 too
 021	8	ac-011	p0109.30	ἀσκήσεως σου	ἀσκήσεώς σου	ocr	R	own crop
 021	9	ac-011	p0109.37	αἰῶνας	αἰῶνας.	ocr	R	own crop
 022	1	ac-011	p0111.03	Κανὸν	Κανὼν	ocr	R	own crop
@@ -509,27 +509,27 @@ sheet	slot	chunk	tag	printed	reading	kind	verdict	comment
 022	12	ac-011	p0111.51	παρατάξατο	παρετάξατο	ocr	R	own crop
 022	13	ac-011	p0112.01	Λόξα. Ἔχος	Δόξα. Ἦχος	ocr	R	letters Δ and Η clear mark blotted
 022	14	ac-011	p0112.03	κατορθώματὰ	κατορθώματα	ocr	R	own crop
-022	15	ac-011	p0112.07	πἄσης	πάσης	ocr	?	blotted scan
-022	16	ac-011	p0112.15	δε	δὲ	ocr	?	blotted scan
+022	15	ac-011	p0112.07	πἄσης	πάσης	ocr	R	pass2: ALT2 πάσης clean
+022	16	ac-011	p0112.15	δε	δὲ	ocr	R	pass2: ALT2 mark joined to ε
 022	17	ac-011	p0112.19	Ἐ̔κ-	Ἐκ-	ocr	R	own crop
-022	18	ac-011	p0112.25	οῦζε	σῶζε	ocr	?	blotted scan ῶζε clear
+022	18	ac-011	p0112.25	οῦζε	σῶζε	ocr	R	pass2: ALT2 σ clean
 022	19	ac-011	p0112.25	ὑμνοῦτάς	ὑμνοῦντάς	ocr	M	own crop no nu on plate
 022	2	ac-011	p0111.05	Ὀͅδὴ	ᾨδὴ	ocr	R	own crop
-022	20	ac-011	p0112.30	μμητὴς	μιμητὴς	ocr	?	blotted scan
+022	20	ac-011	p0112.30	μμητὴς	μιμητὴς	ocr	R	pass2: ALT2 ι clean
 022	21	ac-011	p0112.31	Γανίᾳ	Μανίᾳ	ocr	R	acrostic Μ own crop
-022	22	ac-011	p0112.35	μευ	μου	ocr	?	blotted scan
+022	22	ac-011	p0112.35	μευ	μου	ocr	R	pass2: ALT2 ο clean
 022	23	ac-011	p0112.43	δ̔́ηραίνεταιαἱρέσεως	Ξηραίνεται αἱρέσεως	ocr	R	acrostic Ξ own crop
-022	24	ac-011	p0112.45	τῆς σου	της σου	ocr	?	blotted scan
-022	3	ac-011	p0111.05	Ἤχος	Ἦχος	ocr	?	mark over capital blotted
+022	24	ac-011	p0112.45	τῆς σου	της σου	ocr	R	pass2: ALT2 της no circumflex clean
+022	3	ac-011	p0111.05	Ἤχος	Ἦχος	ocr	?	pass2: mark over capital blob ALT2 too
 022	4	ac-011	p0111.05	Αισωμεν	ᾌσωμεν	ocr	R	own crop iota adscript plate=Ἄισωμεν
 022	5	ac-011	p0111.17	σεσάρκωμένον	σεσαρκωμένον	ocr	R	own crop
-022	6	ac-011	p0111.17	ἀἴδιον	ἀΐδιον	ocr	?	diaeresis 1bit
+022	6	ac-011	p0111.17	ἀἴδιον	ἀΐδιον	ocr	?	pass2: diaeresis blob ALT2 too
 022	7	ac-011	p0111.18	ὑπὲο	ὑπὲρ	ocr	M	own crop clean omicron no rho tail plate=ὑπὲο
 022	8	ac-011	p0111.24	ἀνεδοίχθης	ἀνεδείχθης	ocr	R	own crop
-022	9	ac-011	p0111.28	Ἕβλυσεν	Ἔβλυσεν	ocr	?	breathing 1bit
+022	9	ac-011	p0111.28	Ἕβλυσεν	Ἔβλυσεν	ocr	?	pass2: breathing 1bit ALT2 too
 023	1	ac-011	p0112.45	σου	σου.	ocr	R	own crop
 023	10	ac-011	p0113.37	δεδογμένος	δεδεγμένος	doubt	M	own crop plate clear δεδογμένος
-023	11	ac-011	p0113.41	Ἀδαμ	Ἀδὰμ	ocr	?	blotted scan
+023	11	ac-011	p0113.41	Ἀδαμ	Ἀδὰμ	ocr	R	pass2: ALT2 grave clear
 023	12	ac-011	p0113.45	Ὀδὴ	ᾨδὴ	ocr	R	own crop
 023	13	ac-011	p0113.46	ἐ͂ν	ἐν	ocr	R	own crop
 023	14	ac-011	p0113.55	ὁσίῳ. παμμάκαρ	ὁσίῳ, παμμάκαρ	ocr	P	own crop period on plate
@@ -537,8 +537,8 @@ sheet	slot	chunk	tag	printed	reading	kind	verdict	comment
 023	16	ac-011	p0114.05	Ἵστασο	Ἵστασο	doubt	R	acrostic I own crop
 023	17	ac-011	p0114.08	μενος	μενος.	ocr	R	own crop
 023	18	ac-011	p0114.12	ἢ ἀντίληψις	ἡ ἀντίληψις	ocr	R	own crop
-023	19	ac-011	p0114.18	ἡρεύνηται	ἠρεύνηται	ocr	?	breathing 1bit
-023	2	ac-011	p0112.48	ὁτίου	ὁσίου	ocr	?	blotted scan
+023	19	ac-011	p0114.18	ἡρεύνηται	ἠρεύνηται	ocr	?	pass2: breathing 1bit ALT2 too
+023	2	ac-011	p0112.48	ὁτίου	ὁσίου	ocr	R	pass2: ALT2 σ clean
 023	20	ac-011	p0114.26	ἐξαμείβοντος	ἐξαμείβοντος	doubt	R	own crop
 023	21	ac-011	p0114.27	Μαξίμου	Μαξίμου	doubt	R	own crop
 023	3	ac-011	p0112.52	ρυσαι	ῥῦσαι	ocr	R	own crop circumflex visible breathing blotted
