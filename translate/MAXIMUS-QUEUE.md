@@ -16,7 +16,7 @@ Each row still needs its own "which model, and go?".
 | R2 | Computus ecclesiasticus (CPG 7706) | 19.1217–1280 (alt scan pp. 616–647; the grayscale scan lacks 3 pages; SCOPED 2026-12-06, blocked on figures: `maximus-computus/RUN.md`) | 12,637 (measured) | vol. II | ≈ 4.3M chain + tables/port ≈ 5.1–5.6M |
 | R3 | #16 Quaestiones ad Thalassium (+ scholia) | 90.244–785 | 99,443 | vol. III | ≈ 33–40M |
 | R4 | #17 Ambigua ad Thomam + ad Iohannem | 91.1031–1417 | 72,766 | vol. IV | ≈ 24–29M (run Eriugena's *Versio Ambiguorum*, `ERIUGENA-QUEUE.md` E6, beside it) |
-| R5 | Additamenta (Epifanovich 1917, CPG 7707) | not on disk | ≈ 8,000? | vol. IV | ≈ 3M; fetch first, item-by-item authenticity |
+| R5 | Additamenta (Epifanovich 1917, CPG 7707) — **NOT IN MIGNE → print-only, deferred to vol. IV (2026-12-07); scope proposal in `MAXIMUS-CANON.md` §3a** | not on disk | ≈ 8,000? | vol. IV | ≈ 1.5M (6 items + Add. 21 surplus) |
 | R6 | #15 Acta (Relatio motionis, Disputatio Bizyae, Ep. Anastasii, Hypomnesticon) + Ep. ad Anastasium (CPG 7701) | 90.109–222 | ≈ 21,000 | vol. IV appendix | ≈ 7–8M |
 | R7 | #14 Vita (BHG 1234) | 90.67–110 | 7,914 | vol. IV appendix | ≈ 2.6–3.2M |
 | R8 | Small letters: Ep. 2 ad Thomam (CPG 7700), Ep. ad Thalassium (Latin, PL 129, 7702), end of Ep. 8 (7703) | Canart / PL 129 / Devreesse | ≈ 4,000 | vol. I reprint | ≈ 1.5M; sources not on disk |

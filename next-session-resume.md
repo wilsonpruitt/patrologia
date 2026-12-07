@@ -1,5 +1,9 @@
 ⏸ **UI change ready, deploy held** (Wilson 2026-12-06): uneven column split (PL 1:1.35, PG 1:1.2; source .93/.9rem) + Computus table overrun fix, committed locally (d0683d22, 103a17bd); ships with the next work's deploy (R3 Ad Thalassium), which still needs its own OK.
 
+## ▶ 2026-12-07 — MAXIMUS R6 *Acta* OPENED (Wilson: "Opus go for r6", ≈7–8M). Score `translate/maximus-acta/RUN.md`.
+- R5 *Additamenta* is NOT in Migne → print-only, deferred to vol. IV (`MAXIMUS-CANON.md` §3a: J–B/Roosen verdicts per item).
+- PG 90 OCR already done (whole-volume run). Sonnet setup agent launched (structure, Greek vs Latin-only pieces, chunks, briefs).
+
 # Next session — resume note
 
 ## ▶ 2026-12-06 — MAXIMUS R1 + R2 LIVE on migne.app (deploy dpl_GkksPgkuS5u2s7NQU6sEszj91Mth), englishState ours, pushed a4c994c2
