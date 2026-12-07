@@ -67,3 +67,7 @@ Badge: weak «New» (`data/pg-toc/english-prior.tsv` row 941: Neil & Allen, *Lif
   the Greek is Migne's and no note is owed); (5) Byzantium: P note at first use (fixer); (6) «[president]» stays; (7) dates: fixer checks against the *Acta* notes.
 ## Step 3 — image check: `kt-sheet` → 289 rows, 13 sheets (265 word, 24 line). Brief `IMAGE-CHECK-BRIEF.md` (p37/p39 on the second copy, page = ours + 2).
 Readers (Opus): A sheets 1–7, B sheets 8–13 LAUNCHED.
+- ✅ Image check A (sheets 1–7, 168 slots): **R 156 · P 5 · M 1 · ? 6.** p37/p39 read on ALT2 (calibrated off its neighbours: pdf 40 = 69/70, 41 = 71/72). Every negative R
+  (p0042.42 **μήθ᾿ printed**). **p0042.09–10: Migne prints NO brackets** («ᾜδει γὰρ … Ὡς δ᾿ Ἡράκλειος» is plain text) → coordinator: row .09 = R with plate «ᾜδει» (no «]»); the English
+  drops its [ ] and the supplement T note. p0044.30 bracket printed whole. P: διέστρεψε, πράξοιεν, σαφῆ·, συγχυσιν, ταυτῷ. M: p0045.48 «τοῦσο» (τοῦτο). ?: 5 breathings/accent;
+  **p0044.23 plate prints Πύῤῥον (acc.)**, the reading's nominative is wrong → pass 2 / fixer.
