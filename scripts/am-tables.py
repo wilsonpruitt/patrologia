@@ -37,7 +37,7 @@ for r in rows:
 print('OCR rows', len(rows))
 
 # ---- hand lists (plate / structure): drops for lines the OCR tables did not name ----
-EXTRA_DROPS = {}
+EXTRA_DROPS = {}; SUPERSEDED_BASE = set()     # SUPERSEDED_BASE: (page, line, from, to) base rows a LATER base row on the same text subsumes (am-manual.py; reported)
 exec(open('scripts/am-manual.py').read())
 
 # ---- DROPS ----
@@ -139,6 +139,9 @@ STRIP_ONLY = {k: v for k, v in allstrips.items() if k not in bandlines}
 CALL = re.compile(r'\s*\([^()\s]{1,3}\)|\s*[⁰¹²³⁴⁵⁶⁷⁸⁹]+')
 base_rows = list(csv.DictReader(open(f'{T}/verify/GREEK-PATCHES.base.tsv'), delimiter='\t'))
 pat = [dict(page=p['page'], line=p['line'], **{'from': p['from']}, to=p['to'], source=p['source']) for p in base_rows]
+_sup = [q for q in pat if (int(q['page'][2:]), int(q['line']), q['from'], q['to']) in SUPERSEDED_BASE]
+for q in _sup: print('  BASE ROW SUPERSEDED (dropped, a later base row subsumes it):', q['page'], q['line'], repr(q['from']), '->', repr(q['to']))
+pat = [q for q in pat if q not in _sup]
 nbase = len(pat)
 bd = {(b['page'], int(b['line'])): b for b in bands}
 UNSTRIP = set()     # lines whose glued band letter is NOT stripped before the patches, because a base row's `from` carries it (the row removes it itself)
@@ -295,7 +298,7 @@ for r in rows:
     t = cur(r['page'], r['line'])
     a2 = nfc(CALL.sub('', a))
     if nfc(a) not in nfc(t) and a2 not in nfc(t):
-        if nfc(b_) in nfc(t) or nfc(CALL.sub('', b_)) in nfc(t): continue
+        if nfc(b_) in nfc(t) or nfc(CALL.sub('', b_)) in nfc(t): skipped.append((r, 'ALREADY WRITTEN by an earlier (base) row: ' + t[:50])); continue
         a3 = re.sub(r'^[ΑΒΓΔΣΟ](?=[α-ωἀ-ῼ])', '', a2)
         if a3 != a2 and a3 in nfc(t):        # a band letter glued to the form's opening was already stripped upstream
             q = dict(page=f'p-{r["page"]:04d}', line=str(r['line']), **{'from': a3, 'to': CALL.sub('', b_)}, source=f'OCR-TABLE {r["chunk"]} kind={r["kind"]} (translator reading, not plate-checked): {r["why"][:70]}')

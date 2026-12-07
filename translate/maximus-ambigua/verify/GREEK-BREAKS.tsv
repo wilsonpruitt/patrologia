@@ -5,7 +5,7 @@ p-0564	8	letter-body
 p-0565	40	amb1		
 p-0566	6	lemma-end1		
 p-0566	44	amb2		
-p-0567	3	lemma-end2		
+p-0567	4	lemma-end2		
 p-0567	47	amb3		
 p-0574	1	chunk		
 p-0574	12	hand-lemma-end3		
@@ -19,7 +19,7 @@ p-0585	2	hand
 p-0585	3	letter-address		
 p-0585	5	letter-body		
 p-0587	19	amb6		
-p-0587	24	hand-lemma-end6		
+p-0587	24	lemma-end6		
 p-0588	1	chunk		
 p-0588	48	amb7		
 p-0589	4	lemma-end7		
@@ -54,8 +54,6 @@ p-0625	37	sub
 p-0625	38	sub-end		
 p-0628	18	sub		
 p-0628	19	sub-end		
-p-0628	48	sub		
-p-0628	49	sub-end		
 p-0629	1	chunk		
 p-0629	30	sub		
 p-0629	31	sub-end		

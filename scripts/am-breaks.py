@@ -20,7 +20,7 @@ _hb[(564, 8)] = 'letter-body'
 _hb[(585, 2)] = 'hand'                # «ἘΚ ΤΟΥ ΑΥΤΟΥ.» (garbled «εΚτΟΥ ΑΥΤοΥ.»): the Letter to John
 _hb[(585, 3)] = 'letter-address'      # «Πρὸς Ἰωάννην ἀρχιεπίσκοπον Κυζίκου …»
 _hb[(585, 5)] = 'letter-body'
-HEADRE = re.compile(r'^[ἘΕἜἲἒἸἺΊ]\S{0,2}\s*τοῦ\b|^Τοῦ αὐτοῦ\b|^Τοῦ ἁγίου Γρηγορίου|^Εἰς τὴν πρὸς Γάι')
+HEADRE = re.compile(r'^[ἘΕἜἲἒἸἺΊ]\S{0,2}\s*τοῦ\b|^Τοῦ αὐτοῦ\b|^Τοῦ ἁγίου Γρηγορίου|^Εἰς τὴν πρὸς Γ\S{1,4}ον')
 HAND_HEADS = {(672, 35): 18, (689, 29): 26, (751, 28): 55, (756, 26): 63}      # no «Ἐκ τοῦ» line the pattern reads: p672.35 garbled; Amb 26 (no heading printed: the new lemma); p751.28 «Ἲκ τοῦ»; Amb 63 (heading «Εἰς τὸν παρόντα λόγον τινὲς ἀποροῦσι …»)
 AMBSPAN = set(); AMB_ROWS = []; AMB_MISMATCH = []
 for c_, fp_, fl_, lp_, ll_ in chunks:

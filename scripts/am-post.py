@@ -15,4 +15,6 @@ POST += [
  (744, 2, 'μηδενὶ λόγῳ', 'μηδενὶ λώγῳ', 'HAND (builder): p744.02 «λώγῳ» is Migne\'s misprint (M, read by image reader M; on the cruces page, not applied): the table row had also corrected ω/ο; the printed form is restored'),
  (742, 17, 'evve s e vιθα qua i̔viθr Blτ aθη', '', 'HAND (builder): Latin-column leak in front of the restored words (IMAGE-CHECK p0742.17 verdict R, no Greek lost)'),
  (669, 47, ' ΟΙsἰ  εb ci', '', 'HAND (builder): leaked marks at the line end (OCR table am-024 p0669.47 stray, high)'),
+ (742, 13, 'τό· τό· Οὐδὲν', 'τό· Οὐδὲν', 'HAND (builder, built-Greek screen): OCR doubling of «τό·»; IMAGE-CHECK p0742.13 reading BIM plate=«τό· Οὐδὲν ἔκρινα εἰδέναι ἐν ὑμῖν» (one τό)'),
+ (742, 14, 'ἐσταυρωμένον· ἐσταυρωμένον.', 'ἐσταυρωμένον.', 'HAND (builder, built-Greek screen): OCR doubling; IMAGE-CHECK p0742.14 comment plate=«ἐσταυρωμένον. Ὥσπερ» (one word, full stop)'),
 ]
