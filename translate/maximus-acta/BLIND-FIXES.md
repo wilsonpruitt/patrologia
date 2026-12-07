@@ -39,3 +39,19 @@ Apply to the cards `translate/maximus-acta/ac-0NN.en.md` (the site chunk ↔ car
       else leave the printed form. Known: **p-0095.1 «Ασαιτὸν» → «σαι τὸ»** (the τὸν→τὸ change is unchecked: plate-read p95 line 1; if τὸν, keep τὸν and the English follows the
       sense as now); **p-0107.1 «θεορῆμον» → «θεορρῆμον»** (one ρ may be the print: plate-read; if one ρ, keep it, no note).
     - List every OCR-TABLE patch of the third kind you find beyond these two, with your plate verdict.
+
+## R4 (0016–0020)
+12. **F1 ACCEPTED (ac-018, col. 197).** *Martini summi et vere universalis papæ*: render *summi*: «… the supreme and truly universal pope».
+13. **F2 ACCEPTED (ac-010, col. 204).** «καὶ ἔτι θαυματωθήσεται»: the subject is the book (Latin *admirationi habebit*): «and which will yet be made a wonder» (fit to the sentence).
+14. F3 (Euprepes, col. 196): logged and deliberate; no change.
+
+## BUILD BUG 3 — the Latin source differs from the plate where the English is right (R4, plate p101)
+15. `src/greek/maximus-confessor-acta/0016.md`: col. 195 lost *Lazicæ* («patricius Lazicæ» printed); col. 196 has *Plurimi* where Migne prints *Plutimi* (L2 verdict: printed as such).
+    Find why (an unchecked OCR-table row applied as text? a restored edge line dropped?) and **audit every Latin-only chunk**: every row of `verify/LATIN-APPLIED.tsv` whose source is
+    `table` (not an image-check verdict) that changes a LETTER of a word must match a plate verdict or be reverted to the printed form; a word an edge row restored must be in the text
+    once. List what you changed.
+
+## Then
+16. Rebuild (the *Acta* chain as in BUILD.md), confirm: «…» count 0 in the built Greek; the p98 foot lines once; `[0190]` at «los atque doctores»; *Lazicæ*, *Plutimi* in the Latin;
+    every accepted finding in the built English. `node scripts/polarity-record.mjs maximus-confessor-acta` (sites: R3 F1 §XXVII «solum … non»), then `node scripts/preflight.mjs` → 12/12.
+    Report: each item done, the audit lists, preflight. Do NOT deploy, push or commit.

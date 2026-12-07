@@ -353,3 +353,6 @@ Scaffolds `ac-013/014/015/017/018.md` + `.lines.tsv` patched IN PLACE (backups o
   clean (plate p69), English dropped it**; F4 the motion is what is altered). **Build bug 2 (coordinator): the builder applied the translators' unchecked OCR-table rows as
   patches; two readings were «…» shorthand applied literally (p0069.1, p0072.55 — the built Greek lost «ἐπαχθῆναι, τὸν ὑπερήφανον»).** 145 word-level OCR-table patches
   screened: the rest are spaces / band letters / labels / numerals / rebuilt headings; p0095.1 τὸν→τὸ and p0107.1 θεορῆμον→θεορρῆμον need the plate. → BLIND-FIXES 11.
+- ✅ Blind R4 (0016–0020): 0 polarity; F1 *summi* dropped (accepted); F2 θαυματωθήσεται subject = the book (accepted); F3 Euprepes logged. **Build bug 3: Latin 0016 lost
+  *Lazicæ* (col. 195) and has *Plurimi* for the printed *Plutimi* (col. 196)** → audit of unchecked Latin table rows.
+- **Blind read total: 1 polarity-class finding (R3 F1, «solum … non» = «all but») in 20 chunks; 10 other findings accepted; 3 build bugs.** Blind fixes + rebuild (Sonnet) LAUNCHED.
