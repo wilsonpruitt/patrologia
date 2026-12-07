@@ -18,7 +18,7 @@ const read = f => fs.readFileSync(path.join(ROOT, f), 'utf8');
 
 // Recently Englished is editorial: newest first. Prepend when a work ships.
 const RECENT = [
-  // — 2026-12-07 session (DRAFT line, Wilson to read before any deploy; LOCAL BUILD): the Acts of Maximus the Confessor: the record of his trial at Constantinople, the dispute at Bizya with Theodosius of Caesarea, the letters and tracts of his disciple Anastasius (Latin only in Migne, facing the English), the invective against the Constantinopolitans and two offices of the saint; the Greek and the Latin are our own OCR, every doubtful reading checked against the page image.
+  // — 2026-12-07 session (Wilson approved 2026-12-07): the Acts of Maximus the Confessor: the record of his trial at Constantinople, the dispute at Bizya with Theodosius of Caesarea, the letters and tracts of his disciple Anastasius (Latin only in Migne, facing the English), the invective against the Constantinopolitans and two offices of the saint; the Greek and the Latin are our own OCR, every doubtful reading checked against the page image.
   'pg/90/acta',
   // — 2026-12-07 session (Wilson approved 2026-12-07): Maximus the Confessor's Ambigua, his answers on hard passages of Gregory of Nazianzus and Dionysius: five to Thomas and sixty-six to John of Cyzicus, with the long Ambiguum 10, a treatise of its own.
   'pg/91/ambigua',
