@@ -71,3 +71,7 @@ Readers (Opus): A sheets 1–7, B sheets 8–13 LAUNCHED.
   (p0042.42 **μήθ᾿ printed**). **p0042.09–10: Migne prints NO brackets** («ᾜδει γὰρ … Ὡς δ᾿ Ἡράκλειος» is plain text) → coordinator: row .09 = R with plate «ᾜδει» (no «]»); the English
   drops its [ ] and the supplement T note. p0044.30 bracket printed whole. P: διέστρεψε, πράξοιεν, σαφῆ·, συγχυσιν, ταυτῷ. M: p0045.48 «τοῦσο» (τοῦτο). ?: 5 breathings/accent;
   **p0044.23 plate prints Πύῤῥον (acc.)**, the reading's nominative is wrong → pass 2 / fixer.
+- ✅ Image check B (sheets 8–13, 121 slots): R 85 · P 4 · M 11 · ? 21. Merged `IMAGE-CHECK.tsv`: **R 241 · P 9 · M 12 · ? 27.** All negatives R. Sense rows: p0051.38 the Greek names
+  no place (Mesembria is the Latin's); p0052.15 ἐν printed; p0052.33 μίαν NOT printed; p0051.14 ἔχων printed = M (ἔχον); p0057.33 ἐγκαθειρμένῳ = M. Brackets printed: p0046.35,
+  p0054.24, p0050.24 (with a mark inside → pass 2).
+## Pass 2: 27 `?` rows → 2 sheets (`sheets2/`). Brief `PASS2-BRIEF.md` (+ 3 extra reads). Reader (Opus) LAUNCHED.
