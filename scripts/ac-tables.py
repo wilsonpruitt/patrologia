@@ -159,7 +159,7 @@ for p_, i_, a_, b_, why_ in MANUAL:
     elif b_ and b_ in t_: print('  MANUAL already applied', p_, i_, repr(a_))
     else: print('  MANUAL NOT APPLICABLE', p_, i_, repr(a_), '|', repr(t_[:70]))
 nhand = len(pat); nclip = 0
-SKIP_ROWS = {(72, 36)}
+SKIP_ROWS = {(72, 36), (69, 1), (72, 55), (95, 1), (107, 1), (82, 4), (68, 40), (106, 37)}   # BLIND-FIXES 11 (2026-12-07): the rows whose reading holds the translator's «…» shorthand (p0069.1, p0072.55) or changes a real word's letters/accents without the plate (p0095.1, p0107.1, p0082.4, p0068.40, p0106.37): replaced by the plate-read hand patches in ac-manual.py (or left as printed)
 CLIPPAGES = ()   # set below from IMAGE-CHECK.tsv (every page with a ?:blotted_scan / ?:clipped_scan verdict)      # cols. 912, 941, 945, 949, 953, 956: INK BLOTS in our only scan hide line ends (912, 956) or line openings; the translators supplied the hidden letters (sense, LXX, facing Latin), NOT read at the plate
 colof = lambda p: 2 * p - 7 + (1 if p % 2 else 0)
 ICV = {}                    # image-check verdicts by (tag, printed): a row the plate settled (R applied by kt-apply, M Migne's print error, P printed kept) or a non-blot '?' is NOT a blotted fill
@@ -172,7 +172,7 @@ def blotfill(r):
     v = ICV.get((f'p{r["page"]:04d}.{r["line"]:02d}', nfc(r['printed']))) or ICV.get((f'p{r["page"]:04d}.{r["line"]:02d}–{r["last"]:02d}', nfc(r['printed'])))
     return v is None or (v[0] == '?' and ('blot' in v[1].lower() or 'clipped scan' in v[1].lower()))
 for r in rows:
-    if (r['page'], r['line']) in SKIP_ROWS or False: continue   # p0460.25–28: Migne's own bracket round a doubled stretch (plate seen): kept      # the two bracket rows of p0444.19 are the hand patches above
+    if (r['page'], r['line']) in SKIP_ROWS or (r['kind'] in ('stray', 'space', 'heading') and '…' in r['reading']): continue   # a «…» in a reading is the translator's shorthand, never text   # p0460.25–28: Migne's own bracket round a doubled stretch (plate seen): kept      # the two bracket rows of p0444.19 are the hand patches above
     CLIP = r['page'] in CLIPPAGES and r['kind'] in ('ocr', 'doubt') and '(kept)' not in r['reading'] and not r['reading'].startswith('[?]') and r['printed'] != r['reading'] and not r['reading'].startswith('(') and blotfill(r)
     if (r['kind'] not in ('stray', 'space', 'heading') and not CLIP) or (r['page'], r['line']) not in inrange or (r['page'], r['line']) in drops: continue
     a, b_ = r['printed'], r['reading']

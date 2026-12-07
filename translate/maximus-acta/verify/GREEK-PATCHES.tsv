@@ -16,6 +16,11 @@ p-0106	4	ἡ ἄ-	ἡ ἀ-	HAND (coordinator/plate or table, not a table row): i
 p-0106	5	vιος	ΐδιος	HAND (coordinator/plate or table, not a table row): image-check R / plate (kt-apply NOT FOUND, line-break word): ἀ-|ΐδιος
 p-0106	6	τῶν εὐπρ	τῶν εὐπρο-	HAND (coordinator/plate or table, not a table row): image-check R / plate (kt-apply NOT FOUND, line-break word): εὐπρο-|σδέκτων
 p-0106	7	δέκτων	σδέκτων	HAND (coordinator/plate or table, not a table row): image-check R / plate (kt-apply NOT FOUND, line-break word): εὐπρο-|σδέκτων
+p-0069	1	ΠΡΟΣ ΑΝΑΣΤΑΣΙΟΝ ΜΟΝΑΖΟΝΤΑ.	ΤΟΥ ΕΝ ΑΓΙΟΙΣ ΑΒΒΑ ΜΑΞΙΜΟΥ ΠΡΟΣ ΑΝΑΣΤΑΣΙΟΝ ΜΟΝΑΖΟΝΤΑ.	HAND (coordinator/plate or table, not a table row): plate p0069 read by blind reader R1 and the coordinator: the full-width head prints «ΤΟΥ ΕΝ ΑΓΙΟΙΣ ΑΒΒΑ ΜΑΞΙΜΟΥ / ΠΡΟΣ ΑΝΑΣΤΑΣΙΟΝ ΜΟΝΑΖΟΝΤΑ.» clean, two lines, nothing between (one title paragraph; the table row's «…» was shorthand for the line break)
+p-0072	55	ὑπερήφανον καὶ]	ὑπερήφανον καὶ	HAND (coordinator/plate or table, not a table row): line-end bracket artefact dropped; nothing else changed (the table row's «… καὶ» was shorthand)
+p-0095	1	Ασαιτὸν	σαι τὸν	HAND (coordinator/plate or table, not a table row): plate p0095 line 1 seen 2026-12-07: band letter Α stripped, space restored; the plate prints τὸν (a speck after ν), NOT τὸ: the table's τὸν→τὸ is not applied
+p-0107	1	Αθεορῆμον	θεορῆμον	HAND (coordinator/plate or table, not a table row): plate p0107 line 1 seen: band letter A stripped; the plate prints ONE ρ (θεορῆμον): the table's θεορρῆμον is not applied, no note
+p-0082	4	ἔστι]	ἔστι	HAND (coordinator/plate or table, not a table row): plate p0082 line 4 seen: «ἔστι» printed with the accent; only the line-end bracket is dropped (the table's ἐστι is not applied)
 p-0060	36	[, τὸν	, τὸν	HAND (coordinator/plate or table, not a table row): note call (a) «Anast. legit γενομένου», not a bracket (RUN.md; image check)
 p-0072	19	ὥρισεν ὁ	ὥρισεν [προώρισεν] ὁ	HAND (coordinator/plate or table, not a table row): Migne's bracket as printed (image check R: bracket opens and closes on this line)
 p-0070	1	AΝΑΣΤΑΣς.	πατράσιν ἡμῶν ἁγίοις γνώριμα καταστῆσαι ταῦτα, τῆς αὐτῆς χάριν αἰτίας.	HAND (coordinator/plate or table, not a table row): RESTORED-LINES: the two lines at the head of col. 133 read at the plate by the coordinator (Kraken's line 1 was the Latin heading leaked)
@@ -51,8 +56,6 @@ p-0067	4	iʹ.	ΙΓʹ.	OCR-TABLE ac-003 kind=heading (translator reading, not pla
 p-0067	20	ἀνεθεματίσθη;Ὑπὸ	ἀνεθεματίσθη; Ὑπὸ	OCR-TABLE ac-003 kind=space (translator reading, not plate-checked): 
 p-0067	43	ʹ.	ΙΔʹ.	OCR-TABLE ac-003 kind=heading (translator reading, not plate-checked): numeral lost
 p-0068	1	Πʹ.	ΙΕʹ.	OCR-TABLE ac-003 kind=heading (translator reading, not plate-checked): the fifteenth section
-p-0068	40	ὑπὲρ ἄνω	ὑπεράνω	OCR-TABLE ac-003 kind=space (translator reading, not plate-checked): 
-p-0069	1	ΠΡΟΣ ΑΝΑΣΤΑΣΙΟΝ ΜΟΝΑΖΟΝΤΑ.	ΤΟΥ ΕΝ ΑΓΙΟΙΣ ΑΒΒΑ ΜΑΞΙΜΟΥ … ΠΡΟΣ ΑΝΑΣΤΑΣΙΟΝ ΜΟΝΑΖΟΝΤΑ	OCR-TABLE ac-003 kind=heading (translator reading, not plate-checked): the title's opening line(s) lost
 p-0069	4	Πεντηκοστὴ (,	Πεντηκοστή,	OCR-TABLE ac-003 kind=stray (translator reading, not plate-checked): note call
 p-0071	6	ʹ.Τὰ	Αʹ. Τὰ	OCR-TABLE ac-004 kind=heading (translator reading, not plate-checked): section numeral lost; Latin I.
 p-0072	1	οἱΑ	οἱ	OCR-TABLE ac-004 kind=stray (translator reading, not plate-checked): band letter Α fused
@@ -66,7 +69,6 @@ p-0072	40	ΘΕ.	ΘΕΟΔ.	OCR-TABLE ac-004 kind=heading (translator reading, not
 p-0072	43	παρα-]	παρα-	OCR-TABLE ac-004 kind=stray (translator reading, not plate-checked): line-end bracket artefact
 p-0072	45	ΜΞ.	ΜΑΞ.	OCR-TABLE ac-004 kind=heading (translator reading, not plate-checked): label damaged
 p-0072	52	ἀκουσίως]	ἀκουσίως	OCR-TABLE ac-004 kind=stray (translator reading, not plate-checked): line-end bracket artefact
-p-0072	55	ἐπαχθῆναι, τὸν ὑπερήφανον καὶ]	… καὶ	OCR-TABLE ac-004 kind=stray (translator reading, not plate-checked): line-end bracket artefact
 p-0073	1	Αβολον	βολον	OCR-TABLE ac-004 kind=stray (translator reading, not plate-checked): band letter Α at line start (δί-βολον)
 p-0073	2	.Ε.	ΘΕΟΔ.	OCR-TABLE ac-004 kind=heading (translator reading, not plate-checked): label lost; Latin THEOD.
 p-0073	6	μελλοπατρίκιοι(	μελλοπατρίκιοι	OCR-TABLE ac-004 kind=stray (translator reading, not plate-checked): stray parenthesis (a note call?)
@@ -118,7 +120,6 @@ p-0081	30	Εἶταδὲ	Εἶτα δὲ	OCR-TABLE ac-006 kind=space (translator
 p-0081	52	τὸν»	τὸν	OCR-TABLE ac-006 kind=stray (translator reading, not plate-checked): stray guillemet
 p-0082	1	ἔχοντιΘέλησιν	ἔχοντι θέλησιν	OCR-TABLE ac-007 kind=space (translator reading, not plate-checked): also capital Θ
 p-0082	2	καὶφύσις	καὶ φύσις	OCR-TABLE ac-007 kind=space (translator reading, not plate-checked): 
-p-0082	4	ἔστι]	ἐστι	OCR-TABLE ac-007 kind=stray (translator reading, not plate-checked): line-end bracket
 p-0082	24	ἐστιγέγονε	ἐστι γέγονε	OCR-TABLE ac-007 kind=space (translator reading, not plate-checked): 
 p-0082	25	ὁαὐτὸς	ὁ αὐτὸς	OCR-TABLE ac-007 kind=space (translator reading, not plate-checked): 
 p-0082	32	ἕνωσιν]	ἕνωσιν	OCR-TABLE ac-007 kind=stray (translator reading, not plate-checked): line-end bracket
@@ -164,7 +165,6 @@ p-0093	39	καὶμείονα	καὶ μείονα	OCR-TABLE ac-009 kind=space (
 p-0093	41	ποιητόν»	ποιητόν	OCR-TABLE ac-009 kind=stray (translator reading, not plate-checked): stray guillemet
 p-0094	3	Πʹ.	ΙΗʹ.	OCR-TABLE ac-009 kind=heading (translator reading, not plate-checked): numeral 18 garbled; Latin XVIII
 p-0094	45	μὲν(	μὲν	OCR-TABLE ac-009 kind=stray (translator reading, not plate-checked): stray parenthesis
-p-0095	1	Ασαιτὸν	σαι τὸ	OCR-TABLE ac-009 kind=stray (translator reading, not plate-checked): band letter Α; space lost; τὸν read τὸ (τὸ … ἀνείκαστον)
 p-0095	16	Βτὴν	τὴν	OCR-TABLE ac-009 kind=stray (translator reading, not plate-checked): band letter
 p-0095	26	γνωσθήσεταικίνησις	γνωσθήσεται κίνησις	OCR-TABLE ac-009 kind=space (translator reading, not plate-checked): 
 p-0095	39	γενέσθαιταυτουργὸν	γενέσθαι ταυτουργὸν	OCR-TABLE ac-009 kind=space (translator reading, not plate-checked): 
@@ -189,10 +189,8 @@ p-0106	24	ᾠδ αʹ	ᾠδὴ αʹ	OCR-TABLE ac-010 kind=heading (translator rea
 p-0106	26	κτησάμενος]	κτησάμενος	OCR-TABLE ac-010 kind=stray (translator reading, not plate-checked): stray bracket
 p-0106	35	θοτ	Θεοτ.	OCR-TABLE ac-010 kind=heading (translator reading, not plate-checked): theotokion heading garbled
 p-0106	36	Θεοῦ]	Θεοῦ	OCR-TABLE ac-010 kind=stray (translator reading, not plate-checked): stray bracket
-p-0106	37	ἐπεσχάτων	ἐπ᾿ ἐσχάτων	OCR-TABLE ac-010 kind=space (translator reading, not plate-checked): 
 p-0106	39	γʹ̀	γʹ.	OCR-TABLE ac-010 kind=heading (translator reading, not plate-checked): stray grave
 p-0106	44	βοᾷν,]	βοᾷν,	OCR-TABLE ac-010 kind=stray (translator reading, not plate-checked): stray bracket
-p-0107	1	Αθεορῆμον	θεορρῆμον	OCR-TABLE ac-010 kind=stray (translator reading, not plate-checked): band letter A; one ρ (θεορρήμων)
 p-0107	7	Θεο	Θεοτ.	OCR-TABLE ac-010 kind=heading (translator reading, not plate-checked): theotokion heading
 p-0107	17	Ἰσαὰκ]	Ἰσαὰκ	OCR-TABLE ac-010 kind=stray (translator reading, not plate-checked): stray bracket
 p-0107	24	Θεοτ	Θεοτ.	OCR-TABLE ac-010 kind=heading (translator reading, not plate-checked): point lost

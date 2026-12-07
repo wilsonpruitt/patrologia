@@ -415,6 +415,9 @@ def run():
                 L['band'] = letter; rep['bands emitted'] += 1
             else:
                 doubts.append((cid, L['tag'], letter, f"y={L['y1']} expected band {max(0, min(3, round(pos)))}")); rep['bands doubt'] += 1
+        if ACTA:                                                   # a line that ends «word -» (space before the hyphen) is a split word like every other «word-»: kt-to-site's join() only closes up «word-», so a column anchor sitting after it was held back to the next hyphenated line (blind-fixes item 5: [0190] four lines late)
+            for L in kept:
+                if re.search(r'\w -$', L['text']): L['text'] = L['text'][:-2] + '-'; rep['line-end «word -» closed to «word-»'] += 1
         # write
         if not DRY:
             with open(f'{K}/latin-checked/{cid}.tsv', 'w') as o:

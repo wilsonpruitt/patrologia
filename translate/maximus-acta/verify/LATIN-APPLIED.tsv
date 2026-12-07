@@ -452,7 +452,7 @@ ac-014	p0091.R.00a	sanctissimz	sanctissimæ	applied	residue
 ac-014	p0091.R.00a	Ecclesiz	Ecclesiæ	applied	residue
 ac-014	p0091.R.00a	liareba	liarcha	applied	residue
 ac-014	p0092.R.01	misericordiz	misericordiæ	applied	residue
-ac-014	p0091.L.56	przbyteri	presbyteri	applied	residue
+ac-014	p0091.L.56	przbyteri	præbyteri	applied	residue
 ac-014	p0091.R.05	Ánasta-	Anasta-	applied	residue
 ac-015	p0093.L.01	dua$	duas	applied	R
 ac-015	p0093.R.05	eriim	enim	applied	R
@@ -468,10 +468,11 @@ ac-015	p0093.R.02	eliam	etiam	applied	R
 ac-015	p0093.R.02	nata-	natu-	applied	R
 ac-015	p0093.L.06	**	—	applied	table
 ac-015	p0093.R.05	operationem,sine	operationem sine	applied	table
-ac-015b	p0098.L.56	voluntatem et	voluntatem et operationem dogmatizant, eos qui sibi consone non confitentur anathematizantes, liquido, et absque ullo tegente velamine sanctos prophetas et aposto-	applied	hand
 ac-015b	p0098.R.34	enim.	enim	applied	hand
 ac-015b	p0098.R.35	secundum.	secundum	applied	hand
 ac-015b	p0098.R.36	sacras,	sacras	applied	hand
+ac-015b	p0097.L.10	ince ptam et. ceeptam	incœptam et cœptam	applied	hand
+ac-015b	p0097.R.21	nihilque at vitii	nihilque aut vitii	applied	hand
 ac-015b	p0097.L.04	catholic:	catholicæ	applied	R
 ac-015b	p0097.L.04	apostolice	apostolicæ	applied	R
 ac-015b	p0097.L.05	Ecclesi»	Ecclesiæ	applied	R
@@ -611,11 +612,11 @@ ac-015b	p0098.R.56	propa	propa-	applied	R
 ac-015b	p0097.L.01	Syllogismt	Syllogismi	applied	table
 ac-015b	p0097.L.01	ejasdemque	ejusdemque	applied	table
 ac-015b	p0097.L.03	-cum	cum	applied	table
-ac-015b	p0097.L.10	ince ptam et. ceeptam	inceptam et cœptam	applied	table
+ac-015b	p0097.L.10	ince ptam et. ceeptam	inceptam et cœptam	covered	table
 ac-015b	p0097.L.28	[Ixxvii]	[lxxvij]	applied	table
 ac-015b	p0097.R.05	&quot;.	—	applied	table
 ac-015b	p0097.R.10	—	—	applied	table
-ac-015b	p0097.R.21	at	—	applied	table
+ac-015b	p0097.R.21	at	—	covered	table
 ac-015b	p0098.R.15	[Ixxviij]	[lxxviij]	applied	table
 ac-015b	p0098.R.22	!	—	applied	table
 ac-015b	p0098.R.43	ὁ	—	applied	table
@@ -636,7 +637,7 @@ ac-015b	p0098.R.58	quz	quæ	applied	residue
 ac-015b	p0098.R.58	Ecclesize	Ecclesiæ	applied	residue
 ac-015b	p0097.R.18	nòva	nova	applied	residue
 ac-015b	p0098.R.51	ncrandam	nerandam	applied	residue
-ac-015b	p0098.R.57	Jantur.	gantur.	applied	residue
+ac-015b	p0098.R.57	Jantur.	lantur.	applied	residue
 ac-015b	p0098.R.57	veluntati-	voluntati-	applied	residue
 ac-016	p0100.R.08	| fiteri	fiteri	applied	hand
 ac-016	p0100.R.18	[|Ixx] 		applied	hand
@@ -771,6 +772,7 @@ ac-016	p0099.R.21	mahebit	mahebit	already	override-M
 ac-016	p0099.R.29	immulant … et.	immulant … et.	already	override-M
 ac-016	p0099.L.54	 •		applied	residue
 ac-016	p0099.L.18	ralio	ratio	applied	residue
+ac-017	p0101.L.02	[τίου	Lazicæ	applied	hand
 ac-017	p0100.L.05	[w9284: quod]	quod	applied	R
 ac-017	p0100.L.16	rma	rius	applied	R
 ac-017	p0100.L.17	acripta	scripta	applied	R
@@ -869,7 +871,7 @@ ac-017	p0101.R.51	aquz	aquæ	applied	R
 ac-017	p0100.L.01–10	SCHOLIUM sive UYPOMNESTICUM … rmus, quee … con[essorum … quod Patribus / »cilicet … ραρ … omxzi, que … precellit hieratice … presens. … (acit, nec quecunque … ulia	(plate read: «SCHOLIUM, sive HYPOMNESTICUM … declaramus, quæ … confessorum … (Maximi scilicet et Anastasii discipuli ejus) … papæ … omni, quæ … præcellit hieraticæ … præsens … facit, nec quæcunque … alia»)	covered	table
 ac-017	p0100.L.13	*!	—	applied	table
 ac-017	p0100.L.24	Deo sopho	Deosopho	applied	table
-ac-017	p0101.L.02	[τίου	—	applied	table
+ac-017	p0101.L.02	[τίου	—	covered	table
 ac-017	p0101.L.04	Deiin	Dei in	applied	table
 ac-017	p0101.L.22	Hi.	II.	applied	table
 ac-017	p0101.L.28	[Ixxxj]	[lxxxj]	applied	table
@@ -886,8 +888,6 @@ ac-017	p0101.L.50–51	Octiim- / brii	Octiim- / brii	already	override-M
 ac-017	p0101.R.27	eaiden et-solam	eamdem et·solam	applied	override-M
 ac-017	p0101.R.35	ot	ot	already	override-M
 ac-017	p0101.R.01	Mezembriz	Mezembriæ	applied	residue
-ac-017	p0101.R.14	Plutimi	Plurimi	applied	residue
-ac-017	p0101.R.24	eleemosymis	eleemosynis	applied	residue
 ac-017	p0100.L.11	1. Oportet	I. Oportet	applied	residue
 ac-018	p0102.L.35	miscri-	miseri-	applied	hand
 ac-018	p0102.L.39	ler etiam	ter etiam	applied	hand
@@ -896,6 +896,7 @@ ac-018	p0103.R.20	doxz	doxæ	applied	hand
 ac-018	p0102.L.02	ralionem	rationem	applied	hand
 ac-018	p0103.L.57	sepius	sæpius	applied	hand
 ac-018	p0103.R.01	benediclione	benedictione	applied	hand
+ac-018	p0103.L.11	predixissetex	prædixisset ex	applied	hand
 ac-018	p0102.L.01	—	multa sanctorum opuscula dignatus est nobis exhi-bere qui	covered	R
 ac-018	p0102.L.09	bomines	homines	applied	R
 ac-018	p0102.L.12	cam	cum	applied	R
@@ -1052,7 +1053,7 @@ ac-018	p0102.R.34	&quot;*	—	applied	table
 ac-018	p0102.R.37	commartyreorum	commartyr eorum	applied	table
 ac-018	p0102.R.39	&quot; … ',	—	applied	table
 ac-018	p0102.R.55	[Ixxxiij]	[lxxxiij]	applied	table
-ac-018	p0103.L.11	predixissetex	praedixisset ex	applied	table
+ac-018	p0103.L.11	predixissetex	praedixisset ex	covered	table
 ac-018	p0103.L.18	Vil.	VII.	applied	table
 ac-018	p0103.L.29	sacro sanctis	sacrosanctis	applied	table
 ac-018	p0103.L.47	alioex	alio ex	applied	table
