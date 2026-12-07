@@ -230,3 +230,11 @@ Scaffolds `ac-013/014/015/017/018.md` + `.lines.tsv` patched IN PLACE (backups o
   Foot notes p83 (a) «οἰκτρόν, ἐν ἄλλῳ.», (b) «Vitae auct. τριβώνιον, pallium.». New damage: **p88 left margin blotted** (lines 13, 27,
   29, 47); p85 lines 37–48 heavy ink.
 - Reader C (017–023) LAUNCHED.
+- ✅ Sweep DONE (Sonnet, 4e9565d8): Ps locators LXX (Heb.) throughout; *homoousion*; προσκυνέω «make obeisance» incl. divine objects
+  (ac-001 §4, ac-002 §6, ac-004 §8 — ⬜ Wilson may prefer «worship» for God: easy revert); «supra-essential» ×6; ὅσιος venerable (ac-011);
+  duplicate P/S notes → cross-refs; Bizya/Lazica/Schemaris/Euprepius one form + T; ac-017 sections «I. II. III.» (Migne's roman, ac-018
+  continues IV–VIII); restored lines' notes say «read at the plate». Seams all clean. Left: ὁμοούσιος adjective «consubstantial»;
+  Menas/Mennas as printed; ac-005 n15 dangling «; cf.» and ac-009 n4 double «S.» → fixer. [?] list in the agent report (ac-001 1,
+  ac-012 1, ac-013 3, ac-014 6, ac-015 1, ac-016 3, ac-017 5, ac-018 2).
+- Latin sheets: ac-016 built after a guard in kt-sheet-latin (printed cell beginning «/»): **965 Latin rows, 52 sheets** in all.
+  L1 (ac-012–014) and L2 (ac-015–017) running; L3 (ac-018–019) next.
