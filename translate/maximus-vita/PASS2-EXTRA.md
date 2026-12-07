@@ -1,0 +1,7 @@
+# Pass-2 extra reads — Maximus *Vita* (reader: Opus, 2026-12-07)
+
+ALT2 = `raw/pg-alt/wilson-dl/090--content.pdf`, native 600 ppi JBIG2 images extracted with `pdfimages`, page = ours + 2. Corner numbers read before use: pdf 44 = cols 77/78 (ours p42), pdf 52 = 93/94 (ours p50), pdf 59 = 107/108 (ours p57).
+
+1. **p0057.27 ἀπαγομένους**: ALT2 prints «ἀπαγομένους·». The second α carries no accent, and the area is clean: only the breathing on the first α and the acute on ε. OURS prints «ἀπάγομένους» with a clear acute on the second α. The two clean copies disagree, so this is a **press variant**, not M. ALT2 has the correct form.
+2. **p0050.24 «πίλοις [? πτίλοις]»**: both copies have the same mark right after «[»: one tall, slanted stroke whose top hooks to the right, as tall as the bracket. Its shape is like an italic f or a long s. **No crossbar is visible and no point follows it** on either copy; the next thing is a space and then «πτίλοις]». It is not a Greek letter. A bare «f» (*forte*) without its point is the likeliest reading, but I did not see «f.», because no point is printed. Both copies are identical, so this is the sort as cast and not wear.
+3. **p0042.09**: confirmed on ALT2. Line 09 opens «ᾜδει γὰρ ὁ δύστροπος, …» with nothing before ᾜ. Line 10 ends «Ὡς δ᾿ Ἡράκλειος» with nothing after it. **There is no bracket anywhere on lines 09–10.** The «[» and «]» in our text come from the black bar and the column rule on OURS.

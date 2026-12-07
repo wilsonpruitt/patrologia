@@ -75,3 +75,9 @@ Readers (Opus): A sheets 1–7, B sheets 8–13 LAUNCHED.
   no place (Mesembria is the Latin's); p0052.15 ἐν printed; p0052.33 μίαν NOT printed; p0051.14 ἔχων printed = M (ἔχον); p0057.33 ἐγκαθειρμένῳ = M. Brackets printed: p0046.35,
   p0054.24, p0050.24 (with a mark inside → pass 2).
 ## Pass 2: 27 `?` rows → 2 sheets (`sheets2/`). Brief `PASS2-BRIEF.md` (+ 3 extra reads). Reader (Opus) LAUNCHED.
+- ✅ Pass 2 (Opus): 27 → R 9, ? 18 (all breathings, unreadable on both 1-bit copies: the translator's reading displays, as R6). Extras (`PASS2-EXTRA.md`): p0057.27 = **press variant**
+  (OURS ἀπάγομένους / ALT2 ἀπαγομένους) → P + crux; p0050.24 a bare italic «f» (no point) before πτίλοις inside Migne's bracket (= *forte*, apparatus); p0042.09 no bracket, confirmed.
+  ⚠ Pass 2 wrote its sheets into `sheets/` (not `sheets2/`); pass-1 sheets regenerated (289 rows), verdicts unaffected.
+- **IMAGE CHECK FINAL: R 250 · P 10 · M 11 · ? 18.** kt-apply → applied 192, applied~ 18, doubt-same 17, already 3, **NOT FOUND 20** (`verify/NOT-FOUND.txt`: 12 are p37/p39
+  clipped/smeared words → hand patches from ALT2 at build; «…» rows p0039.39–40 must NOT be applied literally (R6 build bug 2)).
+## Step 4 — apparatus: (a) Migne's foot notes pp. 37–58 (Sonnet); (b) Combefis's *Notæ ad Vitam* + *Notæ ad Acta* (Sonnet; the R6 debt). LAUNCHED together.
