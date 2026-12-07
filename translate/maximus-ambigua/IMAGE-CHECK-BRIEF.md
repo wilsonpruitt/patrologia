@@ -19,7 +19,7 @@ thinks the word is; the red bar at the left marks the line. Slot details: `sheet
   (`crop_on_Latin`, `wrong_word`, `blotted`, `clipped_scan`, `worn_sort`, `breathing_1bit`).
 If the plate shows a form different from BOTH printed and reading but the reading's sense is right, use **R** with `plate=<form>`. Comments: no spaces (use `_`).
 
-**Comment format:** a `plate=<form>` is the LAST thing in its comment (a script reads every Greek token after `plate=` as the plate's text and stops at the first
+**Comment format:** ⚠ **join the words of a multi-word plate form with `_`** (`plate=φησὶ,_πρὸς`): kt-verdict splits its argument on spaces and turns `_` back into a space, so a space cuts the form to its first word (reader D lost nine forms this way). A `plate=<form>` is the LAST thing in its comment (a script reads every Greek token after `plate=` as the plate's text and stops at the first
 Latin letter); any other words go BEFORE it: `blotted_but_plate=ὅλως·`.
 
 **Record each sheet as soon as you have read it**, one Bash call per sheet:
@@ -35,7 +35,11 @@ No other files to edit, no web, no agents. Final message, short: sheets done, co
 - Page images: `raw/kraken/maximus-ambigua/pages/p-NNNN.png` (600 dpi; pdf pp. 560–775 of `raw/pg091/091.pdf`). **The Greek is the LEFT column on ODD pdf pages and the RIGHT on EVEN** (check the page in hand: the Greek is the column in Greek type). The facing Latin is Eriugena's version (never a verdict from it).
 - **Column numbers:** colLeft = 2(p − d) − 97, d = 0 (p ≤ 567), 6 (574–613), 8 (616–701), 12 (706–729), 14 (732–771). Check the corners of the page in hand.
 - **Duplicate leaves = a SECOND COPY of four stretches (alternate plates; read them where the first is blotted):** pdf 570–573 = 564–567; 614–615 = 612–613; 702–705 = 698–701; 730–731 = 728–729. Images under the same `pages/` folder. A verdict read on the duplicate gets the comment prefix `DUP_`. Check the corners first.
-- **No other copy of PG 91 is on disk.** Where our only plate is blotted or clipped, the verdict is `?` with the reason — never a reading from the witness or the Latin. List those rows in your final message; the coordinator will ask for a second copy.
+- **TWO OTHER COPIES of PG 91 (added 2026-12-07; different physical copies):**
+  - **BIM** `raw/pg-alt/091--bim-1860.pdf` (769 pp., good grey scan): **pdf page = (colLeft + 1) / 2**, i.e. col 1031 = p516, col 1101 = p551, col 1237 = p619 (corners read by the coordinator).
+  - **HARV** `raw/pg-alt/091--harvard-hopf.pdf` (805 pp., Google scan of a Harvard copy): **pdf page = (colLeft + 27) / 2** (corrected; reader C checked p575 = 1123/1124), i.e. col 1033 = p530, col 1173 = p600. ⚠ **HARV has ~10 extra leaves somewhere between col 1285 (p656, holds) and col 1321 (p684): from about col 1300 on, page = (colLeft+27)/2 + 10** (reader K checked 1321 = p684, 1337 = p692). Always check the corners.
+  Render ONE page: `pdftoppm -r 400 -f N -l N -png <pdf> /private/tmp/claude-501/s/917484470022/scratchpad/ic-<YOURLETTER>/alt` then crop with PIL and READ it. **Check the printed column numbers in the corners before using a reading** (if off by a leaf, step ±1 and say so in your final message). A verdict read there gets the prefix `BIM_` or `HARV_` (e.g. `BIM_plate=σώσῃ`). Use them for EVERY row our plate cannot settle (blotted, clipped, worn sort, breathing_1bit) before you write `?`. Where the copies disagree and both are clean, it is a press variant: say so (`BIM_variant_…`), no M.
+  Where all copies fail, the verdict is `?` with the reason — never a reading from the witness or the Latin.
 - The whole-line crops often land 1–3 lines off: cut your own crop from the page (PIL, save under `/private/tmp/claude-501/s/917484470022/scratchpad/ic-<YOURLETTER>/`) and READ it before a verdict or a `?`. One crop at a time.
 
 ## Known scan damage (from the setup screen and the translators)

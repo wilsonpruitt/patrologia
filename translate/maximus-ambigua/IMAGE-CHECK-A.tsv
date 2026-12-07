@@ -8,7 +8,7 @@ sheet	slot	chunk	tag	printed	reading	kind	verdict	comment
 001	15	am-001	p0566.17	συμφυῒα	συμφυΐα	ocr	R	accent only no diaeresis visible plate=συμφυία
 001	16	am-001	p0566.41	ἐκφάνσεω	ἐκφάνσεως	ocr	R	
 001	17	am-001	p0566.43	καθέστηκe γνῶ	καθέστηκε γνῶσις.	ocr	R	
-001	18	am-001	p0566.45	«Ἐ̔νὶ	«Ἑνὶ	ocr	?	breathing 1bit
+001	18	am-001	p0566.45	«Ἐ̔νὶ	«Ἑνὶ	ocr	R	R2_BIM_rough_breathing_visible
 001	19	am-001	p0566.45	ὑψψηλότερα	ὑψηλότερα	ocr	R	
 001	2	am-001	p0564.06	παὶ	καὶ	ocr	R	
 001	20	am-001	p0567.07	ἀρῥήτῳ	ἀῤῥήτῳ	ocr	R	both rho marked
@@ -19,7 +19,127 @@ sheet	slot	chunk	tag	printed	reading	kind	verdict	comment
 001	3	am-001	p0564.12	ἐστι·	ἐστι	ocr	R	raised footnote mark not point
 001	4	am-001	p0564.16	ποιοῖν	ποιεῖν	ocr	R	
 001	5	am-001	p0564.19	δικνὺς(τὸν	δεικνὺς τὸν	ocr	R	Gale marker 104b dropped
-001	6	am-001	p0564.21	καταλθεῖν	κατελθεῖν	ocr	?	blotted
-001	7	am-001	p0564.22	πεπονθὺς	πεπονθὼς	ocr	?	blotted
+001	6	am-001	p0564.21	καταλθεῖν	κατελθεῖν	ocr	R	R2_BIM_clean_no_bracket_after
+001	7	am-001	p0564.22	πεπονθὺς	πεπονθὼς	ocr	R	R2_BIM_clean
 001	8	am-001	p0564.23	κεφά-λαι	κεφάλαια	ocr	R	
-001	9	am-001	p0565.18	ἁπεστραμμένον	ἀπεστραμμένον	ocr	?	breathing 1bit
+001	9	am-001	p0565.18	ἁπεστραμμένον	ἀπεστραμμένον	ocr	R	R2_BIM_smooth_same_shape_as_ἀκουστικὸν_above
+002	1	am-002	p0574.02	κρα-έλαβεν	προσέλαβεν	ocr	R	R2_BIM_clean_προσ-
+002	10	am-002	p0574.23	ὑπελθώ̀ν	ὑπελθὼν	ocr	R	R2_HARV_single_grave_on_ω
+002	11	am-002	p0574.25	Θεὸ́ς	Θεὸς	ocr	R	
+002	12	am-002	p0574.36	το͂	τοῦ	ocr	R	R2_BIM_clean
+002	13	am-002	p0574.37	Αόγου	Λόγου	ocr	R	
+002	14	am-002	p0574.38	ταν-τότητι	ταυτότητι	ocr	R	R2_BIM_clean_ταυ-
+002	15	am-002	p0574.42	ἔν-θρωπος	ἄνθρωπος	ocr	R	R2_BIM_clean_ἄν-
+002	16	am-002	p0574.45	τελεία	τελείᾳ	ocr	R	iota sub visible
+002	17	am-002	p0574.51	ὅλαι	ὅλου	ocr	R	R2_BIM_clean
+002	18	am-002	p0574.53	οἷ	οἱ	ocr	R	R2_HARV_narrow_mark_on_ι_no_wide_circumflex
+002	19	am-002	p0575.15	γεῖ-ρον	χεῖρον	ocr	R	
+002	2	am-002	p0574.03	α	αἰτία	ocr	R	
+002	20	am-002	p0575.22	ἀσθενείας	ἀσθενείας.»	ocr	R	plate prints note ref (4) before close quote
+002	21	am-002	p0575.43	γεγενημένον.Διφησιν	γεγενημένον. Διό φησιν	ocr	R	
+002	22	am-002	p0576.01	του-ἐστι	τουτέστι	ocr	R	worn final tau present
+002	23	am-002	p0576.04	διὸ	δι᾿ ὃ	doubt	M	one word no apostrophe plate=διὸ
+002	24	am-002	p0576.15	δαπανήση	δαπανήσῃ	ocr	R	iota sub visible
+002	3	am-002	p0574.05	δὰ	διὰ	ocr	R	R2_BIM_clean
+002	4	am-002	p0574.06	παχι-τητα	παχύτητα	ocr	R	
+002	5	am-002	p0574.07	ὁμιλήσα	ὁμιλήσας	ocr	R	R2_BIM_clean
+002	6	am-002	p0574.09	τὸν	τοῦ	ocr	R	
+002	7	am-002	p0574.16	φύση	φύσιν	ocr	R	R2_BIM_clean
+002	8	am-002	p0574.17	γν-μνὸς	γυμνὸς	ocr	R	
+002	9	am-002	p0574.19	ἢν	ἦν	ocr	R	R2_BIM_clean
+003	1	am-002	p0576.27	ἒκ	ἐκ	ocr	R	
+003	10	am-003	p0577.15	τῇ̔	τῇ	ocr	R	iota sub visible fn63
+003	11	am-003	p0577.16	ἁπαιτού-	ἀπαιτού-	ocr	?	breathing 1bit
+003	12	am-003	p0577.27	Θησὶ	Φησὶ	ocr	R	
+003	13	am-003	p0577.37	φὴς	φῄς	ocr	P	grave accent no iota sub as printed
+003	14	am-003	p0577.40	αὐτὸς	αὐτὸ?	doubt	P	final sigma clear
+003	15	am-003	p0577.42	ἀπλῆν	ἁπλῆν	ocr	?	breathing 1bit
+003	16	am-003	p0577.42	ἀγίας	ἁγίας	ocr	?	breathing 1bit
+003	17	am-003	p0578.01	οἰόμενον. τυχὸν	οἰόμενον τυχὸν	ocr	P	point printed after oiomenon
+003	18	am-003	p0578.37	ἁμείψας	ἀμείψας	ocr	?	breathing 1bit
+003	19	am-003	p0578.37	ἠ̔̀	ἢ	ocr	?	breathing 1bit
+003	2	am-002	p0576.38	θεικῶς	θεϊκῶς	ocr	R	diaeresis fused bar
+003	20	am-003	p0578.39	θεικῶς	θεϊκῶς	ocr	R	diaeresis fused bar
+003	21	am-003	p0578.45	Απολιναρίου	Ἀπολιναρίου	ocr	R	
+003	22	am-003	p0578.49	Ἑ̓́στι	Ἔστι	ocr	?	breathing 1bit
+003	23	am-003	p0579.18	οὐσιώθη·»»	οὐσιώθη·»	ocr	R	
+003	24	am-003	p0580.01	ὣστ	ὥσπερ	ocr	R	middle blotted final rho clear
+003	3	am-002	p0576.42	τωὺν-ἔστι	τουτέστι	ocr	R	
+003	4	am-002	p0576.43	ἐνεδείκενυτο	ἐνεδείκνυτο	ocr	R	
+003	5	am-002	p0576.45	θεουργσῦσαν	θεουργοῦσαν	ocr	M	sigma clearly printed for omicron plate=θεουργσῦσαν
+003	6	am-002	p0576.51	ἐνεργῶνs	ἐνεργῶν,	ocr	R	fn60
+003	7	am-003	p0577.01	ἐνικώτερον	ἑνικώτερον	ocr	?	breathing 1bit
+003	8	am-003	p0577.02	συστικώτερον	σωστικώτερον	ocr	R	first letter blotted omega clear
+003	9	am-003	p0577.07	ἀσυγ-χύτους σωζόμενος·	ἀσυγχύτους, [ἀσυγχύτως] σωζόμενος·	doubt	P	no bracket on plate fn61 reads asynchytos ed Gal
+004	1	am-003	p0580.02	εἰπών·«Υπὲρ	εἰπών· «Ὑπὲρ	ocr	R	
+004	10	am-003	p0580.40	θεῖκῇ	θεϊκῇ	ocr	R	diaeresis fused bar
+004	11	am-003	p0580.41	ἐνέργειαν.Ω͂ς Πῦς	ἐνέργειαν. Πῶς	ocr	R	Gale marker 112b dropped Pos blotted
+004	12	am-003	p0580.43	ἄμφῲ	ἄμφω	ocr	R	
+004	13	am-003	p0580.45	ὅπε	ὅπερ	ocr	R	
+004	14	am-003	p0580.47	μέννον	μένων	ocr	R	blotted but omega width single nu
+004	15	am-003	p0580.48	γενέσονις	γενέσεως	ocr	R	blotted middle final sigma clear
+004	16	am-003	p0580.50	(Ἱκείας	οἰκείας	ocr	R	R2_BIM_HARV_clean_οἰκείας
+004	17	am-003	p0580.54	ἀτε-	ἀντι-(κειμένων)	ocr	R	alpha nu clear rest blotted
+004	18	am-004	p0581.01	πιμένων,	(word-end from col 1052)	doubt	R	plate=κειμένων,
+004	19	am-004	p0581.03	ὑπε-φυῶς	ὑπερφυῶς	ocr	R	
+004	2	am-003	p0580.11	δείξομεν,,	δείξομεν;	ocr	R	
+004	20	am-004	p0581.05	ὑπαρούσιον	ὑπερούσιον	ocr	R	
+004	21	am-004	p0581.09	θεῖκῇ	θεϊκῇ	ocr	R	diaeresis fused bar
+004	22	am-004	p0581.11	ἁπόλυτον	ἀπόλυτον	ocr	?	breathing 1bit
+004	23	am-004	p0581.12	ἡ̓νωμένης	ἡνωμένης	ocr	?	breathing 1bit
+004	24	am-004	p0581.14	οὑσιωθεὶς	οὐσιωθεὶς	ocr	?	breathing 1bit
+004	3	am-003	p0580.12	προσληφθεῖσι	προσληφθεῖσα	ocr	R	R2_BIM_HARV_clean
+004	4	am-003	p0580.13	και᾿	καθ᾿	ocr	R	
+004	5	am-003	p0580.16	ὁμολογήσομν	ὁμολογήσομεν	ocr	R	fn6
+004	6	am-003	p0580.16	αὐθυπόστατονα-νεῖσαν	αὐθυπόστατον φα-νεῖσαν	ocr	R	
+004	7	am-003	p0580.25	μυστήρων	μυστήριον	ocr	R	R2_BIM_HARV_clean_μυστήριον
+004	8	am-003	p0580.26	ταυτῷ	ταὐτῷ	ocr	P	no coronis visible over upsilon
+004	9	am-003	p0580.38	κατ'̀	κατ᾿	ocr	R	
+005	1	am-004	p0581.17	ἔχον	ἔχων	ocr	M	omicron clear sense wants masc participle plate=ἔχον
+005	10	am-004	p0581.45	οὐ̔σίαν	οὐσίαν	ocr	?	breathing 1bit
+005	11	am-004	p0581.46	ἀνθρώ-ποον	ἀνθρώπων	ocr	R	R2_HARV_clean_ἀνθρώ-|πων·
+005	12	am-004	p0582.01	περιγρα-φων.«Καὶ	περιγράφων. «Καὶ	ocr	R	
+005	13	am-004	p0582.02	γεγ-νὼς	γεγονὼς	ocr	R	
+005	14	am-004	p0582.05	ζμηδέν	μηδέν	ocr	R	stray comma mark before mu on plate
+005	15	am-004	p0582.11	Θεϊνοῶς	Θεϊκῶς	ocr	R	blotted
+005	16	am-004	p0582.16	θεῖκῇ	θεϊκῇ	ocr	R	diaeresis fused bar
+005	17	am-004	p0582.21	θεικῶς	θεϊκῶς	ocr	R	diaeresis fused bar
+005	18	am-004	p0582.28	θεικὴν	θεϊκὴν	ocr	R	diaeresis fused bar
+005	19	am-004	p0582.28	καδ᾿	καθ᾿	ocr	R	
+005	2	am-004	p0581.23	φύ-σονvς	φύσεως	ocr	R	start blotted ending omega sigma clear
+005	20	am-004	p0582.29	ἐσχη-κως	ἐσχηκὼς	ocr	R	
+005	21	am-004	p0582.32	τει	τε	ocr	R	vertical stroke after is not a letter
+005	22	am-004	p0582.33	θείκὴν	θεϊκὴν	ocr	R	diaeresis fused bar
+005	23	am-004	p0582.34	πεπολτευμένος	πεπολιτευμένος	ocr	R	
+005	24	am-004	p0582.40	συι-ζόμενον	σωζόμενον	ocr	R	R2_BIM_HARV_clean_σω-
+005	3	am-004	p0581.26	γνώμῃ	γνώμης?	doubt	P	no final sigma fn16 says word absent in ed Gal
+005	4	am-004	p0581.30	Θείως	θείως	ocr	R	lowercase theta
+005	5	am-004	p0581.35	ἀνθερώπινον	ἀνθρώπινον	ocr	R	
+005	6	am-004	p0581.41	ἄν-Θρωπος	ἄνθρωπος	ocr	R	
+005	7	am-004	p0581.43	ὄνετος	ἄνετος	ocr	R	R2_BIM_HARV_clean_ἄνετος
+005	8	am-004	p0581.43	ὑπαχ-Θεἰς	ὑπαχθεὶς	ocr	R	
+005	9	am-004	p0581.43	(short line)	—	doubt	R	line complete gap is Gale marker 113b no lost text
+006	1	am-004	p0582.44	ἐνώ-σεως	ἑνώσεως	ocr	?	breathing 1bit
+006	10	am-004	p0583.37	δειρ σεται	δειχθήσεται	ocr	R	R2_BIM_HARV_clean_δειχθήσεται
+006	11	am-004	p0583.38	ουκ	οὐκ	ocr	R	R2_BIM_HARV_clean_οὐκ
+006	12	am-004	p0583.50	Ἢ͂ν	Ἣν	ocr	?	breathing 1bit
+006	13	am-004	p0584.02	γέγονεκυ-στικὸν	γέγονε καυστικὸν	ocr	R	
+006	14	am-004	p0584.03	τμητιλὸν	τμητικὸν	ocr	R	R2_BIM_clean_κ_HARV_κ_worn_but_κ
+006	15	am-004	p0584.05	γὶ-γονε	γέγονε	ocr	R	
+006	16	am-004	p0584.08	τρόπον	τροπὴν	doubt	M	fn39 ed Gal reads tropen plate=τρόπον
+006	17	am-004	p0584.10	πῆς	τῆς	ocr	R	
+006	18	am-004	p0584.11	τῦ	τῷ	ocr	R	fn41
+006	19	am-004	p0584.12	ἀλ́ρο-πότης	ἀνθρωπότης	ocr	R	line end blotted line start clear
+006	2	am-004	p0582.46	τινι	τισι	ocr	P	nu clear fn26 ed Gal reads tines
+006	20	am-004	p0584.13	συα-κῆς	φυσικῆς	ocr	R	line end blotted line start clear
+006	21	am-004	p0584.16	διακεκιμ-νην	διακεκριμένην	ocr	M	R2_BIM_HARV_both_copies_print_double_mu_plate=διακεκριμμέ-
+006	22	am-004	p0584.18	συμενεί-σαν	συμφυεῖσαν	ocr	R	phi visible end blotted
+006	23	am-004	p0584.22	θεῖκῶς	θεϊκῶς	ocr	R	diaeresis fused bar
+006	24	am-004	p0584.22	τι	τὰ	ocr	R	blotted alpha shape
+006	3	am-004	p0583.01	συμφυίας	συμφυΐας	ocr	P	accent only no diaeresis as printed
+006	4	am-004	p0583.02	ταὶ	καὶ	ocr	R	
+006	5	am-004	p0583.07	όντων	ὄντων	ocr	R	R2_BIM_HARV_breathing+acute_present_on_ὄντων
+006	6	am-004	p0583.08	ἀπλῆν	ἁπλῆν	ocr	?	breathing 1bit
+006	7	am-004	p0583.22	ἐπιτέλέσει	ἐπιτελέσει	ocr	M	two acute accents printed plate=ἐπιτέλέσει
+006	8	am-004	p0583.28	εἴ-κερ	εἴπερ	ocr	M	kappa clearly printed for pi plate=εἴκερ
+006	9	am-004	p0583.30	φύσιν, (short line)	φύσιν [μίαν …?]	doubt	P	no lost text short OCR line is Gale marker 115a plate=καὶ φύσιν, καὶ γενήσεται τετρὰς ἡ τριάς.
