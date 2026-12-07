@@ -344,3 +344,5 @@ Scaffolds `ac-013/014/015/017/018.md` + `.lines.tsv` patched IN PLACE (backups o
   cruces 423, alignment 261/335 sentence-level, `ac-0` ids 0 in the page. 3 Latin `?` rows display the translator's reading (p0098.L.02, .L.26, p0099.R.04).
 
 ## Step 7 — blind polarity read (Opus ×4; `data/briefs/MAXIMUS-ACTA-BLIND-READ-BRIEF.md`): R1 0001–0005, R2 0006–0010, R3 0011–0015 LAUNCHED; R4 0016–0020 when a slot frees.
+- ✅ Blind R2 (0006–0010: Dispute to §33, doxology, letter to Theodosius opening): **0 findings, all five chunks clean**; every negative listed per chunk in
+  the report; 12 candidates rejected (6 already in the cruces). R4 (0016–0020) LAUNCHED.
