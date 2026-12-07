@@ -329,3 +329,8 @@ Scaffolds `ac-013/014/015/017/018.md` + `.lines.tsv` patched IN PLACE (backups o
   «according to Gregory, great in theology» (*secundum* + acc.); (4) ac-010 «everlasting kingdom» (glossary αἰώνιος); (5) ac-013 «presbyter» (glossary);
   (6) ac-018 §V word order «the one, ever and sole, holy, catholic and apostolic, glorious Church».
 - Note wording cleanup (Sonnet) LAUNCHED: notes that speak of our OCR/tools → speak of Migne's page.
+- ✅ Note wording cleanup (Sonnet): every note that spoke of our OCR / tools now speaks of Migne's page («not legible in our copy of the page» where the
+  printed form is not established). Coordinator: dropped the 4 seam-only notes (ac-004 n.28, ac-005 n.31, ac-006 n.10, ac-009 n.24: all last notes, no
+  renumbering); trimmed ac-008 n.20 to the Lazica forms and ac-009 n.1 to the heading.
+
+## Step 6 — build (Sonnet, `BUILD.md`) LAUNCHED. Reading order interleaves Latin-only and Greek; ac-015 split (§ XVI | fragments ac-009 | §§ XXV–XXIX).
