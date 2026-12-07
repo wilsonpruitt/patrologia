@@ -13,7 +13,8 @@ ac-011	p-0109:1	p-0114:27	Officium II, canon of John, Exapostilaria, Synaxarion	
 ac-012	p-0070:L.01	p-0071:R.33	LO-1 Letter to the Calaritani (LATIN-ONLY, 1053 Latin words; 9284 match 83.5%)	0
 ac-013	p-0089:L.01	p-0090:R.56	LO-2 Ep. ad Theodosium part 1, with Migne fn (a) to the Disputatio (LATIN-ONLY, 1093 Latin words; 80.5%)	0
 ac-014	p-0091:L.01	p-0092:R.54	LO-2 Ep. ad Theodosium part 2 (LATIN-ONLY, 1565 Latin words; 83.5%)	0
-ac-015	p-0093:L.01	p-0098:R.56	LO-2 Ep. ad Theodosium part 3: p93 top (XVI), HIPPOLYTUS FRAGMENTS = ac-009 (not here), p97 lower (XXV Syllogismi) + p98 (LATIN-ONLY, 1334 Latin words; 62.4%)	0
+ac-015	p-0093:L.01	p-0093:R.06	LO-2 Ep. ad Theodosium part 3a: p93 top (XVI) only (LATIN-ONLY; split from ac-015 at the build 2026-12-07; the Hippolytus fragments that follow are ac-009)	0
+ac-015b	p-0097:L.01	p-0098:R.56	LO-2 Ep. ad Theodosium part 3b: p97 lower (Syllogismi, XXV) + p98 (LATIN-ONLY; split from ac-015 at the build 2026-12-07)	0
 ac-016	p-0099:L.01	p-0100:R.24	LO-2 Ep. ad Theodosium part 4, to its Amen (LATIN-ONLY, 1188 Latin words; 82.4%)	0
 ac-017	p-0100:L.01	p-0101:R.56	LO-3 Hypomnesticon part 1 (LATIN-ONLY, 1280 Latin words; 84.7%)	0
 ac-018	p-0102:L.01	p-0103:R.56	LO-3 Hypomnesticon part 2 (LATIN-ONLY, 1576 Latin words; 84.8%)	0

@@ -110,6 +110,12 @@ CONF = {
     # drop list in translate/maximus-computus/RUN.md §9.
     'maximus-computus': dict(editor='', key='maximus-confessor-computus', vol=19, cmap='data/pg-column-maps/pg019.json',
                              xml='raw/pg-djvu-xml/019-alt_djvu.xml', prefix='cp', lineinitial=True, stripcalls=True, wrapnotes=True, showen=True, anglenotes=True),
+    # Maximus, Acta (2026-12-07): Kraken base, PG 90 pp. 58-114 (cmap pg090, col = 2*page-7), 20 chunks ac-001..019 (+ ac-015b): ac-001-011 Greek, ac-012-019 LATIN-ONLY (Anastasius Bibliothecarius's Latin facing the English);
+    # tables by scripts/ac-tables.py (+ ac-manual/ac-post/ac-breaks/ac-mid), Latin by scripts/kt-apply-latin.py (guarded acta branch). Guarded keys: `letterchunks` (a chunk id may end in a letter: ac-015b),
+    # `latin_acta` (the Latin-only cruces section reads IMAGE-CHECK-LATIN-<cid>.tsv + verify/LATIN-PASS2.tsv, not the single IMAGE-CHECK-LATIN.tsv of Opusculum 12).
+    'maximus-acta': dict(editor='', key='maximus-confessor-acta', vol=90, cmap='data/pg-column-maps/pg090.json',
+                         xml='raw/pg090/090_djvu.xml', prefix='ac', lineinitial=True, stripcalls=True, wrapnotes=True, showen=True, anglenotes=True,
+                         letterchunks=True, latin_acta=True),
 }
 CALLRE = re.compile(r'\s*\([^()\s]{1,3}\)|\s*[⁰¹²³⁴⁵⁶⁷⁸⁹]+')
 work = sys.argv[1]; DRY = '--dry' in sys.argv
@@ -151,9 +157,9 @@ nfc = lambda s: ud.normalize('NFC', s)
 # ---------- chunks, in order ----------
 chunks = []; LANG = {}
 for f in sorted(os.listdir(T)):
-    m = re.match(rf'({C["prefix"]}-\d{{3}})\.md$', f)
+    m = re.match(rf'({C["prefix"]}-\d{{3}}{"b?" if C.get("letterchunks") else ""})\.md$', f)
     if not m: continue
-    if int(m.group(1)[-3:]) > C.get('maxn', 10**9): continue
+    if int(re.search(r'\d{3}', m.group(1)).group(0)) > C.get('maxn', 10**9): continue
     s_ = open(f'{T}/{f}').read()
     r = re.search(r'range: p-(\d+):(\d+) – p-(\d+):(\d+)', s_)
     if r: chunks.append((m.group(1), tuple(map(int, r.groups())))); continue
@@ -288,13 +294,14 @@ def latin_source(ci, app):
     notes = {}
     for rec in app.get('latin', {}).get(cid, []):                 # [tag, anchor, text, kind, nth, en]
         notes.setdefault(rec[0], []).append(rec)
-    items, prev, prev_x2, seen_cols, in_head = [], None, None, set(), False
+    items, prev, prev_x2, seen_cols, in_head, last_ps = [], None, None, set(), False, None
     SENT = re.compile(r'[.?!:»]$')
     for tag, text in rows:
         pg, side = int(tag[1:5]), tag[6]
         col = '%04d' % (cmap[pg]['colLeft'] if side == 'L' else cmap[pg]['colRight'])   # 4 digits (PG 91 has 3-digit columns; Sophronius's were already 4)
-        if (pg, side) not in seen_cols:
+        if (pg, side) not in seen_cols or (C.get('latin_acta') and (pg, side) != last_ps):   # Acta: the page's Latin columns interleave around the Greek band, so the anchor is re-emitted whenever the (page, side) changes (the English cards re-anchor the same way)
             seen_cols.add((pg, side)); items.append(('anchor', f'[{col}]'))
+        last_ps = (pg, side)
         plain = re.sub(r'^\[b: .\] ', '', text)
         ishead = '+' in tag or tag in heads
         brk = False
@@ -556,7 +563,31 @@ if __name__ == '__main__':
             for r in csv.DictReader(open(vf), delimiter='\t'):
                 cell = lambda x: x.replace('|', '/').replace('\n', ' ')
                 o.write(f"| {r['tag']} | {cell(r['printed'])} | {cell(r['reading'])} | {r['kind']} | {r['verdict']} | {cell(r['plate'])} |\n")
-    if LANG and C.get('stripcalls'):                          # Maximus mo-015 (Opusc. 12): Latin-only chunk of a mostly Greek work
+    if LANG and C.get('latin_acta'):                          # Maximus, Acta: eight Latin-only chunks, one image-check file each, plus the pass-2 rows that replace the `?` rows
+        p2 = {}
+        if os.path.exists(f'{T}/verify/LATIN-PASS2.tsv'):
+            for r in csv.DictReader(open(f'{T}/verify/LATIN-PASS2.tsv'), delimiter='\t'): p2[(r['tag'], r['printed'])] = r
+        nrow = []
+        for cid_ in sorted(c for c in LANG):
+            for r in csv.DictReader(open(f'{T}/IMAGE-CHECK-LATIN-{cid_}.tsv'), delimiter='\t'):
+                if r['verdict'] == '?' and (r['tag'], r['printed']) in p2: r = dict(p2[(r['tag'], r['printed'])], chunk=cid_)
+                nrow.append(r)
+        cnt = {v: sum(1 for r in nrow if r['verdict'] == v) for v in 'RMP?'}
+        nfill = [r for r in nrow if 'w9284' in (r['printed'] or '') + (r['reading'] or '')]
+        with open(f'{edir}/cruces.md', 'a') as o:
+            o.write("\n## The Latin-only pieces: readings checked at the plate\n\nThe letter to the monks of Calaris, the *Epistola* of Anastasius to Theodosius of Gangra and the *Hypomnesticon* "
+                    "survive only in the Latin of Anastasius Bibliothecarius, which Migne prints without a Greek column; the Latin column is therefore the source, and it stands facing the English. "
+                    f"Every reading the translators flagged ({len(nrow)}) was looked up on the page image (2026-12-07; the rows left undecided on our own scan were read again on two other copies): "
+                    f"{cnt['R']} were slips in our transcription of the scan and are corrected without comment; {cnt['M']} are Migne's own type, wrong or irregular on the page itself "
+                    f"(the Latin column prints it as he did; the English follows the corrected reading); {cnt['P']} are readings where the plate prints the form the translator doubted (Migne's text, kept); "
+                    f"{cnt['?']} were not settled at the plate. {len(nfill)} of the rows concern words the scan had dropped and that a second printing (PL 129, Anastasius's *Collectanea*) supplied: "
+                    "each was looked up at the PG plate; a supplied word the plate prints stands without its bracket, one the plate does not print was struck out. The unsettled and kept rows:\n\n")
+            o.write('| page.line | the scaffold read | reading | verdict | note |\n|---|---|---|---|---|\n')
+            for r in nrow:
+                if r['verdict'] == 'R': continue
+                cell = lambda x: (x or '').replace('|', '/').replace('\n', ' ')
+                o.write(f"| {r['tag']} | {cell(r['printed'])} | {cell(r['reading'])} | {r['verdict']} | {cell(r['comment'])} |\n")
+    elif LANG and C.get('stripcalls'):                        # Maximus mo-015 (Opusc. 12): Latin-only chunk of a mostly Greek work
         lf = f'{T}/IMAGE-CHECK-LATIN.tsv'
         with open(f'{edir}/cruces.md', 'a') as o:
             nrow = [r for r in csv.DictReader(open(lf), delimiter='\t')]

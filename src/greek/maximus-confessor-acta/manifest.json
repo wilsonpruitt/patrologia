@@ -1,0 +1,303 @@
+{
+  "workKey": "maximus-confessor-acta",
+  "series": "pg",
+  "volume": 90,
+  "title": "Acta",
+  "titleEn": "The Acts of Maximus: Trial, Dispute and Exile",
+  "authors": [
+    "Maximus the Confessor"
+  ],
+  "citRange": "PG 90, 109–222",
+  "chunkCount": 20,
+  "greekSource": "ours-kraken",
+  "builtBy": "scripts/kt-to-site.py (kt method: translated before site chunking; cuts are the translators')",
+  "chunks": [
+    {
+      "chunk": 1,
+      "file": "0001.md",
+      "source": "ac-001",
+      "colFirst": "0109",
+      "colLast": "0116",
+      "words": 1376,
+      "pdfPages": [
+        58,
+        59,
+        60,
+        61
+      ],
+      "language": "grc"
+    },
+    {
+      "chunk": 2,
+      "file": "0002.md",
+      "source": "ac-002",
+      "colFirst": "0117",
+      "colLast": "0124",
+      "words": 1567,
+      "pdfPages": [
+        62,
+        63,
+        64,
+        65
+      ],
+      "language": "grc"
+    },
+    {
+      "chunk": 3,
+      "file": "0003.md",
+      "source": "ac-003",
+      "colFirst": "0125",
+      "colLast": "0133",
+      "words": 1456,
+      "pdfPages": [
+        66,
+        67,
+        68,
+        69,
+        70
+      ],
+      "language": "grc"
+    },
+    {
+      "chunk": 4,
+      "file": "0004.md",
+      "source": "ac-012",
+      "colFirst": "0133",
+      "colLast": "0136",
+      "words": 995,
+      "pdfPages": [
+        70,
+        71
+      ],
+      "language": "la"
+    },
+    {
+      "chunk": 5,
+      "file": "0005.md",
+      "source": "ac-004",
+      "colFirst": "0136",
+      "colLast": "0144",
+      "words": 1620,
+      "pdfPages": [
+        71,
+        72,
+        73,
+        74,
+        75
+      ],
+      "language": "grc"
+    },
+    {
+      "chunk": 6,
+      "file": "0006.md",
+      "source": "ac-005",
+      "colFirst": "0145",
+      "colLast": "0149",
+      "words": 1150,
+      "pdfPages": [
+        76,
+        77,
+        78
+      ],
+      "language": "grc"
+    },
+    {
+      "chunk": 7,
+      "file": "0007.md",
+      "source": "ac-006",
+      "colFirst": "0152",
+      "colLast": "0156",
+      "words": 1227,
+      "pdfPages": [
+        79,
+        80,
+        81
+      ],
+      "language": "grc"
+    },
+    {
+      "chunk": 8,
+      "file": "0008.md",
+      "source": "ac-007",
+      "colFirst": "0157",
+      "colLast": "0164",
+      "words": 1546,
+      "pdfPages": [
+        82,
+        83,
+        84,
+        85
+      ],
+      "language": "grc"
+    },
+    {
+      "chunk": 9,
+      "file": "0009.md",
+      "source": "ac-008",
+      "colFirst": "0165",
+      "colLast": "0172",
+      "words": 1393,
+      "pdfPages": [
+        86,
+        87,
+        88,
+        89
+      ],
+      "language": "grc"
+    },
+    {
+      "chunk": 10,
+      "file": "0010.md",
+      "source": "ac-013",
+      "colFirst": "0171",
+      "colLast": "0174",
+      "words": 1043,
+      "pdfPages": [
+        89,
+        90
+      ],
+      "language": "la"
+    },
+    {
+      "chunk": 11,
+      "file": "0011.md",
+      "source": "ac-014",
+      "colFirst": "0175",
+      "colLast": "0178",
+      "words": 1502,
+      "pdfPages": [
+        91,
+        92
+      ],
+      "language": "la"
+    },
+    {
+      "chunk": 12,
+      "file": "0012.md",
+      "source": "ac-015",
+      "colFirst": "0179",
+      "colLast": "0180",
+      "words": 82,
+      "pdfPages": [
+        93
+      ],
+      "language": "la"
+    },
+    {
+      "chunk": 13,
+      "file": "0013.md",
+      "source": "ac-009",
+      "colFirst": "0180",
+      "colLast": "0188",
+      "words": 1606,
+      "pdfPages": [
+        93,
+        94,
+        95,
+        96,
+        97
+      ],
+      "language": "grc"
+    },
+    {
+      "chunk": 14,
+      "file": "0014.md",
+      "source": "ac-015b",
+      "colFirst": "0187",
+      "colLast": "0190",
+      "words": 1242,
+      "pdfPages": [
+        97,
+        98
+      ],
+      "language": "la"
+    },
+    {
+      "chunk": 15,
+      "file": "0015.md",
+      "source": "ac-016",
+      "colFirst": "0191",
+      "colLast": "0194",
+      "words": 1133,
+      "pdfPages": [
+        99,
+        100
+      ],
+      "language": "la"
+    },
+    {
+      "chunk": 16,
+      "file": "0016.md",
+      "source": "ac-017",
+      "colFirst": "0193",
+      "colLast": "0196",
+      "words": 1244,
+      "pdfPages": [
+        100,
+        101
+      ],
+      "language": "la"
+    },
+    {
+      "chunk": 17,
+      "file": "0017.md",
+      "source": "ac-018",
+      "colFirst": "0197",
+      "colLast": "0200",
+      "words": 1530,
+      "pdfPages": [
+        102,
+        103
+      ],
+      "language": "la"
+    },
+    {
+      "chunk": 18,
+      "file": "0018.md",
+      "source": "ac-019",
+      "colFirst": "0201",
+      "colLast": "0202",
+      "words": 504,
+      "pdfPages": [
+        104
+      ],
+      "language": "la"
+    },
+    {
+      "chunk": 19,
+      "file": "0019.md",
+      "source": "ac-010",
+      "colFirst": "0201",
+      "colLast": "0209",
+      "words": 1295,
+      "pdfPages": [
+        104,
+        105,
+        106,
+        107,
+        108
+      ],
+      "language": "grc"
+    },
+    {
+      "chunk": 20,
+      "file": "0020.md",
+      "source": "ac-011",
+      "colFirst": "0212",
+      "colLast": "0221",
+      "words": 1622,
+      "pdfPages": [
+        109,
+        110,
+        111,
+        112,
+        113,
+        114
+      ],
+      "language": "grc"
+    }
+  ],
+  "colFirst": "0109",
+  "colLast": "0221",
+  "words": 25133
+}

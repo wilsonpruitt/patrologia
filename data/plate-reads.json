@@ -32362,6 +32362,756 @@
      "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
     }
    ]
+  },
+  "maximus-confessor-acta": {
+   "series": "pg",
+   "volume": 90,
+   "scan": "raw/pg-pdf/090.pdf (archive.org patrologicursus55migngoog, PG 90), Kraken pages rendered to raw/kraken/maximus-acta/pages/",
+   "page_map": "data/pg-column-maps/pg090.json (col = 2×page − 7; the same map as the other PG 90 works of this stretch)",
+   "note": "Greek and Latin = our Kraken read, rule pass, every flagged reading looked up at the plate in two image-check passes (IMAGE-CHECK.tsv, IMAGE-CHECK-LATIN-ac-0NN.tsv, LATIN-PASS2.tsv). No [sic:]/[var:] marker is placed on the Greek; the print-error rows are listed on the cruces page. Every page of the work was opened at the image check and for the apparatus; the pages were not read through word by word.",
+   "reads": [
+    {
+     "page": 58,
+     "cols": [
+      "0109",
+      "0110"
+     ],
+     "from": "0109",
+     "to": "0110",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check + apparatus 2026-12-07"
+    },
+    {
+     "page": 59,
+     "cols": [
+      "0111",
+      "0112"
+     ],
+     "from": "0111",
+     "to": "0112",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check + apparatus 2026-12-07"
+    },
+    {
+     "page": 60,
+     "cols": [
+      "0113",
+      "0114"
+     ],
+     "from": "0113",
+     "to": "0114",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check + apparatus 2026-12-07"
+    },
+    {
+     "page": 61,
+     "cols": [
+      "0115",
+      "0116"
+     ],
+     "from": "0115",
+     "to": "0116",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check + apparatus 2026-12-07"
+    },
+    {
+     "page": 62,
+     "cols": [
+      "0117",
+      "0118"
+     ],
+     "from": "0117",
+     "to": "0118",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check + apparatus 2026-12-07"
+    },
+    {
+     "page": 63,
+     "cols": [
+      "0119",
+      "0120"
+     ],
+     "from": "0119",
+     "to": "0120",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check + apparatus 2026-12-07"
+    },
+    {
+     "page": 64,
+     "cols": [
+      "0121",
+      "0122"
+     ],
+     "from": "0121",
+     "to": "0122",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check + apparatus 2026-12-07"
+    },
+    {
+     "page": 65,
+     "cols": [
+      "0123",
+      "0124"
+     ],
+     "from": "0123",
+     "to": "0124",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check + apparatus 2026-12-07"
+    },
+    {
+     "page": 66,
+     "cols": [
+      "0125",
+      "0126"
+     ],
+     "from": "0125",
+     "to": "0126",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check + apparatus 2026-12-07"
+    },
+    {
+     "page": 67,
+     "cols": [
+      "0127",
+      "0128"
+     ],
+     "from": "0127",
+     "to": "0128",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check + apparatus 2026-12-07"
+    },
+    {
+     "page": 68,
+     "cols": [
+      "0129",
+      "0130"
+     ],
+     "from": "0129",
+     "to": "0130",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check + apparatus 2026-12-07"
+    },
+    {
+     "page": 69,
+     "cols": [
+      "0131",
+      "0132"
+     ],
+     "from": "0131",
+     "to": "0132",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check + apparatus 2026-12-07"
+    },
+    {
+     "page": 70,
+     "cols": [
+      "0133",
+      "0134"
+     ],
+     "from": "0133",
+     "to": "0134",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check + apparatus 2026-12-07"
+    },
+    {
+     "page": 71,
+     "cols": [
+      "0135",
+      "0136"
+     ],
+     "from": "0135",
+     "to": "0136",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check + apparatus 2026-12-07"
+    },
+    {
+     "page": 72,
+     "cols": [
+      "0137",
+      "0138"
+     ],
+     "from": "0137",
+     "to": "0138",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check + apparatus 2026-12-07"
+    },
+    {
+     "page": 73,
+     "cols": [
+      "0139",
+      "0140"
+     ],
+     "from": "0139",
+     "to": "0140",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check + apparatus 2026-12-07"
+    },
+    {
+     "page": 74,
+     "cols": [
+      "0141",
+      "0142"
+     ],
+     "from": "0141",
+     "to": "0142",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check + apparatus 2026-12-07"
+    },
+    {
+     "page": 75,
+     "cols": [
+      "0143",
+      "0144"
+     ],
+     "from": "0143",
+     "to": "0144",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check + apparatus 2026-12-07"
+    },
+    {
+     "page": 76,
+     "cols": [
+      "0145",
+      "0146"
+     ],
+     "from": "0145",
+     "to": "0146",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check + apparatus 2026-12-07"
+    },
+    {
+     "page": 77,
+     "cols": [
+      "0147",
+      "0148"
+     ],
+     "from": "0147",
+     "to": "0148",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check + apparatus 2026-12-07"
+    },
+    {
+     "page": 78,
+     "cols": [
+      "0149",
+      "0150"
+     ],
+     "from": "0149",
+     "to": "0150",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check + apparatus 2026-12-07"
+    },
+    {
+     "page": 79,
+     "cols": [
+      "0151",
+      "0152"
+     ],
+     "from": "0151",
+     "to": "0152",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check + apparatus 2026-12-07"
+    },
+    {
+     "page": 80,
+     "cols": [
+      "0153",
+      "0154"
+     ],
+     "from": "0153",
+     "to": "0154",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check + apparatus 2026-12-07"
+    },
+    {
+     "page": 81,
+     "cols": [
+      "0155",
+      "0156"
+     ],
+     "from": "0155",
+     "to": "0156",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check + apparatus 2026-12-07"
+    },
+    {
+     "page": 82,
+     "cols": [
+      "0157",
+      "0158"
+     ],
+     "from": "0157",
+     "to": "0158",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check + apparatus 2026-12-07"
+    },
+    {
+     "page": 83,
+     "cols": [
+      "0159",
+      "0160"
+     ],
+     "from": "0159",
+     "to": "0160",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check + apparatus 2026-12-07"
+    },
+    {
+     "page": 84,
+     "cols": [
+      "0161",
+      "0162"
+     ],
+     "from": "0161",
+     "to": "0162",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check + apparatus 2026-12-07"
+    },
+    {
+     "page": 85,
+     "cols": [
+      "0163",
+      "0164"
+     ],
+     "from": "0163",
+     "to": "0164",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check + apparatus 2026-12-07"
+    },
+    {
+     "page": 86,
+     "cols": [
+      "0165",
+      "0166"
+     ],
+     "from": "0165",
+     "to": "0166",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check + apparatus 2026-12-07"
+    },
+    {
+     "page": 87,
+     "cols": [
+      "0167",
+      "0168"
+     ],
+     "from": "0167",
+     "to": "0168",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check + apparatus 2026-12-07"
+    },
+    {
+     "page": 88,
+     "cols": [
+      "0169",
+      "0170"
+     ],
+     "from": "0169",
+     "to": "0170",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check + apparatus 2026-12-07"
+    },
+    {
+     "page": 89,
+     "cols": [
+      "0171",
+      "0172"
+     ],
+     "from": "0171",
+     "to": "0172",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check + apparatus 2026-12-07"
+    },
+    {
+     "page": 90,
+     "cols": [
+      "0173",
+      "0174"
+     ],
+     "from": "0173",
+     "to": "0174",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check + apparatus 2026-12-07"
+    },
+    {
+     "page": 91,
+     "cols": [
+      "0175",
+      "0176"
+     ],
+     "from": "0175",
+     "to": "0176",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check + apparatus 2026-12-07"
+    },
+    {
+     "page": 92,
+     "cols": [
+      "0177",
+      "0178"
+     ],
+     "from": "0177",
+     "to": "0178",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check + apparatus 2026-12-07"
+    },
+    {
+     "page": 93,
+     "cols": [
+      "0179",
+      "0180"
+     ],
+     "from": "0179",
+     "to": "0180",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check + apparatus 2026-12-07"
+    },
+    {
+     "page": 94,
+     "cols": [
+      "0181",
+      "0182"
+     ],
+     "from": "0181",
+     "to": "0182",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check + apparatus 2026-12-07"
+    },
+    {
+     "page": 95,
+     "cols": [
+      "0183",
+      "0184"
+     ],
+     "from": "0183",
+     "to": "0184",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check + apparatus 2026-12-07"
+    },
+    {
+     "page": 96,
+     "cols": [
+      "0185",
+      "0186"
+     ],
+     "from": "0185",
+     "to": "0186",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check + apparatus 2026-12-07"
+    },
+    {
+     "page": 97,
+     "cols": [
+      "0187",
+      "0188"
+     ],
+     "from": "0187",
+     "to": "0188",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check + apparatus 2026-12-07"
+    },
+    {
+     "page": 98,
+     "cols": [
+      "0189",
+      "0190"
+     ],
+     "from": "0189",
+     "to": "0190",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check + apparatus 2026-12-07"
+    },
+    {
+     "page": 99,
+     "cols": [
+      "0191",
+      "0192"
+     ],
+     "from": "0191",
+     "to": "0192",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check + apparatus 2026-12-07"
+    },
+    {
+     "page": 100,
+     "cols": [
+      "0193",
+      "0194"
+     ],
+     "from": "0193",
+     "to": "0194",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check + apparatus 2026-12-07"
+    },
+    {
+     "page": 101,
+     "cols": [
+      "0195",
+      "0196"
+     ],
+     "from": "0195",
+     "to": "0196",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check + apparatus 2026-12-07"
+    },
+    {
+     "page": 102,
+     "cols": [
+      "0197",
+      "0198"
+     ],
+     "from": "0197",
+     "to": "0198",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check + apparatus 2026-12-07"
+    },
+    {
+     "page": 103,
+     "cols": [
+      "0199",
+      "0200"
+     ],
+     "from": "0199",
+     "to": "0200",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check + apparatus 2026-12-07"
+    },
+    {
+     "page": 104,
+     "cols": [
+      "0201",
+      "0202"
+     ],
+     "from": "0201",
+     "to": "0202",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check + apparatus 2026-12-07"
+    },
+    {
+     "page": 105,
+     "cols": [
+      "0203",
+      "0204"
+     ],
+     "from": "0203",
+     "to": "0204",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check + apparatus 2026-12-07"
+    },
+    {
+     "page": 106,
+     "cols": [
+      "0205",
+      "0206"
+     ],
+     "from": "0205",
+     "to": "0206",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check + apparatus 2026-12-07"
+    },
+    {
+     "page": 107,
+     "cols": [
+      "0207",
+      "0208"
+     ],
+     "from": "0207",
+     "to": "0208",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check + apparatus 2026-12-07"
+    },
+    {
+     "page": 108,
+     "cols": [
+      "0209",
+      "0210"
+     ],
+     "from": "0209",
+     "to": "0210",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check + apparatus 2026-12-07"
+    },
+    {
+     "page": 109,
+     "cols": [
+      "0211",
+      "0212"
+     ],
+     "from": "0211",
+     "to": "0212",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check + apparatus 2026-12-07"
+    },
+    {
+     "page": 110,
+     "cols": [
+      "0213",
+      "0214"
+     ],
+     "from": "0213",
+     "to": "0214",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check + apparatus 2026-12-07"
+    },
+    {
+     "page": 111,
+     "cols": [
+      "0215",
+      "0216"
+     ],
+     "from": "0215",
+     "to": "0216",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check + apparatus 2026-12-07"
+    },
+    {
+     "page": 112,
+     "cols": [
+      "0217",
+      "0218"
+     ],
+     "from": "0217",
+     "to": "0218",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check + apparatus 2026-12-07"
+    },
+    {
+     "page": 113,
+     "cols": [
+      "0219",
+      "0220"
+     ],
+     "from": "0219",
+     "to": "0220",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check + apparatus 2026-12-07"
+    },
+    {
+     "page": 114,
+     "cols": [
+      "0221",
+      "0222"
+     ],
+     "from": "0221",
+     "to": "0222",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check + apparatus 2026-12-07"
+    }
+   ]
   }
  }
 }

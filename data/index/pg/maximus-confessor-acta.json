@@ -1,0 +1,1587 @@
+{
+  "generated": "scripts/index-work-pg.mjs",
+  "workKey": "maximus-confessor-acta",
+  "slug": "acta",
+  "series": "pg",
+  "volume": 90,
+  "title": "Acta",
+  "titleEn": "The Acts of Maximus: Trial, Dispute and Exile",
+  "authors": [
+    "Maximus the Confessor"
+  ],
+  "citRange": "PG 90, 109–222",
+  "colFirst": 109,
+  "colLast": 221,
+  "counts": {
+    "scripture": 24,
+    "fontes": 0,
+    "unparsed": 0,
+    "bands": 181
+  },
+  "columns": [
+    {
+      "col": 109,
+      "grc": "ἘΞΗΓΗΣΙΣ ΤΗΣ ΚΙΝΗΣΕΩΣ [b: C] Αʹ. Τῇ ἡμέρᾳ ᾗ προσωρμίσθησαν",
+      "en": "ACCOUNT OF THE MOTION 1. On the day on which"
+    },
+    {
+      "col": 112,
+      "grc": "[b: A] Χριστιανὸς εἶ, μισεῖς τὸν βασιλέα; Ἀποκριθεὶς ὁ τοῦ",
+      "en": "thou art a Christian, dost thou hate the emperor?» The"
+    },
+    {
+      "col": 113,
+      "grc": "[b: A] καὶ γνωρίσαι τῷ βασιλεῖ τὴν εἰς αὐτὸν εὔνοιαν.",
+      "en": "and to have made known to the emperor his goodwill"
+    },
+    {
+      "col": 116,
+      "grc": "[b: A] ῥίπτει ἑαυτὸν εἰς τὴν γῆν, λέγων τῇ συγκλήτῳ·",
+      "en": "throws himself on the ground, saying to the senate: «Bear"
+    },
+    {
+      "col": 117,
+      "grc": "[b: A] νην, καὶ ἑνωθῶμεν, καὶ περιέλωμεν ἡμεῖς μὲν τὴν",
+      "en": "and let us be united; and let us remove, we"
+    },
+    {
+      "col": 120,
+      "grc": "[b: A] τοῦ ἐξάρχου μετὰ κραυγῆς· Εἴπατε τῷ ἐξάρχῳ· Τοιοῦτον",
+      "en": "to the exarch's men with a shout: «Tell the exarch:"
+    },
+    {
+      "col": 121,
+      "grc": "[b: A] Οὐδένα κατέκριναν οἱ τρεῖς παῖδες μὴ προσκυνήσαντες τῇ",
+      "en": "«The three youths who did not make obeisance to the"
+    },
+    {
+      "col": 124,
+      "grc": "[b: A] σιωπὴν τῶν ποιουσῶν τὴν διάστασιν φωνῶν οἰκονομοῦντα. Θʹ.",
+      "en": "the silence of the terms that make the dissension.» 9."
+    },
+    {
+      "col": 125,
+      "grc": "[b: A] Ἀπεκρίθη ὁ τοῦ Θεοῦ δοῦλος· Ὁ Θεὸς συγχωρήσει",
+      "en": "The servant of God answered: «God will forgive those who"
+    },
+    {
+      "col": 128,
+      "grc": "[b: A] γενέσθαι κακῶς. Καὶ πολλὰ ἄλλα ἐρωτηθεὶς, καὶ ἀποκριθεὶς",
+      "en": "was done wrongly.» And having been asked many other things,"
+    },
+    {
+      "col": 129,
+      "grc": "[b: A] ΙΕʹ. Ταῦτα ὅσα ἡ μνήμη κατέχει τὰ κεκινημένα",
+      "en": "15. These are the things moved and said, as far"
+    },
+    {
+      "col": 132,
+      "grc": "ΤΟΥ ΕΝ ΑΓΙΟΙΣ ΑΒΒΑ ΜΑΞΙΜΟΥ … ΠΡΟΣ ΑΝΑΣΤΑΣΙΟΝ ΜΟΝΑΖΟΝΤΑ Χθὲς",
+      "en": "TO ANASTASIUS THE MONK Yesterday, the eighteenth of the month,"
+    },
+    {
+      "col": 133,
+      "grc": "πατράσιν ἡμῶν ἁγίοις γνώριμα καταστῆσαι ταῦτα, τῆς αὐτῆς χάριν αἰτίας.",
+      "en": "the holy fathers there with him, for the same reason."
+    },
+    {
+      "col": 134,
+      "grc": "orthodoxam fidem. Magnus enim in toto mundo timor habetur, cum",
+      "en": "Fathers. For great fear is felt in the whole world,"
+    },
+    {
+      "col": 135,
+      "grc": "[b: A] compositam aut subsistentialem, aut deivirilem, aut unitoriam propriam",
+      "en": "his own will and operation, composite or subsistential or theandric"
+    },
+    {
+      "col": 136,
+      "grc": "apocrisiarios. Unam super duas, id est, tres secum praedicant in",
+      "en": "With them they proclaim one over two, that is, three"
+    },
+    {
+      "col": 137,
+      "grc": "[b: A] τῶν φοβουμένων αὐτόν· μήπως συνήθως οἱ ἐχθροὶ τῆς",
+      "en": "mouth of those who fear him; [n: Ephes. vi, 19.]"
+    },
+    {
+      "col": 140,
+      "grc": "[b: A] Ἡ γὰρ ὑπομονὴ, δοκιμῆς ἔργον ἐστὶν ἐφ᾿ ἑκάστου",
+      "en": "devil. For patience is the work of testing in each"
+    },
+    {
+      "col": 141,
+      "grc": "[b: A] τεθεῖσιπροσκόμμασι, καὶ τοῖς τεθεικόσιν αὐτὰ σεμνύνωνται οἱ πρόεδροι",
+      "en": "pride themselves on the stumbling-blocks laid and on those who"
+    },
+    {
+      "col": 144,
+      "grc": "[b: A] ὁ δὲ Κύριος ἡμῶν καὶ Θεὸς (ἱλάσθητι, Κύριε)",
+      "en": "operation, but our Lord and God (be merciful, Lord!) has"
+    },
+    {
+      "col": 145,
+      "grc": "[b: A] προφήτας, καὶ διδασκάλους δεχόμενος, Θεὸν δέχεται· οὕτως καὶ",
+      "en": "prophets and teachers receives God, so also he who receives"
+    },
+    {
+      "col": 148,
+      "grc": "[b: A] Πατέρων, Διονυσίου τοῦ πάπα Ῥώμης καὶ Διονυσίου τοῦ",
+      "en": "Fathers, Dionysius the pope of Rome and Dionysius of Alexandria"
+    },
+    {
+      "col": 149,
+      "grc": "[b: A] εἶπε· Τί πρὸς ταῦτα λέγεις; ΜΑΞ. Εἰσὶ τινες",
+      "en": "he said: What dost thou say to this? MAXIMUS. There"
+    },
+    {
+      "col": 152,
+      "grc": "[b: A] συμβαίνει δὲ κατὰ τὴν ὑπόστασιν τῷ Πατρὶ καὶ",
+      "en": "agree with the Father and the Spirit in hypostasis, it"
+    },
+    {
+      "col": 153,
+      "grc": "[b: A] ἐνεργειῶν οὐκ εἶπον, φεύγοντες τὴν διαίρεσιν, ἀλλ᾿ ἄλλην",
+      "en": "operations, fleeing the division, but «other and other», and «divine"
+    },
+    {
+      "col": 156,
+      "grc": "[b: A] ΙΗʹ. ΘΕΟΔ. Τοῦτο πάντως γίνεται· ἀλλὰ δός μοι",
+      "en": "18. THEODOSIUS. This will certainly be done; but give me"
+    },
+    {
+      "col": 157,
+      "grc": "[b: A] Υἱὸν ἔχοντι θέλησιν, εἴπερ οὐ ταυτόν ἐστιν ἕνωσις",
+      "en": "Son having volition: if indeed union and nature are not"
+    },
+    {
+      "col": 160,
+      "grc": "[b: A] ΚΒʹ. Ὧν ἀκούσας Θεοδόσιος ὁ ἐπίσκοπος, ἔδοξε μετὰ",
+      "en": "22. Hearing this, Theodosius the bishop, with the rest who"
+    },
+    {
+      "col": 161,
+      "grc": "[b: A] καὶ τὸ εἶναι αὐτὸν προγονικὸν ἡμῶν, καὶ γενόμενον",
+      "en": "and of his being one of our forefathers' own, and"
+    },
+    {
+      "col": 164,
+      "grc": "[b: A] ζωοποιῶν μυστηρίων τοῦ ζωοποιοῦ σώματος καὶ αἵματος τοῦ",
+      "en": "life-giving mysteries of the life-giving body and blood of Christ;"
+    },
+    {
+      "col": 165,
+      "grc": "[b: A] ΚΗʹ. Καὶ ἀποκριθεὶς ὁ ἀββᾶς Μάξιμος, εἶπεν· Ἐὰν",
+      "en": "28. And abba Maximus answered and said: If you believe"
+    },
+    {
+      "col": 168,
+      "grc": "[b: A] ἠκούσαμεν. Οὗτος γὰρ πέπρακεν ἑαυτὸν τῷ Σατανᾶ. Καὶ",
+      "en": "we have heard. For this man has sold himself to"
+    },
+    {
+      "col": 169,
+      "grc": "[b: A] ἀποστόλων καὶ προφητῶν. καὶ τοῦ ἀπείρου δήμου τῶν",
+      "en": "apostles and prophets, and from the countless people of the"
+    },
+    {
+      "col": 172,
+      "grc": "[b: A] ταῖς αὐστηραῖς τῶν νόμων καθυποβληθῆναι ποιναῖς· εἰ καὶ",
+      "en": "to subject you to the severe penalties of the laws:"
+    },
+    {
+      "col": 171,
+      "grc": "Gloria tibi, unigenite Deus, Verbum Patris et uniconsubstantialis Trinitatis, qui",
+      "en": "[nt: From Anastasius: whether he added it himself, or only"
+    },
+    {
+      "col": 173,
+      "grc": "[b: A] ad Theodosium presbyterum Gangrensem et monachum, in sancta",
+      "en": "to Theodosius, presbyter of Gangra and monk, settled in the"
+    },
+    {
+      "col": 174,
+      "grc": "namque Kalendarum Augustarum deducti sumus utrique per jussionem tunc principis,",
+      "en": "day before the Kalends of August we were both led,"
+    },
+    {
+      "col": 175,
+      "grc": "receptum a jam memorato castro Phustuensium. Et post annum ex",
+      "en": "received from the aforementioned fortress of the Phustuenses. And after"
+    },
+    {
+      "col": 176,
+      "grc": "[b: A] sanctissimæ illius Ecclesiæ fuit, venientem in hanc regionem,",
+      "en": "of that most holy Church, coming into this country, as"
+    },
+    {
+      "col": 177,
+      "grc": "ut bonum ; et apud eum cause malorum virtutes sunt",
+      "en": "as good; and with him the causes of evils are"
+    },
+    {
+      "col": 178,
+      "grc": "misericordiæ suæ gloriam et salutem nostram. Vosque Deo honorabiles, et",
+      "en": "mercy and to our salvation. You, God-honoured ones, and all"
+    },
+    {
+      "col": 179,
+      "grc": "[b: A] XVI. Porro, hi qui unam et duas voluntates",
+      "en": "XVI. Moreover, those who dogmatize one and two wills and"
+    },
+    {
+      "col": 180,
+      "grc": "prædicare volunt ; sed et tres voluntates et tres operationes,",
+      "en": "to preach [them] at once; but they also bring him"
+    },
+    {
+      "col": 181,
+      "grc": "Τοῦ αὐτοῦ ἐκ τοῦ αὐτοῦ λόγου βʹ. ΙΗʹ. Γέγονεν οὖν",
+      "en": "*Of the same, from the same discourse, 2.* 18. «He"
+    },
+    {
+      "col": 184,
+      "grc": "[b: A] τὸ παντελῶς ἀνείκαστον, διὰ τῆς σωματικῆς ἡμῶν γλώσσης,",
+      "en": "at what is altogether beyond guessing, the rational power of"
+    },
+    {
+      "col": 185,
+      "grc": "[b: A] ἄνθρωπος, ὁ Χριστός; Ποίαν δὲ κατ᾿ αὐτοὺς ἕξει",
+      "en": "man at once by nature? And what existence will he"
+    },
+    {
+      "col": 188,
+      "grc": "[b: A] τὸ πᾶν, ὁ τῶν ὅλων δημιουργὸς ἐκ τῆς",
+      "en": "unchangeableness, the creator of all, from the all-holy ever-virgin Mary,"
+    },
+    {
+      "col": 187,
+      "grc": "Syllogismi de suppositis divinitus sapientibus testimoniis, et aliis, ejusdemque sancti",
+      "en": "*Syllogisms on the divinely wise testimonies set out above, and"
+    },
+    {
+      "col": 189,
+      "grc": "versantur, donec utrumque intra propriam naturalem inconvertibilitatem manet. Et item",
+      "en": "into the same nature and natural power or operation, so"
+    },
+    {
+      "col": 190,
+      "grc": "abnegant et abjiciunt, atque impiam et alienam a Christianico dogmate",
+      "en": "tles and teachers, or even (to speak more truly) the"
+    },
+    {
+      "col": 191,
+      "grc": "dicuntur, aliam unam nescio unde fingentes confiteri volunt ; et",
+      "en": "said [to be] in our Saviour Christ, feigning another one"
+    },
+    {
+      "col": 192,
+      "grc": "XXXI. Æquale quippe ex diametro et simile malum est cum",
+      "en": "XXXI. For it is an evil equal and alike, diametrically,"
+    },
+    {
+      "col": 193,
+      "grc": "tantum quemadmodum naturas, sic etiam et duas voluntates et totidem",
+      "en": "as natures, so also two wills and as many operations"
+    },
+    {
+      "col": 194,
+      "grc": "[b: A] errorem, verum etiam et propter instabilitatem et absurditatem",
+      "en": "error, but also on account of the instability and absurdity"
+    },
+    {
+      "col": 195,
+      "grc": "[b: A] quanquam ab intus ex ipso fuerit fundamento rescisa,",
+      "en": "although it had been cut out from within, from its"
+    },
+    {
+      "col": 196,
+      "grc": "videlicet et Mezembriæ patratis, plurimisque conversis ad fidem et illuminatis.",
+      "en": "and Mesembria, and very many converted to the faith and"
+    },
+    {
+      "col": 197,
+      "grc": "bere, qui pergebamus illuc ad visitationem et adorationem ejus, et",
+      "en": "to us, who were going there to visit and venerate"
+    },
+    {
+      "col": 198,
+      "grc": "[b: A] semper et solam sanctam catholicam et apostolicam gloriosam",
+      "en": "ever and sole, holy, catholic and apostolic, glorious Church of"
+    },
+    {
+      "col": 199,
+      "grc": "[b: A] mons super terram non est, difficultatem, et tempus",
+      "en": "no higher mountain is on earth, the difficulty, and the"
+    },
+    {
+      "col": 200,
+      "grc": "nobis ex parentum benedictione sicut in Domino; ut autem verius",
+      "en": "the blessing of our parents, as in the Lord; or,"
+    },
+    {
+      "col": 201,
+      "grc": "ter sine fastidio contra impietatem et pro pietate labores plurimos",
+      "en": "without distaste their very many labours against impiety and for"
+    },
+    {
+      "col": 202,
+      "grc": "[b: A] nequitiam, et finis seditionis fiat et terminus hujuscemodi",
+      "en": "wickedness; and that there may be an end of the"
+    },
+    {
+      "col": 204,
+      "grc": "[b: A] καὶ βλέπει τὸ φῶς σκότος, καὶ τὸ σκότος",
+      "en": "and it sees the light as darkness, and the darkness"
+    },
+    {
+      "col": 205,
+      "grc": "[b: A] Δεξιὰν, Θεοῦ ἀλήθειαν λέγω, ἐκτέμνεις, καὶ Τὰ ἅγια",
+      "en": "The right hand, the truth of God I mean, thou"
+    },
+    {
+      "col": 208,
+      "grc": "[b: A] θεορρῆμον τρισμάκαρ. Θεὸς γὰρ ἦν ἑκάτερα κινῶν καὶ",
+      "en": "speaker of divine words, thrice-blessed. For God it was who"
+    },
+    {
+      "col": 209,
+      "grc": "[b: A] ἐκ μαζῶν θηλάζουσα, τὰ μητέρων οὐχ ὑφἱστασαι. Κάθισμα.",
+      "en": "of all suckling from thy breasts, the things of mothers"
+    },
+    {
+      "col": 212,
+      "grc": "[b: A] παραδόξως ἀποκαταστῆναι τὴν γλῶτταν, καὶ τρανῶς φθέγγεσθαι, μέχρις",
+      "en": "his tongue was wondrously restored, and he spoke clearly as"
+    },
+    {
+      "col": 213,
+      "grc": "[b: A] πάλαι Μωσῆς, Θεομῆτερ Παρθένε, τὴν θεόδεκτον προτυποῦσαν γαστέρα",
+      "en": "Moses of old, Mother of God, Virgin, the God-receiving womb"
+    },
+    {
+      "col": 216,
+      "grc": "[b: A] Πνεύματος, Πάτερ ὅσιε, πρέσβευε Χριστῷ τῷ Θεῷ σωθῆναι",
+      "en": "Spirit, venerable Father, intercede with Christ God that our souls"
+    },
+    {
+      "col": 217,
+      "grc": "[b: A] Δόξα. Ἦχος γʹ. Τὴν ὡραιότητα. Τὰ κατορθώματα τῆς",
+      "en": "*Glory. Third tone. «The beauty».* The achievements of thy way"
+    },
+    {
+      "col": 220,
+      "grc": "[b: A] Θεοῦ δὲ σαρκωθέντος, δύο φύσεις, θελήσεις ἐνεργείας ἐκήρυξας·",
+      "en": "operation; but of God incarnate, two natures, volitions, operations thou"
+    },
+    {
+      "col": 221,
+      "grc": "[b: A] Αἴδεται ἐν κόσμῳ ἡ ἔνθεος παῤῥησία καὶ τὸ",
+      "en": "Sung in the world is the inspired boldness and the"
+    }
+  ],
+  "heads": [],
+  "scripture": [
+    {
+      "refKey": "Matt.7.2",
+      "refDisplay": "Matth. vii, 2.",
+      "column": "112",
+      "chunk": 1,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Matt.18.7",
+      "refDisplay": "Matth. xviii, 7",
+      "column": "112",
+      "chunk": 1,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Ps.18.3",
+      "refDisplay": "Psal. xviii, 3.",
+      "column": "116",
+      "chunk": 1,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Ps.134.6",
+      "refDisplay": "Psal. cxxxiv, 6.",
+      "column": "116",
+      "chunk": 1,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Heb.7.3",
+      "refDisplay": "Hebr. vii, 3.",
+      "column": "117",
+      "chunk": 2,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Gal.1.8",
+      "refDisplay": "Galat. i, 8",
+      "column": "121",
+      "chunk": 2,
+      "bandsInColumn": [
+        "a",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Matt.8.25",
+      "refDisplay": "Matth. viii, 25.",
+      "column": "129",
+      "chunk": 3,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Matt.10.16",
+      "refDisplay": "Matth. x, 16.",
+      "column": "129",
+      "chunk": 3,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Matt.7.13",
+      "refDisplay": "Matth. vii, 13",
+      "column": "129",
+      "chunk": 3,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Matt.16.18",
+      "refDisplay": "Matth. xvi, 18.",
+      "column": "132",
+      "chunk": 3,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c"
+      ]
+    },
+    {
+      "refKey": "Eph.6.19",
+      "refDisplay": "Ephes. vi, 19.",
+      "column": "137",
+      "chunk": 5,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Rom.5.4",
+      "refDisplay": "Rom. v, 4.",
+      "column": "140",
+      "chunk": 5,
+      "bandsInColumn": [
+        "a",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Eph.4.11",
+      "refDisplay": "Ephes. iv, 11.",
+      "column": "144",
+      "chunk": 5,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c"
+      ]
+    },
+    {
+      "refKey": "Mark.13.37",
+      "refDisplay": "Marc. xiii, 37.",
+      "column": "144",
+      "chunk": 5,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c"
+      ]
+    },
+    {
+      "refKey": "Matt.10.40",
+      "refDisplay": "Matth. x, 40.",
+      "column": "144",
+      "chunk": 5,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c"
+      ]
+    },
+    {
+      "refKey": "2Thess.2.3-2Thess.2.4",
+      "refDisplay": "II Thess. ii, 3, 4.",
+      "column": "145",
+      "chunk": 6,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Ps.118.2",
+      "refDisplay": "Psal. cxviii, 2.",
+      "column": "149",
+      "chunk": 6,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Ps.118.2",
+      "refDisplay": "ibid. 34.",
+      "antecedent": "Psal. cxviii, 2.",
+      "antecedentColumn": "149",
+      "ibidResolved": true,
+      "column": "149",
+      "chunk": 6,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Prov.1.6",
+      "refDisplay": "Prov. i, 6.",
+      "column": "149",
+      "chunk": 6,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "John.5.39",
+      "refDisplay": "Joan. v, 39.",
+      "column": "149",
+      "chunk": 6,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "1Pet.1.10",
+      "refDisplay": "I Petr. i, 10.",
+      "column": "149",
+      "chunk": 6,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "2Cor.3.6",
+      "refDisplay": "II Cor. iii, 6.",
+      "column": "149",
+      "chunk": 6,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Matt.10.32",
+      "refDisplay": "Matth. x, 32.",
+      "column": "165",
+      "chunk": 9,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Rom.10.10",
+      "refDisplay": "Rom. x, 10.",
+      "column": "165",
+      "chunk": 9,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    }
+  ],
+  "fontes": [],
+  "unparsed": [],
+  "bands": [
+    {
+      "column": "109",
+      "band": "c",
+      "chunk": 1
+    },
+    {
+      "column": "112",
+      "band": "a",
+      "chunk": 1
+    },
+    {
+      "column": "112",
+      "band": "b",
+      "chunk": 1
+    },
+    {
+      "column": "112",
+      "band": "c",
+      "chunk": 1
+    },
+    {
+      "column": "112",
+      "band": "d",
+      "chunk": 1
+    },
+    {
+      "column": "113",
+      "band": "a",
+      "chunk": 1
+    },
+    {
+      "column": "113",
+      "band": "b",
+      "chunk": 1
+    },
+    {
+      "column": "113",
+      "band": "c",
+      "chunk": 1
+    },
+    {
+      "column": "113",
+      "band": "d",
+      "chunk": 1
+    },
+    {
+      "column": "116",
+      "band": "a",
+      "chunk": 1
+    },
+    {
+      "column": "116",
+      "band": "b",
+      "chunk": 1
+    },
+    {
+      "column": "116",
+      "band": "c",
+      "chunk": 1
+    },
+    {
+      "column": "116",
+      "band": "d",
+      "chunk": 1
+    },
+    {
+      "column": "117",
+      "band": "a",
+      "chunk": 2
+    },
+    {
+      "column": "117",
+      "band": "b",
+      "chunk": 2
+    },
+    {
+      "column": "117",
+      "band": "c",
+      "chunk": 2
+    },
+    {
+      "column": "117",
+      "band": "d",
+      "chunk": 2
+    },
+    {
+      "column": "120",
+      "band": "a",
+      "chunk": 2
+    },
+    {
+      "column": "120",
+      "band": "b",
+      "chunk": 2
+    },
+    {
+      "column": "120",
+      "band": "c",
+      "chunk": 2
+    },
+    {
+      "column": "120",
+      "band": "d",
+      "chunk": 2
+    },
+    {
+      "column": "121",
+      "band": "a",
+      "chunk": 2
+    },
+    {
+      "column": "121",
+      "band": "c",
+      "chunk": 2
+    },
+    {
+      "column": "121",
+      "band": "d",
+      "chunk": 2
+    },
+    {
+      "column": "124",
+      "band": "a",
+      "chunk": 2
+    },
+    {
+      "column": "124",
+      "band": "b",
+      "chunk": 2
+    },
+    {
+      "column": "124",
+      "band": "c",
+      "chunk": 2
+    },
+    {
+      "column": "124",
+      "band": "d",
+      "chunk": 2
+    },
+    {
+      "column": "125",
+      "band": "a",
+      "chunk": 3
+    },
+    {
+      "column": "125",
+      "band": "b",
+      "chunk": 3
+    },
+    {
+      "column": "125",
+      "band": "c",
+      "chunk": 3
+    },
+    {
+      "column": "125",
+      "band": "d",
+      "chunk": 3
+    },
+    {
+      "column": "128",
+      "band": "a",
+      "chunk": 3
+    },
+    {
+      "column": "128",
+      "band": "b",
+      "chunk": 3
+    },
+    {
+      "column": "128",
+      "band": "c",
+      "chunk": 3
+    },
+    {
+      "column": "128",
+      "band": "d",
+      "chunk": 3
+    },
+    {
+      "column": "129",
+      "band": "a",
+      "chunk": 3
+    },
+    {
+      "column": "129",
+      "band": "b",
+      "chunk": 3
+    },
+    {
+      "column": "129",
+      "band": "c",
+      "chunk": 3
+    },
+    {
+      "column": "129",
+      "band": "d",
+      "chunk": 3
+    },
+    {
+      "column": "132",
+      "band": "a",
+      "chunk": 3
+    },
+    {
+      "column": "132",
+      "band": "b",
+      "chunk": 3
+    },
+    {
+      "column": "132",
+      "band": "c",
+      "chunk": 3
+    },
+    {
+      "column": "135",
+      "band": "a",
+      "chunk": 4
+    },
+    {
+      "column": "137",
+      "band": "a",
+      "chunk": 5
+    },
+    {
+      "column": "137",
+      "band": "b",
+      "chunk": 5
+    },
+    {
+      "column": "137",
+      "band": "c",
+      "chunk": 5
+    },
+    {
+      "column": "137",
+      "band": "d",
+      "chunk": 5
+    },
+    {
+      "column": "140",
+      "band": "a",
+      "chunk": 5
+    },
+    {
+      "column": "140",
+      "band": "c",
+      "chunk": 5
+    },
+    {
+      "column": "140",
+      "band": "d",
+      "chunk": 5
+    },
+    {
+      "column": "141",
+      "band": "a",
+      "chunk": 5
+    },
+    {
+      "column": "141",
+      "band": "b",
+      "chunk": 5
+    },
+    {
+      "column": "141",
+      "band": "c",
+      "chunk": 5
+    },
+    {
+      "column": "141",
+      "band": "d",
+      "chunk": 5
+    },
+    {
+      "column": "144",
+      "band": "a",
+      "chunk": 5
+    },
+    {
+      "column": "144",
+      "band": "b",
+      "chunk": 5
+    },
+    {
+      "column": "144",
+      "band": "c",
+      "chunk": 5
+    },
+    {
+      "column": "145",
+      "band": "a",
+      "chunk": 6
+    },
+    {
+      "column": "145",
+      "band": "b",
+      "chunk": 6
+    },
+    {
+      "column": "145",
+      "band": "c",
+      "chunk": 6
+    },
+    {
+      "column": "145",
+      "band": "d",
+      "chunk": 6
+    },
+    {
+      "column": "148",
+      "band": "a",
+      "chunk": 6
+    },
+    {
+      "column": "148",
+      "band": "b",
+      "chunk": 6
+    },
+    {
+      "column": "148",
+      "band": "c",
+      "chunk": 6
+    },
+    {
+      "column": "148",
+      "band": "d",
+      "chunk": 6
+    },
+    {
+      "column": "149",
+      "band": "a",
+      "chunk": 6
+    },
+    {
+      "column": "149",
+      "band": "b",
+      "chunk": 6
+    },
+    {
+      "column": "149",
+      "band": "c",
+      "chunk": 6
+    },
+    {
+      "column": "149",
+      "band": "d",
+      "chunk": 6
+    },
+    {
+      "column": "152",
+      "band": "a",
+      "chunk": 7
+    },
+    {
+      "column": "152",
+      "band": "b",
+      "chunk": 7
+    },
+    {
+      "column": "152",
+      "band": "c",
+      "chunk": 7
+    },
+    {
+      "column": "152",
+      "band": "d",
+      "chunk": 7
+    },
+    {
+      "column": "153",
+      "band": "a",
+      "chunk": 7
+    },
+    {
+      "column": "153",
+      "band": "b",
+      "chunk": 7
+    },
+    {
+      "column": "153",
+      "band": "c",
+      "chunk": 7
+    },
+    {
+      "column": "153",
+      "band": "d",
+      "chunk": 7
+    },
+    {
+      "column": "156",
+      "band": "a",
+      "chunk": 7
+    },
+    {
+      "column": "156",
+      "band": "b",
+      "chunk": 7
+    },
+    {
+      "column": "156",
+      "band": "c",
+      "chunk": 7
+    },
+    {
+      "column": "157",
+      "band": "a",
+      "chunk": 8
+    },
+    {
+      "column": "157",
+      "band": "b",
+      "chunk": 8
+    },
+    {
+      "column": "157",
+      "band": "c",
+      "chunk": 8
+    },
+    {
+      "column": "157",
+      "band": "d",
+      "chunk": 8
+    },
+    {
+      "column": "160",
+      "band": "a",
+      "chunk": 8
+    },
+    {
+      "column": "160",
+      "band": "b",
+      "chunk": 8
+    },
+    {
+      "column": "160",
+      "band": "c",
+      "chunk": 8
+    },
+    {
+      "column": "161",
+      "band": "a",
+      "chunk": 8
+    },
+    {
+      "column": "161",
+      "band": "b",
+      "chunk": 8
+    },
+    {
+      "column": "161",
+      "band": "c",
+      "chunk": 8
+    },
+    {
+      "column": "161",
+      "band": "d",
+      "chunk": 8
+    },
+    {
+      "column": "164",
+      "band": "a",
+      "chunk": 8
+    },
+    {
+      "column": "164",
+      "band": "b",
+      "chunk": 8
+    },
+    {
+      "column": "164",
+      "band": "d",
+      "chunk": 8
+    },
+    {
+      "column": "165",
+      "band": "a",
+      "chunk": 9
+    },
+    {
+      "column": "165",
+      "band": "b",
+      "chunk": 9
+    },
+    {
+      "column": "165",
+      "band": "c",
+      "chunk": 9
+    },
+    {
+      "column": "165",
+      "band": "d",
+      "chunk": 9
+    },
+    {
+      "column": "168",
+      "band": "a",
+      "chunk": 9
+    },
+    {
+      "column": "168",
+      "band": "b",
+      "chunk": 9
+    },
+    {
+      "column": "168",
+      "band": "c",
+      "chunk": 9
+    },
+    {
+      "column": "168",
+      "band": "d",
+      "chunk": 9
+    },
+    {
+      "column": "169",
+      "band": "a",
+      "chunk": 9
+    },
+    {
+      "column": "169",
+      "band": "b",
+      "chunk": 9
+    },
+    {
+      "column": "169",
+      "band": "c",
+      "chunk": 9
+    },
+    {
+      "column": "169",
+      "band": "d",
+      "chunk": 9
+    },
+    {
+      "column": "172",
+      "band": "a",
+      "chunk": 9
+    },
+    {
+      "column": "172",
+      "band": "b",
+      "chunk": 9
+    },
+    {
+      "column": "173",
+      "band": "a",
+      "chunk": 10
+    },
+    {
+      "column": "174",
+      "band": "d",
+      "chunk": 10
+    },
+    {
+      "column": "176",
+      "band": "a",
+      "chunk": 11
+    },
+    {
+      "column": "176",
+      "band": "b",
+      "chunk": 11
+    },
+    {
+      "column": "176",
+      "band": "d",
+      "chunk": 11
+    },
+    {
+      "column": "178",
+      "band": "b",
+      "chunk": 11
+    },
+    {
+      "column": "179",
+      "band": "a",
+      "chunk": 12
+    },
+    {
+      "column": "180",
+      "band": "b",
+      "chunk": 13
+    },
+    {
+      "column": "180",
+      "band": "c",
+      "chunk": 13
+    },
+    {
+      "column": "180",
+      "band": "d",
+      "chunk": 13
+    },
+    {
+      "column": "181",
+      "band": "b",
+      "chunk": 13
+    },
+    {
+      "column": "181",
+      "band": "c",
+      "chunk": 13
+    },
+    {
+      "column": "181",
+      "band": "d",
+      "chunk": 13
+    },
+    {
+      "column": "184",
+      "band": "a",
+      "chunk": 13
+    },
+    {
+      "column": "184",
+      "band": "b",
+      "chunk": 13
+    },
+    {
+      "column": "184",
+      "band": "c",
+      "chunk": 13
+    },
+    {
+      "column": "184",
+      "band": "d",
+      "chunk": 13
+    },
+    {
+      "column": "185",
+      "band": "a",
+      "chunk": 13
+    },
+    {
+      "column": "185",
+      "band": "b",
+      "chunk": 13
+    },
+    {
+      "column": "185",
+      "band": "c",
+      "chunk": 13
+    },
+    {
+      "column": "185",
+      "band": "d",
+      "chunk": 13
+    },
+    {
+      "column": "188",
+      "band": "a",
+      "chunk": 13
+    },
+    {
+      "column": "188",
+      "band": "b",
+      "chunk": 13
+    },
+    {
+      "column": "188",
+      "band": "d",
+      "chunk": 14
+    },
+    {
+      "column": "189",
+      "band": "a",
+      "chunk": 14
+    },
+    {
+      "column": "190",
+      "band": "d",
+      "chunk": 14
+    },
+    {
+      "column": "192",
+      "band": "c",
+      "chunk": 15
+    },
+    {
+      "column": "194",
+      "band": "a",
+      "chunk": 15
+    },
+    {
+      "column": "195",
+      "band": "a",
+      "chunk": 16
+    },
+    {
+      "column": "196",
+      "band": "c",
+      "chunk": 16
+    },
+    {
+      "column": "197",
+      "band": "d",
+      "chunk": 17
+    },
+    {
+      "column": "198",
+      "band": "a",
+      "chunk": 17
+    },
+    {
+      "column": "199",
+      "band": "a",
+      "chunk": 17
+    },
+    {
+      "column": "202",
+      "band": "a",
+      "chunk": 18
+    },
+    {
+      "column": "201",
+      "band": "d",
+      "chunk": 19
+    },
+    {
+      "column": "204",
+      "band": "a",
+      "chunk": 19
+    },
+    {
+      "column": "204",
+      "band": "b",
+      "chunk": 19
+    },
+    {
+      "column": "204",
+      "band": "c",
+      "chunk": 19
+    },
+    {
+      "column": "205",
+      "band": "a",
+      "chunk": 19
+    },
+    {
+      "column": "205",
+      "band": "b",
+      "chunk": 19
+    },
+    {
+      "column": "205",
+      "band": "c",
+      "chunk": 19
+    },
+    {
+      "column": "205",
+      "band": "d",
+      "chunk": 19
+    },
+    {
+      "column": "208",
+      "band": "a",
+      "chunk": 19
+    },
+    {
+      "column": "208",
+      "band": "b",
+      "chunk": 19
+    },
+    {
+      "column": "208",
+      "band": "c",
+      "chunk": 19
+    },
+    {
+      "column": "208",
+      "band": "d",
+      "chunk": 19
+    },
+    {
+      "column": "209",
+      "band": "a",
+      "chunk": 19
+    },
+    {
+      "column": "209",
+      "band": "b",
+      "chunk": 19
+    },
+    {
+      "column": "209",
+      "band": "c",
+      "chunk": 19
+    },
+    {
+      "column": "209",
+      "band": "d",
+      "chunk": 19
+    },
+    {
+      "column": "212",
+      "band": "a",
+      "chunk": 20
+    },
+    {
+      "column": "212",
+      "band": "b",
+      "chunk": 20
+    },
+    {
+      "column": "212",
+      "band": "c",
+      "chunk": 20
+    },
+    {
+      "column": "212",
+      "band": "d",
+      "chunk": 20
+    },
+    {
+      "column": "213",
+      "band": "a",
+      "chunk": 20
+    },
+    {
+      "column": "213",
+      "band": "b",
+      "chunk": 20
+    },
+    {
+      "column": "213",
+      "band": "c",
+      "chunk": 20
+    },
+    {
+      "column": "213",
+      "band": "d",
+      "chunk": 20
+    },
+    {
+      "column": "216",
+      "band": "a",
+      "chunk": 20
+    },
+    {
+      "column": "216",
+      "band": "b",
+      "chunk": 20
+    },
+    {
+      "column": "216",
+      "band": "c",
+      "chunk": 20
+    },
+    {
+      "column": "216",
+      "band": "d",
+      "chunk": 20
+    },
+    {
+      "column": "217",
+      "band": "a",
+      "chunk": 20
+    },
+    {
+      "column": "217",
+      "band": "b",
+      "chunk": 20
+    },
+    {
+      "column": "217",
+      "band": "c",
+      "chunk": 20
+    },
+    {
+      "column": "217",
+      "band": "d",
+      "chunk": 20
+    },
+    {
+      "column": "220",
+      "band": "a",
+      "chunk": 20
+    },
+    {
+      "column": "220",
+      "band": "b",
+      "chunk": 20
+    },
+    {
+      "column": "220",
+      "band": "c",
+      "chunk": 20
+    },
+    {
+      "column": "220",
+      "band": "d",
+      "chunk": 20
+    },
+    {
+      "column": "221",
+      "band": "a",
+      "chunk": 20
+    },
+    {
+      "column": "221",
+      "band": "b",
+      "chunk": 20
+    }
+  ],
+  "proseNotes": [],
+  "cruces": {
+    "count": 423,
+    "file": "src/english/maximus-confessor-acta/cruces.md"
+  },
+  "note": "Citations harvested from the ENGLISH chunks — a PG work's Greek source (Calfa, or our own plate OCR of the Greek column) carries no note layer, so Migne's footnotes reach the corpus only through the translator's [n: …] markers. Columns indexed with Greek+English incipits. Pattern-4 [f: …] locators are not harvested for PG (no validating Latin twin).",
+  "indexed": null
+}

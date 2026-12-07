@@ -23,11 +23,12 @@ ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 work = sys.argv[1]; DRY = '--dry' in sys.argv
 T = os.path.join(ROOT, 'translate', work); K = os.path.join(ROOT, 'raw/kraken', work); V = f'{T}/verify'
 nfc = lambda s: ud.normalize('NFC', s)
+ACTA = (work == 'maximus-acta')      # Maximus, Acta (2026-12-07): the guarded branch; every other work runs exactly as before
 
 # ---- chunks: scaffold with `pages:` and no `range:` ----
 CHUNKS = []
 for f in sorted(os.listdir(T)):
-    m = re.match(r'([a-z]+-\d{3})\.md$', f)
+    m = re.match(r'([a-z]+-\d{3}b?)\.md$' if ACTA else r'([a-z]+-\d{3})\.md$', f)
     if not m: continue
     s = open(f'{T}/{f}').read()
     if re.search(r'^pages:', s, re.M) and not re.search(r'range:', s): CHUNKS.append(m.group(1))
@@ -41,6 +42,14 @@ FOOT_DROPS = {'p0216.L.58', 'p0216.R.58', 'p0218.L.58', 'p0218.R.58', 'p0220.L.4
               'p0088.R.58'}   # Maximus mo-015: Combefis's footnote 91 (full width under both columns), not Maximus's text
 CALL = re.compile(r'\(\d+(?:[-·]\d+)?\)|\s*(?:\*+|[“„]+)(?=[\s.,;:?!»]|$)')   # numbered calls, plus asterisk/quote marks no stray row logged
 OFFS = [0, 1, -1, 2, -2, 3, -3]
+if ACTA:
+    DROPS = set(); FOOT_DROPS = set()
+    # lettered / numeral / asterisk note calls (Combefis's), recorded in LATIN-CALLS.tsv: (a) (b) (e) (4) (5), a broken «(a.», runs of asterisks (**, *!*, *'), a raised numeral
+    CALL = re.compile(r'\s*\((?:[a-z]|\d{1,3})\)|\s*\([a-z]\.(?=\s*$)|\s*\(\d+(?:[-·]\d+)?\)|\s*\*{1,3}[!\'"]?\*?(?=[\s.,;:?!»)]|$)|\s*[⁰¹²³⁴⁵⁶⁷⁸⁹]+')
+    NUMERAL = re.compile(r'\s*\[[IlixvXLjV]{2,8}\]')        # Migne's bracketed roman section numerals ([xliij], [Ixix]): apparatus, dropped
+    FILL = re.compile(r'\[w9284:\s*([^\]]*)\]')
+    # fills the image check WITHDREW (the plate does not print them): they come OUT; a confirmed fill only loses its bracket
+    WITHDRAWN = {'p0089.R.03', 'p0091.R.13', 'p0098.R.03', 'p0099.L.29', 'p0099.R.47', 'p0101.R.25', 'p0102.L.51', 'p0103.R.03', 'p0104.R.25'}
 
 def strip_map(s):
     """NFD, drop combining marks; return (stripped, index map back into s)"""
@@ -71,14 +80,14 @@ def find_in(text, part, start=0):
 class Chunk:
     def __init__(self, cid):
         self.cid = cid
-        md = [l for l in open(f'{T}/{cid}.md').read().split('\n') if re.match(r'p\d{4}\.[LR]\.\d+ \|', l)]
+        md = [l for l in open(f'{T}/{cid}.md').read().split('\n') if re.match(r'p\d{4}\.[LR]\.\d+a? \|', l)]
         ts = [l.split('\t') for l in open(f'{T}/{cid}.lines.tsv').read().split('\n')[1:] if l]
         assert len(md) == len(ts), cid
         self.lines = []
         for a, b in zip(md, ts):
             tag, text = a.split(' | ', 1)
             assert tag == b[0], (tag, b[0])
-            self.lines.append(dict(tag=tag, text=nfc(text), x1=int(b[1]), y1=int(b[2]), x2=int(b[3]), page=tag[1:5], col=tag[6], ln=int(tag[8:]), drop=None, head=None))
+            self.lines.append(dict(tag=tag, text=nfc(text), x1=int(b[1]), y1=int(b[2]), x2=int(b[3]), page=tag[1:5], col=tag[6], ln=int(tag[8:].rstrip('a')), drop=None, head=None))
         self.cols = {}
         for L in self.lines: self.cols.setdefault((L['page'], L['col']), []).append(L)
 
@@ -233,6 +242,7 @@ def apply_row(ch, tag, printed, target, rowkind):
         before = [L['text'] for L in cl]
         if i == 0: order_sets = [[base + o] for o in OFFS if 0 <= base + o < len(cl)]
         else:
+            if cur is None: cur = (base, 0)          # the first part was empty (acta): start from the row's own line
             lo = cur[0]; hi = min(len(cl), max(lo + 4, base + (ln2 - ln) + 4))
             order_sets = [list(range(lo, hi))]
         got = None
@@ -275,6 +285,12 @@ def table_rows(cid):
         out.append(dict(tag=c[0], printed=c[1], reading=c[2], sure=c[3], kind=c[4], why=c[5]))
     return out
 
+P2 = {}
+if ACTA and os.path.exists(f'{V}/LATIN-PASS2.tsv'):
+    for _r in csv.DictReader(open(f'{V}/LATIN-PASS2.tsv'), delimiter='\t'): P2[(_r['tag'], _r['printed'])] = _r
+
+HAND = list(csv.DictReader(open(f'{V}/LATIN-HAND.tsv'), delimiter='\t')) if ACTA and os.path.exists(f'{V}/LATIN-HAND.tsv') else []
+
 def run():
     rep = Counter(); applied = []; prints = []; calls = []; doubts = []; notfound = []
     ov_all = list(csv.DictReader(open(f'{V}/LATIN-OVERRIDES.tsv'), delimiter='\t'))
@@ -282,18 +298,37 @@ def run():
     os.makedirs(f'{K}/latin-checked', exist_ok=True)
     for cid in CHUNKS:
         ch = Chunk(cid)
+        seen_calls = set()
+        if ACTA:                                                   # record the calls as the SCAFFOLD prints them (table rows may blank some before the strip step)
+            for L in ch.lines:
+                for m in CALL.finditer(L['text']):
+                    pre = L['text'][:m.start()].split(); calls.append((cid, L['tag'], pre[-1] if pre else '', m.group().strip())); seen_calls.add((L['tag'], m.group().strip()))
         ic = list(csv.DictReader(open(f'{T}/IMAGE-CHECK-LATIN-{cid}.tsv'), delimiter='\t'))
+        if ACTA:                                                   # pass 2 replaces the `?` rows (by tag + printed; its chunk column says ac-015 for the ac-015b rows)
+            ic = [dict(P2[(r['tag'], r['printed'])], chunk=cid) if r['verdict'] == '?' and (r['tag'], r['printed']) in P2 else r for r in ic]
         ick = {(r['tag'], r['printed'].replace('\\|', '|')) for r in ic}
         ovk = {(r['tag'], r['printed']) for r in ov_all if r['chunk'] == cid}
+        covered = set()
+        if ACTA:                                                   # hand line fixes (LATIN-HAND.tsv) go in FIRST; `=COVERED` rows name the image-check / table rows they settle
+            for h in HAND:
+                if h['chunk'] != cid: continue
+                if h['to'] == '=COVERED': covered.add((h['tag'], h['from'])); continue
+                hl = next((L for L in ch.lines if L['tag'] == h['tag']), None)
+                if hl is None or h['from'] not in hl['text']:
+                    notfound.append((cid, h['tag'], h['from'], h['to'], 'NOT FOUND (hand fix)')); continue
+                hl['text'] = hl['text'].replace(h['from'], h['to'], 1); rep['hand line fixes'] += 1; applied.append((cid, h['tag'], h['from'], h['to'], 'applied', 'hand'))
         rows = []
         for r in ic:
             if r['verdict'] != 'R': continue
+            if ACTA and (r['reading'] or '').strip() == '(kept)': continue          # (kept) = the printed form stands: nothing to apply
             plate = re.search(r'plate=(.+?)(?:\s*\(|;|\s*$)', r['comment'] or '')
             if r['tag'] == 'p0219.L.19': to = 'mœroreque … emi-'     # spec: plate= names only the 2nd part
-            elif plate: to = nfc(plate.group(1).strip())
+            elif plate: to = nfc(plate.group(1).strip().replace('_', ' ') if ACTA else plate.group(1).strip())
             else: to = clean(r['reading'])
+            if ACTA: to = re.sub(r'-\s*[/|]\s*', '-', to)         # plate= marks a plate line break as «-/» or «-|»: the hyphen stands, the break is the line's own
             rows.append(('R', r['tag'], r['printed'], to))
         for r in table_rows(cid):
+            if ACTA and r['kind'] == 'stray' and re.fullmatch(r'[A-D]', r['printed']) and r['reading'] in ('—', ''): continue     # a gutter letter: the band step below reads it from the text (not blanked here)
             if r['kind'] in ('stray', 'space', 'heading'):
                 rd = 'D' if (r['tag'], r['printed']) == ('p0259.R.45', 'p') else r['reading']   # plate read: the lone p is the gutter D
                 rows.append(('table', r['tag'], r['printed'], rd))
@@ -309,6 +344,7 @@ def run():
             for r in csv.DictReader(open(rf), delimiter='\t'):
                 if r['chunk'] == cid: rows.append(('residue', r['tag'], r['printed'], r['latin']))
         for src, tag, pr, to in rows:
+            if (tag, pr) in covered: rep['rows covered by a hand fix'] += 1; applied.append((cid, tag, pr, to, 'covered', src)); continue
             st = apply_row(ch, tag, pr, to, src)
             rep[(src.split('-')[0] if src.startswith('override') else src, st.split(' ')[0] if not st.startswith('NOT') else 'NOT FOUND')] += 1
             applied.append((cid, tag, pr, to, st, src))
@@ -339,10 +375,18 @@ def run():
                 for i, t in enumerate(L['head']):
                     kept.append(dict(L, text=t, tag=L['tag'] if i == 0 else f"{L['tag']}+{i}", ishead=True))
             else: kept.append(dict(L, ishead=False))
+        if ACTA:                                                   # fills: withdrawn out, confirmed lose the bracket; bracketed roman numerals dropped
+            for L in kept:
+                def _fill(m, L=L):
+                    return '' if L['tag'] in WITHDRAWN else m.group(1)
+                if FILL.search(L['text']):
+                    L['text'] = re.sub(r'\s+', ' ', FILL.sub(_fill, L['text'])).strip(); rep['w9284 fills resolved'] += 1
+                if NUMERAL.search(L['text']): L['text'] = re.sub(r'\s+', ' ', NUMERAL.sub('', L['text'])).strip(); rep['bracketed numerals dropped'] += 1
         # note calls (furniture 3)
         for L in kept:
             for m in CALL.finditer(L['text']):
                 pre = L['text'][:m.start()].split()
+                if ACTA and (L['tag'], m.group().strip()) in seen_calls: continue
                 calls.append((cid, L['tag'], pre[-1] if pre else '', m.group().strip()))
             t = CALL.sub('', L['text']); L['text'] = re.sub(r'\s+', ' ', t).strip()
             t = L['text']

@@ -25,7 +25,7 @@ old = {}
 if os.path.exists(OUT):
     for r in csv.DictReader(open(OUT), delimiter='\t'): old[(r['tag'], r['token'])] = r['status']
 rows = []
-for f in sorted(glob.glob(f'{K}/so-*.tsv')):
+for f in sorted(glob.glob(f'{K}/' + ('ac' if work == 'maximus-acta' else 'so') + '-*.tsv')):
     lines = [l.rstrip('\n').split('\t', 1) for l in open(f) if l.strip()]
     cid = os.path.basename(f)[:-4]
     for i, (tag, text) in enumerate(lines):

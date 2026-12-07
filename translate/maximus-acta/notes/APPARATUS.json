@@ -1,0 +1,1657 @@
+{
+ "greek": {},
+ "greekLines": {},
+ "unplaced": [
+  {
+   "page": "p-0058",
+   "series": "lettered",
+   "marker": "a",
+   "markerState": "read",
+   "text": "Anast. coram principibus.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "principes",
+   "anchorLine": "Facte inter dominum abbatem Maximum et socium ejus atque principes (a) in secretario.",
+   "en": "Anastasius reads \"before the princes\" (coram principibus).",
+   "_file": "1",
+   "latinWord": "principes",
+   "chunks": [
+    "ac-001"
+   ]
+  },
+  {
+   "page": "p-0060",
+   "series": "lettered",
+   "marker": "a",
+   "markerState": "read",
+   "text": "Anast. legit γενομένου.",
+   "where": "foot",
+   "column": "greek",
+   "anchorWord": "λεγομένου",
+   "anchorLine": "Ἰωάννου τοῦ Κανδιδάτου λεγομένου (a), τὸν [...] Χιλᾶ, τὸν νῦν γαμβρὸν τοῦ κυροῦ",
+   "en": "Anastasius reads γενομένου (\"who was\") in place of the printed λεγομένου (\"called\").",
+   "_file": "1",
+   "greekWord": "λεγομένου",
+   "chunks": [
+    "ac-001"
+   ]
+  },
+  {
+   "page": "p-0060",
+   "series": "lettered",
+   "marker": "b",
+   "markerState": "read",
+   "text": "Anast. mutiens; at certe reddiderit butiens; tanquam bubonis lugubri digna voce. Malim legere βιτία et λεβία, quæ sint voces meæ Latinæ, undecunque venerit κακογραφία.",
+   "where": "foot",
+   "column": "greek",
+   "anchorWord": "βυτία",
+   "anchorLine": "μεταξὺ ἡμῶν ἐν Ῥώμῃ γενομένης περὶ τοῦ βασιλέως, διέσυρε τὸ λαλούμενον, βυτία (b) ποιῶν καὶ",
+   "en": "Anastasius has \"mutiens\"; but he should surely have rendered \"butiens\", as of an owl's mournful cry. The editor would rather read βιτία and λεβία, which are words of his own Latin, however the miswriting (κακογραφία) came about. (Printed t in this face resembles l; mutiens/butiens read by sense.)",
+   "_file": "1",
+   "greekWord": "βυτία",
+   "chunks": [
+    "ac-001"
+   ]
+  },
+  {
+   "page": "p-0063",
+   "series": "lettered",
+   "marker": "a",
+   "markerState": "read",
+   "text": "Male Morin. ex Rom., quæ postea sexta indict. facta est, sequiturque Baron.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "est",
+   "anchorLine": "est (a), sunt depositi et sacerdotio denudati, quam",
+   "en": "Morin has this wrongly, taking it from the Roman text, which was made afterwards, in the sixth indiction; and Baronius follows him.",
+   "_file": "1",
+   "latinWord": "est",
+   "chunks": [
+    "ac-002"
+   ]
+  },
+  {
+   "page": "p-0064",
+   "series": "numbered",
+   "marker": "10",
+   "markerState": "read",
+   "text": "Dan. iii, 18.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "adorarent",
+   "anchorLine": "non adorando statuam, cum hanc cuncti adora-rent 10. Non enim spectabant quæ erant aliorum,",
+   "en": null,
+   "_file": "1",
+   "latinWord": "adorarent",
+   "chunks": [
+    "ac-002"
+   ]
+  },
+  {
+   "page": "p-0064",
+   "series": "numbered",
+   "marker": "11",
+   "markerState": "read",
+   "text": "Dan. vi, 16.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "leonum",
+   "anchorLine": "rent. Sic et Daniel, missus in lacum leonum 11,",
+   "en": null,
+   "_file": "1",
+   "latinWord": "leonum",
+   "chunks": [
+    "ac-002"
+   ]
+  },
+  {
+   "page": "p-0064",
+   "series": "lettered",
+   "marker": "a",
+   "markerState": "read",
+   "text": "Sic Anast. Forte νεωτερίζοντας, innovantes.",
+   "where": "foot",
+   "column": "greek",
+   "anchorWord": "νομοθετοῦντας",
+   "anchorLine": "καὶ ἀγγέλους ἀναθεματίζει παρὰ τὸ κήρυγμά τι νο-μοθετοῦντας (a).",
+   "en": "So Anastasius reads (\"innovantes\"). Perhaps the Greek should be νεωτερίζοντας, \"innovating\".",
+   "readNote": "Greek word in the foot note is partly broken in the print; read as νεωτερίζοντας by letter-shapes (ν ε ω τ ε ρ ί ζ ο ν τ α ς)",
+   "_file": "1",
+   "greekWord": "νομοθετοῦντας",
+   "chunks": [
+    "ac-002"
+   ]
+  },
+  {
+   "page": "p-0065",
+   "series": "numbered",
+   "marker": null,
+   "markerState": "illegible",
+   "text": "Ephes. iv, 11.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "doctores",
+   "anchorLine": "tertio doctores 1?; perspicuum est quod ipse sit",
+   "en": null,
+   "unreadable": "raised mark is two glyphs, first a 1, second a blotted digit (3 or 8); the foot mark and the call in the text show the same pair; not completed from the sequence",
+   "_file": "1",
+   "latinWord": "doctores",
+   "chunks": [
+    "ac-002"
+   ]
+  },
+  {
+   "page": "p-0065",
+   "series": "lettered",
+   "marker": "a",
+   "markerState": "read",
+   "text": "Anast. Bellas., Mor. Bembas.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "Bebbas",
+   "anchorLine": "lulam tuam in Bebbas (a), et docentem te audivi :",
+   "en": "Anastasius has \"Bellas\"; Morin has \"Bembas\" (for the printed \"Bebbas\").",
+   "_file": "1",
+   "latinWord": "Bebbas",
+   "chunks": [
+    "ac-002"
+   ]
+  },
+  {
+   "page": "p-0066",
+   "series": "lettered",
+   "marker": "a",
+   "markerState": "read",
+   "text": "Id est, homo lascivus et mulierosus.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "thymelicus",
+   "anchorLine": "sed tribunus thymelicus (a).",
+   "en": "That is, a lascivious man, fond of women.",
+   "readNote": "foot key glyph is blotted and looks like (c)/(a); the call in the Latin text is a clear (a); word printed 'mulicrosus' with e/c confusion, read mulierosus",
+   "_file": "1",
+   "latinWord": "thymelicus",
+   "chunks": [
+    "ac-003"
+   ]
+  },
+  {
+   "page": "p-0069",
+   "series": "asterisk",
+   "marker": "*",
+   "markerState": "read",
+   "text": "Anast. addit discipulum suum.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "MONACHUM",
+   "anchorLine": "S. MAXIMI ABBATIS, AD ANASTASIUM MONACHUM *.",
+   "en": "Anastasius adds \"his disciple\" (to the title).",
+   "_file": "1",
+   "latinWord": "MONACHUM",
+   "chunks": [
+    "ac-003"
+   ]
+  },
+  {
+   "page": "p-0069",
+   "series": "lettered",
+   "marker": "a",
+   "markerState": "read",
+   "text": "Μεσοπεντηκ. legit Anastasius, quem et sequor. Nec enim satis quadrat, ut ipso die Pentecostes facta sit hæc allocutio, bene alio minus solemni, qualis ille Mediæpentecostes, nostris ignotus, antiquæ tamen Græcis venerationis.",
+   "where": "foot",
+   "column": "greek",
+   "anchorWord": "Πεντηκοστή",
+   "anchorLine": "Πεντηκοστὴ (a), ὁ πατριάρχης ἐδήλωσέ μοι λέγων·",
+   "en": "Anastasius reads \"Mid-Pentecost\" (Μεσοπεντηκοστή), whom the editor also follows. For it does not quite fit that this address was made on the day of Pentecost itself, which is a rather different and less solemn day, such as that Mid-Pentecost, unknown to us but of ancient observance among the Greeks.",
+   "_file": "1",
+   "greekWord": "Πεντηκοστή",
+   "chunks": [
+    "ac-003"
+   ]
+  },
+  {
+   "page": "p-0070",
+   "series": "lettered",
+   "marker": "a",
+   "markerState": "read",
+   "text": "Anast. Bibl. Collect.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": null,
+   "anchorLine": "(a) Multa scribere nos, etiam præter votum, tempus prohibuit. [call stands at the head of the paragraph, before Multa]",
+   "en": "Anastasius the Librarian's collection.",
+   "_file": "2",
+   "chunks": [
+    "ac-003",
+    "ac-012"
+   ]
+  },
+  {
+   "page": "p-0070",
+   "series": "lettered",
+   "marker": "b",
+   "markerState": "read",
+   "text": "Mollienda versio, si Græca suppeterent.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "partis",
+   "anchorLine": "partis (b) diffinitione immobili ut est, et propriæ",
+   "en": "The translation would need softening, if the Greek were available.",
+   "_file": "2",
+   "latinWord": "partis",
+   "chunks": [
+    "ac-003",
+    "ac-012"
+   ]
+  },
+  {
+   "page": "p-0070",
+   "series": "lettered",
+   "marker": "a",
+   "markerState": "read",
+   "text": "Sic et Anast. Forte tamen est appellativum, deestque nomen proprium.",
+   "where": "mid",
+   "column": "latin",
+   "anchorWord": "Thio",
+   "anchorLine": "Thio (a), sanctisque Patribus qui cum ipso sunt, eamdem ipsam ob causam, nota facias.",
+   "en": "Anastasius reads the same way. Perhaps, however, it is a common noun, and a proper name is missing.",
+   "_file": "2",
+   "latinWord": "Thio",
+   "chunks": [
+    "ac-003",
+    "ac-012"
+   ]
+  },
+  {
+   "page": "p-0070",
+   "series": "lettered",
+   "marker": "a",
+   "markerState": "read",
+   "text": "Anastasii Collect. Nobis desiderata Græca.",
+   "where": "mid",
+   "column": "latin",
+   "anchorWord": null,
+   "anchorLine": null,
+   "en": "From the collection of Anastasius. The Greek of this is lacking to us.",
+   "_file": "2",
+   "chunks": [
+    "ac-003",
+    "ac-012"
+   ]
+  },
+  {
+   "page": "p-0071",
+   "series": "lettered",
+   "marker": "a",
+   "markerState": "read",
+   "text": "Epist. 4, ad Caium.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "Dionysius",
+   "anchorLine": "deiphantor Dionysius (a), non unam vocaverit hanc,",
+   "en": "Dionysius, Letter 4, to Gaius.",
+   "_file": "2",
+   "latinWord": "Dionysius",
+   "chunks": [
+    "ac-004",
+    "ac-012"
+   ]
+  },
+  {
+   "page": "p-0071",
+   "series": "lettered",
+   "marker": "b",
+   "markerState": "read",
+   "text": "Leo papa, ep. ad Flavianum.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "ut",
+   "anchorLine": "utrumque. Ita ut (b) mirabiles quidem passiones,",
+   "en": "Pope Leo, the letter to Flavian.",
+   "_file": "2",
+   "latinWord": "ut",
+   "chunks": [
+    "ac-004",
+    "ac-012"
+   ]
+  },
+  {
+   "page": "p-0072",
+   "series": "lettered",
+   "marker": "a",
+   "markerState": "read",
+   "text": "Legit Anast., quem sequor, κἂν αἱ ποιητικαὶ τούτων.",
+   "where": "foot",
+   "column": "greek",
+   "anchorWord": "τούτων",
+   "anchorLine": "ὑγεία· καὶ αἱ ποιότητες καὶ αἱ τούτων (a) αἰτίαι.",
+   "en": "Anastasius reads \"κἂν αἱ ποιητικαὶ τούτων\"; this reading I follow.",
+   "_file": "2",
+   "greekWord": "τούτων",
+   "chunks": [
+    "ac-004"
+   ]
+  },
+  {
+   "page": "p-0072",
+   "series": "numbered",
+   "marker": "18",
+   "markerState": "read",
+   "text": "Rom. viii, 29.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "prædestinavit",
+   "anchorLine": "etiam prædestinavit 18. THEOD. Quid sibi hoc",
+   "_file": "2",
+   "latinWord": "prædestinavit",
+   "chunks": [
+    "ac-004"
+   ]
+  },
+  {
+   "page": "p-0072",
+   "series": "bracket-inline",
+   "marker": null,
+   "markerState": "read",
+   "text": "ὥρισεν [προώρισεν]",
+   "where": "inline",
+   "column": "greek",
+   "anchorWord": "ὥρισεν",
+   "anchorLine": "αἰῶνος περὶ ἑκάστου ἡμῶν ὥρισεν [προώρισεν] ὁ",
+   "en": "Variant: the bracketed προώρισεν is given as an alternative reading for ὥρισεν (the Latin column has praedestinavit).",
+   "_file": "2",
+   "greekWord": "ὥρισεν",
+   "chunks": [
+    "ac-004"
+   ]
+  },
+  {
+   "page": "p-0073",
+   "series": "numbered",
+   "marker": "20",
+   "markerState": "read",
+   "text": "Jerem. l, 26.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "disjicite",
+   "anchorLine": "via disjicite 20, planamque ac tritam, atque ab omni",
+   "_file": "2",
+   "latinWord": "disjicite",
+   "chunks": [
+    "ac-004"
+   ]
+  },
+  {
+   "page": "p-0073",
+   "series": "lettered",
+   "marker": "a",
+   "markerState": "read",
+   "text": "Sic quoque Anast., futuri patricii; Morinus, magnificentissimi, quasi μεγαλοπατρίχιοι, fallentibus, puto, oculis.",
+   "where": "foot",
+   "column": "greek",
+   "anchorWord": "μελλοπατρίχιοι",
+   "anchorLine": "ται μου οἱ μελλοπατρίχιοι (a) πρὸς σὲ γεγόναμεν, καὶ",
+   "anchorAlso": {
+    "column": "latin",
+    "anchorWord": "patricii",
+    "anchorLine": "quam ego pariter et domini mei futuri patricii (a) ad"
+   },
+   "en": "Anastasius likewise has \"futuri patricii\" (future patricians); Morinus has \"magnificentissimi\", as though μεγαλοπατρίχιοι, his eyes, I think, deceiving him.",
+   "_file": "2",
+   "greekWord": "μελλοπατρίχιοι",
+   "chunks": [
+    "ac-004"
+   ]
+  },
+  {
+   "page": "p-0075",
+   "series": "lettered",
+   "marker": "a",
+   "markerState": "read",
+   "text": "Dionys. De div. nom.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "dicant",
+   "anchorLine": "ex sanctis Patribus didicimus, qui dicant (a) : Quod enim nullam virtutem habet, neque est, ne-",
+   "en": "Dionysius, On the Divine Names.",
+   "_file": "2",
+   "latinWord": "dicant",
+   "chunks": [
+    "ac-004"
+   ]
+  },
+  {
+   "page": "p-0075",
+   "series": "lettered",
+   "marker": "b",
+   "markerState": "read",
+   "text": "Morin., quas magnus apostolus, Paulus,etc., nihil apte.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "Deus",
+   "anchorLine": "rum Deus (b) per apostolos et prophetas atque do-",
+   "en": "Morinus's rendering, \"which the great apostle, Paul, etc.\", is not at all apt.",
+   "_file": "2",
+   "latinWord": "Deus",
+   "chunks": [
+    "ac-004"
+   ]
+  },
+  {
+   "page": "p-0075",
+   "series": "numbered",
+   "marker": "24",
+   "markerState": "read",
+   "text": "Luc. x, 16.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "spernit",
+   "anchorLine": "pit 23; et qui vos spernit, me spernit 24; manifestum",
+   "_file": "2",
+   "latinWord": "spernit",
+   "chunks": [
+    "ac-004"
+   ]
+  },
+  {
+   "page": "p-0076",
+   "series": "lettered",
+   "marker": "a",
+   "markerState": "read",
+   "text": "Mendosa, Morin.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "veritatem",
+   "anchorLine": "me qui dicam veritatem) (a), iis liquido Deum pari-",
+   "en": "Faulty, in Morinus's version.",
+   "_file": "2",
+   "latinWord": "veritatem",
+   "chunks": [
+    "ac-005"
+   ]
+  },
+  {
+   "page": "p-0076",
+   "series": "lettered",
+   "marker": "b",
+   "markerState": "read",
+   "text": "Non bene Morin., leviorem factum iri; Anast., tollere, qui verus sensus.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "iri",
+   "anchorLine": "communicante, sublatum iri (b) Typum. MAX. Mul-",
+   "en": "Morinus does not render it well, \"that the Type will be made lighter\"; Anastasius has \"tollere\" (to remove), which is the true sense.",
+   "_file": "2",
+   "latinWord": "iri",
+   "chunks": [
+    "ac-005"
+   ]
+  },
+  {
+   "page": "p-0076",
+   "series": "lettered",
+   "marker": "c",
+   "markerState": "read",
+   "text": "Laterani Mart. I pontifice.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "est",
+   "anchorLine": "atque regulas synodice edita est (c), mediusque",
+   "en": "At the Lateran, under Pope Martin I.",
+   "_file": "2",
+   "latinWord": "est",
+   "chunks": [
+    "ac-005"
+   ]
+  },
+  {
+   "page": "p-0076",
+   "series": "lettered",
+   "marker": "d",
+   "markerState": "read",
+   "text": "Male Morin., Nicæ, quæ non Thraciæ, sed Bithyniæ.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "Nicæ",
+   "anchorLine": "quintam Nicæ (d) Thraciæ, sextam Sirmii; et post",
+   "en": "Morinus is wrong: Nicaea, which belongs not to Thrace but to Bithynia.",
+   "_file": "2",
+   "latinWord": "Nicæ",
+   "chunks": [
+    "ac-005"
+   ]
+  },
+  {
+   "page": "p-0077",
+   "series": "lettered",
+   "marker": "a",
+   "markerState": "read",
+   "text": "Conc. Antioch., c. 20, et Chalc., c. 19.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "approbavit",
+   "anchorLine": "tudo dogmatum approbavit (a). Quin et sicut novit",
+   "en": "Council of Antioch, canon 20, and Chalcedon, canon 19.",
+   "_file": "2",
+   "latinWord": "approbavit",
+   "chunks": [
+    "ac-005"
+   ]
+  },
+  {
+   "page": "p-0077",
+   "series": "lettered",
+   "marker": "b",
+   "markerState": "read",
+   "text": "Morin., per frenum tuum. Malui sequi. Anast., ac forte scriptum, ἀχαλινώτου στόματός σου.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "tuum",
+   "anchorLine": "effrene os tuum (b). MAX. Ne tristetur [lij] dominus",
+   "en": "Morinus has \"through your bridle\" (per frenum tuum); I preferred to follow Anastasius, and what was perhaps written was \"ἀχαλινώτου στόματός σου\" (of your unbridled mouth).",
+   "_file": "2",
+   "latinWord": "tuum",
+   "chunks": [
+    "ac-005"
+   ]
+  },
+  {
+   "page": "p-0077",
+   "series": "lettered",
+   "marker": "c",
+   "markerState": "read",
+   "text": "Legit Anast., ἐκαινοτομήσατε. Morin. ex Rom. cod. innovasse.",
+   "where": "foot",
+   "column": "greek",
+   "anchorWord": "ἐνοσήσατε",
+   "anchorLine": "φρόνων αὐτῷ κακοδοξίαν ἐνοσήσατε (c). Καὶ προ-",
+   "en": "Anastasius reads ἐκαινοτομήσατε (you innovated); Morinus, from the Roman codex, has \"innovasse\" (to have innovated).",
+   "_file": "2",
+   "greekWord": "ἐνοσήσατε",
+   "chunks": [
+    "ac-005"
+   ]
+  },
+  {
+   "page": "p-0078",
+   "series": "lettered",
+   "marker": "a",
+   "markerState": "read",
+   "text": "Ex Anast. petita.",
+   "where": "foot",
+   "column": "greek",
+   "anchorWord": null,
+   "anchorLine": "[(a) ΜΑΞ. Εἰπέ μοι τὴν διαφορὰν, ἱκέσιος γενόμε-  (call stands at the opening of the bracketed passage, before ΜΑΞ.)",
+   "en": "Taken from Anastasius.",
+   "_file": "2",
+   "chunks": [
+    "ac-005"
+   ]
+  },
+  {
+   "page": "p-0078",
+   "series": "numbered",
+   "marker": "28",
+   "markerState": "read",
+   "text": "ibid., 129.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "mea",
+   "anchorLine": "anima mea 28. Quid nos parabolas et ænigmata",
+   "_file": "2",
+   "latinWord": "mea",
+   "chunks": [
+    "ac-005"
+   ]
+  },
+  {
+   "page": "p-0078",
+   "series": "numbered",
+   "marker": "30",
+   "markerState": "read",
+   "text": "Matth. xiii, 18; Luc. viii, 11.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "sensum",
+   "anchorLine": "edocens sensum 30 ? Quid dum scrutari Scripturas",
+   "_file": "2",
+   "latinWord": "sensum",
+   "chunks": [
+    "ac-005"
+   ]
+  },
+  {
+   "page": "p-0078",
+   "series": "numbered",
+   "marker": "33",
+   "markerState": "read",
+   "text": "I Cor. iv, 3.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "Christi",
+   "anchorLine": "illuminatio scientiæ Christi 33. Ut videtur,",
+   "_file": "2",
+   "latinWord": "Christi",
+   "chunks": [
+    "ac-005"
+   ]
+  },
+  {
+   "page": "p-0078",
+   "series": "bracket-inline",
+   "marker": null,
+   "markerState": "read",
+   "text": "[(a) ΜΑΞ. Εἰπέ μοι τὴν διαφορὰν, ἱκέσιος γενόμενος, τῶν ἁπλῶν φωνῶν πρὸς τὰς ποικίλας. ΘΕΟΔ. Ἵνα ὡς ἔστι τὴν φωνὴν δέξῃ, καὶ μὴ ἐρευνήσῃς τὴν διάνοιαν αὐτῆς.]",
+   "where": "inline",
+   "column": "greek",
+   "anchorWord": null,
+   "anchorLine": "[(a) ΜΑΞ. Εἰπέ μοι τὴν διαφορὰν, ἱκέσιος γενόμε-",
+   "en": "A supply: the whole exchange (Maximus asks the difference between simple and varied words; Theodosius answers that one should take a word as it stands and not search out its sense) is printed in brackets as an addition to the Greek, taken from Anastasius, whose Latin has it (see note a).",
+   "_file": "2",
+   "chunks": [
+    "ac-005"
+   ]
+  },
+  {
+   "page": "p-0080",
+   "series": "lettered",
+   "marker": "a",
+   "markerState": "read",
+   "text": "Anast., Romanæ, nempe Martini Later.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "synodi",
+   "anchorLine": "tim Maximus sanctæ apostolicæ synodi (a) acto-",
+   "en": "Anastasius has \"Romanæ\" (Roman), namely the Lateran synod of Martin.",
+   "_file": "2",
+   "latinWord": "synodi",
+   "chunks": [
+    "ac-006"
+   ]
+  },
+  {
+   "page": "p-0080",
+   "series": "lettered",
+   "marker": "b",
+   "markerState": "read",
+   "text": "Male Morin., jussionem hortatoriam, Eothensim vulgo dictam.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "deprecationem",
+   "anchorLine": "tionem (b), ad Romanum antistitem faciant; ac",
+   "en": "Morinus is wrong to give \"jussionem hortatoriam\" (an exhortatory order), commonly called the \"Eothensim\" [as printed].",
+   "_file": "2",
+   "latinWord": "deprecationem",
+   "chunks": [
+    "ac-006"
+   ]
+  },
+  {
+   "page": "p-0082",
+   "series": "lettered",
+   "marker": "a",
+   "markerState": "read",
+   "text": "Legit Anast., πτῶσις.",
+   "where": "foot",
+   "column": "greek",
+   "anchorWord": "μείωσις",
+   "anchorLine": "ἡμῶν διδασκαλίαν· ἀλλ' οὐ μεταχώρησις ἢ μείωσις (a)",
+   "en": "Anastasius reads πτῶσις (\"fall\").",
+   "_file": "3",
+   "greekWord": "μείωσις",
+   "chunks": [
+    "ac-007"
+   ]
+  },
+  {
+   "page": "p-0082",
+   "series": "bracket-inline",
+   "marker": null,
+   "markerState": "read",
+   "text": "[ἐπέφηνε]",
+   "where": "inline",
+   "column": "greek",
+   "anchorWord": "ἀπέφηνε",
+   "anchorLine": "πάλιν τρεπτὸς ἀπέφηνε [ἐπέφηνε], τὸ μὴ τῇ φύσει",
+   "en": "A variant reading: ἐπέφηνε offered in place of ἀπέφηνε.",
+   "_file": "3",
+   "greekWord": "ἀπέφηνε",
+   "chunks": [
+    "ac-007"
+   ]
+  },
+  {
+   "page": "p-0083",
+   "series": "lettered",
+   "marker": "a",
+   "markerState": "read",
+   "text": "οἰκτρόν, ἐν ἄλλῳ.",
+   "where": "foot",
+   "column": "greek",
+   "anchorWord": "μικρὸν",
+   "anchorLine": "ποσὸν μικρὸν (a), καὶ στιχάριν καὶ χαμάσιν (b)· καὶ τὸ μὲν",
+   "en": "Another manuscript has οἰκτρόν (\"pitiable\").",
+   "_file": "3",
+   "greekWord": "μικρὸν",
+   "chunks": [
+    "ac-007"
+   ]
+  },
+  {
+   "page": "p-0083",
+   "series": "lettered",
+   "marker": "b",
+   "markerState": "read",
+   "text": "Vitæ auct. τριβώνιον, pallium.",
+   "where": "foot",
+   "column": "greek",
+   "anchorWord": "χαμάσιν",
+   "anchorLine": "ποσὸν μικρὸν (a), καὶ στιχάριν καὶ χαμάσιν (b)· καὶ τὸ μὲν",
+   "en": "The author of the Life has τριβώνιον, a cloak (pallium).",
+   "_file": "3",
+   "greekWord": "χαμάσιν",
+   "chunks": [
+    "ac-007"
+   ]
+  },
+  {
+   "page": "p-0084",
+   "series": "lettered",
+   "marker": "a",
+   "markerState": "read",
+   "text": "Morin., consultamus; scripserit, consalutamus.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "dabimus",
+   "anchorLine": "que nos ipsi ad Chalcem, et salutes dabimus (a),",
+   "en": "Morin has consultamus (\"we consult\"); the text should have read consalutamus (\"we greet together\").",
+   "_file": "3",
+   "latinWord": "dabimus",
+   "chunks": [
+    "ac-007"
+   ]
+  },
+  {
+   "page": "p-0085",
+   "series": "lettered",
+   "marker": "a",
+   "markerState": "read",
+   "text": "Morin., magnum dicem. Sed ita Græca et Anast.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "diem",
+   "anchorLine": "judicii diem (a) exspectamus. Nosti quæ decreta",
+   "en": "Morin has \"magnum dicem\". But the Greek and Anastasius read as printed here.",
+   "_file": "3",
+   "latinWord": "diem",
+   "chunks": [
+    "ac-007"
+   ]
+  },
+  {
+   "page": "p-0085",
+   "series": "lettered",
+   "marker": "b",
+   "markerState": "read",
+   "text": "Anast., mitiori, mendose.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "subtristiori",
+   "anchorLine": "Matris. Vultuque in terram demisso, subtristiori (b)",
+   "en": "Anastasius has \"mitiori\" (\"milder\"), wrongly.",
+   "_file": "3",
+   "latinWord": "subtristiori",
+   "chunks": [
+    "ac-007"
+   ]
+  },
+  {
+   "page": "p-0085",
+   "series": "lettered",
+   "marker": "c",
+   "markerState": "read",
+   "text": "Anast., direptionibus; ac si σπαραγμοῖς. Auct. Vitæ, ῥαπίσμασι, cæstibus et pugnis.",
+   "where": "foot",
+   "column": "greek",
+   "anchorWord": "σφαιρισμοῖς",
+   "anchorLine": "καὶ σφαιρισμοῖς (c) παρέλυσαν αὐτὸν, ἀπὸ κεφαλῆς",
+   "en": "Anastasius has \"direptionibus\" (\"with plunderings\"), as if the Greek were σπαραγμοῖς (\"tearings\"). The author of the Life has ῥαπίσμασι (\"blows\"), rendered \"with cudgels and fists\".",
+   "_file": "3",
+   "greekWord": "σφαιρισμοῖς",
+   "chunks": [
+    "ac-007"
+   ]
+  },
+  {
+   "page": "p-0086",
+   "series": "numbered",
+   "marker": null,
+   "markerState": "illegible",
+   "text": "Psal. xviii, 3.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "audiantur",
+   "anchorLine": "sermones, quorum voces non audiantur ⁿ. Igitur",
+   "unreadable": "raised numeral is a blot at 600 dpi (first of three foot locators, in order)",
+   "_file": "3",
+   "latinWord": "audiantur",
+   "chunks": [
+    "ac-008"
+   ]
+  },
+  {
+   "page": "p-0088",
+   "series": "lettered",
+   "marker": "a",
+   "markerState": "read",
+   "text": "λαμπρὸν, ἢ μέλαν, ἢ περκνόν.",
+   "where": "foot",
+   "column": "greek",
+   "anchorWord": "τὸ",
+   "anchorLine": "οὕτως· Σὺ μὲν οὖν, Ἀναστάσιε, τὸ (a) φαιὸν τῆς",
+   "en": "Variant readings offered for φαιόν (\"grey\"): λαμπρόν (\"bright\"), or μέλαν (\"black\"), or περκνόν (\"dusky\").",
+   "_file": "3",
+   "greekWord": "τὸ",
+   "chunks": [
+    "ac-008"
+   ]
+  },
+  {
+   "page": "p-0088",
+   "series": "lettered",
+   "marker": "b",
+   "markerState": "read",
+   "text": "Desiderata ista omnia Anastasii Coll.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "ac",
+   "anchorLine": "adversumque eos actione habita, ac (b) cum ana-",
+   "en": "All of this is missing from the Collection of Anastasius.",
+   "_file": "3",
+   "latinWord": "ac",
+   "chunks": [
+    "ac-008"
+   ]
+  },
+  {
+   "page": "p-0089",
+   "series": "lettered",
+   "marker": "a",
+   "markerState": "read",
+   "text": "Ex Anastasio, sive ipse addidit, sive solum ex Græcis alterius fecit Latine",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "(a)",
+   "anchorLine": "(a) Gloria tibi, unigenite Deus, Verbum Patris et uniconsubstantialis Trinitatis,",
+   "en": "Taken from Anastasius, whether he added it himself or only made it into Latin from someone else's Greek.",
+   "comment": "the call (a) stands at the head of the small-type block that begins 'Gloria tibi, unigenite Deus ...' and ends 'vere Virgo casta, juva.'; this note is printed under it, between the text and the rule above the heading of Anastasius's letter; no period printed after 'Latine'",
+   "_file": "3",
+   "latinWord": "(a)",
+   "chunks": [
+    "ac-008",
+    "ac-013"
+   ]
+  },
+  {
+   "page": "p-0089",
+   "series": "lettered",
+   "marker": "a",
+   "markerState": "read",
+   "text": "Anastasio Bibliothecario interprete.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "(a)",
+   "anchorLine": "Epistola ad Theodosium presbyterum Gangrensem (a).",
+   "en": "Translated by Anastasius the Librarian.",
+   "_file": "3",
+   "latinWord": "(a)",
+   "chunks": [
+    "ac-008",
+    "ac-013"
+   ]
+  },
+  {
+   "page": "p-0089",
+   "series": "lettered",
+   "marker": "b",
+   "markerState": "read",
+   "text": "Orat. 25, p. 433.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "Arianos",
+   "anchorLine": "versus Arianos (b), affatur, Quasnam dimisimus",
+   "en": "Oration 25, p. 433 (Gregory of Nazianzus).",
+   "_file": "3",
+   "latinWord": "Arianos",
+   "chunks": [
+    "ac-008",
+    "ac-013"
+   ]
+  },
+  {
+   "page": "p-0089",
+   "series": "bracket-inline",
+   "marker": null,
+   "markerState": "read",
+   "text": "[Μάξιμον, καὶ Ἀναστάσιον καὶ Ἀναστάσιον, τὸ ὄργανον τῆς ὑμῶν Μαξίμου καὶ Ἀναστασίου καὶ Ἀναστασίου]",
+   "where": "inline",
+   "column": "greek",
+   "anchorWord": "[Μάξιμον",
+   "anchorLine": "πτοντα, [Μάξιμον, καὶ Ἀναστάσιον καὶ Ἀναστάσιον,",
+   "en": "A supply: a bracketed passage (\"Maximus and Anastasius and Anastasius, the instrument of your impudence, of Maximus and Anastasius and Anastasius\") inserted into the Greek, matching the Latin column's \"Maximo ac utroque Anastasio ... Maximi amborumque Anastasiorum procacitatis organum\"; the second 'Ἀναστάσιον' in line 1 is smudged at 600 dpi (read as printed shape).",
+   "_file": "3",
+   "greekWord": "[Μάξιμον",
+   "chunks": [
+    "ac-008",
+    "ac-013"
+   ]
+  },
+  {
+   "page": "p-0090",
+   "series": "lettered",
+   "marker": "a",
+   "markerState": "read",
+   "text": "Num Antiochiæ, quæ sic Θεόπολις dicta ?",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "tum",
+   "anchorLine": "tum (a).  [heading: ad Theodosium presbyterum Gangrensem et monachum, in sancta Christi nostri civitate constitutum (a).]",
+   "en": "Perhaps Antioch, which was so called, Theopolis (\"City of God\")?",
+   "_file": "3",
+   "latinWord": "tum",
+   "chunks": [
+    "ac-013"
+   ]
+  },
+  {
+   "page": "p-0090",
+   "series": "lettered",
+   "marker": "b",
+   "markerState": "read",
+   "text": "Male Sirm. quintodecimæ",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "dictæ",
+   "anchorLine": "hujus instantis, quintæ dictæ (b) indictionis, feria se-",
+   "en": "Sirmond wrongly has quintodecimæ (\"of the fifteenth\").",
+   "_file": "3",
+   "latinWord": "dictæ",
+   "chunks": [
+    "ac-013"
+   ]
+  },
+  {
+   "page": "p-0091",
+   "series": "lettered",
+   "marker": "a",
+   "markerState": "read",
+   "text": "De di[...]n. [...]m.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "effatum",
+   "anchorLine": "rum episcopi et martyris veritatis effatum (a),",
+   "en": "Apparently a reference to Dionysius's work on the divine names (De divinis nominibus); the printed words are too damaged to be sure.",
+   "unreadable": "the note is badly blotted at 600 dpi: 'De' and 'di' legible, middle of 'divin.' and the next word ('nom.'?) broken; the foot mark itself is a blot, matched to the only lettered call on the page",
+   "_file": "3",
+   "latinWord": "effatum",
+   "chunks": [
+    "ac-014"
+   ]
+  },
+  {
+   "page": "p-0091",
+   "series": "bracket-inline",
+   "marker": null,
+   "markerState": "read",
+   "text": "[præstitis]",
+   "where": "inline",
+   "column": "latin",
+   "anchorWord": "correctis",
+   "anchorLine": "bic proprio adventu correctis [præstitis], nobi-",
+   "en": "A variant or supply in the Latin: præstitis (\"conferred\") offered beside correctis; the editor's own preference is not stated on this page.",
+   "_file": "3",
+   "latinWord": "correctis",
+   "chunks": [
+    "ac-014"
+   ]
+  },
+  {
+   "page": "p-0092",
+   "series": "numbered",
+   "marker": null,
+   "markerState": "illegible",
+   "text": "Rom. x, 10.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "salutem",
+   "anchorLine": "dere ad justitiam, ore confiteri ad salutem ⁿ. Non",
+   "unreadable": "raised numeral is a blot at 600 dpi",
+   "_file": "3",
+   "latinWord": "salutem",
+   "chunks": [
+    "ac-014"
+   ]
+  },
+  {
+   "page": "p-0092",
+   "series": "lettered",
+   "marker": "a",
+   "markerState": "read",
+   "text": "Theodosii presbyteri Gangr. qui est auctor hypomnestici; [...]am que et Anastasii apocrisiarii hancce epistolam vulgavit.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "(a)",
+   "anchorLine": "SCHOLIUM (a).",
+   "en": "Theodosius, presbyter of Gangra, who is the author of the memorandum (hypomnesticum), and also of Anastasius the apocrisiary, published this letter.",
+   "unreadable": "the word(s) before 'que et' are blotted (about two short words, first possibly 'tam'); 'hancce' read as printed-looking 'hancee'; the foot mark itself is blotted and was matched to the call (a) in the heading SCHOLIUM (a)",
+   "_file": "3",
+   "latinWord": "(a)",
+   "chunks": [
+    "ac-014"
+   ]
+  },
+  {
+   "page": "p-0093",
+   "series": "lettered",
+   "marker": "a",
+   "markerState": "read",
+   "text": "Mutila Sirm. edita, nec sensu sana. Reliqua tantisper Græcis composita, et puriori passim stylo, ut Lector capiat, reddita.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "pertulit",
+   "anchorLine": "tudinem pertulit (a) ; nullo omnino quod idipsum",
+   "en": "Sirmond published it mutilated and not sound in sense. The rest has for the time being been composed from the Greek and rendered here in a purer style throughout, so that the reader may follow.",
+   "_file": "3",
+   "latinWord": "pertulit",
+   "chunks": [
+    "ac-009",
+    "ac-015"
+   ]
+  },
+  {
+   "page": "p-0094",
+   "series": "numbered",
+   "marker": null,
+   "markerState": "illegible",
+   "text": "Matth. xxvi, 42.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "infirma",
+   "anchorLine": "sit, id est, caro infirma et passibilis natura ope- / ratione, quemadmodum Salvator ait : Spiritus (c) quidem promptus, caro autem infirma ⁶⁵ ; in qua",
+   "note": "raised numeral is a blob at 600 dpi, not read",
+   "_file": "4",
+   "latinWord": "infirma",
+   "chunks": [
+    "ac-009"
+   ]
+  },
+  {
+   "page": "p-0094",
+   "series": "numbered",
+   "marker": null,
+   "markerState": "illegible",
+   "text": "Ephes. i, 10.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "stabiliret",
+   "anchorLine": "…mysterio stabili- / ret ⁶⁶ ; cujus opus omnium est in eum recapitulatio.",
+   "note": "raised numeral is a blob at 600 dpi, not read",
+   "_file": "4",
+   "latinWord": "stabiliret",
+   "chunks": [
+    "ac-009"
+   ]
+  },
+  {
+   "page": "p-0094",
+   "series": "lettered",
+   "marker": "a",
+   "markerState": "read",
+   "text": "Anast. legerit μή.",
+   "where": "foot",
+   "column": "greek",
+   "anchorWord": "μὲν",
+   "anchorLine": "ἀνομοίων μὲν (a) ὑπάρχοντα, καὶ διὰ τῶν ἀνομοίων",
+   "en": "Anastasius would have read μή (\"not\").",
+   "_file": "4",
+   "greekWord": "μὲν",
+   "chunks": [
+    "ac-009"
+   ]
+  },
+  {
+   "page": "p-0094",
+   "series": "lettered",
+   "marker": "b",
+   "markerState": "read",
+   "text": "Male ed. cognatam.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "enatam",
+   "anchorLine": "ita et ex … naturaliter enatam (b), sed in quibuscumque",
+   "en": "The edition wrongly has cognatam (\"akin\").",
+   "_file": "4",
+   "latinWord": "enatam",
+   "chunks": [
+    "ac-009"
+   ]
+  },
+  {
+   "page": "p-0094",
+   "series": "lettered",
+   "marker": "c",
+   "markerState": "read",
+   "text": "Spiritus τὸ νοητόν, in Christo, ipsa Deitas : sic Athan., etc.; caro, τὸ ὁρώμενον.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "Spiritus",
+   "anchorLine": "quemadmodum Salvator ait : Spiritus (c) quidem promptus,",
+   "en": "\"Spirit\" is the intelligible (τὸ νοητόν), in Christ, the Godhead itself; so Athanasius and the rest; \"flesh\" is the visible (τὸ ὁρώμενον).",
+   "_file": "4",
+   "latinWord": "Spiritus",
+   "chunks": [
+    "ac-009"
+   ]
+  },
+  {
+   "page": "p-0097",
+   "series": "lettered",
+   "marker": "a",
+   "markerState": "read",
+   "text": "Affine istud τῷ, καινήν τινα ἐνέργειαν ἡμῖν πολιτεύσας. Dionys. ep. 4 Ad Caium.",
+   "where": "foot",
+   "column": "greek",
+   "anchorWord": "καινοπρεπῆ",
+   "anchorLine": "καθ' ὃν ἐνήργησεν ἀμφότερα καινοπρεπῆ (a) τρόπον, τὸ κατ' ἄμφω φυσικῶς ἀναλλοίωτον· εἰς",
+   "en": "Akin to this is the phrase \"having conducted among us a certain new energy.\" Dionysius, Epistle 4, To Gaius.",
+   "note": "first word printed with smudged ligature, read Affine",
+   "_file": "4",
+   "greekWord": "καινοπρεπῆ",
+   "chunks": [
+    "ac-009",
+    "ac-015b"
+   ]
+  },
+  {
+   "page": "p-0099",
+   "series": "lettered",
+   "marker": "a",
+   "markerState": "read",
+   "text": "Athan. De synod. Seleuciæ et Arim. Sed mendum in voce pene. Num consules, vel tempus, aut defectum.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "sit",
+   "anchorLine": "ipsius rationem sit (a). Quod si hoc fuerit passa,",
+   "en": "Athanasius, On the Synods of Seleucia and Ariminum. But there is a fault in the word pene. Num consules (\"consuls\"), or tempus (\"time\"), or defectum (\"lack\").",
+   "note": "fourth word of the second sentence printed with a smudged final letter; restored [c]",
+   "_file": "4",
+   "latinWord": "sit",
+   "chunks": [
+    "ac-016"
+   ]
+  },
+  {
+   "page": "p-0100",
+   "series": "numbered",
+   "marker": "51",
+   "markerState": "read",
+   "text": "Psal. vii, 10.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "corda",
+   "anchorLine": "renti, qui scrutatur renes et corda ⁵¹, firmis-",
+   "note": "tiny raised numeral, read at 600 dpi with low confidence",
+   "_file": "4",
+   "latinWord": "corda",
+   "chunks": [
+    "ac-016",
+    "ac-017"
+   ]
+  },
+  {
+   "page": "p-0102",
+   "series": "numbered",
+   "marker": null,
+   "markerState": "illegible",
+   "text": "Joan. xi, 14.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "suis",
+   "anchorLine": "Pastor bonus animam suam ponit pro ovibus suis ⁿⁿ.",
+   "note": "raised mark is two blobs at 600 dpi in call and note, not read",
+   "_file": "4",
+   "latinWord": "suis",
+   "chunks": [
+    "ac-018"
+   ]
+  },
+  {
+   "page": "p-0102",
+   "series": "lettered",
+   "marker": "a",
+   "markerState": "read",
+   "text": "Compagi et caligæ singulares Romani pontificis. Hos ambigens Mich. Cerularius, sopitum schisma suscitavit.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "caligis",
+   "anchorLine": "et uno ex compagis ejus, id est, caligis (a) :",
+   "en": "Compagi and caligae are peculiar to the Roman pontiff. Michael Cerularius, in doubt about these, revived the schism that had been laid to rest.",
+   "note": "last two words of the note smudged on the plate (read schisma suscitavit)",
+   "_file": "4",
+   "latinWord": "caligis",
+   "chunks": [
+    "ac-018"
+   ]
+  },
+  {
+   "page": "p-0102",
+   "series": "lettered",
+   "marker": "b",
+   "markerState": "read",
+   "text": "Hinc Synaxarii auctor Pogonato tribuit, cum sit Constans ejus pater.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "condidit",
+   "anchorLine": "et pessimum typum condidit (b) Gregorio eu-",
+   "en": "Hence the author of the Synaxarion attributes it to Pogonatus, although Constans is his father.",
+   "_file": "4",
+   "latinWord": "condidit",
+   "chunks": [
+    "ac-018"
+   ]
+  },
+  {
+   "page": "p-0104",
+   "series": "lettered",
+   "marker": "a",
+   "markerState": "read",
+   "text": "Ex Seguieriano codice.",
+   "where": "foot",
+   "column": "greek",
+   "anchorWord": "συγγραφέν",
+   "anchorLine": "συγγραφέν (a).",
+   "en": "From the Seguier codex.",
+   "_file": "4",
+   "greekWord": "συγγραφέν",
+   "chunks": [
+    "ac-010",
+    "ac-019"
+   ]
+  },
+  {
+   "page": "p-0105",
+   "series": "bracket-inline",
+   "marker": null,
+   "markerState": "none",
+   "text": "[λύπης.]",
+   "where": "inline",
+   "column": "greek",
+   "anchorWord": "ἀνίας",
+   "anchorLine": "ξωμαι ἐξ ἀνίας [λύπης.], καὶ ἀλύχης οὐ τῆς τυ-",
+   "en": "Variant: the bracketed λύπης (grief) is offered as an alternative reading beside ἀνίας (distress); no siglum and no lettered note, so no preference is stated.",
+   "_file": "5",
+   "greekWord": "ἀνίας",
+   "chunks": [
+    "ac-010"
+   ]
+  },
+  {
+   "page": "p-0105",
+   "series": "bracket-inline",
+   "marker": null,
+   "markerState": "none",
+   "text": "[αὐτῶν]",
+   "where": "inline",
+   "column": "greek",
+   "anchorWord": "αὐτοῖς",
+   "anchorLine": "ψυχωφελέσιν αὐτοῖς [αὐτῶν] δόγμασι, καὶ ἐν τοῖς",
+   "en": "Variant: the bracketed αὐτῶν is offered as an alternative reading for αὐτοῖς; no siglum and no lettered note, so no preference is stated.",
+   "_file": "5",
+   "greekWord": "αὐτοῖς",
+   "chunks": [
+    "ac-010"
+   ]
+  },
+  {
+   "page": "p-0105",
+   "series": "bracket-inline",
+   "marker": null,
+   "markerState": "none",
+   "text": "[σκιριτήριον]",
+   "where": "inline",
+   "column": "greek",
+   "anchorWord": "σκιρήντριον",
+   "anchorLine": "μόνων, ὡς ὄφεως ἑρπιστήριον, ὡς δαιμόνων σκιρήν- τριον [σκιριτήριον], ὡς ἀσεβείας χαρτοφυλακεῖον.",
+   "en": "Variant (spelling): the bracketed σκιριτήριον is offered as the correct form beside the printed σκιρήντριον; no siglum and no lettered note, so no preference is stated.",
+   "_file": "5",
+   "greekWord": "σκιρήντριον",
+   "chunks": [
+    "ac-010"
+   ]
+  },
+  {
+   "page": "p-0106",
+   "series": "lettered",
+   "marker": "a",
+   "markerState": "read",
+   "text": "Ex Tiliano antiquo cod. 13 Aug.",
+   "where": "foot",
+   "column": "greek",
+   "anchorWord": "ἱκετεύσατε",
+   "anchorLine": "δμοια. Μάρτυρες Κυρίου, ἱκετεύσατε (a).",
+   "en": "From the ancient Tilianus codex, 13 August.",
+   "_file": "5",
+   "greekWord": "ἱκετεύσατε",
+   "chunks": [
+    "ac-010"
+   ]
+  },
+  {
+   "page": "p-0106",
+   "series": "bracket-inline",
+   "marker": null,
+   "markerState": "none",
+   "text": "[Ἀναστασίου]",
+   "where": "inline",
+   "column": "greek",
+   "anchorWord": "Μακαρίου",
+   "anchorLine": "Τοῦ ὁσίου Μαξίμου, Ἀναστασίου καὶ Μακαρίου [Ἀναστασίου]. Στιχ. Ἦχος πλάγ. δʹ. Προσ-",
+   "en": "Variant: the bracketed Ἀναστασίου is offered as an alternative reading for Μακαρίου in the heading; no siglum, and the foot note (a) is keyed elsewhere in the line.",
+   "_file": "5",
+   "greekWord": "Μακαρίου",
+   "chunks": [
+    "ac-010"
+   ]
+  },
+  {
+   "page": "p-0107",
+   "series": "numbered",
+   "marker": null,
+   "markerState": "illegible",
+   "markerNote": "two near-identical small raised glyphs (two-digit), digits not decidable at 600 dpi; not completed from the sequence",
+   "text": "Joan. ii, 3, 7.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "es",
+   "anchorLine": "ut qui summe misericors ac benignus es [raised mark].",
+   "anchorNote": "raised mark follows 'es' in the Ode 6 rubric, Latin column",
+   "_file": "5",
+   "latinWord": "es",
+   "chunks": [
+    "ac-010"
+   ]
+  },
+  {
+   "page": "p-0107",
+   "series": "bracket-inline",
+   "marker": null,
+   "markerState": "none",
+   "text": "[εἰσδύς]",
+   "where": "inline",
+   "column": "greek",
+   "anchorWord": "εἰσέδυς",
+   "anchorLine": "νοερὰς ἐδέξω τῶν δογμάτων. Ἐν γὰρ τῷ γνόφῳ εἰ- σέδυς [εἰσδύς] τῶν νοημάτων, κατεπλούτησας τὸ τῆς",
+   "en": "Variant (spelling): the bracketed εἰσδύς is offered as the alternative form beside the printed εἰσέδυς; no siglum and no lettered note, so no preference is stated.",
+   "_file": "5",
+   "greekWord": "εἰσέδυς",
+   "chunks": [
+    "ac-010"
+   ]
+  },
+  {
+   "page": "p-0108",
+   "series": "numbered",
+   "marker": "56",
+   "markerState": "read",
+   "text": "Psal. lxxxiii, 11.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "peccatorum",
+   "anchorLine": "in domo Dei, quam habitare in tabernaculis pec- catorum ⁵⁶ ; veniensque ad monasterium, quod est",
+   "_file": "5",
+   "latinWord": "peccatorum",
+   "chunks": [
+    "ac-010"
+   ]
+  },
+  {
+   "page": "p-0108",
+   "series": "lettered",
+   "marker": "a",
+   "markerState": "read",
+   "markerNote": "foot glyph could be a or c; read as a because it matches the call glyph '(a)' at the head of the Greek paragraph",
+   "text": "Ex edit.",
+   "where": "foot",
+   "column": "greek",
+   "anchorWord": "Λέγεται",
+   "anchorLine": "(a) Λέγεται δὲ μετὰ τὴν ἐκτομήν, αὖθις ὑπὸ Θεοῦ",
+   "anchorNote": "call (a) stands at the head of the last Greek paragraph, before Λέγεται",
+   "en": "From the edition.",
+   "_file": "5",
+   "greekWord": "Λέγεται",
+   "chunks": [
+    "ac-010"
+   ]
+  },
+  {
+   "page": "p-0108",
+   "series": "lettered",
+   "marker": "b",
+   "markerState": "read",
+   "text": "Imo Constante ejus patre.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "Pogonato",
+   "anchorLine": "ris, qui imperatore Constantino Pogonato (b), He-",
+   "en": "Rather: Constans, his father.",
+   "_file": "5",
+   "latinWord": "Pogonato",
+   "chunks": [
+    "ac-010"
+   ]
+  },
+  {
+   "page": "p-0110",
+   "series": "numbered",
+   "marker": "57",
+   "markerState": "read",
+   "text": "Exod. iii, 2.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "designaret",
+   "anchorLine": "est, præeunte figura designaret ⁵⁷.",
+   "_file": "5",
+   "latinWord": "designaret",
+   "chunks": [
+    "ac-011"
+   ]
+  },
+  {
+   "page": "p-0110",
+   "series": "numbered",
+   "marker": "58",
+   "markerState": "read",
+   "markerNote": "second digit blurred in the foot mark; the call in the text reads 58",
+   "text": "Psal. xliv, 2.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "exacuta",
+   "anchorLine": "exacuta ⁵⁸, sancta tua, vir beate, lingua fuit, pul-",
+   "_file": "5",
+   "latinWord": "exacuta",
+   "chunks": [
+    "ac-011"
+   ]
+  },
+  {
+   "page": "p-0110",
+   "series": "lettered",
+   "marker": "a",
+   "markerState": "read",
+   "text": "Menæa edita 13 Augusti et 21 Januarii, qua perinde agunt festum sancti Maximi.",
+   "where": "foot",
+   "column": "greek",
+   "anchorWord": "Β΄",
+   "anchorLine": "ΑΚΟΛΟΥΘΙΑ Β΄ (a).",
+   "en": "The Menaea as printed, on 13 August and 21 January, on which days they keep the feast of St Maximus alike.",
+   "_file": "5",
+   "greekWord": "Β΄",
+   "chunks": [
+    "ac-011"
+   ]
+  },
+  {
+   "page": "p-0110",
+   "series": "lettered",
+   "marker": "b",
+   "markerState": "read",
+   "text": "Ex cod. Em. card. Maz. 21 Januar.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": null,
+   "anchorLine": "(b) Sapientiæ tuba enituisti, sonora lingua tua, ad-",
+   "anchorNote": "call (b) stands at the head of the paragraph, after the Ἐξαποστειλάριον rubric 'Ignis invariabilis', before Sapientiæ",
+   "en": "From the codex of the Most Eminent Cardinal Mazarin, 21 January.",
+   "_file": "5",
+   "chunks": [
+    "ac-011"
+   ]
+  },
+  {
+   "page": "p-0111",
+   "series": "lettered",
+   "marker": "a",
+   "markerState": "read",
+   "text": "Jun. 21 Ποίημα Ἰωάννου ὕτ Δαμασκηνοῦ. Sed non videtur.",
+   "transcriptionNote": "'ὕτ' as printed (a damaged or abbreviated τοῦ); not corrected",
+   "where": "foot",
+   "column": "greek",
+   "anchorWord": "μοναχοῦ",
+   "anchorLine": "Ἰωάννου μοναχοῦ (a).",
+   "en": "21 June: a composition of John of Damascus. But it does not seem so.",
+   "_file": "5",
+   "greekWord": "μοναχοῦ",
+   "chunks": [
+    "ac-011"
+   ]
+  },
+  {
+   "page": "p-0112",
+   "series": "numbered",
+   "marker": null,
+   "markerState": "illegible",
+   "markerNote": "two-digit raised mark, first glyph looks like 5, second a blob (9 or 0); call and foot mark look alike; not completed from the sequence",
+   "text": "Psal. cɪɪɪ, 2.",
+   "transcriptionNote": "roman numeral printed as 'cɪɪɪ' (read as ciii)",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "noster",
+   "anchorLine": "miserationum, Christe Deus noster [raised mark].",
+   "anchorNote": "in the italic rubric of Ode 6, Latin column",
+   "_file": "5",
+   "latinWord": "noster",
+   "chunks": [
+    "ac-011"
+   ]
+  },
+  {
+   "page": "p-0113",
+   "series": "numbered",
+   "marker": "60",
+   "markerState": "read",
+   "markerNote": "call in the text reads 60; the foot mark is damaged to a single fragment",
+   "text": "Dan. iii, 50.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "nostrorum",
+   "anchorLine": "dictus es, Deus patrum nostrorum ⁶⁰.",
+   "_file": "5",
+   "latinWord": "nostrorum",
+   "chunks": [
+    "ac-011"
+   ]
+  },
+  {
+   "page": "p-0113",
+   "series": "numbered",
+   "marker": "61",
+   "markerState": "read",
+   "text": "ibid. 57.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "sæcula",
+   "anchorLine": "opera, Dominum, et superexaltate in omnia sæ- cula ⁶¹. »",
+   "_file": "5",
+   "latinWord": "sæcula",
+   "chunks": [
+    "ac-011"
+   ]
+  }
+ ],
+ "english": {
+  "ac-001": {
+   "8": "Matth. vii, 2.",
+   "11": "Matth. xviii, 7",
+   "23": "Psal. xviii, 3.",
+   "26": "Psal. cxxxiv, 6."
+  },
+  "ac-002": {
+   "2": "Hebr. vii, 3.",
+   "15": "Galat. i, 8"
+  },
+  "ac-003": {
+   "12": "Matth. viii, 25.",
+   "13": "Matth. x, 16.",
+   "14": "Matth. vii, 13",
+   "18": "Matth. xvi, 18."
+  },
+  "ac-004": {
+   "3": "Ephes. vi, 19.",
+   "11": "Rom. v, 4.",
+   "25": "Ephes. iv, 11.",
+   "26": "Marc. xiii, 37.",
+   "27": "Matth. x, 40."
+  },
+  "ac-005": {
+   "2": "II Thess. ii, 3, 4.",
+   "20": "Psal. cxviii, 2.",
+   "21": "ibid. 34.",
+   "23": "Prov. i, 6.",
+   "25": "Joan. v, 39.",
+   "26": "I Petr. i, 10.",
+   "29": "II Cor. iii, 6."
+  },
+  "ac-008": {
+   "3": "Matth. x, 32.",
+   "4": "Rom. x, 10."
+  },
+  "ac-013": {
+   "9": "Prov. x, 7.",
+   "21": "Psal. lxvii, 36."
+  },
+  "ac-014": {
+   "8": "Matth. xxv, 34-36.",
+   "12": "II Tim. iv, 5, 8.",
+   "13": "Habac. iii, 8."
+  },
+  "ac-015": {
+   "2": "Isa. i, 22."
+  },
+  "ac-015b": {
+   "3": "Matth. xxvi, 42."
+  },
+  "ac-016": {
+   "3": "Isa. i, 22.",
+   "6": "II Cor. vi, 14.",
+   "11": "III Reg. xviii, 26.",
+   "13": "Galat. i, 8."
+  },
+  "ac-017": {
+   "22": "Matth. v, 8.",
+   "27": "Amos viii, 11."
+  },
+  "ac-019": {
+   "5": "Prov. ix, 9."
+  }
+ }
+}
