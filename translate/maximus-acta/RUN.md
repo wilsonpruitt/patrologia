@@ -189,3 +189,20 @@ Readers ONE AT A TIME (Opus): A 001–008 LAUNCHED; then B 009–016, C 017–02
 - **ALL 19 CHUNKS TRANSLATED** (11 Greek + 8 Latin). Next: image check B/C (Greek), Latin edges pass, then Latin image check
   (kt-sheet-latin), sweep, apparatus, English fixer, build, blind read.
 - Sweep (Sonnet, `SWEEP.md`) LAUNCHED (beside image check B and the Latin edges reader).
+
+## Latin column edges read at the plate (Opus, 2026-12-07) → `verify/LATIN-EDGES.tsv` (84 rows: 38 column edges + 6 bands + 5 mid spots)
+**17 LOST at the plate** (verdict LOST, plate text given). TWO causes: (a) column-top lines cut to a word or dropped (the Sophronius
+defect); (b) **NEW: the scaffold page specs stop at y 5940 but columns print 1–3 lines below it** (feet of p98, p100, p101, p103, L and R).
+English status: missing ×7 (p90 L/R tops, p91 L top, p98 R foot, p100 L/R feet, p101 R foot), differs ×4 (p91 R top «cimi-|liarcha» =
+cimeliarch, not «when he came[?]»; p98 L foot fill adds «thus»/*taliter* the plate lacks; p101 R top «Mezembriæ … conver-»; p103 R foot
+«IX. Quibus …» belongs to col 200 before the [201] anchor, numeral IX printed), matches ×6.
+Special checks: **p0103 L top «mons super terram non est» — the NEGATIVE is Migne's (plate).** **p0102 R.07 the plate prints «sub Juliano
+imperatore»** → RULED: an M (Migne's slip: the Fifth Council sat under Justinian; 9284 *Justiniano*): English «Justinian» stands with a T
+note «Migne prints *Juliano*; PL 129 *Justiniano*». Cols 196/197: «multa sanctorum opuscula dignatus est nobis exhi-» = last line of col
+196 (ac-017, missing there); col 197 opens «bere, qui» → ac-018's fill moves: once, break after «exhi-». p100 L.25–27 nothing lost («cum ab
+in-|tus abscissæ fuerint»). p100 R foot «… lo-|quebatur» (the «40εἰ δῖαν» row); p100 prints «patricius Lazicæ» (English omits).
+**p99 R.17 «pene»: Migne's own foot note (a) «Athan. De synod. … Sed mendum in voce pene. Num consules, vel tempus, aut defectum.»**
+Withdraw 3 PL 129 fills NOT on the plate: p0089.R.03 «sanctum et», p0098.R.03 «et», p0103.R.03 «eorum». p92 L.01 «πί» = «ut».
+p70 heading prints «[xliij]».
+⇒ The LATIN SOURCE must be repaired before the build, not only the English: re-scaffold the affected pages with y-max to the real column
+foot, and restore the top lines from the plate text in LATIN-EDGES (never from 9284). Then the English fixer works from LATIN-EDGES.
