@@ -121,3 +121,14 @@ R6 is the next migne.app work.
   hypostasis; δῆμοι factions; honorifics modesty/serenity/might; προσκυνέω make obeisance; Latin forms libellus, secretum, asecretis,
   *tu vincas*.
 - bc-04 (ac-010–011) LAUNCHED.
+- ✅ bc-03 (ac-007–009, Disputatio §21–33 + Hippolytus fragments, cols 157–188): 1605/1448/1669 Gk → ≈2050/1760/2240; notes 16/21/20;
+  rows 99/79/80. Disputatio ends p89.25 «…ἐν Λαζικῇ». Fragments numbered **17.–24. = the letter's own numerals** (ΙΖʹ–ΚΔʹ; §§1–16 Latin)
+  — ACCEPTED; no HIPPOLYTUS. label (headings attribute) — ACCEPTED. Brackets: p0082.21 «ἀπέφηνε [ἐπέφηνε]»; p0089.10–12
+  «[Μάξιμον … Ἀναστασίου]» supplement kept in [ ]. Negatives: p0086.51 Gk καὶ μὴ ὁμολογοῦντας vs Latin *non eos qui confitentur*
+  (Greek followed, T); **p0093.20 «μὴν» read μὴ ON THE LATIN (*inexpers motionis*) → image check**. Least sure: p0083.06 προσίεται;
+  p0086.45 «δόοὰς» (Latin *duas naturales*); p0096.38 «Μένομα» → ἰδίωμα. §23 «[took away]» from Latin *tulit*.
+  SWEEP: νοερός noetic; περιχώρησις interpenetration; θέλησις volition; φαντασία by sense («pomp and display» §25, «phantasm»
+  Valentinus) — RULED: by sense + T (the caritate «image» is the ascetic sense); ἐνουσιόω enousiate; ταυτουργός identical in operation;
+  ἀνάθεμα καὶ κατάθεμα; τοποτηρητής lieutenant; ἡ σὴ ἐνδοξότης thy glory.
+  ⚠ agent: harness reported ac-009.en.md changed on disk after its note-fix script (its own edit: «(CPG 1916)» removed from n.4).
+- bc-06 (ac-015–017, Latin) LAUNCHED.
