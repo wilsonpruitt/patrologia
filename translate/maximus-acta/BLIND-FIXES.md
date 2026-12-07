@@ -53,5 +53,5 @@ Apply to the cards `translate/maximus-acta/ac-0NN.en.md` (the site chunk ↔ car
 
 ## Then
 16. Rebuild (the *Acta* chain as in BUILD.md), confirm: «…» count 0 in the built Greek; the p98 foot lines once; `[0190]` at «los atque doctores»; *Lazicæ*, *Plutimi* in the Latin;
-    every accepted finding in the built English. `node scripts/polarity-record.mjs maximus-confessor-acta` (sites: R3 F1 §XXVII «solum … non»), then `node scripts/preflight.mjs` → 12/12.
+    every accepted finding in the built English. `node scripts/polarity-record.mjs maximus-confessor-acta --chunks 20 --sites 1 --note "blind read 4 Opus readers 2026-12-07; 1 site (§XXVII solum…non = all but), fixed"`, then `node scripts/preflight.mjs` → 12/12.
     Report: each item done, the audit lists, preflight. Do NOT deploy, push or commit.
