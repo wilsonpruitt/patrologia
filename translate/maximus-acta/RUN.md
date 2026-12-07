@@ -289,3 +289,9 @@ Scaffolds `ac-013/014/015/017/018.md` + `.lines.tsv` patched IN PLACE (backups o
   rendering — p76 (b) «Anast., tollere, qui verus sensus»; p77 (b) ἀχαλινώτου στόματός σου; **p77 (c) «Legit Anast., ἐκαινοτομήσατε»
   at ἐνοσήσατε**; p73 (a) μελλοπατρίκιοι «futuri patricii» (agrees with our «patricians-designate»); p76 (d) Nicaea in Bithynia.
   Reader 5 (pp. 105–114) LAUNCHED.
+- ⚠ Apparatus 3 (pp. 82–93) first report: lettered 17, numbered 10 (10 numerals blotted, not completed: right), bracket-inline 3, 2
+  orphan calls (both second calls of recorded notes). New sense-bearing: p82 (a) «Legit Anast., πτῶσις.» at μείωσις; p85 (c)
+  σφαιρισμοῖς «Anast., direptionibus…»; p88 (a) «λαμπρὸν, ἢ μέλαν, ἢ περκνόν.»; p90 (a) «Num Antiochiæ, quæ sic Θεόπολις dicta?»;
+  p92 (a) Theodosius of Gangra = author of the Hypomnesticon; p93 (a) «Mutila Sirm. edita, nec sensu sana…». **GAPS → resumed same
+  agent:** it took p93 as Latin-only (ac-009 has 51 Greek lines there: Greek column unchecked) and did not scan p87's body for calls;
+  retry the blotted p91 (a), p92 (a).
