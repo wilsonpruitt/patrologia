@@ -147,6 +147,36 @@ defensible scope is **what a recent editor of record vouches for**. Clarke's cho
 printing next to the Opuscula is a 2026 judgement we can cite. Do not include all of Epifanovich on faith.
 **Open:** J–B's table, which gives a verdict on each Add. This is the one table to obtain (§6).
 
+### 3a. J–B's verdicts READ 2026-12-07 (Handbook pp. 23–24, entries 17/61/63–64/71–72/75/85–88, Appendix Table 2.1)
+J–B (p. 23): Epifanovich printed 33 texts; Roosen 2001 re-edits 18; **"Those texts which Roosen identifies as genuine
+… we include under the title Additamenta"**. So appearing in their date-list = Roosen's genuine (some "tentative").
+Roosen's diss. itself is NOT reachable (Wilson, 2026-12-07); this is the closest we have.
+
+| Add. | J–B nr | verdict | note |
+|---|---|---|---|
+| 9 *De divina inhumanatione* | 85 | in (date indeterminable) | short fragment, "possibly rewritten by Euthymius Zigabenos" |
+| 14 *De veritate et pietate* | 86 | in, **"possible but uncertain"** | MSS unanimous; commonplace subject (soul's three parts, four virtues) |
+| 18 *Capita XIII de voluntatibus* | 63 | **genuine** (after c.643) | Roosen: attribution correct |
+| 19 *Capita X de vol. et energiis* | 64 | **genuine** (after c.643) | MSS unanimous; Lateran parallel |
+| 20 + 38 | 75 | genuine = Opusc. 26a (already LIVE) | Epifanovich's form expanded |
+| 21 *Definitiones* | 17 | genuine = Opusc. 14, **longer version** (Epif. 68–70) | only the surplus over PG 91.149B–153B is new |
+| 22 | — | **spurious** (= Opusc. 23a–c) | |
+| 24 | 71 | **tentative** = Opusc. 26b (LIVE) | forged-testimony florilegium; Roosen rejects M.'s authorship of the compilation |
+| 25 | 72 | **tentative** = Opusc. 27 (LIVE) | |
+| 26 *Theorema* | 87 | in, **contested** | diagram + commentary from Cap. theol.; maybe the 16th-c. copyist Paleocappas |
+| 34 *In Isagogen et Categorias* | 88 | in (Roosen "ready to attribute") | excerpts from David's lectures via a lost work of definitions |
+| 16 | (under Opusc. 13) | fragment, perhaps lost part of Opusc. 13 | |
+| 17 | (under nr 61) | chapters "do not belong" to the treatise to Thalassius | no verdict on authorship |
+| 23, 31 | (under Ep. 15) | extra fragments of Ep. 15 | |
+| 29 | (under Ep. ⟨Devreesse⟩) | short form of a letter | |
+| 30 | (Letter B) | genuine letter, not in PG → **R8** | Epif. 84–5 |
+| 37 | — | = Scholia on Dionysius (PG 4), CPG 7708 | not Maximus as a work |
+| 6–8, 10–13, 15, 27, 28, 32, 33, 35 | — | **not in J–B's list = not vouched for** | 32 = Gregory Naz. (Guida) |
+
+**R5 scope, proposed (Wilson to rule):** NEW translation = Add. 9, 14, 18, 19, 26, 34 + the surplus of Add. 21 (+ 16, 17,
+23, 29, 31 as fragments beside the works they belong to); flag 14 and 26 as doubtful, 34 as derivative. Not Add. 22, 37 or
+the unvouched items. ⚠ Clarke 2026 prints Add. 16–19 in English → no "New" badge for 18/19.
+
 ## 4. Table B — printed under his name, not his (and anything the plan misses)
 
 | CPG | work | status, source |
