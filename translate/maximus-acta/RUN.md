@@ -152,3 +152,10 @@ R6 is the next migne.app work.
   SWEEP: ὅσιος venerable vs ἅγιος holy; vocative epithets; Θεοτόκε Theotokos; ὑπέρθεος supra-divine; καθηγητής superior/guide —
   RULED by sense; ἀκολουθία office; tones «Plagal fourth tone».
 - **ALL 11 GREEK CHUNKS TRANSLATED.** Latin bc-06, bc-07 running.
+
+## Step 3 — image check (Greek): `kt-sheet` → **549 rows, 23 sheets** (530 word, 15 line, 4 MISSING). Brief `IMAGE-CHECK-BRIEF.md`.
+Readers ONE AT A TIME (Opus): A 001–008 LAUNCHED; then B 009–016, C 017–023. Latin rows (pNNNN.L|R) are a separate pass (kt-sheet-latin).
+- ✅ **Supplied lines read at the plate by the coordinator — all CONFIRMED** → `raw/kraken/maximus-acta/RESTORED-LINES.tsv` (gitignored
+  raw/; the build must restore them in the Greek): p0070 lines 1–2 «πατράσιν ἡμῶν ἁγίοις γνώριμα καταστῆσαι ταῦτα, / τῆς αὐτῆς
+  χάριν αἰτίας.» (Kraken's line 1 «AΝΑΣΤΑΣς.» is the Latin heading leaked); after p0081.43 «καθὼς οἱ Πατέρες εἰρήκασι.»; after
+  p0113.35 «ριον.» (italic). English: drop the [?] / doubt wording on these at the fixer step.
