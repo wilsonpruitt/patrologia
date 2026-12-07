@@ -715,6 +715,23 @@
   "translated": "2026-12-06"
  },
  {
+  "key": "maximus-confessor-ambigua",
+  "series": "pg",
+  "volume": 91,
+  "author": "Maximus the Confessor",
+  "authorNote": "Monk and theologian (c. 580-662), the chief opponent of Monothelitism; Migne prints his Ambigua, his answers to Thomas and to John of Cyzicus on hard passages of Gregory of Nazianzus and Dionysius, in Greek with a Latin version facing.",
+  "title": "Ambigua",
+  "titleEn": "Ambigua",
+  "citRange": "PG 91, 1031–1417",
+  "status": "TRANSLATED 2026-12-07 (kt method, Opus; image-checked on three copies; apparatus; LOCAL BUILD, not shipped)",
+  "greekSource": "ours-kraken",
+  "slug": "ambigua",
+  "translationStatus": "exists",
+  "translationStatusNote": "A complete English translation exists: Maximos Constas, On Difficulties in the Church Fathers: The Ambigua, 2 vols. (Dumbarton Oaks Medieval Library 28–29, Harvard University Press, 2014); selections in Andrew Louth, Maximus the Confessor (Routledge, 1996), and Paul M. Blowers and Robert Louis Wilken, On the Cosmic Mystery of Jesus Christ (St Vladimir's Seminary Press, 2003). Ships the WEAK claim 'New English translation' (never 'First'). Do NOT set 'none'.",
+  "ktRecord": "translate/maximus-ambigua/ (RUN.md, BUILD.md, GLOSSARY.md, CARD.md, verify/, notes/)",
+  "translated": "2026-12-07"
+ },
+ {
   "key": "maximus-confessor-ad-theopemptum",
   "series": "pg",
   "volume": 90,

@@ -3743,32 +3743,16 @@
    "series": "lettered",
    "marker": "p",
    "markerState": "read",
-   "text": "(p) Imo unum solum. Et mox primam et solam.",
+   "text": "(p) Imo unum solum. Et mox primam et solam. Quæ sequuntur sunt obscuriora in Latinis quam in Græcis. (Gale.)",
    "where": "foot",
    "column": "latin",
    "colNum": 1071,
    "anchorWord": "et",
    "anchorLine": "Neque impassibilitas, alioqui et (p) manens et in-",
-   "en": "Rather, 'one only'. And shortly after, 'first and only'. (Corrections proposed for the Latin version: the editor suggests 'unum solum' for 'manens' and 'primam et solam' for 'primam et manentem' a little later.)",
+   "en": "Rather, 'one only'. And shortly after, 'first and only'. (Corrections proposed for the Latin version: the editor suggests 'unum solum' for 'manens' and 'primam et solam' for 'primam et manentem' a little later.) What follows is more obscure in the Latin than in the Greek. (Gale's remark on the Latin version.)",
+   "markerNote": "Coordinator: the unmarked line at the head of the right notes column joined here as the run-over of (p).",
    "_file": "3",
    "latinWord": "et",
-   "chunks": [
-    "am-006"
-   ]
-  },
-  {
-   "page": "p-0590",
-   "series": "unmarked",
-   "marker": null,
-   "markerState": "none-printed",
-   "text": "Quæ sequuntur sunt obscuriora in Latinis quam in Græcis. (Gale.)",
-   "where": "foot",
-   "column": "latin",
-   "colNum": 1071,
-   "anchorWord": null,
-   "en": "What follows is more obscure in the Latin than in the Greek. (Gale's remark on the Latin version.)",
-   "remark": "Printed at the head of the right-hand notes column with no marker, level with the first line of (o). No corresponding mark found in either text column. Layout parallel: on p-0593 the same position carries the run-over of the last left-column note ((z) ... 'i. e. coexistentem. (Gale.,'), so this is probably the continuation of (p); but (p) ends with a full stop, so it is kept as its own line and the decision is left to the adjudicator.",
-   "_file": "3",
    "chunks": [
     "am-006"
    ]
@@ -11512,6 +11496,23 @@
   },
   {
    "page": "p-0747",
+   "series": "numbered",
+   "marker": "i",
+   "markerState": "read",
+   "text": "Gen. xxxi, 19.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "subripe",
+   "anchorLine": "patris quoque tui idola, quæcunque inveneris, subri-pe ⁱ', non ut serves, sed ut deleas",
+   "markerNote": "Reads i at the foot and in the text (the in-text call is followed by a stray tick). The letter i was already used on p-0746; recorded as printed, not corrected. BIM's foot marker is blurred.",
+   "_file": "17",
+   "latinWord": "subripe",
+   "chunks": [
+    "am-041"
+   ]
+  },
+  {
+   "page": "p-0747",
    "series": "source",
    "marker": "47",
    "markerState": "read",
@@ -11816,26 +11817,6 @@
    "greekWord": "ἐπήξατο",
    "chunks": [
     "am-043"
-   ]
-  },
-  {
-   "page": "p-0756",
-   "series": "numbered",
-   "marker": "v",
-   "markerState": "read",
-   "text": "II Reg. ii, 4.",
-   "where": "foot",
-   "column": "latin",
-   "anchorWord": "salutaretur",
-   "anchorLine": "tur, ac postea cum rex salutaretur ᵛ. »",
-   "witness": "BIM",
-   "bim": "II Reg. ii, 5.",
-   "flag": "copies differ in the verse: ours reads 4, BIM reads 5. 2 Sam 2:4 (David anointed king at Hebron) fits «cum rex salutaretur»; 2:5 does not",
-   "markerNote": "call in the Latin section title «Ex eodem sermone, in illud: « Innovatur autem regnum David …»",
-   "_file": "18",
-   "latinWord": "salutaretur",
-   "chunks": [
-    "am-044"
    ]
   },
   {
@@ -12448,6 +12429,22 @@
    "series": "numbered",
    "marker": "r",
    "markerState": "read",
+   "text": "ibid. 10.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "habens",
+   "anchorLine": "navis in mari vestigium non habens r , pulvis s,",
+   "_file": "20",
+   "latinWord": "habens",
+   "chunks": [
+    "am-047"
+   ]
+  },
+  {
+   "page": "p-0770",
+   "series": "numbered",
+   "marker": "r",
+   "markerState": "read",
    "text": "Psal. I, 4.",
    "where": "foot",
    "column": "latin",
@@ -12489,22 +12486,6 @@
    "anchorLine": "vapor t ros matutinus u, flos momento nascens, et",
    "_file": "20",
    "latinWord": "matutinus",
-   "chunks": [
-    "am-047"
-   ]
-  },
-  {
-   "page": "p-0770",
-   "series": "numbered",
-   "marker": "v",
-   "markerState": "read",
-   "text": "I Petr. I, 24.",
-   "where": "foot",
-   "column": "latin",
-   "anchorWord": "marcescens",
-   "anchorLine": "momento marcescens v, homo sicut fenum dies ejus,",
-   "_file": "20",
-   "latinWord": "marcescens",
    "chunks": [
     "am-047"
    ]
@@ -12593,8 +12574,8 @@
   },
   "am-007": {
    "9": "Coloss. I, 16.",
-   "19": "I Cor. I, 30.",
-   "21": "Act. XVII, 28."
+   "18": "I Cor. I, 30.",
+   "20": "Act. XVII, 28."
   },
   "am-008": {
    "7": "II Tim. II, 19.",
@@ -12612,8 +12593,8 @@
    "17": "ibid."
   },
   "am-012": {
-   "40": "Levit. xiv, 38.",
-   "46": "Matth. xvii, 2."
+   "39": "Levit. xiv, 38.",
+   "45": "Matth. xvii, 2."
   },
   "am-013": {
    "6": "Psal. xliv, 3.",
@@ -12626,10 +12607,10 @@
    "21": "Gen. xxxix, 12."
   },
   "am-014": {
-   "6": "Hebr. vii, 3.",
-   "7": "ibid.",
-   "11": "Joan. iii, 6.",
-   "20": "Rom. viii, 35."
+   "5": "Hebr. vii, 3.",
+   "6": "ibid.",
+   "10": "Joan. iii, 6.",
+   "18": "Rom. viii, 35."
   },
   "am-015": {
    "9": "Joan. xiv, 6.",
@@ -12653,66 +12634,66 @@
    "12": "Luc. xxiii, 43."
   },
   "am-020": {
-   "16": "Rom. xi, 33."
+   "15": "Rom. xi, 33."
   },
   "am-021": {
    "18": "Exod. iii, 5.",
    "20": "Levit. vii, 30.",
-   "24": "Num. xxv, 7 seqq.",
-   "29": "Matth. vii, 6.",
-   "30": "Luc. ix, 3.",
-   "33": "Matth. xvii, 14."
+   "23": "Num. xxv, 7 seqq.",
+   "28": "Matth. vii, 6.",
+   "29": "Luc. ix, 3.",
+   "32": "Matth. xvii, 14."
   },
   "am-022": {
-   "8": "Marc. ix, 41.",
-   "14": "II Tim. iv, 3.",
-   "23": "Eccli. xxii, 6."
+   "7": "Marc. ix, 41.",
+   "13": "II Tim. iv, 3.",
+   "22": "Eccli. xxii, 6."
   },
   "am-025": {
-   "18": "Gen. xxxvii, 7 seq.; Dan. ii, 19.",
-   "28": "II Cor. xii, 2."
+   "16": "Gen. xxxvii, 7 seq.; Dan. ii, 19.",
+   "27": "II Cor. xii, 2."
   },
   "am-026": {
-   "11": "Psal. cxxxviii, 6.",
-   "12": "Marc. iii, 17."
+   "12": "Psal. cxxxviii, 6.",
+   "13": "Marc. iii, 17."
   },
   "am-027": {
-   "11": "Joan. xxi, 25.",
-   "14": "Matth. xi, 14.",
-   "16": "Luc. xvi, 29.",
-   "18": "Hebr. x, 1.",
-   "21": "Joan. xvi, 12.",
-   "22": "Ibid. 13.",
-   "23": "Matth. xxviii, 20."
+   "12": "Joan. xxi, 25.",
+   "15": "Matth. xi, 14.",
+   "17": "Luc. xvi, 29.",
+   "19": "Hebr. x, 1.",
+   "22": "Joan. xvi, 12.",
+   "23": "Ibid. 13.",
+   "24": "Matth. xxviii, 20."
   },
   "am-030": {
    "5": "Philipp. ii, 8.",
-   "16": "Luc. xv, 4."
+   "18": "Luc. xv, 4."
   },
   "am-031": {
    "3": "ibid. 12.",
    "7": "Isa. ix, 6",
-   "16": "Matth. xvi, 24."
+   "17": "Matth. xvi, 24."
   },
   "am-033": {
    "21": "I Cor. xv, 55."
   },
   "am-034": {
    "3": "Psal. CXLIV, 3.",
-   "19": "Galat. III, 28.",
-   "20": "Luc. XXIII, 43."
+   "18": "Galat. III, 28.",
+   "19": "Luc. XXIII, 43."
   },
   "am-035": {
    "5": "Coloss. i, 20.",
-   "21": "Ezech. xvi, 3 seqq."
+   "20": "Ezech. xvi, 3 seqq."
   },
   "am-036": {
    "12": "Hebr. vii, 10."
   },
   "am-037": {
    "3": "Ephes. i, 21.",
-   "8": "Hebr. ii, 10.",
-   "9": "Marc. xvi, 19."
+   "7": "Hebr. ii, 10.",
+   "8": "Marc. xvi, 19."
   },
   "am-038": {
    "7": "Exod. xxi, 22.",
@@ -12730,26 +12711,26 @@
   "am-041": {
    "9": "Coloss. iii, 5.",
    "10": "Matth. x, 9, 10.",
-   "21": "Gen. xxxi, 19."
+   "21": "ibid."
   },
   "am-042": {
-   "1": "ibid.",
-   "5": "Matth. xxvii, 32.",
-   "8": "Luc. xxiii, 39.",
+   "6": "Matth. xxvii, 32.",
+   "9": "Luc. xxiii, 39.",
    "18": "ibid. 43.",
    "29": "Marc. xvi, 1, 9."
   },
   "am-043": {
    "14": "Joan. xx, 3.",
-   "18": "Joan. xx, 25 sq."
+   "19": "Joan. xx, 25 sq."
   },
   "am-044": {
+   "4": "II Reg. ii, 4.",
    "24": "Gen. II, 2."
   },
   "am-045": {
    "6": "Matth. XIV, 20; XV, 37, 38.",
-   "24": "Gen. I, 26.",
-   "26": "Galat. III, 28."
+   "25": "Gen. I, 26.",
+   "27": "Galat. III, 28."
   },
   "am-046": {
    "11": "I Cor. XIV, 29.",
@@ -12761,8 +12742,8 @@
   "am-047": {
    "9": "Eccle. I, 9.",
    "11": "Luc. XVI, 24.",
-   "21": "ibid. 10.",
-   "22": "Psal. CII, 15."
+   "23": "I Petr. I, 24.",
+   "24": "Psal. CII, 15."
   }
  }
 }

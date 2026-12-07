@@ -29831,6 +29831,2537 @@
      "found": "image check; print-error row(s) p0396.06, p0396.23 (M); the page was not read through"
     }
    ]
+  },
+  "maximus-confessor-ambigua": {
+   "series": "pg",
+   "volume": 91,
+   "scan": "raw/pg091/091.pdf (archive.org copy of PG 91; Kraken pages rendered to raw/kraken/maximus-ambigua/pages/); second and third copies raw/pg-alt/091--bim-1860.pdf (BIM) and raw/pg-alt/091--harvard-hopf.pdf (HARV)",
+   "page_map": "data/pg-column-maps/pg091.json (colLeft = 2(p − d) − 97, d = 0/6/8/12/14 by range; Greek LEFT on odd pages, RIGHT on even; the corners of every page were read on the 130 dpi render, STRUCTURE.tsv; BIM p516 = cols 1031/1032 and HARV p530 = 1033/1034, p600 = 1173/1174 read by the coordinator; duplicate leaves 570–573, 614–615, 702–705, 730–731 excluded)",
+   "note": "Greek = our Kraken read, rule pass, every flagged reading looked up at the plate in the image check (and on two other copies where our scan fails). No [sic:]/[var:] marker is placed: the print-error rows are listed on the cruces page. Every page was read by an image reader and an apparatus reader; each was read at the plate, the page was not read through. The `?` readings stay as printed (the blotted ones are marked on the cruces page).",
+   "reads": [
+    {
+     "page": 564,
+     "cols": [
+      "1031",
+      "1032"
+     ],
+     "from": "1031",
+     "to": "1032",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 565,
+     "cols": [
+      "1033",
+      "1034"
+     ],
+     "from": "1033",
+     "to": "1034",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 566,
+     "cols": [
+      "1035",
+      "1036"
+     ],
+     "from": "1035",
+     "to": "1036",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 567,
+     "cols": [
+      "1037",
+      "1038"
+     ],
+     "from": "1037",
+     "to": "1038",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 574,
+     "cols": [
+      "1039",
+      "1040"
+     ],
+     "from": "1039",
+     "to": "1040",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 575,
+     "cols": [
+      "1041",
+      "1042"
+     ],
+     "from": "1041",
+     "to": "1042",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 576,
+     "cols": [
+      "1043",
+      "1044"
+     ],
+     "from": "1043",
+     "to": "1044",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader; print-error row(s) p0576.04, p0576.45 (M); the page was not read through"
+    },
+    {
+     "page": 577,
+     "cols": [
+      "1045",
+      "1046"
+     ],
+     "from": "1045",
+     "to": "1046",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 578,
+     "cols": [
+      "1047",
+      "1048"
+     ],
+     "from": "1047",
+     "to": "1048",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 579,
+     "cols": [
+      "1049",
+      "1050"
+     ],
+     "from": "1049",
+     "to": "1050",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 580,
+     "cols": [
+      "1051",
+      "1052"
+     ],
+     "from": "1051",
+     "to": "1052",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 581,
+     "cols": [
+      "1053",
+      "1054"
+     ],
+     "from": "1053",
+     "to": "1054",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader; print-error row(s) p0581.17 (M); the page was not read through"
+    },
+    {
+     "page": 582,
+     "cols": [
+      "1055",
+      "1056"
+     ],
+     "from": "1055",
+     "to": "1056",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 583,
+     "cols": [
+      "1057",
+      "1058"
+     ],
+     "from": "1057",
+     "to": "1058",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader; print-error row(s) p0583.22, p0583.28 (M); the page was not read through"
+    },
+    {
+     "page": 584,
+     "cols": [
+      "1059",
+      "1060"
+     ],
+     "from": "1059",
+     "to": "1060",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader; print-error row(s) p0584.08, p0584.16 (M); the page was not read through"
+    },
+    {
+     "page": 585,
+     "cols": [
+      "1061",
+      "1062"
+     ],
+     "from": "1061",
+     "to": "1062",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 586,
+     "cols": [
+      "1063",
+      "1064"
+     ],
+     "from": "1063",
+     "to": "1064",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 587,
+     "cols": [
+      "1065",
+      "1066"
+     ],
+     "from": "1065",
+     "to": "1066",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 588,
+     "cols": [
+      "1067",
+      "1068"
+     ],
+     "from": "1067",
+     "to": "1068",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 589,
+     "cols": [
+      "1069",
+      "1070"
+     ],
+     "from": "1069",
+     "to": "1070",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader; print-error row(s) p0589.11 (M); the page was not read through"
+    },
+    {
+     "page": 590,
+     "cols": [
+      "1071",
+      "1072"
+     ],
+     "from": "1071",
+     "to": "1072",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader; print-error row(s) p0590.06 (M); the page was not read through"
+    },
+    {
+     "page": 591,
+     "cols": [
+      "1073",
+      "1074"
+     ],
+     "from": "1073",
+     "to": "1074",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader; print-error row(s) p0591.04 (M); the page was not read through"
+    },
+    {
+     "page": 592,
+     "cols": [
+      "1075",
+      "1076"
+     ],
+     "from": "1075",
+     "to": "1076",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 593,
+     "cols": [
+      "1077",
+      "1078"
+     ],
+     "from": "1077",
+     "to": "1078",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader; print-error row(s) p0593.33 (M); the page was not read through"
+    },
+    {
+     "page": 594,
+     "cols": [
+      "1079",
+      "1080"
+     ],
+     "from": "1079",
+     "to": "1080",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader; print-error row(s) p0594.02, p0594.04 (M); the page was not read through"
+    },
+    {
+     "page": 595,
+     "cols": [
+      "1081",
+      "1082"
+     ],
+     "from": "1081",
+     "to": "1082",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 596,
+     "cols": [
+      "1083",
+      "1084"
+     ],
+     "from": "1083",
+     "to": "1084",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 597,
+     "cols": [
+      "1085",
+      "1086"
+     ],
+     "from": "1085",
+     "to": "1086",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 598,
+     "cols": [
+      "1087",
+      "1088"
+     ],
+     "from": "1087",
+     "to": "1088",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader; print-error row(s) p0598.11 (M); the page was not read through"
+    },
+    {
+     "page": 599,
+     "cols": [
+      "1089",
+      "1090"
+     ],
+     "from": "1089",
+     "to": "1090",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader; print-error row(s) p0599.37 (M); the page was not read through"
+    },
+    {
+     "page": 600,
+     "cols": [
+      "1091",
+      "1092"
+     ],
+     "from": "1091",
+     "to": "1092",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 601,
+     "cols": [
+      "1093",
+      "1094"
+     ],
+     "from": "1093",
+     "to": "1094",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 602,
+     "cols": [
+      "1095",
+      "1096"
+     ],
+     "from": "1095",
+     "to": "1096",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 603,
+     "cols": [
+      "1097",
+      "1098"
+     ],
+     "from": "1097",
+     "to": "1098",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 604,
+     "cols": [
+      "1099",
+      "1100"
+     ],
+     "from": "1099",
+     "to": "1100",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader; print-error row(s) p0604.44 (M); the page was not read through"
+    },
+    {
+     "page": 605,
+     "cols": [
+      "1101",
+      "1102"
+     ],
+     "from": "1101",
+     "to": "1102",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 606,
+     "cols": [
+      "1103",
+      "1104"
+     ],
+     "from": "1103",
+     "to": "1104",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader; print-error row(s) p0606.45, p0606.52 (M); the page was not read through"
+    },
+    {
+     "page": 607,
+     "cols": [
+      "1105",
+      "1106"
+     ],
+     "from": "1105",
+     "to": "1106",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader; print-error row(s) p0607.24 (M); the page was not read through"
+    },
+    {
+     "page": 608,
+     "cols": [
+      "1107",
+      "1108"
+     ],
+     "from": "1107",
+     "to": "1108",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 609,
+     "cols": [
+      "1109",
+      "1110"
+     ],
+     "from": "1109",
+     "to": "1110",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 610,
+     "cols": [
+      "1111",
+      "1112"
+     ],
+     "from": "1111",
+     "to": "1112",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader; print-error row(s) p0610.46 (M); the page was not read through"
+    },
+    {
+     "page": 611,
+     "cols": [
+      "1113",
+      "1114"
+     ],
+     "from": "1113",
+     "to": "1114",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 612,
+     "cols": [
+      "1115",
+      "1116"
+     ],
+     "from": "1115",
+     "to": "1116",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 613,
+     "cols": [
+      "1117",
+      "1118"
+     ],
+     "from": "1117",
+     "to": "1118",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader; print-error row(s) p0613.18 (M); the page was not read through"
+    },
+    {
+     "page": 616,
+     "cols": [
+      "1119",
+      "1120"
+     ],
+     "from": "1119",
+     "to": "1120",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 617,
+     "cols": [
+      "1121",
+      "1122"
+     ],
+     "from": "1121",
+     "to": "1122",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 618,
+     "cols": [
+      "1123",
+      "1124"
+     ],
+     "from": "1123",
+     "to": "1124",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader; print-error row(s) p0618.34 (M); the page was not read through"
+    },
+    {
+     "page": 619,
+     "cols": [
+      "1125",
+      "1126"
+     ],
+     "from": "1125",
+     "to": "1126",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader; print-error row(s) p0619.40 (M); the page was not read through"
+    },
+    {
+     "page": 620,
+     "cols": [
+      "1127",
+      "1128"
+     ],
+     "from": "1127",
+     "to": "1128",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader; print-error row(s) p0620.27 (M); the page was not read through"
+    },
+    {
+     "page": 621,
+     "cols": [
+      "1129",
+      "1130"
+     ],
+     "from": "1129",
+     "to": "1130",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader; print-error row(s) p0621.21, p0621.28 (M); the page was not read through"
+    },
+    {
+     "page": 622,
+     "cols": [
+      "1131",
+      "1132"
+     ],
+     "from": "1131",
+     "to": "1132",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader; print-error row(s) p0622.24 (M); the page was not read through"
+    },
+    {
+     "page": 623,
+     "cols": [
+      "1133",
+      "1134"
+     ],
+     "from": "1133",
+     "to": "1134",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader; print-error row(s) p0623.02, p0623.16, p0623.31, p0623.46 (M); the page was not read through"
+    },
+    {
+     "page": 624,
+     "cols": [
+      "1135",
+      "1136"
+     ],
+     "from": "1135",
+     "to": "1136",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 625,
+     "cols": [
+      "1137",
+      "1138"
+     ],
+     "from": "1137",
+     "to": "1138",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader; print-error row(s) p0625.20, p0625.51 (M); the page was not read through"
+    },
+    {
+     "page": 626,
+     "cols": [
+      "1139",
+      "1140"
+     ],
+     "from": "1139",
+     "to": "1140",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader; print-error row(s) p0626.03 (M); the page was not read through"
+    },
+    {
+     "page": 627,
+     "cols": [
+      "1141",
+      "1142"
+     ],
+     "from": "1141",
+     "to": "1142",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 628,
+     "cols": [
+      "1143",
+      "1144"
+     ],
+     "from": "1143",
+     "to": "1144",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 629,
+     "cols": [
+      "1145",
+      "1146"
+     ],
+     "from": "1145",
+     "to": "1146",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader; print-error row(s) p0629.10, p0629.39 (M); the page was not read through"
+    },
+    {
+     "page": 630,
+     "cols": [
+      "1147",
+      "1148"
+     ],
+     "from": "1147",
+     "to": "1148",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 631,
+     "cols": [
+      "1149",
+      "1150"
+     ],
+     "from": "1149",
+     "to": "1150",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 632,
+     "cols": [
+      "1151",
+      "1152"
+     ],
+     "from": "1151",
+     "to": "1152",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader; print-error row(s) p0632.16, p0632.38 (M); the page was not read through"
+    },
+    {
+     "page": 633,
+     "cols": [
+      "1153",
+      "1154"
+     ],
+     "from": "1153",
+     "to": "1154",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader; print-error row(s) p0633.52 (M); the page was not read through"
+    },
+    {
+     "page": 634,
+     "cols": [
+      "1155",
+      "1156"
+     ],
+     "from": "1155",
+     "to": "1156",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader; print-error row(s) p0634.18 (M); the page was not read through"
+    },
+    {
+     "page": 635,
+     "cols": [
+      "1157",
+      "1158"
+     ],
+     "from": "1157",
+     "to": "1158",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader; print-error row(s) p0635.01 (M); the page was not read through"
+    },
+    {
+     "page": 636,
+     "cols": [
+      "1159",
+      "1160"
+     ],
+     "from": "1159",
+     "to": "1160",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 637,
+     "cols": [
+      "1161",
+      "1162"
+     ],
+     "from": "1161",
+     "to": "1162",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 638,
+     "cols": [
+      "1163",
+      "1164"
+     ],
+     "from": "1163",
+     "to": "1164",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader; print-error row(s) p0638.53 (M); the page was not read through"
+    },
+    {
+     "page": 639,
+     "cols": [
+      "1165",
+      "1166"
+     ],
+     "from": "1165",
+     "to": "1166",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 640,
+     "cols": [
+      "1167",
+      "1168"
+     ],
+     "from": "1167",
+     "to": "1168",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader; print-error row(s) p0640.05, p0640.07, p0640.32 (M); the page was not read through"
+    },
+    {
+     "page": 641,
+     "cols": [
+      "1169",
+      "1170"
+     ],
+     "from": "1169",
+     "to": "1170",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 642,
+     "cols": [
+      "1171",
+      "1172"
+     ],
+     "from": "1171",
+     "to": "1172",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader; print-error row(s) p0642.19, p0642.39, p0642.28 (M); the page was not read through"
+    },
+    {
+     "page": 643,
+     "cols": [
+      "1173",
+      "1174"
+     ],
+     "from": "1173",
+     "to": "1174",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 644,
+     "cols": [
+      "1175",
+      "1176"
+     ],
+     "from": "1175",
+     "to": "1176",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader; print-error row(s) p0644.40, p0644.41 (M); the page was not read through"
+    },
+    {
+     "page": 645,
+     "cols": [
+      "1177",
+      "1178"
+     ],
+     "from": "1177",
+     "to": "1178",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 646,
+     "cols": [
+      "1179",
+      "1180"
+     ],
+     "from": "1179",
+     "to": "1180",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 647,
+     "cols": [
+      "1181",
+      "1182"
+     ],
+     "from": "1181",
+     "to": "1182",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader; print-error row(s) p0647.13 (M); the page was not read through"
+    },
+    {
+     "page": 648,
+     "cols": [
+      "1183",
+      "1184"
+     ],
+     "from": "1183",
+     "to": "1184",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader; print-error row(s) p0648.44 (M); the page was not read through"
+    },
+    {
+     "page": 649,
+     "cols": [
+      "1185",
+      "1186"
+     ],
+     "from": "1185",
+     "to": "1186",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 650,
+     "cols": [
+      "1187",
+      "1188"
+     ],
+     "from": "1187",
+     "to": "1188",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 651,
+     "cols": [
+      "1189",
+      "1190"
+     ],
+     "from": "1189",
+     "to": "1190",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 652,
+     "cols": [
+      "1191",
+      "1192"
+     ],
+     "from": "1191",
+     "to": "1192",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader; print-error row(s) p0652.44, p0652.08, p0652.09 (M); the page was not read through"
+    },
+    {
+     "page": 653,
+     "cols": [
+      "1193",
+      "1194"
+     ],
+     "from": "1193",
+     "to": "1194",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 654,
+     "cols": [
+      "1195",
+      "1196"
+     ],
+     "from": "1195",
+     "to": "1196",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 655,
+     "cols": [
+      "1197",
+      "1198"
+     ],
+     "from": "1197",
+     "to": "1198",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 656,
+     "cols": [
+      "1199",
+      "1200"
+     ],
+     "from": "1199",
+     "to": "1200",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader; print-error row(s) p0656.35 (M); the page was not read through"
+    },
+    {
+     "page": 657,
+     "cols": [
+      "1201",
+      "1202"
+     ],
+     "from": "1201",
+     "to": "1202",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 658,
+     "cols": [
+      "1203",
+      "1204"
+     ],
+     "from": "1203",
+     "to": "1204",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 659,
+     "cols": [
+      "1205",
+      "1206"
+     ],
+     "from": "1205",
+     "to": "1206",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 660,
+     "cols": [
+      "1207",
+      "1208"
+     ],
+     "from": "1207",
+     "to": "1208",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 661,
+     "cols": [
+      "1209",
+      "1210"
+     ],
+     "from": "1209",
+     "to": "1210",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 662,
+     "cols": [
+      "1211",
+      "1212"
+     ],
+     "from": "1211",
+     "to": "1212",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 663,
+     "cols": [
+      "1213",
+      "1214"
+     ],
+     "from": "1213",
+     "to": "1214",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 664,
+     "cols": [
+      "1215",
+      "1216"
+     ],
+     "from": "1215",
+     "to": "1216",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader; print-error row(s) p0664.53 (M); the page was not read through"
+    },
+    {
+     "page": 665,
+     "cols": [
+      "1217",
+      "1218"
+     ],
+     "from": "1217",
+     "to": "1218",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 666,
+     "cols": [
+      "1219",
+      "1220"
+     ],
+     "from": "1219",
+     "to": "1220",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 667,
+     "cols": [
+      "1221",
+      "1222"
+     ],
+     "from": "1221",
+     "to": "1222",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader; print-error row(s) p0667.39 (M); the page was not read through"
+    },
+    {
+     "page": 668,
+     "cols": [
+      "1223",
+      "1224"
+     ],
+     "from": "1223",
+     "to": "1224",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 669,
+     "cols": [
+      "1225",
+      "1226"
+     ],
+     "from": "1225",
+     "to": "1226",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 670,
+     "cols": [
+      "1227",
+      "1228"
+     ],
+     "from": "1227",
+     "to": "1228",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader; print-error row(s) p0670.07 (M); the page was not read through"
+    },
+    {
+     "page": 671,
+     "cols": [
+      "1229",
+      "1230"
+     ],
+     "from": "1229",
+     "to": "1230",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 672,
+     "cols": [
+      "1231",
+      "1232"
+     ],
+     "from": "1231",
+     "to": "1232",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 673,
+     "cols": [
+      "1233",
+      "1234"
+     ],
+     "from": "1233",
+     "to": "1234",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 674,
+     "cols": [
+      "1235",
+      "1236"
+     ],
+     "from": "1235",
+     "to": "1236",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader; print-error row(s) p0674.47 (M); the page was not read through"
+    },
+    {
+     "page": 675,
+     "cols": [
+      "1237",
+      "1238"
+     ],
+     "from": "1237",
+     "to": "1238",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 676,
+     "cols": [
+      "1239",
+      "1240"
+     ],
+     "from": "1239",
+     "to": "1240",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 677,
+     "cols": [
+      "1241",
+      "1242"
+     ],
+     "from": "1241",
+     "to": "1242",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader; print-error row(s) p0677.35 (M); the page was not read through"
+    },
+    {
+     "page": 678,
+     "cols": [
+      "1243",
+      "1244"
+     ],
+     "from": "1243",
+     "to": "1244",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 679,
+     "cols": [
+      "1245",
+      "1246"
+     ],
+     "from": "1245",
+     "to": "1246",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader; print-error row(s) p0679.18, p0679.32–33 (M); the page was not read through"
+    },
+    {
+     "page": 680,
+     "cols": [
+      "1247",
+      "1248"
+     ],
+     "from": "1247",
+     "to": "1248",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 681,
+     "cols": [
+      "1249",
+      "1250"
+     ],
+     "from": "1249",
+     "to": "1250",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader; print-error row(s) p0681.30 (M); the page was not read through"
+    },
+    {
+     "page": 682,
+     "cols": [
+      "1251",
+      "1252"
+     ],
+     "from": "1251",
+     "to": "1252",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader; print-error row(s) p0682.49–50 (M); the page was not read through"
+    },
+    {
+     "page": 683,
+     "cols": [
+      "1253",
+      "1254"
+     ],
+     "from": "1253",
+     "to": "1254",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 684,
+     "cols": [
+      "1255",
+      "1256"
+     ],
+     "from": "1255",
+     "to": "1256",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 685,
+     "cols": [
+      "1257",
+      "1258"
+     ],
+     "from": "1257",
+     "to": "1258",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader; print-error row(s) p0685.40 (M); the page was not read through"
+    },
+    {
+     "page": 686,
+     "cols": [
+      "1259",
+      "1260"
+     ],
+     "from": "1259",
+     "to": "1260",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 687,
+     "cols": [
+      "1261",
+      "1262"
+     ],
+     "from": "1261",
+     "to": "1262",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 688,
+     "cols": [
+      "1263",
+      "1264"
+     ],
+     "from": "1263",
+     "to": "1264",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader; print-error row(s) p0688.44 (M); the page was not read through"
+    },
+    {
+     "page": 689,
+     "cols": [
+      "1265",
+      "1266"
+     ],
+     "from": "1265",
+     "to": "1266",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 690,
+     "cols": [
+      "1267",
+      "1268"
+     ],
+     "from": "1267",
+     "to": "1268",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 691,
+     "cols": [
+      "1269",
+      "1270"
+     ],
+     "from": "1269",
+     "to": "1270",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader; print-error row(s) p0691.10 (M); the page was not read through"
+    },
+    {
+     "page": 692,
+     "cols": [
+      "1271",
+      "1272"
+     ],
+     "from": "1271",
+     "to": "1272",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 693,
+     "cols": [
+      "1273",
+      "1274"
+     ],
+     "from": "1273",
+     "to": "1274",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader; print-error row(s) p0693.18 (M); the page was not read through"
+    },
+    {
+     "page": 694,
+     "cols": [
+      "1275",
+      "1276"
+     ],
+     "from": "1275",
+     "to": "1276",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader; print-error row(s) p0694.44 (M); the page was not read through"
+    },
+    {
+     "page": 695,
+     "cols": [
+      "1277",
+      "1278"
+     ],
+     "from": "1277",
+     "to": "1278",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader; print-error row(s) p0695.42 (M); the page was not read through"
+    },
+    {
+     "page": 696,
+     "cols": [
+      "1279",
+      "1280"
+     ],
+     "from": "1279",
+     "to": "1280",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader; print-error row(s) p0696.35 (M); the page was not read through"
+    },
+    {
+     "page": 697,
+     "cols": [
+      "1281",
+      "1282"
+     ],
+     "from": "1281",
+     "to": "1282",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 698,
+     "cols": [
+      "1283",
+      "1284"
+     ],
+     "from": "1283",
+     "to": "1284",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 699,
+     "cols": [
+      "1285",
+      "1286"
+     ],
+     "from": "1285",
+     "to": "1286",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader; print-error row(s) p0699.22 (M); the page was not read through"
+    },
+    {
+     "page": 700,
+     "cols": [
+      "1287",
+      "1288"
+     ],
+     "from": "1287",
+     "to": "1288",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 701,
+     "cols": [
+      "1289",
+      "1290"
+     ],
+     "from": "1289",
+     "to": "1290",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 706,
+     "cols": [
+      "1291",
+      "1292"
+     ],
+     "from": "1291",
+     "to": "1292",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 707,
+     "cols": [
+      "1293",
+      "1294"
+     ],
+     "from": "1293",
+     "to": "1294",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 708,
+     "cols": [
+      "1295",
+      "1296"
+     ],
+     "from": "1295",
+     "to": "1296",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 709,
+     "cols": [
+      "1297",
+      "1298"
+     ],
+     "from": "1297",
+     "to": "1298",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 710,
+     "cols": [
+      "1299",
+      "1300"
+     ],
+     "from": "1299",
+     "to": "1300",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 711,
+     "cols": [
+      "1301",
+      "1302"
+     ],
+     "from": "1301",
+     "to": "1302",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 712,
+     "cols": [
+      "1303",
+      "1304"
+     ],
+     "from": "1303",
+     "to": "1304",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader; print-error row(s) p0712.28 (M); the page was not read through"
+    },
+    {
+     "page": 713,
+     "cols": [
+      "1305",
+      "1306"
+     ],
+     "from": "1305",
+     "to": "1306",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 714,
+     "cols": [
+      "1307",
+      "1308"
+     ],
+     "from": "1307",
+     "to": "1308",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 715,
+     "cols": [
+      "1309",
+      "1310"
+     ],
+     "from": "1309",
+     "to": "1310",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 716,
+     "cols": [
+      "1311",
+      "1312"
+     ],
+     "from": "1311",
+     "to": "1312",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader; print-error row(s) p0716.33, p0716.30 (M); the page was not read through"
+    },
+    {
+     "page": 717,
+     "cols": [
+      "1313",
+      "1314"
+     ],
+     "from": "1313",
+     "to": "1314",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader; print-error row(s) p0717.15 (M); the page was not read through"
+    },
+    {
+     "page": 718,
+     "cols": [
+      "1315",
+      "1316"
+     ],
+     "from": "1315",
+     "to": "1316",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 719,
+     "cols": [
+      "1317",
+      "1318"
+     ],
+     "from": "1317",
+     "to": "1318",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 720,
+     "cols": [
+      "1319",
+      "1320"
+     ],
+     "from": "1319",
+     "to": "1320",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader; print-error row(s) p0720.56 (M); the page was not read through"
+    },
+    {
+     "page": 721,
+     "cols": [
+      "1321",
+      "1322"
+     ],
+     "from": "1321",
+     "to": "1322",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader; print-error row(s) p0721.03, p0721.27 (M); the page was not read through"
+    },
+    {
+     "page": 722,
+     "cols": [
+      "1323",
+      "1324"
+     ],
+     "from": "1323",
+     "to": "1324",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 723,
+     "cols": [
+      "1325",
+      "1326"
+     ],
+     "from": "1325",
+     "to": "1326",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 724,
+     "cols": [
+      "1327",
+      "1328"
+     ],
+     "from": "1327",
+     "to": "1328",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 725,
+     "cols": [
+      "1329",
+      "1330"
+     ],
+     "from": "1329",
+     "to": "1330",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 726,
+     "cols": [
+      "1331",
+      "1332"
+     ],
+     "from": "1331",
+     "to": "1332",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 727,
+     "cols": [
+      "1333",
+      "1334"
+     ],
+     "from": "1333",
+     "to": "1334",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 728,
+     "cols": [
+      "1335",
+      "1336"
+     ],
+     "from": "1335",
+     "to": "1336",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader; print-error row(s) p0728.43 (M); the page was not read through"
+    },
+    {
+     "page": 729,
+     "cols": [
+      "1337",
+      "1338"
+     ],
+     "from": "1337",
+     "to": "1338",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader; print-error row(s) p0729.46 (M); the page was not read through"
+    },
+    {
+     "page": 732,
+     "cols": [
+      "1339",
+      "1340"
+     ],
+     "from": "1339",
+     "to": "1340",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader; print-error row(s) p0732.10, p0732.29 (M); the page was not read through"
+    },
+    {
+     "page": 733,
+     "cols": [
+      "1341",
+      "1342"
+     ],
+     "from": "1341",
+     "to": "1342",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 734,
+     "cols": [
+      "1343",
+      "1344"
+     ],
+     "from": "1343",
+     "to": "1344",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader; print-error row(s) p0734.57 (M); the page was not read through"
+    },
+    {
+     "page": 735,
+     "cols": [
+      "1345",
+      "1346"
+     ],
+     "from": "1345",
+     "to": "1346",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 736,
+     "cols": [
+      "1347",
+      "1348"
+     ],
+     "from": "1347",
+     "to": "1348",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader; print-error row(s) p0736.10 (M); the page was not read through"
+    },
+    {
+     "page": 737,
+     "cols": [
+      "1349",
+      "1350"
+     ],
+     "from": "1349",
+     "to": "1350",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 738,
+     "cols": [
+      "1351",
+      "1352"
+     ],
+     "from": "1351",
+     "to": "1352",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader; print-error row(s) p0738.52 (M); the page was not read through"
+    },
+    {
+     "page": 739,
+     "cols": [
+      "1353",
+      "1354"
+     ],
+     "from": "1353",
+     "to": "1354",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 740,
+     "cols": [
+      "1355",
+      "1356"
+     ],
+     "from": "1355",
+     "to": "1356",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 741,
+     "cols": [
+      "1357",
+      "1358"
+     ],
+     "from": "1357",
+     "to": "1358",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 742,
+     "cols": [
+      "1359",
+      "1360"
+     ],
+     "from": "1359",
+     "to": "1360",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 743,
+     "cols": [
+      "1361",
+      "1362"
+     ],
+     "from": "1361",
+     "to": "1362",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader; print-error row(s) p0743.43, p0743.46 (M); the page was not read through"
+    },
+    {
+     "page": 744,
+     "cols": [
+      "1363",
+      "1364"
+     ],
+     "from": "1363",
+     "to": "1364",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader; print-error row(s) p0744.02, p0744.03 (M); the page was not read through"
+    },
+    {
+     "page": 745,
+     "cols": [
+      "1365",
+      "1366"
+     ],
+     "from": "1365",
+     "to": "1366",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 746,
+     "cols": [
+      "1367",
+      "1368"
+     ],
+     "from": "1367",
+     "to": "1368",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 747,
+     "cols": [
+      "1369",
+      "1370"
+     ],
+     "from": "1369",
+     "to": "1370",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 748,
+     "cols": [
+      "1371",
+      "1372"
+     ],
+     "from": "1371",
+     "to": "1372",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 749,
+     "cols": [
+      "1373",
+      "1374"
+     ],
+     "from": "1373",
+     "to": "1374",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 750,
+     "cols": [
+      "1375",
+      "1376"
+     ],
+     "from": "1375",
+     "to": "1376",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 751,
+     "cols": [
+      "1377",
+      "1378"
+     ],
+     "from": "1377",
+     "to": "1378",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 752,
+     "cols": [
+      "1379",
+      "1380"
+     ],
+     "from": "1379",
+     "to": "1380",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 753,
+     "cols": [
+      "1381",
+      "1382"
+     ],
+     "from": "1381",
+     "to": "1382",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 754,
+     "cols": [
+      "1383",
+      "1384"
+     ],
+     "from": "1383",
+     "to": "1384",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 755,
+     "cols": [
+      "1385",
+      "1386"
+     ],
+     "from": "1385",
+     "to": "1386",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 756,
+     "cols": [
+      "1387",
+      "1388"
+     ],
+     "from": "1387",
+     "to": "1388",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 757,
+     "cols": [
+      "1389",
+      "1390"
+     ],
+     "from": "1389",
+     "to": "1390",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader; print-error row(s) p0757.04 (M); the page was not read through"
+    },
+    {
+     "page": 758,
+     "cols": [
+      "1391",
+      "1392"
+     ],
+     "from": "1391",
+     "to": "1392",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 759,
+     "cols": [
+      "1393",
+      "1394"
+     ],
+     "from": "1393",
+     "to": "1394",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 760,
+     "cols": [
+      "1395",
+      "1396"
+     ],
+     "from": "1395",
+     "to": "1396",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 761,
+     "cols": [
+      "1397",
+      "1398"
+     ],
+     "from": "1397",
+     "to": "1398",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader; print-error row(s) p0761.38 (M); the page was not read through"
+    },
+    {
+     "page": 762,
+     "cols": [
+      "1399",
+      "1400"
+     ],
+     "from": "1399",
+     "to": "1400",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 763,
+     "cols": [
+      "1401",
+      "1402"
+     ],
+     "from": "1401",
+     "to": "1402",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 764,
+     "cols": [
+      "1403",
+      "1404"
+     ],
+     "from": "1403",
+     "to": "1404",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 765,
+     "cols": [
+      "1405",
+      "1406"
+     ],
+     "from": "1405",
+     "to": "1406",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 766,
+     "cols": [
+      "1407",
+      "1408"
+     ],
+     "from": "1407",
+     "to": "1408",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 767,
+     "cols": [
+      "1409",
+      "1410"
+     ],
+     "from": "1409",
+     "to": "1410",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader; print-error row(s) p0767.44 (M); the page was not read through"
+    },
+    {
+     "page": 768,
+     "cols": [
+      "1411",
+      "1412"
+     ],
+     "from": "1411",
+     "to": "1412",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    },
+    {
+     "page": 769,
+     "cols": [
+      "1413",
+      "1414"
+     ],
+     "from": "1413",
+     "to": "1414",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader; print-error row(s) p0769.27, p0769.47 (M); the page was not read through"
+    },
+    {
+     "page": 770,
+     "cols": [
+      "1415",
+      "1416"
+     ],
+     "from": "1415",
+     "to": "1416",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader; print-error row(s) p0770.43 (M); the page was not read through"
+    },
+    {
+     "page": 771,
+     "cols": [
+      "1417",
+      "1418"
+     ],
+     "from": "1417",
+     "to": "1418",
+     "depth": "read",
+     "date": "2026-12-07",
+     "corners_checked": false,
+     "found": "image check and apparatus reader (other copies BIM, HARV where our scan fails); the page was not read through"
+    }
+   ]
   }
  }
 }
