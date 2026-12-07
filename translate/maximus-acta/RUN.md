@@ -247,3 +247,14 @@ Scaffolds `ac-013/014/015/017/018.md` + `.lines.tsv` patched IN PLACE (backups o
   Kalendarum Augustarum» (no «die»); p0090.R.17 «quintæ» + note (b) «Male Sirm. quintodecimæ». [w9284] P ×2 (p0089.R.03 «sanctum et»
   withdrawn; p0091.R.13 Habacuc = foot locator «Habac. iii, 8.»). ? ×9 (blot/wear) → pass 2.
 - L3 (ac-018–019) LAUNCHED.
+- ✅ L3 (ac-018–019, 11 sheets, 201 rows): ac-018 R147 P10 M5 ?1 · ac-019 R36 P1 ?1.
+  **p0103.R.08 «salvantis expertes eo-|rum … doctrinæ» PRINTED** → RULED: render *expertes* in its own sense («without share in»), T note;
+  the fixer reads the whole sentence (the translator's «experienced[?]» goes). p0102.R.37 «Μέγι-|στος» (Greek inline: Megistus);
+  p0103.L.34 «Ba-|tararu» (printed; 9284 *Bavararu*); «Euprepius requiescit» printed. Dates R (16 Sept ind. 14; 13 Aug ind. 5; 20 Aug
+  ind. 11). M: p0103.L.12 «quintodecim» (quindecim); p0103.R.45 «voluptate» (voluntate Dei); p0103.R.26 «illius» (illis); «abcisæ».
+  P: tibi, scribat, reliquis (not reliquiis), «illatis quoque illi», copiosæque gen., «fideles· fideliter».
+  [w9284]: **p0102.L.51 «tribus» WITHDRAWN (plate «in annis et ultra», no numeral)**; p0103.R.03 «eorum», p0104.R.25 «et» withdrawn;
+  p0102.L.01 words are col 196's foot «nobis exhi-|bere» (order); others R. IX. printed at col 200 foot (English omits it).
+  Foot notes: p0102 (a) at «caligis» «Compagi et caligæ singulares Romani pontificis. Hos ambigens Mich. Cerularius, sopitum schisma
+  suscitavit.»; (b) at «typum condidit» «Hinc Synaxarii auctor Pogonato tribuit, cum sit Constans ejus pater.»; a superscript ⁵²/⁵³
+  locator p0102.R.34. ? ×2 → pass 2.
