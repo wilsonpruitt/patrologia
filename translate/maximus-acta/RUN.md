@@ -179,3 +179,12 @@ Readers ONE AT A TIME (Opus): A 001–008 LAUNCHED; then B 009–016, C 017–02
   no με** (only the Latin has *me*); p0058.25 «lost subtitle» is Latin full-width (no Greek lost). Negatives R (p0064.40 first οὔτε
   blotted). p0072.15 Βυζύης/Βιζύης ?:blotted. p0069.44 Θείῳ capital. ΤΟΜΟΣ Βʹ R. p0074.35 numeral Ηʹ (OCR Μʹ). 7 punctuation M.
 - Reader B (009–016) LAUNCHED.
+- ✅ bc-06 (ac-015–017, Latin: Ep. ad Theodosium XVI + Syllogismi XXV–end; Hypomnesticon heading + 1–3, cols 179–180, 187–196):
+  ≈1334/1188/1280 La → ≈1707/1440/1697; notes 26/13/27; rows 185/133/121. LATIN-GAPS: only 2 of 9 rows = lost text (p0098.L.56→R.01,
+  supplied from 9284 incl. a NEGATIVE «non confitentur»; p0101.L.56); the other 7 = 9284's different Latin (scaffold followed;
+  **p0098.L.02 «5 vs 39» = a different Latin, the scaffold construes**). 16 Hippolytus quotations in the Syllogismi: 4 = ac-009 wording,
+  12 differ (Latin translated, T). Unfilled suspect losses (ac-015/016 page turn; p0100.L.25–27; p0100.L.32→R.01; p0100.R.22→p0101.L.01;
+  p0099.R.17 *pene*) → sent to the edges reader. ⚠ ac-016 rows p0100.R.08, R.18: kind cells to check (escaped «|»).
+  Terms: *Dei Genitrix* Theotokos vs *Mater Dei* Mother of God (§ XXIX turns on it); *quaternitas* tetrad; *insubstantialis/inessentialis*.
+- **ALL 19 CHUNKS TRANSLATED** (11 Greek + 8 Latin). Next: image check B/C (Greek), Latin edges pass, then Latin image check
+  (kt-sheet-latin), sweep, apparatus, English fixer, build, blind read.
