@@ -307,3 +307,7 @@ Scaffolds `ac-013/014/015/017/018.md` + `.lines.tsv` patched IN PLACE (backups o
   p94 (a) «Anast. legerit μή.» at μὲν; (b) «Male ed. cognatam.» at enatam; (c) «Spiritus τὸ νοητόν, in Christo, ipsa Deitas…»; p97 (a)
   Dionys. ep. 4; p99 (a) pene note (reader gives «Nun[c]»: coordinator's plate read was «Num»: use «Num»); p102 (a), (b) as L3; **p104 (a)
   «Ex Seguieriano codice.» at συγγραφέν** (the source of the Adv. Constantinopolitanos). **APPARATUS COMPLETE: 57 pages, 0 unread.**
+
+## Step 5 — pass 2 on the `?` rows (Opus ×2) with TWO alternate PG 90 copies (calibrated by the coordinator at the corners)
+- ALT1 `raw/pg-alt/090--PatrologiaGraeca.pdf` page = ours − 2; ALT2 `raw/pg-alt/wilson-dl/090--content.pdf` page = ours + 2.
+- Greek merged → IMAGE-CHECK.tsv (549: R 394 · P 37 · M 45 · ? 73); `kt-sheet --redo` → sheets2/ (73 rows, 4 sheets). Latin ? → verify/LATIN-PASS2-ROWS.tsv (35).
