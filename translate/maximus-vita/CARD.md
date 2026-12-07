@@ -15,7 +15,7 @@ The Life of Maximus is a Greek **hagiographical narrative**, anonymous as Migne 
 - **Foot notes** at the foot of the page (Latin letters (a) (b) (c) and Scripture locators ¹ ²) belong to the Latin column; they are read separately in the apparatus step and are NOT in your scaffolds. The Kraken Greek carries no note calls; if one appears, it is `stray`.
 - **Title block** (vi-001 only): Greek «ΕΙΣ ΤΟΝ ΒΙΟΝ ΚΑΙ ΤΗΝ ΑΘΛΗΣΙΝ / ΤΟΥ ΟΣΙΟΥ ΠΑΤΡΟΣ ΗΜΩΝ / ΚΑΙ ΟΜΟΛΟΓΗΤΟΥ ΜΑΞΙΜΟΥ.» (Kraken lost the third line; line 3 of the scaffold, «SΑΝcΤΙ ΡΑΤriς ΝΟSΤri», is the Latin title leaking in: `stray`). English: *On the life and contest of our holy father and confessor Maximus.* (ἄθλησις = contest: T note, the Latin title says *certamen*.)
 **Titles keep their form** (patrician, consul, sacellarius, exarch, apocrisiarius, patriarch, pope, protosecretary: see GLOSSARY § XIV; P note on first appearance only where the reader would be lost).
-**Second person.** The proem and the close address *you* (plural, the hearers) and, in ΜΑʹ-ΜΒʹ, one bishop (*thou/thee/thy* for him: he is addressed alone, as the Greek's σοι/σοῦ); in the speeches, each speaker addresses the other alone: *thou/thee/thy* (as the *Disputatio*), plural addressees *you*.
+**Second person.** The proem and the close address *you* (plural, the hearers) and, in ΜΑʹ-ΜΒʹ, **Maximus himself** (*thou/thee/thy*; corrected 2026-12-07 from T2's reading: the hierarch who commissioned the Life, named after «the chief shepherd in Myra», is spoken of in the third person); in the speeches, each speaker addresses the other alone: *thou/thee/thy* (as the *Disputatio*), plural addressees *you*.
 **Scripture** quoted verbatim = italics, S note «cf.» where unsure.
 
 ## Register

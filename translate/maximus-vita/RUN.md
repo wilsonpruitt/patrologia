@@ -56,3 +56,8 @@ Badge: weak «New» (`data/pg-toc/english-prior.tsv` row 941: Neil & Allen, *Lif
 - ✅ T1 (vi-001–003, ss. 1–18): 4,411 Greek words; 56 notes; 245 OCR rows. p37 clips filled from the witness (one row each); p39 from the witness + Latin (doubt rows).
   Negatives: p0042.42 Kraken «μάθ᾿» = μήθ᾿ (series μήθ᾿ … μήτε, Latin *nec*) → image check. Brackets: p0042.09–10 supplement (close point uncertain), p0044.30 variant, p0046.35.
   Possible misprints (witness agrees): p0044.14 διέστρεψε (κατέστρεψε?), p0046.31 Ὅσπερ (ὅπερ?). Terms decided: πρόεδρος president, φροντιστήριον monastery, ἰδίκτον edict.
+- ✅ T2 (vi-004–006, ss. 19–42): 4,001 Greek words; 52 notes; 164 OCR rows; the Life ends p0058.23 «Ἀμήν». Section numerals sequence-checked. Negatives all agree with the Latin.
+  Doubts for the image check: p0052.15 ἐν/ἐφ᾿ ἡμῖν; p0052.33/37 (μίαν lost?); p0051.38 (Latin adds Mesembria); p0051.14 ἔχων/ἔχον; p0057.33 ἐγκαθειρμένῳ; p0050.24 πίλοις [πτίλοις].
+- **Coordinator rulings after translation:** (1) ἐνέργεια = **operation** everywhere (setup's § XIV line said «activity», against the corpus rule at GLOSSARY l.73 and the *Acta*:
+  both translators followed it, 15 «activit-» hits → the sweep converts); (2) CARD's ΜΑʹ–ΜΒʹ addressee corrected: Maximus is «thou» (T2 right).
+- Sweep (Sonnet) LAUNCHED.
