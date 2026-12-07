@@ -132,3 +132,13 @@ R6 is the next migne.app work.
   ἀνάθεμα καὶ κατάθεμα; τοποτηρητής lieutenant; ἡ σὴ ἐνδοξότης thy glory.
   ⚠ agent: harness reported ac-009.en.md changed on disk after its note-fix script (its own edit: «(CPG 1916)» removed from n.4).
 - bc-06 (ac-015–017, Latin) LAUNCHED.
+- ✅ bc-05 (ac-012–014, Latin: covering note + letter to the Calaritani; doxology + Ep. ad Theodosium I–XV, cols 133–136, 171–178):
+  ≈1053/1093/1565 La → ≈1400/1450/2050; notes 23/20(+1 nt)/31; rows 109/151/187. Doxology + headings per LATIN-HEADS-PLATE.
+  Garbled words [?] + T (ac-014: «reialam», «ardae», «atéwuinem», «Wider omniom»). Terms: *deivirilis* theandric; *subsistentia*
+  subsistence; *phantasia* (heretics) «semblance»; *Dei Genitrix* Theotokos. P-note dates 662/663/666 computed by the translator (check).
+  ⚠⚠ **The translator found LOST TEXT the setup said did not exist:** p0090.L.01 (top of col 173 lost «ad Theodosium presbyterum
+  Gangrensem et mona-») and p0090.R.01 (top of col 174 lost «cimo … Kalendarum Augustarum deducti su-»): both confirmed in 9284.
+  **Cause: `acta-latin-witness.py` filed multi-word 9284 surpluses as «real-variant?», not dropped text** (the Sophronius
+  column-top drop, again). Coordinator triage → `verify/LATIN-GAPS.tsv`: **20 rows** where 9284 has ≥3 more words (chunk-edge
+  «boundary?» rows excluded); mostly column tops/feet (e.g. p0098.L.02: 5 words vs 39). Rule: every row is read at the plate FIRST
+  in the image check; translators supply from 9284 as `[w9284: …]` + doubt row; ac-012–014 gaps go to the English fixer.
