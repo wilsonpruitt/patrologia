@@ -155,7 +155,16 @@ Eriugena renders his word, not Maximus's.
 witness. A Latin run needs its own OCR (Kraken or the PL 122 TEI for cols 1062–1117) and its own plate check, under the
 same exhaustiveness rule as everything else (CLAUDE.md, "BIAS TO EXHAUSTIVENESS").
 
-## 5. Open decisions for Wilson (none taken here)
+## 5. Decisions
+
+**⭐ WILSON RULED 2026-12-07 (scope):** *"translate PL 122 as is, but the full Ambigua for the print readers' edition."*
+- **migne.app:** E6 = idno 9183 **as PL 122 prints it**: the preface plus capitula I–VIII, to PG col 1117, shipped at
+  `pl/122/…` like the other PL 122 works, with the page saying it is Floss's fragment of a longer version.
+- **Print reader's edition (the Eriugena collected works):** the **whole** version, translated from PG 91's Latin
+  column (Amb 6–71, about 70K words), with PL 122 as a collation witness for cols 1062–1117.
+- Still open: whether the full version also goes online (one translation, one home); the convention (3); the order (4).
+
+Earlier questions, kept for the record:
 1. **Scope of E6:** PL 122's fragment (9183), the whole version from PG 91, or both? (§1)
 2. **Home:** `pl/122/` or `pg/91/`? If the whole version is translated, it is one translation with one address.
 3. **Convention:** render Eriugena's Latin as Latin, or as a window on his Greek? Pilot first. (§2d)
