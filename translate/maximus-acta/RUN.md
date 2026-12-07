@@ -321,3 +321,11 @@ Scaffolds `ac-013/014/015/017/018.md` + `.lines.tsv` patched IN PLACE (backups o
   second οὔτε is printed; English negative correlative stands)**; p0082.03 ἕξει and p0108.49 οἰκείαις: letter uninked in both copies → RULED M. Final IMAGE-CHECK.tsv
   (549): **R 434 · P 38 · M 48 · ? 29**. kt-apply → checked/ (57 pages): applied 375, applied~ 38, doubt-same 13, already 4, **NOT FOUND 10** (verify/NOT-FOUND.txt → GREEK-PATCHES).
 - ENGLISH-FIXES.md complete (A–G, 53 items). English fixer (Opus) LAUNCHED.
+- ✅ English fixer (Opus): all 53 items; notes renumbered and cross-refs rechecked. **Coordinator check: p0098.R.03 viewed: plate «quinimo loquitur»,
+  NO «et»** (L2's R was the «et» after «anathematizant»; LATIN-EDGES was right) → verdict P; ac-015 «nay rather also speaks» → «nay rather speaks».
+  Not construing as printed (notes say so): ac-001 n.18 εἶναι; ac-011 n.24 point after ἀνεκήρυξας; ac-016 n.8 *pene*, n.10 *a se futurum*; ac-018 §VIII.
+  GREEK-PATCHES list = verify/NOT-FOUND.txt (fixer's report: p0072.36 stays as printed; p0078.51 already at .52). **For Wilson:** (1) προσκυνέω «make
+  obeisance» with God as object; (2) ac-018 *expertes* «without share in» rendered as printed though context wants «experienced in»; (3) ac-013
+  «according to Gregory, great in theology» (*secundum* + acc.); (4) ac-010 «everlasting kingdom» (glossary αἰώνιος); (5) ac-013 «presbyter» (glossary);
+  (6) ac-018 §V word order «the one, ever and sole, holy, catholic and apostolic, glorious Church».
+- Note wording cleanup (Sonnet) LAUNCHED: notes that speak of our OCR/tools → speak of Migne's page.
