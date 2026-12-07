@@ -188,3 +188,4 @@ Readers ONE AT A TIME (Opus): A 001–008 LAUNCHED; then B 009–016, C 017–02
   Terms: *Dei Genitrix* Theotokos vs *Mater Dei* Mother of God (§ XXIX turns on it); *quaternitas* tetrad; *insubstantialis/inessentialis*.
 - **ALL 19 CHUNKS TRANSLATED** (11 Greek + 8 Latin). Next: image check B/C (Greek), Latin edges pass, then Latin image check
   (kt-sheet-latin), sweep, apparatus, English fixer, build, blind read.
+- Sweep (Sonnet, `SWEEP.md`) LAUNCHED (beside image check B and the Latin edges reader).
