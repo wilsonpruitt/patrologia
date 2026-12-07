@@ -298,3 +298,8 @@ Scaffolds `ac-013/014/015/017/018.md` + `.lines.tsv` patched IN PLACE (backups o
 - ✅ Apparatus 3 repair: p93 Greek column read whole at 600 dpi: NO marks (its apparatus is Latin-side only: ⁴⁴ Isa. i, 22; (a) Mutila
   Sirm.); p87 body both columns checked: none; p90, p92 Latin-only confirmed; p91 (a) stays «De di[...]n. [...]m.» and p92 (a) [...]
   (not completed from sense). ACCEPTED.
+- ✅ Apparatus 5 (pp. 105–114): 10 pages, 0 unread; numbered 7, lettered 6, bracket-inline 5; pp. 109, 114 none; 2 locator numerals
+  illegible (p107, p112; not completed). Agrees with reader C's sightings: p106 (a) «Ex Tiliano antiquo cod. 13 Aug.»; p108 (a) «Ex edit.»
+  on the «Λέγεται…» paragraph, (b) «Imo Constante ejus patre.» at Pogonato (Latin side); p110 (a) «Menæa edita 13 Augusti et 21 Januarii,
+  qua perinde agunt festum sancti Maximi.», (b) «Ex cod. Em. card. Maz. 21 Januar.»; **p111 (a) «Jun. 21 Ποίημα Ἰωάννου ὕτ Δαμασκηνοῦ.
+  Sed non videtur.»** (the second office ascribed to John of Damascus; editor doubts it; «ὕτ» as printed). All five Greek brackets recorded.
