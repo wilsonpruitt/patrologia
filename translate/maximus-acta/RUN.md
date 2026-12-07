@@ -167,3 +167,15 @@ Readers ONE AT A TIME (Opus): A 001–008 LAUNCHED; then B 009–016, C 017–02
   rendered «Justinian» (9284 + history): plate must say scan vs Migne**; garbled names p0102.R.37, p0103.L.34.
   ⇒ **RULING: the gap list is not a complete detector. EVERY column top and foot of every Latin-only column is read at the plate**
   (exhaustive, CLAUDE.md), first+last 3 lines each, against the scaffold: `verify/LATIN-EDGES.tsv`. Opus reader LAUNCHED.
+- ✅ Reader A (sheets 001–008, 192 slots, pp. 58–76): **R 156 · P 12 · M 12 · ? 12.**
+  **Foot-note layer (Combefis, «Anast. legit …») present on these pages → apparatus step; several answer translator doubts:**
+  p0060.36 «[,» = note call (a) «Anast. legit γενομένου» (NO bracket); p0060.39 βυτία (b) ποιῶν καὶ λαιβία, note «Anast. *mutiens* … Malim
+  legere βιτία et λεβία, quae sint voces merae Latinae» (row ?:blotted); p0064.31 νομοθετοῦντας (a) «Forte νεωτερίζοντας»; p0069.04
+  Πεντηκοστὴ (a) «Μεσοπεντηκ. legit Anastasius» (P; source of the Latin *Mediae Pentecostes*); **p0069.45 «Μxvι,» = OCR of that Latin
+  foot note, row withdrawn**; p0072.36 (a) «Legit Anast., quem sequor, κἂν αἱ ποιητικαὶ τούτων» (the verbless clause); p69 «* Anast.
+  addit *discipulum suum*»; p76 Latin-side (a).
+  Sense rows: **p0062.41 plate ἡμῶν (not ὑμῶν): English «your» → «our»**; M: p0063.44 διὰ τοῦτο (sense τοῦ), p0063.20 ψόφος (ψόγος),
+  p0060.27 ἀλήθευσαν; P (translator's conjecture withdrawn): p0061.04 εἶναι, p0062.44 no lost word, p0072.56 περιπατήσωσι, **p0076.05
+  no με** (only the Latin has *me*); p0058.25 «lost subtitle» is Latin full-width (no Greek lost). Negatives R (p0064.40 first οὔτε
+  blotted). p0072.15 Βυζύης/Βιζύης ?:blotted. p0069.44 Θείῳ capital. ΤΟΜΟΣ Βʹ R. p0074.35 numeral Ηʹ (OCR Μʹ). 7 punctuation M.
+- Reader B (009–016) LAUNCHED.
