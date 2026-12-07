@@ -142,3 +142,13 @@ R6 is the next migne.app work.
   column-top drop, again). Coordinator triage → `verify/LATIN-GAPS.tsv`: **20 rows** where 9284 has ≥3 more words (chunk-edge
   «boundary?» rows excluded); mostly column tops/feet (e.g. p0098.L.02: 5 words vs 39). Rule: every row is read at the plate FIRST
   in the image check; translators supply from 9284 as `[w9284: …]` + doubt row; ac-012–014 gaps go to the English fixer.
+- ✅ bc-04 (ac-010–011, Adv. Constantinopolitanos + Office I (stichera, canon 1–9, kathisma, synaxarion, exapostilarion) + Office II
+  (stichera, apolytikion, canon of John, acrostic «Ὁ παμμέγιστος Μάξιμος δοξάζεται», exapostilarion, synaxarion of the translation),
+  cols 201–221, p104–p114.27): ≈1351/1695 Gk → ≈1700/2100; notes 39/34; rows ≈80/≈110. Hymns line for line as printed (V1).
+  Acrostic confirms Μανίᾳ, Ξηραίνεται, ᾌδεται. Brackets: ἀνίας [λύπης]; αὐτοῖς [αὐτῶν]; σκιρήντριον [σκιριτήριον]; εἰσέδυς [εἰσδὺς]
+  (bracket form rendered: needed); **Μακαρίου [Ἀναστασίου] — RULED: English follows the printed «Macarius», note quotes the bracket +
+  Latin *Anastasii* (R1 I.74 precedent).** Line supplied p113.35 «Lord» (refrain + Latin) → doubt. Ode 3 heirmos printed «Οὐκ ἔστιν
+  ἅγιος ὁ Κύριος;» (question; kept). Brief error: garbled exapostilarion heading is p114.15–16 (Latin leak), not p110.
+  SWEEP: ὅσιος venerable vs ἅγιος holy; vocative epithets; Θεοτόκε Theotokos; ὑπέρθεος supra-divine; καθηγητής superior/guide —
+  RULED by sense; ἀκολουθία office; tones «Plagal fourth tone».
+- **ALL 11 GREEK CHUNKS TRANSLATED.** Latin bc-06, bc-07 running.
