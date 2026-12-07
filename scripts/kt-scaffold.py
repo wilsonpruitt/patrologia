@@ -39,6 +39,7 @@ WORKS = {  # work -> (column map, copyA djvu xml)
     'maximus-computus': ('data/pg-column-maps/pg019.json', 'raw/pg-djvu-xml/019-alt_djvu.xml'),  # Kraken base, PG 19 ALT scan (raw/pg-alt/019--patrologia-volumes.pdf) pp. 616–647 (2026-12-06)
     'maximus-capita-theologica': ('data/pg-column-maps/pg090.json', 'raw/pg090/090_djvu.xml'),  # Kraken base, PG 90 pp. 555–601 (2026-12-06)
     'maximus-ad-thalassium': ('data/pg-column-maps/pg090.json', 'raw/pg090/090_djvu.xml'),  # Kraken base, PG 90 pp. 125–396 (2026-12-06); pp. 147–148 + 299–316 SPLICED, see translate/maximus-ad-thalassium/SPLICE.tsv
+    'maximus-ambigua': ('data/pg-column-maps/pg091.json', 'raw/pg091/091_djvu.xml'),  # Kraken base, PG 91 pp. 564–771 (2026-12-07); 14 duplicate leaves (568–573, 614–615, 702–705, 730–731) are not in ruled/ or checked/ and not in any chunk
 }
 
 SRC = None

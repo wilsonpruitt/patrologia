@@ -1,0 +1,1222 @@
+{
+ "_note": "PROPOSED rows for data/pg-column-maps/pg091.json (NOT merged). pdf page -> column pair for the Ambigua range. Greek side: pdf odd = Greek LEFT, pdf even = Greek RIGHT. col(left)=2(p-d)-97, d = duplicate leaves before p (0 for p<=567; 6 for 574-613; 8 for 616-701; 12 for 706-729; 14 for 732-775). Corners were read on every page.",
+ "range": {
+  "firstPdfPage": 564,
+  "lastPdfPage": 771,
+  "firstCol": 1031,
+  "lastCol": 1417
+ },
+ "duplicateLeaves": {
+  "568": 562,
+  "569": 563,
+  "570": 564,
+  "571": 565,
+  "572": 566,
+  "573": 567,
+  "614": 612,
+  "615": 613,
+  "702": 698,
+  "703": 699,
+  "704": 700,
+  "705": 701,
+  "730": 728,
+  "731": 729
+ },
+ "outsideWork": {
+  "560": [
+   1023,
+   1024
+  ],
+  "561": [
+   1025,
+   1026
+  ],
+  "562": "half-title leaf",
+  "563": [
+   1029,
+   1030
+  ],
+  "772": [
+   1419,
+   1420
+  ],
+  "773": [
+   1421,
+   1422
+  ],
+  "774": [
+   1423,
+   1424
+  ],
+  "775": [
+   1425,
+   1426
+  ]
+ },
+ "pages": {
+  "564": {
+   "colLeft": 1031,
+   "colRight": 1032,
+   "greekSide": "right",
+   "greekCol": 1032
+  },
+  "565": {
+   "colLeft": 1033,
+   "colRight": 1034,
+   "greekSide": "left",
+   "greekCol": 1033
+  },
+  "566": {
+   "colLeft": 1035,
+   "colRight": 1036,
+   "greekSide": "right",
+   "greekCol": 1036
+  },
+  "567": {
+   "colLeft": 1037,
+   "colRight": 1038,
+   "greekSide": "left",
+   "greekCol": 1037
+  },
+  "574": {
+   "colLeft": 1039,
+   "colRight": 1040,
+   "greekSide": "right",
+   "greekCol": 1040
+  },
+  "575": {
+   "colLeft": 1041,
+   "colRight": 1042,
+   "greekSide": "left",
+   "greekCol": 1041
+  },
+  "576": {
+   "colLeft": 1043,
+   "colRight": 1044,
+   "greekSide": "right",
+   "greekCol": 1044
+  },
+  "577": {
+   "colLeft": 1045,
+   "colRight": 1046,
+   "greekSide": "left",
+   "greekCol": 1045
+  },
+  "578": {
+   "colLeft": 1047,
+   "colRight": 1048,
+   "greekSide": "right",
+   "greekCol": 1048
+  },
+  "579": {
+   "colLeft": 1049,
+   "colRight": 1050,
+   "greekSide": "left",
+   "greekCol": 1049
+  },
+  "580": {
+   "colLeft": 1051,
+   "colRight": 1052,
+   "greekSide": "right",
+   "greekCol": 1052
+  },
+  "581": {
+   "colLeft": 1053,
+   "colRight": 1054,
+   "greekSide": "left",
+   "greekCol": 1053
+  },
+  "582": {
+   "colLeft": 1055,
+   "colRight": 1056,
+   "greekSide": "right",
+   "greekCol": 1056
+  },
+  "583": {
+   "colLeft": 1057,
+   "colRight": 1058,
+   "greekSide": "left",
+   "greekCol": 1057
+  },
+  "584": {
+   "colLeft": 1059,
+   "colRight": 1060,
+   "greekSide": "right",
+   "greekCol": 1060
+  },
+  "585": {
+   "colLeft": 1061,
+   "colRight": 1062,
+   "greekSide": "left",
+   "greekCol": 1061
+  },
+  "586": {
+   "colLeft": 1063,
+   "colRight": 1064,
+   "greekSide": "right",
+   "greekCol": 1064
+  },
+  "587": {
+   "colLeft": 1065,
+   "colRight": 1066,
+   "greekSide": "left",
+   "greekCol": 1065
+  },
+  "588": {
+   "colLeft": 1067,
+   "colRight": 1068,
+   "greekSide": "right",
+   "greekCol": 1068
+  },
+  "589": {
+   "colLeft": 1069,
+   "colRight": 1070,
+   "greekSide": "left",
+   "greekCol": 1069
+  },
+  "590": {
+   "colLeft": 1071,
+   "colRight": 1072,
+   "greekSide": "right",
+   "greekCol": 1072
+  },
+  "591": {
+   "colLeft": 1073,
+   "colRight": 1074,
+   "greekSide": "left",
+   "greekCol": 1073
+  },
+  "592": {
+   "colLeft": 1075,
+   "colRight": 1076,
+   "greekSide": "right",
+   "greekCol": 1076
+  },
+  "593": {
+   "colLeft": 1077,
+   "colRight": 1078,
+   "greekSide": "left",
+   "greekCol": 1077
+  },
+  "594": {
+   "colLeft": 1079,
+   "colRight": 1080,
+   "greekSide": "right",
+   "greekCol": 1080
+  },
+  "595": {
+   "colLeft": 1081,
+   "colRight": 1082,
+   "greekSide": "left",
+   "greekCol": 1081
+  },
+  "596": {
+   "colLeft": 1083,
+   "colRight": 1084,
+   "greekSide": "right",
+   "greekCol": 1084
+  },
+  "597": {
+   "colLeft": 1085,
+   "colRight": 1086,
+   "greekSide": "left",
+   "greekCol": 1085
+  },
+  "598": {
+   "colLeft": 1087,
+   "colRight": 1088,
+   "greekSide": "right",
+   "greekCol": 1088
+  },
+  "599": {
+   "colLeft": 1089,
+   "colRight": 1090,
+   "greekSide": "left",
+   "greekCol": 1089
+  },
+  "600": {
+   "colLeft": 1091,
+   "colRight": 1092,
+   "greekSide": "right",
+   "greekCol": 1092
+  },
+  "601": {
+   "colLeft": 1093,
+   "colRight": 1094,
+   "greekSide": "left",
+   "greekCol": 1093
+  },
+  "602": {
+   "colLeft": 1095,
+   "colRight": 1096,
+   "greekSide": "right",
+   "greekCol": 1096
+  },
+  "603": {
+   "colLeft": 1097,
+   "colRight": 1098,
+   "greekSide": "left",
+   "greekCol": 1097
+  },
+  "604": {
+   "colLeft": 1099,
+   "colRight": 1100,
+   "greekSide": "right",
+   "greekCol": 1100
+  },
+  "605": {
+   "colLeft": 1101,
+   "colRight": 1102,
+   "greekSide": "left",
+   "greekCol": 1101
+  },
+  "606": {
+   "colLeft": 1103,
+   "colRight": 1104,
+   "greekSide": "right",
+   "greekCol": 1104
+  },
+  "607": {
+   "colLeft": 1105,
+   "colRight": 1106,
+   "greekSide": "left",
+   "greekCol": 1105
+  },
+  "608": {
+   "colLeft": 1107,
+   "colRight": 1108,
+   "greekSide": "right",
+   "greekCol": 1108
+  },
+  "609": {
+   "colLeft": 1109,
+   "colRight": 1110,
+   "greekSide": "left",
+   "greekCol": 1109
+  },
+  "610": {
+   "colLeft": 1111,
+   "colRight": 1112,
+   "greekSide": "right",
+   "greekCol": 1112
+  },
+  "611": {
+   "colLeft": 1113,
+   "colRight": 1114,
+   "greekSide": "left",
+   "greekCol": 1113
+  },
+  "612": {
+   "colLeft": 1115,
+   "colRight": 1116,
+   "greekSide": "right",
+   "greekCol": 1116
+  },
+  "613": {
+   "colLeft": 1117,
+   "colRight": 1118,
+   "greekSide": "left",
+   "greekCol": 1117
+  },
+  "616": {
+   "colLeft": 1119,
+   "colRight": 1120,
+   "greekSide": "right",
+   "greekCol": 1120
+  },
+  "617": {
+   "colLeft": 1121,
+   "colRight": 1122,
+   "greekSide": "left",
+   "greekCol": 1121
+  },
+  "618": {
+   "colLeft": 1123,
+   "colRight": 1124,
+   "greekSide": "right",
+   "greekCol": 1124
+  },
+  "619": {
+   "colLeft": 1125,
+   "colRight": 1126,
+   "greekSide": "left",
+   "greekCol": 1125
+  },
+  "620": {
+   "colLeft": 1127,
+   "colRight": 1128,
+   "greekSide": "right",
+   "greekCol": 1128
+  },
+  "621": {
+   "colLeft": 1129,
+   "colRight": 1130,
+   "greekSide": "left",
+   "greekCol": 1129
+  },
+  "622": {
+   "colLeft": 1131,
+   "colRight": 1132,
+   "greekSide": "right",
+   "greekCol": 1132
+  },
+  "623": {
+   "colLeft": 1133,
+   "colRight": 1134,
+   "greekSide": "left",
+   "greekCol": 1133
+  },
+  "624": {
+   "colLeft": 1135,
+   "colRight": 1136,
+   "greekSide": "right",
+   "greekCol": 1136
+  },
+  "625": {
+   "colLeft": 1137,
+   "colRight": 1138,
+   "greekSide": "left",
+   "greekCol": 1137
+  },
+  "626": {
+   "colLeft": 1139,
+   "colRight": 1140,
+   "greekSide": "right",
+   "greekCol": 1140
+  },
+  "627": {
+   "colLeft": 1141,
+   "colRight": 1142,
+   "greekSide": "left",
+   "greekCol": 1141
+  },
+  "628": {
+   "colLeft": 1143,
+   "colRight": 1144,
+   "greekSide": "right",
+   "greekCol": 1144
+  },
+  "629": {
+   "colLeft": 1145,
+   "colRight": 1146,
+   "greekSide": "left",
+   "greekCol": 1145
+  },
+  "630": {
+   "colLeft": 1147,
+   "colRight": 1148,
+   "greekSide": "right",
+   "greekCol": 1148
+  },
+  "631": {
+   "colLeft": 1149,
+   "colRight": 1150,
+   "greekSide": "left",
+   "greekCol": 1149
+  },
+  "632": {
+   "colLeft": 1151,
+   "colRight": 1152,
+   "greekSide": "right",
+   "greekCol": 1152
+  },
+  "633": {
+   "colLeft": 1153,
+   "colRight": 1154,
+   "greekSide": "left",
+   "greekCol": 1153
+  },
+  "634": {
+   "colLeft": 1155,
+   "colRight": 1156,
+   "greekSide": "right",
+   "greekCol": 1156
+  },
+  "635": {
+   "colLeft": 1157,
+   "colRight": 1158,
+   "greekSide": "left",
+   "greekCol": 1157
+  },
+  "636": {
+   "colLeft": 1159,
+   "colRight": 1160,
+   "greekSide": "right",
+   "greekCol": 1160
+  },
+  "637": {
+   "colLeft": 1161,
+   "colRight": 1162,
+   "greekSide": "left",
+   "greekCol": 1161
+  },
+  "638": {
+   "colLeft": 1163,
+   "colRight": 1164,
+   "greekSide": "right",
+   "greekCol": 1164
+  },
+  "639": {
+   "colLeft": 1165,
+   "colRight": 1166,
+   "greekSide": "left",
+   "greekCol": 1165
+  },
+  "640": {
+   "colLeft": 1167,
+   "colRight": 1168,
+   "greekSide": "right",
+   "greekCol": 1168
+  },
+  "641": {
+   "colLeft": 1169,
+   "colRight": 1170,
+   "greekSide": "left",
+   "greekCol": 1169
+  },
+  "642": {
+   "colLeft": 1171,
+   "colRight": 1172,
+   "greekSide": "right",
+   "greekCol": 1172
+  },
+  "643": {
+   "colLeft": 1173,
+   "colRight": 1174,
+   "greekSide": "left",
+   "greekCol": 1173
+  },
+  "644": {
+   "colLeft": 1175,
+   "colRight": 1176,
+   "greekSide": "right",
+   "greekCol": 1176
+  },
+  "645": {
+   "colLeft": 1177,
+   "colRight": 1178,
+   "greekSide": "left",
+   "greekCol": 1177
+  },
+  "646": {
+   "colLeft": 1179,
+   "colRight": 1180,
+   "greekSide": "right",
+   "greekCol": 1180
+  },
+  "647": {
+   "colLeft": 1181,
+   "colRight": 1182,
+   "greekSide": "left",
+   "greekCol": 1181
+  },
+  "648": {
+   "colLeft": 1183,
+   "colRight": 1184,
+   "greekSide": "right",
+   "greekCol": 1184
+  },
+  "649": {
+   "colLeft": 1185,
+   "colRight": 1186,
+   "greekSide": "left",
+   "greekCol": 1185
+  },
+  "650": {
+   "colLeft": 1187,
+   "colRight": 1188,
+   "greekSide": "right",
+   "greekCol": 1188
+  },
+  "651": {
+   "colLeft": 1189,
+   "colRight": 1190,
+   "greekSide": "left",
+   "greekCol": 1189
+  },
+  "652": {
+   "colLeft": 1191,
+   "colRight": 1192,
+   "greekSide": "right",
+   "greekCol": 1192
+  },
+  "653": {
+   "colLeft": 1193,
+   "colRight": 1194,
+   "greekSide": "left",
+   "greekCol": 1193
+  },
+  "654": {
+   "colLeft": 1195,
+   "colRight": 1196,
+   "greekSide": "right",
+   "greekCol": 1196
+  },
+  "655": {
+   "colLeft": 1197,
+   "colRight": 1198,
+   "greekSide": "left",
+   "greekCol": 1197
+  },
+  "656": {
+   "colLeft": 1199,
+   "colRight": 1200,
+   "greekSide": "right",
+   "greekCol": 1200
+  },
+  "657": {
+   "colLeft": 1201,
+   "colRight": 1202,
+   "greekSide": "left",
+   "greekCol": 1201
+  },
+  "658": {
+   "colLeft": 1203,
+   "colRight": 1204,
+   "greekSide": "right",
+   "greekCol": 1204
+  },
+  "659": {
+   "colLeft": 1205,
+   "colRight": 1206,
+   "greekSide": "left",
+   "greekCol": 1205
+  },
+  "660": {
+   "colLeft": 1207,
+   "colRight": 1208,
+   "greekSide": "right",
+   "greekCol": 1208
+  },
+  "661": {
+   "colLeft": 1209,
+   "colRight": 1210,
+   "greekSide": "left",
+   "greekCol": 1209
+  },
+  "662": {
+   "colLeft": 1211,
+   "colRight": 1212,
+   "greekSide": "right",
+   "greekCol": 1212
+  },
+  "663": {
+   "colLeft": 1213,
+   "colRight": 1214,
+   "greekSide": "left",
+   "greekCol": 1213
+  },
+  "664": {
+   "colLeft": 1215,
+   "colRight": 1216,
+   "greekSide": "right",
+   "greekCol": 1216
+  },
+  "665": {
+   "colLeft": 1217,
+   "colRight": 1218,
+   "greekSide": "left",
+   "greekCol": 1217
+  },
+  "666": {
+   "colLeft": 1219,
+   "colRight": 1220,
+   "greekSide": "right",
+   "greekCol": 1220
+  },
+  "667": {
+   "colLeft": 1221,
+   "colRight": 1222,
+   "greekSide": "left",
+   "greekCol": 1221
+  },
+  "668": {
+   "colLeft": 1223,
+   "colRight": 1224,
+   "greekSide": "right",
+   "greekCol": 1224
+  },
+  "669": {
+   "colLeft": 1225,
+   "colRight": 1226,
+   "greekSide": "left",
+   "greekCol": 1225
+  },
+  "670": {
+   "colLeft": 1227,
+   "colRight": 1228,
+   "greekSide": "right",
+   "greekCol": 1228
+  },
+  "671": {
+   "colLeft": 1229,
+   "colRight": 1230,
+   "greekSide": "left",
+   "greekCol": 1229
+  },
+  "672": {
+   "colLeft": 1231,
+   "colRight": 1232,
+   "greekSide": "right",
+   "greekCol": 1232
+  },
+  "673": {
+   "colLeft": 1233,
+   "colRight": 1234,
+   "greekSide": "left",
+   "greekCol": 1233
+  },
+  "674": {
+   "colLeft": 1235,
+   "colRight": 1236,
+   "greekSide": "right",
+   "greekCol": 1236
+  },
+  "675": {
+   "colLeft": 1237,
+   "colRight": 1238,
+   "greekSide": "left",
+   "greekCol": 1237
+  },
+  "676": {
+   "colLeft": 1239,
+   "colRight": 1240,
+   "greekSide": "right",
+   "greekCol": 1240
+  },
+  "677": {
+   "colLeft": 1241,
+   "colRight": 1242,
+   "greekSide": "left",
+   "greekCol": 1241
+  },
+  "678": {
+   "colLeft": 1243,
+   "colRight": 1244,
+   "greekSide": "right",
+   "greekCol": 1244
+  },
+  "679": {
+   "colLeft": 1245,
+   "colRight": 1246,
+   "greekSide": "left",
+   "greekCol": 1245
+  },
+  "680": {
+   "colLeft": 1247,
+   "colRight": 1248,
+   "greekSide": "right",
+   "greekCol": 1248
+  },
+  "681": {
+   "colLeft": 1249,
+   "colRight": 1250,
+   "greekSide": "left",
+   "greekCol": 1249
+  },
+  "682": {
+   "colLeft": 1251,
+   "colRight": 1252,
+   "greekSide": "right",
+   "greekCol": 1252
+  },
+  "683": {
+   "colLeft": 1253,
+   "colRight": 1254,
+   "greekSide": "left",
+   "greekCol": 1253
+  },
+  "684": {
+   "colLeft": 1255,
+   "colRight": 1256,
+   "greekSide": "right",
+   "greekCol": 1256
+  },
+  "685": {
+   "colLeft": 1257,
+   "colRight": 1258,
+   "greekSide": "left",
+   "greekCol": 1257
+  },
+  "686": {
+   "colLeft": 1259,
+   "colRight": 1260,
+   "greekSide": "right",
+   "greekCol": 1260
+  },
+  "687": {
+   "colLeft": 1261,
+   "colRight": 1262,
+   "greekSide": "left",
+   "greekCol": 1261
+  },
+  "688": {
+   "colLeft": 1263,
+   "colRight": 1264,
+   "greekSide": "right",
+   "greekCol": 1264
+  },
+  "689": {
+   "colLeft": 1265,
+   "colRight": 1266,
+   "greekSide": "left",
+   "greekCol": 1265
+  },
+  "690": {
+   "colLeft": 1267,
+   "colRight": 1268,
+   "greekSide": "right",
+   "greekCol": 1268
+  },
+  "691": {
+   "colLeft": 1269,
+   "colRight": 1270,
+   "greekSide": "left",
+   "greekCol": 1269
+  },
+  "692": {
+   "colLeft": 1271,
+   "colRight": 1272,
+   "greekSide": "right",
+   "greekCol": 1272
+  },
+  "693": {
+   "colLeft": 1273,
+   "colRight": 1274,
+   "greekSide": "left",
+   "greekCol": 1273
+  },
+  "694": {
+   "colLeft": 1275,
+   "colRight": 1276,
+   "greekSide": "right",
+   "greekCol": 1276
+  },
+  "695": {
+   "colLeft": 1277,
+   "colRight": 1278,
+   "greekSide": "left",
+   "greekCol": 1277
+  },
+  "696": {
+   "colLeft": 1279,
+   "colRight": 1280,
+   "greekSide": "right",
+   "greekCol": 1280
+  },
+  "697": {
+   "colLeft": 1281,
+   "colRight": 1282,
+   "greekSide": "left",
+   "greekCol": 1281
+  },
+  "698": {
+   "colLeft": 1283,
+   "colRight": 1284,
+   "greekSide": "right",
+   "greekCol": 1284
+  },
+  "699": {
+   "colLeft": 1285,
+   "colRight": 1286,
+   "greekSide": "left",
+   "greekCol": 1285
+  },
+  "700": {
+   "colLeft": 1287,
+   "colRight": 1288,
+   "greekSide": "right",
+   "greekCol": 1288
+  },
+  "701": {
+   "colLeft": 1289,
+   "colRight": 1290,
+   "greekSide": "left",
+   "greekCol": 1289
+  },
+  "706": {
+   "colLeft": 1291,
+   "colRight": 1292,
+   "greekSide": "right",
+   "greekCol": 1292
+  },
+  "707": {
+   "colLeft": 1293,
+   "colRight": 1294,
+   "greekSide": "left",
+   "greekCol": 1293
+  },
+  "708": {
+   "colLeft": 1295,
+   "colRight": 1296,
+   "greekSide": "right",
+   "greekCol": 1296
+  },
+  "709": {
+   "colLeft": 1297,
+   "colRight": 1298,
+   "greekSide": "left",
+   "greekCol": 1297
+  },
+  "710": {
+   "colLeft": 1299,
+   "colRight": 1300,
+   "greekSide": "right",
+   "greekCol": 1300
+  },
+  "711": {
+   "colLeft": 1301,
+   "colRight": 1302,
+   "greekSide": "left",
+   "greekCol": 1301
+  },
+  "712": {
+   "colLeft": 1303,
+   "colRight": 1304,
+   "greekSide": "right",
+   "greekCol": 1304
+  },
+  "713": {
+   "colLeft": 1305,
+   "colRight": 1306,
+   "greekSide": "left",
+   "greekCol": 1305
+  },
+  "714": {
+   "colLeft": 1307,
+   "colRight": 1308,
+   "greekSide": "right",
+   "greekCol": 1308
+  },
+  "715": {
+   "colLeft": 1309,
+   "colRight": 1310,
+   "greekSide": "left",
+   "greekCol": 1309
+  },
+  "716": {
+   "colLeft": 1311,
+   "colRight": 1312,
+   "greekSide": "right",
+   "greekCol": 1312
+  },
+  "717": {
+   "colLeft": 1313,
+   "colRight": 1314,
+   "greekSide": "left",
+   "greekCol": 1313
+  },
+  "718": {
+   "colLeft": 1315,
+   "colRight": 1316,
+   "greekSide": "right",
+   "greekCol": 1316
+  },
+  "719": {
+   "colLeft": 1317,
+   "colRight": 1318,
+   "greekSide": "left",
+   "greekCol": 1317
+  },
+  "720": {
+   "colLeft": 1319,
+   "colRight": 1320,
+   "greekSide": "right",
+   "greekCol": 1320
+  },
+  "721": {
+   "colLeft": 1321,
+   "colRight": 1322,
+   "greekSide": "left",
+   "greekCol": 1321
+  },
+  "722": {
+   "colLeft": 1323,
+   "colRight": 1324,
+   "greekSide": "right",
+   "greekCol": 1324
+  },
+  "723": {
+   "colLeft": 1325,
+   "colRight": 1326,
+   "greekSide": "left",
+   "greekCol": 1325
+  },
+  "724": {
+   "colLeft": 1327,
+   "colRight": 1328,
+   "greekSide": "right",
+   "greekCol": 1328
+  },
+  "725": {
+   "colLeft": 1329,
+   "colRight": 1330,
+   "greekSide": "left",
+   "greekCol": 1329
+  },
+  "726": {
+   "colLeft": 1331,
+   "colRight": 1332,
+   "greekSide": "right",
+   "greekCol": 1332
+  },
+  "727": {
+   "colLeft": 1333,
+   "colRight": 1334,
+   "greekSide": "left",
+   "greekCol": 1333
+  },
+  "728": {
+   "colLeft": 1335,
+   "colRight": 1336,
+   "greekSide": "right",
+   "greekCol": 1336
+  },
+  "729": {
+   "colLeft": 1337,
+   "colRight": 1338,
+   "greekSide": "left",
+   "greekCol": 1337
+  },
+  "732": {
+   "colLeft": 1339,
+   "colRight": 1340,
+   "greekSide": "right",
+   "greekCol": 1340
+  },
+  "733": {
+   "colLeft": 1341,
+   "colRight": 1342,
+   "greekSide": "left",
+   "greekCol": 1341
+  },
+  "734": {
+   "colLeft": 1343,
+   "colRight": 1344,
+   "greekSide": "right",
+   "greekCol": 1344
+  },
+  "735": {
+   "colLeft": 1345,
+   "colRight": 1346,
+   "greekSide": "left",
+   "greekCol": 1345
+  },
+  "736": {
+   "colLeft": 1347,
+   "colRight": 1348,
+   "greekSide": "right",
+   "greekCol": 1348
+  },
+  "737": {
+   "colLeft": 1349,
+   "colRight": 1350,
+   "greekSide": "left",
+   "greekCol": 1349
+  },
+  "738": {
+   "colLeft": 1351,
+   "colRight": 1352,
+   "greekSide": "right",
+   "greekCol": 1352
+  },
+  "739": {
+   "colLeft": 1353,
+   "colRight": 1354,
+   "greekSide": "left",
+   "greekCol": 1353
+  },
+  "740": {
+   "colLeft": 1355,
+   "colRight": 1356,
+   "greekSide": "right",
+   "greekCol": 1356
+  },
+  "741": {
+   "colLeft": 1357,
+   "colRight": 1358,
+   "greekSide": "left",
+   "greekCol": 1357
+  },
+  "742": {
+   "colLeft": 1359,
+   "colRight": 1360,
+   "greekSide": "right",
+   "greekCol": 1360
+  },
+  "743": {
+   "colLeft": 1361,
+   "colRight": 1362,
+   "greekSide": "left",
+   "greekCol": 1361
+  },
+  "744": {
+   "colLeft": 1363,
+   "colRight": 1364,
+   "greekSide": "right",
+   "greekCol": 1364
+  },
+  "745": {
+   "colLeft": 1365,
+   "colRight": 1366,
+   "greekSide": "left",
+   "greekCol": 1365
+  },
+  "746": {
+   "colLeft": 1367,
+   "colRight": 1368,
+   "greekSide": "right",
+   "greekCol": 1368
+  },
+  "747": {
+   "colLeft": 1369,
+   "colRight": 1370,
+   "greekSide": "left",
+   "greekCol": 1369
+  },
+  "748": {
+   "colLeft": 1371,
+   "colRight": 1372,
+   "greekSide": "right",
+   "greekCol": 1372
+  },
+  "749": {
+   "colLeft": 1373,
+   "colRight": 1374,
+   "greekSide": "left",
+   "greekCol": 1373
+  },
+  "750": {
+   "colLeft": 1375,
+   "colRight": 1376,
+   "greekSide": "right",
+   "greekCol": 1376
+  },
+  "751": {
+   "colLeft": 1377,
+   "colRight": 1378,
+   "greekSide": "left",
+   "greekCol": 1377
+  },
+  "752": {
+   "colLeft": 1379,
+   "colRight": 1380,
+   "greekSide": "right",
+   "greekCol": 1380
+  },
+  "753": {
+   "colLeft": 1381,
+   "colRight": 1382,
+   "greekSide": "left",
+   "greekCol": 1381
+  },
+  "754": {
+   "colLeft": 1383,
+   "colRight": 1384,
+   "greekSide": "right",
+   "greekCol": 1384
+  },
+  "755": {
+   "colLeft": 1385,
+   "colRight": 1386,
+   "greekSide": "left",
+   "greekCol": 1385
+  },
+  "756": {
+   "colLeft": 1387,
+   "colRight": 1388,
+   "greekSide": "right",
+   "greekCol": 1388
+  },
+  "757": {
+   "colLeft": 1389,
+   "colRight": 1390,
+   "greekSide": "left",
+   "greekCol": 1389
+  },
+  "758": {
+   "colLeft": 1391,
+   "colRight": 1392,
+   "greekSide": "right",
+   "greekCol": 1392
+  },
+  "759": {
+   "colLeft": 1393,
+   "colRight": 1394,
+   "greekSide": "left",
+   "greekCol": 1393
+  },
+  "760": {
+   "colLeft": 1395,
+   "colRight": 1396,
+   "greekSide": "right",
+   "greekCol": 1396
+  },
+  "761": {
+   "colLeft": 1397,
+   "colRight": 1398,
+   "greekSide": "left",
+   "greekCol": 1397
+  },
+  "762": {
+   "colLeft": 1399,
+   "colRight": 1400,
+   "greekSide": "right",
+   "greekCol": 1400
+  },
+  "763": {
+   "colLeft": 1401,
+   "colRight": 1402,
+   "greekSide": "left",
+   "greekCol": 1401
+  },
+  "764": {
+   "colLeft": 1403,
+   "colRight": 1404,
+   "greekSide": "right",
+   "greekCol": 1404
+  },
+  "765": {
+   "colLeft": 1405,
+   "colRight": 1406,
+   "greekSide": "left",
+   "greekCol": 1405
+  },
+  "766": {
+   "colLeft": 1407,
+   "colRight": 1408,
+   "greekSide": "right",
+   "greekCol": 1408
+  },
+  "767": {
+   "colLeft": 1409,
+   "colRight": 1410,
+   "greekSide": "left",
+   "greekCol": 1409
+  },
+  "768": {
+   "colLeft": 1411,
+   "colRight": 1412,
+   "greekSide": "right",
+   "greekCol": 1412
+  },
+  "769": {
+   "colLeft": 1413,
+   "colRight": 1414,
+   "greekSide": "left",
+   "greekCol": 1413
+  },
+  "770": {
+   "colLeft": 1415,
+   "colRight": 1416,
+   "greekSide": "right",
+   "greekCol": 1416
+  },
+  "771": {
+   "colLeft": 1417,
+   "colRight": 1418,
+   "greekSide": "left",
+   "greekCol": 1417
+  }
+ }
+}

@@ -1,12 +1,12 @@
 {
  "volume": 91,
  "file": "raw/pg091/091.pdf",
- "work": "maximus-epistulae + maximus-opuscula (pdf pp. 11–161 added 2026-11-06) + maximus-disputatio (pdf pp. 162–195 added 2026-11-14) + maximus-mystagogia (pdf pp. 360–397 added 2026-11-15)",
+ "work": "maximus-epistulae + maximus-opuscula (pdf pp. 11–161 added 2026-11-06) + maximus-disputatio (pdf pp. 162–195 added 2026-11-14) + maximus-mystagogia (pdf pp. 360–397 added 2026-11-15) + maximus-ambigua (pdf pp. 564–771 added 2026-12-07)",
  "colRange": [
   9,
-  650
+  1418
  ],
- "method": "OPUSCULA (2026-11-06): 2 columns per pdf page from p11 = 9/10 (title leaf; p13 = 13/14), 12 duplicate leaves removed (text-identity scan on the djvu words, Jaccard ≥0.35 against the previous 6 pages: pdf 38–39=36–37, 44–45=42–43, 54–55=52–53, 62–63=60–61, 66–67=64–65, 104–105=102–103); p161 = 285/286, p162 = 287 (DISPUTATIO CUM PYRRHO head) — the same law reaches p200 = 363/364. Running heads checked on the djvu OCR at pp. 13, 24, 28, 36, 37, 40, 42, 48, 57, 58, 60, 65, 68, 100, 107, 161, 162. greekSide from colLeft mod 4 (3 → right, 1 → left), which equals the Epistulae rule (right on even pdf pages). EPISTULAE: 2 columns per pdf page from p200 = 363/364 (Ep. 1 begins col 364), 16 duplicate leaves removed (text-identical re-scans: 266-271=260-265, 318-323=312-317, 328-331=324-327); Greek side from the CLLG gutter split (right on even pdf pages, left on odd); running-head numbers checked where legible (2026-11-06) DISPUTATIO (2026-11-14): pdf 162–195 = cols 287–354 by the same law (p162 head DISPUTATIO CUM PYRRHO, djvu p194 prints 352; p196 = 355 opens De anima); no duplicate leaves in the stretch (p200 = 363/364 holds). MYSTAGOGIA (2026-11-15): pdf 363 = 657/658 (running head ΜΥΣΤΑΓΩΓΙΑ; the title and Prooemium start low on col 657), 397 = 717/718 (Ἀμήν at 717 C/D), 398 = 719/720; no duplicate leaves; same law. CORRECTION (same day): pdf 384–387 = cols 691–698 AGAIN (running heads read on the plate: 384 691/692, 385 693/694, 386 695/696, 387 697/698 = pp. 380–383), so 4 duplicate leaves (384–387); pdf 388 = 699/700 … 397 = 717/718. Jaccard on the OCR text layer found nothing (garbled), the heads decide.",
+ "method": "OPUSCULA (2026-11-06): 2 columns per pdf page from p11 = 9/10 (title leaf; p13 = 13/14), 12 duplicate leaves removed (text-identity scan on the djvu words, Jaccard ≥0.35 against the previous 6 pages: pdf 38–39=36–37, 44–45=42–43, 54–55=52–53, 62–63=60–61, 66–67=64–65, 104–105=102–103); p161 = 285/286, p162 = 287 (DISPUTATIO CUM PYRRHO head) — the same law reaches p200 = 363/364. Running heads checked on the djvu OCR at pp. 13, 24, 28, 36, 37, 40, 42, 48, 57, 58, 60, 65, 68, 100, 107, 161, 162. greekSide from colLeft mod 4 (3 → right, 1 → left), which equals the Epistulae rule (right on even pdf pages). EPISTULAE: 2 columns per pdf page from p200 = 363/364 (Ep. 1 begins col 364), 16 duplicate leaves removed (text-identical re-scans: 266-271=260-265, 318-323=312-317, 328-331=324-327); Greek side from the CLLG gutter split (right on even pdf pages, left on odd); running-head numbers checked where legible (2026-11-06) DISPUTATIO (2026-11-14): pdf 162–195 = cols 287–354 by the same law (p162 head DISPUTATIO CUM PYRRHO, djvu p194 prints 352; p196 = 355 opens De anima); no duplicate leaves in the stretch (p200 = 363/364 holds). MYSTAGOGIA (2026-11-15): pdf 363 = 657/658 (running head ΜΥΣΤΑΓΩΓΙΑ; the title and Prooemium start low on col 657), 397 = 717/718 (Ἀμήν at 717 C/D), 398 = 719/720; no duplicate leaves; same law. CORRECTION (same day): pdf 384–387 = cols 691–698 AGAIN (running heads read on the plate: 384 691/692, 385 693/694, 386 695/696, 387 697/698 = pp. 380–383), so 4 duplicate leaves (384–387); pdf 388 = 699/700 … 397 = 717/718. Jaccard on the OCR text layer found nothing (garbled), the heads decide. AMBIGUA (2026-12-07): pdf 564 = 1031/1032 (title + letter to Thomas on col 1032) … pdf 771 = 1417/1418 (work ends col 1417); 14 duplicate leaves (a second scan of 562–567, 612–613, 698–701, 728–729): pdf 568–573, 614–615, 702–705, 730–731 (listed in duplicateLeaves as leaf = pdf−1; alternate plates only, never in the text). colLeft = 2(p−d)−97 with d = 0 (p ≤ 567), 6 (574–613), 8 (616–701), 12 (706–729), 14 (732–775); Greek LEFT on odd pdf pages, RIGHT on even. Corners read on every page by the part-1 setup agent; part 2 seam-read each duplicate block.",
  "anchorsPlateVerified": false,
  "duplicateLeaves": [
   37,
@@ -40,7 +40,21 @@
   383,
   384,
   385,
-  386
+  386,
+  567,
+  568,
+  569,
+  570,
+  571,
+  572,
+  613,
+  614,
+  701,
+  702,
+  703,
+  704,
+  729,
+  730
  ],
  "pages": [
   {
@@ -2499,6 +2513,1377 @@
    "colLeft": 717,
    "colRight": 718,
    "greekSide": "left"
+  },
+  {
+   "leaf": 563,
+   "pdfPage": 564,
+   "colLeft": 1031,
+   "colRight": 1032,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 564,
+   "pdfPage": 565,
+   "colLeft": 1033,
+   "colRight": 1034,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 565,
+   "pdfPage": 566,
+   "colLeft": 1035,
+   "colRight": 1036,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 566,
+   "pdfPage": 567,
+   "colLeft": 1037,
+   "colRight": 1038,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 573,
+   "pdfPage": 574,
+   "colLeft": 1039,
+   "colRight": 1040,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 574,
+   "pdfPage": 575,
+   "colLeft": 1041,
+   "colRight": 1042,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 575,
+   "pdfPage": 576,
+   "colLeft": 1043,
+   "colRight": 1044,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 576,
+   "pdfPage": 577,
+   "colLeft": 1045,
+   "colRight": 1046,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 577,
+   "pdfPage": 578,
+   "colLeft": 1047,
+   "colRight": 1048,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 578,
+   "pdfPage": 579,
+   "colLeft": 1049,
+   "colRight": 1050,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 579,
+   "pdfPage": 580,
+   "colLeft": 1051,
+   "colRight": 1052,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 580,
+   "pdfPage": 581,
+   "colLeft": 1053,
+   "colRight": 1054,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 581,
+   "pdfPage": 582,
+   "colLeft": 1055,
+   "colRight": 1056,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 582,
+   "pdfPage": 583,
+   "colLeft": 1057,
+   "colRight": 1058,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 583,
+   "pdfPage": 584,
+   "colLeft": 1059,
+   "colRight": 1060,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 584,
+   "pdfPage": 585,
+   "colLeft": 1061,
+   "colRight": 1062,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 585,
+   "pdfPage": 586,
+   "colLeft": 1063,
+   "colRight": 1064,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 586,
+   "pdfPage": 587,
+   "colLeft": 1065,
+   "colRight": 1066,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 587,
+   "pdfPage": 588,
+   "colLeft": 1067,
+   "colRight": 1068,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 588,
+   "pdfPage": 589,
+   "colLeft": 1069,
+   "colRight": 1070,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 589,
+   "pdfPage": 590,
+   "colLeft": 1071,
+   "colRight": 1072,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 590,
+   "pdfPage": 591,
+   "colLeft": 1073,
+   "colRight": 1074,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 591,
+   "pdfPage": 592,
+   "colLeft": 1075,
+   "colRight": 1076,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 592,
+   "pdfPage": 593,
+   "colLeft": 1077,
+   "colRight": 1078,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 593,
+   "pdfPage": 594,
+   "colLeft": 1079,
+   "colRight": 1080,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 594,
+   "pdfPage": 595,
+   "colLeft": 1081,
+   "colRight": 1082,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 595,
+   "pdfPage": 596,
+   "colLeft": 1083,
+   "colRight": 1084,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 596,
+   "pdfPage": 597,
+   "colLeft": 1085,
+   "colRight": 1086,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 597,
+   "pdfPage": 598,
+   "colLeft": 1087,
+   "colRight": 1088,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 598,
+   "pdfPage": 599,
+   "colLeft": 1089,
+   "colRight": 1090,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 599,
+   "pdfPage": 600,
+   "colLeft": 1091,
+   "colRight": 1092,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 600,
+   "pdfPage": 601,
+   "colLeft": 1093,
+   "colRight": 1094,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 601,
+   "pdfPage": 602,
+   "colLeft": 1095,
+   "colRight": 1096,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 602,
+   "pdfPage": 603,
+   "colLeft": 1097,
+   "colRight": 1098,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 603,
+   "pdfPage": 604,
+   "colLeft": 1099,
+   "colRight": 1100,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 604,
+   "pdfPage": 605,
+   "colLeft": 1101,
+   "colRight": 1102,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 605,
+   "pdfPage": 606,
+   "colLeft": 1103,
+   "colRight": 1104,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 606,
+   "pdfPage": 607,
+   "colLeft": 1105,
+   "colRight": 1106,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 607,
+   "pdfPage": 608,
+   "colLeft": 1107,
+   "colRight": 1108,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 608,
+   "pdfPage": 609,
+   "colLeft": 1109,
+   "colRight": 1110,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 609,
+   "pdfPage": 610,
+   "colLeft": 1111,
+   "colRight": 1112,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 610,
+   "pdfPage": 611,
+   "colLeft": 1113,
+   "colRight": 1114,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 611,
+   "pdfPage": 612,
+   "colLeft": 1115,
+   "colRight": 1116,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 612,
+   "pdfPage": 613,
+   "colLeft": 1117,
+   "colRight": 1118,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 615,
+   "pdfPage": 616,
+   "colLeft": 1119,
+   "colRight": 1120,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 616,
+   "pdfPage": 617,
+   "colLeft": 1121,
+   "colRight": 1122,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 617,
+   "pdfPage": 618,
+   "colLeft": 1123,
+   "colRight": 1124,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 618,
+   "pdfPage": 619,
+   "colLeft": 1125,
+   "colRight": 1126,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 619,
+   "pdfPage": 620,
+   "colLeft": 1127,
+   "colRight": 1128,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 620,
+   "pdfPage": 621,
+   "colLeft": 1129,
+   "colRight": 1130,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 621,
+   "pdfPage": 622,
+   "colLeft": 1131,
+   "colRight": 1132,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 622,
+   "pdfPage": 623,
+   "colLeft": 1133,
+   "colRight": 1134,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 623,
+   "pdfPage": 624,
+   "colLeft": 1135,
+   "colRight": 1136,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 624,
+   "pdfPage": 625,
+   "colLeft": 1137,
+   "colRight": 1138,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 625,
+   "pdfPage": 626,
+   "colLeft": 1139,
+   "colRight": 1140,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 626,
+   "pdfPage": 627,
+   "colLeft": 1141,
+   "colRight": 1142,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 627,
+   "pdfPage": 628,
+   "colLeft": 1143,
+   "colRight": 1144,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 628,
+   "pdfPage": 629,
+   "colLeft": 1145,
+   "colRight": 1146,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 629,
+   "pdfPage": 630,
+   "colLeft": 1147,
+   "colRight": 1148,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 630,
+   "pdfPage": 631,
+   "colLeft": 1149,
+   "colRight": 1150,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 631,
+   "pdfPage": 632,
+   "colLeft": 1151,
+   "colRight": 1152,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 632,
+   "pdfPage": 633,
+   "colLeft": 1153,
+   "colRight": 1154,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 633,
+   "pdfPage": 634,
+   "colLeft": 1155,
+   "colRight": 1156,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 634,
+   "pdfPage": 635,
+   "colLeft": 1157,
+   "colRight": 1158,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 635,
+   "pdfPage": 636,
+   "colLeft": 1159,
+   "colRight": 1160,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 636,
+   "pdfPage": 637,
+   "colLeft": 1161,
+   "colRight": 1162,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 637,
+   "pdfPage": 638,
+   "colLeft": 1163,
+   "colRight": 1164,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 638,
+   "pdfPage": 639,
+   "colLeft": 1165,
+   "colRight": 1166,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 639,
+   "pdfPage": 640,
+   "colLeft": 1167,
+   "colRight": 1168,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 640,
+   "pdfPage": 641,
+   "colLeft": 1169,
+   "colRight": 1170,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 641,
+   "pdfPage": 642,
+   "colLeft": 1171,
+   "colRight": 1172,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 642,
+   "pdfPage": 643,
+   "colLeft": 1173,
+   "colRight": 1174,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 643,
+   "pdfPage": 644,
+   "colLeft": 1175,
+   "colRight": 1176,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 644,
+   "pdfPage": 645,
+   "colLeft": 1177,
+   "colRight": 1178,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 645,
+   "pdfPage": 646,
+   "colLeft": 1179,
+   "colRight": 1180,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 646,
+   "pdfPage": 647,
+   "colLeft": 1181,
+   "colRight": 1182,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 647,
+   "pdfPage": 648,
+   "colLeft": 1183,
+   "colRight": 1184,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 648,
+   "pdfPage": 649,
+   "colLeft": 1185,
+   "colRight": 1186,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 649,
+   "pdfPage": 650,
+   "colLeft": 1187,
+   "colRight": 1188,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 650,
+   "pdfPage": 651,
+   "colLeft": 1189,
+   "colRight": 1190,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 651,
+   "pdfPage": 652,
+   "colLeft": 1191,
+   "colRight": 1192,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 652,
+   "pdfPage": 653,
+   "colLeft": 1193,
+   "colRight": 1194,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 653,
+   "pdfPage": 654,
+   "colLeft": 1195,
+   "colRight": 1196,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 654,
+   "pdfPage": 655,
+   "colLeft": 1197,
+   "colRight": 1198,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 655,
+   "pdfPage": 656,
+   "colLeft": 1199,
+   "colRight": 1200,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 656,
+   "pdfPage": 657,
+   "colLeft": 1201,
+   "colRight": 1202,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 657,
+   "pdfPage": 658,
+   "colLeft": 1203,
+   "colRight": 1204,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 658,
+   "pdfPage": 659,
+   "colLeft": 1205,
+   "colRight": 1206,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 659,
+   "pdfPage": 660,
+   "colLeft": 1207,
+   "colRight": 1208,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 660,
+   "pdfPage": 661,
+   "colLeft": 1209,
+   "colRight": 1210,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 661,
+   "pdfPage": 662,
+   "colLeft": 1211,
+   "colRight": 1212,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 662,
+   "pdfPage": 663,
+   "colLeft": 1213,
+   "colRight": 1214,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 663,
+   "pdfPage": 664,
+   "colLeft": 1215,
+   "colRight": 1216,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 664,
+   "pdfPage": 665,
+   "colLeft": 1217,
+   "colRight": 1218,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 665,
+   "pdfPage": 666,
+   "colLeft": 1219,
+   "colRight": 1220,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 666,
+   "pdfPage": 667,
+   "colLeft": 1221,
+   "colRight": 1222,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 667,
+   "pdfPage": 668,
+   "colLeft": 1223,
+   "colRight": 1224,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 668,
+   "pdfPage": 669,
+   "colLeft": 1225,
+   "colRight": 1226,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 669,
+   "pdfPage": 670,
+   "colLeft": 1227,
+   "colRight": 1228,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 670,
+   "pdfPage": 671,
+   "colLeft": 1229,
+   "colRight": 1230,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 671,
+   "pdfPage": 672,
+   "colLeft": 1231,
+   "colRight": 1232,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 672,
+   "pdfPage": 673,
+   "colLeft": 1233,
+   "colRight": 1234,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 673,
+   "pdfPage": 674,
+   "colLeft": 1235,
+   "colRight": 1236,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 674,
+   "pdfPage": 675,
+   "colLeft": 1237,
+   "colRight": 1238,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 675,
+   "pdfPage": 676,
+   "colLeft": 1239,
+   "colRight": 1240,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 676,
+   "pdfPage": 677,
+   "colLeft": 1241,
+   "colRight": 1242,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 677,
+   "pdfPage": 678,
+   "colLeft": 1243,
+   "colRight": 1244,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 678,
+   "pdfPage": 679,
+   "colLeft": 1245,
+   "colRight": 1246,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 679,
+   "pdfPage": 680,
+   "colLeft": 1247,
+   "colRight": 1248,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 680,
+   "pdfPage": 681,
+   "colLeft": 1249,
+   "colRight": 1250,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 681,
+   "pdfPage": 682,
+   "colLeft": 1251,
+   "colRight": 1252,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 682,
+   "pdfPage": 683,
+   "colLeft": 1253,
+   "colRight": 1254,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 683,
+   "pdfPage": 684,
+   "colLeft": 1255,
+   "colRight": 1256,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 684,
+   "pdfPage": 685,
+   "colLeft": 1257,
+   "colRight": 1258,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 685,
+   "pdfPage": 686,
+   "colLeft": 1259,
+   "colRight": 1260,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 686,
+   "pdfPage": 687,
+   "colLeft": 1261,
+   "colRight": 1262,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 687,
+   "pdfPage": 688,
+   "colLeft": 1263,
+   "colRight": 1264,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 688,
+   "pdfPage": 689,
+   "colLeft": 1265,
+   "colRight": 1266,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 689,
+   "pdfPage": 690,
+   "colLeft": 1267,
+   "colRight": 1268,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 690,
+   "pdfPage": 691,
+   "colLeft": 1269,
+   "colRight": 1270,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 691,
+   "pdfPage": 692,
+   "colLeft": 1271,
+   "colRight": 1272,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 692,
+   "pdfPage": 693,
+   "colLeft": 1273,
+   "colRight": 1274,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 693,
+   "pdfPage": 694,
+   "colLeft": 1275,
+   "colRight": 1276,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 694,
+   "pdfPage": 695,
+   "colLeft": 1277,
+   "colRight": 1278,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 695,
+   "pdfPage": 696,
+   "colLeft": 1279,
+   "colRight": 1280,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 696,
+   "pdfPage": 697,
+   "colLeft": 1281,
+   "colRight": 1282,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 697,
+   "pdfPage": 698,
+   "colLeft": 1283,
+   "colRight": 1284,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 698,
+   "pdfPage": 699,
+   "colLeft": 1285,
+   "colRight": 1286,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 699,
+   "pdfPage": 700,
+   "colLeft": 1287,
+   "colRight": 1288,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 700,
+   "pdfPage": 701,
+   "colLeft": 1289,
+   "colRight": 1290,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 705,
+   "pdfPage": 706,
+   "colLeft": 1291,
+   "colRight": 1292,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 706,
+   "pdfPage": 707,
+   "colLeft": 1293,
+   "colRight": 1294,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 707,
+   "pdfPage": 708,
+   "colLeft": 1295,
+   "colRight": 1296,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 708,
+   "pdfPage": 709,
+   "colLeft": 1297,
+   "colRight": 1298,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 709,
+   "pdfPage": 710,
+   "colLeft": 1299,
+   "colRight": 1300,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 710,
+   "pdfPage": 711,
+   "colLeft": 1301,
+   "colRight": 1302,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 711,
+   "pdfPage": 712,
+   "colLeft": 1303,
+   "colRight": 1304,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 712,
+   "pdfPage": 713,
+   "colLeft": 1305,
+   "colRight": 1306,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 713,
+   "pdfPage": 714,
+   "colLeft": 1307,
+   "colRight": 1308,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 714,
+   "pdfPage": 715,
+   "colLeft": 1309,
+   "colRight": 1310,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 715,
+   "pdfPage": 716,
+   "colLeft": 1311,
+   "colRight": 1312,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 716,
+   "pdfPage": 717,
+   "colLeft": 1313,
+   "colRight": 1314,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 717,
+   "pdfPage": 718,
+   "colLeft": 1315,
+   "colRight": 1316,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 718,
+   "pdfPage": 719,
+   "colLeft": 1317,
+   "colRight": 1318,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 719,
+   "pdfPage": 720,
+   "colLeft": 1319,
+   "colRight": 1320,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 720,
+   "pdfPage": 721,
+   "colLeft": 1321,
+   "colRight": 1322,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 721,
+   "pdfPage": 722,
+   "colLeft": 1323,
+   "colRight": 1324,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 722,
+   "pdfPage": 723,
+   "colLeft": 1325,
+   "colRight": 1326,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 723,
+   "pdfPage": 724,
+   "colLeft": 1327,
+   "colRight": 1328,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 724,
+   "pdfPage": 725,
+   "colLeft": 1329,
+   "colRight": 1330,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 725,
+   "pdfPage": 726,
+   "colLeft": 1331,
+   "colRight": 1332,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 726,
+   "pdfPage": 727,
+   "colLeft": 1333,
+   "colRight": 1334,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 727,
+   "pdfPage": 728,
+   "colLeft": 1335,
+   "colRight": 1336,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 728,
+   "pdfPage": 729,
+   "colLeft": 1337,
+   "colRight": 1338,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 731,
+   "pdfPage": 732,
+   "colLeft": 1339,
+   "colRight": 1340,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 732,
+   "pdfPage": 733,
+   "colLeft": 1341,
+   "colRight": 1342,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 733,
+   "pdfPage": 734,
+   "colLeft": 1343,
+   "colRight": 1344,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 734,
+   "pdfPage": 735,
+   "colLeft": 1345,
+   "colRight": 1346,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 735,
+   "pdfPage": 736,
+   "colLeft": 1347,
+   "colRight": 1348,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 736,
+   "pdfPage": 737,
+   "colLeft": 1349,
+   "colRight": 1350,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 737,
+   "pdfPage": 738,
+   "colLeft": 1351,
+   "colRight": 1352,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 738,
+   "pdfPage": 739,
+   "colLeft": 1353,
+   "colRight": 1354,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 739,
+   "pdfPage": 740,
+   "colLeft": 1355,
+   "colRight": 1356,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 740,
+   "pdfPage": 741,
+   "colLeft": 1357,
+   "colRight": 1358,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 741,
+   "pdfPage": 742,
+   "colLeft": 1359,
+   "colRight": 1360,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 742,
+   "pdfPage": 743,
+   "colLeft": 1361,
+   "colRight": 1362,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 743,
+   "pdfPage": 744,
+   "colLeft": 1363,
+   "colRight": 1364,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 744,
+   "pdfPage": 745,
+   "colLeft": 1365,
+   "colRight": 1366,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 745,
+   "pdfPage": 746,
+   "colLeft": 1367,
+   "colRight": 1368,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 746,
+   "pdfPage": 747,
+   "colLeft": 1369,
+   "colRight": 1370,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 747,
+   "pdfPage": 748,
+   "colLeft": 1371,
+   "colRight": 1372,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 748,
+   "pdfPage": 749,
+   "colLeft": 1373,
+   "colRight": 1374,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 749,
+   "pdfPage": 750,
+   "colLeft": 1375,
+   "colRight": 1376,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 750,
+   "pdfPage": 751,
+   "colLeft": 1377,
+   "colRight": 1378,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 751,
+   "pdfPage": 752,
+   "colLeft": 1379,
+   "colRight": 1380,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 752,
+   "pdfPage": 753,
+   "colLeft": 1381,
+   "colRight": 1382,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 753,
+   "pdfPage": 754,
+   "colLeft": 1383,
+   "colRight": 1384,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 754,
+   "pdfPage": 755,
+   "colLeft": 1385,
+   "colRight": 1386,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 755,
+   "pdfPage": 756,
+   "colLeft": 1387,
+   "colRight": 1388,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 756,
+   "pdfPage": 757,
+   "colLeft": 1389,
+   "colRight": 1390,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 757,
+   "pdfPage": 758,
+   "colLeft": 1391,
+   "colRight": 1392,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 758,
+   "pdfPage": 759,
+   "colLeft": 1393,
+   "colRight": 1394,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 759,
+   "pdfPage": 760,
+   "colLeft": 1395,
+   "colRight": 1396,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 760,
+   "pdfPage": 761,
+   "colLeft": 1397,
+   "colRight": 1398,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 761,
+   "pdfPage": 762,
+   "colLeft": 1399,
+   "colRight": 1400,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 762,
+   "pdfPage": 763,
+   "colLeft": 1401,
+   "colRight": 1402,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 763,
+   "pdfPage": 764,
+   "colLeft": 1403,
+   "colRight": 1404,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 764,
+   "pdfPage": 765,
+   "colLeft": 1405,
+   "colRight": 1406,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 765,
+   "pdfPage": 766,
+   "colLeft": 1407,
+   "colRight": 1408,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 766,
+   "pdfPage": 767,
+   "colLeft": 1409,
+   "colRight": 1410,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 767,
+   "pdfPage": 768,
+   "colLeft": 1411,
+   "colRight": 1412,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 768,
+   "pdfPage": 769,
+   "colLeft": 1413,
+   "colRight": 1414,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 769,
+   "pdfPage": 770,
+   "colLeft": 1415,
+   "colRight": 1416,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 770,
+   "pdfPage": 771,
+   "colLeft": 1417,
+   "colRight": 1418,
+   "greekSide": "left"
   }
- ]
+ ],
+ "scanDefects": {
+  "ambigua": {
+   "scan": "raw/pg091/091.pdf",
+   "duplicatePdfPages": {
+    "568-573": "= 562-567 (cols 1027-1038)",
+    "614-615": "= 612-613 (cols 1115-1118)",
+    "702-705": "= 698-701 (cols 1283-1290)",
+    "730-731": "= 728-729 (cols 1335-1338)"
+   },
+   "note": "alternate plates only; kt-scaffold skips them (no chunk range includes them); ruled/ and checked/ keep them out of the text stream under duplicates/",
+   "proposal": "translate/maximus-ambigua/COLMAP-PROPOSED.json"
+  }
+ }
 }
