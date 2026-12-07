@@ -1,7 +1,7 @@
 {
  "volume": 90,
  "file": "raw/pg-pdf/090.pdf",
- "work": "maximus-ps59 (pdf pp. 431–439 = cols 855–872; 430/440 bracket it) — added 2026-11-21 + maximus-theopemptus (pdf pp. 710–713 = cols 1393–1400; 709/714 bracket it) — added 2026-11-21 + maximus-capita-alia (pdf pp. 714–744, cols 1401–1462) — added 2026-11-21 + maximus-diversa-capita (pdf pp. 602–709, cols 1177–1392) — added 2026-11-22 + maximus-quaestiones-dubia (pdf pp. 396–431, cols 785–856) — added 2026-11-23 + maximus-oratio-dominica (pdf pp. 439–458, cols 871–910) — added 2026-11-28 + maximus-liber-asceticus (pdf pp. 459–472 + 483–491, cols 911–956) — added 2026-11-28 + maximus-capita-caritate (pdf pp. 492–553, cols 957–1080) — added 2026-11-29 + maximus-capita-theologica (pdf pp. 555–601, cols 1083–1176; 601 holds the end of the scholia at the top, then Migne's Monitum to the Diversa capita) — added 2026-12-06 + maximus-ad-thalassium (pdf pp. 125–396 = cols 243–786, added 2026-12-06) + maximus-acta (pdf pp. 58–114, cols 109–222 = Relatio motionis … Officium; Latin-only leaves pp. 90–92, 98–103 and Latin-only runs inside pp. 70–71, 89, 93, 97, 100, 104 — see scanDefects.acta; the Vita ends at the top of p58, Combefis notes from p114 foot) — added 2026-12-07",
+ "work": "maximus-ps59 (pdf pp. 431–439 = cols 855–872; 430/440 bracket it) — added 2026-11-21 + maximus-theopemptus (pdf pp. 710–713 = cols 1393–1400; 709/714 bracket it) — added 2026-11-21 + maximus-capita-alia (pdf pp. 714–744, cols 1401–1462) — added 2026-11-21 + maximus-diversa-capita (pdf pp. 602–709, cols 1177–1392) — added 2026-11-22 + maximus-quaestiones-dubia (pdf pp. 396–431, cols 785–856) — added 2026-11-23 + maximus-oratio-dominica (pdf pp. 439–458, cols 871–910) — added 2026-11-28 + maximus-liber-asceticus (pdf pp. 459–472 + 483–491, cols 911–956) — added 2026-11-28 + maximus-capita-caritate (pdf pp. 492–553, cols 957–1080) — added 2026-11-29 + maximus-capita-theologica (pdf pp. 555–601, cols 1083–1176; 601 holds the end of the scholia at the top, then Migne's Monitum to the Diversa capita) — added 2026-12-06 + maximus-ad-thalassium (pdf pp. 125–396 = cols 243–786, added 2026-12-06) + maximus-acta (pdf pp. 58–114, cols 109–222 = Relatio motionis … Officium; Latin-only leaves pp. 90–92, 98–103 and Latin-only runs inside pp. 70–71, 89, 93, 97, 100, 104 — see scanDefects.acta; the Vita ends at the top of p58, Combefis notes from p114 foot) — added 2026-12-07 + maximus-vita (pdf pp. 37–58 line 23, cols 67–109 = title block + Vita ac certamen BHG 1234, Greek RIGHT on odd pdf pages / LEFT on even; p37 = title page without corner numerals; see scanDefects.vita) — added 2026-12-07",
  "colRange": [
   109,
   1464
@@ -134,6 +134,153 @@
   481
  ],
  "pages": [
+  {
+   "leaf": 36,
+   "pdfPage": 37,
+   "colLeft": 67,
+   "colRight": 68,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 37,
+   "pdfPage": 38,
+   "colLeft": 69,
+   "colRight": 70,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 38,
+   "pdfPage": 39,
+   "colLeft": 71,
+   "colRight": 72,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 39,
+   "pdfPage": 40,
+   "colLeft": 73,
+   "colRight": 74,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 40,
+   "pdfPage": 41,
+   "colLeft": 75,
+   "colRight": 76,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 41,
+   "pdfPage": 42,
+   "colLeft": 77,
+   "colRight": 78,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 42,
+   "pdfPage": 43,
+   "colLeft": 79,
+   "colRight": 80,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 43,
+   "pdfPage": 44,
+   "colLeft": 81,
+   "colRight": 82,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 44,
+   "pdfPage": 45,
+   "colLeft": 83,
+   "colRight": 84,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 45,
+   "pdfPage": 46,
+   "colLeft": 85,
+   "colRight": 86,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 46,
+   "pdfPage": 47,
+   "colLeft": 87,
+   "colRight": 88,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 47,
+   "pdfPage": 48,
+   "colLeft": 89,
+   "colRight": 90,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 48,
+   "pdfPage": 49,
+   "colLeft": 91,
+   "colRight": 92,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 49,
+   "pdfPage": 50,
+   "colLeft": 93,
+   "colRight": 94,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 50,
+   "pdfPage": 51,
+   "colLeft": 95,
+   "colRight": 96,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 51,
+   "pdfPage": 52,
+   "colLeft": 97,
+   "colRight": 98,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 52,
+   "pdfPage": 53,
+   "colLeft": 99,
+   "colRight": 100,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 53,
+   "pdfPage": 54,
+   "colLeft": 101,
+   "colRight": 102,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 54,
+   "pdfPage": 55,
+   "colLeft": 103,
+   "colRight": 104,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 55,
+   "pdfPage": 56,
+   "colLeft": 105,
+   "colRight": 106,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 56,
+   "pdfPage": 57,
+   "colLeft": 107,
+   "colRight": 108,
+   "greekSide": "right"
+  },
   {
    "leaf": 57,
    "pdfPage": 58,
@@ -4842,6 +4989,16 @@
   }
  ],
  "scanDefects": {
+  "vita": {
+   "scan": "raw/pg-pdf/090.pdf (archive.org patrologicursus55migngoog)",
+   "formula": "colLeft = 2*pdfPage - 7 on every page 37-58; corners read on the plate on pp. 35, 36 (63/64, 65/66) and 38-58 (69/70 ... 109/110); p37 is the title page (no corner numerals; 67/68 by sequence); no duplicate or missing leaf (word-set Jaccard of each page against its next two neighbours <= 0.11)",
+   "greekColumns": "Greek column number: odd pdf page = 2*pdf - 6 (right), even = 2*pdf - 7 (left): p37 68, p38 69, p39 72, p40 73, ... p58 109 (matches the myriobiblos witness column marks (68), (69), (72), (73) ... (109))",
+   "vitaStart": "pdf p37, title block (Greek ΕΙΣ ΤΟΝ ΒΙΟΝ ΚΑΙ ΤΗΝ ΑΘΛΗΣΙΝ ... ΜΑΞΙΜΟΥ / Latin IN VITAM AC CERTAMEN ... MAXIMI), Greek text from Kraken line 4 (Αʹ)",
+   "vitaEnd": "pdf p58 Kraken line 23 (Ἀμήν., end of ΜΒʹ); line 24 = Acta title",
+   "frontMatter": "pdf pp. 29-36 = Combefis's edition front matter (p29 general title, p30 Epistola nuncupatoria, pp. 31-33 Fr. Combefisii Praefatio, pp. 34-36 Gerasimus Vlachos's Greek letter to Combefis + Combefis's reply (Venice 1658) + epigrams)",
+   "notaeAdVitam": "pdf p114 line 28 (heading [xcvii] AD SANCTI MAXIMI VITAM, cols 221/222) to pdf p118 (cols 229/230), ending at the heading AD SANCTI MAXIMI ACTA ET COLLATIONES. (p118, about 80% down); Latin, with Greek citations",
+   "damage": "p37 Greek column CLIPPED at the right edge (every line loses its last letters); p39 whole page smeared/blotted (Greek column largely illegible, 3 lines lost); black bar at the left edge pp. 40, 42, 50; p42 line openings at risk"
+  },
   "acta": {
    "scan": "raw/pg-pdf/090.pdf (archive.org patrologicursus55migngoog)",
    "formula": "colLeft = 2*pdfPage - 7 on every page 58-114 (corners read on each page); no duplicate or missing leaf; Greek LEFT on even pdf pages, RIGHT on odd (the Latin-only pages keep the parity for the map but carry no Greek column)",
