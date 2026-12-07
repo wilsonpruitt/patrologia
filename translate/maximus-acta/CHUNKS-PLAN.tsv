@@ -1,0 +1,8 @@
+id	pdf_pages	cols	kind	piece	notes
+ac-001..003	58-70	109-134	GREEK	Relatio + Ep. ad Anastasium	scaffolded
+LO-1	70-71 (run)	133-135	LATIN-ONLY	Letter to the Calaritani	not scaffolded; PL 129 TEI 9284 col 0623A-0626C (7,964 words) is the candidate source
+ac-004..008	71-89	136-176	GREEK	Disputatio Bizyae	scaffolded
+LO-2	89-100	176-199	LATIN-ONLY	Ep. ad Theodosium (Latin), pp. 90-92 + 98-100	not scaffolded; PL TEI 9284 near 0664-0681
+ac-009	93-97	180-188	GREEK	Hippolytus fragments	scaffolded (inside LO-2 span)
+LO-3	100-104	199-201	LATIN-ONLY	Hypomnesticon	not scaffolded; PL TEI 9284 from 0681D
+ac-010..011	104-114	201-222	GREEK	Adv. Constantinopolitanos, Officium, canon, Exapostilaria, Synaxarion	scaffolded

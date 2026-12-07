@@ -40,6 +40,7 @@ WORKS = {  # work -> (column map, copyA djvu xml)
     'maximus-capita-theologica': ('data/pg-column-maps/pg090.json', 'raw/pg090/090_djvu.xml'),  # Kraken base, PG 90 pp. 555–601 (2026-12-06)
     'maximus-ad-thalassium': ('data/pg-column-maps/pg090.json', 'raw/pg090/090_djvu.xml'),  # Kraken base, PG 90 pp. 125–396 (2026-12-06); pp. 147–148 + 299–316 SPLICED, see translate/maximus-ad-thalassium/SPLICE.tsv
     'maximus-ambigua': ('data/pg-column-maps/pg091.json', 'raw/pg091/091_djvu.xml'),  # Kraken base, PG 91 pp. 564–771 (2026-12-07); 14 duplicate leaves (568–573, 614–615, 702–705, 730–731) are not in ruled/ or checked/ and not in any chunk
+    'maximus-acta': ('data/pg-column-maps/pg090.json', 'raw/pg090/090_djvu.xml'),  # Kraken base, PG 90 pp. 58–114 (2026-12-07); no witness; pp. 90–92 + 98–103 are LATIN-ONLY (no Greek in text/), Latin-only runs inside 70, 71, 89, 93, 97, 100, 104
 }
 
 SRC = None

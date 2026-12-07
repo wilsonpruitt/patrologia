@@ -1,13 +1,70 @@
 {
  "volume": 90,
  "file": "raw/pg-pdf/090.pdf",
- "work": "maximus-ps59 (pdf pp. 431–439 = cols 855–872; 430/440 bracket it) — added 2026-11-21 + maximus-theopemptus (pdf pp. 710–713 = cols 1393–1400; 709/714 bracket it) — added 2026-11-21 + maximus-capita-alia (pdf pp. 714–744, cols 1401–1462) — added 2026-11-21 + maximus-diversa-capita (pdf pp. 602–709, cols 1177–1392) — added 2026-11-22 + maximus-quaestiones-dubia (pdf pp. 396–431, cols 785–856) — added 2026-11-23 + maximus-oratio-dominica (pdf pp. 439–458, cols 871–910) — added 2026-11-28 + maximus-liber-asceticus (pdf pp. 459–472 + 483–491, cols 911–956) — added 2026-11-28 + maximus-capita-caritate (pdf pp. 492–553, cols 957–1080) — added 2026-11-29 + maximus-capita-theologica (pdf pp. 555–601, cols 1083–1176; 601 holds the end of the scholia at the top, then Migne's Monitum to the Diversa capita) — added 2026-12-06 + maximus-ad-thalassium (pdf pp. 125–396 = cols 243–786, added 2026-12-06)",
+ "work": "maximus-ps59 (pdf pp. 431–439 = cols 855–872; 430/440 bracket it) — added 2026-11-21 + maximus-theopemptus (pdf pp. 710–713 = cols 1393–1400; 709/714 bracket it) — added 2026-11-21 + maximus-capita-alia (pdf pp. 714–744, cols 1401–1462) — added 2026-11-21 + maximus-diversa-capita (pdf pp. 602–709, cols 1177–1392) — added 2026-11-22 + maximus-quaestiones-dubia (pdf pp. 396–431, cols 785–856) — added 2026-11-23 + maximus-oratio-dominica (pdf pp. 439–458, cols 871–910) — added 2026-11-28 + maximus-liber-asceticus (pdf pp. 459–472 + 483–491, cols 911–956) — added 2026-11-28 + maximus-capita-caritate (pdf pp. 492–553, cols 957–1080) — added 2026-11-29 + maximus-capita-theologica (pdf pp. 555–601, cols 1083–1176; 601 holds the end of the scholia at the top, then Migne's Monitum to the Diversa capita) — added 2026-12-06 + maximus-ad-thalassium (pdf pp. 125–396 = cols 243–786, added 2026-12-06) + maximus-acta (pdf pp. 58–114, cols 109–222 = Relatio motionis … Officium; Latin-only leaves pp. 90–92, 98–103 and Latin-only runs inside pp. 70–71, 89, 93, 97, 100, 104 — see scanDefects.acta; the Vita ends at the top of p58, Combefis notes from p114 foot) — added 2026-12-07",
  "colRange": [
-  243,
+  109,
   1464
  ],
  "method": "2026-11-21: the archive.org scan patrologicursus55migngoog (757 pdf pages = 757 djvu objects). Corner numbers read on the plate: p430 = 853/854 (Quaestiones et dubia, Greek left), p440 = 873/874 (Expositio orationis dominicae, Greek left) → col = 2×page − 7, no duplicate leaves between. Greek side by colLeft mod 4 (1 → left, 3 → right), as PG 91. THEOPEMPTUS (2026-11-21): the offset is different here: corners read p699 = 1371/1372, p704 = 1381/1382, p709 = 1391/1392, p710 = 1393/1394 (title ΠΡΟΣ ΘΕΟΠΕΜΠΤΟΝ, Greek left), p713 = 1399/1400, p714 = 1401/1402 (Capita alia) → col = 2×page − 27 in this stretch (10 extra leaves between p440 and p699: not located, not needed). CAPITA ALIA (2026-11-21): corners p724 = 1421/1422, p734 = 1441/1442, p743 = 1459/1460, p744 = 1461/1462 (a new piece «ΤΟΥ ΑΓΙΟΥ ΜΑΞΙΜΟΥ» mid-page, «EX OPERE LXIII DUBIORUM» head), p745 = INDICES → col = 2×page − 27 holds to the end of the volume; no duplicate leaves. DIVERSA CAPITA (2026-11-22): corners p590 = 1153/1154, p600 = 1173/1174 (ΑΝΕΠΙΓΡΑΦΟΥ ΣΧΟΛΙΑ on the Capita theologica), p605 = 1183/1184 → col = 2×page − 27 from p590 at least. QUAESTIONES ET DUBIA (2026-11-23): corners read p394 = 781/782 (Ad Thal. end), p395 = 783/784 (Ad Thal. scholia), p396 = 785/786 (Ad Thal. scholia end, then title ΤΟΥ ΑΥΤΟΥ ΠΕΥΣΕΙΣ … Greek left), p410 = 813/814, p420 = 833/834 → col = 2×page − 7 holds from p394; end p431 «Deest finis» above the Ps 59 Monitum. ORATIO DOMINICA (2026-11-28): corners read p450 = 893/894, p458 = 909/910 (Greek left; «Ἀμήν», Σχόλια αʹ–ηʹ, then Liber asceticus on p459) → col = 2×page − 7 holds to p458. LIBER ASCETICUS (2026-11-28): corners read p459 = 911/912 (title, Greek right), p481 = 935/936, p482 = 937/938, p491 = 955/956, p492 = 957/958 (Caritate). **The 10 extra leaves are pdf pp. 473–482: a RE-SCAN of pp. 463–472** (Kraken text identity 0.96–1.0 page for page; p481 = p471, p482 = p472); the text runs p472 «Τὸ γὰρ ἔκ τινος» → p483 «γεγεννημένον». So col = 2×page − 7 to p472, 2×page − 27 from p483; duplicateLeaves = leaves 472–481 (pdf 473–482). CAPITA DE CARITATE (2026-11-29): corners read p493 = 959/960, p520 = 1013/1014, p553 = 1079/1080 → col = 2×page − 27 throughout; p554 = Monitum + Photius on the Capita theologica (not this work). CAPITA THEOLOGICA ET OECONOMICA (2026-12-06): corners read p578 = 1129/1130 (clear), p590 = 1153/1154, p600 = 1173/1174, p601 = 1175/1176 (Greek right; top = scholia ιʹ–ιβʹ, then MONITUM AD MAXIMI QUINQUIES CENTENA CAPITA, Latin only: not ours). p555 corners (expected 1083/1084) are INK-BLOTTED on our scan (left reads «10·3», right «1084»-ish: digits filled in), so p555 rests on the sequence p553 = 1079/1080, p554 = 1081/1082 (Monitum + Photius) and the clear p578 (23 leaves = 46 cols exactly) → col = 2×page − 27 throughout; Greek on the right at p555 (title ΚΕΦΑΛΑΙΑ Σʹ, Latin left) as colLeft mod 4 = 3 predicts. Duplicate-leaf scan (text identity of every page against its next two neighbours on the Kraken text, difflib ratio ≤ 0.24): none. AD THALASSIUM (2026-12-06): corners p125 = 243/244 … p394 = 781/782, col = 2×page − 7 across the whole work. OUR SCAN is defective at two places (see scanDefects): pdf pp. 147–148 repeat pp. 137–138 and pp. 299–316 are a scrambled cluster of the same few leaves. Both are repaired in raw/kraken/maximus-ad-thalassium/ by splicing in leaves of the Merton/Bellarmine copy (raw/pg-alt/090--merton-bellarmine-1.pdf) and of our own scan, so that col = 2×page − 7 holds again for every page 125–396 there; the splice is listed leaf by leaf in translate/maximus-ad-thalassium/SPLICE.tsv and the replaced originals are kept in raw/kraken/maximus-ad-thalassium/replaced/. The pages[] entries 125–393 carry the SPLICED numbering (pdfPage = the Kraken page number), NOT the position in raw/pg-pdf/090.pdf, for pp. 147–148 and 299–316; for those use the \"source\" field.",
  "anchorsPlateVerified": [
+  58,
+  59,
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70,
+  71,
+  72,
+  73,
+  74,
+  75,
+  76,
+  77,
+  78,
+  79,
+  80,
+  81,
+  82,
+  83,
+  84,
+  85,
+  86,
+  87,
+  88,
+  89,
+  90,
+  91,
+  92,
+  93,
+  94,
+  95,
+  96,
+  97,
+  98,
+  99,
+  100,
+  101,
+  102,
+  103,
+  104,
+  105,
+  106,
+  107,
+  108,
+  109,
+  110,
+  111,
+  112,
+  113,
+  114,
   125,
   126,
   127,
@@ -77,6 +134,405 @@
   481
  ],
  "pages": [
+  {
+   "leaf": 57,
+   "pdfPage": 58,
+   "colLeft": 109,
+   "colRight": 110,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 58,
+   "pdfPage": 59,
+   "colLeft": 111,
+   "colRight": 112,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 59,
+   "pdfPage": 60,
+   "colLeft": 113,
+   "colRight": 114,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 60,
+   "pdfPage": 61,
+   "colLeft": 115,
+   "colRight": 116,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 61,
+   "pdfPage": 62,
+   "colLeft": 117,
+   "colRight": 118,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 62,
+   "pdfPage": 63,
+   "colLeft": 119,
+   "colRight": 120,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 63,
+   "pdfPage": 64,
+   "colLeft": 121,
+   "colRight": 122,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 64,
+   "pdfPage": 65,
+   "colLeft": 123,
+   "colRight": 124,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 65,
+   "pdfPage": 66,
+   "colLeft": 125,
+   "colRight": 126,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 66,
+   "pdfPage": 67,
+   "colLeft": 127,
+   "colRight": 128,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 67,
+   "pdfPage": 68,
+   "colLeft": 129,
+   "colRight": 130,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 68,
+   "pdfPage": 69,
+   "colLeft": 131,
+   "colRight": 132,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 69,
+   "pdfPage": 70,
+   "colLeft": 133,
+   "colRight": 134,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 70,
+   "pdfPage": 71,
+   "colLeft": 135,
+   "colRight": 136,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 71,
+   "pdfPage": 72,
+   "colLeft": 137,
+   "colRight": 138,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 72,
+   "pdfPage": 73,
+   "colLeft": 139,
+   "colRight": 140,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 73,
+   "pdfPage": 74,
+   "colLeft": 141,
+   "colRight": 142,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 74,
+   "pdfPage": 75,
+   "colLeft": 143,
+   "colRight": 144,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 75,
+   "pdfPage": 76,
+   "colLeft": 145,
+   "colRight": 146,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 76,
+   "pdfPage": 77,
+   "colLeft": 147,
+   "colRight": 148,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 77,
+   "pdfPage": 78,
+   "colLeft": 149,
+   "colRight": 150,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 78,
+   "pdfPage": 79,
+   "colLeft": 151,
+   "colRight": 152,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 79,
+   "pdfPage": 80,
+   "colLeft": 153,
+   "colRight": 154,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 80,
+   "pdfPage": 81,
+   "colLeft": 155,
+   "colRight": 156,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 81,
+   "pdfPage": 82,
+   "colLeft": 157,
+   "colRight": 158,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 82,
+   "pdfPage": 83,
+   "colLeft": 159,
+   "colRight": 160,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 83,
+   "pdfPage": 84,
+   "colLeft": 161,
+   "colRight": 162,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 84,
+   "pdfPage": 85,
+   "colLeft": 163,
+   "colRight": 164,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 85,
+   "pdfPage": 86,
+   "colLeft": 165,
+   "colRight": 166,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 86,
+   "pdfPage": 87,
+   "colLeft": 167,
+   "colRight": 168,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 87,
+   "pdfPage": 88,
+   "colLeft": 169,
+   "colRight": 170,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 88,
+   "pdfPage": 89,
+   "colLeft": 171,
+   "colRight": 172,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 89,
+   "pdfPage": 90,
+   "colLeft": 173,
+   "colRight": 174,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 90,
+   "pdfPage": 91,
+   "colLeft": 175,
+   "colRight": 176,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 91,
+   "pdfPage": 92,
+   "colLeft": 177,
+   "colRight": 178,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 92,
+   "pdfPage": 93,
+   "colLeft": 179,
+   "colRight": 180,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 93,
+   "pdfPage": 94,
+   "colLeft": 181,
+   "colRight": 182,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 94,
+   "pdfPage": 95,
+   "colLeft": 183,
+   "colRight": 184,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 95,
+   "pdfPage": 96,
+   "colLeft": 185,
+   "colRight": 186,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 96,
+   "pdfPage": 97,
+   "colLeft": 187,
+   "colRight": 188,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 97,
+   "pdfPage": 98,
+   "colLeft": 189,
+   "colRight": 190,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 98,
+   "pdfPage": 99,
+   "colLeft": 191,
+   "colRight": 192,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 99,
+   "pdfPage": 100,
+   "colLeft": 193,
+   "colRight": 194,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 100,
+   "pdfPage": 101,
+   "colLeft": 195,
+   "colRight": 196,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 101,
+   "pdfPage": 102,
+   "colLeft": 197,
+   "colRight": 198,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 102,
+   "pdfPage": 103,
+   "colLeft": 199,
+   "colRight": 200,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 103,
+   "pdfPage": 104,
+   "colLeft": 201,
+   "colRight": 202,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 104,
+   "pdfPage": 105,
+   "colLeft": 203,
+   "colRight": 204,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 105,
+   "pdfPage": 106,
+   "colLeft": 205,
+   "colRight": 206,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 106,
+   "pdfPage": 107,
+   "colLeft": 207,
+   "colRight": 208,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 107,
+   "pdfPage": 108,
+   "colLeft": 209,
+   "colRight": 210,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 108,
+   "pdfPage": 109,
+   "colLeft": 211,
+   "colRight": 212,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 109,
+   "pdfPage": 110,
+   "colLeft": 213,
+   "colRight": 214,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 110,
+   "pdfPage": 111,
+   "colLeft": 215,
+   "colRight": 216,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 111,
+   "pdfPage": 112,
+   "colLeft": 217,
+   "colRight": 218,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 112,
+   "pdfPage": 113,
+   "colLeft": 219,
+   "colRight": 220,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 113,
+   "pdfPage": 114,
+   "colLeft": 221,
+   "colRight": 222,
+   "greekSide": "left"
+  },
   {
    "leaf": 124,
    "pdfPage": 125,
@@ -4386,6 +4842,14 @@
   }
  ],
  "scanDefects": {
+  "acta": {
+   "scan": "raw/pg-pdf/090.pdf (archive.org patrologicursus55migngoog)",
+   "formula": "colLeft = 2*pdfPage - 7 on every page 58-114 (corners read on each page); no duplicate or missing leaf; Greek LEFT on even pdf pages, RIGHT on odd (the Latin-only pages keep the parity for the map but carry no Greek column)",
+   "actaStart": "pdf p58 (cols 109/110), below the rule: the Vita ends at the top of p58 (Kraken lines 1-23); Acta heading ΕΞΗΓΗΣΙΣ ΤΗΣ ΚΙΝΗΣΕΩΣ = p-0058 line 24",
+   "latinOnlyPages": [90, 91, 92, 98, 99, 100, 101, 102, 103],
+   "latinOnlyRuns": {"70": "all but the 2 Greek lines at the top of the left (Greek) column", "71": "upper two thirds (cols 133-136 down to TOMOS B heading)", "89": "from below the Greek column's end (about Kraken line 25) to the foot", "93": "upper part (Latin only above the Hippolytus heading)", "97": "lower third (Syllogismi...)", "100": "from the SCHOLIUM SIVE HYPOMNESTICUM heading to the foot", "104": "upper two thirds (Hypomnesticon end and Latin of cols 201/202 above the ΚΑΤΑ ΚΩΝΣΤΑΝΤΙΝΟΠΟΛΙΤΩΝ heading)"},
+   "endOfActa": "pdf p114 (cols 221/222), at the horizontal rule below the Exapostilarion and the Latin Mensis Augusti 13 lines (about Kraken line 28 of 28); below it Combefis's Notae ad Vitam begin"
+  },
   "ad-thalassium": {
    "scan": "raw/pg-pdf/090.pdf (archive.org patrologicursus55migngoog)",
    "duplicatePdfPages": {
