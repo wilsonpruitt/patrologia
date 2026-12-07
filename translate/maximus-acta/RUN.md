@@ -258,3 +258,13 @@ Scaffolds `ac-013/014/015/017/018.md` + `.lines.tsv` patched IN PLACE (backups o
   Foot notes: p0102 (a) at «caligis» «Compagi et caligæ singulares Romani pontificis. Hos ambigens Mich. Cerularius, sopitum schisma
   suscitavit.»; (b) at «typum condidit» «Hinc Synaxarii auctor Pogonato tribuit, cum sit Constans ejus pater.»; a superscript ⁵²/⁵³
   locator p0102.R.34. ? ×2 → pass 2.
+- ✅ Reader C (sheets 017–023, 165 slots, pp. 93–97, 104–114): **R 102 · P 18 · M 10 · ? 35.** **GREEK IMAGE CHECK COMPLETE (549 rows:
+  R 394 · P 37 · M 45 · ? 73).** Negatives all printed (ode-3 heirmos «Οὐκ ἔστιν ἅγιος ὁ Κύριος;»; οὐ κατεπλάγης ×2; bush «οὐ φλεγομένην»
+  / «καὶ μὴ φλεγομένην»; μὴ τραπέντα; μὴ γέγονε). Brackets whole: «ἀνίας [λύπης.]», «αὐτοῖς [αὐτῶν]», «σκιρήν-|τριον [σκιριτήριον]»,
+  «Μακαρίου [Ἀναστασίου].», «εἰ-|σέδυς [εἰσδὺς]». P: p0096.03 μεταποιήσει (not μεταπτώσει: English back to the printed). M: p0113.37
+  δεδογμένος (sense δεδεγμένος), ἑαυτὸ (ταὐτὸ), ἑτεροφανοῦς, πιότητι, ὑμνοῦτάς … Numerals: p0094.03 ΙΗʹ; p0096.24 «λόγου ζʹ» (ζ dropped).
+  p0106.04 «ἡ αἰώνιος» (not ἄ-vιος). **Foot notes bearing on rows: p94 (a) at «μὲν» «Anast. legerit μή.»**; p97 (a) Dionys. ep. 4; p106 (a)
+  «Ex Tiliano antiquo cod. 13 Aug.»; p108 (a) «Ex edit.», (b) «Imo Constante ejus patre.»; p110 (a) Menaea, (b) Mazarin cod.; p111 (a).
+  New damage: p106.37–38; p110.5, 38–44, 51; p112 line starts 7, 15, 25, 30, 35.
+
+## Step 4 — apparatus (Sonnet, 5 readers by page range; `notes/task-1…5.md`, 198 tiles via mp-note-crops.py). Two at a time.
