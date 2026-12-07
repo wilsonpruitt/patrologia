@@ -219,3 +219,14 @@ Scaffolds `ac-013/014/015/017/018.md` + `.lines.tsv` patched IN PLACE (backups o
 - **Seam cols 196/197:** «multa sanctorum opuscula dignatus est nobis exhi-» exists once, as the last line of col 196 = ac-017 p0101.R.57; col 197 opens ac-018 p0102.L.01 «bere, qui …». The ENGLISH of ac-018 must drop its first fill's «multa … exhi-» (it stays once, in ac-017).
 - **Verification.** Each of the 17 LOST plate texts (and the lines around them) is in the scaffold exactly once, in its column and order (difflib per line against LATIN-EDGES: identical or OCR-spelling only, æ->z/ae, c->b/l, u->v, e.g. «Mezembriz», «exbhi-», «liareba», «quz»; word-level OCR faults only in the two new `.00a` lines and p0102.L.02-03, p0103.L.02, p0103.R.57-58, which the latin-checked pass corrects). Diff old vs new: **ac-013 3 lines changed/added (+1 fill removed); ac-014 3; ac-015 6 added (+1 fill removed); ac-017 7; ac-018 15 (incl. 1 fill removed); `.md` headers (`pages:`, `latin_words`, section y-ranges) updated; no other line differs.** `.lines.tsv` rows added/replaced to match (boxes from the new OCR run).
 - **Still open (not Latin source):** the English tables/fills must follow (LATIN-EDGES `english` column); `verify/LATIN-WITNESS-*.tsv` and `LATIN-GAPS.tsv` were not regenerated (they still list the withdrawn fills); the OCR-level garble above is for the latin-checked step.
+- ✅ Reader B (sheets 009–016, 192 slots, pp. 76–93): **R 136 · P 7 · M 23 · ? 26.**
+  **p0093.20 μὴ PRINTED (R; «ν» = the η's tail): the negative is the plate's.** p0086.51 μὴ R; p0086.45 «δόοὰς» = δύο (R); p0078.56 οὐ
+  present. Brackets whole: p0078.09–12 «[ (a) ΜΑΞ. Εἰπέ μοι … τὴν διάνοιαν αὐτῆς.]» (note (a) «Ex Anast. petita.»: a SUPPLEMENT from the
+  Latin, Combefis's); p0082.21 «ἀπέφηνε [ἐπέφηνε],»; p0089.10–12 «[Μάξιμον, καὶ Ἀναστάσιον καὶ Ἀναστάσιον, τὸ ὄργανον τῆς ὑμῶν Μαξίμου
+  καὶ Ἀναστασίου καὶ Ἀναστασίου]»; parentheses p0083.12–14. Line-final «]» on pp. 78–89 = column-rule artefacts.
+  P: p0083.06 προ-|ἵεται (no σ: «προΐεται»; Latin *Occurrit … mihi*: fixer weighs), p0076.21 δι᾿ ἐμὲ (construes). M: p0083.40 no verb
+  (Latin *tulit*: «[took away]» stands, T says Migne prints no verb), p0076.23 ἡμῶν (Latin *vestrum*), p0081.04 εἴπερ (Latin *potius*),
+  + 19 misprints (table in IMAGE-CHECK-B). Third forms: p0076.28 ἀνακύψας; p0085.11 τυ[πω]θέντα; p0086.12 εἰρηνεύωμεν.
+  Foot notes p83 (a) «οἰκτρόν, ἐν ἄλλῳ.», (b) «Vitae auct. τριβώνιον, pallium.». New damage: **p88 left margin blotted** (lines 13, 27,
+  29, 47); p85 lines 37–48 heavy ink.
+- Reader C (017–023) LAUNCHED.
