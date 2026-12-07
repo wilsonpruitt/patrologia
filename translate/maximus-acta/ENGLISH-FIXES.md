@@ -127,3 +127,9 @@ words. Never invent: where the plate leaves a gap, the gap stays.
 ## E. Sweep leftovers
 46. ac-005 n.15 ends with a dangling «; cf.»: finish or cut. ac-009 n.4 has two «S.» parts; the second is P/T: relabel.
 47. **προσκυνέω**: the sweep made it «make obeisance» everywhere, including God as object (ac-001 §4, ac-004 §8). ⬜ Wilson has not ruled: LEAVE AS IS and list it for his reading.
+
+## F. Latin pass 2 (`verify/LATIN-PASS2.tsv`; ALT2 = a second copy)
+48. **ac-014 p0092.L.29: the plate prints «ardue»** (both copies): «et ardue duas … prædicet» — «and arduously/with difficulty [proclaims] two …»; drop the [?] guess «iste». p0092.L.42 «cum bunc» (M: hunc).
+    p0091.L.35–36 «utilitates», «illum» (M «iilum») stand.
+49. **ac-015 p0097.R.05 «Qua operatus et passus, quæ erant carnis»**: ALT2 prints «Qua» clean. If it construes («by which he worked and suffered the things of the flesh»), render it as printed, no note;
+    if not, follow «Quæ» with T «Migne prints *Qua*». p0098.L.41 «habeat»; p0098.L.26 «ac» (not «et»). ac-017 p0101.R.39 «nono» (ninth) and p0101.L.35 «tertio» are read: drop any doubt on them.

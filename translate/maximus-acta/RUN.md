@@ -311,3 +311,9 @@ Scaffolds `ac-013/014/015/017/018.md` + `.lines.tsv` patched IN PLACE (backups o
 ## Step 5 — pass 2 on the `?` rows (Opus ×2) with TWO alternate PG 90 copies (calibrated by the coordinator at the corners)
 - ALT1 `raw/pg-alt/090--PatrologiaGraeca.pdf` page = ours − 2; ALT2 `raw/pg-alt/wilson-dl/090--content.pdf` page = ours + 2.
 - Greek merged → IMAGE-CHECK.tsv (549: R 394 · P 37 · M 45 · ? 73); `kt-sheet --redo` → sheets2/ (73 rows, 4 sheets). Latin ? → verify/LATIN-PASS2-ROWS.tsv (35).
+- ✅ Latin pass 2 (35 rows → verify/LATIN-PASS2.tsv): **R 28 · M 3 · P 1 · ? 3.** ⚠ **ALT1 (090--PatrologiaGraeca.pdf) = THE SAME PHYSICAL COPY AS OURS**
+  (identical blots letter for letter): not a witness. ALT2 (wilson-dl/090--content.pdf, N+2, corners checked on every page used) decided 26 rows.
+  Greek pass-2 reader told. Sense-bearing: p0092.L.29 **P: plate «ardue»** (not «iste?»); p0092.L.42 M «cum bunc» (hunc); p0097.R.05 plate «Qua» →
+  RULED: not M unless it fails to construe; the fixer renders «Qua operatus et passus, quæ erant carnis» as printed if it construes; p0091.L.36 M
+  «iilum» (illum); p0101.R.39 «nono» R; p0098.L.41 «habeat». ? left: p0098.L.02, p0099.R.04 (worn in both copies), p0098.L.26 («ac», not «et»).
+  No press variants.
