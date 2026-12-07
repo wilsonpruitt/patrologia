@@ -159,3 +159,11 @@ Readers ONE AT A TIME (Opus): A 001–008 LAUNCHED; then B 009–016, C 017–02
   raw/; the build must restore them in the Greek): p0070 lines 1–2 «πατράσιν ἡμῶν ἁγίοις γνώριμα καταστῆσαι ταῦτα, / τῆς αὐτῆς
   χάριν αἰτίας.» (Kraken's line 1 «AΝΑΣΤΑΣς.» is the Latin heading leaked); after p0081.43 «καθὼς οἱ Πατέρες εἰρήκασι.»; after
   p0113.35 «ριον.» (italic). English: drop the [?] / doubt wording on these at the fixer step.
+- ✅ bc-07 (ac-018–019, Hypomnesticon end, cols 197–202): 1576/527 La → ≈2140/735; notes 34/12; rows 184/48. §IX missing (top of col 201).
+  ⚠⚠ **6 MORE column-edge losses NOT in LATIN-GAPS.tsv** (they were classed «boundary?», which my filter excluded): p0102.L.01,
+  p0102.R.01, **p0103.L.01 (supplies a NEGATIVE «terram non» from 9284)**, p0104.L.01 (≈25 words), + p0103.L.56–R.02 (listed). p0102.R.15
+  = real variant (PG followed). p0102.L.51 «tribus» filled mid-column (low; maybe a variant). ⚠ p0102.L.01 fill may double ac-017's
+  col-196 foot: check at the join. Least sure: p0103.R.08 *expertes* (rendered «experienced[?]»: → blind read); **p0102.R.07 *Juliano*
+  rendered «Justinian» (9284 + history): plate must say scan vs Migne**; garbled names p0102.R.37, p0103.L.34.
+  ⇒ **RULING: the gap list is not a complete detector. EVERY column top and foot of every Latin-only column is read at the plate**
+  (exhaustive, CLAUDE.md), first+last 3 lines each, against the scaffold: `verify/LATIN-EDGES.tsv`. Opus reader LAUNCHED.
