@@ -109,3 +109,15 @@ R6 is the next migne.app work.
   νόημα concept); διάνοια sense; τὸ κύριον πνεῦμα governing spirit (Latin *Dominum*); ἐνέργεια operation; *homoousion*; Typos/typos;
   μετάνοια prostration; ἑτεροθελής of other will. ⬜ «ΤΟΜΟΣ Βʹ» p0071.01 kept «TOME II» + T (Combefis's division? rule at sweep).
 - bc-03 (ac-007–009) LAUNCHED.
+- ✅ bc-01 (ac-001–003, Relatio §1–15 + Ep. ad Anastasium, cols 109–133): ≈1421/1632/1497 Gk → ≈1820/2110/1970; notes 26/21/21;
+  rows 74/61/48. Numerals by sequence (p60.46 «Αʹ» = Δʹ; p64.33 «Ιʹ» = Ηʹ; §12 no numeral; ΙΓ–ΙΕ misread). Relatio has no bare speaker
+  labels: turns stay in narrative. Bracket p60.36 «λεγομένου [, τὸν ἐπίκλην Χιλὰ» unclosed (doubt). ⚑ **p70 two lost lines rendered
+  from Greek letters leaking into the Latin OCR («πατράσι ἐμῶν ἁγίοις γνώριμα καταστῆσαι ταῦτα … χάριν αἰτίας»), [?] → image check
+  FIRST** (plate seen by coordinator at the p70 head: «πατράσιν ἡμῶν ἁγίοις γνώριμα καταστῆσαι ταῦτα, / τῆς αὐτῆς χάριν αἰτίας.»).
+  Least sure: p60.39 «βυτία ποιῶν καὶ λαιβία» (Latin *butiens et ridiculo traducens*); «Θείῳ» name vs «uncle» (Migne's note (a));
+  sense repairs p60.01, p61.04, p64.31. ac-003 opens «εκρίθη» (Ἀπ- at p65 foot, outside the scaffold: image check).
+  Negatives: none on the Latin alone. SWEEP: κίνησις motion; πολιτεία commonwealth; βασιλεία reign/empire/kingship (rule);
+  θελητικός/ἐνεργητικός volitive/operative; ὑπερούσιος supra-essential (vs Epistulae «superessential»: rule); ἀνυπόστατος without
+  hypostasis; δῆμοι factions; honorifics modesty/serenity/might; προσκυνέω make obeisance; Latin forms libellus, secretum, asecretis,
+  *tu vincas*.
+- bc-04 (ac-010–011) LAUNCHED.
