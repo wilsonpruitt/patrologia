@@ -282,3 +282,10 @@ Scaffolds `ac-013/014/015/017/018.md` + `.lines.tsv` patched IN PLACE (backups o
   All the image checkers' sightings present (p60 (a) «Anast. legit γενομένου.» = the p0060.36 «[,» call; (b) βυτία/βιτία note; p63 (a)
   date note; p64 (a) «Forte νεωτερίζοντας»; p65 (a) Bebbas; p66 (a) thymelicus; p69 * «Anast. addit discipulum suum.»; p69 (a)
   Μεσοπεντηκ.). p58 (a) «Anast. coram principibus.» is at «principes»: check `outsideWork` at merge. Reader 4 (pp. 94–104) LAUNCHED.
+- ✅ Apparatus 2 (pp. 70–81): 12 pages, 0 unread; lettered 20, numbered 18, bracket-inline 2; pp. 74, 79, 81 none; 0 illegible.
+  p70 carries THREE (a) (end of Ep. ad Anastasium «Sic et Anast. Forte tamen est appellativum, deestque nomen proprium.» at «Thio»;
+  mid-page «Anastasii Collect. Nobis desiderata Græca.» on the ANASTASIUS heading; foot «Anast. Bibl. Collect.») + (b) «Mollienda
+  versio…». Combefis's notes against Morin's Latin («Male Morin.», «Non bene Morin.») pp. 73–80: fixer weighs each that bears on a
+  rendering — p76 (b) «Anast., tollere, qui verus sensus»; p77 (b) ἀχαλινώτου στόματός σου; **p77 (c) «Legit Anast., ἐκαινοτομήσατε»
+  at ἐνοσήσατε**; p73 (a) μελλοπατρίκιοι «futuri patricii» (agrees with our «patricians-designate»); p76 (d) Nicaea in Bithynia.
+  Reader 5 (pp. 105–114) LAUNCHED.
