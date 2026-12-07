@@ -278,3 +278,7 @@ Scaffolds `ac-013/014/015/017/018.md` + `.lines.tsv` patched IN PLACE (backups o
   p0101.R.01 «videlicet et Mezembriæ». Long fill p0098.L.56–R.01 printed but: NO «taliter», «et absque», no comma after «prophetas».
   «pene» R + note (a) text. ? numerals «tertio» p0101.L.35, «nono» p0101.R.39 → pass 2. Edge dots on p98/p99 R = scan specks (?).
 - Apparatus reader 3 (pp. 82–93) LAUNCHED (1, 2 running).
+- ✅ Apparatus 1 (pp. 58–69): 12 pages, 0 unread; numbered 13, lettered 8, asterisk 1; p67 none; 4 markers illegible (p65 ×1, p68 ×3).
+  All the image checkers' sightings present (p60 (a) «Anast. legit γενομένου.» = the p0060.36 «[,» call; (b) βυτία/βιτία note; p63 (a)
+  date note; p64 (a) «Forte νεωτερίζοντας»; p65 (a) Bebbas; p66 (a) thymelicus; p69 * «Anast. addit discipulum suum.»; p69 (a)
+  Μεσοπεντηκ.). p58 (a) «Anast. coram principibus.» is at «principes»: check `outsideWork` at merge. Reader 4 (pp. 94–104) LAUNCHED.
