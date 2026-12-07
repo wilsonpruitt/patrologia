@@ -58,3 +58,6 @@ R6 is the next migne.app work.
 
 ## Translators (Opus, three at a time)
 - bc-01 (ac-001–003), bc-02 (ac-004–006) LAUNCHED + Latin scaffold (Sonnet, part 3). bc-03, bc-04 as slots free.
+- ✅ **Wilson 2026-12-07: "carry on regardless of the cost. i would like to have the latin facing english on the passages with
+  no greek."** → burn cap lifted for R6; Latin-only chunks build per `LATIN-ONLY-SPEC.md` (Migne's Latin = the source column,
+  as Sophronius so-019–021 / Opusc. mo-015). Part 3 agent told.
