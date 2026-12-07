@@ -303,3 +303,7 @@ Scaffolds `ac-013/014/015/017/018.md` + `.lines.tsv` patched IN PLACE (backups o
   on the «Λέγεται…» paragraph, (b) «Imo Constante ejus patre.» at Pogonato (Latin side); p110 (a) «Menæa edita 13 Augusti et 21 Januarii,
   qua perinde agunt festum sancti Maximi.», (b) «Ex cod. Em. card. Maz. 21 Januar.»; **p111 (a) «Jun. 21 Ποίημα Ἰωάννου ὕτ Δαμασκηνοῦ.
   Sed non videtur.»** (the second office ascribed to John of Damascus; editor doubts it; «ὕτ» as printed). All five Greek brackets recorded.
+- ✅ Apparatus 4 (pp. 94–104): 11 pages, 0 unread; numbered 12 (8 numerals blotted, not completed), lettered 8; pp. 95, 96, 98, 103 none.
+  p94 (a) «Anast. legerit μή.» at μὲν; (b) «Male ed. cognatam.» at enatam; (c) «Spiritus τὸ νοητόν, in Christo, ipsa Deitas…»; p97 (a)
+  Dionys. ep. 4; p99 (a) pene note (reader gives «Nun[c]»: coordinator's plate read was «Num»: use «Num»); p102 (a), (b) as L3; **p104 (a)
+  «Ex Seguieriano codice.» at συγγραφέν** (the source of the Adv. Constantinopolitanos). **APPARATUS COMPLETE: 57 pages, 0 unread.**
