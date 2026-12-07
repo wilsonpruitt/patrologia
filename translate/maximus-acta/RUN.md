@@ -238,3 +238,12 @@ Scaffolds `ac-013/014/015/017/018.md` + `.lines.tsv` patched IN PLACE (backups o
   ac-012 1, ac-013 3, ac-014 6, ac-015 1, ac-016 3, ac-017 5, ac-018 2).
 - Latin sheets: ac-016 built after a guard in kt-sheet-latin (printed cell beginning «/»): **965 Latin rows, 52 sheets** in all.
   L1 (ac-012–014) and L2 (ac-015–017) running; L3 (ac-018–019) next.
+- ✅ L1 (ac-012–014, 20 sheets, 384 rows): ac-012 R92 P2 M1 ?3 · ac-013 R116 P7 M3 ?0 · ac-014 R148 P5 M1 ?6.
+  M: p0071.R.28 «qui præter» (sense quid); p0090.L.40 «Abasgoiam» (Abasgiæ); p0090.R.45 «Misimia-|mæ» (Misimianæ); p0090.R.54 «illi»
+  (ille); p0092.L.53 «misericordi Dei» (Deo). P (English changes): p0070.L.14 no «in» — it is note call (b) «Mollienda versio, si
+  Græca suppeterent.»; p0089.L.04 «confundis»; p0090.L.13 «illis»; p0090.L.47 «Sunias» as printed; p0090.R.29 «sancti,» voc.;
+  p0090.R.43 «requiem»; **p0091.L.56/R.01 «cimeliarch»**; p0092.L.25 «r?tulam» (rotulam?); p0092.L.50 «ibidem omnium»; p0092.L.52
+  «coram Deo dico». Negatives R (p0070.R.06 non; p0092.R.50 nec…nec). Dates R: «vi Idus Junias, v Indict.»; «Quintodecimo …
+  Kalendarum Augustarum» (no «die»); p0090.R.17 «quintæ» + note (b) «Male Sirm. quintodecimæ». [w9284] P ×2 (p0089.R.03 «sanctum et»
+  withdrawn; p0091.R.13 Habacuc = foot locator «Habac. iii, 8.»). ? ×9 (blot/wear) → pass 2.
+- L3 (ac-018–019) LAUNCHED.
