@@ -48,7 +48,9 @@ const BEADS = [[1, 1, 0.12], [1, 2, 3.1], [2, 1, 3.1], [2, 2, 4.6]];
 // a shipped work's alignment cannot change.
 const PBEADS_NARROW = [[1, 1, 0.12], [1, 2, 3.5], [2, 1, 3.5], [1, 3, 5], [3, 1, 5], [2, 2, 5]];
 const PBEADS_WIDE = [...PBEADS_NARROW,
-  ...(process.env.WIDE_PARA === '1' ? [[1, 4, 6], [1, 5, 7], [1, 6, 8], [1, 7, 9], [1, 8, 10], [1, 9, 11], [1, 10, 12], [1, 12, 14], [1, 14, 16], [2, 4, 8], [2, 6, 9], [2, 8, 11]] : [])];   // WIDE_PARA applies to the Greek chunks only: a Latin-only chunk is paragraphed like its English (spec: WIDE_PARA stays off)
+  ...(process.env.WIDE_PARA === '1' ? [[1, 4, 6], [1, 5, 7], [1, 6, 8], [1, 7, 9], [1, 8, 10], [1, 9, 11], [1, 10, 12], [1, 12, 14], [1, 14, 16], [2, 4, 8], [2, 6, 9], [2, 8, 11]] : []),
+  // Maximus ad Thalassium only (0056: 11 English paragraphs meet 1 Greek paragraph; without this bead the SCHOLIA heading is swallowed into it). Guarded so no other work's alignment changes.
+  ...(process.env.WIDE_PARA === '1' && idno === 'maximus-confessor-quaestiones-ad-thalassium' ? [[1, 11, 13]] : [])];   // WIDE_PARA applies to the Greek chunks only: a Latin-only chunk is paragraphed like its English (spec: WIDE_PARA stays off)
 function beadCost(lSents, eSents, c) {
   const lL = lSents.reduce((n, s) => n + len(s), 0), lE = eSents.reduce((n, s) => n + len(s), 0);
   const mean = c * Math.max(lL, 1), z = (lE - mean) / Math.sqrt(mean * 6.8);

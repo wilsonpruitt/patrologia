@@ -18,7 +18,7 @@ const read = f => fs.readFileSync(path.join(ROOT, f), 'utf8');
 
 // Recently Englished is editorial: newest first. Prepend when a work ships.
 const RECENT = [
-  // — 2026-12-06 session (DRAFT line, Wilson to read before any deploy; LOCAL BUILD): Maximus the Confessor's Questions to Thalassius, sixty-five questions on hard places of Scripture put by the abbot Thalassius, each answered by a spiritual reading, with the scholia printed alongside.
+  // — 2026-12-06 session (Wilson approved 2026-12-06): Maximus the Confessor's Questions to Thalassius, sixty-five questions on hard places of Scripture put by the abbot Thalassius, each answered by a spiritual reading, with the scholia printed alongside.
   'pg/90/quaestiones-ad-thalassium',
   // — 2026-12-06 session (DRAFT line, Wilson to read before any deploy; LOCAL BUILD): Maximus the Confessor's Ecclesiastical Computus: a reckoning of Easter for the patrician Peter (AD 640/41), the tables and wheels of the sun and moon, then the chronological lists from Adam.
   'pg/19/computus-ecclesiasticus',

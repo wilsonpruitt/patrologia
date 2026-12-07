@@ -25,7 +25,7 @@ Translators' notes (kt method, 2026-10-27), moved out of the running English. Ea
 
 - **0252** · …how it will duly make the fair reversal, — T. ἀντιστροφή, here the soul's turning of its former instruments of sin to virtue: rendered «reversal» (the *Disputatio*'s logical «reciprocation» does not fit the sense).
 - **0252** · …for the coming-to-be and the subsistence of virtues; — T. ὑπόστασις is «hypostasis» where it is technical (essence / hypostasis, person); here, non-technically, the virtues' coming into real existence, it is rendered «subsistence».
-- **0252** · …I perceive in my mind any nocturnal power — T. Migne prints «δυνάμεως κατὰ νοῦν νυκτικῆς» («a nocturnal power in the mind»), and the English follows the printed words. The Latin has «vim talem compunctionis animo», which reads κατανυκτικῆς («of compunction»).
+- **0252** · …perceive in my mind any power of compunction — T. Migne prints «δυνάμεως κατὰ νοῦν νυκτικῆς» («a nocturnal power in the mind»), a misprint for κατανυκτικῆς, «of compunction»: the printer dropped the repeated syllable κατα after κατὰ νοῦν. The Latin reads the full word (*vim talem compunctionis animo*), and the English follows it.
 - **0252** · …not yet come to know the hard-to-loosen wiles — S. cf. Eph 6:11 (μεθοδείας).
 - **0253** · …of the chapters that follow. *Definition of evil.* — T. «Ὅρος κακοῦ» stands on its own line in the Greek column; likewise «Ὅρος ἄλλος κακίας» below.
 - **0253** · …to the senseless beasts and made like them*, — S. Ps 48:13, 21 LXX (49:12, 20 Heb.).
@@ -188,7 +188,7 @@ Translators' notes (kt method, 2026-10-27), moved out of the running English. Ea
 - **0325** · …of the sea, the remnant shall be saved*: — S. Rom 9:27 (Isa 10:22; cf. Hos 2:1 LXX).
 - **0325** · …clear that the faithful people, which sees God — T. «Which sees God»: the old etymology of the name Israel, implicit here and again below.
 - **0325** · …and Jacob is not estranged from the calling — T. κλῆσις: «calling» by sense here and in scholion 2 (Latin here *nuncupatio*, «name»).
-- **0325** · …and the holy and great nation into which, — T. ἐφ᾿ ὃν … καταστήσειν αὐτόν: rendered «into which … to establish him», after the verse cited (καταστήσω σε εἰς ἔθνος); Latin *cui se … praefecturum*.
+- **0325** · …and the holy and great nation over which, — T. ἐφ᾿ ὃν … καταστήσειν αὐτόν: «over which … to set him» (καθιστάναι τινὰ ἐπί τι, to set someone over; Latin *cui se … praefecturum*). Maximus's clause differs from the verse it then quotes, καταστήσω σε εἰς ἔθνος, «I will make thee into a nation».
 - **0325** · …Israel, and have not known God nor understood, — S. cf. Isa 1:4; 1:10; Jer 8:5; Isa 1:3.
 - **0325** · …no poultice to apply, nor oil, nor bandages.* — S. Isa 1:4–6.
 - **0325** · …those who have limped on both their hams, — S. 3 Kgdms (1 Kgs) 18:21.
@@ -332,7 +332,7 @@ Translators' notes (kt method, 2026-10-27), moved out of the running English. Ea
 
 - **0380** · …intellection — T. The sentence begins at the end of tq-017 («… so the principles beyond all»): ἐπ-|έκεινα νοήσεως.
 - **0380** · …fallen away from the fitting notion. SCHOLIA 1. — T. Migne prints «Cod. Fr.», without brackets, after the number at the head of this scholion: the siglum of the copy marked Fr. Not translated.
-- **0380** · …which he who is beyond unknowing is known — T. Migne prints the perfect infinitive ἐγνῶσθαι, with no governing verb; the Latin has *cognoscitur*. The infinitive cannot stand as the main verb, and the English gives «is known».
+- **0380** · …which he who is beyond unknowing is known — T. Migne prints the perfect infinitive ἐγνῶσθαι, with no governing verb; the Latin has *cognoscitur*. The infinitive cannot stand as the main verb, and the English gives «is known». «Beyond unknowing» renders ὁ ὑπεράγνωστος, «the more-than-unknown»: he who exceeds all knowledge (the Latin: *qui omnem scientiam excedit et notitiam*), and yet is known to the worthy.
 - **0380** · …it. For blood is the symbol of life. — See note 4, tq-015.
 - **0380** · …out at the base round about the altar? — S. cf. Lev 4:7; 17:10–12; Deut 12:27.
 - **0380** · …worshipped God according to the law in shadow — S. cf. Heb 8:5; 10:1.
@@ -499,7 +499,7 @@ Translators' notes (kt method, 2026-10-27), moved out of the running English. Ea
 ## Chunk 0027 (tq-027)
 
 - **0449** · …of the springs which were outside the city — T. Migne prints «ἵνα ἐμφράξῃ καὶ ὕδατα τῶν πηγῶν», «that it may stop also the waters of the springs»; the English follows the printed καί. The question's wording (2 Chr 32:3) has «τὰ ὕδατα», and the facing Latin «aquas».
-- **0449** · …does not cast away the images and images — T. «Images and images»: εἰκόνας τε καὶ φαντασίας. The first «image» is εἰκών, the second φαντασία; both are «image» by ruling (a first draft kept them apart as «likenesses and images»).
+- **0449** · …not cast away the images and mental images — T. «Images and mental images»: εἰκόνας τε καὶ φαντασίας. εἰκών is «image» and φαντασία is «image» by ruling; where the two stand together, φαντασία is «mental image» so the pair is not printed as «images and images».
 - **0452** · …Assyria come and find much water and prevail*; — S. 2 Chr 32:4.
 - **0452** · …putting on of sackcloth that of bodily affliction — S. cf. 4 Kgdms 19:1; Isa 37:1.
 - **0452** · …the wicked one, escaping notice, maliciously call in, — T. «Call in»: Migne prints the indicative «συνεισκαλεῖ» after «μήπως»; the sense is unaffected.
@@ -870,7 +870,7 @@ Translators' notes (kt method, 2026-10-27), moved out of the running English. Ea
 ## Chunk 0046 (tq-046)
 
 - **0601** · …contemplation unchangeable by his intensity toward the Divine. — T. Migne prints τῇ περὶ τὸν θεῖον συντονίᾳ (so the plate): a masculine article with no noun. The neuter τὸ θεῖον, «the Divine», would construe; the Latin (*amoris divini vigore*) reads as if a noun such as ἔρωτα stood after θεῖον. The English renders «the Divine».
-- **0601** · …of the flesh as the flesh endures it, — T. Migne prints ἀνεχομένης (so the plate), agreeing with σαρκός: «the pain of the flesh as the flesh endures it». The English follows the printed Greek; the Latin (*ut neque … sustineat*) takes the noetic power as subject, as if ἀνεχομένη.
+- **0601** · …of the flesh as the flesh endures it, — T. Migne prints ἀνεχομένης (so the plate), agreeing with σαρκός: «the pain of the flesh as the flesh endures it». The English follows the printed Greek; the Latin (*ut neque … sustineat*) takes the noetic power as subject, as if ἀνεχομένη, «nor does it consent to console». The bare infinitive παραμυθεῖσθαι is the scholiast's reported style (understand «he means that»), rendered as a finite verb.
 - **0601** · …fast by its passionate relation to sense. 19. — T. Migne prints the siglum «Fr.», outside any bracket, after the numeral ιθʹ: apparatus naming the witness marked Fr. for this scholion, not text. Not translated.
 - **0601** · …of beings to his own law is virtuous, — T. ἐνάρετος as printed («is virtuous»), with the Latin *studiosus … est*; the second witness reads ἐνάρετον («reckoning … virtuous»). λογίζων is rendered «making rational», as the Latin *ratione donet*.
 - **0604** · …flights from what he ought not. QUESTION 59 — T. The heading «ΕΡΩΤΗΣΙΣ ΝΘʹ» is printed on the plate (p. 305), after scholion κδʹ; our OCR had lost the line, and it is restored.
@@ -1271,7 +1271,7 @@ Translators' notes (kt method, 2026-10-27), moved out of the running English. Ea
 - **0757** · …some say that the Word is a monad, — T. Migne prints [Fr. δεκάδα] after μονάδα: a variant reading, «decad». The English keeps the printed «monad», with the Latin *monadem*.
 - **0757** · …no longer be «the things without which not», — T. «The things without which not» (τὰ ὧν οὐκ ἄνευ): the philosophers' *sine qua non*, glossed below as bounded rest and motion, that is, place and time.
 - **0760** · …the Spirit, which is the word of God, — S. Eph 6:17.
-- **0760** · …is the word of God, and the emptying, — T. Migne prints κίνησιν with κένωσιν in brackets, without a siglum. The English follows the bracketed κένωσιν («emptying»), as the Latin *evacuamus* does; the printed κίνησιν would read «the motion, by intent».
+- **0760** · …is the word of God, and the emptying, — T. Migne prints κίνησιν with κένωσιν in brackets, without a siglum. The English follows the bracketed κένωσιν («emptying»), as the Latin *evacuamus* does; the printed κίνησιν would read «the motion, by intent». An unsigned bracket is the editor's own correction, not a manuscript variant.
 - **0761** · …gave them into the hand of the Gibeonites.* — S. 2 Kgdms (2 Sam) 21:8–9, as Maximus quotes it.
 - **0761** · …water of God dripped upon them from heaven.* — S. 2 Kgdms (2 Sam) 21:9–10.
 - **0761** · …Lord), caring for the ordinances in the spirit — T. Migne prints τὸν ἐν πνεύματι … θεσμῶν, a misprint for τῶν (genitive plural, with θεσμῶν), which the English follows, as the Latin *spiritalibus … legibus ac scitis* does. The sentence runs on into the next chunk.
@@ -2023,3 +2023,4 @@ Greek source: our own reading of Migne's plates (a vision read, checked line by 
 | p0165.48 | ΕΡΩΤΗΣΙΣ ΚΒʹ. | ΕΡΩΤΗΣΙΣ ΚΓʹ. | plate=ΚΒʹ (Q23 numbered 22; coordinator read) |
 | p0219.46 | ΕΡΩΤΗΣΙΣ ΜΚʹ. | ΕΡΩΤΗΣΙΣ ΜΗʹ. | plate=ΜΚʹ (Q48; heading reader) |
 | p0291.43 | ΕΡΩΤΗΣΙΣ ΙϚʹ. | ΕΡΩΤΗΣΙΣ ΝϚʹ. | plate=ΙϚʹ (Q56; heading reader) |
+| p0129.39 | νυκτικῆς | κατανυκτικῆς | plate=κατὰ νοῦν νυκτικῆς (haplography of κατα; Latin compunctionis; Wilson 2026-12-06) |
