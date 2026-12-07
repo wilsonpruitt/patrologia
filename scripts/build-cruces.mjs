@@ -51,6 +51,8 @@ function inline(md) {
   // a stray bracket in a crux cannot emit a broken link.
   s = s.replace(/\[([^\]]+)\]\((https:\/\/[^\s)]+)\)/g,
     (m, t, u) => `<a href="${u}" target="_blank" rel="noopener">${t}</a>`);
+  // Hebrew runs (with a lacuna «[...]» touching them) read right to left: without dir=rtl the lacuna lands on the wrong side of the word.
+  s = s.replace(/(?:\[\.\.\.\])*[\u0590-\u05ff](?:\[\.\.\.\]|[\u0590-\u05ff])*/g, m => `<span dir="rtl" lang="he">${m}</span>`);
   return s;
 }
 

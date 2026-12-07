@@ -697,6 +697,23 @@
   "translated": "2026-12-06"
  },
  {
+  "key": "maximus-confessor-quaestiones-ad-thalassium",
+  "series": "pg",
+  "volume": 90,
+  "author": "Maximus the Confessor",
+  "authorNote": "Monk and theologian (c. 580-662), the chief opponent of Monothelitism; Migne prints his Questions to the abbot Thalassius on difficulties of Scripture in Greek with a Latin version facing, with the Greek scholia.",
+  "title": "Quaestiones ad Thalassium",
+  "titleEn": "Questions to Thalassius",
+  "citRange": "PG 90, 243–786",
+  "status": "TRANSLATED 2026-12-06 (kt method, Opus; image-checked; apparatus; LOCAL BUILD, not shipped)",
+  "greekSource": "ours-kraken",
+  "slug": "quaestiones-ad-thalassium",
+  "translationStatus": "exists",
+  "translationStatusNote": "A complete English translation exists: Maximos Constas, On Difficulties in Sacred Scripture: The Responses to Thalassios (Fathers of the Church 136, Catholic University of America Press, 2018); selections in Paul M. Blowers and Robert Louis Wilken, On the Cosmic Mystery of Jesus Christ (St Vladimir's Seminary Press, 2003). Ships the WEAK claim 'New English translation' (never 'First'). Do NOT set 'none'.",
+  "ktRecord": "translate/maximus-ad-thalassium/ (RUN.md, BUILD.md, GLOSSARY.md, CARD.md, verify/, notes/)",
+  "translated": "2026-12-06"
+ },
+ {
   "key": "maximus-confessor-ad-theopemptum",
   "series": "pg",
   "volume": 90,

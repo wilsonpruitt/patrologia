@@ -28028,6 +28028,1809 @@
      "found": "image check; print-error row(s) p0646.56, p0646.78, p0646.98 (M); the page was not read through"
     }
    ]
+  },
+  "maximus-confessor-quaestiones-ad-thalassium": {
+   "series": "pg",
+   "volume": 90,
+   "scan": "raw/pg-pdf/090.pdf (archive.org patrologicursus55migngoog, PG 90), Kraken pages rendered to raw/kraken/maximus-ad-thalassium/pages/",
+   "page_map": "data/pg-column-maps/pg090.json (col = 2×page − 7; corners of the pages recorded here read at the plate or on the contact sheets; spliced pages: translate/maximus-ad-thalassium/SPLICE.tsv)",
+   "note": "Greek = our Kraken read, rule pass, every flagged reading looked up at the plate in the image check. No [sic:]/[var:] marker is placed: the print-error rows are listed on the cruces page. The pages recorded here carry print-error rows or were read by the coordinator; each was read at the plate, the page was not read through. The `?` readings stay as printed, EXCEPT the ink-blotted columns and the three clipped columns (296, 464, 504), where the supplied letters are displayed by ruling.",
+   "reads": [
+    {
+     "page": 125,
+     "cols": [
+      "243",
+      "244"
+     ],
+     "from": "243",
+     "to": "244",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "read by the coordinator (title block); the page was not read through"
+    },
+    {
+     "page": 129,
+     "cols": [
+      "251",
+      "252"
+     ],
+     "from": "251",
+     "to": "252",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0129.03, p0129.12 (M); the page was not read through"
+    },
+    {
+     "page": 131,
+     "cols": [
+      "255",
+      "256"
+     ],
+     "from": "255",
+     "to": "256",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0131.22, p0131.32 (M); the page was not read through"
+    },
+    {
+     "page": 132,
+     "cols": [
+      "257",
+      "258"
+     ],
+     "from": "257",
+     "to": "258",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0132.14 (M); the page was not read through"
+    },
+    {
+     "page": 134,
+     "cols": [
+      "261",
+      "262"
+     ],
+     "from": "261",
+     "to": "262",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0134.36 (M); the page was not read through"
+    },
+    {
+     "page": 135,
+     "cols": [
+      "263",
+      "264"
+     ],
+     "from": "263",
+     "to": "264",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0135.10 (M); the page was not read through"
+    },
+    {
+     "page": 147,
+     "cols": [
+      "287",
+      "288"
+     ],
+     "from": "287",
+     "to": "288",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0147.08 (M); the page was not read through"
+    },
+    {
+     "page": 148,
+     "cols": [
+      "289",
+      "290"
+     ],
+     "from": "289",
+     "to": "290",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0148.22 (M); the page was not read through"
+    },
+    {
+     "page": 149,
+     "cols": [
+      "291",
+      "292"
+     ],
+     "from": "291",
+     "to": "292",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0149.13, p0149.22 (M); the page was not read through"
+    },
+    {
+     "page": 150,
+     "cols": [
+      "293",
+      "294"
+     ],
+     "from": "293",
+     "to": "294",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0150.48 (M); the page was not read through"
+    },
+    {
+     "page": 154,
+     "cols": [
+      "301",
+      "302"
+     ],
+     "from": "301",
+     "to": "302",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0154.37 (M); the page was not read through"
+    },
+    {
+     "page": 159,
+     "cols": [
+      "311",
+      "312"
+     ],
+     "from": "311",
+     "to": "312",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0159.02, p0159.28 (M); the page was not read through"
+    },
+    {
+     "page": 161,
+     "cols": [
+      "315",
+      "316"
+     ],
+     "from": "315",
+     "to": "316",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0161.10 (M); the page was not read through"
+    },
+    {
+     "page": 162,
+     "cols": [
+      "317",
+      "318"
+     ],
+     "from": "317",
+     "to": "318",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0162.02 (M); the page was not read through"
+    },
+    {
+     "page": 165,
+     "cols": [
+      "323",
+      "324"
+     ],
+     "from": "323",
+     "to": "324",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0165.48 (M); read by the coordinator (Q23 head); the page was not read through"
+    },
+    {
+     "page": 167,
+     "cols": [
+      "327",
+      "328"
+     ],
+     "from": "327",
+     "to": "328",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0167.33 (M); the page was not read through"
+    },
+    {
+     "page": 173,
+     "cols": [
+      "339",
+      "340"
+     ],
+     "from": "339",
+     "to": "340",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0173.11 (M); the page was not read through"
+    },
+    {
+     "page": 175,
+     "cols": [
+      "343",
+      "344"
+     ],
+     "from": "343",
+     "to": "344",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0175.07, p0175.29 (M); the page was not read through"
+    },
+    {
+     "page": 176,
+     "cols": [
+      "345",
+      "346"
+     ],
+     "from": "345",
+     "to": "346",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0176.18, p0176.38 (M); the page was not read through"
+    },
+    {
+     "page": 177,
+     "cols": [
+      "347",
+      "348"
+     ],
+     "from": "347",
+     "to": "348",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0177.44, p0177.55 (M); the page was not read through"
+    },
+    {
+     "page": 182,
+     "cols": [
+      "357",
+      "358"
+     ],
+     "from": "357",
+     "to": "358",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0182.20 (M); the page was not read through"
+    },
+    {
+     "page": 184,
+     "cols": [
+      "361",
+      "362"
+     ],
+     "from": "361",
+     "to": "362",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0184.12, p0184.40 (M); the page was not read through"
+    },
+    {
+     "page": 186,
+     "cols": [
+      "365",
+      "366"
+     ],
+     "from": "365",
+     "to": "366",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0186.24 (M); the page was not read through"
+    },
+    {
+     "page": 190,
+     "cols": [
+      "373",
+      "374"
+     ],
+     "from": "373",
+     "to": "374",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0190.23 (M); the page was not read through"
+    },
+    {
+     "page": 191,
+     "cols": [
+      "375",
+      "376"
+     ],
+     "from": "375",
+     "to": "376",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0191.23, p0191.39 (M); the page was not read through"
+    },
+    {
+     "page": 193,
+     "cols": [
+      "379",
+      "380"
+     ],
+     "from": "379",
+     "to": "380",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0193.41 (M); the page was not read through"
+    },
+    {
+     "page": 195,
+     "cols": [
+      "383",
+      "384"
+     ],
+     "from": "383",
+     "to": "384",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0195.07 (M); the page was not read through"
+    },
+    {
+     "page": 196,
+     "cols": [
+      "385",
+      "386"
+     ],
+     "from": "385",
+     "to": "386",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0196.36 (M); the page was not read through"
+    },
+    {
+     "page": 197,
+     "cols": [
+      "387",
+      "388"
+     ],
+     "from": "387",
+     "to": "388",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0197.18, p0197.21, p0197.53 (M); the page was not read through"
+    },
+    {
+     "page": 199,
+     "cols": [
+      "391",
+      "392"
+     ],
+     "from": "391",
+     "to": "392",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0199.08 (M); the page was not read through"
+    },
+    {
+     "page": 200,
+     "cols": [
+      "393",
+      "394"
+     ],
+     "from": "393",
+     "to": "394",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0200.31 (M); the page was not read through"
+    },
+    {
+     "page": 206,
+     "cols": [
+      "405",
+      "406"
+     ],
+     "from": "405",
+     "to": "406",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0206.20 (M); the page was not read through"
+    },
+    {
+     "page": 207,
+     "cols": [
+      "407",
+      "408"
+     ],
+     "from": "407",
+     "to": "408",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0207.22 (M); the page was not read through"
+    },
+    {
+     "page": 213,
+     "cols": [
+      "419",
+      "420"
+     ],
+     "from": "419",
+     "to": "420",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0213.03 (M); the page was not read through"
+    },
+    {
+     "page": 217,
+     "cols": [
+      "427",
+      "428"
+     ],
+     "from": "427",
+     "to": "428",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0217.55 (M); the page was not read through"
+    },
+    {
+     "page": 219,
+     "cols": [
+      "431",
+      "432"
+     ],
+     "from": "431",
+     "to": "432",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0219.46 (M); the page was not read through"
+    },
+    {
+     "page": 220,
+     "cols": [
+      "433",
+      "434"
+     ],
+     "from": "433",
+     "to": "434",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0220.19 (M); the page was not read through"
+    },
+    {
+     "page": 223,
+     "cols": [
+      "439",
+      "440"
+     ],
+     "from": "439",
+     "to": "440",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0223.30 (M); the page was not read through"
+    },
+    {
+     "page": 226,
+     "cols": [
+      "445",
+      "446"
+     ],
+     "from": "445",
+     "to": "446",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0226.10 (M); the page was not read through"
+    },
+    {
+     "page": 228,
+     "cols": [
+      "449",
+      "450"
+     ],
+     "from": "449",
+     "to": "450",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0228.25, p0228.37 (M); the page was not read through"
+    },
+    {
+     "page": 230,
+     "cols": [
+      "453",
+      "454"
+     ],
+     "from": "453",
+     "to": "454",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0230.45 (M); the page was not read through"
+    },
+    {
+     "page": 231,
+     "cols": [
+      "455",
+      "456"
+     ],
+     "from": "455",
+     "to": "456",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0231.05, p0231.55 (M); the page was not read through"
+    },
+    {
+     "page": 234,
+     "cols": [
+      "461",
+      "462"
+     ],
+     "from": "461",
+     "to": "462",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0234.32 (M); the page was not read through"
+    },
+    {
+     "page": 236,
+     "cols": [
+      "465",
+      "466"
+     ],
+     "from": "465",
+     "to": "466",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0236.14 (M); the page was not read through"
+    },
+    {
+     "page": 241,
+     "cols": [
+      "475",
+      "476"
+     ],
+     "from": "475",
+     "to": "476",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0241.06, p0241.09, p0241.29 (M); the page was not read through"
+    },
+    {
+     "page": 242,
+     "cols": [
+      "477",
+      "478"
+     ],
+     "from": "477",
+     "to": "478",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0242.11 (M); the page was not read through"
+    },
+    {
+     "page": 243,
+     "cols": [
+      "479",
+      "480"
+     ],
+     "from": "479",
+     "to": "480",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0243.01 (M); the page was not read through"
+    },
+    {
+     "page": 245,
+     "cols": [
+      "483",
+      "484"
+     ],
+     "from": "483",
+     "to": "484",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0245.57 (M); the page was not read through"
+    },
+    {
+     "page": 247,
+     "cols": [
+      "487",
+      "488"
+     ],
+     "from": "487",
+     "to": "488",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0247.16, p0247.53 (M); the page was not read through"
+    },
+    {
+     "page": 249,
+     "cols": [
+      "491",
+      "492"
+     ],
+     "from": "491",
+     "to": "492",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0249.31, p0249.43 (M); the page was not read through"
+    },
+    {
+     "page": 250,
+     "cols": [
+      "493",
+      "494"
+     ],
+     "from": "493",
+     "to": "494",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0250.18 (M); the page was not read through"
+    },
+    {
+     "page": 252,
+     "cols": [
+      "497",
+      "498"
+     ],
+     "from": "497",
+     "to": "498",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0252.06 (M); the page was not read through"
+    },
+    {
+     "page": 253,
+     "cols": [
+      "499",
+      "500"
+     ],
+     "from": "499",
+     "to": "500",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0253.07, p0253.50 (M); read by the coordinator (Q53 scholia); the page was not read through"
+    },
+    {
+     "page": 257,
+     "cols": [
+      "507",
+      "508"
+     ],
+     "from": "507",
+     "to": "508",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0257.10, p0257.11, p0257.38 (M); the page was not read through"
+    },
+    {
+     "page": 258,
+     "cols": [
+      "509",
+      "510"
+     ],
+     "from": "509",
+     "to": "510",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0258.48 (M); the page was not read through"
+    },
+    {
+     "page": 259,
+     "cols": [
+      "511",
+      "512"
+     ],
+     "from": "511",
+     "to": "512",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0259.22 (M); the page was not read through"
+    },
+    {
+     "page": 260,
+     "cols": [
+      "513",
+      "514"
+     ],
+     "from": "513",
+     "to": "514",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0260.07 (M); the page was not read through"
+    },
+    {
+     "page": 261,
+     "cols": [
+      "515",
+      "516"
+     ],
+     "from": "515",
+     "to": "516",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0261.21 (M); the page was not read through"
+    },
+    {
+     "page": 263,
+     "cols": [
+      "519",
+      "520"
+     ],
+     "from": "519",
+     "to": "520",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0263.08 (M); the page was not read through"
+    },
+    {
+     "page": 265,
+     "cols": [
+      "523",
+      "524"
+     ],
+     "from": "523",
+     "to": "524",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0265.17, p0265.44 (M); the page was not read through"
+    },
+    {
+     "page": 266,
+     "cols": [
+      "525",
+      "526"
+     ],
+     "from": "525",
+     "to": "526",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0266.57 (M); the page was not read through"
+    },
+    {
+     "page": 267,
+     "cols": [
+      "527",
+      "528"
+     ],
+     "from": "527",
+     "to": "528",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0267.08, p0267.22 (M); the page was not read through"
+    },
+    {
+     "page": 268,
+     "cols": [
+      "529",
+      "530"
+     ],
+     "from": "529",
+     "to": "530",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0268.14, p0268.47 (M); the page was not read through"
+    },
+    {
+     "page": 269,
+     "cols": [
+      "531",
+      "532"
+     ],
+     "from": "531",
+     "to": "532",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0269.40 (M); the page was not read through"
+    },
+    {
+     "page": 271,
+     "cols": [
+      "535",
+      "536"
+     ],
+     "from": "535",
+     "to": "536",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0271.01 (M); the page was not read through"
+    },
+    {
+     "page": 272,
+     "cols": [
+      "537",
+      "538"
+     ],
+     "from": "537",
+     "to": "538",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0272.14 (M); the page was not read through"
+    },
+    {
+     "page": 273,
+     "cols": [
+      "539",
+      "540"
+     ],
+     "from": "539",
+     "to": "540",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0273.30, p0273.51 (M); the page was not read through"
+    },
+    {
+     "page": 280,
+     "cols": [
+      "553",
+      "554"
+     ],
+     "from": "553",
+     "to": "554",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0280.04, p0280.09 (M); the page was not read through"
+    },
+    {
+     "page": 281,
+     "cols": [
+      "555",
+      "556"
+     ],
+     "from": "555",
+     "to": "556",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0281.18 (M); the page was not read through"
+    },
+    {
+     "page": 282,
+     "cols": [
+      "557",
+      "558"
+     ],
+     "from": "557",
+     "to": "558",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0282.38, p0282.49 (M); the page was not read through"
+    },
+    {
+     "page": 283,
+     "cols": [
+      "559",
+      "560"
+     ],
+     "from": "559",
+     "to": "560",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0283.07 (M); the page was not read through"
+    },
+    {
+     "page": 286,
+     "cols": [
+      "565",
+      "566"
+     ],
+     "from": "565",
+     "to": "566",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0286.29, p0286.31 (M); the page was not read through"
+    },
+    {
+     "page": 288,
+     "cols": [
+      "569",
+      "570"
+     ],
+     "from": "569",
+     "to": "570",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0288.50 (M); the page was not read through"
+    },
+    {
+     "page": 289,
+     "cols": [
+      "571",
+      "572"
+     ],
+     "from": "571",
+     "to": "572",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0289.15 (M); the page was not read through"
+    },
+    {
+     "page": 290,
+     "cols": [
+      "573",
+      "574"
+     ],
+     "from": "573",
+     "to": "574",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0290.14 (M); the page was not read through"
+    },
+    {
+     "page": 291,
+     "cols": [
+      "575",
+      "576"
+     ],
+     "from": "575",
+     "to": "576",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0291.43 (M); the page was not read through"
+    },
+    {
+     "page": 297,
+     "cols": [
+      "587",
+      "588"
+     ],
+     "from": "587",
+     "to": "588",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0297.51 (M); the page was not read through"
+    },
+    {
+     "page": 298,
+     "cols": [
+      "589",
+      "590"
+     ],
+     "from": "589",
+     "to": "590",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0298.02, p0298.38 (M); the page was not read through"
+    },
+    {
+     "page": 299,
+     "cols": [
+      "591",
+      "592"
+     ],
+     "from": "591",
+     "to": "592",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0299.02 (M); the page was not read through"
+    },
+    {
+     "page": 300,
+     "cols": [
+      "593",
+      "594"
+     ],
+     "from": "593",
+     "to": "594",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0300.30, p0300.41 (M); read by the coordinator; the page was not read through"
+    },
+    {
+     "page": 301,
+     "cols": [
+      "595",
+      "596"
+     ],
+     "from": "595",
+     "to": "596",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0301.22 (M); the page was not read through"
+    },
+    {
+     "page": 302,
+     "cols": [
+      "597",
+      "598"
+     ],
+     "from": "597",
+     "to": "598",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0302.44 (M); the page was not read through"
+    },
+    {
+     "page": 304,
+     "cols": [
+      "601",
+      "602"
+     ],
+     "from": "601",
+     "to": "602",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0304.17, p0304.29, p0304.36 (M); the page was not read through"
+    },
+    {
+     "page": 305,
+     "cols": [
+      "603",
+      "604"
+     ],
+     "from": "603",
+     "to": "604",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0305.15, p0305.31 (M); read by the coordinator; the page was not read through"
+    },
+    {
+     "page": 307,
+     "cols": [
+      "607",
+      "608"
+     ],
+     "from": "607",
+     "to": "608",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0307.54 (M); the page was not read through"
+    },
+    {
+     "page": 308,
+     "cols": [
+      "609",
+      "610"
+     ],
+     "from": "609",
+     "to": "610",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0308.16 (M); the page was not read through"
+    },
+    {
+     "page": 312,
+     "cols": [
+      "617",
+      "618"
+     ],
+     "from": "617",
+     "to": "618",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0312.33, p0312.54 (M); the page was not read through"
+    },
+    {
+     "page": 314,
+     "cols": [
+      "621",
+      "622"
+     ],
+     "from": "621",
+     "to": "622",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0314.33 (M); the page was not read through"
+    },
+    {
+     "page": 315,
+     "cols": [
+      "623",
+      "624"
+     ],
+     "from": "623",
+     "to": "624",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0315.49 (M); the page was not read through"
+    },
+    {
+     "page": 316,
+     "cols": [
+      "625",
+      "626"
+     ],
+     "from": "625",
+     "to": "626",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0316.49 (M); the page was not read through"
+    },
+    {
+     "page": 318,
+     "cols": [
+      "629",
+      "630"
+     ],
+     "from": "629",
+     "to": "630",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0318.50 (M); the page was not read through"
+    },
+    {
+     "page": 319,
+     "cols": [
+      "631",
+      "632"
+     ],
+     "from": "631",
+     "to": "632",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0319.21 (M); the page was not read through"
+    },
+    {
+     "page": 322,
+     "cols": [
+      "637",
+      "638"
+     ],
+     "from": "637",
+     "to": "638",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "read by the coordinator (asterisk note, p0322.30); the page was not read through"
+    },
+    {
+     "page": 326,
+     "cols": [
+      "645",
+      "646"
+     ],
+     "from": "645",
+     "to": "646",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0326.16 (M); the page was not read through"
+    },
+    {
+     "page": 330,
+     "cols": [
+      "653",
+      "654"
+     ],
+     "from": "653",
+     "to": "654",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0330.01, p0330.33 (M); the page was not read through"
+    },
+    {
+     "page": 331,
+     "cols": [
+      "655",
+      "656"
+     ],
+     "from": "655",
+     "to": "656",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0331.29, p0331.33 (M); the page was not read through"
+    },
+    {
+     "page": 332,
+     "cols": [
+      "657",
+      "658"
+     ],
+     "from": "657",
+     "to": "658",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0332.47 (M); the page was not read through"
+    },
+    {
+     "page": 333,
+     "cols": [
+      "659",
+      "660"
+     ],
+     "from": "659",
+     "to": "660",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0333.27 (M); the page was not read through"
+    },
+    {
+     "page": 334,
+     "cols": [
+      "661",
+      "662"
+     ],
+     "from": "661",
+     "to": "662",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0334.27 (M); the page was not read through"
+    },
+    {
+     "page": 335,
+     "cols": [
+      "663",
+      "664"
+     ],
+     "from": "663",
+     "to": "664",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0335.31, p0335.48, p0335.53 (M); the page was not read through"
+    },
+    {
+     "page": 337,
+     "cols": [
+      "667",
+      "668"
+     ],
+     "from": "667",
+     "to": "668",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0337.10 (M); the page was not read through"
+    },
+    {
+     "page": 338,
+     "cols": [
+      "669",
+      "670"
+     ],
+     "from": "669",
+     "to": "670",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0338.04, p0338.45 (M); read by the coordinator; the page was not read through"
+    },
+    {
+     "page": 340,
+     "cols": [
+      "673",
+      "674"
+     ],
+     "from": "673",
+     "to": "674",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0340.11, p0340.34, p0340.43 (M); the page was not read through"
+    },
+    {
+     "page": 343,
+     "cols": [
+      "679",
+      "680"
+     ],
+     "from": "679",
+     "to": "680",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0343.39 (M); the page was not read through"
+    },
+    {
+     "page": 345,
+     "cols": [
+      "683",
+      "684"
+     ],
+     "from": "683",
+     "to": "684",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0345.05 (M); the page was not read through"
+    },
+    {
+     "page": 347,
+     "cols": [
+      "687",
+      "688"
+     ],
+     "from": "687",
+     "to": "688",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0347.32, p0347.37 (M); the page was not read through"
+    },
+    {
+     "page": 352,
+     "cols": [
+      "697",
+      "698"
+     ],
+     "from": "697",
+     "to": "698",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0352.07 (M); the page was not read through"
+    },
+    {
+     "page": 354,
+     "cols": [
+      "701",
+      "702"
+     ],
+     "from": "701",
+     "to": "702",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0354.05 (M); the page was not read through"
+    },
+    {
+     "page": 355,
+     "cols": [
+      "703",
+      "704"
+     ],
+     "from": "703",
+     "to": "704",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0355.29 (M); the page was not read through"
+    },
+    {
+     "page": 356,
+     "cols": [
+      "705",
+      "706"
+     ],
+     "from": "705",
+     "to": "706",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0356.31, p0356.41 (M); the page was not read through"
+    },
+    {
+     "page": 357,
+     "cols": [
+      "707",
+      "708"
+     ],
+     "from": "707",
+     "to": "708",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0357.33 (M); the page was not read through"
+    },
+    {
+     "page": 358,
+     "cols": [
+      "709",
+      "710"
+     ],
+     "from": "709",
+     "to": "710",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0358.21 (M); the page was not read through"
+    },
+    {
+     "page": 359,
+     "cols": [
+      "711",
+      "712"
+     ],
+     "from": "711",
+     "to": "712",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0359.31 (M); the page was not read through"
+    },
+    {
+     "page": 360,
+     "cols": [
+      "713",
+      "714"
+     ],
+     "from": "713",
+     "to": "714",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0360.10 (M); the page was not read through"
+    },
+    {
+     "page": 362,
+     "cols": [
+      "717",
+      "718"
+     ],
+     "from": "717",
+     "to": "718",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0362.08, p0362.31 (M); the page was not read through"
+    },
+    {
+     "page": 364,
+     "cols": [
+      "721",
+      "722"
+     ],
+     "from": "721",
+     "to": "722",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0364.01, p0364.30 (M); the page was not read through"
+    },
+    {
+     "page": 365,
+     "cols": [
+      "723",
+      "724"
+     ],
+     "from": "723",
+     "to": "724",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0365.54 (M); the page was not read through"
+    },
+    {
+     "page": 367,
+     "cols": [
+      "727",
+      "728"
+     ],
+     "from": "727",
+     "to": "728",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0367.24 (M); the page was not read through"
+    },
+    {
+     "page": 368,
+     "cols": [
+      "729",
+      "730"
+     ],
+     "from": "729",
+     "to": "730",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0368.06, p0368.18 (M); the page was not read through"
+    },
+    {
+     "page": 369,
+     "cols": [
+      "731",
+      "732"
+     ],
+     "from": "731",
+     "to": "732",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0369.37, p0369.42, p0369.53 (M); the page was not read through"
+    },
+    {
+     "page": 370,
+     "cols": [
+      "733",
+      "734"
+     ],
+     "from": "733",
+     "to": "734",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0370.54 (M); the page was not read through"
+    },
+    {
+     "page": 371,
+     "cols": [
+      "735",
+      "736"
+     ],
+     "from": "735",
+     "to": "736",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0371.24 (M); the page was not read through"
+    },
+    {
+     "page": 372,
+     "cols": [
+      "737",
+      "738"
+     ],
+     "from": "737",
+     "to": "738",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0372.09, p0372.12 (M); the page was not read through"
+    },
+    {
+     "page": 373,
+     "cols": [
+      "739",
+      "740"
+     ],
+     "from": "739",
+     "to": "740",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0373.09 (M); the page was not read through"
+    },
+    {
+     "page": 374,
+     "cols": [
+      "741",
+      "742"
+     ],
+     "from": "741",
+     "to": "742",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0374.15 (M); the page was not read through"
+    },
+    {
+     "page": 375,
+     "cols": [
+      "743",
+      "744"
+     ],
+     "from": "743",
+     "to": "744",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0375.25, p0375.51, p0375.52 (M); the page was not read through"
+    },
+    {
+     "page": 376,
+     "cols": [
+      "745",
+      "746"
+     ],
+     "from": "745",
+     "to": "746",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0376.49 (M); the page was not read through"
+    },
+    {
+     "page": 377,
+     "cols": [
+      "747",
+      "748"
+     ],
+     "from": "747",
+     "to": "748",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "read by the coordinator; the page was not read through"
+    },
+    {
+     "page": 378,
+     "cols": [
+      "749",
+      "750"
+     ],
+     "from": "749",
+     "to": "750",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0378.56 (M); the page was not read through"
+    },
+    {
+     "page": 381,
+     "cols": [
+      "755",
+      "756"
+     ],
+     "from": "755",
+     "to": "756",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0381.24 (M); the page was not read through"
+    },
+    {
+     "page": 384,
+     "cols": [
+      "761",
+      "762"
+     ],
+     "from": "761",
+     "to": "762",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0384.58 (M); the page was not read through"
+    },
+    {
+     "page": 385,
+     "cols": [
+      "763",
+      "764"
+     ],
+     "from": "763",
+     "to": "764",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0385.38 (M); the page was not read through"
+    },
+    {
+     "page": 386,
+     "cols": [
+      "765",
+      "766"
+     ],
+     "from": "765",
+     "to": "766",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0386.01 (M); the page was not read through"
+    },
+    {
+     "page": 388,
+     "cols": [
+      "769",
+      "770"
+     ],
+     "from": "769",
+     "to": "770",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0388.48 (M); the page was not read through"
+    },
+    {
+     "page": 390,
+     "cols": [
+      "773",
+      "774"
+     ],
+     "from": "773",
+     "to": "774",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0390.11 (M); the page was not read through"
+    },
+    {
+     "page": 391,
+     "cols": [
+      "775",
+      "776"
+     ],
+     "from": "775",
+     "to": "776",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0391.01 (M); the page was not read through"
+    },
+    {
+     "page": 392,
+     "cols": [
+      "777",
+      "778"
+     ],
+     "from": "777",
+     "to": "778",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0392.28, p0392.35 (M); the page was not read through"
+    },
+    {
+     "page": 396,
+     "cols": [
+      "785",
+      "786"
+     ],
+     "from": "785",
+     "to": "786",
+     "depth": "read",
+     "date": "2026-12-06",
+     "corners_checked": false,
+     "found": "image check; print-error row(s) p0396.06, p0396.23 (M); the page was not read through"
+    }
+   ]
   }
  }
 }

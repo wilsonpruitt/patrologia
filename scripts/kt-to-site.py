@@ -90,6 +90,12 @@ CONF = {
     'maximus-capita-theologica': dict(editor='', key='maximus-confessor-capita-theologica', vol=90, cmap='data/pg-column-maps/pg090.json',
                                       xml='raw/pg090/090_djvu.xml', prefix='ct', lineinitial=True, stripcalls=True, wrapnotes=True, showen=True, anglenotes=True, blotted=True,
                                       clippedcols=['1137'], derive_clipped=True, clippedpage=[], clipped={}, clip_pages=(582,), witness_to=600, blot_edges=True, witness_stop='the transcription stops before the last two pages'),
+    # Maximus, Quaestiones ad Thalassium (2026-12-06): Kraken base, PG 90 pp. 125-396 (cmap pg090, col = 2*page-7), all Greek; 68 chunks tq-001..068; tables by scripts/tq-tables.py.
+    # Guarded keys: `blot_prefix` (blotted columns = '?' verdicts whose comment STARTS 'blotted'), `colbase` (col = 2*page-colbase), `extra_clip_pages` (pages read on a second copy, not '?' verdicts), `clip_text`, `splice` (SPLICE.tsv line).
+    'maximus-ad-thalassium': dict(editor='', key='maximus-confessor-quaestiones-ad-thalassium', vol=90, cmap='data/pg-column-maps/pg090.json',
+                                  xml='raw/pg090/090_djvu.xml', prefix='tq', lineinitial=True, stripcalls=True, wrapnotes=True, showen=True, anglenotes=True, blotted=True,
+                                  clippedcols=['296', '464', '504'], derive_clipped=True, clippedpage=[], clipped={}, blot_prefix=True, colbase=7, extra_clip_pages=(151, 235, 255), clip_pages=(151, 235, 255),
+                                  clip_text='In our scan the right edge of this column is clipped; the line ends were read on a second copy of the plate (Google Books) and are not checked against our own scan.', splice=True, blot_src='the sense and the facing Latin'),
     # Maximus, Computus ecclesiasticus (setup 2026-12-06): Kraken base, PG 19 ALT scan raw/pg-alt/019--patrologia-volumes.pdf pp. 616-647 (cmap pg019, col = 2*page-15; p0616 starts at
     # line 14, p0647 ends at line 35), all Greek; eight chunks cp-001..008; figures f01-f05 in data/plate-figures/maximus-computus.tsv (PG-FIGURES.md). Tables script owed (cp-tables.py):
     # drop list in translate/maximus-computus/RUN.md §9.
@@ -103,14 +109,15 @@ if C.get('derive_clipped'):      # Maximus Capita de caritate: the clipped / blo
     _icd = os.path.join(ROOT, 'translate', work, 'IMAGE-CHECK.tsv'); _rows = {}; _edges = {}
     for _r in csv.DictReader(open(_icd), delimiter='\t'):
         _c = _r['comment'].lower()
-        if _r['verdict'] == '?' and ('blotted scan' in _c or 'clipped scan' in _c): _rows.setdefault(int(_r['tag'][1:5]), []).append((int(re.match(r'\d+', _r['tag'][6:]).group(0)), 'clipped scan' in _c))
+        if _r['verdict'] == '?' and ('blotted scan' in _c or 'clipped scan' in _c or (C.get('blot_prefix') and _c.startswith('blotted'))): _rows.setdefault(int(_r['tag'][1:5]), []).append((int(re.match(r'\d+', _r['tag'][6:]).group(0)), 'clipped scan' in _c))
         if C.get('blot_edges') and _r['verdict'] == '?' and 'blotted scan' in _c: _edges.setdefault(int(_r['tag'][1:5]), set()).update(e for e in ('left', 'right') if e + ' edge' in _c)
+    for _p in C.get('extra_clip_pages', ()): _rows.setdefault(_p, [(0, True)])
     C['clippedpage'] = [f'p{_p:04d}' for _p in sorted(_rows)]; C['clipped'] = {}
     for _p in sorted(_rows):
-        _col = str(2 * _p - 27 + (1 if _p % 2 else 0)); _ls = sorted({l for l, _ in _rows[_p]}); _rng = f'line {_ls[0]}' if len(_ls) == 1 else f'lines {_ls[0]}\u2013{_ls[-1]}'
-        _src = 'the sense, the myriobiblos transcription and the facing Latin' if _p < C.get('witness_to', 550) else 'the sense and the facing Latin (the transcription stops before this page)'
+        _col = str(2 * _p - C.get('colbase', 27) + (1 if _p % 2 else 0)); _ls = sorted({l for l, _ in _rows[_p]}); _rng = f'line {_ls[0]}' if len(_ls) == 1 else f'lines {_ls[0]}\u2013{_ls[-1]}'
+        _src = C.get('blot_src') or 'the sense, the myriobiblos transcription and the facing Latin' if _p < C.get('witness_to', 550) else 'the sense and the facing Latin (the transcription stops before this page)'
         if _p in C.get('clip_pages', (502, 514, 516, 530)):
-            C['clipped'][_col] = 'In our scan the left margin of this column is cut off; the line openings are supplied from the myriobiblos transcription and the facing Latin, and are not checked against the plate.'
+            C['clipped'][_col] = C.get('clip_text') or 'In our scan the left margin of this column is cut off; the line openings are supplied from the myriobiblos transcription and the facing Latin, and are not checked against the plate.'
         elif _p == 553:
             C['clipped'][_col] = f'In our scan ink damage covers most of this column; the hidden letters are supplied from {_src}, and are not checked against the plate.'
         else:
@@ -497,6 +504,9 @@ if __name__ == '__main__':
                     + (f" — **working translation** (a first reading by the apparatus reader, not yet reviewed): {n['en']}" if C.get('showen') and n.get('en') else '') + '\n')
         for col_, txt_ in (C.get('clipped') or {}).items():          # a column our scan does not show whole: marked here, not counted among the plate reads
             o.write(f'\n## Column {col_}: {"ink-damaged" if C.get("blotted") and col_ not in C.get("clippedcols", []) else "clipped"} in our scan\n\n**{col_}** \u00b7 {txt_}\n')
+        if C.get('splice') and os.path.exists(f'{T}/SPLICE.tsv'):
+            _sr = list(csv.DictReader(open(f'{T}/SPLICE.tsv'), delimiter='\t')); _mp = [r['page'] for r in _sr if r['source'].startswith('merton')]
+            if _sr: o.write(f'\n## Spliced pages\n\nThe plate image of {len(_sr)} pages (pp. {", ".join(r["page"] for r in _sr)}) is spliced in from outside its place in our first scan: {len(_mp)} of them (pp. {", ".join(_mp)}) from a second copy of the volume (the Merton copy), the rest our own leaves moved from another position in the scan. Each was matched to its columns by the corner numbers. Pencil marks on the second copy are not Migne\'s.\n')
         pef = f'{T}/verify/PRINT-ERRORS.tsv'; icf = f'{T}/IMAGE-CHECK.tsv'
         if C.get('stripcalls') and os.path.exists(pef) and os.path.exists(icf):      # Maximus: the plate check's M rows are the [sic:] layer, listed here, NOT applied to the Greek
             ic = list(csv.DictReader(open(icf), delimiter='\t')); cnt = {v: sum(1 for r in ic if r['verdict'] == v) for v in 'RMP?'}
@@ -507,7 +517,8 @@ if __name__ == '__main__':
                     f'{cnt["P"]} are readings where the plate prints the form the translator doubted (Migne\'s text, kept); {cnt["?"]} were not settled at the plate'
                     + ((lambda cl_: f' (of them {sum(1 for r in ic if r["verdict"] == "?" and "blot" in r["comment"].lower() and r["tag"].startswith(tuple(C["clippedpage"])))} stand on the ink-blotted columns {", ".join(cl_[:-1])} and {cl_[-1]}: the hidden letters are supplied from the sense, the Septuagint and the facing Latin, not checked against the plate, and not counted as plate reads)')(list(C["clipped"])) if C.get('blotted') and C.get('clippedpage') and not C.get('clippedcols') else '')
                     + (f' (of them {sum(1 for r in ic if r["verdict"] == "?" and r["tag"].startswith(tuple(C["clippedpage"]) if isinstance(C["clippedpage"], list) else C["clippedpage"]))} stand on the clipped {"columns " + " and ".join(C["clipped"]) if isinstance(C["clippedpage"], list) else "column " + next(iter(C["clipped"]))}: not plate-checkable, supplied from another transcription, and not counted as plate reads)' if C.get('clipped') and C.get('clippedpage') and not C.get('blotted') else '')
-                    + ((lambda bl_, cl_: f' (of them {sum(1 for r in ic if r["verdict"] == "?" and "blotted scan" in r["comment"].lower() and int(r["tag"][1:5]) not in C.get('clip_pages', (502, 514, 516, 530)))} stand on the {len(bl_)} ink-blotted columns {", ".join(bl_[:-1])} and {bl_[-1]}, and {sum(1 for r in ic if r["verdict"] == "?" and "clipped scan" in r["comment"].lower())} on the clipped {("columns " + ", ".join(cl_[:-1]) + " and " + cl_[-1]) if len(cl_) > 1 else ("column " + cl_[0])}: the hidden letters are supplied from the sense, the transcription and the facing Latin ({C.get("witness_stop", "the transcription stops before the last four pages")}), not checked against the plate, and not counted as plate reads)')([c_ for c_ in C["clipped"] if c_ not in C["clippedcols"]], list(C["clippedcols"])) if C.get('clippedcols') else '') + '. '
+                    + ((lambda bl_, cl_: f' (of them {sum(1 for r in ic if r["verdict"] == "?" and r["comment"].lower().startswith("blotted"))} stand on the {len(bl_)} ink-blotted columns {", ".join(bl_[:-1])} and {bl_[-1]}: the hidden letters are supplied from the sense and the facing Latin, not checked against the plate, and not counted as plate reads; the line ends of the clipped columns {", ".join(cl_[:-1])} and {cl_[-1]} were read on a second copy)')([c_ for c_ in C["clipped"] if c_ not in C["clippedcols"]], list(C["clippedcols"])) if C.get('blot_prefix') else '')
+                    + ((lambda bl_, cl_: f' (of them {sum(1 for r in ic if r["verdict"] == "?" and "blotted scan" in r["comment"].lower() and int(r["tag"][1:5]) not in C.get('clip_pages', (502, 514, 516, 530)))} stand on the {len(bl_)} ink-blotted columns {", ".join(bl_[:-1])} and {bl_[-1]}, and {sum(1 for r in ic if r["verdict"] == "?" and "clipped scan" in r["comment"].lower())} on the clipped {("columns " + ", ".join(cl_[:-1]) + " and " + cl_[-1]) if len(cl_) > 1 else ("column " + cl_[0])}: the hidden letters are supplied from the sense, the transcription and the facing Latin ({C.get("witness_stop", "the transcription stops before the last four pages")}), not checked against the plate, and not counted as plate reads)')([c_ for c_ in C["clipped"] if c_ not in C["clippedcols"]], list(C["clippedcols"])) if C.get('clippedcols') and not C.get('blot_prefix') else '') + '. '
                     'No misprint is marked `[sic:]` in the English: that mark claims a defect in Migne\'s page and waits on a full-page reading of each column. '
                     f'The {cnt["M"]} print-error rows:\n\n')
             o.write('| page.line | printed | read as | note |\n|---|---|---|---|\n')

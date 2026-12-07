@@ -1,0 +1,971 @@
+{
+  "workKey": "maximus-confessor-quaestiones-ad-thalassium",
+  "series": "pg",
+  "volume": 90,
+  "title": "Quaestiones ad Thalassium",
+  "titleEn": "Questions to Thalassius",
+  "authors": [
+    "Maximus the Confessor"
+  ],
+  "citRange": "PG 90, 243–786",
+  "chunkCount": 68,
+  "greekSource": "ours-kraken",
+  "builtBy": "scripts/kt-to-site.py (kt method: translated before site chunking; cuts are the translators')",
+  "chunks": [
+    {
+      "chunk": 1,
+      "file": "0001.md",
+      "source": "tq-001",
+      "colFirst": "0244",
+      "colLast": "0249",
+      "words": 1276,
+      "pdfPages": [
+        125,
+        126,
+        127,
+        128
+      ]
+    },
+    {
+      "chunk": 2,
+      "file": "0002.md",
+      "source": "tq-002",
+      "colFirst": "0252",
+      "colLast": "0257",
+      "words": 1533,
+      "pdfPages": [
+        129,
+        130,
+        131,
+        132
+      ]
+    },
+    {
+      "chunk": 3,
+      "file": "0003.md",
+      "source": "tq-003",
+      "colFirst": "0260",
+      "colLast": "0265",
+      "words": 1499,
+      "pdfPages": [
+        133,
+        134,
+        135,
+        136
+      ]
+    },
+    {
+      "chunk": 4,
+      "file": "0004.md",
+      "source": "tq-004",
+      "colFirst": "0268",
+      "colLast": "0273",
+      "words": 1484,
+      "pdfPages": [
+        137,
+        138,
+        139,
+        140
+      ]
+    },
+    {
+      "chunk": 5,
+      "file": "0005.md",
+      "source": "tq-005",
+      "colFirst": "0276",
+      "colLast": "0281",
+      "words": 1529,
+      "pdfPages": [
+        141,
+        142,
+        143,
+        144
+      ]
+    },
+    {
+      "chunk": 6,
+      "file": "0006.md",
+      "source": "tq-006",
+      "colFirst": "0284",
+      "colLast": "0289",
+      "words": 1501,
+      "pdfPages": [
+        145,
+        146,
+        147,
+        148
+      ]
+    },
+    {
+      "chunk": 7,
+      "file": "0007.md",
+      "source": "tq-007",
+      "colFirst": "0292",
+      "colLast": "0297",
+      "words": 1506,
+      "pdfPages": [
+        149,
+        150,
+        151,
+        152
+      ]
+    },
+    {
+      "chunk": 8,
+      "file": "0008.md",
+      "source": "tq-008",
+      "colFirst": "0300",
+      "colLast": "0305",
+      "words": 1619,
+      "pdfPages": [
+        153,
+        154,
+        155,
+        156
+      ]
+    },
+    {
+      "chunk": 9,
+      "file": "0009.md",
+      "source": "tq-009",
+      "colFirst": "0308",
+      "colLast": "0313",
+      "words": 1407,
+      "pdfPages": [
+        157,
+        158,
+        159,
+        160
+      ]
+    },
+    {
+      "chunk": 10,
+      "file": "0010.md",
+      "source": "tq-010",
+      "colFirst": "0316",
+      "colLast": "0321",
+      "words": 1554,
+      "pdfPages": [
+        161,
+        162,
+        163,
+        164
+      ]
+    },
+    {
+      "chunk": 11,
+      "file": "0011.md",
+      "source": "tq-011",
+      "colFirst": "0324",
+      "colLast": "0329",
+      "words": 1523,
+      "pdfPages": [
+        165,
+        166,
+        167,
+        168
+      ]
+    },
+    {
+      "chunk": 12,
+      "file": "0012.md",
+      "source": "tq-012",
+      "colFirst": "0332",
+      "colLast": "0337",
+      "words": 1492,
+      "pdfPages": [
+        169,
+        170,
+        171,
+        172
+      ]
+    },
+    {
+      "chunk": 13,
+      "file": "0013.md",
+      "source": "tq-013",
+      "colFirst": "0340",
+      "colLast": "0345",
+      "words": 1508,
+      "pdfPages": [
+        173,
+        174,
+        175,
+        176
+      ]
+    },
+    {
+      "chunk": 14,
+      "file": "0014.md",
+      "source": "tq-014",
+      "colFirst": "0348",
+      "colLast": "0353",
+      "words": 1631,
+      "pdfPages": [
+        177,
+        178,
+        179,
+        180
+      ]
+    },
+    {
+      "chunk": 15,
+      "file": "0015.md",
+      "source": "tq-015",
+      "colFirst": "0356",
+      "colLast": "0361",
+      "words": 1484,
+      "pdfPages": [
+        181,
+        182,
+        183,
+        184
+      ]
+    },
+    {
+      "chunk": 16,
+      "file": "0016.md",
+      "source": "tq-016",
+      "colFirst": "0364",
+      "colLast": "0369",
+      "words": 1487,
+      "pdfPages": [
+        185,
+        186,
+        187,
+        188
+      ]
+    },
+    {
+      "chunk": 17,
+      "file": "0017.md",
+      "source": "tq-017",
+      "colFirst": "0372",
+      "colLast": "0377",
+      "words": 1547,
+      "pdfPages": [
+        189,
+        190,
+        191,
+        192
+      ]
+    },
+    {
+      "chunk": 18,
+      "file": "0018.md",
+      "source": "tq-018",
+      "colFirst": "0380",
+      "colLast": "0385",
+      "words": 1329,
+      "pdfPages": [
+        193,
+        194,
+        195,
+        196
+      ]
+    },
+    {
+      "chunk": 19,
+      "file": "0019.md",
+      "source": "tq-019",
+      "colFirst": "0388",
+      "colLast": "0393",
+      "words": 1600,
+      "pdfPages": [
+        197,
+        198,
+        199,
+        200
+      ]
+    },
+    {
+      "chunk": 20,
+      "file": "0020.md",
+      "source": "tq-020",
+      "colFirst": "0396",
+      "colLast": "0401",
+      "words": 1573,
+      "pdfPages": [
+        201,
+        202,
+        203,
+        204
+      ]
+    },
+    {
+      "chunk": 21,
+      "file": "0021.md",
+      "source": "tq-021",
+      "colFirst": "0404",
+      "colLast": "0409",
+      "words": 1498,
+      "pdfPages": [
+        205,
+        206,
+        207,
+        208
+      ]
+    },
+    {
+      "chunk": 22,
+      "file": "0022.md",
+      "source": "tq-022",
+      "colFirst": "0412",
+      "colLast": "0417",
+      "words": 1500,
+      "pdfPages": [
+        209,
+        210,
+        211,
+        212
+      ]
+    },
+    {
+      "chunk": 23,
+      "file": "0023.md",
+      "source": "tq-023",
+      "colFirst": "0420",
+      "colLast": "0425",
+      "words": 1582,
+      "pdfPages": [
+        213,
+        214,
+        215,
+        216
+      ]
+    },
+    {
+      "chunk": 24,
+      "file": "0024.md",
+      "source": "tq-024",
+      "colFirst": "0428",
+      "colLast": "0432",
+      "words": 1162,
+      "pdfPages": [
+        217,
+        218,
+        219
+      ]
+    },
+    {
+      "chunk": 25,
+      "file": "0025.md",
+      "source": "tq-025",
+      "colFirst": "0433",
+      "colLast": "0440",
+      "words": 1493,
+      "pdfPages": [
+        220,
+        221,
+        222,
+        223
+      ]
+    },
+    {
+      "chunk": 26,
+      "file": "0026.md",
+      "source": "tq-026",
+      "colFirst": "0441",
+      "colLast": "0448",
+      "words": 1438,
+      "pdfPages": [
+        224,
+        225,
+        226,
+        227
+      ]
+    },
+    {
+      "chunk": 27,
+      "file": "0027.md",
+      "source": "tq-027",
+      "colFirst": "0449",
+      "colLast": "0456",
+      "words": 1624,
+      "pdfPages": [
+        228,
+        229,
+        230,
+        231
+      ]
+    },
+    {
+      "chunk": 28,
+      "file": "0028.md",
+      "source": "tq-028",
+      "colFirst": "0457",
+      "colLast": "0464",
+      "words": 1634,
+      "pdfPages": [
+        232,
+        233,
+        234,
+        235
+      ]
+    },
+    {
+      "chunk": 29,
+      "file": "0029.md",
+      "source": "tq-029",
+      "colFirst": "0465",
+      "colLast": "0472",
+      "words": 1462,
+      "pdfPages": [
+        236,
+        237,
+        238,
+        239
+      ]
+    },
+    {
+      "chunk": 30,
+      "file": "0030.md",
+      "source": "tq-030",
+      "colFirst": "0473",
+      "colLast": "0480",
+      "words": 1323,
+      "pdfPages": [
+        240,
+        241,
+        242,
+        243
+      ]
+    },
+    {
+      "chunk": 31,
+      "file": "0031.md",
+      "source": "tq-031",
+      "colFirst": "0481",
+      "colLast": "0488",
+      "words": 1536,
+      "pdfPages": [
+        244,
+        245,
+        246,
+        247
+      ]
+    },
+    {
+      "chunk": 32,
+      "file": "0032.md",
+      "source": "tq-032",
+      "colFirst": "0489",
+      "colLast": "0496",
+      "words": 1447,
+      "pdfPages": [
+        248,
+        249,
+        250,
+        251
+      ]
+    },
+    {
+      "chunk": 33,
+      "file": "0033.md",
+      "source": "tq-033",
+      "colFirst": "0497",
+      "colLast": "0504",
+      "words": 1524,
+      "pdfPages": [
+        252,
+        253,
+        254,
+        255
+      ]
+    },
+    {
+      "chunk": 34,
+      "file": "0034.md",
+      "source": "tq-034",
+      "colFirst": "0505",
+      "colLast": "0512",
+      "words": 1489,
+      "pdfPages": [
+        256,
+        257,
+        258,
+        259
+      ]
+    },
+    {
+      "chunk": 35,
+      "file": "0035.md",
+      "source": "tq-035",
+      "colFirst": "0513",
+      "colLast": "0520",
+      "words": 1557,
+      "pdfPages": [
+        260,
+        261,
+        262,
+        263
+      ]
+    },
+    {
+      "chunk": 36,
+      "file": "0036.md",
+      "source": "tq-036",
+      "colFirst": "0521",
+      "colLast": "0528",
+      "words": 1477,
+      "pdfPages": [
+        264,
+        265,
+        266,
+        267
+      ]
+    },
+    {
+      "chunk": 37,
+      "file": "0037.md",
+      "source": "tq-037",
+      "colFirst": "0529",
+      "colLast": "0536",
+      "words": 1582,
+      "pdfPages": [
+        268,
+        269,
+        270,
+        271
+      ]
+    },
+    {
+      "chunk": 38,
+      "file": "0038.md",
+      "source": "tq-038",
+      "colFirst": "0537",
+      "colLast": "0544",
+      "words": 1504,
+      "pdfPages": [
+        272,
+        273,
+        274,
+        275
+      ]
+    },
+    {
+      "chunk": 39,
+      "file": "0039.md",
+      "source": "tq-039",
+      "colFirst": "0545",
+      "colLast": "0552",
+      "words": 1508,
+      "pdfPages": [
+        276,
+        277,
+        278,
+        279
+      ]
+    },
+    {
+      "chunk": 40,
+      "file": "0040.md",
+      "source": "tq-040",
+      "colFirst": "0553",
+      "colLast": "0560",
+      "words": 1482,
+      "pdfPages": [
+        280,
+        281,
+        282,
+        283
+      ]
+    },
+    {
+      "chunk": 41,
+      "file": "0041.md",
+      "source": "tq-041",
+      "colFirst": "0561",
+      "colLast": "0568",
+      "words": 1546,
+      "pdfPages": [
+        284,
+        285,
+        286,
+        287
+      ]
+    },
+    {
+      "chunk": 42,
+      "file": "0042.md",
+      "source": "tq-042",
+      "colFirst": "0569",
+      "colLast": "0576",
+      "words": 1389,
+      "pdfPages": [
+        288,
+        289,
+        290,
+        291
+      ]
+    },
+    {
+      "chunk": 43,
+      "file": "0043.md",
+      "source": "tq-043",
+      "colFirst": "0577",
+      "colLast": "0584",
+      "words": 1311,
+      "pdfPages": [
+        292,
+        293,
+        294,
+        295
+      ]
+    },
+    {
+      "chunk": 44,
+      "file": "0044.md",
+      "source": "tq-044",
+      "colFirst": "0585",
+      "colLast": "0592",
+      "words": 1494,
+      "pdfPages": [
+        296,
+        297,
+        298,
+        299
+      ]
+    },
+    {
+      "chunk": 45,
+      "file": "0045.md",
+      "source": "tq-045",
+      "colFirst": "0593",
+      "colLast": "0600",
+      "words": 1560,
+      "pdfPages": [
+        300,
+        301,
+        302,
+        303
+      ]
+    },
+    {
+      "chunk": 46,
+      "file": "0046.md",
+      "source": "tq-046",
+      "colFirst": "0601",
+      "colLast": "0608",
+      "words": 1612,
+      "pdfPages": [
+        304,
+        305,
+        306,
+        307
+      ]
+    },
+    {
+      "chunk": 47,
+      "file": "0047.md",
+      "source": "tq-047",
+      "colFirst": "0609",
+      "colLast": "0616",
+      "words": 1620,
+      "pdfPages": [
+        308,
+        309,
+        310,
+        311
+      ]
+    },
+    {
+      "chunk": 48,
+      "file": "0048.md",
+      "source": "tq-048",
+      "colFirst": "0617",
+      "colLast": "0625",
+      "words": 1946,
+      "pdfPages": [
+        312,
+        313,
+        314,
+        315,
+        316
+      ]
+    },
+    {
+      "chunk": 49,
+      "file": "0049.md",
+      "source": "tq-049",
+      "colFirst": "0628",
+      "colLast": "0633",
+      "words": 1636,
+      "pdfPages": [
+        317,
+        318,
+        319,
+        320
+      ]
+    },
+    {
+      "chunk": 50,
+      "file": "0050.md",
+      "source": "tq-050",
+      "colFirst": "0636",
+      "colLast": "0641",
+      "words": 1562,
+      "pdfPages": [
+        321,
+        322,
+        323,
+        324
+      ]
+    },
+    {
+      "chunk": 51,
+      "file": "0051.md",
+      "source": "tq-051",
+      "colFirst": "0644",
+      "colLast": "0649",
+      "words": 1594,
+      "pdfPages": [
+        325,
+        326,
+        327,
+        328
+      ]
+    },
+    {
+      "chunk": 52,
+      "file": "0052.md",
+      "source": "tq-052",
+      "colFirst": "0652",
+      "colLast": "0657",
+      "words": 1614,
+      "pdfPages": [
+        329,
+        330,
+        331,
+        332
+      ]
+    },
+    {
+      "chunk": 53,
+      "file": "0053.md",
+      "source": "tq-053",
+      "colFirst": "0660",
+      "colLast": "0665",
+      "words": 1382,
+      "pdfPages": [
+        333,
+        334,
+        335,
+        336
+      ]
+    },
+    {
+      "chunk": 54,
+      "file": "0054.md",
+      "source": "tq-054",
+      "colFirst": "0668",
+      "colLast": "0673",
+      "words": 1548,
+      "pdfPages": [
+        337,
+        338,
+        339,
+        340
+      ]
+    },
+    {
+      "chunk": 55,
+      "file": "0055.md",
+      "source": "tq-055",
+      "colFirst": "0676",
+      "colLast": "0681",
+      "words": 1596,
+      "pdfPages": [
+        341,
+        342,
+        343,
+        344
+      ]
+    },
+    {
+      "chunk": 56,
+      "file": "0056.md",
+      "source": "tq-056",
+      "colFirst": "0684",
+      "colLast": "0689",
+      "words": 1275,
+      "pdfPages": [
+        345,
+        346,
+        347,
+        348
+      ]
+    },
+    {
+      "chunk": 57,
+      "file": "0057.md",
+      "source": "tq-057",
+      "colFirst": "0692",
+      "colLast": "0697",
+      "words": 1541,
+      "pdfPages": [
+        349,
+        350,
+        351,
+        352
+      ]
+    },
+    {
+      "chunk": 58,
+      "file": "0058.md",
+      "source": "tq-058",
+      "colFirst": "0700",
+      "colLast": "0705",
+      "words": 1626,
+      "pdfPages": [
+        353,
+        354,
+        355,
+        356
+      ]
+    },
+    {
+      "chunk": 59,
+      "file": "0059.md",
+      "source": "tq-059",
+      "colFirst": "0708",
+      "colLast": "0713",
+      "words": 1615,
+      "pdfPages": [
+        357,
+        358,
+        359,
+        360
+      ]
+    },
+    {
+      "chunk": 60,
+      "file": "0060.md",
+      "source": "tq-060",
+      "colFirst": "0716",
+      "colLast": "0721",
+      "words": 1334,
+      "pdfPages": [
+        361,
+        362,
+        363,
+        364
+      ]
+    },
+    {
+      "chunk": 61,
+      "file": "0061.md",
+      "source": "tq-061",
+      "colFirst": "0724",
+      "colLast": "0729",
+      "words": 1505,
+      "pdfPages": [
+        365,
+        366,
+        367,
+        368
+      ]
+    },
+    {
+      "chunk": 62,
+      "file": "0062.md",
+      "source": "tq-062",
+      "colFirst": "0732",
+      "colLast": "0737",
+      "words": 1411,
+      "pdfPages": [
+        369,
+        370,
+        371,
+        372
+      ]
+    },
+    {
+      "chunk": 63,
+      "file": "0063.md",
+      "source": "tq-063",
+      "colFirst": "0740",
+      "colLast": "0745",
+      "words": 1530,
+      "pdfPages": [
+        373,
+        374,
+        375,
+        376
+      ]
+    },
+    {
+      "chunk": 64,
+      "file": "0064.md",
+      "source": "tq-064",
+      "colFirst": "0748",
+      "colLast": "0753",
+      "words": 1456,
+      "pdfPages": [
+        377,
+        378,
+        379,
+        380
+      ]
+    },
+    {
+      "chunk": 65,
+      "file": "0065.md",
+      "source": "tq-065",
+      "colFirst": "0756",
+      "colLast": "0761",
+      "words": 1621,
+      "pdfPages": [
+        381,
+        382,
+        383,
+        384
+      ]
+    },
+    {
+      "chunk": 66,
+      "file": "0066.md",
+      "source": "tq-066",
+      "colFirst": "0764",
+      "colLast": "0769",
+      "words": 1424,
+      "pdfPages": [
+        385,
+        386,
+        387,
+        388
+      ]
+    },
+    {
+      "chunk": 67,
+      "file": "0067.md",
+      "source": "tq-067",
+      "colFirst": "0772",
+      "colLast": "0777",
+      "words": 1430,
+      "pdfPages": [
+        389,
+        390,
+        391,
+        392
+      ]
+    },
+    {
+      "chunk": 68,
+      "file": "0068.md",
+      "source": "tq-068",
+      "colFirst": "0780",
+      "colLast": "0785",
+      "words": 1257,
+      "pdfPages": [
+        393,
+        394,
+        395,
+        396
+      ]
+    }
+  ],
+  "colFirst": "0244",
+  "colLast": "0785",
+  "words": 102339
+}
