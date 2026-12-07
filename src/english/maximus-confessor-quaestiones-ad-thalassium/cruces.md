@@ -95,6 +95,7 @@ Translators' notes (kt method, 2026-10-27), moved out of the running English. Ea
 - **0288** · …he knows in part and prophesies in part; — S. cf. 1 Cor 13:9.
 - **0288** · …to know, as he also has been known; — See note 16.
 - **0288** · …what we shall be*, said by the Theologian. — T. John the evangelist, whose saying (1 John 3:2) opened the Question.
+- **0288** · …of virtue it is wont to name «progressing»; — T. Migne prints προσκόπτοντας («stumbling»), a misprint for προκόπτοντας («progressing»), as ὁ προκόπτων below shows; the English follows the sense.
 - **0288** · …beauty bearing its imitation wholly and without lack, — T. «φαντασία» (here «material image») and «εἰκών» («an image of the divine beauty») are both «image» under the glossary; the Greek words differ.
 - **0289** · …according to the dwelling marked out for him, — S. cf. John 14:2.
 - **0289** · …the quality or quantity of the spiritual stature. — S. cf. Eph 4:13.
@@ -218,7 +219,7 @@ Translators' notes (kt method, 2026-10-27), moved out of the running English. Ea
 - **0332** · …or, to speak more properly, known without intellection; — T. ἀνοήτως «without intellection»: scholion 9 bids the reader take it «by excess».
 - **0332** · …is the understanding cleansed of every sensible image, — T. φαντασία «image».
 - **0332** · …is, of the Word mystically denied by excess, — T. Migne prints [Fr. νοουμένου] after ἀποπεφασμένου: a variant, «understood». The English follows the main reading.
-- **0333** · …understanding or reasoning or doing nothing with partiality, — T. πρόσκλισις «partiality» (cf. 1 Tim 5:21).
+- **0333** · …understanding or reasoning or doing nothing with partiality — T. πρόσκλισις «partiality» (cf. 1 Tim 5:21).
 - **0333** · …truly, indicating in some measure the divine affirmation — T. θέσις «affirmation», the pair of στέρησις «privation»; Latin *affirmationem*.
 - **0336** · …of Christ as Mind, by nature the beginning — T. ἀρχή «beginning», as at col. 320 («beginning and middle and end»).
 - **0336** · …the hidden treasures of wisdom and of knowledge*. — S. Heb 11:1; Col 2:3. T. ὑπόστασις is non-technical here (Heb 11:1), rendered «subsistence»; see note 2, tq-002. Maximus reads μελλόντων «things to come» where Hebrews has ἐλπιζομένων «things hoped for».
@@ -1845,6 +1846,7 @@ Greek source: our own reading of Migne's plates (a vision read, checked line by 
 | p0149.13 | καθ | καθ᾿ | no apostrophe both copies plate=καθ |
 | p0149.22 | ἀπείρου, δυνάμεως | ἀπείρου δυνάμεως | comma printed both copies plate=ἀπείρου, δυνάμεως |
 | p0147.08 | ἐφανερωθη | ἐφανερώθη | no accent both copies plate=ἐφανερωθη |
+| p0147.24 | προσκόπτοντας | προκόπτοντας | Migne misprint (προσ-/κόπτοντας across the line end); English «progressing», T note 24 |
 | p0150.48 | δυναμς | δύναμις | unaccented both copies plate=δυναμις |
 | p0154.37 | Οἷοίν τε | Οἷόν τι | GB plate=Οἷόν τε |
 | p0159.02 | σχηματιξόμενοι | σχηματιζόμενοι | ours and GB plate=σχηματιξόμενοι |

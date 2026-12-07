@@ -357,6 +357,19 @@ p-0395	12	vʹ	νʹ	HAND (scholion reader/plate): p0395.12 crop read
 p-0395	26	νϛʹʹ	νϛʹ	HAND (scholion reader/plate): p0395.26 crop read
 p-0395	45	Θʹ.Τ	νθʹ. Τ	HAND (scholion reader/plate): p0395.45 crop read
 p-0396	19	ξΘʹ	ξθʹ	HAND (scholion reader/plate): p0396.19 crop read
+p-0370	54	vʹ.	ν.	HAND (coordinator): image-check M plate=ν. (no keraia, both copies); the OCR had a Latin v
+p-0149	43	σαφῶς Fr.	σαφῶς [Fr.	HAND (coordinator): image-check R plate=[Fr. σοφῆς] (blind read B1 F1)
+p-0149	44	σοφῆς προνοίας	σοφῆς] προνοίας	HAND (coordinator): image-check R plate=[Fr. σοφῆς] (blind read B1 F1)
+p-0153	49	[νενόηται]	[al. νενόηται]	HAND (coordinator): image-check plate=[al. νενόηται] (blind read B1)
+p-0170	54	Εr. τὴν γνῶσιν· τὴν ἕξιν· τὴν ὥσπερ οὐσίαν τῆς		HAND (coordinator/plate): a FOOT NOTE («* Fr. τὴν γνῶσιν … Nempe scientiam …», apparatus result-5) leaked into the text; dropped
+p-0170	55	ἀφετῆς. ie		HAND (coordinator/plate): foot-note leak, dropped
+p-0160	19	εἰς τὴν Εr. καὶ τὴν	εἰς τὴν [Fr. καὶ τὴν]	HAND (coordinator): image-check R GB plate=[Fr. καὶ τὴν] (blind read B2)
+p-0152	23	προαίρεσιν Fr.	προαίρεσιν [Fr.	HAND (coordinator): image-check R plate=[Fr. καὶ τὴν προαίρ.]
+p-0197	50	Εr.	Fr.	HAND (coordinator): Greek capital Ε + Latin r for the siglum Fr. (OCR)
+p-0194	40	Εr.	Fr.	HAND (coordinator): Greek capital Ε + Latin r for the siglum Fr. (OCR)
+p-0368	30	Εr.	Fr.	HAND (coordinator): Greek capital Ε + Latin r for the siglum Fr. (OCR)
+p-0302	5	αἰσθήσεως εἰ μὲν	αἰσθήσεως (18)· εἰκότως εἰ μὲν	HAND (coordinator/plate): call (18) and εἰκότως printed (crop read; blind reader B6)
+p-0291	9	παρὼν ἀριθμὸς	παρὼν ἀριθμὸς .....	HAND (coordinator/plate): Migne's lacuna dots printed (image check P: plate=παρὼν ἀριθμός.....)
 p-0126	28	εἶναιΟ	εἶναι	OCR-TABLE tq-001 kind=stray (translator reading, not plate-checked): band letter C read as Ο, fused
 p-0127	1	ἀφίεσθαίμε	ἀφίεσθαί με	OCR-TABLE tq-001 kind=space (translator reading, not plate-checked): words joined
 p-0127	29	( 		OCR-TABLE tq-001 kind=stray (translator reading, not plate-checked): lone mark removed: band letter C read as bracket
@@ -1008,4 +1021,13 @@ p-0310	3	ηγεῖσθαιπαθήματα	ηγεῖσθαι παθήματα	HA
 p-0310	5	προμαρτυρούμενον[Fr.	προμαρτυρούμενον [Fr.	HAND (plate seen, applied after the table rows): OCR-TABLE row quoted with different spacing / accent than the line (translator reading, not plate-checked)
 p-0314	18	ἀνακεφαλαίωσις.Τοῦτό	ἀνακεφαλαίωσις. Τοῦτό	HAND (plate seen, applied after the table rows): OCR-TABLE row quoted with different spacing / accent than the line (translator reading, not plate-checked)
 p-0299	45	ττισαιυος ἰς .» ,		HAND (plate seen, applied after the table rows): image check R: no such text on the plate (junk at the line opening)
-p-0370	54	vʹ.	ν.	HAND (coordinator): image-check M plate=ν. (no keraia, both copies); the OCR had a Latin v
+p-0267	24	ηʹ.  Τί	ηʹ. Fr. Τί	HAND (plate seen, applied after the table rows): HAND (coordinator): the siglum Fr. is printed (apparatus readers 15, 21, 23; plate); the table's stray row had deleted it
+p-0334	8	αʹ.  Βλέπε	αʹ. Fr. Βλέπε	HAND (plate seen, applied after the table rows): HAND (coordinator): the siglum Fr. is printed (apparatus readers 15, 21, 23; plate); the table's stray row had deleted it
+p-0348	6	ιδʹ.  Βλέπε	ιδʹ. Fr. Βλέπε	HAND (plate seen, applied after the table rows): HAND (coordinator): the siglum Fr. is printed (apparatus readers 15, 21, 23; plate); the table's stray row had deleted it
+p-0189	1	κησιν (κατοί-κησιν)	κησιν	HAND (plate seen, applied after the table rows): HAND (coordinator): undo translator gloss inserted into the Greek by a table row
+p-0193	1	έκεινα (ἐπ-έκεινα)	έκεινα	HAND (plate seen, applied after the table rows): HAND (coordinator): undo translator gloss inserted into the Greek by a table row
+p-0352	45	ἐν (band letter)	ἐν	HAND (plate seen, applied after the table rows): HAND (coordinator): undo translator gloss inserted into the Greek by a table row
+p-0353	1	θος (πά-θος)	θος	HAND (plate seen, applied after the table rows): HAND (coordinator): undo translator gloss inserted into the Greek by a table row
+p-0355	1	νους (διακό-νους)	νους	HAND (plate seen, applied after the table rows): HAND (coordinator): undo translator gloss inserted into the Greek by a table row
+p-0257	30	θʹ.  Ἄκουε	θʹ. Fr. Ἄκουε	HAND (plate seen, applied after the table rows): HAND (coordinator): the siglum Fr. is printed (apparatus reader 14); a table stray row had deleted it
+p-0273	23	Εἰ δὲ χρόνου	θʹ. Εἰ δὲ χρόνου	HAND (plate seen, applied after the table rows): HAND (coordinator/plate): scholion θʹ printed (crop read); a table stray row had deleted the numeral
