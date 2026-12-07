@@ -61,3 +61,51 @@ R6 is the next migne.app work.
 - ✅ **Wilson 2026-12-07: "carry on regardless of the cost. i would like to have the latin facing english on the passages with
   no greek."** → burn cap lifted for R6; Latin-only chunks build per `LATIN-ONLY-SPEC.md` (Migne's Latin = the source column,
   as Sophronius so-019–021 / Opusc. mo-015). Part 3 agent told.
+
+## Setup part 3 (Latin-only) DONE (Sonnet setup agent, 2026-12-07)
+
+**Chunks (ac-012–019, 9,616 Latin words, all marked LATIN-ONLY in CHUNKS.tsv; ac-001–011 untouched).** Scaffolds `ac-0NN.md` + `ac-0NN.lines.tsv` (tags pNNNN.L|R.LL; header `pages:` and no `range:`, so `kt-to-site.py`'s Latin branch picks them up).
+
+| chunk | piece | pages (cols) | Latin words | 9284 match* | fills |
+|---|---|---|---|---|---|
+| ac-012 | Letter to the Calaritani (+ Anastasius's covering note) | p70 below the Ep. ad Anastasium, p71 to "vestri." (133–136) | 1,053 | 83.5% | 0 |
+| ac-013 | Ep. ad Theodosium 1, with Migne fn (a) to the Disputatio (a Latin doxology, p89 foot of the Greek) | p89 lower, p90 (171–174) | 1,093 | 80.5% | 1 |
+| ac-014 | Ep. ad Theodosium 2 | p91–92 (175–178) | 1,565 | 83.5% | 1 |
+| ac-015 | Ep. ad Theodosium 3: p93 top (sect. XVI) | HIPPOLYTUS FRAGMENTS (not here, = ac-009), then p97 from "Syllogismi" (sect. XXV), p98 (179/180, 187/188, 189/190) | 1,334 | 62.4% | 2 |
+| ac-016 | Ep. ad Theodosium 4, to its Amen | p99, p100 top (191–194) | 1,188 | 82.4% | 2 |
+| ac-017 | Hypomnesticon 1 | p100 from the heading, p101 (193–196) | 1,280 | 84.7% | 2 |
+| ac-018 | Hypomnesticon 2 | p102–103 (197–200) | 1,576 | 84.8% | 1 |
+| ac-019 | Hypomnesticon end (Amen) | p104 above the Greek heading (201/202) | 527 | 87.9% | 1 |
+\*share of the scaffold's normalised words that align with 9284 (OCR and printing differences make up the rest). Briefs: bc-05 `_briefs/ac-012_014.md`, bc-06 `ac-015_017.md`, bc-07 `ac-018_019.md` (READ FIRST + CARD + new `CARD-LATIN.md` + glossary + scaffolds); BRIEFS.tsv has the rows (greek_words = 0; Latin counts in the notes column).
+
+**Method.** `scripts/kt-scaffold-latin.py` gained (guarded; Sophronius so-019/020/021 regenerated into a scratch copy and `cmp`'d byte-identical, .md and .lines.tsv) the `maximus-acta` entry and a new spec syntax for specs that contain a comma or end `:f`/`:c`: `pdf:lo:hi[:c|:f],lo:hi[:c|:f],…` = y-segments read in the order given, each as its own L-then-R block, line numbers running on per page and side. `:c` = two columns by the page's own gutter, **ignoring Kraken's boxes** (they start below the first lines of some columns: p90 L would have lost its first ~3 lines with the box method; no `:c` column lost a line); `:f` = a full-width band read as one block (headings Kraken did not class as column text, with a skew correction); y-limits chosen per page to leave out running heads (above) and foot notes (below). Foot-of-page apparatus (Combefis's notes, Scripture locators) is NOT in the scaffolds, as in Sophronius. New `scripts/acta-latin-witness.py <cid> [--write]` aligns each scaffold with TEI 9284 (difflib on normalised tokens, window found by unique 4-gram anchors, runs split where the page jumps = the Hippolytus gap), writes `verify/LATIN-WITNESS-ac-0NN.tsv` (tag, scaffold, 9284, kind: OCR / furniture / real-variant? / dropped-line / dropped-word / boundary? / witness-extra?) and, with `--write`, fills `[w9284: …]` inline. Rule for a fill: 9284 has words the scaffold lacks AND three matched words stand on each side (and, for a line, a y-gap or column break in the scaffold there).
+
+**Findings.**
+- **No whole line was dropped in any chunk** (no y-gap beyond heading bands, no witness-only run of ≥4 words between matched text). Only **10 words/phrases** were dropped and are filled: p0089.R.03 *sanctum et*, p0091.R.13 *(Habac. III,*, p0097.L.07 *duas*, p0098.R.03 *et*, p0099.L.29 *id*, p0099.R.47 *(III Reg. XVIII,*, p0100.L.05 *quod*, p0101.R.25 *et ipsis*, p0103.R.03 *eorum*, p0104.R.25 *et* (the two bracketed ones are Scripture locators Migne may print in the margin: the plate decides).
+- **ac-015's 62% is real, not a bug:** on p97 lower and p98 PL 129 reads the Latin of the *Syllogismi* differently (~100 real-variant rows; Combefis's footnote on p93 says his Latin is part patched, "puriori stylo"). Elsewhere every difference class is OCR (≈105–145 rows/chunk: z/æ, u/n, c/e, Greek letters inside Latin words, band letters, hyphen joins) or orthography. PL 129 also has extra words Migne's Latin lacks (e.g. p0071.R.32 *et nostrae ad Deum deductionis praevii*, p0090.R.31 *memoriam eorum qui se orthodoxe…*): all logged `witness-extra?`/`real-variant?`, never filled.
+- The Latin-only text is NOT one stretch on p70, p89, p93, p97, p100: boundaries use bands (p70: from y 1400; p71 to y 3740; p89 from y 3100; p93 to y 1400; p97 from y 3120; p100 split at y 3100/3300).
+
+**Could not do / defects.**
+- **Heading bands are partly garbled:** `[xliij]` is read `[iiij]` (p0070.L.09), the Hypomnesticon heading (p0100.L.01–10) is a skewed italic band whose lines Kraken cuts irregularly (`quod`/`Patribus` stranded on L.06): the coordinator's page-image read of heads (spec §1, LATIN-HEADS.tsv) must cover p0070.L.01/09–10, p0089.L.09–11, p0100.L.01–10, p0097.L.01.
+- **Not produced (the build path needs them): `raw/kraken/maximus-acta/latin-checked/<cid>.tsv`, `verify/LATIN-HEADS.tsv`, Latin-column foot notes (`APP['latin']`, place.py), the OCR tables (the translators' work).** `scripts/kt-apply-latin.py` is hard-coded to the Sophronius tags (DROPS, FOOT_DROPS, CONF) and will need an Acta variant; I did not touch it. `kt-to-site.py` has no `CONF` entry or Latin-chunk list for maximus-acta; Greek and Latin chunks interleave by column (the sort key is `(first page, line)` and Latin chunks start at line 0, so ac-012 sorts before ac-003's last page: check p70).
+- **Anchors:** `latin_source` emits a `[col]` anchor once per (page, side). On p70 (left column resumes after the heading band) and nowhere else, text of col 133 follows an anchor of col 134, so the second left run reads under `[134]` unless the build re-emits anchors when the side changes. The briefs tell translators to re-state the anchor; the builder needs the same rule.
+- **Tag overlap:** p100 is shared by ac-016 (p0100.L.01–25, R.01–24) and ac-017 (p0100.L.01–30, R.01–22): same tags in two chunks (each file is self-consistent; the image check must key on chunk+tag). p70, p71, p89, p93, p97, p104 are shared with Greek chunks, whose tags have another shape (pNNNN.LL), so no clash.
+- ac-012 (1,053) and ac-019 (527) are under the 1,200 floor: ac-012 because the letter is a closed piece, ac-019 is the Hypomnesticon's tail. Merging ac-019 into ac-018 would make 2,103; I kept them apart so each translator brief stays inside the 1,800 ceiling.
+
+**Open questions (each with a proposal).**
+1. **Migne's footnote (a) on p89** (*Gloria tibi, unigenite Deus…*, the Latin doxology Anastasius added to the Disputatio; classed Latin main text by Kraken): proposal = translate it (it is in ac-013 as p0089.L.01–08, an italic note paragraph) and attach it to the end of the Disputatio (ac-008) at assembly.
+2. **Anastasius's Syllogismi (p97 lower, section XXV on) quote Hippolytus's Latin again** in italics: proposal = translate as « » quotation inside the Syllogismi; the ac-009 translator's rendering is the match for the same words (sweep for consistency).
+3. **p70 anchors** (above): proposal = the build re-emits the anchor whenever (page, side) changes between consecutive rows; the English from bc-05 carries `[133] [134] [133] [134]`.
+4. **Hypomnesticon authorship** and the Latin translator of the Hypomnesticon are not stated in the scaffold text; the brief says "do not guess".
+5. ⚑ Later (coordinator's note stands): this English could also serve PL 129 (9284), one translation one home, link not re-host.
+- ✅ bc-02 (ac-004–006, Disputatio §1–20, cols 136–156): 1676/1224/1270 Gk → ≈2109/1496/1602; notes 28/29/10; rows 77/56/39.
+  Numerals by sequence (Αʹ lost; Η→Μ, Ι→«v.»; ΙΑ–ΙΓ misread; ΙΖ lost; ΙΗ absent from the scaffold, placed from Latin XVIII + T).
+  Brackets: p0072.19 «ὥρισεν [προώρισεν]» (printed followed, T); **p0078.09–12 a whole exchange in Migne's square brackets** (kept in
+  [ ], T: supplement or deletion? → image check + apparatus); ~12 line-end «]» = stray. ⚑ **Lost line after p0081.43 «καθὼς οἱ Πατέρες
+  εἰρήκασι» supplied from the Latin-column OCR leak → image check FIRST.** Least sure: p0072.36 verbless clause (Latin «in nobis sunt»);
+  p0076.05 (δέξασθέ με?); p0076.21 (Latin adds «mei similis»). Negatives: none on the Latin alone; p0078.56 οὐ carried across 005/006.
+  p0078.51–52 Gk ἐνέργειαν ὑποστατικήν vs Latin *voluntatem personalem* (Greek followed, T).
+  SWEEP: πρόεδρος president; μελλοπατρίκιοι patricians-designate; ἄρχοντες magistrates; ἔννοια notion (R1 ruling: ἔννοια notion /
+  νόημα concept); διάνοια sense; τὸ κύριον πνεῦμα governing spirit (Latin *Dominum*); ἐνέργεια operation; *homoousion*; Typos/typos;
+  μετάνοια prostration; ἑτεροθελής of other will. ⬜ «ΤΟΜΟΣ Βʹ» p0071.01 kept «TOME II» + T (Combefis's division? rule at sweep).
+- bc-03 (ac-007–009) LAUNCHED.
