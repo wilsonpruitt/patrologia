@@ -1,20 +1,13 @@
 ⏸ **UI change ready, deploy held** (Wilson 2026-12-06): uneven column split (PL 1:1.35, PG 1:1.2; source .93/.9rem) + Computus table overrun fix, committed locally (d0683d22, 103a17bd); ships with the next work's deploy (R3 Ad Thalassium), which still needs its own OK.
 
-## ⏸ 2026-12-07 — MAXIMUS R6 *Acta* (PG 90.109–222) BUILT LOCALLY, PREFLIGHT 12/12, PAUSED BY WILSON before ship. Score `translate/maximus-acta/RUN.md`.
-- Commit 3398b112 (local, NOT pushed). `site/pg/90/acta/`: 20 site chunks (ac-001–011 Greek; ac-012–019 + ac-015b LATIN-ONLY, Migne's Latin facing the English, per Wilson);
-  reading order interleaves them (BUILD.md item 2). Image check Greek 549 / Latin 965 rows, two passes (2nd copy = `raw/pg-alt/wilson-dl/090--content.pdf`, page = ours+2;
-  ⚠ `090--PatrologiaGraeca.pdf` is OUR OWN copy, not a witness); apparatus 57 pages; blind read 4 Opus: 1 polarity site (§XXVII «solum … non» = «all but», fixed), 10 other fixes;
-  3 build bugs fixed (unchecked OCR-table patches incl. «…» shorthand; doubled p98 foot lines; Latin Lazicæ/Plutimi). polarity recorded (20 chunks, 1 site). Badge: weak "New"
-  (Allen–Neil 2002 exists). Wilson set cost aside for this run ("carry on regardless of the cost").
-- ⬜ **WILSON, before ship:** (a) read the DRAFT About (`data/work-about.json` `pg:maximus-confessor-acta`) + DRAFT RECENT line (`scripts/build-landing.mjs`); (b) confirm English
-  title (now "The Acts of Maximus: Trial, Dispute and Exile"); (c) reading calls: προσκυνέω «make obeisance» with God as object; ac-018 *expertes* «without share in» (printed;
-  context wants «experienced in»); ac-013 «according to Gregory, great in theology»; ac-010 «everlasting kingdom»; ac-013 «presbyter»; ac-018 §V word order; ac-004 col. 137 κἂν αἱ
-  ποιητικαί crux visibility; col. 190 anchor «apostolos [0190]» vs «apos-[0190]tles».
-- ⬜ **R6 gap found by R7's setup:** Combefis's *Notæ ad Acta* («AD SANCTI MAXIMI ACTA ET COLLATIONES», from p118 on) were not in R6's apparatus. Proposal: same
-  treatment as the Opuscula NOTÆ (cruces page, Sonnet working translations); changes R6's cruces page only, not its text. Ask Wilson with the R6 read.
-- ⬜ Then, each its own OK: deploy (`node scripts/build-site.mjs` → `node scripts/preflight.mjs` → `cd site && npx vercel --prod --archive=tgz --scope wilson-pruitts-projects`;
-  ships the held UI change above too) → push → `englishState: "ours"`.
-- R5 *Additamenta* is NOT in Migne → print-only, deferred to vol. IV (`MAXIMUS-CANON.md` §3a). Epifanovich 1917 PDF at `raw/epifanovich-1917/` (gitignored). R7 *Vita* OPENED 2026-12-07 (Wilson: "Opus, go", ≈2.9M): score `translate/maximus-vita/RUN.md`; translators T1/T2 running.
+## ▶ 2026-12-07 — MAXIMUS R6 *Acta* LIVE on migne.app (deploy dpl_9pWUkWCzctZQktNzdgtnBCMp9XdW), englishState ours, pushed 9525c044
+- `migne.app/pg/90/acta/` + cruces page; Wilson: "Approval on r6 and the three okays" (title, About, RECENT and every open reading call left as built). Shipped with it: the
+  held column-split UI change. Score `translate/maximus-acta/RUN.md`.
+- ⬜ **Combefis's *Notæ ad Acta*** («AD SANCTI MAXIMI ACTA ET COLLATIONES», p118 on) are not in R6's apparatus: proposal = cruces page with Sonnet working translations
+  (Opuscula precedent); changes the cruces page only; do it together with R7's *Notæ ad Vitam* (same pages). Needs its own deploy OK.
+- ▶ **R7 *Vita*** (Wilson: "Opus, go", ≈2.9M): score `translate/maximus-vita/RUN.md`. T1 (vi-001–003) DONE; T2 (vi-004–006) running. Next: sweep → image check (p37, p39 first,
+  on ALT2) → apparatus → fixer → build → blind read.
+- R5 *Additamenta* NOT in Migne → print vol. IV. Epifanovich 1917 PDF at `raw/epifanovich-1917/` (gitignored).
 
 # Next session — resume note
 

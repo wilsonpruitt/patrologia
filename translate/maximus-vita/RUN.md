@@ -53,3 +53,6 @@ Agents THREE AT A TIME. Templates: `translate/maximus-acta/RUN.md` (same volume,
 5. Two briefs, launched together (Opus). 6. Glossary: rulings at the head of § XIV.
 Badge: weak «New» (`data/pg-toc/english-prior.tsv` row 941: Neil & Allen, *Life of Maximus*, recension 3, 2003).
 - Translators T1 (bc-01, vi-001–003) and T2 (bc-02, vi-004–006) LAUNCHED (Opus).
+- ✅ T1 (vi-001–003, ss. 1–18): 4,411 Greek words; 56 notes; 245 OCR rows. p37 clips filled from the witness (one row each); p39 from the witness + Latin (doubt rows).
+  Negatives: p0042.42 Kraken «μάθ᾿» = μήθ᾿ (series μήθ᾿ … μήτε, Latin *nec*) → image check. Brackets: p0042.09–10 supplement (close point uncertain), p0044.30 variant, p0046.35.
+  Possible misprints (witness agrees): p0044.14 διέστρεψε (κατέστρεψε?), p0046.31 Ὅσπερ (ὅπερ?). Terms decided: πρόεδρος president, φροντιστήριον monastery, ἰδίκτον edict.
