@@ -32,7 +32,8 @@ idx = {t: i for i, t in enumerate(order)}
 norm = lambda s: re.sub(r'[^a-zæœ]', '', ud.normalize('NFC', s.lower()))
 
 def locate(tag, printed):
-    tok = norm(printed.split('/')[0].split()[0]) if printed.strip() else ''
+    first = printed.split('/')[0].split() or printed.replace('/', ' ').split()   # 2026-12-07: a printed cell may BEGIN with «/» (Acta «/Equale»)
+    tok = norm(first[0]) if first else ''
     if tag not in idx: return None, 'MISSING'
     i = idx[tag]; col = tag[:7]
     if not tok or tok in norm(boxes[tag][4]): return i, 'tag'
