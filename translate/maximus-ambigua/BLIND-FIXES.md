@@ -24,7 +24,7 @@ Reports: `data/briefs/MAXIMUS-AMBIGUA-BLIND-READ-B{1..8}.md`. Applied to `am-NNN
 - F4 col 1228 «στάσιν … ἀκίνητον τὴν κατὰ φύσιν καὶ … μηδαμῶς μεταπίπτουσαν κίνησιν» → **ACCEPT**: «have unmoved rest according to nature, and motion that in no way passes over into one another» (am-024).
 
 ## B5 (0025–0030)
-- F1 Amb 21 col 1245C p0679.32 (Migne's eye-skip): the English rendering the print set justice in the SENSIBLE world (reverses the analogy) → **ACCEPT-MOD, WILSON to confirm**: the lost clause supplied in brackets from the Latin/pattern («and what [earth is] in the sensible world, [this in the world of the understanding] is justice»), T [^24] now says so (am-026). Supersedes the ENGLISH-FIXES §A3 ruling for this one place.
+- F1 Amb 21 col 1245C p0679.32 (Migne's eye-skip): the English rendering the print set justice in the SENSIBLE world (reverses the analogy) → **ACCEPT-MOD — WILSON RULED 2026-12-07: brackets stand**: the lost clause supplied in brackets from the Latin/pattern («and what [earth is] in the sensible world, [this in the world of the understanding] is justice»), T [^24] now says so (am-026). Supersedes the ENGLISH-FIXES §A3 ruling for this one place.
 - F2 Amb 27 col 1268D «τουτέστιν ἔμπαλιν καθὼς ἐφ᾿ ἡμῶν ἔχει» → **ACCEPT**: «that is, conversely, as it is with us» (am-029).
 - Greek: p0690.52 OCR doubling «ἢ ἐφ᾿ ἡμῶν «ἢ ἐφ᾿ ἡμῶν» → plate «ἢ ἐφ᾿ ἡμῶν ἔχει,» (plate-read).
 - Raised: col 1252D εὐπερικαλύπτως — has its M T note (fixer B, am-027, VL31). No change.
@@ -47,6 +47,6 @@ Reports: `data/briefs/MAXIMUS-AMBIGUA-BLIND-READ-B{1..8}.md`. Applied to `am-NNN
 
 ## B8 (0043–0047)
 - F1 Amb 65 col 1392C «τὸ εὖ ἢ τὸ φεῦ εἶναι τὸ πέρας αὐτὴν ἔχουσαν ὑποδέξεται» (plate-read; ἔχουσαν with αὐτήν, subject τὸ πέρας) → **ACCEPT**: «the bound, which is ever-being, will receive it as having well-being or woe-being» (am-044).
-- F2 Amb 65 col 1392A p0758.08 «τὸν δὲ τοῦ εἶναι δεύτερον» (Migne omits εὖ; the triad then names «being» twice) → **ACCEPT-MOD, WILSON to confirm (same class as B5 F1)**: «[well-]being» in brackets + T [^19] says so (am-044). Supersedes ENGLISH-FIXES §A3 for this place.
+- F2 Amb 65 col 1392A p0758.08 «τὸν δὲ τοῦ εἶναι δεύτερον» (Migne omits εὖ; the triad then names «being» twice) → **ACCEPT-MOD — WILSON RULED 2026-12-07: brackets stand**: «[well-]being» in brackets + T [^19] says so (am-044). Supersedes ENGLISH-FIXES §A3 for this place.
 - F3 Amb 67 col 1397B «Πᾶν γὰρ κινητόν τε καὶ γενητὸν ὑπάρχει» → **ACCEPT**: «For everything is both movable and originated» (am-045).
 - Side note: col 1416C «[n: I Petr. I, 24.]» placement: apparatus mirror, left.

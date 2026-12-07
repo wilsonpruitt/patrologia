@@ -18,7 +18,7 @@ const read = f => fs.readFileSync(path.join(ROOT, f), 'utf8');
 
 // Recently Englished is editorial: newest first. Prepend when a work ships.
 const RECENT = [
-  // — 2026-12-07 session (DRAFT line, Wilson to read before any deploy; LOCAL BUILD): Maximus the Confessor's Ambigua, his answers on hard passages of Gregory of Nazianzus and Dionysius: five to Thomas and sixty-six to John of Cyzicus, with the long Ambiguum 10, a treatise of its own.
+  // — 2026-12-07 session (Wilson approved 2026-12-07): Maximus the Confessor's Ambigua, his answers on hard passages of Gregory of Nazianzus and Dionysius: five to Thomas and sixty-six to John of Cyzicus, with the long Ambiguum 10, a treatise of its own.
   'pg/91/ambigua',
   // — 2026-12-06 session (Wilson approved 2026-12-06): Maximus the Confessor's Questions to Thalassius, sixty-five questions on hard places of Scripture put by the abbot Thalassius, each answered by a spiritual reading, with the scholia printed alongside.
   'pg/90/quaestiones-ad-thalassium',
