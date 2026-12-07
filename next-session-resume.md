@@ -7884,3 +7884,9 @@ see cruces.md §H11): Band A 38 `[var:]` · 7 `[sic:]` · 2 `[cj:]` · 1 `[d:]` 
 9002 Matthew (45,922) — the last gospel — then 8963 Numbers (26,336), 8961 Leviticus (32,205),
 8956 Isaiah (32,299), 8957 Job (38,206), 8949 Exodus (46,328), 8950 Genesis (47,910).
 ⚑ Quote **~57K/chunk** for a Glossa book of this note density, not the runbook's 45K.
+
+
+## 2026-12-07 — Maximus R4 *Ambigua*: BUILT LOCALLY, preflight 12/12, STOPPED for Wilson
+- All work in `translate/maximus-ambigua/` (RUN.md is the record; BLIND-FIXES.md; FIXES-A..D.md). Last commit b46e1af4; 13 local commits unpushed.
+- Owed Wilson: (1) deploy OK, (2) push OK, (3) englishState «ours» after deploy, (4) About text (DRAFT in data/work-about.json) + RECENT line, (5) two bracket supplements (am-026 p679 «[earth is] … [this in the world of the understanding]»; am-044 p758 «[well-]being»), (6) reading lists in FIXES-A/B/C.md + BLIND-FIXES (ἀτιμιώτατα «most honoured» vs Eriugena *vilissima*; λογίσαι reckon/make rational; «of authority»; Son-or-Scripture places).
+- The Ad Thalassium /sources/ entry rides this deploy.
