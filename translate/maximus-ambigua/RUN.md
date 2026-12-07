@@ -167,3 +167,10 @@ Nothing translated, no translator started, nothing committed, pushed or deployed
 - Build accepted (preflight 11/12, polarity pending). Open: Greek heading lines still carry OCR garble (title block, «Ε τοῦ αὐτοῦ» Amb 25, «λύγου» Amb 63) → **heading plate read (Opus) over all 195 break lines → verify/HEAD-PATCHES.tsv**, to be merged into GREEK-PATCHES.base and rebuilt (as R3's 115 heading rows). citRange 1031–1417 accepted (ends p771.32).
 - p617.31–32 «τῆς[ μητρὸς … σω-]ματικὴν»: printed bracket pair, kept as printed (check in the heading/blind reads if raised).
 - **Blind polarity read (Opus ×8, brief data/briefs/MAXIMUS-AMBIGUA-BLIND-READ-BRIEF.md):** B1 0001–0006, B2 0007–0012 LAUNCHED (with the heading reader: 3 running); B3–B8 as slots free.
+- ✅ Blind B1 (0001–0006): 2 findings (Amb 5 negation carried through the list; Letter-to-Thomas close «sanctified … who have him formed»): applied. p0577.07 [ἀσυγχύτως] dropped from the Greek. ✅ Blind B2 (0007–0012): 2 findings (Amb 7 λύσις a statement, plate-read; τοῦ μηδενὸς ἐρῶντες «in love with nothingness»): applied; p0600.04 ὃ restored. → BLIND-FIXES.md. B3 LAUNCHED.
+- ✅ Blind B3 (0013–0018): 0 findings, all clean; Greek p0641.25 three lost words restored (plate). B5 LAUNCHED.
+- ✅ Blind B4 (0019–0024): 4 findings (1 polarity col 1189, 1 who-what col 1205, 2 grammar cols 1221, 1228): applied. B6 LAUNCHED.
+- ✅ Blind B5 (0025–0030): 2 findings (Amb 21 eye-skip now bracket-supplied: WILSON to confirm; Amb 27 «conversely, as»): applied; Greek p0690.52 fixed (plate). B7 LAUNCHED.
+- ✅ Blind B6 (0031–0036): 0 findings, all clean; Greek p0722.39 Μεριστέον restored (plate). B8 LAUNCHED.
+- ✅ Blind B7 (0037–0042): 5 findings (grammar/term, no negatives): applied. Coordinator Greek screens: kt-apply misplacements p574.03, p672.03, p672.16, p609.02 + p742.51 garble → patched.
+- ✅ Blind B8 (0043–0047): 3 findings: applied (F2 bracket «[well-]being», WILSON with B5 F1). **All 8 blind reads done: 22 English fixes, 0 dropped negatives in the final English after fixes; Greek: 11 plate/screen patches.** Heading reader still running → then rebuild.
