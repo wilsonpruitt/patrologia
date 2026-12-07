@@ -349,3 +349,7 @@ Scaffolds `ac-013/014/015/017/018.md` + `.lines.tsv` patched IN PLACE (backups o
 - ✅ Blind R3 (0011–0015): 3 findings, ALL ACCEPTED → BLIND-FIXES.md: **F1 §XXVII «solum … non abnegant» = «all but deny» (μόνον οὐ calque; the English had
   «not only … but»)**; F2 §XXX *qui* = the adversaries; F3 *tantum* untranslated. Term: «phantasm» in the heresy triad. **Build bug: our Latin 0014 repeats the p98 foot
   lines (restored twice) and [0190] is 4 lines late** → fix at source, check all Latin-only chunks.
+- ✅ Blind R1 (0001–0005): 0 polarity; 4 findings ALL ACCEPTED (F1 ὧν χωρίς antecedent; F2 who adulterates; **F3 the letter's heading «ΤΟΥ ΕΝ ΑΓΙΟΙΣ ΑΒΒΑ ΜΑΞΙΜΟΥ» printed
+  clean (plate p69), English dropped it**; F4 the motion is what is altered). **Build bug 2 (coordinator): the builder applied the translators' unchecked OCR-table rows as
+  patches; two readings were «…» shorthand applied literally (p0069.1, p0072.55 — the built Greek lost «ἐπαχθῆναι, τὸν ὑπερήφανον»).** 145 word-level OCR-table patches
+  screened: the rest are spaces / band letters / labels / numerals / rebuilt headings; p0095.1 τὸν→τὸ and p0107.1 θεορῆμον→θεορρῆμον need the plate. → BLIND-FIXES 11.

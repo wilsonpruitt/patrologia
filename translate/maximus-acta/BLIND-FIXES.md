@@ -16,3 +16,26 @@ Apply to the cards `translate/maximus-acta/ac-0NN.en.md` (the site chunk ↔ car
    tegente velamine sanctos prophetas et aposto-»): the restored foot lines entered twice (LATIN-RESTORED-LINES vs the scaffold's own). The plate prints them ONCE. Fix at the source
    (kt-apply-latin ACTA branch / ac-015b.lines.tsv), and move `[0190]` to «los atque doctores» (col. 190 begins there; the English already has it there). Check every Latin-only chunk
    for the same doubling (grep each restored line's text: count must be 1).
+
+## R1 (0001–0005)
+6. **F1 ACCEPTED (ac-002, account §5, col. 117/120).** «ὧν χωρίς» = without which DOCTRINES (antecedent the doctrines, not the Church): fix the English per the report.
+7. **F2 ACCEPTED (ac-002, account §9, col. 124 B).** The adulterator is the man who does not confess Christ to be what he is: «he who does not confess him … adulterates the whole
+   mystery» — fix per the report.
+8. **F3 ACCEPTED, certain (ac-003, heading of the letter to Anastasius, col. 132; plate p-0069 read by R1).** The plate prints «ΤΟΥ ΕΝ ΑΓΙΟΙΣ ΑΒΒΑ ΜΑΞΙΜΟΥ / ΠΡΟΣ ΑΝΑΣΤΑΣΙΟΝ
+   ΜΟΝΑΖΟΝΤΑ.» clean, nothing between: English heading «OF OUR FATHER AMONG THE SAINTS, ABBA MAXIMUS, TO ANASTASIUS THE MONK» (or the work's form for ἐν ἁγίοις); correct the crux
+   that calls the line garbled / the Latin leaked. Greek: see item 11.
+9. **F4 ACCEPTED (ac-003, letter to Anastasius, col. 132 B–C).** «ἀλλοιουμένην καὶ μεταπίπτουσαν» agree with κίνησιν: it is the MOTION that is altered/changes, the thing «altered by no
+   principle of change» — fix per the report (Latin *alterabilem … motionem* agrees).
+10. **For Wilson, not a fix:** ac-004 col. 137 C «and both the qualities and their causes» (printed καὶ αἱ ποιότητες …; Migne's note (a) gives κἂν αἱ ποιητικαί): the T note exists;
+    Wilson may want the crux more visible.
+
+## BUILD BUG 2 — unchecked OCR-table patches (`verify/GREEK-PATCHES.tsv` rows «OCR-TABLE … translator reading, not plate-checked»)
+11. The builder applied the translators' OCR-table rows of kind heading/stray/space as patches. Most are sound (spaces; band letters; speaker labels ΜΑΞ./ΘΕΟΔ., which the readers saw
+    printed; section numerals in sequence; headings rebuilt from garbled capitals). **Three classes must change:**
+    - **A reading containing «…» is the translator's SHORTHAND, never text: never apply it literally.** p-0069.1 → «ΤΟΥ ΕΝ ΑΓΙΟΙΣ ΑΒΒΑ ΜΑΞΙΜΟΥ» / «ΠΡΟΣ ΑΝΑΣΤΑΣΙΟΝ ΜΟΝΑΖΟΝΤΑ.»
+      (two heading lines, plate per R1); **p-0072.55 → «ἐπαχθῆναι, τὸν ὑπερήφανον καὶ» (drop only the «]»)** — the built Greek of 0005 shows «… καὶ» there now. Grep the built Greek
+      for «…»: the count must be 0 unless the plate prints one.
+    - **A patch that changes a LETTER of a real word** (not spacing, a band letter, a stray mark, a speaker label, a numeral or a rebuilt heading): read the plate before applying,
+      else leave the printed form. Known: **p-0095.1 «Ασαιτὸν» → «σαι τὸ»** (the τὸν→τὸ change is unchecked: plate-read p95 line 1; if τὸν, keep τὸν and the English follows the
+      sense as now); **p-0107.1 «θεορῆμον» → «θεορρῆμον»** (one ρ may be the print: plate-read; if one ρ, keep it, no note).
+    - List every OCR-TABLE patch of the third kind you find beyond these two, with your plate verdict.
