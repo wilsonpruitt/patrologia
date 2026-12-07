@@ -173,6 +173,10 @@ Roosen's diss. itself is NOT reachable (Wilson, 2026-12-07); this is the closest
 | 37 | — | = Scholia on Dionysius (PG 4), CPG 7708 | not Maximus as a work |
 | 6–8, 10–13, 15, 27, 28, 32, 33, 35 | — | **not in J–B's list = not vouched for** | 32 = Gregory Naz. (Guida) |
 
+**Source ON DISK (Wilson, 2026-12-07):** `raw/epifanovich-1917/epifanovich-1917.pdf` (gitignored; 126 pdf pp., no text layer,
+TWO book pages per pdf page: pdf 20 = pp. 12–13, pdf 120 = pp. 210–211 (index) → book p ≈ 2·pdf − 28…30, one-leaf drift
+somewhere: calibrate at R5 setup). Original in ~/Downloads.
+
 **R5 scope, proposed (Wilson to rule):** NEW translation = Add. 9, 14, 18, 19, 26, 34 + the surplus of Add. 21 (+ 16, 17,
 23, 29, 31 as fragments beside the works they belong to); flag 14 and 26 as doubtful, 34 as derivative. Not Add. 22, 37 or
 the unvouched items. ⚠ Clarke 2026 prints Add. 16–19 in English → no "New" badge for 18/19.
