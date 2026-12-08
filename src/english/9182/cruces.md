@@ -6,13 +6,14 @@ Stint of 2026-12-08, governed by `translation-style.md` (Patterns 7/7a, 17, 18, 
 - **Vocabulary** follows 9176 (the style anchor) and `translate/eriugena-e3-ierarchia/GLOSSARY.md`.
 - **Bamford and O'Meara were not consulted.**
 
-**Every column of the range was read at the plate**: archive `patrologiaecurs113unkngoog`, leaves n178–n184
-(corners checked on each). There was **no second witness**: the Google Books Princeton fetch was refused this
-stint (see the end of this file). The supporting files are:
+**Every column of the range was read at the plate on two copies**: archive `patrologiaecurs113unkngoog`, leaves
+n178–n184 (stint read), and Google Books Princeton `YkVOAAAAYAAJ` PA283–PA295 (second-witness read at merge,
+2026-12-08; see the end of this file). The supporting files are:
 
 - reads: `data/briefs/9182-PLATE-READS-0000.json`
 - Floss rows: `data/briefs/9182-PLATE-NOTES-0000.tsv`
-- TEI divergences: `data/briefs/9182-PENDING-TEI-PATCHES-0000.md`
+- TEI divergences: `data/briefs/9182-PENDING-TEI-PATCHES-0000.md`, merged into `data/tei-patches/9182.json` (12 patches applied, 1 declined)
+- second witness: `data/briefs/9182-GOOGLE-READS-0000.md`
 
 Markers fired:
 
@@ -20,7 +21,7 @@ Markers fired:
 - **one `[cj:]`**: 0294A
 - **two `[nt:]`**: Floss's NOTA a at 0283C, and the vl-prose at 0294C
 
-None of `[sic:]` (E12; one copy), `[d:]` or `[ed:]` was fired. The three plain VL (0283B head, 0285A, 0285B) are
+None of `[sic:]`, `[d:]` or `[ed:]` was fired (the plate-only misprints *porticipatione* and *nos vos estis* now stand on two copies, but both are letter-level and the twin's reading construes, so they stay cruces). The three plain VL (0283B head, 0285A, 0285B) are
 Latin-only.
 
 ## Standing decisions (vocabulary)
@@ -60,7 +61,7 @@ Latin-only.
     *quaeris*, 0289C *disce*, 0293A, 0295B, 0296C);
   - "ye" / "you" for the disciples and the plural (0287D, 0290D–0291A).
 - The head *Omelia Joannis Scoti translatoris Ierarchiae Dionysii* is "Homily of John Scottus, translator of the
-  Hierarchy of Dionysius". The twin's *lerarchiae* is a misreading of the capital I, and a patch is filed.
+  Hierarchy of Dionysius". The twin's *lerarchiae* was a misreading of the capital I; patched (both copies).
 
 ## The cruces
 
@@ -68,9 +69,9 @@ Latin-only.
 
 - **The plate prints the conjecture** ᾧ ἐχαρίσατο in the text. Floss's note (translated in the English `[nt:]`)
   gives the codex as *oi-exapicato* and derives the name from Hebrew.
-- **The three Hebrew words are written "(Hebrew)" in both columns.** On the bitonal copy they look like יהוחנן
-  from יהוה + חנן, but the first is damaged and the pointing is not letter-certain.
-- **Needs a human with a second copy** to set the Hebrew.
+- **The three Hebrew words are written "(Hebrew)" in both columns.** Princeton is consistent with יהוחנן from
+  יהוה + חנן (word level), but the pointing cannot be read letter by letter at 575 px.
+- **Word-level only; the placeholders stay.** A human with a better scan could set the Hebrew letter-exact.
 
 ### 0284B: Peter's confession and the 0283D–0284B seam
 
@@ -93,14 +94,14 @@ Latin-only.
 
 ### 0285B VL 2, *veta[n?]um*
 
-- The codex form behind Floss's corrected πετηνόν: the 4th–5th letters are **not settled** on one copy.
-- The TSV row carries *veta[n?]um*, and the injector rewrites the brackets as parentheses.
-- **Needs a human** before the note text is final.
+- The codex form behind Floss's corrected πετηνόν. Princeton reads *veta?um* (v-e-t-a, one small rounded letter,
+  -um); the fifth letter is **illegible at 575 px**, and no reading is offered.
+- The TSV row carries *veta[n?]um*, and the injector rewrites the brackets as parentheses. That stays.
 
 ### 0285D *quae* / 0286A *Animadverte* / 0289D *cognitionis*
 
 - The plate's readings construe and the twin's do not. The English follows the plate.
-- Patches are filed, but **they rest on one bitonal copy**, so each is marked CONFIRM ON PRINCETON.
+- **Patched**: all three confirmed on Princeton (two copies agree).
 
 ### 0287B `[var:]` Ps 44:2
 
@@ -129,9 +130,15 @@ Latin-only.
 
 - The archive clips the right column on n180 and n182. Every visible word agrees with the twin, but the last few
   letters of each line are **unread**.
-- A `[var:]` for Jn 1:29 *peccata* (Vulg. *peccatum*) at 0292B was **not fired**, because the word falls at a
-  clipped line-end.
-- **Needs Princeton PA287 / PA291.**
+- Princeton PA287 / PA291 read the line-ends: col 0288 all agree with the twin; col 0292 differs only in the
+  commas (below).
+- Jn 1:29 *peccata* at 0292B is confirmed on Princeton (Vulg. *peccatum* is not printed); the homily's form is a
+  quotation variant, logged under "Scripture logged and NOT fired".
+- **0292A commas, PATCHED:** the plate (both copies) prints no comma after either *eo* (*ab eo de quo testimonium
+  perhibet*, *ab eo qui emittit*). The twin's commas are removed.
+- **0292D comma after *vera*, DECLINED** (coordinator ruling): Princeton prints *lux vera quae* with no comma, but
+  the archive is clipped at that line-end, so there is **one copy only**, and a point needs two witnesses. The
+  twin's *lux vera, quae* stands. The English is unaffected.
 
 ### 0290B `[var:]` Jn 1:5 *tenebrae eum*
 
@@ -183,11 +190,10 @@ Latin-only.
   literally rather than conformed.
 - No `[sic:]`.
 
-### 0296B *accipimus* (plate) vs *accepimus* (twin)
+### 0296B *accipimus* (plate) vs *accepimus* (twin): PATCHED
 
-- Both construe ("we receive" / "we have received"). One letter on one copy, so the twin is kept: "we all have
-  received".
-- **Needs Princeton PA295.**
+- Both copies print *accipimus* (Princeton PA295 clean); the twin's *accepimus* is not Migne's. Coordinator ruling:
+  apply. The English renders the present: "we all receive the grace of deification".
 
 ### 0296C *et Novo Testamento* (plate) vs *de Novo Testamento* (twin)
 
@@ -202,27 +208,28 @@ Latin-only.
 - **Eph 5:8** *Fuistis … aliquando* (0290A): Vulg. *Eratis enim aliquando*.
 - **Is 9:2** (0290A): worded as Mt 4:16, *sedentibus in regione umbrae mortis lux orta est*. It is a citation
   conflation, not a text divergence.
-- **Jn 1:29** *peccata* (0292B): clipped on the archive; see above.
+- **Jn 1:29** *peccata* (0292B): confirmed on Princeton.
 - **Jn 14:28** word order (0287B); **Jn 1:12** *credentibus* (0294C); **Jn 1:9** *autem* (0292D); **Jn 1:7**
   truncated (0292B); **Jn 1:17** *autem* (0296C); **Col 2:9** *In quo habitat* (0296D); **Mt 10:20** minor (0290D).
 - These are all homiletic quotation, and none needs a marker.
 
 ## Banner and front matter
 
-- The plate prints a book-title banner above the head. It is not in our twin, and a patch is proposed (see the
-  patches file).
-- **The cruces that need a human:**
-  - the Ravaisson page number, 351 or 331;
-  - once the patch merges and the work is re-chunked, English 0000 must gain the two banner paragraphs (pattern:
-    21405 0000).
+- The plate prints a book-title banner above the head. It was missing from our twin and is now patched in (two
+  `book-title` heads, rendered in Latin 0000 as two paragraphs; the English adds the translated title and source
+  line, pattern 21405 0000).
+- **The Ravaisson page number is 334** (*pag. 334 sq.*), not 351 or 331: the third digit is the volume's broken
+  4-sort, identical to the 4 of *1841* and *1843* on the same lines, on both copies.
 - No sigla, no preface by Floss, no MONITUM.
 
-## Second witness: refused
+## Second witness: Princeton, read at merge
 
-- The Google Books Princeton (`YkVOAAAAYAAJ`) fetch was refused by the session's permission classifier. Per the
-  brief, fetching stopped and the stint continued on the archive alone.
-- Consequences:
-  - no `[sic:]` anywhere;
-  - five letter-level patches marked CONFIRM;
-  - the 0288 / 0292 line-ends unread;
-  - the Hebrew and *veta[n?]um* left unsettled.
+- Google Books Princeton (`YkVOAAAAYAAJ`) was read at merge for PA283–PA295. All 9 filed TEI patches are
+  confirmed on both copies. 0291C breaks *aethe-|reus* on both (the stint's *ae-|thereus* was a misdescription).
+- Princeton prints *porticipatione* (0290C), *nos vos estis* (0290D) and *et Novo Testamento* (0296C), as the
+  archive does. All three are letter- or word-level, the twin's reading is kept in the English, and they remain
+  cruces without a patch or `[sic:]`.
+- Princeton prints *invisibilibus* at 0294A as the twin does, so the `[cj:]` is a conjecture against both
+  copies (as `[cj:]` is for). A human should still confirm it against the Alençon codex.
+- The Hebrew of NOTA a: word-level only. The codex form (n179 VL 2, *veta?um*): the fifth letter illegible.
+- Not settled: the Ravaisson page number rests on a broken sort read on both copies (334).

@@ -1,0 +1,89 @@
+{
+ "note": "Corrections to the Corpus Corporum TEI for 9182 (Joannes Scotus Erigena, Homilia in prologum, PL 122), applied by chunk-work.mjs BEFORE the transform. Corrections to the DIGITIZATION only. Merged 2026-12-08 from stint E5 (data/briefs/9182-PENDING-TEI-PATCHES-0000.md) with the Princeton second-witness read (9182-GOOGLE-READS-0000.md). DECLINED by coordinator ruling: 0292D 'lux vera, quae' -> 'vera quae' (comma; Princeton only, the archive is clipped at that line end; a point needs two witnesses).",
+ "patches": [
+  {
+   "work": "9182 Joannes Scotus Erigena, Homilia in prologum Evangelii secundum Joannem (PL 122)",
+   "col": "0283B",
+   "find": "<div1>\n        <head>\n<pb n=\"0283B\"/>",
+   "replace": "<div1>\n<pb n=\"0283B\"/>\n<head type=\"book-title\">JOANNIS SCOTI HOMILIA IN PROLOGUM S. EVANGELII SECUNDUM JOANNEM. (CAP. I, 1—14.)</head>\n<head type=\"book-title\">Ex cod. ms. bibliothecae Alenconiensis primus edidit M. Felix Ravaisson, <hi>Rapports sur les bibliothèques des départements de l'Ouest</hi>. Paris, 1841, pag. 334 sq.; denuo excudit M. Saint-René Taillandier, <hi>Scot Erigène et la philosophie scholastique</hi>, Strasb., 1843, pag. 299 sqq.</head>\n        <head>",
+   "why": "TEXT LOST FROM THE DIGITIZATION + FRONT MATTER TO HEADS (E13; precedent 21405, 9181, 9185). Banner read at archive n178 and Princeton PA283 (both copies; word level). Ravaisson page number: 334 on both copies (third digit is the volume's broken 4-sort, identical to the 4 of 1841/1843 on the same lines); the stint's 351 is superseded."
+  },
+  {
+   "work": "9182 Joannes Scotus Erigena, Homilia in prologum Evangelii secundum Joannem (PL 122)",
+   "col": "0283B",
+   "find": "translatoris lerarchiae",
+   "replace": "translatoris Ierarchiae",
+   "why": "PLATE READ: archive n178 and Princeton PA283 both print an italic capital I (Ie-|rarchiae); lerarchiae is the I/l digitization confusion."
+  },
+  {
+   "work": "9182 Joannes Scotus Erigena, Homilia in prologum Evangelii secundum Joannem (PL 122)",
+   "col": "0285D",
+   "find": "in ea, qua super omnia",
+   "replace": "in ea, quae super omnia",
+   "why": "PLATE READ: archive n179 and Princeton PA285 both print quae; qua has no antecedent to agree with."
+  },
+  {
+   "work": "9182 Joannes Scotus Erigena, Homilia in prologum Evangelii secundum Joannem (PL 122)",
+   "col": "0286A",
+   "find": "mundo mysterium. Animadvertere angelum",
+   "replace": "mundo mysterium. Animadverte angelum",
+   "why": "PLATE READ: archive n179 and Princeton PA285 both print the imperative Animadverte, parallel to Intuere in the line before."
+  },
+  {
+   "work": "9182 Joannes Scotus Erigena, Homilia in prologum Evangelii secundum Joannem (PL 122)",
+   "col": "0287B",
+   "find": "Audi ipsum Filium dicentem;",
+   "replace": "Audi ipsum Filium dicentem :",
+   "why": "PLATE READ: archive n180 and Princeton PA287 both set a colon before the quotation."
+  },
+  {
+   "work": "9182 Joannes Scotus Erigena, Homilia in prologum Evangelii secundum Joannem (PL 122)",
+   "col": "0287C",
+   "find": "autem <hi>pro</hi> creatum, sed <hi>con</hi> creatum.",
+   "replace": "autem <hi>pro</hi>creatum, sed <hi>con</hi>creatum.",
+   "why": "PLATE READ: archive n180 and Princeton PA287 both set each as one word with only the prefix italic; the twin's spaces are an italic-change artifact."
+  },
+  {
+   "work": "9182 Joannes Scotus Erigena, Homilia in prologum Evangelii secundum Joannem (PL 122)",
+   "col": "0289D",
+   "find": "divinae cognitionibus\nparticeps",
+   "replace": "divinae cognitionis\nparticeps",
+   "why": "PLATE READ: archive n181 and Princeton PA289 both print cognitionis (Princeton: two letters shorter); particeps governs the genitive."
+  },
+  {
+   "work": "9182 Joannes Scotus Erigena, Homilia in prologum Evangelii secundum Joannem (PL 122)",
+   "col": "0290A",
+   "find": "manifestavit, suae que divinitatis",
+   "replace": "manifestavit, suaeque divinitatis",
+   "why": "PLATE READ: archive n181 and Princeton PA289 both set the enclitic joined (suaeque divini-|tatis)."
+  },
+  {
+   "work": "9182 Joannes Scotus Erigena, Homilia in prologum Evangelii secundum Joannem (PL 122)",
+   "col": "0291C",
+   "find": "et ultra ethereus\nille",
+   "replace": "et ultra aethereus\nille",
+   "why": "PLATE READ: archive n182 and Princeton PA291 both print aethereus. Both copies break aethe-|reus (the stint's description ae-|thereus was wrong; the reading is unaffected)."
+  },
+  {
+   "work": "9182 Joannes Scotus Erigena, Homilia in prologum Evangelii secundum Joannem (PL 122)",
+   "col": "0296B",
+   "find": "omnes accepimus gratiam",
+   "replace": "omnes accipimus gratiam",
+   "why": "PLATE READ: archive n184 and Princeton PA295 both print accipimus (clean -cip-); the twin's accepimus is not Migne's. Coordinator ruling 2026-12-08: apply."
+  },
+  {
+   "work": "9182 Joannes Scotus Erigena, Homilia in prologum Evangelii secundum Joannem (PL 122)",
+   "col": "0292A",
+   "find": "ab eo, de quo testimonium",
+   "replace": "ab eo de quo testimonium",
+   "why": "PLATE READ: archive n182 (not clipped here) and Princeton PA291 both print no comma after eo. Coordinator ruling 2026-12-08: apply."
+  },
+  {
+   "work": "9182 Joannes Scotus Erigena, Homilia in prologum Evangelii secundum Joannem (PL 122)",
+   "col": "0292A",
+   "find": "ab eo, qui emittit, lucernam",
+   "replace": "ab eo qui emittit, lucernam",
+   "why": "PLATE READ: archive n182 and Princeton PA291 both print no comma after eo (the comma after emittit stands). Coordinator ruling 2026-12-08: apply."
+  }
+ ]
+}

@@ -9,7 +9,7 @@
   "volume": 122,
   "colFirst": "0283B",
   "colLast": "0296D",
-  "sourceWords": 5427,
+  "sourceWords": 5480,
   "sourceNotes": 0,
   "sourcePbMarks": 54,
   "chunkCount": 4,
@@ -28,12 +28,10 @@
       "colContext": "0283B",
       "colFirst": "0283B",
       "colLast": "0287A",
-      "heads": [
-        "[0283B] *Omelia Joannis Scoti translatoris lerarchiae Dionysii*."
-      ],
-      "words": 1225,
+      "heads": [],
+      "words": 1276,
       "noteCount": 0,
-      "incipit": "Vox spiritualis aquilae auditum pulsat Ecclesiae. Exterior sensus"
+      "incipit": "JOANNIS SCOTI HOMILIA IN PROLOGUM S. EVANGELII SECUNDUM"
     },
     {
       "workIdno": 4158,
@@ -49,10 +47,8 @@
       "colContext": "0287A",
       "colFirst": "0287B",
       "colLast": "0290A",
-      "heads": [
-        "*Omelia Joannis Scoti translatoris lerarchiae Dionysii*. (cont.)"
-      ],
-      "words": 1400,
+      "heads": [],
+      "words": 1390,
       "noteCount": 0,
       "incipit": "Omnia per ipsum facta sunt. Per ipsum Deum"
     },
@@ -70,10 +66,8 @@
       "colContext": "0290A",
       "colFirst": "0290B",
       "colLast": "0293C",
-      "heads": [
-        "*Omelia Joannis Scoti translatoris lerarchiae Dionysii*. (cont.)"
-      ],
-      "words": 1444,
+      "heads": [],
+      "words": 1436,
       "noteCount": 0,
       "incipit": "Et lux in tenebris lucet. Audi Apostolum: «"
     },
@@ -91,12 +85,25 @@
       "colContext": "0293C",
       "colFirst": "0293D",
       "colLast": "0296D",
-      "heads": [
-        "*Omelia Joannis Scoti translatoris lerarchiae Dionysii*. (cont.)"
-      ],
-      "words": 1382,
+      "heads": [],
+      "words": 1374,
       "noteCount": 0,
       "incipit": "In mundo erat. In hoc loco mundum appellat"
     }
-  ]
+  ],
+  "plateNotes": {
+    "source": "data/plate-notes/9182.tsv",
+    "rows": 5,
+    "injected": 5,
+    "byLayer": {
+      "cn": 0,
+      "vl": 3,
+      "fn": 1,
+      "vl-prose": 1
+    },
+    "trimmedAnchor": 0,
+    "headAnchored": 0,
+    "skipped": 0,
+    "sequenceOk": true
+  }
 }

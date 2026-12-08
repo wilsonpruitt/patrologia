@@ -34855,6 +34855,118 @@
     "status": "ONE NOTA: a (Liuddo, Flodoard), at Λιύδδο (1239C); fn row, English [nt:] written."
    }
   ]
+ },
+  "9182": {
+  "series": "pl",
+  "volume": 122,
+  "scan": "archive.org patrologiaecurs113unkngoog, https://archive.org/download/patrologiaecurs113unkngoog/page/n<LEAF>.jpg (4309x6684, bitonal). One leaf at a time to the stint scratchpad, cropped locally with PIL, leaf and crops deleted after use.",
+  "page_map": "leaf = (odd column + 73)/2 HOLDS throughout: n178=283/284, n179=285/286, n180=287/288, n181=289/290, n182=291/292, n183=293/294, n184=295/296. Corners read on every leaf (the right corner of n180 and n182 is clipped; the left corner fixes the leaf).",
+  "second_witness": "Google Books Princeton YkVOAAAAYAAJ, pg=PA283/285/287/289/291/293/295 (575 px zoom=3 renders), read 2026-12-08 for every leaf; see data/briefs/9182-GOOGLE-READS-0000.md. All 9 filed TEI patches confirmed on both copies; banner page number is 334 (not 351). Word-level only at 575 px: the Hebrew of NOTA a and the codex form in n179 VL 2 (veta?um, illegible) are not letter-settled. q2mQHvy4_usC is the same physical copy as the archive and not independent.",
+  "reads": [
+   {
+    "from": "0283B",
+    "to": "0284D",
+    "depth": "full",
+    "date": "2026-12-08",
+    "page": "n178",
+    "source": "archive n178, corners 283/284 read; second witness: Google Princeton PA283 read 2026-12-08. Both columns read by eye in strips, OCR-diffed (tesseract -l lat) against the twin; foot cropped full width.",
+    "found": "Book-title banner (JOANNIS SCOTI / HOMILIA / IN PROLOGUM S. EVANGELII SECUNDUM JOANNEM. / (CAP. I, 1—14.) / Ex cod. ms. bibliothecae Alenconiensis primus edidit M. Felix Ravaisson … Paris, 1841, pag. 334 sq. (corrected on both copies); denuo excudit M. Saint-René Taillandier … Strasb., 1843, pag. 299 sqq.) ABSENT from the twin: patch proposed (351 superseded by 334). No sigla, no preface. Head *Ierarchiae* (twin *lerarchiae*): letter patch, confirm. Seam: 283A, 284A and the VL above the rule are 21405's and were not taken. VL key 1 placed (head). NOTA a placed (after ἐχαρίσατο; Hebrew not letter-certain). Text otherwise CHECKED ZERO.",
+    "second_witness": "Princeton YkVOAAAAYAAJ PA283, read 2026-12-08 (data/briefs/9182-GOOGLE-READS-0000.md)"
+   },
+   {
+    "from": "0285A",
+    "to": "0286D",
+    "depth": "full",
+    "date": "2026-12-08",
+    "page": "n179",
+    "source": "archive n179, corners 285/286 read; second witness: Google Princeton PA285 read 2026-12-08. Both columns read by eye in strips, OCR-diffed (tesseract -l lat) against the twin; foot cropped full width.",
+    "found": "0285D *quae* (twin *qua*) and 0286A *Animadverte* (twin *Animadvertere*): letter patches, confirm. VL keys 1-2 placed (2: codex form *veta[n?]um* letters not settled). NOTAE: CHECKED ZERO.",
+    "second_witness": "Princeton YkVOAAAAYAAJ PA285, read 2026-12-08 (data/briefs/9182-GOOGLE-READS-0000.md)"
+   },
+   {
+    "from": "0287A",
+    "to": "0288D",
+    "depth": "full",
+    "date": "2026-12-08",
+    "page": "n180",
+    "source": "archive n180, corners 287 (288 clipped) read; second witness: Google Princeton PA287 read 2026-12-08. Both columns read by eye in strips, OCR-diffed (tesseract -l lat) against the twin; foot cropped full width. ⚑ col 0288 line-ends unread (clipped).",
+    "found": "0287B colon before « Pater major » (twin ;) and 0287C *procreatum*/*concreatum* as single words: patches. *Cor patris* case, ἄνεν (0288A), *aliter … quam ipse est* (0288C): cruces, not filed. ⚑ RIGHT COLUMN 0288 CLIPPED on the archive photograph: the last 1-8 letters of every line are lost and UNREAD; the visible text agrees with the twin. Foot blank: VL and NOTAE CHECKED ZERO.",
+    "second_witness": "Princeton YkVOAAAAYAAJ PA287, read 2026-12-08 (data/briefs/9182-GOOGLE-READS-0000.md); right-column line-ends of 0288 read on Princeton: all agree"
+   },
+   {
+    "from": "0289A",
+    "to": "0290D",
+    "depth": "full",
+    "date": "2026-12-08",
+    "page": "n181",
+    "source": "archive n181, corners 289/290 read; second witness: Google Princeton PA289 read 2026-12-08. Both columns read by eye in strips, OCR-diffed (tesseract -l lat) against the twin; foot cropped full width.",
+    "found": "0289D *cognitionis* (twin *cognitionibus*): letter patch, confirm. 0290A *suaeque*: patch. 0290C *porticipatione* and 0290D *nos vos estis*: E11 cruces, not filed. Foot (signature PATROL. CXXII. 10): VL and NOTAE CHECKED ZERO.",
+    "second_witness": "Princeton YkVOAAAAYAAJ PA289, read 2026-12-08 (data/briefs/9182-GOOGLE-READS-0000.md)"
+   },
+   {
+    "from": "0291A",
+    "to": "0292D",
+    "depth": "full",
+    "date": "2026-12-08",
+    "page": "n182",
+    "source": "archive n182, corners 291 (292 clipped) read; second witness: Google Princeton PA291 read 2026-12-08. Both columns read by eye in strips, OCR-diffed (tesseract -l lat) against the twin; foot cropped full width. ⚑ col 0292 line-ends unread (clipped).",
+    "found": "0291C *aethereus* (twin *ethereus*): spelling patch, confirm. *Regi regum*: case, not filed. ⚑ RIGHT COLUMN 0292 CLIPPED: line-ends UNREAD; the visible text agrees with the twin (Jn 1:29 *peccata* falls at a clipped line-end, so no [var:] there). VL and NOTAE CHECKED ZERO.",
+    "second_witness": "Princeton YkVOAAAAYAAJ PA291, read 2026-12-08 (data/briefs/9182-GOOGLE-READS-0000.md); right-column line-ends of 0292 read on Princeton: all agree save the 0292D comma after vera (declined) and two 0292A commas (patched)"
+   },
+   {
+    "from": "0293A",
+    "to": "0294D",
+    "depth": "full",
+    "date": "2026-12-08",
+    "page": "n183",
+    "source": "archive n183, corners 293/294 read; second witness: Google Princeton PA293 read 2026-12-08. Both columns read by eye in strips, OCR-diffed (tesseract -l lat) against the twin; foot cropped full width.",
+    "found": "Text CHECKED ZERO divergences. 0294A *ex invisibilibus et corporalibus* (the second world) printed so on the plate and in the twin: [cj:] in the English. VL key 1 (vl-prose, *non* om. cod., add. ex conj.) placed. NOTAE: CHECKED ZERO.",
+    "second_witness": "Princeton YkVOAAAAYAAJ PA293, read 2026-12-08 (data/briefs/9182-GOOGLE-READS-0000.md)"
+   },
+   {
+    "from": "0295A",
+    "to": "0296D",
+    "depth": "full",
+    "date": "2026-12-08",
+    "page": "n184",
+    "source": "archive n184, corners 295/296 read; second witness: Google Princeton PA295 read 2026-12-08. Both columns read by eye in strips, OCR-diffed (tesseract -l lat) against the twin; foot cropped full width.",
+    "found": "Work ends 296D *Amen.*; the 9176 seam is at 297, not on this leaf. 0296B *accipimus* (twin *accepimus*): crux, twin kept. 0296C *et Novo* (twin *de Novo*): E11, twin followed, crux. *tranformationis* (0295D): crux. Foot blank: VL and NOTAE CHECKED ZERO.",
+    "second_witness": "Princeton YkVOAAAAYAAJ PA295, read 2026-12-08 (data/briefs/9182-GOOGLE-READS-0000.md)"
+   }
+  ],
+  "variae_lectiones": "see data/plate-notes/9182.tsv (n178 1 + NOTA a, n179 1-2, n183 1 (vl-prose); all 5 injected). No starred keys.",
+  "unplaced_starred_keys": [],
+  "floss_notae": [
+   {
+    "leaf": "n178",
+    "status": "NOTA a placed (after ἐχαρίσατο, 0283C); English [nt:] written."
+   },
+   {
+    "leaf": "n179",
+    "status": "CHECKED ZERO: no NOTAE (foot cropped full width)."
+   },
+   {
+    "leaf": "n180",
+    "status": "CHECKED ZERO: no NOTAE (foot cropped full width)."
+   },
+   {
+    "leaf": "n181",
+    "status": "CHECKED ZERO: no NOTAE (foot cropped full width)."
+   },
+   {
+    "leaf": "n182",
+    "status": "CHECKED ZERO: no NOTAE (foot cropped full width)."
+   },
+   {
+    "leaf": "n183",
+    "status": "CHECKED ZERO: no NOTAE (foot cropped full width)."
+   },
+   {
+    "leaf": "n184",
+    "status": "CHECKED ZERO: no NOTAE (foot cropped full width)."
+   }
+  ],
+  "note": "Stint E5 plate reads for 9182 (whole work, cols 0283B-0296D). Merged 2026-12-08. Two witnesses per leaf: archive n178-n184 (stint read) and Google Books Princeton YkVOAAAAYAAJ PA283-PA295 (second-witness read 2026-12-08, data/briefs/9182-GOOGLE-READS-0000.md). Floss rows: data/plate-notes/9182.tsv (5 rows, 5 injected). TEI patches: data/tei-patches/9182.json (12 applied; 0292D comma after vera DECLINED, one copy only). The archive clips the right columns 0288 and 0292; their line-ends were read on Princeton (all agree with the twin save the 0292D comma and the two 0292A commas)."
  }
  }
 }
