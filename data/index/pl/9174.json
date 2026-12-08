@@ -1,0 +1,406 @@
+{
+  "generated": "scripts/index-work.mjs",
+  "workIdno": 483,
+  "textIdno": 9174,
+  "title": "Testimonia aliquot veterum de Joanne Scoto Erigena",
+  "authors": [
+    "Thomas Galeus"
+  ],
+  "authorsDisplay": [
+    "Thomas Gale"
+  ],
+  "series": "pl",
+  "volume": 122,
+  "colFirst": "89d",
+  "colLast": "100d",
+  "counts": {
+    "scripture": 0,
+    "fontes": 0,
+    "heads": 31,
+    "headnotes": 22,
+    "unparsed": 9
+  },
+  "scripture": [],
+  "fontes": [],
+  "heads": [
+    {
+      "la": "Prudentius Tricassinus in libro suo adversus Joannem Scotum.",
+      "column": "89d",
+      "chunk": 0,
+      "en": "Prudentius of Troyes, in his book against John Scottus."
+    },
+    {
+      "la": "Pardulus Laudunensis episcopus de Joanne Scoto.",
+      "column": "89d",
+      "chunk": 0,
+      "en": "Pardulus, bishop of Laon, on John Scottus."
+    },
+    {
+      "la": "Ex historia Episcoporum Antissiodorensium.",
+      "column": "89d",
+      "chunk": 0,
+      "en": "From the History of the Bishops of Auxerre."
+    },
+    {
+      "la": "Chronicon anonymum apud Chesnium, tomo III.",
+      "column": "90d",
+      "chunk": 0,
+      "en": "An anonymous chronicle in Duchesne, volume III."
+    },
+    {
+      "la": "Rogerus Wendover in Chronico ad annum 883.",
+      "column": "90d",
+      "chunk": 0,
+      "en": "Roger of Wendover, in his Chronicle, at the year 883."
+    },
+    {
+      "la": "Ex Vita Grimbaldi abbatis per Gotcelium, ut videtur, scripta.",
+      "column": "90d",
+      "chunk": 0,
+      "en": "From the Life of Abbot Grimbald, written, as it seems, by Goscelin."
+    },
+    {
+      "la": "Annales Hidenses.",
+      "column": "91a",
+      "chunk": 0,
+      "en": "The Annals of Hyde."
+    },
+    {
+      "la": "Willielmus Malmesb. in lib. V de Pontificibus inedito.",
+      "column": "91a",
+      "chunk": 0,
+      "en": "William of Malmesbury, in the unpublished Book V On the Bishops."
+    },
+    {
+      "la": "Idem Willielmus in eodem libro.",
+      "column": "92a",
+      "chunk": 0,
+      "en": "[n: (Pag. VII.)] The same William, in the same book."
+    },
+    {
+      "la": "Idem ex Codice Thuaneo ms.",
+      "column": "92b",
+      "chunk": 1,
+      "en": "The same, from the Codex Thuaneus, ms."
+    },
+    {
+      "la": "Johannes Pyke in libro de Regibus Anglo-Saxonum.",
+      "column": "94a",
+      "chunk": 1,
+      "en": "[n: (Pag. IX.)] John Pyke, in his book On the Kings of the Anglo-Saxons."
+    },
+    {
+      "la": "Johannes Rossus in libro de Regibus.",
+      "column": "94a",
+      "chunk": 1,
+      "en": "John Rous, in his book On the Kings."
+    },
+    {
+      "la": "Johannes de Tritenhem in libro de Scriptoribus ecclesiasticis.",
+      "column": "94a",
+      "chunk": 1,
+      "en": "John Trithemius, in his book On Ecclesiastical Writers."
+    },
+    {
+      "la": "Johannes Lelandus in libro II de Scriptoribus Britannicis.",
+      "column": "94b",
+      "chunk": 1,
+      "en": "John Leland, in Book II On British Writers."
+    },
+    {
+      "la": "1.",
+      "column": "96d",
+      "chunk": 2,
+      "en": "1."
+    },
+    {
+      "la": "2.",
+      "column": "97a",
+      "chunk": 2,
+      "en": "2."
+    },
+    {
+      "la": "3.",
+      "column": "97b",
+      "chunk": 2,
+      "en": "3."
+    },
+    {
+      "la": "4.",
+      "column": "97b",
+      "chunk": 2,
+      "en": "4."
+    },
+    {
+      "la": "5.",
+      "column": "97c",
+      "chunk": 3,
+      "en": "5."
+    },
+    {
+      "la": "6.",
+      "column": "97d",
+      "chunk": 3,
+      "en": "6."
+    },
+    {
+      "la": "7.",
+      "column": "98b",
+      "chunk": 3,
+      "en": "7."
+    },
+    {
+      "la": "8.",
+      "column": "98c",
+      "chunk": 3,
+      "en": "8."
+    },
+    {
+      "la": "9.",
+      "column": "98c",
+      "chunk": 3,
+      "en": "9."
+    },
+    {
+      "la": "10.",
+      "column": "98d",
+      "chunk": 3,
+      "en": "10."
+    },
+    {
+      "la": "11.",
+      "column": "98d",
+      "chunk": 3,
+      "en": "11."
+    },
+    {
+      "la": "12.",
+      "column": "99a",
+      "chunk": 3,
+      "en": "12."
+    },
+    {
+      "la": "13.",
+      "column": "99b",
+      "chunk": 3,
+      "en": "13."
+    },
+    {
+      "la": "14.",
+      "column": "99b",
+      "chunk": 3,
+      "en": "14."
+    },
+    {
+      "la": "15.",
+      "column": "99b",
+      "chunk": 3,
+      "en": "15."
+    },
+    {
+      "la": "16.",
+      "column": "99c",
+      "chunk": 3,
+      "en": "16."
+    },
+    {
+      "la": "19.",
+      "column": "99c",
+      "chunk": 3,
+      "en": "19."
+    }
+  ],
+  "headnotes": [
+    {
+      "la": "",
+      "en": "",
+      "column": "89d",
+      "chunk": 0
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "89d",
+      "chunk": 0
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "89d",
+      "chunk": 0
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "90d",
+      "chunk": 0
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "90d",
+      "chunk": 0
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "90d",
+      "chunk": 0
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "91a",
+      "chunk": 0
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "91a",
+      "chunk": 0
+    },
+    {
+      "la": "… libro peri physion perplurima, quae nisi diligenter discutiantur, a fide catholicorum abhorrentia videantur. Hujus opinionis particeps fuisse cognoscitur Nicolaus papa, qui ait in epistola ad Carolum",
+      "en": "…ry many things which, unless they be carefully examined, would seem abhorrent from the faith of catholics. Of this opinion Pope Nicholas is known to have been a sharer, who says in a letter to Charles",
+      "column": "91d",
+      "chunk": 0
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "92a",
+      "chunk": 0
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "92b",
+      "chunk": 1
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "92b",
+      "chunk": 1
+    },
+    {
+      "la": "… scientiae notissimum, diuque vita, et invidia defunctum, in jus vocem, altius est quam vires meae spirare audeant. Nam et ego sponte refugio summorum virorum laboribus insidiari, quia, ut quidam ait,",
+      "en": "…ince done both with life and with envy, is higher than my powers dare aspire to. For I too of my own accord shrink from lying in wait against the labours of the greatest men, because, as someone says,",
+      "column": "92c",
+      "chunk": 1
+    },
+    {
+      "la": "…cientiae notissimum, diuque vita, et invidia defunctum, in jus vocem, altius est quam vires meae spirare audeant. Nam et ego sponte refugio summorum virorum laboribus insidiari, quia, ut quidam ait, «",
+      "en": "…ce done both with life and with envy, is higher than my powers dare aspire to. For I too of my own accord shrink from lying in wait against the labours of the greatest men, because, as someone says, «",
+      "column": "92c",
+      "chunk": 1
+    },
+    {
+      "la": "…am Florus. Sunt enim in libro περὶ φύσεων perplurima, quae multorum aestimatione a fide catholica exorbitare videantur. Hujus opinionis cognoscitur fuisse Nicolaus papa, qui ait in Epistola ad Carolum",
+      "en": "… in the book περὶ φύσεων very many things which, in the judgment of many, seem to swerve from the catholic faith. Of this opinion Pope Nicholas is known to have been, who says in his Letter to Charles",
+      "column": "93b",
+      "chunk": 1
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "93c",
+      "chunk": 1
+    },
+    {
+      "la": "« Sed et Anastasius de insigni sanctitate adhuc viventem collaudat his verbis ad Carolum",
+      "en": "« But Anastasius too praises him, while still living, for his signal holiness, in these words to Charles",
+      "column": "93c",
+      "chunk": 1
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "94a",
+      "chunk": 1
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "94a",
+      "chunk": 1
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "94a",
+      "chunk": 1
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "94b",
+      "chunk": 1
+    },
+    {
+      "la": "De excerptis ex Macrobio sic clarissimus Armach. Jacobus Usserius",
+      "en": "On the excerpts from Macrobius, thus the most illustrious James Ussher of Armagh",
+      "column": "98d",
+      "chunk": 3
+    }
+  ],
+  "unparsed": [
+    {
+      "raw": "(Pag. V.)",
+      "reason": "unknown-book",
+      "column": "89d",
+      "chunk": 0
+    },
+    {
+      "raw": "(Pag. VI)",
+      "reason": "unknown-book",
+      "column": "91b",
+      "chunk": 0
+    },
+    {
+      "raw": "(Pag. VII.)",
+      "reason": "unknown-book",
+      "column": "92a",
+      "chunk": 0,
+      "inHead": true
+    },
+    {
+      "raw": "(Pag. VIII)",
+      "reason": "unknown-book",
+      "column": "93a",
+      "chunk": 1
+    },
+    {
+      "raw": "(Pag. IX.)",
+      "reason": "unknown-book",
+      "column": "94a",
+      "chunk": 1,
+      "inHead": true
+    },
+    {
+      "raw": "(Pag. X)",
+      "reason": "unknown-book",
+      "column": "95a",
+      "chunk": 2
+    },
+    {
+      "raw": "(Pag. XI)",
+      "reason": "unknown-book",
+      "column": "96b",
+      "chunk": 2
+    },
+    {
+      "raw": "(Pag. XII)",
+      "reason": "unknown-book",
+      "column": "97b",
+      "chunk": 2
+    },
+    {
+      "raw": "(Pag. XIV)",
+      "reason": "unknown-book",
+      "column": "99c",
+      "chunk": 3
+    }
+  ],
+  "proseNotes": []
+}

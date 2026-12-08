@@ -18,6 +18,8 @@ const read = f => fs.readFileSync(path.join(ROOT, f), 'utf8');
 
 // Recently Englished is editorial: newest first. Prepend when a work ships.
 const RECENT = [
+  // — 2026-12-08 session (DRAFT line, Wilson to read before any deploy; LOCAL BUILD): Thomas Gale's Latin preface (second part) to his 1681 Oxford edition of Eriugena's De divisione naturae, as PL 122 prints it (Testimonia aliquot veterum de Joanne Scoto Erigena): earlier writers on Eriugena, then Gale on his name, works, edition and death; byline Thomas Gale; Floss's note translated.
+  'pl/122/testimonia-aliquot-veterum-de-joanne-scoto-erigena',
   // — 2026-12-08 session (DRAFT line, Wilson to read before any deploy; LOCAL BUILD): the Expositiones in Mysticam theologiam, a fourteenth-century Textus cum glossis on Dionysius's Mystical Theology that Migne prints under Eriugena's name (byline Ps.-Eriugena: the ascription rests on one Vienna codex's title); the Latin lemmata rendered as Latin.
   'pl/122/expositiones-in-mysticam-theologiam-s-dionysii',
   // — 2026-12-08 session (DRAFT line, Wilson to read before any deploy; LOCAL BUILD): John Scottus Eriugena's Latin version of Maximus's Ambigua to John, in Floss's fragment (the preface and the first part only, to PG 91 Latin col. 1115); his Latin rendered as Latin, Floss's notes translated.
