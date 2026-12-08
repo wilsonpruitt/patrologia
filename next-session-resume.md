@@ -1,6 +1,9 @@
 ⏸ **UI change ready, deploy held** (Wilson 2026-12-06): uneven column split (PL 1:1.35, PG 1:1.2; source .93/.9rem) + Computus table overrun fix, committed locally (d0683d22, 103a17bd); ships with the next work's deploy (R3 Ad Thalassium), which still needs its own OK.
 
 ## ▶ 2026-12-07 — MAXIMUS R7 *Vita* + R6 *Acta* LIVE on migne.app (deploy dpl_2wN9PJgRiGSPaxis6wUwPBMcnAqL), englishState ours (both), pushed a8b86e7f
+- ✅ **R8 (2026-12-08):** Ep. ad Thalassium LIVE as the first PL piece record (idno 90001 ← TEI 9284 cols 583D–586B; `data/pl-pieces.json`;
+  englishState lives THERE). Ep. 2 Thomas translated for print (`translate/maximus-r8/print/`). ⬜ End of Ep. 8 waits on Wilson's Persée download.
+  See `translate/maximus-r8/RUN.md`. Rights ruling refined: working transcriptions of copyrighted editions OK on disk, never published.
 - R7 `migne.app/pg/90/vita/` (score `translate/maximus-vita/RUN.md`): 6 chunks, image check R250 P10 M11 ?18, blind read 1 polarity site (fixed). Title «On the Life and Contest of
   Our Venerable Father and Confessor Maximus», byline Anonymous. Combefis's *Notæ ad Vitam* (19) + *Pro elogio* (5) on its cruces page; *Notæ ad Acta* (15) on the Acta's.
 - R6 `migne.app/pg/90/acta/` (shipped earlier today): this deploy removed a live «DRAFT (Wilson to read).» About prefix (cause: `build-site.mjs` run without the work key after

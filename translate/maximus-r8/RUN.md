@@ -60,3 +60,10 @@ Agents three at a time. Deploy / push / englishState each need Wilson's OK.
 **Page check:** Latin + English facing; six anchors `#c583d #c584d #c585a #c585b #c586a #c586b`; both `[sic:]` render as `<span class="sic"><i>hunc</i></span>` / `<i>ad</i>`; byline "Maximus the Confessor"; badge "New English translation"; no DRAFT text; `scan-raw-markers` clean (227 pages).
 **Preflight: 12 of 13 pass.** The one red: **polarity** — "NOT POLARITY-CHECKED: 90001", i.e. the step-4a blind read has not been done (needs a blind reader, not a builder). Record it with `polarity-record.mjs 90001 …` after the read. (Preflight counts 90001 as englished from the English chunk existing, independent of englishState.) Other checks (index freshness, word lookup) were red until `build-site 90001` and `build-lookup.py` finished and are now green.
 **Untracked new files:** `data/index/pl/90001.json`, `data/sentence-align/90001.tsv`.
+
+## SHIPPED 2026-12-08 — 90001 marked ours, deployed dpl_GNXUHMoFL5Bx33PF38sDwnwULsx4, pushed 4f5a00a8 (Wilson: "Mark as ours deploy and push")
+Live: https://migne.app/pl/129/epistula-ad-thalassium-commemoratio/ (200, cruces 200, on landing, blind-read fix live, no DRAFT).
+⬜ OPEN in R8: end of Ep. 8 (Devreesse, RevSR 17 (1937) 34–35) — Persée blocks bots: **Wilson downloads the PDF** from
+https://www.persee.fr/doc/rscir_0035-2217_1937_num_17_1_1714 into `raw/maximus-r8-print/devreesse/dl/`, then transcribe → translate (print only).
+⬜ Ep. 2 Thomas: print-proof item (note 8, Gregory Or. 29.2 vs PG 36.76); vol. I blind read.
+⬜ Wilson question (non-blocking): PL notes phrase-keyed on cruces pages vs "numbered and anchored" rule.
