@@ -1,6 +1,9 @@
 ⏸ **UI change ready, deploy held** (Wilson 2026-12-06): uneven column split (PL 1:1.35, PG 1:1.2; source .93/.9rem) + Computus table overrun fix, committed locally (d0683d22, 103a17bd); ships with the next work's deploy (R3 Ad Thalassium), which still needs its own OK.
 
 ## ▶ 2026-12-07 — MAXIMUS R7 *Vita* + R6 *Acta* LIVE on migne.app (deploy dpl_2wN9PJgRiGSPaxis6wUwPBMcnAqL), englishState ours (both), pushed a8b86e7f
+- ✅ **Eriugena E6 *Versio Ambiguorum* (9183) LIVE 2026-12-08** — Fable pilot adopted (his Latin AS LATIN, E14–E28 in translation-style.md, new `[gr:]` marker
+  in the PL pipeline). Run file `translate/eriugena-versio-ambiguorum/RUN.md` (§6 open items). ⬜ Next: E6 full PRINT version (Tesseract base ready, own go),
+  then the Eriugena queue E1–E5, E7–E9 (`translate/ERIUGENA-QUEUE.md`), each its own go. ⬜ 25 PG tomes skipped by the full-PG Kraken run (no archive.org item).
 - ✅ **R8 (2026-12-08):** Ep. ad Thalassium LIVE as the first PL piece record (idno 90001 ← TEI 9284 cols 583D–586B; `data/pl-pieces.json`;
   englishState lives THERE). Ep. 2 Thomas translated for print (`translate/maximus-r8/print/`). ⬜ End of Ep. 8 waits on Wilson's Persée download.
   See `translate/maximus-r8/RUN.md`. Rights ruling refined: working transcriptions of copyrighted editions OK on disk, never published.
