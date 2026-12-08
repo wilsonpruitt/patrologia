@@ -9,7 +9,7 @@
   "volume": 122,
   "colFirst": "0089D",
   "colLast": "0100D",
-  "sourceWords": 4239,
+  "sourceWords": 4245,
   "sourceNotes": 9,
   "sourcePbMarks": 42,
   "chunkCount": 4,
@@ -38,9 +38,9 @@
         "Willielmus Malmesb. in lib. V de Pontificibus inedito.",
         "[n: (Pag. VII.)] Idem Willielmus in eodem libro."
       ],
-      "words": 915,
+      "words": 922,
       "noteCount": 3,
-      "incipit": "« Te solum omnium acutissimum Galliae transmisit Hibernia."
+      "incipit": "TESTIMONIA ALIQUOT VETERUM DE JOANNE SCOTO ERIGENA. [n:"
     },
     {
       "workIdno": 483,
@@ -63,9 +63,9 @@
         "Johannes de Tritenhem in libro de Scriptoribus ecclesiasticis.",
         "Johannes Lelandus in libro II de Scriptoribus Britannicis."
       ],
-      "words": 974,
+      "words": 973,
       "noteCount": 2,
-      "incipit": "« Petro suo, Willelmus suus, divinae philosophiae participium."
+      "incipit": "« Petro suo, Willelmus suus, divinae philosophiae participium"
     },
     {
       "workIdno": 483,
@@ -124,5 +124,20 @@
       "noteCount": 1,
       "incipit": "Idem v. cl. J. Mabillonius librum de Visione"
     }
-  ]
+  ],
+  "plateNotes": {
+    "source": "data/plate-notes/9174.tsv",
+    "rows": 1,
+    "injected": 1,
+    "byLayer": {
+      "cn": 0,
+      "vl": 0,
+      "fn": 1,
+      "vl-prose": 0
+    },
+    "trimmedAnchor": 0,
+    "headAnchored": 0,
+    "skipped": 0,
+    "sequenceOk": true
+  }
 }

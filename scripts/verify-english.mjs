@@ -216,7 +216,7 @@ for (const c of manifest.chunks) {
   for (const m of [...lat.body.matchAll(vlRe)])
     if (!/^[0-9]+\*?\+? \| \S/.test(m[1])) errs.push(`${name}: [vl: ${m[1]}] is malformed — the form is [vl: <Floss's raised number>[+ if prose] | <his note>]`);
   for (const m of [...lat.body.matchAll(fnRe)])
-    if (!/^[a-z] \| \S/.test(m[1])) errs.push(`${name}: [fn: ${m[1]}] is malformed — the form is [fn: <Floss's raised letter> | <his note>]`);
+    if (!/^(?:[a-z]|\*) \| \S/.test(m[1])) errs.push(`${name}: [fn: ${m[1]}] is malformed — the form is [fn: <Floss's raised letter, or * outside any sequence> | <his note>]`);
 
   // 9d. [gr: …] — E19 (Eriugena E6, 9183): "Migne's Greek ‹Greek words›, "gloss"" at the point where the
   // Latin and the Greek part company. ENGLISH-ONLY, the mirror of Pattern 16 [lat:] (PG only): it needs no

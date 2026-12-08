@@ -134,7 +134,7 @@ for (const [i, line] of lines.slice(1).entries()) {
   const layer = (hasLayer && (layerCell || '').trim()) || 'cn';
   if (!LAYERS.has(layer)) layerErrors.push(`line ${i + 2}: layer "${layer}" is not cn / vl / fn`);
   else if ((layer === 'vl' || layer === 'vl-prose') && !/^[0-9]+\*?$/.test(note_no)) layerErrors.push(`line ${i + 2}: a [vl:] key is Floss's raised number (optionally starred, e.g. 14*: outside any sequence), not "${note_no}"`);
-  else if (layer === 'fn' && !/^[a-z]$/.test(note_no)) layerErrors.push(`line ${i + 2}: an [fn:] key is Floss's raised letter, not "${note_no}"`);
+  else if (layer === 'fn' && !/^(?:[a-z]|\*)$/.test(note_no)) layerErrors.push(`line ${i + 2}: an [fn:] key is Floss's raised letter (or a lone * outside any sequence), not "${note_no}"`);
   rows.push({ line: i + 2, page, col, note_no, note_text, anchor: anchor_words || '', found: (anchor_in_our_latin || '').trim(), layer });
 }
 if (layerErrors.length) { for (const e of layerErrors) console.error(`  ⛔ ${e}`); process.exit(1); }
@@ -181,7 +181,9 @@ for (const r of rows) {
   // our text and is cut out like Floss's letters; a bare glyph in the anchor means the TEI has it.
   const letterAbsent = r.layer === 'cn' && /^[a-z]$/.test(r.note_no) && !MARKER_LETTER.test(r.anchor) && MARKER_FN.test(r.anchor);
   const isLetterKey = r.layer === 'cn' && /^[a-z]$/.test(r.note_no) && !letterAbsent;
-  const m = r.layer === 'fn' || letterAbsent ? r.anchor.match(MARKER_FN)
+  // ⭐ fn '*' (2026-12-08, 9174 0096A): a Floss NOTA keyed by an asterisk, outside any sequence; the anchor shows a bare raised *.
+  const m = r.layer === 'fn' && r.note_no === '*' ? r.anchor.match(MARKER_ASTERISK)
+          : r.layer === 'fn' || letterAbsent ? r.anchor.match(MARKER_FN)
           : /^\*{1,3}$/.test(r.note_no) ? r.anchor.match(MARKER_ASTERISK)
           : isLetterKey ? r.anchor.match(MARKER_LETTER)
           : r.anchor.match(MARKER_IN_ANCHOR);

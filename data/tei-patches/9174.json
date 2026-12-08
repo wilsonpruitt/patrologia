@@ -1,0 +1,33 @@
+{
+ "note": "Corrections to the Corpus Corporum TEI for 9174 (Testimonia aliquot veterum de Joanne Scoto Erigena, PL 122), applied by chunk-work.mjs BEFORE the transform. Corrections to the DIGITIZATION only. Merged 2026-12-08 from stint E2 (data/briefs/9174-PENDING-TEI-PATCHES-0000.md), patches 1-4. NOT filed: 0096A sequuta->secuta (declined by the coordinator: orthographic, the print's own spelling; the English is identical either way); 0095C Menenensis/Mene-densis (both printings defective, E11/E12, crux only).",
+ "patches": [
+  {
+   "work": "9174 Testimonia aliquot veterum de Joanne Scoto Erigena (PL 122)",
+   "col": "0089D",
+   "find": "<div1>\n<div>\n          <pb n=\"0089D\"/>",
+   "replace": "<div1>\n<div>\n<head type=\"book-title\">TESTIMONIA ALIQUOT VETERUM DE JOANNE SCOTO ERIGENA.</head>\n          <pb n=\"0089D\"/>",
+   "why": "TEXT LOST FROM THE DIGITIZATION (E13 heads ruling; 21405 banner precedent). The plate prints the two title lines centred across both columns below the end of Gale's preface, above the (Pag. v.) line: read at archive n81 and Princeton PA89. Placed INSIDE the first inner <div> (not before it): a book-title head directly under <div1> falls into an empty unit of its own and the chunker drops it."
+  },
+  {
+   "work": "9174 Testimonia aliquot veterum de Joanne Scoto Erigena (PL 122)",
+   "col": "0089D",
+   "find": "transmisit\nHibernia. » Ironice.",
+   "replace": "transmisit\nHibernia ». Ironice.",
+   "why": "PLATE READ 2026-12-08: n81 and Princeton PA89 set the full stop AFTER the closing guillemet (Pattern 8)."
+  },
+  {
+   "work": "9174 Testimonia aliquot veterum de Joanne Scoto Erigena (PL 122)",
+   "col": "0092B",
+   "find": "qua S. Aldeimum,",
+   "replace": "qua S. Aldelmum,",
+   "why": "PLATE READ 2026-12-08: n82 (right column, band B) prints S. Aldel-|mum across the line break, Princeton PA91 the same; Aldeimum is a non-word, the same name prints Aldelmi six lines above: digitization slip."
+  },
+  {
+   "work": "9174 Testimonia aliquot veterum de Joanne Scoto Erigena (PL 122)",
+   "col": "0092B",
+   "find": "participium. » .",
+   "replace": "participium ».",
+   "why": "PLATE READ 2026-12-08: n82 (right column, band B, salutation of the Codex Thuaneus letter) and Princeton PA91 print participium ». with no point before the guillemet."
+  }
+ ]
+}
