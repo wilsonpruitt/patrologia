@@ -1,6 +1,6 @@
 # GLOSSARY — Eriugena, *Versio Ambiguorum S. Maximi* (E6, idno 9183; print: the whole version)
 
-> **DRAFT, Fable pilot 2026-12-08. Not binding until Wilson rules on `PILOT.md`.** Built from the pilot slice
+> **ADOPTED (Wilson 2026-12-08, "All as recommended"): rulings E14–E28 are in `translation-style.md`.** Built from the pilot slice
 > (S1–S4, about 710 words) and CONTEXT §3. A ⬜ line is a proposal: use it, report it.
 > E4's table in `translation-style.md` binds first (natura, theoria, theophania, deificatio, inhumanatio,
 > substantia / persona, Verbum, Gregorius theologus, *sanctus / beatus* + name).

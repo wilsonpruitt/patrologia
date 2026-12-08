@@ -1,6 +1,6 @@
 # TRANSLATOR CARD — Eriugena, *Versio Ambiguorum S. Maximi* (E6, idno 9183; PL 122.1193–1222B)
 
-> **DRAFT, Fable pilot 2026-12-08. Not binding until Wilson rules on `PILOT.md` (rulings E14–E28, questions 1–13).**
+> **ADOPTED (Wilson 2026-12-08, "All as recommended"): rulings E14–E28 are in `translation-style.md`.**
 > The coordinator rewrites the ⬜ lines after the ruling and removes this box.
 
 Read in this order: this card → `GLOSSARY.md` (this folder) → `translation-style.md` § "Eriugena — register rules" E1–E13 and Patterns 7, 8, 17 → `PILOT.md` §1 (the anchor samples) → `SETUP.md` §2 (plate maps) and `CROSSWALK.tsv`.

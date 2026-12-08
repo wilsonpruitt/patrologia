@@ -47,3 +47,7 @@ Proposed rulings (Wilson adopts or changes):
 - E28 Address by Pattern 17 and the printed capitals.
 13 questions for Wilson in PILOT §6. Corrections to SETUP: *id est curis* is Maximus's own gloss (ἤτοι ταῖς φροντίσι), not Eriugena's patch; S4 carries four Floss notes (n647 c; n648 a, b, c).
 Plate: archive leaves n635–n638, n647, n648 and PG 91 pp. 589, 610 read; Google second witness NOT opened, so the one-letter calls (*archiepiscopo*, *eum* for TEI *cum*, *καταφατικὴ*, *ipse*) are candidates. Not touched: translation-style.md, src/english, builders, data/. No commit.
+
+## 2a. RULED — Wilson 2026-12-08: "All as recommended"
+Convention A (Latin as Latin); E14–E28 into `translation-style.md` § Eriugena; all 13 questions as the pilot answered; CARD + GLOSSARY adopted.
+Next: 3a `[gr:]` builder work (Sonnet: verify-english, build-work-page, scan-raw-markers, index/cruces) ∥ 3b translation (Opus stints, every leaf at the plate, `[gr:]` from day one).

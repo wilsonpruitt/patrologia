@@ -532,6 +532,55 @@ is possible, carry the non-word literally as Pattern 7 says.
   lines (one per line, in plate order) and render as the banner above the work. The title is translated in
   the English banner; shelfmarks, sigla and the bibliographic citation are carried verbatim.
 
+### E14–E28. Eriugena's Latin VERSIONS (class C: E6 *Versio Ambiguorum*, E8 *Versio Dionysii*) — his Latin as Latin, `[gr:]` (Wilson, 2026-12-08: "All as recommended")
+
+Adopted from the Fable convention pilot `translate/eriugena-versio-ambiguorum/PILOT.md` (§2 shows the rejected "window on his Greek" convention on the same lines). They extend E1–E13; nothing relaxes Patterns 7–19. They bind E6 (web and print) and E8 (with a 300-word check slice at E8 setup). Wilson's answers to the pilot's 13 questions, all as recommended: *pueris* "children"; *animus*/*mens* both "mind" (the one logged exception), *intellectus* "intellect"; *Sermo* of the Son "the Speech" (settle at the plate); print reuses the web English for cols 1062–1117 noting PG's differing readings; print apparatus = Gale's notes, web = Floss's; Ambiguum numbers = page furniture only; each chapter links its Ambiguum in the Maximus English; *resolutio* = crux only; PG 91 cited by the GREEK column, saying "Greek"; `[gr:]` written from day one, no ship until the builders handle it.
+
+**E14. Latin as Latin.** The English renders what Eriugena's Latin says to a reader of the Latin, never what the Greek behind it says.
+*Worked:* 1197C *gravatus pueris* → "weighed down by children"; not "fetters" (πέδαις). Floss's note carries the Greek.
+
+**E15. Smoothing stops at what English requires.** Word order, articles, a pronoun object, a resolved participle are English's; a repaired agreement, a supplied verb, a connective of sense are not. A word the Latin lacks and English cannot do without goes in [square brackets].
+*Worked:* 1199A *sensibus conferendo, quam ad Deum ferendo* → "carrying it along with the senses [rather] than carrying it toward God"; 1218D *principali animae* → "the principal [part] of the soul".
+
+**E16. The Greek may choose, never supply.** Where the Latin word or construction honestly bears two senses, the Greek decides between them; it never gives the English a sense the Latin words cannot bear.
+*Worked:* 1200C *virtutem … naturalem* → "a natural power" (δύναμιν chooses between *virtue* and *power*). 1198A *relinqueretur* stays "were left"; it does not become "be supposed" (ὑποληφθῇ).
+
+**E17. Latin that will not construe is rendered as it stands, with a `[gr:]`, and takes no `[sic:]`.** The words are put into English in the order English allows and left unrepaired; the note gives Migne's Greek. A calque is not a printer's fault and accuses no one. (A one-letter printing fault is E12 and E26, not this.)
+*Worked:* 1198D *possibili hominibus … in divina summitate* (no verb) → "on the divine summit possible to men", with note 10. For *de potestatis* (PG 91 col. 1400, print edition): both words rendered, "from … of power", never silently "of essence"; the note gives ἐξ οὐσίας / ἐξουσίας. That passage is outside this pilot and was not read at the plate.
+
+**E18. His additions, omissions and other Greek are his text.** They are rendered in the running English without brackets and without correction; a note says Migne's Greek lacks or differs.
+*Worked:* 1200C *qui sacram divinorum nobis mysteriorum scientiam sacre introduxerunt* is translated in line; Floss's note c says the Greek lacks it.
+
+**E19. `[gr: …]`, a new English-only marker, the mirror of Pattern 16.** Form: `[gr: Migne's Greek ‹Greek words›, "gloss"]`, at the point of divergence, the Greek verbatim from `src/greek` checked at the PG plate, the gloss in the wording of our Maximus English. **It fires on two tests only:** (1) the Latin asserts something a reader of the Greek would not take away (a different fact, doctrine, polarity, name, an added or missing clause); (2) the Latin does not construe and the Greek shows why. It does **not** fire on his habitual equivalents (those go in the GLOSSARY), nor where a Floss or Gale note on that word already gives the Greek. Each `[gr:]` gets a `cruces.md` line with the PG column.
+*Worked:* 1198B "changing the latter into charity and the former into joy `[gr: Migne's Greek τὸν μὲν εἰς ἀγάπην, τὴν δὲ εἰς χαράν, "the one (anger) into love and the other (desire) into joy"]`". Not fired: 1219B *famulari* for οἰκειῶσαι.
+
+**E20. Name whose Greek, and never state a misreading as a fact.** A note says "Migne's Greek", never "the Greek". It says his Latin "answers" or "would answer" a word, never "he misread". Before writing any such note the stint reads PG 91's *Variae lectiones* for that line; where ed. Gal., cod. Gud. or the *apographum* carries the reading his Latin implies, the note says so.
+*Worked:* 1199D *habitum*: "answers ἕξιν, which Migne records as the reading of ed. Gal." Not: "he mistook ἕξειν for ἕξιν".
+
+**E21. Floss's NOTAE are carried whole, as he wrote them (E10 applied to notes that argue from the Greek).** Translated in full, abuse included (Pattern 7); his Greek verbatim as he prints it, even where it is not Migne's; his Latin gloss of it translated; his corrections never enter the English text. The Greek letters are controlled against PG 91's Greek column and *Variae lectiones* (the archive copy of PL 122 is 1-bit and cannot settle an accent). Where his Greek is not Migne's, the `[nt:]` is followed by a `[gr:]` saying so.
+*Worked:* n638 b → "In the Greek, περικινηθέντα. Perhaps he had read προκινηθέντα. J. Scotus saw nothing at all here …" then `[gr: Migne prints παρακινηθέντα and records περικινηθέντα as the reading of ed. Gal.]`.
+
+**E22. Vocabulary is chosen from the Latin word; the Maximus English is shared where it is also a natural English for that Latin.** The test: *would a translator with no Greek in view accept the ruled Maximus word for this Latin word?* Yes: use it, so the two Englishes can be laid side by side. No: his word wins and the GLOSSARY records the pair. Two Latin words for one Greek word stay two English words.
+*Worked:* shared: *motus* motion, *passio* passion, *habitus* habit, *concupiscentia* desire. His: *furor* fury (θυμός, ours "anger"), *actio* action (πρᾶξις, ours "practice"), *caritas* charity (ἀγάπη, ours "love"), *operatio* operation (ἐνέργεια, ours "activity"). Two for one: *voluptas* pleasure in the head of Cap. VII, *delectatio* delight in its text (ἡδονή both times).
+
+**E23. λόγος: render the word he chose.** *Verbum* the Word; *verbum* word; *sermo* speech, or discourse where it is an oration; *ratio* reason, *rationes* reasons, "account" only in *rationem reddere*; *Scriptura* Scripture. Never "principle", and never harmonised to the choice our Maximus English made at the same place. His choice is a reading of the passage and is the thing being translated.
+*Worked:* 1198A *sermonem excelsum excelsus supereminet intellectus* → "a lofty intellect rises above lofty speech". 1196B *in aeternis suis rationibus* → "in his eternal reasons".
+
+**E24. A Greek word he left untranslated stays untranslated.** In Greek script it follows E3, in the case he wrote. Declined in Latin letters and not glossed (*archetypiam*), it is carried in italics in its nominative (*archetypia*) with one note at first use, unless E4 already fixes an English (theophany, hierarchy, *theoria*).
+*Worked:* 1196A "What shall I say of the καταφατικὴν and ἀποφατικὴν θεολογίαν". Print edition: "the *archetypia*".
+
+**E25. The lemma is Eriugena's Latin of Gregory, and the heads are PL 122's.** The lemma is rendered as printed, italic as printed, with no quotation marks (Pattern 6) and never corrected toward Gregory. *CAPITULUM n* → "CHAPTER n" with its rubric as printed. The Ambiguum number is not put in the text; it belongs to the page furniture (crosswalk).
+*Worked:* "CHAPTER I. FROM THE DISCOURSE ON HOSPITALITY. On this: *I spare it as a fellow-worker …*"
+
+**E26. E11 extended to PG 91's Latin column.** PG 91 reprints this version from Gale, collated with Floss: it is a second printing. Where PL 122 fails to construe by a letter or two and PG 91 prints the construing form, the English follows the construing form and the crux records both; no `[sic:]`. It never runs the other way for sense, and it applies only to forms read at both plates.
+*Worked:* 1219B PL *ipse* (plate) against PG *ipsi*, with *sancti … intellexerunt*: English "themselves". (PG's reading here is from OCR; the stint reads the plate before relying on it.)
+
+**E27. Our Maximus English is cited, not borrowed.** No sentence is lifted from it: it translates another text. The gloss inside a `[gr:]` uses its wording, so the two editions agree about what the Greek says. Each chapter is cross-referenced to its Ambiguum in the Maximus English; the Maximus text is linked, never re-hosted.
+*Worked:* note 8's gloss "having made myself simple toward God by an undivided identity of inclination" is `maximus-confessor-ambigua/0006` ⟦p1⟧⟦s1⟧ verbatim.
+
+**E28. Address follows Pattern 17 and the printed capitals.** Charles is *Vos*: "You / Your" where PL capitalises, "you / your" where it does not. John of Cyzicus is *vos*: "you". A singular (*arbitreris, probatissime*) is "thou". The superlatives of address are kept at full weight; *Εὐσεβέστατε Regum* keeps its Greek (E3; Floss's note a on n636 says he "affects Greek, as elsewhere").
+*Worked:* 1195A *orthodoxissime Regum, servulo vestro* → "most orthodox of Kings … your little servant".
+
 ## Martyrologies — calendar headings (Wilson, 2026-09-21)
 
 Set for the Usuardus pilot (9198 + 9215, one work split across PL 123/124) and binding on every
