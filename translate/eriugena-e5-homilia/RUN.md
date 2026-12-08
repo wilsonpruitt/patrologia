@@ -25,3 +25,6 @@ Left as is: the Latin anchor falls mid-sentence inside a clause the English reor
 
 ## Coordinator: 283B anchor (2026-12-08)
 The builder emits anchor ids only in body text, so [0283B] (in the preamble after the banner) had no target. TEI patch now places <pb 0283B> at the start of the first <p> (data/tei-patches/9182.json, second 0283B patch); English moved to match. ⚠ A full re-chunk of 9182 re-introduces "(cont.)" heads in 0001–0003 (the chunker adds them); only 0000 was taken from this re-chunk. If 9182 is ever re-chunked, restore 0001–0003 heads:[] or add matching English heads.
+
+## SHIPPED 2026-12-08 — 9182 ours, deployed dpl_G5DW62PFzZnyVRvWyWKrMNN61nPs (Wilson: "Approve all four")
+Open: 0294A [cj:] visibilibus wants Jeauneau / the Alençon codex.
