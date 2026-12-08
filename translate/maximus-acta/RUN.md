@@ -359,3 +359,8 @@ Scaffolds `ac-013/014/015/017/018.md` + `.lines.tsv` patched IN PLACE (backups o
 
 ## ✅ Blind fixes + rebuild DONE 2026-12-07 (Sonnet; LOCAL, nothing deployed, pushed or committed)
 English: BLIND-FIXES 1-4, 6-9, 12, 13 applied to ac-002/003/010/014/015b/016/018 (T notes 16 of ac-003, 19 of ac-015b, 12 of ac-016, 28 of ac-014, 12 of ac-010 reworded; no note added, no renumbering). Greek: ac-tables skips any table reading holding «…»; hand patches p0069.1 (one title paragraph), p0072.55, p0095.1 (σαι τὸν, plate), p0107.1 (θεορῆμον, one ρ, plate), p0082.4 (ἔστι kept); p0068.40 and p0106.37 left as printed. Latin: LATIN-HAND p0098.L.56 row removed (foot lines doubled), hand rows p0101.L.02 *Lazicæ*, p0097.L.10 *incœptam*, p0103.L.11 *prædixisset*, p0097.R.21 *aut*; LATIN-RESIDUE-FIXES: Plutimi, eleemosymis removed, przbyteri→præbyteri, Jantur→lantur (propa-|lantur); kt-apply-latin ACTA: line-end «word -» closed to «word-» (cause of [0190] four lines late). Chain rerun; polarity recorded (1 site); preflight 12/12.
+
+## ⚠ 2026-12-07 (post-ship) — kt-apply `plate=` doubling bug found by R7's blind read; the LIVE *Acta* has it too
+Coordinator plate-read (OURS p85, p93): Migne prints «τυπω-|θέντα» and «Τὸ | γὰρ Θεῖον» ONCE; the shipped Greek doubles both (0008, 0013). English unaffected.
+Repair agent (Sonnet) LAUNCHED: fix + audit all multi-token `plate=` rows + rebuild (English and page otherwise identical) + Part B scan of the other shipped kt works (report only).
+Ships with R7's deploy (Wilson's OK owed).
