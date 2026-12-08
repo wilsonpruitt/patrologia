@@ -119,7 +119,9 @@ function pieceRecord(p) {
     colFirst: normCol(p.from),
     colLast: normCol(p.to),
     cpl: null,
-    translation: { workStatus: null, englishState: null },
+    // englishState is read from the PIECE entry in data/pl-pieces.json — that file is the source of truth for a piece, and
+    // `--pieces-only` regenerates the record from it, so a flag written only into works.json would be wiped silently.
+    translation: { workStatus: null, englishState: p.englishState ?? null },
     texts: [{
       idno: id, title: p.title, indexName: `${p.title} (piece of text ${p.parent}, cols ${normCol(p.from)}-${normCol(p.to)})`,
       words: p.words, volume: p.volume, colFirst: normCol(p.from), colLast: normCol(p.to),
