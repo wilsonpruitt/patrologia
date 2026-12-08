@@ -184,4 +184,16 @@ Terms listed by the stints (not previously in this file):
 | voluptas (head, Cap. VII) · delectatio (text) | ἡδονή (both) | pleasure · delight |
 | rationem facere | | making (no) account (idiom extension of *rationem reddere*; human to confirm) |
 
+Added by the E6 blind-fix pass (2026-12-08; `BLIND-FIXES.md`):
+
+| Latin | Greek | English here |
+|---|---|---|
+| absolutus (predicate, no "from"-complement: 1214A, 1214C *non absoluta / absolutum per generationem*) | ἄφετος | absolute (set against *ad aliquid* "relative"); never "absolved" (reads as forgiveness of sin) |
+| absolutus / absolvere + ablative of separation (1219D *motu … absolutum*; 1214D Cap. IV *absolvisse ab … habitu*) | ἀπολῦσαι | loosed / loose (from) |
+| absolute (adverb) | | absolutely (unchanged) |
+| alienare (1215A–B *ad alienandum*; 1218A *alienantur*) | ἀλλοιοῦσθαι (1215A–B) | alienate (never "alter": E16) |
+| poenam repetere (1215C) | ἀπαιτούμενοι | take up again the penalty (never "pay": E16) |
+| Deo amabilis (1197C) | θεοφιλής | dear to God (never "God-loving") |
+| inconversibiliter (1200B as well) | ἀπαρατρέπτως | unconvertibly (row above now applied at 1200B too) |
+
 A term not listed: choose from the Latin by the test above, keep it, and name it in the stint report with the Greek behind it.
