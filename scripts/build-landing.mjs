@@ -369,7 +369,8 @@ for (const series of ['pl', 'pg']) {
       const page = path.join(seriesDir, vol, slug, 'index.html');
       if (!fs.existsSync(page)) continue;
       const html = fs.readFileSync(page, 'utf8');
-      const t = html.match(/<title>(.*?), (.*?) — P[LG] \d+, \d+–\d+ · Migne<\/title>/);
+      let t = html.match(/<title>(.*?), (.*?) — P[LG] \d+, \d+–\d+ · Migne<\/title>/);
+      if (!t) { const bare = html.match(/<title>(.*?) — P[LG] \d+, \d+–\d+ · Migne<\/title>/); if (bare && /<meta name="migne-pg-key" content="maximus-confessor-vita">/.test(html)) t = [bare[0], 'Auctor incertus', bare[1]]; }   // the anonymous Life: a bare title (build-work-page-pg), author as the registry holds it
       if (!t) { console.error(`cannot parse <title> of ${page}`); process.exit(1); }
       const anchors = [...new Set([...html.matchAll(/id="c(\d+[a-d]?)"/g)].map(m => m[1]))];
       if (!anchors.length) { console.error(`no column anchors in ${page}`); process.exit(1); }
