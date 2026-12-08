@@ -1837,6 +1837,20 @@
    "coverage": "full",
    "notes_recovered": 2,
    "notes_placed": 2
+  },
+  {
+   "idno": "9183",
+   "series": "pl",
+   "volume": 122,
+   "tier": 3,
+   "coverage": "partial",
+   "columns": "1193-1222B (leaves n635-n649, archive patrologiaecurs113unkngoog, leaf = (col+77)/2 in this range)",
+   "method": "Setup spot check 2026-12-08 (E6 Setup, Sonnet): foot of EVERY leaf n635-n649 viewed on the archive copy, corners read first (n635/n649 also on Google Princeton YkVOAAAAYAAJ, pg=PA1193/PA1221). Floss's layer is NOTAE (lettered, restarts per page, Greek-heavy, collating Eriugena against the Greek); NO VARIAE LECTIONES on any 9183 column (copy-text is Gale's printing of Mabillon's copy, no codex sigla). NOTAE notes were counted and inventoried, NOT transcribed or placed: that is the translating stints' job, page by page, keys read in the running text at the plate.",
+   "result": "0 vl rows. NOTAE inventory 45 notes on 13 of 15 leaves: n635 1, n636 5, n637 5, n638 3, n639 7, n640 4, n641 1, n642 3, n643 2, n646 4, n647 3, n648 6, n649 1. Checked zeros (no foot rule at all): n644, n645. n635 and n649 also carry foot notes that belong to the NEIGHBOUR works (9184 VL x5 + NOTAE a,b on n635; 9185 VL + NOTAE a,b on n649): not ours, hand to E8 / E4. Detail: translate/eriugena-versio-ambiguorum/SETUP.md.",
+   "why_partial": "Layer found and sized but not recovered: 45 NOTAE keys still to be read in the running text. Recover them all (one visit per leaf) before shipping.",
+   "verified": "2026-12-08",
+   "notes_recovered": 0,
+   "notes_placed": 0
   }
  ],
  "fields": {
