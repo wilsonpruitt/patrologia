@@ -1,0 +1,144 @@
+{
+ "_note": "Stint C plate reads for 9180 (chunks 0010-0014, cols 0160A-0178B). Merge into data/plate-reads.json works.9180.reads[]. Floss rows in data/briefs/9180-PLATE-NOTES-0010.tsv (284 rows: 269 vl, 14 vl-prose, 1 fn). A dry run in a scratch copy of the tree placed 284/284 and verify-english then passed 0010-0014 (note-marker parity included). The real tree was NOT injected. n116 is shared with stint B (its col 159 keys 1-23 are B's; only col 160, keys 24-31, read and taken here); n125 is shared with stint D (cols 177A-178B and keys 1-14 only).",
+ "series": "pl",
+ "volume": 122,
+ "scan": "archive.org patrologiaecurs113unkngoog, https://archive.org/download/patrologiaecurs113unkngoog/page/n<LEAF>.jpg (4309x6684). One leaf at a time to the stint scratchpad, cropped locally with PIL, leaf and crops deleted after use.",
+ "page_map": "leaf = (odd column + 73)/2 HOLDS throughout: n116=159/160, n117=161/162, n118=163/164, n119=165/166, n120=167/168, n121=169/170, n122=171/172, n123=173/174, n124=175/176, n125=177/178. Corners read on every leaf.",
+ "second_witness": "NOT CONSULTED. The Google Books Princeton YkVOAAAAYAAJ signed-src fetch was refused by this session's permission classifier and was not retried or worked around. Every read here is the archive copy alone. No [sic:] fired; the four TEI patches are word-level (a dittography, two lost words, a lost letter) and the five [var:] multi-word; the coordinator may want PA160-PA178 fetched before ship. VL 23 on n124 is partly illegible on the archive copy and was not guessed.",
+ "reads": [
+  {
+   "from": "0160A",
+   "to": "0160D",
+   "depth": "full",
+   "date": "2026-12-08",
+   "page": "n116",
+   "source": "archive n116, corners 159/160 read; NO second witness (see second_witness). Columns read in strips at ~0.72x, foot cropped full width (halves or line by line); tesseract-lat column OCR diffed against the twin on every leaf as a cross-check (n116-n121 retroactively).",
+   "found": "col 160 (0160A-0160D) read in 5 strips @0.6 + bottom; 159D last line (chunk-0010 opening 'Hactenus de provida ... animi') read: no key. CHECKED ZERO word divergences col 160. VL foot full width: keys 1-23 in col 159 (stint B's), 24-31 col 160 placed. NOTAE: none on page (checked zero)."
+  },
+  {
+   "from": "0161A",
+   "to": "0162D",
+   "depth": "full",
+   "date": "2026-12-08",
+   "page": "n117",
+   "source": "archive n117, corners 161/162 read; NO second witness (see second_witness). Columns read in strips at ~0.72x, foot cropped full width (halves or line by line); tesseract-lat column OCR diffed against the twin on every leaf as a cross-check (n116-n121 retroactively).",
+   "found": "both cols, 5 strips each @0.75; foot 3 bands x 2 halves @0.7. CHECKED ZERO word divergences. VL 1-42 placed; 33 is vl-prose (Floss on Corderius's Greek). NOTAE: none (checked zero). Plate prints *formicam* 0162B as ours."
+  },
+  {
+   "from": "0163A",
+   "to": "0164D",
+   "depth": "full",
+   "date": "2026-12-08",
+   "page": "n118",
+   "source": "archive n118, corners 163/164 read; NO second witness (see second_witness). Columns read in strips at ~0.72x, foot cropped full width (halves or line by line); tesseract-lat column OCR diffed against the twin on every leaf as a cross-check (n116-n121 retroactively).",
+   "found": "both cols 5 strips @0.75 + bottom line; foot 4 bands x2 @0.7. ONE divergence: 0163A our *sufficientem., strenuam* — plate *sufficientem ³, strenuam*: the stray point is the digitized key (patch). Otherwise CHECKED ZERO. VL 1-35 placed; 7 vl-prose. NOTAE: none (checked zero)."
+  },
+  {
+   "from": "0165A",
+   "to": "0166D",
+   "depth": "full",
+   "date": "2026-12-08",
+   "page": "n119",
+   "source": "archive n119, corners 165/166 read; NO second witness (see second_witness). Columns read in strips at ~0.72x, foot cropped full width (halves or line by line); tesseract-lat column OCR diffed against the twin on every leaf as a cross-check (n116-n121 retroactively).",
+   "found": "both cols 5 strips @0.75 + lower body 2 strips each; foot 3 bands x2 @0.7. CHECKED ZERO word divergences. VL 1-27 placed; 22 vl-prose (B* marginal sentence). NOTAE: none (checked zero)."
+  },
+  {
+   "from": "0167A",
+   "to": "0168D",
+   "depth": "full",
+   "date": "2026-12-08",
+   "page": "n120",
+   "source": "archive n120, corners 167/168 read; NO second witness (see second_witness). Columns read in strips at ~0.72x, foot cropped full width (halves or line by line); tesseract-lat column OCR diffed against the twin on every leaf as a cross-check (n116-n121 retroactively).",
+   "found": "both cols 6 strips @0.72; foot 4 bands x2 @0.7. CHECKED ZERO word divergences. VL 1-34 placed; 7, 30 vl-prose. NOTAE: none (checked zero). Cant 1:11 *nardus in ea* plate-clean ([var:])."
+  },
+  {
+   "from": "0169A",
+   "to": "0170D",
+   "depth": "full",
+   "date": "2026-12-08",
+   "page": "n121",
+   "source": "archive n121, corners 169/170 read; NO second witness (see second_witness). Columns read in strips at ~0.72x, foot cropped full width (halves or line by line); tesseract-lat column OCR diffed against the twin on every leaf as a cross-check (n116-n121 retroactively).",
+   "found": "both cols 6 strips @0.72; foot 3 bands x2 @0.7. CHECKED ZERO word divergences. VL 1-28 placed (1-6 chunk 0011, 7-28 chunk 0012); 26 vl-prose. NOTAE: none (checked zero)."
+  },
+  {
+   "from": "0171A",
+   "to": "0172D",
+   "depth": "full",
+   "date": "2026-12-08",
+   "page": "n122",
+   "source": "archive n122, corners 171/172 read; NO second witness (see second_witness). Columns read in strips at ~0.72x, foot cropped full width (halves or line by line); tesseract-lat column OCR diffed against the twin on every leaf as a cross-check (n116-n121 retroactively).",
+   "found": "both cols 6 strips @0.72; foot 4 bands x2 @0.7. TWO divergences: 0171C our twin lost *expressius* (plate *vel ut ¹⁴ expressius transfertur*; patch; found by the OCR diff); and 0171A our *neque valet neque valet neque vult* — plate *neque valet neque vult* (our twin's dittography; patch). VL 1-36 placed; 4 vl-prose. NOTAE: none (checked zero). Floss's bracket *[dicit]* (0171A) is on the plate, keyed VL 1."
+  },
+  {
+   "from": "0173A",
+   "to": "0174D",
+   "depth": "full",
+   "date": "2026-12-08",
+   "page": "n123",
+   "source": "archive n123, corners 173/174 read; NO second witness (see second_witness). Columns read in strips at ~0.72x, foot cropped full width (halves or line by line); tesseract-lat column OCR diffed against the twin on every leaf as a cross-check (n116-n121 retroactively).",
+   "found": "both cols 6 strips; foot VL 5 bands x2; NOTAE full width. ONE divergence: 0173C *unformia* (ours) vs plate *uniformia* (patch). VL 1-32 placed (27 vl-prose). NOTA a placed (fn, chapter III head). OCR diff clean otherwise."
+  },
+  {
+   "from": "0175A",
+   "to": "0176D",
+   "depth": "full",
+   "date": "2026-12-08",
+   "page": "n124",
+   "source": "archive n124, corners 175/176 read; NO second witness (see second_witness). Columns read in strips at ~0.72x, foot cropped full width (halves or line by line); tesseract-lat column OCR diffed against the twin on every leaf as a cross-check (n116-n121 retroactively).",
+   "found": "both cols 6 strips; foot line by line. ONE divergence: 0175B lemma our *ut optima, τελεταρχικά* — plate *ut optima, ut τελεταρχικά* (our twin lost *ut*; patch; OCR diff flagged it). Otherwise clean ( lacuna dots and Floss's bracketed note at 0176B on the plate as in our twin; 0176A *Sanguis Christi filii ejus, Patris videlicet, mundat nos ab omni delicto* as our twin). VL 1-27 placed (15, 21 vl-prose); VL 23's reading partly illegible on the archive copy. No NOTAE (checked zero)."
+  },
+  {
+   "from": "0177A",
+   "to": "0178B",
+   "depth": "full",
+   "date": "2026-12-08",
+   "page": "n125",
+   "source": "archive n125, corners 177/178 read; NO second witness (see second_witness). Columns read in strips at ~0.72x, foot cropped full width (halves or line by line); tesseract-lat column OCR diffed against the twin on every leaf as a cross-check (n116-n121 retroactively).",
+   "found": "left col 6 strips, right col strips R0-R2 only (through 178B, end of our range; 178C-D not read by this stint, D's); foot line by line. SEAM with stint D: took VL 1-14 (cols 177A-178B) only; VL 15ff. left to D. Collation 177-178B: checked zero (OCR diff clean; Greek ἐπηρμένων/ἐπάρω/ἐπαίρω as our twin)."
+  }
+ ],
+ "variae_lectiones": "see data/briefs/9180-PLATE-NOTES-0010.tsv (284 rows: n116 24-31, n117 1-42, n118 1-35, n119 1-27, n120 1-34, n121 1-28, n122 1-36, n123 1-32 + NOTA a, n124 1-27, n125 1-14; all placed in the dry run). No starred keys met in this range.",
+ "unplaced_starred_keys": [],
+ "floss_notae": [
+  {
+   "leaf": "n116",
+   "status": "CHECKED ZERO: no NOTAE rule on this page (foot cropped full width)."
+  },
+  {
+   "leaf": "n117",
+   "status": "CHECKED ZERO: no NOTAE rule on this page (foot cropped full width)."
+  },
+  {
+   "leaf": "n118",
+   "status": "CHECKED ZERO: no NOTAE rule on this page (foot cropped full width)."
+  },
+  {
+   "leaf": "n119",
+   "status": "CHECKED ZERO: no NOTAE rule on this page (foot cropped full width)."
+  },
+  {
+   "leaf": "n120",
+   "status": "CHECKED ZERO: no NOTAE rule on this page (foot cropped full width)."
+  },
+  {
+   "leaf": "n121",
+   "status": "CHECKED ZERO: no NOTAE rule on this page (foot cropped full width)."
+  },
+  {
+   "leaf": "n122",
+   "status": "CHECKED ZERO: no NOTAE rule on this page (foot cropped full width)."
+  },
+  {
+   "leaf": "n123",
+   "status": "ONE NOTA (a), placed: chapter III head, 0174A; fn row with English [nt:]."
+  },
+  {
+   "leaf": "n124",
+   "status": "CHECKED ZERO: no NOTAE rule on this page (foot cropped full width)."
+  },
+  {
+   "leaf": "n125",
+   "status": "CHECKED ZERO for cols 177-178B (foot cropped full width; no NOTAE rule on the page)."
+  }
+ ]
+}
