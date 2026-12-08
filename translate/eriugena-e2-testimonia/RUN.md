@@ -21,3 +21,6 @@ Opened 2026-12-08 (Opus coordinator). Wilson: "Opus go". Burn ≈0.5M.
 - **Badge:** works.json 483 workStatus `none` computes First (rests on a note about the Optatian testimonia). Added `priorEnglishKnown` (the established withholding field, beside workStatus, as for 7090) to work 483; page now reads "New English translation". workStatus untouched.
 - **About** (DRAFT-prefixed) in `data/work-about.json` 9174; RECENT prepended in build-landing. First half of the preface is not a separate text on the site (nothing before col. 89D in PL 122 is catalogued; 9180 starts 125C).
 - Pipeline: build-lookup, build-site 9174, scan-raw-markers clean, polarity recorded (4 chunks, 0 sites), preflight 13/13 OK. `data/volumes.json` restored; `coverage.json` not touched.
+
+## SHIPPED 2026-12-08 — 9174 ours at TEXT level (work 483 = 23-text CC catch-all; CLAUDE.md rule 8 text-level override), deployed dpl_F6cdDqCKNUbM7SUZENUPYrSYbtN9 (Wilson: "approve all")
+Open: *D. v.* (0098A) expansion; Menenensis crux; first half of Gale's preface not catalogued in PL 122. ⚑ `decade-check.mjs` reports 9 stale entries (not 9174; not established whether they predate the text-state change). ⚑ `refresh-authors-status.mjs` now counts text-level ours (not yet run).
