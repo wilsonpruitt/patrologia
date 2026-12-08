@@ -73,3 +73,10 @@ Superseded crops and reads kept in `superseded-crop{1,2,3}/`.
 Not ordered yet — Wilson's call. Candidates: the other PG 87.3 works; the 134 gap tomes outside
 Calfa (`data/gap-map.json`), less those First1KGreek already covers; and Kraken as an independent
 third witness on the Byzantine queue (PG 100–161), where Greek already exists from Calfa or OGL.
+
+## 2026-12-08 — the 25 "no archive.org item" tomes
+The full-PG run (finished 12-07 06:57) SKIPPED 25 tomes (67–69, 71–76, 78, 79, 97, 98, 100, 103, 105, 110, 125, 126, 130, 137, 142, 149, 150, 152) because no
+archive.org item matched. PDFs for all 25 were later put in `raw/pg-pdf/` (Google Books scans, "Google Books PDF Converter", 28 Nov–5 Dec), but only 67, 68, 69
+and 97 were OCRed — the rest arrived after the queue had passed them. **Re-run started 2026-12-08** (`nohup ./htr/pg-volumes.sh`, detached; it uses the local
+PDF first and skips DONE tomes): 21 tomes, est. 4–8 days at 5–12 h a tome. Stop cleanly: `touch raw/kraken/STOP`. ⚠ Google Books copies: calibrate column maps
+per tome before any plate use (different scans from the archive copies; Google watermark/cover pages at the front).
