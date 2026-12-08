@@ -73,7 +73,7 @@ make the anchor unique.
 | ⚑ scientia · notitia · cognitio | knowledge · **notion** · cognition | three words kept apart (0174B *in notitia, hoc est, in scientia*). ⚑ **Exception:** *notitia* in an idiom of coming-to-know (*in notitiam descendere / venire*, *ad notitiam*) is "knowledge" | E6 §1 (*notitia* "notion", RULED); E1 F1 (*ad communem notitiam* "common knowledge") |
 | ⚑ claritas | clarity | Eriugena's word for φωτοδοσία at 0133C; he discusses the choice | 9181 0267A; A |
 | ⚑ luculentia · luculentus · luculenter | **brilliance** · brilliant · (adverb) clearly | his other word for φωτοδοσία (0139B). The noun pairs with the adjective, and "brightness" is kept free | C; A changed |
-| lumen · lux · illuminatio · illuminare | light · light · illumination · illuminate | | A |
+| lumen · lux · illuminatio · illuminare | light · light · illumination · illuminate | **never "illumine"** (F's range had drifted; 18 sites fixed) | A; R3 |
 | purgatio · illuminatio · perfectio; purgare · illuminare · perficere · erudire | purgation · illumination · perfection; purge · illuminate · perfect · instruct | the hierarchic triad; *purgativus* "purgative". "cleanse" is reserved for *mundare* (0148B) | A; B; C agree |
 | ordo · dispositio · ordinatio | order · disposition · ordering | | A; B |
 | ratio | reason; "account" only in *rationem reddere* | never "principle" | E23 |
@@ -117,7 +117,7 @@ make the anchor unique.
 | deiferus · deigerus · deivida | God-bearing · God-carrying · the deivid (coinage kept) | | C; E6 §8 *deiferus* |
 | poetria · aenigma | a kind of poetry · enigma | | B |
 | Judaei perfidi | the faithless Jews | | E4 |
-| hoc est · id est · videlicet · scilicet | that is, | | E1 |
+| hoc est · id est · videlicet · scilicet | that is, | FIX-RULINGS 1. **Exceptions, "namely":** (a) where it follows a copula and names the predicate (0150D *causam esse, nostram videlicet proportionem*); (b) where *videlicet* stands inside an ablative absolute (0249C *Deo videlicet dante*); (c) *scilicet* directly before *i. e.* (0202C B\*'s note), since both cannot be "that is," | E1; R1; R3; R2 |
 | subaudis / subauditur | thou understandest / it is to be understood: | | A 0139C; E1 |
 | ⚑ Ac si diceret · Ac si aperte / plane diceret · Veluti diceret · Veluti aperte diceret | As if he said: · As if he openly / plainly said: · As though he said: · As though he openly said: | the adverb comes before "said". No quotation marks | E2; B (*Veluti*) |
 | Notandum quod · Sequitur | It is to be noted that · There follows: | | E5; A, B, C agree |
@@ -175,3 +175,38 @@ Every ⚑ term from the D–G TERMS tables, with the ruling. D–G's English was
 | ⚑ *Explicit* | *Here it ends* | the closing banner | G |
 | Floss *Exspectes* | One would expect | inside a `[nt:]` (vl-prose) | F |
 
+
+## Round 4 additions (blind-read fixes R1–R3, merged by the consolidator 2026-12-08)
+
+Merged from the three `## GLOSSARY proposals` (coordinator accepts them). Two existing rows were amended in place (*illuminare* "never 'illumine'"; *videlicet* exceptions). Conflicts and open questions are listed at the foot, unresolved.
+
+| Latin | English | test / note | source |
+|---|---|---|---|
+| obtutus | **beholding(s)** | kept apart from *contuitus* "gaze", *intuitus* "look", *respectus* "regard", *aspectus* "aspect" (0133B, 0159C) | R1 F17 |
+| vacillare · titubare | waver · falter | 0133B *vacillantis*; 0133D *non titubantibus* "unfaltering" | R1 F17 |
+| *a superioribus* in every formula (*subauditur, subaudis, subditur, aperitur intellectus*) | **from the preceding** | extends the *a superioribus subauditur* row; 0000–0011 had "from above" and now conform | R1 F22, F31 |
+| *a superioribus subditur* | it is supplied from the preceding: | *subditur* is not *subauditur* (0139A) | R1 F22 |
+| coadunare | **co-unify (to)** (dative) | pairs with *coadunatio* "co-unification"; *adunare* keeps "make one". 0167C; 0031 ×7 (0254C–0255A) | R1; R3 |
+| paradigma | paradigm | 0129B, 0153B, 0167A | R1 F39 |
+| intimus | inmost | 0128B, 0129B, 0143B, 0169A | R1 F5 |
+| *velut significantius transfertur* · *velut expresse transfertur* | as it is translated more significantly · as it is translated expressly | the shape of the *velut expressius* row, by degree of the adverb | R1 F41, F42 |
+| conficere (the eucharist, *ex materia*) | make | 0140B. *conficiuntur* of chrism/incense (0139B) stays "performed" | R1 F26 |
+| *aestimare* · *aestimandum* | **esteem** · to be esteemed | kept apart from *arbitrari* "reckon", which stands beside it (0199B). Applied 0015, 0018–0021 | R2 F51; D |
+| *medietas* · *immedietas* | **mediacy** · immediacy | the pair the work sets against each other (0188B); "mediation" sits next to *mediator*. 0016, 0019, 0021 | R2 F50 |
+| *piissimus* · *sanctissimus* · *valde laudabilis* | **most pious** · most holy · very praiseworthy | 0191D–0193A (×4) | R2 F35 |
+| *traductio* · *traducere* | **leading-across** · lead across | Eriugena glosses *traductione* with *manuductione* (0201A); 0200B, 0200D | R2 F54 |
+| *praecipere* · *praeesse* | **command** · preside (over) | 0214B–C (s70–71) | R2 F69 |
+| *obnoxius* · *noxius* | guilty · **culpable** | 0201B play on the two words | R2 F55 |
+| *potestas* (plural, generic) | authorities | 0197C *potestates facit* / *potestatum princeps*: "Powers" only where the order is named | R2 F48 |
+| *numerus* (of the orders: *in numeris*, *essentialibus numeris*) | **number(s)** | never "rank" (0234A, 0234B) | R3 |
+| *conspectivus* | **conspective** | coinage rule (0259B) | R3 |
+| *reponere* · *referre* | **lay back** · refer | kept apart wherever Eriugena glosses one by the other (0242C–D; 0247C–D, 0248A) | R3 |
+
+### Open: conflicts and questions for Wilson / the coordinator (NOT resolved by the consolidator)
+1. ***sacrificium* vs *hostia*:** both are "sacrifice" at 0175A–0176A (R2 F14: *hostia* is fixed by the etymology row; if *sacrificium* needs its own English, "offering"? is the coordinator's choice).
+2. ***existimare*:** R2 notes it is "reckon" at 0170D–0171A (x2) and "deem" at 0179C, 0182C, colliding with *arbitrari* "reckon". Left unchanged; no row decided.
+3. ***infimitas* vs *humilitas*:** both "lowliness" at 0177C (s10, s11). R2 suggests "lowness?" for *infimitas*. Not changed.
+4. ***aestimamus* at 0012 s12:** is "judge" (stint C); the new *aestimare* "esteem" row would conform it. Not changed.
+5. ***concupiscere* (0245C):** R3 asks whether it wants "covet" or "desire"; left "desire". With the existing row (*concupiscentia* "concupiscence", *concupiscibile*, *desiderium* "desire") this puts the verb and *desiderium* on one English.
+6. ***videlicet* exceptions:** R1 proposed "namely" after a copula naming the predicate; R3 proposed it inside an ablative absolute; R2 (0202C) uses it for *scilicet* before *i. e.* These are three different exceptions, all entered in the amended row; not strictly contradictory, but one general test ("where 'that is,' would not construe") might replace the list.
+7. **R1's "extend row 173" vs R3/F's "so that thou understandest":** row 173 (*ut subaudias* "so that thou understandest:") stands; R3 only drops F's stale TERMS row, which departs from the *subaudis* "thou understandest:" row at 121. Not a conflict in the GLOSSARY, noted for completeness.
