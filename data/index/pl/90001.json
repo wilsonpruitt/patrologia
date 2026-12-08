@@ -1,0 +1,36 @@
+{
+  "generated": "scripts/index-work.mjs",
+  "workIdno": 90001,
+  "textIdno": 90001,
+  "title": "Epistula ad Thalassium (Commemoratio)",
+  "authors": [
+    "Maximus Confessor"
+  ],
+  "authorsDisplay": [
+    "Maximus the Confessor"
+  ],
+  "series": "pl",
+  "volume": 129,
+  "colFirst": "583d",
+  "colLast": "586b",
+  "counts": {
+    "scripture": 0,
+    "fontes": 0,
+    "heads": 1,
+    "headnotes": 0,
+    "unparsed": 0
+  },
+  "scripture": [],
+  "fontes": [],
+  "heads": [
+    {
+      "la": "COMMEMORATIO QUID LEGATI ROMANI CONSTANTINOPOLI GESSERINT. Ex epistola sancti Maximi scripta ad abbatem Thalassium",
+      "column": "583d",
+      "chunk": 0,
+      "en": "COMMEMORATION OF WHAT THE ROMAN LEGATES DID AT CONSTANTINOPLE. From the letter of the holy Maximus written to the abbot Thalassius"
+    }
+  ],
+  "headnotes": [],
+  "unparsed": [],
+  "proseNotes": []
+}

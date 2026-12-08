@@ -18,6 +18,8 @@ const read = f => fs.readFileSync(path.join(ROOT, f), 'utf8');
 
 // Recently Englished is editorial: newest first. Prepend when a work ships.
 const RECENT = [
+  // — 2026-12-07 session (LOCAL BUILD, not deployed; Wilson to approve): Maximus the Confessor, the Commemoratio extract from his letter to the abbot Thalassius (Anastasius's Collectanea), on what the Roman legates did at Constantinople; Latin facing English. A PL piece record (idno 90001), first of its kind.
+  'pl/129/epistula-ad-thalassium-commemoratio',
   // — 2026-12-07 session (Wilson approved 2026-12-07): the Life of Maximus the Confessor, the anonymous Greek Life that Migne prints before the Acts: his birth and schooling in Constantinople, his years as the emperor's chief secretary and his retreat to a monastery, his resistance to Monothelitism, the trials, the mutilation and the exile in Alania where he died; the Greek is our own OCR, every doubtful reading checked against the page image.
   'pg/90/vita',
   // — 2026-12-07 session (Wilson approved 2026-12-07): the Acts of Maximus the Confessor: the record of his trial at Constantinople, the dispute at Bizya with Theodosius of Caesarea, the letters and tracts of his disciple Anastasius (Latin only in Migne, facing the English), the invective against the Constantinopolitans and two offices of the saint; the Greek and the Latin are our own OCR, every doubtful reading checked against the page image.
