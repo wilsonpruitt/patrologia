@@ -1,0 +1,151 @@
+{
+ "_note": "Stint-scoped plate reads for 9183 chunks 0003-0005 (E6 stint B; bands 1203C-1212B). Merge into data/plate-reads.json works.9183.reads[]. No VARIAE LECTIONES exist for this work (Floss's text is Gale's print; CARD/SETUP), so variae_lectiones is a list of checked zeros. Floss's NOTAE are in floss_notae and in data/briefs/9183-PLATE-NOTES-0003.tsv (layer fn); NOTHING was injected into the Latin (inject-plate-notes not run).",
+ "series": "pl",
+ "volume": 122,
+ "scan": "archive.org patrologiaecurs113unkngoog, https://archive.org/download/patrologiaecurs113unkngoog/page/n<LEAF>.jpg (4309x6684, 1-bit). One leaf at a time to the stint scratchpad, cropped locally by page fractions (column halves in segments, zooms on note keys and the foot), deleted after use.",
+ "page_map": "leaf = (odd column + 77) / 2 (SETUP §2). CONFIRMED on all five leaves by reading the printed corner numbers before any text: n640 = 1203 / 1204, n641 = 1205 / 1206, n642 = 1207 / 1208, n643 = 1209 / 1210, n644 = 1211 / 1212.",
+ "second_witness": "Google Books Princeton YkVOAAAAYAAJ, zoom=3 signed src, pages PA1203, PA1205, PA1207, PA1211. Word level only; used for the 1208C quid esse split, the 1206D note-a punctuation, and the 1211C animam/animum doubt. PG 91 plates (raw/kraken/maximus-ambigua/pages p-0593..p-0602) read for PG's Latin and Greek at every E26 / [gr:] site.",
+ "reads": [
+  {
+   "from": "1203C",
+   "to": "1204D",
+   "depth": "full",
+   "date": "2026-12-08",
+   "page": "n640",
+   "source": "archive n640, corners 1203 / 1204. Read from 'Quis enim ratione considerans' (stint boundary inside 1203C) to the foot of col. 1204, both columns in segments; Princeton PA1203 at the note keys and the foot.",
+   "found": "CHECKED ZERO divergences against our twin 1203C-1204D (both copies). Plate prints 'omnium ad eum relatione' (PG 91 Latin prints eam, Gale: lege eum) and 'dum sit ineffabilis et intelligibilis' (both PL copies; PG 91's Latin p. 594 prints inintelligibilis: crux, see cruces-0003.md). NOTAE c (after cumdiscretam, 1203D) and d (after ostendens, 1204B) in this range; a and b belong to stint A's 0002."
+  },
+  {
+   "from": "1205A",
+   "to": "1206D",
+   "depth": "full",
+   "date": "2026-12-08",
+   "page": "n641",
+   "source": "archive n641, corners 1205 / 1206; both columns top to foot in segments; Princeton PA1205 at note a and the foot.",
+   "found": "CHECKED ZERO divergences against our twin. 'theosin' (1206B) as printed. NOTAE a after inseparabiliter (1206D); its closing point confirmed on PA1205."
+  },
+  {
+   "from": "1207A",
+   "to": "1208D",
+   "depth": "full",
+   "date": "2026-12-08",
+   "page": "n642",
+   "source": "archive n642, corners 1207 / 1208; both columns top to foot in segments; Princeton PA1207 at 1208C and the note keys.",
+   "found": "ONE DIVERGENCE: 1208C plate 'neque aliud quid esse praeter hoc' where our twin has 'quidesse' (both PL copies set two words); patch filed in 9183-PENDING-TEI-PATCHES-0003.md, English renders the plate. 1208D 'unquam sistis motu' as printed on both PL copies (E26: PG 91 Latin p. 599 prints sistit; crux). Floss's bracket '[scripturam]' (1208D) and '[hoc est consummationem]' (1208C) as printed. NOTAE a (after Stromatei, 1207A), b (after accedentes, 1207D; runs on into the right foot column), c (after circumspirans, 1208A)."
+  },
+  {
+   "from": "1209A",
+   "to": "1210D",
+   "depth": "full",
+   "date": "2026-12-08",
+   "page": "n643",
+   "source": "archive n643, corners 1209 / 1210; both columns top to foot in segments.",
+   "found": "CHECKED ZERO divergences against our twin. NOTAE a (after adorent, 1209B; Floss's [unitatem] in square brackets) and b (after filii, 1210B)."
+  },
+  {
+   "from": "1211A",
+   "to": "1212B",
+   "depth": "full",
+   "date": "2026-12-08",
+   "page": "n644",
+   "source": "archive n644, corners 1211 / 1212; left column top to foot and right column 1212A-B in segments to the stint boundary 'in aedificationem suimet in dilectione'; Princeton PA1211 at 1211C.",
+   "found": "CHECKED ZERO divergences against our twin 1211A-1212B, including 'unuscujusque membri' (1212B, as printed) and the Eph 1 and Eph 4 quotations. 1211C: the archive copy looks like 'animum', Princeton and our twin read 'animam'; nothing filed (crux). Foot: CHECKED ZERO, no NOTAE (as SETUP's inventory)."
+  }
+ ],
+ "variae_lectiones": [
+  {
+   "leaf": "n640",
+   "cols": "1203/1204",
+   "key": null,
+   "status": "CHECKED ZERO: no VARIAE LECTIONES on this page (none exist for 9183)."
+  },
+  {
+   "leaf": "n641",
+   "cols": "1205/1206",
+   "key": null,
+   "status": "CHECKED ZERO: no VARIAE LECTIONES on this page (none exist for 9183)."
+  },
+  {
+   "leaf": "n642",
+   "cols": "1207/1208",
+   "key": null,
+   "status": "CHECKED ZERO: no VARIAE LECTIONES on this page (none exist for 9183)."
+  },
+  {
+   "leaf": "n643",
+   "cols": "1209/1210",
+   "key": null,
+   "status": "CHECKED ZERO: no VARIAE LECTIONES on this page (none exist for 9183)."
+  },
+  {
+   "leaf": "n644",
+   "cols": "1211/1212",
+   "key": null,
+   "status": "CHECKED ZERO: no VARIAE LECTIONES on this page (none exist for 9183)."
+  }
+ ],
+ "floss_notae": [
+  {
+   "leaf": "n640",
+   "col": "1203D",
+   "key": "c",
+   "note_text_as_printed": "I. e. *coexistentem*.",
+   "anchor_words": "eorum, quae facta sunt, inseparabiliter cumdiscretam (c) differentiam per eorum"
+  },
+  {
+   "leaf": "n640",
+   "col": "1204B",
+   "key": "d",
+   "note_text_as_printed": "In Graeco διϊκνούμενον, verte *pertransiens*.",
+   "anchor_words": "bene ac pulchre ostendens (d) et multiplicans; et in seipsum"
+  },
+  {
+   "leaf": "n641",
+   "col": "1206D",
+   "key": "a",
+   "note_text_as_printed": "In Graeco ἀδηρίτως, id est *sine offensione*.",
+   "anchor_words": "ad Deum inseparabiliter (a) animae gressus faciendo"
+  },
+  {
+   "leaf": "n642",
+   "col": "1207A",
+   "key": "a",
+   "note_text_as_printed": "Sic J. Scotus Verte *et Pantaenus qui magister fuit Clementis Magni Stromatei*.",
+   "anchor_words": "Stromatei (a), divinas voluntates a Scriptura vocari"
+  },
+  {
+   "leaf": "n642",
+   "col": "1207D",
+   "key": "b",
+   "note_text_as_printed": "In Graeco ὡς ἀρχετύπῳ εἰκόνι προσχωρήσαντες. Verte *principali exemplari iconem, permittentes*, cet.",
+   "anchor_words": "veluti principali exemplo imago, accedentes (b), sicut etiam in sermone"
+  },
+  {
+   "leaf": "n642",
+   "col": "1208A",
+   "key": "c",
+   "note_text_as_printed": "Graece περιφύς, *complectens*.",
+   "anchor_words": "quos per totum totus circumspirans (c) Deus in modum animae"
+  },
+  {
+   "leaf": "n643",
+   "col": "1209B",
+   "key": "a",
+   "note_text_as_printed": "In Graeco Καὶ μάτην λοιπόν τινες ταύτην θεσπίζουσιν, quod vertendum erat *Et frustra eam* (unitatem) *deinceps praedicant*, cet.",
+   "anchor_words": "Et ne vanitatem talem quidam de cetero adorent (a), ut mihi videtur"
+  },
+  {
+   "leaf": "n643",
+   "col": "1210B",
+   "key": "b",
+   "note_text_as_printed": "De hac re egit Maximus in Prooemio ad quaestiones in S. Scripturam, et alibi; fusius ibi innuit se acturum, quod hic fecit. V. Photium ad P. 498.",
+   "anchor_words": "per quam et Dii et filii (b), et corpus et membra"
+  },
+  {
+   "leaf": "n644",
+   "cols": "1211/1212",
+   "key": null,
+   "status": "CHECKED ZERO: no NOTAE on this page."
+  }
+ ]
+}

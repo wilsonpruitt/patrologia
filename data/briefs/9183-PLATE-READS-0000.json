@@ -1,0 +1,64 @@
+{
+  "_note": "Stint-scoped plate reads for 9183 (Eriugena, Versio Ambiguorum S. Maximi) chunks 0000-0002 (cols 1193-1203C), E6 STINT A. Merge into data/plate-reads.json works.9183.reads[]. Floss's NOTAE recovered to data/briefs/9183-PLATE-NOTES-0000.tsv (layer fn); nothing injected into the Latin. No VARIAE LECTIONES rule on any of these leaves.",
+  "series": "pl",
+  "volume": 122,
+  "scan": "archive.org patrologiaecurs113unkngoog, https://archive.org/download/patrologiaecurs113unkngoog/page/n<LEAF>.jpg (4309x6684, 1-bit look). One leaf at a time to the stint scratchpad, cropped locally with PIL (column segments + zooms on sites and on the NOTAE), deleted after use.",
+  "page_map": "leaf = (odd column + 77) / 2. CONFIRMED on all six leaves by reading the printed corner numbers first: n635 = 1193/1194, n636 = 1195/1196, n637 = 1197/1198, n638 = 1199/1200, n639 = 1201/1202, n640 = 1203/1204.",
+  "second_witness": "NONE OPENED. The Google Books copy (YkVOAAAAYAAJ, jscmd=click3) was refused by the session's permission classifier on two attempts and was not worked around. Per the PL 122 witness rule every letter- or point-level call below rests on the archive copy alone and is a CANDIDATE. As a partial control the local PG 91 plates (raw/kraken/maximus-ambigua/pages/p-0585..p-0593, the Gale/Floss Latin reprinted beside Migne's Greek) were read at each site: a second PRINTING (E26), but for the preface and letter it was collated with Floss, so not independent there.",
+  "reads": [
+    {
+      "from": "1193",
+      "to": "1194D",
+      "depth": "full",
+      "date": "2026-12-08",
+      "page": "n635",
+      "source": "archive n635, corners 1193/1194; whole leaf in column segments, zooms on 1194C and the foot.",
+      "found": "ONE DIVERGENCE: 1194C plate 'archiepiscopo Cyzici Joanne' where our twin has 'archiepiscopi'; PG 91 p. 585 Latin also prints 'archiepiscopo' (read at the PG plate). English follows the plate; TEI patch filed (candidate). The Gale/Mabillon banner line ('A Mabillonio acceptam edidit Thomas Gale in Appendice ad Joannis Scoti opus de divisione Naturae p. 1-45.') is on the plate and absent from the twin: PROPOSAL only, in cruces-0000.md. Floss NOTA a after 'Ambiguorum' (1194C) recovered."
+    },
+    {
+      "from": "1195A",
+      "to": "1196D",
+      "depth": "full",
+      "date": "2026-12-08",
+      "page": "n636",
+      "source": "archive n636, corners 1195/1196; both columns in segments; zooms on 1196A line end and on the NOTAE (leaf re-fetched once to re-read note c).",
+      "found": "Text word for word as our twin, except 1196A, the last 'καταφατ.κὴ' (twin 'καταφατκὴ'): worn at line end, iota not settled on this copy; PG 91 p. 585 prints 'καταφατικὴ' at all three places (read at the PG plate). English writes καταφατικὴ under E12/E26; crux, no patch. NOTAE a-e recovered; note a 'Sc l' and note d 'Cre o' have a dropped sort; note c's last word '?obis' has a worn first letter (n or v) and is recorded as illegible."
+    },
+    {
+      "from": "1197A",
+      "to": "1198D",
+      "depth": "full",
+      "date": "2026-12-08",
+      "page": "n637",
+      "source": "archive n637, corners 1197/1198; both columns in segments; zoom on 1198B 'eum vero' and on the NOTAE.",
+      "found": "ONE DIVERGENCE: 1198B plate 'eum vero in gaudium' where our twin has 'cum vero'; PG 91 p. 588 Latin also prints 'eum vero' (read at the PG plate). English follows the plate; TEI patch filed (candidate). NOTAE a-e recovered; d is keyed in the CAPITULUM I head lemma at 'pueris' (the phrase recurs in the body)."
+    },
+    {
+      "from": "1199A",
+      "to": "1200D",
+      "depth": "full",
+      "date": "2026-12-08",
+      "page": "n638",
+      "source": "archive n638, corners 1199/1200; both columns in segments; zooms on the NOTAE.",
+      "found": "CHECKED ZERO divergences against our twin. NOTAE a-c recovered (a: Floss's Greek breathing/accent worn, controlled to Gale's ἕποντος, PG 91 p. 589 note m)."
+    },
+    {
+      "from": "1201A",
+      "to": "1202D",
+      "depth": "full",
+      "date": "2026-12-08",
+      "page": "n639",
+      "source": "archive n639, corners 1201/1202; both columns in segments (left crop widened to x=2020 after a clipped first pass); zooms on 1201A and the NOTAE.",
+      "found": "ONE POINT-LEVEL DIVERGENCE: 1201A plate 'Moyses quidem:' (colon) where our twin has 'quidem.'; PG 91 p. 591 Latin also prints 'quidem :' (read at the PG plate). English follows the colon; TEI patch filed (candidate). NOTAE a-g recovered."
+    },
+    {
+      "from": "1203A",
+      "to": "1203C",
+      "depth": "full",
+      "date": "2026-12-08",
+      "page": "n640",
+      "source": "archive n640, corners 1203/1204; left column 1203A-C to 'sermonem faciam' in segments, zoom on 1203A 'solius Dei' and on the whole foot.",
+      "found": "1203A plate 'solius Dei. utpote' shows a point where our twin has a comma; PG 91 p. 592 prints 'Dei,'. Point on one copy against a comma in the second printing: crux only, no patch, English keeps the comma. NOTAE a, b (keys in 1203A) recovered. Keys c, d on this leaf fall after 1203C and are stint B's: observed, not placed (c 'I. e. *coexistentem*.', d 'In Graeco διανοούμενον, verte *pertransiens*.' as read at 0.5x)."
+    }
+  ]
+}
