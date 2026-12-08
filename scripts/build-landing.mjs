@@ -18,6 +18,8 @@ const read = f => fs.readFileSync(path.join(ROOT, f), 'utf8');
 
 // Recently Englished is editorial: newest first. Prepend when a work ships.
 const RECENT = [
+  // — 2026-12-08 session (DRAFT line, Wilson to read before any deploy; LOCAL BUILD): Eriugena's Versus, PL 122.1221C–1240C (9185), verse with Greek.
+  'pl/122/versus',
   // — 2026-12-08 session (DRAFT line, Wilson to read before any deploy; LOCAL BUILD): Eriugena's Expositiones super Ierarchiam caelestem, lemma-by-lemma commentary on the Celestial Hierarchy, from Floss's text as Migne reprints it.
   'pl/122/expositiones-super-ierarchiam-caelestem-s-dionysii',
   // — 2026-12-08 session (DRAFT line, Wilson to read before any deploy; LOCAL BUILD): Thomas Gale's Latin preface (second part) to his 1681 Oxford edition of Eriugena's De divisione naturae, as PL 122 prints it (Testimonia aliquot veterum de Joanne Scoto Erigena): earlier writers on Eriugena, then Gale on his name, works, edition and death; byline Thomas Gale; Floss's note translated.
