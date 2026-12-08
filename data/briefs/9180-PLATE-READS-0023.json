@@ -1,0 +1,118 @@
+{
+ "_note": "Stint F plate reads for 9180 (chunks 0023-0028, cols 0219C-0242C). Merge into data/plate-reads.json works.9180.reads[]. Floss rows in data/briefs/9180-PLATE-NOTES-0023.tsv (381 rows: 371 vl, 6 vl-prose, 4 fn). The real tree was NOT injected; a scratch dry run injected 1736/1736 (all six round TSVs merged) and verify-english passed 0023-0028. n146 is shared with stint E (keys 1-14, 219A-B, are E's; 15-41 taken here). n157 is shared with stint G (242D read for keys only; none there, so nothing left to G).",
+ "series": "pl",
+ "volume": 122,
+ "scan": "archive.org patrologiaecurs113unkngoog, https://archive.org/download/patrologiaecurs113unkngoog/page/n<LEAF>.jpg (4309x6684, 1-bit). One leaf at a time to the stint scratchpad, cropped locally with PIL, leaf and crops deleted after use.",
+ "page_map": "leaf = (odd column + 73)/2 HOLDS throughout: n146=219/220, n147=221/222, n148=223/224, n149=225/226, n150=227/228, n151=229/230, n152=231/232, n153=233/234, n154=235/236, n155=237/238, n156=239/240, n157=241/242. Corners read on every leaf.",
+ "second_witness": "Google Books Princeton YkVOAAAAYAAJ, books/content?id=YkVOAAAAYAAJ&pg=PA<odd col> (575 px wide, word level only). The fetch WORKED this session. It is the SAME printing as the archive copy (identical type damage at 223A and 227A), so it confirms readings and recovers clipped line ends but is not an independent witness to a press variant. Used for patch sites and clipped right margins on n146-n148, n150-n153, n157; fetched but not needed on n149, n154-n156.",
+ "reads": [
+  {
+   "from": "0219C",
+   "to": "0220D",
+   "depth": "full",
+   "date": "2026-12-08",
+   "page": "n146",
+   "source": "archive n146, corners 219/220 read; columns read in three strips each at 0.5x with zooms where a letter was in doubt, foot cropped full width in four tiles at 0.6x; tesseract-lat column OCR diffed against the twin on every leaf as a cross-check. Second witness Google Princeton YkVOAAAAYAAJ PA219 read for the patch site and line ends.",
+   "found": "VL keys 15-41 taken (keyed from 219B lemma § 4 / 219C onward); keys 1-14 (219A-B) are stint E's. 0219C/D gloss: plate (both copies) prints *o Timothee, tuam summam sacerdotalem*, twin lacks *tuam*: TEI patch filed. 0220C *velaeque* set tight on both copies (VL 40 *vel aeque*): no patch, crux. Lemma *veri* / gloss *viri Dei ministri* both as printed. NOTAE: none (checked zero)."
+  },
+  {
+   "from": "0221A",
+   "to": "0222D",
+   "depth": "full",
+   "date": "2026-12-08",
+   "page": "n147",
+   "source": "archive n147, corners 221/222 read; columns read in three strips each at 0.5x with zooms where a letter was in doubt, foot cropped full width in four tiles at 0.6x; tesseract-lat column OCR diffed against the twin on every leaf as a cross-check. Second witness Google PA221: line ends coincide with the archive's (archive not clipped here).",
+   "found": "VL 1-32 placed; key 16 (B* margin *i. e. singillatim vel ut expressius dicatur ...*) vl-prose, stint call. OCR diff: no real hits. CHECKED ZERO word divergences. NOTAE: none (checked zero)."
+  },
+  {
+   "from": "0223A",
+   "to": "0224D",
+   "depth": "full",
+   "date": "2026-12-08",
+   "page": "n148",
+   "source": "archive n148, corners 223/224 read; columns read in three strips each at 0.5x with zooms where a letter was in doubt, foot cropped full width in four tiles at 0.6x; tesseract-lat column OCR diffed against the twin on every leaf as a cross-check. Second witness Google PA223: same printing (identical type damage at the 223A head).",
+   "found": "VL 1-27 + NOTA (a) in the ch. X title placed. 0223A rubric *trium. caelestium*: plate has no point, TEI patch. 0224B lemma *laxiarchiae*: plate (both copies) *taxiarchiae*, TEI patch. 0223A lemma: both copies print *sic ipso quidem honorabilissima*, twin *ipsa*: one letter, *ipsa* construes, English follows the twin (E11/E12), no patch, crux."
+  },
+  {
+   "from": "0225A",
+   "to": "0226D",
+   "depth": "full",
+   "date": "2026-12-08",
+   "page": "n149",
+   "source": "archive n149, corners 225/226 read; columns read in three strips each at 0.5x with zooms where a letter was in doubt, foot cropped full width in four tiles at 0.6x; tesseract-lat column OCR diffed against the twin on every leaf as a cross-check. Archive not clipped; Google PA225 fetched, not needed beyond the corners.",
+   "found": "VL 1-32 placed. CHECKED ZERO word divergences (an ink blot on *superessentiali* 0225B is not a reading). NOTAE: none (checked zero)."
+  },
+  {
+   "from": "0227A",
+   "to": "0228D",
+   "depth": "full",
+   "date": "2026-12-08",
+   "page": "n150",
+   "source": "archive n150, corners 227/228 read; columns read in three strips each at 0.5x with zooms where a letter was in doubt, foot cropped full width in four tiles at 0.6x; tesseract-lat column OCR diffed against the twin on every leaf as a cross-check. Second witness Google PA227 (same printing: same damage).",
+   "found": "VL 1-19 + NOTA (a) in the ch. XI title placed (B's rubric verb damaged on both copies, transcribed *voc[…]tur*, not guessed). 0227A *Possem, nquit*: plate *inquit*, TEI patch. 0227D twin *impendent*, archive (zoomed) *impendunt*: both construe, PROPOSED patch, coordinator's call. 0228A title *communi er* = worn *communiter*, no action."
+  },
+  {
+   "from": "0229A",
+   "to": "0230D",
+   "depth": "full",
+   "date": "2026-12-08",
+   "page": "n151",
+   "source": "archive n151, corners 229/230 read; columns read in three strips each at 0.5x with zooms where a letter was in doubt, foot cropped full width in four tiles at 0.6x; tesseract-lat column OCR diffed against the twin on every leaf as a cross-check. Second witness Google PA229.",
+   "found": "VL 1-25 placed (VL 24 printed without a siglum). CHECKED ZERO word divergences; Greek περιφραστικῶς (x3), περὶ φύσεων as twin. 0230D *superordinati ... non habent* contradicts its lemma (plate = twin): negation kept, crux. NOTAE: none (checked zero)."
+  },
+  {
+   "from": "0231A",
+   "to": "0232D",
+   "depth": "full",
+   "date": "2026-12-08",
+   "page": "n152",
+   "source": "archive n152, corners 231/232 read; columns read in three strips each at 0.5x with zooms where a letter was in doubt, foot cropped full width in four tiles at 0.6x; tesseract-lat column OCR diffed against the twin on every leaf as a cross-check. Archive clips the right column; Google PA231 read for the right line ends.",
+   "found": "VL 1-31 + NOTA (a) in the ch. XII title placed. VL 2 (*titulus om. A, add. ex conj.*) vl-prose; its number is not printed at the foot (placed by the sequence 1, [2], 3); VL 3's numeral broken. CHECKED ZERO word divergences (μετέχω, μετέχω σου as twin)."
+  },
+  {
+   "from": "0233A",
+   "to": "0234D",
+   "depth": "full",
+   "date": "2026-12-08",
+   "page": "n153",
+   "source": "archive n153, corners 233/234 read; columns read in three strips each at 0.5x with zooms where a letter was in doubt, foot cropped full width in four tiles at 0.6x; tesseract-lat column OCR diffed against the twin on every leaf as a cross-check. Second witness Google PA233 for the foot.",
+   "found": "VL 1-30 + NOTA (a) in the ch. XIII title placed (key a and VL 21 together after *Isaias*). CHECKED ZERO word divergences. 0234A: plate prints '§ . Age' with no numeral on both copies, twin '§ 1.': kept, crux only."
+  },
+  {
+   "from": "0235A",
+   "to": "0236D",
+   "depth": "full",
+   "date": "2026-12-08",
+   "page": "n154",
+   "source": "archive n154, corners 235/236 read; columns read in three strips each at 0.5x with zooms where a letter was in doubt, foot cropped full width in four tiles at 0.6x; tesseract-lat column OCR diffed against the twin on every leaf as a cross-check. Archive foot unclipped, line ends whole; Google PA235 fetched, not needed.",
+   "found": "VL 1-46 placed; vl-prose 9 and 30 (*add. ex vers. et text. graec.*) and 15 (*Exspectes*). 0235A: plate *in medio peccantis populi*, twin *peccanti*: TEI patch. 0236C *tranferri* printed on the plate as in the twin: E12, rendered 'translated', no patch. NOTAE: none (checked zero)."
+  },
+  {
+   "from": "0237A",
+   "to": "0238D",
+   "depth": "full",
+   "date": "2026-12-08",
+   "page": "n155",
+   "source": "archive n155, corners 237/238 read; columns read in three strips each at 0.5x with zooms where a letter was in doubt, foot cropped full width in four tiles at 0.6x; tesseract-lat column OCR diffed against the twin on every leaf as a cross-check. Archive foot unclipped; Google PA237 fetched, not needed.",
+   "found": "VL 1-40 placed. CHECKED ZERO word divergences. NOTAE: none (checked zero)."
+  },
+  {
+   "from": "0239A",
+   "to": "0240D",
+   "depth": "full",
+   "date": "2026-12-08",
+   "page": "n156",
+   "source": "archive n156, corners 239/240 read; columns read in three strips each at 0.5x with zooms where a letter was in doubt, foot cropped full width in four tiles at 0.6x; tesseract-lat column OCR diffed against the twin on every leaf as a cross-check. Archive foot unclipped; Google PA239 fetched, not needed.",
+   "found": "VL 1-40 placed. 0239B: plate *quae post sunt es-|sentiae* (line break), twin *essentia*: TEI patch (plural agrees with *participant*). NOTAE: none (checked zero)."
+  },
+  {
+   "from": "0241A",
+   "to": "0242C",
+   "depth": "full",
+   "date": "2026-12-08",
+   "page": "n157",
+   "source": "archive n157, corners 241/242 read; columns read in three strips each at 0.5x with zooms where a letter was in doubt, foot cropped full width in four tiles at 0.6x; tesseract-lat column OCR diffed against the twin on every leaf as a cross-check. Second witness Google PA241 for the foot (VL 28's sigla break across a line on both copies).",
+   "found": "VL 1-28 placed, all keyed in 241A-242C. SEAM with stint G: col 242D on this leaf (the § 4 incipit) carries no key, so NO notes are left to G on this leaf; 242D was read for its keys only. 0241A: plate *Propter quod et*, twin *Propter, quod*: punctuation, PROPOSED patch, coordinator's call. NOTAE: none (checked zero)."
+  }
+ ]
+}
