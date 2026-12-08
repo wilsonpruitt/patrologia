@@ -228,7 +228,9 @@ function inlineHtml(s, { anchorIds, state }) {
     // Greek face (.gk, GFS Didot, the PG pages' face). The ‹ › guillemets are source syntax and are dropped;
     // no raw brackets reach the page.
     .replace(/\[gr: ([^\]]*)\]/g, (_, g) =>
-      `<span class="${noteCls(g, 'prose grnote')}" title="Migne's Greek column, where it parts company with his Latin"><span class="gr-label">Greek</span> ${ital(g).replace(/\u2039([^\u203a]*)\u203a/g, '<span class="gk" lang="grc">$1</span>')}</span>`)
+      `<span class="${noteCls(g, 'prose grnote')}" title="Migne's Greek column, where it parts company with his Latin"><span class="gr-label">Greek</span> ${(/\u2039/.test(g) ? ital(g).replace(/\u2039([^\u203a]*)\u203a/g, '<span class="gk" lang="grc">$1</span>')
+        // the stints wrote the Greek bare (no ‹ ›): set each run of Greek-script words in the Greek face
+        : ital(g).replace(/[\u0370-\u03FF\u1F00-\u1FFF]+(?:[ ,.;\u00B7\u0387\u037E'\u2019-]+[\u0370-\u03FF\u1F00-\u1FFF]+)*/g, '<span class="gk" lang="grc">$&</span>'))}</span>`)
     // pattern-4 inline locators: strip the wrapper, render the content as printed
     // (the tag is an index handle, not display markup — translation-style.md rule 1)
     .replace(/\[f: ([^\]]*)\]/g, (_, f) => `<span class="fonscite">${ital(f)}</span>`)
