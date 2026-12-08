@@ -201,3 +201,5 @@ with stint C. This stint took col 159 only, keys 1–23; keys 24–31 (col 160) 
 | *substitutio* | substitution |
 | *aenigma* | enigma |
 | *figura* / *forma* / *species* / *effigies* | figure / form / species / effigy |
+
+> **Superseded (2026-12-08):** this TERMS table and the VL/vl-prose call above are harmonised in `translate/eriugena-e3-ierarchia/GLOSSARY.md`, which binds D–G. The changes made to this range are listed in that folder's `RUN.md` § Harmonisation.

@@ -221,3 +221,5 @@ twin defects above, all ours, all patched; none is a claim against Floss or Mign
 | *hoc est* / *id est* / *videlicet* / *scilicet* | that is (all four; E1) | |
 | *Ac si diceret* | As if he said: (E2) | |
 | *Notandum, quod* | It is to be noted that (E5) | |
+
+> **Superseded (2026-12-08):** this TERMS table and the VL/vl-prose call above are harmonised in `translate/eriugena-e3-ierarchia/GLOSSARY.md`, which binds D–G. The changes made to this range are listed in that folder's `RUN.md` § Harmonisation.

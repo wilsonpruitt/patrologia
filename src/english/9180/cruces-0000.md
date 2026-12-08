@@ -193,3 +193,5 @@ stripped: 0001 1.41, 0002 1.37, 0003 1.42, 0004 1.40.
 | disciplinae liberales | liberal disciplines | |
 | διεξοδικός / decursativus | Greek kept / running-down | |
 | eucharistia | eucharist | lower case, as the Latin |
+
+> **Superseded (2026-12-08):** this TERMS table and the VL/vl-prose call above are harmonised in `translate/eriugena-e3-ierarchia/GLOSSARY.md`, which binds D–G. The changes made to this range are listed in that folder's `RUN.md` § Harmonisation.
