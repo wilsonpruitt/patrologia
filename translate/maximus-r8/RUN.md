@@ -67,3 +67,10 @@ Live: https://migne.app/pl/129/epistula-ad-thalassium-commemoratio/ (200, cruces
 https://www.persee.fr/doc/rscir_0035-2217_1937_num_17_1_1714 into `raw/maximus-r8-print/devreesse/dl/`, then transcribe → translate (print only).
 ⬜ Ep. 2 Thomas: print-proof item (note 8, Gregory Or. 29.2 vs PG 36.76); vol. I blind read.
 ⬜ Wilson question (non-blocking): PL notes phrase-keyed on cruces pages vs "numbered and anchored" rule.
+
+## Ep. 8 ending DONE (Opus worker, 2026-12-08) — `translate/maximus-r8/print/ep8-ending.en.md`; working files in gitignored `raw/maximus-r8-print/devreesse/` (greek.txt, SETUP.md, pages/); no commit
+- **Pages:** Devreesse pp. 34–35 = PDF pp. 11–12 (PDF p = printed p + 23); rendered at 400 dpi. Text layer present, not used for the Greek.
+- **Greek:** 283 words in the edited block = 6 (Migne lemma) + **263 new** + 14 (closing greeting Migne also prints). Join at **PG 91.445B8** (not 440D–445A), between «…deserter in the trial of what is required.» and «By the letter, as if present…». Second full read: 1 correction (a misprint the first read had normalized).
+- **English:** 406 words (text, tags and note calls stripped; incl. the 14-word greeting) ≈ 1.5× the new Greek. **18 notes** (numbered, anchored), **5 transcription queries** (two touch the English, both printed misprints rendered by sense).
+- **Address:** plural throughout (τίμιοι πατέρες → "honoured Fathers", *you*), as Migne's own plural passages of Letter 8.
+- **Open for the coordinator:** (1) whether a note may report the Vat. gr. 504 variant date (Easter, not Pentecost) from Devreesse's footnote (apparatus; see SETUP.md) — not used; (2) addressee: our me-008 heading follows Combefis (John the presbyter); note 1 reports Devreesse's Sophronius (Vat. gr. 504 heading) as the editor's identification; (3) meaning of the editor's [μὲν] / [δὲ] brackets unstated (English unaffected).
