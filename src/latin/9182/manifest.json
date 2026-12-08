@@ -1,0 +1,102 @@
+{
+  "workIdno": 4158,
+  "textIdno": 9182,
+  "title": "Homilia in prologum Evangelii secundum Joannem",
+  "authors": [
+    "Joannes Scotus Erigena"
+  ],
+  "series": "pl",
+  "volume": 122,
+  "colFirst": "0283B",
+  "colLast": "0296D",
+  "sourceWords": 5427,
+  "sourceNotes": 0,
+  "sourcePbMarks": 54,
+  "chunkCount": 4,
+  "chunks": [
+    {
+      "workIdno": 4158,
+      "textIdno": 9182,
+      "work": "Homilia in prologum Evangelii secundum Joannem",
+      "authors": [
+        "Joannes Scotus Erigena"
+      ],
+      "series": "pl",
+      "volume": 122,
+      "chunk": 0,
+      "chunkCount": 4,
+      "colContext": "0283B",
+      "colFirst": "0283B",
+      "colLast": "0287A",
+      "heads": [
+        "[0283B] *Omelia Joannis Scoti translatoris lerarchiae Dionysii*."
+      ],
+      "words": 1225,
+      "noteCount": 0,
+      "incipit": "Vox spiritualis aquilae auditum pulsat Ecclesiae. Exterior sensus"
+    },
+    {
+      "workIdno": 4158,
+      "textIdno": 9182,
+      "work": "Homilia in prologum Evangelii secundum Joannem",
+      "authors": [
+        "Joannes Scotus Erigena"
+      ],
+      "series": "pl",
+      "volume": 122,
+      "chunk": 1,
+      "chunkCount": 4,
+      "colContext": "0287A",
+      "colFirst": "0287B",
+      "colLast": "0290A",
+      "heads": [
+        "*Omelia Joannis Scoti translatoris lerarchiae Dionysii*. (cont.)"
+      ],
+      "words": 1400,
+      "noteCount": 0,
+      "incipit": "Omnia per ipsum facta sunt. Per ipsum Deum"
+    },
+    {
+      "workIdno": 4158,
+      "textIdno": 9182,
+      "work": "Homilia in prologum Evangelii secundum Joannem",
+      "authors": [
+        "Joannes Scotus Erigena"
+      ],
+      "series": "pl",
+      "volume": 122,
+      "chunk": 2,
+      "chunkCount": 4,
+      "colContext": "0290A",
+      "colFirst": "0290B",
+      "colLast": "0293C",
+      "heads": [
+        "*Omelia Joannis Scoti translatoris lerarchiae Dionysii*. (cont.)"
+      ],
+      "words": 1444,
+      "noteCount": 0,
+      "incipit": "Et lux in tenebris lucet. Audi Apostolum: «"
+    },
+    {
+      "workIdno": 4158,
+      "textIdno": 9182,
+      "work": "Homilia in prologum Evangelii secundum Joannem",
+      "authors": [
+        "Joannes Scotus Erigena"
+      ],
+      "series": "pl",
+      "volume": 122,
+      "chunk": 3,
+      "chunkCount": 4,
+      "colContext": "0293C",
+      "colFirst": "0293D",
+      "colLast": "0296D",
+      "heads": [
+        "*Omelia Joannis Scoti translatoris lerarchiae Dionysii*. (cont.)"
+      ],
+      "words": 1382,
+      "noteCount": 0,
+      "incipit": "In mundo erat. In hoc loco mundum appellat"
+    }
+  ]
+}
