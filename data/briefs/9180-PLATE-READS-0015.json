@@ -1,0 +1,157 @@
+{
+ "_note": "Stint D plate reads for 9180 (chunks 0015-0018, cols 0178C-0198A). Merge into data/plate-reads.json works.9180.reads[]. Floss rows are in data/briefs/9180-PLATE-NOTES-0015.tsv (280 rows: 265 vl, 14 vl-prose, 1 fn). A real injection in a scratch copy of the tree placed 280/280, and verify-english then passed 0015-0018, note-marker parity included. The real tree was NOT injected. n125 is shared with stint C: only col 178 from 0178C (keys 15-21) was read and taken here. n135 is shared with stint E: only col 197 and 198A (keys 1-24) were taken here.",
+ "series": "pl",
+ "volume": 122,
+ "scan": "archive.org patrologiaecurs113unkngoog, https://archive.org/download/patrologiaecurs113unkngoog/page/n<LEAF>.jpg (4309x6684). One leaf at a time to the stint scratchpad, cropped locally with PIL; leaf and crops deleted after use.",
+ "page_map": "leaf = (odd column + 73)/2 HOLDS throughout: n125=177/178, n126=179/180, n127=181/182, n128=183/184, n129=185/186, n130=187/188, n131=189/190, n132=191/192, n133=193/194, n134=195/196, n135=197/198. Corners were read on every leaf.",
+ "second_witness": "Google Books Princeton YkVOAAAAYAAJ, pg=PA<odd column> (575 px wide), fetched for EVERY leaf (PA177-PA197); never refused. It is the same setting as the archive copy throughout. All four TEI patches read the same on both copies. Copy-specific readings were not filed: archive *viveus* 0179D and the line-end *vero* 0194C (Princeton has *vivens*, *vere*), and the archive clipping of col 189.",
+ "reads": [
+  {
+   "from": "0178C",
+   "to": "0178D",
+   "depth": "full",
+   "date": "2026-12-08",
+   "page": "n125",
+   "source": "archive n125, corners 177/178 read; second witness Google Books Princeton YkVOAAAAYAAJ PA177 fetched and compared (text and foot). Columns read in 6 strips @0.42 by eye plus a tesseract-lat column OCR diffed word by word against the twin; foot cropped full width in bands and halves.",
+   "found": "col 178 from 0178C (chunk 0015 opening) read; CHECKED ZERO word divergences. VL keys 15-21 placed (1-14, cols 177A-178B, are stint C's). NOTAE: none on page (checked zero)."
+  },
+  {
+   "from": "0179A",
+   "to": "0180D",
+   "depth": "full",
+   "date": "2026-12-08",
+   "page": "n126",
+   "source": "archive n126, corners 179/180 read; second witness Google Books Princeton YkVOAAAAYAAJ PA179 fetched and compared (text and foot). Columns read in 6 strips @0.42 by eye plus a tesseract-lat column OCR diffed word by word against the twin; foot cropped full width in bands and halves.",
+   "found": "both cols. ONE divergence: 0179D twin *vanique*, plate *vanisque* on both copies, so a patch was filed. The archive's *viveus* 0179D is worn type on that copy (Princeton *vivens*). VL 1-31 placed. NOTAE: none (checked zero)."
+  },
+  {
+   "from": "0181A",
+   "to": "0182D",
+   "depth": "full",
+   "date": "2026-12-08",
+   "page": "n127",
+   "source": "archive n127, corners 181/182 read; second witness Google Books Princeton YkVOAAAAYAAJ PA181 fetched and compared (text and foot). Columns read in 6 strips @0.42 by eye plus a tesseract-lat column OCR diffed word by word against the twin; foot cropped full width in bands and halves.",
+   "found": "both cols. ONE divergence: 0181C twin *constitutaesint*, plate *constitutae | sint* across a line break, so a patch was filed. VL 1-21 placed. NOTAE: none (checked zero)."
+  },
+  {
+   "from": "0183A",
+   "to": "0184D",
+   "depth": "full",
+   "date": "2026-12-08",
+   "page": "n128",
+   "source": "archive n128, corners 183/184 read; second witness Google Books Princeton YkVOAAAAYAAJ PA183 fetched and compared (text and foot). Columns read in 6 strips @0.42 by eye plus a tesseract-lat column OCR diffed word by word against the twin; foot cropped full width in bands and halves.",
+   "found": "both cols. CHECKED ZERO word divergences. VL 1-29 placed. An unexplained raised mark after *lucentis* at 0183A, on both copies, is answered by no note (crux). NOTAE: none (checked zero)."
+  },
+  {
+   "from": "0185A",
+   "to": "0186D",
+   "depth": "full",
+   "date": "2026-12-08",
+   "page": "n129",
+   "source": "archive n129, corners 185/186 read; second witness Google Books Princeton YkVOAAAAYAAJ PA185 fetched and compared (text and foot). Columns read in 6 strips @0.42 by eye plus a tesseract-lat column OCR diffed word by word against the twin; foot cropped full width in bands and halves.",
+   "found": "both cols. ONE divergence: 0186A twin *nuic*, plate *huic* on both copies, so a patch was filed. VL 1-25 placed (11, 17 vl-prose). NOTAE: none (checked zero)."
+  },
+  {
+   "from": "0187A",
+   "to": "0188D",
+   "depth": "full",
+   "date": "2026-12-08",
+   "page": "n130",
+   "source": "archive n130, corners 187/188 read; second witness Google Books Princeton YkVOAAAAYAAJ PA187 fetched and compared (text and foot). Columns read in 6 strips @0.42 by eye plus a tesseract-lat column OCR diffed word by word against the twin; foot cropped full width in bands and halves.",
+   "found": "both cols. CHECKED ZERO word divergences (the OCR's *immediate* at 0188B is *mediate* on the plate, as in the twin). VL 1-31 placed (31 vl-prose, *addidi*). NOTAE: none (checked zero). [var:] Is 63:1 at 0187C and Is 63:2 (x2) at 0188A."
+  },
+  {
+   "from": "0189A",
+   "to": "0190D",
+   "depth": "full",
+   "date": "2026-12-08",
+   "page": "n131",
+   "source": "archive n131, corners 189/190 read; second witness Google Books Princeton YkVOAAAAYAAJ PA189 fetched and compared (text and foot). Columns read in 6 strips @0.42 by eye plus a tesseract-lat column OCR diffed word by word against the twin; foot cropped full width in bands and halves.",
+   "found": "both cols. The archive copy clips col 189's left edge; Princeton is clean. CHECKED ZERO word divergences (*Discis* 0190A as printed on both copies). VL 1-25 placed (2, 7, 18 vl-prose). NOTAE: none (checked zero). [var:] 1 Cor 2:10 at 0190D."
+  },
+  {
+   "from": "0191A",
+   "to": "0192D",
+   "depth": "full",
+   "date": "2026-12-08",
+   "page": "n132",
+   "source": "archive n132, corners 191/192 read; second witness Google Books Princeton YkVOAAAAYAAJ PA191 fetched and compared (text and foot). Columns read in 6 strips @0.42 by eye plus a tesseract-lat column OCR diffed word by word against the twin; foot cropped full width in bands and halves.",
+   "found": "both cols. CHECKED ZERO word divergences (the OCR's *velut* is *vel ut* on the plate). VL 1-25 placed (16, 17 vl-prose). NOTAE: none (checked zero). [var:] Ez 3:12 and Is 6:3 at 0192A."
+  },
+  {
+   "from": "0193A",
+   "to": "0194D",
+   "depth": "full",
+   "date": "2026-12-08",
+   "page": "n133",
+   "source": "archive n133, corners 193/194 read; second witness Google Books Princeton YkVOAAAAYAAJ PA193 fetched and compared (text and foot). Columns read in 6 strips @0.42 by eye plus a tesseract-lat column OCR diffed word by word against the twin; foot cropped full width in bands and halves.",
+   "found": "both cols. CHECKED ZERO word divergences (the archive's line-end *vere* at 0194C looks like *vero*; Princeton reads *vere*, as the twin does). VL 1-20 placed (1, 6, 20 vl-prose). ONE NOTA (a) at the chapter VIII head (0194B), placed as an fn row with an English [nt:] in the head line."
+  },
+  {
+   "from": "0195A",
+   "to": "0196D",
+   "depth": "full",
+   "date": "2026-12-08",
+   "page": "n134",
+   "source": "archive n134, corners 195/196 read; second witness Google Books Princeton YkVOAAAAYAAJ PA195 fetched and compared (text and foot). Columns read in 6 strips @0.42 by eye plus a tesseract-lat column OCR diffed word by word against the twin; foot cropped full width in bands and halves.",
+   "found": "both cols. ONE divergence: 0196B twin *reliquentem*, plate *relinquentem* on both copies, so a patch was filed. VL 1-41 placed (6, 39 vl-prose). NOTAE: none (checked zero)."
+  },
+  {
+   "from": "0197A",
+   "to": "0198A",
+   "depth": "full",
+   "date": "2026-12-08",
+   "page": "n135",
+   "source": "archive n135, corners 197/198 read; second witness Google Books Princeton YkVOAAAAYAAJ PA197 fetched and compared (text and foot). Columns read in 6 strips @0.42 by eye plus a tesseract-lat column OCR diffed word by word against the twin; foot cropped full width in bands and halves.",
+   "found": "col 197 and 198A to *distributis* (end of chunk 0018) read. CHECKED ZERO word divergences. VL 1-24 placed (2 vl-prose); keys 25 onward (198B on) are LEFT TO STINT E. NOTAE: none on page (checked zero)."
+  }
+ ],
+ "variae_lectiones": "see data/briefs/9180-PLATE-NOTES-0015.tsv (280 rows: n125 15-21, n126 1-31, n127 1-21, n128 1-29, n129 1-25, n130 1-31, n131 1-25, n132 1-25, n133 1-20 + NOTA a, n134 1-41, n135 1-24; all placed). Each leaf sequence was checked unbroken. No starred keys were met.",
+ "unplaced_starred_keys": [],
+ "floss_notae": [
+  {
+   "leaf": "n125",
+   "status": "CHECKED ZERO: no NOTAE rule on this page (foot cropped full width)."
+  },
+  {
+   "leaf": "n126",
+   "status": "CHECKED ZERO: no NOTAE rule on this page (foot cropped full width)."
+  },
+  {
+   "leaf": "n127",
+   "status": "CHECKED ZERO: no NOTAE rule on this page (foot cropped full width)."
+  },
+  {
+   "leaf": "n128",
+   "status": "CHECKED ZERO: no NOTAE rule on this page (foot cropped full width)."
+  },
+  {
+   "leaf": "n129",
+   "status": "CHECKED ZERO: no NOTAE rule on this page (foot cropped full width)."
+  },
+  {
+   "leaf": "n130",
+   "status": "CHECKED ZERO: no NOTAE rule on this page (foot cropped full width)."
+  },
+  {
+   "leaf": "n131",
+   "status": "CHECKED ZERO: no NOTAE rule on this page (foot cropped full width)."
+  },
+  {
+   "leaf": "n132",
+   "status": "CHECKED ZERO: no NOTAE rule on this page (foot cropped full width)."
+  },
+  {
+   "leaf": "n133",
+   "status": "ONE NOTA (a), placed: chapter VIII head, 0194B; fn row with English [nt:] in the 0018 head line."
+  },
+  {
+   "leaf": "n134",
+   "status": "CHECKED ZERO: no NOTAE rule on this page (foot cropped full width)."
+  },
+  {
+   "leaf": "n135",
+   "status": "CHECKED ZERO: no NOTAE rule on this page (foot cropped full width)."
+  }
+ ]
+}
