@@ -1,0 +1,92 @@
+{
+ "_note": "Stint A plate reads for 9180 (chunks 0000-0004, cols 0125C-0142A). Merge into data/plate-reads.json works.9180.reads[]. Floss rows in data/briefs/9180-PLATE-NOTES-0000.tsv (217 rows: 198 vl, 18 vl-prose, 1 fn); dry-run of inject-plate-notes in a scratch copy of the tree placed 217/217. The real tree was NOT injected.",
+ "series": "pl",
+ "volume": 122,
+ "scan": "archive.org patrologiaecurs113unkngoog, https://archive.org/download/patrologiaecurs113unkngoog/page/n<LEAF>.jpg (4309x6684). One leaf at a time to the stint scratchpad, cropped locally with PIL, leaf and crops deleted after use.",
+ "page_map": "leaf = (odd column + 73)/2 HOLDS throughout: n99=125/126, n100=127/128, n101=129/130, n102=131/132, n103=133/134, n104=135/136, n105=137/138, n106=139/140, n107=141/142. Corners read on every leaf.",
+ "second_witness": "Google Books Princeton YkVOAAAAYAAJ (never q2mQHvy4_usC), signed src via jscmd=click3, fresh cookie jar per page, 575 px. Word/punctuation level only. PA125, 127, 129, 131, 133, 135, 137, 139, 141 fetched; every patch site and every VL foot confirmed there.",
+ "variae_lectiones": "see data/briefs/9180-PLATE-NOTES-0000.tsv (n99 1-2, n100 1-16, n101 1-19, n102 1-25, n103 1-32, n104 1-29, n105 1-33, n106 1-35, n107 1-25 + NOTA a; n107 26-33 left to stint B). All placed in the dry run.",
+ "reads": [
+  {
+   "from": "0125C",
+   "to": "0126D",
+   "depth": "full",
+   "date": "2026-12-08",
+   "page": "n99",
+   "source": "archive n99, corners 125/126 read; Princeton YkVOAAAAYAAJ PA125 second witness. The 9180 start falls mid-leaf: the top half is Schlueter's preface (signed Monasterii Guestphalorum 4 Jan. 1838), not 9180; only 9180's notes taken. Text, banner, sigla, INCIPIT and two lines of each column read; VL foot cropped full width.",
+   "found": "Book-title banner JOANNIS SCOTI / EXPOSITIONES / SUPER IERARCHIAM CAELESTEM S. DIONYSII. ABSENT from the twin: patch proposed. Sigla table (380; ditto dashes for the B** row). INCIPIT last line blackletter *Ierarchias*, twin *Terarchias*: patch. Running text CHECKED ZERO. VL keys 1-2 placed. NOTAE: checked zero."
+  },
+  {
+   "from": "0127A",
+   "to": "0128D",
+   "depth": "full",
+   "date": "2026-12-08",
+   "page": "n100",
+   "source": "archive n100, corners 127/128 read; Princeton YkVOAAAAYAAJ PA127 second witness. Both columns read in four strips each at 0.45x with a tesseract word-diff; VL foot full width in halves.",
+   "found": "CHECKED ZERO word divergences. VL keys 1-16 placed (9 vl-prose). NOTAE: checked zero."
+  },
+  {
+   "from": "0129A",
+   "to": "0130D",
+   "depth": "full",
+   "date": "2026-12-08",
+   "page": "n101",
+   "source": "archive n101, corners 129/130 read; Princeton YkVOAAAAYAAJ PA129 second witness. Both columns in four strips each + tesseract diff; VL foot full width.",
+   "found": "0130A lemma *luminum*, twin *uminum*: patch. VL keys 1-19 placed (4 vl-prose). NOTAE: checked zero."
+  },
+  {
+   "from": "0131A",
+   "to": "0132D",
+   "depth": "full",
+   "date": "2026-12-08",
+   "page": "n102",
+   "source": "archive n102, corners 131/132 read; Princeton YkVOAAAAYAAJ PA131 second witness. Both columns in four strips each + tesseract diff; VL foot full width.",
+   "found": "0131B *sensus* (twin *sersus*) and 0131D *principale* (twin *pricipale*): patches. *coeessentialem* 0131A and *aliquando ei pura* 0132D printed so (cruces). Line-start letters of the foot damaged identically on both copies. VL keys 1-25 placed (5, 21 vl-prose). NOTAE: checked zero."
+  },
+  {
+   "from": "0133A",
+   "to": "0134D",
+   "depth": "full",
+   "date": "2026-12-08",
+   "page": "n103",
+   "source": "archive n103, corners 133/134 read; Princeton YkVOAAAAYAAJ PA133 second witness. Both columns in four strips each + tesseract diff; VL foot full width.",
+   "found": "0133C *refertur* (twin *retertur*): patch. VL keys 1-32 placed (5, 10, 16, 28 vl-prose). NOTAE: checked zero."
+  },
+  {
+   "from": "0135A",
+   "to": "0136D",
+   "depth": "full",
+   "date": "2026-12-08",
+   "page": "n104",
+   "source": "archive n104, corners 135/136 read; Princeton YkVOAAAAYAAJ PA135 second witness. Both columns in four strips each + tesseract diff; VL foot full width.",
+   "found": "CHECKED ZERO word divergences. VL keys 1-29 placed (22 vl-prose). NOTAE: checked zero."
+  },
+  {
+   "from": "0137A",
+   "to": "0138D",
+   "depth": "full",
+   "date": "2026-12-08",
+   "page": "n105",
+   "source": "archive n105, corners 137/138 read; Princeton YkVOAAAAYAAJ PA137 second witness. Both columns in three strips each + tesseract diff; VL foot full width.",
+   "found": "0137A *iudicavit* (twin *indicavit*), confirmed on Princeton: patch. Stray full stop after τελετάρχη 0137B on the plate (punctuation, no patch). VL keys 1-33 placed (3, 10, 25 vl-prose). NOTAE: checked zero."
+  },
+  {
+   "from": "0139A",
+   "to": "0140D",
+   "depth": "full",
+   "date": "2026-12-08",
+   "page": "n106",
+   "source": "archive n106, corners 139/140 read; Princeton YkVOAAAAYAAJ PA139 second witness. Both columns in three strips each + tesseract diff; VL foot full width in halves.",
+   "found": "CHECKED ZERO word divergences (*dividicationis* 0139B, *diciplinarum* 0140A printed so). VL keys 1-35 placed (11, 13, 19, 22 vl-prose). NOTAE: checked zero."
+  },
+  {
+   "from": "0141A",
+   "to": "0142A",
+   "depth": "full",
+   "date": "2026-12-08",
+   "page": "n107",
+   "source": "archive n107, corners 141/142 read; Princeton YkVOAAAAYAAJ PA141 second witness. SEAM with stint B: read through 0142A (end of chunk 0004, *subveheret*). Both columns in three strips + tesseract diff; VL foot full width in halves; NOTAE block both halves.",
+   "found": "CHECKED ZERO word divergences in 0141A-0142A. VL keys 1-25 placed (6, 8, 12, 21 vl-prose). VL keys 26-33 LEFT TO STINT B (26 keyed at *θέωσις est* at the foot of 142A, already inside chunk 0005's text; 27-33 in 142B-D). NOTAE: one, key a after *natura* at 0141A (Floss on the Eucharist passage): fn row taken, translated [nt:] written."
+  }
+ ]
+}
