@@ -1,0 +1,626 @@
+{
+  "generated": "scripts/index-work-pg.mjs",
+  "workKey": "maximus-confessor-vita",
+  "slug": "vita",
+  "series": "pg",
+  "volume": 90,
+  "title": "In vitam ac certamen sancti Patris nostri ac Confessoris Maximi",
+  "titleEn": "On the Life and Contest of Our Venerable Father and Confessor Maximus",
+  "authors": [
+    "Auctor incertus"
+  ],
+  "citRange": "PG 90, 67–110",
+  "colFirst": 68,
+  "colLast": 109,
+  "counts": {
+    "scripture": 4,
+    "fontes": 0,
+    "unparsed": 0,
+    "bands": 85
+  },
+  "columns": [
+    {
+      "col": 68,
+      "grc": "ΕΙΣ ΤΟΝ ΒΙΟΝ ΚΑΙ ΤΗΝ ΑΘΛΗΣΙΝ ΤΟΥ ΟΣΙΟΥ ΠΑΤΡΟΣ ΗΜΩΝ",
+      "en": "*On the Life and Contest of Our Venerable Father and"
+    },
+    {
+      "col": 69,
+      "grc": "[b: A] κατὰ τῆς ἀληθείας ἐπήρειαν· ἀλλὰ γὰρ ἄνωθεν, ὡς",
+      "en": "stirred up much spiteful assault against the truth. But now,"
+    },
+    {
+      "col": 72,
+      "grc": "[b: A] μεθόδους καὶ ἀποδείξεις ἐγκρίνας καὶ οἰκειωσάμενος. Τί γὰρ",
+      "en": "methods and demonstrations. For what to him were a false"
+    },
+    {
+      "col": 73,
+      "grc": "[b: A] καὶ στάσει παννύχῳ καὶ εὐχῇ προσανέχων ἐπιτεταμένῃ, τῆς",
+      "en": "also standing all night, and attending to intense prayer, raising"
+    },
+    {
+      "col": 76,
+      "grc": "[b: A] ἐκτεινομένην, καὶ δεινῶς καθ᾿ ἡμέραν ὑπὸ τῶν τῆς",
+      "en": "spreading more toward completion, and being terribly increased day by"
+    },
+    {
+      "col": 77,
+      "grc": "[b: A] Ἀθανάσιος ὑποποιησάμενος, ἐπιδοιάζοντά πως περὶ τὰς διττὰς ἐνεργείας",
+      "en": "This man then, as has been said, Athanasius won over"
+    },
+    {
+      "col": 80,
+      "grc": "[b: A] τοῖς ἑαυτῶν ὤφθη συνεπομένη, καὶ τῆς μιᾶς ἐξεχομένη",
+      "en": "itself was seen to follow their own [teaching], and to"
+    },
+    {
+      "col": 81,
+      "grc": "[b: A] καὶ ἀρχιερέων, ἀντ᾿ ἄλλων τινῶν διαταγμάτων καὶ νόμων,",
+      "en": "and high priests, decreeing impiety in place of any other"
+    },
+    {
+      "col": 84,
+      "grc": "[b: A] γὰρ καὶ τῷ θρόνῳ ὑπερεῖχον, ἀλλὰ τὴν γε",
+      "en": "For even if they excelled in throne, yet in wisdom"
+    },
+    {
+      "col": 85,
+      "grc": "[b: A] καὶ εὑρεθήσεται, καθ᾿ ὑμᾶς, τῆς ὑπερουσίου καὶ ὑπεραγάθου",
+      "en": "and there will be found, according to you, in the"
+    },
+    {
+      "col": 88,
+      "grc": "[b: A] διὰ τὸ τῆς γνώμης ἀντίξοον ἐμπικραινόμενος. Ἀλλὰ τὰ",
+      "en": "because of the opposition of their inclination. But the things"
+    },
+    {
+      "col": 89,
+      "grc": "ἡμῖν βραχέα ἀπ᾿ ἐκείνων ἐρεῖν, καὶ τῷ παρόντι ἐνθεῖναι λόγῳ,",
+      "en": "for us too to tell a few things from those,"
+    },
+    {
+      "col": 92,
+      "grc": "[b: A] λογισθείην (οὐ γὰρ ἄλλο τι ἔχω ἐμαυτῷ ἐπαράσασθαι),",
+      "en": "reckoned a Christian (for I have nothing else to call"
+    },
+    {
+      "col": 93,
+      "grc": "[b: A] τῆς ἀληθείας εἴσπραξιν δεδωκότες, φρουρᾷ καὶ αὖθις ἐγκλεισθῆναι",
+      "en": "as the exaction for the truth, they order him to"
+    },
+    {
+      "col": 96,
+      "grc": "[b: A] ΚΕʹ. Πρὸς ὃν οἱ ἀπεσταλμένοι, «Κἂν οὐκ ἔχωμεν,",
+      "en": "25. To him the envoys said: «Though we have no"
+    },
+    {
+      "col": 97,
+      "grc": "[b: A] Οὕτω γὰρ ἂν μᾶλλον, τὸ ἐν πᾶσιν ἀνάλωτον",
+      "en": "For so we might better learn the man's being unconquerable"
+    },
+    {
+      "col": 100,
+      "grc": "[b: A] νῦν ὁ παρ᾿ ἡμῶν προτεινόμενος τύπος, οἰκονομικῶς γεγένητο,",
+      "en": "the Typos now put forward by us had been made"
+    },
+    {
+      "col": 101,
+      "grc": "[b: A] Βυζαντίδα εἰσέρχεται, μεθ᾿ ἅμα καὶ τῶν δύο ὑπάτων,",
+      "en": "Byzantium, together with the two consuls, who accompanied him. 32."
+    },
+    {
+      "col": 104,
+      "grc": "[b: A] δρῶντες οἱ ἀναιδέστατοι, εἰ μὴ ὁ Καισαρείας Θεοδόσιος,",
+      "en": "doing so, had not Theodosius of Caesarea checked their onsets"
+    },
+    {
+      "col": 105,
+      "grc": "[b: A] παρανόμως ἐκτέμνουσιν· ὡς ἂν τοῦ φωνητικοῦ ἀφαιρεθέντος ὀργάνου,",
+      "en": "lawlessly cut out from within, from the throat and the"
+    },
+    {
+      "col": 108,
+      "grc": "[b: A] καὶ διττὰς δὴ τοῦ Χριστοῦ θελήσεις καὶ ἐνεργείας,",
+      "en": "accomplished in it many other things worthy of memory, and"
+    },
+    {
+      "col": 109,
+      "grc": "[b: A] νηχομένοις ἡμῖν τὰ παρόντα, καὶ τὸν δολιχὸν τοῦτον",
+      "en": "swimming through present things, and sailing through this long and"
+    }
+  ],
+  "heads": [],
+  "scripture": [
+    {
+      "refKey": "Ps.13.2",
+      "refDisplay": "Psal. xiii, 2.",
+      "column": "80",
+      "chunk": 2,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "2Cor.10.5",
+      "refDisplay": "II Cor. x, 5.",
+      "column": "84",
+      "chunk": 3,
+      "bandsInColumn": [
+        "b",
+        "c",
+        "d",
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Ps.7.10",
+      "refDisplay": "Psal. vii, 10.",
+      "column": "92",
+      "chunk": 4,
+      "bandsInColumn": [
+        "b",
+        "c",
+        "d",
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "refKey": "Matt.16.18",
+      "refDisplay": "Matth. xvi, 18.",
+      "column": "93",
+      "chunk": 4,
+      "bandsInColumn": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    }
+  ],
+  "fontes": [],
+  "unparsed": [],
+  "bands": [
+    {
+      "column": "68",
+      "band": "a",
+      "chunk": 1
+    },
+    {
+      "column": "68",
+      "band": "b",
+      "chunk": 1
+    },
+    {
+      "column": "68",
+      "band": "c",
+      "chunk": 1
+    },
+    {
+      "column": "69",
+      "band": "a",
+      "chunk": 1
+    },
+    {
+      "column": "69",
+      "band": "b",
+      "chunk": 1
+    },
+    {
+      "column": "69",
+      "band": "c",
+      "chunk": 1
+    },
+    {
+      "column": "69",
+      "band": "d",
+      "chunk": 1
+    },
+    {
+      "column": "72",
+      "band": "a",
+      "chunk": 1
+    },
+    {
+      "column": "72",
+      "band": "b",
+      "chunk": 1
+    },
+    {
+      "column": "72",
+      "band": "c",
+      "chunk": 1
+    },
+    {
+      "column": "72",
+      "band": "d",
+      "chunk": 1
+    },
+    {
+      "column": "73",
+      "band": "a",
+      "chunk": 1
+    },
+    {
+      "column": "73",
+      "band": "b",
+      "chunk": 1
+    },
+    {
+      "column": "76",
+      "band": "c",
+      "chunk": 2
+    },
+    {
+      "column": "76",
+      "band": "d",
+      "chunk": 2
+    },
+    {
+      "column": "76",
+      "band": "a",
+      "chunk": 2
+    },
+    {
+      "column": "76",
+      "band": "b",
+      "chunk": 2
+    },
+    {
+      "column": "76",
+      "band": "c",
+      "chunk": 2
+    },
+    {
+      "column": "76",
+      "band": "d",
+      "chunk": 2
+    },
+    {
+      "column": "77",
+      "band": "a",
+      "chunk": 2
+    },
+    {
+      "column": "77",
+      "band": "b",
+      "chunk": 2
+    },
+    {
+      "column": "77",
+      "band": "c",
+      "chunk": 2
+    },
+    {
+      "column": "77",
+      "band": "d",
+      "chunk": 2
+    },
+    {
+      "column": "80",
+      "band": "a",
+      "chunk": 2
+    },
+    {
+      "column": "80",
+      "band": "b",
+      "chunk": 2
+    },
+    {
+      "column": "80",
+      "band": "c",
+      "chunk": 2
+    },
+    {
+      "column": "80",
+      "band": "d",
+      "chunk": 2
+    },
+    {
+      "column": "81",
+      "band": "a",
+      "chunk": 2
+    },
+    {
+      "column": "84",
+      "band": "b",
+      "chunk": 3
+    },
+    {
+      "column": "84",
+      "band": "c",
+      "chunk": 3
+    },
+    {
+      "column": "84",
+      "band": "d",
+      "chunk": 3
+    },
+    {
+      "column": "84",
+      "band": "a",
+      "chunk": 3
+    },
+    {
+      "column": "84",
+      "band": "b",
+      "chunk": 3
+    },
+    {
+      "column": "84",
+      "band": "c",
+      "chunk": 3
+    },
+    {
+      "column": "84",
+      "band": "d",
+      "chunk": 3
+    },
+    {
+      "column": "85",
+      "band": "a",
+      "chunk": 3
+    },
+    {
+      "column": "85",
+      "band": "b",
+      "chunk": 3
+    },
+    {
+      "column": "85",
+      "band": "c",
+      "chunk": 3
+    },
+    {
+      "column": "85",
+      "band": "d",
+      "chunk": 3
+    },
+    {
+      "column": "88",
+      "band": "a",
+      "chunk": 3
+    },
+    {
+      "column": "88",
+      "band": "b",
+      "chunk": 3
+    },
+    {
+      "column": "88",
+      "band": "c",
+      "chunk": 3
+    },
+    {
+      "column": "88",
+      "band": "d",
+      "chunk": 3
+    },
+    {
+      "column": "89",
+      "band": "a",
+      "chunk": 3
+    },
+    {
+      "column": "92",
+      "band": "b",
+      "chunk": 4
+    },
+    {
+      "column": "92",
+      "band": "c",
+      "chunk": 4
+    },
+    {
+      "column": "92",
+      "band": "d",
+      "chunk": 4
+    },
+    {
+      "column": "92",
+      "band": "a",
+      "chunk": 4
+    },
+    {
+      "column": "92",
+      "band": "b",
+      "chunk": 4
+    },
+    {
+      "column": "92",
+      "band": "c",
+      "chunk": 4
+    },
+    {
+      "column": "92",
+      "band": "d",
+      "chunk": 4
+    },
+    {
+      "column": "93",
+      "band": "a",
+      "chunk": 4
+    },
+    {
+      "column": "93",
+      "band": "b",
+      "chunk": 4
+    },
+    {
+      "column": "93",
+      "band": "c",
+      "chunk": 4
+    },
+    {
+      "column": "93",
+      "band": "d",
+      "chunk": 4
+    },
+    {
+      "column": "96",
+      "band": "a",
+      "chunk": 4
+    },
+    {
+      "column": "96",
+      "band": "b",
+      "chunk": 4
+    },
+    {
+      "column": "96",
+      "band": "c",
+      "chunk": 4
+    },
+    {
+      "column": "97",
+      "band": "d",
+      "chunk": 5
+    },
+    {
+      "column": "97",
+      "band": "a",
+      "chunk": 5
+    },
+    {
+      "column": "97",
+      "band": "b",
+      "chunk": 5
+    },
+    {
+      "column": "97",
+      "band": "c",
+      "chunk": 5
+    },
+    {
+      "column": "97",
+      "band": "d",
+      "chunk": 5
+    },
+    {
+      "column": "100",
+      "band": "a",
+      "chunk": 5
+    },
+    {
+      "column": "100",
+      "band": "b",
+      "chunk": 5
+    },
+    {
+      "column": "100",
+      "band": "c",
+      "chunk": 5
+    },
+    {
+      "column": "100",
+      "band": "d",
+      "chunk": 5
+    },
+    {
+      "column": "101",
+      "band": "a",
+      "chunk": 5
+    },
+    {
+      "column": "101",
+      "band": "b",
+      "chunk": 5
+    },
+    {
+      "column": "101",
+      "band": "c",
+      "chunk": 5
+    },
+    {
+      "column": "101",
+      "band": "d",
+      "chunk": 5
+    },
+    {
+      "column": "104",
+      "band": "a",
+      "chunk": 5
+    },
+    {
+      "column": "105",
+      "band": "b",
+      "chunk": 6
+    },
+    {
+      "column": "105",
+      "band": "c",
+      "chunk": 6
+    },
+    {
+      "column": "105",
+      "band": "d",
+      "chunk": 6
+    },
+    {
+      "column": "105",
+      "band": "a",
+      "chunk": 6
+    },
+    {
+      "column": "105",
+      "band": "b",
+      "chunk": 6
+    },
+    {
+      "column": "105",
+      "band": "c",
+      "chunk": 6
+    },
+    {
+      "column": "105",
+      "band": "d",
+      "chunk": 6
+    },
+    {
+      "column": "108",
+      "band": "a",
+      "chunk": 6
+    },
+    {
+      "column": "108",
+      "band": "b",
+      "chunk": 6
+    },
+    {
+      "column": "108",
+      "band": "c",
+      "chunk": 6
+    },
+    {
+      "column": "108",
+      "band": "d",
+      "chunk": 6
+    },
+    {
+      "column": "109",
+      "band": "a",
+      "chunk": 6
+    },
+    {
+      "column": "109",
+      "band": "b",
+      "chunk": 6
+    }
+  ],
+  "proseNotes": [],
+  "cruces": {
+    "count": 129,
+    "file": "src/english/maximus-confessor-vita/cruces.md"
+  },
+  "note": "Citations harvested from the ENGLISH chunks — a PG work's Greek source (Calfa, or our own plate OCR of the Greek column) carries no note layer, so Migne's footnotes reach the corpus only through the translator's [n: …] markers. Columns indexed with Greek+English incipits. Pattern-4 [f: …] locators are not harvested for PG (no validating Latin twin).",
+  "indexed": null
+}

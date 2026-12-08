@@ -94,3 +94,13 @@ Readers (Opus): A sheets 1–7, B sheets 8–13 LAUNCHED.
 - `BUILD.md` written (12 items); build (Sonnet) launches when the *Pro elogio* is in.
 - ✅ *Pro elogio* (p122–123, ends «ditet.»; p124 = Monitum to Ad Thalassium): NV-20…24, 1,353 La / 2,003 En (Anna Comnena's Greek read at the plate). NOTAE-VITA now 24 records.
 ## Step 5 — build (Sonnet, `BUILD.md`) LAUNCHED.
+
+## Build DONE
+
+Built LOCAL 2026-12-07 (not committed, pushed or deployed). Page `site/pg/90/vita/`, registry key `maximus-confessor-vita`, slug `vita`.
+- 6 chunks (vi-001..006), 43 paragraphs / 227 sentences, alignment 100% sentence-level; 105 cruces in the kt step (129 in the index), 28 placed foot notes, 24 Combefis notes (Vita) + 15 (Acta) in the cruces pages.
+- Greek patches 156 (hand 48, table 108); bands 85; breaks 43. Built Greek: 0 «…»; printed brackets only at p44.30, p46.35, p50.24, p54.24.
+- plate-gate 0 markers; scan-raw-markers clean; preflight 11/12 (polarity owed).
+- Acta work page byte-identical; only its cruces page changed (+15 Combefis notes). Opuscula, Capita theologica, caritate, Thalassium, Disputatio, Sophronius kt-to-site output identical to pre-edit.
+- Guarded shared-script edits: kt-to-site (CONF, Combefis section, pressvariants), build-work-page-pg (plain "Anonymous" byline and bare title for key «Auctor incertus»).
+- DRAFT About and RECENT line await Wilson.

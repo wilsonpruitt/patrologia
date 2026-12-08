@@ -1,0 +1,106 @@
+{
+  "workKey": "maximus-confessor-vita",
+  "series": "pg",
+  "volume": 90,
+  "title": "In vitam ac certamen sancti Patris nostri ac Confessoris Maximi",
+  "titleEn": "On the Life and Contest of Our Venerable Father and Confessor Maximus",
+  "authors": [
+    "Auctor incertus"
+  ],
+  "citRange": "PG 90, 67–110",
+  "chunkCount": 6,
+  "greekSource": "ours-kraken",
+  "builtBy": "scripts/kt-to-site.py (kt method: translated before site chunking; cuts are the translators')",
+  "chunks": [
+    {
+      "chunk": 1,
+      "file": "0001.md",
+      "source": "vi-001",
+      "colFirst": "0068",
+      "colLast": "0073",
+      "words": 1278,
+      "pdfPages": [
+        37,
+        38,
+        39,
+        40
+      ]
+    },
+    {
+      "chunk": 2,
+      "file": "0002.md",
+      "source": "vi-002",
+      "colFirst": "0076",
+      "colLast": "0081",
+      "words": 1413,
+      "pdfPages": [
+        40,
+        41,
+        42,
+        43,
+        44
+      ]
+    },
+    {
+      "chunk": 3,
+      "file": "0003.md",
+      "source": "vi-003",
+      "colFirst": "0084",
+      "colLast": "0089",
+      "words": 1558,
+      "pdfPages": [
+        44,
+        45,
+        46,
+        47,
+        48
+      ]
+    },
+    {
+      "chunk": 4,
+      "file": "0004.md",
+      "source": "vi-004",
+      "colFirst": "0092",
+      "colLast": "0096",
+      "words": 1314,
+      "pdfPages": [
+        48,
+        49,
+        50,
+        51
+      ]
+    },
+    {
+      "chunk": 5,
+      "file": "0005.md",
+      "source": "vi-005",
+      "colFirst": "0097",
+      "colLast": "0104",
+      "words": 1299,
+      "pdfPages": [
+        51,
+        52,
+        53,
+        54,
+        55
+      ]
+    },
+    {
+      "chunk": 6,
+      "file": "0006.md",
+      "source": "vi-006",
+      "colFirst": "0105",
+      "colLast": "0109",
+      "words": 1238,
+      "pdfPages": [
+        55,
+        56,
+        57,
+        58
+      ]
+    }
+  ],
+  "colFirst": "0068",
+  "colLast": "0109",
+  "words": 8100
+}

@@ -737,6 +737,31 @@
    ]
  },
  {
+  "key": "maximus-confessor-vita",
+  "series": "pg",
+  "volume": 90,
+  "author": "Auctor incertus",
+  "authorNote": "The Life is anonymous; it is the Greek Life of Maximus the Confessor (BHG 1234, the third recension), which Migne prints after the Chapters on Theology and before the Acts.",
+  "title": "In vitam ac certamen sancti Patris nostri ac Confessoris Maximi",
+  "titleEn": "On the Life and Contest of Our Venerable Father and Confessor Maximus",
+  "citRange": "PG 90, 67–110",
+  "status": "TRANSLATED 2026-12-07 (kt method, Opus; image-checked, two passes, p. 37 and p. 39 read on a second copy; apparatus; LOCAL BUILD, not shipped)",
+  "greekSource": "ours-kraken",
+  "slug": "vita",
+  "translationStatus": "exists",
+  "translationStatusNote": "English translation exists: Pauline Allen and Bronwen Neil, The Life of Maximus the Confessor, Recension 3 (2003). Ships the WEAK claim 'New English translation' (never 'First'). Do NOT set 'none'.",
+  "ktRecord": "translate/maximus-vita/ (RUN.md, BUILD.md, GLOSSARY.md, verify/, notes/)",
+  "translated": "2026-12-07",
+  "chunks": [
+   "vi-001",
+   "vi-002",
+   "vi-003",
+   "vi-004",
+   "vi-005",
+   "vi-006"
+  ]
+ },
+ {
   "key": "maximus-confessor-quaestiones-ad-thalassium",
   "series": "pg",
   "volume": 90,

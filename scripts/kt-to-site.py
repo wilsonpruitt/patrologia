@@ -116,6 +116,10 @@ CONF = {
     'maximus-acta': dict(editor='', key='maximus-confessor-acta', vol=90, cmap='data/pg-column-maps/pg090.json',
                          xml='raw/pg090/090_djvu.xml', prefix='ac', lineinitial=True, stripcalls=True, wrapnotes=True, showen=True, anglenotes=True,
                          letterchunks=True, latin_acta=True),
+    # Maximus, Vita (R7, 2026-12-07): Kraken base, PG 90 pp. 37-58 (cmap pg090, col = 2*page-7; p58 to line 23), Greek and Latin in parallel throughout, 6 chunks vi-001..006; tables by scripts/vi-tables.py (+ vi-manual/vi-breaks).
+    # p37 (clipped right) and p39 (smeared) were read on the second copy and patched by hand (vi-manual.py); no `clipped`/`blotted` mechanism.
+    'maximus-vita': dict(editor='', key='maximus-confessor-vita', vol=90, cmap='data/pg-column-maps/pg090.json',
+                         xml='raw/pg090/090_djvu.xml', prefix='vi', pressvariants=['p0057.27: our scan prints «ἀπάγομένους» (acute on the second α); the second, independent copy prints «ἀπαγομένους» with no accent there. Both are clean at that spot, so this is a press variant. The Greek shows the first copy as printed; the English follows the sense.'], lineinitial=True, stripcalls=True, wrapnotes=True, showen=True, anglenotes=True),
 }
 CALLRE = re.compile(r'\s*\([^()\s]{1,3}\)|\s*[⁰¹²³⁴⁵⁶⁷⁸⁹]+')
 work = sys.argv[1]; DRY = '--dry' in sys.argv
@@ -518,10 +522,19 @@ if __name__ == '__main__':
                 f'(translate/{work}/notes/result-*.jsonl). Placed in the text: {len(placed_g)} of {allg} numbered Greek notes, and the '
                 'Scripture notes whose quotation a translator had marked. The rest are listed here by page: notes to Migne\'s own '
                 'prefatory notice, his cautions on the Latin, and Scripture references with no marked quotation.' + C.get('unplaced_extra', '') + '\n\n')
+        _combefis = [n for n in miss if n.get('set') in ('vita', 'acta')]      # Combefis's endnotes (Vita, Acta): a section of their own; the Opuscula's `notae` records carry no `set` and print as before
+        miss = [n for n in miss if n.get('set') not in ('vita', 'acta')]
         for n in miss:
             o.write(f"- p. {n['page'][2:]} ({n.get('series')}, {n.get('marker') or ('[number illegible]' if C.get('bimnote') and n.get('markerState') == 'illegible' else 'marker illegible')}): {n['text']}" + (f" (other copy: {n['bim']})" if C.get('bimnote') and n.get('bim') else '')
                     + (f" — keyed to {n.get('latinWord') or n.get('greekWord') or ''}" if (n.get('latinWord') or n.get('greekWord')) else '')
                     + (f" — **working translation** (a first reading by the apparatus reader, not yet reviewed): {n['en']}" if C.get('showen') and n.get('en') else '') + '\n')
+        if _combefis:
+            o.write("\n## Combefis's notes (Latin as printed, with a working translation)\n\nCombefis's endnotes to this work, printed after the Greek and Latin of the Acts (Latin, with Greek citations), in continuous paragraphs without call marks in our text. "
+                    "Each is given as printed, keyed by the lemma it opens with, with a working translation (a first reading by the apparatus reader, not yet reviewed).\n\n")
+            for n in _combefis:
+                _rt = n.get('refersTo'); _rt = (_rt.get('where') if isinstance(_rt, dict) else _rt) or ''
+                o.write(f"- **{n.get('id', '')}** · p. {n['page'][2:]} ({n.get('cols', '')}), on «{n.get('lemma', '')}»" + (f" [{_rt}]" if _rt else '') + f": {n['text']}"
+                        + (f" — **working translation**: {n['en']}" if n.get('en') else '') + '\n')
         for col_, txt_ in (C.get('clipped') or {}).items():          # a column our scan does not show whole: marked here, not counted among the plate reads
             o.write(f'\n## Column {col_}: {"ink-damaged" if C.get("blotted") and col_ not in C.get("clippedcols", []) else "clipped"} in our scan\n\n**{col_}** \u00b7 {txt_}\n')
         if C.get('splice') and os.path.exists(f'{T}/SPLICE.tsv'):
@@ -547,6 +560,9 @@ if __name__ == '__main__':
             for r in csv.DictReader(open(pef), delimiter='\t'):
                 cell = lambda x: (x or '').replace('|', '/').replace('\n', ' ')
                 o.write(f"| {r['tag']} | {cell(r['printed'])} | {cell(r['reading'])} | {cell(r['comment'])} |\n")
+            if C.get('pressvariants'):            # two clean copies of the same plate disagree: a press variant, not a misprint ([sic:] is NOT used)
+                o.write('\n**Press variant** (the two copies of Migne\'s plate we hold differ; not a misprint, no `[sic:]`):\n\n')
+                for pv_ in C['pressvariants']: o.write(f'- {pv_}\n')
         vf = f'{T}/verify/VERDICTS.tsv'
         if os.path.exists(vf):
             if MP: o.write('\n## Readings checked at the plate\n\nEvery reading the translators flagged was looked up on the page image '

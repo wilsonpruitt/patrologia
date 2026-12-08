@@ -358,6 +358,7 @@ if (bio?.bio || bio?.attributionFlag) {
 </div>`;
   authorNode = `<button type="button" class="author-pop" popovertarget="author-0">${esc(dispName)}</button>`;
 }
+else if (work.author === 'Auctor incertus' && bio?.displayName) authorNode = esc(bio.displayName); // anonymous work: plain byline, no popover (PL precedent; only the Vita uses this key in PG)
 
 // Badge per CLAUDE.md rule 8, same test as build-landing's PG_FIRSTS: the
 // strong claim only on an explicit verified none; everything else fails safe.
@@ -405,7 +406,7 @@ const html = `<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="migne-pg-key" content="${esc(String(work.key))}">
-<title>${esc(work.author)}, ${esc(work.title)} — PG ${vol}, ${colFirst}–${colLast} · Migne</title>
+<title>${work.author === 'Auctor incertus' ? esc(work.title) : esc(work.author) + ', ' + esc(work.title)} — PG ${vol}, ${colFirst}–${colLast} · Migne</title>
 ${canonicalTag(canonical)}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

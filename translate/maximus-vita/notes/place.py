@@ -169,6 +169,8 @@ while i < n_ and j < m_:
 print('  mirrored per apparatus file:', dict(Counter(app['unplaced'][k].get('_file') for k in mirrored)), '| notes per file:', dict(Counter(n.get('_file') for n in notes)), '| Greek-keyed numbered [n:] placed per file:', dict(Counter(n.get('_file') for n in notes if n.get('series') == 'numbered' and n.get('column') == 'greek' and n.get('anchorWord') and (n.get('text') or '').strip())))
 app['unplaced'] = [u for k, u in enumerate(app['unplaced']) if k not in mirrored]
 print(f'ENGLISH MIRROR: {n_} Scripture locators (Latin column) vs {m_} translator S notes | mirrored {len(mirrored)}:', {c: len(v) for c, v in app['english'].items()})
+# Combefis's endnotes (R7 build 2026-12-07): the NOTAE-VITA.jsonl records go to the cruces page as a section of their own (kt-to-site prints them by their `set` key)
+app['unplaced'] += [json.loads(l_) for l_ in open(f'{T}/notes/NOTAE-VITA.jsonl') if l_.strip()]
 json.dump(app, open(f'{T}/notes/APPARATUS.json', 'w'), ensure_ascii=False, indent=1)
 print('notes', len(notes), '(dropped exact duplicates:', dups, ')')
 print('greek placed-candidates', sum(len(v) for v in app['greek'].values()), '| unplaced', len(app['unplaced']),
