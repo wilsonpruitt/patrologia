@@ -49,3 +49,8 @@ Line numbers = checked/ lines (the verdict TSV is off by one on p298, p346).
 **Nicetas 0007 (1)**: «τὰ κῶ γράμματα» → «τὰ κδʹ γράμματα» (PG 139 pdf p102, col. 208 read at 400 dpi; the English cruces note already recorded this correction). Greek is Calfa-sourced, so: edited in place in src/greek/nicetas-maroneia-dialogi/0007.md (stamps kept) and recorded in new `data/calfa-patches/nicetas-maroneia-dialogi.json` so a re-chunk keeps it. Page diff: κῶ→κδʹ, plus the rebuilt page now carries the site-wide `shelves.js` script tag the old page predated (builder standard, not a Greek change).
 
 **Checks**: preflight 12/12 OK; no «DRAFT (Wilson» under site/; data/volumes.json restored (date only).
+
+## SHIPPED 2026-12-07 (Wilson: "Deploy and push") — dpl_GaRsSjZw3388hitoCJ6t7N9MqHqo, pushed 793ba828
+21 sites live (smoke-tested). ⬜ OPEN: Ad Thalassium Q.57 title p298 «τὸ τὸ ἐνεργουμένη. ἐνεργουμένη.» — patch ready (`scratchpad/repair/held-298-rows.tsv`, commented out in
+`scripts/tq-post.py`), applying it breaks tq-044's alignment (QUESTION 57 lands on Greek p21): needs a manual alignment of that chunk. ⬜ Diversa capita: `[qq. … q. 61.]` splits a
+sentence (mask brackets in `scripts/lib/segment.mjs`, shared: test byte-identical first). ⚠ Do NOT rerun `dc-tables.py` (drops 4 hand rows).

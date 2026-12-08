@@ -5,8 +5,8 @@
   Our Venerable Father and Confessor Maximus», byline Anonymous. Combefis's *Notæ ad Vitam* (19) + *Pro elogio* (5) on its cruces page; *Notæ ad Acta* (15) on the Acta's.
 - R6 `migne.app/pg/90/acta/` (shipped earlier today): this deploy removed a live «DRAFT (Wilson to read).» About prefix (cause: `build-site.mjs` run without the work key after
   approval) and two kt-apply `plate=` doublings in the Greek (p85, p93).
-- ⬜ **PROPOSAL for Wilson: the `plate=` doubling bug in other LIVE works** (unverified candidates, `translate/maximus-acta/RUN.md` end + the Part-B agent report): Ad Thalassium
-  ≈14 spots, Ambigua ≈12, Computus 1 (p0630.50 «πρώ-την / την»). Needs plate reads + rebuilds + a deploy. Also fix kt-apply itself (multi-token `plate=` readings).
+- ✅ **Doubling bug: fixed in `kt-apply.py` and in the live corpus** (audit `data/audits/GREEK-DOUBLING-AUDIT.md`; 168 repeats triaged, every suspect plate-read; 21 sites in 7 works
+  repaired, deployed dpl_GaRsSjZw3388hitoCJ6t7N9MqHqo, pushed 793ba828). ⬜ One held: Ad Thalassium Q.57 title (p298) needs a manual alignment of tq-044.
 - ⬜ PROPOSAL: preflight check that fails on «DRAFT» text in any englishState-ours page.
 - Next in the Maximus queue: R8 (small letters; sources not on disk). R5 *Additamenta* = print vol. IV.
 
