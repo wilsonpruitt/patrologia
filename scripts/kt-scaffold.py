@@ -42,6 +42,8 @@ WORKS = {  # work -> (column map, copyA djvu xml)
     'maximus-ambigua': ('data/pg-column-maps/pg091.json', 'raw/pg091/091_djvu.xml'),  # Kraken base, PG 91 pp. 564–771 (2026-12-07); 14 duplicate leaves (568–573, 614–615, 702–705, 730–731) are not in ruled/ or checked/ and not in any chunk
     'maximus-acta': ('data/pg-column-maps/pg090.json', 'raw/pg090/090_djvu.xml'),  # Kraken base, PG 90 pp. 58–114 (2026-12-07); no witness; pp. 90–92 + 98–103 are LATIN-ONLY (no Greek in text/), Latin-only runs inside 70, 71, 89, 93, 97, 100, 104
     'maximus-vita': ('data/pg-column-maps/pg090.json', 'raw/pg090/090_djvu.xml'),  # Kraken base, PG 90 pp. 37–58:23 (Vita ac certamen BHG 1234, 2026-12-07); witness myriobiblos vita.html; p37 right edge clipped, p39 smeared
+    # PG 3 Dionysius: no djvu XML on disk (raw/pg-djvu/003.txt has no coordinates), so no Latin witness in the scaffold; Greek side + column map only (2026-12-08)
+    'dionysius-mt': ('data/pg-column-maps/pg003.json', None),  # Kraken base, PG 3 pdf pp. 499–532 (De mystica theologia), copied from raw/kraken/pg-003
 }
 
 SRC = None
@@ -74,7 +76,7 @@ cmap = {p['pdfPage']: p for p in _m['pages']}
 DOUBTS = [l.rstrip('\n').split('\t') for l in open(os.path.join(ROOT, 'raw/kraken', work, 'checked', 'DOUBTS.tsv'))][1:] if SRC == 'checked' else []
 SKIP = {l + 1 for l in _m.get('duplicateLeaves', [])}   # re-scanned duplicate leaves: pdf page = leaf + 1, never in the queue
 regions = json.load(open(os.path.join(ROOT, 'raw/kraken', work, 'regions.json')))
-xml = open(os.path.join(ROOT, xml_path)).read().split('<OBJECT ')   # xml[k] = djvu page k (1-based) = pdf page k
+xml = open(os.path.join(ROOT, xml_path)).read().split('<OBJECT ') if xml_path else None   # xml[k] = djvu page k (1-based) = pdf page k
 
 # SPLICE.tsv (Ad Thalassium): Kraken page -> where its leaf really comes from. «ours pNNN» = our own scan's pdf page NNN
 # (the djvu Latin of THAT page); «merton pNN» = raw/pg-alt/090--merton-bellarmine-1.pdf page NN (its own text layer, pdftotext -bbox).
@@ -101,6 +103,7 @@ def merton_words(n, pdf):
 def latin(pdf):
     """Words of copyA's page whose centre falls in a Kraken MainText_ColLatin box, in reading order."""
     boxes = [r['box'] for r in regions.get(f'p-{pdf:04d}', []) if r['class'] == 'MainText_ColLatin']
+    if xml is None: return '(no Latin witness for this work: no djvu XML on disk; read the facing Latin on the plate)'
     out = []
     src = SPLICE.get(pdf)
     if src and src[0] == 'merton':

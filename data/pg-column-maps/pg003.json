@@ -1,0 +1,266 @@
+{
+ "volume": 3,
+ "file": "raw/pg-pdf/003.pdf",
+ "work": "dionysius-mt (De mystica theologia, pdf pp. 499–532 added 2026-12-08)",
+ "colRange": [
+  997,
+  1064
+ ],
+ "method": "PG 3 law (translate/dionysius/SCOPE-FACTS.md, checked against every printed running head p6-p596): pdf page p carries cols 2p-1 / 2p from p5 (9/10) to p596 (1191/1192); no duplicate leaves, no missing columns. Greek side: LEFT on odd pdf pages, RIGHT on even (colLeft mod 4 == 1 -> left). THIS FILE lists only the Mystical Theology pages, pdf 499-532 = cols 997-1064. 2026-12-08: the corner column numbers of all 34 pages were read at the plate (600 dpi render; running heads 997/998 ... 1063/1064) and agree with the law, no duplicate leaf, no swap; the Greek side was checked against the Calfa-YOLO region boxes (MainText_ColGreek) on the 24 pages that have a Greek column (499-501, 507-520, 522-524, 529-532: all LEFT on odd, RIGHT on even) and by eye at the plate on 499, 500, 501, 513, 516, 517, 520, 523, 524 (the Dionysian pages); pdf 502-506, 521, 525-528 are Latin-only notes pages (Corderius's ADNOTATIONES) with no Greek column and take the law. Pages are listed 1:1 with the pdf.",
+ "anchorsPlateVerified": false,
+ "duplicateLeaves": [],
+ "pages": [
+  {
+   "leaf": 498,
+   "pdfPage": 499,
+   "colLeft": 997,
+   "colRight": 998,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 499,
+   "pdfPage": 500,
+   "colLeft": 999,
+   "colRight": 1000,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 500,
+   "pdfPage": 501,
+   "colLeft": 1001,
+   "colRight": 1002,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 501,
+   "pdfPage": 502,
+   "colLeft": 1003,
+   "colRight": 1004,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 502,
+   "pdfPage": 503,
+   "colLeft": 1005,
+   "colRight": 1006,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 503,
+   "pdfPage": 504,
+   "colLeft": 1007,
+   "colRight": 1008,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 504,
+   "pdfPage": 505,
+   "colLeft": 1009,
+   "colRight": 1010,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 505,
+   "pdfPage": 506,
+   "colLeft": 1011,
+   "colRight": 1012,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 506,
+   "pdfPage": 507,
+   "colLeft": 1013,
+   "colRight": 1014,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 507,
+   "pdfPage": 508,
+   "colLeft": 1015,
+   "colRight": 1016,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 508,
+   "pdfPage": 509,
+   "colLeft": 1017,
+   "colRight": 1018,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 509,
+   "pdfPage": 510,
+   "colLeft": 1019,
+   "colRight": 1020,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 510,
+   "pdfPage": 511,
+   "colLeft": 1021,
+   "colRight": 1022,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 511,
+   "pdfPage": 512,
+   "colLeft": 1023,
+   "colRight": 1024,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 512,
+   "pdfPage": 513,
+   "colLeft": 1025,
+   "colRight": 1026,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 513,
+   "pdfPage": 514,
+   "colLeft": 1027,
+   "colRight": 1028,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 514,
+   "pdfPage": 515,
+   "colLeft": 1029,
+   "colRight": 1030,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 515,
+   "pdfPage": 516,
+   "colLeft": 1031,
+   "colRight": 1032,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 516,
+   "pdfPage": 517,
+   "colLeft": 1033,
+   "colRight": 1034,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 517,
+   "pdfPage": 518,
+   "colLeft": 1035,
+   "colRight": 1036,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 518,
+   "pdfPage": 519,
+   "colLeft": 1037,
+   "colRight": 1038,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 519,
+   "pdfPage": 520,
+   "colLeft": 1039,
+   "colRight": 1040,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 520,
+   "pdfPage": 521,
+   "colLeft": 1041,
+   "colRight": 1042,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 521,
+   "pdfPage": 522,
+   "colLeft": 1043,
+   "colRight": 1044,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 522,
+   "pdfPage": 523,
+   "colLeft": 1045,
+   "colRight": 1046,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 523,
+   "pdfPage": 524,
+   "colLeft": 1047,
+   "colRight": 1048,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 524,
+   "pdfPage": 525,
+   "colLeft": 1049,
+   "colRight": 1050,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 525,
+   "pdfPage": 526,
+   "colLeft": 1051,
+   "colRight": 1052,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 526,
+   "pdfPage": 527,
+   "colLeft": 1053,
+   "colRight": 1054,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 527,
+   "pdfPage": 528,
+   "colLeft": 1055,
+   "colRight": 1056,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 528,
+   "pdfPage": 529,
+   "colLeft": 1057,
+   "colRight": 1058,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 529,
+   "pdfPage": 530,
+   "colLeft": 1059,
+   "colRight": 1060,
+   "greekSide": "right"
+  },
+  {
+   "leaf": 530,
+   "pdfPage": 531,
+   "colLeft": 1061,
+   "colRight": 1062,
+   "greekSide": "left"
+  },
+  {
+   "leaf": 531,
+   "pdfPage": 532,
+   "colLeft": 1063,
+   "colRight": 1064,
+   "greekSide": "right"
+  }
+ ],
+ "scanDefects": {
+  "dn-ii-leaf-swap": {
+   "scan": "raw/pg-pdf/003.pdf",
+   "note": "NOT in this file's range (pdf 320-325, DN ch. 2, Dionysius's own text). Four leaves are swapped in the scan: pdf 321 = cols 643/644 and pdf 322 = cols 641/642; pdf 323 = cols 647/648 and pdf 324 = cols 645/646. READING ORDER 320, 322, 321, 324, 323, 325. Greek side by the true column: p321 (643) LEFT, p322 (641) LEFT, p323 (647) RIGHT, p324 (645) LEFT. Calfa's scan has the leaves in the right order (Calfa 328->pdf 322, 329->321, 330->324, 331->323). Encode these four pages as extra pages[] entries (colLeft/colRight = the true columns, NOT 2p-1/2p) before chunking DN.",
+   "readingOrder": [
+    320,
+    322,
+    321,
+    324,
+    323,
+    325
+   ]
+  }
+ }
+}
