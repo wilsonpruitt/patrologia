@@ -20,3 +20,10 @@ POST += [
  (576, 10, '(iς μεταδέ-', 'μεταδέ-', _F + '; POST-G7 row 1 (built «(iς μεταδέδωκεν» → «μεταδέδωκεν»; the line text is «(iς μεταδέ-», word runs on «μεταδέ-|δωκεν»), plate read 2026-12-07 [BIM]: folio marker «(… b)», digits blotted'),
  (633, 55, 'Ιv,', '', 'HAND (builder): POST-G7 row 4 (built «καΙv,» → «κα»; the line text is «Ιv,» after «κα-» at col 1153), plate read 2026-12-07 [BIM]: «Ιv,» is a stray, not printed in the Greek column; the word runs on «κα-|ταστήσας» at col 1156'),
 ]
+
+# Greek-doubling audit repair 2026-12-07 (data/audits/GREEK-DOUBLING-AUDIT.md «## Repair»)
+_DA = 'HAND (doubling audit, plate re-read 2026-12-07): '
+POST += [
+ (673, 22, 'ντα ὁ', 'ὁ', _DA + 'plate: line 21 ends «ἔχει τὰ», line 22 opens «(ὄ)ντα ὁ καὶ πρὶν εἶναι τὰ ὄντα» (the ὄ clipped in our scan): «ὄντα» once there; OCR had it at the end of line 21 as well as the fragment «ντα»; the word kept at the end of line 21, the fragment dropped (same joined text)'),
+ (743, 15, 'ᾧ ᾧ', 'ᾧ', _DA + 'plate «ἐφ᾿ / ᾧ δυνηθῆναι»'),
+]

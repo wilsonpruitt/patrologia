@@ -1,0 +1,12 @@
+{
+ "note": "Plate-verified correction of a Calfa OCR misreading in Dialogue I (greek-doubling audit repair, 2026-12-07). Applied in place to src/greek/nicetas-maroneia-dialogi/0007.md (chunk stamps kept) and recorded here so a re-chunk (scripts/chunk-work-pg.mjs) keeps it.",
+ "patches": [
+  {
+   "page": 102,
+   "col": "0208",
+   "find": "τὰ κῶ γράμματα",
+   "replace": "τὰ κδʹ γράμματα",
+   "provenance": "PG 139 scan (raw/pg-pdf/139.pdf pdf p102, col. 208, 400 dpi crop): «…καὶ τὰ ἐξ αὐτῶν στοιχεῖά τε καὶ ἀρχαί· τὰ κδʹ / γράμματα γράμματα μὲν καθ᾿ ἑαυτά, στοιχεῖα δὲ ὡς ἀρχαὶ τῶν συλλαβῶν…» (the twenty-four letters; Migne prints γράμματα twice, genuine). The English cruces note already records «τὰ κῶ γράμματα → τὰ κδʹ γράμματα»."
+  }
+ ]
+}

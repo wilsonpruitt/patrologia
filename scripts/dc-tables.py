@@ -335,6 +335,8 @@ MANUAL = [
  (670, 1, 'τῶν ψυ', 'τῶν ψυ-', 'Kraken lost the hyphen: ψυ-|χῶν'),
  (658, 5, '[ξδʹ.', 'ξδʹ.', 'Kraken bracket: image check R, no bracket on the plate (III.64)'), (658, 5, 'συνέστηκεν]', 'συνέστηκεν', 'Kraken bracket: image check R, no bracket on the plate (III.64)'),
  (664, 7, '[δʹ.', 'ϟδʹ.', 'koppa lost (chapter 94); Kraken bracket: image check R, no bracket on the plate'),
+ (663, 13, 'λύπης λύπης', 'λύπης [unus Reg. ὀδύνης]', 'doubling audit 2026-12-07: plate «λύπης [unus Reg. ὀδύνης] εἶναι γεννήτορας»; the second λύπης was the bracketed variant mis-merged'),
+ (672, 33, 'λόγος Λόγος, οὐ συνέκτισεν', 'λόγος [qq. ad Thalas. q. 61. Θεὸς], οὐ συνέκτισεν', 'doubling audit 2026-12-07: plate «δημιουργήσας λόγος [qq. ad Thalas. q. 61. Θεὸς], οὐ συνέκτισεν»'),
 ]
 
 for p_, i_, a_, b_, why_ in MANUAL:

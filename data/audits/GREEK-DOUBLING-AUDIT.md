@@ -23,3 +23,29 @@ fragment «εξετάσαιδεχώμαθα»), Diversa capita 2 (p663 L12 «λ�
 Mystagogia 1 (p391–392 «προνοίας (προνοίας)»).
 **Related misreads (not doublings):** Moschus 0030 p161 L18 «οὕτως οὕτως» = plate «οὕτω; οὕτως»; Nicetas 0007 (PG 139 pdf p102, col 208) «τὰ κῶ» = plate «τὰ κδʹ».
 Every other S hit: Migne prints the repeat (genuine). ⬜ Repair: patch + rebuild the 7 works (local), then ONE deploy on Wilson's OK.
+
+## Repair (2026-12-07, LOCAL: no commit, no push, no deploy)
+Every site re-opened at the plate (own crops) before patching. Patches are GREEK-PATCHES rows (+ the same rows in the work's post list so a table rerun keeps them: `scripts/tq-post.py`, `scripts/am-post.py`, `scripts/dc-tables.py` MANUAL). Chain per work: kt-to-site → mark-sentences → align-sentences (`DEDUP_LABELS=1 WIDE_PARA=1` for ambigua/tq; `WIDE_PARA=1` elsewhere; result diffed against HEAD: English text unchanged, labels unchanged except as noted) → verify-english-pg → plate-gate → build-work-page-pg → index-work-pg → build-site <key> → build-lookup-grc. `kt-apply.py` / `mp-bands.py` NOT rerun. Backups: scratchpad `repair/backup/`.
+Line numbers = checked/ lines (the verdict TSV is off by one on p298, p346).
+
+**Ad Thalassium (10 of 11 fixed; GREEK-PATCHES +11 rows via tq-post.py)**
+- p235.10, p235.16 «τῷ, καὶ, συν- δέσμῳ | δέσμῳ» → «τῷ, καὶ, συν- | δέσμῳ» (= συνδέσμῳ). ⚠ DIFFERS FROM THE VERDICT («no συν-»): p235 is clipped at the right edge in our scan, so the line end cannot be read there; Google Books col. 464 (raw/pg-alt/wilson-dl/090--content.pdf pdf p237, 400 dpi) prints «τῷ, καὶ, συν- / δέσμῳ διακρινομένην» at both sites, and the 3rd occurrence prints συνδέσμῳ. Only the duplicated «δέσμῳ» was removed.
+- p235.38 «κατὰ κατὰ πρόσθεσιν» → «κατὰ πρόσθεσιν». p298.46 «ψιλῷ ψιλῷ» → «ψιλῷ». p332.11 «πως πως» → «πως». p337.17 «φησιν φησιν» → «φησιν». p346.50 «μέσος μέσος» → «μέσος».
+- p310.13-14 «[κατὰ χάριν θεώσεως δηλονότι] Θεώσεως δηλονότι],» → «[Marg. κατὰ χάριν | θεώσεως δηλονότι],» (bracket opens line 13 as printed; Merton splice leaf; the band marker B now falls inside the bracket, where the plate's band letter is).
+- p365.37 «γενομένην γενομένην» → «γενομένην [Fr. γενωμένην]». p374.36 «ἀηδίας ἀηδίας [ἀλλ. ἀειδίας]» → «ἀηδίας [ἀλλ. ἀειδίας]» (the bracket opens line 36).
+- **NOT FIXED (held): p298.39-40 Q.57 title «τὸ τὸ ἐνεργουμένη. ἐνεργουμένη.» → plate «τί ἐστι τὸ ἐνεργουμένη.»** Patch is right (rows saved: scratchpad `repair/held-298-rows.tsv`, commented in tq-post.py) but it collapses the English alignment of chunk tq-044: the short Greek question paragraph (p20) no longer pairs with the long English one, and the aligner merges Greek p18–p22 into one wide bead (English «QUESTION 57» lands on Greek p21, «ANSWER»/answer paragraphs unlabelled). Per the brief I did not force it. Fix needs an alignment decision (e.g. hand-pair tq-044 p19–p22 or a Greek-length tolerance for that bead), then re-add the two rows.
+- Page diff (site/pg/90/quaestiones-ad-thalassium/index.html): only the Greek words above; English and all sentence ids unchanged (3607 sentences, 965/983 as before).
+
+**Ambigua (2; am-post.py)**: p673.22 «τὰ ὄντα ντα» → «τὰ ὄντα» (plate: line 21 ends «ἔχει τὰ», line 22 opens «(ὄ)ντα ὁ…» with the ὄ clipped; the fragment «ντα» dropped, same joined text). p743.15 «ἐφ᾿ ᾧ ᾧ» → «ἐφ᾿ ᾧ». Page diff: only these two words; alignment identical (97.2%).
+
+**Opuscula (3 + 1 gloss; rows appended to GREEK-PATCHES.tsv)**: p41–42 «ἀναιρεῖται (ἀναι-ρεῖται)» → «ἀναιρεῖται» (the table row had written the gloss); p70.26 «τόν τε τε» → «τόν τε»; p57.2-3 fragment «εξετάσαιδεχώμαθα» removed (plate «κἂν προσ- / εξετάσαι δεχώμεθα παντελῶς»). Page diff: those three removals only.
+
+**Diversa capita (2; dc-tables.py MANUAL + rows appended)**: p663.13 «λύπης λύπης» → «λύπης [unus Reg. ὀδύνης]»; p672.33 «λόγος Λόγος,» → «λόγος [qq. ad Thalas. q. 61. Θεὸς],» (plate spelling «Thalas.»). ⚠ the stop in «q. 61.» makes mark-sentences cut a sentence inside the bracket (Greek s3 inside the bracket; English «s2» → «s2+3»; later ids in that paragraph +1: data-s 3→4). Cosmetic; fixable by masking `[qq. …]` in lib/segment.mjs (shared, not touched). ⚠ pre-existing: running dc-tables.py now DROPS four hand rows that live only in GREEK-PATCHES.tsv (p687.19, p671.26, p621.34/35); I restored the file from backup and appended my rows by hand.
+
+**Mystagogia (1)**: p391.48–392.1 «προνοίας (προνοίας)» → «προνοίας» (row appended). Page diff: «(προνοίας)» removed only.
+
+**Moschus 0030 (1)**: p161.18 «οὕτως οὕτως» → «οὕτω; οὕτως» (row appended to translate/moschus-pratum/verify/GREEK-PATCHES.tsv). Re-aligning Moschus rewrites every English label (HEAD was stamped by an older aligner), so I restored src/english + sentence-align from HEAD; Greek stamps reproduce exactly, so the existing labels still fit. Page diff: that word only.
+
+**Nicetas 0007 (1)**: «τὰ κῶ γράμματα» → «τὰ κδʹ γράμματα» (PG 139 pdf p102, col. 208 read at 400 dpi; the English cruces note already recorded this correction). Greek is Calfa-sourced, so: edited in place in src/greek/nicetas-maroneia-dialogi/0007.md (stamps kept) and recorded in new `data/calfa-patches/nicetas-maroneia-dialogi.json` so a re-chunk keeps it. Page diff: κῶ→κδʹ, plus the rebuilt page now carries the site-wide `shelves.js` script tag the old page predated (builder standard, not a Greek change).
+
+**Checks**: preflight 12/12 OK; no «DRAFT (Wilson» under site/; data/volumes.json restored (date only).
