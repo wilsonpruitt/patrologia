@@ -29,3 +29,53 @@ Register key `dionysius-de-mystica-theologia`, live path `/pg/3/de-mystica-theol
 - **Layout a translator must know:** (1) Greek LEFT on odd pdf pages, RIGHT on even, with Corderius's Latin version facing; on ch.1 and ch.5 the Latin runs longer than the Greek and spills into full-width lines under it (not Dionysius). (2) Each Dionysian span ends mid-page, then the full-width Latin *ADNOTATIONES CORDERII*, then the Greek|Latin *PARAPHRASIS PACHYMERAE*. (3) Dionysius's Greek has no scripture marks or quotation marks in these chapters; **Latin footnote letters (p, q, r, x …) belong to Corderius's notes**. (4) The Greek is plain roman; the ONLY Greek italics are the chapter titles. (5) The Kraken text is clean to about 1–3% (accents, breathings, single letters; see DOUBTS); Calfa's misreadings are largely its own. (6) No page of this work is a duplicate or missing; no clipped margin.
 - **Not built, not decided (coordinator):** CARD.md, GLOSSARY.md, the registry entry, `CONF` in kt-to-site, the title-block hand-setting, the `§ I–III` handling, whether to harvest Corderius's Latin for these 7 pages (it is on the plate; a Latin OCR pass over ~7 pages would give the translator the facing text the Maximus scaffolds had).
 - **Files written:** `data/pg-column-maps/pg003.json` · `scripts/kt-scaffold.py` (WORKS entry + xml_path None) · `raw/kraken/dionysius-mt/{text,xml,pages,regions.json,ruled,checked}` · `translate/dionysius-mt/{mt-001…mt-005.md, CHUNKS.tsv, SPANS.tsv, verify/GREEK-BANDS.tsv, verify/RESTORED-LINES.tsv, RUN.md}`. No API calls, no commits.
+
+## ✅ Image check + apparatus DONE
+
+2026-12-08. Every line of the five spans was read letter by letter at the plate, along with the feet of every Dionysian page and of the paraphrase pages between them. ⚠ The only scan is 133 ppi (archive.org PG003_jp2 is the same 1100-px image), so smooth and rough breathing cannot be told apart. Breathing-only calls are verdict `?` and are patched as orthography.
+
+- **`IMAGE-CHECK.tsv`: 136 rows.**
+  - All 64 OCR-table rows: 54 R, 6 P, 4 ?.
+  - All 61 in-span DOUBTS rows: 17 R, 43 P (mostly Calfa's own misreadings, plus note calls Calfa read as letters), 1 ?.
+  - 11 extra R rows (Part 1c) that the translator's tables missed:
+    - ἀποκυ-→ἀποκρυ- (p0513.25);
+    - eight Θεο-/Θεῖ- → lowercase;
+    - σοφία, (p0517.12);
+    - αἴτιος. (p0523.42).
+- **kt-apply** applied 34 rows to `checked/`. DOUBTS.tsv and WITNESS.tsv are untouched.
+- **`verify/GREEK-PATCHES.tsv`: 11 rows.**
+  - Title p-0499 lines 1–3. The two lost lines from RESTORED-LINES are joined in: «ΤΟΥ ΕΝ ΑΓΙΟΙΣ ΔΙΟΝΥΣΙΟΥ ΑΡΕΟΠΑΓΙΤΟΥ» and «ΠΕΡΙ ΜΥΣΤΙΚΗΣ ΘΕΟΛΟΓΙΑΣ». No line is renumbered.
+  - Headings: Βʹ (p513.2), Εʹ (p523.40), the ch.4 title (p520.33), τῷ (p513.4).
+  - Four breathings: ἁπλᾶ, ἁπλῶς, ἁγιωτάτων, ἑνότης.
+- **`verify/GREEK-BANDS.tsv`.** The band letters were confirmed at the gutter. The p-0524 strip row was updated, because kt-apply changed ἐσότης→ἰσότης on that line. All 5 strip_from values now match `checked/` exactly.
+- **Doubts.**
+  - p0500.40: plate **κατὰ**⁸² (variant 82 μετά).
+  - p0501.06: plate **ἀπομυεῖ**⁸⁶ (variant 86 ἀπομύει, S. P. D. Sc.).
+  - p0513.09: plate **αὐτὸ τὸ**⁹² (variant 92 αὐτῷ τῷ, D.).
+  - p0501.09: plate **τῆς** (variant 89 τῇ, D.).
+  - In each case the English follows Migne's apparatus. Details are in `IMAGE-CHECK-FINDINGS.md`.
+- **Part 2.** The six `[LATIN?]` brackets now carry Cordier's printed Latin. The English is otherwise unchanged.
+- **Apparatus.**
+  - `notes/result-1.jsonl` holds **35 VARIAE LECTIONES**: 71–89, 92–95, 98–100, then 1–9. Each is in the Greek column and anchored. The markers of 7 and 9 are blotted (markerState illegible; read from the sequence). p-0516 has `none`.
+  - `notes/place.py` (copied from the Mystagogia) builds `notes/APPARATUS.json` with all 35 placed and 0 unplaced. Six anchors straddle a line break and are placed by word. Each of those words is unique on its page, except γνώσεως on p501, whose second occurrence is the foot line.
+  - **Calls 90–91 and 96–97 are Pachymeres's.** They stand in his paraphrase and are printed at the feet of p512 (⁹⁰ *Max.* ἀναφεῖ. ⁹¹ *Max.* intactili.) and p515 (⁹⁶ Ἀνδρομάχη. ⁹⁷ Andromache., in the Ulysses-bed gloss). They are not recorded here.
+- **Sigla key.** PG 3 pdf p. 60, footnote to the first VARIÆ LECTIONES of *De caelesti hierarchia*: «Litteræ sequentes denotant codices mss. e quibus variæ lectiones desumptæ sunt».
+  - B. = ms quo Budæus usus est
+  - Ch. = Carthusianum
+  - D. = Dionysianum
+  - M. = Memmii
+  - P. = Salignaci parvum
+  - S. = Salignaci majorem
+  - Sar. = Joannis Sarraceni versionem
+  - Sc. = Joannis Scoti interpretationem
+  - V. = Viennensem codicem
+  - Ver. = Vercellensem paraphrasim
+  - «Cyparissiotus» (n. 71) is named in full: the 14th-century Byzantine theologian John Cyparissiotes.
+- **Not done (coordinator):** whether note 13 and note 16 should cite variants 82 and 86 (Part 3 forbids English changes here). No API calls, no commits.
+
+## ✅ Coordinator fixes after the blind read + image check (Fable, 2026-12-08)
+- BLIND-READ.md: 72 findings (7 err, 38 weak, 27 note). All 7 err and the weak findings applied to `mt-00N.en.md`, GLOSSARY.md and CARD.md, except: 1.2/1.13 (no change needed), 4.5 ("dear Timothy" kept).
+- **Ruling (GLOSSARY § 9): we translate what the plate prints.** p0513.09 αὐτὸ τό is printed and construes → English follows it (variant 92's dative mentioned in the note). p0500.40 κατά and p0501.06 ἀπομυεῖ are printed and do not construe → English follows Migne's own variants 82 and 86, with T notes. p0501.09 τῆς stands.
+- Intruded negation in ch. 3's last question removed; "truly" ×2 removed; sculptor simile rebuilt on αὐτοφυὲς ἄγαλμα.
+- Glossary: orders now exactly as live E3 (Dominations, Virtues, Powers); ἀναγωγή "leading-up" (ruled exception); ἄνοδος/κάθοδος "way up / way down"; ἑνιαῖος "unitary"; εἶδος form / μορφή shape / μόρφωμα effigy; ὑπερβαίνω "surmount"; ὑπερφυῶς "marvellously"; λόγοι "principles"; Godhead capital; § 8 pronouns; § 9 printed text vs variants; E1 lemmata recorded as a ruled exception; items OWED at CH/EH/DN setup listed.
+- Plate full stops at p0501.01 (ὑπερέχοντι.) and p0517.29 (βραχυλογίαν.): the English runs the sentence on (a relative and an ἀλλά clause cannot stand alone); the Greek column shows the plate.

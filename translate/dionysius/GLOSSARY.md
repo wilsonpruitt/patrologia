@@ -15,11 +15,15 @@ Three bodies of our English are already live, and a reader will pass between the
    Where the Latin calques the Greek, our English of the Latin and our English of the Greek must be the same word:
    *superessentialis* / ὑπερούσιος superessential · *caligo* / γνόφος gloom · *tenebrae* / σκότος darkness · *eloquia* / τὰ λόγια oracles ·
    *thearchia* / θεαρχία thearchy · *negatio, affirmatio* / ἀπόφασις, κατάφασις negation, affirmation · *theologia* theology.
+   **Ruled exceptions (do not "harmonise" either side):** the live E1 page renders the Latin MT lemmata *positio* "position", *ablatio*
+   "ablation", *superlucens* "superlucent", *aevum* "age", *substantia* "substance"; the Greek has θέσις "positing", ἀφαίρεσις "removal",
+   ὑπέρφωτος "superluminous", αἰών "aeon", οὐσία "essence". The Latin words are the Latin translator's choices and are rendered as Latin.
+   Likewise E3 keeps the Latin loan-word *anagoge* "anagoge"; the Greek ἀναγωγή is an ordinary Greek word and is translated (§ 4).
 3. **E8**, Eriugena's Latin version of this corpus, comes after and will cite THIS English for its Greek.
 
 ## 1. The ὑπερ- words (the rule, then the list)
 
-**Rule.** Dionysius's ὑπερ- adjectives and adverbs are one device, used on purpose and to excess. They are rendered by ONE device:
+**Rule.** Dionysius's ὑπερ- adjectives and adverbs **that name God or divine things by excess** are one device, used on purpose and to excess. They are rendered by ONE device:
 the calque **super-**, written solid, one English word per Greek word, every time. They are never varied, never softened to "most",
 "supremely" or "transcendently", and never unpacked into a phrase. The superlative of a ὑπερ- word keeps both: "most supermanifest".
 
@@ -33,14 +37,17 @@ the calque **super-**, written solid, one English word per Greek word, every tim
 | ὑπέρφωτος | superluminous |
 | ὑπερφανής (ὑπερφανέστατος) | supermanifest (most supermanifest) |
 | ὑπέρκαλος | superbeautiful |
-| ὑπερφυῶς | surpassingly (an ordinary adverb of manner, not one of the divine epithets) |
+| ὑπερφυῶς | marvellously (an ordinary adverb of manner, not one of the divine epithets) |
+
+**Ordinary ὑπερ- words are rendered by sense and listed here as they occur** (they are not epithets of excess): ὑπερηφανία pride ·
+ὑπερβολή excess · ὑπέρτατος highest · ὑπεροχικῶς pre-eminently (keeps the ὑπεροχή family).
 | ὑπέρειμι (ὑπερούσῃ) | superexist ("as superexisting above all") |
 
-**The verbs are ordinary English verbs**, kept apart from one another: ὑπερλάμπω outshine · ὑπερπληρόω overfill · ὑπέρκειμαι lie above ·
-ὑπερέχω surpass · ὑπερβαίνω pass beyond · ὑπεροχή pre-eminence (καθ᾿ ὑπεροχήν "by pre-eminence").
+**The verbs are ordinary English verbs**, kept apart from one another: ὑπερλάμπω outshine ("outshine with X" where X is what it shines with, MT 1.1) · ὑπερπληρόω overfill · ὑπέρκειμαι lie above ·
+ὑπερέχω surpass · ὑπερβαίνω surmount (never "pass beyond": "beyond" is ἐπέκεινα) · ὑπεροχή pre-eminence (καθ᾿ ὑπεροχήν "by pre-eminence").
 
 **Two prepositions, two words, never exchanged:** ὑπέρ + acc. = **above** (ὑπὲρ νοῦν "above mind", ὑπὲρ πάντα "above all") ·
-ἐπέκεινα = **beyond** (ὁ πάντων ἐπέκεινα "he who is beyond all").
+ἐπέκεινα = **beyond** (ὁ πάντων ἐπέκεινα "he who is beyond all"). ὑπέρ + **genitive** is the ordinary "for, on behalf of" (ὑπὲρ ἡμῶν "for us").
 
 ## 2. Darkness, light, knowing
 
@@ -73,9 +80,15 @@ the calque **super-**, written solid, one English word per Greek word, every tim
 | θεοσοφία | divine wisdom | |
 | θεωνυμία | divine naming | θεῖον ὄνομα = divine name |
 | μετωνυμία | transfer of name | |
-| θεοτυπία | figuring of God | μόρφωσις = shaping; μορφή = form (shape); σχῆμα = figure; εἶδος = form (ch. 4: εἶδος and σχῆμα together = "figure … form") |
+| θεοτυπία | figuring of God | |
+| εἶδος; -ειδής | **form**; -formed (πολυειδής many-formed) | |
+| μορφή; μόρφωσις; μόρφωμα | **shape**; shaping; effigy | never "form" |
+| σχῆμα | figure | |
 | λόγος | **word** / **reason** / **account**, by sense | the family is kept visible: πολύλογος of many words · βραχύλεκτος brief of speech · βραχυλογία brevity of words · ἄλογος wordless (of God's speech) or without reason (in a list of faculties) · ἀλογία wordlessness. T note where the sense turns inside one passage |
 | νόησις; νοέω | intellection; think (νοεῖται "is thought"; τὰ νοούμενα "the things thought") | ἀνοησία = want of intellection |
+| φαντασία; φαντάζομαι | imagination (the faculty); imagine | Maximus's "image" is the product, a φαντασία of something; the faculty in a list of faculties is "imagination" |
+| οἱ λόγοι (of beings, of things) | **principles** | as Maximus (οἱ λόγοι τῶν ὄντων); MT 1.3 ὑποθετικοὶ λόγοι "underlying principles" |
+| ἐκφαίνω | make manifest | |
 | ἄφθεγκτος; ἄφωνος | unutterable; voiceless | |
 | ὑποθετικός | **underlying** | MT 1.3 and 3: the λόγοι and the κατάφασις that are "set under" what surpasses them. T note at first use |
 
@@ -86,25 +99,38 @@ the calque **super-**, written solid, one English word per Greek word, every tim
 | τὰ ὄντα; τὰ οὐκ ὄντα | **beings**; non-beings | ὤν (of God) = being |
 | οὐσία; οὐσιόω | essence; make essence (οὐσίωται "has been made essence") | ἀνούσιος = without essence |
 | αἰτία; αἴτιος | cause | ἡ πάντων αἰτία "the cause of all" |
-| ἕνωσις; ἑνόω; ἑνιαῖος; ἑνικός; ἑνότης | union; unite; single; single (of the divine nature, against τριαδικός threefold); oneness | |
-| θεότης | godhead | θειότης = divinity (Maximus) |
+| ἕνωσις; ἑνόω; ἑνότης | union; unite; oneness | |
+| ἑνικός | single (of the divine nature, against τριαδικός threefold) | |
+| ἑνιαῖος | unitary | ⚠ MT 5 was written before this row; corrected there. ἑνοειδής, ἑνάς, μονάς: DN's stint proposes, the coordinator rules |
+| θεότης | Godhead | capital, as Maximus; θειότης = divinity |
 | ἀγαθότης | goodness | |
 | ἀπόλυτος; ἀπολύω | absolute; loose (ἀπολυθείς "loosed", ἀπολελυμένος "loosed") | |
 | ἄσχετος | unrestrained | |
-| ἀνάγω; ἀνατείνω | lead up; stretch up | ἀναγωγή = ascent, being led up (Maximus) |
-| ἀνάβασις; ἐπανάβασις; ἄνοδος; κάθοδος | ascent; ascent back; ascent; descent | ἄνειμι ascend · κάτειμι descend |
+| ἀνάγω; ἀναγωγή; ἀναγωγικός | lead up; **leading-up**; that leads up | one family, one English. A ruled exception to Maximus's "ascent" (taken here by ἀνάβασις) and to E3's Latin loan-word "anagoge" |
+| ἀνατείνω | stretch up | |
+| ἀνάβασις; ἐπανάβασις | ascent; ascent back | |
+| ἄνοδος; κάθοδος | way up; way down | ἄνειμι ascend · κάτειμι descend |
+| ἀρχικός (ἀρχικώτατος) | primal (most primal) | the ἀρχ- family (ἀρχή, -αρχία, ἀρχιερεύς) is ruled at CH's setup |
+| παντελής; παντελῶς | all-complete; all-completely | |
+| κρύφιος; ἀποκρύπτω | secret; hide | κρυφιόμυστος "that initiates in secret" |
+| περιστέλλω; συστέλλω | wrap close; draw in | |
+| κραιπάλη; κραιπαλάω | hangover; be hung over | μέθη = drunkenness |
 | ἀκρότης; κορυφή | summit; peak | |
 | μονή; ἀνεκφοίτητος | abiding; without departing | |
-| αἰών | aeon | not "eternity": it stands beside χρόνος "time" as a thing denied |
+| αἰών | aeon | not "eternity": it stands beside χρόνος "time" as a thing denied. ⚠ αἰώνιος for Dionysius is OWED before DN 10 (Maximus has "everlasting"; DN 10.3 argues from the word family): DN's stint proposes, the coordinator rules |
 | ἀμύητος; ἄμυστος | uninitiated; profane | two words in MT 1.2, two in English |
 | ἱερόπλαστος | sacredly fashioned | |
 | θεῖος (of a person) | divine ("the divine Moses", "the divine Bartholomew") | never "holy" or "blessed" |
 
 ## 5. The orders and the -archy words (for CH and EH; from the Latin glossary, so both sides agree)
 
-θεαρχία thearchy · θεαρχικός thearchic · ἱεραρχία hierarchy · ἱεράρχης hierarch · the nine orders capitalised (Seraphim, Cherubim, Thrones,
-Dominions, Powers, Authorities, Principalities, Archangels, Angels). ⚠ CH's stint must check each order's Greek against the E3 Latin
-glossary's English before the first chunk is written (δυνάμεις / *virtutes* is the row to watch) and bring any conflict to the coordinator.
+θεαρχία thearchy · θεαρχικός thearchic · ἱεραρχία hierarchy · ἱεράρχης hierarch. **The nine orders, capitalised, exactly as on the live E3
+page** (one English name per order on both sides): Σεραφίμ Seraphim · Χερουβίμ Cherubim · Θρόνοι Thrones · Κυριότητες **Dominations** ·
+Δυνάμεις **Virtues** · Ἐξουσίαι **Powers** · Ἀρχαί Principalities · Ἀρχάγγελοι Archangels · Ἄγγελοι Angels. δύναμις outside the order's
+name is "power". ⚠ CH's setup confirms each name against `translate/eriugena-e3-ierarchia/GLOSSARY.md` before the first chunk.
+
+**Owed at CH / EH setup (the coordinator rules before the first chunk):** ἱερός / ἅγιος / ὅσιος (so far: ἱερο- sacred, ἅγιος holy);
+τελετή / μυστήριον / μύησις / μυσταγωγία; the ἀρχ- family; τύπος.
 
 ## 6. Dionysius's own lost or named works (titles, italic)
 
@@ -113,3 +139,16 @@ glossary's English before the first chunk is written (δυνάμεις / *virtut
 ## 7. Address
 
 One addressee in the singular (Timothy, or a letter's recipient): **thou / thee / thy**. A plural is "you".
+
+## 8. Pronouns for God
+
+Follow the gender of the noun the Greek prints: ἡ αἰτία, τὸ θεῖον, ἡ θεαρχία, τὸ ἀγαθόν are **"it"**; ὁ θεός, ὁ πάντων ἐπέκεινα are **"he"**.
+Where the form does not show the gender (τοῦ, τῷ) and the reference is to God, **"he / him"**. A period that changes its noun changes its
+pronoun with it; do not smooth it.
+
+## 9. Migne's printed text and his variants
+
+We translate what the plate prints. Migne's *variae lectiones* at the foot are his apparatus and are shown as such. **Where the printed
+reading construes, it is translated, and a variant is at most mentioned in a T note** (MT 2: αὐτὸ τό, not variant 92's αὐτῷ τῷ). **Where
+the printed reading does not construe and Migne's own apparatus gives one that does, the English follows the variant and a T note says
+so, with the variant's number** (MT 1: κατά → μετά, no. 82; ἀπομυεῖ → ἀπομύει, no. 86). The Greek column always shows the plate.

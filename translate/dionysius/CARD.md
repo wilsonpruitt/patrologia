@@ -36,12 +36,16 @@ run "neither … nor … nor" for a column. **That excess is the style, and it i
   English wants it); ἤ inside a member is "or". Never tidy a list into "and so on".
 - **One English word per Greek word, every time** (GLOSSARY). Where Dionysius repeats a word three times in a sentence, so do we.
   Where he changes the word, so do we (γνόφος gloom / σκότος darkness; ἀμύητος uninitiated / ἄμυστος profane).
-- **The ὑπερ- epithets are "super-" calques** (GLOSSARY § 1). ὑπέρ is "above", ἐπέκεινα is "beyond". No exceptions for euphony.
+- **The ὑπερ- epithets are "super-" calques** (GLOSSARY § 1). ὑπέρ + accusative is "above", ἐπέκεινα is "beyond" (ὑπέρ + genitive is the ordinary "for"). No exceptions for euphony; ordinary
+  ὑπερ- words that are not epithets of excess (ὑπερηφανία "pride") go by sense, per the glossary's list.
 - **Paradox stays paradox.** "Superluminous gloom", "through unseeing … to see", "by knowing nothing, knowing above mind": no softening
   "as it were", no explanatory gloss in the text. A T note may explain; the sentence may not.
 - **Plain English order** where the Greek order would not read; the Greek's order where it carries the climb (the verb or the
   paradox held to the end).
-- God as "the cause of all" is feminine in Greek (ἡ αἰτία) and **"it"** in English; "he" where the Greek has a masculine (ὁ πάντων ἐπέκεινα).
+- Pronouns for God follow the gender of the noun the Greek prints (GLOSSARY § 8): ἡ αἰτία "it", ὁ πάντων ἐπέκεινα "he".
+- **No negation the Greek does not print, and none dropped.** A question with no οὐ in it gets no "not"; οὐχ ἁπλῶς is "not idly", never
+  "not without". Never emend on sense where the printed Greek construes (GLOSSARY § 9).
+- **No English word without a Greek word**: no supplied "truly", "our", "thy", no repeated noun for clarity.
 - **Second person:** one addressee = *thou / thee / thy*.
 - No dashes as punctuation of our own; the plate's points govern.
 
