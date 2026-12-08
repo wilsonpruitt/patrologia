@@ -108,6 +108,8 @@ const Cof = la => { const [a, b] = sums[la ? 'la' : 'grc']; return b / a; };
 const C = Cof(false), CLA = Cof(true);
 const stat = { la: [0, 0], grc: [0, 0] };   // [paragraphs, sentence-level] per language
 
+const PARA_MAP_FILE = path.join(ROOT, 'data/sentence-align/PARA-MAP.json');   // optional hand pairings, see step 1 (absent file or work = no change)
+const PARA_MAP = fs.existsSync(PARA_MAP_FILE) ? JSON.parse(fs.readFileSync(PARA_MAP_FILE, 'utf8')) : {};
 const rows = [];
 let nFallback = 0, nRagged = 0, wideBeads = 0;
 // DEDUP_LABELS=1 (Maximus Computus, 2026-12-06): one label per bead per English paragraph (a 1:n / n:m bead stamped its tag before EVERY English
@@ -129,7 +131,24 @@ for (const ch of chunks) {
 
   // 1. pair paragraphs into groups [latStart, latEnd, engStart, engEnd)
   let groups;
-  if (latParas.length === engParas.length) groups = latParas.map((_, k) => [k, k + 1, k, k + 1]);
+  // PARA_MAP (Maximus ad Thalassium 0044, 2026-12-07): a hand-written pairing for ONE chunk, read from data/sentence-align/PARA-MAP.json
+  // = { "<work key>": { "<chunk NNNN>": [[latStart, latEnd, engStart, engEnd], …] } }. Why: the plate prints the Q.57 title once, and
+  // with the doubled «τὸ τὸ ἐνεργουμένη. ἐνεργουμένη.» mended the Greek question paragraph is too short for the length-based pairing
+  // below (Greek 26 ¶ vs English 30 ¶), which merged Greek ¶18–22 into one bead and put «QUESTION 57» against the wrong Greek ¶.
+  // The groups must cover every Greek and English paragraph exactly once, in order, else we stop. A work/chunk not in the file takes
+  // the pairing below, byte-identical to before.
+  const mapped = PARA_MAP[idno]?.[ch.name.slice(0, 4)];
+  if (mapped) {
+    let l = 0, e = 0;
+    for (const g of mapped) {
+      if (!Array.isArray(g) || g.length !== 4 || g[0] !== l || g[2] !== e || g[1] <= g[0] || g[3] <= g[2]) { console.error(`${ch.name}: PARA-MAP group ${JSON.stringify(g)} does not continue at Greek/Latin ¶${l}, English ¶${e}`); process.exit(1); }
+      l = g[1]; e = g[3];
+    }
+    if (l !== latParas.length || e !== engParas.length) { console.error(`${ch.name}: PARA-MAP covers ${l} source and ${e} English paragraphs; the chunk has ${latParas.length} and ${engParas.length}`); process.exit(1); }
+    groups = mapped.map(g => [...g]);
+    nRagged += groups.filter(g => g[1] - g[0] !== 1 || g[3] - g[2] !== 1).length;
+  }
+  else if (latParas.length === engParas.length) groups = latParas.map((_, k) => [k, k + 1, k, k + 1]);
   // a source chunk with ONE paragraph (PG: Calfa's Greek has no paragraphing) against an English
   // that is paragraphed: the whole chunk is one group, English paragraphs are continuation lines
   else if (latParas.length === 1) groups = [[0, 1, 0, engParas.length]];
