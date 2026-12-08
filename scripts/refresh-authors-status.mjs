@@ -24,6 +24,7 @@
 // Run: node scripts/refresh-authors-status.mjs
 
 import fs from 'node:fs';
+import { isOurs } from './lib/text-state.mjs';
 
 const astat = JSON.parse(fs.readFileSync('data/triage/authors-status.json', 'utf8'));
 const works = JSON.parse(fs.readFileSync('data/works.json', 'utf8')).works;
@@ -41,7 +42,8 @@ for (const w of works) {
     if (!authorEntry) continue;
     const r = rollup.get(a.authorIdno);
     r.worksTotal++;
-    if (tr.englishState === 'ours') r.worksShipped++;
+    // shipped if the work is ours, or (catch-all works) any single text carries a text-level 'ours'
+    if (tr.englishState === 'ours' || (w.texts || []).some(t => isOurs(w, t))) r.worksShipped++;
     if (tr.workStatus != null) {
       r.worksTriaged++;
       // Flag only when the work's own status is NOT the strong evidence the

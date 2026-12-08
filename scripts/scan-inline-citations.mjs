@@ -24,6 +24,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { stripMarkers } from './lib/sentence-markers.mjs';
+import { englishStateOf } from './lib/text-state.mjs';
 
 const ROOT = path.join(import.meta.dirname, '..');
 const BOOK = '(?:Gen|Exod|Levit|Num|Deut|Josue|Judic|Ruth|Reg|Paralip|Esdr|Tob|Judith|Esther|Job|Psal|Prov|Eccle|Cant|Sap|Eccli|Isai|Esai|Jerem|Thren|Baruch|Ezech|Dan|Ose|Joel|Amos|Abdi|Jon|Mich|Nahum|Habac|Soph|Agg|Zach|Malach|Machab|Matth|Marc|Luc|Joan|Act|Rom|Cor|Galat|Ephes|Philipp|Coloss|Thess|Tim|Tit|Philem|Hebr|Jac|Petr|Jud|Apoc|Aeneid)';
@@ -36,7 +37,7 @@ const works = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/works.json'), 'ut
 const stateOf = new Map();
 for (const w of works)
   for (const t of (w.texts || []))
-    if (t.idno) stateOf.set(String(t.idno), (w.translation || {}).englishState);
+    if (t.idno) stateOf.set(String(t.idno), englishStateOf(w, t) ?? undefined);
 
 const latin = path.join(ROOT, 'src/latin');
 const hits = new Map();

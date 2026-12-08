@@ -32,6 +32,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
+import { isOurs } from './lib/text-state.mjs';
 
 const ROOT = path.join(import.meta.dirname, '..');
 const argv = process.argv.slice(2);
@@ -161,8 +162,8 @@ run('built pages — every englished work has one', () => {
   const works = read('data/works.json');
   const missing = [];
   for (const w of works.works) {
-    if ((w.translation?.englishState ?? null) !== 'ours') continue;
     for (const t of w.texts ?? []) {
+      if (!isOurs(w, t)) continue;
       if (String(t.volume ?? '') === '') continue;
       const slug = String(t.title).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
       const p = path.join(ROOT, 'site/pl', String(t.volume), slug, 'index.html');
@@ -184,7 +185,7 @@ run('no DRAFT text — nothing approved still reads as a draft', () => {
   const pgOurs = new Map(read('data/pg-works.json').works.map(w => [w.key, w.englishState === 'ours']));
   const plOurs = new Map();
   for (const w of read('data/works.json').works)
-    for (const t of w.texts ?? []) plOurs.set(String(t.idno), (w.translation?.englishState ?? null) === 'ours');
+    for (const t of w.texts ?? []) plOurs.set(String(t.idno), isOurs(w, t));
   const bad = [], pending = [];
   const walk = dir => {
     for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
@@ -212,8 +213,8 @@ run('cruces pages — every apparatus link has a page behind it', () => {
   const works = read('data/works.json');
   const missing = [];
   for (const w of works.works) {
-    if ((w.translation?.englishState ?? null) !== 'ours') continue;
     for (const t of w.texts ?? []) {
+      if (!isOurs(w, t)) continue;
       const src = path.join(ROOT, 'src/english', String(t.idno));
       if (!fs.existsSync(src)) continue;
       const hasCruces = fs.readdirSync(src).some(f => /^cruces.*\.md$/.test(f));
@@ -245,6 +246,8 @@ run('cruces pages — every apparatus link has a page behind it', () => {
 
 // 6. THE 2026-09-02 FAILURE, made loud. first-english.mjs reads work-level
 //    `translation`; a ship flag written to the TEXT record is read by nothing.
+//    (The one sanctioned text-level exception is a FLAT `englishState` / `badgeNew` on the
+//    text entry — see scripts/lib/text-state.mjs. A nested `t.translation` is still stray.)
 run('ship flags — translation lives on the WORK record, not the text', () => {
   const works = read('data/works.json');
   const stray = [];

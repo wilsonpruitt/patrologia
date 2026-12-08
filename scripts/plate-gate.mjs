@@ -25,6 +25,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { stripMarkers } from './lib/sentence-markers.mjs';
+import { isOurs } from './lib/text-state.mjs';
 
 const ROOT = path.join(import.meta.dirname, '..');
 const arg = process.argv[2];
@@ -112,12 +113,10 @@ const label = w => {
 // scripts/lib/first-english.mjs. Do not re-derive the uncovered set anywhere else.)
 const BASELINE = path.join(ROOT, 'data/plate-backlog-baseline.json');
 const survey = () => {
-  // englishState lives on the WORK, not the text (data/works.json).
+  // englishState lives on the WORK; a text entry may override it (scripts/lib/text-state.mjs).
   const englished = [];
-  for (const w of works.works) {
-    if ((w.translation?.englishState ?? null) !== 'ours') continue;
-    for (const t of w.texts ?? []) englished.push(String(t.idno));
-  }
+  for (const w of works.works)
+    for (const t of w.texts ?? []) if (isOurs(w, t)) englished.push(String(t.idno));
   let totMark = 0, totUn = 0, worksExposed = 0;
   const rows = [];
   for (const idno of englished.sort()) {

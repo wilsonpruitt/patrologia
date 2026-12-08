@@ -31,6 +31,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { head, header, footer } from './lib/chrome.mjs';
+import { englishStateOf } from './lib/text-state.mjs';
 import { BOOK_ORDER, BOOK_NAME, GROUPS, GROUP_NAME, rankOf } from './lib/bible-books.mjs';
 
 const ROOT = path.join(import.meta.dirname, '..');
@@ -124,7 +125,7 @@ for (const w of works) {
   const rec = {
     id, title, author: w.author || '—', words: w.words || 0,
     volume: (w.volumes || [])[0], colFirst: w.colFirst, colLast: w.colLast,
-    en: tr.englishState, apparatus: APPARATUS.test(title),
+    en: englishStateOf(w, text), apparatus: APPARATUS.test(title),
   };
   total++; totalWords += rec.words;
   if (rec.en === 'ours') englished++;

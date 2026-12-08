@@ -83,7 +83,13 @@ export function loadPlStatusByIdno(root) {
   const byIdno = new Map();
   for (const wk of (data.works || data)) {
     const tr = wk.translation || {};
-    for (const t of (wk.texts || [])) byIdno.set(String(t.idno), tr);
+    for (const t of (wk.texts || [])) {
+      // Text-level badge override (catch-all works, e.g. 483 "Testimonia (Auctores varii)"):
+      // a text may carry `badgeNew: true` + `badgeNote` to force the weak claim for THAT TEXT
+      // only. It only ever withholds the claim, like priorEnglishKnown, and never touches
+      // the work's workStatus (rule 8). Carried on a per-text copy so siblings are unaffected.
+      byIdno.set(String(t.idno), t.badgeNew ? { ...tr, badgeNew: true, badgeNote: t.badgeNote } : tr);
+    }
   }
   return byIdno;
 }
@@ -94,6 +100,10 @@ export function loadPlStatusByIdno(root) {
 export function isFirstEnglishPL(idno, byIdno, warn = () => {}) {
   const tr = byIdno.get(String(idno));
   if (!tr) { warn(`no works.json status for ${idno} — using "New English translation"`); return false; }
+  if (tr.badgeNew) {
+    warn(`${idno}: text-level badgeNew — ${tr.badgeNote ?? 'no note'} — using "New English translation"`);
+    return false;
+  }
   if (NOT_VERIFIED_NONE.has(tr.workStatus)) {
     warn(`${idno}: workStatus "${tr.workStatus}" is not a verified none — using "New English translation"`);
     return false;

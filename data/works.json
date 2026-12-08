@@ -66696,8 +66696,7 @@
     "englishState": "untranslated",
     "note": "Testimonia de P. Optatiano Porphyrio et al. (vol. 19-186). Large composite work containing testimonia about Optatian Porphyrius and multiple other figures (Isidore of Seville, John Scotus Eriugena, Ivo of Chartres, etc.). While the individual subjects have some translated works, this testimonia compilation itself has no English translation.",
     "confidence": "high",
-    "triageBatch": "15",
-    "priorEnglishKnown": "Ruled by Wilson 2026-12-08 (E2 queue decision 2): badge reads New, not First. workStatus none was written from a note about a different work (the Optatian Porphyrius testimonia compilation), not about this text; no search was made for a prior English of Gale's preface. workStatus left as triage wrote it."
+    "triageBatch": "15"
    },
    "texts": [
     {
@@ -66953,7 +66952,10 @@
      "ccCode": "AucVar.Testim35",
      "tei": true,
      "bytes": 36237,
-     "sha256": "85c5104f4cb0bffa"
+     "sha256": "85c5104f4cb0bffa",
+     "englishState": "ours",
+     "badgeNew": true,
+     "badgeNote": "Wilson 2026-12-08: shipped; badge New per ERIUGENA-QUEUE decision 2 — work 483's `none` rests on a note about text 7038 (Optatian's testimonia), not this one; no search was made for a prior English of Gale's preface."
     },
     {
      "idno": "9218",

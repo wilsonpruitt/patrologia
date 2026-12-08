@@ -13,6 +13,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { stripMarkers } from './lib/sentence-markers.mjs';
+import { englishStateOf } from './lib/text-state.mjs';
 
 const ROOT = path.join(import.meta.dirname, '..');
 const p = (...a) => path.join(ROOT, ...a);
@@ -209,13 +210,14 @@ const section = (arr, title, items, hint) => {
 {
   const { works } = jread(p('data/works.json'));
   const byText = new Map();
-  for (const w of works) for (const t of w.texts || []) byText.set(String(t.idno), w);
+  for (const w of works) for (const t of w.texts || []) byText.set(String(t.idno), [w, t]);
   const stale = [];
   for (const id of shipped) {
-    const w = byText.get(String(id));
-    if (!w) continue;
-    if (w.translation?.englishState !== 'ours')
-      stale.push(`${id}: englishState=${w.translation?.englishState ?? 'null'} (we translated this)`);
+    const hit = byText.get(String(id));
+    if (!hit) continue;
+    const st = englishStateOf(hit[0], hit[1]);   // text-level override wins (scripts/lib/text-state.mjs)
+    if (st !== 'ours')
+      stale.push(`${id}: englishState=${st ?? 'null'} (we translated this)`);
   }
   section(blocking, 'works.json not marked ours — stale triage will re-queue these', stale,
     'Set translation.englishState = "ours". This is the 2026-07-10 recurrence guard.');
