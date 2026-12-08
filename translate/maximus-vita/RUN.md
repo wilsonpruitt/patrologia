@@ -88,3 +88,7 @@ Readers (Opus): A sheets 1–7, B sheets 8–13 LAUNCHED.
 - ✅ English fixer (Sonnet): ENGLISH-FIXES items 1–14 applied to vi-001…006.en.md. Notes: 1 deleted (vi-002 bracket note), 5 added (Byzantium P, τοῦσο, ἔχων, διάφορον, ἐγκαθειρμένῳ), 7 reworded (vi-002 n2, vi-003 n2/n12, vi-004 n9, vi-005 n4/n5/n10 clause, vi-006 n12); heading ὁσίου → «Venerable»; OCR rows edited: 4 (p0042.05/.09/.10, p0044.23). Final note counts 12/21/22/17/17/17; every marker paired once, numbering continuous. n12 finding: 24 July is the disciple Anastasius's death (Hypomnesticon), not Maximus's: no conflict with 13 Aug.
   ⚑ Coordinator correction: ENGLISH-FIXES item 11 misread Combefis p57 (a): the 24 July is the DISCIPLE Anastasius's death (Life §39), not Maximus's; no conflict (Acta 0010/0017:
   Maximus 13 Aug 662). Fixer caught it. ⬜ Build: move the disciple's date from vi-006 n12 (§40) to a note at §39 «as his namesake has handed down».
+- ✅ Combefis's notes (Sonnet): **Notæ ad Vitam** pdf 114–118 (cols 221–230), 19 notes, 4,442 La / 6,873 En → `notes/NOTAE-VITA.jsonl`; **Notæ ad Acta** pdf 118–122 (cols 229–238),
+  15 notes, 3,784 La / 5,731 En → `translate/maximus-acta/notes/NOTAE-ACTA.jsonl` (the R6 debt). Continuous essays, one record per paragraph (no call marks); Combefis's 1675 page
+  numbers [xcviij]… kept inline. ⬜ «AD MAXIMUM PRO ELOGIO» (p122–123, ≈1,466 words, Combefis on the eulogies) → same agent RESUMED, NV-20 on.
+- `BUILD.md` written (12 items); build (Sonnet) launches when the *Pro elogio* is in.
