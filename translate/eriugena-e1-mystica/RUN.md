@@ -29,3 +29,6 @@ Opened 2026-12-08 (Opus coordinator). Wilson: "Keep going opus go with E1". Burn
 - **About text** in `data/work-about.json` (21405), DRAFT-prefixed. `scripts/build-landing.mjs` RECENT: 21405 prepended.
 - **Builder fix:** `build-work-page.mjs` `[vl:]` title attribute leaked a literal `*` for starred keys (`13*`) into the global italic pass and cross-paired italics; the key is now written with U+2217 in the title.
 - `build-lookup.py` (collatinus-arm) run; `build-site.mjs 21405` OK; scan-raw-markers clean; polarity recorded; preflight 13/13.
+
+## SHIPPED 2026-12-08 — 21405 (work 21520) ours, deployed dpl_AtUUS8ueUt9F4E7Jwc1AtTZGXXYn (Wilson: "Approve all")
+Live https://migne.app/pl/122/expositiones-in-mysticam-theologiam-s-dionysii/. Open: 0276A–B *in figura linea* ("a linen figure") crux stays open; 5 scribal-slip cruces; shelfmark "136".
