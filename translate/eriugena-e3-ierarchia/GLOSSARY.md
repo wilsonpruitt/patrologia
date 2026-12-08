@@ -24,6 +24,13 @@ It stays **`vl`** (Latin only, nothing in the English) when it is:
 - a **heading or rubric** in *De …* form (*De motu patris*, *De prophetica visione … et quare sic fit revelatio*, *De superbia laudabili*);
 - a corrector's tag that only repeats the verse in the text (*Ego sum vermis et non homo*).
 
+**Rounds 2–3 clarifications (2026-12-08), applied to D–G:**
+- A correction reported as marks (*B\* voci* quae *puncta subj., et supra scr.* per; *punct. insignivit et ad marg. adscr.*) is a bare correction: **`vl`**. It becomes **`vl-prose`** only when Floss adds a clause that interprets it (*ut legas …*, *ita ut legendum sit*, *falso huc inserenda esse indicavit*, *uno hoc loco excepto*).
+- A collation against the Greek or the version (*in Graeco* Θεός *deest*; *in textu graeco legis* …; *extat in versione*) is a formula: **`vl`**. *versio habet … quae cum textu graeco ad verbum conveniunt* argues, so it is `vl-prose`.
+- A *De* heading that goes on to assert (*De justificatione impii, quod exigitur gratia …*) is `vl-prose`, with the *Quod …* sentences; one that only names a topic stays `vl`.
+- An *i. e.* gloss offering alternative glosses (*i. e. singillatim vel ut expressius dicatur unam uni …*) is still a word gloss: `vl`. One that gives a reason (*… quia ierarchia visibilibus figuris utitur …*) is `vl-prose`.
+- Floss's *forte* / *Forte leg.* / *Exspectes* / *supervacaneum esse videtur* are proposals: `vl-prose`, even when short (*Sic AB, forte* ut).
+
 ⚠ An anchor must be unique **in the whole work**, not only in the stint's range. The injector searches every chunk, so a short
 phrase that recurs later in the work is skipped as ambiguous (n101 ¹³ *Qua autem ratione* recurs at 0238A). Take enough left context to
 make the anchor unique.
@@ -47,7 +54,7 @@ make the anchor unique.
 | ⚑ intellectus (2) | **understanding** | names the **sense of a text, letter, symbol or sacrament** (*litterae intellectus*, *spiritualis / mysticus intellectus*, *aperitur intellectus*, *nullum augent intellectum*, *paupertas intellectus*). Also what the Thrones *receive* (0014 *divinorum intellectuum receptiones*) | E4 |
 | mens · animus | mind · mind | both "mind" (E6 has the same question open for Wilson). *animi caelestes / divini* "heavenly / divine minds" | E6 §4; B; C |
 | anima | soul | | E6 §1 |
-| ⚑ virtus (1) | **power(s)** | a heavenly being or beings (*caelestes virtutes* "heavenly powers"); the Lord's mighty works (*virtutes, quas Dominus peregit*, 0142C, 0167B); an efficacy or capacity (*gnostica virtus* "gnostic power", *virtus discretionis*) | E4 |
+| ⚑ virtus (1) | **power(s)** | a heavenly being or beings (*caelestes virtutes* "heavenly powers"); the Lord's mighty works (*virtutes, quas Dominus peregit*, 0142C, 0167B); an efficacy or capacity (*gnostica virtus* "gnostic power", *virtus discretionis*). ⚑ **Also the Virtues passage, 0196B–0197A** (ruled rounds 2–3): the order's name is expounded from Dionysius's δύναμις, so *virtus* there is "power" (*superessentialem et potentificam virtutem* "the superessential and power-making power", *virtuti similem* "like to power", *virtutis datricem* "giver of power"), the order alone is "Virtues", and Eriugena's coinage *virtutiformis* stays "virtutiform". Ch. XI (0228–0230) does the same: the shared name of all the orders is "powers" | E4; F ch. XI; D changed |
 | ⚑ virtus (2) | **virtue(s)** | moral virtue, opposite *vitia*; the native potency of a natural thing (the mustard seed's *virtus*, 0150C) | E4; A 0139A; B |
 | ⚑ virtus (3) | **Virtues** | **only** as the NAME of the fifth order, in a list of the orders or of the middle hierarchy | 9183 Col 1:16; the orders' row below |
 | potestas | authority; **Powers** as the name of the sixth order | 9183 has *potestas* (Eph 1:21) "authority" and *Potestates* (Col 1:16) "Powers" | E6 §8 |
@@ -119,3 +126,52 @@ make the anchor unique.
 | *J. Scotus* (in Floss's notes) | John Scotus | the banner is JOHN SCOTTUS. B\*'s *J° Scoti* stays "J°" | E1 F8 |
 | Floss *om. ABC* · *addidi ex conj.* · *supplevi ex vers.* · *supple* · *fortasse legendum* · *ad fidem* | is omitted by ABC · I have added it by conjecture · I have supplied it from the version · supply · perhaps one should read · on the authority of | inside a `[nt:]` | B; C |
 | B\* / B\*\* / B / *recens manus in B* + *marg. adscr.* | "The second hand of codex B writes in the margin: *…*" / "The third hand …" / "Codex B writes …" / "A recent hand in codex B writes …" | the lead formula of a `[nt:]` whose WHOLE content is a marginal sentence. Inside a longer Floss note the sigla stay as printed ("B\* writes in the margin *…*") | B; C |
+
+## Rounds 2–3 additions (stints D–G, harmonised 2026-12-08)
+
+Every ⚑ term from the D–G TERMS tables, with the ruling. D–G's English was conformed to it (list in `RUN.md` § Harmonisation (rounds 2–3)).
+**General rule for the coinages:** a Latin word that is a Greek compound in Latin letters (*-archia*, *-doch-*) or a Latin calque on one (*-ficus*, *-formis*, *super-*, *-ivus*) is carried as an English calque of the same shape, the way *deiformis* is "deiform" and *humanatio* "humanation". Greek printed in Greek stays Greek. A word Eriugena glosses keeps its gloss rendered as his.
+
+| Latin | English | test / note | source |
+|---|---|---|---|
+| thearchia · kyriarchia · exusiarchia · theletarchia · taxiarchia | thearchy · kyriarchy · exusiarchy · theletarchy · taxiarchy | Latin letters → "-archy" calque; θεαρχία in Greek stays Greek (row above). *taxiarches* "taxiarches", *taxis* "taxis" kept | D; E; F |
+| teletarchis · teletarchia · teletarchicus · ⚑ teletharchicus · theletarchicus | teletarchis · teletarchia · teletarchic · **teletharchic** · **theletarchic** | Floss prints three spellings; each keeps its own English (they are not corrected toward one another: E11). *theletarcis* (B\*, 0004) belongs with *theletarchicus* | A; E; F |
+| ⚑ theodochus | **theodoch** | Latin-letter Greek (θεοδόχος) kept as a coinage. *susceptorius (Dei)* "God-receptive" is a different word | D; F |
+| ⚑ monas · enas | *monas* · *enas* (italic, as words discussed); **monad · henad** (predicated) | the test is whether the word is mentioned or used | D |
+| ⚑ supercollocare · superfirmatus · superponere · superordinatus · superpositus, -e | **superplace** · superfirmed · superpose · superordinated · superposed, superposedly | *collocatio* "placing" | D; F; G |
+| ⚑ superprincipalis · principativus · princificus · eductivus | superprincipal · principative · princific · eductive | | E; F |
+| ⚑ substantificus · potentificus · deificus · unificus / unificare | substance-making · **power-making** · deific · **unifying** / unify | *unificus* follows the round-1 row ("unifying", never "unific"; D changed). *potentificus* keeps "power-making" because Dionysius's δυναμοποιὸς δύναμις really is "power-making power" | A; D; G; round-1 row |
+| ⚑ virtutiformis · ⚑ humaniformis · igniformis | virtutiform · **humaniform** · **igniform** | *-formis* → "-form", like *deiformis*; G changed from "human-formed", "fire-formed" | D; G changed |
+| ⚑ Principes (the order, ch. IX title and lemmata) | **Princes** | kept apart from *Principatus* "Principalities" (order) / "principate" (otherwise), because the text has both side by side (B\*'s *de principibus et principatibus*) | E |
+| ⚑ Seraphim · Cherubim (singular use) | **a Seraphim**, **one Cherubim** | never "Seraph", "Cherub": the Latin uses the plural form for one | F; G |
+| orders named in a lower-case list (*ierarchia virtutum, potestatum, et dominationum*; *thronus thronum, virtus virtutem …*) | capitals: Virtues, Powers, Dominations; a Throne, a Virtue … | the order row's "capitals when the order is named" holds even where Migne prints lower case | F 0024 changed |
+| ⚑ intuitus · contuitus · respectus · aspectus | **look** · gaze · **regard** · aspect | four words kept apart. E had "regard" for *intuitus* (0022); G has "regard" for *respectus* (0032), so *intuitus* became "look" | E changed; G |
+| ⚑ speculamen · speculatio | **spectacle** · speculation | kept apart (D 0018). E 0019 and G 0033 changed (the latter had "contemplations" in a lemma) | D |
+| ⚑ conditus (*universitas condita*, *natura condita*) · conditor | **founded** · **founder** | keeps "establish" for *substitutio*, "create" for *creare*. D 0017 changed ("established" → "founded") | E; F; G |
+| dissimilitudo · dissimilis | **dissimilitude** · dissimilar | as round 1 (0007, 0012, 0013) throughout; the ban on "similitude" is for *similitudo* only. G 0033 "unlikenesses" changed | round 1; D |
+| ⚑ apparitio · superapparitio | appearance · **super-appearance** | F 0028 "super-appearing" changed | D 0015; F |
+| claritas | clarity | (row above) applied in D–G: F 0024, 0028 "brightness" changed | round-1 row |
+| ⚑ manifestativus · manifestivus · manifestator | manifestative · manifestive · manifester | both adjectives printed; kept apart | E; F |
+| ⚑ communicativus, -e · distributivus · ⚑ exercitativus · custoditivus · sessivus | communicative, -ly · distributive · exercising · guarding / guardian (of) · sessive | | E; F; G |
+| ⚑ praeoperatrix · praeoperari · anteperfectus · superconsummativus · superincognitissimus | pre-operating · pre-operate · anteperfect · superconsummative · most super-unknown | | C; F |
+| ⚑ superexpansus · superextentus · fontalis | superexpanded · superextended · fontal | | E |
+| ⚑ incasualis · intransmutabilis · specialitas | unfalling · untransmutable · speciality | | D |
+| ⚑ formositas · decor · deiformosissimus | shapeliness · comeliness · most deiform-beautiful | | D |
+| ⚑ negotiatio · fusio · praeventa · pontificata | business · outpouring · anticipated · pontificated | *pontificata*: Eriugena's "more unusual" rendering of *sanctificata*, carried as his | D; F |
+| ⚑ cognominatio · nominatio · univocatio · aequivocus | cognomination · nomination · univocation · equivocal | | D–G agree |
+| ⚑ corrationabiliter · conversibiliter · subjecte / subdite | co-reasonably · convertibly · subjectly | | E; G |
+| ⚑ sublimare · restitutorius · viritim | sublimate · restoring · man by man | | F |
+| ⚑ diagnosticus · analytice / analytica · resolutio · reseratio | diagnostic · analytically / analytic · resolution · unlocking | ἀναλυτικὴ Greek kept | G |
+| ⚑ sociabilis processio · conformare / conformatio · tectonicus | sociable procession · conform / conformation · tectonic | Eriugena's gloss *fabricativus* "building" | G |
+| ⚑ organa · vasa · amictus · zona · virga · secures · tela · dolatilia arma | instruments · vessels · garments · girdle · rod · axes · spears · hewing weapons | | E; G |
+| ⚑ podere · perizomata · femoralia · succinctoria | podere · perizomata · breeches · girdles | | E |
+| ⚑ metalepsis · amphibolia | metalepsis · amphibology | | E; G |
+| ⚑ humanitas (*divina et paterna*, for φιλανθρωπία) | humanity | literal, as Eriugena glosses it with *clementia* | E |
+| ⚑ filietas | filiation | Floss's spelling of *filiatio*, no marker | E |
+| ⚑ εὐπάθεια · κακοπάθεια · εὐεργεσία · εὐλάβεια | Greek kept; Eriugena's Latin glosses rendered as his | | D; E |
+| *Ordo verborum* · *Ordo dictionum* · *Ordo (simul) et sensus* · *ordo et intellectus verborum* | The order of the words: · The order of the words: · The order and the sense (together): · The order and understanding of the words: | *dictio* is the grammarians' "word" | E; F; G |
+| *subaudi* · *subaudis* / *ut subaudias* · *subauditur* / *subaudiatur* · *a superioribus subauditur* | understand: · thou understandest: / so that thou understandest: · it is to be understood: · from the preceding it is to be understood: | D 0018 *subaudis* "understand:" changed | D–G |
+| *Tanquam (si) diceret* | As though he said: | with *Veluti diceret* | F |
+| ⚑ *Explicit* | *Here it ends* | the closing banner | G |
+| Floss *Exspectes* | One would expect | inside a `[nt:]` (vl-prose) | F |
+

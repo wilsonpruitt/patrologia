@@ -15,6 +15,8 @@ on each leaf, and the map `leaf = (odd column + 73)/2` holds throughout. **Secon
 
 ## 0179D *vanique* → *vanisque*: PROPOSED
 
+- **COORDINATOR (E3 harmoniser, rounds 2–3, 2026-12-08):** APPLY, as filed.
+
 - **Find:** `rerum vanique imaginationibus`
 - **Replace:** `rerum vanisque imaginationibus`
 - **Why:** plate n126, left column, band D, prints *vanisque* on both copies. Our twin's *vanique* is a lost
@@ -24,6 +26,8 @@ on each leaf, and the map `leaf = (odd column + 73)/2` holds throughout. **Secon
 
 ## 0181C *constitutaesint* → *constitutae sint*: PROPOSED
 
+- **COORDINATOR (E3 harmoniser, rounds 2–3, 2026-12-08):** APPLY, as filed.
+
 - **Find:** `constitutaesint`
 - **Replace:** `constitutae sint`
 - **Why:** plate n127, left column, band C, prints *constitutae* at a line end and *sint* at the start of the next line.
@@ -31,12 +35,16 @@ on each leaf, and the map `leaf = (odd column + 73)/2` holds throughout. **Secon
 
 ## 0186A *nuic loco* → *huic loco*: PROPOSED
 
+- **COORDINATOR (E3 harmoniser, rounds 2–3, 2026-12-08):** APPLY, as filed.
+
 - **Find:** `quae nuic loco`
 - **Replace:** `quae huic loco`
 - **Why:** plate n129, right column, band A, prints *huic* on both copies. *nuic* is a non-word in our twin,
   so no `[sic:]` was fired. The English renders "this place".
 
 ## 0196B *reliquentem* → *relinquentem*: PROPOSED
+
+- **COORDINATOR (E3 harmoniser, rounds 2–3, 2026-12-08):** APPLY, as filed.
 
 - **Find:** `reliquentem`
 - **Replace:** `relinquentem`

@@ -20,6 +20,8 @@ At every site our twin differs from what Migne printed. None asserts a defect in
 
 ## 0219C/D *o Timothee, summam* → *o Timothee, tuam summam*: PROPOSED
 
+- **COORDINATOR (E3 harmoniser, rounds 2–3, 2026-12-08):** APPLY, as filed.
+
 - **Find:** `Et admonebimus, inquit, o Timothee,`
 - **Replace:** `Et admonebimus, inquit, o Timothee, tuam`
 - **Why:** plate n146, gloss of § 4, prints *o Timothee ²⁰, tuam summam sacerdotalem intelligentiam*. The archive and Princeton copies agree. Our twin has dropped *tuam*. The next TEI line begins `summam sacerdotalem intelligentiam,`.
@@ -27,6 +29,8 @@ At every site our twin differs from what Migne printed. None asserts a defect in
 - n146 VL 20's anchor ends at *Timothee* and is unaffected.
 
 ## 0223A rubric *trium. caelestium* → *trium caelestium*: PROPOSED
+
+- **COORDINATOR (E3 harmoniser, rounds 2–3, 2026-12-08):** APPLY, as filed (re-copy 0024 frontmatter after the re-chunk).
 
 - **Find:** `In hoc capitulo trium. caelestium`
 - **Replace:** `In hoc capitulo trium caelestium`
@@ -36,6 +40,8 @@ At every site our twin differs from what Migne printed. None asserts a defect in
 
 ## 0224B *laxiarchiae* → *taxiarchiae*: PROPOSED
 
+- **COORDINATOR (E3 harmoniser, rounds 2–3, 2026-12-08):** APPLY, as filed.
+
 - **Find:** `ipsam bene ornantis laxiarchiae legem`
 - **Replace:** `ipsam bene ornantis taxiarchiae legem`
 - **Why:** plate n148, right column, lemma of § 1, prints *taxiarchiae* on both copies. The gloss at 0224C prints *taxiarchiae* in the same phrase.
@@ -44,12 +50,16 @@ At every site our twin differs from what Migne printed. None asserts a defect in
 
 ## 0227A *Possem, nquit* → *Possem, inquit*: PROPOSED
 
+- **COORDINATOR (E3 harmoniser, rounds 2–3, 2026-12-08):** APPLY, as filed.
+
 - **Find:** `Possem, nquit, addere`
 - **Replace:** `Possem, inquit, addere`
 - **Why:** plate n150, left column, band A, prints *Possem, inquit*, and the Princeton copy agrees. Our twin has dropped a letter.
 - The English is "I could, he says".
 
 ## 0227D *impendent* → *impendunt*: PROPOSED, coordinator's call
+
+- **COORDINATOR (E3 harmoniser, rounds 2–3, 2026-12-08):** DECLINE. Only one copy is legible at letter level (Princeton cannot settle the vowel at 575 px), and both forms construe. No patch; the twin's *impendent* stands and the site is a crux (cruces-0023). The English is the same either way.
 
 - **Find:** `operationes suas impendent.`
 - **Replace:** `operationes suas impendunt.`
@@ -59,12 +69,16 @@ At every site our twin differs from what Migne printed. None asserts a defect in
 
 ## 0235A *peccanti populi* → *peccantis populi*: PROPOSED
 
+- **COORDINATOR (E3 harmoniser, rounds 2–3, 2026-12-08):** APPLY, as filed.
+
 - **Find:** `in medio peccanti populi habitasse`
 - **Replace:** `in medio peccantis populi habitasse`
 - **Why:** plate n154, left column, band A, prints *in medio peccantis populi*. The tesseract OCR of the plate reads *peccantis* independently. *peccanti* does not agree with *populi*.
 - The English renders the plate: "in the midst of a sinning people".
 
 ## 0239B *essentia* → *essentiae*: PROPOSED
+
+- **COORDINATOR (E3 harmoniser, rounds 2–3, 2026-12-08):** APPLY, as filed (two-line find).
 
 - **Find** (⚑ two lines: the word sits alone on its TEI line before the column break): `` essentia,`` + newline + `<pb n="0239B"/>`
   - The line ` essentia,` occurs once in the file as a whole line (`grep -cx`). It is preceded by `…quae post sunt ` on line 5922.
@@ -74,6 +88,8 @@ At every site our twin differs from what Migne printed. None asserts a defect in
 - n156 VL 3's and VL 4's anchors were moved off the word.
 
 ## 0241A *Propter, quod* → *Propter quod*: PROPOSED, coordinator's call (punctuation only)
+
+- **COORDINATOR (E3 harmoniser, rounds 2–3, 2026-12-08):** DECLINE. The stint records the missing comma on the archive copy only (its Princeton fetch at PA241 was for the foot, `9180-PLATE-READS-0023.json`); a punctuation patch needs the plate recorded as lacking the comma on BOTH copies. The English is unaffected.
 
 - **Find:** `substitutae sint. <hi>Propter, quod et`
 - **Replace:** `substitutae sint. <hi>Propter quod et`

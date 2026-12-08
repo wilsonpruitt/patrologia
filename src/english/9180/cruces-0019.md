@@ -21,12 +21,13 @@ The records are in four places:
 - TEI divergences: `data/briefs/9180-PENDING-TEI-PATCHES-0019.md`, five sites.
 - A dry run in a scratch copy of the tree injected 315/315, and `verify-english` then passed 0019–0022, note-marker parity included. The real tree was NOT injected.
 
-⚠ **The second witness (Google Books Princeton `YkVOAAAAYAAJ`) was REFUSED.** The fetch at PA201 was refused by this session's permission classifier and was not retried. Every read below rests on the archive copy alone.
+**Second witness: Google Books Princeton `YkVOAAAAYAAJ`, PA197–PA219, read 2026-12-08** by the coordinator's second reader (`data/briefs/9180-GOOGLE-READS-0019.md`; this stint's own fetch at PA201 had been refused by its session's permission classifier). Princeton is the same setting: all five TEI patches and all four `[var:]` are CONFIRMED there.
 
-No `[sic:]` is fired anywhere. Several Floss notes are clipped at the archive copy's right margin; they are recorded with `[…]` and were not guessed:
-- n137 ³¹, ³⁴
-- n141 ⁴, ⁸, ¹⁸
-- n146 ⁴, ⁶, ⁸, ¹¹
+No `[sic:]` is fired anywhere. Several Floss notes were clipped at the archive copy's right margin. Princeton settled them (the TSV rows now cite it; harmoniser, 2026-12-08):
+- n146 ⁴, ⁶, ⁸, ¹¹: printed whole on Princeton and recovered (*supra*, *Pro*, *C, ab*, *Sic*); and n146 ¹³, not flagged, had lost a word there (A *sed haec*), now recovered.
+- n137 ³⁴ (*primo.*) and n142 ²⁷: complete as transcribed.
+- n137 ³¹: siglum consistent with B\* on both copies (now `B*`).
+- n141 ⁴, ⁸, ¹⁸: faint at the line end on both copies, ending where the faint word ends; ⁴ and ⁸ narrowed to `ips[a?]s`, `propri[a?]s`, ¹⁸ unsettled.
 
 **Seams.**
 - n135 (197/198) is shared with stint D. Only 198B–D was read and taken (VL keys 25–34); keys 1–24 are D's.
@@ -72,14 +73,14 @@ No `[sic:]` is fired anywhere. Several Floss notes are clipped at the archive co
 - **0200B *principalium videlicet Virtutum*.** Migne capitalises *Virtutum* here for the first ranks around God, not for the fifth order. By the GLOSSARY, "Virtues" is reserved for the order's name, so it is rendered "the principal powers". ⚑ Flagged in case the coordinator wants the capital kept.
 - **0201A εὐπάθεια.** *quod Cicero voluit transferre constantiam* is Eriugena's own report: Cicero's *constantia*, Tusc. IV, for the Stoic εὐπάθειαι. It is translated as it stands, and the Greek is carried as printed: εὐπάθειαν, εὐεργεσίαν, Εὐπάθειαι, εὐπαθείας, κακοπάθειαι. All are clean on the plate.
 - **0201C Zech 2:4.** Eriugena himself sets the Seventy's *fructuose* against Jerome's *sine muro* and says the sense is one. No `[var:]` is fired, because the text already does that work.
-- **0202B lemma *secures*.** Plate n137 shows *secure.* with a speck where the *s* stands; the twin has *secures*, "axes". The twin construes and a speck on one copy is not a reading, so under E11 the English follows the twin. No patch is filed. ⚑ A human with the Princeton copy could close it.
-- **0203A lemma *dare regnum in frontes*.** Plate and twin both print *regnum*, but the gloss explains a *signum* (*et dare signum, crucis Christi videlicet*), and so does Ezekiel. Following Pattern 7, the English renders the lemma literally ("to give a kingdom upon the foreheads") and the gloss as printed ("to give the sign"). ⚑ **Needs a human:** it may be Floss's or his MS's slip, or Eriugena's version.
+- **0202B lemma *secures*.** Plate n137 shows *secure.* with a speck where the *s* stands; the twin has *secures*, "axes". The twin construes and a speck on one copy is not a reading, so under E11 the English follows the twin. No patch is filed. Princeton (PA201) shows the same *secure·* with a faint broken mark: two copies agree, which points to a weak sort in the setting, but it is a single letter, so the crux is not closed.
+- **0203A lemma *dare regnum in frontes*.** Plate and twin both print *regnum* (CONFIRMED on Princeton PA203: six letters, clear *g*), but the gloss explains a *signum* (*et dare signum, crucis Christi videlicet*), and so does Ezekiel. Following Pattern 7, the English renders the lemma literally ("to give a kingdom upon the foreheads") and the gloss as printed ("to give the sign"). ⚑ **Needs a human:** it may be Floss's or his MS's slip, or Eriugena's version.
 - **0203B *Velut simpliciter potest intelligi … sed per se ipsum Cherubim dixit*.** The syntax is loose. It is rendered word for word ("As though it can simply be understood: …; but the Cherubim through himself said …"), with no repair.
 - **0204A *filietatem*.** This is Floss's spelling of *filiationem*, a real medieval form, so no marker is used. It is rendered "filiation".
 - **0204B *Obnoxii erant, sed signorum noxii sunt facti*.** Plate n138 prints exactly this. The argument wants something like *signo innoxii* ("made innocent by the sign"), but no witness prints that, so the English carries the words as they stand: "they were made guilty of the signs". There is no marker (it is not a single letter, and it is not ours). ⚑ **Needs a human.**
 - **0204B Phil 2:7–8 `[var:]`.** Eriugena prints *in similitudinem hominum factus, obediens Patri usque ad mortem*. The Clementine reads *… factus, et habitu inventus ut homo. Humiliavit semetipsum factus obediens usque ad mortem*, without *Patri*. Fired.
 - **0204D–0205A *quod nulla natura in ullo punietur* and Floss's NOTA (a).** The NOTA is translated whole (E10/E21), including Prudentius's two quotations as Floss gives them, with his ellipses. *in libro de praedest. cap. XVI* is rendered "in the book *On Predestination*, chapter XVI".
-- **0206B lemma *deformi ornatu*.** Plate and twin both print *deformi*, and the gloss at 0208A has *deiformi ornatu*. *deformis* is a real word ("misshapen"), so neither E12 nor `[sic:]` applies. The English carries it as "the deform adornment", which keeps the form and leaves the sense open. The gloss's *deiformi* is "deiform". ⚑ **Needs a human.**
+- **0206B lemma *deformi ornatu*.** Plate and twin both print *deformi*; both copies set it *de-|formi* across a line end, exactly where *dei-* would have its *i* (Princeton PA205: a hypothesis about the setting, not a reading). The gloss at 0208A has *deiformi ornatu*. *deformis* is a real word ("misshapen"), so neither E12 nor `[sic:]` applies. The English carries it as "the deform adornment", which keeps the form and leaves the sense open. The gloss's *deiformi* is "deiform". ⚑ **Needs a human.**
 - **0207A ἐζῆλθεν ὁ λόγος.** This is Eriugena's Greek as printed; the plate and the twin agree (for ἐξῆλθεν). It is carried as printed, with no marker.
 - **0207A–B Ez 10:1–2 `[var:]`.**
   - Eriugena prints *quasi species similitudinis, soli apparuit super ea*, where the Vulgate has *similitudinis solii*, "of a throne". By Migne's comma, *soli* attaches to *apparuit*, so it is rendered "it appeared alone".
@@ -104,7 +105,7 @@ No `[sic:]` is fired anywhere. Several Floss notes are clipped at the archive co
 - **0213C *santificatur*.** The plate prints *sanctificatur*, and a TEI patch is filed. The English is unaffected.
 - **0214A *Prima quidem ierarchia aestimanda est principari tertiae manifestius*.** The italic run here is Eriugena weaving lemma words into the gloss. Floss's VL n143 ¹³ conjectures *tertia* against ABC *tertiae*. The sentence is hard: the first hierarchy is said to rule over the third "more manifestly than the first rules over the middle". It is rendered literally. ⚑ A human may want to look at it.
 - **0214C δι' ἀλλήλων.** Carried as printed. Eriugena's version has *per consequentia*.
-- **0215A *Ut enim in cum omnia convertuntur*.** The twin has *cum*. On plate n144 the first letter is broken, so it could be *eum* or *cum*. Only *eum* construes, and the next clause (*ab eo omnia procreantur*) is its pair. By E12 the English gives the sense, "into him", with no marker and no patch.
+- **0215A *Ut enim in cum omnia convertuntur*.** The twin has *cum*. On plate n144 the first letter is broken, and Princeton (PA215) shows the same broken sort, so it could be *eum* or *cum* on both copies. Only *eum* construes, and the next clause (*ab eo omnia procreantur*) is its pair. By E12 the English gives the sense, "into him", with no marker and no patch.
 - **0215B Dt 32:8 `[var:]`.** Dionysius's lemma reads *Statuit enim excelsus terminos gentium secundum numerum Angelorum Dei*, the Greek Bible's text. The Clementine reads *constituit terminos populorum juxta numerum filiorum Israel*. Fired once, at the lemma; the gloss's repetition at 0215C is not marked again.
 
 ## 0022 (cols 0215C–0219B)
@@ -117,7 +118,7 @@ No `[sic:]` is fired anywhere. Several Floss notes are clipped at the archive co
 - **0217B ὄψις.** Carried as printed, as Eriugena's own note. B reads *oys* (VL n145 ⁶, `vl`).
 - **0217D *diffunditur*.** Floss added this by conjecture (VL n145 ¹³, `vl-prose`). The English renders Floss's printed text and gives his note in an `[nt:]`.
 - **0218A lemma *altenigenae*.** The plate prints *alienigenae*, as does the gloss on the same page. A TEI patch is filed, and the English is "foreign".
-- **0218C lemma *ad veram et solam divinitatem*.** The archive copy seems to print the italic as *verum*, but that is one letter on one copy. *veram* agrees with *divinitatem*, and the gloss (0219A) prints *veram*. Under E11 the English follows the twin. No patch is filed.
+- **0218C lemma *ad veram et solam divinitatem*.** Both copies appear to print the italic as *verum* (archive n145; Princeton PA217). It is still one letter, so no patch (E11). *veram* agrees with *divinitatem*, and the gloss (0219A) prints *veram*. Under E11 the English follows the twin. No patch is filed.
 - **0218C *eis … convertit* and *eduxit*.** The objects are not expressed in the Latin, so "[men]" is supplied in brackets once.
 - **0219A *contemplation*.** The plate prints *contemplatione*, and a TEI patch is filed. The English is "contemplation". The note at Floss VL n146 ¹ concerns *actu et*.
 

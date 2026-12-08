@@ -18,6 +18,8 @@ None of these patches asserts a defect in Migne's type. No `[sic:]` was fired an
 
 ## 0243A *uiuminativam* → *illuminativam*: PROPOSED
 
+- **COORDINATOR (E3 harmoniser, rounds 2–3, 2026-12-08):** APPLY, as filed.
+
 - **Find:** `ante uiuminativam ipsius`
 - **Replace:** `ante illuminativam ipsius`
 - **Why:** plate n158, left column, band A, lemma, prints *illuminativam* on the archive copy, and Google PA243 agrees. Our twin has a non-word.
@@ -25,12 +27,16 @@ None of these patches asserts a defect in Migne's type. No `[sic:]` was fired an
 
 ## 0243A *nou* → *non*: FLAGGED, NOT A CLEAN PROPOSAL
 
+- **COORDINATOR (E3 harmoniser, rounds 2–3, 2026-12-08):** DECLINE as a patch. The copies differ (archive *nou*, Princeton *non*): a damaged sort or press variant, with no one to accuse (CLAUDE.md, the PL 114 converse). The twin keeps *nou*; the English keeps "not", with the crux logged in cruces-0029. Floss VL 4 on n158 keeps its current anchor.
+
 - **Find:** `prae manibus nou habemus`
 - **Replace:** `prae manibus non habemus`
 - **Why:** the **archive copy prints *nou*, as the twin does.** Google Princeton PA243 prints *non*. The two copies disagree on a single letter, so under E12 no `[sic:]` was fired. The English renders the sense ("we do not have the Seventy at hand") and the crux is logged.
 - ⚑ The coordinator decides whether a one-letter n/u split between the copies licenses the patch. If it is applied, **re-check Floss VL 4 on n158**: its anchor is `nou habemus, quos (4) sequitur` and contains the patched word.
 
 ## 0244B *cogno minatione* → *cognominatione*: PROPOSED
+
+- **COORDINATOR (E3 harmoniser, rounds 2–3, 2026-12-08):** APPLY, as filed.
 
 - **Find:** `sacra quidem ipsorum cogno\nminatione`
 - **Replace:** `sacra quidem ipsorum cognominatione`
@@ -40,6 +46,8 @@ None of these patches asserts a defect in Migne's type. No `[sic:]` was fired an
 
 ## 0246D *est id est* → *est, id est*: PROPOSED (punctuation)
 
+- **COORDINATOR (E3 harmoniser, rounds 2–3, 2026-12-08):** APPLY, as filed.
+
 - **Find:** `facit, et quomodo est id est,`
 - **Replace:** `facit, et quomodo est, id est,`
 - **Why:** plate n159, right column, band D, prints a comma after *est*.
@@ -48,6 +56,8 @@ None of these patches asserts a defect in Migne's type. No `[sic:]` was fired an
 
 ## 0248A *sacerdos* → *sacerdotes*: PROPOSED
 
+- **COORDINATOR (E3 harmoniser, rounds 2–3, 2026-12-08):** APPLY, as filed.
+
 - **Find:** `aut sacerdos purgans`
 - **Replace:** `aut sacerdotes purgans`
 - **Why:** plate n160, right column, band A, lemma, prints *per suos ministros aut sacerdotes purgans*. The archive copy and Google PA247 agree.
@@ -55,6 +65,8 @@ None of these patches asserts a defect in Migne's type. No `[sic:]` was fired an
 - No Floss anchor contains the patched word.
 
 ## 0264B *actuo sum* → *actuosum*: PROPOSED
+
+- **COORDINATOR (E3 harmoniser, rounds 2–3, 2026-12-08):** APPLY, as filed.
 
 - **Find:** `efficax et actuo\nsum.`
 - **Replace:** `efficax et actuosum.`

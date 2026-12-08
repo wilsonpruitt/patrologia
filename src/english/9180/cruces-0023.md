@@ -79,7 +79,7 @@ No `[sic:]` or `[var:]` is fired anywhere in the range.
 - **0226A *vel certe non solum singulae ierarchiae, et ipsa generalis … dividuntur*.** The syntax is loose: there is no *sed* before *et ipsa*. It is rendered literally ("not only the single hierarchies, the general one itself too is divided").
 - **0226C *in ordinibus episcopus episcopum …*.** Rendered "in the orders, a bishop a bishop", that is, the ecclesiastical orders.
 - **0227A *Possem, nquit*.** The plate prints *inquit*. A TEI patch is filed. The English is "I could, he says".
-- **0227D *impendent*.** The archive copy prints *impendunt*. A PROPOSED patch is filed, the coordinator's call (both forms construe). The English ("spend their operations") is the same either way.
+- **0227D *impendent*.** The archive copy prints *impendunt*. A PROPOSED patch is filed, the coordinator's call (both forms construe). The English ("spend their operations") is the same either way. **Coordinator, 2026-12-08: patch DECLINED** (one legible copy at letter level); the twin's *impendent* stands and this is a crux.
 - **0227D *theologicae, physicae, morales*.** Rendered "theological, physical, moral".
 
 ## 0025 (cols 0228B–0231A)
@@ -128,7 +128,7 @@ No `[sic:]` or `[var:]` is fired anywhere in the range.
 - **0240B *Infinitiva loco nominum posuit*.** "He put the infinitives in place of nouns" (*esse*, *videre*).
 - **0240C Ἐποχετεύεσθαι, ἡγοῦνται.** Carried in Greek as printed.
 - **0241A *Ergo mirantur simul essentiae omnium reliquarum caelestium essentiarum dispositiones*.** The doubled *essentiae … essentiarum* is printed so. Rendered "the essences, the dispositions of all the remaining heavenly essences", with no repair.
-- **0241A *Propter, quod*.** The plate has no comma. A PROPOSED patch is filed, the coordinator's call. The English is unaffected.
+- **0241A *Propter, quod*.** The plate has no comma. A PROPOSED patch is filed, the coordinator's call. The English is unaffected. **Coordinator, 2026-12-08: DECLINED** (the comma's absence is recorded on the archive copy only).
 - **0242A *Re enim saepissime pro rursum ponitur*.** Eriugena's note on *reductae*. The Latin forms are kept in italics: "For *re* is very often put for *rursum*".
 - **0242B *quarum participatio … subsistentes fiunt*.** The lemma and Eriugena's two construals are rendered literally, because his closing note on ὧν μετουσία (nominative, or dative for ablative) depends on the case being visible.
 

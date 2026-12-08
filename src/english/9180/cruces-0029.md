@@ -48,7 +48,7 @@ The records are in four places:
 
 ## 0029 (cols 0242D–0250A)
 
-- **0243A *nou habemus*.** The archive copy prints *nou*, as the twin does. Google PA243 prints *non*. This is E12 (one letter), so the English renders the sense: "we do not have the Seventy at hand". The patch is FLAGGED, not clean; the coordinator decides. ⚑ Floss VL 4 anchors on `nou habemus`.
+- **0243A *nou habemus*.** The archive copy prints *nou*, as the twin does. Google PA243 prints *non*. This is E12 (one letter), so the English renders the sense: "we do not have the Seventy at hand". The patch is FLAGGED, not clean; the coordinator decides. ⚑ Floss VL 4 anchors on `nou habemus`. **Coordinator, 2026-12-08: patch DECLINED** (the copies differ: a damaged sort or press variant, no one to accuse). The English keeps "not"; crux.
 - **0243A *uiuminativam*.** The plate on both copies prints *illuminativam*. The English follows the plate, and a patch is proposed.
 - **0248A *aut sacerdos purgans*.** Both copies print *sacerdotes*. The English, "through his ministers or priests", follows the plate, and a patch is proposed.
 - **0246D *manifestiorem [se] facit*.** Floss's brackets are printed on the plate. The English keeps "[himself]" with the `[nt:]` for VL 32.
