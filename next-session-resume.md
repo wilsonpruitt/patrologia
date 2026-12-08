@@ -1,13 +1,14 @@
 ⏸ **UI change ready, deploy held** (Wilson 2026-12-06): uneven column split (PL 1:1.35, PG 1:1.2; source .93/.9rem) + Computus table overrun fix, committed locally (d0683d22, 103a17bd); ships with the next work's deploy (R3 Ad Thalassium), which still needs its own OK.
 
-## ▶ 2026-12-07 — MAXIMUS R6 *Acta* LIVE on migne.app (deploy dpl_9pWUkWCzctZQktNzdgtnBCMp9XdW), englishState ours, pushed 9525c044
-- `migne.app/pg/90/acta/` + cruces page; Wilson: "Approval on r6 and the three okays" (title, About, RECENT and every open reading call left as built). Shipped with it: the
-  held column-split UI change. Score `translate/maximus-acta/RUN.md`.
-- ⬜ **Combefis's *Notæ ad Acta*** («AD SANCTI MAXIMI ACTA ET COLLATIONES», p118 on) are not in R6's apparatus: proposal = cruces page with Sonnet working translations
-  (Opuscula precedent); changes the cruces page only; do it together with R7's *Notæ ad Vitam* (same pages). Needs its own deploy OK.
-- ▶ **R7 *Vita*** (Wilson: "Opus, go", ≈2.9M): score `translate/maximus-vita/RUN.md`. T1 (vi-001–003) DONE; T2 (vi-004–006) running. Next: sweep → image check (p37, p39 first,
-  on ALT2) → apparatus → fixer → build → blind read.
-- R5 *Additamenta* NOT in Migne → print vol. IV. Epifanovich 1917 PDF at `raw/epifanovich-1917/` (gitignored).
+## ▶ 2026-12-07 — MAXIMUS R7 *Vita* + R6 *Acta* LIVE on migne.app (deploy dpl_2wN9PJgRiGSPaxis6wUwPBMcnAqL), englishState ours (both), pushed a8b86e7f
+- R7 `migne.app/pg/90/vita/` (score `translate/maximus-vita/RUN.md`): 6 chunks, image check R250 P10 M11 ?18, blind read 1 polarity site (fixed). Title «On the Life and Contest of
+  Our Venerable Father and Confessor Maximus», byline Anonymous. Combefis's *Notæ ad Vitam* (19) + *Pro elogio* (5) on its cruces page; *Notæ ad Acta* (15) on the Acta's.
+- R6 `migne.app/pg/90/acta/` (shipped earlier today): this deploy removed a live «DRAFT (Wilson to read).» About prefix (cause: `build-site.mjs` run without the work key after
+  approval) and two kt-apply `plate=` doublings in the Greek (p85, p93).
+- ⬜ **PROPOSAL for Wilson: the `plate=` doubling bug in other LIVE works** (unverified candidates, `translate/maximus-acta/RUN.md` end + the Part-B agent report): Ad Thalassium
+  ≈14 spots, Ambigua ≈12, Computus 1 (p0630.50 «πρώ-την / την»). Needs plate reads + rebuilds + a deploy. Also fix kt-apply itself (multi-token `plate=` readings).
+- ⬜ PROPOSAL: preflight check that fails on «DRAFT» text in any englishState-ours page.
+- Next in the Maximus queue: R8 (small letters; sources not on disk). R5 *Additamenta* = print vol. IV.
 
 # Next session — resume note
 
