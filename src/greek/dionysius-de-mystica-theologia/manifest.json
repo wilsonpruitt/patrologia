@@ -1,0 +1,78 @@
+{
+  "workKey": "dionysius-de-mystica-theologia",
+  "series": "pg",
+  "volume": 3,
+  "title": "De mystica theologia",
+  "titleEn": "Mystical Theology",
+  "authors": [
+    "Pseudo-Dionysius the Areopagite"
+  ],
+  "citRange": "PG 3, 997–1048",
+  "chunkCount": 5,
+  "greekSource": "ours-kraken",
+  "builtBy": "scripts/kt-to-site.py (kt method: translated before site chunking; cuts are the translators')",
+  "chunks": [
+    {
+      "chunk": 1,
+      "file": "0001.md",
+      "source": "mt-001",
+      "colFirst": "0997",
+      "colLast": "1001",
+      "words": 554,
+      "pdfPages": [
+        499,
+        500,
+        501
+      ]
+    },
+    {
+      "chunk": 2,
+      "file": "0002.md",
+      "source": "mt-002",
+      "colFirst": "1025",
+      "colLast": "1025",
+      "words": 160,
+      "pdfPages": [
+        513
+      ]
+    },
+    {
+      "chunk": 3,
+      "file": "0003.md",
+      "source": "mt-003",
+      "colFirst": "1032",
+      "colLast": "1033",
+      "words": 367,
+      "pdfPages": [
+        516,
+        517
+      ]
+    },
+    {
+      "chunk": 4,
+      "file": "0004.md",
+      "source": "mt-004",
+      "colFirst": "1040",
+      "colLast": "1040",
+      "words": 99,
+      "pdfPages": [
+        520
+      ]
+    },
+    {
+      "chunk": 5,
+      "file": "0005.md",
+      "source": "mt-005",
+      "colFirst": "1045",
+      "colLast": "1048",
+      "words": 219,
+      "pdfPages": [
+        523,
+        524
+      ]
+    }
+  ],
+  "colFirst": "0997",
+  "colLast": "1048",
+  "words": 1399
+}

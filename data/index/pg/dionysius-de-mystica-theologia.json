@@ -1,0 +1,171 @@
+{
+  "generated": "scripts/index-work-pg.mjs",
+  "workKey": "dionysius-de-mystica-theologia",
+  "slug": "de-mystica-theologia",
+  "series": "pg",
+  "volume": 3,
+  "title": "De mystica theologia",
+  "titleEn": "Mystical Theology",
+  "authors": [
+    "Pseudo-Dionysius the Areopagite"
+  ],
+  "citRange": "PG 3, 997–1048",
+  "colFirst": 997,
+  "colLast": 1048,
+  "counts": {
+    "scripture": 0,
+    "fontes": 0,
+    "unparsed": 0,
+    "bands": 18
+  },
+  "columns": [
+    {
+      "col": 1000,
+      "grc": "[b: A] καὶ ἀπολύτῳ καθαρῶς ἐκστάσει πρὸς τὴν ὑπερούσιον τοῦ",
+      "en": "absolute ecstasy, purely, out of thyself and all things, thou"
+    },
+    {
+      "col": 1001,
+      "grc": "[b: A] δι᾿ ὧν ἡ ὑπὲρ πᾶσαν ἐπίνοιαν αὐτοῦ παρουσία",
+      "en": "all, through which his presence, which is above all conception,"
+    },
+    {
+      "col": 1025,
+      "grc": "[b: A] ΚΕΦΑΛΑΙΟΝ Βʹ. *Πῶς δεῖ καὶ ἑνοῦσθαι, καὶ ὕμνους",
+      "en": "CHAPTER 2 *How one must both be united and offer"
+    },
+    {
+      "col": 1032,
+      "grc": "ΚΕΦΑΛΑΙΟΝ Γʹ. *Τίνες αἱ καταφατικαὶ θεολογίαι, τίνες αἱ ἀποφατικαί.* [b:",
+      "en": "CHAPTER 3 *What the affirmative theologies are, and what the"
+    },
+    {
+      "col": 1033,
+      "grc": "[b: A] πῶς ἡ θεία [n: ita legendum.] καὶ ἀγαθὴ",
+      "en": "how the divine and good nature is called single, how"
+    },
+    {
+      "col": 1040,
+      "grc": "ΚΕΦΑΛΑΙΟΝ Δʹ. *Ὅτι οὐδὲν τῶν αἰσθητῶν ὁ παντὸς αἰσθητοῦ καθ᾿",
+      "en": "CHAPTER 4 *That the cause, by pre-eminence, of every sensible"
+    },
+    {
+      "col": 1045,
+      "grc": "[b: D] ΚΕΦΑΛΑΙΟΝ Εʹ. *Ὅτι οὐδὲν τῶν νοητῶν ὁ παντὸς",
+      "en": "CHAPTER 5 *That the cause, by pre-eminence, of every intelligible"
+    },
+    {
+      "col": 1048,
+      "grc": "[b: A] οὔτε σμικρότης, οὔτε ἰσότης, οὔτε ἀνισότης, οὔτε ὁμοιότης",
+      "en": "nor smallness, nor equality, nor inequality, nor likeness or unlikeness;"
+    },
+    {
+      "col": 997,
+      "grc": "ΤΟΥ ΕΝ ΑΓΙΟΙΣ ΔΙΟΝΥΣΙΟΥ ΑΡΕΟΠΑΓΙΤΟΥ ΠΕΡΙ ΜΥΣΤΙΚΗΣ ΘΕΟΛΟΓΙΑΣ ΠΡΟΣ ΤΙΜΟΘΕΟΝ",
+      "en": "THE MYSTICAL THEOLOGY *Of Saint Dionysius the Areopagite: On Mystical"
+    }
+  ],
+  "heads": [],
+  "scripture": [],
+  "fontes": [],
+  "unparsed": [],
+  "bands": [
+    {
+      "column": "997",
+      "band": "a",
+      "chunk": 1
+    },
+    {
+      "column": "997",
+      "band": "b",
+      "chunk": 1
+    },
+    {
+      "column": "1000",
+      "band": "a",
+      "chunk": 1
+    },
+    {
+      "column": "1000",
+      "band": "b",
+      "chunk": 1
+    },
+    {
+      "column": "1000",
+      "band": "c",
+      "chunk": 1
+    },
+    {
+      "column": "1000",
+      "band": "d",
+      "chunk": 1
+    },
+    {
+      "column": "1001",
+      "band": "a",
+      "chunk": 1
+    },
+    {
+      "column": "1025",
+      "band": "a",
+      "chunk": 2
+    },
+    {
+      "column": "1025",
+      "band": "b",
+      "chunk": 2
+    },
+    {
+      "column": "1032",
+      "band": "d",
+      "chunk": 3
+    },
+    {
+      "column": "1033",
+      "band": "a",
+      "chunk": 3
+    },
+    {
+      "column": "1033",
+      "band": "b",
+      "chunk": 3
+    },
+    {
+      "column": "1033",
+      "band": "c",
+      "chunk": 3
+    },
+    {
+      "column": "1033",
+      "band": "d",
+      "chunk": 3
+    },
+    {
+      "column": "1040",
+      "band": "d",
+      "chunk": 4
+    },
+    {
+      "column": "1045",
+      "band": "d",
+      "chunk": 5
+    },
+    {
+      "column": "1048",
+      "band": "a",
+      "chunk": 5
+    },
+    {
+      "column": "1048",
+      "band": "b",
+      "chunk": 5
+    }
+  ],
+  "proseNotes": [],
+  "cruces": {
+    "count": 32,
+    "file": "src/english/dionysius-de-mystica-theologia/cruces.md"
+  },
+  "note": "Citations harvested from the ENGLISH chunks — a PG work's Greek source (Calfa, or our own plate OCR of the Greek column) carries no note layer, so Migne's footnotes reach the corpus only through the translator's [n: …] markers. Columns indexed with Greek+English incipits. Pattern-4 [f: …] locators are not harvested for PG (no validating Latin twin).",
+  "indexed": null
+}

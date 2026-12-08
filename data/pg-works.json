@@ -888,6 +888,23 @@
    "translationStatusNote": "No check for an earlier English translation was made (rule 8: do not hunt); no verified none-status is held. Ships the WEAK claim 'New English translation' (never 'First').",
    "ktRecord": "translate/maximus-computus/ (RUN.md, BUILD.md, GLOSSARY.md, CARD.md, verify/, notes/)",
    "translated": "2026-12-06"
+  },
+  {
+   "key": "dionysius-de-mystica-theologia",
+   "series": "pg",
+   "volume": 3,
+   "author": "Pseudo-Dionysius the Areopagite",
+   "authorNote": "The corpus of writings composed about 500 under the name of Dionysius the Areopagite, Paul's Athenian convert (Acts 17:34); Migne prints Balthasar Cordier's edition (Antwerp, 1634) of the Mystical Theology, in Greek with Cordier's Latin facing.",
+   "title": "De mystica theologia",
+   "titleEn": "Mystical Theology",
+   "citRange": "PG 3, 997–1048",
+   "status": "TRANSLATED 2026-12-08 (kt method, Fable pilot; image-checked; apparatus; blind read; LOCAL BUILD, not shipped)",
+   "greekSource": "ours-kraken",
+   "slug": "de-mystica-theologia",
+   "translationStatus": "exists",
+   "translationStatusNote": "English translations exist: John Parker (1897), C. E. Rolt (1920), and Colm Luibheid and Paul Rorem, Pseudo-Dionysius: The Complete Works (Paulist Press, 1987). Ships the WEAK claim 'New English translation' (never 'First'). Do NOT set 'none'.",
+   "ktRecord": "translate/dionysius-mt/ (RUN.md, BUILD.md, CARD.md, GLOSSARY.md, verify/, notes/)",
+   "translated": "2026-12-08"
   }
  ]
 }

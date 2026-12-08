@@ -34967,6 +34967,132 @@
    }
   ],
   "note": "Stint E5 plate reads for 9182 (whole work, cols 0283B-0296D). Merged 2026-12-08. Two witnesses per leaf: archive n178-n184 (stint read) and Google Books Princeton YkVOAAAAYAAJ PA283-PA295 (second-witness read 2026-12-08, data/briefs/9182-GOOGLE-READS-0000.md). Floss rows: data/plate-notes/9182.tsv (5 rows, 5 injected). TEI patches: data/tei-patches/9182.json (12 applied; 0292D comma after vera DECLINED, one copy only). The archive clips the right columns 0288 and 0292; their line-ends were read on Princeton (all agree with the twin save the 0292D comma and the two 0292A commas)."
- }
+ },
+  "dionysius-de-mystica-theologia": {
+    "series": "pg",
+    "volume": 3,
+    "scan": "raw/pg-pdf/003.pdf (PG 3, 133 ppi; the only scan), Kraken pages in raw/kraken/dionysius-mt/pages/",
+    "page_map": "data/pg-column-maps/pg003.json (pdf p = cols 2p-1/2p; corner numbers read on all 34 pages)",
+    "note": "Greek = our Kraken read, rule pass, every flagged reading looked up at the plate. No [sic:]/[var:] marker is placed (PRINT-ERRORS.tsv is empty).",
+    "reads": [
+      {
+        "page": 499,
+        "cols": [
+          "0997",
+          "0998"
+        ],
+        "from": "0997",
+        "to": "0998",
+        "depth": "read",
+        "date": "2026-12-08",
+        "corners_checked": true,
+        "found": "image check 2026-12-08 (IMAGE-CHECK.tsv): every line of the span read letter by letter at the plate; corner numbers of all 34 pages read at setup; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 500,
+        "cols": [
+          "0999",
+          "1000"
+        ],
+        "from": "0999",
+        "to": "1000",
+        "depth": "read",
+        "date": "2026-12-08",
+        "corners_checked": true,
+        "found": "image check 2026-12-08 (IMAGE-CHECK.tsv): every line of the span read letter by letter at the plate; corner numbers of all 34 pages read at setup; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 501,
+        "cols": [
+          "1001",
+          "1002"
+        ],
+        "from": "1001",
+        "to": "1002",
+        "depth": "read",
+        "date": "2026-12-08",
+        "corners_checked": true,
+        "found": "image check 2026-12-08 (IMAGE-CHECK.tsv): every line of the span read letter by letter at the plate; corner numbers of all 34 pages read at setup; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 513,
+        "cols": [
+          "1025",
+          "1026"
+        ],
+        "from": "1025",
+        "to": "1026",
+        "depth": "read",
+        "date": "2026-12-08",
+        "corners_checked": true,
+        "found": "image check 2026-12-08 (IMAGE-CHECK.tsv): every line of the span read letter by letter at the plate; corner numbers of all 34 pages read at setup; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 516,
+        "cols": [
+          "1031",
+          "1032"
+        ],
+        "from": "1031",
+        "to": "1032",
+        "depth": "read",
+        "date": "2026-12-08",
+        "corners_checked": true,
+        "found": "image check 2026-12-08 (IMAGE-CHECK.tsv): every line of the span read letter by letter at the plate; corner numbers of all 34 pages read at setup; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 517,
+        "cols": [
+          "1033",
+          "1034"
+        ],
+        "from": "1033",
+        "to": "1034",
+        "depth": "read",
+        "date": "2026-12-08",
+        "corners_checked": true,
+        "found": "image check 2026-12-08 (IMAGE-CHECK.tsv): every line of the span read letter by letter at the plate; corner numbers of all 34 pages read at setup; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 520,
+        "cols": [
+          "1039",
+          "1040"
+        ],
+        "from": "1039",
+        "to": "1040",
+        "depth": "read",
+        "date": "2026-12-08",
+        "corners_checked": true,
+        "found": "image check 2026-12-08 (IMAGE-CHECK.tsv): every line of the span read letter by letter at the plate; corner numbers of all 34 pages read at setup; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 523,
+        "cols": [
+          "1045",
+          "1046"
+        ],
+        "from": "1045",
+        "to": "1046",
+        "depth": "read",
+        "date": "2026-12-08",
+        "corners_checked": true,
+        "found": "image check 2026-12-08 (IMAGE-CHECK.tsv): every line of the span read letter by letter at the plate; corner numbers of all 34 pages read at setup; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 524,
+        "cols": [
+          "1047",
+          "1048"
+        ],
+        "from": "1047",
+        "to": "1048",
+        "depth": "read",
+        "date": "2026-12-08",
+        "corners_checked": true,
+        "found": "image check 2026-12-08 (IMAGE-CHECK.tsv): every line of the span read letter by letter at the plate; corner numbers of all 34 pages read at setup; no [sic:]/[var:] marker is placed"
+      }
+    ]
+  }
  }
 }

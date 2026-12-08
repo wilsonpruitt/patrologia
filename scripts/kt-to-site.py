@@ -120,6 +120,10 @@ CONF = {
     # p37 (clipped right) and p39 (smeared) were read on the second copy and patched by hand (vi-manual.py); no `clipped`/`blotted` mechanism.
     'maximus-vita': dict(editor='', key='maximus-confessor-vita', vol=90, cmap='data/pg-column-maps/pg090.json',
                          xml='raw/pg090/090_djvu.xml', prefix='vi', pressvariants=['p0057.27: our scan prints «ἀπάγομένους» (acute on the second α); the second, independent copy prints «ἀπαγομένους» with no accent there. Both are clean at that spot, so this is a press variant. The Greek shows the first copy as printed; the English follows the sense.'], lineinitial=True, stripcalls=True, wrapnotes=True, showen=True, anglenotes=True),
+    # Pseudo-Dionysius, De mystica theologia (2026-12-08): Kraken base, PG 3 pdf pp. 499-524 (cmap pg003, Greek LEFT on odd pages, col = 2*pdf-1/2*pdf), five CHAPTER-bounded chunks mt-001..005 (Dionysius's spans only; Cordier's notes and Pachymeres's
+    # paraphrase between them are not this work); tables by scripts/mt-tables.py. `xml` None: no djvu coordinate XML exists for PG 3, so there is no Latin twin (the guarded branches below write an empty twin). editor = Cordier.
+    'dionysius-mt': dict(editor='Cordier', key='dionysius-de-mystica-theologia', vol=3, cmap='data/pg-column-maps/pg003.json',
+                         xml=None, prefix='mt', before_noital=True, lineinitial=True, stripcalls=True, wrapnotes=True, showen=True, anglenotes=True),
 }
 CALLRE = re.compile(r'\s*\([^()\s]{1,3}\)|\s*[⁰¹²³⁴⁵⁶⁷⁸⁹]+')
 work = sys.argv[1]; DRY = '--dry' in sys.argv
@@ -349,6 +353,7 @@ regions = json.load(open(f'{K}/regions.json'))
 _xml = None
 def latin(pdf):
     global _xml
+    if not C.get('xml'): return ''                      # PG 3 (Dionysius): no djvu coordinate XML on disk, so no Latin twin
     if _xml is None: _xml = open(os.path.join(ROOT, C['xml'])).read().split('<OBJECT ')
     boxes = [r['box'] for r in regions.get(f'p-{pdf:04d}', []) if r['class'] == 'MainText_ColLatin']
     out = []
@@ -393,7 +398,7 @@ def english(cid, sics, ns):
         elif m.group(2): band = m.group(2)
         else:
             n = m.group(3); before = re.sub(r'\[[^\]]*\]|⟪\d+⟫', '', body[max(0, m.start() - 120):m.start()]).split()[-8:]
-            crux.append((col, band, ' '.join(before), notes.get(n, '(note text missing)')))
+            crux.append((col, band, ' '.join(before).replace('*', '') if C.get('before_noital') else ' '.join(before), notes.get(n, '(note text missing)')))   # before_noital (Dionysius): the 8-word window can cut an italic run in half, and the lone * then mis-pairs with the note's own italics on the cruces page
     body = re.sub(r'⟪\d+⟫', '', body)
     body = re.sub(r'[ \t]+([,.;:·])', r'\1', re.sub(r'[ \t]{2,}', ' ', body))
     return body, crux
@@ -485,6 +490,7 @@ if __name__ == '__main__':
         open(f'{edir}/{n4}', 'w').write(fm + '\n' + e + '\n')
         if isla(ci):
             open(f'{ldir}/{n4}', 'w').write(f'<!-- No twin: Migne prints this oration in Latin only; the Latin IS the source (src/greek/{KEY}/{n4}). -->\n')
+        elif not C.get('xml'): open(f'{ldir}/{n4}', 'w').write(f'<!-- No Latin twin for {KEY} chunk {ci + 1} ({cid}): there is no coordinate-bearing OCR of this volume on disk. The facing Latin (Cordier) is on the plate beside every Greek line. -->\n')
         else: open(f'{ldir}/{n4}', 'w').write(f'<!-- Latin twin for {KEY} chunk {ci + 1} ({cid}). Facing Latin columns of pdf pages '
             f'{pages[0]}–{pages[-1]}, WHOLE pages (the twin can start before and run past the Greek). Source: {C["xml"]} '
             f'(archive.org OCR). ⛔ WITNESS, NOT AUTHORITY. Built by scripts/kt-to-site.py -->\n\n{lat}\n')
