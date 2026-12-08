@@ -10,6 +10,7 @@
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { loadPieces } from './lib/pl-pieces.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const TEI_DIR = join(ROOT, 'sources/pl/tei');
@@ -101,6 +102,44 @@ function extractTei(idno) {
   }
 
   return { title, volume, ccCode, colFirst: first, colLast: last, pbCount, badPb, pbMonotonic: monotonic };
+}
+
+// --- PL pieces (data/pl-pieces.json): sub-ranges of a parent TEI shipped as their own work.
+// A piece record carries workStatus null / englishState null (never 'none'), so the landing badge is the
+// weak "New"; it has no TEI file of its own (tei:false) -- chunk-work.mjs cuts it from the parent.
+const normCol = c => c.replace(/^0+/, '');
+function pieceRecord(p) {
+  const id = String(p.idno);
+  return {
+    workIdno: id,
+    author: p.author,
+    attributions: [{ author: p.author, authorIdno: null, authorYear: null, authorStatus: 'piece', authorStatusVerified: false }],
+    words: p.words,
+    volumes: [p.volume],
+    colFirst: normCol(p.from),
+    colLast: normCol(p.to),
+    cpl: null,
+    translation: { workStatus: null, englishState: null },
+    texts: [{
+      idno: id, title: p.title, indexName: `${p.title} (piece of text ${p.parent}, cols ${normCol(p.from)}-${normCol(p.to)})`,
+      words: p.words, volume: p.volume, colFirst: normCol(p.from), colLast: normCol(p.to),
+      pbCount: null, pbMonotonic: null, ccCode: null, tei: false, bytes: null, sha256: null, parentIdno: String(p.parent),
+    }],
+  };
+}
+const pieceRecords = loadPieces().map(pieceRecord);
+
+// --pieces-only: data/works.json is NOT a pure build-works product (merge-perwork-triage & co. enrich it),
+// so a full rebuild erases the triage layer. This mode re-reads the committed file, drops any piece record
+// (workIdno >= 90000), appends the current ones, and touches nothing else (counts included: a piece is
+// carved out of words already counted in its parent).
+if (process.argv.includes('--pieces-only')) {
+  const wf = join(ROOT, 'data/works.json');
+  const cur = JSON.parse(readFileSync(wf, 'utf8'));
+  cur.works = cur.works.filter(w => Number(w.workIdno) < 90000).concat(pieceRecords);
+  writeFileSync(wf, JSON.stringify(cur, null, 1));
+  console.log(`--pieces-only: data/works.json now carries ${pieceRecords.length} piece record(s): ${pieceRecords.map(r => r.workIdno).join(', ')}`);
+  process.exit(0);
 }
 
 // --- build works
@@ -202,7 +241,7 @@ const out = {
     badPbTotal: anomalies.badPb.length,
     nonMonotonicPb: anomalies.nonMonotonicPb,
   },
-  works,
+  works: [...works, ...pieceRecords], // pieces appended AFTER counts (carved from words already counted)
 };
 
 writeFileSync(join(ROOT, 'data/works.json'), JSON.stringify(out, null, 1));

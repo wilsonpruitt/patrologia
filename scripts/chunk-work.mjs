@@ -16,6 +16,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { chunkWork } from './lib/chunk-core.mjs';
 import { plVerse } from './lib/pl-verse.mjs';
+import { getPiece, buildPieceXml } from './lib/pl-pieces.mjs';
 
 const idno = process.argv[2];
 if (!idno) { console.error('usage: node scripts/chunk-work.mjs <workIdno>'); process.exit(1); }
@@ -41,9 +42,18 @@ const textRec = work.texts.find(t => String(t.idno) === String(idno));
 // Fail loudly: a find string that matches zero times or more than once means the
 // source moved under the patch, and silently skipping it would quietly restore
 // the defect the patch exists to fix.
-let xml = fs.readFileSync(teiPath, 'utf8');
+let xml;
+const piece = getPiece(idno);
+if (piece) {
+  // A PL piece (data/pl-pieces.json, idno >= 90000): a sub-range of a parent TEI shipped as its own work.
+  // The piece record carries its own patches (applied to the PARENT, each find exactly once), the slice
+  // bounds and the stray-pb drops; the result is a small self-contained TEI that chunks like any work.
+  try { xml = buildPieceXml(piece, fs.readFileSync(path.join(ROOT, 'sources/pl/tei', `${piece.parent}.xml`), 'utf8')); }
+  catch (e) { console.error(e.message); process.exit(1); }
+  console.log(`piece ${idno}: cut ${piece.from}-${piece.to} from parent TEI ${piece.parent}, ${piece.patches?.length ?? 0} patch(es) applied`);
+} else xml = fs.readFileSync(teiPath, 'utf8');
 const patchPath = path.join(ROOT, 'data/tei-patches', `${idno}.json`);
-if (fs.existsSync(patchPath)) {
+if (!piece && fs.existsSync(patchPath)) {
   const { patches } = JSON.parse(fs.readFileSync(patchPath, 'utf8'));
   for (const p of patches) {
     const n = xml.split(p.find).length - 1;

@@ -1,0 +1,41 @@
+{
+ "note": "DRAFT, not applied. Format of data/tei-patches/<idno>.json. Proposed to be filed under the PIECE idno (90001) or the parent (9284) per the work-form decision. Every find string was counted in sources/pl/tei/9284.xml and matches exactly once. Class: DIGITIZATION departs from Migne's plate (CC TEI vs two archive.org scans of PL 129). Found by the chunking plate read, 2026-12-07.",
+ "patches": [
+  {
+   "col": "0584D",
+   "find": "navigium\nhuc venistis",
+   "replace": "navigium\nhunc venistis",
+   "why": "TEI huc / plate hunc (both scans, 400 dpi / 220 dpi). Migne's own misprint most likely (huc = 'hither' is clearly meant); per Pattern 7 the Latin carries what Migne printed; the English follows the sense with a T note."
+  },
+  {
+   "col": "0585B",
+   "find": "judicaverit hanc bene habere",
+   "replace": "indicaverit hanc bene habere",
+   "why": "TEI judicaverit / plate indicaverit (both scans, 400 dpi on copy 1, 220 on copy 2 read as 'indicaverit'). Construes as printed ('if he shall have declared this to be sound')."
+  },
+  {
+   "col": "0585B",
+   "find": "omnibus pravest?",
+   "replace": "omnibus praeest?",
+   "why": "TEI pravest (non-word, digitization) / plate præest (copy 2 220 dpi clear; copy 1 130-400 dpi: type slightly worn but reads praeest)."
+  },
+  {
+   "col": "0586A",
+   "find": "<pb n=\"0586A\"/>\nab horum summo",
+   "replace": "<pb n=\"0586A\"/>\nad horum summo",
+   "why": "TEI ab / plate ad (both scans, 400 dpi). Migne's printing; 'ab' is plainly meant (tam a conciliis et apostolis, quam ab horum summo principatu): a print/crux class, not ours to correct in the Latin."
+  },
+  {
+   "col": "0586B",
+   "find": "causa facendarum in",
+   "replace": "causa tacendarum in",
+   "why": "TEI facendarum / plate tacendarum (both scans). NOT a slip: 'tacendarum' (to be passed over in silence) fits the sense ('and that thereafter neither one nor two [operations] be preached'); TEI 'facendarum' is an emendation or misread."
+  },
+  {
+   "col": "0586A",
+   "find": "chartarum\nsubjecta, sicut",
+   "replace": "chartarum\nsubjecta sicut",
+   "why": "TEI has a comma after subjecta; plate none (copy 1, 400 dpi)."
+  }
+ ]
+}

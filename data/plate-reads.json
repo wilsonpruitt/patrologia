@@ -8,6 +8,34 @@
   "source": "scan identifier + page map + the calibration actually performed. A page map asserted but not calibrated against printed corner numbers is not a source."
  },
  "works": {
+  "90001": {
+   "series": "pl",
+   "volume": 129,
+   "scan": "raw/scans/pl129/patrologiaecurs06migngoog.pdf (archive.org patrologiaecurs06migngoog, PL 129); second witness raw/scans/pl129/patrologiaecursu129mign.pdf (archive.org patrologiaecursu129mign, PL 129)",
+   "page_map": "Copy 1: PDF page = (column + 11)/2 (p297 = 583/584, p298 = 585/586), calibrated 2026-12-07 against printed corner numbers (also p301 = 591/592). Copy 2: PDF page = (column + 9)/2 (p295 = 581/582, p296 = 583/584, p297 = 585/586), corners read.",
+   "second_witness": "patrologiaecursu129mign, read on both pages; a third copy (bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1853_129) exists, not fetched.",
+   "note": "PIECE 90001 (data/pl-pieces.json): cols 583D-586B of TEI 9284. Reads recorded 2026-12-07 by the R8 setup (Sonnet): the piece's 554 body words were collated against both scans, corner numbers read first; six TEI divergences found and patched or logged (translate/maximus-r8/thalassium/SETUP.md section 3). Scan defect: copy 1 p297 right-edge ink smears across the line ends of the first 11 lines of the col. 584 block (promo-, susce-, sermones, novis-, com-, chartam, vobis, navigium, vos, huic, conti-); copy 2 is clean there and every reading in that block was taken from copy 2. Foot-of-page notes: none on either page, either scan.",
+   "reads": [
+    {
+     "from": "0583D",
+     "to": "0584D",
+     "depth": "full",
+     "date": "2026-12-07",
+     "page": "p297 (copy 1) / p296 (copy 2)",
+     "source": "Both scans. CALIBRATION: printed corner numbers read first (583/584). Transcription typed from 220-dpi crops and diffed against the TEI; punctuation at 220 dpi; the col. 584 block read on copy 2 because of the copy-1 right-edge smears.",
+     "found": "Divergences: 0584D TEI huc / plate hunc (Migne's misprint, huc meant). No foot-of-page note."
+    },
+    {
+     "from": "0585A",
+     "to": "0586B",
+     "depth": "full",
+     "date": "2026-12-07",
+     "page": "p298 (copy 1) / p297 (copy 2)",
+     "source": "Both scans. CALIBRATION: printed corner numbers read first (585/586). Transcription typed from 220-dpi crops and diffed against the TEI; the 0586A comma read at 400 dpi on copy 1.",
+     "found": "Divergences: 0585B TEI judicaverit / plate indicaverit; 0585B pravest / praeest; 0586A ab / ad (Migne's misprint, ab meant); 0586A comma after subjecta absent on the plate; 0586B facendarum / tacendarum. No foot-of-page note. Pb 0585A falls after 'continentur' in the TEI; on the plate col. 585 opens at 'nentur' (CC keeps the hyphenated word whole; left alone)."
+    }
+   ]
+  },
   "8382": {
    "series": "pl",
    "volume": 89,

@@ -222699,6 +222699,48 @@
      "sha256": "2494be35cbe8a100"
     }
    ]
+  },
+  {
+   "workIdno": "90001",
+   "author": "Maximus Confessor",
+   "attributions": [
+    {
+     "author": "Maximus Confessor",
+     "authorIdno": null,
+     "authorYear": null,
+     "authorStatus": "piece",
+     "authorStatusVerified": false
+    }
+   ],
+   "words": 568,
+   "volumes": [
+    129
+   ],
+   "colFirst": "583D",
+   "colLast": "586B",
+   "cpl": null,
+   "translation": {
+    "workStatus": null,
+    "englishState": null
+   },
+   "texts": [
+    {
+     "idno": "90001",
+     "title": "Epistula ad Thalassium (Commemoratio)",
+     "indexName": "Epistula ad Thalassium (Commemoratio) (piece of text 9284, cols 583D-586B)",
+     "words": 568,
+     "volume": 129,
+     "colFirst": "583D",
+     "colLast": "586B",
+     "pbCount": null,
+     "pbMonotonic": null,
+     "ccCode": null,
+     "tei": false,
+     "bytes": null,
+     "sha256": null,
+     "parentIdno": "9284"
+    }
+   ]
   }
  ]
 }

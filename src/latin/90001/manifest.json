@@ -1,0 +1,39 @@
+{
+  "workIdno": 90001,
+  "textIdno": 90001,
+  "title": "Epistula ad Thalassium (Commemoratio)",
+  "authors": [
+    "Maximus Confessor"
+  ],
+  "series": "pl",
+  "volume": 129,
+  "colFirst": "0583D",
+  "colLast": "0586B",
+  "sourceWords": 568,
+  "sourceNotes": 0,
+  "sourcePbMarks": 6,
+  "chunkCount": 1,
+  "chunks": [
+    {
+      "workIdno": 90001,
+      "textIdno": 90001,
+      "work": "Epistula ad Thalassium (Commemoratio)",
+      "authors": [
+        "Maximus Confessor"
+      ],
+      "series": "pl",
+      "volume": 129,
+      "chunk": 0,
+      "chunkCount": 1,
+      "colContext": "0583D",
+      "colFirst": "0583D",
+      "colLast": "0586B",
+      "heads": [
+        "COMMEMORATIO QUID LEGATI ROMANI CONSTANTINOPOLI GESSERINT. *Ex epistola sancti Maximi scripta ad abbatem Thalassium*"
+      ],
+      "words": 569,
+      "noteCount": 0,
+      "incipit": "In his et hujusmodi esse te, Pater, sciens,"
+    }
+  ]
+}

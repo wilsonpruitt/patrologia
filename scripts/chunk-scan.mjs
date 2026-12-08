@@ -10,6 +10,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { chunkWork } from './lib/chunk-core.mjs';
 import { plVerse } from './lib/pl-verse.mjs';
+import { isPieceIdno } from './lib/pl-pieces.mjs';
 
 const ROOT = path.join(import.meta.dirname, '..');
 const TEI = path.join(ROOT, 'sources/pl/tei');
@@ -26,6 +27,7 @@ for (const work of works.works) {
   for (const textRec of work.texts ?? []) {
     if (n >= limit) break outer;
     const idno = String(textRec.idno);
+    if (isPieceIdno(idno)) continue; // pieces have no TEI of their own; chunk-work cuts them from the parent
     const teiPath = path.join(TEI, `${idno}.xml`);
     if (!fs.existsSync(teiPath)) { missing++; continue; }
     n++;

@@ -15,6 +15,15 @@
  "rule": "Do NOT retrofit the completed corpus (Wilson, 2026-08-18) — recover notes for NEW works at chunking time. Shipping new works is the funding lever; retrofits are invisible to a reader. Correctness gates are unaffected by this. | 2026-08-19 (Wilson): the plate spot check is PART OF CHUNKING. Every newly chunked work gets 1 page read at the plate (2 where a work division falls mid-page, since notes sit mid-page there) before it is translated. A checked zero is recorded coverage \"spot\"; notes found are recovered to <idno>.tsv and the work re-chunked so inject-plate-notes places them. Never inherit a sibling book's zero: PL 113 rests on 19 pages across 4 books and PL 114 on 8, and it is the work in hand that ships.",
  "works": [
   {
+   "idno": "90001",
+   "series": "pl",
+   "volume": 129,
+   "tier": 2,
+   "coverage": "spot",
+   "notes_recovered": 0,
+   "method": "Plate spot check at setup, 2026-12-07 (R8 Setup A, Sonnet): BOTH pages of the piece (cols 583/584 and 585/586) on BOTH archive.org copies (patrologiaecurs06migngoog pdf p297-298 = (col+11)/2; patrologiaecursu129mign pdf p296-297 = (col+9)/2), corner numbers read before the text. The blocks end at the rule or the page foot: no numbered, asterisk or letter keys, no raised marks in the text. Zero notes on four columns, two pages, two scans. Reads recorded in data/plate-reads.json under 90001. Scan defect: copy 1 right-edge smears on col. 584 (copy 2 clean)."
+  },
+  {
    "idno": "6912",
    "series": "pl",
    "volume": 13,
