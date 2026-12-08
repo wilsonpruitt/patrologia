@@ -14,6 +14,12 @@ Each work is its own run with its own go (model + burn), its own `translate/<slu
 9181 *Exp. in Ier. eccl.* prologue (450). Measured: stints ≈965K + readers ≈805K ≈ 1.77M for 21,008 words
 (≈ 85K per 1,000), plus the *Variae lectiones* recovery.
 
+## ⭐ ORDER RULED — Wilson 2026-12-08 ("Let's go with your order")
+E6 ✅ live (fragment) → **E1 → E2 → E3 → E4 → E5** → **Pseudo-Dionysius, PG 3** (the corpus proper: CH, EH, DN, MT, Ep.; ≈55–60K Greek words;
+Calfa PG003 + full-PG Kraken pg-003/004 as witnesses; English exists → "New"; ≈6–7M; own setup + go) → **E8** *Versio Dionysii* (so its `[gr:]`
+glosses cite OUR Dionysius English, E27 — the reason for the order) → E7 → E9. E6's full print version: its own go, any time.
+Each step still gets its own model + go.
+
 ## The order: no-English first (the funding lever), then English-exists ascending
 
 | # | idno | work | PL 122 cols | words | English | notes |
