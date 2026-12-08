@@ -12,9 +12,9 @@ Merged 2026-12-08 (E6 merge, Sonnet) from the three stint files, which are delet
 - **Sentence stamping.** `mark-sentences` 27 paragraphs / 237 sentences; `align-sentences --write` 26 of 27 paragraphs sentence-level, 1 paragraph-level fallback; verify-english OK.
 
 ### 0.2 OPEN items for Wilson
-1. **Held TEI patches (stint A's three), NOT applied, awaiting a Google-witness read Wilson has not authorized:** 1194C *archiepiscopi* → *archiepiscopo*; 1198B *cum vero* → *eum vero*; 1201A *Moyses quidem.* → *quidem:*. The English already follows the plate at all three; the Latin twin still carries the TEI reading. Detail in `data/briefs/9183-PENDING-TEI-PATCHES-0000.md`.
-2. **1196A *καταφατικὴ*** (last of the three): worn iota at the plate; the English writes καταφατικὴ on PG 91's authority. Settle on the Google page.
-3. **Floss n636 c (1196D)**: the first letter of the last word is *?obis* (n or v), recorded as illegible in the TSV and the `[nt:]`. Settle on the Google page; Gale's parallel says *vobis*.
+1. ✅ **Settled 2026-12-08 by the Google-witness read** (Wilson authorized; `data/briefs/9183-GOOGLE-READS.md`): 1194C *archiepiscopo* and 1198B *eum vero* CONFIRMED on archive + Princeton → patched (`data/tei-patches/9183.json`). 1201A: Princeton prints *Moyses quidem.* (full stop, like the TEI) against the archive's colon and PG 91's colon — a press variant: NOT patched, crux only; the Latin pane shows the full stop.
+2. **1196A *καταφατικὴ*** (last of the three): worn iota on the archive copy; the Google page is too soft at the available resolution (UNSETTLED). The English writes καταφατικὴ on PG 91's authority (E12/E26), no marker.
+3. **Floss n636 c (1196D)** *?obis*: UNSETTLED on both copies (Google slightly v-like, not decidable). Stays recorded as illegible; Gale's parallel reads *vobis*.
 4. **1204B *intelligibilis* (PL) vs *inintelligibilis* (PG 91 Latin)**: English "ineffable and intelligible" with a polarity `[gr:]` in place (Migne's Greek ἀκατανόητον). Wilson to rule: if a PL printing fault, the English becomes "unintelligible" and the `[gr:]` falls away (stint B §A.1).
 5. **1210A ἄφετον breathing** (stint B, `[gr:]` 29): our Greek file prints ἅφετον; the PG plate is too heavy to settle it; the `[gr:]` writes ἄφετον. Check at the PG plate before ship.
 6. **The Gale/Mabillon banner line** above the PRAEFATIO (n635) is absent from the TEI and the Latin chunk; a proposal only (stint A §Plate against TEI). **Not touched** (open question).
