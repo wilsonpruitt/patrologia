@@ -15,7 +15,8 @@ not (col+73)/2. The second witness was Princeton `YkVOAAAAYAAJ` PA1221–PA1239;
 
 **Markers fired.** There are **22 `[nt:]`**, 0000: 6 · 0001: 3 · 0002: 5 · 0003: 0 · 0004: 8. Of these, 10 are
 Floss NOTAE (`fn`) and 12 are Floss sentence-notes (`vl-prose`). Their Latin `[fn:]`/`[vl: N+]` lands at merge.
-There is no `[var:]` (see Scripture below), and no `[sic:]` (E12), `[d:]`, `[ed:]`, `[cj:]` or `[gr:]`.
+There is no `[var:]` (see Scripture below), and no `[sic:]` (E12), `[d:]`, `[ed:]` or `[gr:]`. **Two `[cj:]`** were
+added by the blind-read fixes (2026-12-08, `translate/eriugena-e4-versus/BLIND-FIXES.md`): 1222D *fui* and 1227C *Cui*.
 
 ---
 
@@ -113,25 +114,29 @@ The English translates it **as English words of the line**, under the same rules
 1. **1226B *In quo collucent* (0001).** Both copies print *In que*. E11: the English follows *quo* ("In
    whom"), the only reading that construes, and no patch is filed toward the defective printing.
 2. **1222D–1223A *sideris umbra fui* (0000).** The TEI and the plate both end the line *fui* ("I was"), which
-   does not construe with *Eclipsis*. It is rendered "was" (*fuit*). *fui* is a word, so E12 does not strictly
-   apply, and Pattern 7 would carry "I was". ⚑ A ruling is needed: sense (as written) or literal.
+   does not construe with *Eclipsis*. **Settled by the blind-read fixes (Pattern 18):** the printed word is
+   rendered and the conjecture glossed beside it: "I was [cj: *fui*; read *fuit*, "was"] the shadow of a star".
 3. **Single-letter non-words rendered by sense (E12):** 1225B *indiguus* → "unworthy" (*indignus*); 1233B
-   *frigilem* → "frail" (*fragilem*); 1234B *mumurque* → "murmur" (both copies; Floss VL 9 *Sic Mai., cod.
-   munusque*).
+   *frigilem* → "frail" (*fragilem*). **1234B *mumurque* is carried literally** ("the perpetual *mumur*",
+   blind-read fixes): both copies print it, but two readings are possible, Mai's evident *murmur* and the
+   codex's *munus* (Floss VL 9 *Sic Mai., cod. munusque*), so E12's sense clause does not apply and Pattern 7
+   carries the non-word.
 4. **1225C–D *Sex numero septem spaciis modulantibus octo / Caelestis sphaerae condidit harmonia* (0001).**
    This is the music of the spheres (six tones? seven intervals, eight spheres). It is rendered line by line as
    it stands (LV8): "Six in number, with seven intervals, eight making melody, / The harmony of the heavenly
    sphere established." The object of *condidit* is not expressed.
 5. **1229A *Primitias vitae quae moribunda stupet* (0002).** The antecedent of *quae* (Erebus? the light?)
-   is unsettled. It is rendered "At which, dying, it is struck dumb, the firstfruits of life". Floss's VL 1
-   says *quae* is not in the codex.
+   is unsettled. *quae* is nominative and the subject of *stupet*, *primitias* its object, so it is rendered
+   "Which, dying, is struck dumb at the firstfruits of life" (blind-read fixes; was "At which, dying, it is
+   struck dumb, the firstfruits of life"). Floss's VL 1 says *quae* is not in the codex.
 6. **1229B *Quis genus humanum subdidit ipse sibi?* (0002).** *Quis* is taken as *quibus* ("With which"),
    picking up *arma sueta*. The plate's "?" is kept.
 7. **1230D *vestigia ταρσῶν. ,* (0002).** The TEI prints both points. The English keeps the comma only (the
    sentence runs on). The plate point is not settled at this size.
 8. **1236C *Omnia (?) quod, quod non, omnia denegat omne simul* (0003).** Floss's own "(?)" is carried. It
-   is rendered as printed: "All (?) that is, that is not, it denies all, all at once". Ravaisson's *Omne quod
-   est, quod non, detegit omne simul* is in VL 3 (Latin-only).
+   is rendered as printed: "All (?) that [is], that [is] not, it denies all, all at once". The plate prints no
+   *est*, so "is" is bracketed (blind-read fixes). Ravaisson's *Omne quod est, quod non, detegit omne simul* is
+   in VL 3 (Latin-only).
 9. **1236D *conterno normate* and *Obliquas tyrridas caleni luminis haustus* (0003).** Floss's conjectures
    (VL 7, 8; cod. *contero*, *tyridos*). *conterno* is rendered "threefold", which is uncertain. *tyrridas* and
    *caleni* yield no secure sense (turrets? windows? *καλὸν*?) and are carried in italics (LV8).
@@ -165,6 +170,44 @@ The English translates it **as English words of the line**, under the same rules
     anchors do not run in order across the 0002/0003 seam. 0002 ends at `[1232C]`, and 0003 opens with
     `[1231C]` then `[1232C]` again.
 
+19. **Blind-read fixes, 2026-12-08** (`translate/eriugena-e4-versus/BLIND-FIXES.md`). Crux lines for the
+    changes and calls made there:
+    - 1221C *caeligenum regis*: *caeligenum* is the genitive plural of *caeligena* (*regis* is genitive, so it
+      cannot agree): "the king of the heaven-born" (was "the heaven-born king").
+    - 1221D *versibus Arcadias*: *Arcadias* is accusative of *Arcadia* (the Arcadias), not *Arcadas*
+      "Arcadians". The English "beguile Arcadians" renders the sense the line needs; "Arcadian verses"
+      (*Arcadicis*) is the other possibility. Not emended.
+    - 1224A *Te Domini rerum, Virtutes atque Potestas, / Ordo colit*: *Ordo* is the subject of singular
+      *colit*, the names in apposition: "The order worships". *Princeps* (1224A) is "Prince", not
+      "Principality" (*Principatus* is not printed).
+    - 1224C *praefatibus*: not a regular form (*praefatis*); one reading only, rendered "aforesaid" (E12).
+    - 1226C *Dum memores coena Domini revocamus*: Floss prints *coena* (ablative) against Mai's *caenam*;
+      rendered "at the Lord's supper we call [them] back" (the object, *harum rerum*, understood).
+    - 1227C *Cui* (*Sic cod., Mai. Qui*): the printed *Cui* continues the poem's chain of relatives to Charles
+      but leaves *videt* without its subject; Mai's *Qui* construes. Pattern 18: "For whom [cj: *Cui*; read
+      *Qui*, "who"], dedicating … / Sees …".
+    - 1228D *Inclyte qui regum, te rex conservet*: *qui* is the second-person relative to the vocative ("Thou
+      who [art] renowned among kings"), as *Qui … statuis* two lines on; *rex* is God, "the King" (capital kept
+      as for a plain divine reference). The other construal, hyperbaton *qui regum … rex* "he who is king of
+      kings", is possible and was considered.
+    - 1229C *jam cuncta gubernat / Virtus, vita, salus*: the three nouns are the subject: "now there governs all
+      things / Power, life, salvation" (was "now he governs").
+    - 1231B and 1238B ὤν ὄντα τὰ εἰσίν: τὰ is relative (gloss *quae sunt quae subsistunt*): "the things that
+      are, which are".
+    - 1232B *Ambitur … φύσιν*: passive in form with an accusative; taken as deponent, "Goes about".
+    - 1233A *Fervida vis ignis nescit … frigus?*: no particle; it continues *Num*'s expected denial. Rendered
+      "Does … know no cold …?" so the negation stays on the verb and the rhetoric is not tipped (polarity
+      unchanged).
+    - 1235B *quae multo tempore quaerunt*: the printed ablative is "for a long time"; the English "what asks much
+      time" follows Floss's own note (*Sic, pro multa tempora*).
+    - 1236B *Hic θεῷ fert palmam … logya*: θεῷ as printed is a dative ("to God"); the tmesis reading of ruling 5
+      stands.
+    - 1238B, 1239A ζῇς: second singular (gloss *vivas*), a wish: "mayst thou live" (Pattern 17).
+    - 1239C Ἰωάννης ἦ κλέος ἐστίν: ἦ "truly".
+    - 1240B `[nt:]` *mavis*: singular, "thou wouldst rather" (Pattern 17).
+    - 1237 `[nt:]` *Martino διδασκάλῳ*: Labbe's own Greek word, translated in place, "Martin, a teacher" (ruling
+      1; ruling 6 keeps only the codex's readings and L-forms in Greek).
+
 ## LV1 moves
 
 Every English row holds words of its own Latin line. The longest moves are each two rows or fewer, inside
@@ -174,6 +217,10 @@ the sentence:
 - 1229B *strictisque catenis / Detentus*: "Held" stays in row 2.
 - 1230A–B *Agmina* is split "the ranks / Of the gods above".
 - 1234D *tua λείψανα sancta / Ornantis*: "He adorns" stays in row 2.
+- 1224D *Spiritus immundus nullam reperire quietem / Qua numquam potuit*: "could never find" moves up, "Any
+  rest" down; row 2 keeps *sed redit unde venit*.
+- 1235C–1236A *si planos carpere sensus / Possem tardiloquus*: "I could gather" moves up a row (LV2, blind-read
+  fixes); row 2 keeps "Slow of speech".
 
 No row ends up holding nothing of its own line.
 
