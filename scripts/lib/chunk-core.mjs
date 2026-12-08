@@ -12,7 +12,7 @@
 //   <pb n="0473A"/>  →  [0473A]        (column anchor, MUST survive translation verbatim;
 //                                       bare "1137" and nonstandard forms preserved verbatim too)
 //   <note>X</note>   →  [n: X]         (Migne's inline citation, MUST survive verbatim)
-//   <hi>/<emph>      →  *X*            (italic)
+//   <hi>/<emph>/<i>  →  *X*            (italic)
 //   <list>/<item>    →  markdown "- " lines
 //   <head>           →  "## " heading lines (first head of a unit = unit head)
 //   <l>              →  line break (verse)
@@ -196,7 +196,7 @@ export function chunkWork({ xml, work, textRec, idno, target = 1200, max = 1600,
     s = s
       .replace(/<pb n="([^"]+)"\s*\/>/g, '[$1]')
       // <emph> wrapping a <hi> or <note> is a no-op wrapper, not italics
-      .replace(/<emph>([\s\S]*?)<\/emph>/g, (_, h) => /<hi>|<note/.test(h) ? h
+      .replace(/<emph>([\s\S]*?)<\/emph>/g, (_, h) => /<hi>|<i>|<note/.test(h) ? h
         : verse?.boldNumerals && /^\s*\d+\s*$/.test(h) ? `**${h.trim()}**`
         : `*${h.replace(/\s+/g, ' ').trim()}*`);
     // notes innermost-first (flattens nesting into sibling markers)
@@ -206,7 +206,8 @@ export function chunkWork({ xml, work, textRec, idno, target = 1200, max = 1600,
       s = s.replace(/<note[^>]*>((?:(?!<note)[\s\S])*?)<\/note>/g, (_, n) => cleanNoteContent(n));
     } while (s !== prev);
     s = s
-      .replace(/<hi>([\s\S]*?)<\/hi>/g, (_, h) => `*${h.replace(/\s+/g, ' ').trim()}*`)
+      // <i>…</i> (the 21xxx PL series' italics; 2026-12-08) is carried exactly as <hi> is.
+      .replace(/<(hi|i)>([\s\S]*?)<\/\1>/g, (_, t, h) => `*${h.replace(/\s+/g, ' ').trim()}*`)
       // safety net: strip any unhandled tag rather than leak it, but log it
       .replace(/<\/?([a-zA-Z][\w-]*)\b[^>]*>/g, (m, tag) => { unknownTagsSeen.add(tag); return ' '; })
       // markup-significant entities decode LAST, once every real tag is gone, so a

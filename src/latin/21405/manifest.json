@@ -9,7 +9,7 @@
   "volume": 122,
   "colFirst": "0267D",
   "colLast": "0284A",
-  "sourceWords": 4907,
+  "sourceWords": 4932,
   "sourceNotes": 0,
   "sourcePbMarks": 60,
   "chunkCount": 5,
@@ -30,16 +30,16 @@
       "colLast": "0272B",
       "heads": [
         "INCIPIT PROLOGUS JOANNIS SCOTI IN MYSTICAM THEOLOGIAM BEATI DIONYSII EPISCOPI. PROLOGUS.",
-        "INCIPIT LIBER S[UPER] MYSTICA THEOLOGIA . TEXTUS CUM GLOSSIS.",
+        "*INCIPIT LIBER S[UPER] MYSTICA THEOLOGIA*. *TEXTUS CUM GLOSSIS.*",
         "CAPITULUM I.",
         "TEXTUS.",
         "GLOSSA.",
         "TEXTUS.",
         "GLOSSA."
       ],
-      "words": 1175,
+      "words": 1193,
       "noteCount": 0,
-      "incipit": "In prologo super librum de divinis nominibus dicitur,"
+      "incipit": "JOANNIS SCOTI EXPOSITIONES SEU GLOSSAE IN MYSTICAM THEOLOGIAM"
     },
     {
       "workIdno": 21520,
@@ -64,9 +64,9 @@
         "GLOSSA.",
         "TEXTUS.",
         "GLOSSA.",
-        "CAPITULUM II. Quomodo oportet uniri et hymnos referre omnium causae et super omnia."
+        "CAPITULUM II. *Quomodo oportet uniri et hymnos referre omnium causae et super omnia.*"
       ],
-      "words": 1194,
+      "words": 1191,
       "noteCount": 0,
       "incipit": "§ 2. Vide autem, ut nullus indoctorum ista"
     },
@@ -91,14 +91,14 @@
         "GLOSSA.",
         "TEXTUS.",
         "GLOSSA.",
-        "CAPITULUM III. Quae sunt cataphaticae, id est, affirmativae theologiae; et quae sunt apophaticae , id est, negativae.",
+        "CAPITULUM III. *Quae sunt cataphaticae, id est, affirmativae theologiae; et quae sunt apophaticae* , *id est, negativae.*",
         "TEXTUS.",
         "TITULUS HUJUS CAPITULI.",
         "TEXTUS.",
         "GLOSSA",
         "TEXTUS."
       ],
-      "words": 1187,
+      "words": 1175,
       "noteCount": 0,
       "incipit": "§ 1. In hac superlucenti caligine nos fieri"
     },
@@ -118,11 +118,11 @@
       "colLast": "0282A",
       "heads": [
         "GLOSSA.",
-        "CAPITULUM IV. Quod nihil est sensibilium omnis sensibilis per excellentiam causalis.",
+        "CAPITULUM IV. *Quod nihil est sensibilium omnis sensibilis per excellentiam causalis.*",
         "EXPOSITIO TITULI.",
         "TEXTUS.",
         "GLOSSA.",
-        "CAPITULUM V. Quod nihil est intelligibilium omnis intelligibilis per excellentiam causalis .",
+        "CAPITULUM V. *Quod nihil est intelligibilium omnis intelligibilis per excellentiam causalis* .",
         "EXPOSITIO TITULI.",
         "TEXTUS."
       ],
@@ -147,9 +147,24 @@
       "heads": [
         "GLOSSA."
       ],
-      "words": 443,
+      "words": 444,
       "noteCount": 0,
       "incipit": "Sensus talis est: Inchoantes denuo negationes ab altioribus"
     }
-  ]
+  ],
+  "plateNotes": {
+    "source": "data/plate-notes/21405.tsv",
+    "rows": 147,
+    "injected": 147,
+    "byLayer": {
+      "cn": 0,
+      "vl": 140,
+      "fn": 1,
+      "vl-prose": 6
+    },
+    "trimmedAnchor": 1,
+    "headAnchored": 0,
+    "skipped": 0,
+    "sequenceOk": true
+  }
 }

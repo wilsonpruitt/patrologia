@@ -105,7 +105,7 @@ const APPARATUS = /\[(?:[0-9]{3,5}[A-D]?|n: [^\]]*|nt: [^\]]*|f: [^\]]*|cn: [^\]
 // spacing before ; : ? » and the TEI does not, and an anchor read off the plate carries
 // his spacing. Matching on letters alone removes a whole class of false misses that have
 // nothing to do with the reading.
-function searchView(body) {
+function searchView(body, noStars = false) {
   const skip = new Uint8Array(body.length);
   for (const m of body.matchAll(APPARATUS)) skip.fill(1, m.index, m.index + m[0].length);
   // The frontmatter repeats heads[] and the incipit, so a note keyed inside a head or a
@@ -113,7 +113,7 @@ function searchView(body) {
   if (body.startsWith('---\n')) { const end = body.indexOf('\n---\n', 4); if (end > 0) skip.fill(1, 0, end + 5); }
   let view = '', map = [];
   for (let i = 0; i < body.length; i++) {
-    if (skip[i] || /\s/.test(body[i])) continue;
+    if (skip[i] || /\s/.test(body[i]) || (noStars && body[i] === '*')) continue;
     view += body[i]; map.push(i);
   }
   return { view: fold(view), map };
@@ -133,7 +133,7 @@ for (const [i, line] of lines.slice(1).entries()) {
   const [page, col, note_no, note_text, anchor_words, anchor_in_our_latin, layerCell] = line.split('\t');
   const layer = (hasLayer && (layerCell || '').trim()) || 'cn';
   if (!LAYERS.has(layer)) layerErrors.push(`line ${i + 2}: layer "${layer}" is not cn / vl / fn`);
-  else if ((layer === 'vl' || layer === 'vl-prose') && !/^[0-9]+$/.test(note_no)) layerErrors.push(`line ${i + 2}: a [vl:] key is Floss's raised number, not "${note_no}"`);
+  else if ((layer === 'vl' || layer === 'vl-prose') && !/^[0-9]+\*?$/.test(note_no)) layerErrors.push(`line ${i + 2}: a [vl:] key is Floss's raised number (optionally starred, e.g. 14*: outside any sequence), not "${note_no}"`);
   else if (layer === 'fn' && !/^[a-z]$/.test(note_no)) layerErrors.push(`line ${i + 2}: an [fn:] key is Floss's raised letter, not "${note_no}"`);
   rows.push({ line: i + 2, page, col, note_no, note_text, anchor: anchor_words || '', found: (anchor_in_our_latin || '').trim(), layer });
 }
@@ -227,19 +227,27 @@ for (const r of rows) {
     if (!windows.some(w => w.key === key)) windows.push({ key, p, s, k });
   }
 
-  let hits = [], used = null;
-  for (const w of windows) {
-    const target = norm(w.p.join(' ') + w.s.join(' '));
+  // ⭐ Italics (2026-12-08): the chunker now carries <i> as *…*, so a work chunked before that fix
+  // and read against its italic-less Latin (21405) has anchors with no asterisks where the chunk
+  // has them. Pass 1 is the exact search, unchanged; ONLY if it finds no unique site does pass 2
+  // retry with `*` ignored on both sides. The marker then goes after any closing `*` that follows.
+  let hits = [], used = null, starPass = false;
+  for (const pass of [false, true]) {
+   if (used) break;
+   starPass = pass;
+   for (const w of windows) {
+    const target = norm(w.p.join(' ') + w.s.join(' ')).replace(pass ? /\*/g : /(?!)/g, '');
     // where the marker belongs inside `target`: after the left window, or — with no left
     // window at all — after the first word of the right one (the word the note names).
-    const cut = headAnchored ? norm(w.s[0]).length : norm(w.p.join(' ')).length;
+    const cut = (headAnchored ? norm(w.s[0]) : norm(w.p.join(' '))).replace(pass ? /\*/g : /(?!)/g, '').length;
     hits = [];
     for (const [f, body] of bodies) {
-      const { view, map } = searchView(body);
+      const { view, map } = searchView(body, pass);
       let at = view.indexOf(target);
       while (at !== -1) { hits.push({ f, orig: map[at + cut - 1] + 1 }); at = view.indexOf(target, at + 1); }
     }
     if (hits.length === 1) { used = w; break; }
+   }
   }
   if (!used) {
     skipped.push({ ...r, why: hits.length === 0 ? 'anchor phrase not found in the Latin chunks (our text and the plate reading may differ — adjudicate, do not guess)' : `anchor phrase occurs ${hits.length}× — ambiguous` });
@@ -247,8 +255,10 @@ for (const r of rows) {
   }
   if (headAnchored) headPlaced.push({ ...r, word: used.s[0] });
   else if (used.k !== Infinity) trimmed.push({ ...r, k: used.k });
-  const { f, orig } = hits[0];
+  const { f } = hits[0];
+  let { orig } = hits[0];
   const body = bodies.get(f);
+  if (starPass) while (body[orig] === '*') orig++;
   // Marker syntax across this corpus is [x: …] with NO nested brackets — every reader of
   // it, here and in the builders, stops at the first ]. Some plate rows carry a bracketed
   // aside from the reader ("F. *spr*  [TRUNCATED ON THE PLATE …]"), which would truncate

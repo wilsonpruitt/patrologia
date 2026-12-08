@@ -114,7 +114,7 @@ for (const c of manifest.chunks) {
   // So the split is by WHAT THE NOTE SAYS, not by which glyph keys it: numbered conjectures
   // stay Latin-only; the asterisk and letter layers get a translated [nt: …] twin.
   // A [vl:] joins only when its key carries `+` (a prose variant note, Wilson 2026-09-17); a bare reading stays Latin-only.
-  const inSequence = n => n.kind === 'vl' ? /^[0-9]+\+\s*\|/.test(n.text) : (n.kind !== 'cn' || /^(?:\*{1,3}|[a-z])\s*\|/.test(n.text));
+  const inSequence = n => n.kind === 'vl' ? /^[0-9]+\*?\+\s*\|/.test(n.text) : (n.kind !== 'cn' || /^(?:\*{1,3}|[a-z])\s*\|/.test(n.text));
   const latNotes = [...lat.body.matchAll(anyNoteRe)].map(m => ({ kind: m[1], text: m[2].replace(/\s+/g, ' ').trim() })).filter(inSequence);
   const engNotes = [...eng.body.matchAll(anyNoteRe)].map(m => ({ kind: m[1], text: m[2].replace(/\s+/g, ' ').trim() })).filter(n => n.kind !== 'vl');
 
@@ -214,7 +214,7 @@ for (const c of manifest.chunks) {
   if (/\[(?:vl|fn): /.test(eng.body))
     errs.push(`${name}: [vl:]/[fn:] marker found in the ENGLISH chunk — Floss's apparatus belongs to the Latin only (a NOTAE's English is [nt: …])`);
   for (const m of [...lat.body.matchAll(vlRe)])
-    if (!/^[0-9]+\+? \| \S/.test(m[1])) errs.push(`${name}: [vl: ${m[1]}] is malformed — the form is [vl: <Floss's raised number>[+ if prose] | <his note>]`);
+    if (!/^[0-9]+\*?\+? \| \S/.test(m[1])) errs.push(`${name}: [vl: ${m[1]}] is malformed — the form is [vl: <Floss's raised number>[+ if prose] | <his note>]`);
   for (const m of [...lat.body.matchAll(fnRe)])
     if (!/^[a-z] \| \S/.test(m[1])) errs.push(`${name}: [fn: ${m[1]}] is malformed — the form is [fn: <Floss's raised letter> | <his note>]`);
 

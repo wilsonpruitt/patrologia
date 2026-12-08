@@ -152,7 +152,7 @@ for (const c of manifest.chunks) {
   // as prose (2026-09-19). So walk both sequences together, as verify-english.mjs pairs them,
   // and index the prose set by the Latin [n:] ordinal, which is what routeNote counts.
   const latBody = stripMarkers(fs.readFileSync(path.join(latDir, `${String(c.chunk).padStart(4, '0')}.md`), 'utf8').replace(/^---\n[\s\S]*?\n---\n/, ''));
-  const inSeq = m => m[1] === 'n' || m[1] === 'fn' || (m[1] === 'cn' && /^(?:\*{1,3}|[a-z])\s*\|/.test(m[2])) || (m[1] === 'vl' && /^[0-9]+\+\s*\|/.test(m[2]));
+  const inSeq = m => m[1] === 'n' || m[1] === 'fn' || (m[1] === 'cn' && /^(?:\*{1,3}|[a-z])\s*\|/.test(m[2])) || (m[1] === 'vl' && /^[0-9]+\*?\+\s*\|/.test(m[2]));
   const latSeq = [...latBody.matchAll(/\[(n|cn|fn|vl): ([^\]]*)\]/g)].filter(inSeq).map(m => m[1]);
   const engSeq = [...body.matchAll(/\[(n|nt): ([^\]]*)\]/g)].map(m => m[1]);
   let nOrd = 0;

@@ -1,0 +1,33 @@
+{
+ "note": "Corrections to the Corpus Corporum TEI for 21405 (Ps.-Eriugena, Expositiones in Mysticam theologiam, PL 122), applied by chunk-work.mjs BEFORE the transform. Corrections to the DIGITIZATION only. Merged 2026-12-08 from stint E1 (data/briefs/21405-PENDING-TEI-PATCHES-0000.md). NOT filed: 0282D 'nec es aliquid' (both copies print es, a misprint; the TEI's est is the only sense; a patch toward a misprint helps no reader).",
+ "patches": [
+  {
+   "work": "21405 Ps.-Eriugena, Expositiones in Mysticam theologiam S. Dionysii (PL 122)",
+   "col": "0267D",
+   "find": "<div1>\n        <head>INCIPIT PROLOGUS",
+   "replace": "<div1>\n<head type=\"book-title\">JOANNIS SCOTI EXPOSITIONES SEU GLOSSAE IN MYSTICAM THEOLOGIAM SANCTI DIONYSII.</head>\n<head type=\"book-title\">Ex cod. ms. hist. eccl. bibl. Caesar. Vindob. 136, membran., sec. XIV, pessime exarato.</head>\n        <head>INCIPIT PROLOGUS",
+   "why": "TEXT LOST FROM THE DIGITIZATION + FRONT MATTER TO HEADS (Wilson's ruling 2026-09-17; precedent 9176, 9181). Floss's title and source line stand at the top of col. 267/268 above the INCIPIT and are absent from the TEI. Read at archive n170 and Princeton PA267. The shelfmark digits 136 are not settled at digit level on either witness. The line is also the work's attribution evidence (one 14th-century Vienna codex, 'pessime exarato', under the title Joannis Scoti)."
+  },
+  {
+   "work": "21405 Ps.-Eriugena, Expositiones in Mysticam theologiam S. Dionysii (PL 122)",
+   "col": "0275B",
+   "find": "et subrahitur ab",
+   "replace": "et subtrahitur ab",
+   "why": "PLATE READ 2026-12-08: archive n174 (left column, band B) and Princeton PA275 both print subtrahitur. The twin's subrahitur is not a word: digitization slip (E11)."
+  },
+  {
+   "work": "21405 Ps.-Eriugena, Expositiones in Mysticam theologiam S. Dionysii (PL 122)",
+   "col": "0278A",
+   "find": "processio juxto illud",
+   "replace": "processio juxta illud",
+   "why": "PLATE READ 2026-12-08: archive n175 (right column, band A) and Princeton PA277 both print juxta. juxto is not a word: digitization slip (E11)."
+  },
+  {
+   "work": "21405 Ps.-Eriugena, Expositiones in Mysticam theologiam S. Dionysii (PL 122)",
+   "col": "0282C",
+   "find": "nec est scientia, non est cognoscibilis",
+   "replace": "nec est scientia, quia non est cognoscibilis",
+   "why": "PLATE READ 2026-12-08: archive n177 (right column, band C) and Princeton PA281 both print 'nec est scientia, quia non est cognoscibilis', the same quia pattern as every neighbouring clause. The twin dropped a word."
+  }
+ ]
+}

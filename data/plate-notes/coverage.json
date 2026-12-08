@@ -1743,32 +1743,62 @@
    "result": "Checked zero on every layer (numbered, asterisk, letter). No figures (letter schemes and set-off lists are text). One Greek phrase (841C) = TEI. Plate paragraphs = the TEI's (three indented openings; the rest are lists)."
   },
   {
-     "idno": "7789",
-     "series": "pl",
-     "volume": 64,
-     "tier": 3,
-     "coverage": "full",
-     "notes_recovered": 0,
-     "notes_placed": 0,
-     "columns": "9A-70D (whole work)",
-     "method": "Every plate page read, 2026-12-03, by the C6a stint, corners first on every page. Our scan raw/scans/pl064/pl064.pdf: p9 = 9/10, p10-p18 page = (col + 9)/2, LEAF FOR COLS 29/30 MISSING (read on second printing w2 p19 and third copy w3 p21), p19-p38 page = (col + 7)/2. Second printing raw/scans/pl064-w2 page = (col + 9)/2 throughout.",
-     "result": "Checked zero on every layer (numbered, asterisk, letter). Two figures (f01 Porphyry's tree p24; f02 the arcs of the ten differences p35) in data/plate-figures/7789. Speaker turns run on inside paragraphs on the plate. One paragraph break patched (49C)."
+   "idno": "7789",
+   "series": "pl",
+   "volume": 64,
+   "tier": 3,
+   "coverage": "full",
+   "notes_recovered": 0,
+   "notes_placed": 0,
+   "columns": "9A-70D (whole work)",
+   "method": "Every plate page read, 2026-12-03, by the C6a stint, corners first on every page. Our scan raw/scans/pl064/pl064.pdf: p9 = 9/10, p10-p18 page = (col + 9)/2, LEAF FOR COLS 29/30 MISSING (read on second printing w2 p19 and third copy w3 p21), p19-p38 page = (col + 7)/2. Second printing raw/scans/pl064-w2 page = (col + 9)/2 throughout.",
+   "result": "Checked zero on every layer (numbered, asterisk, letter). Two figures (f01 Porphyry's tree p24; f02 the arcs of the ten differences p35) in data/plate-figures/7789. Speaker turns run on inside paragraphs on the plate. One paragraph break patched (49C)."
   },
   {
-     "idno": "7787",
-     "series": "pl",
-     "volume": 64,
-     "tier": 3,
-     "coverage": "full",
-     "notes_recovered": 1,
-     "notes_placed": 1,
-     "columns": "761C-832A (whole work: Introductio ad syllogismos categoricos 761C-794B + De syllogismo categorico libri II 793C-832A)",
-     "method": "Every plate page read, 2026-12-04, by the C7a stint, corners first on every page. Our scan raw/scans/pl064/pl064.pdf p386-p421, page = (col + 11)/2, no leaf missing. Second printing raw/scans/pl064-w2 page = (col - 7)/2 to col 774, then (col - 9)/2; that copy LACKS the 775/776 leaf.",
-     "result": "Asterisk layer: 1 note (794C, p402, after acquiescent;), injected. Numbered and letter layers: checked zero. Two figures (f01 typeset square of opposition p393; f02 woodcut square p405) in data/plate-figures/7787. Four broken TEI tables rebuilt from the plate."
+   "idno": "7787",
+   "series": "pl",
+   "volume": 64,
+   "tier": 3,
+   "coverage": "full",
+   "notes_recovered": 1,
+   "notes_placed": 1,
+   "columns": "761C-832A (whole work: Introductio ad syllogismos categoricos 761C-794B + De syllogismo categorico libri II 793C-832A)",
+   "method": "Every plate page read, 2026-12-04, by the C7a stint, corners first on every page. Our scan raw/scans/pl064/pl064.pdf p386-p421, page = (col + 11)/2, no leaf missing. Second printing raw/scans/pl064-w2 page = (col - 7)/2 to col 774, then (col - 9)/2; that copy LACKS the 775/776 leaf.",
+   "result": "Asterisk layer: 1 note (794C, p402, after acquiescent;), injected. Numbered and letter layers: checked zero. Two figures (f01 typeset square of opposition p393; f02 woodcut square p405) in data/plate-figures/7787. Four broken TEI tables rebuilt from the plate."
   },
-  {"idno": "7774", "series": "pl", "volume": 64, "tier": 3, "coverage": "full", "notes_recovered": 1, "notes_placed": 1, "columns": "639A-712C (whole work)", "method": "Every plate page read, 2026-12-04, by the C8a stint, corners first on every page. Our scan raw/scans/pl064/pl064.pdf p325-p361, page = (col + 11)/2. Numbered 0, letter 0, asterisk 1 (696C, p353; 'mendo' worn on our scan, clean on the second printing p344)."},
-   {"idno": "7777", "series": "pl", "volume": 64, "tier": 3, "coverage": "full", "notes_recovered": 0, "notes_placed": 0, "columns": "71A-158D (whole work)", "method": "Every plate page read, 2026-12-04, by the C9a stint, corners first on every page. Our scan raw/scans/pl064/pl064.pdf p39-p82, page = (col + 7)/2. Numbered, asterisk and letter layers: checked zero. Two figures (f01 Porphyry's tree p55 103B; f02 letter fans p77 148B) in data/plate-figures/7777."},
-   {"idno": "7775", "series": "pl", "volume": 64, "tier": 3, "coverage": "full", "notes_recovered": 0, "notes_placed": 0, "columns": "909D-1008C (whole work)", "method": "Every plate page read, 2026-12-04, by the C10a stint, corners first on every page. Our scan raw/scans/pl064/pl064.pdf p460-p511: (col + 11)/2 to col 1002, but pp. 497-500 and 507-508 are duplicate leaves and cols 983-990 are MISSING; those read on the third copy raw/scans/pl064-w3 (first printing, (col + 13)/2, pp. 498-501). Numbered, letter and asterisk layers: checked zero. No figures, no Greek type."},
+  {
+   "idno": "7774",
+   "series": "pl",
+   "volume": 64,
+   "tier": 3,
+   "coverage": "full",
+   "notes_recovered": 1,
+   "notes_placed": 1,
+   "columns": "639A-712C (whole work)",
+   "method": "Every plate page read, 2026-12-04, by the C8a stint, corners first on every page. Our scan raw/scans/pl064/pl064.pdf p325-p361, page = (col + 11)/2. Numbered 0, letter 0, asterisk 1 (696C, p353; 'mendo' worn on our scan, clean on the second printing p344)."
+  },
+  {
+   "idno": "7777",
+   "series": "pl",
+   "volume": 64,
+   "tier": 3,
+   "coverage": "full",
+   "notes_recovered": 0,
+   "notes_placed": 0,
+   "columns": "71A-158D (whole work)",
+   "method": "Every plate page read, 2026-12-04, by the C9a stint, corners first on every page. Our scan raw/scans/pl064/pl064.pdf p39-p82, page = (col + 7)/2. Numbered, asterisk and letter layers: checked zero. Two figures (f01 Porphyry's tree p55 103B; f02 letter fans p77 148B) in data/plate-figures/7777."
+  },
+  {
+   "idno": "7775",
+   "series": "pl",
+   "volume": 64,
+   "tier": 3,
+   "coverage": "full",
+   "notes_recovered": 0,
+   "notes_placed": 0,
+   "columns": "909D-1008C (whole work)",
+   "method": "Every plate page read, 2026-12-04, by the C10a stint, corners first on every page. Our scan raw/scans/pl064/pl064.pdf p460-p511: (col + 11)/2 to col 1002, but pp. 497-500 and 507-508 are duplicate leaves and cols 983-990 are MISSING; those read on the third copy raw/scans/pl064-w3 (first printing, (col + 13)/2, pp. 498-501). Numbered, letter and asterisk layers: checked zero. No figures, no Greek type."
+  },
   {
    "idno": "7782",
    "series": "pl",
@@ -1850,6 +1880,15 @@
    "verified": "2026-12-08",
    "notes_recovered": 45,
    "notes_placed": 45
+  },
+  {
+   "idno": "21405",
+   "series": "pl",
+   "volume": 122,
+   "tier": 3,
+   "coverage": "full",
+   "notes_recovered": 147,
+   "notes_placed": 147
   }
  ],
  "fields": {

@@ -33728,6 +33728,136 @@
      "found": "CHECKED ZERO divergences. 'Quid enim ... poterit.' ends with a full stop on the plate, as in the twin. 'quantum possibile, est animae' comma as in the twin. NOTA a (the only one under 9183's text on this leaf) read, key at 'docentes' (1222A). The rest of the leaf is the Versus (a different work) and its own apparatus; not read for this stint."
     }
    ]
+  },
+  "21405": {
+   "series": "pl",
+   "volume": 122,
+   "scan": "archive.org patrologiaecurs113unkngoog, https://archive.org/download/patrologiaecurs113unkngoog/page/n<LEAF>.jpg (4309x6684). One leaf at a time to the stint scratchpad, cropped locally with PIL, leaf and crops deleted after use.",
+   "page_map": "leaf = (odd column + 73)/2 HOLDS throughout: n170=267/268, n171=269/270, n172=271/272, n173=273/274, n174=275/276, n175=277/278, n176=279/280, n177=281/282, n178=283/284. Corners read on every leaf.",
+   "second_witness": "Google Books Princeton YkVOAAAAYAAJ (never q2mQHvy4_usC), signed src via jscmd=click3 (src already carries zoom=3; adding another zoom returns a placeholder), fresh cookie jar per page, 575 px. Word/punctuation level only. PA267, 269, 271, 273, 275, 277, 279, 281, 283 fetched; every patch site and every VL foot confirmed there.",
+   "note": "Stint E1 plate reads for 21405 (chunks 0000-0004, cols 0267D-0284A, the whole work). Merge into data/plate-reads.json works.21405.reads[]. Floss rows in data/briefs/21405-PLATE-NOTES-0000.tsv (147 rows in data/plate-notes/21405.tsv: 140 vl, 6 vl-prose, 1 fn, incl. the five starred keys 14*, 5*, 22*, 13*, 17*, placed once the injector accepted N*). Merged 2026-12-08.",
+   "reads": [
+    {
+     "from": "0267D",
+     "to": "0268D",
+     "depth": "full",
+     "date": "2026-12-08",
+     "page": "n170",
+     "source": "archive n170, corners 267/268 read; Princeton YkVOAAAAYAAJ PA267 second witness. The 267-268 seam: 9181 ends in col 268A; 21405 begins below its title block. Both columns read in four strips each at 0.5x; VL foot cropped full width in two halves at 0.65x, keys zoomed where needed.",
+     "found": "Book-title banner JOANNIS SCOTI / EXPOSITIONES SEU GLOSSAE / IN MYSTICAM THEOLOGIAM SANCTI DIONYSII. / Ex cod. ms. hist. eccl. bibl. Caesar. Vindob. 136, membran., sec. XIV, pessime exarato. ABSENT from the twin: patch proposed (digits 136 not settled at digit level). Text otherwise checked zero word divergences. VL keys 1-2 placed (21405's only; the keys above the seam belong to 9181 and were not taken). NOTAE: checked zero."
+    },
+    {
+     "from": "0269A",
+     "to": "0270D",
+     "depth": "full",
+     "date": "2026-12-08",
+     "page": "n171",
+     "source": "archive n171, corners 269/270 read; Princeton YkVOAAAAYAAJ PA269 second witness. Both columns read in four strips each at 0.5x; VL foot cropped full width in two halves at 0.65x, keys zoomed where needed.",
+     "found": "CHECKED ZERO word divergences. VL keys 1-22 placed; starred key 14* read but NOT placeable (injector requires numeric vl keys): see unplaced_starred_keys. Notes 12 and 17 print 'cor.' for 'cod.'. Letters not settled: 8 *m̄? iii?*, 21 *intelligi[?]*. NOTAE: checked zero."
+    },
+    {
+     "from": "0271A",
+     "to": "0272D",
+     "depth": "full",
+     "date": "2026-12-08",
+     "page": "n172",
+     "source": "archive n172, corners 271/272 read; Princeton YkVOAAAAYAAJ PA271 second witness. Both columns read in four strips each at 0.5x; VL foot cropped full width in two halves at 0.65x, keys zoomed where needed.",
+     "found": "Archive 'impetretur, Et' (0271A) is a blot; Princeton reads 'impetretur. Et' = twin. 0272A *conanime* printed on both copies = twin (crux, not patch). VL keys 1-25 placed (9 kept Latin-only, apparatus form); starred 5* and 22* NOT placeable: see unplaced_starred_keys. Greek accents of note 8 not settled. NOTAE: checked zero."
+    },
+    {
+     "from": "0273A",
+     "to": "0274D",
+     "depth": "full",
+     "date": "2026-12-08",
+     "page": "n173",
+     "source": "archive n173, corners 273/274 read; Princeton YkVOAAAAYAAJ PA273 second witness. Both columns read in four strips each at 0.5x; VL foot cropped full width in two halves at 0.65x, keys zoomed where needed.",
+     "found": "CHECKED ZERO word divergences. VL keys 1-21 placed (9, '*Glossa* om., add. ex conj.', on the GLOSSA head). Letters not settled: 3 *t[?] iicium*, 15 *et ad[?] verbum*; 7 broken across a line; 8 printed 'Cor.'. NOTAE: checked zero."
+    },
+    {
+     "from": "0275A",
+     "to": "0276D",
+     "depth": "full",
+     "date": "2026-12-08",
+     "page": "n174",
+     "source": "archive n174, corners 275/276 read; Princeton YkVOAAAAYAAJ PA275 second witness. Both columns read in four strips each at 0.5x; VL foot cropped full width in two halves at 0.65x, keys zoomed where needed.",
+     "found": "0275B plate *subtrahitur* (both copies) vs twin *subrahitur*: patch proposed. VL keys 1-18 placed; 1 and 4 are sentences (vl-prose, English [nt:] written). Letters not settled: 3 *ut[?]q*, 17 *ultimi[s?]*, 18 *excuntibus*. NOTAE: checked zero."
+    },
+    {
+     "from": "0277A",
+     "to": "0278D",
+     "depth": "full",
+     "date": "2026-12-08",
+     "page": "n175",
+     "source": "archive n175, corners 277/278 read; Princeton YkVOAAAAYAAJ PA277 second witness. Both columns read in four strips each at 0.5x; VL foot cropped full width in two halves at 0.65x, keys zoomed where needed.",
+     "found": "0278A plate *juxta* (both copies) vs twin *juxto*: patch proposed. 0278C « Vestitus pondere » printed so on both copies. VL keys 1-23 placed; starred 13* and 17* NOT placeable: see unplaced_starred_keys. Letters not settled: 17 *isupcoibz̄*, 20 *a[d?] designan[d?]um* (faint on both copies); Greek accents of 7 and 14 not settled. NOTAE: checked zero."
+    },
+    {
+     "from": "0279A",
+     "to": "0280D",
+     "depth": "full",
+     "date": "2026-12-08",
+     "page": "n176",
+     "source": "archive n176, corners 279/280 read; Princeton YkVOAAAAYAAJ PA279 second witness. Both columns read in four strips each at 0.5x; VL foot cropped full width in two halves at 0.65x, keys zoomed where needed.",
+     "found": "CHECKED ZERO word divergences (0279C leader dots '. . . . .' as the twin). VL keys 1-19 placed; 9, 10, 17 are sentences (vl-prose, English [nt:] written); 12 printed 'Corr.' without 'cod.' on both copies; raised letters of 13 (*p°*, *pʳ*) not settled. NOTAE: checked zero."
+    },
+    {
+     "from": "0281A",
+     "to": "0282D",
+     "depth": "full",
+     "date": "2026-12-08",
+     "page": "n177",
+     "source": "archive n177, corners 281/282 read; Princeton YkVOAAAAYAAJ PA281 second witness. Both columns read in four strips each at 0.5x; VL foot cropped full width in two halves at 0.65x, keys zoomed where needed.",
+     "found": "0282C plate *nec est scientia, quia non est cognoscibilis* (both copies) vs twin without *quia*: patch proposed. 0282D plate *nec es aliquid* (both copies) vs twin *est*: noted, not filed. VL keys 1-9 placed; 8 is a sentence (vl-prose). NOTAE: ONE, key a (*Capitulum V* om. cod.) on the CAPITULUM V head, placed as fn; English [nt:] written."
+    },
+    {
+     "from": "0283A",
+     "to": "0284A",
+     "depth": "full",
+     "date": "2026-12-08",
+     "page": "n178",
+     "source": "archive n178, corners 283/284 read; Princeton YkVOAAAAYAAJ PA283 second witness. 21405 occupies cols 283A and 284A only. Both columns read in four strips each at 0.5x; VL foot cropped full width in two halves at 0.65x, keys zoomed where needed.",
+     "found": "CHECKED ZERO word divergences; *Explicit opus multum utile, et obscurum valde.* italic on both copies. VL keys 1-2 placed (21405's line, above the rule). Everything below the double rule (9182, Homilia in prologum S. Evangelii secundum Joannem, its VL and NOTAE) belongs to the next work and was not taken. NOTAE for 21405: checked zero."
+    }
+   ],
+   "variae_lectiones": "see data/briefs/21405-PLATE-NOTES-0000.tsv (142 rows: n170 1-2, n171 1-22, n172 1-25, n173 1-21, n174 1-18, n175 1-23, n176 1-19, n177 1-9 + NOTA a, n178 1-2; all placed in the dry run). The five starred keys (n171 14*; n172 5*, 22*; n175 13*, 17*) are rows of the TSV too: 147 in all.",
+   "floss_notae": [
+    {
+     "leaf": "n170",
+     "status": "CHECKED ZERO: no NOTAE rule for 21405 (foot cropped full width)."
+    },
+    {
+     "leaf": "n171",
+     "status": "CHECKED ZERO: no NOTAE rule for 21405 (foot cropped full width)."
+    },
+    {
+     "leaf": "n172",
+     "status": "CHECKED ZERO: no NOTAE rule for 21405 (foot cropped full width)."
+    },
+    {
+     "leaf": "n173",
+     "status": "CHECKED ZERO: no NOTAE rule for 21405 (foot cropped full width)."
+    },
+    {
+     "leaf": "n174",
+     "status": "CHECKED ZERO: no NOTAE rule for 21405 (foot cropped full width)."
+    },
+    {
+     "leaf": "n175",
+     "status": "CHECKED ZERO: no NOTAE rule for 21405 (foot cropped full width)."
+    },
+    {
+     "leaf": "n176",
+     "status": "CHECKED ZERO: no NOTAE rule for 21405 (foot cropped full width)."
+    },
+    {
+     "leaf": "n177",
+     "status": "ONE NOTA: a, '*Capitulum V* om. cod.', at CAPITULUM V (0281B); fn row, English [nt:] written."
+    },
+    {
+     "leaf": "n178",
+     "status": "CHECKED ZERO for 21405: the NOTAE rule on this leaf belongs to 9182 below the double rule, not taken."
+    }
+   ]
   }
  }
 }
