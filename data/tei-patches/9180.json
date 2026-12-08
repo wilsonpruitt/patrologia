@@ -1,0 +1,243 @@
+{
+ "note": "Corrections to the Corpus Corporum TEI for 9180 (Eriugena, Expositiones super Ierarchiam caelestem, PL 122), applied by chunk-work.mjs BEFORE the transform. Corrections to the DIGITIZATION only. Merged 2026-12-08 from stints A-G (data/briefs/9180-PENDING-TEI-PATCHES-{0000,0005,0010,0015,0019,0023,0029}.md): banner + 33 patches. NOT filed (coordinator DECLINE): 0227D impendent->impendunt (one legible copy, both forms construe; crux), 0241A 'Propter, quod' comma (recorded on one copy only), 0243A nou/non (copies differ; crux). Other sites (0147A, 0149D, 0148B, 0153C, 0202B, 0215A, 0218C, 0203A, 0220C, 0251B, 0252C ...) are cruces only, see src/english/9180/cruces.md.",
+ "patches": [
+  {
+   "work": "9180 Expositiones super Ierarchiam caelestem S. Dionysii (PL 122)",
+   "col": "0125C",
+   "find": "<head>Expositiones super Ierarchiam caelestem S. Dionysii</head>\n\n<table>",
+   "replace": "<head>Expositiones super Ierarchiam caelestem S. Dionysii</head>\n<head type=\"book-title\">JOANNIS SCOTI EXPOSITIONES SUPER IERARCHIAM CAELESTEM S. DIONYSII.</head>\n\n<table>",
+   "why": "TEXT LOST FROM THE DIGITIZATION (E13 heads ruling; 21405 and 9174 banner precedents). Plate n99 (Princeton PA125 the same) prints the three title lines centred below the end of Schlueter's preface, above the sigla table. Kept as a second head UNDER Corpus Corporum's own work-title head (stint A's proposal); both sit in the one div1 unit, so the chunker does not drop it. Stint A."
+  },
+  {
+   "work": "9180 Expositiones super Ierarchiam caelestem S. Dionysii (PL 122)",
+   "col": "0125C",
+   "find": "Terarchias sancti Dionysii.",
+   "replace": "Ierarchias sancti Dionysii.",
+   "why": "PLATE READ: n99 sets the last INCIPIT line in blackletter; its capital I was read by the digitization as T. Both copies print Ierarchias. Stint A."
+  },
+  {
+   "work": "9180 Expositiones super Ierarchiam caelestem S. Dionysii (PL 122)",
+   "col": "0130A",
+   "find": "uminum processio",
+   "replace": "luminum processio",
+   "why": "PLATE READ: lemma, n101 and Princeton PA129 print 'manifestationis luminum processio'; the twin's line-initial 'uminum' lost its first letter. Stint A."
+  },
+  {
+   "work": "9180 Expositiones super Ierarchiam caelestem S. Dionysii (PL 122)",
+   "col": "0131B",
+   "find": "ut sit sersus",
+   "replace": "ut sit sensus",
+   "why": "PLATE READ: n102 and Princeton PA131 print sensus; 'sersus' is a non-word. Stint A."
+  },
+  {
+   "work": "9180 Expositiones super Ierarchiam caelestem S. Dionysii (PL 122)",
+   "col": "0131D",
+   "find": "pricipale lumen, Patrem",
+   "replace": "principale lumen, Patrem",
+   "why": "PLATE READ: lemma, n102 and Princeton PA131 print principale. Stint A."
+  },
+  {
+   "work": "9180 Expositiones super Ierarchiam caelestem S. Dionysii (PL 122)",
+   "col": "0133C",
+   "find": "specialiter ad Patrem retertur",
+   "replace": "specialiter ad Patrem refertur",
+   "why": "PLATE READ: n103 and Princeton PA133 print refertur; 'retertur' is a non-word. Stint A."
+  },
+  {
+   "work": "9180 Expositiones super Ierarchiam caelestem S. Dionysii (PL 122)",
+   "col": "0137A",
+   "find": "quoniam indicavit, eam",
+   "replace": "quoniam iudicavit, eam",
+   "why": "PLATE READ: n105 and Princeton PA137 print iudicavit (u, not n); the sentence glosses the lemma's 'dignam judicans'. A real-word substitution that frequency could not find. Stint A."
+  },
+  {
+   "work": "9180 Expositiones super Ierarchiam caelestem S. Dionysii (PL 122)",
+   "col": "0142C",
+   "find": "evangelicas parabolas. omnesque",
+   "replace": "evangelicas parabolas, omnesque",
+   "why": "PLATE READ: n107 (both copies) print a comma inside the list: 'facta dico patriarcharum, evangelicas parabolas, omnesque virtutes'. The twin's full point breaks the list. Stint B."
+  },
+  {
+   "work": "9180 Expositiones super Ierarchiam caelestem S. Dionysii (PL 122)",
+   "col": "0157B",
+   "find": "viros fulgureos, decora indulos",
+   "replace": "viros fulgureos, decora indutos",
+   "why": "PLATE READ: n115 prints 'decora indutos vestimenta'; Princeton PA157 clean and reads indutos; 'indulos' is a t/l scanning error. Stint B."
+  },
+  {
+   "work": "9180 Expositiones super Ierarchiam caelestem S. Dionysii (PL 122)",
+   "col": "0163A",
+   "find": "sufficientem., strenuam",
+   "replace": "sufficientem, strenuam",
+   "why": "PLATE READ: n118 prints 'quae sufficientem 3, strenuam': Floss's raised VL key 3 stands where the twin has a full point. The point is the digitized key, not type. Stint C (archive copy only). The Floss row for key 3 is anchored patch-proof or re-anchored at injection."
+  },
+  {
+   "work": "9180 Expositiones super Ierarchiam caelestem S. Dionysii (PL 122)",
+   "col": "0171A",
+   "find": "neque valet neque valet neque vult",
+   "replace": "neque valet neque vult",
+   "why": "PLATE READ: n122 prints 'neque valet neque vult attingere' (one 'neque valet'); the doubled pair is the twin's dittography. Stint C (archive copy only)."
+  },
+  {
+   "work": "9180 Expositiones super Ierarchiam caelestem S. Dionysii (PL 122)",
+   "col": "0171C",
+   "find": "vel ut transfertur, per alienas",
+   "replace": "vel ut expressius transfertur, per alienas",
+   "why": "PLATE READ: n122 prints 'vel ut 14 expressius transfertur'; the twin lost 'expressius'. Floss's VL 15 (vel ut - similitudines om. A) spans the word. Stint C (archive copy only)."
+  },
+  {
+   "work": "9180 Expositiones super Ierarchiam caelestem S. Dionysii (PL 122)",
+   "col": "0173C",
+   "find": "unformia custodi",
+   "replace": "uniformia custodi",
+   "why": "PLATE READ: n123 prints 'tanquam uniformia custodi' in the lemma; Eriugena's comment at 0174A repeats 'Quae uniformia sunt'. A dropped letter. Stint C (archive copy only)."
+  },
+  {
+   "work": "9180 Expositiones super Ierarchiam caelestem S. Dionysii (PL 122)",
+   "col": "0175B",
+   "find": "ut optima,</hi> <foreign",
+   "replace": "ut optima, ut</hi> <foreign",
+   "why": "PLATE READ: n124 prints 'ut simpla, ut optima, ut τελεταρχικά': three 'ut', the third in italic before the Greek. The twin lost the third. Stint C (archive copy only)."
+  },
+  {
+   "work": "9180 Expositiones super Ierarchiam caelestem S. Dionysii (PL 122)",
+   "col": "0179D",
+   "find": "rerum vanique imaginationibus",
+   "replace": "rerum vanisque imaginationibus",
+   "why": "PLATE READ: n126, both copies print vanisque; the twin lost a letter. Stint D; coordinator: APPLY."
+  },
+  {
+   "work": "9180 Expositiones super Ierarchiam caelestem S. Dionysii (PL 122)",
+   "col": "0181C",
+   "find": "constitutaesint",
+   "replace": "constitutae sint",
+   "why": "PLATE READ: n127 prints constitutae at a line end and sint at the start of the next; the fusion is the twin's. Stint D; coordinator: APPLY."
+  },
+  {
+   "work": "9180 Expositiones super Ierarchiam caelestem S. Dionysii (PL 122)",
+   "col": "0186A",
+   "find": "quae nuic loco",
+   "replace": "quae huic loco",
+   "why": "PLATE READ: n129 prints huic on both copies; 'nuic' is a non-word. Stint D; coordinator: APPLY."
+  },
+  {
+   "work": "9180 Expositiones super Ierarchiam caelestem S. Dionysii (PL 122)",
+   "col": "0196B",
+   "find": "reliquentem",
+   "replace": "relinquentem",
+   "why": "PLATE READ: n134 prints 'non relinquentem suimet imbecillitate' on both copies; the twin lost the n. Stint D; coordinator: APPLY."
+  },
+  {
+   "work": "9180 Expositiones super Ierarchiam caelestem S. Dionysii (PL 122)",
+   "col": "0209A",
+   "find": "quantum possible, reformari",
+   "replace": "quantum possibile, reformari",
+   "why": "PLATE READ: n141 lemma prints 'quantum possibile'; CONFIRMED on Princeton PA209. Stint E; coordinator: APPLY."
+  },
+  {
+   "work": "9180 Expositiones super Ierarchiam caelestem S. Dionysii (PL 122)",
+   "col": "0213C",
+   "find": "ordinatur et santificatur vel sacrificatur",
+   "replace": "ordinatur et sanctificatur vel sacrificatur",
+   "why": "PLATE READ: n143 prints sanctificatur; CONFIRMED on Princeton PA213. Stint E; coordinator: APPLY."
+  },
+  {
+   "work": "9180 Expositiones super Ierarchiam caelestem S. Dionysii (PL 122)",
+   "col": "0215C",
+   "find": "in divinas illum nationes",
+   "replace": "in divinas illuminationes",
+   "why": "PLATE READ: n144 lemma prints 'solus in divinas illuminationes' as one word; CONFIRMED on Princeton PA215. Stint E; coordinator: APPLY."
+  },
+  {
+   "work": "9180 Expositiones super Ierarchiam caelestem S. Dionysii (PL 122)",
+   "col": "0218A",
+   "find": "non altenigenae quidam",
+   "replace": "non alienigenae quidam",
+   "why": "PLATE READ: n145 lemma prints 'non alienigenae quidam imperabant dii'; the gloss repeats 'alienigenae quidam'; CONFIRMED on Princeton PA217. Stint E; coordinator: APPLY."
+  },
+  {
+   "work": "9180 Expositiones super Ierarchiam caelestem S. Dionysii (PL 122)",
+   "col": "0219A",
+   "find": "et contemplation. Pulchre",
+   "replace": "et contemplatione. Pulchre",
+   "why": "PLATE READ: n146 first line prints 'et 1 contemplatione.' (Floss VL key 1 between et and the word); CONFIRMED on Princeton PA219. Stint E; coordinator: APPLY."
+  },
+  {
+   "work": "9180 Expositiones super Ierarchiam caelestem S. Dionysii (PL 122)",
+   "col": "0219C",
+   "find": "Et admonebimus, inquit, o Timothee,",
+   "replace": "Et admonebimus, inquit, o Timothee, tuam",
+   "why": "PLATE READ: n146 gloss of section 4 prints 'o Timothee 20, tuam summam sacerdotalem intelligentiam' on archive and Princeton; the twin dropped 'tuam'. Stint F; coordinator: APPLY."
+  },
+  {
+   "work": "9180 Expositiones super Ierarchiam caelestem S. Dionysii (PL 122)",
+   "col": "0223A",
+   "find": "In hoc capitulo trium. caelestium",
+   "replace": "In hoc capitulo trium caelestium",
+   "why": "PLATE READ: n148 rubric under the chapter X title prints 'trium caelestium ierarchiarum' with no point; the stray point changes chunk 0024's incipit. Stint F; coordinator: APPLY."
+  },
+  {
+   "work": "9180 Expositiones super Ierarchiam caelestem S. Dionysii (PL 122)",
+   "col": "0224B",
+   "find": "ipsam bene ornantis laxiarchiae legem",
+   "replace": "ipsam bene ornantis taxiarchiae legem",
+   "why": "PLATE READ: n148 lemma of section 1 prints taxiarchiae on both copies; the gloss at 0224C prints it too. Stint F; coordinator: APPLY."
+  },
+  {
+   "work": "9180 Expositiones super Ierarchiam caelestem S. Dionysii (PL 122)",
+   "col": "0227A",
+   "find": "Possem, nquit, addere",
+   "replace": "Possem, inquit, addere",
+   "why": "PLATE READ: n150 prints 'Possem, inquit' (Princeton agrees); the twin dropped a letter. Stint F; coordinator: APPLY."
+  },
+  {
+   "work": "9180 Expositiones super Ierarchiam caelestem S. Dionysii (PL 122)",
+   "col": "0235A",
+   "find": "in medio peccanti populi habitasse",
+   "replace": "in medio peccantis populi habitasse",
+   "why": "PLATE READ: n154 prints 'in medio peccantis populi'; tesseract of the plate reads peccantis independently; 'peccanti' does not agree with 'populi'. Stint F; coordinator: APPLY."
+  },
+  {
+   "work": "9180 Expositiones super Ierarchiam caelestem S. Dionysii (PL 122)",
+   "col": "0239B",
+   "find": " essentia,\n<pb n=\"0239B\"/>",
+   "replace": " essentiae,\n<pb n=\"0239B\"/>",
+   "why": "PLATE READ: n156 lemma prints 'et per eas, quae post sunt es-|sentiae, divinum participant radium'; the plural is the subject of 'participant'. Two-line find: the word sits alone on its TEI line before the column break. Stint F; coordinator: APPLY."
+  },
+  {
+   "work": "9180 Expositiones super Ierarchiam caelestem S. Dionysii (PL 122)",
+   "col": "0243A",
+   "find": "ante uiuminativam ipsius",
+   "replace": "ante illuminativam ipsius",
+   "why": "PLATE READ: n158 lemma prints illuminativam on the archive copy; Princeton PA243 agrees; 'uiuminativam' is a non-word. Stint G; coordinator: APPLY. (The nou/non split on the same page is NOT patched: copies differ; crux in cruces-0029.)"
+  },
+  {
+   "work": "9180 Expositiones super Ierarchiam caelestem S. Dionysii (PL 122)",
+   "col": "0244B",
+   "find": "sacra quidem ipsorum cogno\nminatione",
+   "replace": "sacra quidem ipsorum cognominatione",
+   "why": "PLATE READ: n158 hyphenates cogno-|minatione at a line end; the twin turned the hyphen into a word break. Line-break class. Stint G; coordinator: APPLY."
+  },
+  {
+   "work": "9180 Expositiones super Ierarchiam caelestem S. Dionysii (PL 122)",
+   "col": "0246D",
+   "find": "facit, et quomodo est id est,",
+   "replace": "facit, et quomodo est, id est,",
+   "why": "PLATE READ: n159 prints a comma after 'est'. Stint G; coordinator: APPLY."
+  },
+  {
+   "work": "9180 Expositiones super Ierarchiam caelestem S. Dionysii (PL 122)",
+   "col": "0248A",
+   "find": "aut sacerdos purgans",
+   "replace": "aut sacerdotes purgans",
+   "why": "PLATE READ: n160 lemma prints 'per suos ministros aut sacerdotes purgans'; archive and Google PA247 agree. Stint G; coordinator: APPLY."
+  },
+  {
+   "work": "9180 Expositiones super Ierarchiam caelestem S. Dionysii (PL 122)",
+   "col": "0264B",
+   "find": "efficax et actuo\nsum.",
+   "replace": "efficax et actuosum.",
+   "why": "PLATE READ: n168 hyphenates actuo-|sum at a line end; the gloss eleven lines later prints 'et actuosum'. Line-break class. Stint G; coordinator: APPLY."
+  }
+ ]
+}

@@ -9,7 +9,7 @@
   "volume": 122,
   "colFirst": "0125C",
   "colLast": "0266B",
-  "sourceWords": 44167,
+  "sourceWords": 44174,
   "sourceNotes": 0,
   "sourcePbMarks": 548,
   "chunkCount": 35,
@@ -31,7 +31,7 @@
       "heads": [
         "Expositiones super Ierarchiam caelestem S. Dionysii"
       ],
-      "words": 53,
+      "words": 61,
       "noteCount": 0,
       "incipit": "Cod. Vat. 652, sec. XI | A Cod."
     },
@@ -283,7 +283,7 @@
       "heads": [
         "CAPITULUM II. (cont.)"
       ],
-      "words": 1441,
+      "words": 1440,
       "noteCount": 0,
       "incipit": "Sequitur: Sic omnes theosophi et occulta inspiratione prophetae"
     },
@@ -304,7 +304,7 @@
       "heads": [
         "CAPITULUM III. Cujus praefatio est: *Quid sit ierarchia et quae per ierarchiam utilitas* ."
       ],
-      "words": 775,
+      "words": 776,
       "noteCount": 0,
       "incipit": "§ 1. Est quidem ierarchia secundum me ordo"
     },
@@ -346,7 +346,7 @@
       "heads": [
         "CAPITULUM VII. (cont.)"
       ],
-      "words": 2523,
+      "words": 2524,
       "noteCount": 0,
       "incipit": "§ 2. Haec quidem nominum ipsorum, quantum ad"
     },
@@ -493,7 +493,7 @@
       "heads": [
         "CAPITULUM IX. Cujus titulus est: *De Principibus et Archangelis et Angelis et de ultima eorum ierarchia* . (cont.)"
       ],
-      "words": 1291,
+      "words": 1290,
       "noteCount": 0,
       "incipit": "§ 3. Si autem quis dixerit, et quomodo"
     },
@@ -514,7 +514,7 @@
       "heads": [
         "CAPITULUM IX. Cujus titulus est: *De Principibus et Archangelis et Angelis et de ultima eorum ierarchia* . (cont.)"
       ],
-      "words": 1069,
+      "words": 1070,
       "noteCount": 0,
       "incipit": "§ 4. Et hoc tuam summe sacerdotalem intelligentiam"
     },
@@ -537,7 +537,7 @@
       ],
       "words": 1574,
       "noteCount": 0,
-      "incipit": "In hoc capitulo trium. caelestium ierarchiarum expositio repetitur"
+      "incipit": "In hoc capitulo trium caelestium ierarchiarum expositio repetitur"
     },
     {
       "workIdno": 4156,
@@ -640,7 +640,7 @@
       "heads": [
         "CAPITULUM XIII. Cujus titulus est: *Quare a Seraphim dicitur purgatus fuisse propheta Isaias* . (cont.)"
       ],
-      "words": 2455,
+      "words": 2454,
       "noteCount": 0,
       "incipit": "§ 4. Ait ergo haec dicens, vel sicut"
     },
@@ -724,7 +724,7 @@
       "heads": [
         "CAPITULUM XV. Cujus titulus est: *Quae sint formativae angelicarum virtutum imagines, et quae deinde, hoc est et reliqua* . (cont.)"
       ],
-      "words": 1421,
+      "words": 1420,
       "noteCount": 0,
       "incipit": "Humeros autem et brachia, et iterum manus, factivum,"
     },
@@ -749,5 +749,20 @@
       "noteCount": 0,
       "incipit": "Est autem quando et in nos divinorum judiciorum"
     }
-  ]
+  ],
+  "plateNotes": {
+    "source": "data/plate-notes/9180.tsv",
+    "rows": 2081,
+    "injected": 2081,
+    "byLayer": {
+      "cn": 0,
+      "vl": 1974,
+      "fn": 11,
+      "vl-prose": 96
+    },
+    "trimmedAnchor": 0,
+    "headAnchored": 0,
+    "skipped": 0,
+    "sequenceOk": true
+  }
 }
