@@ -112,6 +112,11 @@ and do not reproduce the editors' Greek text, apparatus, notes or introductions.
 `raw/maximus-qd-declerck/declerck-ccsg10.pdf` (Declerck, CCSG 10, 1982; 507 pp., gitignored, never published). The rest
 of this section is the question as it stood.
 
+**Refined (Wilson, 2026-12-07, at R8):** "transcription stands for the purpose of publishing a translation but we should not publish a
+transcription that is still in copyright." A working transcription of a copyrighted edition may be made and kept on disk (gitignored
+`raw/`) to translate from; it is never committed, deployed or printed. A piece whose only Greek is such an edition is **print-only** (no
+migne.app page, which would need the Greek). R8: Ep. ad Thalassium → migne.app (Migne, PL 129); Ep. 2 ad Thomam + end of Ep. 8 → vol. I print.
+
 Three genuine pieces have no public-domain Greek: the ≈160 *Quaestiones et dubia* outside Migne (Declerck 1982), the
 *Epistula secunda ad Thomam* (Canart 1964 / Janssens 2002), and possibly the end of Ep. 8 (Devreesse 1937). We would be
 translating from a critical edition still in copyright and printing no Greek. Translating an ancient text from a modern

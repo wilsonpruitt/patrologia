@@ -19,7 +19,7 @@ Each row still needs its own "which model, and go?".
 | R5 | Additamenta (Epifanovich 1917, CPG 7707) — **NOT IN MIGNE → print-only, deferred to vol. IV (2026-12-07); scope proposal in `MAXIMUS-CANON.md` §3a** | not on disk | ≈ 8,000? | vol. IV | ≈ 1.5M (6 items + Add. 21 surplus) |
 | R6 | #15 Acta (Relatio motionis, Disputatio Bizyae, Ep. Anastasii, Hypomnesticon) + Ep. ad Anastasium (CPG 7701) | 90.109–222 | ≈ 21,000 | vol. IV appendix | ≈ 7–8M |
 | R7 | #14 Vita (BHG 1234) | 90.67–110 | 7,914 | vol. IV appendix | ≈ 2.6–3.2M |
-| R8 | Small letters: Ep. 2 ad Thomam (CPG 7700), Ep. ad Thalassium (Latin, PL 129, 7702), end of Ep. 8 (7703) | Canart / PL 129 / Devreesse | ≈ 4,000 | vol. I reprint | ≈ 1.5M; sources not on disk |
+| R8 | Small letters: Ep. 2 ad Thomam (CPG 7700), Ep. ad Thalassium (Latin, PL 129, 7702), end of Ep. 8 (7703) | Canart / PL 129 / Devreesse | ≈ 4,000 | vol. I reprint | ≈ 1.5M. **Split (Wilson 2026-12-07):** Ep. ad Thalassium = Migne, on disk (TEI 9284, PL 129.583–586) → **migne.app**; Ep. 2 ad Thomam (Canart, *Byzantion* 34 (1964) 415–445; Janssens CCSG 48) + end of Ep. 8 (Devreesse, *RevSR* 17 (1937) 25–35, text pp. 34–35) → **print vol. I only, English only**: working transcription allowed on disk, never published (MAXIMUS-PRINT-PLAN rights ruling). English exists: Lollar CCT 2 (2010) for Ep. 2 Thom.; A. Jacobs (web) for the Ep. 8 end. |
 | ✗ | #18 Loci communes | 91.721–1017 | ≈ 56,000 | — | dropped (not Maximus) |
 
 **Remaining ≈ 240K Greek words ≈ 80–95M tokens.** Step 0 of the print plan (canon verification) is still owed and may
