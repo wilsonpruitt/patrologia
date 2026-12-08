@@ -104,3 +104,6 @@ Built LOCAL 2026-12-07 (not committed, pushed or deployed). Page `site/pg/90/vit
 - Acta work page byte-identical; only its cruces page changed (+15 Combefis notes). Opuscula, Capita theologica, caritate, Thalassium, Disputatio, Sophronius kt-to-site output identical to pre-edit.
 - Guarded shared-script edits: kt-to-site (CONF, Combefis section, pressvariants), build-work-page-pg (plain "Anonymous" byline and bare title for key «Auctor incertus»).
 - DRAFT About and RECENT line await Wilson.
+- ✅ Build committed e90246f4 (local). Coordinator notes: build fixed 17 p39 «doubt-same» lines from ALT2 and a kt-apply `plate=` truncation bug (5 sites); p55.04 μεταβραχὺ left as
+  printed; anonymous byline via a guarded `build-work-page-pg.mjs` branch (key «Auctor incertus»); *Acta* work page byte-identical, its cruces page +15 Combefis notes.
+## Step 6 — blind read (Opus, 2 readers: R1 0001–0003, R2 0004–0006), brief `data/briefs/MAXIMUS-VITA-BLIND-READ-BRIEF.md`. LAUNCHED.
