@@ -173,6 +173,38 @@ run('built pages — every englished work has one', () => {
   return 'all present';
 });
 
+// 4a. No DRAFT text on a shipped page. ⛔ 2026-12-07: the Maximus *Acta* went live with its About paragraph
+//     opening «DRAFT (Wilson to read).» — the DRAFT prefix was removed from data/work-about.json after Wilson
+//     approved it, but `build-site.mjs` was run WITHOUT the work key, so the work page was never regenerated, and
+//     all 12 checks passed over it. A page of a work marked ours (or a page that names no work: landing, indexes)
+//     fails on any DRAFT marker. A work not yet ours may carry its draft (it is awaiting Wilson's read); it passes,
+//     but is NAMED here, because any deploy ships every page in site/.
+run('no DRAFT text — nothing approved still reads as a draft', () => {
+  const DRAFT = /DRAFT \(Wilson|DRAFT line|DRAFT \(Wilson to read\)/;
+  const pgOurs = new Map(read('data/pg-works.json').works.map(w => [w.key, w.englishState === 'ours']));
+  const plOurs = new Map();
+  for (const w of read('data/works.json').works)
+    for (const t of w.texts ?? []) plOurs.set(String(t.idno), (w.translation?.englishState ?? null) === 'ours');
+  const bad = [], pending = [];
+  const walk = dir => {
+    for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
+      const p = path.join(dir, e.name);
+      if (e.isDirectory()) { walk(p); continue; }
+      if (!e.name.endsWith('.html')) continue;
+      const h = fs.readFileSync(p, 'utf8');
+      if (!DRAFT.test(h)) continue;
+      const pg = h.match(/<meta name="migne-pg-key" content="([^"]+)"/)?.[1];
+      const pl = h.match(/<meta name="migne-idno" content="([^"]+)"/)?.[1];
+      const ours = pg ? pgOurs.get(pg) : pl ? plOurs.get(pl) : undefined;
+      const rel = path.relative(ROOT, p);
+      if (ours === false) pending.push(rel); else bad.push(`${rel}${pg || pl ? ` (${pg || pl}, ours)` : ' (names no work)'}`);
+    }
+  };
+  walk(path.join(ROOT, 'site'));
+  if (bad.length) throw new Error(`DRAFT text on a shipped page — rebuild it with \`node scripts/build-site.mjs <key>\`:\n  ${bad.join('\n  ')}`);
+  return pending.length ? `clean; ${pending.length} unshipped draft page(s) WILL deploy too: ${pending.join(', ')}` : 'clean';
+});
+
 // 5. THE 2026-08-05 FAILURE, made loud. A work page emits a link to its cruces page
 //    whenever a cruces file exists; if build-cruces.mjs was not re-run, that link
 //    404s while every other signal looks healthy.
