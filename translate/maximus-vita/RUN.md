@@ -85,3 +85,6 @@ Readers (Opus): A sheets 1–7, B sheets 8–13 LAUNCHED.
   p58 (a) belongs to the *Acta* (dropped by place.py). 5 inline bracket marks. `notes/result-1.jsonl`, `place.py`, `APPARATUS.json`. Notes bearing on the English: p57 (a)
   death date (Hypomnesticon: 24 July) vs the Life's 13 August; p52 (a) ἐν ἡμῖν deliberate; p54 (a) *casula*.
 - English fixes listed (`ENGLISH-FIXES.md`, 14 items); fixer (Sonnet) LAUNCHED alongside the Notæ agent.
+- ✅ English fixer (Sonnet): ENGLISH-FIXES items 1–14 applied to vi-001…006.en.md. Notes: 1 deleted (vi-002 bracket note), 5 added (Byzantium P, τοῦσο, ἔχων, διάφορον, ἐγκαθειρμένῳ), 7 reworded (vi-002 n2, vi-003 n2/n12, vi-004 n9, vi-005 n4/n5/n10 clause, vi-006 n12); heading ὁσίου → «Venerable»; OCR rows edited: 4 (p0042.05/.09/.10, p0044.23). Final note counts 12/21/22/17/17/17; every marker paired once, numbering continuous. n12 finding: 24 July is the disciple Anastasius's death (Hypomnesticon), not Maximus's: no conflict with 13 Aug.
+  ⚑ Coordinator correction: ENGLISH-FIXES item 11 misread Combefis p57 (a): the 24 July is the DISCIPLE Anastasius's death (Life §39), not Maximus's; no conflict (Acta 0010/0017:
+  Maximus 13 Aug 662). Fixer caught it. ⬜ Build: move the disciple's date from vi-006 n12 (§40) to a note at §39 «as his namesake has handed down».
