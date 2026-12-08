@@ -26,3 +26,24 @@ Burn stated: ≈0.3M pilot + ≈1.2–1.4M fragment.
 - **PG 91 Latin:** pdf pp. 585–612, Latin right on odd / left on even, Latin column numbers interleave with Greek ones (Latin 1062 faces Greek 1061); 54 lettered notes (Gale's) listed by page in SETUP §4; PG p. 585's star note says PG collated PL 122 (so the preface is a conflation, not an independent printing).
 - **Pilot slice proposed (≈ 710 Latin words):** S1 preface apology + Greek terms (0000), S2 literalism *gravatus pueris* / *cogitando decenter* (0001, Cap. I), S3 *permotata* + the added clause *qui sacram … introduxerunt* (0001/0002, Cap. II), S4 Caps. VI–VII plain argument (0008); optional Cap. IV. Details and reasons in SETUP §5.
 - Not touched: `data/volumes.json` (verified byte-identical), `data/plate-reads.json`, `src/english/*`. No commit, no deploy.
+
+## 2. Pilot DONE (2026-12-08, Fable) — full document: `PILOT.md`; drafts: `CARD.md`, `GLOSSARY.md` (both marked DRAFT until Wilson rules)
+**Recommendation: render Eriugena's Latin AS LATIN (Convention A).** S1–S4 translated under A; S2 + S3 also under B (window on his Greek) side by side. B converges on our Maximus English, and it has to pick "the Greek": at 1199D *habitum* and *permotata* answer ἕξιν / περικινηθέντα, which PG 91's own Variae lectiones (pdf p. 589, keys 73–74) give as ed. Gal.'s readings against Migne's text. Cost of A: a new English-only marker `[gr:]` (est. 120–200 in the fragment, 700–1,200 in the whole version).
+Proposed rulings (Wilson adopts or changes):
+- E14 Latin as Latin: the English says what his Latin says, never what the Greek says (*pueris* = "children").
+- E15 Smoothing stops at what English requires; a word the Latin lacks goes in [brackets].
+- E16 The Greek may choose between two senses the Latin bears, never supply one it cannot (*virtus* → power).
+- E17 Latin that will not construe: rendered as it stands, `[gr:]`, no `[sic:]`.
+- E18 His additions, omissions and other Greek are his text: rendered in line, noted.
+- E19 `[gr: …]` new marker, mirror of Pattern 16; fires on a different assertion or a non-construing Latin only.
+- E20 Notes say "Migne's Greek" and "answers", never "he misread"; PG 91's Variae lectiones read first.
+- E21 Floss's NOTAE carried whole (E10), his Greek as he prints it, his corrections never in the text.
+- E22 Vocabulary from the Latin word; the Maximus English shared where it is also natural for the Latin.
+- E23 λόγος: render the word he chose (*Verbum / sermo / ratio*); never "principle".
+- E24 A Greek word he left untranslated stays (*archetypia*).
+- E25 Lemma = his Latin of Gregory, as printed; CAPITULUM n = CHAPTER n; no Ambiguum number in the text.
+- E26 E11 extended: PG 91's Latin is a second printing; follow the construing form.
+- E27 Our Maximus English is cited and linked, never borrowed or re-hosted.
+- E28 Address by Pattern 17 and the printed capitals.
+13 questions for Wilson in PILOT §6. Corrections to SETUP: *id est curis* is Maximus's own gloss (ἤτοι ταῖς φροντίσι), not Eriugena's patch; S4 carries four Floss notes (n647 c; n648 a, b, c).
+Plate: archive leaves n635–n638, n647, n648 and PG 91 pp. 589, 610 read; Google second witness NOT opened, so the one-letter calls (*archiepiscopo*, *eum* for TEI *cum*, *καταφατικὴ*, *ipse*) are candidates. Not touched: translation-style.md, src/english, builders, data/. No commit.
