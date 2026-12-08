@@ -102,3 +102,6 @@ No Latin, TEI, `data/tei-patches/` or real `data/plate-notes/` file was touched;
 
 ## Coordinator: sigla stars (2026-12-08)
 The builder had patched `ital()` in `build-work-page.mjs` to turn Floss's `B*`/`B**`/`(*?)` into ∗. Checked across the corpus: the pattern also matched bold closes after column refs (`**0689B**`) and italic closes in other works (Boethius *hoc esse A quod B*), so it would have changed other pages on their next rebuild. **Reverted.** Instead the stars were converted to U+2217 in 9180's OWN data, inside markers only: 934 chars across the Latin/English chunks, 901 rows of `data/plate-notes/9180.tsv` (so a re-chunk re-injects the same). The sigla table in 0000's body keeps its literal `B*`/`B**` (unpaired, renders fine). Rebuilt; lookup rebuilt; preflight 13/13.
+
+## SHIPPED 2026-12-08 — 9180 ours, deployed dpl_BSz58oJFcQus746YSbZtrerwufEV (Wilson: "Approve the text. Mark as ours push deploy")
+Open (not blocking): GLOSSARY "Open" conflicts (sacrificium/hostia, existimare/arbitrari, infimitas/humilitas, aestimamus 0012, concupiscere); 0229B *proprietatatem* ([d:]?); 0248B *inconversabiles* [cj:] vs his own form; 0184A missing *sicut* (crux).
