@@ -1,0 +1,438 @@
+{
+ "greek": {},
+ "greekLines": {},
+ "unplaced": [
+  {
+   "page": "p-0041",
+   "series": "lettered",
+   "marker": "a",
+   "markerState": "read",
+   "text": "Eadem Theophanes. Uter ab altero acceperit.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "prædicarent",
+   "anchorLine": "hom[o] sit, tum profiterentur, tum prædicarent (a).",
+   "en": "The same in Theophanes. Which of the two took it from the other.",
+   "_file": "1",
+   "latinWord": "prædicarent",
+   "chunks": [
+    "vi-002"
+   ]
+  },
+  {
+   "page": "p-0042",
+   "series": "lettered",
+   "marker": "a",
+   "markerState": "read",
+   "text": "Gr. Bibl. ubique Κύρον : at Hesych. et Suid. perinde Κῦρον.",
+   "where": "foot",
+   "column": "greek",
+   "anchorWord": "Κῦρον",
+   "anchorLine": "ἀλλὰ μὴν καὶ Κῦρον (a) ἐκεῖνον τὸν Φάσιδος, πρὸς",
+   "en": "Gr. Bibl. has Κύρον throughout; but Hesychius and Suidas likewise have Κῦρον (the accent of the name is the point).",
+   "line": 5,
+   "_file": "1",
+   "greekWord": "Κῦρον",
+   "chunks": [
+    "vi-002"
+   ]
+  },
+  {
+   "page": "p-0042",
+   "series": "lettered",
+   "marker": "b",
+   "markerState": "read",
+   "text": "Aliter hæc gesta Joannes pontifex exstincto Honorio, sic hæresin damnat, in quam ille indulgentius habuisset.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "impartiret",
+   "anchorLine": "hæreseos lue impartiret (b). Enimvero vir ille di-",
+   "en": "Otherwise these things were done: Pope John, Honorius being dead, thus condemns the heresy into which the latter had been rather indulgent.",
+   "_file": "1",
+   "latinWord": "impartiret",
+   "chunks": [
+    "vi-002"
+   ]
+  },
+  {
+   "page": "p-0042",
+   "series": "lettered",
+   "marker": "c",
+   "markerState": "read",
+   "text": "Sic vocat Theophil. ex quo auctor, et reliqua (minuta valde) acceperit.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "ὑδροβαφῆ",
+   "anchorLine": "cum illo, quam ita vocant, ὑδροβαφῆ (c) unionem",
+   "en": "So Theophil. calls it, from whom the author took this and the rest (very minute points).",
+   "_file": "1",
+   "latinWord": "ὑδροβαφῆ",
+   "chunks": [
+    "vi-002"
+   ]
+  },
+  {
+   "page": "p-0043",
+   "series": "lettered",
+   "marker": "a",
+   "markerState": "read",
+   "text": "Imo, Honorio cui perinde ac Sergio inscripta Sophronii synodica.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "Joanni",
+   "anchorLine": "significat, tum Joanni (a) (sic enim ille vocabatur)",
+   "en": "Rather to Honorius, to whom, as to Sergius, Sophronius's synodical letter was addressed.",
+   "_file": "1",
+   "latinWord": "Joanni",
+   "chunks": [
+    "vi-002"
+   ]
+  },
+  {
+   "page": "p-0044",
+   "series": "bracket-inline",
+   "marker": null,
+   "markerState": "none",
+   "text": "[ὑποθάλποντα καὶ αὐτὸν]",
+   "where": "inline",
+   "column": "greek",
+   "anchorWord": "αὐτοὺς",
+   "anchorLine": "τοὺς [ὑποθάλποντα καὶ αὐτὸν] τὸ ἀλόγιστον ἐκεῖνο",
+   "en": "A variant: the text reads ὑποθάλποντας … αὐτοὺς (plural); the bracket gives the singular ὑποθάλποντα … αὐτὸν.",
+   "line": 30,
+   "_file": "1",
+   "greekWord": "αὐτοὺς",
+   "chunks": [
+    "vi-002",
+    "vi-003"
+   ]
+  },
+  {
+   "page": "p-0046",
+   "series": "lettered",
+   "marker": "a",
+   "markerState": "read",
+   "text": "Greg. or. 29 ; Damasc. de duabus vol., fere initio, etc.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "est",
+   "anchorLine": "…rii sententia est (a); siquidem juxta Patrum defini-",
+   "en": "Gregory, Oration 29; Damascene, On the two wills, near the beginning, etc.",
+   "_file": "1",
+   "latinWord": "est",
+   "chunks": [
+    "vi-003"
+   ]
+  },
+  {
+   "page": "p-0046",
+   "series": "lettered",
+   "marker": "b",
+   "markerState": "read",
+   "text": "Erasm. chil. 1, cent. 7, 18.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "est",
+   "anchorLine": "qui et cunctis desperatis, quod parœmiæ est (b),",
+   "en": "Erasmus, Chiliades 1, century 7, [adage] 18.",
+   "_file": "1",
+   "latinWord": "est",
+   "chunks": [
+    "vi-003"
+   ]
+  },
+  {
+   "page": "p-0046",
+   "series": "lettered",
+   "marker": "c",
+   "markerState": "read",
+   "text": "Gesta hæc Paulo jam patriarcha, ut ex Actis liquet.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "accipit",
+   "anchorLine": "…tis præmio iterum episcopatum accipit (c).",
+   "en": "These things were done when Paul was already patriarch, as is clear from the Acts.",
+   "_file": "1",
+   "latinWord": "accipit",
+   "chunks": [
+    "vi-003"
+   ]
+  },
+  {
+   "page": "p-0046",
+   "series": "bracket-inline",
+   "marker": null,
+   "markerState": "none",
+   "text": "ἀποβαλ[λ]όμενοι",
+   "where": "inline",
+   "column": "greek",
+   "anchorWord": "ἀποβαλ[λ]όμενοι",
+   "anchorLine": "καὶ ἀποβαλ[λ]όμενοι. Ὁ δὲ, καὶ οὕτω παθὼν, οὐδ᾿",
+   "en": "A bracketed letter inside the word: the second λ is the editor's (a supply, or a deletion of the doubled λ).",
+   "line": 35,
+   "_file": "1",
+   "greekWord": "ἀποβαλ[λ]όμενοι",
+   "chunks": [
+    "vi-003"
+   ]
+  },
+  {
+   "page": "p-0048",
+   "series": "lettered",
+   "marker": "a",
+   "markerState": "read",
+   "text": "Sunt hæc Collationes, quæ exstant et infra repræsento, cum Sirmondus ex Anastasii versione Latinas dedisset.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "commentario",
+   "anchorLine": "tario (a) : apud quem etiam licebit volenti omnia",
+   "en": "These are the Collationes, which are extant and which I reproduce below, though Sirmond had given them in Latin from Anastasius's version.",
+   "_file": "1",
+   "latinWord": "commentario",
+   "chunks": [
+    "vi-003",
+    "vi-004"
+   ]
+  },
+  {
+   "page": "p-0048",
+   "series": "lettered",
+   "marker": "b",
+   "markerState": "read",
+   "text": "Id forte, quod per religionis dissidia auctæ Saracenorum vires capta Ægypto, Cyro Alexandrino episcopo.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "fecisti",
+   "anchorLine": "fecisti (b) : quibus eum maxime bene velle aiebat,",
+   "en": "Perhaps this means that, through the religious dissensions, the Saracens' forces were increased, Egypt having been taken, under Cyrus the Alexandrian bishop.",
+   "_file": "1",
+   "latinWord": "fecisti",
+   "chunks": [
+    "vi-003",
+    "vi-004"
+   ]
+  },
+  {
+   "page": "p-0049",
+   "series": "numbered",
+   "marker": null,
+   "markerState": "illegible",
+   "text": "Isa. xxviii, 15.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "ponerent",
+   "anchorLine": "cerent, qui in mendacio spem ponerent [raised numeral]; justum",
+   "en": null,
+   "unreadable": "the raised numeral is a black blob at 600 dpi in both the text and the foot; not completed from the sequence",
+   "_file": "1",
+   "latinWord": "ponerent",
+   "chunks": [
+    "vi-004"
+   ]
+  },
+  {
+   "page": "p-0049",
+   "series": "lettered",
+   "marker": "a",
+   "markerState": "read",
+   "text": "Unione Ecclesiarum sub forma typi, non voluntatum, ut male Morinus, et ex illo Baronius.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "Unione",
+   "anchorLine": "Unione (a) sermo erat, hocque agebatur nego-",
+   "en": "Union of the Churches under the form of a type, not of wills, as Morinus wrongly [takes it], and Baronius after him.",
+   "_file": "1",
+   "latinWord": "Unione",
+   "chunks": [
+    "vi-004"
+   ]
+  },
+  {
+   "page": "p-0050",
+   "series": "lettered",
+   "marker": "a",
+   "markerState": "read",
+   "text": "Hæc ipse Maximus ad Anastasium suum discipulum. Exstant in Collect. Anast. post Collat.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "es",
+   "anchorLine": "« Cujusnam, heus tu, Ecclesiæ es (a) ? Ipsis enim",
+   "en": "Maximus himself [wrote] this to Anastasius his disciple. It is extant in Anastasius's Collectanea, after the Collationes.",
+   "_file": "1",
+   "latinWord": "es",
+   "chunks": [
+    "vi-004"
+   ]
+  },
+  {
+   "page": "p-0050",
+   "series": "bracket-inline",
+   "marker": null,
+   "markerState": "none",
+   "text": "[f πτίλοις]",
+   "where": "inline",
+   "column": "greek",
+   "anchorWord": "πίλοις",
+   "anchorLine": "οἰκείοις, τὸ τοῦ λόγου, πίλοις [f πτίλοις] ἁλισκομέ-",
+   "en": "A conjecture: a bare slanted f (no point printed; read as forte) before πτίλοις inside the bracket: perhaps πτίλοις 'feathers' for the printed πίλοις 'felts'.",
+   "line": 24,
+   "_file": "1",
+   "greekWord": "πίλοις",
+   "chunks": [
+    "vi-004"
+   ]
+  },
+  {
+   "page": "p-0051",
+   "series": "lettered",
+   "marker": "a",
+   "markerState": "read",
+   "text": "At nunc metropolim ep. sub arch. Heracl.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "quoddam",
+   "anchorLine": "oppidulum quoddam (a) Bizyæ nomine quam cito",
+   "en": "But now [it is] a metropolis [or: ep(iscopal see)] under the archbishop of Heraclea.",
+   "_file": "1",
+   "latinWord": "quoddam",
+   "chunks": [
+    "vi-004",
+    "vi-005"
+   ]
+  },
+  {
+   "page": "p-0051",
+   "series": "lettered",
+   "marker": "b",
+   "markerState": "read",
+   "text": "In Collect. Anastasii, missus Theodosius ex persona Petri patriarchæ; reliqui duo ex persona imperatoris.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "Theodosius",
+   "anchorLine": "alterque Theodosius (b), consulari ambo dignitate",
+   "en": "In Anastasius's Collectanea, Theodosius is said to be sent in the person of the patriarch Peter; the other two in the person of the emperor.",
+   "_file": "1",
+   "latinWord": "Theodosius",
+   "chunks": [
+    "vi-004",
+    "vi-005"
+   ]
+  },
+  {
+   "page": "p-0052",
+   "series": "lettered",
+   "marker": "a",
+   "markerState": "read",
+   "text": "Sic quoque Nem., Damasc. ac Græci alii quasi de illis, quæ Deus nobiscum faciat, et quæ sine nobis.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "potestate",
+   "anchorLine": "rum esse quæ non sunt in nostra potestate (a), sed",
+   "en": "So also Nemesius, Damascene and other Greeks, as of those things which God does with us and those which [happen] without us.",
+   "_file": "1",
+   "latinWord": "potestate",
+   "chunks": [
+    "vi-005"
+   ]
+  },
+  {
+   "page": "p-0054",
+   "series": "lettered",
+   "marker": "a",
+   "markerState": "read",
+   "text": "Anast. casula, quod non videtur aptum, cum non liqueat Maximum presbyterum fuisse: nec ea vox aliud quam pallium commune sonet.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "pallio",
+   "anchorLine": "coloris pallio (a), sic Byzantium ingreditur, una",
+   "en": "Anastasius [has] casula, which does not seem apt, since it is not clear that Maximus was a presbyter, nor does that word mean anything but an ordinary cloak.",
+   "_file": "1",
+   "latinWord": "pallio",
+   "chunks": [
+    "vi-005"
+   ]
+  },
+  {
+   "page": "p-0054",
+   "series": "bracket-inline",
+   "marker": null,
+   "markerState": "none",
+   "text": "προβαλ[λ]όμενοι",
+   "where": "inline",
+   "column": "greek",
+   "anchorWord": "προβαλ[λ]όμενοι",
+   "anchorLine": "καὶ προβαλ[λ]όμενοι, τὸν ἀτύπωτον ἐκεῖνον τύπον,",
+   "en": "A bracketed letter inside the word: the second λ is the editor's supply (or deletion of the doubled λ).",
+   "line": 24,
+   "_file": "1",
+   "greekWord": "προβαλ[λ]όμενοι",
+   "chunks": [
+    "vi-005"
+   ]
+  },
+  {
+   "page": "p-0055",
+   "series": "lettered",
+   "marker": "a",
+   "markerState": "read",
+   "text": "Hæc mal: Baron. post primam auditionem in secretario posita.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "inducunt",
+   "anchorLine": "discipulum inducunt (a) : ad hæc vero et Anasta-",
+   "en": "Baronius wrongly [makes] these things placed after the first hearing, in the secretarium.",
+   "_file": "1",
+   "latinWord": "inducunt",
+   "chunks": [
+    "vi-005",
+    "vi-006"
+   ]
+  },
+  {
+   "page": "p-0057",
+   "series": "lettered",
+   "marker": "a",
+   "markerState": "read",
+   "text": "Epist. ad Theod. At auctor Hypomn. 24 Julii, indict. v, mortuum tradit.",
+   "where": "foot",
+   "column": "latin",
+   "anchorWord": "tradidit",
+   "anchorLine": "(Anastasius scilicet apocrisiarius) tradidit (a).",
+   "en": "The Letter to Theodosius; but the author of the Hypomnesticon reports him dead on 24 July, indiction 5.",
+   "_file": "1",
+   "latinWord": "tradidit",
+   "chunks": [
+    "vi-006"
+   ]
+  },
+  {
+   "page": "p-0057",
+   "series": "bracket-inline",
+   "marker": null,
+   "markerState": "none",
+   "text": "[triennium]",
+   "where": "inline",
+   "column": "latin",
+   "anchorWord": "Maximo",
+   "anchorLine": "numentum. — Divino autem Maximo [triennium]",
+   "en": "Bracketed word in the Latin column: «three years», the editor's supply (the Greek has only ἤδη «already»).",
+   "_file": "1",
+   "latinWord": "Maximo",
+   "chunks": [
+    "vi-006"
+   ]
+  }
+ ],
+ "english": {
+  "vi-002": {
+   "21": "Psal. xiii, 2."
+  },
+  "vi-003": {
+   "5": "II Cor. x, 5."
+  },
+  "vi-004": {
+   "4": "Psal. vii, 10.",
+   "10": "Matth. xvi, 18."
+  }
+ }
+}

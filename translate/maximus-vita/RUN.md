@@ -81,3 +81,7 @@ Readers (Opus): A sheets 1–7, B sheets 8–13 LAUNCHED.
 - **IMAGE CHECK FINAL: R 250 · P 10 · M 11 · ? 18.** kt-apply → applied 192, applied~ 18, doubt-same 17, already 3, **NOT FOUND 20** (`verify/NOT-FOUND.txt`: 12 are p37/p39
   clipped/smeared words → hand patches from ALT2 at build; «…» rows p0039.39–40 must NOT be applied literally (R6 build bug 2)).
 ## Step 4 — apparatus: (a) Migne's foot notes pp. 37–58 (Sonnet); (b) Combefis's *Notæ ad Vitam* + *Notæ ad Acta* (Sonnet; the R6 debt). LAUNCHED together.
+- ✅ Apparatus (a), Sonnet: all 22 pages read; **23 foot notes** (18 lettered, restarting per page, no gaps; 5 numbered Scripture locators, keys illegible, refs read);
+  p58 (a) belongs to the *Acta* (dropped by place.py). 5 inline bracket marks. `notes/result-1.jsonl`, `place.py`, `APPARATUS.json`. Notes bearing on the English: p57 (a)
+  death date (Hypomnesticon: 24 July) vs the Life's 13 August; p52 (a) ἐν ἡμῖν deliberate; p54 (a) *casula*.
+- English fixes listed (`ENGLISH-FIXES.md`, 14 items); fixer (Sonnet) LAUNCHED alongside the Notæ agent.
