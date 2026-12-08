@@ -6,8 +6,8 @@
 - R6 `migne.app/pg/90/acta/` (shipped earlier today): this deploy removed a live «DRAFT (Wilson to read).» About prefix (cause: `build-site.mjs` run without the work key after
   approval) and two kt-apply `plate=` doublings in the Greek (p85, p93).
 - ✅ **Doubling bug: fixed in `kt-apply.py` and in the live corpus** (audit `data/audits/GREEK-DOUBLING-AUDIT.md`; 168 repeats triaged, every suspect plate-read; 21 sites in 7 works
-  repaired, deployed dpl_GaRsSjZw3388hitoCJ6t7N9MqHqo, pushed 793ba828). ⬜ One held: Ad Thalassium Q.57 title (p298) needs a manual alignment of tq-044.
-- ⬜ PROPOSAL: preflight check that fails on «DRAFT» text in any englishState-ours page.
+  repaired, deployed dpl_GaRsSjZw3388hitoCJ6t7N9MqHqo, pushed 793ba828). ✅ Q.57 title too (PARA-MAP override in align-sentences; dpl_FgDg4qiMxJHWSk9w25AcTWHqwg59): audit CLOSED, 22/22.
+- ✅ preflight check 13: DRAFT text on a shipped page fails.
 - Next in the Maximus queue: R8 (small letters; sources not on disk). R5 *Additamenta* = print vol. IV.
 
 # Next session — resume note

@@ -58,3 +58,4 @@ Line numbers = checked/ lines (the verdict TSV is off by one on p298, p346).
 21 sites live (smoke-tested). ⬜ OPEN: Ad Thalassium Q.57 title p298 «τὸ τὸ ἐνεργουμένη. ἐνεργουμένη.» — patch ready (`scratchpad/repair/held-298-rows.tsv`, commented out in
 `scripts/tq-post.py`), applying it breaks tq-044's alignment (QUESTION 57 lands on Greek p21): needs a manual alignment of that chunk. ⬜ Diversa capita: `[qq. … q. 61.]` splits a
 sentence (mask brackets in `scripts/lib/segment.mjs`, shared: test byte-identical first). ⚠ Do NOT rerun `dc-tables.py` (drops 4 hand rows).
+- ✅ Q.57 title SHIPPED 2026-12-07 (dpl_FgDg4qiMxJHWSk9w25AcTWHqwg59). **Audit closed: 22 of 22 live errors fixed.**
