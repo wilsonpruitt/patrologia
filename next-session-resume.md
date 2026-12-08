@@ -1,8 +1,8 @@
 ⏸ **UI change ready, deploy held** (Wilson 2026-12-06): uneven column split (PL 1:1.35, PG 1:1.2; source .93/.9rem) + Computus table overrun fix, committed locally (d0683d22, 103a17bd); ships with the next work's deploy (R3 Ad Thalassium), which still needs its own OK.
 
 ## ▶ 2026-12-07 — MAXIMUS R7 *Vita* + R6 *Acta* LIVE on migne.app (deploy dpl_2wN9PJgRiGSPaxis6wUwPBMcnAqL), englishState ours (both), pushed a8b86e7f
-- ✅ **Eriugena E1 (21405), E2 (9174, Gale; ours at TEXT level), E3 (9180, Ierarchia caelestis) LIVE 2026-12-08.** Next in ruled order (`translate/ERIUGENA-QUEUE.md`):
-  E4 *Versus* (9185) → E5 *Homilia* (9182) → PG 3 Dionysius → E8 → E7 → E9. E3 pattern for big works: 7 stints/3 rounds, harmoniser + GLOSSARY between rounds,
+- ✅ **Eriugena E1 (21405), E2 (9174, Gale; ours at TEXT level), E3 (9180), E4 (9185 Versus), E5 (9182 Homilia) LIVE 2026-12-08.** Next in ruled order (`translate/ERIUGENA-QUEUE.md`):
+  **PG 3 Pseudo-Dionysius** (new PG corpus: scope it under `pg-paired-pilot.md`, Latin twins first, then "which model, and go?") → E8 → E7 → E9. E3 pattern for big works: 7 stints/3 rounds, harmoniser + GLOSSARY between rounds,
   Google witness by a separate reader where a stint is refused, 3 parallel blind reads + 3 range-scoped fixers + one consolidator. ⚠ Agents must use the
   session scratchpad, not `~/patrologia/scratchpad/` (now in .git/info/exclude).
 - ✅ **Eriugena E6 *Versio Ambiguorum* (9183) LIVE 2026-12-08** — Fable pilot adopted (his Latin AS LATIN, E14–E28 in translation-style.md, new `[gr:]` marker
