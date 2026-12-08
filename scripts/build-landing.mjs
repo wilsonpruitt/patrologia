@@ -18,6 +18,8 @@ const read = f => fs.readFileSync(path.join(ROOT, f), 'utf8');
 
 // Recently Englished is editorial: newest first. Prepend when a work ships.
 const RECENT = [
+  // — 2026-12-08 session (DRAFT line, Wilson to read before any deploy; LOCAL BUILD): the Expositiones in Mysticam theologiam, a fourteenth-century Textus cum glossis on Dionysius's Mystical Theology that Migne prints under Eriugena's name (byline Ps.-Eriugena: the ascription rests on one Vienna codex's title); the Latin lemmata rendered as Latin.
+  'pl/122/expositiones-in-mysticam-theologiam-s-dionysii',
   // — 2026-12-08 session (DRAFT line, Wilson to read before any deploy; LOCAL BUILD): John Scottus Eriugena's Latin version of Maximus's Ambigua to John, in Floss's fragment (the preface and the first part only, to PG 91 Latin col. 1115); his Latin rendered as Latin, Floss's notes translated.
   'pl/122/versio-ambiguorum-s-maximi',
   // — 2026-12-07 session (LOCAL BUILD, not deployed; Wilson to approve): Maximus the Confessor, the Commemoratio extract from his letter to the abbot Thalassius (Anastasius's Collectanea), on what the Roman legates did at Constantinople; Latin facing English. A PL piece record (idno 90001), first of its kind.

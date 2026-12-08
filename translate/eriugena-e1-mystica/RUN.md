@@ -21,3 +21,11 @@ Opened 2026-12-08 (Opus coordinator). Wilson: "Keep going opus go with E1". Burn
 - **Re-chunk** done; English frontmatter re-copied from the Latin twins (0000 also gained the banner body lines). `[nt:]` per chunk 0/2/0/4/1 = Latin `[vl:N+]` + `[fn:]` (0275A, 0275B | 0279C×2, 0280D, NOTA a 0281B | 0282C).
 - ⚑ **Italics now in the Latin:** heads carry them (`## *INCIPIT LIBER S[UPER] MYSTICA THEOLOGIA*. *TEXTUS CUM GLOSSIS.*`, same in `heads:` frontmatter); the English heads stay roman by the standing decision. The unit incipit is now the banner line. English body otherwise unaffected.
 - **Gates:** `verify-english 21405` OK (before and after stamping); `plate-gate 21405` OK; `mark-sentences 21405` 47 paragraphs / 151 sentences; `align-sentences 21405 --write` **47/47 sentence-level (100.0%)**, ratio 1.10. `data/volumes.json` untouched; `coverage.json` diff = only the new 21405 entry. No commits, no build.
+
+## Build DONE (2026-12-08, builder agent)
+- **Page:** `site/pl/122/expositiones-in-mysticam-theologiam-s-dionysii/` (`/pl/122/expositiones-in-mysticam-theologiam-s-dionysii/`); cruces `/cruces/pl/122/expositiones-in-mysticam-theologiam-s-dionysii/`. Local build only; no commit, no deploy, englishState not set.
+- `src/english/21405/cruces-0000.md` → `cruces.md` (content unchanged).
+- **Byline Ps.-Eriugena:** mechanism = `data/author-overrides.json` (keyed by workIdno, read by `chunk-work.mjs`) `"21520": "Pseudo-Joannes Scotus Erigena"` + a new `data/author-bios.json` entry (displayName "Ps.-Eriugena", attributionFlag). Chunks NOT re-chunked (injector must not re-run): the `authors:` frontmatter in `src/latin/21405/*` + `manifest.json` + `src/english/21405/*` was edited in place to the same string, exactly what a re-chunk would write.
+- **About text** in `data/work-about.json` (21405), DRAFT-prefixed. `scripts/build-landing.mjs` RECENT: 21405 prepended.
+- **Builder fix:** `build-work-page.mjs` `[vl:]` title attribute leaked a literal `*` for starred keys (`13*`) into the global italic pass and cross-paired italics; the key is now written with U+2217 in the title.
+- `build-lookup.py` (collatinus-arm) run; `build-site.mjs 21405` OK; scan-raw-markers clean; polarity recorded; preflight 13/13.
