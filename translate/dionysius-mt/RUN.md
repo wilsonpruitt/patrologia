@@ -82,3 +82,6 @@ Register key `dionysius-de-mystica-theologia`, live path `/pg/3/de-mystica-theol
 
 ## ✅ Build DONE (builder, 2026-12-08; LOCAL, not deployed/pushed/committed)
 Details in `BUILD.md`. Chain: mt-tables.py (12 drops, 13 breaks, 20 patches) -> place.py (35/35) -> kt-to-site -> mark-sentences (18 ¶, 32 s) -> align 100% (18/18) -> verify OK -> plate-gate OK -> page (9 column blocks) -> index (32 cruces) -> build-site -> build-lookup-grc -> polarity record -> preflight 13/13 exit 0 -> scan-raw-markers clean. Page `/pg/3/de-mystica-theologia/`, badge New, About DRAFT. kt-to-site.py: CONF + two guards (no-xml, before_noital), proved byte-identical on the Mystagogia. data/volumes.json restored. Owed to Wilson: About read, `englishState: "ours"`, deploy.
+
+## SHIPPED 2026-12-08 — ours, deployed dpl_7udR1q2ukEnVXig2HA9kyQrWxaJa (Wilson: "All four")
+Next: CH (11.4K words, Opus from CARD + GLOSSARY; rule the OWED rows at setup). Its own go.
