@@ -9,7 +9,7 @@
   "volume": 122,
   "colFirst": "1221C",
   "colLast": "1240C",
-  "sourceWords": 4942,
+  "sourceWords": 4944,
   "sourceNotes": 0,
   "sourcePbMarks": 76,
   "chunkCount": 5,
@@ -32,11 +32,10 @@
         "SECTIO I LIBER VERSUUM PLURIMORUM. *VERSUS JOANNIS SAPIENTISSIMI AD CAROLUM CALVUM FILIUM LUDOUUICI PII CUJUS AVUS FUIT CAROLUS MAGNUS* .E cod. pervetusto Vatic. Sec. X vel XI ed. Angelo Mai. Classic. Auct. Tom. V, p. 426 sqq. Jam prodeunt ad fidem codicis Christinae 1587, fol. 57-65, ejusdem, opinor, quo Mai utebatur, recogniti.",
         "II. *De cruce.*"
       ],
-      "words": 965,
+      "words": 968,
       "noteCount": 0,
       "incipit": "## I. De Christo crucifixo. Hellenas Troasque suos",
       "verseIndent": [
-        7,
         9,
         11,
         13,
@@ -77,7 +76,7 @@
         83,
         85,
         87,
-        92,
+        89,
         94,
         96,
         98,
@@ -112,7 +111,8 @@
         156,
         158,
         160,
-        162
+        162,
+        164
       ]
     },
     {
@@ -134,7 +134,7 @@
         "IV. *Laudes Yrmindrudis Caroli Calvi uxoris.*",
         "V. *De Christi resurrectione.*"
       ],
-      "words": 1026,
+      "words": 1025,
       "noteCount": 0,
       "incipit": "Auribus hebraicis notum si dixero pascha, Usibus Ausoniae",
       "verseIndent": [
@@ -380,5 +380,20 @@
         70
       ]
     }
-  ]
+  ],
+  "plateNotes": {
+    "source": "data/plate-notes/9185.tsv",
+    "rows": 225,
+    "injected": 225,
+    "byLayer": {
+      "cn": 0,
+      "vl": 203,
+      "fn": 10,
+      "vl-prose": 12
+    },
+    "trimmedAnchor": 0,
+    "headAnchored": 0,
+    "skipped": 0,
+    "sequenceOk": true
+  }
 }

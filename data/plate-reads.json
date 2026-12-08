@@ -34713,6 +34713,148 @@
      "status": "CHECKED ZERO: no NOTAE rule on this page (foot cropped full width)."
     }
    ]
-  }
+  },
+  "9185": {
+  "series": "pl",
+  "volume": 122,
+  "scan": "archive.org patrologiaecurs113unkngoog, https://archive.org/download/patrologiaecurs113unkngoog/page/n<LEAF>.jpg (4309x6684). One leaf at a time to the stint scratchpad, cropped locally with PIL, leaf and crops deleted after use.",
+  "page_map": "leaf = (odd column + 77)/2 in this range (NOT the (col+73)/2 of cols 267-284): n649=1221/1222, n650=1223/1224, n651=1225/1226, n652=1227/1228, n653=1229/1230, n654=1231/1232, n655=1233/1234, n656=1235/1236, n657=1237/1238, n658=1239/1240. Corners read on every leaf (n647 = 1217/1218 confirmed while calibrating).",
+  "second_witness": "Google Books Princeton YkVOAAAAYAAJ, signed src via jscmd=click3 (src already carries zoom=3; adding another zoom returns a 9,103-byte placeholder), cookie jar, 575 px. Word/punctuation level only. PA1221, 1223, 1225, 1227, 1229, 1231, 1233, 1235, 1237, 1239 fetched; Google did not refuse; every patch site and every VL foot checked there.",
+  "note": "Merged 2026-12-08. data/plate-notes/9185.tsv = 225 rows, 225/225 injected. TEI patches 1-4 and 7-9 applied (data/tei-patches/9185.json); patch 5 (1229A δυνατὼς→δυνατὸς) and patch 6 (Βοήθει→βοήθει) DECLINED (archive-only reads), so row n653 a is anchored on the unpatched δυνατὼς. NOTA c on n654 (1231C, 'Ita in codice, non σκότου.', Floss fn) has no visible key on either copy and is NOT placed; it is recorded as an unplaced Floss note in the cruces. Rows n658 39 (patched ἄρχος) and n653 a (end of chunk 0001) verified placed correctly.",
+  "reads": [
+   {
+    "from": "1221C",
+    "to": "1222D",
+    "depth": "full",
+    "date": "2026-12-08",
+    "page": "n649",
+    "source": "archive n649, corners 1221/1222 (archive) + PA1221 corners 1221/1222; Princeton YkVOAAAAYAAJ second witness. Whole-page view for the corners, both columns read in three strips each at 0.42-0.45x, VL foot (and NOTAE) cropped full width in halves at 0.6x, keys and disputed letters zoomed to 0.8-0.9x; tesseract lat+grc OCR-diff against the twin for each column.",
+    "found": "Banner JOANNIS SCOTI / VERSUS. absent from twin (patch proposed). Head lines set separately on the plate (SECTIO I / LIBER VERSUUM PLURIMORUM. / VERSUS JOANNIS … MAGNUS ª. / E cod. …). Text: checked zero word divergences. VL 1-5 placed, NOTAE a placed (head). The upper half of both columns (1221A-B, 1222A-B) is 9183 and was not taken."
+   },
+   {
+    "from": "1223A",
+    "to": "1224D",
+    "depth": "full",
+    "date": "2026-12-08",
+    "page": "n650",
+    "source": "archive n650, corners 1223/1224 + PA1223; Princeton YkVOAAAAYAAJ second witness. Whole-page view for the corners, both columns read in three strips each at 0.42-0.45x, VL foot (and NOTAE) cropped full width in halves at 0.6x, keys and disputed letters zoomed to 0.8-0.9x; tesseract lat+grc OCR-diff against the twin for each column.",
+    "found": "1223A tremutantia (twin) vs tremulantia (both copies): patch proposed. 1224A Stygin: archive smears to Stygiu, Princeton Stygin = twin: no divergence. Otherwise checked zero. VL 1-23 placed; NOTAE: none on this page (checked zero)."
+   },
+   {
+    "from": "1225A",
+    "to": "1226D",
+    "depth": "full",
+    "date": "2026-12-08",
+    "page": "n651",
+    "source": "archive n651, corners 1225/1226 + PA1225; Princeton YkVOAAAAYAAJ second witness. Whole-page view for the corners, both columns read in three strips each at 0.42-0.45x, VL foot (and NOTAE) cropped full width in halves at 0.6x, keys and disputed letters zoomed to 0.8-0.9x; tesseract lat+grc OCR-diff against the twin for each column.",
+    "found": "1226B 'In quo collucent' (twin) vs 'In que' (both copies, one letter): E11, English follows quo (construes), crux, no patch. Otherwise checked zero. VL 1-22 placed; NOTAE a placed."
+   },
+   {
+    "from": "1227A",
+    "to": "1228D",
+    "depth": "full",
+    "date": "2026-12-08",
+    "page": "n652",
+    "source": "archive n652, corners 1227/1228 + PA1227; Princeton YkVOAAAAYAAJ second witness. Whole-page view for the corners, both columns read in three strips each at 0.42-0.45x, VL foot (and NOTAE) cropped full width in halves at 0.6x, keys and disputed letters zoomed to 0.8-0.9x; tesseract lat+grc OCR-diff against the twin for each column.",
+    "found": "1227B twin 'leg tans' vs plate 'legitans' (both copies): patch proposed. 1228D twin 'vebat' (non-word) vs plate 'vehat' (both copies): patch proposed. Otherwise checked zero. VL 1-12 placed; NOTAE a placed."
+   },
+   {
+    "from": "1229A",
+    "to": "1230D",
+    "depth": "full",
+    "date": "2026-12-08",
+    "page": "n653",
+    "source": "archive n653, corners 1229/1230 + PA1229; Princeton YkVOAAAAYAAJ second witness. Whole-page view for the corners, both columns read in three strips each at 0.42-0.45x, VL foot (and NOTAE) cropped full width in halves at 0.6x, keys and disputed letters zoomed to 0.8-0.9x; tesseract lat+grc OCR-diff against the twin for each column.",
+    "found": "1229A Greek: twin δυνατὼς vs plate δυνατὸς (archive at 2150 px/col, omicron clear) and twin Βοήθει vs plate βοήθει (lower case): patches proposed (letter-level, archive-read; Princeton consistent at its resolution). Otherwise checked zero. VL 1-24 placed; NOTAE a, b, c placed (a, b, c anchored on the line end before the next head, so they survive the δυνατὸς patch)."
+   },
+   {
+    "from": "1231A",
+    "to": "1232C (and Section II's first lines, TEI 1231C/1232C second occurrence)",
+    "depth": "full",
+    "date": "2026-12-08",
+    "page": "n654",
+    "source": "archive n654, corners 1231/1232 + PA1231; Princeton YkVOAAAAYAAJ second witness. Whole-page view for the corners, both columns read in three strips each at 0.42-0.45x, VL foot (and NOTAE) cropped full width in halves at 0.6x, keys and disputed letters zoomed to 0.8-0.9x; tesseract lat+grc OCR-diff against the twin for each column.",
+    "found": "Page split: carmen VIII ends in the upper part of both columns; SECTIO II title full width; Section II I begins at the foot of both columns (the TEI labels these lines 1231C/1232C a second time; the plate prints no band letter beside them). Text: checked zero word divergences; Greek diacritics only: 1232A twin Σαρκικἀ vs plate Σαρκικὰ, 1231B accent forms Ὤν/ὢν, εἰσὶν/εἰσίν (crux, no patch: letter-level, no sense effect). VL 1-22 + 7* placed; NOTAE a, b placed; NOTAE c (Ita in codice, non σκότου) read but its key is NOT visible in the title (ΣΚΟΘΘΙ) on either copy: row recorded unplaced."
+   },
+   {
+    "from": "1233A",
+    "to": "1234D",
+    "depth": "full",
+    "date": "2026-12-08",
+    "page": "n655",
+    "source": "archive n655, corners 1233/1234 + PA1233; Princeton YkVOAAAAYAAJ second witness. Whole-page view for the corners, both columns read in three strips each at 0.42-0.45x, VL foot (and NOTAE) cropped full width in halves at 0.6x, keys and disputed letters zoomed to 0.8-0.9x; tesseract lat+grc OCR-diff against the twin for each column.",
+    "found": "1233C twin 'vinciisque' (non-word) vs plate 'vinclisque' (both copies): patch proposed. Otherwise checked zero (1234B mumurque so on both copies = twin). VL 1-17 + 10* placed; NOTAE: none on this page (checked zero)."
+   },
+   {
+    "from": "1235A",
+    "to": "1236D (Section III + Section IV I to line 92)",
+    "depth": "full",
+    "date": "2026-12-08",
+    "page": "n656",
+    "source": "archive n656, corners 12[3]5 (the 3 worn on the archive)/1236 + PA1235; Princeton YkVOAAAAYAAJ second witness. Whole-page view for the corners, both columns read in three strips each at 0.42-0.45x, VL foot (and NOTAE) cropped full width in halves at 0.6x, keys and disputed letters zoomed to 0.8-0.9x; tesseract lat+grc OCR-diff against the twin for each column.",
+    "found": "Page split: SECTIO III title full width at the top; SECTIO IV title full width at mid-page (TEI bare [1235] anchors at both titles). Text: checked zero word divergences; Floss's (?) at 1236C and the two lines of leader dots at 1235D carried as printed. VL 1-8 + 1* placed; NOTAE: none on this page (checked zero)."
+   },
+   {
+    "from": "1237A",
+    "to": "1238C (Section IV I end, IV II Laus Sophiae opening; Section V I 1.-9.)",
+    "depth": "full",
+    "date": "2026-12-08",
+    "page": "n657",
+    "source": "archive n657, corners 1237/1238 + PA1237; Princeton YkVOAAAAYAAJ second witness. Whole-page view for the corners, both columns read in three strips each at 0.42-0.45x, VL foot (and NOTAE) cropped full width in halves at 0.6x, keys and disputed letters zoomed to 0.8-0.9x; tesseract lat+grc OCR-diff against the twin for each column.",
+    "found": "Text checked zero word divergences. Layout: 9. prints Στίχοι Ἰωάννου once with a brace over two half-lines (glorioso Regi Καρόλῳ / τῷ κυρίῳ Καρόλῳ); the TEI repeats Στίχοι Ἰωάννου on the second line (encoding of the brace, crux, no patch). VL 1-3 (Section IV) + 1-26 (Section V; key 2 not repeated in the foot) placed; NOTAE a (long, Labbe + Mai) placed at Glossaria in the head."
+   },
+   {
+    "from": "1239A",
+    "to": "1240C (Section V I 10.-20.; V II Ad Carolum Calvum de Dionysio)",
+    "depth": "full",
+    "date": "2026-12-08",
+    "page": "n658",
+    "source": "archive n658, corners 1239/1240 + PA1239; Princeton YkVOAAAAYAAJ second witness. Whole-page view for the corners, both columns read in three strips each at 0.42-0.45x, VL foot (and NOTAE) cropped full width in halves at 0.6x, keys and disputed letters zoomed to 0.8-0.9x; tesseract lat+grc OCR-diff against the twin for each column.",
+    "found": "Divergences on both copies: 1239C (16.) TEI Κήματος vs plate Ῥήματος -> patch; 1240B (20.) TEI ἄρκος vs plate ἄρχος (VL 39 has L αρχος too) -> patch. 1240C μεγαλύνοι vs μεγαλύνει? both copies smeared at letter level -> crux, no patch. VL 1-50 placed (vl-prose 3, 15, 27, 43, 49); NOTAE a (Liuddo, Flodoardum) placed."
+   }
+  ],
+  "floss_notae": [
+   {
+    "leaf": "n649",
+    "status": "ONE NOTA: a, at the head (AVUS FUIT CAROLUS MAGNUS); fn row, English [nt:] written."
+   },
+   {
+    "leaf": "n650",
+    "status": "CHECKED ZERO: no NOTAE on this page."
+   },
+   {
+    "leaf": "n651",
+    "status": "ONE NOTA: a, at Ὀρθόδοξος (1225B); fn row, English [nt:] written."
+   },
+   {
+    "leaf": "n652",
+    "status": "ONE NOTA: a (1228A); fn row, English [nt:] written."
+   },
+   {
+    "leaf": "n653",
+    "status": "THREE NOTAE: a, b, c at the Greek line-ends closing VI, VII, VIII's predecessors (1229A, 1230A, 1230C); fn rows, English [nt:] written."
+   },
+   {
+    "leaf": "n654",
+    "status": "THREE NOTAE: a, b placed; c ('Ita in codice, non σκότου.') read but its key is NOT visible in the Section II title on either copy: row recorded UNPLACED, no English [nt:] written for it."
+   },
+   {
+    "leaf": "n655",
+    "status": "CHECKED ZERO: no NOTAE on this page."
+   },
+   {
+    "leaf": "n656",
+    "status": "CHECKED ZERO: no NOTAE on this page."
+   },
+   {
+    "leaf": "n657",
+    "status": "ONE NOTA: a (Labbe's description of the S. Germain codex + Mai), at Glossaria in the head of Section V I; fn row, English [nt:] written."
+   },
+   {
+    "leaf": "n658",
+    "status": "ONE NOTA: a (Liuddo, Flodoard), at Λιύδδο (1239C); fn row, English [nt:] written."
+   }
+  ]
+ }
  }
 }

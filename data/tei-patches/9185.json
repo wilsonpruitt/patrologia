@@ -1,0 +1,54 @@
+{
+ "note": "Corrections to the Corpus Corporum TEI for 9185 (Joannes Scotus Erigena, Versus, PL 122), applied by chunk-work.mjs BEFORE the transform. Corrections to the DIGITIZATION only. Merged 2026-12-08 from stint E4 (data/briefs/9185-PENDING-TEI-PATCHES-0000.md). NOT filed / DECLINED by coordinator ruling: 1229A δυνατὼς→δυνατὸς (read on the archive copy only; Princeton cannot settle an accent at 575 px; the same line at 1237B already reads δυνατὸς) and 1229A Βοήθει→βοήθει (case only, archive-only). The plate-note NOTA a at 1229A is therefore anchored on the UNPATCHED δυνατὼς.",
+ "patches": [
+  {
+   "work": "9185 Joannes Scotus, Versus (PL 122)",
+   "col": "1221C",
+   "find": "<div1>\n        <head>SECTIO I LIBER",
+   "replace": "<div1>\n<head type=\"book-title\">JOANNIS SCOTI VERSUS.</head>\n        <head>SECTIO I LIBER",
+   "why": "TEXT LOST FROM THE DIGITIZATION + FRONT MATTER TO HEADS (E13; precedent 21405, 9174). Plate prints JOANNIS SCOTI / VERSUS. across the full width above SECTIO I: archive n649 and Princeton PA1221."
+  },
+  {
+   "work": "9185 Joannes Scotus, Versus (PL 122)",
+   "col": "1223A",
+   "find": "Commoto centro tremutantia saxa",
+   "replace": "Commoto centro tremulantia saxa",
+   "why": "PLATE READ 2026-12-08: archive n650 and Princeton PA1223 both print tremulantia; tremutantia is not a word (E11)."
+  },
+  {
+   "work": "9185 Joannes Scotus, Versus (PL 122)",
+   "col": "1227B",
+   "find": "Orans, ac leg tans libros",
+   "replace": "Orans, ac legitans libros",
+   "why": "PLATE READ 2026-12-08: archive n652 and Princeton PA1227 both print legitans; the twin lost the i."
+  },
+  {
+   "work": "9185 Joannes Scotus, Versus (PL 122)",
+   "col": "1228D",
+   "find": "hinc super astra vebat.",
+   "replace": "hinc super astra vehat.",
+   "why": "PLATE READ 2026-12-08: archive n652 and Princeton PA1227 both print vehat; vebat is not a word."
+  },
+  {
+   "work": "9185 Joannes Scotus, Versus (PL 122)",
+   "col": "1233C",
+   "find": "pavidum, vinciisque ligatum",
+   "replace": "pavidum, vinclisque ligatum",
+   "why": "PLATE READ 2026-12-08: archive n655 and Princeton PA1233 both print vinclisque; vinciisque is not a word."
+  },
+  {
+   "work": "9185 Joannes Scotus, Versus (PL 122)",
+   "col": "1239C",
+   "find": "Κήματος ὅπλα Θεοῦ",
+   "replace": "Ῥήματος ὅπλα Θεοῦ",
+   "why": "PLATE READ 2026-12-08: archive n658 and Princeton PA1239 both print Ῥήματος, as the same Greek does at 1239B; the Latin gloss reads verbi. Κήματος is not a word."
+  },
+  {
+   "work": "9185 Joannes Scotus, Versus (PL 122)",
+   "col": "1240B",
+   "find": "κλυτὸς ἄρκος</foreign>",
+   "replace": "κλυτὸς ἄρχος</foreign>",
+   "why": "PLATE READ 2026-12-08: archive n658 and Princeton PA1239 both print ἄρχος; Floss's VL 39 gives Labbe's form as κλυτος αρχος. Plate-note row n658 39 is anchored on the patched form."
+  }
+ ]
+}

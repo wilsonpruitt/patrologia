@@ -155,8 +155,10 @@ The English translates it **as English words of the line**, under the same rules
 16. **1238C, Section V 9., the brace.** The plate prints *Στίχοι Ἰωάννου* once, with a brace over two
     half-lines. The TEI repeats it on the second line. The English follows the TEI rows.
 17. **Floss NOTA c on 1231/1232 (*Ita in codice, non σκότου.*) is UNPLACED.** Its key is not visible in the
-    Section II title (ΣΚΟΘΘΙ) on either copy. Following the brief, the key is not inferred. The row is in the
-    TSV with an empty anchor, and **no English `[nt:]` was written for it**.
+    Section II title (ΣΚΟΘΘΙ) on either copy. Following the brief, the key is not inferred. The row was left
+    OUT of the injected TSV (merge ruling), and **no English `[nt:]` was written for it**. Text of the note for the
+    cruces page: *Ita in codice, non σκότου.* ("So in the codex, not σκότου"), Floss, leaf n654 / cols 1231-1232.
+    Also: the 1229A *δυνατὼς* and *Βοήθει* readings of the plate were NOT patched into the TEI (archive-only reads).
 18. **TEI band labels.** Section II's first lines carry 1231C/1232C a second time. On the plate they stand
     at the foot of both columns, below the SECTIO II title. Section starts carry bare `[1231]`, `[1235]` and
     `[1237]` anchors. All are carried verbatim and in place, as TEI structure. ⚑ For the builder: the column
