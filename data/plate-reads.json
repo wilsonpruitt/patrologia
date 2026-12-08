@@ -33565,6 +33565,169 @@
      "found": "image check + apparatus 2026-12-07; Combefis's notes (apparatus)"
     }
    ]
+  },
+  "9183": {
+   "series": "pl",
+   "volume": 122,
+   "scan": "archive.org patrologiaecurs113unkngoog, https://archive.org/download/patrologiaecurs113unkngoog/page/n<LEAF>.jpg (4309x6684, 1-bit). One leaf at a time in the stint scratchpad, cropped locally with PIL (column halves at x 420-2290 / 2170-4000, ~1400 px segments; foot full width), deleted after use. No crop crossed the gutter.",
+   "page_map": "leaf = (odd column + 77) / 2, confirmed by printed corners read first on every leaf n635-n649 across all three stints (n635 = 1193/1194 ... n649 = 1221*/1222).",
+   "second_witness": "Stint A: NONE opened (Google refused; archive 1-bit alone, one-letter calls are candidates, three held). Stints B and C: Google Books Princeton YkVOAAAAYAAJ at the one-letter sites. PG 91 local plates (raw/kraken/maximus-ambigua/pages) as second printing at E26/[gr:] sites.",
+   "note": "Merged 2026-12-08 from E6 stints A/B/C (data/briefs/9183-PLATE-READS-{0000,0003,0006}.json, which also hold floss_notae and checked-zero variae_lectiones). Boundary leaves n640 (1203C) and n644 (1212B) are read by two stints.",
+   "reads": [
+    {
+     "from": "1193",
+     "to": "1194D",
+     "depth": "full",
+     "date": "2026-12-08",
+     "page": "n635",
+     "source": "archive n635, corners 1193/1194; whole leaf in column segments, zooms on 1194C and the foot.",
+     "found": "ONE DIVERGENCE: 1194C plate 'archiepiscopo Cyzici Joanne' where our twin has 'archiepiscopi'; PG 91 p. 585 Latin also prints 'archiepiscopo' (read at the PG plate). English follows the plate; TEI patch filed (candidate). The Gale/Mabillon banner line ('A Mabillonio acceptam edidit Thomas Gale in Appendice ad Joannis Scoti opus de divisione Naturae p. 1-45.') is on the plate and absent from the twin: PROPOSAL only, in cruces-0000.md. Floss NOTA a after 'Ambiguorum' (1194C) recovered."
+    },
+    {
+     "from": "1195A",
+     "to": "1196D",
+     "depth": "full",
+     "date": "2026-12-08",
+     "page": "n636",
+     "source": "archive n636, corners 1195/1196; both columns in segments; zooms on 1196A line end and on the NOTAE (leaf re-fetched once to re-read note c).",
+     "found": "Text word for word as our twin, except 1196A, the last 'καταφατ.κὴ' (twin 'καταφατκὴ'): worn at line end, iota not settled on this copy; PG 91 p. 585 prints 'καταφατικὴ' at all three places (read at the PG plate). English writes καταφατικὴ under E12/E26; crux, no patch. NOTAE a-e recovered; note a 'Sc l' and note d 'Cre o' have a dropped sort; note c's last word '?obis' has a worn first letter (n or v) and is recorded as illegible."
+    },
+    {
+     "from": "1197A",
+     "to": "1198D",
+     "depth": "full",
+     "date": "2026-12-08",
+     "page": "n637",
+     "source": "archive n637, corners 1197/1198; both columns in segments; zoom on 1198B 'eum vero' and on the NOTAE.",
+     "found": "ONE DIVERGENCE: 1198B plate 'eum vero in gaudium' where our twin has 'cum vero'; PG 91 p. 588 Latin also prints 'eum vero' (read at the PG plate). English follows the plate; TEI patch filed (candidate). NOTAE a-e recovered; d is keyed in the CAPITULUM I head lemma at 'pueris' (the phrase recurs in the body)."
+    },
+    {
+     "from": "1199A",
+     "to": "1200D",
+     "depth": "full",
+     "date": "2026-12-08",
+     "page": "n638",
+     "source": "archive n638, corners 1199/1200; both columns in segments; zooms on the NOTAE.",
+     "found": "CHECKED ZERO divergences against our twin. NOTAE a-c recovered (a: Floss's Greek breathing/accent worn, controlled to Gale's ἕποντος, PG 91 p. 589 note m)."
+    },
+    {
+     "from": "1201A",
+     "to": "1202D",
+     "depth": "full",
+     "date": "2026-12-08",
+     "page": "n639",
+     "source": "archive n639, corners 1201/1202; both columns in segments (left crop widened to x=2020 after a clipped first pass); zooms on 1201A and the NOTAE.",
+     "found": "ONE POINT-LEVEL DIVERGENCE: 1201A plate 'Moyses quidem:' (colon) where our twin has 'quidem.'; PG 91 p. 591 Latin also prints 'quidem :' (read at the PG plate). English follows the colon; TEI patch filed (candidate). NOTAE a-g recovered."
+    },
+    {
+     "from": "1203A",
+     "to": "1203C",
+     "depth": "full",
+     "date": "2026-12-08",
+     "page": "n640",
+     "source": "archive n640, corners 1203/1204; left column 1203A-C to 'sermonem faciam' in segments, zoom on 1203A 'solius Dei' and on the whole foot.",
+     "found": "1203A plate 'solius Dei. utpote' shows a point where our twin has a comma; PG 91 p. 592 prints 'Dei,'. Point on one copy against a comma in the second printing: crux only, no patch, English keeps the comma. NOTAE a, b (keys in 1203A) recovered. Keys c, d on this leaf fall after 1203C and are stint B's: observed, not placed (c 'I. e. *coexistentem*.', d 'In Graeco διανοούμενον, verte *pertransiens*.' as read at 0.5x)."
+    },
+    {
+     "from": "1203C",
+     "to": "1204D",
+     "depth": "full",
+     "date": "2026-12-08",
+     "page": "n640",
+     "source": "archive n640, corners 1203 / 1204. Read from 'Quis enim ratione considerans' (stint boundary inside 1203C) to the foot of col. 1204, both columns in segments; Princeton PA1203 at the note keys and the foot.",
+     "found": "CHECKED ZERO divergences against our twin 1203C-1204D (both copies). Plate prints 'omnium ad eum relatione' (PG 91 Latin prints eam, Gale: lege eum) and 'dum sit ineffabilis et intelligibilis' (both PL copies; PG 91's Latin p. 594 prints inintelligibilis: crux, see cruces-0003.md). NOTAE c (after cumdiscretam, 1203D) and d (after ostendens, 1204B) in this range; a and b belong to stint A's 0002."
+    },
+    {
+     "from": "1205A",
+     "to": "1206D",
+     "depth": "full",
+     "date": "2026-12-08",
+     "page": "n641",
+     "source": "archive n641, corners 1205 / 1206; both columns top to foot in segments; Princeton PA1205 at note a and the foot.",
+     "found": "CHECKED ZERO divergences against our twin. 'theosin' (1206B) as printed. NOTAE a after inseparabiliter (1206D); its closing point confirmed on PA1205."
+    },
+    {
+     "from": "1207A",
+     "to": "1208D",
+     "depth": "full",
+     "date": "2026-12-08",
+     "page": "n642",
+     "source": "archive n642, corners 1207 / 1208; both columns top to foot in segments; Princeton PA1207 at 1208C and the note keys.",
+     "found": "ONE DIVERGENCE: 1208C plate 'neque aliud quid esse praeter hoc' where our twin has 'quidesse' (both PL copies set two words); patch filed in 9183-PENDING-TEI-PATCHES-0003.md, English renders the plate. 1208D 'unquam sistis motu' as printed on both PL copies (E26: PG 91 Latin p. 599 prints sistit; crux). Floss's bracket '[scripturam]' (1208D) and '[hoc est consummationem]' (1208C) as printed. NOTAE a (after Stromatei, 1207A), b (after accedentes, 1207D; runs on into the right foot column), c (after circumspirans, 1208A)."
+    },
+    {
+     "from": "1209A",
+     "to": "1210D",
+     "depth": "full",
+     "date": "2026-12-08",
+     "page": "n643",
+     "source": "archive n643, corners 1209 / 1210; both columns top to foot in segments.",
+     "found": "CHECKED ZERO divergences against our twin. NOTAE a (after adorent, 1209B; Floss's [unitatem] in square brackets) and b (after filii, 1210B)."
+    },
+    {
+     "from": "1211A",
+     "to": "1212B",
+     "depth": "full",
+     "date": "2026-12-08",
+     "page": "n644",
+     "source": "archive n644, corners 1211 / 1212; left column top to foot and right column 1212A-B in segments to the stint boundary 'in aedificationem suimet in dilectione'; Princeton PA1211 at 1211C.",
+     "found": "CHECKED ZERO divergences against our twin 1211A-1212B, including 'unuscujusque membri' (1212B, as printed) and the Eph 1 and Eph 4 quotations. 1211C: the archive copy looks like 'animum', Princeton and our twin read 'animam'; nothing filed (crux). Foot: CHECKED ZERO, no NOTAE (as SETUP's inventory)."
+    },
+    {
+     "from": "1212B",
+     "to": "1212D",
+     "depth": "full",
+     "date": "2026-12-08",
+     "page": "n644",
+     "source": "archive n644, corners 1211 / 1212, running head VERSIO AMBIGUORUM S. MAXIMI. Right column read from 'Non aestimo de cetero' (1212B) to the foot in ~1400 px segments cropped at x 2170-3840 (no crop across the gutter). Foot cropped full width.",
+     "found": "CHECKED ZERO divergences against our twin in 1212B-D; [1212C] at 'Mysterium', [1212D] at 'accipiendam' as in the TEI. Foot: no NOTAE, no VARIAE LECTIONES (checked zero). The left column (col. 1211) belongs to chunk 0005 and was not collated by this stint."
+    },
+    {
+     "from": "1213A",
+     "to": "1214D",
+     "depth": "full",
+     "date": "2026-12-08",
+     "page": "n645",
+     "source": "archive n645, corners 1213 / 1214. Both columns read top to foot in four segments each; foot full width. Princeton PA1213 (corners 1213 / 1214) fetched for the one-letter site at 1213C, crop at 2x.",
+     "found": "ONE divergence: 1213C plate 'relinquens', twin 'reliquens' (both copies agree with the plate; patch filed). Otherwise word-for-word clean, including the italic runs 'primum testamentum ... locus.' (1213A) and 'Omnis, qui vivit ... aeternum.' (1213C), 'speciem?' (1214A), 'auscultandum ?' (1214D), and the Cap. III head and lemma. Foot: no NOTAE, no VARIAE LECTIONES (checked zero)."
+    },
+    {
+     "from": "1215A",
+     "to": "1216D",
+     "depth": "full",
+     "date": "2026-12-08",
+     "page": "n646",
+     "source": "archive n646, corners 1215 / 1216. Left column in four segments, right column in four (R0-R3) including the Cap. IV and Cap. V heads; foot in two halves (NOTAE run across both columns). Princeton PA1215 for the Cap. V lemma at 4x.",
+     "found": "ONE divergence: 1216C Cap. V lemma, plate 'sincere', twin 'syncere' (Princeton agrees with the plate; patch filed). Floss's '[omne quod fecit]' (1215A) and '[videlicet animam]' (1215B) on the plate with no inner spaces (TEI has spaces; not a word difference). 'copula' (1215D) as in the twin. NOTAE a-d read, keys at 'distributam' (1215D), 'exaltentur' (1216A), 'eam' (1216D), 'manifestans' (1216D). No VARIAE LECTIONES."
+    },
+    {
+     "from": "1217A",
+     "to": "1218D",
+     "depth": "full",
+     "date": "2026-12-08",
+     "page": "n647",
+     "source": "archive n647, corners 1217 / 1218. Both columns in four segments each; foot full width (re-fetched once for a 2x crop of the Greek of note b).",
+     "found": "CHECKED ZERO divergences. 1218A 'ministrum' with no terminal stop is on the plate (as in the twin). Cap. VI head as in the twin. NOTAE a-c read, keys at 'inconsequentiam' (1217A), 'ostendens' (1217A), 'principali' (1218D). No VARIAE LECTIONES."
+    },
+    {
+     "from": "1219A",
+     "to": "1220D",
+     "depth": "full",
+     "date": "2026-12-08",
+     "page": "n648",
+     "source": "archive n648, corners 1219 / 1220. Both columns in four segments each; foot in two halves.",
+     "found": "CHECKED ZERO divergences. 1219B 'ipse magis' on the plate (PG 91 p. 610, read at the plate, prints 'ipsi'; E26, English 'themselves'). Cap. VII and VIII heads as in the twin. 'ad animam referentes' and 'rationes animo adunantes' (1219D) as in the twin. NOTAE a-f read, keys at 'muniens' (1219A), 'modus' (1219A), 'intellexerunt' (1219B), 'docuerunt' (1219B), 'inditi' (1220B), 'habitos' (1220D). No VARIAE LECTIONES."
+    },
+    {
+     "from": "1221A",
+     "to": "1222B",
+     "depth": "full",
+     "date": "2026-12-08",
+     "page": "n649",
+     "source": "archive n649, corners 1221* / 1222 (an asterisk is printed after 1221), running head VERSUS. Top section (the end of 9183, above the JOANNIS SCOTI VERSUS title) read in two segments per column; the NOTAE under it read.",
+     "found": "CHECKED ZERO divergences. 'Quid enim ... poterit.' ends with a full stop on the plate, as in the twin. 'quantum possibile, est animae' comma as in the twin. NOTA a (the only one under 9183's text on this leaf) read, key at 'docentes' (1222A). The rest of the leaf is the Versus (a different work) and its own apparatus; not read for this stint."
+    }
+   ]
   }
  }
 }

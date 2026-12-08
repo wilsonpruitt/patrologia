@@ -9,7 +9,7 @@
   "volume": 122,
   "colFirst": "1193",
   "colLast": "1222B",
-  "sourceWords": 10284,
+  "sourceWords": 10285,
   "sourceNotes": 0,
   "sourcePbMarks": 111,
   "chunkCount": 10,
@@ -117,7 +117,7 @@
       "heads": [
         "CAPITULUM II. EJUSDEM EX EODEM SERMONE. In hoc: *Quae erga me sapientia, et quod magnum mysterium? An vult partem nos esse Dei, et desursum fluentes, ut non per dignitatem exaltati, et caelestia contemplantes despiciamus Creatorem, in luctatione ac pugna, quae contra corpus est, ad ipsum semper aspiciendum, et conjunctam infirmitatem nutrituram esse dignitatis.* (cont.)"
       ],
-      "words": 1169,
+      "words": 1170,
       "noteCount": 0,
       "incipit": "Haec et hujusmodi deiferum hunc virum arbitror intelligentem"
     },
@@ -200,7 +200,7 @@
       "colFirst": "1216D",
       "colLast": "1219B",
       "heads": [
-        "CAPITULUM V. EJUSDEM EX EPITAPHIO IN SANCTUM ATHANASIUM. In hoc: *Cui igitur licitum fuit, per rationem et contemplationem pertranseunti materiam et carnale hoc, sive nimbum oportet dicere, sive velamen, cum Deo fieri, et purissimo lumine teneri, quantum possibile est humanae naturae, beatus iste ascensione hinc, et illinc deificatione, de qua syncere philosophari donatur, et super materialem dualitatem fieri per intellectam in trinitate unitatem.*",
+        "CAPITULUM V. EJUSDEM EX EPITAPHIO IN SANCTUM ATHANASIUM. In hoc: *Cui igitur licitum fuit, per rationem et contemplationem pertranseunti materiam et carnale hoc, sive nimbum oportet dicere, sive velamen, cum Deo fieri, et purissimo lumine teneri, quantum possibile est humanae naturae, beatus iste ascensione hinc, et illinc deificatione, de qua sincere philosophari donatur, et super materialem dualitatem fieri per intellectam in trinitate unitatem.*",
         "CAPITULUM VI. QUOMODO EST NIMBUS ET VELAMEN CARO.",
         "CAPITULUM VII. QUOMODO VOLUPTAS FIT."
       ],
@@ -229,5 +229,20 @@
       "noteCount": 0,
       "incipit": "Tres enim universales motus habere animam in unum"
     }
-  ]
+  ],
+  "plateNotes": {
+    "source": "data/plate-notes/9183.tsv",
+    "rows": 45,
+    "injected": 45,
+    "byLayer": {
+      "cn": 0,
+      "vl": 0,
+      "fn": 45,
+      "vl-prose": 0
+    },
+    "trimmedAnchor": 0,
+    "headAnchored": 0,
+    "skipped": 0,
+    "sequenceOk": true
+  }
 }

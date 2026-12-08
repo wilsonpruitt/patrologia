@@ -22,7 +22,7 @@ Column "Maximus" = the ruling in `translate/maximus-ambigua/GLOSSARY.md` for the
 | motus | κίνησις | motion | motion |
 | passio | πάθος | passion | passion |
 | habitus | ἕξις | habit | habit |
-| habitudo | σχέσις | relation ⬜ (seen in 0008, outside the slice) | relation |
+| habitudo | σχέσις (ἕξις at 1196D preface and 1218B: `[gr:]` there) | relation (RULED at merge, everywhere) | relation |
 | contemplatio / contemplativus | θεωρία / θεωρητικός | contemplation / contemplative | same |
 | scientia | γνῶσις | knowledge | knowledge |
 | concupiscentia | ἐπιθυμία | desire | desire |
@@ -33,7 +33,7 @@ Column "Maximus" = the ruling in `translate/maximus-ambigua/GLOSSARY.md` for the
 | sensus · sensibilia · intelligibilia | αἴσθησις · αἰσθητά · νοητά | sense · sensible things · intelligible things | same |
 | rationabilia / rationalia | τὰ λογικά | the rational beings | same |
 | mansio | μονή | abiding | abiding |
-| notitia | ἔννοια | notion (1198A). ⬜ he also has it for other Greek (*secundum notitiam* 1200C = κατ᾿ ἐπίνοιαν): report each | notion |
+| notitia | ἔννοια | notion (1198A; RULED). *notio* is a different word: "conception" (see §8). ⬜ he also has it for other Greek (*secundum notitiam* 1200C = κατ᾿ ἐπίνοιαν): report each | notion |
 | cooperator | συνεργός | fellow-worker | same |
 | nimbus · velamen | νέφος · προκάλυμμα | cloud · veil | same |
 | finis | τέλος | end | end |
@@ -47,7 +47,7 @@ Column "Maximus" = the ruling in `translate/maximus-ambigua/GLOSSARY.md` for the
 |---|---|---|---|---|
 | furor | θυμός | fury | anger | |
 | caritas | ἀγάπη | charity | love | keeps *amor* free |
-| amare / amor | ἐρᾶν / ἔρως | love ⬜ | yearning | *qui salutem amat* 1198B |
+| amare / amor | ἐρᾶν / ἔρως | love (RULED at merge) | yearning | *qui salutem amat* 1198B |
 | desiderium | στοργή (1198D), ἔφεσις (1199C) | longing | affection / aspiration | kept apart from *concupiscentia* |
 | actio · activus · activa vita | πρᾶξις · πρακτικός | action · active · the active life | practice · practical | the Latin pair *activa / contemplativa* is itself a tradition |
 | operatio | ἐνέργεια | operation | activity | *operatio activa* "active operation" |
@@ -125,5 +125,63 @@ Column "Maximus" = the ruling in `translate/maximus-ambigua/GLOSSARY.md` for the
 | 1200C | qui sacram … introduxerunt | rendered in line | not in the Greek (Floss n638 c) |
 | 1219A | vincens · muniens | overcoming · fortifying | ἐπερείδουσα · ἀποτειχίζουσα (Floss n648 a) |
 | print only | excommunicare (ἀφορίζω) · justificavit · *nondum* (οὐκ ἔτι) · *per consilium ac voluntatem* (θέσις) · *de potestatis* (ἐξ οὐσίας) | his word each time | CONTEXT §2b, §3 |
+
+## 8. Added at merge (E6 stints A/B/C and the coordinator's rulings, 2026-12-08)
+
+Rulings (applied across all 10 chunks, logged in `src/english/9183/cruces.md` §0.3):
+
+| Latin | Greek behind it | English | note |
+|---|---|---|---|
+| notitia | ἔννοια, κατανόησις, κατ᾿ ἐπίνοιαν | notion | |
+| notio, notiones | ἔμφασις | conception(s) | kept apart from *notitia* |
+| dilectio | ἀγάπη (Eph 4:16) | dilection | first-use note: Latin *dilectio*, kept apart from *amor* "love" and *caritas* "charity" (in the cruces, no extra `[nt:]`: parity) |
+| amor / amare | | love | |
+| conversatio | βίος, πολιτεία | way of life | everywhere (never "conversation") |
+| habitudo | σχέσις, ἕξις | relation | everywhere; `[gr:]` where it answers ἕξις (1196D, 1218B) |
+| habitus | ἕξις, σχέσις | habit | kept apart from *habitudo* (E22) |
+| Cap. II lemma | | "…that we be a part of God, and flowing down from above, so that we may not, exalted through dignity…, despise the Creator…" | *ut non* on the verb; stint B's form in all heads |
+
+Terms listed by the stints (not previously in this file):
+
+| Latin | Greek | English here |
+|---|---|---|
+| excessus (1202A, 1202D) | ἔκστασις | ecstasy |
+| excessus intellectualis (1202C) | ἐκχώρησις γνωμική | an intellectual withdrawal |
+| corrationabiliter (1202A, 1203A) | ἀναλόγως | in proportion |
+| bombus (1197B) | τομή (Floss b) | booming |
+| immoderatus (1199A) | ἄσχετος | immoderate |
+| immensum (1201C; 1216C *immensam*) | ἄσχετος | unmeasured (1216C: "immeasurable") |
+| sparsor (1201A) | σκεδασμός | scatterer |
+| dispertita (1203C) | (θρυλουμένην) | divided |
+| fixura (1200A–B) | παγιότης, πῆξις | fixity |
+| cognatus (1199B) | συμφυής | akin |
+| deiferus / deifer (1197C, 1203C, 1216B) | θεοφόρος, θεόφρων | God-bearing |
+| mater (1198C) | μήτρα | mother (Latin as Latin, E14) |
+| magister, lower-case (1199C, 1203A) | διδάσκαλος | the master (capital only in Cap. VI: "the Master") |
+| causa (1203C–1206B, for λόγος) | λόγος | cause (as he chose, E23; `[gr:]` at first occurrence) |
+| pars · portio | μοῖρα · μέρος | part · portion (kept as two words) |
+| merito | ὡς | rightly |
+| abdicativa (theologia) | ἀποφατική | abdicative |
+| concionator | συνήγορος | preacher |
+| speculatio | σκοπός | speculation |
+| principale exemplar / exemplum | ἀρχέτυπον | principal exemplar / principal example |
+| inconversibiliter, inconversibilitas | ἀπαρατρέπτους; ἀτρεψία | unconvertibly, unconvertibility |
+| circumspirans | περιφύς | breathing around |
+| impassibilis (*impassibilem valde habitum*) | ἀπαθεστάτην | very impassible |
+| unitas (rationabilium) | ἑνάς | unity |
+| discissio | σκεδασμός | cleaving (*dispersio* "dispersion" is the other Latin word) |
+| perseverantia | μονιμότης | perseverance |
+| nutritura (lemma) | παιδαγωγία | nurture |
+| potestas (Eph 1:21) | ἐξουσία | authority (*virtus* = δύναμις "power"; Col 1:16 *Potestates* "Powers") |
+| magistri (Eph 4:11) | διδάσκαλοι | masters |
+| collocatum (Eph 4:16) | συμβιβαζόμενον | settled (*collocatio* "settlement") |
+| aggravare | | aggravate |
+| theosin / theosis (1206B) | θέωσις | *theosis*, italic, nominative; first-use note in the cruces: Greek θέωσις, "deification" |
+| potentia | δύναμις | potency (RULED in use: *naturalibus potentiis*); *virtus* where the Greek has δύναμις = "power" |
+| copula | | bond |
+| peregrinatio / peregrinans | | sojourn / sojourner |
+| aeque | ἴσως | equally |
+| voluptas (head, Cap. VII) · delectatio (text) | ἡδονή (both) | pleasure · delight |
+| rationem facere | | making (no) account (idiom extension of *rationem reddere*; human to confirm) |
 
 A term not listed: choose from the Latin by the test above, keep it, and name it in the stint report with the Greek behind it.

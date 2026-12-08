@@ -1,0 +1,26 @@
+{
+ "note": "Corrections to the Corpus Corporum TEI for 9183 (Eriugena, Versio Ambiguorum S. Maximi, PL 122), applied by chunk-work.mjs BEFORE the transform. Corrections to the DIGITIZATION only. Merged 2026-12-08 from stints B and C (both witnesses read at each site). HELD, not applied, awaiting a Google-witness read Wilson has not authorized: stint A's 1194C archiepiscopi->archiepiscopo, 1198B cum->eum, 1201A quidem.->quidem: (data/briefs/9183-PENDING-TEI-PATCHES-0000.md).",
+ "patches": [
+  {
+   "work": "9183 Eriugena, Versio Ambiguorum S. Maximi (PL 122)",
+   "col": "1208C",
+   "find": "aliud quidesse praeter",
+   "replace": "aliud quid esse praeter",
+   "why": "PLATE READ 2026-12-08 (E6 stint B, data/briefs/9183-PENDING-TEI-PATCHES-0003.md): archive n642 + Princeton PA1207 both print two words, quid esse; the twin's quidesse is not a Latin word and the plate construes and answers PG's Greek μὴ ἄλλο τι εἶναι. Two witnesses agree."
+  },
+  {
+   "work": "9183 Eriugena, Versio Ambiguorum S. Maximi (PL 122)",
+   "col": "1213C",
+   "find": "irrationabilem opinionem reliquens",
+   "replace": "irrationabilem opinionem relinquens",
+   "why": "PLATE READ 2026-12-08 (E6 stint C, data/briefs/9183-PENDING-TEI-PATCHES-0006.md): archive n645 + Princeton PA1213 both print relinquens; the twin's reliquens is a non-word and the plate answers PG's ἀφεὶς. Two witnesses agree."
+  },
+  {
+   "work": "9183 Eriugena, Versio Ambiguorum S. Maximi (PL 122)",
+   "col": "1216C",
+   "find": "de qua syncere philosophari",
+   "replace": "de qua sincere philosophari",
+   "why": "PLATE READ 2026-12-08 (E6 stint C, data/briefs/9183-PENDING-TEI-PATCHES-0006.md): archive n646 + Princeton PA1215 both print sincere (no descender). Orthography only. The string also stands in the Cap. V head, so chunk 0008's frontmatter heads change on re-chunk."
+  }
+ ]
+}
