@@ -1,58 +1,59 @@
 {
- "note": "PL 'pieces': a sub-range of a parent TEI shipped as its own work (the CC TEI is one file per Corpus Corporum text; Migne sometimes prints a separately-citable item inside another text, here an extract of Maximus's letter to Thalassius inside Anastasius's Collectanea). Idnos >= 90000 are RESERVED for pieces (real text idnos top out near 21738); never reuse one. Read by scripts/lib/pl-pieces.mjs -> build-works.mjs (registry record, workStatus null so the landing badge is the weak 'New'; englishState set by the usual passes), chunk-work.mjs (reads the PARENT TEI, applies `patches` -- each find must match exactly once in the parent -- cuts from the `from` pb through `endWords`, drops `dropPb` markers, then chunks as any work) and chunk-scan.mjs (skips pieces). `from`/`to` are the first and last column bands (Migne's original plates). Patches here take the place of data/tei-patches/<idno>.json (that file is keyed by TEI idno and a piece has none); `why` fields record the plate evidence (two archive.org scans, 2026-12-07; translate/maximus-r8/thalassium/SETUP.md). Column coverage and plate reads for a piece are keyed by the piece idno in data/plate-notes/coverage.json and data/plate-reads.json. Pieces OVERLAP their parent's column range by design (the parent keeps its own record).",
- "pieces": [
-  {
-   "idno": 90001,
-   "parent": 9284,
-   "from": "0583D",
-   "to": "0586B",
-   "title": "Epistula ad Thalassium (Commemoratio)",
-   "head": "COMMEMORATIO QUID LEGATI ROMANI CONSTANTINOPOLI GESSERINT. <hi>Ex epistola sancti Maximi scripta ad abbatem Thalassium</hi>",
-   "volume": 129,
-   "author": "Maximus Confessor",
-   "words": 568,
-   "endWords": "in\nunum eumdemque referenda.",
-   "dropPb": [
-    "0585"
-   ],
-   "patches": [
+  "note": "PL 'pieces': a sub-range of a parent TEI shipped as its own work (the CC TEI is one file per Corpus Corporum text; Migne sometimes prints a separately-citable item inside another text, here an extract of Maximus's letter to Thalassius inside Anastasius's Collectanea). Idnos >= 90000 are RESERVED for pieces (real text idnos top out near 21738); never reuse one. Read by scripts/lib/pl-pieces.mjs -> build-works.mjs (registry record, workStatus null so the landing badge is the weak 'New'; englishState set by the usual passes), chunk-work.mjs (reads the PARENT TEI, applies `patches` -- each find must match exactly once in the parent -- cuts from the `from` pb through `endWords`, drops `dropPb` markers, then chunks as any work) and chunk-scan.mjs (skips pieces). `from`/`to` are the first and last column bands (Migne's original plates). Patches here take the place of data/tei-patches/<idno>.json (that file is keyed by TEI idno and a piece has none); `why` fields record the plate evidence (two archive.org scans, 2026-12-07; translate/maximus-r8/thalassium/SETUP.md). Column coverage and plate reads for a piece are keyed by the piece idno in data/plate-notes/coverage.json and data/plate-reads.json. Pieces OVERLAP their parent's column range by design (the parent keeps its own record).",
+  "pieces": [
     {
-     "col": "0584D",
-     "find": "navigium\nhuc venistis",
-     "replace": "navigium\nhunc venistis",
-     "why": "TEI huc / plate hunc (both scans, 400 dpi / 220 dpi). Migne's own misprint most likely (huc = 'hither' is clearly meant); per Pattern 7 the Latin carries what Migne printed; the English follows the sense with a T note."
-    },
-    {
-     "col": "0585B",
-     "find": "judicaverit hanc bene habere",
-     "replace": "indicaverit hanc bene habere",
-     "why": "TEI judicaverit / plate indicaverit (both scans, 400 dpi on copy 1, 220 on copy 2 read as 'indicaverit'). Construes as printed ('if he shall have declared this to be sound')."
-    },
-    {
-     "col": "0585B",
-     "find": "omnibus pravest?",
-     "replace": "omnibus praeest?",
-     "why": "TEI pravest (non-word, digitization) / plate præest (copy 2 220 dpi clear; copy 1 130-400 dpi: type slightly worn but reads praeest)."
-    },
-    {
-     "col": "0586A",
-     "find": "<pb n=\"0586A\"/>\nab horum summo",
-     "replace": "<pb n=\"0586A\"/>\nad horum summo",
-     "why": "TEI ab / plate ad (both scans, 400 dpi). Migne's printing; 'ab' is plainly meant (tam a conciliis et apostolis, quam ab horum summo principatu): a print/crux class, not ours to correct in the Latin."
-    },
-    {
-     "col": "0586B",
-     "find": "causa facendarum in",
-     "replace": "causa tacendarum in",
-     "why": "TEI facendarum / plate tacendarum (both scans). NOT a slip: 'tacendarum' (to be passed over in silence) fits the sense ('and that thereafter neither one nor two [operations] be preached'); TEI 'facendarum' is an emendation or misread."
-    },
-    {
-     "col": "0586A",
-     "find": "chartarum\nsubjecta, sicut",
-     "replace": "chartarum\nsubjecta sicut",
-     "why": "TEI has a comma after subjecta; plate none (copy 1, 400 dpi)."
+      "idno": 90001,
+      "parent": 9284,
+      "from": "0583D",
+      "to": "0586B",
+      "title": "Epistula ad Thalassium (Commemoratio)",
+      "head": "COMMEMORATIO QUID LEGATI ROMANI CONSTANTINOPOLI GESSERINT. <hi>Ex epistola sancti Maximi scripta ad abbatem Thalassium</hi>",
+      "volume": 129,
+      "author": "Maximus Confessor",
+      "words": 568,
+      "endWords": "in\nunum eumdemque referenda.",
+      "dropPb": [
+        "0585"
+      ],
+      "patches": [
+        {
+          "col": "0584D",
+          "find": "navigium\nhuc venistis",
+          "replace": "navigium\nhunc venistis",
+          "why": "TEI huc / plate hunc (both scans, 400 dpi / 220 dpi). Migne's own misprint most likely (huc = 'hither' is clearly meant); per Pattern 7 the Latin carries what Migne printed; the English follows the sense with a T note."
+        },
+        {
+          "col": "0585B",
+          "find": "judicaverit hanc bene habere",
+          "replace": "indicaverit hanc bene habere",
+          "why": "TEI judicaverit / plate indicaverit (both scans, 400 dpi on copy 1, 220 on copy 2 read as 'indicaverit'). Construes as printed ('if he shall have declared this to be sound')."
+        },
+        {
+          "col": "0585B",
+          "find": "omnibus pravest?",
+          "replace": "omnibus praeest?",
+          "why": "TEI pravest (non-word, digitization) / plate præest (copy 2 220 dpi clear; copy 1 130-400 dpi: type slightly worn but reads praeest)."
+        },
+        {
+          "col": "0586A",
+          "find": "<pb n=\"0586A\"/>\nab horum summo",
+          "replace": "<pb n=\"0586A\"/>\nad horum summo",
+          "why": "TEI ab / plate ad (both scans, 400 dpi). Migne's printing; 'ab' is plainly meant (tam a conciliis et apostolis, quam ab horum summo principatu): a print/crux class, not ours to correct in the Latin."
+        },
+        {
+          "col": "0586B",
+          "find": "causa facendarum in",
+          "replace": "causa tacendarum in",
+          "why": "TEI facendarum / plate tacendarum (both scans). NOT a slip: 'tacendarum' (to be passed over in silence) fits the sense ('and that thereafter neither one nor two [operations] be preached'); TEI 'facendarum' is an emendation or misread."
+        },
+        {
+          "col": "0586A",
+          "find": "chartarum\nsubjecta, sicut",
+          "replace": "chartarum\nsubjecta sicut",
+          "why": "TEI has a comma after subjecta; plate none (copy 1, 400 dpi)."
+        }
+      ],
+      "englishState": "ours"
     }
-   ]
-  }
- ]
+  ]
 }
