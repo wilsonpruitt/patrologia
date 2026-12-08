@@ -13,3 +13,15 @@ Opened 2026-12-08 (Opus coordinator). Wilson: "Opus go". Burn ≈0.6–0.8M. Not
 
 ## Coordinator: F49 (0284B anchor one clause late in the English)
 Left as is: the Latin anchor falls mid-sentence inside a clause the English reorders; the English anchor sits at the nearest clause boundary in the same sentence. Normal for reordered sentences; no change.
+
+## Build DONE (2026-12-08, builder agent)
+- **Page:** `/pl/122/homilia-in-prologum-evangelii-secundum-joannem/`; cruces `/cruces/pl/122/homilia-in-prologum-evangelii-secundum-joannem/`. Local build only; no commit, no deploy. workStatus and englishState null on work 4158 (badge "New English translation", class `first fresh`).
+- **About text** `data/work-about.json` "9182", DRAFT-prefixed (Ravaisson 1841 / Taillandier 1843 source line, Floss's notes, two copies, the 0294A conjecture, links to the John commentary, E3 and E4). Nothing on Bamford/O'Meara or priority.
+- **Pipeline:** build-lookup (collatinus-arm), `build-site.mjs 9182`, RECENT prepended in `build-landing.mjs`. No shared builder touched. polarity recorded (4 chunks, 2 sites); `preflight` 13/13. volumes.json byte-identical after.
+- **Checks:** anchors c283c..c296d (all 54 columns except 283B, see below); 283D then 284B (no 284A on the page); banner present; 5 Floss notes (1 notae + 4 var. lect.); 4 var, 1 cj; byline John Scottus Eriugena; cruces linked; DRAFT about; scan-raw-markers 0.
+- **Open 1:** the `[0283B]` marker is its own paragraph inside the banner block, so it renders as `<a class="anchor" href="#c283b">` with NO id; the page has no `#c283b`, and the resolver anchor list starts at 283c. Result: `/pl/122/283` gives 9182 a link with no hash (page top).
+- **Open 2:** the English banner's source line ("Ex cod. ms. bibliothecae Alenconiensis primus edidit ...") is still LATIN in English 0000 (RUN's Merge note says it was translated; 9176 live keeps its Latin source line the same way). Left as is; Wilson to rule.
+- **Resolver seams (simulated from resolver-data.json with the resolver's own rule):** `/pl/122/283` -> chooser: 21405 (Ps.-Eriugena Mystica Theologia, 267-284) #283a, 9182 no anchor (page top). `/284` and `/284a` -> chooser: 21405 #284a; 9182 #c283d (nearest preceding; it has no 284a). `/296` -> 9182 only, #296a. `/297` -> 9176 only, #297a (no chooser: 9182 ends 296).
+
+## Coordinator: 283B anchor (2026-12-08)
+The builder emits anchor ids only in body text, so [0283B] (in the preamble after the banner) had no target. TEI patch now places <pb 0283B> at the start of the first <p> (data/tei-patches/9182.json, second 0283B patch); English moved to match. ⚠ A full re-chunk of 9182 re-introduces "(cont.)" heads in 0001–0003 (the chunker adds them); only 0000 was taken from this re-chunk. If 9182 is ever re-chunked, restore 0001–0003 heads:[] or add matching English heads.

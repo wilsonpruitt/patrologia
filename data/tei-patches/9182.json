@@ -5,8 +5,15 @@
    "work": "9182 Joannes Scotus Erigena, Homilia in prologum Evangelii secundum Joannem (PL 122)",
    "col": "0283B",
    "find": "<div1>\n        <head>\n<pb n=\"0283B\"/>",
-   "replace": "<div1>\n<pb n=\"0283B\"/>\n<head type=\"book-title\">JOANNIS SCOTI HOMILIA IN PROLOGUM S. EVANGELII SECUNDUM JOANNEM. (CAP. I, 1—14.)</head>\n<head type=\"book-title\">Ex cod. ms. bibliothecae Alenconiensis primus edidit M. Felix Ravaisson, <hi>Rapports sur les bibliothèques des départements de l'Ouest</hi>. Paris, 1841, pag. 334 sq.; denuo excudit M. Saint-René Taillandier, <hi>Scot Erigène et la philosophie scholastique</hi>, Strasb., 1843, pag. 299 sqq.</head>\n        <head>",
-   "why": "TEXT LOST FROM THE DIGITIZATION + FRONT MATTER TO HEADS (E13; precedent 21405, 9181, 9185). Banner read at archive n178 and Princeton PA283 (both copies; word level). Ravaisson page number: 334 on both copies (third digit is the volume's broken 4-sort, identical to the 4 of 1841/1843 on the same lines); the stint's 351 is superseded."
+   "replace": "<div1>\n<head type=\"book-title\">JOANNIS SCOTI HOMILIA IN PROLOGUM S. EVANGELII SECUNDUM JOANNEM. (CAP. I, 1—14.)</head>\n<head type=\"book-title\">Ex cod. ms. bibliothecae Alenconiensis primus edidit M. Felix Ravaisson, <hi>Rapports sur les bibliothèques des départements de l'Ouest</hi>. Paris, 1841, pag. 334 sq.; denuo excudit M. Saint-René Taillandier, <hi>Scot Erigène et la philosophie scholastique</hi>, Strasb., 1843, pag. 299 sqq.</head>\n        <head>",
+   "why": "TEXT LOST FROM THE DIGITIZATION + FRONT MATTER TO HEADS (E13; precedent 21405, 9181, 9185). Banner read at archive n178 and Princeton PA283 (both copies; word level). Ravaisson page number: 334 on both copies (third digit is the volume's broken 4-sort, identical to the 4 of 1841/1843 on the same lines); the stint's 351 is superseded. Coordinator 2026-12-08: the <pb 0283B> is moved below the heads (next patch) so the column anchor lands in the first body paragraph, where the page builder gives it an id (anchors in the preamble or a head get none)."
+  },
+  {
+   "work": "9182 Joannes Scotus Erigena, Homilia in prologum Evangelii secundum Joannem (PL 122)",
+   "col": "0283B",
+   "find": "Dionysii</hi>.</head>\n<p>Vox spiritualis",
+   "replace": "Dionysii</hi>.</head>\n<p><pb n=\"0283B\"/>Vox spiritualis",
+   "why": "ANCHOR PLACEMENT (no change to the text): the TEI sets <pb 0283B> inside the first head; the builder emits ids only for anchors in body text, so the column 283B had no target. Placed at the start of the homily's first paragraph, which is where 283B's text begins on the plate."
   },
   {
    "work": "9182 Joannes Scotus Erigena, Homilia in prologum Evangelii secundum Joannem (PL 122)",
