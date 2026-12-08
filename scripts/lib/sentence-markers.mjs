@@ -21,7 +21,7 @@ export const stripMarkers = s => s.replace(/⟦[^⟧\n]*⟧ ?/g, '');
 
 // An English-only editorial line ([ed: …], [sic: …] … standing alone as its own paragraph)
 // carries no source text, so it takes no marker and is skipped.
-export const isEditorialOnly = line => /^\s*(?:- )?(?:\[(?:ed|d|sic|var|lat|cj|nt): [^\]]*\]\s*)+$/.test(line);
+export const isEditorialOnly = line => /^\s*(?:- )?(?:\[(?:ed|d|sic|var|lat|cj|nt|gr): [^\]]*\]\s*)+$/.test(line);
 
 // Read a chunk body as a stream of paragraph records. A paragraph opens at each ⟦pN⟧ token,
 // which may sit at the start of a line OR mid-line (an English paragraph that renders two

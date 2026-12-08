@@ -6,7 +6,7 @@
 //   <span class="sm" data-p="CHUNK.PARA"> opens a paragraph, <span class="sm" data-s="1,2"> opens a
 //   sentence (source ids; English may list several), <a class="anchor">473A</a> is a column mark.
 
-const DROP = /\b(notecite|varnote|cjnote|latnote|ednote|fonscite|band)\b/;
+const DROP = /\b(notecite|grnote|varnote|cjnote|latnote|ednote|fonscite|band)\b/;
 const ENT = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ' };
 const decode = s => s.replace(/&(#x[0-9a-f]+|#\d+|\w+);/gi, (m, e) => {
   if (e[0] === '#') return String.fromCodePoint(e[1] === 'x' || e[1] === 'X' ? parseInt(e.slice(2), 16) : parseInt(e.slice(1), 10));

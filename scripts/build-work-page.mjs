@@ -221,6 +221,14 @@ function inlineHtml(s, { anchorIds, state }) {
       const why = fix.note ? ` — ${fix.note}` : '';
       return `<span class="${noteCls(n, 'corrected')}" title="${esc(`The source prints ${fix.refDisplay}; the reference is ${prettyKey(fix.refKey)}${why}`)}">${ital(n)}</span>`;
     })
+    // [gr: …] — E19 (Eriugena E6, 9183), ENGLISH-ONLY, the mirror of Pattern 16 [lat:]: "Migne's Greek
+    // ‹Greek words›, "gloss"" at the point where his Latin and his Greek part company. Migne's apparatus
+    // in effect (it reports what HIS Greek column says), so it rides the .notecite family — which also keeps
+    // click-a-word lookup off it, as it is off every note — with a visible label and the Greek words in the
+    // Greek face (.gk, GFS Didot, the PG pages' face). The ‹ › guillemets are source syntax and are dropped;
+    // no raw brackets reach the page.
+    .replace(/\[gr: ([^\]]*)\]/g, (_, g) =>
+      `<span class="${noteCls(g, 'prose grnote')}" title="Migne's Greek column, where it parts company with his Latin"><span class="gr-label">Greek</span> ${ital(g).replace(/\u2039([^\u203a]*)\u203a/g, '<span class="gk" lang="grc">$1</span>')}</span>`)
     // pattern-4 inline locators: strip the wrapper, render the content as printed
     // (the tag is an index handle, not display markup — translation-style.md rule 1)
     .replace(/\[f: ([^\]]*)\]/g, (_, f) => `<span class="fonscite">${ital(f)}</span>`)
@@ -644,6 +652,11 @@ css += `
    Migne's, so it is labelled in words and kept off the maroquin that marks Migne's own notes. */
 .notecite.floss { border-bottom: 1px dotted var(--encre-douce); cursor: help; }
 .notecite.floss .floss-label { font-variant: small-caps; letter-spacing: .03em; }
+/* [gr: …] (E19, English-only): Migne's Greek column where it parts from his Latin. A plain .notecite.prose with a small-caps
+   label, like Floss's; the Greek words themselves are set in the Greek face the PG pages use. */
+.notecite.grnote { border-bottom: 1px dotted var(--encre-douce); cursor: help; }
+.notecite.grnote .gr-label { font-variant: small-caps; letter-spacing: .03em; }
+.gk { font-family: var(--didot); font-style: normal; }
 /* Migne's foot-of-page conjecture notes ([cn: …]), recovered from the plate: his
    apparatus, so it sits in the .notecite family — but his CONJECTURES must not read
    like his CITATIONS, so this one carries the maroquin and a dotted rule. It appears

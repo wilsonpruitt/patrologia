@@ -33,7 +33,7 @@ const latDir = path.join(ROOT, IS_PG ? 'src/greek' : 'src/latin', idno), engDir 
 const manifest = JSON.parse(fs.readFileSync(path.join(latDir, 'manifest.json'), 'utf8'));
 
 const split = raw => { const m = raw.match(/^(---\n[\s\S]*?\n---\n)([\s\S]*)$/); return { fm: m[1], body: m[2] }; };
-const plain = s => s.replace(/\[(?:n|nt|cn|fn|vl|f|b|bid|sic|ed|d|var|lat|cj): [^\]]*\]|\[\d{3,5}[A-D]?\]/g, ' ').replace(/\s+/g, ' ').trim();
+const plain = s => s.replace(/\[(?:n|nt|cn|fn|vl|f|b|bid|sic|ed|d|var|lat|cj|gr): [^\]]*\]|\[\d{3,5}[A-D]?\]/g, ' ').replace(/\s+/g, ' ').trim();
 const len = s => plain(s).length;
 const qmarks = s => (plain(s).match(/\?/g) || []).length;
 let LATIN_CHUNK = false;   // set per chunk: a Latin-only PG chunk (language: "la") uses ? only (; is not a question mark in Latin)

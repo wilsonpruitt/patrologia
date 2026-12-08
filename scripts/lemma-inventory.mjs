@@ -32,7 +32,7 @@ const normalize = (s) => s
   // of the span being searched — 8950 @0094D « pectus ª [cn: a | In Hebraeo est gahon…] »
   // scored ⚠ NOT-IN-CLEMENTINE against a lemma that is simply `pectus`. A ⚠ only wastes a
   // look, but it wastes it on an artifact of our own apparatus, which is the worst kind.
-  .replace(/\[(?:n|cn|vl|fn|nt|f):[^\]]*\]/g, ' ')  // Migne's inline citations, plate notes, tags
+  .replace(/\[(?:n|cn|vl|fn|nt|f|gr):[^\]]*\]/g, ' ')  // Migne's inline citations, plate notes, tags
   .replace(/\[[0-9]{4}[A-D]?\]/g, ' ') // column anchors inside a span
   // ⚑ Migne's raised note key is apparatus too. Our TEI keeps it (« pectus ª ») where it
   // drops the note itself, so leaving it in made a one-word lemma unsearchable against

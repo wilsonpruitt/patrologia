@@ -218,6 +218,26 @@ for (const c of manifest.chunks) {
   for (const m of [...lat.body.matchAll(fnRe)])
     if (!/^[a-z] \| \S/.test(m[1])) errs.push(`${name}: [fn: ${m[1]}] is malformed — the form is [fn: <Floss's raised letter> | <his note>]`);
 
+  // 9d. [gr: …] — E19 (Eriugena E6, 9183): "Migne's Greek ‹Greek words›, "gloss"" at the point where the
+  // Latin and the Greek part company. ENGLISH-ONLY, the mirror of Pattern 16 [lat:] (PG only): it needs no
+  // Latin twin, is not an [nt:] (so it takes no place in the positional note sequence above, which only
+  // looks at [n|nt|cn|fn|vl]), and is excluded from the word-ratio count below. Well-formedness: not empty,
+  // carries Greek script, brackets balanced, no nested "[" (the first "]" would end the marker early and
+  // leak the rest as raw bracket text). It may follow an [nt:] (E21) — adjacency is free.
+  if (/\[gr:/.test(lat.body))
+    errs.push(`${name}: [gr: …] found in the LATIN chunk — it is an English-only marker, like [nt:] and [ed:]`);
+  for (const m of [...eng.body.matchAll(/\[gr:([^\n]*)/g)]) {
+    // read to the matching close, tracking depth, so a nested "[" is caught rather than hidden by [^\]]*
+    let depth = 1, i = 0; const rest = m[1];
+    for (; i < rest.length && depth > 0; i++) { if (rest[i] === '[') depth++; else if (rest[i] === ']') depth--; }
+    const inner = rest.slice(0, depth === 0 ? i - 1 : rest.length);
+    if (depth > 0) { errs.push(`${name}: [gr:${inner.slice(0, 60)}…] has no closing bracket`); continue; }
+    if (inner.includes('[')) { errs.push(`${name}: [gr:${inner.slice(0, 60)}…] contains a nested "[" — a [gr:] may not nest another marker`); continue; }
+    if (!inner.trim()) errs.push(`${name}: empty [gr: ] marker`);
+    else if (!/[\u0370-\u03FF\u1F00-\u1FFF]/.test(inner)) errs.push(`${name}: [gr:${inner}] carries no Greek script — the form is [gr: Migne's Greek ‹Greek words›, "gloss"]`);
+    else if (!/^ \S/.test(inner)) errs.push(`${name}: [gr:${inner.slice(0, 40)}] must be written "[gr: " — one space after the colon`);
+  }
+
   // 9c. [fig: fNN | caption] — a PLATE FIGURE (data/plate-figures/<idno>.tsv, inject-plate-figures.mjs; the A8 figure
   // brief). The Latin carries every letter, numeral and word printed inside the figure; the English carries the SAME
   // figure ids in the SAME order, with the caption translated (letters and numerals unchanged). A figure the English
@@ -305,7 +325,9 @@ for (const c of manifest.chunks) {
     // the English had lost words it never had.
     .replace(cnRe, '').replace(vlRe, '').replace(fnRe, '')
     // a [fig:] caption is apparatus on both sides (the Latin's letters and the English's translation of them)
-    .replace(figRe, '');
+    .replace(figRe, '')
+    // [gr: …] is our English-only apparatus (E19): not the author's word count, like [ed:]/[var:]
+    .replace(/\[gr: [^\]]*\]/g, '');
   // The English twin of a [cn: …] is apparatus on both sides: the Latin's is stripped
   // just above, so its translation must be stripped here too. Otherwise a recovered
   // note counts as English the author never wrote and pushes the ratio up — on Baruch,
@@ -422,7 +444,7 @@ for (const [p, locs] of paraSeen) if (locs.length > 1) {
 // verify means the next work reports its own density instead of accumulating
 // silently. Corpus median at the time of writing: 5.3 per chunk.
 {
-  const APPARATUS = /\[(var|nt|sic|ed|d|n|f|b|lat):[^\]]*\]/g;
+  const APPARATUS = /\[(var|nt|sic|ed|d|n|f|b|lat|gr):[^\]]*\]/g;
   let dashes = 0, seen = 0;
   for (const name of fs.readdirSync(engDir).filter(f => /^\d{4}\.md$/.test(f))) {
     const body = fs.readFileSync(path.join(engDir, name), 'utf8')

@@ -51,3 +51,21 @@ Plate: archive leaves n635–n638, n647, n648 and PG 91 pp. 589, 610 read; Googl
 ## 2a. RULED — Wilson 2026-12-08: "All as recommended"
 Convention A (Latin as Latin); E14–E28 into `translation-style.md` § Eriugena; all 13 questions as the pilot answered; CARD + GLOSSARY adopted.
 Next: 3a `[gr:]` builder work (Sonnet: verify-english, build-work-page, scan-raw-markers, index/cruces) ∥ 3b translation (Opus stints, every leaf at the plate, `[gr:]` from day one).
+
+## 3a. [gr:] builders DONE (2026-12-08, Sonnet)
+`[gr: Migne's Greek ‹Greek words›, "gloss"]` (E19) is now an English-only marker the pipeline knows. Modelled on `[lat:]` (PG-only, Pattern 16) and `[nt:]`. No commit; `src/english/9183`, `src/latin/9183` untouched.
+**Files changed:**
+- `scripts/verify-english.mjs`: new check 9d. Errors: `[gr:]` in the Latin chunk; empty; no Greek script (U+0370–03FF / U+1F00–1FFF); missing space after the colon; nested `[`; unclosed. No Latin twin required; it is not in the positional `[n|nt|cn|fn|vl]` note sequence (so it may follow an `[nt:]` freely, E21); stripped from the word-ratio and question-mark counts; added to the em-dash apparatus list.
+- `scripts/build-work-page.mjs`: renders `[gr:]` as `<span class="notecite prose grnote">` (the `.notecite` family keeps click-a-word lookup off it), small-caps label "Greek", ‹…› replaced by `<span class="gk" lang="grc">` set in `--didot` (GFS Didot, the PG face). CSS rules `.notecite.grnote`, `.gr-label`, `.gk` added to the builder's CSS block, so `site/styles.css` (generated) gained them: the one rebuilt file kept, intentionally.
+- `scripts/scan-raw-markers.mjs`: `gr` added to MARKERS.
+- `scripts/lib/segment.mjs`, `scripts/lib/sentence-markers.mjs` (`isEditorialOnly`), `scripts/align-sentences.mjs` (`plain`), `scripts/emdash-sites.mjs`, `scripts/lemma-inventory.mjs`: `gr` added to the marker alternations beside `lat`/`nt`.
+- `site/api/_lib/extract.js` (the `/q/` share-card extractor): `grnote` added to DROP, so a quote card never carries the Greek note.
+- Checked, no change needed: `index-work.mjs` (reads Latin; English only for `[n|nt]` pairing), `mark-sentences.mjs` (uses segment.mjs), word-lookup.js (skips `.notecite`), the `.txt`/`.json` exports (raw `joined()` text, markers stay inline as for `[nt:]`/`[ed:]`; README already says so). `build-work-page-pg.mjs` not taught `[gr:]` (PL-only marker).
+**Rendered snippet** (scratch work 99175 = copy of 9175, title changed; `[gr:]` placed after the `[nt:]`):
+```
+<span class="notecite prose">… <i>ut praedictum est</i>, "as was said before".</span> <span class="notecite prose grnote" title="Migne's Greek column, where it parts company with his Latin"><span class="gr-label">Greek</span> Migne's Greek <span class="gk" lang="grc">ἕξιν</span>, "habit"</span> concerning saint Augustine.
+```
+**Proofs:**
+- Scratch pair `verify-english.mjs 99175` OK with two `[gr:]` (one after an `[nt:]`, one containing Greek `;`); six malformed variants each fail with a specific message; built page has 0 raw `[gr:`; `scan-raw-markers` clean (228 pages, 15 forms); `segment()` does not split inside `[gr: … ;…]` (the marker is masked), and the Greek `;` still breaks a bare Greek sentence; share extractor drops the note text. Scratch src dirs, built page, index json removed (a copy of the page is in the session scratchpad only).
+- Rebuilt 9175 (PL 122, has `[nt:]`) and 9001 (PL 114, has `[nt:]`): pages and `.json` byte-identical to HEAD except the known `shelves.js` script-tag drift; restored with `git checkout`. No PL work has `[lat:]` (PG-only marker, PG builder untouched), so no PL `[lat:]` rebuild was possible.
+- `data/volumes.json` unmodified. `node scripts/preflight.mjs` 13/13 (after touching the nine index pages' mtimes; the rebuild had made them look stale).

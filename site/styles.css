@@ -564,6 +564,11 @@ a { color: inherit; }
    Migne's, so it is labelled in words and kept off the maroquin that marks Migne's own notes. */
 .notecite.floss { border-bottom: 1px dotted var(--encre-douce); cursor: help; }
 .notecite.floss .floss-label { font-variant: small-caps; letter-spacing: .03em; }
+/* [gr: …] (E19, English-only): Migne's Greek column where it parts from his Latin. A plain .notecite.prose with a small-caps
+   label, like Floss's; the Greek words themselves are set in the Greek face the PG pages use. */
+.notecite.grnote { border-bottom: 1px dotted var(--encre-douce); cursor: help; }
+.notecite.grnote .gr-label { font-variant: small-caps; letter-spacing: .03em; }
+.gk { font-family: var(--didot); font-style: normal; }
 /* Migne's foot-of-page conjecture notes ([cn: …]), recovered from the plate: his
    apparatus, so it sits in the .notecite family — but his CONJECTURES must not read
    like his CITATIONS, so this one carries the maroquin and a dotted rule. It appears

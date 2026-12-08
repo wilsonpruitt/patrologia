@@ -55,7 +55,7 @@ for (const work of fs.readdirSync(ENG).sort()) {
       // supplied mark at all. Classify so the sweep can leave them alone.
       const openMarker = before.lastIndexOf('[');
       const closeMarker = before.lastIndexOf(']');
-      const inMarker = openMarker > closeMarker && /\[(var|nt|sic|ed|d|n|f|b):/.test(before.slice(openMarker));
+      const inMarker = openMarker > closeMarker && /\[(var|nt|sic|ed|d|n|f|b|gr):/.test(before.slice(openMarker));
 
       // Paired = another dash close by with no sentence end between.
       const paired = /^[^—.?!]{0,160}—/.test(after) || /—[^—.?!]{0,160}$/.test(before);
