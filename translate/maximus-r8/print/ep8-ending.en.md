@@ -31,7 +31,7 @@ tags: "[D34.2]" = Devreesse's printed page and the line of his Greek block where
 
 [^7]: T. αὐτόχθονάς τε καὶ ἐπήλυδας: those native to Africa and those who had come into it from elsewhere (traders, refugees). The decree took in both.
 
-[^8]: T. The indiction is the fifteen-year fiscal cycle, its year beginning 1 September. A fifth indiction ran from September 631 to August 632, and Pentecost in 632 fell on 31 May (Easter, 12 April). «The present fifth indiction» means the letter was written within that year, so in the summer of 632. The earlier and later fifth indictions (616/17, 646/47) fit neither Maximus's movements nor the *Doctrina Jacobi*, whose events at Carthage belong to 632–634; 632 is the date, by inference.
+[^8]: T. The indiction is the fifteen-year fiscal cycle, its year beginning 1 September. A fifth indiction ran from September 631 to August 632, and Pentecost in 632 fell on 31 May (Easter, 12 April). «The present fifth indiction» means the letter was written within that year, so in the summer of 632. The earlier and later fifth indictions (616/17, 646/47) fit neither Maximus's movements nor the *Doctrina Jacobi*, whose events at Carthage belong to 632–634; 632 is the date, by inference. A shorter form of this passage in Vat. gr. 504 dates the baptism to the day of the Resurrection, Easter, rather than Pentecost (reported by Devreesse, *RevSR* 17 (1937), p. 34 n. 3); the text translated here, his edition's, has Pentecost.
 
 [^9]: T. μυστήριον, the mystery of baptism. The edition prints μηστήριον, a misprint; the English follows the word it must be.
 

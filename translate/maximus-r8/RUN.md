@@ -74,3 +74,7 @@ https://www.persee.fr/doc/rscir_0035-2217_1937_num_17_1_1714 into `raw/maximus-r
 - **English:** 406 words (text, tags and note calls stripped; incl. the 14-word greeting) ≈ 1.5× the new Greek. **18 notes** (numbered, anchored), **5 transcription queries** (two touch the English, both printed misprints rendered by sense).
 - **Address:** plural throughout (τίμιοι πατέρες → "honoured Fathers", *you*), as Migne's own plural passages of Letter 8.
 - **Open for the coordinator:** (1) whether a note may report the Vat. gr. 504 variant date (Easter, not Pentecost) from Devreesse's footnote (apparatus; see SETUP.md) — not used; (2) addressee: our me-008 heading follows Combefis (John the presbyter); note 1 reports Devreesse's Sophronius (Vat. gr. 504 heading) as the editor's identification; (3) meaning of the editor's [μὲν] / [δὲ] brackets unstated (English unaffected).
+
+### Rulings on the Ep. 8 ending (Wilson 2026-12-08: "with your recs")
+- Addressee: the print heading follows Migne/Combefis («to the same», John the presbyter of Letter 7); note 1 keeps Sophronius (Vat. gr. 504) as Devreesse's identification.
+- Variant date: a one-line note may REPORT a fact from an edition's apparatus with a page citation, quoting no Greek (applied: note 8, the Easter dating of the shorter form). Reporting a fact ≠ publishing the apparatus.
