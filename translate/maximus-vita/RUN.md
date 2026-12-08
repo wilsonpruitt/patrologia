@@ -92,3 +92,5 @@ Readers (Opus): A sheets 1–7, B sheets 8–13 LAUNCHED.
   15 notes, 3,784 La / 5,731 En → `translate/maximus-acta/notes/NOTAE-ACTA.jsonl` (the R6 debt). Continuous essays, one record per paragraph (no call marks); Combefis's 1675 page
   numbers [xcviij]… kept inline. ⬜ «AD MAXIMUM PRO ELOGIO» (p122–123, ≈1,466 words, Combefis on the eulogies) → same agent RESUMED, NV-20 on.
 - `BUILD.md` written (12 items); build (Sonnet) launches when the *Pro elogio* is in.
+- ✅ *Pro elogio* (p122–123, ends «ditet.»; p124 = Monitum to Ad Thalassium): NV-20…24, 1,353 La / 2,003 En (Anna Comnena's Greek read at the plate). NOTAE-VITA now 24 records.
+## Step 5 — build (Sonnet, `BUILD.md`) LAUNCHED.
