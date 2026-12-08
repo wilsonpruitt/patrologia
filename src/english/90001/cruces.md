@@ -19,7 +19,7 @@ God-honoured, *Deo decibilia* the things befitting God, *jussio* order.
 
 ## 1. 0583D: "from the most happy City" (P)
 
-*ab Urbe … felicissima*: *Urbs* with the capital is Rome; *felicissima* is read with *Urbe*, from which it
+*ab Urbe … felicissima*: *Urbs* with the capital is ordinarily Rome, but here it may be Constantinople: at 0584D the author glosses *in ea* "that is, in the royal city", and if *ea* looks back to this *Urbe* the reports came from Constantinople (note 4). The English keeps "the City" and does not decide; *felicissima* is read with *Urbe*, from which it
 stands four words apart (it could in principle go with *scripta*, "most happily written", but the
 superlative of *felix* is a stock epithet of a city, not of a letter).
 
@@ -37,7 +37,7 @@ carry a comma between a verb and its postpositive "for"; the mark is recorded he
 
 *motio*, "stir, agitation" (the Greek is probably κίνησις; the English avoids "motion", the dossier's word for κίνησις in its
 philosophical sense). The royal city is Constantinople; *in ea* is glossed by the author himself
-(*id est in regia urbe*).
+(*id est in regia urbe*). *ea* most naturally looks back to *Urbe* at 0583D, which would make "the City" of s1 Constantinople too (see note 1).
 
 ## 5. 0584D: "the apocrisiarii … in the cause of the promotion of the pope, with the decrees they had brought" (P)
 
@@ -73,7 +73,7 @@ Migne's full stop after *commentum* leaves this sentence without a finite verb: 
 (*virtute comperta*), a *quod* clause and a participle (*volentes*). The participle is nominative plural
 and on the sense belongs to the Constantinopolitans (the subject of *coegissent*), while *illi* at its
 head is the legates, who become the subject of *prosecuti sunt* in the next sentence. Rendered as printed,
-as a fragment, with "they … they" as ambiguous as the Latin. Had Migne set a comma for the full stop, *illi*
+as a fragment; the English names "the men of the royal city" as the subject of *coegissent* (and "these men" of *putaverint* in the next sentence, "the legates" of *prosecuti sunt*), because a bare "they … they" read the legates as the innovators (blind read 2026-12-07). Had Migne set a comma for the full stop, *illi*
 would be the subject of *prosecuti sunt*; the stop is his and stands (Pattern 8).
 
 ## 10. 0585B: "if he shall have indicated that it is sound" (T)
