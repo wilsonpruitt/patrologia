@@ -37,20 +37,26 @@ Latin-only.
     - and 0284D *Joannes significat intellectum* / *sequens intrat intellectus*, against Peter's *fides*: the
       Isaias text is *non intelligetis*.
 - *virtus*:
-  - "power" for an efficacy: *virtus contemplationis*, *virtus fidei*, *sapientiae virtute*, *seminum virtutem*,
-    and *virtutum substantiis* (0294A, the heavenly powers).
+  - "power" for an efficacy: *virtus contemplationis*, *virtus fidei*, *sapientiae virtute*, and *virtutum
+    substantiis* (0294A, the heavenly powers).
+  - "virtue" also for the native potency of a natural thing: 0289A *seminum virtutem* "the … virtue of seeds"
+    (GLOSSARY *virtus* (2), the mustard seed's *virtus*; blind read F23).
   - "virtue" for moral virtue: *species virtutum*, *actio virtutum*, *mundus virtutum*, and 0285A
     *ascendenti … virtute / pervenientem jam virtutem*.
-- *condere* is "found" (*universitas condita* "the founded universe"; *conditor* "founder"). *Conditio* is
-  "establishment" (0287A), and so is *substitutio* (0293C, glossary ⚑ row).
+- *condere* is "found" (*universitas condita* "the founded universe"; *conditor* "founder"), and *conditio* is
+  "founding" (0287A *causarum omnium conditio*, blind read F18). *Substitutio* alone is "establishment" (0293C,
+  glossary ⚑ row). E3's row gives *conditio* "condition"; in this sentence that reads as "prerequisite", so the
+  *condere* family decides.
 - *humanatio* is "humanation" and *humanatus* "humanated" (0294C, 0295D). *Incarnatio* is "incarnation". They are
   kept apart, as in 9176.
-- *praecursor* is "forerunner", *praecurrere* "run before". *Filietas* (0292B) is "sonship".
+- *praecursor* is "forerunner", *praecurrere* "run before". *Filietas* (0292B) is "filiation" (GLOSSARY row;
+  blind read F31).
   - *Confiliolitas* (0295B) is "co-sonship". It is a coinage of the *filiolitas* family, which recurs in
     *Periphyseon*.
-- *videlicet*, *hoc est* and *id est* are all "that is,". *Scilicet* at 0284B (*ea scilicet ratione*) is "namely"
-  (glossary exception).
-- *eloquia* is "oracles" (0289C). *A superioribus subaudi* is "from the preceding understand:" (0292C).
+- *videlicet*, *hoc est*, *id est* and *scilicet* are all "that is,". 0284B *ea scilicet ratione* is "by that
+  reason, that is, by which": none of the GLOSSARY's three "namely" exceptions applies (blind read F5).
+- *eloquia* is "oracles" (0289C). *A superioribus subaudi, et sic intellige:* is "from the preceding understand,
+  and understand thus:" (0292C; the plate's comma, blind read F32).
 - Greek is carried verbatim in Greek script with the twin's spacing (ᾧ ἐχαρίσατο , χωρὶς αὐτοῦ , ἄνεν ,
   ἔμπροσθέν μου ). The transliterated *Ethice / Physicen / Theologiam* (0291B–C) are kept in italic as Greek names:
   *Ethice*, *Physice*, *Theologia*.
@@ -60,6 +66,24 @@ Latin-only.
   - "thou" for John (0283C, 0289B, 0295D), Paul (0285C), and the singular reader (0287C *existimares*, 0288D
     *quaeris*, 0289C *disce*, 0293A, 0295B, 0296C);
   - "ye" / "you" for the disciples and the plural (0287D, 0290D–0291A).
+- *species* is "species" everywhere (0284B, 0285D, 0289C, 0290A, 0293B, 0294A), except *ad speciem* against
+  *fides*, which is "sight" (0290B). 0290A sets *formae* of sensible things against *species* of intelligible
+  ones; "forms" is kept for *forma* (blind read F7, F26).
+- *intimus* is "inmost" (0283B, 0284C ×2, 0285C); "inward" is *interior*. *obtutus* "beholding(s)" (0283B),
+  *contuitus* "gaze" (0293A, 0296A). *phantasia* "phantasy" (0290A). *coadunatus* "co-unified" (0291D); *adunare*
+  "make one" (0294B, 0296C); *medietas* "mediacy" (0294A); *quietudo / inquietudo* "quietude / inquietude"
+  (0293A). All per the GLOSSARY (blind read).
+- *Ac si aperte / evidenter diceret* is "As if he openly / evidently said:" (0286B, 0290B, 0292B), the adverb before
+  "said" (E2).
+- **Principium.** The lemma *In principio* is "In the beginning" (E6, Douay where the Latin matches). Eriugena's
+  gloss reads the same word as the Father (0285B *in principio suo, hoc est, in Patre suo*; 0287A *Dei ex Deo
+  principio*; 0287B *Principium, ex quo omnia, Pater est*; 0296A), and there it is "principle". The English cannot
+  keep one word for both without losing either the lemma or the gloss; the reader should know that "principle" in
+  the gloss is the lemma's *principium*. The Word's pronouns follow the neuter *Verbum* ("its principle … its
+  Father", "through which"), as the stint set them (blind read F12).
+- *altividus* (0283B) "high-seeing" and *deividus* (0285B) "God-seeing" are kept as a pair. E3's "the deivid"
+  renders the noun *deivida*; here the word is an adjective, and the pair would break if one were calqued (blind
+  read F13).
 - The head *Omelia Joannis Scoti translatoris Ierarchiae Dionysii* is "Homily of John Scottus, translator of the
   Hierarchy of Dionysius". The twin's *lerarchiae* was a misreading of the capital I; patched (both copies).
 
@@ -91,6 +115,12 @@ Latin-only.
 - Floss prints two words in the text and keys VL 1: *Corr., R. pervenientem*.
 - R. is Ravaisson. So *per venientem* is Floss's correction of Ravaisson's *pervenientem*, not a typo.
 - The English ("virtue already arriving") translates the sense common to both.
+- **Blind read (F10, F11).** Read as two words, *per venientem jam virtutem* is "through the virtue now coming", and
+  *conferimus* loses the accusative its third pair needs (the first two pairs are *contemplationem* /
+  *purgatum*). The English therefore reads the participle as the compared accusative: "virtue already arriving
+  with virtue still ascending to an unchangeable habit". The order was reversed before the blind read ("virtue
+  still ascending with virtue already arriving"), against *conferre* + accusative + dative; now fixed. Floss's
+  reason for printing two words is not given; a human with Floss's 1853 edition might find it in his preface.
 
 ### 0285B VL 2, *veta[n?]um*
 
@@ -165,7 +195,7 @@ Latin-only.
 ### 0293A *elimitans*
 
 - *Ex veri luminis contuitu interiores oculos elimitans*. Rare: "putting out of doors" (*e-limen*).
-- Rendered "shutting out the inward eyes from the beholding of the true light".
+- Rendered "shutting out the inward eyes from the gaze of the true light" (*contuitus* "gaze", blind read F38).
 
 ### 0294A `[cj:]` *invisibilibus*
 
@@ -201,9 +231,41 @@ Latin-only.
   throughout the homily.
 - The plate's *et* would make the New Testament a second object of the fullness.
 
+### 0293C *dum loquitur* (blind read F39)
+
+- *Ut enim, qui loquitur, dum loquitur, desinit vox ejus esse, desinit et evanescit: sic caelestis Pater si Verbum
+  suum loqui cessarit, …* The apodosis (*si … cessarit*) makes the analogy want "when he ceases to speak", and the
+  stint's English supplied it ("when one who speaks ceases speaking"). That was a silent repair (7a).
+- The printed clause construes, "of one who speaks, while he speaks, his voice ceases to be": the voice passes
+  even as it is uttered, so it lasts only as long as the speaking. The English now renders it, with the plate's
+  colon. A *loqui desinit* or *tacet* behind *loquitur* is possible but unwitnessed, and it is a clause, not a
+  single word, so it stays here and not in a `[cj:]`.
+
+### 0289D *nullum bonum … nulla essentia praeter ipsum est* (blind read F24)
+
+- *Ut enim nullum bonum substantiale, ita nulla essentia praeter ipsum est vel substantia.* The first member has no
+  verb; *praeter ipsum est* serves both. The stint's English ("as there is no substantial good, so there is no
+  essence or substance save him") gave the first member its own "there is" and so denied that any substantial
+  good exists. Now "For as no substantial good, so no essence or substance is save him."
+
+### 0293A *Numquid … non immerito dicitur?* (blind read F37)
+
+- One negation printed (the litotes). The English had "Is it not, not undeservedly, called …", a second negation
+  from reading *Numquid* as *Nonne*. Now "Is it, not undeservedly, called …?", like the *Numquid* question just
+  before it.
+
+### 0286D and 0292D: the lemma as printed (blind read F16, F33)
+
+- 0286D *Hoc erat in principio apud Deum* is "This was …", not Douay's "The same": the next sentences set the
+  Latin *hoc* against the Greek οὗτος, *hic* "this one" (E3: both must stay distinct).
+- 0292D *venientem in mundum* is "that cometh into the world": the stint's "into this world" was the Vulgate's
+  *in hunc mundum*, and Eriugena asks at once *in quem mundum venit?*
+
 ## Scripture logged and NOT fired
 
 - **Jn 15:5** *Extra me* (0287D): Vulg. *sine me*. Eriugena discloses the change himself and argues from it.
+  (Blind read F20 proposed a `[var:]`; declined at the fix, because the text itself names *sine* as the Latins'
+  reading two sentences earlier and a marker would only repeat the author.)
 - **Rom 1:20** (0288D): omits *a creatura mundi*, and has *ejus* for *ipsius*.
 - **Eph 5:8** *Fuistis … aliquando* (0290A): Vulg. *Eratis enim aliquando*.
 - **Is 9:2** (0290A): worded as Mt 4:16, *sedentibus in regione umbrae mortis lux orta est*. It is a citation
@@ -216,8 +278,11 @@ Latin-only.
 ## Banner and front matter
 
 - The plate prints a book-title banner above the head. It was missing from our twin and is now patched in (two
-  `book-title` heads, rendered in Latin 0000 as two paragraphs; the English adds the translated title and source
-  line, pattern 21405 0000).
+  `book-title` heads, rendered in Latin 0000 as two paragraphs).
+- **E13: the title is translated, the source line is carried verbatim** ("HOMILY OF JOHN SCOTTUS … (CHAP. I,
+  1—14.)", then *Ex cod. ms. bibliothecae Alenconiensis …* as printed). That is what 9176 and 21405 0000 both do.
+  The stint had translated the source line too, citing 21405, which in fact carries it verbatim; changed at the
+  blind read (F1, F2).
 - **The Ravaisson page number is 334** (*pag. 334 sq.*), not 351 or 331: the third digit is the volume's broken
   4-sort, identical to the 4 of *1841* and *1843* on the same lines, on both copies.
 - No sigla, no preface by Floss, no MONITUM.
