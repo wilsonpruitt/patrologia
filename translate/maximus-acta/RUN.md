@@ -364,3 +364,10 @@ English: BLIND-FIXES 1-4, 6-9, 12, 13 applied to ac-002/003/010/014/015b/016/018
 Coordinator plate-read (OURS p85, p93): Migne prints «τυπω-|θέντα» and «Τὸ | γὰρ Θεῖον» ONCE; the shipped Greek doubles both (0008, 0013). English unaffected.
 Repair agent (Sonnet) LAUNCHED: fix + audit all multi-token `plate=` rows + rebuild (English and page otherwise identical) + Part B scan of the other shipped kt works (report only).
 Ships with R7's deploy (Wilson's OK owed).
+- ✅ Repair (Sonnet): both doublings fixed in checked/ and rebuilt; every multi-token `plate=` row audited (p89 «Ἀναστάσιον καὶ Ἀναστάσιον» plate-confirmed genuine); page diff = the two
+  Greek lines only; preflight 12/12.
+- ⚠ **ALSO LIVE: the About paragraph shipped with «DRAFT (Wilson to read).»** The 2026-12-07 ship ran `build-site.mjs` with no work key after the About was approved, so the work page
+  was not regenerated. Rebuilt with `build-site.mjs maximus-confessor-acta` (diff = the prefix only). ⬜ Ships with R7's deploy. Lesson: preflight does not check for DRAFT text
+  on an englishState-ours page (proposal to Wilson: add that check).
+- **Part B (report only):** the same `plate=` pattern may sit in other shipped works: Ad Thalassium ≈14 spots, Ambigua ≈12, Computus 1 (p0630.50 «πρώ-την / την», in built text),
+  Capita theologica / Diversa capita / Liber asceticus candidates NOT in the built text. All unverified (no plate reads). List in the agent report, scripts `scratchpad/partb.py`.
