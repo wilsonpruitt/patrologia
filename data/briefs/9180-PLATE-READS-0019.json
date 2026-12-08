@@ -1,0 +1,118 @@
+{
+ "_note": "Stint E plate reads for 9180 (chunks 0019-0022, cols 0198B-0219B). Merge into data/plate-reads.json works.9180.reads[]. Floss rows in data/briefs/9180-PLATE-NOTES-0019.tsv (315 rows: 295 vl, 18 vl-prose, 2 fn). The real tree was NOT injected. n135 is shared with stint D (its col 197 and 198A, VL keys 1-24, are D's; only 198B-198D, keys 25-34, read and taken here). n146 is shared with stint F (only 219A-219B, VL keys 1-14, taken; keys 15-41 keyed from 219C onward are F's).",
+ "series": "pl",
+ "volume": 122,
+ "scan": "archive.org patrologiaecurs113unkngoog, https://archive.org/download/patrologiaecurs113unkngoog/page/n<LEAF>.jpg (4309x6684, 1-bit). One leaf at a time to the stint scratchpad, cropped locally with PIL, leaf and crops deleted after use.",
+ "page_map": "leaf = (odd column + 73)/2 HOLDS throughout: n135=197/198, n136=199/200, n137=201/202, n138=203/204, n139=205/206, n140=207/208, n141=209/210, n142=211/212, n143=213/214, n144=215/216, n145=217/218, n146=219/220. Corners read on every leaf.",
+ "second_witness": "REFUSED. The Google Books Princeton YkVOAAAAYAAJ fetch (at PA201) was refused by this session's permission classifier and was not retried or worked around. Every read here rests on the archive copy alone. No [sic:] fired. The five TEI patches are all letter- or word-level readings where the plate prints a real word and the twin a non-word. Several VL notes are clipped at the archive copy's right margin (n137 31, 34; n141 4, 8, 18; n146 4, 6, 8, 11) and were not guessed. The coordinator may want those pages fetched from a second witness before ship.",
+ "reads": [
+  {
+   "from": "0198B",
+   "to": "0198D",
+   "depth": "full",
+   "date": "2026-12-08",
+   "page": "n135",
+   "source": "archive n135, corners 197/198 read; NO second witness (see second_witness). Columns read in strips at 0.55x with zooms where a letter was in doubt, foot cropped full width in bands; tesseract-lat column OCR diffed against the twin on every leaf as a cross-check.",
+   "found": "right col 3 strips @0.55, foot 2 halves @0.6 + zooms; OCR diff (tesseract lat) right col: 0 real hits. CHECKED ZERO word divergences 198B-D. VL keys 25-34 taken (198B onward); keys 1-24 (col 197, 198A) left to stint D. NOTAE: none on page (checked zero)."
+  },
+  {
+   "from": "0199A",
+   "to": "0200D",
+   "depth": "full",
+   "date": "2026-12-08",
+   "page": "n136",
+   "source": "archive n136, corners 199/200 read; NO second witness (see second_witness). Columns read in strips at 0.55x with zooms where a letter was in doubt, foot cropped full width in bands; tesseract-lat column OCR diffed against the twin on every leaf as a cross-check.",
+   "found": "both cols 3 strips @0.55, foot 4 pieces @0.75; OCR diff both cols: 0 real hits. CHECKED ZERO word divergences. VL 1-38 placed (13, 31 vl-prose). NOTAE: none (checked zero)."
+  },
+  {
+   "from": "0201A",
+   "to": "0202D",
+   "depth": "full",
+   "date": "2026-12-08",
+   "page": "n137",
+   "source": "archive n137, corners 201/202 read; NO second witness (see second_witness). Columns read in strips at 0.55x with zooms where a letter was in doubt, foot cropped full width in bands; tesseract-lat column OCR diffed against the twin on every leaf as a cross-check.",
+   "found": "both cols 3 strips @0.55, foot full width in 5 bands @0.6 + zoom; OCR diff both cols: 0 real hits. One letter-level divergence: 0202B lemma plate 'secure.' (a speck where the s stands) vs twin 'secures' — E11, twin construes, English follows it, no patch; crux. VL 1-41 placed (5, 6, 8, 38 vl-prose). NOTAE: none (checked zero). Google Princeton fetch REFUSED by the permission classifier at PA201: not retried."
+  },
+  {
+   "from": "0203A",
+   "to": "0204D",
+   "depth": "full",
+   "date": "2026-12-08",
+   "page": "n138",
+   "source": "archive n138, corners 203/204 read; NO second witness (see second_witness). Columns read in strips at 0.55x with zooms where a letter was in doubt, foot cropped full width in bands; tesseract-lat column OCR diffed against the twin on every leaf as a cross-check.",
+   "found": "both cols 3 strips @0.55, foot full width in 5 bands @0.55; OCR diff both cols: 0 real hits. CHECKED ZERO word divergences (0203A lemma *dare regnum* printed so on plate and twin). VL 1-40 placed (22, 24, 26, 28, 29, 30, 32 vl-prose). NOTAE: none (checked zero)."
+  },
+  {
+   "from": "0205A",
+   "to": "0206C",
+   "depth": "full",
+   "date": "2026-12-08",
+   "page": "n139",
+   "source": "archive n139, corners 205/206 read; NO second witness (see second_witness). Columns read in strips at 0.55x with zooms where a letter was in doubt, foot cropped full width in bands; tesseract-lat column OCR diffed against the twin on every leaf as a cross-check.",
+   "found": "both cols 3 strips @0.55, VL foot full width 2 bands @0.55, NOTAE 4 pieces @0.6; OCR diff both cols: 0 real hits. CHECKED ZERO word divergences. VL 1-18 placed (9, 14 vl-prose). NOTAE: (a) at 0205A *punietur*, placed (fn)."
+  },
+  {
+   "from": "0207A",
+   "to": "0208D",
+   "depth": "full",
+   "date": "2026-12-08",
+   "page": "n140",
+   "source": "archive n140, corners 207/208 read; NO second witness (see second_witness). Columns read in strips at 0.55x with zooms where a letter was in doubt, foot cropped full width in bands; tesseract-lat column OCR diffed against the twin on every leaf as a cross-check.",
+   "found": "both cols 3 strips @0.55, foot VL 2 bands + NOTAE band @0.55 + zooms; OCR diff both cols: 0 real hits. CHECKED ZERO word divergences (0207A Greek ἐζῆλθεν printed so on plate and twin). VL 1-19 placed (3, 13 vl-prose). NOTAE: (a) in the chapter IX title, placed (fn)."
+  },
+  {
+   "from": "0209A",
+   "to": "0210D",
+   "depth": "full",
+   "date": "2026-12-08",
+   "page": "n141",
+   "source": "archive n141, corners 209/210 read; NO second witness (see second_witness). Columns read in strips at 0.55x with zooms where a letter was in doubt, foot cropped full width in bands; tesseract-lat column OCR diffed against the twin on every leaf as a cross-check.",
+   "found": "both cols 3 strips @0.55, foot 2 bands full width @0.55; OCR diff both cols. ONE divergence: 0209A lemma plate *quantum possibile,* vs twin *possible* (TEI patch filed; English unaffected). Otherwise CHECKED ZERO. VL 1-28 placed (all vl; 4, 8, 18 partly clipped at the archive copy's right margin, flagged). NOTAE: none (checked zero)."
+  },
+  {
+   "from": "0211A",
+   "to": "0212D",
+   "depth": "full",
+   "date": "2026-12-08",
+   "page": "n142",
+   "source": "archive n142, corners 211/212 read; NO second witness (see second_witness). Columns read in strips at 0.55x with zooms where a letter was in doubt, foot cropped full width in bands; tesseract-lat column OCR diffed against the twin on every leaf as a cross-check.",
+   "found": "both cols 3 strips @0.55, foot 2 bands full width @0.55; OCR diff both cols: 0 real hits. CHECKED ZERO word divergences. VL 1-27 placed (all vl). NOTAE: none (checked zero)."
+  },
+  {
+   "from": "0213A",
+   "to": "0214D",
+   "depth": "full",
+   "date": "2026-12-08",
+   "page": "n143",
+   "source": "archive n143, corners 213/214 read; NO second witness (see second_witness). Columns read in strips at 0.55x with zooms where a letter was in doubt, foot cropped full width in bands; tesseract-lat column OCR diffed against the twin on every leaf as a cross-check.",
+   "found": "both cols 3 strips @0.55, foot 3 bands full width @0.55; OCR diff both cols. ONE divergence: 0213C plate *sanctificatur vel sacrificatur* vs twin *santificatur* (TEI patch filed; English unaffected). Otherwise CHECKED ZERO. VL 1-20 placed (all vl). NOTAE: none (checked zero)."
+  },
+  {
+   "from": "0215A",
+   "to": "0216D",
+   "depth": "full",
+   "date": "2026-12-08",
+   "page": "n144",
+   "source": "archive n144, corners 215/216 read; NO second witness (see second_witness). Columns read in strips at 0.55x with zooms where a letter was in doubt, foot cropped full width in bands; tesseract-lat column OCR diffed against the twin on every leaf as a cross-check.",
+   "found": "both cols 3 strips @0.55 + zoom, foot 2 bands full width @0.55; OCR diff both cols. ONE word divergence: 0215C lemma plate *in divinas illuminationes* vs twin *in divinas illum nationes* (TEI patch filed; Floss's VL 13 quotes the words; English renders the plate). 0215A *in ?um omnia convertuntur*: first letter broken on the plate, twin *cum* (E12 sense 'into him', crux, no patch). Otherwise CHECKED ZERO. VL 1-27 placed (all vl). NOTAE: none (checked zero)."
+  },
+  {
+   "from": "0217A",
+   "to": "0218D",
+   "depth": "full",
+   "date": "2026-12-08",
+   "page": "n145",
+   "source": "archive n145, corners 217/218 read; NO second witness (see second_witness). Columns read in strips at 0.55x with zooms where a letter was in doubt, foot cropped full width in bands; tesseract-lat column OCR diffed against the twin on every leaf as a cross-check.",
+   "found": "both cols 3 strips @0.55 + zooms, foot 3 bands full width @0.55; OCR diff both cols. ONE word-level divergence: 0218A lemma plate *non alienigenae* vs twin *altenigenae* (TEI patch filed). 0218C lemma: plate prints *ad verum et solam divinitatem* (italic u/a, one letter, one copy) vs twin *veram*: E11, twin construes, English follows it, crux, no patch. Otherwise CHECKED ZERO. VL 1-31 placed (13 vl-prose). NOTAE: none (checked zero)."
+  },
+  {
+   "from": "0219A",
+   "to": "0219B",
+   "depth": "full",
+   "date": "2026-12-08",
+   "page": "n146",
+   "source": "archive n146, corners 219/220 read; NO second witness (see second_witness). Columns read in strips at 0.55x with zooms where a letter was in doubt, foot cropped full width in bands; tesseract-lat column OCR diffed against the twin on every leaf as a cross-check.",
+   "found": "left col 3 strips @0.55, foot 4 bands @0.55-1.0; OCR diff 219A-B. ONE divergence: 0219A plate *et contemplatione* vs twin *contemplation* (TEI patch filed). Otherwise CHECKED ZERO for 219A-B. VL 1-14 placed (all vl; 4, 6, 8, 11 partly clipped at the right margin of this copy, the second witness was refused). VL 15-41 keyed from 219C onward LEFT TO STINT F. NOTAE: none on the page (checked zero)."
+  }
+ ]
+}
