@@ -374,3 +374,42 @@ beneficent · ἀγαθουργικῶς / ἀγαθουργῶς beneficently �
 - ἐποψία beholding (≠ ἐποπτεία gazing) · ὄψις vision · ὅρασις seeing · θεάομαι behold.
 - The orders and powers exactly as `translate/dionysius-eh/reports/S3.md` lists them (hierarch, priest, minister; the light-leading order of the priests; the ministering order; ἀποκαθαίρω purify of the ministers; ἐκκαθαίρω purge out; φωταγωγέω lead to light; φωταγωγικός light-leading).
 - ὁμολογία / ὁμολογέω confession / confess · ἀπογραφή / ἀπογράφω enrolment / enrol · χειροθετέω impose hands · ἀνάρρησις proclamation · τελεστήριον house of rites.
+
+## 15. EH harmonisation — the four stints' reports ruled (Opus coordinator, 2026-12-08; `translate/dionysius-eh/reports/S1–S4.md`)
+
+§ 14 stands. **Splits between stints, ruled (one English per Greek, all 13 chunks):**
+| Greek | English | not |
+|---|---|---|
+| παναγής; παναγέστατος | all-revered; most all-revered (also "the most all-revered Father") | all-holy (S1), all-pure (S2) |
+| ἐράω; ἐραστός; ἀντεράω; ἐραστής | yearn for; yearned for; be yearned for in return; lover | be a lover of (S1) |
+| καθαγιάζω | make holy | sanctify (S1) |
+| ἀποτελειόω | bring to perfection | make perfect (S1) |
+| ἔκκριτος; ἐκκρίτως | select; by selection | chosen (S2) |
+| πλήρωμα | **plenitude** | complement (S1) |
+| πραγματεία | treatise (a written work) / undertaking (otherwise) | operation (S2) |
+| ὁμοτροπία; ὁμότροπος | likeness of manner; like-mannered | sameness of ways (S4) |
+| σεπτός; σεβάσμιος; σεμνός | venerable; **reverend**; august | venerable for σεβάσμιος (S2) |
+| ὑφηγέομαι | **expound** | instruct (S1) |
+| ἐπιγνώμων; ἐπιγνωμοσύνη | acknowledging (as noun "acknowledger"); acknowledgement | |
+| ἐγκαλύπτω; παραπέτασμα | veil (verb); veil (noun) | enfold (S3) |
+| περικαλύπτω; ἀπερικάλυπτος | cover round; **unenveloped** (adv. unenvelopedly) | uncovered (S3) |
+| ἀπαρακάλυπτος; ἀποκαλύπτω; ἀνακαλύπτω | uncovered; **reveal**; unveil | uncover for ἀποκαλύπτω (S2) |
+| δικαίωμα; θεσμός | **statute**; ordinance | "ordinance" for both (S4) |
+| τελεστήριον | read each site: a place → "house of rites"; the rite itself → "rite of perfecting"; T note at each | |
+| τελέω ὑπό + dat. | be ranked under (T note: of a person ranked in an order) | |
+| ὄψις; ἐποψία; ὅρασις | vision; beholding; seeing | |
+| μεριστός; ἀμέριστος; διαιρετός; ἀδιαίρετος | partitioned; unpartitioned; divided; undivided | |
+| ἐνανθρώπησις | becoming man | |
+| ἀναλλοίωτος; ἀναλλοιώτως; ἄτρεπτος | unalterable; unchangeably (S2) → **unalterably**; unturning | (one root, one English: ἀναλλοιώτως "unalterably") |
+| ἀπαράλλακτος; -ως | unchanged; unchangeably | |
+| ἀποκλήρωσις; ἀποκληρόω; κλῆρος; λῆξις | allotment; allot (apart); lot; lot (T where both stand) | |
+| ἀνάρρησις; προανάρρησις; ἀνακηρύττω | proclamation; proclamation beforehand; herald | |
+| ἀντίδοσις; ἀμοιβή | recompense; requital | |
+| ὑμνολογία; ὑμνέω | hymnody; hymn | hymning (S3) |
+| ἀλοιφή | unguent | |
+| ἐναγής; εὐαγῶς | accursed; **devoutly** | stainlessly (S2) |
+| σωτηριώδης; σωτήριος; σωτηρίως | salvific; saving; savingly | |
+| πολιτεία | way of life | |
+| ὁμοταγής | of the same order | |
+| οἱ ἐν μετανοίᾳ | the penitents (§ 13) | |
+Every other rendering in the four reports is accepted as listed there and binds DN/Ep. where the word recurs. ἀναλλοιώτως: S2's "unchangeably" becomes "unalterably" (ἀπαράλλακτος keeps "unchanged / unchangeably").
