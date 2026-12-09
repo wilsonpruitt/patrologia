@@ -9,7 +9,7 @@
   "volume": 122,
   "colFirst": "1025",
   "colLast": "1194C",
-  "sourceWords": 56097,
+  "sourceWords": 56103,
   "sourceNotes": 0,
   "sourcePbMarks": 671,
   "chunkCount": 49,
@@ -33,7 +33,7 @@
         "TESTIMONIA.",
         "II. *Ejusdem epistolae fragmentum ex Decreto Ivonis Carnotensis episcopi.* IVO. Carnot. ep. Decret. P. IV c. 104."
       ],
-      "words": 391,
+      "words": 398,
       "noteCount": 0,
       "incipit": "Editio Colomensis a 1556 | A Editionis ejusdem"
     },
@@ -52,7 +52,7 @@
       "colFirst": "1027",
       "colLast": "1029",
       "heads": [
-        "III. *Anastasii S. Romanae Ecclesiae bibliothecarii ad Carolum Calvum literae de Joanne Scoto, Operam S. Dionysii Areopagitae interprete.*"
+        "III. *Anastasii S. Romanae Ecclesiae bibliothecarii ad Carolum Calvum literae de Joanne Scoto, Operum S. Dionysii Areopagitae interprete.*"
       ],
       "words": 1028,
       "noteCount": 0,
@@ -568,9 +568,9 @@
         "INCIPIUNT CAPITULA DE DIVINIS NOMINIBUS.",
         "CAPITULUM I. *Quae sit rationis interpretatio, et quae divinis nominibus traditio.*"
       ],
-      "words": 824,
+      "words": 823,
       "noteCount": 0,
-      "incipit": "Epigramma in beatum Dionysium de divinis Nominibus. In"
+      "incipit": "Epigramma in beatum Dionysium de divinis Nominibus. An"
     },
     {
       "workIdno": 4160,
@@ -1069,5 +1069,20 @@
       "noteCount": 0,
       "incipit": "Appellans sacram animam, dilectissime, et est mihi hoc"
     }
-  ]
+  ],
+  "plateNotes": {
+    "source": "data/plate-notes/9184.tsv",
+    "rows": 496,
+    "injected": 496,
+    "byLayer": {
+      "cn": 0,
+      "vl": 360,
+      "fn": 130,
+      "vl-prose": 6
+    },
+    "trimmedAnchor": 0,
+    "headAnchored": 0,
+    "skipped": 0,
+    "sequenceOk": true
+  }
 }

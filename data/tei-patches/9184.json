@@ -1,0 +1,152 @@
+{
+    "note": "Corrections to the Corpus Corporum TEI for 9184 (Eriugena, Versio operum S. Dionysii, PL 122), applied by chunk-work.mjs BEFORE the transform. Corrections to the DIGITIZATION only. Merged 2026-12-09 from stints S1a (8), S3 (10), S5 (3); all accepted by the coordinator (GLOSSARY R1). Not patched (the plate's own, crux only): see reports/*PENDING-TEI-PATCHES*.md 'Not patches'; CH capitula 1035-1036 left as scrambled in the TEI (English in plate order, anchors in the Latin's order, R1).",
+    "patches": [
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1023",
+            "find": "<head>Versio operum S. Dionysii</head>\n\n<table>",
+            "replace": "<head>Versio operum S. Dionysii</head>\n<head type=\"book-title\">JOANNIS SCOTI VERSIO OPERUM S. DIONYSII AREOPAGITAE.</head>\n\n<table>",
+            "why": "TEXT LOST FROM THE DIGITIZATION (E13 heads ruling; the 9180, 21405, 9174 banner precedents). Plate n550 (cols 1023/1024) prints the banner JOANNIS SCOTI / VERSIO / OPERUM S. DIONYSII AREOPAGITAE. below the end of the preceding work, above the A-H sigla table. Kept as a second head UNDER Corpus Corporum's own head, as in 9180. Stint S1a; filed by the integrator."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1025",
+            "find": "Joanne Scoto, Operam S. Dionysii",
+            "replace": "Joanne Scoto, Operum S. Dionysii",
+            "why": "PLATE READ n551 + Princeton PA1025: Testimonium III head prints Operum, as head I does. Stint S1a."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1025",
+            "find": "et nostro debuit udicio approbari",
+            "replace": "et nostro debuit sudicio approbari",
+            "why": "PLATE READ n551 + Princeton PA1025: both copies print sudicio (Migne's broken sort for judicio); the digitization dropped the letter. Takes the digitization TO THE PLATE and no further; English 'judgement' under E12, no [sic:]. Accepted by the coordinator (GLOSSARY R1). Stint S1a."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1027",
+            "find": "qul hunc ardentem",
+            "replace": "qui hunc ardentem",
+            "why": "PLATE READ n552 + Princeton PA1027: qui on both copies. Stint S1a."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1028",
+            "find": "imperitus apposni,",
+            "replace": "imperitus apposui,",
+            "why": "PLATE READ n552 + Princeton PA1027: apposui on both copies. Stint S1a."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1028",
+            "find": "in calce sni siguum vivificae",
+            "replace": "in calce sui signum vivificae",
+            "why": "PLATE READ n552 + Princeton PA1027: sui signum on both copies. Stint S1a."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1039A",
+            "find": "caelestium lerarchiarum et imitationem",
+            "replace": "caelestium Ierarchiarum et imitationem",
+            "why": "PLATE READ n558 + Princeton PA1039: the face's capital I, as in every other Ierarch- of the page. Stint S1a."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1039A",
+            "find": "materiali, manuductione utatur",
+            "replace": "materiali manuductione utatur",
+            "why": "PLATE READ n558 + Princeton PA1039: no comma after materiali on either copy. Stint S1a."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1071B",
+            "find": "sancta et pulchre communicans",
+            "replace": "sancte et pulchre communicans",
+            "why": "PLATE READ n574 + Google PA1071: sancte. One letter; accepted (GLOSSARY R1). Stint S3."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1074D",
+            "find": "habuit\nAut numquid",
+            "replace": "habuit.\nAut numquid",
+            "why": "PLATE READ n575: 'habuit. Aut'. Stint S3."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1076A",
+            "find": "et nanc omni",
+            "replace": "et hanc omni",
+            "why": "PLATE READ n576 + Google PA1075: hanc; the digitization's nanc is a non-word. Stint S3."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1076D",
+            "find": "immundum,\nneque ex sensibilibus",
+            "replace": "immundum.\nneque ex sensibilibus",
+            "why": "PLATE READ n576 + Google: a point after immundum (S3 flagged it UNCERTAIN: perhaps a broken comma printed as a point). Accepted as a point by the coordinator's blanket ruling (GLOSSARY R1); revisit at the letter-sweep. Stint S3."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1077C",
+            "find": "paratissimus eus,",
+            "replace": "paratissimus ens,",
+            "why": "PLATE READ n577 (600 dpi): ens; eus is a non-word. Stint S3."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1083D",
+            "find": "summe non communicanti",
+            "replace": "summae non communicanti",
+            "why": "PLATE READ n580 + Google PA1083: summae; both readings construe, the plate wins. Stint S3."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1084C",
+            "find": "supermundane sacrificatione",
+            "replace": "supermundana sacrificatione",
+            "why": "PLATE READ n580 (broken m) + Google PA1083: supermundana, clear. Stint S3."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1087C",
+            "find": "earum lerurgiam venit",
+            "replace": "earum Ierurgiam venit",
+            "why": "PLATE READ n582: capital I in this face. Stint S3."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1087D",
+            "find": "<hi>hoc facite in meam",
+            "replace": "<hi>Hoc facite in meam",
+            "why": "PLATE READ n582: capital H (S3: optional; accepted under the blanket ruling). Stint S3."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1088A",
+            "find": "actionem sacram, consummans.",
+            "replace": "actionem sacram consummans.",
+            "why": "PLATE READ n582: no comma after sacram. Stint S3."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1111C",
+            "find": "<hi>In animum splendor",
+            "replace": "<hi>An animum splendor",
+            "why": "PLATE READ n594 + Google PA1111: An animum, both copies agree. One letter; accepted (GLOSSARY R1: 'In -> An animum'). Stint S5."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1124D",
+            "find": "partes universati\nconsonas",
+            "replace": "partes universali\nconsonas",
+            "why": "PLATE READ n600: universali (hyphen at the line end uni-|versali); universati is a non-word. Stint S5."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1111C-1112C",
+            "find": "<pb n=\"1112C\"/>\n<list>\n<item> IX. De magno, parvo, eodem, altero, simili, dissimili.</item>\n</list>\n<list>\n<item>IV. De optimo, lumine, bono, amore, exstasi, zelo, et\nquia malum neque est, neque ex eo quod est, neque\nin existentibus.</item>\n<item> V. De existente in quo, et de paradigmatibus.</item>\n<item> VI. De vita.</item>\n<item> VII. De sapientia, intellectu, ratione, veritate, fide.</item>\n<item> VIII. De virtute, justitia, salute, redemptione, in quo et\nde inaequalitate.</item>\n        </list>\n\n<pb n=\"1111\"/>,\nstatu, motu, aequalitate.\n",
+            "replace": "<pb n=\"1112C\"/>\n<list>\n<item>IV. De optimo, lumine, bono, amore, exstasi, zelo, et\nquia malum neque est, neque ex eo quod est, neque\nin existentibus.</item>\n<item> V. De existente in quo, et de paradigmatibus.</item>\n<item> VI. De vita.</item>\n<item> VII. De sapientia, intellectu, ratione, veritate, fide.</item>\n<item> VIII. De virtute, justitia, salute, redemptione, in quo et\nde inaequalitate.</item>\n<item> IX. De magno, parvo, eodem, altero, simili, dissimili, <pb n=\"1111\"/>statu, motu, aequalitate.</item>\n        </list>\n\n",
+            "why": "CAPITULA OF DN OUT OF ORDER IN THE TEI (stint S5; plate n594): the TEI sets IX ahead of IV and cuts its tail (statu, motu, aequalitate) off into the X-XIII paragraph after a stray [1111] and comma. The plate runs I-III left, IV-IX right (IX complete), X-XIII. Reordered to the plate; the second [1111] is kept INSIDE the IX item so the column-anchor SEQUENCE is unchanged (1111, 1111C, 1112C, 1111, 1113), as the English already has it. Stray comma dropped. Integrator."
+        }
+    ]
+}

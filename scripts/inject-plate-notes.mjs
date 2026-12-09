@@ -86,6 +86,12 @@ const LETTER_OF = { '\u00aa': 'a', '\u1d43': 'a', '\u1d47': 'b', '\u1d9c': 'c', 
 // suffix `+` → [vl: 5+ | …] and a translated English [nt:], by the same content test as the asterisk layer.
 const LAYERS = new Set(['cn', 'vl', 'fn', 'vl-prose']);
 const MARKER_FN = /\s*\(([a-z])\)/;
+// ⭐ Multi-letter NOTAE keys (9184 Dionysius, 2026-12-09): Floss runs his raised letters past z as
+// aa…zz, aaa…qqq (and prints the double w as vvvv), so a key may be several letters. For such a key the
+// anchor's marker is looked up by that exact key; single-letter and '*' keys keep MARKER_FN, so every
+// earlier work takes the identical path. Two rows may share a key on one page (n597 prints vv twice):
+// placement is by anchor phrase, not by key, so they do not collide.
+const markerFnFor = key => /^[a-z]{2,}$/.test(key) ? new RegExp('\\s*\\((' + key + ')\\)') : MARKER_FN;
 
 // ── normalisation for MATCHING ONLY. The plate reader transcribes Migne's ligatures
 // (præsentiæ); the TEI spells them out (praesentiae). Neither is wrong and neither is
@@ -134,7 +140,7 @@ for (const [i, line] of lines.slice(1).entries()) {
   const layer = (hasLayer && (layerCell || '').trim()) || 'cn';
   if (!LAYERS.has(layer)) layerErrors.push(`line ${i + 2}: layer "${layer}" is not cn / vl / fn`);
   else if ((layer === 'vl' || layer === 'vl-prose') && !/^[0-9]+\*?$/.test(note_no)) layerErrors.push(`line ${i + 2}: a [vl:] key is Floss's raised number (optionally starred, e.g. 14*: outside any sequence), not "${note_no}"`);
-  else if (layer === 'fn' && !/^(?:[a-z]|\*)$/.test(note_no)) layerErrors.push(`line ${i + 2}: an [fn:] key is Floss's raised letter (or a lone * outside any sequence), not "${note_no}"`);
+  else if (layer === 'fn' && !/^(?:[a-z]+|\*)$/.test(note_no)) layerErrors.push(`line ${i + 2}: an [fn:] key is Floss's raised letter(s) (or a lone * outside any sequence), not "${note_no}"`);
   rows.push({ line: i + 2, page, col, note_no, note_text, anchor: anchor_words || '', found: (anchor_in_our_latin || '').trim(), layer });
 }
 if (layerErrors.length) { for (const e of layerErrors) console.error(`  ⛔ ${e}`); process.exit(1); }
@@ -183,7 +189,7 @@ for (const r of rows) {
   const isLetterKey = r.layer === 'cn' && /^[a-z]$/.test(r.note_no) && !letterAbsent;
   // ⭐ fn '*' (2026-12-08, 9174 0096A): a Floss NOTA keyed by an asterisk, outside any sequence; the anchor shows a bare raised *.
   const m = r.layer === 'fn' && r.note_no === '*' ? r.anchor.match(MARKER_ASTERISK)
-          : r.layer === 'fn' || letterAbsent ? r.anchor.match(MARKER_FN)
+          : r.layer === 'fn' || letterAbsent ? r.anchor.match(r.layer === 'fn' ? markerFnFor(r.note_no) : MARKER_FN)
           : /^\*{1,3}$/.test(r.note_no) ? r.anchor.match(MARKER_ASTERISK)
           : isLetterKey ? r.anchor.match(MARKER_LETTER)
           : r.anchor.match(MARKER_IN_ANCHOR);
