@@ -22,3 +22,8 @@ Method = CH's chain (`translate/dionysius-ch/RUN.md`, `BUILD.md`). Badge New. Ke
 - **Registry (proposed, NOT added)**: key `dionysius-de-ecclesiastica-hierarchia`, slug `de-ecclesiastica-hierarchia`, series pg, volume 3, title "De ecclesiastica hierarchia", titleEn "The Ecclesiastical Hierarchy", citRange "PG 3, 369-570" (notes/paraphrase run to 584), greekSource ours-kraken, translationStatus "exists", latinVerifier none, ktRecord "translate/dionysius-eh/", CONF['dionysius-eh'] in kt-to-site.py (prefix eh, cmap pg003.json, editor Corderius, xml=None, before_noital=True); resolver caveat: cols 571-584 resolve to nothing.
 - **Notes for coordinator**: ch.3 Theoria is 3,140 words and ch.7 Theoria 2,183 (chunks cut mid-section at page ends); ch.5 opening 1,495 is a single chunk; scaffold header word counts are raw tokens (+3-8 %).
 - **Files written**: pg003.json · kt-scaffold.py · raw/kraken/dionysius-eh/* · translate/dionysius-eh/{SPANS.tsv, CHUNKS.tsv, CENSUS.md, eh-001..013.md, verify/{RESTORED-LINES,GREEK-DROPS,GREEK-BANDS,GREEK-PATCHES}.tsv}. Scratch `/private/tmp/claude-501/s/958591025633/scratchpad/pdeh/`. No API calls, no commits.
+
+## Coordinator after Step 0 (Opus, 2026-12-08)
+- Chunking and the 4-stint grouping accepted as proposed (S1 eh-001–003 ch.1–2 · S2 eh-004–006 ch.3 · S3 eh-007–010 ch.4–5 · S4 eh-011–013 ch.6–7; S4 after S3 so ch.6 follows ch.5's order words). Mid-section cuts at page ends accepted. ±1 band flags and the absent p185 A / p196 D accepted pending the image check. Title lines hand-set at build (not inserted, so no kt-apply hazard).
+- Glossary § 13 written before the stints (`translate/dionysius/GLOSSARY.md`, commit 782c30d9): the rites, the orders and persons, section heads.
+- S1–S3 launched in parallel (Opus).
