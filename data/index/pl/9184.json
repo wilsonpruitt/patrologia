@@ -1,0 +1,433 @@
+{
+  "generated": "scripts/index-work.mjs",
+  "workIdno": 4160,
+  "textIdno": 9184,
+  "title": "Versio operum S. Dionysii",
+  "authors": [
+    "Joannes Scotus Erigena"
+  ],
+  "authorsDisplay": [
+    "John Scottus Eriugena"
+  ],
+  "series": "pl",
+  "volume": 122,
+  "colFirst": "1025",
+  "colLast": "1194c",
+  "counts": {
+    "scripture": 0,
+    "fontes": 0,
+    "heads": 66,
+    "headnotes": 1,
+    "unparsed": 0
+  },
+  "scripture": [],
+  "fontes": [],
+  "heads": [
+    {
+      "la": "Versio operum S. Dionysii",
+      "column": "1025",
+      "chunk": 0,
+      "en": "Version of the Works of Saint Dionysius"
+    },
+    {
+      "la": "TESTIMONIA.",
+      "column": "1025",
+      "chunk": 0,
+      "en": "TESTIMONIA."
+    },
+    {
+      "la": "I. Nicolai P. I ad Carolum Calvum literae de Joanne Scoto Operum S. Dionysii Areopagitae interprete, ann. 861 vel 862.Naudaei Collect. ex bibl. Oxom. [i. e. Oxoniensi, vel Oxomensi], ed. Bulaeus Historia Univers. Paris t. I, p. 184.",
+      "column": "1025",
+      "chunk": 0,
+      "en": "I. Letter of Pope Nicholas I to Charles the Bald concerning John Scottus, translator of the Works of Saint Dionysius the Areopagite, in the year 861 or 862. Naudaeus's Collection, from the library of Oxom. [that is, Oxford, or Osma], ed. Bulaeus, Historia Universitatis Parisiensis, vol. I, p. 184."
+    },
+    {
+      "la": "II. Ejusdem epistolae fragmentum ex Decreto Ivonis Carnotensis episcopi. IVO. Carnot. ep. Decret. P. IV c. 104.",
+      "column": "1025",
+      "chunk": 0,
+      "en": "II. Fragment of the same letter, from the Decretum of Ivo, bishop of Chartres. IVO of Chartres, ep., Decretum, Part IV, c. 104."
+    },
+    {
+      "la": "III. Anastasii S. Romanae Ecclesiae bibliothecarii ad Carolum Calvum literae de Joanne Scoto, Operum S. Dionysii Areopagitae interprete.",
+      "column": "1025",
+      "chunk": 1,
+      "en": "III. Letter of Anastasius, librarian of the Holy Roman Church, to Charles the Bald concerning John Scottus, translator of the Works of Saint Dionysius the Areopagite."
+    },
+    {
+      "la": "JOANNIS SCOTI VERSIO OPERUM S. DIONYSII AREOPAGITAE. PRAEFATIO.",
+      "column": "1029",
+      "chunk": 2,
+      "en": "JOHN SCOTTUS'S VERSION OF THE WORKS OF SAINT DIONYSIUS THE AREOPAGITE. PREFACE."
+    },
+    {
+      "la": "INCIPIUNT LIBRI SANCTI DIONYSII AREOPAGITAE [vl: 5+ | E literis miniatis In hoc volumine continentur libri sancti Dionysii Areopagitae.], QUOS JOANNES IERUGENA [vl: 6+ | Sic BCDH; E Eriugena; item cod. Florentinus Eriugena. Codicibus FG locus ille desideratur.] TRANSTULIT DE GRAECO IN LATINUM, JUBENTE AC POSTULANTE REGE [vl: 7 | E et ille codex Florentinus postulante Domino gloriosissimo Rege cet.] CAROLO LUDOVICI IMPERATORIS FILIO. SANCTI DIONYSII AREOPAGITAE LIBER PRIMUS DE CAELESTI IERARCHIA",
+      "column": "1036a",
+      "chunk": 3,
+      "en": "HERE BEGIN THE BOOKS OF SAINT DIONYSIUS THE AREOPAGITE[nt: E, in red letters: In this volume are contained the books of Saint Dionysius the Areopagite.], WHICH JOHN IERUGENA[nt: So BCDH; E Eriugena; likewise the Florentine codex Eriugena. In codices FG that passage is lacking.] TRANSLATED FROM GREEK INTO LATIN, AT THE COMMAND AND REQUEST OF KING CHARLES, SON OF THE EMPEROR LOUIS. THE FIRST BOOK OF SAINT DIONYSIUS THE AREOPAGITE ON THE CELESTIAL HIERARCHY"
+    },
+    {
+      "la": "INCIPIUNT CAPITULA LIBRI PRIMI [vl: 8+ | E Haec sunt in hoc de Ierarchia caelesti totum capitula XV.].",
+      "column": "1036a",
+      "chunk": 3,
+      "en": "HERE BEGIN THE CHAPTERS OF THE FIRST BOOK[nt: E These are the chapters in this (book) On the Celestial Hierarchy, fifteen in all.]."
+    },
+    {
+      "la": "Epigramma in beatum Dionysium de caelesti Ierarchia.",
+      "column": "1037a",
+      "chunk": 3,
+      "en": "Epigram on blessed Dionysius, on the Celestial Hierarchy."
+    },
+    {
+      "la": "CAPITULUM PRIMUM. Quomodo omnis divina illuminatio secundum bonitatem varie in praevisa proveniens manet simpla, et non hoc solum sed et unificat illuminata.",
+      "column": "1037",
+      "chunk": 3,
+      "en": "CHAPTER ONE. How every divine illumination, proceeding variously according to goodness into the things foreseen, remains simple, and not this only but also unifies the things illuminated."
+    },
+    {
+      "la": "CAPITULUM II. Quam pulchre divina et caelestia etiam per dissimilia symbola manifestantur.",
+      "column": "1039b",
+      "chunk": 4,
+      "en": "CHAPTER II. How beautifully divine and heavenly things are manifested even through dissimilar symbols."
+    },
+    {
+      "la": "CAPITULUM III. Quid sit [vl: 30 | E est.] Ierarchia, et quae per Ierarchiam utilitas.",
+      "column": "1044b",
+      "chunk": 5,
+      "en": "CHAPTER III. What hierarchy is, and what the utility through hierarchy."
+    },
+    {
+      "la": "CAPITULUM IV. Quid significet angelorum cognominatio.",
+      "column": "1046a",
+      "chunk": 6,
+      "en": "CHAPTER IV. What the cognomination of angels signifies."
+    },
+    {
+      "la": "CAPITULUM V. Quare omnes caelestes essentiae communiter angeli dicuntur.",
+      "column": "1048c",
+      "chunk": 6,
+      "en": "CHAPTER V. Why all the heavenly essences are in common called angels."
+    },
+    {
+      "la": "CAPITULUM VI. Quae prima caelestium essentiarum dispositio, quae media, quae ultima.",
+      "column": "1049b",
+      "chunk": 6,
+      "en": "CHAPTER VI. Which is the first disposition of the heavenly essences, which the middle, which the last."
+    },
+    {
+      "la": "CAPITULUM VII. De Seraphim et Cherubim et Thronis et de prima eorum Ierarchia.",
+      "column": "1050a",
+      "chunk": 7,
+      "en": "CHAPTER VII. On the Seraphim and Cherubim and Thrones, and on their first hierarchy."
+    },
+    {
+      "la": "CAPITULUM VIII. De Dominationibus et Virtutibus et Potestatibus, et de media earum Ierarchia.",
+      "column": "1053c",
+      "chunk": 8,
+      "en": "CHAPTER VIII. On the Dominations and Virtues and Powers, and on their middle hierarchy."
+    },
+    {
+      "la": "CAPITULUM IX. De Principibus et Archangelis et Angelis et de ultimo eorum Ierarchia.",
+      "column": "1055d",
+      "chunk": 9,
+      "en": "CHAPTER IX. On the Princes and Archangels and Angels, and on their last hierarchy."
+    },
+    {
+      "la": "CAPITULUM X. Repetitio et congregatio [vl: 7 | E synagoge.] angelicae ordinationis.",
+      "column": "1058b",
+      "chunk": 9,
+      "en": "CHAPTER X. Repetition and gathering of the angelic ordering."
+    },
+    {
+      "la": "CAPITULUM XI. Quare omnes caelestes essentiae communiter Virtutes [vl: 2 | E angeli virtutes.] caelestes vocentur [vl: 3 | E vocantur.].",
+      "column": "1059b",
+      "chunk": 10,
+      "en": "CHAPTER XI. Why all the heavenly essences are in common called heavenly powers."
+    },
+    {
+      "la": "CAPITULUM XII. Quare secundum homines Ierarchae angeli vocentur [vl: 5 | E vocantur.].",
+      "column": "1060a",
+      "chunk": 10,
+      "en": "CHAPTER XII. Why according to men hierarchs are called angels."
+    },
+    {
+      "la": "CAPITULUM XIII. Quare a Seraphim dicatur purgatus fuisse propheta Isaias.",
+      "column": "1060d",
+      "chunk": 11,
+      "en": "CHAPTER XIII. Why the prophet Isaiah is said to have been purged by a Seraphim."
+    },
+    {
+      "la": "CAPITULUM XIV. Quid significet [vl: 3 | E significat.] traditus angelicus numerus.",
+      "column": "1064c",
+      "chunk": 12,
+      "en": "CHAPTER XIV. What the angelic number handed down signifies."
+    },
+    {
+      "la": "CAPITULUM XV. Quae sint formativae angelicarum virtutum imagines.",
+      "column": "1064d",
+      "chunk": 13,
+      "en": "CHAPTER XV. What are the formative images of the angelic powers."
+    },
+    {
+      "la": "SANCTI DIONYSII AREOPAGITAE LIBER SECUNDUS DE ECCLESIASTICA IERARCHIA.",
+      "column": "1070c",
+      "chunk": 14,
+      "en": "THE SECOND BOOK OF SAINT DIONYSIUS THE AREOPAGITE ON THE ECCLESIASTICAL HIERARCHY."
+    },
+    {
+      "la": "INCIPIUNT CAPITULA DE ECCLESIASTICA IERARCHIA [vl: 8+ | E Haec sunt in hoc de ecclesiastica Ierarchia totum capitula VII.].",
+      "column": "1069d",
+      "chunk": 14,
+      "en": "HERE BEGIN THE CHAPTERS ON THE ECCLESIASTICAL HIERARCHY[nt: E These are the chapters in this (book) On the Ecclesiastical Hierarchy, seven in all.]."
+    },
+    {
+      "la": "CAPITULUM I. Quae sit ecclesiasticae Ierarchiae traditio, et quae ejusdem speculatio.",
+      "column": "1072a",
+      "chunk": 14,
+      "en": "CHAPTER I. What the tradition of the ecclesiastical hierarchy is, and what its speculation."
+    },
+    {
+      "la": "CAPITULUM II. De perficiendis in photismate.",
+      "column": "1074b",
+      "chunk": 15,
+      "en": "CHAPTER II. On the things to be perfected in the photisma."
+    },
+    {
+      "la": "CAPITULUM III. De perficiendis in synaxi.",
+      "column": "1079c",
+      "chunk": 17,
+      "en": "CHAPTER III. On the things to be perfected in the synaxis."
+    },
+    {
+      "la": "CAPITULUM IV De perficiendis in myro et in ipso offerendis.",
+      "column": "1089b",
+      "chunk": 19,
+      "en": "CHAPTER IV On the things to be perfected in the myron and to be offered in it.[gr: Migne's Greek Περὶ τῶν ἐν τῷ μύρῳ τελουμένων, καὶ τῶν ἐν αὐτῷ τελειουμένων, \"on the things celebrated in the ointment, and the things perfected in it\"; the Latin's offerendis, \"to be offered\", says what the Greek does not]"
+    },
+    {
+      "la": "CAPITULUM V. De sacerdotalibus consummationibus.",
+      "column": "1096b",
+      "chunk": 21,
+      "en": "CHAPTER V. On the priestly consummations."
+    },
+    {
+      "la": "CAPITULUM VI. De perficiendorum ordinibus.",
+      "column": "1101b",
+      "chunk": 22,
+      "en": "CHAPTER VI. On the orders of those to be perfected."
+    },
+    {
+      "la": "CAPITULUM VII. De perficiendis in dormientibus.",
+      "column": "1104c",
+      "chunk": 23,
+      "en": "CHAPTER VII. On the things to be perfected in those who sleep."
+    },
+    {
+      "la": "SANCTI DIONYSII AREOPAGITAE LIBER TERTIUS. DE DIVINIS NOMINIBUS.",
+      "column": "1112b",
+      "chunk": 25,
+      "en": "THE THIRD BOOK OF SAINT DIONYSIUS THE AREOPAGITE. ON THE DIVINE NAMES."
+    },
+    {
+      "la": "INCIPIUNT CAPITULA DE DIVINIS NOMINIBUS [vl: 8+ | E Haec autem in hoc insunt de divinis nominibus totum capitula XIII.].",
+      "column": "1111c",
+      "chunk": 25,
+      "en": "HERE BEGIN THE CHAPTERS ON THE DIVINE NAMES[nt: E And these chapters are in this (book) On the Divine Names, thirteen in all.]."
+    },
+    {
+      "la": "CAPITULUM I. Quae sit rationis interpretatio, et quae divinis nominibus traditio.",
+      "column": "1113",
+      "chunk": 25,
+      "en": "CHAPTER I. What is the interpretation of the reason, and what the tradition for the divine names.[gr: Migne's Greek Τίς ὁ τοῦ λόγου σκοπὸς, \"what the aim of the account is\": interpretatio, \"interpretation\", renders σκοπός, \"aim\", throughout this work]"
+    },
+    {
+      "la": "CAPITULUM II De unita et discreta theologia, et quae sit divina unitas et discretio.",
+      "column": "1119b",
+      "chunk": 27,
+      "en": "CHAPTER II On united and distinct theology, and what is the divine unity and distinction."
+    },
+    {
+      "la": "CAPITULUM III. Quae [vl: 8 | Sic codd., index capitulorum quae sit.] orationis virtus, et de beato Ierotheo, et de reverenti et conscripta theologia.",
+      "column": "1126a",
+      "chunk": 29,
+      "en": "CHAPTER III. What the power of prayer [is], and on the blessed Hierotheus, and on reverent and written theology."
+    },
+    {
+      "la": "CAPITULUM IV. De optimo, lumine, bono, amore, exstasi, zelo, et quia malum neque ὄν, neque ex eo, quod est, neque in existentibus.",
+      "column": "1128c",
+      "chunk": 29,
+      "en": "CHAPTER IV. On the best, light, good, love, ecstasy, zeal, and that evil [is] neither ὄν, nor from that which is, nor in existing things."
+    },
+    {
+      "la": "CAPITULUM V. De ente [vl: 1 | Sic codd.; index capitulorum existente.] in quo et de paradigmatibus.",
+      "column": "1146d",
+      "chunk": 33,
+      "en": "CHAPTER V. On being in which also on paradigms."
+    },
+    {
+      "la": "CAPITULUM VI. De vita.",
+      "column": "1151b",
+      "chunk": 35,
+      "en": "CHAPTER VI. On life."
+    },
+    {
+      "la": "CAPITULUM VII. De sapientia, intellectu, ratione, veritate, fide.",
+      "column": "1152c",
+      "chunk": 36,
+      "en": "CHAPTER VII. On wisdom, intellect, reason, truth, faith."
+    },
+    {
+      "la": "CAPITULUM VIII. De virtute justitia, salute, redemptione, in quo et de inaequalitate.",
+      "column": "1156b",
+      "chunk": 37,
+      "en": "CHAPTER VIII. On power justice, salvation, redemption, in which also on inequality."
+    },
+    {
+      "la": "CAPITULUM IX. De magno, parvo, eodem, altero, simili, dissimili, statu, motu, aequalitate.",
+      "column": "1160a",
+      "chunk": 38,
+      "en": "CHAPTER IX. On great, small, same, other, like, unlike, standing, motion, equality."
+    },
+    {
+      "la": "CAPITULUM X. De omnipotente, antiquo dierum, in quo et de aeterno et tempore.",
+      "column": "1163b",
+      "chunk": 39,
+      "en": "CHAPTER X. On the omnipotent, the ancient of days, in which also on the eternal and time."
+    },
+    {
+      "la": "CAPITULUM XI. De pace, et quid vult sibi hoc per seipsum esse, quae per seipsam vita, quae per seipsam virtus, et quae sic dicta.",
+      "column": "1164c",
+      "chunk": 40,
+      "en": "CHAPTER XI. On peace, and what this \"being through itself\" means, what \"life through itself\", what \"power through itself\", and what [things are] so said."
+    },
+    {
+      "la": "CAPITULUM XII. De sancto sanctorum, rege regum, domino dominorum, Deo deorum.",
+      "column": "1168a",
+      "chunk": 41,
+      "en": "CHAPTER XII. On the holy of holies, king of kings, Lord of lords, God of gods."
+    },
+    {
+      "la": "CAPITULUM XIII. De perfecto et uno.",
+      "column": "1169a",
+      "chunk": 42,
+      "en": "CHAPTER XIII. On the perfect and one."
+    },
+    {
+      "la": "SANCTI DIONYSII AREOPAGITAE LIBER QUARTUS DE MYSTICA THEOLOGIA.",
+      "column": "1172b",
+      "chunk": 42,
+      "en": "THE FOURTH BOOK OF SAINT DIONYSIUS THE AREOPAGITE ON MYSTICAL THEOLOGY."
+    },
+    {
+      "la": "INCIPIUNT CAPITULA DE MYSTICA THEOLOGIA.",
+      "column": "1171b",
+      "chunk": 42,
+      "en": "HERE BEGIN THE CHAPTERS ON MYSTICAL THEOLOGY."
+    },
+    {
+      "la": "CAPITULUM I. De mystica theologia [vl: 4+ | De mystica theologia om. codd., add. ex indice praemisso.].",
+      "column": "1171",
+      "chunk": 43,
+      "en": "CHAPTER I. On mystical theology[nt: On mystical theology is omitted by the manuscripts, and added from the index placed before.]."
+    },
+    {
+      "la": "CAPITULUM II. Quomodo oportet et uniri et hymnos referre omnium causali [vl: 5 | BE causae.] et super omnia.",
+      "column": "1174a",
+      "chunk": 43,
+      "en": "CHAPTER II. How one must both be united and offer hymns to the causal of all and above all."
+    },
+    {
+      "la": "CAPITULUM III. Quae sunt καταφατικαὶ theologiae, quae ἀποφατικαὶ.",
+      "column": "1174c",
+      "chunk": 43,
+      "en": "CHAPTER III. Which theologies are καταφατικαὶ, which ἀποφατικαὶ."
+    },
+    {
+      "la": "CAPITULUM IV. Quia nihil sensibilium omnis sensibilis per excellentiam causalis.",
+      "column": "1175b",
+      "chunk": 43,
+      "en": "CHAPTER IV. That none of the sensible things [is], by excellence, the causal of every sensible thing."
+    },
+    {
+      "la": "CAPITULUM V. Quia nihil intelligibilium omnis intelligibilis per excellentiam causalis.",
+      "column": "1176a",
+      "chunk": 44,
+      "en": "CHAPTER V. That none of the intelligible things [is], by excellence, the causal of every intelligible thing."
+    },
+    {
+      "la": "SANCTI DIONYSII AREOPAGITAE EPISTOLAE DIVERSAE.",
+      "column": "1176c",
+      "chunk": 44,
+      "en": "DIVERSE LETTERS OF SAINT DIONYSIUS THE AREOPAGITE."
+    },
+    {
+      "la": "I Epistola sancti Dionysii Areopagitae Gajo monacho missa.",
+      "column": "1175",
+      "chunk": 44,
+      "en": "I Letter of Saint Dionysius the Areopagite sent to Gaius, monk."
+    },
+    {
+      "la": "II. Eidem.",
+      "column": "1177b",
+      "chunk": 44,
+      "en": "II. To the same."
+    },
+    {
+      "la": "III. Eidem.",
+      "column": "1177c",
+      "chunk": 44,
+      "en": "III. To the same."
+    },
+    {
+      "la": "IV. Eidem.",
+      "column": "1177c",
+      "chunk": 44,
+      "en": "IV. To the same."
+    },
+    {
+      "la": "V. Dorotheo ministro.",
+      "column": "1178b",
+      "chunk": 44,
+      "en": "V. To Dorotheus, minister."
+    },
+    {
+      "la": "VI. Sosipatro sacerdoti.",
+      "column": "1178d",
+      "chunk": 44,
+      "en": "VI. To Sosipater, priest."
+    },
+    {
+      "la": "VII. Polycarpo summo sacerdoti.",
+      "column": "1179a",
+      "chunk": 45,
+      "en": "VII. To Polycarp, high priest."
+    },
+    {
+      "la": "VIII. Demophilo therapeutae [vl: 1 | Index monacho.] de propria mansuetudine et bonitate.",
+      "column": "1181a",
+      "chunk": 46,
+      "en": "VIII. To Demophilus, therapeut, on his own meekness and goodness."
+    },
+    {
+      "la": "IX. Tito pontifici [vl: 4 | Index Tito summo sacerdoti.] interroganti per epistolam, quae sapientiae domus, quis crater, et qui cibi et potus.",
+      "column": "1188b",
+      "chunk": 47,
+      "en": "IX. To Titus, pontiff, asking by letter what is the house of wisdom, what the mixing-bowl, and what the foods and drinks."
+    },
+    {
+      "la": "X. Joanni theologo apostolo et evangelistae determinato [vl: 1 | Index circumcluso.] in Pathmos insulam [vl: 2 | E determinato et credito Pathmo insulae.].",
+      "column": "1193a",
+      "chunk": 48,
+      "en": "X. To John the theologian, apostle and evangelist, bounded in the island of Pathmos."
+    }
+  ],
+  "headnotes": [
+    {
+      "la": "…ris hic translatorem non bene sensisse in eo, quod beatum Dionysium Christum post resurrectionem corporaliter contemplatum astruit, ex verbis scilicet ipsius sancti Dionysii, qui scribens ita loquitur",
+      "en": "…ranslator did not think well, in that he asserts that blessed Dionysius contemplated Christ bodily after the resurrection, from the words, namely, of Saint Dionysius himself, who, writing, speaks thus",
+      "column": "1033a",
+      "chunk": 2
+    }
+  ],
+  "unparsed": [],
+  "proseNotes": []
+}

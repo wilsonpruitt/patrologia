@@ -198,6 +198,10 @@ function assertWellNested(html, src) {
 // lat sec 1 …), so a single shared tracker would drift across the seam — each side
 // gets its own, seeded from the work's first column.
 function inlineHtml(s, { anchorIds, state }) {
+  // Inside a [vl:]/[fn:]/[nt:] marker, a codex siglum with a star (A*, B*, B**: a later hand) is NOT an italic
+  // marker. Left as `*` it pairs with the next real italic run (`[vl: 3 | A* *convertitur*.]`) and crosses the span.
+  // Shown as the asterisk operator, as the vl label already shows its numerals' stars. Bare text is left alone.
+  s = String(s).replace(/\[(?:vl|fn|nt): [^\]]*\]/g, mk => mk.replace(/(?<=\s|\|)([A-H])(\*{1,2})(?=[\s,.;:)])/g, (_, l, st) => l + st.replace(/\*/g, '\u2217')));
   return assertWellNested(esc(s)
     // Phase B boundaries: empty spans, so nothing nests badly. ⟦p1.4⟧ opens a paragraph,
     // ⟦s2+s3⟧ opens a sentence covering source sentences 2 and 3.

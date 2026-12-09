@@ -1,0 +1,11 @@
+{
+  "idno": "9184",
+  "method": "blind-opus-read-of-pair",
+  "sweep": "ad-hoc",
+  "chunksRead": 49,
+  "sites": 8,
+  "ours": 8,
+  "units": [],
+  "date": "2026-12-09",
+  "note": "E8 blind reads A/B/C (Opus) 2026-12-09, all 49 chunks; reports data/briefs/E8-BLIND-READ-{A,B,C}.md, fixes BLIND-FIXES-{A,B,C}.md. 8 negation-class findings, all applied to the English on the Latin construction: A F48 (1059B an added 'not' from the Greek removed); B F28 (1088A scope of non; both readings in cruces-S3), F3 (1074A omnis under negation), F33 (1084C non omnino); C F4 (1141D/1143B non...neque as one denial), F7 (1146A non omnino), F16 (1166C scope of non), F27 (1194C supplied '[no more]' removed). Negation counts text 1292 at R3 (A/B/C changes itemised in the fix files); 0 Latin negations dropped. Every negation in all 49 chunks checked by the readers (per-chunk counts both sides; ~1292 text sites); sites = the polarity findings fixed, as E6's record."
+}
