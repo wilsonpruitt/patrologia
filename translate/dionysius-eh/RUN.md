@@ -27,3 +27,5 @@ Method = CH's chain (`translate/dionysius-ch/RUN.md`, `BUILD.md`). Badge New. Ke
 - Chunking and the 4-stint grouping accepted as proposed (S1 eh-001–003 ch.1–2 · S2 eh-004–006 ch.3 · S3 eh-007–010 ch.4–5 · S4 eh-011–013 ch.6–7; S4 after S3 so ch.6 follows ch.5's order words). Mid-section cuts at page ends accepted. ±1 band flags and the absent p185 A / p196 D accepted pending the image check. Title lines hand-set at build (not inserted, so no kt-apply hazard).
 - Glossary § 13 written before the stints (`translate/dionysius/GLOSSARY.md`, commit 782c30d9): the rites, the orders and persons, section heads.
 - S1–S3 launched in parallel (Opus).
+- S1, S2, S3 done (reports in `reports/`); glossary § 14 interim rulings (4f9123fb) bind S4; S4 (ch. 6–7) and the apparatus agent launched.
+- For the image check: CHUNKS.tsv eh-007 end "p-0239:48" but `checked/p-0239.txt` has 47 lines (S3's "missing line" doubt): confirm at the plate that the page foot is complete before πληροῦσθαι (p0240.01). S2's p0222.22–23 «εἰ τῆς πρὸς αὐτὸν | σάρκα ζωὴν ἀποσκοπεῦσαι» looks like a lost line: plate read required.
