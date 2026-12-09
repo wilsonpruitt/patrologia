@@ -152,3 +152,72 @@ We translate what the plate prints. Migne's *variae lectiones* at the foot are h
 reading construes, it is translated, and a variant is at most mentioned in a T note** (MT 2: αὐτὸ τό, not variant 92's αὐτῷ τῷ). **Where
 the printed reading does not construe and Migne's own apparatus gives one that does, the English follows the variant and a T note says
 so, with the variant's number** (MT 1: κατά → μετά, no. 82; ἀπομυεῖ → ἀπομύει, no. 86). The Greek column always shows the plate.
+
+## 10. CH additions — the OWED rows ruled (Opus coordinator, 2026-12-08, from `translate/dionysius-ch/CENSUS.md`)
+
+**Principle for this section:** where live E3 (Eriugena's Latin of this very treatise) has a word for the same Greek, our Greek English takes
+E3's English, so a reader moving between `/pl/122/expositiones-super-ierarchiam-caelestem-s-dionysii/` and our CH meets one vocabulary.
+Where E3 keeps a Latin loan-word for a Greek word (*analogia*, *anagoge*), the Greek is translated (ruled exceptions, § 0).
+
+**Sacred, holy, hallowed** — three words, three Englishes, every compound on its own root:
+| Greek | English |
+|---|---|
+| ἱερός; ἱερῶς; ἱερώτατος | sacred; sacredly; most sacred |
+| ἅγιος; ἁγιώτατος | holy; most holy |
+| ὅσιος; ὁσιότης | hallowed; hallowedness |
+| ἱεροπρεπής; ἁγιοπρεπής; θεοπρεπής | befitting the sacred; befitting the holy; befitting God |
+| ἱερουργία; ἱερουργέω; ἱερουργός | sacred work; work sacredly; sacred worker |
+| ἱερογραφία; ἱερογραφικός | sacred writing (pl. "the sacred writings"); of the sacred writings |
+| ἱεροπλαστία (ἱερόπλαστος, MT) | sacred fashioning (sacredly fashioned) |
+| ἱεροθεσία; ἱέρωσις; ἱερογνωσία; ἱερότυπος | sacred institution; consecration; sacred knowledge; sacredly figured |
+| ἱεροτελεστής | sacred perfecter |
+| ἱερατικός; ἱερατεία; ἱερεύς | priestly; priesthood; priest |
+
+**The -archy words** (calques, as E3): ἱεραρχία hierarchy · ἱεράρχης hierarch · ἱεραρχικός hierarchic (adv. hierarchically) · ἱεραρχέω
+(active) exercise hierarchy, (passive) be ordered hierarchically · θεαρχία thearchy · θεαρχικός thearchic · τελεταρχία teletarchy ·
+τελετάρχις/τελεταρχικός teletarchic · ταξιαρχία taxiarchy · κυριαρχία kyriarchy · ἐξουσιαρχία exusiarchy · ὑπεράρχιος **superprincipal** (E3).
+ἀρχή = principle / beginning / rule, by sense (T note where it turns); ἀρχικός primal (MT); ἀρχέτυπος archetype; ἄρχων ruler, but **Prince**
+where it names the angelic rank (E3 ch. IX *Principes* "Princes", kept apart from Ἀρχαί "Principalities"). ⚠ ἀρχῶν is the genitive plural of
+both ἀρχή and ἄρχων: decide by the construction and say so in a T note where it matters.
+
+**Rite, perfection, mystery:**
+| Greek | English | note |
+|---|---|---|
+| κάθαρσις; καθαίρω; καθαρτικός | **purgation; purge; purgative** | the triad, as E3 (*purgatio*). ἀποκάθαρσις / ἀποκαθαίρω = purification; purify (MT). καθαρός pure |
+| φωτισμός; φωτίζω; φωτιστικός | **illumination; illuminate; illuminative** | the triad, as E3; never "illumine" |
+| τελείωσις; τελειωτικός | **perfection; perfective** | the triad, as E3 (*perfectio*) |
+| τελειότης; τέλειος; τελειόω | perfectness; perfect; make perfect | τελειότης kept apart from τελείωσις |
+| τελέω | perfect (pass. "be perfected"; οἱ τελούμενοι "those being perfected") | |
+| τελετή; τελεστικός | rite; of the rites | |
+| τελεσιουργία; τελεσιουργός; τελεσιουργέω | consummation; consummating; consummate | |
+| τελετουργία; τελετουργέω | celebration of rites; celebrate the rites | |
+| προτέλειος | preliminary | ἀτελής imperfect · ἀτέλεστος uninitiated |
+| μυστήριον; μυστικός | mystery; mystical | |
+| μύησις; μυέω | initiation; initiate | |
+| μυσταγωγέω | lead into the mysteries | μυσταγωγία mystagogy (MT) |
+| ἐποπτεία; ἐποπτεύω | gazing; gaze upon | the highest degree of sight; kept apart from θεωρέω contemplate and ὁράω see |
+| θεουργία; θεουργικός | divine work; of the divine works | God's own works (above all the Incarnation); never "theurgy" |
+| θεοφάνεια | theophany | lower case, as E3 |
+| θέωσις | deification | |
+
+**Light:** φῶς light · φωτοδοσία gift of light · ἔλλαμψις **irradiation** · ἐλλάμπω irradiate (kept apart from φωτίζω illuminate) ·
+ἀρχίφωτος source of light.
+
+**Order:** τάξις order (the angelic orders too) · τάγμα rank · εὐταξία good order · τάσσω set in order (τεταγμένος ordered) ·
+διακόσμησις **ordering** (E3 *ordinatio*; "the first ordering" etc.) · διάκοσμος array · εὐκοσμία seemliness · ὑπερκόσμιος supermundane
+(a ὑπερ- epithet: § 1) · κόσμος world.
+
+**Likeness:** θεοειδής **deiform** (E3; never "godlike") · θεομίμητος God-imitating · θεομιμησία imitation of God · ἀφομοίωσις
+assimilation · ἀφομοιόω assimilate · ὁμοίωσις likening · ὁμοιότης likeness (E3 *similitudo*) · ἀνόμοιος unlike · ἀνομοιότης unlikeness
+(CH 2's "unlike likenesses", ἀνόμοιοι ὁμοιότητες, stays a paradox) · ἀναλογία proportion · ἀναλόγως proportionately · ἀνάλογος proportionate.
+
+**Images:** τύπος type · τυπόω impress · τύπωσις impression · ἀτύπωτος without impress · ἐκτύπωμα imprint · ὑποτύπωσις outline ·
+σύμβολον symbol (never "sign") · συμβολικός symbolic · εἰκών image · εἰκονογραφία depiction in images · ἄγαλμα statue · ἀπεικόνισμα copy ·
+μορφή shape · σχῆμα figure · εἶδος form (§ 3).
+
+**The orders: the generic word vs the order's name.** δύναμις "power" (the order: Virtues) · ἐξουσία "authority" (the order: Powers) ·
+κυριότης "lordship" (the order: Dominations) · ἀρχή (the order: Principalities). Capitalise only where the Greek names the order; where the
+choice is open (CH 6–9), the stint decides by the construction and logs it in a T note.
+
+**Other CH words:** ἄγγελος angel · ἀγγελικός angelic · θεόσοφος wise in God · θεοπτικός God-seeing · ὑπερουράνιος supercelestial (§ 1) ·
+νόες (plural of νοῦς) minds · οὐσίαι essences · αἱ οὐράνιαι οὐσίαι "the heavenly essences".
