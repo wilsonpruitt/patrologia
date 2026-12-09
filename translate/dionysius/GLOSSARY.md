@@ -262,3 +262,29 @@ High · ἐπουράνιος celestial (οὐράνιος heavenly, ὑπερο
 recognition · ἄγνοια ignorance (ἀγνωσία unknowing) · ὡς θεμιτόν "as is lawful" · ὡς ἐφικτόν "as far as is attainable".
 **Provisional, ruled at DN:** αἰώνιος "everlasting" (ἀΐδιος perpetual) · μονάς monad · ἑνάς henad · τρισυπόστατος "of three hypostases".
 § 6 titles += Περὶ τῶν θείων ὕμνων *On the Divine Hymns*.
+
+## 12. CH blind-read rulings (Opus coordinator, 2026-12-08; `translate/dionysius-ch/BLIND-READ-A.md`, `-B.md`)
+
+- **τελέω** has two senses: with a person (or a mind, an order) as object, **perfect** (predicate: "perfect … as / into"); with a thing as
+  object (what is in God, a work, a rite), **accomplish**. τελεῖσθαι of a rite = "be celebrated" stays under τελετουργέω's row.
+- **ἔσχατος = "uttermost"**, every time, also of the third rank; τελευταῖος = "last".
+- **καθ᾿ ἡμᾶς = "on our level"**, every time: "the hierarchy on our level", "the hierarch on our level". ὡς καθ᾿ ἡμᾶς = "as far as is on our
+  level". Never "our", "among us", "over us".
+- πρεπόντως **fittingly** · εἰκότως **with reason** · οἰκείως **properly** (οἰκεῖος own / proper) · ὄντως **really** (τὸ ὄντως ὄν "what really is") ·
+  ἄτοπος **absurd** · ἐχέφρων **prudent**.
+- ἀνατίθημι **refer** (no "raise") · ἀναφέρω **carry up** · ἀνάγω lead up (§ 4).
+- ἐμπύριος **of fire**, phrased so the English stands ("the power that is of fire, that is wise…"; "the wheels that are of fire and deiform";
+  "the sacred writing in fire" where the Greek is ἐν πυρί) · ἐμπυρίως **in the way of fire** · πυρώδης **fiery**.
+- The πληρ- family: πληρόω fill · ἀναπίμπλημι fill up · ἀποπληρόω replenish · συμπληρόω complete · πλήρωσις fulness · ὑπερπλήρης **superfull**
+  (an epithet of excess, § 1).
+- **ἀρχή:** source (of God: "the source of all"), beginning, or rule, by sense, with the order named "Principalities". **"principle" is
+  reserved for λόγος** (λόγοι of beings). ἀρχικός primal (MT); where it plainly means "having rule" (CH 9, of the Principalities), **ruling**,
+  with a T note at first use.
+- φαντασία: the faculty **imagination**; a product of it, **imagining** (pl. imaginings). Never "image" (= εἰκών).
+- ἀνομοιότης / ἀνόμοιος / ἀνομοίως: unlikeness / unlike / **in an unlike way** (never "unlikely").
+- **Recorded exceptions vs E3** (E3's choices follow the Latin word, ours the Greek): χειραγωγία "leading by the hand" (E3 *manuductio*
+  "manuduction"); ἀνόμοιοι ὁμοιότητες "unlike likenesses" (E3 *dissimilis similitudo* "dissimilar likeness"); ἵδρυσις "establishment" (E3
+  *collocatio* "placing" at this passage; E3's "establishment" renders *substitutio*); ὁ σεραφίμ singular **"the Seraph"** (E3 "a Seraphim",
+  because the Latin keeps the plural form; English readers would take "the Seraphim was sent" for an error).
+- **Scripture numbering = Swete's LXX** (Mal 4:2, Isa 9:6, Zech 2:4, Ex 22:28 Swete); references to books not on disk are marked in the
+  run file as unverified, not guessed.

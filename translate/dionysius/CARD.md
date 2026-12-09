@@ -110,3 +110,6 @@ half of them strays from the layout; if you find far fewer, read the Greek again
 
 Chunks written; rows by kind; every `doubt` and `print` with its tag; any glossary word you could not keep, and why; any term the
 glossary lacks, with your rendering, for the coordinator to rule.
+
+- **Scripture references use Swete's LXX numbering** (`~/wpb/data/swete-corrected/`); check every «» quotation against it where the book is on disk.
+- **A sweep of a glossary ruling is done by Greek lemma over every chunk, never by English string.**
