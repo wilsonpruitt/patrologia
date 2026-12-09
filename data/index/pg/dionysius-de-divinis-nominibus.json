@@ -1,0 +1,1761 @@
+{
+  "generated": "scripts/index-work-pg.mjs",
+  "workKey": "dionysius-de-divinis-nominibus",
+  "slug": "de-divinis-nominibus",
+  "series": "pg",
+  "volume": 3,
+  "title": "De divinis nominibus",
+  "titleEn": "Divine Names",
+  "authors": [
+    "Pseudo-Dionysius the Areopagite"
+  ],
+  "citRange": "PG 3, 585–984",
+  "colFirst": 585,
+  "colLast": 984,
+  "counts": {
+    "scripture": 0,
+    "fontes": 0,
+    "unparsed": 0,
+    "bands": 267
+  },
+  "columns": [
+    {
+      "col": 585,
+      "grc": "ΤΟΥ ΕΝ ΑΓΙΟΙΣ ΔΙΟΝΥΣΙΟΥ ΑΡΕΟΠΑΓΙΤΟΥ ΠΕΡΙ ΘΕΙΩΝ ΟΝΟΜΑΤΩΝ [b: A]",
+      "en": "THE DIVINE NAMES *Of Saint Dionysius the Areopagite: On the"
+    },
+    {
+      "col": 588,
+      "grc": "[b: A] καθ᾿ ἡμᾶς λογικῆς καὶ νοερᾶς δυνάμεως καὶ ἐνεργείας",
+      "en": "ours, of rational and noetic power and activity. Universally, therefore,"
+    },
+    {
+      "col": 589,
+      "grc": "[b: A] καὶ μήτε πρὸς τὸ ὑπέρτερον τῆς ἐναρμονίως ἐνδιδομένης",
+      "en": "and neither presumptuously overreach themselves, powerlessly, toward what is higher"
+    },
+    {
+      "col": 592,
+      "grc": "[b: A] Τριάδα δὲ, διὰ τὴν τρισυπόστατον τῆς ὑπερουσίου γονιμότητος",
+      "en": "Trinity, on account of the showing-forth, of three hypostases, of"
+    },
+    {
+      "col": 593,
+      "grc": "[b: A] ἑαυτῇ προειληφυῖαν, πάντων δὲ ἀπεριλήπτῳ δυνάμει, καὶ τῶν",
+      "en": "itself having taken beforehand, but by its power incomprehensible to"
+    },
+    {
+      "col": 596,
+      "grc": "[b: A] Τοῦτο γοῦν εἰδότες οἱ θεολόγοι, καὶ ὡς ἀνώνυμον",
+      "en": "Knowing this, at any rate, the theologians hymn it both"
+    },
+    {
+      "col": 597,
+      "grc": "[b: A] δὲ ἁπλῶς καὶ ἀπεριορίστως ἐν ἑαυτῇ τὰ ὄντα",
+      "en": "it has taken beforehand in itself all beings simply and"
+    },
+    {
+      "col": 636,
+      "grc": "[b: B] ΚΕΦΑΛΑΙΟΝ Βʹ. *Περὶ ἡνωμένης καὶ διακεκριμένης θεολογίας, καὶ",
+      "en": "CHAPTER 2 *On united and distinguished theology, and what the"
+    },
+    {
+      "col": 637,
+      "grc": "[b: A] τοῦτο εἰρῆσθαι, βλασφημεῖ [n: βλασφημεῖν, P. D. non",
+      "en": "he blasphemes, and dares lawlessly to split the superunited henad."
+    },
+    {
+      "col": 640,
+      "grc": "[b: A] ἡμεῖς οὔτε αὐτὸν [n: οὐ δὲ ἑαυτόν, D.]",
+      "en": "him that it is true. For if there is at"
+    },
+    {
+      "col": 641,
+      "grc": "[b: A] καὶ τῆς εἰρημένης ἑνώσεως ἴδια· καὶ αὖθις, τῆς",
+      "en": "that there are things proper to the said union too;"
+    },
+    {
+      "col": 644,
+      "grc": "[b: A] ἑνώσεως τῆς θείας ὑπερηνωμένως ἑαυτὴν ἀγαθότητι πληθυούσης τε",
+      "en": "then united according to the divine distinction are the unrestrained"
+    },
+    {
+      "col": 645,
+      "grc": "[b: A] ταῖς θεολογικαῖς ὑποτυπώσεσιν, ἰδίᾳ περὶ ἑκάστου διαλαβόντες, ὡς",
+      "en": "the *Theological Outlines* we have set out, as far as"
+    },
+    {
+      "col": 648,
+      "grc": "[b: A] Ἀλλὰ καὶ τὸ πάσης θεολογίας ἐκφανέστατον, ἡ καθ᾿",
+      "en": "But also the most manifest of all theology, the God-moulding"
+    },
+    {
+      "col": 649,
+      "grc": "[b: A] ἡμῖν καὶ ἀσυγχύτως κεκοινώνηκε, μηδὲν πεπονθὼς εἰς τὸ",
+      "en": "and unconfusedly he had communion with us, having suffered nothing"
+    },
+    {
+      "col": 652,
+      "grc": "[b: A] εἰς αὐτόν· καὶεἶς Κύριος Ισοῦς Χριστὸς, διʹ οὗ",
+      "en": "unto him; and one Lord Jesus Christ, through whom are"
+    },
+    {
+      "col": 680,
+      "grc": "[b: A] ΚΕΦΑΛΑΙΟΝ Γ. *Τίς ἡ τῆς εὐχῆς δύναμις, καὶ",
+      "en": "CHAPTER 3 *What the power of prayer is; and on"
+    },
+    {
+      "col": 681,
+      "grc": "[b: A] Καὶ τοῦτο δὲ ἴσως ἀπολογίας ἄξιον, ὅτι τοῦ",
+      "en": "And this too is perhaps worthy of defence: that, when"
+    },
+    {
+      "col": 684,
+      "grc": "[b: A] κοινωνίαν πάσχων, καὶ πρὸς πάντων ὧν ἠκουετο καὶ",
+      "en": "suffering the communion with the things hymned; and by all"
+    },
+    {
+      "col": 693,
+      "grc": "[b: A] ΚΕΦΑΛΑΙΟΝ Δʹ. *Περὶ ἀγαθοῦ, φωτὸς, καλοῦ, ἔρωτος, ἐκστάσεως,",
+      "en": "CHAPTER 4 *On the Good, Light, the Beautiful, Eros, ecstasy,"
+    },
+    {
+      "col": 696,
+      "grc": "[b: A] οἰκεῖα διαπορθμεύουσι. Καὶ τὴν μονὴν ἐκ τῆς ἀγαθότητος",
+      "en": "their own to those akin. And they have their abiding"
+    },
+    {
+      "col": 697,
+      "grc": "[b: A] Εἰ δὲ καὶ ὑπὲρ πάντα τὰ ὄντα ἐστὶν",
+      "en": "And if the Good is above all beings (as indeed"
+    },
+    {
+      "col": 700,
+      "grc": "[b: A] μὴ ἐφικνεῖται κατὰ τὸ τῆς οἰκείας αἴγλης ὑπερβάλλον",
+      "en": "it does not reach, according to the surpassing greatness of"
+    },
+    {
+      "col": 701,
+      "grc": "[b: A] ἐκείνων ὥσπερ ἀπογευομένων [n: ἀπογευσαμένων, M.] φωτὸς, καὶ",
+      "en": "as they taste, as it were, of light, and long"
+    },
+    {
+      "col": 704,
+      "grc": "[b: A] ὥς τισι μὲν [n: ἢ τισὶ μέν, D.]",
+      "en": "as being beautiful to some and not beautiful to others;"
+    },
+    {
+      "col": 705,
+      "grc": "[b: A] ἐν ταὐτότητι περὶ τὸ τῆς ταὐτότητος αἴτιον καλὸνΑ,καὶ",
+      "en": "in sameness about the cause of sameness, the Beautiful and"
+    },
+    {
+      "col": 708,
+      "grc": "[b: A] ̔̀ τὰ ὄντα ἐκ τοῦ καλοῦ καὶ ἀγαθοῦ·",
+      "en": "beings are from the Beautiful and Good; and all non-beings"
+    },
+    {
+      "col": 709,
+      "grc": "[b: A] νοήσεις, τιμιώτεραι πάντως εἰσὶν [n: πάντως, P. Sc.]",
+      "en": "intellections, the more evident conveyances of the senses are assuredly"
+    },
+    {
+      "col": 712,
+      "grc": "[b: A] Ἔστι δὲ καὶ ἐκστατικὸς ὁ θεῖος ἔρως, οὐκ",
+      "en": "And the divine eros is also ecstatic, not letting the"
+    },
+    {
+      "col": 713,
+      "grc": "[b: A] αὐτὸ [n: quæ ab hoc loco ad duas",
+      "en": "same, and ever proceeding, and abiding, and being restored. These"
+    },
+    {
+      "col": 716,
+      "grc": "[b: A] αὐτου καὶ τὸ μὴ ὃν, ὡς εἴρηται, καὶ",
+      "en": "even non-being longs for it, as has been said, and"
+    },
+    {
+      "col": 717,
+      "grc": "[b: A] ἔσται κακόν. Καίτοι ἐναντία σωφροσύνη καὶ ἀκολασία, καὶ",
+      "en": "evil. Yet temperance and licentiousness are contrary, and justice and"
+    },
+    {
+      "col": 720,
+      "grc": "[b: A] αὐτῆς μετέχειν δύναται τῶν ὄντων. Καὶ τὰ μὲν",
+      "en": "of beings is able to partake of it. And some"
+    },
+    {
+      "col": 721,
+      "grc": "[b: A] τοῦ ἀεὶ ὄντος, οὐκ ἔστι· καθ᾿ ὅσον δὲ",
+      "en": "is not; but in so far as it has taken"
+    },
+    {
+      "col": 724,
+      "grc": "[b: A] εἰρηνόδωρος ὑμνεῖται πρὸς τῶν ἱερῶν θεολόγων. Διὸ καὶ",
+      "en": "peace-giving. Wherefore both the goods are friendly, and all harmonious,"
+    },
+    {
+      "col": 725,
+      "grc": "[b: A] καὶ ἑαυτῆς φθορά· ὥστε τὸ τοιοῦτον οὐ κακὸν,",
+      "en": "also corruption of itself; so that such is not evil,"
+    },
+    {
+      "col": 728,
+      "grc": "τοῦτο οὐ κακὸν, ἀλλ᾿ ἀγαθὸν, καὶ ἐκ τἀγαθοῦ, τοῦ καὶ",
+      "en": "preservingly, this is not evil, but good, and from the"
+    },
+    {
+      "col": 729,
+      "grc": "[b: A] Ἀλλ᾿ οὐδὲ τὸ πολυθρύλλητον· «Ἐν ὕλῃ τὸ κακὸν,",
+      "en": "But neither the much-bruited \"Evil is in matter, as they"
+    },
+    {
+      "col": 732,
+      "grc": "[b: A] ἐκ τοῦ ἀγαθοῦ; ἢ τῷ ἀγαθῷ ἐκ τοῦ",
+      "en": "from the Good? or to the Good from evil? or"
+    },
+    {
+      "col": 733,
+      "grc": "[b: A] οὔτε ἐστί τι, οὔτε δύναται. Καὶ γὰρ εἰ",
+      "en": "neither is anything, nor is able. For if the Good"
+    },
+    {
+      "col": 736,
+      "grc": "[b: A] ἐξασθενοῦντας, καὶ τοὺς εἰδότας τὸ θέλημα, καὶ μὴ",
+      "en": "grow weak, and those who know the will, and do"
+    },
+    {
+      "col": 816,
+      "grc": "[b: A] ΚΕΦΑΛΑΙΟΝ Εʹ. *Περὶ ὄντος, ἐν ᾧ καὶ περὶ",
+      "en": "CHAPTER 5 *On Being, in which also on paradigms.* We"
+    },
+    {
+      "col": 817,
+      "grc": "[b: A] ἡμῶν ἐξυμνουμένας θεωνυμίας· καὶ τὴν μὲν εἶναι τῆς",
+      "en": "by us, are of one God; and that the one"
+    },
+    {
+      "col": 820,
+      "grc": "[b: A] Ἀναλαβόντες οὖν εἴπωμεν, ὅτι πᾶσι τοῖς οὖσι καὶ",
+      "en": "Taking up again, then, let us say that to all"
+    },
+    {
+      "col": 821,
+      "grc": "[b: A] τον διακρίνεται, καὶ πληθύνεται. Καὶ ἐν κέντρῳ πᾶσαι",
+      "en": "is it distinguished and multiplied. And in the centre all"
+    },
+    {
+      "col": 824,
+      "grc": "[b: A] εἶναι, ἐκῖ τοῦ προόντος· καὶ αὐτοῦ ἐστι τὸ",
+      "en": "from him who is before; and to be is his,"
+    },
+    {
+      "col": 825,
+      "grc": "[b: A] φασκούσης, Ὅτι οὐ παρέδειξά σοι αὐτὰ τοῦ πορεύεσθαι",
+      "en": "which says: «I did not show them to thee in"
+    },
+    {
+      "col": 856,
+      "grc": "ΚΕΦΑΛΑΙΟΝ ϛʹ. *Περὶ ζωῆς.* Νῦν δὲ ὑμνητέον ἡμῖν τὴν ζωὴν",
+      "en": "CHAPTER 6 *On Life.* Now we must hymn the everlasting"
+    },
+    {
+      "col": 857,
+      "grc": "[b: A] τὴν καθ᾿ ἡμᾶς φημι τὴν ὁρωμένην, οὐ τὴν",
+      "en": "I mean ours, the visible, not the all-strong one of"
+    },
+    {
+      "col": 865,
+      "grc": "ΚΕΦΑΛΑΙΟΝ Ζʹ. *Περὶ σοφίας, νοῦ, λόγου. ἀληθείας, πίστεως.* [b: B]",
+      "en": "CHAPTER 7 *On Wisdom, Mind, Word, Truth, Faith.* Come now,"
+    },
+    {
+      "col": 868,
+      "grc": "[b: A] Αὅλους Θεοῦ γιγνομένους· κρεῖττον γὰρ εἶναι Θεοῦ, καὶ",
+      "en": "and becoming, whole, God's; for it is better to be"
+    },
+    {
+      "col": 869,
+      "grc": "[b: A] τὰ θεῖα θεοπρεπῶς νοητέον. Τὸ γὰρ ἄνουν καὶ",
+      "en": "the divine things must be thought in a manner befitting"
+    },
+    {
+      "col": 872,
+      "grc": "[b: A] ὁδῷ καὶ ταξει κατὰ δύναμιν ἄνειμεν ἐν τῇ",
+      "en": "all we ascend, by way and order, according to power,"
+    },
+    {
+      "col": 873,
+      "grc": "[b: A] ἀλλοιωτῆς περὶ τὴν παντοδαπῆ τῆς πλάνης ποικιλίαν ωορᾶς",
+      "en": "alterable transport about the all-various variety of error. Thus, at"
+    },
+    {
+      "col": 889,
+      "grc": "ΚΕΦΑΛΑΙΟΝ Ηʹ. [b: B] *Περὶ δυνάμεως, δικαιοσύνης, σωτηρίας, ἀπολυτρώσεως, ἐν",
+      "en": "CHAPTER 8 *On Power, Justice, Salvation, Redemption; in which also"
+    },
+    {
+      "col": 892,
+      "grc": "[b: A] ἄπειρον παραγομένας δυνάμεις τὴν ὑπεράπειρον αὐτοῦ τῆς δυναμοποιοῦ",
+      "en": "to infinity, could never blunt the superinfinite making of his"
+    },
+    {
+      "col": 893,
+      "grc": "[b: A] ἀδιαίρετον ἀποσώζει, καὶ τὴν ψυχῆς καὶ σώματος σύνδεσιν",
+      "en": "undivided, and holds together the binding of soul and body,"
+    },
+    {
+      "col": 896,
+      "grc": "[b: A] τάξεις ἀφορίζων ἑκάστῳ κατὰ τὸν ὄντως ὄντα δικαιότατον",
+      "en": "orders, according to the most just bound, that really is,"
+    },
+    {
+      "col": 897,
+      "grc": "[b: A] πάντως που καὶ τοῦτον ἡμεῖς τὸν ὑμνῳδὸν τῆς",
+      "en": "we too shall assuredly in some way accept this hymn-singer"
+    },
+    {
+      "col": 909,
+      "grc": "ΚΕΦΑΛΑΙΟΝ Θʹ. *Περὶ μεγάλου, μικροῦ, ταὐτοῦ, ἑτέρου, ὁμοίου, ἀνομοίου, στάσεως,",
+      "en": "CHAPTER 9 *On the Great, the Small, the Same, the"
+    },
+    {
+      "col": 912,
+      "grc": "[b: A] ἴνε,ΑΣμικρὸν δὲ ἤτοι λεπτὸν, ἐπ᾿ αὐτοῦ λέγεται, τὸ",
+      "en": "And Small, or thin, is said of him: what has"
+    },
+    {
+      "col": 913,
+      "grc": "[b: A] παρ᾿ ὃ φαίνονται, σημαίνειν οἰητέον. Ὡς γὰρ εἰ",
+      "en": "by the things that appear, certain other things beside what"
+    },
+    {
+      "col": 916,
+      "grc": "[b: A] ἴχνει τινὶ τῆς θείας ὁμοιότητος ὅμοιόν ἐστι, καὶ",
+      "en": "by some trace of the divine likeness, and completes their"
+    },
+    {
+      "col": 917,
+      "grc": "[b: A] Εἰ δέ τις τὴν τοῦ αὐτοῦ τῶν λογίων,",
+      "en": "And if anyone should take the divine naming \"the Same\""
+    },
+    {
+      "col": 936,
+      "grc": "ΚΕΦΑΛΑΙΟΝ Ιʹ. *Περὶ παντοκράτορος, παλαιοῦ ἡμερῶν· ἐν ᾧ καὶ περὶ",
+      "en": "CHAPTER 10 *On the Almighty, the Ancient of Days; in"
+    },
+    {
+      "col": 937,
+      "grc": "[b: A] πάντα, καθάπερ εἰς πυθμένα παντοκρατορικὸν, ἐπιστρέφουσαν καὶ συνέχουσαν",
+      "en": "all things back into itself, as into an almighty base,"
+    },
+    {
+      "col": 940,
+      "grc": "[b: A] Ὰαἰῶνι, καὶ τὰ ἓν γενέσει τῷ χρόνῳ καὶ",
+      "en": "aeon, and the things in generation by time. Therefore one"
+    },
+    {
+      "col": 948,
+      "grc": "ΚΕΦΑΛΑΙΟΝ ΙΑʹ. *Περὶ εἰρήνης, καὶ τί βούλεται αὐτὸ τὸ αὐτοεῖναι·",
+      "en": "CHAPTER 11 *On Peace; and what Being-itself itself means; what"
+    },
+    {
+      "col": 949,
+      "grc": "[b: A] παντὸς πόλεμον ἑνούσης εἰς ὁμοειδῆ συνοικίαν. Τῇ μετοχῇ",
+      "en": "all into a same-formed dwelling-together. By the share in the"
+    },
+    {
+      "col": 952,
+      "grc": "[b: A] ἀδιαιρέτως τε συνεχομένη [n: συγχεομένη, P. Sc.]. Διήκει",
+      "en": "unconfusedly and held together undividedly. For the wholeness of the"
+    },
+    {
+      "col": 953,
+      "grc": "[b: A] καὶ ἄπειρον, καὶ ἀνίδρυτον, καὶ ἀόριστον, οὔτε ὄν",
+      "en": "and infinite, and unestablished, and indefinite, neither is a being,"
+    },
+    {
+      "col": 956,
+      "grc": "[b: A] ̔ ἀρχικῶς μὲν οὖν [n: οὖν non est",
+      "en": "primally, then, deifically and causally, the one superprincipal and superessential"
+    },
+    {
+      "col": 969,
+      "grc": "[b: A] ΚΕΦΑΛΑΙΟΝ ΙΒʹ. *Περὶ Ἁγίου ἁγίων, Βασιλέως βασιλέων, Κυρίου",
+      "en": "CHAPTER 12 *On Holy of Holies, King of Kings, Lord"
+    },
+    {
+      "col": 972,
+      "grc": "[b: A] καὶ ὀρθότητα γαννυμένη, καὶ περιάγουσα [n: περιέχουσα, P.]",
+      "en": "and rightness, and leading round the things deemed worthy to"
+    },
+    {
+      "col": 977,
+      "grc": "ΚΕΦΑΛΑΙΟΝ ΙΓ. *Περὶ τελείου καὶ ἑνός.* [b: B] Τοσαῦτα καὶ",
+      "en": "CHAPTER 13 *On the Perfect, and the One.* So much"
+    },
+    {
+      "col": 980,
+      "grc": "[b: A] Αγάρ ἐστι πλῆθος ἀμέτοχόν πη τοῦ ἑνὸς, ἀλλὰ",
+      "en": "is there a multitude unpartaking in some way of the"
+    },
+    {
+      "col": 981,
+      "grc": "[b: A] ἀλλὰ ἵνα καὶ τὸ ὑπερηνωμένον αὐτῆς καὶ τὸ",
+      "en": "but, that we may truly hymn both its superunited and"
+    },
+    {
+      "col": 984,
+      "grc": "[b: A] φίλον ἄνδρα εὐεργετῶν· ὁρᾷς γὰρ, ὅτι καὶ ἡμεῖς",
+      "en": "of benefiting a man who is a friend; for thou"
+    }
+  ],
+  "heads": [],
+  "scripture": [],
+  "fontes": [],
+  "unparsed": [],
+  "bands": [
+    {
+      "column": "585",
+      "band": "a",
+      "chunk": 1
+    },
+    {
+      "column": "585",
+      "band": "b",
+      "chunk": 1
+    },
+    {
+      "column": "588",
+      "band": "a",
+      "chunk": 1
+    },
+    {
+      "column": "588",
+      "band": "b",
+      "chunk": 1
+    },
+    {
+      "column": "588",
+      "band": "c",
+      "chunk": 1
+    },
+    {
+      "column": "588",
+      "band": "d",
+      "chunk": 1
+    },
+    {
+      "column": "589",
+      "band": "a",
+      "chunk": 1
+    },
+    {
+      "column": "589",
+      "band": "b",
+      "chunk": 1
+    },
+    {
+      "column": "589",
+      "band": "c",
+      "chunk": 1
+    },
+    {
+      "column": "589",
+      "band": "d",
+      "chunk": 1
+    },
+    {
+      "column": "592",
+      "band": "a",
+      "chunk": 1
+    },
+    {
+      "column": "592",
+      "band": "b",
+      "chunk": 1
+    },
+    {
+      "column": "592",
+      "band": "c",
+      "chunk": 1
+    },
+    {
+      "column": "592",
+      "band": "d",
+      "chunk": 1
+    },
+    {
+      "column": "593",
+      "band": "a",
+      "chunk": 2
+    },
+    {
+      "column": "593",
+      "band": "b",
+      "chunk": 2
+    },
+    {
+      "column": "593",
+      "band": "c",
+      "chunk": 2
+    },
+    {
+      "column": "593",
+      "band": "d",
+      "chunk": 2
+    },
+    {
+      "column": "596",
+      "band": "a",
+      "chunk": 2
+    },
+    {
+      "column": "596",
+      "band": "b",
+      "chunk": 2
+    },
+    {
+      "column": "596",
+      "band": "c",
+      "chunk": 2
+    },
+    {
+      "column": "596",
+      "band": "d",
+      "chunk": 2
+    },
+    {
+      "column": "597",
+      "band": "a",
+      "chunk": 2
+    },
+    {
+      "column": "597",
+      "band": "b",
+      "chunk": 2
+    },
+    {
+      "column": "597",
+      "band": "c",
+      "chunk": 2
+    },
+    {
+      "column": "636",
+      "band": "b",
+      "chunk": 3
+    },
+    {
+      "column": "636",
+      "band": "c",
+      "chunk": 3
+    },
+    {
+      "column": "637",
+      "band": "a",
+      "chunk": 3
+    },
+    {
+      "column": "637",
+      "band": "b",
+      "chunk": 3
+    },
+    {
+      "column": "637",
+      "band": "c",
+      "chunk": 3
+    },
+    {
+      "column": "637",
+      "band": "d",
+      "chunk": 3
+    },
+    {
+      "column": "640",
+      "band": "a",
+      "chunk": 3
+    },
+    {
+      "column": "640",
+      "band": "b",
+      "chunk": 3
+    },
+    {
+      "column": "640",
+      "band": "c",
+      "chunk": 3
+    },
+    {
+      "column": "640",
+      "band": "d",
+      "chunk": 3
+    },
+    {
+      "column": "641",
+      "band": "a",
+      "chunk": 3
+    },
+    {
+      "column": "641",
+      "band": "b",
+      "chunk": 3
+    },
+    {
+      "column": "641",
+      "band": "c",
+      "chunk": 3
+    },
+    {
+      "column": "641",
+      "band": "d",
+      "chunk": 3
+    },
+    {
+      "column": "644",
+      "band": "a",
+      "chunk": 3
+    },
+    {
+      "column": "644",
+      "band": "b",
+      "chunk": 3
+    },
+    {
+      "column": "644",
+      "band": "c",
+      "chunk": 3
+    },
+    {
+      "column": "644",
+      "band": "d",
+      "chunk": 3
+    },
+    {
+      "column": "645",
+      "band": "a",
+      "chunk": 4
+    },
+    {
+      "column": "645",
+      "band": "b",
+      "chunk": 4
+    },
+    {
+      "column": "645",
+      "band": "c",
+      "chunk": 4
+    },
+    {
+      "column": "645",
+      "band": "d",
+      "chunk": 4
+    },
+    {
+      "column": "648",
+      "band": "a",
+      "chunk": 4
+    },
+    {
+      "column": "648",
+      "band": "b",
+      "chunk": 4
+    },
+    {
+      "column": "648",
+      "band": "c",
+      "chunk": 4
+    },
+    {
+      "column": "648",
+      "band": "d",
+      "chunk": 4
+    },
+    {
+      "column": "649",
+      "band": "a",
+      "chunk": 4
+    },
+    {
+      "column": "649",
+      "band": "b",
+      "chunk": 4
+    },
+    {
+      "column": "649",
+      "band": "c",
+      "chunk": 4
+    },
+    {
+      "column": "649",
+      "band": "d",
+      "chunk": 4
+    },
+    {
+      "column": "652",
+      "band": "a",
+      "chunk": 4
+    },
+    {
+      "column": "680",
+      "band": "a",
+      "chunk": 5
+    },
+    {
+      "column": "680",
+      "band": "b",
+      "chunk": 5
+    },
+    {
+      "column": "680",
+      "band": "c",
+      "chunk": 5
+    },
+    {
+      "column": "680",
+      "band": "d",
+      "chunk": 5
+    },
+    {
+      "column": "681",
+      "band": "a",
+      "chunk": 5
+    },
+    {
+      "column": "681",
+      "band": "b",
+      "chunk": 5
+    },
+    {
+      "column": "681",
+      "band": "c",
+      "chunk": 5
+    },
+    {
+      "column": "681",
+      "band": "d",
+      "chunk": 5
+    },
+    {
+      "column": "684",
+      "band": "a",
+      "chunk": 5
+    },
+    {
+      "column": "684",
+      "band": "b",
+      "chunk": 5
+    },
+    {
+      "column": "684",
+      "band": "c",
+      "chunk": 5
+    },
+    {
+      "column": "684",
+      "band": "d",
+      "chunk": 5
+    },
+    {
+      "column": "693",
+      "band": "a",
+      "chunk": 6
+    },
+    {
+      "column": "693",
+      "band": "b",
+      "chunk": 6
+    },
+    {
+      "column": "693",
+      "band": "c",
+      "chunk": 6
+    },
+    {
+      "column": "696",
+      "band": "a",
+      "chunk": 6
+    },
+    {
+      "column": "696",
+      "band": "b",
+      "chunk": 6
+    },
+    {
+      "column": "696",
+      "band": "c",
+      "chunk": 6
+    },
+    {
+      "column": "696",
+      "band": "d",
+      "chunk": 6
+    },
+    {
+      "column": "697",
+      "band": "a",
+      "chunk": 6
+    },
+    {
+      "column": "697",
+      "band": "b",
+      "chunk": 6
+    },
+    {
+      "column": "697",
+      "band": "c",
+      "chunk": 6
+    },
+    {
+      "column": "697",
+      "band": "d",
+      "chunk": 6
+    },
+    {
+      "column": "700",
+      "band": "a",
+      "chunk": 6
+    },
+    {
+      "column": "700",
+      "band": "b",
+      "chunk": 6
+    },
+    {
+      "column": "700",
+      "band": "c",
+      "chunk": 6
+    },
+    {
+      "column": "700",
+      "band": "d",
+      "chunk": 6
+    },
+    {
+      "column": "701",
+      "band": "a",
+      "chunk": 7
+    },
+    {
+      "column": "701",
+      "band": "b",
+      "chunk": 7
+    },
+    {
+      "column": "701",
+      "band": "c",
+      "chunk": 7
+    },
+    {
+      "column": "701",
+      "band": "d",
+      "chunk": 7
+    },
+    {
+      "column": "704",
+      "band": "a",
+      "chunk": 7
+    },
+    {
+      "column": "704",
+      "band": "b",
+      "chunk": 7
+    },
+    {
+      "column": "704",
+      "band": "c",
+      "chunk": 7
+    },
+    {
+      "column": "704",
+      "band": "d",
+      "chunk": 7
+    },
+    {
+      "column": "705",
+      "band": "a",
+      "chunk": 7
+    },
+    {
+      "column": "705",
+      "band": "b",
+      "chunk": 7
+    },
+    {
+      "column": "705",
+      "band": "c",
+      "chunk": 7
+    },
+    {
+      "column": "705",
+      "band": "d",
+      "chunk": 7
+    },
+    {
+      "column": "708",
+      "band": "a",
+      "chunk": 8
+    },
+    {
+      "column": "708",
+      "band": "b",
+      "chunk": 8
+    },
+    {
+      "column": "708",
+      "band": "c",
+      "chunk": 8
+    },
+    {
+      "column": "708",
+      "band": "d",
+      "chunk": 8
+    },
+    {
+      "column": "709",
+      "band": "a",
+      "chunk": 8
+    },
+    {
+      "column": "709",
+      "band": "b",
+      "chunk": 8
+    },
+    {
+      "column": "709",
+      "band": "c",
+      "chunk": 8
+    },
+    {
+      "column": "709",
+      "band": "d",
+      "chunk": 8
+    },
+    {
+      "column": "712",
+      "band": "a",
+      "chunk": 8
+    },
+    {
+      "column": "712",
+      "band": "b",
+      "chunk": 8
+    },
+    {
+      "column": "712",
+      "band": "c",
+      "chunk": 8
+    },
+    {
+      "column": "712",
+      "band": "d",
+      "chunk": 8
+    },
+    {
+      "column": "713",
+      "band": "a",
+      "chunk": 9
+    },
+    {
+      "column": "713",
+      "band": "b",
+      "chunk": 9
+    },
+    {
+      "column": "713",
+      "band": "c",
+      "chunk": 9
+    },
+    {
+      "column": "713",
+      "band": "d",
+      "chunk": 9
+    },
+    {
+      "column": "716",
+      "band": "a",
+      "chunk": 9
+    },
+    {
+      "column": "716",
+      "band": "b",
+      "chunk": 9
+    },
+    {
+      "column": "716",
+      "band": "c",
+      "chunk": 9
+    },
+    {
+      "column": "716",
+      "band": "d",
+      "chunk": 9
+    },
+    {
+      "column": "717",
+      "band": "a",
+      "chunk": 9
+    },
+    {
+      "column": "717",
+      "band": "b",
+      "chunk": 9
+    },
+    {
+      "column": "717",
+      "band": "c",
+      "chunk": 9
+    },
+    {
+      "column": "717",
+      "band": "d",
+      "chunk": 9
+    },
+    {
+      "column": "720",
+      "band": "a",
+      "chunk": 10
+    },
+    {
+      "column": "720",
+      "band": "b",
+      "chunk": 10
+    },
+    {
+      "column": "720",
+      "band": "c",
+      "chunk": 10
+    },
+    {
+      "column": "720",
+      "band": "d",
+      "chunk": 10
+    },
+    {
+      "column": "721",
+      "band": "a",
+      "chunk": 10
+    },
+    {
+      "column": "721",
+      "band": "b",
+      "chunk": 10
+    },
+    {
+      "column": "721",
+      "band": "c",
+      "chunk": 10
+    },
+    {
+      "column": "721",
+      "band": "d",
+      "chunk": 10
+    },
+    {
+      "column": "724",
+      "band": "a",
+      "chunk": 10
+    },
+    {
+      "column": "724",
+      "band": "b",
+      "chunk": 10
+    },
+    {
+      "column": "724",
+      "band": "c",
+      "chunk": 10
+    },
+    {
+      "column": "724",
+      "band": "d",
+      "chunk": 10
+    },
+    {
+      "column": "725",
+      "band": "a",
+      "chunk": 11
+    },
+    {
+      "column": "725",
+      "band": "b",
+      "chunk": 11
+    },
+    {
+      "column": "725",
+      "band": "c",
+      "chunk": 11
+    },
+    {
+      "column": "725",
+      "band": "d",
+      "chunk": 11
+    },
+    {
+      "column": "728",
+      "band": "b",
+      "chunk": 11
+    },
+    {
+      "column": "728",
+      "band": "c",
+      "chunk": 11
+    },
+    {
+      "column": "728",
+      "band": "d",
+      "chunk": 11
+    },
+    {
+      "column": "729",
+      "band": "a",
+      "chunk": 11
+    },
+    {
+      "column": "729",
+      "band": "b",
+      "chunk": 11
+    },
+    {
+      "column": "729",
+      "band": "c",
+      "chunk": 11
+    },
+    {
+      "column": "732",
+      "band": "a",
+      "chunk": 12
+    },
+    {
+      "column": "732",
+      "band": "b",
+      "chunk": 12
+    },
+    {
+      "column": "732",
+      "band": "c",
+      "chunk": 12
+    },
+    {
+      "column": "732",
+      "band": "d",
+      "chunk": 12
+    },
+    {
+      "column": "733",
+      "band": "a",
+      "chunk": 12
+    },
+    {
+      "column": "733",
+      "band": "b",
+      "chunk": 12
+    },
+    {
+      "column": "733",
+      "band": "c",
+      "chunk": 12
+    },
+    {
+      "column": "733",
+      "band": "d",
+      "chunk": 12
+    },
+    {
+      "column": "736",
+      "band": "a",
+      "chunk": 12
+    },
+    {
+      "column": "736",
+      "band": "b",
+      "chunk": 12
+    },
+    {
+      "column": "816",
+      "band": "a",
+      "chunk": 13
+    },
+    {
+      "column": "816",
+      "band": "b",
+      "chunk": 13
+    },
+    {
+      "column": "816",
+      "band": "c",
+      "chunk": 13
+    },
+    {
+      "column": "816",
+      "band": "d",
+      "chunk": 13
+    },
+    {
+      "column": "817",
+      "band": "a",
+      "chunk": 13
+    },
+    {
+      "column": "817",
+      "band": "b",
+      "chunk": 13
+    },
+    {
+      "column": "817",
+      "band": "c",
+      "chunk": 13
+    },
+    {
+      "column": "817",
+      "band": "d",
+      "chunk": 13
+    },
+    {
+      "column": "820",
+      "band": "a",
+      "chunk": 13
+    },
+    {
+      "column": "820",
+      "band": "b",
+      "chunk": 13
+    },
+    {
+      "column": "820",
+      "band": "c",
+      "chunk": 13
+    },
+    {
+      "column": "820",
+      "band": "d",
+      "chunk": 13
+    },
+    {
+      "column": "821",
+      "band": "a",
+      "chunk": 14
+    },
+    {
+      "column": "821",
+      "band": "b",
+      "chunk": 14
+    },
+    {
+      "column": "821",
+      "band": "c",
+      "chunk": 14
+    },
+    {
+      "column": "821",
+      "band": "d",
+      "chunk": 14
+    },
+    {
+      "column": "824",
+      "band": "a",
+      "chunk": 14
+    },
+    {
+      "column": "824",
+      "band": "b",
+      "chunk": 14
+    },
+    {
+      "column": "824",
+      "band": "c",
+      "chunk": 14
+    },
+    {
+      "column": "824",
+      "band": "d",
+      "chunk": 14
+    },
+    {
+      "column": "825",
+      "band": "a",
+      "chunk": 14
+    },
+    {
+      "column": "825",
+      "band": "b",
+      "chunk": 14
+    },
+    {
+      "column": "825",
+      "band": "c",
+      "chunk": 14
+    },
+    {
+      "column": "856",
+      "band": "b",
+      "chunk": 15
+    },
+    {
+      "column": "856",
+      "band": "d",
+      "chunk": 15
+    },
+    {
+      "column": "857",
+      "band": "a",
+      "chunk": 15
+    },
+    {
+      "column": "857",
+      "band": "b",
+      "chunk": 15
+    },
+    {
+      "column": "857",
+      "band": "c",
+      "chunk": 15
+    },
+    {
+      "column": "865",
+      "band": "b",
+      "chunk": 16
+    },
+    {
+      "column": "865",
+      "band": "c",
+      "chunk": 16
+    },
+    {
+      "column": "865",
+      "band": "d",
+      "chunk": 16
+    },
+    {
+      "column": "868",
+      "band": "a",
+      "chunk": 16
+    },
+    {
+      "column": "868",
+      "band": "b",
+      "chunk": 16
+    },
+    {
+      "column": "868",
+      "band": "c",
+      "chunk": 16
+    },
+    {
+      "column": "868",
+      "band": "d",
+      "chunk": 16
+    },
+    {
+      "column": "869",
+      "band": "a",
+      "chunk": 16
+    },
+    {
+      "column": "869",
+      "band": "b",
+      "chunk": 16
+    },
+    {
+      "column": "869",
+      "band": "c",
+      "chunk": 16
+    },
+    {
+      "column": "869",
+      "band": "d",
+      "chunk": 16
+    },
+    {
+      "column": "872",
+      "band": "a",
+      "chunk": 16
+    },
+    {
+      "column": "872",
+      "band": "b",
+      "chunk": 16
+    },
+    {
+      "column": "872",
+      "band": "c",
+      "chunk": 16
+    },
+    {
+      "column": "872",
+      "band": "d",
+      "chunk": 16
+    },
+    {
+      "column": "873",
+      "band": "a",
+      "chunk": 16
+    },
+    {
+      "column": "889",
+      "band": "b",
+      "chunk": 17
+    },
+    {
+      "column": "889",
+      "band": "c",
+      "chunk": 17
+    },
+    {
+      "column": "889",
+      "band": "d",
+      "chunk": 17
+    },
+    {
+      "column": "892",
+      "band": "a",
+      "chunk": 17
+    },
+    {
+      "column": "892",
+      "band": "b",
+      "chunk": 17
+    },
+    {
+      "column": "892",
+      "band": "c",
+      "chunk": 17
+    },
+    {
+      "column": "892",
+      "band": "d",
+      "chunk": 17
+    },
+    {
+      "column": "893",
+      "band": "a",
+      "chunk": 17
+    },
+    {
+      "column": "893",
+      "band": "b",
+      "chunk": 17
+    },
+    {
+      "column": "893",
+      "band": "c",
+      "chunk": 17
+    },
+    {
+      "column": "893",
+      "band": "d",
+      "chunk": 17
+    },
+    {
+      "column": "896",
+      "band": "a",
+      "chunk": 17
+    },
+    {
+      "column": "896",
+      "band": "b",
+      "chunk": 17
+    },
+    {
+      "column": "896",
+      "band": "c",
+      "chunk": 17
+    },
+    {
+      "column": "896",
+      "band": "d",
+      "chunk": 17
+    },
+    {
+      "column": "897",
+      "band": "a",
+      "chunk": 17
+    },
+    {
+      "column": "897",
+      "band": "b",
+      "chunk": 17
+    },
+    {
+      "column": "897",
+      "band": "c",
+      "chunk": 17
+    },
+    {
+      "column": "909",
+      "band": "b",
+      "chunk": 18
+    },
+    {
+      "column": "909",
+      "band": "c",
+      "chunk": 18
+    },
+    {
+      "column": "909",
+      "band": "d",
+      "chunk": 18
+    },
+    {
+      "column": "912",
+      "band": "a",
+      "chunk": 18
+    },
+    {
+      "column": "912",
+      "band": "b",
+      "chunk": 18
+    },
+    {
+      "column": "912",
+      "band": "c",
+      "chunk": 18
+    },
+    {
+      "column": "912",
+      "band": "d",
+      "chunk": 18
+    },
+    {
+      "column": "913",
+      "band": "a",
+      "chunk": 18
+    },
+    {
+      "column": "913",
+      "band": "b",
+      "chunk": 18
+    },
+    {
+      "column": "913",
+      "band": "c",
+      "chunk": 18
+    },
+    {
+      "column": "913",
+      "band": "d",
+      "chunk": 18
+    },
+    {
+      "column": "916",
+      "band": "a",
+      "chunk": 18
+    },
+    {
+      "column": "916",
+      "band": "b",
+      "chunk": 18
+    },
+    {
+      "column": "916",
+      "band": "c",
+      "chunk": 18
+    },
+    {
+      "column": "916",
+      "band": "d",
+      "chunk": 18
+    },
+    {
+      "column": "917",
+      "band": "a",
+      "chunk": 18
+    },
+    {
+      "column": "936",
+      "band": "d",
+      "chunk": 19
+    },
+    {
+      "column": "937",
+      "band": "a",
+      "chunk": 19
+    },
+    {
+      "column": "937",
+      "band": "b",
+      "chunk": 19
+    },
+    {
+      "column": "937",
+      "band": "c",
+      "chunk": 19
+    },
+    {
+      "column": "937",
+      "band": "d",
+      "chunk": 19
+    },
+    {
+      "column": "940",
+      "band": "a",
+      "chunk": 19
+    },
+    {
+      "column": "948",
+      "band": "d",
+      "chunk": 20
+    },
+    {
+      "column": "949",
+      "band": "a",
+      "chunk": 20
+    },
+    {
+      "column": "949",
+      "band": "b",
+      "chunk": 20
+    },
+    {
+      "column": "949",
+      "band": "c",
+      "chunk": 20
+    },
+    {
+      "column": "949",
+      "band": "d",
+      "chunk": 20
+    },
+    {
+      "column": "952",
+      "band": "a",
+      "chunk": 20
+    },
+    {
+      "column": "952",
+      "band": "b",
+      "chunk": 20
+    },
+    {
+      "column": "952",
+      "band": "c",
+      "chunk": 20
+    },
+    {
+      "column": "952",
+      "band": "d",
+      "chunk": 20
+    },
+    {
+      "column": "953",
+      "band": "a",
+      "chunk": 20
+    },
+    {
+      "column": "953",
+      "band": "b",
+      "chunk": 20
+    },
+    {
+      "column": "953",
+      "band": "c",
+      "chunk": 20
+    },
+    {
+      "column": "953",
+      "band": "d",
+      "chunk": 20
+    },
+    {
+      "column": "956",
+      "band": "a",
+      "chunk": 20
+    },
+    {
+      "column": "969",
+      "band": "a",
+      "chunk": 21
+    },
+    {
+      "column": "969",
+      "band": "b",
+      "chunk": 21
+    },
+    {
+      "column": "969",
+      "band": "c",
+      "chunk": 21
+    },
+    {
+      "column": "969",
+      "band": "d",
+      "chunk": 21
+    },
+    {
+      "column": "972",
+      "band": "a",
+      "chunk": 21
+    },
+    {
+      "column": "972",
+      "band": "b",
+      "chunk": 21
+    },
+    {
+      "column": "977",
+      "band": "b",
+      "chunk": 22
+    },
+    {
+      "column": "977",
+      "band": "c",
+      "chunk": 22
+    },
+    {
+      "column": "977",
+      "band": "d",
+      "chunk": 22
+    },
+    {
+      "column": "980",
+      "band": "a",
+      "chunk": 22
+    },
+    {
+      "column": "980",
+      "band": "b",
+      "chunk": 22
+    },
+    {
+      "column": "980",
+      "band": "c",
+      "chunk": 22
+    },
+    {
+      "column": "980",
+      "band": "d",
+      "chunk": 22
+    },
+    {
+      "column": "981",
+      "band": "a",
+      "chunk": 22
+    },
+    {
+      "column": "981",
+      "band": "b",
+      "chunk": 22
+    },
+    {
+      "column": "981",
+      "band": "c",
+      "chunk": 22
+    },
+    {
+      "column": "981",
+      "band": "d",
+      "chunk": 22
+    },
+    {
+      "column": "984",
+      "band": "a",
+      "chunk": 22
+    }
+  ],
+  "proseNotes": [],
+  "cruces": {
+    "count": 367,
+    "file": "src/english/dionysius-de-divinis-nominibus/cruces.md"
+  },
+  "note": "Citations harvested from the ENGLISH chunks — a PG work's Greek source (Calfa, or our own plate OCR of the Greek column) carries no note layer, so Migne's footnotes reach the corpus only through the translator's [n: …] markers. Columns indexed with Greek+English incipits. Pattern-4 [f: …] locators are not harvested for PG (no validating Latin twin).",
+  "indexed": null
+}

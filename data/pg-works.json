@@ -942,6 +942,23 @@
    "translationStatusNote": "English translations exist: John Parker (1894, 1899) and Colm Luibheid and Paul Rorem, Pseudo-Dionysius: The Complete Works (Paulist Press, 1987). Ships the WEAK claim 'New English translation' (never 'First'). Do NOT set 'none'.",
    "ktRecord": "translate/dionysius-eh/ (RUN.md, BUILD.md, verify/, notes/)",
    "translated": "2026-12-09"
+  },
+  {
+   "key": "dionysius-de-divinis-nominibus",
+   "series": "pg",
+   "volume": 3,
+   "author": "Pseudo-Dionysius the Areopagite",
+   "authorNote": "The corpus of writings composed about 500 under the name of Dionysius the Areopagite, Paul's Athenian convert (Acts 17:34); Migne prints Balthasar Cordier's edition (Antwerp, 1634) of the Divine Names, in Greek with Cordier's Latin facing.",
+   "title": "De divinis nominibus",
+   "titleEn": "Divine Names",
+   "citRange": "PG 3, 585–984",
+   "status": "TRANSLATED 2026-12-09 (kt method, Opus; image-checked; apparatus; blind read A/B); BUILT 2026-12-09 (local, not shipped)",
+   "greekSource": "ours-kraken",
+   "slug": "de-divinis-nominibus",
+   "translationStatus": "exists",
+   "translationStatusNote": "English translations exist: John Parker (1897), C. E. Rolt (1920), and Colm Luibheid and Paul Rorem, Pseudo-Dionysius: The Complete Works (Paulist Press, 1987). Ships the WEAK claim 'New English translation' (never 'First'). Do NOT set 'none'.",
+   "ktRecord": "translate/dionysius-dn/ (RUN.md, BUILD.md, verify/, notes/)",
+   "translated": "2026-12-09"
   }
  ]
 }

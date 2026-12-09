@@ -132,6 +132,12 @@ CONF = {
     # tables by scripts/eh-tables.py (NOT kt-apply: checked/ is final, hand-repaired). `nth`: c3.80 stands on the SECOND, line-final καί of p0237 l.36; `multinote`: two variants may share one word of one page (p0199 οὖν, p0222 αὐτήν, p0268 ἀναγωγήν, p0278 μέν). `xml` None as MT/CH. editor = Cordier.
     'dionysius-eh': dict(editor='Cordier', key='dionysius-de-ecclesiastica-hierarchia', vol=3, cmap='data/pg-column-maps/pg003.json',
                          xml=None, prefix='eh', before_noital=True, lineinitial=True, stripcalls=True, wrapnotes=True, showen=True, anglenotes=True, nth={(237, 'καὶ'): 2}, multinote=True),
+    # Pseudo-Dionysius, De divinis nominibus (2026-12-09): the EH's pattern, same tome (PG 3 pdf pp. 293-492; Greek side per the map), 22 chunks dn-001..022 (ch. 1-13), Dionysius's spans only; tables by scripts/dn-tables.py
+    # (NOT kt-apply: checked/ is final, hand-repaired). `read_order`: DN 2 has two pairs of swapped leaves in the scan (pdf 321/322 and 323/324): chunk ranges (dn-003, dn-004) are READING-ORDER keys (the map's `readKey`), the pages are
+    # sorted by key and the columns come from the map (never 2p-1/2p). `nth`/`multinote` as EH (placements from APPARATUS.json by page/word); `nth`: c3.83 stands on the SECOND ὑπερέχουσα of p0349 l.4; `twins`: two numbered variants with the SAME text on the same word (p0447 nos. 47 and 48, one joint call after ἀπόν-|τας) are both placed (the dedupe would drop the second). editor = Cordier.
+    'dionysius-dn': dict(editor='Cordier', key='dionysius-de-divinis-nominibus', vol=3, cmap='data/pg-column-maps/pg003.json',
+                         xml=None, prefix='dn', before_noital=True, lineinitial=True, stripcalls=True, wrapnotes=True, showen=True, anglenotes=True, multinote=True, read_order=True,
+                         nth={(349, 'ὑπερέχουσα'): 2}, twins={(447, 'τας', 'ἅπαντας.')}),
 }
 CALLRE = re.compile(r'\s*\([^()\s]{1,3}\)|\s*[⁰¹²³⁴⁵⁶⁷⁸⁹]+')
 work = sys.argv[1]; DRY = '--dry' in sys.argv
@@ -166,6 +172,11 @@ W = next(w for w in reg['works'] if w['key'] == KEY)
 _m = json.load(open(os.path.join(ROOT, C['cmap'])))
 cmap = {p['pdfPage']: p for p in _m['pages']}
 SKIP = {l + 1 for l in _m.get('duplicateLeaves', [])}
+def pages_of(fp, lp):
+    """pdf pages of a chunk range, in order. Opt-in `read_order` (Dionysius DN 2, a scan with swapped leaves): the endpoints are READING-ORDER keys (the map's `readKey` if present, else the pdf page) and the pages come back sorted by key; every other work: range(fp, lp+1)."""
+    if not C.get('read_order'): return list(range(fp, lp + 1))
+    k = lambda p: cmap[p].get('readKey', p)
+    return sorted((p for p in cmap if k(fp) <= k(p) <= k(lp)), key=k)
 def gcol(pdf): m = cmap[pdf]; return '%04d' % (m['colRight'] if m['greekSide'] == 'right' else m['colLeft'])   # zero-padded to 4 digits: every builder's anchor is \[\d{4}\] (PG 91 has 3-digit columns)
 def lcol(pdf): m = cmap[pdf]; return '%04d' % (m['colLeft'] if m['greekSide'] == 'right' else m['colRight'])
 nfc = lambda s: ud.normalize('NFC', s)
@@ -256,7 +267,7 @@ def greek(ci):
     cid, (fp, fl, lp, ll) = chunks[ci]
     items = []   # (kind, text): 'anchor' | 'line' | 'para'
     prev = None
-    for pdf in range(fp, lp + 1):
+    for pdf in pages_of(fp, lp):
         if pdf in SKIP: continue
         lines = open(f'{K}/checked/p-{pdf:04d}.txt').read().split('\n')
         a = fl if pdf == fp else 1; b = ll if pdf == lp else len(lines)
@@ -454,7 +465,7 @@ if __name__ == '__main__':
             if cid not in ckey.split('|'): continue
             for page, word, txt in items:
                 if not txt.strip(): continue                           # an unprinted variant line: listed, never placed
-                if ((cid, page, word) in placed_g and not C.get('multinote')) or (page, word, txt.strip()) in placed_all: continue   # multinote (EH): two different variants may stand on the same word of one page
+                if ((cid, page, word) in placed_g and not C.get('multinote')) or ((page, word, txt.strip()) in placed_all and (page, word, txt.strip()) not in C.get('twins', ())): continue   # multinote (EH): two different variants may stand on the same word of one page
                 if page not in cmap: continue
                 gm = re.sub(r'\[n: [^\]]*\]', lambda m_: '\0' * len(m_.group()), g)   # search with earlier notes masked: a note's own words are not anchors
                 anc = f'[{gcol(page)}]'; start = gm.find(anc)
@@ -488,7 +499,7 @@ if __name__ == '__main__':
         fm, cols, words = frontmatter(ci, g, ctx)
         prev_g = g
         allcrux += [(ci + 1, cid) + c for c in crux]
-        pages = [p for p in range(fp, lp + 1) if p not in SKIP]
+        pages = [p for p in pages_of(fp, lp) if p not in SKIP]
         lat = '\n\n'.join(f'[{lcol(p)}] ' + latin(p) for p in pages)
         n4 = f'{ci + 1:04d}.md'
         man['chunks'].append({'chunk': ci + 1, 'file': n4, 'source': cid, 'colFirst': cols[0], 'colLast': cols[-1],
