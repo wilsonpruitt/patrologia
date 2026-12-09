@@ -1,0 +1,571 @@
+{
+  "generated": "scripts/index-work-pg.mjs",
+  "workKey": "dionysius-epistulae",
+  "slug": "epistulae",
+  "series": "pg",
+  "volume": 3,
+  "title": "Epistulae",
+  "titleEn": "Letters",
+  "authors": [
+    "Pseudo-Dionysius the Areopagite"
+  ],
+  "citRange": "PG 3, 1065–1120",
+  "colFirst": 1065,
+  "colLast": 1120,
+  "counts": {
+    "scripture": 0,
+    "fontes": 0,
+    "unparsed": 0,
+    "bands": 81
+  },
+  "columns": [
+    {
+      "col": 1065,
+      "grc": "ΤΟΥ ΕΝ ΑΓΙΟΙΣ ΔΙΟΝΥΣΙΟΥ ΑΡΕΟΠΑΓΙΤΟΥ ΕΠΙΣΤΟΛΑΙ. ΕΠΙΣΤΟΛΗ Αʹ. *ΓΑΙῼ ΘΕΡΑΠΕΥΤῌ.*",
+      "en": "THE LETTERS *Of Saint Dionysius the Areopagite: Letters.* LETTER 1"
+    },
+    {
+      "col": 1068,
+      "grc": "ΕΠΙΣΤΟΛΗ Βʹ. *Τῼ ΑΥΤῼ ΓΑΙῼ ΘΕΡΑΠΕΥΤῌ.* [b: A] Πῶς ὁ",
+      "en": "LETTER 2 *To the same Gaius, a Therapeut.* How is"
+    },
+    {
+      "col": 1069,
+      "grc": "[b: A] ὑπεραγάθου, καθ᾿ ὃ θεούμεθα καὶ ἀγαθυνόμεθα. Καὶ γὰρ",
+      "en": "supergood, according to which we are deified and made good."
+    },
+    {
+      "col": 1072,
+      "grc": "Α ΕΡΙΣΤΟLΑ Ιv. [b: A] ΕΠΙΣΤΟΛΗ Δʹ. *Τῼ ΑΥΤῼ ΓΑΙῼ",
+      "en": "LETTER 4 *To the same Gaius, a Therapeut.* How, thou"
+    },
+    {
+      "col": 1073,
+      "grc": "ΕΡΙΣΤΟΛ Ν. Α [b: A] ΕΠΙΣΤΟΛΗ Εʹ. *ΔΩΡΟΘΕῼ ΛΕΙΤΟΥΡΓῼ.* Ὁ",
+      "en": "LETTER 5 *To Dorotheus, minister.* The divine gloom is the"
+    },
+    {
+      "col": 1076,
+      "grc": "[b: A] εἶναι τὰς ὁδοὺς αὐτοῦ φησι, καὶ ἀνεξερεύνητα τὰ",
+      "en": "all, being cause of all."
+    },
+    {
+      "col": 1077,
+      "grc": "ΕΡΙΣΤΟΣΑ ΝΙ. [b: A] ΕΠΙΣΤΟΛΗ ϛʹ. *ΣΩΣΙΠΑΤΡῼ ἹΕΡΕΙ.* Μὴ τοῦτο",
+      "en": "LETTER 6 *To Sosipater, priest.* Do not suppose this a"
+    },
+    {
+      "col": 1080,
+      "grc": "[b: A] δ᾿ ἀληθοῦς αὐτοῦ τεθέντος [n: καὶ τοῦ ἀληθοῦς",
+      "en": "the true account itself has been rightly posited, and has"
+    },
+    {
+      "col": 1081,
+      "grc": "[b: A] Ἐζεκίᾳ καθυποτάξαν, ὡς ἂν ἰσοθέῳ τινὶ καὶ ὑπερέχοντι",
+      "en": "Hezekiah, as to one equal to God and surpassing men."
+    },
+    {
+      "col": 1084,
+      "grc": "[b: A] ΕΠΙΣΤΟΛΗ Ηʹ. *ΔΗΜΟΦΙΛῼ ΘΕΡΑΠΕΥΤῌ.* *Περὶ [n: ὑπέρ, C.",
+      "en": "LETTER 8 *To Demophilus, a Therapeut.* *On the doing of"
+    },
+    {
+      "col": 1085,
+      "grc": "[b: A] δὲ, ὅτι λίαν ἀπαυθαδιαζομένῳ καὶ ἀντιτείνοντι ταῖς θείαις",
+      "en": "that the Lord was wroth with anger at him when"
+    },
+    {
+      "col": 1088,
+      "grc": "[b: A] εἰκῆ κατεγκαλούντων ἀνέχεται, καὶ αὖτος ἀπολογεῖται; καὶ μᾶλλον",
+      "en": "bears with those who accuse him idly, and himself defends"
+    },
+    {
+      "col": 1089,
+      "grc": "[b: A] μᾶλλον τῷ λαῷ παρὰ τοὺς ἱερατικοὺς [n: τοῖς",
+      "en": "the people rather than the priestly ones. Whence the holy"
+    },
+    {
+      "col": 1092,
+      "grc": "[b: A] Προσέχειν δὲ ἕκαστον ἑαυτῷ χρὴ, καὶ μὴ τὰ",
+      "en": "But each must attend to himself, and not conceive the"
+    },
+    {
+      "col": 1093,
+      "grc": "[b: A] οὖσι διὰ τῶν πρώτων τοῖς δευτέροις ἀπονέμεται [n:",
+      "en": "beings, through the first, to the second is dispensed what"
+    },
+    {
+      "col": 1096,
+      "grc": "[b: A] ἐμαυτῷ. Καὶ εἰ μὴ τοῖς σοῖς ἐνέτυχον, ὡς",
+      "en": "myself. And if I had not met with thy letter"
+    },
+    {
+      "col": 1097,
+      "grc": "[b: A] μηδὲ εἰς ἑαυτοὺς ὠθῶμεν τὸ ξίφος· οἱ μὲν",
+      "en": "nor thrust the sword into ourselves; for those who attempt"
+    },
+    {
+      "col": 1100,
+      "grc": "[b: A] λέγων ἐδεῖτο τοῦ Θεοῦ πρηστῆρι τινι τὰς ἀμφοτέρων",
+      "en": "saying these things he begged God with a fiery bolt"
+    },
+    {
+      "col": 1104,
+      "grc": "[b: A] ΕΠΙΣΤΟΛΗ Θʹ. *ΤΙΤῼ ἹΕΡΑΡΧῌ.* *Ἐρωτήσαντι δι᾿ ἐπιστολῆς, τίς",
+      "en": "LETTER 9 *To Titus, hierarch.* *Who asked by letter what"
+    },
+    {
+      "col": 1105,
+      "grc": "[b: A] καὶ κόλπους θεογονικοὺς ἐναγκαλιζομένους Θεοῦ Υἱὸν, σωματοπρεπῶς ἡμῖν",
+      "en": "when it hymns forth to us, in a manner befitting"
+    },
+    {
+      "col": 1108,
+      "grc": "[b: A] μυστηρίων τελετὰς, οἱ τῆς καθ᾿ ἡμᾶς, ἢ τῆς",
+      "en": "mysteries did the sacred initiators of our or of the"
+    },
+    {
+      "col": 1109,
+      "grc": "[b: A] ρειν, ἀλλὰ προσηκόντως αὐτὰ ταῖς αἰτίαις, ἢ ταῖς",
+      "en": "but to unfold them as pertains to the causes, or"
+    },
+    {
+      "col": 1112,
+      "grc": "[b: A] ὑμνεῖται. Τὴν μὲν οὖν στερεὰν τροφὴν, σύνθημα φέρειν",
+      "en": "hymned as giving these and at once providing them. The"
+    },
+    {
+      "col": 1113,
+      "grc": "[b: A] τῶν πολλῶν πόνων, καὶ ζωὴν ἀπήμονα, καὶ πολιτείαν",
+      "en": "labours, and life unharmed, and a God-filled way of life,"
+    },
+    {
+      "col": 1117,
+      "grc": "[b: A] ΕΠΙΣΤΟΛΗ Ιʹ. *ἸΩΑΝΝῌ ΘΕΟΛΟΓῼ, ἈΠΟΣΤΟΛῼ ΚΑΙ ΕΥΑΓΓΕΛΙΣΤῌ, ΠΕΡΙΟΡΙΣΘΕΝΤΙ",
+      "en": "LETTER 10 *To John the theologian, apostle and evangelist, confined"
+    },
+    {
+      "col": 1120,
+      "grc": "[b: A] παμφαοῦς ἀκτῖνος, νῦν μὲν ἐντευξομένους τῇ μνήμῃ καὶ",
+      "en": "all-shining ray of John, as we shall now meet with"
+    }
+  ],
+  "heads": [],
+  "scripture": [],
+  "fontes": [],
+  "unparsed": [],
+  "bands": [
+    {
+      "column": "1065",
+      "band": "a",
+      "chunk": 1
+    },
+    {
+      "column": "1065",
+      "band": "b",
+      "chunk": 1
+    },
+    {
+      "column": "1068",
+      "band": "a",
+      "chunk": 1
+    },
+    {
+      "column": "1069",
+      "band": "a",
+      "chunk": 1
+    },
+    {
+      "column": "1069",
+      "band": "b",
+      "chunk": 1
+    },
+    {
+      "column": "1072",
+      "band": "a",
+      "chunk": 1
+    },
+    {
+      "column": "1072",
+      "band": "b",
+      "chunk": 1
+    },
+    {
+      "column": "1072",
+      "band": "c",
+      "chunk": 1
+    },
+    {
+      "column": "1073",
+      "band": "a",
+      "chunk": 1
+    },
+    {
+      "column": "1073",
+      "band": "b",
+      "chunk": 1
+    },
+    {
+      "column": "1076",
+      "band": "a",
+      "chunk": 1
+    },
+    {
+      "column": "1077",
+      "band": "a",
+      "chunk": 1
+    },
+    {
+      "column": "1077",
+      "band": "b",
+      "chunk": 1
+    },
+    {
+      "column": "1080",
+      "band": "c",
+      "chunk": 2
+    },
+    {
+      "column": "1080",
+      "band": "a",
+      "chunk": 2
+    },
+    {
+      "column": "1080",
+      "band": "b",
+      "chunk": 2
+    },
+    {
+      "column": "1080",
+      "band": "c",
+      "chunk": 2
+    },
+    {
+      "column": "1080",
+      "band": "d",
+      "chunk": 2
+    },
+    {
+      "column": "1081",
+      "band": "a",
+      "chunk": 2
+    },
+    {
+      "column": "1081",
+      "band": "b",
+      "chunk": 2
+    },
+    {
+      "column": "1081",
+      "band": "c",
+      "chunk": 2
+    },
+    {
+      "column": "1084",
+      "band": "a",
+      "chunk": 3
+    },
+    {
+      "column": "1084",
+      "band": "b",
+      "chunk": 3
+    },
+    {
+      "column": "1085",
+      "band": "a",
+      "chunk": 3
+    },
+    {
+      "column": "1085",
+      "band": "b",
+      "chunk": 3
+    },
+    {
+      "column": "1085",
+      "band": "c",
+      "chunk": 3
+    },
+    {
+      "column": "1085",
+      "band": "d",
+      "chunk": 3
+    },
+    {
+      "column": "1088",
+      "band": "a",
+      "chunk": 3
+    },
+    {
+      "column": "1088",
+      "band": "b",
+      "chunk": 3
+    },
+    {
+      "column": "1088",
+      "band": "c",
+      "chunk": 3
+    },
+    {
+      "column": "1088",
+      "band": "d",
+      "chunk": 3
+    },
+    {
+      "column": "1089",
+      "band": "a",
+      "chunk": 3
+    },
+    {
+      "column": "1089",
+      "band": "c",
+      "chunk": 3
+    },
+    {
+      "column": "1089",
+      "band": "b",
+      "chunk": 3
+    },
+    {
+      "column": "1089",
+      "band": "d",
+      "chunk": 3
+    },
+    {
+      "column": "1092",
+      "band": "a",
+      "chunk": 3
+    },
+    {
+      "column": "1092",
+      "band": "b",
+      "chunk": 3
+    },
+    {
+      "column": "1092",
+      "band": "c",
+      "chunk": 3
+    },
+    {
+      "column": "1092",
+      "band": "d",
+      "chunk": 3
+    },
+    {
+      "column": "1093",
+      "band": "a",
+      "chunk": 4
+    },
+    {
+      "column": "1093",
+      "band": "b",
+      "chunk": 4
+    },
+    {
+      "column": "1093",
+      "band": "c",
+      "chunk": 4
+    },
+    {
+      "column": "1093",
+      "band": "d",
+      "chunk": 4
+    },
+    {
+      "column": "1096",
+      "band": "a",
+      "chunk": 4
+    },
+    {
+      "column": "1096",
+      "band": "b",
+      "chunk": 4
+    },
+    {
+      "column": "1096",
+      "band": "c",
+      "chunk": 4
+    },
+    {
+      "column": "1096",
+      "band": "d",
+      "chunk": 4
+    },
+    {
+      "column": "1097",
+      "band": "a",
+      "chunk": 4
+    },
+    {
+      "column": "1097",
+      "band": "b",
+      "chunk": 4
+    },
+    {
+      "column": "1097",
+      "band": "c",
+      "chunk": 4
+    },
+    {
+      "column": "1097",
+      "band": "d",
+      "chunk": 4
+    },
+    {
+      "column": "1100",
+      "band": "a",
+      "chunk": 4
+    },
+    {
+      "column": "1100",
+      "band": "b",
+      "chunk": 4
+    },
+    {
+      "column": "1100",
+      "band": "c",
+      "chunk": 4
+    },
+    {
+      "column": "1100",
+      "band": "d",
+      "chunk": 4
+    },
+    {
+      "column": "1104",
+      "band": "a",
+      "chunk": 5
+    },
+    {
+      "column": "1104",
+      "band": "b",
+      "chunk": 5
+    },
+    {
+      "column": "1104",
+      "band": "c",
+      "chunk": 5
+    },
+    {
+      "column": "1105",
+      "band": "a",
+      "chunk": 5
+    },
+    {
+      "column": "1105",
+      "band": "b",
+      "chunk": 5
+    },
+    {
+      "column": "1105",
+      "band": "c",
+      "chunk": 5
+    },
+    {
+      "column": "1105",
+      "band": "d",
+      "chunk": 5
+    },
+    {
+      "column": "1108",
+      "band": "a",
+      "chunk": 5
+    },
+    {
+      "column": "1108",
+      "band": "b",
+      "chunk": 5
+    },
+    {
+      "column": "1108",
+      "band": "c",
+      "chunk": 5
+    },
+    {
+      "column": "1108",
+      "band": "d",
+      "chunk": 5
+    },
+    {
+      "column": "1109",
+      "band": "a",
+      "chunk": 6
+    },
+    {
+      "column": "1109",
+      "band": "b",
+      "chunk": 6
+    },
+    {
+      "column": "1109",
+      "band": "c",
+      "chunk": 6
+    },
+    {
+      "column": "1109",
+      "band": "d",
+      "chunk": 6
+    },
+    {
+      "column": "1112",
+      "band": "a",
+      "chunk": 6
+    },
+    {
+      "column": "1112",
+      "band": "b",
+      "chunk": 6
+    },
+    {
+      "column": "1112",
+      "band": "c",
+      "chunk": 6
+    },
+    {
+      "column": "1112",
+      "band": "d",
+      "chunk": 6
+    },
+    {
+      "column": "1113",
+      "band": "a",
+      "chunk": 6
+    },
+    {
+      "column": "1113",
+      "band": "b",
+      "chunk": 6
+    },
+    {
+      "column": "1113",
+      "band": "c",
+      "chunk": 6
+    },
+    {
+      "column": "1117",
+      "band": "a",
+      "chunk": 7
+    },
+    {
+      "column": "1117",
+      "band": "b",
+      "chunk": 7
+    },
+    {
+      "column": "1117",
+      "band": "c",
+      "chunk": 7
+    },
+    {
+      "column": "1120",
+      "band": "a",
+      "chunk": 7
+    }
+  ],
+  "proseNotes": [],
+  "cruces": {
+    "count": 197,
+    "file": "src/english/dionysius-epistulae/cruces.md"
+  },
+  "note": "Citations harvested from the ENGLISH chunks — a PG work's Greek source (Calfa, or our own plate OCR of the Greek column) carries no note layer, so Migne's footnotes reach the corpus only through the translator's [n: …] markers. Columns indexed with Greek+English incipits. Pattern-4 [f: …] locators are not harvested for PG (no validating Latin twin).",
+  "indexed": null
+}

@@ -960,6 +960,23 @@
    "translationStatusNote": "English translations exist: John Parker (1897), C. E. Rolt (1920), and Colm Luibheid and Paul Rorem, Pseudo-Dionysius: The Complete Works (Paulist Press, 1987). Ships the WEAK claim 'New English translation' (never 'First'). Do NOT set 'none'.",
    "ktRecord": "translate/dionysius-dn/ (RUN.md, BUILD.md, verify/, notes/)",
    "translated": "2026-12-09"
+  },
+  {
+   "key": "dionysius-epistulae",
+   "series": "pg",
+   "volume": 3,
+   "author": "Pseudo-Dionysius the Areopagite",
+   "authorNote": "The corpus of writings composed about 500 under the name of Dionysius the Areopagite, Paul's Athenian convert (Acts 17:34); Migne prints Balthasar Cordier's edition (Antwerp, 1634) of the Letters, in Greek with Cordier's Latin facing.",
+   "title": "Epistulae",
+   "titleEn": "Letters",
+   "citRange": "PG 3, 1065–1120",
+   "status": "TRANSLATED 2026-12-09 (kt method, Opus; image-checked; apparatus; blind read A/B); BUILT 2026-12-09 (local, not shipped)",
+   "greekSource": "ours-kraken",
+   "slug": "epistulae",
+   "translationStatus": "exists",
+   "translationStatusNote": "English translations exist: John Parker (1897, in The Works of Dionysius the Areopagite, Part I) and Colm Luibheid and Paul Rorem, Pseudo-Dionysius: The Complete Works (Paulist Press, 1987); C. E. Rolt (1920) did not translate the Letters. Ships the WEAK claim 'New English translation' (never 'First'). Do NOT set 'none'.",
+   "ktRecord": "translate/dionysius-ep/ (RUN.md, BUILD.md, verify/, notes/)",
+   "translated": "2026-12-09"
   }
  ]
 }

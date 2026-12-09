@@ -138,6 +138,10 @@ CONF = {
     'dionysius-dn': dict(editor='Cordier', key='dionysius-de-divinis-nominibus', vol=3, cmap='data/pg-column-maps/pg003.json',
                          xml=None, prefix='dn', before_noital=True, lineinitial=True, stripcalls=True, wrapnotes=True, showen=True, anglenotes=True, multinote=True, read_order=True,
                          nth={(349, 'ὑπερέχουσα'): 2}, twins={(447, 'τας', 'ἅπαντας.')}),
+    # Pseudo-Dionysius, Epistulae I-X (2026-12-09): the DN's pattern, same tome (PG 3 pdf pp. 533-560; Greek side per the map), 7 chunks ep-001..007 (Ep. I-VI, VII, VIII a/b, IX a/b, X), Dionysius's spans only (Ep. XI, Latin only, is not ours; Cordier's notes between and after are not this work);
+    # tables by scripts/ep-tables.py (NOT kt-apply: checked/ is final, hand-repaired). No reading-order swap (the map has no readKey for these leaves), no nth/twins. `multinote` as EH/DN. `xml` None as MT/CH/EH/DN.
+    'dionysius-ep': dict(editor='Corderius', key='dionysius-epistulae', vol=3, cmap='data/pg-column-maps/pg003.json',
+                         xml=None, prefix='ep', before_noital=True, lineinitial=True, stripcalls=True, wrapnotes=True, showen=True, anglenotes=True, multinote=True),
 }
 CALLRE = re.compile(r'\s*\([^()\s]{1,3}\)|\s*[⁰¹²³⁴⁵⁶⁷⁸⁹]+')
 work = sys.argv[1]; DRY = '--dry' in sys.argv

@@ -22,3 +22,26 @@ p-0559	3	ΕΠΣΤΟΛΗ Γ.	ΕΠΙΣΤΟΛΗ Ιʹ.	plate read 2026-12-09: Ep. X 
 p-0559	4	ΙΑΝνΗΘΕΟΛΟΓᾼ͂, ΑΠΟΣΤΟλΩΚΛΙΕΥΑΓΓΕ. ΙΟΑΝΝῚ ΤΗΕΟΣΟΣΟ, ΑΡΟΣΤΟΣΟ ἘΤ ΕΤΑΝ-	ἸΩΑΝΝῌ ΘΕΟΛΟΓῼ, ἈΠΟΣΤΟΛῼ ΚΑΙ ΕΥΑΓΓΕ-	plate read 2026-12-09: Ep. X address line 1 (plate read; Kraken line merges the Greek and the Latin twin «JOANNI THEOLOGO, APOSTOLO ET EVAN-»)
 p-0559	6	ΛιΣτῃ, ΠεΡΙόρΙΣΘΕΝΤι ΚΑΧΑ ΠΑΓΜΟν	ΛΙΣΤῌ, ΠΕΡΙΟΡΙΣΘΕΝΤΙ ΚΑΤΑ ΠΑΤΜΟΝ	plate read 2026-12-09: Ep. X address line 2 (plate read; Kraken «ΛιΣτῃ, ΠεΡΙόρΙΣΘΕΝΤι ΚΑΧΑ ΠΑΓΜΟν»)
 p-0559	8	τὴν Νησον.	ΤΗΝ ΝΗΣΟΝ.	plate read 2026-12-09: Ep. X address line 3 (plate read; Kraken «τὴν Νησον.»)
+p-0533	3	ΕΠΙΣΤΟΛΑΙ.	ΤΟΥ ΕΝ ΑΓΙΟΙΣ ΔΙΟΝΥΣΙΟΥ ΑΡΕΟΠΑΓΙΤΟΥ¶ΕΠΙΣΤΟΛΑΙ.	EP-TABLES RESTORED-LINES: the title block, three plate lines (ΤΟΥ ΕΝ ΑΓΙΟΙΣ / ΔΙΟΝΥΣΙΟΥ ΑΡΕΟΠΑΓΙΤΟΥ / ΕΠΙΣΤΟΛΑΙ.) joined; lines 1-2 were never segmented by Kraken (plate read 2026-12-09, again at build), line 3 is p0533.3
+p-0537	4	ΕΡΙΣΤΟLΑ Ν.	ΔΩΡΟΘΕῼ ΛΕΙΤΟΥΡΓῼ.	EP-TABLES RESTORED-LINES: the Ep. V address (italic caps; Kraken lost it), hosted on the Latin «EPISTOLA V.» line p0537.4
+p-0546	40	ἀφορίζεσθαι»	ἀφορίζεσθαι	EP-TABLES the glued «»» is not Greek: it is variant call 92 (apparatus governs; PLATE-FIXES § 4), not shown in the Greek column
+p-0543	47	αὐτῷ»	αὐτῷ	EP-TABLES a call mark read as a glyph (variant call), not Greek
+p-0548	4	πάντα»	πάντα	EP-TABLES a call mark read as a glyph (variant call), not Greek
+p-0548	6	σώζοντοςʃ	σώζοντος	EP-TABLES a call mark read as a glyph (variant call), not Greek
+p-0548	26	ʃ Ἄπαγε	Ἄπαγε	EP-TABLES a call mark read as a glyph (variant call), not Greek
+p-0549	15	δικαιωτοῦ»	δικαιωτοῦ	EP-TABLES a call mark read as a glyph (variant call), not Greek
+p-0554	29	γράμμασιʃ	γράμμασι	EP-TABLES a call mark read as a glyph (variant call), not Greek
+p-0556	43	ἀνακλινεῖʃ	ἀνακλινεῖ	EP-TABLES a call mark read as a glyph (variant call), not Greek
+p-0556	49	πλησμέναʃ	πλησμένα	EP-TABLES a call mark read as a glyph (variant call), not Greek
+p-0559	28	ἀγαθότητιv	ἀγαθότητι	EP-TABLES a call mark read as a glyph (variant call), not Greek
+p-0533	7	ΓΑΙῼ ΘΕΡΑΠΕΥΤῌ.	*ΓΑΙῼ ΘΕΡΑΠΕΥΤῌ.*	EP-TABLES plate italic: address (one line)
+p-0534	4	Τῼ ΑΥΤῼ ΓΑΙῼ ΘΕΡΑΠΕΥΤῌ.	*Τῼ ΑΥΤῼ ΓΑΙῼ ΘΕΡΑΠΕΥΤῌ.*	EP-TABLES plate italic: address (one line)
+p-0535	11	Τῼ ΑΥΤῼ ΓΑΙῼ.	*Τῼ ΑΥΤῼ ΓΑΙῼ.*	EP-TABLES plate italic: address (one line)
+p-0536	5	Τῼ ΑΥΤῼ ΓΑΙῼ ΘΕΡΑΠΕΥΤῌ.	*Τῼ ΑΥΤῼ ΓΑΙῼ ΘΕΡΑΠΕΥΤῌ.*	EP-TABLES plate italic: address (one line)
+p-0537	4	ΔΩΡΟΘΕῼ ΛΕΙΤΟΥΡΓῼ.	*ΔΩΡΟΘΕῼ ΛΕΙΤΟΥΡΓῼ.*	EP-TABLES plate italic: address (one line)
+p-0539	3	ΣΩΣΙΠΑΤΡῼ ἹΕΡΕΙ.	*ΣΩΣΙΠΑΤΡῼ ἹΕΡΕΙ.*	EP-TABLES plate italic: address (one line)
+p-0539	20	ΠΟΛΥΚΑΡΠῼ ἹΕΡΑΡΧῌ.	*ΠΟΛΥΚΑΡΠῼ ἹΕΡΑΡΧῌ.*	EP-TABLES plate italic: address (one line)
+p-0542	5	ΔΗΜΟΦΙΛῼ ΘΕΡΑΠΕΥΤῌ.	*ΔΗΜΟΦΙΛῼ ΘΕΡΑΠΕΥΤῌ.*	EP-TABLES plate italic: address (one line)
+p-0552	5	ΤΙΤῼ ἹΕΡΑΡΧῌ.	*ΤΙΤῼ ἹΕΡΑΡΧῌ.*	EP-TABLES plate italic: address (one line)
+p-0559	4	ἸΩΑΝΝῌ ΘΕΟΛΟΓῼ, ἈΠΟΣΤΟΛῼ ΚΑΙ ΕΥΑΓΓΕ-	*ἸΩΑΝΝῌ ΘΕΟΛΟΓῼ, ἈΠΟΣΤΟΛῼ ΚΑΙ ΕΥΑΓΓΕ-	EP-TABLES plate italic: address (opens)
+p-0559	8	ΤΗΝ ΝΗΣΟΝ.	ΤΗΝ ΝΗΣΟΝ.*	EP-TABLES plate italic: address (closes)

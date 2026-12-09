@@ -37486,6 +37486,353 @@
         "found": "image check 2026-12-09 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; no [sic:]/[var:] marker is placed"
       }
     ]
+  },
+  "dionysius-epistulae": {
+    "series": "pg",
+    "volume": 3,
+    "scan": "raw/pg-pdf/003.pdf (PG 3, 133 ppi; the only scan), Kraken pages in raw/kraken/dionysius-ep/pages/ (600 dpi re-render)",
+    "page_map": "data/pg-column-maps/pg003.json (pdf p = cols 2p-1/2p; corner numbers read at the plate on all 28 pages, 533-560, no swap, no gap; pdf 551 and 558 are Latin only (Ep. XI and Cordier's notes) and carry no read)",
+    "note": "Greek = our Kraken read, rule pass, every flagged reading looked up at the plate. No [sic:]/[var:] marker is placed (PRINT-ERRORS.tsv rows are shown as printed; the English's notes explain).",
+    "reads": [
+      {
+        "page": 533,
+        "cols": [
+          "1065",
+          "1066"
+        ],
+        "from": "1065",
+        "to": "1066",
+        "depth": "read",
+        "date": "2026-12-09",
+        "corners_checked": true,
+        "found": "image check 2026-12-09 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 534,
+        "cols": [
+          "1067",
+          "1068"
+        ],
+        "from": "1067",
+        "to": "1068",
+        "depth": "read",
+        "date": "2026-12-09",
+        "corners_checked": true,
+        "found": "image check 2026-12-09 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 535,
+        "cols": [
+          "1069",
+          "1070"
+        ],
+        "from": "1069",
+        "to": "1070",
+        "depth": "read",
+        "date": "2026-12-09",
+        "corners_checked": true,
+        "found": "image check 2026-12-09 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 536,
+        "cols": [
+          "1071",
+          "1072"
+        ],
+        "from": "1071",
+        "to": "1072",
+        "depth": "read",
+        "date": "2026-12-09",
+        "corners_checked": true,
+        "found": "image check 2026-12-09 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 537,
+        "cols": [
+          "1073",
+          "1074"
+        ],
+        "from": "1073",
+        "to": "1074",
+        "depth": "read",
+        "date": "2026-12-09",
+        "corners_checked": true,
+        "found": "image check 2026-12-09 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 538,
+        "cols": [
+          "1075",
+          "1076"
+        ],
+        "from": "1075",
+        "to": "1076",
+        "depth": "read",
+        "date": "2026-12-09",
+        "corners_checked": true,
+        "found": "image check 2026-12-09 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 539,
+        "cols": [
+          "1077",
+          "1078"
+        ],
+        "from": "1077",
+        "to": "1078",
+        "depth": "read",
+        "date": "2026-12-09",
+        "corners_checked": true,
+        "found": "image check 2026-12-09 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 540,
+        "cols": [
+          "1079",
+          "1080"
+        ],
+        "from": "1079",
+        "to": "1080",
+        "depth": "read",
+        "date": "2026-12-09",
+        "corners_checked": true,
+        "found": "image check 2026-12-09 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 541,
+        "cols": [
+          "1081",
+          "1082"
+        ],
+        "from": "1081",
+        "to": "1082",
+        "depth": "read",
+        "date": "2026-12-09",
+        "corners_checked": true,
+        "found": "image check 2026-12-09 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 542,
+        "cols": [
+          "1083",
+          "1084"
+        ],
+        "from": "1083",
+        "to": "1084",
+        "depth": "read",
+        "date": "2026-12-09",
+        "corners_checked": true,
+        "found": "image check 2026-12-09 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 543,
+        "cols": [
+          "1085",
+          "1086"
+        ],
+        "from": "1085",
+        "to": "1086",
+        "depth": "read",
+        "date": "2026-12-09",
+        "corners_checked": true,
+        "found": "image check 2026-12-09 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 544,
+        "cols": [
+          "1087",
+          "1088"
+        ],
+        "from": "1087",
+        "to": "1088",
+        "depth": "read",
+        "date": "2026-12-09",
+        "corners_checked": true,
+        "found": "image check 2026-12-09 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 545,
+        "cols": [
+          "1089",
+          "1090"
+        ],
+        "from": "1089",
+        "to": "1090",
+        "depth": "read",
+        "date": "2026-12-09",
+        "corners_checked": true,
+        "found": "image check 2026-12-09 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 546,
+        "cols": [
+          "1091",
+          "1092"
+        ],
+        "from": "1091",
+        "to": "1092",
+        "depth": "read",
+        "date": "2026-12-09",
+        "corners_checked": true,
+        "found": "image check 2026-12-09 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 547,
+        "cols": [
+          "1093",
+          "1094"
+        ],
+        "from": "1093",
+        "to": "1094",
+        "depth": "read",
+        "date": "2026-12-09",
+        "corners_checked": true,
+        "found": "image check 2026-12-09 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 548,
+        "cols": [
+          "1095",
+          "1096"
+        ],
+        "from": "1095",
+        "to": "1096",
+        "depth": "read",
+        "date": "2026-12-09",
+        "corners_checked": true,
+        "found": "image check 2026-12-09 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 549,
+        "cols": [
+          "1097",
+          "1098"
+        ],
+        "from": "1097",
+        "to": "1098",
+        "depth": "read",
+        "date": "2026-12-09",
+        "corners_checked": true,
+        "found": "image check 2026-12-09 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 550,
+        "cols": [
+          "1099",
+          "1100"
+        ],
+        "from": "1099",
+        "to": "1100",
+        "depth": "read",
+        "date": "2026-12-09",
+        "corners_checked": true,
+        "found": "image check 2026-12-09 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 552,
+        "cols": [
+          "1103",
+          "1104"
+        ],
+        "from": "1103",
+        "to": "1104",
+        "depth": "read",
+        "date": "2026-12-09",
+        "corners_checked": true,
+        "found": "image check 2026-12-09 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 553,
+        "cols": [
+          "1105",
+          "1106"
+        ],
+        "from": "1105",
+        "to": "1106",
+        "depth": "read",
+        "date": "2026-12-09",
+        "corners_checked": true,
+        "found": "image check 2026-12-09 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 554,
+        "cols": [
+          "1107",
+          "1108"
+        ],
+        "from": "1107",
+        "to": "1108",
+        "depth": "read",
+        "date": "2026-12-09",
+        "corners_checked": true,
+        "found": "image check 2026-12-09 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 555,
+        "cols": [
+          "1109",
+          "1110"
+        ],
+        "from": "1109",
+        "to": "1110",
+        "depth": "read",
+        "date": "2026-12-09",
+        "corners_checked": true,
+        "found": "image check 2026-12-09 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 556,
+        "cols": [
+          "1111",
+          "1112"
+        ],
+        "from": "1111",
+        "to": "1112",
+        "depth": "read",
+        "date": "2026-12-09",
+        "corners_checked": true,
+        "found": "image check 2026-12-09 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 557,
+        "cols": [
+          "1113",
+          "1114"
+        ],
+        "from": "1113",
+        "to": "1114",
+        "depth": "read",
+        "date": "2026-12-09",
+        "corners_checked": true,
+        "found": "image check 2026-12-09 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 559,
+        "cols": [
+          "1117",
+          "1118"
+        ],
+        "from": "1117",
+        "to": "1118",
+        "depth": "read",
+        "date": "2026-12-09",
+        "corners_checked": true,
+        "found": "image check 2026-12-09 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 560,
+        "cols": [
+          "1119",
+          "1120"
+        ],
+        "from": "1119",
+        "to": "1120",
+        "depth": "read",
+        "date": "2026-12-09",
+        "corners_checked": true,
+        "found": "image check 2026-12-09 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; no [sic:]/[var:] marker is placed"
+      }
+    ]
   }
  }
 }

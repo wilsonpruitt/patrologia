@@ -1,0 +1,116 @@
+{
+  "workKey": "dionysius-epistulae",
+  "series": "pg",
+  "volume": 3,
+  "title": "Epistulae",
+  "titleEn": "Letters",
+  "authors": [
+    "Pseudo-Dionysius the Areopagite"
+  ],
+  "citRange": "PG 3, 1065–1120",
+  "chunkCount": 7,
+  "greekSource": "ours-kraken",
+  "builtBy": "scripts/kt-to-site.py (kt method: translated before site chunking; cuts are the translators')",
+  "chunks": [
+    {
+      "chunk": 1,
+      "file": "0001.md",
+      "source": "ep-001",
+      "colFirst": "1065",
+      "colLast": "1077",
+      "words": 741,
+      "pdfPages": [
+        533,
+        534,
+        535,
+        536,
+        537,
+        538,
+        539
+      ]
+    },
+    {
+      "chunk": 2,
+      "file": "0002.md",
+      "source": "ep-002",
+      "colFirst": "1080",
+      "colLast": "1081",
+      "words": 765,
+      "pdfPages": [
+        539,
+        540,
+        541
+      ]
+    },
+    {
+      "chunk": 3,
+      "file": "0003.md",
+      "source": "ep-003",
+      "colFirst": "1084",
+      "colLast": "1092",
+      "words": 1496,
+      "pdfPages": [
+        542,
+        543,
+        544,
+        545,
+        546
+      ]
+    },
+    {
+      "chunk": 4,
+      "file": "0004.md",
+      "source": "ep-004",
+      "colFirst": "1093",
+      "colLast": "1100",
+      "words": 1444,
+      "pdfPages": [
+        547,
+        548,
+        549,
+        550
+      ]
+    },
+    {
+      "chunk": 5,
+      "file": "0005.md",
+      "source": "ep-005",
+      "colFirst": "1104",
+      "colLast": "1108",
+      "words": 971,
+      "pdfPages": [
+        552,
+        553,
+        554
+      ]
+    },
+    {
+      "chunk": 6,
+      "file": "0006.md",
+      "source": "ep-006",
+      "colFirst": "1109",
+      "colLast": "1113",
+      "words": 974,
+      "pdfPages": [
+        555,
+        556,
+        557
+      ]
+    },
+    {
+      "chunk": 7,
+      "file": "0007.md",
+      "source": "ep-007",
+      "colFirst": "1117",
+      "colLast": "1120",
+      "words": 286,
+      "pdfPages": [
+        559,
+        560
+      ]
+    }
+  ],
+  "colFirst": "1065",
+  "colLast": "1120",
+  "words": 6677
+}

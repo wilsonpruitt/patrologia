@@ -18,6 +18,8 @@ const read = f => fs.readFileSync(path.join(ROOT, f), 'utf8');
 
 // Recently Englished is editorial: newest first. Prepend when a work ships.
 const RECENT = [
+  // — 2026-12-09 session (DRAFT line, Wilson to read before any deploy; LOCAL BUILD): Pseudo-Dionysius the Areopagite, Epistulae (PG 3.1065–1120), ten letters (to Gaius ×4, Dorotheus, Sosipater, Polycarp, Demophilus, Titus, John at Patmos); Greek beside English.
+  'pg/3/epistulae',
   // — 2026-12-09 session (DRAFT line, Wilson to read before any deploy; LOCAL BUILD): Pseudo-Dionysius the Areopagite, De divinis nominibus (PG 3.585–984), thirteen chapters to Timothy on the names Scripture gives God; Greek beside English.
   'pg/3/de-divinis-nominibus',
   // — 2026-12-09 session (DRAFT line, Wilson to read before any deploy; LOCAL BUILD): Pseudo-Dionysius the Areopagite, De ecclesiastica hierarchia (PG 3.369–569), seven chapters to Timothy on the rites and orders of the Church; Greek beside English.
