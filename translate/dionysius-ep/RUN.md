@@ -76,3 +76,6 @@ Record `BLIND-FIXES.md` (DN's shape). Findings: **63 done, 4 declined** (A weak 
 
 ## ✅ Build DONE (local)
 Builder (Sonnet, 2026-12-09), record `BUILD.md`. Page `/pg/3/epistulae/` + cruces built locally; nothing committed, pushed or deployed; kt-apply not run, checked/ untouched. 26 Greek column anchors 1065–1120 in order; 160 notecite spans (160 of 160 placed; c2.4 re-anchored αὐτὸν); alignment 36/36 = 100 % (title block split in two Greek paragraphs); 197 English notes in cruces; DRAFT only in the About; call marks («»»/ʃ/v, 9 sites besides call 92) patched off the Greek by build-level rows; preflight 13/13 exit 0; data/volumes.json restored. Shared script: CONF entry only. Owed to Wilson: About read, englishState ours, deploy.
+
+## ✅ SHIPPED 2026-12-09
+Wilson's four OKs ("Approve all four"). DRAFT removed, englishState ours, rebuilt; preflight 13/13; deployed `dpl_3KjFTzeQ2PoqBGEhmA8JTLTFq8y1` → migne.app (carrying the DN/EH call-glyph repair `97675d51`). Smoke: Letters page + cruces 200, no DRAFT, badge "New English translation", 160 variant spans, Parker (1897) in the About; DN live 0 ʃ, ἀναίσθητον, 574 spans; EH 200. Burn ≈2.5M (est. 1.7–2.3M). The five Dionysian works are complete on migne.app.
