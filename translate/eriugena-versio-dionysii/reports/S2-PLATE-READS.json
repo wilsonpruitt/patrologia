@@ -1,0 +1,66 @@
+{
+ "work": "9184",
+ "stint": "S2",
+ "series": "pl",
+ "volume": 122,
+ "scan": "archive.org patrologiaecurs113unkngoog, page/n<LEAF>.jpg (4309x6684, 1-bit), cropped locally in the stint scratchpad.",
+ "page_map": "leaf = (odd column + 77) / 2, confirmed by the printed corners on every leaf n568–n573.",
+ "second_witness": "Google Books Princeton YkVOAAAAYAAJ, pg=PA<odd col> (PA1059, PA1061, PA1063, PA1065, PA1067, PA1069); word-level only, never the sole witness for a letter.",
+ "note": "For the coordinator to merge into data/plate-reads.json under works.9184 (stints may not write data/*). The reads stand as 'read, letter-sweep pending' per GLOSSARY § R1. n568 and n573 are shared leaves: S2 read the parts in its chunks (1059C–1060D; 1069A–1070C) and placed the rows S1b and S3 had recovered, without re-collecting them.",
+ "reads": [
+  {
+   "from": "1059",
+   "to": "1060",
+   "depth": "full",
+   "date": "2026-12-09",
+   "page": "n568",
+   "source": "archive n568 + Princeton PA1059, corners 1059/1060; S2 collated 1059C–1060D (chunk 0010). VL 2–8 and NOTA b were recovered by S1b and placed by S2.",
+   "found": "TEI 'relinquuntur ultima' (1060B) / plate 'ultimi' on both copies: patch proposed. No other difference."
+  },
+  {
+   "from": "1061",
+   "to": "1062",
+   "depth": "full",
+   "date": "2026-12-09",
+   "page": "n569",
+   "source": "archive n569 + Princeton PA1061, corners 1061/1062.",
+   "found": "VL 1–7 + NOTAE a, b = inventory (7 / a, b). No text difference (innumeris, Ipsa aqua, taxiarchiae, Ierarchiis, Et sedere vidit confirmed)."
+  },
+  {
+   "from": "1063",
+   "to": "1064",
+   "depth": "full",
+   "date": "2026-12-09",
+   "page": "n570",
+   "source": "archive n570 + Princeton PA1063, corners 1063/1064 (archive corners garbled but consistent).",
+   "found": "VL 1–4 + NOTA a = inventory (4 / a). VL 3 is keyed in the CAPITULUM XIV head. No text difference (multificum, subtus facies, seipsum movens confirmed)."
+  },
+  {
+   "from": "1065",
+   "to": "1066",
+   "depth": "full",
+   "date": "2026-12-09",
+   "page": "n571",
+   "source": "archive n571 + Princeton PA1065, corners 1065/1066.",
+   "found": "VL 1–8 + NOTAE a, b = inventory (8 / a, b). VL 7 siglum 'DH' on both copies; VL 8 prints 'continuate'. 1065C 'pro rietatem': the p is missing on both copies (Migne's own dropped sort), so no patch (E12). 'visibilibus' (1065D) and 'sunt, fiunt ad actionem propriam' (1066A) confirmed."
+  },
+  {
+   "from": "1067",
+   "to": "1068",
+   "depth": "full",
+   "date": "2026-12-09",
+   "page": "n572",
+   "source": "archive n572 + Princeton PA1067, corners 1067/1068.",
+   "found": "VL 1–5 + NOTAE a–g = inventory (5 / a–g); NOTA d runs on into the right column without a letter; NOTA e prints clean. TEI 'transeundem … rescrationem' (1068C) / plate 'transeundum … reserationem' on both copies: patch proposed. 'angustae', 'oppositionem', 'aëris' (diaeresis) and 'rubeas auriforme' are the plate's readings, carried with cruces. VL 2 reads 'rectacque' (c/e indistinct), recorded as 'rectaeque'."
+  },
+  {
+   "from": "1069",
+   "to": "1070",
+   "depth": "full",
+   "date": "2026-12-09",
+   "page": "n573",
+   "source": "archive n573 + Princeton PA1069, corners 1069/1070 (the archive left corner is clipped, so they were read on PA1069); S2 collated 1069A–1070C (chunk 0013). VL 1–7 and NOTAE a–e were recovered by S3 and placed by S2.",
+   "found": "TEI drops the Hebrew הגלגל at 1070A (keys 4 and c follow it on the plate): patch proposed. TEI 'memoriam:' / plate 'memoriam ?' on both copies (1070B): patch proposed. The explicit prints as run-in italic prose. No other difference."
+  }
+ ]
+}

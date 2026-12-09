@@ -1,0 +1,171 @@
+{
+ "work": "9184",
+ "series": "pl",
+ "volume": 122,
+ "scan": "archive.org patrologiaecurs113unkngoog, leaf = (odd column + 77)/2; no second witness needed",
+ "note": "Stint S7 plate reads, cols 1147B-1163B. Proposed for data/plate-reads.json (works.9184.reads) by the coordinator; S7 may not write data/*. The text was collated against our TEI on every column; the differences are in S7-PENDING-TEI-PATCHES.md.",
+ "reads": [
+  {
+   "leaf": "n612",
+   "cols": [
+    "1147",
+    "1148"
+   ],
+   "from": "1147B",
+   "to": "1148D",
+   "depth": "read",
+   "layers": [
+    "text collation",
+    "VL",
+    "NOTAE"
+   ],
+   "date": "2026-12-09",
+   "by": "E8 stint S7",
+   "note": "corners read; text collated 1147B–1148D (S7 range; 1147A and the head are S6s read). VL 2–6 and NOTA a were recovered by S6 and placed by S7, not re-read"
+  },
+  {
+   "leaf": "n613",
+   "cols": [
+    "1149",
+    "1150"
+   ],
+   "from": "1149A",
+   "to": "1150D",
+   "depth": "read",
+   "layers": [
+    "text collation",
+    "VL",
+    "NOTAE"
+   ],
+   "date": "2026-12-09",
+   "by": "E8 stint S7",
+   "note": "corners read"
+  },
+  {
+   "leaf": "n614",
+   "cols": [
+    "1151",
+    "1152"
+   ],
+   "from": "1151A",
+   "to": "1152D",
+   "depth": "read",
+   "layers": [
+    "text collation",
+    "VL",
+    "NOTAE"
+   ],
+   "date": "2026-12-09",
+   "by": "E8 stint S7",
+   "note": "corners read; VL 2 key glyph damaged, placed from the span"
+  },
+  {
+   "leaf": "n615",
+   "cols": [
+    "1153",
+    "1154"
+   ],
+   "from": "1153A",
+   "to": "1154D",
+   "depth": "read",
+   "layers": [
+    "text collation",
+    "VL",
+    "NOTAE"
+   ],
+   "date": "2026-12-09",
+   "by": "E8 stint S7",
+   "note": "corners read; gathering signature 37 at foot"
+  },
+  {
+   "leaf": "n616",
+   "cols": [
+    "1155",
+    "1156"
+   ],
+   "from": "1155A",
+   "to": "1156D",
+   "depth": "read",
+   "layers": [
+    "text collation",
+    "VL",
+    "NOTAE"
+   ],
+   "date": "2026-12-09",
+   "by": "E8 stint S7",
+   "note": "corners read"
+  },
+  {
+   "leaf": "n617",
+   "cols": [
+    "1157",
+    "1158"
+   ],
+   "from": "1157A",
+   "to": "1158D",
+   "depth": "read",
+   "layers": [
+    "text collation",
+    "VL",
+    "NOTAE"
+   ],
+   "date": "2026-12-09",
+   "by": "E8 stint S7",
+   "note": "corners read"
+  },
+  {
+   "leaf": "n618",
+   "cols": [
+    "1159",
+    "1160"
+   ],
+   "from": "1159A",
+   "to": "1160D",
+   "depth": "read",
+   "layers": [
+    "text collation",
+    "VL",
+    "NOTAE"
+   ],
+   "date": "2026-12-09",
+   "by": "E8 stint S7",
+   "note": "corners read; CAPITULUM IX head read at 1000 px (magno)"
+  },
+  {
+   "leaf": "n619",
+   "cols": [
+    "1161",
+    "1162"
+   ],
+   "from": "1161A",
+   "to": "1162D",
+   "depth": "read",
+   "layers": [
+    "text collation",
+    "VL",
+    "NOTAE"
+   ],
+   "date": "2026-12-09",
+   "by": "E8 stint S7",
+   "note": "corners read"
+  },
+  {
+   "leaf": "n620",
+   "cols": [
+    "1163",
+    "1164"
+   ],
+   "from": "1163A",
+   "to": "1163B",
+   "depth": "read",
+   "layers": [
+    "text collation",
+    "VL",
+    "NOTAE"
+   ],
+   "date": "2026-12-09",
+   "by": "E8 stint S7",
+   "note": "corners read; S7 range ends at 1163B (CAPITULUM IX end). VL 1 is S7's. VL 2–4 and NOTAE a–b were read as foot text only, and their anchors were left to S8"
+  }
+ ]
+}

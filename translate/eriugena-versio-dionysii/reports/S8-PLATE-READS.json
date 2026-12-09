@@ -1,0 +1,171 @@
+{
+ "work": "9184",
+ "series": "pl",
+ "volume": 122,
+ "scan": "archive.org patrologiaecurs113unkngoog, leaf = (odd column + 77)/2; second witness Google YkVOAAAAYAAJ (PA1163, PA1165, PA1171, PA1173, PA1179) where the archive copy is in doubt",
+ "note": "Stint S8 plate reads, cols 1163–1180 (n620–n628). Proposed for data/plate-reads.json (works.9184.reads) by the coordinator; S8 may not write data/*. Text collated against our TEI on every column of S8's range (1163C–1179A); differences in S8-PENDING-TEI-PATCHES.md. On the shared leaves the neighbours' columns were read for the foot only.",
+ "reads": [
+  {
+   "leaf": "n620",
+   "cols": [
+    "1163",
+    "1164"
+   ],
+   "from": "1163A",
+   "to": "1164D",
+   "depth": "read",
+   "layers": [
+    "text collation",
+    "VL",
+    "NOTAE"
+   ],
+   "date": "2026-12-09",
+   "by": "E8 stint S8",
+   "note": "corners read; 1163A–B is S7's range (VL 1 recorded as shared); DN XI head copies disagree (seipsum archive / seipsam Google)"
+  },
+  {
+   "leaf": "n621",
+   "cols": [
+    "1165",
+    "1166"
+   ],
+   "from": "1165A",
+   "to": "1166D",
+   "depth": "read",
+   "layers": [
+    "text collation",
+    "VL",
+    "NOTAE"
+   ],
+   "date": "2026-12-09",
+   "by": "E8 stint S8",
+   "note": "corners read"
+  },
+  {
+   "leaf": "n622",
+   "cols": [
+    "1167",
+    "1168"
+   ],
+   "from": "1167A",
+   "to": "1168D",
+   "depth": "read",
+   "layers": [
+    "text collation",
+    "VL",
+    "NOTAE"
+   ],
+   "date": "2026-12-09",
+   "by": "E8 stint S8",
+   "note": "corners read"
+  },
+  {
+   "leaf": "n623",
+   "cols": [
+    "1169",
+    "1170"
+   ],
+   "from": "1169A",
+   "to": "1170D",
+   "depth": "read",
+   "layers": [
+    "text collation",
+    "VL",
+    "NOTAE"
+   ],
+   "date": "2026-12-09",
+   "by": "E8 stint S8",
+   "note": "corners read"
+  },
+  {
+   "leaf": "n624",
+   "cols": [
+    "1171",
+    "1172"
+   ],
+   "from": "1171A",
+   "to": "1172D",
+   "depth": "read",
+   "layers": [
+    "text collation",
+    "VL",
+    "NOTAE"
+   ],
+   "date": "2026-12-09",
+   "by": "E8 stint S8",
+   "note": "corners read"
+  },
+  {
+   "leaf": "n625",
+   "cols": [
+    "1173",
+    "1174"
+   ],
+   "from": "1173A",
+   "to": "1174D",
+   "depth": "read",
+   "layers": [
+    "text collation",
+    "VL",
+    "NOTAE"
+   ],
+   "date": "2026-12-09",
+   "by": "E8 stint S8",
+   "note": "corners read; MT 3 head ἀποφατικαί/ὶ read at native resolution (no breathing; accent slope open at 1-bit)"
+  },
+  {
+   "leaf": "n626",
+   "cols": [
+    "1175",
+    "1176"
+   ],
+   "from": "1175A",
+   "to": "1176D",
+   "depth": "read",
+   "layers": [
+    "text collation",
+    "VL",
+    "NOTAE"
+   ],
+   "date": "2026-12-09",
+   "by": "E8 stint S8",
+   "note": "corners read"
+  },
+  {
+   "leaf": "n627",
+   "cols": [
+    "1177",
+    "1178"
+   ],
+   "from": "1177A",
+   "to": "1178D",
+   "depth": "read",
+   "layers": [
+    "text collation",
+    "VL",
+    "NOTAE"
+   ],
+   "date": "2026-12-09",
+   "by": "E8 stint S8",
+   "note": "corners read; ἐπέκεινα at 1177D read at 3×"
+  },
+  {
+   "leaf": "n628",
+   "cols": [
+    "1179",
+    "1180"
+   ],
+   "from": "1179A",
+   "to": "1180D",
+   "depth": "read",
+   "layers": [
+    "text collation",
+    "VL",
+    "NOTAE"
+   ],
+   "date": "2026-12-09",
+   "by": "E8 stint S8",
+   "note": "corners read; 1179A (Ep. VI) is S8's; 1179B–1180D is S9's range, its 3 VL and 6 NOTAE recorded as shared"
+  }
+ ]
+}
