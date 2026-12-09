@@ -48,3 +48,6 @@ S1b 0004–0009 (CH 2–10; 283 notes, 15 [gr:]); S4 0019–0024 (EH 4–7; 88 n
 5. **CROSSWALK:** DN-04 note = S6's PG read positions (0030 693B–713A, 0031 713A–721A, 0032 721C–732A, 0033 732A–736B then CAPITULUM V head PG 816); DN-05 leaves n611-n614 → **n612-n614** with note (CRLF preserved).
 6. **`verify-english 9184`:** note parity clear on all 30 translated chunks. Only English-side errors: **0031** and **0033** frontmatter differ from the Latin twin (`words:` 1511→1510 and 846→848 after the patches; re-copy the frontmatter from the Latin twin). The rest = the 19 untranslated chunks (MISSING). 24 supplied em-dashes noted only.
 - Stamping (mark-sentences + align-sentences --write) still owed after the last stint, as R1.
+
+## Rounds 3–4 DONE (Opus S2, S7, S8, S9; 2026-12-09) — all 49 chunks drafted
+S2 0010–0013 (CH 11–15; 36 notes, 41 [gr:]); S7 0034–0038 (DN 5–9; 56 notes, 75 [gr:]); S8 0039–0044 (DN 10–13, MT, Ep 1–6; 68 notes, 88 [gr:]); S9 0045–0048 (Ep 7–10, Roma; 68 notes, 86 [gr:]). Every leaf n550–n635 read at the plate. Rulings → GLOSSARY § R6. Next: final harmoniser (all 49) ∥ integrator R3; then the letter-exhaustive Latin sweep, stamping, blind reads, build.

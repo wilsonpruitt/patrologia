@@ -125,3 +125,14 @@ The three round-2 TERMS tables (`cruces-S1b.md` § E, `cruces-S4.md` / `reports/
 - *metalepsis* **roman** (E3 row 168 governs).
 - The three flagged leave-as-is items (1111A *diligens*, 1033C *medietatum* "middles", *beneolentia* "fragrance") stand.
 - CH *adunare* / *discretio* first-use notes fall to S2 if the words occur in CH 11–15; otherwise none.
+
+## R6. Rounds 3–4 rulings (Opus coordinator, 2026-12-09; `reports/S2, S7, S8, S9.md`) — binding on the final harmoniser
+- **Standing-equivalent notes say only what holds:** the first-use note names the habitual Greek and, per work, the others the word also renders there ("*invisibilis* here usually renders νοητός, "intelligible" — also ἀθέατος, ἀόρατος"; where *intelligibilis* also renders νοητός in that work, say so). *hostia* = τελετή is **not** a standing equivalent (EH only, and *sacrificium* also renders τελετή at 1187A): per-site `[gr:]` stay.
+- **CH follows E3 wherever its lemma covers the phrase:** *novissimus* **newest** (*ultimus* last; S1b's "last" for *novissimus* changes); *sophia* roman (E3) in every work; *chalcus* italic; *ablatio* "ablation" (card) except where the E3 lemma of the same passage renders otherwise.
+- *potentia* **potency** (*virtus* power). *forma* for κάλλος: one English across S6 and S8 (harmoniser picks after reading both; *forma* "form" unless it collides).
+- **Punctuation follows the Latin:** no question the Latin does not print (0040's two "?" go); Migne's displaced mark (1178A *Non?*) may move to its word, adding nothing.
+- **Supplied words in running text: [ ]** (card rule 2), never ( ); inside a `[nt:]`/`[gr:]`: ( ). S1b's 0004–0009 change.
+- Heads conform line by line to their own Latin (DN XI head vs capitula line: each renders its own Latin).
+- n573 VL 4 → `vl-prose`, `[nt:]` "A conjecture; the codices and the Greek text have γελ γελ γελ." n613 VL 4 stays `vl`.
+- Verse on Rome: the TEI line-break patch before *Nobilibus* is accepted; English verse 1 moves to its own line.
+- Eriugena's recurring misreadings (ἀποφοιτάω *redeuntes*, ἀνήκοος *relinquens*, ἀχανές *tristitia*) stay, each with its `[gr:]` (E14–E18).

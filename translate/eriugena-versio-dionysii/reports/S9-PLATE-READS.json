@@ -1,0 +1,153 @@
+{
+ "work": "9184",
+ "series": "pl",
+ "volume": 122,
+ "scan": "archive.org patrologiaecurs113unkngoog, leaf = (odd column + 77)/2; second witness Google YkVOAAAAYAAJ (PA1179, PA1181, PA1183, PA1187, PA1193) where the archive copy is in doubt",
+ "note": "Stint S9 plate reads, cols 1179–1194C (n628–n635). Proposed for data/plate-reads.json (works.9184.reads) by the coordinator; S9 may not write data/*. Text collated against our TEI on every column of S9's range (1179B–1194C); differences in S9-PENDING-TEI-PATCHES.md. Every VL and NOTA on the eight leaves recovered (S9-PLATE-NOTES.tsv); counts equal FOOT-INVENTORY on every leaf.",
+ "reads": [
+  {
+   "leaf": "n628",
+   "cols": [
+    "1179",
+    "1180"
+   ],
+   "from": "1179B",
+   "to": "1180D",
+   "depth": "read",
+   "layers": [
+    "text collation",
+    "VL",
+    "NOTAE"
+   ],
+   "date": "2026-12-09",
+   "by": "E8 stint S9",
+   "note": "corners read; 1179A (end of Ep. VI) is S8's range and was not re-collated; foot shared with S8 (same rows); archive \"statn\" (1180A) and \"contra ias\" (1180B) are broken sorts, TEI right; NOTA e \"Luc. XXIII\" clear on Google PA1179"
+  },
+  {
+   "leaf": "n629",
+   "cols": [
+    "1181",
+    "1182"
+   ],
+   "from": "1181A",
+   "to": "1182D",
+   "depth": "read",
+   "layers": [
+    "text collation",
+    "VL",
+    "NOTAE"
+   ],
+   "date": "2026-12-09",
+   "by": "E8 stint S9",
+   "note": "corners read; archive \"cum\" at 1181A is a c/e 1-bit artefact (Google PA1181 \"eum\" = TEI); \"principatus ;\" mark unconfirmed, TEI comma stands; NOTA c ends \"LXIV\" (Floss's slip, carried)"
+  },
+  {
+   "leaf": "n630",
+   "cols": [
+    "1183",
+    "1184"
+   ],
+   "from": "1183A",
+   "to": "1184D",
+   "depth": "read",
+   "layers": [
+    "text collation",
+    "VL",
+    "NOTAE"
+   ],
+   "date": "2026-12-09",
+   "by": "E8 stint S9",
+   "note": "corners read; 1184A archive \"antem\" = TEI, Google PA1183 \"autem\": copies disagree, TEI stands (R3), crux; NOTA a \"Levit. I VI\" as printed on both copies"
+  },
+  {
+   "leaf": "n631",
+   "cols": [
+    "1185",
+    "1186"
+   ],
+   "from": "1185A",
+   "to": "1186D",
+   "depth": "read",
+   "layers": [
+    "text collation",
+    "VL",
+    "NOTAE"
+   ],
+   "date": "2026-12-09",
+   "by": "E8 stint S9",
+   "note": "corners read; text = TEI; NOTA g \"Num. XXXV, III Reg. X.\" as printed"
+  },
+  {
+   "leaf": "n632",
+   "cols": [
+    "1187",
+    "1188"
+   ],
+   "from": "1187A",
+   "to": "1188D",
+   "depth": "read",
+   "layers": [
+    "text collation",
+    "VL",
+    "NOTAE"
+   ],
+   "date": "2026-12-09",
+   "by": "E8 stint S9",
+   "note": "corners read; read on the archive copy and Google PA1187 (column slices); patches: 1187A ridebis, → ridebis; · propiciatas → propitiatas · conprehendentem → comprehendentem; \"quaedem\" (1187D) on both copies, not a patch (E12); NOTAE block headed \"NOTA.\""
+  },
+  {
+   "leaf": "n633",
+   "cols": [
+    "1189",
+    "1190"
+   ],
+   "from": "1189A",
+   "to": "1190D",
+   "depth": "read",
+   "layers": [
+    "text collation",
+    "VL",
+    "NOTAE"
+   ],
+   "date": "2026-12-09",
+   "by": "E8 stint S9",
+   "note": "corners read; text = TEI; no NOTAE on the leaf"
+  },
+  {
+   "leaf": "n634",
+   "cols": [
+    "1191",
+    "1192"
+   ],
+   "from": "1191A",
+   "to": "1192D",
+   "depth": "read",
+   "layers": [
+    "text collation",
+    "VL",
+    "NOTAE"
+   ],
+   "date": "2026-12-09",
+   "by": "E8 stint S9",
+   "note": "corners read; text = TEI"
+  },
+  {
+   "leaf": "n635",
+   "cols": [
+    "1193",
+    "1194"
+   ],
+   "from": "1193A",
+   "to": "1194C",
+   "depth": "read",
+   "layers": [
+    "text collation",
+    "VL",
+    "NOTAE"
+   ],
+   "date": "2026-12-09",
+   "by": "E8 stint S9",
+   "note": "corners read (1193 / 1194; running head of the right page already VERSIO AMBIGUORUM S. MAXIMI); read to 1194C only, the seam with 9183 (E6), whose title and NOTAE below the rule were not read; Google PA1193 second witness for the foot; patch: full stop after \"superat\" (1194B verse 8) and the verse break before \"Nobilibus\"; VL 3 printed without its numeral (key 3 in the text at \"alios\"); last line of B's colophon verses broken on both copies"
+  }
+ ]
+}
