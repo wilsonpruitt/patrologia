@@ -1134,3 +1134,16 @@ Binding on the Ep. stints, with §§ 1–23 (DN's §§ 18–23 included: the nam
 - **Ep. 8 (on order):** τάξις order; ἀταξία disorder; ἀναξίως unworthily; θυμός **anger**; ἐπιθυμία desire; ὀργή wrath; ἔλεος mercy; ἀγαθότης goodness; προπέτεια rashness. **Ep. 9 (on symbols):** σύμβολον symbol; συμβολικός symbolic; σοφία Wisdom (as a person in Prov 9, capital); κρατήρ **mixing-bowl**; τράπεζα table; ἄρτος bread; οἶνος wine; μεθή **drunkenness**; ὕπνος sleep; ἐγρήγορσις waking; § 6's *Symbolic Theology* named.
 - **Ep. 7:** ἔκλειψις **eclipse**; σελήνη moon; ἥλιος sun (§ 18); σοφιστής sophist; φιλοσοφία philosophy; ἑλληνικός **Greek** (of the pagan learning; "Hellenic" nowhere).
 - Any recurring word not ruled: choose, keep, list in the report.
+
+## 25. Ep. stint rulings (Opus coordinator, 2026-12-09; `translate/dionysius-ep/reports/S1–S3.md`); binding on the harmoniser
+
+- ἀμοιβή at Ep. 7 p0541.33 (θείων ἀμοιβαὶ πραγμάτων) **alternations**, T note; § 15 "requital" elsewhere.
+- **«»** only for a quotation checked verbatim on disk (§ 22): Amos 5:8, Num 4:15 and Luke 12:37 (Dionysius adds "the King himself") take no «»; S notes cite them ("cf.", "not checked against Swete" where so).
+- ἀπολείπω **leave behind** (transitive, with an object, as MT 1.1); **fall behind** in comparisons (§ 20).
+- ἀφορίζω of persons cut off from communion (Ep. 8, Ep. 10) **set apart**, as EH § 13; of things, limits, definitions **mark off** (§ 19).
+- ἀφίημι **let go** (release, of prisoners and of deeds); Wisdom (Prov 9) **she / her**.
+- τὰ ὅλα **the universe**; **the wholes** only where set against parts (μέρη); τὸ πᾶν the all.
+- προέχω without object **excel** (with an object § 18 "hold beforehand"); στάσις **faction** where it means strife (Ep. 8 p0547.17), as DN's ἀστασίαστος "without faction"; ἀσπάζομαι of a literal greeting **kiss**.
+- ἀγνόημα **error of ignorance** (ἄγνοια ignorance).
+- ἰδιοπραγία of persons **the doing of one's own** (§ 20 "of its own" of things).
+- The stint renderings listed in S1–S3 stand unless the harmoniser finds a collision; S1's ἐρῶν p0537.15 "saying" (future of λέγω) and ἱερέ vocative "sacred Sosipater" confirmed.
