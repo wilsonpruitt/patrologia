@@ -810,3 +810,30 @@ Binding on S4–S6; the harmoniser brings dn-001–012 to these rows by lemma.
 | δοξάζω; κυρεία; δυναστεία | hold (an opinion); dominion; sovereignty | δυνάστης Sovereign (§ 18) |
 | ἀπειρόνικος | untried in victory (ἄπειρος "inexperienced", not "infinite"), T note | |
 | ἑλικοειδής | spiral | image check p0458.40 |
+
+## 21. DN harmoniser's decisions (harmoniser, 2026-12-09; `translate/dionysius-dn/HARMONISE.md`): renderings the stints split on that no earlier § ruled
+
+| Greek | English | note |
+|---|---|---|
+| ἀμετάβολος | immutable | the μεταβολή family (§ 19); ἀμετάβλητος also "immutable" (dn-018), left |
+| γλίχομαι | be eager for | off ποθέω crave (§ 20) |
+| διαιρετικός | dividing | διαίρεσις division |
+| ἀγαπητός | beloved | S1/S2 over S3 "loved" |
+| συλλαμβάνω; συνειλημμένως; προσυλλαμβάνω | take together; in a way taken together; take together beforehand | off καταλαμβάνω comprehend (§ 20) |
+| περιληπτικός; περιληπτικῶς | embracing; embracingly | follows περιλαμβάνω embrace (§ 20); ἀπερίληπτος stays incomprehensible, ἀκατάληπτος inapprehensible |
+| λέξις (pl.) | dictions | |
+| ἀσύμμετρος; ἀσυμμετρία | incommensurate; want of due measure | privatives of σύμμετρος / συμμετρία (§ 19) |
+| διεξοδικός | detailed | adjective of διεξοδικῶς in detail (§ 20) |
+| ὑπερεκτείνω | stretch out over | off ὑπερτείνω overstretch, and off "beyond" (ἐπέκεινα, § 1) |
+| τὸ προεῖναι | to be before | follows ὁ προών he who is before (§ 20) |
+| καταδεέστερος; ὁμόστοιχος | inferior; of the same row | ch. 4 read as one (S2) |
+| ἐγκόσμιος | intramundane | beside ὑπερκόσμιος supermundane, περικόσμιος circummundane |
+| ἀκραιφνής | unalloyed | |
+| ἀπαναίνομαι | refuse | off ἄρνησις disowning (§ 20) |
+| συνοπτικός | synoptic | |
+| φορά | transport | |
+| ἐπίνοια | notion | ἐπινοέω devise (§ 20); the noun is not moved |
+
+**Flagged, not ruled (a corpus-wide call):** πλάττω and its compounds (πλάσις, διαπλάττω, περιπλάττω, θεοπλαστία; ἱερόπλαστος §§ 4, 10) and δημιουργ- (§ 19) both take "fashion" in English; ἀναπληρόω (§ 12) and ἐμπίπλημι (§ 19) both take "fill full".
+
+**§ 21 addenda (coordinator, after the DN harmoniser):** πλάττω and compounds (διαπλάττω, πλάσις) **mould / moulding** (as CH's περιπλάττω "mould round"), so "fashion" is δημιουργ- alone; swept dn-001 ×2, dn-004, dn-018 ×2, dn-019 · ἀμετάβολος **unchangeable** (ἀμετάβλητος immutable); swept dn-001, dn-016, dn-017 · ἐμπίπλημι **fill up** (ἀναπληρόω fill full, § 12); swept dn-007 · names read as the thing defined stay lower case ("the divine justice", dn-017) · the harmoniser's stiff renderings at p0409.06 and p0434.22 and the dn-022 p0491.25–30 recast stand for the blind readers to test.
