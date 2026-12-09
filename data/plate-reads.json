@@ -33938,6 +33938,46 @@
      "stint": "S1b"
     },
     {
+     "from": "1061",
+     "to": "1062",
+     "depth": "full",
+     "date": "2026-12-09",
+     "page": "n569",
+     "source": "archive n569 + Princeton PA1061, corners 1061/1062.",
+     "found": "VL 1–7 + NOTAE a, b = inventory (7 / a, b). No text difference (innumeris, Ipsa aqua, taxiarchiae, Ierarchiis, Et sedere vidit confirmed).",
+     "stint": "S2"
+    },
+    {
+     "from": "1063",
+     "to": "1064",
+     "depth": "full",
+     "date": "2026-12-09",
+     "page": "n570",
+     "source": "archive n570 + Princeton PA1063, corners 1063/1064 (archive corners garbled but consistent).",
+     "found": "VL 1–4 + NOTA a = inventory (4 / a). VL 3 is keyed in the CAPITULUM XIV head. No text difference (multificum, subtus facies, seipsum movens confirmed).",
+     "stint": "S2"
+    },
+    {
+     "from": "1065",
+     "to": "1066",
+     "depth": "full",
+     "date": "2026-12-09",
+     "page": "n571",
+     "source": "archive n571 + Princeton PA1065, corners 1065/1066.",
+     "found": "VL 1–8 + NOTAE a, b = inventory (8 / a, b). VL 7 siglum 'DH' on both copies; VL 8 prints 'continuate'. 1065C 'pro rietatem': the p is missing on both copies (Migne's own dropped sort), so no patch (E12). 'visibilibus' (1065D) and 'sunt, fiunt ad actionem propriam' (1066A) confirmed.",
+     "stint": "S2"
+    },
+    {
+     "from": "1067",
+     "to": "1068",
+     "depth": "full",
+     "date": "2026-12-09",
+     "page": "n572",
+     "source": "archive n572 + Princeton PA1067, corners 1067/1068.",
+     "found": "VL 1–5 + NOTAE a–g = inventory (5 / a–g); NOTA d runs on into the right column without a letter; NOTA e prints clean. TEI 'transeundem … rescrationem' (1068C) / plate 'transeundum … reserationem' on both copies: patch proposed. 'angustae', 'oppositionem', 'aëris' (diaeresis) and 'rubeas auriforme' are the plate's readings, carried with cruces. VL 2 reads 'rectacque' (c/e indistinct), recorded as 'rectaeque'.",
+     "stint": "S2"
+    },
+    {
      "leaf": "n573",
      "cols": [
       "1069",
@@ -33954,6 +33994,16 @@
      "date": "2026-12-09",
      "page": "n573",
      "stint": "S3"
+    },
+    {
+     "from": "1069",
+     "to": "1070",
+     "depth": "full",
+     "date": "2026-12-09",
+     "page": "n573",
+     "source": "archive n573 + Princeton PA1069, corners 1069/1070 (the archive left corner is clipped, so they were read on PA1069); S2 collated 1069A–1070C (chunk 0013). VL 1–7 and NOTAE a–e were recovered by S3 and placed by S2.",
+     "found": "TEI drops the Hebrew הגלגל at 1070A (keys 4 and c follow it on the plate): patch proposed. TEI 'memoriam:' / plate 'memoriam ?' on both copies (1070B): patch proposed. The explicit prints as run-in italic prose. No other difference.",
+     "stint": "S2"
     },
     {
      "leaf": "n574",
@@ -34730,6 +34780,422 @@
      "note": "corners read; only 1147A (CAPITULUM V head) in S6 chunk 0033; rest of the leaf collated and its notes recorded for S7",
      "stint": "S6",
      "page": "n612"
+    },
+    {
+     "leaf": "n612",
+     "from": "1147B",
+     "to": "1148D",
+     "depth": "read",
+     "layers": [
+      "text collation",
+      "VL",
+      "NOTAE"
+     ],
+     "date": "2026-12-09",
+     "by": "E8 stint S7",
+     "note": "corners read; text collated 1147B–1148D (S7 range; 1147A and the head are S6s read). VL 2–6 and NOTA a were recovered by S6 and placed by S7, not re-read",
+     "page": "n612",
+     "stint": "S7"
+    },
+    {
+     "leaf": "n613",
+     "from": "1149A",
+     "to": "1150D",
+     "depth": "read",
+     "layers": [
+      "text collation",
+      "VL",
+      "NOTAE"
+     ],
+     "date": "2026-12-09",
+     "by": "E8 stint S7",
+     "note": "corners read",
+     "page": "n613",
+     "stint": "S7"
+    },
+    {
+     "leaf": "n614",
+     "from": "1151A",
+     "to": "1152D",
+     "depth": "read",
+     "layers": [
+      "text collation",
+      "VL",
+      "NOTAE"
+     ],
+     "date": "2026-12-09",
+     "by": "E8 stint S7",
+     "note": "corners read; VL 2 key glyph damaged, placed from the span",
+     "page": "n614",
+     "stint": "S7"
+    },
+    {
+     "leaf": "n615",
+     "from": "1153A",
+     "to": "1154D",
+     "depth": "read",
+     "layers": [
+      "text collation",
+      "VL",
+      "NOTAE"
+     ],
+     "date": "2026-12-09",
+     "by": "E8 stint S7",
+     "note": "corners read; gathering signature 37 at foot",
+     "page": "n615",
+     "stint": "S7"
+    },
+    {
+     "leaf": "n616",
+     "from": "1155A",
+     "to": "1156D",
+     "depth": "read",
+     "layers": [
+      "text collation",
+      "VL",
+      "NOTAE"
+     ],
+     "date": "2026-12-09",
+     "by": "E8 stint S7",
+     "note": "corners read",
+     "page": "n616",
+     "stint": "S7"
+    },
+    {
+     "leaf": "n617",
+     "from": "1157A",
+     "to": "1158D",
+     "depth": "read",
+     "layers": [
+      "text collation",
+      "VL",
+      "NOTAE"
+     ],
+     "date": "2026-12-09",
+     "by": "E8 stint S7",
+     "note": "corners read",
+     "page": "n617",
+     "stint": "S7"
+    },
+    {
+     "leaf": "n618",
+     "from": "1159A",
+     "to": "1160D",
+     "depth": "read",
+     "layers": [
+      "text collation",
+      "VL",
+      "NOTAE"
+     ],
+     "date": "2026-12-09",
+     "by": "E8 stint S7",
+     "note": "corners read; CAPITULUM IX head read at 1000 px (magno)",
+     "page": "n618",
+     "stint": "S7"
+    },
+    {
+     "leaf": "n619",
+     "from": "1161A",
+     "to": "1162D",
+     "depth": "read",
+     "layers": [
+      "text collation",
+      "VL",
+      "NOTAE"
+     ],
+     "date": "2026-12-09",
+     "by": "E8 stint S7",
+     "note": "corners read",
+     "page": "n619",
+     "stint": "S7"
+    },
+    {
+     "leaf": "n620",
+     "from": "1163A",
+     "to": "1163B",
+     "depth": "read",
+     "layers": [
+      "text collation",
+      "VL",
+      "NOTAE"
+     ],
+     "date": "2026-12-09",
+     "by": "E8 stint S7",
+     "note": "corners read; S7 range ends at 1163B (CAPITULUM IX end). VL 1 is S7's. VL 2–4 and NOTAE a–b were read as foot text only, and their anchors were left to S8",
+     "page": "n620",
+     "stint": "S7"
+    },
+    {
+     "leaf": "n620",
+     "from": "1163A",
+     "to": "1164D",
+     "depth": "read",
+     "layers": [
+      "text collation",
+      "VL",
+      "NOTAE"
+     ],
+     "date": "2026-12-09",
+     "by": "E8 stint S8",
+     "note": "corners read; 1163A–B is S7's range (VL 1 recorded as shared); DN XI head copies disagree (seipsum archive / seipsam Google)",
+     "page": "n620",
+     "stint": "S8"
+    },
+    {
+     "leaf": "n621",
+     "from": "1165A",
+     "to": "1166D",
+     "depth": "read",
+     "layers": [
+      "text collation",
+      "VL",
+      "NOTAE"
+     ],
+     "date": "2026-12-09",
+     "by": "E8 stint S8",
+     "note": "corners read",
+     "page": "n621",
+     "stint": "S8"
+    },
+    {
+     "leaf": "n622",
+     "from": "1167A",
+     "to": "1168D",
+     "depth": "read",
+     "layers": [
+      "text collation",
+      "VL",
+      "NOTAE"
+     ],
+     "date": "2026-12-09",
+     "by": "E8 stint S8",
+     "note": "corners read",
+     "page": "n622",
+     "stint": "S8"
+    },
+    {
+     "leaf": "n623",
+     "from": "1169A",
+     "to": "1170D",
+     "depth": "read",
+     "layers": [
+      "text collation",
+      "VL",
+      "NOTAE"
+     ],
+     "date": "2026-12-09",
+     "by": "E8 stint S8",
+     "note": "corners read",
+     "page": "n623",
+     "stint": "S8"
+    },
+    {
+     "leaf": "n624",
+     "from": "1171A",
+     "to": "1172D",
+     "depth": "read",
+     "layers": [
+      "text collation",
+      "VL",
+      "NOTAE"
+     ],
+     "date": "2026-12-09",
+     "by": "E8 stint S8",
+     "note": "corners read",
+     "page": "n624",
+     "stint": "S8"
+    },
+    {
+     "leaf": "n625",
+     "from": "1173A",
+     "to": "1174D",
+     "depth": "read",
+     "layers": [
+      "text collation",
+      "VL",
+      "NOTAE"
+     ],
+     "date": "2026-12-09",
+     "by": "E8 stint S8",
+     "note": "corners read; MT 3 head ἀποφατικαί/ὶ read at native resolution (no breathing; accent slope open at 1-bit)",
+     "page": "n625",
+     "stint": "S8"
+    },
+    {
+     "leaf": "n626",
+     "from": "1175A",
+     "to": "1176D",
+     "depth": "read",
+     "layers": [
+      "text collation",
+      "VL",
+      "NOTAE"
+     ],
+     "date": "2026-12-09",
+     "by": "E8 stint S8",
+     "note": "corners read",
+     "page": "n626",
+     "stint": "S8"
+    },
+    {
+     "leaf": "n627",
+     "from": "1177A",
+     "to": "1178D",
+     "depth": "read",
+     "layers": [
+      "text collation",
+      "VL",
+      "NOTAE"
+     ],
+     "date": "2026-12-09",
+     "by": "E8 stint S8",
+     "note": "corners read; ἐπέκεινα at 1177D read at 3×",
+     "page": "n627",
+     "stint": "S8"
+    },
+    {
+     "leaf": "n628",
+     "from": "1179A",
+     "to": "1180D",
+     "depth": "read",
+     "layers": [
+      "text collation",
+      "VL",
+      "NOTAE"
+     ],
+     "date": "2026-12-09",
+     "by": "E8 stint S8",
+     "note": "corners read; 1179A (Ep. VI) is S8's; 1179B–1180D is S9's range, its 3 VL and 6 NOTAE recorded as shared",
+     "page": "n628",
+     "stint": "S8"
+    },
+    {
+     "leaf": "n628",
+     "from": "1179B",
+     "to": "1180D",
+     "depth": "read",
+     "layers": [
+      "text collation",
+      "VL",
+      "NOTAE"
+     ],
+     "date": "2026-12-09",
+     "by": "E8 stint S9",
+     "note": "corners read; 1179A (end of Ep. VI) is S8's range and was not re-collated; foot shared with S8 (same rows); archive \"statn\" (1180A) and \"contra ias\" (1180B) are broken sorts, TEI right; NOTA e \"Luc. XXIII\" clear on Google PA1179",
+     "page": "n628",
+     "stint": "S9"
+    },
+    {
+     "leaf": "n629",
+     "from": "1181A",
+     "to": "1182D",
+     "depth": "read",
+     "layers": [
+      "text collation",
+      "VL",
+      "NOTAE"
+     ],
+     "date": "2026-12-09",
+     "by": "E8 stint S9",
+     "note": "corners read; archive \"cum\" at 1181A is a c/e 1-bit artefact (Google PA1181 \"eum\" = TEI); \"principatus ;\" mark unconfirmed, TEI comma stands; NOTA c ends \"LXIV\" (Floss's slip, carried)",
+     "page": "n629",
+     "stint": "S9"
+    },
+    {
+     "leaf": "n630",
+     "from": "1183A",
+     "to": "1184D",
+     "depth": "read",
+     "layers": [
+      "text collation",
+      "VL",
+      "NOTAE"
+     ],
+     "date": "2026-12-09",
+     "by": "E8 stint S9",
+     "note": "corners read; 1184A archive \"antem\" = TEI, Google PA1183 \"autem\": copies disagree, TEI stands (R3), crux; NOTA a \"Levit. I VI\" as printed on both copies",
+     "page": "n630",
+     "stint": "S9"
+    },
+    {
+     "leaf": "n631",
+     "from": "1185A",
+     "to": "1186D",
+     "depth": "read",
+     "layers": [
+      "text collation",
+      "VL",
+      "NOTAE"
+     ],
+     "date": "2026-12-09",
+     "by": "E8 stint S9",
+     "note": "corners read; text = TEI; NOTA g \"Num. XXXV, III Reg. X.\" as printed",
+     "page": "n631",
+     "stint": "S9"
+    },
+    {
+     "leaf": "n632",
+     "from": "1187A",
+     "to": "1188D",
+     "depth": "read",
+     "layers": [
+      "text collation",
+      "VL",
+      "NOTAE"
+     ],
+     "date": "2026-12-09",
+     "by": "E8 stint S9",
+     "note": "corners read; read on the archive copy and Google PA1187 (column slices); patches: 1187A ridebis, → ridebis; · propiciatas → propitiatas · conprehendentem → comprehendentem; \"quaedem\" (1187D) on both copies, not a patch (E12); NOTAE block headed \"NOTA.\"",
+     "page": "n632",
+     "stint": "S9"
+    },
+    {
+     "leaf": "n633",
+     "from": "1189A",
+     "to": "1190D",
+     "depth": "read",
+     "layers": [
+      "text collation",
+      "VL",
+      "NOTAE"
+     ],
+     "date": "2026-12-09",
+     "by": "E8 stint S9",
+     "note": "corners read; text = TEI; no NOTAE on the leaf",
+     "page": "n633",
+     "stint": "S9"
+    },
+    {
+     "leaf": "n634",
+     "from": "1191A",
+     "to": "1192D",
+     "depth": "read",
+     "layers": [
+      "text collation",
+      "VL",
+      "NOTAE"
+     ],
+     "date": "2026-12-09",
+     "by": "E8 stint S9",
+     "note": "corners read; text = TEI",
+     "page": "n634",
+     "stint": "S9"
+    },
+    {
+     "leaf": "n635",
+     "from": "1193A",
+     "to": "1194C",
+     "depth": "read",
+     "layers": [
+      "text collation",
+      "VL",
+      "NOTAE"
+     ],
+     "date": "2026-12-09",
+     "by": "E8 stint S9",
+     "note": "corners read (1193 / 1194; running head of the right page already VERSIO AMBIGUORUM S. MAXIMI); read to 1194C only, the seam with 9183 (E6), whose title and NOTAE below the rule were not read; Google PA1193 second witness for the foot; patch: full stop after \"superat\" (1194B verse 8) and the verse break before \"Nobilibus\"; VL 3 printed without its numeral (key 3 in the text at \"alios\"); last line of B's colophon verses broken on both copies",
+     "page": "n635",
+     "stint": "S9"
     }
    ],
    "pg3_greek_checks": {

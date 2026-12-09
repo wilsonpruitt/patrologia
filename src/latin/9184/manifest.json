@@ -9,7 +9,7 @@
   "volume": 122,
   "colFirst": "1025",
   "colLast": "1194C",
-  "sourceWords": 56104,
+  "sourceWords": 56102,
   "sourceNotes": 0,
   "sourcePbMarks": 671,
   "chunkCount": 49,
@@ -312,7 +312,7 @@
       "heads": [
         "CAPITULUM XV. *Quae sint formativae angelicarum virtutum imagines.*"
       ],
-      "words": 1769,
+      "words": 1770,
       "noteCount": 0,
       "incipit": "Fer quod restat, remittentes nostrum, si videtur, intellectualem"
     },
@@ -801,7 +801,7 @@
       "heads": [
         "CAPITULUM VII. *De sapientia, intellectu, ratione, veritate, fide.*"
       ],
-      "words": 1324,
+      "words": 1323,
       "noteCount": 0,
       "incipit": "Fer autem, si videtur, optimam et aeternam vitam,"
     },
@@ -841,7 +841,7 @@
       "colFirst": "1160B",
       "colLast": "1163B",
       "heads": [
-        "CAPITULUM IX. *De maqno, parvo, eodem, altero, simili, dissimili, statu, motu, aequalitate.*"
+        "CAPITULUM IX. *De magno, parvo, eodem, altero, simili, dissimili, statu, motu, aequalitate.*"
       ],
       "words": 1173,
       "noteCount": 0,
@@ -929,7 +929,7 @@
         "SANCTI DIONYSII AREOPAGITAE LIBER QUARTUS DE MYSTICA THEOLOGIA.",
         "INCIPIUNT CAPITULA DE MYSTICA THEOLOGIA."
       ],
-      "words": 1058,
+      "words": 1057,
       "noteCount": 0,
       "incipit": "Tanta et de his. In hoc autem residuum,"
     },
@@ -950,7 +950,7 @@
       "heads": [
         "CAPITULUM I. *De mystica theologia* .",
         "CAPITULUM II. *Quomodo oportet et uniri et hymnos referre omnium causali et super omnia.*",
-        "CAPITULUM III. *Quae sunt* καταφατικαὶ *theologiae, quae* ἀποφατικαἰ .",
+        "CAPITULUM III. *Quae sunt* καταφατικαὶ *theologiae, quae* ἀποφατικαὶ .",
         "CAPITULUM IV. *Quia nihil sensibilium omnis sensibilis per excellentiam causalis.*"
       ],
       "words": 1055,
@@ -981,7 +981,7 @@
         "V. *Dorotheo ministro.*",
         "VI. *Sosipatro sacerdoti.*"
       ],
-      "words": 937,
+      "words": 936,
       "noteCount": 0,
       "incipit": "Iterum autem ascendentes dicamus, ὢν neque anima est,"
     },
@@ -1072,15 +1072,15 @@
   ],
   "plateNotes": {
     "source": "data/plate-notes/9184.tsv",
-    "rows": 929,
-    "injected": 929,
+    "rows": 1147,
+    "injected": 1147,
     "byLayer": {
       "cn": 0,
-      "vl": 707,
-      "fn": 209,
-      "vl-prose": 13
+      "vl": 856,
+      "fn": 273,
+      "vl-prose": 18
     },
-    "trimmedAnchor": 5,
+    "trimmedAnchor": 7,
     "headAnchored": 0,
     "skipped": 0,
     "sequenceOk": true

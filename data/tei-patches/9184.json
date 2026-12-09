@@ -1,5 +1,5 @@
 {
-    "note": "Corrections to the Corpus Corporum TEI for 9184 (Eriugena, Versio operum S. Dionysii, PL 122), applied by chunk-work.mjs BEFORE the transform. Corrections to the DIGITIZATION only. Merged 2026-12-09 from stints S1a (8), S3 (10), S5 (3); round 2 (integrator R2): S1b 4, S4 15, S6 10; all accepted by the coordinator (GLOSSARY R1). Not patched (the plate's own, crux only): see reports/*PENDING-TEI-PATCHES*.md 'Not patches'; CH capitula 1035-1036 left as scrambled in the TEI (English in plate order, anchors in the Latin's order, R1).",
+    "note": "Corrections to the Corpus Corporum TEI for 9184 (Eriugena, Versio operum S. Dionysii, PL 122), applied by chunk-work.mjs BEFORE the transform. Corrections to the DIGITIZATION only. Merged 2026-12-09 from stints S1a (8), S3 (10), S5 (3); round 2 (integrator R2): S1b 4, S4 15, S6 10; round 3 (integrator R3): S2 4, S7 8, S8 5, S9 5 (not patched: copies disagree at 1164D, 1184A; 1172B/1176D scrambled lists, R1); all accepted by the coordinator (GLOSSARY R1). Not patched (the plate's own, crux only): see reports/*PENDING-TEI-PATCHES*.md 'Not patches'; CH capitula 1035-1036 left as scrambled in the TEI (English in plate order, anchors in the Latin's order, R1).",
     "patches": [
         {
             "work": "9184 Versio operum S. Dionysii (PL 122)",
@@ -350,6 +350,160 @@
             "find": "etoquia",
             "replace": "eloquia",
             "why": "PLATE READ n611: eloquia. Stint S6; filed by integrator R2."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1060B",
+            "find": "virtute relinquuntur ultima.\nMedia",
+            "replace": "virtute relinquuntur ultimi.\nMedia",
+            "why": "PLATE READ n568 + Princeton PA1059: ultimi on both copies (t broken on the archive copy); masculine plural, as the Greek οἱ τελευταῖοι. Stint S2 (reports/S2-PENDING-TEI-PATCHES.md, R3 integration)."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1068C",
+            "find": "transeundem in sanctam rescrationem",
+            "replace": "transeundum in sanctam reserationem",
+            "why": "PLATE READ n572 + Princeton PA1067: both copies print transeundum and reserationem (TEI e/u, c/e are OCR confusions). Stint S2."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1070A",
+            "find": "ut ait theologus,   .",
+            "replace": "ut ait theologus, הגלגל.",
+            "why": "TEXT LOST FROM THE DIGITIZATION. PLATE READ n573 + Princeton PA1069: the plate prints the Hebrew word (pointed; points not reproduced) after 'theologus,', followed by keys 4 and c. S3 reported the drop; S2 restored. The n573 VL 4 / NOTA c anchors in data/plate-notes/9184.tsv follow the word (order 4, c)."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1070B",
+            "find": "fecimus memoriam: respondemus",
+            "replace": "fecimus memoriam ? respondemus",
+            "why": "PLATE READ n573 + Princeton PA1069: question mark on both copies, set with Migne's French space. Stint S2."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1149D",
+            "find": "ex ante\noute esse",
+            "replace": "ex ante\nonte esse",
+            "why": "PLATE READ n613: onte (ὄντος); TEI oute is an OCR error. Stint S7."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1151B",
+            "find": "Proinde\net ipsum aeternam,",
+            "replace": "Proinde\net ipsum aeternum,",
+            "why": "PLATE READ n614: aeternum. Stint S7."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1152B",
+            "find": "quae seeundum\nnos est",
+            "replace": "quae secundum\nnos est",
+            "why": "PLATE READ n614: secundum (e/c OCR). Stint S7."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1154C",
+            "find": "existentia discens discens novit",
+            "replace": "existentia discens novit",
+            "why": "PLATE READ n615: one discens; the TEI doubles it (dittography). Stint S7."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1156B",
+            "find": "scientiae, hoc est,\nomnium ipsam",
+            "replace": "scientiae, hoc est\nomnium ipsam",
+            "why": "PLATE READ n616: hoc est omnium at a line end with no comma (weak, filed as proposed by S7; the English keeps 'that is,' either way). Stint S7."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1157B",
+            "find": "ipsa permittexte\neis",
+            "replace": "ipsa permittente\neis",
+            "why": "PLATE READ n617: permittente (n worn). Stint S7."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1160A",
+            "find": "De maqno, parvo",
+            "replace": "De magno, parvo",
+            "why": "PLATE READ n618 (1000 px): De magno, parvo. The head also reaches heads[]. Stint S7."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1163A",
+            "find": "dicendum, acquum Deum",
+            "replace": "dicendum, aequum Deum",
+            "why": "PLATE READ n620: aequum. Stint S7."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1165C",
+            "find": "in unitatem super intellectum",
+            "replace": "in unitatem super intellectam",
+            "why": "PLATE READ n621, both copies (Google PA1165 the same): intellectam. Stint S8."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1172A",
+            "find": "aut ex\npositionem eorum",
+            "replace": "aut expositionem eorum",
+            "why": "PLATE READ n624: aut ex-|positionem, a hyphen at the line end; closed up to expositionem. Stint S8."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1174C",
+            "find": "quae</hi> <foreign xml:lang=\"greek\">ἀποφατικαἰ</foreign>",
+            "replace": "quae</hi> <foreign xml:lang=\"greek\">ἀποφατικαὶ</foreign>",
+            "why": "PLATE READ n625: final iota; ἀποφατικαὶ as the TEI's own capitula line prints it. ⚠ Acute vs grave not settleable at 1-bit; no smooth breathing on the plate. Stint S8."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1177D",
+            "find": "επεκεινα",
+            "replace": "ἐπέκεινα",
+            "why": "PLATE READ n627 (3x): ἐπέκεινα with smooth breathing and acute; the TEI lost the diacritics (1178B/D print it accented). Stint S8."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1178D",
+            "find": "super intelligentiam cogno\nscens",
+            "replace": "super intelligentiam cognoscens",
+            "why": "PLATE READ n627: cogno | scens at a line break with no hyphen; closed up. Stint S8."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1187A",
+            "find": "et non ridebis,\n<pb n=\"1187A\"/>",
+            "replace": "et non ridebis;\n<pb n=\"1187A\"/>",
+            "why": "PLATE READ n632, both copies (Google PA1187): a semicolon (R3: the plate's point governs). Stint S9."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1187A",
+            "find": "orationes sacras et propiciatas",
+            "replace": "orationes sacras et propitiatas",
+            "why": "PLATE READ n632, both copies: propitiatas. Stint S9."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1187A",
+            "find": "Deum\nsalvatorem conprehendentem",
+            "replace": "Deum\nsalvatorem comprehendentem",
+            "why": "PLATE READ n632, both copies: comprehendentem. Stint S9."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1194B",
+            "find": "te nimium superat</l>",
+            "replace": "te nimium superat.</l>",
+            "why": "PLATE READ n635 + Google PA1193: full stop after superat (R3 precedent, 1053C). Stint S9."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1194A",
+            "find": "et his, qui tecum sunt, trades?\n<l>Nobilibus quondam",
+            "replace": "et his, qui tecum sunt, trades?</p>\n<p>\n<l>Nobilibus quondam",
+            "why": "PLATE READ n635: the prose ends at trades ᵃ? and Nobilibus quondam fueras constructa patronis is verse 1 on its own line, Subdita indented under it. The break gives the poem its sixteen lines. Stint S9."
         }
     ]
 }
