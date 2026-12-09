@@ -1,0 +1,12 @@
+chunk	work	first	last	pdf	cols	greek_words_hyphen_joined	greek_tokens_scaffold_ish	non_dionysian_lines_inside_range (drop at build)	sections
+title	Complete title block (hand-set at build; restored lines)	p-0533:0	p-0533:0	533	1065-1066	3	3	ΤΟΥ ΕΝ ΑΓΙΟΙΣ / ΔΙΟΝΥΣΙΟΥ ΑΡΕΟΠΑΓΙΤΟΥ lost by Kraken (RESTORED-LINES); line 3 ΕΠΙΣΤΟΛΑΙ. is p0533.03 (patched)	
+ep-1	Ep. I · head p0533.06 · address Γαίῳ θεραπευτῇ	p-0533:6	p-0533:24	0533	1065-1066	115	118	p0533.08-09 Latin address twin and synopsis head (junk)	none (Migne § numerals are Latin only, not in text/)
+ep-2	Ep. II · head p0534.01 · address τῷ αὐτῷ Γαίῳ	p-0534:1	p-0535:8	0534-0535	1067-1070	89	90	p0534.02-03 Latin head/address; p0534.09 «VARIAE LECTIONES»	none (Migne § numerals are Latin only, not in text/)
+ep-3	Ep. III · head p0535.09 · address τῷ αὐτῷ Γαίῳ (shorter)	p-0535:9	p-0535:25	0535	1069-1070	84	87	p0535.10, .12-14 Latin head, address, synopsis	none (Migne § numerals are Latin only, not in text/)
+ep-4	Ep. IV · head p0536.03 · address τῷ αὐτῷ Γαίῳ	p-0536:3	p-0536:32	0536	1071-1072	196	204	p0536.04 Latin address twin	none (Migne § numerals are Latin only, not in text/)
+ep-5	Ep. V · head p0537.03 · address Δωροθέῳ λειτουργῷ (address LOST by Kraken, restored)	p-0537:3	p-0538:6	0537-0538	1073-1076	144	150	p0537.04-06 Latin head, synopsis; p0538.07-08 junk after span	none (Migne § numerals are Latin only, not in text/)
+ep-6	Ep. VI · head p0539.02 · address Σωσιπάτρῳ ἱερεῖ	p-0539:2	p-0539:14	0539	1077-1078	87	89	p0539.15-16 junk after (outside)	none (Migne § numerals are Latin only, not in text/)
+ep-7	Ep. VII · head p0539.18 · address Πολυκάρπῳ ἱεράρχῃ	p-0539:18	p-0541:39	0539-0541	1077-1082	764	793	p0539.19 Latin address twin	none (Migne § numerals are Latin only, not in text/)
+ep-8	Ep. VIII · head p0542.04 · address Δημοφίλῳ θεραπευτῇ (+ subtitle Περὶ ἰδιοπραγίας καὶ χρηστότητος)	p-0542:4	p-0550:48	0542-0550	1083-1100	2912	3025	p0542.07 «SYNOPSIS»; p0548.25, p0549.21 § numeral remnants	none (Migne § numerals are Latin only, not in text/)
+ep-9	Ep. IX · head p0552.03 · address Τίτῳ ἱεράρχῃ (+ italic subtitle Ἐρωτήσαντι …)	p-0552:3	p-0557:31	0552-0557	1103-1114	1937	2017	p0552.04, .06 Latin; .10-12 synopsis; p0552.01 Cordier Greek quotation (before span)	none (Migne § numerals are Latin only, not in text/)
+ep-10	Ep. X · head p0559.03 · address Ἰωάννῃ θεολόγῳ … κατὰ Πάτμον τὴν νῆσον (3 lines)	p-0559:3	p-0560:8	0559-0560	1117-1120	285	296	p0559.05, .07 Latin address twins	none (Migne § numerals are Latin only, not in text/)

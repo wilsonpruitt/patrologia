@@ -47,6 +47,7 @@ WORKS = {  # work -> (column map, copyA djvu xml)
     'dionysius-ch': ('data/pg-column-maps/pg003.json', None),  # Kraken base, PG 3 pdf pp. 60–185 (De caelesti hierarchia), copied from raw/kraken/pg-003 (2026-12-08)
     'dionysius-eh': ('data/pg-column-maps/pg003.json', None),  # Kraken base, PG 3 pdf pp. 185–292 (De ecclesiastica hierarchia), copied from raw/kraken/pg-003 (2026-12-08)
     'dionysius-dn': ('data/pg-column-maps/pg003.json', None),  # Kraken base, PG 3 pdf pp. 293–498 (De divinis nominibus), copied from raw/kraken/pg-003 (2026-12-09); ⚠ leaf swap pdf 321–324 (reading order 320,322,321,324,323,325), see pg003.json scanDefects
+    'dionysius-ep': ('data/pg-column-maps/pg003.json', None),  # Kraken base, PG 3 pdf pp. 533–560 (Epistulae I–X), copied from raw/kraken/pg-003 (2026-12-09); Ep. XI (Latin only, p560@39–561) not ours
 }
 
 SRC = None

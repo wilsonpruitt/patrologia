@@ -1124,3 +1124,13 @@ S5 ἀλλοίωσις "change" (alteration, § 22), ἑτεροίωσις "alte
 στοιχειωτικός "elemental" (element-forming, § 20), αὐτὸ τὸ εἶναι "being itself" (to be itself, § 20), προεπινοέω "conceive beforehand" (devise beforehand, § 20).
 
 **Checked against the chunks (drafter, 2026-12-09):** 117 lemma groups by a per-chunk count of Greek hits in the scaffolds against the English in `dn-0NN.en.md` (every disagreement read at its site), and 13 more site by site (the split rows, χωρέω, ἐξίσταμαι, παγκρατορικός, ἀφοριστικός, ἄφθονος). Two places disagreed with the decisions at the head of this section (dn-006 p0349.43 ἀδρανεία "inertness", dn-014 p0411.44 φρουρούμενα "kept"); the fixer corrected both, and every row now matches what the chunks print.
+
+## 24. Ep. rulings, before the stints (Opus coordinator, 2026-12-09; `translate/dionysius-ep/CENSUS.md`)
+
+Binding on the Ep. stints, with §§ 1–23 (DN's §§ 18–23 included: the names, evil, procession; § 22's sharpened § 9).
+- **Heads and addresses:** «ΕΠΙΣΤΟΛΗ Αʹ.» → **LETTER 1**; the address in italic as the Greek: Γαΐῳ θεραπευτῇ **To Gaius, a Therapeut** (§ 13 θεραπευτής); Δωροθέῳ λειτουργῷ **To Dorotheus, minister**; Σωσιπάτρῳ ἱερεῖ **To Sosipater, priest**; Πολυκάρπῳ ἱεράρχῃ **To Polycarp, hierarch**; Δημοφίλῳ θεραπευτῇ **To Demophilus, a Therapeut**; Τίτῳ ἱεράρχῃ **To Titus, hierarch**; Ἰωάννῃ θεολόγῳ ἀποστόλῳ καὶ εὐαγγελιστῇ **To John the theologian, apostle and evangelist** (θεολόγος as § 4: "theologian"). The Greek column keeps the plate's heads as printed (Ep. III «Γ.» without the prime).
+- **Address:** one addressee **thou** (§ 7), every letter.
+- **Persons and places, as English usage:** Apollophanes, Heliopolis, Carpus, Crete, Patmos, Uzziah (LXX Ὀζίας: "Uzziah", T note at first use with the Greek), Moses, Elijah, Peter, Paul, Timothy, Clement; ἡ Αἴγυπτος Egypt; P notes at first mention.
+- **Ep. 8 (on order):** τάξις order; ἀταξία disorder; ἀναξίως unworthily; θυμός **anger**; ἐπιθυμία desire; ὀργή wrath; ἔλεος mercy; ἀγαθότης goodness; προπέτεια rashness. **Ep. 9 (on symbols):** σύμβολον symbol; συμβολικός symbolic; σοφία Wisdom (as a person in Prov 9, capital); κρατήρ **mixing-bowl**; τράπεζα table; ἄρτος bread; οἶνος wine; μεθή **drunkenness**; ὕπνος sleep; ἐγρήγορσις waking; § 6's *Symbolic Theology* named.
+- **Ep. 7:** ἔκλειψις **eclipse**; σελήνη moon; ἥλιος sun (§ 18); σοφιστής sophist; φιλοσοφία philosophy; ἑλληνικός **Greek** (of the pagan learning; "Hellenic" nowhere).
+- Any recurring word not ruled: choose, keep, list in the report.

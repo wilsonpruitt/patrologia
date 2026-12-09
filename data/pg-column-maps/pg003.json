@@ -1,12 +1,12 @@
 {
  "volume": 3,
  "file": "raw/pg-pdf/003.pdf",
- "work": "dionysius-mt (De mystica theologia, pdf pp. 499–532 added 2026-12-08); dionysius-ch (De caelesti hierarchia, pdf pp. 60-185 added 2026-12-08); dionysius-eh (De ecclesiastica hierarchia, pdf pp. 185-292 added 2026-12-08); dionysius-dn (De divinis nominibus, pdf pp. 293-498 added 2026-12-09)",
+ "work": "dionysius-mt (De mystica theologia, pdf pp. 499–532 added 2026-12-08); dionysius-ch (De caelesti hierarchia, pdf pp. 60-185 added 2026-12-08); dionysius-eh (De ecclesiastica hierarchia, pdf pp. 185-292 added 2026-12-08); dionysius-dn (De divinis nominibus, pdf pp. 293-498 added 2026-12-09); dionysius-ep (Epistulae I-X, pdf pp. 533-560 = cols 1065-1120 added 2026-12-09)",
  "colRange": [
   119,
-  1064
+  1120
  ],
- "method": "PG 3 law (translate/dionysius/SCOPE-FACTS.md, checked against every printed running head p6-p596): pdf page p carries cols 2p-1 / 2p from p5 (9/10) to p596 (1191/1192); no duplicate leaves, no missing columns. Greek side: LEFT on odd pdf pages, RIGHT on even (colLeft mod 4 == 1 -> left). THIS FILE lists only the Mystical Theology pages, pdf 499-532 = cols 997-1064. 2026-12-08: the corner column numbers of all 34 pages were read at the plate (600 dpi render; running heads 997/998 ... 1063/1064) and agree with the law, no duplicate leaf, no swap; the Greek side was checked against the Calfa-YOLO region boxes (MainText_ColGreek) on the 24 pages that have a Greek column (499-501, 507-520, 522-524, 529-532: all LEFT on odd, RIGHT on even) and by eye at the plate on 499, 500, 501, 513, 516, 517, 520, 523, 524 (the Dionysian pages); pdf 502-506, 521, 525-528 are Latin-only notes pages (Corderius's ADNOTATIONES) with no Greek column and take the law. Pages are listed 1:1 with the pdf. 2026-12-08 (CH setup): pdf pp. 60-185 = cols 119-370 added. The corner column numbers of ALL 126 pages were read at the plate (133 ppi render, top corners; 119/120 ... 369/370): the law 2p-1/2p holds on every page, no duplicate leaf, no missing leaf, no swap in this range. Greek side LEFT on odd, RIGHT on even, checked by the region boxes on the 122 pages that have a Greek region (117 agree; 5 ties/odd boxes on pp84, 89, 138, 163, 170 are chapter-head pages or a Greek quotation in Cordier's notes, read by eye at the plate: all follow the law) and by eye on every Dionysian page. Pdf 63, 74, 75, 92, 93, 138 are Latin-only notes pages (Corderius's ADNOTATIONES, no Greek column; p75 and p138 carry only the Greek head of the following paraphrase at the foot / a quoted line). p185 carries the end of Pachymeres's CH 15 paraphrase and the start of EH (col 369-370, 'DE ECCLES. HIERARCH., CAP. I'). The 'content' field marks the 48 pages that carry Dionysius's own text of CH. 2026-12-08 (EH setup): pdf pp. 186-292 = cols 371-584 added (p185 is shared with CH and was only re-labelled). The corner column numbers of all 108 EH pages (185-292) were read at the plate (100 dpi strips of the running heads, 369/370 ... 583/584): the law 2p-1/2p holds on every page, no duplicate leaf, no missing leaf, no swap. Greek side LEFT on odd, RIGHT on even: the region boxes agree on every page that has a Greek region (all 103 pages that have a Greek region agree by majority; the other 5, Latin-only, have none), and every Dionysian page was read by eye. Latin-only notes pages (Corderius's ADNOTATIONES, no Greek column, no text/ lines): 190, 203, 204, 224, 259. Pages 205, 225, 244, 260, 270 carry Cordier's notes (Latin) above and the start of a Pachymeres paraphrase at the foot; every other non-Dionysian page is paraphrase from the top (191 opens with the PARAPHRASIS heading under the running head). The 'content' field also marks the Dionysian pages of EH (p185 from line 8, 186-189, 196-202, 212-223, 236-243, 250-258, 265-269, 276-285). 2026-12-09 (DN setup): pdf pp. 293-498 = cols 585-996 added (206 entries). The corner column numbers of all 206 pages were read at the plate: the law 2p-1/2p holds EXCEPT the four swapped leaves in DN ch.2 (scanDefects 'dn-ii-leaf-swap'): pdf 321 = cols 643/644, pdf 322 = 641/642, pdf 323 = 647/648, pdf 324 = 645/646; these four entries carry the TRUE columns and a 'readKey' (= the pdf slot they occupy in reading order: 321->322, 322->321, 323->324, 324->323); READING ORDER 320, 322, 321, 324, 323, 325, i.e. sort by (readKey if present else pdfPage). Greek side by the TRUE column (colLeft mod 4 == 1 -> left): p321 (643) RIGHT, p322 (641) LEFT, p323 (647) RIGHT, p324 (645) LEFT; the region boxes agree on every Greek-bearing page of 293-498 including the four swapped ones. CORRECTION: SCOPE-FACTS and the scanDefects note first said p321 LEFT; the plate and the region boxes put the Greek of p321 on the RIGHT (col 644). Latin-only notes pages (Corderius ADNOTATIONES, no Greek column, no text/ lines): 300-302, 327-328, 343, 369-373, 414-415, 438, 460, 471, 479. The 'content' field labels each page's roles by the SCOPE-FACTS D/N/P table (line numbers approximate).",
+ "method": "PG 3 law (translate/dionysius/SCOPE-FACTS.md, checked against every printed running head p6-p596): pdf page p carries cols 2p-1 / 2p from p5 (9/10) to p596 (1191/1192); no duplicate leaves, no missing columns. Greek side: LEFT on odd pdf pages, RIGHT on even (colLeft mod 4 == 1 -> left). THIS FILE lists only the Mystical Theology pages, pdf 499-532 = cols 997-1064. 2026-12-08: the corner column numbers of all 34 pages were read at the plate (600 dpi render; running heads 997/998 ... 1063/1064) and agree with the law, no duplicate leaf, no swap; the Greek side was checked against the Calfa-YOLO region boxes (MainText_ColGreek) on the 24 pages that have a Greek column (499-501, 507-520, 522-524, 529-532: all LEFT on odd, RIGHT on even) and by eye at the plate on 499, 500, 501, 513, 516, 517, 520, 523, 524 (the Dionysian pages); pdf 502-506, 521, 525-528 are Latin-only notes pages (Corderius's ADNOTATIONES) with no Greek column and take the law. Pages are listed 1:1 with the pdf. 2026-12-08 (CH setup): pdf pp. 60-185 = cols 119-370 added. The corner column numbers of ALL 126 pages were read at the plate (133 ppi render, top corners; 119/120 ... 369/370): the law 2p-1/2p holds on every page, no duplicate leaf, no missing leaf, no swap in this range. Greek side LEFT on odd, RIGHT on even, checked by the region boxes on the 122 pages that have a Greek region (117 agree; 5 ties/odd boxes on pp84, 89, 138, 163, 170 are chapter-head pages or a Greek quotation in Cordier's notes, read by eye at the plate: all follow the law) and by eye on every Dionysian page. Pdf 63, 74, 75, 92, 93, 138 are Latin-only notes pages (Corderius's ADNOTATIONES, no Greek column; p75 and p138 carry only the Greek head of the following paraphrase at the foot / a quoted line). p185 carries the end of Pachymeres's CH 15 paraphrase and the start of EH (col 369-370, 'DE ECCLES. HIERARCH., CAP. I'). The 'content' field marks the 48 pages that carry Dionysius's own text of CH. 2026-12-08 (EH setup): pdf pp. 186-292 = cols 371-584 added (p185 is shared with CH and was only re-labelled). The corner column numbers of all 108 EH pages (185-292) were read at the plate (100 dpi strips of the running heads, 369/370 ... 583/584): the law 2p-1/2p holds on every page, no duplicate leaf, no missing leaf, no swap. Greek side LEFT on odd, RIGHT on even: the region boxes agree on every page that has a Greek region (all 103 pages that have a Greek region agree by majority; the other 5, Latin-only, have none), and every Dionysian page was read by eye. Latin-only notes pages (Corderius's ADNOTATIONES, no Greek column, no text/ lines): 190, 203, 204, 224, 259. Pages 205, 225, 244, 260, 270 carry Cordier's notes (Latin) above and the start of a Pachymeres paraphrase at the foot; every other non-Dionysian page is paraphrase from the top (191 opens with the PARAPHRASIS heading under the running head). The 'content' field also marks the Dionysian pages of EH (p185 from line 8, 186-189, 196-202, 212-223, 236-243, 250-258, 265-269, 276-285). 2026-12-09 (DN setup): pdf pp. 293-498 = cols 585-996 added (206 entries). The corner column numbers of all 206 pages were read at the plate: the law 2p-1/2p holds EXCEPT the four swapped leaves in DN ch.2 (scanDefects 'dn-ii-leaf-swap'): pdf 321 = cols 643/644, pdf 322 = 641/642, pdf 323 = 647/648, pdf 324 = 645/646; these four entries carry the TRUE columns and a 'readKey' (= the pdf slot they occupy in reading order: 321->322, 322->321, 323->324, 324->323); READING ORDER 320, 322, 321, 324, 323, 325, i.e. sort by (readKey if present else pdfPage). Greek side by the TRUE column (colLeft mod 4 == 1 -> left): p321 (643) RIGHT, p322 (641) LEFT, p323 (647) RIGHT, p324 (645) LEFT; the region boxes agree on every Greek-bearing page of 293-498 including the four swapped ones. CORRECTION: SCOPE-FACTS and the scanDefects note first said p321 LEFT; the plate and the region boxes put the Greek of p321 on the RIGHT (col 644). Latin-only notes pages (Corderius ADNOTATIONES, no Greek column, no text/ lines): 300-302, 327-328, 343, 369-373, 414-415, 438, 460, 471, 479. The 'content' field labels each page's roles by the SCOPE-FACTS D/N/P table (line numbers approximate). 2026-12-09 (Ep. setup): pdf pp. 533-560 = cols 1065-1120 added (28 entries; no shared boundary page: MT's paraphrase ends at the foot of p532 and Ep. I opens at the top of p533 with the work title). The corner column numbers of all 28 pages were read at the plate (running heads 1065/1066 ... 1119/1120): the law 2p-1/2p holds on every page, no duplicate leaf, no missing leaf, no swap. Greek side LEFT on odd, RIGHT on even (colLeft mod 4 == 1 -> left), checked at the plate on every Dionysian page (and by the region boxes where present). Latin-only notes pages (Corderius ADNOTATIONES, no Greek column, no text/ lines): 551, 558. Pages 534, 538, 542, 552, 559 and 560 carry only a few Greek lines of Dionysius (a letter's head or end) beside Cordier's Latin notes. Ep. XI (Latin only, 'Spuria', p560 from line 39 to p561) and Petri Lansselii's notae (p561) are NOT Dionysius's Greek and are outside dionysius-ep. The 'content' field labels each page's roles.",
  "anchorsPlateVerified": false,
  "duplicateLeaves": [],
  "pages": [
@@ -3763,6 +3763,230 @@
    "colLeft": 1063,
    "colRight": 1064,
    "greekSide": "right"
+  },
+  {
+   "leaf": 532,
+   "pdfPage": 533,
+   "colLeft": 1065,
+   "colRight": 1066,
+   "greekSide": "left",
+   "content": "Dionysius, Epistulae title block (p533 lines 3-5) and Ep. I (lines 6-24) / Cordier notes on Ep. I"
+  },
+  {
+   "leaf": 533,
+   "pdfPage": 534,
+   "colLeft": 1067,
+   "colRight": 1068,
+   "greekSide": "right",
+   "content": "Cordier notes on Ep. I (Latin) / Dionysius, Ep. II head (line 1) and start (lines 4-8)"
+  },
+  {
+   "leaf": 534,
+   "pdfPage": 535,
+   "colLeft": 1069,
+   "colRight": 1070,
+   "greekSide": "left",
+   "content": "Dionysius, Ep. II end (lines 1-8) / Cordier notes on Ep. II / Dionysius, Ep. III (lines 9-25)"
+  },
+  {
+   "leaf": 535,
+   "pdfPage": 536,
+   "colLeft": 1071,
+   "colRight": 1072,
+   "greekSide": "right",
+   "content": "Cordier notes on Ep. III (Latin, top) / Dionysius, Ep. IV (lines 3-32)"
+  },
+  {
+   "leaf": 536,
+   "pdfPage": 537,
+   "colLeft": 1073,
+   "colRight": 1074,
+   "greekSide": "left",
+   "content": "Ep. IV Latin end + Cordier notes on Ep. IV / Dionysius, Ep. V head and start (lines 3-19)"
+  },
+  {
+   "leaf": 537,
+   "pdfPage": 538,
+   "colLeft": 1075,
+   "colRight": 1076,
+   "greekSide": "right",
+   "content": "Dionysius, Ep. V end (lines 1-6) / Cordier notes on Ep. V"
+  },
+  {
+   "leaf": 538,
+   "pdfPage": 539,
+   "colLeft": 1077,
+   "colRight": 1078,
+   "greekSide": "left",
+   "content": "Dionysius, Ep. VI (lines 2-14) / Cordier notes on Ep. VI / Dionysius, Ep. VII head and start (lines 18-34)"
+  },
+  {
+   "leaf": 539,
+   "pdfPage": 540,
+   "colLeft": 1079,
+   "colRight": 1080,
+   "greekSide": "right",
+   "content": "Dionysius, Ep. VII"
+  },
+  {
+   "leaf": 540,
+   "pdfPage": 541,
+   "colLeft": 1081,
+   "colRight": 1082,
+   "greekSide": "left",
+   "content": "Dionysius, Ep. VII end (line 39) / Cordier notes on Ep. VII"
+  },
+  {
+   "leaf": 541,
+   "pdfPage": 542,
+   "colLeft": 1083,
+   "colRight": 1084,
+   "greekSide": "right",
+   "content": "Cordier notes on Ep. VII (top) / Dionysius, Ep. VIII head and start (lines 4-12)"
+  },
+  {
+   "leaf": 542,
+   "pdfPage": 543,
+   "colLeft": 1085,
+   "colRight": 1086,
+   "greekSide": "left",
+   "content": "Dionysius, Ep. VIII"
+  },
+  {
+   "leaf": 543,
+   "pdfPage": 544,
+   "colLeft": 1087,
+   "colRight": 1088,
+   "greekSide": "right",
+   "content": "Dionysius, Ep. VIII"
+  },
+  {
+   "leaf": 544,
+   "pdfPage": 545,
+   "colLeft": 1089,
+   "colRight": 1090,
+   "greekSide": "left",
+   "content": "Dionysius, Ep. VIII"
+  },
+  {
+   "leaf": 545,
+   "pdfPage": 546,
+   "colLeft": 1091,
+   "colRight": 1092,
+   "greekSide": "right",
+   "content": "Dionysius, Ep. VIII"
+  },
+  {
+   "leaf": 546,
+   "pdfPage": 547,
+   "colLeft": 1093,
+   "colRight": 1094,
+   "greekSide": "left",
+   "content": "Dionysius, Ep. VIII"
+  },
+  {
+   "leaf": 547,
+   "pdfPage": 548,
+   "colLeft": 1095,
+   "colRight": 1096,
+   "greekSide": "right",
+   "content": "Dionysius, Ep. VIII"
+  },
+  {
+   "leaf": 548,
+   "pdfPage": 549,
+   "colLeft": 1097,
+   "colRight": 1098,
+   "greekSide": "left",
+   "content": "Dionysius, Ep. VIII"
+  },
+  {
+   "leaf": 549,
+   "pdfPage": 550,
+   "colLeft": 1099,
+   "colRight": 1100,
+   "greekSide": "right",
+   "content": "Dionysius, Ep. VIII end (line 48) / Cordier notes on Ep. VIII"
+  },
+  {
+   "leaf": 550,
+   "pdfPage": 551,
+   "colLeft": 1101,
+   "colRight": 1102,
+   "greekSide": "left",
+   "content": "Cordier notes on Ep. VIII (Latin only; no Greek column)"
+  },
+  {
+   "leaf": 551,
+   "pdfPage": 552,
+   "colLeft": 1103,
+   "colRight": 1104,
+   "greekSide": "right",
+   "content": "Cordier notes on Ep. VIII (top) / Dionysius, Ep. IX head and start (lines 3-40)"
+  },
+  {
+   "leaf": 552,
+   "pdfPage": 553,
+   "colLeft": 1105,
+   "colRight": 1106,
+   "greekSide": "left",
+   "content": "Dionysius, Ep. IX"
+  },
+  {
+   "leaf": 553,
+   "pdfPage": 554,
+   "colLeft": 1107,
+   "colRight": 1108,
+   "greekSide": "right",
+   "content": "Dionysius, Ep. IX"
+  },
+  {
+   "leaf": 554,
+   "pdfPage": 555,
+   "colLeft": 1109,
+   "colRight": 1110,
+   "greekSide": "left",
+   "content": "Dionysius, Ep. IX"
+  },
+  {
+   "leaf": 555,
+   "pdfPage": 556,
+   "colLeft": 1111,
+   "colRight": 1112,
+   "greekSide": "right",
+   "content": "Dionysius, Ep. IX"
+  },
+  {
+   "leaf": 556,
+   "pdfPage": 557,
+   "colLeft": 1113,
+   "colRight": 1114,
+   "greekSide": "left",
+   "content": "Dionysius, Ep. IX end (line 31) / Cordier notes on Ep. IX"
+  },
+  {
+   "leaf": 557,
+   "pdfPage": 558,
+   "colLeft": 1115,
+   "colRight": 1116,
+   "greekSide": "right",
+   "content": "Cordier notes on Ep. IX (Latin only; no Greek column)"
+  },
+  {
+   "leaf": 558,
+   "pdfPage": 559,
+   "colLeft": 1117,
+   "colRight": 1118,
+   "greekSide": "left",
+   "content": "Cordier notes on Ep. IX (top) / Dionysius, Ep. X head and start (lines 3-37)"
+  },
+  {
+   "leaf": 559,
+   "pdfPage": 560,
+   "colLeft": 1119,
+   "colRight": 1120,
+   "greekSide": "right",
+   "content": "Dionysius, Ep. X end (lines 1-8) / Cordier notes on Ep. X / Ep. XI (Latin only, Spuria, from line 39: NOT Dionysius's Greek)"
   }
  ],
  "scanDefects": {
