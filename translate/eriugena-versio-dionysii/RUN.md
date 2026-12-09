@@ -36,3 +36,6 @@ Coordinator rulings → `GLOSSARY.md` § R1. Next: harmoniser (Opus, English onl
 7. Still open: letter-exhaustive TEI-vs-plate sweep after the last stint; the live DN Greek repairs (684A παρἔργου, 648A Θεολογικὰς); the 1193/1194 resolver chooser at ship.
 - Coordinator: integration R1 accepted. ⚠ build-work-page.mjs widening (multi-letter [fn:]) to be proved byte-identical on 9183 + one other PL work at the E8 build. Stamping (mark-sentences + align-sentences --write) after the last stint + final inject, as E6.
 - Integration R1b: 6 notes → vl-prose, re-injected (496), anchors 0 mismatches; 1035A semicolon confirmed at both witnesses; supplied words inside a [nt:] are written (…) not […] (builder regex).
+
+## Round 2 DONE (Opus S1b, S4, S6; 2026-12-09)
+S1b 0004–0009 (CH 2–10; 283 notes, 15 [gr:]); S4 0019–0024 (EH 4–7; 88 notes, 36 [gr:]); S6 0030–0033 (DN 4; 54 notes, 64 [gr:]). All leaves match the inventory except where noted in the reports. Rulings → GLOSSARY § R3. Next: harmoniser R2 (English) ∥ integrator R2 (Latin/data), then round 3 (S2, S7, S8).

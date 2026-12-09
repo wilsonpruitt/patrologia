@@ -1,0 +1,189 @@
+{
+ "work": "9184",
+ "series": "pl",
+ "volume": 122,
+ "scan": "archive.org patrologiaecurs113unkngoog, leaf = (odd column + 77)/2; second witness Google YkVOAAAAYAAJ (PA1137, PA1143) for the n607 missing note 4 and the n610 VL 3 siglum",
+ "note": "Stint S6 plate reads, cols 1129-1148D (n602 1128D tail re-checked; n602 is S5's). Proposed for data/plate-reads.json (works.9184.reads) by the coordinator; S6 may not write data/*. Text collated against our TEI on every column; differences in S6-PENDING-TEI-PATCHES.md.",
+ "reads": [
+  {
+   "leaf": "n603",
+   "cols": [
+    "1129",
+    "1130"
+   ],
+   "from": "1129A",
+   "to": "1130D",
+   "depth": "read",
+   "layers": [
+    "text collation",
+    "VL",
+    "NOTAE"
+   ],
+   "date": "2026-12-09",
+   "by": "E8 stint S6",
+   "note": "corners read"
+  },
+  {
+   "leaf": "n604",
+   "cols": [
+    "1131",
+    "1132"
+   ],
+   "from": "1131A",
+   "to": "1132D",
+   "depth": "read",
+   "layers": [
+    "text collation",
+    "VL",
+    "NOTAE"
+   ],
+   "date": "2026-12-09",
+   "by": "E8 stint S6",
+   "note": "corners read"
+  },
+  {
+   "leaf": "n605",
+   "cols": [
+    "1133",
+    "1134"
+   ],
+   "from": "1133A",
+   "to": "1134D",
+   "depth": "read",
+   "layers": [
+    "text collation",
+    "VL",
+    "NOTAE"
+   ],
+   "date": "2026-12-09",
+   "by": "E8 stint S6",
+   "note": "corners read"
+  },
+  {
+   "leaf": "n606",
+   "cols": [
+    "1135",
+    "1136"
+   ],
+   "from": "1135A",
+   "to": "1136D",
+   "depth": "read",
+   "layers": [
+    "text collation",
+    "VL",
+    "NOTAE"
+   ],
+   "date": "2026-12-09",
+   "by": "E8 stint S6",
+   "note": "corners read"
+  },
+  {
+   "leaf": "n607",
+   "cols": [
+    "1137",
+    "1138"
+   ],
+   "from": "1137A",
+   "to": "1138D",
+   "depth": "read",
+   "layers": [
+    "text collation",
+    "VL",
+    "NOTAE"
+   ],
+   "date": "2026-12-09",
+   "by": "E8 stint S6",
+   "note": "corners read; note 4 keyed but not printed; also on Google PA1137"
+  },
+  {
+   "leaf": "n608",
+   "cols": [
+    "1139",
+    "1140"
+   ],
+   "from": "1139A",
+   "to": "1140D",
+   "depth": "read",
+   "layers": [
+    "text collation",
+    "VL",
+    "NOTAE"
+   ],
+   "date": "2026-12-09",
+   "by": "E8 stint S6",
+   "note": "corners read; right corner smudged, reads 114[0]"
+  },
+  {
+   "leaf": "n609",
+   "cols": [
+    "1141",
+    "1142"
+   ],
+   "from": "1141A",
+   "to": "1142D",
+   "depth": "read",
+   "layers": [
+    "text collation",
+    "VL",
+    "NOTAE"
+   ],
+   "date": "2026-12-09",
+   "by": "E8 stint S6",
+   "note": "corners read"
+  },
+  {
+   "leaf": "n610",
+   "cols": [
+    "1143",
+    "1144"
+   ],
+   "from": "1143A",
+   "to": "1144D",
+   "depth": "read",
+   "layers": [
+    "text collation",
+    "VL",
+    "NOTAE"
+   ],
+   "date": "2026-12-09",
+   "by": "E8 stint S6",
+   "note": "corners read; VL 3 siglum broken sort; Google PA1143 same"
+  },
+  {
+   "leaf": "n611",
+   "cols": [
+    "1145",
+    "1146"
+   ],
+   "from": "1145A",
+   "to": "1146D",
+   "depth": "read",
+   "layers": [
+    "text collation",
+    "VL",
+    "NOTAE"
+   ],
+   "date": "2026-12-09",
+   "by": "E8 stint S6",
+   "note": "corners read; left column recropped"
+  },
+  {
+   "leaf": "n612",
+   "cols": [
+    "1147",
+    "1148"
+   ],
+   "from": "1147A",
+   "to": "1148D",
+   "depth": "read",
+   "layers": [
+    "text collation",
+    "VL",
+    "NOTAE"
+   ],
+   "date": "2026-12-09",
+   "by": "E8 stint S6",
+   "note": "corners read; only 1147A (CAPITULUM V head) in S6 chunk 0033; rest of the leaf collated and its notes recorded for S7"
+  }
+ ]
+}

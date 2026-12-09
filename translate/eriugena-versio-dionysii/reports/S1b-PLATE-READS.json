@@ -1,0 +1,111 @@
+{
+ "work": "9184",
+ "stint": "S1b",
+ "series": "pl",
+ "volume": 122,
+ "scan": "archive.org patrologiaecurs113unkngoog, page/n<LEAF>.jpg (4309x6684, 1-bit), cropped locally in the stint scratchpad.",
+ "page_map": "leaf = (odd column + 77) / 2, confirmed by the printed corners on every leaf n558–n568.",
+ "second_witness": "Google Books Princeton YkVOAAAAYAAJ, pg=PA<odd col> (PA1041, PA1043, PA1045, PA1049, PA1051, PA1053, PA1055, PA1057, PA1059), fetched at w=2000; word-level only, never sole witness for a letter.",
+ "note": "For the coordinator to merge into data/plate-reads.json under works.9184 (stints may not write data/*).",
+ "reads": [
+  {
+   "from": "1039",
+   "to": "1040",
+   "depth": "full",
+   "date": "2026-12-09",
+   "page": "n558",
+   "source": "archive n558 (Princeton not needed: clean), corners 1039/1040; S1b read the leaf whole, collated 1039C–1040D, recovered keys 11–29 and NOTAE a–b (keys 1–10 S1a's).",
+   "found": "VL 11–29 (19) + NOTAE a, b = inventory for S1b's share. TEI lerarchiae (1039C) / plate Ierarchiae: patch proposed. NOTA a XXIII broken type."
+  },
+  {
+   "from": "1041",
+   "to": "1042",
+   "depth": "full",
+   "date": "2026-12-09",
+   "page": "n559",
+   "source": "archive n559 (left column clipped) + Princeton PA1041, corners 1041/1042 read on PA1041.",
+   "found": "VL 38, NOTAE 3 = inventory. VL 26 has no siglum. No text difference."
+  },
+  {
+   "from": "1043",
+   "to": "1044",
+   "depth": "full",
+   "date": "2026-12-09",
+   "page": "n560",
+   "source": "archive n560, corners 1043/1044.",
+   "found": "VL 35 + 25* (36 entries), NOTAE a–e = inventory. quodomnium fused on the plate (no patch). VL 33 prints consummatira."
+  },
+  {
+   "from": "1045",
+   "to": "1046",
+   "depth": "full",
+   "date": "2026-12-09",
+   "page": "n561",
+   "source": "archive n561 (left clipped) + Princeton PA1045, corners on PA1045.",
+   "found": "VL 44 (43 vl-prose), NOTA a = inventory. TEI omnimo (1045D) / plate omnino both copies: patch proposed. Floss's bracket [omnem vitam … innumerabiliter] as printed."
+  },
+  {
+   "from": "1047",
+   "to": "1048",
+   "depth": "full",
+   "date": "2026-12-09",
+   "page": "n562",
+   "source": "archive n562, corners 1047/1048.",
+   "found": "VL 21, NOTAE a–j = inventory. No text difference."
+  },
+  {
+   "from": "1049",
+   "to": "1050",
+   "depth": "full",
+   "date": "2026-12-09",
+   "page": "n563",
+   "source": "archive n563, corners 1049/1050.",
+   "found": "VL 21, NOTAE a–d = inventory. sicsic on the plate (no patch). VL 10 prints es:; VL 12 does not fit its word; NOTA c faint."
+  },
+  {
+   "from": "1051",
+   "to": "1052",
+   "depth": "full",
+   "date": "2026-12-09",
+   "page": "n564",
+   "source": "archive n564, corners 1051/1052.",
+   "found": "VL 17 + 10* (first entry unnumbered), NOTAE a, b = inventory. No text difference."
+  },
+  {
+   "from": "1053",
+   "to": "1054",
+   "depth": "full",
+   "date": "2026-12-09",
+   "page": "n565",
+   "source": "archive n565 + Princeton PA1053 (one line), corners 1053/1054.",
+   "found": "VL 14, NOTAE a, b = inventory. Plate prints circumligans. with a stop (our chunk has none)."
+  },
+  {
+   "from": "1055",
+   "to": "1056",
+   "depth": "full",
+   "date": "2026-12-09",
+   "page": "n566",
+   "source": "archive n566 + Princeton PA1055, corners 1055/1056.",
+   "found": "VL 13 + 7*, NOTAE a–g = inventory. TEI Secundum (1056D) / plate Secundam both copies: patch proposed. 1056C est, / est. copies disagree, left."
+  },
+  {
+   "from": "1057",
+   "to": "1058",
+   "depth": "full",
+   "date": "2026-12-09",
+   "page": "n567",
+   "source": "archive n567 (left clipped) + Princeton PA1057 (left column and corners).",
+   "found": "VL 10 + 1*, NOTAE a–h = inventory. paticipatam on the plate (no patch). VL 7 keyed in the chapter X head."
+  },
+  {
+   "from": "1059",
+   "to": "1060",
+   "depth": "full",
+   "date": "2026-12-09",
+   "page": "n568",
+   "source": "archive n568 + Princeton PA1059, corners 1059/1060.",
+   "found": "VL 8 + 1*, NOTAE a, b = inventory; S1b's share 1, 1*, a (to 1059B), the rest handed to S2 for chunk 0010. anieperfectae (TEI) undecided at the plate (t/i), not patched. NOTA a prints fai. VI."
+  }
+ ]
+}

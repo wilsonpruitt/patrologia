@@ -72,3 +72,13 @@ Rounds 2–4: the first-use notes for MT and Epp. (and those marked owed) fall t
 - First-use note form for standing equivalents (an English-led `[gr:]` carrying the Greek word, one per work) **confirmed**; *interpretatio* for σκοπός **adopted** as a standing equivalent (same note form).
 - *ignotus* **unknown**, *incognitus* **uncognised** (E22: two Latin words, two English; S5's second "unknown" changes in round 2's harmonisation).
 - The six held Floss notes (S1a n556 VL 5, 8; n555 VL 9; S3 n573 VL 8; S5 n594 VL 7, 8) go to `vl-prose` with the English in `HARMONISE-R1.md` § 1, after the integrator reclasses and re-injects.
+
+## R3. Round-2 rulings (Opus coordinator, 2026-12-09; `reports/S1b.md`, `S4.md`, `S6.md`) — binding on the round-2 harmoniser and rounds 3–4
+- *aestimo* **esteem** everywhere (E3 row 194); S3's "I think" sites change.
+- *sacrificatio* **sacrifice**, *hostia* **victim** (two Latin words, two English).
+- Latin-letter Greek (E24) as he spells it at each site, italic: *ypopheta* / *ypofeticus* / *hypofetica* → *ypophet* / *ypophetic* / *hypophetic* — the Latin's initial letter kept; *theogenesia*, *anadochus*, *metalepsis*, *poderis*, *archas* italic. Calques for -archia: *kyriarchy*, *exusiarchy* (roman, as "thearchy").
+- *rationalitas* **rationalness**, *rationabilitas* **rationality**. *diligere* **cherish**, *dilectus* **beloved**; *amare* love, *amatus* loved, *amator* lover, *amatorius* amatory; *adamatio* **enamourment**. *distinctio* **distinguishing** (*discretio* distinction). *universitas* totality, *universalitas* universality. *quies* **repose** (*requies* rest). *sicsic* "thus-thus" with a T note.
+- **Heads:** as printed — words where the Latin spells (*CAPITULUM PRIMUM* "CHAPTER ONE"), numerals where it prints numerals ("CHAPTER II.").
+- **Apparatus as printed, never mended:** a key printed in the text with no note at the foot (n607 key 4) — a crux, nothing invented; a note that contradicts the text (n586 NOTA b) translated whole (E21), crux; a damaged locator numeral — the legible part, then "(numeral illegible)".
+- **Text:** a full stop on the plate and not in the TEI (1053C) is patched (plate governs); where the two copies of the plate disagree (1056C), the TEI stands with a crux. Patches read on the archive copy alone are accepted (it is the primary witness). Chapter divisions follow the Latin (EH V at 1096B/C), a `[gr:]` where Migne's Greek divides elsewhere is not needed.
+- The Greek behind a TERMS row is checked against `src/greek` by the harmoniser (S4's were from memory).

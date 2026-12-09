@@ -1,0 +1,201 @@
+{
+ "work": "9184",
+ "series": "pl",
+ "volume": 122,
+ "scan": "archive.org patrologiaecurs113unkngoog, leaf = (odd column + 77)/2; second witness Google YkVOAAAAYAAJ PA1089, PA1093, PA1095, PA1101, PA1103, PA1105, PA1107, PA1109",
+ "note": "Stint S4 plate reads, cols 1089B-1112B. Proposed for data/plate-reads.json (works.9184.reads) by the coordinator; S4 may not write data/*. Text collated against our TEI on every column; differences in S4-PENDING-TEI-PATCHES.md.",
+ "reads": [
+  {
+   "leaf": "n583",
+   "cols": [
+    "1089",
+    "1090"
+   ],
+   "from": "1089B",
+   "to": "1090D",
+   "depth": "read",
+   "layers": [
+    "text collation",
+    "VL",
+    "NOTAE"
+   ],
+   "date": "2026-12-09",
+   "note": "shared with S3; S4 read from 1089B (S3 owns NOTA a at 1089A)"
+  },
+  {
+   "leaf": "n584",
+   "cols": [
+    "1091",
+    "1092"
+   ],
+   "from": "1091",
+   "to": "1092D",
+   "depth": "read",
+   "layers": [
+    "text collation",
+    "VL",
+    "NOTAE"
+   ],
+   "date": "2026-12-09"
+  },
+  {
+   "leaf": "n585",
+   "cols": [
+    "1093",
+    "1094"
+   ],
+   "from": "1093",
+   "to": "1094D",
+   "depth": "read",
+   "layers": [
+    "text collation",
+    "VL",
+    "NOTAE"
+   ],
+   "date": "2026-12-09"
+  },
+  {
+   "leaf": "n586",
+   "cols": [
+    "1095",
+    "1096"
+   ],
+   "from": "1095",
+   "to": "1096D",
+   "depth": "read",
+   "layers": [
+    "text collation",
+    "VL",
+    "NOTAE"
+   ],
+   "date": "2026-12-09"
+  },
+  {
+   "leaf": "n587",
+   "cols": [
+    "1097",
+    "1098"
+   ],
+   "from": "1097",
+   "to": "1098D",
+   "depth": "read",
+   "layers": [
+    "text collation",
+    "VL",
+    "NOTAE"
+   ],
+   "date": "2026-12-09"
+  },
+  {
+   "leaf": "n588",
+   "cols": [
+    "1099",
+    "1100"
+   ],
+   "from": "1099",
+   "to": "1100D",
+   "depth": "read",
+   "layers": [
+    "text collation",
+    "VL",
+    "NOTAE"
+   ],
+   "date": "2026-12-09"
+  },
+  {
+   "leaf": "n589",
+   "cols": [
+    "1101",
+    "1102"
+   ],
+   "from": "1101",
+   "to": "1102D",
+   "depth": "read",
+   "layers": [
+    "text collation",
+    "VL",
+    "NOTAE"
+   ],
+   "date": "2026-12-09"
+  },
+  {
+   "leaf": "n590",
+   "cols": [
+    "1103",
+    "1104"
+   ],
+   "from": "1103",
+   "to": "1104D",
+   "depth": "read",
+   "layers": [
+    "text collation",
+    "VL",
+    "NOTAE"
+   ],
+   "date": "2026-12-09"
+  },
+  {
+   "leaf": "n591",
+   "cols": [
+    "1105",
+    "1106"
+   ],
+   "from": "1105",
+   "to": "1106D",
+   "depth": "read",
+   "layers": [
+    "text collation",
+    "VL",
+    "NOTAE"
+   ],
+   "date": "2026-12-09"
+  },
+  {
+   "leaf": "n592",
+   "cols": [
+    "1107",
+    "1108"
+   ],
+   "from": "1107",
+   "to": "1108D",
+   "depth": "read",
+   "layers": [
+    "text collation",
+    "VL",
+    "NOTAE"
+   ],
+   "date": "2026-12-09"
+  },
+  {
+   "leaf": "n593",
+   "cols": [
+    "1109",
+    "1110"
+   ],
+   "from": "1109",
+   "to": "1110D",
+   "depth": "read",
+   "layers": [
+    "text collation",
+    "VL",
+    "NOTAE"
+   ],
+   "date": "2026-12-09"
+  },
+  {
+   "leaf": "n594",
+   "cols": [
+    "1111",
+    "1112"
+   ],
+   "from": "1111",
+   "to": "1112B",
+   "depth": "read",
+   "layers": [
+    "text collation"
+   ],
+   "date": "2026-12-09",
+   "note": "VL 1-6 on this leaf were recovered by S5 (already in data/plate-notes/9184.tsv); S4 collated the text and placed nothing new"
+  }
+ ]
+}
