@@ -183,3 +183,11 @@ The four rounds-3–4 TERMS tables (`cruces-S2.md` § E, `cruces-S7.md`, `cruces
 - *substituere* / *substitutor* / *substitutrix* **establish / establisher** (E3 row 87) confirmed.
 - R1's *optimum* / *bonum*: the **lemma rule stands** (*optimus* "best", *bonus* "good", whatever the Greek); the standing note per work states what each renders there (DN from 1138D and Ep.: *bonum* mostly τὸ ἀγαθόν). R1's "for ἀγαθόν / for καλόν" is a description of DN 1–4, not a rule.
 - *novissimus* "newest" in every work; E3's "offering" (1061A) is *oblatio* and does not bind *ablatio*. The harmoniser's leave-as-is list stands.
+
+## § R8 — coordinator, after blind fixes (2026-12-09; F34 of read A)
+| Latin | Greek (mostly) | English | note |
+|---|---|---|---|
+| *habitudo* | ἕξις (σχέσις rarely) | **habitude** | kept apart from *habitus* "habit" (E22). Not E6's "relation": there *habitudo* answers σχέσις; here it answers ἕξις, and "relation" would misstate every site. 16 sites → habitude(s); 8 already were. |
+| *speciositas* | εὐπρέπεια, ὡραιότης | **beauteousness** | kept apart from *decor* "comeliness"; pairs with *speciosus* "beauteous". 3 sites (1043D, 1132A, 1141D). |
+
+F28 (read B, 1088A *non … efficimur*): fixer B's scope confirmed — the *non* governs *efficimur*; both `[gr:]` at 1088A/C withdrawn to the cruces. F47m (1054B *in superessentialem*, word division, E12) confirmed.
