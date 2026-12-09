@@ -414,3 +414,15 @@ beneficent · ἀγαθουργικῶς / ἀγαθουργῶς beneficently �
 | οἱ ἐν μετανοίᾳ | the penitents (§ 13) | |
 Every other rendering in the four reports is accepted as listed there and binds DN/Ep. where the word recurs. ἀναλλοιώτως: S2's "unchangeably" becomes "unalterably" (ἀπαράλλακτος keeps "unchanged / unchangeably").
 - Post-harmonisation (coordinator): ἀποκαλύπτω = "reveal", but with a covering as its object (veils, vestments) **"draw off"** (eh-004 p0214.36, eh-007 p0238.14) · εὐαγής **devout** (εὐαγῶς devoutly) · ὁμοτρόπως "in like manner" stands (ὁμοίως "likewise") · ἀποπλήρωσις of a person filled = "replenishment", of a thing "fulfilment" (as the verb).
+
+## 16. EH blind-read rulings (Opus coordinator, 2026-12-08; `translate/dionysius-eh/BLIND-READ-A.md`, `-B.md`)
+
+- **Plural "you", never "ye"** (Pattern 17: "thou" is the singular signal). An imperative takes no pronoun the Greek lacks ("Praise the Lord").
+- **ἀτέλεστος = "unperfected" everywhere in EH** (of persons, rites, infants): the τελ- root is the argument (οἱ τελούμενοι "those being perfected"). ἀμύητος "uninitiated" · ἀτελείωτος "not made perfect" · ἀτελής "imperfect". § 10's "ἀτέλεστος uninitiated" is struck; where ἀτέλεστος and ἀμύητος stand together: "unperfected and uninitiated".
+- ἀνεπίστροφος "not turning back" · ἄτρεπτος "unturning" (no collision).
+- πάντως: **"assuredly"** where it affirms, "altogether" where it measures (never "wholly" = ὁλικῶς). πλῆθος multitude · πληθύς **throng**. σωστικός **preserving** (σωτήριος saving). εὐθετέω "be fit (for)". διειδής translucent · ἀλλοιωτός alterable · ἀμετάστατος immovable.
+- ἀνατίθημι in μνημοσύνοις ἀνατίθεται (of a name set up in the memorials) = **"set up"** (an exception to § 12's "refer", T note).
+- τὸ ἕν of God **"the One"** (capital); otherwise "the one".
+- § 9, two clarifications: (i) a misprint whose intended word is **not** certain (two candidates) falls under (b): where Migne gives a variant on it, follow the variant with its number (p0284.06 ποοτιθέντα → c5.90 προστιθέντα, unless προτιθέντα is the only word that fits: the fixer decides on the Greek and says why); (ii) a word our own reading corrects from a misprint (εὐοσμίας p0215.01) is rule (c) and always carries a T note giving the plate's letters.
+- **A variant is never followed silently**: every site where the English follows Migne's apparatus has a T note with the cycle.number (p0251.50 διαιρέσεως construes: translate the print, T note c4.52).
+- §§ 14–15's "as listed in the stint reports" is to be written out into a § 17 table here (the blind readers could not test it): owed by the fixer.
