@@ -36,12 +36,17 @@ for r in rows:
     key = (r['page'], r.get('cycle'), r.get('marker'), r.get('text'), r.get('anchorWord'))
     if key in seen: dups += 1; continue
     seen.add(key); notes.append(r)
+# DN 2 leaf swap (2026-12-09, apparatus verifier): reading order is pdf 320, 322, 321, 324, 323, 325 (pg003.json readKey).
+# Chunk ranges in CHUNKS.tsv are in reading order (dn-003 = 318,319,320,322,321; dn-004 = 324,323,325,326), so pages are
+# compared through their reading-order position, not their pdf number.
+_ORD = {320: 320, 322: 321, 321: 322, 324: 323, 323: 324}
+def RO(p): return _ORD.get(p, p)
 chunks = []
 for r in csv.DictReader(open(f'{T}/CHUNKS.tsv'), delimiter='\t'):
     f_, l_ = r['first'].split(':'), r['last'].split(':')   # Latin-only chunks carry a bare page: whole pages
-    chunks.append((r['chunk'], int(f_[0][2:]), int(f_[1]) if len(f_) > 1 else 0, int(l_[0][2:]), int(l_[1]) if len(l_) > 1 else 999))
-def cids_for(page): return [c for c, fp, fl, lp, ll in chunks if fp <= page <= lp]
-def cid_at(page, line): return next((c for c, fp, fl, lp, ll in chunks if (page, line) >= (fp, fl) and (page, line) <= (lp, ll)), None)
+    chunks.append((r['chunk'], RO(int(f_[0][2:])), int(f_[1]) if len(f_) > 1 else 0, RO(int(l_[0][2:])), int(l_[1]) if len(l_) > 1 else 999))
+def cids_for(page): page = RO(page); return [c for c, fp, fl, lp, ll in chunks if fp <= page <= lp]
+def cid_at(page, line): page = RO(page); return next((c for c, fp, fl, lp, ll in chunks if (page, line) >= (fp, fl) and (page, line) <= (lp, ll)), None)
 def toks(x): return [base(w) for w in x.split() if base(w)]
 def find_line(page, anchor_line, word):
     """the checked line of `page` that best matches the note's anchorLine (token overlap), requiring the anchor word on it"""
@@ -51,7 +56,7 @@ def find_line(page, anchor_line, word):
     for i, l in enumerate(L, 1):
         ov = len(A & set(toks(l)))
         if ov > best[0] and (base(word) in base(l)): best = (ov, i)
-    return best[1] if best[0] >= 2 else None
+    return best[1] if best[0] >= min(2, len(A)) and best[0] >= 1 else None   # a one-word anchorLine (e.g. p0486 «ὑπεστραμμένων.») matches on 1 token
 def base(x): return ''.join(c for c in ud.normalize('NFD', x.lower()) if ud.category(c) in ('Ll', 'Lu', 'Lo'))
 pagetext = {}
 def onpage(page, word):
