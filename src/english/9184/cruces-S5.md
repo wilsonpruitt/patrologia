@@ -123,3 +123,17 @@ Final harmoniser; GLOSSARY § R7 governs; every site is logged in `translate/eri
 - Standing notes reworded for DN: *unitas/discretio* (also ἑνάς, μονάς; once διαίρεσις 1120C), *optimum/bonum* (*bonum* = τὸ καλόν through 1138C, = τὸ ἀγαθόν from 1138D to the end of IV), *invisibilis* ("usually"; also ἀόρατος, ἀνόμματος).
 - **Added** the DN *adunare* note at 1118B (ταῦτα ἡνωμένως), its first ἑνόω site; it replaces S6's at 1132D.
 - *substituere* "substitute" → "establish" 1116A (§ R7, E3 row 87).
+
+## Blind fixes B (2026-12-09; `data/briefs/E8-BLIND-READ-B.md`, rulings in `translate/eriugena-versio-dionysii/BLIND-FIXES-B.md`)
+`[gr:]` added:
+
+| chunk | col (PL 122) | PG 3 | test | what |
+|---|---|---|---|---|
+| 0025 | 1113B | 588A | does not construe | *thearchicae bonitatis … distinguente*: genitive and ablative for the Greek genitive absolute (B F59) |
+| 0026 | 1119A | 597B | does not construe | *Et quod quidem semper per omnem nobis. Theologiam ierarchica lex induxit*: the printed point divides καὶ ὅπερ ἀεὶ κατὰ πᾶσαν ἡμῖν θεολογίαν ὁ ἱεραρχικὸς θεσμὸς ὑφηγεῖται (B F64) |
+| 0027 | 1122C | 644A | asserts other | *rota*, "wheel", for σημεῖον (apparatus κέντρου σημεῖον, P. D. Ch.) (with B F68) |
+| 0029 | 1126C | 680B | does not construe | *ut et a quodam*: no verb for ἀπῇ (B F73) |
+| 0029 | 1127A | 680D | asserts other (R1 apparatus form) | *ex theologica oratione*: apparatus ἐκ θεολογίας (M., Sc.); the Latin joins it to *oratione*, "theological prayer" (B F72) |
+
+Sentence end (coordinator ruling 7): 1115C *circumvelantis. et formas*: the English now ends the sentence at the Latin's point ("… with the things that are. And putting round forms … and both multiplying and prefiguring …"), the participles left as the Latin's genitives make them, a fragment.
+Other English changes (B): *rationis interpretatio* "interpretation of the reason" (capitula I, ch. I head ×2) and 1125B *rationis speculationem* "speculation of the reason" (E23; was "account"); 1113A *spiritu movente* "the spirit moving" (Latin lower case); 1113C, 1121B *utcumque* "however"; 1115A *unimur* "we are united"; 1116D *statu* "standing"; 1116C *potissime* "most especially"; 1118B *illuminantibus* as ablative absolute; 1119A *inspiciemus* "we shall look upon"; 1119C, 1121A (×2), 1122A–B (*in* "in"), 1125D, 1127A. Rejected: 1122D *Ac per hoc* (F69) kept as "And through this".

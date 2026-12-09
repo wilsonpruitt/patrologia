@@ -73,6 +73,7 @@ The "test" column: *asserts other* (the Latin says what Migne's Greek would not)
 | 0038 | 1160B | 909B | polarity | καὶ ἑστὼς, καὶ ἀκίνητος, καὶ καθήμενος εἰς τὸν αἰῶνα, καὶ κινούμενος — *movens*, "moving", stands for ἀκίνητος, "unmoved", and has no negation; the English adds none |
 | 0038 | 1160B | 909C | asserts other | κατὰ τὸ ἰδίως αὐτοῦ μέγα, τὸ πᾶσι τοῖς μεγάλοις ἑαυτοῦ μεταδιδοῦν — *scit*, "he knows", stands for ἰδίως, "peculiarly", so that the Latin has God know his great |
 | 0038 | 1160C | 912A | does not construe | παντὸς ὄγκου καὶ διαστήματος ἐκβεβηκὸς, καὶ τὸ διὰ πάντων ἀκωλύτως χωρ… — *emunitus*, "fortified", a masculine with nothing to agree with, stands where the Greek has gone out from every bulk, and *locatus*, "placed", for "passes through", so that the clause does not construe |
+| 0038 | 1160C | 912A | does not construe | οὐδαμῇ γὰρ εὑρήσεις τὴν τοῦ σμικροῦ ἰδέαν ἀμέθεκτον, "for nowhere wilt thou find the small's aspect unpartakable": *participans*, "partaking", is nominative and agrees with nothing in the clause, so that it does not construe; the Greek has the aspect itself not partaken of (added by E8 blind fix C, F11; English "the form of the small not partaking" stands) |
 | 0038 | 1160C | 912A | asserts other | ἄχρι μερισμοῦ ψυχῆς τε καὶ πνεύματος — *corporis*, "body", stands where the Greek has πνεύματος, "spirit" |
 | 0038 | 1160D | 912B | polarity | Τοῦτο τὸ σμικρὸν ἄποσόν ἐστι, καὶ ἀπήλικον — *tantum, quantum*, "so much, as much", have no negation where the Greek denies quantity and size; the English adds none |
 | 0038 | 1161A | 912B | asserts other | ἐν τοῖς καλλίστοις πέρασι τῆς ὑπερουσίου ταὐτότητος ἱδρυμένον — the Latin has *magna immutabilitate, et naturali ... societate*, "by great immutability, and natural society", where the Greek has "of the superessential sameness"; ταὐτότης, "sameness", is *naturalis immutabilis societas*, "natural immutable society", at 1161A (twice), and *naturalis immutabilitas*, "natural immutability", at 1161B and 1162B |
@@ -140,3 +141,6 @@ Final harmoniser; GLOSSARY § R7 governs; every site is logged in `translate/eri
 - *substitutor*, *substitutrix*, *substituere* → "establisher", "establish" (§ R7; E3 row 87 "never substitution"): 13 sites in 0034–0038. TERMS row superseded.
 - *novissimus* "newest" 1149D, 1151D, 1157A; *ordinatio* "ordering" ×5; DN V head "On being in which".
 - 0036, 0038 frontmatter re-copied from the Latin twin (the 0038 head reads *magno*).
+
+## E8 blind fix C (2026-12-09)
+Record: `translate/eriugena-versio-dionysii/BLIND-FIXES-C.md`. One `[gr:]` added (1160C *participans*, row above). 1148D *ordinationem. et aliorum*: the English follows the Latin's full stop (coordinator ruling 7): "ordering through itself. And of others". 1156A "above all [things], absolved from all"; 1159C *passione … redimit* "redeems this too from passion" (ablative of separation, as *casu redimentem* "from the fall"); 1160C *inacceptibilis* "unreceivable".

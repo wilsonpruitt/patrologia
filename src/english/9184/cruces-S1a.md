@@ -113,3 +113,10 @@ Final harmoniser; GLOSSARY § R7 governs; every site is logged in `translate/eri
 - Heads: CH book head without comma; capitula IV "cognomination", VI "Which … which … which", XI "heavenly powers", XII "Why according to men high priests are called angels", XIII "purged".
 - Standing notes reworded to say only what holds in CH: *optimus/bonus* (1037C; adds the εὐ- of εὐταξία, εὐκοσμία), *unitas* (1037C; once ἑνάς, 1053B), *invisibilis* (1039A; "often" νοητός, also ἀόρατος, ἀφανής, ἀθεώρητος, κρυφίως). Rows 95–98 above are superseded on wording.
 - **Added** the CH *adunare* note at 1039B (*adunati* = ἐναρμονίου): in CH *adunare* renders only words of fitting and harmony (ἐναρμονίου, 1067D ἁρμόσαι, 1069A ἐφηρμόσαμεν), never ἑνόω. It replaces the note S2 placed at 1067D.
+
+## Blind fixes A (2026-12-09; `data/briefs/E8-BLIND-READ-A.md`, record `translate/eriugena-versio-dionysii/BLIND-FIXES-A.md`)
+- 0000 Testimonia: *scientia* "learning" → "knowledge" ×2 (ruling 3, E3 row: *scientia* knowledge).
+- 0001: sigla *Hlut.* as printed (F3); *probabilia*/*probabilium* one English, "approvable" (F4); *conversans* "living" (ruling 3); 1026–1028 *nunquam … quaecunque … traditio prodit*: the negation back on the verb, "whatever tradition … [there is] discloses … that he never published" (F2; scope only, count unchanged). 1027 *ab nominibus* "from men" stands (E12, F1).
+- 0002: *intuitus* "look" (F5, E3 row 148); *addidicistis* "learned besides" (F6); Floss note a *vitae inchoantis et Deum recipientis corporis* "the body beginning life and receiving God" (F7). Not changed: *alii sancti fratre* (F8, Floss as printed, ruling 6); 1035A semicolon (F9, confirmed at both witnesses).
+- 0003: *datum* "thing given" (F11, E3); *aquilae species* "species of the eagle" ×2 (F12); two `[gr:]` Greek made byte-identical to `src/greek` (ἀγαθὴ, οἷκείας; F13; both also so in `raw/kraken/dionysius-ch/checked/`); comma after "provided for" (F14); *Propter hanc … theosin* "On account of this our … deification, then" (F15).
+- **New `[gr:]` 1038C** *in incommutabili similitudine*: Migne's Greek ἐν ἀκινήτῳ ταυτότητι, "sameness" where the Latin has "likeness" (F16, E19 test 1).

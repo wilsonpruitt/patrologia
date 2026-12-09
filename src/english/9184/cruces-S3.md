@@ -193,3 +193,20 @@ Final harmoniser; GLOSSARY § R7 governs; every site is logged in `translate/eri
 - *novissimus* "newest" 1086A–B ×2; *extremus* 1086B "extreme"; *potentia* 1087B "potency".
 - EH book head without comma.
 - Standing notes reworded for EH: *optimus/bonus* (plural "goods" = ἀγαθά), *invisibilis* ("usually" νοητός; also ἀόρατος, ἀφανής, ἀθέατος, κρύφιος), *unitas* (also μονάς), *discretio* (once ἀφορισμός, 1109D), *adunare* (one other site, 1104A = ἑνιαῖος). Line 184 and the T-note list above superseded on wording.
+
+## Blind fixes B (2026-12-09; `data/briefs/E8-BLIND-READ-B.md`, rulings in `translate/eriugena-versio-dionysii/BLIND-FIXES-B.md`)
+`[gr:]` added (PG column from `src/greek/dionysius-de-ecclesiastica-hierarchia`):
+
+| chunk | col (PL 122) | PG 3 | test | what |
+|---|---|---|---|---|
+| 0014 | 1074A | 377A | asserts other | *Revelandae … sunt* (an obligation) for Ἀνακεκαλυμμένοι … εἰσὶν (a fact) (B F2) |
+| 0016 | 1076D | 400A | asserts other (R1 apparatus form) | the existing note recast: Migne prints τελετὴ θεογενεσίας, his apparatus records τελετῆς θεογενεσία (M., Scot.), which *sacrae hostiae divina generatio* renders (B F14) |
+| 0016 | 1078B | 401A | does not construe | *consequentem ducens divini*: nominative *ducens* for ἡγεμόνος (B F16) |
+| 0016 | 1079A | 404B | does not construe | *sacra … habet symbola*: τὰ ἱερὰ … ἔχει, neuter plural with a singular verb, kept (B F22) |
+| 0017 | 1080A | 424D–425A | does not construe | *perficientem … collectionem*, *donatione … perficiente*: the Greek participles belong to the Eucharist; no verb (B F24) |
+| 0018 | 1083C | 433A | does not construe | *introductio alimento*: nominative *introductio* beside *disciplina* for εἰσαγωγικῇ τροφῇ (B F38) |
+| 0018 | 1084B | 433C | asserts other | *non indito* (calque) for ἀνενδότῳ, "unyielding" (B F37) |
+
+Withdrawn, considered and not fired (B F5, F28): **1088A** *Siquidem … et non corrumpentibus passionibus … incompacti et deformes, et non convenientes efficimur* and **1088C** *Siquidem unimur*. *siquidem* bears "if indeed" as well as "since", and εἴπερ chooses (E16): all three sites in EH 2–3 (1075A, 1088A, 1088C) now read "If indeed". The scope of 1088A's first *non* is ruled to govern *efficimur*: the *non* heads its clause, the antithesis *compaginamur … incompacti* wants the becoming denied, and μὴ … γενώμεθα chooses (E16). The stint's reading (the *non* governs only *corrumpentibus passionibus*, so the Latin makes us *incompacti*) is recorded here as the alternative; it made a *Siquidem*-fact assert that we are made deformed. With both choices taken from the Greek, neither note meets test 1; the words left (*deformes* for ἀκόλλητοι, VL AB *deiformes*; *juxta mortificatum* for κατανεκρωθέντες) are word choices.
+Notes re-read: 1089B (*Sacra … doctrina … cognoscent*): *doctrina* is construed as ablative ("by the sacred doctrine … they will know", τῇ … μυήσει chooses), so the sentence construes; the `[gr:]` stays on test 1 (the graces are "of those who learn"). 1075B *eum … interrogante* now rendered as it stands ("him indeed, with that man's salvation, sacredly asking"); its existing `[gr:]` shows why.
+Other English changes (B): 1073C, 1074A (*omnem … non trades* "not … any", negation kept), 1073A, 1074B, 1074B–C, 1074D (×2), 1075D, 1076D, 1077A (×2), 1078C (F17 rejected), 1078D, 1079A, 1079C (×2), 1080B–C, 1080A, 1080B, 1080D, 1081B–C, 1081D, 1082A, 1082B, 1083C, 1084C (*non omnino* "not wholly", negation kept), 1086C, 1087A, 1089A (×2), 1089B. `[gr:]` Greek now bare (no ‹ ›) in 0014–0018 (ruling 5).

@@ -43,7 +43,7 @@ Counts per leaf all equal FOOT-INVENTORY (see the report).
 ## C. Every `[gr:]` (E27: wording from our Dionysius English, `src/english/dionysius-de-caelesti-hierarchia/`; Greek verbatim from `src/greek/…`)
 
 **0004**
-- 1039C *speculationem*: Migne's Greek σκοπὸν "aim". The Latin uses *speculatio*, not the *interpretatio* that becomes the standing equivalent at 1044C; the reader needs to know the same Greek stands behind both.
+- 1039C *speculationem*: Migne's Greek σκοπὸν "aim". The Latin uses *speculatio*, not the *interpretatio* that becomes the standing equivalent at 1044C; the reader needs to know the same Greek stands behind both. **Blind fix A (F47f):** *speculationem* renders σκοπόν again at 1051A, and *interpretatio* occurs once in CH (1044C); both notes reworded to say so.
 - 1039C *veritatem*: Migne's Greek prints ἁπλότητα "simplicity"; his own apparatus records M. ἀπλαστότητα and *Scotus vertit Veritatem*. Apparatus formula.
 - 1040B *non injuriam faceret*: Migne's Greek has no negative; his apparatus records M. οὐχ ἐξυβρίζειν and *Scotus negationem vertit*. The Latin's negation kept (E14–E18).
 - 1041A *deformes … causas … dehonestari*: Greek "should blame the incongruous depictions in images, saying he is ashamed"; the Latin's *causas* and *dehonestari* assert something the Greek does not.
@@ -75,7 +75,7 @@ Not fired, by the brief: *invisibilis*, *unitas*, *optimus/bonus* (CH first-use 
 
 ## D. Translation cruces
 
-- **1040C** *tanquam ad inconsequens … reclusa describendo per omnia deformes … similitudines*: no verb; *reclusa* (ἀποκλιθεῖσαι) taken as "reclosed", with "(are)" supplied.
+- **1040C** *tanquam ad inconsequens … reclusa describendo per omnia deformes … similitudines*: no verb; *reclusa* (ἀποκλιθεῖσαι) taken as "reclosed", with "(are)" supplied. **Blind fix A (F19):** nothing supplied now; *reclusa* (neuter) rendered as it stands, "[things] reclosed", with a `[gr:]`: it cannot agree with *similitudines*.
 - **1041A** *Si autem deformes imaginum descriptione causas aestimaverit quis dehonestari*: construed "if anyone should esteem that deformed causes are dishonoured by the description of images"; `[gr:]` above.
 - **1042B** *tanquam neque justo neque vero probante esse, neque valde materialibus*: three negatives kept: "as (a thing) that neither the just nor the true proves to be, nor (even) to very material (minds)".
 - **1042D** *et veluti potentiam excipit … et a nullo affligi valente*: rendered word for word; the sentence does not construe cleanly in the Latin.
@@ -142,3 +142,21 @@ Final harmoniser; GLOSSARY § R7 governs; every site is logged in `translate/eri
 - *sacrificium* → "sacrificial act" 1044C; *potentia* → "potency" 1042D.
 - *ordinatio* → "ordering" (§ R7): 11 sites in 0005–0009, including the CH X head ("the angelic ordering").
 - Supplied words ( ) → [ ] in running text: 145 sites (0004 38, 0005 6, 0006 21, 0007 30, 0008 22, 0009 28).
+
+## Blind fixes A (2026-12-09; `data/briefs/E8-BLIND-READ-A.md`, record `translate/eriugena-versio-dionysii/BLIND-FIXES-A.md`)
+New `[gr:]` (E19 test 1 unless said):
+- 1040C *reclusa describendo … similitudines* (F19, E17: does not construe; neuter *reclusa*).
+- 1042D *in conversibili* (F24): printed as two words, "in the convertible", against ἀνεπιστρόφου "unturning"; read as one word (*inconversibili*) it would agree. Polarity.
+- 1045A *nisi divinam … claritatem appetant* (F33): Greek εἰ "if"; Floss: A *si*. Polarity.
+- 1047B *ipsis … perdocentibus* (F38): active "teaching" against μυουμένων "being initiated".
+- 1048A *conversos* (F44a): against κεκαθαρμένους "purified" (Floss: A *purgatos*).
+- 1048B *superessentialis essentia* (F44b): against ὑπερούσιος αἰτία "cause".
+- 1048B *Insto enim dicere* (F40): against ἐῷ γὰρ εἰπεῖν "I pass over saying". Polarity.
+- 1049C *haec docentes nos … exponemus* (F39): active "teaching" against μυηθέντες.
+- 1051B *neque ut materialibus receptas phantasiis* (F47): "received" against ἀνεπιδέκτους "unreceptive"; English now "received by" (E3's lemma). Polarity.
+- 1051C *Contemplativasque … speculationes* (F47a): the Greek has οὐχ ὡς … θεωρούς; the Latin has no negation here and its accusative *speculationes* does not construe (E17). Polarity: the Latin affirms what the Greek denies. No negation added to the English.
+- 1055C *caelestium thearchiarum* (F47l, plate n566): against ἱεραρχιῶν.
+- 1057A *et alios gentium amicos* (F51): Migne's apparatus: Scotus's codex had ἑτέρους; *amicos* takes it as ἑταίρους. English "others, friends of the nations".
+- 1058C *occultior et manifestior* (F49): apparatus nominative (M.), "cui lectioni translatio Scoti adstipulatur"; English now makes the disposition more hidden and more manifest.
+- 1059B *Est enim nihil per se perfectum, indigens …* (F48, **neg**): the English had "[or] not needing" from ἢ ἀπροσδεὲς; now "nothing perfect by itself, needing universal perfection", with the Greek in the `[gr:]`. One "not" removed; the Latin's one negation (*nihil*) kept.
+Text: *intuitus* etc. as BLIND-FIXES-A; *Est* + inf. "It is … to …" (1042B, 1042D, F22, E3 row 124); *scientia* "knowledge" (0005 ×5, 0006, 0007; F29); orders capitalised (F41); *ratio* "reason" (F42); *praeoperari*/*praeoperatrix* "pre-operate/-ing" (F43); *deividum* "deivid" (F45); *metalepsis* roman (F47j); 1054B *insuper essentialem* (plate n565, two words) taken as *in superessentialem*, "bearing toward the superessential" (εἰς τὴν ὑπερούσιον; F47m, E12 word division); *traductione* "leading-across" (F47i); thou/thy for Timothy (F47n); *praecipere* "command" (F54); *viritim* "man by man" (F58); *praevidit* "foreseen" (F59, § R1). Not changed (E3 lemma governs, § R6): *collocatio* "placing" 1051B, 1052D (F46); *eam implens* with the theletarchy 1052B (F47c, Eriugena's own *ordo verborum*).

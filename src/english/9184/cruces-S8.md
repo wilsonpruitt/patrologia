@@ -204,3 +204,6 @@ Final harmoniser; GLOSSARY § R7 governs; every site is logged in `translate/eri
 - 0040 two "?" → "." (the Latin has full stops); MT and Ep. book heads put in the Latin order; Ep. capitula IX "mixing-bowl".
 - Standing notes reworded: MT *optimus* (no *bonus* clause: none in MT), *invisibilis* (νοητός here and 1175A; also ἀόρατος, ἀνόμματος, ἀθέατος), *unitas*, *adunare* ("at its one site"); Ep. *optimus/bonus* (*bonus* more often ἀγαθός). Rows 54–87 superseded on wording.
 - 0042, 0043, 0044 frontmatter re-copied from the Latin twin.
+
+## E8 blind fix C (2026-12-09)
+Record: `translate/eriugena-versio-dionysii/BLIND-FIXES-C.md`. In the English `[gr:]` notes of 0039–0044 the Greek is now bare (no ‹ ›), as in 0030–0038 (coordinator ruling 5); the rows above keep their ‹ › as a record. Text: 1164A–B *statum* "standing" (text and the 1164A `[gr:]` gloss); 1163D *in semper movendo* "in ever moving"; 1164B *inconversibilia* "inconvertible" (adjective); 1166C *non discimus adhuc* "we no longer learn to fight"; 1168D, 1177A *supercollocare* "superplace"; 1174A "and [through] cognising nothing, above the mind of those so cognising"; 1178C (Ep. V) the ablative absolutes close the first sentence, "it being invisible … In this comes to be everyone worthy".

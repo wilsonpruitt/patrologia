@@ -137,3 +137,9 @@ Final harmoniser; GLOSSARY § R7 governs; every site is logged in `translate/eri
 - **Removed** the *adunare* note at 1067D (rows 70, 105 superseded): CH's *adunare* note now stands at 1039B (0003), since *adunare* first occurs there.
 - *novissimus* "newest" (row 103) now holds in every work.
 - 0013 frontmatter re-copied; the integrator's `[nt:]` for n573 VL 4 stands (`[nt:]` +1).
+
+## Blind fixes A (2026-12-09; `data/briefs/E8-BLIND-READ-A.md`, record `translate/eriugena-versio-dionysii/BLIND-FIXES-A.md`)
+- *Est autem … invenire* (1066C), *Est autem et per aliam anagogen dijudicare* (1070A): "it is also … to …", the bracketed "[possible]" removed (F22, E3 row 124).
+- 1062A *desiderantes … et praeoperatrices fieri … dignae effectae sunt*: "have been made worthy to become pre-operating" (F61; the Greek chooses, E16). 1062C *mysticam excelsissimam … scientiae*: "the mystic, most exalted [tradition] of the knowledge" (F62). 1064B *Summus autem sacerdos … ipse igitur est*: apposition kept, no supplied "is" (F63; E3's lemma at 9180/0029 stops before *ipse igitur est*, so it does not cover the construction). 1061B *statu* "standing" (ruling 3).
+- Not changed: 1059C *Participatae … excelsissimis … proprietatibus* (F60; the E3 lemma governs, § R6). 0013 stamps (F64): the English's seven paragraphs each carry ⟦s1+…+s76⟧; for `align-sentences --write` (coordinator).
+- `[gr:]` Greek bare (‹ › removed) in 0003–0013 (ruling 5).

@@ -121,3 +121,16 @@ Final harmoniser; GLOSSARY § R7 governs; every site is logged in `translate/eri
 - § R5: *hostia* "victim" → "sacrifice" 1094A, 1094C (with its `[gr:]` gloss), 1096A, 1097C, 1102A, 1102B, 1107A; *sacrificatio* → "sacrificing(s)" 1095D, 1096A, 1097A, 1097C, 1101A, 1101D, 1102B. Lines 45, 100, 112, 114 superseded.
 - *potentia* 1106D "might" → "potency".
 - Heads 0023/0024: "On the things to be perfected in those who sleep."
+
+## Blind fixes B (2026-12-09; `data/briefs/E8-BLIND-READ-B.md`, rulings in `translate/eriugena-versio-dionysii/BLIND-FIXES-B.md`)
+`[gr:]` added or recast:
+
+| chunk | col (PL 122) | PG 3 | test | what |
+|---|---|---|---|---|
+| 0020 | 1090A | 473C | asserts other | *propter essentiae differentiam* ("on account of") for παρὰ τὸ τῆς οὐσίας διάφορον ("save for") (B F41) |
+| 0020 | 1094C | 485B | asserts other (R1 apparatus form) | the existing *creationis* note recast: Migne prints θεουργίας, his apparatus records δημιουργίας (M., Sc.), which *creationis* renders (with B F40) |
+| 0022 | 1102C–D | 533B | asserts other | *signatus* (the priest is signed) for σφραγισάμενος; also *perficiente*, *intentius* (B F51) |
+| 0023 | 1105B | 553C | asserts other | *inchoaverunt jam* (they have begun) for ἀρχθεῖσαν ἤδη … ζωήν (that the life has begun) (B F55) |
+| 0024 | 1109B | 564A | asserts other (polarity ×2) | *a perfectionum principe movendus* for μὴ πρὸς τοῦ τελετάρχου κεκινημένος, and *quia rectam orationem consequitur* for ὅτι καὶ τῆς ἐναγοῦς εὐχῆς ἀποτεύξεται (B F56) |
+
+Other English changes (B): *princeps* "prince", not "principle", 1099A, 1099C, 1100C, 1109B, 1109C; *transordinare* / *transordinatio* "transorder" / "transordination" 1101D, 1103B; *unificante* "unifying" 1102B; 1093B *a Spiritu* "by the Spirit" (Latin capital); 1094D *utcumque* "in whatever way"; 1094C genitive kept ("Of the whole holy theophany … described"); 1096C–D, 1098B, 1099B, 1099C (*[marks]* dropped), 1099D (Psalm 109 "Thou [art] … according to the order"), 1101A, 1105B, 1106C, 1109C. Floss locators: 1095C `[nt: Exodus …V (numeral illegible); Hebrews 8.]`, 1105C `[nt: Psalms 5; 25; LXX…III (numeral illegible).]` (R3 form); the Latin `[fn: a]` at 1105C carries English commentary inside Floss's note (Latin side, not touched here; for the coordinator). `[gr:]` Greek now bare (no ‹ ›) in 0019–0024 (ruling 5).
