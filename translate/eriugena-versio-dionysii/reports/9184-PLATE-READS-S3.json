@@ -1,0 +1,185 @@
+{
+ "work": "9184",
+ "series": "pl",
+ "volume": 122,
+ "scan": "archive.org patrologiaecurs113unkngoog, leaf = (odd column + 77)/2; second witness Google YkVOAAAAYAAJ PA1069, PA1071, PA1075, PA1077, PA1083, PA1085",
+ "note": "Stint S3 plate reads, cols 1069-1089B. Proposed for data/plate-reads.json (works.9184.reads) by the coordinator; S3 may not write data/*. Text collated against our TEI on every column; differences in 9184-PENDING-TEI-PATCHES-S3.md. n573 and n583 are shared leaves: S3 read n573 whole (its 0013 text is S2's) and n583 only to 1089B.",
+ "reads": [
+  {
+   "leaf": "n573",
+   "cols": [
+    "1069",
+    "1070"
+   ],
+   "from": "1069",
+   "to": "1070D",
+   "depth": "read",
+   "layers": [
+    "text collation",
+    "VL",
+    "NOTAE"
+   ],
+   "date": "2026-12-09"
+  },
+  {
+   "leaf": "n574",
+   "cols": [
+    "1071",
+    "1072"
+   ],
+   "from": "1071A",
+   "to": "1072D",
+   "depth": "read",
+   "layers": [
+    "text collation",
+    "VL",
+    "NOTAE"
+   ],
+   "date": "2026-12-09"
+  },
+  {
+   "leaf": "n575",
+   "cols": [
+    "1073",
+    "1074"
+   ],
+   "from": "1073A",
+   "to": "1074D",
+   "depth": "read",
+   "layers": [
+    "text collation",
+    "VL",
+    "NOTAE"
+   ],
+   "date": "2026-12-09"
+  },
+  {
+   "leaf": "n576",
+   "cols": [
+    "1075",
+    "1076"
+   ],
+   "from": "1075A",
+   "to": "1076D",
+   "depth": "read",
+   "layers": [
+    "text collation",
+    "VL",
+    "NOTAE"
+   ],
+   "date": "2026-12-09"
+  },
+  {
+   "leaf": "n577",
+   "cols": [
+    "1077",
+    "1078"
+   ],
+   "from": "1077A",
+   "to": "1078D",
+   "depth": "read",
+   "layers": [
+    "text collation",
+    "VL",
+    "NOTAE"
+   ],
+   "date": "2026-12-09"
+  },
+  {
+   "leaf": "n578",
+   "cols": [
+    "1079",
+    "1080"
+   ],
+   "from": "1079A",
+   "to": "1080D",
+   "depth": "read",
+   "layers": [
+    "text collation",
+    "VL",
+    "NOTAE"
+   ],
+   "date": "2026-12-09"
+  },
+  {
+   "leaf": "n579",
+   "cols": [
+    "1081",
+    "1082"
+   ],
+   "from": "1081A",
+   "to": "1082D",
+   "depth": "read",
+   "layers": [
+    "text collation",
+    "VL",
+    "NOTAE"
+   ],
+   "date": "2026-12-09"
+  },
+  {
+   "leaf": "n580",
+   "cols": [
+    "1083",
+    "1084"
+   ],
+   "from": "1083A",
+   "to": "1084D",
+   "depth": "read",
+   "layers": [
+    "text collation",
+    "VL",
+    "NOTAE"
+   ],
+   "date": "2026-12-09"
+  },
+  {
+   "leaf": "n581",
+   "cols": [
+    "1085",
+    "1086"
+   ],
+   "from": "1085A",
+   "to": "1086D",
+   "depth": "read",
+   "layers": [
+    "text collation",
+    "VL",
+    "NOTAE"
+   ],
+   "date": "2026-12-09"
+  },
+  {
+   "leaf": "n582",
+   "cols": [
+    "1087",
+    "1088"
+   ],
+   "from": "1087A",
+   "to": "1088D",
+   "depth": "read",
+   "layers": [
+    "text collation",
+    "VL",
+    "NOTAE"
+   ],
+   "date": "2026-12-09"
+  },
+  {
+   "leaf": "n583",
+   "cols": [
+    "1089",
+    "1090"
+   ],
+   "from": "1089A",
+   "to": "1089B",
+   "depth": "read",
+   "layers": [
+    "text collation",
+    "VL",
+    "NOTAE"
+   ],
+   "date": "2026-12-09"
+  }
+ ]
+}

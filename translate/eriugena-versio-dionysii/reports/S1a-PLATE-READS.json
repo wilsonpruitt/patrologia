@@ -1,0 +1,93 @@
+{
+ "work": "9184",
+ "stint": "S1a",
+ "series": "pl",
+ "volume": 122,
+ "scan": "archive.org patrologiaecurs113unkngoog, page/n<LEAF>.jpg (4309x6684, 1-bit), cropped locally in the stint scratchpad.",
+ "page_map": "leaf = (odd column + 77) / 2, confirmed by the printed corners, read first on every leaf n550–n558.",
+ "second_witness": "Google Books Princeton YkVOAAAAYAAJ, pg=PA<odd col> (PA1025, PA1027, PA1035, PA1037, PA1039), signed click3 fetch at 575 px and 1280 px.",
+ "note": "For the coordinator to merge into data/plate-reads.json under works.9184 (stints may not write data/*).",
+ "reads": [
+  {
+   "from": "1023",
+   "to": "1024",
+   "depth": "read",
+   "date": "2026-12-09",
+   "page": "n550",
+   "source": "archive n550, corners 1023/1024; foot of the page read for the setup question (where the sigla block is).",
+   "found": "The A–H sigla table and the first JOANNIS SCOTI VERSIO OPERUM S. DIONYSII AREOPAGITAE banner print here, under the end of the preceding work. 9184 begins on col 1023/1024. The banner patch is proposed (E13). Running text of 1023 belongs to another work and was not collated."
+  },
+  {
+   "from": "1025",
+   "to": "1026",
+   "depth": "full",
+   "date": "2026-12-09",
+   "page": "n551",
+   "source": "archive n551 + Princeton PA1025, corners 1025/1026; full-width text, then the foot.",
+   "found": "VL 14 (= inventory). NOTAE 0. udicio (TEI) / sudicio (both copies): patch proposed. Head III Operam (TEI) / Operum (plate): patch proposed. quailtate: on the plate. Testimonia I and II carry no apparatus."
+  },
+  {
+   "from": "1027",
+   "to": "1028",
+   "depth": "full",
+   "date": "2026-12-09",
+   "page": "n552",
+   "source": "archive n552 + Princeton PA1027, corners 1027/1028; full width; the right margin of the archive copy is clipped at line ends.",
+   "found": "VL 46 (= inventory). NOTA a (Act. XVII, 34). Patches proposed: qul→qui, apposni→apposui, sni siguum→sui signum. ab nominibus: on the plate."
+  },
+  {
+   "from": "1029",
+   "to": "1030",
+   "depth": "full",
+   "date": "2026-12-09",
+   "page": "n553",
+   "source": "archive n553, corners 1029/1030; end of Anastasius full width, banner + PRAEFATIO head, verses in two columns, two VL blocks.",
+   "found": "VL 46 in TWO blocks (22 + 24; numbering restarts). The inventory says 24. NOTAE 0. The verses match the TEI."
+  },
+  {
+   "from": "1031A",
+   "to": "1032D",
+   "depth": "full",
+   "date": "2026-12-09",
+   "page": "n554",
+   "source": "archive n554, corners 1031/1032; both columns in bands A–D.",
+   "found": "VL 43 (42 + 27*) (= inventory). NOTAE 0. Text matches the TEI. The D band letter sits a line lower than our [1032D] (anchor positions are the TEI's; no action)."
+  },
+  {
+   "from": "1033A",
+   "to": "1034D",
+   "depth": "full",
+   "date": "2026-12-09",
+   "page": "n555",
+   "source": "archive n555, corners 1033/1034; both columns in segments.",
+   "found": "VL 30 (= inventory). NOTA a (prose, D's remark on contemplatus). Text matches the TEI."
+  },
+  {
+   "from": "1035A",
+   "to": "1036D",
+   "depth": "full",
+   "date": "2026-12-09",
+   "page": "n556",
+   "source": "archive n556 + Princeton PA1035, corners 1035/1036; capitula read in printed order.",
+   "found": "VL 22 (= inventory). NOTA a (prose, E's order of the images). The capitula print I–IX col 1035 and X–XV col 1036; our TEI scrambles them. cap. III numeral prints II.; cap. XV prints o a (both copies)."
+  },
+  {
+   "from": "1037A",
+   "to": "1038D",
+   "depth": "full",
+   "date": "2026-12-09",
+   "page": "n557",
+   "source": "archive n557 (left edge clipped) + Princeton PA1037 (whole page), corners 1037/1038.",
+   "found": "VL 42 (inventory 41, from the clipped copy; it foresaw 42). NOTAE a–d. Text matches the TEI except potentates, which is the plate's own ([gr:])."
+  },
+  {
+   "from": "1039A",
+   "to": "1039B",
+   "depth": "full",
+   "date": "2026-12-09",
+   "page": "n558",
+   "source": "archive n558 + Princeton PA1039, corners 1039/1040; col 1039 from its top to 'summitates.' (the end of CH 1). The rest of the leaf is stint S1b's.",
+   "found": "VL keys 1–10 (of 29 on the leaf; 11–29 and NOTAE a–b are CH 2, S1b). The apparatus prints no numeral 5. Patches proposed: lerarchiarum→Ierarchiarum; comma after materiali removed."
+  }
+ ]
+}

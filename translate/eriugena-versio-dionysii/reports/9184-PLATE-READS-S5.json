@@ -1,0 +1,192 @@
+{
+ "work": "9184",
+ "series": "pl",
+ "volume": 122,
+ "scan": "archive.org patrologiaecurs113unkngoog, leaf = (odd column + 77)/2; second witness Google YkVOAAAAYAAJ PA1111 for two word-level doubts (An animum; ἐνστασεως)",
+ "note": "Stint S5 plate reads, cols 1111-1128D. Proposed for data/plate-reads.json (works.9184.reads) by the coordinator; S5 may not write data/*. Text collated against our TEI on every column; differences in 9184-PENDING-TEI-PATCHES-S5.md.",
+ "reads": [
+  {
+   "leaf": "n594",
+   "cols": [
+    "1111",
+    "1112"
+   ],
+   "from": "1111A",
+   "to": "1112D",
+   "depth": "read",
+   "layers": [
+    "text collation",
+    "VL",
+    "NOTAE"
+   ],
+   "date": "2026-12-09",
+   "by": "E8 stint S5",
+   "note": "JOANNIS SCOTI; corners read"
+  },
+  {
+   "leaf": "n595",
+   "cols": [
+    "1113",
+    "1114"
+   ],
+   "from": "1113A",
+   "to": "1114D",
+   "depth": "read",
+   "layers": [
+    "text collation",
+    "VL",
+    "NOTAE"
+   ],
+   "date": "2026-12-09",
+   "by": "E8 stint S5",
+   "note": ""
+  },
+  {
+   "leaf": "n596",
+   "cols": [
+    "1115",
+    "1116"
+   ],
+   "from": "1115A",
+   "to": "1116D",
+   "depth": "read",
+   "layers": [
+    "text collation",
+    "VL",
+    "NOTAE"
+   ],
+   "date": "2026-12-09",
+   "by": "E8 stint S5",
+   "note": ""
+  },
+  {
+   "leaf": "n597",
+   "cols": [
+    "1117",
+    "1118"
+   ],
+   "from": "1117A",
+   "to": "1118D",
+   "depth": "read",
+   "layers": [
+    "text collation",
+    "VL",
+    "NOTAE"
+   ],
+   "date": "2026-12-09",
+   "by": "E8 stint S5",
+   "note": "right corner garbled on the archive copy; column sequence from the anchors"
+  },
+  {
+   "leaf": "n598",
+   "cols": [
+    "1119",
+    "1120"
+   ],
+   "from": "1119A",
+   "to": "1120D",
+   "depth": "read",
+   "layers": [
+    "text collation",
+    "VL",
+    "NOTAE"
+   ],
+   "date": "2026-12-09",
+   "by": "E8 stint S5",
+   "note": ""
+  },
+  {
+   "leaf": "n599",
+   "cols": [
+    "1121",
+    "1122"
+   ],
+   "from": "1121A",
+   "to": "1122D",
+   "depth": "read",
+   "layers": [
+    "text collation",
+    "VL",
+    "NOTAE"
+   ],
+   "date": "2026-12-09",
+   "by": "E8 stint S5",
+   "note": ""
+  },
+  {
+   "leaf": "n600",
+   "cols": [
+    "1123",
+    "1124"
+   ],
+   "from": "1123A",
+   "to": "1124D",
+   "depth": "read",
+   "layers": [
+    "text collation",
+    "VL",
+    "NOTAE"
+   ],
+   "date": "2026-12-09",
+   "by": "E8 stint S5",
+   "note": "both corners smudged; 1123 by sequence"
+  },
+  {
+   "leaf": "n601",
+   "cols": [
+    "1125",
+    "1126"
+   ],
+   "from": "1125A",
+   "to": "1126D",
+   "depth": "read",
+   "layers": [
+    "text collation",
+    "VL",
+    "NOTAE"
+   ],
+   "date": "2026-12-09",
+   "by": "E8 stint S5",
+   "note": ""
+  },
+  {
+   "leaf": "n602",
+   "cols": [
+    "1127",
+    "1128"
+   ],
+   "from": "1127A",
+   "to": "1128D",
+   "depth": "read",
+   "layers": [
+    "text collation",
+    "VL",
+    "NOTAE"
+   ],
+   "date": "2026-12-09",
+   "by": "E8 stint S5",
+   "note": "left corner smudged"
+  }
+ ],
+ "pg3_greek_checks": {
+  "scan": "raw/pg-pdf/003.pdf, pdf p = cols 2p-1/2p except the DN 2 leaf swap (pdf 321 = 643/644, 322 = 641/642, 323 = 647/648, 324 = 645/646), corners read",
+  "pages": [
+   293,
+   294,
+   295,
+   296,
+   297,
+   298,
+   299,
+   319,
+   322,
+   323,
+   324,
+   325,
+   340,
+   341,
+   342
+  ],
+  "what": "every Greek string quoted in an S5 [gr:] read at the plate"
+ }
+}
