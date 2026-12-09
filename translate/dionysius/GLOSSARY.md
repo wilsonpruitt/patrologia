@@ -764,3 +764,49 @@ Binding on S4–S6; the harmoniser brings dn-001–012 to these rows by lemma.
 
 **§ 6 additions:** *On the Angelic Properties and Orders* · *On the Soul* · *On the Just and Divine Judgement* (Περὶ δικαίου καὶ θείου δικαιωτηρίου) — Dionysius's own named works, italic, P note at first mention.
 **Scripture not on disk** (Proverbs, Wisdom, Deuteronomy, 3 Kingdoms): the S note says "not checked against Swete"; quote only what the Greek gives.
+
+## 20. DN round-2 rulings (Opus coordinator, 2026-12-09; `translate/dionysius-dn/reports/S4–S6.md`); binding on the harmoniser for all 22 chunks
+
+**Ch. 5 decisions confirmed (S4):** τὸ εἶναι **to be** wherever τὸ ὄν stands near (T note at p0409.30); τὸ ὄν as a name **Being**; ὁ ὤν **He Who Is**. τὸ αὐτὸ εἶναι / τὸ αὐτοεῖναι (αὐτό inside the article) **Being-itself**; αὐτὸ τὸ εἶναι (outside) **to be itself** — S6's lower-case "being itself" for that phrase becomes "to be itself". ὁ προών **he who is before** (off ὑπάρχω "exist"). ἀρχή with μεσότης and τελευτή **beginning** (middle, ending), T note.
+**αὐτο- coinages confirmed:** Supergoodness-itself, Aeon-itself, Shares-themselves (αὐτομετοχαί), Essentiation-itself (αὐτοουσίωσις), Vivification-itself (αὐτοζώωσις), Deification-itself (αὐτοθέωσις); one αὐτο- over two nouns "Goodness- and Deity-itself"; with an adjective "self-" (self-superessential, self-living, self-beauty-making).
+**Capitals:** the divine names DN treats as chapter subjects are capitalised when they stand as names of God: the Good, the Beautiful, Light, Eros, Being, Life, Wisdom, Mind, Word, Truth, Faith, Power, Justice, Salvation, Redemption, the Great, the Small, the Same, the Other, the Like, the Unlike, Rest, Motion, Equality, the Almighty, the Ancient of Days, Peace, Holy of Holies, King of Kings, Lord of Lords, God of Gods, the Perfect, the One. Lower case when the word is not a name of God.
+
+| Greek | English | note |
+|---|---|---|
+| θεότης; ὑπερθεότης | **Godhead**; supergodhead | inside αὐτο- "Deity-itself" (§ 18) stands |
+| βασιλεία | **kingship** (DN 12 defines it as an office); "kingdom" only in a Scripture quotation that means a realm | harmoniser sweeps dn-001/002 |
+| ὅλως | at all; **wholly** where set against ἐν μέρει (p0478.18); "in sum" summarising | |
+| ἐπιβάλλω; ἐπιβολή | approach; **fall to** (of a share, p0448.06) and **lay upon** (p0469.09) by sense, T note | |
+| στάσις | rest; "stand" at p0448.39 with T note | |
+| ἀρχισυνάγωγος | **source-gathering** | S2's "chief-gatherer" swept |
+| θεϊκός; θεϊκῶς | deific; deifically (keep the pair) | θεῖος divine, θείως divinely |
+| στοιχειώδης; στοιχειωτικός | elemental; **element-forming** | |
+| καταλαμβάνω; περιλαμβάνω; περιέχω | **comprehend**; **embrace**; encompass | |
+| λέξις; ἔκφρασις | **diction**; **expression** | |
+| χορηγός; χορηγία; χορηγέω; ἐπίδοσις | bestower; **bestowal**; bestow; endowment | |
+| κρᾶσις | blending | |
+| διεξοδικῶς | **in detail** | |
+| παρακτικός | producing | § 19 παράγω produce |
+| ἀνυμνέω; ἐξυμνέω; ὑμνέω | hymn; hymn forth; hymn | |
+| ποθέω; πόθος | crave; craving | ἐράω yearn for (§ 14), ἐφίεμαι long for |
+| ἐπέραστος | lovely (off ἐράω's "yearn") | |
+| σύνεσις | intelligence | διάνοια understanding |
+| ἀπολείπω | fall behind; "be left wanting" by sense | |
+| ἱερὸς Λόγος (p0436.43) | the sacred Word (ambiguity kept) | |
+| ἀληθότης | verity | |
+| παντοδύναμος; παγκρατής; ἀκρατής | all-powerful; all-holding; unheld | |
+| ὑπερδύναμος; ὑπερδύναμαι | superpowerful; be more than able | |
+| ἐπινοέω; ἀνεπινόητος | devise; undevisable | |
+| ἄκλιτος; ἀπαρέγκλιτος; ἀῤῥεπής | undeclining; undeviating; uninclining | |
+| ἄπτωτος; ἀδιάπτωτος; ἀμετάπτωτος | unfallen; unlapsing; unfalling | |
+| ἄλυτος; ἀδιάλυτος | unloosable; indissoluble | |
+| ἀρχαῖος; ἀρχαιότης | primeval; primevalness (off παλαιός ancient) | |
+| ἔγχρονος; καιρός; ἐπίκαιρος; συναΐδιος | temporal; season; momentary; co-perpetual | |
+| ἄρνησις | disowning (off ἀπόφασις negation) | |
+| ἀπονέμω; ἀποδίδωμι | dispense; assign | |
+| αὐτοπραγία; ἰδιοπραγία; ἀλλοτριοπραγία | self-doing; the doing of its own; the doing of what is another's | |
+| ὑποστάτης / ὑποστάτις | giver of subsistence | |
+| ἀκινησία; συμφυΐα | unmovedness; connaturality | |
+| δοξάζω; κυρεία; δυναστεία | hold (an opinion); dominion; sovereignty | δυνάστης Sovereign (§ 18) |
+| ἀπειρόνικος | untried in victory (ἄπειρος "inexperienced", not "infinite"), T note | |
+| ἑλικοειδής | spiral | image check p0458.40 |
