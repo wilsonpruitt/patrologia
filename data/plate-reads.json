@@ -33734,8 +33734,8 @@
    "volume": 122,
    "scan": "archive.org patrologiaecurs113unkngoog, page/n<LEAF>.jpg (4309x6684, 1-bit), cropped locally in the stint scratchpad.",
    "page_map": "leaf = (odd column + 77) / 2, confirmed by the printed corners, read first on every leaf n550–n558.",
-   "second_witness": "Google Books Princeton YkVOAAAAYAAJ, pg=PA<odd col> (PA1025, PA1027, PA1035, PA1037, PA1039), signed click3 fetch at 575 px and 1280 px. | S3: Google PA1069, PA1071, PA1075, PA1077, PA1083, PA1085 | S5: Google PA1111 for two word-level doubts; PG 3 plates (raw/pg-pdf/003.pdf) for the [gr:] Greek (see pg3_greek_checks).",
-   "note": "Merged 2026-12-09 by the E8 integrator from round-1 stints S1a (cols 1023-1039), S3 (1069-1089B), S5 (1111-1128D); sources reports/S1a-PLATE-READS.json, 9184-PLATE-READS-S3.json, 9184-PLATE-READS-S5.json. Depths are as each stint recorded them ('full' or 'read'); a letter-exhaustive TEI-vs-plate sweep of the whole Latin is owed after the last stint, GLOSSARY R1. Rounds 2-4 append their reads here. Boundary leaves shared between stints are read once per stint.",
+   "second_witness": "Google Books Princeton YkVOAAAAYAAJ, pg=PA<odd col> (PA1025, PA1027, PA1035, PA1037, PA1039), signed click3 fetch at 575 px and 1280 px. | S3: Google PA1069, PA1071, PA1075, PA1077, PA1083, PA1085 | S5: Google PA1111 for two word-level doubts; PG 3 plates (raw/pg-pdf/003.pdf) for the [gr:] Greek (see pg3_greek_checks). | S1b: Princeton PA1041, PA1043, PA1045, PA1049, PA1051, PA1053, PA1055, PA1057, PA1059 (word-level only) | S4: Google YkVOAAAAYAAJ PA<col> (word/point level); S6: archive only",
+   "note": "Merged 2026-12-09 by the E8 integrator from round-1 stints S1a (cols 1023-1039), S3 (1069-1089B), S5 (1111-1128D); sources reports/S1a-PLATE-READS.json, 9184-PLATE-READS-S3.json, 9184-PLATE-READS-S5.json. Depths are as each stint recorded them ('full' or 'read'); a letter-exhaustive TEI-vs-plate sweep of the whole Latin is owed after the last stint, GLOSSARY R1. Rounds 2-4 append their reads here. Boundary leaves shared between stints are read once per stint. Round 2 appended 2026-12-09 by the integrator R2 from S1b (cols 1039-1060, 11 reads), S4 (1089B-1112B, 12), S6 (1129A-1148D, 10); sources reports/S1b-, S4-, S6-PLATE-READS.json. Shared boundary leaves are read once per stint (n558 S1a+S1b, n568 S1b, n583 S3+S4, n594 S4+S5, n602 S5+S6; n612 read by S6 for S7).",
    "reads": [
     {
      "from": "1023",
@@ -33818,6 +33818,16 @@
      "stint": "S1a"
     },
     {
+     "from": "1039",
+     "to": "1040",
+     "depth": "full",
+     "date": "2026-12-09",
+     "page": "n558",
+     "source": "archive n558 (Princeton not needed: clean), corners 1039/1040; S1b read the leaf whole, collated 1039C–1040D, recovered keys 11–29 and NOTAE a–b (keys 1–10 S1a's).",
+     "found": "VL 11–29 (19) + NOTAE a, b = inventory for S1b's share. TEI lerarchiae (1039C) / plate Ierarchiae: patch proposed. NOTA a XXIII broken type.",
+     "stint": "S1b"
+    },
+    {
      "from": "1039A",
      "to": "1039B",
      "depth": "full",
@@ -33826,6 +33836,106 @@
      "source": "archive n558 + Princeton PA1039, corners 1039/1040; col 1039 from its top to 'summitates.' (the end of CH 1). The rest of the leaf is stint S1b's.",
      "found": "VL keys 1–10 (of 29 on the leaf; 11–29 and NOTAE a–b are CH 2, S1b). The apparatus prints no numeral 5. Patches proposed: lerarchiarum→Ierarchiarum; comma after materiali removed.",
      "stint": "S1a"
+    },
+    {
+     "from": "1041",
+     "to": "1042",
+     "depth": "full",
+     "date": "2026-12-09",
+     "page": "n559",
+     "source": "archive n559 (left column clipped) + Princeton PA1041, corners 1041/1042 read on PA1041.",
+     "found": "VL 38, NOTAE 3 = inventory. VL 26 has no siglum. No text difference.",
+     "stint": "S1b"
+    },
+    {
+     "from": "1043",
+     "to": "1044",
+     "depth": "full",
+     "date": "2026-12-09",
+     "page": "n560",
+     "source": "archive n560, corners 1043/1044.",
+     "found": "VL 35 + 25* (36 entries), NOTAE a–e = inventory. quodomnium fused on the plate (no patch). VL 33 prints consummatira.",
+     "stint": "S1b"
+    },
+    {
+     "from": "1045",
+     "to": "1046",
+     "depth": "full",
+     "date": "2026-12-09",
+     "page": "n561",
+     "source": "archive n561 (left clipped) + Princeton PA1045, corners on PA1045.",
+     "found": "VL 44 (43 vl-prose), NOTA a = inventory. TEI omnimo (1045D) / plate omnino both copies: patch proposed. Floss's bracket [omnem vitam … innumerabiliter] as printed.",
+     "stint": "S1b"
+    },
+    {
+     "from": "1047",
+     "to": "1048",
+     "depth": "full",
+     "date": "2026-12-09",
+     "page": "n562",
+     "source": "archive n562, corners 1047/1048.",
+     "found": "VL 21, NOTAE a–j = inventory. No text difference.",
+     "stint": "S1b"
+    },
+    {
+     "from": "1049",
+     "to": "1050",
+     "depth": "full",
+     "date": "2026-12-09",
+     "page": "n563",
+     "source": "archive n563, corners 1049/1050.",
+     "found": "VL 21, NOTAE a–d = inventory. sicsic on the plate (no patch). VL 10 prints es:; VL 12 does not fit its word; NOTA c faint.",
+     "stint": "S1b"
+    },
+    {
+     "from": "1051",
+     "to": "1052",
+     "depth": "full",
+     "date": "2026-12-09",
+     "page": "n564",
+     "source": "archive n564, corners 1051/1052.",
+     "found": "VL 17 + 10* (first entry unnumbered), NOTAE a, b = inventory. No text difference.",
+     "stint": "S1b"
+    },
+    {
+     "from": "1053",
+     "to": "1054",
+     "depth": "full",
+     "date": "2026-12-09",
+     "page": "n565",
+     "source": "archive n565 + Princeton PA1053 (one line), corners 1053/1054.",
+     "found": "VL 14, NOTAE a, b = inventory. Plate prints circumligans. with a stop (our chunk has none).",
+     "stint": "S1b"
+    },
+    {
+     "from": "1055",
+     "to": "1056",
+     "depth": "full",
+     "date": "2026-12-09",
+     "page": "n566",
+     "source": "archive n566 + Princeton PA1055, corners 1055/1056.",
+     "found": "VL 13 + 7*, NOTAE a–g = inventory. TEI Secundum (1056D) / plate Secundam both copies: patch proposed. 1056C est, / est. copies disagree, left.",
+     "stint": "S1b"
+    },
+    {
+     "from": "1057",
+     "to": "1058",
+     "depth": "full",
+     "date": "2026-12-09",
+     "page": "n567",
+     "source": "archive n567 (left clipped) + Princeton PA1057 (left column and corners).",
+     "found": "VL 10 + 1*, NOTAE a–h = inventory. paticipatam on the plate (no patch). VL 7 keyed in the chapter X head.",
+     "stint": "S1b"
+    },
+    {
+     "from": "1059",
+     "to": "1060",
+     "depth": "full",
+     "date": "2026-12-09",
+     "page": "n568",
+     "source": "archive n568 + Princeton PA1059, corners 1059/1060.",
+     "found": "VL 8 + 1*, NOTAE a, b = inventory; S1b's share 1, 1*, a (to 1059B), the rest handed to S2 for chunk 0010. anieperfectae (TEI) undecided at the plate (t/i), not patched. NOTA a prints fai. VI.",
+     "stint": "S1b"
     },
     {
      "leaf": "n573",
@@ -34026,6 +34136,222 @@
      "stint": "S3"
     },
     {
+     "leaf": "n583",
+     "cols": [
+      "1089",
+      "1090"
+     ],
+     "from": "1089B",
+     "to": "1090D",
+     "depth": "read",
+     "layers": [
+      "text collation",
+      "VL",
+      "NOTAE"
+     ],
+     "date": "2026-12-09",
+     "note": "shared with S3; S4 read from 1089B (S3 owns NOTA a at 1089A)",
+     "stint": "S4",
+     "page": "n583"
+    },
+    {
+     "leaf": "n584",
+     "cols": [
+      "1091",
+      "1092"
+     ],
+     "from": "1091",
+     "to": "1092D",
+     "depth": "read",
+     "layers": [
+      "text collation",
+      "VL",
+      "NOTAE"
+     ],
+     "date": "2026-12-09",
+     "stint": "S4",
+     "page": "n584"
+    },
+    {
+     "leaf": "n585",
+     "cols": [
+      "1093",
+      "1094"
+     ],
+     "from": "1093",
+     "to": "1094D",
+     "depth": "read",
+     "layers": [
+      "text collation",
+      "VL",
+      "NOTAE"
+     ],
+     "date": "2026-12-09",
+     "stint": "S4",
+     "page": "n585"
+    },
+    {
+     "leaf": "n586",
+     "cols": [
+      "1095",
+      "1096"
+     ],
+     "from": "1095",
+     "to": "1096D",
+     "depth": "read",
+     "layers": [
+      "text collation",
+      "VL",
+      "NOTAE"
+     ],
+     "date": "2026-12-09",
+     "stint": "S4",
+     "page": "n586"
+    },
+    {
+     "leaf": "n587",
+     "cols": [
+      "1097",
+      "1098"
+     ],
+     "from": "1097",
+     "to": "1098D",
+     "depth": "read",
+     "layers": [
+      "text collation",
+      "VL",
+      "NOTAE"
+     ],
+     "date": "2026-12-09",
+     "stint": "S4",
+     "page": "n587"
+    },
+    {
+     "leaf": "n588",
+     "cols": [
+      "1099",
+      "1100"
+     ],
+     "from": "1099",
+     "to": "1100D",
+     "depth": "read",
+     "layers": [
+      "text collation",
+      "VL",
+      "NOTAE"
+     ],
+     "date": "2026-12-09",
+     "stint": "S4",
+     "page": "n588"
+    },
+    {
+     "leaf": "n589",
+     "cols": [
+      "1101",
+      "1102"
+     ],
+     "from": "1101",
+     "to": "1102D",
+     "depth": "read",
+     "layers": [
+      "text collation",
+      "VL",
+      "NOTAE"
+     ],
+     "date": "2026-12-09",
+     "stint": "S4",
+     "page": "n589"
+    },
+    {
+     "leaf": "n590",
+     "cols": [
+      "1103",
+      "1104"
+     ],
+     "from": "1103",
+     "to": "1104D",
+     "depth": "read",
+     "layers": [
+      "text collation",
+      "VL",
+      "NOTAE"
+     ],
+     "date": "2026-12-09",
+     "stint": "S4",
+     "page": "n590"
+    },
+    {
+     "leaf": "n591",
+     "cols": [
+      "1105",
+      "1106"
+     ],
+     "from": "1105",
+     "to": "1106D",
+     "depth": "read",
+     "layers": [
+      "text collation",
+      "VL",
+      "NOTAE"
+     ],
+     "date": "2026-12-09",
+     "stint": "S4",
+     "page": "n591"
+    },
+    {
+     "leaf": "n592",
+     "cols": [
+      "1107",
+      "1108"
+     ],
+     "from": "1107",
+     "to": "1108D",
+     "depth": "read",
+     "layers": [
+      "text collation",
+      "VL",
+      "NOTAE"
+     ],
+     "date": "2026-12-09",
+     "stint": "S4",
+     "page": "n592"
+    },
+    {
+     "leaf": "n593",
+     "cols": [
+      "1109",
+      "1110"
+     ],
+     "from": "1109",
+     "to": "1110D",
+     "depth": "read",
+     "layers": [
+      "text collation",
+      "VL",
+      "NOTAE"
+     ],
+     "date": "2026-12-09",
+     "stint": "S4",
+     "page": "n593"
+    },
+    {
+     "leaf": "n594",
+     "cols": [
+      "1111",
+      "1112"
+     ],
+     "from": "1111",
+     "to": "1112B",
+     "depth": "read",
+     "layers": [
+      "text collation"
+     ],
+     "date": "2026-12-09",
+     "note": "VL 1-6 on this leaf were recovered by S5 (already in data/plate-notes/9184.tsv); S4 collated the text and placed nothing new",
+     "stint": "S4",
+     "page": "n594"
+    },
+    {
      "leaf": "n594",
      "cols": [
       "1111",
@@ -34204,6 +34530,206 @@
      "note": "left corner smudged",
      "page": "n602",
      "stint": "S5"
+    },
+    {
+     "leaf": "n603",
+     "cols": [
+      "1129",
+      "1130"
+     ],
+     "from": "1129A",
+     "to": "1130D",
+     "depth": "read",
+     "layers": [
+      "text collation",
+      "VL",
+      "NOTAE"
+     ],
+     "date": "2026-12-09",
+     "by": "E8 stint S6",
+     "note": "corners read",
+     "stint": "S6",
+     "page": "n603"
+    },
+    {
+     "leaf": "n604",
+     "cols": [
+      "1131",
+      "1132"
+     ],
+     "from": "1131A",
+     "to": "1132D",
+     "depth": "read",
+     "layers": [
+      "text collation",
+      "VL",
+      "NOTAE"
+     ],
+     "date": "2026-12-09",
+     "by": "E8 stint S6",
+     "note": "corners read",
+     "stint": "S6",
+     "page": "n604"
+    },
+    {
+     "leaf": "n605",
+     "cols": [
+      "1133",
+      "1134"
+     ],
+     "from": "1133A",
+     "to": "1134D",
+     "depth": "read",
+     "layers": [
+      "text collation",
+      "VL",
+      "NOTAE"
+     ],
+     "date": "2026-12-09",
+     "by": "E8 stint S6",
+     "note": "corners read",
+     "stint": "S6",
+     "page": "n605"
+    },
+    {
+     "leaf": "n606",
+     "cols": [
+      "1135",
+      "1136"
+     ],
+     "from": "1135A",
+     "to": "1136D",
+     "depth": "read",
+     "layers": [
+      "text collation",
+      "VL",
+      "NOTAE"
+     ],
+     "date": "2026-12-09",
+     "by": "E8 stint S6",
+     "note": "corners read",
+     "stint": "S6",
+     "page": "n606"
+    },
+    {
+     "leaf": "n607",
+     "cols": [
+      "1137",
+      "1138"
+     ],
+     "from": "1137A",
+     "to": "1138D",
+     "depth": "read",
+     "layers": [
+      "text collation",
+      "VL",
+      "NOTAE"
+     ],
+     "date": "2026-12-09",
+     "by": "E8 stint S6",
+     "note": "corners read; note 4 keyed but not printed; also on Google PA1137",
+     "stint": "S6",
+     "page": "n607"
+    },
+    {
+     "leaf": "n608",
+     "cols": [
+      "1139",
+      "1140"
+     ],
+     "from": "1139A",
+     "to": "1140D",
+     "depth": "read",
+     "layers": [
+      "text collation",
+      "VL",
+      "NOTAE"
+     ],
+     "date": "2026-12-09",
+     "by": "E8 stint S6",
+     "note": "corners read; right corner smudged, reads 114[0]",
+     "stint": "S6",
+     "page": "n608"
+    },
+    {
+     "leaf": "n609",
+     "cols": [
+      "1141",
+      "1142"
+     ],
+     "from": "1141A",
+     "to": "1142D",
+     "depth": "read",
+     "layers": [
+      "text collation",
+      "VL",
+      "NOTAE"
+     ],
+     "date": "2026-12-09",
+     "by": "E8 stint S6",
+     "note": "corners read",
+     "stint": "S6",
+     "page": "n609"
+    },
+    {
+     "leaf": "n610",
+     "cols": [
+      "1143",
+      "1144"
+     ],
+     "from": "1143A",
+     "to": "1144D",
+     "depth": "read",
+     "layers": [
+      "text collation",
+      "VL",
+      "NOTAE"
+     ],
+     "date": "2026-12-09",
+     "by": "E8 stint S6",
+     "note": "corners read; VL 3 siglum broken sort; Google PA1143 same",
+     "stint": "S6",
+     "page": "n610"
+    },
+    {
+     "leaf": "n611",
+     "cols": [
+      "1145",
+      "1146"
+     ],
+     "from": "1145A",
+     "to": "1146D",
+     "depth": "read",
+     "layers": [
+      "text collation",
+      "VL",
+      "NOTAE"
+     ],
+     "date": "2026-12-09",
+     "by": "E8 stint S6",
+     "note": "corners read; left column recropped",
+     "stint": "S6",
+     "page": "n611"
+    },
+    {
+     "leaf": "n612",
+     "cols": [
+      "1147",
+      "1148"
+     ],
+     "from": "1147A",
+     "to": "1148D",
+     "depth": "read",
+     "layers": [
+      "text collation",
+      "VL",
+      "NOTAE"
+     ],
+     "date": "2026-12-09",
+     "by": "E8 stint S6",
+     "note": "corners read; only 1147A (CAPITULUM V head) in S6 chunk 0033; rest of the leaf collated and its notes recorded for S7",
+     "stint": "S6",
+     "page": "n612"
     }
    ],
    "pg3_greek_checks": {

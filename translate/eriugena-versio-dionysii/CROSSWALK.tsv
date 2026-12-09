@@ -46,8 +46,8 @@ DN-FRONT	DN: book title, epigramma, capitula table	1112B	1113	n594-n595	0025	215
 DN-01	DN chapter 1	1113	1119B	n595-n598	0025-0026	1927	in	de-divinis-nominibus	/pg/3/de-divinis-nominibus/		0597	0001-0002	0001 p2	2690	1.4	
 DN-02	DN chapter 2	1119B	1126A	n598-n601	0027-0028	2419	in	de-divinis-nominibus	/pg/3/de-divinis-nominibus/	0636	0652	0003-0004	0003 p1	3403	1.41	
 DN-03	DN chapter 3	1126A	1128C	n601-n602	0029	913	in	de-divinis-nominibus	/pg/3/de-divinis-nominibus/	0680	0684	0005	0005 p1	1300	1.42	
-DN-04	DN chapter 4	1128C	1146D	n602-n611	0029-0033	7003	in	de-divinis-nominibus	/pg/3/de-divinis-nominibus/	0693	0736	0006-0012	0006 p1	9974	1.42	
-DN-05	DN chapter 5	1146D	1151B	n611-n614	0033-0034	1784	in	de-divinis-nominibus	/pg/3/de-divinis-nominibus/	0816	0825	0013-0014	0013 p1	2534	1.42	
+DN-04	DN chapter 4	1128C	1146D	n602-n611	0029-0033	7003	in	de-divinis-nominibus	/pg/3/de-divinis-nominibus/	0693	0736	0006-0012	0006 p1	9974	1.42	S6 read positions (PG 3 Greek, by chunk): 0030 PG 693B–713A; 0031 713A–721A; 0032 721C–732A; 0033 732A–736B, then the CAPITULUM V head (PG 816).
+DN-05	DN chapter 5	1146D	1151B	n612-n614	0033-0034	1784	in	de-divinis-nominibus	/pg/3/de-divinis-nominibus/	0816	0825	0013-0014	0013 p1	2534	1.42	DN 5's first leaf is n612 (the CAPITULUM V head is printed at the top of n612, col. 1147A); n611 holds only the end of DN 4. The DN-04 end anchor 1146D stands (S6).
 DN-06	DN chapter 6	1151B	1152C	n614	0035	495	in	de-divinis-nominibus	/pg/3/de-divinis-nominibus/	0856	0857	0015	0015 p1	649	1.31	
 DN-07	DN chapter 7	1152C	1156B	n614-n616	0036	1324	in	de-divinis-nominibus	/pg/3/de-divinis-nominibus/	0865	0873	0016	0016 p1	1892	1.43	
 DN-08	DN chapter 8	1156B	1160A	n616-n618	0037	1271	in	de-divinis-nominibus	/pg/3/de-divinis-nominibus/	0889	0897	0017	0017 p1	1896	1.49	

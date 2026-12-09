@@ -9,7 +9,7 @@
   "volume": 122,
   "colFirst": "1025",
   "colLast": "1194C",
-  "sourceWords": 56103,
+  "sourceWords": 56104,
   "sourceNotes": 0,
   "sourcePbMarks": 671,
   "chunkCount": 49,
@@ -695,7 +695,7 @@
       "heads": [
         "CAPITULUM IV. *De optimo, lumine, bono, amore, exstasi, zelo, et quia malum neque* ὄν, *neque ex eo, quod est, neque in existentibus.* (cont.)"
       ],
-      "words": 1511,
+      "words": 1510,
       "noteCount": 0,
       "incipit": "Ierothei sanctissimi ex amatoriis hymnis. Amorem sive divinum,"
     },
@@ -738,7 +738,7 @@
         "CAPITULUM IV. *De optimo, lumine, bono, amore, exstasi, zelo, et quia malum neque* ὄν, *neque ex eo, quod est, neque in existentibus.* (cont.)",
         "CAPITULUM V. *De ente in quo et de paradigmatibus.*"
       ],
-      "words": 846,
+      "words": 848,
       "noteCount": 0,
       "incipit": "Igitur anima malorum causa, sicut ignis calefaciendi: et"
     },
@@ -1072,15 +1072,15 @@
   ],
   "plateNotes": {
     "source": "data/plate-notes/9184.tsv",
-    "rows": 496,
-    "injected": 496,
+    "rows": 929,
+    "injected": 929,
     "byLayer": {
       "cn": 0,
-      "vl": 354,
-      "fn": 130,
-      "vl-prose": 12
+      "vl": 707,
+      "fn": 209,
+      "vl-prose": 13
     },
-    "trimmedAnchor": 0,
+    "trimmedAnchor": 5,
     "headAnchored": 0,
     "skipped": 0,
     "sequenceOk": true

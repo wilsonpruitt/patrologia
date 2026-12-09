@@ -1,5 +1,5 @@
 {
-    "note": "Corrections to the Corpus Corporum TEI for 9184 (Eriugena, Versio operum S. Dionysii, PL 122), applied by chunk-work.mjs BEFORE the transform. Corrections to the DIGITIZATION only. Merged 2026-12-09 from stints S1a (8), S3 (10), S5 (3); all accepted by the coordinator (GLOSSARY R1). Not patched (the plate's own, crux only): see reports/*PENDING-TEI-PATCHES*.md 'Not patches'; CH capitula 1035-1036 left as scrambled in the TEI (English in plate order, anchors in the Latin's order, R1).",
+    "note": "Corrections to the Corpus Corporum TEI for 9184 (Eriugena, Versio operum S. Dionysii, PL 122), applied by chunk-work.mjs BEFORE the transform. Corrections to the DIGITIZATION only. Merged 2026-12-09 from stints S1a (8), S3 (10), S5 (3); round 2 (integrator R2): S1b 4, S4 15, S6 10; all accepted by the coordinator (GLOSSARY R1). Not patched (the plate's own, crux only): see reports/*PENDING-TEI-PATCHES*.md 'Not patches'; CH capitula 1035-1036 left as scrambled in the TEI (English in plate order, anchors in the Latin's order, R1).",
     "patches": [
         {
             "work": "9184 Versio operum S. Dionysii (PL 122)",
@@ -147,6 +147,209 @@
             "find": "<pb n=\"1112C\"/>\n<list>\n<item> IX. De magno, parvo, eodem, altero, simili, dissimili.</item>\n</list>\n<list>\n<item>IV. De optimo, lumine, bono, amore, exstasi, zelo, et\nquia malum neque est, neque ex eo quod est, neque\nin existentibus.</item>\n<item> V. De existente in quo, et de paradigmatibus.</item>\n<item> VI. De vita.</item>\n<item> VII. De sapientia, intellectu, ratione, veritate, fide.</item>\n<item> VIII. De virtute, justitia, salute, redemptione, in quo et\nde inaequalitate.</item>\n        </list>\n\n<pb n=\"1111\"/>,\nstatu, motu, aequalitate.\n",
             "replace": "<pb n=\"1112C\"/>\n<list>\n<item>IV. De optimo, lumine, bono, amore, exstasi, zelo, et\nquia malum neque est, neque ex eo quod est, neque\nin existentibus.</item>\n<item> V. De existente in quo, et de paradigmatibus.</item>\n<item> VI. De vita.</item>\n<item> VII. De sapientia, intellectu, ratione, veritate, fide.</item>\n<item> VIII. De virtute, justitia, salute, redemptione, in quo et\nde inaequalitate.</item>\n<item> IX. De magno, parvo, eodem, altero, simili, dissimili, <pb n=\"1111\"/>statu, motu, aequalitate.</item>\n        </list>\n\n",
             "why": "CAPITULA OF DN OUT OF ORDER IN THE TEI (stint S5; plate n594): the TEI sets IX ahead of IV and cuts its tail (statu, motu, aequalitate) off into the X-XIII paragraph after a stray [1111] and comma. The plate runs I-III left, IV-IX right (IX complete), X-XIII. Reordered to the plate; the second [1111] is kept INSIDE the IX item so the column-anchor SEQUENCE is unchanged (1111, 1111C, 1112C, 1111, 1113), as the English already has it. Stray comma dropped. Integrator."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1039C",
+            "find": "omnis lerarchiae aestimamus",
+            "replace": "omnis Ierarchiae aestimamus",
+            "why": "PLATE READ n558: the face's capital I, as in every other Ierarch- on the page (S1a filed the same at 1039A). Stint S1b; filed by integrator R2."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1045D",
+            "find": "omnimo suum superexcellens",
+            "replace": "omnino suum superexcellens",
+            "why": "PLATE READ n561 + Princeton PA1045: omnino on both copies. Stint S1b; filed by integrator R2."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1056D",
+            "find": "Secundum vero, quae completur",
+            "replace": "Secundam vero, quae completur",
+            "why": "PLATE READ n566 + Princeton PA1055: Secundam on both copies (resuming secundam [dispositionem]). Stint S1b; filed by integrator R2."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1053C",
+            "find": "continentia circumligans\n</p>",
+            "replace": "continentia circumligans.\n</p>",
+            "why": "PLATE READ: the plate prints a full stop after circumligans, absent in the TEI (GLOSSARY R3: plate governs). 1056C (copies disagree) NOT patched, TEI stands. Stint S1b; filed by integrator R2."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1090A",
+            "find": "partitus, sec\nipsum",
+            "replace": "partitus, sed\nipsum",
+            "why": "PLATE READ n583 + PA1089: sed; our sec is a non-word. Stint S4; filed by integrator R2."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1093D",
+            "find": "contemplativis\noculis usque",
+            "replace": "contemplativis\noculis. usque",
+            "why": "PLATE READ n585 + PA1093: a full stop after oculis. Stint S4; filed by integrator R2."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1094A",
+            "find": "sacratissimi unguent\n<pb",
+            "replace": "sacratissimi unguenti\n<pb",
+            "why": "PLATE READ n585: unguenti; our form is truncated. Stint S4; filed by integrator R2."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1096A",
+            "find": "contemptabilium",
+            "replace": "contemplabilium",
+            "why": "PLATE READ n586 (ambiguous) + PA1095 clear: contemplabilium. Stint S4; filed by integrator R2."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1101A",
+            "find": "sacre accesibus",
+            "replace": "sacre accessibus",
+            "why": "PLATE READ n589 + PA1101: accessibus. Stint S4; filed by integrator R2."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1101B",
+            "find": "et manifestissimis suis sacrificationibus",
+            "replace": "et manifestatissimis suis sacrificationibus",
+            "why": "PLATE READ n589 + PA1101: manifestatissimis; both are words, the plate wins. Stint S4; filed by integrator R2."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1102B",
+            "find": "amicam\nDeo consummatione.",
+            "replace": "amicam\nDeo consummationem.",
+            "why": "PLATE READ n589 + PA1101: consummationem (accusative construes). Stint S4; filed by integrator R2."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1103D",
+            "find": "unamquamqu esacrae",
+            "replace": "unamquamque sacrae",
+            "why": "PLATE READ n590: a word-break shift in our file. Stint S4; filed by integrator R2."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1104A",
+            "find": "sacritissimo",
+            "replace": "sacratissimo",
+            "why": "PLATE READ n590. Stint S4; filed by integrator R2."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1104A",
+            "find": "deiformes summ sacerdotes",
+            "replace": "deiformes summi sacerdotes",
+            "why": "PLATE READ n590 (m broken in both copies, i clear) + PA1103: summi. Stint S4; filed by integrator R2."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1104B",
+            "find": "multidinum",
+            "replace": "multitudinum",
+            "why": "PLATE READ n590 + PA1103: multitudinum. Stint S4; filed by integrator R2."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1106C",
+            "find": "immund\napud",
+            "replace": "immundi\napud",
+            "why": "PLATE READ n591 + PA1105: immundi. Stint S4; filed by integrator R2."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1109C",
+            "find": "hoc propria deiformiter",
+            "replace": "hoc proprio deiformiter",
+            "why": "PLATE READ n593 + PA1109: proprio; both are words, the plate wins. Stint S4; filed by integrator R2."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1110C",
+            "find": "sactificans",
+            "replace": "sanctificans",
+            "why": "PLATE READ n593 + PA1109. Stint S4; filed by integrator R2."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1110D",
+            "find": "trandiderint",
+            "replace": "tradiderint",
+            "why": "PLATE READ n593 + PA1109. Stint S4; filed by integrator R2."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1130A",
+            "find": "existentiaet id, quod non",
+            "replace": "existentia et id quod non",
+            "why": "PLATE READ n603: fusion and comma. Stint S6; filed by integrator R2."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1130B",
+            "find": "multi\nmodae",
+            "replace": "multimodae",
+            "why": "PLATE READ n603: multi-|modae, line-break class. Stint S6; filed by integrator R2."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1135A",
+            "find": "comtemplabiles",
+            "replace": "contemplabiles",
+            "why": "PLATE READ n606: contempla-|biles. Stint S6; filed by integrator R2."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1138D",
+            "find": "malum, se erit",
+            "replace": "malum, sed erit",
+            "why": "PLATE READ n607: sed. Stint S6; filed by integrator R2."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1140A",
+            "find": "partic ipat tamen",
+            "replace": "participat tamen",
+            "why": "PLATE READ n608: close up. Stint S6; filed by integrator R2."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1144B",
+            "find": "nutri naturam",
+            "replace": "nutrit naturam",
+            "why": "PLATE READ n610: nutrit. Stint S6; filed by integrator R2."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1145A",
+            "find": "et his multi omnibus",
+            "replace": "et his multis omnibus",
+            "why": "PLATE READ n611: multis. Stint S6; filed by integrator R2."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1145C",
+            "find": "esse. animae",
+            "replace": "esse : animae",
+            "why": "PLATE READ n611: a colon, not a point. Stint S6; filed by integrator R2."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1145D",
+            "find": "privatur\nuniversaliter, bono: in omnibus existentium",
+            "replace": "privatur\nuniversaliter bono : in omnibus existentibus",
+            "why": "PLATE READ n611: comma removed, existentibus. Stint S6; filed by integrator R2."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1146B",
+            "find": "etoquia",
+            "replace": "eloquia",
+            "why": "PLATE READ n611: eloquia. Stint S6; filed by integrator R2."
         }
     ]
 }
