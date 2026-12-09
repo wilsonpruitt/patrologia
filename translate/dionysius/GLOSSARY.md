@@ -709,3 +709,58 @@ Binding on every DN stint. Live usage already fixed in MT/CH/EH stands: ἑνο�
 **Persons and books:** Ἱερόθεος **Hierotheus**, "our illustrious guide" as the Greek has it; his works italic: *Theological Elements* (Θεολογικαὶ στοιχειώσεις), *Hymns of Eros* (Ἐρωτικοὶ ὕμνοι). The headings Migne prints over the quotations from Hierotheus (p0323.26, p0357.6/16/33) are part of the text and are translated as headings. Dionysius's own books as § 6.
 
 Any recurring word not here or in §§ 1–17: choose, keep it, list it in the report.
+
+## 19. DN round-1 rulings (Opus coordinator, 2026-12-09; `translate/dionysius-dn/reports/S1–S3.md`)
+
+Binding on S4–S6; the harmoniser brings dn-001–012 to these rows by lemma.
+
+| Greek | English | note |
+|---|---|---|
+| -αρχία (noun) | **source of X**: ἀγαθαρχία source of good, πατριαρχία source of fatherhood, υἱαρχία source of sonship, εἰρηναρχία source of peace, εἰδεάρχις source of form | |
+| -αρχικός (adj.) | **that is source of X**: ζωαρχικός that is source of life, ἑναρχικός … of oneness, ἀγαθαρχικός … of good | |
+| ἀρχι- prefixed (ἀρχίθεος, ἀρχίζωος) | **source-X**, hyphenated: source-God, source-of-life | keeps ἀρχίζωος apart from ζωαρχικός |
+| συνοχικός; συνεκτικός; συγκρατικός | **holding-together**; cohesive; co-holding | |
+| παράγω; παραγωγή | **produce**; **production** (into being) | προάγω bring forth (§ 18) |
+| δημιουργός; δημιουργέω; δημιουργία | **Fashioner**; **fashion**; **fashioning** | replaces § 18's "Maker", to keep the family visible and off ποιέω "make" |
+| ἀφορίζω; ἀφορισμός | **mark off**; marking-off | ἐξῃρημένος alone is "set apart" |
+| καθόλου; ὅλως; πάντη; πάντως | **universally**; **at all** (once, summarising, "in sum" with no T note); **in every way**; assuredly / altogether (§ 16) | |
+| καθ᾿ ἡμᾶς | of orders and persons **on our level** (§ 12); of things in our world simply **our** ("our sun", "our days") | |
+| μύστης; ἱερομύστης | **initiate** (one initiated); sacred initiator | |
+| παράδειγμα | **paradigm** (DN 5.8 and wherever the exemplars of things are meant); **example** where an illustration is meant (lamps; pleasures and pains), T note at first "example" | |
+| ἐμφέρεια; ὁμοίωμα; ὁμοιότης | resemblance; **similitude** (in DN); likeness | |
+| μέτρον; συμμετρία; σύμμετρος | measure; **due measure**; commensurate | |
+| κανών | **canon** | off ἀρχή "rule" |
+| ἀμοιβαῖος | **reciprocal** | |
+| περιοχή; περιέχω | **compass** (of the Good, in DN); **encompass** | EH's "precinct" of a place stands |
+| ἐμπίπλημι; πληρόω | **fill full**; fill | |
+| ζηλωτός | **object of zeal** | ζηλωτής zealous (§ 18) |
+| ἐρωτικῶς | erotically | |
+| ὑπερτελής | superfinal | ὑπερτέλειος super-perfect |
+| ὑπερφυής | **supernatural** where φύσις stands beside it; **marvellous** elsewhere; T note at first of each | |
+| ἐκθεόω; ἐκθεωτικός; θεόω | divinize; divinizing; deify | |
+| ἐννοέω; ἔννοια; νοέω | conceive; conception; think | |
+| διάνοια; ἀδιανόητος | understanding; not to be understood | |
+| ἐπιβάλλω; ἐπιβολή | approach | |
+| ἀμέθεκτος; ἀμεθεξία | unpartakable; unpartakability | |
+| διαίρεσις | **division** (διάκρισις distinction, § 18) | |
+| μονιμότης; ὑπερίδρυσις | stability; establishment-above | |
+| ἀπόμοργμα; ἐκμαγεῖον; ἀρχετυπία | offprint; cast; archetype | |
+| αὐτοτάγαθον; αὐτόλιθος | the Good-itself; Stone-itself | § 18 αὐτο- rule |
+| αὐτοκίνητος; αὐτοκινητικός | self-moved; self-moving | |
+| συνέλιξις; συνελίσσω | rolling-together; roll together | |
+| μεταβολή; μεταβάλλω; ἀμετάβλητος | **mutation**; mutate; immutable | ἀλλοίωσις alteration-class kept apart |
+| παρυπόστασις; παρυφίσταμαι | **parasubsistence**; parasubsist | DN 4.31–32, T note at first use |
+| ἀγαθύνω; ἀγαθοποιέω; ἀγαθοποιός | make good; do good; good-making | |
+| ἀπόπτωσις; ἀποφυγή; παρατροπή; ἀτευξία; ἀναίτιος; ἀπήχημα | falling-away; flight; turning-aside; non-attainment; causeless; echo | |
+| ἔρωτες | eroses | |
+| ὑπερβάλλω | exceed | |
+| πονηρός; βέβηλος | **bad** (never "evil", which is κακός); unhallowed | |
+| κόλασις; κολάζω; τιμωρία; τιμωρητός | chastisement; chastise; punishment; punishable | |
+| ἁμαρτία | sin (T note on "missing the mark" where the argument uses it) | |
+| οἴομαι; ὡς οἶμαι | suppose; **as I suppose** (in DN; CH's "as I think" stands there) | |
+| ἔνθεος | God-filled; where it plainly means "in God" (p0362.05), "in God" with a T note | |
+| κόσμος | world; "adornment" with a T note where the sense is ornament (p0365.03) | |
+| λόγος (ratio, of a thing) | principle, as οἱ λόγοι (§ 4) | |
+
+**§ 6 additions:** *On the Angelic Properties and Orders* · *On the Soul* · *On the Just and Divine Judgement* (Περὶ δικαίου καὶ θείου δικαιωτηρίου) — Dionysius's own named works, italic, P note at first mention.
+**Scripture not on disk** (Proverbs, Wisdom, Deuteronomy, 3 Kingdoms): the S note says "not checked against Swete"; quote only what the Greek gives.
