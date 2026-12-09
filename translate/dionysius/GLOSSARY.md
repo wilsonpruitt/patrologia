@@ -177,8 +177,7 @@ Where E3 keeps a Latin loan-word for a Greek word (*analogia*, *anagoge*), the G
 (active) exercise hierarchy, (passive) be ordered hierarchically · θεαρχία thearchy · θεαρχικός thearchic · τελεταρχία teletarchy ·
 τελετάρχις/τελεταρχικός teletarchic · ταξιαρχία taxiarchy · κυριαρχία kyriarchy · ἐξουσιαρχία exusiarchy · ὑπεράρχιος **superprincipal** (E3).
 ἀρχή = principle / beginning / rule, by sense (T note where it turns); ἀρχικός primal (MT); ἀρχέτυπος archetype; ἄρχων ruler, but **Prince**
-where it names the angelic rank (E3 ch. IX *Principes* "Princes", kept apart from Ἀρχαί "Principalities"). ⚠ ἀρχῶν is the genitive plural of
-both ἀρχή and ἄρχων: decide by the construction and say so in a T note where it matters.
+where it names the angelic rank (E3 ch. IX *Principes* "Princes", kept apart from Ἀρχαί "Principalities"). (The § 10 ἀρχῶν warning is struck: see § 11.)
 
 **Rite, perfection, mystery:**
 | Greek | English | note |
@@ -221,3 +220,45 @@ choice is open (CH 6–9), the stint decides by the construction and logs it in 
 
 **Other CH words:** ἄγγελος angel · ἀγγελικός angelic · θεόσοφος wise in God · θεοπτικός God-seeing · ὑπερουράνιος supercelestial (§ 1) ·
 νόες (plural of νοῦς) minds · οὐσίαι essences · αἱ οὐράνιαι οὐσίαι "the heavenly essences".
+
+## 11. CH harmonisation — the three stints' reports ruled (Opus coordinator, 2026-12-08; `translate/dionysius-ch/reports/S1–S3.md`)
+
+**Corrections to § 10:**
+- ⚠ **ἀρχῶν is only ever the genitive plural of ἀρχή** (ἄρχων's is ἀρχόντων). The § 10 warning was wrong; struck. ἄρχων = "ruler", **"Prince"** only where it names an angel's rank (Michael, Dan 10:21; CH 9).
+- **προτέλειος = "pre-perfect"** (CH 3, 4, 7, 10.3: τὸ αὐτοτελὲς καὶ προτέλειον). "preliminary" struck; EH rules again if its rites need it.
+- **τελεστικός = "perfecting"** (the triad's adjective, with καθαρτικός purgative, φωτιστικός illuminative). "of the rites" only where it qualifies τελεταί outright, with a T note.
+- **ὑπερφυής / ὑπερφυῶς = "supernatural(ly)" wherever φύσις / φυσικῶς stands beside it** (CH 2, 3); otherwise "marvellous(ly)" (MT 1.1). Recorded as a context rule.
+
+**Splits between stints, ruled (one English per Greek, all chunks):**
+| Greek | English | not |
+|---|---|---|
+| ἐκφαντορία; ἐκφαντορικός; ἐκφαντορικῶς | manifestation; manifesting; manifestingly | making-manifest |
+| ἔκφανσις; ἐκφαντικός | showing-forth; that shows forth | |
+| ἀναπλάττω; ἀνάπλασις; ἀνάπλασμα | represent; representation; represented image | re-fashioning |
+| θυμός; θυμοειδής (τὸ θυμοειδές) | anger; **the spirited (part)** | anger-formed (a fixed term of the soul's parts: exception to the -ειδής rule) |
+| ἔρως; ἐρωτικός; ἀγάπη | **eros**; erotic (T note at first use: "of eros"); love | love for ἔρως (DN 4 sets ἔρως against ἀγάπη) |
+| ἵδρυσις; ἱδρύω; ὑπεριδρύω | establishment; establish; establish above | seat, station |
+| διάταξις | disposition | arrangement |
+| ἐμφαίνω; ἀναφαίνω; ἐπιφαίνομαι, ἐπιφάνεια | display; make appear; appear, appearance | show, show forth |
+| διαπορθμεύω; διαπορθμευτικός; διαπόρθμευσις | convey; conveying; conveyance | transmit |
+| ἀποτυπόω | stamp | imprint (= ἐκτύπωμα) |
+| ἁγνός; ἁγνότης; πάναγνος; ὑπεραγνότατος | chaste; chastity; all-chaste; most superchaste | clean |
+| ἀγαθοειδής; ἀγαθοειδῶς | good-formed; in good-formed wise | boniform |
+| πρεσβύτερος (of orders); πρεσβύτατος | elder; eldest | most ancient |
+| ἐπιστρέφω; ἐπιστροφή; ἐπιστρεπτικός | turn back; turning back; that turns back | conversive |
+| μετουσία · μέθεξις · μετέχω · μετοχή · μετάληψις · μεταλαμβάνω · μέτοχος | participation · partaking · partake · share · sharing · take a share · partaker | |
+| μετάδοσις; μεταδίδωμι; διάδοσις; διαδίδωμι | imparting; impart; distribution; distribute | share (for μεταδίδωμι) |
+| πυρώδης; ἐμπύριος | fiery; of fire | |
+| ἵδρυσις etc. above; ὕφεσις; ὑφειμένος | —; subsidence; subordinate | |
+
+**Agreed by the stints, now ruled:** ἰδιότης property · ἐπωνυμία appellation · ὀνομασία naming · ὑποφήτης interpreter · ἑνοειδής one-formed
+(DN may revisit) · ἑνοποιός unifying · ὑποβεβηκώς lower · ὑπερβεβηκώς surmounting · ἔσχατος uttermost (τελευταῖος last) · πρωτουργός
+first-working · πρώτιστος first-most · ἡγεμονία leadership, ἡγεμονικός leading, ἡγεμών leader · αἴγλη radiance · αὐγή beam · διαύγεια
+translucence · εὐπρέπεια comeliness · κάλλος beauty · ἀεικίνητος ever-moving · ἀνακάθαρσις clearing (of an image; kept apart from κάθαρσις) ·
+ἀνάπτυξις unfolding · ἀνακαλύπτω unveil · ἀπορία perplexity · καθ᾿ ἡμᾶς "on our level" · ἀπόρρητος ineffable · ἄρρητος unspeakable ·
+ἔνθεος God-filled · ἐπίπνοια inspiration · χειραγωγία leading by the hand · θεοδόχος God-receiving · θεουργός divine-working · ὕψιστος Most
+High · ἐπουράνιος celestial (οὐράνιος heavenly, ὑπερουράνιος supercelestial) · ἀρετή virtue (lower case; the order is "Virtues") · -πρεπής
+"befitting X" · θεσμός ordinance · ὕπαρξις existence · ἐπιφοίτησις visitation · ἕξις habit · ὁλικός whole, μερικός partial · ἐπίγνωσις
+recognition · ἄγνοια ignorance (ἀγνωσία unknowing) · ὡς θεμιτόν "as is lawful" · ὡς ἐφικτόν "as far as is attainable".
+**Provisional, ruled at DN:** αἰώνιος "everlasting" (ἀΐδιος perpetual) · μονάς monad · ἑνάς henad · τρισυπόστατος "of three hypostases".
+§ 6 titles += Περὶ τῶν θείων ὕμνων *On the Divine Hymns*.
