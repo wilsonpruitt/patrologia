@@ -426,3 +426,223 @@ Every other rendering in the four reports is accepted as listed there and binds 
 - § 9, two clarifications: (i) a misprint whose intended word is **not** certain (two candidates) falls under (b): where Migne gives a variant on it, follow the variant with its number (p0284.06 ποοτιθέντα → c5.90 προστιθέντα, unless προτιθέντα is the only word that fits: the fixer decides on the Greek and says why); (ii) a word our own reading corrects from a misprint (εὐοσμίας p0215.01) is rule (c) and always carries a T note giving the plate's letters.
 - **A variant is never followed silently**: every site where the English follows Migne's apparatus has a T note with the cycle.number (p0251.50 διαιρέσεως construes: translate the print, T note c4.52).
 - §§ 14–15's "as listed in the stint reports" is to be written out into a § 17 table here (the blind readers could not test it): owed by the fixer.
+
+## 17. EH stint renderings written out (blind-read fixer, 2026-12-09; from `translate/dionysius-eh/reports/S1–S4.md`, with §§ 14–16 applied)
+
+§§ 14–15 accepted every rendering "as listed" in the four stint reports; this table writes them out so they can be tested blind and bind DN/Ep.
+Where §§ 13–16 rule a word, the ruled English is given and the note names the ruling (the stint's word is in "not"). Rows already in §§ 10–16
+in the same English are not repeated unless a stint listed them with a gloss worth keeping. S1 = ch. 1–2, S2 = ch. 3, S3 = ch. 4–5, S4 = ch. 6–7.
+
+**Rites and acts (S1–S4):**
+| Greek | English | note |
+|---|---|---|
+| μαρτύρομαι | testify | S1 |
+| χειροθετέω | impose hands | S1; ≠ ἐπιτίθημι τὴν χεῖρα "lay his hand on" |
+| ἀλοιφή | unguent | S1, § 15 |
+| ἀπάρχομαι | begin | S1 (the hierarch's first anointing) |
+| ὑπολύω; ἀνυπόδετος; ἀπαμφιέννυμι; ἀπαμφίασις; ἀμφιέννυμι | unshoe; unshod; unclothe / strip off; stripping off; clothe | S1, S4 |
+| ἀπωθέω; ἄπωσις | thrust away; thrusting away | S1 (p0198.14 τὰς χεῖρας the object) |
+| ἀναίνομαι | refuse | S1 |
+| μετάγω; μεταγωγός | lead over; leading over | S1, S4 |
+| ἐπιβοάω; ἀναβοάω | call upon; cry out | S1 |
+| συνεπιφθέγγομαι | utter with | S1 |
+| προσαγωγή; προσαγωγικός | bringing-to; that brings to | S3, S4 (§ 13 προσάγω "bring to") |
+| ὑπόπτωσις | falling-down | S3 |
+| κλίνω; κλίσις | bend; bending | S3 (T: kneeling) |
+| ἐπίθεσις τῆς χειρός | laying on of the hand | S3 |
+| σταυροειδὴς σφραγίς | cross-shaped seal | S3 |
+| ἐνσημαίνω | mark | S3 |
+| ἐκλογή | election | S3 |
+| κλῆρος; κληρόω; ἀποκληρόω | lot; allot; allot apart | S3, § 15 |
+| κληροδοσία | lot-giving | blind fix (A weak 16), kept apart from ἀποκλήρωσις "allotment"; for the coordinator to confirm |
+| θεσμοθεσία | ordinance-giving | S2, S3 |
+| ἁγιαστεία | sanctifying rite | S3, § 13 |
+| ἱερεῖον | victim | S3 |
+| καθιερόω; ἱερόω | make sacred; consecrate | S3 |
+| ἀπολύω | loose (T: the dismissal of an order) | S3, S4 |
+| ἀποκείρω; ἀπόκαρσις | shear; shearing | S4 |
+| ἄμειψις; μετάταξις; μετατάσσω | exchange; change of order; be changed in order | S4 |
+| πτυχαί | diptychs | S2 |
+| δέλτος | tablet | S2 |
+| ἁγιόγραφος | holy-written | S2 |
+| ἀρχίσυμβολον | source-symbol | S2 |
+| ὑμνολογία | hymnody | S2; § 15 (not S3 "hymning") |
+| μελῴδημα | chant | S3; one wording for the formula τὸ ἱερὸν τῆς τῶν θεολήπτων προφητῶν ἐπιπνοίας μελῴδημα, "the sacred chant of the inspiration of the God-possessed prophets" (ch. 2 and ch. 4, blind fix A weak 26) |
+| ᾠδή | song | S3 |
+| αἶνος; αἰνέω | praise; praise | S2, S3 |
+| θεόληπτος | God-possessed | S3 (not S1's "God-seized") |
+| μνήμη; ἀνάμνησις | memory; remembrance | S2 |
+| ὁμολογία; ὁμολογέω | confession; confess | S1, § 14 |
+| ἀπογραφή; ἀπογράφω | enrolment; enrol | S1, § 14 |
+| ἀνάρρησις; προανάρρησις; ἀνακηρύττω | proclamation; proclamation beforehand; herald | S2, S4, § 15 |
+| ἀνατίθημι (μνημοσύνοις) | set up (in the memorials) | § 16, not "refer" |
+
+**Orders, persons, powers (S3–S4; § 14 binds):**
+| Greek | English | note |
+|---|---|---|
+| ἡ ἱεραρχικὴ τάξις | the hierarchic order | S3 |
+| ἡ τῶν ἱερέων φωταγωγικὴ τάξις | the light-leading order of the priests | S3 |
+| ἡ λειτουργικὴ διακόσμησις / τάξις | the ministering ordering / order | S3 |
+| ἱερατικῶς | in priestly wise | S3 |
+| ἱερουργός | sacred worker (adj. sacred-working) | S3 |
+| τελετάρχης; τελεταρχικός | teletarch; teletarchic | S3 |
+| οἱ τελούμενοι / αἱ τελούμεναι τάξεις | those being perfected / the orders being perfected | S3, § 13 |
+| ὁ τετελεσμένος | the perfected one | S3 |
+| μύστης | initiator | S3 (of Moses, of the hierarchs) |
+| ἐπιστήμων | knower | S3 |
+| ὑπηρέτης | servant | S3 |
+| φωταγωγός; φωταγωγέω; φωταγωγικός; φωταγωγία | light-leader; lead to light; light-leading; light-leading | S1, S3, § 14 |
+| χειραγωγός | leader by the hand | S1, S3 |
+| ἡγεμών; καθηγεμών; ἡγέομαι | leader; guide; lead | S1, S2, S3 |
+| ὑφηγέομαι | expound | § 15 (not S1 "instruct") |
+| ἀποκαθαίρω; ἐκκαθαίρω | purify (of the ministers); purge out | S3, § 14 |
+| τελειωτικός; τελεσιουργός; τελεσιουργέω; τελεσιουργία | perfective; consummating; consummate; consummation | S3 |
+| τελειόω; ἀποτελειόω | make perfect; bring to perfection | S3, § 14 (not S1 "make perfect" for ἀποτελειόω) |
+| ἀποτελέω | render (person + predicate) / accomplish (thing) | S3, § 14 |
+| τελεστικός | perfecting | S4 (ch. 6 summary; ≠ τελειωτικός "perfective") |
+| διακριτικός | discerning | S3 |
+| ἀνάδοχος; παιδαγωγός | sponsor; tutor | § 13, S4 |
+| μοναχός (adj.); μονάς; μοναδικός | solitary; monad; monadic | S4 (μονάς provisional, § 11) |
+| θεραπεία; ὑπηρεσία | worship; service | S4 |
+| θρησκεία | worship | S2 (τῆς θρησκείας τὸ σύμβολον "the symbol of worship") |
+| ἐνεργέω; ἐνέργημα | work, (passive) be worked upon; working | S2 (the energumens' verb) |
+| ὁ ἐναντίος | the contrary one | S2; ≠ ὁ ἀντικείμενος "the adversary" |
+| ἁρμοστής | governor | S2 |
+| θιασώτης | votary | S1 |
+
+**Seeing, knowing, likeness (S1–S4):**
+| Greek | English | note |
+|---|---|---|
+| ὄψις; ἐποψία; ὅρασις; θεάομαι | vision; beholding; seeing; behold | S1, S3, §§ 14–15 (ὑπ᾿ ὄψιν ἄγω "bring into vision", S2) |
+| θεοπτία | God-seeing | S4 |
+| ἀειδής; ἀφανής; ἀνείδεος; ἰδέα | unbeheld; unseen; formless; aspect | S1. ἀθέατος is not in the reports (EH "unseen", colliding with ἀφανής): owed |
+| ἐπιγνώμων; ἐπιγνωμοσύνη | acknowledging (noun acknowledger); acknowledgement | S1, S4, § 15 |
+| ἀνάνευσις; σύννευσις; συντονία; ἀνάτασις | upturning; converging; intensity; stretching-up | S1 |
+| ὁμοίωμα | resemblance | S3 |
+| ὁμοειδής; δυσειδής; ἀσχημάτιστος; ἐπίπλαστος | same-formed; ill-formed; unfigured; counterfeit | S4 |
+| Χριστοειδής; ἰσάγγελος | Christ-formed; equal to angels | S4 |
+| ὁμοτροπία; ὁμότροπος | likeness of manner; like-mannered | § 15 (not S4 "sameness of ways"); ὁμοτρόπως "in like manner", ὁμοίως "likewise" |
+| ἀνόητος; ἀνοήτως; ἀνοησία | void of intellection; (adv.) void of intellection; want of intellection | S2 |
+
+**Light, fragrance, the ointment (S3):**
+| Greek | English | note |
+|---|---|---|
+| εὐωδία; εὐώδης; εὐωδιάζω | fragrance; fragrant; make fragrant | S3 |
+| εὔοσμος; εὐοσμία | sweet-smelling; sweet smell | S3; εὐοσμία blind fix (A weak 30), kept apart from εὐωδία |
+| εὔπνοος | sweet-breathing | S3 |
+| ἀτμός | vapour | S3 |
+| ἀνάδοσις; ἀναδίδωμι | giving-forth; give forth | S3 |
+| ἀντίληψις | apprehension | S3 |
+| εὐπάθεια; εὐπαθέω; εὐπαθῶς | delight; delight; delightedly | S3 (also eh-005 p0218.02, blind fix A weak 31) |
+| ἡδονή | pleasure | S3 |
+| πηγαῖος; ὄλβος | fontal; treasure | S3 |
+| σύνθεσις | composition | S3 |
+| ἐπίχυσις | pouring | S3 |
+| περικαλύπτω; συγκαλύπτω | cover round; cover close | S3, § 15 |
+| ἐγκαλύπτω; παραπέτασμα | veil (verb); veil (noun) | § 15 (not S3 "enfold") |
+| ἀπερικάλυπτος; ἀπερικαλύπτως | unenveloped; unenvelopedly | § 15 (not S2/S3 "uncovered") |
+| ἀπαρακάλυπτος; ἀποκαλύπτω; ἀνακαλύπτω | uncovered; reveal (with a covering as object, "draw off"); unveil | S1, S2, § 15 |
+| πτέρυξ; πτερόν; πτερωτός | wing; pinion; winged | S3 |
+| δυοκαιδεκάς | the twelve | S3 |
+| θέσις | placing (of the pinions) | S3 |
+| μαρμαρυγή; τηλαυγής; φωτοδότις; ἀρχίφωτος | flashing; far-shining; giver of light; source of light | S4 |
+| δραστικός; δραστήριος | efficacious; effectual | S3 (δραστήριος also eh-005 p0218.26, blind fix) |
+
+**Holy, pure, reverent (S1–S4; §§ 14–15):**
+| Greek | English | note |
+|---|---|---|
+| παναγής; παναγέστατος | all-revered; most all-revered | § 15 (not S1 "all-holy", S2 "all-pure"); ≠ πανάγιος all-holy, πάναγνος all-chaste, πανίερος all-sacred |
+| πανίερος; πανιέρως | all-sacred; all-sacredly | S2 |
+| καθαγιάζω | make holy | § 15 (not S1 "sanctify") |
+| σεπτός; σεβάσμιος; σεμνός | venerable; reverend; august | § 15 (not S2 "venerable" for σεβάσμιος) |
+| εὐλαβής; εὐλαβῶς | reverent; reverently | S3 |
+| εὐαγής; εὐαγῶς; ἐναγής | devout; devoutly; accursed | § 15 (not S2 "stainlessly") |
+| ἀνίερος | unsacred | S1 |
+| ἐνθέως; θειωδῶς | in God-filled wise; in divine wise | S3 |
+| ἐξορχέομαι | divulge (T: "dance out") | S1 |
+
+**Wholeness, measure, change (S1–S4; §§ 15–16):**
+| Greek | English | note |
+|---|---|---|
+| κατὰ δύναμιν; ὅση δύναμις; ὡς δυνατόν; ὡς οἷόν τε | according to power; as far as there is power; as far as possible; as far as may be | S1 (eh-006 brought into line, blind fix A weak 24) |
+| συμμετρία | measure | S1 |
+| πέρας; τέλος | term; end | S1, S2, S4 |
+| κεφάλαιον | head | S2 |
+| τὸ ἄκρον; κατ᾿ ἄκρον; ἄκρως; ἀκρότατος; τὰ ἄκρα; ἐσχατιά | the summit; to the utmost; in the utmost; topmost; extremities; extremity | S2 |
+| ὁλότης; ὁλόκληρος; ὁλοκλήρως | wholeness; entire; entirely | S3 (ὅλος and ὁλικός both "whole", S3; ὁλικῶς "wholly", § 16 keeps "wholly" from πάντως) |
+| τελεώτερος / τελειότερος | more perfect | S3 |
+| ἀλλοίωσις; ἀλλοιωτός; ἀναλλοίωτος; ἀναλλοιώτως | change; alterable; unalterable; unalterably | S2, §§ 15–16 (not S2 "unchangeably") |
+| ἀπαράλλακτος; ἀπαραλλάκτως | unchanged; unchangeably | S3, § 15 |
+| ἀμετάστατος; ἀκίνητος; ἀσύγχυτος; ἀλώβητος; ἄμωμος | immovable; unmoved; unconfused; inviolate; blameless | S2, § 16 |
+| ἀναμαρτησία; ἀναμαρτήτως | sinlessness; sinlessly | S2 |
+| ἄτρεπτος; τροπή; ἀνεπίστροφος | unturning; turning; not turning back | S4, § 16 |
+| μεριστός; ἀμέριστος; διαιρετός; ἀδιαίρετος | partitioned; unpartitioned; divided; undivided | S2, S4, § 15 |
+| σύμπτυξις; συμπτύσσω | folding-together; fold together | S2, S4 |
+| ἀνυπαρξία; πρόσυλος | non-existence; matter-bound | S4 |
+| ὑπόστασις; ὑφίστημι | subsistence; give subsistence | S2 (the Trinity's ὑπόστασις "hypostasis", as printed) |
+| μόνιμος | stable | S1 |
+| αὐτεξουσιότης | self-determination | S1 |
+| σχέσις; ἄσχετος | hold; unrestrained | S1 |
+| κατάταξις; ἀκατάτακτος | ranking; unranked | S1 |
+| ἄκοσμος; ἀκόσμως; κοσμέω | unadorned; in unadorned fashion; adorn | S1 |
+| πλῆθος; πληθύς | multitude; throng | § 16 |
+| σωτηριώδης; σωτήριος; σωστικός | salvific; saving; preserving | S2, §§ 15–16 |
+
+**Life, death, recompense (S2, S4):**
+| Greek | English | note |
+|---|---|---|
+| πολιτεία | way of life | S1, S2, § 15 |
+| ἐνανθρώπησις; ἀνθρωποπρεπῶς; ἀνδρικός | becoming man; as befits man; of a man (T) | S2, S3 |
+| φιλανθρωπία; φιλανθρώπως | love of mankind; mankind-lovingly | S2 |
+| ἀμοιβή; ἀμοιβαῖος | requital; requiting | S4, § 15; ≠ ἀντίδοσις recompense |
+| συζυγία; ὁμόζυγος; ὁμοπόρευτος | yoking-together; yoked together; journeying together | S4 |
+| ἀθλέω; συναθλέω; ἀγών; ἱδρώς | contend; contend together; contest; sweat | S4 |
+| ἀθλοθέτης; ἀθλοθεσία | contest-setter; contest-setting | S1 |
+| ἀπολαμβάνω; συναπολαμβάνω | receive back; receive back together | S4 |
+| γέρας | honour | S4 |
+| ἀνία; λύπη; ὀδύνη | sorrow; grief; pain | S4 |
+| μακαριστός | called blessed | S4 |
+| ἄφεσις; ἀφίημι | forgiveness; forgive | S4 |
+| αἴτησις; ἐξαιτέω | request; beg | S4 |
+| αἰδώς | awe | S4 |
+| οἰκεῖοι; οἰκειότης | those belonging; belonging | S4 |
+| εὐφροσύνη | gladness | S4 |
+| ἀναπτερόω | give wings | S4 |
+| ἀγαπητικῶς; ἀγάπησις | lovingly; loving | S4, S1 |
+| ἐράω; ἐραστός; ἀντεράω; ἐραστής | yearn for; yearned for; be yearned for in return; lover | §§ 14–15 (not S1 "be a lover of") |
+| ἐφίεμαι | long for | S3 (also eh-001 p0187.17, eh-006 p0222.22: blind fix A weak 53) |
+| γέννησις | begetting | S1 |
+
+**Places, the Church, the treatise (S1–S4):**
+| Greek | English | note |
+|---|---|---|
+| τὸ ἱερόν (place); ὁ ἱερὸς χῶρος; περιοχή; ἱερατεῖον; χῶρος; χώρα | the sanctuary; the sacred place; precinct; priestly precinct; place; land | S2, S4 |
+| τελεστήριον | house of rites (a place) / rite of perfecting (the rite), T note at each | § 15 (not S2 "perfecting rite" without reading the site) |
+| πλήρωμα | plenitude | § 15 (not S1 "complement") |
+| πραγματεία | treatise (a written work) / undertaking | § 15 (not S2 "operation") |
+| ἐπώνυμος | named after | S1 |
+| λῆξις; ἀποκλήρωσις | lot; allotment | S1, § 15 |
+| ἀρχίζωος; ἀρχίσυμβολον | source of life; source-symbol | S2 |
+| ἀγαθοεργέτις | good-doing | S1 |
+| ἱεροτελεστικός | sacred-perfecting | S2 |
+| δημιουργία; δημιουργός | crafting; craftsman | S1 (δημιουργέω "craft", blind fix A weak 23) |
+| καθαιρετικός; ἀποδεκτικός | pulling down; accepting | S4 |
+| ἀφοριστικός; ἀφορισμός | of setting apart; setting-apart | S4, following § 13 ἀφορίζω "set apart" |
+| ὑποφητικός | interpreting | S4 (ὑποφήτης interpreter, § 11) |
+| ἀθετέω | reject | S4 |
+| καθολικός | universal | S4 |
+| ἀνεκπόμπευτος | not paraded | S4 |
+| ἐπαναβαθμός | upward step | S4 |
+| κατάλληλος | corresponding | S4 |
+| ζυγός | balance | S4 |
+| ἐν κόσμῳ | in the world (T: perhaps "in due order") | S2 |
+| ὦ παῖ καλέ | O fair child | S2 (ὦ restored, blind fix) |
+| ἀπέριττος, etc. not listed | — | the reports' lists are the whole of this table |
+
+**Struck by §§ 14–16 and not to be revived:** S1 παναγής "all-holy", καθαγιάζω "sanctify", ἀποτελειόω "make perfect", πλήρωμα "complement",
+ἐράω "be a lover of", ὑφηγέομαι "instruct"; S2 ἔκκριτος "chosen", σεβάσμιος "venerable", παναγής "all-pure", εὐαγῶς "stainlessly",
+ἀποκαλύπτω "uncover", πραγματεία "operation", ἀναλλοιώτως "unchangeably", ἀπερικάλυπτος "uncovered"; S3 ἐγκαλύπτω "enfold",
+ἀπερικάλυπτος "uncovered", ὑμνολογία "hymning", ἀτελείωτος "unperfected" (now "not made perfect", § 16); S4 ὁμοτροπία "sameness of ways",
+δικαίωμα "ordinance" (now "statute", § 15).
+
+**§ 16 addenda (coordinator, after the blind fixes):** ἀθέατος **unseeable** (ἀειδής unbeheld, ἀφανής unseen) · τελειόω with a thing as object **complete** (a person: make perfect), as τελέω in § 12 · κληροδοσία lot-giving and εὐοσμία sweet smell confirmed · p0251.10 εἰς: the fixer's construal (ellipsis of νόησιν, εἰς governing θεομίμητον ἕξιν, T note) accepted · p0284.06: c5.90 προστιθέντα followed (§ 16 (i)).

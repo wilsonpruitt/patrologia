@@ -1,7 +1,7 @@
 page	line	from	to	source
 p-0185	10	ΚΕΦΑΑΑΙΟΝ Α.	ΚΕΦΑΛΑΙΟΝ Α.	plate read 2026-12-08: head, plate read; Kraken ΚΕΦΑΑΑΙΟΝ
 p-0196	3	1. Περὶ τῶν ἐν τῷ φωτίσματι τελουμένων.	Ι. Περὶ τῶν ἐν τῷ φωτίσματι τελουμένων.	plate read 2026-12-08: title numeral I (Kraken «1.»)
-p-0212	17	i. Περὶ τῶν ἐν τῇ συνάξει τελουμένων,	Ι. Περὶ τῶν ἐν τῇ συνάξει τελουμένων,	plate read 2026-12-08: title numeral I (Kraken «i.»)
+p-0212	17	i. Περὶ τῶν ἐν τῇ συνάξει τελουμένων,	Ι. Περὶ τῶν ἐν τῇ συνάξει τελουμένων.	plate read 2026-12-08: title numeral I (Kraken «i.»)
 p-0236	34	Ι Περὶ τῶν ἐν τῷ μύρῳ τελουμένων, καὶ τῶν	Ι Περὶ τῶν ἐν τῷ μύρῳ τελουμένων, καὶ τῶν	plate read 2026-12-08: title numeral I (Kraken «Ι»)
 p-0250	28	iΠερὶ τῶν ἱερατικῶν [τάξεων, δυνάμεών τε αὐ-	Ι. Περὶ τῶν ἱερατικῶν [τάξεων, δυνάμεών τε αὐ-	plate read 2026-12-08: title numeral I (Kraken «i»)
 p-0265	39	i. Περὶ τῶν τελουμένων τάξεων.	Ι. Περὶ τῶν τελουμένων τάξεων.	plate read 2026-12-08: title numeral I (Kraken «i.»)
@@ -106,7 +106,6 @@ p-0242	1	Ατάξις,	τάξις,	IMAGE-CHECK R p0242.01: plate read 2026-12-08
 p-0242	15	» 		IMAGE-CHECK R p0242.15: plate read 2026-12-08 (kt-apply skips kind stray)
 p-0242	16	ΒΔιὸ	Διὸ	IMAGE-CHECK R p0242.16: plate read 2026-12-08 (kt-apply skips kind stray)
 p-0242	31	χρίσις	χρῖσις	orthography: breathing/accent/subscript not resolvable at 133 ppi (the only scan); IMAGE-CHECK ? p0242.31
-p-0243	5	λτελουμένων	τελουμένων	IMAGE-CHECK R p0243.05: plate read 2026-12-08 (kt-apply skips kind stray)
 p-0251	2	οῖμαι	οἶμαι	orthography: breathing/accent/subscript not resolvable at 133 ppi (the only scan); IMAGE-CHECK ? p0251.02
 p-0251	7	ἢ μὲν	ἡ μὲν	orthography: breathing/accent/subscript not resolvable at 133 ppi (the only scan); IMAGE-CHECK ? p0251.07
 p-0251	28	ὄψεσινΣ	ὄψεσιν	IMAGE-CHECK R p0251.28: plate read 2026-12-08 (kt-apply skips kind stray)
