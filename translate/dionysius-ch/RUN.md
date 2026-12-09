@@ -42,3 +42,6 @@ Plate read 2026-12-08. IMAGE-CHECK.tsv: table R 318 / ? 58 / P 38 / M 4; doubts 
 
 ## ✅ Build DONE (builder, 2026-12-08; LOCAL, not deployed/pushed/committed)
 Details in `BUILD.md`. ch-tables.py (27 drops, 84 breaks, +53 patches) -> place.py 252/252 -> kt-to-site -> 85 ¶ / 256 s, align 100.0 % -> verify OK -> plate-gate OK -> page (48 column blocks) -> index (178 cruces) -> build-site -> lookup -> polarity record -> preflight 13/13 exit 0 -> scan-raw-markers clean. Page `/pg/3/de-caelesti-hierarchia/`, badge New, About DRAFT. kt-to-site.py: CONF only. ch-001.en.md: CHAPTER 1 moved before the greeting (plate order). data/volumes.json restored. Owed to Wilson: About read, `englishState: "ours"`, deploy.
+
+## SHIPPED 2026-12-08
+About approved (DRAFT prefix removed), englishState "ours", rebuilt, preflight 13/13, deployed dpl_79mWFykovZN9YZPardUtrGTJfMdA → migne.app; smoke-tested 200s, no DRAFT text.
