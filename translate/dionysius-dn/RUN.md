@@ -82,3 +82,6 @@ Record `BLIND-FIXES.md`; new decisions + 196 stint renderings written out in GLO
 
 ## ✅ Build DONE (builder, 2026-12-09; LOCAL, not deployed/pushed/committed)
 Details in `BUILD.md`. place.py 574/574 -> dn-tables.py (3 chunk-range moves, 49 breaks, +33 patches, 1 anchor moved) -> kt-to-site (kt-apply NOT run; new opt-in `read_order` for the DN 2 leaf swap, `twins` for p0447 47/48) -> 58 ¶ / 543 s, align 100.0 % -> verify OK -> plate-gate OK -> page (78 column blocks, 574 variants, 267 bands, 367 cruces) -> build-site -> lookup -> polarity record (A 352 + B 579 sites, 0 flips, 6 scope fixes) -> scan-raw-markers clean -> preflight 13/13 exit 0. Page `/pg/3/de-divinis-nominibus/`, badge New, About DRAFT. kt-to-site.py: CONF + opt-in `read_order`/`twins`/`nth`; MT, CH and EH proved byte-identical (`diff -r`). data/volumes.json restored. Owed to Wilson: About read, `englishState: "ours"`, deploy.
+
+## ✅ SHIPPED 2026-12-09
+Wilson's four OKs ("all four okay"). DRAFT removed, englishState ours, rebuilt; preflight 13/13; deployed `dpl_GKZiNUxMqxPNNxorxCyvaEsNcUwC` → migne.app. Smoke: page + cruces 200, no DRAFT, badge "New English translation", 574 variant spans live, Parker (1897) in the About. Burn ≈4M (est. 6–8M).
