@@ -45,6 +45,7 @@ WORKS = {  # work -> (column map, copyA djvu xml)
     # PG 3 Dionysius: no djvu XML on disk (raw/pg-djvu/003.txt has no coordinates), so no Latin witness in the scaffold; Greek side + column map only (2026-12-08)
     'dionysius-mt': ('data/pg-column-maps/pg003.json', None),  # Kraken base, PG 3 pdf pp. 499–532 (De mystica theologia), copied from raw/kraken/pg-003
     'dionysius-ch': ('data/pg-column-maps/pg003.json', None),  # Kraken base, PG 3 pdf pp. 60–185 (De caelesti hierarchia), copied from raw/kraken/pg-003 (2026-12-08)
+    'dionysius-eh': ('data/pg-column-maps/pg003.json', None),  # Kraken base, PG 3 pdf pp. 185–292 (De ecclesiastica hierarchia), copied from raw/kraken/pg-003 (2026-12-08)
 }
 
 SRC = None

@@ -1,12 +1,12 @@
 {
  "volume": 3,
  "file": "raw/pg-pdf/003.pdf",
- "work": "dionysius-mt (De mystica theologia, pdf pp. 499–532 added 2026-12-08); dionysius-ch (De caelesti hierarchia, pdf pp. 60-185 added 2026-12-08)",
+ "work": "dionysius-mt (De mystica theologia, pdf pp. 499–532 added 2026-12-08); dionysius-ch (De caelesti hierarchia, pdf pp. 60-185 added 2026-12-08); dionysius-eh (De ecclesiastica hierarchia, pdf pp. 185-292 added 2026-12-08)",
  "colRange": [
   119,
   1064
  ],
- "method": "PG 3 law (translate/dionysius/SCOPE-FACTS.md, checked against every printed running head p6-p596): pdf page p carries cols 2p-1 / 2p from p5 (9/10) to p596 (1191/1192); no duplicate leaves, no missing columns. Greek side: LEFT on odd pdf pages, RIGHT on even (colLeft mod 4 == 1 -> left). THIS FILE lists only the Mystical Theology pages, pdf 499-532 = cols 997-1064. 2026-12-08: the corner column numbers of all 34 pages were read at the plate (600 dpi render; running heads 997/998 ... 1063/1064) and agree with the law, no duplicate leaf, no swap; the Greek side was checked against the Calfa-YOLO region boxes (MainText_ColGreek) on the 24 pages that have a Greek column (499-501, 507-520, 522-524, 529-532: all LEFT on odd, RIGHT on even) and by eye at the plate on 499, 500, 501, 513, 516, 517, 520, 523, 524 (the Dionysian pages); pdf 502-506, 521, 525-528 are Latin-only notes pages (Corderius's ADNOTATIONES) with no Greek column and take the law. Pages are listed 1:1 with the pdf. 2026-12-08 (CH setup): pdf pp. 60-185 = cols 119-370 added. The corner column numbers of ALL 126 pages were read at the plate (133 ppi render, top corners; 119/120 ... 369/370): the law 2p-1/2p holds on every page, no duplicate leaf, no missing leaf, no swap in this range. Greek side LEFT on odd, RIGHT on even, checked by the region boxes on the 122 pages that have a Greek region (117 agree; 5 ties/odd boxes on pp84, 89, 138, 163, 170 are chapter-head pages or a Greek quotation in Cordier's notes, read by eye at the plate: all follow the law) and by eye on every Dionysian page. Pdf 63, 74, 75, 92, 93, 138 are Latin-only notes pages (Corderius's ADNOTATIONES, no Greek column; p75 and p138 carry only the Greek head of the following paraphrase at the foot / a quoted line). p185 carries the end of Pachymeres's CH 15 paraphrase and the start of EH (col 369-370, 'DE ECCLES. HIERARCH., CAP. I'). The 'content' field marks the 48 pages that carry Dionysius's own text of CH.",
+ "method": "PG 3 law (translate/dionysius/SCOPE-FACTS.md, checked against every printed running head p6-p596): pdf page p carries cols 2p-1 / 2p from p5 (9/10) to p596 (1191/1192); no duplicate leaves, no missing columns. Greek side: LEFT on odd pdf pages, RIGHT on even (colLeft mod 4 == 1 -> left). THIS FILE lists only the Mystical Theology pages, pdf 499-532 = cols 997-1064. 2026-12-08: the corner column numbers of all 34 pages were read at the plate (600 dpi render; running heads 997/998 ... 1063/1064) and agree with the law, no duplicate leaf, no swap; the Greek side was checked against the Calfa-YOLO region boxes (MainText_ColGreek) on the 24 pages that have a Greek column (499-501, 507-520, 522-524, 529-532: all LEFT on odd, RIGHT on even) and by eye at the plate on 499, 500, 501, 513, 516, 517, 520, 523, 524 (the Dionysian pages); pdf 502-506, 521, 525-528 are Latin-only notes pages (Corderius's ADNOTATIONES) with no Greek column and take the law. Pages are listed 1:1 with the pdf. 2026-12-08 (CH setup): pdf pp. 60-185 = cols 119-370 added. The corner column numbers of ALL 126 pages were read at the plate (133 ppi render, top corners; 119/120 ... 369/370): the law 2p-1/2p holds on every page, no duplicate leaf, no missing leaf, no swap in this range. Greek side LEFT on odd, RIGHT on even, checked by the region boxes on the 122 pages that have a Greek region (117 agree; 5 ties/odd boxes on pp84, 89, 138, 163, 170 are chapter-head pages or a Greek quotation in Cordier's notes, read by eye at the plate: all follow the law) and by eye on every Dionysian page. Pdf 63, 74, 75, 92, 93, 138 are Latin-only notes pages (Corderius's ADNOTATIONES, no Greek column; p75 and p138 carry only the Greek head of the following paraphrase at the foot / a quoted line). p185 carries the end of Pachymeres's CH 15 paraphrase and the start of EH (col 369-370, 'DE ECCLES. HIERARCH., CAP. I'). The 'content' field marks the 48 pages that carry Dionysius's own text of CH. 2026-12-08 (EH setup): pdf pp. 186-292 = cols 371-584 added (p185 is shared with CH and was only re-labelled). The corner column numbers of all 108 EH pages (185-292) were read at the plate (100 dpi strips of the running heads, 369/370 ... 583/584): the law 2p-1/2p holds on every page, no duplicate leaf, no missing leaf, no swap. Greek side LEFT on odd, RIGHT on even: the region boxes agree on every page that has a Greek region (all 103 pages that have a Greek region agree by majority; the other 5, Latin-only, have none), and every Dionysian page was read by eye. Latin-only notes pages (Corderius's ADNOTATIONES, no Greek column, no text/ lines): 190, 203, 204, 224, 259. Pages 205, 225, 244, 260, 270 carry Cordier's notes (Latin) above and the start of a Pachymeres paraphrase at the foot; every other non-Dionysian page is paraphrase from the top (191 opens with the PARAPHRASIS heading under the running head). The 'content' field also marks the Dionysian pages of EH (p185 from line 8, 186-189, 196-202, 212-223, 236-243, 250-258, 265-269, 276-285).",
  "anchorsPlateVerified": false,
  "duplicateLeaves": [],
  "pages": [
@@ -1016,7 +1016,863 @@
    "colLeft": 369,
    "colRight": 370,
    "greekSide": "left",
-   "content": "Pachymeres paraphrase / Cordier notes (not this work)"
+   "content": "Pachymeres paraphrase (CH 15, end: Greek lines 1-7) / EH title block, ch. 1 head and start (Dionysius, EH ch. 1, from line 8)"
+  },
+  {
+   "leaf": 185,
+   "pdfPage": 186,
+   "colLeft": 371,
+   "colRight": 372,
+   "greekSide": "right",
+   "content": "Dionysius, EH ch. 1"
+  },
+  {
+   "leaf": 186,
+   "pdfPage": 187,
+   "colLeft": 373,
+   "colRight": 374,
+   "greekSide": "left",
+   "content": "Dionysius, EH ch. 1"
+  },
+  {
+   "leaf": 187,
+   "pdfPage": 188,
+   "colLeft": 375,
+   "colRight": 376,
+   "greekSide": "right",
+   "content": "Dionysius, EH ch. 1"
+  },
+  {
+   "leaf": 188,
+   "pdfPage": 189,
+   "colLeft": 377,
+   "colRight": 378,
+   "greekSide": "left",
+   "content": "Dionysius, EH ch. 1 (end: Greek lines 1-21) / Cordier notes (Latin)"
+  },
+  {
+   "leaf": 189,
+   "pdfPage": 190,
+   "colLeft": 379,
+   "colRight": 380,
+   "greekSide": "right",
+   "content": "Cordier notes (Latin only; Greek side by the law)"
+  },
+  {
+   "leaf": 190,
+   "pdfPage": 191,
+   "colLeft": 381,
+   "colRight": 382,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (EH ch. 1)"
+  },
+  {
+   "leaf": 191,
+   "pdfPage": 192,
+   "colLeft": 383,
+   "colRight": 384,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (EH ch. 1)"
+  },
+  {
+   "leaf": 192,
+   "pdfPage": 193,
+   "colLeft": 385,
+   "colRight": 386,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (EH ch. 1)"
+  },
+  {
+   "leaf": 193,
+   "pdfPage": 194,
+   "colLeft": 387,
+   "colRight": 388,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (EH ch. 1)"
+  },
+  {
+   "leaf": 194,
+   "pdfPage": 195,
+   "colLeft": 389,
+   "colRight": 390,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (EH ch. 1)"
+  },
+  {
+   "leaf": 195,
+   "pdfPage": 196,
+   "colLeft": 391,
+   "colRight": 392,
+   "greekSide": "right",
+   "content": "Dionysius, EH ch. 2"
+  },
+  {
+   "leaf": 196,
+   "pdfPage": 197,
+   "colLeft": 393,
+   "colRight": 394,
+   "greekSide": "left",
+   "content": "Dionysius, EH ch. 2"
+  },
+  {
+   "leaf": 197,
+   "pdfPage": 198,
+   "colLeft": 395,
+   "colRight": 396,
+   "greekSide": "right",
+   "content": "Dionysius, EH ch. 2"
+  },
+  {
+   "leaf": 198,
+   "pdfPage": 199,
+   "colLeft": 397,
+   "colRight": 398,
+   "greekSide": "left",
+   "content": "Dionysius, EH ch. 2"
+  },
+  {
+   "leaf": 199,
+   "pdfPage": 200,
+   "colLeft": 399,
+   "colRight": 400,
+   "greekSide": "right",
+   "content": "Dionysius, EH ch. 2"
+  },
+  {
+   "leaf": 200,
+   "pdfPage": 201,
+   "colLeft": 401,
+   "colRight": 402,
+   "greekSide": "left",
+   "content": "Dionysius, EH ch. 2"
+  },
+  {
+   "leaf": 201,
+   "pdfPage": 202,
+   "colLeft": 403,
+   "colRight": 404,
+   "greekSide": "right",
+   "content": "Dionysius, EH ch. 2 (end: Greek lines 1-43)"
+  },
+  {
+   "leaf": 202,
+   "pdfPage": 203,
+   "colLeft": 405,
+   "colRight": 406,
+   "greekSide": "left",
+   "content": "Cordier notes (Latin only; Greek side by the law)"
+  },
+  {
+   "leaf": 203,
+   "pdfPage": 204,
+   "colLeft": 407,
+   "colRight": 408,
+   "greekSide": "right",
+   "content": "Cordier notes (Latin only; Greek side by the law)"
+  },
+  {
+   "leaf": 204,
+   "pdfPage": 205,
+   "colLeft": 409,
+   "colRight": 410,
+   "greekSide": "left",
+   "content": "Cordier notes (Latin) / Pachymeres paraphrase (EH ch. 2) from the foot"
+  },
+  {
+   "leaf": 205,
+   "pdfPage": 206,
+   "colLeft": 411,
+   "colRight": 412,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (EH ch. 2)"
+  },
+  {
+   "leaf": 206,
+   "pdfPage": 207,
+   "colLeft": 413,
+   "colRight": 414,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (EH ch. 2)"
+  },
+  {
+   "leaf": 207,
+   "pdfPage": 208,
+   "colLeft": 415,
+   "colRight": 416,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (EH ch. 2)"
+  },
+  {
+   "leaf": 208,
+   "pdfPage": 209,
+   "colLeft": 417,
+   "colRight": 418,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (EH ch. 2)"
+  },
+  {
+   "leaf": 209,
+   "pdfPage": 210,
+   "colLeft": 419,
+   "colRight": 420,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (EH ch. 2)"
+  },
+  {
+   "leaf": 210,
+   "pdfPage": 211,
+   "colLeft": 421,
+   "colRight": 422,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (EH ch. 2)"
+  },
+  {
+   "leaf": 211,
+   "pdfPage": 212,
+   "colLeft": 423,
+   "colRight": 424,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (EH ch. 2, end: Greek lines 1-13) / Dionysius, EH ch. 3 (head at line 15 to the foot)"
+  },
+  {
+   "leaf": 212,
+   "pdfPage": 213,
+   "colLeft": 425,
+   "colRight": 426,
+   "greekSide": "left",
+   "content": "Dionysius, EH ch. 3"
+  },
+  {
+   "leaf": 213,
+   "pdfPage": 214,
+   "colLeft": 427,
+   "colRight": 428,
+   "greekSide": "right",
+   "content": "Dionysius, EH ch. 3"
+  },
+  {
+   "leaf": 214,
+   "pdfPage": 215,
+   "colLeft": 429,
+   "colRight": 430,
+   "greekSide": "left",
+   "content": "Dionysius, EH ch. 3"
+  },
+  {
+   "leaf": 215,
+   "pdfPage": 216,
+   "colLeft": 431,
+   "colRight": 432,
+   "greekSide": "right",
+   "content": "Dionysius, EH ch. 3"
+  },
+  {
+   "leaf": 216,
+   "pdfPage": 217,
+   "colLeft": 433,
+   "colRight": 434,
+   "greekSide": "left",
+   "content": "Dionysius, EH ch. 3"
+  },
+  {
+   "leaf": 217,
+   "pdfPage": 218,
+   "colLeft": 435,
+   "colRight": 436,
+   "greekSide": "right",
+   "content": "Dionysius, EH ch. 3"
+  },
+  {
+   "leaf": 218,
+   "pdfPage": 219,
+   "colLeft": 437,
+   "colRight": 438,
+   "greekSide": "left",
+   "content": "Dionysius, EH ch. 3"
+  },
+  {
+   "leaf": 219,
+   "pdfPage": 220,
+   "colLeft": 439,
+   "colRight": 440,
+   "greekSide": "right",
+   "content": "Dionysius, EH ch. 3"
+  },
+  {
+   "leaf": 220,
+   "pdfPage": 221,
+   "colLeft": 441,
+   "colRight": 442,
+   "greekSide": "left",
+   "content": "Dionysius, EH ch. 3"
+  },
+  {
+   "leaf": 221,
+   "pdfPage": 222,
+   "colLeft": 443,
+   "colRight": 444,
+   "greekSide": "right",
+   "content": "Dionysius, EH ch. 3"
+  },
+  {
+   "leaf": 222,
+   "pdfPage": 223,
+   "colLeft": 445,
+   "colRight": 446,
+   "greekSide": "left",
+   "content": "Dionysius, EH ch. 3 (end: Greek lines 1-34) / Cordier notes (Latin)"
+  },
+  {
+   "leaf": 223,
+   "pdfPage": 224,
+   "colLeft": 447,
+   "colRight": 448,
+   "greekSide": "right",
+   "content": "Cordier notes (Latin only; Greek side by the law)"
+  },
+  {
+   "leaf": 224,
+   "pdfPage": 225,
+   "colLeft": 449,
+   "colRight": 450,
+   "greekSide": "left",
+   "content": "Cordier notes (Latin) / Pachymeres paraphrase (EH ch. 3) from the foot"
+  },
+  {
+   "leaf": 225,
+   "pdfPage": 226,
+   "colLeft": 451,
+   "colRight": 452,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (EH ch. 3)"
+  },
+  {
+   "leaf": 226,
+   "pdfPage": 227,
+   "colLeft": 453,
+   "colRight": 454,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (EH ch. 3)"
+  },
+  {
+   "leaf": 227,
+   "pdfPage": 228,
+   "colLeft": 455,
+   "colRight": 456,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (EH ch. 3)"
+  },
+  {
+   "leaf": 228,
+   "pdfPage": 229,
+   "colLeft": 457,
+   "colRight": 458,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (EH ch. 3)"
+  },
+  {
+   "leaf": 229,
+   "pdfPage": 230,
+   "colLeft": 459,
+   "colRight": 460,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (EH ch. 3)"
+  },
+  {
+   "leaf": 230,
+   "pdfPage": 231,
+   "colLeft": 461,
+   "colRight": 462,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (EH ch. 3)"
+  },
+  {
+   "leaf": 231,
+   "pdfPage": 232,
+   "colLeft": 463,
+   "colRight": 464,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (EH ch. 3)"
+  },
+  {
+   "leaf": 232,
+   "pdfPage": 233,
+   "colLeft": 465,
+   "colRight": 466,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (EH ch. 3)"
+  },
+  {
+   "leaf": 233,
+   "pdfPage": 234,
+   "colLeft": 467,
+   "colRight": 468,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (EH ch. 3)"
+  },
+  {
+   "leaf": 234,
+   "pdfPage": 235,
+   "colLeft": 469,
+   "colRight": 470,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (EH ch. 3)"
+  },
+  {
+   "leaf": 235,
+   "pdfPage": 236,
+   "colLeft": 471,
+   "colRight": 472,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (EH ch. 3, end: Greek lines 1-30) / Dionysius, EH ch. 4 (head at line 31 to the foot)"
+  },
+  {
+   "leaf": 236,
+   "pdfPage": 237,
+   "colLeft": 473,
+   "colRight": 474,
+   "greekSide": "left",
+   "content": "Dionysius, EH ch. 4"
+  },
+  {
+   "leaf": 237,
+   "pdfPage": 238,
+   "colLeft": 475,
+   "colRight": 476,
+   "greekSide": "right",
+   "content": "Dionysius, EH ch. 4"
+  },
+  {
+   "leaf": 238,
+   "pdfPage": 239,
+   "colLeft": 477,
+   "colRight": 478,
+   "greekSide": "left",
+   "content": "Dionysius, EH ch. 4"
+  },
+  {
+   "leaf": 239,
+   "pdfPage": 240,
+   "colLeft": 479,
+   "colRight": 480,
+   "greekSide": "right",
+   "content": "Dionysius, EH ch. 4"
+  },
+  {
+   "leaf": 240,
+   "pdfPage": 241,
+   "colLeft": 481,
+   "colRight": 482,
+   "greekSide": "left",
+   "content": "Dionysius, EH ch. 4"
+  },
+  {
+   "leaf": 241,
+   "pdfPage": 242,
+   "colLeft": 483,
+   "colRight": 484,
+   "greekSide": "right",
+   "content": "Dionysius, EH ch. 4"
+  },
+  {
+   "leaf": 242,
+   "pdfPage": 243,
+   "colLeft": 485,
+   "colRight": 486,
+   "greekSide": "left",
+   "content": "Dionysius, EH ch. 4 (end: Greek lines 1-23) / Cordier notes (Latin)"
+  },
+  {
+   "leaf": 243,
+   "pdfPage": 244,
+   "colLeft": 487,
+   "colRight": 488,
+   "greekSide": "right",
+   "content": "Cordier notes (Latin) / Pachymeres paraphrase (EH ch. 4) from the foot"
+  },
+  {
+   "leaf": 244,
+   "pdfPage": 245,
+   "colLeft": 489,
+   "colRight": 490,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (EH ch. 4)"
+  },
+  {
+   "leaf": 245,
+   "pdfPage": 246,
+   "colLeft": 491,
+   "colRight": 492,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (EH ch. 4)"
+  },
+  {
+   "leaf": 246,
+   "pdfPage": 247,
+   "colLeft": 493,
+   "colRight": 494,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (EH ch. 4)"
+  },
+  {
+   "leaf": 247,
+   "pdfPage": 248,
+   "colLeft": 495,
+   "colRight": 496,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (EH ch. 4)"
+  },
+  {
+   "leaf": 248,
+   "pdfPage": 249,
+   "colLeft": 497,
+   "colRight": 498,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (EH ch. 4)"
+  },
+  {
+   "leaf": 249,
+   "pdfPage": 250,
+   "colLeft": 499,
+   "colRight": 500,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (EH ch. 4, end: Greek lines 1-25) / Dionysius, EH ch. 5 (head at line 26 to the foot)"
+  },
+  {
+   "leaf": 250,
+   "pdfPage": 251,
+   "colLeft": 501,
+   "colRight": 502,
+   "greekSide": "left",
+   "content": "Dionysius, EH ch. 5"
+  },
+  {
+   "leaf": 251,
+   "pdfPage": 252,
+   "colLeft": 503,
+   "colRight": 504,
+   "greekSide": "right",
+   "content": "Dionysius, EH ch. 5"
+  },
+  {
+   "leaf": 252,
+   "pdfPage": 253,
+   "colLeft": 505,
+   "colRight": 506,
+   "greekSide": "left",
+   "content": "Dionysius, EH ch. 5"
+  },
+  {
+   "leaf": 253,
+   "pdfPage": 254,
+   "colLeft": 507,
+   "colRight": 508,
+   "greekSide": "right",
+   "content": "Dionysius, EH ch. 5"
+  },
+  {
+   "leaf": 254,
+   "pdfPage": 255,
+   "colLeft": 509,
+   "colRight": 510,
+   "greekSide": "left",
+   "content": "Dionysius, EH ch. 5"
+  },
+  {
+   "leaf": 255,
+   "pdfPage": 256,
+   "colLeft": 511,
+   "colRight": 512,
+   "greekSide": "right",
+   "content": "Dionysius, EH ch. 5"
+  },
+  {
+   "leaf": 256,
+   "pdfPage": 257,
+   "colLeft": 513,
+   "colRight": 514,
+   "greekSide": "left",
+   "content": "Dionysius, EH ch. 5"
+  },
+  {
+   "leaf": 257,
+   "pdfPage": 258,
+   "colLeft": 515,
+   "colRight": 516,
+   "greekSide": "right",
+   "content": "Dionysius, EH ch. 5 (end: Greek lines 1-28) / Cordier notes (Latin)"
+  },
+  {
+   "leaf": 258,
+   "pdfPage": 259,
+   "colLeft": 517,
+   "colRight": 518,
+   "greekSide": "left",
+   "content": "Cordier notes (Latin only; Greek side by the law)"
+  },
+  {
+   "leaf": 259,
+   "pdfPage": 260,
+   "colLeft": 519,
+   "colRight": 520,
+   "greekSide": "right",
+   "content": "Cordier notes (Latin) / Pachymeres paraphrase (EH ch. 5) from the foot"
+  },
+  {
+   "leaf": 260,
+   "pdfPage": 261,
+   "colLeft": 521,
+   "colRight": 522,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (EH ch. 5)"
+  },
+  {
+   "leaf": 261,
+   "pdfPage": 262,
+   "colLeft": 523,
+   "colRight": 524,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (EH ch. 5)"
+  },
+  {
+   "leaf": 262,
+   "pdfPage": 263,
+   "colLeft": 525,
+   "colRight": 526,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (EH ch. 5)"
+  },
+  {
+   "leaf": 263,
+   "pdfPage": 264,
+   "colLeft": 527,
+   "colRight": 528,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (EH ch. 5)"
+  },
+  {
+   "leaf": 264,
+   "pdfPage": 265,
+   "colLeft": 529,
+   "colRight": 530,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (EH ch. 5, end: Greek lines 1-36) / Dionysius, EH ch. 6 (head at line 37 to the foot)"
+  },
+  {
+   "leaf": 265,
+   "pdfPage": 266,
+   "colLeft": 531,
+   "colRight": 532,
+   "greekSide": "right",
+   "content": "Dionysius, EH ch. 6"
+  },
+  {
+   "leaf": 266,
+   "pdfPage": 267,
+   "colLeft": 533,
+   "colRight": 534,
+   "greekSide": "left",
+   "content": "Dionysius, EH ch. 6"
+  },
+  {
+   "leaf": 267,
+   "pdfPage": 268,
+   "colLeft": 535,
+   "colRight": 536,
+   "greekSide": "right",
+   "content": "Dionysius, EH ch. 6"
+  },
+  {
+   "leaf": 268,
+   "pdfPage": 269,
+   "colLeft": 537,
+   "colRight": 538,
+   "greekSide": "left",
+   "content": "Dionysius, EH ch. 6 (end: Greek lines 1-36) / Cordier notes (Latin)"
+  },
+  {
+   "leaf": 269,
+   "pdfPage": 270,
+   "colLeft": 539,
+   "colRight": 540,
+   "greekSide": "right",
+   "content": "Cordier notes (Latin) / Pachymeres paraphrase (EH ch. 6) from the foot"
+  },
+  {
+   "leaf": 270,
+   "pdfPage": 271,
+   "colLeft": 541,
+   "colRight": 542,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (EH ch. 6)"
+  },
+  {
+   "leaf": 271,
+   "pdfPage": 272,
+   "colLeft": 543,
+   "colRight": 544,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (EH ch. 6)"
+  },
+  {
+   "leaf": 272,
+   "pdfPage": 273,
+   "colLeft": 545,
+   "colRight": 546,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (EH ch. 6)"
+  },
+  {
+   "leaf": 273,
+   "pdfPage": 274,
+   "colLeft": 547,
+   "colRight": 548,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (EH ch. 6)"
+  },
+  {
+   "leaf": 274,
+   "pdfPage": 275,
+   "colLeft": 549,
+   "colRight": 550,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (EH ch. 6)"
+  },
+  {
+   "leaf": 275,
+   "pdfPage": 276,
+   "colLeft": 551,
+   "colRight": 552,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (EH ch. 6, end: Greek lines 1-33) / Dionysius, EH ch. 7 (head at line 34 to the foot)"
+  },
+  {
+   "leaf": 276,
+   "pdfPage": 277,
+   "colLeft": 553,
+   "colRight": 554,
+   "greekSide": "left",
+   "content": "Dionysius, EH ch. 7"
+  },
+  {
+   "leaf": 277,
+   "pdfPage": 278,
+   "colLeft": 555,
+   "colRight": 556,
+   "greekSide": "right",
+   "content": "Dionysius, EH ch. 7"
+  },
+  {
+   "leaf": 278,
+   "pdfPage": 279,
+   "colLeft": 557,
+   "colRight": 558,
+   "greekSide": "left",
+   "content": "Dionysius, EH ch. 7"
+  },
+  {
+   "leaf": 279,
+   "pdfPage": 280,
+   "colLeft": 559,
+   "colRight": 560,
+   "greekSide": "right",
+   "content": "Dionysius, EH ch. 7"
+  },
+  {
+   "leaf": 280,
+   "pdfPage": 281,
+   "colLeft": 561,
+   "colRight": 562,
+   "greekSide": "left",
+   "content": "Dionysius, EH ch. 7"
+  },
+  {
+   "leaf": 281,
+   "pdfPage": 282,
+   "colLeft": 563,
+   "colRight": 564,
+   "greekSide": "right",
+   "content": "Dionysius, EH ch. 7"
+  },
+  {
+   "leaf": 282,
+   "pdfPage": 283,
+   "colLeft": 565,
+   "colRight": 566,
+   "greekSide": "left",
+   "content": "Dionysius, EH ch. 7"
+  },
+  {
+   "leaf": 283,
+   "pdfPage": 284,
+   "colLeft": 567,
+   "colRight": 568,
+   "greekSide": "right",
+   "content": "Dionysius, EH ch. 7"
+  },
+  {
+   "leaf": 284,
+   "pdfPage": 285,
+   "colLeft": 569,
+   "colRight": 570,
+   "greekSide": "left",
+   "content": "Dionysius, EH ch. 7 (end: Greek lines 1-5) / Cordier notes (Latin) / Pachymeres paraphrase (EH ch. 7) from the foot"
+  },
+  {
+   "leaf": 285,
+   "pdfPage": 286,
+   "colLeft": 571,
+   "colRight": 572,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (EH ch. 7)"
+  },
+  {
+   "leaf": 286,
+   "pdfPage": 287,
+   "colLeft": 573,
+   "colRight": 574,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (EH ch. 7)"
+  },
+  {
+   "leaf": 287,
+   "pdfPage": 288,
+   "colLeft": 575,
+   "colRight": 576,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (EH ch. 7)"
+  },
+  {
+   "leaf": 288,
+   "pdfPage": 289,
+   "colLeft": 577,
+   "colRight": 578,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (EH ch. 7)"
+  },
+  {
+   "leaf": 289,
+   "pdfPage": 290,
+   "colLeft": 579,
+   "colRight": 580,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (EH ch. 7)"
+  },
+  {
+   "leaf": 290,
+   "pdfPage": 291,
+   "colLeft": 581,
+   "colRight": 582,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (EH ch. 7)"
+  },
+  {
+   "leaf": 291,
+   "pdfPage": 292,
+   "colLeft": 583,
+   "colRight": 584,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (EH ch. 7)"
   },
   {
    "leaf": 498,
