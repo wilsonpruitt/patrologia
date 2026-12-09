@@ -288,3 +288,5 @@ recognition · ἄγνοια ignorance (ἀγνωσία unknowing) · ὡς θε
   because the Latin keeps the plural form; English readers would take "the Seraphim was sent" for an error).
 - **Scripture numbering = Swete's LXX** (Mal 4:2, Isa 9:6, Zech 2:4, Ex 22:28 Swete); references to books not on disk are marked in the
   run file as unverified, not guessed.
+- Post-fix rulings: κυρίως **strictly** (CH 8's play on κυριότης: "lordly", T note) · ἀναπληρόω **fill full** · πρωτουργοί (noun) first workers ·
+  θεοδοχία reception of God · μετοχικός participative (τὸ μετοχικόν "the participative").
