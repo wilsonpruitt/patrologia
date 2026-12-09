@@ -63,7 +63,7 @@ Greek verbatim from `src/greek/dionysius-de-caelesti-hierarchia/0001.md` (`greek
 Considered and **not** fired, as habitual equivalents or mood:
 - 1037C *restituens* (ἀνατατικῶς);
 - 1038C *restituimur* (ἀναταθῶμεν: indicative for subjunctive, as with his futures *respiciemus*, *considerabimus*);
-- *unitate* (his Greek ἑνότητος; PG's own apparatus records that Memmius's copy has it and *Scotus* followed it);
+- ~~*unitate* (his Greek ἑνότητος; PG's own apparatus records that Memmius's copy has it and *Scotus* followed it);~~ **fired by the harmoniser (§ R1 apparatus rule):** Migne prints ἐνδότητος "inwardness", which differs in sense from the recorded ἐνότητος; see §E;
 - *munite* (ἀραρότως);
 - *suavitates* (εὐωδίας).
 
@@ -85,3 +85,19 @@ Considered and **not** fired, as habitual equivalents or mood:
 - **Line structure (0003).** The TEI runs the epigram's italic line, the Compresbytero line and verse 1 together in one line, and the English keeps that line structure. The plate sets them as three lines; both files can be split together.
 - **Head note (0003).** The `[nt:]` for n556 VL 6 (IERUGENA) sits inside the `## ` banner head. The injector searches the body, and the `## ` line is body, so the Latin twin will land there too. Check that the builder renders a note inside a head.
 - **Hyphen at a line break (1035A, chunk 0002).** *coar-tior* at a line break on the plate: one word, as the TEI.
+
+## E. Round-1 harmonisation (2026-12-09; `GLOSSARY.md` § R1/§ R2, `translate/eriugena-versio-dionysii/HARMONISE-R1.md`)
+
+`[gr:]` in 0003: 3 → **8**. None removed (none rested only on a standing equivalent). Added:
+
+| col (PL 122) | PG 3 | kind | what |
+|---|---|---|---|
+| 1037C | 120B | T note (§ R1 standing equivalent) | *Omne datum optimum*: *optimus* "best" renders ἀγαθός, *bonus* "good" καλός, throughout the work |
+| 1037C | 120B | T note | *ad … unitatem*: *unitas* "unity" renders ἑνότης and ἕνωσις alike |
+| 1038C | 121B | asserts other (§ R1 apparatus rule) | *propria singulari unitate*: Migne prints ἐνδότητος "inwardness"; his apparatus records ἐνότητος (Memmius's copy, followed by Scotus and Sarracenus), which the Latin renders |
+| 1039A | 121D | T note | *invisibilis distributionis*: *invisibilis* "invisible" renders νοητός throughout |
+| 1039B | 124A | T note (§ R1 *theosin*) | *conrationabilem theosin* now "co-reasonable deification" (was "co-rational *theosis*"); the note gives *theosin* |
+
+English changes in S1a's range (no negation touched): 0000 *dilectioni vestrae* "your love" → "your dilection" (§ R1); 0003 *conrationabilem* "co-rational" → "co-reasonable" (E3 row 162); 0003 *theosin* → "deification". Frontmatter of 0000/0001 re-copied from the re-chunked Latin twins (coordinator's instruction), and 0000 gains the banner line "JOHN SCOTTUS'S VERSION OF THE WORKS OF SAINT DIONYSIUS THE AREOPAGITE." (as 9180 0000).
+
+**Held for the integrator (`vl-prose`, § R1 apparatus classes).** The Latin carries these as plain `vl`; their English `[nt:]` goes in when the TSV rows are reclassed `+` and the Latin re-injected (adding it now breaks note parity): n556 VL 5 (E's red-letter rubric, 1035 banner), n556 VL 8 (E's capitula rubric), n555 VL 9 (*Male E aliosque*). Wording in `HARMONISE-R1.md`.

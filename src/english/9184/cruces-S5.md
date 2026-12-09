@@ -48,7 +48,7 @@ Weighed and **not** fired, so that the line is visible:
 - 1118A *adunabunt* (they will make one) for ἐφαρμόσει.
 - 1118A, 1118B *pascens* for ἑστία, and 1118B *magistros* for the initiates.
 - 1121D–1122D (the lamps and the seal): construes throughout.
-- 1128A *Etenim si non et a meipso eloquerer* for εἰ μὴ καὶ ἐμαυτοῦ ἐπιλέλησμαι. Different, but it adds no negation and drops none. It sits beside the 1128A polarity case and was left unglossed to keep that case clear. **Harmoniser:** confirm.
+- 1128A *Etenim si non et a meipso eloquerer* for εἰ μὴ καὶ ἐμαυτοῦ ἐπιλέλησμαι. Different, but it adds no negation and drops none. It sits beside the 1128A polarity case and was left unglossed to keep that case clear. **Harmoniser: fired** (test 1; see the harmonisation section below).
 
 ## Plate against TEI (E11; patches in `translate/eriugena-versio-dionysii/reports/9184-PENDING-TEI-PATCHES-S5.md`)
 
@@ -83,3 +83,25 @@ Weighed and **not** fired, so that the line is visible:
 - *laudo* "praise", *hymnus / hymnologia / hymnodia* "hymn / hymnology / hymnody", kept apart.
 - Timothy is singular throughout ("thou"); *o bone Thimothee* (spelled so in the Latin) is "O good Timothy".
 - Punctuation as printed (Pattern 8): the stray points at 1118B and 1119A are kept, and at 1121B the missing point is not supplied. Three question marks added in draft at 1119C–1120A were removed to match the Latin's points. The 1127D–1128A parenthesis is printed as dashes and is rendered with dashes.
+
+## Round-1 harmonisation (2026-12-09; `GLOSSARY.md` § R1/§ R2, `translate/eriugena-versio-dionysii/HARMONISE-R1.md`)
+
+`[gr:]` per chunk: 0025 9 → **12** · 0026 9 · 0027 5 · 0028 2 · 0029 6 → **7** (31 → **35**). None removed.
+
+**1128A, the open case, decided: fired.** *Etenim si non et a meipso eloquerer* against εἰ μὴ καὶ ἐμαυτοῦ ἐπιλέλησμαι (PG 3.684A). Test 2 does not apply: the Latin construes. Test 1 does: the condition a reader of the Latin takes away is about Dionysius speaking out from himself; the condition in Migne's Greek is about his having forgotten himself. That is a different fact in an added-or-changed clause, not a habitual equivalent. Each side carries the one negation (*si non* / εἰ μή), so no polarity is in play and the English keeps its single "not". Note: "unless I have forgotten even myself" (our DN English's wording).
+
+**Added (T notes, § R1 standing equivalents, first use in DN):**
+
+| chunk | col (PL 122) | PG 3 | what |
+|---|---|---|---|
+| 0025 | 1111C (capitula II) | 636B | *divina unitas et discretio* (ἡ θεία ἕνωσις καὶ διάκρισις): *unitas* for ἕνωσις and ἑνότης, *discretio* for διάκρισις |
+| 0025 | 1112C (capitula IV) | 693A | *De optimo, lumine, bono* (Περὶ ἀγαθοῦ, φωτὸς, καλοῦ): *optimum* for τὸ ἀγαθόν, *bonum* for τὸ καλόν |
+| 0025 | 1113B | 588B | *sensibilibus invisibilia* (τὰ νοητά): *invisibilis* for νοητός |
+
+**Reworded:** 1113 (CH. I head) *interpretatio* for σκοπός, from a per-site divergence to the standing-equivalent form (§ R2 ⚑; S3's EH 2 site now carries the same note). It stays in the chapter head; the capitula item I above it is the strictly first occurrence. To § R1's apparatus formula ("Migne's Greek prints X; his apparatus records Y, which the Latin renders"): 1117C *proferentem … ab omni*, 1123C *Filius*, 1124D *incontaminatas* (still has no noun), 1128B *contradicere*. In each the printed Greek differs in sense, so the `[gr:]` stands.
+
+**Other English changes in S5's range (no negation touched):** *substantificus* "substantific" → "substance-making" (1115B, 1123C; E3 row 143); *conrationabiliter/corrationabilis* "corational(ly)" → "co-reasonabl(y/e)" (1115C, 1122B; E3 row 162); *adunabunt* "they will unite" → "they will make one" (1118A; § R1); *ut existentem* "as existent" → "as existing" (1117B; § R2); *participiis* "participations" → "partakings" ×2 (1122C, 1123B; E22, § R2). Frontmatter of 0025 re-copied from the re-chunked Latin twin (coordinator's instruction).
+
+**The Scripture-locator proposals above are confirmed** (§ R1): *Eccle./Eccles.* XVIII, XXIV, XLIII can only be Ecclesiasticus (Ecclesiastes has twelve chapters), and the English says so; "Kings" with the Vulgate count, Psalms as printed, *Apoc.* Revelation; slips carried.
+
+**Held for the integrator (`vl-prose`):** n594 VL 7 and VL 8, codex E's title and capitula rubric sentences, Latin still plain `vl`; English `[nt:]` wording in `HARMONISE-R1.md`.

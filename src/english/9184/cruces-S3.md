@@ -148,7 +148,31 @@ E12 (split type, obvious reading, no marker): 1082B *immutab lem* (both the plat
 - **hierarchy lower case.** Floss capitalises *Ierarchia* throughout. The E3 GLOSSARY row says "Floss's spelling stays in the Latin" and renders "hierarchy", which is lower case in 9181 (10 to 2). Followed. The heads in capitals stay capitals.
 - *summus sacerdos* "high priest"; *pontifex* (1080D) "pontiff"; *Ierarches / Ierarcha* (1072C–D) "hierarch". Kept apart; see TERMS in the report.
 - Address: Timothy is "thou" (1071A–1074B). *o puer bone* (1081B) is "O good boy", and the *teleta* addressed at 1081C is "thou" (Pattern 17).
-- Greek in Greek script is kept: τελετὴν (1071A), συνάξεως (1072A), θεωρίαν (1081C), ἱερουργίαν (1086B). Latin-letter loans are carried in italics: *photisma*, *synaxis* (roman inside italic heads), *teleta / teletae*, *anadochus*, *melodema*, *agalmata*, *ierurgia*, *theosis* (Latin *theosin*, 1072B). *deltos / deltis / deltarum* is "tablet(s)". The chapter-list item *miro* is "the wonderful [thing]", with a `[gr:]`.
+- Greek in Greek script is kept: τελετὴν (1071A), συνάξεως (1072A), θεωρίαν (1081C), ἱερουργίαν (1086B). Latin-letter loans are carried in italics: *photisma*, *synaxis* (roman inside italic heads), *teleta / teletae*, *anadochus*, *melodema*, *agalmata*, *ierurgia*, ~~*theosis* (Latin *theosin*, 1072B)~~ (harmoniser, § R1: now "deification" with a T note giving *theosin*). *deltos / deltis / deltarum* is "tablet(s)". The chapter-list item *miro* is "the wonderful [thing]", with a `[gr:]`.
 - 1076D *immundum. neque* and 1083C *alienatos.* (a question printed with a full stop) keep the plate's points (Pattern 8).
 - 1081D *manifestere* (Floss's conjecture, VL 2) construes, as a present subjunctive passive: "be thou … manifested".
 - 1072A *ipsumque summum sacerdotem, quomodo juxta eum essentia …*: rendered with the Latin's own construction ("and the high priest himself: how, according to him, essence … has to be perfected"). It is not smoothed toward the Greek.
+
+## 6. Round-1 harmonisation (2026-12-09; `GLOSSARY.md` § R1/§ R2, `translate/eriugena-versio-dionysii/HARMONISE-R1.md`)
+
+`[gr:]` per chunk: 0014 22 → **26** · 0015 15 → **16** · 0016 15 · 0017 7 · 0018 24 → **26** (83 → **89**). None removed: no S3 `[gr:]` rested only on a standing equivalent (the *invisibilis* sites were already held back, §2).
+
+**Added (T notes, § R1 standing equivalents; one per work at first use):**
+
+| chunk | col (PL 122) | PG 3 | what |
+|---|---|---|---|
+| 0014 | 1072A | 373A | *bono et sapienti et optimo*: *optimus* "best" for ἀγαθός, *bonus* "good" for καλός |
+| 0014 | 1072B | 373A | *incorporales … et invisibiles* (νοητή): *invisibilis* "invisible" for νοητός |
+| 0014 | 1072B | 373A | *uniformem theosin* → "uniform deification" (was *theosis*); the note gives *theosin* |
+| 0014 | 1073A | 376A | *similitudo et unitas* (ἀφομοίωσίς τε καὶ ἕνωσις): *unitas* "unity" for ἕνωσις and ἑνότης |
+| 0015 | 1074B–C | 392A | *Ierarchiae interpretatio* (σκοπός): *interpretatio* for σκοπός as a standing equivalent (§ R2 ⚑), matching S5's DN 1 note |
+| 0018 | 1084B | 433D | *purissima discretio* (ἀμιγεστάτη διάκρισις) → "most pure distinction" (was "discretion"); *discretio* for διάκρισις |
+| 0018 | 1088A | 444B | *summe adunans* (ἑνώσας) → "supremely making … one" (was "uniting supremely"); *adunare* "make one" for ἑνόω |
+
+**Reworded to § R1's apparatus formula** ("Migne's Greek prints X; his apparatus records Y (sigla), which the Latin renders"). In each the printed Greek differs in sense from the recorded reading, so the `[gr:]` stands; the §2 rows above keep their test, and the apparatus reading is now named in the note:
+1071C *claritatem* (αὐγήν, V. major) · 1072B *uniformes* (ἐνοειδεῖς, V. major D. Ch. P. Sc. Sar.) · 1075B *propositum* (πρόσθεσιν, M., "sic vertit Sc.", S.) · 1075C *perficit* (ἐποίησε τὸ αἰτηθέν, M., both V.; still does not construe) · 1075C *ut diximus* (ὡς ἔφημεν, πρῶτα μὲν ὑμνεῖ, M. Sc.) · 1076A *erigentem* (ἀνωθοῦντα, M.) · 1077B *Si quis* (εἴ τις οὖν, M. P. Sc.; the does-not-construe test stands) · 1078D *ut virtus* (ὡς ἡ δύναμις, M. Sc.; English now "as power", E3 row 57) · 1079A *tanquam Deus* (Θεός, M. Sc.) · 1080A *eas … participationi … invenire est* (τάς, μεθέξει, εὑρεῖν ἐστι, M. Sc.; *eas* still agrees with nothing) · 1080C *chori* (χοροῦ, read by Sc. and Sar.) · 1081B *dicam* (εἴπω, S. P. B. Sc.; *perfectis* remains the divergence) · 1082D *regione* (χώρᾳ, M. Sc.) · 1084D *vincula* (δέσματα, M. Sc.; the *constantes* polarity stands) · 1085A *Tunc* (τότε οἱ πανίεροι, M. D. Ch. Sc. Sar.).
+⚠ The apparatus readings are quoted from `src/greek` (Migne's `[n:]`); `raw/kraken/dionysius-eh/checked/` carries the text column only, so they were not controlled there.
+
+**Other English changes in S3's range (§ R1/§ R2; no negation touched):** *conversatio* "conversation" → "way of life" ×6 (1075D, 1077A, 1081B, 1082B, 1082C, 1088D) and *similiter conversantes* "like-conversing" → "living alike" (1084B); *principium* "principle" → "beginning" ×2 at 1086D–1087A (origin in time).
+
+**Held for the integrator (`vl-prose`):** n573 VL 8, codex E's capitula rubric (*Haec sunt in hoc de ecclesiastica Ierarchia totum capitula* VII), Latin still plain `vl`; English `[nt:]` wording in `HARMONISE-R1.md`.

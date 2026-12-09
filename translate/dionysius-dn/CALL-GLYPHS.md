@@ -93,3 +93,4 @@ DN p0309.11, 332.1, 338.41, 386.30, 389.25, 421.19, 423.30, 450.6, 467.45, 473.2
 - `checked/` and `ruled/` p0435.1 `ἀναὶ-` → `ἀναί-`: the join now gives `ἀναίσθητον` (grave → acute).
 - `checked/` and `ruled/` p0449.16 `καθ´` → `καθ᾿` (coronis). Knock-on: GREEK-BANDS row p-0449:16 keyed its `strip_from`/`strip_to` on the old `καθ´Β`, so the band strip stopped matching and the glued `Β` would have returned; the row's two strings were changed to `καθ᾿` (verify/ table only). The `-A` patch row at p0435.1 is unchanged.
 - DN rebuilt through the full chain; the page differs from the previous build only at these two words.
+- ⚠ DN hand repairs 2026-12-09 (from E8 S5's PG 3 plate checks) in checked/+ruled/: p0342.8 ἔργου → έργου (plate παρ-|έργου, join gave παρἔργου), p0323.12 (648A) Θεολογικὰς → θεολογικὰς. **Not yet rebuilt/deployed**: rebuild DN chain (as CALL-GLYPHS.md) before the next migne.app deploy.
