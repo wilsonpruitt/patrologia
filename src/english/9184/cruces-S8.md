@@ -191,3 +191,16 @@ Timothy is "thou" throughout: DN 11 *interrogabas*, DN 13 *tuae sit humanitatis*
 - `verify-english` reports "note markers Latin 0, English n" on 0039, 0041, 0042 and 0044. This is expected in round 3: the integrator injects the TSV into the Latin.
 - DN 11 head: S5's capitula rendered XI as "being itself through itself …". S8's chapter head has "this 'being through itself'" (S5's 0027 body precedent). ⚑ The harmoniser may want the capitula line conformed.
 - Ep. contents IX *Pito*: kept as printed, "Pitus" (the Greek's Τίτος is not imposed).
+
+## Harmonisation R3 (2026-12-09)
+
+Final harmoniser; GLOSSARY § R7 governs; every site is logged in `translate/eriugena-versio-dionysii/HARMONISE-R3.md`. No negation, anchor, Latin or frontmatter touched (frontmatter re-copied from the Latin twin where the coordinator asked). Lines above that this section contradicts are superseded by it.
+
+- *substitutor/substitutrix* stay "establisher" (row 165 confirmed by E3 row 87).
+- *aedificatio* "edifice" → "edification" 1163B–C (row 156 superseded).
+- *unitrix* "unitive" → "uniting" 1165C, leaving "unitive" to *unitivus* (row 162 amended).
+- *forma* = κάλλος: "form" everywhere (row 166 settled); *hostia* "sacrifice" at 1176B stands (row 179, § R5).
+- *novissimus* "newest" ×9 (1165D, 1171A ×3 incl. "newestly", 1173B, 1174B ×2, 1175A ×2, 1175B).
+- 0040 two "?" → "." (the Latin has full stops); MT and Ep. book heads put in the Latin order; Ep. capitula IX "mixing-bowl".
+- Standing notes reworded: MT *optimus* (no *bonus* clause: none in MT), *invisibilis* (νοητός here and 1175A; also ἀόρατος, ἀνόμματος, ἀθέατος), *unitas*, *adunare* ("at its one site"); Ep. *optimus/bonus* (*bonus* more often ἀγαθός). Rows 54–87 superseded on wording.
+- 0042, 0043, 0044 frontmatter re-copied from the Latin twin.

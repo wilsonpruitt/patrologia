@@ -213,3 +213,12 @@ Earlier sites checked and passed over:
 - **1182A–B *Quid autem, quia … habitatio.*** opens like a question, but the plate and the TEI close it with a full stop. Pattern 8 applies: the English closes with a full stop too ("… the dwelling of all rejoicing."). The verifier's question-mark count now matches, at 20 and 20.
 - **The verses' first line** sits on the prose line in both Latin and English (see Plate and TEI).
 - **Ep. X head**: "bounded" renders *determinato* (περιορισθέντι). Floss's VL 1 (Index *circumcluso*) is Latin-only.
+
+## Harmonisation R3 (2026-12-09)
+
+Final harmoniser; GLOSSARY § R7 governs; every site is logged in `translate/eriugena-versio-dionysii/HARMONISE-R3.md`. No negation, anchor, Latin or frontmatter touched (frontmatter re-copied from the Latin twin where the coordinator asked). Lines above that this section contradicts are superseded by it.
+
+- *quiescere* "we fall quiet" → "we repose" 1192D (row 200 amended).
+- *sophia* roman 1188B, 1191A.
+- Standing notes reworded for Ep.: *invisibilis* ("usually" νοητός; also ἀόρατος, ἀθέατος, ὁμονοητικός), *discretio* ("at its one site"), *unitas* (1189B *unitatum* = ἑνιαῖος).
+- 0048: verse 1 "By noble patrons once thou hadst been built:" begins its own paragraph, as the Latin now does.

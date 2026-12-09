@@ -126,3 +126,14 @@ The PG columns are given to the column and, where the source marks it, to the ba
 | *superposite* | superposedly | — | § R4 |
 | *traditio* | handing down / tradition | μετάδοσις · παράδοσις | "tradition" of the oracles (1064C), "handing down" of wisdom (1062C), "handings-on" of fire (1066B) ⚑ three Englishes for three Greeks; the harmoniser may unify |
 | *Explicit* | *Here it ends* | — | |
+
+## Harmonisation R3 (2026-12-09)
+
+Final harmoniser; GLOSSARY § R7 governs; every site is logged in `translate/eriugena-versio-dionysii/HARMONISE-R3.md`. No negation, anchor, Latin or frontmatter touched (frontmatter re-copied from the Latin twin where the coordinator asked). Lines above that this section contradicts are superseded by it.
+
+- *sophia* italic → roman 1067B (row 116 superseded).
+- *ablatio* 1061A "taking-away" → "ablation" (§ R7; E3's "offering" renders *oblationem*, a different word, so it does not bind; line 85 settled).
+- *traditio* → "tradition" at 1062C and 1066B (row 127 settled: one English).
+- **Removed** the *adunare* note at 1067D (rows 70, 105 superseded): CH's *adunare* note now stands at 1039B (0003), since *adunare* first occurs there.
+- *novissimus* "newest" (row 103) now holds in every work.
+- 0013 frontmatter re-copied; the integrator's `[nt:]` for n573 VL 4 stands (`[nt:]` +1).

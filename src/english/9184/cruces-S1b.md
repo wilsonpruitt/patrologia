@@ -133,3 +133,12 @@ Not fired, by the brief: *invisibilis*, *unitas*, *optimus/bonus* (CH first-use 
 | 0005 | 1044C | 165A | **reworded** to the standing form: *interpretatio* … "renders σκοπός, "aim", throughout this work" (was "here and at its other occurrences in this work") | 0 |
 
 Text changes (no negation touched): *sicsic* "thus thus" → "thus-thus" (1050C); *ypofetico* "*ypofetic*" → "*ypophetic*" (1056C, § R3); *anteperfectus/anieperfectae* "before-perfect" → "anteperfect" (1046C, 1052B, 1059B; E3 row 156); *princificus* "prince-making" → "princific" (1056A; E3 row 142); *medietas* "mediation"/"middle" → "mediacy" (1054C, 1056B; E3 row 195); *diligere* "love" → "cherish" (1046A *diligentium*; 1051B *diligentis Deum* "that loves God diligently" → "that cherishes God"); *requiescere* "repose" → "rest" (1042A, § R3 *requies* rest). TERMS § E is superseded where `GLOSSARY.md` § R4 differs.
+
+## Harmonisation R3 (2026-12-09)
+
+Final harmoniser; GLOSSARY § R7 governs; every site is logged in `translate/eriugena-versio-dionysii/HARMONISE-R3.md`. No negation, anchor, Latin or frontmatter touched (frontmatter re-copied from the Latin twin where the coordinator asked). Lines above that this section contradicts are superseded by it.
+
+- *novissimus* → "newest" (§ R6): 1040B, 1043C, 1043D, 1050A, 1053C; *extremus* 1049A "last" → "extreme".
+- *sacrificium* → "sacrificial act" 1044C; *potentia* → "potency" 1042D.
+- *ordinatio* → "ordering" (§ R7): 11 sites in 0005–0009, including the CH X head ("the angelic ordering").
+- Supplied words ( ) → [ ] in running text: 145 sites (0004 38, 0005 6, 0006 21, 0007 30, 0008 22, 0009 28).

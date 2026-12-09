@@ -104,3 +104,12 @@ English changes in S1a's range (no negation touched): 0000 *dilectioni vestrae* 
 
 ## Harmonisation R2 (2026-12-09)
 No `[gr:]` added, removed or reworded in S1a's range. Text changes (no negation touched): 0002 1033A *ut aestimatur* "as is reckoned" → "as is esteemed" (§ R3 *aestimo*); 0002 1032B *ut arbitror* "as I judge" → "as I reckon" (*arbitror* "reckon", § R4); 0002 1031B *diligitis* "love [them]" → "cherish [them]" (§ R3 *diligere*). Detail: `translate/eriugena-versio-dionysii/HARMONISE-R2.md`.
+
+## Harmonisation R3 (2026-12-09)
+
+Final harmoniser; GLOSSARY § R7 governs; every site is logged in `translate/eriugena-versio-dionysii/HARMONISE-R3.md`. No negation, anchor, Latin or frontmatter touched (frontmatter re-copied from the Latin twin where the coordinator asked). Lines above that this section contradicts are superseded by it.
+
+- *sophia* roman (§ R6): 1030A, 1031A, 1038A ("wisdom" → "sophia").
+- Heads: CH book head without comma; capitula IV "cognomination", VI "Which … which … which", XI "heavenly powers", XII "Why according to men high priests are called angels", XIII "purged".
+- Standing notes reworded to say only what holds in CH: *optimus/bonus* (1037C; adds the εὐ- of εὐταξία, εὐκοσμία), *unitas* (1037C; once ἑνάς, 1053B), *invisibilis* (1039A; "often" νοητός, also ἀόρατος, ἀφανής, ἀθεώρητος, κρυφίως). Rows 95–98 above are superseded on wording.
+- **Added** the CH *adunare* note at 1039B (*adunati* = ἐναρμονίου): in CH *adunare* renders only words of fitting and harmony (ἐναρμονίου, 1067D ἁρμόσαι, 1069A ἐφηρμόσαμεν), never ἑνόω. It replaces the note S2 placed at 1067D.

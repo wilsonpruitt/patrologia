@@ -161,3 +161,13 @@ The English follows the plate at each of these:
 
 Text changes (no negation touched): *sicsic* "thus thus" → "thus-thus" (1136B); *arbitror* "think"/"judge" → "reckon" (1128D, 1134C, 1134D, 1145B, 1146D); *fovetur* "cherished" → "fostered" (1136B; "cherish" is *diligere*'s); *universitas* "universe" → "totality" (1131B, 1133B, 1139A; *universum* keeps "universe"); *existens* "being" → "existing" (1137D, 1144B; § R2).
 **TERMS Greek corrected against `src/greek`:** *distinctio* at 1133A renders ἀσυμμιξίαι (*distinctiones unitorum* = αἱ ἀσυμμιξίαι τῶν ἡνωμένων), not διάκρισις, which is *discretiones* in the same list; *universalitas* at 1134A renders ὁλότης (αἱ τελειότητες τῶν ὁλοτήτων), not τὸ καθόλου; *universitas* renders ὁλότης (1134A) and τὸ πᾶν (1131B, 1139A). Rows in `GLOSSARY.md` § R4.
+
+## Harmonisation R3 (2026-12-09)
+
+Final harmoniser; GLOSSARY § R7 governs; every site is logged in `translate/eriugena-versio-dionysii/HARMONISE-R3.md`. No negation, anchor, Latin or frontmatter touched (frontmatter re-copied from the Latin twin where the coordinator asked). Lines above that this section contradicts are superseded by it.
+
+- **Removed** the *adunare* note at 1132D (row 25 superseded); DN's note now stands at 1118B (0026).
+- *sicsic* note 1136B reworded: "which elsewhere in this work usually renders ὡσαύτως" (1172A has ὡς ἄν).
+- *novissimus* "newest" ×7 (1130C, 1137C, 1139C ×4 including *novissime* "newestly").
+- *formificus* "form-making" → "formific" 1137D, 1146D; "form-makes" → "formifies" 1130A; 1132A "formific".
+- *ordinatio* "ordering" 1129C; *substituere* "establish" ×4 (1136A, 1140B, 1142B, 1146B).

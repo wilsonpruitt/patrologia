@@ -136,3 +136,50 @@ The three round-2 TERMS tables (`cruces-S1b.md` § E, `cruces-S4.md` / `reports/
 - n573 VL 4 → `vl-prose`, `[nt:]` "A conjecture; the codices and the Greek text have γελ γελ γελ." n613 VL 4 stays `vl`.
 - Verse on Rome: the TEI line-break patch before *Nobilibus* is accepted; English verse 1 moves to its own line.
 - Eriugena's recurring misreadings (ἀποφοιτάω *redeuntes*, ἀνήκοος *relinquens*, ἀχανές *tristitia*) stay, each with its `[gr:]` (E14–E18).
+
+## R7. Final harmonisation (Opus harmoniser, 2026-12-09; every site in `HARMONISE-R3.md`) — binding on the blind reads and any later fix, after §§ R1–R6
+The four rounds-3–4 TERMS tables (`cruces-S2.md` § E, `cruces-S7.md`, `cruces-S8.md`, `cruces-S9.md`) compared with each other, with §§ R1–R6 and with the E3 GLOSSARY; §§ R5–R6 applied in all 49 chunks. Greek checked by script against `src/greek/dionysius-*` (new note Greek also against `raw/kraken/dionysius-*/checked/`). † = a stint's Greek corrected. ⚑ = for the coordinator.
+
+| Latin | English | Greek behind | reason |
+|---|---|---|---|
+| *hostia* · *sacrificium* · *sacrificatio* | sacrifice · sacrificial act · sacrificing (pl. "sacrificings") | τελετή (EH 1076D, 1094C, 1096A), οὐσία (MT 1176B, `[gr:]`) · ἱερουργία (EH 1073C, 1078D), τελετή (Ep. 1187A) · ἱερουργία | § R5. 8 "victim" sites back to "sacrifice"; *sacrificium* 4 sites, *sacrificatio* 11 sites changed. The verb *sacrificare* keeps "sacrifice", *sacrificator* "sacrificer"; the adjective *sacrificus* and adverb *sacrifice* keep "sacrificing", "sacrificingly" ⚑ (they now share a form with the noun *sacrificatio*; no sense is lost, since the noun stands with an article or a genitive). Per-site `[gr:]` at 1076D, 1094C stay (§ R6) |
+| *novissimus*, *novissime* | newest, newestly | ἔσχατος | § R6; E22 against *ultimus* "last", which the corpus uses throughout. Applied in every work, not CH only: 28 "last" sites changed (S1b, S3, S5, S6, S7, S8) |
+| *extremus* | extreme | ἔσχατος, ἄκρος | two "last" for *extremus* (CH 1049A *ordinem extremum*, EH 1086B *extremas … phantasias*) → "extreme", to keep "last" for *ultimus*. ⚑ Left: the Praefatio salutation *extremus sophiae studentium* "the last of those who study sophia" (humility formula) |
+| *sophia* | sophia (roman) | σοφία | § R6; 7 sites: six were "wisdom" (dedicatory verses and Praefatio salutation 1030A, 1031A, epigram 1038A, 1 Cor 2:4 at DN 1113A, Ep. IX 1188B, 1191A), one italic (CH 1067B). *sapientia* keeps "wisdom" |
+| *potentia* (noun) | potency | κράτος (EH 1087B, 1106D), δυναστεία (DN 1158B), ἀκρατές (CH 1042D, `[gr:]`) | § R6; 3 sites changed. The neuter plural adjective *potentia* (of *potens*) keeps "powerful" (CH 1053C, 1070B; DN 1129A, 1130C, 1157A, 1158C) |
+| *forma* | form | κάλλος (DN 1135C Wisd. 8:2, 1167D; MT 1174B), εἶδος, μορφή | § R6 pick: S6 and S8 both already have "form" at every *forma* site (script: no *forma* site lacks "form"); no collision (*pulchritudo* beauty, *species* species). The κάλλος sites keep their `[gr:]` |
+| *formificus* · *formificare* | formific · formify | αὐτοκαλλοποιός (DN 1167D), καλλοποιός | § R4 row; S6's four "form-making"/"form-makes" (DN 1130A, 1132A, 1137D, 1146D) missed in R2, now conformed |
+| *ordinatio* | ordering | τάξις, διακόσμησις | E3 lemma (S2, S9 "ordering"); 18 "ordination(s)" (S1b 11, S6 1, S7 5, S8 1) changed. CH X head now "the angelic ordering" like its capitula line |
+| *traditio* | tradition | παράδοσις, μετάδοσις | S2's three Englishes made one (E22): "handing down" (1062C), "handings-on" (1066B) → "tradition(s)"; the verb *tradere* keeps "hand down" |
+| *ablatio* | ablation | ἀναίρεσις (CH 1061A), ἀφαίρεσις (MT) | card. S2's "taking-away" (1061A) → "ablation". S2's ⚑: E3's "offering" at that passage renders a different Latin word (*oblationem*, 9180/0027), so it does not bind here |
+| *substituere* · *substitutor*, *substitutrix* | establish · establisher (both genders; the feminine is noted in the `[gr:]` at 1167C) | ὑφίστημι, ὑποστάτης | **E3 row 87 binds** (*substitutio, substituere* "establishment, establish", "never substitution"). S7's "substitute, substitutor, substitutrix" (21 sites in DN 4–9) → "establish(er)"; S8's "establisher" stands |
+| *aedificatio* | edification | ἕδρα, ἵδρυσις | S7, Praefatio "edification"; S8's "edifice" ×2 (DN 1163B–C) changed |
+| *adunatrix* · *unitrix* · *unitivus* | one-making (adj.), one-maker (noun) · uniting (adj.), uniter (noun) · unitive | ἑνωτική · ἑνωτικός · ἑνωτικός | S7/S8 agree in kind (adjective vs substantive); *unitrix* "unitive" (S8, 1165C) → "uniting", to leave "unitive" to *unitivus* (DN 1137C); S6's "uniter" stands |
+| *quies* · *quiescere* · *requiescere* | repose · repose · rest | λῆξις · ἀποπαύω · — | S9's *quiescimus* "we fall quiet" (1192D) → "we repose" (§ R3 family) |
+| *status* · *statio* · *sedes* | standing · station · seat | στάσις · στάσις · ἕδρα | S7; the DN capitula line IX "rest" for *statu* (S5) → "standing" (it collided with *requies*) |
+| *existens* | existing | ὤν | § R2; DN capitula V "the existent" (S5) → "the existing" |
+| *imputribilis* | unrotting | ἄσηπτος † (CH 1068A; S2 had ἀκήρατος, which CH does not have) | S2 |
+| *consultum* | counsel | πυθμήν (DN 1163C πυθμένα) | S8 |
+| *aeternitas* | eternity | — | S7's row is moot: the noun does not occur in E8's Latin (S7 gave ἀιδιότης, which DN does not have; DN has ἀΐδιος) |
+| *convolute* · *immensurate* | convolutely · immeasurably | — | S7's συνεσπειραμένως, ἀμέτρως do not occur in `src/greek` DN; no `[gr:]` turns on them |
+| *Characteres theologici*, *sophos*, *elicoeides*, *agalma(ta)*, *chasma*, *teletas*, *ontis*, *ypotheticus* | as the stints (italic Greek, E24) | as their tables | no conflict |
+
+**Standing-equivalent first-use notes (§ R6 wording).** One per term per work, at the first site where the word renders its habitual Greek; each now says only what holds in that work. Counts are from a monotone alignment of the Latin with Migne's Greek anchored on the 539 quoted Greek strings of the `[gr:]` notes (`HARMONISE-R3.md` § 3), each exception read in the Greek.
+
+| term | CH | EH | DN | MT | Ep. |
+|---|---|---|---|---|---|
+| *optimus* / *bonus* | 1037C: ἀγαθός / καλός (and the εὐ- of εὐταξία, εὐκοσμία) | 1072A: ἀγαθός / καλός, plural "goods" ἀγαθά | 1112C: ἀγαθόν / καλόν through 1138C; from 1138D to the end of IV *bonum* = τὸ ἀγαθόν | 1171C: *optimus* only (no *bonus* in MT) | 1177B: *optimus* ἀγαθός; *bonus* more often ἀγαθός than καλός |
+| *invisibilis* | 1039A: often νοητός; also ἀόρατος, ἀφανής, ἀθεώρητος, κρυφίως; *intelligibilis* also νοητός | 1072B: usually νοητός; also ἀόρατος, ἀφανής, ἀθέατος, κρύφιος | 1113B: usually νοητός; also ἀόρατος, ἀνόμματος; *intelligibilis* also νοητός | 1173A: νοητός 2 of 6 (also ἀόρατος ×2, ἀνόμματος, ἀθέατος); *intelligibilis* νοητός | 1189A: usually νοητός; also ἀόρατος, ἀθέατος, ὁμονοητικός; *intelligibilis* νοητός (1178C) |
+| *unitas* | 1037C: ἑνότης, ἕνωσις; once ἑνάς (1053B) | 1073A: ἕνωσις, ἑνότης; also μονάς | 1111C: ἕνωσις, ἑνότης; also ἑνάς, μονάς | 1173A: ἕνωσις; ἑνότης 1176B | 1189A: ἕνωσις; 1189B ἑνιαῖος |
+| *adunare* | **moved** 1067D → 1039B: only words of fitting (ἐναρμονίου, ἁρμόσαι, ἐφηρμόσαμεν) | 1088A: ἑνόω; 1104A ἑνιαῖος | **moved** 1132D → 1118B: ἑνόω; also ἐφαρμόζω (1118A, 1170D), ἐναρμόνιος (1141B) | 1175B (one site) | 1194A (one site) |
+| *discretio* | none in CH | 1084B: διάκρισις; once ἀφορισμός (1109D) | 1111C: διάκρισις; once διαίρεσις (1120C) | none | 1189A (one site) |
+| *sicsic* | 1050C | none | 1136B: ὡς αὐτός here, elsewhere usually ὡσαύτως (1172A ὡς ἄν, own `[gr:]`) | none | 1191B |
+| *interpretatio* (σκοπός) | 1044C | 1074B–C | 1113 head | none | none |
+| *theosin* | 1039B | 1072B | none | none | none |
+
+⚑ **R1's *optimum*/*bonum* rule does not hold for DN IV.19–35 or the Letters.** Eriugena renders τὸ ἀγαθόν with *bonum* through the whole treatise on evil (≈130 sites from 1138D), and in Ep. *bonus* answers ἀγαθός at most sites. The English keeps the lemma rule (*bonus* "good", *optimus* "best"); the DN and Ep. notes now say so. No per-site `[gr:]` added.
+
+## R7-c. Coordinator on the final harmoniser (Opus, 2026-12-09)
+- *substituere* / *substitutor* / *substitutrix* **establish / establisher** (E3 row 87) confirmed.
+- R1's *optimum* / *bonum*: the **lemma rule stands** (*optimus* "best", *bonus* "good", whatever the Greek); the standing note per work states what each renders there (DN from 1138D and Ep.: *bonum* mostly τὸ ἀγαθόν). R1's "for ἀγαθόν / for καλόν" is a description of DN 1–4, not a rule.
+- *novissimus* "newest" in every work; E3's "offering" (1061A) is *oblatio* and does not bind *ablatio*. The harmoniser's leave-as-is list stands.

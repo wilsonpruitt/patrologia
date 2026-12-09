@@ -132,3 +132,11 @@ The "test" column: *asserts other* (the Latin says what Migne's Greek would not)
 - *Clemens* (1150D) "Clement".
 - 1152D *ejus non est numerus* and 1153A *stultum Dei* are italic in the Latin and italic in the English.
 - *laetitia* twice for Greek ἥλιος (1153A) and ἑστία (1156A): each has its own `[gr:]`, since the two Greek words differ.
+
+## Harmonisation R3 (2026-12-09)
+
+Final harmoniser; GLOSSARY § R7 governs; every site is logged in `translate/eriugena-versio-dionysii/HARMONISE-R3.md`. No negation, anchor, Latin or frontmatter touched (frontmatter re-copied from the Latin twin where the coordinator asked). Lines above that this section contradicts are superseded by it.
+
+- *substitutor*, *substitutrix*, *substituere* → "establisher", "establish" (§ R7; E3 row 87 "never substitution"): 13 sites in 0034–0038. TERMS row superseded.
+- *novissimus* "newest" 1149D, 1151D, 1157A; *ordinatio* "ordering" ×5; DN V head "On being in which".
+- 0036, 0038 frontmatter re-copied from the Latin twin (the 0038 head reads *magno*).

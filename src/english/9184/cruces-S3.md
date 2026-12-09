@@ -184,3 +184,12 @@ E12 (split type, obvious reading, no marker): 1082B *immutab lem* (both the plat
 | 0016 | 1076D | 397A | English of the Latin changed only: *sacrae hostiae* "sacred sacrifice" → "sacred victim" (§ R3); the `[gr:]` text unchanged | 0 |
 
 Text changes (no negation touched): *aestimo* "I think" → "I esteem" ×8 and *digne aestimantem* "deemed [it] worthy" → "esteemed [it] worthy" (1074D, 1075A, 1077A, 1078C, 1083A, 1083D, 1084B, 1085A, 1085C; § R3); *diligere* "love" → "cherish" (1074B–C John 14:23 ×2, 1075B); *quies* "rest" → "repose" (1074C, 1085C); *medietas* "mediation" → "mediacy" (1075D); *aspectus* "sight" → "aspect" (1080C; E3); *manuducere* "manuduced/manuducing" → "led/leading by the hand" (1076B, 1085C; E3 row 91).
+
+## Harmonisation R3 (2026-12-09)
+
+Final harmoniser; GLOSSARY § R7 governs; every site is logged in `translate/eriugena-versio-dionysii/HARMONISE-R3.md`. No negation, anchor, Latin or frontmatter touched (frontmatter re-copied from the Latin twin where the coordinator asked). Lines above that this section contradicts are superseded by it.
+
+- § R5: 1076D *hostia* "victim" → "sacrifice"; *sacrificium* → "sacrificial act" 1073C, 1078D, 1082D; *sacrificatio* → "sacrificing(s)" 1082C, 1083B, 1084C, 1087C.
+- *novissimus* "newest" 1086A–B ×2; *extremus* 1086B "extreme"; *potentia* 1087B "potency".
+- EH book head without comma.
+- Standing notes reworded for EH: *optimus/bonus* (plural "goods" = ἀγαθά), *invisibilis* ("usually" νοητός; also ἀόρατος, ἀφανής, ἀθέατος, κρύφιος), *unitas* (also μονάς), *discretio* (once ἀφορισμός, 1109D), *adunare* (one other site, 1104A = ἑνιαῖος). Line 184 and the T-note list above superseded on wording.

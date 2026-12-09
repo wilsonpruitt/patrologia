@@ -113,3 +113,13 @@ Weighed and **not** fired, so that the line is visible:
 | 0029 | 1128A | 684B | **reworded**: "the Greek has known, the Latin uncognised" (was "unknown"; § R2-c) | 0 |
 
 Text changes (no negation touched): *incognitus/superincognitus* "unknown/super-unknown" → "uncognised/super-uncognised" (1116A, 1116B, 1116C ×2, 1121C, 1124B, 1128A; § R2-c); *aestimo* "I judge"/"judge"/"as is thought" → "esteem" (1120A, 1120C ×2, 1127D); *arbitror* "think"/"judging" → "reckon"/"reckoning" (1121B, 1122A, 1127A); *universitas* "universality" → "totality" (1126A); *quies* "rest" → "repose" (1115C).
+
+## Harmonisation R3 (2026-12-09)
+
+Final harmoniser; GLOSSARY § R7 governs; every site is logged in `translate/eriugena-versio-dionysii/HARMONISE-R3.md`. No negation, anchor, Latin or frontmatter touched (frontmatter re-copied from the Latin twin where the coordinator asked). Lines above that this section contradicts are superseded by it.
+
+- DN book head: "THE THIRD BOOK OF SAINT DIONYSIUS THE AREOPAGITE. ON THE DIVINE NAMES."; capitula V "the existing", IX "same, other, … standing", XI "what [things are] so said".
+- *sophia* roman 1113A; *novissimus* 1115B "newest".
+- Standing notes reworded for DN: *unitas/discretio* (also ἑνάς, μονάς; once διαίρεσις 1120C), *optimum/bonum* (*bonum* = τὸ καλόν through 1138C, = τὸ ἀγαθόν from 1138D to the end of IV), *invisibilis* ("usually"; also ἀόρατος, ἀνόμματος).
+- **Added** the DN *adunare* note at 1118B (ταῦτα ἡνωμένως), its first ἑνόω site; it replaces S6's at 1132D.
+- *substituere* "substitute" → "establish" 1116A (§ R7, E3 row 87).

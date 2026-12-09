@@ -113,3 +113,11 @@ On the plate, crux only:
 
 Text changes (no negation touched): *hostia* "sacrifice" → "victim" (1094A, 1094C, 1096A, 1097C, 1102A, 1102B, 1107A; *hostiarum sacrificatio* now "the sacrifice of the victims"); *ypopheta* → *ypophet*, *ypophetico/-ice* italic (1109B–C, § R3); *universitas* "universality" → "totality" (1097A, 1099B, § R3); *energumenum* "the defiledly possessed" → "the energumens defiledly" (1091B, one English for *energumeni*); *diligentibus se* "them that love him" → "them that cherish him" (1107D, § R3).
 **TERMS Greek corrected against `src/greek` (S4 wrote it from memory):** *aestimo* = οἶμαι / οἴομαι (no ἡγοῦμαι in EH); *hostia* = τελετή (1094C, 1096A ἡ … τῶν τελετῶν ἱερουργία), *sacrificatio* = ἱερουργία (θυσία does not occur in EH); *odorifer* = εὔοσμος (not ἀρωματίζων); *formosissimus* = κάλλιστος (1090A κάλλιστον μίμημα); *deividus* = θεοπτικός; *multividus* = πολυθεάμων, *multivius* = πολύπορος (not πολυόμματος, πολύοδος); *superpositus* = ὑπερκείμενος (1092B), *superposite* = ἐπιθετικῶς (1103B); *superfirmans* stands where Migne prints ὑπερβεβηκυιῶν (1094D, `[gr:]` already); *coadunatus* = ἑνιαῖος (1103B–C). Rows in `GLOSSARY.md` § R4.
+
+## Harmonisation R3 (2026-12-09)
+
+Final harmoniser; GLOSSARY § R7 governs; every site is logged in `translate/eriugena-versio-dionysii/HARMONISE-R3.md`. No negation, anchor, Latin or frontmatter touched (frontmatter re-copied from the Latin twin where the coordinator asked). Lines above that this section contradicts are superseded by it.
+
+- § R5: *hostia* "victim" → "sacrifice" 1094A, 1094C (with its `[gr:]` gloss), 1096A, 1097C, 1102A, 1102B, 1107A; *sacrificatio* → "sacrificing(s)" 1095D, 1096A, 1097A, 1097C, 1101A, 1101D, 1102B. Lines 45, 100, 112, 114 superseded.
+- *potentia* 1106D "might" → "potency".
+- Heads 0023/0024: "On the things to be perfected in those who sleep."
