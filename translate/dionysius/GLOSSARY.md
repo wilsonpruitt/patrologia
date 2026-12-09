@@ -1186,3 +1186,9 @@ Binding on the Ep. stints, with §§ 1–23 (DN's §§ 18–23 included: the nam
 **§ 25 applied by the harmoniser (not new):** τὰ ὅλα "the universe" (ep-002 ×2, swept from "the wholes"); ἀμοιβαί "alternations" (ep-002); Luke 12:37 «» removed (ep-006); ἀγνόημα "error of ignorance" (ep-004); ἀφορίζω of persons "set apart": ep-004 p0548.11 (Jesus "set apart from sinners", Heb 7:26), p0549.16 συναφορίζω "set apart together", ep-007 p0559.19–20 ἀφορισμός "setting-apart"; of things and definitions "mark off" (ep-001 p0536.10, ep-003, ep-004 p0547.06, .27, ep-005 p0554.13); ἀφίημι "let go" also of the debt (ep-004 p0548.14), ἄφεσις stays "forgiveness" (§ 17); θυμιάω "cense" (§ 13; ep-003 p0545.29).
 
 **Flagged, not ruled:** χῶρος (§ 17 "place") is "region" at ep-004 p0550.07, where τόπος "place" stands in the same parenthesis; ὑπόληψις "supposition" (ep-005 p0554.33) shares a root-English with οἴομαι "suppose", and every free English is taken (assumption ὑποτίθεμαι, opinion δόξα, notion ἐπίνοια, conception ἔννοια); ἐνδίκως and δικαίως both "justly"; ἐγκαλέω and κατεγκαλέω both "accuse"; ἀπεχθάνομαι "be hostile" and δυσμενής "hostile"; ὑπάρχω with a predicate noun "being" (ep-005 p0552.31, p0554.10), not "exist"; ἀποκληρόω "allot" (§ 15 "allot (apart)") at ep-004 p0549.09.
+
+## 27. Ep. blind-fix addenda (Opus coordinator, 2026-12-09; `translate/dionysius-ep/BLIND-FIXES.md`)
+- ἀποπληρόω of a lack **make up** (ἀναπίμπλημι "fill up"); καταστροφή **ruin**; λίαν **exceedingly** (σφόδρα "very"); ὥρα + infinitive **it is time**; χῶρος **region** (τόπος "place"); δυνατός of knowing **able**.
+- μίμημα / μίμησις share "copy / imitation" by sense; the pun ἀμίμητον μίμημα keeps one root in English.
+- ἄχρις οὗ τὸ σήμερον (Heb 3:13 echo, no καλεῖται) **as long as it is Today**.
+- «» test is strict: verbatim against Swete or SBLGNT, word for word and case for case; anything else "cf.".

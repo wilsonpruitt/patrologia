@@ -43,7 +43,7 @@ run "neither … nor … nor" for a column. **That excess is the style, and it i
 - **Plain English order** where the Greek order would not read; the Greek's order where it carries the climb (the verb or the
   paradox held to the end).
 - Pronouns for God follow the gender of the noun the Greek prints (GLOSSARY § 8): ἡ αἰτία "it", ὁ πάντων ἐπέκεινα "he".
-- **No negation the Greek does not print, and none dropped.** A question with no οὐ in it gets no "not"; οὐχ ἁπλῶς is "not idly", never
+- **No negation the Greek does not print, and none dropped.** A question with no οὐ in it gets no "not"; οὐχ ἁπλῶς is "not simply" (§ 26; was "not idly"), never
   "not without". Never emend on sense where the printed Greek construes (GLOSSARY § 9).
 - **No English word without a Greek word**: no supplied "truly", "our", "thy", no repeated noun for clarity.
 - **Second person:** one addressee = *thou / thee / thy*.
