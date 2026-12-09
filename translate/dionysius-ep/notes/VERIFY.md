@@ -1,0 +1,5 @@
+# Epistulae apparatus: first transcription and zoomed re-read (2026-12-09)
+
+First transcription: three readers by page range (p533-541, p542-550, p552-560), foot cropped and read letter by letter, calls found in the Greek column. Zoomed re-read: three verifiers, every row against the plate (crops x1.5-2 and more), checking order, anchor, and that each variant differs from the body or says what is absent.
+
+Result: 160 rows. **2 changed**: p0550 c2.25 ὥρα to ὅρα (omicron, breathing+acute); p0535 c1.16 anchor note (plate prints ἀγαθυνομένους with θ, anchor kept as checked/'s OCR form ἀγαβυνομένους so it places). **No row had copied the body word.** The plates are low resolution (about 150 dpi effective, upsampled): acute vs grave accents are not decidable on any row; rows rest on the first reading plus what the plate shows. p0553 and p0554 feet are thresholded (broken glyphs); the verifier could not recover more there. Calls were cross-checked in the Greek column on a spot basis by the verifiers; the first readers read every call.
