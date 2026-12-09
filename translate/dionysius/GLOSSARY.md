@@ -362,3 +362,15 @@ Everything in §§ 1–12 binds EH. The census flags a row "NOT in GLOSSARY" by 
 beneficent · ἀγαθουργικῶς / ἀγαθουργῶς beneficently · εὐεργεσία benefaction · νοητός / αἰσθητός intelligible / sensible (as CH) ·
 ἀπόρρητος ineffable, ἄρρητος unspeakable (§ 11) · ἀμύητος uninitiated (ἀτέλεστος likewise, § 10: when both stand together, ἀτέλεστος
 "unperfected", T note).
+
+## 14. EH interim rulings, S1 + S3 reports (Opus coordinator, 2026-12-08; binding on S4; the full harmonisation follows)
+
+- φώτισμα (the name of baptism) = **"Illumination"**, capitalised as the rite's name (T note at first); φωτισμός stays "illumination".
+- ἐράω **yearn for** · ἐραστός **yearned for** · ἀντεράω be yearned for in return · ἐραστής lover (ἔρως eros, ἀγάπη love, § 11). S1's "be a lover of" → "yearn for".
+- παναγής, παναγέστατος **all-revered**, most all-revered (kept apart from πανάγιος all-holy, πάναγνος all-chaste, πανίερος all-sacred).
+- καθαγιάζω **make holy** (ἁγιάζω sanctify) · ἀποτελειόω **bring to perfection** (τελειόω make perfect) · ἀποτελέω render / accomplish.
+- ἀποπληρόω replenish (a person, a mind) / **fulfil** (a thing: a prayer, an ordering); ἀποπλήρωσις fulfilment.
+- ἔκκριτος **select** in EH (a privilege of one order; MT's "chosen" stands there) · ἐκκρίτως by selection.
+- ἐποψία beholding (≠ ἐποπτεία gazing) · ὄψις vision · ὅρασις seeing · θεάομαι behold.
+- The orders and powers exactly as `translate/dionysius-eh/reports/S3.md` lists them (hierarch, priest, minister; the light-leading order of the priests; the ministering order; ἀποκαθαίρω purify of the ministers; ἐκκαθαίρω purge out; φωταγωγέω lead to light; φωταγωγικός light-leading).
+- ὁμολογία / ὁμολογέω confession / confess · ἀπογραφή / ἀπογράφω enrolment / enrol · χειροθετέω impose hands · ἀνάρρησις proclamation · τελεστήριον house of rites.
