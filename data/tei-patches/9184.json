@@ -1,5 +1,5 @@
 {
-    "note": "Corrections to the Corpus Corporum TEI for 9184 (Eriugena, Versio operum S. Dionysii, PL 122), applied by chunk-work.mjs BEFORE the transform. Corrections to the DIGITIZATION only. Merged 2026-12-09 from stints S1a (8), S3 (10), S5 (3); round 2 (integrator R2): S1b 4, S4 15, S6 10; round 3 (integrator R3): S2 4, S7 8, S8 5, S9 5 (not patched: copies disagree at 1164D, 1184A; 1172B/1176D scrambled lists, R1); all accepted by the coordinator (GLOSSARY R1). Not patched (the plate's own, crux only): see reports/*PENDING-TEI-PATCHES*.md 'Not patches'; CH capitula 1035-1036 left as scrambled in the TEI (English in plate order, anchors in the Latin's order, R1).",
+    "note": "Corrections to the Corpus Corporum TEI for 9184 (Eriugena, Versio operum S. Dionysii, PL 122), applied by chunk-work.mjs BEFORE the transform. Corrections to the DIGITIZATION only. Merged 2026-12-09 from stints S1a (8), S3 (10), S5 (3); round 2 (integrator R2): S1b 4, S4 15, S6 10; round 3 (integrator R3): S2 4, S7 8, S8 5, S9 5 (not patched: copies disagree at 1164D, 1184A; 1172B/1176D scrambled lists, R1); all accepted by the coordinator (GLOSSARY R1). Not patched (the plate's own, crux only): see reports/*PENDING-TEI-PATCHES*.md 'Not patches'; CH capitula 1035-1036 left as scrambled in the TEI (English in plate order, anchors in the Latin's order, R1). | 2026-12-09 final: +15 letter-sweep patches (reports/SWEEP-PENDING-TEI-PATCHES.md; periphrasticos diacritic and the 1096 head stop declined).",
     "patches": [
         {
             "work": "9184 Versio operum S. Dionysii (PL 122)",
@@ -504,6 +504,111 @@
             "find": "et his, qui tecum sunt, trades?\n<l>Nobilibus quondam",
             "replace": "et his, qui tecum sunt, trades?</p>\n<p>\n<l>Nobilibus quondam",
             "why": "PLATE READ n635: the prose ends at trades ᵃ? and Nobilibus quondam fueras constructa patronis is verse 1 on its own line, Subdita indented under it. The break gives the poem its sixteen lines. Stint S9."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1025",
+            "find": "Cod ms. Florentin. Hut. LXXXIX.",
+            "replace": "Cod. ms. Florentin. Hlut. LXXXIX.",
+            "why": "PLATE n551 (sigla table under Testimonium III): the plate prints Cod. ms. Florentin. Hlut. LXXXIX. Our TEI lacks the full stop after Cod and the l of Hlut (the plate's own Hlut for Plut.; both copies print H-l-u-t). Verified at the plate by the sweeper. No English effect. Letter-sweep (E8)."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1059",
+            "find": "luminis anieperfectae perfectionis",
+            "replace": "luminis anteperfectae perfectionis",
+            "why": "PLATE n568 (recall pass; re-checked by the sweeper at the plate) + Google: anteperfectae (clear t and e; a te/ie misreading shared by TEI and OCR). Found by the rare-form frequency pass, not by the first sweep. Letter-sweep (E8)."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1085",
+            "find": "in antiquam revocat",
+            "replace": "in antiquum revocat",
+            "why": "PLATE n581 + Google: antiquum (the -um accusative neuter). Letter-sweep (E8)."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1099",
+            "find": "uno inclinant\npede tantum",
+            "replace": "uno inclinant,\npede tantum",
+            "why": "PLATE n588 + Google: a comma after inclinant. Letter-sweep (E8)."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1111",
+            "find": "manifestorios hymnos</hi>",
+            "replace": "manifestorios hymnos.</hi>",
+            "why": "PLATE n594 left col (epigram) + Google: full stop after hymnos (the point inside the italics, where the italic run ends). Letter-sweep (E8)."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1112",
+            "find": "V. De existente in quo, et de paradigmatibus.</item>",
+            "replace": "V. De existente in quo, et de paradigmatibus</item>",
+            "why": "PLATE n594 + Google: no stop after paradigmatibus in the DN capitula item V. Letter-sweep (E8)."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1115",
+            "find": "circumvelantis, et formas",
+            "replace": "circumvelantis. et formas",
+            "why": "PLATE n596 + Google: a full stop after circumvelantis (clear at 3x), lower-case et follows. Letter-sweep (E8)."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1131",
+            "find": "congregat dispersa,et",
+            "replace": "congregat dispersa, et",
+            "why": "PLATE n604 + Google: a word space after the comma; the TEI runs the two words together. Letter-sweep (E8)."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1132",
+            "find": "ibi autem\nnon, tanquam",
+            "replace": "ibi autem\nnon. tanquam",
+            "why": "PLATE n604 (verified by the sweeper) + Google: full stop after non; lower-case tanquam follows. Letter-sweep (E8)."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1143",
+            "find": "naturam, non\nmalum, corruptio",
+            "replace": "naturam, non\nmalum; corruptio",
+            "why": "PLATE n610 + Google: semicolon after malum. Letter-sweep (E8)."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1143",
+            "find": "malum, non posse, quae sunt propriae naturae,\nperficere",
+            "replace": "malum, non posse quae sunt propriae naturae\nperficere",
+            "why": "PLATE n610 (verified by the sweeper) + Google: no comma after posse and none after naturae at the line end. Two differences, one patch. Letter-sweep (E8)."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1148",
+            "find": "per seipsam ordinationem, et aliorum",
+            "replace": "per seipsam ordinationem. et aliorum",
+            "why": "PLATE n612 + Google (coarse): full stop after ordinationem. Letter-sweep (E8)."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1158",
+            "find": "Deum scipsum negare",
+            "replace": "Deum seipsum negare",
+            "why": "PLATE n617: the archive e has a broken bar and looks like c; Google reads e clearly, and seipsos/seipso print plainly nearby. TEI c is not the intended letter. Letter-sweep (E8)."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1181",
+            "find": "amore principatus,\net accepit",
+            "replace": "amore principatus;\net accepit",
+            "why": "PLATE n629 (verified by the sweeper): semicolon after principatus; Google coarse (comma-like). Letter-sweep (E8)."
+        },
+        {
+            "work": "9184 Versio operum S. Dionysii (PL 122)",
+            "col": "1188",
+            "find": "valentem contristari, et fatigari",
+            "replace": "valentem contristari et fatigari",
+            "why": "PLATE n632: no comma between contristari and et (the gap is clear); Google cut off at that spot. Letter-sweep (E8)."
         }
     ]
 }
