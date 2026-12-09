@@ -48,3 +48,6 @@ Plate read of all 560 table rows and 587 DOUBTS rows. IMAGE-CHECK.tsv: table R 4
 
 ## ✅ Build DONE (builder, 2026-12-09; LOCAL, not deployed/pushed/committed)
 Details in `BUILD.md`. place.py 428/428 -> eh-tables.py (20 drops, 47 breaks, +27 patches, 2 anchor fixes) -> kt-to-site (kt-apply NOT run) -> 51 ¶ / 376 s, align 100.0 % -> verify OK -> plate-gate OK -> page (56 column blocks, 428 variants, 214 cruces) -> build-site -> lookup -> polarity record (195 sites, 0 flips) -> scan-raw-markers clean -> preflight 13/13 exit 0. Page `/pg/3/de-ecclesiastica-hierarchia/`, badge New, About DRAFT. kt-to-site.py: CONF + opt-in `nth`/`multinote` (MT and CH proved byte-identical). data/volumes.json restored. Owed to Wilson: About read, `englishState: "ours"`, deploy.
+
+## ✅ SHIPPED 2026-12-09
+Wilson's four OKs (About, ours, deploy, push). Parker's dates checked first: 1894 (Skeffington, both Hierarchies) and 1899 (Works Part II, James Parker & Co.) — correct; MT's 1897 = Works Part I, also correct. DRAFT removed, englishState ours, rebuilt; preflight 13/13; deployed `dpl_BTj5FgGiEiNckPCZG9kwpVHhaPuS` → migne.app. Smoke: page + cruces 200, no DRAFT, badge "New English translation", 428 variant spans live.
