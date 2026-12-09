@@ -18,6 +18,8 @@ const read = f => fs.readFileSync(path.join(ROOT, f), 'utf8');
 
 // Recently Englished is editorial: newest first. Prepend when a work ships.
 const RECENT = [
+  // — 2026-12-08 session (DRAFT line, Wilson to read before any deploy; LOCAL BUILD): Pseudo-Dionysius the Areopagite, De caelesti hierarchia (PG 3.120–340), fifteen chapters to Timothy on the nine angelic orders; Greek beside English.
+  'pg/3/de-caelesti-hierarchia',
   // — 2026-12-08 session (DRAFT line, Wilson to read before any deploy; LOCAL BUILD): Pseudo-Dionysius the Areopagite, De mystica theologia (PG 3.997–1048), five chapters to Timothy; Greek beside English.
   'pg/3/de-mystica-theologia',
   // — 2026-12-08 session (DRAFT line, Wilson to read before any deploy; LOCAL BUILD): Eriugena's Homilia in prologum Evangelii secundum Joannem (Vox spiritualis aquilae), PL 122.283B–296D (9182).

@@ -35093,6 +35093,639 @@
         "found": "image check 2026-12-08 (IMAGE-CHECK.tsv): every line of the span read letter by letter at the plate; corner numbers of all 34 pages read at setup; no [sic:]/[var:] marker is placed"
       }
     ]
+  },
+  "dionysius-de-caelesti-hierarchia": {
+    "series": "pg",
+    "volume": 3,
+    "scan": "raw/pg-pdf/003.pdf (PG 3, 133 ppi; the only scan), Kraken pages in raw/kraken/dionysius-ch/pages/ (600 dpi re-render)",
+    "page_map": "data/pg-column-maps/pg003.json (pdf p = cols 2p-1/2p; corner numbers read on all 126 pages, 60-185)",
+    "note": "Greek = our Kraken read, rule pass, every flagged reading looked up at the plate. No [sic:]/[var:] marker is placed (PRINT-ERRORS.tsv rows are shown as printed; the English's notes explain).",
+    "reads": [
+      {
+        "page": 60,
+        "cols": [
+          "0119",
+          "0120"
+        ],
+        "from": "0119",
+        "to": "0120",
+        "depth": "read",
+        "date": "2026-12-08",
+        "corners_checked": true,
+        "found": "image check 2026-12-08 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; corner numbers of all 126 pages (60-185) read at setup; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 61,
+        "cols": [
+          "0121",
+          "0122"
+        ],
+        "from": "0121",
+        "to": "0122",
+        "depth": "read",
+        "date": "2026-12-08",
+        "corners_checked": true,
+        "found": "image check 2026-12-08 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; corner numbers of all 126 pages (60-185) read at setup; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 62,
+        "cols": [
+          "0123",
+          "0124"
+        ],
+        "from": "0123",
+        "to": "0124",
+        "depth": "read",
+        "date": "2026-12-08",
+        "corners_checked": true,
+        "found": "image check 2026-12-08 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; corner numbers of all 126 pages (60-185) read at setup; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 68,
+        "cols": [
+          "0135",
+          "0136"
+        ],
+        "from": "0135",
+        "to": "0136",
+        "depth": "read",
+        "date": "2026-12-08",
+        "corners_checked": true,
+        "found": "image check 2026-12-08 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; corner numbers of all 126 pages (60-185) read at setup; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 69,
+        "cols": [
+          "0137",
+          "0138"
+        ],
+        "from": "0137",
+        "to": "0138",
+        "depth": "read",
+        "date": "2026-12-08",
+        "corners_checked": true,
+        "found": "image check 2026-12-08 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; corner numbers of all 126 pages (60-185) read at setup; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 70,
+        "cols": [
+          "0139",
+          "0140"
+        ],
+        "from": "0139",
+        "to": "0140",
+        "depth": "read",
+        "date": "2026-12-08",
+        "corners_checked": true,
+        "found": "image check 2026-12-08 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; corner numbers of all 126 pages (60-185) read at setup; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 71,
+        "cols": [
+          "0141",
+          "0142"
+        ],
+        "from": "0141",
+        "to": "0142",
+        "depth": "read",
+        "date": "2026-12-08",
+        "corners_checked": true,
+        "found": "image check 2026-12-08 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; corner numbers of all 126 pages (60-185) read at setup; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 72,
+        "cols": [
+          "0143",
+          "0144"
+        ],
+        "from": "0143",
+        "to": "0144",
+        "depth": "read",
+        "date": "2026-12-08",
+        "corners_checked": true,
+        "found": "image check 2026-12-08 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; corner numbers of all 126 pages (60-185) read at setup; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 73,
+        "cols": [
+          "0145",
+          "0146"
+        ],
+        "from": "0145",
+        "to": "0146",
+        "depth": "read",
+        "date": "2026-12-08",
+        "corners_checked": true,
+        "found": "image check 2026-12-08 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; corner numbers of all 126 pages (60-185) read at setup; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 82,
+        "cols": [
+          "0163",
+          "0164"
+        ],
+        "from": "0163",
+        "to": "0164",
+        "depth": "read",
+        "date": "2026-12-08",
+        "corners_checked": true,
+        "found": "image check 2026-12-08 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; corner numbers of all 126 pages (60-185) read at setup; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 83,
+        "cols": [
+          "0165",
+          "0166"
+        ],
+        "from": "0165",
+        "to": "0166",
+        "depth": "read",
+        "date": "2026-12-08",
+        "corners_checked": true,
+        "found": "image check 2026-12-08 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; corner numbers of all 126 pages (60-185) read at setup; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 84,
+        "cols": [
+          "0167",
+          "0168"
+        ],
+        "from": "0167",
+        "to": "0168",
+        "depth": "read",
+        "date": "2026-12-08",
+        "corners_checked": true,
+        "found": "image check 2026-12-08 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; corner numbers of all 126 pages (60-185) read at setup; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 89,
+        "cols": [
+          "0177",
+          "0178"
+        ],
+        "from": "0177",
+        "to": "0178",
+        "depth": "read",
+        "date": "2026-12-08",
+        "corners_checked": true,
+        "found": "image check 2026-12-08 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; corner numbers of all 126 pages (60-185) read at setup; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 90,
+        "cols": [
+          "0179",
+          "0180"
+        ],
+        "from": "0179",
+        "to": "0180",
+        "depth": "read",
+        "date": "2026-12-08",
+        "corners_checked": true,
+        "found": "image check 2026-12-08 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; corner numbers of all 126 pages (60-185) read at setup; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 91,
+        "cols": [
+          "0181",
+          "0182"
+        ],
+        "from": "0181",
+        "to": "0182",
+        "depth": "read",
+        "date": "2026-12-08",
+        "corners_checked": true,
+        "found": "image check 2026-12-08 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; corner numbers of all 126 pages (60-185) read at setup; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 98,
+        "cols": [
+          "0195",
+          "0196"
+        ],
+        "from": "0195",
+        "to": "0196",
+        "depth": "read",
+        "date": "2026-12-08",
+        "corners_checked": true,
+        "found": "image check 2026-12-08 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; corner numbers of all 126 pages (60-185) read at setup; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 100,
+        "cols": [
+          "0199",
+          "0200"
+        ],
+        "from": "0199",
+        "to": "0200",
+        "depth": "read",
+        "date": "2026-12-08",
+        "corners_checked": true,
+        "found": "image check 2026-12-08 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; corner numbers of all 126 pages (60-185) read at setup; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 101,
+        "cols": [
+          "0201",
+          "0202"
+        ],
+        "from": "0201",
+        "to": "0202",
+        "depth": "read",
+        "date": "2026-12-08",
+        "corners_checked": true,
+        "found": "image check 2026-12-08 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; corner numbers of all 126 pages (60-185) read at setup; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 103,
+        "cols": [
+          "0205",
+          "0206"
+        ],
+        "from": "0205",
+        "to": "0206",
+        "depth": "read",
+        "date": "2026-12-08",
+        "corners_checked": true,
+        "found": "image check 2026-12-08 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; corner numbers of all 126 pages (60-185) read at setup; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 104,
+        "cols": [
+          "0207",
+          "0208"
+        ],
+        "from": "0207",
+        "to": "0208",
+        "depth": "read",
+        "date": "2026-12-08",
+        "corners_checked": true,
+        "found": "image check 2026-12-08 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; corner numbers of all 126 pages (60-185) read at setup; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 105,
+        "cols": [
+          "0209",
+          "0210"
+        ],
+        "from": "0209",
+        "to": "0210",
+        "depth": "read",
+        "date": "2026-12-08",
+        "corners_checked": true,
+        "found": "image check 2026-12-08 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; corner numbers of all 126 pages (60-185) read at setup; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 106,
+        "cols": [
+          "0211",
+          "0212"
+        ],
+        "from": "0211",
+        "to": "0212",
+        "depth": "read",
+        "date": "2026-12-08",
+        "corners_checked": true,
+        "found": "image check 2026-12-08 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; corner numbers of all 126 pages (60-185) read at setup; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 119,
+        "cols": [
+          "0237",
+          "0238"
+        ],
+        "from": "0237",
+        "to": "0238",
+        "depth": "read",
+        "date": "2026-12-08",
+        "corners_checked": true,
+        "found": "image check 2026-12-08 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; corner numbers of all 126 pages (60-185) read at setup; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 120,
+        "cols": [
+          "0239",
+          "0240"
+        ],
+        "from": "0239",
+        "to": "0240",
+        "depth": "read",
+        "date": "2026-12-08",
+        "corners_checked": true,
+        "found": "image check 2026-12-08 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; corner numbers of all 126 pages (60-185) read at setup; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 121,
+        "cols": [
+          "0241",
+          "0242"
+        ],
+        "from": "0241",
+        "to": "0242",
+        "depth": "read",
+        "date": "2026-12-08",
+        "corners_checked": true,
+        "found": "image check 2026-12-08 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; corner numbers of all 126 pages (60-185) read at setup; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 129,
+        "cols": [
+          "0257",
+          "0258"
+        ],
+        "from": "0257",
+        "to": "0258",
+        "depth": "read",
+        "date": "2026-12-08",
+        "corners_checked": true,
+        "found": "image check 2026-12-08 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; corner numbers of all 126 pages (60-185) read at setup; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 130,
+        "cols": [
+          "0259",
+          "0260"
+        ],
+        "from": "0259",
+        "to": "0260",
+        "depth": "read",
+        "date": "2026-12-08",
+        "corners_checked": true,
+        "found": "image check 2026-12-08 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; corner numbers of all 126 pages (60-185) read at setup; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 131,
+        "cols": [
+          "0261",
+          "0262"
+        ],
+        "from": "0261",
+        "to": "0262",
+        "depth": "read",
+        "date": "2026-12-08",
+        "corners_checked": true,
+        "found": "image check 2026-12-08 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; corner numbers of all 126 pages (60-185) read at setup; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 136,
+        "cols": [
+          "0271",
+          "0272"
+        ],
+        "from": "0271",
+        "to": "0272",
+        "depth": "read",
+        "date": "2026-12-08",
+        "corners_checked": true,
+        "found": "image check 2026-12-08 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; corner numbers of all 126 pages (60-185) read at setup; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 137,
+        "cols": [
+          "0273",
+          "0274"
+        ],
+        "from": "0273",
+        "to": "0274",
+        "depth": "read",
+        "date": "2026-12-08",
+        "corners_checked": true,
+        "found": "image check 2026-12-08 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; corner numbers of all 126 pages (60-185) read at setup; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 142,
+        "cols": [
+          "0283",
+          "0284"
+        ],
+        "from": "0283",
+        "to": "0284",
+        "depth": "read",
+        "date": "2026-12-08",
+        "corners_checked": true,
+        "found": "image check 2026-12-08 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; corner numbers of all 126 pages (60-185) read at setup; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 143,
+        "cols": [
+          "0285",
+          "0286"
+        ],
+        "from": "0285",
+        "to": "0286",
+        "depth": "read",
+        "date": "2026-12-08",
+        "corners_checked": true,
+        "found": "image check 2026-12-08 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; corner numbers of all 126 pages (60-185) read at setup; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 146,
+        "cols": [
+          "0291",
+          "0292"
+        ],
+        "from": "0291",
+        "to": "0292",
+        "depth": "read",
+        "date": "2026-12-08",
+        "corners_checked": true,
+        "found": "image check 2026-12-08 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; corner numbers of all 126 pages (60-185) read at setup; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 147,
+        "cols": [
+          "0293",
+          "0294"
+        ],
+        "from": "0293",
+        "to": "0294",
+        "depth": "read",
+        "date": "2026-12-08",
+        "corners_checked": true,
+        "found": "image check 2026-12-08 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; corner numbers of all 126 pages (60-185) read at setup; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 150,
+        "cols": [
+          "0299",
+          "0300"
+        ],
+        "from": "0299",
+        "to": "0300",
+        "depth": "read",
+        "date": "2026-12-08",
+        "corners_checked": true,
+        "found": "image check 2026-12-08 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; corner numbers of all 126 pages (60-185) read at setup; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 151,
+        "cols": [
+          "0301",
+          "0302"
+        ],
+        "from": "0301",
+        "to": "0302",
+        "depth": "read",
+        "date": "2026-12-08",
+        "corners_checked": true,
+        "found": "image check 2026-12-08 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; corner numbers of all 126 pages (60-185) read at setup; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 152,
+        "cols": [
+          "0303",
+          "0304"
+        ],
+        "from": "0303",
+        "to": "0304",
+        "depth": "read",
+        "date": "2026-12-08",
+        "corners_checked": true,
+        "found": "image check 2026-12-08 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; corner numbers of all 126 pages (60-185) read at setup; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 153,
+        "cols": [
+          "0305",
+          "0306"
+        ],
+        "from": "0305",
+        "to": "0306",
+        "depth": "read",
+        "date": "2026-12-08",
+        "corners_checked": true,
+        "found": "image check 2026-12-08 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; corner numbers of all 126 pages (60-185) read at setup; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 154,
+        "cols": [
+          "0307",
+          "0308"
+        ],
+        "from": "0307",
+        "to": "0308",
+        "depth": "read",
+        "date": "2026-12-08",
+        "corners_checked": true,
+        "found": "image check 2026-12-08 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; corner numbers of all 126 pages (60-185) read at setup; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 161,
+        "cols": [
+          "0321",
+          "0322"
+        ],
+        "from": "0321",
+        "to": "0322",
+        "depth": "read",
+        "date": "2026-12-08",
+        "corners_checked": true,
+        "found": "image check 2026-12-08 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; corner numbers of all 126 pages (60-185) read at setup; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 163,
+        "cols": [
+          "0325",
+          "0326"
+        ],
+        "from": "0325",
+        "to": "0326",
+        "depth": "read",
+        "date": "2026-12-08",
+        "corners_checked": true,
+        "found": "image check 2026-12-08 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; corner numbers of all 126 pages (60-185) read at setup; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 164,
+        "cols": [
+          "0327",
+          "0328"
+        ],
+        "from": "0327",
+        "to": "0328",
+        "depth": "read",
+        "date": "2026-12-08",
+        "corners_checked": true,
+        "found": "image check 2026-12-08 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; corner numbers of all 126 pages (60-185) read at setup; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 165,
+        "cols": [
+          "0329",
+          "0330"
+        ],
+        "from": "0329",
+        "to": "0330",
+        "depth": "read",
+        "date": "2026-12-08",
+        "corners_checked": true,
+        "found": "image check 2026-12-08 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; corner numbers of all 126 pages (60-185) read at setup; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 166,
+        "cols": [
+          "0331",
+          "0332"
+        ],
+        "from": "0331",
+        "to": "0332",
+        "depth": "read",
+        "date": "2026-12-08",
+        "corners_checked": true,
+        "found": "image check 2026-12-08 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; corner numbers of all 126 pages (60-185) read at setup; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 167,
+        "cols": [
+          "0333",
+          "0334"
+        ],
+        "from": "0333",
+        "to": "0334",
+        "depth": "read",
+        "date": "2026-12-08",
+        "corners_checked": true,
+        "found": "image check 2026-12-08 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; corner numbers of all 126 pages (60-185) read at setup; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 168,
+        "cols": [
+          "0335",
+          "0336"
+        ],
+        "from": "0335",
+        "to": "0336",
+        "depth": "read",
+        "date": "2026-12-08",
+        "corners_checked": true,
+        "found": "image check 2026-12-08 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; corner numbers of all 126 pages (60-185) read at setup; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 169,
+        "cols": [
+          "0337",
+          "0338"
+        ],
+        "from": "0337",
+        "to": "0338",
+        "depth": "read",
+        "date": "2026-12-08",
+        "corners_checked": true,
+        "found": "image check 2026-12-08 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; corner numbers of all 126 pages (60-185) read at setup; no [sic:]/[var:] marker is placed"
+      },
+      {
+        "page": 170,
+        "cols": [
+          "0339",
+          "0340"
+        ],
+        "from": "0339",
+        "to": "0340",
+        "depth": "read",
+        "date": "2026-12-08",
+        "corners_checked": true,
+        "found": "image check 2026-12-08 (IMAGE-CHECK.tsv): every Dionysian line of the page read at the plate; corner numbers of all 126 pages (60-185) read at setup; no [sic:]/[var:] marker is placed"
+      }
+    ]
   }
  }
 }

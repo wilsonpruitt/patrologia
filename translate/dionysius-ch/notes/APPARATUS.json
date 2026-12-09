@@ -3,6 +3,11 @@
   "ch-001": [
    [
     60,
+    "ΟΥΡΑΝΙΑΣ",
+    "Ch. οὐρανίου."
+   ],
+   [
+    60,
     "ἀναπληροῖ",
     "Ch. D. S. P. et Pachymeres, et mss. Cæsaris, quod magis placet, ἀναπλοῖ. Veteres interpretes, et alii libri ἀναπληροῖ."
    ],
@@ -1081,7 +1086,7 @@
    ],
    [
     164,
-    "τά",
+    "τὰ",
     "τῇ περὶ τά, S. P. D. Ch. Bud."
    ],
    [
@@ -2129,7 +2134,7 @@
    "line": 25,
    "anchorLine": "λογίοις ἱεροπλάστους μορφώσεις, τὰς αὐτὰς ἔσθ᾿"
   },
-  "164|τά|τῇ περὶ τά, S. P. D. Ch. Bud.": {
+  "164|τὰ|τῇ περὶ τά, S. P. D. Ch. Bud.": {
    "line": 31,
    "anchorLine": "περὶ τὰ δεύτερα κοινωνικῇ προόδῳ της προνοητι-"
   },
@@ -2294,28 +2299,7 @@
    "anchorLine": "φωταγωγοῦντος, τοῦ μυοῦντος δεόμεθα· τὰ δὲ"
   }
  },
- "unplaced": [
-  {
-   "page": "p-0060",
-   "work": "celestial-hierarchy",
-   "series": "numbered",
-   "cycle": 1,
-   "marker": "19",
-   "markerState": "clear",
-   "text": "Ch. οὐρανίου.",
-   "where": "foot",
-   "column": "title",
-   "anchorWord": "ΟΥΡΑΝΙΑΣ",
-   "anchorLine": null,
-   "line": null,
-   "en": null,
-   "note": "call stands on the work title (restored head, not in checked/)",
-   "greekWord": "ΟΥΡΑΝΙΑΣ",
-   "chunks": [
-    "ch-001"
-   ]
-  }
- ],
+ "unplaced": [],
  "english": {},
  "excluded": [
   {

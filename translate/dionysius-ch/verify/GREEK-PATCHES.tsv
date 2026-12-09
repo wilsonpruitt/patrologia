@@ -107,3 +107,56 @@ p-0084	16	Θέων	θέων	IMAGE-CHECK R p0084.16: plate θέων (lowercase; �
 p-0091	12	φιλανθρω	φιλανθρω-	IMAGE-CHECK R p0091.12: plate φιλανθρω-|πία (band letter Β glued; the hyphen on the plate)
 p-0166	51	ἀπλότητα	ἁπλότητα	orthography: breathing not resolvable at 133 ppi (the only scan); IMAGE-CHECK ? p0166.51
 p-0089	29	ἑκάστη ι τῶν	ἑκάστη τῶν	call 84 glyph (ι) after ἑκάστη; plate ἑκάστη ⁸⁴ τῶν (IMAGE-CHECK P p0089.29)
+p-0060	1	ΚΕΦΑΛΑΙΟΝ Αʹ.	ΤΟΥ ΕΝ ΑΓΙΟΙΣ ΔΙΟΝΥΣΙΟΥ ΑΡΕΟΠΑΓΙΤΟΥ ΠΕΡΙ ΤΗΣ ΟΥΡΑΝΙΑΣ ΙΕΡΑΡΧΙΑΣ	CH-TABLES RESTORED-LINES: the title block, four lines (ΤΟΥ ΕΝ ΑΓΙΟΙΣ / ΔΙΟΝΥΣΙΟΥ ΑΡΕΟΠΑΓΙΤΟΥ / ΠΕΡΙ / ΤΗΣ ΟΥΡΑΝΙΑΣ ΙΕΡΑΡΧΙΑΣ) joined; plate read 2026-12-08; variant 19 stands on ΟΥΡΑΝΙΑΣ
+p-0060	2	ΣΑΡΥΤ Ι.	ΚΕΦΑΛΑΙΟΝ Αʹ.	CH-TABLES the head, read at the plate (Kraken put the Latin CAPUT I. on this line)
+p-0060	5	Ὅτι πᾶσα	*Ὅτι πᾶσα	CH-TABLES plate italic: chapter 1 title (opens)
+p-0060	8	τὰ ἐλλαμπόμενα.	τὰ ἐλλαμπόμενα.*	CH-TABLES plate italic: chapter 1 title (closes)
+p-0068	31	Ὅτι πρεπόντως	*Ὅτι πρεπόντως	CH-TABLES plate italic: chapter 2 title (opens)
+p-0068	32	ἐκφαίνεται.	ἐκφαίνεται.*	CH-TABLES plate italic: chapter 2 title (closes)
+p-0082	36	Τί ἐστιν	*Τί ἐστιν	CH-TABLES plate italic: chapter 3 title (opens)
+p-0082	37	ὄνησις.	ὄνησις.*	CH-TABLES plate italic: chapter 3 title (closes)
+p-0089	14	Τί σημαίνει	*Τί σημαίνει	CH-TABLES plate italic: chapter 4 title (opens)
+p-0089	14	ἐπωνυμία.	ἐπωνυμία.*	CH-TABLES plate italic: chapter 4 title (closes)
+p-0098	5	Διὰ τί	*Διὰ τί	CH-TABLES plate italic: chapter 5 title (opens)
+p-0098	6	ἄγγελοι λέγονται.	ἄγγελοι λέγονται.*	CH-TABLES plate italic: chapter 5 title (closes)
+p-0100	22	Τίς ἡ πρώτη	*Τίς ἡ πρώτη	CH-TABLES plate italic: chapter 6 title (opens)
+p-0100	23	τελευταία.	τελευταία.*	CH-TABLES plate italic: chapter 6 title (closes)
+p-0103	7	Περὶ τῶν σεραφὶμ	*Περὶ τῶν σεραφὶμ	CH-TABLES plate italic: chapter 7 title (opens)
+p-0103	8	ἱεραρχίας.	ἱεραρχίας.*	CH-TABLES plate italic: chapter 7 title (closes)
+p-0119	12	Περὶ τῶν κυριοτήτων	*Περὶ τῶν κυριοτήτων	CH-TABLES plate italic: chapter 8 title (opens)
+p-0119	14	ραρχίας.	ραρχίας.*	CH-TABLES plate italic: chapter 8 title (closes)
+p-0129	4	Περὶ τῶν ἀρχῶν	*Περὶ τῶν ἀρχῶν	CH-TABLES plate italic: chapter 9 title (opens)
+p-0129	6	ἱεραρχίας.	ἱεραρχίας.*	CH-TABLES plate italic: chapter 9 title (closes)
+p-0136	34	Επανάληψις	*Επανάληψις	CH-TABLES plate italic: chapter 10 title (opens)
+p-0136	35	ταξίας.	ταξίας.*	CH-TABLES plate italic: chapter 10 title (closes)
+p-0142	17	Διὰ τί	*Διὰ τί	CH-TABLES plate italic: chapter 11 title (opens)
+p-0142	18	καλοῦνται.	καλοῦνται.*	CH-TABLES plate italic: chapter 11 title (closes)
+p-0146	20	Διὰ τί	*Διὰ τί	CH-TABLES plate italic: chapter 12 title (opens)
+p-0146	21	καλοῦνται.	καλοῦνται.*	CH-TABLES plate italic: chapter 12 title (closes)
+p-0150	7	Διὰ τί	*Διὰ τί	CH-TABLES plate italic: chapter 13 title (opens)
+p-0150	8	Ἡσαΐας.	Ἡσαΐας.*	CH-TABLES plate italic: chapter 13 title (closes)
+p-0161	3	Τί σημαίνει	*Τί σημαίνει	CH-TABLES plate italic: chapter 14 title (opens)
+p-0161	3	ἀριθμός.	ἀριθμός.*	CH-TABLES plate italic: chapter 14 title (closes)
+p-0163	42	Τίνες αἱ	*Τίνες αἱ	CH-TABLES plate italic: chapter 15 title (opens)
+p-0163	58	τῶν ἀγγέλων.	τῶν ἀγγέλων.*	CH-TABLES plate italic: chapter 15 title (closes)
+p-0070	2	|τησις	τησις	CH-TABLES the word-division mark '|' off
+p-0072	49	ἀπορου-|μένην	ἀπορουμένην	CH-TABLES the word-division mark '|' off
+p-0083	30	τελεσι-|ουργεῖν	τελεσιουργεῖν	CH-TABLES the word-division mark '|' off
+p-0083	38	αἰ|-	αἰ-	CH-TABLES the word-division mark '|' off
+p-0089	16	οἶ|-	οἶ-	CH-TABLES the word-division mark '|' off
+p-0089	20	ο|πτευτέον	οπτευτέον	CH-TABLES the word-division mark '|' off ?
+p-0091	31	ἐλη-|λυθώς	ἐληλυθώς	CH-TABLES the word-division mark '|' off
+p-0091	44	Ἄγ-|γελος	Ἄγγελος	CH-TABLES the word-division mark '|' off
+p-0103	41	ὑπερκο|-	ὑπερκο-	CH-TABLES the word-division mark '|' off
+p-0105	7	ἐλ-|λάμπεσθαι	ἐλλάμπεσθαι	CH-TABLES the word-division mark '|' off
+p-0121	44	ταξιαρ-|χίαν	ταξιαρχίαν	CH-TABLES the word-division mark '|' off
+p-0146	25	λο|-	λο-	CH-TABLES the word-division mark '|' off
+p-0147	24	|ται.	ται.	CH-TABLES the word-division mark '|' off
+p-0154	19	ἀγ|-	ἀγ-	CH-TABLES the word-division mark '|' off
+p-0167	15	εὐκο|-	εὐκο-	CH-TABLES the word-division mark '|' off
+p-0168	13	|μένους,	μένους,	CH-TABLES the word-division mark '|' off
+p-0170	1	θεοει|-	θεοει-	CH-TABLES the word-division mark '|' off
+p-0083	25	φησι :,	φησι,	CH-TABLES plate read: φησι, Θεοῦ (comma only; Kraken read :,)
+p-0103	37	ἀναπεπλασμένον̓,	ἀναπεπλασμένον,	CH-TABLES IMAGE-CHECK P p0103.37: the combining mark is the glyph of call 17 (the plate prints ἀναπεπλασμένον ¹⁷,)
+p-0129	4	 ετι, ̀,		CH-TABLES IMAGE-CHECK R p0129.04: stray, not Greek text
+p-0069	28	αὐτὸʃ	αὐτὸ	CH-TABLES IMAGE-CHECK R p0069.28: the ʃ is the glyph of call 41 (the plate prints αὐτὸ ⁴¹)

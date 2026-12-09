@@ -906,6 +906,23 @@
    "translationStatusNote": "English translations exist: John Parker (1897), C. E. Rolt (1920), and Colm Luibheid and Paul Rorem, Pseudo-Dionysius: The Complete Works (Paulist Press, 1987). Ships the WEAK claim 'New English translation' (never 'First'). Do NOT set 'none'.",
    "ktRecord": "translate/dionysius-mt/ (RUN.md, BUILD.md, CARD.md, GLOSSARY.md, verify/, notes/)",
    "translated": "2026-12-08"
+  },
+  {
+   "key": "dionysius-de-caelesti-hierarchia",
+   "series": "pg",
+   "volume": 3,
+   "author": "Pseudo-Dionysius the Areopagite",
+   "authorNote": "The corpus of writings composed about 500 under the name of Dionysius the Areopagite, Paul's Athenian convert (Acts 17:34); Migne prints Balthasar Cordier's edition (Antwerp, 1634) of the Celestial Hierarchy, in Greek with Cordier's Latin facing.",
+   "title": "De caelesti hierarchia",
+   "titleEn": "Celestial Hierarchy",
+   "citRange": "PG 3, 120–340",
+   "status": "TRANSLATED 2026-12-08 (kt method, Opus; image-checked; apparatus; blind read A/B); BUILT LOCALLY 2026-12-08, not deployed",
+   "greekSource": "ours-kraken",
+   "slug": "de-caelesti-hierarchia",
+   "translationStatus": "exists",
+   "translationStatusNote": "English translations exist: John Parker (1894, 1899) and Colm Luibheid and Paul Rorem, Pseudo-Dionysius: The Complete Works (Paulist Press, 1987). Ships the WEAK claim 'New English translation' (never 'First'). Do NOT set 'none'.",
+   "ktRecord": "translate/dionysius-ch/ (RUN.md, BUILD.md, verify/, notes/)",
+   "translated": "2026-12-08"
   }
  ]
 }

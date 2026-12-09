@@ -124,6 +124,10 @@ CONF = {
     # paraphrase between them are not this work); tables by scripts/mt-tables.py. `xml` None: no djvu coordinate XML exists for PG 3, so there is no Latin twin (the guarded branches below write an empty twin). editor = Cordier.
     'dionysius-mt': dict(editor='Cordier', key='dionysius-de-mystica-theologia', vol=3, cmap='data/pg-column-maps/pg003.json',
                          xml=None, prefix='mt', before_noital=True, lineinitial=True, stripcalls=True, wrapnotes=True, showen=True, anglenotes=True),
+    # Pseudo-Dionysius, De caelesti hierarchia (2026-12-08): the MT's pattern, same tome (PG 3 pdf pp. 60-170; Greek RIGHT on even pages: col 120 first), 16 chunks ch-001..016 (CH 1-14 one each, CH 15 in two),
+    # Dionysius's spans only (Cordier's notes, the Latin synopses and Pachymeres's paraphrase between them are not this work); tables by scripts/ch-tables.py. `xml` None as MT. editor = Cordier.
+    'dionysius-ch': dict(editor='Cordier', key='dionysius-de-caelesti-hierarchia', vol=3, cmap='data/pg-column-maps/pg003.json',
+                         xml=None, prefix='ch', before_noital=True, lineinitial=True, stripcalls=True, wrapnotes=True, showen=True, anglenotes=True),
 }
 CALLRE = re.compile(r'\s*\([^()\s]{1,3}\)|\s*[⁰¹²³⁴⁵⁶⁷⁸⁹]+')
 work = sys.argv[1]; DRY = '--dry' in sys.argv
