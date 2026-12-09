@@ -1147,3 +1147,42 @@ Binding on the Ep. stints, with §§ 1–23 (DN's §§ 18–23 included: the nam
 - ἀγνόημα **error of ignorance** (ἄγνοια ignorance).
 - ἰδιοπραγία of persons **the doing of one's own** (§ 20 "of its own" of things).
 - The stint renderings listed in S1–S3 stand unless the harmoniser finds a collision; S1's ἐρῶν p0537.15 "saying" (future of λέγω) and ἱερέ vocative "sacred Sosipater" confirmed.
+
+## 26. Ep. harmoniser's decisions (harmoniser, 2026-12-09; `translate/dionysius-ep/HARMONISE.md`): renderings the stints split on, or that met a ruled English, that no earlier § ruled
+
+| Greek | English | note |
+|---|---|---|
+| ἐμφανής; ἐμφάνεια | **evident; evidentness** | S3 over S1 "manifest, manifestness": "manifest" belongs to ἐκφαίνω "make manifest" (§ 3) and ὑπερφανής "supermanifest" (§ 1). Ep. 3 now "into the evident", "into the evidentness on our level" |
+| ἄφατος | **unsayable** | S2 over S3 "inexpressible"; off ἄρρητος unspeakable, ἄφθεγκτος unutterable, ἀπόρρητος ineffable, ἀνεκδιήγητος indescribable |
+| θεραπεύω; θεράπων; ἰατρεία | heal; attendant; **cure** | S2 and S3 agree on "heal"; θεράπων "attendant" (S2) confirmed, off θεραπευτής Therapeut and ὑπηρέτης servant; ἰατρεία moved off "healing" |
+| ἐξελέγχω; ἀνεξέλεγκτος; ἐλέγχω | refute (an opinion, a claim), **convict** (a person, with a participle of the deed); irrefutable; confute | S1 "refute", S2 "convict": a sense rule, not a split |
+| φιλονεικέω | contend | S1 "contend for victory" brought to S2's word |
+| ὑβρίζω; προπηλακίζω | **outrage**; insult | S1 and S2 both had "insult" |
+| θεοπτεία | God-seeing | = θεοπτία (§ 17), another spelling of one word; S2's "seeing of God" swept |
+| προστασία | presidency | off ἡγεμονία leadership (§ 11) |
+| φιλάγαθος; ἀγαθοφιλής | **lover of good**; good-loving | S2 had "good-loving" for both; φιλάγαθος as φιλάνθρωπος |
+| φιλάνθρωπος | **lover of mankind** (predicate, substantive); mankind-loving (attributive, "mankind-loving angels") | S1/S2 split by construction |
+| ἁπλῶς | simply | S2's "not idly" (οὐχ ἁπλῶς) corrected; εἰκῆ is "idly" |
+| παρά + acc. (of worth); πέρα | **contrary to**; further than | "beyond" is ἐπέκεινα only (§ 1); παρὰ τὸ δοκοῦν "contrary to what seems" (S1) the model |
+| ὑπήκοος | obedient (subst. "the obedient") | S2 "subjects" in ep-004 brought to ep-003's word |
+| λοιδορέω; διαλοιδορέομαι | revile | |
+| δίκη | **penalty** | off δικαιοσύνη justice (§ 13) |
+| καιρός; ὥρα | season (§ 23); hour | ep-004 "at this hour" (καιρός) → "season" |
+| ἀστασία | instability | ἄστατος unstable (§ 23); the α-privative kept |
+| σέβομαι; σέβας | venerate; veneration | S3 "revere" brought to S1 |
+| πηγή | fount | one chunk had "fount" and "fountains" |
+| ἀναγράφω | record | S3 "describes" brought to S2 |
+| θεογονικός | **of divine begetting** | S3's "God-begetting" belongs to θεογόνος (§ 23); follows θεογονία |
+| ἀπάτη; ἀπατάω; ἀπατηλός; δόλος; δόλιος | **deception**; deceive; deceptive; deceit; deceitful | S3's "beguiling" moved to the family |
+| θεολογέω | theologise | S2 over S3 "speak theology" |
+| εἰκός; εἰκότως | reasonable; with reason (§ 12) | S3 "fitting" moved off -πρεπής "befitting" |
+| κήρυγμα | **heralding** | off ἀνάρρησις proclamation (§§ 14–15); the family of ἀνακηρύττω herald |
+| κατὰ τὸ κρεῖττον / χεῖρον | according to the better / the worse | S3 "in the better sense" brought to S1 |
+| αἰτιάομαι | blame | off ἐγκαλέω accuse |
+| ἀνανεύω | look up | ἀνάνευσις upturning (§ 17) |
+| ἀξία | worth (κατ᾿ ἀξίαν, ὑπὲρ / παρὰ τὴν ἀξίαν); **dignities** in the plural, of ranks (ep-003 p0543.03, ep-006 p0555.03) | S2 and S3 agree; a sense rule |
+| ἀναπλασμός; ἐπιρροή / ἐπίρροια | representation; influx | variant formations of ἀνάπλασις (§ 11) and of one word: one English stands |
+
+**§ 25 applied by the harmoniser (not new):** τὰ ὅλα "the universe" (ep-002 ×2, swept from "the wholes"); ἀμοιβαί "alternations" (ep-002); Luke 12:37 «» removed (ep-006); ἀγνόημα "error of ignorance" (ep-004); ἀφορίζω of persons "set apart": ep-004 p0548.11 (Jesus "set apart from sinners", Heb 7:26), p0549.16 συναφορίζω "set apart together", ep-007 p0559.19–20 ἀφορισμός "setting-apart"; of things and definitions "mark off" (ep-001 p0536.10, ep-003, ep-004 p0547.06, .27, ep-005 p0554.13); ἀφίημι "let go" also of the debt (ep-004 p0548.14), ἄφεσις stays "forgiveness" (§ 17); θυμιάω "cense" (§ 13; ep-003 p0545.29).
+
+**Flagged, not ruled:** χῶρος (§ 17 "place") is "region" at ep-004 p0550.07, where τόπος "place" stands in the same parenthesis; ὑπόληψις "supposition" (ep-005 p0554.33) shares a root-English with οἴομαι "suppose", and every free English is taken (assumption ὑποτίθεμαι, opinion δόξα, notion ἐπίνοια, conception ἔννοια); ἐνδίκως and δικαίως both "justly"; ἐγκαλέω and κατεγκαλέω both "accuse"; ἀπεχθάνομαι "be hostile" and δυσμενής "hostile"; ὑπάρχω with a predicate noun "being" (ep-005 p0552.31, p0554.10), not "exist"; ἀποκληρόω "allot" (§ 15 "allot (apart)") at ep-004 p0549.09.

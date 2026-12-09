@@ -26,3 +26,4 @@ Key `dionysius-epistulae`, slug `epistulae` (Step 0 to confirm against the regis
 - Three stints accepted as proposed (S1 ep-001–002 Ep. I–VII · S2 ep-003–004 Ep. VIII whole · S3 ep-005–007 Ep. IX–X), one parallel round, Opus.
 - Ep. III head: plate form kept («Γ.» without prime); the patch row removed. Ep. V address and title lines 1–2 hand-set at build from RESTORED-LINES.
 - Census mechanical only: GLOSSARY § 24 written by the coordinator before the stints; stints list unruled terms as usual. Apparatus ≈61 (cycle continues MT's, nos. 10–70): the apparatus agent counts and gap-checks.
+- ✅ Harmonised (Opus, 64 edits, HARMONISE.md; GLOSSARY § 26). Coordinator: the harmoniser's unsettled list accepted as it stands (χῶρος region beside τόπος place; ὑπόληψις supposition; the shared pairs by sense; ἐξελέγχω refute/convict by sense; ep-001 n.17's 'plate prints' rests on the plate read in RESTORED-LINES — true).
