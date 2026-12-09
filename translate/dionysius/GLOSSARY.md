@@ -290,3 +290,75 @@ recognition · ἄγνοια ignorance (ἀγνωσία unknowing) · ὡς θε
   run file as unverified, not guessed.
 - Post-fix rulings: κυρίως **strictly** (CH 8's play on κυριότης: "lordly", T note) · ἀναπληρόω **fill full** · πρωτουργοί (noun) first workers ·
   θεοδοχία reception of God · μετοχικός participative (τὸ μετοχικόν "the participative").
+
+## 13. EH rulings, before the first stint (Opus coordinator, 2026-12-08; `translate/dionysius-eh/CENSUS.md`)
+
+Everything in §§ 1–12 binds EH. The census flags a row "NOT in GLOSSARY" by literal stem: τελειόω, ἱερεύς, ἱερουργία, τελετουργία,
+τελούμενοι, ἱεροτελεστής are already ruled (§ 10, § 12) and stay as ruled. **Sweep by Greek lemma, never by English string** (CARD).
+
+**Section heads.** ΚΕΦΑΛΑΙΟΝ Αʹ. "CHAPTER 1" · the italic title «Ι. Περὶ τῶν … τελουμένων» "I. On what is celebrated in …" (τελέω of a rite =
+"celebrate", § 12) · «ΙΙ. Μυστήριον …» "II. The Mystery of …" · «ΙΙΙ. Θεωρία» "III. Contemplation". Numerals as printed (Roman).
+
+**The rites:**
+| Greek | English | note |
+|---|---|---|
+| σύναξις | **synaxis** | T note at first use: "gathering", the rite EH 3 also calls κοινωνία. Never "assembly" |
+| κοινωνία; κοινωνέω; κοινωνός; κοινωνικός | **communion; have communion (in/with); partner; of communion** | one English in the rite and outside it |
+| εὐχαριστία; εὐχαριστέω; εὐχαριστήριος | thanksgiving; give thanks; of thanksgiving | **"the Eucharist" only where the plate capitalises Εὐχαριστία** (it names the rite), T note at first |
+| εὐχή; εὔχομαι; προσευχή | prayer; pray; prayer | |
+| ἐπίκλησις; ἐπικαλέομαι | invocation; invoke | |
+| εὐλογία; εὐλογέω | blessing; bless | εὐλόγως "reasonably" (a different word) |
+| ἱερολογία; ἱερολογέω | **sacred words; pronounce sacred words (over)** | the spoken part of a rite; ἱερολογία τῆς ψαλμικῆς "the sacred words of the psalms". Kept apart from θεολογία |
+| ψαλμός; ψαλμῳδία; ψαλμικός | psalm; psalmody; of the psalms | |
+| ἀλληλούϊα | Alleluia | if met (the census's three hits are ἀλλήλους) |
+| βάπτισμα; βαπτίζω; βαπτιστήριον | baptism; baptise; baptistery | |
+| θεογενεσία; θεογεν(ν)ητος | **divine birth; born of God** | EH 2's name for baptism; never "theogenesis" |
+| ἀναγέννησις; ἀναγεννάω | rebirth; give rebirth | |
+| παλιγγενεσία | **regeneration** | EH 7 (Mt 19:28 sense) |
+| μύρον; ἡ τοῦ μύρου τελετή | **ointment; the rite of the ointment** | Song 1:3 μύρον ἐκκενωθέν "ointment poured out" is quoted; never "myron", "chrism" |
+| ἔλαιον | oil | |
+| χρῖσις; χρίω; ἐπιχρίω; χρῖσμα | anointing; anoint; anoint (upon); unction | |
+| σφραγίς; σφραγίζω | seal; seal | the cross-signing: T note at first ("sealing him with the sign of the cross" only in the note) |
+| κατάδυσις; ἀνάδυσις; καταδύω | immersion; emergence; immerse | |
+| ὕδωρ; ἄρτος; ποτήριον | water; bread; cup | |
+| θυσιαστήριον | altar | |
+| θυμίαμα; θυμιάω | incense; cense | |
+| ἀσπασμός; ἀσπάζομαι | **kiss; kiss** (in the rite) | outside a rite ("embrace a life") ἀσπάζομαι = embrace, T note |
+| ἀποταγή / ἀπόταξις; ἀποτάσσομαι | **renunciation; renounce** | |
+| συνταγή / συντάσσομαι | profession (of allegiance); profess allegiance (to) | the pair to the renunciation, if met |
+| ἐπίθεσις (τῶν χειρῶν); ἐπιτίθημι | laying on (of hands); lay on | |
+| ἐσθής; ἱμάτιον; ἔνδυμα | garment; cloak; clothing | |
+| ἐμφυσάω; ἀποφυσάω; ἐκπτύω; ἀπεκδύω | breathe upon; blow away; spit out; strip off | |
+| ἀφιέρωσις; ἀφιερόω; ἀφιερωτής; ἀφιερωτικός | **dedication; dedicate; dedicator; of dedication** | kept apart from ἱέρωσις consecration (§ 10) |
+| ἁγιάζω; ἁγιασμός; ἁγιαστεία | **sanctify; sanctification; sanctifying rite** | never "hallow" (= ὅσιος, § 10) |
+| ἱερωσύνη | priestly office | kept apart from ἱερατεία priesthood |
+| ἀντίδοσις; ἀντιδίδωμι | recompense; recompense | EH 7 |
+| προσάγω; προσαγωγή | bring to; bringing-to | of a candidate brought to the hierarch |
+| ἀφορίζω; ἀποδιαστέλλω; ἀποστρέφομαι | **set apart; separate off; turn away from** | ἀποστρέφομαι kept apart from ἐπιστρέφω turn back (§ 11) |
+| παράδοσις; παραδίδωμι; θεοπαράδοτος | tradition; hand down; **God-delivered** (adv. "as God delivered") | |
+
+**The orders and persons:**
+| Greek | English | note |
+|---|---|---|
+| ἱεράρχης; ἱερεύς; λειτουργός | **hierarch; priest; minister** | Dionysius's three orders of the clergy. T note at first λειτουργός: the order the Church calls deacons. Never "bishop", "deacon" in the text |
+| λειτουργία; λειτουργέω; λειτουργικός | ministry; minister; ministering | never "liturgy" |
+| μοναχός; μοναχικός | monk; monastic | |
+| θεραπευτής | **Therapeutae** (pl.; sg. "a Therapeut") | T note: "servants (of God)"; Dionysius gives both names for the monks (EH 6) |
+| οἱ τελούμενοι; οἱ τετελεσμένοι | those being perfected; **the perfected** | (§ 10). ἡ τῶν τελουμένων τάξις "the order of those being perfected" |
+| κατηχούμενοι; κατήχησις; κατηχέω | catechumens; catechesis; catechise | |
+| ἐνεργούμενοι | **energumens** | T note at first: those "worked upon" by the adversary, i.e. the possessed; keeps the ἐνεργ- link |
+| οἱ ἐν μετανοίᾳ; μετάνοια | the penitents; repentance | |
+| καθαιρόμενοι; φωτιζόμενοι | those being purged; those being illuminated | the triad (§ 10) |
+| λαός | people | |
+| ἀνάδοχος; ἀναδέχομαι | **sponsor; undertake (for)** | never "godparent" |
+| οἱ κεκοιμημένοι; κοιμάομαι; κοίμησις | those who have fallen asleep; fall asleep; falling-asleep | never "the dead" (= νεκροί) |
+| παῖς; παιδίον; βρέφος; νήπιος | child; little child; infant; babe | |
+| δαίμων; ὁ ἀντικείμενος; Σατανᾶς; ἀποστάτης | demon; the adversary; Satan; apostate | |
+| ὁ θεαρχικὸς Ἰησοῦς; Ἰησοῦς | the thearchic Jesus; Jesus | |
+| Πνεῦμα (ἅγιον, θεαρχικόν); πνευματικός | the (Holy, thearchic) Spirit; spiritual | |
+
+**Other EH words:** δικαιοσύνη **justice** (also in Scripture, T note where an English Bible says "righteousness") · δίκαιος just ·
+δικαίωμα ordinance · δικαίωσις justification · σωτηρία salvation · σῴζω save · σωτήριος saving · ἀγαθουργία beneficence · ἀγαθουργός
+beneficent · ἀγαθουργικῶς / ἀγαθουργῶς beneficently · εὐεργεσία benefaction · νοητός / αἰσθητός intelligible / sensible (as CH) ·
+ἀπόρρητος ineffable, ἄρρητος unspeakable (§ 11) · ἀμύητος uninitiated (ἀτέλεστος likewise, § 10: when both stand together, ἀτέλεστος
+"unperfected", T note).
