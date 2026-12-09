@@ -10,12 +10,12 @@ Stint S1b, 2026-12-09. Leaves n558 (keys 11–29 and NOTAE a–b; keys 1–10 ar
 | 1043C | *quodomnium* | fused on the plate too, no space | "what … of all" | E12, the plate's own; no patch, no marker |
 | 1045C–D | *omnimo suum superexcellens* | *omnino*, both copies (n561, PA1045) | "wholly" | patch proposed |
 | 1046D | *sunt [omnem vitam. Ipsae ergo sunt primo et innumerabiliter], et semper* | Floss's own square brackets, as printed | brackets carried into English as printed (E6 precedent), "[ all life. They, then, are first and innumerably ]"; his VL 43 (vl-prose) explains them | none |
-| 1050C | *habens sicsic semper* | *sicsic*, both copies | "having thus thus always" (the doubling kept; Floss's VL 18 lists B *habens sicsic*, A *habentemque se sic*, E *habentem sic sic*, H *habens sic*) | E12; no patch, no marker |
+| 1050C | *habens sicsic semper* | *sicsic*, both copies | "having thus-thus always" (harmoniser R2: hyphenated per § R3, and the CH T note for *sicsic* = ὡσαύτως placed here; the doubling kept; Floss's VL 18 lists B *habens sicsic*, A *habentemque se sic*, E *habentem sic sic*, H *habens sic*) | E12; no patch, no marker |
 | 1053C | *continentia circumligans* (no stop; chunk end) | *circumligans.* with a full stop | English ends without a stop, as our Latin | punctuation only; coordinator may add the stop |
 | 1056C | *ut dictum est dispositionem* | archive *est,* (comma); Princeton *est.* (a point) | no comma added | the two copies disagree on the mark; neither alone may license a punctuation patch; left |
 | 1056D | *Secundum vero, quae completur* | *Secundam vero*, both copies (n566, PA1055) | "And the second, which is completed" | patch proposed |
 | 1057B | *omnino non paticipatam facit* | *paticipatam*, both copies | "wholly unparticipated" | E12, Migne's misprint; no patch, no `[sic:]` (the brief forbids new markers here) |
-| 1059B | *luminis anieperfectae perfectionis* | archive reads most like *ante-*, but the *t* of this face is short and the 1-bit copy cannot separate *t* from *i*; Princeton is no clearer | "before-perfect" (sense; E12) | NOT patched: one letter, no witness decides it |
+| 1059B | *luminis anieperfectae perfectionis* | archive reads most like *ante-*, but the *t* of this face is short and the 1-bit copy cannot separate *t* from *i*; Princeton is no clearer | "anteperfect" (sense; E12; harmoniser R2, E3 row 156, as at 1046C, 1052B and S5's 1124D) | NOT patched: one letter, no witness decides it |
 
 Collated letter by letter against chunks 0004–0009 on every leaf; no other difference found. Head lines (chapters II–X) match the plate.
 
@@ -84,7 +84,7 @@ Not fired, by the brief: *invisibilis*, *unitas*, *optimus/bonus* (CH first-use 
 - **1046C** *secundum nos rationalia ierarchicae traditionis participatio factae sunt*: *participatio* is nominative where the sense wants a dative/ablative; rendered "have been made a participation of the hierarchic tradition".
 - **1048D** *quascunque … essentias eloquiorum cognoscunt manifestatoriae traditionis*: no subject in the Latin; "(they) of the manifestatory tradition of the oracles know".
 - **1049A** *archas*: transliterated (ἀρχάς), kept italic.
-- **1056C** *ypofetico*: transliteration of ὑποφητικῷ, kept "*ypofetic*". S2 meets *hypofetica* at 1060C; the harmoniser should rule one English.
+- **1056C** *ypofetico*: transliteration of ὑποφητικῷ, kept "*ypofetic*". S2 meets *hypofetica* at 1060C; the harmoniser should rule one English. → Ruled § R3: "*ypophetic*" (Latin initial letter kept, -ph-); changed by harmoniser R2.
 - **1057C** *existentem Dei amicissimum existentibus, non existentium*: "most friendly to God of existing (beings), not of the existing (gods)". The two genitive/dative forms are kept apart.
 - **1058A** *formationum ab angelis visionis manifestatione angelorum*: genitive with no governing noun; rendered in order.
 - **1050B** *Calefacientes ergo nominantur et Throni*: the Latin names the Seraphim's meaning and the Thrones together; kept.
@@ -101,7 +101,7 @@ Not fired, by the brief: *invisibilis*, *unitas*, *optimus/bonus* (CH first-use 
 | *facturae (formarum)* | makings (of forms) | μορφοποιΐαι | |
 | *formificus* | formific | καλλοποιός | calque; 1042D, 1051C |
 | *potentificus* | power-making | δυναμοποιός | E3 pattern (*substantificus* substance-making) |
-| *princificus* | prince-making | ἀρχοποιός | same pattern |
+| *princificus* | ~~prince-making~~ princific (E3 row 142 binds; harmoniser R2) | ἀρχοποιός | |
 | *kyriarchia, kyriarchicus* | kyriarchy, kyriarchic | κυριαρχία | transliteration, as *thearchia* |
 | *exusiarchia* | exusiarchy | ἐξουσιαρχία | same |
 | *theletarchia* | theletarchy | τελεταρχία (Migne) | E3/GLOSSARY |
@@ -125,3 +125,11 @@ Not fired, by the brief: *invisibilis*, *unitas*, *optimus/bonus* (CH first-use 
 | *superincognitissimus* | most super-uncognised | Migne prints ὑπεραγνοτάτης (1059B `[gr:]`) | R2-c *incognitus* uncognised |
 | *selectim* | selectly | | |
 | *recaleficans* | rekindling | ἀναζωπυροῦν | |
+
+## Harmonisation R2 (2026-12-09)
+| chunk | PL | PG 3 | change | `[gr:]` |
+|---|---|---|---|---|
+| 0007 | 1050C | 205C | **added**: T note (§ R3 *sicsic*), CH first use: Migne's Greek ἔχουσαν ὡσαύτως ἀεὶ, "holding ever in the same way": *sicsic*, "thus-thus", renders ὡσαύτως throughout this work | +1 |
+| 0005 | 1044C | 165A | **reworded** to the standing form: *interpretatio* … "renders σκοπός, "aim", throughout this work" (was "here and at its other occurrences in this work") | 0 |
+
+Text changes (no negation touched): *sicsic* "thus thus" → "thus-thus" (1050C); *ypofetico* "*ypofetic*" → "*ypophetic*" (1056C, § R3); *anteperfectus/anieperfectae* "before-perfect" → "anteperfect" (1046C, 1052B, 1059B; E3 row 156); *princificus* "prince-making" → "princific" (1056A; E3 row 142); *medietas* "mediation"/"middle" → "mediacy" (1054C, 1056B; E3 row 195); *diligere* "love" → "cherish" (1046A *diligentium*; 1051B *diligentis Deum* "that loves God diligently" → "that cherishes God"); *requiescere* "repose" → "rest" (1042A, § R3 *requies* rest). TERMS § E is superseded where `GLOSSARY.md` § R4 differs.

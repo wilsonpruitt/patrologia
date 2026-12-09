@@ -42,7 +42,7 @@ The apparatus rows are in `translate/eriugena-versio-dionysii/reports/S4-PLATE-N
 | 0020 | 1093C | 484A | ‹θεαρχικώτατον Ἰησοῦν…› | 1 (asserts otherwise) | the Latin names a "most divine intellect" |
 | 0020 | 1093C | 484A | ‹καὶ πρὸς τοῦ Πατρὸς, αὐτοῦ τε καὶ τοῦ Πν…› | 1 (asserts otherwise) | the Latin's *a Patre suo*, "by his Father", leaves out "by himself" |
 | 0020 | 1093C | 484A | ‹τὸ κατ᾿ οὐσίαν ἀναλλοίωτον ἔχουσαν…› | 1 (asserts otherwise) | the Latin's *mutabile*, "mutable", says the opposite |
-| 0020 | 1094C | 485A | ‹Ἔστι γὰρ αὐτοῦ τελετὴ…› | 1 (asserts otherwise) | the Latin's *hostia*, "sacrifice", says what the Greek does not |
+| 0020 | 1094C | 485A | ‹Ἔστι γὰρ αὐτοῦ τελετὴ…› | 1 (asserts otherwise) | the Latin's *hostia*, "victim", says what the Greek does not (§ R3; harmoniser R2) |
 | 0020 | 1094C | 485B | ‹ἱερᾶς θεοφανείας καὶ θεουργίας…› | 1 (asserts otherwise) | the Latin's *creationis*, "creation", says what the Greek does not |
 | 0020 | 1094D | 500D | ‹καὶ τὴν ὑπ᾿ αὐτὰς τριάδα τῶν ὑπερβεβηκυι…› | 1 (asserts otherwise) | the Latin's *super has*, "above these", says what the Greek does not |
 | 0020 | 1095A | 501A | ‹καὶ τοὺς ἐνθέους αὐτῶν ἐπιστήμονας καὶ μ…› | 1 (asserts otherwise) | the Latin has "knowledges and doctrines" where the Greek has persons |
@@ -95,9 +95,9 @@ On the plate, crux only:
 
 ## 5. English-side decisions in this range
 
-- **aestimo** is "esteem" throughout (E3 row 194). S3 used "I think" ×8 in 0014–0018, so the conflict is flagged in `reports/S4.md` for harmonisation.
+- **aestimo** is "esteem" throughout (E3 row 194). S3 used "I think" ×8 in 0014–0018, so the conflict is flagged in `reports/S4.md` for harmonisation. → § R3: "esteem" everywhere; S3's, S5's and S1a's sites changed by harmoniser R2.
 - **arbitror** is "reckon".
-- **sacrificatio and hostia** are both "sacrifice". The collision is recorded. *hostiarum sacrificatio* is "the most holy sacrifice of the sacrifices".
+- **sacrificatio and hostia** are both "sacrifice". The collision is recorded. *hostiarum sacrificatio* is "the most holy sacrifice of the sacrifices". → § R3: *hostia* "victim"; harmoniser R2 changed every *hostia* site ("the most holy sacrifice of the victims").
 - **quies** is "repose", and *quietudo* is "quietude".
 - **aspectus** is "aspect" (E3). "Sight" is kept only for *conspectus* ("in the sight of").
 - **dormientes** are "those who have fallen asleep", and *dormitio* is "falling-asleep".
@@ -105,3 +105,11 @@ On the plate, crux only:
 - **ypopheta** is carried. *ypophetice* / *ypophetico* are "ypophetically" / "ypophetic".
 - **anadochus** is carried, from ὁ ἀνάδοχος (*anadochus*, 1111B–1112A).
 - **Constructions that do not construe** are given word for word, with a `[gr:]`. Words supplied for sense are in [ ]. This affects 1091A, 1091B, 1100B, 1107A, 1111B and 1112B.
+
+## Harmonisation R2 (2026-12-09)
+| chunk | PL | PG 3 | change | `[gr:]` |
+|---|---|---|---|---|
+| 0020 | 1094C | 485A | **reworded**: "the Latin's *hostia*, "victim"" (was "sacrifice"; § R3) | 0 |
+
+Text changes (no negation touched): *hostia* "sacrifice" → "victim" (1094A, 1094C, 1096A, 1097C, 1102A, 1102B, 1107A; *hostiarum sacrificatio* now "the sacrifice of the victims"); *ypopheta* → *ypophet*, *ypophetico/-ice* italic (1109B–C, § R3); *universitas* "universality" → "totality" (1097A, 1099B, § R3); *energumenum* "the defiledly possessed" → "the energumens defiledly" (1091B, one English for *energumeni*); *diligentibus se* "them that love him" → "them that cherish him" (1107D, § R3).
+**TERMS Greek corrected against `src/greek` (S4 wrote it from memory):** *aestimo* = οἶμαι / οἴομαι (no ἡγοῦμαι in EH); *hostia* = τελετή (1094C, 1096A ἡ … τῶν τελετῶν ἱερουργία), *sacrificatio* = ἱερουργία (θυσία does not occur in EH); *odorifer* = εὔοσμος (not ἀρωματίζων); *formosissimus* = κάλλιστος (1090A κάλλιστον μίμημα); *deividus* = θεοπτικός; *multividus* = πολυθεάμων, *multivius* = πολύπορος (not πολυόμματος, πολύοδος); *superpositus* = ὑπερκείμενος (1092B), *superposite* = ἐπιθετικῶς (1103B); *superfirmans* stands where Migne prints ὑπερβεβηκυιῶν (1094D, `[gr:]` already); *coadunatus* = ἑνιαῖος (1103B–C). Rows in `GLOSSARY.md` § R4.

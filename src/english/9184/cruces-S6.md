@@ -28,7 +28,7 @@ Every `[gr:]` below quotes Migne's Greek from `src/greek/dionysius-de-divinis-no
 | 0030 | 1135C | 709B | asserts other | διὰ τὴν ἄτοπον τῶν τοιούτων ἀνδρῶν πρόληψιν, "on account of the absurd preconception of such men": *adamationem*, "enamourment", stands for the preconception |
 | 0030 | 1135D | 709C | does not construe | ἔνθα καὶ ἄτοπόν τι πολλάκις ἦν οἰηθῆναι τοὺς χαμαιζήλους κατὰ τὸ δοκοῦν εὐφημότερον, "where the earthbound might often suppose something absurd, according to what seems more decorous": *terrenos caelos*, "earthly heavens", stands for τοὺς χαμαιζήλους, "the earthbound", and the clause has no construction |
 | 0030 | 1135D | 709C | asserts other | Ἐπὶ τοῖς ὀρθῶς τῶν θείων ἀκροωμένοις, "for those who hear the divine things rightly": the Latin has divine sublimities shining forth where the Greek has rightful hearers |
-| 0030 | 1136B | 712A | asserts other | ὡς ἀληθὴς ἐραστὴς καὶ ἐξεστηκὼς, ὡς αὐτός φησι, τῷ Θεῷ, "as a true lover and having stood out of himself, as he himself says, to God": *sicsic*, "thus thus", the word the Latin uses for ὡσαύτως, answers ὡς αὐτός read as that one word |
+| 0030 | 1136B | 712A | asserts other | ὡς ἀληθὴς ἐραστὴς καὶ ἐξεστηκὼς, ὡς αὐτός φησι, τῷ Θεῷ, "as a true lover and having stood out of himself, as he himself says, to God": *sicsic*, "thus-thus", which renders ὡσαύτως throughout this work (1142C, 1145A), answers ὡς αὐτός read as that one word |
 | 0030 | 1136B | 712A | asserts other | ἔξω ἑαυτοῦ γίνεται, "comes to be outside himself": where the Greek has the cause of all go out of himself, the Latin has *habitudine sua fit*, "comes to be by his own habitude" |
 | 0030 | 1136B | 712B | asserts other | καὶ ἐκ τοῦ ὑπὲρ πάντα καὶ πάντων ἐξῃρημένου πρὸς τὸ ἐν πᾶσι κατάγεται, "and from being above all and set apart from all is brought down to being in all": *ad unum omnibus*, "to one for all", takes ἐν as ἕν |
 | 0030 | 1136C | 712C | asserts other | καὶ ὥσπερ προβολεὺς, καὶ ἀπογεννήτωρ, "and as it were putter-forth and begetter": *praevolens*, "pre-willing", stands for προβολεύς |
@@ -153,3 +153,11 @@ The English follows the plate at each of these:
 | *juxta* rendering παρά | beside | παρά |
 | *numquid* rendering μή | question, no negation | μή |
 | *optimum* / *bonum* | the best / the good | ἀγαθόν (S5 convention) |
+
+## Harmonisation R2 (2026-12-09)
+| chunk | PL | PG 3 | change | `[gr:]` |
+|---|---|---|---|---|
+| 0030 | 1136B | 712A | **reworded**: *sicsic*, "thus-thus", "which renders ὡσαύτως throughout this work (1142C, 1145A)": the existing note now also serves as the DN T note (§ R3) | 0 |
+
+Text changes (no negation touched): *sicsic* "thus thus" → "thus-thus" (1136B); *arbitror* "think"/"judge" → "reckon" (1128D, 1134C, 1134D, 1145B, 1146D); *fovetur* "cherished" → "fostered" (1136B; "cherish" is *diligere*'s); *universitas* "universe" → "totality" (1131B, 1133B, 1139A; *universum* keeps "universe"); *existens* "being" → "existing" (1137D, 1144B; § R2).
+**TERMS Greek corrected against `src/greek`:** *distinctio* at 1133A renders ἀσυμμιξίαι (*distinctiones unitorum* = αἱ ἀσυμμιξίαι τῶν ἡνωμένων), not διάκρισις, which is *discretiones* in the same list; *universalitas* at 1134A renders ὁλότης (αἱ τελειότητες τῶν ὁλοτήτων), not τὸ καθόλου; *universitas* renders ὁλότης (1134A) and τὸ πᾶν (1131B, 1139A). Rows in `GLOSSARY.md` § R4.

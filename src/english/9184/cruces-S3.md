@@ -176,3 +176,11 @@ E12 (split type, obvious reading, no marker): 1082B *immutab lem* (both the plat
 **Other English changes in S3's range (§ R1/§ R2; no negation touched):** *conversatio* "conversation" → "way of life" ×6 (1075D, 1077A, 1081B, 1082B, 1082C, 1088D) and *similiter conversantes* "like-conversing" → "living alike" (1084B); *principium* "principle" → "beginning" ×2 at 1086D–1087A (origin in time).
 
 **Held for the integrator (`vl-prose`):** n573 VL 8, codex E's capitula rubric (*Haec sunt in hoc de ecclesiastica Ierarchia totum capitula* VII), Latin still plain `vl`; English `[nt:]` wording in `HARMONISE-R1.md`.
+
+## Harmonisation R2 (2026-12-09)
+| chunk | PL | PG 3 | change | `[gr:]` |
+|---|---|---|---|---|
+| 0015 | 1074B–C | 392A | **reworded** to the standing form: *interpretatio* … "renders σκοπός, "aim", throughout this work" | 0 |
+| 0016 | 1076D | 397A | English of the Latin changed only: *sacrae hostiae* "sacred sacrifice" → "sacred victim" (§ R3); the `[gr:]` text unchanged | 0 |
+
+Text changes (no negation touched): *aestimo* "I think" → "I esteem" ×8 and *digne aestimantem* "deemed [it] worthy" → "esteemed [it] worthy" (1074D, 1075A, 1077A, 1078C, 1083A, 1083D, 1084B, 1085A, 1085C; § R3); *diligere* "love" → "cherish" (1074B–C John 14:23 ×2, 1075B); *quies* "rest" → "repose" (1074C, 1085C); *medietas* "mediation" → "mediacy" (1075D); *aspectus* "sight" → "aspect" (1080C; E3); *manuducere* "manuduced/manuducing" → "led/leading by the hand" (1076B, 1085C; E3 row 91).

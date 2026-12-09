@@ -101,3 +101,6 @@ Considered and **not** fired, as habitual equivalents or mood:
 English changes in S1a's range (no negation touched): 0000 *dilectioni vestrae* "your love" → "your dilection" (§ R1); 0003 *conrationabilem* "co-rational" → "co-reasonable" (E3 row 162); 0003 *theosin* → "deification". Frontmatter of 0000/0001 re-copied from the re-chunked Latin twins (coordinator's instruction), and 0000 gains the banner line "JOHN SCOTTUS'S VERSION OF THE WORKS OF SAINT DIONYSIUS THE AREOPAGITE." (as 9180 0000).
 
 **Held for the integrator (`vl-prose`, § R1 apparatus classes).** The Latin carries these as plain `vl`; their English `[nt:]` goes in when the TSV rows are reclassed `+` and the Latin re-injected (adding it now breaks note parity): n556 VL 5 (E's red-letter rubric, 1035 banner), n556 VL 8 (E's capitula rubric), n555 VL 9 (*Male E aliosque*). Wording in `HARMONISE-R1.md`.
+
+## Harmonisation R2 (2026-12-09)
+No `[gr:]` added, removed or reworded in S1a's range. Text changes (no negation touched): 0002 1033A *ut aestimatur* "as is reckoned" → "as is esteemed" (§ R3 *aestimo*); 0002 1032B *ut arbitror* "as I judge" → "as I reckon" (*arbitror* "reckon", § R4); 0002 1031B *diligitis* "love [them]" → "cherish [them]" (§ R3 *diligere*). Detail: `translate/eriugena-versio-dionysii/HARMONISE-R2.md`.

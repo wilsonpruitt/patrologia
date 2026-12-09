@@ -79,7 +79,7 @@ Weighed and **not** fired, so that the line is visible:
 - *unitas* "unity"; *unificus* "unifying"; *adunare* "make one"; *coadunare* "co-unify"; *discretio* "distinction"; *processio* "procession".
 - *Divinitas* / *divinitas* "Divinity / divinity", kept apart from *Deitas* / *deitas* "Deity / deity" (capitals as printed).
 - *animus* and *mens* both "mind" (E3); *anima* "soul".
-- *occultus* "hidden", *arcanus* "secret", *ineffabilis* "ineffable", *ignotus* / *incognitus* "unknown".
+- *occultus* "hidden", *arcanus* "secret", *ineffabilis* "ineffable", *ignotus* "unknown" / *incognitus* "uncognised" (§ R2-c; harmoniser R2 changed the seven *incognitus* sites).
 - *laudo* "praise", *hymnus / hymnologia / hymnodia* "hymn / hymnology / hymnody", kept apart.
 - Timothy is singular throughout ("thou"); *o bone Thimothee* (spelled so in the Latin) is "O good Timothy".
 - Punctuation as printed (Pattern 8): the stray points at 1118B and 1119A are kept, and at 1121B the missing point is not supplied. Three question marks added in draft at 1119C–1120A were removed to match the Latin's points. The 1127D–1128A parenthesis is printed as dashes and is rendered with dashes.
@@ -105,3 +105,11 @@ Weighed and **not** fired, so that the line is visible:
 **The Scripture-locator proposals above are confirmed** (§ R1): *Eccle./Eccles.* XVIII, XXIV, XLIII can only be Ecclesiasticus (Ecclesiastes has twelve chapters), and the English says so; "Kings" with the Vulgate count, Psalms as printed, *Apoc.* Revelation; slips carried.
 
 **Held for the integrator (`vl-prose`):** n594 VL 7 and VL 8, codex E's title and capitula rubric sentences, Latin still plain `vl`; English `[nt:]` wording in `HARMONISE-R1.md`.
+
+## Harmonisation R2 (2026-12-09)
+| chunk | PL | PG 3 | change | `[gr:]` |
+|---|---|---|---|---|
+| 0025 | 1113 (CH. I head) | 585A | **reworded** to the standing form: *interpretatio* … "renders σκοπός, "aim", throughout this work" | 0 |
+| 0029 | 1128A | 684B | **reworded**: "the Greek has known, the Latin uncognised" (was "unknown"; § R2-c) | 0 |
+
+Text changes (no negation touched): *incognitus/superincognitus* "unknown/super-unknown" → "uncognised/super-uncognised" (1116A, 1116B, 1116C ×2, 1121C, 1124B, 1128A; § R2-c); *aestimo* "I judge"/"judge"/"as is thought" → "esteem" (1120A, 1120C ×2, 1127D); *arbitror* "think"/"judging" → "reckon"/"reckoning" (1121B, 1122A, 1127A); *universitas* "universality" → "totality" (1126A); *quies* "rest" → "repose" (1115C).
