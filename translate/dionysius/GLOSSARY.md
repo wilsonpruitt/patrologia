@@ -413,3 +413,4 @@ beneficent · ἀγαθουργικῶς / ἀγαθουργῶς beneficently �
 | ὁμοταγής | of the same order | |
 | οἱ ἐν μετανοίᾳ | the penitents (§ 13) | |
 Every other rendering in the four reports is accepted as listed there and binds DN/Ep. where the word recurs. ἀναλλοιώτως: S2's "unchangeably" becomes "unalterably" (ἀπαράλλακτος keeps "unchanged / unchangeably").
+- Post-harmonisation (coordinator): ἀποκαλύπτω = "reveal", but with a covering as its object (veils, vestments) **"draw off"** (eh-004 p0214.36, eh-007 p0238.14) · εὐαγής **devout** (εὐαγῶς devoutly) · ὁμοτρόπως "in like manner" stands (ὁμοίως "likewise") · ἀποπλήρωσις of a person filled = "replenishment", of a thing "fulfilment" (as the verb).
