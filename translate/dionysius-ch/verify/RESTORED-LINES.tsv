@@ -1,0 +1,33 @@
+page	line	text	how
+p-0060	0 (before line 1)	ΤΟΥ ΕΝ ΑΓΙΟΙΣ	plate read 2026-12-08: first title line, never segmented by Kraken (kt-lost blind spot); NOT inserted in text/ (no renumbering): the title block is hand-set at build (MT precedent)
+p-0060	0	ΔΙΟΝΥΣΙΟΥ ΑΡΕΟΠΑΓΙΤΟΥ	kt-lost BODY y=802 «ΔΙΟΝΓΣΙΟΥ ΑΡΕΟΠΑΓΙΤΟΗ» (xml line, never reached text/); plate read
+p-0060	0	ΠΕΡΙ	plate read: small caps, never segmented
+p-0060	0	ΤΗΣ ΟΥΡΑΝΙΑΣ ΙΕΡΑΡΧΙΑΣ	kt-lost BODY y=1298 «ΤΗΣ ΟΥΡΑΝΙΑΣ ΙΕΡΑΡΧΙΑΣ» (xml line lost); the plate prints footnote call 19 between ΟΥΡΑΝΙΑΣ and ΙΕΡΑΡΧΙΑΣ (variant 19 «Ch. οὐρανίου»)
+p-0163	41 (INSERTED in checked/)	ΚΕΦΑΛΑΙΟΝ ΙΕʹ.	chapter head of CH 15: Kraken segmented the xml lines (y=4740…6268) but Kraken classed the whole title block as footnote region so only 3 of 18 reached text/ (lines 41-43 were «Τ», «δές, τί τὸ ἀετοειδές…», «τίνα τὰ ἄρματα…»). INSERTED into raw/kraken/dionysius-ch/checked/p-0163.txt, replacing old lines 41-43: new lines 41 (head) and 42-58 (title, 17 printed lines, plate-read word by word); old lines 44-46 (foot junk) are now 59-61, outside the span. ruled/ and text/ untouched.
+p-0163	42	Τίνες αἱ μορφωτικαὶ τῶν ἀγγελικῶν δυνάμεων	plate read 2026-12-08 (xml line y=4915); INSERTED in checked/
+p-0163	43	εἰκόνες, τί τὸ πυρῶδες, τί τὸ ἀνθρωποειδὲς,	plate read 2026-12-08 (xml line y=5005); INSERTED in checked/
+p-0163	44	τίνες οἱ ὀφθαλμοὶ, τίνες αἱ ῥῖνες, τίνα τὰ	plate read 2026-12-08 (xml line y=5095); INSERTED in checked/
+p-0163	45	ὦτα, τίνα τὰ στόματα, τίς ἡ ἁφή, τίνα τὰ	plate read 2026-12-08 (xml line y=5176); INSERTED in checked/
+p-0163	46	βλέφαρα, τίνες αἱ ὀφρύες, τίς ἡ ἀκμὴ, τίνες	plate read 2026-12-08 (xml line y=5262); INSERTED in checked/
+p-0163	47	οἱ ὀδόντες, τίνες οἱ ὦμοι, τίνες αἱ ὠλέναι καὶ	plate read 2026-12-08 (xml line y=5340); INSERTED in checked/
+p-0163	48	αἱ χεῖρες, τίς ἡ καρδία, τίνα τὰ στήθη, τίνα	plate read 2026-12-08 (xml line y=5422); INSERTED in checked/
+p-0163	49	τὰ νῶτα, τίνες οἱ πόδες, τίνα τὰ πτερά, τίς ἡ	plate read 2026-12-08 (xml line y=5512); INSERTED in checked/
+p-0163	50	γυμνότης, τίς ἡ ἀμφίασις, τίς ἡ λαμπρὰ ἐσθὴς,	plate read 2026-12-08 (xml line y=5590); INSERTED in checked/
+p-0163	51	τίς ἡ ἱερατική, τίνες αἱ ζῶναι, τίνες αἱ ῥάβδοι,	plate read 2026-12-08 (xml line y=5675); INSERTED in checked/
+p-0163	52	τίνα τὰ δόρατα, τίνες αἱ πέλυκες, τίνα τὰ	plate read 2026-12-08 (xml line y=5750); INSERTED in checked/
+p-0163	53	γεωμετρικὰ σχοινία, τίνες οἱ ἄνεμοι, τίνες	plate read 2026-12-08 (xml line y=5851); INSERTED in checked/
+p-0163	54	αἱ νεφέλαι, τίς ὁ χαλκός, τί τὸ ἤλεκτρον, τίνες	plate read 2026-12-08 (xml line y=5925); INSERTED in checked/
+p-0163	55	οἱ χοροὶ, τίνες οἱ κρότοι, τίνες αἱ χρόαι τῶν	plate read 2026-12-08 (xml line y=6003); INSERTED in checked/
+p-0163	56	διαφόρων λίθων, τί τὸ λεοντοειδὲς, τί τὸ βοοει-	plate read 2026-12-08 (xml line y=6096); INSERTED in checked/
+p-0163	57	δὲς, τί τὸ ἀετοειδὲς, τίνες οἱ ἵπποι, τίνες αἱ διαφοραὶ τῶν ἱππείων χρωμάτων, τίνες οἱ ποταμοὶ,	plate read 2026-12-08 (xml line y=6174); INSERTED in checked/
+p-0163	58	τίνα τὰ ἅρματα, τίνες οἱ τροχοὶ, τίς ἡ λεγομένη χαρὰ τῶν ἀγγέλων.	plate read 2026-12-08 (xml line y=6268); INSERTED in checked/
+p-0086	y=5998	aασώτας, ; θέασος	kt-lost BODY line OUTSIDE every span (running head, Pachymeres paraphrase, variae-lectiones line, or the EH title on p185): not restored
+p-0102	y=79	S. ΔΙΟΝΥSΗ ΛΒΕΟΡΑΣΙΤΑΕ	kt-lost BODY line OUTSIDE every span (running head, Pachymeres paraphrase, variae-lectiones line, or the EH title on p185): not restored
+p-0111	y=5579	vἀντεχομένας, ιδ	kt-lost BODY line OUTSIDE every span (running head, Pachymeres paraphrase, variae-lectiones line, or the EH title on p185): not restored
+p-0124	y=6434	ι ἀρχιδύναμος	kt-lost BODY line OUTSIDE every span (running head, Pachymeres paraphrase, variae-lectiones line, or the EH title on p185): not restored
+p-0125	y=6627	i. Διὰ τοῦτο τὴν ἀκοὴν τὴν δι´ ἄλλου εἰς ἄλλον	kt-lost BODY line OUTSIDE every span (running head, Pachymeres paraphrase, variae-lectiones line, or the EH title on p185): not restored
+p-0153	y=6737	»τελεσιουργῶν, .	kt-lost BODY line OUTSIDE every span (running head, Pachymeres paraphrase, variae-lectiones line, or the EH title on p185): not restored
+p-0158	y=6730	Δειi Pαττίσίρατ́ο qοοαίς εκριατίοοι	kt-lost BODY line OUTSIDE every span (running head, Pachymeres paraphrase, variae-lectiones line, or the EH title on p185): not restored
+p-0173	y=2322	ἄσχετον ,ε ἀκρά-	kt-lost BODY line OUTSIDE every span (running head, Pachymeres paraphrase, variae-lectiones line, or the EH title on p185): not restored
+p-0185	y=1859	ΛΙΟΝΓΣΙΟΥ ΑΡΕΟΠΑΓΙΤΟΝ	kt-lost BODY line OUTSIDE every span (running head, Pachymeres paraphrase, variae-lectiones line, or the EH title on p185): not restored
+p-0185	y=3206	ΔΙΟΝΥSΗ ΑRΕΟΡΑΣΙΤΑΕ	kt-lost BODY line OUTSIDE every span (running head, Pachymeres paraphrase, variae-lectiones line, or the EH title on p185): not restored

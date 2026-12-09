@@ -44,6 +44,7 @@ WORKS = {  # work -> (column map, copyA djvu xml)
     'maximus-vita': ('data/pg-column-maps/pg090.json', 'raw/pg090/090_djvu.xml'),  # Kraken base, PG 90 pp. 37–58:23 (Vita ac certamen BHG 1234, 2026-12-07); witness myriobiblos vita.html; p37 right edge clipped, p39 smeared
     # PG 3 Dionysius: no djvu XML on disk (raw/pg-djvu/003.txt has no coordinates), so no Latin witness in the scaffold; Greek side + column map only (2026-12-08)
     'dionysius-mt': ('data/pg-column-maps/pg003.json', None),  # Kraken base, PG 3 pdf pp. 499–532 (De mystica theologia), copied from raw/kraken/pg-003
+    'dionysius-ch': ('data/pg-column-maps/pg003.json', None),  # Kraken base, PG 3 pdf pp. 60–185 (De caelesti hierarchia), copied from raw/kraken/pg-003 (2026-12-08)
 }
 
 SRC = None
