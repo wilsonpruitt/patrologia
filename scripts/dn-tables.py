@@ -101,6 +101,24 @@ for (p1, l1, p2, l2) in ITAL:
 assert rawline(491, 45).endswith('ἀποκα-') and rawline(492, 1).startswith('\u0314μῃς')
 add(491, 45, 'ἀποκα-', 'ἀποκά-', 'plate read at build: the line ends «ἀποκά-» (acute on κά)')
 add(492, 1, '\u0314μῃς', 'μῃς', 'plate read at build: the stray combining rough breathing before μῃς is the gutter blot of band A, not a breathing (it made «ἀποκἁμῃς»)')
+# call marks Kraken read as glyphs (translate/dionysius-dn/CALL-GLYPHS.md; the Letters' pattern in ep-tables.py): Migne prints each variant call as a small superscript numeral
+# after a word; Kraken read them as »/ʃ/«/v/᾿ glued to the word, and the gutter band letters (C, D, A, B) and a stray Latin q the same way. None is Greek: each is stripped on the
+# Greek column (the plate-checked 'a' rows; 41 built » ʃ « minus the printed quotation pair «Ἐν ὕλῃ … ὕλη·» at p0365.1-2, which stays).
+CALLGLYPH = [
+ (294, 6, 'ἀγνωσία»', 'ἀγνωσία'), (294, 22, 'ἀοριστίαʃ', 'ἀοριστία'), (294, 29, 'αὐτὴ»', 'αὐτὴ'), (295, 26, 'παρακινουμένωνʃ', 'παρακινουμένων'),
+ (298, 39, 'ἀρχηγικὴ»', 'ἀρχηγικὴ'), (318, 33, 'ἀνατίθεσθαι».', 'ἀνατίθεσθαι.'), (319, 8, 'βιάσαιντο«η,', 'βιάσαιντο,'), (321, 10, 'οὐδενὶ»', 'οὐδενὶ'),
+ (321, 12, 'πολλὰ»', 'πολλὰ'), (321, 20, 'ἑκάστῳ»', 'ἑκάστῳ'), (325, 15, 'δὲ᾿', 'δὲ'), (325, 23, 'προσαγωγῇ»,', 'προσαγωγῇ,'), (325, 44, ',)»', ',)'),
+ (340, 23, '«τῆς', 'τῆς'), (342, 17, 'συνησθήμεθαʃ,', 'συνησθήμεθα,'), (342, 19, 'ῥητὰ»', 'ῥητὰ'), (347, 11, 'εἶναι»', 'εἶναι'), (348, 11, 'ἀναγωγικαὶ»', 'ἀναγωγικαὶ'),
+ (350, 25, 'ὄνταv,', 'ὄντα,'), (351, 4, 'αὐτὰς»', 'αὐτὰς'), (351, 11, 'περιέχουσαʃ', 'περιέχουσα'), (351, 25, 'θεολόγωνʃ', 'θεολόγων'), (353, 32, 'ἓν»,', 'ἓν,'),
+ (353, 47, 'τελικὴ»,', 'τελικὴ,'), (354, 9, 'ὁμοταγῶν»,', 'ὁμοταγῶν,'), (358, 22, 'τἀγαθοῦ»,', 'τἀγαθοῦ,'), (360, 31, 'δὲ»', 'δὲ'), (360, 51, 'ἐπὶ»', 'ἐπὶ'),
+ (363, 46, 'συγγίνονται»', 'συγγίνονται'), (410, 30, 'ʃἄλλων', 'ἄλλων'), (410, 45, 'προῦφέστηκεʃ,', 'προῦφέστηκε,'), (413, 5, 'ἕνωσινv,', 'ἕνωσιν,'),
+ (429, 6, 'ροῦ»,', 'ροῦ,'), (429, 18, 'γὰρ᾿', 'γὰρ'), (434, 10, 'ἡ᾿', 'ἡ'), (435, 1, '-A', '-'), (435, 44, 'τοῦ-«', 'τοῦ-'), (446, 24, 'ἀπειραγάθου»', 'ἀπειραγάθου'),
+ (446, 44, 'φυλάττειʃ·', 'φυλάττει·'), (456, 11, 'q,Βἁπάντων', 'ἁπάντων'), (469, 9, 'ἐπιβάλλουσα»', 'ἐπιβάλλουσα'), (469, 11, 'ἀλύτου»', 'ἀλύτου'), (470, 12, 'αἰῶνός»', 'αἰῶνός'),
+ (475, 29, 'ἐπισκοπήσωμεν».', 'ἐπισκοπήσωμεν.'), (477, 14, 'εργήσωμεν»,', 'εργήσωμεν,'), (491, 37, '«προσυπακούειν', 'προσυπακούειν'),
+]
+for p, i, a, b in CALLGLYPH:
+    assert nfc(rawline(p, i)).count(nfc(a)) == 1, (p, i, a, rawline(p, i))
+    add(p, i, a, b, 'call mark / gutter blob read as a glyph (superscript variant call, band letter or stray Latin letter on the plate), not Greek: stripped (CALL-GLYPHS.md)')
 for r in NEW: assert (int(r['page'][2:]), int(r['line'])) in inrange
 with open(pf, 'w') as o:
     o.write('page\tline\tfrom\tto\tsource\n')

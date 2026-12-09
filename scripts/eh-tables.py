@@ -87,6 +87,10 @@ for (p1, l1, p2, l2) in ITAL:
     a = cur(p1, l1, NEW); b = cur(p2, l2, NEW)
     if (p1, l1) == (p2, l2): add(p1, l1, a, '*' + a + '*', 'plate italic: title / section head (one line)')
     else: add(p1, l1, a, '*' + a, 'plate italic: title (opens)'); add(p2, l2, b, b + '*', 'plate italic: title (closes)')
+# the two variant calls Kraken read as «»» (plate: superscript numerals after θεοπαραδότως and θεώσεως; translate/dionysius-dn/CALL-GLYPHS.md)
+for p, i, a, b in ((189, 9, 'δότως»', 'δότως'), (268, 39, 'θεώσεως»', 'θεώσεως')):
+    assert nfc(rawline(p, i)).count(nfc(a)) == 1, (p, i, a)
+    add(p, i, a, b, 'call mark read as a glyph (superscript variant call on the plate), not Greek: stripped (translate/dionysius-dn/CALL-GLYPHS.md)')
 for r in NEW: assert (int(r['page'][2:]), int(r['line'])) in inrange
 with open(pf, 'w') as o:
     o.write('page\tline\tfrom\tto\tsource\n')
