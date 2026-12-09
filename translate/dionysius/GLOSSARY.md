@@ -646,3 +646,66 @@ in the same English are not repeated unless a stint listed them with a gloss wor
 δικαίωμα "ordinance" (now "statute", § 15).
 
 **§ 16 addenda (coordinator, after the blind fixes):** ἀθέατος **unseeable** (ἀειδής unbeheld, ἀφανής unseen) · τελειόω with a thing as object **complete** (a person: make perfect), as τελέω in § 12 · κληροδοσία lot-giving and εὐοσμία sweet smell confirmed · p0251.10 εἰς: the fixer's construal (ellipsis of νόησιν, εἰς governing θεομίμητον ἕξιν, T note) accepted · p0284.06: c5.90 προστιθέντα followed (§ 16 (i)).
+
+## 18. DN rulings, before the first stint (Opus coordinator, 2026-12-09; `translate/dionysius-dn/CENSUS.md`)
+
+Binding on every DN stint. Live usage already fixed in MT/CH/EH stands: ἑνοειδής **one-formed**, πρόνοια **providence**, πρόοδος **procession**, αὐτο- + adjective/verb **self-** (αὐτοτελής self-perfect).
+
+**Owed rows from §§ 1, 4 and 11, now ruled:** αἰώνιος **everlasting** · αἰών **aeon** · ἀΐδιος **perpetual** · χρόνος time; at DN 10.2–3, where the argument turns on the αἰών family, a T note gives the Greek and says that "everlasting" and "aeon" render one family · μονάς **monad** · ἑνάς **henad** · δυάς dyad · τριάς (number) **triad**, but ἡ Τριάς of God **Trinity** · τρισυπόστατος **of three hypostases** · ὑπόστασις of the Trinity **hypostasis**, otherwise **subsistence** (§ 15) · μονοειδής **single-formed** · πολυειδής many-formed · τὸ ἕν of God **the One** (§ 16).
+
+**Names and their families (DN's own subject; one English each):**
+| Greek | English | note |
+|---|---|---|
+| τἀγαθόν; ἀγαθότης; ἀγαθωνυμία | **the Good**; goodness; the name "Good" | |
+| τὸ καλόν; κάλλος; καλλονή | **the Beautiful**; beauty; loveliness | DN 4.7 sets τὸ καλόν against κάλλος: keep both visible |
+| ζῆλος; ζηλωτής | **zeal**; **zealous** | God ζηλωτής: T note that English Bibles say "jealous" |
+| τὸ ὄν (name of God); ὁ ὤν; τὰ ὄντα; τὸ εἶναι | **Being** (cap. as a name); **He Who Is**; **beings**; **being** / **to be** | where τὸ ὄν and τὸ εἶναι stand together render τὸ εἶναι "to be" and say so in a T note at first use |
+| οὐσιοποιός; οὐσιώδης; οὐσιόω | essence-making; essential; give essence (pass. be given essence) | |
+| αὐτο- + abstract noun | **X-itself**, hyphenated, capitalised as a name: Being-itself, Life-itself, Wisdom-itself, Power-itself, Goodness-itself, Equality-itself, Likeness-itself, Peace-itself, Deity-itself | DN 11.6 is the argument: keep every one |
+| ζωή; ζάω; ζῷον; ζωοποιός; ζωτικός; ὑπέρζωος | **life**; live; **living creature**; life-giving; vital; super-living | -αρχ- compounds (ζωαρχικός, εἰρηναρχία) follow § 5's "source" pattern; the stint proposes |
+| σοφία; ὑπέρσοφος; νοῦς; Λόγος | wisdom; super-wise; mind; **Word** (as a name; T note at DN 7.4 where it is etymologised as reason) | λόγος otherwise § 4 |
+| ἀλήθεια; ἀληθής | truth; true | |
+| πίστις; πιστεύω | faith; believe | |
+| δύναμις (as a name); δυνατός; ἀδύνατος; ἀδυναμία; δυνάστης | **Power**; possible / able by sense; impossible / powerless by sense; **powerlessness**; **Sovereign** (1 Tim 6.15) | |
+| δικαιοσύνη; σωτηρία; σῴζω; διασῴζω; ἀπολύτρωσις; λυτρόω | justice (§ 13); salvation; save; **preserve**; **redemption**; redeem | σωστικός preserving (§ 16) |
+| εἰρήνη; εἰρηνικός; εἰρηνοποιός | **peace**; peaceable; peace-making | |
+| μέγας; μέγεθος; μικρός; μικρότης | great; **greatness**; small; smallness | |
+| ταὐτόν; ταὐτότης; ἕτερον; ἑτερότης; ἑτεροίωσις | **the Same**; **sameness**; **the Other**; **otherness**; **alteration** | DN 9 |
+| ὅμοιον; ὁμοιότης; ἀνόμοιος | the Like; likeness; unlike | |
+| ἴσον; ἰσότης; ἄνισος; ἀνισότης | equal; **equality**; unequal; **inequality** | |
+| στάσις; κίνησις; κινέω; ἀκίνητος | **rest**; **motion**; move; unmoved | ἀεικίνητος ever-moving (§ 10) |
+| παντοκράτωρ; παντοκρατορικός; κρατέω | **Almighty**; almighty; **hold** / prevail by sense | T note at DN 10.1, where the name is derived from holding all |
+| παλαιὸς ἡμερῶν; παλαιότης | **Ancient of Days**; **ancientness** | |
+| ἄπειρος; ἀπειρία; ἀόριστος; ἀπεριόριστος; ἀπειροδύναμος | **infinite**; infinity; **indefinite**; **unbounded**; of infinite power | |
+| ἀόρατος; ὁρατός | invisible; visible | ἀειδής unbeheld, ἀθέατος unseeable, ἀφανής unseen (§ 16) |
+
+**Evil (DN 4.18–35):**
+| Greek | English | note |
+|---|---|---|
+| τὸ κακόν; κακός; κακία; κακύνω | **evil**; evil (of persons "the evil"); **wickedness**; make evil (pass. become evil) | never "bad" for the noun |
+| στέρησις; ἔλλειψις; ἐλλείπω | **privation**; **deficiency**; fall short | |
+| ἀσθένεια; ἀσθενής | **weakness**; weak | |
+| φθορά; φθείρω; φθαρτός; ἄφθαρτος; ἀφθαρσία | **corruption**; corrupt; corruptible; incorruptible; incorruption | |
+| ὕλη; ὑλικός; ἄϋλος; σῶμα | **matter**; material; immaterial; body | |
+| δαίμων; δαιμόνιος | **demon**; demonic | |
+| ἀπορία; ἀπορέω | difficulty; be at a loss | |
+
+**Cause, procession, cohesion:**
+| Greek | English | note |
+|---|---|---|
+| πρόοδος; πρόειμι; προάγω | **procession**; **proceed**; bring forth | |
+| πρόνοια; προνοέω; προνοητικός | **providence**; provide for; providential | |
+| ἕνωσις; ἡνωμένος; διάκρισις; διακεκριμένος | **union**; united; **distinction**; distinguished | DN 2 |
+| παράδειγμα | **paradigm** | DN 5.8 |
+| θέλημα; βούλησις; βούλομαι; προαίρεσις; αὐτεξούσιος | **will**; **volition**; wish; **choice**; self-determining | |
+| γένεσις; γίνομαι; κτίσις; κτίζω; δημιουργός | **generation**; come to be; **creation**; create; **Maker** | |
+| ποιέω; ποιητικός | make / do by sense; **productive** | |
+| συνέχω; συνοχή; συνεκτικός; συνάγω; σύνδεσμος | **hold together**; **cohesion**; cohesive; gather; bond | |
+| ἁρμονία; συμφωνία; ὁμόνοια; φιλία; κοινωνία | harmony; concord; like-mindedness; friendship; communion | |
+| ἐξῃρημένος; ἐξῄρηται | **set apart**; is set apart | never "transcendent" (ὑπερ- owns super-) |
+| προέχω; προλαμβάνω | **hold beforehand**; **take beforehand** | |
+| ἥλιος; ἀριθμός | sun; number | |
+
+**Persons and books:** Ἱερόθεος **Hierotheus**, "our illustrious guide" as the Greek has it; his works italic: *Theological Elements* (Θεολογικαὶ στοιχειώσεις), *Hymns of Eros* (Ἐρωτικοὶ ὕμνοι). The headings Migne prints over the quotations from Hierotheus (p0323.26, p0357.6/16/33) are part of the text and are translated as headings. Dionysius's own books as § 6.
+
+Any recurring word not here or in §§ 1–17: choose, keep it, list it in the report.

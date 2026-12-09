@@ -1,12 +1,12 @@
 {
  "volume": 3,
  "file": "raw/pg-pdf/003.pdf",
- "work": "dionysius-mt (De mystica theologia, pdf pp. 499–532 added 2026-12-08); dionysius-ch (De caelesti hierarchia, pdf pp. 60-185 added 2026-12-08); dionysius-eh (De ecclesiastica hierarchia, pdf pp. 185-292 added 2026-12-08)",
+ "work": "dionysius-mt (De mystica theologia, pdf pp. 499–532 added 2026-12-08); dionysius-ch (De caelesti hierarchia, pdf pp. 60-185 added 2026-12-08); dionysius-eh (De ecclesiastica hierarchia, pdf pp. 185-292 added 2026-12-08); dionysius-dn (De divinis nominibus, pdf pp. 293-498 added 2026-12-09)",
  "colRange": [
   119,
   1064
  ],
- "method": "PG 3 law (translate/dionysius/SCOPE-FACTS.md, checked against every printed running head p6-p596): pdf page p carries cols 2p-1 / 2p from p5 (9/10) to p596 (1191/1192); no duplicate leaves, no missing columns. Greek side: LEFT on odd pdf pages, RIGHT on even (colLeft mod 4 == 1 -> left). THIS FILE lists only the Mystical Theology pages, pdf 499-532 = cols 997-1064. 2026-12-08: the corner column numbers of all 34 pages were read at the plate (600 dpi render; running heads 997/998 ... 1063/1064) and agree with the law, no duplicate leaf, no swap; the Greek side was checked against the Calfa-YOLO region boxes (MainText_ColGreek) on the 24 pages that have a Greek column (499-501, 507-520, 522-524, 529-532: all LEFT on odd, RIGHT on even) and by eye at the plate on 499, 500, 501, 513, 516, 517, 520, 523, 524 (the Dionysian pages); pdf 502-506, 521, 525-528 are Latin-only notes pages (Corderius's ADNOTATIONES) with no Greek column and take the law. Pages are listed 1:1 with the pdf. 2026-12-08 (CH setup): pdf pp. 60-185 = cols 119-370 added. The corner column numbers of ALL 126 pages were read at the plate (133 ppi render, top corners; 119/120 ... 369/370): the law 2p-1/2p holds on every page, no duplicate leaf, no missing leaf, no swap in this range. Greek side LEFT on odd, RIGHT on even, checked by the region boxes on the 122 pages that have a Greek region (117 agree; 5 ties/odd boxes on pp84, 89, 138, 163, 170 are chapter-head pages or a Greek quotation in Cordier's notes, read by eye at the plate: all follow the law) and by eye on every Dionysian page. Pdf 63, 74, 75, 92, 93, 138 are Latin-only notes pages (Corderius's ADNOTATIONES, no Greek column; p75 and p138 carry only the Greek head of the following paraphrase at the foot / a quoted line). p185 carries the end of Pachymeres's CH 15 paraphrase and the start of EH (col 369-370, 'DE ECCLES. HIERARCH., CAP. I'). The 'content' field marks the 48 pages that carry Dionysius's own text of CH. 2026-12-08 (EH setup): pdf pp. 186-292 = cols 371-584 added (p185 is shared with CH and was only re-labelled). The corner column numbers of all 108 EH pages (185-292) were read at the plate (100 dpi strips of the running heads, 369/370 ... 583/584): the law 2p-1/2p holds on every page, no duplicate leaf, no missing leaf, no swap. Greek side LEFT on odd, RIGHT on even: the region boxes agree on every page that has a Greek region (all 103 pages that have a Greek region agree by majority; the other 5, Latin-only, have none), and every Dionysian page was read by eye. Latin-only notes pages (Corderius's ADNOTATIONES, no Greek column, no text/ lines): 190, 203, 204, 224, 259. Pages 205, 225, 244, 260, 270 carry Cordier's notes (Latin) above and the start of a Pachymeres paraphrase at the foot; every other non-Dionysian page is paraphrase from the top (191 opens with the PARAPHRASIS heading under the running head). The 'content' field also marks the Dionysian pages of EH (p185 from line 8, 186-189, 196-202, 212-223, 236-243, 250-258, 265-269, 276-285).",
+ "method": "PG 3 law (translate/dionysius/SCOPE-FACTS.md, checked against every printed running head p6-p596): pdf page p carries cols 2p-1 / 2p from p5 (9/10) to p596 (1191/1192); no duplicate leaves, no missing columns. Greek side: LEFT on odd pdf pages, RIGHT on even (colLeft mod 4 == 1 -> left). THIS FILE lists only the Mystical Theology pages, pdf 499-532 = cols 997-1064. 2026-12-08: the corner column numbers of all 34 pages were read at the plate (600 dpi render; running heads 997/998 ... 1063/1064) and agree with the law, no duplicate leaf, no swap; the Greek side was checked against the Calfa-YOLO region boxes (MainText_ColGreek) on the 24 pages that have a Greek column (499-501, 507-520, 522-524, 529-532: all LEFT on odd, RIGHT on even) and by eye at the plate on 499, 500, 501, 513, 516, 517, 520, 523, 524 (the Dionysian pages); pdf 502-506, 521, 525-528 are Latin-only notes pages (Corderius's ADNOTATIONES) with no Greek column and take the law. Pages are listed 1:1 with the pdf. 2026-12-08 (CH setup): pdf pp. 60-185 = cols 119-370 added. The corner column numbers of ALL 126 pages were read at the plate (133 ppi render, top corners; 119/120 ... 369/370): the law 2p-1/2p holds on every page, no duplicate leaf, no missing leaf, no swap in this range. Greek side LEFT on odd, RIGHT on even, checked by the region boxes on the 122 pages that have a Greek region (117 agree; 5 ties/odd boxes on pp84, 89, 138, 163, 170 are chapter-head pages or a Greek quotation in Cordier's notes, read by eye at the plate: all follow the law) and by eye on every Dionysian page. Pdf 63, 74, 75, 92, 93, 138 are Latin-only notes pages (Corderius's ADNOTATIONES, no Greek column; p75 and p138 carry only the Greek head of the following paraphrase at the foot / a quoted line). p185 carries the end of Pachymeres's CH 15 paraphrase and the start of EH (col 369-370, 'DE ECCLES. HIERARCH., CAP. I'). The 'content' field marks the 48 pages that carry Dionysius's own text of CH. 2026-12-08 (EH setup): pdf pp. 186-292 = cols 371-584 added (p185 is shared with CH and was only re-labelled). The corner column numbers of all 108 EH pages (185-292) were read at the plate (100 dpi strips of the running heads, 369/370 ... 583/584): the law 2p-1/2p holds on every page, no duplicate leaf, no missing leaf, no swap. Greek side LEFT on odd, RIGHT on even: the region boxes agree on every page that has a Greek region (all 103 pages that have a Greek region agree by majority; the other 5, Latin-only, have none), and every Dionysian page was read by eye. Latin-only notes pages (Corderius's ADNOTATIONES, no Greek column, no text/ lines): 190, 203, 204, 224, 259. Pages 205, 225, 244, 260, 270 carry Cordier's notes (Latin) above and the start of a Pachymeres paraphrase at the foot; every other non-Dionysian page is paraphrase from the top (191 opens with the PARAPHRASIS heading under the running head). The 'content' field also marks the Dionysian pages of EH (p185 from line 8, 186-189, 196-202, 212-223, 236-243, 250-258, 265-269, 276-285). 2026-12-09 (DN setup): pdf pp. 293-498 = cols 585-996 added (206 entries). The corner column numbers of all 206 pages were read at the plate: the law 2p-1/2p holds EXCEPT the four swapped leaves in DN ch.2 (scanDefects 'dn-ii-leaf-swap'): pdf 321 = cols 643/644, pdf 322 = 641/642, pdf 323 = 647/648, pdf 324 = 645/646; these four entries carry the TRUE columns and a 'readKey' (= the pdf slot they occupy in reading order: 321->322, 322->321, 323->324, 324->323); READING ORDER 320, 322, 321, 324, 323, 325, i.e. sort by (readKey if present else pdfPage). Greek side by the TRUE column (colLeft mod 4 == 1 -> left): p321 (643) RIGHT, p322 (641) LEFT, p323 (647) RIGHT, p324 (645) LEFT; the region boxes agree on every Greek-bearing page of 293-498 including the four swapped ones. CORRECTION: SCOPE-FACTS and the scanDefects note first said p321 LEFT; the plate and the region boxes put the Greek of p321 on the RIGHT (col 644). Latin-only notes pages (Corderius ADNOTATIONES, no Greek column, no text/ lines): 300-302, 327-328, 343, 369-373, 414-415, 438, 460, 471, 479. The 'content' field labels each page's roles by the SCOPE-FACTS D/N/P table (line numbers approximate).",
  "anchorsPlateVerified": false,
  "duplicateLeaves": [],
  "pages": [
@@ -1875,6 +1875,1658 @@
    "content": "Pachymeres paraphrase (EH ch. 7)"
   },
   {
+   "leaf": 292,
+   "pdfPage": 293,
+   "colLeft": 585,
+   "colRight": 586,
+   "greekSide": "left",
+   "content": "Dionysius, DN ch.1"
+  },
+  {
+   "leaf": 293,
+   "pdfPage": 294,
+   "colLeft": 587,
+   "colRight": 588,
+   "greekSide": "right",
+   "content": "Dionysius, DN ch.1"
+  },
+  {
+   "leaf": 294,
+   "pdfPage": 295,
+   "colLeft": 589,
+   "colRight": 590,
+   "greekSide": "left",
+   "content": "Dionysius, DN ch.1"
+  },
+  {
+   "leaf": 295,
+   "pdfPage": 296,
+   "colLeft": 591,
+   "colRight": 592,
+   "greekSide": "right",
+   "content": "Dionysius, DN ch.1"
+  },
+  {
+   "leaf": 296,
+   "pdfPage": 297,
+   "colLeft": 593,
+   "colRight": 594,
+   "greekSide": "left",
+   "content": "Dionysius, DN ch.1"
+  },
+  {
+   "leaf": 297,
+   "pdfPage": 298,
+   "colLeft": 595,
+   "colRight": 596,
+   "greekSide": "right",
+   "content": "Dionysius, DN ch.1"
+  },
+  {
+   "leaf": 298,
+   "pdfPage": 299,
+   "colLeft": 597,
+   "colRight": 598,
+   "greekSide": "left",
+   "content": "Dionysius, DN ch.1 / Corderius ADNOTATIONES (Latin) (from line ~48)"
+  },
+  {
+   "leaf": 299,
+   "pdfPage": 300,
+   "colLeft": 599,
+   "colRight": 600,
+   "greekSide": "right",
+   "content": "Corderius ADNOTATIONES (Latin only, no Greek column)"
+  },
+  {
+   "leaf": 300,
+   "pdfPage": 301,
+   "colLeft": 601,
+   "colRight": 602,
+   "greekSide": "left",
+   "content": "Corderius ADNOTATIONES (Latin only, no Greek column)"
+  },
+  {
+   "leaf": 301,
+   "pdfPage": 302,
+   "colLeft": 603,
+   "colRight": 604,
+   "greekSide": "right",
+   "content": "Corderius ADNOTATIONES (Latin only, no Greek column)"
+  },
+  {
+   "leaf": 302,
+   "pdfPage": 303,
+   "colLeft": 605,
+   "colRight": 606,
+   "greekSide": "left",
+   "content": "Corderius ADNOTATIONES (Latin)"
+  },
+  {
+   "leaf": 303,
+   "pdfPage": 304,
+   "colLeft": 607,
+   "colRight": 608,
+   "greekSide": "right",
+   "content": "Corderius ADNOTATIONES (Latin) (to line ~8) / Pachymeres paraphrase (DN ch.1) (from line ~8)"
+  },
+  {
+   "leaf": 304,
+   "pdfPage": 305,
+   "colLeft": 609,
+   "colRight": 610,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (DN ch.1)"
+  },
+  {
+   "leaf": 305,
+   "pdfPage": 306,
+   "colLeft": 611,
+   "colRight": 612,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (DN ch.1)"
+  },
+  {
+   "leaf": 306,
+   "pdfPage": 307,
+   "colLeft": 613,
+   "colRight": 614,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (DN ch.1)"
+  },
+  {
+   "leaf": 307,
+   "pdfPage": 308,
+   "colLeft": 615,
+   "colRight": 616,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (DN ch.1)"
+  },
+  {
+   "leaf": 308,
+   "pdfPage": 309,
+   "colLeft": 617,
+   "colRight": 618,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (DN ch.1)"
+  },
+  {
+   "leaf": 309,
+   "pdfPage": 310,
+   "colLeft": 619,
+   "colRight": 620,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (DN ch.1)"
+  },
+  {
+   "leaf": 310,
+   "pdfPage": 311,
+   "colLeft": 621,
+   "colRight": 622,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (DN ch.1)"
+  },
+  {
+   "leaf": 311,
+   "pdfPage": 312,
+   "colLeft": 623,
+   "colRight": 624,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (DN ch.1)"
+  },
+  {
+   "leaf": 312,
+   "pdfPage": 313,
+   "colLeft": 625,
+   "colRight": 626,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (DN ch.1)"
+  },
+  {
+   "leaf": 313,
+   "pdfPage": 314,
+   "colLeft": 627,
+   "colRight": 628,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (DN ch.1)"
+  },
+  {
+   "leaf": 314,
+   "pdfPage": 315,
+   "colLeft": 629,
+   "colRight": 630,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (DN ch.1)"
+  },
+  {
+   "leaf": 315,
+   "pdfPage": 316,
+   "colLeft": 631,
+   "colRight": 632,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (DN ch.1)"
+  },
+  {
+   "leaf": 316,
+   "pdfPage": 317,
+   "colLeft": 633,
+   "colRight": 634,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (DN ch.1)"
+  },
+  {
+   "leaf": 317,
+   "pdfPage": 318,
+   "colLeft": 635,
+   "colRight": 636,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (DN ch.1) (to line ~22) / Dionysius, DN ch.2 (from line ~22)"
+  },
+  {
+   "leaf": 318,
+   "pdfPage": 319,
+   "colLeft": 637,
+   "colRight": 638,
+   "greekSide": "left",
+   "content": "Dionysius, DN ch.2"
+  },
+  {
+   "leaf": 319,
+   "pdfPage": 320,
+   "colLeft": 639,
+   "colRight": 640,
+   "greekSide": "right",
+   "content": "Dionysius, DN ch.2"
+  },
+  {
+   "leaf": 320,
+   "pdfPage": 321,
+   "colLeft": 643,
+   "colRight": 644,
+   "greekSide": "right",
+   "readKey": 322,
+   "content": "Dionysius, DN ch.2  [LEAF SWAPPED in the scan: reading-order slot of pdf 322]"
+  },
+  {
+   "leaf": 321,
+   "pdfPage": 322,
+   "colLeft": 641,
+   "colRight": 642,
+   "greekSide": "left",
+   "readKey": 321,
+   "content": "Dionysius, DN ch.2  [LEAF SWAPPED in the scan: reading-order slot of pdf 321]"
+  },
+  {
+   "leaf": 322,
+   "pdfPage": 323,
+   "colLeft": 647,
+   "colRight": 648,
+   "greekSide": "right",
+   "readKey": 324,
+   "content": "Dionysius, DN ch.2  [LEAF SWAPPED in the scan: reading-order slot of pdf 324]"
+  },
+  {
+   "leaf": 323,
+   "pdfPage": 324,
+   "colLeft": 645,
+   "colRight": 646,
+   "greekSide": "left",
+   "readKey": 323,
+   "content": "Dionysius, DN ch.2  [LEAF SWAPPED in the scan: reading-order slot of pdf 323]"
+  },
+  {
+   "leaf": 324,
+   "pdfPage": 325,
+   "colLeft": 649,
+   "colRight": 650,
+   "greekSide": "left",
+   "content": "Dionysius, DN ch.2"
+  },
+  {
+   "leaf": 325,
+   "pdfPage": 326,
+   "colLeft": 651,
+   "colRight": 652,
+   "greekSide": "right",
+   "content": "Dionysius, DN ch.2 (to line ~20) / Corderius ADNOTATIONES (Latin) (from line ~20)"
+  },
+  {
+   "leaf": 326,
+   "pdfPage": 327,
+   "colLeft": 653,
+   "colRight": 654,
+   "greekSide": "left",
+   "content": "Corderius ADNOTATIONES (Latin only, no Greek column)"
+  },
+  {
+   "leaf": 327,
+   "pdfPage": 328,
+   "colLeft": 655,
+   "colRight": 656,
+   "greekSide": "right",
+   "content": "Corderius ADNOTATIONES (Latin only, no Greek column)"
+  },
+  {
+   "leaf": 328,
+   "pdfPage": 329,
+   "colLeft": 657,
+   "colRight": 658,
+   "greekSide": "left",
+   "content": "Corderius ADNOTATIONES (Latin) (to line ~9) / Pachymeres paraphrase (DN ch.2) (from line ~9)"
+  },
+  {
+   "leaf": 329,
+   "pdfPage": 330,
+   "colLeft": 659,
+   "colRight": 660,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (DN ch.2)"
+  },
+  {
+   "leaf": 330,
+   "pdfPage": 331,
+   "colLeft": 661,
+   "colRight": 662,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (DN ch.2)"
+  },
+  {
+   "leaf": 331,
+   "pdfPage": 332,
+   "colLeft": 663,
+   "colRight": 664,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (DN ch.2)"
+  },
+  {
+   "leaf": 332,
+   "pdfPage": 333,
+   "colLeft": 665,
+   "colRight": 666,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (DN ch.2)"
+  },
+  {
+   "leaf": 333,
+   "pdfPage": 334,
+   "colLeft": 667,
+   "colRight": 668,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (DN ch.2)"
+  },
+  {
+   "leaf": 334,
+   "pdfPage": 335,
+   "colLeft": 669,
+   "colRight": 670,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (DN ch.2)"
+  },
+  {
+   "leaf": 335,
+   "pdfPage": 336,
+   "colLeft": 671,
+   "colRight": 672,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (DN ch.2)"
+  },
+  {
+   "leaf": 336,
+   "pdfPage": 337,
+   "colLeft": 673,
+   "colRight": 674,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (DN ch.2)"
+  },
+  {
+   "leaf": 337,
+   "pdfPage": 338,
+   "colLeft": 675,
+   "colRight": 676,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (DN ch.2)"
+  },
+  {
+   "leaf": 338,
+   "pdfPage": 339,
+   "colLeft": 677,
+   "colRight": 678,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (DN ch.2)"
+  },
+  {
+   "leaf": 339,
+   "pdfPage": 340,
+   "colLeft": 679,
+   "colRight": 680,
+   "greekSide": "right",
+   "content": "Dionysius, DN ch.3"
+  },
+  {
+   "leaf": 340,
+   "pdfPage": 341,
+   "colLeft": 681,
+   "colRight": 682,
+   "greekSide": "left",
+   "content": "Dionysius, DN ch.3"
+  },
+  {
+   "leaf": 341,
+   "pdfPage": 342,
+   "colLeft": 683,
+   "colRight": 684,
+   "greekSide": "right",
+   "content": "Dionysius, DN ch.3 / Corderius ADNOTATIONES (Latin) (from line ~55)"
+  },
+  {
+   "leaf": 342,
+   "pdfPage": 343,
+   "colLeft": 685,
+   "colRight": 686,
+   "greekSide": "left",
+   "content": "Corderius ADNOTATIONES (Latin only, no Greek column)"
+  },
+  {
+   "leaf": 343,
+   "pdfPage": 344,
+   "colLeft": 687,
+   "colRight": 688,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (DN ch.3)"
+  },
+  {
+   "leaf": 344,
+   "pdfPage": 345,
+   "colLeft": 689,
+   "colRight": 690,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (DN ch.3)"
+  },
+  {
+   "leaf": 345,
+   "pdfPage": 346,
+   "colLeft": 691,
+   "colRight": 692,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (DN ch.3)"
+  },
+  {
+   "leaf": 346,
+   "pdfPage": 347,
+   "colLeft": 693,
+   "colRight": 694,
+   "greekSide": "left",
+   "content": "Dionysius, DN ch.4"
+  },
+  {
+   "leaf": 347,
+   "pdfPage": 348,
+   "colLeft": 695,
+   "colRight": 696,
+   "greekSide": "right",
+   "content": "Dionysius, DN ch.4"
+  },
+  {
+   "leaf": 348,
+   "pdfPage": 349,
+   "colLeft": 697,
+   "colRight": 698,
+   "greekSide": "left",
+   "content": "Dionysius, DN ch.4"
+  },
+  {
+   "leaf": 349,
+   "pdfPage": 350,
+   "colLeft": 699,
+   "colRight": 700,
+   "greekSide": "right",
+   "content": "Dionysius, DN ch.4"
+  },
+  {
+   "leaf": 350,
+   "pdfPage": 351,
+   "colLeft": 701,
+   "colRight": 702,
+   "greekSide": "left",
+   "content": "Dionysius, DN ch.4"
+  },
+  {
+   "leaf": 351,
+   "pdfPage": 352,
+   "colLeft": 703,
+   "colRight": 704,
+   "greekSide": "right",
+   "content": "Dionysius, DN ch.4"
+  },
+  {
+   "leaf": 352,
+   "pdfPage": 353,
+   "colLeft": 705,
+   "colRight": 706,
+   "greekSide": "left",
+   "content": "Dionysius, DN ch.4"
+  },
+  {
+   "leaf": 353,
+   "pdfPage": 354,
+   "colLeft": 707,
+   "colRight": 708,
+   "greekSide": "right",
+   "content": "Dionysius, DN ch.4"
+  },
+  {
+   "leaf": 354,
+   "pdfPage": 355,
+   "colLeft": 709,
+   "colRight": 710,
+   "greekSide": "left",
+   "content": "Dionysius, DN ch.4"
+  },
+  {
+   "leaf": 355,
+   "pdfPage": 356,
+   "colLeft": 711,
+   "colRight": 712,
+   "greekSide": "right",
+   "content": "Dionysius, DN ch.4"
+  },
+  {
+   "leaf": 356,
+   "pdfPage": 357,
+   "colLeft": 713,
+   "colRight": 714,
+   "greekSide": "left",
+   "content": "Dionysius, DN ch.4"
+  },
+  {
+   "leaf": 357,
+   "pdfPage": 358,
+   "colLeft": 715,
+   "colRight": 716,
+   "greekSide": "right",
+   "content": "Dionysius, DN ch.4"
+  },
+  {
+   "leaf": 358,
+   "pdfPage": 359,
+   "colLeft": 717,
+   "colRight": 718,
+   "greekSide": "left",
+   "content": "Dionysius, DN ch.4"
+  },
+  {
+   "leaf": 359,
+   "pdfPage": 360,
+   "colLeft": 719,
+   "colRight": 720,
+   "greekSide": "right",
+   "content": "Dionysius, DN ch.4"
+  },
+  {
+   "leaf": 360,
+   "pdfPage": 361,
+   "colLeft": 721,
+   "colRight": 722,
+   "greekSide": "left",
+   "content": "Dionysius, DN ch.4"
+  },
+  {
+   "leaf": 361,
+   "pdfPage": 362,
+   "colLeft": 723,
+   "colRight": 724,
+   "greekSide": "right",
+   "content": "Dionysius, DN ch.4"
+  },
+  {
+   "leaf": 362,
+   "pdfPage": 363,
+   "colLeft": 725,
+   "colRight": 726,
+   "greekSide": "left",
+   "content": "Dionysius, DN ch.4"
+  },
+  {
+   "leaf": 363,
+   "pdfPage": 364,
+   "colLeft": 727,
+   "colRight": 728,
+   "greekSide": "right",
+   "content": "Dionysius, DN ch.4"
+  },
+  {
+   "leaf": 364,
+   "pdfPage": 365,
+   "colLeft": 729,
+   "colRight": 730,
+   "greekSide": "left",
+   "content": "Dionysius, DN ch.4"
+  },
+  {
+   "leaf": 365,
+   "pdfPage": 366,
+   "colLeft": 731,
+   "colRight": 732,
+   "greekSide": "right",
+   "content": "Dionysius, DN ch.4"
+  },
+  {
+   "leaf": 366,
+   "pdfPage": 367,
+   "colLeft": 733,
+   "colRight": 734,
+   "greekSide": "left",
+   "content": "Dionysius, DN ch.4"
+  },
+  {
+   "leaf": 367,
+   "pdfPage": 368,
+   "colLeft": 735,
+   "colRight": 736,
+   "greekSide": "right",
+   "content": "Dionysius, DN ch.4 (to line ~36) / Corderius ADNOTATIONES (Latin) (from line ~36)"
+  },
+  {
+   "leaf": 368,
+   "pdfPage": 369,
+   "colLeft": 737,
+   "colRight": 738,
+   "greekSide": "left",
+   "content": "Corderius ADNOTATIONES (Latin only, no Greek column)"
+  },
+  {
+   "leaf": 369,
+   "pdfPage": 370,
+   "colLeft": 739,
+   "colRight": 740,
+   "greekSide": "right",
+   "content": "Corderius ADNOTATIONES (Latin only, no Greek column)"
+  },
+  {
+   "leaf": 370,
+   "pdfPage": 371,
+   "colLeft": 741,
+   "colRight": 742,
+   "greekSide": "left",
+   "content": "Corderius ADNOTATIONES (Latin only, no Greek column)"
+  },
+  {
+   "leaf": 371,
+   "pdfPage": 372,
+   "colLeft": 743,
+   "colRight": 744,
+   "greekSide": "right",
+   "content": "Corderius ADNOTATIONES (Latin only, no Greek column)"
+  },
+  {
+   "leaf": 372,
+   "pdfPage": 373,
+   "colLeft": 745,
+   "colRight": 746,
+   "greekSide": "left",
+   "content": "Corderius ADNOTATIONES (Latin only, no Greek column)"
+  },
+  {
+   "leaf": 373,
+   "pdfPage": 374,
+   "colLeft": 747,
+   "colRight": 748,
+   "greekSide": "right",
+   "content": "Corderius ADNOTATIONES (Latin) (to line ~9) / Pachymeres paraphrase (DN ch.4) (from line ~9)"
+  },
+  {
+   "leaf": 374,
+   "pdfPage": 375,
+   "colLeft": 749,
+   "colRight": 750,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (DN ch.4)"
+  },
+  {
+   "leaf": 375,
+   "pdfPage": 376,
+   "colLeft": 751,
+   "colRight": 752,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (DN ch.4)"
+  },
+  {
+   "leaf": 376,
+   "pdfPage": 377,
+   "colLeft": 753,
+   "colRight": 754,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (DN ch.4)"
+  },
+  {
+   "leaf": 377,
+   "pdfPage": 378,
+   "colLeft": 755,
+   "colRight": 756,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (DN ch.4)"
+  },
+  {
+   "leaf": 378,
+   "pdfPage": 379,
+   "colLeft": 757,
+   "colRight": 758,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (DN ch.4)"
+  },
+  {
+   "leaf": 379,
+   "pdfPage": 380,
+   "colLeft": 759,
+   "colRight": 760,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (DN ch.4)"
+  },
+  {
+   "leaf": 380,
+   "pdfPage": 381,
+   "colLeft": 761,
+   "colRight": 762,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (DN ch.4)"
+  },
+  {
+   "leaf": 381,
+   "pdfPage": 382,
+   "colLeft": 763,
+   "colRight": 764,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (DN ch.4)"
+  },
+  {
+   "leaf": 382,
+   "pdfPage": 383,
+   "colLeft": 765,
+   "colRight": 766,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (DN ch.4)"
+  },
+  {
+   "leaf": 383,
+   "pdfPage": 384,
+   "colLeft": 767,
+   "colRight": 768,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (DN ch.4)"
+  },
+  {
+   "leaf": 384,
+   "pdfPage": 385,
+   "colLeft": 769,
+   "colRight": 770,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (DN ch.4)"
+  },
+  {
+   "leaf": 385,
+   "pdfPage": 386,
+   "colLeft": 771,
+   "colRight": 772,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (DN ch.4)"
+  },
+  {
+   "leaf": 386,
+   "pdfPage": 387,
+   "colLeft": 773,
+   "colRight": 774,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (DN ch.4)"
+  },
+  {
+   "leaf": 387,
+   "pdfPage": 388,
+   "colLeft": 775,
+   "colRight": 776,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (DN ch.4)"
+  },
+  {
+   "leaf": 388,
+   "pdfPage": 389,
+   "colLeft": 777,
+   "colRight": 778,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (DN ch.4)"
+  },
+  {
+   "leaf": 389,
+   "pdfPage": 390,
+   "colLeft": 779,
+   "colRight": 780,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (DN ch.4)"
+  },
+  {
+   "leaf": 390,
+   "pdfPage": 391,
+   "colLeft": 781,
+   "colRight": 782,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (DN ch.4)"
+  },
+  {
+   "leaf": 391,
+   "pdfPage": 392,
+   "colLeft": 783,
+   "colRight": 784,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (DN ch.4)"
+  },
+  {
+   "leaf": 392,
+   "pdfPage": 393,
+   "colLeft": 785,
+   "colRight": 786,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (DN ch.4)"
+  },
+  {
+   "leaf": 393,
+   "pdfPage": 394,
+   "colLeft": 787,
+   "colRight": 788,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (DN ch.4)"
+  },
+  {
+   "leaf": 394,
+   "pdfPage": 395,
+   "colLeft": 789,
+   "colRight": 790,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (DN ch.4)"
+  },
+  {
+   "leaf": 395,
+   "pdfPage": 396,
+   "colLeft": 791,
+   "colRight": 792,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (DN ch.4)"
+  },
+  {
+   "leaf": 396,
+   "pdfPage": 397,
+   "colLeft": 793,
+   "colRight": 794,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (DN ch.4)"
+  },
+  {
+   "leaf": 397,
+   "pdfPage": 398,
+   "colLeft": 795,
+   "colRight": 796,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (DN ch.4)"
+  },
+  {
+   "leaf": 398,
+   "pdfPage": 399,
+   "colLeft": 797,
+   "colRight": 798,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (DN ch.4)"
+  },
+  {
+   "leaf": 399,
+   "pdfPage": 400,
+   "colLeft": 799,
+   "colRight": 800,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (DN ch.4)"
+  },
+  {
+   "leaf": 400,
+   "pdfPage": 401,
+   "colLeft": 801,
+   "colRight": 802,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (DN ch.4)"
+  },
+  {
+   "leaf": 401,
+   "pdfPage": 402,
+   "colLeft": 803,
+   "colRight": 804,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (DN ch.4)"
+  },
+  {
+   "leaf": 402,
+   "pdfPage": 403,
+   "colLeft": 805,
+   "colRight": 806,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (DN ch.4)"
+  },
+  {
+   "leaf": 403,
+   "pdfPage": 404,
+   "colLeft": 807,
+   "colRight": 808,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (DN ch.4)"
+  },
+  {
+   "leaf": 404,
+   "pdfPage": 405,
+   "colLeft": 809,
+   "colRight": 810,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (DN ch.4)"
+  },
+  {
+   "leaf": 405,
+   "pdfPage": 406,
+   "colLeft": 811,
+   "colRight": 812,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (DN ch.4)"
+  },
+  {
+   "leaf": 406,
+   "pdfPage": 407,
+   "colLeft": 813,
+   "colRight": 814,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (DN ch.4)"
+  },
+  {
+   "leaf": 407,
+   "pdfPage": 408,
+   "colLeft": 815,
+   "colRight": 816,
+   "greekSide": "right",
+   "content": "Dionysius, DN ch.5"
+  },
+  {
+   "leaf": 408,
+   "pdfPage": 409,
+   "colLeft": 817,
+   "colRight": 818,
+   "greekSide": "left",
+   "content": "Dionysius, DN ch.5"
+  },
+  {
+   "leaf": 409,
+   "pdfPage": 410,
+   "colLeft": 819,
+   "colRight": 820,
+   "greekSide": "right",
+   "content": "Dionysius, DN ch.5"
+  },
+  {
+   "leaf": 410,
+   "pdfPage": 411,
+   "colLeft": 821,
+   "colRight": 822,
+   "greekSide": "left",
+   "content": "Dionysius, DN ch.5"
+  },
+  {
+   "leaf": 411,
+   "pdfPage": 412,
+   "colLeft": 823,
+   "colRight": 824,
+   "greekSide": "right",
+   "content": "Dionysius, DN ch.5"
+  },
+  {
+   "leaf": 412,
+   "pdfPage": 413,
+   "colLeft": 825,
+   "colRight": 826,
+   "greekSide": "left",
+   "content": "Dionysius, DN ch.5 / Corderius ADNOTATIONES (Latin) (from line ~45)"
+  },
+  {
+   "leaf": 413,
+   "pdfPage": 414,
+   "colLeft": 827,
+   "colRight": 828,
+   "greekSide": "right",
+   "content": "Corderius ADNOTATIONES (Latin only, no Greek column)"
+  },
+  {
+   "leaf": 414,
+   "pdfPage": 415,
+   "colLeft": 829,
+   "colRight": 830,
+   "greekSide": "left",
+   "content": "Corderius ADNOTATIONES (Latin only, no Greek column)"
+  },
+  {
+   "leaf": 415,
+   "pdfPage": 416,
+   "colLeft": 831,
+   "colRight": 832,
+   "greekSide": "right",
+   "content": "Corderius ADNOTATIONES (Latin) (to line ~12) / Pachymeres paraphrase (DN ch.5) (from line ~12)"
+  },
+  {
+   "leaf": 416,
+   "pdfPage": 417,
+   "colLeft": 833,
+   "colRight": 834,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (DN ch.5)"
+  },
+  {
+   "leaf": 417,
+   "pdfPage": 418,
+   "colLeft": 835,
+   "colRight": 836,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (DN ch.5)"
+  },
+  {
+   "leaf": 418,
+   "pdfPage": 419,
+   "colLeft": 837,
+   "colRight": 838,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (DN ch.5)"
+  },
+  {
+   "leaf": 419,
+   "pdfPage": 420,
+   "colLeft": 839,
+   "colRight": 840,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (DN ch.5)"
+  },
+  {
+   "leaf": 420,
+   "pdfPage": 421,
+   "colLeft": 841,
+   "colRight": 842,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (DN ch.5)"
+  },
+  {
+   "leaf": 421,
+   "pdfPage": 422,
+   "colLeft": 843,
+   "colRight": 844,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (DN ch.5)"
+  },
+  {
+   "leaf": 422,
+   "pdfPage": 423,
+   "colLeft": 845,
+   "colRight": 846,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (DN ch.5)"
+  },
+  {
+   "leaf": 423,
+   "pdfPage": 424,
+   "colLeft": 847,
+   "colRight": 848,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (DN ch.5)"
+  },
+  {
+   "leaf": 424,
+   "pdfPage": 425,
+   "colLeft": 849,
+   "colRight": 850,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (DN ch.5)"
+  },
+  {
+   "leaf": 425,
+   "pdfPage": 426,
+   "colLeft": 851,
+   "colRight": 852,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (DN ch.5)"
+  },
+  {
+   "leaf": 426,
+   "pdfPage": 427,
+   "colLeft": 853,
+   "colRight": 854,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (DN ch.5)"
+  },
+  {
+   "leaf": 427,
+   "pdfPage": 428,
+   "colLeft": 855,
+   "colRight": 856,
+   "greekSide": "right",
+   "content": "Dionysius, DN ch.6"
+  },
+  {
+   "leaf": 428,
+   "pdfPage": 429,
+   "colLeft": 857,
+   "colRight": 858,
+   "greekSide": "left",
+   "content": "Dionysius, DN ch.6 (to line ~37) / Corderius ADNOTATIONES (Latin) (from line ~37)"
+  },
+  {
+   "leaf": 429,
+   "pdfPage": 430,
+   "colLeft": 859,
+   "colRight": 860,
+   "greekSide": "right",
+   "content": "Corderius ADNOTATIONES (Latin) (to line ~24) / Pachymeres paraphrase (DN ch.6) (from line ~24)"
+  },
+  {
+   "leaf": 430,
+   "pdfPage": 431,
+   "colLeft": 861,
+   "colRight": 862,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (DN ch.6)"
+  },
+  {
+   "leaf": 431,
+   "pdfPage": 432,
+   "colLeft": 863,
+   "colRight": 864,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (DN ch.6)"
+  },
+  {
+   "leaf": 432,
+   "pdfPage": 433,
+   "colLeft": 865,
+   "colRight": 866,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (DN ch.6) (to line ~10) / Dionysius, DN ch.7 (from line ~10)"
+  },
+  {
+   "leaf": 433,
+   "pdfPage": 434,
+   "colLeft": 867,
+   "colRight": 868,
+   "greekSide": "right",
+   "content": "Dionysius, DN ch.7"
+  },
+  {
+   "leaf": 434,
+   "pdfPage": 435,
+   "colLeft": 869,
+   "colRight": 870,
+   "greekSide": "left",
+   "content": "Dionysius, DN ch.7"
+  },
+  {
+   "leaf": 435,
+   "pdfPage": 436,
+   "colLeft": 871,
+   "colRight": 872,
+   "greekSide": "right",
+   "content": "Dionysius, DN ch.7"
+  },
+  {
+   "leaf": 436,
+   "pdfPage": 437,
+   "colLeft": 873,
+   "colRight": 874,
+   "greekSide": "left",
+   "content": "Dionysius, DN ch.7 (to line ~13) / Corderius ADNOTATIONES (Latin) (from line ~13)"
+  },
+  {
+   "leaf": 437,
+   "pdfPage": 438,
+   "colLeft": 875,
+   "colRight": 876,
+   "greekSide": "right",
+   "content": "Corderius ADNOTATIONES (Latin only, no Greek column)"
+  },
+  {
+   "leaf": 438,
+   "pdfPage": 439,
+   "colLeft": 877,
+   "colRight": 878,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (DN ch.7)"
+  },
+  {
+   "leaf": 439,
+   "pdfPage": 440,
+   "colLeft": 879,
+   "colRight": 880,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (DN ch.7)"
+  },
+  {
+   "leaf": 440,
+   "pdfPage": 441,
+   "colLeft": 881,
+   "colRight": 882,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (DN ch.7)"
+  },
+  {
+   "leaf": 441,
+   "pdfPage": 442,
+   "colLeft": 883,
+   "colRight": 884,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (DN ch.7)"
+  },
+  {
+   "leaf": 442,
+   "pdfPage": 443,
+   "colLeft": 885,
+   "colRight": 886,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (DN ch.7)"
+  },
+  {
+   "leaf": 443,
+   "pdfPage": 444,
+   "colLeft": 887,
+   "colRight": 888,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (DN ch.7)"
+  },
+  {
+   "leaf": 444,
+   "pdfPage": 445,
+   "colLeft": 889,
+   "colRight": 890,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (DN ch.7) (to line ~16) / Dionysius, DN ch.8 (from line ~16)"
+  },
+  {
+   "leaf": 445,
+   "pdfPage": 446,
+   "colLeft": 891,
+   "colRight": 892,
+   "greekSide": "right",
+   "content": "Dionysius, DN ch.8"
+  },
+  {
+   "leaf": 446,
+   "pdfPage": 447,
+   "colLeft": 893,
+   "colRight": 894,
+   "greekSide": "left",
+   "content": "Dionysius, DN ch.8"
+  },
+  {
+   "leaf": 447,
+   "pdfPage": 448,
+   "colLeft": 895,
+   "colRight": 896,
+   "greekSide": "right",
+   "content": "Dionysius, DN ch.8"
+  },
+  {
+   "leaf": 448,
+   "pdfPage": 449,
+   "colLeft": 897,
+   "colRight": 898,
+   "greekSide": "left",
+   "content": "Dionysius, DN ch.8 (to line ~42) / Corderius ADNOTATIONES (Latin) (from line ~42)"
+  },
+  {
+   "leaf": 449,
+   "pdfPage": 450,
+   "colLeft": 899,
+   "colRight": 900,
+   "greekSide": "right",
+   "content": "Corderius ADNOTATIONES (Latin) (to line ~44) / Pachymeres paraphrase (DN ch.8) (from line ~44)"
+  },
+  {
+   "leaf": 450,
+   "pdfPage": 451,
+   "colLeft": 901,
+   "colRight": 902,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (DN ch.8)"
+  },
+  {
+   "leaf": 451,
+   "pdfPage": 452,
+   "colLeft": 903,
+   "colRight": 904,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (DN ch.8)"
+  },
+  {
+   "leaf": 452,
+   "pdfPage": 453,
+   "colLeft": 905,
+   "colRight": 906,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (DN ch.8)"
+  },
+  {
+   "leaf": 453,
+   "pdfPage": 454,
+   "colLeft": 907,
+   "colRight": 908,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (DN ch.8)"
+  },
+  {
+   "leaf": 454,
+   "pdfPage": 455,
+   "colLeft": 909,
+   "colRight": 910,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (DN ch.8) (to line ~11) / Dionysius, DN ch.9 (from line ~11)"
+  },
+  {
+   "leaf": 455,
+   "pdfPage": 456,
+   "colLeft": 911,
+   "colRight": 912,
+   "greekSide": "right",
+   "content": "Dionysius, DN ch.9"
+  },
+  {
+   "leaf": 456,
+   "pdfPage": 457,
+   "colLeft": 913,
+   "colRight": 914,
+   "greekSide": "left",
+   "content": "Dionysius, DN ch.9"
+  },
+  {
+   "leaf": 457,
+   "pdfPage": 458,
+   "colLeft": 915,
+   "colRight": 916,
+   "greekSide": "right",
+   "content": "Dionysius, DN ch.9"
+  },
+  {
+   "leaf": 458,
+   "pdfPage": 459,
+   "colLeft": 917,
+   "colRight": 918,
+   "greekSide": "left",
+   "content": "Dionysius, DN ch.9 (to line ~22) / Corderius ADNOTATIONES (Latin) (from line ~22)"
+  },
+  {
+   "leaf": 459,
+   "pdfPage": 460,
+   "colLeft": 919,
+   "colRight": 920,
+   "greekSide": "right",
+   "content": "Corderius ADNOTATIONES (Latin only, no Greek column)"
+  },
+  {
+   "leaf": 460,
+   "pdfPage": 461,
+   "colLeft": 921,
+   "colRight": 922,
+   "greekSide": "left",
+   "content": "Corderius ADNOTATIONES (Latin) (to line ~41) / Pachymeres paraphrase (DN ch.9) (from line ~41)"
+  },
+  {
+   "leaf": 461,
+   "pdfPage": 462,
+   "colLeft": 923,
+   "colRight": 924,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (DN ch.9)"
+  },
+  {
+   "leaf": 462,
+   "pdfPage": 463,
+   "colLeft": 925,
+   "colRight": 926,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (DN ch.9)"
+  },
+  {
+   "leaf": 463,
+   "pdfPage": 464,
+   "colLeft": 927,
+   "colRight": 928,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (DN ch.9)"
+  },
+  {
+   "leaf": 464,
+   "pdfPage": 465,
+   "colLeft": 929,
+   "colRight": 930,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (DN ch.9)"
+  },
+  {
+   "leaf": 465,
+   "pdfPage": 466,
+   "colLeft": 931,
+   "colRight": 932,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (DN ch.9)"
+  },
+  {
+   "leaf": 466,
+   "pdfPage": 467,
+   "colLeft": 933,
+   "colRight": 934,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (DN ch.9)"
+  },
+  {
+   "leaf": 467,
+   "pdfPage": 468,
+   "colLeft": 935,
+   "colRight": 936,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (DN ch.9) (to line ~44) / Dionysius, DN ch.10 (from line ~44)"
+  },
+  {
+   "leaf": 468,
+   "pdfPage": 469,
+   "colLeft": 937,
+   "colRight": 938,
+   "greekSide": "left",
+   "content": "Dionysius, DN ch.10"
+  },
+  {
+   "leaf": 469,
+   "pdfPage": 470,
+   "colLeft": 939,
+   "colRight": 940,
+   "greekSide": "right",
+   "content": "Dionysius, DN ch.10 (to line ~22) / Corderius ADNOTATIONES (Latin) (from line ~22)"
+  },
+  {
+   "leaf": 470,
+   "pdfPage": 471,
+   "colLeft": 941,
+   "colRight": 942,
+   "greekSide": "left",
+   "content": "Corderius ADNOTATIONES (Latin only, no Greek column)"
+  },
+  {
+   "leaf": 471,
+   "pdfPage": 472,
+   "colLeft": 943,
+   "colRight": 944,
+   "greekSide": "right",
+   "content": "Corderius ADNOTATIONES (Latin) (to line ~20) / Pachymeres paraphrase (DN ch.10) (from line ~20)"
+  },
+  {
+   "leaf": 472,
+   "pdfPage": 473,
+   "colLeft": 945,
+   "colRight": 946,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (DN ch.10)"
+  },
+  {
+   "leaf": 473,
+   "pdfPage": 474,
+   "colLeft": 947,
+   "colRight": 948,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (DN ch.10) (to line ~40) / Dionysius, DN ch.11 (from line ~40)"
+  },
+  {
+   "leaf": 474,
+   "pdfPage": 475,
+   "colLeft": 949,
+   "colRight": 950,
+   "greekSide": "left",
+   "content": "Dionysius, DN ch.11"
+  },
+  {
+   "leaf": 475,
+   "pdfPage": 476,
+   "colLeft": 951,
+   "colRight": 952,
+   "greekSide": "right",
+   "content": "Dionysius, DN ch.11"
+  },
+  {
+   "leaf": 476,
+   "pdfPage": 477,
+   "colLeft": 953,
+   "colRight": 954,
+   "greekSide": "left",
+   "content": "Dionysius, DN ch.11"
+  },
+  {
+   "leaf": 477,
+   "pdfPage": 478,
+   "colLeft": 955,
+   "colRight": 956,
+   "greekSide": "right",
+   "content": "Dionysius, DN ch.11 (to line ~39) / Corderius ADNOTATIONES (Latin) (from line ~39)"
+  },
+  {
+   "leaf": 478,
+   "pdfPage": 479,
+   "colLeft": 957,
+   "colRight": 958,
+   "greekSide": "left",
+   "content": "Corderius ADNOTATIONES (Latin only, no Greek column)"
+  },
+  {
+   "leaf": 479,
+   "pdfPage": 480,
+   "colLeft": 959,
+   "colRight": 960,
+   "greekSide": "right",
+   "content": "Corderius ADNOTATIONES (Latin) (to line ~22) / Pachymeres paraphrase (DN ch.11) (from line ~22)"
+  },
+  {
+   "leaf": 480,
+   "pdfPage": 481,
+   "colLeft": 961,
+   "colRight": 962,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (DN ch.11)"
+  },
+  {
+   "leaf": 481,
+   "pdfPage": 482,
+   "colLeft": 963,
+   "colRight": 964,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (DN ch.11)"
+  },
+  {
+   "leaf": 482,
+   "pdfPage": 483,
+   "colLeft": 965,
+   "colRight": 966,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (DN ch.11)"
+  },
+  {
+   "leaf": 483,
+   "pdfPage": 484,
+   "colLeft": 967,
+   "colRight": 968,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (DN ch.11)"
+  },
+  {
+   "leaf": 484,
+   "pdfPage": 485,
+   "colLeft": 969,
+   "colRight": 970,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (DN ch.11) (to line ~8) / Dionysius, DN ch.12 (from line ~8)"
+  },
+  {
+   "leaf": 485,
+   "pdfPage": 486,
+   "colLeft": 971,
+   "colRight": 972,
+   "greekSide": "right",
+   "content": "Dionysius, DN ch.12 (to line ~34) / Corderius ADNOTATIONES (Latin) (from line ~34)"
+  },
+  {
+   "leaf": 486,
+   "pdfPage": 487,
+   "colLeft": 973,
+   "colRight": 974,
+   "greekSide": "left",
+   "content": "Corderius ADNOTATIONES (Latin) (to line ~31) / Pachymeres paraphrase (DN ch.12) (from line ~31)"
+  },
+  {
+   "leaf": 487,
+   "pdfPage": 488,
+   "colLeft": 975,
+   "colRight": 976,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (DN ch.12)"
+  },
+  {
+   "leaf": 488,
+   "pdfPage": 489,
+   "colLeft": 977,
+   "colRight": 978,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (DN ch.12) (to line ~13) / Dionysius, DN ch.13 (from line ~13)"
+  },
+  {
+   "leaf": 489,
+   "pdfPage": 490,
+   "colLeft": 979,
+   "colRight": 980,
+   "greekSide": "right",
+   "content": "Dionysius, DN ch.13"
+  },
+  {
+   "leaf": 490,
+   "pdfPage": 491,
+   "colLeft": 981,
+   "colRight": 982,
+   "greekSide": "left",
+   "content": "Dionysius, DN ch.13"
+  },
+  {
+   "leaf": 491,
+   "pdfPage": 492,
+   "colLeft": 983,
+   "colRight": 984,
+   "greekSide": "right",
+   "content": "Dionysius, DN ch.13 (to line ~18) / Corderius ADNOTATIONES (Latin) (from line ~18)"
+  },
+  {
+   "leaf": 492,
+   "pdfPage": 493,
+   "colLeft": 985,
+   "colRight": 986,
+   "greekSide": "left",
+   "content": "Corderius ADNOTATIONES (Latin) (to line ~35) / Pachymeres paraphrase (DN ch.13) (from line ~35)"
+  },
+  {
+   "leaf": 493,
+   "pdfPage": 494,
+   "colLeft": 987,
+   "colRight": 988,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (DN ch.13)"
+  },
+  {
+   "leaf": 494,
+   "pdfPage": 495,
+   "colLeft": 989,
+   "colRight": 990,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (DN ch.13)"
+  },
+  {
+   "leaf": 495,
+   "pdfPage": 496,
+   "colLeft": 991,
+   "colRight": 992,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (DN ch.13)"
+  },
+  {
+   "leaf": 496,
+   "pdfPage": 497,
+   "colLeft": 993,
+   "colRight": 994,
+   "greekSide": "left",
+   "content": "Pachymeres paraphrase (DN ch.13)"
+  },
+  {
+   "leaf": 497,
+   "pdfPage": 498,
+   "colLeft": 995,
+   "colRight": 996,
+   "greekSide": "right",
+   "content": "Pachymeres paraphrase (DN ch.13)"
+  },
+  {
    "leaf": 498,
    "pdfPage": 499,
    "colLeft": 997,
@@ -2116,7 +3768,7 @@
  "scanDefects": {
   "dn-ii-leaf-swap": {
    "scan": "raw/pg-pdf/003.pdf",
-   "note": "NOT in this file's range (pdf 320-325, DN ch. 2, Dionysius's own text). Four leaves are swapped in the scan: pdf 321 = cols 643/644 and pdf 322 = cols 641/642; pdf 323 = cols 647/648 and pdf 324 = cols 645/646. READING ORDER 320, 322, 321, 324, 323, 325. Greek side by the true column: p321 (643) LEFT, p322 (641) LEFT, p323 (647) RIGHT, p324 (645) LEFT. Calfa's scan has the leaves in the right order (Calfa 328->pdf 322, 329->321, 330->324, 331->323). Encode these four pages as extra pages[] entries (colLeft/colRight = the true columns, NOT 2p-1/2p) before chunking DN.",
+   "note": "ENCODED 2026-12-09 as pages[] entries (readKey field) (pdf 320-325, DN ch. 2, Dionysius's own text). Four leaves are swapped in the scan: pdf 321 = cols 643/644 and pdf 322 = cols 641/642; pdf 323 = cols 647/648 and pdf 324 = cols 645/646. READING ORDER 320, 322, 321, 324, 323, 325. Greek side by the true column: p321 (643) RIGHT (corrected 2026-12-09: 643 mod 4 = 3; plate and region boxes agree), p322 (641) LEFT, p323 (647) RIGHT, p324 (645) LEFT. Calfa's scan has the leaves in the right order (Calfa 328->pdf 322, 329->321, 330->324, 331->323). Done: the four entries carry the true colLeft/colRight and readKey. kt-scaffold.py and kt-to-site.py iterate pdf pages numerically and need a reading-order helper for DN ch.2 (see translate/dionysius-dn/RUN.md Step 0).",
    "readingOrder": [
     320,
     322,
@@ -2124,7 +3776,13 @@
     324,
     323,
     325
-   ]
+   ],
+   "greekSide": {
+    "321": "right",
+    "322": "left",
+    "323": "right",
+    "324": "left"
+   }
   }
  }
 }

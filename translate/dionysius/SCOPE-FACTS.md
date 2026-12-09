@@ -46,7 +46,7 @@ The Elenchus on p4 gives CH 119, EH 369, DN 585, MT 997, Ep 1065, Liturgia 1123,
 
   The corners were confirmed by eye. Text continuity confirms it too: 320 ends "…καί φασι, τοῖς ἱεροῖς λογίοις ἐπόμενοι," and 322 opens "καὶ τῆς εἰρημένης ἑνώσεως…". **Reading order is 320, 322, 321, 324, 323, 325.** Calfa's own scan has the leaves in the right order. The archive.org `patrologia-volumes` OCR (`raw/pg-djvu/003.txt`) shows the same swap, which means it is the same scan as our PDF.
 - **Greek side.** Odd pdf page: Greek on the LEFT. Even pdf page: Greek on the RIGHT. Equivalently, a column number ≡ 1 (mod 4) is Greek. This held on 464 of the 467 pages with parallel Greek regions in pp54–561. The three apparent exceptions (pp197, 207, 561) are 1:1 ties in the region count, not real flips; p561 is the Latin Ep. XI.
-- For the swapped leaves, apply the rule to the true column: p321 (643) has Greek LEFT, p322 (641) has Greek LEFT, p323 (647) has Greek RIGHT, p324 (645) has Greek LEFT. This rule matched the region boxes in all four cases.
+- ⚠ Corrected at DN Step 0 (2026-12-09, plate): p321 has Greek on the RIGHT. ~~For the swapped leaves, apply the rule to the true column: p321 (643) has Greek LEFT~~, p322 (641) has Greek LEFT, p323 (647) has Greek RIGHT, p324 (645) has Greek LEFT. This rule matched the region boxes in all four cases.
 - Our PDF: grey JPEGs of about 907×1567 at 132–134 ppi, produced by PDFCreator in 2009. It has **no text layer** (pdffonts and pdftotext return nothing). Source: archive.org item `Patrologia_Graeca_vol_003` / `PG003.pdf` (`raw/kraken/pg-volumes.log`).
 
 ## 2. How each chapter is laid out (all four treatises)
