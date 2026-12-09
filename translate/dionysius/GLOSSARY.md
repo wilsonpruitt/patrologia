@@ -848,3 +848,279 @@ Binding on S4–S6; the harmoniser brings dn-001–012 to these rows by lemma.
 - διά + accusative **on account of** (never "through"); κυρεία **dominion**; καθ᾿ ἡμᾶς as § 19 (persons/orders "on our level", things "our"); ἀλλοίωσις **alteration** in DN, and ἑτεροίωσις **othering** (replacing § 18's "alteration", which collided); ἄλυτος unloosable (§ 20); αὐτὸ τὸ εἶναι "to be itself" (§ 20); περιουσία **abundance**, περισσεία **overflow**; ἀπροσδεής **in need of nothing**, ἀνενδεής **without need**; ὄντως with a noun **real** / with a participle "really"; ἐραστήν at p0476.43 is the adjective with εἰρήνην: "peace is not yearned for by all" (§ 14 ἐράω).
 - Negation scope: a negation sits where the Greek puts it (A's four, B's two): "no dyad is a source"; «I live», he says, «no longer I …» as the Greek orders it; "it says that the Good is not one thing".
 - The § 21 test passages (p0409.06, p0434.22–24, p0491.25–30) are recast for sense, keeping the ruled words.
+
+
+## 23. DN blind fixer's decisions and stint renderings written out (blind-read fixer, 2026-12-09; `translate/dionysius-dn/BLIND-FIXES.md`)
+
+**Decisions no earlier § ruled, made in applying § 22** (the coordinator may overrule any; each is listed in BLIND-FIXES):
+- διά + accusative "on account of" (§ 22) extends to διὰ τοῦτο "on account of this" and διὰ τό + infinitive "on account of" + gerund where the infinitive has no subject of its own (p0363.20 "on account of being weak"); where the infinitive has its own subject, "because" + clause (p0296.49, p0350.40, p0468.40, p0469.13). διά + genitive stays "through".
+- ἀλλοίωσις "alteration" (§ 22) carries its family: ἀλλοιόω "alter", ἀλλοιωτός "alterable", ἀναλλοίωτος "unalterable". ἑτεροῖος (p0457.19) stays "different": ἑτεροίωσις "othering" is the noun only. (For ruling.)
+- περισσεία "overflow" (§ 22) carries the adverb περισσῶς "overflowingly". περισσός "excessive" (p0342.22) and περιττ- "superfluous" are other senses.
+- ἀπροσδεής "in need of nothing", ἀνενδεής "without need" (§ 22), applied by lemma.
+- εἰδοποιός / εἰδοποιέω / εἰδοποιία "form-giving" / "give form" / "form-giving", by the ζωοποιός "life-giving" pattern (§ 18).
+- φρουρά / φρουρέω / φρουρητικός "guard" / "guard" / "guarding" (adj. of a power, "guardian").
+- ὅλως with a positive adjective "wholly" (p0349.13 "wholly unalterable"); "altogether" is πάντως's. (For ruling.)
+- ἀδρανής "without force", ἀδρανεία "want of force".
+- καθ᾿ ἡμᾶς adverbial (with a verb, ὡς καθ᾿ ἡμᾶς) "on our level", as § 19 for persons. The Incarnation phrases (ἡ καθ᾿ ἡμᾶς Ἰησοῦ ὕπαρξις p0320.32, θεοπλαστία p0323.02; οὐσιωθῆναι καθ᾿ ἡμᾶς p0321.31; καθ᾿ ἡμᾶς γεγονώς p0321.38) keep "on our level": "our existence of Jesus" says something else. (For ruling.)
+- ὄντως (§ 22) with a proper name: τῷ ὄντως Ἱεροθέῳ "him who is really Hierotheus" (dn-005 n.15's pun on the name).
+- The objective genitive of πρόνοια: "providence for the …" (p0352.2x, p0355.48, p0356.03, p0357.11).
+- ὁ ἀγαθός (masc.) "he who is good" (dn-006 n.14), not a name-form. (For ruling: B 31.)
+- A Cordier quotation in a note is quoted only after it is read at the plate, and the note says "read at the plate", in plain "…".
+
+**Stint renderings written out.**
+
+The six DN stint reports listed their unruled renderings "for harmonisation"; this table writes them out so they can be tested blind and bind Ep.
+The English is what the chunks now print, after the harmoniser (§ 21) and the blind fixes (the decisions at the head of this section, which are not repeated as rows).
+Where §§ 18–22 rule a word, the ruled English stands and the note names the §; rows already in §§ 18–22 in the same English are not repeated unless a stint's gloss adds something.
+S1 = dn-001–004 (DN 1–2), S2 = dn-005–008 (DN 3, 4.1–14), S3 = dn-009–012 (DN 4.18–35), S4 = dn-013–016 (DN 5–7), S5 = dn-017–019 (DN 8–10), S6 = dn-020–022 (DN 11–13).
+"split" = the chunks still print two Englishes for one lemma; the sites are given, and the call is the coordinator's.
+
+**Knowing and saying:**
+| Greek | English | note |
+|---|---|---|
+| ἐπιστητῶς; ἐπιστημονικός | scientifically; scientific | S1 (ἐπιστήμη science) |
+| γνωστικῶς; γνώστης | knowingly; one who knows | S1 (ἐπιστήμων knower) |
+| ἄληπτος; ἀπερίληπτος; ἀκατάληπτος | ungraspable; incomprehensible; inapprehensible | S1, S4; § 21 (καταλαμβάνω comprehend, περιλαμβάνω embrace, § 20) |
+| ἀθεώρητος; θεωρός | uncontemplable; contemplator | S1, S6 |
+| προληπτικός; πρόληψις | taking beforehand; preconception | S1, S2 (προλαμβάνω take beforehand, § 18) |
+| συλληπτικός | taking together | S1; συλλαμβάνω take together (§ 21) |
+| εἴδησις; ἀγνοέω | cognizance; be ignorant of | S4; off γνῶσις, ἐπιστήμη (ἄγνοια ignorance, § 11) |
+| ἀληθογνωσία; θεογνωσία | true knowledge; knowledge of God | S4 |
+| ὑποτίθεμαι; προσυπακούω | assume; understand | S4, S5 |
+| προεπινοέω | devise beforehand | S6; § 20 ἐπινοέω devise |
+| δόξα | opinion | S4, S5 (faculty lists; δοξάζω hold, § 20) |
+| ἀλογία; ἄλογος; ἄνους; ἠλογημένος | unreason; without reason; mindless; bereft of reason | S3, S4, S5; ἀλογία of God "wordlessness" (§ 3) |
+| μωρός; τὸ μωρόν; μωρία; παράνοια | foolish; what is foolish; foolishness; derangement | S4 |
+| ἀντιρρητικός; παράλογος; ἀμετάπειστος | contradicting; unreasonable; unpersuadable | S4 (ἀμετάπειστος keeps the play with οἱ πεπεισμένοι) |
+| πλάνη; ἀπλανής | error; unerring / unwandering | S4, S2; split by sense: "unerring" of knowledge dn-016 p0436.35; "unwandering" of motion dn-007 p0353.05, dn-008 p0356.46 |
+| ἐξίσταμαι; ἐκστατικός; ἐκδημέω | stand out (of); ecstatic; go abroad | S2, S4 (ἔκστασις ecstasy) |
+| ἐνθεαστικός; ἐνθεαστικῶς | God-rapt; in God-rapt wise | S2, S1; ≠ ἔνθεος God-filled, θεόληπτος God-possessed |
+| ἐξαγγέλλω; ἐξαγγελτικός; ἑρμηνευτικός | announce; announcing; explaining | S2, S3; T note on the pun with ἄγγελος |
+| ἐκφαντορία; ἐκφαντορικός; ἐκφαντικός; ἀνέκφαντος | manifestation; manifesting; that shows forth; unmanifestable | S2, S4 (§ 11) |
+| φανέρωσις | disclosure | S3 |
+| ἐπωνυμία | appellation | S2 (§ 11) |
+| ἀναπτύσσω; ἐξαπλόω; ἀναπλόω | unfold; spread out; open out | S2 |
+| ὑπεραπλόω | spread out above / supersimplified | split: "spread out above (all)" dn-006 p0349.40, dn-022 p0489.22 (S2, S6); "supersimplified" dn-014 p0413.11, dn-016 p0436.32 (S4, set against ἁπλότης) |
+| συμπέρασμα; χαρακτηρίζω | conclusion; characterize | S4 |
+| τῷ ὄντι; τῷ ἀληθεῖ | in reality; in truth | S2 (ὄντως: head of this section) |
+| ἀντιπεπονθότως | conversely | S4 |
+| διαφερόντως; ἐκ παρέργου | especially; by the way | S1, S2 |
+
+**Naming and hymning:**
+| Greek | English | note |
+|---|---|---|
+| ὑπερώνυμος; ἀνώνυμος; ἀνωνυμία; ἀκατονόμαστος; ἄκλητος | supernamed; nameless; namelessness; unnameable; uncallable | S1, S6 |
+| πολυώνυμος; πολυωνύμως; πολυωνυμία; ἀπειρώνυμος | many-named; many-namedly; many-namings; of infinite names | S1, S6 |
+| θεωνυμικός | of divine names | S1 |
+| φωτωνυμία; φωτωνυμικῶς; οὐσιωνυμία; δυναμωνυμία | the name "Light"; by the name "Light"; the name "Essence"; the name "Power" | S2, S4, S5 (as ἀγαθωνυμία, § 18) |
+| ὑμνῳδία; ὑμνῳδός; ὑμνολόγος; ὑμνητικῶς | hymn-singing; hymn-singer; hymnodist; hymningly | S1, S2, S5 (≠ ὑμνολογία hymnody) |
+| πολυύμνητος | much-hymned | S4 |
+| ἱερολόγος; ἱεροδιδάσκαλος; καθιερωτής | speaker of sacred words; sacred teacher; maker of the sacred | S2, S6 (καθιερωτής ≠ ἱερόω consecrate) |
+| μνεία; σέβας | commemoration; veneration | S2, S1 |
+| ἀποστοματίζω | mouth | S6 ("mouthed") |
+| ἀδελφόθεος | brother of God | S2 (James) |
+| κορυφαῖος; πρεσβυτικός, -ῶς | foremost; elder (of minds), an elder's, as an elder | S2 (κορυφαῖος ≠ κορυφή peak) |
+| ἀσκηταί; συνοπαδοί | ascetics; companions | S6 (T note on "ascetics") |
+| θεοποιός; ἐκθέωσις | deifying; divinizing | S1, S5, S6 (ἐκθεόω divinize, θεόω deify, § 19) |
+| θεογόνος; θεογονία | God-begetting; divine begetting | S1, S6 |
+| ὁμόθεος; ὁμοάγαθος | of one Godhead; of one goodness | S1 |
+| θεοείδεια; ἀγαθότυπος; ἀγγελοειδής; δυοειδής; πάνσχημος; πανείδεος | deiformity; good-typed; angel-formed; two-formed; all-figured; all-formed | S3, S4 (-ειδής "-formed") |
+| ὑπεραγαθότης; ὑπερύπαρξις; ὑπερουσιότης | supergoodness; superexistence; superessentiality | S1 |
+| ὑπερηνωμένος, -ως; ὑπεραρρήτως | superunited, -ly; superunspeakably | S1 |
+| ὑπερπλήρης; ὑπερπληρότης | superfull; superfulness | S1, S5 |
+| ὑπεράπειρος; ἀπειράκις ἄπειροι | superinfinite; infinite times infinite | S5 |
+| ὑπερευρής; ὑπεράτρεπτος; ὑπέρλαμπρος | superbroad; superunturning; overbright | S5 (§ 1 epithets; ὑπέρλαμπρος of sensible lights, not an epithet of God) |
+| ἀπειράγαθος; ἀπειρόδωρος; τελειοδύναμος | of infinite good; of infinite gifts; of perfect power | S4, S5 (as ἀπειροδύναμος, § 18) |
+| ἁγιότης; ἄγος; ἄχραντος; ἀκηλίδωτος | holiness; defilement; unstained; spotless | S6, S3 |
+| βασιλεύω; βασιλικός; κυριότης; κύριος (adj.); κῦρος | reign; kingly; lordship (§ 10); lordly; authority | S6; βασιλεία kingship (§ 20); κῦρος in the etymology, glossed |
+| κρυφιότης; ἄβατος | secrecy; untrodden | S6 (κρύφιος secret) |
+| ἀγαθοφυής; ἀγαθοεργός | good by nature; good-doing | S1, S2 (ἀγαθοεργέτις, § 17) |
+| τὰ ἄδυτα | the inner sanctuaries | S3 |
+| ἀγάλλομαι; κατηγλαϊσμένος | exult; made splendid | S4 (ἀγλαΐα splendour) |
+
+**Source and procession:**
+| Greek | English | note |
+|---|---|---|
+| ἑναρχία; οὐσιαρχία | source of oneness; source of essence | S1, S4; § 19 -αρχία |
+| πατριά; πατρότης; υἱότης | fatherhood; paternity; sonship | S1 (πατριαρχία source of fatherhood, § 19) |
+| ἀρχηγικός; ἀρχηγικῶς; ἀρχικῶς | originative; originatively; primally | S1, S4, S5, S6 |
+| αἰτιατός; αἰτιατικῶς; μεθεκτῶς | caused; causally; partakably | S5, S6 |
+| ἀμεθέκτως; ἀμέτοχος; ἄμοιρος | unpartakably; unpartaking; without share | S1, S3, S6 (ἀμέθεκτος unpartakable, § 19) |
+| ὑποστατικός | subsistence-giving | S4; ὑποστάτις / ὑποστάτης giver of subsistence (§ 20) |
+| συνυφίσταμαι; προϋφίσταμαι | co-subsist; pre-subsist (trans. give pre-subsistence) | S4 |
+| ἀποπληρωτικός | fulfilling | S1 |
+| πληθύω, πληθύνω; πολλαπλασιάζω; πολλαπλασιασμός; πληθυσμός | multiply; make manifold; multiplication; multiplication | S1, S4; πληθυσμός (dn-004 p0325.20) and πολλαπλασιασμός (p0325.35) share one English: S1 flagged, unruled |
+| προβολεύς; ἀπογεννήτωρ; προαγωγικός | putter-forth; begetter; bringing-forth | S2 (προάγω bring forth, § 18) |
+| γεννάω; γεννητικός; γενητικός; γενεσιουργός | beget; begetting; generative; generative | S2, S3; γενητικός (dn-008 p0354.21) and γενεσιουργός (dn-009 ×4) share "generative": unruled |
+| γόνιμος; γονιμότης; ἄγονος; πολυγονία; ζωογόνος | fruitful; fecundity; barren; many-begetting; life-begetting | S2, S4, S5, S6 |
+| θρεπτικός; ἀναθάλπω; περιθάλπω | nourishing; foster; cherish | S3, S4 |
+| ἐκφύω; ἐξαλλάττω; ἀνακινέω | make to spring forth; vary; stir up | S4 |
+| χύσις; ἄφθονος; ὑπερχέω | outpouring; ungrudging; pour over | S5, S6 |
+| ὑπερβλύζω; ὑπερβλύσις | overflow; overflowing | S4, S5, S6; now shares "overflow" with περισσεία (head of this section; dn-013 p0409.21): flagged |
+| ἐπιλάμπω; καταλάμπω | shine upon; shine down upon | S4 ("illumine" barred) |
+| ἐπιδίδωμι; δόσις | give (itself) over; giving | S6, S5 (ἐπίδοσις endowment, § 20) |
+| διανομή; διανέμησις; διανέμω | apportioning; apportioning; apportion | S1, S4, S6 |
+| νέμω | apportion / deal out | split: dn-014 p0411.46 "apportions" (S4); dn-018 p0459.09 νενεμημένην "dealt out" (S5) |
+| προορισμός; προορίζω | predetermination; predetermine | S4 |
+| ἀνατείνω; ἀνάνευσις; ἀναπέμπω | stretch up; upturning (§ 17); send up | S2, S6 |
+| ἐπιστρεπτικῶς; ὑποστρέφω | by turning back; return | S2, S6 (ὑποστρέφω ≠ ἐπιστρέφω turn back) |
+| ἀνεκφοιτήτως; ἀποφοιτάω; φοιτάω; διαφοιτάω | without departing; depart; go (through); range | S2, S4, S5 (ἀνεκφοίτητος, § 4) |
+| ἐφίημι | send forth (ἀκτῖνας); pass. be permitted | S2 (ἐφίεμαι long for, § 17) |
+
+**Holding and cohesion (union, distinction, mixture):**
+| Greek | English | note |
+|---|---|---|
+| συναπτικός; συνάπτω; συναφή | conjoining; conjoin; conjunction | S1, S6 |
+| ἀλληλουχία; κατοχή | mutual holding; hold | S2, S3 ("in the hold of the divine eros") |
+| διακρατέω | hold fast / hold firm | split: "held fast" dn-006 p0350.17, dn-010 p0361.03, dn-013 p0410.42, dn-020 p0477.06 (S2); "holds firm" dn-017 p0446.06, p0447.04 (S5) |
+| ἀσφαλίζω; ἀσφάλεια; βεβαιότης | make secure; security; firmness | S5, S6 |
+| παγκρατορικός | all-holding | S5 (p0447.09; παγκρατής all-holding, § 20) |
+| ἀποσώζω | keep safe | S5 (διασώζω preserve, § 18) |
+| ἐνιδρύω; ἀνίδρυτος | establish (in); unestablished | S4, S6 |
+| ἀραρότως; ἀσάλευτος; ὑπερείδω | firmly; unshaken; prop up | S5 |
+| ἀρραγής; περισφίγγω; πυθμήν | unbroken; bind round; base | S5 |
+| ἐφαρμογή; σύμπνοια; εὐαρμοστία; ἁρμόζω | fitting-together; breathing-together; good harmony; harmonize | S2, S4 |
+| χώρησις; χωρέω; ἀχώρητος | interpenetration; by sense: have room (for), go on / advance, pass, (pass.) be contained; without room | S2, S5, S6: "room" dn-005, dn-008; "go on" / "advance" dn-006, dn-009, dn-022 p0489.15; "pass" dn-017, dn-018; "contained" dn-022 p0489.22 |
+| συζυγής | yoked together | S4 (as ὁμόζυγος, § 17) |
+| ὁμοταγής; ὁμοφυής; σύμφυλος; ὁμόγνιος | of the same order; of like nature; of its own kind; of one kin | S2, S6 (ὁμόστοιχος of the same row, § 21) |
+| συνοικία; ἐμφύλιος πόλεμος | dwelling-together; civil war | S6 |
+| ἰδικός, -ῶς; ἴδιος (τὸ ἴδιον) | particular, -ly; property | S1, S3 (ἰδιότης property, § 11) |
+| κοινότης | commonness | S1 |
+| ἀντιστροφή; ἀντιστρέφω | interchange; interchange | S1, S5 |
+| διαιρέω | divide | S1 (διαίρεσις division, § 19; διαιρετικός dividing, § 21) |
+| ἀφοριστικός | marking off | S4 (ἀφορίζω mark off, § 19) |
+| διΐστημι; ἀφίστημι; ἀποστατέω | stand apart; stand away; stand away from | S4 |
+| διπλόη | doubleness | S4 (ἀπαναίνομαι refuse, § 21) |
+| ἑνωτικός; ἑνικῶς; μοναχῶς | uniting; singly; solitarily | S4 (ἑνωτικός off ἑνοποιός unifying; μοναχός solitary, § 17) |
+| ἀμερία; ἀμέρεια; ἀμερῶς; ἀμερής; ἀϋλία | partlessness; partlessness; partlessly; without parts; immateriality | S1, S4 |
+| μόριον; μέρος | portion; part | S6 |
+| ἀρχέτυπος | archetypal | S1 (ἀρχετυπία archetype, § 19) |
+| μίξις; μικτός; σύμμικτος; παμμιγῶς | mixture; mixed; mixed; all-minglingly | S2, S3, S6 |
+| ἀμιγής; ἀμιγῶς; ἀσυμμιξία | unmixed; unmixedly; unmingling | S1, S2, S6 |
+| συμφύρω; ἀσύμφυρτος | jumble (together); unjumbled | S1, S5, S6 |
+| σύγκρασις; συγκεράννυμι | blending-together; blend (together) | S2, S1, S6 (κρᾶσις blending, § 20) |
+| ἀνόθευτος; συμπλοκή | unadulterated; interweaving | S6 |
+
+**Being and time:**
+| Greek | English | note |
+|---|---|---|
+| ὀντότης | beingness | S4 |
+| τὸ ὑπερεῖναι | to superexist | S4 (ὑπέρειμι, § 1; τὸ προεῖναι to be before, § 21) |
+| προαιωνίως; αἰωνίως | pre-everlastingly; everlastingly | S4 (αἰώνιος everlasting, § 18) |
+| διαμονή; ἀνώλεθρος | continuance; indestructible | S4 |
+| ἀγένητος; παναγένητος | ungenerated; all-ungenerated | S5 |
+| πολιός; ἀγήρως; παραπόλλυμι | grey-haired; ageless; perish | S5 |
+| ἀνέκλειπτος | unfailing | S5, S6 |
+| ἄναρχος | without beginning (noun: beginninglessness) | S2 |
+| ἀτελεύτητος | without end / unending | split: "without end" dn-007 p0352.41, p0353.11 (S2; τὸ ἀτελεύτητον "endlessness" dn-008 p0356.43); "unending" dn-022 p0489.25 (S6) |
+| τελευτή; μεσότης | ending; middle | S4; off τέλος end (ἀρχή beside them "beginning", § 20) |
+| περαίνω; περατόω | bring to term; bring to term | S2, S4 (πέρας term) |
+| ὅρος; πέρας; ὁρίζω; ὁροθετέω; ὁριστικός | bound; term; define; set bounds; definitive | S4, S5, S6 |
+| ἐνάριθμος; ἀνάριθμος; ἄποσος; ἀπήλικος | numbered; without number; without quantity; without size | S5, S6 |
+| ἀναυξής; ἀμείωτος; ἀνελάττωτος; ἐλαττόω | without increase; undiminished; unlessened; lessen | S1, S5, S6 |
+| ἀπλήρωτος | unfilled | S1 |
+| μεγαλειότης; μεγαλουργός; σμικρός; σμικρότης | magnificence; great-working; small; smallness | S2, S5 (= μικρός, μικρότης, § 18) |
+
+**Evil (DN 4.18–35):**
+| Greek | English | note |
+|---|---|---|
+| ἀναιρέω; ἀναίρεσις | take away; taking away | S3 |
+| ἀποπίπτω; ἔκβασις; ἀπολίσθησις | fall away; going-out; slipping-away | S3, S4 (ἀπόπτωσις falling-away, § 19) |
+| ἔκπτωσις; ἐκπίπτω | falling-out; fall out (from) | S4, S5, S6 (dn-016, dn-017 ×4, dn-020); split: dn-008 p0355.29 "a falling-away from the real eros" (S2), which is ἀπόπτωσις's English (§ 19) |
+| ἀτέλεια; ἀδύναμος; ἀδυνατέω; ἐξασθενέω | imperfection; powerless; be powerless; grow weak | S3 (ἀδυναμία powerlessness, § 18; ἀσθενέω be weak) |
+| ἀτονία | slackness | S5 |
+| ἐλλειπής; ἀποδέω; ἀπολιμπάνομαι | deficient; come short; be left behind | S3, S5 (ἔλλειψις deficiency, § 18; ἀπολείπω fall behind, § 20) |
+| ἀμυδρός | faint | S3 |
+| ἄποιος; ἀνείδεος; ἄμορφος; ἀμόρφωτος; ἀμορφία; ἀκαλλής | without quality; formless; shapeless; unshaped; shapelessness; without beauty | S1, S3, S4 |
+| ἀοριστία | indefiniteness | S1 (ἀόριστος indefinite, § 18) |
+| ἀπαράφθαρτος | uncorrupted | S1 (ἄφθαρτος incorruptible, § 18) |
+| ἀκοσμία; λωβάω; ὁλόκληρος | unadornment; maim; entire | S5 (ἄκοσμος unadorned, § 17) |
+| ἄστατος | unstable | S3, S6 |
+| ἀστασίαστος | unrebellious / without faction | split: dn-017 p0449.05 "unrebellious" (S5); dn-020 p0476.30 "without faction" (S6) |
+| ἀλλότριος; οἰκεῖος (of goods) | alien; proper | S3 |
+| ἐπιτήδειος; ἀνεπιτήδειος; ἐπιτηδειότης; ἀνεπιτηδειότης | fit; unfit; fitness; unfitness | S2, S3, S5 |
+| προσήκω (τὰ προσήκοντα) | pertain (what pertains) | S3 (off -πρεπής befitting) |
+| σωφροσύνη; ἀκολασία; ἀκόλαστος; ἐνάρετος | temperance; licentiousness; licentious; virtuous | S3 |
+| ἐπιθυμία; ψυχικός; φυσικός | desire; of the soul; natural | S3, S4, S5 |
+| σωφρονιστής; πλημμελέω; πλημμελής | corrector; offend; discordant | S3, S5 |
+| φαῦλος | base | S5 (πονηρός bad, § 19) |
+| βουλητός; ἀβούλητος; θελητός; ἐνδύναμος | wished for; unwilled; of will; powerful | S3, S5 |
+| ἀπρονόητος | unprovided for | S3 |
+| ἀπήμων; δυσχέρεια; ἐνοχλέω | unharmed; vexation; trouble | S3 |
+| ἐφέλκομαι; ἀπορραπίζω | draw on; rebuff | S3 |
+| ἀγαστός; ἄληστος | admirable; unforgetting | S3 |
+
+**Motion, rest and measure:**
+| Greek | English | note |
+|---|---|---|
+| ἀεικινησία | ever-motion | S4, S5 (ἀεικίνητος ever-moving, § 10) |
+| ἀκλινής; ἀκλινῶς; ἀπαρατρέπτως | unbending; unbendingly; unswervingly | S5, S1 (ἄκλιτος undeclining, § 20) |
+| ἑλικοειδῶς; κυκλικῶς; κατ᾿ εὐθεῖαν; κυκλοφορικός | spirally; in a circle; in a straight line; circular | S2, S5 (ἑλικοειδής spiral, § 20) |
+| ἀνέλιξις; ἀνελίττω; ἀνακυκλέω; περιέλιξις; ἀποκατάστασις | unrolling; unroll; circle round; rolling-round; restoration | S2, S3, S5 (συνέλιξις rolling-together, § 19) |
+| περιχορεύω; περιπορεύομαι | dance round; go round | S2 |
+| ἀποκινέω; ἀμετακίνητος; ἀμεταχώρητος | move away; unshifting; not passing over | S4, S2, S5 |
+| ἄναντες; κάταντες | the uphill; the downhill | S1 |
+| μεταβατικός | transitional | S2 |
+| ταὐτῶς | identically / in the same way | split: "identically" dn-009 p0357.40, dn-010 p0360.08 (S3); "in the same way" dn-018 p0456.30 (S5), where it falls together with ὡσαύτως |
+| ὡσαύτως; ταὐτοειδῶς | in the same way; same-formedly | S3, S5 |
+| συντάσσω; ἀσύντακτος | co-order; not co-ordered | S5 |
+| διάκοσμος; διακοσμέω | array (§ 10); order | S5 |
+| εὐμετρία; ἀναλογικός | good measure; proportional | S5, S4 (συμμετρία due measure, § 19) |
+| ὑπερίστημι; ὑπέρτερος | stand above; higher | S3 |
+| ὑπεραίρω | rise above | S4: dn-013, dn-016 ×2; split: dn-003 p0322.38 ὑπερηρμένης "exalted above" (S1), dn-005 p0341.24 ὑπεραίρουσαν "overtopping" (S2) |
+| ἐκτείνω | extend | S4 (ὑπερεκτείνω stretch out over, ὑπερτείνω overstretch, § 21) |
+| ἐξορίζω; συνίστημι; μετατίθημι | banish; constitute; transfer | S5, S4 |
+| καθέδρα; ἕδρα; ἑστία | session; seat; hearth | S5, S4 |
+| πρόθυρα; πρεσβεῖα; πρεσβεύω | vestibules; prerogatives; prize | S4, S2, S5 |
+
+**Peace, power, justice:**
+| Greek | English | note |
+|---|---|---|
+| δυναμόω; δυναμοποιός | empower; power-making | S5 |
+| πανσθενής; παντοδαπός; καρτερώτατος | all-strong; all-various; mightiest | S4, S6 |
+| ὁμοδύναμος | of equal power | S5, S6 |
+| δεσπόζω; ἰσουργέω | be master; work equally | S5 (δυναστεία sovereignty, § 20) |
+| παρευδοκιμέω; προσπάθεια; περίστασις | surpass in esteem; attachment; straits | S5 |
+| ἀνδρικῶς; ἀνδρείως; ἀρρενότης | manfully; bravely; manliness | S5 |
+| ἀζήλωτος; ἀνέραστος | no object of zeal; not yearned for | S5 (ζηλωτός object of zeal, § 19; ἐπέραστος lovely, § 20) |
+| ἀρνέομαι | disown | S5 (ἄρνησις disowning, § 20; off ἀποφάσκω deny) |
+| εἰρηναῖος; εἰρηνόδωρος; εἰρηνόχυτος; εἰρηνεύω | peaceful; peace-giving; peace-pouring; be at peace / bring to peace | S3, S6 (εἰρηνικός peaceable, § 18) |
+| ἡσυχία; ἠρεμέω; ἀφθεγξία | stillness; be quiet; unutterance | S6 (ἄφθεγκτος unutterable) |
+| παγκτησία | all-possession | S6 |
+
+**Other:**
+| Greek | English | note |
+|---|---|---|
+| ἐξῃρημένως | in set-apart wise | S2; split: dn-006 ×2, dn-014, dn-018 "in set-apart wise"; dn-002 p0298.41 "as set apart" (S1) |
+| ἀγάπη; ἀγάπησις | love; loving | S2 (ἀγαπητός beloved, § 21) |
+| ἐφετός; ἐραστός; ἔφεσις | longed-for; yearned for; longing | S2, S3, S6 (§§ 15, 17) |
+| θέλγω; χαμαίζηλος | charm; earthbound | S2 |
+| σπουδή | earnestness | S2 (ζῆλος zeal, § 18) |
+| ὡραιότης; καλλοποιός; καλλιεργέω | fairness; beauty-making; work beautifully | S2, S3, S4 |
+| ἀνεπιθόλωτος | unclouded | S2 |
+| ἐνδεχόμενος; ἐγχωρῶν | possible; allowed | S2 |
+| ἐγχειρίζω; πρακτικεύομαι | commit; act | S2 |
+| αὐτενέργητος; αὐτονόητος | self-active; self-intelligible | S2, S3 (§ 18 αὐτο- + adjective "self-") |
+| νοερότης | noeticity | S2 |
+| στοιχείωσις; στοιχειόω; στοιχεῖον | *Elements* (Hierotheus's title); instruct in the elements; element / letter by sense | S2 (στοιχειώδης elemental, στοιχειωτικός element-forming, § 20) |
+| ὑφειμένως; ἐσχάτως | subordinately; uttermostly | S6 |
+| ἀνθρωπικῶς; σύντροφος (τὸ σ.) | humanly; what is bred with (us) | S4 |
+| ὅρασις | seeing ("the mystical seeings") | S1, as ruled, kept though awkward |
+
+**Struck by §§ 19–23 and not to be revived:** S1 κανών "rule" (now canon, § 19), παράγω / παραγωγή / παρακτικός "lead forth / leading-forth / that leads forth" (produce, production, producing, §§ 19–20),
+ὑπερτελής "superperfect" (superfinal, § 19), ἀμέθεκτος "unpartaken" (unpartakable, § 19), παράδειγμα "paradigm" of an illustration (example, § 19), καθόλου "at all / altogether" (universally, § 19),
+περιληπτικός / -ῶς "comprehending / comprehensively" (embracing, § 21), ἀκραιφνής "untainted" (unalloyed, § 21), πλάσις "fashioning", διαπλάττω "fashion", θεοπλαστία "God-fashioning" (mould, moulding, God-moulding, § 21 addenda),
+εἰδοποιός "form-making" (form-giving, § 23); S2 ἀρχισυναγωγός "chief-gatherer" (source-gathering, § 20), λέξις "expression" (diction, § 20), ἐπιβάλλω / ἐπιβολή "apply oneself / application" (approach, § 19),
+παράγω "bring into being" (produce, § 19), συνοχικός "that holds together" (holding-together, § 19), δημιουργός "Maker" and δημιουργέω "craft" (Fashioner, fashion, § 19), ἀμοιβαῖος "alternating" (reciprocal, § 19),
+ἀφορίζω "set apart" (mark off, § 19), ζηλωτός "zealed-for" (object of zeal, § 19), καθ᾿ ἡμᾶς "on our level" of things (our, § 19), περιλαμβάνω "comprehend" (embrace, § 20), διεξοδικῶς "discursively" (in detail, § 20),
+κρᾶσις "blend" (blending, § 20), ἐμπίπλημι "fill" (fill up, § 21 addenda), διαιρετικός "distinguishing" (dividing, § 21); S3 ἀλλοιόω "change" with ἀλλοίωσις "change" (alter, alteration, §§ 22–23),
+εἰδοποιός "form-making" (§ 23), συγκρατικός "commingling" (co-holding, § 19), ἔνθεος "God-filled" at p0362.05 ("in God", § 19), ἀγαπητός "loved" (beloved, § 21), καταδεέστερος "lowlier" and ὁμόστοιχος "co-ordinate" (inferior, of the same row, § 21),
+ἐγκόσμιος "mundane" (intramundane, § 21), ἀσύμμετρος "unmeasured" and ἀσυμμετρία "want of measure" (incommensurate, want of due measure, § 21), συλλαμβάνω "comprehend" (take together, § 21);
+S4 ὁ προών "he who pre-exists" and τὸ προεῖναι "to pre-exist" (he who is before, to be before, §§ 20–21), συλλαμβάνω / συνειλημμένως / προσυλλαμβάνω "comprehend / comprehensively / comprehend beforehand" (§ 21),
+ἐπινοέω "think of" (devise, § 20), ἀρρεπής "unswaying" (uninclining, § 20), ὑπερεκτείνω "extend beyond / be out-extended by" (stretch out over, § 21), διεξοδικός "discursive" (detailed, § 21), συνοπτικός "that sees together" (synoptic, § 21),
+ἀπαναίνομαι "disown" (refuse, § 21), φορά "drift" (transport, § 21), φρουρά "keeping" and φρουρέω "keep" (guard, § 23), περιουσία "surplus" (abundance, § 22), περισσεία "abundance" (overflow, § 22);
+S5 ἀλλοίωσις "change" (alteration, § 22), ἑτεροίωσις "alteration" (§ 18's word, now othering, § 22), ἀδράνεια "inertness" (want of force, § 23), ἐπέραστος "to be yearned for" (lovely, § 20), στάσις "rest" at p0448.39 (stand, § 20),
+πλάττω "fashion" (mould, § 21 addenda), ἀπροσδεής "without need" (dn-018, not in the report; in need of nothing, § 22); S6 θεϊκῶς "divinely" (deifically, § 20), βασιλεία "kingdom" outside Scripture (kingship, § 20), χορηγία "supply" (bestowal, § 20),
+στοιχειωτικός "elemental" (element-forming, § 20), αὐτὸ τὸ εἶναι "being itself" (to be itself, § 20), προεπινοέω "conceive beforehand" (devise beforehand, § 20).
+
+**Checked against the chunks (drafter, 2026-12-09):** 117 lemma groups by a per-chunk count of Greek hits in the scaffolds against the English in `dn-0NN.en.md` (every disagreement read at its site), and 13 more site by site (the split rows, χωρέω, ἐξίσταμαι, παγκρατορικός, ἀφοριστικός, ἄφθονος). Two places disagreed with the decisions at the head of this section (dn-006 p0349.43 ἀδρανεία "inertness", dn-014 p0411.44 φρουρούμενα "kept"); the fixer corrected both, and every row now matches what the chunks print.
