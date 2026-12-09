@@ -1,5 +1,11 @@
 chunk	tag	printed	reading	comment
-ep-001	p0533.21	ὑπουσίως	ὑπερουσίως	plate=ὑπουσίως (no ερ; call 13); should be ὑπερουσίως
-ep-003	p0546.21	ἀποπέπ	ἀποπέπτωκε	plate=ἀποπέπ (acute on ε; the line ends there with no hyphen, «τωκε» is not printed on this or the next line: type lost); intended ἀποπέπτωκε; Greek set to the plate accent ἀποπέπ (hand, ruled+checked)
-ep-002	p0539.31	ἕκαστυς	ἕκαστος	plate=ἕκαστυς (υ before final ς, cup-shaped not round); should be ἕκαστος
-ep-002	p0540.25	δφξαν,	δόξαν,	plate=δφξαν (glyph after δ has stem up and down, phi-shaped, not round ο); should be δόξαν
+ep-001	p0533.21	ὑπουσίως	ὑπερουσίως	plate=ὑπουσίως (no ερ; call 13); should be ὑπερουσίως; English follows Migne's c1.13 «γρ. ὑπερουσίως» (§ 9 (b), T note ep-001 n.7)
+ep-003	p0546.21	ἀποπέπ	ἀποπέπτωκε	plate=ἀποπέπ (acute on ε; the line ends there with no hyphen, «τωκε» is not printed on this or the next line: type lost); intended ἀποπέπτωκε; Greek set to the plate accent ἀποπέπ (hand, ruled+checked); § 9 (c), T note ep-003 n.57
+ep-002	p0539.31	ἕκαστυς	ἕκαστος	plate=ἕκαστυς (υ before final ς, cup-shaped not round); should be ἕκαστος; re-read by the plate-fixer at native pixels: the glyph is open-topped like the υ of αὐτὸς on the same line, unlike the closed ο of τὸ: kept (T note ep-002 n.23)
+ep-002	p0540.25	δφξαν,	δόξαν,	plate=δφξαν (glyph after δ has stem up and down, phi-shaped, not round ο); should be δόξαν; re-read by the plate-fixer at native pixels: a stem above and a descender below the bowl, as φ (ό at p0540.15 has neither): kept (T note ep-002 n.7)
+ep-003	p0545.04	ἐγχειρήσασα	ἐγχειρίσασα	plate=ἐγχειρήσασα (η); ἐγχειρέω has no construction for the dative ἑτέροις beside the accusative τὴν μετάδοσιν; English follows c1.75 ἐγχειρίσασα, D. (§ 9 (b), T note 32)
+ep-003	p0546.40	ἀφορίζεσθαι [call], πλὴν	ἀφορίζεσθαι), πλὴν	plate opens «(» at p0546.36 (δίκαια) and prints no closing bracket; English closes before πλήν on the sense (§ 9 (c), T note 54); checked/ «»» after ἀφορίζεσθαι is the call, a stray
+ep-004	p0549.04	συνοικήσαντες	συνοικίσαντες	συνοικέω has no construction for the accusative κακίαν ἢ ἀγαθότητα; English follows c2.9 «lege συνοικίσαντες, ut habet D.» (§ 9 (b), T note 37)
+ep-006	p0555.19	ἐφιεμένην	ἐφιεμένη	plate=ἐφιεμένην (final ν); accusative with nothing to agree with; English follows c2.51 ἐφιεμένη, D. S. P. (§ 9 (b), T note 3)
+ep-006	p0556.11	ἀγαθότητα	ἀγαθότητι	plate=ἀγαθότητα; a second accusative beside τοὺς τρεφομένους has no construction with χειραγωγέω; English follows c2.58 ἀγαθότητι, D. P. (§ 9 (b), T note 9)
+ep-007	p0560.03	ὕστερος	ὕστερον	plate=ὕστερος (final ς); nominative with nothing to agree with, set against νῦν μέν; English follows c2.69 «ὕστερον» (§ 9 (b), T note 10)

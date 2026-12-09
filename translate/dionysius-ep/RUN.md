@@ -43,3 +43,17 @@ Plate read of all 237 table rows and 255 DOUBTS rows inside the spans (492, each
 - DO NOT re-run kt-apply (it rebuilds checked/ from ruled/). English NOT touched except the verdict text of the OCR tables; all changes needed are in IMAGE-CHECK-FINDINGS.md (sense-changing first: ep-006 n.3 ἐφιεμένην and n.9 ἀγαθότητα are printed, ep-003 n.32 ἐγχειρήσασα [?], p0546.40 no closing parenthesis, p0546.21 ἀποπέπ, p0560.03 ὕστερος).
 - notes/ untouched: result-1.jsonl anchors for hand-changed words (p0541.10, p0541.27 δυνατὸν, p0544.30 etc.) may need re-pointing by the apparatus agent.
 
+
+## ✅ Plate fixes DONE (plate-fix translator, Opus, 2026-12-09; LOCAL, no commit)
+GLOSSARY § 9 with § 22 applied site by site; record `PLATE-FIXES.md` (DN's shape). Every IMAGE-CHECK-FINDINGS item, every PRINT-ERRORS row, the brief's named sites and all 141 MATERIAL rows decided; every plate-claim note swept against checked/.
+- **Counts:** (a) 138 (6 § 1 sites + 8 material with a T note + 124 shown at foot) · **(b) 6** (p0533.21 → c1.13; p0545.04 → c1.75; p0549.04 → c2.9, which the English had followed silently; p0555.19 → c2.51; p0556.11 → c2.58; p0560.03 → c2.69) · **(c) 4** (p0539.31 ἕκαστυς, p0540.25 δφξαν, p0546.21 ἀποπέπ, p0546.40 the missing closing bracket). **T notes: 8 added, 19 rewritten/extended; no renumbering. [?] left: 0.**
+- English changed at: p0539.32 (follows the low full stop), p0545.04 and p0556.11 ([?] dropped), p0555.44 (follows the raised point after μένων).
+- Step 2: ἕκαστυς and δφξαν re-read at native pixels beside same-line controls. **Both kept as misprints**; checked/ and ruled/ untouched; PRINT-ERRORS comments extended.
+- PRINT-ERRORS.tsv 4 → 10 data rows (+6 (b)/(c) sites). Per chunk: markers = definitions = 1…n; prose negation counts unchanged; note negation counts rose only through note wording.
+- ⚠ For the coordinator (PLATE-FIXES § 4): two borderline (b) rulings (p0545.04, p0556.11); the p0555.44 recast; IMAGE-CHECK call numbers at p0546.40 (93) and p0557.05 (68) disagree with the apparatus (c1.92, c2.65), so the notes give no number; checked/ keeps non-words at `?` sites (p0553.35, .38, .40, p0559.34); checked/ p0546.40 «»» = call (stray).
+
+## Coordinator after plate fixes (Opus, 2026-12-09)
+- The six (b) rulings stand, the two borderline ones included (p0545.04 ἐγχειρήσασα: τὴν μετάδοσιν + ἑτέροις needs ἐγχειρίζω; p0556.11: χειραγωγέω has object and goal). ἕκαστυς / δφξαν kept as misprints on the plate-fixer's native-pixel read. Call-number disagreements: the apparatus (verified ×3) governs.
+- **Hand repairs in checked/ + ruled/** (the image check left Kraken's forms where the soft scan was unresolved; a non-word or a misread that the scan cannot contradict is set to the evident word, as the English already reads):
+  p0553.35 Θεουιδῆ πόντα → Θεοειδῆ πάντα · p0553.38 ἀποῤῥη του → ἀποῤῥήτου · p0553.40 ἀνακαλύττεσθαι → ἀνακαλύπτεσθαι · p0559.34 ἀφεμένυυς → ἀφεμένους · p0533.14 ὃν → ὂν (τοὺς ἔχοντας ὂν φῶς) · p0535.02 εἶ → εἰ · p0547.30 εἲ πού → εἴ πού.
+  Bands 0 mismatches after; apparatus re-placed 160/0. ⚠ kt-apply is NOT to be re-run on Ep.
