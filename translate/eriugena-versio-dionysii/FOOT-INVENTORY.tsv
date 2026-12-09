@@ -1,0 +1,86 @@
+leaf	cols_printed	head	vl_present	vl_max_key	vl_contiguous(Y/N/unsure)	sigla	notae_present	notae_letters	notae_kind	other_at_foot	doubt
+n551	1025/1026	VERSIO OPERUM S. DIONYSII. - TESTIMONIA.	Y	14	Y	P U J	N			Sigla list (Basil. 1503 P; Usserius U; Cod. Florent. J) and title 'TESTIMONIA I' at page head; signature PATROL. CXXII. 33	
+n552	1027/1028	JOANNIS SCOTI	Y	46	Y	J P U	Y	a	Scripture locator (Act. XVII)		none; single NOTAE a
+n553	1029/1030	VERSIO OPERUM S. DIONYSII. - PRAEFATIO.	Y	24	Y	B C D E F G H; Usser.; Angelo Mai	N			Two-column dedicatory verse epigram (Praefatio poem) fills the text above VL	
+n554	1031/1032	JOANNIS SCOTI	Y	42	Y	B C D E F G H; Usser.	N			Dedicatory epistle heading 'Gloriosissimo catholicorum regum Carolo Joannes...' at page head	starred sub-key 27* (extra entry 'F glossa i.e. excusationis') between 27 and 28; entries=43, max numbered key 42
+n555	1033/1034	VERSIO OPERUM S. DIONYSII. - PRAEFATIO.	Y	30	Y	B C D E F G H; Usser.	Y	a	prose (Latin comment of D hand, 'Ad vocem contemplatus...'; one note across two columns)		
+n556	1035/1036	JOANNIS SCOTI	Y	22	Y	B C D E F G H; Usser.	Y	a	prose (E enumerat hoc ordine: list of angelic images; spans 2 columns)	Argumentum chapter list (Cap. VI-IX with titles) in text area above VL	
+n557	1037/(left corner cropped) 1038	VERSIO OPERUM S. DIONYSII. - CAELESTIS IERARCHIA.	Y	41	unsure	A B D E F G H; Usser.	Y	a b c d	Scripture locator (a,b letters cropped off; c Joan. I; d Ephes. V)	Left edge of scan clipped; title block 'SANCTI DIONYSII AREOPAGITAE ... EPISCOPORUM' (note 1 on it)	left margin clipped: VL key 1 and NOTAE letters a,b not visible; 41 read from final entry 'A perfectissima, positio'; last text key may read 41 or 42
+n558	1039/1040	JOANNIS SCOTI	Y	29	Y	A B E H	Y	a b	Scripture locator		
+n559	(left corner cropped)/1042	VERSIO OPERUM S. DIONYSII. - CAELESTIS IERARCHIA.	Y	38	Y	A B E H	Y	a b c	Scripture locator	Left edge clipped	key 1 clipped (inferred); NOTAE a,b letters clipped, inferred from layout (2 left lines + c Gen. I right)
+n560	1043/1044	JOANNIS SCOTI	Y	35	Y	A B E H	Y	a b c d e	Scripture locator		starred sub-key 25* (Sic ABEH) between 25 and 26; last key '35' small print; third NOTAE letter prints like 'f' but must be c
+n561	1045/(left corner cropped) 1046	VERSIO OPERUM S. DIONYSII. - CAELESTIS IERARCHIA.	Y	44	Y	A B E H	Y	a	Scripture locator (I Cor.? III; I Joan. III; Matth. V)	Left edge clipped; VL entry 43 includes editorial remark that some verses are supervacanea / extant in some codices	key 1 clipped; NOTAE letter clipped, single line so assumed one note a
+n562	1047/1048	JOANNIS SCOTI	Y	21	Y	A B E H	Y	a b c d e f g h i j	Scripture locator		
+n563	1049/1050	VERSIO OPERUM S. DIONYSII. - CAELESTIS IERARCHIA.	Y	21	Y	A B E H	Y	a b c d	Scripture locator		
+n564	1051/1052	JOANNIS SCOTI	Y	17	unsure	A B E H; A*	Y	a b	Scripture locator		first VL entry ('Sic codd., A prosequamur') has no printed number (key 1?); starred sub-key 10* (A* omnibus) after 10; entries=18
+n565	1053/1054	VERSIO OPERUM S. DIONYSII. - CAELESTIS IERARCHIA.	Y	14	Y	A A* B E H	Y	a b	Scripture locator	New chapter heading 'De Dominationibus et Virtutibus et Potestatibus, et de media earum Ierarchia' (Cap. VIII) starts mid-page in left column	
+n566	1055/1056	JOANNIS SCOTI	Y	13	Y	A B E H	Y	a b c d e f g	Scripture locator	CAPITULUM IX heading at top of right column	left corner garbled (10?5) but consistent; starred sub-key 7* (taxiarchiam om. BEH) after 7; entries=14
+n567	(left corner cropped) 1058 [1037 expected 1057]	VERSIO OPERUM S. DIONYSII. - CAELESTIS IERARCHIA.	Y	10	Y	A B E H	Y	a b c d e f g h	Scripture locator (a-d left col, letters clipped; e Gen. XLI; f Dan. II; g Psal. CXXXIV...; h Dan. X)	Left edge clipped; signature line PATROL. CXXII. 34 at foot	left corner cropped, right corner read 1058 (ok); key 1 and letters a-d clipped; starred sub-key 1* (se om. BE); entries=11
+n568	1059/1060	JOANNIS SCOTI	Y	8	Y	A B E H	Y	a b	Scripture locator		starred sub-key 1* (E Manifestas) after 1; entries=9
+n569	1061/1062	VERSIO OPERUM S. DIONYSII. - CAELESTIS IERARCHIA.	Y	7	Y	A* B E H	Y	a b	Scripture locator	CAPITULUM XIII heading (Quare a Seraphim dicatur purgatus fuisse propheta Isaias) at top of left column	
+n570	1063/1064	JOANNIS SCOTI	Y	4	Y	A B E H	Y	a	Scripture locator (Dan. VII, 10)	CAPITULUM XV heading (Quae sint formativae angelicarum virtutum imagines) starts mid-page right column	corner numerals garbled but consistent
+n571	1065/1066	VERSIO OPERUM S. DIONYSII. - CAELESTIS IERARCHIA.	Y	8	Y	A B E H	Y	a b	Scripture locator		one entry reads DH (prob. BH)
+n572	1067/1068	JOANNIS SCOTI	Y	5	Y	B E H; A	Y	a b c d e f g	Scripture locator (d continues into right column without a letter)		NOTAE e prints like 'c'; sequence a-g inferred from layout
+n573	1069/1070	VERSIO OPERUM S. DIONYSII. - ECCLESIASTICA IERARCHIA.	Y	8	Y	A B E H; Conj.	Y	a b c d e	Scripture locator	Large title block 'SANCTI DIONYSII AREOPAGITAE / LIBER SECUNDUS / DE ECCLESIASTICA IERARCHIA'; prologue heading '...IN BEATUM DIONYSIUM DE ECCLESIASTICA IERARCHIA'; 'INCIPIUNT CAPITULA' list I-V (list continues next page); Hebrew/Greek in text	left edge clipped: VL keys 1 and 8 and NOTAE letters a,b,c clipped; 1 and 8 inferred from text key 8 on 'IERARCHIA 8' and sequence
+n574	1071/1072	JOANNIS SCOTI	Y	4	Y	A B E H	N			Capitula list continues at top (VI, VII) from previous leaf; foot below VL blank	
+n575	1073/1074	VERSIO OPERUM S. DIONYSII. - ECCLESIASTICA IERARCHIA.	Y	7	Y	A B E H	Y	a b	Scripture locator		
+n576	1075/1076	JOANNIS SCOTI	Y	3	Y	A B E H	Y	a b c d	Scripture locator	Subheading 'Theoria.' mid-page right column	
+n577	1077/1078	VERSIO OPERUM S. DIONYSII. - ECCLESIASTICA IERARCHIA.	Y	6	Y	B E H	N				
+n578	1079/1080	JOANNIS SCOTI	Y	1	Y	B H	Y	a	Scripture locator (Joan. XIV)	CAPITULUM III heading (De perficiendis in synaxi) mid-page left column; large blank space below NOTAE	
+n579	1081/1082	VERSIO OPERUM S. DIONYSII. - ECCLESIASTICA IERARCHIA.	Y	6	Y	A B E H	N				corner numerals garbled but consistent
+n580	1083/1084	JOANNI SCOTI (EH)	Y	11	Y	A B E H (BH, AE, E)	Y	a-b	Scripture	none	
+n581	1085/1086 (OCR read 1083/1086)	VERSIO OPERUM S. DIONYSII - ECCLESIASTICA IERARCHIA	Y	2	Y	A C E	Y	a-d (4)	Scripture + prose (key d carries Joan. XIII; then 'Luter i.e. loutér, lavacrum'; then Exod. XXX, XXXVIII et XL, as unlettered continuation lines)	none	note d is composite; the two unlettered lines read as part of d; if they are separate notes max could be 6
+n582	1087/1088 (second corner printed as 1089-like)	JOANNIS SCOTI	Y	5	Y	A E B H	Y	a-b (2)	Scripture (Matth/Marc/Luc/1 Cor; Luc/Matth/1 Cor)	none	right corner glyph smudged, reads 108? ; foot note keys print as raised numerals but text anchors are letters a,b
+n583	1089/1090	VERSIO OPERUM S. DIONYSII - ECCLESIASTICA IERARCHIA	Y	5	Y	A B E H	Y	a-b (2)	Scripture	'Theoria.' subhead mid-page; signature 'PATROL. CXXII. 35' at foot	
+n584	1091/1092	JOANNIS SCOTI	Y	11	Y	A B E H	Y	a (1)	Scripture (Isa. VI)	none	text anchor a is in right column
+n585	1093/1094	VERSIO OPERUM S. DIONYSII - ECCLESIASTICA IERARCHIA	Y	7	Y	A B E H	N			none	
+n586	1095/1096	JOANNIS SCOTI	Y	6	Y	A B E H	Y	a-b (2)	a Scripture (Exod. ?V; Hebr. VIII); b PROSE with Greek (Codex Joannis Scoti mutilus... Corderii Tom. I p.358, p.360 Greek quotations; 'versionis codd. desiderantur')	none	entry 6 VL is long and wraps; b is a long prose note
+n587	1097/1098	VERSIO OPERUM S. DIONYSII - ECCLESIASTICA IERARCHIA	Y	6	Y	A B E H	N			italic subhead 'Mysterium sacerdotalium consummationum.' mid-page (right col)	
+n588	1099/1100	JOANNIS SCOTI	Y	4	Y	A B E H	Y	a-c (3)	Scripture	'Theoria.' subhead at top of left col	
+n589	1101/1102	VERSIO OPERUM S. DIONYSII - ECCLESIASTICA IERARCHIA	Y	12	Y	A B E H	N			'Theoria.' subhead mid-page (right col)	
+n590	1103/1104	JOANNIS SCOTI	Y	7	Y	A B E H	N			CAPITULUM VII 'De perficiendis in dormientibus' begins mid-page right col	key 1 numeral not legible at start of entry 1 ('ordines - consequentem om. BH') but sequence 2-7 follows
+n591	1105/1106	VERSIO OPERUM S. DIONYSII - ECCLESIASTICA IERARCHIA	Y	2	Y	E AE	Y	a-c (3)	Scripture	none	
+n592	1107/1108	JOANNIS SCOTI	Y	7	Y	A B E H	Y	a-c (3)	Scripture (b is a long list wrapping to a second line)	none	corners printed damaged (1:07 / 1:03)
+n593	1109/1110	VERSIO OPERUM S. DIONYSII - ECCLESIASTICA IERARCHIA	Y	2	Y	B H A E	Y	a-f (6)	Scripture	none	
+n594	1111/1112	JOANNIS SCOTI	Y	10	Y	A B E H	N			END of Ecclesiastica Hierarchia; full-width TITLE 'DE DIVINIS NOMINIBUS.', Epigramma in beatum Dionysium (italic verse), Compresbytero Timotheo..., 'INCIPIUNT CAPITULA DE DIVINIS NOMINIBUS' with chapter list I-XIII in two columns; VL keys 7-10 refer to the title block	keys 1-6 refer to EH text above, 7-10 to title block/capitula
+n595	1113/1114	VERSIO OPERUM S. DIONYSII - DE DIVINIS NOMINIBUS	Y	14	N	A A* E B H (A* = A with asterisk/superscript)	Y	a (1)	Scripture (I Cor II, 4)	'INCIPIT LIBER DE DIVINIS NOMINIBUS.' full-width title at top; foot text ends mid-sentence	VL printed keys: 1-10, then 12, 13, 14 -- key 11 not seen (13 entries printed, max key 14); checked zoomed crop
+n596	1115/1116	JOANNIS SCOTI	Y	4	Y	A B E H	Y	a-d (4)	Scripture	none	
+n597	1117/1118 (second corner garbled)	VERSIO OPERUM S. DIONYSII - DE DIVINIS NOMINIBUS	Y	7	Y	A E H	Y	66: a-z (25, no j; w printed as vv) + aa-zz (25, no jj) + aaa-qqq (16, no jjj)	Scripture locators only (one entry lll wraps to 2 lines)	NOTAE block fills the foot in 3 columns; no other apparatus	count derived from column rows 23+23+20=66; letter run confirmed with anchors kk ll mm nn oo pp qq in top-strip text; VL rule at top of crop so full VL seen
+n598	1119/1120	JOANNIS SCOTI	Y	4	Y	A B E H	Y	a-z (25 no j) + aa = 26	Scripture (all)	none	3-column block 9+8+9 rows; i then k (no j); w printed as vv
+n599	1121/1122	VERSIO OPERUM S. DIONYSII - DE DIVINIS NOMINIBUS	Y	5	Y	A B E H	N			signature 'PATROL. CXXII. 36' at foot	
+n600	1123/1124 (printed 1125-like / 1124 smudged)	JOANNIS SCOTI	Y	6	Y	E H A	Y	a (1)	Scripture (Matth. XIV; Marc. VI; Joan. VI)	italic quoted passage 'Sanctissimi Ierothei ex theologicis commentis' begins mid-page (right col)	left corner reads 1125 or 1123 (smudged), likely 1123; right corner 1124 smudged
+n601	1125/1126	VERSIO OPERUM S. DIONYSII - DE DIVINIS NOMINIBUS	Y	8	Y	A B E H	Y	a (1)	Scripture (I Cor. VIII, 5)	none	entry 8 'Sic codd., index capitulorum quae sit'
+n602	1127/1128	JOANNIS SCOTI	Y	2	Y	A B E H	Y	a (1)	Scripture (Hebr. V)	CAPITULUM IV with italic title begins mid-page right col	
+n603	1129/1130	VERSIO OPERUM S. DIONYSII - DE DIVINIS NOMINIBUS	Y	1	Y	A E	N			none	
+n604	1131/1132	JOANNIS SCOTI	Y	2	Y	B H	Y	a-c (3)	Scripture	none	
+n605	1133/1134	VERSIO OPERUM S. DIONYSII - DE DIVINIS NOMINIBUS	Y	4	Y	B H E A	Y	a (1)	Scripture (Rom. XI, 36)	none	
+n606	1135/1136	JOANNIS SCOTI	Y	2	Y	E A H	Y	a-e (5)	Scripture	none	
+n607	1137/1138	VERSIO OPERUM S. DIONYSII - DE DIVINIS NOMINIBUS	Y	5	unsure	A E B H	N			italic passage (quoted hymn) at top of foot; new paragraph 'Unde ergo est malum'	VL entry 3 runs off/damaged at right edge ('E daem...'); entry 5 key glyph is bullet-like; 5 entries counted
+n608	1139/1140 (right corner smudged)	JOANNIS SCOTI	Y	6	Y	E A B H O (OAE)	N			none	right corner glyph smudged, reads 114?
+n609	1141/1142	VERSIO OPERUM S. DIONYSII - DE DIVINIS NOMINIBUS	Y	2	Y	A B E H	Y	a-b	Scripture locators		
+n610	1143/1144	JOANNIS SCOTI	Y	4	Y	A B E H	N	none			head reads JOANNIS SCOTI only
+n611	1145/1146	VERSIO OPERUM S. DIONYSII - DE DIVINIS NOMINIBUS	Y	8	Y	A B E H	Y	a-b	Scripture locators		
+n612	1147/1148	JOANNIS SCOTI	Y	6	Y	A B E H	Y	a	Scripture locators	CAPITULUM V heading at page top (key 1 sits in heading)	
+n613	1149/1150	VERSIO OPERUM S. DIONYSII - DE DIVINIS NOMINIBUS	Y	4	Y	A B E H	N	none			
+n614	1151/1152	JOANNIS SCOTI	Y	5	Y	A B E H	Y	a-b	a Scripture; b printed only as 'P' (truncated)	CAPITULUM VII heading mid-page right col	note b text is just 'P'
+n615	1153/1154	VERSIO OPERUM S. DIONYSII - DE DIVINIS NOMINIBUS	Y	8	Y	A B E H	Y	a-e	Scripture locators	gathering signature PATROL. CXXII / 37	
+n616	1155/1156	JOANNIS SCOTI	Y	5	Y	A B E H	Y	a-c	Scripture locators		
+n617	1157/1158	VERSIO OPERUM S. DIONYSII - DE DIVINIS NOMINIBUS	Y	5	Y	A B E H	Y	a	Scripture locators		
+n618	1159/1160	JOANNIS SCOTI	Y	5	Y	A B E H	Y	a-b	Scripture locators		
+n619	1161/1162	VERSIO OPERUM S. DIONYSII - DE DIVINIS NOMINIBUS	Y	10	Y	A B E H	N	none			
+n620	1163/1164	JOANNIS SCOTI	Y	4	Y	A B E H	Y	a-b	Scripture locators	CAPITULUM XI heading mid-page right col	
+n621	1165/1166	VERSIO OPERUM S. DIONYSII - DE DIVINIS NOMINIBUS	Y	2	Y	A B E H	N	none			
+n622	1167/1168	JOANNIS SCOTI	Y	7	Y	A B E H	Y	a-b	Scripture locators		
+n623	1169/1170	VERSIO OPERUM S. DIONYSII - DE DIVINIS NOMINIBUS	Y	7	Y	A B E H	N	none			
+n624	1171/1172	JOANNIS SCOTI	Y	5	Y	A B E H	Y	a-b	prose (MS explicit/incipit rubrics)	end of De divinis nominibus; full-width title INCIPIT LIBER DE MYSTICA THEOLOGIA + CAPITULUM I at foot	VL key 1 and note a anchors not in view of foot crop (fall in text above)
+n625	1173/1174	VERSIO OPERUM S. DIONYSII - MYSTICA THEOLOGIA	Y	10	Y	A B E H	N	none		chapter II heading at top of right col; black bar scan artifact above header	key 6 entry partly garbled but present
+n626	1175/1176	JOANNIS SCOTI	Y	10	Y	A B E H	Y	a	prose (Explicit/In caliginem clarissimam... rubric)	end of Mystica Theologia (Explicit); full-width title SANCTI DIONYSII AREOPAGITAE EPISTOLAE DIVERSAE + contents list I-X (key 10 = Pathmos in list)	
+n627	1177/1178	VERSIO OPERUM S. DIONYSII - EPISTOLAE	Y	3	unsure	A B E	Y	a-d	Scripture locators	top: INCIPIUNT EPISTOLAE DIVERSAE heading (key 1); Epp. III-IV start	third VL entry 'et scientiam om. codd.' printed without its numeral; text marker 3 present after 'scientiam'; counted as 3
+n628	1179/1180	JOANNIS SCOTI	Y	3	Y	A B E H	Y	a-f	Scripture locators (d continues across columns to Exod. VII-XII)	Ep. VI begins at page top	
+n629	1181/1182	VERSIO OPERUM S. DIONYSII - EPISTOLAE	Y	4	Y	A B E H	Y	a-f	Scripture locators (c runs over several lines)		
+n630	1183/1184	JOANNIS SCOTI	Y	7	Y	A B E H	Y	a-c	Scripture locators		
+n631	1185/1186	VERSIO OPERUM S. DIONYSII - EPISTOLAE	Y	6	Y	A B E H	Y	a-h	Scripture locators	gathering signature PATROL. CXXII / 38	
+n632	1187/1188	JOANNIS SCOTI	Y	5	Y	A B E H	Y	a	Scripture (Act. XIII)		block header is 'NOTA.' singular
+n633	1189/1190	VERSIO OPERUM S. DIONYSII - EPISTOLAE	Y	4	Y	A B E H	N	none			
+n634	1191/1192	JOANNIS SCOTI	Y	6	Y	A B E H	Y	a-b	Scripture locators		
+n635	1193/1194	VERSIO AMBIGUORUM S. MAXIMI (running head already of next work)	Y	5	unsure	A B E F H	Y	a-b	prose (B colophon verses 'En ego tantillus Otloh...', explicits; b = codex E lacks carmen)	end of Ep. X and verses on Rome (ending 'Roma misella fores b'). Rule, then second work: JOANNIS SCOTI / VERSIO / AMBIGUORUM S. MAXIMI title, PRAEFATIO, own block NOTAE with a only (Is est hujus libri titulus ... Baronius) - 1 note, letters restarted	Dionysius VL: third entry 'E sicut et eos...' printed without numeral (text marker 3 on 'alios'); keys 1,2,4,5 printed; counted 5; sigla F in key 5. Second text's VL not counted

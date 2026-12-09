@@ -1,0 +1,76 @@
+unit	PL122_unit	PL_first_anchor	PL_end_anchor	leaves(n)	latin_chunks	latin_words	scope	work	migne_url	PG3_Greek_col_start	PG3_Greek_col_end	en_chunks	en_start	en_words	en_per_latin	note
+FRONT	Title block and sigla (Floss)	1025	1025	n551	0000	97	in (Floss title block + sigla; page furniture, not translated text)									"The A-H sigla list (Floss) sits at the head of our TEI; the plate (leaf n551 / PA1025) shows the P/U/J list under TEST-III and the title ""JOANNIS SCOTI / VERSIO / OPERUM S. DIONYSII"" at 1029/30. Plate placement of the A-H block: to be read by the stint (S1)."
+TEST-I	Testimonium I: Nicholas I to Charles the Bald (ann. 861/2)	1025	1025	n551	0000	189	"PROPOSE IN as ""Testimonia"" (Wilson to rule): not Eriugena; Pope Nicholas I, ann. 861/2"									No Greek counterpart; Floss VL present (P, U, J sigla on TEST-III; A-H on the Eriugena pieces).
+TEST-II	Testimonium II: Nicholas I fragment from Ivo of Chartres	1025	1025	n551	0000	105	"PROPOSE IN as ""Testimonia"": not Eriugena; Nicholas fragment via Ivo of Chartres"									No Greek counterpart; Floss VL present (P, U, J sigla on TEST-III; A-H on the Eriugena pieces).
+TEST-III	Testimonium III: Anastasius Bibliothecarius to Charles the Bald	1025	1029	n551-n553	0001	1028	"PROPOSE IN as ""Testimonia"": not Eriugena; Anastasius Bibliothecarius to Charles; primary source on this very translation"									No Greek counterpart; Floss VL present (P, U, J sigla on TEST-III; A-H on the Eriugena pieces).
+DED-VERSE	Eriugena: dedicatory verses (Hanc libam ...) to Charles	1029	1030A	n553	0002	141	in (Eriugena; verse; Greek words in it)									No Greek counterpart; Floss VL present (P, U, J sigla on TEST-III; A-H on the Eriugena pieces).
+PRAEF	Eriugena: Praefatio, letter to Charles the Bald	1031A	1036A	n554-n556	0002	1248	in (Eriugena; letter to Charles)									No Greek counterpart; Floss VL present (P, U, J sigla on TEST-III; A-H on the Eriugena pieces).
+CH-FRONT	CH: book title, capitula table, dedication to Timothy	1036A	1037A	n556-n557	0003	298	in	de-caelesti-hierarchia	/pg/3/de-caelesti-hierarchia/							"Latin-only furniture (title, capitula table, epigramma, summary); the Greek counterpart is the English chunk-0001 title block and, where the Latin prints it, the address ""To the fellow presbyter Timothy, Dionysius the presbyter"" (p3)."
+CH-EPIG	CH: Epigramma in beatum Dionysium	1037A	1037	n557	0003	165	in	de-caelesti-hierarchia	/pg/3/de-caelesti-hierarchia/							"Latin-only furniture (title, capitula table, epigramma, summary); the Greek counterpart is the English chunk-0001 title block and, where the Latin prints it, the address ""To the fellow presbyter Timothy, Dionysius the presbyter"" (p3)."
+CH-01	CH chapter 1	1037	1039B	n557-n558	0003	415	in	de-caelesti-hierarchia	/pg/3/de-caelesti-hierarchia/		0124	0001	0001 p2	641	1.54	
+CH-02	CH chapter 2	1039B	1044B	n558-n560	0004	1412	in	de-caelesti-hierarchia	/pg/3/de-caelesti-hierarchia/	0136	0145	0002	0002 p1	2047	1.45	
+CH-03	CH chapter 3	1044B	1046A	n560-n561	0005	456	in	de-caelesti-hierarchia	/pg/3/de-caelesti-hierarchia/	0164	0168	0003	0003 p1	636	1.39	
+CH-04	CH chapter 4	1046A	1048C	n561-n562	0006	772	in	de-caelesti-hierarchia	/pg/3/de-caelesti-hierarchia/	0177	0181	0004	0004 p1	1113	1.44	
+CH-05	CH chapter 5	1048C	1049B	n562-n563	0006	213	in	de-caelesti-hierarchia	/pg/3/de-caelesti-hierarchia/	0196	0196	0005	0005 p1	306	1.44	
+CH-06	CH chapter 6	1049B	1050A	n563	0006	213	in	de-caelesti-hierarchia	/pg/3/de-caelesti-hierarchia/	0200	0201	0006	0006 p1	302	1.42	
+CH-07	CH chapter 7	1050A	1053C	n563-n565	0007	1083	in	de-caelesti-hierarchia	/pg/3/de-caelesti-hierarchia/	0205	0212	0007	0007 p1	1584	1.46	
+CH-08	CH chapter 8	1053C	1055D	n565-n566	0008	716	in	de-caelesti-hierarchia	/pg/3/de-caelesti-hierarchia/	0237	0241	0008	0008 p1	1062	1.48	
+CH-09	CH chapter 9	1055D	1058B	n566-n567	0009	807	in	de-caelesti-hierarchia	/pg/3/de-caelesti-hierarchia/	0257	0261	0009	0009 p1	1195	1.48	
+CH-10	CH chapter 10	1058B	1059B	n567-n568	0009	269	in	de-caelesti-hierarchia	/pg/3/de-caelesti-hierarchia/	0272	0273	0010	0010 p1	347	1.29	
+CH-11	CH chapter 11	1059B	1060A	n568	0010	238	in	de-caelesti-hierarchia	/pg/3/de-caelesti-hierarchia/	0284	0285	0011	0011 p1	335	1.41	
+CH-12	CH chapter 12	1060A	1060D	n568	0010	270	in	de-caelesti-hierarchia	/pg/3/de-caelesti-hierarchia/	0292	0293	0012	0012 p1	387	1.43	
+CH-13	CH chapter 13	1060D	1064C	n568-n570	0011	1267	in	de-caelesti-hierarchia	/pg/3/de-caelesti-hierarchia/	0300	0308	0013	0013 p1	1836	1.45	
+CH-14	CH chapter 14	1064C	1064D	n570	0012	101	in	de-caelesti-hierarchia	/pg/3/de-caelesti-hierarchia/	0321	0321	0014	0014 p1	141	1.4	
+CH-15	CH chapter 15	1064D	1070C	n570-n573	0013	1769	in	de-caelesti-hierarchia	/pg/3/de-caelesti-hierarchia/	0325	0340	0015-0016	0015 p1	2689	1.52	
+EH-FRONT	EH: book title, epigramma, capitula table, dedication, summary	1070C	1072A	n573-n574	0014	129	in	de-ecclesiastica-hierarchia	/pg/3/de-ecclesiastica-hierarchia/							"Latin-only furniture (title, capitula table, epigramma, summary); the Greek counterpart is the English chunk-0001 title block and, where the Latin prints it, the address ""To the fellow presbyter Timothy, Dionysius the presbyter"" (p3)."
+EH-01	EH chapter 1	1072A	1074B	n574-n575	0014	1095	in	de-ecclesiastica-hierarchia	/pg/3/de-ecclesiastica-hierarchia/		0377	0001	0001 p2	1654	1.51	
+EH-02	EH chapter 2	1074B	1075A	n575-n576	0015	248	in	de-ecclesiastica-hierarchia	/pg/3/de-ecclesiastica-hierarchia/	0392	0392	0002	0002 p1	372	1.5	
+EH-02-M	EH ch.02 Mysterium	1075A	1076C	n576	0015	582	in	de-ecclesiastica-hierarchia	/pg/3/de-ecclesiastica-hierarchia/	0393	0397	0002	0002 p4	918	1.58	
+EH-02-T	EH ch.02 Theoria	1076C	1079C	n576-n578	0015-0016	1054	in	de-ecclesiastica-hierarchia	/pg/3/de-ecclesiastica-hierarchia/	0397	0404	0003	0003 p1	1636	1.55	
+EH-03	EH chapter 3	1079C	1080C	n578	0017	256	in	de-ecclesiastica-hierarchia	/pg/3/de-ecclesiastica-hierarchia/	0424	0425	0004	0004 p1	413	1.61	
+EH-03-M	EH ch.03 Mysterium	1080C	1081A	n578-n579	0017	228	in	de-ecclesiastica-hierarchia	/pg/3/de-ecclesiastica-hierarchia/	0425	0428	0004	0004 p4	350	1.54	
+EH-03-T	EH ch.03 Theoria	1081B	1089B	n579-n583	0017-0018	2730	in	de-ecclesiastica-hierarchia	/pg/3/de-ecclesiastica-hierarchia/	0428	0445	0004-0006	0004 p6	4213	1.54	
+EH-04	EH chapter 4	1089B	1089B	n583	0019	61	in	de-ecclesiastica-hierarchia	/pg/3/de-ecclesiastica-hierarchia/	0472	0472	0007	0007 p1	96	1.57	
+EH-04-M	EH ch.04 Mysterium	1089C	1089C	n583	0019	70	in	de-ecclesiastica-hierarchia	/pg/3/de-ecclesiastica-hierarchia/	0473	0473	0007	0007 p4	117	1.67	
+EH-04-T	EH ch.04 Theoria	1089C	1096B	n583-n586	0019-0020	2257	in	de-ecclesiastica-hierarchia	/pg/3/de-ecclesiastica-hierarchia/	0473	0485	0007-0008	0007 p6	2548	1.13	
+EH-05	EH chapter 5	1096B	1098C	n586-n587	0021	683	in	de-ecclesiastica-hierarchia	/pg/3/de-ecclesiastica-hierarchia/	0500	0509	0009	0009 p1	1914	2.8	
+EH-05-M	EH ch.05 Mysterium	1098C	1099A	n587-n588	0021	118	in	de-ecclesiastica-hierarchia	/pg/3/de-ecclesiastica-hierarchia/	0509	0509	0010	0010 p1	168	1.42	
+EH-05-T	EH ch.05 Theoria	1099A	1101B	n588-n589	0021	798	in	de-ecclesiastica-hierarchia	/pg/3/de-ecclesiastica-hierarchia/	0509	0516	0010	0010 p3	1167	1.46	
+EH-06	EH chapter 6	1101B	1102C	n589	0022	365	in	de-ecclesiastica-hierarchia	/pg/3/de-ecclesiastica-hierarchia/	0529	0533	0011	0011 p1	530	1.45	
+EH-06-M	EH ch.06 Mysterium	1102C	1102D	n589	0022	109	in	de-ecclesiastica-hierarchia	/pg/3/de-ecclesiastica-hierarchia/	0533	0533	0011	0011 p4	181	1.66	
+EH-06-T	EH ch.06 Theoria	1102D	1104C	n589-n590	0022	610	in	de-ecclesiastica-hierarchia	/pg/3/de-ecclesiastica-hierarchia/	0533	0537	0011	0011 p6	925	1.52	
+EH-07	EH chapter 7	1104C	1106A	n590-n591	0023	506	in	de-ecclesiastica-hierarchia	/pg/3/de-ecclesiastica-hierarchia/	0552	0556	0012	0012 p1	741	1.46	
+EH-07-M	EH ch.07 Mysterium	1106A	1106C	n591	0023	146	in	de-ecclesiastica-hierarchia	/pg/3/de-ecclesiastica-hierarchia/	0556	0556	0012	0012 p4	237	1.62	
+EH-07-T	EH ch.07 Theoria	1106C	1112B	n591-n594	0023-0024	1856	in	de-ecclesiastica-hierarchia	/pg/3/de-ecclesiastica-hierarchia/	0556	0569	0012-0013	0012 p6	2862	1.54	
+DN-FRONT	DN: book title, epigramma, capitula table	1112B	1113	n594-n595	0025	215	in	de-divinis-nominibus	/pg/3/de-divinis-nominibus/							"Latin-only furniture (title, capitula table, epigramma, summary); the Greek counterpart is the English chunk-0001 title block and, where the Latin prints it, the address ""To the fellow presbyter Timothy, Dionysius the presbyter"" (p3)."
+DN-01	DN chapter 1	1113	1119B	n595-n598	0025-0026	1927	in	de-divinis-nominibus	/pg/3/de-divinis-nominibus/		0597	0001-0002	0001 p2	2690	1.4	
+DN-02	DN chapter 2	1119B	1126A	n598-n601	0027-0028	2419	in	de-divinis-nominibus	/pg/3/de-divinis-nominibus/	0636	0652	0003-0004	0003 p1	3403	1.41	
+DN-03	DN chapter 3	1126A	1128C	n601-n602	0029	913	in	de-divinis-nominibus	/pg/3/de-divinis-nominibus/	0680	0684	0005	0005 p1	1300	1.42	
+DN-04	DN chapter 4	1128C	1146D	n602-n611	0029-0033	7003	in	de-divinis-nominibus	/pg/3/de-divinis-nominibus/	0693	0736	0006-0012	0006 p1	9974	1.42	
+DN-05	DN chapter 5	1146D	1151B	n611-n614	0033-0034	1784	in	de-divinis-nominibus	/pg/3/de-divinis-nominibus/	0816	0825	0013-0014	0013 p1	2534	1.42	
+DN-06	DN chapter 6	1151B	1152C	n614	0035	495	in	de-divinis-nominibus	/pg/3/de-divinis-nominibus/	0856	0857	0015	0015 p1	649	1.31	
+DN-07	DN chapter 7	1152C	1156B	n614-n616	0036	1324	in	de-divinis-nominibus	/pg/3/de-divinis-nominibus/	0865	0873	0016	0016 p1	1892	1.43	
+DN-08	DN chapter 8	1156B	1160A	n616-n618	0037	1271	in	de-divinis-nominibus	/pg/3/de-divinis-nominibus/	0889	0897	0017	0017 p1	1896	1.49	
+DN-09	DN chapter 9	1160A	1163B	n618-n620	0038	1173	in	de-divinis-nominibus	/pg/3/de-divinis-nominibus/	0909	0917	0018	0018 p1	1684	1.44	
+DN-10	DN chapter 10	1163B	1164C	n620	0039	492	in	de-divinis-nominibus	/pg/3/de-divinis-nominibus/	0936	0940	0019	0019 p1	668	1.36	
+DN-11	DN chapter 11	1164C	1168A	n620-n622	0040	1232	in	de-divinis-nominibus	/pg/3/de-divinis-nominibus/	0948	0956	0020	0020 p1	1699	1.38	
+DN-12	DN chapter 12	1168A	1169A	n622-n623	0041	343	in	de-divinis-nominibus	/pg/3/de-divinis-nominibus/	0969	0972	0021	0021 p1	491	1.43	
+DN-13	DN chapter 13	1169A	1172B	n623-n624	0042	964	in	de-divinis-nominibus	/pg/3/de-divinis-nominibus/	0977	0984	0022	0022 p1	1381	1.43	
+MT-FRONT	MT: book title, epigramma, capitula table	1172B	1171	n624	0042	94	in	de-mystica-theologia	/pg/3/de-mystica-theologia/							"Latin-only furniture (title, capitula table, epigramma, summary); the Greek counterpart is the English chunk-0001 title block and, where the Latin prints it, the address ""To the fellow presbyter Timothy, Dionysius the presbyter"" (p3)."
+MT-01	MT chapter 1	1171	1174A	n624-n625	0043	494	in	de-mystica-theologia	/pg/3/de-mystica-theologia/		1001	0001	0001 p2	679	1.37	
+MT-02	MT chapter 2	1174A	1174C	n625	0043	132	in	de-mystica-theologia	/pg/3/de-mystica-theologia/	1025	1025	0002	0002 p1	195	1.48	
+MT-03	MT chapter 3	1174C	1175B	n625-n626	0043	332	in	de-mystica-theologia	/pg/3/de-mystica-theologia/	1032	1033	0003	0003 p1	483	1.45	
+MT-04	MT chapter 4	1175B	1176A	n626	0043	97	in	de-mystica-theologia	/pg/3/de-mystica-theologia/	1040	1040	0004	0004 p1	131	1.35	
+MT-05	MT chapter 5	1176A	1176C	n626	0044	206	in	de-mystica-theologia	/pg/3/de-mystica-theologia/	1045	1048	0005	0005 p1	275	1.33	
+EP-FRONT	Ep.: title, capitula/summary	1176C	1175	n626	0044	77	in	epistulae	/pg/3/epistulae/							"Latin-only furniture (title, capitula table, epigramma, summary); the Greek counterpart is the English chunk-0001 title block and, where the Latin prints it, the address ""To the fellow presbyter Timothy, Dionysius the presbyter"" (p3)."
+EP-01	Epistola 1:  I Epistola sancti Dionysii Areopagitae Gajo monacho missa.	1175	1177B	n626-n627	0044	109	in	epistulae	/pg/3/epistulae/			0001	0001 p3	147	1.35	
+EP-02	Epistola 2:  II. Eidem.	1177B	1177C	n627	0044	75	in	epistulae	/pg/3/epistulae/	1068	1069	0001	0001 p6	119	1.59	
+EP-03	Epistola 3:  III. Eidem.	1177C	1177C	n627	0044	71	in	epistulae	/pg/3/epistulae/	1069	1069	0001	0001 p9	116	1.63	
+EP-04	Epistola 4:  IV. Eidem.	1177C	1178B	n627	0044	183	in	epistulae	/pg/3/epistulae/	1072	1072	0001	0001 p12	262	1.43	
+EP-05	Epistola 5:  V. Dorotheo ministro.	1178B	1178D	n627	0044	133	in	epistulae	/pg/3/epistulae/	1073	1076	0001	0001 p15	183	1.38	
+EP-06	Epistola 6:  VI. Sosipatro sacerdoti.	1178D	1179A	n627-n628	0044	83	in	epistulae	/pg/3/epistulae/	1077	1077	0001	0001 p18	119	1.43	
+EP-07	Epistola 7:  VII. Polycarpo summo sacerdoti.	1179A	1181A	n628-n629	0045	671	in	epistulae	/pg/3/epistulae/	1077	1081	0002	0002 p1	1004	1.5	
+EP-08	Epistola 8:  VIII. Demophilo therapeutae de propria mansuetudine et bonitate.	1181A	1188B	n629-n632	0046	2618	in	epistulae	/pg/3/epistulae/	1084	1100	0003-0004	0003 p1	4077	1.56	
+EP-09	Epistola 9:  IX. Tito pontifici interroganti per epistolam, quae sapientiae domus,	1188B	1193A	n632-n635	0047	1698	in	epistulae	/pg/3/epistulae/	1104	1113	0005-0006	0005 p1	2497	1.47	
+EP-10	Epistola 10:  X. Joanni theologo apostolo et evangelistae determinato in Pathmos in	1193A	1194A	n635	0048	265	in	epistulae	/pg/3/epistulae/	1117	1120	0007	0007 p1	403	1.52	"Ep. X ends at 1194A; the verses (ROMA) follow on the same line in the TEI at ""Nobilibus quondam fueras constructa patronis""."
+ROMA	Verses on Rome (Nobilibus quondam fueras ...), printed after Ep. X	1194A	1194C	n635	0048	93	PROPOSE IN as printed (verse; not Dionysius, author unattributed on the page: check Floss note)									NOT in our Dionysius (no Greek). Seam with 9183 (E6): the leaf n635 shares the foot. Band labels 1194B, 1194C are positional; 1193C/1194C collide with 9183 (SETUP §1).
