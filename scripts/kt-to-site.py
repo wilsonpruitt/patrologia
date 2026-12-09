@@ -128,6 +128,10 @@ CONF = {
     # Dionysius's spans only (Cordier's notes, the Latin synopses and Pachymeres's paraphrase between them are not this work); tables by scripts/ch-tables.py. `xml` None as MT. editor = Cordier.
     'dionysius-ch': dict(editor='Cordier', key='dionysius-de-caelesti-hierarchia', vol=3, cmap='data/pg-column-maps/pg003.json',
                          xml=None, prefix='ch', before_noital=True, lineinitial=True, stripcalls=True, wrapnotes=True, showen=True, anglenotes=True),
+    # Pseudo-Dionysius, De ecclesiastica hierarchia (2026-12-09): the CH's pattern, same tome (PG 3 pdf pp. 185-285; Greek LEFT on odd pages: col 369 first), 13 chunks eh-001..013 (ch. 1-7), Dionysius's spans only;
+    # tables by scripts/eh-tables.py (NOT kt-apply: checked/ is final, hand-repaired). `nth`: c3.80 stands on the SECOND, line-final καί of p0237 l.36; `multinote`: two variants may share one word of one page (p0199 οὖν, p0222 αὐτήν, p0268 ἀναγωγήν, p0278 μέν). `xml` None as MT/CH. editor = Cordier.
+    'dionysius-eh': dict(editor='Cordier', key='dionysius-de-ecclesiastica-hierarchia', vol=3, cmap='data/pg-column-maps/pg003.json',
+                         xml=None, prefix='eh', before_noital=True, lineinitial=True, stripcalls=True, wrapnotes=True, showen=True, anglenotes=True, nth={(237, 'καὶ'): 2}, multinote=True),
 }
 CALLRE = re.compile(r'\s*\([^()\s]{1,3}\)|\s*[⁰¹²³⁴⁵⁶⁷⁸⁹]+')
 work = sys.argv[1]; DRY = '--dry' in sys.argv
@@ -450,7 +454,7 @@ if __name__ == '__main__':
             if cid not in ckey.split('|'): continue
             for page, word, txt in items:
                 if not txt.strip(): continue                           # an unprinted variant line: listed, never placed
-                if (cid, page, word) in placed_g or (page, word, txt.strip()) in placed_all: continue
+                if ((cid, page, word) in placed_g and not C.get('multinote')) or (page, word, txt.strip()) in placed_all: continue   # multinote (EH): two different variants may stand on the same word of one page
                 if page not in cmap: continue
                 gm = re.sub(r'\[n: [^\]]*\]', lambda m_: '\0' * len(m_.group()), g)   # search with earlier notes masked: a note's own words are not anchors
                 anc = f'[{gcol(page)}]'; start = gm.find(anc)
@@ -464,7 +468,7 @@ if __name__ == '__main__':
                                                                  # word 2 began past it (Πιθιανῶν, φήσωμεν, [ἐ]σεις were never placed). Start AT the line.
                     m_ = re.compile(r'(?:\s|\0)+'.join(re.escape(t_) for t_ in ltok)).search(gm, start) if ltok else None   # earlier notes sit between the line's words as \0 runs
                     if m_: start = m_.start()
-                nth = {(940, 'ἑπτὰ'): 3}.get((page, word), 1)   # blind read R5: Migne's mark is on the THIRD ἑπτὰ of the page (Αἱ γὰρ ἑπτὰ, p0940.37)
+                nth = {(940, 'ἑπτὰ'): 3, **C.get('nth', {})}.get((page, word), 1)   # blind read R5: Migne's mark is on the THIRD ἑπτὰ of the page (Αἱ γὰρ ἑπτὰ, p0940.37)
                 for _ in range(nth - 1):
                     k = gm.find(word, start)
                     if k >= 0: start = k + len(word)
@@ -529,7 +533,7 @@ if __name__ == '__main__':
             for k_, its in APP.get('greek', {}).items() for p_, w_, t_ in its if (p_, w_) not in placed_words]
         allg = sum(len(v) for v in APP.get('greek', {}).values())
         o.write(f'\n## Migne\'s notes not placed in the running text\n\nMigne\'s foot-of-page apparatus was read for every page '
-                f'(translate/{work}/notes/result-*.jsonl). Placed in the text: {len(placed_g)} of {allg} numbered Greek notes, and the '
+                f'(translate/{work}/notes/result-*.jsonl). Placed in the text: {len(placed_all) if C.get("multinote") else len(placed_g)} of {allg} numbered Greek notes, and the '
                 'Scripture notes whose quotation a translator had marked. The rest are listed here by page: notes to Migne\'s own '
                 'prefatory notice, his cautions on the Latin, and Scripture references with no marked quotation.' + C.get('unplaced_extra', '') + '\n\n')
         _combefis = [n for n in miss if n.get('set') in ('vita', 'acta')]      # Combefis's endnotes (Vita, Acta): a section of their own; the Opuscula's `notae` records carry no `set` and print as before

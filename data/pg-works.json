@@ -924,6 +924,23 @@
    "translationStatusNote": "English translations exist: John Parker (1894, 1899) and Colm Luibheid and Paul Rorem, Pseudo-Dionysius: The Complete Works (Paulist Press, 1987). Ships the WEAK claim 'New English translation' (never 'First'). Do NOT set 'none'.",
    "ktRecord": "translate/dionysius-ch/ (RUN.md, BUILD.md, verify/, notes/)",
    "translated": "2026-12-08"
+  },
+  {
+   "key": "dionysius-de-ecclesiastica-hierarchia",
+   "series": "pg",
+   "volume": 3,
+   "author": "Pseudo-Dionysius the Areopagite",
+   "authorNote": "The corpus of writings composed about 500 under the name of Dionysius the Areopagite, Paul's Athenian convert (Acts 17:34); Migne prints Balthasar Cordier's edition (Antwerp, 1634) of the Ecclesiastical Hierarchy, in Greek with Cordier's Latin facing.",
+   "title": "De ecclesiastica hierarchia",
+   "titleEn": "Ecclesiastical Hierarchy",
+   "citRange": "PG 3, 369–569",
+   "status": "TRANSLATED 2026-12-08/09 (kt method, Opus; image-checked; apparatus; blind read A/B); BUILT LOCALLY 2026-12-09, not yet shipped",
+   "greekSource": "ours-kraken",
+   "slug": "de-ecclesiastica-hierarchia",
+   "translationStatus": "exists",
+   "translationStatusNote": "English translations exist: John Parker (1894, 1899) and Colm Luibheid and Paul Rorem, Pseudo-Dionysius: The Complete Works (Paulist Press, 1987). Ships the WEAK claim 'New English translation' (never 'First'). Do NOT set 'none'.",
+   "ktRecord": "translate/dionysius-eh/ (RUN.md, BUILD.md, verify/, notes/)",
+   "translated": "2026-12-09"
   }
  ]
 }

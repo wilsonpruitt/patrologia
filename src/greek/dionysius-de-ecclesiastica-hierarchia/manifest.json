@@ -1,0 +1,207 @@
+{
+  "workKey": "dionysius-de-ecclesiastica-hierarchia",
+  "series": "pg",
+  "volume": 3,
+  "title": "De ecclesiastica hierarchia",
+  "titleEn": "Ecclesiastical Hierarchy",
+  "authors": [
+    "Pseudo-Dionysius the Areopagite"
+  ],
+  "citRange": "PG 3, 369–569",
+  "chunkCount": 13,
+  "greekSource": "ours-kraken",
+  "builtBy": "scripts/kt-to-site.py (kt method: translated before site chunking; cuts are the translators')",
+  "chunks": [
+    {
+      "chunk": 1,
+      "file": "0001.md",
+      "source": "eh-001",
+      "colFirst": "0369",
+      "colLast": "0377",
+      "words": 1281,
+      "pdfPages": [
+        185,
+        186,
+        187,
+        188,
+        189
+      ]
+    },
+    {
+      "chunk": 2,
+      "file": "0002.md",
+      "source": "eh-002",
+      "colFirst": "0392",
+      "colLast": "0397",
+      "words": 962,
+      "pdfPages": [
+        196,
+        197,
+        198,
+        199
+      ]
+    },
+    {
+      "chunk": 3,
+      "file": "0003.md",
+      "source": "eh-003",
+      "colFirst": "0400",
+      "colLast": "0404",
+      "words": 1237,
+      "pdfPages": [
+        199,
+        200,
+        201,
+        202
+      ]
+    },
+    {
+      "chunk": 4,
+      "file": "0004.md",
+      "source": "eh-004",
+      "colFirst": "0424",
+      "colLast": "0429",
+      "words": 1206,
+      "pdfPages": [
+        212,
+        213,
+        214,
+        215
+      ]
+    },
+    {
+      "chunk": 5,
+      "file": "0005.md",
+      "source": "eh-005",
+      "colFirst": "0432",
+      "colLast": "0437",
+      "words": 1323,
+      "pdfPages": [
+        216,
+        217,
+        218,
+        219
+      ]
+    },
+    {
+      "chunk": 6,
+      "file": "0006.md",
+      "source": "eh-006",
+      "colFirst": "0440",
+      "colLast": "0445",
+      "words": 1230,
+      "pdfPages": [
+        220,
+        221,
+        222,
+        223
+      ]
+    },
+    {
+      "chunk": 7,
+      "file": "0007.md",
+      "source": "eh-007",
+      "colFirst": "0472",
+      "colLast": "0477",
+      "words": 1076,
+      "pdfPages": [
+        236,
+        237,
+        238,
+        239
+      ]
+    },
+    {
+      "chunk": 8,
+      "file": "0008.md",
+      "source": "eh-008",
+      "colFirst": "0480",
+      "colLast": "0485",
+      "words": 1066,
+      "pdfPages": [
+        240,
+        241,
+        242,
+        243
+      ]
+    },
+    {
+      "chunk": 9,
+      "file": "0009.md",
+      "source": "eh-009",
+      "colFirst": "0500",
+      "colLast": "0509",
+      "words": 1495,
+      "pdfPages": [
+        250,
+        251,
+        252,
+        253,
+        254,
+        255
+      ]
+    },
+    {
+      "chunk": 10,
+      "file": "0010.md",
+      "source": "eh-010",
+      "colFirst": "0512",
+      "colLast": "0516",
+      "words": 1078,
+      "pdfPages": [
+        255,
+        256,
+        257,
+        258
+      ]
+    },
+    {
+      "chunk": 11,
+      "file": "0011.md",
+      "source": "eh-011",
+      "colFirst": "0529",
+      "colLast": "0537",
+      "words": 1277,
+      "pdfPages": [
+        265,
+        266,
+        267,
+        268,
+        269
+      ]
+    },
+    {
+      "chunk": 12,
+      "file": "0012.md",
+      "source": "eh-012",
+      "colFirst": "0552",
+      "colLast": "0560",
+      "words": 1431,
+      "pdfPages": [
+        276,
+        277,
+        278,
+        279,
+        280
+      ]
+    },
+    {
+      "chunk": 13,
+      "file": "0013.md",
+      "source": "eh-013",
+      "colFirst": "0561",
+      "colLast": "0569",
+      "words": 1527,
+      "pdfPages": [
+        281,
+        282,
+        283,
+        284,
+        285
+      ]
+    }
+  ],
+  "colFirst": "0369",
+  "colLast": "0569",
+  "words": 16189
+}
