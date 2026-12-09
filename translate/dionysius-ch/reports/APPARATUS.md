@@ -1,0 +1,5 @@
+# Apparatus agent report (Sonnet, 2026-12-08) — saved by coordinator
+252 recorded (cycle 1: 19–100 incl. 50′ → 83; cycle 2: 1–100 → 99 (2.59 excluded); cycle 3: 1–70 → 70); excluded 2 (p63 Cordier 32*/33; p128 Pachymeres 2.59 οὐλαΐ); missing 0. Placed 251; unplaced 1.19 (on title ΟΥΡΑΝΙΑΣ, restored head — attach at build).
+9 anchors follow checked/ OCR forms (1.41 αὐτὸʃ, 1.42 ποσῶς, 1.52, 1.95 Θῶς, 2.9, 2.20 ἐκφαντιρία, 2.40, 2.84 γίων, 3.58) → re-run place.py after image-check kt-apply.
+Doubt-bearing: p0098.08 → 2.98 "lege ἐν τοῖς" · p0104.27 → 2.24 "ἢ νοερῶν, Ch. D. P. Sc." · p0137.12 → 2.77 Bud. ἑκάστῃ; Ch. S. αὐτῇ · p0106.22 → 2.32/2.33 (πολλῶν omitted; Οὐρανίων) · p0069.28 → 1.41 · p0101.11–12 → 2.11–2.13 (none on ἱεραρχῶν). No call near p0131.09, p0151.25, p0165.25.
+Material variants (for notes / coordinator): 1.82–85 (p89:27–34) · 1.54 · 1.61 · 1.75 · 1.90 · 2.57 ἐμβάλλει/ἐκβάλλει · 2.83 · 2.93 παθούσης/παρούσης · 2.97–98 · 3.18 · 3.35 ἄγον (Budaeus's emendation) · 3.37 ἀνώφυρον/ὀξυπόρον · 3.2 · 2.60 · 3.64.

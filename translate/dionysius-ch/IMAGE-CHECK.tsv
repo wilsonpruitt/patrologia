@@ -1,0 +1,800 @@
+sheet	slot	chunk	tag	printed	reading	kind	verdict	comment
+table	1	ch-001	p0060.02	ΣΑΡΥΤ Ι.	(nothing)	stray	R	plate=CAPUT I. (Latin, not CH)
+table	2	ch-001	p0060.03	Τῷ ΣΥΡΕΣΥΤΕΡΦ ΤΙΟΘΕͅ ΙοΓΣΙΟΣ υ	ΤΩ ΣΥΜΠΡΕΣΒΥΤΕΡΩ ΤΙΜΟΘΕΩ ΔΙΟΝΥΣΙΟΣ Ο	heading	R	caps; each Ω carries an iota under it (ΤῼΣΥΜΠΡΕΣΒΥΤΕΡῼ ΤΙΜΟΘΕῼ), final Ο before ΠΡΕΣΒΥΤΕΡΟΣ plain; patched GREEK-PATCHES
+table	3	ch-001	p0060.04	ΡΕΣΥΤΕPΟΣ.	ΠΡΕΣΒΥΤΕΡΟΣ.	heading	R	plate=ΠΡΕΣΒΥΤΕΡΟΣ.
+table	4	ch-001	p0060.07	ἀπλῆ	ἁπλῆ	ocr	?	133ppi: breathing of ἁπλῆ not resolvable (patched as orthography)
+table	5	ch-001	p0060.09	δώρημ	δώρημα	ocr	R	plate=δώρημα (full word on the plate; line-end junk in the scan)
+table	6	ch-001	p0060.12	εἷς	εἰς	ocr	R	plate=εἰς
+table	7	ch-001	p0060.15	, ἀναπλοῖ.	(nothing)	stray	R	foot noise; plate call 20 stands after ἀναπληροῖ (p60.13): Migne foot variant 20 ἀναπλοῖ (apparatus agent)
+table	8	ch-001	p0061.01	Θεοποιὸν	θεοποιὸν	ocr	R	plate=θεοποιὸν lowercase
+table	9	ch-001	p0061.01	ἁπλότητα.Καὶ	ἁπλότητα. Καὶ	space	R	plate has a space after the stop
+table	10	ch-001	p0061.01	Α.ιροε-	(nothing)	stray	R	band letter A at the line end; no τὰ before πάντα on the plate (call 22 follows πάντα)
+table	11	ch-001	p0061.02	λόγος,	λόγος.	ocr	R	full stop on the plate; Οὐκοῦν begins the new section
+table	12	ch-001	p0061.12	φωτοδοσίαν(ὴ	φωτοδοσίαν (ἣ	ocr	R	plate=φωτοδοσίαν (ἣ τὰς: open parenthesis then relative; the accent on ἣ is at the limit of the scan (grave?); ² call 24 sits after ὑπεράρχιον (l.11)
+table	13	ch-001	p0061.12	ἐνΒ	ἐν	stray	R	band letter B at the line end
+table	14	ch-001	p0061.17	ἐ̔νικῆς	ἑνικῆς	ocr	R	plate shows one breathing: ἑνικῆς (rough, as sense; at the scan's limit)
+table	15	ch-001	p0061.37	ἄῦλον	ἄϋλον	ocr	R	plate=ἄϋλον (diaeresis on υ)
+table	16	ch-001	p0062.01	Ἃτεταγμένης	τεταγμένης	stray	R	band letter Α glued to the line start; plate τεταγμένης
+table	17	ch-001	p0062.06	ἢ	ἡ	ocr	?	one mark over η (ἡ vs ἢ) not resolvable at 133ppi; sense ἡ (patched as orthography)
+table	18	ch-002	p0068.29	ΚΕΦΑΛΑΙΟΝ Β,	ΚΕΦΑΛΑΙΟΝ Βʹ.	heading	R	plate=ΚΕΦΑΛΑΙΟΝ Β. : full stop (set apart by a space) but NO numeral sign on this plate (the table's Βʹ. is not what is printed; ch.1's Αʹ. has it)
+table	19	ch-002	p0068.30	ΣΑΡΥΤ ii.	(nothing)	stray	R	plate=CAPUT II. (Latin)
+table	20	ch-002	p0068.31	ειισὍτι	Ὅτι	stray	R	italic title; plate=Ὅτι (rough breathing + acute at the limit)
+table	21	ch-002	p0068.31	πρεπτόντως	πρεπόντως	ocr	R	plate=πρεπόντως
+table	22	ch-002	p0068.31	οὐράνι	οὐράνια	ocr	R	plate=οὐράνια
+table	23	ch-002	p0068.32	ἐκφαίνεται	ἐκφαίνεται.	ocr	R	plate has the full stop (faint, after ἐκφαίνεται)
+table	24	ch-002	p0068.33	ἐκυέσθαι,	ἐκθέσθαι,	doubt	M	plate prints ἐκυέσθαι (ε κ υ έ σ θ α ι; υ, not θ); no foot variant on it; ἐκθέσθαι is the translator's conjecture (Migne misprint?) - English follows the conjecture
+table	25	ch-002	p0068.34	εἶναισκοπὸν	εἶναι σκοπὸν	space	R	plate has a space: εἶναι σκοπὸν
+table	26	ch-002	p0069.01	Α	(nothing)	stray	R	band letter A at the line end
+table	27	ch-002	p0069.05	ννόας	νόας	ocr	R	plate=νόας; the first ν is call 36 (⁸⁶ glyph) glued on
+table	28	ch-002	p0069.08	ἠ̔̀	ἢ	ocr	?	one mark over η (ἢ vs ἡ) not resolvable at 133ppi; sense ἢ (patched as orthography)
+table	29	ch-002	p0069.08	πτεροφυϊαν	πτεροφυΐαν	ocr	R	plate=πτεροφυΐαν
+table	30	ch-002	p0069.19	ἀναγωγι-καὶς	ἀναγωγι-κὰς	ocr	R	plate=κὰς (ἀναγωγι-|κὰς)
+table	31	ch-002	p0069.28	αὐτὸʃ	αὐτὰ	doubt	P	plate prints αὐτὸ with call 41 after it (the ʃ is the call); the English's αὐτά is NOT the plate: foot variant 41 reads αὐτούς, D. (ut ad θεολόγους referatur); see FINDINGS
+table	32	ch-002	p0069.32	Θεοειδέσιν ἀπλότησι	θεοειδέσιν ἁπλότησι	ocr	?	plate keeps the CAPITAL Θ of Θεοειδέσιν (full cap height at the line start): the table's lowercase is NOT confirmed; breathing of ἁπλότησι not resolvable at 133ppi (patched as orthography)
+table	33	ch-002	p0069.43	ἀποκλιθεῖσαιδιαγράφουσιν	ἀποκλιθεῖσαι διαγράφουσιν	space	R	plate has a space; call 46 stands between the words
+table	34	ch-002	p0070.01	ζή-τησς	ζή-τησις	ocr	R	plate=ζή-|τησις (τησις begins l.2)
+table	35	ch-002	p0070.02	ἱερωτάτηνσο-φίαν,	ἱερωτάτην σο-φίαν,	space	R	plate has a space: ἱερωτάτην σο-|φίαν
+table	36	ch-002	p0070.03	ἓν	ἐν	ocr	R	plate=ἐν
+table	37	ch-002	p0070.14	θεαμάτων ἀλλ᾿	θεαμάτων· ἀλλ᾿	ocr	R	plate has the raised stop after the call 49: θεαμάτων ⁴⁹· ἀλλ᾿
+table	38	ch-002	p0070.25	εἶκὸς	εἰκὸς	ocr	R	plate=εἰκὸς
+table	39	ch-002	p0070.25	προϊων	προϊὼν	ocr	R	plate=προϊὼν
+table	40	ch-002	p0070.31	Θεοπρεπῆ	θεοπρεπῆ	ocr	R	plate=θεοπρεπῆ lowercase
+table	41	ch-002	p0071.01	ἀγνοοῦ-Α	ἀγνοοῦ-	stray	R	band letter A at the line end
+table	42	ch-002	p0071.03	αἷ᾿	αἱ	ocr	R	plate=αἱ (call 52 glued)
+table	43	ch-002	p0071.07	οὖκ	οὐκ	ocr	R	plate=οὐκ
+table	44	ch-002	p0071.18	εὐπρέπεῖς	εὐπρεπεῖς	ocr	R	plate=εὐπρεπεῖς
+table	45	ch-002	p0071.20	ἁμοιοτυπώτοις	ὁμοιοτυπώτοις	ocr	R	plate=ὁμοιοτυπώτοις
+table	46	ch-002	p0071.20	ἢ Θεολογία	ἡ θεολογία	ocr	R	plate=ἡ θεολογία, lowercase; call 59 before ἡ
+table	47	ch-002	p0071.23	ἀ̔νατατικὴ	ἀνατατικὴ	ocr	R	plate=ἀνατατικὴ (the breathing marks at the scan limit)
+table	48	ch-002	p0071.30	ὑπερουράνι	ὑπερουράνια	ocr	R	plate=ὑπερουράνια
+table	49	ch-002	p0071.39	ἀπονενέμηται.Καὶ	ἀπονενέμηται. Καὶ	space	R	plate has a space after the stop
+table	50	ch-002	p0072.01	Αλον,	λον,	stray	R	band letter A at the line start (A | λον,)
+table	51	ch-002	p0072.11	καλλόποιὸν	καλλοποιὸν	ocr	?	plate shows one accent, over the first ο (καλλόποιον?), the final syllable unaccented, at the limit of the scan; the table's καλλοποιὸν is the sense reading; patched as orthography
+table	52	ch-002	p0072.19	ἀθ̈́λων	ἀΰλων	ocr	R	plate=ἀΰλων
+table	53	ch-002	p0072.30	(πίας,	πίας,	stray	R	plate=πίας, band letter C stands at the line start; the bracket is a stray
+table	54	ch-002	p0072.34	ν,	(nothing)	stray	R	the ν, is Corderius's section numeral § V. in the gutter, not text
+table	55	ch-002	p0072.49	ἄπορου-	ἀπορου-	ocr	R	plate=ἀπορου-|μένην (smooth breathing, ἀ)
+table	56	ch-002	p0073.11	τεμᾶσθαι	τιμᾶσθαι	ocr	R	plate=τιμᾶσθαι
+table	57	ch-002	p0073.15	ου	(nothing)	stray	R	the ου is the call 69 glyph; plate οὐ γὰρ ⁶⁹ ἂν
+table	58	ch-002	p0073.22	ἱερῶς·	ἱερῶς	ocr	P	plate prints the raised stop: ἱερῶς·ἀνατείνεσθαι (no space); the table's 'no point' is the English's punctuation choice, not the plate
+table	59	ch-002	p0073.27	οἷόμεθα	οἰόμεθα	ocr	R	plate=οἰόμεθα
+table	60	ch-002	p0073.30	ἐπίπνοι!	ἐπίπνοια.	ocr	R	plate=ἐπίπνοια! — the plate prints an exclamation mark, not a full stop (plate=ἐπίπνοια!)
+table	61	ch-002	p0073.30	ᾧ παῖ	ὦ παῖ	ocr	R	plate=ὦ παῖ
+table	62	ch-003	p0082.35	ΣΑΡΥΤ ii.	(nothing)	stray	R	plate=CAPUT III. (Latin)
+table	63	ch-003	p0082.38	svnορsιs Cαριτiς.	(nothing)	stray	R	Latin SYNOPSIS CAPITIS
+table	64	ch-003	p0082.39	ἱερα	ἱερὰ	ocr	R	plate=ἱερὰ
+table	65	ch-003	p0082.41	Θεό-θεν	θεό-θεν	ocr	P	plate prints a CAPITAL Θ (round, cap-height, as in Θεοῦ): Θεό-|θεν; the table's lowercase is not on the plate
+table	66	ch-003	p0082.46	φωτὸ́ς	φωτὸς	ocr	R	plate=φωτὸς
+table	67	ch-003	p0082.47	Θειοτάτῃ	θειοτάτῃ	ocr	R	plate=θειοτάτῃ lowercase (narrow oval θ)
+table	68	ch-003	p0083.01	ὡςΑ	ὡς	stray	R	band letter A at the line end (ὡς Α)
+table	69	ch-003	p0083.06	Θιασώτας	θιασώτας	ocr	P	plate prints a capital Θιασώτας (round Θ); table's lowercase not on the plate
+table	70	ch-003	p0083.06	Θεῖα	θεῖα	ocr	R	plate=θεῖα lowercase
+table	71	ch-003	p0083.07	ν	(nothing)	stray	R	the ν is the glyph of call 71 (⁷¹ after ἔσοπτρα)
+table	72	ch-003	p0083.08	Θεαρχικῆς	θεαρχικῆς	ocr	P	plate prints a capital Θεαρχικῆς (round Θ); lowercase not on the plate
+table	73	ch-003	p0083.12	ἠ̔̀	ἢ	ocr	?	one mark over η (ἢ vs ἡ) not resolvable at 133ppi; call 72 stands after τελεταῖς on l.12; sense ἢ (patched as orthography)
+table	74	ch-003	p0083.24	Θεομίμητον	θεομίμητον	ocr	R	plate=θεομίμητον lowercase
+table	75	ch-003	p0083.25	Λόγια φησι	λόγιά φησι	ocr	R	plate=Λόγιά φησι : the capital Λ stays (Λόγια as sacred name); accent on the final α of the enclitic; plate=Λόγιά φησι
+table	76	ch-003	p0083.30	τελεσι	τελεσι-	ocr	R	plate=τελεσι-|ουργεῖν (hyphen at the line end)
+table	77	ch-003	p0083.38	αἶ-τία	αἰ-τία	ocr	R	plate=αἰ-|τία
+table	78	ch-003	p0083.41	Χρη	Χρὴ	ocr	R	plate=Χρὴ
+table	79	ch-003	p0083.48	των	τῶν	ocr	?	plate prints των with NO circumflex visible (the scan shows one on other τῶν); sense τῶν; patched as orthography
+table	80	ch-003	p0083.48	ἔπιστήμης	ἐπιστήμης	ocr	R	plate=ἐπιστήμης
+table	81	ch-003	p0084.01	ΑΤοὺς	Τοὺς	stray	R	band letter A at the line start; plate Τοὺς
+table	82	ch-003	p0084.02	ἀγνότητος	ἁγνότητος	ocr	?	133ppi: breathing of ἁγνότητος not resolvable (patched as orthography)
+table	83	ch-003	p0084.03	στικοὺ́ς	στικοὺς	ocr	R	plate=φωτιστικοὺς
+table	84	ch-003	p0084.13	θεοσδότῳ	θεοδότῳ	ocr	P	plate prints θεοσδότῳ (σ present); θεόσδοτος is a good form; the table's θεοδότῳ is not on the plate; same sense
+table	85	ch-003	p0084.16	ΒΘέων	θέων	stray	R	band letter B at the line start; plate=θέων νόων (φιλο-|θέων), lowercase
+table	86	ch-004	p0089.12	ΚΕΦΑΛΑΙΟΝ Δ.	ΚΕΦΑΛΑΙΟΝ Δʹ.	heading	R	plate=ΚΕΦΑΛΑΙΟΝ Δ. : full stop, NO numeral sign on this plate (the table's Δʹ. is not printed)
+table	87	ch-004	p0089.13	ΣΑΡυΤ iv.	(nothing)	stray	R	Latin CAPUT IV.
+table	88	ch-004	p0089.15	sυnορsΙς ΣΑριτις.	(nothing)	stray	R	Latin SYNOPSIS CAPITIS
+table	89	ch-004	p0089.16	τεραρχίας	ἱεραρχίας	ocr	R	plate=ἱεραρχίας (the first letter is ι with a mark; breathing at the scan limit)
+table	90	ch-004	p0089.16	οἷ-μαι	οἶ-μαι	ocr	R	plate=οἶ-|μαι
+table	91	ch-004	p0089.19	μορφοποίας,	μορφοποιίας,	ocr	R	plate=μορφοποιίας
+table	92	ch-004	p0089.19	ἐπ-πτευτέον,	ἐπο-πτευτέον,	ocr	R	plate=ἐπο-|πτευτέον (ἐπο- at the line end)
+table	93	ch-004	p0089.27	γὰρτοῦτο	γὰρ τοῦτο	space	R	plate=γὰρ ⁸² τοῦτο (call 82 between the words: space)
+table	94	ch-004	p0089.28	ἑαυτῆς̓	ἑαυτῆς	ocr	R	plate=ἑαυτῆς ⁸³ (the stray mark is call 83)
+table	95	ch-004	p0089.29	ἑκάστη ι	ἑκάστῳ	ocr	P	plate prints ἑκάστη with call 84 (the ι is the call glyph); foot variant 84: «ὡς ἑκάστῳ, S. P. D. Ch.»: the English's ἑκάστῳ is the variant, not the print
+table	96	ch-004	p0089.33	μετειλήφει.Τὰ	μετειλήφει. Τὰ	space	R	plate has a space after the stop
+table	97	ch-004	p0089.39	ἐκεί͂ναι	ἐκεῖναι	ocr	R	plate=ἐκεῖναι
+table	98	ch-004	p0090.01	ΑΑἱ	Αἱ	stray	R	band letter A glued at the line start (plate Αἱ)
+table	99	ch-004	p0090.09	ἓν	ἐν	ocr	R	plate=ἐν
+table	100	ch-004	p0090.11	ἀϋ̔́λως	ἀΰλως	ocr	R	plate=ἀΰλως
+table	101	ch-004	p0090.16	Β	(nothing)	stray	R	band letter B at the line start of the plate's l.16
+table	102	ch-004	p0090.18	εἷς	εἰς	ocr	R	plate=εἰς
+table	103	ch-004	p0090.19	ἔκφαντορίας	ἐκφαντορίας	ocr	R	plate=ἐκφαντορίας
+table	104	ch-004	p0090.26	ὁράσειςʹ»,	ὁράσεις,	stray	R	plate=ὁράσεις ⁸⁷, (call 87)
+table	105	ch-004	p0090.35	ἤ τις	ἥτις	ocr	?	plate has a space (two words, ἥ τις); the mark over η (rough/smooth, acute/grave) is not resolvable at 133ppi; the table's ἥτις (joined) is not the plate's word division; patched as orthography
+table	106	ch-004	p0090.37	ἐτεὶ	ἐπὶ	ocr	R	plate=ἐπὶ
+table	107	ch-004	p0090.40	Ιαύτας	Ταύτας	ocr	R	plate=Ταύτας
+table	108	ch-004	p0090.42	Ἠ̔̀	Ἢ	ocr	?	plate prints capital Ἡ/Ἢ with one mark over it; breathing vs grave not resolvable at 133ppi; sense Ἢ (patched as orthography)
+table	109	ch-004	p0090.45	ἀληθως	ἀληθῶς	ocr	?	circumflex of ἀληθῶς not resolvable at 133ppi (the plate word is ἀληθ?ς); sense ἀληθῶς
+table	110	ch-004	p0090.46	ὑποτύπωσιν.Διδάσκει	ὑποτύπωσιν. Διδάσκει	space	R	plate has a space after the stop
+table	111	ch-004	p0091.01	εἰςΑ	εἰς	stray	R	band letter A at the line end
+table	112	ch-004	p0091.08	τάξεὶς	τάξεις	ocr	R	plate=τάξεις
+table	113	ch-004	p0091.12	φιλανθρωΒ	φιλανθρω-	stray	R	plate=φιλανθρω-|πίας, band letter B at the line end
+table	114	ch-004	p0091.14	ἢ	ἡ	ocr	?	single mark over η (ἡ article vs ἢ): not resolvable at 133ppi; sense ἡ (patched as orthography)
+table	115	ch-004	p0091.22	ἐξεπαίδευσενv,	ἐξεπαίδευσεν,	stray	R	plate=ἐξεπαίδευσεν ⁹² (v = call 92)
+table	116	ch-004	p0091.26	εύηγγελίζετο,	εὐηγγελίζετο,	ocr	R	plate=εὐηγγελίζετο
+table	117	ch-004	p0091.27	γῆς𐅵	γῆς	stray	R	band letter C at the line end
+table	118	ch-004	p0091.31	ἑλη-	ἐλη-	ocr	R	plate=ἐλη-|λυθώς
+table	119	ch-004	p0091.33	αιρεθείσης	αἱρεθείσης	ocr	R	plate=αἱρεθείσης
+table	120	ch-004	p0091.34	Θῶς	θῶς	ocr	R	plate=θῶς lowercase (εὐπει-|θῶς), call 95 after
+table	121	ch-004	p0091.35	διατυπώσεσιv·	διατυπώσεσι·	stray	R	plate=διατυπώσεσι ⁹⁶· (v = call 96)
+table	122	ch-004	p0091.37	Λἵγυπτον	Αἴγυπτον	ocr	R	plate=Αἴγυπτον
+table	123	ch-004	p0091.44	ἔκφαντορικὴν	ἐκφαντορικὴν	ocr	R	plate=ἐκφαντορικὴν
+table	124	ch-004	p0091.44	Ἀ̔́γ-	Ἄγ-	ocr	R	plate=Ἄγ-|γελος (one mark at the line start)
+table	125	ch-004	p0091.47	ἡμῖνι	ἡμῖν.	stray	R	plate=ἡμῖν. (full stop)
+table	126	ch-005	p0098.03	ΚΕΦΑΛΑΙΟΝ ΕΣ	ΚΕΦΑΛΑΙΟΝ Εʹ.	heading	R	plate=ΚΕΦΑΛΑΙΟΝ Ε. : full stop, NO numeral sign (the table's Εʹ. is not printed)
+table	127	ch-005	p0098.04	αΛΡΥΤ v.	(nothing)	stray	R	Latin CAPUT V.
+table	128	ch-005	p0098.08	αὐτοῖς λογίοις	ἐν τοῖς λογίοις?	doubt	P	plate prints αὐτοῖς ⁹⁸ λογίοις (call 98 stands after αὐτοῖς); foot variant 98: «lege ἐν τοῖς» (Migne's own conjecture, no siglum): the English's ἐν τοῖς is Migne's variant, not the print
+table	129	ch-005	p0098.12	»	(nothing)	stray	R	stray = call 99 glyph (⁹⁹ at the line start before αὐτῶν); foot 99: D. ὑπερκειμένων
+table	130	ch-005	p0098.18	Ψαμὲν	Φαμὲν	ocr	R	plate=Φαμὲν
+table	131	ch-005	p0098.22	τελευταῖαι.Τὰ	τελευταῖαι. Τὰ	space	R	plate has a space after the stop
+table	132	ch-005	p0098.24	εἶσιν	εἰσιν	ocr	R	plate=εἰσιν
+table	133	ch-005	p0098.36	Θεοειδὲς	θεοειδὲς	ocr	R	plate=θεοειδὲς lowercase (narrow θ)
+table	134	ch-006	p0100.20	ΚΕΦΑΛΑΙΟΝ ϛ,	ΚΕΦΑΛΑΙΟΝ ϛʹ.	heading	R	plate=ΚΕΦΑΛΑΙΟΝ ϛʹ. (stigma, numeral sign and stop all printed)
+table	135	ch-006	p0100.21	ΣΑΡΤ vΙ.	(nothing)	stray	R	Latin CAPUT VI.
+table	136	ch-006	p0100.22	ιὺ,	(nothing)	stray	R	no Greek before Τίς: the plate's title begins Τίς ἡ πρώτη…; ιὺ, is noise
+table	137	ch-006	p0100.22	διακ́σμησις	διακόσμησις	ocr	R	plate=διακόσμησις (title, italic)
+table	138	ch-006	p0100.23	τελευταια.	τελευταία.	ocr	R	plate=τελευταία. (title)
+table	139	ch-006	p0100.25	ἱεραρχίαιν	ἱεραρχίαι	ocr	R	plate=ἱεραρχίαι (a small raised mark stands between it and τε-; not a letter)
+table	140	ch-006	p0100.42	παραδσδομένην·	παραδεδομένην·	ocr	M	plate prints παραδσδομένην (the middle letter is a sigma-like s, δ σ δ), a misprint for παραδεδομένην; call 9 follows; Greek kept as printed
+table	141	ch-006	p0101.01	τάγματα,Χερουβὶμ	τάγματα, Χερουβὶμ	space	R	plate has a space after the comma: τάγματα, Χερουβὶμ
+table	142	ch-006	p0101.01	ΣεραΑ	Σερα-	stray	R	band letter A at the line end (Σερα- | φὶμ)
+table	143	ch-006	p0101.06	ὃ κλεινὸς	ὁ κλεινὸς	ocr	R	plate=ὁ κλεινὸς (call 12 follows)
+table	144	ch-006	p0101.11	ἱεραρ-χῶν	ἱεραρ-χιῶν	doubt	P	plate prints ἱεραρ-|χῶν (ἱεραρχῶν), no ι; no call or foot variant on the word; ἱεραρχιῶν is the translator's conjecture
+table	145	ch-006	p0101.12	ἀρ-χῶν	ἀρ-χῶν	doubt	P	plate prints ἀρ-|χῶν (ἀρχῶν) as checked; no variant on it
+table	146	ch-006	p0101.13	διακόσμησεν.	διακόσμησιν.	ocr	R	plate=διακόσμησιν.
+table	147	ch-007	p0103.05	ΣS ΣΑΡΥΤ viΙ.	(nothing)	stray	R	Latin CAPUT VII.
+table	148	ch-007	p0103.07	εε,́,εις,	(nothing)	stray	R	noise; the plate title reads Περὶ τῶν σεραφὶμ, καὶ χερουβὶμ, καὶ τῶν θρό-|νων… (heading ΚΕΦΑΛΑΙΟΝ Ζʹ. has its numeral sign)
+table	149	ch-007	p0103.09	svνορsΙs CΑρΙτις.	(nothing)	stray	R	Latin SYNOPSIS CAPITIS
+table	150	ch-007	p0103.10	ἀγίωνιεραΒ	ἁγίων ἱεραρ-	space	R	plate=ἁγίων ἱεραρ- (a space is printed; the ρ is on the plate: the table slip ἱερα-; breathing of ἁγίων at the scan limit)
+table	151	ch-007	p0103.10	ἱεραρ-	ἱεραρ-	ocr	R	plate=ἱεραρ- (line 10 ends ἱεραρ-, line 11 begins χιῶν; ἱεραρχιῶν printed)
+table	152	ch-007	p0103.10	Β	(nothing)	stray	R	band letter B at the line end
+table	153	ch-007	p0103.12	ἑκιάστου	ἑκάστου	ocr	R	plate=ἑκάστου
+table	154	ch-007	p0103.16	ἢ πρώτη	ἡ πρώτη	ocr	?	one mark over η (ἡ article vs ἢ): not resolvable at 133ppi; sense ἡ πρώτη (patched as orthography)
+table	155	ch-007	p0103.20	ἔγγυτάτην	ἐγγυτάτην	ocr	R	plate=ἐγγυτάτην
+table	156	ch-007	p0103.25	προσεχοὺς	προσεχοῦς	ocr	R	plate=προσεχοῦς
+table	157	ch-007	p0103.26	ἀείκινησίας	ἀεικινησίας	ocr	R	plate=ἀεικινησίας
+table	158	ch-007	p0103.29	ὀλοκαύτως	ὁλοκαύτως	ocr	?	133ppi: breathing of ὁλοκαύτως not resolvable (patched as orthography)
+table	159	ch-007	p0103.32	σνοτοποιίας	σκοτοποιίας	ocr	R	plate=σκοτοποιίας
+table	160	ch-007	p0103.34	χερουβιμ	χερουβὶμ	ocr	R	plate=χερουβὶμ lowercase
+table	161	ch-007	p0103.37	ἀναπεπλασμένον̓	ἀναπεπλησμένον	ocr	P	plate prints ἀναπεπλασμένον (α) with call 17 after it; foot variant 17: «Ch. D. P. S. Sc. Sar. ἀναπεπλησμένων. C. ἀναπεπλησμένον»: the English follows the variant, not the print
+table	162	ch-007	p0103.40	ἐξηρῆσθαι	ἐξῃρῆσθαι	ocr	?	iota subscript of ἐξῃρῆσθαι not resolvable at 133ppi (plate ἐξηρῆσθαι?); patched as orthography
+table	163	ch-007	p0103.41	ὕπερκο-σμίως	ὑπερκο-σμίως	ocr	R	plate=ὑπερκο-|σμίως
+table	164	ch-007	p0103.46	αϋλίᾳ	ἀϋλίᾳ	ocr	R	plate=ἀϋλίᾳ
+table	165	ch-007	p0104.01	̔̀Αὕτη	Αὕτη	ocr	R	plate=Αὕτη, band letter A at the line start
+table	166	ch-007	p0104.02	ἐκφαντιρία	ἐκφαντορία	ocr	M	plate prints ἐκφαντιρία (ι before ρ): a misprint for ἐκφαντορία; call 20 follows; foot variant 20: «γρ. ἐκφαντορία»: the English follows the variant
+table	167	ch-007	p0104.02	λεκπέον	λεκτέον	ocr	R	plate=λεκτέον
+table	168	ch-007	p0104.08	νομέζω	νομίζω	ocr	R	plate=νομίζω
+table	169	ch-007	p0104.26	ἐδιότητος	ἰδιότητος	ocr	R	plate=ἰδιότητος
+table	170	ch-007	p0104.26	ἴδρυσιν	ἵδρυσιν	ocr	?	133ppi: ἴδρυσιν vs ἵδρυσιν (accent/breathing) not resolvable (patched as orthography)
+table	171	ch-007	p0104.27	θεωρούς;	θεωρούς,	ocr	P	plate prints a semicolon: θεωρούς; (not a comma); call 24 stands before it
+table	172	ch-007	p0104.27	αἰσθητῶν συμβόλων νοερῶν	(word lost?)	doubt	P	nothing lost: plate αἰσθητῶν συμβόλων νοερῶν ²⁴ θεωρούς; οὐδὲ; foot variant 24: «ἢ νοερῶν, Ch. D. P. Sc.»
+table	173	ch-007	p0104.39	ἓν	ἐν	ocr	R	plate=ἐν
+table	174	ch-007	p0104.46	ἀμέσῳ	ἀμέσως	ocr	P	plate prints ἀμέσῳ (dative, ῳ) with call 25; foot variant 25: «D. P. S. ἀμέσως, quam lectionem Scot. expressit»: the English follows the variant
+table	175	ch-007	p0105.01	τελεταρχίαςv	τελεταρχίας	stray	R	v = call 27 glyph (τελεταρχίας ²⁷)
+table	176	ch-007	p0105.01	Α	(nothing)	stray	R	band letter A at the line end
+table	177	ch-007	p0105.07	ἑλ-	ἐλ-	ocr	R	plate=ἐλ-|λάμπεσθαι
+table	178	ch-007	p0105.08	λάμπεσθαι.Τινὰς	λάμπεσθαι. Τινὰς	space	R	plate has a space after the stop
+table	179	ch-007	p0105.09	Κύριονεῖναι	Κύριον εἶναι	space	?	plate shows Κύριονεῖναι ²⁸ with no visible gap (joined or very narrow); sense Κύριον εἶναι; foot 28: «Τὸ, Κύριον εἶναι, Ch. D. S.»; patched as orthography
+table	180	ch-007	p0105.32	ἀποτελουμένη-	ἀποτελουμένη.	ocr	R	plate has the full stop: ἀποτελουμένη.
+table	181	ch-007	p0105.42	σεων-	σεων.	ocr	R	plate has the full stop: μυή-|σεων. (settles the plate? doubt)
+table	182	ch-007	p0105.44	κύκλῳ,ι	κύκλῳ	stray	R	stray = the plate's gutter mark; the line ends ἡ κύκλῳ
+table	183	ch-007	p0105.45	α	(nothing)	stray	R	stray = the Latin footnote letter a (a Isa. LXIII, 1.), not text
+table	184	ch-007	p0106.01	ἀπλῶς	ἁπλῶς	ocr	?	133ppi: breathing of ἁπλῶς not resolvable (patched as orthography)
+table	185	ch-007	p0106.02	αἴώνιον	αἰώνιον	ocr	R	plate=αἰώνιον
+table	186	ch-007	p0106.05	Θεωρίας	θεωρίας	ocr	R	plate=θεωρίας lowercase (narrow θ)
+table	187	ch-007	p0106.22	»	(nothing)	stray	R	the » is call 33 (foot 33: «Οὐρανίων, M. Sc.», on ὑπερουρανίων)
+table	188	ch-007	p0106.22	ναῶν	νόων	doubt	P	plate prints ναῶν (α, not ο); a misprint for νοῶν; no foot variant on this word
+table	189	ch-007	p0106.25	ἵκανῶς	ἱκανῶς	ocr	R	plate=ἱκανῶς
+table	190	ch-007	p0106.26	πάρόντα	παρόντα	ocr	P	plate prints πάρόντα (an accent on the α AND on the ό): a printer's doubled accent; no change made on the plate's authority (the table's παρόντα is editorial)
+table	191	ch-007	p0106.30	(τοῖς	τοῖς	stray	R	the ( is the band letter C at the line start; plate τοῖς
+table	192	ch-008	p0119.10	ΚΕΦΑΛΑΙΟΝ Η.	ΚΕΦΑΛΑΙΟΝ Ηʹ.	heading	R	plate=ΚΕΦΑΛΑΙΟΝ Η. : full stop, NO numeral sign (the table's Ηʹ. is not printed)
+table	193	ch-008	p0119.11	ΣΑΡΥΤ viIΙ.	(nothing)	stray	R	Latin CAPUT VIII.
+table	194	ch-008	p0119.15	α	(nothing)	stray	R	stray: not Greek text of CH (Latin synopsis zone)
+table	195	ch-008	p0119.35	θεειδείας	θεοειδείας	ocr	R	plate=θεοειδείας (call 40 follows)
+table	196	ch-008	p0120.01	Α	(nothing)	stray	R	band letter A at the line start; the line begins δεμίαν
+table	197	ch-008	p0120.09	προϊοῦσα	προϊοῦσαν	ocr	P	plate prints προϊοῦσα, no ν, with call 44 after it; foot variant 44: «Ch. προϊοῦσαν. Sc. et Sar. assentiuntur»: the English's προϊοῦσαν is the variant
+table	198	ch-008	p0120.27	Αμέλει	Ἀμέλει	ocr	R	plate=Ἀμέλει with a breathing mark; band letter C stands at the line start
+table	199	ch-008	p0120.27	φιτᾷν	φοιτᾶν	ocr	R	plate=φοιτᾶν
+table	200	ch-008	p0120.28	ποιησώμεθαʃ	ποιησώμεθα	stray	R	the ʃ is call 46 (⁴⁶ after ποιησώμεθα); foot 46: «S. P. D. Ch. ποιησόμεθα»
+table	201	ch-008	p0121.01	καὶΑ	καὶ	stray	R	band letter A at the line end
+table	202	ch-008	p0121.03	εὐπάθειαν.	εὐπάθειαν,	ocr	P	plate prints a full stop: εὐπάθειαν. (then Ὁρᾷ…); call 50 stands before the stop; not a comma
+table	203	ch-008	p0121.11	ἵεράρχου	ἱεράρχου	ocr	R	plate=ἱεράρχου
+table	204	ch-008	p0121.14	Ἐ̔́τερος	Ἕτερος	ocr	R	plate=Ἕτερος (one mark)
+table	205	ch-008	p0121.14	Ιεζεκιὴλ	Ἰεζεκιὴλ	ocr	R	plate=Ἰεζεκιὴλ
+table	206	ch-008	p0121.21	Χερουβιμ	Χερουβὶμ	ocr	R	plate=Χερουβὶμ (accent over ι; grave/acute at the scan limit)
+table	207	ch-008	p0121.21	ὀσφῦν	ὀσφὺν	ocr	P	plate prints ὀσφῦν (circumflex over υ), the classical accusative of ὀσφῦς; the table's ὀσφὺν is not on the plate
+table	208	ch-008	p0121.35	εἱ̓ς	εἰς	ocr	R	plate=εἰς
+table	209	ch-008	p0121.37	Θειότατον	θειότατον	ocr	P	plate prints a capital Θειότατον (round Θ before Γαβριήλ); the table's lowercase not on the plate
+table	210	ch-008	p0121.44	ταξιαρ	ταξιαρ-	space	R	plate=ταξιαρ-|χίαν (hyphen at the line end)
+table	211	ch-009	p0129.01	ο	(nothing)	stray	R	stray: no Greek text (gutter mark above the heading)
+table	212	ch-009	p0129.02	ΚΕΦΑΛΑΙΟΝ Θ.	ΚΕΦΑΛΑΙΟΝ Θʹ.	heading	R	plate=ΚΕΦΑΛΑΙΟΝ Θʹ. (prime and stop printed)
+table	213	ch-009	p0129.03	CΑΡVΤ Ιx.	(nothing)	stray	R	Latin CAPUT IX.
+table	214	ch-009	p0129.04	Πρὶ	Περὶ	heading	R	plate=Περὶ (italic)
+table	215	ch-009	p0129.04	ετι, ̀,	(nothing)	stray	R	stray: not Greek text; title line ends τῶν
+table	216	ch-009	p0129.07	τὰςΒ	τὰς	stray	R	stray: call 60 after Λοιπὸς and band letter B at the line end; text ends τὰς
+table	217	ch-009	p0129.21	Ἁ δὲ	Ἡ δὲ	ocr	R	plate=Ἡ δὲ (capital Η with breathing)
+table	218	ch-009	p0129.25	ἢ τῶν	ἡ τῶν	ocr	?	one mark over η (ἡ vs ἢ) not resolvable at 133ppi; sense ἡ τῶν ἀρχαγγέλων (patched as orthography)
+table	219	ch-009	p0129.35	ἀγγέ-,	ἀγγέ-	stray	R	plate=ἀγγέ-| (the comma is a stray speck)
+table	220	ch-009	p0130.01	διακμήσεις	διακοσμήσεις	ocr	R	plate=διακοσμήσεις (letters spaced: διακος μήσεις)
+table	221	ch-009	p0130.07	εἱ̓́ρηται	εἴρηται	ocr	R	plate=εἴρηται
+table	222	ch-009	p0130.09	ἱσραρχεῖν	ἱεραρχεῖν	ocr	R	plate=ἱεραρχεῖν
+table	223	ch-009	p0130.09	ἢ συμ-	ἣ συμ-	ocr	?	breathing/accent over η (ἢ vs ἣ) not resolvable at 133ppi; sense ἣ συμπληροῦται (patched as orthography)
+table	224	ch-009	p0130.16	ἑεραρχίαις	ἱεραρχίαις	ocr	R	plate=ἱεραρχίαις
+table	225	ch-009	p0130.26	Εβραίων	Ἑβραίων	ocr	R	plate=Ἑβραίων (one mark; breathing at the scan limit)
+table	226	ch-009	p0130.30	οὖκ	οὐκ	ocr	R	plate=οὐκ
+table	227	ch-009	p0131.01	εἷς	εἰς	ocr	R	plate=εἰς
+table	228	ch-009	p0131.01	Α	(nothing)	stray	R	band letter A at the line end
+table	229	ch-009	p0131.02	πελαγος	πέλαγος)	ocr	R	plate=πέλαγος) (the closing parenthesis is printed); band stray as above
+table	230	ch-009	p0131.08	θεύσοφοι	θεόσοφοι	ocr	R	plate=θεόσοφοι
+table	231	ch-009	p0131.09	ἢ ἵνα	ἀλλ᾿ ἵνα?	doubt	P	plate prints ἢ ἵνα (not ἀλλ᾿); no call on this word, no foot variant
+table	232	ch-009	p0131.14	ὑπο-Β	ὑπο-	stray	R	band letter B at the line end
+table	233	ch-009	p0131.22	ἵεροῖς	ἱεροῖς	ocr	R	plate=ἱεροῖς
+table	234	ch-009	p0131.33	Γ̔ψίστου	Ὑψίστου	ocr	R	plate=Ὑψίστου (rough breathing)
+table	235	ch-009	p0131.33	ἀπάντων	ἁπάντων	ocr	?	breathing of ἁπάντων not resolvable at 133ppi; call 70 follows; foot 70: «ἁπάντων non habuit Ch., πάντων D.» (patched as orthography)
+table	236	ch-009	p0131.38	ἢ θεολογία	ἡ θεολογία	ocr	?	one mark over η (ἡ vs ἢ) not resolvable at 133ppi; sense ἡ θεολογία (patched as orthography)
+table	237	ch-009	p0131.39	Ισραὴλ	Ἰσραὴλ	ocr	R	plate=Ἰσραὴλ
+table	238	ch-009	p0131.39	Θεραπείαν	θεραπείαν	ocr	R	plate=θεραπείαν (narrow lowercase θ)
+table	239	ch-009	p0131.44	Ιουδαίων	Ἰουδαίων	ocr	R	plate=Ἰουδαίων
+table	240	ch-010	p0136.33	ΚΕΦΑΛΑΙΟΝ Γ.	ΚΕΦΑΛΑΙΟΝ Ιʹ.	heading	R	plate=ΚΕΦΑΛΑΙΟΝ Ιʹ. (Ι with the prime; the table's Γ. was Kraken's)
+table	241	ch-010	p0136.34	Επανάληψις	Ἐπανάληψις	heading	?	breathing of Ἐπανάληψις (initial mark) not resolvable at 133ppi (patched as orthography)
+table	242	ch-010	p0136.36	syνοsις Σλριτις.	(nothing)	stray	R	Latin SYNOPSIS CAPITIS
+table	243	ch-010	p0136.44	ὀλικωτέρᾳ	ὁλικωτέρᾳ	ocr	?	breathing of ὁλικωτέρᾳ not resolvable at 133ppi (patched as orthography)
+table	244	ch-010	p0136.45	αὐτην	αὐτὴν	ocr	P	plate prints αὐτην with no accent visible (a printer's omission or the scan); call 75 follows κεχυμένη; the table's αὐτὴν is not on the plate; no change made
+table	245	ch-010	p0137.01	τρίτη,Α	τρίτη,	stray	R	band letter A at the line end
+table	246	ch-010	p0137.06	Ἑκφαντορικοὶ	Ἐκφαντορικοὶ	ocr	?	breathing of Ἐκφαντορικοὶ not resolvable at 133ppi (patched as orthography)
+table	247	ch-010	p0137.12	ἑκάστη	ἑκάστη (or ἑκάστῃ)	doubt	P	plate prints ἑκάστη (no subscript visible) with call 77 after it; foot 77: «Bud. corrigit in dandi casu ἑκάστῃ. Ch. et S. habent αὐτῇ. Sar. assentitur.»: the English follows the dative correction
+table	248	ch-010	p0137.16	ἀρμονίαις	ἁρμονίαις	ocr	?	breathing of ἁρμονίαις not resolvable at 133ppi (patched as orthography)
+table	249	ch-010	p0137.18	ἓν	ἐν	ocr	?	breathing/accent of ἐν (ἓν vs ἐν) not resolvable at 133ppi; call 79 stands before it, foot 79: «M. σαφῶς conjungit cum κεκραγέναι» (patched as orthography)
+table	250	ch-010	p0137.22	αὐτὸν	αὑτὸν	ocr	?	breathing of αὑτὸν not resolvable at 133ppi; call 80 follows; foot 80: «D. καθ᾿ ἑαυτόν, eodem sensu» (patched as orthography)
+table	251	ch-010	p0137.25	ἵεραρχικῶν	ἱεραρχικῶν	ocr	R	plate=ἱεραρχικῶν
+table	252	ch-011	p0142.15	ΚΕΦΛΛΑΙΟΝ	ΚΕΦΑΛΑΙΟΝ	heading	R	plate=ΚΕΦΑΛΑΙΟΝ ΙΑʹ. (prime and stop printed)
+table	253	ch-011	p0142.16	ΣΑΡΥΤ xΙ.	(nothing)	stray	R	Latin CAPUT XI. (SYNOPSIS CAPITIS line)
+table	254	ch-011	p0142.17	βαυνυ	(nothing)	stray	R	stray: no Greek text (Latin synopsis line); title line 1 begins Διὰ τί
+table	255	ch-011	p0142.17	οὐράνι	οὐράνιαι	heading	R	plate=οὐράνιαι (title, italic)
+table	256	ch-011	p0142.17	κιοῦ	κοινοῦ	heading	R	plate=κατὰ κοινοῦ at the title line end
+table	257	ch-011	p0142.18	δύναμεις	δυνάμεις	heading	P	plate prints δύναμεις (accent on the υ, not the α) in the title line 2; the accent shift is a printer's slip or italic ambiguity; the table's δυνάμεις is not on the plate; no change made
+table	258	ch-011	p0142.19	sυxορsις ΣΑριτις.	(nothing)	stray	R	Latin SYNOPSIS CAPITIS
+table	259	ch-011	p0142.42	ἠ̔̀	ἢ	ocr	R	plate=ἢ (one mark over η)
+table	260	ch-011	p0142.42	δυνάμις	δυνάμεις	ocr	R	plate=δυνάμεις (ε present)
+table	261	ch-011	p0143.01	Α	(nothing)	stray	R	band letter A at the line end
+table	262	ch-011	p0143.05	προσ-ἁπτειν	προσ-άπτειν	ocr	?	accent/breathing over the α of ἅπτειν (line 6) not resolvable at 133ppi; plate προσ-|ἁπτειν (patched as orthography)
+table	263	ch-011	p0143.08	αἷ᾿	αἱ	ocr	?	a raised tick follows αἱ (printed apostrophe-like mark or a speck); at 133ppi not resolvable; sense αἱ μὲν (patched as orthography)
+table	264	ch-012	p0146.19	ΣΑΡΥΤ xΙΙ.	(nothing)	stray	R	Latin CAPUT XII.
+table	265	ch-012	p0146.25	λυ-γίων	λο-γίων	ocr	R	plate=λο-|γίων (the ο abuts the hyphen); call 84 follows γίων on line 26
+table	266	ch-012	p0146.28	ὄλικῆς	ὁλικῆς	ocr	?	breathing of ὁλικῆς not resolvable at 133ppi (patched as orthography)
+table	267	ch-012	p0146.28	ὑπερ	ὑπερ-	space	P	plate prints ὑπερ at the line end with NO hyphen; the table's ὑπερ- is the editor's hyphen (no change on the plate's authority)
+table	268	ch-012	p0147.01	κινὸν	κοινὸν	ocr	R	plate=κοινὸν (call 87 stands before it: foot 87 «γρ. οὐχ ἔστι»)
+table	269	ch-012	p0147.01	Α	(nothing)	stray	R	band letter A at the line end
+table	270	ch-012	p0147.02	ὥρισται.Τοῦτο	ὥρισται. Τοῦτο	space	R	plate has a space: ὥρισται. Τοῦτο
+table	271	ch-012	p0147.05	ἀγιοπρεπεῖς	ἁγιοπρεπεῖς	ocr	?	breathing of ἁγιοπρεπεῖς not resolvable at 133ppi (patched as orthography)
+table	272	ch-012	p0147.11	ἀνθρώποις.	ἀνθρώποις,	ocr	P	plate prints a full stop: ἀνθρώποις. then the one-word line ἀνατεινόμενον.; the table's comma is not on the plate
+table	273	ch-012	p0147.15	καί τοι	καίτοι	space	P	plate prints καὶ τοι as two words (a gap); the table's καίτοι is the editor's joining; no change
+table	274	ch-012	p0147.16	Θεαρχικῆς	θεαρχικῆς	ocr	R	plate=θεαρχικῆς (narrow lowercase θ)
+table	275	ch-012	p0147.23	ἠξίω-σαι	ἠξίω-ται	ocr	R	plate=ἠξίω-|ται (a heavy τ at the line start); call 89 stands on θεϊκῆς, foot 89: «Ch. καὶ τῆς θείας»
+table	276	ch-013	p0150.06	ΚΕΦΑΛΑΙΟΝ ΠΓʹ.	ΚΕΦΑΛΑΙΟΝ ΙΓʹ.	heading	R	plate=ΚΕΦΑΛΑΙΟΝ ΙΓʹ. (prime and stop printed; Kraken's ΠΓ is the Ι)
+table	277	ch-013	p0150.07	ειὰ τί	Διὰ τί	heading	R	plate=Διὰ τί (italic title)
+table	278	ch-013	p0150.07	σεραφὶμλέγεταικαθαρθῆναι	σεραφὶμ λέγεται καθαρθῆναι	space	R	plate has spaces: σεραφὶμ λέγεται καθαρθῆναι ὁ (the ὁ ends title line 1)
+table	279	ch-013	p0150.08	προφήτης Ησαίας.	ὁ προφήτης Ἡσαΐας.	heading	R	plate prints ὁ at the END of title line 1 (before προφήτης on line 2): ὁ|προφήτης Ἡσαΐας.; the marks of Ἡσαΐας are not resolvable at 133ppi (patched as orthography)
+table	280	ch-013	p0150.09	ΒἌγε	Ἄγε	stray	R	plate=Ἄγε with the initial mark; B is the band letter
+table	281	ch-013	p0150.10	σεραφὶμἀπο-	σεραφὶμ ἀπο-	space	R	plate has a space: σεραφὶμ ἀπο-; call 90 follows τις on line 11
+table	282	ch-013	p0150.13	ἐνάριθμος»	ἐνάριθμος	stray	R	the » is call 91 (foot 91: «ἐναρίθμιος, P. D.»)
+table	283	ch-013	p0150.18	ἐληλυθεναι	ἐληλυθέναι	ocr	P	plate prints ἐληλυθεναι with NO accent on ναι (a printer's omission); the table's ἐληλυθέναι is not on the plate
+table	284	ch-013	p0150.24	ἀπλῶς	ἁπλῶς	ocr	?	breathing of ἁπλῶς not resolvable at 133ppi (patched as orthography)
+table	285	ch-013	p0150.29	καθαρτικὴν»	καθαρτικὴν	stray	R	the » is call 94 (foot 94: «ἀποκαθαρτικὴν, Ch.»)
+table	286	ch-013	p0150.32	πρωτουργὸν»	πρωτουργὸν	stray	R	the » is call 95 (foot 95: «ἐπὶ τὴν πρώτην, Ch. Sar.»)
+table	287	ch-013	p0150.34	Θεαρχικὴ	θεαρχικὴ	ocr	R	plate=θεαρχικὴ lowercase (narrow θ)
+table	288	ch-013	p0151.01	φιτῶσα	φοιτῶσα	ocr	R	plate=φοιτῶσα
+table	289	ch-013	p0151.01	ἀσχέτωςΑ	ἀσχέτως	stray	R	band letter A at the line end
+table	290	ch-013	p0151.07	εἷς	εἰς	ocr	R	plate=εἰς
+table	291	ch-013	p0151.08	υποβεβηκυίας	ὑποβεβηκυίας	ocr	?	breathing of ὑποβεβηκυίας not resolvable at 133ppi; call 98 follows it, foot 98 gives variants of ἑαυτὴν/αὐτήν (patched as orthography)
+table	292	ch-013	p0151.11	Θεοῦ τοῦ, πάντων	Θεοῦ τοῦ πάντων	ocr	R	plate=Θεοῦ τοῦ πάντων (the comma is a speck between τοῦ and πάντων; no comma printed)
+table	293	ch-013	p0151.12	ἡλιακῆς»	ἡλιακῆς	stray	R	the » is call 99 (foot 99: «ὅτι ἡ τῆς ἡλιακῆς, P.»)
+table	294	ch-013	p0151.15	οἰνείας	οἰκείας	ocr	R	plate=οἰκείας
+table	295	ch-013	p0151.20	ἢ πυρὸς	ἡ πυρὸς	ocr	?	one mark over η (ἡ vs ἢ) not resolvable at 133ppi; sense ἡ πυρὸς θερμότης (patched as orthography)
+table	296	ch-013	p0151.25	συγγενέσι	συγγενέσι	doubt	P	plate prints συγγενέσι (ταῖς συγγε-|νέσι); no call on this word, no foot variant
+table	297	ch-013	p0151.30	θερμαίνουσα.Κατὰ	θερμαίνουσα. Κατὰ	space	R	plate has a space: θερμαίνουσα. Κατὰ
+table	298	ch-013	p0151.42	αἰ̔́γλης	αἴγλης	ocr	R	plate=αἴγλης
+table	299	ch-013	p0151.45	διαφιτῶντος	διαφοιτῶντος	ocr	R	plate=διαφοιτῶντος
+table	300	ch-013	p0151.48	ὁρᾷν	ὁρᾶν	ocr	?	iota subscript of ὁρᾶν not resolvable at 133ppi (plate ὁρᾶν with circumflex only); patched as orthography
+table	301	ch-013	p0152.01	Αἱερᾶς	ἱερᾶς	stray	R	band letter A; plate=ἱερᾶς
+table	302	ch-013	p0152.03	ναὶ	καὶ	ocr	R	plate=καὶ
+table	303	ch-013	p0152.17	εἱ̓ρημένας	εἰρημένας	ocr	R	plate=εἰρημένας
+table	304	ch-013	p0152.21	ιν.	(nothing)	stray	R	Latin § IV.
+table	305	ch-013	p0152.28	Θεοῦ»	Θεοῦ	stray	R	the » is call 9 (the plate's «⁹»)
+table	306	ch-013	p0152.36	ἀρχὴν»	ἀρχὴν	stray	R	the » is call 13 (foot call 13)
+table	307	ch-013	p0152.40	ἀγιω-	ἁγιω-	ocr	?	breathing of ἁγιω- not resolvable at 133ppi (patched as orthography)
+table	308	ch-013	p0153.01	τὸΑ	τὸ	stray	R	band letter A at the line end
+table	309	ch-013	p0153.16	ὁ̓πωσοῦν	ὁπωσοῦν	ocr	?	breathing of ὁπωσοῦν not resolvable at 133ppi (patched as orthography)
+table	310	ch-013	p0153.16	θεαρχικῆςΒ	θεαρχικῆς	stray	R	band letter B at the line end
+table	311	ch-013	p0153.17	μετουσίᾳ	μετουσία	ocr	?	iota subscript of μετουσίᾳ not resolvable at 133ppi: the plate shows μετουσία with no visible subscript, call 15 follows ἁγνότητος on this line; patched as orthography to the dative
+table	312	ch-013	p0153.25	ἐ̔́λλαμψιν	ἔλλαμψιν	ocr	R	plate=ἔλλαμψιν (one mark)
+table	313	ch-013	p0153.26	ἐνιαῖον	ἑνιαῖον	ocr	?	breathing of ἑνιαῖον not resolvable at 133ppi (patched as orthography)
+table	314	ch-013	p0153.26	καθ	καθ᾿	ocr	?	plate shows καθ at the line end with no elision mark visible; at 133ppi not resolvable (patched as orthography)
+table	315	ch-013	p0153.30	θεολόγης	θεολόγος	ocr	R	plate=θεολόγος
+table	316	ch-013	p0153.39	αιτίας	αἴτιος	ocr	R	plate=αἰτίας (accent on ι) with call 20 after it; foot 20: «εἶναι αἰτία, D. S. P. εἶναι αἰτία καὶ ἀρχή, Ch. V. εἶναι αἴτιος.»; the table's αἴτιος is the variant; kt-apply writes the plate form
+table	317	ch-013	p0153.46	ἐπὶΟ	ἐπὶ	stray	R	band letter D at the line end
+table	318	ch-013	p0153.47	τῶν σεραφὶμ	τὸν σεραφὶμ	ocr	P	plate prints τῶν σεραφὶμ (genitive plural), not τὸν; no call on this word
+table	319	ch-013	p0153.52	ὃ	ὁ	ocr	?	accent over ὁ (ὁ vs ὃ) not resolvable at 133ppi (patched as orthography)
+table	320	ch-013	p0154.07	ὃ	ὁ	ocr	?	accent over ὁ (ὁ vs ὃ) not resolvable at 133ppi (patched as orthography)
+table	321	ch-013	p0154.07	παρʹ	παρ᾿	ocr	R	plate=παρ᾿ (elision tick)
+table	322	ch-013	p0154.08	Θεοειδῶς	θεοειδῶς	ocr	R	plate=θεοειδῶς lowercase
+table	323	ch-013	p0154.11	αἱ̓τία	αἰτία	ocr	R	plate=αἰτία
+table	324	ch-013	p0154.14	ἠ̔̀	ἢ	ocr	R	plate=ἢ (one mark)
+table	325	ch-013	p0154.16	Β	(nothing)	stray	R	band letter B at the line start
+table	326	ch-013	p0154.19	ἀγω-γέλων	ἀγγέλων	ocr	R	plate=ἀγ-|γέλων (the line ends ἀγ-)
+table	327	ch-013	p0154.21	ᾗ	ᾖ	ocr	?	subscript/circumflex of ᾗ vs ᾖ not resolvable at 133ppi; call 34 follows it (patched as orthography)
+table	328	ch-013	p0154.21	ᾗ καὶ	ᾖ) καὶ	ocr	R	plate prints the closing parenthesis after call 34: ᾗ ³⁴) καὶ ἐμοὶ
+table	329	ch-013	p0154.22	θεωα	θεωρίαν.	ocr	R	plate=θεωρίαν. (line 22 reads θεωρίαν.)
+table	330	ch-014	p0161.01	ΣΑΡυΤ xιv.	(nothing)	stray	R	Latin CAPUT XIV. (a rule above the heading; no Greek)
+table	331	ch-014	p0161.04	sυΝοΡsΙς ΣΑρΙτις.	(nothing)	stray	R	Latin SYNOPSIS CAPITIS
+table	332	ch-014	p0161.05	ἐπιστασίας,Α	ἐπιστασίας,	stray	R	band letter A at the line end
+table	333	ch-014	p0161.06	χ / λίας	χι- / λίας	ocr	R	plate=χι- / λίας (χι- ends line 6)
+table	334	ch-014	p0161.12	εἶσιν	εἰσιν	ocr	R	plate=εἰσιν
+table	335	ch-014	p0161.16	ἐπιστήμης. τῆς	ἐπιστήμης, τῆς	ocr	R	plate has a comma-like mark (a heavy low blob) after ἐπιστήμης, not a full stop
+table	336	ch-015	p0163.40	ΣΑΡυΤ x.	(nothing)	stray	R	Latin CAPUT XV. (SARUT line); no Greek
+table	337	ch-015	p0163.59	vα ετιονε.	(nothing)	stray	R	Latin VARIAE LECTIONES. header; no Greek text
+table	338	ch-015	p0163.60	« Οἱπιλέκυς καὶ ταγεωμετρικὰ καὶ τεκτονικὰ σκεύη-	(nothing)	stray	R	apparatus line: foot call 13 «Οἱ πέλυκες (plate: π.λέκυς, a damaged letter) καὶ τὰ γεωμετρικὰ καὶ τεκτονικὰ σκεύη.» belongs to the apparatus (call 13 stands on γεωμετρικὰ, line 53); delete from the Greek text
+table	339	ch-015	p0164.01	ΑΦέρε	Φέρε	stray	R	band letter A at the line start; plate=Φέρε
+table	340	ch-015	p0164.01	εἶ δοκει	εἰ δοκεῖ	ocr	R	plate=εἰ δοκεῖ
+table	341	ch-015	p0164.06	απλότητα	ἁπλότητα	ocr	?	breathing of ἁπλότητα not resolvable at 133ppi (plate shows no mark); patched as orthography
+table	342	ch-015	p0164.16	Βὑπὸ	ὑπὸ	stray	R	band letter B at the line start
+table	343	ch-015	p0164.18	ἐκείνων· τῶν	ἐκείνων τῶν	ocr	P	plate prints a raised stop (·) after ἐκείνων: ἐκείνων· τῶν; the table's removal is not on the plate
+table	344	ch-015	p0164.19	ἑεραρχουμένων	ἱεραρχουμένων	ocr	R	plate=ἱεραρχουμένων
+table	345	ch-015	p0164.22	ἠ̔̀	ἢ	ocr	R	plate=ἢ (one mark)
+table	346	ch-015	p0164.22	αὐτην	αὐτὴν	ocr	R	plate=αὐτὴν
+table	347	ch-015	p0164.24	οὖκ	οὐκ	ocr	R	κ/χ glyph of οὐκ is indistinguishable from χ at 133ppi (the plate may print οὐχ); οὐκ kept
+table	348	ch-015	p0164.28	ἐπιστρεπτινῶς	ἐπιστρεπτικῶς	ocr	R	plate=ἐπιστρεπτικῶς
+table	349	ch-015	p0164.31	της	τῆς	ocr	P	plate prints της without a circumflex (προόδῳ της προνοητι-); the table's τῆς is not on the plate
+table	350	ch-015	p0164.32	πασαις	πάσαις	ocr	P	plate prints πασαις without an accent; the table's πάσαις is not on the plate
+table	351	ch-015	p0164.33	ἀ̔ρμόσει	ἁρμόσει	ocr	?	breathing of ἁρμόσει not resolvable at 133ppi (patched as orthography)
+table	352	ch-015	p0164.34	ταις	ταῖς	ocr	?	accent of ταῖς not resolvable at 133ppi (patched as orthography)
+table	353	ch-015	p0164.37	αἰτὶαν	αἰτίαν	ocr	R	plate=αἰτίαν
+table	354	ch-015	p0164.38	ἐμπυριυν	ἐμπύριον	ocr	R	plate=ἐμπυριον (letters ο for ν; no accent visible)
+table	355	ch-015	p0165.01	οὐρανισυς	οὐρανίους	ocr	R	plate=οὐρανίους
+table	356	ch-015	p0165.01	περι-Α	περι-	stray	R	band letter A at the line end
+table	357	ch-015	p0165.05	ὁ̓́ντας	ὄντας	ocr	R	plate=ὄντας
+table	358	ch-015	p0165.10	ἓν	ἐν	ocr	?	breathing/accent of ἐν (ἓν vs ἐν) not resolvable at 133ppi (patched as orthography)
+table	359	ch-015	p0165.11	ἔχυντι	ἔχοντι	ocr	R	plate=ἔχοντι
+table	360	ch-015	p0165.21	Θερμότητι	θερμότητι	ocr	R	plate=θερμότητι lowercase (call 36 precedes)
+table	361	ch-015	p0165.21	σωτιστικὸν	φωτιστικὸν	ocr	R	plate=φωτιστικὸν
+table	362	ch-015	p0165.25	ταὐτοκίνητον	ταὐτοκίνητον	doubt	P	plate prints ταὐτοκίνητον (a mark over the υ, crasis); no call on this word, no foot variant
+table	363	ch-015	p0165.30	εἶναιδοκοῦν	εἶναι δοκοῦν	space	R	plate has spaces: εἶναι δοκοῦν
+table	364	ch-015	p0165.30	τρίψειδὲ	τρίψει δὲ	space	R	plate has a space: τρίψει δὲ
+table	365	ch-015	p0165.32	ἀκαταλίπτως	ἀκαταλήπτως	ocr	P	plate prints ἀκαταλίπτως (ί, not ή); call 39 follows ἀφιπτάμενον, not this word; the English's ἀκαταλήπτως is the emendation
+table	366	ch-015	p0166.01	ΑἜστι	Ἔστι	stray	R	band letter A at the line start; plate=Ἔστι
+table	367	ch-015	p0166.13	μετοχικον	μετοχικὸν	ocr	P	plate prints μετοχικον without an accent; the table's μετοχικὸν is not on the plate
+table	368	ch-015	p0166.18	ἀπτικὰς	ἁπτικὰς	ocr	?	breathing of ἁπτικὰς not resolvable at 133ppi (patched as orthography)
+table	369	ch-015	p0166.27	πληθεύειʃ	πληθύνει	ocr	R	plate=πληθεύει (ε,υ) with call 44 after it (the ʃ); foot 44: «πληθύνει, P. D. Ch.»: the English follows the variant
+table	370	ch-015	p0166.32	δʹ	δ᾿	ocr	R	plate=δ᾿ (elision tick)
+table	371	ch-015	p0166.32	θεοειδοί.	θεοειδοῦς	ocr	?	plate shows θεοε.δοῖ. at the line end with a damaged last glyph (the next line begins ζωῆς); the form θεοειδοῦς is the sense; patched as orthography
+table	372	ch-015	p0166.41	θεῖα. πορευτικῆς	θεῖα πορευτικῆς	ocr	R	plate=θεῖα, (a comma, not a stop; the table's removal is not on the plate)
+table	373	ch-015	p0166.42	Θεολογία	θεολογία	ocr	R	plate=θεολογία lowercase (narrow θ)
+table	374	ch-015	p0166.43	πόδας.Τὸ	πόδας. Τὸ	space	R	plate has a space: πόδας. Τὸ
+table	375	ch-015	p0166.51	απλότητα	ἁπλότητα	ocr	?	breathing of ἁπλότητα not resolvable at 133ppi (patched as orthography)
+table	376	ch-015	p0166.51	ἀφομοωτικόν	ἀφομοιωτικόν	ocr	R	plate=ἀφομοιωτικόν
+table	377	ch-016	p0167.01	πολυποίκελος	πολυποίκιλος	ocr	R	plate=πολυποίκιλος
+table	378	ch-016	p0167.01	σοφίαΑ	σοφία	stray	R	band letter A at the line end
+table	379	ch-016	p0167.10	«εἐλλαμπόμενον·	ἐλλαμπόμενον·	stray	R	the » is call 46 (⁴⁶ before ἐλλαμπόμενον on line 10)
+table	380	ch-016	p0167.15	τὴνἑνιαίως	τὴν ἑνιαίως	space	R	call 48 stands between τὴν and ἑνιαίως (τὴν ⁴⁸ ἑνιαίως); plate=τὴν ἑνιαίως
+table	381	ch-016	p0167.15	εὐκ-σμίας	εὐκοσμίας	ocr	R	plate=εὐκο-|σμίας
+table	382	ch-016	p0167.28	ὄργανα·ʃ	ὄργανα·	stray	R	stray: the band letter C at the line end; plate=ὄργανα·
+table	383	ch-016	p0167.40	κένησιν	κίνησιν	ocr	R	plate=κίνησιν
+table	384	ch-016	p0168.01	Αἐπωνυμίαν	ἐπωνυμίαν	stray	R	band letter A at the line start
+table	385	ch-016	p0168.01	νόων	νοῶν	ocr	P	plate prints νόων (acute on the ο), not νοῶν
+table	386	ch-016	p0168.04	ἀποδέδεικται,	ἀποδέδεικται),	ocr	P	plate prints ἀποδέ-|δεικται, with a COMMA and no closing parenthesis; the opening ( stands at line 3 before ὡς ἐν συμβολικῇ θεολογίᾳ; the table's «ἀποδέδεικται)» is not on the plate; no closing ) is printed anywhere on the page for this parenthesis
+table	387	ch-016	p0168.13	ἀποπληρουμένουςε	ἀποπληρουμένους	ocr	R	call 54 follows μένους; plate=ἀποπληρου-|μένους
+table	388	ch-016	p0168.13	πρωτοφανῆδε	πρωτοφανῆ δὲ	space	R	plate has a space: πρωτοφανῆ δὲ (call 55 follows πρωτοφάνειαν)
+table	389	ch-016	p0168.31	ἠ̔̀	ἢ	ocr	R	plate=ἢ (one mark)
+table	390	ch-016	p0168.40	Θεαρχίας	θεαρχίας	ocr	R	plate=θεαρχίας lowercase (narrow θ)
+table	391	ch-016	p0169.01	ακμαῖον	ἀκμαῖον	ocr	R	plate=ἀκμαῖον (initial mark visible)
+table	392	ch-016	p0169.01	τοὺςΑ	τοὺς	stray	R	band letter A at the line end
+table	393	ch-016	p0169.09	Θεαρχικῆς	θεαρχικῆς	ocr	R	plate=θεαρχικῆς lowercase (narrow θ)
+table	394	ch-016	p0169.12	εὔπειθὲς	εὐπειθὲς	ocr	?	accent/breathing over the υ of εὐπειθὲς (εὔ vs εὐ) not resolvable at 133ppi (patched as orthography)
+table	395	ch-016	p0169.14	Θείου	θείου	ocr	R	plate=θείου lowercase (narrow θ)
+table	396	ch-016	p0169.16	τὸΒ	τὸ	stray	R	band letter B at the line end
+table	397	ch-016	p0169.23	ἐδιότητας	ἰδιότητας	ocr	R	plate=ἰδιότητας
+table	398	ch-016	p0169.30	ἀθ́λους	ἀΰλους	ocr	R	plate=ἀΰλους (diaeresis)
+table	399	ch-016	p0169.31	Αρκεῖ	Ἀρκεῖ	ocr	?	breathing of Ἀρκεῖ not resolvable at 133ppi (patched as orthography)
+table	400	ch-016	p0169.37	ἑμπύριοι	ἐμπύριοι	ocr	?	breathing of ἐμπύριοι not resolvable at 133ppi (patched as orthography)
+table	401	ch-016	p0169.40	ἀ̔́ρματα	ἅρματα	ocr	?	breathing of ἅρματα not resolvable at 133ppi (patched as orthography)
+table	402	ch-016	p0169.40	συζευτικὴν	συζευκτικὴν	ocr	M	plate prints συζευτικὴν (no κ); a printer's misprint for συζευκτικὴν; the table's κ is not on the plate
+table	403	ch-016	p0169.42	ἀκλο-» / νῶς	ἀκλι- / νῶς	ocr	R	plate=ἀκλι- / νῶς (the » is call 65)
+table	404	ch-016	p0169.49	Θεολόγος	θεολόγος	ocr	R	plate=θεολόγος lowercase (narrow θ)
+table	405	ch-016	p0169.50	τοῦτ	τοῦτο	ocr	R	plate=τοῦτο
+table	406	ch-016	p0169.50	ἑβραῗκὴν«φωνὴν	ἑβραϊκὴν φωνὴν	ocr	R	plate=ἑβραϊκὴν ⁶⁶ φωνὴν (call 66 between the words)
+table	407	ch-016	p0169.51	» ΕvΑv.ι.	(nothing)	stray	R	stray: the foot line beneath (Cordier's references Ezech. i etc.); no Greek
+table	408	ch-016	p0170.01	ἀνακαλύψεις.Οἱ	ἀνακαλύψεις. Οἱ	space	R	plate has a space: ἀνακαλύψεις. Οἱ; band letter A at the line start
+table	409	ch-016	p0170.01	θεει-δεῖς	θεοει-δεῖς	ocr	R	plate=θεοει-|δεῖς
+table	410	ch-016	p0170.02	ἀνακυλυσμοὺς	ἀνακυλισμοὺς	ocr	R	plate=ἀνακυλισμοὺς (ἀνακυλι-|σμοὺς across the page break)
+table	411	ch-016	p0170.02	περ̀	περὶ	ocr	R	plate=περὶ
+table	412	ch-016	p0170.03	ταυτὸν	ταὐτὸν	ocr	R	plate=ταὐτὸν
+table	413	ch-016	p0170.08	ἄδεκτοὶ	ἄδεκτοι	ocr	?	accent over the final ι of ἄδεκτοι (ἄδεκτοὶ printed?) not resolvable at 133ppi (patched as orthography)
+table	414	ch-016	p0170.14	ἓν	ἐν	ocr	?	breathing/accent of ἐν (ἓν vs ἐν) not resolvable at 133ppi (patched as orthography)
+table	415	ch-016	p0170.15	θεουρ-Βγοὺς	θεουρ-γοὺς	stray	R	band letter B at the line start; plate=θεουρ-|γοὺς
+table	416	ch-016	p0170.24	ἀποκρινούμεβα	ἀποκρινούμεθα	ocr	R	plate=ἀποκρινούμεθα
+table	417	ch-016	p0170.25	ταληθὲς	τἀληθὲς	ocr	?	mark over the α of τἀληθὲς (crasis) not resolvable at 133ppi (patched as orthography)
+table	418	ch-016	p0170.28	εἱ̓ρημένοις	εἰρημένοις	ocr	R	plate=εἰρημένοις
+extra	419	ch-002	p0069.33	περιτεθέν-τας πολυμορφίας	περιτεθέν-τας, πολυμορφίας	punct	?	a small mark (comma?) stands between τας and call 43 on the plate; at the scan limit; checked unchanged
+extra	420	ch-002	p0072.07	ἀυλίας	ἀϋλίας	ocr	R	plate=ἀϋλίας (diaeresis on υ, as at p0061.37)
+doubts	421	ch-002	p0068.33	ἐκυέσθαι,	ἐκοεσθαι,	witness	P	
+doubts	422	ch-002	p0069.01	Α	(nothing)	witness	P	
+doubts	423	ch-002	p0069.05	ννόας	ο νάας	witness	R	plate=νόας (table row)
+doubts	424	ch-002	p0069.19	ἀναγωγι-καὶς	ἀναγωγικἀς	witness	R	plate=κὰς (table row)
+doubts	425	ch-002	p0069.27	θεολόγους	εολόγους	witness	P	
+doubts	426	ch-002	p0069.28	ἐληλυθότας,	ἀληλυθότας,	witness	P	
+doubts	427	ch-002	p0069.28	αὐτὸʃ	αὐτὰ	witness	R	plate=αὐτὸ ; ʃ is the glyph of call 41, strip it
+doubts	428	ch-002	p0069.30	ἀΰλων	ἀθλων	witness	P	
+doubts	429	ch-002	p0069.32	περιτεθέν-τας	περιτεθέντατ	witness	P	
+doubts	430	ch-002	p0069.33	ἀναγωγι-κώτερον	ἀναγωγικώτερσν	witness	P	
+doubts	431	ch-002	p0069.35	τὰς	τὰε	witness	P	
+doubts	432	ch-002	p0069.36	δὲ,	δές	witness	P	
+doubts	433	ch-002	p0070.01	ἡ	ἡνἢ	witness	P	
+doubts	434	ch-002	p0070.01	ζή-τησς	ζήτησις	witness	R	plate=ζή-|τησις (same as table row)
+doubts	435	ch-002	p0070.02	ἱερωτάτηνσο-φίαν,	ἱεροτάτην σοφίαν,	witness	P	
+doubts	436	ch-002	p0070.10	ἀμέ-σως	ἀρέσως	witness	P	
+doubts	437	ch-002	p0070.11	δεο-μένην	δερ μένην	witness	P	
+doubts	438	ch-002	p0070.12	ἀναγωγιῶν,	ἀναγωγιῶν,	witness	P	
+doubts	439	ch-002	p0070.25	ἱεροτύ-πων	ἱεροτύσων	witness	P	
+doubts	440	ch-002	p0070.27	παντελῶς	παντελῶςἔ	witness	P	
+doubts	441	ch-002	p0070.33	καὶ	καὶ	witness	P	
+doubts	442	ch-002	p0070.44	τί οὐκ	τέ ρύκ	witness	P	
+doubts	443	ch-002	p0070.46	κρυφία	κρυφίπ	witness	P	
+doubts	444	ch-002	p0070.47	οὐκ εἶναι	οὐκκ ἶναι	witness	P	
+doubts	445	ch-002	p0071.01	ἀγνοοῦ-Α μεν	ἀγνοοῦμεν	witness	R	band letter A stripped (table row)
+doubts	446	ch-002	p0071.09	μορφοποιΐαις	μορφοποιλαις	witness	P	
+doubts	447	ch-002	p0071.11	ἁπάντων	Κἀπάντων	witness	P	
+doubts	448	ch-002	p0071.12	ἡμέτερον	ἡμέτερονθ»	witness	P	
+doubts	449	ch-002	p0071.15	χρυσοει-δεῖς	χρυσοει-δεῖς	witness	P	
+doubts	450	ch-002	p0071.18	φανὴν,	φανὴν,	witness	P	
+doubts	451	ch-002	p0071.19	πυρῶδες ἀβλαβῶς	πυρῶΑες ἀβαβῶς	witness	P	
+doubts	452	ch-002	p0071.19	ὅσοις	δσοις	witness	P	
+doubts	453	ch-002	p0071.20	ἁμοιοτυπώτοις μορφαῖς	ὁμοιοτυπώτοις μορφαῖςἔΡ	witness	R	plate=ὁμοιοτυπώτοις (table row)
+doubts	454	ch-002	p0071.21	πάθοιεν	πάθοιαν	witness	P	
+doubts	455	ch-002	p0071.26	ἀνωφε-ρὲς	ἀνωφεΚρὲς	witness	P	
+doubts	456	ch-002	p0071.28	ἀληθοῦς	ἀληθοῦςὸ	witness	P	
+doubts	457	ch-002	p0071.30	ὑπερουράνι	ὑπερουράνια	witness	R	plate=ὑπερουράνια (table row)
+doubts	458	ch-002	p0071.33	τῶν	τὼῶν	witness	P	
+doubts	459	ch-002	p0071.35	πάντων	πάντων	witness	P	
+doubts	460	ch-002	p0071.35	θεω-ρίας,	θεωρόας,	witness	P	
+doubts	461	ch-002	p0071.37	ἑτέ-ρῳ	ἐτέΚρῳ	witness	P	
+doubts	462	ch-002	p0071.44	ἀμετα-βόλοις	ἀμεταβἄλοις	witness	P	
+doubts	463	ch-002	p0071.46	πρόσυ Αλον,	πρόσυλον,	witness	P	
+doubts	464	ch-002	p0072.12	νοητῆς	νοτῆς	witness	P	
+doubts	465	ch-002	p0072.13	ἐπὶ	κπὶ	witness	P	
+doubts	466	ch-002	p0072.16	ὁλικὴν	δλικὴν	witness	P	
+doubts	467	ch-002	p0072.18	ἀλόγων	ἐλόγων	witness	P	
+doubts	468	ch-002	p0072.21	μετα-βατικοῦ	μετυβατικοῦ	witness	P	
+doubts	469	ch-002	p0072.24	ἀπᾳδούσας	ἀπφδούσας	witness	P	
+doubts	470	ch-002	p0072.26	ὕπαρξιν	ὄπαρξιν	witness	P	
+doubts	471	ch-002	p0072.29	ἐστι δι᾿	κπτι ἄι´	witness	P	
+doubts	472	ch-002	p0072.29	ἀΰλους	ἀθλους	witness	P	
+doubts	473	ch-002	p0072.32	νοερῶν	νοςρῶν	witness	P	
+doubts	474	ch-002	p0072.34	ν,	(nothing)	witness	R	stray: § V. numeral (table row)
+doubts	475	ch-002	p0072.42	ἀβλαβῶς	ἀλαβῶς	witness	P	
+doubts	476	ch-002	p0072.45	δὲ	ἕὲ	witness	P	
+doubts	477	ch-002	p0072.46	λίθον	λθον	witness	P	
+doubts	478	ch-002	p0072.49	ἄρκτον	ἄροτον	witness	P	
+doubts	479	ch-002	p0073.06	Ἅγια	Λγια	witness	P	
+doubts	480	ch-002	p0073.11	τεμᾶσθαι	τιμᾶσθαι	witness	R	plate=τιμᾶσθαι (table row)
+doubts	481	ch-002	p0073.14	ἀνα-πλάττουσι,	ἀνατλ ἀττουσι.	witness	P	
+doubts	482	ch-002	p0073.15	ου	Ῥ	witness	R	call 69 glyph (table row)
+doubts	483	ch-002	p0073.18	ἐληλύθειμεν,	ἐληλόθειμεν,	witness	P	
+doubts	484	ch-002	p0073.20	ἀπᾳδούσαις	ἀπῳδούσαις	witness	P	
+doubts	485	ch-002	p0073.27	τί	ί	witness	P	
+doubts	486	ch-002	p0073.30	ἐπίπνοι!	ἐπίπνοια!	witness	R	plate=ἐπίπνοια! (table row)
+doubts	487	ch-002	p0073.35	ἀνιέρου	Κἀνιέρου	witness	P	
+doubts	488	ch-003	p0082.35	ΣΑΡΥΤ	(nothing)	witness	P	
+doubts	489	ch-003	p0082.39	ἐπι-στήμη,	ἐπεστήμη,	witness	P	
+doubts	490	ch-003	p0082.44	καθόλου	καθάλου	witness	P	
+doubts	491	ch-003	p0083.01	Σκοπὸς	Ἐκοπὸς	witness	P	
+doubts	492	ch-003	p0083.01	ὡςΑ	ὡς	witness	P	
+doubts	493	ch-003	p0083.07	ν διειδέστατα	τι ἄιειδέστατα	witness	P	
+doubts	494	ch-003	p0083.17	ἑκάστου	Κκάστου	witness	P	
+doubts	495	ch-003	p0083.30	τελεῖσθαι,	τελεῖσθαιἵ,	witness	P	
+doubts	496	ch-003	p0084.08	τελου-μένους	τελου-μένους	witness	P	
+doubts	497	ch-003	p0084.15	φιλο-ΒΘέων	φιλοθέων	witness	P	
+doubts	498	ch-004	p0089.16	τεραρχίας	ἰεραρχίας	witness	P	
+doubts	499	ch-004	p0089.17	ἡμῖν	ἡμῖνν	witness	P	
+doubts	500	ch-004	p0089.19	μορφοποίας,	μορφοποιίας,	witness	P	
+doubts	501	ch-004	p0089.19	ἐπ-πτευτέον,	ἐποπτευτέον,	witness	P	
+doubts	502	ch-004	p0089.23	σεβασμιότητι,	σεθασμιότητι,	witness	P	
+doubts	503	ch-004	p0089.23	τελεταρχικαῖς	τελεταργικαῖς	witness	P	
+doubts	504	ch-004	p0089.24	ἁπάντων	ἀπάντωνξ	witness	P	
+doubts	505	ch-004	p0089.26	ὄντων	ντων	witness	P	
+doubts	506	ch-004	p0089.28	πάντα	κάντα	witness	P	
+doubts	507	ch-004	p0089.29	ὄντα	Εντα	witness	P	
+doubts	508	ch-004	p0089.29	ι τῶν	οιγῇ,	witness	P	
+doubts	509	ch-004	p0089.31	θεό-τητος	θεόῦ τητος	witness	P	
+doubts	510	ch-004	p0089.34	πάντα,	κάντα,	witness	P	
+doubts	511	ch-004	p0089.34	εἶναι,	εἶναι,	witness	P	
+doubts	512	ch-004	p0090.01	ΑΑἱ	Αἰ	witness	P	
+doubts	513	ch-004	p0090.15	κρυφιότη-Β τος·	κρυφιότητος·	witness	P	
+doubts	514	ch-004	p0090.37	ἐτεὶ	ἐτὶ	witness	P	
+doubts	515	ch-004	p0090.40	Ιαύτας	Ταύτας	witness	P	
+doubts	516	ch-004	p0091.01	σοφῶς	σοφῦς	witness	P	
+doubts	517	ch-004	p0091.01	εἰςΑ	εἰς	witness	P	
+doubts	518	ch-004	p0091.10	μύστας	μόστας	witness	P	
+doubts	519	ch-004	p0091.12	φιλανθρωΒ πίας	φιλανθρωπίας	witness	P	
+doubts	520	ch-004	p0091.18	ἐπι-φανησομένης	ἐπιΚφανησομένης	witness	P	
+doubts	521	ch-004	p0091.26	εύηγγελίζετο,	εὔνηγγελίζετο,	witness	P	
+doubts	522	ch-004	p0091.37	τοῦ	τοῆ	witness	P	
+doubts	523	ch-004	p0091.37	Λἵγυπτον	Αἴγυπτον	witness	P	
+doubts	524	ch-004	p0091.44	Ἀ̔́γ-γελος	Ἄγπγελος	witness	P	
+doubts	525	ch-005	p0098.12	διακοσμήσεων,	διακοσαήσεων,	witness	P	
+doubts	526	ch-005	p0098.18	Ψαμὲν	Φαμὲν	witness	P	
+doubts	527	ch-005	p0098.36	οὐρανίων	ρὐρανίων	witness	P	
+doubts	528	ch-006	p0100.24	ὑπερουρανίων οὐσιῶν	ὑπερουρανίωνθοὺσιῶν	witness	P	
+doubts	529	ch-006	p0100.25	ἱεραρχίαιν	ἱεραρχίαιο	witness	P	
+doubts	530	ch-006	p0100.26	τὴν	οὐλν	witness	P	
+doubts	531	ch-006	p0100.42	παραδσδομένην·	παραδεδομένην	witness	P	
+doubts	532	ch-006	p0101.01	τάγματα,Χερουβὶμ	τάγματα, Χερουδὶμ	witness	P	
+doubts	533	ch-006	p0101.01	ΣεραΑ φὶμ	Σεραφὶμ	witness	P	
+doubts	534	ch-006	p0101.03	ἐγγύτητα	ἐγηύτητα	witness	P	
+doubts	535	ch-006	p0101.03	παρα-διδόναι	παρα-διδόναι	witness	P	
+doubts	536	ch-006	p0101.12	ἀγγέλων	ἀγχέλων	witness	P	
+doubts	537	ch-006	p0101.12	ἀρ-χῶν διακόσμησεν.	ἀρχόντων διακόσμησιν.	witness	P	
+doubts	538	ch-007	p0103.05	ΣS ΣΑΡΥΤ viΙ.	(nothing)	witness	P	
+doubts	539	ch-007	p0103.10	ἀγίωνιεραΒ χιῶν	ἁγίων ἱεραρχίῶν	witness	P	
+doubts	540	ch-007	p0103.11	ἐπω-νυμία	ἐπωὰ νυμία	witness	P	
+doubts	541	ch-007	p0103.12	ἑκιάστου	ἐκάστου	witness	P	
+doubts	542	ch-007	p0103.32	σνοτοποιίας	σκοτοποιίας	witness	P	
+doubts	543	ch-007	p0103.39	Ἡ	Ἐ	witness	P	
+doubts	544	ch-007	p0103.41	ὕπερκο-σμίως	οπερκοσμίως	witness	P	
+doubts	545	ch-007	p0103.43	ἀνῳκισμένον,	ἀνῳνισμένον,	witness	P	
+doubts	546	ch-007	p0104.01	̔̀Αὕτη	Ατη	witness	P	
+doubts	547	ch-007	p0104.01	ἡμᾶς	ἡμλς	witness	P	
+doubts	548	ch-007	p0104.02	λεκπέον	λεκτέον	witness	P	
+doubts	549	ch-007	p0104.06	καθάρσεως	καθάροεως	witness	P	
+doubts	550	ch-007	p0104.08	νομέζω·	νομίζω·	witness	P	
+doubts	551	ch-007	p0104.17	ἀνεπι-δέκτους	ἀνεπι. δέτους	witness	P	
+doubts	552	ch-007	p0104.19	ὑψηλοτέρας,	θψηλοτέρας,	witness	P	
+doubts	553	ch-007	p0104.26	ἐδιότητος	ἰδιότητος	witness	P	
+doubts	554	ch-007	p0104.26	ἴδρυσιν.	ἴὸρυσιν.	witness	P	
+doubts	555	ch-007	p0104.29	ἀΰλου	ἀθλου	witness	P	
+doubts	556	ch-007	p0104.32	ἀναπιμπλαμένας·	ἀναπιμπλαμένατ·	witness	P	
+doubts	557	ch-007	p0104.41	ποικιλίας	ποικώίας	witness	P	
+doubts	558	ch-007	p0104.48	παναῤῥεπὲς	παναῤῥεπὸς	witness	P	
+doubts	559	ch-007	p0104.49	θεμιτὸν,	θεμετὸν	witness	P	
+doubts	560	ch-007	p0104.50	θεουργιῶν	θεουργοῶν	witness	P	
+doubts	561	ch-007	p0105.01	τελεταρχίαςv ὑπερτά-Α τως	ταλεταρχίας ὑπερτά τοως	witness	P	
+doubts	562	ch-007	p0105.06	θεουργικὰς	θεουργυκὰς	witness	P	
+doubts	563	ch-007	p0105.08	εἰσάγουσι	εἰσάγουσ	witness	P	
+doubts	564	ch-007	p0105.17	δικαιοσύνην	βικαιοσύνην	witness	P	
+doubts	565	ch-007	p0105.18	ἐπουρανίων	ἐπουρανίων	witness	P	
+doubts	566	ch-007	p0105.20	γὰρ	γὴρ	witness	P	
+doubts	567	ch-007	p0105.20	αὐτόθεν	αὐτάθευ	witness	P	
+doubts	568	ch-007	p0105.22	δὲ	ἄὲ	witness	P	
+doubts	569	ch-007	p0105.24	πρόοδον	πρόρδον	witness	P	
+doubts	570	ch-007	p0105.25	ἐλλάμψεως.	ἀλλάμψεως.	witness	P	
+doubts	571	ch-007	p0105.33	ὅτι	ὅτ,	witness	P	
+doubts	572	ch-007	p0106.01	ἀπλῶς	Δπλῶς	witness	P	
+doubts	573	ch-007	p0106.04	ἵδρυσιν,	πρυσιν,	witness	P	
+doubts	574	ch-007	p0106.13	ἐν	κν	witness	P	
+doubts	575	ch-007	p0106.17	πολλῶν	πολλῶν	witness	P	
+doubts	576	ch-007	p0106.21	αὐτοῦ.	αὐτοῆ	witness	P	
+doubts	577	ch-007	p0106.22	ὑπερουρανίων»	ὑπερουρανίων»	witness	P	
+doubts	578	ch-007	p0106.27	διακό-σμησις,	διακάσμησις,	witness	P	
+doubts	579	ch-008	p0119.19	ὄντως	πντως	witness	P	
+doubts	580	ch-008	p0119.21	ἐπωνυμία,	ἀπωνυμία,	witness	P	
+doubts	581	ch-008	p0119.28	δουλοποιίας	δαωυλοσοιίας	witness	P	
+doubts	582	ch-008	p0119.32	αὐτὴν	αὐτὴν»η	witness	P	
+doubts	583	ch-008	p0119.35	θεειδείας	θεοειδείας	witness	P	
+doubts	584	ch-008	p0119.36	δυνατὸν	δωνατὸν	witness	P	
+doubts	585	ch-008	p0119.38	μη-Α δεμίαν	μηδεμίαν	witness	P	
+doubts	586	ch-008	p0120.01	θεαρχικῶν	θεαρχωοῶν	witness	P	
+doubts	587	ch-008	p0120.02	δυνατῶς	δυνατῶς	witness	P	
+doubts	588	ch-008	p0120.21	θεοειδεῖς	βεοειδεῖς	witness	P	
+doubts	589	ch-008	p0120.27	φιτᾷν	φοιτᾷν	witness	P	
+doubts	590	ch-008	p0120.44	θεοπρεπῶς	βεοπρεπῶς	witness	P	
+doubts	591	ch-008	p0120.47	Ἡνίκα	Ἐνίκα	witness	P	
+doubts	592	ch-008	p0121.01	καὶΑ	καὶ	witness	P	
+doubts	593	ch-008	p0121.16	τῆς	τῆς	witness	P	
+doubts	594	ch-008	p0121.22	ἐνδε-δύκει.	ἐνδάδύκει.	witness	P	
+doubts	595	ch-008	p0121.23	τοὺς	τοὺςδ	witness	P	
+doubts	596	ch-008	p0121.26	τὸ	τὸ	witness	P	
+doubts	597	ch-008	p0121.29	ὀφθαλμοῖς	ὀρθαλμοῖς	witness	P	
+doubts	598	ch-008	p0121.44	ταξιαρ χίαν. τενεκτέον	ταξιαρἰ. Μετενεκτέον	witness	P	
+doubts	599	ch-009	p0129.07	ἡμῖν	Τ ἡμλν	witness	P	
+doubts	600	ch-009	p0129.07	τὰςΒ	τὰς	witness	P	
+doubts	601	ch-009	p0129.14	πρεπω-δεστάτης	πρεπωλ. δεστάτης	witness	P	
+doubts	602	ch-009	p0129.21	Ἁ δὲ	ὲ	witness	P	
+doubts	603	ch-009	p0129.28	ἁγιωτάταις	ἁγωτάταις	witness	P	
+doubts	604	ch-009	p0129.32	εὐκόσμους	Κὸκόσμους	witness	P	
+doubts	605	ch-009	p0129.33	ἡγεμονίας·	ἠγεμσνίας·	witness	P	
+doubts	606	ch-009	p0129.34	τάξεως,	τάξειως,	witness	P	
+doubts	607	ch-009	p0129.35	τῶν	πῶν	witness	P	
+doubts	608	ch-009	p0130.01	διακμήσεις,	διακοςμήσεις,	witness	P	
+doubts	609	ch-009	p0130.07	διακόσμησιν,	διακῥσμησιν,	witness	P	
+doubts	610	ch-009	p0130.09	ἱσραρχεῖν	ἱεραρχεῖν	witness	P	
+doubts	611	ch-009	p0130.12	ἱεραρχίας,	ἱἰεραρχίας,	witness	P	
+doubts	612	ch-009	p0130.13	κρυφιωδέ-στερον·	κρυφιωδέ-στερον·	witness	P	
+doubts	613	ch-009	p0130.16	ἑεραρχίαις	ἰεραρχίαις	witness	P	
+doubts	614	ch-009	p0130.40	ὄψεων	ὄύεων	witness	P	
+doubts	615	ch-009	p0130.47	ἐθνῶν, (ἐξ ὧν	ἐθνῶν,ἐὧν	witness	P	
+doubts	616	ch-009	p0131.01	Α	(nothing)	witness	P	
+doubts	617	ch-009	p0131.08	θεύσοφοι	θεόσοφοι	witness	P	
+doubts	618	ch-009	p0131.14	ἱεραρχικὴν	ἱεραρχιαὴν	witness	P	
+doubts	619	ch-009	p0131.14	ὑπο-Β μνήσομεν,	ὑπομνήσομεν,	witness	P	
+doubts	620	ch-009	p0131.27	ἢ	Ὦ	witness	P	
+doubts	621	ch-009	p0131.29	ἐκεῖνο	κκεῖνο	witness	P	
+doubts	622	ch-009	p0131.33	Γ̔ψίστου	Ὑὰίστου	witness	P	
+doubts	623	ch-009	p0131.36	δὲ	Ξκ	witness	P	
+doubts	624	ch-009	p0131.44	Μιχαὴλ	Μυχαὴλ	witness	P	
+doubts	625	ch-009	p0131.46	δυνά-μεων	δυνάμαων	witness	P	
+doubts	626	ch-009	p0131.49	αὐτὴν	ατὴν	witness	P	
+doubts	627	ch-010	p0136.33	Γ.	Ιʹ.	witness	P	
+doubts	628	ch-010	p0136.37	μὲν	μν	witness	P	
+doubts	629	ch-010	p0136.40	φανοτέρᾳ	φανοτέρᾳἵ	witness	P	
+doubts	630	ch-010	p0136.44	μᾶλλον εἰς	μᾶλον εἰ,	witness	P	
+doubts	631	ch-010	p0137.22	αὐτὸν	αὐτὸν	witness	P	
+doubts	632	ch-010	p0137.30	αὐτοτελὲς,	αὐτοτελὶς,	witness	P	
+doubts	633	ch-011	p0142.26	τελευ-ταῖαι	τελευ παῖαι	witness	P	
+doubts	634	ch-011	p0142.42	δυνάμις ἀποκαλοῦμεν,	δυνάμεις ἀποκαλοῦμενδ,	witness	P	
+doubts	635	ch-011	p0143.01	Α	(nothing)	witness	P	
+doubts	636	ch-012	p0146.23	ἀμέθεκτα	ἀμέθεκταδ	witness	P	
+doubts	637	ch-012	p0146.25	λυ-γίων	λογίων?·	witness	P	
+doubts	638	ch-012	p0146.35	αὐταὶ	αὐταὶδὲ	witness	P	
+doubts	639	ch-012	p0146.38	πρώ-τως	πρώπως	witness	P	
+doubts	640	ch-012	p0147.01	κινὸν,	ὅ κοινὸν,	witness	P	
+doubts	641	ch-012	p0147.01	Α	(nothing)	witness	P	
+doubts	642	ch-012	p0147.02	ὥρισται.Τοῦτο δὲ	ὥρισται. Τοῦτο ξὲ	witness	P	
+doubts	643	ch-012	p0147.14	ἡμῶν	ἡμῶνξΡ	witness	P	
+doubts	644	ch-012	p0147.23	θεϊκῆς	θεῖκῆςδ	witness	P	
+doubts	645	ch-013	p0150.15	Τινὲς	Τινὸς	witness	P	
+doubts	646	ch-013	p0150.18	δὲ	δας	witness	P	
+doubts	647	ch-013	p0150.20	ὁμωνυμίᾳ	ὁμωνυμίσ	witness	P	
+doubts	648	ch-013	p0150.24	ἀπλῶς	ἀἁπλῶς	witness	P	
+doubts	649	ch-013	p0150.24	περὶ	παρὶ	witness	P	
+doubts	650	ch-013	p0150.30	ἐκεῖνος (ὅστις	ἐκεῖνοςστις	witness	P	
+doubts	651	ch-013	p0150.31	ἄγγελος,	Κγγελος,	witness	P	
+doubts	652	ch-013	p0151.01	φιτῶσα	φοιτῶσα	witness	P	
+doubts	653	ch-013	p0151.01	ἀσχέτωςΑ διήκει,	ἀσχέτως δήκει,	witness	P	
+doubts	654	ch-013	p0151.04	διεῖσα	διεῖοα	witness	P	
+doubts	655	ch-013	p0151.04	προνοητικὰς	προιοητικὰς	witness	P	
+doubts	656	ch-013	p0151.05	ἐπιφαίνε-ται,	ἐπιφαίναται,	witness	P	
+doubts	657	ch-013	p0151.10	(εἰ	(nothing)	witness	P	
+doubts	658	ch-013	p0151.11	ἐξῃρημένου,	ἐξῃρημέχου,	witness	P	
+doubts	659	ch-013	p0151.16	διαδοτικὴν	δεαδοτικὴν	witness	P	
+doubts	660	ch-013	p0151.18	διαπορθμευτικὴν	ὅιαπορθμευτικὴν	witness	P	
+doubts	661	ch-013	p0151.24	ἴχνος	ἱννος	witness	P	
+doubts	662	ch-013	p0151.45	διαφιτῶντος	ζιαφοιτῶντος	witness	P	
+doubts	663	ch-013	p0151.48	τοῦ	οῦ	witness	P	
+doubts	664	ch-013	p0151.48	θεομιμή-τως	θεομιμήπως	witness	P	
+doubts	665	ch-013	p0151.50	δι᾿	ὃι´	witness	P	
+doubts	666	ch-013	p0151.50	ἐποχε-τεύεσθαι.	ἐπογετεύεσθαι.	witness	P	
+doubts	667	ch-013	p0152.01	Αἱερᾶς	ἰεμᾶς	witness	P	
+doubts	668	ch-013	p0152.03	ναὶ	καὶ	witness	P	
+doubts	669	ch-013	p0152.12	ἐμπυ-ρίου,	ἐμπ-ρίου,	witness	P	
+doubts	670	ch-013	p0152.15	αὐτῶν	αἰτῶν	witness	P	
+doubts	671	ch-013	p0152.18	οὐσίαι	οὐσίαε	witness	P	
+doubts	672	ch-013	p0152.21	ιν.	(nothing)	witness	P	
+doubts	673	ch-013	p0152.22	ἐκεί-νην	ἐκεξνην	witness	P	
+doubts	674	ch-013	p0152.25	νοερὰν	νοερὰνδ	witness	P	
+doubts	675	ch-013	p0152.27	οὐσίας (ὡς	οὐσίαςς	witness	P	
+doubts	676	ch-013	p0152.28	ἁπάν-των	ἀπάι. των	witness	P	
+doubts	677	ch-013	p0152.30	ὑπερβεβηκυιῶν	ὑπερβεβηκυιῶνἰ	witness	P	
+doubts	678	ch-013	p0152.34	ἐξῃρη-μένον	ἀξῃρημένον	witness	P	
+doubts	679	ch-013	p0152.37	ἀδια-λύτου	ὀδιαλύτου	witness	P	
+doubts	680	ch-013	p0152.40	ἀγιω-τάτων	ἁγμωτάτων	witness	P	
+doubts	681	ch-013	p0152.43	ἡμῖν	ἡμεν	witness	P	
+doubts	682	ch-013	p0153.01	καὶ	αὶ	witness	P	
+doubts	683	ch-013	p0153.01	τὸΑ	τὸ	witness	P	
+doubts	684	ch-013	p0153.13	ἐμυσταγωγεῖτο,	ἀμυσταγωγεῖτο,	witness	P	
+doubts	685	ch-013	p0153.13	ἀγγέλου	ἀγχέλου	witness	P	
+doubts	686	ch-013	p0153.15	Ἐδίδασκεν	Ἐὰίδασκεν	witness	P	
+doubts	687	ch-013	p0153.16	θεαρχικῆςΒ	θεαρχικῆς	witness	P	
+doubts	688	ch-013	p0153.18	δὲ,	ἶὲ·,	witness	P	
+doubts	689	ch-013	p0153.23	νοερῶν	νοερῶνἰ	witness	P	
+doubts	690	ch-013	p0153.25	κρυ-φιότητος	κριφιότητος	witness	P	
+doubts	691	ch-013	p0153.27	δευτέροις	δευτέρωις	witness	P	
+doubts	692	ch-013	p0153.29	δυνάμεων.	δυνάμεαν.	witness	P	
+doubts	693	ch-013	p0153.30	θεολόγης	θεολόγος	witness	P	
+doubts	694	ch-013	p0153.37	γὰρ	γὰρι	witness	P	
+doubts	695	ch-013	p0153.38	πάσης	πάσμς	witness	P	
+doubts	696	ch-013	p0153.39	μᾶλλον δὲ (παραπλησίῳ	μᾶλον δὲπαραπλησίῳ	witness	P	
+doubts	697	ch-013	p0153.45	καθαρτικὴν	καθαρτιικὴν	witness	P	
+doubts	698	ch-013	p0153.46	ἐπὶΟ	ἐπὶ	witness	P	
+doubts	699	ch-013	p0153.48	ἱεράρχην,	ἐεράρχην,	witness	P	
+doubts	700	ch-013	p0153.51	καθάρσεως	καθάροεως	witness	P	
+doubts	701	ch-013	p0153.52	δημιουργὸς	ὅημισυργὸς	witness	P	
+doubts	702	ch-013	p0154.16	Β	(nothing)	witness	P	
+doubts	703	ch-013	p0154.16	εἰκὸς,	σἰκὸς,	witness	P	
+doubts	704	ch-013	p0154.19	(Θεοῦ	εοῦ	witness	P	
+doubts	705	ch-013	p0154.19	ἀγω-γέλων),	ἀγγέλων,	witness	P	
+doubts	706	ch-013	p0154.21	μᾶλλον (εἴπερ	μᾶλλονεπερ	witness	P	
+doubts	707	ch-014	p0161.01	ΣΑΡυΤ xιv.	(nothing)	witness	P	
+doubts	708	ch-014	p0161.05	ἐπιστασίας,Α ὅτι	ἐπιστασίας, ὅτ.	witness	P	
+doubts	709	ch-014	p0161.06	χ λίας	χιλίας	witness	P	
+doubts	710	ch-014	p0161.08	τοὺς	σοὺς	witness	P	
+doubts	711	ch-014	p0161.08	ἑαυ-τοὺς	ἑαυ-τοὺς	witness	P	
+doubts	712	ch-014	p0161.10	διὰ	ἑιὰ	witness	P	
+doubts	713	ch-014	p0161.12	εἶσιν	κἰσιν	witness	P	
+doubts	714	ch-014	p0161.21	ἀποπερατώσεως. Α	Ἀποτερατώσεως. αΑΡΙΤ ΧΙγ.	witness	P	
+doubts	715	ch-015	p0163.42	αἱ	μἰ	witness	P	
+doubts	716	ch-015	p0163.43	ἄρματα,	ἁρρατα,	witness	P	
+doubts	717	ch-015	p0164.06	οὐρανίων	οὐρανων	witness	P	
+doubts	718	ch-015	p0164.11	ἱεραρχουμένας	ἱεραργουμένας	witness	P	
+doubts	719	ch-015	p0164.16	Βὑπὸ	ὑπὸ	witness	P	
+doubts	720	ch-015	p0164.19	ἑεραρχουμένων,	ἰεραρχουμένων,	witness	P	
+doubts	721	ch-015	p0164.19	συγ-χύσεως	συγχόσεως	witness	P	
+doubts	722	ch-015	p0164.21	ἱεραρχεῖσθαι	ἱερπρχεῖσθαι	witness	P	
+doubts	723	ch-015	p0164.28	ἐπιστρεπτινῶς	ἐπιστρεπτικῶς	witness	P	
+doubts	724	ch-015	p0164.34	ὁλικῶς (ὡς	ὀλικῶςς	witness	P	
+doubts	725	ch-015	p0165.01	περι-Α τιθεῖσαν,	περιτθεῖσαν,	witness	P	
+doubts	726	ch-015	p0165.05	ὁ̓́ντας,	Ἐντας,	witness	P	
+doubts	727	ch-015	p0165.11	(εἰ	(nothing)	witness	P	
+doubts	728	ch-015	p0165.12	ἰδιότητος ὡς	ἐδιότητος ὡςΡ	witness	P	
+doubts	729	ch-015	p0165.20	ἑαυτοῦ	αντοῦ	witness	P	
+doubts	730	ch-015	p0165.21	σωτιστικὸν	φωτιστικὸν	witness	P	
+doubts	731	ch-015	p0165.23	ὀξύπορον, ὑψηλὸν,	ὀξύπορονθ, ψψηλὸν,	witness	P	
+doubts	732	ch-015	p0165.28	δυ-νατὸν,	δυατὸν,	witness	P	
+doubts	733	ch-015	p0165.30	εἶναιδοκοῦν,	εἶυαι δοκοῦν,	witness	P	
+doubts	734	ch-015	p0165.34	ἄν	Κν	witness	P	
+doubts	735	ch-015	p0165.38	ὡς ἐφικτὸν, θεομίμητον.	(nothing)	witness	P	
+doubts	736	ch-015	p0165.44	τῶν	πῶν	witness	P	
+doubts	737	ch-015	p0166.01	ΑἜστι	Ἔστι	witness	P	
+doubts	738	ch-015	p0166.03	τὰς	τὰ	witness	P	
+doubts	739	ch-015	p0166.10	διαδόσεως,	διαὸόσεως,	witness	P	
+doubts	740	ch-015	p0166.18	βλάπτον-τος	θλάπτοντος	witness	P	
+doubts	741	ch-015	p0166.30	δραστή-ριον.	δραστήΟΟὺ.	witness	P	
+doubts	742	ch-015	p0166.32	σύμβολον	σύμβοον	witness	P	
+doubts	743	ch-015	p0166.32	θεοειδοί.	θεο.ιδο´	witness	P	
+doubts	744	ch-015	p0166.33	δύναμιν	δόναμιν	witness	P	
+doubts	745	ch-015	p0166.36	καρδίας	καρσίας	witness	P	
+doubts	746	ch-015	p0166.51	ἀφομοωτικόν.	ἀφομοιωτικόν.	witness	P	
+doubts	747	ch-016	p0167.01	ἐπειδὴ	ἐπεεθὴ	witness	P	
+doubts	748	ch-016	p0167.01	πολυποίκελος σοφίαΑ	πολυποίκιλος σοφία	witness	P	
+doubts	749	ch-016	p0167.04	ἱερὰ	ἐερὰ	witness	P	
+doubts	750	ch-016	p0167.09	καθόλου	καθῶου	witness	P	
+doubts	751	ch-016	p0167.10	«εἐλλαμπόμενον·	ἑο ἐλλαμπόμενον·	witness	P	
+doubts	752	ch-016	p0167.12	ὅλης	ἅης	witness	P	
+doubts	753	ch-016	p0167.15	εὐκ-σμίας,	εὐκοσμιας,	witness	P	
+doubts	754	ch-016	p0167.22	ἐνεργὲς,	ἐνεργὰς,	witness	P	
+doubts	755	ch-016	p0167.23	θεμε-λιωτικὸν	θεμεἀμωτικὸιν	witness	P	
+doubts	756	ch-016	p0167.27	Ἔστι δὲ	Τστι ἐὲ	witness	P	
+doubts	757	ch-016	p0167.29	τι-μωρὸν	τιΚμωρὸν	witness	P	
+doubts	758	ch-016	p0167.34	διορατικὸς	διορατικὸς	witness	P	
+doubts	759	ch-016	p0167.36	δὲ	(nothing)	witness	P	
+doubts	760	ch-016	p0167.40	κένησιν,	κίνησιν,	witness	P	
+doubts	761	ch-016	p0168.01	Αἐπωνυμίαν,	ἐπωνυμίαν,	witness	P	
+doubts	762	ch-016	p0168.03	τύπον (ὡς	τύπονς	witness	P	
+doubts	763	ch-016	p0168.10	περι-πλάττει,	πεοιπλάττει,	witness	P	
+doubts	764	ch-016	p0168.12	ἀποπληρου-μένουςε,	ἀποπληρουμένους,	witness	P	
+doubts	765	ch-016	p0168.18	πια-λέοις	παλέοις	witness	P	
+doubts	766	ch-016	p0168.39	ἡγεμονικὸν,	γεμονικόν,	witness	P	
+doubts	767	ch-016	p0169.01	δὲ	δὴ	witness	P	
+doubts	768	ch-016	p0169.01	τοὺςΑ	τοὺς	witness	P	
+doubts	769	ch-016	p0169.16	τὸΒ	τὸ	witness	P	
+doubts	770	ch-016	p0169.20	συνάπτον.	ΧιλνὰπτΟν.	witness	P	
+doubts	771	ch-016	p0169.23	ἐδιότητας,	ἰδιότητας,	witness	P	
+doubts	772	ch-016	p0169.27	ἔσχατον	ξσχατον	witness	P	
+doubts	773	ch-016	p0169.27	θυμὸς	θυμὴς	witness	P	
+doubts	774	ch-016	p0169.30	ἀθ́λους	ἀὐλους	witness	P	
+doubts	775	ch-016	p0169.37	Οἱ	Οε	witness	P	
+doubts	776	ch-016	p0169.39	ἐπέῤῥοιαν	κπίῤῥοιαν	witness	P	
+doubts	777	ch-016	p0169.42	ὄντες, ἐπὶ	πντες, ἐκὶ	witness	P	
+doubts	778	ch-016	p0169.42	ἀκλο-» νῶς	ἀκλινῶς	witness	P	
+doubts	779	ch-016	p0169.48	τροχῶν	τρογῶν	witness	P	
+doubts	780	ch-016	p0169.50	τοῦτ	τοῦτο	witness	P	
+doubts	781	ch-016	p0169.50	ἑβραῗκὴν«φωνὴν, ἀνακυλι-ΕvΑv.ι. σμοὺς	ἑβραίκὴν φωνὴν, ἀνακυλισικοὺς	witness	P	
+doubts	782	ch-016	p0170.01	ἀνακαλύψεις.Οἱ	ἀνακαλύεις. Οἱ	witness	P	
+doubts	783	ch-016	p0170.01	θεει-δεῖς	θεοειἑεῖς	witness	P	
+doubts	784	ch-016	p0170.02	ἀνακυλυσμοὺς ἔχουσι	ἀνακυλσμοὺς ἔχρυσι	witness	P	
+doubts	785	ch-016	p0170.05	τῶν	κῶν	witness	P	
+doubts	786	ch-016	p0170.08	διακοσμήσεων	δεακοσμήσεων	witness	P	
+doubts	787	ch-016	p0170.08	καὶ	παὶ	witness	P	
+doubts	788	ch-016	p0170.08	ἄδεκτοὶ	ἄδεπτὸε	witness	P	
+doubts	789	ch-016	p0170.10	ἀπολωλότων	ἀπολωλάτων	witness	P	
+doubts	790	ch-016	p0170.11	ἐπὶ	ἐπλ	witness	P	
+doubts	791	ch-016	p0170.13	εὐφροσύνην,	εὐφροπύνην,	witness	P	
+doubts	792	ch-016	p0170.15	θεουρ-Βγοὺς	θεουργοὺς	witness	P	
+doubts	793	ch-016	p0170.22	ἑξῆς	ἑῆς	witness	P	
+doubts	794	ch-016	p0170.24	ἀποκρινούμεβα	ἀποκρινούμεθα	witness	P	
+doubts	795	ch-009	p0129.21	Ἁ	Ἡ	plate	R	plate prints Ἡ (Ἡ δὲ τῶν ἁγίων ἀρχαγγέλων…); band C stands beside this line
+doubts	796	ch-013	p0154.22	θεωα	θεωρίαν.	plate	R	last line of CH 13: plate «θεωρίαν.»; Kraken truncated
+doubts	797	ch-015	p0163.41	(lost)	(inserted)	plate	R	CH 15 head + 17-line title were lost (Kraken classed them as footnote region); inserted into checked/ lines 41-58, plate-read; see verify/RESTORED-LINES.tsv
+doubts	798	ch-007	p0105.42	σεων-	σεων.	plate?	R	line ends the first paragraph of the first hierarchy (…τῶν φανοτάτων μυήσεων); the hyphen is probably a full stop on the plate; not confirmed at the plate
+doubts	799	ch-001	p0061.12	φωτοδοσίαν(ὴ	?	plate?	R	plate=φωτοδοσίαν (ἣ ; open parenthesis then ἣ, accent at the scan limit
