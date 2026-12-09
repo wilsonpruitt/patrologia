@@ -1,0 +1,1148 @@
+sheet	slot	chunk	tag	printed	reading	kind	verdict	comment
+table	1	eh-001	p0185.10	ΚΕΦΑΑΑΙΟΝ Α.	ΚΕΦΑΛΑΙΟΝ Α.	heading	R	ΚΕΦΑΛΑΙΟΝ (Λ third letter)
+table	2	eh-001	p0185.11	τῳΣΥMΠΡΕΣBΥTΕΡῼ ΕͅΓΣιο Ὁ	Τῷ συμπρεσβυτέρῳ Τιμοθέῳ Διονύσιος ὁ	heading	R	caps ΤΩ ΣΥΜΠΡΕΣΒΥΤΕΡΩ ΤΙΜΟΘΕΩ ΔΙΟΝΥΣΙΟΣ Ο; each Ω carries an iota under it
+table	3	eh-001	p0185.12	ΡΕΣBΥΤΕΡΟΣ.	ΠΡΕΣΒΥΤΕΡΟΣ.	heading	R	ΠΡΕΣΒΥΤΕΡΟΣ.
+table	4	eh-001	p0185.13	ἐκκλησιης	ἐκκλησιαστικῆς	heading	R	plate=ἐκκλησιαστικῆς
+table	5	eh-001	p0185.13	ἱεραχι	ἱεραρχίας	heading	R	plate=ἱεραρχίας
+table	6	eh-001	p0185.13	παράδεσις	παράδοσις	heading	R	plate=παράδοσις
+table	7	eh-001	p0185.14	τις	τίς	heading	?	accent on τίς not resolvable at 133ppi
+table	8	eh-001	p0185.14	σκεπός	σκοπός	heading	R	plate=σκοπός
+table	9	eh-001	p0185.16	θειας	θείας	ocr	R	plate=θείας
+table	10	eh-001	p0185.17	ἐνεργείας.	ἐνεργείας,	ocr	?	stop after ἐνεργείας: comma/period not resolvable
+table	11	eh-001	p0186.01	Αὑπερκοσμίων	ὑπερκοσμίων	stray	R	band letter A at line start; ὑπερκοσμίων
+table	12	eh-001	p0186.09	κοινωνῶν Οὕτω	κοινωνῶν. Οὕτω	ocr	?	only a wide gap between κοινωνῶν and Οὕτω; stop not resolvable
+table	13	eh-001	p0186.19	ἵεροπρεπῆ	ἱεροπρεπῆ	ocr	?	breathing of ἱεροπρεπῆ not resolvable (patched as orthography)
+table	14	eh-001	p0186.25	αὐτὴν	αὐγὴν	doubt	P	plate αὐτὴν (τ, no descender: not αὐγήν); call 78 follows the word
+table	15	eh-001	p0186.29	θεουργικοὶτο,	θεουργικοὶ,	stray	R	plate=θεουργικοὶ (call 78 follows, comma after the call)
+table	16	eh-001	p0186.31	Σ Τίς	Τίς	stray	R	plate=Τίς (band letter C at line start)
+table	17	eh-001	p0186.35	Θεολογία	θεολογία	ocr	R	plate=θεολογία (lowercase)
+table	18	eh-001	p0186.43	πᾶσατ	πᾶσα	stray	R	plate=πᾶσα (call 78 glued after)
+table	19	eh-001	p0186.46	οὐσία.	οὐσία,	ocr	?	stop after οὐσία: comma/period not resolvable
+table	20	eh-001	p0187.01	ἀνα	ἀνα-	ocr	R	plate=ἀνα- ((hyphen; band A at line end))
+table	21	eh-001	p0187.03	ἐ̔τέροις	ἑτέροις	ocr	?	breathing of ἑτέροις not resolvable
+table	22	eh-001	p0187.07	Ἄλλ᾿	Ἀλλ᾿	ocr	?	breathing of Ἀλλ' not resolvable
+table	23	eh-001	p0187.09	ἢ κατ᾿	ἡ κατ᾿	ocr	?	ἢ/ἡ single mark not resolvable
+table	24	eh-001	p0187.14	θεμΒ τόν·	θεμιτόν·	stray	R	plate=θεμι- ((stop raised))
+table	25	eh-001	p0187.20	ἀποκλήρωσεν	ἀποκλήρωσιν	ocr	R	plate=ἀποκλήρωσιν (the full stop is already in the line; plate ἀποκλήρωσιν.)
+table	26	eh-001	p0187.27	ἡ-Σ	ἡ-	stray	R	plate=ἡ-; (band letter C at line end)
+table	27	eh-001	p0187.46	ἢ λογικὴ	ἡ λογικὴ	ocr	?	ἢ/ἡ single mark not resolvable
+table	28	eh-001	p0188.01	σωζομένων.Ἠ	σωζομένων. Ἡ	space	R	full stop and space after σωζομένων
+table	29	eh-001	p0188.01	Θεωσίς	θέωσίς	ocr	P	plate prints capital Θεωσίς
+table	30	eh-001	p0188.02	Θεὺν	Θεὸν	ocr	R	plate=Θεὸν
+table	31	eh-001	p0188.12	Λέγωμε	Λέγωμεν	ocr	R	plate=Λέγωμεν (call 86 follows)
+table	32	eh-001	p0188.14	Θεουμένοις	θεουμένοις	ocr	P	plate prints capital Θεουμένοις
+table	33	eh-001	p0188.17	αὑλοτερόν	ἀϋλότερόν	ocr	?	diaeresis/accent of ἀϋλότερόν not resolvable
+table	34	eh-001	p0188.20	Θειοτάτην	θειοτάτην	ocr	P	plate prints capital Θειοτάτην
+table	35	eh-001	p0188.22	Θεοπαραδότων	θεοπαραδότων	ocr	P	plate prints capital Θεοπαραδότων
+table	36	eh-001	p0188.27	Θεολογικαῖς	θεολογικαῖς	ocr	P	plate prints capital Θεολογικαῖς
+table	37	eh-001	p0188.30	ἀϋλότερου	ἀϋλοτέρου	ocr	?	diaeresis of ἀϋλότερου not resolvable
+table	38	eh-001	p0188.43	ἓν	ἐν	ocr	?	grave/acute on ἐν not resolvable
+table	39	eh-001	p0188.44	ἀῦλα	ἄϋλα	ocr	?	diaeresis/breathing of ἄϋλα not resolvable
+table	40	eh-001	p0189.01	ἀνέρων	ἀνιέρων	ocr	R	plate=ἀνιέρων
+table	41	eh-001	p0189.06	οἷ	οἱ	ocr	?	οἱ/οἷ single mark not resolvable
+table	42	eh-001	p0189.08	οἷ	οἱ	ocr	?	οἱ/οἷ single mark not resolvable
+table	43	eh-001	p0189.09	θεοπαραδότως»	θεοπαραδότως	stray	R	plate=θεοπαραδότως (call 92 follows)
+table	44	eh-001	p0189.16	Β	(nothing)	stray	R	band letter B at the line end
+table	45	eh-002	p0196.03	1.	Ι.	heading	R	plate= (I. (section numeral; head is ΚΕΦΑΛΑΙΟΝ Β'.))
+table	46	eh-002	p0196.04	Α Εἴρηται	Εἴρηται	stray	R	band letter A at line start; Εἴρηται
+table	47	eh-002	p0196.23	τὰ εἶναι	τὸ εἶναι	ocr	R	plate=τὸ εἶναι
+table	48	eh-002	p0196.25	Ἡ οὐ-χὶ	Ἢ οὐ-χὶ	ocr	P	plate prints Ἡ (not Ἢ); a quotation mark stands before it: punctuation, Greek unchanged
+table	49	eh-002	p0196.26	δεῖ»	δεῖ	stray	R	plate=δεῖ (call 96 glued after)
+table	50	eh-002	p0196.32	σύμβολα.Καί	σύμβολα. Καί	space	R	plate=σύμβολα. Καί ((space))
+table	51	eh-002	p0196.33	ἑέτω»	ἱέτω	ocr	R	plate=ἱέτω (four letters ι/ε-acute-τ-ω; breathing unresolved; call 97 then a raised stop; hand-applied)
+table	52	eh-002	p0196.36	Ὁζίαν	Ὀζίαν	ocr	P	plate Ὀζίαν
+table	53	eh-002	p0196.38	Αβιοὺδ	Ἀβιοὺδ	ocr	?	accent of Ἀβιούδ (grave/acute) not resolvable; letters Ἀ β ι ο ύ δ
+table	54	eh-002	p0197.01	i.	ΙΙ.	heading	R	plate= (II. (section numeral))
+table	55	eh-002	p0197.02	Αi.,ὺνε	(nothing)	stray	R	band letter A at line start; 168 is Cordier's page number
+table	56	eh-002	p0197.05	Ἀπίγνωσιν	ἐπίγνωσιν	ocr	R	plate=ἐπίγνωσιν
+table	57	eh-002	p0197.13	εἱ̓͂ς	εἰς	ocr	R	plate=εἰς
+table	58	eh-002	p0197.15	Ὃ	Ὁ	ocr	?	Ὁ/Ὄ single mark not resolvable
+table	59	eh-002	p0197.15	Β	(nothing)	stray	R	band letter B at the line end
+table	60	eh-002	p0197.29	ὑμνεῖ»	ὑμνεῖ	stray	R	plate=ὑμνεῖ (call 6 glued after, comma after the call)
+table	61	eh-002	p0198.04	ὁ̓λικὴν	ὁλικὴν	ocr	?	breathing of ὁλικὴν not resolvable
+table	62	eh-002	p0198.17	ὅμολογῆσαι	ὁμολογῆσαι	ocr	?	breathing of ὁμολογῆσαι not resolvable
+table	63	eh-002	p0198.17	ἀποταγην	ἀποταγὴν	ocr	R	plate=ἀποταγὴν
+table	64	eh-002	p0198.23	συτῷ	οὕτῳ	ocr	R	plate=οὕτῳ
+table	65	eh-002	p0198.26	ἔλαιον.Ὁ	ἔλαιον. Ὁ	space	R	plate=ἔλαιον. Ὁ ((stop and space))
+table	66	eh-002	p0198.48	ἀπάγουσιν ὃ δὲ	ἀπάγουσιν· ὁ δὲ	ocr	R	plate=ἀπάγουσιν· ὁ δὲ (raised stop, ὁ)
+table	67	eh-002	p0199.01	προόδου,Α	προόδου,	stray	R	plate=προόδου, (band letter A at the line end)
+table	68	eh-003	p0199.07	iiΘεωρίας	ΙΙΙ. Θεωρία.	heading	R	plate= (III. Θεωρία. (section head, stop after Θεωρία))
+table	69	eh-003	p0199.08	α	(nothing)	stray	R	section numeral § I. (not α)
+table	70	eh-003	p0199.13	εἶνονιζόμενα.Τί	εἰκονιζόμενα. Τί	ocr	R	plate=εἰκονιζόμενα. Τί ((stop and space); band B at the line end)
+table	71	eh-003	p0199.13	φανείηδιαμαρτά-	φανείη διαμαρτά-	space	R	plate=φανείη διαμαρτά-
+table	72	eh-003	p0199.16	εὐζωϊαν	εὐζωΐαν	ocr	R	plate=εὐζωΐαν
+table	73	eh-003	p0199.19	διαγγέλλουσα	διαγγέλλουσα;	ocr	R	plate=διαγγέλλουσα; ((semicolon, Greek question mark) at line end)
+table	74	eh-003	p0199.20	Αὐτὴ)	Αὕτη	ocr	R	plate Αὕτη, call 22 follows; no parenthesis (the ")" is the call glyph)
+table	75	eh-003	p0199.26	Ἄλλ᾿	Ἀλλ᾿	ocr	?	breathing of Ἀλλ' not resolvable
+table	76	eh-003	p0199.30	ἡμεῖς	Ἡμεῖς	ocr	R	plate=ἡμεῖς (lowercase after the raised stop, call 23 before it)
+table	77	eh-003	p0199.34	σα-φως	σα-φῶς	ocr	R	plate=σα-φῶς
+table	78	eh-003	p0199.36	ὁ̓δός	ὁδός	ocr	?	accent of ὁδός (acute/grave) not resolvable
+table	79	eh-003	p0199.39	ἢ τῆς	ἡ τῆς	ocr	?	ἡ/ἢ single mark not resolvable
+table	80	eh-003	p0199.39	μακ	μακα-	ocr	R	plate=μακα- (band letter D at the line end)
+table	81	eh-003	p0199.42	ἀπλοῦσα	ἁπλοῦσα	ocr	?	breathing of ἁπλοῦσα not resolvable
+table	82	eh-003	p0199.43	Εἔτ᾿	Εἴτ᾿	ocr	?	Εἶτ'/Εἴτ' circumflex vs acute not resolvable; call 25 follows
+table	83	eh-003	p0200.01	Ααὐθαίρετος	αὐθαίρετος	stray	R	band letter A at line start; αὐθαίρετος
+table	84	eh-003	p0200.08	ἐπιχθειρήσοι	ἐπιχειρήσοι	ocr	R	plate=ἐπιχειρήσοι
+table	85	eh-003	p0200.13	Θεῖον	θεῖον	ocr	P	plate prints capital Θεῖον
+table	86	eh-003	p0200.18	ἀπλῶν	ἁπλῶν	ocr	?	breathing of ἁπλῶν not resolvable
+table	87	eh-003	p0200.25	Θεῖον	θεῖον	ocr	P	plate prints capital Θεῖον
+table	88	eh-003	p0201.01	καὶΑ	καὶ	stray	R	band letter A at the line end; καὶ
+table	89	eh-003	p0201.02	θε-παραδότοις	θεο-παραδότοις	ocr	R	plate=θεο-παραδότοις
+table	90	eh-003	p0201.12	δυσμὰςΒ	δυσμὰς	stray	R	band letter B at the line end; δυσμὰς
+table	91	eh-003	p0201.16	ὁ̓λικὰς	ὁλικὰς	ocr	?	breathing of ὁλικὰς not resolvable
+table	92	eh-003	p0201.17	βεοειδοῦς	θεοειδοῦς	ocr	R	plate=θεοειδοῦς
+table	93	eh-003	p0201.22	ἐνοειδοῦς	ἑνοειδοῦς	ocr	?	breathing of ἐνοειδοῦς not resolvable
+table	94	eh-003	p0201.26	ἀνυπαρξίαες	ἀνυπαρξίαις	ocr	R	plate=ἀνυπαρξίαις
+table	95	eh-003	p0201.27	θεσειδοῦς	θεοειδοῦς	ocr	R	plate=θεοειδοῦς
+table	96	eh-003	p0201.27	ἕξεως.ΟυΣ	ἕξεως. Οὐ	stray	R	plate=ἔξεως. Οὐ ((stop and space); band letter C at the line end)
+table	97	eh-003	p0201.33	τελειότεραʃ	τελειότερα	stray	R	plate=τελειότερα (call 44 glued after)
+table	98	eh-003	p0201.34	διαπραγματευόμενον	διαπραγματευόμενον.	ocr	P	plate prints διαπραγματευόμενον without a stop (the sentence runs on to p0202)
+table	99	eh-003	p0201.36	ἱεραρχικως	ἱεραρχικῶς	ocr	?	circumflex on ἱεραρχικῶς not resolvable at 133 ppi; patch as orthography
+table	100	eh-003	p0201.45	μετ	μετ᾿	stray	R	plate=μετ᾿ (hand-applied to ruled/ so kt-apply does not double it)
+table	101	eh-003	p0201.45	ὑπεὰρ	ὑπὲρ	ocr	R	plate=ὑπὲρ
+table	102	eh-003	p0201.45	καὶνέτ	καὶ νί-	ocr	R	plate=καὶ νί-
+table	103	eh-003	p0202.01	Ακης	κης	stray	R	plate=κης (band letter A at line start)
+table	104	eh-003	p0202.02	τελούμε	τελούμε-	ocr	R	plate=τελούμε-
+table	105	eh-003	p0202.03	σοφου-	σοφο-	ocr	R	plate=σοφο- (named doubt p0202.03: σοφο-|νομοθεσίαις, no υ, no circumflex)
+table	106	eh-003	p0202.07	ἴχνεσε	ἴχνεσι	ocr	?	breathing/accent of ἴχνεσι not resolvable
+table	107	eh-003	p0202.08	θεομεμήτοις	θεομιμήτοις	ocr	R	plate=θεομιμήτοις
+table	108	eh-003	p0202.14	ἀνυπαρξία»	ἀνυπαρξία	stray	R	plate=ἀνυπαρξία (call 51 glued after)
+table	109	eh-003	p0202.26	Θεομίμητον	θεομίμητον	ocr	R	plate=θεομίμητον (lowercase)
+table	110	eh-003	p0202.26	λογιου	λογίου	ocr	R	plate=λογίου (call 56 follows)
+table	111	eh-003	p0202.30	Θεοειδεῖ	θεοειδεῖ	ocr	R	plate=θεοειδεῖ (lowercase)
+table	112	eh-003	p0202.38	Ο γνῶναι	γνῶναι	stray	R	plate=γνῶναι (band letter D at line start)
+table	113	eh-004	p0212.15	ΚΕΦΑΛΑΙΟΝ Γ,	ΚΕΦΑΛΑΙΟΝ Γ.	heading	R	plate=ΚΕΦΑΛΑΙΟΝ Γʹ. ((numeral with stroke))
+table	114	eh-004	p0212.16	ΣΑΡΥΥ ii.	(nothing)	stray	R	Latin CAPUT III. (not CH)
+table	115	eh-004	p0212.17	i. Περὶ τῶν ἐν τῇ συνάξει τελουμένων,	Ι. Περὶ τῶν ἐν τῇ συνάξει τελουμένων.	heading	R	plate=Ι. Περὶ τῶν ἐν τῇ συνάξει τελουμένων.
+table	116	eh-004	p0212.22	ἐν-Θέου	ἐν-θέου	ocr	R	plate=ἐν-θέου
+table	117	eh-004	p0212.31	εἷς	εἰς	ocr	R	plate=εἰς
+table	118	eh-004	p0212.34	μεθέξεσινσ,	μεθέξεσιν,	stray	R	plate=μεθέξεσιν (call 58 glued after, comma after the call)
+table	119	eh-004	p0213.01	Εἰ Α	Εἰ	stray	R	plate=Εἰ (band letter A at the line end)
+table	120	eh-004	p0213.04	ἀτέλεστονv	ἀτέλεστον	stray	R	plate=ἀτέλεστον (call 61 glued after)
+table	121	eh-004	p0213.16	τῶνἄλλων	τῶν ἄλλων	space	R	plate=τῶν ((call 65) ἄλλων)
+table	122	eh-004	p0213.16	δ̔ερῶν	ἱερῶν	ocr	R	plate=ἱερῶν
+table	123	eh-004	p0213.16	ἐπ-ψίαν	ἐπ-οψίαν	ocr	R	plate=ἐπο-ψίαν
+table	124	eh-004	p0213.17	φωταγωνοῦμαιʃε.	φωταγωγοῦμαι.	ocr	R	plate=φωταγωγοῦμαι. (call 66 then full stop)
+table	125	eh-004	p0213.21	i. Μυστήριον συνάξεως, εἴτουν κοινωνίας.	ΙΙ. Μυστήριον συνάξεως, εἴτουν κοινωνίας.	heading	R	plate= (II. Μυστήριον συνάξεως, εἴτουν κοινωνίας.)
+table	126	eh-004	p0213.29	η	ἡ	ocr	?	ἡ breathing not resolvable
+table	127	eh-004	p0213.29	ἀγιογράφων	ἁγιογράφων	ocr	?	breathing of ἁγιογράφων not resolvable
+table	128	eh-004	p0213.37	ἱερεῦσεν	ἱερεῦσιν	ocr	R	plate=ἱερεῦσιν
+table	129	eh-004	p0213.44	ἐπι-τελεῖται.Καὶ	ἐπι-τελεῖται. Καὶ	space	R	plate=ἐπι-τελεῖται. Καὶ ((stop and space))
+table	130	eh-004	p0213.44	ἱεραρ-χου	ἱεράρ-χου	ocr	R	plate=ἱεράρ-χου
+table	131	eh-004	p0213.45	ἓν μέσῳ	ἐν μέσῳ	ocr	?	grave/acute on ἐν not resolvable
+table	132	eh-004	p0213.46	Θείου	θείου	ocr	R	plate=θείου (lowercase)
+table	133	eh-004	p0213.52	προτρέπεται.Μ-	προτρέπεται. Με-	ocr	R	plate=προτρέπεται. Με- ((stop and space))
+table	134	eh-004	p0214.05	ἓν μακαρίοις	ἐν μακαρίοις	ocr	?	grave/acute on ἐν not resolvable
+table	135	eh-004	p0214.06	ἓν καθαρότητι	ἐν καθαρότητι	ocr	?	grave/acute on ἐν not resolvable
+table	136	eh-004	p0214.08	ii. Θεωρα!	ΙΙΙ. Θεωρία.	heading	R	plate= (III. Θεωρία.)
+table	137	eh-004	p0214.11	εἷς	εἰς	ocr	R	plate=εἰς
+table	138	eh-004	p0214.13	ὑπάρ-Βχει	ὑπάρ-χει	stray	R	plate=ὑπάρ-χει ((B is the band letter at the next line))
+table	139	eh-004	p0214.14	τῶνἐκτὸς	τῶν ἐκτὸς	space	R	plate=τῶν ἐκτὸς (call 74 between)
+table	140	eh-004	p0214.31	αὕτια	αἴτια	ocr	R	plate=αἴτια
+table	141	eh-004	p0214.32	νοητῶνΤʹ,	νοητῶν,	stray	R	plate=νοητῶν (call 77 glued after, comma after the call)
+table	142	eh-004	p0214.40	των	τῶν	ocr	R	plate=τῶν
+table	143	eh-004	p0214.40	παντέρων	πανιέρων	ocr	R	plate=πανιέρων
+table	144	eh-004	p0215.01	σμ̓όντα	σμίς ἰόντα	ocr	R	plate=σμίς ἰόντα (call 81 between; no δι-, no α)
+table	145	eh-004	p0215.01	τελειωτικῶςΑ	τελειωτικῶς	stray	R	band letter A at the line end; τελειωτικῶς
+table	146	eh-004	p0215.02	Θεαρχικὴ	θεαρχικὴ	ocr	P	plate prints capital Θεαρχική
+table	147	eh-004	p0215.03	μαναριότης	μακαριότης	ocr	R	plate=μακαριότης
+table	148	eh-004	p0215.08	Θεία	θεία	ocr	R	plate=θεία (lowercase)
+table	149	eh-004	p0215.09	ἀπλῆν	ἁπλῆν	ocr	?	breathing of ἁπλῆν not resolvable
+table	150	eh-004	p0215.16	εἶ	εἰ	ocr	?	εἰ/εἶ circumflex not resolvable
+table	151	eh-004	p0215.16	ἱεραρχίαςΒ	ἱεραρχίας	stray	R	band letter B at the line end; ἱεραρχίας
+table	152	eh-004	p0215.18	ἁγει	άγει	ocr	?	ἄγει/ἀγει accent not resolvable
+table	153	eh-004	p0215.24	τά·	τὰ	ocr	?	a raised dot stands after τὰ: ink speck or raised stop, not resolvable
+table	154	eh-004	p0215.31	Θείου	θείου	ocr	R	plate=θείου (lowercase)
+table	155	eh-004	p0215.35	ἀνιόντων»	ἀνιόντων	stray	R	plate=ἀνιόντων (call 91 glued after)
+table	156	eh-004	p0215.35	ἀνιόντων	ἀνιώντων	doubt	P	plate ἀνιόντων (ο, not ώ), call 91 follows
+table	157	eh-004	p0215.38	Ἰησοῦ-	Ἰησοῦ	ocr	R	plate=Ἰησοῦ ((no hyphen); θεουργίας call 93 on the next line)
+table	158	eh-004	p0215.46	σνεοπὸν	σκοπὸν	ocr	R	plate=σκοπὸν
+table	159	eh-005	p0216.03	ν.	(nothing)	stray	R	section numeral § V. (not v.)
+table	160	eh-005	p0216.11	Βἱερολογίᾳ	ἱερολογίᾳ	stray	R	band letter B at line start; ἱερολογία
+table	161	eh-005	p0216.12	εὑρύνεται	εὐρύνεται	ocr	?	breathing of εὑρύνεται not resolvable
+table	162	eh-005	p0216.15	ἑνὸς»	ἑνὸς	stray	R	plate=ἑνὸς (call 97 follows)
+table	163	eh-005	p0216.16	ἓν κόσμῳ	ἐν κόσμῳ	ocr	?	grave/acute on ἐν not resolvable
+table	164	eh-005	p0216.16	ἀρχαιοτέραν-	ἀρχαιοτέραν	stray	?	a small mark after ἀρχαιοτέραν: speck or hyphen, not resolvable (next line begins a new word)
+table	165	eh-005	p0216.25	ούτων	Τούτων	ocr	R	plate=Τούτων (capital; band letter C at line start)
+table	166	eh-005	p0217.01	καὶΑ	καὶ	stray	R	band letter A at the line end; καὶ
+table	167	eh-005	p0217.05	ἅζωον	ἄζωον	ocr	?	ἄζωον/ἆζωον accent not resolvable
+table	168	eh-005	p0217.10	ἐ̔νεργεῖν	ἐνεργεῖν	ocr	?	breathing/accent of ἐνεργεῖν not resolvable; call 4 follows
+table	169	eh-005	p0217.19	ἓν θεοειδεῖ	ἐν θεοειδεῖ	ocr	?	grave/acute on ἐν not resolvable
+table	170	eh-005	p0217.19	ἑεραρχικῶν	ἱεραρχικῶν	ocr	R	plate=ἱεραρχικῶν
+table	171	eh-005	p0217.26	Θέλξεσιν	θέλξεσιν	ocr	R	plate=θέλξεσιν (lowercase)
+table	172	eh-005	p0217.27	καὶπρὸς	καὶ πρὸς	space	R	plate=καὶ πρὸς ((space))
+table	173	eh-005	p0217.27	παΣ τέρων	πα-νιέρων	ocr	R	plate=παν- (line 28 begins ἱέρων, not τέρων: hand-applied to ruled/ line 28; band letter C at the line end)
+table	174	eh-005	p0217.30	ὃ πρὸς	ὁ πρὸς	ocr	?	ὁ/ὃ single mark not resolvable
+table	175	eh-005	p0217.34	ὁ̓παδὸς	ὀπαδὸς	ocr	?	breathing of ὁπαδὸς not resolvable
+table	176	eh-005	p0217.49	καὶ-λυπαθεστάτην	καὶ πο-λυπαθεστάτην	ocr	R	plate=καὶ πο-λυπαθεστάτην
+table	177	eh-005	p0218.03	δ´»	δ᾿	stray	R	plate=δ᾽ (with call 9 glued after)
+table	178	eh-005	p0218.08	ὑπερνόσμιος	ὑπερκόσμιος	ocr	R	plate=ὑπερκόσμιος
+table	179	eh-005	p0218.15	ἀξέως	ἀξίως	ocr	R	plate=ἀξίως (call 13 follows)
+table	180	eh-005	p0218.16	Β	(nothing)	stray	R	band letter B at line start
+table	181	eh-005	p0218.29	ἐνοειδεῖς	ἑνοειδεῖς	ocr	?	breathing of ἐνοειδεῖς not resolvable
+table	182	eh-005	p0218.30	παντελῶς. Οἱ	παντελῶς. Οἱ	doubt	P	plate prints a full stop after παντελῶς, then Οἱ
+table	183	eh-005	p0218.34	αἷ	αἱ	ocr	?	αἱ/αἳ single mark not resolvable
+table	184	eh-005	p0218.36	οἷ μὲν	οἱ μὲν	ocr	?	οἱ/οἳ single mark not resolvable
+table	185	eh-005	p0218.37	καλοῦσιντ,	καλοῦσιν,	stray	R	plate=καλοῦσιν (call 17 glued after, comma after the call)
+table	186	eh-005	p0219.01	ὑμνη-Α	ὑμνη-	stray	R	plate=ὑμνη- (band letter A at the line end)
+table	187	eh-005	p0219.02	Θεῖος	θεῖος	ocr	R	plate=θεῖος (lowercase)
+table	188	eh-005	p0219.02	προτίθσται	προτίθεται	ocr	R	plate=προτίθεται
+table	189	eh-005	p0219.03	κκαὶ	καὶ	ocr	R	plate=καὶ (band letter A at the line end above)
+table	190	eh-005	p0219.16	Θεῖα	θεῖα	ocr	R	plate=θεῖα (lowercase)
+table	191	eh-005	p0219.23	Θεολογία	θεολογία	ocr	R	plate=θεολογία (lowercase)
+table	192	eh-006	p0220.01	λόγια φησιν	λόγιά φησιν	ocr	R	plate=λόγιά φησιν ((space); band letter A at line start)
+table	193	eh-006	p0220.08	ἀκηλίδοτον	ἀκηλίδωτον	ocr	R	plate=ἀκηλίδωτον
+table	194	eh-006	p0220.08	ἐπιστροφην	ἐπιστροφὴν	ocr	?	accent of ἐπιστροφὴν not resolvable
+table	195	eh-006	p0220.16	φανο-Βτέρας	φανο-τέρας	stray	R	plate=φανο-τέρας (call 33 follows; band letter B at line start)
+table	196	eh-006	p0220.16	θοφανείας	θεοφανείας	ocr	R	plate=θεοφανείας
+table	197	eh-006	p0220.18	ὁμοισειδῶν	ὁμοιοειδῶν	ocr	R	plate=ὁμοιοειδῶν (call 34 follows)
+table	198	eh-006	p0220.40	ἓν παραδείσῳ	ἐν παραδείσῳ	ocr	?	grave/acute on ἐν not resolvable
+table	199	eh-006	p0220.40	ὑττερβασία	ὑπερβασία	ocr	R	plate=ὑπερβασία
+table	200	eh-006	p0220.42	Θελκτικαῖς	θελκτικαῖς	ocr	R	plate=θελκτικαῖς (lowercase)
+table	201	eh-006	p0220.44	Δ δωκεν	δωκεν	stray	R	plate=παραδέ- (band letter D at line start)
+table	202	eh-006	p0220.45	ἓν φθαρτικαῖς	ἐν φθαρτικαῖς	ocr	?	grave/acute on ἐν not resolvable
+table	203	eh-006	p0221.01	εἰκό- Α	εἰκό-	stray	R	band letter A at the line end; εἰκό-
+table	204	eh-006	p0221.03	ἁποπεσοῦσα	ἀποπεσοῦσα	ocr	R	plate=ἀποπεσοῦσα
+table	205	eh-006	p0221.05	τὐθείας	εὐθείας	ocr	R	plate=εὐθείας
+table	206	eh-006	p0221.16	ἀλωβήτουπαΒ	ἀλωβήτου πα-	space	R	plate=ἀλωβήτου παν- ((the plate has παν-, with ν; the table's "πα-" lacks it); band letter B at the line end)
+table	207	eh-006	p0221.19	πληθυος	πληθύος	ocr	R	plate=πλήθους
+table	208	eh-006	p0221.27	κάλλεσι τὸ	κάλλεσι· τὸ	ocr	?	a gap after κάλλεσι: raised stop not resolvable
+table	209	eh-006	p0221.29	ἑναγεστάτων	ἐναγεστάτων	ocr	R	plate=ἐναγεστάτων
+table	210	eh-006	p0221.31	ἱεραῖςΣ	ἱεραῖς	stray	R	band letter C at the line end; ἱεραῖς
+table	211	eh-006	p0221.36	ἑερουργίαις	ἱερουργίαις	ocr	R	plate=ἱερουργίαις; ((semicolon))
+table	212	eh-006	p0221.37	ὁθεῖος	ὁ θεῖος	space	R	plate=ὁ θεῖος (read as two words (thin space))
+table	213	eh-006	p0221.42	Υμνήσας	Ὑμνήσας	ocr	?	breathing of Ὑμνήσας not resolvable
+table	214	eh-006	p0221.42	σεα-σμίαν	σεβα-σμίαν	ocr	R	plate=σεβα-σμίαν (band letter D at the line end)
+table	215	eh-006	p0221.49	εἱ̓͂πας	εἶπας	ocr	?	circumflex/acute of εἶπας not resolvable
+table	216	eh-006	p0222.01	ΑΕἶτα	Εἶτα	stray	R	plate=Εἶτα (band letter A at line start)
+table	217	eh-006	p0222.05	θερότατα	θειότατα	ocr	R	plate=θειότατα
+table	218	eh-006	p0222.06	ἵερῶς	ἱερῶς	ocr	?	breathing/accent of ἱερῶς not resolvable
+table	219	eh-006	p0222.13	ὅρατὸν	ὁρατὸν	ocr	?	breathing of ὁρατὸν not resolvable
+table	220	eh-006	p0222.16	Θειστάτοις	θειοτάτοις	ocr	R	plate=θειοτάτοις (lowercase)
+table	221	eh-006	p0222.21	γενώμεθαʃ	γενώμεθα	stray	R	plate=γενώμεθα (call 51 glued after)
+table	222	eh-006	p0222.22	πρὸς αὐτὸν / σάρκα	(a line lost)	doubt	R	a plate line IS lost: the whole passage p0222.21-26 as printed: [21] ἀκόλλητοι καὶ ἀσύζωοι γενώμεθα (call 51) πρὸς θεῖα μέλη / [22] καὶ ὑγιέστατα (call 52) · χρὴ γὰρ ἡμᾶς, εἰ τῆς πρὸς αὐτὸν / [LOST, between 22 and 23] ἐφιέμεθα κοινωνίας, εἰς τὴν θειοτάτην αὐτοῦ κατὰ / [23] σάρκα ζωὴν ἀποσκοπεῦσαι, καὶ τῇ πρὸς αὐτὴν (call 53) / [24] ἀφομοιώσει τῆς ἱερᾶς ἀναμαρτησίας εἰς τὴν θεοειδῆ / [25] καὶ ἀλώβητον ἕξιν ἀναδραμεῖν· οὕτω γὰρ ἐναρμονίως; the lost line restored and merged into the front of line 23 of ruled/ and checked/ (see RESTORED-LINES)
+table	223	eh-006	p0222.30	ἄκρον̀	ἄκρον	stray	R	plate=ἄκρον (call 58 glued after (the stray mark))
+table	224	eh-006	p0222.34	τὸν Θεῖον	τὸ θεῖον	ocr	P	plate τὸν Θεῖον (ν; capital Θ), call 56 follows; the table's «τὸ θεῖον» is not on the plate
+table	225	eh-006	p0222.41	δυνάμεν	δύναμιν	ocr	R	plate=δύναμιν
+table	226	eh-006	p0222.43	ἀποτελεσθησόμεθαο	ἀποτελεσθησόμεθα.	ocr	R	plate=ἀποτελεσθησόμεθα (call 60 glued after)
+table	227	eh-006	p0222.45	,Ε	(nothing)	stray	R	nothing printed at line start; junk
+table	228	eh-006	p0223.01	Η	Ἡ	ocr	R	plate=Ἡ ((rough breathing visible))
+table	229	eh-006	p0223.01	Α	(nothing)	stray	R	band letter A at the line end (Ἡ μετοχὴ A)
+table	230	eh-006	p0223.02	δια	δια-	ocr	R	plate=δια-
+table	231	eh-006	p0223.14	«»	(nothing)	stray	R	call 62 glued at line start before φῶς
+table	232	eh-006	p0223.14	μετοχετεύουσιν.	μετοχετεύουσιν·	ocr	R	plate=μετοχετεύουσιν· (call 63 then a RAISED stop (neither period nor comma); named doubt p0223.14)
+table	233	eh-006	p0223.15	τολμηυέον	τολμητέον	ocr	R	plate=τολμητέον ((a speck over the τ))
+table	234	eh-006	p0223.16	θεο-Β δέστατον	θεο-ειδέστατον	ocr	R	plate=θεοει-δέστατον (band letter B at the line end)
+table	235	eh-006	p0223.18	ἀρμοστὴν	ἁρμοστὴν	ocr	?	breathing of ἁρμοστὴν not resolvable
+table	236	eh-006	p0223.19	ἵε-	ἱε-	ocr	?	breathing of ἱε- not resolvable
+table	237	eh-006	p0223.26	ποτὲ«	ποτὲ	stray	R	plate=ποτὲ (call 67 glued after)
+table	238	eh-006	p0223.27	χείρωνεύσεως	χείρω νεύσεως	space	R	plate=χείρω νεύσεως ((space))
+table	239	eh-006	p0223.27	ἐθελήσαντες,Σ	ἐθελήσαντες,	stray	R	plate=ἐθελήσαντες, (band letter C at the line end)
+table	240	eh-007	p0236.32	ΣΑΡΥΤ Ιv.	(nothing)	stray	R	Latin CAPUT IV. (not EH)
+table	241	eh-007	p0236.33	η	(nothing)	stray	R	band letter C only (no η)
+table	242	eh-007	p0236.34	Ι Περὶ	Ι. Περὶ	heading	R	title numeral: plate Ι. (Roman I) before Περὶ; head ΚΕΦΑΛΑΙΟΝ Δʹ. (band letter C at its left)
+table	243	eh-007	p0236.36	sχνοΡsις σαpΙτις.	(nothing)	stray	R	Latin SYNOPSIS CAPITIS (not EH)
+table	244	eh-007	p0236.37	Τσαῦτα	Τοσαῦτα	ocr	R	plate=Τοσαῦτα (the bold I. before it is Cordier's section numeral; band letter D at line start)
+table	245	eh-007	p0236.37	συνάξεώς ἔστι	συνάξεώς ἐστι	ocr	?	accent on συνάξεως/ἐστι (enclitic) not resolvable
+table	246	eh-007	p0237.01	i. Μυστήριον	ΙΙ. Μυστήριον	heading	R	plate= (II. Μυστήριον τελετῆς μύρου.)
+table	247	eh-007	p0237.02	αἳ	αἱ	ocr	?	αἱ/αἳ single mark not resolvable
+table	248	eh-007	p0237.02	ἀτε-λειώτεν	ἀτε-λειώτων	ocr	R	plate=ἀτε-λειώτων
+table	249	eh-007	p0237.14	γίαν	γίαν.	ocr	R	plate=γίαν. ((full stop))
+table	250	eh-007	p0237.15	iii.Θεωρία.	ΙΙΙ. Θεωρία.	heading	R	plate= (III. Θεωρία.)
+table	251	eh-007	p0237.16	ταύτηςΒ	ταύτης	stray	R	band letter B at the line end; ταύτης
+table	252	eh-007	p0237.17	Ἱερουργίας	ἱερουργίας	ocr	?	breathing of ἱερουργίας not resolvable
+table	253	eh-007	p0237.18	Ἱερῶς	ἱερῶς	ocr	R	plate=ἱερῶς (lowercase (breathing not resolvable))
+table	254	eh-007	p0237.21	κενῆ	κενῇ	ocr	?	subscript/accent of κενῇ not resolvable
+table	255	eh-007	p0237.28	με-μεμημένον	με-μιμημένον	ocr	R	plate=με-μιμημένον
+table	256	eh-007	p0237.40	Θεοειδέστατον	θεοειδέστατον	ocr	P	plate prints capital Θεοειδέστατον, call 81 follows
+table	257	eh-007	p0237.41	Ἴνδαλμα.	ἴνδαλμα.	ocr	P	plate prints capital Ἴνδαλμα. (line start)
+table	258	eh-007	p0237.46	Ε / κλησίας	Ἐκ-/κλησίας	ocr	R	plate=Ἐκ- (band letter D at the line end)
+table	259	eh-007	p0238.01	Αἀλλ᾿	ἀλλ᾿	stray	R	plate=ἀλλ᾿ (band letter A at line start)
+table	260	eh-007	p0238.02	ἐ̔αυτοῖς	ἑαυτοῖς	ocr	?	breathing of ἑαυτοῖς not resolvable
+table	261	eh-007	p0238.03	ἐρῶσιν-	ἐρῶσιν·	ocr	R	plate=ἐρῶσιν· ((a raised stop at the line end))
+table	262	eh-007	p0238.09	εἴκόσιν	εἰκόσιν	ocr	R	plate=εἰκόσιν
+table	263	eh-007	p0238.10	ἀνυπόνριτον	ἀνυπόκριτον	ocr	R	plate=ἀνυπόκριτον
+table	264	eh-007	p0238.11	Β Φέρε	Φέρε	stray	R	plate=Φέρε (band letter B at line start)
+table	265	eh-007	p0238.19	τούναντίον	τοὐναντίον	ocr	?	breathing/accent of τοὐναντίον not resolvable
+table	266	eh-007	p0238.26	ὁμοίω	ὁμοίως	ocr	R	plate=ὁμοίως (call 88 follows)
+table	267	eh-007	p0238.37	διακσμή-σεσι	διακοσμή-σεσι	ocr	R	plate=διακοσμή-σεσι (band letter D at line start)
+table	268	eh-007	p0238.39	Θειοτέρου	θειοτέρου	ocr	P	plate prints capital Θειοτέρου
+table	269	eh-007	p0238.46	μαιεύονται»	μαιεύονται	stray	R	plate=μαιεύονται (call 94 glued after (ἀτελέστους call 93 before))
+table	270	eh-007	p0239.01	προς	πρὸς	ocr	R	plate=πρὸς
+table	271	eh-007	p0239.01	ἱερὰν Α	ἱερὰν	stray	R	band letter A at the line end; ἱερὰν
+table	272	eh-007	p0239.03	Θέλξιν	θέλξιν	ocr	R	plate=θέλξιν (lowercase, call 95 follows)
+table	273	eh-007	p0239.11	ἵερὰν	ἱερὰν	ocr	?	breathing of ἱερὰν not resolvable
+table	274	eh-007	p0239.12	τῷ»	τῷ	stray	R	plate=τῷ (call 97 glued after)
+table	275	eh-007	p0239.15	παν-τέρους	παν-ἱέρους	doubt	R	plate=παν-ἱέρους (ι not τ; call 98 on ἱέρους; named doubt p0239.15)
+table	276	eh-007	p0239.16	ἀπ-πληροῦσαι	ἀπο-πληροῦσαι	ocr	R	plate=ἀπο-πληροῦσαι
+table	277	eh-007	p0239.17	ἑνοποιοῦ- (+ p0239.18 α)	ἑνοποιοῦ-σαι.	ocr	?	breathing of ἑνοποιοῦ- not resolvable at 133 ppi (first pass read ἐν-, but ἑν- is the word); ruled/ keeps ἑνοποιοῦ-
+table	278	eh-007	p0239.19	Τὲ δέ;	Τί δέ;	ocr	R	plate=Τί δέ;
+table	279	eh-007	p0239.22	τελετουργία»,	τελετουργία,	stray	R	plate=τελετουργία (call 99 glued after, comma after the call)
+table	280	eh-007	p0239.33	οἳ	οἱ	ocr	?	οἱ/οἳ single mark not resolvable
+table	281	eh-007	p0239.38	εὐωδῶν᾿	εὐωδῶν	stray	R	plate=εὐωδῶν (call 1 glued after)
+table	282	eh-007	p0239.40	τεΝ	τε	stray	R	plate=τε (band letter at the line end (printed as a bold I-like glyph);  call 4 follows)
+table	283	eh-008	p0240.01	πληροῦσθαι	πληροῦσθαι (or ἀπο-πληροῦσθαι)	doubt	P	plate p0239 foot = «…ἐν ἀντιλήψει τῆς / θεαρχικῆς εὐωδίας γίνεσθαι, καὶ εὐπαθείας ἱερᾶς» (the 47th line; the page has 47 body lines, nothing lost) and p0240.01 begins «πληροῦσθαι» (band letter A at its start); no ἀπο-
+table	284	eh-008	p0240.02	συμβολιὴ	συμβολικὴ	ocr	R	plate=συμβολικὴ
+table	285	eh-008	p0240.05	θεοειδέσταταʃ	θεοειδέστατα	stray	R	plate=θεοειδέστατα (call 8 glued after)
+table	286	eh-008	p0240.11	νς	(nothing)	stray	R	section numeral § V.
+table	287	eh-008	p0240.17	πολυπλασίως»	πολυπλασίως	stray	R	plate=πολυπλασίως (call 9 glued after)
+table	288	eh-008	p0240.19	ὑπτερτάτην	ὑπερτάτην	ocr	R	plate=ὑπερτάτην (call 11 follows)
+table	289	eh-008	p0240.22	Σεραφὶμ-	Σεραφὶμ	ocr	R	plate=Σεραφὶμ ((no hyphen; τάξις begins the next line))
+table	290	eh-008	p0240.43	ἀϋλοτάταιςὄψεσι	ἀϋλοτάταις ὄψεσι	space	R	plate=ἀϋλοτάταις (call 14 ὄψεσι (space))
+table	291	eh-008	p0240.44	ἀγλαῖαν	ἀγλαΐαν	ocr	?	diaeresis of ἀγλαΐαν not resolvable
+table	292	eh-008	p0241.01	πολύπουνΑ	πολύπουν	stray	R	band letter A at the line end; πολύπουν
+table	293	eh-008	p0241.06	οὖκ	οὐκ	ocr	R	plate=οὐκ
+table	294	eh-008	p0241.06	οἷομαι	οἴομαι	ocr	?	accent/breathing of οἶομαι/οἴομαι not resolvable
+table	295	eh-008	p0241.28	Ἑβραίαφωνὴ	Ἑβραία φωνὴ	space	R	plate=Ἑβραία φωνὴ ((space))
+table	296	eh-008	p0241.29	Θείαν	θείαν	ocr	P	plate prints capital Θείαν
+table	297	eh-008	p0241.33	θεολογιας	θεολογίας	ocr	R	plate=θεολογίας (lowercase)
+table	298	eh-008	p0241.33	ὡνομάσθησαν	ὠνομάσθησαν	ocr	?	breathing of ὠνομάσθησαν not resolvable
+table	299	eh-008	p0241.36	δραστικ τέρων	δραστικω-τέρων	ocr	R	plate=δραστικω- (band letter at the line end)
+table	300	eh-008	p0241.39	ἕκφανσιν	ἔκφανσιν	ocr	?	mark on ἔκφανσιν not resolvable
+table	301	eh-008	p0241.42	νοις.Οὐκοῦν	νοις. Οὐκοῦν	space	R	plate=νοις. Οὐκοῦν ((stop and space))
+table	302	eh-008	p0241.42	ἢ θειοτάτη	ἡ θειοτάτη	ocr	?	ἡ/ἢ single mark not resolvable
+table	303	eh-008	p0242.01	Ατάξις,	τάξις,	stray	R	band letter A at line start; τάξις
+table	304	eh-008	p0242.02	ἀγιάζεσθαι	ἁγιάζεσθαι	ocr	?	breathing of ἁγιάζεσθαι not resolvable
+table	305	eh-008	p0242.02	κατεληλυνότα	κατεληλυθότα	ocr	M	plate prints κατεληλυνότα (ν where θ is needed): misprint for κατεληλυθότα, Greek kept as printed; no foot variant on it
+table	306	eh-008	p0242.03	ὑφύντα	ὑφέντα	doubt	?	plate ὑφ?ντα: the middle glyph is a narrow ι/ε-like stroke, NOT the wide cup of υ; ὑφέντα probable, not resolvable at 133 ppi (patched ὑφέντα as orthography); no Migne call on it
+table	307	eh-008	p0242.08	ἀγιαζομένῳ	ἁγιαζομένῳ	ocr	?	breathing of ἁγιαζομένῳ not resolvable; call 97 follows θείῳ
+table	308	eh-008	p0242.15	»	(nothing)	stray	R	call 99 at line start before ἑαυτῷ (the » glyph)
+table	309	eh-008	p0242.16	ΒΔιὸ	Διὸ	stray	R	band letter B at line start; Διὸ
+table	310	eh-008	p0242.31	χρίσις	χρῖσις	ocr	?	accent of χρῖσις not resolvable
+table	311	eh-008	p0242.38	τελεῶν	τελετῶν	ocr	M	plate prints τελεῶν (no τ: τ ε λ ε ῶ ν); the table reading τελετῶν is the translator's; call 33 follows θεσμοθεσία
+table	312	eh-008	p0242.43	ὑμῶν	ὑμῶν	doubt	P	plate ὑμῶν (υ; «Θειότατον ὑμῶν θυσιαστήριον»); no Migne call on it
+table	313	eh-008	p0242.45	ὁλοκαυτούηενοι	ὁλοκαυτούμενοι	ocr	R	plate=ὁλοκαυτούμενοι
+table	314	eh-008	p0243.01	ἁγιάζεταιπρὸς	ἁγιάζεται πρὸς	space	R	plate «ἁγιάζεται) πρὸς»: a closing ")" follows ἁγιάζεται at p0243.01 (the parenthesis opened at p0242.47 «(ἐν ᾧ» closes HERE), then πρὸς αὐτοῦ; space
+table	315	eh-008	p0243.01	αὐτοῦ Α	αὐτοῦ	stray	R	band letter A at the line end; αὐτοῦ
+table	316	eh-008	p0243.05	λτελουμένων	τελουμένων	stray	R	plate=τελουμένων (call 40 at the line start)
+table	317	eh-008	p0243.06	διαβαινόντων.	διαβαινόντων.)	doubt	P	plate διαβαινόντων. (full stop); NO closing parenthesis here (it closed at p0243.01)
+table	318	eh-008	p0243.16	Θεοῦ Β	Θεοῦ	stray	R	plate=Θεοῦ (capital; band letter B at the line end)
+table	319	eh-008	p0243.22	Θεαρχι-κὰς	θεαρχι-κὰς	ocr	P	plate prints capital Θεαρχι-|κὰς, call 63 after
+table	320	eh-009	p0250.27	ΣΑΡΥΤ v.	(nothing)	stray	R	Latin CAPUT V. (not EH)
+table	321	eh-009	p0250.28	iΠερὶ	Ι. Περὶ	heading	R	plate= (I. Περὶ τῶν ἱερατικῶν [τάξεων, δυνάμεών τε αὐτῶν καὶ ἐνεργειῶν] τελειώσεων.; head ΚΕΦΑΛΑΙΟΝ Εʹ.)
+table	322	eh-009	p0250.30	ἡθειοτάτη	ἡ θειοτάτη	space	R	plate=ἡ θειοτάτη ((space); band letter D at line start)
+table	323	eh-009	p0250.34	ὑπερβεβηκυιῶν	ὑπερβεβηκυιῶν	doubt	P	plate ὑπερβεβηκυιῶν (κ υ ι ῶ ν), call 44 follows
+table	324	eh-009	p0251.01	ἑσραρχίαις	ἱεραρχίαις	ocr	R	plate=ἱεραρχίαις
+table	325	eh-009	p0251.01	ὡςΑς ο,	ὡς,	stray	R	band letter A at the line end; ὡς,
+table	326	eh-009	p0251.02	οῖμαι	οἶμαι	ocr	?	οἶμαι/οἴμαι not resolvable
+table	327	eh-009	p0251.03	Ἱερὰ	ἱερὰ	ocr	?	breathing of ἱερὰ not resolvable
+table	328	eh-009	p0251.07	ἢ μὲν	ἡ μὲν	ocr	?	ἡ/ἢ single mark not resolvable
+table	329	eh-009	p0251.10	Θεοειδοῦς	θεοειδοῦς	ocr	R	plate=θεοειδοῦς (lowercase)
+table	330	eh-009	p0251.10	καὶ εἰς,	καὶ εἰς,	doubt	P	plate «καὶ εἰς, ὡς ἐφικτὸν»: comma after εἰς; no Migne call on it
+table	331	eh-009	p0251.13	ἱερὰςΒ	ἱερὰς	stray	R	band letter B at the line end; ἱερὰς
+table	332	eh-009	p0251.16	σοφοποιούντων	σοφοποιούντων	doubt	P	plate σοφοποιούντων, call 47 follows
+table	333	eh-009	p0251.22	ἢ θεαρχία	ἡ θεαρχία	ocr	?	ἡ/ἢ single mark not resolvable
+table	334	eh-009	p0251.26	τύ-σοις	τύ-ποις	ocr	R	plate=τύ-ποις
+table	335	eh-009	p0251.28	ὄψεσινΣ	ὄψεσιν	stray	R	plate=ὄψεσιν (band letter C at the line end;  (call 48 earlier in the line))
+table	336	eh-009	p0251.38	ἐπιτελεωτέραν	ἐπὶ τελεωτέραν	space	?	printed as one word ἐπιτελεωτέραν; accent/space not resolvable
+table	337	eh-009	p0251.45	Θεῖον	θεῖον	ocr	P	plate prints capital Θεῖον
+table	338	eh-009	p0251.47	ἀγιωτάτας	ἁγιωτάτας	ocr	?	breathing of ἁγιωτάτας not resolvable
+table	339	eh-009	p0251.52	Θειοτέρᾳ	θειοτέρᾳ	ocr	P	plate prints capital Θειοτέρᾳ (line start)
+table	340	eh-009	p0252.02	προμυθουμένη	προμηθουμένη	ocr	P	plate prints προμυθουμένη (μ υ θ: υ clear; προμυθέομαι is a real verb): the table's προμηθουμένη is the translator's conjecture
+table	341	eh-009	p0252.02	ἀπάντων	ἁπάντων	ocr	?	breathing of ἁπάντων not resolvable
+table	342	eh-009	p0252.03	κοινω- (Ἡ)	κοινω-νίας. Ἡ	stray	R	plate=κοινω- / νίας. Ἡ: line 3 ends κοινω-, plate line 4 begins νίας. Ἡ μὲν οὖν; Kraken lost νίας.; hand-applied to ruled/ line 4
+table	343	eh-009	p0252.09	Βοἰκείων	οἰκείων	stray	R	band letter B at line start; οἰκείων
+table	344	eh-009	p0252.19	ἐγεγονει	ἐγεγόνει	ocr	R	plate=ἐγέγονει
+table	345	eh-009	p0252.30	διαιρουμένην	διαιρουμένην.	ocr	P	plate prints διαιρουμένην without a stop (line cut by the page; sentence continues)
+table	346	eh-009	p0252.37	ἄοράτου	ἀοράτου	ocr	?	breathing/accent of ἀόρατου not resolvable
+table	347	eh-009	p0252.41	εἷς	εἰς	ocr	R	plate=εἰς
+table	348	eh-009	p0252.43	εοπτικῶν	θεοπτικῶν	ocr	R	plate=Θεοπτικῶν (capital (line start))
+table	349	eh-009	p0252.43	ἓν	ἐν	ocr	?	grave/acute on ἐν not resolvable
+table	350	eh-009	p0252.44	ἑερῶς	ἱερῶς	ocr	?	breathing of ἱερῶς not resolvable
+table	351	eh-009	p0253.01	ἱεραρΑ / καὶ	ἱεραρχι- / κὰ	doubt	R	plate=ἱεραρχι- / κὰ (line 1 ends ἱεραρχι- then band A; line 2 begins κὰ)
+table	352	eh-009	p0253.08	ε	(nothing)	stray	P	stray line ε emptied by hand in ruled/ (line numbers kept)
+table	353	eh-009	p0253.09	Θεία	θεία	ocr	R	plate=θεία (lowercase)
+table	354	eh-009	p0253.11	ἢ αὐτὴ	ἡ αὐτὴ	ocr	?	ἡ/ἢ single mark not resolvable
+table	355	eh-009	p0253.12	δια-,	δια-	stray	R	plate=δια- ((no comma); band letter B at the line end)
+table	356	eh-009	p0253.26	οὐδε	οὐδὲ	ocr	R	plate=οὐδὲ
+table	357	eh-009	p0253.27	Θειο-τάτῳ	θειο-τάτῳ	ocr	R	plate=θειο-τάτῳ (lowercase; band letter C at the line end)
+table	358	eh-009	p0253.31	ἢ θεία	ἡ θεία	ocr	?	ἡ/ἢ single mark not resolvable
+table	359	eh-009	p0253.32	Θείου	θείου	ocr	P	plate prints capital Θείου
+table	360	eh-009	p0253.38	τελετουργοῦσαʃ,	τελετουργοῦσα,	stray	R	plate=τελετουργοῦσα (call 61 glued after, comma after the call)
+table	361	eh-009	p0253.48	ἱεράρχηνδὲ	ἱεράρχην δὲ	space	R	plate=ἱεράρχην (call 64 δὲ (space))
+table	362	eh-009	p0253.48	ἀναπεαπουσα	ἀναπέμπουσα	ocr	R	plate=ἀναπέμπουσα
+table	363	eh-009	p0254.01	ἐφιαμένους	ἐφιεμένους	ocr	R	plate=ἐφιεμένους (the full stop is already in the line)
+table	364	eh-009	p0254.12	ἐγνελευόμενοι	ἐγκελευόμενοι	ocr	R	plate=ἐγκελευόμενοι
+table	365	eh-009	p0254.16	Βταχθῆναι	ταχθῆναι	stray	R	plate=ταχθῆναι (band letter B at line start)
+table	366	eh-009	p0254.16	ταχθῆναι.Καθαρτικὴ	ταχθῆναι. Καθαρτικὴ	space	R	plate=ταχθῆναι. Καθαρτικὴ ((stop and space))
+table	367	eh-009	p0254.20	ἐλλάμφεσι	ἐλλάμψεσι	ocr	R	plate=ἐλλάμψεσι
+table	368	eh-009	p0254.28	μένη-	μένη.	ocr	R	plate=μένη. ((full stop))
+table	369	eh-009	p0254.32	Θαρτικὴ	θαρτικὴ	ocr	R	plate=θαρτικὴ (lowercase; line 31 ends κα-)
+table	370	eh-009	p0254.38	Θεμιτὸν	θεμιτὸν	ocr	P	plate prints capital Θεμιτὸν (line start)
+table	371	eh-009	p0254.43	ἓν	ἐν	ocr	?	grave/acute on ἐν not resolvable
+table	372	eh-009	p0254.47	ἓν	ἐν	ocr	?	grave/acute on ἐν not resolvable
+table	373	eh-009	p0254.48	ἀσύμφυρτον Ἐπειδὴ	ἀσύμφυρτον. Ἐπειδὴ	ocr	?	a gap and a small mark before Ἐπειδὴ: stop not resolvable
+table	374	eh-009	p0255.02	αμ-γέσι	ἀμι-γέσι	ocr	R	plate=ἀμι-γέσι (band letter A at the end of the line above)
+table	375	eh-009	p0255.07	τὲ	τέ	ocr	?	accent of τέ not resolvable
+table	376	eh-010	p0255.08	i. Μυστήριον	ΙΙ. Μυστήριον	heading	R	plate= (II. Μυστήριον ἱερατικῶν τελειώσεων.)
+table	377	eh-010	p0255.25	γέγνεται	γίγνεται	ocr	R	plate=γίγνεται
+table	378	eh-010	p0255.26	καὶΣ	καὶ	stray	R	band letter C at the line end; καὶ
+table	379	eh-010	p0255.28	ἑερατικῶν	ἱερατικῶν	ocr	?	breathing of ἱερατικῶν not resolvable
+table	380	eh-010	p0255.29	i.ο.	(nothing)	stray	R	nothing printed; Cordier's page number 510 and junk
+table	381	eh-010	p0255.30	ii. Θεωρία.	ΙΙΙ. Θεωρία.	heading	R	plate= (III. Θεωρία.)
+table	382	eh-010	p0255.32	ἓν	ἐν	ocr	?	grave/acute on ἐν not resolvable
+table	383	eh-010	p0255.39	λ-τουργῶν	λει-τουργῶν	ocr	R	plate=λει-τουργῶν
+table	384	eh-010	p0255.40	εἴοη-ται	εἴρη-ται	ocr	R	plate=εἴρη-ται (band letter D at the line end)
+table	385	eh-010	p0255.45	ὀλότητα	ὁλότητα	ocr	?	breathing of ὁλότητα not resolvable
+table	386	eh-010	p0255.49	θεοειδεῖςτ	θεοειδεῖς	stray	R	plate=θεοειδεῖς (call 74 follows)
+table	387	eh-010	p0256.01	Ἱεραρχικῆς	ἱεραρχικῆς	ocr	R	plate=ἱεραρχικῆς (lowercase, call 75 follows; band letter A at line start)
+table	388	eh-010	p0256.03	ἑεροὶ	ἱεροὶ	ocr	R	plate=ἱεροὶ ((breathing not resolvable))
+table	389	eh-010	p0256.06	ὑπο	ὑπὸ	ocr	R	plate=ὑπὸ
+table	390	eh-010	p0256.12	Ἴησοῦ	Ἰησοῦ	ocr	?	breathing of Ἰησοῦ not resolvable
+table	391	eh-010	p0256.14	ὁμοισειδεῖς	ὁμοιοειδεῖς	ocr	R	plate=ὁμοιοειδεῖς (call 79 follows)
+table	392	eh-010	p0256.37	Ἱεροσολύμων·	Ἱεροσολύμων	ocr	R	plate=Ἱεροσολύμων (call 83 follows (the table's raised stop is the call glyph))
+table	393	eh-010	p0256.38	ἀλλὰπεριμένειν	ἀλλὰ περιμένειν	space	R	plate=ἀλλὰ περιμένειν ((space))
+table	394	eh-010	p0256.44	Ἀ̔νά-	Ἀνά-	ocr	?	breathing of Ἀνά- not resolvable
+table	395	eh-010	p0257.01	ἁγίαςΑ	ἁγίας	stray	R	plate=ἁγίας (band letter A at the line end)
+table	396	eh-010	p0257.04	οὖκ	οὐκ	ocr	R	plate=οὐκ
+table	397	eh-010	p0257.07	ρον. ὑποδηλοῦν	ρον, ὑποδηλοῦν	ocr	P	plate prints a full stop: δῶ-|ρον. ὑποδηλοῦν (the table's comma is not on the plate)
+table	398	eh-010	p0257.07	ἐνείνῳ	ἐκείνῳ	ocr	R	plate=ἐκείνῳ
+table	399	eh-010	p0257.12	τελειώσεωςα σπασμὸς	τελειώσεως ἀ-σπασμὸς	ocr	R	plate=τελειώσεως ἀ- (band letter at the line end)
+table	400	eh-010	p0257.17	ἁγιαστεέᾳ	ἁγιαστείᾳ	ocr	R	plate=ἁγιαστείᾳ ((iota subscript visible))
+table	401	eh-010	p0257.19	ἑερωτάταις	ἱερωτάταις	ocr	R	plate=ἱερωτάταις
+table	402	eh-010	p0257.20	ειν	(nothing)	stray	R	call 85 at line start; nothing else
+table	403	eh-010	p0257.20	νοῶνς,	νοῶν,	stray	R	plate=νοῶν (call 86 follows)
+table	404	eh-010	p0257.22	Ἱερατικὸς	ἱερατικὸς	ocr	R	plate=ἱερατικὸς (lowercase)
+table	405	eh-010	p0257.25	θευειδέστατον	θεοειδέστατον	ocr	R	plate=θεοειδέστατον
+table	406	eh-010	p0257.27	τελειώσεως.Ὁ	τελειώσεως. Ὁ	space	R	plate=τελειώσεως. Ὁ ((stop and space))
+table	407	eh-010	p0257.30	ἑεράρχαις	ἱεράρχαις	ocr	R	plate=ἱεράρχαις
+table	408	eh-010	p0257.31	Θεαρχικῆς	θεαρχικῆς	ocr	R	plate=θεαρχικῆς (lowercase)
+table	409	eh-010	p0257.33	Θεοπαράδοτα	θεοπαράδοτα	ocr	R	plate=θεοπαράδοτα (lowercase)
+table	410	eh-010	p0257.34	Θεο-φανείας	θεο-φανείας	ocr	R	plate=θεο-φανείας (lowercase)
+table	411	eh-010	p0257.37	θεαρχίαςv	θεαρχίας	stray	R	plate=θεαρχίας (call 90 follows)
+table	412	eh-010	p0257.38	ἑεράρχου	ἱεράρχου	ocr	R	plate=ἱεράρχου
+table	413	eh-010	p0257.39	ὁλοκληρως	ὁλοκλήρως	ocr	R	plate=ὁλοκλήρως
+table	414	eh-010	p0258.01	τελεστικώτατα.Τοῖ	τελεστικώτατα. Τοῖς	ocr	R	plate=τελεστικώτατα. Τοῖ (band letter A at line start)
+table	415	eh-010	p0258.16	ἱερουμένων».	ἱερουμένων.	stray	R	plate=ἱερουμένων (call 91 then full stop; the guillemet is the call glyph)
+table	416	eh-010	p0258.20	Θεωρητικὴν	θεωρητικὴν	ocr	R	plate=θεωρητικὴν (lowercase)
+table	417	eh-010	p0258.22	Θεοπαράδοτα	θεοπαράδοτα	ocr	R	plate=θεοπαράδοτα (lowercase)
+table	418	eh-010	p0258.23	ἔκκεκα-	ἐκκεκα-	ocr	R	plate=ἐκκεκα-
+table	419	eh-010	p0258.24	Θαρμένους	θαρμένους	ocr	R	plate=θαρμένους (lowercase)
+table	420	eh-011	p0265.38	ΣΑΡΥΤ vΙ.	(nothing)	stray	R	nothing; CAPUT VI. head
+table	421	eh-011	p0265.39	i. Περὶ	Ι. Περὶ	heading	R	plate= (I. Περὶ τῶν τελουμένων τάξεων. (head ΚΕΦΑΛΑΙΟΝ ς.))
+table	422	eh-011	p0265.40	ἀποκληρώ-σεις	ἀποκληρώ-σεις	doubt	R	plate=ἀποκληρώ-σεις ((κ, not π: ἀποκληρώσεις); no Migne call on the word; band letter D at the line end)
+table	423	eh-011	p0266.07	ἐπιτρεπτικῇ	ἐπιστρεπτικῇ	ocr	R	plate=ἐπιτρεπτικῇ ((τ, no σ: ἐπιτρεπτικῇ; the table's ἐπιστρεπτικῇ is not on the plate); Migne call 96 follows the word)
+table	424	eh-011	p0266.13	Λὗται	Αὗται	ocr	R	plate=Αὗται
+table	425	eh-011	p0266.13	γά̀ρ	γὰρ	ocr	R	plate=γὰρ
+table	426	eh-011	p0266.14	αἳ	αἱ	ocr	R	plate=αἱ
+table	427	eh-011	p0266.16	λιτουργοὶ	λειτουργοὶ	ocr	R	plate=λειτουργοὶ (band letter B at line start)
+table	428	eh-011	p0266.17	εἱ̓ς	εἰς	ocr	?	breathing/accent of εἰς not resolvable
+table	429	eh-011	p0266.19	μεταχθῆναι»	μεταχθῆναι.	stray	R	plate=μεταχθῆναι (call 99 follows; guillemet is the call glyph)
+table	430	eh-011	p0266.28	Σθεωρίαις	θεωρίαις	stray	R	plate=θεωρίαις ((stray S is the section mark of the next paragraph))
+table	431	eh-011	p0266.34	ἤξιω-μένην	ἠξιω-μένην	ocr	R	plate=ἠξιω-μένην
+table	432	eh-011	p0266.35	μένην,	μένην.	ocr	R	plate=μένην. ((full stop))
+table	433	eh-011	p0266.39	δέ̀	δὲ	ocr	R	plate=δὲ ((comma follows))
+table	434	eh-011	p0266.45	ἵσρουργίας	ἱερουργίας	ocr	R	plate=ἱερουργίας
+table	435	eh-011	p0266.48	ἡξίωσαν	ἠξίωσαν	ocr	R	plate=ἠξίωσαν
+table	436	eh-011	p0266.48	οἳ μὲν	οἱ μὲν	ocr	R	plate=οἱ μὲν
+table	437	eh-011	p0267.01	ραπευτάς,οἶ	ραπευτάς, οἱ	ocr	R	plate=ραπευτὰς, οἱ δὲ (Migne call 1 after ὀνομάζοντες)
+table	438	eh-011	p0267.01	τῆςΑ	τῆς	stray	R	band letter A at the line end; τῆς
+table	439	eh-011	p0267.03	ἐνιαίας	ἑνιαίας	ocr	R	plate=ἑνιαίας
+table	440	eh-011	p0267.10	ἱερουρ-νουμένης	ἱερουρ-γουμένης	ocr	M	plate=ἱερουρ-|νουμένης (line-end hyphen, no γ): Migne misprint for ἱερουργουμένης; no Migne call on the word
+table	441	eh-011	p0267.12	i. Μυστήριον	ΙΙ. Μυστήριον	heading	R	plate= (II. Μυστήριον μοναχικῆς τελειώσεως.)
+table	442	eh-011	p0267.15	ἄμφω»	ἄμφω	stray	R	plate=ἄμφω; (band letter B at the line end)
+table	443	eh-011	p0267.19	ἱερεὺ́ς	ἱερεὺς	ocr	R	plate=ἱερεὺς
+table	444	eh-011	p0267.26	Ἱερεὺς	ἱερεὺς	ocr	R	plate=ἱερεὺς (lowercase)
+table	445	eh-011	p0267.29	κ νωνὸν	κοινωνὸν	ocr	R	plate=κοι- (band letter C at the line end)
+table	446	eh-011	p0267.31	ii. Θεωρία.	ΙΙΙ. Θεωρία.	heading	R	plate= (III. Θεωρία.)
+table	447	eh-011	p0267.33	θΘεοπαράδοτα	θεοπαράδοτα	stray	R	plate=θεοπαράδοτα (lowercase)
+table	448	eh-011	p0267.37	ὀπαδον	ὀπαδὸν	ocr	R	plate=ὁπαδὸν
+table	449	eh-011	p0267.40	Δ	(nothing)	stray	R	nothing; section mark and band-letter junk
+table	450	eh-011	p0267.49	Ἱερατικὴν	ἱερατικὴν	ocr	R	plate=ἱερατικὴν (lowercase)
+table	451	eh-011	p0268.01	συγγενες	συγγενὲς	ocr	R	plate=συγγενὲς (band letter A at line start)
+table	452	eh-011	p0268.05	φ̔μοῦ	ὁμοῦ	ocr	M	plate prints φμοῦ (φ, no ὁ): Migne misprint for ὁμοῦ; Greek unchanged
+table	453	eh-011	p0268.20	ἀλλήλοις,	ἀλλήλοις.	ocr	R	plate=ἀλλήλοις. ((full stop))
+table	454	eh-011	p0268.21	ε.	(nothing)	stray	R	nothing; section mark § V.
+table	455	eh-011	p0268.24	(«ὡς	ὡς	stray	R	plate=ὡς ὁ τελεσθεὶς; (NO quotation marks on the plate at p0268.24 (band letter C at line start); Migne call 7 follows ἀναγωγὴν on the next line)
+table	456	eh-011	p0268.31	ἀγιαστείαις	ἁγιαστείαις	ocr	R	plate=ἁγιαστείαις
+table	457	eh-011	p0268.39	θεώσεως»	θεώσεως	stray	P	plate=Θεώσεως capital Θ, Migne call 9 follows; NO quotation mark (the guillemet is the call glyph); band letter D at the next line start
+table	458	eh-011	p0268.43	Θεοειδεῖς	θεοειδεῖς	ocr	P	plate prints capital Θεοειδεῖς
+table	459	eh-011	p0268.47	Θεοπαραδότοις	θεοπαραδότοις	ocr	P	plate prints capital Θεοπαραδότοις
+table	460	eh-011	p0268.47	εὐ-Θ	εὐ-	stray	R	nothing; stray Θ is the capital of the neighbouring word
+table	461	eh-011	p0269.01	Θ	(nothing)	stray	R	nothing; Cordier page number 538 and junk
+table	462	eh-011	p0269.02	ὁμοειδὴς ἐστι,ΑΟ	ὁμοειδής ἐστι,	ocr	R	plate=ὁμοειδὴς ἐστι, (band letter A at the line end; page head 537)
+table	463	eh-011	p0269.12	Β	(nothing)	stray	R	nothing; band letter B at the line end
+table	464	eh-011	p0269.14	Ἄλλ᾿	Ἀλλ᾿	ocr	R	plate=Ἀλλ᾿
+table	465	eh-011	p0269.16	ἢ παρὰ	ἡ παρὰ	ocr	?	ἡ/ἢ single mark not resolvable
+table	466	eh-011	p0269.18	οὐ̔́πω	οὔπω	ocr	R	plate=οὔπω
+table	467	eh-011	p0269.23	Θαρτικαὶ	θαρτικαὶ	ocr	R	plate=θαρτικαὶ (lowercase θ; line 22 ends κα-)
+table	468	eh-011	p0269.26	ἀποναθαιρουσῶν	ἀποκαθαιρουσῶν	ocr	R	plate=ἀποκαθαιρουσῶν
+table	469	eh-011	p0269.26	ἓν	ἐν	ocr	?	grave/acute on ἐν not resolvable
+table	470	eh-011	p0269.27	Σ	(nothing)	stray	R	nothing; band letter C at the line end
+table	471	eh-012	p0276.35	ΑΡΤ vii.	(nothing)	stray	R	nothing; ΚΕΦΑΛΑΙΟΝ Ζʹ. head and running head
+table	472	eh-012	p0276.36	i. Περὶ	Ι. Περὶ	heading	R	plate= (I. Περὶ τῶν ἐπὶ τοῖς κεκοιμημένοις τελουμένων.)
+table	473	eh-012	p0276.36	κεκοιμημενοις	κεκοιμημένοις	ocr	R	plate=κεκοιμημένοις
+table	474	eh-012	p0276.37	syνοpsiς cαpΙτις.	(nothing)	stray	R	nothing; SYNOPSIS CAPITIS (Latin) head
+table	475	eh-012	p0276.38	Ηὶς ς,	(nothing)	stray	R	nothing; section numeral I. and band letter D at the line start
+table	476	eh-012	p0276.38	γκαῗον	ἀναγκαῖον	ocr	M	plate prints γκαῖον (the ἀνα- is not printed; wide gap after the comma): Migne misprint/dropped syllables for ἀναγκαῖον; Greek unchanged
+table	477	eh-012	p0276.39	αἱ	(nothing)	stray	R	nothing; band letter D
+table	478	eh-012	p0276.39	κεκιμημένων	κεκοιμημένων	ocr	R	plate=κεκοιμημένων (Migne call 17 after ἡμῶν on the line above)
+table	479	eh-012	p0276.42	νΕ υ.	(nothing)	stray	R	nothing; junk below
+table	480	eh-012	p0277.01	νΕ υ.	(nothing)	stray	R	nothing; junk
+table	481	eh-012	p0277.02	εεραν	ἱερὰν	ocr	R	plate=ἱερὰν (page number 553 in the head)
+table	482	eh-012	p0277.16	ἰδρύσει	ἱδρύσει	ocr	R	plate=ἱδρύσει
+table	483	eh-012	p0277.17	ἥνωντοΒ	ἥνωντο	stray	R	plate=ἦνωντο (band letter B at the line end)
+table	484	eh-012	p0277.19	Θεοειδῆ	θεοειδῆ	ocr	R	plate=θεοειδῆ (lowercase)
+table	485	eh-012	p0277.27	θεοειδεῖζωῇ	θεοειδεῖ ζωῇ	space	R	plate=θεοειδεῖ ζωῇ (call 22 between)
+table	486	eh-012	p0277.29	μυη-Θέντες	μυη-θέντες	ocr	R	plate=μυη-θέντες (lowercase)
+table	487	eh-012	p0277.30	ζωήν».	ζωήν.	stray	R	plate=ζωὴν (call 21 then full stop; guillemet is the call glyph)
+table	488	eh-012	p0277.31	ἀδοκοῦντες	ἀδικοῦντες	ocr	P	plate=ἀδοκοῦντες (ο after δ, not ι; the translator's ἀδικοῦντες is not printed); Migne call 22 sits on the word (follows it)
+table	489	eh-012	p0277.37	ἀγιωτάτην	ἁγιωτάτην	ocr	R	plate=ἁγιωτάτην
+table	490	eh-012	p0277.42	τὸΟ	τὸ	stray	R	plate=τὸ (band letter at the line end)
+table	491	eh-012	p0277.48	κτη-Θέντα	κτη-θέντα	ocr	R	plate=κτη-θέντα (lowercase)
+table	492	eh-012	p0278.01	φβο-ροποιοὺς	φθο-ροποιοὺς	ocr	R	plate=φθο-ροποιοὺς (band letter A at line start)
+table	493	eh-012	p0278.10	χειρέστην	χειρίστην	ocr	R	plate=χειρίστην (named doubt p0278.10 settled: ζωὴν. full stop, no Migne call on the word)
+table	494	eh-012	p0278.25	i. Μυστήριον	ΙΙ. Μυστήριον	heading	R	plate= (II. Μυστήριον ἐπὶ τῶν ἱερῶς κεκοιμημένων.)
+table	495	eh-012	p0278.32	ἵερατικῆς	ἱερατικῆς	ocr	R	plate=ἱερατικῆς
+table	496	eh-012	p0278.40	τελενωθέντα	τελειωθέντα	ocr	R	plate=τελειωθέντα
+table	497	eh-012	p0278.50	ii. Θεωρία.	ΙΙΙ. Θεωρία.	heading	R	plate= (III. Θεωρία.)
+table	498	eh-012	p0278.51	οἳ ἀνίεροι	οἱ ἀνίεροι	ocr	R	plate=οἱ ἀνίεροι
+table	499	eh-012	p0278.52	πλατὺς	πλατὺ	ocr	P	plate=πλατὺς (ς printed, grave on υ), Migne call 35 sits before it on τελούμενα (call then comma); the table's πλατὺ is not what is printed
+table	500	eh-012	p0279.01	ἐλεήσουσῖν	ἐλεήσουσιν	ocr	R	plate=ἐλεήσουσιν
+table	501	eh-012	p0279.01	Α	(nothing)	stray	R	nothing; band letter A at the line end
+table	502	eh-012	p0279.05	εἴπωμεν»,	εἴπωμεν,	stray	R	plate=εἴπωμεν (call 37 then comma; the guillemet is the call glyph)
+table	503	eh-012	p0279.08	ἀποκλυγ-ρώσεις	ἀποκλη-ρώσεις	ocr	R	plate=ἀποκλη-ρώσεις
+table	504	eh-012	p0279.15	Ὑπερ	Ὑπὲρ	ocr	R	plate=Ὑπὲρ
+table	505	eh-012	p0279.16	καὶΒ	καὶ	stray	R	band letter B at the line end (καὶ); nothing else
+table	506	eh-012	p0279.22	ἑκφαντορικαὶ	ἐκφαντορικαὶ	ocr	R	plate=ἐκφαντορικαὶ (Migne call 41 on the line above)
+table	507	eh-012	p0279.24	ἀπο-δοκτικαὶ	ἀπο-δεκτικαὶ	ocr	R	plate=ἀπο-δεκτικαὶ ((ε, not ο); no Migne call on the word (call 42 sits on καταταχθήσονται two lines up))
+table	508	eh-012	p0279.27	κα θαιρόμεναι	κα-θαιρόμεναι	ocr	R	plate=κα- (band letter C at the line end)
+table	509	eh-012	p0279.33	ὁ̓πτικῆς	ὀπτικῆς	ocr	?	breathing of ὁπτικῆς not resolvable (the word is ὁπτικῆς, no accent trouble)
+table	510	eh-012	p0279.35	μυήσειʃ	μυήσει	stray	R	plate=μυήσει (call 44 follows)
+table	511	eh-012	p0279.42	ἐλεύσονταιπεριφρόνησιν	ἐλεύσονται περιφρόνησιν	space	R	plate=ἐλεύσονται περιφρόνησιν ((space))
+table	512	eh-012	p0279.49	κινωνὸν	κοινωνὸν	ocr	R	plate=κοινωνὸν
+table	513	eh-012	p0280.10	ἀφεῖναιʃ	ἀφεῖναι	stray	R	plate=ἀφεῖναι (call 46 follows; band letter at the line start)
+table	514	eh-012	p0280.13	Ιακὼβ	Ἰακὼβ	ocr	R	plate=Ἰακὼβ
+table	515	eh-012	p0280.23	οὒκ	οὐκ	ocr	R	plate=οὐκ
+table	516	eh-012	p0280.26	αι	αἱ	ocr	?	αἱ vs αι: breathing on the article not resolvable; plate prints μακάρισται (no μακάριστοι, not μακαρισταί)
+table	517	eh-012	p0280.26	μακάρισται	μακαρισταί	doubt	P	plate prints μακάρισται as checked (letters μ α κ ά ρ ι σ τ α ι); the translator reads μακαρισταί/μακάριοι; no Migne call on the word; Greek unchanged
+table	518	eh-012	p0280.29	ι.	(nothing)	stray	R	nothing; junk
+table	519	eh-012	p0280.30	παρ	παρ᾿	ocr	R	plate=παρ᾿
+table	520	eh-012	p0280.41	ἀμοιβαιαν	ἀμοιβαίαν	ocr	R	plate=ἀμοιβαίαν (call 56 follows the first, none after the second)
+table	521	eh-013	p0281.01	Α	(nothing)	stray	R	nothing; band letter A at the line end; page number 561
+table	522	eh-013	p0281.06	ἀπώνατος	ἀπώνατο;	ocr	R	plate=ἀπώνατο;
+table	523	eh-013	p0281.06	ὥνησεν	ὤνησεν	ocr	R	plate=ὤνησεν
+table	524	eh-013	p0281.07	προσευχής;	προσευχὴ;	ocr	R	plate=προσευχὴ; (semicolon after call 59)
+table	525	eh-013	p0281.16	τόνδεΒ	τόνδε	stray	R	band letter B at the line end; τόνδε
+table	526	eh-013	p0281.27	Θεοειδοῦς	θεοειδοῦς	ocr	R	plate=θεοειδοῦς (lowercase)
+table	527	eh-013	p0281.37	ἡμας	ἡμᾶς	ocr	R	plate=ἡμᾶς
+table	528	eh-013	p0281.48	« λογίων	λογίων	stray	R	plate=λογίων (call 67 earlier on ἀληθῶν; no quotation mark on the plate)
+table	529	eh-013	p0281.50	Θεομί-Α	θεομί-	stray	R	plate=Θεομί- ((line end, capital Θ in a divine word at line end: Θεομί-|μητον); nothing else)
+table	530	eh-013	p0282.01	Α μητον	μητον	stray	R	plate=μητον (band letter A at line start;  (Ἄμητον... the A is the band letter; the word begins A-μητον? see note))
+table	531	eh-013	p0282.01	ἐ̔τέρων	ἑτέρων	ocr	?	breathing of ἑτέρων not resolvable
+table	532	eh-013	p0282.11	ἓν	ἐν	ocr	?	grave/acute on ἐν not resolvable
+table	533	eh-013	p0282.31	δήσης	δήσῃς	ocr	R	plate=δήσῃς
+table	534	eh-013	p0282.32	λύσης	λύσῃς	ocr	R	plate=λύσῃς
+table	535	eh-013	p0282.38	ἔκείνην	ἐκείνην	ocr	R	plate=ἐκείνην
+table	536	eh-013	p0282.48	Ἄλλ᾿	Ἀλλ᾿	ocr	R	plate=Ἀλλ᾿
+table	537	eh-013	p0282.49	, ν.ι, ι-	(nothing)	stray	R	nothing; section numeral III. and Latin note junk
+table	538	eh-013	p0282.49	ἀκόλουθαΤελέσας	ἀκόλουθα. Τελέσας	ocr	R	plate=ἀκόλουθα. Τελέσας (full stop then Τελέσας)
+table	539	eh-013	p0283.01	κεκιμημένον	κεκοιμημένον	ocr	R	plate=κεκοιμημένον (band letter A at the line end)
+table	540	eh-013	p0283.01	καὶἑξῆς	καὶ ἑξῆς	space	R	plate=καὶ ἑξῆς ((space); band A)
+table	541	eh-013	p0283.02	ἅπασινοῖς θε-δέσιν	ἅπασι τοῖς θεο-ειδέσιν	ocr	R	plate=ἄπασι τοῖς θεοει-δέσιν ((ἄπασι with a space before τοῖς; θεοει-|δέσιν); band letter A at the end of the line above; Migne call 81 follows θείαν two lines down, none on these words)
+table	542	eh-013	p0283.21	ὁμο-.	ὁμο-	stray	R	plate=ὁμο- (call 88 at the line end below)
+table	543	eh-013	p0283.30	ἁγι-στείαις	ἁγια-στείαις	ocr	M	plate prints ἁγι-|στείαις (no α: the α of ἁγιαστείαις dropped), call 87 follows; band letter C at the line end above; Greek unchanged
+table	544	eh-013	p0283.41	δυνα	δυνα-	ocr	R	plate=δυνα- (band letter D at the line end; section mark § X)
+table	545	eh-013	p0283.47	εἴκῆ	εἰκῆ	ocr	R	plate=εἰκῇ
+table	546	eh-013	p0284.01	ἕτερο	ἕτεροι	ocr	R	plate=ἕτεροι ((ι printed: ἕτεροι τὰς ἀποταγάς); band letter at the line start; page number 568)
+table	547	eh-013	p0284.06	ἐ̔νστάσεις	ἐνστάσεις	ocr	R	plate=ἐνστάσεις
+table	548	eh-013	p0284.06	ποοτιθέντα	προτιθέντα	doubt	M	plate=ποοτιθέντα (ο ο, the ρ is not printed): Migne misprint for προτιθέντα; Migne call 90 follows the word; Greek unchanged
+table	549	eh-013	p0284.07	Θεσμὸν	θεσμὸν	ocr	R	plate=θεσμὸν (lowercase)
+table	550	eh-013	p0284.08	θεῖ́α	θεῖα	ocr	R	plate=θεῖα (lowercase)
+table	551	eh-013	p0284.26	ὅμολογοῦντα	ὁμολογοῦντα	ocr	R	plate=ὁμολογοῦντα (call 94 follows ἀνάγειν)
+table	552	eh-013	p0284.34	ἀποτάξασθαι»	ἀποτάξασθαι	stray	R	plate=ἀποτάξασθαι (call 93 follows; guillemet is the call glyph)
+table	553	eh-013	p0284.46	ᾧ παῖ	ὦ παῖ	ocr	?	breathing/accent of ὦ not resolvable; band letter D at line start
+table	554	eh-013	p0284.47	Θεάματα	θεάματα	ocr	?	case of θ in θεάματα not resolvable at this scan
+table	555	eh-013	p0284.48	ἑθεω-	ἐθεω-	ocr	R	plate=ἐθεω-
+table	556	eh-013	p0284.49	πολλῷ»	πολλῷ	stray	R	plate=πολλῷ (call 97 follows; guillemet is the call glyph)
+table	557	eh-013	p0284.49	Θεοειδέστερα	θεοειδέστερα	ocr	?	case of θ in θεοειδέστερα not resolvable at this scan
+table	558	eh-013	p0284.52	ᾧ	ὦ	ocr	?	breathing/accent of ὦ not resolvable
+table	559	eh-013	p0285.01	τελειστέρας	τελειοτέρας	ocr	R	plate=τελειοτέρας
+table	560	eh-013	p0285.01	καὶΑ	καὶ	stray	R	plate=καὶ (band letter A at the line end)
+doubts	561	eh-001	p0186.05	νοε-ραῖς	νοε-ραῖς ~ Calfa has + ἵ after this word	witness	P	
+doubts	562	eh-001	p0186.10	(ὁ	(ὁ ~ Calfa reads (nothing)	witness	P	
+doubts	563	eh-001	p0186.16	δύναμιν	δύναμιν ~ Calfa reads δύναμεν	witness	P	
+doubts	564	eh-001	p0186.20	δύναμιν·	δύναμιν· ~ Calfa reads ἂύναμιν·	witness	P	
+doubts	565	eh-001	p0186.27	ἱερῶς,	ἱερῶς, ~ Calfa has + ἵ·, after this word	witness	P	
+doubts	566	eh-001	p0186.29	θεουργικοὶτο,	θεουργικοὶ	witness	R	plate=θεουργικοὶ ((checked has the glued call: θεουργικοίτο,); Migne call 78 follows) [same word as the table row of this tag: not applied twice]
+doubts	567	eh-001	p0186.31	Σ Τίς	Τίς	witness	R	plate=Τίς ((stray Σ before it is band/junk; band letter C at the left edge)) [same word as the table row of this tag: not applied twice]
+doubts	568	eh-001	p0186.32	ἐξου-σιῶν,	ἐξου-σιῶν, ~ Calfa reads ἐξου.σῶν.	witness	P	
+doubts	569	eh-001	p0186.33	θείων	θείων ~ Calfa has + ε after this word	witness	P	
+doubts	570	eh-001	p0186.36	Χερουβὶμ	Χερουβὶμ ~ Calfa reads Χερουδίμ	witness	P	plate prints as checked
+doubts	571	eh-001	p0186.36	Ἑβραίων	Ἑβραίων ~ Calfa reads Ἐβραίω»	witness	P	plate prints as checked
+doubts	572	eh-001	p0186.37	διακόσμων	διακόσμων ~ Calfa reads διακόσμεον	witness	P	
+doubts	573	eh-001	p0186.43	πᾶσατ	πᾶσα	witness	R	plate=πᾶσα ((checked πάσατ); call 78 follows) [same word as the table row of this tag: not applied twice]
+doubts	574	eh-001	p0187.01	τε	τε ~ Calfa reads τ·	witness	P	
+doubts	575	eh-001	p0187.11	πληθυομένην,	πληθυομένην, ~ Calfa reads πληθυομένηνν,	witness	P	
+doubts	576	eh-001	p0187.14	θεμΒ τόν·	θεμι-	witness	R	plate=θεμι- ((checked has θεμB: the band letter B glued in)) [same word as the table row of this tag: not applied twice]
+doubts	577	eh-001	p0187.20	ἀποκλήρωσεν.	ἀποκλήρωσιν.	witness	R	plate=ἀποκλήρωσιν. ((checked ἀποκλήρωσεν.)) [same word as the table row of this tag: not applied twice]
+doubts	578	eh-001	p0187.24	ὡς	ὡς ~ Calfa reads κώς	witness	P	
+doubts	579	eh-001	p0187.25	ἐπικαλεσά-μενος.	ἐπικαλεσά-μενος. ~ Calfa has + ἔ ΙΗ. after this word	witness	P	
+doubts	580	eh-001	p0187.27	ἡ-Σ μῶν	ἡ-μῶν	witness	R	plate=ἡ-μῶν ((stray Σ in checked; band letter C at the line end)) [same word as the table row of this tag: not applied twice]
+doubts	581	eh-001	p0187.28	παραδόσεως,	παραδόσεως, ~ Calfa has + δ, after this word	witness	P	
+doubts	582	eh-001	p0187.38	ἱερᾶς	ἱερᾶς ~ Calfa reads Κερᾶς	witness	P	
+doubts	583	eh-001	p0187.45	ἀνέφικτον,	ἀνέφικτον, ~ Calfa reads ἀνέφικτο,	witness	P	
+doubts	584	eh-001	p0187.46	ἡμᾶς	ἡμᾶς ~ Calfa reads ἡμᾶςδ	witness	P	
+doubts	585	eh-001	p0188.01	Θεωσίς	Θεωσίς ~ Calfa reads θεωοίς	witness	P	
+doubts	586	eh-001	p0188.04	ἐνθέως	ἐνθέως ~ Calfa reads ἐνθόως	witness	P	
+doubts	587	eh-001	p0188.06	ἀποφοίτησις,	ἀποφοίτησις, ~ Calfa reads ἀποοφοίτησις,	witness	P	
+doubts	588	eh-001	p0188.12	Λέγωμε	Λέγωμεν	witness	R	plate=Λέγωμεν (call 86 follows; band letter B at the line start (checked lost the final letter)) [same word as the table row of this tag: not applied twice]
+doubts	589	eh-001	p0188.18	(οὐ	(οὐ ~ Calfa reads ὐδ	witness	P	plate prints as checked
+doubts	590	eh-001	p0188.18	ἔξωθεν	ἔξωθεν ~ Calfa reads ἕἔξωθεν	witness	P	plate prints as checked
+doubts	591	eh-001	p0188.26	ἁγιογράφοις	ἁγιογράφοις ~ Calfa reads ἀγιογμάφοις	witness	P	
+doubts	592	eh-001	p0188.31	ἐμυήθη-σαν.	ἐμυήθη-σαν. ~ Calfa reads ἐμυήθης σαν.	witness	P	
+doubts	593	eh-001	p0188.42	πλή-θει	πλή-θει ~ Calfa reads πλήει	witness	P	
+doubts	594	eh-001	p0188.43	ἀνθρωπίνοις	ἀνθρωπίνοις ~ Calfa reads ἐνθρωπίνοις	witness	P	
+doubts	595	eh-001	p0189.01	οὐ	οὐ ~ Calfa reads αὶ	witness	P	plate prints as checked
+doubts	596	eh-001	p0189.01	ἀνέρων	ἀνέρων ~ Calfa reads ἀνιάρων	witness	P	plate prints as checked
+doubts	597	eh-001	p0189.04	ἱεραρχία,	ἱεραρχία, ~ Calfa reads Κεραρχία,	witness	P	
+doubts	598	eh-001	p0189.05	τὰ	τὰ ~ Calfa reads πὰ	witness	P	
+doubts	599	eh-001	p0189.13	πεισθεὶς (ἀναμνῆσαι	πεισθεὶς (ἀναμνῆσαι ~ Calfa reads πεισθεὶςναμνῆσαι	witness	P	
+doubts	600	eh-001	p0189.16	Β	Β ~ Calfa reads (nothing)	witness	P	band letter, stays in checked, strip in GREEK-BANDS
+doubts	601	eh-002	p0196.07	σεβασμιωτάτων	σεβασμιωτάτων ~ Calfa reads σεβασμωτάτων	witness	P	
+doubts	602	eh-002	p0196.11	αὐτῷ	αὐτῷ ~ Calfa reads σὐτῷ	witness	P	
+doubts	603	eh-002	p0196.16	λήξεως	λήξεως ~ Calfa reads κήξεως	witness	P	
+doubts	604	eh-002	p0196.23	τὰ	τὸ	witness	R	plate=τὸ ((checked τὰ)) [same word as the table row of this tag: not applied twice]
+doubts	605	eh-002	p0196.33	ἑέτω»·	ἱέτω	witness	R	plate=ἱέτω (call 97 then a raised stop (breathing not resolvable)) [same word as the table row of this tag: not applied twice]
+doubts	606	eh-002	p0197.02	Αi.,ὺνε		witness	R	plate= ((nothing) Latin running head/section title: not Greek) [same word as the table row of this tag: not applied twice]
+doubts	607	eh-002	p0197.05	Ἀπίγνωσιν	ἐπίγνωσιν	witness	R	plate=ἐπίγνωσιν ((checked Ἀπίγνωσιν; first letter partly clipped on the plate, context 1 Tim 2:4)) [same word as the table row of this tag: not applied twice]
+doubts	608	eh-002	p0197.06	οἰκείας	οἰκείας ~ Calfa reads οκείας	witness	P	
+doubts	609	eh-002	p0197.11	ἔλαβον	ἔλαβον ~ Calfa reads ἄλαβον	witness	P	
+doubts	610	eh-002	p0197.15	Β	Β ~ Calfa reads (nothing)	witness	P	band letter
+doubts	611	eh-002	p0197.21	ἐκεί-νου	ἐκεί-νου ~ Calfa reads ἐκείοι	witness	P	
+doubts	612	eh-002	p0197.25	πα-ραλαβὼν	πα-ραλαβὼν ~ Calfa reads παΓαλαβὼν	witness	P	
+doubts	613	eh-002	p0197.26	ἐπώνυ-μον. Ὁ	ἐπώνυ-μον. Ὁ ~ Calfa reads ἐπώνυὉ	witness	P	
+doubts	614	eh-002	p0197.36	ὕμνον	ὕμνον ~ Calfa reads ὄμνον	witness	P	
+doubts	615	eh-002	p0198.05	πολιτείαν	πολιτείαν ~ Calfa reads πολιτείσν	witness	P	
+doubts	616	eh-002	p0198.23	συτῷ	οὕτῳ	witness	R	plate=οὕτῳ ((checked συτῷ)) [same word as the table row of this tag: not applied twice]
+doubts	617	eh-002	p0198.26	ἔλαιον.Ὁ	ἔλαιον.Ὁ ~ Calfa reads ἔλαιον.	witness	P	
+doubts	618	eh-002	p0198.30	ὕδωρ	ὕδωρ ~ Calfa reads ὕῦωρ	witness	P	
+doubts	619	eh-002	p0198.32	μύρου	μύρου ~ Calfa reads μύρο	witness	P	
+doubts	620	eh-002	p0199.01	προόδου,Α πάλιν	προόδου,Α πάλιν ~ Calfa reads προόδου, κάλιν	witness	P	band letter A glued in the line (strip via GREEK-BANDS)
+doubts	621	eh-002	p0199.05	μεταταττό-μενος.	μεταταττό-μενος. ~ Calfa has + Ι. after this word	witness	P	
+doubts	622	eh-003	p0199.08	α	α ~ Calfa reads (nothing)	witness	P	section mark, not Greek
+doubts	623	eh-003	p0199.13	εἶνονιζόμενα.Τί	εἰκονιζόμενα. Τί	witness	R	plate=εἰκονιζόμενα. Τί ((checked εἰνονιζόμενα.Τί)) [same word as the table row of this tag: not applied twice]
+doubts	624	eh-003	p0199.16	εὐζωϊαν	εὐζωϊαν ~ Calfa reads εὐζωναν	witness	P	
+doubts	625	eh-003	p0199.20	δ᾿	δ᾿ ~ Calfa reads ὴ σ´	witness	P	
+doubts	626	eh-003	p0199.22	ζωῆς	ζωῆς ~ Calfa reads ωῆς	witness	P	
+doubts	627	eh-003	p0199.30	ἀναβάσεσιν	ἀναβάσεσιν ~ Calfa reads ἀναβάσετιν	witness	P	
+doubts	628	eh-003	p0199.34	σα-φως	σα-φως ~ Calfa reads σαΚφῶς	witness	P	
+doubts	629	eh-003	p0199.35	ἱερὰ	ἱερὰ ~ Calfa reads ἐερὰ	witness	P	
+doubts	630	eh-003	p0199.39	μακ ριότητος	μακα-	witness	R	plate=μακα- ((checked lost the α: μακ ριότητος); band letter D at the line end) [same word as the table row of this tag: not applied twice]
+doubts	631	eh-003	p0199.40	ἔχου-σα	ἔχου-σα ~ Calfa reads ἔχουαα	witness	P	
+doubts	632	eh-003	p0199.43	Εἔτ᾿	Εἔτ᾿ ~ Calfa reads ΕΤτ´	witness	P	
+doubts	633	eh-003	p0200.01	Ααὐθαίρετος	Ααὐθαίρετος ~ Calfa reads αὐθαίρετος	witness	P	plate prints as checked
+doubts	634	eh-003	p0200.01	συμμύσασα	συμμύσασα ~ Calfa reads συμμύσασμα	witness	P	plate prints as checked
+doubts	635	eh-003	p0200.08	ἐπιχθειρήσοι,	ἐπιχθειρήσοι, ~ Calfa reads ἐπιχειρήσοι,	witness	P	plate prints as checked
+doubts	636	eh-003	p0200.08	μὲν	μὲν ~ Calfa reads μὴν	witness	P	plate prints as checked
+doubts	637	eh-003	p0200.10	οὐκ ἂν	οὐχ	doubt	R	plate=οὐχ ((χ clear; checked οὐκ))
+doubts	638	eh-003	p0200.19	προσιόντα	προσιόντα ~ Calfa reads προσιδντα	witness	P	
+doubts	639	eh-003	p0200.37	τάξει	τάξει ~ Calfa reads σάξει	witness	P	
+doubts	640	eh-003	p0200.41	δ᾿	δ᾿ ~ Calfa has + ἐ after this word	witness	P	
+doubts	641	eh-003	p0201.01	ἀλήθειαν	ἀλήθειαν ~ Calfa reads ὰἀλήθειαν	witness	P	plate prints as checked
+doubts	642	eh-003	p0201.01	καὶΑ	καὶΑ ~ Calfa reads κο	witness	P	plate prints as checked
+doubts	643	eh-003	p0201.02	θε-παραδότοις	θεο-παραδότοις	witness	R	plate=θεο-παραδότοις ((checked θε-)) [same word as the table row of this tag: not applied twice]
+doubts	644	eh-003	p0201.12	δυσμὰςΒ	δυσμὰςΒ ~ Calfa reads δυσμάς	witness	P	band letter B
+doubts	645	eh-003	p0201.17	βεοειδοῦς	θεοειδοῦς	witness	R	plate=θεοειδοῦς ((checked βεοειδοῦς)) [same word as the table row of this tag: not applied twice]
+doubts	646	eh-003	p0201.26	ἀνυπαρξίαες,	ἀνυπαρξίαις,	witness	R	plate=ἀνυπαρξίαις, ((checked ἀνυπαρξίαες,)) [same word as the table row of this tag: not applied twice]
+doubts	647	eh-003	p0201.27	θεσειδοῦς ἕξεως.ΟυΣ	θεοειδοῦς ἔξεως. Οὐ	witness	R	plate=θεοειδοῦς ἔξεως. Οὐ ((checked θεσειδοῦς; band letter C at the line end)) [same word as the table row of this tag: not applied twice]
+doubts	648	eh-003	p0201.30	πρὸς	πρὸς ~ Calfa reads Κπρὸς	witness	P	
+doubts	649	eh-003	p0201.45	ὑπεὰρ	ὑπὲρ	witness	R	plate=ὑπὲρ ((checked ὑπεὰρ)) [same word as the table row of this tag: not applied twice]
+doubts	650	eh-003	p0201.45	καὶνέτ Ακης	καὶ νί-	witness	R	plate=καὶ νί- ((checked καὶνέτ Ακης)) [same word as the table row of this tag: not applied twice]
+doubts	651	eh-003	p0202.03	σοφου-νομοθεσίαις,	σοφο-	witness	R	plate=σοφο- ((named doubt p0202.03; checked σοφου-)) [same word as the table row of this tag: not applied twice]
+doubts	652	eh-003	p0202.04	ἀγωνιεῖ-ται,	ἀγωνιεῖ-ται, ~ Calfa reads ἀγωνιεῖπαι,	witness	P	
+doubts	653	eh-003	p0202.07	ἴχνεσε	ἴχνεσι	doubt	R	plate=ἴχνεσι ((checked ἴχνεσε))
+doubts	654	eh-003	p0202.08	θεομεμήτοις	θεομιμήτοις	witness	R	plate=θεομιμήτοις ((checked θεομεμήτοις)) [same word as the table row of this tag: not applied twice]
+doubts	655	eh-003	p0202.14	ἀνυπαρξία»	ἀνυπαρξία	witness	R	plate=ἀνυπαρξία (call 51 follows (checked ἀνυπαρξία» with the call glyph)) [same word as the table row of this tag: not applied twice]
+doubts	656	eh-003	p0202.27	εὕρηκε	εὕρηκεν	doubt	R	plate=εὕρηκεν (call 51 follows (checked εὕρηκε))
+doubts	657	eh-003	p0202.33	Ἡ	Ἡ ~ Calfa reads Ὡ	witness	P	
+doubts	658	eh-003	p0202.37	ἐπι-Ο γνῶναι	ἐπι-γνῶναι	doubt	R	plate=ἐπι-γνῶναι ((checked ἐπι-Ο γνῶναι))
+doubts	659	eh-004	p0212.30	μερι-στὰς	μερι-στὰς ~ Calfa reads μεριστμςε	witness	P	
+doubts	660	eh-004	p0212.34	μεθέξεσινσ,	μεθέξεσιν	witness	R	plate=μεθέξεσιν (call 58 then comma (checked μεθέξεσινσ,)) [same word as the table row of this tag: not applied twice]
+doubts	661	eh-004	p0213.01	Εἰ Α	Εἰ	witness	R	plate=Εἰ (band letter A at the line end (checked Ei A with Latin letters)) [same word as the table row of this tag: not applied twice]
+doubts	662	eh-004	p0213.04	ἀτέλεστονv	ἀτέλεστον	witness	R	plate=ἀτέλεστον (call 61 follows (checked ἀτέλεστονν)) [same word as the table row of this tag: not applied twice]
+doubts	663	eh-004	p0213.19	θεω-ρίαν.	θεω-ρίαν. ~ Calfa has + Ι. after this word	witness	P	
+doubts	664	eh-004	p0213.21	εἴτουν κοινωνίας.	εἴτουν κοινωνίας. ~ Calfa reads εἴτοιν κοινωνία,.	witness	P	
+doubts	665	eh-004	p0213.22	ἱερὰν	ἱερὰν ~ Calfa reads ἐερὰν	witness	P	
+doubts	666	eh-004	p0213.27	ψαλμικὴν	ψαλμικὴν ~ Calfa reads ψαλμικὴνθ	witness	P	
+doubts	667	eh-004	p0213.30	ἱερᾶς	ἱερᾶς ~ Calfa reads ἐερᾶς	witness	P	
+doubts	668	eh-004	p0213.32	οἱ	οἱ ~ Calfa reads οἰἱ	witness	P	
+doubts	669	eh-004	p0213.37	ἱερεῦσεν	ἱερεῦσιν	witness	R	plate=ἱερεῦσιν ((checked ἱερεῦσεν)) [same word as the table row of this tag: not applied twice]
+doubts	670	eh-004	p0213.43	ἐπι-τελεῖται.Καὶ, νιψαμένων	ἐπι-τελεῖται. Καὶ,	doubt	R	plate=ἐπι-τελεῖται. Καὶ, ((space after the full stop; checked ἐπι-τελεῖται.Καὶ,))
+doubts	671	eh-004	p0213.48	ὑμνήσας,	ὑμνήσας, ~ Calfa reads ὑμνήσαςθ,	witness	P	
+doubts	672	eh-004	p0214.09	τά-ξει	τά-ξει ~ Calfa reads τάΚξει	witness	P	
+doubts	673	eh-004	p0214.12	συμβόλων	συμβόλων ~ Calfa reads συμβάλων	witness	P	
+doubts	674	eh-004	p0214.13	ὑπάρ-Βχει,	ὑπάρ-χει,	witness	R	plate=ὑπάρ-χει, ((checked ὑπάρ-Βχει,)) [same word as the table row of this tag: not applied twice]
+doubts	675	eh-004	p0214.17	παντελῆ	παντελῆ ~ Calfa reads παντελῆἵ	witness	P	
+doubts	676	eh-004	p0214.31	αὕτια,	αὕτια, ~ Calfa reads αἴτια,	witness	P	
+doubts	677	eh-004	p0214.32	νοητῶνΤʹ,	νοητῶν	witness	R	plate=νοητῶν (call 77 then comma (checked νοητῶνΤ', glued call)) [same word as the table row of this tag: not applied twice]
+doubts	678	eh-004	p0214.40	παντέρων,	πανιέρων	witness	R	plate=πανιέρων ((checked παντέρων)) [same word as the table row of this tag: not applied twice]
+doubts	679	eh-004	p0214.44	εὐο-σμ̓όντα,	εὐο-σμίς:	doubt	R	plate=εὐο-σμίς: (line ends «μετ᾿ εὐο-»; the checked row text εὐο-σμόντα, runs two lines together (see p0215.01))
+doubts	680	eh-004	p0215.01	τελειωτικῶςΑ	τελειωτικῶςΑ ~ Calfa reads τελειωτικῶς	witness	P	band letter A
+doubts	681	eh-004	p0215.02	ὑπὲρ	ὑπὲρ ~ Calfa reads ὁπὲρ	witness	P	
+doubts	682	eh-004	p0215.03	μαναριότης,	μακαριότης,	witness	R	plate=μακαριότης, ((checked μαναριότης,)) [same word as the table row of this tag: not applied twice]
+doubts	683	eh-004	p0215.06	γίγνεται·	γίγνεται· ~ Calfa reads γγνεται·	witness	P	
+doubts	684	eh-004	p0215.08	ὅλως	ὅλως ~ Calfa reads Ἐλως	witness	P	plate prints as checked
+doubts	685	eh-004	p0215.08	ταυτότητος·	ταυτότητος· ~ Calfa reads ταυτῥτητος·	witness	P	plate prints as checked
+doubts	686	eh-004	p0215.13	ἑνοειδῶς	ἑνοειδῶς ~ Calfa reads νοειδῶς	witness	P	plate prints as checked
+doubts	687	eh-004	p0215.13	συν-ἄγεται,	συν-ἄγεται, ~ Calfa reads συνάεται,	witness	P	plate prints as checked
+doubts	688	eh-004	p0215.16	ἱεραρχίαςΒ ἐπιστήμην	ἱεραρχίαςΒ ἐπιστήμην ~ Calfa reads ἱεραρχίας ἐπιστήμηνθ	witness	P	plate prints as checked
+doubts	689	eh-004	p0215.21	ποιησάμενος	ποιησάμενος ~ Calfa reads ποιησμενος	witness	P	
+doubts	690	eh-004	p0215.22	λό-γους,	λό-γους, ~ Calfa reads λόΚγους,	witness	P	
+doubts	691	eh-004	p0215.24	πέρας	πέρας ~ Calfa reads κέρας	witness	P	
+doubts	692	eh-004	p0215.26	δὲ	δὲ ~ Calfa reads (nothing)	witness	P	
+doubts	693	eh-004	p0215.30	ὄντων	ὄντων ~ Calfa reads ἑντων	witness	P	
+doubts	694	eh-004	p0215.31	νομικὴν	νομικὴν ~ Calfa reads νομοεὴν	witness	P	
+doubts	695	eh-004	p0215.33	κριτῶν	κριτῶν ~ Calfa reads κρττῶν	witness	P	plate prints as checked
+doubts	696	eh-004	p0215.33	ἱερέων	ἱερέων ~ Calfa reads ἠερέων	witness	P	plate prints as checked
+doubts	697	eh-004	p0215.34	σύνεσιν,	σύνεσιν, ~ Calfa reads σύνοσιν,	witness	P	
+doubts	698	eh-004	p0215.35	τῶν	τῶν ~ Calfa reads πῶν	witness	P	plate prints as checked
+doubts	699	eh-004	p0215.35	ἀκατάσειστον	ἀκατάσειστον ~ Calfa reads ἀκαεότενοτον	witness	P	plate prints as checked
+doubts	700	eh-004	p0215.36	ὑποθήκας,	ὑποθήκας, ~ Calfa reads ποθήκας,	witness	P	
+doubts	701	eh-004	p0215.37	ᾄσματα	ᾄσματα ~ Calfa reads μσματα	witness	P	plate prints as checked
+doubts	702	eh-004	p0215.37	ἐσομένων	ἐσομένων ~ Calfa reads ἀσομόνων	witness	P	plate prints as checked
+doubts	703	eh-004	p0215.38	Ἰησοῦ-θεουργίας,	Ἰησοῦθεουργίας	witness	R	plate=Ἰησοῦθεουργίας ((no hyphen: line ends Ἰησοῦ, next line θεουργίας call 92)) [same word as the table row of this tag: not applied twice]
+doubts	704	eh-004	p0215.39	θεοπαραδό-τους	θεοπαραδό-τους ~ Calfa reads θεοπαραδέτους	witness	P	
+doubts	705	eh-004	p0215.40	ἱερὰς διδασκα-λίας,	ἱερὰς διδασκα-λίας, ~ Calfa reads ἱράς διδασκα. λίας,	witness	P	
+doubts	706	eh-004	p0215.43	Ἰησοῦ	Ἰησοῦ ~ Calfa reads ησοῦ	witness	P	plate prints as checked
+doubts	707	eh-004	p0215.43	ὑφηγή-σατο,	ὑφηγή-σατο, ~ Calfa reads ὑφηγήατο,	witness	P	plate prints as checked
+doubts	708	eh-004	p0215.45	Ἡ	Ἡ ~ Calfa reads Ἐ	witness	P	
+doubts	709	eh-004	p0215.46	σνεοπὸν	σκοπὸν	witness	R	plate=σκοπὸν ((checked σνεοπὸν)) [same word as the table row of this tag: not applied twice]
+doubts	710	eh-005	p0216.03	ν.	ν. ~ Calfa reads (nothing)	witness	P	section mark § V.
+doubts	711	eh-005	p0216.07	θείων	θείων ~ Calfa reads βείων	witness	P	
+doubts	712	eh-005	p0216.11	Βἱερολογίᾳ	ἱερολογία	witness	R	plate=ἱερολογία ((checked Βιερολογία, band letter B glued)) [same word as the table row of this tag: not applied twice]
+doubts	713	eh-005	p0216.25	ούτων	Τούτων	witness	R	plate=Τούτων ((checked οὗτων)) [same word as the table row of this tag: not applied twice]
+doubts	714	eh-005	p0216.28	Ὁδούς	Ὁδούς ~ Calfa reads Ὀθούς	witness	P	
+doubts	715	eh-005	p0217.01	καὶΑ	καὶΑ ~ Calfa reads καὶ	witness	P	band letter A
+doubts	716	eh-005	p0217.09	ἀπαλλαγέντα· (φαίη	ἀπαλλαγέντα· (φαίη ~ Calfa reads ἀπαλλαγέντα·ίη	witness	P	plate prints as checked
+doubts	717	eh-005	p0217.15	ὑπόστασιν,	ὑπόστασιν, ~ Calfa reads ὑσόστασιν,	witness	P	
+doubts	718	eh-005	p0217.19	ἑεραρχικῶν	ἱεραρχικῶν	witness	R	plate=ἱεραρχικῶν ((checked ἑεραρχικῶν)) [same word as the table row of this tag: not applied twice]
+doubts	719	eh-005	p0217.23	ἐστὶν	ἐστὶν ~ Calfa reads κστὶν	witness	P	plate prints as checked
+doubts	720	eh-005	p0217.23	παντε-λῶς	παντε-λῶς ~ Calfa reads παντεκῶς	witness	P	plate prints as checked
+doubts	721	eh-005	p0217.27	παΣ τέρων	παν-	witness	R	plate=παν- ((checked παΣ τέρων; band letter C at the line end)) [same word as the table row of this tag: not applied twice]
+doubts	722	eh-005	p0217.36	ἔσται,	ἔσται, ~ Calfa reads Κσται,	witness	P	plate prints as checked
+doubts	723	eh-005	p0217.36	τοιοῦ-τός	τοιοῦ-τός ~ Calfa reads τοιοῦτές	witness	P	plate prints as checked
+doubts	724	eh-005	p0217.43	οἶδα	οἶδα ~ Calfa reads αῖδα	witness	P	
+doubts	725	eh-005	p0217.49	καὶ-λυπαθεστάτην	καὶ πο-λυπαθεστάτην	witness	R	plate=καὶ πο-λυπαθεστάτην ((checked καὶ-λυπαθεστάτην lost πο)) [same word as the table row of this tag: not applied twice]
+doubts	726	eh-005	p0218.01	ἀλλο-τρίοις	ἀλλο-τρίοις ~ Calfa reads ἄλλοτοίοις	witness	P	band letter A
+doubts	727	eh-005	p0218.02	ἐπιθυ-μοῦντες	ἐπιθυ-μοῦντες ~ Calfa reads ἐποθυμοῦντες	witness	P	
+doubts	728	eh-005	p0218.04	κυριώτερον	κυριώτερον ~ Calfa reads κἀυριώτερον	witness	P	
+doubts	729	eh-005	p0218.08	ὑπερνόσμιος	ὑπερκόσμιος	witness	R	plate=ὑπερκόσμιος ((checked ὑπερνόσμιος)) [same word as the table row of this tag: not applied twice]
+doubts	730	eh-005	p0218.15	ἀξέως Β	ἀξέως Β ~ Calfa reads ἀξίως	witness	P	band letter B
+doubts	731	eh-005	p0218.25	ἕξεως	ἕξεως ~ Calfa reads ἕξεω	witness	P	
+doubts	732	eh-005	p0218.30	Οἱ	Οἱ ~ Calfa reads Ο	witness	P	
+doubts	733	eh-005	p0218.37	καλοῦσιντ,	καλοῦσιν	witness	R	plate=καλοῦσιν (call 17 then comma (checked καλοῦσιντ, glued call)) [same word as the table row of this tag: not applied twice]
+doubts	734	eh-005	p0218.39	θεό-θεν	θεό-θεν ~ Calfa reads θεάθεν	witness	P	
+doubts	735	eh-005	p0219.01	ὑμνη-Α θείσης,	ὑμνη-Α θείσης, ~ Calfa reads ὑμνηθείσης,	witness	P	band letter A
+doubts	736	eh-005	p0219.02	προτίθσται κκαὶ	προτίθεται	witness	R	plate=προτίθεται ((checked προτίθεται κκαι: call 20 and καὶ run together)) [same word as the table row of this tag: not applied twice]
+doubts	737	eh-005	p0219.15	τῷ	τῷ ~ Calfa reads ρῷ	witness	P	
+doubts	738	eh-005	p0219.17	ἀνάρ-ῥησις	ἀνάρ-ῥησις ~ Calfa reads ἀνάῤὁησις	witness	P	
+doubts	739	eh-005	p0219.29	Ἔγνω γὰρ (ἔφη	Ἔγνω γὰρ (ἔφη ~ Calfa reads Ἔννω γὰρη	witness	P	
+doubts	740	eh-005	p0219.33	δὲ ἱερῶς	δὲ ἱερῶς ~ Calfa reads Εὲ μρῶς	witness	P	
+doubts	741	eh-006	p0220.07	ποιήσεται	ποιήσεται ~ Calfa reads ποιήστται	witness	P	
+doubts	742	eh-006	p0220.08	ἀκηλίδοτον	ἀκηλίδοτον ~ Calfa reads ἀκηλίδωτον	witness	?	ο or ω in ἀκηλίδωτον not resolvable (blurred glyph); patch to ἀκηλίδωτον as orthography
+doubts	743	eh-006	p0220.15	φανο-Βτέρας	φανο-τέρας	doubt	R	plate=φανο-τέρας ((checked φανο-Βτέρας: band letter B glued))
+doubts	744	eh-006	p0220.16	θοφανείας	θεοφανείας	witness	R	plate=θεοφανείας ((checked θοφανείας); band letter B at the line start) [same word as the table row of this tag: not applied twice]
+doubts	745	eh-006	p0220.18	ὁμοισειδῶν	ὁμοιοειδῶν	witness	R	plate=ὁμοιοειδῶν (call 34 follows (checked ὁμοισειδῶν)) [same word as the table row of this tag: not applied twice]
+doubts	746	eh-006	p0220.26	ἱεράρχης	ἱεράρχης ~ Calfa reads ἐεράρχης	witness	P	
+doubts	747	eh-006	p0220.34	ἱεραρχικὴν	ἱεραρχικὴν ~ Calfa reads ἐεραρχικὴν	witness	P	
+doubts	748	eh-006	p0220.40	ὑττερβασία,	ὑπερβασία,	witness	R	plate=ὑπερβασία, ((checked ὑττερβασία,)) [same word as the table row of this tag: not applied twice]
+doubts	749	eh-006	p0220.43	παραδέ-Δ δωκεν,	παραδέ-δωκεν,	doubt	R	plate=παραδέ-δωκεν, ((checked παραδέ-Δ δωκεν,))
+doubts	750	eh-006	p0221.01	εἰκό-Α τως	εἰκό-Α τως ~ Calfa reads εἰκότως	witness	P	band letter A
+doubts	751	eh-006	p0221.05	τὐθείας	εὐθείας	witness	R	plate=εὐθείας ((checked τύθείας)) [same word as the table row of this tag: not applied twice]
+doubts	752	eh-006	p0221.09	δὲ	δὲ ~ Calfa reads Δ	witness	P	
+doubts	753	eh-006	p0221.16	ἀλωβήτουπαΒ τελῶς	ἀλωβήτου παν-	witness	R	plate=ἀλωβήτου παν- ((checked ἀλωβήτουπαΒ τελῶς, band letter glued in)) [same word as the table row of this tag: not applied twice]
+doubts	754	eh-006	p0221.18	ὁμογενέσι	ὁμογενέσι ~ Calfa reads ῥμογενέσι	witness	P	
+doubts	755	eh-006	p0221.23	δὲ	δὲ ~ Calfa reads δὸ	witness	P	
+doubts	756	eh-006	p0221.29	ἑναγεστάτων	ἑναγεστάτων ~ Calfa reads ναγεστάτων	witness	P	
+doubts	757	eh-006	p0221.30	δείξασα	δείξασα ~ Calfa has + Ἑ after this word	witness	P	
+doubts	758	eh-006	p0221.31	ἱεραῖςΣ	ἱεραῖς	witness	R	plate=ἱεραῖς ((checked ἱεραῖςΣ; band letter C at the line end)) [same word as the table row of this tag: not applied twice]
+doubts	759	eh-006	p0221.36	ἑερουργίαις;	ἱερουργίαις;	witness	R	plate=ἱερουργίαις; ((checked ἑερουργίαις;, Greek question mark)) [same word as the table row of this tag: not applied twice]
+doubts	760	eh-006	p0221.38	ἐπὶ	ἐπὶ ~ Calfa reads πὶ	witness	P	
+doubts	761	eh-006	p0221.42	σεα-σμίαν	σεβα-σμίαν	witness	R	plate=σεβα-σμίαν ((checked σεα-σμίαν); band letter D at the line end) [same word as the table row of this tag: not applied twice]
+doubts	762	eh-006	p0221.47	ὕμνους	ὕμνους ~ Calfa reads ὄμνους	witness	P	
+doubts	763	eh-006	p0221.49	εἱ̓͂πας·	εἱ̓͂πας· ~ Calfa reads αἶπας·	witness	P	
+doubts	764	eh-006	p0222.01	ΑΕἶτα	Εἶτα	witness	R	plate=Εἶτα ((checked ΑΕῖτα; band letter A at the line start)) [same word as the table row of this tag: not applied twice]
+doubts	765	eh-006	p0222.05	θερότατα,	θειότατα,	witness	R	plate=θειότατα, ((checked θερότατα,)) [same word as the table row of this tag: not applied twice]
+doubts	766	eh-006	p0222.11	κρύφιον	κρύφιον ~ Calfa reads κρύφισν	witness	P	
+doubts	767	eh-006	p0222.23	αὐτὴν	αὐτὴν ~ Calfa has + ἑ after this word	witness	P	
+doubts	768	eh-006	p0222.25	ἐναρμονίως	ἐναρμονίως ~ Calfa reads ἐναρμονίπος	witness	P	
+doubts	769	eh-006	p0222.30	γίγνεται κατ᾿	γίγνεται κατ᾿ ~ Calfa reads γίγνεταινκατ´	witness	?	a small mark (comma-like stroke) stands between γίγνεται and κατ᾿; not resolvable at this scan; checked has none
+doubts	770	eh-006	p0222.31	μετέχοντας. Διαγράφει	μετέχοντας. Διαγράφει ~ Calfa reads μετέγοντας. Ἀιανράφει	witness	P	plate prints as checked
+doubts	771	eh-006	p0222.36	ἡμῶν	ἡμῶν ~ Calfa has + τ after this word	witness	P	
+doubts	772	eh-006	p0222.37	φύσιν	φύσιν ~ Calfa reads φύστν	witness	P	
+doubts	773	eh-006	p0222.41	δυνάμεν	δυνάμεν ~ Calfa reads δυνάμιν	witness	P	plate prints δυνάμεν (ε), as checked
+doubts	774	eh-006	p0223.01	Η	Η ~ Calfa reads Ἐ	witness	P	plate prints as checked
+doubts	775	eh-006	p0223.01	Α	Α ~ Calfa reads (nothing)	witness	P	plate prints as checked
+doubts	776	eh-006	p0223.15	τολμηυέον	τολμηυέον ~ Calfa reads τολμητέον	witness	?	the τ of τολμητέον is a blob (plate τολμη·έον); checked τολμηυέον is not a word: patch to τολμητέον
+doubts	777	eh-006	p0223.16	θεο-Β δέστατον,	θεοει-δέστατον	witness	R	plate=θεοει-δέστατον ((checked θεο-Β δέστατον; band letter B at the line end)) [same word as the table row of this tag: not applied twice]
+doubts	778	eh-006	p0223.27	χείρωνεύσεως ἐθελήσαντες,Σ	χείρω νεύσεως ἐθελήσαντες,	witness	R	plate=χείρω νεύσεως ἐθελήσαντες, ((checked χείρωνεύσεως …,Σ; band letter C at the line end)) [same word as the table row of this tag: not applied twice]
+doubts	779	eh-006	p0223.34	ὑμνήσουσι	ὑμνήσουσι ~ Calfa reads ὁμνήσουσι	witness	P	plate prints as checked
+doubts	780	eh-006	p0223.34	θεαρχίας	θεαρχίας ~ Calfa has + ἓ after this word	witness	P	plate prints as checked
+doubts	781	eh-007	p0236.36	sχνοΡsις σαpΙτις. Τσαῦτα		witness	R	plate= ((nothing) the Latin head SYNOPSIS CAPITIS is not Greek) [same word as the table row of this tag: not applied twice]
+doubts	782	eh-007	p0236.45	ἀναχθησόμεθα.	ἀναχθησόμεθα. ~ Calfa has + Η after this word	witness	P	
+doubts	783	eh-007	p0237.01	τελετῆς	τελετῆς ~ Calfa reads ταλετῆς	witness	P	
+doubts	784	eh-007	p0237.02	ἀτε-λειώτεν	ἀτε-λειώτεν ~ Calfa reads ἀτελειώτεωων	witness	P	
+doubts	785	eh-007	p0237.05	περιαγωγῆς,	περιαγωγῆς, ~ Calfa reads τεριαγωγῆς,	witness	P	
+doubts	786	eh-007	p0237.06	τῶν	τῶν ~ Calfa reads Κτῶν	witness	P	
+doubts	787	eh-007	p0237.13	τελεσιουρ-γίαν	τελεσιουρ-γίαν ~ Calfa has + Κ. after this word	witness	P	
+doubts	788	eh-007	p0237.16	Ἡ	Ἡ ~ Calfa reads Ἐ	witness	P	plate prints as checked
+doubts	789	eh-007	p0237.16	ταύτηςΒ	ταύτηςΒ ~ Calfa reads ταύτης	witness	P	plate prints as checked
+doubts	790	eh-007	p0237.18	Ἱερῶς	Ἱερῶς ~ Calfa reads ερῶς	witness	P	
+doubts	791	eh-007	p0237.34	γραφόμενον (εἰ θέμις	γραφόμενον	witness	P	space between call 73 and the parenthesis: (εἰ θέμις as checked
+doubts	792	eh-007	p0237.41	Ἴνδαλμα.	Ἴνδαλμα. ~ Calfa reads Γνδαλμα.	witness	P	
+doubts	793	eh-007	p0237.42	γραφεῖς	γραφεῖς	doubt	R	plate=γραφεῖς (call 82 follows (checked γραφεῖθ))
+doubts	794	eh-007	p0237.46	Ε κλησίας	Ἐκ-	witness	R	plate=Ἐκ- ((checked Ε κλησίας; band letter D at the line end)) [same word as the table row of this tag: not applied twice]
+doubts	795	eh-007	p0237.48	τὸ	τὸ ~ Calfa reads ὸ	witness	P	
+doubts	796	eh-007	p0237.50	ἀρχέτυπον	ἀρχέτυπον ~ Calfa reads ἀρχέτοπον	witness	P	
+doubts	797	eh-007	p0237.51	μόνον	μόνον ~ Calfa reads μάνον	witness	P	
+doubts	798	eh-007	p0238.01	Αἀλλ᾿	ἀλλ᾿	witness	R	plate=ἀλλ᾿ ((checked Αάλλ᾿; band letter A at the line start)) [same word as the table row of this tag: not applied twice]
+doubts	799	eh-007	p0238.01	αὐτοὶ	αὐτοὶ ~ Calfa reads αὐτοὴ	witness	P	plate prints as checked
+doubts	800	eh-007	p0238.05	θεο-μιμήτως	θεο-μιμήτως ~ Calfa reads θειομιμήτως	witness	P	
+doubts	801	eh-007	p0238.08	εὐῶδες	εὐῶδες ~ Calfa reads ο εὐῶδας	witness	P	
+doubts	802	eh-007	p0238.09	ἐπιστρέφεται,	ἐπιστρέφεται, ~ Calfa reads ἐπιστβέφεται,	witness	P	
+doubts	803	eh-007	p0238.10	ἀνυπόνριτον. Β Φέρε	ἀνυπόκριτον.	witness	R	plate=ἀνυπόκριτον. ((checked ἀνυπόνριτον. B Φέρε: debris; the page then has Latin notes)) [same word as the table row of this tag: not applied twice]
+doubts	804	eh-007	p0238.14	θεώμενοι	θεώμενοι ~ Calfa reads θεώμενυε	witness	P	
+doubts	805	eh-007	p0238.15	ἀποστίλβουσαν	ἀποστίλβουσαν ~ Calfa reads ἀποστλβουσαν	witness	P	
+doubts	806	eh-007	p0238.17	τελετουρ-γία	τελετουρ-γία ~ Calfa reads τελετουργίαδ	witness	P	
+doubts	807	eh-007	p0238.23	νοητοῦ,	νοητοῦ, ~ Calfa has + Ἰ, after this word	witness	P	
+doubts	808	eh-007	p0238.26	ὑφειμένον	ὑφειμένον ~ Calfa reads φειμένον	witness	P	plate prints as checked
+doubts	809	eh-007	p0238.26	ὁμοίω	ὁμοίω ~ Calfa reads ὁμοίως	witness	P	plate prints as checked
+doubts	810	eh-007	p0238.30	κατ᾿	κατ᾿ ~ Calfa reads καε	witness	P	
+doubts	811	eh-007	p0238.37	διακσμή-σεσι	διακσμή-σεσι ~ Calfa reads διακοσμήσεσι	witness	P	
+doubts	812	eh-007	p0238.45	ᾠδαὶ	ᾠδαὶ ~ Calfa reads ψδαὶ	witness	P	
+doubts	813	eh-007	p0239.01	προς	προς ~ Calfa reads τρος	witness	P	plate prints as checked
+doubts	814	eh-007	p0239.01	Α	Α ~ Calfa reads (nothing)	witness	P	plate prints as checked
+doubts	815	eh-007	p0239.04	θεοειδοῦς	θεοειδοῦς ~ Calfa reads θεοάιδοῦς	witness	P	
+doubts	816	eh-007	p0239.07	θεό-μιμήτως	θεό-μιμήτως ~ Calfa reads θεὸμεμήτως	witness	P	
+doubts	817	eh-007	p0239.15	ἐστιῶσι	ἐστιῶσι ~ Calfa reads ἐστεῶσι	witness	P	plate prints as checked
+doubts	818	eh-007	p0239.15	παν-τέρους,	παν-ἱέρους	witness	R	plate=παν-ἱέρους (call 98 on ἱέρους (checked παν-τέρους): named doubt p0239.15) [same word as the table row of this tag: not applied twice]
+doubts	819	eh-007	p0239.16	ἀπ-πληροῦσαι	ἀπο-πληροῦσαι	witness	R	plate=ἀπο-πληροῦσαι ((checked ἀπ-πληροῦσαι)) [same word as the table row of this tag: not applied twice]
+doubts	820	eh-007	p0239.17	ἑνοειδὲς	ἑνοειδὲς ~ Calfa reads ἑνοειδὰς	witness	P	plate prints as checked
+doubts	821	eh-007	p0239.17	ἑνοποιοῦ-α Τὲ	ἑνοποιοῦ-α Τὲ ~ Calfa reads ἐνοποιοῦσαι. Τί	witness	P	plate prints as checked
+doubts	822	eh-007	p0239.22	τελετουργία»,	τελετουργία	witness	R	plate=τελετουργία (call 99 then comma (checked τελετουργία»,)) [same word as the table row of this tag: not applied twice]
+doubts	823	eh-007	p0239.22	ἱε-ροῖς,	ἱε-ροῖς	witness	?	a stop follows ροῖς (call 100 before it); comma vs full stop not resolvable at 133 ppi; checked keeps the comma
+doubts	824	eh-007	p0239.28	ἱεράρχην	ἱεράρχην ~ Calfa reads ἱαράρχην	witness	P	
+doubts	825	eh-007	p0239.29	περικεκαλυμμένον ἔχοντα	περικεκαλυμμένον ἔχοντα ~ Calfa reads περοιεκαλυμμένον ἱχοντα	witness	P	plate prints as checked
+doubts	826	eh-007	p0239.40	τεΝ	τε	witness	R	plate=τε ((checked τεN: stray after the word; band letter I at the right)) [same word as the table row of this tag: not applied twice]
+doubts	827	eh-008	p0240.01	πληροῦσθαι	πληροῦσθαι ~ Calfa reads πληροῦσοαι	witness	P	plate prints as checked
+doubts	828	eh-008	p0240.01	μύρου συμβολιὴ	μύρου συμβολικὴ	doubt	R	plate=μύρου συμβολικὴ (band letter A at the line start;  (checked μύρου συμβολὴ))
+doubts	829	eh-008	p0240.05	ἀναδι-δόντα	ἀναδι-δόντα ~ Calfa reads ἀναδόντα	witness	P	
+doubts	830	eh-008	p0240.06	εὐπα-θῶς	εὐπα-θῶς ~ Calfa reads εὐπο.-θῶς	witness	P	
+doubts	831	eh-008	p0240.07	ἀντιλήψεων	ἀντιλήψεων ~ Calfa reads ἀνγιλήψεων	witness	P	
+doubts	832	eh-008	p0240.09	δια-δόσεων. νς Ἔστι	δια-δόσεων.	doubt	P	no debris on checked lines 9-10 (δια- / δόσεων.); the νς Ἔστι debris is the stray row at p0240.11
+doubts	833	eh-008	p0240.12	οὐ-σίαις,	οὐ-σίαις, ~ Calfa reads ολσίαις,	witness	P	
+doubts	834	eh-008	p0240.14	ἐκφαίνει	ἐκφαίνει ~ Calfa reads ἐκφαίνεε	witness	P	
+doubts	835	eh-008	p0240.19	ὑπτερτάτην	ὑπτερτάτην ~ Calfa reads ὑπερτάτην	witness	P	
+doubts	836	eh-008	p0240.24	μα-καριωτάτοις	μα-καριωτάτοις ~ Calfa reads μακαριμωτάτοις	witness	P	
+doubts	837	eh-008	p0240.27	αἰ-σθητῶς	αἰ-σθητῶς ~ Calfa reads αἱς σθητῶς	witness	P	
+doubts	838	eh-008	p0240.36	ἐν τοῖς	ἐν τοῖς ~ Calfa reads ἐκν τολς	witness	P	
+doubts	839	eh-008	p0240.43	ἀϋλοτάταιςὄψεσι	ἀϋλοτάτοις	witness	R	plate=ἀϋλοτάτοις (call 14 then ὄψεσι (checked ἀϋλοτάταισὄψεσι)) [same word as the table row of this tag: not applied twice]
+doubts	840	eh-008	p0240.44	ὀψόμεθα.	ὀψόμεθα. ~ Calfa reads ἀψόμεθα.	witness	P	
+doubts	841	eh-008	p0241.01	πολύπουνΑ ἐκφαντορικόν	πολύπουνΑ ἐκφαντορικόν ~ Calfa reads πολύπουν αωαντορικόν	witness	P	plate prints as checked
+doubts	842	eh-008	p0241.11	διάπλα-σιν	διάπλα-σιν ~ Calfa reads διάπλααιν	witness	P	
+doubts	843	eh-008	p0241.17	μόνοις	μόνοις ~ Calfa reads μένοις	witness	P	
+doubts	844	eh-008	p0241.19	νοήσεων	νοήσεων ~ Calfa has + ἐ after this word	witness	P	
+doubts	845	eh-008	p0241.22	ζωὴν,	ζωὴν, ~ Calfa reads ζωλν,	witness	P	
+doubts	846	eh-008	p0241.30	ὑπερζέοντος.	ὑπερζέοντος. ~ Calfa has + Χ after this word	witness	P	
+doubts	847	eh-008	p0241.32	σεραφὶμ ἐμπρησταὶ	σεραφὶμ ἐμπρησταὶ ~ Calfa reads σεοαφὶμ ἐμπμησταὶ	witness	P	plate prints as checked
+doubts	848	eh-008	p0241.36	ἔχουσι	ἔχουσι ~ Calfa reads ἐχουόι	witness	P	plate prints as checked
+doubts	849	eh-008	p0241.36	δραστικ τέρων	δραστικ τέρων ~ Calfa reads δραστικωτάρων	witness	P	plate prints as checked
+doubts	850	eh-008	p0241.39	ἕκφανσιν	ἕκφανσιν ~ Calfa reads ὅκφανσιν	witness	P	
+doubts	851	eh-008	p0241.40	θειοτάτας	θειοτάτας ~ Calfa reads θειστάτας	witness	P	
+doubts	852	eh-008	p0242.01	Ατάξις,	τάξις,	witness	R	plate=τάξις, ((checked Ατάξις,; band letter A at the line start)) [same word as the table row of this tag: not applied twice]
+doubts	853	eh-008	p0242.01	τι,	τὸν	witness	M	plate prints τι (τὶ) then a call glyph (99) and θεαρχικώτατον: misprint for τὸν; ruled/ hand-set to τι as printed
+doubts	854	eh-008	p0242.02	κατεληλυυότα·	κατεληλυνότα·	witness	R	plate=κατεληλυνότα· ((ν, not υ; checked κατεληλυυότα): Migne misprint for κατεληλυθότα, see table M row) [same word as the table row of this tag: not applied twice]
+doubts	855	eh-008	p0242.03	ὑφύντα	ὑφύντα ~ Calfa reads ὑφεντα	witness	?	a narrow ι-like glyph (ὑφ?ντα); checked ὑφύντα is not a word: patch to ὑφέντα as orthography
+doubts	856	eh-008	p0242.03	ἀγα-θότητα,	ἀγα-θότητα, ~ Calfa reads ἀγο. ότητα,	witness	P	plate prints as checked
+doubts	857	eh-008	p0242.04	αὐτοῦ	αὐτοῦ ~ Calfa has + ἠ after this word	witness	P	
+doubts	858	eh-008	p0242.08	συμβόλων	συμβόλων ~ Calfa reads συμβἄλων	witness	P	
+doubts	859	eh-008	p0242.13	ὑποδεικνύουσα,	ὑποδεικνύουσα, ~ Calfa reads ποδεικνύουσα Ῥ,	witness	P	
+doubts	860	eh-008	p0242.14	ὄντα	ὄντα ~ Calfa has + ν after this word	witness	P	
+doubts	861	eh-008	p0242.16	ΒΔιὸ	Διὸ	witness	R	plate=Διὸ ((checked ΒΔιὸ: band letter B at the line start)) [same word as the table row of this tag: not applied twice]
+doubts	862	eh-008	p0242.20	ὄψιν	ὄψιν ~ Calfa reads θψιν ο	witness	P	
+doubts	863	eh-008	p0242.22	ὑπὲρ	ὑπὲρ ~ Calfa reads ὁπὲρ	witness	P	
+doubts	864	eh-008	p0242.32	συμβόλων	συμβόλων ~ Calfa reads συμόόλων	witness	P	
+doubts	865	eh-008	p0242.34	οὐσιώδους	οὐσιώδους ~ Calfa reads οὐσώδους	witness	P	
+doubts	866	eh-008	p0242.37	ἱερὰν	ἱερὰν ~ Calfa reads ερὴν	witness	P	
+doubts	867	eh-008	p0242.47	θυσιαστήριον (ἐν	θυσιαστήριον (ἐν ~ Calfa reads θυσιαστήριον(ν	witness	P	parenthesis opened here «(ἐν ᾧ» as checked; it closes at p0243.01 after ἁγιάζεται
+doubts	868	eh-008	p0243.01	Α	Α ~ Calfa reads (nothing)	witness	P	band letter A; p0243.01 plate ἁγιάζεται) πρὸς αὐτοῦ: the closing ) is here, not at p0243.06
+doubts	869	eh-008	p0243.03	ὑπὲρ	ὑπὲρ ~ Calfa reads ὄ ὃπὴρ	witness	P	
+doubts	870	eh-008	p0243.04	πάσης	πάσης ~ Calfa reads κάσης	witness	P	
+doubts	871	eh-008	p0243.05	λτελουμένων	τελουμένων	witness	R	plate=τελουμένων ((checked λτελουμένων; call 40 stands before the word)) [same word as the table row of this tag: not applied twice]
+doubts	872	eh-008	p0243.06	Ὅθεν,	Ὅθεν, ~ Calfa reads θεν,	witness	P	p0243.06 plate «διαβαινόντων.» full stop and Ὅθεν after it, no closing parenthesis there
+doubts	873	eh-008	p0243.08	πάνσεμνον	πάνσεμνον ~ Calfa reads πάνοεμνον	witness	P	
+doubts	874	eh-008	p0243.16	Β	Β ~ Calfa reads (nothing)	witness	P	band letter B
+doubts	875	eh-008	p0243.17	Αἰνεῖτε	Αἰνεῖτε ~ Calfa reads Ανεῖτε	witness	P	
+doubts	876	eh-008	p0243.18	ἱερᾶς	ἱερᾶς ~ Calfa reads ἐερᾶς	witness	P	
+doubts	877	eh-008	p0243.22	Θεαρχι-κὰς	θεαρχι-κὰς	doubt	R	plate=θεαρχι-κὰς (lowercase, call 43 follows (checked Θεαρχι-κὰς))
+doubts	878	eh-009	p0250.27	ΣΑΡΥΤ iΠερὶ		witness	R	plate= ((nothing) CAPUT V. is a Latin head, not Greek) [same word as the table row of this tag: not applied twice]
+doubts	879	eh-009	p0250.29	τελειώσεων.	τελειώσεων. ~ Calfa reads τελειώσεωμ	witness	P	
+doubts	880	eh-009	p0250.35	διακόσμη-σις,	διακόσμη-σις, ~ Calfa reads διακάσμησις,	witness	P	
+doubts	881	eh-009	p0251.01	ἐν	ἐν ~ Calfa reads ἔΙ νν	witness	P	plate prints as checked
+doubts	882	eh-009	p0251.01	ἑσραρχίαις, ὡςΑς ο,	ἱεραρχίαις, ὡς,	witness	R	plate=ἱεραρχίαις, ὡς, ((checked ἐσραρχίαις, ὡςΑς ο,)) [same word as the table row of this tag: not applied twice]
+doubts	883	eh-009	p0251.04	θειοτάτας	θειοτάτας ~ Calfa reads θειοστάτας	witness	P	
+doubts	884	eh-009	p0251.06	ἱερῶς	ἱερῶς ~ Calfa reads ἐερῶς	witness	P	
+doubts	885	eh-009	p0251.10	θεο-μίμητον	θεο-μίμητον ~ Calfa reads θεομέμητον	witness	P	
+doubts	886	eh-009	p0251.12	Θεὸν	Θεὸν ~ Calfa reads Θεδν	witness	P	plate prints capital Θεὸν
+doubts	887	eh-009	p0251.13	ἱερὰςΒ	ἱερὰςΒ ~ Calfa reads ἱερὰς	witness	P	band letter
+doubts	888	eh-009	p0251.17	Αἱ	Αἱ ~ Calfa reads Λἰ	witness	P	
+doubts	889	eh-009	p0251.18	ἱερῶς	ἱερῶς ~ Calfa reads ἐερῶς	witness	P	
+doubts	890	eh-009	p0251.26	τύ-σοις	τύ-ποις	witness	R	plate=τύ-ποις ((checked τύ-σοις)) [same word as the table row of this tag: not applied twice]
+doubts	891	eh-009	p0251.28	ὄψεσινΣ	ὄψεσιν	witness	R	plate=ὄψεσιν ((checked ὄψεσινΣ; band/stray after it)) [same word as the table row of this tag: not applied twice]
+doubts	892	eh-009	p0251.37	Τελούμενοι	Τελούμενοι ~ Calfa reads Τελούμενοιἓ	witness	P	
+doubts	893	eh-009	p0251.43	νοε-ραῖς	νοε-ραῖς ~ Calfa has + δὶ after this word	witness	P	
+doubts	894	eh-009	p0252.03	κοινω-Ἡ	κοινω-νίας. Ἡ	witness	R	plate=κοινω- / νίας. Ἡ: line 3 ends κοινω-, plate line 4 begins νίας. Ἡ μὲν οὖν; Kraken lost νίας.; hand-applied to ruled/ line 4
+doubts	895	eh-009	p0252.09	Βοἰκείων	οἰκείων	witness	R	plate=οἰκείων ((checked Βοἰκείων: band letter B at the line start)) [same word as the table row of this tag: not applied twice]
+doubts	896	eh-009	p0252.09	τελείωσιν.	τελείωσιν. ~ Calfa reads τελείωόιν.	witness	P	plate prints as checked
+doubts	897	eh-009	p0252.11	δὲ,	δὲ, ~ Calfa reads ἅ,	witness	P	
+doubts	898	eh-009	p0252.12	ἀκρο-τάτῃ	ἀκρο-τάτῃ ~ Calfa reads ἀαροτάτῃ	witness	P	
+doubts	899	eh-009	p0252.15	Ἡ δὲ	Ἡ δὲ ~ Calfa reads ὲ	witness	P	
+doubts	900	eh-009	p0252.19	θεω-ρὸς,	θεω-ρὸς, ~ Calfa reads θεαρὸς,	witness	P	
+doubts	901	eh-009	p0252.27	τελεσιουργεῖται.	τελεσιουργεῖται. ~ Calfa reads τελεσίσυργεῖται.	witness	P	
+doubts	902	eh-009	p0252.28	ἱερατικὴν	ἱερατικὴν ~ Calfa reads ἑερατικὴν	witness	P	
+doubts	903	eh-009	p0252.32	διὰ	διὰ ~ Calfa reads σιὰ	witness	P	
+doubts	904	eh-009	p0252.33	αἰσθητὰς	αἰσθητὰς ~ Calfa reads αἰὸβητὰς	witness	P	
+doubts	905	eh-009	p0252.37	ἵδρυσις,	ἵδρυσις, ~ Calfa reads ἶρυσις,	witness	P	
+doubts	906	eh-009	p0252.43	εοπτικῶν	Θεοπτικῶν	witness	R	plate=Θεοπτικῶν (capital Θ (checked εοπτικῶν lost the Θ)) [same word as the table row of this tag: not applied twice]
+doubts	907	eh-009	p0252.44	αὐτῶν ἑερῶς ἐπο-πτευθέντα	αὐτῶν ἑερῶς ἐπο-πτευθέντα ~ Calfa reads σὐτῶν ἰερῶς ἐποπτειθεντα	witness	P	
+doubts	908	eh-009	p0253.01	ἱεραρΑ καὶ	ἱεραρχι-	witness	R	plate=ἱεραρχι- ((checked ἱεραρΑ καὶ: line 1 ends ἱεραρχι- with band letter A, line 2 begins κὰ τῶν μετ᾿ ἐπιστήμης): named doubt p0253.01-02) [same word as the table row of this tag: not applied twice]
+doubts	909	eh-009	p0253.04	προσειλη-φότων·	προσειλη-φότων· ~ Calfa reads προσειληφόταν·	witness	P	
+doubts	910	eh-009	p0253.08	ε Οὐκοῦν	Οὐκοῦν	witness	P	see table row: stray ε line emptied
+doubts	911	eh-009	p0253.09	μὲν	μὲν ~ Calfa reads μὴν	witness	P	
+doubts	912	eh-009	p0253.11	ἀποτελεῖται	ἀποτελεῖται ~ Calfa reads ἀποτελεῖταιδ	witness	P	
+doubts	913	eh-009	p0253.15	δὲ	δὲ ~ Calfa reads ὲ	witness	P	
+doubts	914	eh-009	p0253.21	ἀπο-τελοῦσαι	ἀπο-τελοῦσαι ~ Calfa reads ἀποσελοῦσαι	witness	P	
+doubts	915	eh-009	p0253.28	συμ-βόλων·	συμ-βόλων· ~ Calfa reads συμββλων·	witness	P	
+doubts	916	eh-009	p0253.29	οὐδὲ	οὐδὲ ~ Calfa reads σὐδὲ	witness	P	
+doubts	917	eh-009	p0253.31	ἱεραρχικῶν	ἱεραρχικῶν ~ Calfa has + ὃ after this word	witness	P	
+doubts	918	eh-009	p0253.34	τῶν	τῶν ~ Calfa reads ἐῶν	witness	P	
+doubts	919	eh-009	p0253.36	Ἔστιν οὖν	Ἔστιν οὖν ~ Calfa reads Ἐαιιν οδν	witness	P	
+doubts	920	eh-009	p0253.38	τελετουργοῦσαʃ,	τελετουργοῦσα	witness	R	plate=τελετουργοῦσα (call 61 then comma (checked τελετουργοῦσαʃ, glued call)) [same word as the table row of this tag: not applied twice]
+doubts	921	eh-009	p0253.41	δυνάμεις.	δυνάμεις. ~ Calfa reads ὅυνάμεις.	witness	P	
+doubts	922	eh-009	p0253.42	τελετῶν	τελετῶν ~ Calfa reads τελττῶν	witness	P	
+doubts	923	eh-009	p0253.45	ὑποδεικνύουσα	ὑποδεικνύουσα ~ Calfa reads ὑποδεικνύουσ	witness	P	
+doubts	924	eh-009	p0253.48	ἱεράρχηνδὲ ἀναπεαπουσα	ἱεράρχην	witness	R	plate=ἱεράρχην (call 64 δὲ ἀναπέμπουσα (checked ἱεράρχηνδὲ ἀναπεαπουσα)) [same word as the table row of this tag: not applied twice]
+doubts	925	eh-009	p0254.01	ἐφιαμένους.	ἐφιεμένους.	witness	R	plate=ἐφιεμένους. ((checked ἐφιαμένους.; band letter A at the line start)) [same word as the table row of this tag: not applied twice]
+doubts	926	eh-009	p0254.03	πρὸ	πρὸ ~ Calfa reads ποὸδ	witness	P	
+doubts	927	eh-009	p0254.12	ἐγνελευόμενοι	ἐγκελευόμενοι	witness	R	plate=ἐγκελευόμενοι ((checked ἐγνελευόμενοι)) [same word as the table row of this tag: not applied twice]
+doubts	928	eh-009	p0254.15	μετα-Βταχθῆναι.Καθαρτικὴ	μετα-ταχθῆναι. Καθαρτικὴ	doubt	R	plate=μετα-ταχθῆναι. Καθαρτικὴ ((checked μετα-Βταχθῆναι.Καθαρτικὴ; band letter B))
+doubts	929	eh-009	p0254.20	προσέτι	προσέτι ~ Calfa reads προσίτι	witness	P	
+doubts	930	eh-009	p0254.29	Δέδεικται	Δέδεικται ~ Calfa reads Λέδεικται	witness	P	band letter C
+doubts	931	eh-009	p0254.51	ἱεραρ-χικὴ	ἱεραρ-χικὴ ~ Calfa reads ἰεραρχκὴ	witness	P	
+doubts	932	eh-009	p0255.01	ὑποδεικνῦσα	ὑποδεικνῦσα ~ Calfa reads ὑποδεικνῶσα	witness	P	
+doubts	933	eh-009	p0255.02	αμ-γέσι	ἀμι-γέσι	witness	R	plate=ἀμι-γέσι ((checked αμ-γέσι)) [same word as the table row of this tag: not applied twice]
+doubts	934	eh-009	p0255.07	τελειώσεις.	τελειώσεις. ~ Calfa has + Π. after this word	witness	P	
+doubts	935	eh-010	p0255.23	δὲ	δὲ ~ Calfa reads ἄὲ	witness	P	
+doubts	936	eh-010	p0255.25	γέγνεται,	γίγνεται,	witness	R	plate=γίγνεται, ((checked γέγνεται,)) [same word as the table row of this tag: not applied twice]
+doubts	937	eh-010	p0255.26	καὶΣ	καὶ	witness	R	plate=καὶ ((checked καὶΣ; band letter C at the line end)) [same word as the table row of this tag: not applied twice]
+doubts	938	eh-010	p0255.28	ἑερατικῶν	ἱερατικῶν	doubt	R	plate=ἱερατικῶν ((checked ἐερατικῶν))
+doubts	939	eh-010	p0255.29	i.ο.		witness	R	plate= ((nothing) Cordier's page number 510) [same word as the table row of this tag: not applied twice]
+doubts	940	eh-010	p0255.35	τελειωτικὸς	τελειωτικὸς ~ Calfa reads τελεμωτικὸς	witness	P	
+doubts	941	eh-010	p0255.39	λ-τουργῶν	λει-τουργῶν	witness	R	plate=λει-τουργῶν ((checked λ-τουργῶν)) [same word as the table row of this tag: not applied twice]
+doubts	942	eh-010	p0255.49	θεοειδεῖςτ νόας.	θεοειδεῖς	witness	R	plate=θεοειδεῖς (call 74 then νόας. (checked θεοειδεῖστ)) [same word as the table row of this tag: not applied twice]
+doubts	943	eh-010	p0256.01	δὲ	δὲ ~ Calfa reads ἄὲ	witness	P	plate prints as checked
+doubts	944	eh-010	p0256.01	ἐπίθεσις	ἐπίθεσις ~ Calfa reads ἐίδεσις	witness	P	plate prints as checked
+doubts	945	eh-010	p0256.01	μὲν	μὲν ~ Calfa reads μὸν	witness	P	plate prints as checked
+doubts	946	eh-010	p0256.02	ὑφ᾿	ὑφ᾿ ~ Calfa reads ὀφ´	witness	P	
+doubts	947	eh-010	p0256.03	ἑεροὶ περιέπονται	ἱεροὶ περιέπονται	witness	R	plate=ἱεροὶ περιέπονται ((checked ἐεροὶ)) [same word as the table row of this tag: not applied twice]
+doubts	948	eh-010	p0256.05	δὲ	δὲ ~ Calfa reads ἄὲ	witness	P	
+doubts	949	eh-010	p0256.06	ἱερατικὰς	ἱερατικὰς ~ Calfa reads ἔερατικμς	witness	P	
+doubts	950	eh-010	p0256.09	δὲ	δὲ ~ Calfa reads ὲ	witness	P	plate prints as checked
+doubts	951	eh-010	p0256.09	ἁπασῶν	ἁπασῶν ~ Calfa reads ἁπαοῶν	witness	P	plate prints as checked
+doubts	952	eh-010	p0256.11	εἰς	εἰς ~ Calfa reads εἰ	witness	P	plate prints as checked
+doubts	953	eh-010	p0256.11	ἀνδρικὴν	ἀνδρικὴν ~ Calfa reads ἀνδρικὴς	witness	P	plate prints as checked
+doubts	954	eh-010	p0256.14	ὁμοισειδεῖς	ὁμοιοειδεῖς	witness	R	plate=ὁμοιοειδεῖς (call 79 follows (checked ὁμοισειδεῖς)) [same word as the table row of this tag: not applied twice]
+doubts	955	eh-010	p0256.16	τελουμένων	τελουμένων ~ Calfa reads τελουμάνων	witness	P	
+doubts	956	eh-010	p0256.17	μυστηρίου	μυστηρίου ~ Calfa reads μυστηρίσυ	witness	P	
+doubts	957	eh-010	p0256.18	ἐκφαντορικός	ἐκφαντορικός ~ Calfa reads ἐκφαντορικές	witness	P	
+doubts	958	eh-010	p0256.21	ὑπὸ	ὑπὸ ~ Calfa reads ὁπὸ	witness	P	plate prints as checked
+doubts	959	eh-010	p0256.21	πάσας	πάσας ~ Calfa reads πάσς	witness	P	plate prints as checked
+doubts	960	eh-010	p0256.28	ἱεροτελεστὴς (ἐγεγόνει	ἱεροτελεστὴς	witness	P	ruled/ already has (ἐγεγόνει with the parenthesis open; the glued form was only in DOUBTS
+doubts	961	eh-010	p0256.28	δι᾿	δι᾿ ~ Calfa reads δε´	witness	P	plate prints as checked
+doubts	962	eh-010	p0256.29	ἐδό-ξασεν,	ἐδό-ξασεν, ~ Calfa reads ἀδέξασεν,	witness	P	
+doubts	963	eh-010	p0256.30	αὐ-τόν·	αὐ-τόν· ~ Calfa reads σὐτόν·	witness	P	
+doubts	964	eh-010	p0256.31	εἰς	εἰς ~ Calfa reads σἰς	witness	P	plate prints as checked
+doubts	965	eh-010	p0256.31	αἰῶνα κατὰ	αἰῶνα κατὰ ~ Calfa reads αιῆννε ατὰ	witness	P	plate prints as checked
+doubts	966	eh-010	p0256.31	τάξιν Μελχισεδέκ.	τάξιν Μελχισεδέκ. ~ Calfa reads τάξῳ Κελχισεδέκ.	witness	P	plate prints as checked
+doubts	967	eh-010	p0256.32	τὴν ἱερατικὴν	τὴν ἱερατικὴν ~ Calfa reads τὴλν ερατικὴν	witness	P	
+doubts	968	eh-010	p0256.33	ὑπάρχων	ὑπάρχων ~ Calfa reads ὃπὰρχων	witness	P	
+doubts	969	eh-010	p0256.34	ὅμως	ὅμως ~ Calfa reads ὄμιος	witness	P	plate prints as checked
+doubts	970	eh-010	p0256.34	παναγέστατον	παναγέστατον ~ Calfa reads παναγάστατον	witness	P	plate prints as checked
+doubts	971	eh-010	p0256.34	Πα-τέρα,	Πα-τέρα, ~ Calfa reads Ποτέρα,	witness	P	plate prints as checked
+doubts	972	eh-010	p0256.37	λόγιά φησιν, ἀπὸ	λόγιά φησιν, ἀπὸ ~ Calfa reads λόγιάφησιν, ἀκὸ	witness	P	plate prints as checked
+doubts	973	eh-010	p0256.37	Ἱεροσολύμων·	Ἱεροσολύμων	witness	R	plate=Ἱεροσολύμων (call 83 follows (the raised stop of checked is the call glyph)) [same word as the table row of this tag: not applied twice]
+doubts	974	eh-010	p0256.38	ἀλλὰπεριμένειν	ἀλλὰ περιμένειν	witness	R	plate=ἀλλὰ περιμένειν ((checked ἀλλὰπεριμένειν)) [same word as the table row of this tag: not applied twice]
+doubts	975	eh-010	p0256.38	ἐπαγγελίαν	ἐπαγγελίαν ~ Calfa reads ἐπαγγελέμ	witness	P	plate prints as checked
+doubts	976	eh-010	p0256.39	Πατρὸς,	Πατρὸς, ~ Calfa reads Πανρὸς,	witness	P	plate prints as checked
+doubts	977	eh-010	p0256.39	ὅτι	ὅτι ~ Calfa reads δτι	witness	P	plate prints as checked
+doubts	978	eh-010	p0256.45	θείου	θείου ~ Calfa reads θεία	witness	P	
+doubts	979	eh-010	p0257.01	ἁγίαςΑ	ἁγίας	witness	R	plate=ἁγίας ((checked ἁγίαςA: band letter A at the line end)) [same word as the table row of this tag: not applied twice]
+doubts	980	eh-010	p0257.05	ὡς	ὡς ~ Calfa reads ὡλς	witness	P	
+doubts	981	eh-010	p0257.07	ἐνείνῳ	ἐκείνῳ	witness	R	plate=ἐκείνῳ ((checked ἐνείνῳ)) [same word as the table row of this tag: not applied twice]
+doubts	982	eh-010	p0257.10	κινοῦντι	κινοῦντι ~ Calfa reads κενοῦντι	witness	P	
+doubts	983	eh-010	p0257.12	δὲ πρὸς	δὲ πρὸς ~ Calfa reads ἀὲπρὸς	witness	P	
+doubts	984	eh-010	p0257.16	ἱερατικαῖς	ἱερατικαῖς ~ Calfa reads ἐερατικαῖς	witness	P	
+doubts	985	eh-010	p0257.17	ἀφί-κηται	ἀφί-κηται ~ Calfa reads ἀφίηται	witness	P	
+doubts	986	eh-010	p0257.19	ἑερωτάταις	ἱερωτάταις	witness	R	plate=ἱερωτάταις ((checked ἐερωτάταις)) [same word as the table row of this tag: not applied twice]
+doubts	987	eh-010	p0257.19	θεοειδέστατον	θεοειδέστατον ~ Calfa reads θτοειδέστατον	witness	P	plate prints as checked
+doubts	988	eh-010	p0257.20	ειν		witness	R	plate= ((nothing) call 85 stands at the line start) [same word as the table row of this tag: not applied twice]
+doubts	989	eh-010	p0257.20	νοῶνς,	νοῶν	witness	R	plate=νοῶν (call 86 then comma (checked νοῶνς,)) [same word as the table row of this tag: not applied twice]
+doubts	990	eh-010	p0257.26	μὲν	μὲν ~ Calfa reads μαν	witness	P	plate prints as checked
+doubts	991	eh-010	p0257.26	ὡς	ὡς ~ Calfa reads ἀς	witness	P	plate prints as checked
+doubts	992	eh-010	p0257.27	ἱερατικῆς τελειώσεως.Ὁ	ἱερατικῆς τελειώσεως. Ὁ	witness	R	plate=ἱερατικῆς τελειώσεως. Ὁ ((checked ἐρατικῆς τελειώσεως.Ὁ)) [same word as the table row of this tag: not applied twice]
+doubts	993	eh-010	p0257.28	τὴν	τὴν ~ Calfa reads πὴν	witness	P	
+doubts	994	eh-010	p0257.30	ἑεράρχαις	ἱεράρχαις	witness	R	plate=ἱεράρχαις ((checked ἐεράρχαις)) [same word as the table row of this tag: not applied twice]
+doubts	995	eh-010	p0257.31	Θεαρχικῆς	θεαρχικῆς	witness	R	plate=θεαρχικῆς (lowercase (checked Θεαρχικῆς)) [same word as the table row of this tag: not applied twice]
+doubts	996	eh-010	p0257.38	ἑεράρχου,	ἱεράρχου,	witness	R	plate=ἱεράρχου, ((checked ἐεράρχου,)) [same word as the table row of this tag: not applied twice]
+doubts	997	eh-010	p0257.39	ὁλοκληρως	ὁλοκλήρως	witness	R	plate=ὁλοκλήρως ((checked ὁλοκληρως)) [same word as the table row of this tag: not applied twice]
+doubts	998	eh-010	p0257.43	θειοτά-ταις	θειοτά-ταις ~ Calfa reads θειοτάπαις	witness	P	
+doubts	999	eh-010	p0258.22	τὼ	τὼ ~ Calfa reads πὼ	witness	P	
+doubts	1000	eh-010	p0258.28	ἀφιέρωσιν.	ἀφιέρωσιν. ~ Calfa has + ὁΙ after this word	witness	P	
+doubts	1001	eh-011	p0266.13	Λὗται	Αὗται	witness	R	plate=Αὗται ((checked Λῦται)) [same word as the table row of this tag: not applied twice]
+doubts	1002	eh-011	p0266.16	λιτουργοὶ	λειτουργοὶ	witness	R	plate=λειτουργοὶ ((checked λιτουργοὶ; band letter B at the line start)) [same word as the table row of this tag: not applied twice]
+doubts	1003	eh-011	p0266.28	Σθεωρίαις	θεωρίαις	witness	R	plate=θεωρίαις ((checked ΣΘεωρίαις; stray before it)) [same word as the table row of this tag: not applied twice]
+doubts	1004	eh-011	p0266.42	ἐγχειριζομένη,	ἐγχειριζομένη, ~ Calfa reads ἐγχειριζομέντι	witness	P	
+doubts	1005	eh-011	p0266.45	ἵσρουργίας,	ἱερουργίας,	witness	R	plate=ἱερουργίας, ((checked ἵσρουργίας,)) [same word as the table row of this tag: not applied twice]
+doubts	1006	eh-011	p0267.01	τῆςΑ	τῆς	witness	R	plate=τῆς ((checked τῆςA: band letter A at the line end)) [same word as the table row of this tag: not applied twice]
+doubts	1007	eh-011	p0267.07	ἱεραρ-χικῆς (ἐκείνη	ἱεραρ-χικῆς (ἐκείνη ~ Calfa reads ἱεραρχμκῆςκείνη	witness	P	
+doubts	1008	eh-011	p0267.10	ἱερέων	ἱερέων ~ Calfa reads ἰαρέων	witness	P	plate prints as checked
+doubts	1009	eh-011	p0267.10	ἱερουρ-νουμένης.	ἱερουρ-νουμένης. ~ Calfa reads ἱερουρτουμένης. Π.	witness	P	plate prints as checked
+doubts	1010	eh-011	p0267.15	δὲ	δὲ ~ Calfa reads ὰ	witness	P	band letter B
+doubts	1011	eh-011	p0267.22	τελειοτάτην	τελειοτάτην ~ Calfa reads τελειντάτην	witness	P	
+doubts	1012	eh-011	p0267.24	τελουμένου	τελουμένου ~ Calfa reads τελουμέμου	witness	P	
+doubts	1013	eh-011	p0267.26	Ἱερεὺς,	Ἱερεὺς, ~ Calfa reads ἰερεὺτ,	witness	P	
+doubts	1014	eh-011	p0267.27	ἀπαμ-φιέσας,	ἀπαμ-φιέσας, ~ Calfa reads ἀπαμΚφιέσας,	witness	P	
+doubts	1015	eh-011	p0267.29	κ νωνὸν	κοινωνὸν	witness	R	plate=κοινωνὸν ((checked κ νωνὸν)) [same word as the table row of this tag: not applied twice]
+doubts	1016	eh-011	p0267.33	θΘεοπαράδοτα	θεοπαράδοτα	witness	R	plate=θεοπαράδοτα ((checked θΘεοπαράδοτα)) [same word as the table row of this tag: not applied twice]
+doubts	1017	eh-011	p0267.38	ἀναγομέ-νην. Ἡ δὲ	ἀναγομέ-νην. Ἡ δὲ ~ Calfa reads ἀναγομέ- νῆν δ	witness	P	
+doubts	1018	eh-011	p0267.40	Δ	Δ ~ Calfa reads (nothing)	witness	P	band letter D
+doubts	1019	eh-011	p0267.47	ἓν	ἓν ~ Calfa reads ἂν	witness	P	plate prints ἐν (breathing/accent not resolvable)
+doubts	1020	eh-011	p0267.49	Ἱερατικὴν,	ἱερατικὴν	witness	R	plate=ἱερατικὴν (lowercase (checked Ἱερατικὴν); τὸ as checked) [same word as the table row of this tag: not applied twice]
+doubts	1021	eh-011	p0267.49	τὸ	τὸ ~ Calfa has + Ξτρ after this word	witness	P	plate prints as checked
+doubts	1022	eh-011	p0268.04	ἤδη	ἤδη ~ Calfa reads δη	witness	P	
+doubts	1023	eh-011	p0268.05	φ̔μοῦ	φ̔μοῦ ~ Calfa reads ψμοῦ	witness	P	plate prints φμοῦ (φ): Migne misprint, see the table M row; Greek unchanged
+doubts	1024	eh-011	p0268.13	τελειο-τέραν	τελειο-τέραν ~ Calfa reads τελειι, τέραν	witness	P	
+doubts	1025	eh-011	p0268.14	ἱερᾶς θεογενεσίας	ἱερᾶς θεογενεσίας ~ Calfa reads ἑερᾶς θεογονεσίας	witness	P	
+doubts	1026	eh-011	p0268.17	ὅσοι	ὅσοι ~ Calfa reads ὅσοω	witness	P	
+doubts	1027	eh-011	p0268.21	ε.		witness	R	plate= ((nothing) section mark § V.) [same word as the table row of this tag: not applied twice]
+doubts	1028	eh-011	p0268.22	τέλει	τέλει ~ Calfa reads τλει	witness	P	
+doubts	1029	eh-011	p0268.25	ἀναγωγὴν,	ἀναγωγὴν, ~ Calfa reads ἀναγωγὴνἵ,	witness	P	
+doubts	1030	eh-011	p0268.34	θεαρχι-κῶν	θεαρχι-κῶν ~ Calfa reads θεαργικῶν	witness	P	
+doubts	1031	eh-011	p0268.37	θειοτάτης	θειοτάτης ~ Calfa reads θειοτάτηςδ	witness	P	
+doubts	1032	eh-011	p0268.40	ἅγιαι	ἅγιαι ~ Calfa reads ἅἁγιαι	witness	P	
+doubts	1033	eh-011	p0268.47	εὐ-Θ θετουμένη,	εὐ-θετουμένη,	witness	P	checked already ends line 47 with εὐ- and p0269.01 begins θετουμένη,; no Θ in checked
+doubts	1034	eh-011	p0269.02	οὐρανίαις	οὐρανίαις ~ Calfa reads οὐραναις	witness	P	plate prints as checked
+doubts	1035	eh-011	p0269.02	ἐστι,ΑΟ	ἐστὶ,	witness	R	plate=ἐστὶ, ((checked ἐστὶ,ΑΟ; band letter A at the line end)) [same word as the table row of this tag: not applied twice]
+doubts	1036	eh-011	p0269.12	Β	Β ~ Calfa reads (nothing)	witness	P	band letter B
+doubts	1037	eh-011	p0269.26	ἀποναθαιρουσῶν (ἓν	ἀποκαθαιρουσῶν	witness	R	plate=ἀποκαθαιρουσῶν ((ἐν (checked ἀποναθαιρουσῶν (ἐν)) [same word as the table row of this tag: not applied twice]
+doubts	1038	eh-011	p0269.27	Σ	Σ ~ Calfa reads (nothing)	witness	P	band letter C
+doubts	1039	eh-012	p0276.35	ΑΡΤ		witness	R	plate= ((nothing) Latin PART VII. head, not Greek) [same word as the table row of this tag: not applied twice]
+doubts	1040	eh-012	p0276.36	τοῖς	τοῖς ~ Calfa reads ἐοῖς	witness	P	
+doubts	1041	eh-012	p0276.39	αἱ		witness	R	plate= ((nothing) stray αἱ in checked; κεκοιμημένων as checked; band letter D at the line start) [same word as the table row of this tag: not applied twice]
+doubts	1042	eh-012	p0276.39	κεκιμημένων	κεκιμημένων ~ Calfa reads κεκοιμημένων	witness	P	plate prints as checked
+doubts	1043	eh-012	p0276.42	ἰόντες,	ἰόντες, ~ Calfa reads όντες,	witness	P	plate prints as checked
+doubts	1044	eh-012	p0276.42	μὲν νΕ υ.	μὲν	witness	R	plate=μὲν ((checked μὲν νE υ.: debris after it)) [same word as the table row of this tag: not applied twice]
+doubts	1045	eh-012	p0277.06	ἴασιν,	ἴασιν, ~ Calfa reads ἴατιν,	witness	P	
+doubts	1046	eh-012	p0277.08	ἐσο-μένης	ἐσο-μένης ~ Calfa reads ἐσφμένης	witness	P	
+doubts	1047	eh-012	p0277.17	ἥνωντοΒ	ἦνωντο	witness	R	plate=ἦνωντο ((checked ἦνωντοΒ; band letter B)) [same word as the table row of this tag: not applied twice]
+doubts	1048	eh-012	p0277.28	μυη-Θέντες,	μυη-θέντες,	doubt	R	plate=μυη-θέντες, (lowercase θ (checked μυη-Θέντες,))
+doubts	1049	eh-012	p0277.30	θεοειδεστάτην	θεοειδεστάτην ~ Calfa reads Ζεοειδεστάτην	witness	P	
+doubts	1050	eh-012	p0277.37	μα-καριωτάτην	μα-καριωτάτην ~ Calfa has + ὴ after this word	witness	P	
+doubts	1051	eh-012	p0277.40	ἀποπεσεῖταί	ἀποπεσεῖταί ~ Calfa reads ἀποτεσεῖταί	witness	P	
+doubts	1052	eh-012	p0277.42	τὸΟ	τὸ	witness	R	plate=τὸ ((checked τὸΟ: stray; band letter I at the right)) [same word as the table row of this tag: not applied twice]
+doubts	1053	eh-012	p0278.03	αὐτοῖς	αὐτοῖς ~ Calfa reads αὐτας	witness	P	
+doubts	1054	eh-012	p0278.06	ἑτέροις	ἑτέροις ~ Calfa reads μτέροις	witness	P	
+doubts	1055	eh-012	p0278.08	βίου,	βίου, ~ Calfa reads βίαυ,	witness	P	
+doubts	1056	eh-012	p0278.10	χειρέστην	χειρίστην ζωὴν.	witness	R	plate=χειρίστην ζωὴν. ((checked χειρέστην); named doubt p0278.10) [same word as the table row of this tag: not applied twice]
+doubts	1057	eh-012	p0278.25	κεκοιμημένων. Συναγαγὼν	κεκοιμημένων. Συναγαγὼν ~ Calfa reads κεκοιμημέονυΣυναγαγὼν	witness	P	checked keeps the head II. Μυστήριον … κεκοιμημένων. and the first words Συναγαγὼν of the next plate line on one text line; harmless
+doubts	1058	eh-012	p0278.34	ἀψευ-δεῖς	ἀψευ-δεῖς ~ Calfa reads ἀθευδεῖς	witness	P	
+doubts	1059	eh-012	p0278.36	ᾄδουσι	ᾄδουσι ~ Calfa reads ᾤδουσι	witness	P	
+doubts	1060	eh-012	p0278.40	τελενωθέντα	τελειωθέντα	witness	R	plate=τελειωθέντα ((checked τελενωθέντα)) [same word as the table row of this tag: not applied twice]
+doubts	1061	eh-012	p0278.52	γελάσουσιν,	γελάσουσιν, ~ Calfa reads ελάσουσιν,	witness	P	plate prints πλατὺς γελάσουσιν, (call 35 before the comma)
+doubts	1062	eh-012	p0279.01	πλανήσεως	πλανήσεως ~ Calfa reads πλανῆστως	witness	P	plate prints as checked
+doubts	1063	eh-012	p0279.01	Α	Α ~ Calfa reads (nothing)	witness	P	plate prints as checked
+doubts	1064	eh-012	p0279.03	Ἡμεῖς	Ἡμεῖς ~ Calfa reads Ὡμεῖς	witness	P	
+doubts	1065	eh-012	p0279.05	εἴπωμεν»,	εἴπωμεν	witness	R	plate=εἴπωμεν (call 37 then comma (checked εἴπωμεν», glued call)) [same word as the table row of this tag: not applied twice]
+doubts	1066	eh-012	p0279.08	ἀποκλυγ-ρώσεις,	ἀποκλη-ρώσεις,	witness	R	plate=ἀποκλη-ρώσεις, ((checked ἀποκλυγ-ρώσεις,)) [same word as the table row of this tag: not applied twice]
+doubts	1067	eh-012	p0279.14	ἱερὰν	ἱερὰν ~ Calfa reads Ἰρὰν	witness	P	
+doubts	1068	eh-012	p0279.15	Ὑπερ	Ὑπὲρ	witness	R	plate=Ὑπὲρ ((checked Ὑπερ)) [same word as the table row of this tag: not applied twice]
+doubts	1069	eh-012	p0279.16	καὶΒ	καὶ	witness	R	plate=καὶ ((checked καὶB: stray after the word; band letter I at the line end)) [same word as the table row of this tag: not applied twice]
+doubts	1070	eh-012	p0279.21	δὲ	δὲ ~ Calfa reads ζὲ	witness	P	plate prints as checked
+doubts	1071	eh-012	p0279.21	ᾠδαὶ	ᾠδαὶ ~ Calfa reads ψδαὶ	witness	P	plate prints as checked
+doubts	1072	eh-012	p0279.24	ἀπο-δοκτικαὶ,	ἀπο-δεκτικαὶ,	witness	R	plate=ἀπο-δεκτικαὶ, ((ε; checked ἀπο-δοκτικαὶ,): named doubt p0279.24, no Migne call on the word) [same word as the table row of this tag: not applied twice]
+doubts	1073	eh-012	p0279.26	τελείωσιν.	τελείωσιν. ~ Calfa has + ἐ Ιi. after this word	witness	P	
+doubts	1074	eh-012	p0279.27	κα θαιρόμεναι τάξεις	κα-	witness	R	plate=κα- ((checked κα θαιρόμεναι: hyphen lost; band letter C at the line end)) [same word as the table row of this tag: not applied twice]
+doubts	1075	eh-012	p0279.29	χώρων	χώρων ~ Calfa reads χώριον	witness	P	
+doubts	1076	eh-012	p0279.45	θανάτου,	θανάτου, ~ Calfa reads δανάτου,	witness	P	
+doubts	1077	eh-012	p0279.48	αὐταῖς	αὐταῖς ~ Calfa reads σύταῖς	witness	P	
+doubts	1078	eh-012	p0279.49	κινωνὸν	κοινωνὸν	witness	R	plate=κοινωνὸν ((checked κινωνὸν)) [same word as the table row of this tag: not applied twice]
+doubts	1079	eh-012	p0280.13	ἐν	ἐν ~ Calfa reads ἀν	witness	P	
+doubts	1080	eh-012	p0280.15	δῆλα	δῆλα ~ Calfa reads ὅῆλα	witness	P	
+doubts	1081	eh-012	p0280.21	οἰητέον·	οἰητέον· ~ Calfa reads οητέον·	witness	P	
+doubts	1082	eh-012	p0280.24	Κόλποι	Κόλποι ~ Calfa reads Κβλποι	witness	P	
+doubts	1083	eh-012	p0280.28	τελείωσιν. ι. Φαίης	τελείωσιν.	doubt	R	plate=τελείωσιν. ((checked τελείωσιν. ι. Φαίης: debris of the § II. mark and the next paragraph))
+doubts	1084	eh-012	p0280.41	οἶδα,	οἶδα, ~ Calfa reads οΚὰα,	witness	P	
+doubts	1085	eh-012	p0280.43	τὰ	τὰ ~ Calfa reads τὸ	witness	P	
+doubts	1086	eh-013	p0281.01	πρὸς	πρὸς ~ Calfa reads κρὸς	witness	P	plate prints as checked
+doubts	1087	eh-013	p0281.01	Α	Α ~ Calfa reads (nothing)	witness	P	plate prints as checked
+doubts	1088	eh-013	p0281.03	μήτιγε	μήτιγε ~ Calfa reads μήτιξγε	witness	P	
+doubts	1089	eh-013	p0281.06	ἀπώνατος	ἀπώνατο;	witness	R	plate=ἀπώνατο; ((checked ἀπώνατος)) [same word as the table row of this tag: not applied twice]
+doubts	1090	eh-013	p0281.07	προσευχής;	προσευχής; ~ Calfa reads προσευχήδ;	witness	P	
+doubts	1091	eh-013	p0281.08	οἰκεῖα	οἰκεῖα ~ Calfa reads οἰνεῖα	witness	P	
+doubts	1092	eh-013	p0281.16	τόνδεΒ	τόνδε	witness	R	plate=τόνδε ((checked τόνδεB; band letter I at the line end)) [same word as the table row of this tag: not applied twice]
+doubts	1093	eh-013	p0281.23	ἀποδεχομένης	ἀποδεχομένης ~ Calfa reads ἀποὸεχομένης	witness	P	
+doubts	1094	eh-013	p0281.31	ἀτιμάσειε	ἀτιμάσειε ~ Calfa reads ἀτιμάσεις	witness	P	
+doubts	1095	eh-013	p0281.33	θεαρχικὴν	θεαρχικὴν ~ Calfa reads εαρχικὴν	witness	P	
+doubts	1096	eh-013	p0281.36	ἀποτεύξεται	ἀποτεύξεται ~ Calfa reads ἁποστεύξεται	witness	P	plate prints as checked
+doubts	1097	eh-013	p0281.36	ἀνεπι-στήμονος αἰτήσεως.	ἀνεπι-στήμονος αἰτήσεως. ~ Calfa reads ἀνεπιῆμανος αἰτήσως.	witness	P	plate prints as checked
+doubts	1098	eh-013	p0281.48	οἶδεν	οἶδεν ~ Calfa reads οἶκεν	witness	P	
+doubts	1099	eh-013	p0281.49	αὐτὰ	αὐτὰ ~ Calfa has + ὃ after this word	witness	P	
+doubts	1100	eh-013	p0281.50	βιώσασι	βιώσασι ~ Calfa reads βαώσασι	witness	P	plate prints as checked
+doubts	1101	eh-013	p0281.50	Θεομί-Α μητον	θεομί-μητον	witness	R	plate=θεομί-μητον (lowercase (checked Θεομί-Α μητον; band letter A at the next line start)) [same word as the table row of this tag: not applied twice]
+doubts	1102	eh-013	p0282.02	ἀψευ-δεῖς	ἀψευ-δεῖς ~ Calfa reads ἀθευδεῖς	witness	P	
+doubts	1103	eh-013	p0282.08	πρὸς	πρὸς ~ Calfa reads ορὸς	witness	P	
+doubts	1104	eh-013	p0282.09	Διὸ	Διὸ ~ Calfa reads Δὸ	witness	P	
+doubts	1105	eh-013	p0282.10	ὑποφη-τικῆς	ὑποφη-τικῆς ~ Calfa has + ἵὶ after this word	witness	P	
+doubts	1106	eh-013	p0282.16	ἱεράρχης ἐξαιτεῖ	ἱεράρχης ἐξαιτεῖ ~ Calfa reads ἰεράρης ἐξαιτεῖἵ	witness	P	plate prints as checked
+doubts	1107	eh-013	p0282.19	Θεῷ,	Θεῷ, ~ Calfa reads βεῷ,	witness	P	
+doubts	1108	eh-013	p0282.24	(εὐφήμως	(εὐφήμως ~ Calfa reads φήμως	witness	P	
+doubts	1109	eh-013	p0282.27	Λάβετε	Λάβετε ~ Calfa reads άβετε	witness	P	
+doubts	1110	eh-013	p0282.29	πανα-γεστάτου	πανα-γεστάτου ~ Calfa reads πανωγεστάτου	witness	P	
+doubts	1111	eh-013	p0282.30	Ὁ	Ὁ ~ Calfa reads Ῥ	witness	P	
+doubts	1112	eh-013	p0282.31	δήσης	δήσης ~ Calfa reads θήσῃς	witness	P	
+doubts	1113	eh-013	p0282.32	ἐὰν λύσης	ἐὰν λύσης ~ Calfa reads ἐν λόσης	witness	P	
+doubts	1114	eh-013	p0282.35	δικαιωμάτων	δικαιωμάτων ~ Calfa reads δικαικωμάτων	witness	P	
+doubts	1115	eh-013	p0282.38	φησιν,	φησιν, ~ Calfa reads σησιν,	witness	P	
+doubts	1116	eh-013	p0283.01	κεκιμημένον, καὶἑξῆς	κεκοιμημένον, καὶ ἑξῆς	witness	R	plate=κεκοιμημένον, καὶ ἑξῆς ((checked κεκιμημένον, καὶέξῆς; band letter A at the line end)) [same word as the table row of this tag: not applied twice]
+doubts	1117	eh-013	p0283.02	ἅπασινοῖς θε-δέσιν	ἄπασι τοῖς θεοει-δέσιν	witness	R	plate=ἄπασι τοῖς θεοει-δέσιν ((checked ἄπασινοῖς θε-δέσιν): named doubt p0283.02; band letter A at the line end above) [same word as the table row of this tag: not applied twice]
+doubts	1118	eh-013	p0283.10	τὸ	τὸ ~ Calfa reads ὸ	witness	P	
+doubts	1119	eh-013	p0283.15	τι-μίῳ	τι-μίῳ ~ Calfa reads τιμῳ	witness	P	
+doubts	1120	eh-013	p0283.40	ὑπερτάτην	ὑπερτάτην ~ Calfa reads ὡπερτάτην	witness	P	
+doubts	1121	eh-013	p0283.43	συμ-βόλων,	συμ-βόλων, ~ Calfa reads συμβάλων.	witness	P	
+doubts	1122	eh-013	p0284.01	ἕτερο	ἕτεροι	witness	R	plate=ἕτεροι ((ι printed; checked ἕτερο): named doubt p0284.01) [same word as the table row of this tag: not applied twice]
+doubts	1123	eh-013	p0284.07	γνώσει	γνώσει ~ Calfa reads γνώσες	witness	P	
+doubts	1124	eh-013	p0284.14	ἱεροτελεσταὶ,	ἱεροτελεσταὶ, ~ Calfa reads ἱεροτελεσταὲ,	witness	P	
+doubts	1125	eh-013	p0284.16	ὅτι,	ὅτι, ~ Calfa reads στι,	witness	P	
+doubts	1126	eh-013	p0285.01	φίλε,	φίλε, ~ Calfa reads φθε,	witness	P	plate prints as checked
+doubts	1127	eh-013	p0285.01	τελειστέρας	τελειοτέρας	witness	R	plate=τελειοτέρας ((checked τελειστέρας)) [same word as the table row of this tag: not applied twice]
+doubts	1128	eh-013	p0285.01	καὶΑ δεῖξον	καὶ	witness	R	plate=καὶ ((checked καὶΑ; band letter A at the line end)) [same word as the table row of this tag: not applied twice]
+doubts	1129	eh-001	p0185.10	ΚΕΦΑΑΑΙΟΝ Α.	ΚΕΦΑΛΑΙΟΝ Α.	plate	P	head read at the plate; applied by the table row of the same tag
+doubts	1130	eh-002	p0196.03	1. Περὶ τῶν ἐν τῷ φωτίσματι τελουμένων.	Ι. Περὶ τῶν ἐν τῷ φωτίσματι τελουμένων.	plate	P	head read at the plate; applied by the table row of the same tag
+doubts	1131	eh-004	p0212.17	i. Περὶ τῶν ἐν τῇ συνάξει τελουμένων,	Ι. Περὶ τῶν ἐν τῇ συνάξει τελουμένων,	plate	P	head read at the plate; applied by the table row of the same tag
+doubts	1132	eh-007	p0236.34	Ι Περὶ τῶν ἐν τῷ μύρῳ τελουμένων, καὶ τῶν	Ι Περὶ τῶν ἐν τῷ μύρῳ τελουμένων, καὶ τῶν	plate	P	head read at the plate; applied by the table row of the same tag
+doubts	1133	eh-009	p0250.28	iΠερὶ τῶν ἱερατικῶν [τάξεων, δυνάμεών τε αὐ-	Ι. Περὶ τῶν ἱερατικῶν [τάξεων, δυνάμεών τε αὐ-	plate	P	head read at the plate; applied by the table row of the same tag
+doubts	1134	eh-011	p0265.39	i. Περὶ τῶν τελουμένων τάξεων.	Ι. Περὶ τῶν τελουμένων τάξεων.	plate	P	head read at the plate; applied by the table row of the same tag
+doubts	1135	eh-012	p0276.36	i. Περὶ τῶν ἐπὶ τοῖς κεκοιμημενοις τελουμένων.	Ι. Περὶ τῶν ἐπὶ τοῖς κεκοιμημενοις τελουμένων.	plate	P	head read at the plate; applied by the table row of the same tag
+doubts	1136	eh-002	p0197.01	i. Μυστήριον φωτίσματος.	ΙΙ. Μυστήριον φωτίσματος.	plate	P	head read at the plate; applied by the table row of the same tag
+doubts	1137	eh-004	p0213.21	i. Μυστήριον συνάξεως, εἴτουν κοινωνίας.	ΙΙ. Μυστήριον συνάξεως, εἴτουν κοινωνίας.	plate	P	head read at the plate; applied by the table row of the same tag
+doubts	1138	eh-007	p0237.01	i. Μυστήριον τελετῆς μύρου.	ΙΙ. Μυστήριον τελετῆς μύρου.	plate	P	head read at the plate; applied by the table row of the same tag
+doubts	1139	eh-010	p0255.08	i. Μυστήριον ἱερατικῶν τελειώσεων.	ΙΙ. Μυστήριον ἱερατικῶν τελειώσεων.	plate	P	head read at the plate; applied by the table row of the same tag
+doubts	1140	eh-011	p0267.12	i. Μυστήριον μοναχικῆς τελειώσεως.	ΙΙ. Μυστήριον μοναχικῆς τελειώσεως.	plate	P	head read at the plate; applied by the table row of the same tag
+doubts	1141	eh-012	p0278.25	i. Μυστήριον ἐπὶ τῶν ἱερῶς κεκοιμημένων.	ΙΙ. Μυστήριον ἐπὶ τῶν ἱερῶς κεκοιμημένων.	plate	P	head read at the plate; applied by the table row of the same tag
+doubts	1142	eh-003	p0199.07	iiΘεωρίας	ΙΙΙ. Θεωρία.	plate	P	head read at the plate; applied by the table row of the same tag
+doubts	1143	eh-004	p0214.08	ii. Θεωρα!	ΙΙΙ. Θεωρία.	plate	P	head read at the plate; applied by the table row of the same tag
+doubts	1144	eh-007	p0237.15	iii.Θεωρία.	ΙΙΙ. Θεωρία.	plate	P	head read at the plate; applied by the table row of the same tag
+doubts	1145	eh-010	p0255.30	ii. Θεωρία.	ΙΙΙ. Θεωρία.	plate	P	head read at the plate; applied by the table row of the same tag
+doubts	1146	eh-011	p0267.31	ii. Θεωρία.	ΙΙΙ. Θεωρία.	plate	P	head read at the plate; applied by the table row of the same tag
+doubts	1147	eh-012	p0278.50	ii. Θεωρία.	ΙΙΙ. Θεωρία.	plate	P	head read at the plate; applied by the table row of the same tag
