@@ -32,7 +32,7 @@ the coordinator rules, the translator uses the proposal and keeps it constant ac
 
 | Greek | proposal | where | why / note |
 |---|---|---|---|
-| ἐνανθρώπησις / ἐνανθρωπεῖν | inhumanation / become man | 9, 23 | ⬜ check the Opuscula usage (if it fixes "incarnation" for σάρκωσις, keep the two apart: σάρκωσις incarnation) |
+| ἐνανθρώπησις / ἐνανθρωπεῖν | becoming man / become man | 9, 23 | **ruled 2026-12-10 (sweep): "becoming man", as Epistulae/Opuscula** (was "inhumanation"); Add. 9 heading likewise, the Latin label *De divina inhumanatione* only in the headnote. σάρκωσις = incarnation, kept apart |
 | ἐκνίκησις | prevailing | 18 (α΄, θ΄) | ⬜ the opponents' formula "a will by prevailing" (of the divine over the human); T note on first use; never "victory" |
 | μετάδοσις / μεταδιδόναι | communication / communicate | 18 (α΄, ι΄) | ⬜ the second opponents' formula, paired with ἐκνίκησις; μεταλαμβάνειν = partake |
 | θεοκίνητος | God-moved | 18 (α΄, η΄) | ⬜ keep hyphenated; κινούμενον ὑπὸ Θεοῦ "moved by God" stays literal beside it |
@@ -43,7 +43,7 @@ the coordinator rules, the translator uses the proposal and keeps it constant ac
 | θελητικὸς καὶ ἐνεργητικὸς τῆς ἡμῶν σωτηρίας | volitive and operative of our salvation | 17, 19 | ⬜ binding words kept, though with a person as subject and a genitive object they read stiffly; T note on first use ("i.e. willing and working our salvation"). No paraphrase in the text |
 | ἀναντιῤῥήτως | incontestably | 19 | |
 | αὐθυπόστατος | self-hypostatic | 23 | ⬜ opposite of ἐνυπόστατος; T note on first use |
-| ἄθροισμα / ἄθροισις (ἰδιωμάτων) | collection (of idioms) | 21, 23 | ⬜ the Porphyrian "bundle"; one word for both forms |
+| ἄθροισμα / ἄθροισις (ἰδιωμάτων) | aggregate (of idioms) | 21, 23 | **ruled 2026-12-10 (sweep): "aggregate", as mo-016 / me-019** (was "collection"); the Porphyrian "bundle"; one word for both forms |
 | ἔμπολις (τῆς ὑποστάσεως) | the citizen-within (of the hypostasis)? | 23 E72.18 | ⬜ **hard case**: lit. "being in the city", i.e. what dwells in, belongs to. Proposal: "that which dwells in" with T note giving the Greek; coordinator to rule |
 | κοινότης | commonness | 23 | ⬜ τὸ κοινόν = the common (element) |
 | ἐνθεωρεῖσθαι / συνθεωρεῖσθαι | be contemplated in / be contemplated with | 21, 23 | from θεωρεῖσθαι "be contemplated" (Opuscula usage, check) |
@@ -54,17 +54,17 @@ the coordinator rules, the translator uses the proposal and keeps it constant ac
 | πρόβλημα (of the Spirit) | projection | 26 | ⬜ **hard case**, the Spirit as πρόβλημα (Greg. Naz. Or. 29.2 προβολεύς / πρόβλημα): proposal "emission"? or "projection"; coordinator to rule; S note to Gregory on first use |
 | θεώρημα | contemplation (figure) | 26 | ⬜ the heading "Θεώρημα τοῦ θείου Μαξίμου": proposal "A contemplation of the divine Maximus"; alternative "Theorem" |
 | ἐκ δεξιῶν / ἐξ ἀριστερῶν | on the right of / on the left of | 26 | spatial, literal |
-| ἐκ / διά / ἐπί (τοῦ Πατρός …) | from / through / to | 26 | the three prepositions of the diagram: keep them fixed, they ARE the content |
+| ἐκ / διά / ἐπί (τοῦ Πατρός …) | from / through / to | 26 | the three prepositions of the diagram: keep them fixed, they ARE the content. **Exception, ruled 2026-12-10:** in Add. 26's *Theorema* (E80.8–9), ἐπί after ἵσταμαι / καταντῶ is "at" ("I stand at the Son", "I arrive at the Spirit"); T note there |
 
 ## B. Soul and virtue (Add. 14)
 
 | Greek | proposal | note |
 |---|---|---|
 | ψυχικαὶ δυνάμεις | powers of the soul | |
-| τὸ λογιστικόν | the reasoning power | ⬜ (beside the binding ἐπιθυμητικόν desiring, θυμικόν incensive) |
+| τὸ λογιστικόν | the rational power | **ruled 2026-12-10 (sweep): "rational power", as the Opuscula glossary** (was "reasoning power"); beside the binding ἐπιθυμητικόν desiring, θυμικόν incensive |
 | γενικώταται ἀρεταί | most generic virtues | ⬜ "cardinal" is anachronistic |
 | φρόνησις / δικαιοσύνη / ἀνδρία / σωφροσύνη | prudence / justice / courage / temperance | prudence is binding; the rest ⬜ |
-| διάκρισις | discernment | |
+| διάκρισις | discernment | **ruled 2026-12-10:** in Add. 14 only, where it is the moral virtue (one with justice); the binding Christological "distinction" stands elsewhere. One T note at first use (E60.14) |
 | ἕξις | habit | ⬜ check the Opuscula usage |
 | ὑπερφρονεῖν / ἄνοια | over-wisdom / folly | ⬜ |
 | θράσος / δειλία | rashness / cowardice | |

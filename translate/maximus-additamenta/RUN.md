@@ -197,3 +197,17 @@ The edition is one book: where the shipped corpus has a settled English, the Add
   "distinction"); one T note at first use.
 - Add. 21 4)/5): add a one-line T note where the same explicit recurs, so the reader is not left wondering.
 - Blind read launched: R1 ad-001, R2 ad-002+003 (`BLIND-READ.md`).
+
+## Fixes DONE (2026-12-10, Opus fixer; table in `FIXES.md`)
+- **BLIND-R1:** all 4 "should" and 5 "consider" applied, each checked at the page image. R1 #4 (n. 19) and #5 (n. 23)
+  report Epifanovich's own loci with page citations (p. 64 n. 2; p. 65 n. 3 + errata p. 221: Greg. Nyss., *Contra Eunomium*,
+  PG 45.988B), no Greek from his apparatus.
+- **BLIND-R2:** all 4 "should" and 8 "consider" applied, except #10 (ἐπί "at" in Add. 26) **kept** per ruling, with the
+  exception recorded in GLOSSARY. Add. 21 2) "[each with its like]"; 4) pointer now ends at our s7 "… into one and the same
+  essence".
+- **Sweep:** "becoming man" (Add. 9 heading + title; Add. 23 E72.13; Latin label kept in the headnote), "aggregate" (6 places),
+  "rational power" (2), "discernment" + T note; Add. 21 4)/5) T note. Translator notes that described the old renderings
+  rewritten (ad-001 n. 1, ad-002 n. 5). GLOSSARY rows updated.
+- **Notes:** ad-001 25 → 26, ad-002 29 → 30, ad-003 10; markers = definitions, sequential, by script. Polarity recounted
+  in every touched sentence: no negative added or dropped.
+- Open for the coordinator: GLOSSARY ὅρος row still reads the setup proposal (not a sweep row).
