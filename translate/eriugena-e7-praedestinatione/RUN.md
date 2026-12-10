@@ -27,3 +27,13 @@ Coordinator: 45 patches accepted → `data/tei-patches/9179.json`; 426 *se ipsam
 5. **English follow-ups:** none needed; the English already carried the stops/question mark at 0370C, 0382A/B, 0417A (no wording or punctuation edited). The 0024 question-mark warning is gone.
 6. **Gates/stamp:** `verify-english 9179` OK; `mark-sentences`: 160 paragraphs, 1346 sentences; `align-sentences --write`: **160/160 sentence-level (100%)**, 0 fallbacks, 0 ragged, ratio 1.14.
 ⛔ **THE LATIN IS NOW STAMPED: NOTHING MAY BE RE-CHUNKED OR RE-INJECTED** (`chunk-work.mjs`, `inject-plate-notes.mjs` would erase the stamps). Any further Latin change is a hand edit of the stamped chunk with the English re-checked.
+
+## Blind reads DONE (Opus A/B/C, 2026-12-09): A 0000–0009 11 findings (err 2, neg 1); B 0010–0019 8 (err 2, neg 2); C 0020–0030 16 (err 2, neg 3). Reports `data/briefs/E7-BLIND-READ-{A,B,C}.md`. No negation dropped or added anywhere; sentences and question marks agree.
+### Coordinator rulings for the fixer (one Opus fixer, all 35 findings; shape `translate/eriugena-versio-dionysii/BLIND-FIXES-C.md`)
+1. Verify each finding against the Latin before editing; APPLY / APPLY-MOD / REJECT with the reason. A reader can be wrong (A F1/F2 dispute the stint's cruces-B reading: decide on the Latin, record both).
+2. Negation-scope findings (A F3; B F5, F7; C F2, F3, F4): the English must say unambiguously what the Latin's polarity and scope say; restructure, never add or drop a negation.
+3. Glossary: *constituere* "constitute" in A–C too (§ R2 applies to the whole work); *necessitudo* "necessitude" (§ R1); *adstruere* one English (choose, add to GLOSSARY); *ignavia* "cowardice" (apart from *desidia* "sloth"); *relicti* "those left" (apart from *deserere*); *tractatores* "treaters"; *reflexim* one English. *Eptateuci* keeps the printed form in italic, as *Exemeron* (§ R2).
+4. Floss's `[nt:]` carry only Floss: our "(so printed, the rest illegible)", "5[4]", "10[9 or 0]" go to the cruces; the note gives the printed figures as legible (a figure we cannot read: "…").
+5. C F10: the `[var:]` at 0418C is withdrawn (the words are Job 40:14 Old Latin, not Ps 103:26); the source goes in the cruces.
+6. Stamps (A F11, C F11, F12): do not hand-edit stamps; the coordinator re-runs `align-sentences --write` after the fixes.
+7. After: negation counts per chunk before/after (explain every change), anchors/frontmatter unchanged, `verify-english 9179` OK.
