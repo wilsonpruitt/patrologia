@@ -46,3 +46,7 @@ Coordinator: 45 patches accepted → `data/tei-patches/9179.json`; 426 *se ipsam
 - **Polarity:** `data/polarity/9179.json` (31 chunks, 6 sites = A F3; B F5, F7; C F2, F3, F4; ~1359 text negation sites read by three blind readers, counts unchanged).
 - **Resolver:** 347 / 347a -> chooser (9176 `#c347a` | 9179 `#c347`); 348a, 348b -> chooser (9176 `#c348a`/`#c348b` | 9179 `#c347`, nearest preceding anchor; the Monitum bare anchors are 347, 349, 351, 353, 355); 349–439 -> 9179 only; 440, 440a, 440b -> 9179 `#c440a` only. 9177 is not in the resolver or registry yet (not chunked), so 440 has no second work; nothing of 9177 or 9176 changed beyond the chooser.
 - **Preflight:** 13/13, exit 0 ("1 unshipped draft page WILL deploy too": this one).
+
+## SHIPPED 2026-12-09 — 9179 (work 4155) ours, deployed dpl_8WSZd1wPEbEcQ745Mke6JmKCdds5 (Wilson: "Approve all four")
+Live https://migne.app/pl/122/de-praedestinatione/ (200; 584 Floss labels; c440a; cruces 200; on landing; no DRAFT).
+Ship fix: the build's manifest title "De divina praedestinatione" disagreed with works.json (preflight derives the slug from works.json) — reverted to the catalogue title; slug `de-praedestinatione` (no clash in /pl/122/). Lookup rebuilt with `~/.venvs/collatinus-arm`.

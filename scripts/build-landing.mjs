@@ -19,7 +19,7 @@ const read = f => fs.readFileSync(path.join(ROOT, f), 'utf8');
 // Recently Englished is editorial: newest first. Prepend when a work ships.
 const RECENT = [
   // — 2026-12-09 session (DRAFT line, Wilson to read before any deploy; LOCAL BUILD): Eriugena's De divina praedestinatione, PL 122.347–440A (9179), written c. 851 at Hincmar's request against Gottschalk; Monitum, Floss's text from St-Germain 1314 with his notes and variants; his Latin rendered as Latin.
-  'pl/122/de-divina-praedestinatione',
+  'pl/122/de-praedestinatione',
   // — 2026-12-09 session (DRAFT line, Wilson to read before any deploy; LOCAL BUILD): Eriugena's Versio operum S. Dionysii, PL 122.1025–1194C (9184), his Latin version of the whole Dionysian corpus for Charles the Bald, with the Testimonia, Floss's notes and the variant readings; his Latin rendered as Latin.
   'pl/122/versio-operum-s-dionysii',
   // — 2026-12-09 session (DRAFT line, Wilson to read before any deploy; LOCAL BUILD): Pseudo-Dionysius the Areopagite, Epistulae (PG 3.1065–1120), ten letters (to Gaius ×4, Dorotheus, Sosipater, Polycarp, Demophilus, Titus, John at Patmos); Greek beside English.
