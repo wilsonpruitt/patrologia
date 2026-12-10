@@ -1,0 +1,82 @@
+{
+  "_note": "Stint-scoped plate reads for 9179 chunks 0005–0009 (cols 0362D–0376D), stint B, E7 round 1. Merge into data/plate-reads.json works.9179.reads[]. Floss's VARIAE LECTIONES and NOTAE rows are in data/briefs/9179-PLATE-NOTES-B.tsv (75 rows: 57 vl incl. key 6* twice, 18 fn; 0 vl-prose; every anchor resolves exactly once on the injector's exact pass). NOTHING was injected into the Latin; the English carries an [nt:] twin at each of the 18 fn keys.",
+  "series": "pl",
+  "volume": 122,
+  "scan": "archive.org patrologiaecurs113unkngoog, https://archive.org/download/patrologiaecurs113unkngoog/page/n<LEAF>.jpg (copies cached by the setup stint, read in stint B's scratchpad). Each column cropped locally in four segments at 0.4x, foot full width at 0.4x and 0.8x (tesseract on the 0.8x foot, diffed against the transcription), line ends zoomed at 1.0–1.2x.",
+  "page_map": "leaf = (odd column + 73) / 2. CONFIRMED by the printed corner numbers on every leaf n217–n224 (361 … 375).",
+  "second_witness": "Google Books Princeton YkVOAAAAYAAJ, signed src, PA361–PA375, one per leaf, every column read on it where the archive clips; Michigan AXTYAAAAMAAJ PA367 for n220's VL line ends. Word-level claims only.",
+  "reads": [
+    {
+      "from": "0362C",
+      "to": "0362D",
+      "depth": "full",
+      "date": "2026-12-09",
+      "page": "n217",
+      "source": "archive n217, corners 361 / 362; Princeton PA361 (corners 361/362). SEAM leaf shared with stint A: this stint read the right column from §IV *Proinde humana ratio* (0362C) to the foot. No Floss key stands in that stretch; VL 1–2 and NOTAE a–e of n217 are all keyed in stint A's text (0361A–0362C) and were LEFT to stint A.",
+      "found": "Text collated word by word against chunk 0005: no difference. Floss: checked zero for stint B's columns."
+    },
+    {
+      "from": "0363A",
+      "to": "0364D",
+      "depth": "full",
+      "date": "2026-12-09",
+      "page": "n218",
+      "source": "archive n218, corners 363 / (right corner clipped; head JOANNIS SCOTI); Princeton PA363 (corners 363/364). The archive clips the right column's line ends throughout: that column was read on Princeton.",
+      "found": "Text collated word by word: no difference. VL 1–9 + 6* (6* printed twice in the text, at both *quas*, 0364B), NOTAE a–d recovered (data/briefs/9179-PLATE-NOTES-B.tsv)."
+    },
+    {
+      "from": "0365A",
+      "to": "0366D",
+      "depth": "full",
+      "date": "2026-12-09",
+      "page": "n219",
+      "source": "archive n219, corners 365 / 366; Princeton PA365. Black smear over the left margin of the left column (first letters of lines), every word legible on Princeton.",
+      "found": "Text collated: no difference (CHAPTER II end, III §I–IV). VL 1–7, NOTAE a–c recovered."
+    },
+    {
+      "from": "0367A",
+      "to": "0368D",
+      "depth": "full",
+      "date": "2026-12-09",
+      "page": "n220",
+      "source": "archive n220, corners 367 / (clipped); Princeton PA367; Michigan AXTYAAAAMAAJ PA367 for the VL line ends. Right column read on Princeton (archive clips it).",
+      "found": "Text collated: no difference. VL 1–11 (FOOT-INVENTORY said 10: key 11 is printed and keyed at *temetipsa*, 0368B), NOTAE a–b recovered. VL 8's siglum and VL 11's S are broken on all three copies: flagged."
+    },
+    {
+      "from": "0369A",
+      "to": "0370D",
+      "depth": "full",
+      "date": "2026-12-09",
+      "page": "n221",
+      "source": "archive n221, corners 369 / 370; Princeton PA369.",
+      "found": "ONE divergence: 0370C the plate prints *et perficitur.* (full stop, both copies) where the TEI has no stop before the next head: TEI patch filed (data/briefs/9179-PENDING-TEI-PATCHES-B.md). VL 1–11, NOTA a recovered."
+    },
+    {
+      "from": "0371A",
+      "to": "0372D",
+      "depth": "full",
+      "date": "2026-12-09",
+      "page": "n222",
+      "source": "archive n222, corners 371 / (clipped); Princeton PA371. Right column read on Princeton.",
+      "found": "Text collated: no TEI difference. 0371A *aut ab bene vivendum* is printed so on both copies (Floss's text; English [cj:]); 0372A *nullam in | evitabilem*: line-end word division with no hyphen on either copy (crux, no patch). VL 1–6, NOTA a recovered."
+    },
+    {
+      "from": "0373A",
+      "to": "0374D",
+      "depth": "full",
+      "date": "2026-12-09",
+      "page": "n223",
+      "source": "archive n223, corners 373 / 374; Princeton PA373.",
+      "found": "Text collated: no difference. VL 1–5, NOTAE a–f recovered."
+    },
+    {
+      "from": "0375A",
+      "to": "0376D",
+      "depth": "full",
+      "date": "2026-12-09",
+      "page": "n224",
+      "source": "archive n224, corners 375 / (clipped); Princeton PA375 (corners 375/376). Right column read on Princeton. SEAM with stint C: the right column's last three lines are §IV of CHAPTER V (*Nunc interim considerare debemus, utrum …*), chunk 0010's text, which carries no key on this leaf.",
+      "found": "Text collated: no difference. VL 1–6, NOTA a recovered (all in chunk 0009)."
+    }
+  ]
+}
