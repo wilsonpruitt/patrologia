@@ -1,0 +1,152 @@
+{
+ "_note": "Stint E plate reads for 9179 (chunks 0020-0025, cols 0405B-0423A). Merge into data/plate-reads.json works.9179.reads[]. Floss rows in data/briefs/9179-PLATE-NOTES-E.tsv (149 rows: 76 vl, 14 vl-prose, 59 fn). A dry run in a scratch copy of the tree injected 148/149 (the 1 skip is n239 VL 1, unplaced by design) and verify-english then passed 0020-0025 (note-marker parity included). The real tree was NOT injected.",
+ "series": "pl",
+ "volume": 122,
+ "scan": "archive.org patrologiaecurs113unkngoog, https://archive.org/download/patrologiaecurs113unkngoog/page/n<LEAF>.jpg, one leaf at a time to the stint scratchpad, cropped locally with PIL, deleted after use.",
+ "page_map": "leaf = (odd column + 73)/2 HOLDS throughout: n239=405/406, n240=407/408, n241=409/410, n242=411/412, n243=413/414, n244=415/416, n245=417/418, n246=419/420, n247=421/422, n248=423/424. Corners read on every leaf.",
+ "second_witness": "Google Books Princeton YkVOAAAAYAAJ, pg=PA<odd col>, signed src recipe; PA405-PA423 all fetched (575x914). Used for every line end and column the archive clips (heavily on n242, n244, n246) and for every foot.",
+ "reads": [
+  {
+   "from": "0405A",
+   "to": "0406D",
+   "depth": "full",
+   "date": "2026-12-09",
+   "page": "n239",
+   "source": "archive n239, corners 405/406 read first; Google Princeton YkVOAAAAYAAJ PA405 fetched (signed-src recipe) as second witness. Both columns read in 3 strips each plus bottom lines, zooms on doubtful sites; foot cropped full width and read on both copies; tesseract-lat foot OCR diffed against the transcription.",
+   "found": "Seam leaf with D: my lines run from the VI. head in 0405A to 0406D. Text = twin both columns (right-column line ends worn identically on both copies). VL 1-14 and NOTAE b-l transcribed; VL 2-14 and b-l placed; VL 1 (al. *autem*) UNPLACED, its key not visible on either copy. NOTA a (0405A, 'non est (a)', D's lines) left to D."
+  },
+  {
+   "from": "0407A",
+   "to": "0408D",
+   "depth": "full",
+   "date": "2026-12-09",
+   "page": "n240",
+   "source": "archive n240, corners 407/408 read first; Google Princeton YkVOAAAAYAAJ PA407 fetched (signed-src recipe) as second witness. Both columns read in 3 strips each plus bottom lines, zooms on doubtful sites; foot cropped full width and read on both copies; tesseract-lat foot OCR diffed against the transcription.",
+   "found": "Text = twin both columns (0407B resistitur, 0407C invidae). VL 1-6 (6 vl-prose), NOTAE a-c, all placed; matches inventory 6 / a-c."
+  },
+  {
+   "from": "0409A",
+   "to": "0410D",
+   "depth": "full",
+   "date": "2026-12-09",
+   "page": "n241",
+   "source": "archive n241, corners 409/410 read first; Google Princeton YkVOAAAAYAAJ PA409 fetched (signed-src recipe) as second witness. Both columns read in 3 strips each plus bottom lines, zooms on doubtful sites; foot cropped full width and read on both copies; tesseract-lat foot OCR diffed against the transcription.",
+   "found": "Text = twin both columns. 0410A *a praedestinatis* (no *non*) is printed on both copies; 0410A *verum est. omnis* point as TEI. VL 1-7, NOTAE a-d all placed; matches inventory. VL 5 'cod. *Und*' ends the line on both copies."
+  },
+  {
+   "from": "0411A",
+   "to": "0412D",
+   "depth": "full",
+   "date": "2026-12-09",
+   "page": "n242",
+   "source": "archive n242, corners 411/412 read first; Google Princeton YkVOAAAAYAAJ PA411 fetched (signed-src recipe) as second witness. Both columns read in 3 strips each plus bottom lines, zooms on doubtful sites; foot cropped full width and read on both copies; tesseract-lat foot OCR diffed against the transcription.",
+   "found": "Archive clips the right column (~4 letters): line ends read on PA411. Text = twin both columns (0411B *inquam* on both copies; 0411A *Sydonii*; 0412C *eorum merita supplicia*). VL 1-13 (1 vl-prose), NOTAE a-f, all placed; matches inventory."
+  },
+  {
+   "from": "0413A",
+   "to": "0414D",
+   "depth": "full",
+   "date": "2026-12-09",
+   "page": "n243",
+   "source": "archive n243, corners 413/414 read first; Google Princeton YkVOAAAAYAAJ PA413 fetched (signed-src recipe) as second witness. Both columns read in 3 strips each plus bottom lines, zooms on doubtful sites; foot cropped full width and read on both copies; tesseract-lat foot OCR diffed against the transcription.",
+   "found": "Black smear down the archive's left margin (Princeton clean). DIFFERENCES: 0413A the plate prints *per-|fidiae* across the column break (col 412 ends *merito per-*, col 413 opens *fidiae suae*) where the TEI has *perfidiae [0413A] fidiae*, a duplicated syllable: TEI patch filed. 0413B *numerum ele-|ctorum* with no full point on either copy; TEI point kept (E11), crux. VL 1-5, NOTAE a-e, all placed; matches inventory."
+  },
+  {
+   "from": "0415A",
+   "to": "0416D",
+   "depth": "full",
+   "date": "2026-12-09",
+   "page": "n244",
+   "source": "archive n244, corners 415/416 read first; Google Princeton YkVOAAAAYAAJ PA415 fetched (signed-src recipe) as second witness. Both columns read in 3 strips each plus bottom lines, zooms on doubtful sites; foot cropped full width and read on both copies; tesseract-lat foot OCR diffed against the transcription.",
+   "found": "Archive clips the right column by about a third: col 416 read entirely on PA415. Text = twin except 0416B *Iesum* on both copies against TEI *Jesum* (spelling, optional patch filed) and 0416D *defectum essentiae?* (the letter-sweep '?' row: Princeton shows a point and a faint speck, archive clipped; TEI kept). VL 1-9, NOTAE a-i (g prose), all placed; matches inventory."
+  },
+  {
+   "from": "0417A",
+   "to": "0418D",
+   "depth": "full",
+   "date": "2026-12-09",
+   "page": "n245",
+   "source": "archive n245, corners 417/418 read first; Google Princeton YkVOAAAAYAAJ PA417 fetched (signed-src recipe) as second witness. Both columns read in 3 strips each plus bottom lines, zooms on doubtful sites; foot cropped full width and read on both copies; tesseract-lat foot OCR diffed against the transcription.",
+   "found": "Text = twin except 0417A: both copies print *defectum essentiae? Quid significant*, the TEI drops the '?': TEI patch filed. The doubled clause 0416D/0417A is ON THE PLATE, explained by VL 1 (vl-prose: om. M, written in the codex's lower margin by the same hand); the doubled words look lighter-set on both copies. 0417B *miseraque esse.*: archive no point, Princeton a faint one; TEI point kept. VL 1-8 (1 vl-prose), NOTAE a-f (a, b, c prose; b keyed on the Cap. XVI head), all placed; matches inventory. Signature 'PATROL. CXXII' and '14' at foot (not notes)."
+  },
+  {
+   "from": "0419A",
+   "to": "0420D",
+   "depth": "full",
+   "date": "2026-12-09",
+   "page": "n246",
+   "source": "archive n246, corners 419/420 read first; Google Princeton YkVOAAAAYAAJ PA419 fetched (signed-src recipe) as second witness. Both columns read in 3 strips each plus bottom lines, zooms on doubtful sites; foot cropped full width and read on both copies; tesseract-lat foot OCR diffed against the transcription.",
+   "found": "Archive clips the right column and the foot's line ends: col 420 and the line ends read on PA419. Text = twin both columns. VL 1-12 (5-12 the later hand's marginal sentences = vl-prose; 8 carries Floss's leader dots '....cari'), NOTAE a-f; key b printed TWICE (0419A after *fecit*, 0419B after *fuit*, both copies), recorded as two rows of the same note. NOTA d's *[p?]unitam* first letters broken on both copies. Matches inventory 12 / a-f."
+  },
+  {
+   "from": "0421A",
+   "to": "0422D",
+   "depth": "full",
+   "date": "2026-12-09",
+   "page": "n247",
+   "source": "archive n247, corners 421/422 read first; Google Princeton YkVOAAAAYAAJ PA421 fetched (signed-src recipe) as second witness. Both columns read in 3 strips each plus bottom lines, zooms on doubtful sites; foot cropped full width and read on both copies; tesseract-lat foot OCR diffed against the transcription.",
+   "found": "Black smear down the archive's left margin (line starts read on PA421). Text = twin both columns except 0421B: both copies print *ad bonum sensibil  a bono* (dropped sorts) where the TEI has *sensibile,*: E11, the TEI reading construes, English follows it, crux, no patch. 0422A *eum ipsum factum* printed on both copies (= TEI). VL 1-14 (1 and 7 the later hand = vl-prose), NOTAE a-g, all placed; matches inventory."
+  },
+  {
+   "from": "0423A",
+   "to": "0423A",
+   "depth": "full",
+   "date": "2026-12-09",
+   "page": "n248",
+   "source": "archive n248, corners 423/424 read first; Google Princeton YkVOAAAAYAAJ PA423 fetched (signed-src recipe) as second witness. Both columns read in 3 strips each plus bottom lines, zooms on doubtful sites; foot cropped full width and read on both copies; tesseract-lat foot OCR diffed against the transcription.",
+   "found": "SEAM LEAF with F: only the first six lines of col 423 (0423A, to *creare voluit.*, the end of chunk 0025) are mine. Text = twin. Took VL 1 (vl-prose), VL 2, NOTA a (printed after the closing guillemet). Left to F: VL 3-13, NOTAE b-d."
+  }
+ ],
+ "variae_lectiones": "see data/briefs/9179-PLATE-NOTES-E.tsv (n239 1-14, n240 1-6, n241 1-7, n242 1-13, n243 1-5, n244 1-9, n245 1-8, n246 1-12, n247 1-14, n248 1-2 of 13; 90 VL incl. 14 vl-prose).",
+ "unplaced_starred_keys": [],
+ "unplaced_keys": [
+  {
+   "leaf": "n239",
+   "key": "1",
+   "note": "al. *autem*.",
+   "why": "key not visible on either copy; archive has a faint grave mark between *vocati,* and *qui etiam* (0405A), Princeton a speck over *ubi*; not guessed. Could lie in D's lines or mine."
+  }
+ ],
+ "floss_notae": [
+  {
+   "leaf": "n239",
+   "status": "b-l mine (b prose), all placed; a is D's (0405A)"
+  },
+  {
+   "leaf": "n240",
+   "status": "a-c placed"
+  },
+  {
+   "leaf": "n241",
+   "status": "a-d placed"
+  },
+  {
+   "leaf": "n242",
+   "status": "a-f placed"
+  },
+  {
+   "leaf": "n243",
+   "status": "a-e placed"
+  },
+  {
+   "leaf": "n244",
+   "status": "a-i placed (g prose)"
+  },
+  {
+   "leaf": "n245",
+   "status": "a-f placed (a, b, c prose; b on the Cap. XVI head)"
+  },
+  {
+   "leaf": "n246",
+   "status": "a-f placed (d, e, f prose); b printed twice, two rows"
+  },
+  {
+   "leaf": "n247",
+   "status": "a-g placed (a prose)"
+  },
+  {
+   "leaf": "n248",
+   "status": "seam: a mine (0423A); b-d are F's"
+  }
+ ]
+}
