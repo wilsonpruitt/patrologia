@@ -14,3 +14,5 @@ Order: letter sweep of the Latin NOW (before translation, so stints translate co
 ## Letter sweep DONE (Sonnet, 2026-12-09) — `LETTER-SWEEP.md`: P 46 / D 5 / ? 12 / B 6; recall pass residue 104 tokens, 0 differences.
 Coordinator: 45 patches accepted → `data/tei-patches/9179.json`; 426 *se ipsam* declined (word division only). 351: two TEI-only phrases (*humillimaque eruditione*; *de cetero meditaturum, nunquam*) deleted to the plate (both copies agree) — stint A records the TEI's longer text in its cruces as a possible other-printing reading (E11). n250 *liis*: E12 (sense *his*, crux, no marker). Re-chunked: 31 chunks, anchors identical.
 ## Round 1 stints A–C (Opus) — brief `data/briefs/E7-STINT-BRIEF.md`
+## Round 1 DONE — stints A (42 rows), B (75), C (66); harmonised (`HARMONISE-R1.md`, GLOSSARY § R1: 74 net replacements, negations unchanged). Coordinator: *animus* "mind" (E3 row 55, logged E22 exception), *diligere* "cherish", "prevenient"/*praevenire* "go before".
+## Round 2 stints D–F (Opus), bound by GLOSSARY § R1.

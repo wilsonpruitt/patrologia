@@ -292,3 +292,22 @@ TEI writes `--` and the plate prints a rule at each (0366C *priore —ut*, 0366D
 | *electus*, *reprobus* | the elect, the reprobate | |
 | *beatitudo*, *beatus* · *miseria*, *miser* | blessedness, blessed · misery, wretched | |
 | *animus* · *anima* | mind · soul | |
+
+## Harmonisation R1 (Opus harmoniser, 2026-12-09; rulings in `translate/eriugena-e7-praedestinatione/GLOSSARY.md` § R1, every site in `HARMONISE-R1.md`)
+Targeted replacements only; negations per chunk unchanged (0005 41, 0006 42, 0007 32, 0008 51, 0009 80, by script).
+- **0367B, Floss's NOTA b *Joan. IV, 16*:** ruled. The `[nt:]` stays "John 4:16" as printed (E21, as printed); **the verse quoted (*Deus est caritas*) is 1 John 4:16**, and this crux is where that is said.
+- **0371A `[cj: *ab*; read *ad*, "to"]`: kept.** Pattern 18: *ab* is a real word, and the faithful "from living well" asserts the opposite of the sentence's claim. The control is internal: the clause's own *aut ad male vivendum*, and *ab* cannot govern the accusative *vivendum*. It is not E12 (no non-word) and not a `[sic:]`. Rule 18a closes only the 2026-08-18 census, and this is a new site.
+- TERMS ⚑ ruled:
+  - *supplicium* "torment" (0376A, kept). *tormentum* "torture" (0363C, kept). *cruciare* "torture" (0369A, kept).
+  - *munus* → "boon" (0372A ×2, 0372D ×2, 0373D). *donum* stays "gift".
+  - *dilectio* → "dilection" (0367A, 0368B). *amor* "love". *diligere* → "cherish" (0368B–D ×12, 0371D). *amare* "love".
+  - *conditor* "founder" (0363A, 0373A: kept, by the census rule: *Creator* occurs).
+  - *conficitur*/*confectum* → "is/has been made out" (0363C, 0365C, 0368D, 0375A, 0376C). *concluditur* (0366B) and *conclusum* (0371C) keep "concluded".
+  - *duplex* → "twofold" (0369B "a twofold folding"). *dupla* keeps "double".
+  - *libertas arbitrii* "freedom of choice" and *libera voluntas* "free will": already conformed.
+- Also changed:
+  - *incommutabilis* "unchangeable" → "incommutable" (0363C, 0367C ×2, 0368B, 0369D, 0373A) and *commutabilitate* → "commutability" (0367C): A and C have "incommutable", with *immutabilis* "immutable".
+  - *beatitudo* "blessedness" → "beatitude" (0365C, 0366A, 0366B, 0369A, 0370B, 0373A, 0373C ×2, 0374C): A and C. *beatus* stays "blessed".
+  - *creatrix* "creatress" → "creatrix" (0372D): C ×2.
+  - *malefacta* "misdeeds" → "evil deeds" (0375B ×2): C's *malefactum* / *recte factum* pair.
+  - *animi* (0365A, 0369C): changed to "spirit" and then reverted to "mind" (coordinator: E3 row 55, a logged E22 exception).

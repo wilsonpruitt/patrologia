@@ -120,3 +120,13 @@ Sir 37:23–24 (minor wording, within Floss's citation), 1 Cor 2:2 (minor), Gal 
 | verbum / verba | word / words (lower case; no Son-sense in range) | |
 | dogma | dogma | |
 | haereticus / haeresis | heretic / heresy | |
+
+## Harmonisation R1 (Opus harmoniser, 2026-12-09; rulings in `translate/eriugena-e7-praedestinatione/GLOSSARY.md` § R1, every site in `HARMONISE-R1.md`)
+Targeted replacements only; negations per chunk unchanged (0001 49, 0003 40, 0004 35, by script).
+- **TERMS ⚑ *conditor* at 0362C: withdrawn as a mislabel.** The Latin there is *Creatoris* (*ad notitiam Creatoris sui*), so "Creator" is right. A's range has no *conditor*. *Creator* occurs 26× in 9179, so *conditor* keeps E3's "founder" (E22).
+- *supplicium* stays "torment" (0359C, 0360A; the Monitum's *supplicia*). *tormentum* → "torture" (Monitum, "the ineffable torture of evil wills"). *cruciandos* → "torturing men" (Monitum).
+- *animus*: changed to "spirit" (Monitum, 0357A, Floss 0357B a, 0359A, 0362A) and **then reverted to "mind"** by the coordinator (E3 row 55, a logged E22 exception). *mens* "mind". *ingeniorum* 0357A → "good wits", which matches *ingenii* "wit" at 0357B.
+- *dilectio* → "dilection": 0355A "your dilection", and Floss 0357C b (Gal 5:6 in Prudentius) "worketh by dilection". *diligere* → "cherish": Monitum *diligebam*, 0357A *diligenda*.
+- *conficitur* → "is made out": 0358A, 0362A. *rationabiliter* → "reasonably": 0358A, 0362A (E22 against *rationalis* "rational").
+- *damnare* → "damn": Monitum *damnati*, *damnandorum*, and 0357C *damnatur*.
+- *gratia praeveniens* → "prevenient grace" (coordinator): Floss n217 e, 0362C `[nt:]`. The Monitum's verb *qua praevenimur* "by which we are prevented" is not ruled and was left ⚑. *beatitudo* "beatitude" is the ruled word. *destinare* "destine" stays apart.

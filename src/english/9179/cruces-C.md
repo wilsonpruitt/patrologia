@@ -223,3 +223,22 @@ per Jesum Christum* (0377A, Rom 7:25), is the Clementine's opening words exactly
 | *Prud.* / *Cf. Prud.* (Floss) | Prudentius / Cf. Prudentius | |
 | *de libero arbitrio* (title) | *On Free Choice* | ⚑ follows the *liberum arbitrium* row |
 | *de vera religione* (title) | *On True Religion* | |
+
+## Harmonisation R1 (Opus harmoniser, 2026-12-09; rulings in `translate/eriugena-e7-praedestinatione/GLOSSARY.md` § R1, every site in `HARMONISE-R1.md`)
+Targeted replacements only; negations per chunk unchanged (0010 73, 0011 40, 0012 58, 0013 33, 0014 30, by script).
+- TERMS ⚑ ruled:
+  - ***auctoritas* "authorship" at 0378A: kept**, the one exception to "authority". *auctoritatem peccatorum … Creatori referre* is responsibility for the sins (the *auctor peccati* question), and "authority of your sins" would say nothing.
+  - *supplicium* "torment" at 0389A: kept (coordinator's ruling). The over-colouring noted in this file stands as a crux, not a change.
+  - *rationalis* "rational", *rationabilis* "reasonable": ruled (E22 over E3 row 109; A's two "rationally" changed).
+  - *libera voluntas* "free will", *liberum arbitrium* "free choice": ruled. *libertas voluntatis* is made "freedom of the will" (0378C, 0388C), and *liberum voluntatis arbitrium* "free choice of the will" (0380A).
+  - *donum* "gift", *munus* → "boon" (0388C ×2, 0389D).
+  - *animus* (0381B, 0382A, 0382C, 0383A ×3, 0383C, 0388A): changed to "spirit" and then reverted to "mind" (coordinator: E3 row 55 "mind · mind", a logged E22 exception, because "spirit" would meet *spiritus* at 0388B). *mens* "mind".
+  - *substitutio* "establishment": E3, confirmed.
+- Also changed:
+  - *confectum est* → "it has been made out" (0379B–C § IX, 0389B).
+  - *cruciatu* "anguish" → "torture" and *diligebatur* → "cherished" (0381B).
+  - *malefacti* "evil-doing" → "an evil deed" (0381A).
+  - *species* (of bodies) "forms" → "species" (0382D, 0383C). E3 row 66 binds, and C's "forms" collided with *formasque … corporum* at 0383B.
+  - *diligere* → "cherish" (0384A, 0387A *diligentibus se*, 0388A).
+  - *damnandos*, *damnandis* → "damned", "damning" (0383B, 0389A). *damnari* "damned" (0380A) and *damnatio* "damnation" were already conformed.
+- *duplex* "twofold" (0388A) and *creatrix* "creatrix" were already C's, and are ruled so.
