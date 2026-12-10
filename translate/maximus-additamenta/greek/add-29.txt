@@ -1,0 +1,38 @@
+# Add. 29 (CPG 7707.29) — Letter to Sophronius the monk, called Eukratas — SHORT FORM of Ep. 8 with an extra ending
+# (J–B: "short form of a letter", under Ep. ⟨Devreesse⟩). Epifanovich 1917, no. XXIX, p. 84.1–11 (pdf 57 L).
+# Form: see add-09.txt header.
+#
+# #fn ¹) (on the title) cod. Vatic. gr. 507, ff. 148–149v (= V).  [ERRATA p. 221: "84₂₃ 149." — a correction to a figure
+#      at p. 84 line 23. Line 23 of p. 84 is in no. XXX (out of scope), so the erratum probably does not touch this item;
+#      whether it corrects this footnote's folio figure instead is open (QUERIES).]
+# #fn ²) (E84.4, at ζημιωθῶ) Epist. 8 ad Joannem presbyt., PG 91, 440C–445B. The same kind of addition to this letter
+#      (84.4–11) is read also in cod. Laurent.-Medic. VII plut. 57, f. 1v (= L). The beginning of the letter is lost in the
+#      Florentine codex, so its addressee there is unknown.
+#
+# ⚠ OVERLAP WITH EP. 8. Epifanovich prints incipit——explicit for the text that is Migne's: E84.3 Ὁ κατὰ σάρκα πόθος …
+# πέφυκεν —— τοὺς ἐξ αὐτῶν στεφάνους (ζημιωθῶ) = Ep. 8, PG 91.440C–445B (src/greek/maximus-confessor-epistulae/0008.md,
+# the letter headed Η΄; our English translate/maximus-epistulae/me-008.en.md, "LETTER 8"), which there ends … ζημιωθῶ
+# στεφάνους, ὡς λειποτάκτης ἐν τῇ πείρᾳ τῶν δεόντων γενόμενος + a closing greeting (Διὰ τοῦ γράμματος … παρατεθῆναι),
+# neither of which Epifanovich's form has.
+# SURPLUS (translate): the title E84.1–2 (a different heading: to Sophronius Eukratas); E84.4 δόξης αἰσχύνην
+# ἀντικαταλλαττόμενος (the short form's own end of the sentence, in place of Migne's ὡς λειποτάκτης …); and the whole extra
+# ending E84.4 Ἵνα δὲ καὶ τὸ νῦν … E84.11 ἀναστάσεως (the baptism of the Jews and Samaritans of Africa by the eparch).
+# Round brackets ( ) are Epifanovich's, transcribed as printed: (ζημιωθῶ) probably marks the word as standing elsewhere
+# in the MS than in Migne's order (his sign is not explained for this item: QUERIES);
+# (ἡμῖν) E84.8 is his supplement (L has ἡμῖν; see app.).
+
+[E84.1] Μαξίμου μοναχοῦ πρὸς Σωφρόνιον μονάζοντα τὸν ἐπίκλην
+[E84.2] Εὐκρατᾶν ἐπιστολὴ γέμουσα καλῶν μερίων¹).
+[E84.3] Ὁ κατὰ σάρκα πόθος χρόνῳ μαραίνεσθαι πέφυκεν——τοὺς ἐξ αὐτῶν
+[E84.4] στεφάνους (ζημιωθῶ ²), δόξης αἰσχύνην ἀντικαταλλαττόμενος. Ἵνα δὲ καὶ τὸ νῦν
+[E84.5] γενόμενον ἐνταῦθα καινοπρεπὲς γνῶτε μυστήριον, τίμιοι πατέρες, ἐρῶ συντόμως.
+[E84.6] Ὁ εὐλογημένος καὶ γνήσιος τοῦ Θεοῦ δοῦλος πανεύφημος ἔπαρχος, πάντα διὰ
+[E84.7] τῆς θείας χάριτος κατὰ σκοπὸν πράξας πρὸς τοὺς εὐσεβεστάτους ἡμῶν βασιλεῖς,
+[E84.8] ἐπανῆλθε (ἡμῖν) φαιδρός, τῇ χάριτι καταγλαϊσμένος τοῦ Πνεύματος, καὶ πάντας
+[E84.9] ἄφνω τοὺς κατὰ πᾶσαν τὴν Ἀφρικὴν οἰκοῦντας Ἰουδαίους καὶ Σαμαρείτας αὐτο-
+[E84.10] χθόνας τε καὶ ξένους εἰς πολλοὺς συντεινούσας ψυχῶν μυριάδας σὺν γ{?}ναιξὶ καὶ τέκ-
+[E84.11] νοις καὶ οἰκέταις ἐποίησε Χριστιανοὺς τῇ ἡμέρᾳ τῆς ἁγίας Χριστοῦ ἀναστάσεως.
+#app (p. 84) 8 ἡμῖν L. 10 πολλοὺς L; πολλὰς V. 11 ἱκέταις L. 11 τῇ ἡμέρᾳ τῆς Πεντηκοστῆς L.   [17 σηπαιδῶνος belongs to no. XXX]
+# Note the variant at E84.11: L dates the baptism to the day of PENTECOST, V (printed) to the day of the Resurrection.
+# E84.10 γ{?}ναιξὶ: at 3x zoom the second letter reads as a thin ι (γιναιξὶ), not υ; a worn υ or a wrong sort. Sense certain (γυναιξί). QUERIES.
+# Second read 2026-12-10 against crop 057L_150: all other letters as transcribed.

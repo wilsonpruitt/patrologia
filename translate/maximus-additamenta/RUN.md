@@ -29,3 +29,96 @@ once. No push/deploy in this run.
 
 ## Log
 - 2026-12-10: setup agent launched (Opus).
+
+## Setup DONE (2026-12-10, setup agent, brief 157)
+
+**Files (all new, committed):**
+- `SETUP.md`: the map, the items, the counts and the burn.
+- `greek/add-{09,14,16,17,18,19,21,23,26,29,31,34}.txt`: the working Greek, each line tagged `[E<page>.<line>]`, each read
+  twice against the image.
+- `greek/add-26-figure.png`: the plate, at native resolution.
+- `greek/QUERIES.md`
+- `CHUNKS.tsv`
+- `CARD.md`
+- `GLOSSARY.md`
+- `_briefs/ad-001_003.md`
+
+**Map.**
+- pdf 18–52: left page = 2n−28.
+- pdf 53: p. 78 on the left; the right half is the unnumbered plate (the MS figure of Add. 26).
+- pdf 54: the left half is blank; the right half is p. 79.
+- pdf 55 onward: left page = 2n−30.
+- The drift is the plate leaf. Every arm was checked against the printed corners.
+- Book pages per item:
+  - 9: 28–29
+  - 14: 60–61
+  - 16: 61–62
+  - 17: 62–63
+  - 18: 64–65
+  - 19: 66–67
+  - 21: 68–70
+  - 23: 71–72
+  - 26: 78–80 + plate
+  - 29: 84
+  - 31: 85
+  - 34: 91–93
+
+**J–B identifications.** All confirmed against Epifanovich's page, with these specifics:
+- 16 follows Opusc. 13 in its MS and goes with mo-016.
+- 17: the chapters are numbered 58, 59 and 92 "of the same". They go with the treatise of Opusc. 2–3 (mo-004/005), but see ⬜.
+- 21: the surplus is 16 spans over Opusc. 14 (map in `add-21.txt`).
+- 23: the first half is Ep. 15 at PG 91.557D–560A (me-020). The surplus is E72.3–24 plus the title.
+- 29: the short form of Ep. 8 (me-008). Its surplus is the title, one phrase, and a new ending (the baptism of the Jews and
+  Samaritans of Africa at Easter; L has Pentecost).
+- 31: a Gregory of Nyssa testimony added to Ep. 15 at PG 91.549A (me-019).
+
+**Counts (Greek words; surplus only for 21, 23 and 29):**
+
+| item | words |
+|---|---|
+| 9 | 100 |
+| 14 | 259 |
+| 16 | 268 |
+| 17 | 398 |
+| 18 | 571 |
+| 19 | 545 |
+| 21 | 402 |
+| 23 | 240 |
+| 26 | 382 |
+| 29 | 95 |
+| 31 | 33 |
+| 34 | 625 |
+| **total** | **3,918** (3,520 without 17) |
+
+**Burn.** At ≈330–400K tokens per 1,000 Greek words, the translation is ≈**1.3–1.6M tokens** (≈1.2–1.4M without 17). This
+is in line with the ≈1.5M stated for R5. The plan is three chunks (1,596 / 1,697 / 625) in one stint.
+
+**⬜ for the coordinator:**
+1. **Add. 17.** Epifanovich's table of contents calls it "extracts from Damascene" (the chapter numbers fit the *Expositio
+   fidei*). Translate it as a fragment, or drop it? (Not checked against Damascene; outside the brief.)
+2. **QUERIES readings:**
+   - 14 E61.3 ἀδικεῖ/ἀδικεῖν;
+   - 17 E63.22 [σωτηρίας];
+   - 21: the 4)/5) explicits (θέσεως is a misprint for φύσεως);
+   - 23 E72.7: polarity, αὐθυπόστατον οὖσαν;
+   - 26 E78.1 δυαθῆναι;
+   - 26: the bracketed diagram words;
+   - 29: (ἡμῖν), and the Pentecost variant.
+3. **Glossary hard cases:**
+   - ἔμπολις (23);
+   - πρόβλημα of the Spirit (26);
+   - θεώρημα (26);
+   - ὅρος vs ὁρισμός in 34 (the binding "both = definition" fails there);
+   - ἐκνίκησις / μετάδοσις / θεοκίνητος (18);
+   - σκινδαψός (34);
+   - μέρια (29);
+   - πλεονεξία / μειονεξία (14).
+   - Every other new-term row is a ⬜ proposal.
+4. **Card layout:**
+   - the surplus-span layout for 21, 23 and 29 (a bracketed pointer to our existing English, then the new text);
+   - the fragment headnote form;
+   - the three flag T notes (14, 26, 34), anchored in the headnotes.
+5. **Record only, no English turns on these:**
+   - 17: the folio (note says f. 116, margin says 140);
+   - the errata "84₂₃ 149." (falls in no. XXX);
+   - p. 92 line numbering one short (tag E92.18a).
