@@ -91,3 +91,7 @@ Rulings (binding on the three fixers, model `translate/eriugena-versio-ambiguoru
 - **Polarity:** `data/polarity/9184.json` recorded via `polarity-record.mjs` (49 chunks, 8 negation-class findings from the blind reads, all fixed, ours 8). The record states these are the readers' findings, not an exhaustive site count. Wilson may want a full count run.
 - **Preflight:** 13/13, exit 0 (needed `~/.venvs/collatinus-arm/bin/python scripts/build-lookup.py` first; the preflight's hint names the missing `collatinus` venv).
 - **For Wilson:** read the DRAFT About; the sigla A–H list does stand at the head of the page (chunk 0000, printed on cols 1023/1024, below the end of the preceding work) as the key to the variants, so the About says so rather than saying it is absent; `englishState` "ours" + deploy are his OKs; the page WILL deploy as a draft until DRAFT is removed.
+
+## SHIPPED 2026-12-09 — 9184 (work 4160) ours, deployed dpl_FZhnUcKHBADSy1JGrWQ5bGNx29xm (Wilson: "Approve all")
+Live https://migne.app/pl/122/versio-operum-s-dionysii/ (200; cruces 200; no DRAFT; c1194c present; on landing). DN two Greek repairs (θεολογικὰς, παρέργου) live in the same deploy.
+⬜ Open: preflight's lookup hint names `~/.venvs/collatinus` (absent here; use `~/.venvs/collatinus-arm`). 9180's bare sigla list shows B∗/B∗∗ with an italic crossing (pre-existing).
