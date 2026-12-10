@@ -186,3 +186,14 @@ together; ἀπαύγασμα radiance; ἀρχή (16) origin; τὸ τριχῇ
 
 **Open cruces (no action taken, for the coordinator):** none beyond the above; Add. 21's 4)/5) explicits left without a
 note as ruled (a reader sees the same explicit twice).
+
+## Coordinator: sweep rulings on the translator's clashes (2026-12-10; the fixer applies them with the blind findings)
+The edition is one book: where the shipped corpus has a settled English, the Additamenta follow it (the glossary proposals yield).
+- ἐνανθρώπησις → **"becoming man"** (as Epistulae/Opuscula); Add. 9's heading likewise ("On the divine becoming man" form; the Latin
+  label *De divina inhumanatione* may stand in the headnote).
+- ἄθροισμα → **"aggregate"** (as mo-016, me-019, which sit beside the Add. 21 pointers).
+- τὸ λογιστικόν → **"rational power"** (Opuscula glossary).
+- διάκρισις in Add. 14: keep **"discernment"** where the sense is the moral virtue (a different sense from the Christological
+  "distinction"); one T note at first use.
+- Add. 21 4)/5): add a one-line T note where the same explicit recurs, so the reader is not left wondering.
+- Blind read launched: R1 ad-001, R2 ad-002+003 (`BLIND-READ.md`).
