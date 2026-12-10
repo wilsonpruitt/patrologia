@@ -1,0 +1,118 @@
+{
+ "_note": "Stint C plate reads for 9179 (chunks 0010-0014, cols 0377A-0390C). Merge into data/plate-reads.json works.9179.reads[]. Floss rows in data/briefs/9179-PLATE-NOTES-C.tsv (66 rows: 52 vl, 1 vl-prose, 13 fn). A dry run in a scratch copy of the tree injected 66/66 (0 skipped) and verify-english then passed 0010-0014 (note-marker parity included). The real tree was NOT injected.",
+ "series": "pl",
+ "volume": 122,
+ "scan": "archive.org patrologiaecurs113unkngoog, https://archive.org/download/patrologiaecurs113unkngoog/page/n<LEAF>.jpg (4309x6684), one leaf at a time to the stint scratchpad, cropped locally with PIL, deleted after use.",
+ "page_map": "leaf = (odd column + 73)/2 HOLDS throughout: n224=375/376, n225=377/378, n226=379/380, n227=381/382, n228=383/384, n229=385/386, n230=387/388, n231=389/390. Corners read on every leaf.",
+ "second_witness": "Google Books Princeton YkVOAAAAYAAJ, pg=PA<odd col>, signed src from jscmd=click3 with a fresh cookie jar and Referer; PA375-PA389 all fetched (575 px). Used for every right-edge line end the archive clips and for every foot. Word level only.",
+ "reads": [
+  {
+   "from": "0376D",
+   "to": "0376D",
+   "depth": "full",
+   "date": "2026-12-09",
+   "page": "n224",
+   "source": "archive n224, corners 375/376 read first; Google Princeton YkVOAAAAYAAJ PA375 fetched (signed-src recipe, fresh jar) as second witness. Both columns read in 3 strips each at 0.42x plus bottom lines, zooms on doubtful sites; foot cropped full width (two halves at 0.55x) and read on both copies; tesseract-lat column OCR diffed against the twin on both columns.",
+   "found": "SEAM LEAF (stint B's columns). Only the last three lines of col 376 (chunk 0010's opening 'IV. Nunc interim ... ita neminem compellat') read, on archive and PA375 (archive clips the right edge): no key in those lines. All n224 VL 1-6 and NOTAE a lie in B's text and were left to B. Text of the three lines = twin."
+  },
+  {
+   "from": "0377A",
+   "to": "0378D",
+   "depth": "full",
+   "date": "2026-12-09",
+   "page": "n225",
+   "source": "archive n225, corners 377/378 read first; Google Princeton YkVOAAAAYAAJ PA377 fetched (signed-src recipe, fresh jar) as second witness. Both columns read in 3 strips each at 0.42x plus bottom lines, zooms on doubtful sites; foot cropped full width (two halves at 0.55x) and read on both copies; tesseract-lat column OCR diffed against the twin on both columns.",
+   "found": "Text = twin word for word (the D-row Audite/Audito at 0378D is the known letter-sweep row: archive Audito, Google Audite; TEI stands). VL 1-3 placed; NOTAE a, b (prose), c (locator) placed."
+  },
+  {
+   "from": "0379A",
+   "to": "0380D",
+   "depth": "full",
+   "date": "2026-12-09",
+   "page": "n226",
+   "source": "archive n226, corners 379/380 read first; Google Princeton YkVOAAAAYAAJ PA379 fetched (signed-src recipe, fresh jar) as second witness. Both columns read in 3 strips each at 0.42x plus bottom lines, zooms on doubtful sites; foot cropped full width (two halves at 0.55x) and read on both copies; tesseract-lat column OCR diffed against the twin on both columns.",
+   "found": "Text = twin. Right edge of col 380 heavily blotted/clipped on archive: every line end read on PA379, no hidden key. VL 1-8 placed; NOTAE a (locator), b (prose) placed."
+  },
+  {
+   "from": "0381A",
+   "to": "0382D",
+   "depth": "full",
+   "date": "2026-12-09",
+   "page": "n227",
+   "source": "archive n227, corners 381/382 read first; Google Princeton YkVOAAAAYAAJ PA381 fetched (signed-src recipe, fresh jar) as second witness. Both columns read in 3 strips each at 0.42x plus bottom lines, zooms on doubtful sites; foot cropped full width (two halves at 0.55x) and read on both copies; tesseract-lat column OCR diffed against the twin on both columns.",
+   "found": "Two TEI/plate differences, both copies agree: 0382A plate ends Cap. VI sec. III with 'praelatus est.' (TEI no stop); 0382B 'male utitur.' (TEI no stop); also 0381D plate 'quamdam' vs TEI 'quandam' (orthographic; not in the letter sweep). Patches filed (9179-PENDING-TEI-PATCHES-C.md). Printed brackets '[non]' at 0381C as TEI. VL 1-9 placed; NOTA a placed."
+  },
+  {
+   "from": "0383A",
+   "to": "0384D",
+   "depth": "full",
+   "date": "2026-12-09",
+   "page": "n228",
+   "source": "archive n228, corners 383/384 read first; Google Princeton YkVOAAAAYAAJ PA383 fetched (signed-src recipe, fresh jar) as second witness. Both columns read in 3 strips each at 0.42x plus bottom lines, zooms on doubtful sites; foot cropped full width (two halves at 0.55x) and read on both copies; tesseract-lat column OCR diffed against the twin on both columns.",
+   "found": "Text = twin; printed '[sedibus]' as TEI. Right column clipped on archive, line ends read on PA383. VL 1-12 placed (the inventory's doubt 'only 11 entries' is resolved: 12 keys, 12 entries, key 8 = fortasse); NOTAE a-c placed."
+  },
+  {
+   "from": "0385A",
+   "to": "0386D",
+   "depth": "full",
+   "date": "2026-12-09",
+   "page": "n229",
+   "source": "archive n229, corners 385/386 read first; Google Princeton YkVOAAAAYAAJ PA385 fetched (signed-src recipe, fresh jar) as second witness. Both columns read in 3 strips each at 0.42x plus bottom lines, zooms on doubtful sites; foot cropped full width (two halves at 0.55x) and read on both copies; tesseract-lat column OCR diffed against the twin on both columns.",
+   "found": "Text = twin. VL 1-7 placed (7 = vl-prose, translated [nt:]); NOTAE a, b placed. Foot carries the signature 'PATROL. CXXII.' and '13' (not notes)."
+  },
+  {
+   "from": "0387A",
+   "to": "0388D",
+   "depth": "full",
+   "date": "2026-12-09",
+   "page": "n230",
+   "source": "archive n230, corners 387/388 read first; Google Princeton YkVOAAAAYAAJ PA387 fetched (signed-src recipe, fresh jar) as second witness. Both columns read in 3 strips each at 0.42x plus bottom lines, zooms on doubtful sites; foot cropped full width (two halves at 0.55x) and read on both copies; tesseract-lat column OCR diffed against the twin on both columns.",
+   "found": "Text = twin; printed '[cum]' at 0387B as TEI. Right column clipped on archive; keys 8 (omnes) and 9 (voluntarie) read on PA387. VL 1-11 placed; the inventory's doubt on key 9 is resolved: PA387 prints the numeral 9 before 'Cod. voluntariae.' at the line end the archive clips. NOTAE: CHECKED ZERO (no NOTAE rule on this page, both copies)."
+  },
+  {
+   "from": "0389A",
+   "to": "0390C",
+   "depth": "full",
+   "date": "2026-12-09",
+   "page": "n231",
+   "source": "archive n231, corners 389/390 read first; Google Princeton YkVOAAAAYAAJ PA389 fetched (signed-src recipe, fresh jar) as second witness. Both columns read in 3 strips each at 0.42x plus bottom lines, zooms on doubtful sites; foot cropped full width (two halves at 0.55x) and read on both copies; tesseract-lat column OCR diffed against the twin on both columns.",
+   "found": "SEAM LEAF with stint D. Read in full; text = twin (the plate prints the em-dashes the twin gives as '--' at 0389B and 0390A). Taken: VL 1, 2 (col 389), 3 (0390B, paene); NOTAE a (0389A), b (0389C, prose). LEFT to stint D (keys in chunk 0015's text, 0390C 'II. Proinde' onward): VL 4 (accidentia), 5 (revelatum est), NOTAE c (Isai. LIII, 1), d (Job X, 8), e (Psalm. XXXIII, 16)."
+  }
+ ],
+ "variae_lectiones": "see data/briefs/9179-PLATE-NOTES-C.tsv (n225 1-3, n226 1-8, n227 1-9, n228 1-12, n229 1-7, n230 1-11, n231 1-3 of 5; 53 VL incl. 1 vl-prose). No starred keys in this range.",
+ "unplaced_starred_keys": [],
+ "floss_notae": [
+  {
+   "leaf": "n224",
+   "status": "seam: NOTA a is B's (not in C's lines)"
+  },
+  {
+   "leaf": "n225",
+   "status": "a, b (prose), c placed"
+  },
+  {
+   "leaf": "n226",
+   "status": "a, b (prose) placed"
+  },
+  {
+   "leaf": "n227",
+   "status": "a placed"
+  },
+  {
+   "leaf": "n228",
+   "status": "a, b, c placed"
+  },
+  {
+   "leaf": "n229",
+   "status": "a, b placed"
+  },
+  {
+   "leaf": "n230",
+   "status": "CHECKED ZERO: no NOTAE rule on this page (foot cropped full width, both copies)."
+  },
+  {
+   "leaf": "n231",
+   "status": "a, b (prose) placed; c, d, e left to stint D (chunk 0015 text)"
+  }
+ ]
+}
