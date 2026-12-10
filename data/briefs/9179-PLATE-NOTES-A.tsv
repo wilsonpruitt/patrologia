@@ -1,0 +1,43 @@
+page	col	note_no	note_text	anchor_words	anchor_in_our_latin	layer
+n213	0353	a	Eccl. XXXVII, 23, 24.	Omni enim sapientia defraudatus est (a)	yes — key read at the plate (archive n213 + Princeton PA353); Monitum note, printed with (b)-(g) at the foot of n213 in the editor's parenthetical-letter style, no NOTAE rule	fn
+n213	0353	b	Proverb. X, 19.	In multiloquio non effugies peccatum (b)	yes — key read at the plate (archive n213 + Princeton PA353); ⚑ after the key the archive copy prints a comma, Princeton a full stop (our TEI: full stop): copies disagree, TEI stands; the archive's 1 of 19 is a broken sort, Princeton clean	fn
+n213	0353	c	I Cor. II, 2.	Jesum et hunc crucifixum (c)	yes — key read at the plate (archive n213 + Princeton PA353)	fn
+n213	0353	d	Gal. VI, 14.	mundus crucifixus est, et ego mundo (d)	yes — key read at the plate (archive n213 + Princeton PA353); ⚑ the a of Gal. is a broken sort on BOTH copies (prints G.l.): settled by the verse quoted (Mihi autem absit gloriari ... et ego mundo = Gal 6:14), not by the letter	fn
+n213	0353	e	Luc. XVIII, 8.	inveniet fidem in terra? (e) *et quod Apostolus	yes — key read at the plate (archive n213 + Princeton PA353); the key stands after the question mark, before the roman et quod	fn
+n213	0353	f	II Tim. IV, 4, 5.	ad fabulas autem convertentur (f)	yes — key read at the plate (archive n213 + Princeton PA353); ⚑ printed 4, 5: the words quoted are 2 Tim 4:3-4 (carried as printed)	fn
+n213	0353	g	I Timoth. VI, 20.	quam quidam promittentes circa fidem exciderunt (g)	yes — key read at the plate (archive n213 + Princeton PA353)	fn
+n214	0355A	1	*Johannis Scoti — praefatio* om. cod., recentior m. Sec. forte XV supra adscr. *Johannes Scotus seu Erugena*.	PRAEFATIO (1). Dominis illustribus	yes — key read at the plate (archive n214 + Princeton PA355); the key is on the head PRAEFATIO; the archive clips the end of the first VL line (Scot[...]), Princeton reads Scotus seu	vl-prose
+n214	0355A	2	Cod. *chatholica*, sic fere ubique.	est professio catholica (2), non est dedignata	yes — key read at the plate (archive n214 + Princeton PA355)	vl
+n214	0355B	3	Sic cod., M. *parum — parum*.	partim (3) vero deorsum versus	yes — key read at the plate (archive n214 + Princeton PA355); the key is on the SECOND partim	vl
+n214	0356A	4	Sic cod., M. *utimur*.	sui splendoris utuntur (4)	yes — key read on Princeton PA355 (the archive clips utuntur and its key at the right edge)	vl
+n214	0356A	5	Cod. *diffinitionem*, sic ubique.	praedestinationis definitionem (5) roborare	yes — key read at the plate (archive n214 + Princeton PA355); the archive clips 5 Cod. at the end of the VL line, Princeton reads it	vl
+n214	0356B	6	Cod. *obuedientiae*, sic ubique.	et nostrae obedientiae (6) non spernenda	yes — key read at the plate (archive n214 + Princeton PA355)	vl
+n215	0357B	1	Cod. *quotienscunque*.	ut, quotiescunque (1) reperiatis	yes — key read at the plate (archive n215 + Princeton PA357)	vl
+n215	0357B	a	Ipse J. Scotus sentire videtur, ea, quae in hoc libro docuit de aequalitate divinae praescientiae et praedestinationis, nec non de divina inscitia eorum, quae non sunt, quo peccatum, mors, poenae, malum ab ipso numerantur, a communi sensu omnino recedere. Ideoque, ne catholicorum animi nimis offendantur, haec praemonet. Reapse autem ejus doctrinam in his capitibus a veritate longe recedere, ex libro ipso facile patet.	non in nihilo, sed in aliquo esse (a)	yes — key read at the plate (archive n215 + Princeton PA357); the key closes the Praefatio's last prose sentence, before Pax Christi	fn
+n215	0357C	2	Cod. *quadruvio*, sic ubique.		no — key not visible on either copy. The only quadrivio on the page is 0358B humanae ratiocinationis quadrivio ad ipsam disputandi, where both copies leave a wider space after the word but print no numeral; the Cap. I head carries 3 and b only. NOT placed by inference	vl
+n215	0357C	b	Ad haec Prudentius: *Nec illud quadrivium, nec ullas mundanae sapientiae species ad omnem quaestionem solvendam sufficere absque gratia Dei et fide, quae per dilectionem operatur, ac veraci studio et sanctarum scientia Scripturarum.*	omnem quaestionem solvi* (b) .	yes — key read at the plate (archive n215 + Princeton PA357); on the Cap. I head, after VL 3	fn
+n215	0357C	3	Titulus in cod. deest; addidi ex Prudentio.	omnem quaestionem solvi* (3) .	yes — key read at the plate (archive n215 + Princeton PA357); on the Cap. I head, beside NOTA b; the plate prints so.vi (broken l)	vl-prose
+n215	0357D	c	Augustin. *de vera relig.* c. 5.	nobiscum communicant » (c)	yes — key read at the plate (archive n215 + Princeton PA357)	fn
+n215	0358B	4	Cod. *inluminat*, sic ubique.	quae illuminat (4) cor quaerentium	yes — key read at the plate (archive n215 + Princeton PA357)	vl
+n215	0358C	5	Cod. *benivolum*.	vel benevolum (5), vel intentum	yes — key read at the plate (archive n215 + Princeton PA357)	vl
+n215	0358C	6	Cod. *proymio*.	vel docilem prooemio (6) facere	yes — key read at the plate (archive n215 + Princeton PA357)	vl
+n216	0359A	1	Cod. *exilarent*.	contristent, exhilarent (1), exhortentur	yes — key read at the plate (archive n216 + Princeton PA359)	vl
+n216	0359A	a	I Cor. XI, 19.	manifesti fiant inter vos* (a), utamur	yes — key read at the plate (archive n216 + Princeton PA359)	fn
+n216	0359B	2	Sic cod., M. *malunt*.	dormire malumus (2), quam lucem	yes — key read at the plate (archive n216 + Princeton PA359)	vl
+n216	0359B	3	Sic cod., M. *et* insidias.	semper invidet, insidias (3) nostrae	yes — key read at the plate (archive n216 + Princeton PA359)	vl
+n216	0359C	4	*sunt* om. cod.	funditus explosae [sunt] (4), ne ullum	yes — key read at the plate (archive n216 + Princeton PA359); Floss's supplied [sunt] is printed in brackets	vl
+n216	0359C	5	Sic cod., M. *non*.	novo nunc (5) machinamento	yes — key read at the plate (archive n216 + Princeton PA359); the archive clips M. non at the end of the VL line, Princeton reads it	vl
+n216	0359C	6	Cod. G., sic ubique.	scilicet G[otescalcum] (6), duas	yes — key read at the plate (archive n216 + Princeton PA359)	vl
+n216	0359D	b	Rom. VI, 21.	bonorum vero vita aeterna* (b): qui sunt mali	yes — key read at the plate (archive n216 + Princeton PA359)	fn
+n216	0360A	7	Emend., cod. *fari*.	alterius necessitate fati (7) nec in meritum	yes — key read on Princeton PA359 (the archive clips the line end)	vl
+n216	0360A	c	Psal. XXIV, 10.	misericordia et veritas* (c)? Quod apertius	yes — key read on Princeton PA359 (the archive clips the line end)	fn
+n216	0360A	d	Psal. C, 1.	cantabo tibi Domine* (d). Quibus	yes — key read at the plate (archive n216 + Princeton PA359)	fn
+n216	0360C	8	Sic cod., M. *quidquid*.	Atqui quicquid (8) de divina	yes — key read at the plate (archive n216 + Princeton PA359)	vl
+n216	0360D	e	Augustin. *de dono persever.* c. 17.	praeparatio atque dispositio » (e)	yes — key read at the plate (archive n216 + Princeton PA359)	fn
+n217	0361A	a	Col. II, 3.	et sapientiae absconditi* (a)	yes — key read at the plate (archive n217 + Princeton PA361)	fn
+n217	0361B	b	Prudentius animadvertit, *sapientiam, veritatem, voluntatem in Deo essentialiter praedicari, praedestinationem vero et praescientiam relative*, ideoque differentiam adesse.	et falsissime suadetur (b)	yes — key read at the plate (archive n217 + Princeton PA361)	fn
+n217	0361B	c	Cf. Augustin. *de Praedest. sanct.* c. 10.	omnis praescientia praedestinatio dicatur (c)	yes — key read at the plate (archive n217 + Princeton PA361)	fn
+n217	0361C	d	J. Scotus pariter Cap. XV, 4, et passim, praescientiam et praedestinationem unum idemque esse affirmat. Sed reapse eae plurimum inter se differunt; quoniam multa praesciuntur, quae non praedestinantur, nulla vero praedestinantur, nisi praesciantur. Cf. Prudentium.	hoc est praescire (d); unius enim	yes — key read at the plate (archive n217 + Princeton PA361)	fn
+n217	0362A	1	Cod. *nanque*, sic semper.	in eo namque (1), in quo una vera	yes — key read at the plate (archive n217 + Princeton PA361)	vl
+n217	0362A	2	Sic cod., pro *hi* M. *in*.	quot sunt hi (2), quibus donantur	yes — key read at the plate (archive n217 + Princeton PA361); M.'s reading is blotted on the archive copy, Princeton reads in	vl
+n217	0362C	e	Probe scias, neminem omnino nisi praevenientis Dei gratiae adspiratione saltem laboris studium posse concipere.	dono pervenire non potest (e)	yes — key read at the plate (archive n217 + Princeton PA361)	fn

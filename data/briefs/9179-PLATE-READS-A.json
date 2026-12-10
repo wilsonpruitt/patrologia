@@ -1,0 +1,82 @@
+{
+ "_note": "Stint A plate reads for 9179 (chunks 0000-0004, cols 0347-0362C). Merge into data/plate-reads.json works.9179.reads[]. Floss + Monitum rows in data/briefs/9179-PLATE-NOTES-A.tsv (42 rows: 7 Monitum fn a-g, 14 fn, 2 vl-prose, 19 vl). A dry run in a scratch copy of the tree injected 41/42; the 1 skip is VL 2 on n215 (*quadruvio*), key invisible on both copies, intentionally unplaced. The real tree was NOT injected.",
+ "series": "pl",
+ "volume": 122,
+ "scan": "archive.org patrologiaecurs113unkngoog, https://archive.org/download/patrologiaecurs113unkngoog/page/n<LEAF>.jpg, one leaf at a time to the stint scratchpad, cropped locally, deleted after use.",
+ "page_map": "leaf = (odd column + 73)/2 HOLDS throughout n210-n217 (n210=347/348 ... n217=361/362). Corners read on every leaf.",
+ "second_witness": "Google Books Princeton YkVOAAAAYAAJ, pg=PA<odd col>, signed-src fetch; PA347-PA361 used for every clipped line end and every foot. Word level.",
+ "reads": [
+  {
+   "from": "0347",
+   "to": "0348",
+   "depth": "full",
+   "date": "2026-12-09",
+   "page": "n210",
+   "source": "archive n210 + Princeton PA347",
+   "found": "corners 347/348 read; top half of leaf is 9176 (no notes taken). Title block, banner and 'Ad fidem' line read; running text of the Monitum agrees with the TEI as patched by the letter sweep. Plate misprint *totem* (sweep B row; TEI has intended form, no patch). No 9179 foot apparatus: checked zero."
+  },
+  {
+   "from": "0349",
+   "to": "0350",
+   "depth": "full",
+   "date": "2026-12-09",
+   "page": "n211",
+   "source": "archive n211 + Princeton PA349",
+   "found": "corners 349/350 read. Text agrees with the patched TEI. Plate prints the closing » after *obviavi* but no opening « at *Accensus* (as printed; carried). *indicandum* B row. No foot: checked zero."
+  },
+  {
+   "from": "0351",
+   "to": "0352",
+   "depth": "full",
+   "date": "2026-12-09",
+   "page": "n212",
+   "source": "archive n212 + Princeton PA351",
+   "found": "corners 351/352 read; both copies print *eruditissima humilitate et sanxit* and *Ciceronis libros nunquam lecturum* (the sweep's deletions to the plate already applied in the Latin chunk). The TEI's longer text (*humillimaque eruditione*; *de cetero meditaturum, nunquam*) logged in cruces-A as a possible other-printing reading (E11), not translated. *viraciter* B row. No foot: checked zero."
+  },
+  {
+   "from": "0353",
+   "to": "0354",
+   "depth": "full",
+   "date": "2026-12-09",
+   "page": "n213",
+   "source": "archive n213 + Princeton PA353",
+   "found": "corners 353/354 read. Foot carries the Monitum's own notes (a)-(g), all keyed on this leaf (not (a)-(d) on n212 as SETUP said): Eccl. XXXVII, 23, 24; Proverb. X, 19; I Cor. II, 2; G.l. [=Gal., broken a] VI, 14; Luc. XVIII, 8; II Tim. IV, 4, 5; I Timoth. VI, 20. Signature 'PATROL. CXXII.' and '14'. Copies differ after (b): archive comma, Princeton full stop (D; TEI stands). *quadririo* B row; stray comma before *praecipitia* B row. No Floss VL/NOTAE: inventory zero confirmed."
+  },
+  {
+   "from": "0355",
+   "to": "0356D",
+   "depth": "full",
+   "date": "2026-12-09",
+   "page": "n214",
+   "source": "archive n214 + Princeton PA355",
+   "found": "corners 355/356 read. VL 1-6 (FOOT-INVENTORY says 5; plate governs: 6). VL 1 is vl-prose (*Johannis Scoti - praefatio* om. cod., ...). Key 4 (*utuntur*) and parts of the VL lines clipped on the archive, read on Princeton PA355. No NOTAE."
+  },
+  {
+   "from": "0357A",
+   "to": "0358D",
+   "depth": "full",
+   "date": "2026-12-09",
+   "page": "n215",
+   "source": "archive n215 + Princeton PA357",
+   "found": "corners 357/358 read. VL 1-6, NOTAE a-c (matches inventory 6/3). VL 3 is vl-prose (title lacking in cod.). VL 2 (*quadruvio*) key not visible on either copy: UNPLACED. Head prints *so.vi* (broken l). *Cujus/Cojus* D row."
+  },
+  {
+   "from": "0359A",
+   "to": "0360D",
+   "depth": "full",
+   "date": "2026-12-09",
+   "page": "n216",
+   "source": "archive n216 + Princeton PA359",
+   "found": "corners 359/360 read. VL 1-8, NOTAE a-e (matches inventory). Right column clipped on archive, read on Princeton PA359. Cap. II head reads *praedestinationes* (sweep patch applied). *contrintent* B row."
+  },
+  {
+   "from": "0361A",
+   "to": "0362C",
+   "depth": "full",
+   "date": "2026-12-09",
+   "page": "n217",
+   "source": "archive n217 + Princeton PA361",
+   "found": "corners 361/362 read. SEAM with stint B: text read through 0362C *non potest*; all n217 notes (VL 1-2, NOTAE a-e) are keyed in 0361A-0362C and are stint A's; stint B's 0362D has none. Inventory a-e, VL 2 match."
+  }
+ ]
+}
