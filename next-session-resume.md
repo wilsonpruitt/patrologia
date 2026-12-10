@@ -1,5 +1,9 @@
 ⏸ **UI change ready, deploy held** (Wilson 2026-12-06): uneven column split (PL 1:1.35, PG 1:1.2; source .93/.9rem) + Computus table overrun fix, committed locally (d0683d22, 103a17bd); ships with the next work's deploy (R3 Ad Thalassium), which still needs its own OK.
 
+## ▶ 2026-12-09 (later) — ERIUGENA E7 *De praedestinatione* (9179) LIVE (dpl_8WSZd1wPEbEcQ745Mke6JmKCdds5), ours, pushed 94ec8a35
+- Run file `translate/eriugena-e7-praedestinatione/RUN.md`. ≈3.6M. Sweep-before-translation worked: 35 blind findings (E8 had 179).
+- ⬜ NEXT in the Eriugena queue: **E9 *Periphyseon*** (9177, 441–1022D, 213.7K words, English exists in print) — ≈25–30M, own "which model, and go?". E6 full print version also open.
+
 ## ▶ 2026-12-09 — ERIUGENA E8 *Versio operum S. Dionysii* (9184) LIVE (dpl_FZhnUcKHBADSy1JGrWQ5bGNx29xm), ours, pushed 2599c1eb
 - Run file `translate/eriugena-versio-dionysii/RUN.md` (open items at the end). All five PG 3 Dionysian works + E8 live; DN's two Greek repairs shipped with it.
 - Method added this run: letter sweep = OCR tier + **latin-lm frequency pass** on machine-confirmed tokens (catches correlated OCR/TEI errors) → plate reads on the rare residue only.
