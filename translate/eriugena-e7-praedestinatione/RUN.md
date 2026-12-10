@@ -10,3 +10,7 @@ Method (carried from E3 + E8): setup → letter sweep of the Latin (OCR tier + l
 7. Cap II head *praedestionationes*: read PA359; if the plate has it, E12 (sense, no marker); if not, TEI patch.  8. coverage.json 9179 "partial" written at the first merge.
 Names: English usage for persons (Gottschalk, Hincmar, Prudentius) as E8 ruling 4. *liberum arbitrium*: PROPOSED "free choice" — round 1 uses it; harmoniser confirms.
 Order: letter sweep of the Latin NOW (before translation, so stints translate corrected Latin) → round 1 stints A–C → harmonise → round 2 D–F.
+
+## Letter sweep DONE (Sonnet, 2026-12-09) — `LETTER-SWEEP.md`: P 46 / D 5 / ? 12 / B 6; recall pass residue 104 tokens, 0 differences.
+Coordinator: 45 patches accepted → `data/tei-patches/9179.json`; 426 *se ipsam* declined (word division only). 351: two TEI-only phrases (*humillimaque eruditione*; *de cetero meditaturum, nunquam*) deleted to the plate (both copies agree) — stint A records the TEI's longer text in its cruces as a possible other-printing reading (E11). n250 *liis*: E12 (sense *his*, crux, no marker). Re-chunked: 31 chunks, anchors identical.
+## Round 1 stints A–C (Opus) — brief `data/briefs/E7-STINT-BRIEF.md`

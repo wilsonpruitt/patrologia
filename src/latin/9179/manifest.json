@@ -9,7 +9,7 @@
   "volume": 122,
   "colFirst": "0347",
   "colLast": "0440A",
-  "sourceWords": 32080,
+  "sourceWords": 32093,
   "sourceNotes": 0,
   "sourcePbMarks": 333,
   "chunkCount": 31,
@@ -31,9 +31,9 @@
       "heads": [
         "De praedestinatione"
       ],
-      "words": 13,
+      "words": 33,
       "noteCount": 0,
-      "incipit": "Mauguini editio princeps . . . . ."
+      "incipit": "JOANNIS SCOTI LIBER ## De praedestinatione Ad fidem"
     },
     {
       "workIdno": 4155,
@@ -52,7 +52,7 @@
       "heads": [
         "MONITUM AD LECTOREM."
       ],
-      "words": 1582,
+      "words": 1575,
       "noteCount": 0,
       "incipit": "Joannes Scotus periculosiorem vix poterat provinciam suscipere, quam"
     },
@@ -119,7 +119,7 @@
       "colLast": "0362C",
       "heads": [
         "IV.",
-        "CAPITULUM II. *Argumento necessitatis colligitur duas praedestionationes fieri non posse.*",
+        "CAPITULUM II. *Argumento necessitatis colligitur duas praedestinationes fieri non posse.*",
         "I.",
         "II.",
         "III."
@@ -297,7 +297,7 @@
         "I.",
         "II.",
         "III.",
-        "CAPITULUM VII. *Quod liberum voluntatis arbitrium numerandum sit inter bona quae Deus homini largitur, quamvis eo male utatur. Quae est causa peccati et peccatum?*"
+        "CAPITULUM VII. *Quod liberum voluntatis arbitrium numerandum sit inter bona quae Deus homini largitur, quamvis eo male utatur. Quae est causa peccati et peccatum.*"
       ],
       "words": 996,
       "noteCount": 0,
@@ -674,7 +674,7 @@
         "VII.",
         "VIII.",
         "IX.",
-        "CAPITULUM XVII. *Cur Deus dicitur praedestinasse poenas, cum eas non faciat, nec praedestinet.*",
+        "CAPITULUM XVII *Cur Deus dicitur praedestinasse poenas, cum eas non faciat, nec praedestinet.*",
         "I."
       ],
       "words": 1128,
@@ -775,7 +775,7 @@
       "colLast": "0440A",
       "heads": [
         "X.",
-        "CAPITULUM XIX. *De igne aeterno.*",
+        "CAPITULUM XIX *De igne aeterno.*",
         "I.",
         "II.",
         "III.",
