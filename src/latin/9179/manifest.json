@@ -9,7 +9,7 @@
   "volume": 122,
   "colFirst": "0347",
   "colLast": "0440A",
-  "sourceWords": 32093,
+  "sourceWords": 32092,
   "sourceNotes": 0,
   "sourcePbMarks": 333,
   "chunkCount": 31,
@@ -577,7 +577,7 @@
         "I.",
         "II."
       ],
-      "words": 1211,
+      "words": 1210,
       "noteCount": 0,
       "incipit": "Ubi datur intelligi totius rationalis creaturae bipertita divisio,"
     },
@@ -789,5 +789,20 @@
       "noteCount": 0,
       "incipit": "Proinde divina praedestinatio, quae procul dubio nihil aliud"
     }
-  ]
+  ],
+  "plateNotes": {
+    "source": "data/plate-notes/9179.tsv",
+    "rows": 586,
+    "injected": 584,
+    "byLayer": {
+      "cn": 0,
+      "vl": 352,
+      "fn": 208,
+      "vl-prose": 24
+    },
+    "trimmedAnchor": 7,
+    "headAnchored": 0,
+    "skipped": 2,
+    "sequenceOk": true
+  }
 }

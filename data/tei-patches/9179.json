@@ -1,5 +1,5 @@
 {
-    "note": "Corrections to the Corpus Corporum TEI for 9179 (Eriugena, De divina praedestinatione, PL 122), applied by chunk-work.mjs BEFORE the transform. Corrections to the DIGITIZATION only. 2026-12-09: letter sweep (translate/eriugena-e7-praedestinatione/LETTER-SWEEP.md, reports/SWEEP-PENDING-TEI-PATCHES.md) incl. banner (ruling 2) and Cap II head (ruling 7); 426 se ipsam declined (word division). 351 two TEI-only phrases deleted to the plate (both copies agree): the stints note the TEI's longer text in the cruces as a possible other-printing reading.",
+    "note": "Corrections to the Corpus Corporum TEI for 9179 (Eriugena, De divina praedestinatione, PL 122), applied by chunk-work.mjs BEFORE the transform. Corrections to the DIGITIZATION only. 2026-12-09: letter sweep (translate/eriugena-e7-praedestinatione/LETTER-SWEEP.md, reports/SWEEP-PENDING-TEI-PATCHES.md) incl. banner (ruling 2) and Cap II head (ruling 7); 426 se ipsam declined (word division). 351 two TEI-only phrases deleted to the plate (both copies agree): the stints note the TEI's longer text in the cruces as a possible other-printing reading. 2026-12-09 integration: +6 stint patches (0370C, 0382A, 0382B, 0381D, 0413A, 0417A); 0416B Iesum declined (I/J orthographic).",
     "patches": [
         {
             "work": "9179 De divina praedestinatione (PL 122)",
@@ -315,6 +315,48 @@
             "find": "<head>De praedestinatione</head>",
             "replace": "<head type=\"book-title\">JOANNIS SCOTI</head>\n        <head>De praedestinatione</head>\n        <head type=\"book-title\">LIBER</head>\n        <p><hi>Ad fidem codicis ms. S. Germani 1314 (olim 634) membran. saec. x, 4°, bibliothecae Regiae Parisiensis recognitus.</hi></p>",
             "why": "PLATE n210 title block (ruling 2) + Google PA347 (Regiae complete): the banner JOANNIS SCOTI / de praedestinatione / LIBER and the italic line \"Ad fidem codicis ms. S. Germani 1314 (olim 634) membran. saec. x, 4°, bibliothecae Regiae Parisiensis recognitus.\" are missing from the TEI. Markup (head type=\"book-title\", p/hi) is a PROPOSAL for the coordinator/chunker; the plate prints the date abbreviation as sec./sæc. (ae ligature), read as saec. Letter-sweep (E7)."
+        },
+        {
+            "work": "9179 De divina praedestinatione (PL 122)",
+            "col": "0370C",
+            "find": "plenitudo justitiae hominis et inchoatur,\net perficitur</p>",
+            "replace": "plenitudo justitiae hominis et inchoatur,\net perficitur.</p>",
+            "why": "n221 right column + Princeton PA369 both print *et perficitur.* with a full stop closing CAP. IV §I before head II; the TEI has no stop. Stint B (E7), accepted."
+        },
+        {
+            "work": "9179 De divina praedestinatione (PL 122)",
+            "col": "0382A",
+            "find": "ac jure praelatus\nest\n</p>",
+            "replace": "ac jure praelatus\nest.\n</p>",
+            "why": "n227 band A + PA381 print *praelatus est.* closing Cap. VI §III before CAPITULUM VII; the TEI has no stop. Stint C (E7), accepted."
+        },
+        {
+            "work": "9179 De divina praedestinatione (PL 122)",
+            "col": "0382B",
+            "find": "nullus male utitur\nQuis enim",
+            "replace": "nullus male utitur.\nQuis enim",
+            "why": "n227 band B + PA381 print *male utitur. Quis enim*; the TEI runs the sentences together. Stint C (E7), accepted."
+        },
+        {
+            "work": "9179 De divina praedestinatione (PL 122)",
+            "col": "0381D",
+            "find": "suam quandam pulchritudinem",
+            "replace": "suam quamdam pulchritudinem",
+            "why": "n227 line 4 + PA381 both print *quamdam*; spelling only, no English effect. Stint C (E7), optional, accepted."
+        },
+        {
+            "work": "9179 De divina praedestinatione (PL 122)",
+            "col": "0413A",
+            "find": "sed merito perfidiae\n<pb n=\"0413A\"/>\nfidiae suae",
+            "replace": "sed merito perfidiae\n<pb n=\"0413A\"/>\nsuae",
+            "why": "n243/PA413: col 412 ends *per-*, col 413 opens *fidiae suae*; the plate prints the word once, hyphenated across the column break. The TEI carries the whole word before the pb AND the second half after it (doubled syllable): our digitization artefact. Stint E (E7), accepted."
+        },
+        {
+            "work": "9179 De divina praedestinatione (PL 122)",
+            "col": "0417A",
+            "find": "cogitantis, defectum essentiae Quid significant",
+            "replace": "cogitantis, defectum essentiae? Quid significant",
+            "why": "n245 + PA417 print *defectum essentiae? Quid significant*; the TEI runs the sentences together. Stint E (E7), accepted."
         }
     ]
 }
