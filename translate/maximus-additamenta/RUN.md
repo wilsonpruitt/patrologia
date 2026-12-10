@@ -122,3 +122,16 @@ is in line with the ≈1.5M stated for R5. The plan is three chunks (1,596 / 1,6
    - 17: the folio (note says f. 116, margin says 140);
    - the errata "84₂₃ 149." (falls in no. XXX);
    - p. 92 line numbering one short (tag E92.18a).
+
+## Coordinator rulings on setup ⬜ (2026-12-10)
+1. **Add. 17 OUT.** Its two chapter openings («Τέλειον δὲ Θεὸν ὁμολογοῦντες τὸν αὐτὸν…», «Ἐπειδὴ μὲν γὰρ οὖν δύο φύσεις…») are John of
+   Damascus, *Expositio fidei* III.13–14 (= chs. 57–58 continuous; coordinator's identification from the known opening lines, PG 94 not
+   on disk), as Epifanovich's own TOC says. Not Maximus; not translated. Scope now 3,520 Greek words, burn ≈1.2–1.4M.
+2. **QUERIES readings:** every proposal in `greek/QUERIES.md` adopted as written. Add. 23 E72.7: the printed sense stands, no negative
+   added, the tension explained in a T note (never flip a negation on sense).
+3. **Glossary:** every ⬜ proposal in GLOSSARY.md adopted, including the hard cases; where Add. 34 itself distinguishes ὅρος from ὁρισμός,
+   two English words as the proposal gives, with a T note at first use saying why the Opuscula's single "definition" yields here.
+4. **Card layout:** as CARD.md proposes (pointer to our existing English, then the surplus; fragment headnote; the three flags as T notes
+   in the headnotes).
+5. Record-only items: recorded, no action.
+- Translator launched (Opus), brief `_briefs/ad-001_003.md`, Add. 17 skipped.
