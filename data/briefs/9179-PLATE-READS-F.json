@@ -1,0 +1,91 @@
+{
+ "_note": "Stint F plate reads for 9179 (chunks 0026-0030, cols 0423B-0440A). Merge into data/plate-reads.json works.9179.reads[]. Floss rows in data/briefs/9179-PLATE-NOTES-F.tsv (130 rows: 80 vl, 4 vl-prose, 46 fn). A dry run in a scratch copy of the tree (F rows only) injected 130/130 (0 skipped), and verify-english then passed 0026-0030 including note-marker parity. The real tree was NOT injected. n248 0423A (VL 1, 2, NOTA a) belongs to stint E; n256 below the rule is 9177 and none of its notes were taken.",
+ "series": "pl",
+ "volume": 122,
+ "scan": "archive.org patrologiaecurs113unkngoog, https://archive.org/download/patrologiaecurs113unkngoog/page/n<LEAF>.jpg (4309x6684), one leaf at a time to the stint scratchpad, cropped locally, deleted after use.",
+ "page_map": "leaf = (odd column + 73)/2 HOLDS throughout: n248=423/424 ... n256=439/440. Corners read on every leaf (on Princeton where the archive corner is smeared: n251, n253, n255).",
+ "second_witness": "Google Books Princeton YkVOAAAAYAAJ, pg=PA<odd col>, PA423-PA439 all fetched (575 px). Used for every archive-clipped line end, the black smears on n251/n253, and every foot (faded on n249 and n253). Word level only.",
+ "reads": [
+  {
+   "from": "0423A",
+   "to": "0424D",
+   "depth": "full",
+   "date": "2026-12-09",
+   "page": "n248",
+   "source": "archive n248 + Google Princeton YkVOAAAAYAAJ PA423 (signed-src recipe). corners 423 (archive) / 424 (Princeton). Seam with E: VL 1, 2 and NOTA a keyed in 0025's text (0423A, before \"VI. Procul\"); left to E. Mine VL 3-13, NOTAE b-d. Text = twin (left col read archive 3 strips; right col read on Princeton, archive OCR diff only clipping). No differences.",
+   "found": "text = twin at word level; Floss apparatus recovered to data/briefs/9179-PLATE-NOTES-F.tsv"
+  },
+  {
+   "from": "0425A",
+   "to": "0426D",
+   "depth": "full",
+   "date": "2026-12-09",
+   "page": "n249",
+   "source": "archive n249 + Google Princeton YkVOAAAAYAAJ PA425 (signed-src recipe). corners 425/426 read (archive). All columns 0425A-0426D read (archive 3 strips each col, clear; right col not clipped much). Text = twin (426 *per se ipsam* plate vs twin *per seipsam*: word division, already declined by coordinator). VL 1-14 (all mine), NOTAE a-i (all mine): d, f, g, h, i faded on archive, read on Princeton PA425; NOTA d chapter digit uncertain c. 5[4?].",
+   "found": "text = twin at word level; Floss apparatus recovered to data/briefs/9179-PLATE-NOTES-F.tsv"
+  },
+  {
+   "from": "0427A",
+   "to": "0428D",
+   "depth": "full",
+   "date": "2026-12-09",
+   "page": "n250",
+   "source": "archive n250 + Google Princeton YkVOAAAAYAAJ PA427 (signed-src recipe). corners 427 (archive) / 428 (Princeton). Left col read archive (3 strips); right col archive clips the line ends heavily: read on Princeton PA427, archive OCR-diffed (clip-only differences). Text = twin; 0427A plate *lis*/*liis* is the known E12 site (not re-swept). VL 1-13, NOTAE a-e, all mine.",
+   "found": "text = twin at word level; Floss apparatus recovered to data/briefs/9179-PLATE-NOTES-F.tsv"
+  },
+  {
+   "from": "0429A",
+   "to": "0430D",
+   "depth": "full",
+   "date": "2026-12-09",
+   "page": "n251",
+   "source": "archive n251 + Google Princeton YkVOAAAAYAAJ PA429 (signed-src recipe). corners 429 (Princeton; archive corner under the black smear) / 430 (Princeton). Archive black smear over the left column's line starts: left col read on Princeton PA429 + archive (3 strips) + archive OCR diff; right col Princeton + archive OCR diff. Text = twin. VL 1-5, NOTAE a-h (h continues at the head of n252's NOTAE). NOTA g tant[u?]m flagged.",
+   "found": "text = twin at word level; Floss apparatus recovered to data/briefs/9179-PLATE-NOTES-F.tsv"
+  },
+  {
+   "from": "0431A",
+   "to": "0432D",
+   "depth": "full",
+   "date": "2026-12-09",
+   "page": "n252",
+   "source": "archive n252 + Google Princeton YkVOAAAAYAAJ PA431 (signed-src recipe). corners 431 (archive) / 432 (Princeton). Left col archive 3 strips + Greek lines zoomed at 0.9x; right col archive clipped, read on Princeton PA431 + archive OCR diff. Text = twin (Greek of the text: plate ἀγάπη shows no visible iota subscript, twin ἀγάπῃ: subscript not decidable on this type; no patch). VL 1-14 + 5* (15 entries), NOTAE a-j (+ the two-line end of n251 h at the head of the block). Greek VL transcribed; 3 letters flagged (VL 4 εναγαπ[ι?], VL 5 προσ[δ?]ησιν, VL 8 ενχειρι[δ?]ον).",
+   "found": "text = twin at word level; Floss apparatus recovered to data/briefs/9179-PLATE-NOTES-F.tsv"
+  },
+  {
+   "from": "0433A",
+   "to": "0434D",
+   "depth": "full",
+   "date": "2026-12-09",
+   "page": "n253",
+   "source": "archive n253 + Google Princeton YkVOAAAAYAAJ PA433 (signed-src recipe). corners 433/434 (Princeton; archive corner smeared). Archive black smear over left col line starts: read on Princeton PA433 + archive OCR diff both cols. Text = twin (0433A *deferit* on plate and twin: E12 site, sense deserit). VL 1-10; NOTAE a AND b (b = the faded second item; inventory had only a). VL 4,5,7,8,9 faded on archive, read on Princeton. NOTA b c. 10[9?].",
+   "found": "text = twin at word level; Floss apparatus recovered to data/briefs/9179-PLATE-NOTES-F.tsv"
+  },
+  {
+   "from": "0435A",
+   "to": "0436D",
+   "depth": "full",
+   "date": "2026-12-09",
+   "page": "n254",
+   "source": "archive n254 + Google Princeton YkVOAAAAYAAJ PA435 (signed-src recipe). corners 435/436. Left col archive 3 strips read clean; right col archive clipped, Princeton PA435 + OCR diff. Text = twin. VL 1-5, NOTAE a-d = inventory.",
+   "found": "text = twin at word level; Floss apparatus recovered to data/briefs/9179-PLATE-NOTES-F.tsv"
+  },
+  {
+   "from": "0437A",
+   "to": "0438D",
+   "depth": "full",
+   "date": "2026-12-09",
+   "page": "n255",
+   "source": "archive n255 + Google Princeton YkVOAAAAYAAJ PA437 (signed-src recipe). corners 437/438 (Princeton; archive left edge clipped). Left col on Princeton PA437 + archive OCR; right col archive OCR diff. Text = twin (0437C Graii checked on Princeton). VL 1-10, NOTAE a-e = inventory.",
+   "found": "text = twin at word level; Floss apparatus recovered to data/briefs/9179-PLATE-NOTES-F.tsv"
+  },
+  {
+   "from": "0439A",
+   "to": "0440A",
+   "depth": "full",
+   "date": "2026-12-09",
+   "page": "n256",
+   "source": "archive n256 + Google Princeton YkVOAAAAYAAJ PA439 (signed-src recipe). corners 439/440. Only the first 3 lines + VL 1 are 9179; seam: everything below the rule (9177 title, sigla, Monitum, note (a)) left untouched. Text = twin.",
+   "found": "text = twin at word level; Floss apparatus recovered to data/briefs/9179-PLATE-NOTES-F.tsv"
+  }
+ ]
+}
