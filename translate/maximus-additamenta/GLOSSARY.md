@@ -78,7 +78,7 @@ the coordinator rules, the translator uses the proposal and keeps it constant ac
 
 | Greek | proposal | note |
 |---|---|---|
-| ὁρισμός / ὅρος | definition / term-definition? | ⬜ **34 distinguishes them** ("ὅρος is more universal than ὁρισμός, being used also of boundaries on the land"), so the binding "both = definition" cannot hold here: proposal ὁρισμός definition, ὅρος **boundary-definition**? or keep "*horos*" transliterated with T note. Coordinator to rule |
+| ὁρισμός / ὅρος | definition / **boundary-definition** (Add. 34 only) | ✅ coordinator 2026-12-10: Add. 34 distinguishes them ("ὅρος is more universal than ὁρισμός, being used also of boundaries on the land"), so the binding "both = definition" yields here; ὁροθέσιον boundary-mark; T note at first use. Elsewhere the Opuscula rule stands. |
 | ὁροθέσιον | boundary-mark | |
 | ὑπογραφή / ὑπογραφικὸς ὁρισμός | description / descriptive definition | binding ὑπογραφή = description |
 | ὁριστόν | the thing defined | |
