@@ -311,3 +311,13 @@ Targeted replacements only; negations per chunk unchanged (0005 41, 0006 42, 000
   - *creatrix* "creatress" → "creatrix" (0372D): C ×2.
   - *malefacta* "misdeeds" → "evil deeds" (0375B ×2): C's *malefactum* / *recte factum* pair.
   - *animi* (0365A, 0369C): changed to "spirit" and then reverted to "mind" (coordinator: E3 row 55, a logged E22 exception).
+
+## Harmonisation R2
+
+Round-2 harmoniser, 2026-12-09. Rulings in `translate/eriugena-e7-praedestinatione/GLOSSARY.md` § R2; full method and counts in `HARMONISE-R2.md`. Targeted replacements only; Latin untouched; negations unchanged except where noted.
+
+| chunk | site | ruling | was | now |
+|---|---|---|---|---|
+| 0007 | 0369A | eligere | Christ excepted, chose some, | Christ excepted, elected some, |
+| 0005 | 0365A | honeste | more truly and more honourably than | more truly and more comelily than |
+| 0008 | 0373A | turpis | most shameful will | most foul will |

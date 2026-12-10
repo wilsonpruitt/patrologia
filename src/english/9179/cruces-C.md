@@ -242,3 +242,18 @@ Targeted replacements only; negations per chunk unchanged (0010 73, 0011 40, 001
   - *diligere* → "cherish" (0384A, 0387A *diligentibus se*, 0388A).
   - *damnandos*, *damnandis* → "damned", "damning" (0383B, 0389A). *damnari* "damned" (0380A) and *damnatio* "damnation" were already conformed.
 - *duplex* "twofold" (0388A) and *creatrix* "creatrix" were already C's, and are ruled so.
+
+## Harmonisation R2
+
+Round-2 harmoniser, 2026-12-09. Rulings in `translate/eriugena-e7-praedestinatione/GLOSSARY.md` § R2; full method and counts in `HARMONISE-R2.md`. Targeted replacements only; Latin untouched; negations unchanged except where noted.
+
+| chunk | site | ruling | was | now |
+|---|---|---|---|---|
+| 0011 | 0381C | eligere | what each one chooses to pursue | what each one elects to pursue |
+| 0011 | 0381C | torquere | envy twist it | envy rack it |
+| 0012 | 0383A | turpis | cruel or shameful things | cruel or foul things |
+| 0012 | 0383A | dehonestare | for disgracing himself | for dishonouring himself |
+| 0012 | 0383B | turpiter | very many things shamefully | very many things foully |
+| 0013 | 0387B | honestus/turpis | things honourable or shameful | things comely or foul |
+| 0013 | 0387B | honeste/turpiter | freedom honourably, if it did not sin, or shamefully, | freedom comelily, if it did not sin, or foully, |
+| 0014 | 0389C | contumelia | into the disgrace of just misery | into the contumely of just misery |

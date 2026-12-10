@@ -153,3 +153,34 @@ All five: text = twin at word level on every leaf (n248–n256); no patch filed.
 | *contumelia* | contumely | |
 | *Illa al. m. ad marg. adscr.* | That other hand has written in the margin: | Floss formula |
 | *Ead. al. m.* | The same other hand | Floss formula |
+
+## Harmonisation R2
+
+Round-2 harmoniser, 2026-12-09. Rulings in `translate/eriugena-e7-praedestinatione/GLOSSARY.md` § R2; full method and counts in `HARMONISE-R2.md`. Targeted replacements only; Latin untouched; negations unchanged except where noted.
+
+| chunk | site | ruling | was | now |
+|---|---|---|---|---|
+| 0026 | 0423D | contrario | So therefore, by contrast, every sin | So therefore, on the contrary, every sin |
+| 0027 | 0426D | contrario | said by contrast to be | said from the contrary to be |
+| 0027 | 0427A | contrario | pronounced by contrast in those | pronounced from the contrary in those |
+| 0028 | 0430B | contrario | must by contrast be believed | must from the contrary be believed |
+| 0028 | 0432B | contrario | can be said by contrast, | can be said from the contrary, |
+| 0029 | 0434C | contrario | so that by contrast, whatever | so that, on the contrary, whatever |
+| 0030 | 0436B | eligere | whom it chose by its grace | whom it elected by its grace |
+| 0029 | 0435B | tormentum | before any torment [0435C] | before any torture [0435C] |
+| 0030 | 0437C n255 d | cruciatus | suffer eternal torments both of souls and of bodies | suffer eternal tortures both of souls and of bodies |
+| 0030 | 0437C n255 e | tormentum | but an interminable torment* | but an interminable torture* |
+| 0026 | 0425C | recludere | He shuts up a man, | He shuts away a man, |
+| 0030 | 0440A | n256 VL 1 | *Here it ends*. | *Here it ends* [nt: A recent other hand seems to have added *Explicit*.]. |
+| 0028 | 0432B | prohibere | what prevents us, on hearing | what prohibits us, on hearing |
+| 0029 | 0434B | prohibere | by which they are prevented from arriving | by which they are prohibited from arriving |
+| 0029 | 0433C | constituere | natures are established in the art | natures are constituted in the art |
+| 0030 | 0436C n254 nt | constare | Of this matter nothing is established. | Of this matter nothing is certain. |
+| 0027 | 0427C | species | manifold kinds of windows | manifold species of windows |
+
+- **0425C *Recludit*** (crux 2 above): "shuts up" → "shuts away". Gregory glosses *includere* (*clausis non aperire*), so the late-Latin "shut away" is the sense; "open, disclose" contradicts the sentence, and "shuts up" also reads as "silences".
+- **0423B** "seventh psalm" (text) vs Floss NOTA b "Ps. VI": both as printed (coordinator); the cruces entry above stands, nothing changed.
+- **n256 VL 1** (crux 6 above) reclassed `vl-prose`: `[nt: A recent other hand seems to have added *Explicit*.]` after *Here it ends*. 0030 k 7 → 8.
+- **0435B *auctoritas* "authorship"** kept ⚑ (the punishment is the slave's self-torment, his sin's own; GLOSSARY § R2). *tormentum* there → "torture" (R1).
+- *e contrario* "by contrast" retired (coordinator): "from the contrary" 0426D, 0427A, 0430B, 0432B; "on the contrary" (connective) 0423D, 0434C.
+- *honestas* family "comeliness …" ruled for the whole work; *turpis* "foul" kept and imposed on A–C; *decorus* "seemly" kept (D's *decus* → "seemliness").

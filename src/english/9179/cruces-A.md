@@ -130,3 +130,14 @@ Targeted replacements only; negations per chunk unchanged (0001 49, 0003 40, 000
 - *conficitur* → "is made out": 0358A, 0362A. *rationabiliter* → "reasonably": 0358A, 0362A (E22 against *rationalis* "rational").
 - *damnare* → "damn": Monitum *damnati*, *damnandorum*, and 0357C *damnatur*.
 - *gratia praeveniens* → "prevenient grace" (coordinator): Floss n217 e, 0362C `[nt:]`. The Monitum's verb *qua praevenimur* "by which we are prevented" is not ruled and was left ⚑. *beatitudo* "beatitude" is the ruled word. *destinare* "destine" stays apart.
+
+## Harmonisation R2
+
+Round-2 harmoniser, 2026-12-09. Rulings in `translate/eriugena-e7-praedestinatione/GLOSSARY.md` § R2; full method and counts in `HARMONISE-R2.md`. Targeted replacements only; Latin untouched; negations unchanged except where noted.
+
+| chunk | site | ruling | was | now |
+|---|---|---|---|---|
+| 0003 | 0355A | eligere | not disdained to choose me | not disdained to elect me |
+| 0001 | 0347 Monitum | praeventrix | nay, the preventing, grace of God | nay, the prevenient, grace of God |
+| 0003 | 0357A | inhonestas | the unseemliness of the connexion | the uncomeliness of the connexion |
+| 0003 | 0358B | honestus | useful and honourable quadrivium | useful and comely quadrivium |

@@ -16,3 +16,5 @@ Coordinator: 45 patches accepted → `data/tei-patches/9179.json`; 426 *se ipsam
 ## Round 1 stints A–C (Opus) — brief `data/briefs/E7-STINT-BRIEF.md`
 ## Round 1 DONE — stints A (42 rows), B (75), C (66); harmonised (`HARMONISE-R1.md`, GLOSSARY § R1: 74 net replacements, negations unchanged). Coordinator: *animus* "mind" (E3 row 55, logged E22 exception), *diligere* "cherish", "prevenient"/*praevenire* "go before".
 ## Round 2 stints D–F (Opus), bound by GLOSSARY § R1.
+## Round 2 DONE — stints D (124 rows), E (149), F (130); harmonised (`HARMONISE-R2.md`, GLOSSARY § R2, 68 replacements; one note-only negation from a translated `vl-prose`). Coordinator: 0435B "authorship" confirmed; *proditor* "traitor", *traditor* "betrayer"; *Multa inversa* `vl`. Dry-run merge (harmoniser): 584/586 placed, verify OK 31 chunks.
+## Integration (Sonnet) next: merge A–F TSVs/reads/patches, re-chunk + inject, frontmatter, verify, then stamp.

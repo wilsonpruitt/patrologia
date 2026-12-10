@@ -298,3 +298,40 @@ gathered"; *ratiocinatio* "reasoning"; *essentia* "essence"; *substantia* "subst
 | *Gotescalcus* | Gottschalk | *G[otescalcus]* "G[ottschalk]" |
 | *sanctus Augustinus* | saint Augustine | lower-case, as C |
 | *Pessime docet* · *Male docet* (Floss) | He teaches very badly · He teaches badly | |
+
+## Harmonisation R2
+
+Round-2 harmoniser, 2026-12-09. Rulings in `translate/eriugena-e7-praedestinatione/GLOSSARY.md` § R2; full method and counts in `HARMONISE-R2.md`. Targeted replacements only; Latin untouched; negations unchanged except where noted.
+
+| chunk | site | ruling | was | now |
+|---|---|---|---|---|
+| 0015 | 0391C | contrario | rightly understood by contrast, | rightly understood from the contrary, |
+| 0015 | 0392A | contrario | Rightly therefore by contrast [0392B] | Rightly therefore from the contrary [0392B] |
+| 0015 | 0393C head | contrario | that it is to be understood by contrast when | that it is to be understood from the contrary when |
+| 0016 | 0394B | contrario | understand it altogether by contrast, | understand it altogether from the contrary, |
+| 0016 | 0394C | contrario | except by contrast? | except from the contrary? |
+| 0017 | 0396D | contrario | unwilling to understand by contrast, | unwilling to understand from the contrary, |
+| 0017 | 0398A | contrario | it is said by contrast, he foreknew | it is said from the contrary, he foreknew |
+| 0017 | 0398A | contrario | By contrast: he predestined | From the contrary: he predestined |
+| 0018 | 0402C | contrario | is taken by contrast. | is taken from the contrary. |
+| 0018 | 0402C | contrario | By contrast therefore he willed | From the contrary therefore he willed |
+| 0017 | 0398C | eligere | in those whom God chose to possess | in those whom God elected to possess |
+| 0017 | 0399A | eligere | as he chose us in him | as he elected us in him |
+| 0019 | 0404B | eligere | *he chose in Christ | *he elected in Christ |
+| 0019 | 0403B | torquere | justly tortures the impious | justly racks the impious |
+| 0019 | 0403B | torquere | it would not torture, but | it would not rack, but |
+| 0015 | 0392A | n232 g | he made sin for us*. For who doubts | he made sin for us* [nt: 2 Corinthians 5:21.]. For who doubts |
+| 0015 | 0392C | n232 h | *The just shall be in everlasting memory*. For in | *The just shall be in everlasting memory* [nt: Psalm 111:7.]. For in |
+| 0015 | 0392D | praecedere | by no interval of time [0392D] went before, | by no interval of time [0392D] preceded, |
+| 0016 | 0394A | constituere | whether in establishing the substance | whether in constituting the substance |
+| 0016 | 0395D | constituere | consequences established in death | consequences constituted in death |
+| 0018 | 0401D | vitium | otherwise it is altogether faulty | otherwise it is altogether vicious |
+| 0018 | 0401D | vitium | lacks faults of this kind | lacks vices of this kind |
+| 0016 | 0395B | foedus | and that is called foul which | and that is called hideous which |
+| 0016 | 0395C | foeditas | corruption of beauty is foulness | corruption of beauty is hideousness |
+| 0016 | 0395B | decus | the comeliness of the right will, by which | the seemliness of the right will, by which |
+| 0016 | 0395B | honestas | by the honesty of the right will | by the comeliness of the right will |
+
+- **n232 NOTAE g, h** placed by content (coordinator): TSV D rows set to placed; `[nt: 2 Corinthians 5:21.]` (0392A) and `[nt: Psalm 111:7.]` (0392C) added. 0015 k 9 → 11.
+- **0398A *a simili*** "from the like" confirmed (coordinator).
+- *pragmata* (0392B), *abusio*, *sacramentum*, *constitutio mundi*, *tractatores*, *nesciendo*, *delicta*, *interitus*: accepted as used (GLOSSARY § R2, last row).

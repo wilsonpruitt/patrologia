@@ -158,3 +158,27 @@ count on one side; "cannot" and "lest" (*ne*) do not count on the other). One ad
 | *Exemeron* (Augustine, 0418B) | *Hexaemeron* | ⚑ the *De Genesi ad litteram* (Floss: *de Genes.* XI) |
 | *Gotescalcus* | Gottschalk | |
 | *sanctus Augustinus* · *pater Augustinus* | saint Augustine · father Augustine | lower case |
+
+## Harmonisation R2
+
+Round-2 harmoniser, 2026-12-09. Rulings in `translate/eriugena-e7-praedestinatione/GLOSSARY.md` § R2; full method and counts in `HARMONISE-R2.md`. Targeted replacements only; Latin untouched; negations unchanged except where noted.
+
+| chunk | site | ruling | was | now |
+|---|---|---|---|---|
+| 0020 | 0407C | traditor | who handed over our Lord Jesus Christ, and hence slew him, | the betrayer of our Lord Jesus Christ, and hence his slayer, |
+| 0024 | 0417B | torquere | nor would he be tortured with love | nor would he be racked with love |
+| 0024 | 0417C | torquere | so that he is tortured most by this | so that he is racked most by this |
+| 0024 | 0419A | torquere | the human substance to be tortured in men | the human substance to be racked in men |
+| 0025 | 0422A | eum-cj | made the stylus evil, though that very deed | made the stylus evil, him [cj: *eum*; read *cum*, "though"] that very deed |
+| 0024 | 0418B | Exemeron | book of the *Hexaemeron* | book of the *Exemeron* |
+| 0022 | 0411D | n242 VL 9 | do not do the things which are fitting, we rightly | do not do the things which are fitting [nt: al. *that they may do the things which are not fitting*.], we rightly |
+| 0024 | 0418B | praecedere | with no merit going before, | with no merit preceding, |
+| 0025 | 0420B | praecedere | did not go before the torture | did not precede the torture |
+| 0025 | 0420B | praecedere | with no merit going before, | with no merit preceding, |
+
+- **0422A *eum*** (crux 10 above): no longer silent. The English now renders the printed *eum* and carries Pattern 18's marker: "him [cj: *eum*; read *cum*, "though"] that very deed would rightly be blamed". Reason: *eum* cannot construe (the subjunctive *vituperetur* has no subject but *factum*; the concessive needs a conjunction), and "him" alone garbles Augustine's claim. Internal grammatical control, as B's 0371A; rule 18a does not reach a new site.
+- **n242 VL 9** reclassed `vl-prose` (an *al.* clause): `[nt: al. *that they may do the things which are not fitting*.]` at 0411D. The *non* is Floss's: 0022 English negations 58 → 59. **n242 VL 8** (*al. Multa inversa*) stays `vl`: two words, no verb, set as a reading ⚑. 0022 k 11 → 12.
+- **0420B *auctoritas* "authorship"** kept (responsibility for sin; GLOSSARY § R2).
+- *Exemeron* (0418B) printed form restored in italic (was *Hexaemeron*); F's 0430A already so.
+- *traditor* 0407C "betrayer" (with *interemptorem* "his slayer"); *proditor* also "betrayer" ⚑ (§ R2).
+- *torqueri* "be tortured" → "be racked" (0417B, 0417C, 0419A), F's word.
