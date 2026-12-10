@@ -1,0 +1,1585 @@
+{
+  "generated": "scripts/index-work.mjs",
+  "workIdno": 4155,
+  "textIdno": 9179,
+  "title": "De divina praedestinatione",
+  "authors": [
+    "Joannes Scotus Erigena"
+  ],
+  "authorsDisplay": [
+    "John Scottus Eriugena"
+  ],
+  "series": "pl",
+  "volume": 122,
+  "colFirst": "347",
+  "colLast": "440a",
+  "counts": {
+    "scripture": 0,
+    "fontes": 0,
+    "heads": 154,
+    "headnotes": 105,
+    "unparsed": 0
+  },
+  "scripture": [],
+  "fontes": [],
+  "heads": [
+    {
+      "la": "De praedestinatione",
+      "column": null,
+      "chunk": 0,
+      "en": "On Predestination"
+    },
+    {
+      "la": "MONITUM AD LECTOREM.",
+      "column": "347",
+      "chunk": 1,
+      "en": "NOTICE TO THE READER."
+    },
+    {
+      "la": "JOANNIS SCOTI DE DIVINA PRAEDESTINATIONE LIBER.",
+      "column": "355",
+      "chunk": 2,
+      "en": "JOHN SCOTTUS'S BOOK ON DIVINE PREDESTINATION."
+    },
+    {
+      "la": "PRAEFATIO [vl: 1+ | Johannis Scoti — praefatio om. cod., recentior m. Sec. forte XV supra adscr. Johannes Scotus seu Erugena.].",
+      "column": "355",
+      "chunk": 3,
+      "en": "PREFACE [nt: Johannis Scoti — praefatio is omitted by the codex; a more recent hand, perhaps of the fifteenth century, has written above: Johannes Scotus seu Erugena.]."
+    },
+    {
+      "la": "CAPITULUM I. Quadrivio regularum totius philosophiae quattuor omnem quaestionem solvi [vl: 3+ | Titulus in cod. deest; addidi ex Prudentio.] [fn: b | Ad haec Prudentius: Nec illud quadrivium, nec ullas mundanae sapientiae species ad omnem quaestionem solvendam sufficere absque gratia Dei et fide, quae per dilectionem operatur, ac veraci studio et sanctarum scientia Scripturarum.].",
+      "column": "357c",
+      "chunk": 3,
+      "en": "CHAPTER I. By the quadrivium of the four rules of the whole of philosophy every question is solved [nt: The title is lacking in the codex; I have added it from Prudentius.] [nt: To this Prudentius: Neither that quadrivium nor any species of worldly wisdom suffices to solve every question without the grace of God and faith, which worketh by dilection, and true study and knowledge of the holy Scriptures.] ."
+    },
+    {
+      "la": "I.",
+      "column": "357c",
+      "chunk": 3,
+      "en": "I."
+    },
+    {
+      "la": "II.",
+      "column": "358b",
+      "chunk": 3,
+      "en": "II."
+    },
+    {
+      "la": "III.",
+      "column": "358c",
+      "chunk": 3,
+      "en": "III."
+    },
+    {
+      "la": "IV.",
+      "column": "359b",
+      "chunk": 4,
+      "en": "IV."
+    },
+    {
+      "la": "CAPITULUM II. Argumento necessitatis colligitur duas praedestinationes fieri non posse.",
+      "column": "360a",
+      "chunk": 4,
+      "en": "CHAPTER II. By the argument of necessity it is gathered that two predestinations cannot come about."
+    },
+    {
+      "la": "I.",
+      "column": "360a",
+      "chunk": 4,
+      "en": "I."
+    },
+    {
+      "la": "II.",
+      "column": "360c",
+      "chunk": 4,
+      "en": "II."
+    },
+    {
+      "la": "III.",
+      "column": "362a",
+      "chunk": 4,
+      "en": "III."
+    },
+    {
+      "la": "IV.",
+      "column": "362c",
+      "chunk": 5,
+      "en": "IV."
+    },
+    {
+      "la": "V.",
+      "column": "363a",
+      "chunk": 5,
+      "en": "V."
+    },
+    {
+      "la": "VI.",
+      "column": "363c",
+      "chunk": 5,
+      "en": "VI."
+    },
+    {
+      "la": "CAPITULUM III. De eo quod duas praedestinationes ratio non sinit esse.",
+      "column": "364b",
+      "chunk": 5,
+      "en": "CHAPTER III. That reason does not allow there to be two predestinations."
+    },
+    {
+      "la": "I.",
+      "column": "364b",
+      "chunk": 5,
+      "en": "I."
+    },
+    {
+      "la": "II.",
+      "column": "365c",
+      "chunk": 6,
+      "en": "II."
+    },
+    {
+      "la": "III.",
+      "column": "366b",
+      "chunk": 6,
+      "en": "III."
+    },
+    {
+      "la": "IV.",
+      "column": "366c",
+      "chunk": 6,
+      "en": "IV."
+    },
+    {
+      "la": "V.",
+      "column": "367a",
+      "chunk": 6,
+      "en": "V."
+    },
+    {
+      "la": "VI.",
+      "column": "368a",
+      "chunk": 7,
+      "en": "VI."
+    },
+    {
+      "la": "VII.",
+      "column": "368d",
+      "chunk": 7,
+      "en": "VII."
+    },
+    {
+      "la": "CAPITULUM IV. De una, vera, solaque Dei praedestinatione.",
+      "column": "369d",
+      "chunk": 7,
+      "en": "CHAPTER IV. On the one, true, and sole predestination of God."
+    },
+    {
+      "la": "I.",
+      "column": "369d",
+      "chunk": 7,
+      "en": "I."
+    },
+    {
+      "la": "II.",
+      "column": "370c",
+      "chunk": 7,
+      "en": "II."
+    },
+    {
+      "la": "III.",
+      "column": "371a",
+      "chunk": 8,
+      "en": "III."
+    },
+    {
+      "la": "IV.",
+      "column": "371d",
+      "chunk": 8,
+      "en": "IV."
+    },
+    {
+      "la": "V.",
+      "column": "372c",
+      "chunk": 8,
+      "en": "V."
+    },
+    {
+      "la": "VI.",
+      "column": "373b",
+      "chunk": 8,
+      "en": "VI."
+    },
+    {
+      "la": "VII.",
+      "column": "374a",
+      "chunk": 9,
+      "en": "VII."
+    },
+    {
+      "la": "VIII.",
+      "column": "374c",
+      "chunk": 9,
+      "en": "VIII."
+    },
+    {
+      "la": "CAPITULUM V. De eo quod praescientia et praedestinatione Dei nemo compellitur, seu bene seu male facere.",
+      "column": "375a",
+      "chunk": 9,
+      "en": "CHAPTER V. That by the foreknowledge and predestination of God no one is compelled to do either good or evil."
+    },
+    {
+      "la": "I.",
+      "column": "375a",
+      "chunk": 9,
+      "en": "I."
+    },
+    {
+      "la": "II.",
+      "column": "375c",
+      "chunk": 9,
+      "en": "II."
+    },
+    {
+      "la": "III.",
+      "column": "376b",
+      "chunk": 9,
+      "en": "III."
+    },
+    {
+      "la": "IV.",
+      "column": "376d",
+      "chunk": 10,
+      "en": "IV."
+    },
+    {
+      "la": "V.",
+      "column": "377b",
+      "chunk": 10,
+      "en": "V."
+    },
+    {
+      "la": "VI.",
+      "column": "377c",
+      "chunk": 10,
+      "en": "VI."
+    },
+    {
+      "la": "VII.",
+      "column": "378a",
+      "chunk": 10,
+      "en": "VII."
+    },
+    {
+      "la": "VIII.",
+      "column": "378b",
+      "chunk": 10,
+      "en": "VIII."
+    },
+    {
+      "la": "IX.",
+      "column": "379b",
+      "chunk": 11,
+      "en": "IX."
+    },
+    {
+      "la": "CAPITULUM VI. De eo quod non aliunde sit omne peccatum, nisi libero propriae voluntatis arbitrio.",
+      "column": "380b",
+      "chunk": 11,
+      "en": "CHAPTER VI. On this, that every sin is from nowhere else, except from the free choice of one's own will."
+    },
+    {
+      "la": "I.",
+      "column": "380b",
+      "chunk": 11,
+      "en": "I."
+    },
+    {
+      "la": "II.",
+      "column": "381a",
+      "chunk": 11,
+      "en": "II."
+    },
+    {
+      "la": "III.",
+      "column": "381d",
+      "chunk": 11,
+      "en": "III."
+    },
+    {
+      "la": "CAPITULUM VII. Quod liberum voluntatis arbitrium numerandum sit inter bona quae Deus homini largitur, quamvis eo male utatur. Quae est causa peccati et peccatum.",
+      "column": "382a",
+      "chunk": 11,
+      "en": "CHAPTER VII. That the free choice of the will is to be numbered among the goods which God bestows on man, although he uses it ill. Which is the cause of sin and sin."
+    },
+    {
+      "la": "I.",
+      "column": "382a",
+      "chunk": 12,
+      "en": "I."
+    },
+    {
+      "la": "II.",
+      "column": "382d",
+      "chunk": 12,
+      "en": "II."
+    },
+    {
+      "la": "III.",
+      "column": "383c",
+      "chunk": 12,
+      "en": "III."
+    },
+    {
+      "la": "IV.",
+      "column": "383d",
+      "chunk": 12,
+      "en": "IV."
+    },
+    {
+      "la": "V.",
+      "column": "384b",
+      "chunk": 12,
+      "en": "V."
+    },
+    {
+      "la": "CAPITULUM VIII. De differentia inter naturam hominis et liberum ejus arbitrium.",
+      "column": "385a",
+      "chunk": 12,
+      "en": "CHAPTER VIII. On the difference between the nature of man and his free choice."
+    },
+    {
+      "la": "I.",
+      "column": "385a",
+      "chunk": 13,
+      "en": "I."
+    },
+    {
+      "la": "II.",
+      "column": "385b",
+      "chunk": 13,
+      "en": "II."
+    },
+    {
+      "la": "III.",
+      "column": "385d",
+      "chunk": 13,
+      "en": "III."
+    },
+    {
+      "la": "IV.",
+      "column": "386b",
+      "chunk": 13,
+      "en": "IV."
+    },
+    {
+      "la": "V.",
+      "column": "386d",
+      "chunk": 13,
+      "en": "V."
+    },
+    {
+      "la": "VI.",
+      "column": "387b",
+      "chunk": 13,
+      "en": "VI."
+    },
+    {
+      "la": "VII.",
+      "column": "387c",
+      "chunk": 14,
+      "en": "VII."
+    },
+    {
+      "la": "VIII.",
+      "column": "388c",
+      "chunk": 14,
+      "en": "VIII."
+    },
+    {
+      "la": "IX.",
+      "column": "389b",
+      "chunk": 14,
+      "en": "IX."
+    },
+    {
+      "la": "CAPITULUM IX. De eo quod non proprie, sed temporalium rerum similitudine praedicantur de Deo praescientia et praedestinatio.",
+      "column": "390a",
+      "chunk": 14,
+      "en": "CHAPTER IX. On this, that foreknowledge and predestination are predicated of God not properly, but by the likeness of temporal things."
+    },
+    {
+      "la": "I.",
+      "column": "390a",
+      "chunk": 14,
+      "en": "I."
+    },
+    {
+      "la": "II.",
+      "column": "390c",
+      "chunk": 15,
+      "en": "II."
+    },
+    {
+      "la": "III.",
+      "column": "391b",
+      "chunk": 15,
+      "en": "III."
+    },
+    {
+      "la": "IV.",
+      "column": "391c",
+      "chunk": 15,
+      "en": "IV."
+    },
+    {
+      "la": "V.",
+      "column": "392b",
+      "chunk": 15,
+      "en": "V."
+    },
+    {
+      "la": "VI.",
+      "column": "392c",
+      "chunk": 15,
+      "en": "VI."
+    },
+    {
+      "la": "VII.",
+      "column": "393b",
+      "chunk": 15,
+      "en": "VII."
+    },
+    {
+      "la": "CAPITULUM X. De eo quod a contrario intelligendum sit, quando dicitur Deus praescire, aut praedestinare peccata, vel mortem, vel poenas hominum, vel angelorum.",
+      "column": "393c",
+      "chunk": 15,
+      "en": "CHAPTER X. Of this: that it is to be understood from the contrary when God is said to foreknow or to predestine sins, or death, or the punishments of men or of angels."
+    },
+    {
+      "la": "I.",
+      "column": "393c",
+      "chunk": 16,
+      "en": "I."
+    },
+    {
+      "la": "II.",
+      "column": "394b",
+      "chunk": 16,
+      "en": "II."
+    },
+    {
+      "la": "III.",
+      "column": "394c",
+      "chunk": 16,
+      "en": "III."
+    },
+    {
+      "la": "IV.",
+      "column": "395c",
+      "chunk": 16,
+      "en": "IV."
+    },
+    {
+      "la": "V.",
+      "column": "396c",
+      "chunk": 17,
+      "en": "V."
+    },
+    {
+      "la": "CAPITULUM XI. Quod divina humanaque auctoritate comprobari possit, non esse Dei praedestinationem, nisi de his, qui praeparati sunt ad aeternam felicitatem.",
+      "column": "397b",
+      "chunk": 17,
+      "en": "CHAPTER XI. That it can be proved by divine and human authority that there is no predestination of God except of those who have been prepared for eternal felicity."
+    },
+    {
+      "la": "I.",
+      "column": "397b",
+      "chunk": 17,
+      "en": "I."
+    },
+    {
+      "la": "II.",
+      "column": "398b",
+      "chunk": 17,
+      "en": "II."
+    },
+    {
+      "la": "III.",
+      "column": "398c",
+      "chunk": 17,
+      "en": "III."
+    },
+    {
+      "la": "IV.",
+      "column": "399b",
+      "chunk": 17,
+      "en": "IV."
+    },
+    {
+      "la": "V.",
+      "column": "399c",
+      "chunk": 18,
+      "en": "V."
+    },
+    {
+      "la": "VI.",
+      "column": "400b",
+      "chunk": 18,
+      "en": "VI."
+    },
+    {
+      "la": "VII.",
+      "column": "401a",
+      "chunk": 18,
+      "en": "VII."
+    },
+    {
+      "la": "CAPITULUM XII. De definitione praedestinationis.",
+      "column": "401d",
+      "chunk": 18,
+      "en": "CHAPTER XII. On the definition of predestination."
+    },
+    {
+      "la": "I.",
+      "column": "401d",
+      "chunk": 18,
+      "en": "I."
+    },
+    {
+      "la": "II.",
+      "column": "402a",
+      "chunk": 18,
+      "en": "II."
+    },
+    {
+      "la": "III.",
+      "column": "402d",
+      "chunk": 18,
+      "en": "III."
+    },
+    {
+      "la": "IV.",
+      "column": "403a",
+      "chunk": 19,
+      "en": "IV."
+    },
+    {
+      "la": "V.",
+      "column": "404c",
+      "chunk": 19,
+      "en": "V."
+    },
+    {
+      "la": "VI.",
+      "column": "405a",
+      "chunk": 20,
+      "en": "VI."
+    },
+    {
+      "la": "CAPITULUM XIII. Quid potest colligi ex praedicta sancti Augustini sententia.",
+      "column": "406b",
+      "chunk": 20,
+      "en": "CHAPTER XIII. What can be gathered from the aforesaid sentence of saint Augustine."
+    },
+    {
+      "la": "I.",
+      "column": "406b",
+      "chunk": 20,
+      "en": "I."
+    },
+    {
+      "la": "II.",
+      "column": "407b",
+      "chunk": 20,
+      "en": "II."
+    },
+    {
+      "la": "III.",
+      "column": "407d",
+      "chunk": 21,
+      "en": "III."
+    },
+    {
+      "la": "IV.",
+      "column": "408b",
+      "chunk": 21,
+      "en": "IV."
+    },
+    {
+      "la": "CAPITULUM XIV. Testimonia sancti Augustini simul collecta, quibus aperte conficitur, non esse nisi unam praedestinationem, eamque solummodo ad sanctos pertinere.",
+      "column": "408c",
+      "chunk": 21,
+      "en": "CHAPTER XIV. Testimonies of saint Augustine collected together, by which it is openly made out that there is none save one predestination, and that it pertains solely to the saints."
+    },
+    {
+      "la": "I.",
+      "column": "408c",
+      "chunk": 21,
+      "en": "I."
+    },
+    {
+      "la": "II.",
+      "column": "409b",
+      "chunk": 21,
+      "en": "II."
+    },
+    {
+      "la": "III.",
+      "column": "409d",
+      "chunk": 22,
+      "en": "III."
+    },
+    {
+      "la": "IV.",
+      "column": "411b",
+      "chunk": 22,
+      "en": "IV."
+    },
+    {
+      "la": "V.",
+      "column": "412a",
+      "chunk": 22,
+      "en": "V."
+    },
+    {
+      "la": "CAPITULUM XV. Quo genere locutionum dicitur praescire Deus peccata, cum nihil sunt, aut praedestinare eorum supplicia, quae similiter nihil sunt.",
+      "column": "412b",
+      "chunk": 22,
+      "en": "CHAPTER XV. By what kind of speech God is said to foreknow sins, though they are nothing, or to predestine their torments, which likewise are nothing."
+    },
+    {
+      "la": "I.",
+      "column": "412b",
+      "chunk": 22,
+      "en": "I."
+    },
+    {
+      "la": "II.",
+      "column": "412c",
+      "chunk": 22,
+      "en": "II."
+    },
+    {
+      "la": "III.",
+      "column": "413b",
+      "chunk": 23,
+      "en": "III."
+    },
+    {
+      "la": "IV.",
+      "column": "413d",
+      "chunk": 23,
+      "en": "IV."
+    },
+    {
+      "la": "V.",
+      "column": "414b",
+      "chunk": 23,
+      "en": "V."
+    },
+    {
+      "la": "VI.",
+      "column": "415a",
+      "chunk": 23,
+      "en": "VI."
+    },
+    {
+      "la": "VII.",
+      "column": "415c",
+      "chunk": 23,
+      "en": "VII."
+    },
+    {
+      "la": "VIII.",
+      "column": "416a",
+      "chunk": 23,
+      "en": "VIII."
+    },
+    {
+      "la": "IX.",
+      "column": "416c",
+      "chunk": 24,
+      "en": "IX."
+    },
+    {
+      "la": "X.",
+      "column": "417a",
+      "chunk": 24,
+      "en": "X."
+    },
+    {
+      "la": "CAPITULUM XVI. De eo quod nulla natura naturam punit, et nihil aliud esse poenas peccatorum, nisi peccata eorum [fn: b | Prudentius observat: Nullam naturam nisi ab alia natura puniri, videlicet creatam naturam a creatrice natura, ut ipse, qui factor est naturarum creaturarum, ipse sit judex, ipse punitor, vel creatas naturas a creatis naturis. Ad aliud vero enuntiatum: « Nihil aliud esse poenas peccatorum nisi poenas eorum », Prudentius bene animadvertit: Multa esse genera suppliciorum, vel praesentium vel futurorum, justissimi judicis praeter peccata.].",
+      "column": "417b",
+      "chunk": 24,
+      "en": "CHAPTER XVI. On this, that no nature punishes a nature, and that the punishments of sins are nothing else than their sins [nt: Prudentius observes: That no nature is punished save by another nature, namely created nature by the creatrix nature, so that he himself who is the maker of created natures is himself the judge, himself the punisher; or created natures by created natures. But to the other enunciation: « That the punishments of sins are nothing else than their punishments », Prudentius well remarks: That there are many kinds of torments, whether present or future, of the most just judge, besides sins.] ."
+    },
+    {
+      "la": "I.",
+      "column": "417b",
+      "chunk": 24,
+      "en": "I."
+    },
+    {
+      "la": "II.",
+      "column": "418b",
+      "chunk": 24,
+      "en": "II."
+    },
+    {
+      "la": "III.",
+      "column": "419b",
+      "chunk": 24,
+      "en": "III."
+    },
+    {
+      "la": "IV.",
+      "column": "420a",
+      "chunk": 25,
+      "en": "IV."
+    },
+    {
+      "la": "V.",
+      "column": "421a",
+      "chunk": 25,
+      "en": "V."
+    },
+    {
+      "la": "VI.",
+      "column": "423a",
+      "chunk": 26,
+      "en": "VI."
+    },
+    {
+      "la": "VII.",
+      "column": "423c",
+      "chunk": 26,
+      "en": "VII."
+    },
+    {
+      "la": "VIII.",
+      "column": "424b",
+      "chunk": 26,
+      "en": "VIII."
+    },
+    {
+      "la": "IX.",
+      "column": "425a",
+      "chunk": 26,
+      "en": "IX."
+    },
+    {
+      "la": "CAPITULUM XVII Cur Deus dicitur praedestinasse poenas, cum eas non faciat, nec praedestinet.",
+      "column": "425d",
+      "chunk": 26,
+      "en": "CHAPTER XVII Why God is said to have predestined punishments, though he does not make them, nor predestine them."
+    },
+    {
+      "la": "I.",
+      "column": "425d",
+      "chunk": 26,
+      "en": "I."
+    },
+    {
+      "la": "II.",
+      "column": "426b",
+      "chunk": 27,
+      "en": "II."
+    },
+    {
+      "la": "III.",
+      "column": "426c",
+      "chunk": 27,
+      "en": "III."
+    },
+    {
+      "la": "IV.",
+      "column": "427a",
+      "chunk": 27,
+      "en": "IV."
+    },
+    {
+      "la": "V.",
+      "column": "427b",
+      "chunk": 27,
+      "en": "V."
+    },
+    {
+      "la": "VI.",
+      "column": "428b",
+      "chunk": 27,
+      "en": "VI."
+    },
+    {
+      "la": "VII.",
+      "column": "428c",
+      "chunk": 27,
+      "en": "VII."
+    },
+    {
+      "la": "VIII.",
+      "column": "429b",
+      "chunk": 28,
+      "en": "VIII."
+    },
+    {
+      "la": "IX.",
+      "column": "430a",
+      "chunk": 28,
+      "en": "IX."
+    },
+    {
+      "la": "CAPITULUM XVIII. Quod error eorum, qui aliter, quam Patres sancti sentiunt de praedestinatione, ex liberalium disciplinarum ignorantia inolevit.",
+      "column": "430c",
+      "chunk": 28,
+      "en": "CHAPTER XVIII. That the error of those who think otherwise than the holy Fathers about predestination has grown up from ignorance of the liberal disciplines."
+    },
+    {
+      "la": "I.",
+      "column": "430c",
+      "chunk": 28,
+      "en": "I."
+    },
+    {
+      "la": "II.",
+      "column": "431a",
+      "chunk": 28,
+      "en": "II."
+    },
+    {
+      "la": "III.",
+      "column": "431b",
+      "chunk": 28,
+      "en": "III."
+    },
+    {
+      "la": "IV.",
+      "column": "432a",
+      "chunk": 28,
+      "en": "IV."
+    },
+    {
+      "la": "V.",
+      "column": "432c",
+      "chunk": 29,
+      "en": "V."
+    },
+    {
+      "la": "VI.",
+      "column": "433b",
+      "chunk": 29,
+      "en": "VI."
+    },
+    {
+      "la": "VII.",
+      "column": "434a",
+      "chunk": 29,
+      "en": "VII."
+    },
+    {
+      "la": "VIII.",
+      "column": "434c",
+      "chunk": 29,
+      "en": "VIII."
+    },
+    {
+      "la": "IX.",
+      "column": "435b",
+      "chunk": 29,
+      "en": "IX."
+    },
+    {
+      "la": "X.",
+      "column": "435d",
+      "chunk": 30,
+      "en": "X."
+    },
+    {
+      "la": "CAPITULUM XIX De igne aeterno.",
+      "column": "436c",
+      "chunk": 30,
+      "en": "CHAPTER XIX On the eternal fire."
+    },
+    {
+      "la": "I.",
+      "column": "436c",
+      "chunk": 30,
+      "en": "I."
+    },
+    {
+      "la": "II.",
+      "column": "437a",
+      "chunk": 30,
+      "en": "II."
+    },
+    {
+      "la": "III.",
+      "column": "437b",
+      "chunk": 30,
+      "en": "III."
+    },
+    {
+      "la": "IV.",
+      "column": "437c",
+      "chunk": 30,
+      "en": "IV."
+    },
+    {
+      "la": "EPILOGUS. De divina praedestinatione.",
+      "column": "438a",
+      "chunk": 30,
+      "en": "EPILOGUE. On divine predestination."
+    },
+    {
+      "la": "I.",
+      "column": "438a",
+      "chunk": 30,
+      "en": "I."
+    },
+    {
+      "la": "II.",
+      "column": "438b",
+      "chunk": 30,
+      "en": "II."
+    },
+    {
+      "la": "III.",
+      "column": "438c",
+      "chunk": 30,
+      "en": "III."
+    }
+  ],
+  "headnotes": [
+    {
+      "la": "Joannes Scotus periculosiorem vix poterat provinciam suscipere, quam *dialecticis philosophicisque suis argumentis* quaestionem theologicam arduam obscurissimamque",
+      "en": "John Scotus could scarcely have undertaken a more perilous province than that of settling, by *his dialectical and philosophical arguments*, the arduous and most obscure theological question",
+      "column": "347",
+      "chunk": 1
+    },
+    {
+      "la": "…tura, Augustino, aliunde petitis. Nec tamen rationes, quas affert, ac doctrinae cum veritate ita satis conveniunt, quin sanae rationi atque doctrinae Ecclesiae saepissime aperte repugnent. Docet enim,",
+      "en": "…. Nor yet do the reasons which he brings, and his doctrines, so well agree with the truth but that they very often openly conflict with sound reason and with the doctrine of the Church. For he teaches",
+      "column": "347",
+      "chunk": 1
+    },
+    {
+      "la": "… iis Scotum armis adorsus est, quibus is resistere vix poterat, auctoritatibus sanctorum Patrum. Quorum locos innumeros congessit, Scotumque aulicum acerbissime perstrinxit. Nec omisimus, ex Prudentii",
+      "en": "…resist, the authorities of the holy Fathers. He heaped together innumerable passages of them, and lashed the courtier Scotus most bitterly. Nor have we omitted to add in their place, from Prudentius's",
+      "column": "349",
+      "chunk": 1
+    },
+    {
+      "la": "…contineatur, proscriberent. Ex quibus altera insuper *aniles paene fabulas Scotorumque pultes puritati fidei nauseam inferentes* haud mediocriter perstrinxit. Synodi enim Valentinae can. 4 haec extant",
+      "en": "… one besides lashed not moderately *the old wives' fables, almost, and the porridges of the Scots, bringing nausea to the purity of the faith*. For in canon 4 of the synod of Valence these words stand",
+      "column": "353",
+      "chunk": 2
+    },
+    {
+      "la": "Ibidem vero can. 6 haec leguntur",
+      "en": "In the same place, in canon 6, these words are read",
+      "column": "355",
+      "chunk": 2
+    },
+    {
+      "la": "…se commovendam, ut prius taedium audiendi aures vestras praeoccupet, quam amor perveniendi ad ea, quae suadere sudavimus. Quae si vera sunt, in eis absque verborum consideratione diligenda est veritas",
+      "en": "…ss of hearing should seize your ears before love of arriving at the things which we have sweated to persuade. If these are true, in them the truth is to be cherished without consideration of the words",
+      "column": "357a",
+      "chunk": 3
+    },
+    {
+      "la": ", ut ait Augustinus,",
+      "en": ", as Augustine says,",
+      "column": "357a",
+      "chunk": 3
+    },
+    {
+      "la": "… quaeritur, et apertissime invenitur, in ea disciplina, quae a Graecis philosophia solet vocari, sit constitutus, de ejus divisionibus seu partitionibus quaedam breviter edisserere necessarium duximus",
+      "en": "…st openly found, is constituted in that discipline which by the Greeks is usually called philosophy, we have judged it necessary to set forth briefly some things concerning its divisions or partitions",
+      "column": "357c",
+      "chunk": 3
+    },
+    {
+      "la": ", ut ait sanctus Augustinus,",
+      "en": ", as saint Augustine says,",
+      "column": "357c",
+      "chunk": 3
+    },
+    {
+      "la": "…atem suam, non autem praedestinationem suam pertinere, ita ut non aliud sit Deo esse et velle, aliud vero esse et praedestinare? Sed hoc facile possumus refellere argumento, quod sumitur a definitione",
+      "en": "…ion, so that to be and to will are not one thing and another to God, but to be and to predestine are one thing and another? But we can easily refute this by the argument which is taken from definition",
+      "column": "360d",
+      "chunk": 4
+    },
+    {
+      "la": ", ut ait Augustinus,",
+      "en": ", as Augustine says,",
+      "column": "360d",
+      "chunk": 4
+    },
+    {
+      "la": "…ita non te pudet iterum proferre, unam esse, sed duplam; scribis enim in deliramentis confessionum, immo perfidiarum tuarum, tanquam originem erroris tui defendere volens, sententiam videlicet Isidori",
+      "en": "… bring forth again that it is one, but double; for thou writest in the ravings of thy confessions, nay of thy perfidies, as if wishing to defend the origin of thy error, namely the sentence of Isidore",
+      "column": "366d",
+      "chunk": 6
+    },
+    {
+      "la": "[fn: b | Isidor. *Sentent.* lib. ii, 6.] , quam sic exponis",
+      "en": "[nt: Isidore, *Sentences*, book II, 6.], which thou expoundest thus",
+      "column": "366d",
+      "chunk": 6
+    },
+    {
+      "la": "…us sit, et minus veritati resistat, geminam, id est, bipertitam Dei praedestinationem praedicare, quam duas? Quam geminationem, vel bipertitionem [vl: 3 | Sic cod.] exemplo caritatis probare contendis",
+      "en": "…it were more tolerable, and resisted truth less, to preach a twin, that is, a bipartite predestination of God, than two? This twinning, or bipartition, thou strivest to prove by the example of charity",
+      "column": "367a",
+      "chunk": 6
+    },
+    {
+      "la": ", inquis,",
+      "en": ", thou sayest,",
+      "column": "367a",
+      "chunk": 6
+    },
+    {
+      "la": "… et corporalem, propterea cogemur praedestinationem, qua Deus opera sua futura disposuit, duplicare? Quod si cogimur, necessario et quadruplam credere compellemur, quoniam Augustinus in opusculis suis",
+      "en": "…pelled to double the predestination by which God disposed his future works? But if we are compelled, we shall of necessity be driven to believe it fourfold as well, since Augustine in his little works",
+      "column": "369b",
+      "chunk": 7
+    },
+    {
+      "la": ", inquit,",
+      "en": ", he says,",
+      "column": "369b",
+      "chunk": 7
+    },
+    {
+      "la": "Hinc Augustinus in libro de dono perseverantiae",
+      "en": "Hence Augustine in the book on the gift of perseverance",
+      "column": "374a",
+      "chunk": 9
+    },
+    {
+      "la": ". Quomodo ergo debemus intelligere, quod sanctus Augustinus in libro Enchiridion [vl: 4 | Cod. *enceiridon*.] loquens ait",
+      "en": ". How then ought we to understand what saint Augustine, speaking in the book Enchiridion, says",
+      "column": "374b",
+      "chunk": 9
+    },
+    {
+      "la": "…as quaeritur, quae Deum omnium malorum, quae ab eo non sunt, esse praescium, causam vero eorum efficientem adstruat non esse, unius Patris Augustini dicta sufficiunt ex libro tertio de libero arbitrio",
+      "en": "…t which may maintain that God is foreknowing of all evils, which are not from him, but is not their efficient cause, the sayings of the one Father Augustine suffice, from the third book on free choice",
+      "column": "375c",
+      "chunk": 9
+    },
+    {
+      "la": "…auferendo, aut blasphemando [vl: 4 | Cod. *blasphemando*.], eum totius Christianae disciplinae proculdubio inimicum et divina et humana convincat auctoritas. Hinc Augustinus in libro de vera religione",
+      "en": "…by taking it away altogether, or by blaspheming, both divine and human authority convicts him beyond doubt as an enemy of the whole Christian discipline. Hence Augustine in the book *On True Religion*",
+      "column": "379d",
+      "chunk": 11
+    },
+    {
+      "la": ", ait,",
+      "en": ", he says,",
+      "column": "379d",
+      "chunk": 11
+    },
+    {
+      "la": "Hinc Augustinus in primo libro de libero arbitrio",
+      "en": "Hence Augustine in the first book *On Free Choice*",
+      "column": "381a",
+      "chunk": 11
+    },
+    {
+      "la": "Sed ut haec apertius approbemus, sancti Patris Augustini suaviloqua verba ponenda sunt. Ait enim in libro secundo de libero arbitrio",
+      "en": "But that we may prove these things more openly, the sweet-spoken words of the holy Father Augustine are to be set down. For he says in the second book *On Free Choice*",
+      "column": "382d",
+      "chunk": 12
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "383c",
+      "chunk": 12
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "383d",
+      "chunk": 12
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "384b",
+      "chunk": 12
+    },
+    {
+      "la": "Hinc sanctum audiamus Augustinum",
+      "en": "Hence let us hear saint Augustine",
+      "column": "388c",
+      "chunk": 14
+    },
+    {
+      "la": "…on est, ita nec praescius mali, nec praedestinans est. Sed si quis dubitat, nihil esse malum, nisi boni corruptionem, videat, quid de hac ratione Augustinus dicat, scribens contra epistolam Fundamenti",
+      "en": "…ng of evil nor predestining it. But if anyone doubts that evil is nothing except the corruption of good, let him see what Augustine says of this reasoning, writing against the letter of the Foundation",
+      "column": "395a",
+      "chunk": 16
+    },
+    {
+      "la": "…am consequentium neque causae efficientes sciri possunt, neque ipsae defectiones, quia nihil sunt. Cui loco sancti Augustini testimonium adhibendum esse arbitror; ait enim in libro XII de civitate Dei",
+      "en": "…auses can be known, nor the defections themselves, because they are nothing. To this place I think the testimony of saint Augustine is to be applied; for he says in the twelfth book on the City of God",
+      "column": "396a",
+      "chunk": 16
+    },
+    {
+      "la": "Ait ergo Augustinus in quadam homilia ad populum exponens illud Evangelii: *Princeps hujus mundi jam judicatus est* [fn: c | Joan. XVI, 11.],",
+      "en": "Augustine therefore says in a certain homily to the people, expounding that saying of the Gospel: *The prince of this world is already judged* [nt: John 16:11.],",
+      "column": "399c",
+      "chunk": 18
+    },
+    {
+      "la": ". In expositione quoque Evangelii secundum Joannem, ubi testimonium praecursoris sui de Christo explanat, dicit [fn: e | Augustin. *ibid.* tract. 14.]",
+      "en": ". In the exposition also of the Gospel according to John, where he explains the testimony of his forerunner concerning Christ, he says [nt: Augustine, the same, tractate 14.]",
+      "column": "400a",
+      "chunk": 18
+    },
+    {
+      "la": "; item de Judaeis [fn: f | Augustin *ibid.*]",
+      "en": "; likewise of the Jews [nt: Augustine, the same.]",
+      "column": "400a",
+      "chunk": 18
+    },
+    {
+      "la": ". Item",
+      "en": ". Likewise",
+      "column": "400a",
+      "chunk": 18
+    },
+    {
+      "la": "; identidem, quod Dominus dicit: *nemo potest rapere de manu patris mei* [fn: i | Joan. X, 29.], explanando persequitur dicens",
+      "en": "; and again, on what the Lord says: *no one can snatch out of the hand of my father* [nt: John 10:29.], he goes on explaining, saying",
+      "column": "400a",
+      "chunk": 18
+    },
+    {
+      "la": ". In libro, quem vocat Enchiridion [vl: 3 | Cod. *encheiridon*.]",
+      "en": ". In the book which he calls the Enchiridion",
+      "column": "400a",
+      "chunk": 18
+    },
+    {
+      "la": ", inquit,",
+      "en": ", he says,",
+      "column": "400a",
+      "chunk": 18
+    },
+    {
+      "la": ". Item ex eodem libro",
+      "en": ". Likewise from the same book",
+      "column": "400b",
+      "chunk": 18
+    },
+    {
+      "la": ". In libro de perfectione justitiae hominis",
+      "en": ". In the book on the perfection of man's justice",
+      "column": "400b",
+      "chunk": 18
+    },
+    {
+      "la": ", ait,",
+      "en": ", he says,",
+      "column": "400b",
+      "chunk": 18
+    },
+    {
+      "la": ". In libris de Civitate Dei",
+      "en": ". In the books on the City of God",
+      "column": "400b",
+      "chunk": 18
+    },
+    {
+      "la": "…. Audi praedestinationis divinae terminos definitionis, quos nullus recte credentium aut minus artare, aut plus audet extendere, nullus contentiosus potest infirmare. In libro ad Prosperum et Hilarium",
+      "en": "…finition of divine predestination, which none of those who believe rightly dares either to restrict to less or to extend to more, which no contentious man can weaken. In the book to Prosper and Hilary",
+      "column": "401a",
+      "chunk": 18
+    },
+    {
+      "la": ", inquit,",
+      "en": ", he says,",
+      "column": "401a",
+      "chunk": 18
+    },
+    {
+      "la": "…ummodo praescientia, quae dicitur praedestinatio, in bono semper intelligatur; sola vero praescientia sine praedestinatione omnino malorum est, quae Deus non facit. Et ne ullus inde dubitaret, adjecit",
+      "en": "… predestination is always understood in the good; but foreknowledge alone, without predestination, is altogether of evils, which God does not make. And lest anyone should doubt on this point, he added",
+      "column": "401b",
+      "chunk": 18
+    },
+    {
+      "la": ". Idem in libro de Dono perseverantiae eadem planius aperit dicens",
+      "en": ". The same in the book on the Gift of Perseverance opens the same things more plainly, saying",
+      "column": "401b",
+      "chunk": 18
+    },
+    {
+      "la": "…ponere. Dic, quaeso, utrum ista definitio praedestinationis vera sit, an falsa? Si falsa est, reprehende Augustinum; si vera est, talis fieri necesse est, qualis ipse ait in libro de animae quantitate",
+      "en": "…e, I pray: is this definition of predestination true, or false? If it is false, reprehend Augustine; if it is true, it must be of such a kind as he himself says in the book on the quantity of the soul",
+      "column": "401c",
+      "chunk": 18
+    },
+    {
+      "la": "…e conaberis. Quae eo, quo posuisti, ordine posuimus, ut in eis, non quod tu, sed quod ille voluit, videamus. Quorum si unum recte fuerit expositum, sufficiet ad cetera intelligenda. Ponamus ergo illud",
+      "en": "…hou didst set them down, so that in them we may see, not what thou, but what he willed. Of which, if one be rightly expounded, it will suffice for understanding the rest. Let us set down then that one",
+      "column": "402b",
+      "chunk": 18
+    },
+    {
+      "la": ". Ecce in una eademque sententia",
+      "en": ". Behold, in one and the same sentence",
+      "column": "402c",
+      "chunk": 18
+    },
+    {
+      "la": ", inquit,",
+      "en": ", he says,",
+      "column": "402c",
+      "chunk": 18
+    },
+    {
+      "la": ",",
+      "en": ",",
+      "column": "402c",
+      "chunk": 18
+    },
+    {
+      "la": "…os juste praedestinavit ad poenam, non igitur ad gratiam. Ac per hoc, si poenae praedestinatio donum Dei non est, sed peccati judicium, necessario sequitur, ut aut falsum sit, quod ipse Augustinus ait",
+      "en": "…; not therefore to grace. And through this, if the predestination of punishment is not a gift of God, but the judgement of sin, it follows of necessity either that what Augustine himself says is false",
+      "column": "402c",
+      "chunk": 18
+    },
+    {
+      "la": "…io ejus. Proinde praedestinationem in donis divinae largitatis semper intelligendam esse, si quis adhuc dubitat, librum sancti Augustini de Dono perseverantiae intentus perspiciat, in eo loco, ubi ait",
+      "en": "…n is always to be understood in the gifts of divine largesse, if anyone still doubts, let him look attentively into the book of saint Augustine on the Gift of Perseverance, in that place where he says",
+      "column": "403b",
+      "chunk": 19
+    },
+    {
+      "la": ", inquam,",
+      "en": ", I say,",
+      "column": "403b",
+      "chunk": 19
+    },
+    {
+      "la": "…um Augustinum in libro ad Prosperum et Hilarum hujusmodi verbis loquentem [fn: b | Prudentius: *Nunquam et Patres ita sensisse, ut electos* pro *non electis*, *filios Dei* pro *non filiis* posuerint.]",
+      "en": "…ugustine in the book to Prosper and Hilary, speaking in words of this sort [nt: Prudentius: *That the Fathers too never so thought as to have put elect* for *not elect*, *sons of God* for *not sons*.]",
+      "column": "405a",
+      "chunk": 20
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "405b",
+      "chunk": 20
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "406a",
+      "chunk": 20
+    },
+    {
+      "la": "…c duplam, ut Gotescalcus edocet, et illam unam videlicet divinam [vl: 5 | Sic cod., M. *et* divinam.] non nisi ad sanctos pertinere, impiorum vero nullo modo posse esse. In libro de Corrept. et Gratia",
+      "en": "…ons, nor one bipartite, nor double, as Gottschalk teaches, and that that one, namely the divine, pertains to none but the saints, but can in no way be of the impious. In the book *On Rebuke and Grace*",
+      "column": "408d",
+      "chunk": 21
+    },
+    {
+      "la": ", inquit,",
+      "en": "he says,",
+      "column": "408d",
+      "chunk": 21
+    },
+    {
+      "la": ", et post aliquanta",
+      "en": ", and after some things",
+      "column": "409a",
+      "chunk": 21
+    },
+    {
+      "la": "…et? Et si sic esset, quomodo praedictus auctor pronuntiaret, qui cadunt et pereunt, in praedestinatorum numero non fuerunt. Non enim ait, in praedestinatorum ad vitam numero non fuerunt, sed absolute,",
+      "en": "…would the aforesaid author pronounce: those who fall and perish were not in the number of the predestined. For he does not say: they were not in the number of those predestined to life, but absolutely",
+      "column": "409c",
+      "chunk": 21
+    },
+    {
+      "la": ". Si ergo in numero praedestinatorum non fuerunt, extra eorum numerum fuerunt. Quo conficitur, cadentes et pereuntes non esse ullomodo praedestinatos. Quod apertissime in sequentibus aperitur, ubi ait",
+      "en": "…er of the predestined, they were outside their number. By which it is made out that those falling and perishing are in no way predestined. Which is laid open most openly in what follows, where he says",
+      "column": "409c",
+      "chunk": 21
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "409c",
+      "chunk": 21
+    },
+    {
+      "la": "Ubi datur intelligi totius rationalis creaturae bipertita divisio, in eos procul dubio, qui in numero praedestinatorum sunt, et in eos, qui extra numerum praedestinatorum sunt",
+      "en": "…n to be understood a bipartite division of the whole rational creature: into those, beyond doubt, who are in the number of the predestined, and into those who are outside the number of the predestined",
+      "column": "410a",
+      "chunk": 22
+    },
+    {
+      "la": ", inquit,",
+      "en": ", he says,",
+      "column": "410a",
+      "chunk": 22
+    },
+    {
+      "la": ". Et iterum",
+      "en": ". And again",
+      "column": "410a",
+      "chunk": 22
+    },
+    {
+      "la": "…ia justissima occultissimaque, nullo modo respicere. Quamvis, ut saepe dictum, inveniantur auctores tropo illo solito contrarietatis enuntiare praedestinatos ad poenas. In libro de Dono perseverantiae",
+      "en": "…st hidden judgments. Although, as has often been said, authors are found to enunciate, by that customary trope of contrariety, men predestined to punishments. In the book *On the Gift of Perseverance*",
+      "column": "410c",
+      "chunk": 22
+    },
+    {
+      "la": ", inquit,",
+      "en": ", he says,",
+      "column": "410c",
+      "chunk": 22
+    },
+    {
+      "la": ". In eodem",
+      "en": ". In the same",
+      "column": "410d",
+      "chunk": 22
+    },
+    {
+      "la": ". Et paulo ante finem ejusdem",
+      "en": ". And a little before the end of the same",
+      "column": "411b",
+      "chunk": 22
+    },
+    {
+      "la": ", inquam,",
+      "en": ", I say,",
+      "column": "411b",
+      "chunk": 22
+    },
+    {
+      "la": "Quod autem Deus neminem praedestinavit ad poenam, poenam vero praeparasse, hoc est, praedestinasse merito damnandis, talibus ejus dictis lucidissime declaratur. Ait enim,",
+      "en": "But that God predestined no one to punishment, but prepared, that is, predestined, punishment for those deservedly to be damned, is most lucidly declared by such sayings of his. For he says",
+      "column": "411b",
+      "chunk": 22
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "411c",
+      "chunk": 22
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "412a",
+      "chunk": 22
+    },
+    {
+      "la": "Ac per hoc saluberrimo verissimoque sensu debemus sentire, quod ipse tanquam nos admonens ait",
+      "en": "And hence we ought to think in a most wholesome and most true sense what he himself says, as if admonishing us",
+      "column": "413d",
+      "chunk": 23
+    },
+    {
+      "la": "…est*.] credenda? Age jam! Si Dei praescientia Deus est, necessario [vl: 5 | Sic cod., M. Deus est, *est* necessario.] et veritas. Hoc dixerim de praedestinatione. Si et ipsa Deus, procul dubio veritas",
+      "en": "…lieved to be in the things which are nothing? Come now! If the foreknowledge of God is God, it is necessarily also truth. This I would say of predestination. If it too is God, beyond doubt it is truth",
+      "column": "414c",
+      "chunk": 23
+    },
+    {
+      "la": "…tia ponitur, aut per illum tropum, qui dicitur ὑπαλλαγή, quem possumus nominare subalternationem; congrue quidem, quoniam non eodem ordine verba proferuntur, quo et sensus. Cujus exemplum poeta posuit",
+      "en": "…ugh that trope which is called ὑπαλλαγή, which we can name subalternation; fitly indeed, since the words are not brought forth in the same order as the sense too. Of which the poet set down an example",
+      "column": "415b",
+      "chunk": 23
+    },
+    {
+      "la": "…emplum in secularibus litteris Parcae, quod nulli parcant, item lucus, quod non luceat, et hujusmodi, quae Grammatici in singulis ponunt verbis. In dictionibus vero rhetorum Marcus Tullius pro Ligario",
+      "en": "… *lucus* [a grove], because it does not give light [*luceat*], and things of this sort, which the Grammarians set down in single words. But in the speeches of the rhetors, Marcus Tullius, for Ligarius",
+      "column": "415c",
+      "chunk": 23
+    },
+    {
+      "la": "…sanitatis abscessum [vl: 9 | Cod. *abscesum*.], et tristitiam, postquam transierit gaudium, et laborem pereunte quiete, stultitiam perdita sapientia, ceteraque id genus, quae omnia, ut ait Augustinus,",
+      "en": "…mation, and pain after the departure of health, and sadness after joy has passed, and toil as rest perishes, folly when wisdom is lost, and the other things of that kind, all which, as Augustine says,",
+      "column": "416c",
+      "chunk": 24
+    },
+    {
+      "la": ",",
+      "en": ",",
+      "column": "416c",
+      "chunk": 24
+    },
+    {
+      "la": "…tura puniri, videlicet creatam naturam a creatrice natura, ut ipse, qui factor est naturarum creaturarum, ipse sit judex, ipse punitor, vel creatas naturas a creatis naturis.* Ad aliud vero enuntiatum",
+      "en": "…d nature by the creatrix nature, so that he himself who is the maker of created natures is himself the judge, himself the punisher; or created natures by created natures.* But to the other enunciation",
+      "column": "417b",
+      "chunk": 24
+    },
+    {
+      "la": "Sed si quis forte huic rationi concedere noluerit, auctoritatem patris Augustini, ut opinor, non refutabit, qui in undecimo Exemeron libro his verbis pronuntiare non dubitat",
+      "en": "…nyone perhaps will not yield to this reason, he will not, as I think, refute the authority of father Augustine, who in the eleventh book of the *Exemeron* does not hesitate to pronounce in these words",
+      "column": "418b",
+      "chunk": 24
+    },
+    {
+      "la": "…r., cod. *qui*, M. *quae*.] ex Deo omnium creatore in nulla substantia [vl: 2 | Sic cod., M. nulla *substantiam*.] est creata. Juste igitur punita [vl: 3 | Sic cod., M. *sit*.] misera. Hinc Augustinus",
+      "en": "…ble perversity of his own proper will. Which most truly is not nature, because it was created from God, the creator of all, in no substance. Justly therefore, punished, it is wretched. Hence Augustine",
+      "column": "419a",
+      "chunk": 24
+    },
+    {
+      "la": "Cum itaque omnium hominum universam naturam in primo homine Deus condiderit,",
+      "en": "Since therefore God founded the universal nature of all men in the first man,",
+      "column": "419b",
+      "chunk": 24
+    },
+    {
+      "la": "… hoc in ipso omnes moriuntur, et consequenter omnes puniuntur. [fn: d | Prudentius: *Puniri in diabolo et impiis hominibus naturam depravatam et vitiatam propria voluntate.* Ad ea vero, quae sequuntur",
+      "en": "…, and hence in him all die, and consequently all are punished. [nt: Prudentius: *That in the devil and in impious men the nature depraved and vitiated by its own will is punished.* But to what follows",
+      "column": "419b",
+      "chunk": 24
+    },
+    {
+      "la": "…bstantiae contraria esse potest. Alioquin injustissime puniretur aliqua natura, cujus malum meritum non praecederet tormentum. Quod aperte Augustinus in sua praedicta sententia voluit declarare dicens",
+      "en": "…ry to another substance. Otherwise some nature would be most unjustly punished, whose evil merit did not precede the torture. Which Augustine openly wished to declare in his aforesaid sentence, saying",
+      "column": "420b",
+      "chunk": 25
+    },
+    {
+      "la": "…ala malus homo profert, ex malo thesauro est, ex superbia scilicet, *quae est initium omnis peccati* [fn: d | Eccli. X, 15.]. De quo thesauro malitiae Augustinus in libro de vera Religione loquens ait",
+      "en": "…hought is from the evil treasure, from pride namely, *which is the beginning of all sin* [nt: Ecclesiasticus 10:15.]. Speaking of which treasure of malice Augustine in the book *On True Religion* says",
+      "column": "421b",
+      "chunk": 25
+    },
+    {
+      "la": ". Et paulo ante in eodem",
+      "en": ". And a little before, in the same",
+      "column": "422a",
+      "chunk": 25
+    },
+    {
+      "la": "…uaeritur, quid punitur in miseris suppliciorum cruciatibus plectendis, et quid punit. Cui inquisitioni beatus pater Augustinus respondeat, qui in expositione psalmi septimi [vl: 5 | Cod. VII.] sic ait",
+      "en": "…hed in the wretched who are to be smitten with the tortures of torments, and what punishes. Let the blessed father Augustine answer this inquiry, who in the exposition of the seventh psalm speaks thus",
+      "column": "423b",
+      "chunk": 26
+    },
+    {
+      "la": "Hinc Augustinus in libro de vera Religione",
+      "en": "Hence Augustine in the book *On True Religion*",
+      "column": "424b",
+      "chunk": 26
+    },
+    {
+      "la": ", inquit,",
+      "en": ", he says,",
+      "column": "424b",
+      "chunk": 26
+    },
+    {
+      "la": "Cui consentit sanctissimus veracissimusque Papa Gregorius in XI libro in Job, exponens, quod scriptum est: *Si incluserit hominem, nullus est, qui aperiat* [fn: e | Job XII, 14.],",
+      "en": "With whom the most holy and most truthful Pope Gregory agrees in the eleventh book on Job, expounding what is written: *If he shall shut in a man, there is none who may open* [nt: Job 12:14.],",
+      "column": "425b",
+      "chunk": 26
+    },
+    {
+      "la": "[fn: g | Greg. *Moral. in Job.* XI, 5] . Idem in eodem",
+      "en": "[nt: Gregory, *Morals on Job* XI, 5]. The same in the same",
+      "column": "425c",
+      "chunk": 26
+    },
+    {
+      "la": "…vere non desinunt occulte punire, beatus Augustinus [fn: b | Augustin. *Confess.* VIII, 10.] in libro Confessionum suarum octavo, humanae miseriae impetum in se ipso deplorans, aperte voluit ostendere",
+      "en": "…en those who will to live well, blessed Augustine [nt: Augustine, *Confessions* VIII, 10.], in the eighth book of his Confessions, bewailing in himself the onset of human misery, willed openly to show",
+      "column": "427a",
+      "chunk": 27
+    },
+    {
+      "la": ", inquit,",
+      "en": ", he says,",
+      "column": "427a",
+      "chunk": 27
+    },
+    {
+      "la": "Hinc Augustinus in libro de vera Religione",
+      "en": "Hence Augustine in the book *On True Religion*",
+      "column": "428b",
+      "chunk": 27
+    },
+    {
+      "la": ", inquit,",
+      "en": ", he says,",
+      "column": "428b",
+      "chunk": 27
+    },
+    {
+      "la": "[fn: d | Augustin. *de vera Relig.* c. 23.] . Et post aliquanta de anima loquens ait",
+      "en": "[nt: Augustine, *On True Religion*, chapter 23.]. And some while after, speaking of the soul, he says",
+      "column": "428c",
+      "chunk": 27
+    },
+    {
+      "la": "… comprobatur. Cum enim ipse in libro, qui vocatur Enchiridion [vl: 8 | Cod. ενχειρι(δ?)ον.], Psalmographi exponeret versum: *Magna opera Domini, exquisita in omnes voluntates ejus,* inter cetera dixit",
+      "en": "…ugustine. For when he, in the book which is called *Enchiridion*, was expounding the verse of the Psalmist: *Great are the works of the Lord, sought out unto all his wills,* among other things he said",
+      "column": "431c",
+      "chunk": 28
+    },
+    {
+      "la": ", et continuo,",
+      "en": ", and straightway,",
+      "column": "431c",
+      "chunk": 28
+    },
+    {
+      "la": ". Eundem versum in xi Exemeron [vl: 9 | Cod. εξημερων.] libro exponens eodem modo",
+      "en": ". Expounding the same verse in the eleventh book of the *Exemeron* in the same way",
+      "column": "431c",
+      "chunk": 28
+    },
+    {
+      "la": ", inquit,",
+      "en": ", he says,",
+      "column": "431c",
+      "chunk": 28
+    },
+    {
+      "la": "…er, providentissimus animorum exercitator, humillimus persuasor, ne in suis dictionibus quis aestimet eum voluisse, quod videatur veritati resistere. Non itaque eodem modo voluit intelligi, quod dixit",
+      "en": "…ate by such a kind of locutions, lest anyone should reckon in his sayings that he willed what might seem to resist the truth. Not, then, in the same way did he will that to be understood which he said",
+      "column": "433c",
+      "chunk": 29
+    },
+    {
+      "la": ", quo voluit, quod dixit",
+      "en": ", as he willed that which he said",
+      "column": "433c",
+      "chunk": 29
+    },
+    {
+      "la": "…cod., M *tamen*.] relicti inviti eis servirent, ac per hoc sub eis perirent, non ut de eorum natura, quam ipse fecit, aliquid pereat, sed ut in eis, quod ipse non fecit, puniri cogat. Cum itaque audio",
+      "en": "…hould perish under them, not that anything of their nature, which he himself made, should perish, but that in them he should compel what he himself did not make to be punished. When, therefore, I hear",
+      "column": "436a",
+      "chunk": 30
+    },
+    {
+      "la": "…rum substantiae nullo modo defutura, eorum naturali incolumitate permansura, omnibus deinde naturae bonis ad universitatis ornamentum mirabili ordine refulsuris [fn: c | Prudentius: *Dicere Scripturam",
+      "en": "…no way about to fail, their natural soundness about to abide, all the goods of nature next about to shine forth to the universe's ornament in a wondrous order [nt: Prudentius: *that the Scripture says",
+      "column": "437c",
+      "chunk": 30
+    }
+  ],
+  "unparsed": [],
+  "proseNotes": []
+}

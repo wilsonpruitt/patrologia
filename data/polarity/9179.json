@@ -1,0 +1,11 @@
+{
+  "idno": "9179",
+  "method": "blind-opus-read-of-pair",
+  "sweep": "ad-hoc",
+  "chunksRead": 31,
+  "sites": 6,
+  "ours": 0,
+  "units": [],
+  "date": "2026-12-10",
+  "note": "E7 blind reads A/B/C (Opus) 2026-12-09, all 31 chunks; reports data/briefs/E7-BLIND-READ-{A,B,C}.md, fixes translate/eriugena-e7-praedestinatione/BLIND-FIXES.md. 6 negation-scope findings fixed: A F3; B F5, F7; C F2, F3, F4. Every negation checked by three blind readers (~1359 text sites); counts unchanged by the fixes; 0 Latin negations dropped or added. sites = the polarity findings fixed, as E6/E8's records."
+}
