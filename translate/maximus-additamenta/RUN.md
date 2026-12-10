@@ -135,3 +135,54 @@ is in line with the ≈1.5M stated for R5. The plan is three chunks (1,596 / 1,6
    in the headnotes).
 5. Record-only items: recorded, no action.
 - Translator launched (Opus), brief `_briefs/ad-001_003.md`, Add. 17 skipped.
+
+## Translation DONE (2026-12-10, Opus translator, brief `_briefs/ad-001_003.md`, Add. 17 skipped per ruling)
+
+**Files (new, committed):** `print/ad-001.en.md` (Add. 9, 14, 16, 18) · `print/ad-002.en.md` (Add. 19, 21 surplus, 23 surplus,
+26, 29 surplus, 31) · `print/ad-003.en.md` (Add. 34).
+
+**Size.** English body ≈1,610 / 3,065 / 855 words (≈5,530; ad-002 includes the pointer lines to our Opusc. 14 / Letter 15 /
+Letter 8 English). Notes 25 / 29 / 10 = **64**, every one numbered and anchored in the sentence; marker and definition
+sequences checked by script.
+
+**Plate.** Every item checked at the page image (pdf 28, 44–50, 53–55, 57, 60–61) and the Add. 26 plate opened. The
+transcription agreed with the page everywhere English turns. One small divergence, no English effect: at E84.3–4 the
+"(" printed is at the head of line E84.3 (left margin), and the ")" after ζημιωθῶ belongs to the note call ²); so
+"(ζημιωθῶ" in `add-29.txt` is probably not a bracket round the word (inside the Letter 8 overlap anyway).
+
+**Rulings applied.** All QUERIES proposals as written (14 E61.3 printed + T; 16 E62.8 T; 23 E72.7 polarity kept,
+concessive "though it is self-hypostatic", T, no negative; 26 δυαθῆναι T, νῷ T, both deletion brackets kept + T; 29
+(ἡμῖν) + T, Pentecost T; 21 explicits no T; 34 [ἐχόντων] once). All glossary ⬜ proposals, incl. inhumanation,
+prevailing / communication, God-moved, self-hypostatic, collection, that which dwells in (ἔμπολις), commonness,
+projection (πρόβλημα, S Greg. Naz. Or. 29.2), "A contemplation of the divine Maximus", reasoning power, most generic
+virtues, getting more / getting less, insensibility, equal order, *skindapsos*, good portions (μέρια). Add. 34: ὁρισμός
+definition / ὅρος **boundary-definition** (the note's proposal; the table cell read "term-definition?") / ὁροθέσιον
+boundary-mark, T note at first use.
+
+**For the sweep (clashes with the shipped corpus, ruled here by adoption, flagged in T notes):**
+- ἐνανθρώπησις: *inhumanation* here vs "becoming man" in the Epistulae and Opuscula.
+- ἄθροισμα: *collection* here vs "aggregate" in Opusc. 14 (mo-016) and Letter 15 (me-019), right beside the Add. 21 pointers.
+- τὸ λογιστικόν: *reasoning power* (adopted) vs the Opuscula glossary § II "rational power".
+- διάκρισις in Add. 14: *discernment* (adopted, a virtue) vs binding "distinction".
+
+**Terms not in either glossary (chosen, held):** γένεσις (Add. 9) coming-to-be; ὀδύνη pain; πρόξενος procurer; ἐπιτίμιον
+penalty; ἀφανισμός obliteration; χηρεύειν be bereft; οἰκονομεῖσθαι (Add. 19) be governed; συναναιρεῖσθαι be destroyed
+together; ἀπαύγασμα radiance; ἀρχή (16) origin; τὸ τριχῇ διαστατόν extended in three dimensions; γνωρίσματα marks;
+καινοπρεπής new-fashioned; ἀντικαταλλάττεσθαι take in exchange; ἀντιστρέφειν convert; ἐπιστημονικός scientific;
+γραμματικός literate.
+
+**Least sure.**
+- 14 title: "the confessor *of truth and piety*" (the Greek makes the words the epithet, not a title; the CPG label
+  reads them as the title) — T note.
+- 14 E61.3: the doubled ἀδικεῖ, sense uncertain.
+- 18 E64.13 ἀνωτέρω "above" (the preceding chapters in the MS, or "of old") — T note; 18 E65.1 (ch. 9) construal of
+  κατ᾽ ἐκνίκησιν καὶ τὴν θέωσιν ἐπὶ ἑνώσει; 18 ch. 12 patristic saying not located (S note gives only Ps 134:6).
+- 16 E62.4 ὑπὸ μίαν οὐσίαν (subject supplied "they"); ἐκ τῆς ἀρχῆς τοῦ Πατρός "from the origin, which is the Father".
+- 23 E72.5 ἡ τῶν προσόντων αὐτῷ ἀτόμων, ἤγουν προσώπων σύνοδος, rendered literally + T note.
+- 26 E78.3 Τριὰς πρὸ Τριάδος = "a triad before the Trinity" (identical words told apart by sense) — T note.
+- 26 E80.8 ἐπί after ἵσταμαι / καταντῶ rendered "at" (else "to" fixed) — T note.
+- 29: the prefect identified as "probably George" (P note); ἀντικαταλλαττόμενος "taking shame in exchange for glory".
+- 34 E92.25: the definition example includes "able to laugh" — T note (text seems to have lost the descriptive example).
+
+**Open cruces (no action taken, for the coordinator):** none beyond the above; Add. 21's 4)/5) explicits left without a
+note as ruled (a reader sees the same explicit twice).
