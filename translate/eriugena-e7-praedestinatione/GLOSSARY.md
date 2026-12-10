@@ -128,3 +128,16 @@ Rounds D (0015–0019), E (0020–0025) and F (0026–0030) ruled against § R1,
 | *contumelia* | contumely | F 0436B; C's "disgrace" (0389C) conformed | 0389C |
 | D–F new words, accepted as used | *interitus* destruction · *perditio* perdition · *plectere* smite · *delicta* offences · *abusio* abusion · *pragmata* (kept, italic, E24) · *sacramentum* sacrament · *constitutio mundi* the constitution of the world · *tractatores* treaters · *nesciendo* by unknowing · *filiolitas* sonship · *abdicatio* disinheritance · *aequamen justitiae* the balance of justice · *opificium* craftsmanship · *compensative* compensatively · *praeque destinator* fore-destiner · *libido* lust · *praevisio / praedefinitio / destinatio* prevision / predefinition / destination · *benevolus* well-willing · *Filii / filii Dei* as the plate capitalises | no collision found; D, E, F agree wherever two of them use the word | none |
 - Coordinator on § R2 owed items: 0435B "authorship" confirmed. *proditor* "traitor" (6 sites: 0020 ×5, 0023 ×1); *traditor* "betrayer" (2 sites: 0407C, 0412D) (E22). n242 VL 8 *Multa inversa* stays `vl`. *prohibere*: "forbid", and "prohibit" in the idiom *quid (nos) prohibet* — left as used (the stints agree by sense); not an E22 collision worth a sweep.
+
+## Blind fixes. Coordinator ruling 3 applied (E7 blind fixer, 2026-12-09; every site in `BLIND-FIXES.md`)
+| Latin | English | reason | sites changed |
+|---|---|---|---|
+| *constituere*, *constitutio* | constitute, constitution | § R2 for the whole work (*substituere* "establish"); its sweep had reached D–F only | 0357C, 0359D, 0369D, 0370B, 0376C, 0380B, 0389C, 0389C–D (8) |
+| *necessitudo* | necessitude | § R1 | 0360A–B |
+| *adstruere*, *astruere* | **maintain** | 5 sites in 9179, 4 Englishes before (builds up, maintainest, establish, assert, build up). "assert" is *asserere* (0364A *asseris*), "establish" is *substituere*, "build up" a calque | 0359D, 0375D, 0389C, 0399C (0364A already) |
+| *ignavia* · *desidia* | **cowardice** · sloth | the one *ignavia* (0395B) is set against *fortitudo* | 0395B |
+| *relicti* (substantive) · *deserere* | **those left** · desert / forsake | the reprobate *relicti* kept apart from *deserere*; other *relinquere* sites were already "left" | 0399C |
+| *tractatores* | treaters | § R2 row; A–C and E–F had "expositors", "expounders" | Monitum 0001, 0423A |
+| *reflexim* · *conversim* | **reflexively** · conversely | two sites (0421A, 0438B), both the converse of a proposition | 0438B |
+| *Eptateuci* | *Eptateuch* | the printed spelling, not modernised, as *Exemeron* (§ R2) | 0351 |
+- Coordinator after blind fixes: *deserere* "desert" everywhere (no *derelinquere* in 9179; 3 "forsake" sites conformed). Floss's faded chapter digits carried as "c. 5…" / "c. 10…" in the Latin `[fn:]` and the TSV (our queries live in the cruces only).

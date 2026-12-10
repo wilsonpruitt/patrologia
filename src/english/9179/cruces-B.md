@@ -155,7 +155,8 @@ TEI writes `--` and the plate prints a rule at each (0366C *priore —ut*, 0366D
   a conjunction, carried "is it urged, is it made captive".
 - **0372D *Deus est enim verus, vera Dei praedestinatio*:** ambiguous predication (God is true, [being] the
   true predestination of God / the true God is the true predestination of God). Rendered literally with the
-  plate's comma: "For God is true, the true predestination of God". *facienda praevidit, et factura disposuit*:
+  plate's comma: "For God is true, the true predestination of God". ⟶ **Blind fix A F2 (2026-12-09):** now "For it is
+  true God, the true predestination of God" (subject the predestination, as the feminine *quae … ipsa … factura* require). *facienda praevidit, et factura disposuit*:
   *factura* read as the future participle with *praedestinatio* ("being about to make them, disposed them");
   the noun reading ("disposed the making") is possible.
 - **0372D *contemplatione creatricis suae*:** *creatrix* is feminine because predestination is; rendered
@@ -165,7 +166,9 @@ TEI writes `--` and the plate prints a rule at each (0366C *priore —ut*, 0366D
   misuse (*summum malum*?); read literally, it describes the gift (*munus … quod est summum bonum*), and the
   infinitives *deserere … inhaerere* then explain *male uteretur*. Rendered literally ("which is the highest
   good, namely to desert its Creator"); the English reads awkwardly and the crux is the place for the
-  question. No marker: no witness offers another reading.
+  question. No marker: no witness offers another reading. ⟶ **Blind fix A F1 (2026-12-09):** *summum bonum,
+  Creatorem videlicet suum* is one object of *deserere* (*videlicet* glosses *summum bonum*); now "which is to desert
+  the highest good, namely its Creator". No conjecture: the printed words construe so.
 - **0373A *Eo enim modo justissimo benignissimoque pulchritudinis totius universitatis consuluit naturae*:**
   the genitive *pulchritudinis totius universitatis* has no clear head; rendered literally "in that most just
   and most kindly manner of the beauty of the whole universe it provided for the nature …".
@@ -321,3 +324,11 @@ Round-2 harmoniser, 2026-12-09. Rulings in `translate/eriugena-e7-praedestinatio
 | 0007 | 0369A | eligere | Christ excepted, chose some, | Christ excepted, elected some, |
 | 0005 | 0365A | honeste | more truly and more honourably than | more truly and more comelily than |
 | 0008 | 0373A | turpis | most shameful will | most foul will |
+
+## Blind fixes (E7 blind fixer, 2026-12-09; record `translate/eriugena-e7-praedestinatione/BLIND-FIXES.md`)
+Reader A. Negation counts unchanged in every chunk.
+- **0372D (0008) A F2** *Deus est enim verus, vera Dei praedestinatio, quae …*: "For God is true, the true predestination of God" → "For it is true God, the true predestination of God, which …". The relatives and *ipsa*, *factura*, *creatricis suae* are feminine and have the predestination as subject (0372C *eam esse unam solamque substantialem*); "it" carries s1's subject, the plate's comma and order kept. (Reader's "For the true predestination of God is true God, which" would set "which" after "God".)
+- **0372D (0008) A F1** *male uteretur, quod est summum bonum, Creatorem videlicet suum deserere*: "which is the highest good, namely to desert its Creator" → "which is to desert the highest good, namely its Creator". *summum bonum* is the object, *Creatorem videlicet suum* its gloss; s4 names the highest good as the contemplation of the creatrix, not the boon. Stint B's construal (the boon = the highest good) recorded above; decided on the Latin.
+- **0370B (0007), 0369D (0007), 0376C (0009) A F5** *constituere*: "is set in the place of a middle" → "is constituted in the place of a middle"; "it tries to establish" → "it tries to constitute"; "is established neither in the foreknowledge" → "is constituted neither …".
+- **0375D (0009) A F7** *adstruat*: "which may establish that God is foreknowing" → "which may maintain …". 0364A "which thou maintainest" unchanged.
+- **0365A *nec una, nec altera stare nequit*** (reader A, rejected candidate): no change.

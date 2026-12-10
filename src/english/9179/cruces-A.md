@@ -141,3 +141,16 @@ Round-2 harmoniser, 2026-12-09. Rulings in `translate/eriugena-e7-praedestinatio
 | 0001 | 0347 Monitum | praeventrix | nay, the preventing, grace of God | nay, the prevenient, grace of God |
 | 0003 | 0357A | inhonestas | the unseemliness of the connexion | the uncomeliness of the connexion |
 | 0003 | 0358B | honestus | useful and honourable quadrivium | useful and comely quadrivium |
+
+## Blind fixes (E7 blind fixer, 2026-12-09; record `translate/eriugena-e7-praedestinatione/BLIND-FIXES.md`)
+Reader A (`data/briefs/E7-BLIND-READ-A.md`), with the coordinator's rulings 1–7 (RUN.md). Negation counts unchanged in every chunk.
+- **0347 (0001) A F9** *peccare non nisi uniuscujusque individuam voluntatem*: "that not anything sins except" → "that nothing sins except".
+- **0349 (0001) A F10** *ac si nunquam … quidpiam fuerit actitatum*: "as though anything had never been treated" → "as though nothing had ever been treated".
+- **0351 (0001) A F8** *Eptateuci*: "*Heptateuch*" → "*Eptateuch*", the printed spelling, as *Exemeron* (ruling 3). Set roman inside Prudentius's italic run, as the Latin.
+- **Monitum (0001) ruling 3** *omnes catholici tractatores*: "all the catholic expositors" → "all the catholic treaters" (§ R2 *tractatores*).
+- **0353 (0002) A F12** *sed et alia* XIX: the unmarked supplied "chapters" dropped ("*but also the other* XIX, *most ineptly concluded …*"); the antecedent "The four chapters" stands in the same sentence.
+- **0357C (0003), 0359D (0004) A F5** *constituere* "constitute" (§ R2, whole work): "is established in that discipline" → "is constituted …"; "the inevitable and effective cause is established" → "is constituted".
+- **0359D (0004) A F7** *ut ipse adstruit*: "as he himself builds up" → "as he himself maintains" (GLOSSARY: *adstruere* "maintain").
+- **0360A–B (0004) A F6** *necessitudines*: "necessities" → "necessitudes" (§ R1).
+- **0360C–D (0004) A F3** *ita ut non aliud sit Deo esse et velle, aliud vero esse et praedestinare?*: "are not one thing to God, but to be and to predestine another?" → "are not one thing and another to God, but to be and to predestine are one thing and another?" (the form of 0360C a paragraph earlier).
+- **0349, 0359D A F11** duplicated stamps: not hand-edited (ruling 6); the coordinator re-runs `align-sentences --write`.

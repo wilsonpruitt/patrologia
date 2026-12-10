@@ -294,7 +294,7 @@ gathered"; *ratiocinatio* "reasoning"; *essentia* "essence"; *substantia* "subst
 | *nihil* (privation) | nothing | *non nihil, sed aliquid* "not nothing, but something" |
 | *definitio* · *conversio* | definition · conversion | Cap. XII (the logical conversion of the definition) |
 | *gratuitus* | gratuitous | |
-| *relicti* | the forsaken | 0399C *electis per gratiam, relictisque per justitiam* |
+| *relicti* | ~~the forsaken~~ **those left** (blind fix B F8; "forsake" is *deserere*) | 0399C *electis per gratiam, relictisque per justitiam* |
 | *Gotescalcus* | Gottschalk | *G[otescalcus]* "G[ottschalk]" |
 | *sanctus Augustinus* | saint Augustine | lower-case, as C |
 | *Pessime docet* · *Male docet* (Floss) | He teaches very badly · He teaches badly | |
@@ -335,3 +335,11 @@ Round-2 harmoniser, 2026-12-09. Rulings in `translate/eriugena-e7-praedestinatio
 - **n232 NOTAE g, h** placed by content (coordinator): TSV D rows set to placed; `[nt: 2 Corinthians 5:21.]` (0392A) and `[nt: Psalm 111:7.]` (0392C) added. 0015 k 9 → 11.
 - **0398A *a simili*** "from the like" confirmed (coordinator).
 - *pragmata* (0392B), *abusio*, *sacramentum*, *constitutio mundi*, *tractatores*, *nesciendo*, *delicta*, *interitus*: accepted as used (GLOSSARY § R2, last row).
+
+## Blind fixes (E7 blind fixer, 2026-12-09; record `translate/eriugena-e7-praedestinatione/BLIND-FIXES.md`)
+Reader B. Negation counts unchanged in every chunk.
+- **0395B (0016) B F3** *corruptio fortitudinis ignavia*: "sloth" → "cowardice" (*desidia* "sloth" at 0381C; ruling 3).
+- **0396B (0016) B F2** *Nemo autem* [vl: 9 | al. *ergo*]: "Let no one then seek" → "But let no one seek" (E9: Floss's printed *autem*, not the *al.*).
+- **0399C (0017) B F8** *relictisque per justitiam*: "the forsaken" → "those left" (ruling 3; TERMS row above amended).
+- **0399C (0017) ruling 3** *erroris sui perfidiam conatur astruere*: "tries to build up the perfidy" → "tries to maintain the perfidy".
+- **0404A (0019) B F1** *qui non curvaverunt genua* [vl: 9 | al. *genu*]: "the knee" → "the knees" (E9).

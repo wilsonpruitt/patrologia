@@ -76,7 +76,8 @@ per Jesum Christum* (0377A, Rom 7:25), is the Clementine's opening words exactly
 - **0379C** *electionem sive boni, sive mali*: "the election either of good or of evil" (*electio* is not "choice", which
   belongs to *arbitrium*).
 - **0380B** CAPITULUM VI head *De eo quod non aliunde sit omne peccatum, nisi …*: "that every sin is not from elsewhere, except
-  from …", the *non … nisi* kept, not smoothed to "from nowhere but".
+  from …", the *non … nisi* kept, not smoothed to "from nowhere but". ⟶ **Blind fix B F5 (2026-12-09):** "every sin is
+  not from elsewhere" read as partial negation; now "every sin is from nowhere else, except from …" (one negation, as before).
 - **0380C** *rationali incommutabili* (VL 8: *Cod. incommotabili*): *incommutabilis* "incommutable", kept apart from
   *immutabilis* "immutable" (0387C) and *mutabilis* "mutable".
 - **0381C** *adjicere ambitio*: "ambition add to it" (VL 4: M. *adurere*, margin *al. addicere*); the verb is odd in the list
@@ -95,6 +96,7 @@ per Jesum Christum* (0377A, Rom 7:25), is the Clementine's opening words exactly
 
 - **0382B** *Respondetur, quia non est magnum bonum, quo nemo male uti potest*: literal, "because it is not a great good,
   which no one can use ill" (the definition of a great good inside the answer). *non* and *nemo* both carried.
+  ⟶ **Blind fix B F6 (2026-12-09):** "such as no one can use ill", so the relative cannot attach to free choice.
 - **0382B** full point after *male utitur* carried (patch filed).
 - **0383D** *Voluntas … imperat prima et magna hominis bona*: "commands the first and great goods of man". The sense is
   strained (a sense like "obtains" would fit); the printed word is real and read at the plate (n228 left col.), so it is
@@ -257,3 +259,13 @@ Round-2 harmoniser, 2026-12-09. Rulings in `translate/eriugena-e7-praedestinatio
 | 0013 | 0387B | honestus/turpis | things honourable or shameful | things comely or foul |
 | 0013 | 0387B | honeste/turpiter | freedom honourably, if it did not sin, or shamefully, | freedom comelily, if it did not sin, or foully, |
 | 0014 | 0389C | contumelia | into the disgrace of just misery | into the contumely of just misery |
+
+## Blind fixes (E7 blind fixer, 2026-12-09; record `translate/eriugena-e7-praedestinatione/BLIND-FIXES.md`)
+Reader B, and the coordinator's ruling 3 for the whole work. Negation counts unchanged in every chunk.
+- **0380B (0011) B F5** Cap. VI head: "every sin is not from elsewhere, except" → "every sin is from nowhere else, except" (see the 0380B line above).
+- **0380B (0011) ruling 3** *primum mandatum in medio constitutum est*: "was set in the middle" → "was constituted in the middle".
+- **0382B (0012) B F6** *quo nemo male uti potest*: "which no one can use ill" → "such as no one can use ill".
+- **0388A (0014) B F4** *altera vera inferior*: no change, no `[cj:]` (Pattern 18 not met: the English adds an epithet, asserts nothing false). The ⚑ for a human stands.
+- **0389C, 0389C–D (0014) ruling 3** *constitutas esse*; *in ejus sit libertate constitutum*: "have been set in the free choice" → "have been constituted in …"; "nature is set in the rational will" → "nature is constituted in …".
+- **0389C (0014) ruling 3** *impudentissime adstruunt*: "most impudently assert" → "most impudently maintain" (*adstruere* "maintain"; "assert" is *asserere*, 0364A *asseris*).
+- **0390B–C (0014) B F7** *si omnia vocum signa secundum naturam non sunt, sed ex complacito hominum inventa*: "if all the signs of utterances are not according to nature, but found" → "are, not according to nature, but found" ("all … are not" read as "not all").

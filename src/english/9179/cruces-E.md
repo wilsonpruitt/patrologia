@@ -44,7 +44,8 @@ plate's *essentiae? Quid* at 0417A (patch filed; it clears at merge). Ratio (wor
   chapter". Scripture as "John 6:71". Floss's missing final points (n244 d *Matth. XXVI, 50*, n247 b *Matth. XII, 35*)
   are mirrored. *PRUD.* (n247 a) is kept as printed.
 - **Greek kept in Greek** (E3): ὑπαλλαγή, καταντίφρασις (0415B–C). *Parcae* and *lucus* kept in Latin with the
-  verb glossed in parentheses (*parcant*, *luceat*), since the trope lives in the Latin words.
+  verb glossed in parentheses (*parcant*, *luceat*), since the trope lives in the Latin words. ⟶ **Blind fix C F14:**
+  our glosses now in square brackets: "spare [*parcant*]", "*lucus* [a grove]", "give light [*luceat*]".
 - ***Gotescalcus*** "Gottschalk" (0408D).
 
 ## Cruces
@@ -77,7 +78,9 @@ plate's *essentiae? Quid* at 0417A (patch filed; it clears at merge). Ratio (wor
 11. **0418C `[var:]`.** *Hoc est initium figmenti Domini, quod fecit, ut illudatur ab angelis ejus*, which Floss's
     NOTA e locates at *Psalm CIII, 26*. The Clementine there reads *draco iste quem formasti ad illudendum ei*: a
     different sentence, so the `[var:]` gives the Vulgate. (The Clementine's Job 40:14 does not carry the quoted words
-    either.) The locator is Floss's and stays as printed.
+    either.) The locator is Floss's and stays as printed. ⟶ **WITHDRAWN (blind fix C F10, coordinator ruling 5):**
+    the words are the Old Latin of Job 40:14 (LXX 40:19; Greek not quoted, unchecked against an edition), as Augustine quotes it in *De Gen. ad litt.* XI; not Ps 103:26. A `[var:]` against a verse
+    the text does not quote is withdrawn; `[nt: Psalm 103:26.]` stays as Floss prints it.
 12. **0407B *sicut nunquam reprobus non fuit*.** The double negative is printed (Floss's correction, n240 VL 2, against
     the codex's *nunquam non reprobus non fuit* and M.'s *nunquam non reprobus fuit*). Rendered "as he never was not
     reprobate", both negations kept.
@@ -90,7 +93,8 @@ plate's *essentiae? Quid* at 0417A (patch filed; it clears at merge). Ratio (wor
     set apart …". *nisi quia* is the knot.
 16. **0420A n246 VL 8** *motum mentis voluntarium dicit ad Deo non ....cari*: Floss's four leader dots mark letters he
     could not read in the margin. Only the readable head is translated; the rest stays Latin, "so printed, the rest
-    illegible". Not guessed.
+    illegible". Not guessed. ⟶ **Blind fix C F16a (ruling 4):** the parenthesis "(so printed, the rest illegible)" is
+    ours and has left the `[nt:]`; the note now ends *ad Deo non ....cari.* with Floss's four dots. The record is here.
 17. **n246 NOTA d *[p?]unitam*.** The first letters are broken on both copies (archive *vuuitam*). The English has
     "punished", which the sense requires; the TSV records the breakage and does not guess the type.
 18. **n246 NOTA b, printed twice** (0419A after *fecit*, 0419B after *fuit*, both copies): one note, two keys, two TSV
@@ -182,3 +186,16 @@ Round-2 harmoniser, 2026-12-09. Rulings in `translate/eriugena-e7-praedestinatio
 - *Exemeron* (0418B) printed form restored in italic (was *Hexaemeron*); F's 0430A already so.
 - *traditor* 0407C "betrayer" (with *interemptorem* "his slayer"); *proditor* also "betrayer" ⚑ (§ R2).
 - *torqueri* "be tortured" → "be racked" (0417B, 0417C, 0419A), F's word.
+
+## Blind fixes (E7 blind fixer, 2026-12-09; record `translate/eriugena-e7-praedestinatione/BLIND-FIXES.md`)
+Reader C. Negation counts unchanged in every chunk; `[var:]` in 0024 1 → 0.
+- **0406B (0020) C F13** (Augustine, *De corr. et gr.* 9) *Cum ergo filii Dei dicuntur de his, qui perseverantiam non habuerunt, ex nobis exierunt …*: the English had made *filii Dei* part of a relative clause and supplied "it is said:". Now carried as printed: "When therefore sons of God are said of these who did not have perseverance, *they went out from us …*". The construction is strained; Augustine's text has *dicant … addunt … dicunt* (Floss records M.'s *addunt*, *dicunt* at VL 13–14, nothing at *dicuntur*). Pattern 7: rendered, not rebuilt.
+- **0407D (0020) C F7** *non esse Filios Dei*: "sons" → "Sons" (the plate capitalises; § R2).
+- **0409A (0021) C F1** *Nam si expelleretur numero praedestinatorum, qui stando vivunt, …*: *vivunt* is plural and qualifies *praedestinatorum*, in parallel with *qui cadendo pereunt*. Now "For if anyone were expelled from the number of the predestined who live by standing, he would be received into the number of those predestined who by falling perish." ("anyone" supplies the unexpressed subject, carried on from s5 *nullus … hominum*.)
+- **0413A (0022) C F9** *Ac si sapienti inter sapientes*: "Even as" → "As if" (E2's form for *ac si*; the paragraph's irony, s8 *e contrario*).
+- **0415C (0023) C F14** square brackets for our glosses (see the "Greek kept in Greek" line above).
+- **0416A (0023) C F3** *Diximus autem, omnia peccata non esse a Deo*: "that all sins are not from God" → "that sins, all of them, are not from God" (no sin is from God: 0416C; "all … are not" read as "not all"). The syllogistic E-propositions (0410A, 0420D–0421A) left literal, as reader C.
+- **0418B–C (0024) C F2** *Nullo modo in eo naturam … sed malam propriam voluntatem … plectendam esse credendum est; nec ejus naturam esse significatam …*: *nullo modo … sed* is "not X but Y" inside the accusative-infinitive and *credendum est* is positive. Now "It is to be believed that in him in no way the nature which God created, but his own evil will, is to be smitten with the punishment of eternal fire; and that his nature is not signified in what was said: …". Two negations before (In no way, nor), two after (in no way, not), as the Latin's *nullo*, *nec*.
+- **0418C (0024) C F10** `[var:]` withdrawn (ruling 5; item 11 above).
+- **0420A (0024) C F16a** the `[nt:]` loses our "(so printed, the rest illegible)" (item 16 above).
+- **0422D–0423A (0025) C F5** *quam male utendo anima corruptionibus noxiavit*: "has made liable to corruptions" → "has harmed with corruptions". Floss prints *noxiavit* (late Latin "to harm"), which construes; "made liable" was the *al.* reading of n248 VL 1+ (*corruptioni fecit obnoxiam*), and E9 forbids it. Augustine's text (*De vera rel.*) reads *obnoxiavit*.

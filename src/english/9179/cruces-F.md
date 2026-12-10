@@ -56,6 +56,8 @@ Both columns read at the plate (n250, n252), so the gate holds.
 - **0424B** *justitia perdat* has no object (VL 10 cod. *justitiae*). Rendered as printed.
 - **0425C** *Recludit* rendered "shuts up" (the sense the Job context requires; *recludo* also "open"). Human check.
 - **n249 NOTA d** *de vera Relig.* c. 5[4]: the last digit faded on both copies; the English prints "chapter 5[4]".
+  ⟶ **Blind fix C F16b (ruling 4):** the `[nt:]` now prints "chapter 5…" (the legible figure; "…" for the digit
+  we cannot read). Our reading 4 (or 1) is recorded here only.
 
 ## 0027 (cols 0426C–0429B)
 
@@ -81,9 +83,11 @@ Both columns read at the plate (n250, n252), so the gate holds.
   *nullo impetu … transituros* kept as "by no onrush … to pass beyond them" (not "not … any").
 - **0433A *deferit*** (plate = twin): sense *deserit*, "forsakes" (E12, no marker).
 - **0434A *nequicquam*** "nothing worth, that is, nothing": Eriugena's etymology of *nequitia*; untranslatable pun,
-  noted here only.
+  noted here only. ⟶ **Blind fix C F8 (E3, etymologies keep their form):** "hence *nequitia* [wickedness] was named,
+  because it strives to be *nequicquam* [nothing worth], that is, nothing", as *Parcae* / *lucus* at 0415C.
 - **n253 NOTA b** (*August. in Enchirid. c. 10[9?]*): the inventory had only NOTA a on this leaf; b is the faded second
-  item of the NOTAE line, read on Princeton. Last digit 9 or 0; English "chapter 10[9 or 0]". Human: n252 NOTA d cites
+  item of the NOTAE line, read on Princeton. Last digit 9 or 0; English "chapter 10[9 or 0]". ⟶ **Blind fix C F16c
+  (ruling 4):** the `[nt:]` now prints "chapter 10…"; "9 or 0" is recorded here only. Human: n252 NOTA d cites
   the same pair of phrases as c. 110.
 - **n253 VL 9** *Sic cod., missis*: no siglum visible after *cod.,*; a lost "M" at the faded line end cannot be ruled out.
 
@@ -96,7 +100,7 @@ Both columns read at the plate (n250, n252), so the gate holds.
 - **0437C** *Erimanthi*, *asbestum*: "Erimanthus", "asbestos". *Graii* checked at the plate (Princeton): as twin.
 - **0438A** *sensum patientis et animum reluctantis … luctaturos*: "the sense of the sufferer and the mind of the one who
   struggles back will wrestle".
-- **0438B** *reflexim* "turned back" (the converse).
+- **0438B** *reflexim* "turned back" (the converse). ⟶ **Blind fix C F15:** "reflexively", as 0421A (GLOSSARY).
 - **0438D** *complicata* "folded together".
 - ***Explicit*** → *Here it ends*. Floss's VL 1 (*Explicit recens alia manus addidisse videtur*) classed `vl`,
   Latin-only, as Floss's report; ⚑ the coordinator may reclass it `vl-prose` so English readers learn the explicit is a
@@ -184,3 +188,13 @@ Round-2 harmoniser, 2026-12-09. Rulings in `translate/eriugena-e7-praedestinatio
 - **0435B *auctoritas* "authorship"** kept ⚑ (the punishment is the slave's self-torment, his sin's own; GLOSSARY § R2). *tormentum* there → "torture" (R1).
 - *e contrario* "by contrast" retired (coordinator): "from the contrary" 0426D, 0427A, 0430B, 0432B; "on the contrary" (connective) 0423D, 0434C.
 - *honestas* family "comeliness …" ruled for the whole work; *turpis* "foul" kept and imposed on A–C; *decorus* "seemly" kept (D's *decus* → "seemliness").
+
+## Blind fixes (E7 blind fixer, 2026-12-09; record `translate/eriugena-e7-praedestinatione/BLIND-FIXES.md`)
+Reader C. Negation counts unchanged in every chunk.
+- **0423A (0026) C F6** *in tractatoribus ejus*: "expounders" → "treaters" (§ R2).
+- **0425A (0026) C F16b** n249 NOTA d: "chapter 5[4]" → "chapter 5…" (ruling 4; the line above).
+- **0430B (0028) C F4** *Sed ne ista collectio nullomodo in mentibus nostris nutet*: "lest this gathering waver in no way" cancelled in English. Now "But that this gathering may in no way waver in our minds, let us hear …": *ne … nullomodo* is one denial printed twice (non-cancelling), and the English keeps "in no way" for *nullomodo* and gives *ne* its purpose sense. The printed *ne … nullomodo* is recorded here. English negation count unchanged ("lest" was not counted, "no" kept).
+- **0433C (0029) C F16c** n253 NOTA b: "chapter 10[9 or 0]" → "chapter 10…" (ruling 4).
+- **0434A (0029) C F8** etymology form (the line above).
+- **0432B (0028), 0435A (0029) C F11, C F12** stamps: not hand-edited (ruling 6); the coordinator re-runs `align-sentences --write`.
+- **0438B (0030) C F15** *reflexim*: "turned back" → "reflexively" (the line above).
