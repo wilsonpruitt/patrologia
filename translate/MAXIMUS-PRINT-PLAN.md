@@ -213,3 +213,7 @@ only after its own check (`MAXIMUS-ENGLISH-STATUS.md` grades that row "medium").
 - Volume I front matter: half-title, title page, copyright page, Wilson's preface, contents. No introduction or headnotes.
 - Cover: canvas board "A + C · Watermark" (FenMark).
 - Print licence (Wilson 2026-12-05): **all rights reserved** for the print volumes (migne.app keeps CC BY-NC). Preface: Wilson's, one text for every volume. Back cover: per-volume works text + short author note on Maximus. Dispute: our title only, Migne's heading dropped.
+
+## 10. Volumes II–IV build (Wilson 2026-12-10: "Opus go")
+- Every work for II–IV is translated and live except the *Additamenta* (R5, running; source on disk `raw/epifanovich-1917/`). Sizes scaled from Vol. I (242K source words = 362 pp): II ≈385, III ≈305, IV ≈390 pp — four volumes as §3, Documents as IV's appendix.
+- Builder (Opus) generalises `~/wroot-press/maximus-confessor/build/` per volume (Vol. I proven unchanged), proofs II + III first; then IV (with the Additamenta) and a revised Vol. I interior (Ep. 2 ad Thomam, the end of Ep. 8, Ep. ad Thalassium). Proofs only: KDP is its own OK.
