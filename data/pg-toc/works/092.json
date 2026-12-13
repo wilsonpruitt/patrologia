@@ -1,0 +1,225 @@
+{
+  "volume": 92,
+  "source": "archive.org patrologia-volumes 092_djvu.txt",
+  "listSource": "elenchus",
+  "elenchusLines": "500-544",
+  "colMap": "cols 13-1791 (pg-colfind --stats); front matter before col 13 carries no page numbers in the OCR",
+  "entries": [
+    {
+      "author": "CHRONICON PASCHALE",
+      "title": "Caroli Du Fresnii-Du Cangii Epistola nuncupatoria ad Ludovicum Magnum",
+      "kind": "editorial",
+      "elenchusCol": "9",
+      "bodyCol": 9,
+      "bodyLine": 548,
+      "colStatus": "agree",
+      "greek": "latin-only",
+      "note": "Head at line ~548 (dedication to Louis XIV). The OCR carries no page numbers before col 11 (running head col 11 at line 613), so col 9 is by position and agrees with the Ordo (9)."
+    },
+    {
+      "author": "CHRONICON PASCHALE",
+      "title": "Ejusdem Praefatio generalis",
+      "kind": "editorial",
+      "elenchusCol": "13",
+      "bodyCol": 13,
+      "bodyLine": 692,
+      "colStatus": "agree",
+      "greek": "latin-only",
+      "note": "Head PRAEFATIO, UBI DE AUCTORE CHRONICI PASCHALIS at line 692; running head col 13 at line 811. Ordo prints 14 (within 1)."
+    },
+    {
+      "author": "CHRONICON PASCHALE",
+      "title": "Analysis chronologica ad Chronicon Paschale",
+      "kind": "editorial",
+      "elenchusCol": "l 59",
+      "bodyCol": 59,
+      "bodyLine": 3732,
+      "colStatus": "agree",
+      "greek": "latin-only",
+      "note": "Elenchus 'l 59' read as 59."
+    },
+    {
+      "author": "CHRONICON PASCHALE",
+      "title": "Ludovici Dindorfii Praefatio in novam recensionem textus Graeci juxta exemplar Vaticanum",
+      "kind": "editorial",
+      "elenchusCol": "67",
+      "bodyCol": 67,
+      "bodyLine": 4057,
+      "colStatus": "agree",
+      "greek": "latin-only",
+      "note": "Head at line 4051-4057 sits between the corrigenda page (running head col 67, line 3999) and the Chronicon head (col 69/70). Ordo OCR reads '61' (7 misread as 1). Column is by position (no page number printed in OCR near the head)."
+    },
+    {
+      "author": "CHRONICON PASCHALE",
+      "title": "Chronicon Paschale",
+      "kind": "work",
+      "elenchusCol": "70",
+      "bodyCol": 70,
+      "bodyLine": 4108,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Greek and Latin side by side from line 4108; Ordo prints 70. Elenchus 'CARONICON PASCHALR' mended."
+    },
+    {
+      "author": "CHRONICON PASCHALE",
+      "title": "Selecta quaedam ad illustrationem Chronici Paschalis",
+      "kind": "editorial",
+      "elenchusCol": "1030",
+      "bodyCol": 1030,
+      "bodyLine": 96361,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Head SELECTA QUAEDAM at line 96361 on page 1029|1030. Ordo OCR reads 1050 (garbled). Collects Scaliger/Petavius tables, Hippolytus-type Liber generationis, fragments (Greek and Latin); Ordo lists 3 + later items with columns but they are not in the Elenchus."
+    },
+    {
+      "author": "GEORGIUS PISIDA, DIACONUS CONSTANTINOPOLITANUS",
+      "title": "Jos. Mariae Quercii Praefatio in omnia Pisidae scripta",
+      "kind": "editorial",
+      "elenchusCol": "1169",
+      "bodyCol": 1159,
+      "bodyLine": 114752,
+      "colStatus": "elenchus-garbled",
+      "greek": "latin-only",
+      "note": "Head (ANNO DOMINI DCXXX / GEORGIUS PISIDA / JOSEPHI MARIAE QUERCII DE GEORGIO PISIDA EJUSQUE SCRIPTIS PRAEFATIO) at line 114752-114785, on the page after Rader's notes (running head col 1158) and before page 1160|1161 (line 114829). Elenchus '1169' is a one-digit misread of 1159 (1169 is mid-preface, running head PRAEFATIO 1169|1170). Ordo OCR '41' unreadable."
+    },
+    {
+      "author": "GEORGIUS PISIDA, DIACONUS CONSTANTINOPOLITANUS",
+      "title": "Imm. Bekkeri Praefatio in Pisidae scripta historica novissimae Collectionis Byzantinae recensioni inserta",
+      "kind": "editorial",
+      "elenchusCol": "1195",
+      "bodyCol": 1195,
+      "bodyLine": 116890,
+      "colStatus": "agree",
+      "greek": "latin-only",
+      "note": "Head IMMANUELIS BEKKERI PRAEFATIO at line 116890 under running head '(1)195 GEORGII PISIDAE 1196' (OCR 4195...1198)."
+    },
+    {
+      "author": "GEORGIUS PISIDA, DIACONUS CONSTANTINOPOLITANUS",
+      "title": "De Heraclii Expeditione Persica",
+      "kind": "work",
+      "elenchusCol": "1198",
+      "bodyCol": 1198,
+      "bodyLine": 116972,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Greek head at 116972-116981, Latin at 116993; Quercii Monitum precedes at 116911. Ordo OCR '119'."
+    },
+    {
+      "author": "GEORGIUS PISIDA, DIACONUS CONSTANTINOPOLITANUS",
+      "title": "Bellum Avaricum",
+      "kind": "work",
+      "elenchusCol": "1263",
+      "bodyCol": 1263,
+      "bodyLine": 122507,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Greek head at 122507-122512, Latin at 122518; page-number lines near (124 = 1263/1264 garbled). Quercii Monitum precedes (col ~1262). Ordo OCR 1359/$565, unreadable."
+    },
+    {
+      "author": "GEORGIUS PISIDA, DIACONUS CONSTANTINOPOLITANUS",
+      "title": "Heraclias",
+      "kind": "work",
+      "elenchusCol": "1298",
+      "bodyCol": 1298,
+      "bodyLine": 125333,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Greek HERACLIAS head at 125333-125340, Latin at 125346-125352; Quercii Monitum precedes at 125327 area."
+    },
+    {
+      "author": "GEORGIUS PISIDA, DIACONUS CONSTANTINOPOLITANUS",
+      "title": "Hymnus Acathistus",
+      "kind": "work",
+      "elenchusCol": "1335",
+      "bodyCol": 1335,
+      "bodyLine": 128736,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Greek AKATHISTOS HYMNOS at 128733-128736, Latin at 128739-128740; running head 1335|1336. Ordo OCR 15335."
+    },
+    {
+      "author": "GEORGIUS PISIDA, DIACONUS CONSTANTINOPOLITANUS",
+      "title": "In sanctam Resurrectionem",
+      "kind": "work",
+      "elenchusCol": "1373",
+      "bodyCol": 1373,
+      "bodyLine": 131729,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Greek head at 131729-131733, Latin at 131736-131737; Monitum at 131699, running head 1373|1374. Ordo OCR 15:4."
+    },
+    {
+      "author": "GEORGIUS PISIDA, DIACONUS CONSTANTINOPOLITANUS",
+      "title": "Hexaemeron",
+      "kind": "work",
+      "elenchusCol": "1426",
+      "bodyCol": 1426,
+      "bodyLine": 136511,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Greek head EXAEMERON E KOSMOURGIA at 136511, Latin HEXAEMERON SIVE COSMOPOEIA at 136515. Preceded by a long Monitum (col ~1396-1425, line 133936). Page numbers near are garbled (1:23 at 136324, '1120' at 136507), so 1426 is read from Elenchus + Ordo (1426/1435 garbled) and position (page 1425|1426)."
+    },
+    {
+      "author": "GEORGIUS PISIDA, DIACONUS CONSTANTINOPOLITANUS",
+      "title": "De vanitate vitae",
+      "kind": "work",
+      "elenchusCol": "1582",
+      "bodyCol": 1583,
+      "bodyLine": 157776,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Head DE VANITATE VITAE at 157776, Greek at 157652; running heads put the page at 1583 (Elenchus 1582, within 1). Ordo OCR 1593."
+    },
+    {
+      "author": "GEORGIUS PISIDA, DIACONUS CONSTANTINOPOLITANUS",
+      "title": "Contra Severum Antiochenum",
+      "kind": "work",
+      "elenchusCol": "1622",
+      "bodyCol": 1622,
+      "bodyLine": 161047,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Greek KATA SEUEROU at 161048, Latin CONTRA IMPIUM SEVERUM ANTIOCHAE at 161052. Page-number line at 161038 reads '1521' (=1621, page 1621|1622). colfind col lags (1620). Ordo OCR 1623."
+    },
+    {
+      "author": "GEORGIUS PISIDA, DIACONUS CONSTANTINOPOLITANUS",
+      "title": "Vita S. Anastasii martyris",
+      "kind": "work",
+      "elenchusCol": "1679",
+      "bodyCol": 1679,
+      "bodyLine": 167486,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Greek BIOS KAI POLITEIA ... TOU AGIOU ANASTASIOU at 167487, Latin VITA INSTITUTUM ET CERTAMEN SANCTI ANASTASII at 167500. The Monitum (running head col 1678, line 167422) precedes the head; head is on the next page, 1679."
+    },
+    {
+      "author": "GEORGIUS PISIDA, DIACONUS CONSTANTINOPOLITANUS",
+      "title": "Senariorum fragmenta",
+      "kind": "work",
+      "elenchusCol": "1731",
+      "bodyCol": 1731,
+      "bodyLine": 171415,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Monitum at 171241; Greek IAMBOI TINES PANTACHOTHEN SUNEILEGMENOI at 171415-171419, Latin SENARIORUM FRAGMENTA at 171426; page '1731 GEORGII PISIDAE' at 171378, '1733' at 171489. Ordo OCR 17M."
+    },
+    {
+      "author": "GEORGIUS PISIDA, DIACONUS CONSTANTINOPOLITANUS",
+      "title": "Indices",
+      "kind": "editorial",
+      "elenchusCol": "1756",
+      "bodyCol": 1755,
+      "bodyLine": 173503,
+      "colStatus": "agree",
+      "greek": "unknown",
+      "note": "Head INDICES at line 173503 (INDEX AD DUCANGII PRAEFATIONEM..., then Index ad Chronicon, Index verborum mixobarbarorum, Index analyticus ad Pisidae opera, Index Graecus). Page numbers near the head are lost; Ordo prints 1755, Elenchus 1756 (within 1). Index Graecus makes the greek field mixed."
+    }
+  ],
+  "problems": [
+    "Front Elenchus is duplicated in the OCR (lines ~500-544 and ~760-805); first copy used.",
+    "Elenchus column for Quercii's Praefatio reads 1169 (garbled); body puts the head at col 1159.",
+    "Ordo lists items the Elenchus omits, none entered because editorial: Syllabus auctorum qui laudantur in Chronico (col ~1146), Raderi Animadversiones ad Chronicon Alexandrinum (col ~1146-1158), Quercii Monita before each Pisida work, Adnotationes Quercii in Hymnum Acathistum. Ordo also lists the sub-items of the Selecta quaedam (Scaliger, Petavius, Imperatorum catalogus, Liber generationis, etc.) with columns 1031-1146; kept inside the Selecta entry, not as parts.",
+    "Dindorf Praefatio, Du Cange Epistola and Hexaemeron columns are by position, not from a page-number line near the head (OCR lost those numbers).",
+    "Volume has two authors, not one work: anonymous Chronicon Paschale (cols 9-1146 with apparatus) and Georgius Pisida (1159-1755)."
+  ]
+}

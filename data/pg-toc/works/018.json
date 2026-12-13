@@ -1,0 +1,182 @@
+{
+  "volume": 18,
+  "source": "archive.org patrologia-volumes 018_djvu.txt",
+  "listSource": "elenchus",
+  "elenchusLines": "240-289",
+  "colMap": "cols 2–1585 (pg-colfind --stats); after col ~1300 the map reads 15xx for 13xx (OCR 3->5), so the true volume runs to about 1385",
+  "entries": [
+    {
+      "author": "S. METHODIUS EPISCOPUS ET MARTYR",
+      "title": "Convivium decem virginum",
+      "kind": "work",
+      "elenchusCol": "27",
+      "bodyCol": 27,
+      "bodyLine": 1669,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Elenchus prints its columns as a detached block (27, 929, M1, 461, 510, 510, 548, 586, 614, 674, 676, 708, 1069: 13 numbers for 14 titles); mapping to titles is inferred from the body. Ordo prints 21 (garbled); body head and running head say 27. Notitia (9) and Testimonia veterum (11) precede, editorial."
+    },
+    {
+      "author": "S. METHODIUS EPISCOPUS ET MARTYR",
+      "title": "Excerpta ac orationes aliquot",
+      "kind": "work",
+      "elenchusCol": "929",
+      "bodyCol": 239,
+      "bodyLine": 18737,
+      "colStatus": "elenchus-garbled",
+      "greek": "yes",
+      "note": "Block number reads 929; the body page opening (header OCR '259', Ordo '259') is 239 on the 239/240 spread, with De libero arbitrio following. Collection of excerpts and orations (De libero arbitrio, De resurrectione, De creatis, Ordo lists each piece with columns)."
+    },
+    {
+      "author": "ALEXANDER LYCOPOLITANUS EPISCOPUS",
+      "title": "Tractatus de placitis Manichaeorum",
+      "kind": "work",
+      "elenchusCol": "M1",
+      "bodyCol": 411,
+      "bodyLine": 32003,
+      "colStatus": "elenchus-garbled",
+      "greek": "yes",
+      "note": "Block reads 'M1'; Ordo and body give 411 (OCR column map shows 412, the head sits on the 411/412 spread)."
+    },
+    {
+      "author": "S. PETRUS ALEXANDRINUS EPISCOPUS",
+      "title": "Epistola canonica",
+      "kind": "work",
+      "elenchusCol": "461",
+      "bodyCol": 467,
+      "bodyLine": 36024,
+      "colStatus": "elenchus-garbled",
+      "greek": "yes",
+      "note": "Block and Ordo read 461 (7 read as 1); body head at line 36024 stands on the 467/468 spread (page numbers 461, 463, 465 precede). Acta sincera (453) and Monitum Maii precede, editorial, not listed in the Elenchus."
+    },
+    {
+      "author": "S. PETRUS ALEXANDRINUS EPISCOPUS",
+      "title": "Epistola ad Ecclesiam Alexandrinam",
+      "kind": "work",
+      "elenchusCol": "510",
+      "bodyCol": 510,
+      "bodyLine": 39423,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": ""
+    },
+    {
+      "author": "S. PETRUS ALEXANDRINUS EPISCOPUS",
+      "title": "Fragmenta varia",
+      "kind": "work",
+      "elenchusCol": "510",
+      "bodyCol": 510,
+      "bodyLine": 39459,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Begins with Ex libro de Deitate (Greek head line 39452) on the same spread; further fragments to col 524 (Ordo: Ex homilia de adventu 512, De anima et corpore 520, Ex doctrina Petri 522, Fragmentum in Matthaeum 522, Ex sermone de theologia 524)."
+    },
+    {
+      "author": "S. ALEXANDER EPISCOPUS ALEXANDRINUS",
+      "title": "Epistolae de Ariana haeresi deque Arii depositione",
+      "kind": "work",
+      "elenchusCol": "548",
+      "bodyCol": 548,
+      "bodyLine": 42042,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Preceded by Notitia (col 522) and Holstenius' two Dissertationes (526-545), editorial and not in the Elenchus."
+    },
+    {
+      "author": "S. ALEXANDER EPISCOPUS ALEXANDRINUS",
+      "title": "Sermo de anima et corpore deque passione Domini",
+      "kind": "work",
+      "elenchusCol": "586",
+      "bodyCol": 586,
+      "bodyLine": 45060,
+      "colStatus": "agree",
+      "greek": "latin-only",
+      "note": "Body shows Latin only."
+    },
+    {
+      "author": "S. EUSTATHIUS EPISCOPUS ANTIOCHENUS ET CONFESSOR",
+      "title": "De Engastrimytho contra Origenem",
+      "kind": "work",
+      "elenchusCol": "614",
+      "bodyCol": 614,
+      "bodyLine": 46656,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Notitia at 610 precedes; Ordo 614."
+    },
+    {
+      "author": "S. EUSTATHIUS EPISCOPUS ANTIOCHENUS ET CONFESSOR",
+      "title": "Allocutio ad imperatorem Constantinum in concilio Niceno",
+      "kind": "work",
+      "elenchusCol": "674",
+      "bodyCol": 675,
+      "bodyLine": 51071,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Running head at line 50974 on same spread."
+    },
+    {
+      "author": "S. EUSTATHIUS EPISCOPUS ANTIOCHENUS ET CONFESSOR",
+      "title": "Fragmenta varia",
+      "kind": "work",
+      "elenchusCol": "676",
+      "bodyCol": 676,
+      "bodyLine": 51164,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Fragmenta ex libris deperditis; Liturgia sancti Eustathii at 698 (Ordo) belongs here."
+    },
+    {
+      "author": "S. EUSTATHIUS EPISCOPUS ANTIOCHENUS ET CONFESSOR",
+      "title": "Spuria. Commentarius in Hexaemeron",
+      "kind": "work",
+      "elenchusCol": "708",
+      "bodyCol": 708,
+      "bodyLine": 53450,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Title block 'SPURIA / S. EUSTATHII COMMENTARIUS IN HEXAEMERON / LECTORI' at lines 53327-53340 (Ordo: Monitum ad lectorem 704, on the 705/706 spread); Greek head of the commentary proper at line 53450 on the 707/708 spread. Allatii Notae in Hexaemeron follow at 925-931 (Ordo)."
+    },
+    {
+      "author": "TITUS BOSTRENSIS EPISCOPUS",
+      "title": "Libri tres adversus Manichaeos",
+      "kind": "work",
+      "elenchusCol": "1069",
+      "bodyCol": 1069,
+      "bodyLine": 80487,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Notitia at 1065. A Titus Bostrensis Oratio in Ramos palmarum (Greek head line 94856, col ~1265) follows Book III and is in neither list."
+    },
+    {
+      "author": "MARCELLUS ANCYRANUS EPISCOPUS",
+      "title": "Diatriba de causa Marcelli Ancyrani (Marcelli Ancyrani fragmenta, Rettberg)",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 1277,
+      "bodyLine": 95953,
+      "colStatus": "body-only",
+      "greek": "latin-only",
+      "note": "Listed in the closing Ordo Rerum but omitted by the Elenchus. Diatriba is Latin; the fragments (Ordo col. 1301, OCR 1501) and Eugenii legatio print Greek.",
+      "listedIn": "ordo-only"
+    },
+    {
+      "author": "THEODORUS HERACLEENSIS EPISCOPUS",
+      "title": "Fragmenta in Isaiam",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 1308,
+      "bodyLine": 97941,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "No number in the Elenchus block (13 numbers cover 13 titles through Titus). Ordo: Interpretatio in Isaiam 1308 (OCR map after col ~1300 reads 15xx); Notitia at 1306. Greek head at lines 97934-97941."
+    }
+  ],
+  "problems": [
+    "Elenchus numbers are a detached block (13 numbers for 14 titles); mapping inferred from the body, Theodorus has no number.",
+    "Closing Ordo lists Marcellus Ancyranus (Diatriba 1277, Fragmenta 1301); the Elenchus omits him: entered as ordo-only. Editorial pieces not entered: Notitia historico-litteraria (9), Testimonia (11), Acta sincera S. Petri (453), Holstenius' Dissertationes (526), Notitiae, Allatii Notae.",
+    "Titus Bostrensis, Oratio in Ramos palmarum (Greek head at line 94856, col ~1265) is in neither the Elenchus nor the Ordo; not entered.",
+    "Column map past col ~1300 is unreliable (15xx for 13xx); columns for Theodorus rest on Ordo 1308 and local page-header reading.",
+    "Volume is NOT one work: several fourth-century Greek authors (Methodius, Peter and Alexander of Alexandria, Eustathius, Titus, Theodore) plus Marcellus."
+  ]
+}

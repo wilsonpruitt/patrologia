@@ -1,0 +1,48 @@
+{
+  "volume": 32,
+  "source": "archive.org patrologia-volumes 032_djvu.txt",
+  "listSource": "elenchus",
+  "elenchusLines": "456-609 (list itself is lines 457-472; the rest of the cut is the Praefatio)",
+  "colMap": "cols 3-1524 (pg-colfind --stats)",
+  "entries": [
+    {
+      "author": "S. BASILIUS MAGNUS, CAESAREAE CAPPADOCIAE ARCHIEPISCOPUS",
+      "title": "Liber de Spiritu sancto",
+      "kind": "work",
+      "elenchusCol": "67",
+      "bodyCol": 67,
+      "bodyLine": 4680,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Greek head (TOY EN AGIOIS PATROS HEMON BASILEIOU ... PERI TOU AGIOU PNEUMATOS) then Latin LIBER DE SPIRITU SANCTO at line 4680; running head col 68 follows. Ordo prints 67 too."
+    },
+    {
+      "author": "S. BASILIUS MAGNUS, CAESAREAE CAPPADOCIAE ARCHIEPISCOPUS",
+      "title": "Epistolae",
+      "kind": "work",
+      "elenchusCol": "219",
+      "bodyCol": 219,
+      "bodyLine": 16412,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Greek head EPISTOLAI at line 16408-16412, Latin SANCTI PATRIS NOSTRI BASILII EPISTOLAE at 16415-16416 (running head 220 beside it). Ordo prints 219 too. Elenchus gives the letters as one item (Elenchus reads 'Epistola.'); the Ordo lists all ~366 letters with columns but the Elenchus gives no sub-columns, so no parts."
+    },
+    {
+      "author": "SYMEON LOGOTHETA (METAPHRASTES), excerpting S. Basilius",
+      "title": "Appendix huius tomi: Sermones viginti quatuor de moribus, excerpti ex operibus Basilii",
+      "kind": "work",
+      "elenchusCol": "145",
+      "bodyCol": 1115,
+      "bodyLine": 89212,
+      "colStatus": "elenchus-garbled",
+      "greek": "yes",
+      "note": "Elenchus prints '145' (OCR; 1115 misread, or a column lost). Ordo prints APPENDIX HUJUS TOMI / Monitum / Symeonis Logothetae Sermones at 1115, and the body head APPENDIX. -- SYMEONIS METAPHRASTAE sits at col 1115 (line 89212; Greek title HOIKOI LOGOI K-D at 89218, Latin SERMONES VIGINTI QUATUOR DE MORIBUS at 89231). 145 falls inside the Epistolae, so it is garbled. A Monitum precedes at ~1110-1115 (line 89149 area)."
+    }
+  ],
+  "problems": [
+    "Elenchus is only 3 lines long and prints no sub-items; the closing Ordo (lines 124306-126311) lists the Praefatio (col 3), Notae Frontonis Ducaei, Ordo novus epistolarum, Index epistolarum alphabeticus, Index analyticus in tom. III and IV, Addenda et emendanda Marani, Index locorum Basilii: editorial matter the Elenchus omits, not entered.",
+    "Elenchus ends with a note 'Monendus est Lector nos ad seriem Orientalem amandasse Basilii opuscula nonnulla quae Syriace nuper prodierunt' (a pointer to the Oriental series, not an item).",
+    "Elenchus column for the Appendix reads '145' (garbled); body and Ordo give 1115.",
+    "Volume is Basil's de Spiritu sancto + Epistolae + Simeon's Moralia excerpts; per the Praefatio the 'liber De virginitate' is mentioned but is not in the Elenchus."
+  ]
+}

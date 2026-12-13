@@ -1,0 +1,682 @@
+{
+  "volume": 77,
+  "source": "archive.org patrologia-volumes 077_djvu.txt",
+  "listSource": "elenchus",
+  "elenchusLines": "436-596",
+  "colMap": "cols 9–1599 (pg-colfind --stats; 548 anchors, 192 jumps >2 cols)",
+  "entries": [
+    {
+      "author": "S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Epistolae LXXXVIII",
+      "kind": "work",
+      "elenchusCol": "9",
+      "bodyCol": 9,
+      "bodyLine": 637,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Greek and Latin side by side from the first column. Elenchus adds that many letters appear among Cyril's works for the first time and that argumenta are prefixed. Ordo lists the letters only as argument summaries with columns, not as titled pieces, so no parts."
+    },
+    {
+      "author": "S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Antonii Salmatiae Prolegomena ad Homilias paschales S. Cyrilli (ex edit. Antuerp. anni 1618)",
+      "kind": "editorial",
+      "elenchusCol": "",
+      "bodyCol": 391,
+      "bodyLine": 28947,
+      "colStatus": "body-only",
+      "greek": "latin-only",
+      "note": "Elenchus prints no column for this item: the detached number block (397, 401) has two numbers for three items, assigned Argumenta=397, Homiliae paschales=401 by the body (mapping inferred). Ordo gives 391 and the body agrees (page header 391 at line 28937)."
+    },
+    {
+      "author": "S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Argumenta Homiliarum paschalium",
+      "kind": "editorial",
+      "elenchusCol": "397",
+      "bodyCol": 397,
+      "bodyLine": 29192,
+      "colStatus": "agree",
+      "greek": "latin-only",
+      "note": "Number assigned from the detached block (397, 401); page number 397 appears at OCR line ~29187 just before the head."
+    },
+    {
+      "author": "S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Homiliae paschales (accedit homiliae 17 versio vetus interprete Arnobio juniore)",
+      "kind": "work",
+      "elenchusCol": "401",
+      "bodyCol": 401,
+      "bodyLine": 29570,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Greek head at 29573, Latin head HOMILIAE PASCHALES at 29587. The Prolegomena and Argumenta fall inside the collection's span; Ordo lists HOMILIAE PASCHALES at 391 (start of the editorial matter). Page 401|402 header at line 29471; next header (403|404) at 29671. Ordo lists the 30 homilies only through argument summaries, so no parts."
+    },
+    {
+      "author": "S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Homiliae diversae",
+      "kind": "work",
+      "elenchusCol": "981",
+      "bodyCol": 981,
+      "bodyLine": 73593,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Ordo 982. Pieces named in the Elenchus preface (fragments, oratiunculae, sermo steliteuticus etc.) are in the parts, taken from the Ordo.",
+      "parts": [
+        {
+          "title": "Homilia I. Ephesi habita",
+          "ordoCol": "982",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia II. Ephesi dicta, in die sancti Joannis evangelistae",
+          "ordoCol": "(lost)",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia III. De Paulo, Emisae episcopo, qui antea disseruerat, et de incarnatione Dominica",
+          "ordoCol": "990",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia IV. Ephesi in Nestorium habita, quando septem ad sanctam Mariam descenderunt",
+          "ordoCol": "99t",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia V. Ephesi dicta, cum synaxes peragerentur, deposito Nestorio",
+          "ordoCol": "99?",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia VI. Ephesi dicta in Joannem episcopum Antiochenum schismaticum",
+          "ordoCol": "1002",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia VII. Ephesi habita priusquam a comite comprehenderetur",
+          "ordoCol": "1006",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia VIII. Habita Ephesi in majori ecclesia quae vocatur Mariae",
+          "ordoCol": "1010",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia IX. In transfiguratione Domini",
+          "ordoCol": "1010",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia X. In mysticam coenam et pedum lavationem; in sancta Quinta",
+          "ordoCol": "1015",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XI. Encomium in sanctam Mariam Deiparam",
+          "ordoCol": "10",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XII. In occursum Domini nostri Jesu Christi",
+          "ordoCol": "1039",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XIII. In sanctum festum Palmarum, et in pullum asini",
+          "ordoCol": "50",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XIV. De exitu animi, et de secundo adventu",
+          "ordoCol": "1071",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XV. De incarnatione Dei Verbi",
+          "ordoCol": "1090",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XVI. In festo sancti Joannis Baptistae",
+          "ordoCol": "1095",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XVII. In parabolam vineae",
+          "ordoCol": "1095",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Oratiunculae tres in translatione reliquiarum sanctorum martyrum Cyri et Joannis",
+          "ordoCol": "1099",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Sermo steliteuticus adversus eunuchos",
+          "ordoCol": "1106",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Fragmenta homiliarum et sermonum",
+          "ordoCol": "1110",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Sermo de obitu sanctorum trium puerorum necnon sapientissimi Danielis",
+          "ordoCol": "1118",
+          "colStatus": "ordo-only"
+        }
+      ]
+    },
+    {
+      "author": "S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "De Trinitate liber S. Cyrillo ascriptus (Dubia vel aliena)",
+      "kind": "work",
+      "elenchusCol": "1119",
+      "bodyCol": 1119,
+      "bodyLine": 83921,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Preceded in the Elenchus by the section heading DUBIA VEL ALIENA (no column); body head DUBIA ET ALIENA at line 83918. Ordo also 1119."
+    },
+    {
+      "author": "S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Collectio dictorum Veteris Testamenti (Dubia vel aliena)",
+      "kind": "work",
+      "elenchusCol": "1113",
+      "bodyCol": 1175,
+      "bodyLine": 88001,
+      "colStatus": "elenchus-garbled",
+      "greek": "yes",
+      "note": "Elenchus digit block reads 1113; Ordo reads 1175 and the page sequence (1173 at line 87905, next page header at 87987, which the OCR reads 1178/3178) puts the head on page 1175|1176. Body belief: 1175."
+    },
+    {
+      "author": "S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Liturgia S. Cyrilli (Dubia vel aliena)",
+      "kind": "work",
+      "elenchusCol": "4291",
+      "bodyCol": 1291,
+      "bodyLine": 96859,
+      "colStatus": "elenchus-garbled",
+      "greek": "latin-only",
+      "note": "Stray leading digit; page number 1291 at line 96856 and Ordo 1291. Body prints Latin only (translation of the liturgy from Renaudot)."
+    },
+    {
+      "author": "THEODOTUS ANCYRANUS EPISCOPUS",
+      "title": "Expositio Symboli Nicaeni",
+      "kind": "work",
+      "elenchusCol": "1314",
+      "bodyCol": 1314,
+      "bodyLine": 98604,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Greek head OEOAOTOY ... EPMHNEIA EIS TO SYMBOLON at 98604; running heads EXPOSITIO SYMBOLI NICAENI appear a few lines earlier (98519, with the page header 1315 / 1514), but the real head follows at 98604. Ordo 1314; Ordo's Notitia (1309) is not an Elenchus item."
+    },
+    {
+      "author": "THEODOTUS ANCYRANUS EPISCOPUS",
+      "title": "Homiliae",
+      "kind": "work",
+      "elenchusCol": "4550",
+      "bodyCol": 1350,
+      "bodyLine": 101157,
+      "colStatus": "elenchus-garbled",
+      "greek": "yes",
+      "note": "Elenchus digit block reads 4550; page header around the head reads 1549 / 1550 (lines 101154, 101160) and Ordo reads 1330/1550, so 1350. Head HOMILIAE at 101157 and 101164; Greek OMIAIA A' at 101167.",
+      "parts": [
+        {
+          "title": "Homilia prima. In die Nativitatis Domini",
+          "ordoCol": "1550",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia II. In die Nativitatis Domini",
+          "ordoCol": "1510",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia III. In die sancti Joannis evangelistae",
+          "ordoCol": "1386",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia IV. In sanctam Deiparam et Simeonem",
+          "ordoCol": "1390",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia V. In die Nativitatis Domini",
+          "ordoCol": "(garbled: LERE)",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia VI. In sanctam Deiparam et in Nativitatem Domini",
+          "ordoCol": "1418",
+          "colStatus": "ordo-only"
+        }
+      ]
+    },
+    {
+      "author": "THEODOTUS ANCYRANUS EPISCOPUS",
+      "title": "Fragmenta in Acta apostolica",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 1431,
+      "bodyLine": 106985,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Not in the Elenchus; Ordo lists it under Theodotus (ordo col read 1151, body page number 1131/1431 at line 106910). Body: heading is a note 'Catena Crameri in Acta apostolica ... fragmenta tria sub Theodoti nomine exhibet' followed by Greek text.",
+      "listedIn": "ordo-only"
+    },
+    {
+      "author": "PAULUS EMESENUS EPISCOPUS",
+      "title": "Libellus (confessio fidei, Cyrillo Alexandrino oblatus)",
+      "kind": "work",
+      "elenchusCol": "4433",
+      "bodyCol": 1433,
+      "bodyLine": 107083,
+      "colStatus": "elenchus-garbled",
+      "greek": "unknown",
+      "note": "Body prints only a pointer ('Est Cyrilli epist. 56. Vide supra, col. 166'), no text of its own. Page 1433|1434 inferred: 1431 at line 106910, 1435|1436 header at 107147."
+    },
+    {
+      "author": "PAULUS EMESENUS EPISCOPUS",
+      "title": "Homilia (habita in magna Alexandriae ecclesia, de nativitate Domini)",
+      "kind": "work",
+      "elenchusCol": "1433",
+      "bodyCol": 1433,
+      "bodyLine": 107096,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Body prints three homilies (Ordo lists Homilia I, II, III de Nativitate, de eadem Nativitate, de pace); Elenchus lists singular Homilia. Body also has an Epistola ad Anatolium magistrum militiae (line 107917) that neither list names."
+    },
+    {
+      "author": "ACACIUS BERRHOEENSIS EPISCOPUS",
+      "title": "Epistolae",
+      "kind": "work",
+      "elenchusCol": "1445",
+      "bodyCol": 1445,
+      "bodyLine": 107967,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Elenchus OCR scrambled the lines under ACACIUS BERRHOEENSIS / JOANNES ANTIOCHENUS; assignment of 1445/1447/1450 to Acacius epistolae, Acacius confessio, Joannes epistolae is by the body and Ordo. Epistolae I-II are pointers only; III-IV print Greek. Ordo: 'Epistolae IV, memorantur tantum 1445'."
+    },
+    {
+      "author": "ACACIUS BERRHOEENSIS EPISCOPUS",
+      "title": "Confessio fidei",
+      "kind": "work",
+      "elenchusCol": "1447",
+      "bodyCol": 1447,
+      "bodyLine": 108065,
+      "colStatus": "agree",
+      "greek": "unknown",
+      "note": "Body prints only 'Vide ibid. cap. 221.' (pointer). Page 1447|1448 header at lines 107984-107990."
+    },
+    {
+      "author": "JOANNES ANTIOCHENUS EPISCOPUS",
+      "title": "Epistolae",
+      "kind": "work",
+      "elenchusCol": "1450",
+      "bodyCol": 1450,
+      "bodyLine": 108100,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Page 1449|1450 header lost in OCR; position inferred between the 1447|1448 header (107984) and the 1451|1452 header (108132). Ordo and Elenchus both 1450.",
+      "parts": [
+        {
+          "title": "Epistola prima. Ad Nestorium",
+          "ordoCol": "1450",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Epist. II. Ad Cyrillum",
+          "ordoCol": "1198",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Epist. III. Ad Sixtum papam",
+          "ordoCol": "1158",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Epist. IV. Ad Cyrillum Alexandrinum",
+          "ordoCol": "1458",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Epist. V. Xysti papae II ad Joannem",
+          "ordoCol": "1158",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Epist. VI. Imperatorum ad Joannem",
+          "ordoCol": "1458",
+          "colStatus": "ordo-only"
+        }
+      ]
+    },
+    {
+      "author": "MEMNON EPHESINUS EPISCOPUS",
+      "title": "Epistola ad clerum Constantinopolitanum",
+      "kind": "work",
+      "elenchusCol": "1463",
+      "bodyCol": 1463,
+      "bodyLine": 109031,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Page 1463|1464 inferred from 1461 at line 108852 and 1465|1466 at 109067."
+    },
+    {
+      "author": "ACACIUS MELITENES EPISCOPUS",
+      "title": "Homilia Ephesi habita",
+      "kind": "work",
+      "elenchusCol": "1467",
+      "bodyCol": 1467,
+      "bodyLine": 109252,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Greek head AKAKIOY EIIISKOIIOY MEAITHNHS, OMIAIA at 109255."
+    },
+    {
+      "author": "ACACIUS MELITENES EPISCOPUS",
+      "title": "Epistola(e)",
+      "kind": "work",
+      "elenchusCol": "1471",
+      "bodyCol": 1471,
+      "bodyLine": 109611,
+      "colStatus": "agree",
+      "greek": "unknown",
+      "note": "Title block ACACII MELITENES EPISTOLAE at 109611; running head EPISTOLAE already on page 1471 (line 109509). Epistolae I-II are pointers only (Ordo: Epistolae II, quae tantum memorantur). Elenchus prints singular Epistola."
+    },
+    {
+      "author": "RABBULAS EDESSENUS EPISCOPUS",
+      "title": "Epistola ad Cyrillum",
+      "kind": "work",
+      "elenchusCol": "1474",
+      "bodyCol": 1474,
+      "bodyLine": 109695,
+      "colStatus": "agree",
+      "greek": "unknown",
+      "note": "Pointer only ('Exstat in Synodico Casinensi, cap. 200 ...'). Page 1473|1474 inferred; 1475 at line 109715."
+    },
+    {
+      "author": "RABBULAS EDESSENUS EPISCOPUS",
+      "title": "Canones",
+      "kind": "work",
+      "elenchusCol": "41414",
+      "bodyCol": 1474,
+      "bodyLine": 109701,
+      "colStatus": "elenchus-garbled",
+      "greek": "latin-only",
+      "note": "Elenchus reads 41414; Ordo and the page sequence give 1474. Latin only (Assemani's translation of Bar-Hebraeus's Syriac Nomocanon). Elenchus OCR puts a stray 'Epistolae.' line after this item; it is read as Firmus' heading line."
+    },
+    {
+      "author": "FIRMUS CAESAREAE CAPPADOCIAE EPISCOPUS",
+      "title": "Epistolae XLV",
+      "kind": "work",
+      "elenchusCol": "1482",
+      "bodyCol": 1482,
+      "bodyLine": 110182,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Elenchus OCR lists the FIRMUS head at the very end of the list, after Amphilochius and the Ordo novus; entries here follow the volume order. Page number near the head is garbled ('1081' at line 110179); Ordo 1482 with Epistola I at 1483 brackets it. Author head and Notitia at 109918-109924 (Notitia not an Elenchus item).",
+      "parts": [
+        {
+          "title": "Epistola I. Achilli",
+          "ordoCol": "1183",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Epistola II. Cyterio sophistae",
+          "ordoCol": "1452",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Epistola III. Eustratio comiti",
+          "ordoCol": "1183",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Epistola IV. Cynegio comiti",
+          "ordoCol": "4185",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Epistola V. Alypio chorepiscopo",
+          "ordoCol": "1456",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Epistola VI. Gessio scholastico",
+          "ordoCol": "1480",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Epistola VII. Didymo",
+          "ordoCol": "14481",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Epistola VIII. Armenio archiatro",
+          "ordoCol": "1487",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Epistola IX. Lauso",
+          "ordoCol": "1187",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Epistola X. Gerontio presbytero",
+          "ordoCol": "1190",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Epistola XI. Ausonio presbytero",
+          "ordoCol": "1490",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Epistola XII. Helladio",
+          "ordoCol": "1190",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Epistola XIII. Attico episcopo",
+          "ordoCol": "1491",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Epistola XIV. Anthimo episcopo",
+          "ordoCol": "149t",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Epistola XV. Evandrio episcopo",
+          "ordoCol": "1401",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Epistola XVI. Thalassio",
+          "ordoCol": "1194",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Epistola XVII. Sotericho",
+          "ordoCol": "1491",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Epistola XVIII. Colosiano",
+          "ordoCol": "1195",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Epistola XIX. Acacio episcopo",
+          "ordoCol": "1195",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Epistola XX. Lauso",
+          "ordoCol": "1458",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Epistola XXI. Plietiae",
+          "ordoCol": "1498",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Epistola XXII. Theodoto episcopo",
+          "ordoCol": "1498",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Epistola XXIII. Eutherio",
+          "ordoCol": "(unreadable in Ordo OCR)",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Epistola XXIV. Chiloni episcopo",
+          "ordoCol": "(unreadable)",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Epistola XXV. Volusiano",
+          "ordoCol": "(unreadable)",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Epistola XXVI. Helladio",
+          "ordoCol": "(unreadable)",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Epistola XXVII. Olympio",
+          "ordoCol": "1199",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Epistola XXVIII. Helioni",
+          "ordoCol": "1502",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Epistola XXIX. Florentio",
+          "ordoCol": "15502",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Epistola XXX. Isidoro",
+          "ordoCol": "1502",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Epistola XXXI. Eleusinio",
+          "ordoCol": "1503",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Epistola XXXII. Ecdicio",
+          "ordoCol": "1303",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Epistola XXXIII. Dometiano",
+          "ordoCol": "1503",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Epistola XXXIV. Evandrio episcopo",
+          "ordoCol": "1506",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Epistola XXXV. Acacio episcopo",
+          "ordoCol": "1506",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Epistola XXXVI. Leontio episcopo",
+          "ordoCol": "1506",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Epistola XXXVII. Cyrillo episcopo",
+          "ordoCol": "1506",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Epistola XXXVIII. Valerio episcopo",
+          "ordoCol": "1507",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Epistola XXXIX. Eustratio",
+          "ordoCol": "1501",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Epistola XL. Eupnio",
+          "ordoCol": "1510",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Epistola XLI. Helladio episcopo",
+          "ordoCol": "1510",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Epistola XLII. Danieli episcopo",
+          "ordoCol": "1510",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Epistola XLIII. Inachio",
+          "ordoCol": "1510",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Epistola XLIV. Eidem",
+          "ordoCol": "1511",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Epistola XLV. Pergamio chorepiscopo",
+          "ordoCol": "(unreadable)",
+          "colStatus": "ordo-only"
+        }
+      ]
+    },
+    {
+      "author": "AMPHILOCHIUS SIDENUS EPISCOPUS",
+      "title": "Fragmentum",
+      "kind": "work",
+      "elenchusCol": "1515",
+      "bodyCol": 1515,
+      "bodyLine": 112994,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Greek and Latin; head AMPHILOCHIUS at 112965, FRAGMENTUM at 112994. Ordo gives Notitia and Fragmentum both at 1515."
+    },
+    {
+      "author": "S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Operum S. Cyrilli Ordo novus cum veteri collatus et vice versa",
+      "kind": "editorial",
+      "elenchusCol": "1934",
+      "bodyCol": 1531,
+      "bodyLine": 114768,
+      "colStatus": "elenchus-garbled",
+      "greek": "latin-only",
+      "note": "Elenchus reads 1934; the page header ORDO EDITIONUM reads 1231/4532 (line 114734, so 1531|1532) and the Elenchus preface says 'infra col. 1551'. Body belief 1531 (OCR). Old-vs-new order concordance follows (ORDO VETUS at line 114919)."
+    }
+  ],
+  "problems": [
+    "Elenchus number block is detached from titles and scrambled: assignments of columns to items are inferred from the body and the closing Ordo (noted per entry).",
+    "Prolegomena has no Elenchus column; the detached block (397, 401) fits only Argumenta and Homiliae paschales.",
+    "Elenchus OCR order of the last items is jumbled (Firmus listed after Amphilochius and the Ordo novus); entries are given in volume order.",
+    "Several items are pointers only in the body (Paulus Libellus, Acacius Berrhoeensis Confessio, Acacius Melitenes epistolae, Rabbulas Epistola ad Cyrillum); greek is set to unknown for them.",
+    "Page-number lines are often lost in this OCR (e.g. around cols 1433-1450, 1473-1483); those bodyCols for Paulus, Joannes, Rabbulas and Firmus rest on page-sequence inference plus the Ordo.",
+    "Parts for Epistolae LXXXVIII and the 30 Homiliae paschales not built: the Ordo lists them only as argument summaries with columns, not as titled pieces.",
+    "Ordo parts are copied as read, with unreadable columns marked; Firmus letters XXIII-XXVI and XLV have no readable Ordo column.",
+    "Editorial or apparatus pieces omitted from the Elenchus and not entered: Notitiae (Theodotus, Paulus, Acacius, Joannes, Memnon, Acacius Melitenes, Rabbulas, Firmus, Amphilochius), Paulus' Epistola ad Anatolium (body only, line 107917), Index analyticus in Epistolas et Homilias (line 113015, col ~1515), the closing ORDO RERUM (line 113893, col ~1523), and the Ordo editionum tables."
+  ]
+}

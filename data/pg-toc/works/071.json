@@ -1,0 +1,125 @@
+{
+ "volume": 71,
+ "source": "archive.org patrologia-volumes 071_djvu.txt",
+ "listSource": "elenchus",
+ "elenchusLines": "283-320",
+ "colMap": "cols 1-1058 (pg-colfind --stats; 326 anchors, 152 jumps)",
+ "entries": [
+  {
+   "author": "S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "Commentarius in Oseam prophetam",
+   "kind": "work",
+   "elenchusCol": "9",
+   "bodyCol": 9,
+   "bodyLine": 326,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Greek head line 326, Latin 'IN OSEAM PROPHETAM COMMENTARIUS' 353; title page precedes the first running-head page (OCR anchors 1/2/44 after it are misread 11/12/14). Elenchus prints 'Col. 9'."
+  },
+  {
+   "author": "S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "In Joelem prophetam",
+   "kind": "work",
+   "elenchusCol": "327",
+   "bodyCol": 327,
+   "bodyLine": 23459,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Greek head 23459, Latin 'IN JOELEM PROPHETAM COMMENTARIUS' 23481. Ordo reads $21 (garbled)."
+  },
+  {
+   "author": "S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "In Amos prophetam",
+   "kind": "work",
+   "elenchusCol": "407",
+   "bodyCol": 407,
+   "bodyLine": 29247,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Latin head line 29270. Ordo reads 401."
+  },
+  {
+   "author": "S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "In Abdiam prophetam",
+   "kind": "work",
+   "elenchusCol": "582",
+   "bodyCol": 582,
+   "bodyLine": 42187,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Head follows page header '581 ... 582' (line 42158). Ordo reads 083."
+  },
+  {
+   "author": "S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "In Jonam prophetam",
+   "kind": "work",
+   "elenchusCol": "| 598",
+   "bodyCol": 598,
+   "bodyLine": 43262,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Latin head line 43259; chain anchor lags (595), neighbouring anchor 601 about 300 lines later. Elenchus digit string has a stray '|' before 598."
+  },
+  {
+   "author": "S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "In Micheam prophetam",
+   "kind": "work",
+   "elenchusCol": "639",
+   "bodyCol": 639,
+   "bodyLine": 46276,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Chain 638 (page 637|638 then 639|640); Latin head line 46297."
+  },
+  {
+   "author": "S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "In Nahum prophetam",
+   "kind": "work",
+   "elenchusCol": "715",
+   "bodyCol": 771,
+   "bodyLine": 56230,
+   "colStatus": "elenchus-garbled",
+   "greek": "yes",
+   "note": "Elenchus 715 falls inside Micheam (639 to about 770), so garbled; Ordo reads 178, also unreadable. Body: Micheam text ends at page number 770 (line 56191), Greek head 'EIS TON PROPHETEN NAOUM' line 56248, Latin head 56263, so page 771|772. bodyCol 771 is inferred from the page sequence (running-head number printed 'A75'), not read directly."
+  },
+  {
+   "author": "S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "In Habacuc prophetam",
+   "kind": "work",
+   "elenchusCol": "843",
+   "bodyCol": 844,
+   "bodyLine": 61347,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Chain 844 (page 843|844). Ordo reads 813 (garbled)."
+  },
+  {
+   "author": "S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "In Sophoniam prophetam",
+   "kind": "work",
+   "elenchusCol": "943",
+   "bodyCol": 944,
+   "bodyLine": 68671,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Elenchus text prints '(n Sophoniam'. Chain 944; Latin head line 68695."
+  },
+  {
+   "author": "S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "In Aggeum prophetam",
+   "kind": "work",
+   "elenchusCol": "1022",
+   "bodyCol": 1022,
+   "bodyLine": 74548,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Chain anchor lags (1020); preceding page number OCR 1099 (=1019); Greek head line 74563, Latin head 74575 on page 1021|1022. Ordo reads 10233."
+  }
+ ],
+ "problems": [
+  "Nahum: Elenchus 715 garbled and Ordo 178 unreadable; bodyCol 771 inferred from page sequence after Micheam's last page 770, not read as a printed number.",
+  "Oseam: first page numbers (cols 9-12) are lost to OCR; bodyCol 9 rests on the Elenchus 'Col. 9' plus the title page lying immediately before the OCR anchors misread as 1/2/44 (11/12/14).",
+  "Elenchus ends at Aggeum; Zacharias and Malachias are not in this volume's list (nothing invented). Front matter before the Elenchus (Patrologia general prospectus, title page of Auberti edition) is not entered.",
+  "Volume is ONE work in the sense of ONE author: ten separate commentaries on the Minor Prophets, each a distinct item (Cyril of Alexandria)."
+ ]
+}

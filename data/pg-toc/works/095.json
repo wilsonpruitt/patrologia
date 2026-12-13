@@ -1,0 +1,331 @@
+{
+ "volume": 95,
+ "source": "archive.org patrologia-volumes 095_djvu.txt",
+ "listSource": "elenchus",
+ "elenchusLines": "307-358",
+ "colMap": "cols 1-1592 (pg-colfind --stats)",
+ "entries": [
+  {
+   "author": "S. JOANNES DAMASCENUS",
+   "title": "De sancta Trinitate",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 9,
+   "bodyLine": 399,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus prints no column. Closing Ordo reads: 9 (opusculum), Monitum 9. Greek head 'IOANNOY TOY DAMASKHNOY PERI TES AGIAS TRIADOS' at line 399; OCR chain lags (last good number before it is none, next anchor 13)."
+  },
+  {
+   "author": "S. JOANNES DAMASCENUS",
+   "title": "De hymno trisagio (Epistola ad Jordanem archimandritam)",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 22,
+   "bodyLine": 1172,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus prints no column. Closing Ordo reads: 22; Admonitio 15 (line 936). Greek head 'EPISTOLE PROS IORDANEN' line 1172."
+  },
+  {
+   "author": "S. JOANNES DAMASCENUS",
+   "title": "De sacris jejuniis",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 63,
+   "bodyLine": 4235,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus prints no column. Closing Ordo reads: 63. "
+  },
+  {
+   "author": "S. JOANNES DAMASCENUS",
+   "title": "De octo spiritibus nequitiae",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 79,
+   "bodyLine": 5237,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus prints no column. Closing Ordo reads: '19' (garbled). Ordo digit garbled ('19'; col 19 lies inside the Trisagion epistle); body shows the Greek head 'TON OKTO TES PONERIAS PNEUMATON' at col 79."
+  },
+  {
+   "author": "S. JOANNES DAMASCENUS",
+   "title": "De virtutibus et vitiis",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 85,
+   "bodyLine": 5671,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus prints no column. Closing Ordo reads: '81'. Head at line 5671 follows the end of the Octo spiritibus (last good number 85). Ordo '81' falls inside the previous work, so read as garbled for 85."
+  },
+  {
+   "author": "S. JOANNES DAMASCENUS",
+   "title": "Institutio elementaris ad dogmata",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 99,
+   "bodyLine": 6684,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus prints no column. Closing Ordo reads: 99; Admonitio 98 (line 6530). Head at line 6684; OCR chain says 98 (lag), Ordo 99."
+  },
+  {
+   "author": "S. JOANNES DAMASCENUS",
+   "title": "De natura composita contra Acephalos",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 111,
+   "bodyLine": 7637,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus prints no column. Closing Ordo reads: 111. Admonitio at line 7625, same page."
+  },
+  {
+   "author": "S. JOANNES DAMASCENUS",
+   "title": "De duabus in Christo voluntatibus",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 127,
+   "bodyLine": 8734,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus prints no column. Closing Ordo reads: 127; Admonitio 126 (line 8663). "
+  },
+  {
+   "author": "S. JOANNES DAMASCENUS",
+   "title": "Dissertatio adversus Nestorianorum haeresim",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 187,
+   "bodyLine": 13142,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus prints no column. Closing Ordo reads: Admonitio '186'; text col not legible. Greek head 'KATA TES AIRESEOS TON NESTORIANON' line 13142, Latin title line 13149; Admonitio at 184-186 (line 13010). Ordo's 186 is the Admonitio."
+  },
+  {
+   "author": "S. JOANNES DAMASCENUS",
+   "title": "Fragmenta",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 226,
+   "bodyLine": 16137,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus prints no column. Closing Ordo reads: '226'. Head 'FRAGMENTA.' line 16137: pages 223/224 precede it (numbers at lines 15968/15974) and 227 follows (line 16265), so 225/226; Ordo 226. (The Elenchus lists a second Fragmenta later, at 413.)"
+  },
+  {
+   "author": "S. JOANNES DAMASCENUS",
+   "title": "Epistola de hoc, \"Quid est homo?\"",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 243,
+   "bodyLine": 17499,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus prints no column. Closing Ordo reads: '215' (garbled; Ordo prints it after Canon paschalis). Head 'Epistola beatissimi ... Joannis presbyteri Damasceni ad quemdam missa. Quid est homo?' at line ~17499, after page number 243 (line 17477). Elenchus order puts it BEFORE Canon paschalis but body prints it AFTER (Canon at 241, this at 243)."
+  },
+  {
+   "author": "S. JOANNES DAMASCENUS",
+   "title": "Canon paschalis",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 241,
+   "bodyLine": 17332,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus prints no column. Closing Ordo reads: '239' (Admonitio '238/258'). Head 'CANON PASCHALIS' line 17332 after page number 241 (line 17328); Admonitio at 238 (line 17139)."
+  },
+  {
+   "author": "S. JOANNES DAMASCENUS",
+   "title": "Oratio de his qui in fide dormierunt",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 245,
+   "bodyLine": 17704,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus prints no column. Closing Ordo reads: '215/216' (garbled). Greek head line 17704-17713, Latin title line 17720. Page number before the head reads '241' (line 17698), read as garbled for 245 since 243 precedes at line 17477. Inferred, not read."
+  },
+  {
+   "author": "S. JOANNES DAMASCENUS",
+   "title": "Epistola de confessione",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 281,
+   "bodyLine": 20390,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus prints no column. Closing Ordo reads: '285' (Admonitio '279'). Greek head 'EPISTOLE PERI EXOMOLOGESEOS' line 20390; Admonitio at 279 (line 20230). Ordo 285 is garbled or points to the body of the letter."
+  },
+  {
+   "author": "S. JOANNES DAMASCENUS",
+   "title": "De sacris imaginibus adversus Constantinum Cabalinum",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 310,
+   "bodyLine": 22177,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus prints no column. Closing Ordo reads: '510' (garbled; 306 Admonitio). Greek head line 22177, Latin 'ORATIO DEMONSTRATIVA DE SACRIS ET VENERANDIS IMAGINIBUS' line 22193; Admonitio at 306 (line 22050). Ordo '510' read 310."
+  },
+  {
+   "author": "S. JOANNES DAMASCENUS",
+   "title": "Epistola de sacris imaginibus, ad Theophilum imp.",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 346,
+   "bodyLine": 24884,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus prints no column. Closing Ordo reads: '546'. Head 'EPISTOLA AD THEOPHILUM IMPERATOREM' line 24884, Greek 24911; page number '946' (line 24887) read 346, 347 follows at line 25019. Ordo '546' read 346."
+  },
+  {
+   "author": "S. JOANNES DAMASCENUS",
+   "title": "De Azymis",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 387,
+   "bodyLine": 27982,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus prints no column. Closing Ordo reads: '587' (Admonitio '586'). Head line 27982 (Latin 'DE AZYMIS' line 27982); page 385 number at line 27848 belongs to the Admonitio. Ordo '587' read 387."
+  },
+  {
+   "author": "S. JOANNES DAMASCENUS",
+   "title": "De corpore et sanguine Christi (Epistola ad Zachariam episcopum Doarorum, with homilia)",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 401,
+   "bodyLine": 28887,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus prints no column. Closing Ordo reads: 402 (Monitum 397/398). Head 'EPISTOLA Petri Mansur ad Zachariam episcopum Doarorum' line 28887 on the page whose running head reads 401/402; Monitum at col 398 (line 28684)."
+  },
+  {
+   "author": "S. JOANNES DAMASCENUS",
+   "title": "Fragmenta",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 413,
+   "bodyLine": 29719,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus prints no column. Closing Ordo reads: 411. Head 'FRAGMENTA DUBIA' line 29719 follows page number '433' (line 29716) read 413; Ordo says 411. Two columns apart; a fragment ('Capitulum hoc inventum...') on col 412 belongs to the previous item. Treat Ordo 411 as the likely start of the fragments group but body-confirmed head is 413."
+  },
+  {
+   "author": "S. JOANNES DAMASCENUS",
+   "title": "Declaratio fidei (Expositio et declaratio fidei)",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 417,
+   "bodyLine": 30070,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus prints no column. Closing Ordo reads: 418. Head 'EXPOSITIO ET DECLARATIO FIDEI' line 30070 on the page whose running head reads 417/418."
+  },
+  {
+   "author": "S. JOANNES DAMASCENUS",
+   "title": "Expositio in Epistolas Pauli",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 439,
+   "bodyLine": 31609,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus prints no column. Closing Ordo reads: '443' (Admonitio ad opus sequens); Romans '412' (garbled, body 442). Greek title 'TOY EN AGIOIS ... IOANNOY TOY DAMASKENOY, EK TES KATHOLOU HERMENEIAS IOANNOU TOY CHRYSOSTOMOY EKLOGAI' line 31609 on page 439/440; Latin title line 31631, Admonitio line 31637. Romans text head at 441/442 (line 31677 prints 442).",
+   "parts": [
+    {
+     "title": "Expositio in Epistolam ad Romanos",
+     "ordoCol": "'412' (read 442)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Expositio in Epistolam ad I Corinthians",
+     "ordoCol": "570",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Expositio in Epistolam ad II Corinthians",
+     "ordoCol": "706",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Expositio in Epistolam ad Galatians",
+     "ordoCol": "778",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Expositio in Epistolam ad Ephesians",
+     "ordoCol": "822",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Expositio in Epistolam ad Philippians",
+     "ordoCol": "855",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Expositio in Epistolam ad Colossians",
+     "ordoCol": "885",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Expositio in Epistolam ad I Thessalonians",
+     "ordoCol": "906",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Expositio in Epistolam ad II Thessalonicenses",
+     "ordoCol": "918",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Expositio in Epistolam ad Hebrews",
+     "ordoCol": "930",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Expositio in Epistolam ad I Timothy",
+     "ordoCol": "998",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Expositio in Epistolam ad II Timothy",
+     "ordoCol": "1015",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Expositio in Epistolam ad Titus",
+     "ordoCol": "1026",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Expositio in Epistolam ad Philemon",
+     "ordoCol": "1030",
+     "colStatus": "ordo-only"
+    }
+   ]
+  },
+  {
+   "author": "S. JOANNES DAMASCENUS",
+   "title": "Sacra Parallela",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1041,
+   "bodyLine": 81408,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus prints no column. Closing Ordo reads: 1070 (Littera A, Titulus I); Admonitio 1033 (line 81039). Greek/Latin title 'EIS TA IERA PARALLELA / DE SACRIS PARALLELIS' line 81408 after page 1041 (line 81395); Prologus at 1040 (line 81301), Index at 1041, text proper (STOICHEION A) at col 1070 (line 84806). Continues in vol. 96. Ordo gives many Tituli with columns; not made parts (pieces are Tituli, not works)."
+  }
+ ],
+ "problems": [
+  "The Elenchus prints NO columns, so every entry is body-only; the closing Ordo (lines 128174-128290, heavily garbled) was used as a cross-check, confirmed in the body.",
+  "Elenchus order for 'Quid est homo' and 'Canon paschalis' differs from the body (Canon 241, then Quid est homo 243).",
+  "Entries 12-13 (cols 245, 243) and the 'Fragmenta' at 413 rest on OCR page numbers that are garbled ('433','241'); inferred from neighbouring numbers, flagged in notes.",
+  "The Ordo also lists Admonitiones (Trinitate 9, Trisagion 18, ...), Institutio's chapter list (Cap. I-X), and every Titulus of Sacra Parallela (littera A, B, ...); not entered (editorial or sub-items).",
+  "Sacra Parallela continues into PG 96 (Elenchus 096: 'Sacra Parallela (Continuatio)').",
+  "Corrupt chain: Admonitio page numbers often print as OCR garble ('628','946','580'); columns above are from page-number neighbours, accurate to about +-1-2."
+ ]
+}

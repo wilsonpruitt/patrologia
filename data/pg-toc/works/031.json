@@ -1,0 +1,553 @@
+{
+  "volume": 31,
+  "source": "archive.org patrologia-volumes 031_djvu.txt",
+  "listSource": "elenchus",
+  "elenchusLines": "256-306 (raw/pg-djvu/031.txt; pre-cut elenchus/031.txt was a FALLBACK to the last page of the closing Ordo, lines 147293-147348)",
+  "colMap": "cols 14-1848 (pg-colfind --stats); chain lags, columns read from page-number lines with --near",
+  "entries": [
+    {
+      "author": "S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS",
+      "title": "Praefatio",
+      "kind": "editorial",
+      "elenchusCol": "",
+      "ordoCol": "9",
+      "bodyCol": 9,
+      "bodyLine": 310,
+      "colStatus": "body-only",
+      "greek": "latin-only",
+      "note": "Elenchus (raw lines 256-306) prints no columns at all. Garnier's Praefatio, header 'PRAEFATIO 9'; the Ordo lists its sections I-XIV with columns (not entered). Includes the Elenchus veterum librorum (page 159|160, Ordo '139' garbled) and a Monitum before the Homiliae.",
+      "newInEdition": false
+    },
+    {
+      "author": "S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS",
+      "title": "Homiliae et sermones",
+      "kind": "work",
+      "elenchusCol": "",
+      "ordoCol": "1e",
+      "bodyCol": 163,
+      "bodyLine": 11264,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Elenchus (raw lines 256-306) prints no columns at all. Greek head 'ΠΕΡΙ ΝΗΣΤΕΙΑΣ ΛΟΓΟΣ Α' (De jejunio homilia I) on page 163|164, header right above. Ordo reads 'HOMILIAE ET SERMONES 1e' and 'De jejunio homilia I. 16', both truncated; a Monitum (Ordo '16)') sits just before, on page 159|160 or 161|162. Parts are from the garbled closing Ordo only, as read, not body-confirmed; several have no readable column.",
+      "parts": [
+        {
+          "title": "Monitum",
+          "ordoCol": "16)",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "De jejunio homilia I",
+          "ordoCol": "16",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "De jejunio homilia II",
+          "ordoCol": "186",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia in illud, Attende tibi ipsi",
+          "ordoCol": "133",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia de gratiarum actione",
+          "ordoCol": "218",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia in martyrem Julittam ...",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia in illud dictum Evangelii secundum Lucam: Destruam horrea mea ... de avaritia",
+          "ordoCol": "361",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia in divites",
+          "ordoCol": "2:8",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia dicta tempore famis et siccitatis",
+          "ordoCol": "HS",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia quod Deus non est auctor malorum",
+          "ordoCol": "$50",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia X. Adversus eos qui irascuntur",
+          "ordoCol": "5",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XI. De invidia",
+          "ordoCol": "Sil",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XII. In principium Proverbiorum",
+          "ordoCol": "955",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XIII. Exhortatoria ad sanctum baptisma",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XIV. In ebriosos",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XV. De fide",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XVI. In illud: In principio erat Verbum",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XVII. In Barlaam martyrem",
+          "ordoCol": "i8",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XVIII. In Gordium martyrem",
+          "ordoCol": "49)",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XIX. In sanctos quadraginta martyres",
+          "ordoCol": "n",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XX. De humilitate",
+          "ordoCol": "f",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXI. Quod rebus mundanis adhaerendum non sit ...",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Sermo ad adolescentes: Quomodo possint ex gentilium libris fructum capere",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXIII. In sanctum martyrem Mamantem",
+          "ordoCol": "%",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXIV. Contra Sabellianos, et Arium, et Anomoeos",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        }
+      ]
+    },
+    {
+      "author": "S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS",
+      "title": "Ascetica",
+      "kind": "work",
+      "elenchusCol": "",
+      "ordoCol": "619",
+      "bodyCol": 619,
+      "bodyLine": 47019,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Elenchus (raw lines 256-306) prints no columns at all. Monitum (Ordo 611) on page 617|618; ASCETICA title block and Praevia institutio ascetica open page 619|620 (header '620' just above). Parts from the closing Ordo only.",
+      "parts": [
+        {
+          "title": "Monitum in Ascetica",
+          "ordoCol": "611",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Praevia institutio ascetica",
+          "ordoCol": "619",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Ejusdem sermo asceticus et exhortatio de renuntiatione saeculi et de perfectione spirituali",
+          "ordoCol": "625",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Sermo ejusdem de ascetica disciplina, quomodo monachum ornari oporteat",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "De judicio Dei",
+          "ordoCol": "654",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Ejusdem de fide",
+          "ordoCol": "675",
+          "colStatus": "ordo-only"
+        }
+      ]
+    },
+    {
+      "author": "S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS",
+      "title": "Moralia",
+      "kind": "work",
+      "elenchusCol": "",
+      "ordoCol": "700",
+      "bodyCol": 700,
+      "bodyLine": 53310,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Elenchus (raw lines 256-306) prints no columns at all. Page 699|700 (header '699 S. BASILII MAGNI 700'); the head is 'APXH TΩN HΘIKΩN / INITIUM MORALIUM' (Regula I). An Index Moralium precedes at col ~691 (Ordo 'Judex Moralium 691', body head line 52673), not an Elenchus item."
+    },
+    {
+      "author": "S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS",
+      "title": "Sermo asceticus",
+      "kind": "work",
+      "elenchusCol": "",
+      "ordoCol": "870",
+      "bodyCol": 870,
+      "bodyLine": 67664,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Elenchus (raw lines 256-306) prints no columns at all. Listed in the closing Ordo only ('Sermo asceticus 870', between Moralia and Regulae fusius); the Elenchus omits it. Greek head 'TOY AYTOY ΛΟΓΟΣ ΑΣΚΗΤΙΚΟΣ (40)' then 'EJUSDEM SERMO ASCETICUS' on page 869|870.",
+      "listedIn": "ordo-only"
+    },
+    {
+      "author": "S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS",
+      "title": "Regulae fusius tractatae",
+      "kind": "work",
+      "elenchusCol": "",
+      "ordoCol": "890",
+      "bodyCol": 890,
+      "bodyLine": 69089,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Elenchus (raw lines 256-306) prints no columns at all. Prooemium in Regulas fusius tractatas opens the work; page 889|890 (header just above is garbled '883'), next header 891 follows ~130 lines later. Ordo: 'REGULAE FUSIUS TRACTATAE 890, Prooemium 890, Capita 902'."
+    },
+    {
+      "author": "S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS",
+      "title": "Regulae brevius tractatae",
+      "kind": "work",
+      "elenchusCol": "",
+      "ordoCol": "1079",
+      "bodyCol": 1079,
+      "bodyLine": 84439,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Elenchus (raw lines 256-306) prints no columns at all. Prooemium in Regulas brevius tractatas, header 1079|1080 just above; Ordo 'REGULAE BREVIUS TRACTATAE 1079'. The Ordo also lists 'Pons 1506' (= 1306) and 'Epitimia in canonicas 1514' (= 1314, body head line 105841), subparts not in the Elenchus."
+    },
+    {
+      "author": "S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS",
+      "title": "Constitutiones monasticae",
+      "kind": "work",
+      "elenchusCol": "",
+      "ordoCol": "1523",
+      "bodyCol": 1321,
+      "bodyLine": 106474,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Elenchus (raw lines 256-306) prints no columns at all. Head 'CONSTITUTIONES ASCETICAE' (Greek 'ΑΣΚΗΤΙΚΑΙ ΔΙΑΤΑΞΕΙΣ') on page 1321|1322, whose header is garbled ('13214 ... 13532'); the next header reads 1525|1524 (= 1323|1324). Ordo reads 1523, probably 1323: so the head is at 1321 or 1323, two columns apart. Body 1321 kept (head sits before the 1323 header); not settled to better than +/-2."
+    },
+    {
+      "author": "S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS",
+      "title": "Homiliae quaedam dubiae",
+      "kind": "work",
+      "elenchusCol": "",
+      "ordoCol": "1430",
+      "bodyCol": 1430,
+      "bodyLine": 114900,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Elenchus (raw lines 256-306) prints no columns at all. Section heading 'APPENDIX TOMI SECUNDI OPERUM S. BASILII MAGNI complectens opera quaedam ... falso ascripta' (Ordo 'Appendix 1430', line 114883, no Elenchus column) and the first piece, Homilia de Spiritu sancto (Greek head line 114900), both on page 1429|1430. Parts are Ordo pieces as read; the Ordo's '1450', '1158', '418', '498' are garbled (1430, 1458?, 1458/1460?, 1498).",
+      "parts": [
+        {
+          "title": "Homilia de Spiritu sancto",
+          "ordoCol": "1450",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia dicta in Lacizis",
+          "ordoCol": "1458",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia in sanctam Christi generationem",
+          "ordoCol": "1158",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia de poenitentia",
+          "ordoCol": "418",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia adversus calumniatores sanctae Trinitatis",
+          "ordoCol": "1487",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia in illud: Ne dederis somnum oculis tuis",
+          "ordoCol": "498",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Oratio de jejunio",
+          "ordoCol": "1507",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Sermo de religiosae exercitationis informatione",
+          "ordoCol": "1510",
+          "colStatus": "ordo-only"
+        }
+      ]
+    },
+    {
+      "author": "S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS",
+      "title": "De baptismo libri duo",
+      "kind": "work",
+      "elenchusCol": "",
+      "ordoCol": "1514",
+      "bodyCol": 1514,
+      "bodyLine": 121283,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Elenchus (raw lines 256-306) prints no columns at all. Greek 'ΛΟΓΟΣ Α'' then Latin 'DE BAPTISMO LIBER PRIMUS', on page 1513|1514 (header reads '1515', probably 1513). Parts from the Ordo.",
+      "parts": [
+        {
+          "title": "Liber primus",
+          "ordoCol": "1514",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Liber secundus",
+          "ordoCol": "1579",
+          "colStatus": "ordo-only"
+        }
+      ]
+    },
+    {
+      "author": "S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS",
+      "title": "Liturgiae S. Basilii",
+      "kind": "work",
+      "elenchusCol": "",
+      "ordoCol": "1630",
+      "bodyCol": 1630,
+      "bodyLine": 130466,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Elenchus (raw lines 256-306) prints no columns at all. Liturgia S. Basilii Alexandrina (Greek-Arabic codex, Greek head 'ΛΕΙΤΟΥΡΓΙΑ ΤΟΥ ΑΓΙΟΥ ΒΑΣΙΛΕΙΟΥ'), page 1629|1630; the Coptic liturgy follows (line 132733). One Elenchus item, Ordo gives one column.",
+      "newInEdition": false
+    },
+    {
+      "author": "S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS",
+      "title": "Orationes sive exorcismi",
+      "kind": "work",
+      "elenchusCol": "",
+      "ordoCol": "1079",
+      "bodyCol": 1679,
+      "bodyLine": 134425,
+      "colStatus": "body-only",
+      "greek": "latin-only",
+      "note": "Elenchus (raw lines 256-306) prints no columns at all. Marked * in the Elenchus. Ordo '1079' is a misread of 1679; the OCR splits the running head from its number ('ORATIONES SIVE EXORCISMI' then '1078'), page 1679|1680. Latin only in the body.",
+      "newInEdition": true
+    },
+    {
+      "author": "S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS",
+      "title": "Sermo de sacerdotum instructione",
+      "kind": "work",
+      "elenchusCol": "",
+      "ordoCol": "4686",
+      "bodyCol": 1686,
+      "bodyLine": 135046,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Elenchus (raw lines 256-306) prints no columns at all. Marked * in the Elenchus. Ordo '4686' = 1686. Greek head 'ΑΥΤΟΥ ΠΕΡΙ ΚΑΤΑΣΤΑΣΕΩΣ ΙΕΡΕΩΝ' (line 135046), Latin 'SERMO OB SACERDOTUM INSTRUCTIONEM' (line 135052); an earlier running-head line 134950 sits on the same page 1685|1686.",
+      "newInEdition": true
+    },
+    {
+      "author": "S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS",
+      "title": "Tractatus de consolatione in adversis",
+      "kind": "work",
+      "elenchusCol": "",
+      "ordoCol": "41688",
+      "bodyCol": 1688,
+      "bodyLine": 135192,
+      "colStatus": "body-only",
+      "greek": "latin-only",
+      "note": "Elenchus (raw lines 256-306) prints no columns at all. Ordo '41688' = 1688. 'Incerto sed antiquo interprete'; Latin only. Head at the foot of page 1687|1688 (next header 1689 follows 25 lines later)."
+    },
+    {
+      "author": "S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS",
+      "title": "De laude solitariae vitae",
+      "kind": "crossref",
+      "elenchusCol": "",
+      "ordoCol": "1704",
+      "bodyCol": 1704,
+      "bodyLine": 136306,
+      "colStatus": "body-only",
+      "greek": "latin-only",
+      "note": "Elenchus (raw lines 256-306) prints no columns at all. A notice only ('memoratur tantum'): 'Exstat inter Opera S. Petri Damiani, cap. 19 opusculi xi, quod inscribitur Dominus vobiscum. Vide Patrologiae Latinae tom. CXLV, col. 246 D.' Page 1703|1704 foot.",
+      "crossRefVolume": "PL 145",
+      "crossRefCol": "246"
+    },
+    {
+      "author": "S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS",
+      "title": "Admonitio ad filium spiritualem",
+      "kind": "crossref",
+      "elenchusCol": "",
+      "ordoCol": "1704",
+      "bodyCol": 1704,
+      "bodyLine": 136319,
+      "colStatus": "body-only",
+      "greek": "latin-only",
+      "note": "Elenchus (raw lines 256-306) prints no columns at all. A notice only ('tantum memoratur'): 'Vide Patrologiae Latinae tom. CIII, col. 685.' Page 1703|1704 foot.",
+      "crossRefVolume": "PL 103",
+      "crossRefCol": "685"
+    },
+    {
+      "author": "S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS",
+      "title": "Homiliae tres ex editione Chr. Frid. Matthaei",
+      "kind": "work",
+      "elenchusCol": "",
+      "ordoCol": "1706",
+      "bodyCol": 1705,
+      "bodyLine": 136340,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Elenchus (raw lines 256-306) prints no columns at all. Marked * in the Elenchus. Monitum (line 136328) and the first piece, 'De perfectione vitae monasticae' (Greek head line 136340), on page 1705|1706 (header just above). The Ordo lists only the second and third pieces (De misericordia et judicio 1706; Consolatoria ad aegrotum). Parts as read.",
+      "newInEdition": true,
+      "parts": [
+        {
+          "title": "Homilia de misericordia et judicio",
+          "ordoCol": "1706",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Consolatoria ad aegrotum",
+          "ordoCol": "A14",
+          "colStatus": "ordo-only"
+        }
+      ]
+    },
+    {
+      "author": "S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS",
+      "title": "Homiliae quas transtulit Rufinus de Graeco in Latinum",
+      "kind": "work",
+      "elenchusCol": "",
+      "ordoCol": "1723",
+      "bodyCol": 1723,
+      "bodyLine": 137687,
+      "colStatus": "body-only",
+      "greek": "latin-only",
+      "note": "Elenchus (raw lines 256-306) prints no columns at all. Page 1723|1724 (headers 1723, 1724 just above); Rufinus' Latin versions, Latin only in the body. Parts from the Ordo, as read.",
+      "parts": [
+        {
+          "title": "Praefatio",
+          "ordoCol": "1723",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia I. In psalmum primum",
+          "ordoCol": "1725",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia II. De eo quod scriptum est: Attende tibi ipsi",
+          "ordoCol": "1733",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia III. De eo quod scriptum est: Cujusdam divitis fructus uberes ager attulit",
+          "ordoCol": "1744",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia IV. De invidia",
+          "ordoCol": "1753",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia V. In principium Proverbiorum Salomonis",
+          "ordoCol": "1761",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia VI. De fide",
+          "ordoCol": "1781",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia VII. Seu Epistola ad virginem lapsam",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia VIII. In psalmum LIX",
+          "ordoCol": "1790",
+          "colStatus": "ordo-only"
+        }
+      ]
+    },
+    {
+      "author": "S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS",
+      "title": "Notae Frontonis Ducaei",
+      "kind": "editorial",
+      "elenchusCol": "",
+      "ordoCol": "1795",
+      "bodyCol": 1795,
+      "bodyLine": 142940,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Elenchus (raw lines 256-306) prints no columns at all. Header '1795 ... 1796' just above; Latin notes quoting Greek. Ordo 'Notae Frontonis Ducaei Burdegalensis 1795'."
+    },
+    {
+      "author": "S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS",
+      "title": "Notae Federici Morelli",
+      "kind": "editorial",
+      "elenchusCol": "",
+      "ordoCol": "1829",
+      "bodyCol": 1829,
+      "bodyLine": 145540,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Elenchus (raw lines 256-306) prints no columns at all. Page 1829|1830 (header lines 145490-145496 just above); Ordo 1829. Latin notes with Greek quotations."
+    },
+    {
+      "author": "S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS",
+      "title": "Variae lectiones codicum Paris. in sermonem De legendis gentilium libris",
+      "kind": "editorial",
+      "elenchusCol": "",
+      "ordoCol": "85",
+      "bodyCol": 1831,
+      "bodyLine": 145617,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Elenchus (raw lines 256-306) prints no columns at all. Header '1821 CODD. MS. BIBL. REG. VARIAE LECTIONES 1833' (= 1831|1832) directly above the head 'VARIAE LECTIONES CODICUM MSS. BIBLIOTHECAE REGIAE numero viginti'. Ordo column reads only '85' (truncated, 18?5)."
+    }
+  ],
+  "problems": [
+    "elenchus/031.txt was the FALLBACK (last page of the Ordo only). The real front ELENCHUS (raw lines 256-306) prints NO columns, so every entry is body-only; the full closing ORDO RERUM (raw lines 146929-147320) was used as the cross-check and for parts.",
+    "The Ordo OCR is badly garbled in this volume (two-column interleave, 3/5, 7/1, 4/1 misreads). Parts lists copy it as read, with unreadable columns left blank; parts were not body-confirmed. Homiliae et sermones has no usable column in the Ordo ('1e'); its bodyCol 163 is body-only.",
+    "Constitutiones monasticae: body 1321 vs Ordo 1523 (probably 1323); unsettled within +/-2.",
+    "Works the Ordo lists that the Elenchus omits: Sermo asceticus (Ordo 870) entered with listedIn ordo-only. Not entered: Monitum in Ascetica (611), Index Moralium (691), Pons (1306), Epitimia in canonicas (1314), the Praefatio's sections I-XIV, Elenchus veterum librorum (159), the closing Index.",
+    "The Elenchus's section heading 'APPENDIX' (Ordo 1430) has no column of its own; mentioned under Homiliae quaedam dubiae.",
+    "Crossrefs: De laude solitariae vitae (PL 145 col 246 D) and Admonitio ad filium spiritualem (PL 103 col 685) are PL references, recorded as strings 'PL 145' / 'PL 103'.",
+    "Heads near a page foot (title block immediately before the next page's number line) were assigned to the preceding page, consistent with the Ordo wherever it was readable.",
+    "Greek and Latin share column numbers; Latin-only items: Praefatio, Orationes sive exorcismi, Tractatus de consolatione, the two crossrefs, Rufinus' homilies. Notes and Variae lectiones carry Greek quotations."
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "volume": 62,
+  "source": "archive.org patrologia-volumes 062_djvu.txt",
+  "listSource": "elenchus-in-ocr-front-matter",
+  "elenchusLines": "254-273",
+  "colMap": "cols 6-780 (pg-colfind --stats)",
+  "entries": [
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS",
+      "title": "Homiliae XXIV in Epistolam ad Ephesios",
+      "kind": "work",
+      "elenchusCol": "9",
+      "bodyCol": 9,
+      "bodyLine": 433,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Praefatio ad homilias (editorial) at cols 6-10; Greek head at 9."
+    },
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS",
+      "title": "Homiliae XV in Epistolam ad Philippenses",
+      "kind": "work",
+      "elenchusCol": "M 11]",
+      "bodyCol": 177,
+      "bodyLine": 23794,
+      "colStatus": "elenchus-garbled",
+      "greek": "yes",
+      "note": "Elenchus value unreadable ('M 11]', likely 177). Body: Greek head 'Hypomnema eis ten pros Philippesious epistolen' on the page opening 177 (page-number lines 177/178 at line 23752); Ordo reads 'Commentarius ... 177-178'. Monitum precedes on ca. 173-176."
+    },
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS",
+      "title": "Homiliae XII in Epistolam ad Colossenses",
+      "kind": "work",
+      "elenchusCol": "299",
+      "bodyCol": 299,
+      "bodyLine": 40309,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Monitum at 298; head 'In Epistolam ad Colossenses Commentarius' line 40309."
+    },
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS",
+      "title": "Homiliae XI in Epistolam primam ad Thessalonicenses",
+      "kind": "work",
+      "elenchusCol": "391",
+      "bodyCol": 391,
+      "bodyLine": 53325,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Chain anchors lose 390-397; page 391/392 placement inferred from OCR page-number lines (389 at line 53103, '592' at 53372, read 392)."
+    },
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS",
+      "title": "Homiliae V in Epistolam secundam ad Thessalonicenses",
+      "kind": "work",
+      "elenchusCol": "461",
+      "bodyCol": 467,
+      "bodyLine": 64177,
+      "colStatus": "elenchus-garbled",
+      "greek": "yes",
+      "note": "Elenchus '461' falls inside the previous work (1 Thess. Hom. XI runs ca. 459-466), so it is garbled (7->1); body head 'In Epistolam secundam ad Thessalonicenses Commentarius' at line 64177 sits at col 467 (page-number lines '461' at 64199 read 467, 468 at 64250); Ordo reads 'Commentarius ... 46;-169' / 'Argumentum 467-172'."
+    },
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS",
+      "title": "Homiliae XVIII in Epistolam primam ad Timotheum",
+      "kind": "work",
+      "elenchusCol": "501",
+      "bodyCol": 501,
+      "bodyLine": 69080,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Praefatio in Epp. I et II ad Timotheum at 499-500 (line 69034); Greek Hypomnema head on 501."
+    },
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS",
+      "title": "Homiliae X in Epistolam secundam ad Timotheum",
+      "kind": "work",
+      "elenchusCol": "599",
+      "bodyCol": 599,
+      "bodyLine": 83225,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": ""
+    },
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS",
+      "title": "Homiliae VI in Epistolam ad Titum",
+      "kind": "work",
+      "elenchusCol": "663",
+      "bodyCol": 663,
+      "bodyLine": 92451,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Monitum at 661-662."
+    },
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS",
+      "title": "Homiliae III in Epistolam ad Philemonem",
+      "kind": "work",
+      "elenchusCol": "701",
+      "bodyCol": 701,
+      "bodyLine": 98004,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Monitum at 701."
+    },
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS",
+      "title": "Spuria",
+      "kind": "work",
+      "elenchusCol": "119",
+      "bodyCol": 719,
+      "bodyLine": 100489,
+      "colStatus": "elenchus-garbled",
+      "greek": "yes",
+      "note": "Elenchus reads '119' (read 719, 7->1); body head SPURIA with Monitum at 719."
+    }
+  ],
+  "problems": [
+    "No data/pg-toc/elenchus/062.txt cut exists; Elenchus at OCR lines 254-272 with columns inline.",
+    "Elenchus columns garbled for Philippenses ('M 11]'), 2 Thess. ('461', body 467) and Spuria ('119', body 719).",
+    "The closing ORDO RERUM lists every homily with its column, so parts are possible, but its OCR is heavily garbled (e.g. '653-168', '925-553', '2117-228') and about 17 of the 104 homily entries did not parse; no parts were built (a later pass should build them from the Ordo, as read).",
+    "Chain anchors miss many pages in 1 Thess., 2 Thess. and 1 Tim.; those items were placed by the page-number lines around the head, not by pg-colfind alone.",
+    "Spuria (719-780) is a collection; its pieces were not listed (the Ordo section for them, from ca. line 111334, is not parsed)."
+  ]
+}

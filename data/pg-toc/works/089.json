@@ -1,0 +1,385 @@
+{
+ "volume": 89,
+ "source": "archive.org patrologia-volumes 089_djvu.txt",
+ "listSource": "elenchus",
+ "elenchusLines": "311-378",
+ "colMap": "cols 3-1887 (pg-colfind --stats; 257 jumps >2)",
+ "entries": [
+  {
+   "author": "S. ANASTASIUS SINAITA, ANTIOCHENUS PATRIARCHA",
+   "title": "Viae Dux adversus Acephalos, ex editione Jacobi Gretseri",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 35,
+   "bodyLine": 2053,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus prints no columns for any item of this volume; each is body-confirmed with the closing Ordo as cross-check. Head after the '35 ... 36' page header (line 2031); Ordo 35 (read '55'). Preceded by Notitia (Ordo 9), dedicatory letter (27), Praefatio ad lectorem (30), Breviarium vitae (33). Greek and Latin."
+  },
+  {
+   "author": "S. ANASTASIUS SINAITA, ANTIOCHENUS PATRIARCHA",
+   "title": "Quaestiones et Responsiones centum quinquaginta quatuor (Interrogationes et responsiones de diversis capitibus), ex ejusdem editione",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 311,
+   "bodyLine": 22850,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Greek head 'EROTESEIS KAI APOKRISEIS PERI DIAPHORON KEPHALAION' then Latin 'INTERROGATIONES ET RESPONSIONES DE DIVERSIS CAPITIBUS'; page header '311' just above; Ordo 311 (read '5H'). Ordo lists 152+ questions with columns, not copied as parts (chapter-like questions)."
+  },
+  {
+   "author": "S. ANASTASIUS SINAITA, ANTIOCHENUS PATRIARCHA",
+   "title": "Oratio de sacra Synaxi, et de non judicando, deque injuriarum oblivione, ex editione Francisci Combefisii",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 826,
+   "bodyLine": 63200,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Head after the running head '825 ORATIO DE S. SYNAXI 826' (line 63196); Ordo 826 (read '826'). Greek and Latin."
+  },
+  {
+   "author": "S. ANASTASIUS SINAITA, ANTIOCHENUS PATRIARCHA",
+   "title": "Anagogicarum contemplationum in Hexaemeron ad Theophilum libri undecim, Latine, incerto interprete, ex Bibliotheca Patrum Lugdunensi",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 851,
+   "bodyLine": 65155,
+   "colStatus": "body-only",
+   "greek": "latin-only",
+   "note": "Body title block reads 'LIBRI DUODECIM' with Lectori and Praefatio (lines 65155-65281); books I-XI are Latin only in the OCR (no Greek letters on cols 857-900 pages), book XII is the next entry. Header '851/852' (read '852' at line 65149); Ordo 851. One Elenchus item; parts from Ordo, columns as read.",
+   "parts": [
+    {
+     "title": "Liber I (De primo die creationis)",
+     "ordoCol": "857",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Liber II",
+     "ordoCol": "871",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Liber III",
+     "ordoCol": "877",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Liber IV",
+     "ordoCol": "890",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Liber V",
+     "ordoCol": "914",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Liber VI",
+     "ordoCol": "023 (read; =923?)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Liber VII",
+     "ordoCol": "(number lost)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Liber VIII",
+     "ordoCol": "(number lost)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Liber IX",
+     "ordoCol": "(number lost)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Liber X",
+     "ordoCol": "1005",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Liber XI",
+     "ordoCol": "(number lost)",
+     "colStatus": "ordo-only"
+    }
+   ]
+  },
+  {
+   "author": "S. ANASTASIUS SINAITA, ANTIOCHENUS PATRIARCHA",
+   "title": "Anagogicarum contemplationum in Hexaemeron liber duodecimus, Graece et Latine, ex recensione Petri Allixii, interprete Andrea Dacerio",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1051,
+   "bodyLine": 80146,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Greek head 'LOGOS DODEKATOS' at line 80152, Latin 'LIBER DUODECIMUS' at 80159; headers '1051 / 1052' just above; Ordo 'Liber XII. 1051'."
+  },
+  {
+   "author": "S. ANASTASIUS SINAITA, ANTIOCHENUS PATRIARCHA",
+   "title": "Oratio in psalmum VI, ex Henrici Canisii Thesauro",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1078,
+   "bodyLine": 82034,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Head 'EJUSDEM ANASTASII ORATIO IN SEXTUM PSALMUM' at line 82035 on page 1077-1078 (header '1075' at line 81826, next header '1079' at 82125); Ordo 1078. Greek and Latin."
+  },
+  {
+   "author": "S. ANASTASIUS SINAITA, ANTIOCHENUS PATRIARCHA",
+   "title": "Oratio altera in dictum psalmum VI ex alio codice",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1115,
+   "bodyLine": 85127,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Greek head 'Homilia eis ton hekton psalmon' (line 85124) then 'HOMILIA DICTA IN SEXTUM PSALMUM, EX ALIO CODICE EDITA' (85130). Page anchors '1113/1114' (84883) and '1116' (85034) just above; the Ordo omits this piece, so the column rests on those anchors alone (page 1115-1116)."
+  },
+  {
+   "author": "S. ANASTASIUS SINAITA, ANTIOCHENUS PATRIARCHA",
+   "title": "Ex sermone in illud, Secundum imaginem, fragmentum, juxta editionem card. Angeli Maii",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1143,
+   "bodyLine": 87440,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Greek head 'Anastasiou patriarchou Antiocheias ek tou kat' eikona' (87443) then 'ANASTASII PATRIARCHAE ANTIOCHENI E SERMONE: SECUNDUM IMAGINEM, FRAGMENTUM' (87455). Header '1143 ... 1144' lines 87356-87362 just above. Not listed by the Ordo."
+  },
+  {
+   "author": "S. ANASTASIUS SINAITA, ANTIOCHENUS PATRIARCHA",
+   "title": "Sermo tertius, ex editione Jos.-Mariae Bandinii, quem lege in previo Monito",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1151,
+   "bodyLine": 87970,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Monitum in sequentem sermonem at line 87891 (page 1149-1150); the sermon head (Greek 'Logos G' line 87973, 'ANASTASII PRESBYTERI SINAITAE SERMO III' line 87976) is on the page headed '1151' (line 87912). Not listed by the Ordo as a separate item."
+  },
+  {
+   "author": "S. ANASTASIUS SINAITA, ANTIOCHENUS PATRIARCHA",
+   "title": "Contra Arianos fragmenta, ex Collectione Vaticana card. Maii (Relationes impurarum impiarumque Arii sententiarum contra Monophysitas)",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1179,
+   "bodyLine": 90053,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Identified by the body title 'RELATIONES IMPURARUM IMPIARUMQUE ARII SENTENTIARUM ... (Ang. Mai, Script. Vet. t. VII, p. 202)' which matches the Elenchus's 'ex Collectione Vaticana card. Maii'; the Ordo lists it as 'RELATIONES ... contra Monophysitas. 1180'. Page headers '1177', '1178' above, next '1181'; recorded 1179 (page 1179-1180) with Ordo 1180 within it. Identification of Elenchus title with this body title is inferred."
+  },
+  {
+   "author": "S. ANASTASIUS SINAITA, ANTIOCHENUS PATRIARCHA",
+   "title": "Sermo in defunctos, ex editione Christiani-Friderici Matthaei, cum interpretatione nostra",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1191,
+   "bodyLine": 91031,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Greek head 'Logos eis koimetheisas panu opheleimos' at line 91031, at the foot of the page headed 1189-1190; the Latin title 'SERMO IN DEFUNCTOS' (line 91112) sits on the next page (headers 1191-1192, Ordo 1192). Recorded 1191 with Ordo 1192 as the column Migne's list gives."
+  },
+  {
+   "author": "S. ANASTASIUS SINAITA, ANTIOCHENUS PATRIARCHA",
+   "title": "Disputatio adversus Judaeos",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1203,
+   "bodyLine": 91886,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Greek head 'Anastasiou abba Dialexis kata Ioudaion' (91889-) then 'ANASTASII ABBATIS ADVERSUS JUDAEOS DISPUTATIO'; headers '1203', '1204' just above (lines 91864-91876), the next header '1205' (read '1209') at line 92003. The Ordo lists 'interrogatio prima. 1205', two columns later than the body head; the Ordo's number is likely the first interrogation after the title block. Interrogationes I-IV in the Ordo at 1205, 1227, 1239, 1274.",
+   "parts": [
+    {
+     "title": "Interrogatio prima",
+     "ordoCol": "1205",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Interrogatio secunda",
+     "ordoCol": "1227",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Interrogatio tertia",
+     "ordoCol": "1239",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Interrogatio quarta",
+     "ordoCol": "1274",
+     "colStatus": "ordo-only"
+    }
+   ]
+  },
+  {
+   "author": "S. ANASTASIUS SINAITA, ANTIOCHENUS PATRIARCHA",
+   "title": "Fragmenta (De operationibus; In illud: Creavit Deus secundum imaginem; In Evangelium S. Lucae; alia)",
+   "kind": "work",
+   "elenchusCol": "(not in Elenchus)",
+   "bodyCol": 1282,
+   "bodyLine": 97694,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Not in the Elenchus; the closing Ordo lists 'FRAGMENTA. 1282'. Head 'FRAGMENTA' at line 97694 immediately after the '1281' page header (line 97691). Greek and Latin.",
+   "listedIn": "ordo-only"
+  },
+  {
+   "author": "ANASTASIUS I ANTIOCHENUS PATRIARCHA",
+   "title": "Orationes quinque de rectis dogmatibus, Latine, interprete Francisco Turriano",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1310,
+   "bodyLine": 99388,
+   "colStatus": "body-only",
+   "greek": "latin-only",
+   "note": "Head 'DE NOSTRIS RECTIS DOGMATIBUS VERITATIS, ORATIONES QUINQUE' at line 99394 after the '1309 ... 1310' header; Ordo 1310. Preceded by Notitia (1290) and Vita (1299). Latin only (Turrianus' version).",
+   "parts": [
+    {
+     "title": "Oratio I (De SS. Trinitate)",
+     "ordoCol": "1510 (read; =1310)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Oratio II (De incircumscripto)",
+     "ordoCol": "1351",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Oratio III (De incarnatione)",
+     "ordoCol": "1355",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Oratio IV (De passione et impassibilitate Christi)",
+     "ordoCol": "1541 (read)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Oratio V (De Resurrectione Christi)",
+     "ordoCol": "(number lost)",
+     "colStatus": "ordo-only"
+    }
+   ]
+  },
+  {
+   "author": "ANASTASIUS I ANTIOCHENUS PATRIARCHA",
+   "title": "Sermones quatuor, interprete Francisco Combefisio, ex editione Andreae Gallandii",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1362,
+   "bodyLine": 103411,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Greek head 'Tou autou Anastasiou logoi tessares' (103411) then 'EJUSDEM SANCTI ANASTASII SERMONES QUATUOR'; headers '1361', '1362' above; Ordo 1362 (read '1562'). Greek text with Latin.",
+   "parts": [
+    {
+     "title": "Sermo I (In Transfigurationem Domini)",
+     "ordoCol": "1562 (read; =1362)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo II (In Annuntiationem S. Mariae)",
+     "ordoCol": "1575",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo III (in eamdem Annuntiationem)",
+     "ordoCol": "(number lost)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo IV (De tribus Quadragesimis)",
+     "ordoCol": "(number lost; body ~1393)",
+     "colStatus": "ordo-only"
+    }
+   ]
+  },
+  {
+   "author": "ANASTASIUS I ANTIOCHENUS PATRIARCHA",
+   "title": "Explicatio fidei orthodoxae compendiaria (Ekthesis syntomos tes orthodoxou pisteos)",
+   "kind": "work",
+   "elenchusCol": "(not in Elenchus)",
+   "bodyCol": 1399,
+   "bodyLine": 106168,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Not in the Elenchus; the closing Ordo lists 'EXPLICATIO FIDEI ORTHODOXAE COMPENDIARIA' (number lost). Greek head at line 106174, header '1399' at 106162. Greek and Latin.",
+   "listedIn": "ordo-only"
+  },
+  {
+   "author": "ANASTASIUS I ANTIOCHENUS PATRIARCHA",
+   "title": "Fragmenta (I. Fragmentum de Sabbato; II. Fragmentum epistolae ad Sergium)",
+   "kind": "work",
+   "elenchusCol": "(not in Elenchus)",
+   "bodyCol": 1405,
+   "bodyLine": 106669,
+   "colStatus": "body-only",
+   "greek": "latin-only",
+   "note": "Not in the Elenchus; the Ordo lists 'FRAGMENTA: I. De Sabbato 1406 (read 14006); II. Epistolae ad Sergium 1406'. Head 'EJUSDEM ANASTASII FRAGMENTA' after the '1405 FRAGMENTA 1406' header (line 106660, OCR '1415 FRAGA 1 26'). No Greek letters seen on this page.",
+   "listedIn": "ordo-only"
+  },
+  {
+   "author": "ANASTASIUS ABBAS S. EUTHYMII",
+   "title": "Epistola ad monachos apud Calarim constitutos",
+   "kind": "crossref",
+   "elenchusCol": "",
+   "bodyCol": 1410,
+   "bodyLine": 106907,
+   "colStatus": "body-only",
+   "greek": "unknown",
+   "note": "The body prints only a note: 'Hanc legere est Patrologiae Graecae tom. [garbled 'M^ 3. 13%'], Patrologiae Latinae tom. CXXIX, col. 623' (line 106911); the letter itself is not printed here. The PG volume and column are unreadable in the OCR, so crossRefVolume is left null. Preceded by Anastasius's Notitia (line 106848, Ordo 1407). Ordo lists the Epistola at '1110' (=1410) and 'Liber adversus Judaeos 1410' (a note saying it appears above among Anastasius Sinaita's works).",
+   "crossRefVolume": null,
+   "crossRefCol": null
+  },
+  {
+   "author": "ANASTASIUS IV ANTIOCHENUS PATRIARCHA",
+   "title": "(De hoc Anastasio ... vide Fabricium in Anastasio primo, hujus voluminis col. 1295) [no work]",
+   "kind": "crossref",
+   "elenchusCol": "(note only)",
+   "bodyCol": 1410,
+   "bodyLine": 106921,
+   "colStatus": "body-only",
+   "greek": "latin-only",
+   "note": "The Elenchus gives only a parenthetical: for the Orationes quinque and the homily on the three Quadragesimae sometimes attributed to Anastasius IV, see Fabricius under Anastasius I, 'hujus voluminis col. 1295'. Body repeats it at line 106921 ('vide supra Fabricii Notitiam de Anastasio primo col. 1295'). Cross-reference within this same volume; no text of Anastasius IV.",
+   "crossRefVolume": 89,
+   "crossRefCol": "1295"
+  },
+  {
+   "author": "ANTIOCHUS LAURAE S. SABAE MONACHUS",
+   "title": "Pandectes Scripturae sacrae, ex Ducaei Supplemento",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1415,
+   "bodyLine": 107205,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Greek head 'Pandektes tes theopneustou graphes' lines 107205-107212 after the '1415' header (line 107202); Ordo 1415. Preceded by Antiochus' Notitia (line 107004; header '1413' at 107062) and Tilmann's preface; Epistola Antiochi ad Eustathium (Ordo 1422) and the 130 homilies are inside this item (Ordo lists them with columns, not copied)."
+  },
+  {
+   "author": "ANTIOCHUS LAURAE S. SABAE MONACHUS",
+   "title": "Exomologesis",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1849,
+   "bodyLine": 138852,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "No separate title block was found: the first OCR line 'EXOMOLOGESIS.' (138852) is the running head of the page '1849 ... 1850' (header '1*43', '1350' read at lines 138850-138855); text before it (lines 138835-138850) may belong to the Exomologesis or to the last homily. The Ordo does not list it; the closing index reads 'Exomologesis sancti Patris Antiochi, 12i7'. Column 1849 is the first page whose running head names it. Greek and Latin."
+  }
+ ],
+ "problems": [
+  "The Elenchus prints NO columns at all; every column is body-confirmed, with the closing Ordo (raw lines 141923-142660) as cross-check, so every entry is body-only.",
+  "Page-number OCR is lossy (1115, 1143, 1179, 1191, 1203, 1405-1415 are inferred from nearby page-header anchors, +/-1-2); 1400s pages in particular have only anchors at lines 106162 (1399), 106660 (1405), 107062 (1413), 107202 (1415).",
+  "Entries marked listedIn='ordo-only' (Fragmenta of Anastasius Sinaita, Explicatio fidei orthodoxae, Fragmenta of Anastasius I): present in the closing Ordo, omitted by the Elenchus.",
+  "Not entered: editorial matter (Notitiae, Praefatio ad lectorem, dedicatory letter, Breviarium vitae, Tilmann's preface), the Ordo's 'Anastasius presbyter, S. Maximi discipulus' (a Notitia only), Anastasius abbas's 'Liber adversus Judaeos' (a note referring to Anastasius Sinaita's Disputatio above, same volume), indices (Index scriptorum et haereticorum; Index rerum analyticus, ~col. 1887).",
+  "Epistola ad monachos (Anastasius abbas): the PG volume/column in the OCR note ('M^ 3. 13%') is unreadable; not guessed.",
+  "Exomologesis: no title block found in the OCR; recorded at the first running head (col 1849).",
+  "Elenchus 'Contra Arianos fragmenta' was matched to the body's 'Relationes impurarum impiarumque Arii sententiarum' by the Mai citation and the Ordo order; an inference, not stated in the Elenchus.",
+  "Volume is NOT essentially one work (five authors, but Anastasius Sinaita's works dominate: cols 9-1290 of 1887)."
+ ]
+}

@@ -1,0 +1,552 @@
+{
+  "volume": 85,
+  "source": "archive.org patrologia-volumes 085_djvu.txt",
+  "elenchusLines": "313-373",
+  "colMap": "cols 13-1863 (pg-colfind --stats)",
+  "listSource": "elenchus",
+  "entries": [
+    {
+      "author": "BASILIUS SELEUCIENSIS EPISCOPUS",
+      "title": "Orationes XL (ex editione Claudii Dausqueii)",
+      "kind": "work",
+      "elenchusCol": "27",
+      "bodyCol": 27,
+      "bodyLine": 1235,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Body: running head 'BASILII SELEUCIENSIS / ORATIONES' at 1235 after the page header '27(?) BASILII SELEUCIENSIS 28' at 1161 (OCR '87 ... 98'). Preface matter before it (Epistola nuncupatoria 19, Praefatio Dausqueii 22, Index) not entered. Greek and Latin side by side. Parts are the Ordo's list, as read; not body-confirmed.",
+      "parts": [
+        {
+          "title": "Oratio I. In illud: In principio creavit Deus coelum et terram",
+          "ordoCol": "21",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Oratio II. In Adamum",
+          "ordoCol": "38",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Oratio III. In eumdem Adamum",
+          "ordoCol": "50",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Oratio IV. In Cainum et Abelum",
+          "ordoCol": "62",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Oratio V. In Noemum",
+          "ordoCol": "75",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Oratio VI. In eumdem Noemum",
+          "ordoCol": "85",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Oratio VII. In Abrahamum",
+          "ordoCol": "102",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Oratio VIII. In Josephum",
+          "ordoCol": "111",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Oratio IX. In Moysen",
+          "ordoCol": "121",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Oratio X. In Eliseum et Sunamitidem",
+          "ordoCol": "138",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Oratio XI. In Eliam",
+          "ordoCol": "141",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Oratio XII. In Jonam",
+          "ordoCol": "158",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Oratio XIII. In eumdem Jonam",
+          "ordoCol": "171",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Oratio XIV. In Davidis historiam",
+          "ordoCol": "182",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Oratio XV. In Davidem",
+          "ordoCol": "191",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Oratio XVI. In eumdem Davidem",
+          "ordoCol": "205",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Oratio XVII. De eodem",
+          "ordoCol": "215",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Oratio XVIII. In Herodiadem",
+          "ordoCol": "226",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Oratio XIX. In Centurionem",
+          "ordoCol": "255",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Oratio XX. In Chananaeam",
+          "ordoCol": "216",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Oratio XXI. In claudum ad portam Speciosam",
+          "ordoCol": "rcr",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Oratio XXII. In illud: Navigabant simul cum Jesu discipuli, et ecce tempestas magna",
+          "ordoCol": "263",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Oratio XXIII. De abreptivo",
+          "ordoCol": "210",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Oratio XXIV. In illud: Dic ut sedeant hi duo filii mei",
+          "ordoCol": "rss",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Oratio XXV. In illud: Quem me dicunt homines esse Filium hominis?",
+          "ordoCol": "281",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Oratio XXVI. In illud: Ego sum Pastor bonus",
+          "ordoCol": "299",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Oratio XXVII. In Olympia",
+          "ordoCol": "$07",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Oratio XXVIII. In illud: Nisi conversi fueritis et efficiamini sicut parvuli",
+          "ordoCol": "$15",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Oratio XXIX. In illud: Venite ad me, omnes qui laboratis",
+          "ordoCol": "926",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Oratio XXX. In illud: Venite post me, et faciam vos fieri piscatores hominum",
+          "ordoCol": "25",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Oratio XXXI. In illud: Ecce ascendimus Hierosolymam",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Oratio XXXII. In illud: Pater, si possibile est, transeat a me calix iste",
+          "ordoCol": "550",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Oratio XXXIII. In quinquies mille homines quinque panibus pastos",
+          "ordoCol": "859",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Oratio XXXIV. In illud: Tu es qui venturus es, an alium expectamus?",
+          "ordoCol": "366",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Oratio XXXV. In publicanum et Pharisaeum",
+          "ordoCol": "374",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Oratio XXXVI. In duos Evangelii caecos",
+          "ordoCol": "383",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Oratio XXXVII. De infantibus in Bethleem ab Herode sublatis",
+          "ordoCol": "387",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Oratio XXXVIII. Contra Judaeos de Salvatoris adventu demonstratio",
+          "ordoCol": "899",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Oratio XXXIX. In sanctissimam Deiparae Annuntiationem",
+          "ordoCol": "426",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Oratio XL. In Transfigurationem Domini et Dei et Salvatoris nostri Jesu Christi",
+          "ordoCol": "451",
+          "colStatus": "ordo-only"
+        }
+      ]
+    },
+    {
+      "author": "BASILIUS SELEUCIENSIS EPISCOPUS",
+      "title": "Oratio in laudem S. Stephani protomartyris (ex editione Francisci Combefisii)",
+      "kind": "work",
+      "elenchusCol": "469",
+      "bodyCol": 462,
+      "bodyLine": 37445,
+      "colStatus": "elenchus-garbled",
+      "greek": "yes",
+      "note": "Elenchus '469' vs closing Ordo 'XLI. Laudatio S. Stephani protomartyris, deque ejus pretiosi corporis inventione. 462' and body head 'ORATIO XLI.' at line 37445 on page 461|462 (header 462 at 37448). Taken as the same oration (Elenchus digit 2->9). The running head reads 'ORATIO XLII' from col 463 to 470, so the body may number the piece XLII; I did not find a separate title block at 469."
+    },
+    {
+      "author": "BASILIUS SELEUCIENSIS EPISCOPUS",
+      "title": "De vita et miraculis beatae Theclae virginis libri duo",
+      "kind": "work",
+      "elenchusCol": "474",
+      "bodyCol": 474,
+      "bodyLine": 38429,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Title block 'BASILII SELEUCIENSIS DE VITA AC MIRACULIS D. THECLAE VIRGINIS MARTYRIS ICONIENSIS LIBRI DUO' at 38429-38441, after the page header 473|474 (OCR '413' and '518' at 38351/38357); Epistola nuncupatoria follows (Ordo 474). Ordo: Liber I 478?, Liber II 562?. Greek text begins on the next pages."
+    },
+    {
+      "author": "BASILIUS SELEUCIENSIS EPISCOPUS",
+      "title": "Scholia in S. Gregorium Nazianzenum (edita inter opera S. Gregorii)",
+      "kind": "crossref",
+      "elenchusCol": "",
+      "bodyCol": null,
+      "bodyLine": null,
+      "colStatus": "body-only",
+      "greek": "unknown",
+      "note": "Printed in another volume (Elenchus says 'edita inter opera S. Gregorii'; no column and no volume number given), not looked for here.",
+      "crossRefVolume": null,
+      "crossRefCol": null
+    },
+    {
+      "author": "EUTHALIUS DIACONUS",
+      "title": "Elenchus Actuum apostolorum",
+      "kind": "work",
+      "elenchusCol": "627",
+      "bodyCol": 627,
+      "bodyLine": 51479,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Body: title block 'EUTHALII DIACONI ... ACTUUM APOSTOLORUM, S. PAULI CATHOLICARUMQUE EPISTOLARUM' with Greek heads at 51479-51508 on page 627|628 (header OCR '621' at 51476, = 627); 'ELENCHUS CAPITUM LIBRI ACTUUM' at 51515. Euthalius's Notitia is at 623-625 (not entered)."
+    },
+    {
+      "author": "EUTHALIUS DIACONUS",
+      "title": "Elenchus septem Epistolarum catholicarum",
+      "kind": "work",
+      "elenchusCol": "666",
+      "bodyCol": 666,
+      "bodyLine": 54707,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Body: Greek heads 'EUTHALIOU EPISKOPOU SOULKES EKTHESIS KEPHALAION TON KATHOLIKON EPTA EPISTOLON' at 54707-54713, Latin 'ELENCHUS CAPITUM SEPTEM EPISTOLARUM CATHOLICARUM' at 54722; page 665|666 (anchor 664 at 54622, OCR '661' = 667 at 54842)."
+    },
+    {
+      "author": "EUTHALIUS DIACONUS",
+      "title": "Elenchus Epistolarum S. Pauli",
+      "kind": "work",
+      "elenchusCol": "694",
+      "bodyCol": 694,
+      "bodyLine": 57043,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Body: Greek head at 57043 on page 694 (anchor 694 at 57040); Latin 'PROLOGUS IN QUATUORDECIM SANCTI PAULI APOSTOLI EPISTOLAS' at 57059."
+    },
+    {
+      "author": "JOANNES CARPATHIUS",
+      "title": "Capitula adhortatoria ad monachos in India constitutos",
+      "kind": "work",
+      "elenchusCol": "191 (Latine); 1837 (Graece)",
+      "bodyCol": 791,
+      "bodyLine": 65568,
+      "colStatus": "elenchus-garbled",
+      "greek": "yes",
+      "note": "Elenchus 'Latino 191, Graece 1837'; Ordo says 'Latine col. 791, Graece col. 1837'. Latin: head 'JOANNIS CARPATHII / CAPITA HORTATORIA' at 65559-65568 after the page header '791' (OCR '191' at 65547) so 191 = 791 (7->1). Greek text in the Addenda: 'JOANNIS CARPATHII CAPITULORUM AD MONACHOS IN INDIA CONSTITUTOS TEXTUS GRAECUS' at line 154430 (before the '1839' header at 154533); Elenchus 1837 consistent; not separately entered. Notitia at 789-790 (line 65451)."
+    },
+    {
+      "author": "EUDOCIA IMPERATRIX AUGUSTA",
+      "title": "Carmen de S. Cypriano Antiocheno",
+      "kind": "work",
+      "elenchusCol": "831",
+      "bodyCol": 831,
+      "bodyLine": 69812,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Greek head 'EUDOKIAS TES BASILISSES PERI TOU AGIOU KYPRIANOU BIBLOS PROTE' at 69812-69816, Latin 'EUDOCIAE AUGUSTAE DE SANCTO CYPRIANO LIBER PRIMUS' at 69825; page 831|832 (header at 69775). Ordo reads 851 (garbled)."
+    },
+    {
+      "author": "AENEAS GAZAEUS",
+      "title": "Theophrastus, sive Dialogus de animarum immortalitate et corporum resurrectione",
+      "kind": "work",
+      "elenchusCol": "872",
+      "bodyCol": 872,
+      "bodyLine": 72872,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Head 'AENEAE GAZAEI' (Greek 'AINEIOU GAZAIOU SOPHISTOU THEOPHRASTOS ... PERI ATHANASIAS PSYCHON KAI ANASTASEOS SOMATON') at 72872-72906; page 871|872 (anchor 871 at 72869, OCR '812' = 872 at 72875). Ordo reads 873."
+    },
+    {
+      "author": "ZACHARIAS MITYLENES EPISCOPUS",
+      "title": "Disputatio de mundi opificio",
+      "kind": "work",
+      "elenchusCol": "1011",
+      "bodyCol": 1011,
+      "bodyLine": 85060,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Greek title on header page '1011 ZACHARIAE MITYLENES EPISCOPI' at 85060 (Greek 'ZACHARIOU SCHOLASTIKOU ... DIALEXIS'); Latin 'DE MUNDI OPIFICIO, Contra philosophos DISPUTATIO' at 85094 on page 1011|1012. Notitiae at 1006-1008 (not entered)."
+    },
+    {
+      "author": "ZACHARIAS MITYLENES EPISCOPUS",
+      "title": "Contra Manichaeos (Disputatio contra ea quae de duobus principiis a Manichaeo quodam scripta)",
+      "kind": "work",
+      "elenchusCol": "1143",
+      "bodyCol": 1143,
+      "bodyLine": 97241,
+      "colStatus": "agree",
+      "greek": "latin-only",
+      "note": "'EJUSDEM ZACHARIAE DISPUTATIO CONTRA EA QUAE DE DUOBUS PRINCIPIIS A MANICHAEO QUODAM SCRIPTA' at 97241 on page 1143|1144 (OCR header '1:13' ... '1141'); the first ~600 lines show Latin only (no Greek printed), as the Greek is lost."
+    },
+    {
+      "author": "ZACHARIAS MITYLENES EPISCOPUS",
+      "title": "Fragmenta historica",
+      "kind": "work",
+      "elenchusCol": "1146",
+      "bodyCol": 1146,
+      "bodyLine": 97342,
+      "colStatus": "agree",
+      "greek": "latin-only",
+      "note": "'ZACHARIAE FRAGMENTA HISTORICA, ex Ang. Mai praefatione' at 97336-97345, page 1145|1146 (OCR '1116' = 1146 at 97339). Latin only (translated from the Syriac). Ordo lists chapters I-XVIII+ with columns (not entered as parts)."
+    },
+    {
+      "author": "GELASIUS CYZICENUS",
+      "title": "Historia concilii Niceni",
+      "kind": "work",
+      "elenchusCol": "1186",
+      "bodyCol": 1186,
+      "bodyLine": 100229,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "'GELASII CYZICENI' head at 100229 after header '1185 HISTORIA CONCILII NICAENI. - MONITUM 1186' at 100210. Greek and Latin."
+    },
+    {
+      "author": "THEOTIMUS JUNIOR TOMITANUS EPISCOPUS",
+      "title": "Epistola ad Leonem imp.",
+      "kind": "work",
+      "elenchusCol": "1359",
+      "bodyCol": 1359,
+      "bodyLine": 115307,
+      "colStatus": "agree",
+      "greek": "latin-only",
+      "note": "'THEOTIMI EPISTOLA AD LEONEM IMP.' head at 115307; OCR '1259' at 115298 and '150' at 115310 = page 1359|1360 (tool anchor 1354 lags). Latin only (the letter survives in Latin)."
+    },
+    {
+      "author": "AMMONIUS PRESBYTER ALEXANDRINUS",
+      "title": "Commentariorum in Vetus et Novum Testamentum fragmenta",
+      "kind": "work",
+      "elenchusCol": "1362 et 1814",
+      "bodyCol": 1362,
+      "bodyLine": 115420,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Body: 'AMMONIUS' notitia head at 115420 on page 1361|1362 (headers 1360 at 115310, 1363 at 115522); the running head 'AMMONII ALEXANDRINI' then runs from 1363 to about 1610 (e.g. Fragmenta in Acta apostolorum at ~1523; Ordo lists Daniel 1565, Matthaeum, Joannem 1591 with garbled numbers). The Elenchus' second column 1814 is not confirmed: 1813-1815 is the Tusculan appendix (Fragmenta historica of the fifth century), no Ammonius there; probably a misprint or garble (1514?). One entry; second column unconfirmed."
+    },
+    {
+      "author": "ANDREAS SAMOSATENSIS",
+      "title": "Epistolae ad synodum Ephesinam spectantes",
+      "kind": "work",
+      "elenchusCol": "1611",
+      "bodyCol": 1611,
+      "bodyLine": 136698,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "'ANDREAE SAMOSATENSIS EPISTOLAE EPHESINAE' at 136698 on page 1611|1612 (header 1611 at 136688). Notitia at 1607-1610 (line 136589)."
+    },
+    {
+      "author": "GENNADIUS PATRIARCHA CP.",
+      "title": "Epistola encyclica ad pontificem Romanum et omnes metropolitanos",
+      "kind": "work",
+      "elenchusCol": "1614",
+      "bodyCol": 1614,
+      "bodyLine": 136899,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Greek head 'GENNADIOU PATRIARCHOU ... ENKYKLIOS EPISTOLE' at 136899-136908, Latin 'GENNADII PATRIARCHAE ... EPISTOLA ENCYCLICA' at 136911-136915; anchor 1614 at 136850."
+    },
+    {
+      "author": "GENNADIUS PATRIARCHA CP.",
+      "title": "Fragmenta dogmatica",
+      "kind": "work",
+      "elenchusCol": "1622",
+      "bodyCol": 1622,
+      "bodyLine": 137500,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "'GENNADII FRAGMENTA DOGMATICA' at 137500, before the 1623 header at 137606, so page 1621|1622 (tool lag shows 1619)."
+    },
+    {
+      "author": "GENNADIUS PATRIARCHA CP.",
+      "title": "Fragmenta commentariorum in Vetus et Novum Testamentum, ex Catenis",
+      "kind": "work",
+      "elenchusCol": "1731",
+      "bodyCol": 1731,
+      "bodyLine": 145700,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "'GENNADII PATRIARCHAE CP. IN EPIST. AD HEBR.' at 145700, anchor 1731 at 145697. The Ordo lists the fragments Genesim 1623(?), Exodum, Psalmos, Romanos, ... Hebraeos 1751(?), garbled; not entered as parts. Elenchus puts the whole run (Genesis 1623 on) under one column, 1731; the body shows the Fragmenta in Genesim already at col 1623 (line 137641)."
+    },
+    {
+      "author": "S. QUINTIANUS EPISCOPUS ASCULANUS",
+      "title": "Epistola ad Petrum Fullonem Antiochiae episcopum",
+      "kind": "work",
+      "elenchusCol": "1734",
+      "bodyCol": 1734,
+      "bodyLine": 145922,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "'SANCTUS QUINTIANUS / S. QUINTIANI EPISTOLA' at 145922-145928 after header 1734 at 145841."
+    },
+    {
+      "author": "S. QUINTIANUS EPISCOPUS ASCULANUS",
+      "title": "Anathematismi duodecim",
+      "kind": "work",
+      "elenchusCol": "1738",
+      "bodyCol": 1738,
+      "bodyLine": 146225,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "'S. QUINTIANI XII ANATHEMATISMI' at 146225 on page 1737|1738 (header 1737 at 146112)."
+    },
+    {
+      "author": "CANDIDUS ISAURUS, historiographus Christianus",
+      "title": "Fragmenta historica",
+      "kind": "work",
+      "elenchusCol": "1742",
+      "bodyCol": 1742,
+      "bodyLine": 146852,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Notitia at 146423 (col ~1737); running head 'EXCERPTA E CANDIDI HISTORIA' at 146852 on page 1741|1742 (OCR '1748' = 1742 at 146855)."
+    },
+    {
+      "author": "ANTIPATER BOSTRENSIS EPISCOPUS",
+      "title": "Homiliae",
+      "kind": "work",
+      "elenchusCol": "1763",
+      "bodyCol": 1763,
+      "bodyLine": 147822,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Head 'ANTIPATRI EPISCOPI BOSTRORUM' + Greek at 147825-147842 after header '1763 ANTIPATRI BOSTRENSIS EPISCOPI 1764' at 147822."
+    },
+    {
+      "author": "ANTIPATER BOSTRENSIS EPISCOPUS",
+      "title": "Fragmenta",
+      "kind": "work",
+      "elenchusCol": "1791",
+      "bodyCol": 1791,
+      "bodyLine": 150101,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "'FRAGMENTA' head at 150101 on page 1791|1792 (header 1791 at 149991, '1794' at 150142)."
+    },
+    {
+      "author": "DALMATIUS MONACHUS",
+      "title": "Epistolae",
+      "kind": "work",
+      "elenchusCol": "1799",
+      "bodyCol": 1797,
+      "bodyLine": 150496,
+      "colStatus": "disagree",
+      "greek": "yes",
+      "note": "Elenchus 1799; the closing Ordo reads Epistolae 1797 (and 'Epistola ad synodum Ephesinam 1797', a second letter 1799). Body: 'DALMATII EPISTOLAE' head at 150496, still before the 1799|1800 page header (OCR '1109'/'1820' at 150549/150555), so on page 1797|1798. I believe 1797 (body + Ordo agree); 1799 is probably the second letter or the page the Elenchus took."
+    },
+    {
+      "author": "DALMATIUS MONACHUS",
+      "title": "Apologia",
+      "kind": "work",
+      "elenchusCol": "1801",
+      "bodyCol": 1801,
+      "bodyLine": 150725,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Greek head 'DALMATIOU APOLOGIA' at 150725, Latin 'APOLOGIA DALMATII' at 150799; page header (OCR 1802) at 150715 = page 1801|1802."
+    },
+    {
+      "author": "TIMOTHEUS BERYTENSIS EPISCOPUS",
+      "title": "Fragmenta",
+      "kind": "work",
+      "elenchusCol": "1803",
+      "bodyCol": 1803,
+      "bodyLine": 150870,
+      "colStatus": "agree",
+      "greek": "latin-only",
+      "note": "'TIMOTHEUS BERYTENSIS / FRAGMENTA' at 150870; page 1803|1804 (OCR '57' at 150864). Fragments are printed in Latin (from Leo Byzantinus' Liber adversus fraudes Apollinaristarum, per its note)."
+    },
+    {
+      "author": "EUSTATHIUS BERYTENSIS EPISCOPUS",
+      "title": "Defensio epistolae Leonis papae contra Timotheum Aelurum",
+      "kind": "work",
+      "elenchusCol": "1803",
+      "bodyCol": 1803,
+      "bodyLine": 150895,
+      "colStatus": "agree",
+      "greek": "latin-only",
+      "note": "'EUSTATHIUS BERYTENSIS EPISCOPUS' at 150895; Apologia sive defensio at 150928 (Latin)."
+    },
+    {
+      "author": "APPENDIX AD SAECULUM V",
+      "title": "Anonymi fragmenta historica, ex editione card. Ang. Maii",
+      "kind": "work",
+      "elenchusCol": "1807",
+      "bodyCol": 1805,
+      "bodyLine": 150966,
+      "colStatus": "disagree",
+      "greek": "yes",
+      "note": "Elenchus 1807 (the Ordo also reads '1507' for 'Fragmenta historica Tusculana IV' and 1805 for Monitum Mai). Body: title block 'APPENDIX AD SAECULUM V / DE FRAGMENTIS HISTORICIS TUSCULANIS' (Maii's Monitum) at 150966, Fragmentum I at 151072, running head header '... APPENDIX AD SAEC. V - FRAGMENTA HISTORICA 1808' at 151045. By the OCR page sequence (1801 at 150715, 1803 at ~150864, next header at 151045) the title block sits on page 1803|1804 or 1805|1806 and Fragmentum I on 1805|1806; page numbers in this stretch are not reliable ('57', '1808'), so I give 1805 and mark disagree. The tool's column map says 1802-1811 here."
+    }
+  ],
+  "problems": [
+    "Elenchus prints columns for every item; each was confirmed in the body. Ordo (raw 156046-156400) used as the cross-check; its digits are heavily garbled.",
+    "Basilius: the Elenchus lists 'Orationes XL' as one item with the first column 27; the Ordo lists 41 numbered orations with columns; XLI (Laudatio S. Stephani) is entered separately, as the Elenchus does. The ordoCol readings in parts are as read, several unreadable ('rcr','rss','$07') and XXXI missing.",
+    "Basilius' Scholia in S. Gregorium Nazianzenum is a crossref to another volume without a column or volume number; crossRefVolume is null.",
+    "Ammonius's second column 1814 not confirmed (see note); Ammonius's commentary actually runs 1362-~1610 in the body.",
+    "Appendix ad saeculum V column: OCR page numbers unreliable at 1803-1809; disagreement with Elenchus 1807 left unsettled (could be 1805-1807).",
+    "Joannes Carpathius Elenchus text 'Latino 191, Graece 1837': 191 = 791 by the body (Ordo says 791).",
+    "Not entered (not in the Elenchus): Basilius' Epistola nuncupatoria (19), Praefatio Dausqueii (22), Notitiae of each author, indices, Notae editorum."
+  ]
+}

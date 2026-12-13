@@ -1,0 +1,329 @@
+{
+  "volume": 33,
+  "source": "archive.org patrologia-volumes 033_djvu.txt",
+  "listSource": "elenchus",
+  "elenchusLines": "261-312",
+  "colMap": "cols 1-1720 (pg-colfind --stats)",
+  "entries": [
+    {
+      "author": "S. CYRILLUS HIEROSOLYMITANUS ARCHIEPISCOPUS",
+      "title": "Catecheses",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 331,
+      "bodyLine": 23074,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Elenchus prints no columns. Title block (Greek TOY EN AGIOIS PATROS HEMON KYRILLOU ... KATECHESEIS; Latin CATECHESES) opens the Procatechesis; page markers (321, 329|330 ... 333) place it at 331|332; Ordo reads 551/$51 (7/3 and 3/5 misreads). Position inferred from marker sequence. Preceded by Praefatio, Vita, Dissertationes, Veterum testimonia, Tituli (editorial, not entered). Parts from the Ordo, columns as read, not body-confirmed; the Ordo's Monitum/Admonitio before each catechesis and 'Ejusdem catechesis exemplar alterum', 'Observatio in Symbolum', 'Symbolum Hierosolymitanum', 'Appendix ad nonam catechesim' omitted from parts.",
+      "parts": [
+        {
+          "title": "Procatechesis, seu praevius catechesibus sermo",
+          "ordoCol": "551",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Catechesis I (prima illuminandorum): introductio iis qui ad baptisma accedunt",
+          "ordoCol": "$69",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Catechesis II: De poenitentia et remissione peccatorum, et de adversario",
+          "ordoCol": "9082",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Catechesis III: De baptismo",
+          "ordoCol": "424",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Catechesis IV: De decem dogmatibus",
+          "ordoCol": "454",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Catechesis V: De fide et Symbolo",
+          "ordoCol": "505",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Catechesis VI: De uno Deo",
+          "ordoCol": "538",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Catechesis VII: De Patre",
+          "ordoCol": "605",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Catechesis VIII: De providentia Dei",
+          "ordoCol": "625",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Catechesis IX: De Deo omnium conditore",
+          "ordoCol": "657",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Catechesis X: De uno Domino Jesu Christo",
+          "ordoCol": "660",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Catechesis XI: De Filio Dei unigenito",
+          "ordoCol": "69t",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Catechesis XII: De Christo incarnato",
+          "ordoCol": "125",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Catechesis XIII: De Christo crucifixo et sepulto",
+          "ordoCol": "113",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Catechesis XIV: De Christi resurrectione",
+          "ordoCol": "825",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Catechesis XV: De secundo Christi adventu",
+          "ordoCol": "870",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Catechesis XVI: De Spiritu sancto I",
+          "ordoCol": "918",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Catechesis XVII: De Spiritu sancto II",
+          "ordoCol": "968",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Catechesis XVIII: De carnis resurrectione",
+          "ordoCol": "1048",
+          "colStatus": "ordo-only"
+        }
+      ]
+    },
+    {
+      "author": "S. CYRILLUS HIEROSOLYMITANUS ARCHIEPISCOPUS",
+      "title": "Catecheses mystagogicae quinque",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 1059,
+      "bodyLine": 81768,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Elenchus prints no columns. Head 'CATECHESES MYSTAGOGICAE QUINQUE / CATECHESIS DECIMA NONA' on page 1059|1060 (Ordo 1059 for the Praeloquium, 1065 for Catechesis XIX proper, with Greek heading KATECHETIKOI LOGOI PENTE on 1065). Parts from the Ordo, as read.",
+      "parts": [
+        {
+          "title": "Catechesis XIX, Mystagogica I: De caeremoniis baptismo praeviis",
+          "ordoCol": "1065",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Catechesis XX, Mystagogica II: De baptismi caeremoniis",
+          "ordoCol": "1078",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Catechesis XXI, Mystagogica III: De sacro chrismate",
+          "ordoCol": "(no column read)",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Catechesis XXII, Mystagogica IV: De corpore et sanguine Domini",
+          "ordoCol": "1091",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Catechesis XXIII, Mystagogica V: De sacra liturgia et communione",
+          "ordoCol": "110",
+          "colStatus": "ordo-only"
+        }
+      ]
+    },
+    {
+      "author": "S. CYRILLUS HIEROSOLYMITANUS ARCHIEPISCOPUS",
+      "title": "Homilia in paralyticum juxta piscinam jacentem",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 1132,
+      "bodyLine": 87101,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Greek head OMILIA EIS TON PARALYTIKON ... and Latin on page 1131|1132 (Ordo reads 11532). An Admonitio on cols ~1126-1131 (line 86939) precedes."
+    },
+    {
+      "author": "S. CYRILLUS HIEROSOLYMITANUS ARCHIEPISCOPUS",
+      "title": "Epistola ad Constantium imperatorem",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 1154,
+      "bodyLine": 88957,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Head (EPISTOLA AD CONSTANTIUM IMPERATOREM, De viso Hierosolymis lucidae crucis signo, with Praeloquium) on page 1153|1154 (Ordo: Monitum 1154). Testimonia veterum de signo crucis follow (Ordo)."
+    },
+    {
+      "author": "S. CYRILLUS HIEROSOLYMITANUS ARCHIEPISCOPUS",
+      "title": "Fragmenta deperditorum S. Cyrilli operum",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 1179,
+      "bodyLine": 90748,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Head on page 1179|1180 (Ordo 1179)."
+    },
+    {
+      "author": "S. CYRILLUS HIEROSOLYMITANUS ARCHIEPISCOPUS",
+      "title": "Opera S. Cyrillo supposita",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 1183,
+      "bodyLine": 90957,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Head (APPENDIX AD OPERA S. CYRILLI / OPERA S. CYRILLO SUPPOSITA) on page 1183|1184; Ordo prints 1185 (within 1 of the page). Contains the Homilia in occursum Domini, the fragment tributed by St Thomas, the Chronologia, spurious Cyril/Julius and Augustine/Cyril letters (Ordo, not parts here: columns not clean)."
+    },
+    {
+      "author": "S. CYRILLUS HIEROSOLYMITANUS ARCHIEPISCOPUS",
+      "title": "Praecedentium editorum praefationes et notae",
+      "kind": "editorial",
+      "elenchusCol": "",
+      "bodyCol": 1211,
+      "bodyLine": 92546,
+      "colStatus": "body-only",
+      "greek": "latin-only",
+      "note": "Head 'EORUM QUI S. CYRILLUM HIEROSOLYMITANUM EDIDERE PRAEFATIONES ET ANIMADVERSIONES SELECTAE' on page 1211|1212 (Ordo 211 = 1211). Includes Grodecius, Milles (to ~col 1272) and the Descriptio basilicae Resurrectionis (line 97090, Ordo 1261)."
+    },
+    {
+      "author": "PETRUS II ALEXANDRINUS EPISCOPUS",
+      "title": "Epistola encyclica",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 1275,
+      "bodyLine": 98292,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Head 'PETRI II EPISCOPI ALEXANDRINI EX EPISTOLA ENCYCLICA' on page 1275|1276 (Ordo 1275). Preceded by Notitia (Ordo 1273, line 98111; editorial, not entered)."
+    },
+    {
+      "author": "PETRUS II ALEXANDRINUS EPISCOPUS",
+      "title": "Fragmenta epistolae ad episcopos Aegyptios fidei causa exsules",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 1291,
+      "bodyLine": 99517,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Head (PETRI II EPISCOPI ALEXANDRINI EPISTOLA AD EPISC. AEGYPT. / EJUSDEM FRAGMENTA) on page 1291|1292 (Ordo 1291)."
+    },
+    {
+      "author": "TIMOTHEUS ALEXANDRINUS EPISCOPUS",
+      "title": "Responsa canonica",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 1295,
+      "bodyLine": 99848,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Head (RESPONSA CANONICA TIMOTHEI SANCTISSIMI EPISCOPI ALEXANDRINI) on page 1295|1296 (Ordo 1295). Notitia (line 99663) and Joannes Grodecius' epistola dedicatoria (Ordo 1293) precede."
+    },
+    {
+      "author": "TIMOTHEUS ALEXANDRINUS EPISCOPUS",
+      "title": "Epistola ad Diodorum Tyrensem",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 1307,
+      "bodyLine": 100871,
+      "colStatus": "body-only",
+      "greek": "latin-only",
+      "note": "Head (TIMOTHEI ALEXANDRINI EPISTOLA AD DIODORUM TYRENSEM EPISCOPUM; from Facundus, Latin) in the foot of page 1307|1308, whose running head already reads EPISTOLA AD DIODORUM (Ordo reads 1208, i.e. about 1308)."
+    },
+    {
+      "author": "APOLLINARIUS LAODICENUS EPISCOPUS",
+      "title": "Interpretatio in Psalmos",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 1313,
+      "bodyLine": 101203,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Head (APOLINARII EPISCOPI LAODICENI INTERPRETATIO IN PSALTEM, Greek metaphrasis with Latin) on page 1313|1314 (Ordo 1513 = 1313). Notitia (Ordo 1515? ~1309, line 100911) precedes."
+    },
+    {
+      "author": "ISAAC EX JUDAEO CHRISTIANUS",
+      "title": "Liber fidei",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 1541,
+      "bodyLine": 120855,
+      "colStatus": "body-only",
+      "greek": "latin-only",
+      "note": "Head (ISAAC EX JUDAEO LIBER FIDEI, De sancta Trinitate et de incarnatione Domini; Latin only) on page 1541|1542 (running head 'LIBER FIDEI' on that page). Ordo reads 1559 (garbled; would be 1539). Notitia on 1537|1538 (Ordo reads 1533)."
+    },
+    {
+      "author": "DIODORUS TARSENSIS",
+      "title": "Fragmenta ex libro De fato",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 1561,
+      "bodyLine": 122332,
+      "colStatus": "body-only",
+      "greek": "latin-only",
+      "note": "Only a one-line pointer in the body: 'Excerpta ex libro Diodori Tarsensis, cui titulus De fato, exstant in Bibliotheca Photii: cod. ccxxiii', on page 1561|1562, just before Fragmenta ex Catenis; no fragment text printed. Ordo reads 4539 (garbled), listed before the Synusiastas fragments. Position here is the only match found, not confident that it is the item the Elenchus means."
+    },
+    {
+      "author": "DIODORUS TARSENSIS",
+      "title": "Fragmenta ex libro contra Synusiastas",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 1559,
+      "bodyLine": 122137,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Head 'Diodori, ex libro primo contra Synusiastas' (Greek and Latin) on page 1559|1560 (Ordo reads {559). Preceded by Notitia, Notitia altera and Garnerius' Excerptum (editorial, not entered)."
+    },
+    {
+      "author": "DIODORUS TARSENSIS",
+      "title": "Fragmenta ex Catenis",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 1561,
+      "bodyLine": 122336,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Head FRAGMENTA EX CATENIS (in Genesin, Exodum, Deuteronomium, Judices, Regum, Psalmos ...) on page 1561|1562 (Ordo 1561)."
+    },
+    {
+      "author": "DIODORUS TARSENSIS",
+      "title": "Addenda ad Apollinarium",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 1627,
+      "bodyLine": 127224,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Head ADDENDA on page 1627|1628 (running head 'ADDENDA' 1627-1631); Ordo reads 1621 (7 read as 1) and adds 'Epistola nuncupatoria ad ejus Metaphrasin in Psalmos'. Elenchus title 'Addenda ad Apollinarium'."
+    }
+  ],
+  "problems": [
+    "Elenchus prints NO columns (only a lone 'col.' header), so every entry is body-only; columns were confirmed in the body and checked against the closing Ordo rerum, whose digits are heavily garbled.",
+    "Cyril's Catecheses position (331) is inferred from page-marker sequence (321 ... 329|330 ... 333) and the Ordo (reads 551), because markers on those pages are partly lost.",
+    "Items the Elenchus omits and the Ordo lists, treated as editorial and not entered: Praefatio (col 9), Vita/Dissertationes on Cyril (cols ~29-295), Veterum testimonia de S. Cyrillo (295), Tituli catecheseon (321), the Notitiae for Petrus II (1273), Timotheus (1293), Apollinarius, Isaac, Diodorus (+ Notitia altera), Grodecius' dedication, indices (Index rerum, Index in Cyrillum, cols ~1629-1720).",
+    "Diodorus 'Fragmenta ex libro De fato' exists only as a pointer to Photius cod. 223 at col 1561; no fragment text.",
+    "Isaac Liber fidei: body col 1541 vs Ordo 1559; Apollinarius and Isaac Notitiae not entered.",
+    "Not essentially one work: the volume is Cyril of Jerusalem (cols ~9-1272, mostly the Catecheses) plus a set of short Alexandrian/Antiochene authors.",
+    "Greek and Latin share column numbers in this volume (parallel columns); greek=yes where the body shows Greek."
+  ]
+}

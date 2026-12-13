@@ -1,0 +1,540 @@
+{
+ "volume": 26,
+ "source": "archive.org patrologia-volumes 026_djvu.txt",
+ "listSource": "elenchus",
+ "elenchusLines": "457-539",
+ "colMap": "cols 1–1534 (pg-colfind --stats)",
+ "entries": [
+  {
+   "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "Orationes adversus Arianos",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 12,
+   "bodyLine": 654,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Section head 'OPERA HISTORICA ET DOGMATICA'. Elenchus column not printed in the detached block. Ordo reads Admonitio 9, Oratio prima 12; Greek head line 654 and 'Oratio prima' line 672 sit on page 11|12. Ordo does not give readable columns for Orationes II-IV, so no parts."
+  },
+  {
+   "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "Epistolae ad Serapionem",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 525,
+   "bodyLine": 44314,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Mapping of the detached Elenchus column block is inferred (see problems). Entry begins at the Monitum (page 525|526). Ordo reads Epistola I as '930' (530 likely); the head of Epistola I at line 44438 sits a few columns on. Parts from the Ordo as read, not body-confirmed.",
+   "parts": [
+    {
+     "title": "Epistola I (contra illos qui blasphemant et dicunt Spiritum sanctum rem creatam esse)",
+     "ordoCol": "930 (read)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epistola II (Adversus eos qui Filium rem creatam contendunt)",
+     "ordoCol": "608",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epistola III (De Spiritu sancto)",
+     "ordoCol": "624",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epistola IV (De Spiritu sancto)",
+     "ordoCol": "658",
+     "colStatus": "ordo-only"
+    }
+   ]
+  },
+  {
+   "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "Epistola de synodis Arimini in Italia et Seleuciae in Isauria celebratis",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 681,
+   "bodyLine": 56851,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Ordo 681; Monitum at col 677 (line 56701); head line 56851 follows page 679|680 and a page-number line misread '651'."
+  },
+  {
+   "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "Tomus ad Antiochenos",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 796,
+   "bodyLine": 66067,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Mapping of the detached Elenchus column block is inferred (see problems). Ordo number for this item lost in the OCR; Monitum 793|794 (line 65979); Greek head 'Alexandrini ad Antiochenos' at line 66067 under anchor 796."
+  },
+  {
+   "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "Epistola ad Jovianum imp.",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 813,
+   "bodyLine": 67451,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Mapping of the detached Elenchus column block is inferred (see problems). Ordo reads 815 (Monitum 811); the Greek head (line 67451) sits on page 813|814, two columns before the Ordo number. Body settles to 813.",
+   "ordoCol": "815"
+  },
+  {
+   "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "Vita S. Antonii",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 835,
+   "bodyLine": 68723,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Mapping of the detached Elenchus column block is inferred (see problems). Ordo reads 855 (garbled: Monitum 823, Vita et conversatio at 835 in body); head 'VITA ET CONVERSATIO' line 68723 under anchor 835. Monitum at ~823 (line 68281).",
+   "ordoCol": "855 (read)"
+  },
+  {
+   "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "Epistolae duae ad Orsisium",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 977,
+   "bodyLine": 78608,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Mapping of the detached Elenchus column block is inferred (see problems). Monitum on page 977|978 (line 78608); Ordo reads 978 for Epistola I and II.",
+   "ordoCol": "978"
+  },
+  {
+   "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "Narratio Athanasii ad Ammonium episc. et alios de fuga sua sub Juliano",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 980,
+   "bodyLine": 78820,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Mapping of the detached Elenchus column block is inferred (see problems). Ordo 980.",
+   "ordoCol": "980"
+  },
+  {
+   "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "Liber de incarnatione Verbi Dei et contra Arianos",
+   "kind": "work",
+   "elenchusCol": "989",
+   "bodyCol": 984,
+   "bodyLine": 79060,
+   "colStatus": "elenchus-garbled",
+   "greek": "yes",
+   "note": "Mapping of the detached Elenchus column block is inferred (see problems). Detached block reads 989; Ordo 984; head line 79060 under anchor 984 (Admonitio at 982, line 78893). 989 falls inside this same work, so I believe 984.",
+   "ordoCol": "984"
+  },
+  {
+   "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "Epistola ad Afros",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1029,
+   "bodyLine": 82796,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Mapping of the detached Elenchus column block is inferred (see problems). Ordo 1029; Monitum at 1027 (line 82760) is the earlier page; Ordo reads 1047 for the next Monitum.",
+   "ordoCol": "1029"
+  },
+  {
+   "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "Epistola ad Epictetum",
+   "kind": "work",
+   "elenchusCol": "1049",
+   "bodyCol": 1049,
+   "bodyLine": 84327,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Mapping of the detached Elenchus column block is inferred (see problems). Running head reads '1019 EPISTOLA AD EPICTETUM 4050' (= 1049|1050).",
+   "ordoCol": "1019 (read)"
+  },
+  {
+   "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "Epistola ad Adelphium",
+   "kind": "work",
+   "elenchusCol": "1071",
+   "bodyCol": 1071,
+   "bodyLine": 86017,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Mapping of the detached Elenchus column block is inferred (see problems). Greek-and-Latin head at line 86017 on page 1071|1072 (page numbers read '101'/'1073' after the OCR misread 1070); Admonitio at 1069 (line 85866).",
+   "ordoCol": "1071"
+  },
+  {
+   "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "Epistola ad Maximum philosophum",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1085,
+   "bodyLine": 87010,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Mapping of the detached Elenchus column block is inferred (see problems). Running head '1685 EPISTOLA AD MAXIMUM PHILOSOPHUM 1036' (= 1085|1086); Ordo 1085.",
+   "ordoCol": "1085"
+  },
+  {
+   "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "De incarnatione Domini nostri Jesu Christi contra Apollinarium",
+   "kind": "work",
+   "elenchusCol": "1093",
+   "bodyCol": 1093,
+   "bodyLine": 87443,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Mapping of the detached Elenchus column block is inferred (see problems). Libri I-II; Ordo 1093 (read '093'), Liber primus 1095, Liber secundus 1131; Admonitio 1091. Head line 87443 on page 1093|1094.",
+   "ordoCol": "093 (read)",
+   "parts": [
+    {
+     "title": "Liber primus",
+     "ordoCol": "1095",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Liber secundus",
+     "ordoCol": "1131",
+     "colStatus": "ordo-only"
+    }
+   ]
+  },
+  {
+   "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "Epistolae duae ad Amunem monachum",
+   "kind": "work",
+   "elenchusCol": "1169",
+   "bodyCol": 1169,
+   "bodyLine": 93351,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Mapping of the detached Elenchus column block is inferred (see problems). Epistola I 1169, 'ad eumdem Amunem' 1175 (Ordo).",
+   "ordoCol": "1169"
+  },
+  {
+   "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "Epistola ad Rufinianum",
+   "kind": "work",
+   "elenchusCol": "1179",
+   "bodyCol": 1180,
+   "bodyLine": 94137,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Mapping of the detached Elenchus column block is inferred (see problems). Head line 94137 under anchor 1180; Ordo 1179.",
+   "ordoCol": "1179"
+  },
+  {
+   "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "Epistolae duae ad Luciferum",
+   "kind": "work",
+   "elenchusCol": "1181",
+   "bodyCol": 1181,
+   "bodyLine": 94281,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Mapping of the detached Elenchus column block is inferred (see problems). Monitum in duas epistolas at line 94376.",
+   "ordoCol": "1181"
+  },
+  {
+   "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "Epistola ad monachos",
+   "kind": "work",
+   "elenchusCol": "1185",
+   "bodyCol": 1185,
+   "bodyLine": 94565,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Mapping of the detached Elenchus column block is inferred (see problems). Running head 'EPISTOLA AD MONACHOS' at line 94565 (page 1185|1186); Monitum at line 94644; Greek and Latin text follow.",
+   "ordoCol": "1185"
+  },
+  {
+   "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "Liber de Trinitate et Spiritu sancto",
+   "kind": "work",
+   "elenchusCol": "1191",
+   "bodyCol": 1191,
+   "bodyLine": 94939,
+   "colStatus": "agree",
+   "greek": "latin-only",
+   "note": "Mapping of the detached Elenchus column block is inferred (see problems). Monitum at 1189|1190 (line 94815); Liber head line 94939. Body shows Latin only.",
+   "ordoCol": "1191"
+  },
+  {
+   "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "Fragmenta varia",
+   "kind": "work",
+   "elenchusCol": "1217",
+   "bodyCol": 1217,
+   "bodyLine": 97073,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Mapping of the detached Elenchus column block is inferred (see problems). Admonitio at line 97073 (OCR anchor 1218, running head 'FRAGMENTA VARIA' first prints at 1221). Sub-pieces as read from Ordo.",
+   "ordoCol": "1917 (read)",
+   "parts": [
+    {
+     "title": "Fragmentum interpretationis in Symbolum",
+     "ordoCol": "4231 (read)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Alia fragmenta a Felckmanno deprompta",
+     "ordoCol": "1237",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Fragmentum ex interpretatione in Matthaeum",
+     "ordoCol": "1251",
+     "colStatus": "ordo-only"
+    }
+   ]
+  },
+  {
+   "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "Sermo major de fide",
+   "kind": "work",
+   "elenchusCol": "1262",
+   "bodyCol": 1262,
+   "bodyLine": 99857,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Mapping of the detached Elenchus column block is inferred (see problems). Monitum line 99857 (page number misread '1953'); text line 100024 (anchor 1264). Ordo 1262.",
+   "ordoCol": "1262"
+  },
+  {
+   "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "Fragmenta et sermones",
+   "kind": "work",
+   "elenchusCol": "1293",
+   "bodyCol": 1293,
+   "bodyLine": 102205,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Mapping of the detached Elenchus column block is inferred (see problems). Running head '1293 FRAGMENTA VARIA 1294' at line 102205; Monitum in duo fragmenta historica at line 102217. Sub-pieces from the Ordo as read.",
+   "ordoCol": "1295 (Fragmenta duo historica; read '1995')",
+   "parts": [
+    {
+     "title": "Fragmenta duo historica",
+     "ordoCol": "1995 (read)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo de patientia",
+     "ordoCol": "1396 (read)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo in Ramos palmarum",
+     "ordoCol": "1210 (read)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Fragmentum contra Macedonianos",
+     "ordoCol": "1515 (read)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Fragmenta contra Novatianos",
+     "ordoCol": "1515 (read)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Fragmentum de amuletis",
+     "ordoCol": "4319 (read)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Fragmenta quaedam alia",
+     "ordoCol": "1535 (read)",
+     "colStatus": "ordo-only"
+    }
+   ]
+  },
+  {
+   "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "Opusculum de azymis",
+   "kind": "work",
+   "elenchusCol": "1327",
+   "bodyCol": 1327,
+   "bodyLine": 104686,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Mapping of the detached Elenchus column block is inferred (see problems). Marked * (first time among Athanasius' works). Monitum line 104686, running head 'S. ATHANASII ... 1328'; Ordo reads 4377.",
+   "ordoCol": "4377 (read)"
+  },
+  {
+   "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "Epistolae heortasticae",
+   "kind": "work",
+   "elenchusCol": "1339",
+   "bodyCol": 1339,
+   "bodyLine": 105485,
+   "colStatus": "agree",
+   "greek": "latin-only",
+   "note": "Mapping of the detached Elenchus column block is inferred (see problems). Marked * (first time). Title page line 105485 (running head page number read '4559' = 1339|1340); Body shows Latin only. Parts as read from the Ordo (digits heavily garbled).",
+   "ordoCol": "1539 (read)",
+   "parts": [
+    {
+     "title": "Praefatio",
+     "ordoCol": "1559 (read)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Chronicon praevium",
+     "ordoCol": "1331 (read)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epistola I (De jejunio, tuba et festis)",
+     "ordoCol": "1560 (read)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epistola II",
+     "ordoCol": "1566 (read)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epistola III",
+     "ordoCol": "1311 (read)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epistola IV",
+     "ordoCol": "137 (read)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epistola V",
+     "ordoCol": "1579 (read)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epistola VI",
+     "ordoCol": "1385 (read)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epistola VII",
+     "ordoCol": "1589 (read)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epistola X",
+     "ordoCol": "1597 (read)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epistola XI",
+     "ordoCol": "1403 (read)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epistola XII ad Serapionem Thmueos episcopum",
+     "ordoCol": "1413 (read)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epistola XIV",
+     "ordoCol": "1419 (read)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epistola XVII",
+     "ordoCol": "1422 (read)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epistola XVIII",
+     "ordoCol": "1423 (read)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epistola XIX",
+     "ordoCol": "1425 (read)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epistola XX",
+     "ordoCol": "1431 (read)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Ex vicesima secunda festali",
+     "ordoCol": "1451 (read)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Ex vicesima quarta",
+     "ordoCol": "1155 (read)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Ex vicesima septima",
+     "ordoCol": "1455",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Ex vicesima octava",
+     "ordoCol": "1455",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Ex vicesima nona",
+     "ordoCol": "1455",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Ex epistola tricesima nona",
+     "ordoCol": "1455",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Ex quadragesima",
+     "ordoCol": "1459",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Ex quadragesima secunda",
+     "ordoCol": "1459",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Ex quadragesima tertia",
+     "ordoCol": "1439 (read)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Ex quadragesima quarta",
+     "ordoCol": "1441",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Ex quadragesima quinta",
+     "ordoCol": "1441",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Chronicon acephalum",
+     "ordoCol": "1445",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Syllabus codicum, cum variis lectionibus omissis",
+     "ordoCol": "1449",
+     "colStatus": "ordo-only"
+    }
+   ]
+  }
+ ],
+ "problems": [
+  "The Elenchus prints a detached block of only 14 column numbers (989, 1049, 1071, 1093, 1169, 1179, 1181, 1185, 1191, 1217, 1262, 1293, 1327, 1339) against 24 titles. I assigned them from the end of the list backwards and checked each against the body; the first (989) lines up with the Liber de incarnatione (984). Items with no assigned number are Afros, Maximum and everything before it (except Epictetum/Adelphium); this mapping is inferred.",
+  "Elenchus section heading 'OPERA HISTORICA ET DOGMATICA' has no column (noted on the first entry). Asterisked titles (* de azymis, * heortasticae) are marked in the Elenchus as appearing for the first time among Athanasius' works.",
+  "Editorial matter in the Ordo not entered: Admonitio and Monita to each work, Vetera monumenta (Ordo 1331ff, body line 104980), Index rerum analyticus, Syllabus codicum; 'Vetera monumenta' might arguably be a work and was not entered because the Elenchus omits it.",
+  "Chain anchors lag or are misread in many places (e.g. cols 1070-1073, 1186-1194, 1337-1377); for each entry I read running-head page numbers to settle the column, but a few ('4559', '1953') are OCR misreads settled by sequence.",
+  "PG 026 is Athanasius vol. 2 (Elenchus header reads 'TOMO XXV!' for XXVI). The volume is essentially ONE author's work, but it comprises about 24 separate works (an Athanasian opera collection), not a single work."
+ ]
+}

@@ -1,0 +1,81 @@
+{
+  "volume": 17,
+  "source": "archive.org patrologia-volumes 017_djvu.txt",
+  "listSource": "elenchus",
+  "elenchusLines": "246-285",
+  "colMap": "cols 1–1555 (pg-colfind --stats)",
+  "entries": [
+    {
+      "author": "ORIGENES",
+      "title": "Supplementum ad Origenis Exegetica",
+      "kind": "work",
+      "elenchusCol": "9",
+      "bodyCol": 9,
+      "bodyLine": 274,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Elenchus prints 'Col. 9'; Ordo gives Monitum 9. Contents (Ordo): Adnotationes in Genesim 11, Exodum, Leviticum, Numeros, Deuteronomium, Jesum, Judices, I-II Regum; Excerpta in Psalmos 106; Fragmenta in Proverbia; Scholia in Canticum, Mattheum, Lucam, I Joannis; Commentarius in Job is separate. Catena fragments, Greek and Latin; body line is the title block ahead of the Monitum, since the OCR column map starts only at col 11."
+    },
+    {
+      "author": "SPURIA",
+      "title": "Commentarius Anonymi in Job",
+      "kind": "work",
+      "elenchusCol": "371",
+      "bodyCol": 371,
+      "bodyLine": 30195,
+      "colStatus": "agree",
+      "greek": "latin-only",
+      "note": "Latin only (Ruzi edition); prologus interpretis and argumentum precede Lib. I."
+    },
+    {
+      "author": "SCRIPTA AD ORIGENEM SPECTANTIA",
+      "title": "Apologia S. Pamphili pro Origene",
+      "kind": "work",
+      "elenchusCol": "511",
+      "bodyCol": 521,
+      "bodyLine": 40940,
+      "colStatus": "elenchus-garbled",
+      "greek": "latin-only",
+      "note": "Elenchus reads 511, which falls inside the Job commentary (Lib. III runs cols 509-520); Ordo prints 521 and the body head (OPERA AD ORIGENEM SPECTANTIA / ADMONITIO / Apologia pro Origene Monitum) sits on the page headed 521. Rufinus's Latin version; preceded by editorial Monitum and Praefatio Rufini."
+    },
+    {
+      "author": "SCRIPTA AD ORIGENEM SPECTANTIA",
+      "title": "Rufini liber de adulteratione librorum Origenis",
+      "kind": "work",
+      "elenchusCol": "615",
+      "bodyCol": 615,
+      "bodyLine": 48423,
+      "colStatus": "agree",
+      "greek": "latin-only",
+      "note": "Follows Rufini epilogus in Apologeticum (line 48414, same col)."
+    },
+    {
+      "author": "SCRIPTA AD ORIGENEM SPECTANTIA",
+      "title": "P. Danielis Huetii Origeniana",
+      "kind": "work",
+      "elenchusCol": "633",
+      "bodyCol": 633,
+      "bodyLine": 49900,
+      "colStatus": "agree",
+      "greek": "latin-only",
+      "note": "Page numbers near the head are garbled (running head OCR 673 for 633). Greek only in quotations. A cross-reference to Gregory Thaumaturgus, Panegyrica oratio in Origenem (Vide tom. X) is printed just before the head and is not in the Elenchus."
+    },
+    {
+      "author": "SCRIPTA AD ORIGENEM SPECTANTIA",
+      "title": "Excerptum ex Georgii Bulli presbyteri Anglicani Defensione Fidei Nicaenae",
+      "kind": "work",
+      "elenchusCol": "1285",
+      "bodyCol": 1285,
+      "bodyLine": 99606,
+      "colStatus": "agree",
+      "greek": "latin-only",
+      "note": ""
+    }
+  ],
+  "problems": [
+    "Elenchus is short (6 items); Ordo Rerum lists many sub-items (Adnotationes etc.) under the Supplementum, not entered as separate entries.",
+    "Supplementum body line 274 is the title block before the Monitum; the column map has no anchor before col 11 so col 9 rests on the Elenchus 'Col. 9' and the Ordo's Monitum 9.",
+    "Greek is a minority: only the Supplementum prints Greek, the rest is Latin-only.",
+    "Volume is NOT one work: a Greek catena supplement to Origen's exegesis plus a spurious Job commentary and four pieces about Origen (Pamphilus/Rufinus Apologia, adulteration, Huet, Bull)."
+  ]
+}

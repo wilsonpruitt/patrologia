@@ -1,0 +1,143 @@
+{
+ "volume": 78,
+ "source": "archive.org patrologia-volumes 078_djvu.txt",
+ "listSource": "elenchus",
+ "elenchusLines": "537-574 (cut complete; heading misprinted 'TOMO LXXVI'); Ordo 146949-147009 used as cross-check",
+ "colMap": "cols 1-1783 (pg-colfind --stats; cols 1-14 unreliable)",
+ "entries": [
+  {
+   "author": "S. ISIDORUS PELUSIOTA",
+   "title": "De Isidori Pelusiotae vita, scriptis et doctrina commentatio historica theologica (Hermannus Agatho Niemeyerus)",
+   "kind": "editorial",
+   "elenchusCol": "9",
+   "bodyCol": 9,
+   "bodyLine": 575,
+   "colStatus": "agree",
+   "greek": "latin-only",
+   "note": "Title page (Halle, 1825) at lines 575-594, Praefatio from 595; Pars prima (Vita) page header '15 COMMENTATIONIS PARS I' at line 788 agrees with Ordo 15. The OCR page map is unreliable for cols 1-14 (running heads misread, e.g. '1 DE ISIDORO PELUSIOTA COMMENTATIO 43' at line 638), so col 9 is not read from a page number: it rests on Elenchus 9 = Ordo 9 and the work being the first text after the Elenchus.",
+   "parts": [
+    {
+     "title": "Praefatio",
+     "ordoCol": "9",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Pars prima. Vita S. Isidori",
+     "ordoCol": "15",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Pars secunda. De scriptis S. Isidori",
+     "ordoCol": "51",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Pars tertia. S. Isidori doctrina",
+     "ordoCol": "61",
+     "colStatus": "ordo-only"
+    }
+   ]
+  },
+  {
+   "author": "S. ISIDORUS PELUSIOTA",
+   "title": "Prolegomena editioni Parisinae Epistolarum S. Isidori praefixa",
+   "kind": "editorial",
+   "elenchusCol": "103",
+   "bodyCol": 103,
+   "bodyLine": 8085,
+   "colStatus": "agree",
+   "greek": "latin-only",
+   "note": "Page header '103 PROLEGOMENA EDIT. PARIS. 104' at line 8082; title block 'PROLEGOMENA PRAEFIXA EDITIONI PARISINAE ANNI MDCXXXVIII' at 8085-8088. Ordo prints 'Prolegomena editionis Parisiensis 105' (the Elenchus and body say 103). Includes Elogia veterum de S. Isidoro (Ordo 114, not in Elenchus)."
+  },
+  {
+   "author": "S. ISIDORUS PELUSIOTA",
+   "title": "Argumenta Epistolarum S. Isidori",
+   "kind": "editorial",
+   "elenchusCol": "119",
+   "bodyCol": 119,
+   "bodyLine": 8736,
+   "colStatus": "agree",
+   "greek": "latin-only",
+   "note": "Head 'ARGUMENTA EPISTOLARUM S. ISIDORI PELUSIOTAE, breviter comprehensa descriptaque a C. Rittershusio' at line 8736; page header '119 PROLEGOMENA EDIT. PARIS.' at line 8699 (the head follows it, on page 119-120). Latin summaries with Greek terms."
+  },
+  {
+   "author": "S. ISIDORUS PELUSIOTA",
+   "title": "Petri Possini Praefatio ad Lectorem philisidorum",
+   "kind": "editorial",
+   "elenchusCol": "I 178",
+   "bodyCol": 178,
+   "bodyLine": 15399,
+   "colStatus": "agree",
+   "greek": "latin-only",
+   "note": "Elenchus reads 'I 178' (stray 'I' before the number; 178 read). Body: preface 'Philisidoro suo Petrus Possinus e Soc. Jesu S. D.' at line 15399, after the page header '177 EPISTOLARUM LIB. I 178' at line 15321 and before page 179 (line 15434); so it is on col 177-178, at the foot of the title page of the Epistolae. Ordo lists no separate Possinus entry."
+  },
+  {
+   "author": "S. ISIDORUS PELUSIOTA",
+   "title": "S. Isidori Epistolae (libri quinque)",
+   "kind": "work",
+   "elenchusCol": "ibid.",
+   "bodyCol": 178,
+   "bodyLine": 15324,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Elenchus gives 'ibid.' (same column as the preceding Possinus preface, 178). Greek title 'TOU EN AGIOIS PATROS HEMON ISIDOROU TOU PELOUSIOTOU EPISTOLON BIBLIA PENTE' at line 15324-15331, Latin 'EPISTOLARUM LIBRI QUINQUE' at 15335; running head '177 EPISTOLARUM LIB. I - EPIST. I. 178'. Ordo: 'Epistolarum libri quinque 178; Liber primus 175' (175 = the Index scholiorum page before). Greek and Latin side by side.",
+   "parts": [
+    {
+     "title": "Liber primus (epistolae 500)",
+     "ordoCol": "175 (as read; head at 177-178)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Liber secundus",
+     "ordoCol": "i55",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Liber tertius (415 epistolae)",
+     "ordoCol": "12",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Liber quartus (270 epistolae)",
+     "ordoCol": "ped",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Liber quartus [sic, = quintus] qui continet epistolas",
+     "ordoCol": "S69",
+     "colStatus": "ordo-only"
+    }
+   ]
+  },
+  {
+   "author": "S. ISIDORUS PELUSIOTA",
+   "title": "Index eorum ad quos scripsit Isidorus",
+   "kind": "editorial",
+   "elenchusCol": "(Vide ad calcem voluminis)",
+   "bodyCol": 1701,
+   "bodyLine": 136519,
+   "colStatus": "body-only",
+   "greek": "latin-only",
+   "note": "Elenchus gives no column ('Vide ad calcem voluminis'; same volume, not a crossref). Body: 'INDICES' at line 136471, 'CATALOGUS EORUM AD QUOS SCRIPSIT ISIDORUS PELUSIOTA' at line 136519, after chain 1701 (line 136468). Ordo: 'Catalogus eorum ad quos scripsit S. Isidorus 17062' (read as 1701 plus a stray digit). Index analyticus (Ordo 1709, body 1710 at line 137950) is not in the Elenchus."
+  },
+  {
+   "author": "S. ZOSIMUS ABBAS",
+   "title": "Alloquia ex Petri Possini Thesauro ascetico",
+   "kind": "work",
+   "elenchusCol": "1679",
+   "bodyCol": 1679,
+   "bodyLine": 135135,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Page header '1679 ZOSIMAE ABBATIS 1680' at line 135073; Greek head 'TOU MAKARIOU ABBA ZOSIMA DIALOGISMOI' at line 135135, Latin 'B. ABBATIS ZOSIMAE ALLOQUIA' at 135139; a Notitia (page 1677-1678, line 134992) precedes it. Greek and Latin side by side."
+  }
+ ],
+ "problems": [
+  "Niemeyer's Commentatio: col 9 inferred, not read from a page number (OCR map for cols 1-14 is garbled).",
+  "Elenchus heading is misprinted 'IN HOC TOMO LXXVI' in the OCR and the print; the volume is 78.",
+  "Ordo prints Prolegomena at 105; Elenchus and body say 103 (Elenchus followed).",
+  "Epistolae: the Ordo's per-book columns are largely garbled ('i55', '12', 'ped', 'S69'), so the parts carry only what was read; the Ordo's own 'Liber quartus' appears twice (second is evidently Liber quintus).",
+  "Ordo-listed apparatus not entered (not in Elenchus, editorial): Elogia veterum de S. Isidoro (114), Index scholiorum (body 175), Notitia before Zosimus (1677), Index analyticus rerum (1709/1710).",
+  "Volume is essentially ONE work: Isidore of Pelusium's Epistolae (five books, ~2000 letters) with its editorial apparatus, plus the short Alloquia of Zosimus (Greek+Latin, cols 1679-~1700) as a second, small item."
+ ]
+}

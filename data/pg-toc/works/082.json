@@ -1,0 +1,70 @@
+{
+  "volume": 82,
+  "source": "archive.org patrologia-volumes 082_djvu.txt",
+  "listSource": "elenchus",
+  "elenchusLines": "669-926 (list proper is lines ~672-688; remainder is Noesselt's Praefatio)",
+  "colMap": "cols 1–1620 (pg-colfind --stats)",
+  "entries": [
+    {
+      "author": "THEODORETUS, CYRENSIS EPISCOPUS",
+      "title": "Commentarius in omnes sancti Pauli Epistolas",
+      "kind": "work",
+      "elenchusCol": "3k",
+      "bodyCol": 35,
+      "bodyLine": 1725,
+      "colStatus": "elenchus-garbled",
+      "greek": "yes",
+      "note": "Elenchus OCR reads 'col. 3k' (second character unreadable). OCR shows the title block (Greek head 'ERMENEIA TON IA EPISTOLON TOU AGIOU APOSTOLOU PAULOU', then 'B. THEODORETI INTERPRETATIO XIV EPISTOLARUM SANCTI PAULI APOSTOLI') on the page after '33 PREFATIO 34' and before '37 PREF. IN EPISTOLAS PAULI', i.e. page 35/36. Preceded by editorial prefaces (Noesselt Praefatio col 9, Ordo editionis 23, Hervetus preface, Theodoreti testimonia ~33). Runs to col ~878; Epistola ad Philemonem ends there."
+    },
+    {
+      "author": "THEODORETUS, CYRENSIS EPISCOPUS",
+      "title": "Historia ecclesiastica",
+      "kind": "work",
+      "elenchusCol": "879",
+      "bodyCol": 879,
+      "bodyLine": 68141,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "OCR page header before the title block reads '878 ... %8)' (misread of 879/880). Title 'B. THEODORETI EPISCOPI CYRENSIS HISTORIA ECCLESIASTICA' then 'Testimonia de Theodoreti Historia ecclesiastica' (Ordo 879), Praefatio 882, Liber primus 883. Greek and Latin side by side in the body."
+    },
+    {
+      "author": "THEODORETUS, CYRENSIS EPISCOPUS",
+      "title": "Historia religiosa",
+      "kind": "work",
+      "elenchusCol": "1279",
+      "bodyCol": 1279,
+      "bodyLine": 99021,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Head 'BEATI THEODORETI ... PHILOTHEUS ... RELIGIOSA HISTORIA' on the page whose header chains to 1279; Greek and Latin in body."
+    },
+    {
+      "author": "THEODORETUS, CYRENSIS EPISCOPUS",
+      "title": "Oratio de divina et sancta charitate",
+      "kind": "work",
+      "elenchusCol": "1498",
+      "bodyCol": 1497,
+      "bodyLine": 115163,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Running head 'ORATIO DE DIVINA CHARITATE', page number OCR '1491' (= 1497), Greek head 'LOGOS PERI TES THEIAS KAI AGIAS AGAPES' on the 1497/1498 page; Elenchus 1498 within the page's two columns."
+    },
+    {
+      "author": "THEODORETUS, CYRENSIS EPISCOPUS",
+      "title": "Henrici Valesii notae ad Historiam ecclesiasticam Theodoreti",
+      "kind": "editorial",
+      "elenchusCol": "1521",
+      "bodyCol": 1521,
+      "bodyLine": 116922,
+      "colStatus": "agree",
+      "greek": "latin-only",
+      "note": "Head 'HENRICI VALESII ANNOTATIONES IN LIBRUM PRIMUM HISTORIAE ECCLESIASTICAE THEODORETI' on the 1521/1522 page, sharing it with the end of the Oratio. Latin commentary with Greek quotations embedded, not parallel Greek text."
+    }
+  ],
+  "problems": [
+    "Elenchus list has five items only. Editorial matter listed in the closing Ordo Rerum but not in the Elenchus is not entered: Noesselt's Praefatio (col 9), Ordo editionis Sirmondi et novae (23), Prefatio Gentiani Herveti, Testimonia de Historia ecclesiastica (879) and Testimonia de Historia religiosa (~1281).",
+    "Volume is essentially Theodoret's Commentarius in Paulum (Interpretatio of the 14 Epistles; Ordo lists them separately from col 43) plus the Historia ecclesiastica, Historia religiosa (Philotheus) and one oration; four works plus Valesius's notes. It is not ONE work.",
+    "pg-colfind col map is unreliable around 876-889 (lost page numbers); settled with --near and OCR page headers.",
+    "OCR duplicates part of the prefatory pages (Noesselt preface repeats around OCR lines 700-900 area, labelled pages 11/12 and 12/13); first occurrences used."
+  ]
+}

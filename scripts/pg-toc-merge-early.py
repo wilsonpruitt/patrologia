@@ -11,7 +11,6 @@ head, keep = None, []
 with TSV.open() as f:
     rd = list(csv.reader(f, delimiter="\t"))
 head, body = rd[0], rd[1:]
-body = [r for r in body if not (r[0].isdigit() and int(r[0]) < 100)]
 new = []
 for p in sorted((ROOT / "data/pg-toc/works").glob("0*.json")):
     d = json.loads(p.read_text()); vol = str(d["volume"])
@@ -26,6 +25,8 @@ for p in sorted((ROOT / "data/pg-toc/works").glob("0*.json")):
         new.append([vol, e["author"], e["title"], e["kind"], sc or "", ec or ("end" if sc and e["kind"] != "crossref" else ""),
                     e.get("colStatus"), e.get("greek"), len(e["parts"]) if e.get("parts") else "", e.get("listedIn", ""),
                     f'{e.get("crossRefVolume") or ""} {e.get("crossRefCol") or ""}'.strip()])
+have = {r[0] for r in new}                       # replace only the volumes this script has JSON for
+body = [r for r in body if r[0] not in have]
 new.sort(key=lambda r: int(r[0]))
 with TSV.open("w", newline="") as f:
     w = csv.writer(f, delimiter="\t"); w.writerow(head); w.writerows(new + body)

@@ -1,0 +1,193 @@
+{
+ "volume": 44,
+ "source": "archive.org patrologia-volumes 044_djvu.txt",
+ "listSource": "elenchus",
+ "elenchusLines": "248-277 (front Elenchus, found by grep; elenchus/044.txt itself is the closing Ordo FALLBACK, used as cross-check)",
+ "colMap": "cols 1-1596 (pg-colfind --stats; 502 anchors, 198 jumps)",
+ "entries": [
+  {
+   "author": "S. GREGORIUS NYSSENUS EPISCOPUS",
+   "title": "In Hexaemeron explicatio apologetica",
+   "kind": "work",
+   "elenchusCol": "62",
+   "bodyCol": 62,
+   "bodyLine": 3960,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Elenchus prints one stray 'Col. 62' after the list, read as this first item's column; Ordo also 62. Chain anchor lags (59) and page numbers around the head are garbled; head page sits between Praefatio (cols ~59-60) and col 65. Greek title block at line 3960 (running head 'IN HEXAEMERON LIBER.' at 3934)."
+  },
+  {
+   "author": "S. GREGORIUS NYSSENUS EPISCOPUS",
+   "title": "De hominis opificio",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 125,
+   "bodyLine": 8443,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus prints no column; Ordo 125, body page 125|126 (Greek head 8439-8443, Latin 'DE HOMINIS OPIFICIO.' 8447). Ordo lists Cap. I-XXX with columns (not entered)."
+  },
+  {
+   "author": "S. GREGORIUS NYSSENUS EPISCOPUS",
+   "title": "In verba : Faciamus , etc.",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 258,
+   "bodyLine": 18277,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus no column; Ordo 258. Body page 257|258 (next page header 259|260 at line 18406). Running head 'IN VERBA, FACIAMUS HOMINEM, ETC., ORAT. I.' at 18271."
+  },
+  {
+   "author": "S. GREGORIUS NYSSENUS EPISCOPUS",
+   "title": "De Vita Moysis",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 298,
+   "bodyLine": 21230,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus no column; Ordo 298; chain anchor 297, page 297|298. Greek head line 21230, Latin 'DE VITA MOYSIS' 21249."
+  },
+  {
+   "author": "S. GREGORIUS NYSSENUS EPISCOPUS",
+   "title": "In Psalmos",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 429,
+   "bodyLine": 30604,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus no column. Ordo reads 'TRACTATUS IN PSALMORUM INSCRIPTIONES. 454' which does NOT match the body: head 'TRACTATUS PRIOR IN PSALMORUM INSCRIPTIONES' (Greek 'PROTON BIBLION EIS TEN EPIGRAPHEN TON PSALMON') at line ~30604-30621 on a page whose number the OCR reads '45i'; neighbours 426 (line 30190) above and 431 (31019) below, so about col 429 (uncertain, 427-431). Same Elenchus item covers Tractatus secundus (line 34761) and the separate 'Expositio in sextum Psalmum' (Greek head line 45628, body col 601, Ordo 601), kept as a note, not an entry.",
+   "parts": [
+    {
+     "title": "Tractatus prior in Psalmorum inscriptiones",
+     "bodyLine": 30621
+    },
+    {
+     "title": "Tractatus secundus",
+     "bodyLine": 34761
+    },
+    {
+     "title": "Expositio in sextum Psalmum",
+     "ordoCol": "601",
+     "bodyCol": 601,
+     "bodyLine": 45628,
+     "colStatus": "ordo-and-body-agree"
+    }
+   ]
+  },
+  {
+   "author": "S. GREGORIUS NYSSENUS EPISCOPUS",
+   "title": "In Ecclesiasten",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 615,
+   "bodyLine": 46198,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus no column; Ordo 615; body chain 616 (page 615|616). Greek head line 46198, Latin 'ACCURATA EXPOSITIO IN ECCLESIASTEN SALOMONIS' 46216."
+  },
+  {
+   "author": "S. GREGORIUS NYSSENUS EPISCOPUS",
+   "title": "In Cantica canticorum",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 755,
+   "bodyLine": 56382,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus no column; Ordo 755; body chain 756 (page 755|756)."
+  },
+  {
+   "author": "S. GREGORIUS NYSSENUS EPISCOPUS",
+   "title": "De Oratione Dominica",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1119,
+   "bodyLine": 84094,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus no column; Ordo 1119; page header OCR '4119 ... 1199' then head at 84094 (chain 1118). Orationes quinque."
+  },
+  {
+   "author": "S. GREGORIUS NYSSENUS EPISCOPUS",
+   "title": "De Beatitudinibus",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1195,
+   "bodyLine": 89486,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus no column; Ordo 1194; body chain 1195 (page 1195|1196 by OCR), within +-1."
+  },
+  {
+   "author": "S. GREGORIUS NYSSENUS EPISCOPUS",
+   "title": "In illud : Quando sibi subjecerit , etc.",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1502,
+   "bodyLine": 97384,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus no column. Ordo prints '1505' (probably garbled). Body: sits under 'APPENDIX AD S. GREGORII OPERA EXEGETICA.' (line 97380) on page whose numbers OCR as 1501 (97291) and '1302' (=1502, 97297); next legible page numbers ~1506. So about 1501-1502; ordo 1505 unreconciled. Greek head 97384, Latin 'IN ILLUD, QUANDO SIBI SUBJECERIT OMNIA' 97394."
+  },
+  {
+   "author": "S. GREGORIUS NYSSENUS EPISCOPUS",
+   "title": "Quid sit, Ad imaginem Dei, etc.",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1527,
+   "bodyLine": 99098,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus no column; Ordo 1527; head follows page numbers OCR '1526' and '1328'(=1528), so page 1527|1528."
+  },
+  {
+   "author": "S. GREGORIUS NYSSENUS EPISCOPUS",
+   "title": "Variorum Note",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1545,
+   "bodyLine": 100460,
+   "colStatus": "body-only",
+   "greek": "latin-only",
+   "note": "Elenchus no column; Ordo prints 1516 (garbled; its parts run 1546, 1565). Body: page header OCR '1545 VARIORUM NOT. ... 1546' at line 100384, head 'VARIORUM NOTAE / IN LIBRUM DE HOMINIS OPIFICIO / JOANNES LEWENKLAIUS' at 100460. Latin editorial notes with Greek citations; includes notes on Vita Moysis, Ecclesiastes, Cantica, De imagine Dei (Fronto Ducaeus, line 106134).",
+   "parts": [
+    {
+     "title": "In librum de hominis opificio",
+     "ordoCol": "1546",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In Vitam Moysis",
+     "ordoCol": "1565",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In Ecclesiasten",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In Cantica canticorum",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In opusculum de imagine Dei",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    }
+   ]
+  }
+ ],
+ "problems": [
+  "Front Elenchus (raw line 248) prints no columns except a stray 'Col. 62' after the list; every other column is body-only, cross-checked with the closing Ordo Rerum (lines 106313-106537).",
+  "Psalms: Ordo prints 454 but body head is about col 429 (OCR '45i'); unreconciled, 454 falls inside the Psalms work, not in another. bodyCol 429 uncertain.",
+  "'In illud Quando sibi subjecerit': Ordo '1505', body about 1501-1502; unreconciled.",
+  "'Variorum Note': Ordo '1516' garbled; body 1545.",
+  "Ordo/body list Notitia ex bibliotheca Fabricii, Prolegomena editionis Morellianae, Veterum testimonia, Praefatio de S. Gregorio Nysseno, and the Appendix heading; the Elenchus omits them, so not entered (editorial). Chain anchor lags in this volume (only 502 anchors for 1596 cols).",
+  "Volume is essentially ONE author's collected works (Gregory of Nyssa, exegetical and ascetic), 12 Elenchus items."
+ ]
+}

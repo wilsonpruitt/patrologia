@@ -1,0 +1,60 @@
+{
+  "volume": 57,
+  "source": "archive.org patrologia-volumes 057_djvu.txt",
+  "listSource": "none-body-heads",
+  "elenchusLines": "342-348 (one-line inline Elenchus in the OCR front matter, not cut to elenchus/057.txt)",
+  "colMap": "cols 5–470 (pg-colfind --stats; front matter chains at col ~5)",
+  "entries": [
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS",
+      "title": "Monitum (editors' note on the one-page Latin edition and the Field text)",
+      "kind": "editorial",
+      "elenchusCol": "",
+      "bodyCol": null,
+      "bodyLine": 351,
+      "colStatus": "body-only",
+      "greek": "latin-only",
+      "note": "Front matter, unnumbered by column in the OCR (chain reads col 5). Not listed in the one-line Elenchus."
+    },
+    {
+      "author": "FRIDERICUS FIELD",
+      "title": "Praefatio (Field's preface, Cambridge 1839)",
+      "kind": "editorial",
+      "elenchusCol": "",
+      "bodyCol": null,
+      "bodyLine": 419,
+      "colStatus": "body-only",
+      "greek": "latin-only",
+      "note": "Front matter; roman-numbered pages in the body (running heads at lines 521-1029); OCR chain reads col 5. Head at 419 reads 'σος . — PRAEFATIO.'"
+    },
+    {
+      "author": "BERNARDUS DE MONTFAUCON",
+      "title": "Praefatio (Montefalconii Praefatio, to the Homiliae in Matthaeum)",
+      "kind": "editorial",
+      "elenchusCol": "",
+      "bodyCol": 9,
+      "bodyLine": 1092,
+      "colStatus": "body-only",
+      "greek": "latin-only",
+      "note": "Opening paragraph 'Ad Homilias Chrysostomi in Novum Testamentum...' at ~1092 has no printed title in the OCR; first running head 'MONTEFALCONII PRAEFATIO' at 1167. Spans pp. 1-10+ of the front matter (cols 5-15 per OCR chain); bodyCol 9 is a loose chain value."
+    },
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS",
+      "title": "Commentarius in sanctum Matthaeum evangelistam (Homiliae in Matthaeum)",
+      "kind": "work",
+      "elenchusCol": "21-412",
+      "bodyCol": 15,
+      "bodyLine": 1603,
+      "colStatus": "elenchus-garbled",
+      "greek": "yes",
+      "note": "Elenchus (line 345-348) reads 'Homilie XC in Mattheum. l col. 21-412'. Body shows Homilia I at col ~15 (next anchor 16) and runs to the last homily 'HOMILIA XLIII. al. XLIV.' (line 54194, col ~456) and 'FINIS TOMI QUINQUAGESIMI SEPTIMI' (line 56463, col ~470-472). So this volume holds homilies I to XLIII (al. XLIV), not XC; the Monitum/preface say the XC homilies occupy the whole Tomus (i.e. PG 57+58). Elenchus numbers are therefore both unreliable in the OCR; Latin Aniani version printed at the foot of the pages / after Greek text per Monitum."
+    }
+  ],
+  "problems": [
+    "No separate Elenchus file existed (elenchus/057.txt absent), but a one-line Elenchus DOES exist inline at OCR lines 342-348 listing a single item, 'Homiliae XC in Mattheum, col. 21-412'. It is not a work-level list, so listSource is none-body-heads.",
+    "Elenchus '21-412' and 'XC' do not match the body (hom. I at col ~15; last homily XLIII al. XLIV ending ~col 470); not guessed at, recorded as read.",
+    "Individual homilies I-XLIII not entered as parts: no Migne list gives their columns (only body heads, listed by pg-colfind). Homily heads can be built from the body later; several OCR heads are garbled (e.g. VIII 'VHI', IX at line 12051 col jump 86->179 is a column-map error).",
+    "Montefalcon preface head has no printed title in the OCR; start line approximate.",
+    "Column map is unreliable in places (chain jumps e.g. 86->179, 'col 412' printed page shows Greek of ~hom. XXXVI), so bodyCol values other than hom. I are not asserted."
+  ]
+}

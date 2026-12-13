@@ -1,0 +1,276 @@
+{
+ "volume": 76,
+ "source": "archive.org patrologia-volumes 076_djvu.txt",
+ "listSource": "elenchus",
+ "elenchusLines": "250-289 (cut complete: 13 items, last 'Fragmenta dogmatica'); Ordo 108407-108486 used as cross-check",
+ "colMap": "cols 13-1476 (pg-colfind --stats; map starts at 13, so cols 9-12 are not on the map)",
+ "entries": [
+  {
+   "author": "S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "Adversus Nestorium",
+   "kind": "work",
+   "elenchusCol": "9",
+   "bodyCol": "9",
+   "bodyLine": 419,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Elenchus prints 'col. 9' (only the first item has a column). OCR page map starts at col 13; the title block (Greek 'KATA TON NESTORIOU DYSPHEMION', Latin 'ADVERSUS NESTORII BLASPHEMIAS CONTRADICTIONUM LIBRI QUINQUE') sits at line 419-423, about 250 lines before the page-13 running head (line 676), i.e. on the volume's first body page; col 9 inferred from that position plus Elenchus and Ordo both saying 9.",
+   "parts": [
+    {
+     "title": "Liber I",
+     "ordoCol": "9",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Liber II",
+     "ordoCol": "58",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Liber III",
+     "ordoCol": "111",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Liber IV",
+     "ordoCol": "161",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Liber V",
+     "ordoCol": "207",
+     "colStatus": "ordo-only"
+    }
+   ]
+  },
+  {
+   "author": "S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "Dialogus cum Nestorio",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 250,
+   "bodyLine": 17664,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "* in Elenchus (first appearance among Cyril's works). Elenchus prints no column. Ordo: 250. Body: running head at line 17664 and Greek title 'DIALEXIS PROS NESTORION' follow chain 248 and precede chain 251, i.e. page 249-250. Latin title 'Quod sancta Virgo Deipara sit et non Christipara'."
+  },
+  {
+   "author": "S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "Quod Virgo sit Deipara",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 255,
+   "bodyLine": 18172,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "* in Elenchus (first appearance among Cyril's works). Elenchus prints no column. Ordo: 255. Greek head 'KATA TON ME BOULOMENON OMOLOGEIN THEOTOKON...' at line 18172-18181, after chain 255 (line 18138). Latin: 'ADVERSUS NOLENTES CONFITERI SANCTAM VIRGINEM ESSE DEIPARAM'."
+  },
+  {
+   "author": "S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "Explicatio XII capitum Ephesi pronuntiata",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 293,
+   "bodyLine": 20865,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus prints no column. Ordo reads '291', but col 291-292 still hold the Scholion at the end of the previous work (page header '291 ... 292' at line 20801); the head 'EXPLICATIO DUODECIM CAPITUM' at line 20865 sits between page numbers 293 and 294 (lines 20862-20868). Body wins: 293 (Ordo digit probably 3 read as 1)."
+  },
+  {
+   "author": "S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "Apologeticus pro XII capitibus",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 315,
+   "bodyLine": 22506,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus prints no column. Ordo reads '318', but the page-header number '318' at line 22488 is followed by chain 317, 318 and cannot be the head's own page; head 'APOLOGETICUS PRO DUODECIM CAPITIBUS ADVERSUS ORIENTALES EPISCOPOS' (Greek 'APOLOGETIKOS HYPER TON DODEKA KEPHALAION PROS TOUS TES ANATOLES EPISKOPOUS') at lines 22506-22525 on page 315-316. Ordo's preceding 'Admonitio in duos sequentes libros' is at 314. Body reading 315 is an inference from the page chain (317 follows)."
+  },
+  {
+   "author": "S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "Apologeticus contra Theodoretum",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 385,
+   "bodyLine": 27763,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus prints no column and the Ordo prints none legibly. Running head 'APOLOGETICUS CONTRA THEODORETUM PRO XII CAPITIBUS' first appears at line 27731 (page 385-386, number 386 at line 27734); the work opens with Greek 'EPISTOLE PROS EUOPTION' / Latin 'EPISTOLA AD EUOPTIUM adversus impugnationem duodecim capitum a Theodoreto editam' at lines 27763-27779. The previous work's running head (Apologeticus pro XII capitibus contra Orientales) ends at line 27427 (col ~381-383)."
+  },
+  {
+   "author": "S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "Apologeticus ad Theodosium imp.",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 453,
+   "bodyLine": 32771,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus and Ordo print no usable column. Running head 'APOLOGETICUS AD THEODOSIUM IMP.' at line 32765 (page 453-454; chain 452 at 32664, 454 at 32768); Greek title 'LOGOS APOLOGETIKOS HYPO TON EUSEBESTATON BASILEA THEODOSION' at 32771-32775."
+  },
+  {
+   "author": "S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "Adversus Julianum libri decem",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 490,
+   "bodyLine": 35176,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus prints no column. Ordo: 490 (Spanhemii praefatio 490; Libri I-X at 510, 558, 614, 675, 751, 719[sic], 831, 886, 913, 1002). Body: page header '489 CONTRA JULIANUM - EZECH. SPANHEMII PRAEFATIO 490' at line 35158; title block 'PRO CHRISTIANA RELIGIONE ADVERSUS JULIANUM IMPERATOREM LIBRI DECEM' at 35161-35183.",
+   "parts": [
+    {
+     "title": "Praefatio Ezechielis Spanhemii",
+     "ordoCol": "490",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Liber primus",
+     "ordoCol": "510",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Liber II",
+     "ordoCol": "558",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Liber III",
+     "ordoCol": "614",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Liber IV",
+     "ordoCol": "675",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Liber V",
+     "ordoCol": "751",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Liber VI",
+     "ordoCol": "719 (as read; Ordo order implies ~779)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Liber VII",
+     "ordoCol": "831",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Liber VIII",
+     "ordoCol": "886",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Liber IX",
+     "ordoCol": "913",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Liber X",
+     "ordoCol": "1002",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Fragmenta ex libris contra Julianum deperditis",
+     "ordoCol": "1038",
+     "colStatus": "ordo-only"
+    }
+   ]
+  },
+  {
+   "author": "S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "Adversus Anthropomorphitas",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1066,
+   "bodyLine": 75935,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus prints no column. Ordo 1066. Body header '1065 ADVERSUS ANTHROPOMORPHITAS 1066' at line 75935; Greek title 'KATA ANTHROPOMORPHITON' at 75945. Includes Epistola ad Calosyrium after the title block."
+  },
+  {
+   "author": "S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "De recta fide, ad Theodosium",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1133,
+   "bodyLine": 81074,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus prints no column. Ordo reads '1131', but col 1131 still holds Adversus Anthropomorphitas cap. XXVII (running head at 80830, page header 1131 at 80993). The head 'DE RECTA FIDE, AD THEODOSIUM IMP.' at line 81074 is followed by page number '1134' (line 81077), so the page is 1133-1134 (Ordo digit probably 3 read as 1)."
+  },
+  {
+   "author": "S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "De recta fide, ad reginas",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1202,
+   "bodyLine": 86241,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus prints no column. Ordo '1202'. Greek title 'PROSPHONETIKOS PROS TAS EUSEBESTATAS BASILISSAS' at line 86241-86250 immediately after chain 1202 (line 86238); running head 'DE RECTA FIDE AD REGINAS' at 86235."
+  },
+  {
+   "author": "S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "De recta fide, oratio altera",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1335,
+   "bodyLine": 96475,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus prints no column. Ordo reads '1555' (garbled; 1555 is beyond where the head sits). Body: Greek 'LOGOS DEUTEROS PROSPHONETIKOS' at line 96475 and Latin 'ORATIO ALTERA AD REGINAS DE RECTA FIDE' at 96482-96510, on page 1335-1336 (page header '1335 ... 1336' at line 96383). Body wins: 1335."
+  },
+  {
+   "author": "S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "Fragmenta dogmatica",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1421,
+   "bodyLine": 102700,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "* in Elenchus (first appearance among Cyril's works). Elenchus prints no column. Ordo '1122' (1422 with a digit misread). Head 'FRAGMENTA DOGMATICA / EX OPERIBUS DOGMATICIS S. CYRILLI DEPERDITIS' at line 102700-102709 after chain 1421, page 1421-1422; five groups listed in Ordo.",
+   "parts": [
+    {
+     "title": "I. De Synagogae defectu",
+     "ordoCol": "1422",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "II. Adversus eos qui negant offerendum esse pro defunctis",
+     "ordoCol": "1425",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "III. Ex libro contra Synusiastas",
+     "ordoCol": "1427",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "IV. Ex opere adversus Pneumatomachos",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "V. Fragmenta varia",
+     "ordoCol": "1451",
+     "colStatus": "ordo-only"
+    }
+   ]
+  }
+ ],
+ "problems": [
+  "Elenchus prints a column only for the first item ('col. 9'); all other columns are body-only, with the Ordo reading given in each note.",
+  "Ordo digits misread for several items (Explicatio '291' vs body 293; Apologeticus pro XII '318' vs body ~315; De recta fide ad Theodosium '1131' vs body 1133; Oratio altera '1555' vs body 1335; Fragmenta '1122' = 1422); body positions used.",
+  "Apologeticus pro XII capitibus: bodyCol 315 is inferred from the page-number chain (317 follows), because the page number near the head is garbled.",
+  "Apologeticus contra Theodoretum: no separate title block; it opens with the Epistola ad Euoptium (col ~385); Ordo gives no legible column.",
+  "Ordo-listed apparatus not entered (not in Elenchus, editorial): Admonitio in duos sequentes libros (314), Variae lectiones ad libros Contra Julianum (1455), Index analyticus (1465).",
+  "The volume is ONE author (Cyril of Alexandria), 13 Elenchus items; the first (Adversus Nestorium) and Adversus Julianum are multi-book works kept as one entry with Ordo 'parts'."
+ ]
+}

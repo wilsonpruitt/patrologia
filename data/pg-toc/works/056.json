@@ -1,0 +1,574 @@
+{
+  "volume": 56,
+  "source": "archive.org patrologia-volumes 056_djvu.txt",
+  "listSource": "elenchus-in-ocr-front-matter",
+  "elenchusLines": "397-480",
+  "colMap": "cols 7-952 (pg-colfind --stats)",
+  "entries": [
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS",
+      "title": "Interpretatio in Isaiam prophetam, capita VIII",
+      "kind": "work",
+      "elenchusCol": "11",
+      "bodyCol": 11,
+      "bodyLine": 757,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Elenchus prints '- BED il' garble before the first title. Ordo-only Praefatio (5-12) not entered."
+    },
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS",
+      "title": "Homiliae VI in Oziam seu de Seraphinis",
+      "kind": "work",
+      "elenchusCol": "93",
+      "bodyCol": 95,
+      "bodyLine": 12460,
+      "colStatus": "elenchus-garbled",
+      "greek": "yes",
+      "note": "Elenchus reads '93' (inside Isaiah cap. VII, running head 93-94); the Monitum and first homily open on 95 and the Ordo gives 95-98 for the Monitum (3 for 5). Body settles 95."
+    },
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS",
+      "title": "Homilia in locum illum Isaiae: Ego Dominus Deus feci lumen, etc.",
+      "kind": "work",
+      "elenchusCol": "141",
+      "bodyCol": 141,
+      "bodyLine": 19073,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": ""
+    },
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS",
+      "title": "Homilia in locum illum Jeremiae: Domine, non est in homine via ejus, etc.",
+      "kind": "work",
+      "elenchusCol": "153",
+      "bodyCol": 153,
+      "bodyLine": 20673,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": ""
+    },
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS",
+      "title": "Homiliae II de prophetiarum obscuritate",
+      "kind": "work",
+      "elenchusCol": "163",
+      "bodyCol": 162,
+      "bodyLine": 21979,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Preface/Monitum at 162; running head '163 DE PROPHETIARUM OBSCURITATE I' at line 22043."
+    },
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS",
+      "title": "Interpretatio in Danielem, capita XIII",
+      "kind": "work",
+      "elenchusCol": "193",
+      "bodyCol": 193,
+      "bodyLine": 25953,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Page 193/194; preface AD COMMENTARIUM, SEU INTERPRETATIONEM IN DANIELEM at line 25914."
+    },
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS",
+      "title": "Homilia in illud Joannis: Filius ex se nihil facit, etc.",
+      "kind": "work",
+      "elenchusCol": "24T",
+      "bodyCol": 246,
+      "bodyLine": 33001,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Elenchus digit 'T' read as 7 (247). Monitum at 246, homily from 247."
+    },
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS",
+      "title": "Homilia de Melchisedeco",
+      "kind": "work",
+      "elenchusCol": "25]",
+      "bodyCol": 255,
+      "bodyLine": 34326,
+      "colStatus": "elenchus-garbled",
+      "greek": "yes",
+      "note": "Elenchus '25]' not a clean number; Monitum at 255/256 (chain shows 256) and Ordo gives 255-258. A reading of 251 is excluded because 251 lies inside the previous homily."
+    },
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS",
+      "title": "Homilia contra ludos et theatra",
+      "kind": "work",
+      "elenchusCol": "263",
+      "bodyCol": 263,
+      "bodyLine": 35130,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Monitum at ca. 260; homily head on page 263/264."
+    },
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS",
+      "title": "Homilia in illud: Hoc autem scitote, etc.",
+      "kind": "work",
+      "elenchusCol": "271",
+      "bodyCol": 271,
+      "bodyLine": 36199,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": ""
+    },
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS",
+      "title": "Homilia de perfecta caritate",
+      "kind": "work",
+      "elenchusCol": "279",
+      "bodyCol": 279,
+      "bodyLine": 37271,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Monitum on page 279/280."
+    },
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS",
+      "title": "Homilia de continentia",
+      "kind": "work",
+      "elenchusCol": "291",
+      "bodyCol": 291,
+      "bodyLine": 38799,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Monitum 'ad homiliam in Joseph et de continentia' at 289/290; head 'Ejusdem de continentia' on 291/292. Greek on part of the item only."
+    },
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS",
+      "title": "Sermones II de consolatione mortis",
+      "kind": "work",
+      "elenchusCol": "293",
+      "bodyCol": 293,
+      "bodyLine": 39010,
+      "colStatus": "agree",
+      "greek": "latin-only",
+      "note": ""
+    },
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS",
+      "title": "Synopsis Scripturae sacrae",
+      "kind": "work",
+      "elenchusCol": "313",
+      "bodyCol": 313,
+      "bodyLine": 40408,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Diatriba in Synopsin precedes, from col 305 (line 39854); the Synopsis itself opens 313."
+    },
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS",
+      "title": "Homilia in natalem Christi diem",
+      "kind": "work",
+      "elenchusCol": "385",
+      "bodyCol": 385,
+      "bodyLine": 50449,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Monitum on 385/386."
+    },
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS",
+      "title": "Homilia de Legislatore",
+      "kind": "work",
+      "elenchusCol": "397",
+      "bodyCol": 397,
+      "bodyLine": 51676,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Attributed Incerti in body; Monitum at 396."
+    },
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS",
+      "title": "Homilia in illud Matthaei, In qua potestate haec facis, etc.",
+      "kind": "work",
+      "elenchusCol": "411",
+      "bodyCol": 411,
+      "bodyLine": 53491,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Monitum from 410."
+    },
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS",
+      "title": "Homiliae VI in mundi creationem",
+      "kind": "work",
+      "elenchusCol": "429",
+      "bodyCol": 429,
+      "bodyLine": 55833,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Severiani Gabalorum episcopi homilies on creation; Monitum on 429/430."
+    },
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS",
+      "title": "Homilia de serpente",
+      "kind": "work",
+      "elenchusCol": "499",
+      "bodyCol": 499,
+      "bodyLine": 65532,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Monitum on 499/500."
+    },
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS",
+      "title": "Epistola ad Theodorum Mopsuestenum",
+      "kind": "work",
+      "elenchusCol": "517",
+      "bodyCol": 517,
+      "bodyLine": 67878,
+      "colStatus": "agree",
+      "greek": "latin-only",
+      "note": "Monitum at 517; the epistle is an old Latin version only (Greek not printed). Ordo lists it with 'Ibid.'"
+    },
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS",
+      "title": "Spuria",
+      "kind": "work",
+      "elenchusCol": "517",
+      "bodyCol": 517,
+      "bodyLine": 67960,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Head SPURIA at line 67960 (running head '517 SPURIA - MONITUM 518'); body prints Greek with Latin from here to ca. col 600. Parts are from the closing ORDO RERUM, columns exactly as the OCR reads them (many misread), not body-confirmed. The Ordo and the body continue after col 600 with the Opus imperfectum (next entry).",
+      "parts": [
+        {
+          "title": "Sermo I in illud, Vidit Deus cuncta quae fecerat, et ecce valde bona (Gen. 1. 31)",
+          "ordoCol": "519-522",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Sermo II ejusdem, seu demonstratio primum hominem per inobedientiam abjecisse imaginem ad similitudinem sibi factam",
+          "ordoCol": "522-536",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Concio in principium jejunii, in exsilium Adami, et de improbis mulieribus",
+          "ordoCol": "525-538",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Sermo in Abraham et Isaac",
+          "ordoCol": "551-542",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia: Quod non sit accedendum ad theatra ... et de Abrahamo",
+          "ordoCol": "541-554",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia in illud Abrahami dictum, Pone manum tuam sub femur meum (Gen. 24. 2); et in diversos martyres",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Sermo primus in justum et beatum Job",
+          "ordoCol": "563-367",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Sermo II (Sacerdos caelebs esse debet)",
+          "ordoCol": "567-570",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Sermo III",
+          "ordoCol": "570-576",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Sermo IV",
+          "ordoCol": "576-582",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia seu sermo in Eliam prophetam",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Sermo seu oratio de Joseph et de castitate",
+          "ordoCol": "587-590",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Sermo de Susanna",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia seu oratio de tribus pueris et de fornace Babylonica",
+          "ordoCol": "595-000",
+          "colStatus": "ordo-only"
+        }
+      ]
+    },
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS",
+      "title": "Opus imperfectum in Matthaeum (Diatriba et Homiliae)",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 601,
+      "bodyLine": 81524,
+      "colStatus": "agree",
+      "greek": "latin-only",
+      "note": "Not in the Elenchus; listed in the closing Ordo as 'Diatriba ad Opus imperfectum in Matthaeum' and homilies I-LIV to col 946. Body head DIATRIBA AD OPUS IMPERFECTUM at col 601 (Ordo reads '890-600'), Prologus 611, Latin only. Parts from the Ordo as read; homilies XXXIV-XL are missing from the OCR of the Ordo and some columns are unreadable.",
+      "listedIn": "ordo-only",
+      "parts": [
+        {
+          "title": "Prologus eruditi commentarii in Evangelium Matthaei, incerto auctore",
+          "ordoCol": "611-613",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia I ex capite primo",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia II ex capite secundo",
+          "ordoCol": "636-846",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia III",
+          "ordoCol": "046-057",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia IV",
+          "ordoCol": "657-061",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia V",
+          "ordoCol": "061-071",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia VI",
+          "ordoCol": "671-674",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia VII",
+          "ordoCol": "674-676",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia VIII",
+          "ordoCol": "676-679",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia IX",
+          "ordoCol": "9-684",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia X",
+          "ordoCol": "084-089",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XI",
+          "ordoCol": "689-695",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XII",
+          "ordoCol": "693-703",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XIII",
+          "ordoCol": "02-711",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XIV",
+          "ordoCol": "711-715",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XV",
+          "ordoCol": "715-124",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XVI",
+          "ordoCol": "723-725",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XVII",
+          "ordoCol": "725-139",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XVIII",
+          "ordoCol": "739-156",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XIX",
+          "ordoCol": "145",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XX",
+          "ordoCol": "1435-747",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXI",
+          "ordoCol": "141-750",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXII",
+          "ordoCol": "791-754",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXIII",
+          "ordoCol": "194-758",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXIV",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXV",
+          "ordoCol": "760-161",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXVI",
+          "ordoCol": "767-711",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXVII",
+          "ordoCol": "771-775",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXVIII",
+          "ordoCol": "T13- 780",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXIX",
+          "ordoCol": "781-781",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXX",
+          "ordoCol": "481-791",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXXI",
+          "ordoCol": "791-79R",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXXII",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXXIII",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XLI",
+          "ordoCol": "839-805",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XLII",
+          "ordoCol": "866-879",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XLIII",
+          "ordoCol": "876-880",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XLIV",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XLV",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XLVI",
+          "ordoCol": "890-808",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XLVII",
+          "ordoCol": "808-900",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XLVIII",
+          "ordoCol": "900-906",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XLIX",
+          "ordoCol": "906-021",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia L",
+          "ordoCol": "921-024",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia LI",
+          "ordoCol": "921-038",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia LII",
+          "ordoCol": "929-954",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia LIII",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia LIV",
+          "ordoCol": "941-946",
+          "colStatus": "ordo-only"
+        }
+      ]
+    }
+  ],
+  "problems": [
+    "No data/pg-toc/elenchus/056.txt cut exists; Elenchus at OCR lines 397-443 (titles) with the column numbers as a detached block below (21 numbers for 21 titles: 11, 93, 141, 153, 163, 193, 24T, 25], 263, 271, 279, 291, 293, 313, 385, 397, 411, 429, 499, 517, 517). Mapping by order, confirmed by the body.",
+    "Elenchus 93 (Oziam) and '25]' (Melchisedeco) garbled; body gives 95 and 255.",
+    "Spuria and Epistola ad Theodorum both carry 517 in the Elenchus; body has the epistle first, then the SPURIA head on the same page spread.",
+    "Opus imperfectum in Matthaeum is not in the Elenchus; entered as ordo-only. Praefatio (Ordo 5-12) not entered.",
+    "Ordo (closing list) uses Migne columns here but its OCR is heavily garbled (e.g. '9-684', '715-124'); parts carry the strings as read and several are blank. Homilies XXXIV-XL of the Opus imperfectum are missing from the Ordo OCR.",
+    "Greek flag: 'yes' where Greek prints with the Latin; Spuria and Opus imperfectum are Greek+Latin only up to ca. col 600, Latin only after."
+  ]
+}

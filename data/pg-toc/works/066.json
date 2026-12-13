@@ -1,0 +1,248 @@
+{
+ "volume": 66,
+ "source": "archive.org patrologia-volumes 066_djvu.txt",
+ "listSource": "elenchus",
+ "elenchusLines": "297-373",
+ "colMap": "cols 3-1754 (pg-colfind --stats)",
+ "entries": [
+  {
+   "author": "THEODORUS MOPSUESTENUS",
+   "title": "Commentarius in XII prophetas minores",
+   "kind": "work",
+   "elenchusCol": "105",
+   "bodyCol": 105,
+   "bodyLine": 7985,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Printed as 'Col. 105' in the Elenchus. Head 'THEODORI MOPSUESTENI COMMENTARIUS IN DUODECIM PROPHETAS MINORES / ANG. MAII PRAEFATIO' line 7985-7997, running head '107|108' at line 8052. Commentary proper begins with Hosea at 125 (line 8663); the Ordo lists each prophet (Osea 125 ... Malachias, about 598 in OCR) with columns, not made parts. The prefatory Dissertatio/Notitia on Theodore (cols 9-104) is not in the Elenchus and is not entered."
+  },
+  {
+   "author": "THEODORUS MOPSUESTENUS",
+   "title": "Fragmenta in Genesin",
+   "kind": "work",
+   "elenchusCol": "633",
+   "bodyCol": 633,
+   "bodyLine": 49095,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Elenchus lists the unlabelled first number 633 in the column block; 'FRAGMENTA IN GENESIN' line 49095, page anchor 634 at line 49098, 639 chain at line 48858 earlier."
+  },
+  {
+   "author": "THEODORUS MOPSUESTENUS",
+   "title": "Expositio in Psalmos",
+   "kind": "work",
+   "elenchusCol": "647",
+   "bodyCol": 647,
+   "bodyLine": 50211,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Head 'EXPOSITIO IN PSALMOS / Ex catena Corderiana in Psalmos' line 50211. Page anchors near: 642 (line 49722), 649 (line 50278); at about 67 lines per column the head falls on 647|648. Interpolated, not read as a page number. The Ordo (and a second contents table inside the Prolegomena) print 641 / '6' for this item, not clearly readable."
+  },
+  {
+   "author": "THEODORUS MOPSUESTENUS",
+   "title": "In Jobum",
+   "kind": "work",
+   "elenchusCol": "698",
+   "bodyCol": 698,
+   "bodyLine": 53839,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Head 'IN JOBUM' line 53839 after running head '695|696' (line 53719), about 120 lines later = 697|698."
+  },
+  {
+   "author": "THEODORUS MOPSUESTENUS",
+   "title": "In Canticum canticorum",
+   "kind": "work",
+   "elenchusCol": "699",
+   "bodyCol": 699,
+   "bodyLine": 53979,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Head 'IN CANTICUM CANTICORUM' line 53979, running head '701|702' at line 54111."
+  },
+  {
+   "author": "THEODORUS MOPSUESTENUS",
+   "title": "Commentarii in Novum Testamentum",
+   "kind": "work",
+   "elenchusCol": "102",
+   "bodyCol": 702,
+   "bodyLine": 54114,
+   "colStatus": "elenchus-garbled",
+   "greek": "yes",
+   "note": "Elenchus '102' = 702 (7 misread as 1); Ordo prints 702. Title block 'THEODORI MOPSUESTENI COMMENTARIORUM IN NOVUM TESTAMENTUM ... OTTO FRIDOLINUS FRITZSCHE' line 54114 right after running head '701|702 COMMENTARIA IN NOVUM TESTAMENTUM' (line 54111). Ordo lists Matthew 703, Mark 714 ... Hebrews, not made parts."
+  },
+  {
+   "author": "THEODORUS MOPSUESTENUS",
+   "title": "Fragmenta dogmatica",
+   "kind": "work",
+   "elenchusCol": "969",
+   "bodyCol": 969,
+   "bodyLine": 73320,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Head 'FRAGMENTA DOGMATICA / EX LIBRIS DE INCARNATIONE FILII DEI' line 73320 (page number garbled '9:0'), 971 anchor at line 73460. Mixed Greek and Latin fragments (some Latin translated from Syriac/Latin sources). Ordo lists each fragment group, not columns."
+  },
+  {
+   "author": "SYNESIUS EPISCOPUS PTOLEMAIDIS",
+   "title": "Oratio de Regno",
+   "kind": "work",
+   "elenchusCol": "1054",
+   "bodyCol": 1054,
+   "bodyLine": 78945,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Head 'ORATIO DE REGNO' line 78945 right after page number '1059' (OCR of 1053). Greek (PERI BASILEIAS) with Petavius' Latin."
+  },
+  {
+   "author": "SYNESIUS EPISCOPUS PTOLEMAIDIS",
+   "title": "De Dione",
+   "kind": "work",
+   "elenchusCol": "1111",
+   "bodyCol": 1111,
+   "bodyLine": 83539,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Greek head DION line 83539, col 1111."
+  },
+  {
+   "author": "SYNESIUS EPISCOPUS PTOLEMAIDIS",
+   "title": "Calvitii encomium",
+   "kind": "work",
+   "elenchusCol": "1167",
+   "bodyCol": 1167,
+   "bodyLine": 87826,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Greek head FALAKRAS ENKOMION line 87826, col 1167."
+  },
+  {
+   "author": "SYNESIUS EPISCOPUS PTOLEMAIDIS",
+   "title": "De Providentia",
+   "kind": "work",
+   "elenchusCol": "1210",
+   "bodyCol": 1210,
+   "bodyLine": 90954,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Greek head PERI PRONOIAS / AIGYPTIOS line 90954, col 1210; Latin 'DE PROVIDENTIA LIBER, SIVE AEGYPTIUS' follows."
+  },
+  {
+   "author": "SYNESIUS EPISCOPUS PTOLEMAIDIS",
+   "title": "De insomniis",
+   "kind": "work",
+   "elenchusCol": "1282",
+   "bodyCol": 1282,
+   "bodyLine": 96257,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Head 'DE INSOMNIIS LIBER' line 96257 (also line 96209). Elenchus OCR '1982' read as 1282; page anchors near (4211 / 1383 / 1283) are garbled, 1283 at line 96333; so 1281|1282."
+  },
+  {
+   "author": "SYNESIUS EPISCOPUS PTOLEMAIDIS",
+   "title": "Epistola(e)",
+   "kind": "work",
+   "elenchusCol": "1322",
+   "bodyCol": 1322,
+   "bodyLine": 99082,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Head 'SYNESII EPISTOLAE / EPISTOLA I. Nicandro' line 99082. No clean page number at the head; col 1322 interpolated from anchor 1305 (line 97905) and anchor 1337|1338 (line 100302) at about 75 lines per column. Ordo lists Epist. I-CLVI with columns, not made parts."
+  },
+  {
+   "author": "SYNESIUS EPISCOPUS PTOLEMAIDIS",
+   "title": "Homiliae",
+   "kind": "work",
+   "elenchusCol": "1562",
+   "bodyCol": 1562,
+   "bodyLine": 117237,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Head 'SYNESII HOMILIAE / HOMILIA A'' line 117237 (also 117231 'HOMILIAE'), col map 1562. Preceded by Epistola CLVI supplement (col 1560)."
+  },
+  {
+   "author": "SYNESIUS EPISCOPUS PTOLEMAIDIS",
+   "title": "Catastasis",
+   "kind": "work",
+   "elenchusCol": "1566",
+   "bodyCol": 1566,
+   "bodyLine": 117504,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Head 'CATASTASIS' line 117504, near anchor 1565 (line 117501)."
+  },
+  {
+   "author": "SYNESIUS EPISCOPUS PTOLEMAIDIS",
+   "title": "Constitutio",
+   "kind": "work",
+   "elenchusCol": "1574",
+   "bodyCol": 1575,
+   "bodyLine": 118095,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Greek head KATASTASIS / 'SYNESII CYRENAEI CONSTITUTIO' line 118095, after running head '1575|1576 CONSTITUTIO' (line 117993); within +-1 of Elenchus 1574. The preceding text under running head 'CATASTASIS' (1569-1574) is the Catastasis; boundary between the two not read page by page."
+  },
+  {
+   "author": "SYNESIUS EPISCOPUS PTOLEMAIDIS",
+   "title": "De dono astrolabii",
+   "kind": "work",
+   "elenchusCol": "1578",
+   "bodyCol": 1578,
+   "bodyLine": 118286,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Head 'SERMO DE DONO ASTROLABII' line 118286 after running head '1577|1578' (line 118256)."
+  },
+  {
+   "author": "SYNESIUS EPISCOPUS PTOLEMAIDIS",
+   "title": "Hymni",
+   "kind": "work",
+   "elenchusCol": "1587",
+   "bodyCol": 1587,
+   "bodyLine": 119003,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Head 'HYMNI' line 119003 after running head '1587|1588' (line 118963)."
+  },
+  {
+   "author": "S. ARSENIUS EREMITA",
+   "title": "Doctrina et exhortatio (memoratur tantum, ex Patrum Vitis)",
+   "kind": "work",
+   "elenchusCol": "1615",
+   "bodyCol": 1617,
+   "bodyLine": 122845,
+   "colStatus": "disagree",
+   "greek": "yes",
+   "note": "Elenchus 1615 (also 'S. ARSENII EREMITAE' running head '1615' at line 122695, Notitia at line 122744). The head 'MAGNI SANCTIQUE ARSENII DOCTRINA ET EXHORTATIO' (Greek and Latin) is at line 122845, about 150 lines after the 1615 header and before anchor 1619 (line 122901): about 1617. 1615 is the author-section opening (Notitia). I believe the body for the work head; 1617 is interpolated, not read. Elenchus line is OCR-garbled ('Doctrina et exportijtia'; the Ordo has 'memorantor tantum'). Notitia (1615) not entered."
+  },
+  {
+   "author": "S. ARSENIUS EREMITA",
+   "title": "Apophthegmata",
+   "kind": "work",
+   "elenchusCol": "1622",
+   "bodyCol": 1622,
+   "bodyLine": 123059,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Head 'ARSENII ABBATIS APOPHTHEGMATA' line 123059 under header '1621 AD NOMICUM TENTATOREM 1622' (line 123049)."
+  },
+  {
+   "author": "S. ARSENIUS EREMITA",
+   "title": "Ad nomicum tentatorem",
+   "kind": "work",
+   "elenchusCol": "1622",
+   "bodyCol": 1622,
+   "bodyLine": 123076,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Greek head EIS TON PEIRASTHN NOMIKON / 'ARSENII MONACHI AD NOMICUM TENTATOREM' line 123076, col 1622."
+  }
+ ],
+ "problems": [
+  "Elenchus column numbers are a detached block (633 647 698 699 102 969 / 1054 ... 1587 / 1615 1622 1622), 20 numbers for 21 titles; Commentarius in XII prophetas has its own 'Col. 105'. Mapping by order; consistent with the body in every case but 647 and 1615.",
+  "Psalmos 647 is interpolated from anchors 642 and 649 (no page number printed at the head); De Regno, Epistolae, Constitutio, Doctrina columns are likewise interpolated from nearby anchors or the +-1 rule, not read off a single page number.",
+  "Catastasis / Constitutio boundary (1566-1575) not resolved: running heads change from CATASTASIS to CONSTITUTIO between 1570 and 1575 but the exact break was not read.",
+  "Arsenius Doctrina: Elenchus 1615 vs head about 1617 (disagree, both stated).",
+  "Not entered (not in Elenchus): Theodore's Dissertatio / Notitia and Praefationes (cols 9-104), Synesius' Notitiae, Monita and Petavius' Notae, Arsenius' Notitia, Indices; the Ordo's per-letter, per-hymn and per-prophet columns were not turned into parts.",
+  "Volume is three authors (Theodore of Mopsuestia, Synesius, Arsenius), not one work."
+ ]
+}

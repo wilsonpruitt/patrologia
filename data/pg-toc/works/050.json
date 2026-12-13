@@ -1,0 +1,59 @@
+{
+  "volume": 50,
+  "source": "archive.org patrologia-volumes 050_djvu.txt",
+  "listSource": "elenchus",
+  "elenchusLines": "642-657 (found by search; the automatic cut printed NOT FOUND, no elenchus/050.txt)",
+  "colMap": "cols 419-852 (pg-colfind --stats); cols 417-418 have no anchor",
+  "entries": [
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS, CP. ARCHIEPISCOPUS",
+      "title": "Sermones panegyrici in Solemnitates D. N. Jesu Christi et Sanctorum (Continuatio)",
+      "kind": "work",
+      "elenchusCol": "417-719",
+      "bodyCol": 417,
+      "bodyLine": 680,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Continuation of the collection begun in PG 49 at col 351. First head in this file: 'IN HOMILIAM DE RESURRECTIONE MORTUORUM - MONITUM' at line 680, one page before the first read anchor 419 (line 977), i.e. cols 417-418; Greek text follows. The collection runs to col 718 (Opera dubia begin at 719)."
+    },
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS, CP. ARCHIEPISCOPUS",
+      "title": "Dubia et Spuria",
+      "kind": "work",
+      "elenchusCol": "119-824",
+      "bodyCol": 719,
+      "bodyLine": 40970,
+      "colStatus": "elenchus-garbled",
+      "greek": "yes",
+      "note": "Elenchus reads '119-824' (7 misread as 1: 719-824). Head 'OPERA DUBIA.' at line 40970, directly after the header '719' (line 40960); a 'SPURIA' head at line 49893 (col ~786). A collection of dubia then spuria, one entry as the Elenchus gives one (the Ordo lists each piece with its own Monitum)."
+    },
+    {
+      "author": "HENRICUS SAVILIUS, FRONTO DUCAEUS",
+      "title": "Selecta ex Notis Henrici Savilii et Frontonis Ducaei",
+      "kind": "editorial",
+      "elenchusCol": "825",
+      "bodyCol": 825,
+      "bodyLine": 56447,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Head 'SELECTA EX NOTIS HENRICI SAVILII ET FRONTONIS DUCAI' at line 56447, right after the last spurious piece ('IN TRIDUANAM RESURRECTIONEM DOMINI'). Header '821 SPURIA 822' at line 55884; col 825 is interpolated at ~270 lines per page pair (anchor '823' at 56721 and '829' at 56819 are misread). Notes on Greek text, so Greek and Latin are both present."
+    },
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS, CP. ARCHIEPISCOPUS",
+      "title": "Index Rerum",
+      "kind": "editorial",
+      "elenchusCol": "843",
+      "bodyCol": 843,
+      "bodyLine": 58292,
+      "colStatus": "agree",
+      "greek": "latin-only",
+      "note": "Body head 'ORDO RERUM QUAE IN DUABUS PARTIBUS TOMI SECUNDI CONTINENTUR' at line 58292 (renamed in the body; Elenchus says Index Rerum), after the notes' last page header 841 (line 58102). This Ordo covers PG 49 and PG 50 (cols 1-852)."
+    }
+  ],
+  "problems": [
+    "The Elenchus exists at lines 642-657 of raw/pg-djvu/050.txt (heading 'ELENCHUS / OPERUM QUAE IN HOO TOMO L CONTINENTUR', four items). The closing ORDO RERUM (lines 58292-59050) covers PG 49 and PG 50.",
+    "Elenchus 'Dubia et Spuria 119-824' is a misread of 719-824; the Elenchus prints 'col. 417-719' for the continued Sermones panegyrici, which the body confirms only by position (first anchor 419).",
+    "Col 825 (Selecta) and col 417 are interpolated from page-header runs, not read: OCR page numbers near them are lost or misread.",
+    "Parts were NOT built. The Ordo lists the individual panegyrics, dubia and spuria with columns (raw/pg-djvu/050.txt lines 58490-59050), but they are heavily garbled."
+  ]
+}

@@ -1,0 +1,166 @@
+{
+ "volume": 97,
+ "source": "archive.org patrologia-volumes 097_djvu.txt",
+ "listSource": "elenchus",
+ "elenchusLines": "480-527",
+ "colMap": "cols 11-1654 (pg-colfind --stats)",
+ "entries": [
+  {
+   "author": "JOANNES MALALAS CHRONOGRAPHUS BYZANTINUS",
+   "title": "Ludovici Dindorfii Praefatio ex edit. novissima Bonnensi",
+   "kind": "editorial",
+   "elenchusCol": "",
+   "bodyCol": 9,
+   "bodyLine": 553,
+   "colStatus": "body-only",
+   "greek": "latin-only",
+   "note": "Column from the Ordo (9). OCR page numbers here are junk ('1865', '1462' before the first '11' at line 615). Followed by Praemonitio 'De auctoris cognomine' (col 11; not an Elenchus item)."
+  },
+  {
+   "author": "JOANNES MALALAS CHRONOGRAPHUS BYZANTINUS",
+   "title": "Humfredi Hodii Prolegomena editioni Oxoniensi praefixa",
+   "kind": "editorial",
+   "elenchusCol": "",
+   "bodyCol": 18,
+   "bodyLine": 1019,
+   "colStatus": "body-only",
+   "greek": "latin-only",
+   "note": "Head 'HUMFREDI HODII PROLEGOMENA' at line 1019-1025 on the page headed '17 PROLEGOMENA AD MALALAM 18'; Ordo 18. Greek only in quotations."
+  },
+  {
+   "author": "JOANNES MALALAS CHRONOGRAPHUS BYZANTINUS",
+   "title": "Joannis Malalae Chronographia ex editione Bonnensi, additis Edm. Chilmeadi et Humfredi Hodii notis",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 61,
+   "bodyLine": 4546,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Title block 'IOANNOY MAAAAA XPONOGRAPHIA / JOANNIS MALALAE CHRONOGRAPHIA' at line 4546, last OCR anchor 61 (the head may sit a page or two later, 61-63). The Ordo lists 'Chronologica anonymi' at 66 and 'Liber secundus' (liber I missing, supplied from another chronographer) at 87; Liber II head at line 6147 (col 87). Treated as one work of 18 books; the Ordo's book columns are not taken as parts."
+  },
+  {
+   "author": "JOANNES MALALAS CHRONOGRAPHUS BYZANTINUS",
+   "title": "Richardi Bentleii Epistola ad Joannem Millium de Joannis Malalae Chronographia",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 711,
+   "bodyLine": 64501,
+   "colStatus": "body-only",
+   "greek": "latin-only",
+   "note": "OCR page numbers around the head read '71' and '113' (leading 7 lost) and the chain anchors 706 and 725 bracket it; the Ordo reads '11'. 711 is inferred from those, not read whole; verify. Latin text with Greek quotations from Malalas."
+  },
+  {
+   "author": "S. ANDREAS CRETENSIS ARCHIEPISCOPUS",
+   "title": "Homiliae XXI, ex editione Gallandii et Francisci Combefisii collectae et juxta ordinem analogicum dispositae (Orationes I-XXI)",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 806,
+   "bodyLine": 72594,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Notitiae ex Gallandio and ex Fabricio precede (cols ~791-805; line 71869). Orations head at lines 72594-72609 on the page after the '803' header; Ordo 806. The Ordo lists each of the 21 orations with columns (from col 806 to ~1367); not taken as parts here because the Elenchus gives none (and the first Ordo page, orations I-IV, is the only part of the list read in full)."
+  },
+  {
+   "author": "S. ANDREAS CRETENSIS ARCHIEPISCOPUS",
+   "title": "De imaginibus (De sanctarum imaginum veneratione)",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1302,
+   "bodyLine": 117639,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Head 'PERI TES TON AGION EIKONON PROSKYNESEOS / DE SANCTARUM IMAGINUM VENERATIONE' at lines ~117639-117644; page header '1302'; Ordo 1302."
+  },
+  {
+   "author": "S. ANDREAS CRETENSIS ARCHIEPISCOPUS",
+   "title": "Computus paschalis (memoratur tantum; exstat in append. ad Eusebii Pamphili Chronicon tomo XIX editum)",
+   "kind": "crossref",
+   "elenchusCol": "",
+   "bodyCol": 1305,
+   "bodyLine": 117852,
+   "colStatus": "body-only",
+   "greek": "unknown",
+   "note": "Only a title ('Methodus investigandi cycli solaris et lunaris, necnon paschalis') is printed here; the text is in tomus XIX. Ordo 1305.",
+   "crossRefVolume": 19,
+   "crossRefCol": null
+  },
+  {
+   "author": "S. ANDREAS CRETENSIS ARCHIEPISCOPUS",
+   "title": "Canones et Triodia",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1306,
+   "bodyLine": 117877,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Head 'KANONES EXAIRETOI KAI TRIODIA' at line 117877 (OCR anchor 1305; Canon in B. Annae Conceptionem 1306 per Ordo and body heading). Ordo lists six canons and the Triodia Majoris Hebdomadae (col ~1401) with their own columns, not taken as parts."
+  },
+  {
+   "author": "S. ANDREAS CRETENSIS ARCHIEPISCOPUS",
+   "title": "Idiomela",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1433,
+   "bodyLine": 134245,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Head at line 134245 (OCR anchor 1433). Ordo column unreadable ('15')."
+  },
+  {
+   "author": "S. ANDREAS CRETENSIS ARCHIEPISCOPUS",
+   "title": "Iambi ad Agathonem",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1437,
+   "bodyLine": 134583,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Running head '1437 IAMBI AD AGATHONEM 1438' at line 134583. Ordo column unreadable ('168')."
+  },
+  {
+   "author": "ELIAS CRETENSIS METROPOLITA",
+   "title": "Scholia in S. Gregorii Nazianzeni Orationes (Commentarii in Orationes XIX; memorantur tantum, exstant tomo XXXVI)",
+   "kind": "crossref",
+   "elenchusCol": "",
+   "bodyCol": 1443,
+   "bodyLine": 135150,
+   "colStatus": "body-only",
+   "greek": "unknown",
+   "note": "Only a Notitia (Fabricius) is printed here, col ~1443-1445 (OCR anchors 1442 and 1445). The body says the commentaries are in this Patrologia tom. XXXVI col. 131-909 (OCR reads 'XN XVI'); Elenchus says tomo XXXVI.",
+   "crossRefVolume": 36,
+   "crossRefCol": "131-909"
+  },
+  {
+   "author": "THEODORUS ABUCARA CARUM EPISCOPUS",
+   "title": "Opuscula ascetica (Contra haereticos, Judaeos et Saracenos varia opuscula), ex editione Jacobi Gretseri",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1461,
+   "bodyLine": 135978,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Notitia at col 1445 (line 135190); opuscula head 'OPUSCULA / THEODORI ABUCARAE CARUM EPISCOPI' at line 135978, page header 1461. Ordo reads '1i6i'."
+  },
+  {
+   "author": "THEODORUS ABUCARA CARUM EPISCOPUS",
+   "title": "Fragmentum de Incarnatione, ex Chronico Syriaco Dionysii Telmarensis (ed. Ang. Mai)",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1610,
+   "bodyLine": 148951,
+   "colStatus": "body-only",
+   "greek": "latin-only",
+   "note": "Listed in the closing Ordo ('tto' = 1610) but not in the Elenchus; entered as ordo-only. Title and prefatory note are Latin; surrounding page is the Greek index, so Greek tokens in the OCR window do not belong to it.",
+   "listedIn": "ordo-only"
+  }
+ ],
+ "problems": [
+  "Elenchus prints no columns at all (no number block either); every entry is body-only, with columns taken from body anchors cross-checked against the closing Ordo.",
+  "Volume is not one work: Malalas (Chronographia + apparatus), Andreas Cretensis (largest block), Elias, Theodorus Abucara.",
+  "The OCR of the Ordo starts mid-list (Oration V of Andreas), but the first page (Malalas, Andreas I-IV) is also printed just above it; both read.",
+  "Not entered (not Elenchus items): Praemonitio de auctoris cognomine (col 11), 'Chronologica anonymi' (Ordo 66; seems an apparatus/supplement within the Chronographia), Ordo's per-book columns for Malalas, indices (Graecus, Latinus, scriptorum citatorum, in Bentleii epistolam, rerum ad Andream).",
+  "Malalas Chronographia head column (61) is the last OCR anchor, not a read page number; may be a page or two off.",
+  "Bentley Epistola column (711) is inferred from broken page numbers.",
+  "Andreas 'Homiliae XXI': Elenchus counts XXI, the Ordo lists Orationes I-XXI; entry kept as one collection with no parts since the Ordo list was only partly legible."
+ ]
+}

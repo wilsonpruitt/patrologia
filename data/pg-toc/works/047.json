@@ -1,0 +1,205 @@
+{
+  "volume": 47,
+  "source": "archive.org patrologia-volumes 047_djvu.txt",
+  "listSource": "elenchus",
+  "elenchusLines": "403-446 (found by search; the automatic cut printed NOT FOUND, no elenchus/047.txt)",
+  "colMap": "cols 7-552 (pg-colfind --stats); front matter is roman-paginated and has no column anchors",
+  "entries": [
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS, CP. ARCHIEPISCOPUS",
+      "title": "Monitum de Benedictinae Editionis nova recensione",
+      "kind": "editorial",
+      "elenchusCol": "pag. 1",
+      "bodyCol": null,
+      "bodyLine": 468,
+      "colStatus": "roman-front",
+      "greek": "latin-only",
+      "note": "Arabic p. 1 of the volume's own pagination, before col. 5. Body head 'MONITUM DE HAC BENEDICTINE EDITIONIS NOVA RECENSIONE' at line 468. A separate one-paragraph 'MONITUM' (Migne on the Latin/Greek page layout) sits at line 448 and is not in the Elenchus."
+    },
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS, CP. ARCHIEPISCOPUS",
+      "title": "Bernardi de Montfaucon Vita",
+      "kind": "editorial",
+      "elenchusCol": "III",
+      "bodyCol": null,
+      "bodyLine": 550,
+      "colStatus": "roman-front",
+      "greek": "latin-only",
+      "note": "Roman-numbered front matter; OCR has no usable column map there, so bodyCol is null. Body head 'BERNARDI DE MONTFAUCON VITA' line 550; Ordo lists III-IV."
+    },
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS, CP. ARCHIEPISCOPUS",
+      "title": "Ejusdem Epistola nuncupatoria",
+      "kind": "editorial",
+      "elenchusCol": "v",
+      "bodyCol": null,
+      "bodyLine": 589,
+      "colStatus": "roman-front",
+      "greek": "latin-only",
+      "note": "Roman-numbered front matter; OCR has no usable column map there, so bodyCol is null. Body head 'D. BERNARDI DE MONTFAUCON EPISTOLA NUNCUPATORIA' line 589; Ordo V-VI."
+    },
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS, CP. ARCHIEPISCOPUS",
+      "title": "Praefatio ejusdem",
+      "kind": "editorial",
+      "elenchusCol": "vu",
+      "bodyCol": null,
+      "bodyLine": 1726,
+      "colStatus": "roman-front",
+      "greek": "latin-only",
+      "note": "Roman-numbered front matter; OCR has no usable column map there, so bodyCol is null. Body head 'PRAEFATIO' line 1726 (OCR page marker XXI nearby is a misread). Ordo lists VII-VIII for the Praefatio opening; its sections run to XXIV, including 'De Vita S. Joannis Chrysostomi, et primo de scriptoribus' at line 1869, not entered separately."
+    },
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS, CP. ARCHIEPISCOPUS",
+      "title": "Henrici Savilii Admonitio de Scriptoribus rerum Chrysostomi, et praesertim Georgio ceterisque biographis caute legendis",
+      "kind": "editorial",
+      "elenchusCol": "XXV",
+      "bodyCol": null,
+      "bodyLine": 1984,
+      "colStatus": "roman-front",
+      "greek": "latin-only",
+      "note": "Roman-numbered front matter; OCR has no usable column map there, so bodyCol is null. Head at line 1984 follows OCR page markers XXV (1933) and XXVI (1957); Ordo XXV-XXVI. Treated as agreeing."
+    },
+    {
+      "author": "MARTYRIUS ANTIOCHENUS",
+      "title": "Panegyricum S. Joannis Chrysostomi",
+      "kind": "work",
+      "elenchusCol": "XLI",
+      "bodyCol": null,
+      "bodyLine": 2981,
+      "colStatus": "roman-front",
+      "greek": "yes",
+      "note": "Roman-numbered front matter; OCR has no usable column map there, so bodyCol is null. Latin head 'MARTYRII ANTIOCHENI PANEGYRICUM' line 2981 (between OCR markers XXXIX at 2902 and XLIII at 3084); Greek head 'SANCTI PATRIS NOSTRI MARTYRII' line 3228. Ordo XLI-XLII agrees. Text by another author, printed in this volume as a source for the Vita."
+    },
+    {
+      "author": "THEODORUS TRIMITHUNTIS",
+      "title": "De Vita et Exsilio et afflictionibus S. Joannis Chrysostomi",
+      "kind": "work",
+      "elenchusCol": "XLIII",
+      "bodyCol": null,
+      "bodyLine": 3862,
+      "colStatus": "elenchus-garbled",
+      "greek": "yes",
+      "note": "Roman-numbered front matter; OCR has no usable column map there, so bodyCol is null. Elenchus XLIII is the page of the Martyrius piece. Ordo reads LIII-LIV; body head at line 3862 sits between OCR markers L (3562) and LV (3883), and the preceding 'MONITUM IN SEQUENS THEODORI TRIMITHUNTINI' is at line 3660. Believe LIII (Ordo and body agree)."
+    },
+    {
+      "author": "GEORGIUS NICOMEDIENSIS",
+      "title": "Idiomelum in S. Joannem Chrysostomum",
+      "kind": "work",
+      "elenchusCol": "LIIIIX",
+      "bodyCol": null,
+      "bodyLine": 6373,
+      "colStatus": "elenchus-garbled",
+      "greek": "latin-only",
+      "note": "Roman-numbered front matter; OCR has no usable column map there, so bodyCol is null. Elenchus reads 'LIIIIX', unreadable. Body: head 'IDIOMELUM IN S. JOANNEM CHRYSOSTOMUM (13 Novembr.)' at line 6373; running head 'xc' at line 6300, next page marker XCI (6384). Ordo gives 'Ibid.' after the Epitome (LXXXVII). Latin text only is shown. Immediately before it, the Ordo (not the Elenchus) lists 'Epitome vitae S. Joannis Chrysostomi ex ms. Alatiano' (line 6334, not entered)."
+    },
+    {
+      "author": "PALLADIUS HELENOPOLEOS",
+      "title": "De Vita S. Joannis Chrysostomi ex Dialogo historico Palladii, Helenopoleos episcopi",
+      "kind": "work",
+      "elenchusCol": "col. 5",
+      "bodyCol": 5,
+      "bodyLine": 6391,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Head 'DE VITA S. JOANNIS CHRYSOSTOMI EX DIALOGO HISTORICO PALLADII' at line 6391, preceded by Bigot's preface (running head 'EM. BIGOTII PRAEFATIO IN PALLADIUM', not in the Elenchus). The OCR has no page number before 7 (line 7049), so col. 5 rests on the Elenchus plus the head lying one page-spread before anchor 7; Ordo end col. 82 matches the next item at 83."
+    },
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS, CP. ARCHIEPISCOPUS",
+      "title": "Vita S. Joannis Chrysostomi nunc primum adornata et multis aucta antea ignotis, excerptis ex ejusdem homiliis Constantinopoli repertis",
+      "kind": "editorial",
+      "elenchusCol": "83",
+      "bodyCol": 83,
+      "bodyLine": 17729,
+      "colStatus": "agree",
+      "greek": "latin-only",
+      "note": "Head at line 17729 'VITA S. JOANNIS CHRYSOSTOMI ... NUNC PRIMUM ADORNATA'. The OCR page number on that page reads '85' (3/5 misread); the preceding page carries col. 82 (Palladius' end) and the Ordo gives 83-264. Montfaucon's own composition; Greek appears only in quotations."
+    },
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS, CP. ARCHIEPISCOPUS",
+      "title": "Stillingi Compendium chronologicum Gestorum et Scriptorum S. Joannis Chrysostomi, excerptum ex Actis Sanctorum mensis Sept. t. IV",
+      "kind": "editorial",
+      "elenchusCol": "263",
+      "bodyCol": 263,
+      "bodyLine": 30294,
+      "colStatus": "agree",
+      "greek": "latin-only",
+      "note": "Head 'COMPENDIUM CHRONOLOGICUM' at line 30294, full title block at 30324, between anchors 262 (30202) and 264 (30297); Ordo 263-272."
+    },
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS, CP. ARCHIEPISCOPUS",
+      "title": "Parenesis sive Adhortatio ad Theodorum Lapsum, libri II",
+      "kind": "work",
+      "elenchusCol": "971",
+      "bodyCol": 277,
+      "bodyLine": 31571,
+      "colStatus": "elenchus-garbled",
+      "greek": "yes",
+      "note": "Elenchus reads '971' (7 misread as 9, 7 as 1: 277). Greek head 'ΛΟΓΟΣ ΠΑΡΑΙΝΕΤΙΚΟΣ ΕΙΣ ΘΕΟΔΩΡΟΝ ΕΚΠΕΣΟΝΤΑ' at line 31586 (title block from 31562), anchor 277 at 31559. Two monitum pages (cols 271-276) precede; Ordo lists the Parenesis from 277 and Parenesis II about 309-316."
+    },
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS, CP. ARCHIEPISCOPUS",
+      "title": "Adversus oppugnatores eorum qui Vitam monasticam inducunt, libri III",
+      "kind": "work",
+      "elenchusCol": "319",
+      "bodyCol": 319,
+      "bodyLine": 37869,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Head 'ADVERSUS OPPUGNATORES' line 37869 on the page numbered 319/320 (OCR 519/320); Monitum precedes at col. 318."
+    },
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS, CP. ARCHIEPISCOPUS",
+      "title": "Comparatio potentiae, divitiarum et excellentiae Regis, cum Monacho in verissima et Christiana philosophia vivente",
+      "kind": "work",
+      "elenchusCol": "387",
+      "bodyCol": 387,
+      "bodyLine": 47656,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Head at line 47656 on the page marked 387 (OCR '287') | 388; a short monitum ('IN SEQUENS OPUSCULUM') shares the page."
+    },
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS, CP. ARCHIEPISCOPUS",
+      "title": "De Compunctione libri II",
+      "kind": "work",
+      "elenchusCol": "393",
+      "bodyCol": 393,
+      "bodyLine": 48387,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "First head 'IN DUOS DE COMPUNCTIONE LIBROS' (Monitum) at line 48387, between anchors 392 and 394; text head 'DE COMPUNCTIONE, AD DEMETRIUM LIB. I.' at line 48575 on col. 394/395. Ordo reads 'Liber I 393-410' (OCR 303-410)."
+    },
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS, CP. ARCHIEPISCOPUS",
+      "title": "Oratio adhortatoria ad Stagirium ascetam a Daemonio vexatum, libri III",
+      "kind": "work",
+      "elenchusCol": "423",
+      "bodyCol": 422,
+      "bodyLine": 52925,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "First head 'ADMONITIO IN LIBROS AD STAGIRIUM ASCETAM A DAEMONE OBSESSUM' at line 52925 (page ~421/422; its page number reads '499'); the Latin Monitum 'IN LIBROS AD STAGIRIUM A DAEMONE VEXATUM' is at line 52992 on the page marked 423|424. Ordo: Monitum '421-424', Liber I from 425."
+    },
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS, CP. ARCHIEPISCOPUS",
+      "title": "Adversus eos qui apud se habent Subintroductas virgines, opusc. II",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 495,
+      "bodyLine": 62986,
+      "colStatus": "elenchus-garbled",
+      "greek": "yes",
+      "note": "Elenchus prints no readable column (the OCR line ends at the title). Body: Monitum 'IN DUO SEQUENTIA OPUSCULA' (Ordo 493-496), then head 'ADVERSUS EOS QUI APUD SE HABENT VIRGINES SUBINTRODUCTAS' at line 62986 on col. 495 (anchor 495 at 62977). 'Opusc. II' = two pieces: this and 'Quod regulares feminae viris cohabitare non debeant', head at line 65788 (col. ~514/515, Ordo 515-); entered once, as the Elenchus does."
+    }
+  ],
+  "problems": [
+    "The Elenchus exists at lines 403-446 of raw/pg-djvu/047.txt (garbled heading 'ELENCHUS / RERUM QUZ IN HOC TOMO XLVII CONTINENTUR'). The closing ORDO RERUM for this volume is printed at the end of PG 48 (raw/pg-djvu/048.txt lines 85042-85990; PG 47 itself says 'Ordinem rerum ... vide ad calcem partis secundae voluminis') and was used as the cross-check.",
+    "colStatus 'roman-front' (a status outside the brief's list) marks entries paginated in roman numerals or unnumbered, where the OCR gives no column map: the head is body-confirmed by line number but not mapped to a page. Lists agree where noted.",
+    "Elenchus items 1-8 belong to Montfaucon/Migne front matter and to biographical sources by other authors (Martyrius, Theodorus, Georgius Nicomediensis, Palladius), not to Chrysostom's own writings.",
+    "Not entered (Ordo or body only): 'Epitome vitae S. Joannis Chrysostomi ex ms. Alatiano' (line 6334), Bigot's Praefatio in Palladium (running head at line ~6384), and the sections of Montfaucon's Praefatio.",
+    "The pg-colfind map for 047 runs to col 552, but the Elenchus-listed matter ends with the 'Quod regulares feminae' opuscule (~col 532); the OCR file seems to run into the opening of PG 48 (De Virginitate, col 533).",
+    "Column of 'Stagirium' (423 vs body 421-423) and of Palladius (col 5) rest on interpolation: page numbers near them are missing or misread.",
+    "Parts were NOT built: the Ordo lists pieces (Parenesis I/II, Libri I-III of the Oppugnatores, Compunctione I-II, Stagirium I-III) with columns heavily garbled; this volume is a set of single opuscula, no homily series."
+  ]
+}

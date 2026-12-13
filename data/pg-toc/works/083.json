@@ -1,0 +1,103 @@
+{
+  "volume": 83,
+  "source": "archive.org patrologia-volumes 083_djvu.txt",
+  "elenchusLines": "raw 181-266 (front, no columns); Ordo 121628-122200",
+  "colMap": "cols 11-1525 (pg-colfind --stats)",
+  "listSource": "elenchus",
+  "entries": [
+    {
+      "author": "THEODORETUS CYRENSIS EPISCOPUS",
+      "title": "Eranistes seu Polymorphus",
+      "kind": "work",
+      "elenchusCol": "21",
+      "bodyCol": 27,
+      "bodyLine": 1036,
+      "colStatus": "elenchus-garbled",
+      "greek": "yes",
+      "note": "Front Elenchus prints no columns; Ordo reading shown as elenchusCol. Ordo '21' (7->1 = 27). Body: Greek 'EPANISTES E POLYMORPHOS' at 1027, Latin head at 1036; anchor 26 at line 958, 29 at 1106, so the head page is 27|28 (inferred from the gap, no anchor printed in OCR). Ordo lists Praefatio 21 and the three Dialogi (II 106, III 219)."
+    },
+    {
+      "author": "THEODORETUS CYRENSIS EPISCOPUS",
+      "title": "Demonstrationes per syllogismos (ex Photii cod. xlvi)",
+      "kind": "work",
+      "elenchusCol": "318",
+      "bodyCol": 318,
+      "bodyLine": 25054,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Anchor 318 at line 24963; running head 'DEMONSTRAT. PER SYLLOGISMOS' begins at 24960 (col 316). The three demonstrations have Ordo columns 318/323/330 (garbled '518', '930') but kept as one entry."
+    },
+    {
+      "author": "THEODORETUS CYRENSIS EPISCOPUS",
+      "title": "Compendium haereticarum fabularum",
+      "kind": "work",
+      "elenchusCol": "555",
+      "bodyCol": 335,
+      "bodyLine": 26462,
+      "colStatus": "elenchus-garbled",
+      "greek": "yes",
+      "note": "Ordo has no column on the title line; its next line 'Epistola auctoris nuncupatoria 555' reads 335 (3->5), and Liber I 339. Body: anchors 335 (26360), 336 (26389); head 'COMPENDIUM' at 26462, running head 'HAERETICAR. FABULAR. COMPENDIUM' at 26491. Five books, Greek and Latin."
+    },
+    {
+      "author": "THEODORETUS CYRENSIS EPISCOPUS",
+      "title": "De Providentia (orationes decem)",
+      "kind": "work",
+      "elenchusCol": "058",
+      "bodyCol": 555,
+      "bodyLine": 43372,
+      "colStatus": "elenchus-garbled",
+      "greek": "yes",
+      "note": "Ordo '058' unreadable (probably 556); body Greek head 'TOY MAKARIOU THEODORETOU EPISKOPOU KYROU PERI PRONOIAS' at 43372, Latin 'DE PROVIDENTIA ORATIONES DECEM' at 43393; anchor 556 at 43327 (OCR '9229' at 43321)."
+    },
+    {
+      "author": "THEODORETUS CYRENSIS EPISCOPUS",
+      "title": "Graecarum affectionum curatio",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 775,
+      "bodyLine": 62154,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Ordo has no column on the title line (reads 'TIS'); its Monitum Lectori '713' (probably 773-775), Praefatio Sylburgii '718', Prologus '785'. Body: header 'DE PROVIDENTIA ORATIO X' 773|774 at line ~62046, then the title block (Greek 'THEODORETOU ... HELLENIKON THERAPEUTIKE', Latin head 62173) then Gaisford and Sylburgius prefaces in Latin (to ~782), Prologus ~783, Greek/Latin text. Col 775 inferred from the previous page 773|774; tool anchor says 774. The title page itself is Latin/Greek title lines only; the text proper is Greek with Latin."
+    },
+    {
+      "author": "THEODORETUS CYRENSIS EPISCOPUS",
+      "title": "Libellus contra Nestorium (ad Sporacium)",
+      "kind": "work",
+      "elenchusCol": "1031",
+      "bodyCol": 1153,
+      "bodyLine": 91943,
+      "colStatus": "elenchus-garbled",
+      "greek": "yes",
+      "note": "Ordo '1031' (?; also Monitum de libello 1151, Admonitio 1171); body running header '1153 LIBELLUS CONTRA NESTORIUM 1154' at 91943 with the Greek title 'THEODORETOU EPISKOPOU KYROU KATA NESTORIOU PROS SPORAKION' just after. Greek and Latin side by side."
+    },
+    {
+      "author": "THEODORETUS CYRENSIS EPISCOPUS",
+      "title": "De Trinitate",
+      "kind": "work",
+      "elenchusCol": "116;",
+      "bodyCol": 1167,
+      "bodyLine": 92925,
+      "colStatus": "agree",
+      "greek": "latin-only",
+      "note": "Ordo '116;' (last digit lost); body anchors 1167 (92916), 1168 (92922); head 'INCIPIT BEATI THEODORETI DE TRINITATE' at 92925; the ~100 lines after the head are Latin only (no Greek printed in this item)."
+    },
+    {
+      "author": "THEODORETUS CYRENSIS EPISCOPUS",
+      "title": "Epistolae",
+      "kind": "work",
+      "elenchusCol": "414714",
+      "bodyCol": 1171,
+      "bodyLine": 93322,
+      "colStatus": "elenchus-garbled",
+      "greek": "yes",
+      "note": "Ordo '414714' unreadable; title block 'BEATI THEODORETI EPISCOPI CYRI EPISTOLAE' at 93322, Admonitio Jac. Sirmondi at 93338 (Ordo 1171), Testimonia, then '1173 | EPISTOLA I | 1174' at 93351 and the Greek head 'TOY MAKARIOU THEODORETOU EPISKOPOU KYROU EPISTOLAI' at 93385. Col 1171 inferred from the Ordo's column for the Admonitio, which follows the title 16 lines later; OCR anchors there are lost (1168 at 92922, 1173 at 93351). The Ordo lists the individual letters (e.g. Ep. I 1174, XXVIII 1206) but they are not parts here: Elenchus gives one item. Greek and Latin."
+    }
+  ],
+  "problems": [
+    "Elenchus prints no columns; Ordo Rerum (raw lines 121628-122200) read for cross-check but heavily garbled (digits 1->7, 5->3->9, stray '058', '414714').",
+    "Not in the Elenchus and not entered: Schulze's Benevolo lectori (col 9), Veterum et recentiorum testimonia (13), Ordo editionis Sirmondianae (19), Monitum Lectori (Graec. aff. cur.), Praefatio Sylburgii, Monitum de libello (1151), Admonitio Sirmondi (1171), Testimonia de his epistolis, indices.",
+    "Graecarum affectionum curatio column 775 is inferred from the page header before it, not read.",
+    "Epistolae column 1171 is inferred, not read."
+  ]
+}

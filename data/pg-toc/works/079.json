@@ -1,0 +1,282 @@
+{
+  "volume": 79,
+  "source": "archive.org patrologia-volumes 079_djvu.txt",
+  "elenchusLines": "raw 368-423; Ordo 122075-122240",
+  "colMap": "cols 1-1527 (pg-colfind --stats)",
+  "listSource": "elenchus",
+  "entries": [
+    {
+      "author": "S. NILUS ABBAS",
+      "title": "Epistolarum libri quatuor (ex editione Leonis Allatii cum Petri Possini recensione collata)",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 57,
+      "bodyLine": 3677,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Front Elenchus prints no columns; Ordo column shown as elenchusCol. Greek title lines 'TOY EN AGIOIS PATROS HEMON NEILOU ... EPISTOLON BIBLIA A' at 3668-3677, Latin 'EPISTOLARUM LIBRI QUATUOR' at 3684, then Allatius's dedication (Ordo col 58) and Nomina eorum (Ordo 59). Page number only inferred: running head at line 3583 reads '99 NOTITIA IN S. NILUM. 55' (likely 57|58), next header '99' at 3728 (likely 59). Letters proper begin Liber I at col 82 (Ordo), Greek and Latin."
+    },
+    {
+      "author": "S. NILUS ABBAS",
+      "title": "Narrationes de caede monachorum in monte Sina (ex editione Petri Possini)",
+      "kind": "work",
+      "elenchusCol": "581",
+      "bodyCol": 581,
+      "bodyLine": 47495,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Ordo gives 581 for Possini's Monitum (583 for his dedicatory epistle). Body: head NARRATIONES at line 47495 just after anchor 581. The Greek text runs from about col 591 (Greek/Latin columns); the head page itself is Latin preface."
+    },
+    {
+      "author": "S. NILUS ABBAS",
+      "title": "Oratio in Albianum (ex ejusdem editione)",
+      "kind": "work",
+      "elenchusCol": "695",
+      "bodyCol": 695,
+      "bodyLine": 55607,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Ordo 695; chain anchor 695 at line 55588, head at 55607."
+    },
+    {
+      "author": "S. NILUS ABBAS",
+      "title": "Liber de monastica exercitatione (Opuscula a Josepho Maria Suaresio primum edita)",
+      "kind": "work",
+      "elenchusCol": "119",
+      "bodyCol": 719,
+      "bodyLine": 57073,
+      "colStatus": "elenchus-garbled",
+      "greek": "yes",
+      "note": "Ordo '119' = 719 (7->1): body headers '715 JOS. MAR. SUARESII 716' at 56900, '117 PRAEFATIO 118' = 717/718 at 56983, '120' = 719/720 at 57056, then the Greek head (57059) and Latin head (57073). Suaresius's dedication (Ordo 'Ili' = 711) and Praefatio (715) precede it and sit under the Opuscula heading at line 56830 (col 713, OCR); Elenchus heading 'Opuscula ... a Josepho Maria Suaresio primum edita' is a section heading with no column of its own."
+    },
+    {
+      "author": "S. NILUS ABBAS",
+      "title": "Peristeria seu Tractatus de virtutibus excolendis et vitiis fugiendis",
+      "kind": "work",
+      "elenchusCol": "811",
+      "bodyCol": 811,
+      "bodyLine": 64082,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Ordo 811 (also 811 for Sectio I Praefatio); body head at 64082 with chain anchor 813 at 64182 (page 811|812). The tool's 'col ~806' lags."
+    },
+    {
+      "author": "S. NILUS ABBAS",
+      "title": "Tractatus de paupertate voluntaria (ad Magnam)",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 965,
+      "bodyLine": 75764,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Ordo number lost: the Ordo gives only two detached numbers (1062, 1094) for the three titles Paupertate / Praestantia / Eulogium; assignment inferred from the body. OCR '961' at 75687 and '908' at 75693 are probably the page header 965|966 (tool anchor says 966)."
+    },
+    {
+      "author": "S. NILUS ABBAS",
+      "title": "De monachorum praestantia",
+      "kind": "work",
+      "elenchusCol": "1062",
+      "bodyCol": 1062,
+      "bodyLine": 82690,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Ordo detached number 1062 assigned by the body (anchor 1062 at 82676, head 82690)."
+    },
+    {
+      "author": "S. NILUS ABBAS",
+      "title": "Tractatus ad Eulogium monachum",
+      "kind": "work",
+      "elenchusCol": "1094",
+      "bodyCol": 1094,
+      "bodyLine": 86874,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Ordo detached number 1094 assigned by the body (anchors 1093 at 86871, 1094 at 86877)."
+    },
+    {
+      "author": "S. NILUS ABBAS",
+      "title": "De vitiis quae opposita sunt virtutibus",
+      "kind": "work",
+      "elenchusCol": "1159",
+      "bodyCol": 1140,
+      "bodyLine": 90305,
+      "colStatus": "elenchus-garbled",
+      "greek": "yes",
+      "note": "Ordo reads 1159 (preceded by a stray '152'); 1159 falls inside De octo spiritibus malitiae (1146-1165), so garbled. Body anchors 1139 at 90248, 1140 at 90254, head at 90305."
+    },
+    {
+      "author": "S. NILUS ABBAS",
+      "title": "De octo spiritibus malitiae",
+      "kind": "work",
+      "elenchusCol": "1146",
+      "bodyCol": 1146,
+      "bodyLine": 90614,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Anchor 1146 at line 90603, head at 90614."
+    },
+    {
+      "author": "S. NILUS ABBAS",
+      "title": "De oratione",
+      "kind": "work",
+      "elenchusCol": "1166",
+      "bodyCol": 1165,
+      "bodyLine": 92073,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Ordo 1166; anchor 1165 at 92070, head at 92073 (Greek head 'EJUSDEM DE ORATIONE' at 92086)."
+    },
+    {
+      "author": "S. NILUS ABBAS",
+      "title": "De malignis cogitationibus",
+      "kind": "work",
+      "elenchusCol": "1159",
+      "bodyCol": 1200,
+      "bodyLine": 95159,
+      "colStatus": "elenchus-garbled",
+      "greek": "yes",
+      "note": "Ordo reads 1159, which lies inside De octo spiritibus; body head 'DE DIVERSIS MALIGNIS COGITATIONIBUS' at 95159, anchor 1200 at 95097."
+    },
+    {
+      "author": "S. NILUS ABBAS",
+      "title": "Institutio ad monachos",
+      "kind": "work",
+      "elenchusCol": "1355",
+      "bodyCol": 1235,
+      "bodyLine": 97734,
+      "colStatus": "elenchus-garbled",
+      "greek": "yes",
+      "note": "Ordo reads 1355 (1235 with 3/2 swapped); 1355 lies inside Suaresii Liber chronologicus region; body anchor 1235 at 97717, head at 97734."
+    },
+    {
+      "author": "S. NILUS ABBAS",
+      "title": "Sententiae",
+      "kind": "work",
+      "elenchusCol": "1259",
+      "bodyCol": 1239,
+      "bodyLine": 98063,
+      "colStatus": "elenchus-garbled",
+      "greek": "yes",
+      "note": "Ordo reads 1259, which lies inside Capita paraenetica (1248-1261). Body: Greek head 'TOY AYTOY OSIOY PATROS HEMON NEILOU' at 98063, Latin 'SENTENTIAE' at 98164."
+    },
+    {
+      "author": "S. NILUS ABBAS",
+      "title": "Capita paraenetica (ex Auctario Frontonis Ducaei)",
+      "kind": "work",
+      "elenchusCol": "125)",
+      "bodyCol": 1249,
+      "bodyLine": 98892,
+      "colStatus": "elenchus-garbled",
+      "greek": "yes",
+      "note": "Ordo '125)' unreadable last digit; body running head at 98892, OCR '1919' at 98889 (= 1249) and 1250 at 98895."
+    },
+    {
+      "author": "S. NILUS ABBAS",
+      "title": "Sermo in illud Evangelii: Nunc qui habet sacculum, tollat, similiter et peram, etc.",
+      "kind": "work",
+      "elenchusCol": "1263",
+      "bodyCol": 1263,
+      "bodyLine": 100211,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "OCR '4203' (= 1263) at 100175, '1204' (= 1264) at 100190; head at 100211."
+    },
+    {
+      "author": "S. NILUS ABBAS",
+      "title": "Tractatus moralis",
+      "kind": "work",
+      "elenchusCol": "427)",
+      "bodyCol": 1279,
+      "bodyLine": 101476,
+      "colStatus": "elenchus-garbled",
+      "greek": "yes",
+      "note": "SPURIA section begins at line 101395 (page 1279|1280); this is its first item. Ordo '427)' unreadable. Elenchus heads this block 'SPURII' (garbled 'SPURL.')."
+    },
+    {
+      "author": "S. NILUS ABBAS",
+      "title": "De tentatione monachi Pachon (Diegesis / Narratio S. P. N. Nili de Pachon)",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 1311,
+      "bodyLine": 103838,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Not listed in the closing Ordo. Body: Greek head 'DIEGESIS TOU AGIOU NEILOU' at 103838, Latin 'NARRATIO S. P. N. NILI' at 103845, page header 1311|1312 at 103747-103752, anchor 1313 at 103873. Follows the end of the Epicteti Manuale (ch. LXXIII, line ~103823)."
+    },
+    {
+      "author": "S. NILUS ABBAS",
+      "title": "Epicteti Manuale",
+      "kind": "work",
+      "elenchusCol": "1256",
+      "bodyCol": 1285,
+      "bodyLine": 101854,
+      "colStatus": "elenchus-garbled",
+      "greek": "yes",
+      "note": "Ordo 1256 lies inside Capita paraenetica; body OCR '1985' at 101821 (= 1285) and '1256' at 101860 (= 1286). Elenchus order puts Pachon before Epicteti but the body prints the Manuale first (101854) and Pachon after (103838). Both are Greek and Latin."
+    },
+    {
+      "author": "S. NILUS ABBAS",
+      "title": "Jos. Mariae Suaresii Dissertatio de operibus S. Nili",
+      "kind": "editorial",
+      "elenchusCol": "",
+      "bodyCol": 1315,
+      "bodyLine": 104062,
+      "colStatus": "body-only",
+      "greek": "latin-only",
+      "note": "Editorial. Greek title line 'TOY AYTOY' at 104031 is the end of the Pachon-block; Dissertatio itself Latin. Ordo gives only a lone stray '8' for it."
+    },
+    {
+      "author": "S. NILUS ABBAS",
+      "title": "Ejusdem liber chronologicus de vita S. Nili",
+      "kind": "editorial",
+      "elenchusCol": "1567",
+      "bodyCol": 1367,
+      "bodyLine": 108844,
+      "colStatus": "elenchus-garbled",
+      "greek": "latin-only",
+      "note": "Editorial (Suaresius's chronological life). Ordo '1567' beyond the column map of the volume's content; body anchor 1367 at 108841."
+    },
+    {
+      "author": "S. NILUS ABBAS",
+      "title": "De octo vitiosis cogitationibus (ex editione J.-B. Cotelerii)",
+      "kind": "work",
+      "elenchusCol": "1155",
+      "bodyCol": 1436,
+      "bodyLine": 113855,
+      "colStatus": "elenchus-garbled",
+      "greek": "yes",
+      "note": "Supplementum ad scripta genuina S. Nili section; Ordo reads 1155, which lies inside De octo spiritibus; body Greek head 'TOY AGIOU NEILOU PERI TON OKTO TES KAKIAS LOGISMON' at 113850, anchors 1435 (113838), 1436 (113847)."
+    },
+    {
+      "author": "S. NILUS ABBAS",
+      "title": "Sermonum et homiliarum fragmenta ex Photio",
+      "kind": "work",
+      "elenchusCol": "4490",
+      "bodyCol": 1490,
+      "bodyLine": 118317,
+      "colStatus": "elenchus-garbled",
+      "greek": "yes",
+      "note": "Supplementum section; Ordo '4490' = 1490 (1->4); body 'ORATIONUM ET HOMILIARUM FRAGMENTA EX PHOTIO' at 118317, anchor 1490 at 118270."
+    },
+    {
+      "author": "HYPERECHIUS ABBAS",
+      "title": "Hyperechii abbatis capitula adhortatoria ad monachos (ex editione Francisci Combefisii)",
+      "kind": "work",
+      "elenchusCol": "1&1",
+      "bodyCol": 1471,
+      "bodyLine": 116782,
+      "colStatus": "elenchus-garbled",
+      "greek": "yes",
+      "note": "Appendix; Ordo '1&1' read as 1471. Body: Greek head 'TOY MAKARIOU HYPEREXIOU PARAINESIS ASKETON' and Latin 'BEATI HYPERECHII ADHORTATIO AD MONACHOS' at 116782, OCR '1173' at 116802, anchor 1474 at 116887. In the body this item stands BEFORE the Photius fragments (1471 vs 1490); the Elenchus lists it last."
+    }
+  ],
+  "problems": [
+    "Elenchus prints no column numbers at all (list is Greek/Latin 'S. Nilus abbas' title list); columns are from the closing Ordo Rerum (raw lines 122075-122240) cross-read with the body, and the Ordo is badly garbled after col ~1100.",
+    "Elenchus bracket headings ('Opuscula ... primum edita', 'SPURII', 'SUPPLEMENTUM ad scripta genuina', 'APPENDIX') have no columns and are not entries; noted in the first entry beneath each.",
+    "Front matter not in the Elenchus (Notitia col 9, Notitia altera col 26, Index) not entered; the Ordo lists also 'Index analyticus' 1903 (garbled) as apparatus.",
+    "The Elenchus order differs from the body for Pachon/Epicteti (body: Epicteti 1285, Pachon 1311) and for Hyperechius (body 1471) vs Photius fragments (1490).",
+    "Epistolae column 57 is inferred from a running head read as '55' and the Ordo values 58/59 for the next pieces; bodyCol null would be equally defensible.",
+    "Ordo-listed 'Tractatus ad Eulogium de vitiis' etc. appear in the Ordo as one-line titles; the closing Ordo also splits the Narrationes into seven narrations with columns (519, 611, 626, 612, 655, 619, 30, all garbled); kept as one entry without parts since the numbers are unreliable.",
+    "The OCR text of PG 79 near line 122203-122213 contains a stray second ORDO header ('QUAE IN HOC TOMO CONTINENTUR') with unaligned numbers (1062, 1094, 152, 1159)."
+  ]
+}

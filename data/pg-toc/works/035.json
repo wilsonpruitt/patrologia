@@ -1,0 +1,37 @@
+{
+  "volume": 35,
+  "source": "archive.org patrologia-volumes 035_djvu.txt",
+  "listSource": "elenchus",
+  "elenchusLines": "260-342 (list proper is lines ~262-266, one item; remainder is the Praefatio generalis)",
+  "colMap": "cols 1–1259 (pg-colfind --stats)",
+  "entries": [
+    {
+      "author": "S. GREGORIUS THEOLOGUS, ARCHIEPISCOPUS CONSTANTINOPOLITANUS (auctore Gregorio presbytero)",
+      "title": "Vita S. Gregorii Theologi (Gregorii presbyteri, Graece conscripta)",
+      "kind": "work",
+      "listedIn": "ordo-only",
+      "elenchusCol": "",
+      "bodyCol": 243,
+      "bodyLine": 12724,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Not in the Elenchus; the closing Ordo Rerum lists 'Vita S. Gregorii a Gregorio presbytero Graece conscripta' but its column number is lost in the OCR. OCR shows the title block (Greek head 'BIOS TOY EN AGIOIS PATROS HEMON GREGORIOU', then 'VITA S. PATRIS NOSTRI GREGORII THEOLOGI ... AUCTORE GREGORIO PRESBYTERO') on the page chained as 245/244, read here as the 243/244 page after 'Monitum in Vitam sequentem' at col ~241 (Ordo: 241). Column 243 is inferred from that sequence."
+    },
+    {
+      "author": "S. GREGORIUS THEOLOGUS, ARCHIEPISCOPUS CONSTANTINOPOLITANUS",
+      "title": "Orationes",
+      "kind": "work",
+      "elenchusCol": "393",
+      "bodyCol": 393,
+      "bodyLine": 24093,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Elenchus names the whole series as one item 'Orationes'. OCR shows the first body matter at col 393 (running head 'ORATIO I. - MONITUM', 'Monitum in sequentem orationem', line 24099); the Greek title block 'ORATIONES.' / 'ORATIO I.' sits at col 395 (line 24175), with Greek (AOGOS A'). Ordo Rerum gives Monitum in primam orationem 393, Oratio I 395. The series runs through at least Oratio XXVI (col ~1227) to the end of the volume (col 1259); the Ordo lists each oration with its own column, not entered here because the Elenchus gives one item."
+    }
+  ],
+  "problems": [
+    "Elenchus yields a single item, Orationes, col 393 (OCR shows stray fragments '2890 , 643 v.' beside it, ignored). Volume is essentially ONE work: S. Gregory Nazianzen's Orationes (I-XXVI), with Praefatio generalis, a Vita by Gregory the Presbyter, testimonia and Billius/Leuvenklaius/Morelli prefaces as front matter.",
+    "Ordo-only editorial items NOT entered: Praefatio generalis (col 9), Selecta veterum et recentiorum testimonia (~305), Praefationes Jacobi Billii (313), Praefatio Leuvenklaii, Procemia Morelli, Praefatio Montacutii, Epistola Genebrardi, Elogium Billii, Similia ex operibus Gregorii collecta (587 by OCR; sits before Orationes at 393, so 587 is a misread), Monitum in Vitam (241).",
+    "Ordo Vita column unreadable; 243 inferred from sequence, not read."
+  ]
+}

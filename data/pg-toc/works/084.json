@@ -1,0 +1,110 @@
+{
+ "volume": 84,
+ "source": "archive.org patrologia-volumes 084_djvu.txt",
+ "listSource": "elenchus",
+ "elenchusLines": "213-239",
+ "colMap": "cols 0-1283 (pg-colfind --stats)",
+ "entries": [
+  {
+   "author": "THEODORETUS CYRENSIS EPISCOPUS",
+   "title": "Joannis Garnerii Auctarium ad Opera Theodoreti",
+   "kind": "work",
+   "elenchusCol": "19",
+   "bodyCol": 19,
+   "bodyLine": 673,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Head 'AUCTARIUM THEODORETI ... A JOANNE GARNERIO ADORNATUM' at line 673; OCR chain lags (col 14, next anchor 22) but the next page's running head carries 22, so the head page is 19/20. Elenchus and Ordo both give 19. Ordo splits it: ad tom. I (19), ad tom. III (31), ad tom. IV (51); Greek and Latin side by side."
+  },
+  {
+   "author": "THEODORETUS CYRENSIS EPISCOPUS",
+   "title": "Ejusdem dissertatio prima, de vita Theodoreti",
+   "kind": "editorial",
+   "elenchusCol": "89",
+   "bodyCol": 89,
+   "bodyLine": 5910,
+   "colStatus": "agree",
+   "greek": "latin-only",
+   "note": "Head 'HISTORIA THEODORETI ... PRAEFATIO' at line 5910; printed number OCR'd as '85', but the previous page is 88 so this is 89. Garnier's Latin dissertation (running head GARNERII DISSERTATIO I)."
+  },
+  {
+   "author": "THEODORETUS CYRENSIS EPISCOPUS",
+   "title": "Dissertatio II, de libris Theodoreti (cum appendice de dialogis adv. Arianos, Macedonianos, etc.)",
+   "kind": "editorial",
+   "elenchusCol": "198",
+   "bodyCol": 198,
+   "bodyLine": 14639,
+   "colStatus": "agree",
+   "greek": "latin-only",
+   "note": "Head DISSERTATIO II at line 14639; Ordo gives 197 for the title leaf (running head 'DE LIBRIS THEODORETI' at col 197, line 14572)."
+  },
+  {
+   "author": "THEODORETUS CYRENSIS EPISCOPUS",
+   "title": "Dissertatio III, de fide Theodoreti",
+   "kind": "editorial",
+   "elenchusCol": "394",
+   "bodyCol": 394,
+   "bodyLine": 30419,
+   "colStatus": "agree",
+   "greek": "latin-only",
+   "note": ""
+  },
+  {
+   "author": "THEODORETUS CYRENSIS EPISCOPUS",
+   "title": "Dissertatio IV, de quinta synodo generali",
+   "kind": "editorial",
+   "elenchusCol": "455",
+   "bodyCol": 456,
+   "bodyLine": 35495,
+   "colStatus": "agree",
+   "greek": "latin-only",
+   "note": "Head DISSERTATIO IV CRITICA at line 35495 sits in col 456; running head at 455 (line 35381). Within +-1."
+  },
+  {
+   "author": "THEODORETUS CYRENSIS EPISCOPUS",
+   "title": "Dissertatio V, de Theodoreti et Orientalium causa (with Synodicon adversus Tragoediam Irenaei, ex ed. Mansi)",
+   "kind": "editorial",
+   "elenchusCol": "550",
+   "bodyCol": 550,
+   "bodyLine": 43172,
+   "colStatus": "agree",
+   "greek": "latin-only",
+   "note": "Contains Synodicon adversus Tragoediam Irenaei (head line 43220, Mansi Praemonitio, Baluzii Praefatio, Index capitum), per the Elenchus parenthesis; not a separate entry. Ordo lists Pramonitio Mansi at 551 and Praefatio Baluzii at 301 (garbled)."
+  },
+  {
+   "author": "THEODORETUS CYRENSIS EPISCOPUS",
+   "title": "De Trinitate Dialogi VII (Athanasio a quibusdam, ab aliis Theodoreto ascripti)",
+   "kind": "crossref",
+   "elenchusCol": "",
+   "bodyCol": null,
+   "bodyLine": 68068,
+   "colStatus": "unlocated",
+   "greek": "unknown",
+   "note": "Not in the front Elenchus; the closing Ordo lists it as 'memorantur tantum'. Body stub (line 68068) says printed among Athanasii Opera, editionis nostrae tom. IV, col. 407-491. The stub sits on the page just before Index Graecus (OCR chain 862 then 867; page numbers lost), so about col 865, but no number is read there.",
+   "listedIn": "ordo-only",
+   "crossRefVolume": null,
+   "crossRefCol": "407-491 (Athanasii Opera, tom. IV of Migne's edition; PG volume not stated)"
+  },
+  {
+   "author": "THEODORETUS CYRENSIS EPISCOPUS",
+   "title": "Eutherii Tyanensis Sermones",
+   "kind": "crossref",
+   "elenchusCol": "",
+   "bodyCol": null,
+   "bodyLine": 68080,
+   "colStatus": "unlocated",
+   "greek": "unknown",
+   "note": "Ordo-only. Body stub (line 68080) says 'Vide eumdem Athanasii nostri tomum col. 1337 sqq.'; Ordo says col. 1557 sqq. (disagree between stub and Ordo; neither is on this volume).",
+   "listedIn": "ordo-only",
+   "crossRefVolume": null,
+   "crossRefCol": "1337 (body stub) / 1557 (Ordo)"
+  }
+ ],
+ "problems": [
+  "elenchus/084.txt was a FALLBACK cut; the real front ELENCHUS is at lines 213-239 of the raw OCR and was used (six items, all with columns).",
+  "Whole volume is Garnier's Auctarium + five dissertations; Theodoret's own texts are in PG 80-83. Essentially ONE work (Garnier's Auctarium and dissertations on Theodoret), the dissertations being editorial/Latin.",
+  "The Ordo also lists, without Elenchus entries: Schulze ad Lectorem (9), Ordo editionis Sirmondi et Novae (15), Pentalogium de Incarnatione, Index Graecus/Glossarium Theodoreteum (865), Index figurarum, Index in omnia opera, Index locorum biblicorum, Index versionum. Editorial/apparatus, not entered. Also the Auctarium sub-items (Encomium in Nativitatem Joannis Baptistae, Homilia Chalcedone habita, Pentalogium, etc.) are Ordo sub-items with their own columns; not made parts (Elenchus gives one item).",
+  "Ordo of 084 is badly OCR'd (e.g. 'Cap. VI 551', 'DISS. III 595'); not used to override the Elenchus.",
+  "Dialogi VII and Eutherii Sermones entered as ordo-only crossrefs with no readable column."
+ ]
+}

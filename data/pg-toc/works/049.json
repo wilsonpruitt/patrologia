@@ -1,0 +1,71 @@
+{
+  "volume": 49,
+  "source": "archive.org patrologia-volumes 049_djvu.txt",
+  "listSource": "elenchus",
+  "elenchusLines": "324-338 (found by search; the automatic cut printed NOT FOUND, no elenchus/049.txt)",
+  "colMap": "cols 1-418 (pg-colfind --stats); anchors are sparse and misread (143 of 418); columns settled by header runs (e.g. '221 ... 33', '243-244')",
+  "entries": [
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS, CP. ARCHIEPISCOPUS",
+      "title": "Homiliae XXI de Statuis ad populum Antiochenum habitae",
+      "kind": "work",
+      "elenchusCol": "col. 15",
+      "bodyCol": 15,
+      "bodyLine": 870,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Monitum 'IN VIGINTI ET UNAM HOMILIAS' at line 374 (col ~9-14; Ordo lists the Monitum before 15). Greek head 'ΕΙΣ ΤΟΥΣ ΑΝΔΡΙΑΝΤΑΣ ΟΜΙΛΙΑΙ ΚΑ' at line 883 on the page headed '15 HOMILIAE AD POPULUM ANTIOCHENUM HABITAE 16' (line 842). One series of 21 homilies; the 21st (post Pascha) closes the series near col 221. The volume's opening Monitum (cols 1-8) is not in the Elenchus."
+    },
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS, CP. ARCHIEPISCOPUS",
+      "title": "Catecheses II ad illuminandos",
+      "kind": "work",
+      "elenchusCol": "293",
+      "bodyCol": 223,
+      "bodyLine": 29852,
+      "colStatus": "elenchus-garbled",
+      "greek": "yes",
+      "note": "Elenchus reads '293' (a 3 misread as 9: 223). Body: Monitum 'IN CATECHESES PRIMAM ET SECUNDAM AD ILLUMINANDOS' at line 29743 right after the last homily of De Statuis (OCR anchor 221 at 29729); Latin head 'CATECHESIS PRIMA AD ILLUMINANDOS' at line 29852 and Greek head 'ΚΑΤΗΧΗΣΙΣ ΠΡΩΤΗ' at 29974, about one column past anchor 221. Catechesis II head at line 30956. Column 223 is interpolated (no page number reads 223 directly); Ordo reads '221-323'."
+    },
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS, CP. ARCHIEPISCOPUS",
+      "title": "Homiliae III de imbecillitate diaboli",
+      "kind": "work",
+      "elenchusCol": "243",
+      "bodyCol": 243,
+      "bodyLine": 32480,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Monitum 'IN TRES SEQUENTES HOMILIAS' at line 32334 (page 241|242, Migne's header '211-212'); Latin head 'ADVERSUS EOS QUI DICUNT DAEMONES GUBERNARE RES HUMANAS' (Homilia I) at line 32480 on the page headed 243|244 (OCR garbled). Series: 'Daemones non gubernare mundum' (I), 'De diabolo tentatore' (II at line 34211, III later). Ordo lists three homilies."
+    },
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS, CP. ARCHIEPISCOPUS",
+      "title": "Homiliae IX de Poenitentia",
+      "kind": "work",
+      "elenchusCol": "211",
+      "bodyCol": 277,
+      "bodyLine": 36609,
+      "colStatus": "elenchus-garbled",
+      "greek": "yes",
+      "note": "Elenchus reads '211' (7 misread as 1: 277; Ordo 'Monitum in Homilias de Poenitentia 275-277'). Body: Monitum 'IN HOMILIAS DE POENITENTIA' at line 36439; Greek head 'ΛΟΓΟΣ ΠΕΡΙ ΜΕΤΑΝΟΙΑΣ' at line 36609; Latin 'DE POENITENTIA. HOMIL. I.' at line 36741, header '277|278'. Nine homilies run to about col 350 (IX at line 45922)."
+    },
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS, CP. ARCHIEPISCOPUS",
+      "title": "Sermones panegyrici in Solemnitates D. N. Jesu Christi et Sanctorum",
+      "kind": "work",
+      "elenchusCol": "351",
+      "bodyCol": 351,
+      "bodyLine": 46456,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Title block 'SERMONES PANEGYRICI IN SOLEMNITATES DOMINI NOSTRI JESU CHRISTI ET SANCTORUM' at line 46456 with Monitum (cols ~349-350, header '349-350' at line 46508); Greek head of the first piece, 'In diem natalem', at line 46590 on the page numbered 351|352 (OCR '991'/'«52'). The collection continues into PG 50 (Elenchus there: cols 417-719). The pg-colfind map lags (shows cols 357-365 for these lines): its anchors are misread in this stretch."
+    }
+  ],
+  "problems": [
+    "The Elenchus exists at lines 324-338 of raw/pg-djvu/049.txt (heading 'ELENCHUS / OPERUM QUAE IN HOO TOMO XLIX CONTINENTUR', five items). The only other Migne list is the closing ORDO RERUM, printed at the end of PG 50 (raw/pg-djvu/050.txt lines 58292-59050), which covers PG 49 and PG 50.",
+    "Two Elenchus columns are garbled: Catecheses '293' (=223) and Poenitentia '211' (=277). Statuis, imbecillitate and Sermones panegyrici agree with the body.",
+    "The volume is a run of homily series, not one work: Statuis (21 homilies, cols 15-~221), Catecheses II, Homiliae III (daemones/diabolus), Poenitentia IX, then the beginning of the Sermones panegyrici (351 to the end, continued in PG 50). The volume's opening Monitum (cols 1-8) is not in the Elenchus and not entered.",
+    "Parts were NOT built. The Ordo (raw/pg-djvu/050.txt lines 58292-58700) lists each homily with a column pair (e.g. Statuis I 15-26? ... XXI to 221), but the columns are heavily garbled ('15-16', '15 54', '51-92', '97-213'). The Sermones panegyrici pieces are listed there too.",
+    "pg-colfind --stats reports the map ends at col 418; the OCR for the last columns of this file is mostly noise (tail of file)."
+  ]
+}

@@ -1,0 +1,281 @@
+{
+ "volume": 43,
+ "source": "archive.org patrologia-volumes 043_djvu.txt",
+ "listSource": "elenchus",
+ "elenchusLines": "391-446",
+ "colMap": "cols 11–1350 (pg-colfind --stats)",
+ "entries": [
+  {
+   "author": "S. EPIPHANIUS CONSTANTIENSIS IN CYPRO EPISCOPUS",
+   "title": "Dionysius Petavius Lectori (Monitum Dion. Petavii ad Lectorem)",
+   "kind": "editorial",
+   "elenchusCol": "9",
+   "bodyCol": 9,
+   "bodyLine": 449,
+   "colStatus": "agree",
+   "greek": "latin-only",
+   "note": "Head at line 449 lies after the title leaf and before the first column anchor (11, line 516); 9 rests on position and the Ordo ('Monitum Dion. Petavii ad Lectorem. 9'), not a printed anchor. Section head SCRIPTA GENUINA follows in the Elenchus; heading without column, not entered."
+  },
+  {
+   "author": "S. EPIPHANIUS CONSTANTIENSIS IN CYPRO EPISCOPUS",
+   "title": "Ancoratus, ex editione card. Thomasii in Institut. theol.",
+   "kind": "work",
+   "elenchusCol": "11",
+   "bodyCol": 11,
+   "bodyLine": 546,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Includes Synopsis Ancorati (558) and the Pamphylian letters (col 14); one Elenchus item."
+  },
+  {
+   "author": "S. EPIPHANIUS CONSTANTIENSIS IN CYPRO EPISCOPUS",
+   "title": "De Mensuris et Ponderibus",
+   "kind": "work",
+   "elenchusCol": "231",
+   "bodyCol": 231,
+   "bodyLine": 21891,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Running head '231 LIBER DE MENSURIS ET PONDERIBUS' at 21881. Ordo reads 238."
+  },
+  {
+   "author": "S. EPIPHANIUS CONSTANTIENSIS IN CYPRO EPISCOPUS",
+   "title": "De duodecim gemmis quae erant in veste Aaronis",
+   "kind": "work",
+   "elenchusCol": "293",
+   "bodyCol": 293,
+   "bodyLine": 26500,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Page marker 293 follows at 26613 (header just above reads '233')."
+  },
+  {
+   "author": "S. EPIPHANIUS CONSTANTIENSIS IN CYPRO EPISCOPUS",
+   "title": "* Libri de XII gemmis versio antiqua, ex editione Franc. Foggini",
+   "kind": "work",
+   "elenchusCol": "305",
+   "bodyCol": 305,
+   "bodyLine": 27403,
+   "colStatus": "agree",
+   "greek": "latin-only",
+   "note": "Header '305 LIBRI DE XII GEMMIS VERSIO ANTIQUA - PRAEFATIO 306' at 27400. Latin ancient version with Foggini's preface and notes; index rerum at ~366 (not entered)."
+  },
+  {
+   "author": "S. EPIPHANIUS CONSTANTIENSIS IN CYPRO EPISCOPUS",
+   "title": "* Fragmentum de adamante gemma summi Hebraeorum Pontificis, ex Tischendorfii Anecdotis",
+   "kind": "work",
+   "elenchusCol": "21",
+   "bodyCol": 373,
+   "bodyLine": 34363,
+   "colStatus": "elenchus-garbled",
+   "greek": "yes",
+   "note": "Elenchus '21' (leading digits lost). Body: 'MONITUM IN FRAGMENTUM SUBSEQUENS' at 34363 stands on page-pair 373/374 (marker at 34299 read '912', next running head 'DE LXX INTERPR. LIBER 374' at 34436). 371 is possible if the OCR page-number reads are off; settled by body at 373."
+  },
+  {
+   "author": "S. EPIPHANIUS CONSTANTIENSIS IN CYPRO EPISCOPUS",
+   "title": "* De LXX Interpretibus, ex Montfauconii Proleg. ad Hexapla Origenis",
+   "kind": "work",
+   "elenchusCol": "313",
+   "bodyCol": 373,
+   "bodyLine": 34465,
+   "colStatus": "elenchus-garbled",
+   "greek": "yes",
+   "note": "Elenchus '313' (7 read as 1: 373); Ordo reads '574'. Falls in a different work (Versio antiqua at 305-366) so 313 cannot be right. Title at 34465 on page-pair 373/374."
+  },
+  {
+   "author": "S. EPIPHANIUS CONSTANTIENSIS IN CYPRO EPISCOPUS",
+   "title": "Epistola ad Joannem Hierosolymitanum D. Hieronymo interprete",
+   "kind": "work",
+   "elenchusCol": "319",
+   "bodyCol": 379,
+   "bodyLine": 34944,
+   "colStatus": "elenchus-garbled",
+   "greek": "latin-only",
+   "note": "Elenchus and Ordo both read '319'; body head at 34944 follows page markers read '579'/'580' (=379/380) and precedes chain 381 (35023); 319 would lie inside the De LXX Interpretibus / Versio antiqua range. Latin translation by Jerome."
+  },
+  {
+   "author": "S. EPIPHANIUS CONSTANTIENSIS IN CYPRO EPISCOPUS",
+   "title": "Epistola ad Hieronymum",
+   "kind": "work",
+   "elenchusCol": "391",
+   "bodyCol": 391,
+   "bodyLine": 35898,
+   "colStatus": "agree",
+   "greek": "latin-only",
+   "note": "Page anchor 391 at 35849."
+  },
+  {
+   "author": "S. EPIPHANIUS CONSTANTIENSIS IN CYPRO EPISCOPUS",
+   "title": "De Vitis Prophetarum eorumque obitu ac sepultura (Dubia aut spuria)",
+   "kind": "work",
+   "elenchusCol": "393",
+   "bodyCol": 392,
+   "bodyLine": 35988,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Section heading DUBIA AUT SPURIA at 35982 (no Elenchus column, not entered). Head on page-pair 391/392 by OCR; Elenchus 393 within one column; next markers unreliable ('395' at 36051 probably 393)."
+  },
+  {
+   "author": "S. EPIPHANIUS CONSTANTIENSIS IN CYPRO EPISCOPUS",
+   "title": "* Ejusdem libri textus alter ex Anecdotis Tischendorfii",
+   "kind": "work",
+   "elenchusCol": "415",
+   "bodyCol": 415,
+   "bodyLine": 37692,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "MONITUM at 37692 under running head '415 DUBIA AUT SPURIA 416' (37689); Greek head ΕΠΙΦΑΝΙΟΥ ΠΕΡΙ ΤΩΝ Ις' ΠΡΟΦΗΤΩΝ at 37703."
+  },
+  {
+   "author": "S. EPIPHANIUS CONSTANTIENSIS IN CYPRO EPISCOPUS",
+   "title": "Homiliae septem",
+   "kind": "work",
+   "elenchusCol": "421",
+   "bodyCol": 427,
+   "bodyLine": 38649,
+   "colStatus": "elenchus-garbled",
+   "greek": "yes",
+   "note": "Elenchus '421' lies inside the Vitae/textus alter range; Ordo '427'; body: SANCTI EPIPHANII HOMILIAE at 38649, page markers 427/428 (38602, 38608). First homily 'IN FESTO PALMARUM' at 38740."
+  },
+  {
+   "author": "S. EPIPHANIUS CONSTANTIENSIS IN CYPRO EPISCOPUS",
+   "title": "Tractatus de numerorum mysteriis",
+   "kind": "work",
+   "elenchusCol": "507",
+   "bodyCol": 507,
+   "bodyLine": 44586,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Anchors 507/508 at 44494-44500."
+  },
+  {
+   "author": "S. EPIPHANIUS CONSTANTIENSIS IN CYPRO EPISCOPUS",
+   "title": "Physiologus",
+   "kind": "work",
+   "elenchusCol": "517",
+   "bodyCol": 517,
+   "bodyLine": 45244,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Page markers 517 (45241) and 518 around the head."
+  },
+  {
+   "author": "S. EPIPHANIUS CONSTANTIENSIS IN CYPRO EPISCOPUS",
+   "title": "* De S. Epiphanii Liturgia Praesanctificatorum (Liturgia ipsa, hic fortuito omissa, invenitur ad calcem voluminis)",
+   "kind": "work",
+   "elenchusCol": "533",
+   "bodyCol": 533,
+   "bodyLine": 46525,
+   "colStatus": "agree",
+   "greek": "latin-only",
+   "note": "Ordo reads 554. At 533 is the dissertation about the liturgy (Latin with Greek quotations); the Elenchus says the liturgy text itself is at the end of the volume (see the Collectio entry, col 1283+)."
+  },
+  {
+   "author": "S. EPIPHANIUS CONSTANTIENSIS IN CYPRO EPISCOPUS",
+   "title": "* Precatio et Exorcismus ad immundum spiritum ejiciendum, ex Yriarte Catal. Gr. Matrit.",
+   "kind": "work",
+   "elenchusCol": "537",
+   "bodyCol": 537,
+   "bodyLine": 46757,
+   "colStatus": "agree",
+   "greek": "latin-only",
+   "note": "Header '537 PRECATIO ET EXORCISMUS 538' at 46706; text is a Latin note giving only Greek incipits and desinits (Fragmenta)."
+  },
+  {
+   "author": "S. EPIPHANIUS CONSTANTIENSIS IN CYPRO EPISCOPUS",
+   "title": "Appendix Dissertationum (Dion. Petavius: De Romanorum imperatorum follis miliarensi ...; Petavius adversus Mat. Simonii; adversus Claudium Salmasium; Excerptum)",
+   "kind": "work",
+   "elenchusCol": "639",
+   "bodyCol": 539,
+   "bodyLine": 46783,
+   "colStatus": "elenchus-garbled",
+   "greek": "latin-only",
+   "note": "Elenchus '639' (3 for 5), Ordo 'Sro' (=5x0). Head at 46783 follows header '539 APPENDIX DISSERTATIONUM 540' (46780, OCR '99 ... 510'). Sub-pieces in the Ordo (De follis, Petavius adversus Simonium, adversus Salmasium) not entered."
+  },
+  {
+   "author": "S. EPIPHANIUS CONSTANTIENSIS IN CYPRO EPISCOPUS",
+   "title": "Index in Epiphanii scripta genuina (Index analyticus in tomum III S. Epiphanii)",
+   "kind": "editorial",
+   "elenchusCol": "651",
+   "bodyCol": 657,
+   "bodyLine": 55200,
+   "colStatus": "elenchus-garbled",
+   "greek": "latin-only",
+   "note": "Elenchus '651'; Ordo '655'; body: 'INDEX ANALYTICUS ... In scripta S. Epiphanii genuina quae complectitur hic tomus a col. 9 usque ad col. 392' at 55194-55200 after markers 657/658 (55191, 55197). Both lists garbled (7 read as 1 / 5)."
+  },
+  {
+   "author": "NONNUS PANOPOLITANUS",
+   "title": "Notitia ex Fabricio",
+   "kind": "editorial",
+   "elenchusCol": "665",
+   "bodyCol": 665,
+   "bodyLine": 55959,
+   "colStatus": "agree",
+   "greek": "latin-only",
+   "note": "Anchor 665 at 55871; Nonnus section opens at 55956 (NONNUS PANOPOLITANUS). Followed by 'Notitia altera' (not in the Elenchus)."
+  },
+  {
+   "author": "NONNUS PANOPOLITANUS",
+   "title": "Ex Praefatione comitis a Marcello Gallice adornata",
+   "kind": "editorial",
+   "elenchusCol": "619",
+   "bodyCol": 679,
+   "bodyLine": 56620,
+   "colStatus": "elenchus-garbled",
+   "greek": "latin-only",
+   "note": "Elenchus '619'; Ordo '679'; head 'COMITIS A MARCELLO' at 56620 after anchor 679 (56608). Text is French; 'greek' set latin-only for that reason."
+  },
+  {
+   "author": "NONNUS PANOPOLITANUS",
+   "title": "Paraphrasis in Evangelium secundum Joannem, ex Danielis Heinsii Aristarcho sacro",
+   "kind": "work",
+   "elenchusCol": "149",
+   "bodyCol": 749,
+   "bodyLine": 62021,
+   "colStatus": "elenchus-garbled",
+   "greek": "yes",
+   "note": "Elenchus '149'; Ordo '150' (garbled); body: 'PARAPHRASIS SANCTI EVANGELII SECUNDUM JOANNEM' at 62021, running head '749 PARAPHRASIS IN JOANNEM - CAP. I. 750' at 62008. Elenchus 149 falls in Nonnus's Notitia range if read as written, so it is garbled."
+  },
+  {
+   "author": "NONNUS PANOPOLITANUS",
+   "title": "Danielis Heinsii ad Nonni Paraphrasin Exercitationes",
+   "kind": "work",
+   "elenchusCol": "941",
+   "bodyCol": 941,
+   "bodyLine": 79304,
+   "colStatus": "agree",
+   "greek": "latin-only",
+   "note": "Title at 79304 (running head '... EXERCITATIONES 942' at 79274). Latin commentary with scattered Greek words. The Index ad Nonni Paraphrasin (~939) precedes it and is not in the Elenchus."
+  },
+  {
+   "author": "NONNUS PANOPOLITANUS",
+   "title": "Dionysiacorum Argumenta cum fragmentis nonnullis",
+   "kind": "work",
+   "elenchusCol": "1227",
+   "bodyCol": 1221,
+   "bodyLine": 109377,
+   "colStatus": "elenchus-garbled",
+   "greek": "latin-only",
+   "note": "Elenchus '1227'; Ordo gives 'Monitum 1221' and 'Dionysiacorum Argumenta 1221', Fragmenta 1251. Body: 'LECTORI' at 109365, title 'DIONYSIACORUM ARGUMENTA' at 109377, after a marker read '1298' (109348) i.e. ~1221/1222. Dionysiaca Fragmenta head at 114618 (Greek and Latin, ~1281)."
+  },
+  {
+   "author": "NONNUS PANOPOLITANUS",
+   "title": "Collectio et interpretatio historiarum quarum meminit S. Gregorius Nazianzenus",
+   "kind": "work",
+   "elenchusCol": "1283",
+   "bodyCol": 1283,
+   "bodyLine": 114660,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Anchor 1284 at 114621 immediately before; Ordo 1283. Followed in the volume by ADDENDA / the Greek Liturgia Praesanctificatorum (114669-114686, 1283-1287), the text the Elenchus promised 'ad calcem voluminis'."
+  }
+ ],
+ "problems": [
+  "Elenchus section heads SCRIPTA GENUINA and DUBIA AUT SPURIA print no column; not entered (mentioned in notes).",
+  "The closing Ordo lists items the Elenchus omits and they were NOT entered: Index rerum to the Versio antiqua (366), Praefatio sections I-XI of the Versio, Notitia altera (Nonnus), Index ad Nonni Paraphrasin (~939), Index Graecus/Latinus ad Heinsii Exercitationes (1200/1214), Monitum to the Argumenta (1221), Dionysiaca Fragmenta (1251), De Romanorum imperatorum follis miliarensi and the Petavius/Simonius/Salmasius dissertation chapters, Excerptum ex Dionysii Petavii dissertationibus, Dissertation chapter lists.",
+  "Page-number lines in the OCR are noisy throughout; bodyCols for Fragmentum de adamante/De LXX (373), Dionysiaca Argumenta (1221) and De Vitis (392) rest on running heads and marker spacing and could be off by one pair.",
+  "Elenchus digits misread repeatedly (7 as 1, 5 for 3, 6 for 5): 1 -> 373 (De LXX), 319 -> 379, 639 -> 539, 651 -> 657, 619 -> 679, 149 -> 749, 1227 -> 1221.",
+  "Elenchus Appendix lists the Latin liturgy dissertation at 533 but the Greek Liturgia itself is printed at col ~1283-1287 after the Collectio (per the Elenchus note 'ad calcem voluminis'); not entered separately."
+ ],
+ "essentiallyOneWork": false
+}

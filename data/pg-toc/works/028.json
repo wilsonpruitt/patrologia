@@ -1,0 +1,997 @@
+{
+  "volume": 28,
+  "source": "archive.org patrologia-volumes 028_djvu.txt",
+  "listSource": "elenchus (titles complete; columns only for the first 39 items, the rest filled from the closing ORDO RERUM and the body)",
+  "elenchusLines": "253-403 (titles continue to L402; column numbers stop after item 'Sermo in occursum Domini', the remainder list prints no numbers)",
+  "colMap": "cols 20-1656 (pg-colfind --stats)",
+  "entries": [
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "De Incarnatione Dei Verbi",
+      "kind": "work",
+      "elenchusCol": "25",
+      "bodyCol": 25,
+      "bodyLine": 1436,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Elenchus heading 'Dubia' (OCR 'Dusia') precedes this item (no column). Page header 25/26 at L1397; Admonitio at L1338."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Testimonia ex Scriptura sacra",
+      "kind": "work",
+      "elenchusCol": "29",
+      "bodyCol": 29,
+      "bodyLine": 1684,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Body title 'De communi essentia Patris et Filii et Spiritus sancti' (Ordo 29); page header 29/30 at L1621, Admonitio L1664."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Epistola catholica",
+      "kind": "work",
+      "elenchusCol": "81",
+      "bodyCol": 81,
+      "bodyLine": 5583,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Page header 81/82 lost in OCR; head sits between headers 79/80 (L5467) and 83/84 (L5724); Ordo also 81. Elenchus OCR '. , 81'."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Refutatio hypocrisis Meletii et Eusebii Samosatensis",
+      "kind": "work",
+      "elenchusCol": "85",
+      "bodyCol": 85,
+      "bodyLine": 5847,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Header 85/86 at L5831; Admonitio L5799."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "De Incarnatione Dei Verbi",
+      "kind": "work",
+      "elenchusCol": "89",
+      "bodyCol": 89,
+      "bodyLine": 6144,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Header 89/90 at L6114 (OCR '83/90'); Admonitio L6126."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "De aeterna Filii et Spiritus sancti cum Deo exsistentia, et contra Sabellianos",
+      "kind": "work",
+      "elenchusCol": "95",
+      "bodyCol": 95,
+      "bodyLine": 6605,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Header 95/96 at L6554; Monitum L6585."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Quod unus sit Christus",
+      "kind": "work",
+      "elenchusCol": "491",
+      "bodyCol": 121,
+      "bodyLine": 8592,
+      "colStatus": "elenchus-garbled",
+      "greek": "yes",
+      "note": "Elenchus '491'; Ordo reads 121; head and Monitum sit on page 121/122 (header at L8507-8513); next header 123/124 at L8630."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "De Sabbatis et circumcisione",
+      "kind": "work",
+      "elenchusCol": "155",
+      "bodyCol": 133,
+      "bodyLine": 9318,
+      "colStatus": "disagree",
+      "greek": "yes",
+      "note": "Elenchus '155'; Ordo '135' (Admonitio '1351'). OCR shows header 133/134 ('154') 3 lines before the head; I believe the body (133) but cannot exclude 135. Page 135/136 header at ~L9452. Admonitio L9278."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Homilia de semente",
+      "kind": "work",
+      "elenchusCol": "445",
+      "bodyCol": 145,
+      "bodyLine": 10138,
+      "colStatus": "elenchus-garbled",
+      "greek": "yes",
+      "note": "Elenchus '445'; Ordo 145; header 145/146 at L10116."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "In illud : Profecti in pagum, etc.",
+      "kind": "work",
+      "elenchusCol": "169",
+      "bodyCol": 169,
+      "bodyLine": 12049,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Header 169 at L12032; Admonitio L12041."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "In passionem et crucem Domini",
+      "kind": "work",
+      "elenchusCol": "185",
+      "bodyCol": 185,
+      "bodyLine": 13317,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Header 185/186 ('485/136') at ~L13258; Admonitio L13304."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "De virginitate",
+      "kind": "work",
+      "elenchusCol": "251",
+      "bodyCol": 251,
+      "bodyLine": 18285,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Header 251/252 at L18251; Ordo title 'Liber de Virginitate, sive de Ascesi'."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Synopsis Scripturae sacrae",
+      "kind": "work",
+      "elenchusCol": "285",
+      "bodyCol": 285,
+      "bodyLine": 20682,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "OCR places the head ~57 lines BEFORE the 285/286 page header (L20739); both lists say 285, so recorded as agree; page 283/284 not excluded at plate level."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Disputatio contra Arium in concilio Nicaeno",
+      "kind": "work",
+      "elenchusCol": "457",
+      "bodyCol": 445,
+      "bodyLine": 32308,
+      "colStatus": "elenchus-garbled",
+      "greek": "yes",
+      "note": "Elenchus '457' (OCR; heading 'SPURIA.' precedes, no column); Ordo reads Admonitio '491' with no column for the work. Body: page header 445/446 at L32299 immediately before the Greek head. Admonitio L32249 sits earlier (col ~444)."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Sermo contra omnes haereses",
+      "kind": "work",
+      "elenchusCol": "501",
+      "bodyCol": 501,
+      "bodyLine": 37294,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Header 501/502 (OCR '561/503') at L37235."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Historia Melchisedec",
+      "kind": "work",
+      "elenchusCol": "525",
+      "bodyCol": 525,
+      "bodyLine": 39270,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Header 525/526 at L39267; Ordo 525."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Epistola ad Jovianum imp.",
+      "kind": "work",
+      "elenchusCol": "551",
+      "bodyCol": 531,
+      "bodyLine": 39802,
+      "colStatus": "elenchus-garbled",
+      "greek": "yes",
+      "note": "Elenchus '551'; Ordo Monitum '551', Epistola '553'. Body: head ~58 lines before header 533/534 (L39860) which opens the next work; previous header (L39590, OCR '550') likely 531. 531 inferred from digit pattern (3 misread as 5); 533 not excluded."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Liber de Definitionibus",
+      "kind": "work",
+      "elenchusCol": "555",
+      "bodyCol": 533,
+      "bodyLine": 39863,
+      "colStatus": "elenchus-garbled",
+      "greek": "yes",
+      "note": "Elenchus '555'; Ordo '934'(=534) for the work, '552' for its Monitum. Header 533/534 3 lines before the head."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Doctrina ad Antiochum",
+      "kind": "work",
+      "elenchusCol": "555",
+      "bodyCol": 555,
+      "bodyLine": 41455,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Header 555/556 at L41413; Admonitio L41382 sits on header 553/554 (L41299). Elenchus '555' for the previous item has the same digits, so possibly 553 for one of them; body supports 555 here."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Ad Antiochum de poenis inferni",
+      "kind": "work",
+      "elenchusCol": "589",
+      "bodyCol": 589,
+      "bodyLine": 43949,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Body title 'Sermo ad Antiochum ducem' (Ordo 590); header 589/590 at L43941."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Quaestiones ad Antiochum",
+      "kind": "work",
+      "elenchusCol": "691",
+      "bodyCol": 599,
+      "bodyLine": 44725,
+      "colStatus": "elenchus-garbled",
+      "greek": "yes",
+      "note": "Elenchus '691' unreadable (597 or 599 both fit the digits). OCR: head follows the end of the previous sermon (Amen, L44715) and precedes header 599/600 (L44763); a running head 'QUAESTIONES AD ANTIOCHUM' already stands on header 597/598 (L44520). 599 recorded; 597 not excluded."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Quaestiones in Evangelia",
+      "kind": "work",
+      "elenchusCol": "699",
+      "bodyCol": 699,
+      "bodyLine": 52877,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Printed as a note inside the Quaestiones ad Antiochum ('Quaestiones sequentes in Evangelia, ex codice Reg. 2531, nunc primum in lucem prodeunt'); header 699/700 at L52785."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Fragmentum de imaginibus",
+      "kind": "work",
+      "elenchusCol": "109",
+      "bodyCol": 709,
+      "bodyLine": 53661,
+      "colStatus": "elenchus-garbled",
+      "greek": "yes",
+      "note": "Elenchus '109' (7 read as 1/0); header 709/710 at L53653; short fragment appended to the Quaestiones ad Antiochum."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Quaestiones in Scripturam",
+      "kind": "work",
+      "elenchusCol": "1114",
+      "bodyCol": 711,
+      "bodyLine": 53786,
+      "colStatus": "elenchus-garbled",
+      "greek": "yes",
+      "note": "Elenchus '1114'. Running head 'QUAESTIONES IN SCRIPTURAM SACRAM' from header 709/710; Monitum L53759; first piece 'Dicta et interpretationes parabolarum Evangelii' (Greek head L53786) sits after header 711/712. Collection continues with Interpretationes ex V.T. (~729), Quaestiones in Psalmos (~748), Quaestiones in Epistolas Pauli (~755); Ordo gives these without usable columns so no parts built."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Quaestiones aliae",
+      "kind": "work",
+      "elenchusCol": "173",
+      "bodyCol": 773,
+      "bodyLine": 58992,
+      "colStatus": "elenchus-garbled",
+      "greek": "yes",
+      "note": "Elenchus '173' (7 read as 1); Ordo '114'; running head header OCR '1135 ... T14' at L58951 (773/774). Digit-pattern reading; map from chain only brackets 765-785."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Historia imaginis Berytensis",
+      "kind": "work",
+      "elenchusCol": "797",
+      "bodyCol": 797,
+      "bodyLine": 60533,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Header 797/798 at L60527; Admonitio L60471."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Aliud ejusdem Historiae exemplar",
+      "kind": "work",
+      "elenchusCol": "805",
+      "bodyCol": 805,
+      "bodyLine": 61329,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Header 805/806 at L61326."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Aliud ejusdem exemplar Latine",
+      "kind": "work",
+      "elenchusCol": "815",
+      "bodyCol": 815,
+      "bodyLine": 61921,
+      "colStatus": "agree",
+      "greek": "latin-only",
+      "note": "Header 815/816 at L61912; Greek not seen at the head."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Aliud exemplar Latine",
+      "kind": "work",
+      "elenchusCol": "819",
+      "bodyCol": 819,
+      "bodyLine": 62441,
+      "colStatus": "agree",
+      "greek": "latin-only",
+      "note": "Header 819/820 ~L62343; next header 821/822 at L62504."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Sermo contra Latinos",
+      "kind": "work",
+      "elenchusCol": "825",
+      "bodyCol": 825,
+      "bodyLine": 62684,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Monitum L62663 (824); Greek head L62684; header 825/826 at L62721."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Syntagma doctrinae",
+      "kind": "work",
+      "elenchusCol": "851",
+      "bodyCol": 835,
+      "bodyLine": 63375,
+      "colStatus": "elenchus-garbled",
+      "greek": "yes",
+      "note": "Elenchus '851'; Ordo Admonitio '831', Syntagma '855'. OCR header at L63269 reads '855 ... 854' but the header sequence that follows (857/858, 859/860 ... read as 8x7-8x0) fits the Elenchus ascending order only as 835/836 (3 misread as 5), so 835 inferred. Chain map (855/859) is misled by the same misread."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Monasticae vitae institutio",
+      "kind": "work",
+      "elenchusCol": "845",
+      "bodyCol": 845,
+      "bodyLine": 64096,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Header read '815/816' at L64029 (Ordo also '815'); with the neighbouring headers this is 845/846 (4 misread as 1). Inferred from ordering; see problems."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Epistola 1 ad Castorem",
+      "kind": "work",
+      "elenchusCol": "849",
+      "bodyCol": 849,
+      "bodyLine": 64393,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Ordo Admonitio '849', Epistola '830'. Header ~849/850 at L64306 is badly garbled ('812'); Elenchus order (845, 849, 871) and spacing consistent. Low confidence."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Epistola 2 ad Castorem",
+      "kind": "work",
+      "elenchusCol": "871",
+      "bodyCol": 871,
+      "bodyLine": 65995,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Header 869/870 at L65763-65769 (226 lines before); next header ~873/874 at L66059."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Homilia in Nativitatem Praecursoris",
+      "kind": "work",
+      "elenchusCol": "905",
+      "bodyCol": 905,
+      "bodyLine": 68365,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Header 905/906 at L68362. Elenchus has no heading for the homilies group; Ordo heading 'Homiliae quae Athanasii nomine circumferuntur' 905."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Sermo in Annuntiationem Deiparae",
+      "kind": "work",
+      "elenchusCol": "915",
+      "bodyCol": 917,
+      "bodyLine": 69211,
+      "colStatus": "disagree",
+      "greek": "yes",
+      "note": "Elenchus '915' (readable); Ordo 918. Running head with header 915/916 at L68942, Monitum L69072 and Baronii letter L69098 on 915-916; Greek head L69211 follows header 917/918 (L69190). I believe 917 (title) but 915 may be the Monitum's column."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Sermo in descriptionem sanctae Mariae",
+      "kind": "work",
+      "elenchusCol": "939",
+      "bodyCol": 943,
+      "bodyLine": 71105,
+      "colStatus": "disagree",
+      "greek": "yes",
+      "note": "Elenchus '939'; Ordo 943. Admonitio L70988 and Holstenius letter L71029 sit on 939-942; Greek head L71105 follows header 943/944 (L71081). I believe 943."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Sermo in Nativitatem Christi",
+      "kind": "work",
+      "elenchusCol": "959",
+      "bodyCol": 959,
+      "bodyLine": 72318,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Header 959/960 at L72281; Monitum L72284."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Sermo in occursum Domini",
+      "kind": "work",
+      "elenchusCol": "973",
+      "bodyCol": 973,
+      "bodyLine": 73232,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Header 973/974 (OCR '975/74') at L73214."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Sermo in caecum a nativitate",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 1001,
+      "bodyLine": 75312,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Elenchus prints no column for this item (number lost in OCR); Ordo 1002; header 1001/1002 (OCR '1021/1003') at L75279; Admonitio L75291."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Homilia in illud Matthaei : Ite in castellum, etc.",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 1025,
+      "bodyLine": 77015,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Elenchus prints no column for this item (number lost in OCR); Ordo reads 1034 (garbled); header 1025/1026 at L76963-77063; shared Admonitio 'In duas sequentes homilias' L76998."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Homilia in illud : Eunte autem illo, etc.",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 1033,
+      "bodyLine": 77771,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Elenchus prints no column for this item (number lost in OCR); Ordo reads 1054 (garbled); head ~59 lines before header 1033/1034 (OCR '33/4035', L77830); inferred."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Homilia in sanctam quintam feriam",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 1047,
+      "bodyLine": 78761,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Elenchus prints no column for this item (number lost in OCR); Ordo 1047 ('Sermo in feriam V, et proditionem Judae'); header 1047/1048 at L78737."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Sermo in Parasceven",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 1054,
+      "bodyLine": 79234,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Elenchus prints no column for this item (number lost in OCR); Ordo 1054; Monitum L79215; headers 1053/1054 and 1055 around L79148-79265."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Homilia in SS. Patres et prophetas",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 1061,
+      "bodyLine": 79813,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Elenchus prints no column for this item (number lost in OCR); Ordo 1062; header 1061/1062 at L79717; Admonitio L79803."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Sermo in sanctum Pascha",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 1075,
+      "bodyLine": 80684,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Elenchus prints no column for this item (number lost in OCR); Ordo reads '071'; header 1075 at L80630; shared Admonitio 'In tres sequentes homilias' L80658."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Sermo in sanctum Pascha et recens illuminatos",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 1081,
+      "bodyLine": 81270,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Elenchus prints no column for this item (number lost in OCR); Ordo 1082; header 1081/1082 ('4081/1082') at L81212."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Sermo in Assumptionem Domini",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 1091,
+      "bodyLine": 82026,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Elenchus prints no column for this item (number lost in OCR); Ordo reads '092'; header 1091/1092 at L81972."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Sermo in sanctum Andream",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 1101,
+      "bodyLine": 82765,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Elenchus prints no column for this item (number lost in OCR); Ordo 1103 (body title 'Encomium in S. Andream'); header 1101/1102 at L82742; Admonitio L82748. Ordo 1103 differs by 2, body header preferred."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Sermo alius",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 1107,
+      "bodyLine": 83291,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Elenchus prints no column for this item (number lost in OCR); Body title 'Sermo exhortatorius' (Ordo 1107); Admonitio L83284; headers 1107/1108 at L83160 and 1109 at L83302."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Dialogus I De Trinitate",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 1115,
+      "bodyLine": 83728,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Elenchus prints no column for this item (number lost in OCR); Ordo 1116 (Dialogi V de sancta Trinitate 1116); Admonitio in quinque dialogos L83627; header 1115/1116 at L83679. Convention: Ordo column 1116 is on this page."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Dialogus II De Trinitate",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 1157,
+      "bodyLine": 86851,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Elenchus prints no column for this item (number lost in OCR); Header 1157/1158 (OCR '457/1158') at L86761; no Ordo column per dialogue."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Dialogus III De Trinitate",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 1201,
+      "bodyLine": 90253,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Elenchus prints no column for this item (number lost in OCR); Header 1201/1202 ('1901/1202') at L90156; running head 'DIALOGUS III' begins L90153."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Dialogus IV De Trinitate",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 1249,
+      "bodyLine": 93889,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Elenchus prints no column for this item (number lost in OCR); Header 1249/1250 ('1249', '4350') at L93800."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Dialogus V De Trinitate",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 1265,
+      "bodyLine": 95087,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Elenchus prints no column for this item (number lost in OCR); Header 1265/1266 ('1965/1266') at L95034."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Sermones XX contra diversas haereses",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 1290,
+      "bodyLine": 96657,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Elenchus prints no column for this item (number lost in OCR); Ordo 'Sermones contra diversas haereses 1290'; Monitum in opuscula subsequentia L96554 (Ordo 1286); header 1289/1290 at L96650. Parts taken from the Ordo as read; not body-confirmed.",
+      "parts": [
+        {
+          "title": "I. Sermo forma dialogi conscriptus adversus Macedonianos",
+          "ordoCol": "1292",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "II. Disputatio alia adversus eosdem, de quaestione an Dei Verbum corpus animatum gestaverit",
+          "ordoCol": "1550",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "III. Epistola, praefationis loco scripta, in qua motuum ecclesiasticorum tragoedia",
+          "ordoCol": "1558",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "IV. Adversus eos qui ex sola multitudine veritatem dijudicant",
+          "ordoCol": "1539",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "V. Adversus eos qui nec quaerendum nec loquendum ex Scriptura praecipiunt, sua ipsi fide contenti",
+          "ordoCol": "1342",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "VI. Adversus eos qui maligne nobis objiciunt illud : Verbum caro factum est",
+          "ordoCol": "1516",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "VII. Adversus eos qui unam in Christo naturam esse dicunt",
+          "ordoCol": "1550",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "VIII. Adversus eos qui dicunt carnem confiteri naturam, esse quaternitatem pro Trinitate dicere",
+          "ordoCol": "1550",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "IX. Adversus eos qui dicunt Christum Dominum ut hominem agnoscere, esse in hominem spem suam ponere",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "X. Adversus eos qui dicunt Deum Verbum impassibiliter passum",
+          "ordoCol": "1558",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "XI. Adversus eos qui dicunt : Passus est Deus ut voluit",
+          "ordoCol": "1559",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "XII. Adversus eos qui dicunt, ita accipiendas esse Scripturae voces, ut non consideretur quaenam illa significent",
+          "ordoCol": "1565",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "XIII. Adversus eos qui dicunt, Passus est Deus Verbum",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "XIV. Adversus eos qui quaerunt, qualem Judaei daturi sint, si non occiderunt Deum",
+          "ordoCol": "1570",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "XV. Adversus eos qui dicunt : Judaeus est, qui non confitetur Deum fuisse crucifixum",
+          "ordoCol": "1514",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "XVI. Adversus eos qui dicunt, angelos apud Abraham edentes, carnis naturam non omnino induisse",
+          "ordoCol": "1578",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "XVII. Adversus eos qui nullum non miraculum imminuunt eo quod carnem negent",
+          "ordoCol": "1519",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "XVIII. Adversus eos qui damno afficiunt genus nostrum, eo quod negent Salvatorem ex natura nostra sumpsisse primitias",
+          "ordoCol": "1",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "XIX. Adversus eos qui volunt simpliciter iis, quae dicta sunt, credendum esse, nec considerandum quid conveniat et quid non conveniat",
+          "ordoCol": "1586",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "XX. Adversus eos qui duarum naturarum discrimen post Passionem et Ascensionem tollunt",
+          "ordoCol": "1391",
+          "colStatus": "ordo-only"
+        }
+      ]
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Syntagma ad quemdam politicum",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 1385,
+      "bodyLine": 104412,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Elenchus prints no column for this item (number lost in OCR); Ordo 'Syntagma utilissimum ad politicum quemdam 1395' (Admonitio '1595'), read as 1385 (8 misread as 9); chain header 1385 at L104212; Admonitio L104221. The Ordo also lists sub-sections (Explicatio triplicis animae partis, Divisio..., Distinctio passionum, De Dei providentia, De libero arbitrio, Discretio...), treated as chapters, not parts."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Sermo iis qui saeculo renuntiarunt",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 1409,
+      "bodyLine": 105253,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Elenchus prints no column for this item (number lost in OCR); Header reading '1110' at L105238 taken as 1409/1410; low confidence; no Ordo column read."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Doctrina ad monachos",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 1421,
+      "bodyLine": 106095,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Elenchus prints no column for this item (number lost in OCR); Ordo reads '14123' (Doctrina ad monachos, lenis atque spiritualis) i.e. 1421-1423; header '4421' at L106086 taken as 1421/1422; Monitum L106063."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "De templo Athenarum",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 1427,
+      "bodyLine": 106564,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Elenchus prints no column for this item (number lost in OCR); Ordo reads '1121' (Commentarius de templo Athenarum); headers 1427/1428 at L106551-106557."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "De corpore et anima",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 1431,
+      "bodyLine": 106883,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Elenchus prints no column for this item (number lost in OCR); Ordo reads '11' (Tractatus de corpore et anima); Monitum L106858; header 1431/1432 ('1471/4472') at L106842."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "De S. Trinitate",
+      "kind": "crossref",
+      "elenchusCol": "",
+      "bodyCol": null,
+      "bodyLine": 107199,
+      "colStatus": "crossref",
+      "greek": "unknown",
+      "note": "Printed notice 'DE SANCTA TRINITATE LIBRI XI. (Vide Patrologiae Latinae tom. LXI [as OCR reads], col. 257-507, in Vigilio Tapsensi)' on page ~1437/1438; Admonitio 'In libros de Trinitate' L106922. Not printed in this volume.",
+      "crossRefVolume": "LXI (OCR)",
+      "crossRefCol": "257-507"
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "[Disputatio Athanasii] seu cum Ario coram Probo judice",
+      "kind": "crossref",
+      "elenchusCol": "",
+      "bodyCol": null,
+      "bodyLine": 107227,
+      "colStatus": "crossref",
+      "greek": "unknown",
+      "note": "Elenchus line reads 'seu cum Ario coram Probo judice, ib. u.' (opening words lost in OCR). Body: 'DISPUTATIO ATHANASII CUM ARIO CORAM PROBO JUDICE (Vide Patrologiae Latinae tom. LXII, col. 155, in Vigilio Tapsensi)'; the following 'ALTERCATIO S. ATHANASII contra Arium, Sabellium vel Photinum' (Vide ibid., col. 199) is a second notice under the same Elenchus line. Admonitio L107209.",
+      "crossRefVolume": "LXII",
+      "crossRefCol": "155"
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Pontificum Romanorum et Athanasii epistolae",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 1441,
+      "bodyLine": 107283,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Elenchus prints no column for this item (number lost in OCR); Ordo Admonitio '143' (1441); header 1441/1442 at L107248; Monitum L107251 says the first two epistles exist in Greek."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Vita S. Syncleticae",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 1487,
+      "bodyLine": 110649,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Elenchus prints no column for this item (number lost in OCR); Ordo Admonitio '1486'; header 1487/1488 at L110631; Greek head L110702."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Exhortatio ad monachos",
+      "kind": "crossref",
+      "elenchusCol": "",
+      "bodyCol": null,
+      "bodyLine": 115968,
+      "colStatus": "crossref",
+      "greek": "unknown",
+      "note": "Notice only: '(Vide Patrologiae Latinae tom. CIII [OCR CIH], col. 665, in Benedicto Anianensi)'; Ordo 'quae tantum hic memoratur 1557'. Admonitio L115952.",
+      "crossRefVolume": "CIII (OCR 'CIH')",
+      "crossRefCol": "665"
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Exhortatio ad Sponsam Christi",
+      "kind": "crossref",
+      "elenchusCol": "",
+      "bodyCol": null,
+      "bodyLine": 115974,
+      "colStatus": "crossref",
+      "greek": "unknown",
+      "note": "Notice only: 'Vide ibid., col. 671' (same PL volume as the previous item); Ordo 1557.",
+      "crossRefVolume": "CIII (OCR 'CIH')",
+      "crossRefCol": "671"
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Epistola Athanasii ad episcopum Persarum",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 1561,
+      "bodyLine": 116093,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Elenchus prints no column for this item (number lost in OCR); Latin text at 1561/1562; Ordo Monitum '1559', Epistola '1599', 'Epistola eadem Graece et Latine' 1565 (header 1565 at L116401; Greek+Latin at L116429)."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Epistola Dionysii Alexandrini ad Paulum Samosatensem",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 1561,
+      "bodyLine": 116139,
+      "colStatus": "body-only",
+      "greek": "latin-only",
+      "note": "Elenchus prints no column for this item (number lost in OCR); Latin only seen; on the same page 1561/1562 as the previous item (could be the right column 1562); no Ordo column."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Symbolum Quicunque cum Graeca versione",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 1582,
+      "bodyLine": 117232,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Elenchus prints no column for this item (number lost in OCR); Ordo 'Symbolum Qui[cunque] et variae illius formulae 1582'; header 1581/1582 ('4582') at L117218. The Ordo's 'Diatribe in Symbolum Quicunque' (L116640) is editorial and not in the Elenchus."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Secunda formula Interpretationis Graecae Symboli Quicunque",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 1585,
+      "bodyLine": 117523,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Elenchus prints no column for this item (number lost in OCR); Header 1585/1586 at L117520."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Tertia formula Graece",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 1585,
+      "bodyLine": 117620,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Elenchus prints no column for this item (number lost in OCR); Same page as previous (1585/1586); next header 1587/1588 at L117667."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Quarta formula Graece et Latine",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 1587,
+      "bodyLine": 117783,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Elenchus prints no column for this item (number lost in OCR); Header 1587/1588 ('1557/1588') at ~L117673."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Binae formulae Gallico idiomate perantiquo",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 1593,
+      "bodyLine": 118180,
+      "colStatus": "body-only",
+      "greek": "latin-only",
+      "note": "Elenchus prints no column for this item (number lost in OCR); Identified from 'CANTICUM BONEFACII' (Latin with Gallic version e regione) at L118180; header 1593/1594 at L118164; Admonitio mention L117208. Identification of the head is by content, not by a title naming the item."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Commentarius in Symbolum Quicunque",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 1595,
+      "bodyLine": 118494,
+      "colStatus": "body-only",
+      "greek": "latin-only",
+      "note": "Elenchus prints no column for this item (number lost in OCR); Body head 'EXPOSITIO SYMBOLI QUICUNQUE' (Ordo 1595); 'INCIPIT TRACTATUS DE FIDE CATHOLICA' at L118434."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "De Trinitate opusculum",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 1603,
+      "bodyLine": 119048,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Elenchus prints no column for this item (number lost in OCR); Ordo 1603; Greek head L119051; next header 1605/1606 at L119090."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "De Paschate opusculum",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 1605,
+      "bodyLine": 119093,
+      "colStatus": "body-only",
+      "greek": "latin-only",
+      "note": "Elenchus prints no column for this item (number lost in OCR); Body head 'DE RATIONE PASCHAE' (Ordo 'Tractatus de ratione Paschae' 1605); Monitum L119161."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Addenda ex codicibus Nanianis",
+      "kind": "editorial",
+      "elenchusCol": "",
+      "bodyCol": 1621,
+      "bodyLine": 122818,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Elenchus prints no column for this item (number lost in OCR); Header 1621 at L122815; further ADDENDA running heads at L122830-123218."
+    },
+    {
+      "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Ordo editionum",
+      "kind": "editorial",
+      "elenchusCol": "",
+      "bodyCol": 1645,
+      "bodyLine": 123299,
+      "colStatus": "body-only",
+      "greek": "latin-only",
+      "note": "Elenchus prints no column for this item (number lost in OCR); Header (OCR '1615 1616', read as 1645/1646) at L123302."
+    }
+  ],
+  "problems": [
+    "Elenchus prints columns for only the first 39 items (through Sermo in occursum Domini); the remaining 40 items have no column in the Elenchus list (OCR lost the number block), so they are body-only with the Ordo reading given in the note.",
+    "pg-colfind's column chain is unreliable in cols ~830-880 (OCR reads 835-875 as 855-815 etc.); Syntagma doctrinae (835), Monasticae vitae institutio (845), Epistolae ad Castorem (849, 871) are settled by header order and the Elenchus ascending sequence, not by a clean header. Low confidence.",
+    "De Sabbatis: body 133 vs Elenchus '155' / Ordo '135'; Epistola ad Jovianum: 531 vs 533; Quaestiones ad Antiochum 599 vs 597; Sermo in Annuntiationem 917 vs Elenchus 915; Sermo in descriptionem 943 vs Elenchus 939 - not settled to plate level.",
+    "Sermo iis qui saeculo renuntiarunt (1409), Doctrina ad monachos (1421), De templo Athenarum (1427): headers heavily garbled; columns approximate (+-2).",
+    "Cross-references: 'De S. Trinitate' (PL tom. printed 'LXI' in OCR, cols 257-507), the Probo-judge Disputatio (LXII 155, plus Altercatio col. 199), Exhortatio ad monachos (CIII 665), Exhortatio ad Sponsam (CIII 671). Volume numbers as OCR reads; not checked.",
+    "Elenchus omits and Ordo/body carries (not entered, editorial or apparatus): Praefatio (col ~9), Admonitiones/Monita before most works, Diatribe in Symbolum Quicunque (~1561-1575), Lexicon Athanasii (1607-1618), Onomasticon (1617-1618), Index analyticus (~1625-1652), Ordo rerum, Index operum S. Athanasii (1653). Within Quaestiones in Scripturam the Ordo also lists Interpretationes ex V.T. (~729), Quaestiones in Psalmos (~748, body only) and Quaestiones in Epistolas Pauli (~755); not given as parts because the Ordo columns are unreadable.",
+    "Elenchus section headings 'Dubia' (before the first item) and 'SPURIA' (before Disputatio contra Arium) carry no column; noted in the first entry of each section."
+  ]
+}

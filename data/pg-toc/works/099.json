@@ -1,0 +1,2335 @@
+{
+ "volume": 99,
+ "source": "archive.org patrologia-volumes 099_djvu.txt",
+ "listSource": "elenchus",
+ "elenchusLines": "161-227",
+ "colMap": "cols 4–1903, 815 anchors (pg-colfind --stats); map jumps 1733->1780 at line 127848",
+ "entries": [
+  {
+   "author": "S. THEODORUS STUDITA",
+   "title": "Prolegomena (7 pieces: Notitiae, Praefationes, Veterum testimonia, Vita S. Theodori a Sirmondo edita, Vita altera ex cod. Vaticano a Maio excerpta)",
+   "kind": "editorial",
+   "elenchusCol": "9-233",
+   "bodyCol": 9,
+   "bodyLine": 238,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Elenchus gives one range for all seven. Body: Notitia ex Fabricio opens at OCR line 238 (first anchor in the map reads '4' at line 337, taken as a misread of 9, running head 'S. THEODORUS STUDITA 19' = 10); Vita by Michael (Greek+Latin) opens line 7472 col~113, second Vita line 16646 col~232. Parts taken from the Ordo; the Ordo reads 414 for the first Vita (OCR; body 114).",
+   "parts": [
+    {
+     "title": "Notitia ex Fabricio",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Notitia altera ex Allatio de Theodoris",
+     "ordoCol": "50",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Prefatio Sirmondianae editioni posthumae praemissa",
+     "ordoCol": "58",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Prefatio Ang. Mai",
+     "ordoCol": "91",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Veterum testimonia",
+     "ordoCol": "95",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Vita S. Theodori Studitae a Michaele monacho conscripta",
+     "ordoCol": "414",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Vita S. Theodori altera, ex alio codice",
+     "ordoCol": "234",
+     "colStatus": "ordo-only"
+    }
+   ]
+  },
+  {
+   "author": "S. THEODORUS STUDITA",
+   "title": "Antirrhetici tres adversus Iconomachos, ex editione Jacobi Sirmondi",
+   "kind": "work",
+   "elenchusCol": "321-351",
+   "bodyCol": 321,
+   "bodyLine": 24335,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Elenchus gives 321-351 (range as read; Ordo has the three at 327/354/390, so the second figure is probably garbled). Body: head block 'OPERA DOGMATICA' at line 24335, page opens '321 S. THEODORI STUDITAE'; ANTIRRHETICUS PRIMUS head line 24357 (map anchor reads 330 a few lines on). Ordo 327 for the first also differs from the body.",
+   "parts": [
+    {
+     "title": "Antirrheticus primus adversus Iconomachos",
+     "ordoCol": "327",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Antirrheticus II",
+     "ordoCol": "354",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Antirrheticus III",
+     "ordoCol": "390",
+     "colStatus": "ordo-only"
+    }
+   ]
+  },
+  {
+   "author": "S. THEODORUS STUDITA",
+   "title": "Refutatio carminum Joannis, Ignatii, Sergii et Stephani, Iconomachorum, ex ejusdem editione",
+   "kind": "work",
+   "elenchusCol": "435",
+   "bodyCol": 435,
+   "bodyLine": 33608,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Greek head (TOY AYTOY / EAEIXOX KAI ANATPOII) then Latin REFUTATIO ET SUBVERSIO IMPIORUM POEMATUM; Ordo 435."
+  },
+  {
+   "author": "S. THEODORUS STUDITA",
+   "title": "Quaestiones Iconomachis propositae, ex eodem",
+   "kind": "work",
+   "elenchusCol": "ATi",
+   "bodyCol": 478,
+   "bodyLine": 36719,
+   "colStatus": "elenchus-garbled",
+   "greek": "yes",
+   "note": "Elenchus reads 'ATi'. Ordo (as 'Problemata ad Iconomachos') reads 478. Body head 'IIPOBAHMATA TINA IIPOX EIKONOMAXOYX' at line 36719, a header reading 'an8' just above; the next anchor (line 36821) reads 470, probably 479/480 misread. Running head reads 'PROBLEMATA AD ICONOMACH.'; the Elenchus calls the work Quaestiones."
+  },
+  {
+   "author": "S. THEODORUS STUDITA",
+   "title": "Adversus Iconomachos capita septem, ex eodem",
+   "kind": "work",
+   "elenchusCol": "485",
+   "bodyCol": 486,
+   "bodyLine": 37351,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Head 'TOY AYTOY KATA EIKONOMAXON KEOAAAIA EIITA / EJUSDEM ADVERSUS ICONOMACHOS CAPITA SEPTEM' at col 486 (Ordo 486); Elenchus 485, within one column."
+  },
+  {
+   "author": "S. THEODORUS STUDITA",
+   "title": "Oratio pro sacris imaginibus (title garbled in the Elenchus OCR as 'pecu pro sacris imaginibus')",
+   "kind": "crossref",
+   "elenchusCol": "col. 115 (printed in the Vita, this volume)",
+   "bodyCol": 498,
+   "bodyLine": 38341,
+   "colStatus": "body-only",
+   "greek": "unknown",
+   "note": "Same-volume cross-reference: Elenchus says it is read in the Vita S. Theodori among the Prolegomena, col. 115 (OCR digit reading). The body stub at line 38341-38343 reads 'EJUSDEM THEODORI ORATIO ADVERSUS ICONOMACHOS. (Hanc leges supra in Vita ... col. 175.)'. Elenchus 115 vs stub 175 may be a misread; the text itself was not located.",
+   "crossRefVolume": 99,
+   "crossRefCol": "115 (Elenchus as read); body stub reads 175"
+  },
+  {
+   "author": "S. THEODORUS STUDITA",
+   "title": "Epistola ad Theophilum imp. de sacris imaginibus",
+   "kind": "crossref",
+   "elenchusCol": "col. 3&5 (tom. XCV, in the works of S. Joannes Damascenus)",
+   "bodyCol": 498,
+   "bodyLine": 38354,
+   "colStatus": "body-only",
+   "greek": "unknown",
+   "note": "Cross-reference to PG 95. Elenchus prints 'col. 3&5'; the body stub (line 38354-38358) reads 'Exstat inter Opera S. Joannis Damasceni hujus Patrologiae t. XCV, col. 345.' so the Elenchus figure is a misread of 345.",
+   "crossRefVolume": 95,
+   "crossRefCol": "345"
+  },
+  {
+   "author": "S. THEODORUS STUDITA",
+   "title": "Epistola ad Platonem archimandritam de cultu sacrarum imaginum, ex Sirmondo",
+   "kind": "work",
+   "elenchusCol": "499",
+   "bodyCol": 498,
+   "bodyLine": 38362,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Greek head EIIIZTOAH IPOX IIAATONA then Latin; Ordo 498. Elenchus 499 is within one column."
+  },
+  {
+   "author": "S. THEODORUS STUDITA",
+   "title": "Sermones catechetici, Latine, ex editione Joannis Livineii",
+   "kind": "work",
+   "elenchusCol": "505",
+   "bodyCol": 505,
+   "bodyLine": 38805,
+   "colStatus": "agree",
+   "greek": "latin-only",
+   "note": "Body: section head 'II. ORATIONES' (sic, OCR) then 'JOANNIS LAEVINEII CANONICI PRAEFATIO' at line 38805; running head SERMONES CATECHETICI from line 38882. Ordo reads 506 for the section and for Livineius' Praefatio, the anchor before the head is 506 (the page is 505|506); recorded as 505 on the Elenchus-column convention. Elenchus says Latine. Parts are the Ordo's Sermones I-CXXXIII as the OCR of the Ordo reads them (columns as read, garbled where noted; 123 starts were detectable, see problems).",
+   "parts": [
+    {
+     "title": "Sermo I. — In sacrum Pascha Catechesis. De vita omni nostra sollicite exigenda.",
+     "ordoCol": "509",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo II. — Post Pascha. In memoriam beati Domitiani. Oportere nos assidue morte voluntaria defungi, deque molestia.",
+     "ordoCol": "510",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo lli. — Post sanctum Pascha. Obeundum nobis esse ut monastica professione, et qua pro Domino defuncti sumus oppugnatione dignum est.",
+     "ordoCol": "512",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo IV. — Post sanctum Pascha. Cireumspectionem B penas noxiaque fugienda peccati loca, atque mo: os.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo V. — In Octavam Paschæ. De horrendo tribunali, deqùe præsentis vitæ nostræ diebus circumspecte transeundis.",
+     "ordoCol": "514",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo VI. — Ante Mesopentecosten. Oportere nos fragrantes comparare, asciscenda virtute.",
+     "ordoCol": "515",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo VII. — Ante Ascensionem. De Ascensione Servatoris nostri Christi, vitaque inter nos ex Dei voluntate agenda.",
+     "ordoCol": "511",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo VIII. — Oportere sacra pura conscientia percipere. Habita in Ascensione.",
+     "ordoCol": "518",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo IX. — Ante sanctam Pentecosten. De sancti Spriritus degressu, et infelicis Enprepiani morte.",
+     "ordoCol": "519",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "SermoX. — In omnes sanctos. Martyres esse non solos qui sanguinem profundant, sedetiam qui vitam obeant ivinam.",
+     "ordoCol": "522",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": ". Sermo XI. — Dominica I. Doctrina de pace.",
+     "ordoCol": "523",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo XIII. — Dominica HI. De mortis recordatione, deque vitæ defensione peractee ad horrendum",
+     "ordoCol": "tribunal.525",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "ermo XIV. — Post sancti Theodori memoriam. De vita obeundadivina, neu ad tentationes",
+     "ordoCol": "trepidemus.527",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo XV. — Post Precursoris memoriam. Dogmaticus de sanctarum imaginum cultu et adoratione.",
+     "ordoCol": "528",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo XVI. —lIn æstatis initium. De vitiorum carnificina et spirituali messe.",
+     "ordoCol": "580",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo XVII. — In etatem. De spirituali messe contentaque Christi famulorum exercitatione.",
+     "ordoCol": "531",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo XVIII. — In etatem. De aversandis quie in bec vita sint jucuuda bonisque ambiendis perennibus.",
+     "ordoCol": "532",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo XIX. — Postsanctorum apostolorum Quadragesimam. De tolerantia, et iis qui renuntiatum veniunt admittendis.",
+     "ordoCol": "534",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo XX. — In Transfigurationem, Oportere nos animi pulchritudinem atque venustatem sine macula tueri : deque penitentia.",
+     "ordoCol": "535",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo XXI. — In mortis recordatione : in quo et de obitu Michaelis sanctissimi metropolitani Synadensis .",
+     "ordoCol": "563",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo XXII, — De obitu Joannis, sanctissimi metropolitani Chalcedonis,et quemadmodum redivivi invicem &gnoscemus",
+     "ordoCol": "538",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo XXIII, — In appetentem sanctissime Deipare obitum. De spirituali que hic agatur celebritate regnoque acquirendo coelesti.",
+     "ordoCol": "539",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo XXIV, — Prima indictione. De inexsuperabili Dei beneficio, et amore erga eumacdiaboli odio, ue re submissione.",
+     "ordoCol": "0",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo XXV. — In vendemiam, ne vitiorum spinas atque tribulos edamus, sed virtutis botros fructifice mus.",
+     "ordoCol": "542",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo XXVI. — In Exaltatione : ne in fœda vitia nos precipites agamus, neu voluptatem jucundam kir o mur.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo XXVII. — In sementem. De spiritali semente ac pervigilio in meditationibus divinis.",
+     "ordoCol": "545",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo XXVIII. — In sementem. De fide, neu temere, ac sine fruge vitam consumamus, umbramque esse, atque somnium præsentia ad futura.",
+     "ordoCol": "546",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo XXIX. — De gratiarum actione, deque adorando Christi imaginis doctrina, ac fratris Thaddwi confessione.",
+     "ordoCol": "541",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo XXX. — In S. Paulum confessorem. De immenso Heri Christi in nos studio viteequeaccuratione diving atque inculpate.",
+     "ordoCol": "548",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo I. — Anteobitum sancti Patris Theodori, De judicio futuro, ac quemadmodum presens oppugnatio aliis materia fit virtutis, aliis scelerum.",
+     "ordoCol": "55",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo XXXII. — Ante Christi natalem. De natali Servatoris, ac strenue vita retinenda monastica.",
+     "ordoCol": "552",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo XXX11Il. — De mortis recordatione ac compunctione,habitus postridie memories beati Patris",
+     "ordoCol": "Platonis.553",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo XXXIV. — Mediis festis, De ex hac vita dee cessu regnique quiete cælestis.",
+     "ordoCol": "554",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo XXXV. — In divi Basilii memoriam. De virginitate. ac fratris Memnonis ad frngem reditione. —",
+     "ordoCol": "555",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo XXXVI. — Post Lumina, Ad constantiam in confessione obeunda, deque fratre Theoduli decessu. Dictus mediis festis.",
+     "ordoCol": "556",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo XXXVII.— Post Lumina, Nequaquam ferisndum crapula aus pue deque recordatione mortis",
+     "ordoCol": "558",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo XXXVIII. -— De Patrum itnilandis vitis, manendoque in quo vocati divinitus sumus",
+     "ordoCol": "$59",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo XXXIX, — In Patrum vitas. Sanctorum nobis Patrum vitas imitandas.",
+     "ordoCol": "561",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo XL. — In Patrum vitas. De vita obeundo novitia, ut sacro habitu simus professi.",
+     "ordoCol": "562",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo XLI. — De Patrum contemplanda vita, et emulandis eorum recte factis.",
+     "ordoCol": "563",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo XLII. — In Chrysostomi ac Ephremi memoriam. Nihil beatum in humanis praeter virtutem, que sola beatitudine digna est.",
+     "ordoCol": "565",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo XLIII. — Ín sanctum Antonium, et martyrem Thaddeum. De divina liberalitate, vitaque ineunda Dei illice ac formosa.",
+     "ordoCol": "567",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo XLIV. — Ne quid in fratres per favorem obeatur, aut ab cconomo, aut quovis alio, in officio sibi credito, sed benevole et amice, quo semper ipud us.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo XLV. — Fratruin tumultuatorum reprehensio, ac monitoria de modesta doctrina.",
+     "ordoCol": "510",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo XLVI. — in pugnatores. De pace ac mausuetudine, comitateque et virginitate.",
+     "ordoCol": "511",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo XLVII. — Permittendum non esse ut prava in nobis cogitationes resideant, &c de non pulsando.",
+     "ordoCol": "572",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo XLVIII. — De obedientia, et concordia, angue pace.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo XLIX. — Sexto Excarnaliorum. De abslinentia, ac confessione quæ incumbat.",
+     "ordoCol": "575",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo L. — Dominica Excarnaliorum. De magno et illustri D, N, Jesu Christi die. Extremis Excarnalibus dictus.",
+     "ordoCol": "511",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo LI. — Quarto Tyrophagiorum., De a in præsenti periculo constantia.",
+     "ordoCol": "11",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo LIII. — Dominica Tyrophagiorum. De jejunio, et quemadmodum serii ac morigeri subditi verum jejunium sit propre excidium voluntatis.",
+     "ordoCol": "580",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo LIV. — De Jejunio, vacuitateque libidinum. Primis jejuniis dictus.",
+     "ordoCol": "581",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo LV. — Primæ hebdomadis sexta, De incoruipta quasi quadam animi domo per virtutem exornanda functione. :",
+     "ordoCol": "682",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo LVl. — Dominica prime hebdomadis. Ne supra vires in divinis studiis nitamur, ac spiritalibus animum spectaculis pascamus.",
+     "ordoCol": "584",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo LVII. — Secunde hebdomadis quarta. De animo a noxiis affectibus servando",
+     "ordoCol": "585",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo LVII. — Secundæ hebdomadis sexta. De concordia et amore, ferendisque generose,virtutislaboribus, tede METUO coelesti.",
+     "ordoCol": "586",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo LX. — Tertiæ hebdomadis quarta. De repentino hinc abscessu ; et a fedis desideriis accurate prohibendis sensibus animoque.",
+     "ordoCol": "588",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo LXI. — Tertie hebdomadis preparatoria. Committendum non esse ut periculis non objectemus, ac de jejunio.",
+     "ordoCol": "589",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "sermo LXII. — In sanctos x, martyres, de Dominicis imitandis suppliciis.",
+     "ordoCol": "590",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo LXIV . —1n Annuntiationem prior. Decorporata D. N. Jesu Christi cconoimia agitandisque spiritualibus feriis. Habitus Annuntiationis die",
+     "ordoCol": "$591",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo LXV. — |n Annuntiationem secundus. De virginitate.",
+     "ordoCol": "595",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo LXVII. — Medic hebdomadis sexta. Vitiis obire ac virtutibus reviviscere, id demum esse feriari quotidie Dominique Deo Pascha agitare.",
+     "ordoCol": "599",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo LXVIII. — In ver. Uportere nos renovari in antiquum per incurrentium aspeclabilium et inaspectabilium tentationum tolerantiam.",
+     "ordoCol": "600",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo LXIX. — In divi Platonis memoriam. Qui in erumnis ac miseriis vitam transiere, incredibili alienaeque dolori voluptate frui.",
+     "ordoCol": "601",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo LXXI. — Lazari preparatoria. Cavendum nobis esse a diaboli vafritie, neu secessiones agitemus.",
+     "ordoCol": "604",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo LXXII. — Hebdomada majore.Desalutifero su plicio deque submissione ac patientia doctrina.",
+     "ordoCol": "005",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo LXXIII. — In hebdomadum majorem. De Domini Herique nostri Jesu Christi supplicio.",
+     "ordoCol": "606",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo LXXIV. — In Michaelen, regno impie functum, tam pro fide corrupta, quam pro nefarieinducta conjuge, neu in periculis consternemur. EN",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo LXXV. — Coinmittendum non esse ut licentia abutatur, qui Christianam ineat vit&m, gratulandumque subeundis molestiis, premium intuentibus luturum.",
+     "ordoCol": "609",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo LXXVI. — De mortis recordatione, odioque mundi, ac rnundanorum.",
+     "ordoCol": "$0",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo LXXVII, — De vera, ac genuina obedientia, et confessione, studioque Dei preceptorum.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo LXXVIII. — De audiendis serio sacris \"n i",
+     "ordoCol": "6",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo LXXIX. — Nequaquam mæste. quin fortiter obeundum ad ques vocati simus divinitus opus, —",
+     "ordoCol": "613",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo LXXX. — Doctrina de fide",
+     "ordoCol": "614",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo LXXXI. — Deamore erga pucefectum ; neu futilitate oe apamur vitæ, sedin melius provehamur",
+     "ordoCol": "615",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo LXXXII. — Operamdandam ut ab omni inquinamento purgemur per pænitentiam, quam Dei munere habeamus.",
+     "ordoCol": "616",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo LXXXIII. — Gratulatoria, qui fratres adventantes haud p«enitentes domo capiamus.",
+     "ordoCol": "618",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo LXXXV. — Doctrina de noxia fugienda voup tale.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo LXXXVI. — De gratiarum actione, neu in tentationibus vacillemus.",
+     "ordoCol": "621",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo LXXXVII. — Ne possessiones paremus, neu solitarii degamus.",
+     "ordoCol": "622",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo LXXXVIII. — De mortis recordatione.",
+     "ordoCol": "623",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo LXXXIX. — Omni studio et alacritate salutem moliendam.",
+     "ordoCol": "625",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo XC. — Faciendum non esse ut diabolo fores pandamus admittendis pravis cogitatis.",
+     "ordoCol": "626",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo XCI. — De alacriter obluctando inscelestorum conflictu demonum.",
+     "ordoCol": "627",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo XCII. — Titubandum non esse in diuturnitate discriniinum, quin referendam ad Deum rationem.",
+     "ordoCol": "628",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo Xill. — De iis qui corporis inescati voluptatibus per punitentiam se ad frugem recepere.",
+     "ordoCol": "629",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo XCIV. — De iis quee molesta in vita cenobiaca credantur, ac sint prelata, ob spem in celis repositam. l",
+     "ordoCol": "630",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo XCV. — De areto et augustoi tinere, lætoque vitæ diversorio perennis.",
+     "ordoCol": "631",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo XCVI. — De fratris Carterii secessione, coque pace, & concordi doctrina.",
+     "ordoCol": "33",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo XCVII. — Declinandos esse qui suppliciis multati rursum sectariis accessere.",
+     "ordoCol": "635",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo XCVIII. — De obsequendo prefecto, gratanterque ferendo obedientie certamine.",
+     "ordoCol": "636",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo XCIX. — Dei inherendum Hoo duo pestiferos dæmonum incursus fugiamus, deque p n .",
+     "ordoCol": "37",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo C. — Dirigi mentem dextre oportere ad immensam opificii divini pulchritudinem.",
+     "ordoCol": "638",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo CI. — De Christi incarnatione, ac transfugis deplorandis fratribus, deque nobis munienuis doct",
+     "ordoCol": "6",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo CIl. — De veteratoris vafritie serpentis, ac quemadmodum vera submissione, viaque regia grassati, multiformes dolos evadamus.",
+     "ordoCol": "640",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo CIII. — De divinis exsequendis preeeptis, ac justis in negligentes minis.",
+     "ordoCol": "644",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo CIV. — De sincero veroque amore, ac morigeratione erga praefectum, et horrendo justi judicis examine.",
+     "ordoCol": "643",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo CV. — De expurgando a sceleribus animo, ineundisque virtutis laboribus.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo CVI. — De vite navigatione nostre sollicite vigilanterque regenda.",
+     "ordoCol": "645",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo CVII. — De mortis recordatione, neu supine sacra percipiamus.",
+     "ordoCol": "646",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo CVIII. — Pernices esse oportere ad certamina virtutis. ;",
+     "ordoCol": "648",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo CIX. — De obitu fr. Theososti, atque obeunda pie sancteque vita.",
+     "ordoCol": "649",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo CXI. — De tolerantia ac compunctione.",
+     "ordoCol": "652",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo CXII. — De supremo die, et adventu illustris Dei ac Servatoris Jesu Christi",
+     "ordoCol": "653",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo CXIII. — De tide, et amore, ac virginitate",
+     "ordoCol": "654",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo CXIV. — De inonastica vita, obnixquein hee resi presente",
+     "ordoCol": "655",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo CXV. — De morlis recordatione, obituque fr. Jacobi ac de poenitentia.",
+     "ordoCol": "659",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo CXVI. — De aspectabilibus et inaspectabilibusque in manibus sint periculis ac miseriis vitaqu adipis, cendas felice. d",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo CXVII — be fratris Memnonis lapsu, Neu solitarii degamus pestiferis noxisevadendis, que per sensus contralantur.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo CXVIII. — Deirreclini confessionis et obedientie tuenda constantia, ac suis cuique muniis accurata contentione vigilique gerendis.",
+     "ordoCol": "662",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo CXXI. — Ue mortis recordatione, seneque quodam venerando defuncto.",
+     "ordoCol": "667",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo CX XII. — De serviendo fortiter ac constanter Deo, studiique curriculo monastici contente exigendo.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo CXXIII. — De itinere spiritali impigre ineundo, vitæ hic aversandis deliciis, deque mansionis beatitudine nostre.",
+     "ordoCol": "669",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo CXXIV. — Aperiri fores vitiis non oportere, operauuque dandam qui f.edis cogitatis vacemusa.",
+     "ordoCol": "674",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo CXXV. — De obedientia, ac qui cunctis obeundis muniis cum fide puraque mente animemur.",
+     "ordoCol": "671",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "„Sermo CXXVI. — Qui genuina obedientia, ac secessione suscepta, mundo sint crucifixi, alacres amplecti corporis devictum oportere.",
+     "ordoCol": "675",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo CXXVII. — Fortiter et animose ad pericula resistendum, quæ humanitus conflentur.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo CXXVIII. — De obedientia, ac frangenda voluntate.",
+     "ordoCol": "678",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo CXXIX. — Contenta accuratione cum inaspectabilibus inimicis confligendum, vitandumque heereticorum consortium.",
+     "ordoCol": "679",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo CXXX. — De mortis recordatione, ac virginitate.",
+     "ordoCol": "680",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo CXXXI. — De studio, vitaque nostra dia et felice.",
+     "ordoCol": "682",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo CXXXII. — De obitu fratris Gregorii, atque ad decessum ppor perpetes oportere.",
+     "ordoCol": "683",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo CXXXIII. — De salutarı confessione, ac quo affectus beneficio quisque est, impertiri cæteris oportere.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    }
+   ]
+  },
+  {
+   "author": "S. THEODORUS STUDITA",
+   "title": "Oratio I. In die Dominica SS. Patrum. De abstinentia. Edidit Joan. Alb. Fabricius in Bibl. Gr.",
+   "kind": "work",
+   "elenchusCol": "681",
+   "bodyCol": 687,
+   "bodyLine": 52152,
+   "colStatus": "elenchus-garbled",
+   "greek": "yes",
+   "note": "Elenchus reads 681. Ordo 'ORATIONES 687'; page '687 S. THEODORI STUDITAE 688' opens at line 52127, 'EJUSDEM ORATIONES ex Fabricio, Gretsero, Angelo Mai excerptae' at line 52152 with the Greek head and Latin below. Running head ORATIO I appears from line 52266 (anchor 690 just after). Elenchus lists the Orationes under a heading 'Orationes.' with no column of its own."
+  },
+  {
+   "author": "S. THEODORUS STUDITA",
+   "title": "Oratio II. In adorationem sanctae crucis, ex editione Gretseri",
+   "kind": "work",
+   "elenchusCol": "691",
+   "bodyCol": 691,
+   "bodyLine": 52463,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Latin head 'Oratio sancti Patris nostri Theodori ... in adorationem pretiosae et vivificae Crucis' at line 52463 with Greek; page header 691 at line 52413."
+  },
+  {
+   "author": "S. THEODORUS STUDITA",
+   "title": "Oratio III. In vigiliam Luminum, ex Bibliotheca Ang. Mai",
+   "kind": "work",
+   "elenchusCol": "699",
+   "bodyCol": 699,
+   "bodyLine": 53075,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Ordo 699; Latin 'In vigiliam sive stationem Luminum' at line 53075, page header 699 at 53035."
+  },
+  {
+   "author": "S. THEODORUS STUDITA",
+   "title": "Oratio IV. In diem Paschae, ex eodem",
+   "kind": "work",
+   "elenchusCol": "109",
+   "bodyCol": 709,
+   "bodyLine": 53775,
+   "colStatus": "elenchus-garbled",
+   "greek": "yes",
+   "note": "Elenchus reads 109 (leading 7 lost). Body: page numerals '109' (line 53769) and '110' follow the head at 53775 ('Oratio catechetica in sanctum magnum Paschatis'); anchor 708 at 53629. Ordo reads 710. Recorded 709."
+  },
+  {
+   "author": "S. THEODORUS STUDITA",
+   "title": "Oratio V. In dormitionem sanctae dominae nostrae Deiparae, ex eodem",
+   "kind": "work",
+   "elenchusCol": "119",
+   "bodyCol": 719,
+   "bodyLine": 54564,
+   "colStatus": "elenchus-garbled",
+   "greek": "yes",
+   "note": "Elenchus reads 119 (leading 7 lost). Body: numerals '119'/'120' lines 54504-54510 just before the head 'Laudatio in dormitionem sanctae Dominae nostrae Deiparae' (line 54564); anchor 715 at 54220. Ordo reads 749, which is inside Oratio VII; recorded 719."
+  },
+  {
+   "author": "S. THEODORUS STUDITA",
+   "title": "Oratio VI. In coelestium ordinum coetum, ex eodem",
+   "kind": "work",
+   "elenchusCol": "729",
+   "bodyCol": 730,
+   "bodyLine": 55418,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Head 'In coelestium ordinum coetum' at line 55418; the numeral just before reads '130' (line 55312), '131' follows at 55458, so the head sits at 730 (Elenchus 729 within one). Ordo reads 739 (probably misread). Greek and Latin side by side."
+  },
+  {
+   "author": "S. THEODORUS STUDITA",
+   "title": "Oratio VII. In nativitatem S. Joannis Baptistae, ex eodem",
+   "kind": "work",
+   "elenchusCol": "741",
+   "bodyCol": 747,
+   "bodyLine": 56707,
+   "colStatus": "elenchus-garbled",
+   "greek": "yes",
+   "note": "Elenchus reads 741, which falls inside Oratio VI by the body (running head ORATIO VI at line 56224, col~740). Head 'In nativitatem sancti prophetae Praecursoris Baptistae' at line 56707, between anchor 744 (line 56380) and 749 (line 56841). Ordo reads '147' (=747). Recorded 747."
+  },
+  {
+   "author": "S. THEODORUS STUDITA",
+   "title": "Oratio VIII. In decollationem S. Joannis Baptistae, ex eodem",
+   "kind": "work",
+   "elenchusCol": "761",
+   "bodyCol": 758,
+   "bodyLine": 57557,
+   "colStatus": "disagree",
+   "greek": "yes",
+   "note": "Elenchus 761; Ordo 758. Body: numeral '158' at line 57432, running head ORATIO VIII at 57429, head 'Laudatio in abscissionem sacri capitis magni Baptistae et Praecursoris Christi' at line 57557. I believe 758 (Ordo and body agree); 761 is inside Oratio VIII (running heads of ORATIO VIII from col 758 to 768)."
+  },
+  {
+   "author": "S. THEODORUS STUDITA",
+   "title": "Oratio IX. Laudatio S. Joannis apostoli et evangelistae, ex eodem",
+   "kind": "work",
+   "elenchusCol": "171",
+   "bodyCol": 771,
+   "bodyLine": 58526,
+   "colStatus": "elenchus-garbled",
+   "greek": "yes",
+   "note": "Elenchus reads 171 (leading 7 lost). Body: page header at line 58497 reads 'TH S. THEODORI STUDITAE TT2' (771|772), head 'Laudatio in S. Joannem apostolum et evangelistam' line 58526. Ordo reads 714."
+  },
+  {
+   "author": "S. THEODORUS STUDITA",
+   "title": "Oratio X. Laudatio S. Bartholomaei apostoli, ex eodem",
+   "kind": "work",
+   "elenchusCol": "191",
+   "bodyCol": 791,
+   "bodyLine": 59985,
+   "colStatus": "elenchus-garbled",
+   "greek": "yes",
+   "note": "Elenchus reads 191 (leading 7 lost). Body: 'MONITUM' page '189 ... 190' at line 59902 (789|790), numeral '191' at 59981, head 'Laudes in gloriosum et sanctum Christi apostolum Bartholomaeum' at line 59985. Ordo 191 (and 'Monitum in orationem X' 190, not an Elenchus item)."
+  },
+  {
+   "author": "S. THEODORUS STUDITA",
+   "title": "Oratio XI. Laudatio S. Platonis archimandritae, ex Aprili Bollandiano",
+   "kind": "work",
+   "elenchusCol": "803",
+   "bodyCol": 803,
+   "bodyLine": 60944,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Page '803 S. THEODORI STUDITAE 804' at line 60925, PROLOGUS at 60944; Ordo 803."
+  },
+  {
+   "author": "S. THEODORUS STUDITA",
+   "title": "Oratio XII. Laudatio S. Arsenii anachoretae, ex Julio Bollandiano",
+   "kind": "work",
+   "elenchusCol": "849",
+   "bodyCol": 849,
+   "bodyLine": 64480,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Anchor 849 at line 64441, running head ORATIO XII at 64444, head 'LAUDATIO S. ARSENII ANACHORETAE' at 64480; Ordo 850."
+  },
+  {
+   "author": "S. THEODORUS STUDITA",
+   "title": "Oratio XIII. Laudatio funebris in matrem suam, ex Bibliotheca card. Mai",
+   "kind": "work",
+   "elenchusCol": "883",
+   "bodyCol": 883,
+   "bodyLine": 67165,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "'DE SEQUENTE LAUDATIONE FUNEBRI MONITUM' at line 67136 (not an Elenchus item); text head 'Laudatio funebris in matrem suam' line 67165; Ordo 883."
+  },
+  {
+   "author": "S. THEODORUS STUDITA",
+   "title": "Epistolarum libri duo ex edit. Jacobi Sirmondi",
+   "kind": "work",
+   "elenchusCol": "903",
+   "bodyCol": 903,
+   "bodyLine": 68547,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Head 'EPISTOLAE / LIBER PRIMUS' at line 68547-68570 (Greek head TOY OZIOY PATROZ ... EIIIETOAAI then Latin). Ordo reads 904 for 'EPISTULAE'. Parts are the Ordo's epistle list (Epist. I-CCXXI, both books and the supplementary run), titles and columns as the OCR of the Ordo reads them; the Ordo columns are noisy (e.g. 1011 for 1611, 615 for 1615) and are not body-confirmed.",
+   "parts": [
+    {
+     "title": "Epistola I. — Platoni Patri spirituali. — Monachos suos hortatur, ne imperatori adultero conseutiant.",
+     "ordoCol": "904",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. Il. — Ad eumdem, platonem magnis effert laudibus : tum, ut in suscepta defeusione veritatis perseveret rursus cobortatur.",
+     "ordoCol": "907",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. lll. — Ad eumdem. — Thessalonicam in exsilium deportatus, itineris sui modum et ordinem \"D nit.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. 1V. — Nicephoro preieposito. — Quam grave sit scelus imperatoris qui, uxore legitima ejecta, aliam assumpserit. .",
+     "ordoCol": "9",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist, V. — Stephano a secretis. — Sacros etiam antistites, cum peccant, rite ab aliis, licet gradu inferioribus, admoneri.",
+     "ordoCol": "924",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. VI. — Theoctiste matri sue. — Doloris et amoris testes ac pietatis plenas litteras mittit mu cum eam gravissime ægrotare accepisset.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. Vll. — Irene Auguste. — Irenen laudat quod tributa relaxaverit.",
+     "ordoCol": "929",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. VIII. — Simeoni preposito. — De monacho que coenobium reliquerat.",
+     "ordoCol": "34",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist, IX. — Gelasio discipulo, — Apostatæ, ut ad monasterium redeat.",
+     "ordoCol": "938",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. X. — Nicolao discipulo. — Electo in prepositum tradit precepta vile monasticae.",
+     "ordoCol": "940",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist XI. — Anastasio episcopo Gnosiæ. — De officio episcopali.",
+     "ordoCol": "943",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. XII, — Thome bis consuli.",
+     "ordoCol": "950",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. XIII. — De cura insepultorum",
+     "ordoCol": "951",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. XIV. — 1gonatio preposito. — Monachum fugitivum repetit.",
+     "ordoCol": "955",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. XV. — Theodulo Cionite. — Reprehendit picturam angelorum crucifixorum.",
+     "ordoCol": "958",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. XVI. — Nicephoro imperatori, — De patriarcha in Tarasii locum subrogando",
+     "ordoCol": "959",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. XVII, — Joanni spatnario, — De imagine S. Demetrii, in baptismo adhibita pro susceptore.",
+     "ordoCol": "962",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. XVIII.— Stauracio Spathario.— In obitu filii.",
+     "ordoCol": "963",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist, XIX. — Communi populi Antisarchensis. — De Marciano A apes qui ad eos diverterat",
+     "ordoCol": "966",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. . — Pinuphio et Mari filiis. — Ut redeant ad monasterium unde aufugerant.",
+     "ordoCol": "968",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist, XXI. — Simeoni monacho. — De Josepho i sito.",
+     "ordoCol": "70",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. XXII. — Ad eumdem.",
+     "ordoCol": "974",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. XXIII. Ad eumdem. — Scripta nomine Joseph: archiepisc. Thessalonic, Ostendit falso accusari se quasi episcopatum invaserit.",
+     "ordoCol": "980",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. XXIV. — Theoctisto Magistro. Cura patriarcha se abjunxerit.",
+     "ordoCol": "981",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist, XXV. — Nicephoro patriarche. — Probat se schismaticum non esse.",
+     "ordoCol": "987",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. XXVI — Symeoni preposito. — De patriarcha Nicephoro et Simone monacho querela.",
+     "ordoCol": "991",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. XXVII, — Nicetæ patricio. — Cur comam suis preciderit : id juxta canones fieri.",
+     "ordoCol": "994",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. XXVIII, — Basilio monacho. — Purgat se de schismate.",
+     "ordoCol": "998",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. XXIX. — Leoni orphanotropho. — In mortem filii.",
+     "ordoCol": "1003",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. XXX. — Nicephoro patriarchæ. — Exponit cur cum ipso non cominunicet.",
+     "ordoCol": "1006",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. XXXI. — Fratribus qui suntin Saccudione. — Hortatur ad constantam adversus sacrarum legum pravaricatores.",
+     "ordoCol": "010",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. XXXII. — Nicolao Chartulario. — Quantopers pacem optet Ecclesie: et quam bene in patriarchanı sit alfectus.",
+     "ordoCol": "1044",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. XXXIII. — Leoni pape Romæ. — Leonis IlI & opem implorat.",
+     "ordoCol": "1018",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "pist. XXXIV. — Eidem Leoni pape. — Pro acceptis pepe litteris gratias agit, tum que ab adversariis gesta erant exponit.",
+     "ordoCol": "1022",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. XXXV, — Basilio preposito. — Theodorus suo et Platonis nomine hortatur hunc Basilium ut, conjuncto cum ipsis studio, hæreticis se opponat.",
+     "ordoCol": "10",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. XXXVI. — Euprepiano et iis qui cum eosunt. — Confirmat adversus hereticos, quorum facinus impium describit.",
+     "ordoCol": "1031",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist, XXXVII. — cond sene archiepiscopo Thessalonic®. — Adversus eosdem hereticos.",
+     "ordoCol": "1038",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. XXXVII. — Arsenio filio. — Scelus nomine dispensationis pretexentes refellit.",
+     "ordoCol": "1042",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. Xi.. — Naucratio filio. — Respondet ad quedam interrogata ac precipue de baptismo hereticorum",
+     "ordoCol": "1050",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. XLI. — Silvanoet Euprepiano filiis. — Arcanam per epistolas scribendi rationem tradit.",
+     "ordoCol": "1058",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. XLII. — Annæ monachæ. — Docet quomodo sit orandum.",
+     "ordoCol": "1062",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. XLIII. — Josepho fratri et archiepiscopo. — Sede l'hessalonicensi extrusum solatur.",
+     "ordoCol": "1063",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. XLIV. — Sergio consuli, — Gratulatur ei dignitates in aula, hortaturque ut bene agat",
+     "ordoCol": "1067",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. XLV. — Naucratio filio, ) Hæ tres epi-",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. XLVI. — Annepreposite. | stole desunt in",
+     "ordoCol": "1069",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. XLVI. — Naucratio (filio. 7 libris mss.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. XLVIII. — Athanasio filio. — Sententiam Mæchianorüm heresim esse ostendit, et orthodoxorum certamina describit.",
+     "ordoCol": "1069",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. XLIX. — Naucratio filio. — Ad eloquentie studium hortatur. Tum aliquot Studitarum virtutem commeudat. Demum respondet quibusdam interrogatis de communione cum hereticis",
+     "ordoCol": "1083",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. L. — Eidem — De dig&mis",
+     "ordoCol": "1089",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. Ll. — Eidem. — Confessorem aliquot, in primis Euthymii abbatis, fidem et constantiam, simulque Mochianorum sevitiam exponit: tum proposite de homicidii poenis queetioni respondet.",
+     "ordoCol": "1095",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. LII. — Philippo diacono. — De voto puelle quie sponso egrotante voverat se nupturam Christo, etiamsise grotus convalesceret, postea, ubi convaluit, concilium mutavit.",
+     "ordoCol": "1099",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. LIII. — Stephano Lectori, et iis qui cum illo. — Cur a l'arasii communione abstinuerit.",
+     "ordoCol": "1102",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. LIV. — Anne preposite. — Laudat ejus pie\"tatem erga monachos.",
+     "ordoCol": "1107",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. LV. — Irense patricie. — Ut scribere persat, Tum de filie morbo dolentem solatur.",
+     "ordoCol": "1107",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. LVI. — Antonio preposito sancti Petri, et iis qui cum illo — S8uadet ut pace Ecclesie jam perimperatorem constituta, cum patriarcha, dictis conditionibus, communicent. :",
+     "ordoCol": "1110",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. LVII. — Platoni patri suo. — Vinctum consolatur vinctus : animi sui statum exponit, precipue quantuincapiat fructum ex Kucharistie usu quotidiano, quem magnopere commendat. .",
+     "ordoCol": "1111",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epistola 1. — Iconomachice synodo, tanquamex persona omnium prepositorum. — Dogmatica de sanctis imaginibus",
+     "ordoCol": "1115",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. II. — Monasticam vitam agentibus, — De quibusdam prepositis qui in causa imaginum segniores fuerant. : m",
+     "ordoCol": "1119",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. II. — Preeposito. (Deestia libris mss).",
+     "ordoCol": "1122",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. IV. — Theophylacto Nicomedie episcopo. — Dogmatica de sanctis imaginibus. .",
+     "ordoCol": "1122",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "pist. V. — Naucratio filio. — Thaddei monachi martyrium. De quisbusdam lapsis querela. Hortatio ^d constantiam. :",
+     "ordoCol": "1133",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. VI. — Presbytero qui subscripserat. De pancos imaginibus.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. VII. — Joanni filio. — Respondet ad dum",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. VIII, — Omnibus ubique propter Christum diPaTRoL. Gr. XCIX. spersis fratribus, et iis qui in carceribus et exsiliis detinentur. — Dogmatica de sanctis imaginibus.",
+     "ordoCol": "1130",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. IX. — Josepha fratri et archiepiscopo. — Quo rumdam pravaricationem deflet.",
+     "ordoCol": "1139",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": ". Epist. X. — Naucratio filio. — Dogmatica de sanctis imaginibus. Ne quorumdam lapsu perturbentur alii ; potius de ipso excitentur ad constantiam.",
+     "ordoCol": "1142",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. XI. — Eidem. — De quibusdam qui lapsi erant recipiendis. tis",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. XII. — Paschali pape Rome. — Romani pontificis opem adversus iconomachos exposcit.",
+     "ordoCol": "1454",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. XIII. — Eidem. — Ejusdein ac superior argunenti.",
+     "ordoCol": "1134",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. XIV. — Pape Alexandrie. — Ejusdem ac duæ superiores argumenti.",
+     "ordoCol": "1135",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. XV. — Patriarche Alexandrie. — Adversus iconomachorum heresim et immapnitatem.",
+     "ordoCol": "1159",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. XVI. — Ad lauram sancti Sabe, — Adversus Iconomachos.",
+     "ordoCol": "1163",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. XVII. — Ad lauram sancti Charitonis. — Ejusdem argumenti.",
+     "ordoCol": "167",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. XVIII. — Nicephoro sanctissimo patriarche. Solatur exsulem.",
+     "ordoCol": "1173",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. XIX. — Monialibus. — Ad religiose vitæ perfectionem excitat. Its",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. XX, — Macario preposito. E De quodam præposito wel lapsis.",
+     "ordoCol": "1178",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. XXI. — Fratribus qui propter Dominum in carceribus destioentur, — De sanctis imaginibus.",
+     "ordoCol": "1179",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist, XXII. — Fratribus absentibus. — in carcere Scripta tanquam testamentum.",
+     "ordoCol": "1186",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. XXIII. — Preposito, — De sanctisimaginibus.",
+     "ordoCol": "1",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist, XXI V. — Ignatio filio. — Celebrat illius laudes.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist, XXV. — Petro Nicææ. — De hereticorum vitanda communione.",
+     "ordoCol": "1191",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. XX Vl. — Theophylacto Nicomedia. — De sanctis imaginibus.",
+     "ordoCol": "1191",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. XXVII. — Timotheo filio. — Laudat ob constantiam pro imaginum defensione ; tum jejunio modum prescribit.",
+     "ordoCol": "1194",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist, XXVIII, — Basilio preposito. — Ut fortiter pro Christo pati pergat, nec trepidet si ante imperatorem &ut presides ducatur.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. XXIX. — Megaloni et Marie monialibus. — In obitu prepositi.",
+     "ordoCol": "119",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. XXX. — Simeoni monacho, — Gratulatur quod pro Christo strenue dimicasset adversus Iconomachos. i",
+     "ordoCol": "1199",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. XXXI. — Josepho fratri et archiepiscopo. — Varia lumab iconomachis impie, tum contra Iconomachos & Christi confessoribus fortiter gesta memorat.",
+     "ordoCol": "1202",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist.. XXXII. — Thalelæo filio. — De presbytero, qui, cum orthodorus esset, metu, cum heeretisis metum sumebat.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. XXXIII. — Ad eos quidicunt non circumscribi Christum",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. XXXIV. — Naucratio filio. — Carcere inclusum cohoriatur ; tum que et ipse in suo carcere pateretur, exponit",
+     "ordoCol": "1207",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "pist. XXXV. — Epiphauio filio. — Epiphanius mittitur ad Paschalem summum pontificem.",
+     "ordoCol": "1210",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. XXXVI. — Naucratio fllio. Dogmatica de sanctia imaginibus.",
+     "ordoCol": "1211",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. XXXVII. — Omnibus ubique dispersis fraternitatibus. — Cohortatur ad patientiam",
+     "ordoCol": "1228",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. XXXVII. — lisdem, — E carcere suos adhorur.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. XXXIX. Athanasio filio, — Proposite de mendacio questioni respondet.",
+     "ordoCol": "4934",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist, XL. Naucratio filio. — De lapsis eorumque",
+     "ordoCol": "1",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist, XLI. — Theophilo Ephesi episcopo. De sanctis imaginibus.",
+     "ordoCol": "1239",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist, XLII. — Thaleleo filio. De sanctis imaginibus. Adversus Gregorium Adelphiensem, qui .[conormachis &dhaserat. Tum Chrysostomi locus explicatur, —",
+     "ordoCol": "1942",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. XLIII. — Inclusæ. — Precepta monastice vite tradit : simulquead constantiam in catholica fide adhorur.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. XLIV. Simeoni fllio. — Cum aliis icm le. tenti, de iis qui martyrio se ipsi objiciunt",
+     "ordoCol": "24T",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist, XLV. — Basilio preposito, — De recipiendis lapsis deque eorum pænitentia.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. XLVI. — Arcadio monacho, ~Exsulem vinctum et verbera passum, hortatur ad",
+     "ordoCol": "constantiam.1250",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. XLVII. — Preposito. — Confirmat Christi confessorem.",
+     "ordoCol": "1254",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. XLVIII. — Dispersis ubique paternitatibus.— Ad patientiam, Christi amorem, etperseveruntiam yr tat. pet XLIX. Patribus sanctis propter Dominum exsulibus. — Quod Christi causa profugi secesserint in montem, gratulatur tanquam caelo et Deo propioribus: mox ad varia, circalapsorum pcenas, vitandamque lconomachorum soecitatem, interrogata respondet.",
+     "ordoCol": "1255",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. L. — Luciano filio. — Puenitenti &bsoiutionem impertitur",
+     "ordoCol": "1259",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "pist. LI, — Albenece protospatbarie, — Renuntiare sæculo cupientem docet quo pacto id impetrare a marito possit.",
+     "ordoCol": "1262",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. LII. — Mariæ moniali. — Non improbat quod persecutionis metu sub seculari habitu lateret. —",
+     "ordoCol": "1263",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. LIII. — Moniali. — ut pro recta fide marny rium perferre parata sit.",
+     "ordoCol": "12",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. LIV. — Basilio patricio. — Consolaturin mona ii.",
+     "ordoCol": "66",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. LV. — Gregoræ Laico. — Pro fide captivum roborat",
+     "ordoCol": "1267",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. LVI. — Leoni patricio et sacellario. — Perseutionis acerbitatem cum illo deplorat.",
+     "ordoCol": "1267",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. LVII. — Au&stasio protospathario. Grates pro ipsius erga se studio agit : tum quibus erumnis conictetur ex ponit",
+     "ordoCol": "1210",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. LVII., — Fratribus Ntudianis, — Monachos Studianos in Chrisli confessione confirmat.",
+     "ordoCol": "1274",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. LIX. — Monialibus. — Triginta moniales que pro Christo carcerem et verbera pertulerant, laudat, et ad perseverantiam hortatur.",
+     "ordoCol": "1274",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. LX. — Ad canonicas. — Gratias agit pro beneficiisin Naucratium aliosque Christi confessores are",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. LXI. — Naucratio filio. — Christi confessorum preconia.",
+     "ordoCol": "1275",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. LXII. — Catechesis. — E Smyrnensi carcere, dispersos fratres auos cohortatur.",
+     "ordoCol": "1218",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. LXIV. — Patribus, fratribusque qui decertant in carceribus. — Pro Christo certantes preedicat confirmatque proposito martyrum exemplo.",
+     "ordoCol": "128",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. LXV. — Naucratio filio. — Dogmaticaet valde necessaria, de sacra Chrisli iunagine : exponens quomodo intelligi oporteat quod imago Christi perinde ac ipse Christus adoretur: nimirum ratione similitudinis sive relationis, non autem confirmative aut naturaliter.",
+     "ordoCol": "1286",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. LXVI. — Catechesis, — Primum aliqua de suis rebus scribit ; deinde adversus Iconomachos. Homani etiam pontificis sententia damnatos esse leetatur. Suos ad perseverantiam hortatur ; piarum feminarum curam commendat ; demum patiendi pro Christo studiuin yen",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. LXVII. — Naucratio fllio. — Captivum pro Chrislo solatur confirmatque spe premii.De quorumdam Lapsorum p«enitentia respondet: nec non de aliquibus imaginum inscriptionibus.",
+     "ordoCol": "1293",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. LXVIII. — Irene patricii. — Cum lapsa fuisset, Lmodum confessam, et graves eerumnas passam, horlatur utin confessione perseveret.",
+     "ordoCol": "1295",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. LXX. — Theophilo Ephesi. — Gratulatur, tanquam confessori perillustri.",
+     "ordoCol": "1299",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. LXXI. — Naucratio filio. — Impie et creduliter ab Iconomachis gesta exponuntur ; orthodoxorum in iis ferendis constantia preedicatur.",
+     "ordoCol": "1299",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist, LXXII. — Nicolao filio. — De santis imaginibus. Quatuor genera argumentorum pro catholico de imaginibus doctrina: Natura corporie: Historia; Patres ; *yno-i. Frustra adversarios argumenta eorumdem generum obtendere.",
+     "ordoCol": "1304",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. LXXIII. — Naucratio filio. De Leonis Armeni orthodoxorum persecutoris immanissimi onere, —",
+     "ordoCol": "1308",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. LXXIV. — Michaeli imperatori principi. — Novnm imperatorem magnis preconiis extollit, impe us",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. LXXV. — Stephano a secretis, — De Leonis Armeni nece, Quedam deinde pro defensione imaginum : utqueB8tephanus iste orthodoxorum cause faveat apud novum im orem.",
+     "ordoCol": "1310",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. LXXVI. — Stephano magistro. — B8olatur in uxoris obitu: tum ut pro imaginibus apud novum principem agat, hortatur.",
+     "ordoCol": ".916",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "pist. LXXVII. — Sanctis confessoribus l'atrious fratribusque. — De imperatoris lconomachi obitu, deque persecutionis fide gratulatur.",
+     "ordoCol": "1315",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. LXXVIII. — Nicete preposito. — De persecutoris interitu, et contra Iconomachos.",
+     "ordoCol": "1315",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. LXXIX.— Nicephoro sanctissimo patriarche. — Dolentem quod Ecclesie sue pax Leonis Ármevi morte nondum penitus reddita esset,spe meliorum solatur",
+     "ordoCol": "1318",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. LXXX. — Joanni Logothetsee. — De Leonis Armeni morte ipsius sceleribus congruente.",
+     "ordoCol": "13419",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. LXXXI., — Pantoleonti Logothetæ. — Pro lide libere locutum laudat : hortatusque ut cultum imaginum novo im perator persuadeat.",
+     "ordoCol": "1322",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. LXXXII. — Demochari Logothetæ generali. — Laudat quod impium Joannem pro meritisco arguerit : \"es ut pro fide &pud imperatorem agere pergat none ur.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist, LXXXIII. — sanctis patrihus et confessoribus Christo, Joanni, Micheali, et Basilio. — Carcere atque exsilio solutum se nuntiat, ac multa pro Christo passis gratulatur.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. LXXXIV. — Theodoro monacho. — De sancta imagine. Basilii dictuin interpretatur.",
+     "ordoCol": "1325",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist, LXXXV. — Athanasio filio. — Desanctissima Domini ct Deiet Salvatoris nostri Jesu Christi",
+     "ordoCol": "imagine.1327",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. LXXXVI. — Ad Michaelem imperatorem ex rson& omnium praepositorum. — Vinculis et ersilio iberati gratias agunt. — Orant ut ipsum alloqui l:ceat. — Cum hereticis vero colloqui minime licere.",
+     "ordoCol": "1329",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. LXXXVIII. — Ammoni filio. — Monachum apostatam, etiam conjugio implicatum, ad poenitentiam ex. citat. ;",
+     "ordoCol": "1334",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. LXXXIX. — Theophilo præposito. — Increpat quod persecutionis tempore cum Íconomachis communicasset, Hortatur ut culpam p«onitentia ei",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. XC. — Filiis et tretribus huc et i Laurentio, Simeoni, etc. Ut persecutic gratias agant Deo, nec quidquam de virti mittant.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. XCI. — Preposite Niceme. — C.....-.4. uv constantiam tempore persecutionis.",
+     "ordoCol": "1342",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. XCII. — Episcopis propter Christum exsulibus in Chersone. — Gratias agitquod nuntium de suis rebus ad ipsum miserint ; laudat quod exsules preclare ubique fidei et pietatis exempla preebuerint.",
+     "ordoCol": "1343",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. XCII. — Preposite Gordinensis monasterii. — Monasterii illius alumnas laudat ob constans fidei ac pietatis vere studium.",
+     "ordoCol": "1346",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. XCIV. — Éudoconi virgini. — Gratias agit de obsequiis sibi in carcere prestitis.",
+     "ordoCol": "1346",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. XCV. — Basilio preposito. — Dolenti quod icnnomachis consenserit, ac resipiscenti, penitentiam ne cit.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. XCVI. — Nicetæ curatori.",
+     "ordoCol": "1347",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. XCVII. — Basili ofilio spiritali.— Prescipue ad fratrum curam hortatur",
+     "ordoCol": "1847",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. XCVIII. — Fratribus dilectis Gregorio, Ezeehieli, Erasto et reliquis in Grecia. — Monasticæ vitæ recepta dat, precipue de paupertate.",
+     "ordoCol": "1350",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. XCIX. — Abrabamio hospitalario. — Hortatur ad lenitatem erga subditos.",
+     "ordoCol": "13514",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. C. — Hypato filio. — Jacobum monachum, ium Christi confessorem, defunctum laudat.",
+     "ordoCol": "135i",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist CI. — Petro Nice. — Lapsis tempus ac mudum poenitentie prescribit.",
+     "ordoCol": "1355",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CII, — Evaresto filio. — Apostatam monachum revocat \"e pis ü",
+     "ordoCol": "1355",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CIV, — Irene et Euphrosyne monialibus. Ut in sancto vitæ monastice proposito perseverent.",
+     "ordoCol": "1359",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CV. — Anthimo filio. — Ad quemdam qui \"n",
+     "ordoCol": "1",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CVI. — Eustratio preposito. — Lapsum et sce. lus defendentem objurgat.",
+     "ordoCol": "1363",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CVII. — tribus in urbem degentibus. — veQuædam contra officium ac preter fas agentes mee pat.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CVIII. — Joanni Sardensi. — Ut ex gravi morbo convalescat, Ecclesie imprimis causa precatur.",
+     "ordoCol": "1367",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CIX. — Elie filio. — Ad quemdam",
+     "ordoCol": "lapsum.1370",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CX. — Uxori Demochari. — Consolatur in opa mariti.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CXI. — Monachis Myelensibus. — Elogium Dioaysii monachi qui apud Myelenses hospes illos obiera",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CXII. — Catechetica ad discipulos suos. — De obitu Dionysii et Anthi, monachoruin, quorum virtutem ac facta preclara commendat.",
+     "ordoCol": "1314",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CXIII. — Euphrosyne preposite. — Consolatur in obitu matris.",
+     "ordoCol": "4375",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CXIV. — Juliano vestitori. — Varia morum documenti tradit.",
+     "ordoCol": "41379",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CXV — Euphrosynæ præpositæ. — Rursum de ipsius matris obitu scribit.",
+     "ordoCol": "1382",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CXVI. Joanni eremitæ. — De quodam eremita beeretico ad fidem catholicam adducendo.",
+     "ordoCol": "1386",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CXVII. — Mariano spathario. — De mundi contemptu. l",
+     "ordoCol": "1387",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CXIX. — Jacobo monacho. — Cum eo qui, post lapsum, retineat episcopatum, communicandum non esse, etiamsi errorem damnaverit.",
+     "ordoCol": "1394",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CXX. — Nicetæ locum tenenti. — Pro muneribus ab illo missis gratias agit, ac monita Mo d. ndit. P Epist. CXXI. NONE AME Hierosolymitano. — Gratias agit pro acceptis ab ipso litteris : tum laudat quod Christi causum adversus Iconomachos defenderit.",
+     "ordoCol": "1395",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CXXII. — Theodoro hospitalario. — Rogatus gd oi quie sint hominis Christiani officia.",
+     "ordoCol": "1399",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CXXIV. — Catechesis ad discipulos suos. Horum contentiones inter se, et quedam alia castigat.",
+     "ordoCol": "1403",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CXXV. :— Ad canonicas principenses. — Harum —-' ' Jjaudat,etad perfectam sanctimoniam Dona ar",
+     "ordoCol": "14",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist, CXXX. — Cizarensium fraternitati. — De obitu abbatis, quem maynopere laudat.",
+     "ordoCol": "1419",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CXXXI. — Catechetica ad suos discipulos. — Vite monasticæ officia commendat.",
+     "ordoCol": "1422",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CXXXII. — Preposite Ignorum, — Ut sanctimonialibus quibus preest, sit exemplo.",
+     "ordoCol": "1426",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CXXXIII. — Ephraim et Agathoni ceeterisque Blis. — 1n obitum Laurentii prepositi.",
+     "ordoCol": "1427",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CXXXV. — Catechetica, — Pietatis documenta it in sacratum guadragesime tempus.",
+     "ordoCol": "1434",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CXXX VI. — Theodoro stratego. — Lapsum excitat ad paenitentiam.",
+     "ordoCol": "1435",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CXXXVII. — Procopio monacho. Reprehendit quod extra coobium degeret. !",
+     "ordoCol": "1438",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CXXXVIII — Theoctisto eremite. — Revocare a prava doctrina nititur. b ....",
+     "ordoCol": "1439",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CXXXIX. — Stephano preposito. — Nihil vetare minus mensis benedicant, qui post lapsum pon tiam egere. f",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CXL. — Catechetica ad Cyzicenos. — Ad perseverantiam et monasticæ vitæ perfectionem auci kpist. CXLI. — Preposito, — Gratulatur de Ammone quem cursior ad monasterium reduxerat.",
+     "ordoCol": "1446",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CXLII. — Basilio prrposito. — Arguit, quod ab im tore hand salis orthodoxo munera acceperit.",
+     "ordoCol": "1447",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CXLV. — Turmacbisse Grecie. — Consolatur de morte filii in bello interempti.",
+     "ordoCol": "1454",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CXLVI. — Fraternitati Pelecetes. — Ut novo preposito rite obtemperet.",
+     "ordoCol": "1458",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CXLVII. — Catechetica ad suos discipulos. — Ut Quadragesimam sancte peragant: ac precipue mulierum colloquia fugiant.",
+     "ordoCol": "1459",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CXLVIII. — Demetrio consuli. — Ut gemino magistratu probe fungatur.",
+     "ordoCol": "1462",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "pist. LIX. — Lycosto consuli. — Consolatur de uxoris, piæ admodum mulieris. obitu.",
+     "ordoCol": "1463",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CL. — Euphrosynie prepositee. — Ut sanctimonialium prefecturam qua par est diligentia administret.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CLI. — Severiano filio spiritali. — Quod neque Christus in sua imagine colitur latria ; neque imago Christi latria colenda.",
+     "ordoCol": "1450",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CLII. — Theodoro monacho. — De sacerdotibus et diaconis lapsis per subscriptionem et communionem hæreticam : et de Ecclesiis que ab haereticis detinebantur.",
+     "ordoCol": "1471",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist, CLIII. — Laurentis fllio. — Ne fiat oblatio et res sacra pro quodam qui se laqueo suspenderat, sed solum eleemosyna.",
+     "ordoCol": "1476",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CLIV. — Nicetre preposito. — Quod participatio et communio idem sint : atque adeo panis hæreticorum, cum participatur ab aliquibus, cum hereticis communicantes efíiciat.",
+     "ordoCol": "1478",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CLV. — Theophilo Ephesi. — Quod hereticos doceri, non interfici oporteat.",
+     "ordoCol": "1482",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CLVI. — Fratribus qui cum Patricio filio sunt. — De theologia et de immaculata imagine sacra Domini et Dei nostri Jesu Christi.",
+     "ordoCol": "1486",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CLVII. — Antonio Dyrrachii. — De baptismo qui fit ex necessitate.",
+     "ordoCol": "1490",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CLVII. — Joanni Spathario. — De theologia, et de divina incarnatione, et de sanctis ac sacris imaginibus. : fasi",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CLIX — Thome chartulario. — Quod qui monasterium condidit, si manus in illud injiciat, postquam praposito tradidit, Deo non placet.",
+     "ordoCol": "1",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CLX. — Gregorio filio, — De seculi restitutione : et qualem videlicet banc esse futuram magnus Pater doceat.",
+     "ordoCol": "1500",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CLXI, — Nicetæ Spathario. — De sanctissima Christi imagine : et quod idololatra sit qui imaginem Christi Latria colit. Relativa enim ejus adoratio el qui in ea relative adoratur Christus latria colitur cum Patre et sancto Spiritu.",
+     "ordoCol": "1502",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CLAII. — Theodoro monacho. — De diversis argumentis : atque in fine, de sanctis imaginibus.",
+     "ordoCol": "1304",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CLXIII. — Theodoro patricio. — De sanctis imaginibus",
+     "ordoCol": "1515",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CLXIV. — Archimandrite Gotthie. — De monastico instituto.",
+     "ordoCol": "1519",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CLXV, — Gregorio filio. — De diversis argumentis.",
+     "ordoCol": "1532",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist, CLXVI. — Theoctisto eremite. — De diversis gi sereni : et de sacris imaginibus.",
+     "ordoCol": "1526",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "pist. CLXVII, — Diogeni secretario. — De sanctissima imagine Christi, et quod adorari relative debeat, non latria coli.",
+     "ordoCol": "1530",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CLXVIIT, — Joauni Grammatico. — Quid sit is dE",
+     "ordoCol": "1531",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "pist CLXIX. — Theodorus pro Eustratio preposito. — Quod Christus sit incireuinscriptus et circumscriptus.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CLXX. -Theodoro diacono, — Confutatoria heereticarum quaestionum.",
+     "ordoCol": "1534",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CLXXI. — Nicetee monacho. — Quod quemadmodum omnis vir pene un etiamsi in apostolico ordine censeatur indiget Libro evangelico ; sic et pictura historie que in eo libro continetur.",
+     "ordoCol": "153",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epsit. CLXXI. — Hesychio protonotario. — De filie consecratione : et ne ullatenus cum hereticis commu-",
+     "ordoCol": "1",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CLXXIII. — Gregorio consuli. — In illud Apostoli’ : Jn ipso inhabitat omnis plenitudo divinitatis corporaliter.",
+     "ordoCol": "1542",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CLXXIV. — Philotheo possessori, — Ut omnem cum iconomachis communionem devitet.",
+     "ordoCol": "1543",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CLXXV. — Irene patricie. — Ut ad officium et virtutem maritum excitet.",
+     "ordoCol": "1546",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CLXXVI. — Bryenæ stratego. — Consolatur de obitu matris.",
+     "ordoCol": "1546",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CLXXVII. — Euphrosyne preposite. — Ejus vitæ sanctitatem, ac preclarem monasterii administrationem commendat.",
+     "ordoCol": "1547",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CLXXVIIM. — Eudocimo spathario. — Ipsius patieotiam, et in adversis constantiam laudat.",
+     "ordoCol": "1551",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist CLXXIX. — Sergio preposito. — Hortatur ad vigilantiam utque hereticorum communionem vitet.",
+     "ordoCol": "1554",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "pist. C'. XXX. — Stephano filio. — Monastice paupertatis curam commendat.",
+     "ordoCol": "1555",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CLXXXI. — Marie regine. — Ne in palatio cum filia Augusta habitet : quo fugiat hæreticorum consortiuni.",
+     "ordoCol": "1559",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Ep. CLXXXII. — Basilio monacho, — De obitu cujusdam prepo*site et decem sororum.",
+     "ordoCol": "1562",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CLXXXIII, — Elise presbytero. — De pueris qui parentum voluntate inviti tondentur.",
+     "ordoCol": "1563",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CLXXXIV. — Auxentio preposito. — Respondet ajd quasdam ejus interrogationes.",
+     "ordoCol": "1566",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CLXXXV. — Eudocimo spathario. — Consolatur de cæcilate oculorum.",
+     "ordoCol": "1570",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CLXXXVI, — Nicetæ spathario. — De uxoris obitu.",
+     "ordoCol": "1574",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CLXXXVII. — Leoni sacellario. — Gratias agit et virtutes ejus predicat.",
+     "ordoCol": "1574",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CLAXXVIII. — Spatharie Flaviani. — [n obitu i.",
+     "ordoCol": "1514",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CLXXXIX. — Pantoleonti Logotbetæ. — Deprecatoria pro Theodoto protospathario.",
+     "ordoCol": "1578",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CXC. — Theophani monacho. — Quod Christus, Christus non est, nisi circumscribatur nostra eigo:",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CXCI. — Philotheo possessori. — Laudat ejus virtutes, genus, patriam.",
+     "ordoCol": "1582",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. GXCII. — Irens patricie. — De monasterio feminarum ad viros non transferendo.",
+     "ordoCol": "1583",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CXCIII. — Eudocimo spathario. — De prescientia Dei et predestinatione.",
+     "ordoCol": "1586",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. XCIV. — Joanni mmatico. — Quamdam suam de imaginum cultu epistolam propugnat. —",
+     "ordoCol": "1587",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CXCV. — Eudocie Candidatisse. — Ægrum vanis terroribus animurn corroborat.",
+     "ordoCol": "1591",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CXCVI. — Euphrosyne proposite. — Quomodo gerere se debeat erga quamdam, que ex ipsius monasterio dimitti postulabat.",
+     "ordoCol": "1594",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CXCVII. — Dorotheo filio. — Ejus qui ante mortem re-ipuerit, commemorationem in publicis precibus fieri debere.",
+     "ordoCol": "1",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CXCVIII. — Abolio et Joanni monachis. — De sancta imagine.",
+     "ordoCol": "1598",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CXCIX. — Michaeli et PUO impp. — De fide orthodoxa, et de sanctis magin! us.",
+     "ordoCol": "1599",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CC. — Petro Nicee. — De morte metropolite Sy nadorum.",
+     "ordoCol": "1011",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CCI. — Philotheo possessori — Presbyterum, ui digamos coronaverat, sacris operari non debere : sicut jam de eodem presbytero eumdem ids n^ rat epistola 191.",
+     "ordoCol": "615",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CCI. — Marie spatharie. — Peonilentiam indicit ob violatum ecclesie asylum.",
+     "ordoCol": "1015",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CCIII. — Irene præpositæ. — Rursus de presbytero qui cum hereticis communicaverat sacrificare non debere usque ad synodu, qua de talibus i tur.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epist. CCIV. — Theodosie Auguste et Basilio, filio pin Qo",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    }
+   ]
+  },
+  {
+   "author": "S. THEODORUS STUDITA",
+   "title": "Capitula quatuor ex Petri Possini Thesauro ascetico",
+   "kind": "work",
+   "elenchusCol": "1682",
+   "bodyCol": 1682,
+   "bodyLine": 124758,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Section head 'IV. MISCELLANEA' (line 124742), Greek head, then 'CAPITULA QUATUOR'; anchor 1682 at line 124739."
+  },
+  {
+   "author": "S. THEODORUS STUDITA",
+   "title": "Scholion in S. Basilii ascetica",
+   "kind": "work",
+   "elenchusCol": "1684",
+   "bodyCol": null,
+   "bodyLine": 124869,
+   "colStatus": "unlocated",
+   "greek": "yes",
+   "note": "Head not seen as such. Greek scholion text opens at line 124869 (Greek attribution '... THEODOROU HEGOUMENOU STOUDIOU', then 'Hoti gar ta tou megalou Basileiou ...'), after the Capitula notes; its Latin notes end at line 125020 and the page anchor 1689 follows at line 125024. The map has anchors 1682 (line 124739) and 1689 only, so a column cannot be given from the OCR. Consistent with Elenchus 1684 but not confirmed."
+  },
+  {
+   "author": "S. THEODORUS STUDITA",
+   "title": "Explicatio Liturgiae Praesanctificatorum, ex edit. card. Aug. Mai",
+   "kind": "work",
+   "elenchusCol": "1687",
+   "bodyCol": null,
+   "bodyLine": 125027,
+   "colStatus": "unlocated",
+   "greek": "yes",
+   "note": "No title block found. First text I could tie to it is the running head 'DE PRAESANCTIFICATIS' at line 125027 (col 1689|1690, anchors 1689 line 125024, 1690 line 125030), so the work may begin at 1689 rather than the Elenchus 1687; the OCR shows the Scholion's Latin notes occupying lines up to 125020. Not settled."
+  },
+  {
+   "author": "S. THEODORUS STUDITA",
+   "title": "Catechesis chronica, ex eodem",
+   "kind": "work",
+   "elenchusCol": "1693",
+   "bodyCol": 1693,
+   "bodyLine": 125181,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Head 'CATECHESIS CHRONICA' at line 125181, Greek head following; anchor 1693 at 125178. Elenchus 'Monitum de Typico' (Ordo item) not in the Elenchus and not entered."
+  },
+  {
+   "author": "S. THEODORUS STUDITA",
+   "title": "Constitutiones Studitanae, ex eodem",
+   "kind": "work",
+   "elenchusCol": "1103",
+   "bodyCol": 1705,
+   "bodyLine": 125799,
+   "colStatus": "elenchus-garbled",
+   "greek": "yes",
+   "note": "Elenchus reads 1103 (probably 1703 or 1705). Body: first 'CONSTITUTIONES STUDITANAE' running head at line 125799, directly after the Catechesis chronica notes; the numeral after it reads '1106' (line 125802, probably 1706, so the page is 1705|1706). 1701|1702 sits at line 125651 inside the Catechesis chronica. Title block not seen; recorded 1705 as the page whose running head first reads this title."
+  },
+  {
+   "author": "S. THEODORUS STUDITA",
+   "title": "De Confessione et pro peccatis satisfactione Canones, ex eodem",
+   "kind": "work",
+   "elenchusCol": "1121",
+   "bodyCol": 1721,
+   "bodyLine": 126430,
+   "colStatus": "elenchus-garbled",
+   "greek": "yes",
+   "note": "Elenchus reads 1121 (7 misread as 1). Body: 'CONFESSIONE ET PRO PECCATIS SATISFACTIONE CANONES' at line 126430 under a page header '... 1722' (line 126427), so page 1721|1722; anchor 1718 at 126331 and 1723 at 126504."
+  },
+  {
+   "author": "S. THEODORUS STUDITA",
+   "title": "De quibusdam quaestionibus canones alii, ex eodem",
+   "kind": "work",
+   "elenchusCol": "1729",
+   "bodyCol": 1731,
+   "bodyLine": 126940,
+   "colStatus": "elenchus-garbled",
+   "greek": "yes",
+   "note": "Elenchus 1729 falls inside the preceding Canones (page 1729|1730 at lines 126821-126827 still carries Canon 24-28 numbered paragraphs). Head 'QUAESTIONES. Tou osiou Patros hemon ... Theodorou presbyterou kai hegoumenou ton Stoudiou peri eporotaseos' at line 126940, between anchors 1730 (line 126827) and 1733 (line 126983), so page 1731|1732; 1731 recorded, not confirmed against the right-hand column."
+  },
+  {
+   "author": "S. THEODORUS STUDITA",
+   "title": "Poenae monasteriales, ex eodem",
+   "kind": "work",
+   "elenchusCol": "1133",
+   "bodyCol": 1733,
+   "bodyLine": 127033,
+   "colStatus": "elenchus-garbled",
+   "greek": "yes",
+   "note": "Elenchus reads 1133 (7 misread as 1). Head 'POENAE MONASTERIALES' at line 127033, anchor 1733 at 126983 (running head 'S. THEODORI STUDITAE')."
+  },
+  {
+   "author": "S. THEODORUS STUDITA",
+   "title": "Canon in adorationem crucis, ex Gretseri libro De cruce",
+   "kind": "work",
+   "elenchusCol": "1151",
+   "bodyCol": 1757,
+   "bodyLine": 128303,
+   "colStatus": "elenchus-garbled",
+   "greek": "yes",
+   "note": "Elenchus reads 1151 (both 7s misread as 1, i.e. 1757). Body: Greek head 'TOY AYTOY PATROS ... KANON EIS TEN STAUROPROSKYNESIN' at line 128303, page numerals '4737' and '4T08' (1757, 1758) at lines 128271, 128277. The map's anchor reads 1780 at line 127848 and is unreliable here."
+  },
+  {
+   "author": "S. THEODORUS STUDITA",
+   "title": "Canon epinicius in erectione SS. imaginum, ex Annalibus Baronii",
+   "kind": "work",
+   "elenchusCol": "1767",
+   "bodyCol": 1767,
+   "bodyLine": 128850,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Head block not seen as such; first running head 'CANON IN ERECTIONE SS. IMAGINUM' at line 128850, immediately after Ode VIII of the Canon in adorationem crucis, with the page numeral '156.' (line 128853) probably 1766/1767 misread. The column 1767 is therefore inferred from the Elenchus and the position, not read. The canon's Ode IX is at line 129509."
+  },
+  {
+   "author": "S. THEODORUS STUDITA",
+   "title": "Iambi de variis argumentis, ex editione Sirmondi",
+   "kind": "work",
+   "elenchusCol": "1769",
+   "bodyCol": 1783,
+   "bodyLine": 129545,
+   "colStatus": "disagree",
+   "greek": "yes",
+   "note": "Elenchus 1769. Body: the first running head 'IAMBI' is at line 129545 (header reads '4784 IAMBI 1783', page 1783|1784), directly after Ode IX of the Canon epinicius (line 129509); Iambi pages follow ('1785' line 129704, '1787' line 129847, '1790', 1809, 1810). The title block was not seen. I believe 1783 from the OCR, but the Elenchus reading 1769 could be correct if the Canon epinicius is longer than it looks; not settled."
+  },
+  {
+   "author": "S. THEODORUS STUDITA",
+   "title": "Appendix ad sermones catecheticos. Sermo LXVIII (de quo adi Livinaei Praefationem, col. 501)",
+   "kind": "work",
+   "elenchusCol": "4811",
+   "bodyCol": 1811,
+   "bodyLine": 131191,
+   "colStatus": "elenchus-garbled",
+   "greek": "latin-only",
+   "note": "Elenchus reads 4811. Body: head 'SANCTI THEODORI STUDITAE. SERMO LXVIII (Dominica IV jejunii) De anima sancta transeunda Quadragesima' at line 131191, anchor 1811 at 131148. Latin only on the page as read. Elenchus's cross-reference to Livineius' Praefatio col. 501 is part of the title."
+  },
+  {
+   "author": "S. THEODORUS STUDITA",
+   "title": "S. Theodori Testamentum, ex Sirmond.",
+   "kind": "work",
+   "elenchusCol": "1813",
+   "bodyCol": 1813,
+   "bodyLine": 131301,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Head 'TESTAMENTUM' at line 131301, anchor 1813 at 131298."
+  },
+  {
+   "author": "S. THEODORUS STUDITA",
+   "title": "Appendix ad Opera S. Theodori Studitae: Naucratii confessoris Encyclica de obitu S. Theodori",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1825,
+   "bodyLine": 132229,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "The Elenchus prints no column after this item (the OCR line ends '... de obitu S. Theo- / dori.'). Body: head 'APPENDIX. NAUCRATII CONFESSORIS ENCYCLICA DE OBITU SANCTI THEODORI STUDITAE' at line 132229. Page numbers are lost before it; 1821 sits at line 131905 and 1823|1824 at 132068, each about 160 lines apart, and a running head 'APPENDIX - NAUCRATII ENCYCLICA 1838' (OCR for 1828) at 132364, so the head opens a page 1825|1826. Inferred, not read."
+  },
+  {
+   "author": "S. THEODORUS STUDITA",
+   "title": "Incerti narratio de schismate Studitarum",
+   "kind": "work",
+   "elenchusCol": "1849",
+   "bodyCol": 1849,
+   "bodyLine": 134002,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Head 'DE SCHISMATE STUDITARUM' at line 134002; 'IN SUBSEQUENTEM NARRATIONEM MONITUM' at 134038 (editorial); Greek and Latin side by side in the notes and text."
+  }
+ ],
+ "problems": [
+  "Elenchus cut file stops at line 220; the list continues to OCR line 227 (Appendix ad sermones catecheticos, Testamentum, Encyclica, Narratio). All read from the full OCR, so elenchusLines is given as 161-227. The Ordo closes with the same items.",
+  "The Elenchus has no column for the Encyclica of Naucratius; bodyCol 1825 is inferred from page spacing, not read.",
+  "Scholion in S. Basilii ascetica (Elenchus 1684) and Explicatio Liturgiae Praesanctificatorum (Elenchus 1687) are unlocated: no title block in the OCR, page numbers lost between 1682 (line 124739) and 1689 (line 125024).",
+  "Canon epinicius (1767) and Iambi (1769): body evidence puts the Iambi at 1783 and the Canon epinicius's Ode IX immediately before it; the column of the Canon epinicius is inferred. The map's own anchors jump 1733 -> 1780 at line 127848 (misread of 1750), so columns 1750-1790 rest on a few garbled numerals.",
+  "Ordo columns are noisy throughout (e.g. 1011 for 1611, 615 for 1615, '5' for 55x); parts[] copy them as read. Sermones parts: 123 starts detected in the Ordo OCR for Sermones I-CXXXIII, the remaining ~10 sermon lines were not recognised and may be merged into neighbouring parts' titles. Epistolae parts: 245 raw starts (including the run Epist. 'II'..'IV' of the Dogmatica and the later Epist. CXC-CCXXI run), duplicates by OCR numeral errors (e.g. 'Epist. CCI' twice) are kept as read; epistles CCIV-CCXXI have no columns in the Ordo OCR.",
+  "Ordo items not in the Elenchus and not entered (editors' apparatus): Monitum in orationem X (col 190), Monitum in laudationem sequentem (883), Monitum de Typico, Indiculus epistolarum, section headings ('II. ORATIONES', 'IV. MISCELLANEA', 'Dogmatica de sanctis imaginibus'). The Elenchus heading 'Orationes.' has no column.",
+  "Greek: Elenchus says 'Latine' for Sermones catechetici only; the Sermo LXVIII appendix reads as Latin in the OCR sample I read (no Greek in its first 100 lines) but I did not check every column.",
+  "Prolegomena: the volume's first map anchor reads 4 (line 337) and is taken as column 9 (header '4 ... S. THEODORUS STUDITA 19'); not independently confirmed.",
+  "Oratio pro sacris imaginibus (garbled title) and the Epistola ad Theophilum are not printed here (stub pages at col 498); Elenchus figure 115 vs the stub's 175 not settled."
+ ]
+}

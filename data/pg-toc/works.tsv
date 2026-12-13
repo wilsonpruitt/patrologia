@@ -235,6 +235,1004 @@ vol	author	title	kind	startCol	endCol	colStatus	greek	parts	listedIn	crossRef
 14	ORIGENES	Fragmenta in Epistolam ad Hebraeos	work	1307	1307	body-only	unknown		ordo-only	
 14	ORIGENES	Fragmenta ex homiliis in Epistolam ad Hebraeos	work	1308	1308	body-only	yes		ordo-only	
 14	ORIGENES	Philocalia	work	1309	end	agree	yes			
+17	ORIGENES	Supplementum ad Origenis Exegetica	work	9	370	agree	yes			
+17	SPURIA	Commentarius Anonymi in Job	work	371	520	agree	latin-only			
+17	SCRIPTA AD ORIGENEM SPECTANTIA	Apologia S. Pamphili pro Origene	work	521	614	elenchus-garbled	latin-only			
+17	SCRIPTA AD ORIGENEM SPECTANTIA	Rufini liber de adulteratione librorum Origenis	work	615	632	agree	latin-only			
+17	SCRIPTA AD ORIGENEM SPECTANTIA	P. Danielis Huetii Origeniana	work	633	1284	agree	latin-only			
+17	SCRIPTA AD ORIGENEM SPECTANTIA	Excerptum ex Georgii Bulli presbyteri Anglicani Defensione Fidei Nicaenae	work	1285	end	agree	latin-only			
+18	S. METHODIUS EPISCOPUS ET MARTYR	Convivium decem virginum	work	27	238	agree	yes			
+18	S. METHODIUS EPISCOPUS ET MARTYR	Excerpta ac orationes aliquot	work	239	410	elenchus-garbled	yes			
+18	ALEXANDER LYCOPOLITANUS EPISCOPUS	Tractatus de placitis Manichaeorum	work	411	466	elenchus-garbled	yes			
+18	S. PETRUS ALEXANDRINUS EPISCOPUS	Epistola canonica	work	467	509	elenchus-garbled	yes			
+18	S. PETRUS ALEXANDRINUS EPISCOPUS	Epistola ad Ecclesiam Alexandrinam	work	510	547	agree	yes			
+18	S. PETRUS ALEXANDRINUS EPISCOPUS	Fragmenta varia	work	510	547	agree	yes			
+18	S. ALEXANDER EPISCOPUS ALEXANDRINUS	Epistolae de Ariana haeresi deque Arii depositione	work	548	585	agree	yes			
+18	S. ALEXANDER EPISCOPUS ALEXANDRINUS	Sermo de anima et corpore deque passione Domini	work	586	613	agree	latin-only			
+18	S. EUSTATHIUS EPISCOPUS ANTIOCHENUS ET CONFESSOR	De Engastrimytho contra Origenem	work	614	674	agree	yes			
+18	S. EUSTATHIUS EPISCOPUS ANTIOCHENUS ET CONFESSOR	Allocutio ad imperatorem Constantinum in concilio Niceno	work	675	675	agree	yes			
+18	S. EUSTATHIUS EPISCOPUS ANTIOCHENUS ET CONFESSOR	Fragmenta varia	work	676	707	agree	yes			
+18	S. EUSTATHIUS EPISCOPUS ANTIOCHENUS ET CONFESSOR	Spuria. Commentarius in Hexaemeron	work	708	1068	agree	yes			
+18	TITUS BOSTRENSIS EPISCOPUS	Libri tres adversus Manichaeos	work	1069	1276	agree	yes			
+18	MARCELLUS ANCYRANUS EPISCOPUS	Diatriba de causa Marcelli Ancyrani (Marcelli Ancyrani fragmenta, Rettberg)	work	1277	1307	body-only	latin-only		ordo-only	
+18	THEODORUS HERACLEENSIS EPISCOPUS	Fragmenta in Isaiam	work	1308	end	body-only	yes			
+20	EUSEBIUS PAMPHILI	Historia ecclesiastica	work	9	905	agree	yes			
+20	EUSEBIUS PAMPHILI	De vita Constantini imperatoris libri quatuor	work	906	1233	disagree	yes			
+20	EUSEBIUS PAMPHILI	Oratio Constantini imperatoris ad sanctorum coetum	work	1234	1314	elenchus-garbled	yes			
+20	EUSEBIUS PAMPHILI	Oratio Eusebii de laudibus Constantini in ejus tricennalibus habita	work	1315	1438	agree	yes			
+20	EUSEBIUS PAMPHILI	Acta passionis S. Pamphili et sociorum	work	1439	1456	agree	yes			
+20	EUSEBIUS PAMPHILI	Liber de martyribus Palaestinae	work	1457	1518	agree	yes			
+20	EUSEBIUS PAMPHILI	Collectio antiquorum martyriorum	work	1519	1534	agree	yes			
+20	EUSEBIUS PAMPHILI	Epistola ad Caesarienses	work	1535	1542	body-only	yes		ordo-only	
+20	EUSEBIUS PAMPHILI	Epistola ad Constantiam Augustam	work	1543	end	body-only	yes		ordo-only	
+22	EUSEBIUS PAMPHILI CÆSARIENSIS EPISCOPUS	Demonstratio evangelica	work	9	790	agree	yes			
+22	EUSEBIUS PAMPHILI CÆSARIENSIS EPISCOPUS	Fragmentum libri xv Demonstrationis evangelicae	work	791	794	body-only	yes		ordo-only	
+22	EUSEBIUS PAMPHILI CÆSARIENSIS EPISCOPUS	Liber contra Hieroclem	work	795	868	elenchus-garbled	yes			
+22	EUSEBIUS PAMPHILI CÆSARIENSIS EPISCOPUS	De curis Biblicis Eusebii	work	869	877	body-only	yes		ordo-only	
+22	EUSEBIUS PAMPHILI CÆSARIENSIS EPISCOPUS	De nominibus Hebraicis	crossref	878		agree	unknown			23 121-190
+22	EUSEBIUS PAMPHILI CÆSARIENSIS EPISCOPUS	Quaestiones evangelicae	work	878	878	agree	yes			
+22	EUSEBIUS PAMPHILI CÆSARIENSIS EPISCOPUS	Quaestiones ad Stephanum	work	879	936	agree	yes			
+22	EUSEBIUS PAMPHILI CÆSARIENSIS EPISCOPUS	Quaestiones ad Marinum	work	937	956	agree	yes			
+22	EUSEBIUS PAMPHILI CÆSARIENSIS EPISCOPUS	Supplementa Quaestionum ad Stephanum	work	957	982	agree	yes			
+22	EUSEBIUS PAMPHILI CÆSARIENSIS EPISCOPUS	Supplementa Quaestionum ad Marinum	work	983	1006	agree	yes			
+22	EUSEBIUS PAMPHILI CÆSARIENSIS EPISCOPUS	Supplementa minora Quaestionum ad Marinum	work	1007	1016	agree	yes			
+22	EUSEBIUS PAMPHILI CÆSARIENSIS EPISCOPUS	Eclogae propheticae	work	1017	1260	agree	yes			
+22	EUSEBIUS PAMPHILI CÆSARIENSIS EPISCOPUS	Fragmenta de vitis prophetarum	work	1261	1270	agree	yes			
+22	EUSEBIUS PAMPHILI CÆSARIENSIS EPISCOPUS	Fragmenta ex libro Eusebii deperdito cui titulus: Generalis elementaria introductio	work	1271	1272	agree	yes			
+22	EUSEBIUS PAMPHILI CÆSARIENSIS EPISCOPUS	Canones decem Harmoniae Evangeliorum	work	1273	1276	agree	yes			
+22	EUSEBIUS PAMPHILI CÆSARIENSIS EPISCOPUS	Canones	work	1277	end	agree	yes			
+25	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Prolegomena	editorial			agree	latin-only			
+25	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Oratio sive liber contra gentes	work	1	94	agree	yes			
+25	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Oratio de Incarnatione Verbi	work	95	196	agree	yes			
+25	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Expositio fidei	work	197	206	agree	yes			
+25	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	In illud: Omnia mihi tradita sunt a Patre	work	207	218	agree	yes			
+25	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Encyclica ad episcopos epistola	work	219	238	agree	yes			
+25	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Apologia contra Arianos	work	239	410	agree	yes			
+25	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Epistola de Nicenis decretis	work	411	476	elenchus-garbled	yes			
+25	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Epistola de sententia Dionysii	work	477	520	elenchus-garbled	yes			
+25	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Epistola ad Dracontium	work	521	534	elenchus-garbled	yes			
+25	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Epistola ad episcopos Aegypti et Libyae	work	535	593	agree	yes			
+25	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Apologia ad imperatorem Constantium	work	594	642	agree	yes			
+25	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Apologia de fuga sua	work	643	678	agree	yes			
+25	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Epistola ad Serapionem de morte Arii	work	679	690	agree	yes			
+25	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Epistola ad monachos	work	691	694	agree	yes			
+25	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Historia Arianorum ad monachos	work	695	end	elenchus-garbled	yes			
+25	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Alexandri opuscula duo: Depositio (condemnatio) Arii et sociorum; Epistola synodalis Alexandri Alexandrini	crossref	791		agree	unknown			18
+26	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Orationes adversus Arianos	work	12	524	body-only	yes			
+26	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Epistolae ad Serapionem	work	525	680	body-only	yes	4		
+26	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Epistola de synodis Arimini in Italia et Seleuciae in Isauria celebratis	work	681	795	body-only	yes			
+26	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Tomus ad Antiochenos	work	796	812	body-only	yes			
+26	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Epistola ad Jovianum imp.	work	813	834	body-only	yes			
+26	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Vita S. Antonii	work	835	976	body-only	yes			
+26	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Epistolae duae ad Orsisium	work	977	979	body-only	yes			
+26	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Narratio Athanasii ad Ammonium episc. et alios de fuga sua sub Juliano	work	980	983	body-only	yes			
+26	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Liber de incarnatione Verbi Dei et contra Arianos	work	984	1028	elenchus-garbled	yes			
+26	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Epistola ad Afros	work	1029	1048	body-only	yes			
+26	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Epistola ad Epictetum	work	1049	1070	agree	yes			
+26	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Epistola ad Adelphium	work	1071	1084	agree	yes			
+26	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Epistola ad Maximum philosophum	work	1085	1092	body-only	yes			
+26	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	De incarnatione Domini nostri Jesu Christi contra Apollinarium	work	1093	1168	agree	yes	2		
+26	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Epistolae duae ad Amunem monachum	work	1169	1179	agree	yes			
+26	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Epistola ad Rufinianum	work	1180	1180	agree	yes			
+26	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Epistolae duae ad Luciferum	work	1181	1184	agree	yes			
+26	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Epistola ad monachos	work	1185	1190	agree	yes			
+26	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Liber de Trinitate et Spiritu sancto	work	1191	1216	agree	latin-only			
+26	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Fragmenta varia	work	1217	1261	agree	yes	3		
+26	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Sermo major de fide	work	1262	1292	agree	yes			
+26	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Fragmenta et sermones	work	1293	1326	agree	yes	7		
+26	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Opusculum de azymis	work	1327	1338	agree	yes			
+26	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Epistolae heortasticae	work	1339	end	agree	latin-only	30		
+27	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Epistola ad Marcellinum (in interpretationem Psalmorum)	work	11	59	agree	yes			
+27	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Expositiones in Psalmos	work	60	543	agree	yes			
+27	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Fragmenta commentariorum in psalmos	work	544	590	body-only	yes		ordo-only	
+27	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	De titulis Psalmorum	work	591	1543	agree	yes			
+27	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Fragmenta in Job	work	1544	1546	elenchus-garbled	yes			
+27	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Fragmenta in Canticum	work	1547	1562	elenchus-garbled	yes			
+27	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Fragmenta in Matthaeum	work	1563	1589	elenchus-garbled	yes			
+27	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Fragmenta in Lucam	work	1590	1603	elenchus-garbled	yes			
+27	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Fragmentum in Epistolam I ad Corinthios	work	1604	end	agree	yes			
+27	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Spuria (Fragmenta spuria in Epistolam II ad Corinthios)	work	1604	end	body-only	yes		ordo-only	
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	De Incarnatione Dei Verbi	work	25	28	agree	yes			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Testimonia ex Scriptura sacra	work	29	80	agree	yes			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Epistola catholica	work	81	84	agree	yes			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Refutatio hypocrisis Meletii et Eusebii Samosatensis	work	85	88	agree	yes			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	De Incarnatione Dei Verbi	work	89	94	agree	yes			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	De aeterna Filii et Spiritus sancti cum Deo exsistentia, et contra Sabellianos	work	95	120	agree	yes			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Quod unus sit Christus	work	121	132	elenchus-garbled	yes			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	De Sabbatis et circumcisione	work	133	144	disagree	yes			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Homilia de semente	work	145	168	elenchus-garbled	yes			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	In illud : Profecti in pagum, etc.	work	169	184	agree	yes			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	In passionem et crucem Domini	work	185	250	agree	yes			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	De virginitate	work	251	284	agree	yes			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Synopsis Scripturae sacrae	work	285	444	agree	yes			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Disputatio contra Arium in concilio Nicaeno	work	445	500	elenchus-garbled	yes			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Sermo contra omnes haereses	work	501	524	agree	yes			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Historia Melchisedec	work	525	530	agree	yes			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Epistola ad Jovianum imp.	work	531	532	elenchus-garbled	yes			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Liber de Definitionibus	work	533	554	elenchus-garbled	yes			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Doctrina ad Antiochum	work	555	588	agree	yes			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Ad Antiochum de poenis inferni	work	589	598	agree	yes			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Quaestiones ad Antiochum	work	599	698	elenchus-garbled	yes			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Quaestiones in Evangelia	work	699	708	agree	yes			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Fragmentum de imaginibus	work	709	710	elenchus-garbled	yes			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Quaestiones in Scripturam	work	711	772	elenchus-garbled	yes			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Quaestiones aliae	work	773	796	elenchus-garbled	yes			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Historia imaginis Berytensis	work	797	804	agree	yes			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Aliud ejusdem Historiae exemplar	work	805	814	agree	yes			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Aliud ejusdem exemplar Latine	work	815	818	agree	latin-only			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Aliud exemplar Latine	work	819	824	agree	latin-only			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Sermo contra Latinos	work	825	834	agree	yes			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Syntagma doctrinae	work	835	844	elenchus-garbled	yes			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Monasticae vitae institutio	work	845	848	agree	yes			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Epistola 1 ad Castorem	work	849	870	agree	yes			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Epistola 2 ad Castorem	work	871	904	agree	yes			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Homilia in Nativitatem Praecursoris	work	905	916	agree	yes			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Sermo in Annuntiationem Deiparae	work	917	942	disagree	yes			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Sermo in descriptionem sanctae Mariae	work	943	958	disagree	yes			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Sermo in Nativitatem Christi	work	959	972	agree	yes			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Sermo in occursum Domini	work	973	1000	agree	yes			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Sermo in caecum a nativitate	work	1001	1024	body-only	yes			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Homilia in illud Matthaei : Ite in castellum, etc.	work	1025	1032	body-only	yes			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Homilia in illud : Eunte autem illo, etc.	work	1033	1046	body-only	yes			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Homilia in sanctam quintam feriam	work	1047	1053	body-only	yes			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Sermo in Parasceven	work	1054	1060	body-only	yes			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Homilia in SS. Patres et prophetas	work	1061	1074	body-only	yes			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Sermo in sanctum Pascha	work	1075	1080	body-only	yes			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Sermo in sanctum Pascha et recens illuminatos	work	1081	1090	body-only	yes			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Sermo in Assumptionem Domini	work	1091	1100	body-only	yes			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Sermo in sanctum Andream	work	1101	1106	body-only	yes			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Sermo alius	work	1107	1114	body-only	yes			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Dialogus I De Trinitate	work	1115	1156	body-only	yes			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Dialogus II De Trinitate	work	1157	1200	body-only	yes			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Dialogus III De Trinitate	work	1201	1248	body-only	yes			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Dialogus IV De Trinitate	work	1249	1264	body-only	yes			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Dialogus V De Trinitate	work	1265	1289	body-only	yes			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Sermones XX contra diversas haereses	work	1290	1384	body-only	yes	20		
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Syntagma ad quemdam politicum	work	1385	1408	body-only	yes			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Sermo iis qui saeculo renuntiarunt	work	1409	1420	body-only	yes			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Doctrina ad monachos	work	1421	1426	body-only	yes			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	De templo Athenarum	work	1427	1430	body-only	yes			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	De corpore et anima	work	1431	1440	body-only	yes			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	De S. Trinitate	crossref			crossref	unknown			LXI (OCR) 257-507
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	[Disputatio Athanasii] seu cum Ario coram Probo judice	crossref			crossref	unknown			LXII 155
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Pontificum Romanorum et Athanasii epistolae	work	1441	1486	body-only	yes			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Vita S. Syncleticae	work	1487	1560	body-only	yes			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Exhortatio ad monachos	crossref			crossref	unknown			CIII (OCR 'CIH') 665
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Exhortatio ad Sponsam Christi	crossref			crossref	unknown			CIII (OCR 'CIH') 671
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Epistola Athanasii ad episcopum Persarum	work	1561	1581	body-only	yes			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Epistola Dionysii Alexandrini ad Paulum Samosatensem	work	1561	1581	body-only	latin-only			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Symbolum Quicunque cum Graeca versione	work	1582	1584	body-only	yes			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Secunda formula Interpretationis Graecae Symboli Quicunque	work	1585	1586	body-only	yes			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Tertia formula Graece	work	1585	1586	body-only	yes			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Quarta formula Graece et Latine	work	1587	1592	body-only	yes			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Binae formulae Gallico idiomate perantiquo	work	1593	1594	body-only	latin-only			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Commentarius in Symbolum Quicunque	work	1595	1602	body-only	latin-only			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	De Trinitate opusculum	work	1603	1604	body-only	yes			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	De Paschate opusculum	work	1605	1620	body-only	latin-only			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Addenda ex codicibus Nanianis	editorial	1621	1644	body-only	yes			
+28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Ordo editionum	editorial	1645	end	body-only	latin-only			
+30	S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS	Appendix tomi I operum S. Basilii: Oratio I. De hominis structura	work	10	37	body-only	yes			
+30	S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS	Oratio II. De hominis structura	work	38	61	body-only	yes			
+30	S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS	Oratio III. De paradiso	work	62	71	body-only	yes			
+30	S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS	Homilia in partem I psalmi xiv (memoratur tantum utpote inter genuina tomo I reposita)	crossref	72		body-only	unknown			29 252
+30	S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS	Homilia in psalmum xxviii	work	72	81	body-only	yes			
+30	S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS	Homilia in psalmum xxxvi	work	82	102	body-only	yes			
+30	S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS	Homilia in psalmum cxv	work	103	114	agree	yes			
+30	S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS	Homilia in psalmum cxxxii	work	115	117	agree	yes			
+30	S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS	Commentarius in Isaiam prophetam	work	118	669	agree	yes	3		
+30	S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS	Liber de virginitate	work	670	811	agree	yes			
+30	S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS	Sermo de contubernalibus	work	812	826	agree	yes			
+30	S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS	Argumenta contra Arianos	work	827	830	agree	latin-only			
+30	S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS	Expositio de sancta et orthodoxa fide	work	831	834	agree	latin-only			
+30	S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS	Fragmentum homiliae commemorationis B. Mariae Virginis	work	835	869	body-only	latin-only		ordo-only	
+30	S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS	Liber Eunomii apologeticus	work	835	869	agree	yes			
+30	S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS	Eustathii Metaphrasis in Hexaemeron Basilii	work	870	969	agree	latin-only			
+30	S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS	Notae Frontonis Ducaei	editorial	970	1114	agree	yes			
+30	S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS	Notae et animadversiones Federici Morelli	editorial	1115	1130	agree	yes			
+30	S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS	Variae lectiones	editorial	1131	end	agree	yes			
+31	S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS	Praefatio	editorial	9	162	body-only	latin-only			
+31	S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS	Homiliae et sermones	work	163	618	body-only	yes	25		
+31	S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS	Ascetica	work	619	699	body-only	yes	6		
+31	S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS	Moralia	work	700	869	body-only	yes			
+31	S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS	Sermo asceticus	work	870	889	body-only	yes		ordo-only	
+31	S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS	Regulae fusius tractatae	work	890	1078	body-only	yes			
+31	S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS	Regulae brevius tractatae	work	1079	1320	body-only	yes			
+31	S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS	Constitutiones monasticae	work	1321	1429	body-only	yes			
+31	S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS	Homiliae quaedam dubiae	work	1430	1513	body-only	yes	8		
+31	S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS	De baptismo libri duo	work	1514	1629	body-only	yes	2		
+31	S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS	Liturgiae S. Basilii	work	1630	1678	body-only	yes			
+31	S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS	Orationes sive exorcismi	work	1679	1685	body-only	latin-only			
+31	S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS	Sermo de sacerdotum instructione	work	1686	1687	body-only	yes			
+31	S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS	Tractatus de consolatione in adversis	work	1688	1704	body-only	latin-only			
+31	S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS	De laude solitariae vitae	crossref	1704		body-only	latin-only			PL 145 246
+31	S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS	Admonitio ad filium spiritualem	crossref	1704		body-only	latin-only			PL 103 685
+31	S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS	Homiliae tres ex editione Chr. Frid. Matthaei	work	1705	1722	body-only	yes	2		
+31	S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS	Homiliae quas transtulit Rufinus de Graeco in Latinum	work	1723	1794	body-only	latin-only	9		
+31	S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS	Notae Frontonis Ducaei	editorial	1795	1828	body-only	yes			
+31	S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS	Notae Federici Morelli	editorial	1829	1830	body-only	yes			
+31	S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS	Variae lectiones codicum Paris. in sermonem De legendis gentilium libris	editorial	1831	end	body-only	yes			
+32	S. BASILIUS MAGNUS, CAESAREAE CAPPADOCIAE ARCHIEPISCOPUS	Liber de Spiritu sancto	work	67	218	agree	yes			
+32	S. BASILIUS MAGNUS, CAESAREAE CAPPADOCIAE ARCHIEPISCOPUS	Epistolae	work	219	1114	agree	yes			
+32	SYMEON LOGOTHETA (METAPHRASTES), excerpting S. Basilius	Appendix huius tomi: Sermones viginti quatuor de moribus, excerpti ex operibus Basilii	work	1115	end	elenchus-garbled	yes			
+33	S. CYRILLUS HIEROSOLYMITANUS ARCHIEPISCOPUS	Catecheses	work	331	1058	body-only	yes	19		
+33	S. CYRILLUS HIEROSOLYMITANUS ARCHIEPISCOPUS	Catecheses mystagogicae quinque	work	1059	1131	body-only	yes	5		
+33	S. CYRILLUS HIEROSOLYMITANUS ARCHIEPISCOPUS	Homilia in paralyticum juxta piscinam jacentem	work	1132	1153	body-only	yes			
+33	S. CYRILLUS HIEROSOLYMITANUS ARCHIEPISCOPUS	Epistola ad Constantium imperatorem	work	1154	1178	body-only	yes			
+33	S. CYRILLUS HIEROSOLYMITANUS ARCHIEPISCOPUS	Fragmenta deperditorum S. Cyrilli operum	work	1179	1182	body-only	yes			
+33	S. CYRILLUS HIEROSOLYMITANUS ARCHIEPISCOPUS	Opera S. Cyrillo supposita	work	1183	1210	body-only	yes			
+33	S. CYRILLUS HIEROSOLYMITANUS ARCHIEPISCOPUS	Praecedentium editorum praefationes et notae	editorial	1211	1274	body-only	latin-only			
+33	PETRUS II ALEXANDRINUS EPISCOPUS	Epistola encyclica	work	1275	1290	body-only	yes			
+33	PETRUS II ALEXANDRINUS EPISCOPUS	Fragmenta epistolae ad episcopos Aegyptios fidei causa exsules	work	1291	1294	body-only	yes			
+33	TIMOTHEUS ALEXANDRINUS EPISCOPUS	Responsa canonica	work	1295	1306	body-only	yes			
+33	TIMOTHEUS ALEXANDRINUS EPISCOPUS	Epistola ad Diodorum Tyrensem	work	1307	1312	body-only	latin-only			
+33	APOLLINARIUS LAODICENUS EPISCOPUS	Interpretatio in Psalmos	work	1313	1540	body-only	yes			
+33	ISAAC EX JUDAEO CHRISTIANUS	Liber fidei	work	1541	1558	body-only	latin-only			
+33	DIODORUS TARSENSIS	Fragmenta ex libro De fato	work	1561	1626	body-only	latin-only			
+33	DIODORUS TARSENSIS	Fragmenta ex libro contra Synusiastas	work	1559	1560	body-only	yes			
+33	DIODORUS TARSENSIS	Fragmenta ex Catenis	work	1561	1626	body-only	yes			
+33	DIODORUS TARSENSIS	Addenda ad Apollinarium	work	1627	end	body-only	yes			
+34	SS. MACARII AMBO, AEGYPTIUS ET ALEXANDRINUS	De SS. Macariorum, Aegyptii et Alexandrini, Vitis quaestiones criticae et historicae ab Henr. Josepho Floss scriptae cum duplici Appendice	editorial	1	230	agree	yes			
+34	S. MACARIUS AEGYPTIUS	Apophthegmata	work	231	262	elenchus-garbled	yes			
+34	S. MACARIUS AEGYPTIUS	Epistolae	work	405	444	agree	yes			
+34	S. MACARIUS AEGYPTIUS	Preces	work	445	448	agree	yes			
+34	S. MACARIUS AEGYPTIUS	Homiliae	work	449	820	agree	yes			
+34	S. MACARIUS AEGYPTIUS	De custodia cordis	work	821	840	agree	yes			
+34	S. MACARIUS AEGYPTIUS	De perfectione in spiritu	work	841	852	agree	yes			
+34	S. MACARIUS AEGYPTIUS	De oratione	work	853	864	agree	yes			
+34	S. MACARIUS AEGYPTIUS	De patientia et discretione	work	865	888	agree	yes			
+34	S. MACARIUS AEGYPTIUS	De elevatione mentis	work	889	906	agree	yes			
+34	S. MACARIUS AEGYPTIUS	De charitate	work	907	934	agree	yes			
+34	S. MACARIUS AEGYPTIUS	De libertate mentis	work	935	966	agree	yes			
+34	S. MACARIUS ALEXANDRINUS	Regula S. Macarii Alexandrini ad monachos	work	967	970	body-only	latin-only		ordo-only	
+34	SS. SERAPION, MACARIUS, PAPHNUTIUS (et alter Macarius)	Regula SS. Serapionis, Macarii, Paphnutii ad monachos	work	971	976	body-only	latin-only		ordo-only	
+34	SS. MACARII ET PAPHNUTII	Regula alia ad monachos	work	977	978	body-only	latin-only		ordo-only	
+34	SS. MACARII ET PAPHNUTII	Regula tertia ad monachos	work	979	982	body-only	latin-only		ordo-only	
+34	VIGILIUS DIACONUS (collector)	Regula orientalis a Vigilio diacono collecta	work	983	990	body-only	latin-only		ordo-only	
+34	S. MACARIUS ALEXANDRINUS	Apophthegmata	work	263	384	disagree	yes			
+34	S. MACARIUS ALEXANDRINUS	Sermo de exitu animae justorum et peccatorum	work	385	404	agree	yes			
+34	PALLADIUS HELENOPOLITANUS EPISCOPUS	Historia Lausiaca	work	991	end	agree	yes			
+35	S. GREGORIUS THEOLOGUS, ARCHIEPISCOPUS CONSTANTINOPOLITANUS (auctore Gregorio presbytero)	Vita S. Gregorii Theologi (Gregorii presbyteri, Graece conscripta)	work	243	392	body-only	yes		ordo-only	
+35	S. GREGORIUS THEOLOGUS, ARCHIEPISCOPUS CONSTANTINOPOLITANUS	Orationes	work	393	end	agree	yes			
+36	S. GREGORIUS THEOLOGUS, ARCHIEPISCOPUS CONSTANTINOPOLITANUS	Orationes XXVII-XLV (Orationes theologicae et sequentes)	work	9	665	agree	yes	33		
+36	S. GREGORIUS THEOLOGUS, ARCHIEPISCOPUS CONSTANTINOPOLITANUS	Appendix: Significatio in Ezechielem	work	666	674	agree	yes			
+36	S. GREGORIUS THEOLOGUS, ARCHIEPISCOPUS CONSTANTINOPOLITANUS	Appendix: Metaphrasis in Ecclesiasten	crossref	669		agree	unknown			10
+36	S. GREGORIUS THEOLOGUS, ARCHIEPISCOPUS CONSTANTINOPOLITANUS	Appendix: De fide orthodoxa (Tractatus primus et secundus contra Arianos)	crossref	670		elenchus-garbled	latin-only			PL 20 51 (tractatus primus); 49 (tractatus secundus)
+36	S. GREGORIUS THEOLOGUS, ARCHIEPISCOPUS CONSTANTINOPOLITANUS	Fragmentum ex oratione contra astronomos	work	675	676	agree	yes			
+36	S. GREGORIUS THEOLOGUS, ARCHIEPISCOPUS CONSTANTINOPOLITANUS	Liturgia duplex (Liturgia S. Gregorii Coptica; Liturgia S. Gregorii Alexandrina)	work	677	753	elenchus-garbled	yes	2		
+36	S. GREGORIUS THEOLOGUS, ARCHIEPISCOPUS CONSTANTINOPOLITANUS	Precatio et exorcismus ad immundos spiritus ejiciendos (Fragmenta)	work	754	755	body-only	yes			
+36	RUFINUS	Prologus in libros S. Gregorii Nazianzeni	work	756	756	elenchus-garbled	latin-only			
+36	ELIAS CRETENSIS	Commentarii in orationes S. Gregorii XIX, e codice Basileensi (cura Alberti Iahnii)	work	757	942	body-only	yes	5		
+36	NICETAS SERRONIUS	Commentarius in orationem I et II S. Gregorii	work	943	983	agree	yes	3		
+36	NONNUS ABBAS	Historiae (Collectio et expositio historiarum quarum S. Gregorius meminit)	work	984	1074	agree	yes	4		
+36	BASILIUS MINIMUS	Scholia in Gregorii orationes contra Julianum imp. et de Herone philosopho et in orationem funebrem in Caesarium fratrem	work	1075	1204	body-only	yes	6		
+36	ANONYMUS	Scholia in easdem orationes contra Julianum imp.	work	1205	end	elenchus-garbled	yes	2		
+37	S. GREGORIUS THEOLOGUS, ARCHIEPISCOPUS CONSTANTINOPOLITANUS	Epistolae	work	21	388	agree	yes			
+37	S. GREGORIUS THEOLOGUS, ARCHIEPISCOPUS CONSTANTINOPOLITANUS	Testamentum	work	389	397	elenchus-garbled	yes			
+37	S. GREGORIUS THEOLOGUS, ARCHIEPISCOPUS CONSTANTINOPOLITANUS	Carmina	work	398	end	elenchus-garbled	yes			
+38	S. GREGORIUS THEOLOGUS, CP. ARCHIEPISCOPUS	Monitum in S. Gregorii Epitaphia et Epigrammata	editorial	9	81	body-only	latin-only			
+38	S. GREGORIUS THEOLOGUS, CP. ARCHIEPISCOPUS	Epitaphia	work			body-only	yes			
+38	S. GREGORIUS THEOLOGUS, CP. ARCHIEPISCOPUS	Epigrammata	work	82	150	body-only	yes			
+38	S. GREGORIUS THEOLOGUS, CP. ARCHIEPISCOPUS	Appendix (ad Carmina)	work	151	152	body-only	yes			
+38	S. GREGORIUS THEOLOGUS, CP. ARCHIEPISCOPUS	Monitum A. B. Caillau in Tragoediam: Christus Patiens (Monitum novi editoris)	editorial	151	152	body-only	latin-only			
+38	S. GREGORIUS THEOLOGUS, CP. ARCHIEPISCOPUS	Christus Patiens	work	153	538	body-only	yes			
+38	COSMAS HIEROSOLYMITANUS	Collectio et Interpretatio Historiarum quarum meminit divus Gregorius in Carminibus suis (Commentarii in S. Gregorii Nazianzeni carmina; Ang. Mai Praefatio first)	work	539	680	body-only	yes			
+38	NICETAS DAVID	Paraphrasis Carminum arcanorum S. Gregorii	work	681	844	body-only	yes			
+38	ANONYMUS	Paraphrasis Carminis S. Gregorii de Libris canonicis (Carmen de libris canonicis cum Anonymi interpretatione)	work	845	846	body-only	yes			
+38	S. CAESARIUS, B. GREGORII FRATER	Notitia ex Galland.	editorial	847	850	body-only	latin-only			
+38	S. CAESARIUS, B. GREGORII FRATER	Dialogi quatuor, in quibus continentur Explicationes Quaestionum quarumdam de rebus gravibus, Caesario propositarum	work	851	1190	body-only	yes			
+38	(Indices)	Indices amplissimi (Similia; Proverbia; Index epistolarum; Index poematum; Index analyticus)	editorial	1191	end	body-only	latin-only			
+39	S. AMPHILOCHIUS ICONIENSIS	Notitia historica et litteraria	editorial	9	13	body-only	latin-only		ordo-only	
+39	S. AMPHILOCHIUS ICONIENSIS	Vita Amphilochii antiqua	editorial	14	26	body-only	latin-only		ordo-only	
+39	S. AMPHILOCHIUS ICONIENSIS	Veterum testimonia	editorial	27	34	body-only	latin-only		ordo-only	
+39	S. AMPHILOCHIUS ICONIENSIS	Orationes et homiliae (I In Christi natalem; II De occursu Christi; III In Lazarum quatriduanum; IV In mulierem peccatricem; V In diem Sabbati sancti)	work	35	96	body-only	yes	5	ordo-only	
+39	S. AMPHILOCHIUS ICONIENSIS	Sententiae et excerpta	work	97	118	body-only	yes		ordo-only	
+39	S. AMPHILOCHIUS ICONIENSIS	Oratio in Mesopentecosten	work	119	132	body-only	yes		ordo-only	
+39	DIDYMUS ALEXANDRINUS	Notitia	editorial	133	158	body-only	yes		ordo-only	
+39	DIDYMUS ALEXANDRINUS	Commentarius de Didymo (Mingarelli: De auctore trium librorum De Trinitate)	editorial	159	268	body-only	latin-only		ordo-only	
+39	DIDYMUS ALEXANDRINUS	De Trinitate libri tres	work	269	993	elenchus-garbled	yes			
+39	DIDYMUS ALEXANDRINUS	Epistola J. L. Mingarelli de opere antiqui theologi inedito	editorial	994	1049	body-only	latin-only		ordo-only	
+39	DIDYMUS ALEXANDRINUS	Admonitio in librum De Spiritu sancto	editorial	1050	1050	body-only	latin-only		ordo-only	
+39	DIDYMUS ALEXANDRINUS	Praefatio Hieronymi ad Paulinianum	editorial	1051	1053	body-only	latin-only		ordo-only	
+39	DIDYMUS ALEXANDRINUS	De Spiritu sancto (S. Hieronymo interprete)	work	1054	1085	elenchus-garbled	latin-only			
+39	DIDYMUS ALEXANDRINUS	Liber contra Manichaeos	work	1086	1109	agree	yes			
+39	DIDYMUS ALEXANDRINUS	Fragmenta ex libris deperditis	work	1110	1111	agree	yes			
+39	DIDYMUS ALEXANDRINUS	Fragmenta ex catenis	work	1112	1730	agree	yes	10		
+39	DIDYMUS ALEXANDRINUS	Enarratio in Epistolas catholicas (ex edit. Chr. Frid. Luckii; Quaestiones ac Vindiciae Didymianae)	work	1731	1817	agree	latin-only	10		
+39	NECTARIUS ARCHIEPISCOPUS CONSTANTINOPOLITANUS	Notitia	editorial	1818	1822	body-only	latin-only		ordo-only	
+39	NECTARIUS ARCHIEPISCOPUS CONSTANTINOPOLITANUS	De festo S. Theodori, et de jejunio et eleemosyna	work	1823	end	agree	yes			
+40	PHILO CARPASIUS EPISCOPUS	Enarratio in Canticum canticorum	work	27	162	elenchus-garbled	yes			
+40	S. ASTERIUS AMASENUS EPISCOPUS	Homiliae	work	163	502	agree	yes	22		
+40	NEMESIUS EPISCOPUS EMESENUS	De natura hominis	work	503	840	agree	yes			
+40	B. HIERONYMUS THEOLOGUS GRAECUS	Dialogus de S. Trinitate inter Judaeum et Christianum	work	841	858	elenchus-garbled	yes			
+40	B. HIERONYMUS THEOLOGUS GRAECUS	De effectu baptismi, etc. (Commentatio christiano cuilibet utilis)	work	859	865	body-only	yes		ordo-only	
+40	B. HIERONYMUS THEOLOGUS GRAECUS	De cruce	work	866	869	body-only	yes		ordo-only	
+40	S. ORSIESIUS ABBAS TABENNENSIS	Doctrina de institutione monachorum	work	870	899	body-only	latin-only		ordo-only	
+40	S. SERAPION THMUITANUS EPISCOPUS	Liber adversus Manichaeos	work	900	924	body-only	yes		ordo-only	
+40	S. SERAPION THMUITANUS EPISCOPUS	Epistola ad Eudoxium episcopum	work	925	925	body-only	yes		ordo-only	
+40	S. SERAPION THMUITANUS EPISCOPUS	Epistola ad monachos Alexandrinos	work	926	945	body-only	yes		ordo-only	
+40	S. PACHOMIUS TABENNENSIS ABBAS	Vita S. Pachomii	crossref			body-only	unknown		ordo-only	PL 73 227
+40	S. PACHOMIUS TABENNENSIS ABBAS	Regula et praecepta (S. Hieronymo interprete)	crossref			body-only	unknown		ordo-only	PL 23 62
+40	S. PACHOMIUS TABENNENSIS ABBAS	Alia ejusdem praecepta (Ex codice ms. Florentino, interprete Daniele Gardono)	work	946	961	body-only	yes		ordo-only	
+40	S. ANTONIUS MAGNUS ABBAS	Vita S. Antonii (Athanasio auctore)	crossref			body-only	unknown		ordo-only	PG 26
+40	S. ANTONIUS MAGNUS ABBAS	Oratio ad monachos	crossref			body-only	unknown		ordo-only	PG 26
+40	S. ANTONIUS MAGNUS ABBAS	Sermo de vanitate mundi et de resurrectione mortuorum	work	962	964	body-only	latin-only		ordo-only	
+40	S. ANTONIUS MAGNUS ABBAS	Sermones XX ad filios suos monachos	work	965	970	body-only	latin-only		ordo-only	
+40	S. ANTONIUS MAGNUS ABBAS	Epistolae VII (ex Graeco Latine redditae, interprete Valerio de Sarasio)	work	971	998	body-only	latin-only		ordo-only	
+40	S. ANTONIUS MAGNUS ABBAS	Epistolae XX (ex Arabico Latini juris factae ab Abrahamo Ecchellensi)	work	999	1064	body-only	latin-only		ordo-only	
+40	S. ANTONIUS MAGNUS ABBAS	Ex epistola Ammonis episcopi	work	1065	1065	body-only	yes		ordo-only	
+40	S. ANTONIUS MAGNUS ABBAS	Regulae ac praecepta ad filios suos monachos	work	1066	1073	body-only	latin-only		ordo-only	
+40	S. ANTONIUS MAGNUS ABBAS	Spiritualia documenta regulis adjuncta	work	1074	1078	body-only	latin-only		ordo-only	
+40	S. ANTONIUS MAGNUS ABBAS	Admonitiones et documenta varia	work	1079	1084	body-only	latin-only		ordo-only	
+40	S. ANTONIUS MAGNUS ABBAS	Expositio quarumdam sententiarum	work	1085	1091	body-only	latin-only		ordo-only	
+40	S. ANTONIUS MAGNUS ABBAS	Interrogationes quaedam et ad easdem responsiones	work	1092	1096	body-only	latin-only		ordo-only	
+40	S. ANTONIUS MAGNUS ABBAS	Dicta quaedam ejusdem	work	1097	1104	body-only	latin-only		ordo-only	
+40	S. THEODORUS ABBAS	Epistola ad omnia monasteria de Pascha	crossref			body-only	unknown		ordo-only	PL 23 99
+40	SS. PATRES SERAPION, MACARIUS, PAPHNUTIUS, MACARIUS ALTER	Regula ad monachos	crossref			body-only	unknown		ordo-only	PL 103 433
+40	SS. PATRES SERAPION, MACARIUS, PAPHNUTIUS, MACARIUS ALTER	Alia Patrum ad monachos regula	crossref			body-only	unknown		ordo-only	PL 103 441
+40	SS. PATRES ORIENTALES	Regula alia Patrum Orientalium	crossref			body-only	unknown		ordo-only	PL 103 475
+40	S. ISAIAS ABBAS	Orationes (XXIX)	work	1105	1205	body-only	latin-only	29	ordo-only	
+40	S. ISAIAS ABBAS	Praecepta seu consilia LXVIII posita tironibus in monachatu	work	1206	1210	body-only	yes		ordo-only	
+40	S. ISAIAS ABBAS	Capitula de religiosa exercitatione et quiete	work	1206	1210	body-only	yes		ordo-only	
+40	S. ISAIAS ABBAS	Fragmenta	work	1211	1218	body-only	yes		ordo-only	
+40	EVAGRIUS PONTICUS SCITENSIS MONACHUS	Capita practica ad Anatolium	work	1219	1251	body-only	yes		ordo-only	
+40	EVAGRIUS PONTICUS SCITENSIS MONACHUS	Rerum monachalium rationes	work	1252	1262	body-only	yes		ordo-only	
+40	EVAGRIUS PONTICUS SCITENSIS MONACHUS	Capitula XXXIII per gradus quosdam disposita consequentis	work	1263	1266	body-only	yes		ordo-only	
+40	EVAGRIUS PONTICUS SCITENSIS MONACHUS	Sententiae spirituales	work	1267	1271	body-only	yes		ordo-only	
+40	EVAGRIUS PONTICUS SCITENSIS MONACHUS	De octo vitiosis cogitationibus	work	1272	1275	body-only	yes		ordo-only	
+40	EVAGRIUS PONTICUS SCITENSIS MONACHUS	Sententiae ad fratres	work	1276	1281	body-only	latin-only		ordo-only	
+40	EVAGRIUS PONTICUS SCITENSIS MONACHUS	Sententiae ad virgines	work	1282	1284	body-only	latin-only		ordo-only	
+40	EVAGRIUS PONTICUS SCITENSIS MONACHUS	Fragmenta (ex opere deperdito: Gnostica problemata)	work	1285	end	body-only	yes		ordo-only	
+40	MACARIUS UTERQUE AEGYPTIUS ET ALEXANDRINUS	Epistolae, sermones, regula, preces	crossref			body-only	unknown		ordo-only	PG 34
+40	S. MARCUS EREMITA	Opera	crossref			body-only	unknown		ordo-only	
+40	S. JOANNES LYCOPOLITANUS sive SHENUTIUS ABBAS	Opera	crossref			body-only	unknown		ordo-only	
+40	PATRES AEGYPTII	Patrum Aegyptiorum Analecta	crossref			body-only	unknown		ordo-only	
+43	S. EPIPHANIUS CONSTANTIENSIS IN CYPRO EPISCOPUS	Dionysius Petavius Lectori (Monitum Dion. Petavii ad Lectorem)	editorial	9	10	agree	latin-only			
+43	S. EPIPHANIUS CONSTANTIENSIS IN CYPRO EPISCOPUS	Ancoratus, ex editione card. Thomasii in Institut. theol.	work	11	230	agree	yes			
+43	S. EPIPHANIUS CONSTANTIENSIS IN CYPRO EPISCOPUS	De Mensuris et Ponderibus	work	231	292	agree	yes			
+43	S. EPIPHANIUS CONSTANTIENSIS IN CYPRO EPISCOPUS	De duodecim gemmis quae erant in veste Aaronis	work	293	304	agree	yes			
+43	S. EPIPHANIUS CONSTANTIENSIS IN CYPRO EPISCOPUS	* Libri de XII gemmis versio antiqua, ex editione Franc. Foggini	work	305	372	agree	latin-only			
+43	S. EPIPHANIUS CONSTANTIENSIS IN CYPRO EPISCOPUS	* Fragmentum de adamante gemma summi Hebraeorum Pontificis, ex Tischendorfii Anecdotis	work	373	378	elenchus-garbled	yes			
+43	S. EPIPHANIUS CONSTANTIENSIS IN CYPRO EPISCOPUS	* De LXX Interpretibus, ex Montfauconii Proleg. ad Hexapla Origenis	work	373	378	elenchus-garbled	yes			
+43	S. EPIPHANIUS CONSTANTIENSIS IN CYPRO EPISCOPUS	Epistola ad Joannem Hierosolymitanum D. Hieronymo interprete	work	379	390	elenchus-garbled	latin-only			
+43	S. EPIPHANIUS CONSTANTIENSIS IN CYPRO EPISCOPUS	Epistola ad Hieronymum	work	391	391	agree	latin-only			
+43	S. EPIPHANIUS CONSTANTIENSIS IN CYPRO EPISCOPUS	De Vitis Prophetarum eorumque obitu ac sepultura (Dubia aut spuria)	work	392	414	agree	yes			
+43	S. EPIPHANIUS CONSTANTIENSIS IN CYPRO EPISCOPUS	* Ejusdem libri textus alter ex Anecdotis Tischendorfii	work	415	426	agree	yes			
+43	S. EPIPHANIUS CONSTANTIENSIS IN CYPRO EPISCOPUS	Homiliae septem	work	427	506	elenchus-garbled	yes			
+43	S. EPIPHANIUS CONSTANTIENSIS IN CYPRO EPISCOPUS	Tractatus de numerorum mysteriis	work	507	516	agree	yes			
+43	S. EPIPHANIUS CONSTANTIENSIS IN CYPRO EPISCOPUS	Physiologus	work	517	532	agree	yes			
+43	S. EPIPHANIUS CONSTANTIENSIS IN CYPRO EPISCOPUS	* De S. Epiphanii Liturgia Praesanctificatorum (Liturgia ipsa, hic fortuito omissa, invenitur ad calcem voluminis)	work	533	536	agree	latin-only			
+43	S. EPIPHANIUS CONSTANTIENSIS IN CYPRO EPISCOPUS	* Precatio et Exorcismus ad immundum spiritum ejiciendum, ex Yriarte Catal. Gr. Matrit.	work	537	538	agree	latin-only			
+43	S. EPIPHANIUS CONSTANTIENSIS IN CYPRO EPISCOPUS	Appendix Dissertationum (Dion. Petavius: De Romanorum imperatorum follis miliarensi ...; Petavius adversus Mat. Simonii; adversus Claudium Salmasium; Excerptum)	work	539	656	elenchus-garbled	latin-only			
+43	S. EPIPHANIUS CONSTANTIENSIS IN CYPRO EPISCOPUS	Index in Epiphanii scripta genuina (Index analyticus in tomum III S. Epiphanii)	editorial	657	664	elenchus-garbled	latin-only			
+43	NONNUS PANOPOLITANUS	Notitia ex Fabricio	editorial	665	678	agree	latin-only			
+43	NONNUS PANOPOLITANUS	Ex Praefatione comitis a Marcello Gallice adornata	editorial	679	748	elenchus-garbled	latin-only			
+43	NONNUS PANOPOLITANUS	Paraphrasis in Evangelium secundum Joannem, ex Danielis Heinsii Aristarcho sacro	work	749	940	elenchus-garbled	yes			
+43	NONNUS PANOPOLITANUS	Danielis Heinsii ad Nonni Paraphrasin Exercitationes	work	941	1220	agree	latin-only			
+43	NONNUS PANOPOLITANUS	Dionysiacorum Argumenta cum fragmentis nonnullis	work	1221	1282	elenchus-garbled	latin-only			
+43	NONNUS PANOPOLITANUS	Collectio et interpretatio historiarum quarum meminit S. Gregorius Nazianzenus	work	1283	end	agree	yes			
+44	S. GREGORIUS NYSSENUS EPISCOPUS	In Hexaemeron explicatio apologetica	work	62	124	agree	yes			
+44	S. GREGORIUS NYSSENUS EPISCOPUS	De hominis opificio	work	125	257	body-only	yes			
+44	S. GREGORIUS NYSSENUS EPISCOPUS	In verba : Faciamus , etc.	work	258	297	body-only	yes			
+44	S. GREGORIUS NYSSENUS EPISCOPUS	De Vita Moysis	work	298	428	body-only	yes			
+44	S. GREGORIUS NYSSENUS EPISCOPUS	In Psalmos	work	429	614	body-only	yes	3		
+44	S. GREGORIUS NYSSENUS EPISCOPUS	In Ecclesiasten	work	615	754	body-only	yes			
+44	S. GREGORIUS NYSSENUS EPISCOPUS	In Cantica canticorum	work	755	1118	body-only	yes			
+44	S. GREGORIUS NYSSENUS EPISCOPUS	De Oratione Dominica	work	1119	1194	body-only	yes			
+44	S. GREGORIUS NYSSENUS EPISCOPUS	De Beatitudinibus	work	1195	1501	body-only	yes			
+44	S. GREGORIUS NYSSENUS EPISCOPUS	In illud : Quando sibi subjecerit , etc.	work	1502	1526	body-only	yes			
+44	S. GREGORIUS NYSSENUS EPISCOPUS	Quid sit, Ad imaginem Dei, etc.	work	1527	1544	body-only	yes			
+44	S. GREGORIUS NYSSENUS EPISCOPUS	Variorum Note	work	1545	end	body-only	latin-only	5		
+45	S. GREGORIUS NYSSENUS EPISCOPUS	Oratio Catechetica magna	work			body-only	yes			
+45	S. GREGORIUS NYSSENUS EPISCOPUS	De Pythonissa (epistola ad Theodosium episcopum)	work	108	115	body-only	yes			
+45	S. GREGORIUS NYSSENUS EPISCOPUS	Quod non sint tres dii (ad Ablabium)	work	116	135	body-only	yes			
+45	S. GREGORIUS NYSSENUS EPISCOPUS	De Fide (ad Simplicium)	work	136	144	body-only	yes			
+45	S. GREGORIUS NYSSENUS EPISCOPUS	Contra fatum	work	145	174	agree	yes			
+45	S. GREGORIUS NYSSENUS EPISCOPUS	Adversus Graecos (ex communibus notionibus)	work	175	186	agree	yes			
+45	S. GREGORIUS NYSSENUS EPISCOPUS	De Anima	work	187	220	elenchus-garbled	yes			
+45	S. GREGORIUS NYSSENUS EPISCOPUS	Epistola Canonica (ad Letoium episcopum Melitines)	work	221	235	agree	yes			
+45	S. GREGORIUS NYSSENUS EPISCOPUS	Epistola S. Gregorii ad Petrum Sebastenum (with Petri Sebasteni epistola ad S. Gregorium)	work	236	243	elenchus-garbled	yes		ordo-only	
+45	S. GREGORIUS NYSSENUS EPISCOPUS	Contra Eunomium libri duodecim	work	244	1124	body-only	yes			
+45	S. GREGORIUS NYSSENUS EPISCOPUS	Adversus Apollinarem (Antirrheticus)	work	1125	1268	body-only	yes			
+45	S. GREGORIUS NYSSENUS EPISCOPUS	Adversus eumdem (epistola ad Theophilum Alexandriae episcopum adversus Apollinaristas)	work	1269	1280	body-only	yes		ordo-only	
+45	S. GREGORIUS NYSSENUS EPISCOPUS	Adversus Arium et Sabellium	work	1281	1300	body-only	yes			
+45	S. GREGORIUS NYSSENUS EPISCOPUS	Contra Macedonianos	work	1301	1532	body-only	yes			
+45	S. GREGORIUS NYSSENUS EPISCOPUS	Variorum notae	editorial	1533	end	body-only	latin-only			
+46	S. GREGORIUS NYSSENUS EPISCOPUS	De anima et resurrectione Dialogus qui inscribitur Macrinia (ed. Wolf, collata cum Krabingero)	work	11	160	agree	yes			
+46	S. GREGORIUS NYSSENUS EPISCOPUS	De infantibus qui praemature abripiuntur	work	161	192	agree	yes			
+46	S. GREGORIUS NYSSENUS EPISCOPUS	Testimonia adversus Judaeos, interprete et scholiaste Laurentio Zacagnio	work	193	234	agree	yes			
+46	S. GREGORIUS NYSSENUS EPISCOPUS	De sancta Trinitate, quod Spiritus sanctus sit Deus (est epistola 189 S. Basilii)	work	235	236	agree	yes			
+46	S. GREGORIUS NYSSENUS EPISCOPUS	De differentia essentiae et hypostaseos (est epistola 38 S. Basilii)	work	235	236	body-only	yes			
+46	S. GREGORIUS NYSSENUS EPISCOPUS	De anima ad Tatianum (exstat inter opera S. Gregorii Thaumaturgi)	work	235	236	body-only	yes			
+46	S. GREGORIUS NYSSENUS EPISCOPUS	De professione Christiana	work	237	250	elenchus-garbled	yes			
+46	S. GREGORIUS NYSSENUS EPISCOPUS	De perfecta Christiani forma	work	251	286	elenchus-garbled	yes			
+46	S. GREGORIUS NYSSENUS EPISCOPUS	De instituto Christiano	work	287	306	agree	yes			
+46	S. GREGORIUS NYSSENUS EPISCOPUS	Adversus eos qui castigationes aegre ferunt	work	307	316	body-only	yes			
+46	S. GREGORIUS NYSSENUS EPISCOPUS	De virginitate, Epistola exhortatoria ad frugi vitam	work	317	414	elenchus-garbled	yes			
+46	S. GREGORIUS NYSSENUS EPISCOPUS	Adversus eos qui baptismum differunt	work	415	433	agree	yes			
+46	S. GREGORIUS NYSSENUS EPISCOPUS	Contra usurarios	work	434	453	agree	yes			
+46	S. GREGORIUS NYSSENUS EPISCOPUS	De pauperibus amandis I	work	454	470	agree	yes			
+46	S. GREGORIUS NYSSENUS EPISCOPUS	De pauperibus amandis II	work	471	489	elenchus-garbled	yes			
+46	S. GREGORIUS NYSSENUS EPISCOPUS	Contra fornicarios	work	490	497	agree	yes			
+46	S. GREGORIUS NYSSENUS EPISCOPUS	De mortuis	work	498	538	agree	yes			
+46	S. GREGORIUS NYSSENUS EPISCOPUS	Adhortatoria ad poenitentiam	work	539	539	agree	yes			
+46	S. GREGORIUS NYSSENUS EPISCOPUS	In principium jejuniorum	work	539	539	agree	yes			
+46	S. GREGORIUS NYSSENUS EPISCOPUS	In apostolos Petrum et Paulum	work	539	539	agree	yes			
+46	S. GREGORIUS NYSSENUS EPISCOPUS	Contra Manichaeos	work	540	542	agree	yes			
+46	S. GREGORIUS NYSSENUS EPISCOPUS	In suam ordinationem	work	543	553	agree	yes			
+46	S. GREGORIUS NYSSENUS EPISCOPUS	De deitate Filii et Spiritus sancti	work	554	576	elenchus-garbled	yes			
+46	S. GREGORIUS NYSSENUS EPISCOPUS	In Baptismum Christi	work	577	598	agree	yes			
+46	S. GREGORIUS NYSSENUS EPISCOPUS	In Christi Resurrectionem orationes quinque	work	599	689	agree	yes			
+46	S. GREGORIUS NYSSENUS EPISCOPUS	In Ascensionem Christi	work	690	694	agree	yes			
+46	S. GREGORIUS NYSSENUS EPISCOPUS	De Spiritu sancto	work	695	700	body-only	yes			
+46	S. GREGORIUS NYSSENUS EPISCOPUS	In S. Stephanum protomartyrem	work	701	720	body-only	yes			
+46	S. GREGORIUS NYSSENUS EPISCOPUS	In eumdem (Laudatio altera S. Stephani)	work	721	734	elenchus-garbled	yes			
+46	S. GREGORIUS NYSSENUS EPISCOPUS	De S. Theodoro martyre	work	735	748	elenchus-garbled	yes			
+46	S. GREGORIUS NYSSENUS EPISCOPUS	In XL martyres	work	749	772	agree	yes			
+46	S. GREGORIUS NYSSENUS EPISCOPUS	In eosdem (Laudatio altera XL martyrum)	work	773	780	elenchus-garbled	yes			
+46	S. GREGORIUS NYSSENUS EPISCOPUS	In laudem fratris Basilii	work	781	818	elenchus-garbled	yes			
+46	S. GREGORIUS NYSSENUS EPISCOPUS	De Vita S. Patris Ephraem Syri	work	819	851	agree	yes			
+46	S. GREGORIUS NYSSENUS EPISCOPUS	De Meletio episcopo	work	852	868	agree	yes			
+46	S. GREGORIUS NYSSENUS EPISCOPUS	In funere Pulcheriae	work	869	877	elenchus-garbled	yes			
+46	S. GREGORIUS NYSSENUS EPISCOPUS	In funere Placillae imp.	work	878	892	agree	yes			
+46	S. GREGORIUS NYSSENUS EPISCOPUS	De Vita B. Gregorii Thaumaturgi	work	893	958	agree	yes			
+46	S. GREGORIUS NYSSENUS EPISCOPUS	De Vita S. Macrinae	work	959	998	agree	yes			
+46	S. GREGORIUS NYSSENUS EPISCOPUS	Epistolae	work	999	1106	agree	yes	26		
+46	S. GREGORIUS NYSSENUS EPISCOPUS	Fragmenta ex operibus deperditis	work	1107	1126	agree	yes			
+46	S. GREGORIUS NYSSENUS EPISCOPUS	In diem Natalem Domini	work	1127	1152	elenchus-garbled	yes			
+46	S. GREGORIUS NYSSENUS EPISCOPUS	De occursu Domini, de Deipara Virgine et de justo Joseph	work	1153	1181	disagree	yes			
+46	S. GREGORIUS NYSSENUS EPISCOPUS	Variorum notae	editorial	1182	1249	agree	latin-only			
+46	S. GREGORIUS NYSSENUS EPISCOPUS	Index analyticus	editorial	1250	end	agree	latin-only			
+47	S. JOANNES CHRYSOSTOMUS, CP. ARCHIEPISCOPUS	Monitum de Benedictinae Editionis nova recensione	editorial			roman-front	latin-only			
+47	S. JOANNES CHRYSOSTOMUS, CP. ARCHIEPISCOPUS	Bernardi de Montfaucon Vita	editorial			roman-front	latin-only			
+47	S. JOANNES CHRYSOSTOMUS, CP. ARCHIEPISCOPUS	Ejusdem Epistola nuncupatoria	editorial			roman-front	latin-only			
+47	S. JOANNES CHRYSOSTOMUS, CP. ARCHIEPISCOPUS	Praefatio ejusdem	editorial			roman-front	latin-only			
+47	S. JOANNES CHRYSOSTOMUS, CP. ARCHIEPISCOPUS	Henrici Savilii Admonitio de Scriptoribus rerum Chrysostomi, et praesertim Georgio ceterisque biographis caute legendis	editorial			roman-front	latin-only			
+47	MARTYRIUS ANTIOCHENUS	Panegyricum S. Joannis Chrysostomi	work			roman-front	yes			
+47	THEODORUS TRIMITHUNTIS	De Vita et Exsilio et afflictionibus S. Joannis Chrysostomi	work			elenchus-garbled	yes			
+47	GEORGIUS NICOMEDIENSIS	Idiomelum in S. Joannem Chrysostomum	work			elenchus-garbled	latin-only			
+47	PALLADIUS HELENOPOLEOS	De Vita S. Joannis Chrysostomi ex Dialogo historico Palladii, Helenopoleos episcopi	work	5	82	agree	yes			
+47	S. JOANNES CHRYSOSTOMUS, CP. ARCHIEPISCOPUS	Vita S. Joannis Chrysostomi nunc primum adornata et multis aucta antea ignotis, excerptis ex ejusdem homiliis Constantinopoli repertis	editorial	83	262	agree	latin-only			
+47	S. JOANNES CHRYSOSTOMUS, CP. ARCHIEPISCOPUS	Stillingi Compendium chronologicum Gestorum et Scriptorum S. Joannis Chrysostomi, excerptum ex Actis Sanctorum mensis Sept. t. IV	editorial	263	276	agree	latin-only			
+47	S. JOANNES CHRYSOSTOMUS, CP. ARCHIEPISCOPUS	Parenesis sive Adhortatio ad Theodorum Lapsum, libri II	work	277	318	elenchus-garbled	yes			
+47	S. JOANNES CHRYSOSTOMUS, CP. ARCHIEPISCOPUS	Adversus oppugnatores eorum qui Vitam monasticam inducunt, libri III	work	319	386	agree	yes			
+47	S. JOANNES CHRYSOSTOMUS, CP. ARCHIEPISCOPUS	Comparatio potentiae, divitiarum et excellentiae Regis, cum Monacho in verissima et Christiana philosophia vivente	work	387	392	agree	yes			
+47	S. JOANNES CHRYSOSTOMUS, CP. ARCHIEPISCOPUS	De Compunctione libri II	work	393	421	agree	yes			
+47	S. JOANNES CHRYSOSTOMUS, CP. ARCHIEPISCOPUS	Oratio adhortatoria ad Stagirium ascetam a Daemonio vexatum, libri III	work	422	494	agree	yes			
+47	S. JOANNES CHRYSOSTOMUS, CP. ARCHIEPISCOPUS	Adversus eos qui apud se habent Subintroductas virgines, opusc. II	work	495	end	elenchus-garbled	yes			
+48	S. JOANNES CHRYSOSTOMUS, CP. ARCHIEPISCOPUS	De Virginitate liber unus	work	533	598	elenchus-garbled	yes			
+48	S. JOANNES CHRYSOSTOMUS, CP. ARCHIEPISCOPUS	Ad viduam juniorem Tractatus II	work	599	622	agree	yes			
+48	S. JOANNES CHRYSOSTOMUS, CP. ARCHIEPISCOPUS	De Sacerdotio libri VI	work	623	692	agree	yes			
+48	S. JOANNES CHRYSOSTOMUS, CP. ARCHIEPISCOPUS	Homilia cum presbyter fuit ordinatus	work	693	700	agree	yes			
+48	S. JOANNES CHRYSOSTOMUS, CP. ARCHIEPISCOPUS	De incomprehensibili Dei natura, etc., homiliae XII	work	701	812	agree	yes			
+48	S. JOANNES CHRYSOSTOMUS, CP. ARCHIEPISCOPUS	Contra Judaeos et Gentiles quod Christus sit Deus, liber unus	work	813	842	agree	yes			
+48	S. JOANNES CHRYSOSTOMUS, CP. ARCHIEPISCOPUS	Orationes VIII adversus Judaeos	work	843	944	agree	yes			
+48	S. JOANNES CHRYSOSTOMUS, CP. ARCHIEPISCOPUS	Homilia de Anathemate (de non anathematizandis vivis vel defunctis)	work	945	954	agree	yes			
+48	S. JOANNES CHRYSOSTOMUS, CP. ARCHIEPISCOPUS	Homilia in Kalendas	work	955	962	disagree	yes			
+48	S. JOANNES CHRYSOSTOMUS, CP. ARCHIEPISCOPUS	Conciones VII de Lazaro	work	963	1054	agree	yes			
+48	S. JOANNES CHRYSOSTOMUS, CP. ARCHIEPISCOPUS	Spuria	work	1055	1096	agree	yes			
+48	HENRICUS SAVILIUS, JOANNES BOISIUS, FRONTO DUCAEUS	Notae in tomum I Operum S. Joannis Chrysostomi	editorial	1097	1128	agree	yes			
+48	S. JOANNES CHRYSOSTOMUS, CP. ARCHIEPISCOPUS	Index Rerum quae in duabus ejusdem tomi partibus continentur	editorial	1129	end	agree	latin-only			
+49	S. JOANNES CHRYSOSTOMUS, CP. ARCHIEPISCOPUS	Homiliae XXI de Statuis ad populum Antiochenum habitae	work	15	222	agree	yes			
+49	S. JOANNES CHRYSOSTOMUS, CP. ARCHIEPISCOPUS	Catecheses II ad illuminandos	work	223	242	elenchus-garbled	yes			
+49	S. JOANNES CHRYSOSTOMUS, CP. ARCHIEPISCOPUS	Homiliae III de imbecillitate diaboli	work	243	276	agree	yes			
+49	S. JOANNES CHRYSOSTOMUS, CP. ARCHIEPISCOPUS	Homiliae IX de Poenitentia	work	277	350	elenchus-garbled	yes			
+49	S. JOANNES CHRYSOSTOMUS, CP. ARCHIEPISCOPUS	Sermones panegyrici in Solemnitates D. N. Jesu Christi et Sanctorum	work	351	end	agree	yes			
+50	S. JOANNES CHRYSOSTOMUS, CP. ARCHIEPISCOPUS	Sermones panegyrici in Solemnitates D. N. Jesu Christi et Sanctorum (Continuatio)	work	417	718	agree	yes			
+50	S. JOANNES CHRYSOSTOMUS, CP. ARCHIEPISCOPUS	Dubia et Spuria	work	719	824	elenchus-garbled	yes			
+50	HENRICUS SAVILIUS, FRONTO DUCAEUS	Selecta ex Notis Henrici Savilii et Frontonis Ducaei	editorial	825	842	agree	yes			
+50	S. JOANNES CHRYSOSTOMUS, CP. ARCHIEPISCOPUS	Index Rerum	editorial	843	end	agree	latin-only			
+52	S. JOANNES CHRYSOSTOMUS	Opuscula XV de motibus Constantinopolitanis, deque iis quae ad utrumque Chrysostomi exsilium spectant	work	389	528	agree	yes			
+52	S. JOANNES CHRYSOSTOMUS	Epistolae S. Joannis Chrysostomi et aliquot aliorum	work	529	790	agree	yes			
+52	S. JOANNES CHRYSOSTOMUS	Spuria	work	791	844	elenchus-garbled	yes			
+52	S. JOANNES CHRYSOSTOMUS	Henrici Savilii et Frontonis Ducaei Notae in tomum III Operum S. Joannis Chrysostomi	editorial	845	860	agree	latin-only			
+52	S. JOANNES CHRYSOSTOMUS	Index Rerum quae in duabus ejusdem tomi partibus continentur	editorial	861	end	agree	latin-only			
+54	S. JOANNES CHRYSOSTOMUS	Homiliarum in Genesim continuatio	work	385	580	agree	yes			
+54	S. JOANNES CHRYSOSTOMUS	Sermones IX in Genesim	work	581	630	agree	yes			
+54	S. JOANNES CHRYSOSTOMUS	Sermones V de Anna	work	631	674	agree	yes			
+54	S. JOANNES CHRYSOSTOMUS	Homiliae III de Davide et Saule	work	675	707	agree	yes			
+54	S. JOANNES CHRYSOSTOMUS	Variorum notae	editorial	708	end	agree	latin-only			
+56	S. JOANNES CHRYSOSTOMUS	Interpretatio in Isaiam prophetam, capita VIII	work	11	94	agree	yes			
+56	S. JOANNES CHRYSOSTOMUS	Homiliae VI in Oziam seu de Seraphinis	work	95	140	elenchus-garbled	yes			
+56	S. JOANNES CHRYSOSTOMUS	Homilia in locum illum Isaiae: Ego Dominus Deus feci lumen, etc.	work	141	152	agree	yes			
+56	S. JOANNES CHRYSOSTOMUS	Homilia in locum illum Jeremiae: Domine, non est in homine via ejus, etc.	work	153	161	agree	yes			
+56	S. JOANNES CHRYSOSTOMUS	Homiliae II de prophetiarum obscuritate	work	162	192	agree	yes			
+56	S. JOANNES CHRYSOSTOMUS	Interpretatio in Danielem, capita XIII	work	193	245	agree	yes			
+56	S. JOANNES CHRYSOSTOMUS	Homilia in illud Joannis: Filius ex se nihil facit, etc.	work	246	254	agree	yes			
+56	S. JOANNES CHRYSOSTOMUS	Homilia de Melchisedeco	work	255	262	elenchus-garbled	yes			
+56	S. JOANNES CHRYSOSTOMUS	Homilia contra ludos et theatra	work	263	270	agree	yes			
+56	S. JOANNES CHRYSOSTOMUS	Homilia in illud: Hoc autem scitote, etc.	work	271	278	agree	yes			
+56	S. JOANNES CHRYSOSTOMUS	Homilia de perfecta caritate	work	279	290	agree	yes			
+56	S. JOANNES CHRYSOSTOMUS	Homilia de continentia	work	291	292	agree	yes			
+56	S. JOANNES CHRYSOSTOMUS	Sermones II de consolatione mortis	work	293	312	agree	latin-only			
+56	S. JOANNES CHRYSOSTOMUS	Synopsis Scripturae sacrae	work	313	384	agree	yes			
+56	S. JOANNES CHRYSOSTOMUS	Homilia in natalem Christi diem	work	385	396	agree	yes			
+56	S. JOANNES CHRYSOSTOMUS	Homilia de Legislatore	work	397	410	agree	yes			
+56	S. JOANNES CHRYSOSTOMUS	Homilia in illud Matthaei, In qua potestate haec facis, etc.	work	411	428	agree	yes			
+56	S. JOANNES CHRYSOSTOMUS	Homiliae VI in mundi creationem	work	429	498	agree	yes			
+56	S. JOANNES CHRYSOSTOMUS	Homilia de serpente	work	499	516	agree	yes			
+56	S. JOANNES CHRYSOSTOMUS	Epistola ad Theodorum Mopsuestenum	work	517	600	agree	latin-only			
+56	S. JOANNES CHRYSOSTOMUS	Spuria	work	517	600	agree	yes	14		
+56	S. JOANNES CHRYSOSTOMUS	Opus imperfectum in Matthaeum (Diatriba et Homiliae)	work	601	end	agree	latin-only	48	ordo-only	
+57	S. JOANNES CHRYSOSTOMUS	Monitum (editors' note on the one-page Latin edition and the Field text)	editorial			body-only	latin-only			
+57	FRIDERICUS FIELD	Praefatio (Field's preface, Cambridge 1839)	editorial			body-only	latin-only			
+57	BERNARDUS DE MONTFAUCON	Praefatio (Montefalconii Praefatio, to the Homiliae in Matthaeum)	editorial	9	14	body-only	latin-only			
+57	S. JOANNES CHRYSOSTOMUS	Commentarius in sanctum Matthaeum evangelistam (Homiliae in Matthaeum)	work	15	end	elenchus-garbled	yes			
+62	S. JOANNES CHRYSOSTOMUS	Homiliae XXIV in Epistolam ad Ephesios	work	9	176	agree	yes			
+62	S. JOANNES CHRYSOSTOMUS	Homiliae XV in Epistolam ad Philippenses	work	177	298	elenchus-garbled	yes			
+62	S. JOANNES CHRYSOSTOMUS	Homiliae XII in Epistolam ad Colossenses	work	299	390	agree	yes			
+62	S. JOANNES CHRYSOSTOMUS	Homiliae XI in Epistolam primam ad Thessalonicenses	work	391	466	agree	yes			
+62	S. JOANNES CHRYSOSTOMUS	Homiliae V in Epistolam secundam ad Thessalonicenses	work	467	500	elenchus-garbled	yes			
+62	S. JOANNES CHRYSOSTOMUS	Homiliae XVIII in Epistolam primam ad Timotheum	work	501	598	agree	yes			
+62	S. JOANNES CHRYSOSTOMUS	Homiliae X in Epistolam secundam ad Timotheum	work	599	662	agree	yes			
+62	S. JOANNES CHRYSOSTOMUS	Homiliae VI in Epistolam ad Titum	work	663	700	agree	yes			
+62	S. JOANNES CHRYSOSTOMUS	Homiliae III in Epistolam ad Philemonem	work	701	718	agree	yes			
+62	S. JOANNES CHRYSOSTOMUS	Spuria	work	719	end	elenchus-garbled	yes			
+63	IOANNES CHRYSOSTOMUS	Homilia XXXIV in Epistolam ad Hebraeos	work	9	236	agree	yes	34		
+63	IOANNES CHRYSOSTOMUS	Mutiani Scholastici interpretatio earumdem homiliarum	work	237	452	agree	latin-only			
+63	IOANNES CHRYSOSTOMUS	Homiliae XI hactenus non editae et ad historiam illius aevi multum conferentes	work	453	530	disagree	yes	11		
+63	IOANNES CHRYSOSTOMUS	Homilia Severiani de sigillis librorum	work	531	542	agree	yes			
+63	IOANNES CHRYSOSTOMUS	Homilia in illud, In principio erat Verbum	work	543	548	agree	yes			
+63	IOANNES CHRYSOSTOMUS	Sermo de mansuetudine	work	549	566	agree	yes			
+63	IOANNES CHRYSOSTOMUS	Eclogae seu florilegia; Homiliae XLVIII	work	567	902	disagree	yes	48		
+63	IOANNES CHRYSOSTOMUS	Liturgia S. Joannis Chrysostomi	work	903	922	disagree	yes			
+63	IOANNES CHRYSOSTOMUS	Orationes II S. Joannis Chrysostomi	work	923	926	agree	yes			
+63	IOANNES CHRYSOSTOMUS	Spuria	work	927	end	agree	yes	7		
+64	S. JOANNES CHRYSOSTOMUS CP. ARCHIEPISCOPUS	Sermones tredecim qui S. Joannis Chrysostomi nomine circumferuntur (Monitum in sermones tredecim sequentes; the thirteen sermons follow)	work			elenchus-garbled	yes			
+64	S. JOANNES CHRYSOSTOMUS CP. ARCHIEPISCOPUS	Synopsis eorum quae in operibus Chrysostomi observantur	editorial	49	88	elenchus-garbled	latin-only			
+64	S. JOANNES CHRYSOSTOMUS CP. ARCHIEPISCOPUS	Testimonia veterum de Chrysostomi scriptis	editorial	89	116	agree	yes			
+64	S. JOANNES CHRYSOSTOMUS CP. ARCHIEPISCOPUS	Catalogus operum omnium Chrysostomi, secundum ordinem editionis Morelli, collatae cum hac nova editione Montefalconiana	editorial	117	126	agree	latin-only			
+64	S. JOANNES CHRYSOSTOMUS CP. ARCHIEPISCOPUS	Catalogus operum omnium Chrysostomi, secundum ordinem editionis Savilii, collatae cum hac nova editione Montefalconiana	editorial	127	140	agree	latin-only			
+64	S. JOANNES CHRYSOSTOMUS CP. ARCHIEPISCOPUS	Catalogus Augustanus scriptorum S. Chrysostomi germanorum (Catalogus quidam Augustanus)	editorial	141	144	elenchus-garbled	yes			
+64	S. JOANNES CHRYSOSTOMUS CP. ARCHIEPISCOPUS	In omnia opera sancti Joannis Chrysostomi index generalis	editorial	145	416	agree	latin-only			
+64	S. JOANNES CHRYSOSTOMUS CP. ARCHIEPISCOPUS	Homilia de sancta Pentecoste, ex Spicilegio card. Ang. Maii (Supplementum ad Homilias, Homilia I)	work	417	423	elenchus-garbled	yes			
+64	S. JOANNES CHRYSOSTOMUS CP. ARCHIEPISCOPUS	Homilia in poenitentiam Ninivitarum, ex Anecdotis Bandini	work	424	433	agree	yes			
+64	S. JOANNES CHRYSOSTOMUS CP. ARCHIEPISCOPUS	Homilia de eleemosyna et in divitem ac Lazarum, ex ms. Naniano ap. Gallandi	work	434	443	elenchus-garbled	yes			
+64	S. JOANNES CHRYSOSTOMUS CP. ARCHIEPISCOPUS	Homilia in decem millia talenta et centum denarios et de oblivione injuriarum, ex editione Chr. Frid. Matthaei	work	444	454	agree	yes			
+64	S. JOANNES CHRYSOSTOMUS CP. ARCHIEPISCOPUS	Homilia 1: Ad eos qui magni aestimant opes et erga res vitae splendidas temere affecti fuerunt (ex editione Lipsiensi Becheri; Chrysostomo abjudicanda videntur)	work	455	460	agree	yes			
+64	S. JOANNES CHRYSOSTOMUS CP. ARCHIEPISCOPUS	Homilia 2: De precatione (ex editione Becheri)	work	461	464	agree	yes			
+64	S. JOANNES CHRYSOSTOMUS CP. ARCHIEPISCOPUS	Homilia 3: In illud I Cor. vi, 18: Omne peccatum quod fecerit homo, etc. (ex editione Becheri)	work	465	473	agree	yes			
+64	S. JOANNES CHRYSOSTOMUS CP. ARCHIEPISCOPUS	Homilia 4: Quod virtus animi prae omnibus honore digna sit (De virtute animi) (ex editione Becheri)	work	474	478	agree	yes			
+64	S. JOANNES CHRYSOSTOMUS CP. ARCHIEPISCOPUS	Homilia 5: In illud ad Hebr. iii, 1: Intueamini apostolum et pontificem, etc. (ex editione Becheri)	work	479	490	agree	yes			
+64	S. JOANNES CHRYSOSTOMUS CP. ARCHIEPISCOPUS	Homiliae fragmentum quae inscribitur: De iis qui ad divina ... accedunt et de iis qui ad Encaenia relicti sunt, ex Iriarti Catalogo cod. 601	work	491	493	agree	yes			
+64	S. JOANNES CHRYSOSTOMUS CP. ARCHIEPISCOPUS	S. Joannis Chrysostomi epistola ad Eudoxiam imperatricem, ut Theognosti mulieri vineam ablatam restituat, ex editione Andreae Gallandii (Supplementum ad Epistolas)	work	494	494	agree	yes			
+64	S. JOANNES CHRYSOSTOMUS CP. ARCHIEPISCOPUS	S. Joannis Chrysostomi epistola ad Caesarium monachum, cum versione Italica D. Maffei, ex Canisii Thesauro edit. Basnag.	work	495	498	disagree	yes			
+64	S. JOANNES CHRYSOSTOMUS CP. ARCHIEPISCOPUS	Ἠθικόν, epilogus seu peroratio homiliae xviii S. Chrysostomi in Genesim, ex codice Naniano (Supplementum ad Commentarios in Scripturam: Ad Homiliam XVIII in Genesim)	work	499	500	agree	yes			
+64	S. JOANNES CHRYSOSTOMUS CP. ARCHIEPISCOPUS	Fragmentum in libros Regum, ex Bibliotheca nova Patrum card. Ang. Maii	work	501	502	agree	yes			
+64	S. JOANNES CHRYSOSTOMUS CP. ARCHIEPISCOPUS	Specimen Expositionis S. Joannis Chrysostomi in Job, ex codice xii bibl. Mediceo-Laurentianae plut. ix, ap. Bandini Anecdota Graeca	work	503	504	elenchus-garbled	yes			
+64	S. JOANNES CHRYSOSTOMUS CP. ARCHIEPISCOPUS	Fragmenta in Job ex Catena Patricii Junii	work	505	656	agree	yes			
+64	S. JOANNES CHRYSOSTOMUS CP. ARCHIEPISCOPUS	Fragmenta in Salomonis Proverbia, ex Bibliotheca nova Patrum card. Angeli Maii	work	657	739	agree	yes			
+64	S. JOANNES CHRYSOSTOMUS CP. ARCHIEPISCOPUS	Fragmenta in Jeremiam prophetam, ex catena Michaelis Ghislerii	work	740	1036	elenchus-garbled	yes			
+64	S. JOANNES CHRYSOSTOMUS CP. ARCHIEPISCOPUS	Fragmenta in Epistolam ad Romanos, ex S. Nicephori Apologetico pro sanctis imaginibus in Biblioth. nov. Patrum Ang. Maii	work	1037	1038	elenchus-garbled	yes			
+64	S. JOANNES CHRYSOSTOMUS CP. ARCHIEPISCOPUS	Fragmenta in Epistolas catholicas ex catena J.-A. Cramer (In Epistolam S. Jacobi; In primam S. Petri; In secundam; In primam S. Joannis)	work	1039	1062	elenchus-garbled	yes			
+64	S. JOANNES CHRYSOSTOMUS CP. ARCHIEPISCOPUS	Supplementum ad Liturgiam: Preces pro obsessis, energumenis et aliqua infirmitate detentis, ex Goari Rituali Graecorum (Orationes pro obsessis)	work	1063	1073	elenchus-garbled	yes			
+64	MELETIUS MONACHUS	Novi editoris Monitum (Meletii de natura hominis)	editorial	1074	1074	agree	yes			
+64	MELETIUS MONACHUS	Meletii de natura hominis liber, ex editione J.-A. Crameri, ad codicem Parisiensem 2299 collata et nonnihil aucta (Tractatus de natura hominis)	work	1075	1310	elenchus-garbled	yes			
+64	MELETIUS MONACHUS	Index rerum quae in Meletii libro continentur	editorial	1311	1326	agree	latin-only			
+64	MELETIUS MONACHUS	Index alphabeticus operum S. Chrysostomi ex primis verbis tractatuum, sermonum, homiliarum et epistolarum	editorial	1327	end	elenchus-garbled	yes			
+65	SEVERIANUS GABALITANUS EPISCOPUS	Sermones et homiliae	work	15	32	agree	yes	7		
+65	THEOPHILUS ALEXANDRINUS EPISCOPUS	Canones	work	33	46	elenchus-garbled	yes			
+65	THEOPHILUS ALEXANDRINUS EPISCOPUS	Epistolae paschales	work	47	60	elenchus-garbled	yes			
+65	THEOPHILUS ALEXANDRINUS EPISCOPUS	Epistolae aliae et variorum ad ipsum	work	61	70	agree	latin-only			
+65	PALLADIUS HELENOPOLITANUS EPISCOPUS	Historia Lausiaca (memoratur tantum, utpote jam edita tomo XXXIV, appendicis vice ad Macarii utriusque Scripta)	crossref	70		elenchus-garbled	unknown			34
+65	PALLADIUS HELENOPOLITANUS EPISCOPUS	Appendix I. Apophthegmata Patrum	work	71	441	elenchus-garbled	yes			
+65	PALLADIUS HELENOPOLITANUS EPISCOPUS	Appendix II. Aegyptiorum monachorum Paradisus	work	442	458	elenchus-garbled	yes			
+65	PHILOSTORGIUS	Historia ecclesiastica (Epitome a Photio confecta)	work	459	637	agree	yes			
+65	B. ATTICUS CP. EPISCOPUS	Epistola(e)	work	638	678	elenchus-garbled	latin-only			
+65	B. PROCLUS CP. EPISCOPUS	Orationes	work	679	833	elenchus-garbled	yes			
+65	B. PROCLUS CP. EPISCOPUS	Homiliae	work	834	851	elenchus-garbled	yes			
+65	B. PROCLUS CP. EPISCOPUS	Epistola(e)	work	852	889	agree	yes			
+65	S. FLAVIANUS CP. EPISCOPUS	Epistolae	work	890	905	agree	yes			
+65	S. MARCUS EREMITA	Opuscula S. Marci Eremitae	work	906	1140	agree	yes	10		
+65	B. MARCUS DIADOCHUS	Homilia de ascensione D. N. Jesu Christi	work	1141	1148	disagree	yes			
+65	B. MARCUS DIADOCHUS	Homilia contra Arianos	work	1149	1166	agree	yes			
+65	B. MARCUS DIADOCHUS	Capita centum de perfectione spirituali	work	1167	1210	agree	latin-only			
+65	MARCUS DIACONUS	Vita S. Porphyrii episcopi Gazensis	work	1211	end	elenchus-garbled	latin-only			
+66	THEODORUS MOPSUESTENUS	Commentarius in XII prophetas minores	work	105	632	agree	yes			
+66	THEODORUS MOPSUESTENUS	Fragmenta in Genesin	work	633	646	agree	yes			
+66	THEODORUS MOPSUESTENUS	Expositio in Psalmos	work	647	697	agree	yes			
+66	THEODORUS MOPSUESTENUS	In Jobum	work	698	698	agree	yes			
+66	THEODORUS MOPSUESTENUS	In Canticum canticorum	work	699	701	agree	yes			
+66	THEODORUS MOPSUESTENUS	Commentarii in Novum Testamentum	work	702	968	elenchus-garbled	yes			
+66	THEODORUS MOPSUESTENUS	Fragmenta dogmatica	work	969	1053	agree	yes			
+66	SYNESIUS EPISCOPUS PTOLEMAIDIS	Oratio de Regno	work	1054	1110	agree	yes			
+66	SYNESIUS EPISCOPUS PTOLEMAIDIS	De Dione	work	1111	1166	agree	yes			
+66	SYNESIUS EPISCOPUS PTOLEMAIDIS	Calvitii encomium	work	1167	1209	agree	yes			
+66	SYNESIUS EPISCOPUS PTOLEMAIDIS	De Providentia	work	1210	1281	agree	yes			
+66	SYNESIUS EPISCOPUS PTOLEMAIDIS	De insomniis	work	1282	1321	agree	yes			
+66	SYNESIUS EPISCOPUS PTOLEMAIDIS	Epistola(e)	work	1322	1561	agree	yes			
+66	SYNESIUS EPISCOPUS PTOLEMAIDIS	Homiliae	work	1562	1565	agree	yes			
+66	SYNESIUS EPISCOPUS PTOLEMAIDIS	Catastasis	work	1566	1574	agree	yes			
+66	SYNESIUS EPISCOPUS PTOLEMAIDIS	Constitutio	work	1575	1577	agree	yes			
+66	SYNESIUS EPISCOPUS PTOLEMAIDIS	De dono astrolabii	work	1578	1586	agree	yes			
+66	SYNESIUS EPISCOPUS PTOLEMAIDIS	Hymni	work	1587	1616	agree	yes			
+66	S. ARSENIUS EREMITA	Doctrina et exhortatio (memoratur tantum, ex Patrum Vitis)	work	1617	1621	disagree	yes			
+66	S. ARSENIUS EREMITA	Apophthegmata	work	1622	end	agree	yes			
+66	S. ARSENIUS EREMITA	Ad nomicum tentatorem	work	1622	end	agree	yes			
+69	S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS	Glaphyra	work	13	678	body-only	yes			
+69	S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS	Fragmenta in libros Regum	work	679	714	body-only	yes			
+69	S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS	Explanatio in Psalmos	work	715	1274	body-only	yes			
+69	S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS	Fragmenta in canticum Moysis	work	1275	1275	body-only	yes			
+69	S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS	Fragmenta in Proverbia	work	1277	1294	body-only	yes			
+69	S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS	Fragmenta in Cantica canticorum	work	1277	1294	body-only	yes			
+69	S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS	Fragmenta in canticum Annae	work	1276	1276	body-only	yes			
+69	S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS	Variae lectiones in Glaphyra ex codice Harleano	work	1295	end	body-only	yes			
+71	S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS	Commentarius in Oseam prophetam	work	9	326	agree	yes			
+71	S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS	In Joelem prophetam	work	327	406	agree	yes			
+71	S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS	In Amos prophetam	work	407	581	agree	yes			
+71	S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS	In Abdiam prophetam	work	582	597	agree	yes			
+71	S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS	In Jonam prophetam	work	598	638	agree	yes			
+71	S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS	In Micheam prophetam	work	639	770	agree	yes			
+71	S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS	In Nahum prophetam	work	771	843	elenchus-garbled	yes			
+71	S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS	In Habacuc prophetam	work	844	943	agree	yes			
+71	S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS	In Sophoniam prophetam	work	944	1021	agree	yes			
+71	S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS	In Aggeum prophetam	work	1022	end	agree	yes			
+74	S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS	Commentarium in Joannem (continuatio)	work	9	756	body-only	yes	5		
+74	S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS	Supplementum ad editionem Joannis Auberti: Fragmenta in Acta apostolorum	work	757	772	body-only	yes			
+74	S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS	Explanatio in Epistolam ad Romanos	work	773	854	body-only	yes			
+74	S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS	Explanatio in Epistolam I ad Corinthios	work	855	914	body-only	yes			
+74	S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS	Explanatio in Epistolam II ad Corinthios	work	915	952	body-only	yes			
+74	S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS	Explanatio in Epistolam ad Hebraeos	work	953	1006	body-only	yes			
+74	S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS	Fragmenta in Epistolam B. Jacobi apostoli	work	1007	1010	body-only	yes			
+74	S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS	Fragmenta in Epistolam I B. Petri	work	1011	1016	body-only	yes			
+74	S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS	Fragmenta in Epistolam II B. Petri	work	1017	1020	body-only	yes			
+74	S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS	Fragmenta in Epistolam I divi Joannis	work	1021	1022	body-only	yes			
+74	S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS	Fragmenta in Epistolam Judae	work	1023	1024	body-only	yes			
+74	S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS	Variae lectiones (ad commentarium in Joannem)	editorial	1025	end	body-only	yes			
+76	S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS	Adversus Nestorium	work			agree	yes	5		
+76	S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS	Dialogus cum Nestorio	work	250	254	body-only	yes			
+76	S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS	Quod Virgo sit Deipara	work	255	292	body-only	yes			
+76	S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS	Explicatio XII capitum Ephesi pronuntiata	work	293	314	body-only	yes			
+76	S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS	Apologeticus pro XII capitibus	work	315	384	body-only	yes			
+76	S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS	Apologeticus contra Theodoretum	work	385	452	body-only	yes			
+76	S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS	Apologeticus ad Theodosium imp.	work	453	489	body-only	yes			
+76	S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS	Adversus Julianum libri decem	work	490	1065	body-only	yes	12		
+76	S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS	Adversus Anthropomorphitas	work	1066	1132	body-only	yes			
+76	S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS	De recta fide, ad Theodosium	work	1133	1201	body-only	yes			
+76	S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS	De recta fide, ad reginas	work	1202	1334	body-only	yes			
+76	S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS	De recta fide, oratio altera	work	1335	1420	body-only	yes			
+76	S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS	Fragmenta dogmatica	work	1421	end	body-only	yes	5		
+77	S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS	Epistolae LXXXVIII	work	9	390	agree	yes			
+77	S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS	Antonii Salmatiae Prolegomena ad Homilias paschales S. Cyrilli (ex edit. Antuerp. anni 1618)	editorial	391	396	body-only	latin-only			
+77	S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS	Argumenta Homiliarum paschalium	editorial	397	400	agree	latin-only			
+77	S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS	Homiliae paschales (accedit homiliae 17 versio vetus interprete Arnobio juniore)	work	401	980	agree	yes			
+77	S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS	Homiliae diversae	work	981	1118	agree	yes	21		
+77	S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS	De Trinitate liber S. Cyrillo ascriptus (Dubia vel aliena)	work	1119	1174	agree	yes			
+77	S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS	Collectio dictorum Veteris Testamenti (Dubia vel aliena)	work	1175	1290	elenchus-garbled	yes			
+77	S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS	Liturgia S. Cyrilli (Dubia vel aliena)	work	1291	1313	elenchus-garbled	latin-only			
+77	THEODOTUS ANCYRANUS EPISCOPUS	Expositio Symboli Nicaeni	work	1314	1349	agree	yes			
+77	THEODOTUS ANCYRANUS EPISCOPUS	Homiliae	work	1350	1430	elenchus-garbled	yes	6		
+77	THEODOTUS ANCYRANUS EPISCOPUS	Fragmenta in Acta apostolica	work	1431	1432	body-only	yes		ordo-only	
+77	PAULUS EMESENUS EPISCOPUS	Libellus (confessio fidei, Cyrillo Alexandrino oblatus)	work	1433	1444	elenchus-garbled	unknown			
+77	PAULUS EMESENUS EPISCOPUS	Homilia (habita in magna Alexandriae ecclesia, de nativitate Domini)	work	1433	1444	agree	yes			
+77	ACACIUS BERRHOEENSIS EPISCOPUS	Epistolae	work	1445	1446	agree	yes			
+77	ACACIUS BERRHOEENSIS EPISCOPUS	Confessio fidei	work	1447	1449	agree	unknown			
+77	JOANNES ANTIOCHENUS EPISCOPUS	Epistolae	work	1450	1462	agree	yes	6		
+77	MEMNON EPHESINUS EPISCOPUS	Epistola ad clerum Constantinopolitanum	work	1463	1466	agree	yes			
+77	ACACIUS MELITENES EPISCOPUS	Homilia Ephesi habita	work	1467	1470	agree	yes			
+77	ACACIUS MELITENES EPISCOPUS	Epistola(e)	work	1471	1473	agree	unknown			
+77	RABBULAS EDESSENUS EPISCOPUS	Epistola ad Cyrillum	work	1474	1481	agree	unknown			
+77	RABBULAS EDESSENUS EPISCOPUS	Canones	work	1474	1481	elenchus-garbled	latin-only			
+77	FIRMUS CAESAREAE CAPPADOCIAE EPISCOPUS	Epistolae XLV	work	1482	1514	agree	yes	45		
+77	AMPHILOCHIUS SIDENUS EPISCOPUS	Fragmentum	work	1515	1530	agree	yes			
+77	S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS	Operum S. Cyrilli Ordo novus cum veteri collatus et vice versa	editorial	1531	end	elenchus-garbled	latin-only			
+78	S. ISIDORUS PELUSIOTA	De Isidori Pelusiotae vita, scriptis et doctrina commentatio historica theologica (Hermannus Agatho Niemeyerus)	editorial	9	102	agree	latin-only	4		
+78	S. ISIDORUS PELUSIOTA	Prolegomena editioni Parisinae Epistolarum S. Isidori praefixa	editorial	103	118	agree	latin-only			
+78	S. ISIDORUS PELUSIOTA	Argumenta Epistolarum S. Isidori	editorial	119	177	agree	latin-only			
+78	S. ISIDORUS PELUSIOTA	Petri Possini Praefatio ad Lectorem philisidorum	editorial	178	1678	agree	latin-only			
+78	S. ISIDORUS PELUSIOTA	S. Isidori Epistolae (libri quinque)	work	178	1678	agree	yes	5		
+78	S. ISIDORUS PELUSIOTA	Index eorum ad quos scripsit Isidorus	editorial	1701	end	body-only	latin-only			
+78	S. ZOSIMUS ABBAS	Alloquia ex Petri Possini Thesauro ascetico	work	1679	1700	agree	yes			
+79	S. NILUS ABBAS	Epistolarum libri quatuor (ex editione Leonis Allatii cum Petri Possini recensione collata)	work	57	580	body-only	yes			
+79	S. NILUS ABBAS	Narrationes de caede monachorum in monte Sina (ex editione Petri Possini)	work	581	694	agree	yes			
+79	S. NILUS ABBAS	Oratio in Albianum (ex ejusdem editione)	work	695	718	agree	yes			
+79	S. NILUS ABBAS	Liber de monastica exercitatione (Opuscula a Josepho Maria Suaresio primum edita)	work	719	810	elenchus-garbled	yes			
+79	S. NILUS ABBAS	Peristeria seu Tractatus de virtutibus excolendis et vitiis fugiendis	work	811	964	agree	yes			
+79	S. NILUS ABBAS	Tractatus de paupertate voluntaria (ad Magnam)	work	965	1061	body-only	yes			
+79	S. NILUS ABBAS	De monachorum praestantia	work	1062	1093	agree	yes			
+79	S. NILUS ABBAS	Tractatus ad Eulogium monachum	work	1094	1139	agree	yes			
+79	S. NILUS ABBAS	De vitiis quae opposita sunt virtutibus	work	1140	1145	elenchus-garbled	yes			
+79	S. NILUS ABBAS	De octo spiritibus malitiae	work	1146	1164	agree	yes			
+79	S. NILUS ABBAS	De oratione	work	1165	1199	agree	yes			
+79	S. NILUS ABBAS	De malignis cogitationibus	work	1200	1234	elenchus-garbled	yes			
+79	S. NILUS ABBAS	Institutio ad monachos	work	1235	1238	elenchus-garbled	yes			
+79	S. NILUS ABBAS	Sententiae	work	1239	1248	elenchus-garbled	yes			
+79	S. NILUS ABBAS	Capita paraenetica (ex Auctario Frontonis Ducaei)	work	1249	1262	elenchus-garbled	yes			
+79	S. NILUS ABBAS	Sermo in illud Evangelii: Nunc qui habet sacculum, tollat, similiter et peram, etc.	work	1263	1278	agree	yes			
+79	S. NILUS ABBAS	Tractatus moralis	work	1279	1284	elenchus-garbled	yes			
+79	S. NILUS ABBAS	De tentatione monachi Pachon (Diegesis / Narratio S. P. N. Nili de Pachon)	work	1311	1314	body-only	yes			
+79	S. NILUS ABBAS	Epicteti Manuale	work	1285	1310	elenchus-garbled	yes			
+79	S. NILUS ABBAS	Jos. Mariae Suaresii Dissertatio de operibus S. Nili	editorial	1315	1366	body-only	latin-only			
+79	S. NILUS ABBAS	Ejusdem liber chronologicus de vita S. Nili	editorial	1367	1435	elenchus-garbled	latin-only			
+79	S. NILUS ABBAS	De octo vitiosis cogitationibus (ex editione J.-B. Cotelerii)	work	1436	1470	elenchus-garbled	yes			
+79	S. NILUS ABBAS	Sermonum et homiliarum fragmenta ex Photio	work	1490	end	elenchus-garbled	yes			
+79	HYPERECHIUS ABBAS	Hyperechii abbatis capitula adhortatoria ad monachos (ex editione Francisci Combefisii)	work	1471	1489	elenchus-garbled	yes			
+82	THEODORETUS, CYRENSIS EPISCOPUS	Commentarius in omnes sancti Pauli Epistolas	work	35	878	elenchus-garbled	yes			
+82	THEODORETUS, CYRENSIS EPISCOPUS	Historia ecclesiastica	work	879	1278	agree	yes			
+82	THEODORETUS, CYRENSIS EPISCOPUS	Historia religiosa	work	1279	1496	agree	yes			
+82	THEODORETUS, CYRENSIS EPISCOPUS	Oratio de divina et sancta charitate	work	1497	1520	agree	yes			
+82	THEODORETUS, CYRENSIS EPISCOPUS	Henrici Valesii notae ad Historiam ecclesiasticam Theodoreti	editorial	1521	end	agree	latin-only			
+83	THEODORETUS CYRENSIS EPISCOPUS	Eranistes seu Polymorphus	work	27	317	elenchus-garbled	yes			
+83	THEODORETUS CYRENSIS EPISCOPUS	Demonstrationes per syllogismos (ex Photii cod. xlvi)	work	318	334	agree	yes			
+83	THEODORETUS CYRENSIS EPISCOPUS	Compendium haereticarum fabularum	work	335	554	elenchus-garbled	yes			
+83	THEODORETUS CYRENSIS EPISCOPUS	De Providentia (orationes decem)	work	555	774	elenchus-garbled	yes			
+83	THEODORETUS CYRENSIS EPISCOPUS	Graecarum affectionum curatio	work	775	1152	body-only	yes			
+83	THEODORETUS CYRENSIS EPISCOPUS	Libellus contra Nestorium (ad Sporacium)	work	1153	1166	elenchus-garbled	yes			
+83	THEODORETUS CYRENSIS EPISCOPUS	De Trinitate	work	1167	1170	agree	latin-only			
+83	THEODORETUS CYRENSIS EPISCOPUS	Epistolae	work	1171	end	elenchus-garbled	yes			
+84	THEODORETUS CYRENSIS EPISCOPUS	Joannis Garnerii Auctarium ad Opera Theodoreti	work	19	88	agree	yes			
+84	THEODORETUS CYRENSIS EPISCOPUS	Ejusdem dissertatio prima, de vita Theodoreti	editorial	89	197	agree	latin-only			
+84	THEODORETUS CYRENSIS EPISCOPUS	Dissertatio II, de libris Theodoreti (cum appendice de dialogis adv. Arianos, Macedonianos, etc.)	editorial	198	393	agree	latin-only			
+84	THEODORETUS CYRENSIS EPISCOPUS	Dissertatio III, de fide Theodoreti	editorial	394	455	agree	latin-only			
+84	THEODORETUS CYRENSIS EPISCOPUS	Dissertatio IV, de quinta synodo generali	editorial	456	549	agree	latin-only			
+84	THEODORETUS CYRENSIS EPISCOPUS	Dissertatio V, de Theodoreti et Orientalium causa (with Synodicon adversus Tragoediam Irenaei, ex ed. Mansi)	editorial	550	end	agree	latin-only			
+84	THEODORETUS CYRENSIS EPISCOPUS	De Trinitate Dialogi VII (Athanasio a quibusdam, ab aliis Theodoreto ascripti)	crossref			unlocated	unknown		ordo-only	407-491 (Athanasii Opera, tom. IV of Migne's edition; PG volume not stated)
+84	THEODORETUS CYRENSIS EPISCOPUS	Eutherii Tyanensis Sermones	crossref			unlocated	unknown		ordo-only	1337 (body stub) / 1557 (Ordo)
+85	BASILIUS SELEUCIENSIS EPISCOPUS	Orationes XL (ex editione Claudii Dausqueii)	work	27	461	agree	yes	40		
+85	BASILIUS SELEUCIENSIS EPISCOPUS	Oratio in laudem S. Stephani protomartyris (ex editione Francisci Combefisii)	work	462	473	elenchus-garbled	yes			
+85	BASILIUS SELEUCIENSIS EPISCOPUS	De vita et miraculis beatae Theclae virginis libri duo	work	474	626	agree	yes			
+85	BASILIUS SELEUCIENSIS EPISCOPUS	Scholia in S. Gregorium Nazianzenum (edita inter opera S. Gregorii)	crossref			body-only	unknown			
+85	EUTHALIUS DIACONUS	Elenchus Actuum apostolorum	work	627	665	agree	yes			
+85	EUTHALIUS DIACONUS	Elenchus septem Epistolarum catholicarum	work	666	693	agree	yes			
+85	EUTHALIUS DIACONUS	Elenchus Epistolarum S. Pauli	work	694	790	agree	yes			
+85	JOANNES CARPATHIUS	Capitula adhortatoria ad monachos in India constitutos	work	791	830	elenchus-garbled	yes			
+85	EUDOCIA IMPERATRIX AUGUSTA	Carmen de S. Cypriano Antiocheno	work	831	871	agree	yes			
+85	AENEAS GAZAEUS	Theophrastus, sive Dialogus de animarum immortalitate et corporum resurrectione	work	872	1010	agree	yes			
+85	ZACHARIAS MITYLENES EPISCOPUS	Disputatio de mundi opificio	work	1011	1142	agree	yes			
+85	ZACHARIAS MITYLENES EPISCOPUS	Contra Manichaeos (Disputatio contra ea quae de duobus principiis a Manichaeo quodam scripta)	work	1143	1145	agree	latin-only			
+85	ZACHARIAS MITYLENES EPISCOPUS	Fragmenta historica	work	1146	1185	agree	latin-only			
+85	GELASIUS CYZICENUS	Historia concilii Niceni	work	1186	1358	agree	yes			
+85	THEOTIMUS JUNIOR TOMITANUS EPISCOPUS	Epistola ad Leonem imp.	work	1359	1361	agree	latin-only			
+85	AMMONIUS PRESBYTER ALEXANDRINUS	Commentariorum in Vetus et Novum Testamentum fragmenta	work	1362	1610	agree	yes			
+85	ANDREAS SAMOSATENSIS	Epistolae ad synodum Ephesinam spectantes	work	1611	1613	agree	yes			
+85	GENNADIUS PATRIARCHA CP.	Epistola encyclica ad pontificem Romanum et omnes metropolitanos	work	1614	1621	agree	yes			
+85	GENNADIUS PATRIARCHA CP.	Fragmenta dogmatica	work	1622	1730	agree	yes			
+85	GENNADIUS PATRIARCHA CP.	Fragmenta commentariorum in Vetus et Novum Testamentum, ex Catenis	work	1731	1733	agree	yes			
+85	S. QUINTIANUS EPISCOPUS ASCULANUS	Epistola ad Petrum Fullonem Antiochiae episcopum	work	1734	1737	agree	yes			
+85	S. QUINTIANUS EPISCOPUS ASCULANUS	Anathematismi duodecim	work	1738	1741	agree	yes			
+85	CANDIDUS ISAURUS, historiographus Christianus	Fragmenta historica	work	1742	1762	agree	yes			
+85	ANTIPATER BOSTRENSIS EPISCOPUS	Homiliae	work	1763	1790	agree	yes			
+85	ANTIPATER BOSTRENSIS EPISCOPUS	Fragmenta	work	1791	1796	agree	yes			
+85	DALMATIUS MONACHUS	Epistolae	work	1797	1800	disagree	yes			
+85	DALMATIUS MONACHUS	Apologia	work	1801	1802	agree	yes			
+85	TIMOTHEUS BERYTENSIS EPISCOPUS	Fragmenta	work	1803	1804	agree	latin-only			
+85	EUSTATHIUS BERYTENSIS EPISCOPUS	Defensio epistolae Leonis papae contra Timotheum Aelurum	work	1803	1804	agree	latin-only			
+85	APPENDIX AD SAECULUM V	Anonymi fragmenta historica, ex editione card. Ang. Maii	work	1805	end	disagree	yes			
+88	COSMAS INDICOPLEUSTES	Topographia Christiana, sive Christianorum opinio de mundo	work	51	418	body-only	yes			
+88	CONSTANTINUS DIACONUS CP.	Laudatio omnium martyrum	work	419	528	body-only	yes			
+88	CONSTANTINUS DIACONUS CP.	Disputatio cum Photino Manichaeo (Dialexeis Photeinou Manichaiou kai Paulou Christianou)	work	529	630	body-only	yes			
+88	S. JOANNES CLIMACUS	Scala Paradisi	work	631	1162	body-only	yes			
+88	S. JOANNES CLIMACUS (JOANNES SCHOLASTICUS)	Liber ad Pastorem	work	1163	1210	body-only	yes			
+88	JOANNES RAYTHUENSIS	Scholia in Climacum (Scholia S. Joannis Raythuensis in Climacum)	work	1211	1266	body-only	yes		ordo-only	
+88	AGATHIAS MYRINAEUS	Historiarum libri quinque	work	1267	1610	body-only	yes			
+88	S. DOROTHEUS ARCHIMANDRITA	Expositiones et Doctrinae diversae	work	1611	1837	body-only	yes	22		
+88	S. DOROTHEUS ARCHIMANDRITA	Epistolae (Epistolae ad diversos)	work	1838	1846	body-only	yes			
+88	GREGORIUS ANTIOCHENUS EPISCOPUS	Oratio in mulieres unguentiferas, inque sepulturam divini corporis Domini nostri Jesu Christi	work	1847	1864	body-only	yes			
+88	GREGORIUS PRESBYTER ANTIOCHENUS	De Baptismo Christi sermones duo	work	1865	1882	body-only	yes			
+88	GREGORIUS ANTIOCHENUS EPISCOPUS	Concio ad exercitum (Oratio ad exercitum)	work	1883	1888	body-only	yes			
+88	JOANNES JEJUNATOR, PATRIARCHA CP.	Poenitentiale	work	1889	1918	body-only	yes			
+88	JOANNES JEJUNATOR, PATRIARCHA CP.	Sermones de Poenitentia et Confessione	work	1919	end	body-only	yes			
+89	S. ANASTASIUS SINAITA, ANTIOCHENUS PATRIARCHA	Viae Dux adversus Acephalos, ex editione Jacobi Gretseri	work	35	310	body-only	yes			
+89	S. ANASTASIUS SINAITA, ANTIOCHENUS PATRIARCHA	Quaestiones et Responsiones centum quinquaginta quatuor (Interrogationes et responsiones de diversis capitibus), ex ejusdem editione	work	311	825	body-only	yes			
+89	S. ANASTASIUS SINAITA, ANTIOCHENUS PATRIARCHA	Oratio de sacra Synaxi, et de non judicando, deque injuriarum oblivione, ex editione Francisci Combefisii	work	826	850	body-only	yes			
+89	S. ANASTASIUS SINAITA, ANTIOCHENUS PATRIARCHA	Anagogicarum contemplationum in Hexaemeron ad Theophilum libri undecim, Latine, incerto interprete, ex Bibliotheca Patrum Lugdunensi	work	851	1050	body-only	latin-only	11		
+89	S. ANASTASIUS SINAITA, ANTIOCHENUS PATRIARCHA	Anagogicarum contemplationum in Hexaemeron liber duodecimus, Graece et Latine, ex recensione Petri Allixii, interprete Andrea Dacerio	work	1051	1077	body-only	yes			
+89	S. ANASTASIUS SINAITA, ANTIOCHENUS PATRIARCHA	Oratio in psalmum VI, ex Henrici Canisii Thesauro	work	1078	1114	body-only	yes			
+89	S. ANASTASIUS SINAITA, ANTIOCHENUS PATRIARCHA	Oratio altera in dictum psalmum VI ex alio codice	work	1115	1142	body-only	yes			
+89	S. ANASTASIUS SINAITA, ANTIOCHENUS PATRIARCHA	Ex sermone in illud, Secundum imaginem, fragmentum, juxta editionem card. Angeli Maii	work	1143	1150	body-only	yes			
+89	S. ANASTASIUS SINAITA, ANTIOCHENUS PATRIARCHA	Sermo tertius, ex editione Jos.-Mariae Bandinii, quem lege in previo Monito	work	1151	1178	body-only	yes			
+89	S. ANASTASIUS SINAITA, ANTIOCHENUS PATRIARCHA	Contra Arianos fragmenta, ex Collectione Vaticana card. Maii (Relationes impurarum impiarumque Arii sententiarum contra Monophysitas)	work	1179	1190	body-only	yes			
+89	S. ANASTASIUS SINAITA, ANTIOCHENUS PATRIARCHA	Sermo in defunctos, ex editione Christiani-Friderici Matthaei, cum interpretatione nostra	work	1191	1202	body-only	yes			
+89	S. ANASTASIUS SINAITA, ANTIOCHENUS PATRIARCHA	Disputatio adversus Judaeos	work	1203	1281	body-only	yes	4		
+89	S. ANASTASIUS SINAITA, ANTIOCHENUS PATRIARCHA	Fragmenta (De operationibus; In illud: Creavit Deus secundum imaginem; In Evangelium S. Lucae; alia)	work	1282	1309	body-only	yes		ordo-only	
+89	ANASTASIUS I ANTIOCHENUS PATRIARCHA	Orationes quinque de rectis dogmatibus, Latine, interprete Francisco Turriano	work	1310	1361	body-only	latin-only	5		
+89	ANASTASIUS I ANTIOCHENUS PATRIARCHA	Sermones quatuor, interprete Francisco Combefisio, ex editione Andreae Gallandii	work	1362	1398	body-only	yes	4		
+89	ANASTASIUS I ANTIOCHENUS PATRIARCHA	Explicatio fidei orthodoxae compendiaria (Ekthesis syntomos tes orthodoxou pisteos)	work	1399	1404	body-only	yes		ordo-only	
+89	ANASTASIUS I ANTIOCHENUS PATRIARCHA	Fragmenta (I. Fragmentum de Sabbato; II. Fragmentum epistolae ad Sergium)	work	1405	1414	body-only	latin-only		ordo-only	
+89	ANASTASIUS ABBAS S. EUTHYMII	Epistola ad monachos apud Calarim constitutos	crossref	1410		body-only	unknown			
+89	ANASTASIUS IV ANTIOCHENUS PATRIARCHA	(De hoc Anastasio ... vide Fabricium in Anastasio primo, hujus voluminis col. 1295) [no work]	crossref	1410		body-only	latin-only			89 1295
+89	ANTIOCHUS LAURAE S. SABAE MONACHUS	Pandectes Scripturae sacrae, ex Ducaei Supplemento	work	1415	1848	body-only	yes			
+89	ANTIOCHUS LAURAE S. SABAE MONACHUS	Exomologesis	work	1849	end	body-only	yes			
+92	CHRONICON PASCHALE	Caroli Du Fresnii-Du Cangii Epistola nuncupatoria ad Ludovicum Magnum	editorial	9	12	agree	latin-only			
+92	CHRONICON PASCHALE	Ejusdem Praefatio generalis	editorial	13	58	agree	latin-only			
+92	CHRONICON PASCHALE	Analysis chronologica ad Chronicon Paschale	editorial	59	66	agree	latin-only			
+92	CHRONICON PASCHALE	Ludovici Dindorfii Praefatio in novam recensionem textus Graeci juxta exemplar Vaticanum	editorial	67	69	agree	latin-only			
+92	CHRONICON PASCHALE	Chronicon Paschale	work	70	1029	agree	yes			
+92	CHRONICON PASCHALE	Selecta quaedam ad illustrationem Chronici Paschalis	editorial	1030	1158	agree	yes			
+92	GEORGIUS PISIDA, DIACONUS CONSTANTINOPOLITANUS	Jos. Mariae Quercii Praefatio in omnia Pisidae scripta	editorial	1159	1194	elenchus-garbled	latin-only			
+92	GEORGIUS PISIDA, DIACONUS CONSTANTINOPOLITANUS	Imm. Bekkeri Praefatio in Pisidae scripta historica novissimae Collectionis Byzantinae recensioni inserta	editorial	1195	1197	agree	latin-only			
+92	GEORGIUS PISIDA, DIACONUS CONSTANTINOPOLITANUS	De Heraclii Expeditione Persica	work	1198	1262	agree	yes			
+92	GEORGIUS PISIDA, DIACONUS CONSTANTINOPOLITANUS	Bellum Avaricum	work	1263	1297	agree	yes			
+92	GEORGIUS PISIDA, DIACONUS CONSTANTINOPOLITANUS	Heraclias	work	1298	1334	agree	yes			
+92	GEORGIUS PISIDA, DIACONUS CONSTANTINOPOLITANUS	Hymnus Acathistus	work	1335	1372	agree	yes			
+92	GEORGIUS PISIDA, DIACONUS CONSTANTINOPOLITANUS	In sanctam Resurrectionem	work	1373	1425	agree	yes			
+92	GEORGIUS PISIDA, DIACONUS CONSTANTINOPOLITANUS	Hexaemeron	work	1426	1582	agree	yes			
+92	GEORGIUS PISIDA, DIACONUS CONSTANTINOPOLITANUS	De vanitate vitae	work	1583	1621	agree	yes			
+92	GEORGIUS PISIDA, DIACONUS CONSTANTINOPOLITANUS	Contra Severum Antiochenum	work	1622	1678	agree	yes			
+92	GEORGIUS PISIDA, DIACONUS CONSTANTINOPOLITANUS	Vita S. Anastasii martyris	work	1679	1730	agree	yes			
+92	GEORGIUS PISIDA, DIACONUS CONSTANTINOPOLITANUS	Senariorum fragmenta	work	1731	1754	agree	yes			
+92	GEORGIUS PISIDA, DIACONUS CONSTANTINOPOLITANUS	Indices	editorial	1755	end	agree	unknown			
+93	OLYMPIODORUS DIACONUS ALEXANDRINUS	Commentarius in Job	work	13	409	elenchus-garbled	yes			
+93	OLYMPIODORUS DIACONUS ALEXANDRINUS	Commentarius in Proverbia	work	410	417	elenchus-garbled	latin-only			
+93	OLYMPIODORUS DIACONUS ALEXANDRINUS	Commentarius in Ecclesiasten	work	418	626	elenchus-garbled	yes			
+93	OLYMPIODORUS DIACONUS ALEXANDRINUS	Commentarius in Jeremiam	work	627	725	agree	yes			
+93	OLYMPIODORUS DIACONUS ALEXANDRINUS	Commentarius in Lamentationes Jeremiae	work	726	761	elenchus-garbled	yes			
+93	OLYMPIODORUS DIACONUS ALEXANDRINUS	Commentarius in librum Baruch	work	762	773	elenchus-garbled	yes			
+93	OLYMPIODORUS DIACONUS ALEXANDRINUS	Commentarius in Epistolam Jeremiae	work	774	778	elenchus-garbled	yes			
+93	OLYMPIODORUS DIACONUS ALEXANDRINUS	Commentarius in Lucam	work	779	786	elenchus-garbled	yes			
+93	HESYCHIUS PRESBYTER HIEROSOLYMITANUS	Commentarius in Leviticum	work	787	1178	elenchus-garbled	latin-only	8		
+93	HESYCHIUS PRESBYTER HIEROSOLYMITANUS	Fragmenta in Psalmos	work	1179	1338	agree	yes			
+93	HESYCHIUS PRESBYTER HIEROSOLYMITANUS	Fragmenta in XII prophetas minores	work	1339	1369	agree	yes			
+93	HESYCHIUS PRESBYTER HIEROSOLYMITANUS	Fragmenta in Isaiam	work	1370	1385	agree	yes			
+93	HESYCHIUS PRESBYTER HIEROSOLYMITANUS	Fragmenta in Ezechielem	work	1386	1386	agree	latin-only			
+93	HESYCHIUS PRESBYTER HIEROSOLYMITANUS	Fragmenta in Danielem	work	1387	1389	agree	yes			
+93	HESYCHIUS PRESBYTER HIEROSOLYMITANUS	Fragmenta in Acta Apostolorum	work	1387	1389	agree	yes			
+93	HESYCHIUS PRESBYTER HIEROSOLYMITANUS	Fragmenta in Epistolam S. Jacobi	work	1390	1390	agree	yes			
+93	HESYCHIUS PRESBYTER HIEROSOLYMITANUS	Fragmenta in Epistolam I S. Petri	work	1390	1390	agree	yes			
+93	HESYCHIUS PRESBYTER HIEROSOLYMITANUS	Fragmenta in Epistolam S. Judae	work	1391	1449	agree	yes			
+93	HESYCHIUS PRESBYTER HIEROSOLYMITANUS	Quaestiones et solutiones variae	work	1391	1449	agree	yes			
+93	HESYCHIUS PRESBYTER HIEROSOLYMITANUS	Sermones	work	1450	1478	agree	yes	7		
+93	HESYCHIUS PRESBYTER HIEROSOLYMITANUS	De temperantia et virtute	work	1479	1545	agree	yes	2	ordo-only	
+93	HESYCHIUS PRESBYTER HIEROSOLYMITANUS	Martyrium S. Longini centurionis	work	1546	1565	agree	yes			
+93	LEONTIUS EPISCOPUS NEAPOLEOS IN CYPRO	Sermones	work	1566	1612	agree	yes	3		
+93	LEONTIUS EPISCOPUS NEAPOLEOS IN CYPRO	Vita S. Joannis Eleemosynarii	work	1613	1670	agree	latin-only			
+93	LEONTIUS EPISCOPUS NEAPOLEOS IN CYPRO	Vita S. Symeonis Sali, confessoris	work	1671	1746	disagree	yes			
+93	LEONTIUS EPISCOPUS NEAPOLEOS IN CYPRO	Leontius Damascenus: Excerpta	work	1747	end	agree	unknown		ordo-only	
+94	S. JOANNES DAMASCENUS	Notitia	editorial	9	65	body-only	latin-only			
+94	S. JOANNES DAMASCENUS	Praefationes	editorial	66	117	body-only	latin-only			
+94	S. JOANNES DAMASCENUS	Prolegomena Leonis Allatii	editorial	118	193	body-only	latin-only			
+94	S. JOANNES DAMASCENUS	Dissertationes Damascenicae septem	editorial	194	520	body-only	latin-only	7		
+94	S. JOANNES DAMASCENUS	Dialectica	work	521	677	body-only	yes			
+94	S. JOANNES DAMASCENUS	De Haeresibus liber	work	678	789	body-only	yes			
+94	S. JOANNES DAMASCENUS	Expositio Fidei orthodoxae	work	790	1226	body-only	yes			
+94	S. JOANNES DAMASCENUS	Pro sacris Imaginibus Orationes tres	work	1227	1420	body-only	yes	3		
+94	S. JOANNES DAMASCENUS	De recta Sententia liber	work	1421	1432	body-only	yes			
+94	S. JOANNES DAMASCENUS	Tractatus contra Jacobitas	work	1433	1504	body-only	yes			
+94	S. JOANNES DAMASCENUS	Dialogus contra Manichaeos	work	1505	1584	body-only	yes			
+94	S. JOANNES DAMASCENUS	Disceptatio Christiani et Saraceni	work	1585	1594	body-only	yes			
+94	S. JOANNES DAMASCENUS	Opusculi de Draconibus et Strygibus fragmentum	work	1595	end	body-only	yes			
+95	S. JOANNES DAMASCENUS	De sancta Trinitate	work	9	21	body-only	yes			
+95	S. JOANNES DAMASCENUS	De hymno trisagio (Epistola ad Jordanem archimandritam)	work	22	62	body-only	yes			
+95	S. JOANNES DAMASCENUS	De sacris jejuniis	work	63	78	body-only	yes			
+95	S. JOANNES DAMASCENUS	De octo spiritibus nequitiae	work	79	84	body-only	yes			
+95	S. JOANNES DAMASCENUS	De virtutibus et vitiis	work	85	98	body-only	yes			
+95	S. JOANNES DAMASCENUS	Institutio elementaris ad dogmata	work	99	110	body-only	yes			
+95	S. JOANNES DAMASCENUS	De natura composita contra Acephalos	work	111	126	body-only	yes			
+95	S. JOANNES DAMASCENUS	De duabus in Christo voluntatibus	work	127	186	body-only	yes			
+95	S. JOANNES DAMASCENUS	Dissertatio adversus Nestorianorum haeresim	work	187	225	body-only	yes			
+95	S. JOANNES DAMASCENUS	Fragmenta	work	226	240	body-only	yes			
+95	S. JOANNES DAMASCENUS	"Epistola de hoc, ""Quid est homo?"""	work	243	244	body-only	yes			
+95	S. JOANNES DAMASCENUS	Canon paschalis	work	241	242	body-only	yes			
+95	S. JOANNES DAMASCENUS	Oratio de his qui in fide dormierunt	work	245	280	body-only	yes			
+95	S. JOANNES DAMASCENUS	Epistola de confessione	work	281	309	body-only	yes			
+95	S. JOANNES DAMASCENUS	De sacris imaginibus adversus Constantinum Cabalinum	work	310	345	body-only	yes			
+95	S. JOANNES DAMASCENUS	Epistola de sacris imaginibus, ad Theophilum imp.	work	346	386	body-only	yes			
+95	S. JOANNES DAMASCENUS	De Azymis	work	387	400	body-only	yes			
+95	S. JOANNES DAMASCENUS	De corpore et sanguine Christi (Epistola ad Zachariam episcopum Doarorum, with homilia)	work	401	412	body-only	yes			
+95	S. JOANNES DAMASCENUS	Fragmenta	work	413	416	body-only	yes			
+95	S. JOANNES DAMASCENUS	Declaratio fidei (Expositio et declaratio fidei)	work	417	438	body-only	yes			
+95	S. JOANNES DAMASCENUS	Expositio in Epistolas Pauli	work	439	1040	body-only	yes	14		
+95	S. JOANNES DAMASCENUS	Sacra Parallela	work	1041	end	body-only	yes			
+96	S. JOANNES DAMASCENUS	Sacra Parallela (Continuatio)	work	9	440	body-only	yes			
+96	S. JOANNES DAMASCENUS	Excerpta ex Parallelis Rupefucaldinis	work	441	540	body-only	yes			
+96	S. JOANNES DAMASCENUS	Homiliae	work	541	815	body-only	yes			
+96	S. JOANNES DAMASCENUS	Precationes tres	work	816	816	body-only	yes			
+96	S. JOANNES DAMASCENUS	Carmina et Cantica	work	817	856	body-only	yes	7		
+96	S. JOANNES DAMASCENUS	Vita Barlaam et Joasaph	work	857	1250	body-only	yes			
+96	S. JOANNES DAMASCENUS	S. Artemii Passio	work	1251	1318	body-only	yes			
+96	S. JOANNES DAMASCENUS	Joannis Orthodoxi Disputatio cum Manichaeo	work	1319	1334	body-only	yes			
+96	S. JOANNES DAMASCENUS	Disputatio Saraceni et Christiani	work	1335	1347	body-only	yes			
+96	S. JOANNES DAMASCENUS	Liber adversus Iconoclastas (Joannis Patriarchae Hierosolymitani opusculum adversus Iconoclastas)	work	1348	1362	body-only	yes			
+96	S. JOANNES DAMASCENUS	Hymni	work	1363	1406	body-only	yes	8		
+96	S. JOANNES DAMASCENUS	Fragmenta in S. Matthaeum	work	1407	1414	body-only	yes			
+96	JOANNES CP. PATRIARCHA	Epistola ad Constantinum papam	work	1415	1434	body-only	yes			
+96	JOANNES NICAENUS ARCHIEPISCOPUS	De Nativitate Domini sermo	work	1435	1458	body-only	yes			
+96	JOANNES EUBOEENSIS	Sermo in Conceptionem Sanctissimae Virginis Deiparae	work	1459	1500	elenchus-garbled	yes			
+96	JOANNES EUBOEENSIS	Sermo in SS. Innocentes et in Rachel	work	1501	end	agree	yes			
+97	JOANNES MALALAS CHRONOGRAPHUS BYZANTINUS	Ludovici Dindorfii Praefatio ex edit. novissima Bonnensi	editorial	9	17	body-only	latin-only			
+97	JOANNES MALALAS CHRONOGRAPHUS BYZANTINUS	Humfredi Hodii Prolegomena editioni Oxoniensi praefixa	editorial	18	60	body-only	latin-only			
+97	JOANNES MALALAS CHRONOGRAPHUS BYZANTINUS	Joannis Malalae Chronographia ex editione Bonnensi, additis Edm. Chilmeadi et Humfredi Hodii notis	work	61	710	body-only	yes			
+97	JOANNES MALALAS CHRONOGRAPHUS BYZANTINUS	Richardi Bentleii Epistola ad Joannem Millium de Joannis Malalae Chronographia	work	711	805	body-only	latin-only			
+97	S. ANDREAS CRETENSIS ARCHIEPISCOPUS	Homiliae XXI, ex editione Gallandii et Francisci Combefisii collectae et juxta ordinem analogicum dispositae (Orationes I-XXI)	work	806	1301	body-only	yes			
+97	S. ANDREAS CRETENSIS ARCHIEPISCOPUS	De imaginibus (De sanctarum imaginum veneratione)	work	1302	1305	body-only	yes			
+97	S. ANDREAS CRETENSIS ARCHIEPISCOPUS	Computus paschalis (memoratur tantum; exstat in append. ad Eusebii Pamphili Chronicon tomo XIX editum)	crossref	1305		body-only	unknown			19
+97	S. ANDREAS CRETENSIS ARCHIEPISCOPUS	Canones et Triodia	work	1306	1432	body-only	yes			
+97	S. ANDREAS CRETENSIS ARCHIEPISCOPUS	Idiomela	work	1433	1436	body-only	yes			
+97	S. ANDREAS CRETENSIS ARCHIEPISCOPUS	Iambi ad Agathonem	work	1437	1460	body-only	yes			
+97	ELIAS CRETENSIS METROPOLITA	Scholia in S. Gregorii Nazianzeni Orationes (Commentarii in Orationes XIX; memorantur tantum, exstant tomo XXXVI)	crossref	1443		body-only	unknown			36 131-909
+97	THEODORUS ABUCARA CARUM EPISCOPUS	Opuscula ascetica (Contra haereticos, Judaeos et Saracenos varia opuscula), ex editione Jacobi Gretseri	work	1461	1609	body-only	yes			
+97	THEODORUS ABUCARA CARUM EPISCOPUS	Fragmentum de Incarnatione, ex Chronico Syriaco Dionysii Telmarensis (ed. Ang. Mai)	work	1610	end	body-only	latin-only		ordo-only	
+98	S. GERMANUS ARCHIEPISCOPUS CP.	Prolegomena: Notitia duplex; S. Germani Vita auctore Godefrido Henschenio in Actis SS. Bolland.	editorial	9	38	body-only	latin-only			
+98	S. GERMANUS ARCHIEPISCOPUS CP.	De synodis et haeresibus (Narratio de sanctis synodis et de subortis haeresibus), ex Spicilegio card. Angeli Maii	work	39	88	body-only	yes			
+98	S. GERMANUS ARCHIEPISCOPUS CP.	De vitae termino, ex Bibliotheca nova Patrum	work	89	134	body-only	yes			
+98	S. GERMANUS ARCHIEPISCOPUS CP.	Epistola Graecorum ad Armenios (pro decretis concilii Chalcedonensis)	work	135	146	body-only	latin-only		ordo-only	
+98	S. GERMANUS ARCHIEPISCOPUS CP.	Epistolae dogmaticae, ex eadem Bibliotheca et Conciliis	work	147	220	body-only	yes			
+98	S. GERMANUS ARCHIEPISCOPUS CP.	Orationes	work	221	382	body-only	yes			
+98	S. GERMANUS ARCHIEPISCOPUS CP.	Rerum ecclesiasticarum contemplatio	work	383	453	body-only	yes			
+98	S. GERMANUS ARCHIEPISCOPUS CP.	Hymnus in sanctam Dei Genitricem, ex Danielis Thesauro hymnologico	work	454	458	body-only	yes			
+98	COSMAS HIEROSOLYMITANUS	Hymni	work	459	548	body-only	yes			
+98	COSMAS HIEROSOLYMITANUS	Scholia in Gregorii Nazianzeni Carmina (memorantur tantum, ut tomo XXXVIII jam edita)	crossref	525		agree	unknown			38
+98	S. GREGORIUS II AGRIGENTINUS EPISCOPUS	Explanationis in Ecclesiasten libri X, ex editione Stephani Antonii Morcelli	work	739	1227	body-only	yes			
+98	LEONTIUS PRESBYTER MONACHUS	Vita S. Gregorii Agrigentini (Enarratio vitae ac miraculorum)	work	549	738	body-only	yes		ordo-only	
+98	ANONYMUS BECUCCIANUS	Dogmata orthodoxa (Dogmata catholica SS. Apostolorum), ex Bibliotheca Gallandii	work	1228	1242	agree	yes			
+98	PANTALEON DIACONUS CP.	Orationes, ex Frontonis Ducaei Supplemento ad Bibliothecam Patrum	work	1243	1272	agree	yes			
+98	ADRIANUS MONACHUS	Isagoge ad sacras Scripturas	work	1273	1312	agree	yes			
+98	EPIPHANIUS CATANENSIS DIACONUS	Sermo laudatorius in synodo Nicaena II	work	1313	1332	agree	yes			
+98	PACHOMIUS MONACHUS	De divinarum Scripturarum utilitate	work	1333	1358	agree	yes			
+98	PACHOMIUS MONACHUS	De Cartanitis haereticis	work	1359	1362	agree	yes			
+98	PACHOMIUS MONACHUS	Prologus in Grammaticam	work	1363	1368	agree	yes			
+98	PHILOTHEUS MONACHUS	Ascetica, ex codice Nanian.	work	1369	1384	agree	yes			
+98	IGNATIUS EPISCOPUS (Nicaenus)	Vita S. Tarasii patriarchae CP. (Latine reddita a Gentiano Herveto)	work	1385	1422	body-only	latin-only		ordo-only	
+98	S. TARASIUS ARCHIEPISCOPUS CP.	Apologeticus ad populum, die qua intimaverunt imperantes Irene et Constantinus populis ut fieret patriarcha	work	1423	1426	agree	yes			
+98	S. TARASIUS ARCHIEPISCOPUS CP.	Epistolae	work	1427	1430	agree	yes			
+98	S. TARASIUS ARCHIEPISCOPUS CP.	Oratio in SS. Deiparae praesentationem in templo	work	1431	end	agree	yes			
+99	S. THEODORUS STUDITA	Prolegomena (7 pieces: Notitiae, Praefationes, Veterum testimonia, Vita S. Theodori a Sirmondo edita, Vita altera ex cod. Vaticano a Maio excerpta)	editorial	9	320	agree	yes	7		
+99	S. THEODORUS STUDITA	Antirrhetici tres adversus Iconomachos, ex editione Jacobi Sirmondi	work	321	434	agree	yes	3		
+99	S. THEODORUS STUDITA	Refutatio carminum Joannis, Ignatii, Sergii et Stephani, Iconomachorum, ex ejusdem editione	work	435	477	agree	yes			
+99	S. THEODORUS STUDITA	Quaestiones Iconomachis propositae, ex eodem	work	478	485	elenchus-garbled	yes			
+99	S. THEODORUS STUDITA	Adversus Iconomachos capita septem, ex eodem	work	486	497	agree	yes			
+99	S. THEODORUS STUDITA	Oratio pro sacris imaginibus (title garbled in the Elenchus OCR as 'pecu pro sacris imaginibus')	crossref	498		body-only	unknown			99 115 (Elenchus as read); body stub reads 175
+99	S. THEODORUS STUDITA	Epistola ad Theophilum imp. de sacris imaginibus	crossref	498		body-only	unknown			95 345
+99	S. THEODORUS STUDITA	Epistola ad Platonem archimandritam de cultu sacrarum imaginum, ex Sirmondo	work	498	504	agree	yes			
+99	S. THEODORUS STUDITA	Sermones catechetici, Latine, ex editione Joannis Livineii	work	505	686	agree	latin-only	123		
+99	S. THEODORUS STUDITA	Oratio I. In die Dominica SS. Patrum. De abstinentia. Edidit Joan. Alb. Fabricius in Bibl. Gr.	work	687	690	elenchus-garbled	yes			
+99	S. THEODORUS STUDITA	Oratio II. In adorationem sanctae crucis, ex editione Gretseri	work	691	698	agree	yes			
+99	S. THEODORUS STUDITA	Oratio III. In vigiliam Luminum, ex Bibliotheca Ang. Mai	work	699	708	agree	yes			
+99	S. THEODORUS STUDITA	Oratio IV. In diem Paschae, ex eodem	work	709	718	elenchus-garbled	yes			
+99	S. THEODORUS STUDITA	Oratio V. In dormitionem sanctae dominae nostrae Deiparae, ex eodem	work	719	729	elenchus-garbled	yes			
+99	S. THEODORUS STUDITA	Oratio VI. In coelestium ordinum coetum, ex eodem	work	730	746	agree	yes			
+99	S. THEODORUS STUDITA	Oratio VII. In nativitatem S. Joannis Baptistae, ex eodem	work	747	757	elenchus-garbled	yes			
+99	S. THEODORUS STUDITA	Oratio VIII. In decollationem S. Joannis Baptistae, ex eodem	work	758	770	disagree	yes			
+99	S. THEODORUS STUDITA	Oratio IX. Laudatio S. Joannis apostoli et evangelistae, ex eodem	work	771	790	elenchus-garbled	yes			
+99	S. THEODORUS STUDITA	Oratio X. Laudatio S. Bartholomaei apostoli, ex eodem	work	791	802	elenchus-garbled	yes			
+99	S. THEODORUS STUDITA	Oratio XI. Laudatio S. Platonis archimandritae, ex Aprili Bollandiano	work	803	848	agree	yes			
+99	S. THEODORUS STUDITA	Oratio XII. Laudatio S. Arsenii anachoretae, ex Julio Bollandiano	work	849	882	agree	yes			
+99	S. THEODORUS STUDITA	Oratio XIII. Laudatio funebris in matrem suam, ex Bibliotheca card. Mai	work	883	902	agree	yes			
+99	S. THEODORUS STUDITA	Epistolarum libri duo ex edit. Jacobi Sirmondi	work	903	1681	agree	yes	244		
+99	S. THEODORUS STUDITA	Capitula quatuor ex Petri Possini Thesauro ascetico	work	1682	1692	agree	yes			
+99	S. THEODORUS STUDITA	Scholion in S. Basilii ascetica	work			unlocated	yes			
+99	S. THEODORUS STUDITA	Explicatio Liturgiae Praesanctificatorum, ex edit. card. Aug. Mai	work			unlocated	yes			
+99	S. THEODORUS STUDITA	Catechesis chronica, ex eodem	work	1693	1704	agree	yes			
+99	S. THEODORUS STUDITA	Constitutiones Studitanae, ex eodem	work	1705	1720	elenchus-garbled	yes			
+99	S. THEODORUS STUDITA	De Confessione et pro peccatis satisfactione Canones, ex eodem	work	1721	1730	elenchus-garbled	yes			
+99	S. THEODORUS STUDITA	De quibusdam quaestionibus canones alii, ex eodem	work	1731	1732	elenchus-garbled	yes			
+99	S. THEODORUS STUDITA	Poenae monasteriales, ex eodem	work	1733	1756	elenchus-garbled	yes			
+99	S. THEODORUS STUDITA	Canon in adorationem crucis, ex Gretseri libro De cruce	work	1757	1766	elenchus-garbled	yes			
+99	S. THEODORUS STUDITA	Canon epinicius in erectione SS. imaginum, ex Annalibus Baronii	work	1767	1782	agree	yes			
+99	S. THEODORUS STUDITA	Iambi de variis argumentis, ex editione Sirmondi	work	1783	1810	disagree	yes			
+99	S. THEODORUS STUDITA	Appendix ad sermones catecheticos. Sermo LXVIII (de quo adi Livinaei Praefationem, col. 501)	work	1811	1812	elenchus-garbled	latin-only			
+99	S. THEODORUS STUDITA	S. Theodori Testamentum, ex Sirmond.	work	1813	1824	agree	yes			
+99	S. THEODORUS STUDITA	Appendix ad Opera S. Theodori Studitae: Naucratii confessoris Encyclica de obitu S. Theodori	work	1825	1848	body-only	yes			
+99	S. THEODORUS STUDITA	Incerti narratio de schismate Studitarum	work	1849	end	agree	yes			
+90	S. MAXIMUS CONFESSOR	Notitia (Fabricius); Epistola nuncupatoria; Praefatio Combefisii	editorial	1	66	body-only	latin-only			
+90	S. MAXIMUS CONFESSOR	Vita ac certamen S. Maximi	work	67	108	agree	yes			
+90	S. MAXIMUS CONFESSOR	Acta S. Maximi (Relatio motionis, etc.)	work	109	221	agree	yes			
+90	COMBEFISIUS	Notae ad Vitam et Acta; Monitum in Quaestiones ad Thalassium	editorial	222	243	agree	latin-only			
+90	S. MAXIMUS CONFESSOR	Quaestiones ad Thalassium de Scriptura sacra	work	244	784	agree	yes			
+90	S. MAXIMUS CONFESSOR	Quaestiones et dubia	work	785	855	agree	yes			
+90	S. MAXIMUS CONFESSOR	Expositio in Psalmum LIX	work	856	871	agree	yes			
+90	S. MAXIMUS CONFESSOR	Orationis Dominicae brevis expositio	work	872	911	agree	yes			
+90	S. MAXIMUS CONFESSOR	Liber asceticus	work	912	959	agree	yes			
+90	S. MAXIMUS CONFESSOR	Capita de charitate (centuriae IV)	work	960	1083	agree	yes			
+90	S. MAXIMUS CONFESSOR	Capita theologiae et oeconomiae (centuriae II)	work	1084	1176	agree	yes			
+90	S. MAXIMUS CONFESSOR	Diversa capita ad theologiam et oeconomiam spectantia (Capita quinquies centena)	work	1177	1392	body-only	yes			
+90	S. MAXIMUS CONFESSOR	Quaestiones ad Theopemptum	work	1393	1400	body-only	yes			
+90	S. MAXIMUS CONFESSOR	Capita alia	work	1401	1460	body-only	yes			
+90	S. MAXIMUS CONFESSOR	Excerptum ex opere LXIII dubiorum	work	1461	end	agree	yes			
+91	S. MAXIMUS CONFESSOR	Opuscula theologica et polemica (ad Marinum et alios)	work	9	286	agree	yes			
+91	S. MAXIMUS CONFESSOR	Disputatio cum Pyrrho	work	287	352	agree	yes			
+91	S. MAXIMUS CONFESSOR	Opusculum de anima	work	353	360	body-only	yes			
+91	S. MAXIMUS CONFESSOR	Epistulae XLV (partim communes, partim dogmaticae et polemicae)	work	361	650	body-only	yes			
+91	S. MAXIMUS CONFESSOR	De sancta Trinitate dialogi tres (memorantur tantum)	crossref	649		agree	unknown			28 1113
+91	HOESCHELIUS / MARGUNIUS	Epistolae de Mystagogia S. Maximi	editorial	651	656	body-only	yes			
+91	S. MAXIMUS CONFESSOR	Mystagogia	work	657	716	agree	yes			
+91	S. MAXIMUS CONFESSOR	Loci communes	work	717	1016	body-only	yes			
+91	S. MAXIMUS CONFESSOR	Confessio fidei Latinorum	work	1017	1026	agree	yes			
+91	OEHLER	Praefatio ad Ambiguorum librum	editorial	1027	1030	agree	latin-only			
+91	S. MAXIMUS CONFESSOR	Ambiguorum liber (SS. Dionysii et Gregorii)	work	1031	1416	agree	yes			
+91	S. MAXIMUS CONFESSOR	Hymni varii	work	1417	1426	agree	yes			
+91	THALASSIUS ABBAS	De charitate ac continentia, necnon de regimine mentis, ad Paulum presbyterum, centuriae IV	work	1427	1468	body-only	yes			
+91	THALASSIUS ABBAS	Libellus ad Theodosium imp.	work	1469	1482	body-only	yes			
+91	THEODORUS RAITHUENSIS ABBAS	De incarnatione liber	work	1483	end	agree	yes			
 100	S. NICEPHORUS CP. PATRIARCHA	Notitia ex Bibliotheca Graeca Fabricii, cum S. Nicephori operum Conspectu olim ab Anselmo Bandurio evulgato	editorial	1	36	body-only	latin-only			
 100	S. NICEPHORUS CP. PATRIARCHA	Vita S. Nicephori ex Actis Sanctorum Bollandianis	work	37	158	body-only	yes			
 100	S. NICEPHORUS CP. PATRIARCHA	Oratio de exsilio S. Nicephori et translatione reliquiarum ejus	work	159	168	body-only	latin-only			

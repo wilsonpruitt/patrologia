@@ -1,0 +1,266 @@
+{
+  "volume": 30,
+  "source": "archive.org patrologia-volumes 030_djvu.txt",
+  "listSource": "elenchus",
+  "elenchusLines": "221-261 (raw/pg-djvu/030.txt; pre-cut elenchus/030.txt was a FALLBACK to the closing Ordo, lines 95441-95502)",
+  "colMap": "cols 11-1234 (pg-colfind --stats); chain lags, so columns were read from page-number lines with --near",
+  "entries": [
+    {
+      "author": "S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS",
+      "title": "Appendix tomi I operum S. Basilii: Oratio I. De hominis structura",
+      "kind": "work",
+      "elenchusCol": "",
+      "ordoCol": "10",
+      "bodyCol": 10,
+      "bodyLine": 339,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Elenchus prints no column for this item (the detached number block covers only the last 12 titles). Section heading 'Appendix tomi I operum S. Basilii' (no column) and a MONITUM (col 9, line 305, not in the Elenchus) precede it on page 9|10. Greek (ΛΟΓΟΣ Α') and Latin side by side."
+    },
+    {
+      "author": "S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS",
+      "title": "Oratio II. De hominis structura",
+      "kind": "work",
+      "elenchusCol": "",
+      "ordoCol": "38",
+      "bodyCol": 38,
+      "bodyLine": 2300,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Elenchus prints no column for this item (the detached number block covers only the last 12 titles). Running head 'DE HOMINIS STRUCTURA ORATIO II' on page 37|38."
+    },
+    {
+      "author": "S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS",
+      "title": "Oratio III. De paradiso",
+      "kind": "work",
+      "elenchusCol": "",
+      "ordoCol": "62",
+      "bodyCol": 62,
+      "bodyLine": 4038,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Elenchus prints no column for this item (the detached number block covers only the last 12 titles). Head at the foot of page 61|62 (running head 'DE PARADISO, ORATIO III 62'; next header 63|64 follows 9 lines later)."
+    },
+    {
+      "author": "S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS",
+      "title": "Homilia in partem I psalmi xiv (memoratur tantum utpote inter genuina tomo I reposita)",
+      "kind": "crossref",
+      "elenchusCol": "",
+      "ordoCol": "14",
+      "bodyCol": 72,
+      "bodyLine": 4715,
+      "colStatus": "body-only",
+      "greek": "unknown",
+      "note": "Elenchus prints no column for this item (the detached number block covers only the last 12 titles). Only a notice: 'Hanc ut genuinam praemisimus ejusdem psalmi partis I expositioni. Vide tomum praecedentem, col. 252.' Printed on page 71|72 just before Hom. in ps. xxviii. Ordo '14' is garbled.",
+      "crossRefVolume": 29,
+      "crossRefCol": "252"
+    },
+    {
+      "author": "S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS",
+      "title": "Homilia in psalmum xxviii",
+      "kind": "work",
+      "elenchusCol": "",
+      "ordoCol": "72",
+      "bodyCol": 72,
+      "bodyLine": 4736,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Elenchus prints no column for this item (the detached number block covers only the last 12 titles). Elenchus OCR reads 'xxvi'; body head reads XXVIII (title block 'EIΣ KH' ΨΑΛΜΟΝ' at foot of page 71|72, running head 'HOMILIA IN PSALMUM XXVIII' on 73|74)."
+    },
+    {
+      "author": "S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS",
+      "title": "Homilia in psalmum xxxvi",
+      "kind": "work",
+      "elenchusCol": "",
+      "ordoCol": "82",
+      "bodyCol": 82,
+      "bodyLine": 5497,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Elenchus prints no column for this item (the detached number block covers only the last 12 titles). Elenchus and Ordo both read xxxvi; the body head and running heads read XXXVII (the homily is on Ps. 37 LXX, 'Doctrina confessionis'). Title block at the foot of page 81|82; next header 83|84 follows."
+    },
+    {
+      "author": "S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS",
+      "title": "Homilia in psalmum cxv",
+      "kind": "work",
+      "elenchusCol": "103",
+      "ordoCol": "103",
+      "bodyCol": 103,
+      "bodyLine": 7104,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Title block at the foot of page 103|104 (next header 105|106 about 107 lines later)."
+    },
+    {
+      "author": "S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS",
+      "title": "Homilia in psalmum cxxxii",
+      "kind": "work",
+      "elenchusCol": "115",
+      "ordoCol": "1415",
+      "bodyCol": 115,
+      "bodyLine": 7992,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Elenchus OCR 'cxxxi', Ordo 'CxxXII!' with column '1415' (= 115); body head reads CXXXII, on page 115|116 (headers 115, 116 just above)."
+    },
+    {
+      "author": "S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS",
+      "title": "Commentarius in Isaiam prophetam",
+      "kind": "work",
+      "elenchusCol": "118",
+      "ordoCol": "118",
+      "bodyCol": 118,
+      "bodyLine": 8213,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Title block 'EPMHNEIA ... ENARRATIO' on page 117|118; Monitum (line 8174) and Prooemium (line 8218) on the same page. Parts are from the closing Ordo only, not body-confirmed here.",
+      "parts": [
+        {
+          "title": "Monitum",
+          "ordoCol": "118",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Prooemium",
+          "ordoCol": "418",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Incipit enarratio in Isaiam",
+          "ordoCol": "131",
+          "colStatus": "ordo-only"
+        }
+      ]
+    },
+    {
+      "author": "S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS",
+      "title": "Liber de virginitate",
+      "kind": "work",
+      "elenchusCol": "670",
+      "ordoCol": "670",
+      "bodyCol": 670,
+      "bodyLine": 51342,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Page 669|670 (header '669 LIBER DE VIRGINITATE 670'); a MONITUM in librum (col 667, not in the Elenchus; Ordo 'Monitum in librum sequentem 667') precedes. Greek head 'ΠΕΡΙ ΤΗΣ ΕΝ ΠΑΡΘΕΝΙΑ ΑΛΗΘΟΥΣ ΑΦΘΟΡΙΑΣ' then Latin."
+    },
+    {
+      "author": "S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS",
+      "title": "Sermo de contubernalibus",
+      "kind": "work",
+      "elenchusCol": "812",
+      "ordoCol": "812",
+      "bodyCol": 812,
+      "bodyLine": 61587,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Page 811|812. A MONITUM in sermonem sequentem (col 810, line 61409) precedes, not in the Elenchus. Marked * (new to Basil's works)."
+    },
+    {
+      "author": "S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS",
+      "title": "Argumenta contra Arianos",
+      "kind": "work",
+      "elenchusCol": "827",
+      "ordoCol": "821",
+      "bodyCol": 827,
+      "bodyLine": 62680,
+      "colStatus": "agree",
+      "greek": "latin-only",
+      "note": "Head 'RATIONES SYLLOGISTICAE CONTRA ARIANOS' / 'ARGUMENTA CONTRA ARIANOS' on page 827|828; Ordo '821' is a garbled 827 (page 821 would be inside Sermo de contubernalibus). Latin only (interprete Francisco Turriano). Marked *."
+    },
+    {
+      "author": "S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS",
+      "title": "Expositio de sancta et orthodoxa fide",
+      "kind": "work",
+      "elenchusCol": "831",
+      "ordoCol": "831",
+      "bodyCol": 831,
+      "bodyLine": 63032,
+      "colStatus": "agree",
+      "greek": "latin-only",
+      "note": "Head 'EXPOSITIO SS. PP. NN. MAGNI BASILII ET GREGORII THEOLOGI, De sancta et orthodoxa fide' on page 831|832; body shows Latin only. Marked *."
+    },
+    {
+      "author": "S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS",
+      "title": "Fragmentum homiliae commemorationis B. Mariae Virginis",
+      "kind": "work",
+      "elenchusCol": "",
+      "ordoCol": "835",
+      "bodyCol": 835,
+      "bodyLine": 63218,
+      "colStatus": "body-only",
+      "greek": "latin-only",
+      "note": "Listed in the closing Ordo only ('Fragmentum homiliae commemorationis B. Mariae Virginis. 835'); the Elenchus omits it. Printed under a MONITUM (Arabic and Latin, from Echellensis' Eutychius vindicatus), on page 835|836 before Eunomius' Apologia.",
+      "listedIn": "ordo-only"
+    },
+    {
+      "author": "S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS",
+      "title": "Liber Eunomii apologeticus",
+      "kind": "work",
+      "elenchusCol": "835",
+      "ordoCol": "858",
+      "bodyCol": 835,
+      "bodyLine": 63280,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Detached Elenchus number block gives 835 here (mapping by count: 12 numbers for the last 12 titles, inferred). Ordo reads 858, which the body does not support (835|836 page holds the MONITUM 'Putavi non defuturos...' and the Greek head 'ΕΥΝΟΜΙΟΥ ΤΟΥ ΑΣΕΒΟΥΣ ΑΠΟΛΟΓΗΤΙΚΟΣ'); Apologia runs through col ~862."
+    },
+    {
+      "author": "S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS",
+      "title": "Eustathii Metaphrasis in Hexaemeron Basilii",
+      "kind": "work",
+      "elenchusCol": "870",
+      "ordoCol": "870",
+      "bodyCol": 870,
+      "bodyLine": 65636,
+      "colStatus": "agree",
+      "greek": "latin-only",
+      "note": "Latin metaphrasis only ('EUSTATHII IN HEXAEMERON S. BASILII LATINA METAPHRASIS'). Head falls on page 869|870; page-number lines in the neighbourhood are partly lost."
+    },
+    {
+      "author": "S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS",
+      "title": "Notae Frontonis Ducaei",
+      "kind": "editorial",
+      "elenchusCol": "970",
+      "ordoCol": "970",
+      "bodyCol": 970,
+      "bodyLine": 73375,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Notes in Latin quoting Greek, under a short MONITUM on page 969|970. Further Frontonis notes (on Isaiah) at col 1111 (line 83519), not separately listed."
+    },
+    {
+      "author": "S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS",
+      "title": "Notae et animadversiones Federici Morelli",
+      "kind": "editorial",
+      "elenchusCol": "1115",
+      "ordoCol": "1415",
+      "bodyCol": 1115,
+      "bodyLine": 83820,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Header '1115 FED. MORELLI 1116'. Ordo '1415' is a misread of 1115. Notes in Latin with Greek quotations."
+    },
+    {
+      "author": "S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS",
+      "title": "Variae lectiones",
+      "kind": "editorial",
+      "elenchusCol": "1131",
+      "ordoCol": "1134",
+      "bodyCol": 1131,
+      "bodyLine": 85261,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Header '1131 VARIAE LECTIONES 1133' (page 1131|1132); the title block 'VARIAE LECTIONES IN HEXAEMERON' sits near the foot of that page and a header '1133' follows 13 lines later, so it could instead open 1133|1134 (Ordo reads 1134). Elenchus 1131 kept: within one page of both."
+    }
+  ],
+  "problems": [
+    "elenchus/030.txt was the FALLBACK (closing Ordo). The real Elenchus is at raw lines 221-261; its columns are a DETACHED block of 12 numbers (103 115 118 670 812 827 831 835 870 970 1115 1131) after the titles, so the first 6 titles have no number. Mapping to the last 12 titles is by count and checked against the body: inferred.",
+    "Elenchus omits Fragmentum homiliae commemorationis B. Mariae Virginis (Ordo col 835): entered with listedIn ordo-only.",
+    "Editorial items the Elenchus omits, not entered: MONITUM col 9, Monitum in librum sequentem col 667, Monitum in sermonem sequentem col 810, MONITUM before Eunomius col 835, and the closing Index analyticus.",
+    "Ordo misreads: 14 (ps xiv notice, body 72), 418 (Prooemium, body 118), 1415 (cxxxii = 115; Morelli = 1115), 821 (Argumenta = 827), 858 (Eunomii, body 835), $10 (Eustathii = 870), 1134 (Variae lectiones, body 1131 or 1133).",
+    "Hom. in ps. xxxvi: Elenchus and Ordo both read xxxvi; the body reads XXXVII. Hom. in ps. xxviii: Elenchus OCR 'xxvi'. Not corrected beyond noting.",
+    "Where a title block sits near a page foot, the page-number line that follows belongs to the NEXT page; heads were assigned to the page before it. Lists corroborate every case except Variae lectiones (1131 vs 1134).",
+    "Greek and Latin share column numbers; Argumenta, Expositio, Eustathii and the Fragmentum show Latin only, all other works Greek and Latin."
+  ]
+}

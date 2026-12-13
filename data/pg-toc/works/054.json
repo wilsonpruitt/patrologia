@@ -1,0 +1,71 @@
+{
+  "volume": 54,
+  "source": "archive.org patrologia-volumes 054_djvu.txt",
+  "listSource": "elenchus-in-ocr-front-matter",
+  "elenchusLines": "320-334",
+  "colMap": "cols 383-791 (pg-colfind --stats)",
+  "entries": [
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS",
+      "title": "Homiliarum in Genesim continuatio",
+      "kind": "work",
+      "elenchusCol": "385",
+      "bodyCol": 385,
+      "bodyLine": 365,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Continuation of the Genesis homily series begun in PG 53 (first here HOMILIA XLII, line 522; series runs on to LXVII). One work-series; individual homilies not listed with columns in a Migne list (closing Ordo ranges are Montfaucon pages)."
+    },
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS",
+      "title": "Sermones IX in Genesim",
+      "kind": "work",
+      "elenchusCol": "581",
+      "bodyCol": 581,
+      "bodyLine": 28635,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Body preface 'AD SERMONES OCTO IN GENESIM' / MONITUM at col 579 (lines 28521-28600); Sermo primus (Greek LOGOS A') opens 581. Body preface says eight; Elenchus says IX."
+    },
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS",
+      "title": "Sermones V de Anna",
+      "kind": "work",
+      "elenchusCol": "631",
+      "bodyCol": 631,
+      "bodyLine": 35501,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Running head '631 DE ANNA SERMO I. 632' at line 35501; preface at 629."
+    },
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS",
+      "title": "Homiliae III de Davide et Saule",
+      "kind": "work",
+      "elenchusCol": "675",
+      "bodyCol": 675,
+      "bodyLine": 41651,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Preface lines 41568-41582 on 675; head DE DAVIDE ET SAULE HOMILIA I at 41651."
+    },
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS",
+      "title": "Variorum notae",
+      "kind": "editorial",
+      "elenchusCol": "109",
+      "bodyCol": 708,
+      "bodyLine": 46246,
+      "colStatus": "agree",
+      "greek": "latin-only",
+      "note": "Elenchus reads '109' (read as 709, 7->1); body shows 'SELECTA EX NOTIS HENRICI SAVILII ET JOANNIS BOISII IN TOM. IV' (running head VARIORUM NOTAE) beginning in col 708 right after Hom. III de Davide ends; within +/-1. Latin notes quoting Greek."
+    }
+  ],
+  "problems": [
+    "No data/pg-toc/elenchus/054.txt cut exists; the Elenchus is a 5-line list at OCR lines 320-334 with columns inline (385, 581, 631, 675, '109').",
+    "Elenchus says 'Sermones IX in Genesim'; the body preface says 'SERMONES OCTO'. Not resolved (did not count the sermons).",
+    "Variorum notae start: Elenchus '109' vs body 708; page-number lines in that area are sparse.",
+    "Closing ORDO RERUM (tome IV) lists each homily with page ranges, but those are Montfaucon pages (values 5-20 ... 506-520), not Migne columns, so no parts were built.",
+    "Volume is essentially ONE work (the Genesis homily series continuation) with three further series and notes."
+  ]
+}

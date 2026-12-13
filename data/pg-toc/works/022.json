@@ -1,0 +1,196 @@
+{
+  "volume": 22,
+  "source": "archive.org patrologia-volumes 022_djvu.txt",
+  "listSource": "elenchus",
+  "elenchusLines": "449-852 (list ends at line 25 of the cut; remainder is the opening of the Demonstratio)",
+  "colMap": "cols 3–1509 (pg-colfind --stats)",
+  "entries": [
+    {
+      "author": "EUSEBIUS PAMPHILI CÆSARIENSIS EPISCOPUS",
+      "title": "Demonstratio evangelica",
+      "kind": "work",
+      "elenchusCol": "9",
+      "bodyCol": 9,
+      "bodyLine": 480,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Latin interpretation by Bernardinus Donatus; Epistola nuncupatoria (Ordo col. 9) and Gallandius Lectori (Ordo col. 11) are editorial matter the Elenchus does not list."
+    },
+    {
+      "author": "EUSEBIUS PAMPHILI CÆSARIENSIS EPISCOPUS",
+      "title": "Fragmentum libri xv Demonstrationis evangelicae",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 791,
+      "bodyLine": 59921,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Listed in the closing Ordo Rerum (col. 791) but omitted by the Elenchus; printed before the Contra Hieroclem, with its own Monitum.",
+      "listedIn": "ordo-only"
+    },
+    {
+      "author": "EUSEBIUS PAMPHILI CÆSARIENSIS EPISCOPUS",
+      "title": "Liber contra Hieroclem",
+      "kind": "work",
+      "elenchusCol": "195",
+      "bodyCol": 795,
+      "bodyLine": 60085,
+      "colStatus": "elenchus-garbled",
+      "greek": "yes",
+      "note": "Elenchus digit 1 for 7 (795); the Ordo prints 795 and the body shows the Greek title block on col 795."
+    },
+    {
+      "author": "EUSEBIUS PAMPHILI CÆSARIENSIS EPISCOPUS",
+      "title": "De curis Biblicis Eusebii",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 869,
+      "bodyLine": 65931,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Ordo prints 861 (garbled); the running head reads $69 = 869. Omitted by the Elenchus. The body also prints a short cross-reference to Origenis Apologia (Vide tom. XVII) on the same page.",
+      "listedIn": "ordo-only"
+    },
+    {
+      "author": "EUSEBIUS PAMPHILI CÆSARIENSIS EPISCOPUS",
+      "title": "De nominibus Hebraicis",
+      "kind": "crossref",
+      "elenchusCol": "877",
+      "bodyCol": 878,
+      "bodyLine": 66161,
+      "colStatus": "agree",
+      "greek": "unknown",
+      "note": "Body prints only the cross-reference: Vide Patrologiae Latinae tom. XXIII, Operum S. Hieronymi tom. II, col. 121-190. Elenchus column reads 8'77 (apostrophe is OCR noise).",
+      "crossRefVolume": 23,
+      "crossRefCol": "121-190"
+    },
+    {
+      "author": "EUSEBIUS PAMPHILI CÆSARIENSIS EPISCOPUS",
+      "title": "Quaestiones evangelicae",
+      "kind": "work",
+      "elenchusCol": "877",
+      "bodyCol": 878,
+      "bodyLine": 66167,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Umbrella head with Editoris Monitum (Ordo: Monitum 871 garbled, i.e. 878); the Greek of Quaestiones ad Stephanum begins at 879."
+    },
+    {
+      "author": "EUSEBIUS PAMPHILI CÆSARIENSIS EPISCOPUS",
+      "title": "Quaestiones ad Stephanum",
+      "kind": "work",
+      "elenchusCol": "879",
+      "bodyCol": 879,
+      "bodyLine": 66258,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Greek head ΠΡΟΣ ΣΤΕΦΑΝΟΝ at 879; Quaestio I begins col 881. Epitome (16 questions)."
+    },
+    {
+      "author": "EUSEBIUS PAMPHILI CÆSARIENSIS EPISCOPUS",
+      "title": "Quaestiones ad Marinum",
+      "kind": "work",
+      "elenchusCol": "937",
+      "bodyCol": 937,
+      "bodyLine": 70448,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Head sits on the page after the 935/936 running head; epitome of the Marinus questions."
+    },
+    {
+      "author": "EUSEBIUS PAMPHILI CÆSARIENSIS EPISCOPUS",
+      "title": "Supplementa Quaestionum ad Stephanum",
+      "kind": "work",
+      "elenchusCol": "957",
+      "bodyCol": 957,
+      "bodyLine": 71981,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": ""
+    },
+    {
+      "author": "EUSEBIUS PAMPHILI CÆSARIENSIS EPISCOPUS",
+      "title": "Supplementa Quaestionum ad Marinum",
+      "kind": "work",
+      "elenchusCol": "983",
+      "bodyCol": 983,
+      "bodyLine": 73790,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Page number before the head is OCR 985 for 983."
+    },
+    {
+      "author": "EUSEBIUS PAMPHILI CÆSARIENSIS EPISCOPUS",
+      "title": "Supplementa minora Quaestionum ad Marinum",
+      "kind": "work",
+      "elenchusCol": "1007",
+      "bodyCol": 1007,
+      "bodyLine": 75526,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": ""
+    },
+    {
+      "author": "EUSEBIUS PAMPHILI CÆSARIENSIS EPISCOPUS",
+      "title": "Eclogae propheticae",
+      "kind": "work",
+      "elenchusCol": "1017",
+      "bodyCol": 1017,
+      "bodyLine": 76221,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Page head 1017|1018; title block at line 76215-76221."
+    },
+    {
+      "author": "EUSEBIUS PAMPHILI CÆSARIENSIS EPISCOPUS",
+      "title": "Fragmenta de vitis prophetarum",
+      "kind": "work",
+      "elenchusCol": "1261",
+      "bodyCol": 1261,
+      "bodyLine": 94451,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Running head reads 4961 = 1261."
+    },
+    {
+      "author": "EUSEBIUS PAMPHILI CÆSARIENSIS EPISCOPUS",
+      "title": "Fragmenta ex libro Eusebii deperdito cui titulus: Generalis elementaria introductio",
+      "kind": "work",
+      "elenchusCol": "1271",
+      "bodyCol": 1271,
+      "bodyLine": 95050,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Preceded by a Monitum on the same page."
+    },
+    {
+      "author": "EUSEBIUS PAMPHILI CÆSARIENSIS EPISCOPUS",
+      "title": "Canones decem Harmoniae Evangeliorum",
+      "kind": "work",
+      "elenchusCol": "1273",
+      "bodyCol": 1273,
+      "bodyLine": 95191,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Includes Monitum and Epistola ad Carpianum (col. 1275)."
+    },
+    {
+      "author": "EUSEBIUS PAMPHILI CÆSARIENSIS EPISCOPUS",
+      "title": "Canones",
+      "kind": "work",
+      "elenchusCol": "1277",
+      "bodyCol": 1277,
+      "bodyLine": 95449,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "First Canon (KANΩN ΠΡΩΤΟΣ) at line 95449, on the page between the 1275 (line 95232) and 1279 (line 95523) page numbers."
+    }
+  ],
+  "problems": [
+    "Elenchus omits two items the closing Ordo Rerum lists: Fragmentum libri xv Demonstrationis (791) and De curis Biblicis (861, body 869); both entered as listedIn ordo-only.",
+    "Ordo/Elenchus editorial matter not entered: Epistola nuncupatoria (9), Praefatio Gallandii (11), Monitum editorum on several works.",
+    "Elenchus lists Quaestiones evangelicae and De nominibus Hebraicis at the same column; the latter is only a cross-reference to PL 23.",
+    "Page-number OCR is scrambled in cols 935-1009 (e.g. 985 for 983, 953 for 958); columns confirmed from the page after each running head.",
+    "Whole volume is the Eusebian Opera pars II-III: essentially ONE author, many works."
+  ]
+}

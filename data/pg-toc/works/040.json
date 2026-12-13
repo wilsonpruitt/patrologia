@@ -1,0 +1,884 @@
+{
+ "volume": 40,
+ "source": "archive.org patrologia-volumes 040_djvu.txt",
+ "listSource": "elenchus+ordo-rerum",
+ "elenchusLines": "348-387 (short Elenchus); Ordo 102193-102633",
+ "colMap": "cols 12–1285 (pg-colfind --stats)",
+ "entries": [
+  {
+   "author": "PHILO CARPASIUS EPISCOPUS",
+   "title": "Enarratio in Canticum canticorum",
+   "kind": "work",
+   "elenchusCol": "91",
+   "bodyCol": 27,
+   "bodyLine": 1710,
+   "colStatus": "elenchus-garbled",
+   "greek": "yes",
+   "note": "Elenchus prints '91' (OCR); Ordo prints 27 for the Enarratio; the Greek-and-Latin text head (Greek head line 1692, running 28) sits at col 27/28. Title page and Giacomelli's Praefatio sit earlier (title page line 396, col 11; Praefatio col 11-27); Praefatio is editorial and not entered. Elenchus '91' is not a column that opens this work (cols 91 falls inside the text).",
+   "ordoCol": "27"
+  },
+  {
+   "author": "S. ASTERIUS AMASENUS EPISCOPUS",
+   "title": "Homiliae",
+   "kind": "work",
+   "elenchusCol": "163",
+   "bodyCol": 163,
+   "bodyLine": 12595,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Elenchus prints one item 'Homilia 163'. Greek head 'Asterii ... Homiliae' at line 12595 (page 163|164); Homilia I head at col 165 (line 12717). Parts are taken from the Ordo as read, NOT body-confirmed; several Ordo digits are garbled (e.g. Hom. II 179 where the body head sits at col 184, Hom. XI-XXI out of sequence), so the Ordo numbers are evidence about the Ordo OCR only. Combefis' Praefatio (col 159) and Notitia (col 153) are editorial and not entered.",
+   "parts": [
+    {
+     "title": "I. De divite et Lazaro",
+     "ordoCol": "165",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "II. De oeconomo iniquitatis",
+     "ordoCol": "179",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "III. Adversus avaritiam",
+     "ordoCol": "194",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "IV. Adversus Kalendarum festum",
+     "ordoCol": "219",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "V. In illud: An liceat homini dimittere uxorem suam qua ex causa?",
+     "ordoCol": "326 (read; unclear, probably 226)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "VI. In Danielem et Susannam",
+     "ordoCol": "239",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "VII. In caecum a nativitate",
+     "ordoCol": "250",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "VIII. In SS. Petrum et Paulum",
+     "ordoCol": "265",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "IX. In S. Phocam martyrem",
+     "ordoCol": "299",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "X. In SS. martyres",
+     "ordoCol": "3514 (read)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "XI. In laudem S. Euphemiae",
+     "ordoCol": "334",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "XII. In laudem S. Stephani",
+     "ordoCol": "$58",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "XIII. Adhortatio ad poenitentiam",
+     "ordoCol": "35l",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "XIV. In principium jejuniorum",
+     "ordoCol": "370",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "XV. In psalmum V",
+     "ordoCol": "390",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "XVI. In eumdem psalmum",
+     "ordoCol": "405",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "XVII. In eumdem psalmum",
+     "ordoCol": "418",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "XVIII. In eumdem psalmum",
+     "ordoCol": "421",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "XIX. In eumdem psalmum",
+     "ordoCol": "454",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "XX. In psalmum VI",
+     "ordoCol": "445",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "XXI. In psalmum VII",
+     "ordoCol": "459",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Appendix ad Asterium",
+     "ordoCol": "418 (read)",
+     "colStatus": "ordo-only"
+    }
+   ]
+  },
+  {
+   "author": "NEMESIUS EPISCOPUS EMESENUS",
+   "title": "De natura hominis",
+   "kind": "work",
+   "elenchusCol": "503",
+   "bodyCol": 503,
+   "bodyLine": 38349,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Greek head line 38349 (running head 'De natura hominis'). The chain anchor above the head is 498 and the next is 505 (page numbers lost between); Ordo and Elenchus both print 503 and the head sits between them, so accepted. Prolegomena, prefaces (Matthaei, Antverp., Oxon., Fabricius cols 479-503), Supplementa, Adnotationes, Anonymi hendecasyllabi and Index (cols 818-837) are editorial and not entered."
+  },
+  {
+   "author": "B. HIERONYMUS THEOLOGUS GRAECUS",
+   "title": "Dialogus de S. Trinitate inter Judaeum et Christianum",
+   "kind": "work",
+   "elenchusCol": "ST",
+   "bodyCol": 841,
+   "bodyLine": 69109,
+   "colStatus": "elenchus-garbled",
+   "greek": "yes",
+   "note": "Elenchus column is two characters ('ST'); Ordo prints 841; head (Greek head then Latin) at line 69109, after anchor 837 and before 849. Notitia (Ordo 816, read) is editorial and not entered. The Dialogus page has an OCR number '8.3'.",
+   "ordoCol": "841"
+  },
+  {
+   "author": "B. HIERONYMUS THEOLOGUS GRAECUS",
+   "title": "De effectu baptismi, etc. (Commentatio christiano cuilibet utilis)",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 859,
+   "bodyLine": 70033,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Not in the Elenchus; Ordo prints 859.",
+   "listedIn": "ordo-only",
+   "ordoCol": "859"
+  },
+  {
+   "author": "B. HIERONYMUS THEOLOGUS GRAECUS",
+   "title": "De cruce",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 866,
+   "bodyLine": 70449,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Not in the Elenchus; Ordo prints 866; head (Greek head line 70531, Jerome's name) sits on page 865|866.",
+   "listedIn": "ordo-only",
+   "ordoCol": "866"
+  },
+  {
+   "author": "S. ORSIESIUS ABBAS TABENNENSIS",
+   "title": "Doctrina de institutione monachorum",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 870,
+   "bodyLine": 70792,
+   "colStatus": "body-only",
+   "greek": "latin-only",
+   "note": "Elenchus lists this author group only as 'Patres Aegyptii saeculi IV (see the Ordo at the end of the volume)', so each work below is taken from the Ordo. Notitia (Ordo 861) editorial, not entered. Body shows Latin only.",
+   "listedIn": "ordo-only",
+   "ordoCol": "810 (read; body 870)"
+  },
+  {
+   "author": "S. SERAPION THMUITANUS EPISCOPUS",
+   "title": "Liber adversus Manichaeos",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 900,
+   "bodyLine": 72927,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus lists this author group only as 'Patres Aegyptii saeculi IV (see the Ordo at the end of the volume)', so each work below is taken from the Ordo. Ordo prints 899; head sits on page 899|900 (anchor 900 at the head). 27 chapters (Ordo lists them with columns; not entered as parts).",
+   "listedIn": "ordo-only",
+   "ordoCol": "899"
+  },
+  {
+   "author": "S. SERAPION THMUITANUS EPISCOPUS",
+   "title": "Epistola ad Eudoxium episcopum",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 925,
+   "bodyLine": 74807,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus lists this author group only as 'Patres Aegyptii saeculi IV (see the Ordo at the end of the volume)', so each work below is taken from the Ordo. Ordo prints 923 for the epistle and 925 for the preceding Monitum; Monitum at line 74789 (anchor 925); epistle follows at line ~74807. Ordo '923' is likely a misread of 925; body settles to 925.",
+   "listedIn": "ordo-only",
+   "ordoCol": "923"
+  },
+  {
+   "author": "S. SERAPION THMUITANUS EPISCOPUS",
+   "title": "Epistola ad monachos Alexandrinos",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 926,
+   "bodyLine": 74905,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus lists this author group only as 'Patres Aegyptii saeculi IV (see the Ordo at the end of the volume)', so each work below is taken from the Ordo. Ordo 926; Greek head at line 74905 on page 926|927.",
+   "listedIn": "ordo-only",
+   "ordoCol": "926"
+  },
+  {
+   "author": "S. PACHOMIUS TABENNENSIS ABBAS",
+   "title": "Vita S. Pachomii",
+   "kind": "crossref",
+   "elenchusCol": "",
+   "bodyCol": null,
+   "bodyLine": 76417,
+   "colStatus": "body-only",
+   "greek": "unknown",
+   "note": "Memoratur tantum: the body prints only 'Vide Patrologiae Latinae tom. LXXIII, col. 227'.",
+   "listedIn": "ordo-only",
+   "crossRefVolume": "PL 73",
+   "crossRefCol": "227"
+  },
+  {
+   "author": "S. PACHOMIUS TABENNENSIS ABBAS",
+   "title": "Regula et praecepta (S. Hieronymo interprete)",
+   "kind": "crossref",
+   "elenchusCol": "",
+   "bodyCol": null,
+   "bodyLine": 76424,
+   "colStatus": "body-only",
+   "greek": "unknown",
+   "note": "Memoratur tantum: 'Exstat inter Opera S. Hieronymi, Patrologiae Lat. tom. XXIII, col. 62' (OCR). The same entry also names Praecepta et Instituta, Praecepta et judicia, etc., 'Vide tomo citato, col. 11-88 [as read]'.",
+   "listedIn": "ordo-only",
+   "crossRefVolume": "PL 23",
+   "crossRefCol": "62"
+  },
+  {
+   "author": "S. PACHOMIUS TABENNENSIS ABBAS",
+   "title": "Alia ejusdem praecepta (Ex codice ms. Florentino, interprete Daniele Gardono)",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 946,
+   "bodyLine": 76457,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Ordo 947; Greek head ('Ek ton entolon ...') at line 76457 on page 946|947. Notitia editorial.",
+   "listedIn": "ordo-only",
+   "ordoCol": "947"
+  },
+  {
+   "author": "S. ANTONIUS MAGNUS ABBAS",
+   "title": "Vita S. Antonii (Athanasio auctore)",
+   "kind": "crossref",
+   "elenchusCol": "",
+   "bodyCol": null,
+   "bodyLine": 77580,
+   "colStatus": "body-only",
+   "greek": "unknown",
+   "note": "Memoratur tantum: 'Vide inter Opera S. Athanasii, hujusce Patrologiae tom. XXVI' (this is PG 26, the Vita Antonii).",
+   "listedIn": "ordo-only",
+   "crossRefVolume": "PG 26",
+   "crossRefCol": ""
+  },
+  {
+   "author": "S. ANTONIUS MAGNUS ABBAS",
+   "title": "Oratio ad monachos",
+   "kind": "crossref",
+   "elenchusCol": "",
+   "bodyCol": null,
+   "bodyLine": 77586,
+   "colStatus": "body-only",
+   "greek": "unknown",
+   "note": "Memoratur tantum: 'Exstat in Vita S. Antonii ... S 16 sqq., tomo supra citato' (PG 26).",
+   "listedIn": "ordo-only",
+   "crossRefVolume": "PG 26",
+   "crossRefCol": ""
+  },
+  {
+   "author": "S. ANTONIUS MAGNUS ABBAS",
+   "title": "Sermo de vanitate mundi et de resurrectione mortuorum",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 962,
+   "bodyLine": 77601,
+   "colStatus": "body-only",
+   "greek": "latin-only",
+   "note": "Ordo reads '952' (garbled; the head follows the 962 anchor, with next anchor 965), body settles to 962.",
+   "listedIn": "ordo-only",
+   "ordoCol": "952"
+  },
+  {
+   "author": "S. ANTONIUS MAGNUS ABBAS",
+   "title": "Sermones XX ad filios suos monachos",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 965,
+   "bodyLine": 77782,
+   "colStatus": "body-only",
+   "greek": "latin-only",
+   "note": "Ordo reads 962; body head after anchor 965, so body settles to 965 (Ordo OCR probably misread).",
+   "listedIn": "ordo-only",
+   "ordoCol": "962"
+  },
+  {
+   "author": "S. ANTONIUS MAGNUS ABBAS",
+   "title": "Epistolae VII (ex Graeco Latine redditae, interprete Valerio de Sarasio)",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 971,
+   "bodyLine": 78857,
+   "colStatus": "body-only",
+   "greek": "latin-only",
+   "note": "Ordo reads '77' for the collection and 971 for Epistola I; a page number 971 sits ~40 lines above the head (the chain anchor 975 is unreliable here). Seven letters; Ordo gives each its own column (981, 988, 992, 994, 996, 998) - not entered as parts (Elenchus lists no collection).",
+   "listedIn": "ordo-only",
+   "ordoCol": "971"
+  },
+  {
+   "author": "S. ANTONIUS MAGNUS ABBAS",
+   "title": "Epistolae XX (ex Arabico Latini juris factae ab Abrahamo Ecchellensi)",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 999,
+   "bodyLine": 80562,
+   "colStatus": "body-only",
+   "greek": "latin-only",
+   "note": "Ordo 999 (and 'Epistola prima 999'); head ~190 lines after anchor 998, so col 999. Letters I-XX are in the Ordo with individual columns (not entered as parts); Ordo prints the later numbers (XIV 1029 ... XX 1055).",
+   "listedIn": "ordo-only",
+   "ordoCol": "999"
+  },
+  {
+   "author": "S. ANTONIUS MAGNUS ABBAS",
+   "title": "Ex epistola Ammonis episcopi",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1065,
+   "bodyLine": 85583,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Ordo 1065. OCR page numbers around the head read 1068 twice (lines 85525 and 85531) after 1063 at 85384; 1068 is not possible so soon after 1063, so I treat it as a misread of 1065/1066 and bodyCol 1065 follows the Ordo. Greek text follows the head (cited from Bollandists).",
+   "listedIn": "ordo-only",
+   "ordoCol": "1065"
+  },
+  {
+   "author": "S. ANTONIUS MAGNUS ABBAS",
+   "title": "Regulae ac praecepta ad filios suos monachos",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1066,
+   "bodyLine": 85639,
+   "colStatus": "body-only",
+   "greek": "latin-only",
+   "note": "Ordo 1066; head at line 85639 right after the Ammonis head (same misread-anchor caveat as the previous entry).",
+   "listedIn": "ordo-only",
+   "ordoCol": "1066"
+  },
+  {
+   "author": "S. ANTONIUS MAGNUS ABBAS",
+   "title": "Spiritualia documenta regulis adjuncta",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1074,
+   "bodyLine": 86291,
+   "colStatus": "body-only",
+   "greek": "latin-only",
+   "note": "Ordo 1074; body anchor 1074 at the head.",
+   "listedIn": "ordo-only",
+   "ordoCol": "1074"
+  },
+  {
+   "author": "S. ANTONIUS MAGNUS ABBAS",
+   "title": "Admonitiones et documenta varia",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1079,
+   "bodyLine": 86673,
+   "colStatus": "body-only",
+   "greek": "latin-only",
+   "note": "Ordo 1079; head after anchor 1078.",
+   "listedIn": "ordo-only",
+   "ordoCol": "1079"
+  },
+  {
+   "author": "S. ANTONIUS MAGNUS ABBAS",
+   "title": "Expositio quarumdam sententiarum",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1085,
+   "bodyLine": 87069,
+   "colStatus": "body-only",
+   "greek": "latin-only",
+   "note": "Ordo 1085; body anchor 1085.",
+   "listedIn": "ordo-only",
+   "ordoCol": "1085"
+  },
+  {
+   "author": "S. ANTONIUS MAGNUS ABBAS",
+   "title": "Interrogationes quaedam et ad easdem responsiones",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1092,
+   "bodyLine": 87802,
+   "colStatus": "body-only",
+   "greek": "latin-only",
+   "note": "Ordo digits lost in OCR ('... responsiones' only); body anchor 1092 at the head.",
+   "listedIn": "ordo-only",
+   "ordoCol": ""
+  },
+  {
+   "author": "S. ANTONIUS MAGNUS ABBAS",
+   "title": "Dicta quaedam ejusdem",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1097,
+   "bodyLine": 87996,
+   "colStatus": "body-only",
+   "greek": "latin-only",
+   "note": "Ordo 1097; head (line 87996) between anchors 1095 and 1099.",
+   "listedIn": "ordo-only",
+   "ordoCol": "1097"
+  },
+  {
+   "author": "S. THEODORUS ABBAS",
+   "title": "Epistola ad omnia monasteria de Pascha",
+   "kind": "crossref",
+   "elenchusCol": "",
+   "bodyCol": null,
+   "bodyLine": 88331,
+   "colStatus": "body-only",
+   "greek": "unknown",
+   "note": "Body prints only 'Vide Patrologiae Latinae tom. XXIII, col. 99'. Ordo gives 1102; head sits on page 1101|1102.",
+   "listedIn": "ordo-only",
+   "crossRefVolume": "PL 23",
+   "crossRefCol": "99",
+   "ordoCol": "1102"
+  },
+  {
+   "author": "SS. PATRES SERAPION, MACARIUS, PAPHNUTIUS, MACARIUS ALTER",
+   "title": "Regula ad monachos",
+   "kind": "crossref",
+   "elenchusCol": "",
+   "bodyCol": null,
+   "bodyLine": 88341,
+   "colStatus": "body-only",
+   "greek": "unknown",
+   "note": "'Vide ejusdem Patrologiae Latinae tom. CIII, col. 433'. Ordo 1102 (memoratur).",
+   "listedIn": "ordo-only",
+   "crossRefVolume": "PL 103",
+   "crossRefCol": "433",
+   "ordoCol": "1102"
+  },
+  {
+   "author": "SS. PATRES SERAPION, MACARIUS, PAPHNUTIUS, MACARIUS ALTER",
+   "title": "Alia Patrum ad monachos regula",
+   "kind": "crossref",
+   "elenchusCol": "",
+   "bodyCol": null,
+   "bodyLine": 88346,
+   "colStatus": "body-only",
+   "greek": "unknown",
+   "note": "'Vide ibid., col. 441' (PL 103). Ordo 1102.",
+   "listedIn": "ordo-only",
+   "crossRefVolume": "PL 103",
+   "crossRefCol": "441",
+   "ordoCol": "1102"
+  },
+  {
+   "author": "SS. PATRES ORIENTALES",
+   "title": "Regula alia Patrum Orientalium",
+   "kind": "crossref",
+   "elenchusCol": "",
+   "bodyCol": null,
+   "bodyLine": 88355,
+   "colStatus": "body-only",
+   "greek": "unknown",
+   "note": "'Vide ibid., col. 475' (PL 103). Ordo 1102.",
+   "listedIn": "ordo-only",
+   "crossRefVolume": "PL 103",
+   "crossRefCol": "475",
+   "ordoCol": "1102"
+  },
+  {
+   "author": "S. ISAIAS ABBAS",
+   "title": "Orationes (XXIX)",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1105,
+   "bodyLine": 88565,
+   "colStatus": "body-only",
+   "greek": "latin-only",
+   "note": "Ordo 1105; head 'B. Isaiae abbatis' at line 88565 (anchor 1105). Body shows Latin only through the Orationes. Parts taken from the Ordo as read (many digits garbled; not body-confirmed). Notitia (Ordo 1103) editorial.",
+   "listedIn": "ordo-only",
+   "ordoCol": "1105",
+   "parts": [
+    {
+     "title": "I. Praecepta ad fratres qui cum ipso vivebant",
+     "ordoCol": "(number lost)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "II. De mente secundum naturam",
+     "ordoCol": "1107",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "III. Ad fratres juniores institutio",
+     "ordoCol": "1105 (read)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "IV. Quid in itinere observandum",
+     "ordoCol": "1112",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "V. Quae observanda sunt iis qui simul in pace habitare cupiunt",
+     "ordoCol": "1121",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "VI. Qui honestam quietem amplecti volunt ...",
+     "ordoCol": "1125",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "VII. De virtutibus",
+     "ordoCol": "4125 (read)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "VIII. Beati Isaiae abbatis apophthegmata",
+     "ordoCol": "1129",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "IX. Ad eos qui mundo renuntiarunt",
+     "ordoCol": "1155 (read)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "X. Ejusdem argumenti",
+     "ordoCol": "11355 (read)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "XI. De grano sinapis",
+     "ordoCol": "1155 (read)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "XII. De vino",
+     "ordoCol": "1156",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "XIII. Ad eos qui initiantur et tendunt ad perfectionem",
+     "ordoCol": "441157 (read)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "XIV. Beati Isaiae abbatis luctus et lamentatio",
+     "ordoCol": "115J (read)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "XV. De mundi renuntiatione",
+     "ordoCol": "1141",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "XVI. Ejusdem argumenti",
+     "ordoCol": "1142",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "XVII. De gaudio animae Deo servientis",
+     "ordoCol": "1116 (read)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "XVIII. De injuriarum oblivione",
+     "ordoCol": "1155 (read)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "XIX. De morbis animi",
+     "ordoCol": "4155 (read)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "XX. De humilitate",
+     "ordoCol": "1158",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "XXI. De poenitentia",
+     "ordoCol": "118 (read)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "XXII. De operibus hominis novi",
+     "ordoCol": "1166",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "XXIII. De perfectione",
+     "ordoCol": "1170",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "XXIV. De tranquillitate",
+     "ordoCol": "1174",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "XXV. Ejusdem ad Petrum abbatem discipulum",
+     "ordoCol": "(number lost)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "XXVI. Beati Isaiae abbatis dicta, quae Petrus abbas liberis commendavit",
+     "ordoCol": "1191",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "XXVII. In dictum illud: Attende tibi",
+     "ordoCol": "1191",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "XXVIII. De malis ramis",
+     "ordoCol": "1197",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "XXIX. Ejusdem lamentationes",
+     "ordoCol": "1199",
+     "colStatus": "ordo-only"
+    }
+   ]
+  },
+  {
+   "author": "S. ISAIAS ABBAS",
+   "title": "Praecepta seu consilia LXVIII posita tironibus in monachatu",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1206,
+   "bodyLine": 95927,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Ordo 1206; Greek head 'Kephalaia peri askeseos' follows. Body anchor 1206.",
+   "listedIn": "ordo-only",
+   "ordoCol": "1206"
+  },
+  {
+   "author": "S. ISAIAS ABBAS",
+   "title": "Capitula de religiosa exercitatione et quiete",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1206,
+   "bodyLine": 95946,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Ordo 1206; head line 95946 directly after the Praecepta head, same page.",
+   "listedIn": "ordo-only",
+   "ordoCol": "1206"
+  },
+  {
+   "author": "S. ISAIAS ABBAS",
+   "title": "Fragmenta",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1211,
+   "bodyLine": 96467,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Ordo 1211; head at line 96467 with Greek fragments (John Damascene's Parallela).",
+   "listedIn": "ordo-only",
+   "ordoCol": "1211"
+  },
+  {
+   "author": "EVAGRIUS PONTICUS SCITENSIS MONACHUS",
+   "title": "Capita practica ad Anatolium",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1219,
+   "bodyLine": 97041,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Ordo 1219; head line 97041 (Greek head 97032). Notitia (Ordo 12114 read, ~1214) editorial. The body also prints a 'Liber practicus' head at line 98884 (anchor 1242), which the Ordo does not list.",
+   "listedIn": "ordo-only",
+   "ordoCol": "1219"
+  },
+  {
+   "author": "EVAGRIUS PONTICUS SCITENSIS MONACHUS",
+   "title": "Rerum monachalium rationes",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1252,
+   "bodyLine": 99608,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Ordo reads 1351 (garbled); Greek head at line 99608 on page 1251|1252.",
+   "listedIn": "ordo-only",
+   "ordoCol": "1351 (read)"
+  },
+  {
+   "author": "EVAGRIUS PONTICUS SCITENSIS MONACHUS",
+   "title": "Capitula XXXIII per gradus quosdam disposita consequentis",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1263,
+   "bodyLine": 100509,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Ordo 1263; head line 100509. Chain anchor above is 1254 and the next 1265, so col 1263 is between them; accepted.",
+   "listedIn": "ordo-only",
+   "ordoCol": "1263"
+  },
+  {
+   "author": "EVAGRIUS PONTICUS SCITENSIS MONACHUS",
+   "title": "Sententiae spirituales",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1267,
+   "bodyLine": 100799,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Ordo 1267; anchor 1268 at head (page 1267|1268).",
+   "listedIn": "ordo-only",
+   "ordoCol": "1267"
+  },
+  {
+   "author": "EVAGRIUS PONTICUS SCITENSIS MONACHUS",
+   "title": "De octo vitiosis cogitationibus",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1272,
+   "bodyLine": 101050,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Ordo reads '1251' (garbled); body anchor 1272 at the head (Greek head 101050, Latin 101056).",
+   "listedIn": "ordo-only",
+   "ordoCol": "1251 (read)"
+  },
+  {
+   "author": "EVAGRIUS PONTICUS SCITENSIS MONACHUS",
+   "title": "Sententiae ad fratres",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1276,
+   "bodyLine": 101494,
+   "colStatus": "body-only",
+   "greek": "latin-only",
+   "note": "Ordo 1278; head line 101494 after anchor 1276 (next 1280). Body shows Latin only.",
+   "listedIn": "ordo-only",
+   "ordoCol": "1278"
+  },
+  {
+   "author": "EVAGRIUS PONTICUS SCITENSIS MONACHUS",
+   "title": "Sententiae ad virgines",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1282,
+   "bodyLine": 101933,
+   "colStatus": "body-only",
+   "greek": "latin-only",
+   "note": "Ordo line reads 'Evagrii in zae. 1386-' (garbled; I read it as this item with a number near 1286, but this is inference); head line 101933 after anchor 1282. Body Latin only.",
+   "listedIn": "ordo-only",
+   "ordoCol": "1386- (read)"
+  },
+  {
+   "author": "EVAGRIUS PONTICUS SCITENSIS MONACHUS",
+   "title": "Fragmenta (ex opere deperdito: Gnostica problemata)",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1285,
+   "bodyLine": 102057,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Ordo reads 1256 (garbled); running head 'Evagrii Pontici Fragmenta' at line 102057 on page 1285|1286, Greek-with-Latin text follows.",
+   "listedIn": "ordo-only",
+   "ordoCol": "1256 (read)"
+  },
+  {
+   "author": "MACARIUS UTERQUE AEGYPTIUS ET ALEXANDRINUS",
+   "title": "Epistolae, sermones, regula, preces",
+   "kind": "crossref",
+   "elenchusCol": "",
+   "bodyCol": null,
+   "bodyLine": 102154,
+   "colStatus": "body-only",
+   "greek": "unknown",
+   "note": "'Vide hujusce Patrologiae tom. XXXIV' (PG 34, Floss ed.). Ordo 'Memorantur tantum'.",
+   "listedIn": "ordo-only",
+   "crossRefVolume": "PG 34",
+   "crossRefCol": ""
+  },
+  {
+   "author": "S. MARCUS EREMITA",
+   "title": "Opera",
+   "kind": "crossref",
+   "elenchusCol": "",
+   "bodyCol": null,
+   "bodyLine": 102169,
+   "colStatus": "body-only",
+   "greek": "unknown",
+   "note": "'Vide ad annum 450 in Diadocho Photicensi' (no volume given; Diadochus is a different volume).",
+   "listedIn": "ordo-only",
+   "crossRefVolume": "",
+   "crossRefCol": ""
+  },
+  {
+   "author": "S. JOANNES LYCOPOLITANUS sive SHENUTIUS ABBAS",
+   "title": "Opera",
+   "kind": "crossref",
+   "elenchusCol": "",
+   "bodyCol": null,
+   "bodyLine": 102175,
+   "colStatus": "body-only",
+   "greek": "unknown",
+   "note": "'Vide ad seriem hujusce Patrologiae mere Orientalem' (no volume given).",
+   "listedIn": "ordo-only",
+   "crossRefVolume": "",
+   "crossRefCol": ""
+  },
+  {
+   "author": "PATRES AEGYPTII",
+   "title": "Patrum Aegyptiorum Analecta",
+   "kind": "crossref",
+   "elenchusCol": "",
+   "bodyCol": null,
+   "bodyLine": 102185,
+   "colStatus": "body-only",
+   "greek": "unknown",
+   "note": "Body prints 'Vide ibidem'; Ordo reads 1381 (garbled; the volume ends at col ~1286). Not a text printed here.",
+   "listedIn": "ordo-only",
+   "crossRefVolume": "",
+   "crossRefCol": ""
+  }
+ ],
+ "problems": [
+  "No front Elenchus problem: Elenchus (lines 348-387) is very short (Philo, Asterius, Nemesius, Hieronymus, then 'Patres Aegyptii saeculi IV: see the Ordo'); the cut file was the FALLBACK Ordo. The Egyptian Fathers and the extra Hieronymus items are therefore entered from the Ordo as ordo-only.",
+  "Elenchus Philo column '91' is not a plausible opening column (body/Ordo: 27); Elenchus Hieronymus column is garbled ('ST').",
+  "Chain anchors lag or are lost in cols 480-505, 925-1100 and 1250-1285; where Ordo agrees with a head that sits between two anchors I recorded the Ordo column.",
+  "Editorial matter not entered (Elenchus/Ordo list it but it is apparatus): Philo Praefatio; Asterius Notitia and Combefis Praefatio; Nemesius Notitia, Prolegomena, prefaces, Supplementa, Adnotationes, Anonymi hendecasyllabi, Index; Hieronymus Notitia; Notitiae for Orsiesius, Serapion, Pachomius, Antonius, Isaias, Evagrius; Monita to Serapion's epistles; Lectori note on the omitted Philosophumena.",
+  "Volume appears to be misbound/duplicated in the OCR tail (final Ordo lines are interleaved two-column text); Asterius homily numbers in the Ordo (II 179, XI 334...) are inconsistent with body heads (Hom. II head ~184).",
+  "Not entered: Evagrius 'Liber practicus' head (line 98884, col ~1242) which the Ordo does not list; Antonius letters I-XX parts."
+ ]
+}

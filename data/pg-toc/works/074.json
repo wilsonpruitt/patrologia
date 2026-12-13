@@ -1,0 +1,201 @@
+{
+  "volume": 74,
+  "source": "archive.org patrologia-volumes 074_djvu.txt",
+  "listSource": "elenchus",
+  "elenchusLines": "327-366 (raw/pg-djvu/074.txt; the pre-cut elenchus/074.txt was a FALLBACK to the closing Ordo)",
+  "colMap": "cols 3-1050 (pg-colfind --stats); the map lags and misses several pages here, so columns were read from page-number lines with --near",
+  "entries": [
+    {
+      "author": "S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Commentarium in Joannem (continuatio)",
+      "kind": "work",
+      "elenchusCol": "",
+      "ordoCol": "9",
+      "bodyCol": 9,
+      "bodyLine": 384,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Elenchus prints no column (none of the list does). Opens with LIBRORUM VII ET VIII FRAGMENTA + LECTORI at the start of the volume's text, before the first surviving page number (13); col 9 is the Ordo's figure, consistent with the body (running heads 'IN JOANNEM. - LIB. VII ET VIII FRAGMENTA' on cols 14-105). Continuation of the commentary begun in PG 73; parts from the closing Ordo only, not body-confirmed here.",
+      "parts": [
+        {
+          "title": "Fragmenta librorum VII et VIII",
+          "ordoCol": "9",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Liber IX",
+          "ordoCol": "106",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Liber X",
+          "ordoCol": "285",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Liber XI",
+          "ordoCol": "rivi",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Liber XII",
+          "ordoCol": "601",
+          "colStatus": "ordo-only"
+        }
+      ]
+    },
+    {
+      "author": "S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Supplementum ad editionem Joannis Auberti: Fragmenta in Acta apostolorum",
+      "kind": "work",
+      "elenchusCol": "",
+      "ordoCol": "198",
+      "bodyCol": 757,
+      "bodyLine": 56801,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Section heading 'SUPPLEMENTUM AD EDITIONEM JOANNIS AUBERTI' (no column of its own, 'Supplementum ad tomum IV editionis Joannis Auberti') sits on the same page. Head on page 757|758 (header '158' with lost leading digit; neighbouring pages 755|756 lost-digit, next confirmed anchor 773/774). Ordo '198' is a misread of 758/757; pg-colfind's 'col ~748' lags. Source: Catena Crameri, Oxonii 1838.",
+      "newInEdition": true
+    },
+    {
+      "author": "S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Explanatio in Epistolam ad Romanos",
+      "kind": "work",
+      "elenchusCol": "",
+      "ordoCol": "T",
+      "bodyCol": 773,
+      "bodyLine": 58447,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Ordo column unreadable ('T'). Head on page 773|774 (running head 'IN EPISTOLAM AD ROMANOS 774' directly above; next anchor 775). Ex Angelo Mai, Bibl. nova Patrum III.",
+      "newInEdition": true
+    },
+    {
+      "author": "S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Explanatio in Epistolam I ad Corinthios",
+      "kind": "work",
+      "elenchusCol": "",
+      "ordoCol": "85s",
+      "bodyCol": 855,
+      "bodyLine": 64723,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Ordo '85s' = 855. Head on page 855|856; next anchor 857 follows the head by ~48 lines (page foot). Greek and Latin parallel columns.",
+      "newInEdition": true
+    },
+    {
+      "author": "S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Explanatio in Epistolam II ad Corinthios",
+      "kind": "work",
+      "elenchusCol": "",
+      "ordoCol": "913",
+      "bodyCol": 915,
+      "bodyLine": 69359,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Ordo reads 913; body places the head at the foot of page 915|916 (the page before anchors 917|918; 913|914 is two pages earlier, 'other 914' at line 69154). Believe 915; Ordo 913 probably a 3/5 misread. Differs by 2, so noted rather than counted as agree.",
+      "newInEdition": true,
+      "ordoDiffers": true
+    },
+    {
+      "author": "S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Explanatio in Epistolam ad Hebraeos",
+      "kind": "work",
+      "elenchusCol": "",
+      "ordoCol": "95i",
+      "bodyCol": 953,
+      "bodyLine": 72160,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Page header reads '955 ... 954' (left number misread, page 953|954); head sits just below. Ordo '95i' probably 953 (or 951); body settles it as 953.",
+      "newInEdition": true
+    },
+    {
+      "author": "S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Fragmenta in Epistolam B. Jacobi apostoli",
+      "kind": "work",
+      "elenchusCol": "",
+      "ordoCol": "1007",
+      "bodyCol": 1007,
+      "bodyLine": 76152,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Collective heading 'FRAGMENTA IN EPISTOLAS CATHOLICAS (Ex Catena J. A. Crameri, Oxonii 1840)' on same page (1007|1008; header reads '1007 ... 1009'). Ordo agrees.",
+      "newInEdition": true
+    },
+    {
+      "author": "S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Fragmenta in Epistolam I B. Petri",
+      "kind": "work",
+      "elenchusCol": "",
+      "ordoCol": "1001",
+      "bodyCol": 1011,
+      "bodyLine": 76573,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Ordo '1001' vs body: head on page 1011|1012 (next anchor 1013); 1/0 misread, so Ordo is garbled and the body settles it.",
+      "newInEdition": true
+    },
+    {
+      "author": "S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Fragmenta in Epistolam II B. Petri",
+      "kind": "work",
+      "elenchusCol": "",
+      "ordoCol": "1018",
+      "bodyCol": 1017,
+      "bodyLine": 76905,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Page 1017|1018 header '1017 FRAGM. IN EPISTOLAM II B. PETRI 1048(=1018)'; Ordo 1018 agrees.",
+      "newInEdition": true
+    },
+    {
+      "author": "S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Fragmenta in Epistolam I divi Joannis",
+      "kind": "work",
+      "elenchusCol": "",
+      "ordoCol": "1033",
+      "bodyCol": 1021,
+      "bodyLine": 77247,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Ordo '1033' is shared with Jude and is wrong; head 'AD EPISTOLAM I DIVI JOANNIS' sits on page 1021|1022 (header at line 77226). Body settles it.",
+      "newInEdition": true
+    },
+    {
+      "author": "S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Fragmenta in Epistolam Judae",
+      "kind": "work",
+      "elenchusCol": "",
+      "ordoCol": "1033",
+      "bodyCol": 1023,
+      "bodyLine": 77472,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Head 'EPISTOLAM JUDAE' near foot of the page whose running head 'FRAGM. IN EPIST. JUDA' reads 1025 (probably 1023|1024; 3/5 misread), directly before the page headed 'VARIAE LECTIONES' 1025|1026. Ordo '1033' impossible (Variae lectiones begin at 1025). Body col 1023 is an inference from the page order; could be 1024.",
+      "newInEdition": true,
+      "ordoDiffers": true
+    },
+    {
+      "author": "S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "Variae lectiones (ad commentarium in Joannem)",
+      "kind": "editorial",
+      "elenchusCol": "",
+      "ordoCol": "1095",
+      "bodyCol": 1025,
+      "bodyLine": 77495,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Header '1025 VARIAE LECTIONES 1026'; Ordo '1095' = 1025 (2/9 misread). Apparatus of variant readings, Greek words quoted in Latin notes."
+    }
+  ],
+  "problems": [
+    "Front ELENCHUS (raw lines 327-366) prints NO columns at all, so every entry is body-only; Ordo columns are recorded as ordoCol. elenchus/074.txt was the FALLBACK Ordo cut, not the front list.",
+    "Ordo misreads fixed by the body: Acta 198(=757/758), Rom 'T'(=773), 2 Cor 913(body 915), Hebr 95i(body 953), 1 Pet 1001(=1011), 1 Jn and Jude both '1033' (body 1021 and 1023), Var. lect. 1095(=1025), Liber XI 'rivi'(=447), Liber X 285(body 283, head on page 283|284).",
+    "Jude bodyCol 1023 and 2 Cor 915 are inferences from page order (lost page-number digits); +/-1 unresolved for Jude.",
+    "pg-colfind's chain map is unreliable here (e.g. gives col ~748 for line 56801 which is on 757|758); use --near.",
+    "Section heading 'Supplementum ad editionem Joannis Auberti' (no column) is not an entry, noted under the Acta fragments.",
+    "Closing ORDO RERUM region (raw line ~80332 'ORDO RERUM' with entries like 'Testari de seipso...') is an index of topics, not entered. No Greek-free items: all items print Greek and Latin side by side.",
+    "Greek and Latin share column numbers here, so no latin-only items. Commentary is one continuous work with PG 73; the Elenchus lists it as one item, so this volume is essentially ONE work (Cyril on John, bks VII-XII) plus a Supplementum of fragments/NT explanations."
+  ]
+}

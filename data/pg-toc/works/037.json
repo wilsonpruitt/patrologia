@@ -1,0 +1,47 @@
+{
+  "volume": 37,
+  "source": "archive.org patrologia-volumes 037_djvu.txt",
+  "listSource": "elenchus",
+  "elenchusLines": "237-332 (list proper is only lines ~240-252; remainder is Caillau's Praefatio)",
+  "colMap": "cols 17–1600 (pg-colfind --stats)",
+  "entries": [
+    {
+      "author": "S. GREGORIUS THEOLOGUS, ARCHIEPISCOPUS CONSTANTINOPOLITANUS",
+      "title": "Epistolae",
+      "kind": "work",
+      "elenchusCol": "21",
+      "bodyCol": 21,
+      "bodyLine": 664,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Closing Ordo Rerum also gives 21. Title block (Greek head then 'EPISTOLAE S.P.N. GREGORII THEOLOGI') follows Caillau's Praefatio (cols 9-20). Letters run to about col 388."
+    },
+    {
+      "author": "S. GREGORIUS THEOLOGUS, ARCHIEPISCOPUS CONSTANTINOPOLITANUS",
+      "title": "Testamentum",
+      "kind": "work",
+      "elenchusCol": "386",
+      "bodyCol": 389,
+      "bodyLine": 30443,
+      "colStatus": "elenchus-garbled",
+      "greek": "yes",
+      "note": "OCR of the Elenchus reads 386, which falls inside the Epistolae (still running at col 387-388). Ordo Rerum reads 389 and the OCR shows the head 'TESTAMENTUM.' on the 389/390 page with the Greek head following. A Monitum 'De Sancti Gregorii Testamento' (line 30411) sits at the foot of the preceding page (col ~387/388)."
+    },
+    {
+      "author": "S. GREGORIUS THEOLOGUS, ARCHIEPISCOPUS CONSTANTINOPOLITANUS",
+      "title": "Carmina",
+      "kind": "work",
+      "elenchusCol": "39£",
+      "bodyCol": 398,
+      "bodyLine": 31038,
+      "colStatus": "elenchus-garbled",
+      "greek": "yes",
+      "note": "Elenchus OCR reads '39£' (final character not a digit; Ordo Rerum reads 398). OCR shows the title block (Greek head, then 'CARMINA. LIBER I. POEMATA THEOLOGICA') on the 397/398 page. A Monitum 'De Sancti Gregorii Poematibus' precedes it at col ~395 (line 30920/30993)."
+    }
+  ],
+  "problems": [
+    "Elenchus list contains only three items; Caillau's Praefatio (col 9) and the Ordo Rerum's Articulus entries are not in the Elenchus, so not entered.",
+    "Elenchus OCR also shows noise lines ('BIBLIOTHECA, RRGIA, QU MCERSIS' and number fragments) from the printed page furniture; ignored.",
+    "pg-colfind col map for this volume is sparse in 385-400 (page numbers lost); columns settled with --near and the Ordo Rerum."
+  ]
+}

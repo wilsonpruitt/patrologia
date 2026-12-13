@@ -1,0 +1,149 @@
+{
+ "volume": 38,
+ "source": "archive.org patrologia-volumes 038_djvu.txt",
+ "listSource": "elenchus",
+ "elenchusLines": "449-505 (as cut; list reads fully, columns missing)",
+ "colMap": "cols 3–1295 (pg-colfind --stats)",
+ "entries": [
+  {
+   "author": "S. GREGORIUS THEOLOGUS, CP. ARCHIEPISCOPUS",
+   "title": "Monitum in S. Gregorii Epitaphia et Epigrammata",
+   "kind": "editorial",
+   "elenchusCol": "",
+   "bodyCol": 9,
+   "bodyLine": 543,
+   "colStatus": "body-only",
+   "greek": "latin-only",
+   "note": "Elenchus prints no column. Ordo reads 9. Body head at line 543, on the volume's opening page (title page lines ~520-541, before the first column anchor 13), so 9 rests on position plus the Ordo, not a printed anchor. Elenchus section head: POEMATA (Continuatio)."
+  },
+  {
+   "author": "S. GREGORIUS THEOLOGUS, CP. ARCHIEPISCOPUS",
+   "title": "Epitaphia",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": null,
+   "bodyLine": 608,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus prints no column. Ordo shows only '1' (digits cut). Body head (Greek ΕΠΙΤΑΦΙΑ, Latin metric version follows) at line 608 lies before the 13 anchor and before the running head 'SECTIO II. EPITAPHIA' (768), i.e. on the opening page-pair 9/10; exact column not readable from the OCR."
+  },
+  {
+   "author": "S. GREGORIUS THEOLOGUS, CP. ARCHIEPISCOPUS",
+   "title": "Epigrammata",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 82,
+   "bodyLine": 6171,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus prints no column. Ordo 82. Title 'SECTIO II. EPIGRAMMATA' at 6171 sits just after the page header read at 6142 (page-pair 81/82); anchor 80 at 5977."
+  },
+  {
+   "author": "S. GREGORIUS THEOLOGUS, CP. ARCHIEPISCOPUS",
+   "title": "Appendix (ad Carmina)",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 151,
+   "bodyLine": 10086,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus prints no column. Ordo 151. Page header '151 APPENDIX AD S. GREGORII THEOL. CARMINA 152' at 10082 (OCR '454 ... 192'); title APPENDIX at 10086."
+  },
+  {
+   "author": "S. GREGORIUS THEOLOGUS, CP. ARCHIEPISCOPUS",
+   "title": "Monitum A. B. Caillau in Tragoediam: Christus Patiens (Monitum novi editoris)",
+   "kind": "editorial",
+   "elenchusCol": "",
+   "bodyCol": 151,
+   "bodyLine": 10088,
+   "colStatus": "body-only",
+   "greek": "latin-only",
+   "note": "Elenchus prints no column. Ordo reads 154. Body head 'MONITUM NOVI EDITORIS (a) IN TRAGOEDIAM: CHRISTUS PATIENS' at 10088 sits on the same 151/152 page-pair as the Appendix title; by OCR it precedes the 153 anchor (10161). Disagreement with Ordo 154 not resolved."
+  },
+  {
+   "author": "S. GREGORIUS THEOLOGUS, CP. ARCHIEPISCOPUS",
+   "title": "Christus Patiens",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 153,
+   "bodyLine": 10162,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus prints no column. Ordo 154. Greek head (ΧΡΙΣΤΟΣ ΠΑΣΧΩΝ) and Latin 'CHRISTUS PATIENS, TRAGOEDIA' at 10162-10180 follow the page marker 153 (10161); 153/154 page-pair."
+  },
+  {
+   "author": "COSMAS HIEROSOLYMITANUS",
+   "title": "Collectio et Interpretatio Historiarum quarum meminit divus Gregorius in Carminibus suis (Commentarii in S. Gregorii Nazianzeni carmina; Ang. Mai Praefatio first)",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 539,
+   "bodyLine": 27501,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus prints no column. Ordo reads '510' for Mai's Praefatio, '51!' for Commentarii, 515 Historiae (digits 5 for 3, i.e. ~540/541/545). Body: title COSMAE HIEROSOLYMITANI COMMENTARII at 27501, directly under the running head '539 COSMAS HIEROSOLYMITANUS 540'. Elenchus note: Greek only edited by Mai, Latin by Migne's editors."
+  },
+  {
+   "author": "NICETAS DAVID",
+   "title": "Paraphrasis Carminum arcanorum S. Gregorii",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 681,
+   "bodyLine": 51663,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus prints no column. Ordo 681. Title block at 51663 follows the page header '681 IN CARMINA ARCANA S. GREGORII 682'."
+  },
+  {
+   "author": "ANONYMUS",
+   "title": "Paraphrasis Carminis S. Gregorii de Libris canonicis (Carmen de libris canonicis cum Anonymi interpretatione)",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 845,
+   "bodyLine": 63243,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus prints no column. Ordo reads '811' for the Carmen and '515' for the Paraphrasis. Body: Carmen title (GREGORII NAZIANZENI CARMEN DE LIBRIS CANONICIS cum Anonymi interpretatione) at 63152 on the page-pair read '549' (probably 843); ANONYMI PARAPHRASIS head at 63243 follows anchor 845. Digits in the Ordo are garbled; body settles it by OCR."
+  },
+  {
+   "author": "S. CAESARIUS, B. GREGORII FRATER",
+   "title": "Notitia ex Galland.",
+   "kind": "editorial",
+   "elenchusCol": "",
+   "bodyCol": 847,
+   "bodyLine": 63431,
+   "colStatus": "body-only",
+   "greek": "latin-only",
+   "note": "Elenchus prints no column. Ordo '$41'. Head S. CAESARIUS ... NOTITIA at 63431, after anchor read 846 (63394; page-pair sequence 845, 847, 849, 851 by line spacing suggests 847) and before the 849/850 running head (63539)."
+  },
+  {
+   "author": "S. CAESARIUS, B. GREGORII FRATER",
+   "title": "Dialogi quatuor, in quibus continentur Explicationes Quaestionum quarumdam de rebus gravibus, Caesario propositarum",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 851,
+   "bodyLine": 63766,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus prints no column (a stray 'D R Uso' in the OCR). Ordo '8l'. Title CAESARII SAPIENTISSIMI VIRI ... DIALOGI QUATUOR at 63766 follows anchor 851 (63697). Dialogus I-IV, ending ~1190; parts not entered (no columns in the Elenchus)."
+  },
+  {
+   "author": "(Indices)",
+   "title": "Indices amplissimi (Similia; Proverbia; Index epistolarum; Index poematum; Index analyticus)",
+   "kind": "editorial",
+   "elenchusCol": "",
+   "bodyCol": 1191,
+   "bodyLine": 88539,
+   "colStatus": "body-only",
+   "greek": "latin-only",
+   "note": "Elenchus prints no column. Ordo reads 491 for Similia (probably 1191). Head INDICES/SIMILIA at 88539-88542 follows anchors read 1189 and 1199 (88434, 88486; 1199 probably 1191). Sub-indices: Proverbia 88858, Index epistolarum 88954, Index poematum 89803, Index analyticus 92164."
+  }
+ ],
+ "problems": [
+  "The Elenchus as cut prints NO columns (only the word 'col.'), so every entry is body-only; the closing Ordo Rerum was used as an independent column source, and its digits are heavily garbled (811 for 843, 515 for 845, 510 for 540, 491 for 1191, etc.).",
+  "Epitaphia: column not determinable (opening page-pair 9/10 by position; no anchors before 13).",
+  "Monitum Caillau: Ordo says 154, OCR places the head on 151/152; unresolved.",
+  "Greek in this volume's OCR is mostly Cyrillic/Latin-letter garble; 'greek' decided by seeing Greek-script garble beside Latin in the body, not by character counts.",
+  "The Elenchus lists sub-heads (Sectio headings, the four Dialogi, Cosmas's Historiae/De rebus physicis etc., Nicetas, Index parts) without columns of their own, so no parts were entered. The Ordo gives Cosmas parts (Historiae, Historiae relatae in operibus rhetoricis 619?, De rebus physicis 651?) with garbled columns; not entered."
+ ],
+ "essentiallyOneWork": false
+}

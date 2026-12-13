@@ -1,0 +1,71 @@
+{
+  "volume": 52,
+  "source": "archive.org patrologia-volumes 052_djvu.txt",
+  "listSource": "elenchus-in-ocr-front-matter",
+  "elenchusLines": "312-346",
+  "colMap": "cols 389-871 (pg-colfind --stats)",
+  "entries": [
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS",
+      "title": "Opuscula XV de motibus Constantinopolitanis, deque iis quae ad utrumque Chrysostomi exsilium spectant",
+      "kind": "work",
+      "elenchusCol": "389",
+      "bodyCol": 389,
+      "bodyLine": 391,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Elenchus prints its columns as a detached number block (389-528 / 529 791 / 191-814 / 845 / 861) away from the titles; mapping to titles is inferred by order. OCR shows the title page at line 391, first column anchor 389 at line 440."
+    },
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS",
+      "title": "Epistolae S. Joannis Chrysostomi et aliquot aliorum",
+      "kind": "work",
+      "elenchusCol": "529",
+      "bodyCol": 529,
+      "bodyLine": 17803,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Block number '529 791' (range 529-791). Head is MONITUM IN EPISTOLAS DUAS ... AD INNOCENTIUM PAPAM on the page opening 529."
+    },
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS",
+      "title": "Spuria",
+      "kind": "work",
+      "elenchusCol": "191",
+      "bodyCol": 791,
+      "bodyLine": 52708,
+      "colStatus": "elenchus-garbled",
+      "greek": "yes",
+      "note": "Block number reads '191-814'; body shows SPURIA head (Monitum, Sermo I in Ascensionem) on page 791/792 and the Spuria run to ca. 844, so '191-814' is read as 791-844 (7->1, 4->1). Elenchus value as read does not match the body."
+    },
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS",
+      "title": "Henrici Savilii et Frontonis Ducaei Notae in tomum III Operum S. Joannis Chrysostomi",
+      "kind": "editorial",
+      "elenchusCol": "845",
+      "bodyCol": 845,
+      "bodyLine": 61558,
+      "colStatus": "agree",
+      "greek": "latin-only",
+      "note": "Body head SELECTA EX NOTIS HENRICI SAVILII ET FRONTONIS DUCAEI. OCR page numbers around the head are garbled (845, 814, 843, 841, 20); sequence is consistent with 845 but confirmed only to about +/-2. Latin notes with quoted Greek words."
+    },
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS",
+      "title": "Index Rerum quae in duabus ejusdem tomi partibus continentur",
+      "kind": "editorial",
+      "elenchusCol": "861",
+      "bodyCol": 861,
+      "bodyLine": 63196,
+      "colStatus": "agree",
+      "greek": "latin-only",
+      "note": "Body head is ORDO RERUM (Migne's own closing list, same object as the Elenchus 'Index Rerum'). Its page ranges are the original Montfaucon-edition pagination of tome III, not Migne columns."
+    }
+  ],
+  "problems": [
+    "No data/pg-toc/elenchus/052.txt cut exists; the Elenchus is at OCR lines 312-336 (titles) and 345-346 (detached number block).",
+    "Elenchus columns are a detached number block; mapping to titles inferred (5 titles, 5 numbers). Spuria number '191-814' garbled (read 791-844).",
+    "Notae column 845 not firmly pinned: nearby OCR page numbers are garbled.",
+    "Closing ORDO RERUM page ranges (e.g. 5-6, 207-218) are Montfaucon page numbers, not Migne columns, so no parts were built from it.",
+    "Volume is essentially two works (Opuscula; Epistolae) plus Spuria homilies, Savile/Fronto notes and the index; no single series."
+  ]
+}

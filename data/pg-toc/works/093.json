@@ -1,0 +1,413 @@
+{
+  "volume": 93,
+  "source": "archive.org patrologia-volumes 093_djvu.txt",
+  "listSource": "elenchus",
+  "elenchusLines": "296-352",
+  "colMap": "cols 13-1787 (pg-colfind --stats); front matter before col 13 unnumbered; the last number 1787 is a misread of ~1747",
+  "entries": [
+    {
+      "author": "OLYMPIODORUS DIACONUS ALEXANDRINUS",
+      "title": "Commentarius in Job",
+      "kind": "work",
+      "elenchusCol": "li",
+      "bodyCol": 13,
+      "bodyLine": 455,
+      "colStatus": "elenchus-garbled",
+      "greek": "yes",
+      "note": "Elenchus 'col. li' (OCR) read as 11; head COMMENTARIUM IN BEATUM JOB at line 455 on page 13|14 (running head 438). Ordo gives Procemium 14, Incipit 18; Ordo's col for the title is unreadable. Notitia, Notitia altera and Monitum before it are editorial and not in the Elenchus."
+    },
+    {
+      "author": "OLYMPIODORUS DIACONUS ALEXANDRINUS",
+      "title": "Commentarius in Proverbia",
+      "kind": "work",
+      "elenchusCol": "470",
+      "bodyCol": 410,
+      "bodyLine": 36640,
+      "colStatus": "elenchus-garbled",
+      "greek": "latin-only",
+      "note": "Elenchus 470 read as 410 (Ordo 410; 1 misread as 7). Head FRAGMENTA IN PROVERBIA SALOMONIS at 36640; nearest page numbers read 468 (=408) and 412, so the head sits at 409-410. Body text is Latin only in the first 110 lines."
+    },
+    {
+      "author": "OLYMPIODORUS DIACONUS ALEXANDRINUS",
+      "title": "Commentarius in Ecclesiasten",
+      "kind": "work",
+      "elenchusCol": "478",
+      "bodyCol": 418,
+      "bodyLine": 37335,
+      "colStatus": "elenchus-garbled",
+      "greek": "yes",
+      "note": "Elenchus 478 read as 418 (Ordo 418). Head COMMENTARII IN ECCLESIASTEN at 37335, just before the page-number line 419; the 'FRAGMENTA IN ECCLESIASTEN' running heads at cols 617-621 (lines 47807, 48121) belong to a second piece of the same book not separately listed in Elenchus or Ordo."
+    },
+    {
+      "author": "OLYMPIODORUS DIACONUS ALEXANDRINUS",
+      "title": "Commentarius in Jeremiam",
+      "kind": "work",
+      "elenchusCol": "627",
+      "bodyCol": 627,
+      "bodyLine": 48660,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Head EJUSDEM OLYMPIODORI / FRAGMENTA IN JEREMIAM (Ex Catena Mich. Ghislerii, Lugd. 1625), Greek KEPHALAION PROTON just after, at 48660; page 629 starts at 48680 so head is on 627|628. Ordo prints 621 (7 misread as 1)."
+    },
+    {
+      "author": "OLYMPIODORUS DIACONUS ALEXANDRINUS",
+      "title": "Commentarius in Lamentationes Jeremiae",
+      "kind": "work",
+      "elenchusCol": "126",
+      "bodyCol": 726,
+      "bodyLine": 57115,
+      "colStatus": "elenchus-garbled",
+      "greek": "yes",
+      "note": "Elenchus 126 and Ordo 126 both read 7 as 1: 726. Body page lines 57079 '135'(=725) and 57082 '...126'(=726), head FRAGMENTA IN JEREMIAE LAMENTATIONES at 57115."
+    },
+    {
+      "author": "OLYMPIODORUS DIACONUS ALEXANDRINUS",
+      "title": "Commentarius in librum Baruch",
+      "kind": "work",
+      "elenchusCol": "162",
+      "bodyCol": 762,
+      "bodyLine": 60179,
+      "colStatus": "elenchus-garbled",
+      "greek": "yes",
+      "note": "Elenchus 162 (7 read as 1); Ordo prints 7623 (=762). Page 761|762 header at 60176, head FRAGMENTA IN LIBRUM BARUCH at 60179."
+    },
+    {
+      "author": "OLYMPIODORUS DIACONUS ALEXANDRINUS",
+      "title": "Commentarius in Epistolam Jeremiae",
+      "kind": "work",
+      "elenchusCol": "714",
+      "bodyCol": 774,
+      "bodyLine": 61461,
+      "colStatus": "elenchus-garbled",
+      "greek": "yes",
+      "note": "Head FRAGMENTA IN EPISTOLAM JEREMIAE at 61461, on the page whose header reads '713/774' (=773|774) at 61300-61306; Elenchus 714 is read as 774 (7 misread as 1). Column is inferred from the page-number lines, no clean number beside the head. Ordo line for this item is unreadable."
+    },
+    {
+      "author": "OLYMPIODORUS DIACONUS ALEXANDRINUS",
+      "title": "Commentarius in Lucam",
+      "kind": "work",
+      "elenchusCol": "119",
+      "bodyCol": 779,
+      "bodyLine": 61881,
+      "colStatus": "elenchus-garbled",
+      "greek": "yes",
+      "note": "Head FRAGMENTUM IN LUCAM at 61881 on page 779|780 (header lines 61842 '779', 61848 '180'); Elenchus 119 read as 779 (7 as 1). Ordo line unreadable."
+    },
+    {
+      "author": "HESYCHIUS PRESBYTER HIEROSOLYMITANUS",
+      "title": "Commentarius in Leviticum",
+      "kind": "work",
+      "elenchusCol": "1 781",
+      "bodyCol": 787,
+      "bodyLine": 62375,
+      "colStatus": "elenchus-garbled",
+      "greek": "latin-only",
+      "note": "Head HESYCH. HIEROSOLYMITANI PRESBYTERI / COMMENTARIUS IN LEVITICUM at 62374-62375, page 787|788 (62302). Elenchus '1 781' (1 for 7) read as 787; Ordo gives Praefatio auctoris 787. Preceded by Hesychii Notitia (line 61976, col ~779-786), editorial, not in the Elenchus. Text Latin only (Latin translation).",
+      "parts": [
+        {
+          "title": "Praefatio auctoris",
+          "ordoCol": "787",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Liber primus",
+          "ordoCol": "*91",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Liber secundus",
+          "ordoCol": "846",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Liber tertius",
+          "ordoCol": "903",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Liber quartus",
+          "ordoCol": "926",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Liber quintus",
+          "ordoCol": "966",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Liber sextus",
+          "ordoCol": "1019",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Liber septimus",
+          "ordoCol": "(no column legible in the Ordo OCR)",
+          "colStatus": "ordo-only"
+        }
+      ]
+    },
+    {
+      "author": "HESYCHIUS PRESBYTER HIEROSOLYMITANUS",
+      "title": "Fragmenta in Psalmos",
+      "kind": "work",
+      "elenchusCol": "1179",
+      "bodyCol": 1179,
+      "bodyLine": 93630,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Head FRAGMENTA IN PSALMOS at 93630 after page-number line 1179 (93582); preceded by 'EJUSDEM HESYCHII HIEROSOLYMITANI FRAGMENTA' at 93624."
+    },
+    {
+      "author": "HESYCHIUS PRESBYTER HIEROSOLYMITANUS",
+      "title": "Fragmenta in XII prophetas minores",
+      "kind": "work",
+      "elenchusCol": "1339",
+      "bodyCol": 1339,
+      "bodyLine": 108575,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Greek head (HESYCHIOU PRESBUTEROU HIEROSOLUMON ... TON IB PROPHETON KAI ESAIOU [KAI DANIEL]) at 108575; Latin head HESYCHII PRESBYTERI JEROSOLYMITANI EPITOME DUODECIM PROPHETARUM ET ISAIAE at 108587; page 1339|1340 header at 108520."
+    },
+    {
+      "author": "HESYCHIUS PRESBYTER HIEROSOLYMITANUS",
+      "title": "Fragmenta in Isaiam",
+      "kind": "work",
+      "elenchusCol": "1370",
+      "bodyCol": 1370,
+      "bodyLine": 111091,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Head (CAPITA ISAIAE PROPHETAE) at 111091 follows page-number line 1370 at 111014. The 12-prophets epitome title covers Isaiah, so no separate Isaiah title block in the OCR."
+    },
+    {
+      "author": "HESYCHIUS PRESBYTER HIEROSOLYMITANUS",
+      "title": "Fragmenta in Ezechielem",
+      "kind": "work",
+      "elenchusCol": "1386",
+      "bodyCol": 1386,
+      "bodyLine": 112325,
+      "colStatus": "agree",
+      "greek": "latin-only",
+      "note": "Running head FRAGMENTA IN EZECHIELEM at 112325 between page numbers 1385 and 1386; again at 112442 (Cap. IX, Villalpandus quotation). Text is Latin."
+    },
+    {
+      "author": "HESYCHIUS PRESBYTER HIEROSOLYMITANUS",
+      "title": "Fragmenta in Danielem",
+      "kind": "work",
+      "elenchusCol": "1387",
+      "bodyCol": 1387,
+      "bodyLine": 112506,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Head FRAGMENTUM IN DANIELEM at 112506, page 1387|1388."
+    },
+    {
+      "author": "HESYCHIUS PRESBYTER HIEROSOLYMITANUS",
+      "title": "Fragmenta in Acta Apostolorum",
+      "kind": "work",
+      "elenchusCol": "1387",
+      "bodyCol": 1387,
+      "bodyLine": 112534,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Elenchus OCR 'jin Aria' read as Acta. Head FRAGMENTA IN ACTA APOSTOLORUM at 112534, page 1387|1388."
+    },
+    {
+      "author": "HESYCHIUS PRESBYTER HIEROSOLYMITANUS",
+      "title": "Fragmenta in Epistolam S. Jacobi",
+      "kind": "work",
+      "elenchusCol": "1390",
+      "bodyCol": 1390,
+      "bodyLine": 112650,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Head FRAGMENTA IN EPISTOLAM I S. JACOBI at 112650, page 1389|1390 (headers 112632, 112638; a running head 'FRAGMENTA IN EPIST. S. PETRI' sits at 112635). Elenchus lists it before Petri."
+    },
+    {
+      "author": "HESYCHIUS PRESBYTER HIEROSOLYMITANUS",
+      "title": "Fragmenta in Epistolam I S. Petri",
+      "kind": "work",
+      "elenchusCol": "1390",
+      "bodyCol": 1390,
+      "bodyLine": 112738,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Head FRAGMENTUM IN EPISTOLAM I S. PETRI at 112738, same page 1389|1390 as Jacobi (before header 1391 at 112780). Elenchus OCR 'I S. Patri'."
+    },
+    {
+      "author": "HESYCHIUS PRESBYTER HIEROSOLYMITANUS",
+      "title": "Fragmenta in Epistolam S. Judae",
+      "kind": "work",
+      "elenchusCol": "1391",
+      "bodyCol": 1391,
+      "bodyLine": 112783,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Head FRAGMENTUM IN EPISTOLAM JUDAE at 112783, page 1391|1392 (header 112780). Elenchus OCR 'S. Juda'."
+    },
+    {
+      "author": "HESYCHIUS PRESBYTER HIEROSOLYMITANUS",
+      "title": "Quaestiones et solutiones variae",
+      "kind": "work",
+      "elenchusCol": "1391",
+      "bodyCol": 1391,
+      "bodyLine": 112803,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Greek head (TOU AGIOU HESYCHIOU PRESBUTEROU HIEROSOLUMON SYNAGOGE APORION KAI EPILYSEON) at 112803, Latin SANCTI HESYCHII PRESBYTERI HIEROSOLYMORUM COLLECTIO DIFFICULTATUM ET SOLUTIONUM at 112813; page 1391|1392."
+    },
+    {
+      "author": "HESYCHIUS PRESBYTER HIEROSOLYMITANUS",
+      "title": "Sermones",
+      "kind": "work",
+      "elenchusCol": "1450",
+      "bodyCol": 1450,
+      "bodyLine": 117565,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Head SANCTI HESYCHII HIEROSOLYMITANI SERMONES at 117571-117574 on page 1449|1450 (running head 117565, number 1150 = 1450 at 117568). Parts as printed in the Ordo (columns OCR-read, not body-confirmed).",
+      "parts": [
+        {
+          "title": "I. In Christi Natalem",
+          "ordoCol": "1450",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "II. De hora qua Dominus dicitur fuisse crucifixus",
+          "ordoCol": "1150",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "III. De Resurrectione Domini",
+          "ordoCol": "1451",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "IV. De S. Maria Deipara",
+          "ordoCol": "1451",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "V. De eadem",
+          "ordoCol": "14",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "VI. In Praesentatione Domini",
+          "ordoCol": "1161",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "VII. In Jacobum fratrem Domini",
+          "ordoCol": "(no column legible in the Ordo OCR)",
+          "colStatus": "ordo-only"
+        }
+      ]
+    },
+    {
+      "author": "HESYCHIUS PRESBYTER HIEROSOLYMITANUS",
+      "title": "De temperantia et virtute",
+      "kind": "work",
+      "elenchusCol": "(not in Elenchus)",
+      "bodyCol": 1479,
+      "bodyLine": 120009,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Listed in the closing Ordo only (Centuria prima 1479, Centuria secunda 1511); body head CENTURIA PRIMA at 120009 with Greek head at 120029, just before the 1481 page-number line (120048); CENTURIA SECUNDA at 122427.",
+      "listedIn": "ordo-only",
+      "parts": [
+        {
+          "title": "Centuria prima",
+          "ordoCol": "1479",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Centuria secunda",
+          "ordoCol": "1511",
+          "colStatus": "ordo-only"
+        }
+      ]
+    },
+    {
+      "author": "HESYCHIUS PRESBYTER HIEROSOLYMITANUS",
+      "title": "Martyrium S. Longini centurionis",
+      "kind": "work",
+      "elenchusCol": "1546",
+      "bodyCol": 1546,
+      "bodyLine": 125008,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Head EJUSDEM HESYCHII MARTYRIUM SANCTI LONGINI CENTURIONIS at 125007-125008 (Greek at 125011) on page 1545|1546 (page-number lines 1h45 at 124998, '1510' at 125004)."
+    },
+    {
+      "author": "LEONTIUS EPISCOPUS NEAPOLEOS IN CYPRO",
+      "title": "Sermones",
+      "kind": "work",
+      "elenchusCol": "1566",
+      "bodyCol": 1566,
+      "bodyLine": 126364,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Elenchus title OCR garbled ('Sénhóhds ieieie et'); the Ordo and body give SERMONES: Sermo in Symeonem (page 1565|1566 header 126316), Sermo in Mediam Pentecosten, Sermo contra Judaeos. Notitiae (Ordo 1559) and Observatio Basnagii (1563) precede, editorial and not in the Elenchus. Parts from the Ordo (columns OCR-read, not body-confirmed).",
+      "parts": [
+        {
+          "title": "I. In Symeonem",
+          "ordoCol": "1566",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "II. In Mediam Pentecosten",
+          "ordoCol": "15*3",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "III. Contra Judaeos",
+          "ordoCol": "1598",
+          "colStatus": "ordo-only"
+        }
+      ]
+    },
+    {
+      "author": "LEONTIUS EPISCOPUS NEAPOLEOS IN CYPRO",
+      "title": "Vita S. Joannis Eleemosynarii",
+      "kind": "work",
+      "elenchusCol": "1613",
+      "bodyCol": 1613,
+      "bodyLine": 129756,
+      "colStatus": "agree",
+      "greek": "latin-only",
+      "note": "Head VITA SANCTI JOANNIS ELEEMOSYNARII, AUCTORE LEONTIO ... INTERPRETE ANASTASIO at 129756-129763 (running head '1613 ... 1614' at 129750); Anastasius's Latin translation, no Greek in the first 120 lines."
+    },
+    {
+      "author": "LEONTIUS EPISCOPUS NEAPOLEOS IN CYPRO",
+      "title": "Vita S. Symeonis Sali, confessoris",
+      "kind": "work",
+      "elenchusCol": "1069",
+      "bodyCol": 1671,
+      "bodyLine": 134549,
+      "colStatus": "disagree",
+      "greek": "yes",
+      "note": "Elenchus '1069', Ordo 1669 (both read as 1669). Body: the Vita text (Sapientissimus Symeon exstitit, line 134568) opens right after a page header '16; / 1672' (=1671|1672) at 134549 and the notes to John's Life, with no title block in the OCR; the 1669|1670 header and any title page are missing from the OCR. I believe the printed lists (1669) over the OCR body, since the page 1669|1670 is where the OCR drops its header; not settled."
+    },
+    {
+      "author": "LEONTIUS EPISCOPUS NEAPOLEOS IN CYPRO",
+      "title": "Leontius Damascenus: Excerpta",
+      "kind": "work",
+      "elenchusCol": "(Elenchus last line illegible)",
+      "bodyCol": 1747,
+      "bodyLine": 139975,
+      "colStatus": "agree",
+      "greek": "unknown",
+      "note": "Listed in the closing Ordo (LEONTIUS DAMASCENUS. Excerpta 1747); the Elenchus' last line ('aom deca do Ee rai') is unreadable and may be this item. Body head LEONTIUS DAMASCENUS at 139975 on the final page, page-number line 1787 at 139927 read as 1747; the OCR holds only a short Notitia for this item before the Ordo, so Greek cannot be judged.",
+      "listedIn": "ordo-only"
+    }
+  ],
+  "problems": [
+    "The automatic cut was a FALLBACK (closing Ordo) because the OCR spells the front title ELENGHUS; a real front Elenchus exists at lines 296-352. Used it; the Ordo (139986-140036, two columns interleaved by the OCR) was the cross-check.",
+    "Elenchus columns are widely misread (7 read as 1 in Lamentationes, Baruch, Epist. Jeremiae, Lucam, Leviticum; 1 read as 7 in Proverbia, Ecclesiasten; 6 read as 0 for Symeon): bodyCol is from the page-number lines in the body and the Ordo, not the Elenchus digit.",
+    "Vita S. Symeonis Sali: lists read 1669; the body shows the Vita text beginning at 1671 with no title block. Marked disagree, unsettled.",
+    "The Elenchus does not list: Olympiodori Notitia / Notitia altera / Monitum / Proemium (cols ~9-14), Hesychii Notitia (~779-786), Leontii Notitiae (1559) and Observatio Basnagii (1563), Fragmenta in Ecclesiasten second piece (cols 617-621), Quercii-style Monita: editorial, not entered.",
+    "The last Elenchus line ('aom deca do Ee rai') is unreadable; the Ordo's Leontius Damascenus Excerpta (1747) is entered as ordo-only.",
+    "Ordo columns for Liber septimus (Hesychius In Leviticum) and Sermo VII (Hesychius) are unreadable; given as such in parts."
+  ]
+}

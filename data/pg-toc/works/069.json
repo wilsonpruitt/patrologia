@@ -1,0 +1,110 @@
+{
+ "volume": 69,
+ "source": "archive.org patrologia-volumes 069_djvu.txt",
+ "listSource": "elenchus",
+ "elenchusLines": "283-327",
+ "colMap": "cols 3-1521 (pg-colfind --stats; 324 anchors, 182 jumps)",
+ "entries": [
+  {
+   "author": "S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "Glaphyra",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 13,
+   "bodyLine": 666,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus prints no column (none in the list at all). 'ARGUMENTA GLAPHYRORUM' (editorial, Latin) opens cols 9-12 under a page header '11 ... 12' (line 499); the title block 'GLAPHYRORUM IN GENESIM LIBER PRIMUS' (Greek head 666, Latin 696) follows on page 13|14, inferred from the page sequence (next header at 787 reads '16'). The closing Ordo lists Glaphyra books (Genesis...Deuteronomium) with garbled columns, unusable, so no parts."
+  },
+  {
+   "author": "S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "Fragmenta in libros Regum",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 679,
+   "bodyLine": 49160,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Supplement by the Patrologia editor (Elenchus marks it '*'). Elenchus no column; Ordo 679; body page header '679' then 'SUPPLEMENTUM' (49139) and Greek title 'EK TES HERMENEIAS ... EIS TAS BASILEION BIBLOUS' (49151-49157); Latin 'FRAGMENTA EX COMMENTARIIS SANCTI CYRILLI IN LIBROS REGUM' 49160-49164.",
+   "ordoCol": "679"
+  },
+  {
+   "author": "S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "Explanatio in Psalmos",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 715,
+   "bodyLine": 51895,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus no column; Ordo column unreadable (OCR 'riti'). Head 'EXPLANATIO IN PSALMOS.' line 51895 on the page after chain anchor 714 (header OCR '741' at 51873 =~ 715); preceded by Nicetas's preface to his catena in Psalmos (running head 'IN PSALMOS. NICETAE PRAEFATIO', cols about 697-714, not entered). Greek head 'EIS TOUS PSALMOUS' about line 51880."
+  },
+  {
+   "author": "S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "Fragmenta in canticum Moysis",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1275,
+   "bodyLine": 96802,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus no column; Ordo 1275. Running head 'IN CANTICUM MOYSIS' line 96802 under page-number OCR 'P735' (about 1273-1275; chain anchor 1267 lags); sub-heads 'CANTICUM MOYSIS IN EXODO' 96905 and 'IN DEUTERONOMIO' 96918. Page position within 1273-1275 not read exactly.",
+   "ordoCol": "1275"
+  },
+  {
+   "author": "S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "Fragmenta in Proverbia",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1277,
+   "bodyLine": 97160,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus line is '— in Proverbia'. Ordo 1277; body page header OCR '3277' (=1277) at line 97157, head 'FRAGMENTA IN PROVERB. ET CANTICA CANTIC.' 97160, Greek 'EK TES HERMENEIAS ... EIS TAS PAROIMIAS' 97163, Latin 'S. CYRILLI FRAGMENTUM IN PROVERBIA' 97172.",
+   "ordoCol": "1277"
+  },
+  {
+   "author": "S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "Fragmenta in Cantica canticorum",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1277,
+   "bodyLine": 97224,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus line is '— in Cantica canticorum'. Ordo 'ibid.' (=1277). Head 'IN CANTICA CANTICORUM COMMENTARII RELIQUAE' line 97224 on the same page as the Proverbia fragment (next page header 1279 at 97281).",
+   "ordoCol": "ibid. (1277)"
+  },
+  {
+   "author": "S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "Fragmenta in canticum Annae",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1276,
+   "bodyLine": 97068,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus 'M — in canticum Anne'; not in Ordo. Head 'CANTICUM ANNAE MATRIS SAMUELIS IN REGUM PRIMO' line 97068 (Greek 'ODE ANNAS METROS SAMOUEL' just before), on the page whose number OCR reads '1316' (line 96973, about 1275|1276), just after the Moysis canticle section. bodyCol 1276 approximate."
+  },
+  {
+   "author": "S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "Variae lectiones in Glaphyra ex codice Harleano",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1295,
+   "bodyLine": 98373,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus no column; Ordo prints '1394' (garbled; body 1295, 1294 within +-1 of nothing readable). Head 'VARIAE LECTIONES IN GLAPHYRA' line 98373, 'EX CODICE HARLEANO' 98398, after page number 1295 (line 98357). Greek variants with Latin apparatus.",
+   "ordoCol": "1394"
+  }
+ ],
+ "problems": [
+  "The Elenchus prints NO columns at all (two items under the author head: Glaphyra, then 'Supplementum ab editore Patrologiae additum' with seven starred items). All columns are body-only, cross-checked against the closing Ordo Rerum (raw line 101676) which gives 679, 1275, 1277, ibid., 1394 for the supplement items.",
+  "Ordo prints 'Variae Lectiones ... 1394' but the body head sits at 1295; Ordo digit garbled.",
+  "Moysis-canticle page position (1273-1275) not read exactly; Glaphyra bodyCol 13 is inferred from page sequence.",
+  "Nicetas's catena preface (cols about 697-714) and the closing index 'INDEX AD SUPPLEMENTUM' (col 1519) are editorial and not in the Elenchus; not entered. The Elenchus note 'Quae... nunc primum comparent' applies to the supplement.",
+  "Volume is essentially ONE work (Glaphyra) plus an editor's supplement of Cyril fragments: Glaphyra cols 9-678, supplement 679-1521.",
+  "'In canticum Annae': found by a second search at line 97068, page about 1275|1276 (OCR '1316'); column approximate. Moysis head page (1273-1275) and this one are both within +-2 of the Ordo's 1275."
+ ]
+}

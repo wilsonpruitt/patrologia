@@ -1,0 +1,207 @@
+{
+ "volume": 25,
+ "source": "archive.org patrologia-volumes 025_djvu.txt",
+ "listSource": "elenchus",
+ "elenchusLines": "253-272",
+ "colMap": "cols 5-805 (pg-colfind --stats)",
+ "entries": [
+  {
+   "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "Prolegomena",
+   "kind": "editorial",
+   "elenchusCol": "pag. 1",
+   "bodyCol": null,
+   "bodyLine": 347,
+   "colStatus": "agree",
+   "greek": "latin-only",
+   "note": "Elenchus gives a page (pag. 1), not a column; Prolegomena are paginated, not columned. First PROLEGOMENA running head found at OCR line 347 (page vi); the opening head itself sits in the front-matter OCR before it. Latin editorial matter."
+  },
+  {
+   "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "Oratio sive liber contra gentes",
+   "kind": "work",
+   "elenchusCol": "col. 1",
+   "bodyCol": 1,
+   "bodyLine": 40877,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Body anchors start at col 5; head (Greek then Latin) at line 40877 precedes the first anchor, so col 1 is inferred from the Elenchus, ordo and position, not read. Monitum 'In duos contra gentes et de Incarnatione libros' at line 40800."
+  },
+  {
+   "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "Oratio de Incarnatione Verbi",
+   "kind": "work",
+   "elenchusCol": "95",
+   "bodyCol": 95,
+   "bodyLine": 48318,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": ""
+  },
+  {
+   "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "Expositio fidei",
+   "kind": "work",
+   "elenchusCol": "197",
+   "bodyCol": 197,
+   "bodyLine": 56966,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Ordo reads the Admonitio as 191 (garbled) and the text as 200."
+  },
+  {
+   "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "In illud: Omnia mihi tradita sunt a Patre",
+   "kind": "work",
+   "elenchusCol": "207",
+   "bodyCol": 207,
+   "bodyLine": 57686,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Monitum at line 57686; text head 'IN ILLUD' at line 57725 (col 209 page)."
+  },
+  {
+   "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "Encyclica ad episcopos epistola",
+   "kind": "work",
+   "elenchusCol": "219",
+   "bodyCol": 219,
+   "bodyLine": 58635,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Monitum at col 219; text (Epistola encyclica) at line 58752, col 222 by ordo; Greek seen in the body at col 222."
+  },
+  {
+   "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "Apologia contra Arianos",
+   "kind": "work",
+   "elenchusCol": "239",
+   "bodyCol": 239,
+   "bodyLine": 60080,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Admonitio at col 239; Apologia text 247 by ordo. Greek seen at col 247."
+  },
+  {
+   "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "Epistola de Nicenis decretis",
+   "kind": "work",
+   "elenchusCol": "MU",
+   "bodyCol": 411,
+   "bodyLine": 73727,
+   "colStatus": "elenchus-garbled",
+   "greek": "yes",
+   "note": "Elenchus reads 'MU' (no digits). Ordo: Admonitio 411, epistola (De decretis synodi Nicaenae) 415; Greek head at line 73864 (col 416 page).",
+   "ordoCol": "415"
+  },
+  {
+   "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "Epistola de sententia Dionysii",
+   "kind": "work",
+   "elenchusCol": "T1.",
+   "bodyCol": 477,
+   "bodyLine": 79250,
+   "colStatus": "elenchus-garbled",
+   "greek": "yes",
+   "note": "Elenchus reads 'T1.' Ordo: Monitum 'ATI' (477) and text 479; body anchors 476/479 around the Admonitio at line 79250; text head at 479."
+  },
+  {
+   "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "Epistola ad Dracontium",
+   "kind": "work",
+   "elenchusCol": "513",
+   "bodyCol": 521,
+   "bodyLine": 83073,
+   "colStatus": "elenchus-garbled",
+   "greek": "yes",
+   "note": "Elenchus 513 falls inside the preceding work (Dionysii, 479-521); body and ordo give Monitum 521, epistola 525."
+  },
+  {
+   "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "Epistola ad episcopos Aegypti et Libyae",
+   "kind": "work",
+   "elenchusCol": "535",
+   "bodyCol": 535,
+   "bodyLine": 84368,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Ordo reads 555 and the page head reads 556, both consistent with a 3->5 OCR misread of 535 (chain anchors 530 and 542 bracket the head). Greek head at line 84427."
+  },
+  {
+   "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "Apologia ad imperatorem Constantium",
+   "kind": "work",
+   "elenchusCol": "593",
+   "bodyCol": 594,
+   "bodyLine": 89146,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Monitum then Greek head and Latin title ('AD IMPERATOREM CONSTANTIUM APOLOGIA') at lines 89183-89202. OCR page numbers around it are disordered (594 above, 593 below, ordo reads 'p 95'); +-1 accepted."
+  },
+  {
+   "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "Apologia de fuga sua",
+   "kind": "work",
+   "elenchusCol": "643",
+   "bodyCol": 643,
+   "bodyLine": 95065,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Ordo Admonitio reads '613'; chain anchor reads 649 at the head, taken as OCR misread of 643 (Admonitio at line 95065, head 95115)."
+  },
+  {
+   "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "Epistola ad Serapionem de morte Arii",
+   "kind": "work",
+   "elenchusCol": "679",
+   "bodyCol": 679,
+   "bodyLine": 97933,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Admonitio (in this epistle and the next) at col 679; epistola text at 685 by ordo."
+  },
+  {
+   "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "Epistola ad monachos",
+   "kind": "work",
+   "elenchusCol": "691",
+   "bodyCol": 691,
+   "bodyLine": 98555,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": ""
+  },
+  {
+   "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "Historia Arianorum ad monachos",
+   "kind": "work",
+   "elenchusCol": "595",
+   "bodyCol": 695,
+   "bodyLine": 98665,
+   "colStatus": "elenchus-garbled",
+   "greek": "yes",
+   "note": "Elenchus reads 595 (falls inside Apologia ad Constantium); ordo 695; body head at line 98665, tool column 690-694, 695 from the ordo.",
+   "ordoCol": "695"
+  },
+  {
+   "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "Alexandri opuscula duo: Depositio (condemnatio) Arii et sociorum; Epistola synodalis Alexandri Alexandrini",
+   "kind": "crossref",
+   "elenchusCol": "791",
+   "bodyCol": 791,
+   "bodyLine": 106886,
+   "colStatus": "agree",
+   "greek": "unknown",
+   "note": "Only an Admonitio is printed here (col 791); Migne says the two opuscula are already printed in tomus XVIII of his Collectio (Ordo: 'memorantur tantum', 'tomo XII' sic).",
+   "crossRefVolume": 18,
+   "crossRefCol": null
+  }
+ ],
+ "problems": [
+  "Volume is essentially ONE work: S. Athanasius, Opera Pars I (historica et dogmatica); entries are his individual treatises.",
+  "Cols 1-4 unanchored in the OCR, so Contra gentes col 1 is inferred, not read.",
+  "OCR page-number disorder near cols 593-595 and 643-649 (see notes).",
+  "Prolegomena start: Elenchus gives 'pag. 1' not a column; opening head not isolated in OCR (first running head line 347).",
+  "Last item: 'tomo XII' in the ordo is read as XVIII per the Admonitio text ('tomo XVIII nostrae Collectionis'); the Elenchus line is split from the 'Historia' line in the cut (title fragment 'condemnatio Arii' with no author)."
+ ]
+}

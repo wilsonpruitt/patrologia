@@ -1,0 +1,215 @@
+{
+ "volume": 94,
+ "source": "archive.org patrologia-volumes 094_djvu.txt",
+ "listSource": "elenchus",
+ "elenchusLines": "345-376 (front ELENCHUS found by grep; the supplied elenchus/094.txt was a FALLBACK cut of the closing Ordo, lines 116932-117137). Ordo lines 116657-117107 used as cross-check",
+ "colMap": "cols 12-1661 (pg-colfind --stats; map lacks cols 1-11 and has noise near the end)",
+ "entries": [
+  {
+   "author": "S. JOANNES DAMASCENUS",
+   "title": "Notitia",
+   "kind": "editorial",
+   "elenchusCol": "",
+   "bodyCol": 9,
+   "bodyLine": 384,
+   "colStatus": "body-only",
+   "greek": "latin-only",
+   "note": "Harless, Bibliotheca Graeca excerpt (Latin). Ordo prints 9; OCR page map starts at col 12 so the column is inferred from position as first text after the Elenchus, not read from an OCR page number."
+  },
+  {
+   "author": "S. JOANNES DAMASCENUS",
+   "title": "Praefationes",
+   "kind": "editorial",
+   "elenchusCol": "",
+   "bodyCol": 66,
+   "bodyLine": 4052,
+   "colStatus": "body-only",
+   "greek": "latin-only",
+   "note": "One Elenchus word covering Praefatio generalis Michaelis Lequien (Ordo 66; head at line 4052, title block) and Selectae praefationes et epistolae nuncupatoriae from earlier editions (Ordo 98; head at line 5015/5021, col 97-98). Incidental Greek quotations only."
+  },
+  {
+   "author": "S. JOANNES DAMASCENUS",
+   "title": "Prolegomena Leonis Allatii",
+   "kind": "editorial",
+   "elenchusCol": "",
+   "bodyCol": 118,
+   "bodyLine": 6183,
+   "colStatus": "body-only",
+   "greek": "latin-only",
+   "note": "Ordo prints 118; body title block 'LEONIS ALLATII DE S. JOANNE DAMASCENO PROLEGOMENA' follows page number 118 at line 6176. Latin prose with Greek quotations."
+  },
+  {
+   "author": "S. JOANNES DAMASCENUS",
+   "title": "Dissertationes Damascenicae septem",
+   "kind": "editorial",
+   "elenchusCol": "",
+   "bodyCol": 194,
+   "bodyLine": 9170,
+   "colStatus": "body-only",
+   "greek": "latin-only",
+   "note": "Lequien's seven dissertations. Head 'DISSERTATIONES DAMASCENICAE' at line 9170 sits on the page pair 193-194; Ordo gives 194 for Diss. I. Followed in the body (not in Elenchus) by Vita S. Joannis (Ordo '90', garbled) etc.",
+   "parts": [
+    {
+     "title": "Dissertatio I. De processione Spiritus sancti",
+     "ordoCol": "194",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Dissertatio II. De quibusdam auctoritatibus ... Eutyches",
+     "ordoCol": "263",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Dissertatio III. De epistola ad Caesarium monachum ...",
+     "ordoCol": "EIE",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Dissertatio IV. De epistolis variis ... Trisagio ... Petrum Fullonem",
+     "ordoCol": "9»",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Dissertatio V. De oratione ... De iis qui in fide obdormierunt, et de Purgatorio",
+     "ordoCol": "390",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Dissertatio VI. De azymis",
+     "ordoCol": "$61",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Dissertatio VII. De Christianis Nazarenis et eorum fide, necnon de Ebionitis",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    }
+   ]
+  },
+  {
+   "author": "S. JOANNES DAMASCENUS",
+   "title": "Dialectica",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 521,
+   "bodyLine": 32625,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Preceded by 'Ad Dialecticam Praefatio' (Ordo 518; OCR page 518 at line 32487) and Greek/Latin title block ('Fons scientiae', Prologus) after page number 522 at line 32628; the half-title 'DIALECTICA.' at line 32625 sits at col 520-522 (page number misread/lost). Ordo prints no column for Dialectica itself. Ends with Dictionum solutio (Ordo 674)."
+  },
+  {
+   "author": "S. JOANNES DAMASCENUS",
+   "title": "De Haeresibus liber",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 678,
+   "bodyLine": 44728,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Ordo 678; page header at line 44728 reads '677/678 LIBER DE HAERESIBUS'; Greek title block 'PERI AIRESEON EN SYNTOMIA' at line 44766. Preceded by 'Admonitio in librum de haeresibus' (Ordo 675, line 44646; not in Elenchus)."
+  },
+  {
+   "author": "S. JOANNES DAMASCENUS",
+   "title": "Expositio Fidei orthodoxae",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 790,
+   "bodyLine": 53480,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Ordo 790; body page number 790 at line 53477, Greek head 'EKDOSIS AKRIBES TES ORTHODOXOU PISTEOS' at line 53480. Preceded by Prologus in libros de fide orthodoxa (Ordo 783). Four books, chapters listed in Ordo; not split into parts."
+  },
+  {
+   "author": "S. JOANNES DAMASCENUS",
+   "title": "Pro sacris Imaginibus Orationes tres",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1227,
+   "bodyLine": 88627,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Ordo prints '227' (leading 1 dropped) for the group; body title block 'IN TRES ORATIONES S. JOANNIS DAMASCENI PRO SACRIS IMAGINIBUS' at line 88627, OCR page numbers around it garbled (1221, 1978); previous clean page is 1225-1226. Column 1227 is inferred from the Ordo plus that position. Ordo also lists Monitum 1221 (read '1227?'), Oratio II 1255, Oratio III '13513'.",
+   "parts": [
+    {
+     "title": "Monitum in has tres orationes",
+     "ordoCol": "1221",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Oratio II",
+     "ordoCol": "1255",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Oratio III",
+     "ordoCol": "13513",
+     "colStatus": "ordo-only"
+    }
+   ]
+  },
+  {
+   "author": "S. JOANNES DAMASCENUS",
+   "title": "De recta Sententia liber",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1421,
+   "bodyLine": 105720,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Ordo '142l' = 1421; body header '1421 DE RECTA SENTENTIA LIBER. 1422' at line 105720; Latin Admonitio first, Greek text follows on the same page."
+  },
+  {
+   "author": "S. JOANNES DAMASCENUS",
+   "title": "Tractatus contra Jacobitas",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1433,
+   "bodyLine": 106534,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Ordo reads 'lis' (garbled). Body header '1433 CONTRA JACOBITAS. 1434' at line 106534, Admonitio at 106537, Greek title block 'IOANNOY DAMASKHNOY' at 106587; the page opening is 1433-1434."
+  },
+  {
+   "author": "S. JOANNES DAMASCENUS",
+   "title": "Dialogus contra Manichaeos",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1505,
+   "bodyLine": 110580,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Ordo reads 't505' = 1505; body header '1505 DIALOGUS CONTRA MANICHAEOS. 1506' at line 110580 (Admonitio from 1503, line 110513)."
+  },
+  {
+   "author": "S. JOANNES DAMASCENUS",
+   "title": "Disceptatio Christiani et Saraceni",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1585,
+   "bodyLine": 115778,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Ordo 1585; body header '1585 DISPUTATIO CHRISTIANI ET SARACENI' at line 115778, Admonitio at 115781, Greek/Latin title block at 115810-115816. Running head 'DISPUTATIO CHRISTIANI ET SARACENI' recurs through 1594."
+  },
+  {
+   "author": "S. JOANNES DAMASCENUS",
+   "title": "Opusculi de Draconibus et Strygibus fragmentum",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1595,
+   "bodyLine": 116278,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Ordo prints 1593, but col 1593-1594 are still Disceptatio text (line 116005-116011); the Draconibus Admonitio at line 116278 and head 'PERI DRAKONTON / DE DRACONIBUS' at 116300-116305 follow page number 1598 (read; almost certainly 1595, 5 misread as 8) at line 116171. OCR shows the 1595 column but the page number is itself garbled; treat as 1595-1596, not 1593."
+  }
+ ],
+ "problems": [
+  "Front Elenchus prints NO columns at all, so every colStatus is body-only; the Ordo (second list) columns are given in notes.",
+  "Notitia column 9 is not in the OCR page map (map starts at 12); inferred from position.",
+  "Orationes tres: OCR page numbers around 1227 are garbled; 1227 rests on Ordo '227' + position.",
+  "Draconibus: Ordo 1593 lies inside Disceptatio; body places the fragment at about 1595-1596.",
+  "Dialectica: Ordo prints no column; bodyCol 521 is from position between page numbers 520 and 522.",
+  "Ordo-listed apparatus not entered (not in Elenchus, editorial): Vita S. Joannis Damasceni a Joanne patriarcha Hierosolymitano (Ordo '90', garbled), Prologus translatorius in libros Joannis Damasceni (489), Narratio altera ex Vincentii Speculo (498), Alia ex Synaxario Basilii (502), Testimonia Veterum (505), Epistolae variorum de edendis operibus (5l1), Admonitio in librum de haeresibus (675), Dictionum solutio (674), Prologus in libros de fide orthodoxa (783), and the book/chapter lists of the Expositio.",
+  "Volume is ONE author (John of Damascus, Opera I), several works; Elenchus has 13 items."
+ ]
+}

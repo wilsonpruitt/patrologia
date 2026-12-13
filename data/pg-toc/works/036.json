@@ -1,0 +1,454 @@
+{
+ "volume": 36,
+ "source": "archive.org patrologia-volumes 036_djvu.txt",
+ "listSource": "elenchus",
+ "elenchusLines": "raw lines 255-300 (front ELENCHUS); the elenchus/036.txt file was a FALLBACK cut of the closing Ordo, lines 117036-117203, used as the cross-check and for parts",
+ "colMap": "cols 11-1565 (pg-colfind --stats; 178 jumps >2)",
+ "entries": [
+  {
+   "author": "S. GREGORIUS THEOLOGUS, ARCHIEPISCOPUS CONSTANTINOPOLITANUS",
+   "title": "Orationes XXVII-XLV (Orationes theologicae et sequentes)",
+   "kind": "work",
+   "elenchusCol": "Col. 9-623",
+   "bodyCol": 9,
+   "bodyLine": 331,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Elenchus gives the range 'Col. 9-623'. First body head is 'MONITUM IN QUINQUE SEQUENTES THEOLOGICAS ORATIONES' (line 331, col 9-10 page); Oratio XXVII head at line 425 (col 11-12). Ends before APPENDIX at col 665. One entry for the whole set; parts from the closing Ordo, columns as the OCR reads them (many garbled), not body-confirmed.",
+   "parts": [
+    {
+     "title": "Monitum in sequentes theologicas orationes",
+     "ordoCol": "9",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Oratio XXVII (Theologica prima)",
+     "ordoCol": "11 (printed '1t')",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Oratio XXVIII (Theologica secunda)",
+     "ordoCol": "(number lost)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Oratio XXIX (Theologica tertia)",
+     "ordoCol": "74",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Oratio XXX (Theologica quarta)",
+     "ordoCol": "105",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Oratio XXXI (Theologica quinta)",
+     "ordoCol": "(number lost)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Monitum in Orationem XXXII",
+     "ordoCol": "171",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Oratio XXXII",
+     "ordoCol": "17 (printed; digit lost)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Monitum in Orationem XXXIII",
+     "ordoCol": "213",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Oratio XXXIII",
+     "ordoCol": "(number lost)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Monitum in Orationem XXXIV",
+     "ordoCol": "238",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Oratio XXXIV",
+     "ordoCol": "242",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Monitum in Orationem XXXV",
+     "ordoCol": "255",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Oratio XXXV",
+     "ordoCol": "(number lost)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Monitum in Orationem XXXVI",
+     "ordoCol": "265",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Oratio XXXVI",
+     "ordoCol": "266",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Monitum in Orationem XXXVII",
+     "ordoCol": "271",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Oratio XXXVII",
+     "ordoCol": "282",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Monitum in Orationem XXXVIII",
+     "ordoCol": "$10",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Oratio XXXVIII",
+     "ordoCol": "$11",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Monitum in Orationem XXXIX et XL",
+     "ordoCol": "534",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Oratio XXXIX",
+     "ordoCol": "855",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Oratio XL",
+     "ordoCol": "$59",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Monitum in Orationem XLI",
+     "ordoCol": "421",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Oratio XLI",
+     "ordoCol": "427",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Monitum in Orationem XLII",
+     "ordoCol": "455",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Oratio XLII",
+     "ordoCol": "498",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Monitum in Orationem XLIII",
+     "ordoCol": "495",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Oratio XLIII",
+     "ordoCol": "494",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Monitum in Orationem XLIV",
+     "ordoCol": "605",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Oratio XLIV",
+     "ordoCol": "607",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Monitum in Orationem XLV",
+     "ordoCol": "621",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Oratio XLV",
+     "ordoCol": "623",
+     "colStatus": "ordo-only"
+    }
+   ]
+  },
+  {
+   "author": "S. GREGORIUS THEOLOGUS, ARCHIEPISCOPUS CONSTANTINOPOLITANUS",
+   "title": "Appendix: Significatio in Ezechielem",
+   "kind": "work",
+   "elenchusCol": "666",
+   "bodyCol": 666,
+   "bodyLine": 55124,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Preceded by editorial MONITUM (line 55021, col 664-665) and the APPENDIX running head (line 54913). Page prints Greek and Latin side by side. Doubtful/spurious piece per the Monitum. Ordo: 666."
+  },
+  {
+   "author": "S. GREGORIUS THEOLOGUS, ARCHIEPISCOPUS CONSTANTINOPOLITANUS",
+   "title": "Appendix: Metaphrasis in Ecclesiasten",
+   "kind": "crossref",
+   "elenchusCol": "670",
+   "bodyCol": 669,
+   "bodyLine": 55399,
+   "colStatus": "agree",
+   "greek": "unknown",
+   "note": "Body prints only the Greek title 'METAPHRASIS IN ECCLESIASTEN' and 'Vide inter Opera sancti Gregorii Thaumaturgi, hujusce Patrologiae t. X' (so a cross-reference to PG 10, no column given); preceded by 'Monitum in sequentem Metaphrasim' (line 55352). Ordo: 'memoratur tantum', 670.",
+   "crossRefVolume": 10,
+   "crossRefCol": null
+  },
+  {
+   "author": "S. GREGORIUS THEOLOGUS, ARCHIEPISCOPUS CONSTANTINOPOLITANUS",
+   "title": "Appendix: De fide orthodoxa (Tractatus primus et secundus contra Arianos)",
+   "kind": "crossref",
+   "elenchusCol": "615",
+   "bodyCol": 670,
+   "bodyLine": 55408,
+   "colStatus": "elenchus-garbled",
+   "greek": "latin-only",
+   "note": "Elenchus '615' is unreadable/wrong (falls inside the Elenchus's own run of Appendix pieces; body and Ordo put the opening at 670-675). Body: MONITUM in primum tractatum (line 55408, col 670; running head 671-672), Tractatus primus at line 55513 (col ~673-674), Monitum in alterum (~674), Tractatus secundus line 55597 (col 675). Both tractatus print only 'Vide Patrologiae Latinae tom. XX, col. 51 (tr. 1) / col. 49 (tr. 2), inter Opera S. Phebadii Aginnensis': cross-references to PL 20, not PG. Only the editorial Monita are printed here.",
+   "crossRefVolume": "PL 20",
+   "crossRefCol": "51 (tractatus primus); 49 (tractatus secundus)"
+  },
+  {
+   "author": "S. GREGORIUS THEOLOGUS, ARCHIEPISCOPUS CONSTANTINOPOLITANUS",
+   "title": "Fragmentum ex oratione contra astronomos",
+   "kind": "work",
+   "elenchusCol": "675",
+   "bodyCol": 675,
+   "bodyLine": 55606,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Starred in the Elenchus as new to Gregory's works. Greek text with Latin heading; Ordo 675. Shares col 675 with the heading of Tractatus secundus."
+  },
+  {
+   "author": "S. GREGORIUS THEOLOGUS, ARCHIEPISCOPUS CONSTANTINOPOLITANUS",
+   "title": "Liturgia duplex (Liturgia S. Gregorii Coptica; Liturgia S. Gregorii Alexandrina)",
+   "kind": "work",
+   "elenchusCol": "(garbled: 'I e N')",
+   "bodyCol": 677,
+   "bodyLine": 55782,
+   "colStatus": "elenchus-garbled",
+   "greek": "yes",
+   "note": "Elenchus column unreadable. Body: Coptica head at line 55782 (col 677; Latin translation 'ex Coptico conversa', no Greek); Alexandrina head at line 57571 (col ~699-700; Ordo 700; the page prints a Greek title and Greek text beside the Latin). So greek='yes' holds for the Alexandrina part only; Coptica is Latin only. One Elenchus item, two heads; Ordo reads Coptica '671' (=677) and Alexandrina 700.",
+   "parts": [
+    {
+     "title": "Liturgia Coptica",
+     "ordoCol": "671 (read; body 677)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Liturgia Alexandrina",
+     "ordoCol": "700",
+     "colStatus": "ordo-only"
+    }
+   ]
+  },
+  {
+   "author": "S. GREGORIUS THEOLOGUS, ARCHIEPISCOPUS CONSTANTINOPOLITANUS",
+   "title": "Precatio et exorcismus ad immundos spiritus ejiciendos (Fragmenta)",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 754,
+   "bodyLine": 60380,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus prints no column. Ordo reads '154' (=754); page header at lines 60335 ('134') read as 754. Starred. Greek text given with Latin heading."
+  },
+  {
+   "author": "RUFINUS",
+   "title": "Prologus in libros S. Gregorii Nazianzeni",
+   "kind": "work",
+   "elenchusCol": "(garbled: 'is')",
+   "bodyCol": 756,
+   "bodyLine": 60453,
+   "colStatus": "elenchus-garbled",
+   "greek": "latin-only",
+   "note": "Elenchus column unreadable ('is'). Ordo reads '1756' (=756); page header at line 60422 ('190 PROLOGUS RUFINI 190') in the 756-757 page. Rufinus's Latin preface; no Greek."
+  },
+  {
+   "author": "ELIAS CRETENSIS",
+   "title": "Commentarii in orationes S. Gregorii XIX, e codice Basileensi (cura Alberti Iahnii)",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 757,
+   "bodyLine": 60536,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus prints no column (cut off after 'vetii.'). Title page at line 60536 (page 756-757); commentary proper begins col 758 (line 61238, Ordo '158'). Prefatory matter, Conspectus codicis Basileensis, Additamenta (col ~899) and five Indices (col ~914-919; listed by Ordo as 'Indices 918') belong to this item. Greek commentary with Latin annotation. Starred.",
+   "parts": [
+    {
+     "title": "Praefatio",
+     "ordoCol": "146 (garbled)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Conspectus codicis Basileensis",
+     "ordoCol": "7585 (garbled)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Commentarii Eliae",
+     "ordoCol": "T5 (garbled; body 758)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Additamenta ad Eliae commentarios",
+     "ordoCol": "899",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Indices",
+     "ordoCol": "918",
+     "colStatus": "ordo-only"
+    }
+   ]
+  },
+  {
+   "author": "NICETAS SERRONIUS",
+   "title": "Commentarius in orationem I et II S. Gregorii",
+   "kind": "work",
+   "elenchusCol": "943",
+   "bodyCol": 943,
+   "bodyLine": 78188,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Head at line 78188, page 943-944 (running head read '945 ... 944'; chain 942 before). The Ordo lists 'Notitia codicum Mosquensium' (line 77702, col ~941, Ordo read '954') before the commentary, and the commentary on orat. I and II ('970'). Greek text with Latin. Starred.",
+   "parts": [
+    {
+     "title": "Notitia codicum Mosquensium",
+     "ordoCol": "954 (read; body ~941)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Commentarius in orationem I",
+     "ordoCol": "(number lost)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Commentarius in orationem II",
+     "ordoCol": "970",
+     "colStatus": "ordo-only"
+    }
+   ]
+  },
+  {
+   "author": "NONNUS ABBAS",
+   "title": "Historiae (Collectio et expositio historiarum quarum S. Gregorius meminit)",
+   "kind": "work",
+   "elenchusCol": "085 (read)",
+   "bodyCol": 984,
+   "bodyLine": 82812,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Elenchus '085' read as 985. Head at line 82812 sits on the page headed 983-984 (OCR '983 NICETAS SERRONIUS ... 934'), with the next page header read '984'; so 984 +/-1 counted as agree. Greek head 'NONNOY SYNAGOGE KAI EXEGESIS' then Latin. Starred.",
+   "parts": [
+    {
+     "title": "Commentarius in orationem I contra Julianum",
+     "ordoCol": "98 (digit lost)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In orationem II ejusdem contra Julianum",
+     "ordoCol": "1055",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In laudem funebrem S. Basilii",
+     "ordoCol": "105x (garbled)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In orationem in sancta Lumina",
+     "ordoCol": "1066",
+     "colStatus": "ordo-only"
+    }
+   ]
+  },
+  {
+   "author": "BASILIUS MINIMUS",
+   "title": "Scholia in Gregorii orationes contra Julianum imp. et de Herone philosopho et in orationem funebrem in Caesarium fratrem",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1075,
+   "bodyLine": 89488,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus prints no column. Body: 'MONITUM AD SEQUENTIA SCHOLIA BASILII MINIMI' at line 89488 (col 1075-1076; Ordo 1075); scholia run to ~1205. Greek scholia with Latin. Starred.",
+   "parts": [
+    {
+     "title": "Monitum ad scholia sequentia",
+     "ordoCol": "1075",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epistola nuncupatoris ad Constantinum",
+     "ordoCol": "(number lost)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Scholia in Gregorii orationem I contra Julianum",
+     "ordoCol": "079 (read; =1079)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In orationem de Herone philosopho",
+     "ordoCol": "1159",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Ad orationem funebrem in Caesarium fratrem",
+     "ordoCol": "1181",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "De ... et anaphoria (scholium de auto kai anaphoria)",
+     "ordoCol": "203 (read; =1203)",
+     "colStatus": "ordo-only"
+    }
+   ]
+  },
+  {
+   "author": "ANONYMUS",
+   "title": "Scholia in easdem orationes contra Julianum imp.",
+   "kind": "work",
+   "elenchusCol": "1245",
+   "bodyCol": 1205,
+   "bodyLine": 100033,
+   "colStatus": "elenchus-garbled",
+   "greek": "yes",
+   "note": "Head at line 100033, page 1205-1206 (chain 1205 then 1206). Elenchus '1245' is readable but falls inside the Anonymus's own scholia, not at their start; Ordo reads '1215'. Body settles 1205 (digit 0 read as 4 elsewhere in this volume's page numbers). Greek scholia with Latin. Starred.",
+   "parts": [
+    {
+     "title": "Scholia in Orationem I contra Julianum",
+     "ordoCol": "(number lost)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Ejusdem in Orationem II contra Julianum",
+     "ordoCol": "1215",
+     "colStatus": "ordo-only"
+    }
+   ]
+  }
+ ],
+ "problems": [
+  "elenchus/036.txt was a FALLBACK (closing Ordo); the real front Elenchus is at raw lines 255-300 and was read from there.",
+  "The front Elenchus is coarse: one item for Orationes XXVII-XLV (Col. 9-623), no columns for Precatio, Elias, Basilius Minimus; garbled columns for Liturgia, Rufinus, De fide orthodoxa ('615').",
+  "Elenchus Nicetas Serronius item carries only the commentaries on orations I-II; the Ordo also lists a Notitia codicum Mosquensium (body col ~941) before it.",
+  "Index analyticus (body col ~1259-1565) and Index orationum S. Gregorii (col ~1249-1259) are not in the Elenchus; not entered.",
+  "Metaphrasis in Ecclesiasten and the two De fide orthodoxa tractatus print only cross-references (PG 10; PL 20 col. 49/51); no text of their own in this volume.",
+  "Page-number OCR in the 750s and 1200s is lossy (jumps 731->751, 1206->1219); columns 754/756/757 are inferred from page headers read '134','190' and the Ordo ('154','1756').",
+  "Liturgia duplex: Coptica is Latin only; Alexandrina prints Greek; recorded as one entry with greek='yes' (Alexandrina)."
+ ]
+}

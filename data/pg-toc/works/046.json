@@ -1,0 +1,645 @@
+{
+ "volume": 46,
+ "source": "archive.org patrologia-volumes 046_djvu.txt",
+ "listSource": "elenchus",
+ "elenchusLines": "490-602",
+ "colMap": "cols 12-1276 (pg-colfind --stats)",
+ "entries": [
+  {
+   "author": "S. GREGORIUS NYSSENUS EPISCOPUS",
+   "title": "De anima et resurrectione Dialogus qui inscribitur Macrinia (ed. Wolf, collata cum Krabingero)",
+   "kind": "work",
+   "elenchusCol": "11",
+   "bodyCol": 11,
+   "bodyLine": 689,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Section head 'Scripta dogmatica (continuatio)'. Greek head at line 667, Latin at 689; OCR anchor 12."
+  },
+  {
+   "author": "S. GREGORIUS NYSSENUS EPISCOPUS",
+   "title": "De infantibus qui praemature abripiuntur",
+   "kind": "work",
+   "elenchusCol": "161",
+   "bodyCol": 161,
+   "bodyLine": 12730,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": ""
+  },
+  {
+   "author": "S. GREGORIUS NYSSENUS EPISCOPUS",
+   "title": "Testimonia adversus Judaeos, interprete et scholiaste Laurentio Zacagnio",
+   "kind": "work",
+   "elenchusCol": "193",
+   "bodyCol": 193,
+   "bodyLine": 14878,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Section head 'Dogmatica dubia'. Marked * (first appearance among Gregory's works)."
+  },
+  {
+   "author": "S. GREGORIUS NYSSENUS EPISCOPUS",
+   "title": "De sancta Trinitate, quod Spiritus sanctus sit Deus (est epistola 189 S. Basilii)",
+   "kind": "work",
+   "elenchusCol": "235",
+   "bodyCol": 235,
+   "bodyLine": 18377,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Greek head line 18377, Latin 18386; OCR header '9255 ... 236' read as 235|236."
+  },
+  {
+   "author": "S. GREGORIUS NYSSENUS EPISCOPUS",
+   "title": "De differentia essentiae et hypostaseos (est epistola 38 S. Basilii)",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 235,
+   "bodyLine": 18401,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus prints no column for this item (body-only). Prints on the same page as the preceding item (Greek head line 18401, Latin 18413)."
+  },
+  {
+   "author": "S. GREGORIUS NYSSENUS EPISCOPUS",
+   "title": "De anima ad Tatianum (exstat inter opera S. Gregorii Thaumaturgi)",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 235,
+   "bodyLine": 18423,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus prints no column for this item (body-only). Same page (Greek head line 18423, Latin 18429)."
+  },
+  {
+   "author": "S. GREGORIUS NYSSENUS EPISCOPUS",
+   "title": "De professione Christiana",
+   "kind": "work",
+   "elenchusCol": "251",
+   "bodyCol": 237,
+   "bodyLine": 18441,
+   "colStatus": "elenchus-garbled",
+   "greek": "yes",
+   "note": "Section head 'Ascetica et miscellanea'. Elenchus reads 251 (7->1, 3->5 misreads of 237); ordo reads 231; page header near the head reads '257' then 238, i.e. page 237|238."
+  },
+  {
+   "author": "S. GREGORIUS NYSSENUS EPISCOPUS",
+   "title": "De perfecta Christiani forma",
+   "kind": "work",
+   "elenchusCol": "951",
+   "bodyCol": 251,
+   "bodyLine": 19399,
+   "colStatus": "elenchus-garbled",
+   "greek": "yes",
+   "note": "Elenchus '951' read as 251 (9 for 2); body anchors 249/250 then 255; the OCR page numbers there are disordered, head at page 251|252 by position and by the Elenchus/ordo readings. Ordo reads 351."
+  },
+  {
+   "author": "S. GREGORIUS NYSSENUS EPISCOPUS",
+   "title": "De instituto Christiano",
+   "kind": "work",
+   "elenchusCol": "287",
+   "bodyCol": 287,
+   "bodyLine": 22044,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": ""
+  },
+  {
+   "author": "S. GREGORIUS NYSSENUS EPISCOPUS",
+   "title": "Adversus eos qui castigationes aegre ferunt",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 307,
+   "bodyLine": 23481,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus prints no column for this item (body-only). Ordo reads 307 ('DE CASTIGATIONE. 307'); OCR anchor 306 just above the head."
+  },
+  {
+   "author": "S. GREGORIUS NYSSENUS EPISCOPUS",
+   "title": "De virginitate, Epistola exhortatoria ad frugi vitam",
+   "kind": "work",
+   "elenchusCol": "311",
+   "bodyCol": 317,
+   "bodyLine": 24154,
+   "colStatus": "elenchus-garbled",
+   "greek": "yes",
+   "note": "Elenchus 311 (7->1 misread of 317); OCR page headers '015','616' (315|316) precede the head by ~130 lines; chain anchor 319 just after; ordo reads 518 for the first chapter."
+  },
+  {
+   "author": "S. GREGORIUS NYSSENUS EPISCOPUS",
+   "title": "Adversus eos qui baptismum differunt",
+   "kind": "work",
+   "elenchusCol": "415",
+   "bodyCol": 415,
+   "bodyLine": 31163,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Section head 'Orationes' follows at 'Orationes et Epistolae' (line 32270)."
+  },
+  {
+   "author": "S. GREGORIUS NYSSENUS EPISCOPUS",
+   "title": "Contra usurarios",
+   "kind": "work",
+   "elenchusCol": "434",
+   "bodyCol": 434,
+   "bodyLine": 32309,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": ""
+  },
+  {
+   "author": "S. GREGORIUS NYSSENUS EPISCOPUS",
+   "title": "De pauperibus amandis I",
+   "kind": "work",
+   "elenchusCol": "454",
+   "bodyCol": 454,
+   "bodyLine": 33885,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": ""
+  },
+  {
+   "author": "S. GREGORIUS NYSSENUS EPISCOPUS",
+   "title": "De pauperibus amandis II",
+   "kind": "work",
+   "elenchusCol": "494",
+   "bodyCol": 471,
+   "bodyLine": 35224,
+   "colStatus": "elenchus-garbled",
+   "greek": "yes",
+   "note": "Elenchus 494 would fall inside the next work (Contra fornicarios 490); ordo reads '411' (471); OCR anchor 472 just above the head ('ORATIO II')."
+  },
+  {
+   "author": "S. GREGORIUS NYSSENUS EPISCOPUS",
+   "title": "Contra fornicarios",
+   "kind": "work",
+   "elenchusCol": "490",
+   "bodyCol": 490,
+   "bodyLine": 36487,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": ""
+  },
+  {
+   "author": "S. GREGORIUS NYSSENUS EPISCOPUS",
+   "title": "De mortuis",
+   "kind": "work",
+   "elenchusCol": "498",
+   "bodyCol": 498,
+   "bodyLine": 37053,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": ""
+  },
+  {
+   "author": "S. GREGORIUS NYSSENUS EPISCOPUS",
+   "title": "Adhortatoria ad poenitentiam",
+   "kind": "work",
+   "elenchusCol": "539",
+   "bodyCol": 539,
+   "bodyLine": 40137,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Ordo reads 959 (garbled 539)."
+  },
+  {
+   "author": "S. GREGORIUS NYSSENUS EPISCOPUS",
+   "title": "In principium jejuniorum",
+   "kind": "work",
+   "elenchusCol": "539",
+   "bodyCol": 539,
+   "bodyLine": 40148,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": ""
+  },
+  {
+   "author": "S. GREGORIUS NYSSENUS EPISCOPUS",
+   "title": "In apostolos Petrum et Paulum",
+   "kind": "work",
+   "elenchusCol": "539",
+   "bodyCol": 539,
+   "bodyLine": 40159,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Three short orations share page 539|540."
+  },
+  {
+   "author": "S. GREGORIUS NYSSENUS EPISCOPUS",
+   "title": "Contra Manichaeos",
+   "kind": "work",
+   "elenchusCol": "541",
+   "bodyCol": 540,
+   "bodyLine": 40187,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Head at the same page as the three preceding items (page 539|540 by the header at line 40126); Elenchus 541 is +1 of the second column."
+  },
+  {
+   "author": "S. GREGORIUS NYSSENUS EPISCOPUS",
+   "title": "In suam ordinationem",
+   "kind": "work",
+   "elenchusCol": "543",
+   "bodyCol": 543,
+   "bodyLine": 40331,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": ""
+  },
+  {
+   "author": "S. GREGORIUS NYSSENUS EPISCOPUS",
+   "title": "De deitate Filii et Spiritus sancti",
+   "kind": "work",
+   "elenchusCol": "054",
+   "bodyCol": 554,
+   "bodyLine": 41139,
+   "colStatus": "elenchus-garbled",
+   "greek": "yes",
+   "note": "Elenchus '054' (0 for 5); OCR anchors 554/555 around the head."
+  },
+  {
+   "author": "S. GREGORIUS NYSSENUS EPISCOPUS",
+   "title": "In Baptismum Christi",
+   "kind": "work",
+   "elenchusCol": "577",
+   "bodyCol": 577,
+   "bodyLine": 42771,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "OCR anchors lag (573 before the head, 579 after); Elenchus and ordo ('511') agree on 577."
+  },
+  {
+   "author": "S. GREGORIUS NYSSENUS EPISCOPUS",
+   "title": "In Christi Resurrectionem orationes quinque",
+   "kind": "work",
+   "elenchusCol": "599",
+   "bodyCol": 599,
+   "bodyLine": 44557,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Head 'ORATIO PRIMA' at line 44557, between the 599|600 and 601 headers."
+  },
+  {
+   "author": "S. GREGORIUS NYSSENUS EPISCOPUS",
+   "title": "In Ascensionem Christi",
+   "kind": "work",
+   "elenchusCol": "690",
+   "bodyCol": 690,
+   "bodyLine": 50972,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": ""
+  },
+  {
+   "author": "S. GREGORIUS NYSSENUS EPISCOPUS",
+   "title": "De Spiritu sancto",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 695,
+   "bodyLine": 51391,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus prints no column for this item (body-only). Ordo reads 695; OCR header '090' read as 695."
+  },
+  {
+   "author": "S. GREGORIUS NYSSENUS EPISCOPUS",
+   "title": "In S. Stephanum protomartyrem",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 701,
+   "bodyLine": 51912,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus prints no column for this item (body-only). Ordo reads 101 (=701); OCR page headers '401','162' precede the head (701|702)."
+  },
+  {
+   "author": "S. GREGORIUS NYSSENUS EPISCOPUS",
+   "title": "In eumdem (Laudatio altera S. Stephani)",
+   "kind": "work",
+   "elenchusCol": "122",
+   "bodyCol": 721,
+   "bodyLine": 53281,
+   "colStatus": "elenchus-garbled",
+   "greek": "yes",
+   "note": "Elenchus '122' lost the leading 7 (721|722); OCR anchors 721/722 at lines 53246-53255 just above the head."
+  },
+  {
+   "author": "S. GREGORIUS NYSSENUS EPISCOPUS",
+   "title": "De S. Theodoro martyre",
+   "kind": "work",
+   "elenchusCol": "139",
+   "bodyCol": 735,
+   "bodyLine": 54403,
+   "colStatus": "elenchus-garbled",
+   "greek": "yes",
+   "note": "Elenchus '139' unreadable; ordo reads 135; headers place the head ('ENKOMION EIS TON MEGAN MARTYRA THEODORON') on page 735|736 (headers at lines 54334, 54452); page 739 begins at line 54593."
+  },
+  {
+   "author": "S. GREGORIUS NYSSENUS EPISCOPUS",
+   "title": "In XL martyres",
+   "kind": "work",
+   "elenchusCol": "749",
+   "bodyCol": 749,
+   "bodyLine": 55288,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": ""
+  },
+  {
+   "author": "S. GREGORIUS NYSSENUS EPISCOPUS",
+   "title": "In eosdem (Laudatio altera XL martyrum)",
+   "kind": "work",
+   "elenchusCol": "714",
+   "bodyCol": 773,
+   "bodyLine": 56968,
+   "colStatus": "elenchus-garbled",
+   "greek": "yes",
+   "note": "Elenchus '714' unreadable (leading 7 kept, 1 for 7); ordo reads '17133' (773); headers '168','169' before and '116','177','118' after place it at ~773."
+  },
+  {
+   "author": "S. GREGORIUS NYSSENUS EPISCOPUS",
+   "title": "In laudem fratris Basilii",
+   "kind": "work",
+   "elenchusCol": "187",
+   "bodyCol": 781,
+   "bodyLine": 58096,
+   "colStatus": "elenchus-garbled",
+   "greek": "yes",
+   "note": "Elenchus '187' (transposed/misread 781); ordo reads 781 (and 419 in the old numbering); header at line 58002 reads 781|782."
+  },
+  {
+   "author": "S. GREGORIUS NYSSENUS EPISCOPUS",
+   "title": "De Vita S. Patris Ephraem Syri",
+   "kind": "work",
+   "elenchusCol": "819",
+   "bodyCol": 819,
+   "bodyLine": 60343,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": ""
+  },
+  {
+   "author": "S. GREGORIUS NYSSENUS EPISCOPUS",
+   "title": "De Meletio episcopo",
+   "kind": "work",
+   "elenchusCol": "851",
+   "bodyCol": 852,
+   "bodyLine": 62771,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Header '851|852' ends the page the head sits on; OCR anchors 853/855 just after."
+  },
+  {
+   "author": "S. GREGORIUS NYSSENUS EPISCOPUS",
+   "title": "In funere Pulcheriae",
+   "kind": "work",
+   "elenchusCol": "863",
+   "bodyCol": 869,
+   "bodyLine": 63902,
+   "colStatus": "elenchus-garbled",
+   "greek": "yes",
+   "note": "Elenchus 863 and ordo 865 disagree with each other; the OCR chain gives 869|870 at the head and the line count from De Meletio (~1130 lines) fits 869."
+  },
+  {
+   "author": "S. GREGORIUS NYSSENUS EPISCOPUS",
+   "title": "In funere Placillae imp.",
+   "kind": "work",
+   "elenchusCol": "878",
+   "bodyCol": 878,
+   "bodyLine": 64509,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Ordo reads 877."
+  },
+  {
+   "author": "S. GREGORIUS NYSSENUS EPISCOPUS",
+   "title": "De Vita B. Gregorii Thaumaturgi",
+   "kind": "work",
+   "elenchusCol": "893",
+   "bodyCol": 893,
+   "bodyLine": 65651,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "OCR header '895' above the head is read as 893 (3->5 misread); next page header '895|896' at line 65756. Ordo reads 895."
+  },
+  {
+   "author": "S. GREGORIUS NYSSENUS EPISCOPUS",
+   "title": "De Vita S. Macrinae",
+   "kind": "work",
+   "elenchusCol": "959",
+   "bodyCol": 959,
+   "bodyLine": 70343,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": ""
+  },
+  {
+   "author": "S. GREGORIUS NYSSENUS EPISCOPUS",
+   "title": "Epistolae",
+   "kind": "work",
+   "elenchusCol": "999",
+   "bodyCol": 999,
+   "bodyLine": 73345,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Marked * (first appearance in Gregory's works). Heading 'II. EPISTOLAE' at line 73345. Parts and columns taken from the closing Ordo only, as read (many digits garbled; not body-confirmed).",
+   "parts": [
+    {
+     "title": "Epistola I",
+     "ordoCol": "979",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epistola II",
+     "ordoCol": "1009",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epistola III",
+     "ordoCol": "1015",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epistola IV",
+     "ordoCol": "1026",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epistola V",
+     "ordoCol": "1030",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epistola VI",
+     "ordoCol": "10354",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epistola VII",
+     "ordoCol": "1051",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epistola VIII",
+     "ordoCol": "1038",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epistola IX",
+     "ordoCol": "1059",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epistola X",
+     "ordoCol": "1039",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epistola XI",
+     "ordoCol": "1042",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epistola XII",
+     "ordoCol": "1045",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epistola XIII",
+     "ordoCol": "1047",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epistola XIV",
+     "ordoCol": "1050",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epistola XV",
+     "ordoCol": "1054",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epistola XVI",
+     "ordoCol": "1055",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epistola XVII",
+     "ordoCol": "1058",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epistola XVIII",
+     "ordoCol": "1067",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epistola XIX",
+     "ordoCol": "1071",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epistola XX",
+     "ordoCol": "1079",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epistola XXI",
+     "ordoCol": "1086",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epistola XXII",
+     "ordoCol": "1087",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epistola XXIII",
+     "ordoCol": "1087",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epistola XXIV",
+     "ordoCol": "1087",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epistola XXV",
+     "ordoCol": "1091",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Epistola XXVI",
+     "ordoCol": "1102",
+     "colStatus": "ordo-only"
+    }
+   ]
+  },
+  {
+   "author": "S. GREGORIUS NYSSENUS EPISCOPUS",
+   "title": "Fragmenta ex operibus deperditis",
+   "kind": "work",
+   "elenchusCol": "1107",
+   "bodyCol": 1107,
+   "bodyLine": 81508,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": ""
+  },
+  {
+   "author": "S. GREGORIUS NYSSENUS EPISCOPUS",
+   "title": "In diem Natalem Domini",
+   "kind": "work",
+   "elenchusCol": "1123",
+   "bodyCol": 1127,
+   "bodyLine": 82892,
+   "colStatus": "elenchus-garbled",
+   "greek": "yes",
+   "note": "Section head 'Dubia'. Elenchus 1123 would fall inside the preceding work (Fragmenta, cols 1107-1126); OCR headers '5127' and 1128 at lines 82869-82875; ordo reads 1127/1135."
+  },
+  {
+   "author": "S. GREGORIUS NYSSENUS EPISCOPUS",
+   "title": "De occursu Domini, de Deipara Virgine et de justo Joseph",
+   "kind": "work",
+   "elenchusCol": "1151",
+   "bodyCol": 1153,
+   "bodyLine": 84560,
+   "colStatus": "disagree",
+   "greek": "yes",
+   "note": "Elenchus 1151 and ordo 1151 vs OCR chain anchors 1153|1154 at the head (page header '1123' at line 84557). I believe 1151: the line count from the Natalem head (1127) at ~75 lines per column predicts 1149-1151, and two independent printed lists agree; the chain may be offset by a misread header."
+  },
+  {
+   "author": "S. GREGORIUS NYSSENUS EPISCOPUS",
+   "title": "Variorum notae",
+   "kind": "editorial",
+   "elenchusCol": "1182",
+   "bodyCol": 1182,
+   "bodyLine": 86752,
+   "colStatus": "agree",
+   "greek": "latin-only",
+   "note": "Notes (to De perfecta forma, De virginitate, etc.) with Greek quotations; page 1181|1182."
+  },
+  {
+   "author": "S. GREGORIUS NYSSENUS EPISCOPUS",
+   "title": "Index analyticus",
+   "kind": "editorial",
+   "elenchusCol": "1250",
+   "bodyCol": 1250,
+   "bodyLine": 92707,
+   "colStatus": "agree",
+   "greek": "latin-only",
+   "note": "Page 1249|1250."
+  }
+ ],
+ "problems": [
+  "Volume is essentially ONE author (S. Gregorius Nyssenus, Opera pars III-IV: dogmatica dubia, ascetica, orationes, epistolae) but about 40 separate works; not one work.",
+  "Elenchus section heads (Scripta dogmatica continuatio, Dogmatica dubia, Ascetica et miscellanea, Orationes, Dubia) are not entries; mentioned in notes.",
+  "Several short items (Stephanus, Differentia, Tatianum, Castigationes, De Spiritu sancto) have no Elenchus column and are body-only.",
+  "Epistolae: parts come from the Ordo only (26 letters), digits as read, many garbled (979, 10354, 1038, 1039 out of order etc.); not body-confirmed.",
+  "Elenchus also says 'Vide ad calcem hujus tomi collationem ordinis novi cum veteri' (Ordo novus cum vet. collatus, ~col 1269): not entered, no column in the Elenchus.",
+  "Ordo columns in the second (old-edition) column of the Ordo (e.g. 419, 595, 580) are Morell edition numbers, ignored.",
+  "OCR page-number lines are frequently misread in this volume (leading 7 lost in 700s, 5/3 and 7/1 swaps); every 'agree' was checked against two readings where one was doubtful."
+ ]
+}

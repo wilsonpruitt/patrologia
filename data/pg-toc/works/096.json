@@ -1,0 +1,271 @@
+{
+ "volume": 96,
+ "source": "archive.org patrologia-volumes 096_djvu.txt",
+ "listSource": "elenchus",
+ "elenchusLines": "400-449",
+ "colMap": "cols 3-1568 (pg-colfind --stats)",
+ "entries": [
+  {
+   "author": "S. JOANNES DAMASCENUS",
+   "title": "Sacra Parallela (Continuatio)",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 9,
+   "bodyLine": 455,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus prints no column for this item. Head 'DE SACRIS PARALLELIS (CONTINUATIO), STOICHEION B, TITULUS I' at line 455-464; OCR chain still reads 3 (next anchor 11 at line 582, page 11/12). Ordo: Titulus I at 9. Continues PG 95 (Littera A); this volume holds the rest of the alphabet. Tituli are listed in the Ordo with columns; not made parts."
+  },
+  {
+   "author": "S. JOANNES DAMASCENUS",
+   "title": "Excerpta ex Parallelis Rupefucaldinis",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 441,
+   "bodyLine": 35521,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus prints no column for this item. Running head 'PARALLELA RUPEFUCALDINA' at line 35521 on page 441/442 (page 439/440 at line 35359); Monitum ('Post Parallela Vaticana ... Rupefucaldinorum Indicem') line 35541, Index capitum line 35641. No separate Greek/Latin title block found; Greek+Latin text."
+  },
+  {
+   "author": "S. JOANNES DAMASCENUS",
+   "title": "Homiliae",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 541,
+   "bodyLine": 45081,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus prints no column for this item. Head 'HOMILLE.' line 45081 on page 541/542 (539/540 at lines 44582-44588, 543 at line 45224); Monitum in homiliam de Transfiguratione line 45084. Contains Homilia I-XII with sub-homilies (Transfiguratio, Ficus arefacta, Parasceve, Sabbatum sanctum, Annuntiatio, Nativitas I-II, Dormitio I-III, Laudatio S. Joannis Chrysostomi, S. Barbarae) and a fragment from the Catena in Lucam at col 815-816. The closing Ordo gives the homilies garbled or no columns, so no `parts` were built."
+  },
+  {
+   "author": "S. JOANNES DAMASCENUS",
+   "title": "Precationes tres",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 816,
+   "bodyLine": 65609,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus prints no column for this item. Latin note 'Tres precationes istas ante sumptionem divinae Eucharistiae ...' then 'Precatio Joannis Damasceni' (Greek 'Euche Ioannou tou Damaskenou') at line 65609, after the Catena fragment ending col 816 (page number 816 at line 65503, 817 at line 65650). Three prayers run to line 65650 and one more after the CARMINA running head."
+  },
+  {
+   "author": "S. JOANNES DAMASCENUS",
+   "title": "Carmina et Cantica",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 817,
+   "bodyLine": 65653,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus prints no column for this item. Head 'CARMINA.' line 65653 between page numbers 817 and 818 (lines 65650/65656); Admonitio 818 (line 65703). Ordo pieces: In Theogoniam, In Theophaniam (826), In Pentecosten (831/851 garbled), In Dominicam Paschae, In Assumptionem, In transfigurationem (847?), Oratio versibus Anacreonticis (853, line 68675). Columns in the Ordo are garbled, so no parts.",
+   "parts": [
+    {
+     "title": "In Theogoniam",
+     "ordoCol": "318 (garbled)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In Theophania",
+     "ordoCol": "826",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In Pentecosten",
+     "ordoCol": "851",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In Dominicam Paschae",
+     "ordoCol": "'gs' (garbled)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In Assumptionem D. N. Jesu Christi",
+     "ordoCol": "815 (garbled)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In transfigurationem Domini nostri Jesu Christi",
+     "ordoCol": "847",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Oratio versibus Anacreonticis",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    }
+   ]
+  },
+  {
+   "author": "S. JOANNES DAMASCENUS",
+   "title": "Vita Barlaam et Joasaph",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 857,
+   "bodyLine": 69236,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus prints no column for this item. 'ADDENDA SUPPLEMENTI VICE / VITA BARLAAM ET JOASAPH / PRAELOQUIUM' line 69227-69239 (page number 856 at line 69150, 859 at line 69308); Ordo reads '457' (read 857). Greek+Latin; editorial supplement from the Patrologiae Editor, not Lequien."
+  },
+  {
+   "author": "S. JOANNES DAMASCENUS",
+   "title": "S. Artemii Passio",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1251,
+   "bodyLine": 99893,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus prints no column for this item. Greek 'YPOMNEMA ... ARTEMIOU' and Latin 'COMMENTARIUS HISTORICUS DE SANCTO ET INCLYTO MAGNO MARTYRE ARTEMIO' lines 99893-99921; Monitum 1250 (line 99857); page 1251 anchor precedes the head, 1254 follows. Ordo reads '1949' (garbled)."
+  },
+  {
+   "author": "S. JOANNES DAMASCENUS",
+   "title": "Joannis Orthodoxi Disputatio cum Manichaeo",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1319,
+   "bodyLine": 104963,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus prints no column for this item. Greek 'DIALEXIS IOANNOU ORTHODOXOU PROS MANICHAION' line 104959, Latin title line 104963; Ordo '1519' read 1319."
+  },
+  {
+   "author": "S. JOANNES DAMASCENUS",
+   "title": "Disputatio Saraceni et Christiani",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1335,
+   "bodyLine": 106136,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus prints no column for this item. Greek 'DIALEXIS SARRAKENOU KAI CHRISTIANOU' line 106136, Latin 'DISPUTATIO SARACENI ET CHRISTIANI' line 106140; Ordo '1595' read 1335."
+  },
+  {
+   "author": "S. JOANNES DAMASCENUS",
+   "title": "Liber adversus Iconoclastas (Joannis Patriarchae Hierosolymitani opusculum adversus Iconoclastas)",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1348,
+   "bodyLine": 106973,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus prints no column for this item. Title block 'JOANNIS PATRIARCHAE HIEROSOLYMITANI OPUSCULUM ADVERSUS ICONOCLASTAS. DISCEPTATIO INVECTIVA' lines 106973-106986, Greek 'DIALOGOS STELITEUTIKOS' line 107008; Ordo '155' read 1348. The body title names Joannes Hierosolymitanus as author, not Damascenus; Elenchus files it under Damascenus."
+  },
+  {
+   "author": "S. JOANNES DAMASCENUS",
+   "title": "Hymni",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1363,
+   "bodyLine": 108386,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus prints no column for this item. Head 'HYMNI.' line 108386 after page number 1363 (line 108376); first piece 'Canon in dormitionem Dei Genitricis' (line 108530). Monitum in sex hymnos 1369 (line 108854). Ordo pieces: Hymnus in dormitionem Dei Genitricis 1365, Idiomela ad exodiasticum, In S. Basilium 1371, In S. Chrysostomum, In S. Nicolaum, In B. Petrum, In B. Georgium, In S. Blasium; columns partly garbled, no parts. Title block 'JOANNIS MONACHI HYMNI' at line 108924.",
+   "parts": [
+    {
+     "title": "Hymnus in dormitionem Dei Genitricis",
+     "ordoCol": "1365",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Idiomela ad exodiasticum pertinentia",
+     "ordoCol": "'137' (garbled)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Hymnus in S. Basilium",
+     "ordoCol": "'1st' (garbled)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Hymnus in S. Chrysostomum",
+     "ordoCol": "'135' (garbled)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Hymnus in S. Nicolaum Myrensem",
+     "ordoCol": "'LES' (garbled)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Hymnus in B. Petrum",
+     "ordoCol": "'1589' (garbled)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Hymnus in B. Georgium",
+     "ordoCol": "'133:' (garbled)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Hymnus in S. Blasium",
+     "ordoCol": "'1w4' (garbled)",
+     "colStatus": "ordo-only"
+    }
+   ]
+  },
+  {
+   "author": "S. JOANNES DAMASCENUS",
+   "title": "Fragmenta in S. Matthaeum",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1407,
+   "bodyLine": 112043,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus prints no column for this item. Head 'S. JOANNIS DAMASCENI / FRAGMENTA IN S. MATTHAEUM' lines 112007-112043; page number '1458' (line 112010, read 1408) precedes, '1109' (read 1409) follows; Ordo 1407. Head on page 1407/1408; not read directly."
+  },
+  {
+   "author": "JOANNES CP. PATRIARCHA",
+   "title": "Epistola ad Constantinum papam",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1415,
+   "bodyLine": 112580,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus prints no column for this item. Notitia 1411/1412 (line 112436, editorial, not in Elenchus); title block 'JOANNES CONSTANTINOPOLITANUS PATRIARCHA. NOTITIA' line 112517; Greek 'EPISTOLE PROS KONSTANTINON PAPAN ROMES' line 112580 on page 1415/1416 (page header at line 112557). Ordo reads garbled."
+  },
+  {
+   "author": "JOANNES NICAENUS ARCHIEPISCOPUS",
+   "title": "De Nativitate Domini sermo",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1435,
+   "bodyLine": 114124,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus prints no column for this item. Notitia at 1433-1434 (line 113977, editorial, not in Elenchus); Greek title 'IOANNOU ARCHIEPISCOPOU NIKAIAS PERI TES GENNESEOS TOU CHRISTOU' line 114124 on page 1435/1436 (header line 114111). Ordo '145' garbled."
+  },
+  {
+   "author": "JOANNES EUBOEENSIS",
+   "title": "Sermo in Conceptionem Sanctissimae Virginis Deiparae",
+   "kind": "work",
+   "elenchusCol": "1479",
+   "bodyCol": 1459,
+   "bodyLine": 115903,
+   "colStatus": "elenchus-garbled",
+   "greek": "yes",
+   "note": "Monitum 1449 (line 115255); Greek head 'IOANNOU MONACHOU KAI PRESBYTEROU EUBOIAS LOGOS EIS TEN SYLLEPSIN TES AGIAS THEOTOKOU' line 115906, Latin line 115912, after page number 1459 (line 115848), 1463 follows. The detached number block at the end of the Elenchus reads 1479 and 1501; mapped by order, 1479 would belong here, but 1479 lies INSIDE this sermon (runs to ~1499), so the Elenchus 1479 is treated as garbled for 1459 (inferred, mapping not certain)."
+  },
+  {
+   "author": "JOANNES EUBOEENSIS",
+   "title": "Sermo in SS. Innocentes et in Rachel",
+   "kind": "work",
+   "elenchusCol": "1501",
+   "bodyCol": 1501,
+   "bodyLine": 119388,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Head 'SERMO IN SANCTOS INNOCENTES' line 119388, Greek line 119398, Latin 'SERMO IN SS. INNOCENTES IN BETHLEEM INTERFECTOS ET IN RACHEL' line 119405. Elenchus number (detached block, second figure '1501') matches the body; assignment of the two detached numbers is inferred from order."
+  }
+ ],
+ "problems": [
+  "The Elenchus prints no columns except a detached block '1479 / 1501' at the end (Joannes Euboeensis sermons); everything else is body-only, confirmed in the body. The closing Ordo is heavily garbled and was used only as a loose cross-check.",
+  "Columns on pages whose numbers OCR lost (Fragmenta in Matthaeum, Excerpta ex Parallelis, Homiliae, Vita Barlaam) are inferred from neighbouring page numbers, +-1-2.",
+  "The Ordo also lists the Tituli of Sacra Parallela (Littera A-Omega continued), Parallela Rupefucaldina Monitum/Index capitum, Notitiae for Joannes CP / Nicaenus, and Joannes Euboeensis; Monitum/Notitia/Index are editorial and not entered. Individual homilies are listed with garbled columns, so Homiliae has no parts.",
+  "The 'Liber adversus Iconoclastas' head names Joannes Patriarcha Hierosolymitanus; Elenchus lists it under Damascenus.",
+  "Essentially a mixed volume, not one work: Sacra Parallela (continued, with the Rupefucaldina excerpts, about 540 columns), homilies, hymns and the editor's supplement of attributed texts (Barlaam, Artemius passion, disputations), and three other Johns (CP, Nicaenus, Euboeensis)."
+ ]
+}

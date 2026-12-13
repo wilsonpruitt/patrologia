@@ -1,0 +1,184 @@
+{
+  "volume": 45,
+  "source": "archive.org patrologia-volumes 045_djvu.txt",
+  "elenchusLines": "raw 245-275 (front, no columns); closing Ordo 98639-98690",
+  "colMap": "cols 13-1554 (pg-colfind --stats)",
+  "listSource": "elenchus",
+  "entries": [
+    {
+      "author": "S. GREGORIUS NYSSENUS EPISCOPUS",
+      "title": "Oratio Catechetica magna",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": null,
+      "bodyLine": 590,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Front Elenchus prints no column numbers (only a 'Col.' header). Head located at line 590 (Greek title block, then Greek prologue); it sits before the first surviving column anchor (13 at line 801), whose lower page numbers are lost in the OCR, so no column is claimed. Closing Ordo prints no column for it."
+    },
+    {
+      "author": "S. GREGORIUS NYSSENUS EPISCOPUS",
+      "title": "De Pythonissa (epistola ad Theodosium episcopum)",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 108,
+      "bodyLine": 7526,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Front Elenchus prints no column numbers (only a 'Col.' header). Closing Ordo prints no readable column."
+    },
+    {
+      "author": "S. GREGORIUS NYSSENUS EPISCOPUS",
+      "title": "Quod non sint tres dii (ad Ablabium)",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 116,
+      "bodyLine": 8054,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Front Elenchus prints no column numbers (only a 'Col.' header). Closing Ordo column unreadable. Body col from OCR anchor 116 at line 8030, page 115|116 area (+-1)."
+    },
+    {
+      "author": "S. GREGORIUS NYSSENUS EPISCOPUS",
+      "title": "De Fide (ad Simplicium)",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 136,
+      "bodyLine": 9326,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Front Elenchus prints no column numbers (only a 'Col.' header). Not listed in the closing Ordo at all (Ordo skips from Quod non sint tres dii to Contra fatum)."
+    },
+    {
+      "author": "S. GREGORIUS NYSSENUS EPISCOPUS",
+      "title": "Contra fatum",
+      "kind": "work",
+      "elenchusCol": "145",
+      "bodyCol": 145,
+      "bodyLine": 10026,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Column 145 read from the closing Ordo (front Elenchus prints none); body running head '145 CONTRA FATUM 146' at line 10026, Greek title block follows."
+    },
+    {
+      "author": "S. GREGORIUS NYSSENUS EPISCOPUS",
+      "title": "Adversus Graecos (ex communibus notionibus)",
+      "kind": "work",
+      "elenchusCol": "175",
+      "bodyCol": 175,
+      "bodyLine": 12029,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Column from the closing Ordo; body col 175/176 (OCR 176 at line 12023 just above the head)."
+    },
+    {
+      "author": "S. GREGORIUS NYSSENUS EPISCOPUS",
+      "title": "De Anima",
+      "kind": "work",
+      "elenchusCol": "181",
+      "bodyCol": 187,
+      "bodyLine": 12843,
+      "colStatus": "elenchus-garbled",
+      "greek": "yes",
+      "note": "Ordo reads 181, but 181-186 fall inside Adversus Graecos; body shows page 187|188 (OCR '487' at 12834, '188' at 12840) before the Greek head at line 12843. Ordo digit misread (7->1)."
+    },
+    {
+      "author": "S. GREGORIUS NYSSENUS EPISCOPUS",
+      "title": "Epistola Canonica (ad Letoium episcopum Melitines)",
+      "kind": "work",
+      "elenchusCol": "222",
+      "bodyCol": 221,
+      "bodyLine": 15339,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Ordo reads 222; body anchor 221 at line 15300, Greek head at 15339."
+    },
+    {
+      "author": "S. GREGORIUS NYSSENUS EPISCOPUS",
+      "title": "Epistola S. Gregorii ad Petrum Sebastenum (with Petri Sebasteni epistola ad S. Gregorium)",
+      "kind": "work",
+      "elenchusCol": "251",
+      "bodyCol": 236,
+      "bodyLine": 16375,
+      "colStatus": "elenchus-garbled",
+      "greek": "yes",
+      "note": "Ordo-only: the front Elenchus omits it; the closing Ordo lists the letter of Gregory to Peter of Sebaste and Peter's reply with a column (read 251). 251 falls inside Contra Eunomium lib. I, so garbled. Body: Greek head at line 16375 after OCR anchor 236 (line 16291); Peter's reply head at 16591, '242' at 16588. Both pieces sit under this one entry.",
+      "listedIn": "ordo-only"
+    },
+    {
+      "author": "S. GREGORIUS NYSSENUS EPISCOPUS",
+      "title": "Contra Eunomium libri duodecim",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 244,
+      "bodyLine": 16774,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Front Elenchus prints no column numbers (only a 'Col.' header). Head: Greek title 'Pros Eunomion antirrhetikos logos' at line 16783, Latin 'Contra Eunomium' at 16826; OCR anchor 244 at line 16717. Ordo prints columns for books but they are garbled/unreliable (e.g. lib. II '4635' vs body lib. II head at ~462, line 33113; lib. III '511' vs body ~566, line 40955; lib. IV body ~615, line 44202; lib. X ~825; XI ~855; XII ~885; 'liber XIII' ~910 line 65542), so no parts array was built."
+    },
+    {
+      "author": "S. GREGORIUS NYSSENUS EPISCOPUS",
+      "title": "Adversus Apollinarem (Antirrheticus)",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 1125,
+      "bodyLine": 80975,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Front Elenchus prints no column numbers (only a 'Col.' header). Greek head line 80975, Latin 'ANTIRRHETICUS ADVERSUS APOLLINAREM' line 80992; OCR anchor 1125 at 80966."
+    },
+    {
+      "author": "S. GREGORIUS NYSSENUS EPISCOPUS",
+      "title": "Adversus eumdem (epistola ad Theophilum Alexandriae episcopum adversus Apollinaristas)",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 1269,
+      "bodyLine": 92212,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Ordo-only: the closing Ordo lists 'ADVERSUS EUMDEM' (the Ordo's Variorum-notae list names 'In Epist. ad Theophilum adv. Apollinarem'); front Elenchus omits it. Greek head 'TOY AYTOY GREGORIOU KATA APOLLINARIOU PROS THEODOSION [sic] EPISKOPON ALEXANDREIAS' at line 92212; OCR anchor 1269 at 92162. Identification as the Theophilus letter is from the Ordo's notes list and the head's wording.",
+      "listedIn": "ordo-only"
+    },
+    {
+      "author": "S. GREGORIUS NYSSENUS EPISCOPUS",
+      "title": "Adversus Arium et Sabellium",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 1281,
+      "bodyLine": 92928,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Front Elenchus prints no column numbers (only a 'Col.' header). Page 1281|1282 (OCR '1951' at 92922 = 1281, '1282' at 92931)."
+    },
+    {
+      "author": "S. GREGORIUS NYSSENUS EPISCOPUS",
+      "title": "Contra Macedonianos",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 1301,
+      "bodyLine": 94417,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Front Elenchus prints no column numbers (only a 'Col.' header). Running head 'ADVERSUS MACEDONIANOS' at 94417 between OCR '4501' (=1301) and '1503' (probably 1302), fuller title block 'ADVERSUS PNEUMATOMACHOS MACEDONIANOS' at 94485; '1303' at 94527. The tool's chain jumps 1298->1366, so the column is inferred from the raw OCR numbers, not from the chain."
+    },
+    {
+      "author": "S. GREGORIUS NYSSENUS EPISCOPUS",
+      "title": "Variorum notae",
+      "kind": "editorial",
+      "elenchusCol": "",
+      "bodyCol": 1533,
+      "bodyLine": 96962,
+      "colStatus": "body-only",
+      "greek": "latin-only",
+      "note": "Editorial apparatus (notes of Fronto Ducaeus and others, on the Catechetical Oration, the Pythonissa letter, Contra Eunomium, and the Theophilus letter, per the Ordo). OCR '1534' at 96959 just above the head; tool anchor 1532."
+    }
+  ],
+  "problems": [
+    "Front Elenchus (raw lines 245-275) prints no column numbers at all; every column was read from the body, and the closing Ordo Rerum (lines 98639-98690) supplied columns for only five items (Contra fatum 145, Adversus Graecos 175, De Anima 181, Epistola Canonica 222, Ep. ad Petrum 251) because its other numbers are lost or garbled.",
+    "Oratio Catechetica magna: head located at line 590 but its column is not readable (before the first surviving anchor, 13).",
+    "Contra Eunomium: Ordo lists lib. I-XII with columns but they are mostly garbled, so kept as one entry with no parts.",
+    "The Elenchus is followed in the OCR by a 'PARS II. DOGMATICA / ANDREAE GALLANDII MONITUM' page (lines ~290-560, before col 13); this is not in the Elenchus list and was not entered.",
+    "Ordo lists 'ADVERSUS EUMDEM' (= ad Theophilum, entered ordo-only) and the Petrum Sebastenum letters, both omitted by the Elenchus; the Ordo also lists four sections of Variorum notae, kept inside one entry.",
+    "Elenchus misprints: 'Be Asima' read as De Anima, 'Adversus Gritecos' as Adversus Graecos, 'Oratio Catechetioa' as Catechetica."
+  ]
+}

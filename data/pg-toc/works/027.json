@@ -1,0 +1,135 @@
+{
+ "volume": 27,
+ "source": "archive.org patrologia-volumes 027_djvu.txt",
+ "listSource": "elenchus",
+ "elenchusLines": "239-289",
+ "colMap": "cols 12–1597 (pg-colfind --stats)",
+ "entries": [
+  {
+   "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "Epistola ad Marcellinum (in interpretationem Psalmorum)",
+   "kind": "work",
+   "elenchusCol": "11",
+   "bodyCol": 11,
+   "bodyLine": 326,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Section head 'OPERUM PARS TERTIA. - EXEGETICA'. Greek head line 334 and Latin head line 326, page 11|12. Admonitio (Ordo 9) is editorial.",
+   "ordoCol": "11"
+  },
+  {
+   "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "Expositiones in Psalmos",
+   "kind": "work",
+   "elenchusCol": "59",
+   "bodyCol": 60,
+   "bodyLine": 3870,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Greek and Latin text; head 'Expositiones in Psalmos' line 3870 (running head on page 59|60). Admonitio (45) and Argumentum (49-54, Ordo read 99) are editorial. Elenchus lists no separate item for the catena fragments printed later (see next entry).",
+   "ordoCol": "59"
+  },
+  {
+   "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "Fragmenta commentariorum in psalmos",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 544,
+   "bodyLine": 42790,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Not in the Elenchus; the Ordo lists 'Monitum in fragmenta subsequentia' and 'Fragmenta commentariorum in psalmos' (page numbers garbled in the OCR, 'Hu' and 'HI'); body head 'Fragmenta commentariorum D. Athanasii' line 42790, Monitum line 42757, on the page before anchor 550. These could be treated as part of the Psalms material; I entered them separately because the Ordo does.",
+   "listedIn": "ordo-only",
+   "ordoCol": "HI (read; Monitum 'Hu')"
+  },
+  {
+   "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "De titulis Psalmorum",
+   "kind": "work",
+   "elenchusCol": "591",
+   "bodyCol": 591,
+   "bodyLine": 46101,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Running head page 591|592 at line 46067, head line 46101; Antonelli's Praefatio follows at 595-597 (Ordo 597; editorial). The work continues to ~col 1540 (Psalm-by-psalm).",
+   "ordoCol": "591"
+  },
+  {
+   "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "Fragmenta in Job",
+   "kind": "work",
+   "elenchusCol": "1344",
+   "bodyCol": 1544,
+   "bodyLine": 115507,
+   "colStatus": "elenchus-garbled",
+   "greek": "yes",
+   "note": "Elenchus prints 1344. OCR page numbers around the head also read 1344/1345 but the chain anchors 1547/1548 follow 150 lines later, so 1344 is a 5-for-3 misread of 1544 (the same misread appears in the Elenchus and the OCR running heads); I believe 1544. No Ordo number readable. Admonitio at line 115506."
+  },
+  {
+   "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "Fragmenta in Canticum",
+   "kind": "work",
+   "elenchusCol": "1341",
+   "bodyCol": 1547,
+   "bodyLine": 115842,
+   "colStatus": "elenchus-garbled",
+   "greek": "yes",
+   "note": "Elenchus prints 1341; Ordo reads 41547 (=1547); Admonitio text at line 115842 (page 1547|1548), 'Fragmenta in Cantica' running head from 1549. I believe 1547.",
+   "ordoCol": "41547 (read)"
+  },
+  {
+   "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "Fragmenta in Matthaeum",
+   "kind": "work",
+   "elenchusCol": "1363",
+   "bodyCol": 1563,
+   "bodyLine": 116741,
+   "colStatus": "elenchus-garbled",
+   "greek": "yes",
+   "note": "Elenchus prints 1363; Ordo 1563; head line 116741 between OCR page numbers 1502 and 1503 (5-for-3 / 6-for-0 misreads of 1562/1563). I believe 1563.",
+   "ordoCol": "1563"
+  },
+  {
+   "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "Fragmenta in Lucam",
+   "kind": "work",
+   "elenchusCol": "1390",
+   "bodyCol": 1590,
+   "bodyLine": 118771,
+   "colStatus": "elenchus-garbled",
+   "greek": "yes",
+   "note": "Elenchus prints 1390; Ordo reads 13590 (=1590); chain anchors at the head read 1588-1594, and the OCR page numbers beside the head read 1583 and 1390. I believe 1590.",
+   "ordoCol": "13590 (read)"
+  },
+  {
+   "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "Fragmentum in Epistolam I ad Corinthios",
+   "kind": "work",
+   "elenchusCol": "1405",
+   "bodyCol": 1604,
+   "bodyLine": 119822,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Elenchus prints 1405 (=1605?); Ordo reads 1104 (=1604); OCR page numbers around the head read 1401/1102 before and 4456/1406 after, so the head lies on page 1603|1604. Within one column of both.",
+   "ordoCol": "1104 (read)"
+  },
+  {
+   "author": "S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "Spuria (Fragmenta spuria in Epistolam II ad Corinthios)",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1604,
+   "bodyLine": 119858,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Not in the Elenchus; Ordo reads 1101 (garbled; 1601 or 1604). Head 'SPURIA' line 119858 immediately after the I Cor fragment, same page, with 'Fragmenta spuria in Epist. II ad Cor.' at line 119925.",
+   "listedIn": "ordo-only",
+   "ordoCol": "1101 (read)"
+  }
+ ],
+ "problems": [
+  "Elenchus is short and prints one column per item; five of the columns (Job, Canticum, Matthaeum, Lucam, I Cor) read 13xx/14xx where the body and Ordo give 15xx/16xx (digit 5->3, 6->4 misreads); each settled by the Ordo and the page-number sequence in the body.",
+  "Editorial matter not entered: Admonitio and Argumentum in psalmos, Antonelli's Praefatio and its Index (Ordo 597), Admonitio in excerpta in Job/Cantica/Luca, Index Graecitatis (Ordo 1609).",
+  "Volume 027 is Athanasius, Operum Pars Tertia, the exegetical works. It is essentially ONE theme but 8 listed items (three real bodies: the Psalms material cols 59-1540, the catena fragments on Job/Canticum/Matthew/Luke/I Cor); Psalms material (Expositiones + De titulis + psalm fragments) is the bulk of the volume."
+ ]
+}

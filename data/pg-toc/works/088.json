@@ -1,0 +1,284 @@
+{
+ "volume": 88,
+ "source": "archive.org patrologia-volumes 088_djvu.txt",
+ "listSource": "elenchus",
+ "elenchusLines": "313-360",
+ "colMap": "cols 2-2015 (pg-colfind --stats; 255 jumps >2)",
+ "entries": [
+  {
+   "author": "COSMAS INDICOPLEUSTES",
+   "title": "Topographia Christiana, sive Christianorum opinio de mundo",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 51,
+   "bodyLine": 3183,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus prints no columns for any item of this volume. Greek head 'XPISTIANIKE TOPOGRAPHIA' (line 3183) follows the contents-of-books page and the 51-52 header; Ordo gives 51 for Prologus I and II. Preceded by Notitia (Ordo 9), Notitia altera (15), Montfaucon's Praefatio (29), Proaemium and six introductory chapters (29-50). Bilingual Greek and Latin."
+  },
+  {
+   "author": "CONSTANTINUS DIACONUS CP.",
+   "title": "Laudatio omnium martyrum",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 419,
+   "bodyLine": 33922,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Preceded by Notitia (line 33853, Ordo 417). Head at line 33922 sits after the '419 ... 420' page header; Ordo number for the Laudatio itself was lost in the OCR. Greek title block (line ~33900) then Latin."
+  },
+  {
+   "author": "CONSTANTINUS DIACONUS CP.",
+   "title": "Disputatio cum Photino Manichaeo (Dialexeis Photeinou Manichaiou kai Paulou Christianou)",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 529,
+   "bodyLine": 37547,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Head at line 37547 on the page-run between the '526' header (line 37253) and the '531 ... 532' header (line 37634); the intervening page numbers were lost, so 529 (page 529-530) is inferred from that gap and from Ordo 'Disputatio prima 530'. Ordo reads the group head as '479' (digit misread; not 479). Also contains Propositiones Christianae adversus Manichaeos and Manichaeorum blasphemiae (Ordo 551, 561) as parts of the same text."
+  },
+  {
+   "author": "S. JOANNES CLIMACUS",
+   "title": "Scala Paradisi",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 631,
+   "bodyLine": 44222,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Greek title block and Latin 'SCALA PARADISI' at lines 44210-44235, between the 629-630 header (Isagoge ad Scalam, line 44121) and the 633-634 header (line 44330); Ordo reads the head '634' but Prologus and Gradus primus '631', so 631. Editorial matter before it (Notitia ~591, Epistola nuncupatoria 583 per Ordo, Isagoge 629) not entered separately."
+  },
+  {
+   "author": "S. JOANNES CLIMACUS (JOANNES SCHOLASTICUS)",
+   "title": "Liber ad Pastorem",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1163,
+   "bodyLine": 86433,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Greek head 'Ioannou Scholastikou pros ton poimena' (line 86425) then Latin 'LIBER AD PASTOREM' (86433); page header just above reads '1164', the next page header lies after Praefatio and Caput I. Ordo reads '1166' for Praefatio and Caput primum (probably 1164 misread, +/-2 uncertain). Recorded 1163 (odd column of the page whose header reads 1164)."
+  },
+  {
+   "author": "JOANNES RAYTHUENSIS",
+   "title": "Scholia in Climacum (Scholia S. Joannis Raythuensis in Climacum)",
+   "kind": "work",
+   "elenchusCol": "(not in Elenchus)",
+   "bodyCol": 1211,
+   "bodyLine": 89556,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Not in the Elenchus; the closing Ordo lists 'Scholia S. Joannis Raythuensis in Climaeum. 1211'. Head 'SANCTI JOANNIS ABBATIS RAYTHU' at line 89556 on the page with chain anchor 1212 (header probably 1211-1212). Greek scholia with Latin.",
+   "listedIn": "ordo-only"
+  },
+  {
+   "author": "AGATHIAS MYRINAEUS",
+   "title": "Historiarum libri quinque",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1267,
+   "bodyLine": 93395,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Greek head 'AGATHIOU SCHOLASTIKOU MYRINAIOU ISTORION A' (line 93395) after the header '1267 HISTORIARUM LIBER I 1268'; Ordo 1268. Preceded by Praefatio (Ordo 1250), Vita (1255), Vulcanius' dedication and preface (1263-1265), none entered. Notae Vulcanii (Ordo 1593) not entered."
+  },
+  {
+   "author": "S. DOROTHEUS ARCHIMANDRITA",
+   "title": "Expositiones et Doctrinae diversae",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1611,
+   "bodyLine": 121031,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Greek head 'Tou osiou patros hemon Dorotheou didaskaliai psychopheleis diaphoroi' (line 121027) and Latin (121031); Ordo 1611. Preceded by Notitia (line 120905, Ordo 1610). Collection: parts from the Ordo, columns as the OCR reads them (several garbled), not body-confirmed.",
+   "parts": [
+    {
+     "title": "Doctrina I (De renuntiatione)",
+     "ordoCol": "$618",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Doctrina II (De humilitate)",
+     "ordoCol": "1659",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Doctrina III (De conscientia)",
+     "ordoCol": "1651",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Doctrina IV (De divino timore)",
+     "ordoCol": "1658",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Doctrina V",
+     "ordoCol": "1675",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Doctrina VI",
+     "ordoCol": "1686",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Doctrina VII",
+     "ordoCol": "1695",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Doctrina VIII (De simultate)",
+     "ordoCol": "1707",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Doctrina IX (De mendacio)",
+     "ordoCol": "1715",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Doctrina X",
+     "ordoCol": "1725",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Doctrina XI",
+     "ordoCol": "1754",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Doctrina XII",
+     "ordoCol": "1147",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Doctrina XIII",
+     "ordoCol": "1762",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Doctrina XIV",
+     "ordoCol": "1774",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Doctrina XV (De jejunio sancto)",
+     "ordoCol": "1787",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Doctrina XVI",
+     "ordoCol": "1794",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Doctrina XVII",
+     "ordoCol": "1799",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Doctrina XVIII (Dialogus)",
+     "ordoCol": "(number lost)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Doctrina XIX",
+     "ordoCol": "1307 (read)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Doctrina XX",
+     "ordoCol": "(number lost)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Doctrina XXI",
+     "ordoCol": "(number lost)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Doctrina XXII",
+     "ordoCol": "(number lost)",
+     "colStatus": "ordo-only"
+    }
+   ]
+  },
+  {
+   "author": "S. DOROTHEUS ARCHIMANDRITA",
+   "title": "Epistolae (Epistolae ad diversos)",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1838,
+   "bodyLine": 140742,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Head 'SANCTI DOROTHEI ABBATIS EPISTOLAE AD DIVERSOS' at line 140742, after the header read '1837 ... 1838' (line 140647); Ordo lists the first letter at '1858' (=1838, 3 read as 5). Greek and Latin. Eight letters in the Ordo."
+  },
+  {
+   "author": "GREGORIUS ANTIOCHENUS EPISCOPUS",
+   "title": "Oratio in mulieres unguentiferas, inque sepulturam divini corporis Domini nostri Jesu Christi",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1847,
+   "bodyLine": 141336,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Preceded by Notitia (line 141228, Ordo '1845' read as 'tsis'). OCR page anchors near here are lossy (anchor 1849 follows the head); Ordo 1847 taken as the column. Greek and Latin."
+  },
+  {
+   "author": "GREGORIUS PRESBYTER ANTIOCHENUS",
+   "title": "De Baptismo Christi sermones duo",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1865,
+   "bodyLine": 143235,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Two sermons. Sermo I (line 143235 'SERMO DE BAPTISMO DOMINI NOSTRI JESU CHRISTI, Ex antiquo interprete', preceded by Mai's Monitum) is Latin only; page header just above read '1855' (=1865). Sermo II is Greek and Latin (first running head 'DE BAPTISMO CHRISTI SERMO II' at line 143716). The Ordo digits ('190', '18') are lost, so 1865 is from the body page run (1863 at line 143006, 1867-1868 header at 143269). greek='yes' holds for Sermo II only."
+  },
+  {
+   "author": "GREGORIUS ANTIOCHENUS EPISCOPUS",
+   "title": "Concio ad exercitum (Oratio ad exercitum)",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1883,
+   "bodyLine": 144558,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Head 'ORATIO AD EXERCITUM' at line 144558, page headed 1883 (header at line 144495); Ordo reads '1&3'. Greek and Latin."
+  },
+  {
+   "author": "JOANNES JEJUNATOR, PATRIARCHA CP.",
+   "title": "Poenitentiale",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1889,
+   "bodyLine": 144852,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Preceded by Notitia (line 144782, Ordo 1887). Head 'POENITENTIALE' with Greek title 'Akolouthia kai taxis epi exomologoumenon' at lines 144852-144856 after the '1889' header; Ordo reads '109'. Greek and Latin."
+  },
+  {
+   "author": "JOANNES JEJUNATOR, PATRIARCHA CP.",
+   "title": "Sermones de Poenitentia et Confessione",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1919,
+   "bodyLine": 148232,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Head 'Sermo ad eos qui peccatorum confessionem Patri suo spirituali edituri sunt' (Greek 'Logos pros ton mellonta exagoreuein', line 148232) after the '1919' header (line 148220); Ordo 1919. Several sermons (Ordo lists Sermo de confessione et poenitentia and Sermo de poenitentia, 1919, 1931) are one Elenchus item. Greek and Latin."
+  }
+ ],
+ "problems": [
+  "The Elenchus prints NO columns at all; every column is body-confirmed, with the closing Ordo as the cross-check, so every entry is body-only.",
+  "Page-number OCR is lossy in the 520s, 1160s and 1840s-1860s; bodyCol for Disputatio cum Photino (529), Liber ad Pastorem (1163), Oratio in mulieres (1847) and De Baptismo sermones (1865) are inferred from nearby anchors and the Ordo, +/-2.",
+  "Entry 'Scholia in Climacum' (Joannes Raythuensis) is listed by the Ordo (col 1211) but omitted from the Elenchus: entered with listedIn='ordo-only'.",
+  "Not entered (editorial/apparatus, in Ordo only): Cosmas Notitiae, Montfaucon's Praefatio, Proaemium and introductory chapters; Climacus' Notitia and Epistola nuncupatoria; Vulcanius' notes on Agathias; indices (Ordo 2009-2011: 'In Agathiam Scholasticum', 'In S. Dorotheam archimandritam'); the final 'Index' pages.",
+  "Elenchus 'Scala Paradisi' and 'Liber ad Pastorem' appear under Joannes Climacus; the Liber ad Pastorem is by Joannes Scholasticus (title block in the body) and is recorded as the Elenchus has it.",
+  "This volume is NOT essentially one work: eight authors, fourteen entries."
+ ]
+}

@@ -1,0 +1,306 @@
+{
+ "volume": 65,
+ "source": "archive.org patrologia-volumes 065_djvu.txt",
+ "listSource": "elenchus",
+ "elenchusLines": "399-456",
+ "colMap": "cols 3-1270 (pg-colfind --stats)",
+ "entries": [
+  {
+   "author": "SEVERIANUS GABALITANUS EPISCOPUS",
+   "title": "Sermones et homiliae",
+   "kind": "work",
+   "elenchusCol": "15-29",
+   "bodyCol": 15,
+   "bodyLine": 755,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Head 'SEVERIANI GABALITANI IN MUNDI CREATIONEM ORATIONES SEX' line 755, after running head '15|16'. Notitia (col 9) not in Elenchus, not entered.",
+   "parts": [
+    {
+     "title": "Orationes in mundi creationem",
+     "ordoCol": "15",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermo de pace",
+     "ordoCol": "15",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Oratio de serpente aeneo",
+     "ordoCol": "15",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Oratio in Dei apparitionem",
+     "ordoCol": "15",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia de pythonibus et maleficiis",
+     "ordoCol": "27",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia contra Judaeos",
+     "ordoCol": "29",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Sermones XV ejusdem",
+     "ordoCol": "29",
+     "colStatus": "ordo-only"
+    }
+   ]
+  },
+  {
+   "author": "THEOPHILUS ALEXANDRINUS EPISCOPUS",
+   "title": "Canones",
+   "kind": "work",
+   "elenchusCol": "P d",
+   "bodyCol": 33,
+   "bodyLine": 1913,
+   "colStatus": "elenchus-garbled",
+   "greek": "yes",
+   "note": "Elenchus digits unreadable ('P d'). Head 'CANONES.' line 1913. No clean page number nearby; col 33 is interpolated between running head '29 THEOPHILUS' (line 1650) and '37|38 CANONES' (line 2170), about 65 lines per column; Ordo Edictum Theophili prints 34, same page-pair. Greek and Latin printed together."
+  },
+  {
+   "author": "THEOPHILUS ALEXANDRINUS EPISCOPUS",
+   "title": "Epistolae paschales",
+   "kind": "work",
+   "elenchusCol": "$T",
+   "bodyCol": 47,
+   "bodyLine": 2931,
+   "colStatus": "elenchus-garbled",
+   "greek": "yes",
+   "note": "Elenchus '$T' unreadable; Ordo prints 47 (and '41' in its other copy). Head 'EPISTOLAE PASCHALES' line 2931 right after running head '47|48'. Greek head (IIEPI TOY KATA TON ... IIAZXA) follows."
+  },
+  {
+   "author": "THEOPHILUS ALEXANDRINUS EPISCOPUS",
+   "title": "Epistolae aliae et variorum ad ipsum",
+   "kind": "work",
+   "elenchusCol": "61",
+   "bodyCol": 61,
+   "bodyLine": 3751,
+   "colStatus": "agree",
+   "greek": "latin-only",
+   "note": "Head 'EPISTOLAE AD DIVERSOS' line 3751 under running head '61'. Text is Jerome's Latin version and Latin only on the page sampled."
+  },
+  {
+   "author": "PALLADIUS HELENOPOLITANUS EPISCOPUS",
+   "title": "Historia Lausiaca (memoratur tantum, utpote jam edita tomo XXXIV, appendicis vice ad Macarii utriusque Scripta)",
+   "kind": "crossref",
+   "elenchusCol": "10",
+   "bodyCol": 70,
+   "bodyLine": 4317,
+   "colStatus": "elenchus-garbled",
+   "greek": "unknown",
+   "note": "Elenchus prints '10' (7 misread as 1); Ordo also '10'. Body line 4317 'HISTORIA LAUSIACA / Exstat hujusce Patrologiae Graecae tom. XXXIV, ex editione J. Henrici Floss' is a one-line mention before running head 71|72; col 70 inferred from Palladius Notitia on 69|70 plus 1.3 columns of lines. No text printed here.",
+   "crossRefVolume": 34,
+   "crossRefCol": ""
+  },
+  {
+   "author": "PALLADIUS HELENOPOLITANUS EPISCOPUS",
+   "title": "Appendix I. Apophthegmata Patrum",
+   "kind": "work",
+   "elenchusCol": "ril",
+   "bodyCol": 71,
+   "bodyLine": 4332,
+   "colStatus": "elenchus-garbled",
+   "greek": "yes",
+   "note": "Elenchus 'ril' = 71. Head 'APPENDICES. APOPHTHEGMATA PATRUM' line 4332 right after running head '71 APPENDIX AD PALLADIUM 72'. Ordo lists ~100 per-abbot pieces (OCR columns heavily garbled in two interleaved copies); not entered as parts."
+  },
+  {
+   "author": "PALLADIUS HELENOPOLITANUS EPISCOPUS",
+   "title": "Appendix II. Aegyptiorum monachorum Paradisus",
+   "kind": "work",
+   "elenchusCol": "Ma",
+   "bodyCol": 442,
+   "bodyLine": 34046,
+   "colStatus": "elenchus-garbled",
+   "greek": "yes",
+   "note": "Elenchus 'Ma' unreadable. Head 'AEGYPTIORUM MONACHORUM HISTORIA, SIVE PARADISUS' line 34046; Ordo prints 442; running head at line 33990 reads '441|442' as OCR '&& ... 412'."
+  },
+  {
+   "author": "PHILOSTORGIUS",
+   "title": "Historia ecclesiastica (Epitome a Photio confecta)",
+   "kind": "work",
+   "elenchusCol": "459",
+   "bodyCol": 459,
+   "bodyLine": 35332,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Greek head EK TON EKKLESIASTIKON ISTORION PHILOSTORGIOU at line 35332 after running head '459|460'. Notitia (457) not entered. Ordo lists Ex libro I-XII and Supplementa (466 ... 625); not entered as parts."
+  },
+  {
+   "author": "B. ATTICUS CP. EPISCOPUS",
+   "title": "Epistola(e)",
+   "kind": "work",
+   "elenchusCol": "038",
+   "bodyCol": 638,
+   "bodyLine": 49702,
+   "colStatus": "elenchus-garbled",
+   "greek": "latin-only",
+   "note": "Elenchus '038' = 638 (Ordo Notitia 638). Atticus section opens at line 49702 (Notitia). Letters themselves start later: 'EPISTOLA AD PATRES CONCILII AFRICANI' line 50507 around col 648-650 (nearby page anchors are garbled, not read). Elenchus gives the author-section column. Latin text only."
+  },
+  {
+   "author": "B. PROCLUS CP. EPISCOPUS",
+   "title": "Orationes",
+   "kind": "work",
+   "elenchusCol": "079",
+   "bodyCol": 679,
+   "bodyLine": 52701,
+   "colStatus": "elenchus-garbled",
+   "greek": "yes",
+   "note": "Elenchus '079' = 679. Head 'S. PROCLI CP. EPISCOPI' / Greek AOTOI line 52701 after anchor 679; Ordo ORATIONES 679. Ordo lists Oratio I-XX with columns; not entered as parts."
+  },
+  {
+   "author": "B. PROCLUS CP. EPISCOPUS",
+   "title": "Homiliae",
+   "kind": "work",
+   "elenchusCol": "83^",
+   "bodyCol": 834,
+   "bodyLine": 65253,
+   "colStatus": "elenchus-garbled",
+   "greek": "yes",
+   "note": "Elenchus '83^' last digit unreadable; Ordo HOMILIAE prints 834 (OCR '854'), Monitum 836. Line 65253 is 'MONITUM IN HOMILIAS SEQUENTES' right after page number 834; no separate HOMILIAE head seen. Greek parallel text follows."
+  },
+  {
+   "author": "B. PROCLUS CP. EPISCOPUS",
+   "title": "Epistola(e)",
+   "kind": "work",
+   "elenchusCol": "851",
+   "bodyCol": 852,
+   "bodyLine": 66668,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Head 'EPISTOLAE SANCTI PROCLI ARCHIEPISCOPI CP. ET VARIORUM' line 66668 after anchor 852 (851 at line 66584); within +-1. Greek parallel (EPISTOLA II). Ordo has per-letter columns; not entered."
+  },
+  {
+   "author": "S. FLAVIANUS CP. EPISCOPUS",
+   "title": "Epistolae",
+   "kind": "work",
+   "elenchusCol": "890",
+   "bodyCol": 890,
+   "bodyLine": 69873,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Head 'S. FLAVIANI EPISTOLAE' line 69873, before running head 891; Greek parallel columns."
+  },
+  {
+   "author": "S. MARCUS EREMITA",
+   "title": "Opuscula S. Marci Eremitae",
+   "kind": "work",
+   "elenchusCol": "906",
+   "bodyCol": 906,
+   "bodyLine": 70958,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Head 'OPUSCULUM I. De lege spirituali' line 70958 after '905|906' running head. Notitiae (893, 900) not entered.",
+   "parts": [
+    {
+     "title": "Opusculum I. De lege spirituali",
+     "ordoCol": "906",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Opusculum II. De his qui putant se ex operibus justificari",
+     "ordoCol": "930",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Opusculum III. De poenitentia",
+     "ordoCol": "966",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Opusculum IV. De baptismo",
+     "ordoCol": "986",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Opusculum V. Praecepta animae necessaria",
+     "ordoCol": "[not printed in the Ordo copy]",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Opusculum VI. De temperantia",
+     "ordoCol": "1054",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Opusculum VII. Disputatio cum causidico",
+     "ordoCol": "1071 [OCR 10714]",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Opusculum VIII. Consultatio intellectus cum sua ipsius anima",
+     "ordoCol": "1105",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Opusculum IX. De jejunio",
+     "ordoCol": "1110",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Opusculum X. De Melchisedech",
+     "ordoCol": "1118",
+     "colStatus": "ordo-only"
+    }
+   ]
+  },
+  {
+   "author": "B. MARCUS DIADOCHUS",
+   "title": "Homilia de ascensione D. N. Jesu Christi",
+   "kind": "work",
+   "elenchusCol": "1143",
+   "bodyCol": 1141,
+   "bodyLine": 89580,
+   "colStatus": "disagree",
+   "greek": "yes",
+   "note": "Elenchus 1143; body: 'HOMILIA DE ASCENSIONE DOMINI' line 89580 immediately after page anchor 1141 (line 89576), Monitum at 1139-1140. I believe the body (1141); Elenchus may be 1141 with a misread digit."
+  },
+  {
+   "author": "B. MARCUS DIADOCHUS",
+   "title": "Homilia contra Arianos",
+   "kind": "work",
+   "elenchusCol": "1149",
+   "bodyCol": 1149,
+   "bodyLine": 90143,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Greek head KATA ARIANON line 90143 after anchor 1149."
+  },
+  {
+   "author": "B. MARCUS DIADOCHUS",
+   "title": "Capita centum de perfectione spirituali",
+   "kind": "work",
+   "elenchusCol": "1167",
+   "bodyCol": 1167,
+   "bodyLine": 91496,
+   "colStatus": "agree",
+   "greek": "latin-only",
+   "note": "Head line 91496 on page 1167|1168; Latin only (Franciscus Turrianus interpres)."
+  },
+  {
+   "author": "MARCUS DIACONUS",
+   "title": "Vita S. Porphyrii episcopi Gazensis",
+   "kind": "work",
+   "elenchusCol": "1911",
+   "bodyCol": 1211,
+   "bodyLine": 95122,
+   "colStatus": "elenchus-garbled",
+   "greek": "latin-only",
+   "note": "Elenchus '1911' = 1211. Head line 95122 after anchor 1211; Latin interpretation by Gentianus Hervetus only. Preceding Notitia (900) not entered."
+  }
+ ],
+ "problems": [
+  "Ordo lists Apophthegmata Patrum per abbot (~100 pieces), Philostorgius by book, Proclus by oration/letter with columns; OCR of those Ordo columns is heavily garbled, so no parts were built for them (parts given only for Severianus and Marcus Eremita).",
+  "Atticus 'Epistola' entry carries the author-section column (638); the letters begin about col 648 but page anchors there are garbled (lines 50646-50649), not read.",
+  "Canones col 33 interpolated (Elenchus unreadable, no clean anchor near the head).",
+  "Palladius Historia Lausiaca: only a one-line mention referring to PG 34, no body text; no col printed in the cross-reference.",
+  "Not entered (editorial, not in Elenchus): Notitiae to each author, Veterum testimonia (Proclus 658), Monita; Ordo page at 99449-99845 and 100450-100900 are two copies of the Ordo in the OCR.",
+  "Volume is a collection of several authors and works, not one work."
+ ]
+}

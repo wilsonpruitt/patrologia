@@ -1,0 +1,368 @@
+{
+ "volume": 39,
+ "source": "archive.org patrologia-volumes 039_djvu.txt",
+ "listSource": "elenchus",
+ "elenchusLines": "214-256 (front, raw/pg-djvu/039.txt); closing ORDO RERUM 150295-150817 used as cross-check",
+ "colMap": "cols 1-1863 (pg-colfind --stats)",
+ "entries": [
+  {
+   "author": "S. AMPHILOCHIUS ICONIENSIS",
+   "title": "Notitia historica et litteraria",
+   "kind": "editorial",
+   "elenchusCol": "",
+   "bodyCol": 9,
+   "bodyLine": 272,
+   "colStatus": "body-only",
+   "greek": "latin-only",
+   "note": "Not in the front Elenchus (which lists only Didymus and Nectarius). Ordo prints 9. Body line 272 sits before the first page anchor (15); col 9 follows from the Ordo, not an independent page read.",
+   "listedIn": "ordo-only"
+  },
+  {
+   "author": "S. AMPHILOCHIUS ICONIENSIS",
+   "title": "Vita Amphilochii antiqua",
+   "kind": "editorial",
+   "elenchusCol": "",
+   "bodyCol": 14,
+   "bodyLine": 552,
+   "colStatus": "body-only",
+   "greek": "latin-only",
+   "note": "Ordo prints '44' (OCR), read 14: running head 'VITA ANTIQUA' at line 552 lies between cols 1 and 15 anchors, next anchor 15 after; value 14 is inferred from the Ordo plus the running heads, not read as a page number.",
+   "listedIn": "ordo-only"
+  },
+  {
+   "author": "S. AMPHILOCHIUS ICONIENSIS",
+   "title": "Veterum testimonia",
+   "kind": "editorial",
+   "elenchusCol": "",
+   "bodyCol": 27,
+   "bodyLine": 1630,
+   "colStatus": "body-only",
+   "greek": "latin-only",
+   "note": "Ordo 27; body running head '27 VETERUM TESTIMONIA 28' at line 1630.",
+   "listedIn": "ordo-only"
+  },
+  {
+   "author": "S. AMPHILOCHIUS ICONIENSIS",
+   "title": "Orationes et homiliae (I In Christi natalem; II De occursu Christi; III In Lazarum quatriduanum; IV In mulierem peccatricem; V In diem Sabbati sancti)",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 35,
+   "bodyLine": 2234,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Ordo prints '99' for Oratio I (OCR garble). Head 'ORATIO I.' line 2234; column 35 interpolated from running heads '31 VETERUM TESTIMONIA' (line 1940, col 31) and '...EPISCOPI 44' (col 41/42 at line 2663-2827), about 77 lines per column. Not read directly.",
+   "listedIn": "ordo-only",
+   "parts": [
+    {
+     "title": "Oratio I. In Christi natalem",
+     "ordoCol": "99 [garbled]",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Oratio II. De occursu Christi, et de Deipara, Anna et Simeone",
+     "ordoCol": "43",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Oratio III. In Lazarum quatriduanum",
+     "ordoCol": "59",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Oratio IV. In mulierem peccatricem",
+     "ordoCol": "66",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Oratio V. In diem Sabbati sancti",
+     "ordoCol": "90",
+     "colStatus": "ordo-only"
+    }
+   ]
+  },
+  {
+   "author": "S. AMPHILOCHIUS ICONIENSIS",
+   "title": "Sententiae et excerpta",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 97,
+   "bodyLine": 6954,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Not in Elenchus; Ordo prints no column. Head at lines 6954/7049 near running head '91 SENTENTIAE ET EXCERPTA. 98'; page-pair 97|98 as read from the running head.",
+   "listedIn": "ordo-only"
+  },
+  {
+   "author": "S. AMPHILOCHIUS ICONIENSIS",
+   "title": "Oratio in Mesopentecosten",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 119,
+   "bodyLine": 8791,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Ordo 119. Greek head EIS THN MESOPENTECOSTEN line 8791; next anchor 121 at line 8909.",
+   "listedIn": "ordo-only"
+  },
+  {
+   "author": "DIDYMUS ALEXANDRINUS",
+   "title": "Notitia",
+   "kind": "editorial",
+   "elenchusCol": "",
+   "bodyCol": 133,
+   "bodyLine": 9593,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Not in Elenchus. Ordo prints 131; body head 'DIDYMUS ALEXANDRINUS. NOTITIA' line 9593, page anchors 129/120 before, 134 after (line 9726). Two cols apart; I believe the body (133).",
+   "listedIn": "ordo-only"
+  },
+  {
+   "author": "DIDYMUS ALEXANDRINUS",
+   "title": "Commentarius de Didymo (Mingarelli: De auctore trium librorum De Trinitate)",
+   "kind": "editorial",
+   "elenchusCol": "",
+   "bodyCol": 159,
+   "bodyLine": 11673,
+   "colStatus": "body-only",
+   "greek": "latin-only",
+   "note": "Not in Elenchus. Ordo 159; body 'DE DIDYMO' line 11673, anchor 159 at 11670. Contains Lib. I (cap. I-XXV), Lib. II De Didymi placitis (175) and Veterum de Didymo testimonia (215), not separate entries.",
+   "listedIn": "ordo-only"
+  },
+  {
+   "author": "DIDYMUS ALEXANDRINUS",
+   "title": "De Trinitate libri tres",
+   "kind": "work",
+   "elenchusCol": "210",
+   "bodyCol": 269,
+   "bodyLine": 19749,
+   "colStatus": "elenchus-garbled",
+   "greek": "yes",
+   "note": "Elenchus prints '210' (digit misread). Ordo 'DE TRINITATE LIBRI TRES' (OCR 27..) and Liber primus 270. Head at line 19749 about 114 lines after the 267|268 running head (line 19635), so page 269|270. Greek text starts at once. Ordo lists book/chapter columns; not made parts."
+  },
+  {
+   "author": "DIDYMUS ALEXANDRINUS",
+   "title": "Epistola J. L. Mingarelli de opere antiqui theologi inedito",
+   "kind": "editorial",
+   "elenchusCol": "",
+   "bodyCol": 994,
+   "bodyLine": 79429,
+   "colStatus": "body-only",
+   "greek": "latin-only",
+   "note": "Not in Elenchus. Ordo 994; head at line 79429, anchor 995 at line 79592 (about 2 cols later); read as pair 993|994, 994 per Ordo.",
+   "listedIn": "ordo-only"
+  },
+  {
+   "author": "DIDYMUS ALEXANDRINUS",
+   "title": "Admonitio in librum De Spiritu sancto",
+   "kind": "editorial",
+   "elenchusCol": "",
+   "bodyCol": 1050,
+   "bodyLine": 83016,
+   "colStatus": "body-only",
+   "greek": "latin-only",
+   "note": "Ordo prints '1030' (OCR); body running head '1051 DIDYMI ALEXANDRINI 1052' follows at line 83051, so 1050 is read. Not in Elenchus.",
+   "listedIn": "ordo-only"
+  },
+  {
+   "author": "DIDYMUS ALEXANDRINUS",
+   "title": "Praefatio Hieronymi ad Paulinianum",
+   "kind": "editorial",
+   "elenchusCol": "",
+   "bodyCol": 1051,
+   "bodyLine": 83079,
+   "colStatus": "body-only",
+   "greek": "latin-only",
+   "note": "Ordo 1051; body line 83079 after 1051|1052 running head. Not in Elenchus.",
+   "listedIn": "ordo-only"
+  },
+  {
+   "author": "DIDYMUS ALEXANDRINUS",
+   "title": "De Spiritu sancto (S. Hieronymo interprete)",
+   "kind": "work",
+   "elenchusCol": "1034",
+   "bodyCol": 1054,
+   "bodyLine": 83239,
+   "colStatus": "elenchus-garbled",
+   "greek": "latin-only",
+   "note": "Elenchus '1034' vs Ordo and body 1054 (3 for 5). Head line 83239 after page anchor 1054 (line 83197). Jerome's Latin version only."
+  },
+  {
+   "author": "DIDYMUS ALEXANDRINUS",
+   "title": "Liber contra Manichaeos",
+   "kind": "work",
+   "elenchusCol": "1086",
+   "bodyCol": 1086,
+   "bodyLine": 87448,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Greek head KATA MANICHAION plus Combefis' Latin; anchor 1086 at line 87377. Ordo lists 18 chapters with columns, not made parts."
+  },
+  {
+   "author": "DIDYMUS ALEXANDRINUS",
+   "title": "Fragmenta ex libris deperditis",
+   "kind": "work",
+   "elenchusCol": "1110",
+   "bodyCol": 1110,
+   "bodyLine": 89258,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Anchor 1110 at line 89226."
+  },
+  {
+   "author": "DIDYMUS ALEXANDRINUS",
+   "title": "Fragmenta ex catenis",
+   "kind": "work",
+   "elenchusCol": "1112",
+   "bodyCol": 1112,
+   "bodyLine": 89350,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Anchor 1112 at line 89343. Parts from the closing Ordo.",
+   "parts": [
+    {
+     "title": "Fragmenta in Genesin",
+     "ordoCol": "1112",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Fragmenta in Exodum",
+     "ordoCol": "1114",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Fragmenta in Regum librum II",
+     "ordoCol": "1115",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Fragmenta in Job",
+     "ordoCol": "1119",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Expositio in Psalmos",
+     "ordoCol": "1136",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Fragmenta in Psalmos",
+     "ordoCol": "1611",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Fragmenta in Proverbia",
+     "ordoCol": "1622",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Fragmenta in Joannem",
+     "ordoCol": "1646",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Fragmenta in Actus apostolorum",
+     "ordoCol": "1651",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Fragmenta in Epistolam II ad Corinthios",
+     "ordoCol": "1679",
+     "colStatus": "ordo-only"
+    }
+   ]
+  },
+  {
+   "author": "DIDYMUS ALEXANDRINUS",
+   "title": "Enarratio in Epistolas catholicas (ex edit. Chr. Frid. Luckii; Quaestiones ac Vindiciae Didymianae)",
+   "kind": "work",
+   "elenchusCol": "1731",
+   "bodyCol": 1731,
+   "bodyLine": 138048,
+   "colStatus": "agree",
+   "greek": "latin-only",
+   "note": "Body: Lucke's Latin Quaestiones ac Vindiciae Didymianae at line 138048 on 1731|1732 (anchor 1733 at line 138085). The text is the Latin Enarratio; no Greek seen at the head or at 138100. Ordo lists Previa commentatio critica 1734 and per-epistle parts.",
+   "parts": [
+    {
+     "title": "Quaestiones ac Vindiciae Didymianae",
+     "ordoCol": "1751 [garbled, 1731]",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Praevia commentatio critica",
+     "ordoCol": "1734",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Enarratio in Epistolas catholicas",
+     "ordoCol": "1747 [OCR 41747]",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In Epistolam B. Jacobi",
+     "ordoCol": "1750",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In Epistolam I S. Petri",
+     "ordoCol": "1755",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In Epistolam II S. Petri",
+     "ordoCol": "1771",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In Epistolam I S. Joannis",
+     "ordoCol": "1778",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In Epistolam II S. Joannis",
+     "ordoCol": "1810",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In Epistolam III S. Joannis",
+     "ordoCol": "1811",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In Epistolam B. Judae",
+     "ordoCol": "1811",
+     "colStatus": "ordo-only"
+    }
+   ]
+  },
+  {
+   "author": "NECTARIUS ARCHIEPISCOPUS CONSTANTINOPOLITANUS",
+   "title": "Notitia",
+   "kind": "editorial",
+   "elenchusCol": "",
+   "bodyCol": 1818,
+   "bodyLine": 145743,
+   "colStatus": "body-only",
+   "greek": "latin-only",
+   "note": "Not in Elenchus. Ordo 1819; body head line 145743, running anchors 1817 before, 1823 after; read as 1818|1819, 1819 per Ordo.",
+   "listedIn": "ordo-only"
+  },
+  {
+   "author": "NECTARIUS ARCHIEPISCOPUS CONSTANTINOPOLITANUS",
+   "title": "De festo S. Theodori, et de jejunio et eleemosyna",
+   "kind": "work",
+   "elenchusCol": "1822",
+   "bodyCol": 1823,
+   "bodyLine": 145806,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Greek head NEKTAPIOY ... AIHTHZIX at line 145806 after anchor 1823 (line 145803); Ordo 1822; +-1."
+  }
+ ],
+ "problems": [
+  "elenchus/039.txt is a FALLBACK (closing Ordo). A genuine front ELENCHUS exists at raw lines 214-256 of the volume but lists only Didymus and Nectarius (7 titles, detached column block 210/1034/1086/1110/1112/1731/1822). It omits Amphilochius entirely; Amphilochius pieces and Didymus editorial pieces were added from the Ordo and tagged listedIn=ordo-only.",
+  "Detached Elenchus number block has exactly 7 numbers for 7 titles, mapped in order; 210 is a garble of 269, 1034 of 1054.",
+  "Page-anchor map is sparse in places (Amphilochius cols 9-45, Didymus De Trinitate). bodyCol for Amphilochius Notitia, Vita antiqua, Orationes is inferred from the Ordo and running heads, not a direct page-number read.",
+  "Ordo-listed chapter structure (De Trinitate chapters, Contra Manichaeos chapters, Liber II De Didymi placitis) not entered.",
+  "Volume is Didymus (whole), plus Amphilochius and Nectarius: one large author volume of several works, not one work."
+ ]
+}

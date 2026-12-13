@@ -1,0 +1,650 @@
+{
+  "volume": 63,
+  "source": "archive.org patrologia-volumes 063_djvu.txt",
+  "listSource": "elenchus",
+  "elenchusLines": "311-329 (found by search; the automatic cut missed it)",
+  "colMap": "cols 14-956 (pg-colfind --stats)",
+  "entries": [
+    {
+      "author": "IOANNES CHRYSOSTOMUS",
+      "title": "Homilia XXXIV in Epistolam ad Hebraeos",
+      "kind": "work",
+      "elenchusCol": "cl. 9",
+      "bodyCol": 9,
+      "bodyLine": 691,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Elenchus prints 'Homilia XXXIV in Epistolam ad Hebreos. cl. 9' (OCR 'cl.' for 'col.'). Body head: SANCTI PATRIS NOSTRI ... OPERA OMNIA / ENARRATIO In Epistolam ad Hebraeos at line 680-695 on the page headed '9 ... PRAEFATIO'. The Praefatio (OCR col ~1-8, Ordo 'Praefatio 1-6') and Index (Ordo 1-8) are NOT in the Elenchus and are not entered. Parts from Ordo.",
+      "parts": [
+        {
+          "title": "Homilia I in Epistolam ad Hebraeos",
+          "ordoCol": "13-19",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia II in Epistolam ad Hebraeos",
+          "ordoCol": "19-27",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia III in Epistolam ad Hebraeos",
+          "ordoCol": "81-51",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia IV in Epistolam ad Hebraeos",
+          "ordoCol": "57-45",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia V in Epistolam ad Hebraeos",
+          "ordoCol": "15-55",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia VI in Epistolam ad Hebraeos",
+          "ordoCol": "",
+          "colStatus": "ordo-only",
+          "note": "Ordo number not legible in OCR"
+        },
+        {
+          "title": "Homilia VII in Epistolam ad Hebraeos",
+          "ordoCol": "59-61",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia VIII in Epistolam ad Hebraeos",
+          "ordoCol": "61-15",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia IX in Epistolam ad Hebraeos",
+          "ordoCol": "15 85",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia X in Epistolam ad Hebraeos",
+          "ordoCol": "",
+          "colStatus": "ordo-only",
+          "note": "Ordo number not legible in OCR"
+        },
+        {
+          "title": "Homilia XI in Epistolam ad Hebraeos",
+          "ordoCol": "89.99",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XII in Epistolam ad Hebraeos",
+          "ordoCol": "95-101",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XIII in Epistolam ad Hebraeos",
+          "ordoCol": "101-109",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XIV in Epistolam ad Hebraeos",
+          "ordoCol": "109-117",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XV in Epistolam ad Hebraeos",
+          "ordoCol": "111-125",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XVI in Epistolam ad Hebraeos",
+          "ordoCol": "35-127",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XVII in Epistolam ad Hebraeos",
+          "ordoCol": "127-153",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XVIII in Epistolam ad Hebraeos",
+          "ordoCol": "135-159",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XIX in Epistolam ad Hebraeos",
+          "ordoCol": "159-145",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XX in Epistolam ad Hebraeos",
+          "ordoCol": "",
+          "colStatus": "ordo-only",
+          "note": "Ordo number not legible in OCR"
+        },
+        {
+          "title": "Homilia XXI in Epistolam ad Hebraeos",
+          "ordoCol": "111-158",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXII in Epistolam ad Hebraeos",
+          "ordoCol": "",
+          "colStatus": "ordo-only",
+          "note": "Ordo number not legible in OCR"
+        },
+        {
+          "title": "Homilia XXIII in Epistolam ad Hebraeos",
+          "ordoCol": "129-165",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXIV in Epistolam ad Hebraeos",
+          "ordoCol": "165-171",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXV in Epistolam ad Hebraeos",
+          "ordoCol": "171-177",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXVI in Epistolam ad Hebraeos",
+          "ordoCol": "177-183",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXVII in Epistolam ad Hebraeos",
+          "ordoCol": "1835-191",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXVIII in Epistolam ad Hebraeos",
+          "ordoCol": "191-203",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXIX in Epistolam ad Hebraeos",
+          "ordoCol": "205-207",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXX in Epistolam ad Hebraeos",
+          "ordoCol": "207-213",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXXI in Epistolam ad Hebraeos",
+          "ordoCol": "",
+          "colStatus": "ordo-only",
+          "note": "Ordo number not legible in OCR"
+        },
+        {
+          "title": "Homilia XXXII in Epistolam ad Hebraeos",
+          "ordoCol": "219-2",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXXIII in Epistolam ad Hebraeos",
+          "ordoCol": "225-351",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXXIV in Epistolam ad Hebraeos",
+          "ordoCol": "1-258",
+          "colStatus": "ordo-only"
+        }
+      ]
+    },
+    {
+      "author": "IOANNES CHRYSOSTOMUS",
+      "title": "Mutiani Scholastici interpretatio earumdem homiliarum",
+      "kind": "work",
+      "elenchusCol": "237",
+      "bodyCol": 237,
+      "bodyLine": 33040,
+      "colStatus": "agree",
+      "greek": "latin-only",
+      "note": "Latin only (no Greek lines). Page-number run around the head is garbled in OCR; col 237 reasoned from the page sequence (Hom II of Mutiani at OCR '243/244', 33287). Ordo prints '251-455' (misread of 237-453)."
+    },
+    {
+      "author": "IOANNES CHRYSOSTOMUS",
+      "title": "Homiliae XI hactenus non editae et ad historiam illius aevi multum conferentes",
+      "kind": "work",
+      "elenchusCol": "455",
+      "bodyCol": 453,
+      "bodyLine": 42398,
+      "colStatus": "disagree",
+      "greek": "yes",
+      "note": "Elenchus 455; body head MONITUM IN UNDECIM S. JOANNIS CHRYSOSTOMI HOMILIAS NUNC PRIMUM E TENEBRIS ERUTAS at line 42398 sits under a running head OCR '453 MONITUM. 456' (so the Monitum opens on page 453/454). I believe 453 (body page-run); 455 would be the Monitum's second page. Ordo also reads '455' for the Mutiani end. First homily in Greek at line ~42614 (col ~469 per Index/Ordo). Parts from Ordo.",
+      "parts": [
+        {
+          "title": "Homilia I (hactenus non edita)",
+          "ordoCol": "",
+          "colStatus": "ordo-only",
+          "note": "Ordo number not legible in OCR"
+        },
+        {
+          "title": "Homilia II (hactenus non edita)",
+          "ordoCol": "461-418",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia III (hactenus non edita)",
+          "ordoCol": "418-4",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia IV (hactenus non edita)",
+          "ordoCol": "-4853",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia V (hactenus non edita)",
+          "ordoCol": "485-191",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia VI (hactenus non edita)",
+          "ordoCol": "1-493",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia VII (hactenus non edita)",
+          "ordoCol": "435-190",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia VIII (hactenus non edita)",
+          "ordoCol": "499.511",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia IX (hactenus non edita)",
+          "ordoCol": "911-515",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia X (hactenus non edita)",
+          "ordoCol": "515-533",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XI (hactenus non edita)",
+          "ordoCol": "5235-551",
+          "colStatus": "ordo-only"
+        }
+      ]
+    },
+    {
+      "author": "IOANNES CHRYSOSTOMUS",
+      "title": "Homilia Severiani de sigillis librorum",
+      "kind": "work",
+      "elenchusCol": "531",
+      "bodyCol": 531,
+      "bodyLine": 52509,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Head is MONITUM IN HOMILIAM SEVERIANI, GABALORUM EPISCOPI at line 52509; pg-colfind chain says 536 (garbled digit) but page numbers 521-529 precede the head, so 531. Ordo/Index: 531, 539-540."
+    },
+    {
+      "author": "IOANNES CHRYSOSTOMUS",
+      "title": "Homilia in illud, In principio erat Verbum",
+      "kind": "work",
+      "elenchusCol": "543",
+      "bodyCol": 543,
+      "bodyLine": 54150,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Head: MONITUM IN HOMILIAM IN ILLUD, IN PRINCIPIO ERAT VERBUM (line 54150), homily itself at line 54202. Ordo 543-544 (Monitum)."
+    },
+    {
+      "author": "IOANNES CHRYSOSTOMUS",
+      "title": "Sermo de mansuetudine",
+      "kind": "work",
+      "elenchusCol": "549",
+      "bodyCol": 549,
+      "bodyLine": 55173,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Head: MONITUM IN SERMONEM DE MANSUETUDINE (line 55170-55173), sermon at 55190. Ordo 549-550."
+    },
+    {
+      "author": "IOANNES CHRYSOSTOMUS",
+      "title": "Eclogae seu florilegia; Homiliae XLVIII",
+      "kind": "work",
+      "elenchusCol": "561",
+      "bodyCol": 567,
+      "bodyLine": 56978,
+      "colStatus": "disagree",
+      "greek": "yes",
+      "note": "Elenchus 561; the Index (front) and Ordo both give 567. Body: ECLOGAE EX DIVERSIS HOMILIIS at line 56978, page chain 561-566 is the Praefatio in eclogas (line 55855, OCR 555-560) plus Eclogarum Synopsis (line 56103-56852), then the collection proper at ~567. I believe 567 (7 misread as 1 is a known OCR error); 561 is where the Praefatio/Synopsis block ends. Parts from Ordo, whose numbers are badly garbled.",
+      "parts": [
+        {
+          "title": "Ecloga de dilectione, Hom. I",
+          "ordoCol": "507-580",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Ecloga de Oratione, Hom. II",
+          "ordoCol": "879-390",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Ecloga de Poenitentia, Hom. III",
+          "ordoCol": "689-596",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Ecloga de Jejunio et Temperantia, Hom. IV",
+          "ordoCol": "595-602",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Ecloga de Prosperitate et Adversitate, Hom. V",
+          "ordoCol": "601-606",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Ecloga de Doctrina et Correptione, Hom. VI",
+          "ordoCol": "603-616",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Ecloga de humilitate animi, Hom. VII",
+          "ordoCol": "613-022",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Ecloga de Anima, Hom. VIII",
+          "ordoCol": "621-624",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Ecloga de non contemnenda Ecclesia Dei et sanctis mysteriis, Hom. IX",
+          "ordoCol": "025-053",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Ecloga de Providentia, Hom. X",
+          "ordoCol": "651-638",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Ecloga de Divitiis et Paupertate, Hom. XI",
+          "ordoCol": "657-046",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Ecloga de Ingluvie et Ebrietate, Hom. XII",
+          "ordoCol": "645-052",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Ecloga de adversa Valetudine et Medicis, Hom. XIII",
+          "ordoCol": "651-655",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Ecloga de Mulieribus et Pulchritudine, Hom. XIV",
+          "ordoCol": "6351-h66",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Ecloga de Avaritia, Hom. XV",
+          "ordoCol": "605-673",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Ecloga de Superbia et inani Gloria, Hom. XVI",
+          "ordoCol": "671-678",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Ecloga de Invidia, Hom. XVII",
+          "ordoCol": "617-083",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Ecloga de Odio et Inimicitia, Hom. XVIII",
+          "ordoCol": "681-6080",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Ecloga de Tristitia et Moerore, Hom. XIX",
+          "ordoCol": "685-990",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Ecloga de Ira et Furore, Hom. XX",
+          "ordoCol": "689-694",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Ecloga de imperio, Potestate et Gloria, Hom. XXI",
+          "ordoCol": "",
+          "colStatus": "ordo-only",
+          "note": "Ordo number not legible in OCR"
+        },
+        {
+          "title": "Ecloga de Patientia et Longanimitate, Hom. XXII",
+          "ordoCol": "703-7 . 8",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Ecloga de Eleemosyna et Hospitalitate, Hom. XXIII",
+          "ordoCol": "",
+          "colStatus": "ordo-only",
+          "note": "Ordo number not legible in OCR"
+        },
+        {
+          "title": "Ecloga de Peccato et Confessione, Hom. XXIV",
+          "ordoCol": "751-744",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Ecloga de futuro Judicio, Hom. XXV",
+          "ordoCol": "",
+          "colStatus": "ordo-only",
+          "note": "Ordo number not legible in OCR"
+        },
+        {
+          "title": "Ecloga de Virtute et Vitio, Hom. XXVI",
+          "ordoCol": "755-164",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Ecloga de liberorum Educatione, Hom. XXVII",
+          "ordoCol": "703-772",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Ecloga de Juramentis, Hom. XXVIII",
+          "ordoCol": "771-778",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Ecloga de Mansuetudine, etc., Hom. XXIX",
+          "ordoCol": "",
+          "colStatus": "ordo-only",
+          "note": "Ordo number not legible in OCR"
+        },
+        {
+          "title": "Ecloga de Laudibus S. Pauli apostoli, etc., Hom. XXX",
+          "ordoCol": "",
+          "colStatus": "ordo-only",
+          "note": "Ordo number not legible in OCR"
+        },
+        {
+          "title": "Ecloga de Morte, Hom. XXXI",
+          "ordoCol": "801-814",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Ecloga de Magnanimitate et Fortitudine, Hom. XXXII",
+          "ordoCol": "",
+          "colStatus": "ordo-only",
+          "note": "Ordo number not legible in OCR"
+        },
+        {
+          "title": "Ecloga in S. diem festum amorum (sic), Hom. XXXIII",
+          "ordoCol": "-823",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Ecloga in S. diem natalem Christi, Hom. XXXIV",
+          "ordoCol": "821-854",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Ecloga de Poenitentia, Hom. XXXV",
+          "ordoCol": "855-810",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Ecloga Encomium in S. apostolum Paulum, Hom. XXXVI",
+          "ordoCol": "859-818",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Ecloga de Silentio et Secretis, Hom. XXXVII",
+          "ordoCol": "867-848",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Ecloga de Veneranda Cruce, Hom. XXXVIII",
+          "ordoCol": "849-8534",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Ecloga de Modo consequendi regnum caelorum, Hom. XXXIX",
+          "ordoCol": "853-800",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Ecloga de Salute fratrum curanda, Hom. XL",
+          "ordoCol": "859.861",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Ecloga Deus quam timendus, Hom. XLI",
+          "ordoCol": "803-808",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Ecloga de rerum humanarum conditione, Hom. XLII",
+          "ordoCol": "1-814",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Ecloga de praesentium contemptione et de Avaritia, Hom. XLIII",
+          "ordoCol": "873-880",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Ecloga de Compunctione et Patientia, Hom. XLIV",
+          "ordoCol": "",
+          "colStatus": "ordo-only",
+          "note": "Ordo number not legible in OCR"
+        },
+        {
+          "title": "Ecloga mortui non ita vehementer lugendi sint, Hom. XLV",
+          "ordoCol": "",
+          "colStatus": "ordo-only",
+          "note": "Ordo number not legible in OCR"
+        },
+        {
+          "title": "Ecloga de Confessione peccatorum, etc., Hom. XLVI",
+          "ordoCol": "895-890",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Ecloga quod non temere accedendum sit ad divina mysteria, Hom. XLVII",
+          "ordoCol": "895-990",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Ecloga florilegium a Theodoro collectum, Hom. XLVIII",
+          "ordoCol": "599-902",
+          "colStatus": "ordo-only"
+        }
+      ]
+    },
+    {
+      "author": "IOANNES CHRYSOSTOMUS",
+      "title": "Liturgia S. Joannis Chrysostomi",
+      "kind": "work",
+      "elenchusCol": "901",
+      "bodyCol": 903,
+      "bodyLine": 104131,
+      "colStatus": "disagree",
+      "greek": "yes",
+      "note": "Elenchus 901 (Index also 901-902). Body: MONITUM IN SEQUENTEM LITURGIAM at line 104131 sits on the page the OCR numbers 903, directly after the end of Eclogue XLVIII (Greek); LITURGIA head at 104201. I believe 903 on the body evidence, but a two-column error in the OCR chain is possible. Greek and Latin."
+    },
+    {
+      "author": "IOANNES CHRYSOSTOMUS",
+      "title": "Orationes II S. Joannis Chrysostomi",
+      "kind": "work",
+      "elenchusCol": "923",
+      "bodyCol": 923,
+      "bodyLine": 107450,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Oratio I (quando vel lecturus vel lectorem auditurus erat) head at line 107450-107459; Oratio II (EYXH Greek) at 107474. Column from page run 921-923 (OCR). Ordo '933-02' garbled."
+    },
+    {
+      "author": "IOANNES CHRYSOSTOMUS",
+      "title": "Spuria",
+      "kind": "work",
+      "elenchusCol": "927",
+      "bodyCol": 927,
+      "bodyLine": 108004,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "SPURIA head at line 108004, first item IN NOVAM DOMINICAM ET IN APOSTOLUM THOMAM (line 108024) on page OCR 926/927. Parts from Ordo.",
+      "parts": [
+        {
+          "title": "In novam Dominicam et in apostolum Thomam",
+          "ordoCol": "927-930",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "In S. Stephanum I",
+          "ordoCol": "929-053",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "In S. Stephanum II",
+          "ordoCol": "951-954",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "In S. Stephanum III",
+          "ordoCol": "983-954",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "In S. Pentecosten",
+          "ordoCol": "953-038",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "De patientia et de consummatione hujus saeculi, de secundo adventu ...",
+          "ordoCol": "957-943",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Encomium S. Gregorii, Armenorum Illuminatoris, auctore S. Joanne Chrysostomo",
+          "ordoCol": "943-9064",
+          "colStatus": "ordo-only",
+          "note": "Ordo-listed; also Index item 24 (translated by abbot de Villefroy from Armenian). Body head at line 110647, col OCR 944. Preceded by Monitum ad Encomium (Ordo 9414-043) and Monitum interpretis (Ordo 945-944), not entered."
+        }
+      ]
+    }
+  ],
+  "problems": [
+    "The automatic cut found no Elenchus, but one exists: raw/pg-djvu/063.txt lines 311-329, headed 'ELENCHUS OPERUM QUAE IN HOC TOMO LXII [sic, = LXIII] CONTINENTUR' (a list of 10 items, each with a column). A second list (front INDEX, lines 488-607, 24 numbered items) and the closing ORDO RERUM (lines 111593-112030) also exist and were used as cross-checks.",
+    "Not entered (Elenchus omits them): Praefatio ad Homilias in Epistolam ad Hebraeos (cols ~1-8), Index, Argumentum, Monitum ad homilias XI, Monitum in Severiani, Monitum in Homiliam in principio, Monitum in Sermonem de mansuetudine, Praefatio in eclogas, Eclogarum Synopsis, Monitum in sequentem Liturgiam, Monitum ad Encomium and Monitum interpretis. The Encomium S. Gregorii is carried as a part of Spuria.",
+    "Elenchus column for Mutiani is 237 and agrees, but the OCR page-number run around line 33040 is garbled; col 237 is inferred from the sequence of the following Mutiani pages.",
+    "Eclogae: Elenchus 561 vs Index/Ordo/body 567. Liturgia: Elenchus 901 vs body 903. Homiliae XI: Elenchus 455 vs body 453.",
+    "Ordo numbers inside parts are copied as read and are heavily garbled in OCR (Eclogae especially); none was body-confirmed. Elenchus title reads 'Homilia XXXIV' (singular) for the 34 homilies; the Elenchus title for item 1 is also misread 'JIomilia'.",
+    "pg-colfind --stats reports only 322 column anchors for 943 columns and 125 jumps; the front matter (before col 14) has no column. Columns here come from local page-number runs, not the chain alone."
+  ]
+}

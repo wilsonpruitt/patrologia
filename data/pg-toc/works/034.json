@@ -1,0 +1,243 @@
+{
+  "volume": 34,
+  "source": "archive.org patrologia-volumes 034_djvu.txt",
+  "listSource": "elenchus",
+  "elenchusLines": "236-274",
+  "colMap": "cols 1-1307 (pg-colfind --stats)",
+  "entries": [
+    {
+      "author": "SS. MACARII AMBO, AEGYPTIUS ET ALEXANDRINUS",
+      "title": "De SS. Macariorum, Aegyptii et Alexandrini, Vitis quaestiones criticae et historicae ab Henr. Josepho Floss scriptae cum duplici Appendice",
+      "kind": "editorial",
+      "elenchusCol": "1",
+      "bodyCol": 1,
+      "bodyLine": 331,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Head 'QUAESTIONES CRITICAE ET HISTORICAE' (line 331) precedes the first column anchor; text begins col 1 (Caput I Prolegomena). Spans cols 1-~230 (Ordo: ten chapters, Appendix prior with Vitae from Historia Lausiaca and Vindobonensis codices, Appendix altera with Apophthegmata, to col ~230+). Modern editor's study, so kind editorial; the appendices print Greek texts."
+    },
+    {
+      "author": "S. MACARIUS AEGYPTIUS",
+      "title": "Apophthegmata",
+      "kind": "work",
+      "elenchusCol": "999",
+      "bodyCol": 231,
+      "bodyLine": 17167,
+      "colStatus": "elenchus-garbled",
+      "greek": "yes",
+      "note": "Elenchus reads '999' (garbled). Body: Appendix altera opens col 230 (line 16936, Evagrii historiae de S. Macario), and 'APOPHTHEGMATA SANCTI MACARII MAGNI [AEGYPTII]' heads on page 231|232 (Ordo reads 231); further sets: 'Apophthegmata sancti Macarii Aegyptii a Cotelerio edita' (line 17411, ~col 235) and 'Alia ... edita' (line 19365, col 262; Ordo 262). A stray 'col. 235' sits on the Alexandrinus line of the Elenchus and may belong to this item. These apophthegmata are printed in the Floss Appendix altera, not in a separate Cotelerius section."
+    },
+    {
+      "author": "S. MACARIUS AEGYPTIUS",
+      "title": "Epistolae",
+      "kind": "work",
+      "elenchusCol": "405",
+      "bodyCol": 405,
+      "bodyLine": 27386,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Section head 'EPISTOLAE, PRECES S. Macarii Aegyptii' + 'PRAEMONENDA' at col 401|402 (line 27234, Ordo 402); 'Incipit epistola sancti Macharii ad filios Dei' (Epistola I, Latin only) at 27386, page ~405|406 (Ordo 406). Later epistles (Epistola magna, an Alexandrinus letter, a supposititious letter) follow to col ~444; Greek appears in part."
+    },
+    {
+      "author": "S. MACARIUS AEGYPTIUS",
+      "title": "Preces",
+      "kind": "work",
+      "elenchusCol": "445",
+      "bodyCol": 445,
+      "bodyLine": 30399,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Greek head MAKARIOU TOU AIGYPTIOU ... / SANCTI MACARII AEGYPTII PRECES on page 445|446 (Ordo 446)."
+    },
+    {
+      "author": "S. MACARIUS AEGYPTIUS",
+      "title": "Homiliae",
+      "kind": "work",
+      "elenchusCol": "449",
+      "bodyCol": 449,
+      "bodyLine": 30568,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Greek head OMILIAI PNEUMATIKAI (50 Homiliae spirituales) on page 449|450 (Ordo 450)."
+    },
+    {
+      "author": "S. MACARIUS AEGYPTIUS",
+      "title": "De custodia cordis",
+      "kind": "work",
+      "elenchusCol": "821",
+      "bodyCol": 821,
+      "bodyLine": 58386,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Head (OPUSCULA ASCETICA / MAKARIOU TOU MEGALOU PERI FYLAKES KARDIAS) on page 821|822."
+    },
+    {
+      "author": "S. MACARIUS AEGYPTIUS",
+      "title": "De perfectione in spiritu",
+      "kind": "work",
+      "elenchusCol": "841",
+      "bodyCol": 841,
+      "bodyLine": 59825,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Head on page 841|842."
+    },
+    {
+      "author": "S. MACARIUS AEGYPTIUS",
+      "title": "De oratione",
+      "kind": "work",
+      "elenchusCol": "853",
+      "bodyCol": 853,
+      "bodyLine": 60638,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Head on page 853|854."
+    },
+    {
+      "author": "S. MACARIUS AEGYPTIUS",
+      "title": "De patientia et discretione",
+      "kind": "work",
+      "elenchusCol": "865",
+      "bodyCol": 865,
+      "bodyLine": 61523,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Head on page 865|866."
+    },
+    {
+      "author": "S. MACARIUS AEGYPTIUS",
+      "title": "De elevatione mentis",
+      "kind": "work",
+      "elenchusCol": "889",
+      "bodyCol": 889,
+      "bodyLine": 63301,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Head on page 889|890."
+    },
+    {
+      "author": "S. MACARIUS AEGYPTIUS",
+      "title": "De charitate",
+      "kind": "work",
+      "elenchusCol": "907",
+      "bodyCol": 907,
+      "bodyLine": 64667,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Head on page 907|908."
+    },
+    {
+      "author": "S. MACARIUS AEGYPTIUS",
+      "title": "De libertate mentis",
+      "kind": "work",
+      "elenchusCol": "935",
+      "bodyCol": 935,
+      "bodyLine": 66734,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Head on page 935|936 (Ordo reads 956)."
+    },
+    {
+      "author": "S. MACARIUS ALEXANDRINUS",
+      "title": "Regula S. Macarii Alexandrini ad monachos",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 967,
+      "bodyLine": 69046,
+      "colStatus": "body-only",
+      "greek": "latin-only",
+      "note": "Head 'MACARII ALEXANDRINI ABBATIS NITRIENSIS REGULA AD MONACHOS' on page 967|968. Not in the Elenchus; listed in the Ordo under Opuscula ascetica. Ordo col read as 901.",
+      "listedIn": "ordo-only"
+    },
+    {
+      "author": "SS. SERAPION, MACARIUS, PAPHNUTIUS (et alter Macarius)",
+      "title": "Regula SS. Serapionis, Macarii, Paphnutii ad monachos",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 971,
+      "bodyLine": 69326,
+      "colStatus": "body-only",
+      "greek": "latin-only",
+      "note": "Head 'S. SERAPIONIS, MACARII, PAPHNUTII ET ALTERIUS MACARII REGULA AD MONACHOS' on page 971|972; not in the Elenchus. Ordo col read as none (column cut off).",
+      "listedIn": "ordo-only"
+    },
+    {
+      "author": "SS. MACARII ET PAPHNUTII",
+      "title": "Regula alia ad monachos",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 977,
+      "bodyLine": 69897,
+      "colStatus": "body-only",
+      "greek": "latin-only",
+      "note": "Head on page 977|978; not in the Elenchus. Ordo col read as 977.",
+      "listedIn": "ordo-only"
+    },
+    {
+      "author": "SS. MACARII ET PAPHNUTII",
+      "title": "Regula tertia ad monachos",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 979,
+      "bodyLine": 70080,
+      "colStatus": "body-only",
+      "greek": "latin-only",
+      "note": "Head on page 979|980; not in the Elenchus. Ordo col read as 19.",
+      "listedIn": "ordo-only"
+    },
+    {
+      "author": "VIGILIUS DIACONUS (collector)",
+      "title": "Regula orientalis a Vigilio diacono collecta",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 983,
+      "bodyLine": 70273,
+      "colStatus": "body-only",
+      "greek": "latin-only",
+      "note": "Head 'REGULA ORIENTALIS ex patrum orientalium regulis collecta a Vigilio diacono' at line 70273 (~col 983); not in the Elenchus. Ordo col read as 983.",
+      "listedIn": "ordo-only"
+    },
+    {
+      "author": "S. MACARIUS ALEXANDRINUS",
+      "title": "Apophthegmata",
+      "kind": "work",
+      "elenchusCol": "235",
+      "bodyCol": 263,
+      "bodyLine": 19505,
+      "colStatus": "disagree",
+      "greek": "yes",
+      "note": "Elenchus reads 235; body head 'APOPHTHEGMATA SANCTI MACARII ALEXANDRINI a Jo. Bapt. Cotelerio edita' sits on page 263|264 (Ordo 263), and col 235 falls inside the Aegyptius apophthegmata. Believe 263 (body and Ordo agree); the Elenchus '235' is probably the printed 'col.' header belonging to the Aegyptius line, or a misprint."
+    },
+    {
+      "author": "S. MACARIUS ALEXANDRINUS",
+      "title": "Sermo de exitu animae justorum et peccatorum",
+      "kind": "work",
+      "elenchusCol": "385",
+      "bodyCol": 385,
+      "bodyLine": 26295,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Greek/Latin text 'Macarii Alexandrini sermo de exitu animarum' printed inside J. A. Fabricius' study, on page 385|386 (Greek head at line 26295; first edition from a Leipzig MS, with Latin). Not listed separately in the Ordo."
+    },
+    {
+      "author": "PALLADIUS HELENOPOLITANUS EPISCOPUS",
+      "title": "Historia Lausiaca",
+      "kind": "work",
+      "elenchusCol": "991",
+      "bodyCol": 991,
+      "bodyLine": 70834,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Head (PALLADII HELENOPOLITANI EPISCOPI HISTORIA LAUSIACA, then Gentianus Hervetus' preface) on page 991|992. Appendix to the Macarii; Greek text and Latin version. The Elenchus prints an editorial note that the Historia is reproduced from Ducaeus/Cotelerius with Rosweyde's version."
+    }
+  ],
+  "problems": [
+    "Elenchus col for Aegyptius Apophthegmata reads '999' (garbled); a lone 'col. 235' sits on the Alexandrinus Apophthegmata line, but the body puts Alexandrinus at 263 and Aegyptius at 231 (and Cotelerius's Aegyptius set at ~235). Left as garbled (Aegyptius) and disagree (Alexandrinus).",
+    "Five Regulae (cols 967-983) are printed after the Opuscula ascetica and listed in the Ordo but omitted by the Elenchus: entered as ordo-only.",
+    "Floss's Quaestiones (col 1 to ~230) contain two Appendices, with Vitae/Historia Lausiaca excerpts, Apophthegmata editions (Possinus, Cotelerius), Semler's Dissertationes, prefaces by Picus, Palthenius, Pritius, Prolegomena of Possinus and Galland, Oudin/Cave/Fabricius studies (cols ~230-402). These are editorial and not entered separately; Fabricius' section (col ~385-402) happens to hold the Sermo de exitu.",
+    "Ordo items not entered (editorial apparatus): Dissertationes, prefaces, Index rerum (cols ~1290-1307), Ordo rerum.",
+    "'Sermo de exitu animae' has no stand-alone head: it is quoted whole (Greek and Latin) inside Fabricius' discussion; Elenchus col 385 matches.",
+    "Essentially one author-pair: the volume is the Macarian corpus (Macarius Aegyptius) with Alexandrinus items, plus Palladius' Historia Lausiaca. Not a single work, but Macarius the Egyptian's Homiliae, Opuscula and Apophthegmata dominate (cols 1-~1000).",
+    "Greek and Latin share column numbers; greek=yes where the body shows Greek (Epistolae are mostly Latin with some Greek; Regulae Latin only)."
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "volume": 48,
+  "source": "archive.org patrologia-volumes 048_djvu.txt",
+  "listSource": "elenchus",
+  "elenchusLines": "302-331 (found by search; the automatic cut printed NOT FOUND, no elenchus/048.txt)",
+  "colMap": "cols 536-1156 (pg-colfind --stats); cols 533-535 have no anchor in the OCR",
+  "entries": [
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS, CP. ARCHIEPISCOPUS",
+      "title": "De Virginitate liber unus",
+      "kind": "work",
+      "elenchusCol": "533",
+      "bodyCol": 533,
+      "bodyLine": 404,
+      "colStatus": "elenchus-garbled",
+      "greek": "yes",
+      "note": "Elenchus reads 'i $33' (a stray 'i' and '$' for 3): 533. First head is 'IN LIBRUM DE VIRGINITATE MONITUM' at line 404, the first page of the volume's body, before OCR marker '555' (=535) at line 575; text head 'DE VIRGINITATE' (Greek and Latin) at line 578-590. The column map starts at 536, so cols 533-535 are inferred from position."
+    },
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS, CP. ARCHIEPISCOPUS",
+      "title": "Ad viduam juniorem Tractatus II",
+      "kind": "work",
+      "elenchusCol": "599",
+      "bodyCol": 599,
+      "bodyLine": 9957,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Monitum 'IN DUOS SEQUENTES AD VIDUAM JUNIOREM TRACTATUS' at line 9721 (cols ~596-598); text head 'AD VIDUAM JUNIOREM' at line 9957 right after anchor 599. Two tractatus under one head."
+    },
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS, CP. ARCHIEPISCOPUS",
+      "title": "De Sacerdotio libri VI",
+      "kind": "work",
+      "elenchusCol": "623",
+      "bodyCol": 623,
+      "bodyLine": 13278,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Monitum at line 13221 (Ordo 619-622); title block 'SANCTI PATRIS NOSTRI JOANNIS CHRYSOSTOMI DE SACERDOTIO, Libri sex' at line 13278 lies between OCR anchors 620 (13036) and ~623 (13564), with page numbers lost; Elenchus and Ordo agree on 623."
+    },
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS, CP. ARCHIEPISCOPUS",
+      "title": "Homilia cum presbyter fuit ordinatus",
+      "kind": "work",
+      "elenchusCol": "693",
+      "bodyCol": 693,
+      "bodyLine": 23821,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Monitum at line 23640 (col ~692); Greek head 'ΧΡΥΣΟΣΤΟΜΟΥ ΟΜΙΛΙΑ ΠΡΩΤΗ' line 23821; Latin head 'SERMO, CUM PRESBYTER FUIT ORDINATUS' line 23937 beside anchor 695."
+    },
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS, CP. ARCHIEPISCOPUS",
+      "title": "De incomprehensibili Dei natura, etc., homiliae XII",
+      "kind": "work",
+      "elenchusCol": "701",
+      "bodyCol": 701,
+      "bodyLine": 24889,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Monitum 'IN HOMILIAS DE INCOMPREHENSIBILI' at line 24703 (col 699-700); Greek head 'ΤΟΥ ΑΥΤΟΥ, ΠΕΡΙ ΑΚΑΤΑΛΗΠΤΟΥ' line 24889; Latin 'DE INCOMPREHENSIBILI DEI NATURA. I.' line 25012. One series of twelve homilies (Ordo lists each)."
+    },
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS, CP. ARCHIEPISCOPUS",
+      "title": "Contra Judaeos et Gentiles quod Christus sit Deus, liber unus",
+      "kind": "work",
+      "elenchusCol": "813",
+      "bodyCol": 813,
+      "bodyLine": 40744,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Monitum 'IN LIBRUM QUOD CHRISTUS SIT DEUS' at line 40432 (Ordo 811-814); text head at line 40744 on the page numbered 813|814."
+    },
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS, CP. ARCHIEPISCOPUS",
+      "title": "Orationes VIII adversus Judaeos",
+      "kind": "work",
+      "elenchusCol": "843",
+      "bodyCol": 843,
+      "bodyLine": 44641,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Monitum 'ADVERSUS JUDAEOS. MONITUM' at line 44480; Greek head 'ΛΟΓΟΙ ΚΑΤΑ ΙΟΥΔΑΙΩΝ' at line 44641, anchor 844 at 44626."
+    },
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS, CP. ARCHIEPISCOPUS",
+      "title": "Homilia de Anathemate (de non anathematizandis vivis vel defunctis)",
+      "kind": "work",
+      "elenchusCol": "945",
+      "bodyCol": 945,
+      "bodyLine": 59208,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Monitum at line 58957 (col 942); Greek head 'ΠΕΡΙ ΤΟΥ ΜΗ ΔΕΙΝ ΑΝΑΘΕΜΑΤΙΖΕΙΝ' at line 59208 on col 944/945; Latin head 'DE ANATHEMATE' at line 59276 beside anchor 945. Elenchus title reads 'Homilia de Anathemate. III-V' (garbled; the body has one homily)."
+    },
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS, CP. ARCHIEPISCOPUS",
+      "title": "Homilia in Kalendas",
+      "kind": "work",
+      "elenchusCol": "953",
+      "bodyCol": 955,
+      "bodyLine": 60325,
+      "colStatus": "disagree",
+      "greek": "yes",
+      "note": "Elenchus 953 and body 955. Body: Monitum 'IN KALENDAS - MONITUM' at line 60062 on cols 951-952 (Ordo: Monitum 951-954), text head 'EJUSDEM ORATIO KALENDIS HABITA' at line 60325 on the page marked 955. Believe 955 for the text; 953 falls inside the Monitum span."
+    },
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS, CP. ARCHIEPISCOPUS",
+      "title": "Conciones VII de Lazaro",
+      "kind": "work",
+      "elenchusCol": "963",
+      "bodyCol": 963,
+      "bodyLine": 61571,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Monitum 'AD HOMILIAS DE LAZARO' at line 61399 (Ordo 961-964); text head 'HOMILIA POSTRIDIE KALENDAS ANTIOCHIAE HABITA' / 'CONCIO PRIMA' at line 61571-61577, anchor 965 at 61682 follows."
+    },
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS, CP. ARCHIEPISCOPUS",
+      "title": "Spuria",
+      "kind": "work",
+      "elenchusCol": "1055",
+      "bodyCol": 1055,
+      "bodyLine": 74402,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Collection of spuria and dubia (the Ordo lists about 20 pieces, each with its own Monitum); one entry as the Elenchus gives one. First item 'ASCETAM FACETIIS UTI NON DEBERE' with Monitum at line 74402-74460 (anchor 1055 at 74415); head 'SPURIA.' at line 74518."
+    },
+    {
+      "author": "HENRICUS SAVILIUS, JOANNES BOISIUS, FRONTO DUCAEUS",
+      "title": "Notae in tomum I Operum S. Joannis Chrysostomi",
+      "kind": "editorial",
+      "elenchusCol": "1097",
+      "bodyCol": 1097,
+      "bodyLine": 81228,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Head 'SELECTA EX NOTIS HENRICI SAVILII, JOANNIS BOISII ET FRONTONIS DUCAI IN SANCTI JOANNIS CHRYSOSTOMI OPERA' at line 81228, after page marker 1097 (OCR '1091') at 81222. Elenchus title reads 'Henrici Sevilii ... Notae in tomum I Operum'."
+    },
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS, CP. ARCHIEPISCOPUS",
+      "title": "Index Rerum quae in duabus ejusdem tomi partibus continentur",
+      "kind": "editorial",
+      "elenchusCol": "1129",
+      "bodyCol": 1129,
+      "bodyLine": 85042,
+      "colStatus": "agree",
+      "greek": "latin-only",
+      "note": "Body head 'ORDO RERUM QUAE IN PRIMO VOLUMINE CONTINENTUR' at line 85042 (renamed in the body; Elenchus says Index Rerum), on the page with header '1123 ORDO RERUM 1130' (line 84924). This Ordo covers both PG 47 and PG 48 (cols 1-1156)."
+    }
+  ],
+  "problems": [
+    "The Elenchus exists at lines 302-331 of raw/pg-djvu/048.txt (garbled heading 'UNT ELENCHUS / OPERUM ... IN HOC TOMO XLVIII CONTINENTUR'), with one author head ('S. JOANNES CHRYSOSTOMUS'). The closing ORDO RERUM (lines 85042-85990) lists every piece with columns and was the cross-check. It is noisy (e.g. '101-710' for 701-710).",
+    "Homilia in Kalendas: Elenchus 953 vs body 955 (Elenchus apparently cites the Monitum span 951-954; the Ordo reads 'MONITUM ad Homiliam in kalendas 951-954').",
+    "Elenchus title 'Homilia de Anathemate. III-V' is garbled; the body has a single homily 'De non anathematizandis vivis vel defunctis'.",
+    "Parts were NOT built. The Ordo does list pieces with columns for De Sacerdotio (6 libri), De incomprehensibili (12 homilies), Orationes VIII adversus Judaeos, Conciones VII de Lazaro and the Spuria (about 20), but most Ordo columns are heavily garbled (7 read as 1 or 9, ranges broken). Raw Ordo for a later parts pass: raw/pg-djvu/048.txt lines 85042-85990.",
+    "Page numbers for col 623 (De Sacerdotio) and cols 533-535 are inferred from position, not read; OCR header numbers around them are garbled ('025', '555').",
+    "The OCR for PG 48 does not include the first col of vol 47's closing opuscula; De Virginitate (533) is the first item of this file."
+  ]
+}

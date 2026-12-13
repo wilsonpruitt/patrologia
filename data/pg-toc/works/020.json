@@ -1,0 +1,119 @@
+{
+  "volume": 20,
+  "source": "archive.org patrologia-volumes 020_djvu.txt",
+  "listSource": "elenchus",
+  "elenchusLines": "230-503 (list proper = lines 237-248)",
+  "colMap": "cols 1-1585 (pg-colfind --stats)",
+  "entries": [
+    {
+      "author": "EUSEBIUS PAMPHILI",
+      "title": "Historia ecclesiastica",
+      "kind": "work",
+      "elenchusCol": "9",
+      "bodyCol": 9,
+      "bodyLine": 264,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Title block (Greek EKKLESIASTIKES ISTORIAS BIBLIA DEKA, Latin ECCLESIASTICAE HISTORIAE LIBRI DECEM, Valesius ed.) opens the volume; Valesius' Epistola nuncupatoria and Praefatio (cols 9-~45) precede the Greek/Latin text of lib. I, which begins col ~46 (line 2033). Elenchus col. 9 covers the whole apparatus plus the History."
+    },
+    {
+      "author": "EUSEBIUS PAMPHILI",
+      "title": "De vita Constantini imperatoris libri quatuor",
+      "kind": "work",
+      "elenchusCol": "910",
+      "bodyCol": 906,
+      "bodyLine": 71976,
+      "colStatus": "disagree",
+      "greek": "yes",
+      "note": "Elenchus and Ordo both print 910; OCR shows the title block (EUSEBII PAMPHILI DE VITA IMP. CONSTANTINI LIBRI QUATUOR) and the Capitula of lib. I on cols ~905-909 (running head at line 71956, col 905), and the text of Liber primus (Proemium) at col 910 (line 72339). Believe Migne's 910 as the start of the text; 906 is the first head of the work."
+    },
+    {
+      "author": "EUSEBIUS PAMPHILI",
+      "title": "Oratio Constantini imperatoris ad sanctorum coetum",
+      "kind": "work",
+      "elenchusCol": "1224",
+      "bodyCol": 1234,
+      "bodyLine": 99826,
+      "colStatus": "elenchus-garbled",
+      "greek": "yes",
+      "note": "Elenchus 1224 falls inside De vita Constantini (lib. IV, cols ~1220-1230; Ordo lists Cap. LXXV at 1230). Body head (CONSTANTINI ORATIO AD SANCTORUM COETUM, Greek then Latin) sits on page 1233|1234; Ordo prints 1234. Elenchus probably 3 misprinted/misread as 2. The Greek capitula list and 'Capitula libri quinti' precede the head (from ~line 99560)."
+    },
+    {
+      "author": "EUSEBIUS PAMPHILI",
+      "title": "Oratio Eusebii de laudibus Constantini in ejus tricennalibus habita",
+      "kind": "work",
+      "elenchusCol": "1315",
+      "bodyCol": 1315,
+      "bodyLine": 106803,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Head (EUSEBII PAMPHILI DE LAUDIBUS CONSTANTINI ORATIO IN EJUS TRICENNALIBUS HABITA, Greek then Latin) on page 1315|1316. Ordo prints 1519 (garbled)."
+    },
+    {
+      "author": "EUSEBIUS PAMPHILI",
+      "title": "Acta passionis S. Pamphili et sociorum",
+      "kind": "work",
+      "elenchusCol": "1439",
+      "bodyCol": 1439,
+      "bodyLine": 116322,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Head on page 1439|1440, immediately before a running head 1441|1442. Monitum follows (Bollandist, Greek and Latin)."
+    },
+    {
+      "author": "EUSEBIUS PAMPHILI",
+      "title": "Liber de martyribus Palaestinae",
+      "kind": "work",
+      "elenchusCol": "1457",
+      "bodyCol": 1457,
+      "bodyLine": 117532,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Head on page 1457|1458; Greek EUSEBIOU SYNGRAMMA PERI TON KAT' AUTON MARTYRESANTON, then Latin. Ordo prints 1451 (garbled)."
+    },
+    {
+      "author": "EUSEBIUS PAMPHILI",
+      "title": "Collectio antiquorum martyriorum",
+      "kind": "work",
+      "elenchusCol": "1519",
+      "bodyCol": 1519,
+      "bodyLine": 122461,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Head on page 1519|1520 (Greek TON ARCHAION MARTYRION SYNAGOGE, then Latin; FRAGMENTA). Ordo lists two pieces (I. from Historia ecclesiastica; II. Passio decem martyrum Aegyptiorum), not made parts here (Ordo gives garbled cols)."
+    },
+    {
+      "author": "EUSEBIUS PAMPHILI",
+      "title": "Epistola ad Caesarienses",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 1535,
+      "bodyLine": 123697,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Not in the Elenchus; Ordo lists it under EPISTOLAE as 'I. Ad Caesarienses', col read as 1557 (garbled). OCR body head 'EUSEBII EPISTOLAE / AD CAESARIENSES' sits on page 1535|1536.",
+      "listedIn": "ordo-only"
+    },
+    {
+      "author": "EUSEBIUS PAMPHILI",
+      "title": "Epistola ad Constantiam Augustam",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 1543,
+      "bodyLine": 124389,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Not in the Elenchus; Ordo lists it as 'II. Ad Constantiam Augustam', col read as 15865 (garbled). Body head 'EPISTOLA AD CONSTANTIAM AUGUSTAM' sits on page 1543|1544 (running head EPISTOLAE on 1541|1542 belongs to the preceding epistle).",
+      "listedIn": "ordo-only"
+    }
+  ],
+  "problems": [
+    "Elenchus is clean (7 items) and the cut ran into Valesius' first preface, which is not part of the list.",
+    "Elenchus col for Oratio Constantini (1224) is wrong; body and Ordo give 1234.",
+    "Vita Constantini: Elenchus 910 = start of Liber primus text; title/capitula block opens at 906 (disagree, explained in note).",
+    "Elenchus omits the two Epistolae (listed in closing Ordo rerum, with garbled columns); entered as ordo-only and located in the body.",
+    "Ordo also lists 'Ordo episcoporum urbis Romae, Alexandriae, Antiochiae et Hierosolymorum' (body line 124732, col ~1549), Index auctorum, Index accuratus scriptorum, Index analyticus: editorial apparatus, not entered.",
+    "Valesius' prefaces/notes (Epistola nuncupatoria, Praefatio, Epistola ad Valesium, de Marca) and notes are inside the Historia ecclesiastica entry, not separate entries (the Elenchus gives them no separate columns).",
+    "Many OCR page numbers are garbled (e.g. 1515 for 1315, 4525 for 1225); columns were derived from sequences of page markers, not from single readings."
+  ]
+}
