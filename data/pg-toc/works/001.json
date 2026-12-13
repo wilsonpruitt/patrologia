@@ -1,0 +1,72 @@
+{
+  "volume": 1,
+  "source": "archive.org patrologia-volumes 001_djvu.txt",
+  "listSource": "elenchus",
+  "elenchusLines": "153-190",
+  "colMap": "cols 1–1494 (pg-colfind --stats); map very sparse in this volume (156 jumps), columns settled by hand from scattered page-number lines",
+  "entries": [
+    {
+      "author": "S. CLEMENS I PONTIFEX ROMANUS",
+      "title": "Epistola I ad Corinthios",
+      "kind": "work",
+      "elenchusCol": "199",
+      "bodyCol": 199,
+      "bodyLine": 14242,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Head block line 14242 (S. CLEMENTIS I ROM. PONT. OPERA GENUINA, Greek title then EPISTOLA AD CORINTHIOS I)."
+    },
+    {
+      "author": "S. CLEMENS I PONTIFEX ROMANUS",
+      "title": "Epistola II",
+      "kind": "work",
+      "elenchusCol": "329",
+      "bodyCol": 330,
+      "bodyLine": 25095,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Greek and Latin title block at line 25095-25120; page numbers 318 (line 23986) and 337 (line 25714, OCR '7557') bracket it; interpolated col about 330."
+    },
+    {
+      "author": "S. CLEMENS I PONTIFEX ROMANUS",
+      "title": "Epistolae duae ad virgines (Syriace et Latine), interprete D. Cl. Villecourt, S. R. E. cardinali",
+      "kind": "work",
+      "elenchusCol": "349",
+      "bodyCol": 349,
+      "bodyLine": 26665,
+      "colStatus": "agree",
+      "greek": "latin-only",
+      "note": "Head EPISTOLAE DUAE AD VIRGINES at line 26665; page 346 at line 26428. Elenchus says Syriace et Latine; body start shows Latin prooemia only.",
+      "scriptaClass": "genuina"
+    },
+    {
+      "author": "S. CLEMENS I PONTIFEX ROMANUS",
+      "title": "Constitutiones apostolicae",
+      "kind": "work",
+      "elenchusCol": "509",
+      "bodyCol": 509,
+      "bodyLine": 35778,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Scripta dubia. Running head CONSTITUTIONES APOSTOLICAE — PROOEMIA at 35721, followed by Fragmenta ex Decreto Gratiani and Cotelerii judicium de Constitutionibus (line 35778); col 506 at line 35481, '518' (=508/509) at 35823. Body prints Greek and Latin. Canones apostolici follow near col 1156 (line 89246) and are not separate in the Elenchus.",
+      "scriptaClass": "dubia"
+    },
+    {
+      "author": "S. CLEMENS I PONTIFEX ROMANUS",
+      "title": "Recognitiones",
+      "kind": "work",
+      "elenchusCol": "1157",
+      "bodyCol": 1157,
+      "bodyLine": 89255,
+      "colStatus": "agree",
+      "greek": "latin-only",
+      "note": "Scripta dubia. RECOGNITIONES S. CLEMENTIS head at 89255 (running head 'H57 RECOGNITIONES — PROOEMIA' at 89252). Rufinus's Latin version; no Greek at the start column.",
+      "scriptaClass": "dubia"
+    }
+  ],
+  "problems": [
+    "Elenchus prints 'Recognitiones' without a column, and the number 1157 sits above it as a separate stray line; assigned by the body (col 1157) and the Ordo.",
+    "Ordo rerum lists editorial matter (Monitum, Dissertationes de Epistolis, Historia patrum critica, Cotelerii and Gallandi apparatus, etc.) that the Elenchus omits; not entered per brief.",
+    "Column map for PG 001 is sparse; every bodyCol was bracketed by nearby page-number lines but is OCR-derived, not a plate read."
+  ]
+}

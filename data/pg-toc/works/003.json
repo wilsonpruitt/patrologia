@@ -1,0 +1,93 @@
+{
+ "volume": 3,
+ "source": "archive.org patrologia-volumes 003_djvu.txt",
+ "listSource": "elenchus",
+ "elenchusLines": "156-559",
+ "colMap": "cols 1-1191 (pg-colfind --stats)",
+ "entries": [
+  {
+   "author": "S. DIONYSIUS AREOPAGITA",
+   "title": "De coelesti hierarchia",
+   "kind": "work",
+   "elenchusCol": "119",
+   "bodyCol": 119,
+   "bodyLine": 8214,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Elenchus prints 'соі, 119' (prefix garbled, 119 readable). Head follows the PROLEGOMENA 117/118 running head at line 8143. pg-colfind lags at 116."
+  },
+  {
+   "author": "S. DIONYSIUS AREOPAGITA",
+   "title": "De ecclesiastica hierarchia",
+   "kind": "work",
+   "elenchusCol": "369",
+   "bodyCol": 369,
+   "bodyLine": 26340,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "OCR page numbers around the head are garbled (568 at line 26222, 3510 at line 26312); chain runs 355 to 376, so 369 fits by sequence. Head (Greek then SANCTI DIONYSII AREOPAGITAE ECCLESIASTICA HIERARCHIA) at line ~26330-26340."
+  },
+  {
+   "author": "S. DIONYSIUS AREOPAGITA",
+   "title": "De divinis nominibus",
+   "kind": "work",
+   "elenchusCol": "586",
+   "bodyCol": 586,
+   "bodyLine": 42366,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Head on page 585/586 (chain 585 at line 42248, 586 at 42363)."
+  },
+  {
+   "author": "S. DIONYSIUS AREOPAGITA",
+   "title": "De mystica theologia",
+   "kind": "work",
+   "elenchusCol": "997",
+   "bodyCol": 997,
+   "bodyLine": 70814,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Greek head at line 70814, page 997/998 (chain 995 at 70722, 998 at 70811); Latin title line 70838."
+  },
+  {
+   "author": "S. DIONYSIUS AREOPAGITA",
+   "title": "Epistolae",
+   "kind": "work",
+   "elenchusCol": "1005",
+   "bodyCol": 1065,
+   "bodyLine": 74518,
+   "colStatus": "elenchus-garbled",
+   "greek": "yes",
+   "note": "Elenchus title is lost in the OCR (only a stray 'i' before the number) and the number reads 1005; Ordo and body both give 1065 (6 read as 0). Title supplied from the body head EPISTOLAE."
+  },
+  {
+   "author": "S. DIONYSIUS AREOPAGITA",
+   "title": "Liturgia S. Dionysii",
+   "kind": "work",
+   "elenchusCol": "1125",
+   "bodyCol": 1125,
+   "bodyLine": 78543,
+   "colStatus": "agree",
+   "greek": "latin-only",
+   "note": "OCR shows Latin only (after Renaudot); head LITURGIA SANCTI DIONYSII ATHENARUM EPISCOPI. Spuria per Ordo."
+  },
+  {
+   "author": "S. DIONYSIUS AREOPAGITA",
+   "title": "Onomasticum Dionysianum (Balthasaris Corderii)",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1133,
+   "bodyLine": 79330,
+   "colStatus": "body-only",
+   "greek": "latin-only",
+   "note": "Listed in the Ordo (no readable column) but not in the Elenchus. Page header OCR reads '1155 ONOMASTICUM / DIONYSIANUM 54', which I read as 1133/1134 by sequence (Liturgia 1131/1132 at line 79252, next good anchor 1136); the digits themselves are garbled. Latin text with Greek headwords.",
+   "listedIn": "ordo-only"
+  }
+ ],
+ "problems": [
+  "The Elenchus is a short five-item list; its cut ran on into the Prolegomena (lines 180-559), which are not part of the list.",
+  "Ordo lists editorial matter that the Elenchus omits, not entered: Prolegomena / Dissertatio Le Nourry on the Dionysian works (cols 1-~118, head at OCR line 503), Monitum editioni Parisiensi 1644 (Ordo col 75), Epigrammata varia (116), scholia/Paraphrasis Pachymerae within the works, Index rerum et verborum (from ~1171).",
+  "Elenchus title for the Epistolae (col '1005') is lost in the OCR; supplied from the body head.",
+  "Ordo OCR is garbled; used only as a cross-check (it confirms 1065 for the Epistolae)."
+ ]
+}

@@ -1,0 +1,1559 @@
+{
+ "volume": 12,
+ "source": "archive.org patrologia-volumes 012_djvu.txt",
+ "listSource": "elenchus",
+ "elenchusLines": "560-619 (the elenchus/012.txt cut is the closing ORDO RERUM; the front ELENCHUS was read from raw/pg-djvu/012.txt lines 560-619)",
+ "colMap": "cols 4-1708 (pg-colfind --stats)",
+ "entries": [
+  {
+   "author": "ORIGENES",
+   "title": "Praefatio ad operum Origenis tomum II",
+   "kind": "editorial",
+   "elenchusCol": "",
+   "bodyCol": 9,
+   "bodyLine": 628,
+   "colStatus": "body-only",
+   "greek": "latin-only",
+   "note": "Editorial. Ordo col 9. Elenchus number block (573, 583, 805, 825, 949, 951, 991, 1031, 1053, 1685, 1103) starts at Selecta in Numeros; the first items have no printed column in the OCR."
+  },
+  {
+   "author": "ORIGENES",
+   "title": "Selecta in Genesim",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 91,
+   "bodyLine": 5387,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Ordo 91; chain col 89-93 at head 'EX ORIGENE SELECTA IN GENESIM'. Preceded by Monitum (col ~41) and extracts from the Commentaries in Genesim (cols 45-49), which the Elenchus omits."
+  },
+  {
+   "author": "ORIGENES",
+   "title": "Homiliae in Genesim",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 145,
+   "bodyLine": 9866,
+   "colStatus": "body-only",
+   "greek": "latin-only",
+   "note": "Rufinus' translation; Ordo 145.",
+   "parts": [
+    {
+     "title": "Homilia prima. — De ortu mundi et eorum qus in mundo sunt",
+     "ordoCol": "14$",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia M. — Doe fabrica arce, et eorum que in ea sunt",
+     "ordoCol": "161",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia IH. — De circumcisione Abrahz",
+     "ordoCol": "45$",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homiiia IV. — De eo quod scriptum est : Visus est ts Abrahæ, etc",
+     "ordoCol": "185",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia V. — De Lot et filiabus ejus",
+     "ordoCol": "188",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia YI. — De Abimelech rege Philisthinorum, quo- modo accipere voluit Saram in matrimonium",
+     "ordoCol": "194",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia VII. — De nativitate Isaac, et quod a lacte de- pulsus est.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia VIII. — De eo quod obtulit Abraham filium suum Isaac",
+     "ordoCol": "205",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia 1X. — De repromissionibus secundis ad Abra- ham factis",
+     "ordoCol": "210",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": ", Homilia X. — De Rebecca, cum exisset ad aquam hau- riendam , et occurrisset ei puer Abrahs",
+     "ordoCol": "215",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homiiia XI. — De eo quod Abraham Cethuram accepit uxorem, et quod Isaac habitavit ad puteum visionis",
+     "ordoCol": "9230",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia XII. — De conceptu Rebecezmet partu",
+     "ordoCol": "225",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia XII. — De puteis quos fodit Isaac, et repleti sunt a Philisthinis",
+     "ordoCol": "229",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia XIV. — De eo quod apparuit Dominus Isaac ad puteum juramenti, et de pacto quod composuit cum Abi- - melech.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia XV. — De eo quod scriptam est : Et ascende- runt ex Ægypio, et venerunt in terram. Chanaan, ad Jacob pairem suum, et nuntiaverunt ei dicentes, quia Filius (uus Joseph vivit, et ipse principatu",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia XVI. — De eo Joseph omnem terrum runt entm Ægyptii terram suam, etc",
+     "ordoCol": "i6",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia lE. — De benedictionibus dud uod scriptum est : Et acquisivit gyptiorum Pharaoni : dag",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    }
+   ]
+  },
+  {
+   "author": "ORIGENES",
+   "title": "Selecta in Exodum",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 281,
+   "bodyLine": 20121,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Head block 'EX ORIGENE ... SELECTA IN EXODUM' begins about line 20121 (running heads from 20276, col 281/282). Ordo OCR '251' (likely 281); Monitum at 262-265. Column from page-number lines, not read at the head."
+  },
+  {
+   "author": "ORIGENES",
+   "title": "Homiliae in Exodum",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 291,
+   "bodyLine": 21514,
+   "colStatus": "body-only",
+   "greek": "latin-only",
+   "note": "Ordo 291; line 21514 is the running head 'IN EXODUM HOMILIA I.' (col 291/292); the title block sits just before it.",
+   "parts": [
+    {
+     "title": "Homilia prima",
+     "ordoCol": "291",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia JI. — De obstetricibus",
+     "ordoCol": "$04",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia IIT. — De eo quod scriptum est: Ego autem voce sum, el tardus lingua",
+     "ordoCol": "510",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia IY. — De decem plagis, quibus percussa est JKEgyptus. EN",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "omilia V. — De profectione filiorum Israel de ieri Ægypti. . Bum",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "omilia VI. — De cantico quod cantavit Moyses ca populo, et Maria cum mulieribus",
+     "ordoCol": "5",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "omilia VII. — De amaritudine aquse Merrhba",
+     "ordoCol": "54",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia VItI. — De initio Decalogi",
+     "ordoCol": "558",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia IX. — De tabernaculo",
+     "ordoCol": "56i",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia X. — De muliere pregnante, qus duabus riris litigantibus abortiverit",
+     "ordoCol": "569",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "omilia Xl. — De siti populi in Raphidia, et de bei'o Amalecitarum, et de prxsentia Jethro. Ext\"",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia XII. — De vultu Moysi glorificato, a seismise quod ponebat in facie sua. b",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "s Honjilia XIII. — De his quie offeruntur ad taberm - um,",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    }
+   ]
+  },
+  {
+   "author": "ORIGENES",
+   "title": "Selecta in Leviticum",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 399,
+   "bodyLine": 29183,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Chain col 399-400; Monitum at line 29107."
+  },
+  {
+   "author": "ORIGENES",
+   "title": "Homiliae in Leviticum",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 408,
+   "bodyLine": 29782,
+   "colStatus": "body-only",
+   "greek": "latin-only",
+   "note": "Chain col 408/409.",
+   "parts": [
+    {
+     "title": "Homilia prima.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia 1I. — De sacrificiorum ritu, hoc est de mosz- ribus et sacrificiis salutaribus, et pro peccatis; et qa- modo offert pontifex pro peccato suo, el pro peccato SF- nagogs, vel pro anima quæ ex po",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia II. — De eo quod scriptom est: Si exem anima peccaverit, et audierit vocem juramenti , et kic kti stt aut viderit, eic. a",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia IV. — De eo quod scriptum est : Si peecsxri anima, el precteriens. pratterierit. præcepia Domi, je CRM",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia V. — De eo quod scriptum est : Heec lez pe- cati in loco quo ju ur holocausta, occident d s quod peccati est, elc. A",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia VI. — De indumentis pontificis et sacerdotum.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia VII. — De eo quod mandatum est Aaron et flis ejus, ut vinum et siceram non bibant, cum in junter tabernaculum testimonii, vel cum accedunt alare, et de pectusculo appositionis, et de brachio s",
+     "ordoCol": "49",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia VIII. — De eo quod scriptum est : Mulier quacunque conceperit semen, el pepererit m- munda erit septem diebus, et de diversitatibus lepra, x purifücationibus leprosi",
+     "ordoCol": "45",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia IX. — De sacsificiis repropitiationis, et de dro- bus ud e quorum unus sors est enini: et unus apo- mpzi, qui dimittitur in eremum, et de ingressu posti- licis tn Sancta sanctorum. - í Mr\"",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia X. — De jejunio quod in die propitiationis Bt, et de hirco Ti in eremum dimittitur. 55 \" Homilia XI. — De eo quod scriptum est : Sancti estote quia ei ego sanctus sum Dominus Deus vester. s",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia XII. — De magno sacerdote",
+     "ordoCol": "1705",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Tlonmiilia XIll. — De diebus festis, et lucerna, et cande- labro, et oleo ad lumen, et de mensa, et panibus propo Sitionis.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia XIV.—De filio mulicris Israelitidis, et Ægyptii tris. qui nominaus nomen, taledixil, et de sententia i lata in eum",
+     "ordoCol": "$52",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia XV. — De venditionibus dumorum et redem- piionibius",
+     "ordoCol": "588",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia XVI. — De benedictionibus Levitiei",
+     "ordoCol": "562",
+     "colStatus": "ordo-only"
+    }
+   ]
+  },
+  {
+   "author": "ORIGENES",
+   "title": "Selecta in Numeros",
+   "kind": "work",
+   "elenchusCol": "573",
+   "bodyCol": 573,
+   "bodyLine": 42625,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Line 42625 'SELECTA IN NUMEROS' sits at col ~573/574; Monitum at 42707 and the Greek-and-Latin Selecta proper at 42763 (page header 575/576)."
+  },
+  {
+   "author": "ORIGENES",
+   "title": "Homiliae in Numeros",
+   "kind": "work",
+   "elenchusCol": "583",
+   "bodyCol": 584,
+   "bodyLine": 43443,
+   "colStatus": "agree",
+   "greek": "latin-only",
+   "note": "Prologus Rufini at 583; Homilia I at col 585/586 (line 43465).",
+   "parts": [
+    {
+     "title": "Prologus Rufini interpretis",
+     "ordoCol": "583",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia prima",
+     "ordoCol": "585",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia II. — De ordine et collatione castrorum",
+     "ordoCol": "590",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia NI. — De eo quod scriptum est : Ego assunpsi Levitas de medio filiorum Israel pro onmi primogenito p adaperit vulvam, et reliqua. ,, WS",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia IV. — De eo quod scriplum est : V iginti duo millia numero inventos esse Levilas, primogenitos autem filiorum Israel viginti duo millia ducentos septuaginta me J",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia V. — De eo quod scriptum est : Nolite exter- minare de tribu sun plebem Cauth. ,",
+     "ordoCol": "602",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia VI. — De eo quod scriptum est : Exiit Moyses ad populum, et de sep'uaginta presbyteris, et de Æthio- pissa, quam Moyses accepit uxorem",
+     "ordoCol": "607",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia VII — Rursum de /Ethiopissa, et de lepra Ma- rie quae superfuerat. 611 Horniiia Vlif. — De jis que ab exploratoribus renun- tantur, et de indignatione Domini, ac supplicatione Moysi et Aaron",
+     "ordoCol": "620",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia IX. — De batillis Core, et seditione populi ad- versum Moysen, et de virgis in quibus virga Aaron ger- minavit",
+     "ordoCol": "621",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia X. — De eo quod scriptum est : Et dixit Domi- nus ad Aaron : Tu et filii tui, et domus patris tui tecum sunietis peccala sanclorum",
+     "ordoCol": "655",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia XI. — De primitiis offerendis",
+     "ordoCol": "610",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia XII. — De puteo et cantíco ejus",
+     "ordoCol": "656",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia XIII. — De iis quæ superfuerunt priori tracta- tui, et de Balaam atque asina ejus",
+     "ordoCol": "666",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia XIV. — Item de Balaam",
+     "ordoCol": "616",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia XV. — De prophetia Balaam",
+     "ordoCol": "683",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia XVI. — De prophetia alia Balaam",
+     "ordoCol": "690",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia XVII. — De ejusdem tertia prophetia",
+     "ordoCol": "102",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia XVIII. — De ani prophetia",
+     "ordoCol": "712",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homiiia XIX. — De visione quinta Balaam",
+     "ordoCol": "119",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia XX. — De eo qui fornicatus est in Madiagitide, et quod consecratus est populus Beelphegor",
+     "ordoCol": "126",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "omilia XXI. — De eo quod secundo populus nimia 3 tus est. :",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia XXII. — De filiabus Salphaat, et de ns l sione Moysi.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia XXIII. — De eo quod scriptum est : Munera mea, dala mea, et de diversitate festivitalum",
+     "ordoCol": "16",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia XX1V. — De sacrificiis quse per unamquamque ebd jubentur offerri, et votis que TONER",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia XXV. — De ultione qus in Madianitis acta e sl.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia XXVI. — De summa numeri (filiorum i",
+     "ordoCol": "1i",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia XXVII. — De mansionibus filiorum Israel",
+     "ordoCol": "780",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia XXVIII. — Quse sit terrse sancta descriptio, terminorumque ejus et finium quos Dominus descripsit",
+     "ordoCol": "801",
+     "colStatus": "ordo-only"
+    }
+   ]
+  },
+  {
+   "author": "ORIGENES",
+   "title": "Selecta in Deuteronomium",
+   "kind": "work",
+   "elenchusCol": "805",
+   "bodyCol": 805,
+   "bodyLine": 60194,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": ""
+  },
+  {
+   "author": "ORIGENES",
+   "title": "Selecta in Jesum Nave",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 819,
+   "bodyLine": 61075,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Ordo 819; chain 818/819. The Elenchus number '825' is taken by the Homiliae (Ordo 825), so this item has no printed column in the OCR (inferred)."
+  },
+  {
+   "author": "ORIGENES",
+   "title": "Homiliae in librum Jesu Nave",
+   "kind": "work",
+   "elenchusCol": "825",
+   "bodyCol": 826,
+   "bodyLine": 61668,
+   "colStatus": "agree",
+   "greek": "latin-only",
+   "note": "Prologus Rufini at line 61603 (col 823-826); Homilia I at 61648.",
+   "parts": [
+    {
+     "title": "Homilia nue 825 llomilia 11. — De eo quod scriptum est : Moyses fumu- lus meus defunctus est",
+     "ordoCol": "853",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia 1l. — De duabus et semis tribubus, id es Ifibu Ruben, et tribu Gad, et semi tribu Manasse, et no- vem et semis tribubus",
+     "ordoCol": "856",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia IV. — De transitu Jordanis",
+     "ordoCol": "\"812",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia V. — De duabus et semis tribubns, quse transie- runt Jordanem. Et de Jesu quomodo exaltavit eum Domi- nus in conspectu filiorum Israel. Quomodo populum cir- cumcidit cultris petrinis secundo,",
+     "ordoCol": "816",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia Vl. — De Pascha quod fecerunt filii Israel in Galgala, et quomodo fructus terr: ceperunt e regione palmarum. De principe virtutum mi itiæ Domini, ubi dici- AU PATROL, GR QUA IN HOC TOMO CONTIN",
+     "ordoCol": "853",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia VII. —. De Jericho quomodo capta est. Et mi precepit Jesus filiis Israel, ut de anathemate non sume- rent. Et Raab quomcdo salvata est. Et de eo qui furatus est ex anathemate linguam auream, e",
+     "ordoCol": "96",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homi!ia VHI. — De iis qui in eversione Hai gesta suut, et de rege ejus, ex parte, et de gemino ligno",
+     "ordoCol": "865",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia IX. — De altari quod zdificavit Jesus : ubi scripsit in lapidibus ejus Deuteronomium. Et quomodo legil illud in auribus totíus populi stantis in Garizin et Geba! : et quomodo convenerunt reges",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia Xl. — De auxiliis Jesu quibus iuvit Gabaoui- tas; et quomodo solem fecit stare et lunam. BRS",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia XII. — De eo quod spiritaliter intelligi de- beant bella quæ gessit Jesus, et quod regressus populus post victoriam non mutivit in lingua sua",
+     "ordoCol": "886",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia XIII. — De Lachis et Lebna, et de Chebron civitatibus, quas ceperunt filii Israel",
+     "ordoCol": "859",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia XIV. — De Jabin rege Asor, et de cæleris re- gibus, qui congregati sunt adversum Israel",
+     "ordoCol": "812",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia XV. — In ea qus cousequuntur post Jabin. Et fecit Jesus, inquit, sicut præceperat ei Dominus.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia XVI. — De eo quod scriptum est, et Jesus erat presbyter, hoc est senior et provectus in diebus suis; et quomodo hereditas per Moysen data est duabus semis tribubus",
+     "ordoCol": "905",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia XVlt. — De eo quod Levite non acceperun in hereditatem terram",
+     "ordoCol": "909",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia XVIII. — De initio divisionis terræ quz divisa est ab Jesu, et quomodo accessit ad Jesum Caleb, et pe- tit ab eo Chebron. bis",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia XIX. — De finibus hereditatis tribus ur",
+     "ordoCol": "16",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia XX. — De difficultate intelligents, et de Ca- leb quomodo ac:epit Chebron, et de filiabus ejus",
+     "ordoCol": "921",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia XXI. — De filiis Juda, qui non potuerunt dis- perdere Jebussos de Jerusalem",
+     "ordoCol": "928",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia XXII. — De tribu Ephrem et siant",
+     "ordoCol": "30",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia XXIII. — De ratione sortium ubi septem tri- bus capiunt haereditatem",
+     "ordoCol": "51",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia XXIV. — De Amorrhæis quomodo habitaverunt cum Ephrem, et de Jesu quomodo accepit civitatem a filiis Israel",
+     "ordoCol": "959",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia XXV. — De civitatibus qux date sunt Levitis, et sortibus eorum",
+     "ordoCol": "9H",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia XXV1. — De eo quod sepulte sunt petrinx macherz, et de ara quam exstruxerunt dus et semis tri- bus, qu: sunt trans Jordanem",
+     "ordoCol": "911",
+     "colStatus": "ordo-only"
+    }
+   ]
+  },
+  {
+   "author": "ORIGENES",
+   "title": "Selecta in Judices",
+   "kind": "work",
+   "elenchusCol": "949",
+   "bodyCol": 949,
+   "bodyLine": 71537,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": ""
+  },
+  {
+   "author": "ORIGENES",
+   "title": "Homiliae in librum Judicum",
+   "kind": "work",
+   "elenchusCol": "951",
+   "bodyCol": 951,
+   "bodyLine": 71669,
+   "colStatus": "agree",
+   "greek": "latin-only",
+   "note": "Head 'HOMILLAE' at line 71669; Homilia I at col 955.",
+   "parts": [
+    {
+     "title": ". Homilia prima. — De eo quod scriptum est : Et servi vit populus Domino omnibus diebus Jesu, et seniorum qui viderunt omnia opera Domini magna qua. fecit cum ne $",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia II. — De eo quod scriptam est : Et defunctus est Jesus filius Nave",
+     "ordoCol": "956",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia IH. — De eo quod traditi sunt fllii Israel in manus inimicorum, et de Gothoniele et Aio'h",
+     "ordoCol": "901",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia IV. — De Semegar, et Jabin, et Sisara, el cæ- teris judicibus",
+     "ordoCol": "967",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia V. — De Debbora, et Barach, et Jahel, et Si Sara",
+     "ordoCol": "97",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia Vl. — De cantico quod cantavit Debbora. 9",
+     "ordoCol": "74",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia VIH. — De eo quod translati sunt filii [srael in manus Madian. SS",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homi.;ia VIII. — De filiis Orientis, et de Gedeon ex 9.41 rte. ;",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia 1X. — De prælio quod Gedeon cum trecentis viris electis gessit",
+     "ordoCol": "946",
+     "colStatus": "ordo-only"
+    }
+   ]
+  },
+  {
+   "author": "ORIGENES",
+   "title": "Selecta in primum librum Regum",
+   "kind": "work",
+   "elenchusCol": "991",
+   "bodyCol": 991,
+   "bodyLine": 74809,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Ordo also lists two Homiliae in librum Regnorum (parts); Excerptum ex libro Ruth (Ordo 989) is not in the Elenchus.",
+   "parts": [
+    {
+     "title": "Homilia prima. — De Helchana et Phenenna, et Anna et Samuele, Heli, et Cphni et Phinees.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia II. — De engastrimytho.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    }
+   ]
+  },
+  {
+   "author": "ORIGENES",
+   "title": "Selecta in Job",
+   "kind": "work",
+   "elenchusCol": "1031",
+   "bodyCol": 1031,
+   "bodyLine": 77427,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Monitum at 77328 and a Fragmentum homiliae de libro S. Job at 77371 precede (page header OCR '1050/4031'); Selecta head on col 1031.",
+   "parts": [
+    {
+     "title": "Fragmentum homiliae de libro S. Job",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    }
+   ]
+  },
+  {
+   "author": "ORIGENES",
+   "title": "Exegetica in Psalmos",
+   "kind": "work",
+   "elenchusCol": "1053",
+   "bodyCol": 1053,
+   "bodyLine": 79035,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Monitum (Ordo 1049) at line 78854, col 1050/51; Selecta in Psalmos head at col 1053/1054. Parts from Ordo list each psalm; Ordo columns after Ps. LIII are lost in the OCR.",
+   "parts": [
+    {
+     "title": "In psalmum primum",
+     "ordoCol": "1015",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum ÍI",
+     "ordoCol": "1099",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum Ii",
+     "ordoCol": "1117",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum IV",
+     "ordoCol": "4131",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "lu psalmum V",
+     "ordoCol": "1167",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum VÍ",
+     "ordoCol": "1173",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum VII",
+     "ordoCol": "1177",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "la psalmum VHI",
+     "ordoCol": "1182",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum IX",
+     "ordoCol": "1196",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Ju psalmum X",
+     "ordoCol": "1191",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "ln psalmum XI",
+     "ordoCol": "1199",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum XII",
+     "ordoCol": "41203",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum XIII. 1205 ]n psalmum XIV. P",
+     "ordoCol": "1207",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum XY",
+     "ordoCol": "1210",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum XVI",
+     "ordoCol": "1215",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum XVII",
+     "ordoCol": "1225",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum XVII",
+     "ordoCol": "1239",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum XIX. i",
+     "ordoCol": "1216",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum XX",
+     "ordoCol": "1218",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum XXI",
+     "ordoCol": "1254",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "ln psa'mum XXH",
+     "ordoCol": "1260",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum XXIIT",
+     "ordoCol": "1266",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum XXIV",
+     "ordoCol": "1270",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum XXV",
+     "ordoCol": "1274",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Iu psalmum XXVI",
+     "ordoCol": "1215",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum XXVII",
+     "ordoCol": "1285",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum XXVIII",
+     "ordoCol": "1290",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum XXIX",
+     "ordoCol": "1291",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum XXX",
+     "ordoCol": "1298",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum XXXI",
+     "ordoCol": "1302",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "[n psalmum XXXII. |",
+     "ordoCol": "1504",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "[n psalmum XXXIII",
+     "ordoCol": "1508",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum XXXIV",
+     "ordoCol": "1510",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum XXXY",
+     "ordoCol": "1514",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "[n psac.mum XXXVT",
+     "ordoCol": "1915",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Prologus Rufini in homilias super psa.inos XXXVI, XXXVil, XXXVII",
+     "ordoCol": "1319",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia prima in psalmum XXXVI",
+     "ordoCol": "1519",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia n iu eumdem",
+     "ordoCol": "1529",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia III, in eumdem",
+     "ordoCol": "1556",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia IV, in eumdem",
+     "ordoCol": "1519",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia V, in eumdem",
+     "ordoCol": "1559",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia prima in psalmum XXXVII",
+     "ordoCol": "1569",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia 1I, in eumdem",
+     "ordoCol": "1380",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia prima in psalmum XXXVII",
+     "ordoCol": "1591",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia IL, in eumdem",
+     "ordoCol": "1400",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum XXXIX",
+     "ordoCol": "1410",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum XL",
+     "ordoCol": "1412",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum XLI",
+     "ordoCol": "1415",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum XLII",
+     "ordoCol": "1419",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum XLIII",
+     "ordoCol": "1423",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psaimum XLIV",
+     "ordoCol": "1427",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "in psalmum XLV. |",
+     "ordoCol": "1431",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Jn psalmum XLVI",
+     "ordoCol": "1195",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum XLVII",
+     "ordoCol": "1458",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Ju psa!'mum XLVII,",
+     "ordoCol": "1442",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Ju psalmum XLIX",
+     "ordoCol": "1441",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum L",
+     "ordoCol": "1151",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Jn psalmum LI",
+     "ordoCol": "1458",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum LII",
+     "ordoCol": "1459",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum LIII",
+     "ordoCol": "1462",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum LIV. Ln",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum LV",
+     "ordoCol": "147",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum LVI. Us",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum LVII. l",
+     "ordoCol": "147",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Iu psalmum LVII. ne",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum LIX",
+     "ordoCol": "147",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum IX. d",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "lu psalmum LXI d",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum LXII",
+     "ordoCol": "i10)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "in psalmum LXHNI. ls",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Iu psalmum LXIV. e",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "lu psalmum LXV. Ave",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum LXVI. net",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "lu psalmum LXVII. t: i",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "ip psalmum LXVIII",
+     "ordoCol": "151",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum LXIX",
+     "ordoCol": "1518",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "in psalmum LXX.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum LXVI.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "in psalmuin LXXII.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum LXXIII.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum LXXIV.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum LXXV.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum LXXVI.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum LXXVII.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum LXXVII",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum LXXIX.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum LXXX.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum LXXXI.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psa'mum LXXXII.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum L XXXIII.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psaimum LXXXIY.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum LXXXV.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "in psalmum LXXXVI.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "[n psalmum LXXXVII.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psa'mum LXXXVIII.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum LXXXIX.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "[n psaimum XC.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "[n psalmum XCI.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum XCI.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum XCIII.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "ln psalmum XCIV.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum XCV.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum XCVI.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Iu psalmum XCVH.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum XCVII.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psaimum XCIX.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum C.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum CI.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum CII.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "lu psalmum CiII.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum CIV.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum CV.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum CVfÍ.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum CVII.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum CVHI.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum CIX.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum CX.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum CXT.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum CXII.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalinum CXII.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum CXIV.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum CXV.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "[n psatmum CXVII.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum CXVII.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum CXIX.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psa:.mum CXX.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum CXXI.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum CXXII.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum CXXIIT,",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum CXXIV.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Iu psalmum CXXV.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum CXX VT.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "lu psalmum CXXVII.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "[n psalmum CXXVIIt.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum CXXIX.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum CXXX.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum CXXXI.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum CXXXII.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "in psalmum CXXXIII",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum CXXXIV.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "in psalmum CXXXV.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "in psalmum CXXXVI.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum CXXXVII.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum CXXXIX.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psaimum CXL. ]n psa'mum CXLI.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum CXLII.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum CXLI.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Iu psalmum CXLIV.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Iu psalmum CXIV.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "lu psaimum CXLVI.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum XLVII.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum CXLVIII.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "in psalmum CXLIX.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "In psalmum CL.",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    }
+   ]
+  },
+  {
+   "author": "ORIGENES",
+   "title": "Index Analyticus",
+   "kind": "editorial",
+   "elenchusCol": "1685",
+   "bodyCol": 1685,
+   "bodyLine": 127901,
+   "colStatus": "agree",
+   "greek": "latin-only",
+   "note": ""
+  },
+  {
+   "author": "ORIGENES",
+   "title": "Index Rerum (closing Ordo rerum)",
+   "kind": "editorial",
+   "elenchusCol": "1103",
+   "bodyCol": 1703,
+   "bodyLine": 130344,
+   "colStatus": "elenchus-garbled",
+   "greek": "latin-only",
+   "note": "Elenchus reads '1103' (page is 1708 at most); body ORDO RERUM at col 1702-1705; I read 1703 (7->1 misread)."
+  }
+ ],
+ "problems": [
+  "elenchus/012.txt is a # FALLBACK (tail of the Ordo only); the real front Elenchus exists at lines 560-619 of the full OCR and was used, with the full closing Ordo for parts.",
+  "Elenchus column numbers are a detached block of 11 numbers for 19 items; items 1-7 and Selecta in Jesum Nave have none: colStatus body-only, Ordo column noted.",
+  "Ordo editorial pieces not in the Elenchus (Monitum ad exegetica in Genesim/Exodum/Leviticum/Numeros/Deuteronomium/Jesu Nave/Judices/Regum/Job/Psalmos, Ex commentariis in Genesim/Exodum, Excerptum ex libro Ruth 989, Prologus Rufini in Psalmos 1319) are not entered as entries; the Ruth excerpt is Origen text omitted by the Elenchus and could be added.",
+  "Ordo OCR drops columns for many homilies and all psalms after LIII; parts keep ordoCol as read (empty if none). Parts are not body-confirmed.",
+  "bodyCol of body-only items comes from chain page numbers (+/-2) and the Ordo, not a located head line.",
+  "OCR page-number runs and chain lag can leave +/-1 doubt on every bodyCol; not plate reads."
+ ]
+}

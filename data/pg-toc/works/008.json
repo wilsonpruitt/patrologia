@@ -1,0 +1,48 @@
+{
+ "volume": 8,
+ "source": "archive.org patrologia-volumes 008_djvu.txt",
+ "listSource": "elenchus",
+ "elenchusLines": "305-708 (list is lines 309-317)",
+ "colMap": "cols 15-1588 (pg-colfind --stats)",
+ "entries": [
+  {
+   "author": "CLEMENS ALEXANDRINUS EPISCOPUS",
+   "title": "Cohortatio ad gentes",
+   "kind": "work",
+   "elenchusCol": "A9",
+   "bodyCol": 49,
+   "bodyLine": 3331,
+   "colStatus": "elenchus-garbled",
+   "greek": "yes",
+   "note": "Elenchus reads 'col. A9' (A for 4); body anchor 49 (line 3328) and Ordo (Cap. I = 49) settle it. Greek head KAHMENTOS ... PROTREPTIKOS PROS HELLENAS at line 3408 on the same page; Latin title head at 3331."
+  },
+  {
+   "author": "CLEMENS ALEXANDRINUS EPISCOPUS",
+   "title": "Pædagogus",
+   "kind": "work",
+   "elenchusCol": "2471",
+   "bodyCol": 247,
+   "bodyLine": 20690,
+   "colStatus": "elenchus-garbled",
+   "greek": "yes",
+   "note": "Elenchus '2471' = 247 with a stray trailing digit; body head (Greek KAHMENTOS ... PAIDAGOGOS, then CLEMENTIS ALEXANDRINI PAEDAGOGUS and Capitula libri primi) sits at anchor 247 (line 20687). Ordo prints 251 for Cap. I text. Cohortatio runs 49-~244 in body."
+  },
+  {
+   "author": "CLEMENS ALEXANDRINUS EPISCOPUS",
+   "title": "Stromata",
+   "kind": "work",
+   "elenchusCol": "685",
+   "bodyCol": 685,
+   "bodyLine": 58395,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Greek head KAHMENTOS ... STROMATEON LOGOS PROTOS at line 58395, with STROMATUM LIB. I title block 58389-58407. pg-colfind lags (col ~678; page numbers 621/656 etc. misread near here); 685 inferred from the 691 anchor at line 58865 ~470 lines later (about 3.5 leaves) and equals the Elenchus."
+  }
+ ],
+ "problems": [
+  "Elenchus lists three items only; the closing ORDO RERUM also lists Notitia historico-litteraria, Monitum lectori (27) and Veterum testimonia (printed '353', evidently ~35), editorial matter the Elenchus omits, so not entered per brief.",
+  "Elenchus carries a 'Monitum' paragraph about the Oxford/Paris page signs; it is a note, not an item, and not entered.",
+  "Ordo cross-check is garbled in many chapter columns (OCR); only top-level starts used.",
+  "Stromata chain of page numbers is badly misread near col 621-691; bodyCol 685 inferred, not read directly."
+ ]
+}

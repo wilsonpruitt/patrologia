@@ -1,0 +1,157 @@
+{
+  "volume": 6,
+  "source": "archive.org patrologia-volumes 006_djvu.txt",
+  "listSource": "elenchus",
+  "elenchusLines": "349-389",
+  "colMap": "cols 1–1819 (pg-colfind --stats); good anchor chain, interpolated where noted",
+  "entries": [
+    {
+      "author": "S. JUSTINUS PHILOSOPHUS ET MARTYR",
+      "title": "Oratio ad Graecos",
+      "kind": "work",
+      "elenchusCol": "227",
+      "bodyCol": 228,
+      "bodyLine": 16137,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Head ORATIONIS SANCTI JUSTINI AD GRAECOS at 16137 (anchor 228 at 16112); Analysis at col 221 precedes. Greek and Latin."
+    },
+    {
+      "author": "S. JUSTINUS PHILOSOPHUS ET MARTYR",
+      "title": "Cohortatio ad Graecos",
+      "kind": "work",
+      "elenchusCol": "241",
+      "bodyCol": 241,
+      "bodyLine": 17031,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Head COHORTATIO at 17031, 84 lines after anchor 239 (16947) and before 245 (17139); Analysis cohortationis at 16967 precedes."
+    },
+    {
+      "author": "S. JUSTINUS PHILOSOPHUS ET MARTYR",
+      "title": "De monarchia",
+      "kind": "work",
+      "elenchusCol": "311",
+      "bodyCol": 311,
+      "bodyLine": 24006,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Head EJUSDEM JUSTINI DE MONARCHIA at 24006 (Greek title 23997); Analysis libri de Monarchia at 23962. Chain anchors here are sparse (309 at 23406, 324 at 25122); 311 is interpolated from the whole run of anchors (239 at 16947 to 340 at 26360), not read."
+    },
+    {
+      "author": "S. JUSTINUS PHILOSOPHUS ET MARTYR",
+      "title": "Apologia prima pro Christianis",
+      "kind": "work",
+      "elenchusCol": "327",
+      "bodyCol": 327,
+      "bodyLine": 25464,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Head EJUSDEM JUSTINI APOLOGIA PRIMA at 25464, 342 lines after anchor 324 (25122); about 327 by interpolation. Analysis headed APOLOGIA I at 25233."
+    },
+    {
+      "author": "S. JUSTINUS PHILOSOPHUS ET MARTYR",
+      "title": "Apologia secunda",
+      "kind": "work",
+      "elenchusCol": "khi",
+      "bodyCol": 441,
+      "bodyLine": 34788,
+      "colStatus": "elenchus-garbled",
+      "greek": "yes",
+      "note": "Elenchus column reads 'khi' (likely 441). Head APOLOGIA SECUNDA PRO CHRISTIANIS at 34788, about 384 lines after page 437 (34404); 441 interpolated."
+    },
+    {
+      "author": "S. JUSTINUS PHILOSOPHUS ET MARTYR",
+      "title": "Dialogus cum Tryphone Judaeo",
+      "kind": "work",
+      "elenchusCol": "4714",
+      "bodyCol": 471,
+      "bodyLine": 37216,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Elenchus '4714' read as 471 with a stray digit. Head at 37216, between anchors 466 (36701) and 475 (37390); about 471 by interpolation."
+    },
+    {
+      "author": "TATIANUS S. JUSTINI DISCIPULUS",
+      "title": "Oratio adversus Graecos",
+      "kind": "work",
+      "elenchusCol": "803",
+      "bodyCol": 803,
+      "bodyLine": 66511,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Greek title TATIANOY at 66511; running head 801 at 66415."
+    },
+    {
+      "author": "ATHENAGORAS ATHENIENSIS, PHILOSOPHUS CHRISTIANUS",
+      "title": "Legatio pro Christianis",
+      "kind": "work",
+      "elenchusCol": "890",
+      "bodyCol": 890,
+      "bodyLine": 73850,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Head LEGATIO PRO CHRISTIANIS at 73850, 273 lines after page 887 (73577); Analysis precedes (73655)."
+    },
+    {
+      "author": "ATHENAGORAS ATHENIENSIS, PHILOSOPHUS CHRISTIANUS",
+      "title": "De resurrectione mortuorum",
+      "kind": "work",
+      "elenchusCol": "974",
+      "bodyCol": 973,
+      "bodyLine": 80916,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Head ATHENAGORAS DE RESURRECTIONE at 80916 between page numbers 973 and 975; the start page is the Latin Analysis, Greek and Latin text follows."
+    },
+    {
+      "author": "S. THEOPHILUS ANTIOCHENUS EPISCOPUS",
+      "title": "Libri tres ad Autolycum",
+      "kind": "work",
+      "elenchusCol": "1023",
+      "bodyCol": 1023,
+      "bodyLine": 85147,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Head S. P. N. THEOPHILI AD AUTOLYCUM LIBRI TRES at 85147, running head 1023 at 85136."
+    },
+    {
+      "author": "HERMIAS PHILOSOPHUS",
+      "title": "Irrisio gentilium philosophorum",
+      "kind": "work",
+      "elenchusCol": "1176",
+      "bodyCol": 1167,
+      "bodyLine": 97072,
+      "colStatus": "disagree",
+      "greek": "yes",
+      "note": "Head (Greek EPMIOY ... then HERMIAE PHILOSOPHI GENTILIUM PHILOSOPHORUM IRRISIO) at 97072, running head '1167 HERMIAE PHILOSOPHI 1168' at 97066. Elenchus reads 1176, which falls inside the work itself; I believe the body (1167), since the head sits on the page numbered 1167 and the Elenchus digits look transposed."
+    },
+    {
+      "author": "APPENDIX ad S. Justinum, Tatianum et Theophilum",
+      "title": "Appendix (Pars I S. Justini opera spuria; Pars II Fragmenta)",
+      "kind": "work",
+      "elenchusCol": "1181",
+      "bodyCol": 1181,
+      "bodyLine": 98049,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Head APPENDIX at 98049 (PARS I. S. JUSTINI OPERA SPURIA from 98125), page 1180 at 97942. Pars II begins about col 1567 (line 128629); the Elenchus gives no separate columns for the parts."
+    },
+    {
+      "author": "JOANNES HENRICUS NOLTE",
+      "title": "Conjecturae et emendationes in omnes hujus voluminis scriptores",
+      "kind": "editorial",
+      "elenchusCol": "",
+      "bodyCol": 1703,
+      "bodyLine": 143989,
+      "colStatus": "body-only",
+      "greek": "latin-only",
+      "note": "The Elenchus names it but prints no column. Head JOANNIS HENRICI NOLTE / CONJECTURAE ET EMENDATIONES at 143989; nearest page number '4703' (about 1703) at 143905. Latin apparatus with Greek citations."
+    }
+  ],
+  "problems": [
+    "The Elenchus of PG 006 lists the Justin items only by author head; no separate editorial items (Prolegomena, Monitum, indices) are listed, so none are entered. The Ordo lists many (Lectori monitum 205, Analyses, the Index graecorum verborum 1603, Index rerum 1611 and 1677); not entered per brief.",
+    "A second list of the volume's contents is printed again shortly before Nolte (lines 143465-143975); it agrees with the Elenchus apart from the Index items.",
+    "Columns marked interpolated were bracketed by anchors, not read directly."
+  ]
+}

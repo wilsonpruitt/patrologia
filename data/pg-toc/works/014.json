@@ -1,0 +1,322 @@
+{
+  "volume": 14,
+  "source": "archive.org patrologia-volumes 014_djvu.txt",
+  "listSource": "elenchus",
+  "elenchusLines": "337-404",
+  "colMap": "cols 4–1583 (pg-colfind --stats); good map in body, sparse in the epistle fragments",
+  "entries": [
+    {
+      "author": "ORIGENES",
+      "title": "Commentaria in Evangelium Joannis",
+      "kind": "work",
+      "elenchusCol": "21",
+      "bodyCol": 21,
+      "bodyLine": 1032,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Head COMMENTARIORUM IN EVANGELIUM JOANNIS / TOMUS PRIMUS at 1029-1032; anchors 20 (896) and 23 (1089). Editorial Praefatio (col 9) and Monitum ad Commentaria (13-20) precede. Greek and Latin.",
+      "ordoCol": "21",
+      "parts": [
+        {
+          "title": "Tomus primus Commentariorum",
+          "ordoCol": "21",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Praefatio (tomus I)",
+          "ordoCol": "22",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Incipit explanatio (tomus I)",
+          "ordoCol": "50",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Tomus II",
+          "ordoCol": "103",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Ex eodem tomo II",
+          "ordoCol": "185 (OCR)",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "E quarto tomo in Evangelium secundum Joannem",
+          "ordoCol": "183",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "E quinto tomo in Joannis Evangelium",
+          "ordoCol": "186",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Ex eodem tomo quinto (first)",
+          "ordoCol": "187",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Ex eodem tomo quinto (second)",
+          "ordoCol": "195",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Tomus VI",
+          "ordoCol": "197",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Praefatio (tomus VI)",
+          "ordoCol": "197",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Incipit explanatio (tomus VI)",
+          "ordoCol": "202",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Tomus X",
+          "ordoCol": "$05",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Tomus XIII",
+          "ordoCol": "400",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Tomus XIX",
+          "ordoCol": "525",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Tomus XX",
+          "ordoCol": "571",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Tomus XXVIII",
+          "ordoCol": "679",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Tomus XXXII",
+          "ordoCol": "140 (OCR; body about 739)",
+          "colStatus": "ordo-only"
+        }
+      ]
+    },
+    {
+      "author": "ORIGENES",
+      "title": "Ex homiliis in Acta apostolorum",
+      "kind": "work",
+      "elenchusCol": "831",
+      "bodyCol": 831,
+      "bodyLine": 64186,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Head EX ORIGENIS / Greek title (EIS TAS PRAXEIS TON APOSTOLON) at 64186-64189, running head FRAGMENTA IN ACTA APOST. at 64106; pages 829 (64103) and 830 (64109, OCR '850') precede, so the head sits on col 830/831.",
+      "ordoCol": "829 (running-head page) / 831"
+    },
+    {
+      "author": "ORIGENES",
+      "title": "Commentaria in Epistolam B. Pauli ad Romanos",
+      "kind": "work",
+      "elenchusCol": "839",
+      "bodyCol": 837,
+      "bodyLine": 64739,
+      "colStatus": "disagree",
+      "greek": "latin-only",
+      "note": "Title block ORIGENIS COMMENTARIORUM IN EPISTOLAM B. PAULI AD ROMANOS / LIBER PRIMUS at 64739-64743, 56 lines after page 837 (OCR '851' at 64683) and before 839 (64818). Elenchus 839 vs body/Ordo 837; I believe 837 because the head precedes the 839 header. Rufinus's Praefatio ad Heraclium (col 833, line 64312) is a Latin preface in the same item. Rufinus's Latin; no Greek at the start column.",
+      "ordoCol": "837",
+      "parts": [
+        {
+          "title": "Liber primus",
+          "ordoCol": "851",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Liber secundus",
+          "ordoCol": "871",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Liber tertius",
+          "ordoCol": "921",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Liber quartus",
+          "ordoCol": "959",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Liber quintus",
+          "ordoCol": "1003",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Liber sextus",
+          "ordoCol": "1035",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Liber septimus",
+          "ordoCol": "1103",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Liber octavus",
+          "ordoCol": "1151",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Liber nonus",
+          "ordoCol": "1201",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Liber decimus",
+          "ordoCol": "1249",
+          "colStatus": "ordo-only"
+        }
+      ]
+    },
+    {
+      "author": "ORIGENES",
+      "title": "Peroratio Rufini in Explanationem super Epistolam ad Romanos",
+      "kind": "work",
+      "elenchusCol": "1991",
+      "bodyCol": 1291,
+      "bodyLine": 101434,
+      "colStatus": "elenchus-garbled",
+      "greek": "latin-only",
+      "note": "Elenchus reads 1991 (2 misread as 9); Ordo reads 291. Head RUFINI PRESBYTERI AD HERACLIUM / Peroratio in Explanationem Origenis super Epistolam Pauli ad Romanos at 101434-101440, 88 lines after page 1291 (101346).",
+      "ordoCol": "291"
+    },
+    {
+      "author": "ORIGENES",
+      "title": "Fragmenta in Epistolam ad Galatas",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 1292,
+      "bodyLine": 101532,
+      "colStatus": "body-only",
+      "greek": "latin-only",
+      "note": "Omitted by the Elenchus, listed in the Ordo (1295). Head EX LIBRIS ORIGENIS IN EPISTOLAM AD GALATAS at 101532 under running head '123 IN EPISTOLAM AD GALATAS 4292' (about 1292/1293); the Ordo's 1295 does not match the body (1295 occurs at 101625 for the page after).",
+      "listedIn": "ordo-only",
+      "ordoCol": "1295"
+    },
+    {
+      "author": "ORIGENES",
+      "title": "Fragmenta in Epistolam ad Ephesios",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 1298,
+      "bodyLine": 101837,
+      "colStatus": "body-only",
+      "greek": "latin-only",
+      "note": "Omitted by the Elenchus; Ordo reads 1291. Head EX LIBRO TERTIO ORIGENIS IN EPISTOLAM AD EPHESIOS at 101837, after page 1298 (101804); the Ordo number is garbled.",
+      "listedIn": "ordo-only",
+      "ordoCol": "1291"
+    },
+    {
+      "author": "ORIGENES",
+      "title": "Fragmenta in Epistolam ad Colossenses",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 1298,
+      "bodyLine": 101868,
+      "colStatus": "body-only",
+      "greek": "latin-only",
+      "note": "Omitted by the Elenchus; Ordo reads 1291. Head EX LIBRO TERTIO ORIGENIS IN EPISTOLAM AD COLOSSENSES at 101868, same page as Ephesians.",
+      "listedIn": "ordo-only",
+      "ordoCol": "1291"
+    },
+    {
+      "author": "ORIGENES",
+      "title": "Fragmenta in Epistolam primam ad Thessalonicenses",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 1298,
+      "bodyLine": 101892,
+      "colStatus": "body-only",
+      "greek": "latin-only",
+      "note": "Omitted by the Elenchus; Ordo reads 1291. Head EX LIBRO TERTIO ORIGENIS (Greek EXEGETIKON) IN EPISTOLAM AD THESSALONICENSES at 101892 on 1298/1299 (page 1299 at 101913). The Ordo line for this item is split across two lines; the Praefatio also names an epistle to the Thessalonicenses.",
+      "listedIn": "ordo-only",
+      "ordoCol": "1291"
+    },
+    {
+      "author": "ORIGENES",
+      "title": "Fragmenta in Epistolam ad Titum",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 1303,
+      "bodyLine": 102274,
+      "colStatus": "body-only",
+      "greek": "latin-only",
+      "note": "Omitted by the Elenchus; Ordo reads 1305. Head EX LIBRO ORIGENIS IN EPISTOLAM AD TITUM at 102274 after page '1503' (=1303) at 102256; Ordo number is off by 2.",
+      "listedIn": "ordo-only",
+      "ordoCol": "1305"
+    },
+    {
+      "author": "ORIGENES",
+      "title": "Fragmenta in Epistolam ad Philemonem",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 1306,
+      "bodyLine": 102511,
+      "colStatus": "body-only",
+      "greek": "latin-only",
+      "note": "Omitted by the Elenchus; Ordo reads 1303. Head EX COMMENTARIO ORIGENIS IN EPISTOLAM AD PHILEMONEM at 102511 (running head IN EPISTOLAM AD PHILEMONEM at 102404, page 1305/1306).",
+      "listedIn": "ordo-only",
+      "ordoCol": "1303"
+    },
+    {
+      "author": "ORIGENES",
+      "title": "Fragmenta in Epistolam ad Hebraeos",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 1307,
+      "bodyLine": 102561,
+      "colStatus": "body-only",
+      "greek": "unknown",
+      "note": "Omitted by the Elenchus; Ordo reads 1507 (=1307). Head ORIGENIS FRAGMENTA IN EPISTOLAM AD HEBRAEOS at 102561 right after page 1307 (102539). Greek content at the start column is unclear in the OCR.",
+      "listedIn": "ordo-only",
+      "ordoCol": "1507"
+    },
+    {
+      "author": "ORIGENES",
+      "title": "Fragmenta ex homiliis in Epistolam ad Hebraeos",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 1308,
+      "bodyLine": 102668,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Omitted by the Elenchus; Ordo reads 1307. Head EX ORIGENIS HOMILIIS IN EPISTOLAM AD HEBRAEOS at 102668, before page 1309 (102692); Greek garble in the fragments.",
+      "listedIn": "ordo-only",
+      "ordoCol": "1307"
+    },
+    {
+      "author": "ORIGENES",
+      "title": "Philocalia",
+      "kind": "work",
+      "elenchusCol": "1309",
+      "bodyCol": 1309,
+      "bodyLine": 102780,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Head ORIGENIS PHILOCALIA SUMMATIM EDITA at 102780, 88 lines after page 1309/1310 (102692-102698); Greek and Latin. Elenchus reads 1309; Ordo reads 1509.",
+      "ordoCol": "1509"
+    }
+  ],
+  "problems": [
+    "The Elenchus lists five items; the Ordo adds eight Pauline-epistle fragment items (Galatas through Hebraeos), entered as ordo-only works. Their Ordo columns are heavily garbled (1291 for several), so the body columns come from nearby page numbers.",
+    "Not entered (Ordo-only editorial/apparatus): Praefatio (col 9), Monitum ad Commentaria Origenis in Joannem (13), and the two indices (Scripturae locorum, rerum memorabilium) after col 1310. The Praefatio announces a second part (Pamphilus's Apologia, Gregory Thaumaturgus's Oratio, Huet's Origeniana); I did not check whether the body holds them since neither list names them.",
+    "Joannem parts are as read from the Ordo (some columns garbled); not body-confirmed."
+  ]
+}

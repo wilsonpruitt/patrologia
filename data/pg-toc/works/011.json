@@ -1,0 +1,102 @@
+{
+  "volume": 11,
+  "source": "archive.org patrologia-volumes 011_djvu.txt",
+  "listSource": "elenchus",
+  "elenchusLines": "205-245",
+  "colMap": "cols 16–1951 (pg-colfind --stats); map good through the body",
+  "entries": [
+    {
+      "author": "ORIGENES",
+      "title": "Epistolae",
+      "kind": "work",
+      "elenchusCol": "hi",
+      "bodyCol": 35,
+      "bodyLine": 2156,
+      "colStatus": "elenchus-garbled",
+      "greek": "yes",
+      "note": "First Elenchus number unreadable ('hi', probably 35). Body head IN ORIGENIS EPISTOLAS ADMONITIO GENERALIS at 2156 under running head '35 ... ADMONITIO GENERALIS 36' (line 2047); the letters (Africani ad Origenem, Origenis ad Africanum 48-, ad Gregorium 86-) follow. Elenchus prints the column numbers as a detached block after the titles (eight numbers for eight titles, 'col. hi 91 95 99 115 M5 563 631'); mapping to titles is inferred by order and confirmed by the body."
+    },
+    {
+      "author": "ORIGENES",
+      "title": "Fragmenta ex libris De resurrectione",
+      "kind": "work",
+      "elenchusCol": "91",
+      "bodyCol": 91,
+      "bodyLine": 6594,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Running head '91 FRAGMENTA 92' at 6594; Monitum ad libros De resurrectione at 6661 and the fragments (EX LIBRIS ORIGENIS DE RESURRECTIONE, page 93 header at 6711) follow."
+    },
+    {
+      "author": "ORIGENES",
+      "title": "Sententia Origenis de resurrectione",
+      "kind": "work",
+      "elenchusCol": "95",
+      "bodyCol": 96,
+      "bodyLine": 6951,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Head ORIGENIS SENTENTIA DE RESURRECTIONE at 6951, 93 lines after running head '95 FRAGMENTA 96' (6858); on pages 95/96."
+    },
+    {
+      "author": "ORIGENES",
+      "title": "Fragmenta ex libris Stromatum",
+      "kind": "work",
+      "elenchusCol": "99",
+      "bodyCol": 99,
+      "bodyLine": 7164,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Head EX ORIGENIS LIBRIS STROMATUM at 7164, right after running head '99 FRAGMENTA 100' (7143)."
+    },
+    {
+      "author": "ORIGENES",
+      "title": "Peri Archon libri quatuor",
+      "kind": "work",
+      "elenchusCol": "115",
+      "bodyCol": 115,
+      "bodyLine": 8152,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Head ORIGENIS PERI ARCHON LIBRI QUATUOR, interprete Rufino at 8152 (8146); Rufinus's Prologus (col 112-113, 7865) precedes. Latin with Greek fragments."
+    },
+    {
+      "author": "ORIGENES",
+      "title": "Libellus de Oratione",
+      "kind": "work",
+      "elenchusCol": "M5",
+      "bodyCol": 415,
+      "bodyLine": 31464,
+      "colStatus": "elenchus-garbled",
+      "greek": "yes",
+      "note": "Elenchus 'M5' read as 415. Body head ORIGENIS DE ORATIONE (Greek title) at 31464 under running head 'A15 ORIGENIS A16' (415/416); the Monitum ad Libellum (31418) is on the pages before."
+    },
+    {
+      "author": "ORIGENES",
+      "title": "Exhortatio ad Martyrium",
+      "kind": "work",
+      "elenchusCol": "563",
+      "bodyCol": 563,
+      "bodyLine": 42863,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Running head EXHORTATIO AD MARTYRIUM — MONITUM at 42863 (page '503' = 563 at 42866); title head ORIGENIS EXHORTATIO AD MARTYRIUM / Greek title at 42987-42991 on col 565."
+    },
+    {
+      "author": "ORIGENES",
+      "title": "Contra Celsum libri octo",
+      "kind": "work",
+      "elenchusCol": "631",
+      "bodyCol": 637,
+      "bodyLine": 48954,
+      "colStatus": "elenchus-garbled",
+      "greek": "yes",
+      "note": "Elenchus 631 is read as 637 (7 misread as 1): body Admonitio IN LIBROS CONTRA CELSUM at 48954 on page 637/638 (running head '651 ... 038'); Origenis Praefatio at 49186 (col 641-645) and Liber primus from about 651 follow. Anchor 636 at 48796 precedes."
+    }
+  ],
+  "problems": [
+    "The Elenchus here is damaged: no heading line, numbers detached from titles, first number unreadable. Mapping is by order and the Ordo (which lists the same items).",
+    "Ordo rerum lists editorial matter omitted from the Elenchus (D. de la Rue epistola dedicatoria, Praefatio, Admonitiones, Notae in libellum de oratione at cols 1630-1690, Notae ad lib. VI contra Celsum, and the long Praefationes); not entered per brief.",
+    "Elenchus column for Contra Celsum could be 637 or the Ordo's 'Admonitio in libros contra Celsum 651'; I did not reconcile the 651 in the Ordo, which reads as the Liber primus column."
+  ]
+}

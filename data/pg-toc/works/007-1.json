@@ -1,0 +1,69 @@
+{
+ "volume": 7,
+ "source": "archive.org patrologia-volumes 007-1_djvu.txt (Pars 1)",
+ "listSource": "elenchus",
+ "elenchusLines": "369-752 (list is lines 369-390)",
+ "colMap": "cols 0-1110 (pg-colfind --stats); no ORDO RERUM found in file",
+ "entries": [
+  {
+   "author": "S. IRENÆUS LUGDUNENSIS EPISCOPUS",
+   "title": "Prolegomena (Massueti Praefatio, Dissertationes praeviae, Prolegomena ed. Lipsiensis, Selecta veterum testimonia)",
+   "kind": "editorial",
+   "elenchusCol": "9",
+   "bodyCol": 9,
+   "bodyLine": 392,
+   "colStatus": "agree",
+   "greek": "latin-only",
+   "note": "Body head PRAEFATIO (D. Massueti) at line 392, OCR map lags (col ~8, next anchor 11). Run continues through DISSERTATIO I-III, PROLEGOMENA EDIT. LIPSIENSIS (~col 404) and SELECTA VETERUM TESTIMONIA (col 429-430); Elenchus gives one item."
+  },
+  {
+   "author": "S. IRENÆUS LUGDUNENSIS EPISCOPUS",
+   "title": "Adversus haereses libri quinque",
+   "kind": "work",
+   "elenchusCol": "433",
+   "bodyCol": 433,
+   "bodyLine": 33176,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "First head: Greek title block (line 33176, 'TOY EN AGIOIS PATROS HMON EIRENAIOU ... ELENCHOU') then Latin SANCTI IRENAEI ... CONTRA HAERESES LIBRI QUINQUE, Analysis libri primi, Prospectus plate; Liber I with Greek prooemion at line 33352. pg-colfind lags (~429/436); 433 inferred from Prologus ad libros at 431 (line 33093) and the page-number chain, and matches the Elenchus. Greek printed only where Greek survives (book I, fragments); most of the body is the old Latin version. File ends in book IV (col 1110)."
+  },
+  {
+   "author": "S. IRENÆUS LUGDUNENSIS EPISCOPUS",
+   "title": "Fragmenta deperditorum operum S. Irenæi",
+   "kind": "work",
+   "elenchusCol": "1225",
+   "bodyCol": null,
+   "bodyLine": null,
+   "colStatus": "unlocated",
+   "greek": "unknown",
+   "note": "OCR file 007-1 (Pars 1) maps only cols 0-1110; col 1225 is beyond its end. Not searched in body."
+  },
+  {
+   "author": "S. IRENÆUS LUGDUNENSIS EPISCOPUS",
+   "title": "Appendix ad Irenæi libros contra hæreses, continens Gnosticorum quorum meminit S. martyr fragmenta",
+   "kind": "work",
+   "elenchusCol": "1963",
+   "bodyCol": null,
+   "bodyLine": null,
+   "colStatus": "unlocated",
+   "greek": "unknown",
+   "note": "Elenchus digits read '1963', evidently garbled (volume ends ~1.4k); file ends at col 1110, so not locatable here."
+  },
+  {
+   "author": "S. IRENÆUS LUGDUNENSIS EPISCOPUS",
+   "title": "Præfationes, prolegomena, notæ et observationes eorum omnium qui novas Irenæi editiones aut publicaverunt aut illustrarunt",
+   "kind": "editorial",
+   "elenchusCol": "1321",
+   "bodyCol": null,
+   "bodyLine": null,
+   "colStatus": "unlocated",
+   "greek": "unknown",
+   "note": "Beyond the end of OCR file 007-1 (cols 0-1110). Note the Massuet Praefatio says these follow the Fragmenta; the Elenchus order is kept."
+  }
+ ],
+ "problems": [
+  "007-1 is only Pars 1: the OCR ends in Adv. haer. book IV at col ~1110, so Fragmenta (1225), Appendix ('1963', garbled) and Praefationes (1321) lie in the second part, not on disk as 007-2.txt; left unlocated.",
+  "No --ordo list exists in this file (closing index absent), so no cross-check list.",
+  "Elenchus lists only five items; Massuet's Praefatio, three Dissertationes and the Leipzig Prolegomena are folded into the single 'Prolegomena' entry."
+ ]
+}

@@ -1,0 +1,91 @@
+{
+  "volume": 9,
+  "source": "archive.org patrologia-volumes 009_djvu.txt",
+  "listSource": "elenchus",
+  "elenchusLines": "234-281",
+  "colMap": "cols 4–1695 (pg-colfind --stats); anchors good in Dissertationes, sparse in Stromata",
+  "entries": [
+    {
+      "author": "CLEMENS ALEXANDRINUS",
+      "title": "Stromata",
+      "kind": "work",
+      "elenchusCol": "9",
+      "bodyCol": 9,
+      "bodyLine": 283,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Volume opens with Greek title (TOY ALEXANDREOS STROMATEON ... LIBER QUINTUS) at line 283, so the Elenchus 'Stromata' here are books V-VIII (running heads STROMATUM LIB. V to VIII to about col 598). The page carries the signature '1' (line 391), i.e. first text page, col 9; the OCR map's own first anchors (4, 14) do not read 9 directly."
+    },
+    {
+      "author": "CLEMENS ALEXANDRINUS",
+      "title": "Liber Quis dives salvetur",
+      "kind": "work",
+      "elenchusCol": "603",
+      "bodyCol": 603,
+      "bodyLine": 50393,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Head QUIS DIVES SALVETUR at 50393 (Greek and Latin); anchor 600 at 50119 and about 274 lines later, so col 603 by interpolation."
+    },
+    {
+      "author": "CLEMENS ALEXANDRINUS",
+      "title": "Excerpta ex scriptis Theodoti et doctrina quae Orientalis vocatur ad Valentini tempora spectantia",
+      "kind": "work",
+      "elenchusCol": "681",
+      "bodyCol": 653,
+      "bodyLine": 53937,
+      "colStatus": "disagree",
+      "greek": "yes",
+      "note": "Head EXCERPTA EX SCRIPTIS THEODOTI ET DOCTRINA QUAE ORIENTALIS VOCATUR at 53937/53940, running head '655 DUBIA. — EXCERPTA EX SCRIPTIS THEODOTI 654' at 53950; page 652 at 53840. Elenchus reads 681, which falls inside the Excerpta themselves (they run to about col 696 where the Eclogae begin); I believe the body (653)."
+    },
+    {
+      "author": "CLEMENS ALEXANDRINUS",
+      "title": "Ecloge ex Scripturis propheticis",
+      "kind": "work",
+      "elenchusCol": "697",
+      "bodyCol": 697,
+      "bodyLine": 57647,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Title block EX SCRIPTURIS PROPHETICIS ECLOGAE at 57647 (col 698/699 pages); the page opens at 697 per page numbers at 57526-57532. Running head DUBIA. — ECLOGAE from 57529."
+    },
+    {
+      "author": "CLEMENS ALEXANDRINUS",
+      "title": "Fragmenta",
+      "kind": "work",
+      "elenchusCol": "729",
+      "bodyCol": 729,
+      "bodyLine": 60043,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Head FRAGMENTA at 60043 with OCR page number 'T29' (=729) on the same line."
+    },
+    {
+      "author": "CLEMENS ALEXANDRINUS",
+      "title": "Scholia vetera in Clementis Alexandrini Protrepticum ad Graecos et Paedagogi libros tres",
+      "kind": "work",
+      "elenchusCol": "7?? (OCR 'i TTi')",
+      "bodyCol": 771,
+      "bodyLine": 63496,
+      "colStatus": "elenchus-garbled",
+      "greek": "yes",
+      "note": "Elenchus column unreadable (OCR 'i TTi'). Body head SCHOLIA VETERA / SCHOLIA IN PROTREPTICUM at 63496, page number '711' (=771) at 63493; Paedagogus scholia from 64940."
+    },
+    {
+      "author": "D. NICOLAUS LE NOURRY",
+      "title": "Dissertationes de omnibus Clementis Alexandrini operibus",
+      "kind": "editorial",
+      "elenchusCol": "795",
+      "bodyCol": 795,
+      "bodyLine": 65507,
+      "colStatus": "agree",
+      "greek": "latin-only",
+      "note": "Head NICOLAI LE NOURRY / DISSERTATIONES / ADMONITIO at 65507; page numbers '194' (65447) and '197' bracket it. Latin apparatus (Dissertatio I, II, III)."
+    }
+  ],
+  "problems": [
+    "The Elenchus page also prints a 'Fragmentum omissum' (Stromata VIII, Vaticanum fragment, line 258) with no column; it is an addendum to the Stromata, not entered.",
+    "Ordo rerum lists the Capita of the Stromata and each dissertation chapter; no further top-level items beyond the Elenchus. Indices and prefaces listed only in the Ordo are not entered per brief.",
+    "PG 009 prints real Greek Unicode (not Latin-letter garble), so the greek flag was read directly."
+  ]
+}

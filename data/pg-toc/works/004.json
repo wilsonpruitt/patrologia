@@ -1,0 +1,165 @@
+{
+ "volume": 4,
+ "source": "archive.org patrologia-volumes 004_djvu.txt",
+ "listSource": "elenchus",
+ "elenchusLines": "234-370",
+ "colMap": "cols 13-1100 (pg-colfind --stats)",
+ "entries": [
+  {
+   "author": "S. MAXIMUS CONFESSOR",
+   "title": "Scholia sancti Maximi in opera beati Dionysii",
+   "kind": "work",
+   "elenchusCol": "13",
+   "bodyCol": 13,
+   "bodyLine": 374,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "OCR shows title page 'SANCTI MAXIMI SCHOLIA IN EOS BEATI DIONYSII LIBROS' at line 374, Greek+Latin (Lansselius/Corderius interpretation). Elenchus prints only two collection items; parts taken from closing ORDO RERUM, not body-confirmed. Typographus lectori (ordo col 9) is in the OCR front matter at lines 271ff.",
+   "parts": [
+    {
+     "title": "Typographus lectori",
+     "ordoCol": "9",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Petrus Lansselius lectori benevolo",
+     "ordoCol": "13",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Prologus S. Maximi in opera S. Dionysii",
+     "ordoCol": "15",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Commentaria S. Maximi in S. Dionysii Areopagitae librum de coelesti hierarchia",
+     "ordoCol": "29",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Commentaria ejusdem in librum de hierarchia ecclesiastica",
+     "ordoCol": "113",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Scholia ejusdem S. Maximi in librum De divinis nominibus",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Scholia ejusdem in librum de mystica theologia",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Paraphrasis Georgii Pachymerae in epistolas S. Dionysii",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Notae Petri Lansselii ad paraphrasim Pachymerae in epistolas S. Dionysii",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Scholia S. Maximi in epistolas S. Dionysii",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    }
+   ]
+  },
+  {
+   "author": "SCRIPTORES VARII",
+   "title": "Scriptores varii Vitae S. Dionysii Areopagitae",
+   "kind": "work",
+   "elenchusCol": "577",
+   "bodyCol": 577,
+   "bodyLine": 43903,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "OCR shows head 'SCRIPTORES VARII' at line 43903 (col label 578, preceded by running head 'ENCOMIUM, EX MENAEIS GRAECIS' with 578; head sits at foot/after col 577). Opens with Greek BIOS KAI ENKOMION with Latin. Later pieces (Halloix, Delrio etc.) are Latin. Parts from ordo.",
+   "parts": [
+    {
+     "title": "Vita et encomium S. Dionysii Areopagitae ex Graecis (Menaea)",
+     "ordoCol": "577 (inferred)",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Vita et conversatio ejusdem, auctore Symeone Metaphraste",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Vita ejusdem, ex Suida",
+     "ordoCol": "607",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Vitae ejusdem, ex Nicephoro",
+     "ordoCol": "613",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Aloysius episcopus Veronensis candido lectori",
+     "ordoCol": "613",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Vita et encomium S. Dionysii Areopagitae, auctore Michaele Syngelo",
+     "ordoCol": "617",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Martyrium B. Dionysii, auctore Methodio",
+     "ordoCol": "669",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Dionysii Guerini medici in martyrium S. Dionysii Areopagitae carmina",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Vita S. Dionysii Areopagitae, auctore Petro Halloix (Praefatio + Capita I-XXX)",
+     "ordoCol": "698",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "P. Halloix quaestiones quatuor de S. Dionysii vita et operibus",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Vindiciae Areopagiticae Martini Delrio",
+     "ordoCol": "933",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Disputatio apologetica P. Lansselli de S. Dionysio Areopagita ejusque scriptis",
+     "ordoCol": "981",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Areopagitae defensio adversus haereticum calvinistam Carentoni ministrum, auctore D. de Chaumont (Epistola nuncupatoria 1011; Defensio 1015)",
+     "ordoCol": "1011",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Dissertatio Bernardi de Rubeis adversus Michaelem Lequienum aliosque",
+     "ordoCol": "1025",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Notitia in S. Dionysium Parisiensem episcopum et martyrem, ex Gallia Christiana",
+     "ordoCol": "1079",
+     "colStatus": "ordo-only"
+    }
+   ]
+  }
+ ],
+ "problems": [
+  "Elenchus lists only two collection items; many Ordo columns garbled/missing and left blank in parts (ordoCol '' = not printed by OCR). Parts' columns are Ordo-only, unconfirmed.",
+  "Ordo OCR for Halloix chapter columns is garbled (e.g. 41, 191, 161); chapters omitted from parts.",
+  "Typographus lectori, Lansselius preface, Prologus are editorial but sit inside the Scholia collection parts."
+ ]
+}

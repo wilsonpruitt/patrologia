@@ -1,0 +1,707 @@
+{
+  "volume": 13,
+  "source": "archive.org patrologia-volumes 013_djvu.txt",
+  "listSource": "elenchus",
+  "elenchusLines": "262-296",
+  "colMap": "cols 14–1985 (pg-colfind --stats); Elenchus has no columns; Ordo cols compared",
+  "entries": [
+    {
+      "author": "ORIGENES",
+      "title": "Fragmenta in Proverbia",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 17,
+      "bodyLine": 543,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Running head '17 ORIGENIS FRAGMENTA IN PROVERBIA 18' at 543; Ordo reads 18. Elenchus prints no columns (titles only), as in PG 108; columns are body-confirmed and the Ordo's reading is given in ordoCol.",
+      "ordoCol": "18"
+    },
+    {
+      "author": "ORIGENES",
+      "title": "Fragmenta in Canticum (E parvo tomo in Canticum quem juvenis scripserat Origenes)",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 35,
+      "bodyLine": 1868,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Greek title EK TOY EIS TO ASMA MIKROU TOMOU, then E PARVO TOMO IN CANTICUM at 1868; preceded by running head '35 ORIGENIS IN CANTICUM CANTIC.' (about line 1858); Ordo reading garbled. Prologus B. Hieronymi at 1921. Matching of the Elenchus line '-- in Canticum' to this item is inferred.",
+      "ordoCol": "Nn (garbled)"
+    },
+    {
+      "author": "ORIGENES",
+      "title": "Homiliae in Canticum canticorum",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 37,
+      "bodyLine": 1953,
+      "colStatus": "body-only",
+      "greek": "latin-only",
+      "note": "Head HOMILIA I at 1953 (IN CANTICUM CANTICORUM, Jerome's Latin); 37 interpolated from the running head at line 1858 (35); Ordo reads '91' for the collection and 37 for Homilia prima.",
+      "ordoCol": "91 / 37",
+      "parts": [
+        {
+          "title": "Homilia prima",
+          "ordoCol": "$7",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia II",
+          "ordoCol": "41",
+          "colStatus": "ordo-only"
+        }
+      ]
+    },
+    {
+      "author": "ORIGENES",
+      "title": "Commentarium in Canticum canticorum (Libri quatuor, Rufino interprete)",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 61,
+      "bodyLine": 3654,
+      "colStatus": "body-only",
+      "greek": "latin-only",
+      "note": "Omitted by the Elenchus, listed in the Ordo (Monitum 59, Prologus 61, Liber I, II 101, III 145, IV 183). Monitum at line 3576 (col 59/60); running head '61? PROLOGUS 62' at 3654.",
+      "listedIn": "ordo-only",
+      "ordoCol": "61"
+    },
+    {
+      "author": "ORIGENES",
+      "title": "Excerpta Procopiana",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 197,
+      "bodyLine": 13914,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Omitted by the Elenchus; Ordo 197, matches running head 197 at 13911.",
+      "listedIn": "ordo-only",
+      "ordoCol": "197"
+    },
+    {
+      "author": "ORIGENES",
+      "title": "Exegetica in Isaiam (ex libro primo super Isaiam; e vicesimo octavo libro in Isaiam)",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 217,
+      "bodyLine": 15457,
+      "colStatus": "body-only",
+      "greek": "latin-only",
+      "note": "Omitted by the Elenchus; Ordo lists 'Monitum ad Exegetica in Isaiam 215' (line 15412, col 216/217) and the two fragments at 217.",
+      "listedIn": "ordo-only",
+      "ordoCol": "217"
+    },
+    {
+      "author": "ORIGENES",
+      "title": "Homiliae in visiones Isaiae",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 221,
+      "bodyLine": 15674,
+      "colStatus": "body-only",
+      "greek": "latin-only",
+      "note": "Head IN ISAIAM HOMILIA I at 15674 between anchors 220 (15530) and 223 (15817); Ordo's reading for Homilia prima ('217') is garbled and equals the preceding item's column, so 221 is the body's interpolated value.",
+      "ordoCol": "217 (garbled)",
+      "parts": [
+        {
+          "title": "Homilia prima",
+          "ordoCol": "217 (OCR 'nons rima. 217')",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia 11",
+          "ordoCol": "33t",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia !1l",
+          "ordoCol": "297",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia IV. -",
+          "ordoCol": "250",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia V. -- De eo quod scriptum est : ",
+          "ordoCol": "451",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia VI",
+          "ordoCol": "958",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "omilia VI[",
+          "ordoCol": "216",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia VIII",
+          "ordoCol": "231",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia IX",
+          "ordoCol": "o9",
+          "colStatus": "ordo-only"
+        }
+      ]
+    },
+    {
+      "author": "ORIGENES",
+      "title": "Homiliae in Jeremiam",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 255,
+      "bodyLine": 18211,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Head HOMILIA I at 18211 under running head 255|256; Monitum (AD ORIGENIS HOMILIAS IN JEREMIAM) at 18163, a page earlier (about 253/254). Ordo reads Monitum 255 and Homilia prima 253, which looks swapped; bodyCol is the head page. Greek (Origen's original, homilies I-XX) with Jerome's Latin.",
+      "ordoCol": "255 (Monitum) / 253 (Homilia I)",
+      "parts": [
+        {
+          "title": "Homilia prima",
+          "ordoCol": "253",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia 11",
+          "ordoCol": "278",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia HI",
+          "ordoCol": "282",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia 1V",
+          "ordoCol": "285",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia V",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia VI",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia VII",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "\"^ Homilia VIII",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia IX",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia X",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homi ia XI",
+          "ordoCol": "367",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XIT",
+          "ordoCol": "$18",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia YUI",
+          "ordoCol": "998",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XIV",
+          "ordoCol": "A3",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "liomili: XY",
+          "ordoCol": "i27",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XVI",
+          "ordoCol": "437",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XVII",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XVIII",
+          "ordoCol": "465",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XIX",
+          "ordoCol": "4u9",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XX",
+          "ordoCol": "925",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "llomilia XXI",
+          "ordoCol": "012",
+          "colStatus": "ordo-only"
+        }
+      ]
+    },
+    {
+      "author": "ORIGENES",
+      "title": "Selecta in Jeremiam",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 543,
+      "bodyLine": 39880,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Head SELECTA IN JEREMIAM at 39880 (also 39905), before header 546 at 39908; Ordo 543. The preceding 'Ex homilia XXXIX in Jeremiam prophetam' (head at 39609, about col 540; Ordo reads '012') is part of the Homiliae collection, not a separate entry.",
+      "ordoCol": "543"
+    },
+    {
+      "author": "ORIGENES",
+      "title": "Selecta in Threnos",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 605,
+      "bodyLine": 44607,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Head SELECTA IN THRENOS at 44607 with page 605 at 44604; Ordo 605.",
+      "ordoCol": "605"
+    },
+    {
+      "author": "ORIGENES",
+      "title": "Homiliae in Ezechielem",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 665,
+      "bodyLine": 49405,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Head HOMILIA I at 49405 (page 665/666); the Monitum in Ezechielem is at 49089 (col 661) and Jerome's Prologus at 49377; Ordo reads Homilia prima 665. Latin (Jerome) with Greek fragments.",
+      "ordoCol": "665",
+      "parts": [
+        {
+          "title": "Homilia prima. 665",
+          "ordoCol": "665",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia 11",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Ifomilia TIT",
+          "ordoCol": "681",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia IV",
+          "ordoCol": "69:5",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia V",
+          "ordoCol": "104",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Honiilia VI (as OCR'd)",
+          "ordoCol": "^9",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia VII",
+          "ordoCol": "719",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia VIII",
+          "ordoCol": "121",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia IX",
+          "ordoCol": "T3",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia X",
+          "ordoCol": "139",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia ? e eo quod dictum est : Fili ho",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XI",
+          "ordoCol": "7e.",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XIII",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XIV",
+          "ordoCol": "1635",
+          "colStatus": "ordo-only"
+        }
+      ]
+    },
+    {
+      "author": "ORIGENES",
+      "title": "Selecta in Ezechielem",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 741,
+      "bodyLine": 57227,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Head EX ORIGENE SELECTA IN EZECHIELEM at 57227; running heads read '161'/'163' (OCR for about 741/743) at 57130-57136; Ordo reads 161. bodyCol 741 is a best reading of garbled digits.",
+      "ordoCol": "161"
+    },
+    {
+      "author": "ORIGENES",
+      "title": "E commentariis in Osee",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 835,
+      "bodyLine": 63786,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Head E COMMENTARIIS IN OSEE at 63786 with page 835 at 63726 (Monitum at 63770); Ordo reads 825 (garbled).",
+      "ordoCol": "825 (garbled)"
+    },
+    {
+      "author": "ORIGENES",
+      "title": "Commentaria in Evangelium secundum Matthaeum",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 839,
+      "bodyLine": 64013,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Head EVANGELIUM SECUNDUM MATTHAEUM at 64013 (SELECTA IN MATTHAEUM 63994, E TOMO PRIMO 64016), after header '829' (=839?) at 63988 and anchor 837 at 63835; bodyCol interpolated. Ordo has no column on the collection title. Tomus X begins about 65426 (col 841-850) and the Commentariorum series from about 119335 (col 1600).",
+      "ordoCol": "",
+      "parts": [
+        {
+          "title": "E tomo primo commentariorum in Matthaeum",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "E secundo tomo in Evangelium Matthaei",
+          "ordoCol": "851",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "E septimo tomo in Evangelium Matthaei",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Tomus decimus",
+          "ordoCol": "835 (detached line after the title)",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Tomus undecimus",
+          "ordoCol": "903",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Tomus duodecimus",
+          "ordoCol": "973",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Tomus decimus tertius",
+          "ordoCol": "1085",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Tomus decimus quartus",
+          "ordoCol": "1151",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Tomus decimus quintus",
+          "ordoCol": "1258",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Tomus decimus sextus",
+          "ordoCol": "1363",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Tomus decimus septimus",
+          "ordoCol": "1473",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Commentariorum series in Matthaeum",
+          "ordoCol": "159*",
+          "colStatus": "ordo-only"
+        }
+      ]
+    },
+    {
+      "author": "ORIGENES",
+      "title": "Homiliae in Lucam",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 1801,
+      "bodyLine": 134365,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Head IN LUCAM HOMILIA I at 134365 with page 1801 at 134362 (Prologus S. Hieronymi on 1799); Latin (Jerome) with Greek fragments in notes/text.",
+      "ordoCol": "1801",
+      "parts": [
+        {
+          "title": "Homilia prima",
+          "ordoCol": "1801",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia I1",
+          "ordoCol": "1805",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia 111",
+          "ordoCol": "1808",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia IV",
+          "ordoCol": "1810",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia V",
+          "ordoCol": "1812",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia VI",
+          "ordoCol": "1815",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homi:ia VII",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia VIIT",
+          "ordoCol": "819",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia IX",
+          "ordoCol": "1822",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia X",
+          "ordoCol": "823",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XI",
+          "ordoCol": "1826",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XII",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XIII",
+          "ordoCol": "1830",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XIV",
+          "ordoCol": "1855",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "omilia XV",
+          "ordoCol": "1858",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XVI",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XVII",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XVIII",
+          "ordoCol": "1847",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XIX",
+          "ordoCol": ",1849",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XX",
+          "ordoCol": "181",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXI",
+          "ordoCol": "1&4",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XX1l",
+          "ordoCol": "158€",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXII",
+          "ordoCol": "18m",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXIV",
+          "ordoCol": "185i",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homiiia XXV",
+          "ordoCol": "186:",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXVI",
+          "ordoCol": "$564",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXVIl",
+          "ordoCol": "1863",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXVII",
+          "ordoCol": "1872",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homi'ia XXIX",
+          "ordoCol": "15:4",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXX",
+          "ordoCol": "1877",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXXI",
+          "ordoCol": "1879",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXXil",
+          "ordoCol": "1853",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXXIII",
+          "ordoCol": "158i",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXXIV",
+          "ordoCol": "1886",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXXV",
+          "ordoCol": "1838",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXXVI",
+          "ordoCol": "1591",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXXVII",
+          "ordoCol": "1835",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXXVIIT",
+          "ordoCol": "189€",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXXIX",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        }
+      ]
+    },
+    {
+      "author": "ORIGENES",
+      "title": "Fragmenta in Lucam",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 1901,
+      "bodyLine": 142296,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Head FRAGMENTA IN LUCAM at 142296 with page 1901 at 142293; Ordo 1901.",
+      "ordoCol": "1901"
+    }
+  ],
+  "problems": [
+    "The Elenchus here lists titles only, so every colStatus is body-only; the Ordo's own columns agree with the body where legible. Matching Elenchus lines to Ordo items rests on title order.",
+    "The Elenchus line '-- in Canticum' was matched to the Ordo's 'E parvo tomo in Canticum'. The Ordo's Commentarium in Canticum (4 books), Excerpta Procopiana and Exegetica in Isaiam are absent from the Elenchus and entered as ordo-only.",
+    "Homily parts are copied from the Ordo as read (several columns garbled, e.g. '$64' or '18m' for 18xx); they are not body-confirmed.",
+    "Ordo/body items not entered: Praefatio ad tomum III (col 9), Monitum ad Exegetica in Isaiam (215, noted), Monitum/Prologus items, Variae lectiones commentariorum in Matthaeum (1909), Index analyticus (1945), and the 'Notae'-style apparatus after col 1909."
+  ]
+}

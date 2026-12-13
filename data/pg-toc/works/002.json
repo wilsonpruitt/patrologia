@@ -1,0 +1,149 @@
+{
+ "volume": 2,
+ "source": "archive.org patrologia-volumes 002_djvu.txt",
+ "listSource": "elenchus",
+ "elenchusLines": "152-471",
+ "colMap": "cols 1-1308 (pg-colfind --stats)",
+ "entries": [
+  {
+   "author": "S. CLEMENS I PONTIFEX ROMANUS",
+   "title": "Homiliae viginti (Clementina)",
+   "kind": "work",
+   "elenchusCol": "1",
+   "bodyCol": 1,
+   "bodyLine": 187,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "OCR shows the Clementina title block (TA KAHMENTIA / CLEMENTINA) at col 1, followed by Cotelerius' prolegomena and Gallandius' dissertation; Homilia I proper is at OCR col 57/58 (line 3735). Elenchus column = start of the whole Clementina block."
+  },
+  {
+   "author": "S. CLEMENS I PONTIFEX ROMANUS",
+   "title": "Epitome de gestis S. Petri",
+   "kind": "work",
+   "elenchusCol": "64",
+   "bodyCol": 469,
+   "bodyLine": 44917,
+   "colStatus": "elenchus-garbled",
+   "greek": "yes",
+   "note": "Elenchus '64' is garbled; OCR shows head at col 469 (running heads CLEMENTINA. - EPITOME DE GESTIS S. PETRI run 469-603). A different Epitome (de praedicationibus Petri, Elenchus-unlisted) sits at col 57/58, line 3732."
+  },
+  {
+   "author": "S. CLEMENS I PONTIFEX ROMANUS",
+   "title": "Liturgia",
+   "kind": "work",
+   "elenchusCol": "69",
+   "bodyCol": 604,
+   "bodyLine": 59161,
+   "colStatus": "elenchus-garbled",
+   "greek": "latin-only",
+   "note": "Elenchus '69' garbled; head LITURGIA at line 59161 on page 603/604 (chain 603 at 59086, 605 at 59203); OCR shows Latin only for the text from line 59212."
+  },
+  {
+   "author": "S. BARNABAS APOSTOLUS",
+   "title": "Epistola catholica",
+   "kind": "work",
+   "elenchusCol": "721",
+   "bodyCol": 727,
+   "bodyLine": 68729,
+   "colStatus": "elenchus-garbled",
+   "greek": "yes",
+   "note": "Elenchus '721' (7 read as 1); OCR head S. BARNABAE APOSTOLI EPISTOLA CATHOLICA at col 727/728; Ordo lists section I at 727. Prolegomena/veterum testimonia (author head at col 646/647, line 62394) and Gallandius' dissertation (685) precede it; not separately listed by the Elenchus."
+  },
+  {
+   "author": "S. MATTHIAS APOSTOLUS",
+   "title": "Fragmenta",
+   "kind": "work",
+   "elenchusCol": "783",
+   "bodyCol": 782,
+   "bodyLine": 73800,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "OCR page-number chain is thin here (only 782 at line 73735, then 791/792 at line 74118); head at line 73800 sits within a page of 782. Follows a Dictum S. Barnabae at line 73774."
+  },
+  {
+   "author": "S. BARTHOLOMAEUS APOSTOLUS",
+   "title": "Sententia brevis",
+   "kind": "work",
+   "elenchusCol": "785",
+   "bodyCol": null,
+   "bodyLine": 73853,
+   "colStatus": "unlocated",
+   "greek": "yes",
+   "note": "Head found at line 73853 (SENTENTIA BREVIS), but the page-number chain is missing between 782 (line 73735) and 791/792 (line 74118), so the column is not confirmed from the OCR. Order and spacing are consistent with Elenchus 785."
+  },
+  {
+   "author": "ANACLETUS PAPA",
+   "title": "Epistolae et decreta",
+   "kind": "work",
+   "elenchusCol": "789",
+   "bodyCol": null,
+   "bodyLine": 73997,
+   "colStatus": "unlocated",
+   "greek": "latin-only",
+   "note": "Head ANACLETI ROMANI PONTIFICIS EPISTOLAE ET DECRETA at line 73997 (Notitia precedes at line 73896); no page numbers survive until 791/792 at line 74118, so the column is not independently confirmed. Consistent with Elenchus 789."
+  },
+  {
+   "author": "SANCTUS HERMAS",
+   "title": "Pastor",
+   "kind": "work",
+   "elenchusCol": "892",
+   "bodyCol": 892,
+   "bodyLine": 81946,
+   "colStatus": "agree",
+   "greek": "latin-only",
+   "note": "OCR shows Latin text only (Cotelier/Galland version, with mss. notes) from col 892; prolegomena begin around col 891 (line 81873). Greek fragments may appear elsewhere; not seen at the start column."
+  },
+  {
+   "author": "ANONYMUS",
+   "title": "Acta SS. Pudentianae seu Potentianae et Praxedis, auctore S. Pastore presbytero (Appendix ad S. Hermam)",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 1011,
+   "bodyLine": 90792,
+   "colStatus": "disagree",
+   "greek": "latin-only",
+   "note": "Listed by the closing Ordo only (Notitia in S. Pastorem 1014; Acta 1019); the Elenchus omits it. OCR head at line 90792 on page 1011/1012; the Acta text head at line 90830 (col ~1013). Ordo columns differ from the body by 2-3; the body is believed (readable running heads 1011/1012, 1015/1016).",
+   "listedIn": "ordo-only",
+   "ordoCol": "1014"
+  },
+  {
+   "author": "ANONYMUS",
+   "title": "Testamenta duodecim patriarcharum",
+   "kind": "work",
+   "elenchusCol": "1025",
+   "bodyCol": 1025,
+   "bodyLine": 91691,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Head TESTAMENTA XII PATRIARCHARUM at line 91691, after the 1023/1024 Appendix ad Hermam running head, so 1025 by sequence (pg-colfind lags at 1022). Greek print seen at col 1035 (line 92408); the opening dissertations are Latin."
+  },
+  {
+   "author": "ANONYMUS ALTER",
+   "title": "Epistola ad Diognetum",
+   "kind": "work",
+   "elenchusCol": "1167",
+   "bodyCol": 1167,
+   "bodyLine": 104958,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Prolegomena start at col 1163 (line 104705, headed ANONYMI VIRI APOSTOLICI)."
+  },
+  {
+   "author": "PRESBYTERI ET DIACONI ACHAIAE",
+   "title": "Epistola de martyrio S. Andreae",
+   "kind": "work",
+   "elenchusCol": "1187",
+   "bodyCol": 1187,
+   "bodyLine": 106750,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "OCR head at line 106750 (page chain lags at 1185); Ordo agrees 1187. The text opens with Latin testimonia; Greek/Latin parallel text seen at line 106930."
+  }
+ ],
+ "problems": [
+  "OCR page numbers are missing for cols ~783-788; Bartholomew and Anacletus columns unconfirmed (see notes).",
+  "Ordo lists editorial matter the Elenchus omits, not entered: Barnabas Prolegomena (647) and Gallandii dissertatio (685), Barnabas Notitia (781), Hermas prolegomena/testimonia (819-), Ordo for Testamenta: Testimonia veterum, Dissertatio Le Nourry (1025), Gallandii proaemia (1159), Addenda (1217, 1271-1284 incl. variant readings), Appendix ad S. Clementem (Martyrium S. Clementis, col 617; Ephraim Chersonensis de miraculo S. Clementis, col 645) - the latter two are in the body but not listed by Elenchus or legible in the Ordo.",
+  "The Elenchus gives Clementina Homiliae viginti as col 1; the homilies proper begin at col 57/58.",
+  "Early-volume Ordo OCR is badly garbled; it was used only as a cross-check."
+ ]
+}
