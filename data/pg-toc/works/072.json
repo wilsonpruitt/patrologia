@@ -1,0 +1,48 @@
+{
+ "volume": 72,
+ "source": "archive.org patrologia-volumes 072_djvu.txt",
+ "listSource": "elenchus",
+ "elenchusLines": "313-350 (Elenchus items at 326-333; 'Lectori' note follows)",
+ "colMap": "cols 3–979 (pg-colfind --stats; map lags/garbles in places, e.g. Luke head mapped ~465 but page header there reads 416)",
+ "entries": [
+  {
+   "author": "S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "Commentarii in duodecim prophetas minores continuatio",
+   "kind": "work",
+   "elenchusCol": "9",
+   "bodyCol": 9,
+   "bodyLine": 359,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Head 'COMMENTARIORUM IN XII PROPHETAS MINORES CONTINUATIO' (line 359); body is the Commentary on Zacharias (head line 371, six tomes, Greek+Latin) and on Malachias (head line 19936, ~col 273). pg-colfind maps the head to col 3 (next anchor 11) because first page numbers are lost; the Elenchus column 9 is accepted as consistent. Supplement to Aubert's edition. Elenchus marks the work with no star (starred items = first appearance)."
+  },
+  {
+   "author": "S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "Commentarii in Mattheum fragmenta",
+   "kind": "work",
+   "elenchusCol": "365",
+   "bodyCol": 365,
+   "bodyLine": 26604,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Starred in Elenchus (first appearance among Cyril's works). Head 'COMMENT. IN MATTHAEUM / SUPPLEMENTUM AD EDITIONEM J. AUBERTI / COMMENTARIORUM IN MATTHAEUM QUAE SUPERSUNT' follows page 363|364 by about one page. Greek and Latin side by side."
+  },
+  {
+   "author": "S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS",
+   "title": "Commentarius in Lucam",
+   "kind": "work",
+   "elenchusCol": 475,
+   "bodyCol": 475,
+   "bodyLine": 35108,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "CORRECTED after plate check 2026-12-17: Elenchus prints 475 (OCR 'A15'); plate p.212 (cols 415/416) shows Cyril on Matthew xiii, so Luke cannot start there. Head sits under a page header OCR'd '416' (really 476); pg-colfind gives ~465. Start 475 per Elenchus. Elenchus 'A15' read as 415 (A = 4). Body head 'EZHTHZIZ EIS TO KATA LOUKAN EUANGELION / Explanatio in Lucae Evangelium' (from Mai, Bibl. nova Patrum II) sits under a page header reading '416.' so on page 415|416; agrees. Starred in Elenchus. NB pg-colfind's col map gives ~465 for this line, wrongly."
+  }
+ ],
+ "problems": [
+  "Elenchus lists three items; the volume is essentially THREE distinct works (Minor Prophets continuation, Matthew fragments, Luke commentary), not one work.",
+  "Elenchus 'LECTORI' note (Syriac Luke published by Payne Smith) is editorial, not an entry.",
+  "Closing ORDO RERUM (line 74031) lists the same three items without legible columns.",
+  "Haiku hint's 'Commentarius in Zachariam / Malachiam' are two parts inside the first Elenchus item, not separate Elenchus items."
+ ]
+}

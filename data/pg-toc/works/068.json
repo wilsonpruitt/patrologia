@@ -1,0 +1,26 @@
+{
+  "volume": 68,
+  "source": "archive.org patrologia-volumes 068_djvu.txt",
+  "listSource": "elenchus",
+  "elenchusLines": "277-282 (cut 276-679 runs on into the Monitum and Vita S. Cyrilli; only line 282 is an Elenchus item)",
+  "colMap": "cols 3–1149 (pg-colfind --stats)",
+  "entries": [
+    {
+      "author": "S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS",
+      "title": "De adoratione in spiritu et veritate libri XVII (Scripta exegetica)",
+      "kind": "work",
+      "elenchusCol": "133-1126",
+      "bodyCol": 133,
+      "bodyLine": 8598,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "OCR shows Greek title block then Latin 'DE ADORATIONE ET CULTU IN SPIRITU ET VERITATE LIBER PRIMUS' at col 133 (index of the books on cols 131-132); Liber XVII head at body line 83516 col ~1125, so Elenchus end 1126 agrees. Greek and Latin on facing columns throughout. The whole volume's Elenchus is this one work."
+    }
+  ],
+  "problems": [
+    "The Elenchus lists ONE item only. The volume is essentially one work (De adoratione, 17 books, cols 133-1126) with a front block of editorial matter (cols 9-132) and Index/Loca Scripturae/Agellii notae after col 1125.",
+    "Editorial front matter listed only in the closing ORDO RERUM, not in the Elenchus, NOT entered per brief: Vita S. Cyrilli (Acta SS. Bolland., col 9), Notitia ex Bibl. Fabricii (89), Praefationes Card. Mai (91), Praefationes ed. Graeco-Latinae Aubert (~95-118), Admonitio Ant. Angelli (119), Veterum testimonia (126), Monitum in libros De adoratione (~130; the OCR shows the Monitum about the new order of Cyril's edition also printed on the Elenchus page).",
+    "Haiku hint's uncertain 'front-matter items with separate Greek titles' are citations inside the Vita/Notitia/Testimonia, not separate works; hint's 'multiple-works' verdict is not supported.",
+    "pg-colfind col map lags in places (Liber I head sits after a garbled page number '4133' = 133)."
+  ]
+}

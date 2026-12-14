@@ -1,0 +1,578 @@
+{
+  "volume": 55,
+  "source": "archive.org patrologia-volumes 055_djvu.txt",
+  "listSource": "elenchus",
+  "elenchusLines": "457-466",
+  "colMap": "cols 4–781 (pg-colfind --stats)",
+  "entries": [
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS",
+      "title": "Expositio in Psalmos",
+      "kind": "work",
+      "elenchusCol": "35",
+      "bodyCol": 35,
+      "bodyLine": 1721,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Head 'SANCTI PATRIS NOSTRI JOANNIS CHRYSOSTOMI OPERA OMNIA / IN PSALMUM III' at line 1721-1735; the next page prints 37/38, so the head page is 35-36. Greek and Latin both present (Greek lines 1966ff.). Includes the homilies on Psalm texts listed in the Ordo before the Dubia. The long Praefatio (cols ~9-34) and the Ordo-listed Collectio are editorial and not Elenchus items. The Ordo (listing for the whole 'tomo quinto') gives per-piece columns, taken as parts; in the Ordo the section runs to the 'Dubia opuscula'.",
+      "parts": [
+        {
+          "title": "EXPOSITIO in Psalmum HI.",
+          "ordoCol": "55-56",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "ΕΧΡΟΝΡΙΤΙΟ in Psalmum IV.",
+          "ordoCol": "39-00",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "ΕΧΡΟΟΙΤΙΟ in Psalmum V.",
+          "ordoCol": "60-11",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "ΕΧΡΟΘΙΤΙΟ in Psalmum VI.",
+          "ordoCol": "11-80",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "ExvosiTiO in Psalmum VII.",
+          "ordoCol": "90-106",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "ΕΧΡΟΘΙΤΙΟ in Psalmum VIII.",
+          "ordoCol": "106-121",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "EXPOSITIO in Psalmum IX.",
+          "ordoCol": "121-110",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "ExrosiriO in Psalmum X.",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Exrostrio in Psalmum XI.",
+          "ordoCol": "141-149",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "ΕΧΡΟΘΙΤΙΟ in Psalmum ΧΙ.",
+          "ordoCol": "140-155",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "EXPOSITIO in Psalmum XLI.",
+          "ordoCol": "155-167",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "ExrostriO in. Psalmum XLIII.",
+          "ordoCol": "107-182",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "EXPOSITIO iu Psalmum XLIV.",
+          "ordoCol": "182-205",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "ΕΧΡΟΡΙΤΙΟ in Psalmum XLV.",
+          "ordoCol": "205-208",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "EXPOSITIO in Psalmum ΧΙ].",
+          "ordoCol": "216",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "EXPOSITIO in Psalmum XLVII.",
+          "ordoCol": "240. 258",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "EXPOSITIO in Psalmum CVIT.",
+          "ordoCol": "258.981",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "EXPOSITIO in Psalmum CIX.",
+          "ordoCol": "219-290",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "EXPOSITIO in Psalmum ΟΥ].",
+          "ordoCol": "290-209",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "EXPOSITIO in Psalmum CXII.",
+          "ordoCol": "299-504",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "ΕΧΡΟΒΙΤΙΟ in Psalmum CXIII.",
+          "ordoCol": "304-513",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "EXPOSITIO in Psalmum ΟΧΙΥ.",
+          "ordoCol": "915-319",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "EXPOSITIO in Psalmum CXY.",
+          "ordoCol": "913-5217",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "ΕΧΙΜΟΣΙΤΙΟ in Psalmum CXVI.",
+          "ordoCol": "321-538",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "ExrosiTiO in Psalmum CXVIT.",
+          "ordoCol": "528-538",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "EXtOstTIO in Psalmum CXAIX.",
+          "ordoCol": "338-344",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "EXPOSITIO in Psalmam CXX.",
+          "ordoCol": "9511-541",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "EXPOSITIO in Psalmum CXXI.",
+          "ordoCol": "947-551",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "EXPOSITIO in Psalmum CXM.",
+          "ordoCol": "951-352",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Exrosttio ia Psalmum CXXII.",
+          "ordoCol": "352-356",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "ExrosiTiO in Psalmum CXXTV",
+          "ordoCol": "556-359",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "EXPOSITIO in Psalinum CXXV.",
+          "ordoCol": "360-562",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "EXPOSITIO in Psalmum CXXVI.",
+          "ordoCol": "5862-365",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "EXPOsItTIO in Psalmum CXXVII.",
+          "ordoCol": "9695-371",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "EXPOSITIO in Psalmum CXXVIII,",
+          "ordoCol": "571-573",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "EXPOSITIO in Psalmum CXXIX.",
+          "ordoCol": "575-571",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "EXPOsitIO in. Psalmum CXXX.",
+          "ordoCol": "577-379",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "EXPOst!!O in Psalmum CXXXI.",
+          "ordoCol": "370-586",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "EXPOSITIO in Psalmum CXXNXIT.",
+          "ordoCol": "381-585",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "EXPOSITIO in Psalmum CXXXII.",
+          "ordoCol": "380-587",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "EXPOSITIO in Psalmum CXXXIV .",
+          "ordoCol": "587-399",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "EXPOSI rio in Psalmum CXXXV ..",
+          "ordoCol": "399- 105",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "EXPusiTIO in Psalmum CXXXVTI.",
+          "ordoCol": "405-107",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "ΕΧΡΟΘΙΤΙΟ in Psalmum CXXNVIT.",
+          "ordoCol": "407-410",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "EXPOSITIO in Psalmuin CXXXVTIT.",
+          "ordoCol": "419-126",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "ΕΝΡΟΝΙΤΙΟ in Psalmum CXL.",
+          "ordoCol": "442-440",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "EXPOSITIO in Psalmum CXLII.",
+          "ordoCol": "416-157",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "EXPOSITIO ir Psalmum CXLIIT.",
+          "ordoCol": "451-461",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "ΕΧΓΟΦΙΓΙΟ in Psalmum CXLIV.",
+          "ordoCol": "464-4172",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "EXPOSITIO in Psiloum CXLV.",
+          "ordoCol": "412-415",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "EXNPOsI (IO iu Psalmum CXLVI.",
+          "ordoCol": "475-418",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "ΕΧΡΟΡΙΤΙΟ in Psalmum CXLVII.",
+          "ordoCol": "481-105",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "EXPOSITIO in Psalmum CXLIX.",
+          "ordoCol": "495-495",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "EXPOS TIO in Psil;inum CL.",
+          "ordoCol": "495-407",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "HOMILIA in dietum illud prophet: David, we timueris cuin dives factus. fuerit liomo, εἰ cum. multiplicata fuerit glo. ia domus eju",
+          "ordoCol": "499-312",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "ΗΟΜΗΊΑ in eumdeni Prophetze locum, et de eleemosyna. -",
+          "ordoCol": "512-518",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "HowiLIA in magnam hebdomadam, et in illud, Lauda, aua mea, Dominum (Psal.145. 2), ac de custode carceris in actis.",
+          "ordoCol": "517-528",
+          "colStatus": "ordo-only"
+        }
+      ]
+    },
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS",
+      "title": "Dubia. In psalmum L",
+      "kind": "work",
+      "elenchusCol": "527",
+      "bodyCol": 527,
+      "bodyLine": 72730,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Head 'DUBIA OPUSCULA' at line 72730 (OCR page number '627' at line 72672 is 527 garbled); then 'In Davidem regem et Paulum apostolum ... de poenitentia' (line 72745) and Greek ΤΟΥ ΑΥΤΟΥ (line 72870). Ordo prints 'DUBIA OPUSCULA 521-538' (digit garbled). The Ordo's Prooemium in Psalmos (531-534) is placed under this entry as the Ordo sits it before SPURIA.",
+      "parts": [
+        {
+          "title": "Homia in Davidem regem, et Paulum apostoluin, de cenitentia : etin varia dicta Psalmist», qua» ad Christi em pertinent : et quod n",
+          "ordoCol": "527-532",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "PROOEVIUM in Psalmos.",
+          "ordoCol": "531-534",
+          "colStatus": "ordo-only"
+        }
+      ]
+    },
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS",
+      "title": "Spuria. In Psalmos",
+      "kind": "work",
+      "elenchusCol": "533",
+      "bodyCol": 533,
+      "bodyLine": 73487,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Head 'SPURIA' at line 73487, followed by Monitum and Greek ΠΡΟΘΕΩΡΙΑ ΕΙΣ ΤΟΥΣ ΨΑΛΜΟΥΣ (line 73502); the next page number in the OCR is 535 (line 73512). The Ordo prints 'SPURIA 535-...'. The bodyCol 533 follows the Elenchus; the head page may be 533-534 or 535, not settled to the page. The Ordo parts after SPURIA (Argumentum Psalmorum, homilies on Psalms, then Expositiones on Psalms LII-XCIX) run to the end of the volume, col ~781.",
+      "parts": [
+        {
+          "title": "ARGUMENTUM Psalmorum. --- Vera psallendí ratio. Mente uique psallendum est.",
+          "ordoCol": "533-538",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "SERMO in illud, πι tribulatione dilatasti mihi ; in Psalinum IV.",
+          "ordoCol": "5359-514",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "HOMILIA in Psalmum VI.",
+          "ordoCol": "513-550",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia in Psalmum XIIT.. Dixit insipiens in corde suo : Non est Deus.",
+          "ordoCol": "519-558",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "HOMILIA in illud propheticum, Perunifanen frustra conturbatur omnis homo vtvens (Psal. 58. 7), et de eleemosyua.",
+          "ordoCol": "58. 7)",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homila I in titulum psalmi L, et de pænilentia Davidis, οἱ de ea qu fuit Uriz.",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "HoMtü1A IL in. ea quæ supersunt ex Psalmo L, et de * Powitentia.",
+          "ordoCol": "573-388",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "HOMILIA in Psalmum LI.",
+          "ordoCol": "989- 594",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "ORATIO ia illud, Precumini , et reddite Domino Deo nostro (Psal.",
+          "ordoCol": "593-598",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Hoia de Turture, scu de Ecclesia.",
+          "ordoCol": "599-602",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "HOMILIA in dictum Psalmi XCI}, £leraverimt flumina voces suas (V. 5) : ac de Servatore in mari auibulaote , de quinque panibus et ",
+          "ordoCol": "611-616",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homila in illud , Fenite, exsullemus Domino ur τ",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "HOMILIA in illud , Cantate Domino canticum novum, canlate Domino omnis terra; et de eleemosyna.",
+          "ordoCol": "619-630",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "HOMILIA in Psalmum C.",
+          "ordoCol": "629-656",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "HOMILIA in Psalmum (1.",
+          "ordoCol": "1. 635-643",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "HowiLiA in Psalmum ΟΠ.",
+          "ordoCol": "611-016",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "HouiLlA in Psalmum CIH.",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia in Psalmum CIV.",
+          "ordoCol": "653-660",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "HOMILIA in Psalmum CV.",
+          "ordoCol": "660-666",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "HoMu.A4 in Psalmum CVl.",
+          "ordoCol": "6006-672",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "HONILIA ia Psalmum CVII.",
+          "ordoCol": "612-614",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "HOMILIA I in Psalmum CXVIII.",
+          "ordoCol": "615-708",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "HOMILIA in illud, Eripe me, Domine , ab homine malo (Psal.",
+          "ordoCol": "139. 1)",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Expositio in Psalmum L II",
+          "ordoCol": "719 721",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Expositio in Psalmum LXXVII",
+          "ordoCol": "194-725",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Exrosrrio in Psalmum LXXIX.",
+          "ordoCol": "135-798",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "EXPOSITIO in Psalmum LXXX.",
+          "ordoCol": "728-751",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "EXPOSITIO in Psalmum LXXXT.",
+          "ordoCol": "131-132",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "EXPOSITIO in Psalmum LXXXII. .",
+          "ordoCol": "153-755",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "EXPOSITIO. in Psalmum LXXXIII.",
+          "ordoCol": "735-",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "ΕΧΡΟΘΙΤΙΟ in Psalmum LXXXIV.",
+          "ordoCol": "798-140",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "EXPOSIT:O in Psalmun LXXXV.",
+          "ordoCol": "740-143",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "ExrosiTIO in Psalmum LXXXVI.",
+          "ordoCol": "742-14",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "ΕΧΙΧώΙΤΊΟ in Psalmum LXXXVU.",
+          "ordoCol": "144-141",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "EXPOSITIO {η Psalinun LXXXVIII.",
+          "ordoCol": "741-158",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "EXPOSITIO in Psalmum LXXXIX.",
+          "ordoCol": "7353-159",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "EXPOSITIO in Psalmum XC.",
+          "ordoCol": "139-763",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "EXPOSITIO in Psalmum XCI.",
+          "ordoCol": "162-105",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "EXPOSITIO in Psalmum XCII.",
+          "ordoCol": "765-160",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "EXPOSITIO in Psalmum X^.",
+          "ordoCol": "706-769",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "EXPOSITIO in Psalmum XCIV,",
+          "ordoCol": "169-773",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "EXPOSITIO in Psalmum XCV",
+          "ordoCol": "772-773",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "EXPOSITIO in Psalmum XCVI.",
+          "ordoCol": "715-118",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "EXPOSITIO in Psalmum XCVII.",
+          "ordoCol": "778-780",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "ExrositIO in Psalmum XCVHE. “80-183",
+          "ordoCol": "80-183",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "EXPOSITIO iu Psalmum XCIX. . FINIS ΤΟΝΙ QUINQUAGESIMI QUINTI. ετων Εξ GEMERAL BOOKBINDING CO. KE 4 rn CE a y» e: [S NJ Ὅν τ τ po A",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        }
+      ]
+    }
+  ],
+  "problems": [
+    "The volume is essentially ONE work (Chrysostom on the Psalms) in three Migne sections: genuine Expositio, Dubia, Spuria. The 'Λόγος εἰς τὴν τρυγόνα' of the hint is the Ordo's 'Hom. de Turture, seu de Ecclesia' (cols ~599-602), a piece inside the Expositio section, not a separate work.",
+    "Parts come from the closing Ordo (OCR lines 116446-117634), ordoCol as read and heavily garbled (e.g. '9511-541', '1-270'); not body-confirmed. A few Ordo paragraphs were fused by the OCR; one (Psalm L II/LXXVII, line 117058) was split by hand. Some Ordo entries (e.g. a few Psalm expositions after Psalm XXXV in the first section) are present only if the OCR line-start survived; the part list may omit some pieces. Monita/Praefatio entries in the Ordo are not listed as parts.",
+    "Ordo lists a COLLECTIO and PRAEFATIO at the start (cols 53-54, ~9): editorial, not entered."
+  ]
+}

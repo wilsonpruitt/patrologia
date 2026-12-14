@@ -1,0 +1,371 @@
+{
+ "volume": 24,
+ "source": "archive.org patrologia-volumes 024_djvu.txt",
+ "listSource": "elenchus",
+ "elenchusLines": "1575-1601 (the front Elenchus with columns; elenchus/024.txt is an earlier duplicate at lines 405-449 with no columns)",
+ "colMap": "cols 1-1219 (pg-colfind --stats)",
+ "entries": [
+  {
+   "author": "EUSEBIUS PAMPHILI CAESARIENSIS",
+   "title": "Commentariorum in Psalmos supplementum (Ps. CXIX-CL)",
+   "kind": "work",
+   "elenchusCol": "9",
+   "bodyCol": 9,
+   "bodyLine": 1621,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "OCR shows head on page 9/10 (title page lines 1610-1632, Psalmus CXIX line 1671); Elenchus and Ordo both 9. Parts are Ordo's psalm list, columns as read, unconfirmed (many garbled).",
+   "parts": [
+    {
+     "title": "Psalmus CXIX",
+     "ordoCol": "9",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Psalmus CXX",
+     "ordoCol": "11",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Psalmus CXXI",
+     "ordoCol": "11",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Psalmus CXXII",
+     "ordoCol": "14",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Psalmus CXXIII",
+     "ordoCol": "14",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Psalmus CXXIV",
+     "ordoCol": "45",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Psalmus CXXV",
+     "ordoCol": "15",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Psalmus CXXVI",
+     "ordoCol": "19",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Psalmus CXXVII",
+     "ordoCol": "19",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Psalmus CXXVIII",
+     "ordoCol": "95",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Psalmus CXXIX",
+     "ordoCol": "25",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Psalmus CXXX",
+     "ordoCol": "96",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Psalmus CXXXI",
+     "ordoCol": "96",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Psalmus CXXXII",
+     "ordoCol": "91",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Psalmus CXXXIII",
+     "ordoCol": "97",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Psalmus CXXXIV",
+     "ordoCol": "30",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Psalmus CXXXV",
+     "ordoCol": "31",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Psalmus CXXXVI",
+     "ordoCol": "55",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Psalmus CXXXVII",
+     "ordoCol": "58",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Psalmus CXXXVIII",
+     "ordoCol": "39",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Psalmus CXXXIX",
+     "ordoCol": "42",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Psalmus CXL",
+     "ordoCol": "43",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Psalmus CXLI",
+     "ordoCol": "46",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Psalmus CXLII",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Psalmus CXLIII",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Psalmus CXLIV",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Psalmus CXLV",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Psalmus CXLVI",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Psalmus CXLVII",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Psalmus CXLVIII",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Psalmus CXLIX",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Psalmus CL",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    }
+   ]
+  },
+  {
+   "author": "EUSEBIUS PAMPHILI CAESARIENSIS",
+   "title": "Fragmenta in Proverbia",
+   "kind": "work",
+   "elenchusCol": "75",
+   "bodyCol": 75,
+   "bodyLine": 6650,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Head sits on page 75/76 (running head 6588), before the Isaiah preface page 77/78."
+  },
+  {
+   "author": "EUSEBIUS PAMPHILI CAESARIENSIS",
+   "title": "Commentaria in Isaiam",
+   "kind": "work",
+   "elenchusCol": "71",
+   "bodyCol": 77,
+   "bodyLine": 6712,
+   "colStatus": "elenchus-garbled",
+   "greek": "yes",
+   "note": "Elenchus '71' = 77 with 7 misread as 1; body: Isaiah title block and Praefatio on page 77/78 (running head 'COMMENTARIA IN ISAIAM -- PRAEFATIO 78', line 6686). Ordo lists Praefatio '11'. Also contains Migne's editorial preface (Praefatio, sections I-V) before the text."
+  },
+  {
+   "author": "EUSEBIUS PAMPHILI CAESARIENSIS",
+   "title": "Fragmenta in Danielem",
+   "kind": "work",
+   "elenchusCol": "525",
+   "bodyCol": 525,
+   "bodyLine": 40504,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Head at top of page 525/526 (corner 526 line 40507)."
+  },
+  {
+   "author": "EUSEBIUS PAMPHILI CAESARIENSIS",
+   "title": "Commentaria in Lucam",
+   "kind": "work",
+   "elenchusCol": "580",
+   "bodyCol": 529,
+   "bodyLine": 40769,
+   "colStatus": "elenchus-garbled",
+   "greek": "yes",
+   "note": "Greek head (Eusebii Caesariensis in Lucae Evangelium) on page 529/530 (running head 529 ... 530, line 40753). Elenchus '580' and Ordo '550' both unreadable-ish; both are consistent with 530, the other column of this page (3 misread as 8/5). 'Monitum ad Commentaria in Lucam' (Ordo '521', body page 527/528, line 40740) is Migne-listed in Ordo only, not entered."
+  },
+  {
+   "author": "EUSEBIUS PAMPHILI CAESARIENSIS",
+   "title": "Fragmenta in Epistolam ad Hebraeos",
+   "kind": "work",
+   "elenchusCol": "605",
+   "bodyCol": 605,
+   "bodyLine": 46352,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Head on page 605/606; second head 'Fragmentum ex codice Mediolanensi' line 46436."
+  },
+  {
+   "author": "EUSEBIUS PAMPHILI CAESARIENSIS",
+   "title": "De Theophania",
+   "kind": "work",
+   "elenchusCol": "601",
+   "bodyCol": 607,
+   "bodyLine": 46481,
+   "colStatus": "elenchus-garbled",
+   "greek": "yes",
+   "note": "Elenchus and Ordo both read 601, which falls inside the Luke/Hebrews fragments (garble test); body head on page 607/608 (line 46481), preceded by Monitum, Greek head line 46533 on col 609/610. Fragments of 'De Theophania' follow (Ordo 610)."
+  },
+  {
+   "author": "EUSEBIUS PAMPHILI CAESARIENSIS",
+   "title": "De solemnitate paschali",
+   "kind": "work",
+   "elenchusCol": "694",
+   "bodyCol": 694,
+   "bodyLine": 52834,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Head (line 52834) with Monitum in subsequens opusculum and Greek title (52885) on page 693/694; Ordo '691' garbled. Page numbers 693-696 are not printed in the OCR; page inferred from running heads counting back from 697/698 (line 53081)."
+  },
+  {
+   "author": "EUSEBIUS PAMPHILI CAESARIENSIS",
+   "title": "Contra Marcellum",
+   "kind": "work",
+   "elenchusCol": "707",
+   "bodyCol": 707,
+   "bodyLine": 53861,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Greek+Latin head on page 707/708 (running head 53854); Liber I 707, Liber II 776 per Ordo (readable).",
+   "parts": [
+    {
+     "title": "Liber primus",
+     "ordoCol": "101",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Liber secundus",
+     "ordoCol": "776",
+     "colStatus": "ordo-only"
+    }
+   ]
+  },
+  {
+   "author": "EUSEBIUS PAMPHILI CAESARIENSIS",
+   "title": "De Ecclesiastica theologia",
+   "kind": "work",
+   "elenchusCol": "827",
+   "bodyCol": 825,
+   "bodyLine": 62977,
+   "colStatus": "disagree",
+   "greek": "yes",
+   "note": "Title block (Greek and Latin) and chapter list are on page 825/826 (running head 62940, line 62977/62990); Proemium/Liber I text starts on page 827/828 (line 63132). Elenchus 827 matches the Proemium, not the title; Ordo '821' is a 5->1 misread of 825. I believe 825 for the head; the Elenchus gives the text start. Three books.",
+   "parts": [
+    {
+     "title": "Liber primus (Prooemium)",
+     "ordoCol": "827",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Liber tertius",
+     "ordoCol": "970",
+     "colStatus": "ordo-only"
+    }
+   ]
+  },
+  {
+   "author": "EUSEBIUS PAMPHILI CAESARIENSIS",
+   "title": "Opuscula duodecim",
+   "kind": "work",
+   "elenchusCol": "1068",
+   "bodyCol": 1047,
+   "bodyLine": 79916,
+   "colStatus": "elenchus-garbled",
+   "greek": "latin-only",
+   "note": "Body head 'OPUSCULA XIV' (not duodecim) on page 1047/1048 (De fide adversus Sabellium lib. I follows), after the last Ecclesiastica theologia page 1045/6; Elenchus 1068 and Ordo '$648' both garbled (Ordo ~1048). Text is Latin only in the OCR (Sirmond's edition). Page number not printed in OCR; inferred from running heads from 1045. Parts from Ordo as read.",
+   "parts": [
+    {
+     "title": "De fide adversus Sabellium libri duo",
+     "ordoCol": "$648",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "De resurrectione libri [duo]",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "De incorporali et invisibili Deo (as OCR garbled)",
+     "ordoCol": "HM",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "De incorporali anima (OCR garbled)",
+     "ordoCol": "1135",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "De spiritali cogitatu in homine (OCR garbled)",
+     "ordoCol": "114",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "De eo quod Deus Pater incorporalis est",
+     "ordoCol": "1118",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Item de eo quod Deus Pater incorporalis est",
+     "ordoCol": "1160",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "De eo quod ait Dominus: Non veni pacem mittere",
+     "ordoCol": "1190",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "[title unreadable]",
+     "ordoCol": "1196",
+     "colStatus": "ordo-only"
+    }
+   ]
+  }
+ ],
+ "problems": [
+  "Single author: Eusebius Pamphili. The volume is essentially ONE author's collected works (11 Elenchus items), not a single work.",
+  "elenchus/024.txt prints no columns; columns taken from the real Elenchus at lines 1575-1601 of the OCR, cross-checked by the Ordo.",
+  "Page numbers missing in OCR for pp. 693-696 and 1047-1048; Paschali and Opuscula pages inferred from running heads.",
+  "Ordo lists Monitum ad Commentaria in Lucam, Monitum in Theophaniam, Monitum in subsequens opusculum, Isaiah praefatio sections, Adnotatio generalis: editorial, not in Elenchus, not entered.",
+  "Opuscula titled 'duodecim' in Elenchus, 'OPUSCULA XIV' in body; Ordo list of opuscula parts heavily garbled, recorded as read.",
+  "Fragmenta in Proverbia has no column in the Ordo."
+ ]
+}

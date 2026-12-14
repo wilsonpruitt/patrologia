@@ -1,0 +1,656 @@
+{
+  "volume": 60,
+  "source": "archive.org patrologia-volumes 060_djvu.txt",
+  "listSource": "elenchus",
+  "elenchusLines": "439-449 (front ELENCHUS in the full OCR; the auto-cut file data/pg-toc/elenchus/060.txt is the closing ORDO fallback, lines 111941-111996, and is incomplete)",
+  "colMap": "cols 4–774 (pg-colfind --stats; map weak, many jumps)",
+  "entries": [
+    {
+      "note": "OCR shows title block \"SANCTI PATRIS NOSTRI JOANNIS CHRYSOSTOMI\" at line 983, running head \"13 IN ACTA APOSTOLORUM HOMIL. I 14\". Parts taken from the closing ORDO RERUM, numbered by sequence; columns exactly as read (many garbled, 7<->1, 3<->5; not body-confirmed).",
+      "author": "IOANNES CHRYSOSTOMUS",
+      "title": "Homiliae LV in Acta apostolorum",
+      "kind": "work",
+      "elenchusCol": "13",
+      "bodyCol": 13,
+      "bodyLine": 983,
+      "colStatus": "agree",
+      "greek": "yes",
+      "parts": [
+        {
+          "title": "Homilia I",
+          "ordoCol": "13-",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia II",
+          "ordoCol": "25-51",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia III",
+          "ordoCol": "53-4",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia IV",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia V",
+          "ordoCol": "49-50",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia VI",
+          "ordoCol": "55-02",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia VII",
+          "ordoCol": "65-70",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia VIII",
+          "ordoCol": "69-70",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia IX",
+          "ordoCol": "15-86",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia X",
+          "ordoCol": "85-94",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XI",
+          "ordoCol": "95-100",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XII",
+          "ordoCol": "99-100",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XIII",
+          "ordoCol": "105-112",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XIV",
+          "ordoCol": "111-120",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XV",
+          "ordoCol": "4:9-128",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XVI",
+          "ordoCol": "127-154",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XVII",
+          "ordoCol": "155-112",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XVIII",
+          "ordoCol": "141-150",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XIX",
+          "ordoCol": "149-158",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XX",
+          "ordoCol": "151-161",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXI",
+          "ordoCol": "165-172",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXII",
+          "ordoCol": "171-173",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXIII",
+          "ordoCol": "171-181",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXIV",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXV",
+          "ordoCol": "1091-08",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXVI",
+          "ordoCol": "197-304",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXVII",
+          "ordoCol": "203-214",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXVIII",
+          "ordoCol": "209-31",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXIX",
+          "ordoCol": "215-3",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXX",
+          "ordoCol": "221-2",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXXI",
+          "ordoCol": "23,-334",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXXII",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXXIII",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXXIV",
+          "ordoCol": "2345-2953",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXXV",
+          "ordoCol": "251-258",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXXVI",
+          "ordoCol": "251-262",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXXVII",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXXVIII",
+          "ordoCol": "267-276",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXXIX",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XL",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XLI",
+          "ordoCol": "281-296",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XLII",
+          "ordoCol": "2-503",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XLIII",
+          "ordoCol": "505-508",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XLIV",
+          "ordoCol": "901-944",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XLV",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XLVI",
+          "ordoCol": "919-3526",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XLVII",
+          "ordoCol": "525-532",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XLVIII",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XLIX",
+          "ordoCol": "551-54",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia L",
+          "ordoCol": "45-552",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia LI",
+          "ordoCol": "591-358",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia LII",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia LIII",
+          "ordoCol": "367-374",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia LIV",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia LV",
+          "ordoCol": "919-284",
+          "colStatus": "ordo-only"
+        }
+      ]
+    },
+    {
+      "note": "Elenchus \"583\" is garbled: col 583 falls inside Homilia XIX of the same commentary. OCR shows the PRAEFATIO ad Homilias in Epistolam ad Romanos at \"385 PRAEFATIO 386\" (line 53968), COMMENTARIUS at line 54248 (col ~391), Homilia I ~393; the Ordo agrees (385-390). The Praefatio and Savilius matter are editorial and are not separate Elenchus items. Parts from the Ordo, numbered by sequence, columns as read (not body-confirmed).",
+      "author": "IOANNES CHRYSOSTOMUS",
+      "title": "Homiliae XXXII in Epistolam ad Romanos",
+      "kind": "work",
+      "elenchusCol": "583",
+      "bodyCol": 385,
+      "bodyLine": 53968,
+      "colStatus": "elenchus-garbled",
+      "greek": "yes",
+      "parts": [
+        {
+          "title": "Homilia I",
+          "ordoCol": "393-400",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia II",
+          "ordoCol": "401-110",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia III",
+          "ordoCol": "11-416",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia IV",
+          "ordoCol": "415-423",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia V",
+          "ordoCol": "21-452",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia VI",
+          "ordoCol": "491-112",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia VII",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia VIII",
+          "ordoCol": "495-168",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia IX",
+          "ordoCol": "461-414",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia X",
+          "ordoCol": "473-484",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XI",
+          "ordoCol": "485-194",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XII",
+          "ordoCol": "9-908",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XIII",
+          "ordoCol": "507-524",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XIV",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XV",
+          "ordoCol": "59-9",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XVI",
+          "ordoCol": "547-564",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XVII",
+          "ordoCol": "965-573",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XVIII",
+          "ordoCol": "571-585",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XIX",
+          "ordoCol": "985-590",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XX",
+          "ordoCol": "593-602",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXI",
+          "ordoCol": "601-610",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXII",
+          "ordoCol": "602-614",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXIII",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXIV",
+          "ordoCol": "621-028",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXV",
+          "ordoCol": "627-658",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXVI",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXVII",
+          "ordoCol": "64-650",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXVIII",
+          "ordoCol": "649-654",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXIX",
+          "ordoCol": "655-662",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXX",
+          "ordoCol": "1-608",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXXI",
+          "ordoCol": "667-676",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXXII",
+          "ordoCol": "615-682",
+          "colStatus": "ordo-only"
+        }
+      ]
+    },
+    {
+      "note": "Collection of spurious sermons and orations; OCR shows header SPURIA at line 95416 directly after the page-number run 680/681. Parts from the Ordo (Monitum pieces included, titles mended where the garble was obvious); columns as read, not body-confirmed.",
+      "author": "IOANNES CHRYSOSTOMUS",
+      "title": "Spuria",
+      "kind": "work",
+      "elenchusCol": "681",
+      "bodyCol": 681,
+      "bodyLine": 95416,
+      "colStatus": "agree",
+      "greek": "yes",
+      "parts": [
+        {
+          "title": "Monitum in tres sequentes sermones de poenitentia",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Sermo I de poenitentia: ubi omnia hominum vitia memorantur et notantur",
+          "ordoCol": "681-700",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Sermo II, dominica tyrophagi, de poenitentia et [title garbled in OCR]",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Sermo III de poenitentia",
+          "ordoCol": "705-708",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Monitum in orationem sequentem de eleemosyna",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Oratio de eleemosyna",
+          "ordoCol": "107-712",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Monitum in septem sermones de jejunio",
+          "ordoCol": "111-712",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Sermo I in praedicationem jejunii",
+          "ordoCol": "711-714",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Sermo II de jejunio",
+          "ordoCol": "715-114",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Sermo III de jejunio",
+          "ordoCol": "719-116",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Sermo IV de jejunio",
+          "ordoCol": "413-118",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Sermo V de jejunio",
+          "ordoCol": "717-790",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Sermo VI de jejunio",
+          "ordoCol": "719-722",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Sermo VII de jejunio",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Oratio I de patientia, et quod mortui non amant Deum [title partly garbled]",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Oratio II de patientia",
+          "ordoCol": "729-156",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Monitum in orationem de salute animae",
+          "ordoCol": "1335-1960",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Oratio de salute animae",
+          "ordoCol": "135-1358",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Monitum in orationem de catechumenis",
+          "ordoCol": "191-1358",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Oratio in catechumenos",
+          "ordoCol": "7139-142",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Monitum in orationem sequentem",
+          "ordoCol": "741-742",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Monitum in sermonem sequentem contra [haereticos]",
+          "ordoCol": "145-146",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Sermo contra haereticos",
+          "ordoCol": "145-148",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Monitum in [sermonem] de eleemosyna",
+          "ordoCol": "761-748",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Sermo seu Homilia de eleemosyna",
+          "ordoCol": "18-752",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Epistola ad monachos utilitatis et [title garbled]",
+          "ordoCol": "1-738",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "In annuntiationem sanctissimae Deiparae",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "IN illud : i Cio (aub. 18 18); super lerram, erunt li gata et in celo 8. D Εἰ da parabola centum\" ovium, et in dictum Evangelist: : Si duo consenserint, etc. ; et in i lud ον... eus gis reter meus, dimit — δή v. 12. 19.21)? f T",
+          "ordoCol": "59-764",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "IN illud Judæorum dictum, ου in arri Nolite judicare secundum faciem (Joan. 7. 90 u) T",
+          "ordoCol": "65-",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Sermo de [title garbled in OCR]",
+          "ordoCol": "705-7689",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Sermo de fide",
+          "ordoCol": "787-172",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Sermo de spe",
+          "ordoCol": "T-T 4",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Sermo de caritate",
+          "ordoCol": "7195-116",
+          "colStatus": "ordo-only"
+        }
+      ]
+    }
+  ],
+  "problems": [
+    "The auto-cut elenchus/060.txt is the closing ORDO fallback; the real front ELENCHUS (3 items, lines 439-449) was used instead. It prints columns 13, 583, 681.",
+    "Elenchus \"583\" for the Romans homilies is garbled (see entry); body and Ordo both give 385.",
+    "Ordo-only editorial matter not entered: Praefatio ad homilias in Acta Apostolorum (5-10), Judicium Savilii in Chrysostomum, Index operum S. Joannis Chrysostomi in nono tomo, Praefatio/Savilii in tomum tertium for Romans, Monitum on Latin facing the Greek (front, line ~449).",
+    "Parts: many Ordo columns are garbled or blank in the OCR (e.g. Homilia IV, XXIV, XXXII-XXXIV, XXXVII, XXXIX, XL, XLV, XLVIII, LII, LIV of Acts; VII, XIV, XXIII, XXVI of Romans); left blank rather than guessed.",
+    "Part numbers are assigned by sequence in the Ordo (counts check: 55 Acts, 32 Romans); Ordo Hom. XXXIV carries a stray page-number line (719) mid-entry.",
+    "OCR column map for this volume is weak (jumps); bodyCols above were settled by --near page-number lines."
+  ]
+}

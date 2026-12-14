@@ -1,0 +1,25 @@
+{
+  "volume": 51,
+  "source": "archive.org patrologia-volumes 051_djvu.txt",
+  "listSource": "elenchus",
+  "elenchusLines": "526-530 (in-body; the Elenchus is a single printed line)",
+  "colMap": "cols 7–387 (pg-colfind --stats)",
+  "entries": [
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS",
+      "title": "Homiliae XXV in quaedam loca Novi Testamenti",
+      "kind": "work",
+      "elenchusCol": "17-388",
+      "bodyCol": 17,
+      "bodyLine": 947,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Migne's Elenchus (OCR line 526, 'OPERUM QUAE IN HOC TOMO LI CONTINENTUR') lists this one item only, as a range 17-388. Body: 'Admonitio ad homiliam in parabolam debitoris decem millium talentorum' follows the title block at line 959; first homily 'De decem millium talentorum debitore' (Greek heading ΕΙΣ ΤΗΝ ΠΑΡΑΒΟΛΗΝ, line 1047). The pre-body Praefatio (OCR cols ~7-16) and Monitum (line 535) are editorial and not Elenchus items. Elenchus gives no per-homily columns and the volume has no closing Ordo, so no parts are given; the 25 homilies are one Migne collection."
+    }
+  ],
+  "problems": [
+    "The whole volume is ONE Elenchus item (Homiliae XXV in quaedam loca N.T.). No Migne list gives the individual homilies' columns, so no parts were built (body heads are not used as a source).",
+    "The Elenchus range end '388' is one past the last mapped column (387); the OCR may have lost the final page number. Not checked further.",
+    "The earlier cheap-pass hint (multiple works: 1 Cor 7, almsgiving, apostolic epistle) is not borne out by any Migne list; those are homilies inside the collection, not separate works as far as the Elenchus shows."
+  ]
+}

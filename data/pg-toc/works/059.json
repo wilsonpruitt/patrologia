@@ -1,0 +1,730 @@
+{
+  "volume": 59,
+  "source": "archive.org patrologia-volumes 059_djvu.txt",
+  "listSource": "elenchus",
+  "elenchusLines": "311-320",
+  "colMap": "cols 1–764 (pg-colfind --stats)",
+  "entries": [
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS",
+      "title": "Homiliae LXXXVIII in Joannem",
+      "kind": "work",
+      "elenchusCol": "93",
+      "bodyCol": 23,
+      "bodyLine": 1135,
+      "colStatus": "elenchus-garbled",
+      "greek": "yes",
+      "note": "Elenchus prints 'col. 93' (OCR); body head 'SANCTI PATRIS NOSTRI JOANNIS CHRYSOSTOMI OPERA OMNIA / COMMENTARIUS / HOMILIA PRIMA' at line 1135-1150, on the page numbered 23-24 (OCR running head '95 ... 24', so 93/95 = 23 garbled). Greek heading ΥΠΟΜΝΗΜΑ / ΟΜΙΛΙΑ Α' at line 1222-1228. Preface to the homilies (Ordo cols ~0-20) and the Monitum on eleven unedited homilies (Ordo 21) are editorial and not Elenchus items. One series of 88 homilies on St John's Gospel; Ordo parts are numbered by sequence (the OCR roman numerals are often garbled).",
+      "parts": [
+        {
+          "title": "Homilia I in sanctum Joannem apostolum et evangelistam",
+          "ordoCol": "3:9",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia II ex capite I.",
+          "ordoCol": "29-58",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia III ex eodem capite.",
+          "ordoCol": "91-48",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia IV ex eodem capite.",
+          "ordoCol": "45-3",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia V ex eodem capite.",
+          "ordoCol": "53-69",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia VI ex eodem capite.",
+          "ordoCol": "0-03",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia VII ex eodem capite.",
+          "ordoCol": "01-66",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia VIII ex eodem capite.",
+          "ordoCol": "05-10",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia IX ex eodem capite.",
+          "ordoCol": "09-14",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia X ex eodem capite.",
+          "ordoCol": "13-18",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XI ex eodem capite.",
+          "ordoCol": "11-80",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XII ex eodem capite.",
+          "ordoCol": "79-80",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XIII ex eodem capite.",
+          "ordoCol": "85-01",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XIV ex eodem capite.",
+          "ordoCol": "91.03",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XV ex eodem capite.",
+          "ordoCol": "97-102",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XVI ex eodem capite.",
+          "ordoCol": "101-108",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XVII ex eodem capite.",
+          "ordoCol": "107-114",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XVIII ex eodem capite.",
+          "ordoCol": "113-120",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XIX ex eodem capite.",
+          "ordoCol": "119-121",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XX ex eodem capite.",
+          "ordoCol": "128",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXI ex capitibus I οἱ IT.",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXII ex capite If.",
+          "ordoCol": "155-158",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXIII ex eodem capite.",
+          "ordoCol": "157-144",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXIV ex capitibus IT et Iff.",
+          "ordoCol": "145-118",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXV ex capite",
+          "ordoCol": "147-152",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXVI ex eodem capite",
+          "ordoCol": "135-158",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXVII ex eodem capite.",
+          "ordoCol": "197-162",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXVIII ex eodem capite.",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXIX ex eodem capite.",
+          "ordoCol": "165-172",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXX ex eodem capite.",
+          "ordoCol": "171-176",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXXI ex cap. II et 1V.",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXXII ex capite IV.",
+          "ordoCol": "185-188",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXXIII ex eodem capite.",
+          "ordoCol": "181-193",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXXIV ex eodem capite.",
+          "ordoCol": "195-198",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXXV ex eodem capite.",
+          "ordoCol": "197-204",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXXVI ex cap. IV et V.",
+          "ordoCol": "201-208",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXXVII ex capite V.",
+          "ordoCol": "297-2123",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXXVIII ex eodem capite.",
+          "ordoCol": "211-220",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XXXIX ex eodem capite.",
+          "ordoCol": "319-238",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XL ex eodem capite.",
+          "ordoCol": "221-351",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XLI ex eodem capite.",
+          "ordoCol": "255-258",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XLII ex capite VI.",
+          "ordoCol": "259-31",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XLIII ex eodem capite.",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XLIV ex eodem capite.",
+          "ordoCol": "217-250",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XLV ex eodem capite.",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XLVI ex eodem capite.",
+          "ordoCol": "987-",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XLVII ex eodem capite.",
+          "ordoCol": "1-270",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XLVIII ex capite VIT.",
+          "ordoCol": "269-274",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia XLIX ex eodem capite.",
+          "ordoCol": "215-278",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia L ex eodem capite.",
+          "ordoCol": "271-283",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia LI ex eodem capite.",
+          "ordoCol": "235-",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia LII ex cap. VIL et VIH.",
+          "ordoCol": "287-292",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia LIII ex capite VIII.",
+          "ordoCol": "291 -296",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia LIV ex eodem capite.",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia LV ex eodem capite.",
+          "ordoCol": "501-906",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia LVI ex capite IX.",
+          "ordoCol": "305-510",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia LVII ex eodem capite.",
+          "ordoCol": "311-316",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia LVIII ex eodem capite.",
+          "ordoCol": "515-322",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia LIX ex cap. IX οἱ X.",
+          "ordoCol": "931-528",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia LX ex capite X.",
+          "ordoCol": "921-536",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia LXI ex eodem capite.",
+          "ordoCol": "999-942",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia LXII ex capite XI.",
+          "ordoCol": "941",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia LXIII ex eodem capite.",
+          "ordoCol": "2419-951",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia LXIV ex eodem capite.",
+          "ordoCol": "55-5(00",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia LXV ex cap. ΧΙ et XIT.",
+          "ordoCol": "359-566",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia LXVI ex capite XII.",
+          "ordoCol": "365-370",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia LXVII ex eodem capite.",
+          "ordoCol": "969-514",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia LXVIII ex eodem capite.",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia LXIX ex eodem capite.",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia LXX ex capite XIT.",
+          "ordoCol": "584-580",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia LXXI ex eodem capite.",
+          "ordoCol": "383-500",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia LXXII ex eodem capite.",
+          "ordoCol": "389-396",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia LXXIII ex cap. XIII et XIV.",
+          "ordoCol": "595-100",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia LXXIV ex capite XIV.",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia LXXV ex eodem capite.",
+          "ordoCol": "4035-110",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia LXXVI ex cap. XIV et XV.",
+          "ordoCol": "409-414",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia LXXVII ex cap. XV et XVI.",
+          "ordoCol": "415-120",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia LXXVIII ex capite XVI.",
+          "ordoCol": "410-426",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia LXXIX ex eodem capite,",
+          "ordoCol": "425-45",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia LXXX ex capite XVII.",
+          "ordoCol": "455-158",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia LXXXI ex eodem capite.",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia LXXXII ex eodem capite.",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia LXXXIII ex capite XVIII.",
+          "ordoCol": "441-159",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia LXXXIV ex cap. XVIII et XIX.",
+          "ordoCol": "455-460",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia LXXXV ex cap. XIX et XX.",
+          "ordoCol": "439- 168",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia LXXXVI ex eodem capite.",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia LXXXVII ex cap. XX οἱ XXI.",
+          "ordoCol": "415-478",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia LXXXVIII ex capite XXI.",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        }
+      ]
+    },
+    {
+      "author": "S. JOANNES CHRYSOSTOMUS",
+      "title": "Spuria",
+      "kind": "work",
+      "elenchusCol": "485",
+      "bodyCol": 485,
+      "bodyLine": 68494,
+      "colStatus": "agree",
+      "greek": "yes",
+      "note": "Head 'SPURIA' at line 68494 then 'ADMONITIO IN SPURIA SEQUENTIA' (line 68497); running head near line 68488 reads 'INDEX SPURIORUM'; first piece (decollation of the Forerunner, Greek ΕΙΣ ΤΗΝ ΑΠΟΤΟΜΗΝ ΤΟΥ ΠΡΟΔΡΟΜΟΥ, line ~68700). Greek is present at the start; some later spuria may be Latin-only (not checked, parts not body-confirmed). The 'Ordo' is the closing list for the whole 'tomo nono', per-piece columns given as parts.",
+      "parts": [
+        {
+          "title": "HowiLiA. in decollationem præcursoris et Baptista Joannis, et in Herodiadem.",
+          "ordoCol": "489-190",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "SERMO in pr:ecursorem Domini.",
+          "ordoCol": "489-499",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "ORATIO encomiastica ia principes apostolorum Petrum οἱ Paulum , eorumdemque gloriosissimum martyrium.",
+          "ordoCol": "491-496",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "ORATIO seu sermo in sanctos duodecim apostolos.",
+          "ordoCol": "495-428",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "ORATIO seu sermo ia sanctum Thomam apostolum, et contra Arianos, deque eo qui tyrannidem ia 'Fhracia occupavit, et e medio sublatu",
+          "ordoCol": "491-500",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "ORATIO in illud, Sufficit tibi gratin mea ; virtus entm mea in infirmitate perficitur (3. Cor.",
+          "ordoCol": "507-516",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "ORATIO iu parabolam de tilio prodigo ( Luc.",
+          "ordoCol": "515-522",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "SERMO in saltalionem Herodiadis, et decollationem Joannis preecursoris et baptiste.",
+          "ordoCol": "921-526",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "SERVO in illud Evangelii, Collegerunt Judei conciti in, et dicebant : Quid facimus (Joun. 41. 13)? habitus in sancla οἱ magna feri",
+          "ordoCol": "535-328",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "SERMO in parabolam decem virginum (πα{{ΐ. 25. 1) , et de eleemosyna ; nabitus in sancta οἱ magua feria tertia.",
+          "ordoCol": "521-553",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "SERMO in meretricem et Pharisrum (Luce. 7. 57) ; habitus in sancta et magua feria quarta.",
+          "ordoCol": "931-550",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "HOMILIA in Samaritanam, et in illud, senit Jesus in ciritatem Sumarie, que dicitur sychar (Joan. 4. ὃ).",
+          "ordoCol": "553-542",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "HowiLtA de zelo ac pietate, et de c:eco nato.",
+          "ordoCol": "545-554",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "ORATIO de pseudoprophetis, ct falsis doctoribus, οἱ imiis hereticis , οἱ de signis co:isummationis seculi hujus. Pieta est panlo a",
+          "ordoCol": "5353-568",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "ORATIO de circo.",
+          "ordoCol": "501-510",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "SERMO in illum locum, attendite ne eleemosynam restram faciutis coram hominibus (Matt.",
+          "ordoCol": "11-514",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "HowiLiA. in principium indictionis novi anui, et in martyres, atqué in mulierem qua sauguinis fluxum patiebatur.",
+          "ordoCol": "5190-978",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "HOMILIA in parabolam de ficu.",
+          "ordoCol": "985-590",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homilia de Lazaro ct divite.",
+          "ordoCol": "901-596",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "SERMO iu publicanum et Pharisæum. 999-G00",
+          "ordoCol": "00",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "HOMILIA ín czecum a Christo sanatum , et in Zacch::um. deque judicio atque eleemosyna.",
+          "ordoCol": "599-610",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "SERMO de sancto Joanne theologo.",
+          "ordoCol": "609-611",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Homila de negatione Petri , et de cruce, et quo pacto Joseph fuerit figura Christi.",
+          "ordoCol": "615 620",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "HoMILIA in secundum adventum Domini Jesu Christi , et in illud , Omnes stabimus ante tribunal Chrisli , et unusuisque pro se ratio",
+          "ordoCol": "619-625",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Howrm.i4 in filium prodigum , ac de poenitentia, et in lignum scienti: boni et mali, et in latronem.",
+          "ordoCol": "681-650",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "HOWILIA in mulieres quæ unguenta attulerunt : et quod nulla diversitas vel pugna reperiatur inter evangeltstas circa resurrectione",
+          "ordoCol": "635-644",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "SERMO in illud Evangelii, quod dicebant Judæi de Servatore : Quomodo scit literas , cttm non didicerit (Joun. Ἱ. 15)? et in dictum",
+          "ordoCol": "645-652",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "SERMO in Ch manæam et in Pharaonem , οἱ quod non volentis neque currentis, sed miserentis sit Dei (Watth. 15. nom. 9. 16].",
+          "ordoCol": "655-60",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "ORATIO in dictum Aj ostoli : Non quod τοίο facto , sed quod nolo, hoc ago (Rom. 7. 19) : et quomodo Jacob typus Christi fuerit. [n",
+          "ordoCol": "065-67",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "OPUSCULUM in principium indictionis. Ibid.",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "SERMO iu venerandam crucem.",
+          "ordoCol": "675-678",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "SERMO in exaliationem veuerand:e crucis.",
+          "ordoCol": "679-683",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "SERMO in sanctum apostolum Thomam.",
+          "ordoCol": "681-683",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "HOMA in incarnationem Domini nostri Jesu Christi, ét μα. singulis climatibus angeli præsint.",
+          "ordoCol": "687-1700",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "ORATIO in S. Stephanum primum martyrem.",
+          "ordoCol": "699-704",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Howtn4 in mediam hebdomadam jejuuiorum.",
+          "ordoCol": "701-108",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "OnATIO in ramos palmarum.",
+          "ordoCol": "7035-708",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "ORATIO I in S. Virginem et Deiparam Mariam.",
+          "ordoCol": "707-710",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "ORATIO [[ contra hzreticos et in sanctam Deiparam.",
+          "ordoCol": "09-714",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "ΗΟΜΗΊΑ in prodi.jionem Servatoris, et in lotionem pe du 715-1720 m.",
+          "ordoCol": "715-1720",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "ORATIO in latronem οἱ in proditionem Servatoris nostri Jesu Christi.",
+          "ordoCol": "119-723",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "SERMO catecheticus in sanctum Pascha.",
+          "ordoCol": "121-734",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "SERMO I in Pascha.",
+          "ordoCol": "125-726",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "SERVO II in Pascha.",
+          "ordoCol": "125-130",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "SERMO III iu idem argumentum Pascha.",
+          "ordoCol": "129-732",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "SERMO IV in eamdem rem. Το",
+          "ordoCol": "7352",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "SERMO V in idem argumentum.",
+          "ordoCol": "791-1356",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "SERMO VI in idem argumentum.",
+          "ordoCol": "1995-146",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "SERMO in synaxin archangetorum.",
+          "ordoCol": "155-758",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "SERMO de poenitentia, οἱ in Herodem et in Joannem Bartistam. 791-160 ΠΝ 690 FINIS TOM! QUINQUAGESIMI. NONI. Parisiis. < Ex Typis J",
+          "ordoCol": "",
+          "colStatus": "ordo-only"
+        }
+      ]
+    }
+  ],
+  "problems": [
+    "The volume is essentially TWO Migne sections: 88 homilies on John (cols 23-~484) and a block of Spuria (485-end, about 50 pieces: festal, Holy Week, Easter, apostle and saint orations, etc.). The cheap-pass hint's 'occasional/festal homilies', 'Εἰς τὸν Φαρισαῖον', 'Εἰς τὴν ἄρνησιν Πέτρου', etc. are all Ordo-listed Spuria parts, not separate genuine works.",
+    "Parts come from the closing Ordo (OCR lines 115394-116231), ordoCol as read and heavily garbled (e.g. '91-48', '3:9', '1995-146'); not body-confirmed. Some Ordo columns are blank where the OCR lost them. Homily numbers are assigned by order of Ordo heads (88 heads found); roman numerals in the OCR are often damaged. Monita are not listed as parts.",
+    "The Spuria parts list is the Ordo's top-level pieces only; individual Paschal sermons I-VII are listed separately as the Ordo does."
+  ]
+}

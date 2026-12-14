@@ -256,6 +256,9 @@ vol	author	title	kind	startCol	endCol	colStatus	greek	parts	listedIn	crossRef
 18	TITUS BOSTRENSIS EPISCOPUS	Libri tres adversus Manichaeos	work	1069	1276	agree	yes			
 18	MARCELLUS ANCYRANUS EPISCOPUS	Diatriba de causa Marcelli Ancyrani (Marcelli Ancyrani fragmenta, Rettberg)	work	1277	1307	body-only	latin-only		ordo-only	
 18	THEODORUS HERACLEENSIS EPISCOPUS	Fragmenta in Isaiam	work	1308	end	body-only	yes			
+19	EUSEBIUS PAMPHILI CAESARIENSIS EPISCOPUS	Chronicorum libri duo	work	99	599	agree	yes			
+19	EUSEBIUS PAMPHILI CAESARIENSIS EPISCOPUS	Appendix I. Samuelis Aniensis temporum usque ad suam aetatem ratio	work	600	742	agree	latin-only			
+19	VETERUM SCRIPTORUM	Appendix II. Veterum scriptorum opuscula chronologica et astronomica ex recensione Dionysii Petavii	work	743	end	elenchus-garbled	yes	20		
 20	EUSEBIUS PAMPHILI	Historia ecclesiastica	work	9	905	agree	yes			
 20	EUSEBIUS PAMPHILI	De vita Constantini imperatoris libri quatuor	work	906	1233	disagree	yes			
 20	EUSEBIUS PAMPHILI	Oratio Constantini imperatoris ad sanctorum coetum	work	1234	1314	elenchus-garbled	yes			
@@ -281,6 +284,17 @@ vol	author	title	kind	startCol	endCol	colStatus	greek	parts	listedIn	crossRef
 22	EUSEBIUS PAMPHILI CÆSARIENSIS EPISCOPUS	Fragmenta ex libro Eusebii deperdito cui titulus: Generalis elementaria introductio	work	1271	1272	agree	yes			
 22	EUSEBIUS PAMPHILI CÆSARIENSIS EPISCOPUS	Canones decem Harmoniae Evangeliorum	work	1273	1276	agree	yes			
 22	EUSEBIUS PAMPHILI CÆSARIENSIS EPISCOPUS	Canones	work	1277	end	agree	yes			
+24	EUSEBIUS PAMPHILI CAESARIENSIS	Commentariorum in Psalmos supplementum (Ps. CXIX-CL)	work	9	74	agree	yes	32		
+24	EUSEBIUS PAMPHILI CAESARIENSIS	Fragmenta in Proverbia	work	75	76	agree	yes			
+24	EUSEBIUS PAMPHILI CAESARIENSIS	Commentaria in Isaiam	work	77	524	elenchus-garbled	yes			
+24	EUSEBIUS PAMPHILI CAESARIENSIS	Fragmenta in Danielem	work	525	528	agree	yes			
+24	EUSEBIUS PAMPHILI CAESARIENSIS	Commentaria in Lucam	work	529	604	elenchus-garbled	yes			
+24	EUSEBIUS PAMPHILI CAESARIENSIS	Fragmenta in Epistolam ad Hebraeos	work	605	606	agree	yes			
+24	EUSEBIUS PAMPHILI CAESARIENSIS	De Theophania	work	607	693	elenchus-garbled	yes			
+24	EUSEBIUS PAMPHILI CAESARIENSIS	De solemnitate paschali	work	694	706	agree	yes			
+24	EUSEBIUS PAMPHILI CAESARIENSIS	Contra Marcellum	work	707	824	agree	yes	2		
+24	EUSEBIUS PAMPHILI CAESARIENSIS	De Ecclesiastica theologia	work	825	1046	disagree	yes	2		
+24	EUSEBIUS PAMPHILI CAESARIENSIS	Opuscula duodecim	work	1047	end	elenchus-garbled	latin-only	9		
 25	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Prolegomena	editorial			agree	latin-only			
 25	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Oratio sive liber contra gentes	work	1	94	agree	yes			
 25	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Oratio de Incarnatione Verbi	work	95	196	agree	yes			
@@ -411,6 +425,9 @@ vol	author	title	kind	startCol	endCol	colStatus	greek	parts	listedIn	crossRef
 28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	De Paschate opusculum	work	1605	1620	body-only	latin-only			
 28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Addenda ex codicibus Nanianis	editorial	1621	1644	body-only	yes			
 28	S. ATHANASIUS ALEXANDRINUS ARCHIEPISCOPUS	Ordo editionum	editorial	1645	end	body-only	latin-only			
+29	S. BASILIUS CAESARIENSIS EPISCOPUS	Homiliae in Hexaemeron	work	3	208	body-only	yes	9		
+29	S. BASILIUS CAESARIENSIS EPISCOPUS	Homiliae in Psalmos	work	209	496	body-only	yes	13		
+29	S. BASILIUS CAESARIENSIS EPISCOPUS	Contra Eunomium libri quinque	work	497	end	body-only	yes	5		
 30	S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS	Appendix tomi I operum S. Basilii: Oratio I. De hominis structura	work	10	37	body-only	yes			
 30	S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS	Oratio II. De hominis structura	work	38	61	body-only	yes			
 30	S. BASILIUS MAGNUS CAESARIENSIS ARCHIEPISCOPUS	Oratio III. De paradiso	work	62	71	body-only	yes			
@@ -721,6 +738,7 @@ vol	author	title	kind	startCol	endCol	colStatus	greek	parts	listedIn	crossRef
 50	S. JOANNES CHRYSOSTOMUS, CP. ARCHIEPISCOPUS	Dubia et Spuria	work	719	824	elenchus-garbled	yes			
 50	HENRICUS SAVILIUS, FRONTO DUCAEUS	Selecta ex Notis Henrici Savilii et Frontonis Ducaei	editorial	825	842	agree	yes			
 50	S. JOANNES CHRYSOSTOMUS, CP. ARCHIEPISCOPUS	Index Rerum	editorial	843	end	agree	latin-only			
+51	S. JOANNES CHRYSOSTOMUS	Homiliae XXV in quaedam loca Novi Testamenti	work	17	end	agree	yes			
 52	S. JOANNES CHRYSOSTOMUS	Opuscula XV de motibus Constantinopolitanis, deque iis quae ad utrumque Chrysostomi exsilium spectant	work	389	528	agree	yes			
 52	S. JOANNES CHRYSOSTOMUS	Epistolae S. Joannis Chrysostomi et aliquot aliorum	work	529	790	agree	yes			
 52	S. JOANNES CHRYSOSTOMUS	Spuria	work	791	844	elenchus-garbled	yes			
@@ -731,6 +749,9 @@ vol	author	title	kind	startCol	endCol	colStatus	greek	parts	listedIn	crossRef
 54	S. JOANNES CHRYSOSTOMUS	Sermones V de Anna	work	631	674	agree	yes			
 54	S. JOANNES CHRYSOSTOMUS	Homiliae III de Davide et Saule	work	675	707	agree	yes			
 54	S. JOANNES CHRYSOSTOMUS	Variorum notae	editorial	708	end	agree	latin-only			
+55	S. JOANNES CHRYSOSTOMUS	Expositio in Psalmos	work	35	526	agree	yes	57		
+55	S. JOANNES CHRYSOSTOMUS	Dubia. In psalmum L	work	527	532	agree	yes	2		
+55	S. JOANNES CHRYSOSTOMUS	Spuria. In Psalmos	work	533	end	agree	yes	46		
 56	S. JOANNES CHRYSOSTOMUS	Interpretatio in Isaiam prophetam, capita VIII	work	11	94	agree	yes			
 56	S. JOANNES CHRYSOSTOMUS	Homiliae VI in Oziam seu de Seraphinis	work	95	140	elenchus-garbled	yes			
 56	S. JOANNES CHRYSOSTOMUS	Homilia in locum illum Isaiae: Ego Dominus Deus feci lumen, etc.	work	141	152	agree	yes			
@@ -757,6 +778,15 @@ vol	author	title	kind	startCol	endCol	colStatus	greek	parts	listedIn	crossRef
 57	FRIDERICUS FIELD	Praefatio (Field's preface, Cambridge 1839)	editorial			body-only	latin-only			
 57	BERNARDUS DE MONTFAUCON	Praefatio (Montefalconii Praefatio, to the Homiliae in Matthaeum)	editorial	9	14	body-only	latin-only			
 57	S. JOANNES CHRYSOSTOMUS	Commentarius in sanctum Matthaeum evangelistam (Homiliae in Matthaeum)	work	15	end	elenchus-garbled	yes			
+59	S. JOANNES CHRYSOSTOMUS	Homiliae LXXXVIII in Joannem	work	23	484	elenchus-garbled	yes	88		
+59	S. JOANNES CHRYSOSTOMUS	Spuria	work	485	end	agree	yes	50		
+60	IOANNES CHRYSOSTOMUS	Homiliae LV in Acta apostolorum	work	13	384	agree	yes	55		
+60	IOANNES CHRYSOSTOMUS	Homiliae XXXII in Epistolam ad Romanos	work	385	680	elenchus-garbled	yes	32		
+60	IOANNES CHRYSOSTOMUS	Spuria	work	681	end	agree	yes	33		
+61	IOANNES CHRYSOSTOMUS	Homiliae XLIV in Epistolam primam ad Corinthios	work	9	380	body-only	yes	44		
+61	IOANNES CHRYSOSTOMUS	Homiliae XXX in Epistolam secundam ad Corinthios	work	381	610	body-only	yes	30		
+61	IOANNES CHRYSOSTOMUS	Commentarius in Epistolam ad Galatas	work	611	680	body-only	yes			
+61	IOANNES CHRYSOSTOMUS	Spuria	work	681	end	body-only	yes	39		
 62	S. JOANNES CHRYSOSTOMUS	Homiliae XXIV in Epistolam ad Ephesios	work	9	176	agree	yes			
 62	S. JOANNES CHRYSOSTOMUS	Homiliae XV in Epistolam ad Philippenses	work	177	298	elenchus-garbled	yes			
 62	S. JOANNES CHRYSOSTOMUS	Homiliae XII in Epistolam ad Colossenses	work	299	390	agree	yes			
@@ -848,6 +878,10 @@ vol	author	title	kind	startCol	endCol	colStatus	greek	parts	listedIn	crossRef
 66	S. ARSENIUS EREMITA	Doctrina et exhortatio (memoratur tantum, ex Patrum Vitis)	work	1617	1621	disagree	yes			
 66	S. ARSENIUS EREMITA	Apophthegmata	work	1622	end	agree	yes			
 66	S. ARSENIUS EREMITA	Ad nomicum tentatorem	work	1622	end	agree	yes			
+67	SOCRATES	Historia ecclesiastica	work	30	842	agree	yes			
+67	SOZOMENUS	Historia ecclesiastica	work	843	1630	agree	yes			
+67	HENRICUS VALESIUS	Observationes in Historias ecclesiasticas Socratis et Sozomeni	editorial	1631	end	elenchus-garbled	latin-only			
+68	S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS	De adoratione in spiritu et veritate libri XVII (Scripta exegetica)	work	133	end	agree	yes			
 69	S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS	Glaphyra	work	13	678	body-only	yes			
 69	S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS	Fragmenta in libros Regum	work	679	714	body-only	yes			
 69	S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS	Explanatio in Psalmos	work	715	1274	body-only	yes			
@@ -866,6 +900,9 @@ vol	author	title	kind	startCol	endCol	colStatus	greek	parts	listedIn	crossRef
 71	S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS	In Habacuc prophetam	work	844	943	agree	yes			
 71	S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS	In Sophoniam prophetam	work	944	1021	agree	yes			
 71	S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS	In Aggeum prophetam	work	1022	end	agree	yes			
+72	S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS	Commentarii in duodecim prophetas minores continuatio	work	9	364	agree	yes			
+72	S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS	Commentarii in Mattheum fragmenta	work	365	474	agree	yes			
+72	S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS	Commentarius in Lucam	work	475	end	agree	yes			
 74	S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS	Commentarium in Joannem (continuatio)	work	9	756	body-only	yes	5		
 74	S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS	Supplementum ad editionem Joannis Auberti: Fragmenta in Acta apostolorum	work	757	772	body-only	yes			
 74	S. CYRILLUS ALEXANDRINUS ARCHIEPISCOPUS	Explanatio in Epistolam ad Romanos	work	773	854	body-only	yes			
@@ -946,6 +983,16 @@ vol	author	title	kind	startCol	endCol	colStatus	greek	parts	listedIn	crossRef
 79	S. NILUS ABBAS	De octo vitiosis cogitationibus (ex editione J.-B. Cotelerii)	work	1436	1470	elenchus-garbled	yes			
 79	S. NILUS ABBAS	Sermonum et homiliarum fragmenta ex Photio	work	1490	end	elenchus-garbled	yes			
 79	HYPERECHIUS ABBAS	Hyperechii abbatis capitula adhortatoria ad monachos (ex editione Francisci Combefisii)	work	1471	1489	elenchus-garbled	yes			
+80	THEODORETUS, CYRENSIS EPISCOPUS	Joannis Ludovici Schulzii Praefatio in omnia Theodoreti opera	editorial	23	34	body-only	latin-only			
+80	THEODORETUS, CYRENSIS EPISCOPUS	Ejusdem dissertatio de vita et scriptis Theodoreti	editorial	35	74	agree	latin-only			
+80	THEODORETUS, CYRENSIS EPISCOPUS	Theodoreti Quaestiones in loca difficilia Scripturae sacrae (Quaestiones in Genesim, Exodum, Leviticum, Numeros, Deuteronomium, Josuam, Judices, Ruth, libros Regum, Paralipomena)	work	75	856	body-only	yes	15		
+80	THEODORETUS, CYRENSIS EPISCOPUS	Interpretatio in Psalmos	work	857	end	body-only	yes			
+81	THEODORETUS CYRENSIS EPISCOPUS	Explanatio in Canticum canticorum	work	27	214	agree	yes			
+81	THEODORETUS CYRENSIS EPISCOPUS	In Isaiam [Interpretatio eclogaria in Isaiam prophetam]	work	215	494	agree	yes			
+81	THEODORETUS CYRENSIS EPISCOPUS	In Jeremiam [Interpretatio in prophetiam Jeremiae; includes Baruch, Threni, Epistola Jeremiae per body]	work	495	806	agree	yes			
+81	THEODORETUS CYRENSIS EPISCOPUS	In Ezechielem	work	807	1254	agree	yes			
+81	THEODORETUS CYRENSIS EPISCOPUS	In Danielem [Commentarius in visiones Danielis prophetae]	work	1255	1545	agree	yes			
+81	THEODORETUS CYRENSIS EPISCOPUS	In XII prophetas minores [Commentarius in duodecim prophetas, Prooemium]	work	1546	end	agree	yes			
 82	THEODORETUS, CYRENSIS EPISCOPUS	Commentarius in omnes sancti Pauli Epistolas	work	35	878	elenchus-garbled	yes			
 82	THEODORETUS, CYRENSIS EPISCOPUS	Historia ecclesiastica	work	879	1278	agree	yes			
 82	THEODORETUS, CYRENSIS EPISCOPUS	Historia religiosa	work	1279	1496	agree	yes			

@@ -1,0 +1,83 @@
+{
+ "volume": 81,
+ "source": "archive.org patrologia-volumes 081_djvu.txt",
+ "listSource": "elenchus",
+ "elenchusLines": "343-491 (list proper = lines 343-360; rest is Schulze's Benevolo lectori)",
+ "colMap": "cols 15-1988 (pg-colfind --stats; 902 anchors, 233 jumps >2)",
+ "entries": [
+  {
+   "author": "THEODORETUS CYRENSIS EPISCOPUS",
+   "title": "Explanatio in Canticum canticorum",
+   "kind": "work",
+   "elenchusCol": "27",
+   "bodyCol": 27,
+   "bodyLine": 1131,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Greek head (TOY MAKAPIOY OEOAOPHTOY ... EPMHNEIA EIS TO ASMA) at line 1131 under running head col 28; Latin head EXPLANATIO IN CANTICUM CANTICORUM line 1146. Elenchus prints 'eol. 27'. Preceded in body by Migne/Schulze prefatory matter (cols 9-26; not in Elenchus)."
+  },
+  {
+   "author": "THEODORETUS CYRENSIS EPISCOPUS",
+   "title": "In Isaiam [Interpretatio eclogaria in Isaiam prophetam]",
+   "kind": "work",
+   "elenchusCol": "215",
+   "bodyCol": 215,
+   "bodyLine": 13890,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Greek head EPMHNEIA KAT EKAOTHN then IN ISAIAM PROPHETAM (line 13903); page anchors 214/215 at lines 13783/13871. Head line approximate (first Greek head ~13880)."
+  },
+  {
+   "author": "THEODORETUS CYRENSIS EPISCOPUS",
+   "title": "In Jeremiam [Interpretatio in prophetiam Jeremiae; includes Baruch, Threni, Epistola Jeremiae per body]",
+   "kind": "work",
+   "elenchusCol": "495",
+   "bodyCol": 495,
+   "bodyLine": 35937,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Greek head EPMHNEIA THS PROPHETEIAS TOY THEIOY IEREMIOY at line 35937; running head page number OCR '49)' = 495. pg-colfind --col 495 shows end of Isaiah, so head is on cols 495/496; next chain anchor is 499 at line 36180."
+  },
+  {
+   "author": "THEODORETUS CYRENSIS EPISCOPUS",
+   "title": "In Ezechielem",
+   "kind": "work",
+   "elenchusCol": "807",
+   "bodyCol": 807,
+   "bodyLine": 60304,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Greek head line 60316 (EPMHNEIA ... IEZEKIEL), running head line 60304; col anchor 807 at line 60301."
+  },
+  {
+   "author": "THEODORETUS CYRENSIS EPISCOPUS",
+   "title": "In Danielem [Commentarius in visiones Danielis prophetae]",
+   "kind": "work",
+   "elenchusCol": "1255",
+   "bodyCol": 1255,
+   "bodyLine": 96307,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Greek head YPOMNHMA EIS TAS OPASEIS TOY PROPHETOY DANIEL line 96307-96319; Latin COMMENTARIUS IN VISIONES DANIELIS PROPHET. line 96328."
+  },
+  {
+   "author": "THEODORETUS CYRENSIS EPISCOPUS",
+   "title": "In XII prophetas minores [Commentarius in duodecim prophetas, Prooemium]",
+   "kind": "work",
+   "elenchusCol": "1546",
+   "bodyCol": 1546,
+   "bodyLine": 118130,
+   "colStatus": "agree",
+   "greek": "yes",
+   "note": "Greek head YPOMNHMA EIS TOYS DODEKA PROPHETAS line 118136; Latin COMMENTARIUS IN DUODECIM PROPHETAS line 118145. Body column map reads 1545-1546; the Ordo lists Prooemium 1546 and then each minor prophet (Osea 1551, Joel 1651, Amos 1663?, Abdias 1710?, Jonas 1719, Michaeas 1712?, Nahum 1181?, Habacuc 1810, Sophonias 1858, Aggaeus 1859, Zacharias 1874, Malachias 1959; Ordo digits garbled) as separate lines; the Elenchus does not give them columns so they are one entry, not parts. Enarratio in Oseam head body line 118508 col ~1550-1551."
+  }
+ ],
+ "problems": [
+  "Elenchus lists six items, all Theodoret; PG 81 is essentially ONE author's set of Old Testament commentaries (one author, six commentaries, no other works).",
+  "Ordo rerum lists, without Elenchus entry, editorial front matter: Praefatio, Testimonia de Theodoreti commentariis in Vetus Testamentum (col 15?), Sirmondiani et novae editionis ordo (col 19); not entered per brief. They sit in cols ~9-26 before the Canticum.",
+  "Ordo lists each of the twelve minor prophets with columns (OCR digits garbled: 1551,1651,16635,1:10,1719,1712,1181,1810,1858,1859,1874,1959); not made parts because Elenchus gives no columns for them. Could be added as ordo-only parts later.",
+  "Jeremiah entry in body also contains Baruch and Threni (running head IN THREN. JEREM. CAP. IV at col ~805); Elenchus gives them no separate entries.",
+  "pg-colfind col map lags in places (Jeremiah head at line 35937 was reported ~499); bodyCol confirmed by running head and chain anchors.",
+  "Isaiah/Ezekiel/Daniel/XII bodyLine are the first head line seen; not each individually read at plate level."
+ ]
+}

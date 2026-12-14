@@ -1,0 +1,137 @@
+{
+  "volume": 80,
+  "source": "archive.org patrologia-volumes 080_djvu.txt",
+  "listSource": "elenchus",
+  "elenchusLines": "478-520 (front Elenchus, prints NO columns); columns taken from the closing 'ORDO RERUM' at lines 157186-157546 (pg-colfind --ordo cannot find it)",
+  "colMap": "cols 16–1998 (pg-colfind --stats; some anchors garbled)",
+  "entries": [
+    {
+      "author": "THEODORETUS, CYRENSIS EPISCOPUS",
+      "title": "Joannis Ludovici Schulzii Praefatio in omnia Theodoreti opera",
+      "kind": "editorial",
+      "elenchusCol": "",
+      "bodyCol": 23,
+      "bodyLine": 1343,
+      "colStatus": "body-only",
+      "greek": "latin-only",
+      "note": "Body head 'PRAEFATIO AD LECTOREM' (line 1343, preceded by Schulze's Epistola nuncupatoria at ~col 21-24, signed J. Lud. Schulze, Halae 1768); sits on page 23|24 (page header '23 PRAEFATIO AD LECTOREM 24'), so the head may be in col 24. The Ordo's detached number block (9, 21, 25, 29) cannot be aligned with its titles; not guessed. Runs to ~col 28; Sirmondi's Praefatio follows (~27-28)."
+    },
+    {
+      "author": "THEODORETUS, CYRENSIS EPISCOPUS",
+      "title": "Ejusdem dissertatio de vita et scriptis Theodoreti",
+      "kind": "editorial",
+      "elenchusCol": "",
+      "bodyCol": 35,
+      "bodyLine": 1888,
+      "colStatus": "agree",
+      "greek": "latin-only",
+      "note": "Elenchus prints no column; Ordo gives 35; body head 'DISSERTATIO DE VITA ET SCRIPTIS THEODORETI' on page 35|36. Greek appears only as quoted testimonia."
+    },
+    {
+      "author": "THEODORETUS, CYRENSIS EPISCOPUS",
+      "title": "Theodoreti Quaestiones in loca difficilia Scripturae sacrae (Quaestiones in Genesim, Exodum, Leviticum, Numeros, Deuteronomium, Josuam, Judices, Ruth, libros Regum, Paralipomena)",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 75,
+      "bodyLine": 5042,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "One collection; the Elenchus prints each book on its own line without columns, kept as parts from the Ordo. Collection title page ('BEATI THEODORETI ... IN LOCA DIFFICILIA SCRIPTURAE SACRAE QUAESTIONES SELECTAE', Greek 'TA APORA THS THEIAS GRAPHS KAT' EKLOGHN') at line 5042, bodyCol 75 INFERRED from line spacing back from the '80' page marker (line 5250), Praefatio (Prologos) line 5076; Genesis head 'EIS THN GENESIN / IN GENESIN' line 5167-5173 on page 77|78 (Ordo 77, agrees). Body-confirmed heads of other books (line, page): Exodus 17028 col 225; Leviticus 22839 col 298; Numbers 27213 col ~350; Deuteronomy 31313 col ~401; Joshua 35593 col ~437-438; Judges 37908 col ~485; Ruth 40664 col ~517; Regnorum 41357 col ~527, I Reg 41496 col ~529, II Reg 47107 col ~597, III Reg 52472 col ~667, IV Reg 58835 col 745; I Par 63477 col ~801; II Par 64787 col ~819. Parts below come from the Ordo and are NOT body-confirmed. Elenchus adds '(Accedunt variae lectiones et additamenta ex Catena Lipsiensi)'.",
+      "parts": [
+        {
+          "title": "Quaestiones in Genesin",
+          "ordoCol": "77",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Quaestiones in Exodum",
+          "ordoCol": "225",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Quaestiones in Leviticum",
+          "ordoCol": "298",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Quaestiones in Numeros",
+          "ordoCol": "350",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Quaestiones in Deuteronomium",
+          "ordoCol": "401",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Quaestiones in Josuam",
+          "ordoCol": "438",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Quaestiones in Judices",
+          "ordoCol": "485",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Quaestiones in Ruth",
+          "ordoCol": "517",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Quaestiones in libros Regnorum (general)",
+          "ordoCol": "not legible in OCR",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Quaestiones in librum I Regnorum",
+          "ordoCol": "not legible in OCR",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Quaestiones in librum II Regnorum",
+          "ordoCol": "not legible in OCR",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Quaestiones in librum III Regnorum",
+          "ordoCol": "not legible in OCR",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Quaestiones in librum IV Regnorum",
+          "ordoCol": "745",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Quaestiones in librum I Paralipomenon",
+          "ordoCol": "not legible in OCR",
+          "colStatus": "ordo-only"
+        },
+        {
+          "title": "Quaestiones in librum II Paralipomenon",
+          "ordoCol": "not legible in OCR",
+          "colStatus": "ordo-only"
+        }
+      ]
+    },
+    {
+      "author": "THEODORETUS, CYRENSIS EPISCOPUS",
+      "title": "Interpretatio in Psalmos",
+      "kind": "work",
+      "elenchusCol": "",
+      "bodyCol": 857,
+      "bodyLine": 67702,
+      "colStatus": "body-only",
+      "greek": "yes",
+      "note": "Ordo gives Praefatio 857 and Interpretatio in Psalmum primum 866; body head 'INTERPRETATIO IN PSALMOS' with page header '857 IN PSALMOS. PRAEFATIO 858'. Greek and Latin side by side. Runs to the end of the volume (Psalm 150, Index Psalmorum). Per-psalm columns not entered as parts: the Ordo prints them only for Psalms 1-24 and detached/unreadable for the rest."
+    }
+  ],
+  "problems": [
+    "The front Elenchus prints no columns at all (even for the Psalms); every entry is body-only, supported where possible by the Ordo.",
+    "pg-colfind --ordo does not find the closing Ordo in this volume (heading read 'ORDO HERUM'); read by hand at lines 157186-157546. Ordo's column numbers for Regnorum/Paralipomena books are not legible; parts marked 'not legible in OCR'.",
+    "Ordo-only editorial matter NOT entered: Notitia historica et litteraria (col 9), Epistola nuncupatoria Schulzii (21), Sirmondi Praefatio (~27-29), Veterum testimonia (~31), Ordo editionis Sirmondi, Index Psalmorum.",
+    "Volume is essentially TWO works: Quaestiones in loca difficilia (cols 77-856) and Interpretatio in Psalmos (cols 857-end) plus editorial front matter; not one work. The haiku hint (Psalms only) is incomplete.",
+    "Some pg-colfind col anchors are off (e.g. 'QUAEST. IN DEUT. CAP. XXVIII' mapped to 437, which collides with Joshua at 437-438); the bodyCol values for the books come from the Ordo, checked against nearby page markers."
+  ]
+}

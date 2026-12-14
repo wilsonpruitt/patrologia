@@ -1,0 +1,48 @@
+{
+  "volume": 67,
+  "source": "archive.org patrologia-volumes 067_djvu.txt",
+  "listSource": "elenchus",
+  "elenchusLines": "376-391",
+  "colMap": "cols 16–1725 (pg-colfind --stats)",
+  "entries": [
+    {
+      "note": "Greek title block (line 1497-1514, \"Σωκράτους Σχολαστικοῦ Ἐκκλησιαστικὴ Ἱστορία\" / \"SOCRATIS SCHOLASTICI HISTORIA ECCLESIASTICA, H. VALESIO INTERPRETE\") sits on the page after the \"27 ... 28\" running head (line 1322), i.e. page 29/30; Ordo gives 30 and Liber I at 34. Greek with Valesius Latin and footnote Annotationes. Seven books; chapters listed in Ordo, no parts.",
+      "author": "SOCRATES",
+      "title": "Historia ecclesiastica",
+      "kind": "work",
+      "elenchusCol": "30",
+      "bodyCol": 30,
+      "bodyLine": 1504,
+      "colStatus": "agree",
+      "greek": "yes"
+    },
+    {
+      "note": "Title block \"ΕΡΜΕΙΟΥ ΣΩΖΟΜΕΝΟΥ ΕΚΚΛΗΣΙΑΣΤΙΚΗ ΙΣΤΟΡΙΑ / HERMIAE SOZOMENI ECCLESIASTICA HISTORIA, HENRICO VALESIO INTERPRETE\" at line 68051; page chain 842 (line 67953) then 845 (68117). Nine books.",
+      "author": "SOZOMENUS",
+      "title": "Historia ecclesiastica",
+      "kind": "work",
+      "elenchusCol": "843",
+      "bodyCol": 843,
+      "bodyLine": 68051,
+      "colStatus": "agree",
+      "greek": "yes"
+    },
+    {
+      "note": "Elenchus \"1131\" is garbled: col 1131 falls inside Sozomen Book IV. OCR shows title \"HENRICI VALESII OBSERVATIONUM IN HISTORIAS SOCRATIS ET SOZOMENI ECCLESIASTICAS\" at line 128948 after the end of Sozomen Book IX (page 1629/1630) and a \"1632\" page number just above it; Ordo reads \"1651\" for the same head (garble of 1631). Latin only (Greek quotations).",
+      "author": "HENRICUS VALESIUS",
+      "title": "Observationes in Historias ecclesiasticas Socratis et Sozomeni",
+      "kind": "editorial",
+      "elenchusCol": "1131",
+      "bodyCol": 1631,
+      "bodyLine": 128948,
+      "colStatus": "elenchus-garbled",
+      "greek": "latin-only"
+    }
+  ],
+  "problems": [
+    "The auto-cut elenchus/067.txt is correct (Socrates 30, Sozomen 843, Valesius 1131) but runs on into Valesius' dedicatory epistle.",
+    "Elenchus \"1131\" for the Observationes is garbled (body and Ordo say ~1631).",
+    "Ordo-only editorial matter not entered: Epistola Valesii nuncupatoria (9), Praefatio lectori (14), De vita et scriptis Socratis et Sozomeni, Variae lectiones ad Socratem and ad Sozomenum, Index analyticus, Index auctorum, Index ad Valesii notas, Index ad notas variorum. Valesius' Annotationes and the Variorum notes stand at the foot of every page of the two histories and are not separate items.",
+    "bodyCol 30 for Socrates is inferred from the page chain (27/28 at line 1322, then the title page) and the Ordo; no printed number on that page was read."
+  ]
+}

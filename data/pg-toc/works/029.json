@@ -1,0 +1,191 @@
+{
+ "volume": 29,
+ "source": "archive.org patrologia-volumes 029_djvu.txt",
+ "listSource": "elenchus",
+ "elenchusLines": "247-261 (front Elenchus, three items, no columns)",
+ "colMap": "cols 7-779 (pg-colfind --stats); cols below 7 not mapped",
+ "entries": [
+  {
+   "author": "S. BASILIUS CAESARIENSIS EPISCOPUS",
+   "title": "Homiliae in Hexaemeron",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 3,
+   "bodyLine": 59398,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus prints no columns. Title block 'HOMILIAE IX IN HEXAEMERON' (line 59398) sits on the page before the OCR's page 5/6 (line 59496 'HOMILIA I IN HEXAEMERON'), after the Monitum page whose signature is '1' (line 59378); so cols 3/4. The OCR printed no number there and pg-colfind's map begins at col 7, so bodyCol 3 is inferred by counting from 5/6, not read. Ordo's col for Homilia I lost to garble. Preceded by Prolegomena/Monitum ad Homilias in Hexaemeron (editorial, not in Elenchus).",
+   "parts": [
+    {
+     "title": "Homilia I. In principio fecit Deus caelum et terram",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia II. De eo quod invisibilis erat terra et incomposita",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia III. De firmamento",
+     "ordoCol": "51",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia IV. De aquarum congregatione",
+     "ordoCol": "18",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia V. De germinatione terrae",
+     "ordoCol": "91",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia VI. De generatione luminarium",
+     "ordoCol": "118",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia VII. De reptilibus",
+     "ordoCol": "147",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia VIII. De volatilibus et aquaticis",
+     "ordoCol": "163",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia IX. De terrestribus",
+     "ordoCol": "187",
+     "colStatus": "ordo-only"
+    }
+   ]
+  },
+  {
+   "author": "S. BASILIUS CAESARIENSIS EPISCOPUS",
+   "title": "Homiliae in Psalmos",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 209,
+   "bodyLine": 75298,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus prints no columns. Greek+Latin head of Homilia in psalmum primum on page 209/210 (running head line 75244). Monitum ad Homilias in Psalmos (editorial) precedes it at col ~205 (Ordo '201'). Parts from Ordo as read, unconfirmed.",
+   "parts": [
+    {
+     "title": "Homilia in psalmum primum",
+     "ordoCol": "210",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia in psalmum VII",
+     "ordoCol": "221",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia in psalmum XIV",
+     "ordoCol": "250",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia in psalmum XXVIII",
+     "ordoCol": "279",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia in psalmum XXIX",
+     "ordoCol": "$06",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia in psalmum XXXII",
+     "ordoCol": "525",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia in psalmum XXXIII",
+     "ordoCol": "$50",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia in psalmum XLIV",
+     "ordoCol": "581",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia in psalmum XLV",
+     "ordoCol": "415",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia in psalmum XLVIII",
+     "ordoCol": "451",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia in psalmum LIX",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia in psalmum LXI",
+     "ordoCol": "410",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Homilia in psalmum CXIV",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    }
+   ]
+  },
+  {
+   "author": "S. BASILIUS CAESARIENSIS EPISCOPUS",
+   "title": "Contra Eunomium libri quinque",
+   "kind": "work",
+   "elenchusCol": "",
+   "bodyCol": 497,
+   "bodyLine": 97611,
+   "colStatus": "body-only",
+   "greek": "yes",
+   "note": "Elenchus prints no columns. Greek head (ANATPEPTIKOS ... EUNOMIOU) on page 497/498 (running head line 97584 'ADVERSUS EUNOMIUM LIB. I'). Monitum ad opus sequens (editorial) precedes at col 495. Ordo gives Liber primus 498. Parts from Ordo as read, unconfirmed.",
+   "parts": [
+    {
+     "title": "Liber primus",
+     "ordoCol": "498",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Liber II. De Filio",
+     "ordoCol": "514",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Liber III. De Spiritu sancto",
+     "ordoCol": "654",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Liber IV. Circa ea quae ex adverso proferuntur de Filio",
+     "ordoCol": "672",
+     "colStatus": "ordo-only"
+    },
+    {
+     "title": "Liber V. De Spiritu sancto, quod non sit creatura",
+     "ordoCol": "",
+     "colStatus": "ordo-only"
+    }
+   ]
+  }
+ ],
+ "problems": [
+  "Volume is Basil of Caesarea, Opera omnia tom. I: three works (Hexaemeron, Psalms homilies, Contra Eunomium); one author, not a single work.",
+  "Elenchus prints no columns at all; all three columns are body-only.",
+  "Hexaemeron bodyCol 3 is inferred from page sequence (cols 5/6 and 7/8 are read in OCR; the page before is the title page), not read from a printed number.",
+  "Editorial matter in volume not listed in Elenchus and not entered: Vita S. Basilii by Maran (Prolegomena, pre-col-1 pagination), Praefatio, Monitum ad Homilias in Hexaemeron/in Psalmos/ad opus sequens, Elenchus veterum librorum, indices.",
+  "Ordo columns heavily garbled (e.g. '$06', '$50', '581' for Psalm XLIV); parts recorded exactly as read and are unconfirmed in body.",
+  "Whether Ordo lists 'Homilia in psalmum LIX' and 'CXIV' columns: not readable."
+ ]
+}
