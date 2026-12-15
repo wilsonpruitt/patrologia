@@ -1174,10 +1174,12 @@ explains the two counts. The stint never renumbers either.
   under the plate gate.
 
 ### LS10. The plate, the TEI and the misprints
-PL 196 exists in more than one printing (R2 of `translate/victorine-a/RUN.md`), and in the piloted pages our one scan
-prints five words the TEI does not (*Penetra*, *pluvit*, *imtepuit*, *Jordana*, *Haec qui*), each a misprint and each
-right in the TEI. **Where the plate's word is a misprint and the TEI's word construes, the TEI stands, with a crux and
-no `[sic:]`.** Where the plate is clean and differs, patch the TEI. A line that will not rhyme or will not count is a
+Amended by the A7 setup (ruling W2, `translate/victorine-a7/RUN.md`): **the three complete copies of PL 196 are ONE printing**
+(same line breaks, same misprints), so tier A's "two printings" ruling R2 does not apply here. In the piloted pages the plate
+prints five words the TEI corrects (*Penetra*, *pluvit*, *imtepuit*, *Jordana*, *Haec qui*). A misprint in every copy is
+Migne's type: **patch the TEI to the plate, and fire the marker R5 gives** (`[sic:]` for a non-word or a word with no
+grammatical slot, `[cj:]` for a real word that misleads), each only after a 600 dpi read on two copies. Where the plate is
+clean and differs, patch the TEI. A line that will not rhyme or will not count is a
 lead to look at the plate, never a licence to emend (LV8). Nothing stands on one witness: the run finds a second copy
 of PL 196 cols 1423–1534 before any `[sic:]` is fired, and the right column of every recto is clipped at the gutter
 in ours.
