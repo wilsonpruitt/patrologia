@@ -189,3 +189,10 @@ plate defect, recorded, no action.
   banner rows (unresolvable labels such as "1529 (prosa XXXV)"): cosmetic, predate integration, fixed before ship if preflight reads it.
   Coordinator: H2-4 was already applied (0015 reads "most illustrious man"); XXVI:25 *victute* note → "virtue and help" (+ cruces-S3);
   VIII:53 row keeps the plate's `…` (S1-2 crux).
+- 2026-12-15: **BLIND READS DONE** (A, B, C, Opus, full work each, three orders). Serious: XXIV 31–33 negation scope under *nescit*
+  (B, C); V:25 pleonastic *ne* doubled (A, B); VI:1 *quam Sabbatum … sequitur* subject/object reversed (A); XXVI 157 infinitives hung on
+  the wrong verb (B); XXII 67–68 agency (C); XXVI:29 *Deum suum* = their (false) god (C); XVII 37–38 referent (C); *dignos … munere*,
+  *luctum*, *fomentum*, *praematura* (A, C split). Silent repairs in notes: all logged (N1). Fixers F1 (0000–0008 + 11328) and F2
+  (0009–0017) launched, `BLIND-FIXES-BRIEF.md`.
+  ⚑ For Wilson after ship: N1 means a corrected misprint INSIDE a Clichtove note shows no marker on the page (the evidence is on the
+  cruces page). Showing it needs nested-marker support in ~12 corpus-wide parsers: a separate, small engineering job.
