@@ -1,0 +1,167 @@
+{
+ "_note": "Stint-scoped plate-read record for 11514 (stint S4, victorine-a7), chunks 0014-0017, cols 1512B-1534A. MERGE INTO data/plate-reads.json under works.11514. Every page read in full on u0 (300 dpi; corners first; page 776 right column only, S3 holds the full read). cur zoomed at divergences; s262 used to class every divergence. One marker fired in the English: [sic: *Nestra*] at XXXVI 66 (col 1534A). Five markers owed inside [nt:] are held (N1): see cruces-S4.md.",
+ "11514": {
+  "series": "pl",
+  "volume": 196,
+  "scan": "raw/scans/pl196/w-u0196/patrologiaecursu0196mign.pdf (u0, the plate), 300 dpi",
+  "page_map": "u0 PDF page = cur page + 2; cur/ours PDF page = (odd column + 41)/2; corners read first on every page: p777=1513/1514 ... p787=1533/1534 (all as mapped; u0 779-789)",
+  "second_witness": "cur raw/scans/pl196/w-cur196mign/patrologiaecur196mign.pdf (777-787 corners; 777, 779, 785 zoomed at divergences). s262 raw/scans/pl196/w-s262/patrologiaecurs262unkngoog.pdf read as the corrected printing (pdf p = cur+75: 851=1511/12 ... 862=1533/34; corners read; running head JOSCELINUS on 862, cur 787 JOSCEDINUS).",
+  "reads": [
+   {
+    "page": 776,
+    "cols": [
+     "1512"
+    ],
+    "from": "1512B",
+    "to": "1512B",
+    "depth": "full",
+    "date": "2026-12-15",
+    "corners_checked": true,
+    "found": "Right column only (u0 p778): XXIX head and intro opening, *sextum.* (prep) confirmed. S3 recorded this page in full; re-read here for the chunk 0014 boundary."
+   },
+   {
+    "page": 777,
+    "cols": [
+     "1513",
+     "1514"
+    ],
+    "from": "1513A",
+    "to": "1514B",
+    "depth": "full",
+    "date": "2026-12-15",
+    "corners_checked": true,
+    "found": "XXIX intro end, verse 1–34 and notes XXIX:1-2, 12-13, 18, 24 agree with the Latin twin. XXIX intro plate *et quam* omits *ad* (s262 p852 *et ad quam* = TEI): class 1, crux. XXIX 34 no point (prep) confirmed. Note oddities *quoniam pacto*, *solvens* (s262 corrects). Second copy cur (zoom)."
+   },
+   {
+    "page": 778,
+    "cols": [
+     "1515",
+     "1516"
+    ],
+    "from": "1515A",
+    "to": "1516C",
+    "depth": "full",
+    "date": "2026-12-15",
+    "corners_checked": true,
+    "found": "XXIX 40–end, note XXIX:40-41; XXX head, intro (*bovem et vitulum*, = s262 p853), verse 1–40 and notes XXX:3, 5, 22-23, 25, 33, 37-38 agree. XXX 28 *Quam* (s262 *Quem*): class 1. XXX 21 *Matthaeus*, 30 *Scriptura,* (prep) confirmed. Numeral 40 printed 40."
+   },
+   {
+    "page": 779,
+    "cols": [
+     "1517",
+     "1518"
+    ],
+    "from": "1517A",
+    "to": "1518C",
+    "depth": "full",
+    "date": "2026-12-15",
+    "corners_checked": true,
+    "found": "XXX 41–end, notes XXX:45, 50, 57 agree; XXX 63 plate *vivi.* with a point (cur p779 zoomed; s262 p854 none): class 3, PENDING B1. XXXI head (no stop, prep) and intro, verse 1–22, note XXXI:13 agree."
+   },
+   {
+    "page": 780,
+    "cols": [
+     "1519",
+     "1520"
+    ],
+    "from": "1519A",
+    "to": "1520B",
+    "depth": "full",
+    "date": "2026-12-15",
+    "corners_checked": true,
+    "found": "XXXI 23–end, notes XXXI:33, 45-46, 50-51, 55 agree. XXXI 20 *coelis,*, 57 *coelestium.* (prep) confirmed. XXXI 65 *Angelique* (s262 p855 *Angelisque*): class 1. XXXII head, intro start: *paschalti* (s262 *paschali*): class 1."
+   },
+   {
+    "page": 781,
+    "cols": [
+     "1521",
+     "1522"
+    ],
+    "from": "1521A",
+    "to": "1522C",
+    "depth": "full",
+    "date": "2026-12-15",
+    "corners_checked": true,
+    "found": "XXXII intro end, verse 1–48 and notes XXXII:1, 13, 24, 32, 49 agree. XXXII 28 *spurcitia.* (prep) confirmed. Note *Ad hujus* (s262 *Ab*), *tanquam filius* (both printings)."
+   },
+   {
+    "page": 782,
+    "cols": [
+     "1523",
+     "1524"
+    ],
+    "from": "1523A",
+    "to": "1524C",
+    "depth": "full",
+    "date": "2026-12-15",
+    "corners_checked": true,
+    "found": "XXXII 49–end, notes XXXII:64, 68 agree; XXXIII head, intro (*terminatique*: class 1, TEI stands; *ordinant* both printings; *prosa* prep confirmed), verse 1–20, notes XXXIII:1, 9, 13 agree."
+   },
+   {
+    "page": 783,
+    "cols": [
+     "1525",
+     "1526"
+    ],
+    "from": "1525A",
+    "to": "1526B",
+    "depth": "full",
+    "date": "2026-12-15",
+    "corners_checked": true,
+    "found": "XXXIII 21–end and notes XXXIII:26-27, 39, 40, 46, 49 agree (note *Setbim*, *protecto*, *Et ergo*). XXXIV head and intro start; *objiciens,* (prep) confirmed."
+   },
+   {
+    "page": 784,
+    "cols": [
+     "1527",
+     "1528"
+    ],
+    "from": "1527A",
+    "to": "1528B",
+    "depth": "full",
+    "date": "2026-12-15",
+    "corners_checked": true,
+    "found": "XXXIV intro end, verse 1–34, notes XXXIV:6, 9, 13, 18, 32 agree. XXXIV 6 *succurat* (T8-2 settled). 18 *gaudium.*, 21 *civitas,*, 34–35 (prep) confirmed."
+   },
+   {
+    "page": 785,
+    "cols": [
+     "1529",
+     "1530"
+    ],
+    "from": "1529A",
+    "to": "1530C",
+    "depth": "full",
+    "date": "2026-12-15",
+    "corners_checked": true,
+    "found": "XXXIV 35–end and notes XXXIV:39, 41 agree; XXXIV 44 point (T8-3 settled). XXXV head, intro (eye-skip T8-1, *factum*, *edisserunt*: settled), verse 1–37, notes XXXV:6, 19 agree. XXXV 19 plate *etiam.* with a point (cur p785 zoomed; s262 p860 none): class 3, PENDING B2. XXXV 27 *Sicque* (prep) confirmed. Numeral slip at line 29 (T8-4)."
+   },
+   {
+    "page": 786,
+    "cols": [
+     "1531",
+     "1532"
+    ],
+    "from": "1531A",
+    "to": "1532C",
+    "depth": "full",
+    "date": "2026-12-15",
+    "corners_checked": true,
+    "found": "XXXV 38–end, notes XXXV:39-40, 45 agree; XXXVI head, intro, verse 1–55, notes XXXVI:8-9, 31 agree. XXXVI 52 *cædit* (u0 p788 and s262 p861 zoomed: both printings, construes)."
+   },
+   {
+    "page": 787,
+    "cols": [
+     "1533",
+     "1534"
+    ],
+    "from": "1533A",
+    "to": "1534A",
+    "depth": "full",
+    "date": "2026-12-15",
+    "corners_checked": true,
+    "found": "XXXVI 56–72 and notes XXXVI:56, 67 agree. XXXVI 62 *sanat*, 64 *ungentum* (prep), 66 *Nestra* (all four copies: `[sic:]` fired), 67 *videat.* (prep) confirmed. The work ends at the rule after XXXVI:67; below it, Joscelinus (not ours). Numerals 65 on line 64 and 70 on line 71 as T8 reported."
+   }
+  ]
+ }
+}

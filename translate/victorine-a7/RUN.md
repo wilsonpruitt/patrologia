@@ -160,3 +160,9 @@ plate defect, recorded, no action.
   translates s262's full words and the crux names them (a negation they bring is explained there). **S1-2** VIII:53 *sanctificat* (s262):
   accepted, crux. **S1-3** revert T1-4 *creberrima.* (s262 corrects; plate-only). Prep's *Fide duo*, *liquore.* stand. **S1-4**
   *Clarae Valles* "the Bright Valleys" in the verse, "Clairvaux" in the prose note: accepted (G1).
+- 2026-12-15: **S4 DONE** (0014–0017, XXIX–XXXVI): 49 `[nt:]` = 49 `[cl:]`, verify clean; marker `[sic: *Nestra*]` XXXVI 66; 11 MISPRINTS
+  rows classed (+ XXIX intro *ad* omission, class 1); patches B1 XXX 63 *vivi.*, B2 XXXV 19 *etiam.*; 5 note markers held (N1).
+  **ALL FOUR STINTS DONE: 268 `[nt:]` = 268 `[cl:]`.** Verify fails only on 0001/0003, which clear with S1's patches.
+  ⚑ S4's "both printings" for XXXIII:9 *videndi* and XXXIII:46 *Setbim* rests on s262's OCR line: in notes no marker fires anyway
+  (N1), so the crux says "s262 by its OCR text only" unless a blind reader zooms it.
+- 2026-12-15: `TERMS-RULING.md` written; harmonisers H1 (0000–0008 + 11328) and H2 (0009–0017) launched, Opus, `HARMONISE-BRIEF.md`.

@@ -116,3 +116,5 @@ The TEI introductions carry **no Greek or Hebrew script** (checked on all 36). Q
 XXVII, XXXV), Ambrose (XVI), Athanasius (XI), Baptista Mantuanus (XXXII, XXXVI), Ezekiel (the four living creatures, XXIX–XXXIII region). The commentary
 (not yet transcribed) contains the same plus Virgil (a hexameter set off with its locator on p786), Scripture with references in parentheses, and
 occasional Greek/Hebrew words (one *Graece* seen in the OCR at p745): see TRANSCRIPTION-PLAN.md steps 6 and 8.
+| theoria | theoria | S4; Clichtove glosses it as the Greek name of *contemplatio* (TERMS-RULING) |
+| pietas | loving-kindness (divine/saintly) / piety (human devotion) | TERMS-RULING; never "pity" |
