@@ -24,7 +24,7 @@
 ## VERSE
 
 ### XXIX (chunk 0014)
-- **11–15** *Tu properantis / Contra Maxentium, // Tu praeliantis / Juxta Danubium / Constantini gloria*: the genitives hang on *Constantini gloria*. "Thou, of him who hastened … Thou, of him who fought / Beside the Danube / Constantine's glory." The note lemma follows the row: "Thou, of him who fought beside the Danube."
+- **11–15** *Tu properantis / Contra Maxentium, // Tu praeliantis / Juxta Danubium / Constantini gloria*: the genitives hang on *Constantini gloria*. "Thou of him who hastened … Thou of him who fought / Beside the Danube / Constantine's glory." (No comma after *Thou*: the plate has none.) The note lemma follows the row: "Thou of him who fought beside the Danube."
 - **18** *Chosroe* as printed (GLOSSARY): "Profane Chosroe." *cum filio* "with his son" (his = Heraclius's or Chosroe's, as ambiguous as the Latin).
 - **19–21** "In this saving / Wood to glory / Befits the Christian." Rows kept.
 - **22–23** *Crucis longum, latum, / Sublime, profundum*: no point after *profundum* on the plate, none in the English.
@@ -66,7 +66,7 @@
 - **15** *Digni sunt memoria* (no point on the plate): none in the English.
 - **28** *spurcitia.* (prep patch, confirmed at u0 p783).
 - **32–33** *Sed vicit diabolum / Fides Dionysii.*: the English turns it passive to keep the rows: "But the devil was conquered by / The faith of Dionysius."
-- **41** "These things heard, there grows mad, / Merciless Domitian," (plate commas kept).
+- **41** "Hearing these things grows mad, / Merciless Domitian," (the plate's line-end comma kept; no point inside the row).
 - **44–46** *Qui pastorem … / Trahat ad supplicium.*: relative of purpose, "Who … / Should drag to punishment."
 - **47–49** *poenae.* and *catenae.* stand. ⚑ *ferreum.*: the plate's full stop falls between the objects *Catastam, lectum ferreum* and their verb *vincit* (50). It is weighted as a comma (LS5): "Catasta, iron bed,". The XXXII:49 lemma keeps the stop.
 - **49, 54** *catasta*, *ergastulum*: kept as words in the verse, because Clichtove's note defines both terms (TERMS).
@@ -77,7 +77,7 @@
 - **1** see NOTES (the variant *Plausu chorus laetabundo*).
 - **17–19** *Quod praesignat in propheta / Forma pictus sub discreta / Vultus animalium.*: "Which presignifies in the prophet / Painted under a distinct form / The countenance of the living creatures."
 - **21–22** *Natum*: "The one born before the ages".
-- **26–28** *Est leonis rugientis / Marco vultus, resurgentis / Quo claret potentia.*: "Of a roaring lion is / Mark's countenance, of the rising one / By which shines out the power." The lemma follows rows 27–28.
+- **26–28** *Est leonis rugientis / Marco vultus, resurgentis / Quo claret potentia.*: "Of a roaring lion is / Mark's countenance, of the rising one / By which is bright the power." (*claret* "is bright", G1.) The lemma follows rows 27–28.
 - **39–40** *Nova Christus hostia* and *vetus observantia*: as Clichtove ruled in XXXIII:39 (he printed the corrected reading himself).
 - **47–49** *His quadrigis deportatur / Mundo Deus, sublimatur / Istis arca vectibus.*: the plate's comma after *Deus* is kept: "To the world God, is raised aloft / By these poles the ark."
 - **55** *Deo junctus homini*: "Joined to God the man." (*homini* in apposition).
@@ -163,7 +163,7 @@ s262 readings in this table are from the OCR line of the page named (not zoomed)
 - **XXXII:13** *et tanquam filius in iis quae Dei sunt direxit* (both, s262 p856 *filius*): singular where the sense wants *filios*. Rendered literally, "directed them as a son", because it construes (a son's way of directing?) and the reader can see it. No marker.
 - **XXXII:24** *studio ac opera vera fidei splendorem* (plate; s262 p856 *vera* at the line end, ending not certain): "the true faith". *nihil habet antiquius*: the idiom (*antiquius habere* = to hold dearer) rendered "holds nothing dearer".
 - **XXXII:24** *florentissimum, studiorum gymnasium* (stray comma): carried ("a most flourishing, gymnasium of studies").
-- **XXXIII:9** ⚑ *cautelam bene videndi* (plate; **s262 p857 OCR line the same**): sense *vivendi* (the clause continues *declinandique a malo, et faciendi bonum*, Ps 33:15). Rendered "the safeguard of living well". It would be an R5 `[cj:]` (a real word that misleads), so it is held, listed below.
+- **XXXIII:9** ⚑ *cautelam bene videndi* (plate; **s262 p857 OCR line the same**): sense *vivendi* (the clause continues *declinandique a malo, et faciendi bonum*, Ps 33:15). Rendered "the caution of living well" (*cautela* "caution", as XXXIII 12; "safeguard" is *tutela*). It would be an R5 `[cj:]` (a real word that misleads), so it is held, listed below.
 - **XXXIII:39** *Et ergo castigandus est* (s262 p858 OCR line the same): "And therefore". *cumque contextum … dijudicavi*: read as *eumque*, "and I judged that composition".
 - **XXXIII:46** *de lignis Setbim* (s262 p858 OCR line *Setbim*, both printings): rendered "setim wood" (Vulg. Ex 25:13 *setim*). It would be a `[sic:]` (a non-word), held, listed below. *duo in uno latere arcae, ut duo in altero*: *ut* carried as "as".
 - **XXXIV:18** *(Psal. X)* leaves the outer parenthesis unclosed: carried.
@@ -204,8 +204,8 @@ The 11 MISPRINTS.tsv rows of the range, each with its s262 reading, class and ac
 
 **New, not in MISPRINTS.tsv** (found at this read):
 - **XXIX intro** *quam* without *ad* (plate) / *ad quam* (s262 p852): class 1, TEI stands, crux.
-- **XXX 63** *vivi.* point (plate) / *vivi* (s262 p854): class 3, patch (PENDING B1).
-- **XXXV 19** *etiam.* point (plate) / *etiam* (s262 p860): class 3, patch (PENDING B2).
+- **XXX 63** *vivi.* point (plate) / *vivi* (s262 p854): class 3, TEI patched to the plate at integration.
+- **XXXV 19** *etiam.* point (plate) / *etiam* (s262 p860): class 3, TEI patched to the plate at integration.
 - **XXXVI 52** *cædit* in both printings: a possible *cedit*. It construes; no class question. Recorded in VERSE.
 
 ## VULGATE
@@ -296,7 +296,7 @@ Grepped in `sources/pl/tei/` (5,276 files).
 - praeconium "proclamation"; laetitia "gladness" / laetor "be glad"; gaudium "joy"; clarus / claritas "bright" / "brightness" (XXXI:50-51, XXXVI 13–14); praemium "reward"; jugis "unceasing" (also *jugiter* "unceasingly"); figura "figure", praesignare "presignify".
 - ⚑ ***theoria*** (XXXI 34, 37; XXXI:33 note): kept as "theoria" in the verse, not "contemplation", because Clichtove's note glosses *contemplatio* as "called by a Greek name *theoria*". The glossary has no entry. Proposed: theoria = "theoria".
 - ⚑ ***catasta*, *ergastulum*** (XXXII 49, 54; note XXXII:49): kept as words, since the note defines them. No glossary entry.
-- ⚑ ***militia*** XXXII 63 "the heavenly host", XXXV 43 "the heavenly soldiery", XXXV 14 *spernens militiam* "spurning soldiering". Three different contexts, so LS4 does not bind across proses, but a reviewer may want one word.
+- ⚑ ***militia*** XXXII 63 "the heavenly host", XXXV 43 "the heavenly host", XXXV 14 *spernens militiam* "spurning military service" (and XXXIV:9 Job 7:1, "is a military service"), per TERMS-RULING (*militia caelestis* host; *militia* otherwise military service).
 - ⚑ ***doctrina***: XXX 69, 115 "doctrine(s)"; XXXVI 61 *Doctos vinceret doctrina* "Conquered the learned by learning" (the play on *doctos* needs "learning"). Different proses.
 - *immolatio* / *immolatus* "immolation" / "immolated" (XXX:50, XXXIII:39), kept apart from *sacrificatur* "is sacrificed" (XXX 52).
 - *mores* "ways" (XXXVI 15, 17).

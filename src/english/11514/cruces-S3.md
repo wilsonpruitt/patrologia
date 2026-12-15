@@ -32,7 +32,7 @@
   - Prep patched the TEI to the plate (*virorum*). Under R2 it is a plate-only misprint:
     - *virorum* ("of men") gives *nocuit* no object;
     - Clichtove's own XIX:19 note says *nocuit* here takes an ACCUSATIVE, which is *virorem*.
-  - So the TEI's *virorem* should stand: **revert** (PENDING row C1). The English renders *virorem*: "Nor harmed its greenness". The Latin column now shows *virorum* (not edited by me).
+  - So the TEI's *virorem* stands: the prep patch was **reverted** at integration. The English renders *virorem*: "Nor harmed its greenness"; the Latin twin reads *virorem*.
 - **XIX 36** plate *Germinaus*, s262 *Germinans*: class 1. TEI (*Germinans*) stands and is rendered "sprouts". Crux only.
 - **XIX 44** plate *Cujus nomen tristia,* (no comma after *nomen*; u0 and cur). s262 and TEI read *nomen, tristia,*.
   - Class 3 (plate clean, construes): patch row B2.
@@ -50,7 +50,7 @@
 - **XX 5** plate *Hostem rerum*, s262 *ferum*: class 1. TEI *ferum* rendered "fierce enemy".
 - **XX 31** ⚑ **plate *Non sunt nova sacramento*; s262 *sacrament[a]*** (p836, 600 dpi: final letter damaged, not *o*).
   - Prep patched the TEI to *sacramento*.
-  - With *sacramento*, *sunt nova* has no subject, so it is a plate-only misprint: **revert** to *sacramenta* (PENDING row C2).
+  - With *sacramento*, *sunt nova* has no subject, so it is a plate-only misprint: the prep patch was **reverted** at integration to *sacramenta*.
   - English "The sacraments are not new".
 - **XX 47** plate *lecytus*, s262 *lecythus*.
   - *lecytus* is an attested spelling, and Clichtove's own XX:43 note prints *lecytho* (both printings).
@@ -94,14 +94,14 @@
 - **XXIII 84–85** ⚑ RULING T6-1: **the plate exchanges the nouns** (*Vincla nostrae potestatis / Solvat vestrae pravitatis*; u0 p769, cur).
   - **s262 p844 prints *nostrae pravitatis / vestrae potestatis* = TEI.**
   - Class 1: TEI stands, crux only, no patch, no marker.
-  - English "The bonds of our depravity / Let your power's / Efficacious sentence loose."
+  - English "The bonds of our depravity / Let your might's / Efficacious sentence loose."
 - **XXIII 6–8** *Imo tota jucundetur: / Et jucundis occupetur / Laudibus Ecclesia*: "Church" comes up two rows to row 6 (LS1 limit). Rows 7–8 read "And be occupied with glad / Praises."
 - **XXIII 10 (row 12)** *Iidem, saga qui cortinae*: "The same, hangings who are curtains:".
 - **XXIII 55–57**: "nothing of discipline" keeps *nihil* at row 57.
 - **XXIII 60–62** *Vitae remediis / Obstant phrenetici, / Fatui, doctrinae*: "The remedies of life / The frenzied resist, / The fools, those of doctrine."
   - The ellipsis (*fatui [obstant remediis] doctrinae*) is carried, not filled.
 - **XXIII 69** *Nero fremit sceleratus*: "The wicked Nero rages:". The plate has no comma, so the adjective is made attributive rather than given a comma.
-- **XXIII 78** *Fert inversus poenam crucis*: "Bears inverted the penalty of the cross," (no points added).
+- **XXIII 78** *Fert inversus poenam crucis*: "Bears inverted the pain of the cross," (no points added; *poena* "pain", glossary).
 
 ### XXIV (chunk 0011)
 - **XXIV 5–7**: *Accusatus non negavit / Sed pulsatus resultavit*: "Accused he did not deny / But struck he resounded". No commas, because the plate has none.
@@ -250,8 +250,8 @@ The 18 MISPRINTS.tsv rows of the range, each with its s262 reading, class and ac
 | XXVIII | note 11 | *facta* | *falsa* (850) | 1 (note) | rendered "false"; **no `[cj:]`** (RULING T7-4: s262 corrects) |
 
 **New, not in MISPRINTS.tsv** (found at this read). Prep patches made without s262, now classed by it:
-- **XIX 21** *virorum* (plate) / *virorem* (s262) → class 1: **REVERT prep patch** (PENDING C1).
-- **XX 31** *sacramento* (plate) / *sacrament[a]* (s262) → class 1: **REVERT prep patch** (PENDING C2).
+- **XIX 21** *virorum* (plate) / *virorem* (s262) → class 1: prep patch **reverted** at integration.
+- **XX 31** *sacramento* (plate) / *sacrament[a]* (s262) → class 1: prep patch **reverted** at integration.
 - **XIX 44** punctuation, plate *nomen tristia,* vs TEI/s262 *nomen, tristia,* → class 3: patch (B2).
 - **XX 70** punctuation, plate *vale,* vs TEI/s262 *vale.* → class 3: patch (B4).
 
@@ -442,7 +442,7 @@ Recurring Latin → English as used in 0009–0013. ⚑ = clash with GLOSSARY.md
 | *odor* | odour | |
 | *fragrantia* | fragrance | |
 | *jugis / jugiter* | unceasing / unceasingly | |
-| *pietas* | pity (XIX 15 *Viscerosa pietate*, XXV 58 *mater pietatis*); "piety" in XXVIII:11 Ovid gloss and XX:30 *christianam pietatem* | ⚑ pity vs piety by context; not in GLOSSARY |
+| *pietas* | loving-kindness (XIX 15 *Viscerosa pietate*, "With tender loving-kindness"; XXV 57 *mater pietatis*, "Hail, mother of loving-kindness"); "piety" in XXVIII:11 Ovid gloss and XX:30 *christianam pietatem* | TERMS-RULING (conformed at harmonising, H2); loving-kindness vs piety by context |
 | *denarius* | penny | XXIII 21, as Douay; ⚑ not in GLOSSARY |
 | *triclinium* | triclinium (with "dining-room" in the note) | |
 | *torques* | torque | |

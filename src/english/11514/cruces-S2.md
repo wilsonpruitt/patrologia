@@ -22,14 +22,14 @@ Conventions used throughout (not repeated per item):
 
 ### X (chunk 0004)
 - **X 1–3** *Vi procedis ab utroque / Genitori, genitoque, / Pariter paraclete*: *Vi* and the datives *Genitori, genitoque*
-  are the plate's (u0, cur; s262 the same). Rendered as printed: "By power thou proceedest from both, / To the Begetter and the
+  are the plate's (u0, cur; s262 the same). Rendered as printed: "By force thou proceedest from both / To the Begetter and the
   Begotten, / Paraclete alike". The plate has no point after *Pariter* or *paraclete*, so the vocative takes none in English
   (LS5); "alike" is read with *paraclete* and the datives, which is the one construal that needs nothing supplied.
 - **X 17** ⚑ **plate *Te peccatum*, s262 *Tu peccatum*.** T3 classed *Te* as "TEI wrong, plate sound" and prep patched the TEI to
   *Te* (row X 17). Under R2 (W2 withdrawn) it is the other class: *Te* does not construe with *destruis* (2nd person, no
   object slot for a second accusative pronoun), and s262, the corrected printing, prints *Tu*. So it is a **plate-only
-  misprint: the TEI's *Tu* should stand, crux only.** The English renders *Tu*: "Thou destroyest". Filed as a REVERT
-  recommendation in `data/briefs/11514-PENDING-TEI-PATCHES-S2.md` (the Latin column now shows *Te*; not edited by me).
+  misprint: the TEI's *Tu* should stand, crux only.** The English renders *Tu*: "Thou destroyest". The prep patch
+  was REVERTED at integration: the Latin twin reads *Tu*, as the TEI.
 - **X 16** *Per te mundi sunt mundati*: the play *mundi / mundati* (world / made clean) is not manufactured (LS4): "Through thee
   those of the world are made clean". *munda* (29) "clean" keeps the stem.
 - **X 17–18**: *Destruis* comes up one row and *rubiginem* up one; *peccati* goes down one: "Thou destroyest sin and the rust / Of
@@ -108,8 +108,9 @@ Conventions used throughout (not repeated per item):
 - **XIII 34** ⚑ plate ***Huc Moyses a puella.*** (u0, cur, ours), **s262 *Hic Moyses*** (p826, right col.). T4 recorded *Huc* as
   plate text and prep patched the TEI to *Huc*. Under R2 this is a plate-only misprint that s262 corrects: the stanzas run
   *Hic … Hic … Hic* (37, 40, 43, 44, 46, 47, 49), and *Huc* ("hither") has no verb of motion. The English renders s262's
-  *Hic*: "Here Moses by a girl," and the plate's full stop is weighed as a comma (the sentence runs on through 36). Filed as
-  a **REVERT** recommendation (PENDING-S2 §C), with the caveat that *Huc* is a real word and the call is a judgment.
+  *Hic*: "Here Moses by a girl," and the plate's full stop is weighed as a comma (the sentence runs on through 36). The prep patch
+  was **REVERTED** at integration (the harmoniser judged that *Huc* does not construe, though it is a real word): the Latin twin
+  reads *Hic*, as the TEI.
   *Huc* at XIII 55 (*Huc venit austri regina*) is sound and untouched.
 - **XIII 41–42** *Ægyptios sub profunda / Obruens voragine.*: *Obruens* comes up one row: "Overwhelming the Egyptians beneath / The
   deep whirlpool."
@@ -178,7 +179,7 @@ Conventions used throughout (not repeated per item):
 - Numerals 5–75 exact (u0 p757–758; s262 p830–831). Keys XVI:4, 19, 48, 59, 65, 74 at their lines.
 - **XVI 1** *Animemur ad agonem :* stands as its own unit in the Latin file (blank line after it); carried so. On the plate
   (u0 p757 left col. foot) it and *Recolentes passionem* sit on two indent levels before the column break.
-- **XVI 5–6** *Respiremus ad odorem / Respersæ dulcedinis.*: "Let us breathe toward the fragrance / Of sweetness sprinkled."
+- **XVI 5–6** *Respiremus ad odorem / Respersæ dulcedinis.*: "Let us breathe toward the odour / Of sweetness sprinkled." (*odor* "odour", glossary)
 - **XVI 8–9**: *lustris* "lustres" (five-year spans: 2 × 5 + 3 = thirteen); rendered literally.
 - **XVI 11–12**: *Respuit* comes up one row ("But the virgin refuses to be bent / To his will.").
 - **XVI 15–16**: *integritas* comes up one row ("Wonderful the integrity / Of the virgin heart.").
@@ -203,7 +204,7 @@ Conventions used throughout (not repeated per item):
 - **XVII 5–6** *Et pugnantem admiremur / Christum in Vincentio.*: "And let us admire as he fights / Christ in Vincent." (the
   participle rendered as a clause; no point inside the line, as on the plate).
 - **XVII 10–12**: *Hic arcem diaconi, / Sub patris Valerii / Regebat imperio.*: rows kept ("He the citadel of the deacon, / Under father
-  Valerius's / Command governed.").
+  Valerius's / Dominion governed.").
 - **XVII 15** *Verbi dat officia* (no point on the plate, u0 p758 at 600 px; s262 p831 *officia.*): the sentence closes, so the English
   line ends with a full stop (LS5 crux).
 - **XVII 16–18** *Cujus linguam sermo rectus: / Duplex quoque simplex pectus / Exornat scientia.*: one verb (*exornat*) serves both
@@ -228,15 +229,15 @@ Conventions used throughout (not repeated per item):
 ### XVIII (chunk 0008)
 - Numerals 5–50 exact (u0 p760–761; s262 p833–834). Keys XVIII:7, 13, 18, 25, 31, 37, 52 at their lines.
 - **XVIII 2** ⚑ plate ***Triumphante pange melos*** = TEI; **s262 *Triumphale*** (p833). Rule R2(a): s262 corrects; translated
-  "Sing a triumphal melody", crux only, no marker. ⚑ The TEI's *Triumphante* is a PREP PATCH (T5) from the original
-  *Triumphale*: revert recommended, `11514-PENDING-TEI-PATCHES-S2.md` §C. (*Triumphante* barely construes, as an ablative
+  "Sing a triumphal melody", crux only, no marker. ⚑ *Triumphante* was a PREP PATCH (T5) from the TEI's original
+  *Triumphale*, REVERTED at integration: the Latin twin reads *Triumphale*. (*Triumphante* barely construes, as an ablative
   absolute with Paul understood from line 4; *Triumphale* agrees with *melos*.)
 - **XVIII 21–24**: *Mutat virus in pigmentum / Unda salutifera.*: "Changes poison into balm / The saving wave." (subject left in its row).
 - **XVIII 28–33**: the Latin twin runs six lines without a stanza break (*serie.* / *Verbum crucis*), and so does the English. On the
   plate line 31 *Verbum crucis protestatur :* is set flush with the continuation lines rather than indented as a stanza opening
   (u0 p760; s262 p833 indents it). Plate layout only; nothing.
 - **XVIII 32** ⚑ plate ***Causas crucis cruciatur*** = TEI; **s262 *Causa*** (p833). R2(a): translated "For the cause of the cross",
-  crux only. ⚑ The TEI's *Causas* is a PREP PATCH (T5) from the original *Causa*: revert recommended, §C.
+  crux only. ⚑ *Causas* was a PREP PATCH (T5) from the TEI's original *Causa*, REVERTED at integration: the Latin twin reads *Causa*.
 - **XVIII 35** *Et invicta constantia.*: "And unconquered his constancy." (verbless as printed).
 - **XVIII 47–48** *Quo docente fides crevit, / Paulum ense conficit.*: "By whose teaching the faith grew, / Paul he slays with the sword."
 - **XVIII 50** *Paulus, videt*: the plate's comma is carried ("Paul, sees"), as printed in all three copies and s262.
@@ -425,7 +426,7 @@ Conventions used throughout (not repeated per item):
 |---|---|---|---|---|
 | XI note XI:16 | *pœnitentia* | *pœnitentia* | Migne's type, both printings (real word that misleads) | by sense "power", no marker (N1); recorded here; no TEI patch |
 | XI note XI:29 | *e-* | *et* | plate-only misprint | "and", crux only; RULING T3-1's `[sic:]` NOT fired (its own condition: s262 corrects) |
-| (new) X 17 | *Te* | *Tu* | plate-only misprint | English "Thou"; REVERT of prep's patch recommended (PENDING-S2) |
+| (new) X 17 | *Te* | *Tu* | plate-only misprint | English "Thou"; prep's patch reverted at integration |
 | (new) XI:10 note | *Trinitatem* | *Trinitate* | plate-only misprint | s262's sense, crux only |
 | (new) XI:20-21 note | *» Ergo* | *« Ego* | plate-only misprint | "I", crux only; guillemets as plate |
 | (new) XI:38-39 note | *affectus* | *effectus* | plate-only misprint | "effects", crux only |
@@ -433,7 +434,7 @@ Conventions used throughout (not repeated per item):
 | XII 38 (0005) | *Hæc qui* | *Hæc quæ* (p824) | plate-only misprint | TEI *quae* stands; "She who"; crux only |
 | XIII 49 (0005) | *Varias* | *Varias* (p827) | Migne's type, both printings (no grammatical slot) | `[sic: *Varias*]`, "Uriah"; TEI = plate, no patch |
 | XIII 64 (0005) | *tecto* | *lecto* (p827) | plate-only misprint | TEI *lecto* stands; "bed"; crux only |
-| (new) XIII 34 | *Huc* | *Hic* (p826) | plate-only misprint (judgment: *Huc* is a word) | "Here"; REVERT of prep's patch recommended (PENDING-S2 §C) |
+| (new) XIII 34 | *Huc* | *Hic* (p826) | plate-only misprint (judgment: *Huc* is a word) | "Here"; prep's patch reverted at integration |
 | (new) XII:7 note | *tentionum*; no *et* before *regnat* | *tentationum*; *et regnat* (p823) | plate-only misprints | s262's sense, crux only |
 | (new) XII:57 note | *induitu* | *indultu* (p825) | plate-only misprint | "indulgence", crux only |
 | (new) XIII:70 note | *fortidudinem* | *fortitudinem* (p827) | plate-only misprint | "strength", crux only |
@@ -462,8 +463,8 @@ Conventions used throughout (not repeated per item):
 | (new) XVII 63 | *naturæ,* | *naturæ* (p832) | plate-only stray comma | nothing |
 | (new) XVII:54 note | *impetitus. Vincentius* | *impetitus Vincentius* (p832) | plate-only stray stop | s262's sentence; crux only |
 | XVII:57 key (0008) | Vers. 57 | Vers. 67 (p832) | plate-only key slip | `[nt:]` at line 67 (T3-3); crux |
-| (new) XVIII 2 | *Triumphante* | *Triumphale* (p833) | plate-only misprint (TEI = plate by prep patch T5) | R2(a): s262 translated; crux; §C revert |
-| XVIII 32 (0008) | *Causas* | *Causa* (p833) | plate-only misprint (TEI = plate by prep patch T5) | R2(a): crux; §C revert |
+| (new) XVIII 2 | *Triumphante* | *Triumphale* (p833) | plate-only misprint (TEI = plate by prep patch T5) | R2(a): s262 translated; crux; prep patch reverted at integration |
+| XVIII 32 (0008) | *Causas* | *Causa* (p833) | plate-only misprint (TEI = plate by prep patch T5) | R2(a): crux; prep patch reverted at integration |
 | XVIII:18 note (0008) | *contrictus* | *constrictus* (p833) | plate misprint = TEI; s262 corrects | R2(a): crux only |
 | XVIII:31 note (0008) | *stutitia*; *ducitur* | *stultitia*; *dicitur* (p833) | plate misprints = TEI; s262 corrects | R2(a): crux only |
 | (new) XVIII:37 note | *(Rom. II)* | *(Rom. II)* (p834) | Migne's locator slip, both printings | carried verbatim; crux only |
@@ -584,7 +585,7 @@ Collated against `sources/vulgate/clementine-flat.txt`.
 | sacer / sanctus | sacred / holy | |
 | par / compar / coaequalis / consimilis | equal / peer / co-equal / like | |
 | caligo / tenebrae / obscuritas | gloom / darkness / obscurity | |
-| refugium | refuge | ⚑ clashes with GLOSSARY *asylum* "refuge" (XII 27, ANCHOR). Different proses; flagged for the coordinator |
+| refugium | refuge | *asylum* is now "sanctuary" (S2-3; XII 27), so the two no longer clash |
 | jucundus | pleasant | as ANCHOR I 75 |
 | dilectio / amor | loving / love | |
 | Adam de Sancto Victore | Adam of Saint Victor | as ANCHOR intro I (GLOSSARY names "Adam of St Victor"; the ANCHOR's spelled form is followed) |
@@ -593,7 +594,7 @@ Collated against `sources/vulgate/clementine-flat.txt`.
 | epithalamium | epithalamium | XII intro |
 | desponsare, desponsatio | betroth, betrothal | XII 5, XII intro, XII:1 |
 | nuptiae | nuptials | XII, XIII throughout |
-| asylum / tutela | refuge / safeguard | XII 27–28 (ANCHOR); ⚑ see *refugium* above |
+| asylum / tutela | sanctuary / safeguard | XII 27–28 (ANCHOR row conformed, H1); see *refugium* above |
 | poderis | poderis | XIII 48, XIII:40 (Clichtove's own gloss carries it) |
 | sacramentum (Old Testament figure) | sacrament | XIII 8, XIII:7 (his own definition: *sacræ rei … signa*) |
 | pius / pietas | loving / loving-kindness | XIV 26, 57; XV 20, 40, 59 (kept off "holy", which is *sanctus*) |

@@ -14,7 +14,7 @@ Abbreviations: "plate" = u0 = cur = ours (one printing); "s262" = the corrected 
 ## VERSE
 
 ### Anchor revisions (I and IV; ANCHOR.en.md rows used as the model)
-- **I 20** "Contend, certain of the reward" → **"Contend, certain of the recompense"**: ruling G1 (*merces* recompense, *praemium*
+- **I 20** "Contend, certain of the reward" → **"Contend certain of the recompense"**: ruling G1 (*merces* recompense, *praemium*
   reward; both occur in I, at 20 and 42). Clichtove's I:19 note repeats the phrase (*quod certus de mercede certaverit*) and has the
   same word.
 - **I 38, 69**: the ANCHOR rows stand (TEI *Penetrat*, *pluvia*). s262 prints *Penetrat* and *pluvia*, so the plate's *Penetra*,
@@ -29,14 +29,15 @@ Abbreviations: "plate" = u0 = cur = ours (one printing); "s262" = the corrected 
 
 ### II. *De sancto Joanne evangelista*
 - **II 10–12** *Huic in cruce commendavit / Christus matrem, hic servavit / Virgo viri nesciam*: *Christus* comes up one row
-  ("To him on the cross Christ commended / His mother; this man kept, / A virgin, her who knew no man"). *hic … Virgo* is John,
-  the virgin, keeping *viri nesciam*, the mother who knew no man.
-- **II 22–24** *Erat* comes up one row ("Was of no less pity / To those in tribulation").
+  and *Virgo* comes up to *hic* ("To him on the cross Christ commended / His mother; this virgin kept / Her who knew no man.";
+  harmonised, so that no point stands inside the row). *hic … Virgo* is John, the virgin, keeping *viri nesciam*, the mother who
+  knew no man.
+- **II 22–24** *Erat* comes up one row ("Was of no less loving-kindness / To those in tribulation").
 - **II 25–27** *Solidasset* goes down to its row by Latin order already; *distractas* "sold" (*distrahere*, to sell off), which
   Clichtove's note confirms (*illisque venditis*).
 - **II 31–33** *Invitatur ab amico / Convivari Christum dico / Visum cum discipulis.* English cannot set *Christum dico* ("I mean
   Christ") apart without a point inside a line, which LS5 forbids. So *Convivari* comes up one row and *ab amico* goes down one:
-  "He is invited to feast / By the friend I call Christ, / Seen with the disciples." "The friend I call Christ" renders *amico
+  "He is invited to feast / By the friend I call Christ / Seen with the disciples." "The friend I call Christ" renders *amico
   … Christum dico*; Clichtove's note says exactly this (*amici nomine se ibi Christum intelligere*). The lemma of II:31 is the
   lemma's own words, "He is invited by a friend" (LS9).
 - **II 36** *summis epulis*: *epulae* is a plural noun of one feast; "the highest banquet" (LS3).
@@ -60,14 +61,30 @@ Abbreviations: "plate" = u0 = cur = ours (one printing); "s262" = the corrected 
 - Numerals: III prints 45 beside line 44 (T1-1), else correct.
 - LS8: the first six "verses" are couplets, so the 11th/12th = rod and fleece, the 15th = lines 37–40 (four clauses), the 18th/19th
   = 47–52, the 20th = 53–55. All hold.
+- **Line-end full stops (LS5 crux, added at harmonising, H1; none of the four is on the plate).** The Latin rows carry no point, and
+  in each the English clause is complete and the next row opens a new one, so English cannot run on without a point:
+  - **III 6** *Novum promat canticum* / *Fugitivus et captivus:* "Bring forth a new song." The subject (*Adam vetus*) and verb
+    (*promat*) are complete; *Fugitivus et captivus … Prodeat* is a new clause.
+  - **III 15** *Scintillat igniculum* / *Nec crystallus rumpitur:* "It sparkles with a little fire." A whole clause; the next row
+    begins the parallel *Nec … Nec …* with its own verb.
+  - **III 28** *Fert coelestem vellus rorem* / *Creatura Creatorem;* "The fleece bears the heavenly dew." Same: complete, and
+    the next row begins a new clause.
+  - **III 40** *Sicca sic amygdalum* / *Contemplemur adhuc nucem,* "An almond thus." The comparison closes the stanza on the rod
+    and the almond; *Contemplemur* begins the next subject (the nut).
 
 ### IV (chunk 0001)
 - IV verse uses the ANCHOR rows. **IV 21** *imtepuit* (plate) / s262 *intepuit*: plate-only, crux only.
+- **IV 13** *Centrum tenent gravia* / *Renovantur omnia.* (no point on the plate): "Heavy things keep the centre." with a full
+  stop (LS5 crux). The first draft had a comma here, which the plate does not have either; the clause is complete, and *Renovantur
+  omnia* is a new one (Clichtove's IV:14 lemma).
 - Numerals correct. LS8: four 7-line verses plus two 4-line verses: consistent with the intro.
 
 ### V. *De resurrectione Domini alia prosa* (chunk 0002)
 - **V 80** *pachalem* (plate) / s262 *paschalem*: plate-only, crux only.
 - **V 81** *fiducia,*: plate comma = TEI; s262 full stop. Stands.
+- **V 51** *Samson matrimonium* (no point on the plate): "From his own tribe." with a full stop (LS5 crux). *Et de tribu sua
+  spernit Samson matrimonium* is one complete clause (the English moves the object-phrase into the row); *Samson Gazae seras
+  pandit* is a new one.
 - **Numerals:** from line 34 the plate's numerals run one ahead (35 printed at actual 34, 40 at 39 … 85 at 84). Carried as
   printed. The `[cl:]` keys V:59 and V:74 follow the printed numbers (actual lines 58 and 73).
 
@@ -95,7 +112,7 @@ Abbreviations: "plate" = u0 = cur = ours (one printing); "s262" = the corrected 
   dpi) prints *estiva* with a widened space before it: no *f* in either printing. So R2's "s262 carries it" holds; the TEI's
   *festiva* is not Migne's. Patch TEI → plate (*aestiva*) and fire `[cj:]` (RULING T2-2: a real word; here it misleads, since
   "how summery the day" is not what Adam wrote and the rhyme *festiva / primitiva* stands either way). English renders the printed
-  word: "O how happy how summery [cj: …]". **verify-english reports this cj as not in the Latin twin until the patch is applied.**
+  word: "O how happy how summery [cj: …]". The TEI patch (*festiva* → *aestiva*) was applied at integration, so the Latin twin now carries the word.
 - **VIII 27** *tuo* (plate) / s262 *duo* (p818) = TEI: plate-only (T2-3 re-classed it as a Migne misprint; s262 corrects it, so
   crux only). **The comma after *Fide***: s262 prints *Fide, duo populi.*; the prep patched the TEI to the plate's no-comma (T2
   B12). Unlike *creberrima. et* (I intro), the plate's pointing here is clean and construes, so it is R2's "plate clean, differs
@@ -127,8 +144,8 @@ Abbreviations: "plate" = u0 = cur = ours (one printing); "s262" = the corrected 
   ("the last four verses").
 - **I intro, *creberrima. et*** (1423B): the plate sets a full stop before lower-case *et*; the TEI was patched to it (RULING T1-4,
   made under W2). s262 prints *creberrima, et*. By R2 this is a plate-only misprint and the TEI's original comma should stand:
-  the English has the comma ("very frequent, and of all the most used"). ⚑ The patch T1-4 is the wrong way round under R2 and is
-  listed in `data/briefs/11514-PENDING-TEI-PATCHES-S1.md` for reversal.
+  the English has the comma ("very frequent, and of all the most used"). ⚑ The patch T1-4 was the wrong way round under R2 and was
+  reverted at integration: the Latin twin reads *creberrima, et*, as the TEI.
 - **I intro, *praeclarus. Adam*** (1424A): the plate's full stop (s262 the same) between the subject and its name. English joins
   them (ANCHOR) with a merged ⟦s8+s9⟧.
 - **I intro, *et penultima brevem***: both printings and the TEI print *penultima* where the construction (*complectuntur … septem
@@ -365,7 +382,7 @@ divergences that would carry one are recorded here with their plate evidence. Al
 | *condere* | found | VIII 60 "who foundest every good" |
 | *charismata* | gifts | VII:33, VIII:10, VIII:41 |
 | *Pascha* | Pasch | VII 11, 14; VIII:25 |
-| *primitiae* | first-fruits | VII 36, VIII 22–25 |
+| *primitiae* | firstfruits | VII 36, VIII 22–25 |
 | *coenaculum* | upper room | |
 | *Paracletus*; *paraclisis*; *consolator* | Paraclete; paraclisis; Consoler | |
 | *distrahere* | sell away | II, IX 52–53 |

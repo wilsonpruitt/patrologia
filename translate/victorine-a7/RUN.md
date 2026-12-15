@@ -182,3 +182,10 @@ plate defect, recorded, no action.
   accepted. **S2-1 settled: *Huc* does not construe → revert to *Hic*.** Six line-end full stops (III 6, 15, 28, 40; IV 13; V 51)
   owe cruces (integration).
 - 2026-12-15: integration launched (`INTEGRATION-BRIEF.md`).
+- 2026-12-15: **INTEGRATION DONE** (Sonnet; `INTEGRATION.md`): 7 patches in (*Fondis*, *aestiva*, XIX 44, XX 47 *lecytus*, XX 70, XXX 63, XXXV 19),
+  7 reverted to the TEI (*creberrima,*, X 17 *Tu*, XIII 34 *Hic*, XVIII 2 *Triumphale*, XVIII 32 *Causa*, XIX 21, XX 31), all hand-applied to
+  stamped chunks; 154 rows, every find unique. plate-reads +59 (11514) +2 (11328) by insertion. Gates: verify OK ×2, plate-gate OK ×2
+  (11514: 5 markers on 59 reads), align 2,422/2,423 (100.0%) and 10/10. patch-audit's 37 "failures" are col labels of the stanza and
+  banner rows (unresolvable labels such as "1529 (prosa XXXV)"): cosmetic, predate integration, fixed before ship if preflight reads it.
+  Coordinator: H2-4 was already applied (0015 reads "most illustrious man"); XXVI:25 *victute* note → "virtue and help" (+ cruces-S3);
+  VIII:53 row keeps the plate's `…` (S1-2 crux).
