@@ -1,0 +1,220 @@
+{
+ "_note": "Stint-scoped plate-read record for 11514 (stint S3, victorine-a7), chunks 0009-0013, cols 1481B-1512A. MERGE INTO data/plate-reads.json under works.11514. Every page read in full on u0 (300 dpi; corners first); s262 read to class every divergence. No [sic:]/[var:]/[cj:] fired in the English (three owed inside [nt:], held: see cruces-S3.md).",
+ "11514": {
+  "series": "pl",
+  "volume": 196,
+  "scan": "raw/scans/pl196/w-u0196/patrologiaecursu0196mign.pdf (u0, the plate), 300 dpi",
+  "page_map": "u0 PDF page = cur page + 2; cur/ours PDF page = (odd column + 41)/2; corners read first on every page: p761=1481/148[2], p762=1483/1484 ... p776=1511/1512 (all as mapped)",
+  "second_witness": "cur raw/scans/pl196/w-cur196mign/patrologiaecur196mign.pdf (761-765 full, 768-776 page heads, 774 numeral zoom); ours raw/scans/pl196/patrologiaecurs104unkngoog.pdf (766, 767 full). s262 raw/scans/pl196/w-s262/patrologiaecurs262unkngoog.pdf read as the corrected printing (pdf p = cur+73 for 834-839, cur+75 from 842=1493/94 to 851=1511/12; 840-841 are an inserted leaf; corners read).",
+  "reads": [
+   {
+    "page": 761,
+    "cols": [
+     "1481",
+     "1482"
+    ],
+    "from": "1481B",
+    "to": "1482B",
+    "depth": "full",
+    "date": "2026-12-15",
+    "corners_checked": true,
+    "found": "Corner 1481 / '148' (plate defect in the right corner, T5-6). XIX intro, verse 1-22 and notes XIX:2-19 agree with the Latin twin. XIX 21 plate 'Nec virorum' (s262 p834 virorem: REVERT prep patch, PENDING C1). Note misprint nomeu (XIX:15; s262 nomen). Second copy cur."
+   },
+   {
+    "page": 762,
+    "cols": [
+     "1483",
+     "1484"
+    ],
+    "from": "1483A",
+    "to": "1484B",
+    "depth": "full",
+    "date": "2026-12-15",
+    "corners_checked": true,
+    "found": "XIX 23-67 and notes XIX:19 (end)-37 agree. XIX 36 Germinaus, XIX 62 'Nec si' (class 1, s262 p835). XIX 44 'nomen tristia,' no comma (class 3, PENDING B2). Locator (Judic. IV) (s262 VI); (Num. XXVII) no stop. Second copy cur."
+   },
+   {
+    "page": 763,
+    "cols": [
+     "1485",
+     "1486"
+    ],
+    "from": "1485A",
+    "to": "1486B",
+    "depth": "full",
+    "date": "2026-12-15",
+    "corners_checked": true,
+    "found": "XX intro, verse 1-35, notes XX:4-30 agree. XX 5 rerum (class 1, s262 p836). XX 31 sacramento (s262 p836 sacrament[a], 600 dpi: REVERT prep patch, PENDING C2). Note XX:4 interminali (both printings). XX:30 closes with an opening guillemet. Second copy cur."
+   },
+   {
+    "page": 764,
+    "cols": [
+     "1487",
+     "1488"
+    ],
+    "from": "1487A",
+    "to": "1488B",
+    "depth": "full",
+    "date": "2026-12-15",
+    "corners_checked": true,
+    "found": "XX 36-75, notes XX:37-71 agree. Misprints in notes: agui, irrationem, pariem, gemine, referende, deceptam (all corrected in s262; rendered as s262). XX:60 omits decem (s262 has it; translated as printed). XX 47 lecytus (s262 p837 lecythus; class 3, PENDING B3). XX 70 'vale,' (class 3, PENDING B4). Second copy cur."
+   },
+   {
+    "page": 765,
+    "cols": [
+     "1489",
+     "1490"
+    ],
+    "from": "1489A",
+    "to": "1490B",
+    "depth": "full",
+    "date": "2026-12-15",
+    "corners_checked": true,
+    "found": "XX end (XX 83 Eac, class 1) and XX:82 note: Nox (s262 Vox), angelos (both printings; [var:] owed, held for nesting). XXI intro 'et' (s262 est, class 1). XXI verse 1-30, note XXI:5, 16, 27 ((Mala. XXXII) both printings). XXI 28 Detur (class 1). Second copy cur."
+   },
+   {
+    "page": 766,
+    "cols": [
+     "1491",
+     "1492"
+    ],
+    "from": "1491A",
+    "to": "1492B",
+    "depth": "full",
+    "date": "2026-12-15",
+    "corners_checked": true,
+    "found": "XXI end / XXII start. XXI 49 sivestre, 65 triomphale; XXII 6 petri, 16 Figit (all class 1). Notes XXI:44-63, XXII:1: penultinam x2, 'hic ei haec', subtantivum, dommos, 'Ergo sum pastor', (Joan. XI): all corrected in s262 (p839), rendered as s262 (locator kept as printed). Second copy ours."
+   },
+   {
+    "page": 767,
+    "cols": [
+     "1493",
+     "1494"
+    ],
+    "from": "1493A",
+    "to": "1494B",
+    "depth": "full",
+    "date": "2026-12-15",
+    "corners_checked": true,
+    "found": "XXII verse 23-75 and notes XXII:19-67 agree with the twin. XXII:19 '(Act. III)' roman, as printed. Second copy ours (whole page)."
+   },
+   {
+    "page": 768,
+    "cols": [
+     "1495",
+     "1496"
+    ],
+    "from": "1495A",
+    "to": "1496D",
+    "depth": "full",
+    "date": "2026-12-15",
+    "corners_checked": true,
+    "found": "XXIII intro, verse 1-40, notes XXIII:7-27 agree. Lemma XXIII:10 Itidem (s262 Iidem; T6-3 crux). Numerals 10-40 in place. Second copy: cur page head agrees."
+   },
+   {
+    "page": 769,
+    "cols": [
+     "1497",
+     "1498"
+    ],
+    "from": "1497A",
+    "to": "1498D",
+    "depth": "full",
+    "date": "2026-12-15",
+    "corners_checked": true,
+    "found": "XXIII 41-86, XXIV intro, XXIV 1-9; notes XXIII:42-78, XXIV:9. XXIII 84-85 nouns exchanged on the plate; s262 p844 = TEI: class 1 (RULING T6-1). superstionum, dictilibus (s262 corrects). XXIII:42 quotation left open (as printed). Second copy: cur page head agrees."
+   },
+   {
+    "page": 770,
+    "cols": [
+     "1499",
+     "1500"
+    ],
+    "from": "1499A",
+    "to": "1500D",
+    "depth": "full",
+    "date": "2026-12-15",
+    "corners_checked": true,
+    "found": "XXIV 10-63, notes XXIV:9 (end)-59 agree. Misprints in notes, all corrected in s262 (p845): surat, tertia, abblativum, ujus, ascendit, Beatii, ei invenit, holaucausti. XXIV:42 1Cor 4:9 'angelis, Deo et hominibus' ([var:] owed, held). Second copy: cur page head agrees."
+   },
+   {
+    "page": 771,
+    "cols": [
+     "1501",
+     "1502"
+    ],
+    "from": "1501A",
+    "to": "1502D",
+    "depth": "full",
+    "date": "2026-12-15",
+    "corners_checked": true,
+    "found": "XXIV 64-88 and note XXIV:71 (incenduntur = Gregory's own word); XXV intro, verse 1-22, notes XXV:8-22. XXV:8 'Area virga' (s262 the same; read Aurea: [cj:] owed, held). Second copy: cur page head agrees."
+   },
+   {
+    "page": 772,
+    "cols": [
+     "1503",
+     "1504"
+    ],
+    "from": "1503A",
+    "to": "1504D",
+    "depth": "full",
+    "date": "2026-12-15",
+    "corners_checked": true,
+    "found": "XXV 23-81, notes XXV:22 (end)-58-59. XXV 25 humilis omitted (s262 p847 has it: class 1, RULING T6-2). XXV:37 'ipse regum' (s262 'ipse rex regum'; rendered as s262). XXV:58-59 'diliget cum' (s262 eum). Second copy: cur page head agrees."
+   },
+   {
+    "page": 773,
+    "cols": [
+     "1505",
+     "1506"
+    ],
+    "from": "1505A",
+    "to": "1506D",
+    "depth": "full",
+    "date": "2026-12-15",
+    "corners_checked": true,
+    "found": "XXVI intro (finati; s262 finali: class 1), verse 1-46, notes XXVI:11-29. sanctos, victute, iberatus (s262 corrects: RULING T6-4 class 1). XXVI:29 trigesimo octava, idolololatris (s262 the same). Second copy: cur page head agrees."
+   },
+   {
+    "page": 774,
+    "cols": [
+     "1507",
+     "1508"
+    ],
+    "from": "1507A",
+    "to": "1508D",
+    "depth": "full",
+    "date": "2026-12-15",
+    "corners_checked": true,
+    "found": "XXVI 47-60; numeral at XXVI 55 prints '35' (u0 and cur at 1.0 zoom). XXVII intro (Ecelesiae at 1507C; s262 Ecclesiae: class 1, RULING T7-2), verse 1-29, notes XXVI:45, XXVII:1-25. iilam (s262 illam). Second copy: cur page head and numeral zoom."
+   },
+   {
+    "page": 775,
+    "cols": [
+     "1509",
+     "1510"
+    ],
+    "from": "1509A",
+    "to": "1510D",
+    "depth": "full",
+    "date": "2026-12-15",
+    "corners_checked": true,
+    "found": "XXVII 30-60, XXVIII intro and verse 1-18, notes XXVII:25 (end)-41, XXVIII:11. XXVIII:11 'facta est' (s262 p850 'falsa est': crux only, no [cj:], RULING T7-4). XXVII:41 'candida, quoque' (s262 the same). Second copy: cur page head agrees."
+   },
+   {
+    "page": 776,
+    "cols": [
+     "1511",
+     "1512"
+    ],
+    "from": "1511A",
+    "to": "1512A",
+    "depth": "full",
+    "date": "2026-12-15",
+    "corners_checked": true,
+    "found": "XXVIII 19-54, notes XXVIII:11 (end)-43. XXVIII 23 trangressores (s262 transgressores: class 1). XXVIII:22 'Id est Evangelio', (cap. II); XXVIII:34 Salominis; XXVIII:43 assseruerit, ambulentem, putabant, and omission of 'in quo crevit Christus' (s262 p851 has it). Range ends at 1512A (XXIX begins 1512A). Second copy: cur page head agrees."
+   }
+  ]
+ }
+}

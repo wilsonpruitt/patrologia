@@ -1,0 +1,145 @@
+{
+ "series": "pl",
+ "volume": 196,
+ "scan": "raw/scans/pl196: w-u0196/patrologiaecursu0196mign.pdf (u0, read in full), w-cur196mign/patrologiaecur196mign.pdf (cur), patrologiaecurs104unkngoog.pdf (ours); u0 = cur = ours (one printing, three photographs)",
+ "page_map": "[Stint S2] cur/ours PDF page = (odd column + 41)/2; u0 = cur + 2; s262 = cur + 73. Corners read on every page 747–761 (1453/1454 … 1481/1482) in all three copies.",
+ "second_witness": "w-s262/patrologiaecurs262unkngoog.pdf, the corrected printing, pp. 820–834",
+ "note": "Stint S2, 11514 chunks 0004–0008 (prosae X–XVIII, cols 1454A–1481B). Every page read in full: verse, intro and Clichtove's keyed notes. No foot-of-page apparatus anywhere in the range.",
+ "reads": [
+  {
+   "from": "1453",
+   "to": "1454",
+   "depth": "full",
+   "date": "2026-12-15",
+   "page": "cur/ours p747, u0 p749",
+   "source": "u0 p749 at 300 dpi (600 dpi where noted) + cur/ours p747 corners; s262 p820 second witness",
+   "found": "corners 1453/1454 read (u0, cur, ours). Chunk 0004 opens at 1454A (prosa X). Text collated against the Latin twin and the [cl:] notes; X numerals exact. No foot-of-page apparatus: checked zero."
+  },
+  {
+   "from": "1455",
+   "to": "1456",
+   "depth": "full",
+   "date": "2026-12-15",
+   "page": "cur/ours p748, u0 p750",
+   "source": "u0 p750 at 300 dpi (600 dpi where noted) + cur/ours p748 corners; s262 p821 second witness",
+   "found": "corners 1455/1456. X 17 plate *Te* (s262 p821 *Tu*): plate-only misprint, prep patch revert recommended (§C). X notes read in full. No foot apparatus."
+  },
+  {
+   "from": "1457",
+   "to": "1458",
+   "depth": "full",
+   "date": "2026-12-15",
+   "page": "cur/ours p749, u0 p751",
+   "source": "u0 p751 at 300 dpi (600 dpi where noted) + cur/ours p749 corners; s262 p822 second witness",
+   "found": "corners 1457/1458. XI verse and notes collated; XI:16 *pœnitentia* for *potentia* in all copies and s262 p822 → [cj:]. No foot apparatus."
+  },
+  {
+   "from": "1459",
+   "to": "1460",
+   "depth": "full",
+   "date": "2026-12-15",
+   "page": "cur/ours p750, u0 p752",
+   "source": "u0 p752 at 300 dpi (600 dpi where noted) + cur/ours p750 corners; s262 p823 second witness",
+   "found": "corners 1459/1460. XI end, XII head/intro. Intro XII:7 plate *tentionum*, missing *et regnat* (s262 corrects; plate-only). No foot apparatus."
+  },
+  {
+   "from": "1461",
+   "to": "1462",
+   "depth": "full",
+   "date": "2026-12-15",
+   "page": "cur/ours p751, u0 p753",
+   "source": "u0 p753 at 300 dpi (600 dpi where noted) + cur/ours p751 corners; s262 p824 second witness",
+   "found": "corners 1461/1462. XII verse and notes XII:14–37 collated; XII 37 *Jordana*, XII 38 *qui* plate-only (s262 *Jordanis*, *quæ*); XII:35 key slip. Unbalanced « carried. No foot apparatus."
+  },
+  {
+   "from": "1463",
+   "to": "1464",
+   "depth": "full",
+   "date": "2026-12-15",
+   "page": "cur/ours p752, u0 p754",
+   "source": "u0 p754 at 300 dpi (600 dpi where noted) + cur/ours p752 corners; s262 p825 second witness",
+   "found": "corners 1463/1464. XII end and notes XII:41–57 (XII:46 *habitavit*, [var:]; XII:57 *induitu* at 600 dpi u0+cur, s262 *indultu*, plate-only); XIII head, intro and notes XIII:1–7. No foot apparatus."
+  },
+  {
+   "from": "1465",
+   "to": "1466",
+   "depth": "full",
+   "date": "2026-12-15",
+   "page": "cur/ours p753, u0 p755",
+   "source": "u0 p755 at 300 dpi (600 dpi where noted) + cur/ours p753 corners; s262 p826 second witness",
+   "found": "corners 1465/1466. XIII verse to ~45 and notes XIII:10–40; XIII:19 *auctorum* = TEI (s262 *auctorem*); XIII 34 plate *Huc* (s262 *Hic*): revert recommended (§C); XIII:28 locator misplaced (carried). No foot apparatus."
+  },
+  {
+   "from": "1467",
+   "to": "1468",
+   "depth": "full",
+   "date": "2026-12-15",
+   "page": "cur/ours p754, u0 p756",
+   "source": "u0 p756 at 300 dpi (600 dpi where noted) + cur/ours p754 corners; s262 p827 second witness",
+   "found": "corners 1467/1468. XIII 49 *Varias* in both printings → [sic:]; XIII 64 *tecto* (s262 *lecto*) plate-only; XIII:70 *fortidudinem* plate-only. No foot apparatus."
+  },
+  {
+   "from": "1469",
+   "to": "1470",
+   "depth": "full",
+   "date": "2026-12-15",
+   "page": "cur/ours p755, u0 p757",
+   "source": "u0 p757 at 300 dpi (600 dpi where noted) + cur/ours p755 corners; s262 p828 second witness",
+   "found": "corners 1469/1470. XIV intro and verse; XIV 22 *Andræ* plate-only; XIV 35 stray point plate-only (600 dpi); XIV:16 *insinuatus* both printings → [sic:]. Numerals one ahead from line 29. No foot apparatus."
+  },
+  {
+   "from": "1471",
+   "to": "1472",
+   "depth": "full",
+   "date": "2026-12-15",
+   "page": "cur/ours p756, u0 p758",
+   "source": "u0 p758 at 300 dpi (600 dpi where noted) + cur/ours p756 corners; s262 p829 second witness",
+   "found": "corners 1471/1472. XV intro *ejudem*, XV 18 *Ab*, XV:16 *sumina* plate-only; XV:7 *quali* both → [sic:]; XV:58 plate eye-skip omission (s262 p829 full, translated). No foot apparatus."
+  },
+  {
+   "from": "1473",
+   "to": "1474",
+   "depth": "full",
+   "date": "2026-12-15",
+   "page": "cur/ours p757, u0 p759",
+   "source": "u0 p759 at 300 dpi (600 dpi where noted) + cur/ours p757 corners; s262 p830 second witness",
+   "found": "corners 1473/1474. XV end, XVI head, intro and verse 1–30; XVI intro *præcedens*, *consonatia* plate-only (s262 p830); XVI:4 *haub*, *ipsis* plate-only. No foot apparatus."
+  },
+  {
+   "from": "1475",
+   "to": "1476",
+   "depth": "full",
+   "date": "2026-12-15",
+   "page": "cur/ours p758, u0 p760",
+   "source": "u0 p760 at 300 dpi (600 dpi where noted) + cur/ours p758 corners; s262 p831 second witness",
+   "found": "corners 1475/1476. XVI end and notes (XVI:48 *aecrevit*, XVI:59 *præconi*, XVI:65 *tumultum*/*sanitis* plate-only, s262 p831); XVI 75 stray comma; XVII head, intro (*vicessimus* plate-only; *ex animis* both → [cj:]), verse 1–16, XVII:10. No foot apparatus."
+  },
+  {
+   "from": "1477",
+   "to": "1478",
+   "depth": "full",
+   "date": "2026-12-15",
+   "page": "cur/ours p759, u0 p761",
+   "source": "u0 p761 at 300 dpi (600 dpi where noted) + cur/ours p759 corners; s262 p832 second witness",
+   "found": "corners 1477/1478. XVII 17–72 and notes XVII:17–72. *Præsidiis* (24), *Si* (35), numeral '60' at line 50, *naturæ,* (63, 600 dpi), XVII:54 stray stop, XVII:57 key slip (s262 p832 'Vers. 67'): all plate-only. No foot apparatus."
+  },
+  {
+   "from": "1479",
+   "to": "1480",
+   "depth": "full",
+   "date": "2026-12-15",
+   "page": "cur/ours p760, u0 p762",
+   "source": "u0 p762 at 300 dpi (600 dpi where noted) + cur/ours p760 corners; s262 p833 second witness",
+   "found": "corners 1479/1480. XVII 73–86, XVII:82; XVIII head, intro, verse 1–38, notes XVIII:7–37 start. XVIII 2 *Triumphante*, 32 *Causas*, XVIII:18 *contrictus*, XVIII:31 *stutitia*/*ducitur*: plate-only (s262 p833 corrects); 2 and 32 are prep patches, revert recommended. No foot apparatus."
+  },
+  {
+   "from": "1481",
+   "to": "1482",
+   "depth": "full",
+   "date": "2026-12-15",
+   "page": "cur/ours p761, u0 p763",
+   "source": "u0 p763 at 300 dpi (600 dpi where noted) + cur/ours p761 corners; s262 p834 second witness",
+   "found": "corners 1481/1482. XVIII 39–54 (*emitum* in both printings, s262 p834 → [sic:]), XVIII:37 end (*Rom.* II both printings), XVIII:52. Right column and lower left are XIX (S3's range), not collated. No foot apparatus."
+  }
+ ]
+}

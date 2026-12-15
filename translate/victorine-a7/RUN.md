@@ -136,3 +136,27 @@ plate defect, recorded, no action.
   568, a column it shares with Baptista Mantuanus's *Carmen*: the resolver's chooser is checked at build. **P2-3** numerals: each stint
   checks every printed numeral of its range at its plate read (only T1's six were re-checked by prep).
 - 2026-12-15: stints S1 (0000–0003 + 11328), S2 (0004–0008), S3 (0009–0013) launched, Opus, brief `data/briefs/VICA7-STINT-BRIEF.md`. S4 (0014–0017) follows.
+- 2026-12-15: **S3 DONE** (0009–0013, XIX–XXVIII): 71 `[nt:]` = 71 `[cl:]`, verify clean on its chunks, 16 pages read (u0 + cur/ours, s262
+  for class). 18 MISPRINTS rows classed (15 plate-only in verse/intros, 2 in notes, 1 both printings). Negations: no add/drop.
+  Rulings: **N1 NO MARKER INSIDE AN `[nt:]`.** Every parser in the corpus reads markers flat (`[^\]]*`, 12 regexes in 10 scripts); a
+  nested `[var:]`/`[sic:]`/`[cj:]` cuts the note at its first `]` and spills it into the text, and verify cannot see it. So a
+  divergence or misprint inside Clichtove's note is: translated (by sense where R5 would fire), and recorded in the cruces `## NOTES`
+  / `## VULGATE` with its plate evidence (the cruces page is public). The ~9 nested in S1/S2 chunks are converted at harmonise; S1/S2
+  told mid-run; S4's brief amended. (Nesting support is a corpus-wide parser change: not this run.) **S3-2** prep's XIX 21 *virorum*
+  and XX 31 *sacramento* patches are REVERTED at integration (plate-only misprints, s262 = TEI). **S3-5** Clichtove's locators stay
+  as printed (*Psal. LXXXIV*), like Migne's `[n:]`; a wrong locator is a crux; the ANCHOR's anglicized forms are conformed at harmonise.
+- 2026-12-15: **S2 DONE** (0004–0008, X–XVIII): 69 `[nt:]` = 69 `[cl:]`, verify clean (0004 warns ratio 1.69, one `?`). N1 applied (6
+  nested markers removed → cruces). Markers standing: `[sic: *Varias*]` XIII 49, `[cj: *ex animis*…]` XVII intro, `[sic: *emitum*]`
+  XVIII 54 (all in both printings). Rulings: **S2-1** revert prep patches X 17 *Te*, XVIII 2 *Triumphante*, XVIII 32 *Causas*
+  (plate-only, s262 = TEI); XIII 34 *Huc*: kept as the plate only if it construes (R2), the harmoniser judges and cruxes. **S2-2**
+  XVII:57 key stays as printed (C1a; the plate printing prints 57, s262 67): crux, no TSV change. **S2-3** *asylum* "sanctuary",
+  *refugium* "refuge", *tutela* "safeguard" (glossary row changed; harmoniser conforms). **S2-4** cross-stint terms (*Dominus virtutum*,
+  *pius/pietas*) settled at harmonise against all four TERMS lists.
+- 2026-12-15: **S1 DONE** (0000–0003, I–IX, + 11328): 79 `[nt:]` = 79 `[cl:]`; 0000, 0002, 11328 verify OK; 0001/0003 each clear once
+  its patch lands (III 31 *Fondis*, VIII 19 *aestiva*). Markers: `[sic: *unusquisquam*]` I intro, `[cj: *laeta*…]` III intro,
+  `[sic: *Fondis*]` III 31, `[cj: *virgo*…]` III 39, `[cj: *aestiva*…]` VIII 19 (s262 *estiva*: neither printing has *f*). N1 applied
+  (3 removed from 0000).
+  Rulings: **S1-1** an eye-skip inside a note (II:34, VI:33; S2's XV:58): the `[cl:]` row stays the plate as printed; the English
+  translates s262's full words and the crux names them (a negation they bring is explained there). **S1-2** VIII:53 *sanctificat* (s262):
+  accepted, crux. **S1-3** revert T1-4 *creberrima.* (s262 corrects; plate-only). Prep's *Fide duo*, *liquore.* stand. **S1-4**
+  *Clarae Valles* "the Bright Valleys" in the verse, "Clairvaux" in the prose note: accepted (G1).

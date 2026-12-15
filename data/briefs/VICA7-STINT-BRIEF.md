@@ -37,13 +37,13 @@ cruces with both copies' readings; do not edit the Latin.
   `data/briefs/11514-PENDING-TEI-PATCHES-X.md`.
 - Plate clean, construes, differs from TEI → patch row (TEI → plate) + crux naming s262; translate the plate.
 - `[sic:]`/`[cj:]` only on a column you have read, only on a whole word, never on a letter read in u0 alone (T4-R2).
-- Inside a `[nt:]` (Clichtove's notes): the same classes, but the marker goes in the English `[nt:]` text at the word.
+- ⛔ **Inside a `[nt:]` (Clichtove's notes) NO marker of any kind** (RUN ruling N1: parsers read markers flat, a nested `[` cuts the note). Translate by sense where R5 would fire, and record the case with its plate evidence in cruces `## NOTES` (misprints) or `## VULGATE` (divergences).
 - Ruled cases: T3-1 *e-*, T3-2 *pœnitentia*, T2-2 *æstiva*, T7-4 *facta*, T8-1 eye-skip crux text, T8-3: follow them.
 
 ## Scripture
-Clichtove quotes Scripture constantly. Collate each quotation against `sources/vulgate/clementine-flat.txt` (one verse per line,
-`Gen 3:24<TAB>…`; never from memory). LIST every divergence word by word in cruces `## VULGATE` (a deliverable); fire
-`[var: Vulg. *…*]` in the English `[nt:]` only on plate-read columns. Verse lines are allusions, never `[var:]` (LS6).
+Clichtove quotes Scripture constantly. His locators stay as printed (*Psal. LXXXIV*), errors and all (crux). Collate each quotation against `sources/vulgate/clementine-flat.txt` (one verse per line,
+`Gen 3:24<TAB>…`; never from memory). LIST every divergence word by word in cruces `## VULGATE` (a deliverable); never fire a
+marker inside a `[nt:]` (N1): the `## VULGATE` list is the record. Verse lines are allusions, never `[var:]` (LS6).
 Translate Scripture as Clichtove prints it; never substitute a version. Fathers he quotes (Augustine, Ambrose, Jerome, Bede,
 Gregory…): grep their TEI in `sources/pl/tei/` when the passage is findable and list divergences under `## FONTES` (no marker).
 

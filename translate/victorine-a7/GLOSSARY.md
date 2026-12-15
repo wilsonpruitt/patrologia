@@ -70,7 +70,7 @@ against the whole text before the first stint. Seeded from sequences I, IV and X
 | figurare | to figure | |
 | noverca | stepmother | |
 | tutela | safeguard | |
-| asylum | refuge | |
+| asylum | sanctuary | ruling S2-3: *refugium* is "refuge" |
 | Haleluia | Alleluia | English form |
 | Amen | Amen | in the row where it is printed |
 
