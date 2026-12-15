@@ -1,7 +1,11 @@
 #!/usr/bin/env node
 // Inject MIGNE'S OWN foot-of-page conjecture notes into the Latin chunks as [cn: …].
 //
-// Usage: node scripts/inject-plate-notes.mjs <textIdno> [--dry-run] [--quiet]
+// Usage: node scripts/inject-plate-notes.mjs <textIdno> [--dry-run] [--quiet] [--tsv <file>] [--chunks-dir <dir>]
+//   --tsv <file>        read the notes from <file> instead of data/plate-notes/<idno>.tsv
+//   --chunks-dir <dir>  inject into the chunks in <dir> instead of src/latin/<idno>. A SCRATCH run: the
+//                       chunks and their manifest in <dir> are rewritten, data/plate-notes/coverage.json is
+//                       NOT (it records the real work, not a test copy).
 //
 // Migne prints numbered textual notes at the foot of every page — editorial
 // conjectures, set `Forte *word*.` — and Corpus Corporum's TEI contains NONE of them
@@ -34,10 +38,12 @@ const ROOT = path.join(import.meta.dirname, '..');
 const idno = process.argv[2];
 const DRY = process.argv.includes('--dry-run');
 const QUIET = process.argv.includes('--quiet');
-if (!idno) { console.error('usage: node scripts/inject-plate-notes.mjs <textIdno> [--dry-run]'); process.exit(1); }
+if (!idno) { console.error('usage: node scripts/inject-plate-notes.mjs <textIdno> [--dry-run] [--tsv <file>] [--chunks-dir <dir>]'); process.exit(1); }
+const argVal = flag => { const i = process.argv.indexOf(flag); return i > 0 ? process.argv[i + 1] : null; };
+const SCRATCH_DIR = argVal('--chunks-dir');
 
-const tsvPath = path.join(ROOT, 'data/plate-notes', `${idno}.tsv`);
-const latDir = path.join(ROOT, 'src/latin', String(idno));
+const tsvPath = argVal('--tsv') ? path.resolve(argVal('--tsv')) : path.join(ROOT, 'data/plate-notes', `${idno}.tsv`);
+const latDir = SCRATCH_DIR ? path.resolve(SCRATCH_DIR) : path.join(ROOT, 'src/latin', String(idno));
 if (!fs.existsSync(tsvPath)) { console.error(`no plate notes for ${idno} (${path.relative(ROOT, tsvPath)})`); process.exit(1); }
 if (!fs.existsSync(latDir)) { console.error(`no Latin chunks for ${idno} — chunk the work first`); process.exit(1); }
 
@@ -84,7 +90,19 @@ const LETTER_OF = { '\u00aa': 'a', '\u1d43': 'a', '\u1d47': 'b', '\u1d9c': 'c', 
 // sequence: the numbering restarts on every page.
 // vl-prose (Wilson, 2026-09-17): a VARIAE LECTIONES note that is a SENTENCE, not a bare reading, takes the key
 // suffix `+` → [vl: 5+ | …] and a translated English [nt:], by the same content test as the asterisk layer.
-const LAYERS = new Set(['cn', 'vl', 'fn', 'vl-prose']);
+// cl (A7, 11514 Adam of St Victor, ruling C1 2026-12-15): CLICHTOVE'S commentary under each prosa, Migne reprinting
+// his Elucidatorium (Basel 1517). Not Migne's note, not a conjecture: prose, paired with a translated English [nt:]
+// (LS9). It differs from every other layer in having NO KEY IN THE TEXT: a note is keyed `VERS. 24.` to a verse
+// line and opens with its lemma. So a cl row carries
+//   note_no      <prosa roman>:<VERS. key as printed>   XVII:58 · XI:38-39 · XVII:57 (a printed slip, kept) · XIII:end
+//   anchor_words <lemma as printed> | <last words of the line it ends on>   (two lines: `… | a b / c d`)
+// and is placed by its LEMMA, inside its prosa only (refrains recur across the work), after the END of the line the
+// lemma (and the tail) ends on — never by the key's number, which slips (RUN.md T3-3). `<roman>:end` (C1c) is the
+// unkeyed close of a prosa's commentary, placed after the prosa's last line. See placeCl() below.
+const LAYERS = new Set(['cn', 'vl', 'fn', 'vl-prose', 'cl']);
+// The manifest's byLayer keeps the four-layer shape for every work without a cl row (9185's manifest is unchanged).
+const LAYERS_PRE_CL = ['cn', 'vl', 'fn', 'vl-prose'];
+const CL_KEY = /^([IVXL]+):(?:[0-9]+(?:-[0-9]+)?|end)$/;
 const MARKER_FN = /\s*\(([a-z])\)/;
 // ⭐ Multi-letter NOTAE keys (9184 Dionysius, 2026-12-09): Floss runs his raised letters past z as
 // aa…zz, aaa…qqq (and prints the double w as vvvv), so a key may be several letters. For such a key the
@@ -106,7 +124,7 @@ const fold = s => s
 // Everything in brackets is apparatus that can fall in the MIDDLE of an anchor phrase
 // ([1148A] column marks, [n: …] citations, an earlier [cn: …]) — invisible to the plate
 // reader, so it must be invisible to the search too.
-const APPARATUS = /\[(?:[0-9]{3,5}[A-D]?|n: [^\]]*|nt: [^\]]*|f: [^\]]*|cn: [^\]]*|vl: [^\]]*|fn: [^\]]*)\]/g;
+const APPARATUS = /\[(?:[0-9]{3,5}[A-D]?|n: [^\]]*|nt: [^\]]*|f: [^\]]*|cn: [^\]]*|vl: [^\]]*|fn: [^\]]*|cl: [^\]]*)\]/g;
 // Whitespace is dropped from the view entirely, not merely collapsed: Migne sets French
 // spacing before ; : ? » and the TEI does not, and an anchor read off the plate carries
 // his spacing. Matching on letters alone removes a whole class of false misses that have
@@ -138,7 +156,9 @@ const layerErrors = [];
 for (const [i, line] of lines.slice(1).entries()) {
   const [page, col, note_no, note_text, anchor_words, anchor_in_our_latin, layerCell] = line.split('\t');
   const layer = (hasLayer && (layerCell || '').trim()) || 'cn';
-  if (!LAYERS.has(layer)) layerErrors.push(`line ${i + 2}: layer "${layer}" is not cn / vl / fn`);
+  if (!LAYERS.has(layer)) layerErrors.push(`line ${i + 2}: layer "${layer}" is not cn / vl / fn / vl-prose / cl`);
+  else if (layer === 'cl' && !CL_KEY.test(note_no)) layerErrors.push(`line ${i + 2}: a [cl:] key is <prosa roman>:<VERS. key as printed> (XVII:58, XI:38-39, XIII:end), not "${note_no}"`);
+  else if (layer === 'cl' && !/\|/.test(anchor_words || '')) layerErrors.push(`line ${i + 2}: a [cl:] anchor is "<lemma> | <last words of its line>", not "${anchor_words}"`);
   else if ((layer === 'vl' || layer === 'vl-prose') && !/^[0-9]+\*?$/.test(note_no)) layerErrors.push(`line ${i + 2}: a [vl:] key is Floss's raised number (optionally starred, e.g. 14*: outside any sequence), not "${note_no}"`);
   else if (layer === 'fn' && !/^(?:[a-z]+|[0-9]+|\*)$/.test(note_no)) layerErrors.push(`line ${i + 2}: an [fn:] key is Floss's raised letter(s) (or a lone * outside any sequence), not "${note_no}"`);
   rows.push({ line: i + 2, page, col, note_no, note_text, anchor: anchor_words || '', found: (anchor_in_our_latin || '').trim(), layer });
@@ -175,11 +195,12 @@ const files = fs.readdirSync(latDir).filter(f => /^\d{4}\.md$/.test(f)).sort();
 const bodies = new Map();
 for (const f of files) {
   const raw = fs.readFileSync(path.join(latDir, f), 'utf8');
-  bodies.set(f, raw.replace(/ ?\[(?:cn|vl|fn): [^\]]*\]/g, ''));
+  bodies.set(f, raw.replace(/ ?\[(?:cn|vl|fn|cl): [^\]]*\]/g, ''));
 }
 
 const injected = [], skipped = [], trimmed = [], headPlaced = [];
 for (const r of rows) {
+  if (r.layer === 'cl') { placeCl(r); continue; }
   if (!/^yes/i.test(r.found)) { skipped.push({ ...r, why: 'anchor not in our Latin (per the plate reader)' }); continue; }
   // isLetterKey is MIGNE'S letter layer only, whose glyph our TEI keeps; Floss's fn letters are not in it.
   // ⚑ But not every TEI keeps it (8382 Egbert, PL 89, 2026-09-19: six letter notes, no glyph in
@@ -279,21 +300,132 @@ for (const r of rows) {
   injected.push({ ...r, file: f });
 }
 
+// ── cl placement (A7). Letters only: the lemma is printed with Clichtove's points and ligatures (`Tu qui dator es
+// et donum.`), the verse line with the TEI's (`Tu, qui dator es et donum,`), so case, ligature, accent, point and
+// space are all folded away and only letters and digits are compared. Searched within ONE prosa: the `## <roman>`
+// section, in whichever chunk(s) carry it. Decision, strictest first:
+//   1. every occurrence of the lemma in the prosa; keep those for which the tail's letters END a line at or after
+//      the lemma's last line (within 3 lines): that line is where the note goes. Exactly one → placed.
+//   2. several survive → prefer those whose lemma opens a line; still several → SKIPPED (ambiguous).
+//   3. none survives the tail (the plate's tail reading differs from our TEI) → placed after the lemma's own last
+//      line IF the lemma occurs once and the key is a single verse; REPORTED either way. A range key whose tail
+//      fails is skipped: its lemma may end a line early.
+// `<roman>:end` goes after the prosa's last non-empty line; the tail, if it matches that line, is confirmation.
+function letters(s) {
+  return fold(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]/g, '');
+}
+function prosaSections(roman) {
+  const out = []; // { f, lines: [{ start, end, text }] } — offsets into the body
+  for (const [f, body] of bodies) {
+    const lines = []; let at = 0;
+    for (const l of body.split('\n')) { lines.push({ start: at, end: at + l.length, text: l }); at += l.length + 1; }
+    let inSec = false, sec = null;
+    const fmEnd = body.startsWith('---\n') ? body.indexOf('\n---\n', 4) + 5 : 0;
+    for (const ln of lines) {
+      if (ln.start < fmEnd) continue;
+      const h = ln.text.match(/^## (\S+?)[.\s]/);
+      if (h) { inSec = h[1] === roman; if (inSec) { sec = { f, lines: [] }; out.push(sec); } continue; }
+      if (inSec) sec.lines.push(ln);
+    }
+  }
+  return out;
+}
+function placeCl(r) {
+  const roman = r.note_no.match(CL_KEY)[1];
+  const isEnd = /:end$/.test(r.note_no), isRange = /-/.test(r.note_no);
+  if (!r.note_text) { skipped.push({ ...r, why: 'no note text' }); return; }
+  const secs = prosaSections(roman);
+  if (!secs.length) { skipped.push({ ...r, why: `no "## ${roman}" section in the chunks` }); return; }
+  const [lemmaRaw, tailRaw = ''] = r.anchor.split('|').map(s => s.trim());
+  const tailParts = tailRaw.split('/').map(s => s.trim()).filter(Boolean);
+  const tail = letters(tailParts.at(-1) || '');
+  // a section's letter view, mapping each letter back to its line
+  const viewOf = sec => {
+    let view = '', lineOf = [];
+    sec.lines.forEach((ln, li) => {
+      const body = bodies.get(sec.f).slice(ln.start, ln.end);
+      const v = letters(body.replace(APPARATUS, ' '));
+      view += v; for (let k = 0; k < v.length; k++) lineOf.push(li);
+    });
+    return { view, lineOf };
+  };
+  const lineLetters = (sec, li) => letters(bodies.get(sec.f).slice(sec.lines[li].start, sec.lines[li].end).replace(APPARATUS, ' '));
+  let site = null, how = '';
+  if (isEnd) {
+    const sec = secs.at(-1);
+    let li = sec.lines.length - 1;
+    while (li >= 0 && !lineLetters(sec, li)) li--;
+    if (li < 0) { skipped.push({ ...r, why: `prosa ${roman} has no text` }); return; }
+    site = { sec, li };
+    how = tail && lineLetters(sec, li).endsWith(tail) ? "after the prosa's last line (tail confirms)" : "after the prosa's last line (tail does NOT match it: check)";
+  } else {
+    const lemma = letters(lemmaRaw);
+    if (lemma.length < 4) { skipped.push({ ...r, why: `lemma "${lemmaRaw}" too short to place` }); return; }
+    const occ = [];
+    for (const sec of secs) {
+      const { view, lineOf } = viewOf(sec);
+      let at = view.indexOf(lemma);
+      while (at !== -1) {
+        const first = lineOf[at], last = lineOf[at + lemma.length - 1];
+        const opensLine = !lineLetters(sec, first).length || lineLetters(sec, first).startsWith(view.slice(at, at + Math.min(lemma.length, lineLetters(sec, first).length)));
+        let end = null;
+        // from the lemma's FIRST line: the tail is the last words of the line the lemma STANDS on (TRANSCRIPTION-PLAN
+        // step 9), and a lemma may run on into the next line (XV:16 *Per quam provectus, praesulatus*: keyed, and
+        // placed, at line 16). A range's tail names its last line (`a b / c d`), whose last part is matched.
+        if (tail) for (let li = first; li <= Math.min(last + 3, sec.lines.length - 1); li++) if (lineLetters(sec, li).endsWith(tail)) { end = li; break; }
+        occ.push({ sec, first, last, end, opensLine });
+        at = view.indexOf(lemma, at + 1);
+      }
+    }
+    if (!occ.length) {
+      // The lemma as Clichtove prints it can differ from his verse line (a misprint in the lemma, *seplucro*,
+      // *noslri*; or a TEI error in the verse). The tail is read off the VERSE line, so it is the better witness to
+      // the place: placed only where the tail ends exactly ONE line of the prosa, and reported.
+      const ends = [];
+      if (tail.length >= 6) for (const sec of secs) sec.lines.forEach((_, li) => { if (lineLetters(sec, li).endsWith(tail)) ends.push({ sec, li }); });
+      if (ends.length === 1) {
+        site = ends[0]; how = `lemma "${lemmaRaw}" not in our Latin; placed by its TAIL "${tailParts.at(-1)}", which ends one line of prosa ${roman}: CHECK`;
+      } else { skipped.push({ ...r, why: `lemma "${lemmaRaw}" not found in prosa ${roman}${ends.length ? `, and its tail ends ${ends.length} lines` : ', nor its tail'} (plate vs TEI? adjudicate, do not guess)` }); return; }
+    }
+    let good = occ.filter(o => o.end !== null);
+    if (good.length > 1) { const ol = good.filter(o => o.opensLine); if (ol.length) good = ol; }
+    if (good.length === 1) { site = { sec: good[0].sec, li: good[0].end }; how = 'lemma + tail'; }
+    else if (site) { /* placed by tail above */ }
+    else if (good.length > 1) { skipped.push({ ...r, why: `lemma + tail occur ${good.length}× in prosa ${roman} — ambiguous` }); return; }
+    else if (occ.length === 1 && !isRange) { site = { sec: occ[0].sec, li: occ[0].last }; how = `lemma only — the tail "${tailParts.at(-1) || ''}" does not end a line in our Latin (plate vs TEI?): placed after the lemma's own line, CHECK`; }
+    else { skipped.push({ ...r, why: occ.length > 1 ? `lemma occurs ${occ.length}× in prosa ${roman} and the tail settles none` : `range key and the tail "${tailParts.at(-1) || ''}" ends no line after the lemma — placement unsafe` }); return; }
+  }
+  const { sec, li } = site;
+  const body = bodies.get(sec.f);
+  // prosaSections() read the CURRENT body, so the line's end already counts any note placed on it before this one
+  // (two notes on one line land in TSV order, i.e. printed order).
+  const at = sec.lines[li].end;
+  const noteText = r.note_text.trim().replace(/\[/g, '(').replace(/\]/g, ')').replace(/\s+/g, ' ');
+  const marker = ` [cl: ${r.note_no} | ${noteText}]`;
+  bodies.set(sec.f, body.slice(0, at) + marker + body.slice(at));
+  injected.push({ ...r, file: sec.f });
+  if (how !== 'lemma + tail') trimmed.push({ ...r, k: how, cl: true });
+  if (/^no/i.test(r.found)) trimmed.push({ ...r, k: `placed, although the reader marked "${r.found.slice(0, 120)}"`, cl: true });
+}
+
 if (!DRY) {
   for (const [f, body] of bodies) fs.writeFileSync(path.join(latDir, f), body);
   const mfPath = path.join(latDir, 'manifest.json');
   const mf = JSON.parse(fs.readFileSync(mfPath, 'utf8'));
   mf.plateNotes = {
-    source: `data/plate-notes/${idno}.tsv`,
+    source: argVal('--tsv') ? path.relative(ROOT, tsvPath) : `data/plate-notes/${idno}.tsv`,
     rows: rows.length,
     injected: injected.length,
-    ...(rows.some(r => r.layer !== 'cn') && { byLayer: Object.fromEntries([...LAYERS].map(l => [l, injected.filter(r => r.layer === l).length])) }),
+    ...(rows.some(r => r.layer !== 'cn') && { byLayer: Object.fromEntries([...LAYERS_PRE_CL, ...(rows.some(r => r.layer === 'cl') ? ['cl'] : [])].map(l => [l, injected.filter(r => r.layer === l).length])) }),
     trimmedAnchor: trimmed.length,
     headAnchored: headPlaced.length,
     skipped: skipped.length,
     sequenceOk: seqErrors.length === 0,
   };
   fs.writeFileSync(mfPath, JSON.stringify(mf, null, 2));
+}
+if (!DRY && SCRATCH_DIR) console.log(`(scratch run into ${latDir}: data/plate-notes/coverage.json not written)`);
+if (!DRY && !SCRATCH_DIR) {
 
   // Per-work capture status. Tier 3 = Migne's own notes recovered; "full" is claimed
   // ONLY when the numbered sequence is unbroken, because an unbroken sequence is the
@@ -302,7 +434,7 @@ if (!DRY) {
   const covPath = path.join(ROOT, 'data/plate-notes/coverage.json');
   const cov = JSON.parse(fs.readFileSync(covPath, 'utf8'));
   const series = (JSON.parse(fs.readFileSync(path.join(latDir, 'manifest.json'), 'utf8')).series || 'pl');
-  const volume = mf.volume;
+  const volume = JSON.parse(fs.readFileSync(path.join(latDir, 'manifest.json'), 'utf8')).volume;
   const entry = cov.works.find(w => String(w.idno) === String(idno));
   const next = {
     idno: String(idno), series, volume,
@@ -318,7 +450,7 @@ if (!DRY) {
 const tag = DRY ? '(dry run) ' : '';
 console.log(`${tag}${idno}: ${rows.length} plate notes — ${injected.length} injected, ${skipped.length} skipped`);
 if (!QUIET) for (const h of headPlaced) console.log(`  · note ${h.note_no} (col ${h.col}): excerpt began at the marker — placed after *${h.word}*`);
-if (!QUIET) for (const t of trimmed) console.log(`  · note ${t.note_no} (col ${t.col}): placed on a ${t.k}-word window — the wider anchor disagrees with our text`);
+if (!QUIET) for (const t of trimmed) console.log(t.cl ? `  · note ${t.note_no} (col ${t.col}): ${t.k}` : `  · note ${t.note_no} (col ${t.col}): placed on a ${t.k}-word window — the wider anchor disagrees with our text`);
 if (!QUIET) for (const s of skipped) console.log(`  ⚠ note ${s.note_no} (col ${s.col}): ${s.why}`);
 for (const e of seqErrors) console.error(`  ⛔ ${e}`);
 if (seqErrors.length) process.exit(2);

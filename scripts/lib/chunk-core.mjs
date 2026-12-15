@@ -48,8 +48,17 @@ const BTITLE = '\x05';
 // reaches a chunk file: the renderer strips it and records the line in the manifest
 // (`verseIndent`), so the Latin text stays clean for every downstream reader of the chunks.
 const IND = '\x06';
+// IND2 — PL verse mode only, a SECOND indent level (translation-style.md LS11; A7, 11514): a line the plate
+// sets one step deeper than the stanza indent (XII's short close). The TEI has no such level; a TEI patch
+// writes `rend="indent2"`. Lifted into the manifest as `verseIndent2`, exactly as IND is. (\x05 is BTITLE.)
+const IND2 = '\x07';
+// NUM — PL verse mode with `lineNumbers` only (LS11): the plate's marginal numeral, from <l n="…">, carried
+// as NUM_OPEN n NUM_CLOSE at the head of its line and lifted into the manifest as `verseNum`
+// ({ bodyLineIndex: "n" }). Never reaches a chunk file. Off, `n=` is dropped as it always was (LV6).
+const NUM_OPEN = '\x0e', NUM_CLOSE = '\x0f';
+const NUM_RE = /\x0e([^\x0f]*)\x0f/g;
 
-const words = s => s.replace(/\x06/g, ' ').split(/\s+/).filter(Boolean).length;
+const words = s => s.replace(/[\x06\x07]/g, ' ').replace(NUM_RE, ' ').split(/\s+/).filter(Boolean).length;
 
 // Match candidate [X] tokens and keep only those whose value is a real pb value
 // of THIS work. Exact-set matching is what makes weird pb forms safe: prose
@@ -225,7 +234,9 @@ export function chunkWork({ xml, work, textRec, idno, target = 1200, max = 1600,
     return s
       .replace(new RegExp(`\\s*(?:${NL}\\s*)+`, 'g'), '\n')
       .replace(/^\n+|\n+$/g, '')
-      .replace(new RegExp(`${IND}\\s*`, 'g'), IND);
+      .replace(new RegExp(`${IND}\\s*`, 'g'), IND)
+      .replace(new RegExp(`${IND2}\\s*`, 'g'), IND2)
+      .replace(/(\x0e[^\x0f]*\x0f)\s*/g, '$1');
   }
 
   // ---- lists and tables become atomic pre-rendered blocks (protected from the split) ----
@@ -268,7 +279,8 @@ export function chunkWork({ xml, work, textRec, idno, target = 1200, max = 1600,
       // ⭐ Verse mode breaks at the OPEN tag too. Without it the first line of every verse passage is
       // glued to the prose before it (7783: line 1 of the closing verse ended the sentence on *etc.*;
       // 7747: line 1 of every metrum would sit in its ARGUMENTUM). The TEI writes the indent two ways.
-      : NL + (/rend="indent"|\sindent="1"/.test(m) ? IND : ''));
+      : NL + (/rend="indent2"/.test(m) ? IND2 : /rend="indent"|\sindent="1"/.test(m) ? IND : '')
+        + (verse.lineNumbers && /\sn="([^"]+)"/.test(m) ? NUM_OPEN + m.match(/\sn="([^"]+)"/)[1] + NUM_CLOSE : ''));
 
   const segments = body.split(UNIT); // segment 0 = front matter before first div (often empty)
   const divs = [];
@@ -354,7 +366,7 @@ export function chunkWork({ xml, work, textRec, idno, target = 1200, max = 1600,
     // ⚑ Skip a leading book-title banner as well as a leading `## ` head: the incipit is what the
     // work's TEXT begins with, and a display line naming the book in Hebrew is not that. Without
     // this, 8950's incipit became "Hebraice dictus בראשית , BERESIT, id est In".
-    const incipit = colM.strip(text.replace(/^(?!## )[^\n]*\n+(?=## )/, '').replace(/^## .*\n+/, '')).replace(/\*/g, '').replace(/\x06/g, ' ').split(/\s+/).filter(Boolean).slice(0, 8).join(' ');
+    const incipit = colM.strip(text.replace(/^(?!## )[^\n]*\n+(?=## )/, '').replace(/^## .*\n+/, '')).replace(/\*/g, '').replace(/[\x06\x07]/g, ' ').replace(NUM_RE, ' ').split(/\s+/).filter(Boolean).slice(0, 8).join(' ');
     const meta = {
       workIdno: Number(work.workIdno),
       textIdno: Number(idno),
@@ -380,10 +392,17 @@ export function chunkWork({ xml, work, textRec, idno, target = 1200, max = 1600,
     let out = text;
     if (verse) {
       const lines = text.split('\n');
-      const ind = [];
-      lines.forEach((l, i) => { if (l.includes(IND)) { ind.push(i + 1); lines[i] = l.replace(new RegExp(IND, 'g'), ''); } });
+      const ind = [], ind2 = [], num = {};
+      lines.forEach((l, i) => {
+        if (l.includes(IND)) { ind.push(i + 1); l = l.replace(new RegExp(IND, 'g'), ''); }
+        if (l.includes(IND2)) { ind2.push(i + 1); l = l.replace(new RegExp(IND2, 'g'), ''); }
+        l = l.replace(NUM_RE, (_, n) => { num[i + 1] = n; return ''; });
+        lines[i] = l;
+      });
       out = lines.join('\n');
-      manifest.push({ ...meta, verseIndent: ind });
+      // verseIndent2 / verseNum are written only where they exist, so a listed work without them
+      // (7783, 9185) keeps a byte-identical manifest.
+      manifest.push({ ...meta, verseIndent: ind, ...(ind2.length && { verseIndent2: ind2 }), ...(verse.lineNumbers && { verseNum: num }) });
     } else manifest.push(meta);
     chunks.push({ name: `${String(ci).padStart(4, '0')}.md`, content: `---\n${fm}\n---\n\n${out}\n` });
   });

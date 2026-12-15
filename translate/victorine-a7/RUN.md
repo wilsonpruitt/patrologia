@@ -94,3 +94,24 @@ So, exactly as tier A's R2 (E11 by analogy):
 T5 rulings: **T5-1/2/3** by the above: marker only where s262 also carries it, then R5. **T5-4** indents follow the plate (T3-4).
 **T5-5** fusions carried as printed in note text (`auctorpenultinam`); the English renders the words. **T5-6** p761 corner "148":
 plate defect, recorded, no action.
+- 2026-12-15: **T6 DONE** (pp 767–773, XXII–XXVI): 33 notes, 3,508 words, 0 OPEN; 14 TEI errors to patch; numerals exact; one indent level.
+  Rulings (under R2): **T6-1** XXIII 84–85 swapped nouns, **T6-2** XXV 25 *humilis* dropped, XXVI intro *finati*: each is a plate-only
+  misprint IF s262 = TEI (then TEI stands, crux only); if s262 carries it too, patch + R5 marker. The stint reads s262. **T6-3** XXIII:10
+  anchors at line 10 (lemma *Itidem*, crux). **T6-4** *victute*, *iberatus* carried as printed (no visible strokes, T2-1); class by
+  s262 as above. **T6-5** indents follow the plate (XXIII 1, XXV 1 get indents).
+- 2026-12-15: **T7 DONE** (pp 774–780, XXVI–XXXI): 28 notes, 3,370 words, 0 OPEN; 14 TEI errors, 5 plate misprints (*Ecelesiæ*,
+  *trangressores*, *Quam*, *Angelique*, and *paschalti* in XXXII's intro on p780); census XXX:43 is printed 45.
+  Rulings: **T7-1** XXVI line 55 `n="35"` as printed (P3, LS11 slips carried). **T7-2** every misprint's class (crux-only vs marker)
+  is decided by s262 under R2 (W2 withdrawn), at the stint's read; *Angelique*, *Quam* included. **T7-3** *paschalti* goes to the
+  patch list under XXXII (T8 is told it is recorded). **T7-4** XXVIII:11 *facta* (sense *falsa*): real word; the stint fires `[cj:]`
+  only if it misleads and s262 does not correct it, else crux. **T7-5** prep part 2 corrects census/PROSE-TABLE (XXX:45, XIII:70,
+  XXII:1, XXII:19, IX:1, XII:35). **T7-6** XXXI head without final stop, as the plate.
+- 2026-12-15: **PREP part 1 DONE** (Opus; `PREP-1.md`): layer `cl` in injector/verifier/builder/scan-raw-markers; `indent2`
+  (`verseIndent2`), marginal numerals (`lineNumbers` → `verseNum`), `a7-merge-transcription.mjs`, `a7-stanza-patches.mjs`,
+  `pl-verse-entries.json`. Regressions byte-identical (4,509 verse chunk runs, 210 verify runs, 278K segment lines, 4 rebuilt works;
+  styles.css +5 rules). Merge T1–T6: 210 rows; placement 209/210 (VII:42 places after its TEI patch), 8 CHECK.
+  Rulings: **P1-1** the `segment.mjs` edit (`cl` masked from sentence stamping) is RATIFIED (0 diffs over 278,431 lines). **P1-2**
+  labels accepted: Latin "Vers. N. —", English "Verse N. —"/"Verses N-M. —", none on `:end`. **P1-3** patch order as proposed
+  (text patches first, then stanza patches with `--base-patches`). **P1-4** `index-work`, `align-sentences`, `lemma-inventory` learn
+  `cl` in part 2, before stamping/indexing. **P1-5** banner incipit quirk left (9185 parity). **P1-6** pre-existing 11613 drift
+  (one chunk vs HEAD rechunk; pages lacking `shelves.js`) logged, not this run's.

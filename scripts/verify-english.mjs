@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 // English-chunk verifier + dedupe scan (Acta lessons as validators).
-// Usage: node scripts/verify-english.mjs <textIdno>
+// Usage: node scripts/verify-english.mjs <textIdno> [--latin-dir <dir>] [--english-dir <dir>]
+//   (the two dirs default to src/latin/<idno> and src/english/<idno>; set them for a scratch test only)
 //
 // Per chunk, against its Latin twin:
 //   1. Frontmatter identical (verbatim copy rule).
@@ -33,8 +34,9 @@ import { hasMarkers, stripMarkers, compareMarked } from './lib/sentence-markers.
 const idno = process.argv[2];
 if (!idno) { console.error('usage: node scripts/verify-english.mjs <textIdno>'); process.exit(1); }
 const ROOT = path.join(import.meta.dirname, '..');
-const latDir = path.join(ROOT, 'src/latin', String(idno));
-const engDir = path.join(ROOT, 'src/english', String(idno));
+const argVal = flag => { const i = process.argv.indexOf(flag); return i > 0 ? process.argv[i + 1] : null; };
+const latDir = argVal('--latin-dir') ? path.resolve(argVal('--latin-dir')) : path.join(ROOT, 'src/latin', String(idno));
+const engDir = argVal('--english-dir') ? path.resolve(argVal('--english-dir')) : path.join(ROOT, 'src/english', String(idno));
 
 const manifest = JSON.parse(fs.readFileSync(path.join(latDir, 'manifest.json'), 'utf8'));
 const errs = [];
@@ -100,7 +102,9 @@ for (const c of manifest.chunks) {
   // ⭐ Floss's NOTAE [fn: a | …] (PL 122, E10) are prose and pair with an [nt:] exactly as the
   // asterisk/letter [cn:] layers do. His VARIAE LECTIONES [vl:] are readings, Latin-only like a
   // numbered [cn:], and are not matched here at all.
-  const anyNoteRe = /\[(n|nt|cn|fn|vl): ([^\]]*)\]/g;
+  // ⭐ Clichtove's commentary [cl: <prosa>:<key> | …] (A7, 11514; ruling C1) is prose under every prosa and pairs
+  // with a translated [nt:] like Floss's NOTAE: every [cl:] is in the sequence.
+  const anyNoteRe = /\[(n|nt|cn|fn|vl|cl): ([^\]]*)\]/g;
   // ⛔ ONLY the asterisk-keyed [cn: * | …] joins the sequence. Migne's NUMBERED
   // conjectures stay Latin-only exactly as ruled on 2026-08-18 — "Forte earum" is a
   // reading, not a statement, and needs no English twin. Including them here failed
@@ -126,7 +130,7 @@ for (const c of manifest.chunks) {
     errs.push(`${name}: note markers — Latin ${latNotes.length}, English ${engNotes.length}`);
   else latNotes.forEach((n, i) => {
     const e = engNotes[i];
-    if (n.kind === 'cn' || n.kind === 'fn' || n.kind === 'vl') {
+    if (n.kind === 'cn' || n.kind === 'fn' || n.kind === 'vl' || n.kind === 'cl') {
       if (e.kind !== 'nt')
         errs.push(`${name}: note ${i} is a plate note [${n.kind}: …] in the Latin but [${e.kind}: …] in the English — it must be a translated [nt: …]`);
       else if (!e.text)
@@ -217,6 +221,12 @@ for (const c of manifest.chunks) {
     if (!/^[0-9]+\*?\+? \| \S/.test(m[1])) errs.push(`${name}: [vl: ${m[1]}] is malformed — the form is [vl: <Floss's raised number>[+ if prose] | <his note>]`);
   for (const m of [...lat.body.matchAll(fnRe)])
     if (!/^(?:[a-z]+|[0-9]+|\*) \| \S/.test(m[1])) errs.push(`${name}: [fn: ${m[1]}] is malformed — the form is [fn: <Floss's raised letter, or * outside any sequence> | <his note>]`);
+  // 9b′. Clichtove's commentary (A7): [cl: <prosa roman>:<VERS. key as printed> | …], LATIN-ONLY; its English is [nt:].
+  const clRe = /\[cl: ([^\]]*)\]/g;
+  if (/\[cl: /.test(eng.body))
+    errs.push(`${name}: [cl:] marker found in the ENGLISH chunk — Clichtove's note belongs to the Latin only (its English is [nt: …])`);
+  for (const m of [...lat.body.matchAll(clRe)])
+    if (!/^[IVXL]+:(?:[0-9]+(?:-[0-9]+)?|end) \| \S/.test(m[1])) errs.push(`${name}: [cl: ${m[1].slice(0, 60)}] is malformed — the form is [cl: <prosa>:<VERS. key> | <his note>]`);
 
   // 9d. [gr: …] — E19 (Eriugena E6, 9183): "Migne's Greek ‹Greek words›, "gloss"" at the point where the
   // Latin and the Greek part company. ENGLISH-ONLY, the mirror of Pattern 16 [lat:] (PG only): it needs no
@@ -323,7 +333,7 @@ for (const c of manifest.chunks) {
     // [cn: …] is Migne's apparatus, not his text: it must not count toward the Latin
     // word total, or every recovered note would push the ratio down and read as though
     // the English had lost words it never had.
-    .replace(cnRe, '').replace(vlRe, '').replace(fnRe, '')
+    .replace(cnRe, '').replace(vlRe, '').replace(fnRe, '').replace(clRe, '')
     // a [fig:] caption is apparatus on both sides (the Latin's letters and the English's translation of them)
     .replace(figRe, '')
     // [gr: …] is our English-only apparatus (E19): not the author's word count, like [ed:]/[var:]
@@ -333,7 +343,7 @@ for (const c of manifest.chunks) {
   // note counts as English the author never wrote and pushes the ratio up — on Baruch,
   // 51 Latin words against a 25-word note, it read as 1.92 and failed a work that had
   // gained nothing but Migne's own footnote.
-  const cnPositions = latNotes.map((n, i) => (n.kind === 'cn' || n.kind === 'fn' || n.kind === 'vl' ? i : -1)).filter(i => i >= 0);
+  const cnPositions = latNotes.map((n, i) => (n.kind === 'cn' || n.kind === 'fn' || n.kind === 'vl' || n.kind === 'cl' ? i : -1)).filter(i => i >= 0);
   const stripEng = b => cnPositions.reduce((acc, i) => {
     const t = engNotes[i] && engNotes[i].text;
     return t ? acc.replace(`[${engNotes[i].kind}: ${t}]`, '') : acc;

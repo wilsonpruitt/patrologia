@@ -1,7 +1,8 @@
 #!/usr/bin/env node
 // Render a translated work as a static parallel Latin|English page in the
 // approved migne.app design (sketch/, commit 0c149a4).
-// Usage: node scripts/build-work-page.mjs <textIdno>
+// Usage: node scripts/build-work-page.mjs <textIdno> [--latin-dir <dir>] [--english-dir <dir>] [--site-dir <dir>]
+//   (scratch tests only: read the chunks from, and write the page + siblings + styles.css under, other dirs)
 // Emits site/pl/<vol>/<slug>/index.html (+ site/styles.css copied from sketch).
 //
 // Sections = `## ` blocks; Latin and English chunks carry identical section
@@ -20,8 +21,10 @@ import { plVerse } from './lib/pl-verse.mjs';
 const idno = process.argv[2];
 if (!idno) { console.error('usage: node scripts/build-work-page.mjs <textIdno>'); process.exit(1); }
 const ROOT = path.join(import.meta.dirname, '..');
-const latDir = path.join(ROOT, 'src/latin', String(idno));
-const engDir = path.join(ROOT, 'src/english', String(idno));
+const argVal = flag => { const i = process.argv.indexOf(flag); return i > 0 ? process.argv[i + 1] : null; };
+const latDir = argVal('--latin-dir') ? path.resolve(argVal('--latin-dir')) : path.join(ROOT, 'src/latin', String(idno));
+const engDir = argVal('--english-dir') ? path.resolve(argVal('--english-dir')) : path.join(ROOT, 'src/english', String(idno));
+const SITE = argVal('--site-dir') ? path.resolve(argVal('--site-dir')) : path.join(ROOT, 'site');
 const manifest = JSON.parse(fs.readFileSync(path.join(latDir, 'manifest.json'), 'utf8'));
 
 // PL verse mode (data/pl-verse.json; translation-style.md LV6, LV10, LV11). Off for every work not
@@ -40,13 +43,56 @@ if (VERSE) for (const c of manifest.chunks) {
     verseIndentIds.add(`${c.chunk}.${m[1]}`);
   }
 }
+// LS11 (A7, 11514): a second indent level (`verseIndent2`, from a TEI `rend="indent2"`) and the plate's marginal
+// numerals (`verseNum`, { bodyLineIndex: "n" }, verse works with `lineNumbers` only). Keyed by ⟦p⟧ id like the indent.
+// The numeral is printed once, on the LATIN row (ruling C3); the English row beside it carries none. A work whose
+// manifest has neither key takes none of these paths.
+const verseIndent2Ids = new Set(), verseNumById = new Map();
+if (VERSE) for (const c of manifest.chunks) {
+  if (!c.verseIndent2?.length && !(c.verseNum && Object.keys(c.verseNum).length)) continue;
+  const lines = fs.readFileSync(path.join(latDir, `${String(c.chunk).padStart(4, '0')}.md`), 'utf8').split('\n---\n').slice(1).join('\n---\n').split('\n');
+  const pidAt = i => {
+    const m = (lines[i] ?? '').match(/^⟦p(\d+[a-z]?)⟧/);
+    if (!m) { console.error(`verse indent/numeral: chunk ${c.chunk} line ${i} has no ⟦p⟧ id ("${(lines[i] ?? '').slice(0, 50)}") — re-chunk and re-stamp`); process.exit(1); }
+    return `${c.chunk}.${m[1]}`;
+  };
+  for (const i of c.verseIndent2 ?? []) verseIndent2Ids.add(pidAt(i));
+  for (const [i, n] of Object.entries(c.verseNum ?? {})) verseNumById.set(pidAt(Number(i)), n);
+}
+
+// [cl: <prosa>:<key> | …] — CLICHTOVE'S commentary under each prosa (A7, 11514; ruling C1, LS9), recovered from the
+// plate by inject-plate-notes.mjs at the end of the verse line it keys. Latin-only; the English carries a translated
+// [nt: …] at the same position. The note text excludes the key, and the builder prints it: Latin `Vers. 58. —`,
+// English `Verse 58. —` (a range `Verses 11-12. —`; `<prosa>:end`, the unkeyed close, has no label). To label the
+// English twin the [nt:] at each [cl:] position is rewritten [ntcl: <key> | …] for rendering (HTML only; the chunk
+// and the export are untouched). Positional exactly as verify-english.mjs pairs them, which has already proved the
+// two sequences match.
+const clKeyNum = k => (k.split(':')[1] === 'end' ? null : k.split(':')[1]);
+const clLabel = (k, lang) => {
+  const n = clKeyNum(k);
+  if (!n) return '';
+  return `<span class="cl-label">${lang === 'la' ? 'Vers.' : /-/.test(n) ? 'Verses' : 'Verse'} ${n}. \u2014</span> `;
+};
+const NOTE_SEQ = /\[(n|nt|cn|fn|vl|cl): ([^\]]*)\]/g;
+const inNoteSeq = (k, t) => k === 'vl' ? /^[0-9]+\*?\+\s*\|/.test(t) : (k !== 'cn' || /^(?:\*{1,3}|[a-z])\s*\|/.test(t));
+function labelClTwins(engRaw, latRaw) {
+  if (!latRaw.includes('[cl: ')) return engRaw;
+  const lat = [...latRaw.matchAll(NOTE_SEQ)].filter(m => inNoteSeq(m[1], m[2]));
+  let i = 0;
+  return engRaw.replace(/\[(n|nt|cn|fn|vl): ([^\]]*)\]/g, (m0, k, t) => {
+    if (k === 'vl') return m0;
+    const l = lat[i++];
+    return l && l[1] === 'cl' && k === 'nt' ? `[ntcl: ${l[2].split(' | ')[0]} | ${t}]` : m0;
+  });
+}
 
 // Phase 0/B ⟦pN⟧/⟦sN⟧ markers: kept (with the chunk number folded into the paragraph id,
 // ⟦p1.4⟧ = chunk 1 paragraph 4) only for the parallel reading view, where inlineHtml turns
 // them into empty .sm boundary spans for sentence highlighting. Every other use (the
 // export, word counts) gets them stripped.
 const body = (f, chunk, keep) => {
-  const raw = fs.readFileSync(f, 'utf8').replace(/^---\n[\s\S]*?\n---\n/, '');
+  let raw = fs.readFileSync(f, 'utf8').replace(/^---\n[\s\S]*?\n---\n/, '');
+  if (keep && f.startsWith(engDir + path.sep)) raw = labelClTwins(raw, fs.readFileSync(path.join(latDir, path.basename(f)), 'utf8'));
   return keep ? raw.replace(/⟦p(\d+[a-z]?)⟧/g, `⟦p${chunk}.$1⟧`) : stripMarkers(raw);
 };
 const joined = (dir, keep = false) => manifest.chunks
@@ -310,6 +356,10 @@ function inlineHtml(s, { anchorIds, state }) {
     // from his source editions, Martène / d'Achery). Not Floss's, and not Migne's own Forte conjectures ([cn:]).
     .replace(/\[fn: ([0-9]+) \| ([^\]]*)\]/g, (_, n, note) =>
       `<span class="${noteCls(note, 'floss')}" title="${esc(`Editor's note (${n}) at the foot of this page, reprinted from the source edition, not Migne's own`)}"><span class="floss-label">(${n}) Ed. note</span> ${ital(note)}</span>`)
+    // [cl: XVII:58 | …] (Latin) and its labelled English twin [ntcl: XVII:58 | …]: Clichtove's commentary (A7). A
+    // block under the verse line it keys; see clLabel above. Not Migne's voice: the hover says whose.
+    .replace(/\[(cl|ntcl): ([IVXL]+:[0-9a-z-]+) \| ([^\]]*)\]/g, (_, k, key, note) =>
+      `<span class="notecite prose clnote" title="${esc(`Clichtove's commentary (Elucidatorium, Basel 1517), printed by Migne under the prosa${clKeyNum(key) ? `, keyed to verse ${clKeyNum(key)}` : ''}`)}">${clLabel(key, k === 'cl' ? 'la' : 'en')}${ital(note)}</span>`)
     // LV10: the reprinted edition's bold page numerals (verse-mode works with boldNumerals only)
     .replace(/\*\*([0-9]+)\*\*/g, (m, n) => VERSE?.boldNumerals ? `<b class="edpage">${n}</b>` : m)
     .replace(/\*([^*]+)\*/g, '<i>$1</i>')
@@ -344,6 +394,9 @@ function figureHtml(m, opts) {
   return `<figure class="plate-fig"${opts.anchorIds ? ` id="fig-${id}"` : ''}>${body}<figcaption><p class="figcap">${capHtml}</p></figcaption></figure>`;
 }
 
+// a one-line block still renders as verse if its line carries a deeper indent or a numeral (never true for a work
+// without verseIndent2/verseNum, so 7783/9185 keep their single-line blocks as before)
+const verseLineMarked = l => { const pid = l.match(/^⟦p([0-9.]+[a-z]?)⟧/)?.[1]; return !!pid && (verseIndent2Ids.has(pid) || verseNumById.has(pid)); };
 function blockHtml(text, opts) {
   const blocks = text.split(/\n\n+/);
   const html = [];
@@ -364,13 +417,20 @@ function blockHtml(text, opts) {
       html.push('<ul>' + lines.map(l =>
         l.startsWith('- ') ? `<li>${inlineHtml(l.slice(2), opts)}</li>` : `<li class="colmark">${inlineHtml(l.trim(), opts)}</li>`
       ).join('') + '</ul>');
-    } else if (VERSE && lines.length > 1) {
+    } else if (VERSE && (lines.length > 1 || verseLineMarked(lines[0]))) {
       // A verse block: one printed line per row. A prose line in the same block (the sentence before
       // the verse) is still justified, because a line ending in a forced break is never stretched.
-      html.push(`<p class="verse">${lines.map(l => {
+      const rows = lines.map(l => {
         const pid = l.match(/^⟦p([0-9.]+[a-z]?)⟧/)?.[1];
-        return (pid && verseIndentIds.has(pid) ? '<span class="vin"></span>' : '') + inlineHtml(l, opts);
-      }).join('<br>\n')}</p>`);
+        const num = pid && opts.lang === 'la' && verseNumById.get(pid);
+        return (num ? `<span class="ln" aria-hidden="true">${esc(num)}</span>` : '')
+          + (pid && verseIndentIds.has(pid) ? '<span class="vin"></span>' : '')
+          + (pid && verseIndent2Ids.has(pid) ? '<span class="vin2"></span>' : '')
+          + inlineHtml(l, opts);
+      });
+      // a line ending in Clichtove's note (a block) needs no <br>: the block already ends the row
+      html.push(`<p class="verse">${rows.map((r, i) => i === rows.length - 1 ? r
+        : r + (/\[(?:cl|ntcl): [^\]]*\]\s*$/.test(lines[i]) ? '\n' : '<br>\n')).join('')}</p>`);
     } else {
       html.push(`<p>${inlineHtml(b.replace(/\n/g, ' '), opts)}</p>`);
     }
@@ -394,7 +454,7 @@ const engState = { col: String(manifest.colFirst ?? '').toLowerCase() };
 // The banner is one line of display type standing above the first section, in both columns.
 const bookTitle = (latSecs.preamble || engSecs.preamble) ? `
 <div class="col-rules passage book-title">
-  <div><div class="coltext latin" lang="la">${blockHtml(latSecs.preamble, { anchorIds: false, state: { col: latState.col } })}</div></div>
+  <div><div class="coltext latin" lang="la">${blockHtml(latSecs.preamble, { anchorIds: false, state: { col: latState.col }, lang: 'la' })}</div></div>
   <div><div class="coltext english" lang="en">${blockHtml(engSecs.preamble, { anchorIds: false, state: { col: engState.col } })}</div></div>
 </div>` : '';
 
@@ -403,7 +463,7 @@ const passages = bookTitle + latSecs.map((ls, i) => `
   <div>
     <h2 class="canon-head" lang="la">${inlineHtml(ls.head, { anchorIds: false, state: latState })}</h2>
     <div class="coltext latin" lang="la">
-${blockHtml(ls.text, { anchorIds: true, state: latState })}
+${blockHtml(ls.text, { anchorIds: true, state: latState, lang: 'la' })}
     </div>
   </div>
   <div>
@@ -576,7 +636,7 @@ document.addEventListener('DOMContentLoaded', function () {
 </html>
 `;
 
-const outDir = path.join(ROOT, 'site/pl', String(vol), slug);
+const outDir = path.join(SITE, 'pl', String(vol), slug);
 fs.mkdirSync(outDir, { recursive: true });
 fs.writeFileSync(path.join(outDir, 'index.html'), html);
 // plate figures: copy exactly the traces this page uses beside it (site/pl/<vol>/<slug>/fig/); a page with none touches nothing
@@ -588,7 +648,7 @@ if (usedFigs.size) {
 }
 
 writeWorkSiblings({
-  outParentDir: path.join(ROOT, 'site/pl', String(vol)),
+  outParentDir: path.join(SITE, 'pl', String(vol)),
   slug, canonical, title, author: authorNames, sourceEdition, sourceLang: 'la',
   sourceText: joined(latDir),
   englishText: joined(engDir),
@@ -997,7 +1057,14 @@ css += `
 /* PL verse mode (translation-style.md LV6): one printed line per row; the TEI's indent */
 .coltext p.verse .vin { display: inline-block; width: 1.5em; }
 .coltext b.edpage { font-weight: 700; }
+/* LS11 (A7, Adam of St Victor): a second, deeper indent (XII's short closes) and the plate's marginal numerals,
+   printed as Migne prints them, every fifth line, on the Latin side only, at the outer edge of the verse row. */
+.coltext p.verse .vin2 { display: inline-block; width: 3em; }
+.coltext p.verse .ln { float: right; margin-left: .6em; font-family: var(--didot); font-size: .72rem; color: var(--encre-douce); }
+/* Clichtove's commentary ([cl:], LS9): a block of small type under the verse line it keys, label in small capitals. */
+.coltext p.verse .clnote { display: block; white-space: normal; margin: .25em 0 .55em 1.5em; font-size: .82em; line-height: 1.45; text-align: justify; hyphens: auto; }
+.clnote .cl-label { font-variant: small-caps; letter-spacing: .04em; }
 `;
-fs.writeFileSync(path.join(ROOT, 'site/styles.css'), css);
+fs.writeFileSync(path.join(SITE, 'styles.css'), css);
 
-console.log(`built site/pl/${vol}/${slug}/index.html (${latSecs.length} sections) + site/styles.css`);
+console.log(`built ${path.relative(ROOT, SITE) || 'site'}/pl/${vol}/${slug}/index.html (${latSecs.length} sections) + site/styles.css`);

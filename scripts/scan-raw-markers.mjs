@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Pre-deploy gate: no inline marker may reach the reader as literal bracket text.
-// Usage: node scripts/scan-raw-markers.mjs   (exit 1 = a marker shipped raw)
+// Usage: node scripts/scan-raw-markers.mjs [--site-dir <dir>]   (exit 1 = a marker shipped raw; the dir is for scratch builds)
 //
 // WHY THIS EXISTS. Twice now a marker has been specced, verified, logged in
 // cruces and gate-green, and still rendered to the reader as literal brackets,
@@ -27,11 +27,13 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const ROOT = path.join(import.meta.dirname, '..');
-const SITE = path.join(ROOT, 'site');
+const sdi = process.argv.indexOf('--site-dir');
+const SITE = sdi > 0 ? path.resolve(process.argv[sdi + 1]) : path.join(ROOT, 'site');
 
 // Every inline marker in the vocabulary. Grown by attestation, like every other
 // list in this repo — add one here the same commit you add it to a builder.
-const MARKERS = ['n', 'nt', 'f', 'sic', 'ed', 'var', 'lat', 'cj', 'gr', 'cn', 'vl', 'fn', 'b', 'bid', 'fig'];
+// cl = Clichtove's commentary (A7, 11514); ntcl = the builder's internal label form of its English [nt:] twin.
+const MARKERS = ['n', 'nt', 'f', 'sic', 'ed', 'var', 'lat', 'cj', 'gr', 'cn', 'vl', 'fn', 'b', 'bid', 'fig', 'cl', 'ntcl'];
 // ⟦pN⟧/⟦sN⟧ (Phase 0, V2-PLAN.md) carry no colon; the ⟦ glyph is the tell.
 const RAW = new RegExp(`\\[(?:${MARKERS.join('|')}):|⟦`, 'g');
 
