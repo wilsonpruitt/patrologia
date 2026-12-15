@@ -1,5 +1,11 @@
 ⏸ **UI change ready, deploy held** (Wilson 2026-12-06): uneven column split (PL 1:1.35, PG 1:1.2; source .93/.9rem) + Computus table overrun fix, committed locally (d0683d22, 103a17bd); ships with the next work's deploy (R3 Ad Thalassium), which still needs its own OK.
 
+## ▶ 2026-12-14 — VICTORINE TIER A (A1–A6 letters + A8 Walter) BUILT LOCALLY, preflight 13/13 (ecf07b05, local, unpushed)
+- Run file `translate/victorine-a/RUN.md` (all rulings R1–R5, blind fixes). 7 works, 29 chunks, ≈32K words; 18 editors' numbered foot notes recovered (`[fn: N]`, "(N) Ed. note").
+- ⬜ Wilson: read the DRAFT About texts (`data/work-about.json` 11513 11517 10826 11516 11518 11525 11577) + six DRAFT bios (`data/author-bios.json`); Walter's older bio (2026-07-28) is from encyclopedia memory: trim?; A3 = St Victor of MARSEILLE (keep/drop); A3 slug is bare `epistola`.
+- Then: strip DRAFT → rebuild → ONE deploy (OK) → push (OK) → englishState ours ×7 (OK). sitemap.xml has no generator (9179 missing too).
+- ⬜ A7 Adam's sequences: Fable verse pilot first (own session). ⬜ A9 Absalon *Sermones* (PL 211, 113K, ≈12–17M): Wilson's call (`translate/victorine-a/ABSALON-CHECK.md`: identity disputed).
+
 ## ▶ 2026-12-09 (later) — ERIUGENA E7 *De praedestinatione* (9179) LIVE (dpl_8WSZd1wPEbEcQ745Mke6JmKCdds5), ours, pushed 94ec8a35
 - Run file `translate/eriugena-e7-praedestinatione/RUN.md`. ≈3.6M. Sweep-before-translation worked: 35 blind findings (E8 had 179).
 - ⬜ NEXT in the Eriugena queue: **E9 *Periphyseon*** (9177, 441–1022D, 213.7K words, English exists in print) — ≈25–30M, own "which model, and go?". E6 full print version also open.
