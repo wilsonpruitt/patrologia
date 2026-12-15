@@ -4,7 +4,7 @@
 - Run file `translate/victorine-a/RUN.md` (all rulings R1–R5, blind fixes). 7 works, 29 chunks, ≈32K words; 18 editors' numbered foot notes recovered (`[fn: N]`, "(N) Ed. note").
 - ⬜ Wilson: read the DRAFT About texts (`data/work-about.json` 11513 11517 10826 11516 11518 11525 11577) + six DRAFT bios (`data/author-bios.json`); Walter's older bio (2026-07-28) is from encyclopedia memory: trim?; A3 = St Victor of MARSEILLE (keep/drop); A3 slug is bare `epistola`.
 - Then: strip DRAFT → rebuild → ONE deploy (OK) → push (OK) → englishState ours ×7 (OK). sitemap.xml has no generator (9179 missing too).
-- ⬜ A7 Adam's sequences: Fable verse pilot first (own session). A9 Absalon *Sermones*: PARKED by Wilson 2026-12-15 (skip for now; `translate/victorine-a/ABSALON-CHECK.md` if revisited).
+- ✅ A3 kept (Wilson 2026-12-15). ✅ A7 verse pilot DONE 2026-12-15 (Fable): LS1–LS12 in `translation-style.md`; `translate/victorine-a7/PILOT.md` = findings + setup list. Plate carries Clichtove's foot commentary (not in TEI, ≈25–35K words): run ≈ 7–9.5M, ⬜ Wilson's "which model, and go?". A9 Absalon *Sermones*: PARKED by Wilson 2026-12-15 (skip for now; `translate/victorine-a/ABSALON-CHECK.md` if revisited).
 
 ## ▶ 2026-12-09 (later) — ERIUGENA E7 *De praedestinatione* (9179) LIVE (dpl_8WSZd1wPEbEcQ745Mke6JmKCdds5), ours, pushed 94ec8a35
 - Run file `translate/eriugena-e7-praedestinatione/RUN.md`. ≈3.6M. Sweep-before-translation worked: 35 blind findings (E8 had 179).

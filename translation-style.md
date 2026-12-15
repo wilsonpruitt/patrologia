@@ -1079,6 +1079,130 @@ a word of the line.
   The words for sorrow are kept apart (*moestus* sorrowful, *tristis* sad, *flebilis* tearful, *miser* wretched), and so
   are *finis* end and *terminus* limit.
 
+## Latin rhymed sequences (Adam of St Victor, PL 196): register rules (Fable pilot, 2026-12-15)
+
+The first rhymed accentual verse in the corpus: the 36 *prosae* of text 11514 (PL 196.1423A–1534A, 2,373 lines), which
+Migne reprints from Clichtove's *Elucidatorium ecclesiasticum* (Basel 1517) with Clichtove's prose introduction before
+each and his commentary under each. Anchor: `translate/victorine-a7/ANCHOR.en.md` (I *Heri mundus exsultavit* entire,
+IV *Mundi renovatio* entire, XII *Jerusalem et Sion filiae* lines 1–28, one introduction, two commentary notes); read
+it before translating a line. Glossary and scope: `GLOSSARY.md` and `PILOT.md` beside it. **LV1–LV11 hold except where
+an LS rule says otherwise** (LS1 replaces LV1's unit; LS5 replaces LV5's rule for points). The *Epitaphium* (11328) is
+four elegiac couplets and is plain LV; only its glossary row *clarus* is shared.
+
+### LS1. The stanza is the unit of sense; the line is the unit of the page
+The plate's full stop is not a sentence end here (LS5), so LV1's unit cannot be used. **The unit is the stanza,
+Clichtove's *versus*: the lines from one indented line to the next.** The plate's indent defines it, never the TEI's
+`<p>` (IV runs 28 lines as one paragraph in the TEI; the plate has four stanzas of seven), and Clichtove's
+introduction, which counts the stanzas and their lines, is the check. For each stanza the English has exactly as many
+lines as the Latin. A word may move within its stanza, the fewest words the shortest distance, never more than two
+rows (LV1). **A word never crosses into another stanza**, even where one sentence spans the pair (I lines 7–12: the
+subject fills stanza 3 and its verbs stanza 4, and each stays where it is). The stint records in the cruces only a row
+left holding nothing of its own Latin line.
+
+### LS2. No rhyme, no metre, no padding
+As LV2, and said again because every earlier English of these texts rhymes. A seven-syllable line gives an English
+line of three to seven words. Nothing is added to fill a row and no word is chosen for its sound.
+
+### LS3. What the rhyme made the poet do is not rendered
+- **Plurals taken for the rhyme** (*natalitia* with *laetitia*, *primordia* with *victoria*, *gaudia*) take the number
+  English bears. A plural that is plural in prose stays plural (*solemnia*, *praemia*).
+- **A subject or a name held to the last line for the rhyme** (*Stephanus* at I 12 and I 39) comes up to its verb, one
+  row, inside the stanza.
+- **A run of rhyming adjectives or comparatives** (IV 8–11 *mobilis, volubilis, labilis, stabilis*; IV 15–17) is a list
+  the poet chose and stays a list, each item in its row. The English does not hunt matching endings.
+- The number of a pronoun or verb is kept as printed, and *thou* is the singular (LV3, Pattern 17).
+
+### LS4. What the poet chose is kept: the repeated word, the figure, the name
+- **A word the poem repeats is repeated**, the same English word each time: *Clarus … clarus … Clarus*; *Testis*
+  three times; *exsultavit … exsultans*; *triumphavit … triumphans*; *Tibi … Tibi*; *lux* at I 10 answered by *Lucis*
+  at I 15 (so *sub hac luce* is "under this light", never "on this day").
+- **The same stem in two forms keeps one English stem** (*lapidantium … Lapidans … lapidatur*: stoning, stoning,
+  stoned; *corona … coronati*).
+- **A play between two different words that sound alike is not manufactured** (*Certa certus*: "Contend, certain").
+  Nothing is noted.
+- **Greek words in Latin dress stay** (*Agonista*, "Agonist"; *Protomartyr*; *melos*, "melody" is the one exception,
+  being English already). Names stay names (LV4).
+
+### LS5. The plate's points are chant pointing; the English is pointed by sense
+Clichtove's colon marks the pause inside a stanza and his full stop the close of a line of melody; both fall in the
+middle of sentences (*Quod sex suscitaverit / Mortuos in Africa. / Augustinus asserit*; *Homo jam recuperat. / (Quod
+prius amiserat) / Paradisi gaudium.*). So:
+- **The Latin column keeps every point as the plate prints it.**
+- **In the English a point may stand only where the plate has one, and its weight is English's**: a plate full stop or
+  colon may be a comma, a semicolon, a colon or a full stop.
+- **A point English will not bear is dropped**: between a verb and its object, a subject and its complement
+  (*Tibi fiet mors, natalis.*).
+- **One addition is allowed: a full stop at the END of a line where a sentence closes and the plate has nothing**
+  (IV 25). Each is in the cruces. No point is added inside a line, no exclamation mark, no dash.
+- The plate's own brackets and question marks are kept.
+
+### LS6. The English adds no gloss
+The sequences work by naming a figure and leaving it (*Puer nostri forma risus*; *Nomen habes coronati*). The English
+names what the poem names and stops: no supplied proper name, no Scripture reference, no bracketed explanation, no
+translator's note in the verse. A pronoun English grammar needs (*tenere … In quo*, "to hold him in whom") is not a
+gloss. Allusions to Scripture are not quotations: no `[var:]` is fired on a verse line.
+
+### LS7. Clichtove's commentary is a witness to the construal, never the base
+As LV7, one tier closer: his notes stand under the text and quote it.
+- **Where the Latin allows two construals and his note takes one, follow him and cite the note in the crux**
+  (IV 21 *Post quae*, relative not copulative; I 54 *in omnibus*, "in them all"; I 68 *Revelato*, "revealed").
+- **Where his construal needs a word the verse does not have, the English takes the construal that needs none** and
+  the crux records his (IV 33–36: he makes Christ the subject and *Cherubim* a genitive).
+- **His lemma is evidence for the text.** Where the lemma and the TEI agree against the plate's verse line (*intepuit*,
+  *Jordanis*), that is a plate misprint in the line (LS10).
+- Never take an English word from him that the verse does not have.
+
+### LS8. Clichtove's introductions: his terms of art, one word each
+The introduction before each prose is his and is translated as prose (LV9). His vocabulary is technical and fixed
+(glossary): *prosa* "prose" (never "sequence"), ***versus* "verse" (he means the stanza)**, *clausula* "clause" (the
+line), *consonantia* "consonance" (never "rhyme"), *cadentia* "cadence", *responsum* "answer". His ordinals count
+stanzas ("in the sixth and the eighth verse"), and they are checked against the text before the stint moves on: a
+count that fails is a crux, not a correction. ⚑ **The *VERS. N.* keys of the commentary count LINES** (they are
+Migne's marginal numerals), while the commentary's own sentences still count stanzas (*Versus iste et quinque
+sequentes*). Both are "verse" in English, because both are *versus* in the Latin; one sentence in the About text
+explains the two counts. The stint never renumbers either.
+
+### LS9. The commentary tier, if the run recovers it (`PILOT.md` § 1: Wilson's scope decision)
+- Form: `VERSE 28. — *Thou hast the name of one crowned.*` then the note as prose. Small capitals and the dash as the
+  plate; a range as printed (*VERS. 11-12.*).
+- **The lemma is the English verse row, word for word**, when the lemma is one whole line. When the lemma is part of a
+  line, two lines, or a line whose English row has lent a word to its neighbour, the lemma is the lemma's own words in
+  the same English vocabulary, and nothing more.
+- His italics for a word under discussion (*coronam*, *stephano*) are kept as italics, and a Latin or Greek word he
+  discusses as a word stays in its own language, glossed by his own gloss.
+- His Scripture is quoted as he quotes it; `[var:]` against the on-disk Clementine applies here as in any prose (R4),
+  under the plate gate.
+
+### LS10. The plate, the TEI and the misprints
+PL 196 exists in more than one printing (R2 of `translate/victorine-a/RUN.md`), and in the piloted pages our one scan
+prints five words the TEI does not (*Penetra*, *pluvit*, *imtepuit*, *Jordana*, *Haec qui*), each a misprint and each
+right in the TEI. **Where the plate's word is a misprint and the TEI's word construes, the TEI stands, with a crux and
+no `[sic:]`.** Where the plate is clean and differs, patch the TEI. A line that will not rhyme or will not count is a
+lead to look at the plate, never a licence to emend (LV8). Nothing stands on one witness: the run finds a second copy
+of PL 196 cols 1423–1534 before any `[sic:]` is fired, and the right column of every recto is clipped at the gutter
+in ours.
+
+### LS11. Mechanism (owed by the run's setup, before chunking)
+- **List 11514 and 11328 in `data/pl-verse.json` before chunking** (LV11). One printed line is one line of the file
+  and its own `⟦p⟧`; the English mirrors it line for line.
+- **Stanza division and indents come from the plate.** The TEI marks the first line of a stanza three ways
+  (`rend="indent"`, `indent="1"` on a numbered line, a leading space) and sometimes not at all; setup normalises them
+  by patch against the plate. **Two indent levels are needed**: the stanza's first line, and the deeper-set short
+  close of the stanzas of XII and its kind. The builder has one level today.
+- **The marginal numerals are kept as printed** (TEI `n=`), every fifth line, and shown: the commentary cites by them.
+  They are Migne's and they slip (IV prints 30 beside the 31st line); a slip is a crux and is never recounted. This
+  departs from LV6, which drops marginal numbers where nothing cites them.
+- No blank line between stanzas in the files: the plate has none and the indent is the division (LV6). Whether the
+  page opens a small gap before an indented line is a display option in `pl-verse.json`.
+- The banner of col. 1423 is recovered by patch and translated: "SEQUENCES OF ADAM OF SAINT VICTOR. (Clichtove,
+  *Elucidatorium ecclesiasticum*, Basel 1517, folio.)" The plate prints *Elucidarium*; that is carried as printed in
+  the Latin, and the crux says so.
+
+### LS12. Fixed vocabulary
+`translate/victorine-a7/GLOSSARY.md`. Kept apart: *laetitia* gladness and *gaudium* joy; *natalitia* birth-feast and
+*natalis* birthday; *odor* odour and *fragrantia* fragrance; *figura*, *typus*, *praesignare*. OPEN rows (*clarus*
+across both works, *merces* and *praemium*, *praeconium*) are settled by setup against the whole text.
+
 ## Patterns
 
 ### 1. Partitive genitive fronted — never "of Xs some"
