@@ -1,0 +1,45 @@
+{
+  "workIdno": 6285,
+  "textIdno": 11328,
+  "title": "Epitaphium",
+  "authors": [
+    "Adamus de Sancto Victore"
+  ],
+  "series": "pl",
+  "volume": 185,
+  "colFirst": "0568",
+  "colLast": "0569",
+  "sourceWords": 83,
+  "sourceNotes": 0,
+  "sourcePbMarks": 2,
+  "chunkCount": 1,
+  "chunks": [
+    {
+      "workIdno": 6285,
+      "textIdno": 11328,
+      "work": "Epitaphium",
+      "authors": [
+        "Adamus de Sancto Victore"
+      ],
+      "series": "pl",
+      "volume": 185,
+      "chunk": 0,
+      "chunkCount": 1,
+      "colContext": "0568",
+      "colFirst": "0568",
+      "colLast": "0569",
+      "heads": [
+        "S. BERNARDI EPITAPHIUM,"
+      ],
+      "words": 85,
+      "noteCount": 0,
+      "incipit": "## Auctore Adamo de Sancto-Victore. Clarae sunt Valles",
+      "verseIndent": [
+        6,
+        8,
+        10,
+        12
+      ]
+    }
+  ]
+}

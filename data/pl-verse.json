@@ -6,5 +6,14 @@
   "9185": {
     "plate": "PL 122 cols 1221C-1222D read at the archive plate (patrologiaecurs113unkngoog n649, corners 1221/1222; leaf = (col+77)/2 in this range) by the E4 chunker 2026-12-08: elegiac couplets lineated, pentameters indented, marginal line numbers every fifth line. Every <l> in this TEI is a line the plate lineates (Sections I-V; Section V sets each Greek line under its Latin interlinear gloss line). Listed 2026-12-08.",
     "boldNumerals": false
+  },
+  "11514": {
+    "plate": "PL 196 cols 1423A-1534A (pp 732-787), the 36 prosae of Adam of St Victor from Clichtove's Elucidarium (so the plate; Elucidatorium): every <l> is a line the plate lineates; stanza starts indented (level 1), the deeper-set short closes of XII and XXXV and the closing Amen of VII and X at level 2 (rend=\"indent2\"), every plate stanza one <p>, marginal numerals every fifth line kept as printed, slips included (LS11, P3); structure by TEI patch (data/tei-patches/11514.json). Read page by page by the A7 transcription agents T1-T8 on u0/cur/ours (translate/victorine-a7/transcription/*-stanzas.tsv). Listed 2026-12-15 (A7 prep part 2).",
+    "boldNumerals": false,
+    "lineNumbers": true
+  },
+  "11328": {
+    "plate": "PL 185 cols 568-569 (Epitaphium S. Bernardi, four elegiac couplets, pentameters indented: six lines at the foot of the spread 567/568, the last two at the head of col 569), read in bim_early-english-books-1641-1700_1855_185, leaves 281-282 (leaf = (odd col - 5)/2, corners read). ONE witness (A7 ruling W5). Listed 2026-12-15 (A7 prep part 2).",
+    "boldNumerals": false
   }
 }

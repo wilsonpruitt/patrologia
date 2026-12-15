@@ -16,7 +16,8 @@
 // last </l>), the rulings it follows (translation-style.md LS11; RUN.md C2, C3, P3, T3-4, T5-4, T6-5):
 //   · every PLATE stanza is one <p>. A stanza starts at the prosa's first line and at every indent-1 line whose
 //     previous line is not itself indent 1 (IX 1-2 and XII 1-2 are both set at the stanza indent on the plate:
-//     the second is a stray indent, carried, not a stanza: T3-4).
+//     the second is a stray indent, carried, not a stanza: T3-4). A flush line after an indent-2 close also
+//     starts a stanza (XXXV: 3 flush lines + a level-2 close, no indent-1 line).
 //   · each <l> carries the plate's level: 0 nothing, 1 rend="indent", 2 rend="indent2" (C2; the TEI's
 //     `indent="1"` and `rend="indent(1)"` are replaced).
 //   · n= is the plate's marginal numeral where one is printed, and nothing where none is (P3: the plate beats the TEI).
@@ -114,6 +115,10 @@ for (const [hi, h] of heads.entries()) {
   const level = n => rd.get(n).level;
   const starts = new Set([1]);
   for (let n = 2; n <= ls.length; n++) {
+    // A deeper-set close (indent 2) also ENDS its stanza: XXXV has no indent-1 line at all, its 12 stanzas are
+    // 3 flush lines + a level-2 close (T8). In XII the next line is indent 1 anyway, in VII/X the close is the
+    // last line, so this changes XXXV only (prep part 2, 2026-12-15).
+    if (level(n - 1) === 2 && level(n) === 0) { starts.add(n); continue; }
     if (level(n) !== 1) continue;
     if (level(n - 1) === 1) { stats.strays.push(`${prose} ${n}`); continue; }
     starts.add(n);

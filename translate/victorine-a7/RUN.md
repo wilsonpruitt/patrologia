@@ -124,3 +124,14 @@ plate defect, recorded, no action.
   read; XXXIV 44 missing point: crux only (a dropped sort in one printing); *ungentum* construes (medieval spelling): patch to the
   plate (R2). **T8-4** XXXV `n="30"` on line 29 (P3). **T8-5** XXXVI 72 indent added. **T8-6** XXXV's fourth lines `indent2`.
 - 2026-12-15: prep part 2 launched (`PREP-BRIEF-2.md`).
+- 2026-12-15: **PREP part 2 DONE** (Opus; `PREP-2.md`): 154 TEI patches (118 text + 36 stanza: 744 stanza `<p>` = plate in all 36
+  prosae, 728 indent-1, 30 indent-2, 460 numerals); `data/plate-notes/11514.tsv` 268 rows ≈29.4K words, **268 placed, 0 skipped, 0
+  CHECK**; 18 chunks 0000–0017 (S1 0000–0003, S2 0004–0008, S3 0009–0013, S4 0014–0017); stamps 2,423 ⟦p⟧ / 2,651 ⟦s⟧, 0 inside `[cl:]`;
+  `MISPRINTS.tsv` 60 rows; `cl` taught to index-work/align-sentences/lemma-inventory (outputs byte-identical on 3 works); pl-verse +2,
+  coverage 11514 `full`, 11328 `spot`; volumes.json md5 unchanged.
+  Rulings: **P2-1** the XXXV stanza rule (flush after indent-2 starts a stanza) and `cl` masking in index-work are RATIFIED.
+  **P2-2** 11328 patched by the coordinator (`data/tei-patches/11328.json`): plate head *S. BERNARDI EPITAPHIUM, / Auctore Adamo de
+  Sancto-Victore.* and a **0568** anchor at line 1 (lines 1–6 are at the foot of col. 568 on the plate); rechunked (0568–0569, 2
+  marks, 83 words conserved), restamped (10 ⟦p⟧), English frontmatter recopied; volumes.json md5 unchanged. ⚑ the work now starts at
+  568, a column it shares with Baptista Mantuanus's *Carmen*: the resolver's chooser is checked at build. **P2-3** numerals: each stint
+  checks every printed numeral of its range at its plate read (only T1's six were re-checked by prep).

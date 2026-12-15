@@ -1,0 +1,12 @@
+{
+ "note": "11328 Epitaphium (PL 185.568–569). One witness: bim_early-english-books-1641-1700_1855_185, leaf 281–282 (A7 setup, PENDING-TEI-PATCHES § D). Coordinator, 2026-12-15.",
+ "patches": [
+  {
+   "work": "11328 Epitaphium (PL 185)",
+   "col": "0568",
+   "find": "<head>Epitaphium</head>\n\n<l>Clarae sunt Valles",
+   "replace": "<head>S. BERNARDI EPITAPHIUM,</head>\n<head>Auctore Adamo de Sancto-Victore.</head>\n\n<l><pb n=\"0568\"/>Clarae sunt Valles",
+   "why": "Plate head and byline (PENDING § D); lines 1-6 stand at the foot of col. 568 on the plate, so the 568 anchor is added before line 1 (hard rule 1: the plate's column). The pb sits inside line 1's <l> and the TEI's 0569 stays inside line 7's <l> (as the sequences carry column turns), so verse mode makes no empty rows."
+  }
+ ]
+}

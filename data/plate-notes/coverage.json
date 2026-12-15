@@ -2024,6 +2024,26 @@
    "notes_placed": 0,
    "columns": "1129A-1172A",
    "method": "EVERY page of the work read at the plate at setup, 2026-12-14 (Sonnet setup, translate/victorine-a/SETUP.md § 4 + FOOT-INVENTORY.tsv), corner numbers checked first: PL199 archive.org patrologiaecurs145unkngoog, PDF pp584-605, map (odd col + 39)/2, and the cleaner 10unkngoog copy pp582-603, map (odd col + 35)/2. No foot-of-page apparatus of any kind (no numbered, asterisk or letter note, no Forte conjecture) on any page; only inline Scripture/source locators already in the TEI as [n:]. A8 anchors are non-monotone by design (pbMonotonic false, SETUP § 8.3)."
+  },
+  {
+   "idno": "11514",
+   "series": "pl",
+   "volume": 196,
+   "tier": 3,
+   "coverage": "full",
+   "notes_recovered": 268,
+   "notes_placed": 268,
+   "columns": "1423A-1534A",
+   "method": "ALL 56 pages of the work (PDF pp732-787, map (odd col + 41)/2 on cur/ours, u0 = that + 2) read at the plate by the A7 transcription agents T1-T8, 2026-12-15 (translate/victorine-a7/transcription/T1-T8-REPORT.md), corner numbers read first on every page, every page on TWO copies at least (u0 patrologiaecursu0196mign read in full, collated against cur patrologiaecur196mign and/or ours patrologiaecurs104unkngoog; 600 dpi on every doubtful letter). The one foot apparatus is Clichtove's commentary (Elucidarium ecclesiasticum, 1517): 268 rows, layer cl (267 keyed VERS. notes + the unkeyed XIII:end paragraph), about 29,400 words, keyed by prosa and printed verse number (key slips III:45, XII:35, XV:60-61, XVII:57 carried as printed and anchored at their lemma), every key accounted for page by page against the census, 0 OPEN readings. Merged by scripts/a7-merge-transcription.mjs into data/plate-notes/11514.tsv and placed by lemma + tail, 268/268, 0 skipped, 0 CHECK (A7 prep part 2, translate/victorine-a7/PREP-2.md). No numbered Forte conjecture, asterisk or letter note on any page. s262 (patrologiaecurs262unkngoog) is a corrected later printing (RUN.md, W2 withdrawn), a class witness only, never a witness to the plate's letters."
+  },
+  {
+   "idno": "11328",
+   "series": "pl",
+   "volume": 185,
+   "tier": 3,
+   "coverage": "spot",
+   "columns": "568-569",
+   "method": "The whole work (eight lines, Epitaphium S. Bernardi, with the Aquicinctensis note under it) read at the plate at A7 setup, 2026-12-15 (translate/victorine-a7/SETUP.md section 1, PENDING-TEI-PATCHES.md section D): ONE witness only, bim_early-english-books-1641-1700_1855_185, leaves 281-282 (leaf = (odd col - 5)/2, corners read on both). No foot-of-page apparatus seen on the spread. A single-witness sample: no [sic:]/[var:] may rest on it (RULING W5)."
   }
  ],
  "fields": {

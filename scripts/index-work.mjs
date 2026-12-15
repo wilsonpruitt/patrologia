@@ -140,6 +140,23 @@ function handleInlineCandidate(raw, col, chunk, inHead = false) {
 // Positional, per chunk: verify-english.mjs check 3 has already guaranteed that the
 // two sides carry the same number of notes in the same order, so index i on the
 // Latin side is index i on the English side.
+// The Latin note sequence that pairs, position by position, with the English [n:]/[nt:] sequence
+// (as verify-english.mjs pairs them). Clichtove's commentary `[cl: …]` (A7, 11514; RUN.md C1) joins it:
+// every [cl:] has an [nt:] twin.
+const inSeq = m => m[1] === 'n' || m[1] === 'fn' || m[1] === 'cl' || (m[1] === 'cn' && /^(?:\*{1,3}|[a-z])\s*\|/.test(m[2])) || (m[1] === 'vl' && /^[0-9]+\*?\+\s*\|/.test(m[2]));
+const latNoteSeq = latBody => [...latBody.matchAll(/\[(n|cn|fn|vl|cl): ([^\]]*)\]/g)].filter(inSeq).map(m => m[1]);
+// A `[cl: …]` is Clichtove's prose, not Migne's apparatus: its parentheses are HIS references (never harvested as
+// citations) and its « » are his quotations (never headnotes). CL_RE masks it on the Latin side; maskClTwins
+// masks its English [nt:] twin, found by position. A work without `cl` is untouched (both are identity there).
+const CL_RE = /\[cl: [^\]]*\]/g;
+function maskClTwins(latBody, engBody) {
+  const seq = latNoteSeq(latBody);
+  if (!seq.includes('cl')) return engBody;
+  const eng = [...engBody.matchAll(/\[(n|nt): ([^\]]*)\]/g)];
+  let out = engBody;
+  for (let i = eng.length - 1; i >= 0; i--) if (seq[i] === 'cl') out = out.slice(0, eng[i].index) + ' ' + out.slice(eng[i].index + eng[i][0].length);
+  return out;
+}
 const proseNotePositions = new Map(); // chunk -> Set of note indices
 for (const c of manifest.chunks) {
   const f = path.join(engDir, `${String(c.chunk).padStart(4, '0')}.md`);
@@ -152,8 +169,7 @@ for (const c of manifest.chunks) {
   // as prose (2026-09-19). So walk both sequences together, as verify-english.mjs pairs them,
   // and index the prose set by the Latin [n:] ordinal, which is what routeNote counts.
   const latBody = stripMarkers(fs.readFileSync(path.join(latDir, `${String(c.chunk).padStart(4, '0')}.md`), 'utf8').replace(/^---\n[\s\S]*?\n---\n/, ''));
-  const inSeq = m => m[1] === 'n' || m[1] === 'fn' || (m[1] === 'cn' && /^(?:\*{1,3}|[a-z])\s*\|/.test(m[2])) || (m[1] === 'vl' && /^[0-9]+\*?\+\s*\|/.test(m[2]));
-  const latSeq = [...latBody.matchAll(/\[(n|cn|fn|vl): ([^\]]*)\]/g)].filter(inSeq).map(m => m[1]);
+  const latSeq = latNoteSeq(latBody);
   const engSeq = [...body.matchAll(/\[(n|nt): ([^\]]*)\]/g)].map(m => m[1]);
   let nOrd = 0;
   latSeq.forEach((k, i) => { if (k !== 'n') return; if (engSeq[i] === 'nt') set.add(nOrd); nOrd++; });
@@ -163,7 +179,7 @@ const proseNotes = [];
 
 for (const c of manifest.chunks) {
   const name = `${String(c.chunk).padStart(4, '0')}.md`;
-  const body = stripMarkers(fs.readFileSync(path.join(latDir, name), 'utf8').replace(/^---\n[\s\S]*?\n---\n/, ''));
+  const body = stripMarkers(fs.readFileSync(path.join(latDir, name), 'utf8').replace(/^---\n[\s\S]*?\n---\n/, '')).replace(CL_RE, ' ');
   let col = c.colContext;
   const prose = proseNotePositions.get(c.chunk) || new Set();
   let noteIdx = 0; // document-order note counter, shared by the head and body branches
@@ -314,7 +330,9 @@ function harvestHeadnotes(dir, colContextByChunk) {
   const out = [];
   for (const c of manifest.chunks) {
     const name = `${String(c.chunk).padStart(4, '0')}.md`;
-    const body = stripMarkers(fs.readFileSync(path.join(dir, name), 'utf8').replace(/^---\n[\s\S]*?\n---\n/, ''));
+    const read = d => stripMarkers(fs.readFileSync(path.join(d, name), 'utf8').replace(/^---\n[\s\S]*?\n---\n/, ''));
+    // Clichtove's [cl:] and its English [nt:] twin carry his quotations, not the text's: masked (see CL_RE)
+    const body = dir === latDir ? read(latDir).replace(CL_RE, ' ') : maskClTwins(read(latDir), read(dir));
     for (const m of body.matchAll(/«/g)) {
       const before = body.slice(0, m.index);
       const bound = Math.max(before.lastIndexOf('»'), before.lastIndexOf('\n\n'), before.lastIndexOf('\n## '));

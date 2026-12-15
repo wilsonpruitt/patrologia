@@ -1,0 +1,61 @@
+prose	line_or_note	plate_reading	tei_reading	copies_read	pdf_page	note	chunk
+I	38	Penetra	Penetrat	u0 600, cur 600, ours	733	T1 A1. Pilot case. Non-word. Class by s262 (R2): s262 = TEI -> crux only; s262 Penetra too -> patch + [sic:].	0000
+I	69	pluvit	pluvia	u0 600, cur 600, ours	733	T1 A2. Pilot case. Class by s262 (R2).	0000
+III	31	Fondis	Frondis	u0 600, cur 600	736	T1 A3. Non-word. Class by s262 (R2).	0001
+IV	21	imtepuit	intepuit	u0 600, cur 600, ours	738	T1 A4. Pilot case. The IV:21 lemma prints intepuit. Class by s262 (R2).	0001
+I	intro	postrenis	postremis	u0 600, cur 600	732 (col 1423B)	T1 A5. Non-word. Class by s262 (R2).	0000
+II	intro	modulantis	modulandis	u0 600, cur 600	734 (col 1427A)	T1 A6. Real form, no slot. Class by s262 (R2).	0000
+III	intro	quodam	quondam	u0 600, cur 600	736 (col 1431B)	T1 A7 / RULING T1-3 (made under W2): now by R2: if s262 = TEI, crux only; if s262 quodam, patch + [cj:] only if it misleads.	0001
+V	80	pachalem	paschalem	u0 600, cur 600	740	T2 B5. Non-word. Class by s262 (R2).	0002
+VI	intro	Eam (ut plurimum)	Nam	u0 600, cur 600	740 (col 1440B)	T2 B6. Real word, no slot. Class by s262 (R2).	0002
+VII	intro	faucidus	faucibus	u0 600, cur 600	741 (col 1442B)	T2 B7. Non-word. Class by s262 (R2).	0003
+VII	4	Dætis	Laetis	u0, cur, ours	742	T2 B8. Non-word. Class by s262 (R2).	0003
+VII	17	Arædam (and a raised stray mark before eruit)	Praedam	u0, cur, ours	742	T2 B9. Non-word. Class by s262 (R2).	0003
+VIII	15	pcpulo	populo	u0, cur, ours	744	T2 B10. Non-word. Class by s262 (R2).	0003
+VIII	19	æstiva	festiva	u0, cur, ours	744	T2 B11 / RULING T2-2: real word; [cj:] only if it misleads, else crux; and only if s262 carries it (R2).	0003
+VIII	27	tuo (populi)	duo	u0, cur, ours	745	T2 B12 / T2-3: plate misprint (Clichtove VIII:25 reads duo populi). The comma after Fide is patched to the plate (no comma); the word is not. Class by s262 (R2).	0003
+VIII	37	multo	musto	u0, cur, ours	745	T2 B13 / T2-3: l-for-s misprint (the line answers novi musti, VIII 32); real word. The line-end stop is patched (point); the word is not. Class by s262 (R2).	0003
+XII	37	Jordana	Jordanis	u0, ours, cur at 600	751	T3. Pilot case. The XII:37 lemma prints Jordanis. Class by s262 (R2).	0005
+XII	38	qui (venit)	quae	u0, ours, cur at 600	751	T3. Pilot case (Haec qui). Class by s262 (R2).	0005
+XIII	49	Varias	Varias (TEI = plate)	u0 + cur 600	754	T4. The TEI already carries the misprint (sense Urias; the commentary reads Urias). If s262 also prints Varias it is Migne's type in both printings: [sic:] by R5; no patch either way.	0005
+XIII	64	tecto	lecto	u0 + cur 600, ours	754	T4. Real word that misleads; the XIII:64 lemma prints lecto. Class by s262 (R2).	0005
+XIV	22	Andræ	Andreae	u0 + cur 600, ours	755	T4. Non-word. The plate's final point IS patched (In Andreae retia.); the word is not. Class by s262 (R2).	0006
+XV	intro	ejudem	ejusdem	u0 + cur 600	756 (col 1471A)	T4. Non-word. Class by s262 (R2).	0006
+XV	18	Ab (summa)	Ad	u0 + cur 600, ours	756	T4 (PENDING C1 "XV ~28" had it as a patch: moved here). The XV:16 note reads ad sumina fastigia. Class by s262 (R2).	0006
+XVI	intro	præcedens	praecedentes	u0 + cur 600	757 (col 1473A)	T4. No agreement with clausulae. Class by s262 (R2).	0007
+XVI	intro	consonatia	consonantia	u0 + cur 600	757 (col 1473B)	T4. Non-word. Class by s262 (R2).	0007
+XVII	intro	vicessimus	vicesimus	u0 + cur 600	758 (col 1476A)	T4. Spelling. Class by s262 (R2).	0008
+XVII	24	Præsidiis	Praesidis	u0 + cur 600	759	T4. Real word (garrisons) that misleads. Class by s262 (R2).	0008
+XVII	35	Si	Sic	u0 + cur 600	759	T4. Real word; the XVII:35 lemma prints Sic. Class by s262 (R2).	0008
+XIX	36	Germinaus	Germinans	u0, ours, cur 600	762	T5. s262 READ by T5: Germinans (= TEI). By R2: plate-only misprint, crux only, no patch, no marker. Stint confirms at its read.	0009
+XIX	62	Nec si (spernas)	Nec sic	u0, ours, cur 600	762	T5. s262 READ by T5: Nec sic (= TEI). By R2: crux only. Stint confirms.	0009
+XX	5	rerum	ferum	u0, ours 600	763	T5 (PENDING C1 had it as a patch: moved here). Real word; TEI ferum is the better sense. Class by s262 (R2).	0009
+XX	47	lecytus	lecythus	u0, ours 600	764	T5. Spelling variant (the commentary spells lecytho). Class by s262 (R2).	0009
+XX	83	Eac	Fac	u0, ours 600	765	T5. Non-word. Class by s262 (R2).	0009
+XXI	intro	persimilis et illi	persimilis est illi	u0, ours 600	765 (col 1489B)	T5. Real word. Class by s262 (R2).	0010
+XXI	28	Detur	Datur	u0, ours 600	765	T5. Real word. Class by s262 (R2).	0010
+XXI	49	sivestre	silvestre	u0, ours 600	766	T5. Non-word. Class by s262 (R2).	0010
+XXI	65	triomphale	triumphale	u0, ours 600	766	T5. Non-word. Class by s262 (R2).	0010
+XXII	6	Ex petri	Ex Petri	u0, ours 600	766	T5. Lower case. Class by s262 (R2).	0010
+XXII	16	Figit (rete)	Fugit	u0, ours 600	766	T5. Real word. Class by s262 (R2).	0010
+XXIII	84-85	Vincla nostrae potestatis / Solvat vestrae pravitatis	Vincla nostrae pravitatis / Solvat vestrae potestatis	u0 + cur 600, ours	769	T6 / RULING T6-1: the nouns are exchanged on the plate (nonsense). If s262 = TEI, crux only; if s262 carries the swap, patch + R5 marker.	0011
+XXV	25	Tu convallis, (humilis omitted)	Tu convallis humilis,	u0 + cur 600	772	T6 / RULING T6-2: plate drops humilis (metre, rhyme). Class by s262 (R2).	0012
+XXVI	intro	finati	finali	u0 + cur 600	773 (col 1505)	T6 / RULING T6-2. Class by s262 (R2).	0012
+XXVII	intro	Ecelesiæ (doctorum)	Ecclesiae	u0 600 + ours 600	774 (col 1507C)	T7 15 (the second occurrence; the first prints clean). RULING T7-2: class by s262.	0013
+XXVIII	23	trangressores	transgressores	u0 600, ours 600, cur	776	T7 16. RULING T7-2: class by s262.	0013
+XXX	28	Quam (plasmavit)	Quem	u0 600 + ours 600	778	T7 17 (PENDING C1 had it as a patch: moved here). Real word the grammar rejects. RULING T7-2: class by s262.	0014
+XXXI	65	Angelique	Angelisque	u0, cur, ours at 600	780	T7 18. RULING T7-2: class by s262.	0015
+XXXII	intro	paschalti	paschali	u0, cur, ours at 600	780 (col 1520)	T7 19 / RULING T7-3 (on T7's page p780). Class by s262 (R2): T8 did not list it.	0015
+XXXIII	intro	terminatique	terminalique	u0, cur, ours 600; s262 read (T8)	782 (col 1523)	T8 A2 / RULING T8-3: s262 = TEI. Patch to the plate ONLY if terminatique construes (R2 third class); else TEI + crux. The stint decides at its read.	0016
+XXXIV	6	succurat	succurrat	u0, cur, ours 600; s262 read (T8)	784	T8 B13 / RULING T8-2: s262 = TEI: CLASS SETTLED, crux only, no patch, no marker. The XXXIV:6 lemma prints succurrat.	0016
+XXXIV	44	gloria (no point)	gloria.	u0 + cur; s262 read (T8)	785	T8 B14 / RULING T8-3: a dropped sort in one printing: CLASS SETTLED, crux only.	0016
+XXXV	intro	omits "versus in eodem inter se conveniunt initio, ad"	Penultimus etiam et ultimus versus in eodem inter se conveniunt initio, ad invocatoriam orationem apto.	u0, cur, ours 600; s262 read (T8)	785 (col 1529)	T8 B15 / RULING T8-1: CLASS SETTLED: TEI stands, crux: "The plate printing omits these words (an eye-skip); the corrected printing has them and so does our Latin; translated as there."	0017
+XXXV	intro	factum	factam	u0, cur, ours 600; s262 read (T8)	785 (col 1529)	T8 B16: s262 = TEI: CLASS SETTLED, crux only.	0017
+XXXV	intro	edisserunt	edisseruntur	u0, cur, ours 600; s262 read (T8)	785 (col 1529)	T8 B17: s262 = TEI: CLASS SETTLED, crux only.	0017
+XXXVI	64	ungentum	unguentum	u0 + cur 600, ours; s262 read (T8)	787	T8 B18 / RULING T8-3: ungentum construes (medieval spelling): PATCHED to the plate at prep 2 (data/tei-patches/11514.json); the crux names s262 unguentum. No marker.	0017
+XXXVI	66	Nestra	Nostra	u0 + cur 600, ours; s262 800 dpi (T8)	787	T8 C19: ALL FOUR copies (s262 too): Migne's type in both printings. PATCHED to the plate at prep 2; the English fires the R5 marker ([sic:], a non-word) after the stint's plate read.	0017
+XI	note XI:16	pœnitentia	(commentary; no TEI)	u0 + cur 600, ours	749 (col 1457D)	T3 / RULING T3-2: carried as printed in the [cl:]; the stint fires [cj: *pœnitentia*; read *potentia*] (R5) unless s262 corrects it (then crux only, R2).	0004
+XI	note XI:29	e- Filius	(commentary; no TEI)	u0 + cur 600, ours	749 (col 1458C)	T3 / RULING T3-1: carried as printed; the stint renders "and" with [sic: *e-*] unless s262 corrects it (then crux only, R2).	0004
+VIII	note VIII:53	sanctific…t (a or e)	(commentary; no TEI)	u0, cur (ours clips)	745 (col 1450C)	T2 / RULING T2-1: the one OPEN reading; the row keeps …, the stint renders by sense with a crux (s262 may show the letter: class witness only).	0003
+XXVI	note XXVI:25	victute; iberatus	(commentary; no TEI)	u0, cur, ours at 600	773 (col 1505D)	T6 / RULING T6-4: carried as printed (no visible strokes); class by s262 as R2.	0012
+XXVIII	note XXVIII:11	facta (sense falsa)	(commentary; no TEI)	u0, ours, cur	775 (col 1510D)	T7 / RULING T7-4: real word; [cj:] only if it misleads AND s262 does not correct it, else crux.	0013
