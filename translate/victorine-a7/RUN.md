@@ -115,3 +115,12 @@ plate defect, recorded, no action.
   (text patches first, then stanza patches with `--base-patches`). **P1-4** `index-work`, `align-sentences`, `lemma-inventory` learn
   `cl` in part 2, before stamping/indexing. **P1-5** banner incipit quirk left (9185 parity). **P1-6** pre-existing 11613 drift
   (one chunk vs HEAD rechunk; pages lacking `shelves.js`) logged, not this run's.
+- 2026-12-15: **T8 DONE** (pp 781–787, XXXII–XXXVI): 30 notes, 2,992 words, 0 OPEN. **Transcription COMPLETE: 8 agents, 268 rows
+  (≈28.7K words), 0 OPEN.** T8 classed by R2 with s262 read: 12 plate-clean patches, 6 plate-only misprints (crux), 1 in all four
+  copies (XXXVI 66 *Nestra*, patch + R5 marker). Census misses XXXIII:13.
+  Rulings: **T8-1** XXXV intro eye-skip (plate omits *versus in eodem inter se conveniunt initio, ad*): TEI stands, crux: "The plate
+  printing omits these words (an eye-skip); the corrected printing has them and so does our Latin; translated as there." **T8-2**
+  *succurat* crux only. **T8-3** *terminatique*: patch to the plate only if it construes (R2), else TEI + crux: the stint decides at its
+  read; XXXIV 44 missing point: crux only (a dropped sort in one printing); *ungentum* construes (medieval spelling): patch to the
+  plate (R2). **T8-4** XXXV `n="30"` on line 29 (P3). **T8-5** XXXVI 72 indent added. **T8-6** XXXV's fourth lines `indent2`.
+- 2026-12-15: prep part 2 launched (`PREP-BRIEF-2.md`).
