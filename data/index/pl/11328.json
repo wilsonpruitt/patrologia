@@ -1,0 +1,49 @@
+{
+  "generated": "scripts/index-work.mjs",
+  "workIdno": 6285,
+  "textIdno": 11328,
+  "title": "Epitaphium",
+  "authors": [
+    "Adamus de Sancto Victore"
+  ],
+  "authorsDisplay": [
+    "Adam of Saint Victor"
+  ],
+  "series": "pl",
+  "volume": 185,
+  "colFirst": "568",
+  "colLast": "569",
+  "counts": {
+    "scripture": 0,
+    "fontes": 0,
+    "heads": 2,
+    "headnotes": 1,
+    "unparsed": 0
+  },
+  "scripture": [],
+  "fontes": [],
+  "heads": [
+    {
+      "la": "S. BERNARDI EPITAPHIUM,",
+      "column": "568",
+      "chunk": 0,
+      "en": "SAINT BERNARD'S EPITAPH,"
+    },
+    {
+      "la": "Auctore Adamo de Sancto-Victore.",
+      "column": "568",
+      "chunk": 0,
+      "en": "By Adam of Saint Victor."
+    }
+  ],
+  "headnotes": [
+    {
+      "la": "In manuscripto codice Aquicinctensi legitur carmen sic inscriptum",
+      "en": "In a manuscript codex of Anchin is read a poem inscribed thus",
+      "column": "569",
+      "chunk": 0
+    }
+  ],
+  "unparsed": [],
+  "proseNotes": []
+}

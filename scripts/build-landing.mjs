@@ -18,6 +18,10 @@ const read = f => fs.readFileSync(path.join(ROOT, f), 'utf8');
 
 // Recently Englished is editorial: newest first. Prepend when a work ships.
 const RECENT = [
+  // — 2026-12-15 session (DRAFT line, Wilson to read before any deploy; LOCAL BUILD): Adam of St Victor, Epitaphium S. Bernardi, PL 185.568–569 (11328), eight lines on St Bernard of Clairvaux.
+  'pl/185/epitaphium',
+  // — 2026-12-15 session (DRAFT line, Wilson to read before any deploy; LOCAL BUILD): Adam of St Victor, Sequentiae, PL 196.1423A–1534A (11514), thirty-six proses with Clichtove's introductions and foot commentary, the commentary transcribed from the plate.
+  'pl/196/sequentiae',
   // — 2026-12-14 session (DRAFT line, Wilson to read before any deploy; LOCAL BUILD): Walter of St Victor, Excerpta ex libris contra IV labyrinthos Franciae, PL 199.1129A–1172A (11577), Bulaeus's excerpts from Walter's book against Abelard, Gilbert de la Porrée, Peter Lombard and Peter of Poitiers.
   'pl/199/excerpta-ex-libris-contra-iv-labyrinthos-franciae',
   // — 2026-12-14 session (DRAFT line, Wilson to read before any deploy; LOCAL BUILD): Odo of St Victor, Epistolae, PL 196.1399A–1418B (11525), seven letters on rightly performing the observance of canonical profession, from d'Achery's Spicilegium.

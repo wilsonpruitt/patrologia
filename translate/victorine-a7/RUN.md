@@ -206,3 +206,9 @@ plate defect, recorded, no action.
   chunks −1 each = a gloss of ours removed. Rulings: **F2-1** glosses on Adam's variant readings and on words discussed as words STAY
   (the note's argument needs them; the rule was about verse quotations). **F2-2** XXV:15 *aromata, pigmenta* → "aromatics, spices"
   (coordinator, to match *pigmentum* "spice"). F1+F2 reads (7) merged into plate-reads.json by insertion (98 lines, 0 deletions); gate OK.
+- 2026-12-15: **BUILD DONE** (Sonnet; `BUILD.md`): preflight 13/13, volumes md5 held; 253 = 253 anchors; 268 Clichtove notes labelled
+  (267 + `XIII:end`); badges "New English translation". DRAFT About ×2, bio ×1 (Adam). Coordinator corrected two About claims: the notes
+  are keyed to verses = stanzas, not lines; the epitaph's day is "at the martyrdom of Magnus" (as the English renders it, not an
+  inferred date). Resolver: /pl/185/568 has no chooser because 11345 (Baptista Mantuanus, 567B–568C) is not built, so 568A–C lands on the
+  epitaph: open note, harmless until 11345 ships. **A7 awaits Wilson: read About/bio, strip DRAFT, rebuild, then one deploy (OK), push
+  (OK), englishState ours ×2 (OK).**

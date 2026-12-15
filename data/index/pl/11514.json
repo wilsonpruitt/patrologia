@@ -1,0 +1,266 @@
+{
+  "generated": "scripts/index-work.mjs",
+  "workIdno": 6466,
+  "textIdno": 11514,
+  "title": "Sequentiae",
+  "authors": [
+    "Adamus de Sancto Victore"
+  ],
+  "authorsDisplay": [
+    "Adam of Saint Victor"
+  ],
+  "series": "pl",
+  "volume": 196,
+  "colFirst": "1423a",
+  "colLast": "1534a",
+  "counts": {
+    "scripture": 1,
+    "fontes": 0,
+    "heads": 36,
+    "headnotes": 2,
+    "unparsed": 0
+  },
+  "scripture": [
+    {
+      "refKey": "Eph.5",
+      "refDisplay": "Ephes. V",
+      "column": "1460a",
+      "chunk": 5
+    }
+  ],
+  "fontes": [],
+  "heads": [
+    {
+      "la": "I. DE SANCTO STEPHANO.",
+      "column": "1423a",
+      "chunk": 0,
+      "en": "I. ON SAINT STEPHEN."
+    },
+    {
+      "la": "II. DE SANCTO JOANNE EVANGELISTA.",
+      "column": "1427a",
+      "chunk": 0,
+      "en": "II. ON SAINT JOHN THE EVANGELIST."
+    },
+    {
+      "la": "III. DOMINICA INTRA OCTAVAS NATIVITATIS DOMINI.",
+      "column": "1430a",
+      "chunk": 1,
+      "en": "III. SUNDAY WITHIN THE OCTAVE OF THE LORD'S NATIVITY."
+    },
+    {
+      "la": "IV. DE RESURRECTIONE DOMINI.",
+      "column": "1434b",
+      "chunk": 1,
+      "en": "IV. ON THE RESURRECTION OF THE LORD."
+    },
+    {
+      "la": "V. DE RESURRECTIONE DOMINI ALIA PROSA.",
+      "column": "1437a",
+      "chunk": 2,
+      "en": "V. ON THE RESURRECTION OF THE LORD, ANOTHER PROSE."
+    },
+    {
+      "la": "VI. IN FESTIS PASCHALIBUS, ALIA PROSA.",
+      "column": "1440a",
+      "chunk": 2,
+      "en": "VI. ON THE PASCHAL FEASTS, ANOTHER PROSE."
+    },
+    {
+      "la": "VII. DE RESURRECTIONE DOMINI ALIA PROSA.",
+      "column": "1442a",
+      "chunk": 3,
+      "en": "VII. ON THE RESURRECTION OF THE LORD, ANOTHER PROSE."
+    },
+    {
+      "la": "VIII. DE SANCTO SPIRITU.",
+      "column": "1446a",
+      "chunk": 3,
+      "en": "VIII. ON THE HOLY SPIRIT."
+    },
+    {
+      "la": "IX. DE SANCTO SPIRITU ALIA PROSA.",
+      "column": "1451a",
+      "chunk": 3,
+      "en": "IX. ON THE HOLY SPIRIT, ANOTHER PROSE."
+    },
+    {
+      "la": "X. DE SANCTO SPIRITU ALIA PROSA.",
+      "column": "1453b",
+      "chunk": 4,
+      "en": "X. ANOTHER PROSE ON THE HOLY SPIRIT."
+    },
+    {
+      "la": "XI. DE SANCTA TRINITATE",
+      "column": "1456b",
+      "chunk": 4,
+      "en": "XI. ON THE HOLY TRINITY"
+    },
+    {
+      "la": "XII. IN DEDICATIONE TEMPLI.",
+      "column": "1459b",
+      "chunk": 5,
+      "en": "XII. ON THE DEDICATION OF THE TEMPLE."
+    },
+    {
+      "la": "XIII. IN DEDICATIONE ECCLESIAE PROSA.",
+      "column": "1464a",
+      "chunk": 5,
+      "en": "XIII. A PROSE ON THE DEDICATION OF A CHURCH."
+    },
+    {
+      "la": "XIV. DE SANCTO ANDREA.",
+      "column": "1468a",
+      "chunk": 6,
+      "en": "XIV. ON SAINT ANDREW."
+    },
+    {
+      "la": "XV. DE SANCTO NICOLAO.",
+      "column": "1470c",
+      "chunk": 6,
+      "en": "XV. ON SAINT NICHOLAS."
+    },
+    {
+      "la": "XVI. DE SANCTA AGNETE.",
+      "column": "1473a",
+      "chunk": 7,
+      "en": "XVI. ON SAINT AGNES."
+    },
+    {
+      "la": "XVII. DE SANCTO VINCENTIO.",
+      "column": "1475b",
+      "chunk": 8,
+      "en": "XVII. ON SAINT VINCENT."
+    },
+    {
+      "la": "XVIII. IN CONVERSIONE SANCTI PAULI.",
+      "column": "1479a",
+      "chunk": 8,
+      "en": "XVIII. ON THE CONVERSION OF SAINT PAUL."
+    },
+    {
+      "la": "XIX. IN PURIFICATIONE BEATAE MARIAE.",
+      "column": "1481b",
+      "chunk": 9,
+      "en": "XIX. ON THE PURIFICATION OF BLESSED MARY."
+    },
+    {
+      "la": "XX. IN INVENTIONE SANCTAE CRUCIS.",
+      "column": "1484a",
+      "chunk": 9,
+      "en": "XX. ON THE FINDING OF THE HOLY CROSS."
+    },
+    {
+      "la": "XXI. DE SANCTO JOANNE BAPTISTA.",
+      "column": "1489a",
+      "chunk": 10,
+      "en": "XXI. ON SAINT JOHN THE BAPTIST."
+    },
+    {
+      "la": "XXII. DE SANCTO PETRO APOSTOLO.",
+      "column": "1491b",
+      "chunk": 10,
+      "en": "XXII. ON SAINT PETER THE APOSTLE."
+    },
+    {
+      "la": "XXIII. DE SANCTIS APOSTOLIS PETRO ET PAULO.",
+      "column": "1494b",
+      "chunk": 11,
+      "en": "XXIII. ON THE HOLY APOSTLES PETER AND PAUL."
+    },
+    {
+      "la": "XXIV. DE SANCTO LAURENTIO.",
+      "column": "1498a",
+      "chunk": 11,
+      "en": "XXIV. ON SAINT LAURENCE."
+    },
+    {
+      "la": "XXV. IN ASSUMPTIONE BEATAE VIRGINIS.",
+      "column": "1501b",
+      "chunk": 12,
+      "en": "XXV. ON THE ASSUMPTION OF THE BLESSED VIRGIN."
+    },
+    {
+      "la": "XXVI. DE SANCTO BARTHOLOMAEO.",
+      "column": "1504b",
+      "chunk": 12,
+      "en": "XXVI. ON SAINT BARTHOLOMEW."
+    },
+    {
+      "la": "XXVII. DE SANCTO AUGUSTINO.",
+      "column": "1507a",
+      "chunk": 13,
+      "en": "XXVII. ON SAINT AUGUSTINE."
+    },
+    {
+      "la": "XXVIII. IN FESTO DECOLLATIONIS SANCTI JOANNIS BAPTISTAE.",
+      "column": "1509c",
+      "chunk": 13,
+      "en": "XXVIII. ON THE FEAST OF THE BEHEADING OF SAINT JOHN THE BAPTIST."
+    },
+    {
+      "la": "XXIX. IN EXALTATIONE SANCTAE CRUCIS.",
+      "column": "1512a",
+      "chunk": 14,
+      "en": "XXIX. ON THE EXALTATION OF THE HOLY CROSS."
+    },
+    {
+      "la": "XXX. DE SANCTO MATTHAEO EVANGELISTA.",
+      "column": "1515a",
+      "chunk": 14,
+      "en": "XXX. ON SAINT MATTHEW THE EVANGELIST."
+    },
+    {
+      "la": "XXXI. DE SANCTO MICHAELE",
+      "column": "1517c",
+      "chunk": 15,
+      "en": "XXXI. ON SAINT MICHAEL"
+    },
+    {
+      "la": "XXXII. DE SANCTO DIONYSIO.",
+      "column": "1520b",
+      "chunk": 15,
+      "en": "XXXII. ON SAINT DIONYSIUS."
+    },
+    {
+      "la": "XXXIII. DE SANCTO LUCA EVANGELISTA.",
+      "column": "1523b",
+      "chunk": 16,
+      "en": "XXXIII. ON SAINT LUKE THE EVANGELIST."
+    },
+    {
+      "la": "XXXIV. DE OMNIBUS SANCTIS.",
+      "column": "1526a",
+      "chunk": 16,
+      "en": "XXXIV. ON ALL SAINTS."
+    },
+    {
+      "la": "XXXV. DE SANCTO MARTINO.",
+      "column": "1529a",
+      "chunk": 17,
+      "en": "XXXV. ON SAINT MARTIN."
+    },
+    {
+      "la": "XXXVI. DE SANCTA CATHARINA.",
+      "column": "1531a",
+      "chunk": 17,
+      "en": "XXXVI. ON SAINT CATHERINE."
+    }
+  ],
+  "headnotes": [
+    {
+      "la": "…historicum hic innuitur aut efflagitatur ad praesentis litterae intelligentiam, ex vita ejus satis invulgata requirendum est, itidem et ex illo hymno elegantissimo Prudentii de passione ejus composito",
+      "en": "…is required for the understanding of the present letter, is to be sought from his life, which is widely published enough, and likewise from that most elegant hymn of Prudentius composed on his passion",
+      "column": "1498b",
+      "chunk": 11
+    },
+    {
+      "la": "Permissus ab apostolo Daemon mugit ex idolo",
+      "en": "Permitted by the apostle The demon bellows from the idol",
+      "column": "1506b",
+      "chunk": 12
+    }
+  ],
+  "unparsed": [],
+  "proseNotes": []
+}

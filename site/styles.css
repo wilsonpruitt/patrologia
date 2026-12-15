@@ -899,3 +899,10 @@ a { color: inherit; }
 /* PL verse mode (translation-style.md LV6): one printed line per row; the TEI's indent */
 .coltext p.verse .vin { display: inline-block; width: 1.5em; }
 .coltext b.edpage { font-weight: 700; }
+/* LS11 (A7, Adam of St Victor): a second, deeper indent (XII's short closes) and the plate's marginal numerals,
+   printed as Migne prints them, every fifth line, on the Latin side only, at the outer edge of the verse row. */
+.coltext p.verse .vin2 { display: inline-block; width: 3em; }
+.coltext p.verse .ln { float: right; margin-left: .6em; font-family: var(--didot); font-size: .72rem; color: var(--encre-douce); }
+/* Clichtove's commentary ([cl:], LS9): a block of small type under the verse line it keys, label in small capitals. */
+.coltext p.verse .clnote { display: block; white-space: normal; margin: .25em 0 .55em 1.5em; font-size: .82em; line-height: 1.45; text-align: justify; hyphens: auto; }
+.clnote .cl-label { font-variant: small-caps; letter-spacing: .04em; }
