@@ -18,6 +18,20 @@ const read = f => fs.readFileSync(path.join(ROOT, f), 'utf8');
 
 // Recently Englished is editorial: newest first. Prepend when a work ships.
 const RECENT = [
+  // — 2026-12-14 session (DRAFT line, Wilson to read before any deploy; LOCAL BUILD): Walter of St Victor, Excerpta ex libris contra IV labyrinthos Franciae, PL 199.1129A–1172A (11577), Bulaeus's excerpts from Walter's book against Abelard, Gilbert de la Porrée, Peter Lombard and Peter of Poitiers.
+  'pl/199/excerpta-ex-libris-contra-iv-labyrinthos-franciae',
+  // — 2026-12-14 session (DRAFT line, Wilson to read before any deploy; LOCAL BUILD): Odo of St Victor, Epistolae, PL 196.1399A–1418B (11525), seven letters on rightly performing the observance of canonical profession, from d'Achery's Spicilegium.
+  'pl/196/epistolae-odonis',
+  // — 2026-12-14 session (DRAFT line, Wilson to read before any deploy; LOCAL BUILD): Guarin, abbot of St Victor, Epistolae, PL 196.1387D–1398B (11518), sixteen items with the editors' numbered notes (33)–(44).
+  'pl/196/epistolae-guarini-abbatis',
+  // — 2026-12-14 session (DRAFT line, Wilson to read before any deploy; LOCAL BUILD): Ervisius, abbot of St Victor, Epistolae, PL 196.1381D–1388D (11516), thirteen items, mostly letters to him.
+  'pl/196/epistolae-ervisii-abbatis',
+  // — 2026-12-14 session (DRAFT line, Wilson to read before any deploy; LOCAL BUILD): Letter of Abbot G. (Gausselmus?) to the prior of St Victor of MARSEILLE, PL 166.1335C–1338D (10826), from Martène; not a Paris Victorine.
+  'pl/166/epistola',
+  // — 2026-12-14 session (DRAFT line, Wilson to read before any deploy; LOCAL BUILD): Achard, abbot of St Victor, Epistolae, PL 196.1381B–1382D (11513), two letters, to Henry II and to the bishop of Lisieux.
+  'pl/196/epistolae-achardi',
+  // — 2026-12-14 session (DRAFT line, Wilson to read before any deploy; LOCAL BUILD): Gilduin, abbot of St Victor, Epistolae, PL 196.1379A–1382A (11517), two letters.
+  'pl/196/epistolae-gilduini-abbatis',
   // — 2026-12-09 session (DRAFT line, Wilson to read before any deploy; LOCAL BUILD): Eriugena's De divina praedestinatione, PL 122.347–440A (9179), written c. 851 at Hincmar's request against Gottschalk; Monitum, Floss's text from St-Germain 1314 with his notes and variants; his Latin rendered as Latin.
   'pl/122/de-praedestinatione',
   // — 2026-12-09 session (DRAFT line, Wilson to read before any deploy; LOCAL BUILD): Eriugena's Versio operum S. Dionysii, PL 122.1025–1194C (9184), his Latin version of the whole Dionysian corpus for Charles the Bald, with the Testimonia, Floss's notes and the variant readings; his Latin rendered as Latin.

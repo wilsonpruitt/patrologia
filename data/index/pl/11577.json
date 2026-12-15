@@ -1,0 +1,1626 @@
+{
+  "generated": "scripts/index-work.mjs",
+  "workIdno": 6529,
+  "textIdno": 11577,
+  "title": "Excerpta ex libris contra IV labyrinthos Franciae",
+  "authors": [
+    "Gualterus S. Victoris Parisiensis"
+  ],
+  "authorsDisplay": [
+    "Walter of Saint Victor"
+  ],
+  "series": "pl",
+  "volume": 199,
+  "colFirst": "1129a",
+  "colLast": "1172a",
+  "counts": {
+    "scripture": 115,
+    "fontes": 9,
+    "heads": 4,
+    "headnotes": 138,
+    "unparsed": 0
+  },
+  "scripture": [
+    {
+      "refKey": "John.1",
+      "refDisplay": "Joan. I",
+      "column": "1131a",
+      "chunk": 0
+    },
+    {
+      "refKey": "John.14",
+      "refDisplay": "Joan. XIV",
+      "column": "1131b",
+      "chunk": 0
+    },
+    {
+      "refKey": "John.1",
+      "refDisplay": "Joan. I",
+      "column": "1132a",
+      "chunk": 0
+    },
+    {
+      "refKey": "John.20",
+      "refDisplay": "Joan. XX",
+      "column": "1132b",
+      "chunk": 0
+    },
+    {
+      "refKey": "Isa.55",
+      "refDisplay": "Isa. 55; Cant. 5.",
+      "column": "1132d",
+      "chunk": 1
+    },
+    {
+      "refKey": "Song.5",
+      "refDisplay": "Isa. 55; Cant. 5.",
+      "column": "1132d",
+      "chunk": 1
+    },
+    {
+      "refKey": "1Tim.6",
+      "refDisplay": "I Tim. VI",
+      "column": "1132d",
+      "chunk": 1
+    },
+    {
+      "refKey": "John.16",
+      "refDisplay": "Joan. XVI",
+      "column": "1134b",
+      "chunk": 1
+    },
+    {
+      "refKey": "John.5",
+      "refDisplay": "Joan. V",
+      "column": "1134b",
+      "chunk": 1
+    },
+    {
+      "refKey": "John.4",
+      "refDisplay": "Joan. IV",
+      "column": "1135a",
+      "chunk": 1
+    },
+    {
+      "refKey": "Titus.3",
+      "refDisplay": "Tit. III",
+      "column": "1135b",
+      "chunk": 1
+    },
+    {
+      "refKey": "Gen.1",
+      "refDisplay": "Gen. I",
+      "column": "1136c",
+      "chunk": 2
+    },
+    {
+      "refKey": "Ps.86",
+      "refDisplay": "Psal. LXXXVI",
+      "column": "1137b",
+      "chunk": 2
+    },
+    {
+      "refKey": "Matt.4",
+      "refDisplay": "Matth. IV",
+      "column": "1137d",
+      "chunk": 2
+    },
+    {
+      "refKey": "Col.2",
+      "refDisplay": "Coloss. II",
+      "column": "1138a",
+      "chunk": 2
+    },
+    {
+      "refKey": "Matt.28",
+      "refDisplay": "Matth. XXVIII",
+      "column": "1139c",
+      "chunk": 3
+    },
+    {
+      "refKey": "Acts.17",
+      "refDisplay": "Act. XVII",
+      "column": "1140d",
+      "chunk": 3
+    },
+    {
+      "refKey": "Ps.80",
+      "refDisplay": "Psal. LXXX",
+      "column": "1140d",
+      "chunk": 3
+    },
+    {
+      "refKey": "Jer.31",
+      "refDisplay": "Jer. XXXI",
+      "column": "1141c",
+      "chunk": 3
+    },
+    {
+      "refKey": "Eph.1",
+      "refDisplay": "Ephes. I",
+      "column": "1141c",
+      "chunk": 3
+    },
+    {
+      "refKey": "Eph.3",
+      "refDisplay": "Ephes. III",
+      "column": "1141c",
+      "chunk": 3
+    },
+    {
+      "refKey": "Ps.80",
+      "refDisplay": "Psal. LXXX",
+      "column": "1141c",
+      "chunk": 3
+    },
+    {
+      "refKey": "John.8",
+      "refDisplay": "Joan. VIII",
+      "column": "1141c",
+      "chunk": 3
+    },
+    {
+      "refKey": "1Tim.1",
+      "refDisplay": "I Tim. I",
+      "column": "1142d",
+      "chunk": 4
+    },
+    {
+      "refKey": "John.20",
+      "refDisplay": "Joan. XX",
+      "column": "1143a",
+      "chunk": 4
+    },
+    {
+      "refKey": "Matt.13",
+      "refDisplay": "Matth. XIII",
+      "column": "1143c",
+      "chunk": 4
+    },
+    {
+      "refKey": "Gal.1",
+      "refDisplay": "Gal. I",
+      "column": "1144a",
+      "chunk": 4
+    },
+    {
+      "refKey": "1John.4",
+      "refDisplay": "I Joan. IV",
+      "column": "1144d",
+      "chunk": 4
+    },
+    {
+      "refKey": "1Cor.1",
+      "refDisplay": "I Cor. I",
+      "column": "1145d",
+      "chunk": 5
+    },
+    {
+      "refKey": "Num.33",
+      "refDisplay": "Num. XXXIII",
+      "column": "1147d",
+      "chunk": 5
+    },
+    {
+      "refKey": "Heb.1",
+      "refDisplay": "Hebr. I",
+      "column": "1147d",
+      "chunk": 5
+    },
+    {
+      "refKey": "Rom.1",
+      "refDisplay": "Rom. I",
+      "column": "1147d",
+      "chunk": 5
+    },
+    {
+      "refKey": "Isa.7",
+      "refDisplay": "Isai. VII",
+      "column": "1147d",
+      "chunk": 5
+    },
+    {
+      "refKey": "Heb.13",
+      "refDisplay": "Hebr. XIII",
+      "column": "1148b",
+      "chunk": 6
+    },
+    {
+      "refKey": "2Tim.3",
+      "refDisplay": "II Tim. III",
+      "column": "1148b",
+      "chunk": 6
+    },
+    {
+      "refKey": "Matt.10",
+      "refDisplay": "Matth. X",
+      "column": "1149a",
+      "chunk": 6
+    },
+    {
+      "refKey": "2Cor.11",
+      "refDisplay": "II Cor. XI",
+      "column": "1149c",
+      "chunk": 6
+    },
+    {
+      "refKey": "John.8",
+      "refDisplay": "Joan. VIII",
+      "column": "1149d",
+      "chunk": 6
+    },
+    {
+      "refKey": "John.8",
+      "refDisplay": "ibid.",
+      "antecedent": "Joan. VIII",
+      "antecedentColumn": "1149d",
+      "ibidResolved": true,
+      "column": "1149d",
+      "chunk": 6
+    },
+    {
+      "refKey": "2Cor.1",
+      "refDisplay": "II Cor. I",
+      "column": "1150a",
+      "chunk": 6
+    },
+    {
+      "refKey": "Isa.35",
+      "refDisplay": "Isai. XXXV",
+      "column": "1151a",
+      "chunk": 6
+    },
+    {
+      "refKey": "Isa.5",
+      "refDisplay": "Isai. V",
+      "column": "1151b",
+      "chunk": 6
+    },
+    {
+      "refKey": "Sir.1",
+      "refDisplay": "Eccli I",
+      "column": "1151c",
+      "chunk": 7
+    },
+    {
+      "refKey": "Luke.21",
+      "refDisplay": "Luc. XXI",
+      "column": "1151c",
+      "chunk": 7
+    },
+    {
+      "refKey": "Eph.1",
+      "refDisplay": "Ephes. I",
+      "column": "1152b",
+      "chunk": 7
+    },
+    {
+      "refKey": "Ps.80",
+      "refDisplay": "Psal. LXXX",
+      "column": "1152b",
+      "chunk": 7
+    },
+    {
+      "refKey": "Gal.4",
+      "refDisplay": "Gal. IV",
+      "column": "1152b",
+      "chunk": 7
+    },
+    {
+      "refKey": "John.14",
+      "refDisplay": "Joan. XIV",
+      "column": "1154c",
+      "chunk": 7
+    },
+    {
+      "refKey": "Luke.22",
+      "refDisplay": "Luc. XXII",
+      "column": "1154c",
+      "chunk": 7
+    },
+    {
+      "refKey": "John.6",
+      "refDisplay": "Joan. VI",
+      "column": "1154c",
+      "chunk": 7
+    },
+    {
+      "refKey": "John.8",
+      "refDisplay": "Joan. VIII",
+      "column": "1154c",
+      "chunk": 7
+    },
+    {
+      "refKey": "Isa.11",
+      "refDisplay": "Isa. XI",
+      "column": "1155a",
+      "chunk": 8
+    },
+    {
+      "refKey": "Luke.1",
+      "refDisplay": "Luc. I",
+      "column": "1155a",
+      "chunk": 8
+    },
+    {
+      "refKey": "Luke.1",
+      "refDisplay": "Luc. I",
+      "column": "1156a",
+      "chunk": 8
+    },
+    {
+      "refKey": "Matt.2",
+      "refDisplay": "Matth. II",
+      "column": "1156a",
+      "chunk": 8
+    },
+    {
+      "refKey": "Acts.1",
+      "refDisplay": "Act. I",
+      "column": "1156a",
+      "chunk": 8
+    },
+    {
+      "refKey": "Heb.7",
+      "refDisplay": "Hebr. VII",
+      "column": "1156b",
+      "chunk": 8
+    },
+    {
+      "refKey": "Rom.8",
+      "refDisplay": "Rom. VIII",
+      "column": "1156c",
+      "chunk": 8
+    },
+    {
+      "refKey": "Heb.10",
+      "refDisplay": "Hebr. X",
+      "column": "1156c",
+      "chunk": 8
+    },
+    {
+      "refKey": "Heb.7",
+      "refDisplay": "Hebr. VII et VIII",
+      "column": "1156d",
+      "chunk": 8
+    },
+    {
+      "refKey": "Heb.8",
+      "refDisplay": "Hebr. VII et VIII",
+      "column": "1156d",
+      "chunk": 8
+    },
+    {
+      "refKey": "Ps.87",
+      "refDisplay": "Psal. LXXXVII",
+      "column": "1156d",
+      "chunk": 8
+    },
+    {
+      "refKey": "Heb.10",
+      "refDisplay": "Hebr. X",
+      "column": "1157a",
+      "chunk": 8
+    },
+    {
+      "refKey": "Luke.4",
+      "refDisplay": "Luc. IV",
+      "column": "1157a",
+      "chunk": 8
+    },
+    {
+      "refKey": "Rom.3",
+      "refDisplay": "Rom. III",
+      "column": "1157a",
+      "chunk": 8
+    },
+    {
+      "refKey": "Luke.3",
+      "refDisplay": "Luc. III",
+      "column": "1157a",
+      "chunk": 8
+    },
+    {
+      "refKey": "Rom.3",
+      "refDisplay": "Rom. III",
+      "column": "1157b",
+      "chunk": 8
+    },
+    {
+      "refKey": "1Cor.8",
+      "refDisplay": "I Cor. VIII",
+      "column": "1157c",
+      "chunk": 8
+    },
+    {
+      "refKey": "Heb.3",
+      "refDisplay": "Hebr. III",
+      "column": "1157c",
+      "chunk": 8
+    },
+    {
+      "refKey": "Rom.3",
+      "refDisplay": "Rom. III",
+      "column": "1157d",
+      "chunk": 8
+    },
+    {
+      "refKey": "Heb.9",
+      "refDisplay": "Hebr. IX",
+      "column": "1158b",
+      "chunk": 9
+    },
+    {
+      "refKey": "Matt.1",
+      "refDisplay": "Matth. I",
+      "column": "1158b",
+      "chunk": 9
+    },
+    {
+      "refKey": "John.1",
+      "refDisplay": "Joan. I",
+      "column": "1158d",
+      "chunk": 9
+    },
+    {
+      "refKey": "John.8",
+      "refDisplay": "Joan. VIII",
+      "column": "1158d",
+      "chunk": 9
+    },
+    {
+      "refKey": "1Cor.15",
+      "refDisplay": "I Cor. XV",
+      "column": "1158d",
+      "chunk": 9
+    },
+    {
+      "refKey": "Matt.1",
+      "refDisplay": "Matth. I",
+      "column": "1158d",
+      "chunk": 9
+    },
+    {
+      "refKey": "Jer.31",
+      "refDisplay": "Jer. XXXI",
+      "column": "1158d",
+      "chunk": 9
+    },
+    {
+      "refKey": "Isa.7",
+      "refDisplay": "Isa. VII",
+      "column": "1158d",
+      "chunk": 9
+    },
+    {
+      "refKey": "Isa.40",
+      "refDisplay": "Isa. XL",
+      "column": "1159a",
+      "chunk": 9
+    },
+    {
+      "refKey": "Ps.84",
+      "refDisplay": "Psal. LXXXIV",
+      "column": "1159a",
+      "chunk": 9
+    },
+    {
+      "refKey": "Luke.1",
+      "refDisplay": "Luc. I",
+      "column": "1159a",
+      "chunk": 9
+    },
+    {
+      "refKey": "John.10",
+      "refDisplay": "Joan. X",
+      "column": "1160b",
+      "chunk": 10
+    },
+    {
+      "refKey": "Luke.1",
+      "refDisplay": "Luc. I",
+      "column": "1161b",
+      "chunk": 10
+    },
+    {
+      "refKey": "1Tim.2",
+      "refDisplay": "I Tim. II",
+      "column": "1163a",
+      "chunk": 10
+    },
+    {
+      "refKey": "John.21",
+      "refDisplay": "Joan. XXI",
+      "column": "1163c",
+      "chunk": 11
+    },
+    {
+      "refKey": "Phil.2",
+      "refDisplay": "Philipp. II",
+      "column": "1163c",
+      "chunk": 11
+    },
+    {
+      "refKey": "John.1",
+      "refDisplay": "Joan. I",
+      "column": "1163c",
+      "chunk": 11
+    },
+    {
+      "refKey": "1Tim.1",
+      "refDisplay": "I Tim. I",
+      "column": "1165c",
+      "chunk": 11
+    },
+    {
+      "refKey": "Mark.1",
+      "refDisplay": "Marc. I",
+      "column": "1166d",
+      "chunk": 12
+    },
+    {
+      "refKey": "John.10",
+      "refDisplay": "Joan. X",
+      "column": "1166d",
+      "chunk": 12
+    },
+    {
+      "refKey": "1Cor.2",
+      "refDisplay": "I Cor. II",
+      "column": "1166d",
+      "chunk": 12
+    },
+    {
+      "refKey": "2Cor.6",
+      "refDisplay": "II Cor. VI",
+      "column": "1167a",
+      "chunk": 12
+    },
+    {
+      "refKey": "2Cor.5",
+      "refDisplay": "II Cor. V",
+      "column": "1167a",
+      "chunk": 12
+    },
+    {
+      "refKey": "John.14",
+      "refDisplay": "Joan. XIV",
+      "column": "1167a",
+      "chunk": 12
+    },
+    {
+      "refKey": "John.7",
+      "refDisplay": "Joan. VII, VIII et XIV",
+      "column": "1167c",
+      "chunk": 12
+    },
+    {
+      "refKey": "John.8",
+      "refDisplay": "Joan. VII, VIII et XIV",
+      "column": "1167c",
+      "chunk": 12
+    },
+    {
+      "refKey": "John.14",
+      "refDisplay": "Joan. VII, VIII et XIV",
+      "column": "1167c",
+      "chunk": 12
+    },
+    {
+      "refKey": "Ps.91",
+      "refDisplay": "Psal. XCI",
+      "column": "1168a",
+      "chunk": 12
+    },
+    {
+      "refKey": "John.1",
+      "refDisplay": "Joan. I",
+      "column": "1168b",
+      "chunk": 12
+    },
+    {
+      "refKey": "John.1",
+      "refDisplay": "ibid.",
+      "antecedent": "Joan. I",
+      "antecedentColumn": "1168b",
+      "ibidResolved": true,
+      "column": "1168c",
+      "chunk": 12
+    },
+    {
+      "refKey": "John.12",
+      "refDisplay": "Joan. XII",
+      "column": "1168d",
+      "chunk": 13
+    },
+    {
+      "refKey": "Job.9",
+      "refDisplay": "Job. IX.",
+      "column": "1169a",
+      "chunk": 13
+    },
+    {
+      "refKey": "Ps.140",
+      "refDisplay": "Psal. CXL",
+      "column": "1169b",
+      "chunk": 13
+    },
+    {
+      "refKey": "Luke.2",
+      "refDisplay": "Luc. II",
+      "column": "1169b",
+      "chunk": 13
+    },
+    {
+      "refKey": "John.7",
+      "refDisplay": "Joan. VII",
+      "column": "1169b",
+      "chunk": 13
+    },
+    {
+      "refKey": "Ps.41",
+      "refDisplay": "Psal. XLI",
+      "column": "1169b",
+      "chunk": 13
+    },
+    {
+      "refKey": "Matt.26",
+      "refDisplay": "Matth. XXVI",
+      "column": "1169c",
+      "chunk": 13
+    },
+    {
+      "refKey": "John.11",
+      "refDisplay": "Joan. XI",
+      "column": "1169c",
+      "chunk": 13
+    },
+    {
+      "refKey": "John.1",
+      "refDisplay": "Joan. I",
+      "column": "1169c",
+      "chunk": 13
+    },
+    {
+      "refKey": "John.10",
+      "refDisplay": "Joan. X",
+      "column": "1169c",
+      "chunk": 13
+    },
+    {
+      "refKey": "1Tim.2",
+      "refDisplay": "I Tim. II",
+      "column": "1169d",
+      "chunk": 13
+    },
+    {
+      "refKey": "Isa.2",
+      "refDisplay": "Isa. II",
+      "column": "1169d",
+      "chunk": 13
+    },
+    {
+      "refKey": "Gal.1",
+      "refDisplay": "Gal. I",
+      "column": "1170d",
+      "chunk": 13
+    },
+    {
+      "refKey": "1John.5",
+      "refDisplay": "I Joan. V",
+      "column": "1171a",
+      "chunk": 13
+    },
+    {
+      "refKey": "Ps.135",
+      "refDisplay": "Psal. CXXXV",
+      "column": "1172a",
+      "chunk": 13
+    }
+  ],
+  "fontes": [
+    {
+      "raw": "D ATHAN. in Symb.",
+      "column": "1135a",
+      "chunk": 1
+    },
+    {
+      "raw": "Offic. Eccl.",
+      "column": "1154d",
+      "chunk": 8
+    },
+    {
+      "raw": "lib. De conceptu virginali",
+      "column": "1154d",
+      "chunk": 8
+    },
+    {
+      "raw": "serm. in Assumptione ejusdem",
+      "column": "1154d",
+      "chunk": 8
+    },
+    {
+      "raw": "C. 14.",
+      "column": "1158b",
+      "chunk": 9
+    },
+    {
+      "raw": "C. 15.",
+      "column": "1159a",
+      "chunk": 9
+    },
+    {
+      "raw": "C. 2.",
+      "column": "1161a",
+      "chunk": 10
+    },
+    {
+      "raw": "C. 13.",
+      "column": "1162a",
+      "chunk": 10
+    },
+    {
+      "raw": "C. 14.",
+      "column": "1162b",
+      "chunk": 10
+    }
+  ],
+  "heads": [
+    {
+      "la": "EX LIBRO PRIMO.",
+      "column": "1129a",
+      "chunk": 0,
+      "en": "FROM BOOK ONE."
+    },
+    {
+      "la": "EX LIBRO SECUNDO",
+      "column": "1132b",
+      "chunk": 1,
+      "en": "FROM BOOK TWO"
+    },
+    {
+      "la": "EX LIBRO TERTIO.",
+      "column": "1144d",
+      "chunk": 5,
+      "en": "FROM BOOK THREE."
+    },
+    {
+      "la": "EX LIBRO QUARTO.",
+      "column": "1160b",
+      "chunk": 10,
+      "en": "FROM BOOK FOUR."
+    }
+  ],
+  "headnotes": [
+    {
+      "la": "…- 10. *De illo qui negat in Christo aliquod compositum ex anima et corpore.* - 11. *De illis qui concedunt nobiscum quod Christus est homo, sed haeretico sensu.* - 12. *De illo qui dicit, haec species",
+      "en": "… *On him who denies that there is in Christ something composite of soul and body.* - 11. *On those who grant with us that Christ is man, but in a heretical sense.* - 12. *On him who says, this species",
+      "column": "1129c",
+      "chunk": 0
+    },
+    {
+      "la": "- 13. *De illo qui dicit in Christo Incarnationem velut vestem ejus, non proprietatem fuisse.* - 14. *De his qui dicunt",
+      "en": "- 13. *On him who says that in Christ the Incarnation was as it were his garment, not a property.* - 14. *On those who say",
+      "column": "1130a",
+      "chunk": 0
+    },
+    {
+      "la": "…quia persona non est unita personae, nec habens hominem est sibi unitum.* - 16. *De illo qui dicit quod Christus non est nisi quod fuit ab aeterno.* - 17. *Quod homo assumptus est et verissime dicitur",
+      "en": "… person, nor is the one having a man united to himself.* - 16. *On him who says that Christ is not anything except what was from eternity.* - 17. *That the assumed man is, and is most truly said to be",
+      "column": "1130a",
+      "chunk": 0
+    },
+    {
+      "la": "- 18. *Quod homine assumpto non",
+      "en": "- 18. *That with the man assumed there is not a",
+      "column": "1130a",
+      "chunk": 0
+    },
+    {
+      "la": "…anifestas et damnatas etiam in conciliis haereses, quas praedicti sophistae libris sententiarum suarum reponunt, acuunt, limant, roborant sub eodem capitulo subjecto. De intelligentia harum locutionum",
+      "en": "…ndemned even in councils, which the aforesaid sophists store up, sharpen, file and strengthen in the books of their Sentences under the same chapter, set below. On the understanding of these locutions",
+      "column": "1130a",
+      "chunk": 0
+    },
+    {
+      "la": "An his locutionibus dicatur",
+      "en": "Whether by these locutions God is said",
+      "column": "1130b",
+      "chunk": 0
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1130b",
+      "chunk": 0
+    },
+    {
+      "la": "In capite 2 auctoritates profert S. Augustini aliorumque SS. Patrum et quorumdam Catholicorum doctorum contra supra dictam opinionem",
+      "en": "In chapter 2 he brings forward authorities of St Augustine and of other holy Fathers, and of certain Catholic doctors, against the opinion stated above",
+      "column": "1131a",
+      "chunk": 0
+    },
+    {
+      "la": "cum legitur",
+      "en": "when it is read",
+      "column": "1131a",
+      "chunk": 0
+    },
+    {
+      "la": "In capite 3 sic scribit",
+      "en": "In chapter 3 he writes thus",
+      "column": "1131b",
+      "chunk": 0
+    },
+    {
+      "la": "…angelica non est, ergo humana. Oportet itaque ibi significari substantiam creatam, et rationalem et humanam, id est hominem constantem ex anima et carne. Unde Augustinus dicit quod *pars, cum dicitur,",
+      "en": "…man. It must therefore be that there is signified there a substance created, and rational and human, that is, a man consisting of soul and flesh. Whence Augustine says that *the part, when it is said,",
+      "column": "1132a",
+      "chunk": 0
+    },
+    {
+      "la": "…cilicet homine.* Necessario ergo homo est aliquod totum, cujus pars sit caro, et illud totum sit Christus. Unde idem dicit: *Deus in aeternam personam divinitatis temporalem accepit substantiam carnis",
+      "en": "…ssarily therefore man is some whole, of which the flesh is a part, and that whole is Christ. Whence the same says: *God took into the eternal person of the divinity the temporal substance of the flesh",
+      "column": "1132b",
+      "chunk": 0
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1132d",
+      "chunk": 1
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1133a",
+      "chunk": 1
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1133c",
+      "chunk": 1
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1134a",
+      "chunk": 1
+    },
+    {
+      "la": "*Audire vel scire illi esse est.* Item,",
+      "en": "*To hear or to know is for him to be.* Likewise,",
+      "column": "1134b",
+      "chunk": 1
+    },
+    {
+      "la": "*audit Filius et videt Filius; et ipsa visio et auditio Filius; et hoc est illi audire quod esse, et hoc est illi videre quod esse. Ab illo",
+      "en": "*the Son hears and the Son sees; and the very seeing and hearing is the Son; and for him to hear is this, to be, and for him to see is this, to be. He",
+      "column": "1134b",
+      "chunk": 1
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1134c",
+      "chunk": 1
+    },
+    {
+      "la": "…iunt, Deus est, sed divinitas Deus non est. Unde nuper in concilio quod D. Eugenius papa Remis celebravit, perversa visa est illa expositio in libro Gilberti, Pictaviensis episcopi. Nam dicente Boetio",
+      "en": "…inity is not God. Whence lately, in the council which the lord Pope Eugenius held at Reims, that exposition in the book of Gilbert, bishop of Poitiers, was seen to be perverse. For where Boethius says",
+      "column": "1134d",
+      "chunk": 1
+    },
+    {
+      "la": "noster commentator intulit,",
+      "en": ", our commentator inferred,",
+      "column": "1134d",
+      "chunk": 1
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1134d",
+      "chunk": 1
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1135c",
+      "chunk": 1
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1135d",
+      "chunk": 2
+    },
+    {
+      "la": "…uerat quod tenet Ecclesia, vel propter illa quae Innocentius papa episcopis Galliae et filio suo Bernardo Clarevallensi abbati inter alia scripsit: *Marcianus, licet laicus, Christianissimus imperator",
+      "en": "…iced, or else on account of those things which Pope Innocent wrote, among others, to the bishops of Gaul and to his son Bernard, abbot of Clairvaux: *Marcian, though a layman, a most Christian emperor",
+      "column": "1135d",
+      "chunk": 2
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1136b",
+      "chunk": 2
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1136c",
+      "chunk": 2
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1136d",
+      "chunk": 2
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1136d",
+      "chunk": 2
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1137b",
+      "chunk": 2
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1137c",
+      "chunk": 2
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1138b",
+      "chunk": 2
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1138c",
+      "chunk": 2
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1139a",
+      "chunk": 3
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1139c",
+      "chunk": 3
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1139c",
+      "chunk": 3
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1140b",
+      "chunk": 3
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1140c",
+      "chunk": 3
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1140d",
+      "chunk": 3
+    },
+    {
+      "la": "…creatura mortalis. Sed dicitur tibi: Si Deus factus est aliquid quod prius non erat, tunc aliquid est Deus hodie quod non fuit ab aeterno: quod nullo modo est concedendum. Jam enim posset inferri quod",
+      "en": "…to thee: If God was made something which he was not before, then God is something today which he was not from eternity: which is in no way to be granted. For then it could be inferred that he would be",
+      "column": "1140d",
+      "chunk": 3
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1141a",
+      "chunk": 3
+    },
+    {
+      "la": "…iusque est una substantia, sed quia ex utroque fit una persona. Sic post partum, non alius Dei Filius et alius hominis, sed idem Christus Dei et hominis Filius.* Hieronymus super Jerem.: *Faciet sive,",
+      "en": "… because out of both one person comes to be. So after the birth, there is not one Son of God and another of man, but the same Christ, the Son of God and of man.* Jerome on Jeremiah: *He will make, or,",
+      "column": "1141c",
+      "chunk": 3
+    },
+    {
+      "la": "…tempus non praejudicasse sacramentum uniti hominis ac Dei, ita ut jam esset in illo per unitatem personae ab initio saeculi qui nondum natus erat de Virgine. Quod multis declaratur Scripturae indiciis",
+      "en": "…united man and God, so that he who was not yet born of the Virgin was already in him from the beginning of the world through the unity of the person. Which is declared by many indications of Scripture",
+      "column": "1141c",
+      "chunk": 3
+    },
+    {
+      "la": "…. *Quae sit dispensatio sacramenti absconditi in Deo a saeculis [n: (Ephes. III)]*; Et *nisi ita credideris, aut Christus non erit omnino Deus, aut recens contra Prophetam videbitur [n: (Psal. LXXX)]*",
+      "en": "…ation of the sacrament hidden in God from the ages [n: (Ephes. III)]*; And *unless thou believe so, either Christ will not be God at all, or he will seem recent, against the Prophet [n: (Psal. LXXX)]*",
+      "column": "1141c",
+      "chunk": 3
+    },
+    {
+      "la": "*Quibus utique verbis ostendit se qui loquebatur in eo semper fuisse mysterio unitate personae, qui semper est. Nam",
+      "en": "*By which words, surely, he who spoke shows that he always was in him in the mystery by unity of the person, who always is. For by",
+      "column": "1141d",
+      "chunk": 3
+    },
+    {
+      "la": "humanitatis brevitas;",
+      "en": "the brevity of humanity; but by",
+      "column": "1141d",
+      "chunk": 3
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1141d",
+      "chunk": 3
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1142a",
+      "chunk": 3
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1142b",
+      "chunk": 4
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1142d",
+      "chunk": 4
+    },
+    {
+      "la": "…esiit, vel Deus homo dici non potuit, cum Deus nihil sit Christi et homo nihil sit Christi. Quis enim credat Christum caedi posse per partes? Quod si fiat, Christus jam non erit. Augustinus super Joan",
+      "en": "… called man, since God is nothing of Christ and man is nothing of Christ. For who would believe that Christ could be cut into parts? And if this were done, Christ would no longer be. Augustine on John",
+      "column": "1143a",
+      "chunk": 4
+    },
+    {
+      "la": "…fermentatio facta est, ac si illa saturata de Evangelio et fermentata in panem unum [n: (Matth. XIII)]*, *et juxta numerum sacrorum decentissimae devotionis gradus, novum, aeternum, antiquum, aeternum",
+      "en": "… as if that, saturated from the Gospel and leavened into one loaf [n: (Matth. XIII)]*, *and according to the number of the sacred degrees of a most seemly devotion, new, [d: eternal,] ancient, eternal",
+      "column": "1143c",
+      "chunk": 4
+    },
+    {
+      "la": "animam, quae de nihilo creata tunc creditur esse infusa.*",
+      "en": "the soul, which, created from nothing, is believed to have been then infused.*",
+      "column": "1143c",
+      "chunk": 4
+    },
+    {
+      "la": "animam, quae de nihilo creata tunc creditur esse infusa.* « Antiquum, carnem quae ex Adam traducta cognoscitur;",
+      "en": "the soul, which, created from nothing, is believed to have been then infused.* « Ancient, the flesh, which is known to have been drawn from Adam;",
+      "column": "1143c",
+      "chunk": 4
+    },
+    {
+      "la": "…aereticorum apostolica decreto iam terminetur, et non nova sed antiqua omnium sanctorum indubitata fides tanto ac tali tonitruo omni tempore confirmetur, ut veritas Evangelii permaneat apud Catholicos",
+      "en": "…stolic decree, and let not a new but the ancient undoubted faith of all the saints be confirmed at all times by so great and such a thunder, that the truth of the Gospel may remain among the Catholics",
+      "column": "1144a",
+      "chunk": 4
+    },
+    {
+      "la": "inquit,",
+      "en": "he says,",
+      "column": "1144a",
+      "chunk": 4
+    },
+    {
+      "la": "… litteras non ad evangelicas auctoritates, sed ad semetipsos recurrunt. Illam saltem communem et indiscretam confessionem sollicito recepissent auditu, quam fidelium universitas confitetur, credere se",
+      "en": "…elical authorities, but to themselves. That common and undivided confession at least they should have received with attentive hearing, which the whole body of the faithful confesses, that they believe",
+      "column": "1144b",
+      "chunk": 4
+    },
+    {
+      "la": "…t perveniri. Sempiterni Genitoris Unigenitus sempiternus natus est de Spiritu sancto ex Maria virgine, quae nativitas temporalis illi nativitati divinae et sempiternae nihil minuit, nihil contulit, et",
+      "en": "…ng Only-begotten of the everlasting Begetter was born of the Holy Spirit from the virgin Mary, which temporal nativity lessened nothing for that divine and everlasting nativity, conferred nothing, and",
+      "column": "1144d",
+      "chunk": 4
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1145b",
+      "chunk": 5
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1145b",
+      "chunk": 5
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1145c",
+      "chunk": 5
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1145c",
+      "chunk": 5
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1145d",
+      "chunk": 5
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1146b",
+      "chunk": 5
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1146b",
+      "chunk": 5
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1146c",
+      "chunk": 5
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1146c",
+      "chunk": 5
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1147a",
+      "chunk": 5
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1147b",
+      "chunk": 5
+    },
+    {
+      "la": "PETRUS PICTAVINUS",
+      "en": "PETER OF POITIERS",
+      "column": "1147b",
+      "chunk": 5
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1147c",
+      "chunk": 5
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1148a",
+      "chunk": 5
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1148b",
+      "chunk": 5
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1148b",
+      "chunk": 5
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1148b",
+      "chunk": 6
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1148d",
+      "chunk": 6
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1149a",
+      "chunk": 6
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1149c",
+      "chunk": 6
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1150b",
+      "chunk": 6
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1150d",
+      "chunk": 6
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1151a",
+      "chunk": 6
+    },
+    {
+      "la": "…non damnat, nisi quia se ex hoc Catholicum denegat? Prorsus hoc solum inter istum et primum Manichaeum quod ille Christum phantasticum hominem dixit; hic vero non esse personam nec aliquid. Hieronymus",
+      "en": "…he denies himself a Catholic? Utterly this alone is between this man and the first Manichee, that that one said Christ was a phantasmal man; but this one, that he is not a person nor something. Jerome",
+      "column": "1151b",
+      "chunk": 6
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1151c",
+      "chunk": 7
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1152a",
+      "chunk": 7
+    },
+    {
+      "la": "…ejudicasse sacramentum uniti hominis ac Dei, ita ut ubi jam esset in illo per veritatem persona ab initio, scilicet qui necdum erat natus de Maria Virgine, quod multis Scripturarum declaratur indiciis",
+      "en": "…ed man and God, so that where the person was already in him through truth from the beginning, namely he who was not yet born of the Virgin Mary, which is declared by many indications of the Scriptures",
+      "column": "1152b",
+      "chunk": 7
+    },
+    {
+      "la": "inquit,",
+      "en": "he says,",
+      "column": "1152b",
+      "chunk": 7
+    },
+    {
+      "la": "*quia profecto quidquid fecit Deus ab initio, Christus fecit totum per unitatem sacramenti. Unde nec nobiscum",
+      "en": "*because surely whatever God did from the beginning, Christ did the whole through the unity of the sacrament. Whence neither with us",
+      "column": "1152b",
+      "chunk": 7
+    },
+    {
+      "la": "…ihilque quod Verbum caro factum imminutus vel mutatus. Quod si tibi novum videtur propter quod hominem assumpsit, noveris quia hoc semper cum eo et in ejus consilio fuit, ut hoc fieret. Et nunc quando",
+      "en": "… the Word was made flesh, diminished or changed. But if this seems new to thee, because he assumed a man, know that this was always with him and in his counsel, that this should be done. And now, when",
+      "column": "1152b",
+      "chunk": 7
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1152c",
+      "chunk": 7
+    },
+    {
+      "la": "… sit attendat prudens lector. Ex concilio Ephesino CC episcoporum, quod confirmat Leo papa et Chalcedonense concilium DCXXX episcoporum: *Nestorius haereticus in suis expositionibus simulat se dicere,",
+      "en": "…the prudent reader attend. From the council of Ephesus of CC bishops, which Pope Leo confirms, and the council of Chalcedon of DCXXX bishops: *Nestorius the heretic in his expositions pretends to say,",
+      "column": "1152c",
+      "chunk": 7
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1152d",
+      "chunk": 7
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1153c",
+      "chunk": 7
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1153c",
+      "chunk": 7
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1154a",
+      "chunk": 7
+    },
+    {
+      "la": "…s manibus proprium et verum corpus tenens et frangens, nihilominus integer et vivus manens dedit tunc illud ipsum; hodieque dat in toto terrarum orbe, nec tantum sacramento, sed et in veritate, dicens",
+      "en": "…own hands his own and true body, nonetheless remaining whole and living, gave then that very thing; and today gives it in the whole round of the earth, not only in sacrament, but also in truth, saying",
+      "column": "1154c",
+      "chunk": 7
+    },
+    {
+      "la": ", *quia,",
+      "en": ", *because,",
+      "column": "1154c",
+      "chunk": 7
+    },
+    {
+      "la": "*at",
+      "en": "*but",
+      "column": "1154c",
+      "chunk": 7
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1154c",
+      "chunk": 8
+    },
+    {
+      "la": "… luto, et in pungenti spina pulchra rubens oriatur et rosa. Haec ergo, operante Providentia divina, ex radice vitiata sine viro prodiit virga, qua intelligitur beatissima virgo Maria, attestante Isaia",
+      "en": "…red rose too springs up. This rod, therefore, by the working of divine Providence, came forth without man from the vitiated root, by which is understood the most blessed Virgin Mary, as Isaiah attests",
+      "column": "1155a",
+      "chunk": 8
+    },
+    {
+      "la": "Et Hieronymus (in *Cogitis me)",
+      "en": "And Jerome (in *Cogitis me)",
+      "column": "1155a",
+      "chunk": 8
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1155c",
+      "chunk": 8
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1155d",
+      "chunk": 8
+    },
+    {
+      "la": "…utero matris suae singulariter repleta, non solum Elisabeth de plenitudine suae benedictionis replevit, verum etiam in utero ejus exsultare compulit Spiritu sancto et Joannem [n: (Luc. I)], quo nempe,",
+      "en": "…ile yet from her mother's womb, she not only filled Elisabeth from the fullness of her blessing, but also compelled John too to exult in her womb with the Holy Spirit [n: (Luc. I)], than whom, indeed,",
+      "column": "1156a",
+      "chunk": 8
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1156a",
+      "chunk": 8
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1156d",
+      "chunk": 8
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1157c",
+      "chunk": 8
+    },
+    {
+      "la": "« *Uni igitur personae contenta ejus in Evangelio adscribimus, uni substantiae Verbi scilicet incarnati, quia",
+      "en": "« *To one person therefore we ascribe the things contained of him in the Gospel, to one substance namely of the Word incarnate, because",
+      "column": "1157c",
+      "chunk": 8
+    },
+    {
+      "la": "ut scriptum est [n: (I Cor. VIII)]*. *Appellatum vero ab Apostolo",
+      "en": "as it is written [n: (I Cor. VIII)]*. *But him who is called by the Apostle",
+      "column": "1157c",
+      "chunk": 8
+    },
+    {
+      "la": "… sacerdotii nomen et officium deputamus. Obtulit enim proprium corpus, non pro se, sed pro nobis. Nam qui pro se oblatione pro sacrificio indigeret, ab omni peccato liber est ut Deus existens. Quod si",
+      "en": "…would need an oblation for himself [cj: *qui pro se oblatione*; read *qua pro se oblatione*, \"for what oblation would he need for himself\"] as a sacrifice is free from all sin, as existing God. But if",
+      "column": "1157d",
+      "chunk": 8
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1158a",
+      "chunk": 9
+    },
+    {
+      "la": "[n: (C. 15.)]",
+      "en": "[n: (C. 15.)]",
+      "column": "1159a",
+      "chunk": 9
+    },
+    {
+      "la": "…ssumptus naturaliter est et Deus et persona in Trinitate, quod haereticis et novis et veteribus videtur abusio et inconveniens.* - 25. *Quod non solum de divinitate, sed et de anima Christi dictum est",
+      "en": "…naturally both God and a person in the Trinity; which to the heretics, both new and old, seems an abuse and unfitting.* - 25. *That not only of the divinity, but also of the soul of Christ it was said",
+      "column": "1160b",
+      "chunk": 10
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1160c",
+      "chunk": 10
+    },
+    {
+      "la": "[n: (C. 2.)]",
+      "en": "[n: (C. 2.)]",
+      "column": "1161a",
+      "chunk": 10
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1161b",
+      "chunk": 10
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1161d",
+      "chunk": 10
+    },
+    {
+      "la": "[n: (C. 13.)]",
+      "en": "[n: (C. 13.)]",
+      "column": "1162a",
+      "chunk": 10
+    },
+    {
+      "la": "[n: (C. 14.)]",
+      "en": "[n: (C. 14.)]",
+      "column": "1162b",
+      "chunk": 10
+    },
+    {
+      "la": "…ciens hostia. Quod similiter probat Paulus de exsecratione carnalium hostiarum. Creditur Christus *secundum quod homo* redemit, id est, pretium dedit et a peccato liberavit, falsum est. *Christus est*",
+      "en": "…cient victim. Which Paul likewise proves concerning the execration of carnal victims. It is believed that Christ *as man* redeemed, that is, gave the price and freed from sin: it is false. *Christ is*",
+      "column": "1163a",
+      "chunk": 10
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1163a",
+      "chunk": 11
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1164b",
+      "chunk": 11
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1165b",
+      "chunk": 11
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1165d",
+      "chunk": 11
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1166b",
+      "chunk": 11
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1166c",
+      "chunk": 12
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1167a",
+      "chunk": 12
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1167a",
+      "chunk": 12
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1168c",
+      "chunk": 13
+    },
+    {
+      "la": "…vit et regnat cum Patre et Spiritu sancto: unde Deus per omnia saecula saeculorum. Augustinus: *Simeon annosus servatus est usque ad infantiam Verbi, et accepit in manibus suis infantem Verbum, et ait",
+      "en": "…with the Father and the Holy Spirit: whence God through all ages of ages. Augustine: *Simeon, full of years, was kept until the infancy of the Word, and received the infant Word in his hands, and said",
+      "column": "1169b",
+      "chunk": 13
+    },
+    {
+      "la": "*Dicebant autem Judaei",
+      "en": "*But the Jews said",
+      "column": "1169b",
+      "chunk": 13
+    },
+    {
+      "la": "*Psalmista",
+      "en": "*The Psalmist",
+      "column": "1169b",
+      "chunk": 13
+    },
+    {
+      "la": "Augustinus",
+      "en": "Augustine",
+      "column": "1169b",
+      "chunk": 13
+    },
+    {
+      "la": "…ci. Verbum enim animam suscepit et carnem, totius hominis sibi coaptans in personae unitate naturam. Nam et apostolorum sanctorumque prophetarum, Verbo illustratae sunt animae, sed de nulla dictum est",
+      "en": "…p soul and flesh, fitting to himself in the unity of person the nature of the whole man. For the souls also of the apostles and of the holy prophets were illumined by the Word, but of none was it said",
+      "column": "1169c",
+      "chunk": 13
+    },
+    {
+      "la": "*De nulla dictum est",
+      "en": "*Of none was it said",
+      "column": "1169c",
+      "chunk": 13
+    },
+    {
+      "la": "*Anima Christi et caro Christi cum Verbo Dei una persona est, unus Christus est. Ac per hoc vere summa potestas est Christi voluntatis [ad] nutum cum turbavit seipsum.* Item",
+      "en": "…l of Christ and the flesh of Christ with the Word of God is one person, is one Christ. And by this truly the supreme power is [ad] at the nod of the will of Christ, when he troubled himself.* Likewise",
+      "column": "1169d",
+      "chunk": 13
+    },
+    {
+      "la": "",
+      "en": "",
+      "column": "1170b",
+      "chunk": 13
+    },
+    {
+      "la": "…anearum, nihil acutius acuminibus aristarum, qualia sunt ingenia et argumenta daemoniorum per ora haereticorum, tamen *Catholicis,* ut ait Ambrosius in *Hexam, exsufflanda potius quam legenda, quoniam",
+      "en": "…f the beards of grain, such as are the wits and arguments of demons through the mouths of heretics, yet *to Catholics,* as Ambrose says in the *Hexam, they are to be blown away rather than read, since",
+      "column": "1170d",
+      "chunk": 13
+    },
+    {
+      "la": "…, aegritudines depulit, mortuos et per mortuos alios suscitavit. Hic est ergo terminus unus et omnis, Alpha et Omega, principium et finis propter quem et per quem et in quo omnia. Ipsi honor et gloria",
+      "en": "… the dead raised others. This therefore is the one and whole end, Alpha and Omega, the beginning and the end, on account of whom and through whom and in whom are all things. To him be honour and glory",
+      "column": "1172a",
+      "chunk": 13
+    }
+  ],
+  "unparsed": [],
+  "proseNotes": []
+}

@@ -1,0 +1,42 @@
+{
+  "generated": "scripts/index-work.mjs",
+  "workIdno": 6469,
+  "textIdno": 11517,
+  "title": "Epistolae Gilduini abbatis",
+  "authors": [
+    "Gilduinus S. Victoris"
+  ],
+  "authorsDisplay": [
+    "Gilduin of Saint Victor"
+  ],
+  "series": "pl",
+  "volume": 196,
+  "colFirst": "1379a",
+  "colLast": "1382a",
+  "counts": {
+    "scripture": 0,
+    "fontes": 0,
+    "heads": 2,
+    "headnotes": 0,
+    "unparsed": 0
+  },
+  "scripture": [],
+  "fontes": [],
+  "heads": [
+    {
+      "la": "I. Ad episcopum Belvacensem.--Commendat ei presbyterum, cujus frater intestatus obierat.",
+      "column": "1379a",
+      "chunk": 0,
+      "en": "I. To the bishop of Beauvais.--He commends to him a priest, whose brother had died intestate."
+    },
+    {
+      "la": "II. Litterae Gilduini de ecclesia S. Petri de Monte Letherico concessa monachis Longi Pontis, et de compensatione facta canonicis S. Victoris, qui in ea praebendam, et annualia possidebant.",
+      "column": "1379b",
+      "chunk": 0,
+      "en": "II. Letters of Gilduin concerning the church of St Peter of Montlhéry granted to the monks of Longpont, and concerning the compensation made to the canons of St Victor, who held a prebend in it, and the annualia."
+    }
+  ],
+  "headnotes": [],
+  "unparsed": [],
+  "proseNotes": []
+}

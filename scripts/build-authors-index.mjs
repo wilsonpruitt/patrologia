@@ -49,7 +49,10 @@ const entries = authors.map(author => {
   const meta = b
     ? `<p class="a-meta">${b.latin ? `<span class="a-latin">${esc(b.latin)}</span>` : ''}${b.dates ? `<span class="a-dates">${esc(b.dates)}</span>` : ''}</p>`
     : '';
-  const bio = b && b.bio ? `<p class="a-bio">${esc(b.bio)}</p>` : '';
+  // A bio still carrying «DRAFT (Wilson to read).» stays on its work page (an unshipped draft page, which
+  // preflight names) but is withheld from this index, a page that names no work and would ship the marker
+  // (2026-12-14, Victorine tier A: preflight 4a failed on exactly this). Remove the prefix to publish it here.
+  const bio = b && b.bio && !/^DRAFT \(Wilson/.test(b.bio) ? `<p class="a-bio">${esc(b.bio)}</p>` : '';
   const worksList = works.map(w =>
     `<li><a href="${w.path}"><i>${esc(w.title)}</i></a> <span class="a-cite">${w.series.toUpperCase()} ${w.vol}</span></li>`
   ).join('\n');

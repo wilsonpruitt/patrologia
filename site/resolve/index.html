@@ -152,10 +152,11 @@
         m.author + ', <i>' + m.title + '</i></a> ' +
         '<span class="cite-range">cols. ' + m.colFirst + '–' + m.colLast + '</span></li>';
     }).join('');
-    return render('TWO WORKS SHARE THIS COLUMN',
+    var nWords = ['', '', 'TWO', 'THREE', 'FOUR', 'FIVE', 'SIX'][matches.length] || String(matches.length);
+    return render(nWords + ' WORKS SHARE THIS COLUMN',
       '<p class="cite-line">' + disp + '</p>' +
       '<p class="word">Migne sets more than one work in this column — the end of one and the ' +
-      'beginning of the next share the page. Both are Englished here:</p>' +
+      'beginning of the next share the page. ' + (matches.length === 2 ? 'Both are' : 'All ' + matches.length + ' are') + ' Englished here:</p>' +
       '<ul class="choices">' + opts + '</ul>' +
       '<p class="links"><a href="/">← back to the shelf</a></p>');
   }

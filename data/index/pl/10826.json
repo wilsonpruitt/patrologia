@@ -1,0 +1,36 @@
+{
+  "generated": "scripts/index-work.mjs",
+  "workIdno": 5788,
+  "textIdno": 10826,
+  "title": "Epistola",
+  "authors": [
+    "Auctor incertus (Gausselmus S. Victoris Massiliensis?)"
+  ],
+  "authorsDisplay": [
+    "Abbot G. (Gausselmus?) of Saint Victor of Marseille"
+  ],
+  "series": "pl",
+  "volume": 166,
+  "colFirst": "1335c",
+  "colLast": "1338d",
+  "counts": {
+    "scripture": 0,
+    "fontes": 0,
+    "heads": 1,
+    "headnotes": 0,
+    "unparsed": 0
+  },
+  "scripture": [],
+  "fontes": [],
+  "heads": [
+    {
+      "la": "Epistola",
+      "column": "1335c",
+      "chunk": 0,
+      "en": "Letter"
+    }
+  ],
+  "headnotes": [],
+  "unparsed": [],
+  "proseNotes": []
+}

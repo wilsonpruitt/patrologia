@@ -1,0 +1,42 @@
+{
+  "generated": "scripts/index-work.mjs",
+  "workIdno": 6465,
+  "textIdno": 11513,
+  "title": "Epistolae Achardi",
+  "authors": [
+    "Achardus S. Victoris"
+  ],
+  "authorsDisplay": [
+    "Achard of Saint Victor"
+  ],
+  "series": "pl",
+  "volume": 196,
+  "colFirst": "1381b",
+  "colLast": "1382d",
+  "counts": {
+    "scripture": 0,
+    "fontes": 0,
+    "heads": 2,
+    "headnotes": 0,
+    "unparsed": 0
+  },
+  "scripture": [],
+  "fontes": [],
+  "heads": [
+    {
+      "la": "I. Ad Henricum II Anglorum regem.--Ut Richardum de Ely, thesaurarium suum, ad solvendam pauperibus et ecclesiis relictam a canonico Parisiensi pecuniam compellat.",
+      "column": "1381b",
+      "chunk": 0,
+      "en": "I. To Henry II, king of the English.--That he compel Richard of Ely, his treasurer, to pay the money left to the poor and to the churches by a canon of Paris."
+    },
+    {
+      "la": "II. Ad A. episcopum Lexoviensem.--Commendat ei ecclesiam suam.",
+      "column": "1382b",
+      "chunk": 0,
+      "en": "II. To A., bishop of Lisieux.--He commends his church to him."
+    }
+  ],
+  "headnotes": [],
+  "unparsed": [],
+  "proseNotes": []
+}

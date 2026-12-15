@@ -1,0 +1,133 @@
+{
+  "generated": "scripts/index-work.mjs",
+  "workIdno": 6470,
+  "textIdno": 11518,
+  "title": "Epistolae Guarini abbatis",
+  "authors": [
+    "Guarinus S. Victoris"
+  ],
+  "authorsDisplay": [
+    "Guarin of Saint Victor"
+  ],
+  "series": "pl",
+  "volume": 196,
+  "colFirst": "1387d",
+  "colLast": "1398b",
+  "counts": {
+    "scripture": 1,
+    "fontes": 0,
+    "heads": 16,
+    "headnotes": 0,
+    "unparsed": 0
+  },
+  "scripture": [
+    {
+      "refKey": "Job.38.11",
+      "refDisplay": "Job XXXVIII, 11",
+      "column": "1395d",
+      "chunk": 2
+    }
+  ],
+  "fontes": [],
+  "heads": [
+    {
+      "la": "I. Alexandri et Theoderici cardinalium ad Guarinum abbatem.--Gratulantur ei de sua promotione, hortantur ut construendis magnis aedificiis non insistat.",
+      "column": "1387d",
+      "chunk": 0,
+      "en": "I. Of the cardinals Alexander and Theoderic to Abbot Guarin.--They congratulate him on his promotion, and urge him not to devote himself to the building of great edifices."
+    },
+    {
+      "la": "II. Alexandri papae III ad canonicos S. Victoris.--Cessionem Ervisii et Guarini promotionem confirmat.",
+      "column": "1389b",
+      "chunk": 0,
+      "en": "II. Of Pope Alexander III to the canons of St Victor.--He confirms the resignation of Ervisius and the promotion of Guarin."
+    },
+    {
+      "la": "III. Alexandri papae III ad Guarinum, abbatem S. Victoris.--Gratulatur ei de sua electione, hortaturque ut pastoris vices diligenter obeat.",
+      "column": "1389c",
+      "chunk": 0,
+      "en": "III. Of Pope Alexander III to Guarin, abbot of St Victor.--He congratulates him on his election, and exhorts him to discharge the office of shepherd diligently."
+    },
+    {
+      "la": "IV. Guarini, abbatis S. Victoris, ad Joannem cardinalem Neapolitanum.--Se non posse ei quos petierat fratres mittere, uno jam defuncto, altero graviter aegrotante; sed et aegre alios mitti posse.",
+      "column": "1389c",
+      "chunk": 0,
+      "en": "IV. Of Guarin, abbot of St Victor, to John, cardinal of Naples.--That he cannot send him the brothers he had asked for, one being already dead, the other gravely ill; and that others too can hardly be sent."
+    },
+    {
+      "la": "V. Guarini, abbatis S. Victoris, ad Alexandrum papam III.--Ejusdem argumenti.",
+      "column": "1390c",
+      "chunk": 0,
+      "en": "V. Of Guarin, abbot of St Victor, to Pope Alexander III.--On the same subject."
+    },
+    {
+      "la": "VI. Gilduini, abbatis Fontis Joannis, ad Guarinum, abbatem S. Victoris.--De annona quam ab eo mutuo petebat.",
+      "column": "1390d",
+      "chunk": 0,
+      "en": "VI. Of Gilduin, abbot of Fontaine-Jean, to Guarin, abbot of St Victor.--Concerning the grain which he was asking of him on loan."
+    },
+    {
+      "la": "VII. Joannis, comitis Augi, ad Guarinum, abbatem S. Victoris.--Ut canonici quos Augum direxit, consuetudines Aroasiae observent, alioquin recedant.",
+      "column": "1391a",
+      "chunk": 0,
+      "en": "VII. Of John, count of Eu, to Guarin, abbot of St Victor.--That the canons whom he sent to Eu should observe the customs of Arrouaise, or else withdraw."
+    },
+    {
+      "la": "VIII. P. cardinalis ad Guarinum, abbatem S. Victoris.--Quid egerit pro negotio S. Victoris, et quid faciendum consulat.",
+      "column": "1391d",
+      "chunk": 1,
+      "en": "VIII. Of P., cardinal, to Guarin, abbot of St Victor.--What he has done in the business of St Victor, and what he advises to be done."
+    },
+    {
+      "la": "IX. Hugonis Petri Leonis cardinalis ad Guarinum et capitulum S. Victoris.--Dolet de facto Ervisii quondam abbatis, suaque illis offert obsequia.",
+      "column": "1392d",
+      "chunk": 1,
+      "en": "IX. Of Hugh Petri Leonis, cardinal, to Guarin and the chapter of St Victor.--He grieves over the deed of Ervisius, formerly abbot, and offers them his services."
+    },
+    {
+      "la": "X. Bernardi cardinalis ad Guarinum abbatem et capitulum S. Victoris.--Condolet gravamini monasterii Sancti Victoris, commendatque illis Bernardum nepotem suum.",
+      "column": "1393c",
+      "chunk": 1,
+      "en": "X. Of Bernard, cardinal, to Guarin the abbot and the chapter of St Victor.--He condoles with the burden of the monastery of St Victor, and commends to them his nephew Bernard."
+    },
+    {
+      "la": "XI. Joannis Neapolitani cardinalis ad Guarinum abbatem et fratres S. Victoris.--Gratias ei refert de concessione Petri canonici quem ei miserat, omnemque ei curam et sollicitudinem pro suis negotiis promittit.",
+      "column": "1394a",
+      "chunk": 1,
+      "en": "XI. Of John of Naples, cardinal, to Guarin the abbot and the brothers of St Victor.--He gives him thanks for granting Peter the canon whom he had sent him, and promises him all care and solicitude for his affairs."
+    },
+    {
+      "la": "XII. Petri, papae camerarii, ad Guarinum, abbatem S. Victoris.--Condolet domus ejus gravaminibus.",
+      "column": "1395a",
+      "chunk": 1,
+      "en": "XII. Of Peter, chamberlain of the pope, to Guarin, abbot of St Victor.--He condoles with the burdens of his house."
+    },
+    {
+      "la": "XIII. Alexandri et Th. cardinalium priori et fratribus S. Victoris.--Hortantur eos ad regulae observantiam.",
+      "column": "1395b",
+      "chunk": 2,
+      "en": "XIII. Of the cardinals Alexander and Th. to the prior and brothers of St Victor.--They exhort them to the observance of the rule."
+    },
+    {
+      "la": "XIV. Alexandri papae III ad Robertum priorem et capitulum S. Victoris.--Ejusdem argumenti.",
+      "column": "1396b",
+      "chunk": 2,
+      "en": "XIV. Of Pope Alexander III to Robert the prior and the chapter of St Victor.--On the same subject."
+    },
+    {
+      "la": "XV. Guarini, abbatis S. Victoris, ad Coelestinum papam III.--Gratulatur ei de ejus promotione, commendatque illi S. Victoris ecclesiam.",
+      "column": "1396c",
+      "chunk": 2,
+      "en": "XV. Of Guarin, abbot of St Victor, to Pope Celestine III.--He congratulates him on his promotion, and commends to him the church of St Victor."
+    },
+    {
+      "la": "XVI. Guarini abbatis S. Victoris ad Philippum regem Francorum.--Ut finem imponat dissidio Grandimontensium.",
+      "column": "1396d",
+      "chunk": 2,
+      "en": "XVI. Of Guarin, abbot of St Victor, to Philip, king of the Franks.--That he put an end to the dissension of the Grandmontines."
+    }
+  ],
+  "headnotes": [],
+  "unparsed": [],
+  "proseNotes": []
+}

@@ -1,0 +1,296 @@
+{
+  "generated": "scripts/index-work.mjs",
+  "workIdno": 6477,
+  "textIdno": 11525,
+  "title": "Epistolae Odonis",
+  "authors": [
+    "Odo S. Victoris"
+  ],
+  "authorsDisplay": [
+    "Odo of Saint Victor"
+  ],
+  "series": "pl",
+  "volume": 196,
+  "colFirst": "1399a",
+  "colLast": "1418b",
+  "counts": {
+    "scripture": 37,
+    "fontes": 0,
+    "heads": 7,
+    "headnotes": 0,
+    "unparsed": 0
+  },
+  "scripture": [
+    {
+      "refKey": "Ps.72.27",
+      "refDisplay": "Psal. LXXII, 27",
+      "column": "1401b",
+      "chunk": 0
+    },
+    {
+      "refKey": "Matt.5.28",
+      "refDisplay": "Matth. V, 28",
+      "column": "1401d",
+      "chunk": 0
+    },
+    {
+      "refKey": "Acts.4.31",
+      "refDisplay": "Act. IV, 31",
+      "column": "1402a",
+      "chunk": 0
+    },
+    {
+      "refKey": "Prov.16.32",
+      "refDisplay": "Prov. XVI, 32",
+      "column": "1404b",
+      "chunk": 2
+    },
+    {
+      "refKey": "Prov.21.28",
+      "refDisplay": "Prov. XXI, 28",
+      "column": "1404b",
+      "chunk": 2
+    },
+    {
+      "refKey": "Heb.13.17",
+      "refDisplay": "Hebr. XIII, 17",
+      "column": "1404c",
+      "chunk": 2
+    },
+    {
+      "refKey": "John.5.30",
+      "refDisplay": "Joan. V, 30",
+      "column": "1404d",
+      "chunk": 2
+    },
+    {
+      "refKey": "Luke.18.11",
+      "refDisplay": "Luc. XVIII, 11",
+      "column": "1406a",
+      "chunk": 2
+    },
+    {
+      "refKey": "Matt.6.2",
+      "refDisplay": "Matth. VI, 2",
+      "column": "1406a",
+      "chunk": 2,
+      "inline": true
+    },
+    {
+      "refKey": "Jas.3.2",
+      "refDisplay": "Jac. III, 2",
+      "column": "1407a",
+      "chunk": 3
+    },
+    {
+      "refKey": "Matt.12.36",
+      "refDisplay": "Matth. XII, 36",
+      "column": "1407b",
+      "chunk": 3
+    },
+    {
+      "refKey": "Matt.5.22",
+      "refDisplay": "Matth. V, 22",
+      "column": "1407b",
+      "chunk": 3
+    },
+    {
+      "refKey": "Ps.14.3",
+      "refDisplay": "Psal. XIV, 3",
+      "column": "1407c",
+      "chunk": 3
+    },
+    {
+      "refKey": "Ps.33.14",
+      "refDisplay": "Psal. XXXIII, 14",
+      "column": "1407d",
+      "chunk": 3
+    },
+    {
+      "refKey": "Prov.18.21",
+      "refDisplay": "Prov. XVIII, 21",
+      "column": "1407d",
+      "chunk": 3
+    },
+    {
+      "refKey": "Ps.56.5",
+      "refDisplay": "Psal. LVI, 5",
+      "column": "1408a",
+      "chunk": 3
+    },
+    {
+      "refKey": "Prov.15.4",
+      "refDisplay": "Prov. XV, 4",
+      "column": "1408a",
+      "chunk": 3
+    },
+    {
+      "refKey": "2Cor.1.12",
+      "refDisplay": "II Cor. I, 12",
+      "column": "1409b",
+      "chunk": 4
+    },
+    {
+      "refKey": "1Sam.16.7",
+      "refDisplay": "I Reg. XVI, 7",
+      "column": "1409c",
+      "chunk": 4
+    },
+    {
+      "refKey": "Eccl.1.28",
+      "refDisplay": "Eccle. I, 28",
+      "column": "1410a",
+      "chunk": 4
+    },
+    {
+      "refKey": "Prov.2.14",
+      "refDisplay": "Prov. II, 14",
+      "column": "1410b",
+      "chunk": 4
+    },
+    {
+      "refKey": "1Cor.4.4",
+      "refDisplay": "I Cor. IV, 4",
+      "column": "1410d",
+      "chunk": 4
+    },
+    {
+      "refKey": "Eccl.1.2",
+      "refDisplay": "Eccle. I, 2",
+      "column": "1412c",
+      "chunk": 5
+    },
+    {
+      "refKey": "1John.2.17",
+      "refDisplay": "I Joan. II, 17",
+      "column": "1413b",
+      "chunk": 5
+    },
+    {
+      "refKey": "Jas.4.4",
+      "refDisplay": "Jac. IV, 4",
+      "column": "1413b",
+      "chunk": 5
+    },
+    {
+      "refKey": "Wis.6.7",
+      "refDisplay": "Sap. VI, 7",
+      "column": "1413b",
+      "chunk": 5
+    },
+    {
+      "refKey": "Gal.5.21",
+      "refDisplay": "Galat. V, 21",
+      "column": "1413b",
+      "chunk": 5
+    },
+    {
+      "refKey": "Matt.16.26",
+      "refDisplay": "Matth. XVI, 26.",
+      "column": "1413b",
+      "chunk": 5
+    },
+    {
+      "refKey": "Heb.12.6",
+      "refDisplay": "Hebr. XII, 6",
+      "column": "1413d",
+      "chunk": 5
+    },
+    {
+      "refKey": "2Sam.16.12",
+      "refDisplay": "II Reg. XVI, 12",
+      "column": "1414a",
+      "chunk": 5
+    },
+    {
+      "refKey": "Rev.3.19",
+      "refDisplay": "Apoc. III, 19",
+      "column": "1414b",
+      "chunk": 5
+    },
+    {
+      "refKey": "Heb.10.13",
+      "refDisplay": "Hebr. X, 13",
+      "column": "1414c",
+      "chunk": 5
+    },
+    {
+      "refKey": "Ps.145.3",
+      "refDisplay": "Psal. CXLV, 3",
+      "column": "1414d",
+      "chunk": 5
+    },
+    {
+      "refKey": "Job.7.1",
+      "refDisplay": "Job VII, 1",
+      "column": "1415c",
+      "chunk": 6
+    },
+    {
+      "refKey": "Sir.2.1",
+      "refDisplay": "Eccli. II, 1",
+      "column": "1415c",
+      "chunk": 6
+    },
+    {
+      "refKey": "Jas.1.2",
+      "refDisplay": "Jac. I, 2",
+      "column": "1415d",
+      "chunk": 6
+    },
+    {
+      "refKey": "Luke.12.35",
+      "refDisplay": "Luc. XII, 35",
+      "column": "1416d",
+      "chunk": 6
+    }
+  ],
+  "fontes": [],
+  "heads": [
+    {
+      "la": "EPISTOLA PRIMA. Fratri R. Frater ODO Canonicae professionis votum persolvere.",
+      "column": "1399a",
+      "chunk": 0,
+      "en": "FIRST LETTER. To Brother R., Brother ODO: to fulfil the vow of canonical profession."
+    },
+    {
+      "la": "EPISTOLA II.",
+      "column": "1403b",
+      "chunk": 1,
+      "en": "LETTER II."
+    },
+    {
+      "la": "EPISTOLA III",
+      "column": "1404b",
+      "chunk": 2,
+      "en": "LETTER III"
+    },
+    {
+      "la": "EPISTOLA IV.",
+      "column": "1406c",
+      "chunk": 3,
+      "en": "LETTER IV."
+    },
+    {
+      "la": "EPISTOLA V.",
+      "column": "1408d",
+      "chunk": 4,
+      "en": "LETTER V."
+    },
+    {
+      "la": "EPISTOLA VI.",
+      "column": "1411d",
+      "chunk": 5,
+      "en": "LETTER VI."
+    },
+    {
+      "la": "EPISTOLA VII.",
+      "column": "1415a",
+      "chunk": 6,
+      "en": "LETTER VII."
+    }
+  ],
+  "headnotes": [],
+  "unparsed": [],
+  "proseNotes": []
+}
