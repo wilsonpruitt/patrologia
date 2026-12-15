@@ -28,7 +28,7 @@ of St Victor's (CLAUDE.md §8): bylines matter here.
 | A4 | 11516 | Ervisius, *Epistolae* | 196.1381D–1388D | 2,064 | seams with A1 and A5 |
 | A5 | 11518 | Guarinus, *Epistolae* | 196.1387D–1398B | 3,031 | |
 | A6 | 11525 | Odo, *Epistolae* | 196.1399A–1418B | 6,920 | |
-| A7 | 11328 + 11514 | Adam of St Victor, *Epitaphium* (PL 185.569) + *Sequentiae* (196.1423A–1534A) | | 71 + 11,198 | ✅ **Verse pilot DONE 2026-12-15 (Fable)**: rules LS1–LS12 in `translation-style.md`, `translate/victorine-a7/` (ANCHOR, GLOSSARY, PILOT). ⚠ The plate has a third tier our TEI lacks, Clichtove's foot commentary (≈25–35K words); run with it ≈ 7–9.5M. A3 kept (Wilson 2026-12-15). Wrangham 1881 English exists (PD). |
+| A7 | 11328 + 11514 | Adam of St Victor, *Epitaphium* (PL 185.569) + *Sequentiae* (196.1423A–1534A) | | 71 + 11,198 | ✅ **FULL RUN DONE + BUILT LOCALLY 2026-12-15 (Opus; 268 Clichtove notes transcribed and translated; preflight 13/13, fd35c495); awaits Wilson's reads and ship OKs with A1–A8.** Verse pilot (Fable): rules LS1–LS12 in `translation-style.md`, `translate/victorine-a7/` (ANCHOR, GLOSSARY, PILOT). ⚠ The plate has a third tier our TEI lacks, Clichtove's foot commentary (≈25–35K words); run with it ≈ 7–9.5M. A3 kept (Wilson 2026-12-15). Wrangham 1881 English exists (PD). |
 | A8 | 11577 | Walter of St Victor, *Contra IV labyrinthos Franciae* (excerpta) | 199.1129A–1172A | 17,454 | polemic against Abelard, Lombard, Peter of Poitiers, Gilbert |
 
 ## Tier B — Hugh and Richard, short and middle works, English exists (269,483 words, ≈ 30–40M)
