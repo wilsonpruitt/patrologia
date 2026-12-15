@@ -172,3 +172,14 @@ The one printed locator (Job XXXVIII, 11) is right.
 | persons | Guarinus, Ervisius, Gilduinus (Latin forms of the Victorine abbots, as the bylines) ⚑; Alexander III, Celestine III, Philip, Innocent III, Adrian IV, Eugenius III; John of Naples; Hugh Petri Leonis; Theoderic; Bernard; Peter; Robert; Roger; Geoffrey; Nicholas; James of Vitry; Ciaconius | |
 | places | Sens, Bourges, Rouen, Reading, Arras, Lund, Porto and St Rufina, Eu (*Augum*), Moret (*Moretum*), Courtenay, Périgord, Saint-Germain; kept Latin: Fons Joannis, Arwasia/Arowasia/Aroasia (each as printed), Aridagamantia ⚑ | |
 | *Anecdotorum (tom.)* | (tome … of) the *Anecdota* | the editors' Thesaurus |
+
+
+## Blind fix (letters), 2026-12-14 — supersedes the entries above where they conflict
+
+Source: `data/briefs/VICA-BLIND-READ-A.md` / `-B.md`; record: `translate/victorine-a/BLIND-FIXES-LETTERS.md`.
+
+- **1396A** XIII s7 *simultatibus omnibus scandalisque sedatis* (R-A F1): "all pretences and scandals being calmed" →
+  **"all feuds and scandals being calmed"**. *simultas* is enmity/feud (*simulatio* is pretence); the context is the quarrels
+  of the house after the Ervisius affair. **This work only**: the coordinator checked 11535, where Richard sets *simultas*
+  beside *simulatio* in the aes/silver figure, and that convention stands there (no sweep). The TERMS row above
+  (`*simultas* | pretence | 11535 CONVENTIONS`) is superseded for 11518: *simultas* = **feud**.

@@ -1,0 +1,55 @@
+{
+ "note": "Blind-read fixer (letters), 2026-12-14. Re-reads for named questions; integrator merges into data/plate-reads.json works[<idno>].reads (entries already 'full' there: these are additional 'read' visits).",
+ "works": {
+  "10826": {
+   "reads": [
+    {
+     "page": 675,
+     "cols": [
+      "1335",
+      "1336"
+     ],
+     "from": "1336C",
+     "to": "1336C",
+     "depth": "read",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "source": "raw/scans/pl166/patrologiaecurs11goog.pdf p675, pdftoppm -r 300; map (odd col + 15)/2, corners 1335/1336 read first",
+     "found": "F4: plate = TEI 'vi, nec, si placet, verbis meis tuæ benignitatis | aures accommodare non renuas' (comma after nec; nec and non on different lines). Not necnon. [cj:] added in English."
+    }
+   ]
+  },
+  "11525": {
+   "reads": [
+    {
+     "page": 723,
+     "cols": [
+      "1405",
+      "1406"
+     ],
+     "from": "1405C",
+     "to": "1405D",
+     "depth": "read",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "source": "raw/scans/pl196/patrologiaecurs104unkngoog.pdf p723, pdftoppm -r 300; map (odd col + 41)/2, corner R 1406 read first (L lost to the clip)",
+     "found": "F3: plate = TEI 'ubi non videt, quem per apertum malum | [in fa]cie, nec per velatum in latere decipere valet. D' (quem per mid-line; no nec lost at a break). [cj:] added in English. Also seen: plate 'sic et humana fragilitas' (already in cruces-S3)."
+    },
+    {
+     "page": 724,
+     "cols": [
+      "1407",
+      "1408"
+     ],
+     "from": "1407D",
+     "to": "1407D",
+     "depth": "read",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "source": "raw/scans/pl196/patrologiaecurs104unkngoog.pdf p724, pdftoppm -r 300; map (odd col + 41)/2, corner L 1407 read first",
+     "found": "M1: plate = TEI 'quis scilicet etiam vellet, et dies' (mid-line). Crux only."
+    }
+   ]
+  }
+ }
+}

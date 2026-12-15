@@ -112,3 +112,28 @@ The blind-read fixer applies R5 to each A8 `[sic:]`, deciding per site with the 
 - 2026-12-14: **INTEGRATION DONE** (Sonnet; `INTEGRATION.md`): 46 TEI patches merged + hand-applied to stamped Latin; A6 title *Spteilegio*;
   notes TSV to plate; 1160D fixed both sides; plate reads merged (text insertion); verify ×7 OK; plate-gate ×7 exit 0; align 100% (11516 97.7%,
   S1's salutation merge). Coordinator: no new ⟦s⟧ ids at the 5 new stops (segmenter is heuristic; runbook 1a′). Blind reads launched (3 Opus).
+- 2026-12-14: **Blind read A DONE** (`data/briefs/VICA-BLIND-READ-A.md`): neg 3 (F2, F3 new), err 2, migne 4 (logged), anchor 1 (F10: 10826 English
+  `[1337B]` displaced ~25 words — confirmed by coordinator; Latin *cupiditatis vitio [1337B] vinctus*). F1 *simultatibus* → "feuds" in 11518 ONLY:
+  coordinator checked 11535 — Richard sets *simultas* beside *simulatio* in the aes/silver figure (pretence is his sense there), so the
+  11535 convention stands and NO sweep.
+- 2026-12-14: **Blind read B DONE** (`VICA-BLIND-READ-B.md`): 11 new (neg 1: 11577 @1137B scope; err 6; migne 4: 11525 @1407D *vellet*/*vitam*,
+  11577 @1137C *immortale*/*mortale* (Augustine) — fixer tests both as Pattern 18 `[cj:]` at the plate, @1140C, @1132B). Stray ⟦s1⟧ in the
+  Bulaeus citation of 11577/0000: fixer checks against align output.
+- 2026-12-14: **Blind read C DONE** (`VICA-BLIND-READ-C.md`, 11577/0004–0013): neg-scope 4, err 10, migne 15, register 4; serious: @1160C
+  *quod nullus* (Peter's TEI 11777 *nullus potest*), @1155B, @1166C, @1161A; Migne @1148C *multa*/*nulla*, @1164B *si*/*nisi*.
+### Fixer rulings (2026-12-14) — two Opus fixers (letters; A8), shape `translate/eriugena-versio-dionysii/BLIND-FIXES-C.md`
+1. Verify each finding against the Latin; APPLY / APPLY-MOD / REJECT with the reason. "Logged, disputed" findings are decided on the Latin.
+2. Negation scope: the English must say unambiguously what the Latin's polarity and scope say; never add or drop a negation.
+3. Migne-class findings: read the plate (both PL199 copies; PL196 single witness) — Pattern 18 `[cj:]` where a REAL word misleads and the
+   source on disk (Clementine; Fathers' TEI) supports the conjecture; otherwise crux only. R5 applies to every A8 `[sic:]`.
+4. 10826 F10: move the English `[1337B]` to the place matching the Latin. 11518 F1 *simultatibus* → "feuds" (11518 only; no sweep).
+5. Stamps: do not hand-edit ⟦s⟧; run `align-sentences --write` after the fixes. After: verify, plate-gate, negation counts before/after.
+- 2026-12-14: **Letters blind fixes DONE** (`BLIND-FIXES-LETTERS.md`): APPLY 2, APPLY-MOD 4, REJECT 5; `[cj:]` in letters 1 → 3 (10826 @1336C
+  double negative; 11525 @1405C dropped *nec*); F10 anchor moved; verify/plate-gate/align OK ×6. 3 new plate reads in
+  `BLIND-FIXES-LETTERS-READS.json` (merge at build). GLOSSARY *simultas* rows amended (pretence vs feud by context).
+- 2026-12-14: **A8 blind fixes DONE** (`BLIND-FIXES-A8.md`): 28 replacements; 6 scope fixes; 5 new `[cj:]` (sources on disk) + 1 `[var:]` (Heb 7:3);
+  R5: `[sic:]` 8 → 5 (*ipse*, *Humanitatis* → cj; *libri* crux). Coordinator: **1148C *multa* promoted to `[cj:]`** (internal control, as
+  1130B–C/1133A; crux in cruces-S5); *tractatui*/*desineret* kept `[sic:]` (no grammatical slot = carried type). A8 markers: sic 5, cj 14, var 7, d 2.
+  Plate reads of both fixers merged (text insertion, +518 lines, 0 deletions). verify + plate-gate OK ×7. Polarity recorded ×7
+  (sites: 10826 1, 11516 1, 11525 2, 11577 12; others 0).
+- NEXT: build (About DRAFT texts, author bios, RECENT, build-site, index, preflight) → Wilson's OKs (deploy, push, englishState ours).

@@ -141,3 +141,27 @@ Full record: `translate/victorine-a/HARMONISE-A8.md`; rulings: `GLOSSARY.md` § 
 - **1130A–B *vel est*:** Lombard (11468) reads *vel aliquid dicatur esse Deus*. Walter re-quotes the title as *vel esse aliquid vel non* at 1136A and 1145B. Left literal, no marker (no false assertion).
 - **VULGATE re-checked on disk** (`sources/vulgate/clementine-flat.txt`): every item above confirmed. Missed and now listed: John 1:14 (×2, 1131–1132) = Vulg.; John 14:28 (1131, 1135A) = Vulg. No new `[var:]`.
 - Term edits in 0000–0004: see HARMONISE-A8 § 1.
+
+## Blind-read fixes A8 (fixer F2, 2026-12-14)
+Full record: `translate/victorine-a/BLIND-FIXES-A8.md`. Findings come from readers B (0000–0003) and C (0004). Plate re-reads: `translate/victorine-a/BLIND-FIXES-A8-READS.json`.
+- **1129C cap. 9 (B F5)** *sed ejus vestis tantum inest*: "her garment only is in him" is now **"his garment only is present"**. *ejus* is the Word's, as in the garment theory (cap. 13 *velut vestem ejus* is rendered "his garment").
+- **1132B (B F6)** *tota est unio hominis et Dei*: *tota* agrees with *unio*, so the English is now "that the union of man and God is whole".
+- **1132B (B M4)** *dicere debet, Aliud est Verbum Dei, aliud est homo*: both copies print this (a585R, b583R). The counterfactual repeats Augustine's own form, where the argument wants a plural. **Crux only**: there is no source on disk, and the English renders what is printed.
+- **1134B (B F4)** *scire vero esse est esse: A quo illi essentia, ab illa scientia*: both copies print this (a586R, which breaks the line *esse | est esse*; b584R mid-line). Augustine (TEI 7323; also 10602, 11376) reads *scire vero esse … ab illo scientia*.
+  - The English had silently dropped the extra *est esse* and conformed *illa* to Augustine's *illo* (7a″).
+  - It now reads "and to know is to be [d: is to be]: From whom he has essence, from it knowledge". The doubling is marked, and *illa* is rendered as printed ("from it", the essence).
+  - The `[d:]` wraps the extra run; the doubling is not exact (*esse* | *est esse*).
+- **1135A (B F3)** *Quod si nihil est Christus, non jam minor* / *Quod si nihil est ipse qui loquitur, nihil est*: **REJECTED.**
+  - Both copies point after *Christus* and after *loquitur* (a587L, b585L).
+  - The construal with Christ as subject also matches the condemned thesis *Christum nihil esse secundum hominem* (1136B). English unchanged.
+- **1135C (B F7)** *Filius, Dei carnem assumpsit*: both copies print the comma after *Filius* (a587L, b585L). The English "the Son, assumed the flesh of God" follows the plate's pointing (Pattern 8). **Crux only**: without the comma the words give *Filius Dei, carnem assumpsit*, "the Son of God assumed flesh".
+- **1136B (B F2)** *nunquam retractandam* is now "never to be **reconsidered**". *retractare* here means "handle again". "Retracted" said that the heresy is never to be withdrawn. The *aut retractentur* in the same paragraph (1136A, "or be retracted": withdrawn, beside "not be believed") is left as it is.
+- **1137B–C (B F1, neg scope)** *Sed dico quod ista, nec conjuncta nec disjuncta, sunt homo* is now "But I say that these are man neither joined nor disjoined". *nec … nec* negates the predicate. The old order read as a concession. The negation count is unchanged (2/2).
+- **1137C (B M2)** *animal rationale, immortale*: both copies print this mid-line, clean (a588L, b586L). Augustine on disk reads *animal rationale mortale* (De magistro, TEI 7289; De quantitate animae, TEI 7293). Under **Pattern 18** a real word that misleads gets "immortal [cj: *immortale*; read *mortale*, "mortal"]".
+- **1140C (B M3)** *non aliquibus est unita, nec aliqua ei, sed tria sunt ei unita*: both copies print this (a589R, b587R). The sentence contradicts itself (the expected reading is *in eo*). **Crux only**: there is no source on disk.
+- **1143D (C D-10)** *meretricibus*: both copies (a591L, b589L). The S4 crux above stands. Crux only.
+- **1144C (C A-11)** Leo, *quale corpus Jesu … ingressus intulerit*: *ingressus* is masculine, so Jesus is the one who entered and *corpus* is the object.
+  - The English is now "what body of Jesus he, having entered with the doors shut, brought to the sight of the disciples".
+  - Leo (TEI 7630) prints *Jesus*. The printed *Jesu* (genitive) is rendered as printed: "body of Jesus".
+- **0000 ⟦p5⟧ stray ⟦s1⟧** (*vol. ⟦s1⟧ II*): this is NOT a misalignment. The Latin has one sentence and the English segmenter splits at "vol.". `align-sentences` stamps a 1:2 bead as ⟦s1⟧ … ⟦s1⟧, and both pieces belong to Latin s1. `align --write` re-stamps it identically. Left as it is.
+- **R5 on 1136A `[sic: *tractatui*]`: KEPT.** The form is a real word (dative of *tractatus*), but the sentence has no finite verb unless this is one. A dative noun has no slot and cannot be rendered as printed. So it is carried type under R5's first class, not Pattern 18, which needs a printed word that construes. *tractavi* is attested at Walter's own re-quotation (1148B); the sense "I have treated" stays beside the marker.

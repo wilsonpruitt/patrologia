@@ -175,3 +175,53 @@ Full record: `translate/victorine-a/HARMONISE-A8.md`; rulings: `GLOSSARY.md` § 
 - **1160A `[sic: *penserunt*]` KEPT**: a non-word, both copies mid-line (a599R, b597R); Augustine ep. 82 reads *senserunt* (7864, 7132, 10722).
 - **1157D `[cj:]` KEPT**: Cyril anath. 10 *factum non ipsum Dei Verbum* in TEI 7526 (PL 48.841A) and 8222; the English has no printed negation to lose.
 - Term edits in 0005–0009: see HARMONISE-A8 § 1 (Bernard *suscipiens* 1155B; Augustine to Consentius 1147A thou/thee; *unitatem* 1153A).
+
+## Blind-read fixes A8 (fixer F2, 2026-12-14)
+Full record: `translate/victorine-a/BLIND-FIXES-A8.md`. Findings come from reader C. Plate re-reads: `translate/victorine-a/BLIND-FIXES-A8-READS.json`.
+- **1145D (C D-9) `vetus` → `[cj:]`.** Both copies print *vetus* (a592L line-initial; b590L). Lombard's TEI (11468, Sent. III d. 6 c. 2) reads *ex quibus omnis verus homo constituitur*.
+  - "every old man" misleads: it makes the composite the Pauline "old man".
+  - The source is on disk, so coordinator ruling 3 applies: "every old [cj: *vetus*; read *verus*, "true"] man". This supersedes the "no Pattern 18" entry above.
+- **1147D (C A-7) Num 23:19 as statements: REJECTED.** Both copies print *Dixit ergo et non faciet; locutus est et non adimplebit* with no question marks (a593R, b591R). The Clementine on disk has questions (*Dixit ergo, et non faciet ? locutus est, et non implebit ?*).
+  - Pattern 8: never supply a mark the plate lacks; "where a printed mark makes the English genuinely unreadable, render it as printed and log a crux; do not adjudicate in the text".
+  - The S5 crux above already tells the reader that the verse is rhetorical. It stands.
+- **1148C (C D-1) *multa tamen ratione*.** Both copies print *multa* clean (a593R, b591R).
+  - In-sentence evidence: *nullo modo duplex vel multiplex*; *quamvis … tamen* needs a contrast with *multis constet*; *vel saltem* reads naturally under a negative.
+  - The next sentence also argues for ONE worship (honour paid to one [thing] of the man is paid to the whole).
+  - All of this wants *nulla* ("by no reckoning can he be worshipped with manifold or even twofold veneration"). As printed, the English asserts the double adoration that Walter is refuting.
+  - **Crux only**, under ruling 3: there is no source on disk (the sentence is Walter's own, and grep finds no other witness). ⚑ This is the strongest internal case in A8 for a Pattern-18 promotion on internal control, as at 1130B–C and 1133A. Coordinator's call.
+- **1149D (C D-3)** *Deus quem colitis non est Deus*: both copies (a594L, b592L). Crux above stands; no source.
+- **1149C (C A-13)** *ergo consequitur uti non esse nec aliquid sit* is now "then it follows that he neither is, nor is something". The construction is consecutive, and the purpose sense that had been imported is gone. Negations 2/2.
+- **1150A (C A-10)** *religiosi existimant credi*: *religiosi* is nominative plural with the heretics, so it is now "and think they are believed religious if it is said that…".
+- **1151B (C D-2)** Jerome's maxim: both copies print *Nec adversariorum, si honestum quid habuerint, nec amicorum laudanda sunt vitia* (a595L, b593L). Jerome's letter (TEI 7132, PL 22.745) reads *Nec bonis adversariorum (si honestum quid habuerint) detrahendum est, nec amicorum laudanda sunt vitia*. The omission is an eye-skip (*adversariorum … amicorum*).
+  - It is not a real word to gloss, so Pattern 18 cannot carry it. **Crux only**; the English renders the print.
+- **1151D `[sic: *ipse*]` → `[cj:]` (R5).** *eo ipse* is a real word that construes as a nominative ("he himself") and misleads by introducing a person.
+  - Augustine on disk reads *eo ipso* (7727, 8887).
+  - Now: "or by this, he himself [cj: *ipse*; read *ipso*, "by this very fact"], that…".
+- **1152C (C D-4)** *non naturae visibilitate*: both copies (a595R, b593R). Gennadius reads *versibilitate* (10602, 11082, 11094), but 10722 also prints *visibilitate*. Walter goes on to call the clause *Catholicum*, so the English asserts nothing false. Crux above stands; no marker.
+- **1154C (C A-8)** *Tamen est indubitanter et in eum credit*: **REJECTED.** The subject is unexpressed. Two readings both work:
+  - The schoolman: "so that he may be proved neither heretic nor Catholic … he fears …; yet he believes".
+  - *catholica*.
+  - "He" keeps the Latin's openness. The crux above stands.
+- **1155B (C A-2, neg scope)** *qui non solum impie quaerere, sed nec audire patitur peccata Matris* is now "who does not suffer the sins of the Mother to be, not only impiously inquired into, but even heard of".
+  - The idiom *non solum … sed ne … quidem* negates both members. The old "suffers … not only to be inquired into" read as permission.
+  - Negations 2/2 ("not", "not only"; Latin *non*, *nec*). The reader's suggestion would have added a third "not" and was not used.
+- **1156D (C D-5) Heb 7:3 → `[var:]`.** Both copies print *initium dierum neque vitae habens* (a597R, b595R). The Clementine on disk reads *neque initium dierum, neque finem vitae habens*.
+  - The English "having beginning of days" asserts the opposite of the verse, so it passes A8-6's change-of-sense test even inside a conflation.
+  - Added `[var: Vulg. *neque initium dierum, neque finem vitae habens*, "having neither beginning of days, nor end of life"]`.
+- **1157A (C A-5, neg scope)** Athanasius is now "The Word, which freed the sins of others, did not sin in such a way that, changed into flesh, it should offer itself for itself…". The result clause now sits under the negation. Negations 1/1.
+- **1157C–D (C D-6) → `[cj:]`.** Both copies print *Nam qui pro se oblatione pro sacrificio indigeret, ab omni peccato liber est ut Deus existens.* (a598L, b596L). Cyril (TEI 8222, PL 84.156C; also 9324) reads *Nam qua pro se (vel) oblatione vel sacrificio indigeret … ut Deus existens?*.
+  - The printed *qui* makes the English say that one who needs an oblation is sinless.
+  - Now "For he who would need an oblation for himself [cj: *qui pro se oblatione*; read *qua pro se oblatione*, "for what oblation would he need for himself"] …". The plate's period is kept (Pattern 8). This supersedes the "no single word to conjecture" entry above.
+- **1159B (C A-12)** *Augustinus ille vere Catholica aliqua temere se scripsisse retractans*: both copies (a599L, b597L). **REJECTED** (English unchanged).
+  - The literal sense is coherent in the argument: Augustine's humility extended to retracting things that were in truth Catholic. Walter has just cited his scruple over *homo Dominicus* (Retract. I.19, TEI 7295), which is such a case.
+  - It is not absurd, and no source on disk supports *Catholicus*.
+- **R5 on the remaining `[sic:]` in 0005–0009:**
+  - ***erga*** (1147B) KEPT: a preposition with no object cannot be rendered in place (R5's own example).
+  - ***desineret*** (1149A) KEPT: a real verb, but it has no construction with the acc. + inf. that follows, so it cannot be rendered as printed. That is carried type; Pattern 18 needs a printed word that construes.
+  - ***penserunt*** (1160A) KEPT: not a Latin form.
+
+## Coordinator (2026-12-14): 1148C *multa* → `[cj:]`
+Promoted from crux (blind read C D-1; fixer held it for want of a source). Both PL199 copies print *multa tamen ratione … coli potest* (plate =
+TEI, read by the A8 fixer). The sentence's own frame (*nullo modo duplex … sed simplex … quamvis multis constet*) and the next sentence (honour
+to one part is shown to the whole man) require *nulla*: as printed the English asserts the double worship Walter is refuting. Internal control
+only, as 1130B–C and 1133A. Pattern 18, additive; the printed *multa* keeps its English.

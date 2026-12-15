@@ -163,3 +163,16 @@ No `[var:]` fired in A4: none of the divergences changes the sense of a proof-te
 | *exsul ac peregrinus* | exile and pilgrim | |
 | *Cum universos, etc.* stub | translated incipit + rendered *Vide* cross-reference | ⚑ S2 A5 stubs |
 | place names | Worcester, Hereford, Bristol, Orléans, Bourges, Cherbourg, St Germain-des-Prés, St Gilles; Latin kept for *Amponvilla*, *Westinensis*, *Bristo*, *de Platea* | ⚑ |
+
+
+## Blind fix (letters), 2026-12-14 — supersedes the entries above where they conflict
+
+Source: `data/briefs/VICA-BLIND-READ-A.md` / `-B.md`; record: `translate/victorine-a/BLIND-FIXES-LETTERS.md`.
+
+- **1385D** *praedae nostrae … insidiantur* (R-A F9): "for our booty" → **"to prey on what is ours"**. *praeda* is the prey
+  taken; "our booty" read as plunder that WE had taken. *insidiantur* + dative kept as "lie in wait … to prey on". Supersedes
+  the "(literal)" line above.
+- **1386D–1387A** *quae et alia vobis reddere non possumus, vobis retribuat … Deus* (R-A F2, neg scope): the relative *quae*
+  (the benefits) and *alia* are together the object of *reddere non possumus*. "these, and other things which we cannot
+  render" let the negation fall on "other things" alone. Now: **"which, these and others alike, we cannot render to you, may
+  God, the rewarder of all good things, repay you."** One negation before and after.

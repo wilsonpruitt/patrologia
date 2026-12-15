@@ -137,3 +137,35 @@ Full record: `translate/victorine-a/HARMONISE-A8.md`; rulings: `GLOSSARY.md` § 
 - **1170A `[cj:]` KEPT**: Jerome, TEI 7170: *quare LXX … in Graecum noluerint vertere*.
 - **1160D:** the second `[1160C]` is 1160D on the plate (S6). Not edited here; the integrator patches Latin + English together.
 - Term edits in 0010–0013: see HARMONISE-A8 § 1.
+
+## Blind-read fixes A8 (fixer F2, 2026-12-14)
+Full record: `translate/victorine-a/BLIND-FIXES-A8.md`. Findings come from reader C. Plate re-reads: `translate/victorine-a/BLIND-FIXES-A8-READS.json`.
+- **1159C cap. 11 (C A-14)** *et quod homo, nec humanitas facta quid*: **REJECTED.** The English ("and that man, nor humanity, was made a what") mirrors a Latin that is itself elliptical. The reader's "neither man nor humanity made" would add a negation (Latin *nec* ×1) and supply a verb. Crux only.
+- **1160C (C A-1) *quod nullus*: the earlier entry is superseded.** Both copies print *quod nullus.* with no *potest* (a599R, b597R). Peter of Poitiers' own text (TEI 11777, PL 211.1220B–C) reads *quod nullus potest*.
+  - "which no one holds" supplied the wrong verb: it made Peter disown his own master's opinion.
+  - Now "which no one [can do]", with the verb from Peter's text, bracketed.
+- **1160C (C register)** Damascene *Non est … accipere … sed est … accipere* is now "One may not take … but one may take it of Peter" (impersonal *est* + infinitive). Negations 1/1.
+- **1161A (C A-4, neg scope)** *non secundum quod est homo, est aliquid, sed alicujus modi* is now "God, as he is man, is not something, but of some kind".
+  - Peter (TEI 11777) has the parallel *sicut Socrates non secundum quod est albus est aliquid, sed alicujus modi*, so the *non* binds *est aliquid*, against *alicujus modi*. Negations 1/1.
+- **1161D `[sic: *libri*]` WITHDRAWN (R5, coordinator).** The point after *libri* leaves an abbreviation reading (*libr.* = *libro*, Peter's *in libro Praedicamentorum*) open, so the type is not proved defective. Now "as Aristotle in the book."; crux only.
+- **1164A `[sic: *Humanitatis*]` → `[cj:]` (R5).**
+  - The genitive is a real word and construes ("[it] does not make him a what of humanity"), but it misleads. Peter (TEI 11777) reads *non enim humanitas facit eum quid*.
+  - Now "*Of humanity* [cj: *Humanitatis*; read *Humanitas*, "humanity"], they say, *does not make him a what…*".
+- **1164B (C D-7)** *Vere poterat dici non esse homo, si illa duo inter se unita*: both copies print *si* (a601R, b599R). The next sentence (*Cum vero … nunquam unita fuerint*) and the preceding *qua manente non poterat dici vere non esse homo* point to *nisi*. **Crux only**: there is no source on disk.
+- **1164C (C D-8)** *Christus est non Filius*: the earlier ruling (S6, H2) stands. No change.
+- **1164C (C register)** *cum nec … nec … nec … quidquam fecerit* is now "since neither according to the soul, nor …, nor …, did he do anything?". Negations 3/3.
+- **1165A (C register)** *Anima rationalis non est nisi hominis, sicut nec corpus humanum* is now "A rational soul belongs to no one except a man, just as neither does a human body". Negations 3/3.
+- **1166C (C A-3)** Manichees: *licet negent* governs *de femina natum* only. The participles are the object of *non audent nec possunt negare*.
+  - Now "although they deny that their Christ was born of a woman, because they dare not and cannot deny that he spoke, suffered and died a man, say that he simulated all things by magic". Negations 2/2.
+- **1166C (C A-9)** *sicut novus evangelista*: "as does" invented a second man (the new evangelist in France is Abelard), so it is now "as the new evangelist whom we have in France". The Bernard source is not on disk.
+- **1166C `[sic: *Abae lardosanctus*]` KEPT (R5)**: the run is not a Latin word.
+- **1166D (C D-12)** *nos premit … nos obruit*: both copies (a602R, b600R). Crux only; no source.
+- **1167B (C D-15)** *ab [abs] ipsa corruptione*: both copies print Migne's own bracket (a603L, b601L). The S6 entry stands. Crux only.
+- **1168C (C A-6, neg scope)** is now "never existed as an alien being outside his person in such a way that after the assumption it could rightly be called a casting-off or a change of person". The result clause sits under *nunquam*. Negations 1/1.
+- **1168C (C D-11)** *abjectio*: both copies (a603R, b601R). *adjectio* is expected beside *nihil … adauctus*. Crux only; no source.
+- **1168D (C register)** *Dei dignatione*: "condescension" is now **"deigning"** (GLOSSARY A8-3, as at 1152C).
+- **1169D (C D-13) → `[cj:]`.** Both copies print *non potest recte dici Dominus homo* (a604L, b602L). Augustine, Retract. I.19 (TEI 7295), has *non video utrum recte dicatur homo Dominicus qui est mediator Dei et hominum, homo Christus Jesus, cum sit utique Dominus*. Walter's own capitulum 25 reads *non debet dici Dominicus homo, qui Dominus est*.
+  - Now "the Lord man [cj: *Dominus homo*; read *Dominicus homo*, "the Lord's man"]".
+- **1170A (C D-14) `habitum` → `[cj:]`.** Both copies print it (a604R, b602R). Jerome (TEI 7170) reads *halitum*.
+  - In a treatise on the *habitus* theory, "draws a habit through his nostrils" misleads: it reads as the theory's term.
+  - Now "draws a habit [cj: *habitum*; read *halitum*, "breath"] through his nostrils". This supersedes the "crux only" entry above.

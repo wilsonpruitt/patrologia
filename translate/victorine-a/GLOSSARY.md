@@ -10,7 +10,7 @@
 | *Verbum / Dei Verbum* | **the Word / the Word of God** | same block |
 | *mens* · *animus* · *anima* · *spiritus* | **mind · spirit · soul · spirit** (animus and spiritus share "spirit"; the pair collides in single clauses) | `src/english/11535/CONVENTIONS.md` (Richard, *De eruditione hominis interioris*, the nearest shipped Victorine). A6 Ep V/VII use *anima*, *animus*, *conscientia*; apply and see B |
 | *invidentia / invidia* | enviousness / envy (never collapse) | 11535 CONVENTIONS |
-| *simultas* | **pretense** (not "enmity") | 11535 CONVENTIONS; A6 has 0 |
+| *simultas* | **pretense** (not "enmity") where set against truth/simulation (Richard, 11535); **feud** where paired with quarrels/scandals (11518 @1396A, blind fix) | 11535 CONVENTIONS; A6 has 0 |
 | *intellectus* | intellect (the faculty) / understanding or sense (of a text) | `translation-style.md` same block |
 | *virtus* | virtue / power / (angelic) Powers by context | same block |
 | Latin etymological names | Migne's Latin form where an etymology is glossed | 11535 CONVENTIONS (does not apply here: no etymologised names) |
@@ -135,7 +135,7 @@ Where the three stints already agreed, the row records the agreement (no change 
 | *tentatio* | temptation | agreed |
 | *conscientia / scientia* | conscience / knowledge | agreed |
 | *charitas* | charity; *charissime* "dearest" | agreed |
-| *simultas* | pretence | 11535 |
+| *simultas* | pretence (11535); feud in 11518 @1396A (blind fix, coordinator 2026-12-14) | 11535 |
 
 ## L4. Second person
 

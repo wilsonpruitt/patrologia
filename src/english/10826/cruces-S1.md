@@ -103,3 +103,24 @@ Latin 22 (+ *nondum*): *non* 7 (incl. the italic argument line), *nunquam*, *nul
 | *regularis correctio* | regular correction | |
 | *suffraganei episcopi* | suffragan bishops | |
 | *virga pastoralis officii* | the rod of the pastoral office | |
+
+
+## Blind fix (letters), 2026-12-14 — supersedes the entries above where they conflict
+
+Source: `data/briefs/VICA-BLIND-READ-A.md` / `-B.md`; record: `translate/victorine-a/BLIND-FIXES-LETTERS.md`.
+
+- **1336C** *nec, si placet, … non renuas* (R-A F4) — **Migne-class decision; plate re-read 2026-12-14** (PL 166 p. 675,
+  300 dpi, corners 1335/1336 first): plate = TEI, `vi, nec, si placet, verbis meis tuæ benignitatis | aures accommodare non
+  renuas`, comma after *nec*, *nec* and *non* on different lines with a parenthesis and seven words between. **Not *necnon*:**
+  (1) *necnon* is the connective "and also" and would consume BOTH negatives, leaving *accommodare renuas*, "and also refuse to
+  lend the ears", the opposite of the request; (2) the same writer sets *necnon et* unsplit at 1338B (*necnon et sanctae matris
+  nostrae*); (3) the plate's comma after *nec* is not how a split *necnon* is set. So it is a pleonastic double negative with
+  one negative sense (cf. 8195 @1250B *nec … non aquiescas*; 11577 @1130B *Nec … non est homo* in this run, both `[cj:]`).
+  The literal English "nor … mayest thou not refuse" reads as a cancelling double negation, i.e. as an invitation to refuse:
+  Pattern 18 (negation class) → **`[cj: *non renuas*; read *renuas*, "nor … refuse"]`** added after "not refuse". Running text
+  unchanged; both printed negatives still carried; the line at § Readings 1336C above is superseded on the marker only.
+- **1337B** column anchor (R-A F10): English `[1337B]` moved from "those [1337B] passing by" (s8, ~25 words late) to the
+  Latin's place, *cupiditatis vitio [1337B] vinctus* → "by the vice of cupidity [1337B] bound". Word order inverted
+  ("bound" after its agent) so that nothing of 1337A's text falls after the anchor.
+- Housekeeping (not changed): English "⟦s10⟧ I forbear. ⟦s10⟧ Moreover" — *supersedeo* sits inside Latin s9; the duplicate
+  id was left to the aligner (rule: no hand-editing of ⟦s⟧), which kept it.

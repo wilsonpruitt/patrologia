@@ -244,3 +244,24 @@ is carried as "neglect".
 | *salutem* (salutation) | greeting | S2 had "happiness" for its letter's *salutem et …*; ⚑ harmonise |
 | *Vale, et ora pro me* | Farewell, and pray for me | S2 |
 | heads | LETTER III (no stop, per the plate) / LETTER IV. / V. / VI. / VII. | S2's "LETTER II." pattern ⚑ |
+
+
+## Blind fix (letters), 2026-12-14 — supersedes the entries above where they conflict
+
+Source: `data/briefs/VICA-BLIND-READ-A.md` / `-B.md`; record: `translate/victorine-a/BLIND-FIXES-LETTERS.md`.
+
+- **1405C–D** III p3 s11 *quem per apertum malum in facie, nec per velatum in latere decipere valet* (R-A F3) — **Migne-class
+  decision; plate re-read 2026-12-14** (PL 196 p. 723, 300 dpi; corner R = 1406 read first, L corner lost to the clip as S3
+  recorded): plate = TEI, `ubi non videt, quem per apertum malum | [in fa]cie, nec per velatum in latere decipere valet. D`;
+  *quem per* is mid-line, so no *nec* has fallen at a break. The sense the passage requires (the devil goes round to the back
+  BECAUSE he failed at the face and the side) is "whom he can deceive neither by open evil … nor by veiled", and the print has
+  only the second *nec*, so the main verb reads positive. The reader's fix ("neither … nor" in the running text) would add a
+  negation the plate does not print: **rejected**. Pattern 18, dropped-word form (7561 @0648 precedent; the negation class is
+  admitted though the sentence is incoherent): **`[cj: *per apertum*; read *nec per apertum*, "neither by open evil"]`** after
+  "by open evil". Running text unchanged ("nor" carried once).
+- **1407D** IV p4 s6 *quis scilicet etiam vellet, et dies bonos videre diligeret?* (R-B M1) — **Migne-class decision; plate
+  re-read 2026-12-14** (PL 196 p. 724, corner 1407 first): plate = TEI, `quis scilicet etiam vellet, et dies`, mid-line.
+  Ps 33:13 (Clementine on disk) *Quis est homo qui vult vitam, diligit dies videre bonos?*; Odo's own gloss *vitam et dies bonos
+  … consequeris* shows *vitam* is meant: *etiam* for *vitam* (or *vitam* lost after *etiam*). **Crux only, no marker:** the
+  clause is a reported paraphrase, not a quotation (so not Pattern 14 `[var:]`), and the English "who, namely, would also wish"
+  is elliptical, not false and not a negation/correlative (Pattern 18 ❌ class). English unchanged.

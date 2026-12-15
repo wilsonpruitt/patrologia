@@ -36901,6 +36901,20 @@
      "date": "2026-12-14",
      "corners_checked": true,
      "found": "plate crudeli (TEI coeli), coram (TEI eoram): TEI defects, patches filed; lacuna dot counts differ at 4 sites; plate lacui (TEI tacui) and no point before Verumtamen: single witness, TEI followed. [var:] at 1338A amabant (John 11:36 amabat) stands on this read. No foot note."
+    },
+    {
+     "page": 675,
+     "cols": [
+      "1335",
+      "1336"
+     ],
+     "from": "1336C",
+     "to": "1336C",
+     "depth": "read",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "source": "raw/scans/pl166/patrologiaecurs11goog.pdf p675, pdftoppm -r 300; map (odd col + 15)/2, corners 1335/1336 read first",
+     "found": "F4: plate = TEI 'vi, nec, si placet, verbis meis tuæ benignitatis | aures accommodare non renuas' (comma after nec; nec and non on different lines). Not necnon. [cj:] added in English."
     }
    ]
   },
@@ -37263,6 +37277,34 @@
      "corners_checked": true,
      "found": "Harmoniser H1 (letters), 200 dpi, re-read to test a [var:] marker site; inside the stint's own full read of this page, no range widened. 1413D: the line start that would hold 'filium' is clipped (Heb 12:6 [var:] WITHHELD); 1414A 'si forte reddat mihi Dominus benedictionem' mid-line (2 Sam 16 [var:] stands); 1414C-D 'secundum Psalmi sententiam ... nec in fi-|liis' read.",
      "source": "archive p727 (H1 re-read, single witness)"
+    },
+    {
+     "page": 723,
+     "cols": [
+      "1405",
+      "1406"
+     ],
+     "from": "1405C",
+     "to": "1405D",
+     "depth": "read",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "source": "raw/scans/pl196/patrologiaecurs104unkngoog.pdf p723, pdftoppm -r 300; map (odd col + 41)/2, corner R 1406 read first (L lost to the clip)",
+     "found": "F3: plate = TEI 'ubi non videt, quem per apertum malum | [in fa]cie, nec per velatum in latere decipere valet. D' (quem per mid-line; no nec lost at a break). [cj:] added in English. Also seen: plate 'sic et humana fragilitas' (already in cruces-S3)."
+    },
+    {
+     "page": 724,
+     "cols": [
+      "1407",
+      "1408"
+     ],
+     "from": "1407D",
+     "to": "1407D",
+     "depth": "read",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "source": "raw/scans/pl196/patrologiaecurs104unkngoog.pdf p724, pdftoppm -r 300; map (odd col + 41)/2, corner L 1407 read first",
+     "found": "M1: plate = TEI 'quis scilicet etiam vellet, et dies' (mid-line). Crux only."
     }
    ]
   },
@@ -37782,6 +37824,244 @@
       "corners_checked": true,
       "found": "Harmoniser H2 (A8), 300 dpi, corners first, marker words located by OCR then cropped; re-read of the [sic:]/[cj:]/[var:] columns on this page; inside the stint's own full read of the page, no range widened. Copy b (1860).",
       "source": "10unk p602 (H2 re-read)"
+     },
+     {
+      "page": 583,
+      "cols": [
+       "1131",
+       "1132"
+      ],
+      "from": "1132B",
+      "to": "1132B",
+      "depth": "read",
+      "date": "2026-12-14",
+      "corners_checked": true,
+      "source": "raw/scans/pl199/patrologiaecurs10unkngoog.pdf p583, pdftoppm -r 300 -gray; map (odd col + 35)/2, corners read first",
+      "found": "F6/M4: as copy a ('tota est unio'; 'Aliud est Verbum Dei, aliud est homo'). Corners 1131/1132 read first."
+     },
+     {
+      "page": 584,
+      "cols": [
+       "1133",
+       "1134"
+      ],
+      "from": "1134B",
+      "to": "1134B",
+      "depth": "read",
+      "date": "2026-12-14",
+      "corners_checked": true,
+      "source": "raw/scans/pl199/patrologiaecurs10unkngoog.pdf p584, pdftoppm -r 300 -gray; map (odd col + 35)/2, corners read first",
+      "found": "F4: plate = TEI 'scire vero esse est esse : A quo illi essentia, ab illa scientia' mid-line (break hypothesis fails in b)."
+     },
+     {
+      "page": 585,
+      "cols": [
+       "1135",
+       "1136"
+      ],
+      "from": "1135A",
+      "to": "1135D",
+      "depth": "read",
+      "date": "2026-12-14",
+      "corners_checked": true,
+      "source": "raw/scans/pl199/patrologiaecurs10unkngoog.pdf p585, pdftoppm -r 300 -gray; map (odd col + 35)/2, corners read first",
+      "found": "F3/F7: as copy a ('nihil est Christus, non jam minor'; 'qui loquitur, nihil est'; 'Filius, Dei carnem')."
+     },
+     {
+      "page": 586,
+      "cols": [
+       "1137",
+       "1138"
+      ],
+      "from": "1137C",
+      "to": "1137C",
+      "depth": "read",
+      "date": "2026-12-14",
+      "corners_checked": true,
+      "source": "raw/scans/pl199/patrologiaecurs10unkngoog.pdf p586, pdftoppm -r 300 -gray; map (odd col + 35)/2, corners read first",
+      "found": "M2: as copy a, 'animal rationale, immortale ;' mid-line, clean."
+     },
+     {
+      "page": 587,
+      "cols": [
+       "1139",
+       "1140"
+      ],
+      "from": "1140C",
+      "to": "1140C",
+      "depth": "read",
+      "date": "2026-12-14",
+      "corners_checked": true,
+      "source": "raw/scans/pl199/patrologiaecurs10unkngoog.pdf p587, pdftoppm -r 300 -gray; map (odd col + 35)/2, corners read first",
+      "found": "M3: as copy a."
+     },
+     {
+      "page": 589,
+      "cols": [
+       "1143",
+       "1144"
+      ],
+      "from": "1143D",
+      "to": "1143D",
+      "depth": "read",
+      "date": "2026-12-14",
+      "corners_checked": true,
+      "source": "raw/scans/pl199/patrologiaecurs10unkngoog.pdf p589, pdftoppm -r 300 -gray; map (odd col + 35)/2, corners read first",
+      "found": "D-10: as copy a. Corners 1143/1144 read first."
+     },
+     {
+      "page": 590,
+      "cols": [
+       "1145",
+       "1146"
+      ],
+      "from": "1145D",
+      "to": "1145D",
+      "depth": "read",
+      "date": "2026-12-14",
+      "corners_checked": true,
+      "source": "raw/scans/pl199/patrologiaecurs10unkngoog.pdf p590, pdftoppm -r 300 -gray; map (odd col + 35)/2, corners read first",
+      "found": "D-9: plate = TEI 'omnis homo | vetus constituitur' (vetus line-initial, clean). Corners 1145/1146 read first."
+     },
+     {
+      "page": 591,
+      "cols": [
+       "1147",
+       "1148"
+      ],
+      "from": "1147D",
+      "to": "1148C",
+      "depth": "read",
+      "date": "2026-12-14",
+      "corners_checked": true,
+      "source": "raw/scans/pl199/patrologiaecurs10unkngoog.pdf p591, pdftoppm -r 300 -gray; map (odd col + 35)/2, corners read first",
+      "found": "A-7 and D-1: as copy a ('et non faciet; locutus est et non adim-|plebit'; 'multa tamen ra-|tione multiplici')."
+     },
+     {
+      "page": 592,
+      "cols": [
+       "1149",
+       "1150"
+      ],
+      "from": "1149D",
+      "to": "1149D",
+      "depth": "read",
+      "date": "2026-12-14",
+      "corners_checked": true,
+      "source": "raw/scans/pl199/patrologiaecurs10unkngoog.pdf p592, pdftoppm -r 300 -gray; map (odd col + 35)/2, corners read first",
+      "found": "D-3: as copy a."
+     },
+     {
+      "page": 593,
+      "cols": [
+       "1151",
+       "1152"
+      ],
+      "from": "1151B",
+      "to": "1152C",
+      "depth": "read",
+      "date": "2026-12-14",
+      "corners_checked": true,
+      "source": "raw/scans/pl199/patrologiaecurs10unkngoog.pdf p593, pdftoppm -r 300 -gray; map (odd col + 35)/2, corners read first",
+      "found": "D-2 and D-4: as copy a."
+     },
+     {
+      "page": 595,
+      "cols": [
+       "1155",
+       "1156"
+      ],
+      "from": "1156D",
+      "to": "1156D",
+      "depth": "read",
+      "date": "2026-12-14",
+      "corners_checked": true,
+      "source": "raw/scans/pl199/patrologiaecurs10unkngoog.pdf p595, pdftoppm -r 300 -gray; map (odd col + 35)/2, corners read first",
+      "found": "D-5: as copy a ('initium dierum neque | vitae habens'). Corners 1155/1156 read first."
+     },
+     {
+      "page": 596,
+      "cols": [
+       "1157",
+       "1158"
+      ],
+      "from": "1157C",
+      "to": "1157D",
+      "depth": "read",
+      "date": "2026-12-14",
+      "corners_checked": true,
+      "source": "raw/scans/pl199/patrologiaecurs10unkngoog.pdf p596, pdftoppm -r 300 -gray; map (odd col + 35)/2, corners read first",
+      "found": "D-6: as copy a."
+     },
+     {
+      "page": 597,
+      "cols": [
+       "1159",
+       "1160"
+      ],
+      "from": "1159B",
+      "to": "1160D",
+      "depth": "read",
+      "date": "2026-12-14",
+      "corners_checked": true,
+      "source": "raw/scans/pl199/patrologiaecurs10unkngoog.pdf p597, pdftoppm -r 300 -gray; map (odd col + 35)/2, corners read first",
+      "found": "A-12 and A-1: as copy a."
+     },
+     {
+      "page": 599,
+      "cols": [
+       "1163",
+       "1164"
+      ],
+      "from": "1164B",
+      "to": "1164B",
+      "depth": "read",
+      "date": "2026-12-14",
+      "corners_checked": true,
+      "source": "raw/scans/pl199/patrologiaecurs10unkngoog.pdf p599, pdftoppm -r 300 -gray; map (odd col + 35)/2, corners read first",
+      "found": "D-7: as copy a."
+     },
+     {
+      "page": 600,
+      "cols": [
+       "1165",
+       "1166"
+      ],
+      "from": "1166D",
+      "to": "1166D",
+      "depth": "read",
+      "date": "2026-12-14",
+      "corners_checked": true,
+      "source": "raw/scans/pl199/patrologiaecurs10unkngoog.pdf p600, pdftoppm -r 300 -gray; map (odd col + 35)/2, corners read first",
+      "found": "D-12: as copy a."
+     },
+     {
+      "page": 601,
+      "cols": [
+       "1167",
+       "1168"
+      ],
+      "from": "1167B",
+      "to": "1168C",
+      "depth": "read",
+      "date": "2026-12-14",
+      "corners_checked": true,
+      "source": "raw/scans/pl199/patrologiaecurs10unkngoog.pdf p601, pdftoppm -r 300 -gray; map (odd col + 35)/2, corners read first",
+      "found": "D-15 'ab [abs] ipsa corruptione'; D-11 'abjectio': as copy a. Corners 1167/1168 read first."
+     },
+     {
+      "page": 602,
+      "cols": [
+       "1169",
+       "1170"
+      ],
+      "from": "1169D",
+      "to": "1170A",
+      "depth": "read",
+      "date": "2026-12-14",
+      "corners_checked": true,
+      "source": "raw/scans/pl199/patrologiaecurs10unkngoog.pdf p602, pdftoppm -r 300 -gray; map (odd col + 35)/2, corners read first",
+      "found": "D-13 and D-14: as copy a ('Dominus,non potest recte dici Dominus homo'; 'naribus habitum trahit')."
      }
     ]
    },
@@ -38293,6 +38573,244 @@
      "corners_checked": true,
      "found": "Harmoniser H2 (A8), 300 dpi, corners first, marker words located by OCR then cropped; re-read of the [sic:]/[cj:]/[var:] columns on this page; inside the stint's own full read of the page, no range widened. Copy a (1855).",
      "source": "145unk p604 (H2 re-read)"
+    },
+    {
+     "page": 585,
+     "cols": [
+      "1131",
+      "1132"
+     ],
+     "from": "1132B",
+     "to": "1132B",
+     "depth": "read",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "source": "raw/scans/pl199/patrologiaecurs145unkngoog.pdf p585, pdftoppm -r 300 -gray; map (odd col + 39)/2, corners read first",
+     "found": "F6/M4: plate = TEI 'Dicitur alibi quod tota est unio hominis et Dei; quod totum Deus, totum homo' and 'dicere debet, Aliud est Verbum Dei, aliud est homo, cum per hominem plura et non unum significetur' (mid-line). M4 crux only."
+    },
+    {
+     "page": 586,
+     "cols": [
+      "1133",
+      "1134"
+     ],
+     "from": "1134B",
+     "to": "1134B",
+     "depth": "read",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "source": "raw/scans/pl199/patrologiaecurs145unkngoog.pdf p586, pdftoppm -r 300 -gray; map (odd col + 39)/2, corners read first",
+     "found": "F4: plate = TEI 'Audire illi scire est, scire vero esse | est esse: A quo illi essentia, ab illa scientia' (line break between esse | est esse). English: [d:] + 'from it'."
+    },
+    {
+     "page": 587,
+     "cols": [
+      "1135",
+      "1136"
+     ],
+     "from": "1135A",
+     "to": "1135D",
+     "depth": "read",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "source": "raw/scans/pl199/patrologiaecurs145unkngoog.pdf p587, pdftoppm -r 300 -gray; map (odd col + 39)/2, corners read first",
+     "found": "F3: plate = TEI 'Quod si nihil est Christus, non jam minor' (comma after Christus) and 'Quod si nihil est ipse qui loquitur, nihil est' (comma after loquitur): the pointing supports our construal, F3 rejected. F7: plate = TEI 'Filius, Dei carnem assumpsit' (comma after Filius): crux only."
+    },
+    {
+     "page": 588,
+     "cols": [
+      "1137",
+      "1138"
+     ],
+     "from": "1137C",
+     "to": "1137C",
+     "depth": "read",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "source": "raw/scans/pl199/patrologiaecurs145unkngoog.pdf p588, pdftoppm -r 300 -gray; map (odd col + 39)/2, corners read first",
+     "found": "M2: plate = TEI 'homo est animal rationale, immortale;' mid-line, clean. [cj:] added (Augustine TEI 7289/7293 'animal rationale mortale')."
+    },
+    {
+     "page": 589,
+     "cols": [
+      "1139",
+      "1140"
+     ],
+     "from": "1140C",
+     "to": "1140C",
+     "depth": "read",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "source": "raw/scans/pl199/patrologiaecurs145unkngoog.pdf p589, pdftoppm -r 300 -gray; map (odd col + 39)/2, corners read first",
+     "found": "M3: plate = TEI 'persona Filii Dei non aliquibus | est unita, nec aliqua ei, sed tria sunt ei unita'. Crux only (no source)."
+    },
+    {
+     "page": 591,
+     "cols": [
+      "1143",
+      "1144"
+     ],
+     "from": "1143D",
+     "to": "1143D",
+     "depth": "read",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "source": "raw/scans/pl199/patrologiaecurs145unkngoog.pdf p591, pdftoppm -r 300 -gray; map (odd col + 39)/2, corners read first",
+     "found": "D-10: plate = TEI 'totum mundum meretricibus repleverunt' (italic, mid-line). Crux only. Corners 1143/1144 read first."
+    },
+    {
+     "page": 592,
+     "cols": [
+      "1145",
+      "1146"
+     ],
+     "from": "1145D",
+     "to": "1145D",
+     "depth": "read",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "source": "raw/scans/pl199/patrologiaecurs145unkngoog.pdf p592, pdftoppm -r 300 -gray; map (odd col + 39)/2, corners read first",
+     "found": "D-9: plate = TEI 'ex quibus duobus omnis homo | vetus constituitur' (vetus line-initial, clean). [cj:] added (Lombard TEI 11468 'omnis verus homo'). Corners 1145/1146 read first."
+    },
+    {
+     "page": 593,
+     "cols": [
+      "1147",
+      "1148"
+     ],
+     "from": "1147D",
+     "to": "1148C",
+     "depth": "read",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "source": "raw/scans/pl199/patrologiaecurs145unkngoog.pdf p593, pdftoppm -r 300 -gray; map (odd col + 39)/2, corners read first",
+     "found": "A-7: plate = TEI 'Dixit ergo et non faciet; locutus est et non adim-|plebit' (no question marks): Pattern 8, rejected. D-1: plate = TEI 'quamvis multis constet, multa tamen ra-|tione multiplici vel saltem duplici veneratione coli potest' (multa clean). Crux only (no source on disk)."
+    },
+    {
+     "page": 594,
+     "cols": [
+      "1149",
+      "1150"
+     ],
+     "from": "1149D",
+     "to": "1149D",
+     "depth": "read",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "source": "raw/scans/pl199/patrologiaecurs145unkngoog.pdf p594, pdftoppm -r 300 -gray; map (odd col + 39)/2, corners read first",
+     "found": "D-3: plate = TEI 'Deus quem colitis non est Deus.' Crux only."
+    },
+    {
+     "page": 595,
+     "cols": [
+      "1151",
+      "1152"
+     ],
+     "from": "1151B",
+     "to": "1152C",
+     "depth": "read",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "source": "raw/scans/pl199/patrologiaecurs145unkngoog.pdf p595, pdftoppm -r 300 -gray; map (odd col + 39)/2, corners read first",
+     "found": "D-2: plate = TEI 'Nec adver-|sariorum, si honestum quid habuerint, nec amicorum laudanda sunt vitia' (Jerome ep., TEI 7132, has 'Nec bonis adversariorum ... detrahendum est'): crux only. D-4: plate = TEI 'non naturae visibilitate' (Walter then calls it Catholicum): crux only."
+    },
+    {
+     "page": 597,
+     "cols": [
+      "1155",
+      "1156"
+     ],
+     "from": "1156D",
+     "to": "1156D",
+     "depth": "read",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "source": "raw/scans/pl199/patrologiaecurs145unkngoog.pdf p597, pdftoppm -r 300 -gray; map (odd col + 39)/2, corners read first",
+     "found": "D-5: plate = TEI 'sine matre, initium dierum neque | vitae habens' (italic). [var:] added (Heb 7:3). Corners 1155/1156 read first."
+    },
+    {
+     "page": 598,
+     "cols": [
+      "1157",
+      "1158"
+     ],
+     "from": "1157C",
+     "to": "1157D",
+     "depth": "read",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "source": "raw/scans/pl199/patrologiaecurs145unkngoog.pdf p598, pdftoppm -r 300 -gray; map (odd col + 39)/2, corners read first",
+     "found": "D-6: plate = TEI 'Nam qui pro se | oblatione pro sacrificio indigeret, ab omni peccato | liber est ut Deus existens.' [cj:] added (Cyril, TEI 8222 'Nam qua pro se oblatione vel sacrificio indigeret ... ?')."
+    },
+    {
+     "page": 599,
+     "cols": [
+      "1159",
+      "1160"
+     ],
+     "from": "1159B",
+     "to": "1160D",
+     "depth": "read",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "source": "raw/scans/pl199/patrologiaecurs145unkngoog.pdf p599, pdftoppm -r 300 -gray; map (odd col + 39)/2, corners read first",
+     "found": "A-12: plate = TEI 'Augustinus ille vere Catholica aliqua temere se' (clean): no change. A-1: plate = TEI 'quando vellet; quod nullus. Alii dicunt' (no potest): English supplies '[can do]' from Peter TEI 11777."
+    },
+    {
+     "page": 601,
+     "cols": [
+      "1163",
+      "1164"
+     ],
+     "from": "1164B",
+     "to": "1164B",
+     "depth": "read",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "source": "raw/scans/pl199/patrologiaecurs145unkngoog.pdf p601, pdftoppm -r 300 -gray; map (odd col + 39)/2, corners read first",
+     "found": "D-7: plate = TEI 'Vere poterat dici non esse homo, si illa duo in-|ter se unita' (si clean). Crux only."
+    },
+    {
+     "page": 602,
+     "cols": [
+      "1165",
+      "1166"
+     ],
+     "from": "1166D",
+     "to": "1166D",
+     "depth": "read",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "source": "raw/scans/pl199/patrologiaecurs145unkngoog.pdf p602, pdftoppm -r 300 -gray; map (odd col + 39)/2, corners read first",
+     "found": "D-12: plate = TEI 'Catholica veritas undique nos premit, et sola Judaica perfidia cum daemonibus nos obruit'. Crux only."
+    },
+    {
+     "page": 603,
+     "cols": [
+      "1167",
+      "1168"
+     ],
+     "from": "1167B",
+     "to": "1168C",
+     "depth": "read",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "source": "raw/scans/pl199/patrologiaecurs145unkngoog.pdf p603, pdftoppm -r 300 -gray; map (odd col + 39)/2, corners read first",
+     "found": "D-15: plate = TEI 'ab[abs] ipsa corruptione' (Migne's bracket). D-11: plate = TEI 'posset dici abjectio vel personae immutatio'. Crux only for both. Corners 1167/1168 read first."
+    },
+    {
+     "page": 604,
+     "cols": [
+      "1169",
+      "1170"
+     ],
+     "from": "1169D",
+     "to": "1170A",
+     "depth": "read",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "source": "raw/scans/pl199/patrologiaecurs145unkngoog.pdf p604, pdftoppm -r 300 -gray; map (odd col + 39)/2, corners read first",
+     "found": "D-13: plate = TEI 'cum ait pro-|prie Dominus, non potest recte dici Dominus homo.' [cj:] added (Augustine, Retract., TEI 7295 'homo Dominicus'). D-14: plate = TEI 'naribus habitum trahit' (1170A, clean). [cj:] added (Jerome TEI 7170 'halitum')."
     }
    ]
   },
