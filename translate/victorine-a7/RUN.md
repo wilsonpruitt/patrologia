@@ -166,3 +166,9 @@ plate defect, recorded, no action.
   ⚑ S4's "both printings" for XXXIII:9 *videndi* and XXXIII:46 *Setbim* rests on s262's OCR line: in notes no marker fires anyway
   (N1), so the crux says "s262 by its OCR text only" unless a blind reader zooms it.
 - 2026-12-15: `TERMS-RULING.md` written; harmonisers H1 (0000–0008 + 11328) and H2 (0009–0017) launched, Opus, `HARMONISE-BRIEF.md`.
+- 2026-12-15: **H2 DONE** (0009–0017): 74 changes; verify clean in range; sweep of 1,221 verse rows, all intros, 120 notes; negations
+  none added/dropped; N1 clean; notes ≥1.20× their Latin. Rulings: **H2-1** *virtus* "virtue" throughout (verse, notes, Scripture
+  quoted), *potentia* alone "power", *Dominus virtutum* "Lord of hosts": accepted; H1 told to match. **H2-2** Job 7:1 *militia* "warfare"
+  (a Scripture quotation; the two-sense rule is for Adam's verse). **H2-3** *tormentum* torment, *cruciari* be tormented, *torqueo*
+  family torture/torturer: accepted. **H2-4** *clarissimus vir* as an honorific is "most illustrious" (G1 is the poems' light-word,
+  not a title): revert that one. **H2-5** *gaudia* "joys" as the ANCHOR (English bears the plural): accepted.
