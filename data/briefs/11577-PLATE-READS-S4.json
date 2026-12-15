@@ -1,0 +1,225 @@
+{
+  "_note": "Stint-scoped plate-read record for 11577 chunks 0000-0004 (stint S4, Victorine tier A, A8). MERGE INTO data/plate-reads.json under works.11577. Two witnesses, every page of cols 1129-1144 opened in both at 300 dpi (600 dpi for 1135D/1136A suo and other single-letter settles), printed corner numbers read first (a584=1129/1130 ... a591=1143/1144; b582=1129/1130 ... b589=1143/1144), full page width checked to the foot. Copy b read column by column in full; copy a read in full slices and at every divergence. Our TEI follows copy a (1855 printing) letter for letter; b (1860) corrects several a misprints with the same line breaks. Chunk 0005 begins 1144D/1145 on the next page (owed to S5).",
+  "11577": {
+    "series": "pl",
+    "volume": 199,
+    "scan": "raw/scans/pl199/patrologiaecurs145unkngoog.pdf",
+    "page_map": "PDF page = (odd column + 39) / 2",
+    "second_witness": {
+      "scan": "raw/scans/pl199/patrologiaecurs10unkngoog.pdf",
+      "page_map": "PDF page = (odd column + 35) / 2",
+      "reads": [
+        {
+          "page": 582,
+          "cols": [
+            "1129",
+            "1130"
+          ],
+          "from": "1129A",
+          "to": "1130D",
+          "depth": "full",
+          "date": "2026-12-14",
+          "corners_checked": true,
+          "found": "title, Bulaeus's source line, Lib. I head and capitula; a QUARTUOR / b QUATUOR, a Caesare / b Caesaro (press variants); no foot notes [copy b]"
+        },
+        {
+          "page": 583,
+          "cols": [
+            "1131",
+            "1132"
+          ],
+          "from": "1131A",
+          "to": "1132D",
+          "depth": "full",
+          "date": "2026-12-14",
+          "corners_checked": true,
+          "found": "Lib. I prologue and Lombard chapter (vel est. on both copies); 1130B guillemet count differs a/b (press variant); 1130B-C 'homo assumptus non est homo' on both ([cj:]); a 'allis' / b 'aliis'; ubicunque/ubicumque; Lib. II capitula begin col 1131 (Quod non re . . . . on both); no foot notes [copy b]"
+        },
+        {
+          "page": 584,
+          "cols": [
+            "1133",
+            "1134"
+          ],
+          "from": "1133A",
+          "to": "1134D",
+          "depth": "full",
+          "date": "2026-12-14",
+          "corners_checked": true,
+          "found": "Innocent II bull: 1132D 'hac bulla' + colon on b, a smudged (TEI period; patch candidate); 1133A S et H. (a) / S. et H. (b); 1133A 'Personae et personales' on both ([cj:]); 1133D disimilis (a) / dissimilis (b); no foot notes [copy b]"
+        },
+        {
+          "page": 585,
+          "cols": [
+            "1135",
+            "1136"
+          ],
+          "from": "1135A",
+          "to": "1136D",
+          "depth": "full",
+          "date": "2026-12-14",
+          "corners_checked": true,
+          "found": "1134A-B semeptipso (a) / semetipso (b); D ATHAN. / D. ATHAN.; 1135A (Joan. IV) on both (locator misprint for XIV); 1135D/1136A 'cum suo auctore' on both (TEI 'sub': patch); no foot notes [copy b]"
+        },
+        {
+          "page": 586,
+          "cols": [
+            "1137",
+            "1138"
+          ],
+          "from": "1137A",
+          "to": "1138D",
+          "depth": "full",
+          "date": "2026-12-14",
+          "corners_checked": true,
+          "found": "1136A 'tractatui' on both ([sic:]); 1137D (Matth. IV) as TEI; 1138A 'commistione' (b clear, a clipped at margin; TEI 'ommistione': patch); 'connivit' on both ([sic:]); 1138B 'possit esse discretio' on both (TEI 'eis': patch); no foot notes [copy b]"
+        },
+        {
+          "page": 587,
+          "cols": [
+            "1139",
+            "1140"
+          ],
+          "from": "1139A",
+          "to": "1140D",
+          "depth": "full",
+          "date": "2026-12-14",
+          "corners_checked": true,
+          "found": "1139A 'ex Maria.' (a) / comma (b); 1139B 'natura inviolabilis non est unita passibili' on both ([cj:]); Ephesus anathema as TEI; no foot notes [copy b]"
+        },
+        {
+          "page": 588,
+          "cols": [
+            "1141",
+            "1142"
+          ],
+          "from": "1141A",
+          "to": "1142D",
+          "depth": "full",
+          "date": "2026-12-14",
+          "corners_checked": true,
+          "found": "1140D Acts 17:21 as TEI; 1141C 'creabit' on both ([var:]); 1142A 'unu est' (a) / 'unus est' (b); 1142D 'cædi' on both (TEI coedi: patch); 'vosse' (both) and 'ver vartes' (a) where TEI has posse / per partes (plate defect, TEI clean, reported only); no foot notes [copy b]"
+        },
+        {
+          "page": 589,
+          "cols": [
+            "1143",
+            "1144"
+          ],
+          "from": "1143A",
+          "to": "1144D",
+          "depth": "full",
+          "date": "2026-12-14",
+          "corners_checked": true,
+          "found": "1143C 'in panem unum' on both (TEI stray comma: patch); 'novum, aeternum, antiquum, aeternum' on both ([d:]); 1143D 'apostolica decreto' on both; 1144B iniqius (a) / iniquius (b); chunk 0004 ends 1144D at foot of page; no foot notes [copy b]"
+        }
+      ]
+    },
+    "reads": [
+      {
+        "page": 584,
+        "cols": [
+          "1129",
+          "1130"
+        ],
+        "from": "1129A",
+        "to": "1130D",
+        "depth": "full",
+        "date": "2026-12-14",
+        "corners_checked": true,
+        "found": "title, Bulaeus's source line, Lib. I head and capitula; a QUARTUOR / b QUATUOR, a Caesare / b Caesaro (press variants); no foot notes [copy a]"
+      },
+      {
+        "page": 585,
+        "cols": [
+          "1131",
+          "1132"
+        ],
+        "from": "1131A",
+        "to": "1132D",
+        "depth": "full",
+        "date": "2026-12-14",
+        "corners_checked": true,
+        "found": "Lib. I prologue and Lombard chapter (vel est. on both copies); 1130B guillemet count differs a/b (press variant); 1130B-C 'homo assumptus non est homo' on both ([cj:]); a 'allis' / b 'aliis'; ubicunque/ubicumque; Lib. II capitula begin col 1131 (Quod non re . . . . on both); no foot notes [copy a]"
+      },
+      {
+        "page": 586,
+        "cols": [
+          "1133",
+          "1134"
+        ],
+        "from": "1133A",
+        "to": "1134D",
+        "depth": "full",
+        "date": "2026-12-14",
+        "corners_checked": true,
+        "found": "Innocent II bull: 1132D 'hac bulla' + colon on b, a smudged (TEI period; patch candidate); 1133A S et H. (a) / S. et H. (b); 1133A 'Personae et personales' on both ([cj:]); 1133D disimilis (a) / dissimilis (b); no foot notes [copy a]"
+      },
+      {
+        "page": 587,
+        "cols": [
+          "1135",
+          "1136"
+        ],
+        "from": "1135A",
+        "to": "1136D",
+        "depth": "full",
+        "date": "2026-12-14",
+        "corners_checked": true,
+        "found": "1134A-B semeptipso (a) / semetipso (b); D ATHAN. / D. ATHAN.; 1135A (Joan. IV) on both (locator misprint for XIV); 1135D/1136A 'cum suo auctore' on both (TEI 'sub': patch); no foot notes [copy a]"
+      },
+      {
+        "page": 588,
+        "cols": [
+          "1137",
+          "1138"
+        ],
+        "from": "1137A",
+        "to": "1138D",
+        "depth": "full",
+        "date": "2026-12-14",
+        "corners_checked": true,
+        "found": "1136A 'tractatui' on both ([sic:]); 1137D (Matth. IV) as TEI; 1138A 'commistione' (b clear, a clipped at margin; TEI 'ommistione': patch); 'connivit' on both ([sic:]); 1138B 'possit esse discretio' on both (TEI 'eis': patch); no foot notes [copy a]"
+      },
+      {
+        "page": 589,
+        "cols": [
+          "1139",
+          "1140"
+        ],
+        "from": "1139A",
+        "to": "1140D",
+        "depth": "full",
+        "date": "2026-12-14",
+        "corners_checked": true,
+        "found": "1139A 'ex Maria.' (a) / comma (b); 1139B 'natura inviolabilis non est unita passibili' on both ([cj:]); Ephesus anathema as TEI; no foot notes [copy a]"
+      },
+      {
+        "page": 590,
+        "cols": [
+          "1141",
+          "1142"
+        ],
+        "from": "1141A",
+        "to": "1142D",
+        "depth": "full",
+        "date": "2026-12-14",
+        "corners_checked": true,
+        "found": "1140D Acts 17:21 as TEI; 1141C 'creabit' on both ([var:]); 1142A 'unu est' (a) / 'unus est' (b); 1142D 'cædi' on both (TEI coedi: patch); 'vosse' (both) and 'ver vartes' (a) where TEI has posse / per partes (plate defect, TEI clean, reported only); no foot notes [copy a]"
+      },
+      {
+        "page": 591,
+        "cols": [
+          "1143",
+          "1144"
+        ],
+        "from": "1143A",
+        "to": "1144D",
+        "depth": "full",
+        "date": "2026-12-14",
+        "corners_checked": true,
+        "found": "1143C 'in panem unum' on both (TEI stray comma: patch); 'novum, aeternum, antiquum, aeternum' on both ([d:]); 1143D 'apostolica decreto' on both; 1144B iniqius (a) / iniquius (b); chunk 0004 ends 1144D at foot of page; no foot notes [copy a]"
+      }
+    ]
+  }
+}

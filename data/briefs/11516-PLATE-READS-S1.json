@@ -1,0 +1,68 @@
+{
+ "_note": "Stint-scoped plate-read record for 11516 (stint S1, victorine-a). MERGE INTO data/plate-reads.json under works.11516. No [sic:] or [var:] fired.",
+ "11516": {
+  "series": "pl",
+  "volume": 196,
+  "scan": "raw/scans/pl196/patrologiaecurs104unkngoog.pdf (archive.org), 300 dpi, 600 dpi for single letters",
+  "page_map": "PDF page = (odd column + 41)/2; corners read first on every page: p710=1379/(1380 clipped), p711=(1381 clipped)/1382, p712=1383/(1384 clipped), p713=1385 (partly clipped)/1386, p714=1387/(1388 clipped)",
+  "second_witness": "Google Books PcYUAAAAQAAJ PA1379 + PA1381 only (raw/scans/pl196/google/); pp 712-714 single witness. The two copies are different printings (letter-level differences both ways on p711).",
+  "reads": [
+   {
+    "page": 711,
+    "cols": [
+     "1381",
+     "1382"
+    ],
+    "from": "1381D",
+    "to": "1382D",
+    "depth": "full",
+    "date": "2026-12-14",
+    "corners_checked": true,
+    "source": "archive p711 + Google PA1381",
+    "found": "Ervisius title block and I start (1381D, 1382D) agree with TEI; no note for A4 on this page."
+   },
+   {
+    "page": 712,
+    "cols": [
+     "1383",
+     "1384"
+    ],
+    "from": "1383A",
+    "to": "1384D",
+    "depth": "full",
+    "date": "2026-12-14",
+    "corners_checked": true,
+    "source": "archive p712 (single witness)",
+    "found": "plate de Patris (TEI Pratis), Wirgoniensis x2 (TEI Wigorniensis), E. S. Victoris (TEI S,). Lower halves of both columns 1-bit blown out and R-col line ends clipped: TEI followed there. No foot note: checked zero."
+   },
+   {
+    "page": 713,
+    "cols": [
+     "1385",
+     "1386"
+    ],
+    "from": "1385A",
+    "to": "1386D",
+    "depth": "full",
+    "date": "2026-12-14",
+    "corners_checked": true,
+    "source": "archive p713 (single witness)",
+    "found": "plate arbitrabimur (TEI arbitrabibimur: TEI defect, patch filed); plate decanum. Valete (TEI comma). Foot (32) agrees with TSV."
+   },
+   {
+    "page": 714,
+    "cols": [
+     "1387",
+     "1388"
+    ],
+    "from": "1387A",
+    "to": "1388D",
+    "depth": "full",
+    "date": "2026-12-14",
+    "corners_checked": true,
+    "source": "archive p714 (single witness)",
+    "found": "plate delegantur (TEI detegantur), Latorum (TEI Latorem), quibusbam (TEI quibusdam): one letter, one witness, TEI followed, no marker. Verse lineation as TEI. R-col line ends clipped: TEI followed. No foot note: checked zero."
+   }
+  ]
+ }
+}

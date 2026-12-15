@@ -56,3 +56,44 @@ re-check corners at this range). PL 166 + PL 199: to download at setup (rule 6, 
   needs a per-work label (these are the Martène/d'Achery editors' notes). ⬜ A6 title patch wrote *Spicilegio* where the plate prints
   *Spteilegio*: decide (plate's own misprint → print as plate + crux). ⬜ A8 second 1160C→1160D (S6 confirms).
 - 2026-12-14: round 1 launched (Opus): S1 (A1–A4), S2 (A5 + A6 0000–0001), S4 (A8 0000–0004). Brief `data/briefs/VICA-STINT-BRIEF.md`.
+- 2026-12-14: **S1 DONE** (A1–A4, 5 chunks; `reports/S1.md`): verify OK ×4; 1 `[var:]` (10826 1338A *amabant*); 0 `[sic:]` (p711 shows archive ≠ TEI
+  copy-text printing); pending TEI patches filed (incl. 10826 *coeli*→*crudeli*, 11513 *impedendatis*→*impendatis* E11). Note (1) misread by PREP
+  fixed by hand in TSV + Latin chunk (*se reclusit*; stamped chunk, no re-chunk). Open: `[nt:]` without the printed number (E10 precedent) — keep.
+  S1 TERMS (domnus "dom", animus "spirit", stubs) passed to S3. Round 2 S3 launched in S1's slot.
+- 2026-12-14: **S2 DONE** (A5 + A6 I–II, 5 chunks; `reports/S2.md`): verify 11518 OK; 0 `[sic:]`/`[var:]` (single witness); 1 `[cj:]` 11525 @1400A
+  (*necdum non* → *nos*, Pattern 18; blind readers to test). 15 plate misprints where the TEI is sound (crux only) → the TEI copy-text is a
+  corrected printing of PL 196: ⬜ E11-style ruling for PL 196 (TEI = other printing; plate-only misprints are crux, not `[sic:]`) — coordinator
+  proposes YES, as PL 122/63/64. Notes (33)/(35) illegible confirmed; (36) a word lost after *caput*; (38) "… Eugenio III" — TSV to update at
+  integration. Plate spellings PREP normalised in notes ((34) *Guillemus*, (44) *Robertam*, *videntnr*): notes TSV to follow the PLATE. 
+  ⬜ Head convention clash: S2 "FIRST LETTER." vs S1 numerals; harmoniser settles. ⬜ *S. et A. B.* expanded by S2, kept by S1: harmonise.
+  S5/S6 held until S4's TERMS exist (they bind A8).
+- 2026-12-14: **S4 DONE** (A8 0000–0004; `reports/S4.md`): verify OK on its chunks; both PL199 copies read (a = 1855 printing = our TEI's
+  copy-text; b = 1860, corrected). Markers: `[cj:]` ×3 (1130B–C, 1133A, 1139B), `[sic:]` ×2 (1136A *tractatui*, 1138A *connivit*), `[var:]` ×2,
+  `[d:]` ×1; 6 pending TEI patches. Coordinator checked on disk: Leo's Tome (TEI 7630) reads *inviolabilis naturae est unita passibili* (1139B cj
+  supported); Clementine Jer 31:22 *creavit* (var supported). Rulings: labels "HERESY:" / "CATHOLIC:" as the plate (S4's choice) — YES;
+  S4 TERMS bind S5/S6. Brief now names the on-disk Clementine (S1–S4 collated from memory: harmoniser re-checks their VULGATE lists on disk).
+- 2026-12-14: round 2 S5 (A8 0005–0009) + S6 (A8 0010–0013) launched (with S3 running = 3).
+- 2026-12-14: **S3 DONE** (A6 III–VII; `reports/S3.md`): verify 11525 OK (7 chunks); `[var:]` ×4 + `[sic: in]` ×1 on read columns, plate = TEI,
+  whole words; 9 pending patches; locator misprints confirmed (crux, no `[sic:]` on digits); 3 more locator problems logged.
+
+### Coordinator rulings after round 1 + S3 (2026-12-14)
+- **R1 single-witness markers (PL196):** a `[var:]` or `[sic:]` STANDS where the column is plate-read, the plate AGREES with the TEI, and the
+  marker is on a whole word or quoted clause (CLAUDE.md 8a class split). Never on a single letter, a digit, or a clipped word. So S1's and
+  S3's markers stand; **S2's VULGATE list is to be re-scored by the harmoniser under this rule** (whole-word divergences on read columns, e.g.
+  Matt 5:28 omissions, Job 38:11 *infringes*, become `[var:]`).
+- **R2 PL196 is two printings (E11 by analogy, as PL122/63/64):** the archive copy and the TEI's copy-text differ by press. Where the plate is
+  clean and construes, follow the plate and patch the TEI toward it; where the plate fails (no verb, nonsense), follow the TEI, crux only;
+  plate-only misprints = crux, never `[sic:]`. Same logic already applied to PL199 (copy a = TEI copy-text, b corrected).
+- **R3 headings:** to be harmonised to ONE form per work by the harmoniser, translating each Latin head 1:1 (EPISTOLA PRIMA → "FIRST LETTER.";
+  EPISTOLA II. → "LETTER II."; plate punctuation kept).
+- **R4 Vulgate re-check:** S1–S4 collated from memory; harmoniser re-checks every VULGATE list on disk (`sources/vulgate/clementine-flat.txt`).
+- 2026-12-14: **S6 DONE** (A8 0010–0013; `reports/S6.md`): both copies read; 2nd 1160C = **1160D** on plate (anchor patch at integration, Latin +
+  English together). Markers: `[sic:]` ×3 (1161D *libri*, 1164A *Humanitatis*, 1166C *Abae lardosanctus*), `[cj:]` 1170A *voluerint*→*noluerint*
+  (Jerome TEI 7170 has *noluerint*). 7 TEI patches (both copies agree vs TEI). ⚑ For the A8 harmoniser: 1166C is a fused/split word — test the
+  line-break hypothesis at the plate before letting a `[sic:]` stand (CLAUDE.md: break first); 1164C *Christus est non Filius* kept literal.
+- 2026-12-14: **S5 DONE** (A8 0005–0009; `reports/S5.md`): verify 11577 OK (14 chunks); `[sic:]` ×6, `[var:]` ×4, `[cj:]` 1157D (*non* supplied,
+  Cyril anath. 10); 2 TEI patches. ⚑ 1158C `[sic: *caret*]` rendered "is careful" (= a silent conjecture *curat* inside the English: violates 7a's
+  "never translate a word as anything other than what it means") — A8 harmoniser to recast as literal + `[cj:]`, or literal + crux.
+  ⚑ Several A8 `[sic:]` sit on REAL words (*erga*, *hominis*, *ipse*): a `[sic:]` accuses the TYPE; a real word that construes may be Bulaeus's
+  or Walter's own reading → harmoniser tests each (8a: single-word `[sic:]` is the class that falls).
+- 2026-12-14: all 29 chunks translated. A8 harmoniser launched beside the letters harmoniser.

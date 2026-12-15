@@ -1,0 +1,251 @@
+{
+ "_note": "Stint-scoped plate-read record for 11577 chunks 0005-0009 (stint S5, Victorine tier A, A8). MERGE INTO data/plate-reads.json under works.11577. Two witnesses, every page of cols 1143D-1160B opened in both at 300 dpi (600-dpi/zoom crops for a mandarun 1144, a vet 1150D, a variet 1147D, caret 1158C, penserunt 1160A), printed corner numbers read first (a591=1143/1144 ... a599=1159/1160, a597 R corner misprinted 1155; b589=1143/1144 ... b597=1159/1160), full page width checked to the foot. Both copies read column by column in full (each column in two halves). Our TEI follows copy a letter for letter; b corrects several a misprints and has different line breaks in places (Lib III capitula and several paragraphs). Pages 591/589 upper halves are S4's; pages 599/597 below the EX LIBRO QUARTO rule are S6's.",
+ "11577": {
+  "series": "pl",
+  "volume": 199,
+  "scan": "raw/scans/pl199/patrologiaecurs145unkngoog.pdf",
+  "page_map": "PDF page = (odd column + 39) / 2",
+  "second_witness": {
+   "scan": "raw/scans/pl199/patrologiaecurs10unkngoog.pdf",
+   "page_map": "PDF page = (odd column + 35) / 2",
+   "reads": [
+    {
+     "page": 589,
+     "cols": [
+      "1143",
+      "1144"
+     ],
+     "from": "1143D",
+     "to": "1144D",
+     "depth": "full",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "found": "lower half: Lib III head and capitula 1-3; capitulum 3 'mandarunt'; no foot notes [copy b]"
+    },
+    {
+     "page": 590,
+     "cols": [
+      "1145",
+      "1146"
+     ],
+     "from": "1145A",
+     "to": "1146D",
+     "depth": "full",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "found": "1145B 'quoquo modo'; no « visible before CATHOLICA EXPOSITIO; 1145D 'homo vetus'; 1146D 'catholica est.'; no foot notes [copy b]"
+    },
+    {
+     "page": 591,
+     "cols": [
+      "1147",
+      "1148"
+     ],
+     "from": "1147A",
+     "to": "1148D",
+     "depth": "full",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "found": "1147B 'erga potuit'; 1147D 'Isaiam.', 'pariet' clean twice; 1148C 'uni hominis'; no foot notes [copy b]"
+    },
+    {
+     "page": 592,
+     "cols": [
+      "1149",
+      "1150"
+     ],
+     "from": "1149A",
+     "to": "1150D",
+     "depth": "full",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "found": "1149A 'desineret'; 1149D stops after (Joan. VIII) and (ibid.); 1150C 'Dei : Verbum'; 1150D 'vel extra' clean; no foot notes [copy b]"
+    },
+    {
+     "page": 593,
+     "cols": [
+      "1151",
+      "1152"
+     ],
+     "from": "1151A",
+     "to": "1152D",
+     "depth": "full",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "found": "1151B 'bonum et malum et malum bonum'; 1151C 'justa'; 1151D 'Scriptura', 'eo ipse quod'; 1152B ':'; 1152C '.'; no foot notes [copy b]"
+    },
+    {
+     "page": 594,
+     "cols": [
+      "1153",
+      "1154"
+     ],
+     "from": "1153A",
+     "to": "1154D",
+     "depth": "full",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "found": "1153A 'velut inimicum'; 1153C 'inconvenienta'; 1153D 'sacramento'; 1154C 'moriemini'; foot: signature 'PATROL. CXCIX.', gathering 37, no notes [copy b]"
+    },
+    {
+     "page": 595,
+     "cols": [
+      "1155",
+      "1156"
+     ],
+     "from": "1155A",
+     "to": "1156D",
+     "depth": "full",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "found": "corners 1155/1156 correct; 1155B 'eum omni animo'; verse lineation 'Primam' / 'Nec similem'; 1156A '(Math. II)'; 1156B 'transgressionis'; 1156D 'sanctificatos', 'pontificis'; no foot notes [copy b]"
+    },
+    {
+     "page": 596,
+     "cols": [
+      "1157",
+      "1158"
+     ],
+     "from": "1157A",
+     "to": "1158D",
+     "depth": "full",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "found": "1157C 'adscribimus'; 1157D 'factum ipsum Dei Verbum'; 1158B 'est (C. 14).'; 1158C 'caret dicere'; no foot notes [copy b]"
+    },
+    {
+     "page": 597,
+     "cols": [
+      "1159",
+      "1160"
+     ],
+     "from": "1159A",
+     "to": "1160B",
+     "depth": "full",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "found": "Lib III to 1159B and 1160A-B above the EX LIBRO QUARTO rule; 1160A 'penserunt', 'praepolleant' without comma; 1160B 'damnat. «'; no foot notes [copy b]"
+    }
+   ]
+  },
+  "reads": [
+   {
+    "page": 591,
+    "cols": [
+     "1143",
+     "1144"
+    ],
+    "from": "1143D",
+    "to": "1144D",
+    "depth": "full",
+    "date": "2026-12-14",
+    "corners_checked": true,
+    "found": "lower half read by S5 (upper half S4's): EX LIBRO TERTIO head + capitula 1 (L) and 2-3 (R); capitulum 3 'mandarun' (600-dpi zoom: a really prints mandarun = TEI; b mandarunt: press variant); no foot notes [copy a]"
+   },
+   {
+    "page": 592,
+    "cols": [
+     "1145",
+     "1146"
+    ],
+    "from": "1145A",
+    "to": "1146D",
+    "depth": "full",
+    "date": "2026-12-14",
+    "corners_checked": true,
+    "found": "capitula 4-15; 1145B cap. 13 'quoquo modo' (TEI quoque: patch); « before CATHOLICA EXPOSITIO (b shows none: press variant); 1145D 'omnis homo vetus' (both; Lombard reads verus, not marked); 1146B 'compositam ea divinitate' (both); 1146D 'catholica est' no stop (b 'est.'); no foot notes [copy a]"
+   },
+   {
+    "page": 593,
+    "cols": [
+     "1147",
+     "1148"
+    ],
+    "from": "1147A",
+    "to": "1148D",
+    "depth": "full",
+    "date": "2026-12-14",
+    "corners_checked": true,
+    "found": "1147B 'erga potuit' (both: [sic:]); 1147D 'Isaiam :' (b 'Isaiam.'); 1147D second 'pariet' prints with no descender, reads 'variet' (b and TEI pariet: plate defect of copy a only, reported); (Num. XXXIII) as printed for Num 23:19; 1148C 'uni hominis' (both: [sic:]); no foot notes [copy a]"
+   },
+   {
+    "page": 594,
+    "cols": [
+     "1149",
+     "1150"
+    ],
+    "from": "1149A",
+    "to": "1150D",
+    "depth": "full",
+    "date": "2026-12-14",
+    "corners_checked": true,
+    "found": "1149A 'desineret' (both: [sic:]); 1149C 'uti non esse' (both); 1149D (Joan. VIII) and (ibid.) without stop (b with stop); 1150A 'Flius' (bloom; TEI Filius); 1150B DCXXX; 1150C 'Dei : Verbum' (both); 1150D 'vet extra' (600-dpi zoom: t-form, = TEI; b 'vel': press variant, no patch); no foot notes [copy a]"
+   },
+   {
+    "page": 595,
+    "cols": [
+     "1151",
+     "1152"
+    ],
+    "from": "1151A",
+    "to": "1152D",
+    "depth": "full",
+    "date": "2026-12-14",
+    "corners_checked": true,
+    "found": "1151A 'in nulla naturam differentias' (both); 1151B Isa 5:20 'bonum et malum et malum bonum' (both: [var:]); 1151C 'juxta' (b 'justa'); 1151D 'Scritura' (= TEI; b 'Scriptura': press variant); 1151D 'eo ipse quod' (both: [sic:]); 1152B '(Ephes. I);' (b ':'); 1152C 'disputationem,' (b '.'); no foot notes [copy a]"
+   },
+   {
+    "page": 596,
+    "cols": [
+     "1153",
+     "1154"
+    ],
+    "from": "1153A",
+    "to": "1154D",
+    "depth": "full",
+    "date": "2026-12-14",
+    "corners_checked": true,
+    "found": "1153A 'velut inimicum sibi' (both); 1153C 'inconvenientia' (b 'inconvenienta'); 1153D 'non solum sacramenta' (b 'sacramento'); 1154C 'moriemimi' (= TEI; b 'moriemini': press variant); foot carries signature 'PATROL. CXCIX.' and gathering number 37, no notes [copy a]"
+   },
+   {
+    "page": 597,
+    "cols": [
+     "1155",
+     "1156"
+    ],
+    "from": "1155A",
+    "to": "1156D",
+    "depth": "full",
+    "date": "2026-12-14",
+    "corners_checked": true,
+    "found": "right corner prints '1155' for 1156 (misprint; b prints 1156); 1155B 'eum omni animo' (both; Bernard reads anno); 1155D verse 'Primam' / 'Nec similem ...' lineation (both); 1156A '(Matth. II)' (b 'Math.'); 1156B 'trangressionis' (= TEI; b 'transgressionis'); 1156D 'santificatos' (= TEI; b 'sanctificatos'), 'Pontificis' (b 'pontificis'); no foot notes [copy a]"
+   },
+   {
+    "page": 598,
+    "cols": [
+     "1157",
+     "1158"
+    ],
+    "from": "1157A",
+    "to": "1158D",
+    "depth": "full",
+    "date": "2026-12-14",
+    "corners_checked": true,
+    "found": "1157C 'adscribimus' (both; TEI abscribimus: patch); 1157D 'dicit factum ipsum Dei Verbum' (both: [cj:], Cyril's anathema has non ipsum); 1158B 'anathema est. (C. 14.)' (= TEI; b 'est (C. 14).'); 1158C 'caret dicere' (both: [sic:]); no foot notes [copy a]"
+   },
+   {
+    "page": 599,
+    "cols": [
+     "1159",
+     "1160"
+    ],
+    "from": "1159A",
+    "to": "1160B",
+    "depth": "full",
+    "date": "2026-12-14",
+    "corners_checked": true,
+    "found": "Lib III ends 1159B (L) and resumes 1160A-B (R) above the full-width EX LIBRO QUARTO. rule; 1160A 'penserunt' (both: [sic:]; Augustine senserunt); 'praepolleant,' (b no comma); 1160B 'damnat. »' (b sets a reversed «); below the rule is S6's; no foot notes [copy a]"
+   }
+  ]
+ }
+}

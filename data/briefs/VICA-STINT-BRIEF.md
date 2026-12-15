@@ -24,7 +24,7 @@ sacred markers, ⟦p⟧/⟦s⟧ ids, negation fidelity, known false positives, e
 - **Notes:** the recovered numbered foot notes are injected as `[fn: N | …]` in the Latin. In the English give the SAME key at the same place
   as a translated `[nt: …]` (prose, translated in full: names, offices, sources as printed). Inline `[n:]` Scripture locators: verbatim.
   If you find a foot note PREP missed, or a misread, report it in your cruces under `## NOTES` (do not edit the Latin).
-- **Scripture:** translate as Migne prints it; never substitute a version. Collate each quotation against the Clementine Vulgate and LIST
+- **Scripture:** translate as Migne prints it; never substitute a version. Collate each quotation against the Clementine Vulgate ON DISK (`sources/vulgate/clementine-flat.txt`, one verse per line, `Jr 31:22<TAB>…`; never from memory) and any Father quoted against his TEI in `sources/pl/tei/` (grep; e.g. Leo's Tome = 7630) and LIST
   every divergence (word by word) in cruces under `## VULGATE` — that list is a deliverable; fire `[var:]` only on plate-read columns.
   A6's two locator misprint candidates (SETUP § 8.14): render as printed, decide `[sic:]` after the 300-dpi read.
 - **Register:** twelfth-century curial and monastic letters (A1–A6): formal epistolary Latin; keep salutations and closing formulas as

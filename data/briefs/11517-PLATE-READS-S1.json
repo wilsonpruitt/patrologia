@@ -1,0 +1,40 @@
+{
+ "_note": "Stint-scoped plate-read record for 11517 (stint S1, victorine-a). MERGE INTO data/plate-reads.json under works.11517. One marker-free work: no [sic:] or [var:] fired.",
+ "11517": {
+  "series": "pl",
+  "volume": 196,
+  "scan": "raw/scans/pl196/patrologiaecurs104unkngoog.pdf (archive.org), 300 dpi, 600 dpi for single letters",
+  "page_map": "PDF page = (odd column + 41)/2; corners read first on every page: p710=1379/(1380 clipped), p711=(1381 clipped)/1382, p712=1383/(1384 clipped), p713=1385 (partly clipped)/1386, p714=1387/(1388 clipped)",
+  "second_witness": "Google Books PcYUAAAAQAAJ PA1379 + PA1381 only (raw/scans/pl196/google/); pp 712-714 single witness. The two copies are different printings (letter-level differences both ways on p711).",
+  "reads": [
+   {
+    "page": 710,
+    "cols": [
+     "1379",
+     "1380"
+    ],
+    "from": "1379A",
+    "to": "1380B",
+    "depth": "full",
+    "date": "2026-12-14",
+    "corners_checked": true,
+    "source": "archive p710 + Google PA1379",
+    "found": "corners 1379 / 1380 (R clipped; Google clean). Gilduin I-II collated; archive mortuus, est (Google = TEI), maximae / et ligionis (archive defects; Google = TEI). Foot: (28), (29) agree with TSV; (27) is the Epitaphium's."
+   },
+   {
+    "page": 711,
+    "cols": [
+     "1381",
+     "1382"
+    ],
+    "from": "1381A",
+    "to": "1382A",
+    "depth": "full",
+    "date": "2026-12-14",
+    "corners_checked": true,
+    "source": "archive p711 + Google PA1381",
+    "found": "Gilduin II end: archive ab / subscrisimus, Google ad / subscripsimus = TEI. No marker."
+   }
+  ]
+ }
+}

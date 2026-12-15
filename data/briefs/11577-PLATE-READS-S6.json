@@ -1,0 +1,199 @@
+{
+  "_note": "Stint-scoped plate-read record for 11577 chunks 0010-0013 (stint S6, Victorine tier A, A8). MERGE INTO data/plate-reads.json under works.11577. Two witnesses, every page of cols 1159-1172 opened in both at 300 dpi, printed corner numbers read first (a599=1159/1160 ... a605=1171/1172; b597=1159/1160 ... b603=1171/1172), full page width checked to the foot, read in quarter-column slices. Our TEI follows copy a (1855); b (1860) differs in punctuation and a few letters. Cols 1171-1172 print no band letters in either copy.",
+  "11577": {
+    "series": "pl",
+    "volume": 199,
+    "scan": "raw/scans/pl199/patrologiaecurs145unkngoog.pdf",
+    "page_map": "PDF page = (odd column + 39) / 2",
+    "second_witness": {
+      "scan": "raw/scans/pl199/patrologiaecurs10unkngoog.pdf",
+      "page_map": "PDF page = (odd column + 35) / 2",
+      "reads": [
+        {
+          "page": 597,
+          "cols": [
+            "1159",
+            "1160"
+          ],
+          "from": "1159A",
+          "to": "1160D",
+          "depth": "full",
+          "date": "2026-12-14",
+          "corners_checked": true,
+          "found": "cols 1159/1160: head 'EX LIBRO QUARTO' (no point); 'dialectirorum' (b misprint), 'illorum.', 'opprimuntur.', 'sententia,' (press variants); D set one line lower than a, beside 'dicunt, in quorum opinione'; no foot notes [copy b]"
+        },
+        {
+          "page": 598,
+          "cols": [
+            "1161",
+            "1162"
+          ],
+          "from": "1161A",
+          "to": "1162D",
+          "depth": "full",
+          "date": "2026-12-14",
+          "corners_checked": true,
+          "found": "cols 1161/1162: '(C. 2.) «' no '?'; 'natum est ex Virgine' (press variant); 'cum dissimiliter'; 'in libri. Praedicam,' (comma, press variant); no foot notes [copy b]"
+        },
+        {
+          "page": 599,
+          "cols": [
+            "1163",
+            "1164"
+          ],
+          "from": "1163A",
+          "to": "1164D",
+          "depth": "full",
+          "date": "2026-12-14",
+          "corners_checked": true,
+          "found": "cols 1163/1164: 'et non est mortuus'; 'collige,' and 'violentiam.' (press variants); 'Humanitatis'; 'cum corpore'; no foot notes [copy b]"
+        },
+        {
+          "page": 600,
+          "cols": [
+            "1165",
+            "1166"
+          ],
+          "from": "1165A",
+          "to": "1166D",
+          "depth": "full",
+          "date": "2026-12-14",
+          "corners_checked": true,
+          "found": "cols 1165/1166: 'in corpore'; 'fabularum.' (press variant); 'abuisse' (b misprint); 'Abae lardosanctus'; no foot notes [copy b]"
+        },
+        {
+          "page": 601,
+          "cols": [
+            "1167",
+            "1168"
+          ],
+          "from": "1167A",
+          "to": "1168D",
+          "depth": "full",
+          "date": "2026-12-14",
+          "corners_checked": true,
+          "found": "cols 1167/1168: 'angustiamini' x2, no comma after 'dilatatum est', no stop after 'a Deo', 'una persona non sicut, Petrus' (press variants); '[abs]'; no foot notes [copy b]"
+        },
+        {
+          "page": 602,
+          "cols": [
+            "1169",
+            "1170"
+          ],
+          "from": "1169A",
+          "to": "1170D",
+          "depth": "full",
+          "date": "2026-12-14",
+          "corners_checked": true,
+          "found": "cols 1169/1170: 'ad' without brackets (press variant); 'voluerint', 'habitum', 'minutissimorum', 'subtilius'; no foot notes [copy b]"
+        },
+        {
+          "page": 603,
+          "cols": [
+            "1171",
+            "1172"
+          ],
+          "from": "1171A",
+          "to": "1172B",
+          "depth": "full",
+          "date": "2026-12-14",
+          "corners_checked": true,
+          "found": "cols 1171/1172: no band letters printed; close of A8, then INDEX ALPHABETICUS; no foot notes [copy b]"
+        }
+      ]
+    },
+    "reads": [
+      {
+        "page": 599,
+        "cols": [
+          "1159",
+          "1160"
+        ],
+        "from": "1159A",
+        "to": "1160D",
+        "depth": "full",
+        "date": "2026-12-14",
+        "corners_checked": true,
+        "found": "cols 1159/1160: EX LIBRO QUARTO. head (a with point), Bulaeus's 'decem et octo' against 26 capitula printed in TEI order; band C beside item 4, D beside item 12 (= TEI); second TEI [1160C] is 1160D on the plate (D in gutter beside 'homo; vel, Christus et Petrus sunt homines. Alii'); press variants vs b in items 9, 10, 20, 26; no foot notes [copy a]"
+      },
+      {
+        "page": 600,
+        "cols": [
+          "1161",
+          "1162"
+        ],
+        "from": "1161A",
+        "to": "1162D",
+        "depth": "full",
+        "date": "2026-12-14",
+        "corners_checked": true,
+        "found": "cols 1161/1162: plate '(C. 2.) «' with no '?' (TEI stray '*?'); 1161B 'natum ex est' (= TEI, b differs); 1161D plate 'cum dissimiliter' (TEI 'eum'); 1161D 'in libri. Praedicam.' ([sic: *libri*]); no foot notes [copy a]"
+      },
+      {
+        "page": 601,
+        "cols": [
+          "1163",
+          "1164"
+        ],
+        "from": "1163A",
+        "to": "1164D",
+        "depth": "full",
+        "date": "2026-12-14",
+        "corners_checked": true,
+        "found": "cols 1163/1164: 1163A plate 'et non est mortuus' (TEI 'est non est'); plate dashes at 1163C; 1164A 'Humanitatis' ([sic:]); 1164C plate 'cum corpore' (TEI 'eum'); no foot notes [copy a]"
+      },
+      {
+        "page": 602,
+        "cols": [
+          "1165",
+          "1166"
+        ],
+        "from": "1165A",
+        "to": "1166D",
+        "depth": "full",
+        "date": "2026-12-14",
+        "corners_checked": true,
+        "found": "cols 1165/1166: 1165A 'in | corpore' at line end (TEI 'incorpore'); 1166C 'Abae lardosanctus' ([sic:]); no foot notes [copy a]"
+      },
+      {
+        "page": 603,
+        "cols": [
+          "1167",
+          "1168"
+        ],
+        "from": "1167A",
+        "to": "1168D",
+        "depth": "full",
+        "date": "2026-12-14",
+        "corners_checked": true,
+        "found": "cols 1167/1168: 'augustiamini' x2 (= TEI; b 'angustiamini'), '[abs]' Migne's bracket; no foot notes [copy a]"
+      },
+      {
+        "page": 604,
+        "cols": [
+          "1169",
+          "1170"
+        ],
+        "from": "1169A",
+        "to": "1170D",
+        "depth": "full",
+        "date": "2026-12-14",
+        "corners_checked": true,
+        "found": "cols 1169/1170: '[ad]' Migne's bracket; 1170A 'voluerint' (cj: Jerome 'noluerint') and 'habitum' (Jerome 'halitum'); 1170B 'minutissimorum' (TEI 'minustissimorum'); 1170D 'subtilius' (TEI 'substilius'); no foot notes [copy a]"
+      },
+      {
+        "page": 605,
+        "cols": [
+          "1171",
+          "1172"
+        ],
+        "from": "1171A",
+        "to": "1172B",
+        "depth": "full",
+        "date": "2026-12-14",
+        "corners_checked": true,
+        "found": "cols 1171/1172: no band letters printed on either column; close of A8 at 1172A-B, then INDEX ALPHABETICUS (not 11577); no foot notes [copy a]"
+      }
+    ]
+  }
+}

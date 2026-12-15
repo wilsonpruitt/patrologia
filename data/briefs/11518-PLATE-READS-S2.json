@@ -1,0 +1,96 @@
+{
+ "_note": "Stint S2 plate reads for A5 Guarinus (chunks 0000-0002). MERGE into data/plate-reads.json works.11518.",
+ "11518": {
+  "series": "pl",
+  "volume": 196,
+  "scan": "raw/scans/pl196/patrologiaecurs104unkngoog.pdf (archive.org), rendered pdftoppm -r 300 per page, 600 dpi for suspect spots and every clipped foot note, to the S2 scratchpad",
+  "page_map": "PDF page = (odd column + 41)/2. Corners read first on every page: p714 L=1387 (R corner outside the scan), p715 R=1390 (L clipped), p716 L=1391, p717 R=1394, p718 L=1395 (R under a black bar, '13..'), p719 L=1397 R=1398, p720 L=1399 (R under a black bar), p721 1401/1402, p722 L=1403 (R clipped). Map holds throughout.",
+  "second_witness": "NONE: Google PcYUAAAAQAAJ serves only PA1379/1381 (PREP.md). Single witness: no [sic:]/[var:] fired.",
+  "reads": [
+   {
+    "page": 714,
+    "cols": [
+     "1387",
+     "1388"
+    ],
+    "from": "1387D",
+    "to": "1388D",
+    "depth": "full",
+    "found": "corner 1387 read. Upper page is A4 (Ervisius X-XIII, not mine). Guarinus title + I head + salutation to *Ecclesiae*: agree with TEI; R line ends clipped (*Vitalis*, *legati*, *Victoris*, *Bituricensi*), TEI followed. No foot notes on the page (checked zero).",
+    "date": "2026-12-14",
+    "corners_checked": true,
+    "source": "archive p714 (single witness)"
+   },
+   {
+    "page": 715,
+    "cols": [
+     "1389",
+     "1390"
+    ],
+    "from": "1389A",
+    "to": "1390D",
+    "depth": "full",
+    "found": "corner 1390. L column loses ~6-7 chars at every line start (TEI followed). Text agrees with TEI. Foot (33) [one word lost, last letter only; foot numeral clipped] and (34) [Cis…sis; plate *Guillemus* vs TSV *Guillelmus*]. Keys (33),(34) in place.",
+    "date": "2026-12-14",
+    "corners_checked": true,
+    "source": "archive p715 (single witness)"
+   },
+   {
+    "page": 716,
+    "cols": [
+     "1391",
+     "1392"
+    ],
+    "from": "1391A",
+    "to": "1392D",
+    "depth": "full",
+    "found": "corner 1391. R column (VIII) loses ~8 chars at line ends. Plate *canonicos* (TEI *canonicas*: TEI error, patch); plate misprints *mano* (TEI mando), *Dominis* (TEI Dominicis), *lapsas* (TEI lapsus); no stop visible at *debemus Sed* (TEI has one; unresolved). Foot (35) [tome numeral illegible at 600 dpi], (36) [R edge clip; likely loss after *caput* not marked by PREP].",
+    "date": "2026-12-14",
+    "corners_checked": true,
+    "source": "archive p716 (single witness)"
+   },
+   {
+    "page": 717,
+    "cols": [
+     "1393",
+     "1394"
+    ],
+    "from": "1393A",
+    "to": "1394D",
+    "depth": "full",
+    "found": "corner 1394. L column line starts clipped (incl. *non omisimus*, *non modicum*: TEI followed). Plate full stop after *Dei gratia.* (= TEI). Plate misprint *vocis* (TEI vobis). Foot (37) [dia…us, …cotia], (38) [partial E: …Eugenio; tran…s], (39) complete.",
+    "date": "2026-12-14",
+    "corners_checked": true,
+    "source": "archive p717 (single witness)"
+   },
+   {
+    "page": 718,
+    "cols": [
+     "1395",
+     "1396"
+    ],
+    "from": "1395A",
+    "to": "1396D",
+    "depth": "full",
+    "found": "corner 1395. *non interve-|niamini* (= TEI), plate misprint *nimimo* (TEI minimo); plate omits commas at *melius et*, *maris et*, *dignatione pauperum* (TEI has them: patches); plate stop after *negotia (41).* (TEI none: patch). Foot (40),(41),(42) complete. Job XXXVIII, 11 locator agrees.",
+    "date": "2026-12-14",
+    "corners_checked": true,
+    "source": "archive p718 (single witness)"
+   },
+   {
+    "page": 719,
+    "cols": [
+     "1397",
+     "1398"
+    ],
+    "from": "1397A",
+    "to": "1398B",
+    "depth": "full",
+    "found": "corners 1397/1398. Plate *debuerunt* (TEI debuerant: patch); plate misprints *Regi* (TEI Regis), *sanntae*, *ineolumem*. Lower page = Oudin's Odo Notitia (not in the run). Foot (43),(44) complete; plate *Robertam*, *videntnr* in (44) (TSV normalised).",
+    "date": "2026-12-14",
+    "corners_checked": true,
+    "source": "archive p719 (single witness)"
+   }
+  ]
+ }
+}

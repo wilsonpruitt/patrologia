@@ -1,0 +1,54 @@
+{
+ "_note": "Stint S2 plate reads for A6 Odo chunks 0000-0001 (Ep I-II). MERGE into data/plate-reads.json works.11525; S3 adds 1404C onward.",
+ "11525": {
+  "series": "pl",
+  "volume": 196,
+  "scan": "raw/scans/pl196/patrologiaecurs104unkngoog.pdf (archive.org), rendered pdftoppm -r 300 per page, 600 dpi for suspect spots and every clipped foot note, to the S2 scratchpad",
+  "page_map": "PDF page = (odd column + 41)/2. Corners read first on every page: p714 L=1387 (R corner outside the scan), p715 R=1390 (L clipped), p716 L=1391, p717 R=1394, p718 L=1395 (R under a black bar, '13..'), p719 L=1397 R=1398, p720 L=1399 (R under a black bar), p721 1401/1402, p722 L=1403 (R clipped). Map holds throughout.",
+  "second_witness": "NONE: Google PcYUAAAAQAAJ serves only PA1379/1381 (PREP.md). Single witness: no [sic:]/[var:] fired.",
+  "reads": [
+   {
+    "page": 720,
+    "cols": [
+     "1399",
+     "1400"
+    ],
+    "from": "1399A",
+    "to": "1400D",
+    "depth": "full",
+    "found": "corner 1399. Upper page Notitia/epitaph (not the run). Title block: plate *Spteilegio* and *529).*; text agrees with TEI except plate misprints *promissimus*, *ceterior*, *et omnibus* (TEI promisimus, deterior, est). *necdum non* = TEI (600 dpi). No foot notes (checked zero).",
+    "date": "2026-12-14",
+    "corners_checked": true,
+    "source": "archive p720 (single witness)"
+   },
+   {
+    "page": 721,
+    "cols": [
+     "1401",
+     "1402"
+    ],
+    "from": "1401A",
+    "to": "1402D",
+    "depth": "full",
+    "found": "corners 1401/1402. Plate *violentia* (TEI violatio: patch); no stop after *conjunctum* (TEI has one: patch); misprints *divitans*, *obedieniia*. Act. IV, 31 (= TEI). No foot notes (checked zero).",
+    "date": "2026-12-14",
+    "corners_checked": true,
+    "source": "archive p721 (single witness)"
+   },
+   {
+    "page": 722,
+    "cols": [
+     "1403",
+     "1404"
+    ],
+    "from": "1403A",
+    "to": "1404B",
+    "depth": "full",
+    "found": "corner 1403. *cam*, *fatres* = TEI (Migne's misprints); plate *magnam* (TEI magnum), *decuit* (TEI docuit), commas *Quis, quaeso,* and stop *Antonius. Habes* and no semicolon *ista sunt* (TEI differs: patches). R column clipped ~8 chars per line (Non of *Non docuit* lost). 1404C-D (Ep III head onward) read but NOT collated: S3's range. No foot notes (checked zero).",
+    "date": "2026-12-14",
+    "corners_checked": true,
+    "source": "archive p722 (single witness)"
+   }
+  ]
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "_note": "Stint-scoped plate-read record for 10826 (stint S1, victorine-a). MERGE INTO data/plate-reads.json under works.10826. One [var:] fired (1338A), on this read.",
+ "10826": {
+  "series": "pl",
+  "volume": 166,
+  "scan": "raw/scans/pl166/patrologiaecurs11goog.pdf (archive.org), 300 dpi",
+  "page_map": "PDF page = (odd column + 15)/2; corners read first: p675=1335/1336, p676=1337/1338 (all clean)",
+  "second_witness": "none on disk (Gallica ark:/12148/bpt6k56967414 not fetched)",
+  "reads": [
+   {
+    "page": 675,
+    "cols": [
+     "1335",
+     "1336"
+    ],
+    "from": "1335C",
+    "to": "1336C",
+    "depth": "full",
+    "date": "2026-12-14",
+    "corners_checked": true,
+    "found": "title block = patched TEI; text agrees. Foot (1): plate se reclusit, TSV se recluserit (PREP misread)."
+   },
+   {
+    "page": 676,
+    "cols": [
+     "1337",
+     "1338"
+    ],
+    "from": "1337A",
+    "to": "1338D",
+    "depth": "full",
+    "date": "2026-12-14",
+    "corners_checked": true,
+    "found": "plate crudeli (TEI coeli), coram (TEI eoram): TEI defects, patches filed; lacuna dot counts differ at 4 sites; plate lacui (TEI tacui) and no point before Verumtamen: single witness, TEI followed. [var:] at 1338A amabant (John 11:36 amabat) stands on this read. No foot note."
+   }
+  ]
+ }
+}

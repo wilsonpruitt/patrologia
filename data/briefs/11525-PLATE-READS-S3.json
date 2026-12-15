@@ -1,0 +1,100 @@
+{
+ "_note": "Stint S3 plate reads for A6 Odo chunks 0002-0006 (Ep III-VII, 1404C-1418B). MERGE into data/plate-reads.json works.11525 after S2's entries. p722 was also read by S2 (left column + upper right); S3 read its right column from 1404B on.",
+ "11525": {
+  "series": "pl",
+  "volume": 196,
+  "scan": "raw/scans/pl196/patrologiaecurs104unkngoog.pdf (archive.org), rendered pdftoppm -r 300 per page, 600 dpi for every suspect spot, to the S3 scratchpad",
+  "page_map": "PDF page = (odd column + 41)/2. Corners read first on every page: p722 L=1403 (S2; R clipped), p723 R=1406 (L lost to the clip), p724 L=1407 (R lost), p725 R=1410 (L lost), p726 L=1411 (R lost), p727 R=1414 (smudged, legible; L lost), p728 L=1415 (R lost), p729 R=1418 (L lost to a heavy clip). Map holds throughout.",
+  "second_witness": "NONE: Google PcYUAAAAQAAJ serves only PA1379/1381 (PREP.md). Single witness. S3 fired [var:] x4 and [sic:] x1 only where plate = TEI on a whole word or quoted clause (see cruces-S3.md; flagged for harmonisation with S2, which fired none).",
+  "reads": [
+   {
+    "page": 722,
+    "cols": ["1404"],
+    "from": "1404B",
+    "to": "1404D",
+    "depth": "full",
+    "found": "right column. Head EPISTOLA III with NO stop (600; TEI has one: patch). Plate *aliud* (TEI *aliua*: patch); *quidam* (TEI quiddam, TEI followed); `suscepisti. continuo` point vs TEI comma (TEI followed). Prov. locators XVI,32 / XXI,28 swapped = TEI (Migne's). R line ends clipped. No foot notes (checked zero).",
+    "date": "2026-12-14",
+    "corners_checked": true,
+    "source": "archive p722 (single witness)"
+   },
+   {
+    "page": 723,
+    "cols": ["1405", "1406"],
+    "from": "1405A",
+    "to": "1406D",
+    "depth": "full",
+    "found": "corner 1406 (1405 lost to the L clip). `(Matth. vi, 2)` point (TEI `Matth,`: patch). Misprints *abcondit*, *sic et* (TEI est): TEI followed. *oscultant* = TEI. EPISTOLA IV. with stop. No foot notes (checked zero).",
+    "date": "2026-12-14",
+    "corners_checked": true,
+    "source": "archive p723 (single witness)"
+   },
+   {
+    "page": 724,
+    "cols": ["1407", "1408"],
+    "from": "1407A",
+    "to": "1408D",
+    "depth": "full",
+    "found": "corner 1407 (R lost). Plate *admonerem* (TEI *ac monerem*: patch). Misprints/points *proper*, *exolvitur*, `audit Si`, *Oportet ego* (TEI ergo), *qui a|[clip]laris*: TEI followed. Psal. XIV, 3 after Ps 14:1 = TEI. No foot notes (checked zero).",
+    "date": "2026-12-14",
+    "corners_checked": true,
+    "source": "archive p724 (single witness)"
+   },
+   {
+    "page": 725,
+    "cols": ["1409", "1410"],
+    "from": "1409A",
+    "to": "1410D",
+    "depth": "full",
+    "found": "corner 1410 (1409 lost to the L clip). EPISTOLA V. Plate *quia intus videt* (TEI qui: patch). *qui incassum* = TEI. (Eccle. I, 28) and *dolorem* = TEI at 600 ([var:] laborem). *commisit*, *forsitam*, `(II Cor I, 12)`: TEI followed. Foot = signature PATROL. CXCVI. / 45; no foot notes (checked zero).",
+    "date": "2026-12-14",
+    "corners_checked": true,
+    "source": "archive p725 (single witness)"
+   },
+   {
+    "page": 726,
+    "cols": ["1411", "1412"],
+    "from": "1411A",
+    "to": "1412D",
+    "depth": "full",
+    "found": "corner 1411 (R lost). EPISTOLA VI. Plate lacks *Debeo* (does not construe: TEI followed, no patch); plate *saecularibus suis* (TEI curis: patch); `cognosces.Recole` (patch). `viscitur)` closing round paren vs TEI [obliviscitur]: TEI kept, flagged. *concientiae*, *augustia*, *sibimeptipsi*, `optio.mallem`: TEI followed. No foot notes (checked zero).",
+    "date": "2026-12-14",
+    "corners_checked": true,
+    "source": "archive p726 (single witness)"
+   },
+   {
+    "page": 727,
+    "cols": ["1413", "1414"],
+    "from": "1413A",
+    "to": "1414D",
+    "depth": "full",
+    "found": "corner 1414 (smudged; 1413 lost to the L clip). *peribit* = TEI ([var:] transit). (Galat. V, 21) = TEI, not that verse. *constituteur*, (II Leg. xvi, 12), `impelleret, Cum`: TEI followed. (Hebr. x, 13) and *in manu* = TEI at 600. *omni augustia* = TEI. No foot notes (checked zero).",
+    "date": "2026-12-14",
+    "corners_checked": true,
+    "source": "archive p727 (single witness)"
+   },
+   {
+    "page": 728,
+    "cols": ["1415", "1416"],
+    "from": "1415A",
+    "to": "1416D",
+    "depth": "full",
+    "found": "corner 1415 (R lost). EPISTOLA VII. *Tentatio est* and *cor tuum* = TEI ([var:] Militia, animam). Plate lacks *bonas* (patch); plate *desiderare* (TEI considerare; does not construe: TEI followed, no patch); plate *si inserit* (TEI intorserit: patch). *ut in et intus* = TEI ([sic: in]). `ad priora, peccata` comma: TEI followed. No foot notes (checked zero).",
+    "date": "2026-12-14",
+    "corners_checked": true,
+    "source": "archive p728 (single witness)"
+   },
+   {
+    "page": 729,
+    "cols": ["1417", "1418"],
+    "from": "1417A",
+    "to": "1418B",
+    "depth": "full",
+    "found": "corner 1418 (1417 lost to a heavy L clip, 5-10 letters). `et [ad] Deum` square brackets = TEI. Text = TEI wherever legible. Plate prints band letters 1417D and 1418D that the TEI lacks (no text lost). Odo ends top half; 11515 Godefridus Notitia follows (not ours). No foot notes (checked zero).",
+    "date": "2026-12-14",
+    "corners_checked": true,
+    "source": "archive p729 (single witness)"
+   }
+  ]
+ }
+}
