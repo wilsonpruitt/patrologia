@@ -1,0 +1,12 @@
+{
+    "note": "Corrections to the Corpus Corporum TEI for 10826, applied by chunk-work.mjs BEFORE the transform. 2026-12-14 Victorine tier A prep (translate/victorine-a/PREP.md): RULING 4 title block from the plate; no other change (TEI-vs-plate candidates are listed in PREP.md, not patched).",
+    "patches": [
+        {
+            "work": "10826 Gausselmus(?) Epistola (PL 166)",
+            "col": "1335C",
+            "find": "<head>Epistola</head>",
+            "replace": "<head type=\"book-title\">ANNO DOMINI MCXXX</head>\n<head type=\"book-title\">EPISTOLA G. ABBATIS</head>\n<head type=\"book-title\">AD</head>\n<head type=\"book-title\">A. PRIOREM S. VICTORIS MASSILIENSIS</head>\n<head type=\"book-title\"><hi>Arguit Massilienses fratres quod mortuum extumulaverint, queriturque quod debitam sibi non impendant reverentiam.</hi></head>\n<head type=\"book-title\">(Ex archivis S. Victoris eruit D. Furnerius, edidit D. MARTENE, <hi>ampliss. Collect.</hi> t. I, col. 691.)</head>\n        <head>Epistola</head>",
+            "why": "PLATE PL166 p675 (corners 1335/1336; clean): the whole title block is missing from the TEI (its only head is the invented Epistola): ANNO DOMINI MCXXX / EPISTOLA G. ABBATIS / AD / A. PRIOREM S. VICTORIS MASSILIENSIS / the italic argument line / the source line (Furnerius, Martene, Collect. t. I, col. 691). RULING 4: patched with the argument and source lines as plate-ordered book-title heads (they stand above the first text head on the plate; a leading <p> before the head would break the unit/incipit logic). The TEI head Epistola is kept (it is not on the plate)."
+        }
+    ]
+}

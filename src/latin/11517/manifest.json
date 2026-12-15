@@ -1,0 +1,55 @@
+{
+  "workIdno": 6469,
+  "textIdno": 11517,
+  "title": "Epistolae Gilduini abbatis",
+  "authors": [
+    "Gilduinus S. Victoris"
+  ],
+  "series": "pl",
+  "volume": 196,
+  "colFirst": "1379A",
+  "colLast": "1382A",
+  "sourceWords": 437,
+  "sourceNotes": 0,
+  "sourcePbMarks": 6,
+  "chunkCount": 1,
+  "chunks": [
+    {
+      "workIdno": 6469,
+      "textIdno": 11517,
+      "work": "Epistolae Gilduini abbatis",
+      "authors": [
+        "Gilduinus S. Victoris"
+      ],
+      "series": "pl",
+      "volume": 196,
+      "chunk": 0,
+      "chunkCount": 1,
+      "colContext": "1379A",
+      "colFirst": "1379A",
+      "colLast": "1382A",
+      "heads": [
+        "I. *Ad episcopum Belvacensem.--Commendat ei presbyterum, cujus frater intestatus obierat.*",
+        "II. *Litterae Gilduini de ecclesia S. Petri de Monte Letherico concessa monachis Longi Pontis, et de compensatione facta canonicis S. Victoris, qui in ea praebendam, et annualia possidebant.*"
+      ],
+      "words": 439,
+      "noteCount": 0,
+      "incipit": "Domno Belvacensi G. beati Victoris Parisiensis dictus abbas,"
+    }
+  ],
+  "plateNotes": {
+    "source": "data/plate-notes/11517.tsv",
+    "rows": 2,
+    "injected": 2,
+    "byLayer": {
+      "cn": 0,
+      "vl": 0,
+      "fn": 2,
+      "vl-prose": 0
+    },
+    "trimmedAnchor": 0,
+    "headAnchored": 0,
+    "skipped": 0,
+    "sequenceOk": true
+  }
+}

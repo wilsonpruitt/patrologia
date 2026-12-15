@@ -1,0 +1,54 @@
+{
+  "workIdno": 5788,
+  "textIdno": 10826,
+  "title": "Epistola",
+  "authors": [
+    "Auctor incertus (Gausselmus S. Victoris Massiliensis?)"
+  ],
+  "series": "pl",
+  "volume": 166,
+  "colFirst": "1335C",
+  "colLast": "1338D",
+  "sourceWords": 1026,
+  "sourceNotes": 0,
+  "sourcePbMarks": 10,
+  "chunkCount": 1,
+  "chunks": [
+    {
+      "workIdno": 5788,
+      "textIdno": 10826,
+      "work": "Epistola",
+      "authors": [
+        "Auctor incertus (Gausselmus S. Victoris Massiliensis?)"
+      ],
+      "series": "pl",
+      "volume": 166,
+      "chunk": 0,
+      "chunkCount": 1,
+      "colContext": "1335C",
+      "colFirst": "1335C",
+      "colLast": "1338D",
+      "heads": [
+        "Epistola"
+      ],
+      "words": 1027,
+      "noteCount": 0,
+      "incipit": "ANNO DOMINI MCXXX EPISTOLA G. ABBATIS AD A."
+    }
+  ],
+  "plateNotes": {
+    "source": "data/plate-notes/10826.tsv",
+    "rows": 1,
+    "injected": 1,
+    "byLayer": {
+      "cn": 0,
+      "vl": 0,
+      "fn": 1,
+      "vl-prose": 0
+    },
+    "trimmedAnchor": 0,
+    "headAnchored": 0,
+    "skipped": 0,
+    "sequenceOk": true
+  }
+}

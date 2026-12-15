@@ -1,0 +1,12 @@
+{
+    "note": "Corrections to the Corpus Corporum TEI for 11513, applied by chunk-work.mjs BEFORE the transform. 2026-12-14 Victorine tier A prep (translate/victorine-a/PREP.md): RULING 4 title block from the plate; no other change (TEI-vs-plate candidates are listed in PREP.md, not patched).",
+    "patches": [
+        {
+            "work": "11513 Achard, Epistolae (PL 196)",
+            "col": "1381B",
+            "find": "<head>I. <hi>Ad Henricum II Anglorum regem.",
+            "replace": "<head type=\"book-title\">EPISTOLAE ACHARDI ABBATIS</head>\n<head type=\"book-title\">POSTMODUM</head>\n<head type=\"book-title\">ABRINCENSIS EPISCOPI</head>\n        <head>I. <hi>Ad Henricum II Anglorum regem.",
+            "why": "PLATE p711 (archive PDF, corners 1381/1382) + Google PA1381: the full-width title block EPISTOLAE ACHARDI ABBATIS / POSTMODUM / ABRINCENSIS EPISCOPI stands above letter I and is missing from the TEI (RULING 4, victorine-a RUN.md). Three lines as printed (AE ligature spelled AE as in the TEI); Google prints a full stop after EPISCOPI, the archive copy none: two printings, archive followed. Markup (head type=\"book-title\") per the E7/E13 banner convention."
+        }
+    ]
+}

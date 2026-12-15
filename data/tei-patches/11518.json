@@ -1,0 +1,12 @@
+{
+    "note": "Corrections to the Corpus Corporum TEI for 11518, applied by chunk-work.mjs BEFORE the transform. 2026-12-14 Victorine tier A prep (translate/victorine-a/PREP.md): RULING 4 title block from the plate; no other change (TEI-vs-plate candidates are listed in PREP.md, not patched).",
+    "patches": [
+        {
+            "work": "11518 Guarinus, Epistolae (PL 196)",
+            "col": "1387D",
+            "find": "<head>I. <hi>Alexandri et Theoderici cardinalium",
+            "replace": "<head type=\"book-title\">EPISTOLAE GUARINI ABBATIS</head>\n        <head>I. <hi>Alexandri et Theoderici cardinalium",
+            "why": "PLATE p714 foot (full width, under the end of Ervisius; corners 1387/1388): the title EPISTOLAE GUARINI ABBATIS is missing from the TEI (RULING 4)."
+        }
+    ]
+}

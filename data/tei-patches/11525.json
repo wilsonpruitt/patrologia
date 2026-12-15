@@ -1,0 +1,12 @@
+{
+    "note": "Corrections to the Corpus Corporum TEI for 11525, applied by chunk-work.mjs BEFORE the transform. 2026-12-14 Victorine tier A prep (translate/victorine-a/PREP.md): RULING 4 title block from the plate; no other change (TEI-vs-plate candidates are listed in PREP.md, not patched).",
+    "patches": [
+        {
+            "work": "11525 Odo, Epistolae (PL 196)",
+            "col": "1399A",
+            "find": "<head>EPISTOLA PRIMA.",
+            "replace": "<head type=\"book-title\">ODONIS EPISTOLAE</head>\n<head type=\"book-title\">DE OBSERVANTIA CANONICAE PROFESSIONIS RECTE PRAESTANDA.</head>\n<head type=\"book-title\">(Ex domni Lucae d'ACHERY <hi>Spicilegio,</hi> edit. nov. tom. III, p. 529.)</head>\n        <head>EPISTOLA PRIMA.",
+            "why": "PLATE p720 (archive PDF; read at 600 dpi): the title block ODONIS EPISTOLAE / DE OBSERVANTIA CANONICAE PROFESSIONIS RECTE PRAESTANDA. / the source line is missing from the TEI (RULING 4; the setup quoted it with the Oudin Notitia above it, which is not ours). ⚑ The source line's italic word prints 'Spteilegio' on the archive plate (two worn sorts: t for i, e for c); written Spicilegio, no [sic:], candidate in PREP.md (one copy only; Google serves no PA1399/1401)."
+        }
+    ]
+}

@@ -1,0 +1,109 @@
+{
+  "workIdno": 6470,
+  "textIdno": 11518,
+  "title": "Epistolae Guarini abbatis",
+  "authors": [
+    "Guarinus S. Victoris"
+  ],
+  "series": "pl",
+  "volume": 196,
+  "colFirst": "1387D",
+  "colLast": "1398B",
+  "sourceWords": 3034,
+  "sourceNotes": 1,
+  "sourcePbMarks": 38,
+  "chunkCount": 3,
+  "chunks": [
+    {
+      "workIdno": 6470,
+      "textIdno": 11518,
+      "work": "Epistolae Guarini abbatis",
+      "authors": [
+        "Guarinus S. Victoris"
+      ],
+      "series": "pl",
+      "volume": 196,
+      "chunk": 0,
+      "chunkCount": 3,
+      "colContext": "1387D",
+      "colFirst": "1387D",
+      "colLast": "1391D",
+      "heads": [
+        "I. *Alexandri et Theoderici cardinalium ad Guarinum abbatem.--Gratulantur ei de sua promotione, hortantur ut construendis magnis aedificiis non insistat.*",
+        "II. *Alexandri papae III ad canonicos S. Victoris.--Cessionem Ervisii et Guarini promotionem confirmat.*",
+        "III. *Alexandri papae III ad Guarinum, abbatem S. Victoris.--Gratulatur ei de sua electione, hortaturque ut pastoris vices diligenter obeat.*",
+        "IV. *Guarini, abbatis S. Victoris, ad Joannem cardinalem Neapolitanum.--Se non posse ei quos petierat fratres mittere, uno jam defuncto, altero graviter aegrotante; sed et aegre alios mitti posse.*",
+        "V. *Guarini, abbatis S. Victoris, ad Alexandrum papam III.--Ejusdem argumenti.*",
+        "VI. *Gilduini, abbatis Fontis Joannis, ad Guarinum, abbatem S. Victoris.--De annona quam ab eo mutuo petebat.*",
+        "VII. *Joannis, comitis Augi, ad Guarinum, abbatem S. Victoris.--Ut canonici quos Augum direxit, consuetudines Aroasiae observent, alioquin recedant.*"
+      ],
+      "words": 1079,
+      "noteCount": 0,
+      "incipit": "ALEXANDER, dignatione divina, tituli Sancti Laurentii in Lucina,"
+    },
+    {
+      "workIdno": 6470,
+      "textIdno": 11518,
+      "work": "Epistolae Guarini abbatis",
+      "authors": [
+        "Guarinus S. Victoris"
+      ],
+      "series": "pl",
+      "volume": 196,
+      "chunk": 1,
+      "chunkCount": 3,
+      "colContext": "1391D",
+      "colFirst": "1392A",
+      "colLast": "1395B",
+      "heads": [
+        "VIII. *P. cardinalis ad Guarinum, abbatem S. Victoris.--Quid egerit pro negotio S. Victoris, et quid faciendum consulat.*",
+        "IX. *Hugonis Petri Leonis cardinalis ad Guarinum et capitulum S. Victoris.--Dolet de facto Ervisii quondam abbatis, suaque illis offert obsequia.*",
+        "X. *Bernardi cardinalis ad Guarinum abbatem et capitulum S. Victoris.--Condolet gravamini monasterii Sancti Victoris, commendatque illis Bernardum nepotem suum.*",
+        "XI. *Joannis Neapolitani cardinalis ad Guarinum abbatem et fratres S. Victoris.--Gratias ei refert de concessione Petri canonici quem ei miserat, omnemque ei curam et sollicitudinem pro suis negotiis promittit.*",
+        "XII. *Petri, papae camerarii, ad Guarinum, abbatem S. Victoris.--Condolet domus ejus gravaminibus.*"
+      ],
+      "words": 1116,
+      "noteCount": 0,
+      "incipit": "G., Dei gratia, S. Victoris abbati, totique conventui,"
+    },
+    {
+      "workIdno": 6470,
+      "textIdno": 11518,
+      "work": "Epistolae Guarini abbatis",
+      "authors": [
+        "Guarinus S. Victoris"
+      ],
+      "series": "pl",
+      "volume": 196,
+      "chunk": 2,
+      "chunkCount": 3,
+      "colContext": "1395B",
+      "colFirst": "1395C",
+      "colLast": "1398B",
+      "heads": [
+        "XIII. *Alexandri et Th. cardinalium priori et fratribus S. Victoris.--Hortantur eos ad regulae observantiam.*",
+        "XIV. *Alexandri papae III ad Robertum priorem et capitulum S. Victoris.--Ejusdem argumenti.*",
+        "XV. *Guarini, abbatis S. Victoris, ad Coelestinum papam III.--Gratulatur ei de ejus promotione, commendatque illi S. Victoris ecclesiam.*",
+        "XVI. *Guarini abbatis S. Victoris ad Philippum regem Francorum.--Ut finem imponat dissidio Grandimontensium.*"
+      ],
+      "words": 855,
+      "noteCount": 1,
+      "incipit": "ALEXANDER, dignatione divina, tituli Sancti Laurentii in Lucina,"
+    }
+  ],
+  "plateNotes": {
+    "source": "data/plate-notes/11518.tsv",
+    "rows": 12,
+    "injected": 12,
+    "byLayer": {
+      "cn": 0,
+      "vl": 0,
+      "fn": 12,
+      "vl-prose": 0
+    },
+    "trimmedAnchor": 0,
+    "headAnchored": 0,
+    "skipped": 0,
+    "sequenceOk": true
+  }
+}

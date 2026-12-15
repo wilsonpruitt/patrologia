@@ -1,0 +1,12 @@
+{
+    "note": "Corrections to the Corpus Corporum TEI for 11516, applied by chunk-work.mjs BEFORE the transform. 2026-12-14 Victorine tier A prep (translate/victorine-a/PREP.md): RULING 4 title block from the plate; no other change (TEI-vs-plate candidates are listed in PREP.md, not patched).",
+    "patches": [
+        {
+            "work": "11516 Ervisius, Epistolae (PL 196)",
+            "col": "1381D",
+            "find": "<head>I. <hi>De Ervisio abbate S. Victoris, patrino",
+            "replace": "<head type=\"book-title\">EPISTOLAE ERVISII ABBATIS</head>\n        <head>I. <hi>De Ervisio abbate S. Victoris, patrino",
+            "why": "PLATE p711 foot (full width, under the end of Achard) + Google PA1381: the title EPISTOLAE ERVISII ABBATIS is missing from the TEI (RULING 4). Google prints a full stop after ABBATIS, the archive copy none; archive followed."
+        }
+    ]
+}

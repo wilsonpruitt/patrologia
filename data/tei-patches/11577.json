@@ -1,0 +1,75 @@
+{
+    "note": "Corrections to the Corpus Corporum TEI for 11577 (Walter of St Victor, Excerpta contra IV labyrinthos, PL 199), applied by chunk-work.mjs BEFORE the transform. 2026-12-14 Victorine tier A prep (translate/victorine-a/PREP.md): RULING 4 title block from the plate, RULING 5 both capitula lists to plate order, RULING 6 first 1130C -> 1130B. Other TEI-vs-plate candidates are listed in PREP.md, not patched.",
+    "patches": [
+        {
+            "work": "11577 Walter of St Victor, Excerpta contra IV labyrinthos (PL 199)",
+            "col": "1129A",
+            "find": "<head>EX LIBRO PRIMO.</head>",
+            "replace": "<head type=\"book-title\">EXCERPTA</head>\n<head type=\"book-title\">EX LIBRIS GUALTERI DE S. VICTORE</head>\n<head type=\"book-title\">CONTRA</head>\n<head type=\"book-title\">QUARTUOR LABYRINTHOS FRANCIAE.</head>\n<head type=\"book-title\">(<hi>Historia Universitatis Parisiensis,</hi> auctore Caesare Egassio Bulaeo (<hi>Duboulay</hi>); Parisiis 1665-1673, 6 vol. in-fol., tom II, p. 629-660.)</head>\n        <head>EX LIBRO PRIMO.</head>",
+            "why": "RULING 4. PLATE PL199 p584 (145unk, cols 1129/1130; the 10unk copy agrees on the layout): the title block EXCERPTA / EX LIBRIS GUALTERI DE S. VICTORE / CONTRA / QUARTUOR LABYRINTHOS FRANCIAE. / the Historia Universitatis Parisiensis source line (Bulaeus; the plate prints the bracketed name Duboulay in italics, SETUP wrote Dubouley) is missing from the TEI. It stands above EX LIBRO PRIMO. on the plate. Markup: head type=\"book-title\" per the E7/E13 banner convention; the source line is a plate-ordered book-title head too (a leading <p> before the first head would break the unit/incipit logic)."
+        },
+        {
+            "work": "11577 Walter of St Victor, Excerpta contra IV labyrinthos (PL 199)",
+            "col": "1130B",
+            "find": "Deus\n<pb n=\"1130C\"/>\nfactus est homo. Deus est homo.",
+            "replace": "Deus\n<pb n=\"1130B\"/>\nfactus est homo. Deus est homo.",
+            "why": "RULING 6: the first of two 1130C anchors (after locutionum « Deus) is 1130B on the plate (band letter B beside the R column at the line factus est homo. Deus est homo.); the second 1130C (nec aliquid quod sit homo) is right."
+        },
+        {
+            "work": "11577 Walter of St Victor, Excerpta contra IV labyrinthos (PL 199)",
+            "col": "1129B",
+            "find": "<list>\n<item>6. <hi>De illo qui dicit quod Christus non est aliquid</hi>\n            </item>\n</list>\n<list>\n<item>1. <hi>De novis",
+            "replace": "<list>\n<item>1. <hi>De novis",
+            "why": "RULING 5, Lib I capitula, step 1 of 3: item 6 stood alone before items 1-5 in a list of its own; the plate prints the 18 items in order 1-18 (p584: 1-12 in the L col, 13-18 at the head of the R col). Item 6 is reinstated in its place by step 2."
+        },
+        {
+            "work": "11577 Walter of St Victor, Excerpta contra IV labyrinthos (PL 199)",
+            "col": "1129C",
+            "find": "sit homo.</hi> </item>\n          </list>\n\n<pb n=\"1129C\"/>\nquod fuit ab aeterno. \n<item>7. <hi>De his",
+            "replace": "sit homo.</hi> </item>\n<item>6. <hi>De illo qui dicit quod Christus non est aliquid\n<pb n=\"1129C\"/>\nquod fuit ab aeterno.</hi> </item>\n<item>7. <hi>De his",
+            "why": "RULING 5, step 2 of 3: item 6 restored between 5 and 7 with its tail (quod fuit ab aeterno.), which the TEI had split off after the 1129C anchor, inside the italic as the plate prints it; the 1129C anchor keeps its place on the same words."
+        },
+        {
+            "work": "11577 Walter of St Victor, Excerpta contra IV labyrinthos (PL 199)",
+            "col": "1130A",
+            "find": "non convenit\nChristo.</hi> </item>\n\n<pb n=\"1130A\"/>\n<list>",
+            "replace": "non convenit\nChristo.</hi> </item>\n</list>\n\n<pb n=\"1130A\"/>\n<list>",
+            "why": "RULING 5, step 3 of 3: items 7-12 stood outside any list after the early close; the list that now opens at item 1 is closed after item 12, before the 1130A anchor and the list of 13-18."
+        },
+        {
+            "work": "11577 Walter of St Victor, Excerpta contra IV labyrinthos (PL 199)",
+            "col": "1159B",
+            "find": "<list>\n<item>24. <hi>Quod summa gratia et congruentia homo assumptus</hi>\n            </item>\n</list>\n<list>\n<item>12. <hi>Hoc nomen</hi> aliquid <hi>ponit essentiam, non personam;\net hoc nomen</hi> homo <hi>praedicat de Christo</hi>\n            </item>\n</list>\n<list>\n<item>4. <hi>Quod non debet Christianus bibere calicem, id est</hi>\n            </item>\n</list>\n<list>\n",
+            "replace": "<list>\n",
+            "why": "RULING 5, Lib IV capitula, step 1 of 5: items 24, 12 and 4 stood as one-line fragments in three lists of their own before item 1; the plate (p599, cols 1159/1160) prints 1-26 in order, 24 running over from the foot of the L col to the head of the R col. The fragments are re-seated in steps 2-4. The 18-vs-26 discrepancy (Hujusce libri decem et octo sunt capita, 26 items printed) is the PLATE's and is kept."
+        },
+        {
+            "work": "11577 Walter of St Victor, Excerpta contra IV labyrinthos (PL 199)",
+            "col": "1159C",
+            "find": "<item>3. <hi>De Socrate omnium magistro.</hi> </item>\n          </list>\n\n<pb n=\"1159C\"/>\ndoctrinam Christi, et calicem daemoniorum. \n<item>5.",
+            "replace": "<item>3. <hi>De Socrate omnium magistro.</hi> </item>\n<item>4. <hi>Quod non debet Christianus bibere calicem, id est\n<pb n=\"1159C\"/>\ndoctrinam Christi, et calicem daemoniorum.</hi> </item>\n<item>5.",
+            "why": "RULING 5, step 2 of 5: item 4 reassembled (first line + the tail doctrinam Christi, et calicem daemoniorum.) between 3 and 5; the 1159C anchor stays on the same words."
+        },
+        {
+            "work": "11577 Walter of St Victor, Excerpta contra IV labyrinthos (PL 199)",
+            "col": "1159D",
+            "find": "nec humanitas facta</hi> quid.</item>\n\n<pb n=\"1159D\"/>\nhabitum, de aliis subjectum: quam regulam nec\ndialectici servant, nec theologi. \n<item>13.",
+            "replace": "nec humanitas facta</hi> quid.</item>\n<item>12. <hi>Hoc nomen</hi> aliquid <hi>ponit essentiam, non personam;\net hoc nomen</hi> homo <hi>praedicat de Christo\n<pb n=\"1159D\"/>\nhabitum, de aliis subjectum: quam regulam nec\ndialectici servant, nec theologi.</hi> </item>\n<item>13.",
+            "why": "RULING 5, step 3 of 5: item 12 reassembled (first lines + the tail habitum, de aliis subjectum: ... nec theologi.) between 11 and 13, with the plate's italic/roman alternation (aliquid and homo roman); the 1159D anchor stays on the same words."
+        },
+        {
+            "work": "11577 Walter of St Victor, Excerpta contra IV labyrinthos (PL 199)",
+            "col": "1160B",
+            "find": "<item>23. <hi>Epilogatio supradictorum.</hi> </item>\n\n<pb n=\"1160B\"/>\nnaturaliter est et Deus et persona in Trinitate,\nquod haereticis et novis et veteribus videtur\nabusio et inconveniens. \n<item>25.",
+            "replace": "<item>23. <hi>Epilogatio supradictorum.</hi> </item>\n<item>24. <hi>Quod summa gratia et congruentia homo assumptus\n<pb n=\"1160B\"/>\nnaturaliter est et Deus et persona in Trinitate,\nquod haereticis et novis et veteribus videtur\nabusio et inconveniens.</hi> </item>\n<item>25.",
+            "why": "RULING 5, step 4 of 5: item 24 reassembled (first line + the tail naturaliter est et Deus et persona in Trinitate ... abusio et inconveniens.) between 23 and 25; the 1160B anchor stays on the same words (the plate sets the break at the foot of the L col, the tail at the head of the R col)."
+        },
+        {
+            "work": "11577 Walter of St Victor, Excerpta contra IV labyrinthos (PL 199)",
+            "col": "1160C",
+            "find": "exsufflantur.</hi> </item>\n        </p>",
+            "replace": "exsufflantur.</hi> </item>\n</list>\n        </p>",
+            "why": "RULING 5, step 5 of 5: the list of Lib IV capitula (1-26) is closed after item 26 (it was never closed in the TEI: items 5-26 stood outside any list)."
+        }
+    ]
+}

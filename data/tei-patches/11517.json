@@ -1,0 +1,12 @@
+{
+    "note": "Corrections to the Corpus Corporum TEI for 11517, applied by chunk-work.mjs BEFORE the transform. 2026-12-14 Victorine tier A prep (translate/victorine-a/PREP.md): RULING 4 title block from the plate; no other change (TEI-vs-plate candidates are listed in PREP.md, not patched).",
+    "patches": [
+        {
+            "work": "11517 Gilduin, Epistolae (PL 196)",
+            "col": "1379A",
+            "find": "<head>I. <hi>Ad episcopum Belvacensem.",
+            "replace": "<head type=\"book-title\">EPISTOLAE GILDUINI ABBATIS</head>\n        <head>I. <hi>Ad episcopum Belvacensem.",
+            "why": "PLATE p710 (archive PDF, corners 1379/1380) + Google PA1379: the full-width title EPISTOLAE GILDUINI ABBATIS stands between the Epitaphium Achardi (not ours) and letter I, missing from the TEI (RULING 4). ⚑ The two copies differ: the archive copy prints ABATIS (single B, with a stray dot before it: ink-damaged line), Google PA1379 prints ABBATIS. with a full stop; ABBATIS is written (the Google reading and the same word as the other four titles); the archive reading is a candidate in PREP.md, no [sic:]."
+        }
+    ]
+}
