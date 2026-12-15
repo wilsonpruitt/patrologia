@@ -5,7 +5,7 @@
 `/private/tmp/claude-501/s/143311969742/scratchpad/a7-H1/` (`backup-11514/`, `backup-11328-0000.md`).
 
 ## How the sweep was done (every line, not a sample)
-- **Verse** (all 1100+ rows of I–XVIII and the 8 lines of 11328): read side by side, row against Latin row, for LS1/LV11
+- **Verse** (all 1,154 rows of I–XVIII and the 8 lines of 11328): read side by side, row against Latin row, for LS1/LV11
   (row count and order per stanza; structure of ⟦p⟧ ids and stanza breaks identical in both columns in all 10 files), moves
   (none over two rows, none across a stanza), LS2, LS3/LS4, LS6, Pattern 17; and a script check of LS5 on every row (no point
   beyond the Latin row's count, no line-end point where the Latin row has none, no `!`/dash/`?`/bracket added).
@@ -13,7 +13,7 @@
   lemma vs English rows, no key, word ratio (none under 0.8×, none over 2.0×), « » counts 1:1, italic locators 1:1 with the Latin,
   ruled terms (Latin stem vs English word, per segment), 2nd-person forms vs *vos/tu*, negation counts; every flag read against the Latin.
 
-## Changes (106 rows; ⟦p⟧ = English paragraph id; line = verse row of the prose, counted from its first row)
+## Changes (112 rows; ⟦p⟧ = English paragraph id; line = verse row of the prose, counted from its first row)
 Rows of I, IV and XII that come from the ANCHOR are marked by their prose number; see RULING 1.
 
 | chunk | ⟦p⟧ / line or note | rule | before | after |
@@ -63,7 +63,7 @@ Rows of I, IV and XII that come from the ANCHOR are marked by their prose number
 | 0002 | ⟦p57⟧ V 56 | LS5 | The gates of dire death broken, | The gates of dire death broken |
 | 0002 | ⟦p26⟧ note V:25 | Names | Abraham by Sara, | Abraham by Sarah, |
 | 0002 | ⟦p26⟧ note V:25 | Names | when Sara, now | when Sarah, now |
-| 0003 | ⟦p36⟧ VII 35; ⟦p78⟧ VIII 22; ⟦p78⟧ note VIII:22; ⟦p81⟧ VIII 25; ⟦p81⟧ note VIII:25; ⟦p154⟧ note IX:29 | TERMS primitiae | first-fruit | firstfruit |
+| 0003 | ⟦p36⟧ VII 35; ⟦p78⟧ VIII 22; ⟦p78⟧ note VIII:22; ⟦p81⟧ note VIII:25; ⟦p81⟧ VIII 25; ⟦p154⟧ note IX:29 | TERMS primitiae | first-fruit | firstfruit |
 | 0003 | ⟦p90⟧ VIII 34; ⟦p90⟧ note VIII:34 | Names (Elisha, as V 44) | Eliseus | Elisha |
 | 0003 | ⟦p17⟧ note VII:16 | Locator as printed | (chap. XIV) | (cap. XIV) |
 | 0003 | ⟦p31⟧ note VII:30 | Locator as printed | (chap. XXV) | (cap. XXV) |
@@ -124,11 +124,31 @@ Rows of I, IV and XII that come from the ANCHOR are marked by their prose number
 | 0008 | ⟦p143⟧ XVIII 53 | LS4 numen = divinity (XI 22, XVI 47) | By whose divine power may we shun | By whose divinity may we shun |
 | 0008 | ⟦p19⟧ note XVII:17 | G1 claruit "to be bright" (as 11328 4) | shone most effectively with a twin knowledge | shone bright most effectively with a twin knowledge |
 | 0008 | ⟦p36⟧ note XVII:34 | Pattern 17 (cernas, sg.) | « You may see all vying over their task | « Thou mayest see all vying over their task |
+| 0001 | ⟦p6⟧ note III:5 | coordinator (5) imperium = dominion | wretchedly subjected to his harsh rule. | wretchedly subjected to his harsh dominion. |
+| 0001 | ⟦p81⟧ note IV:14 | coordinator (5) imperium = dominion | serves the rule of man by divine dispensation | serves the dominion of man by divine dispensation |
+| 0006 | ⟦p56⟧ XIV 54 | coordinator (5) memoria = remembrance | Sweet is the memory. | Sweet is the remembrance. |
+| 0008 | ⟦p14⟧ XVII 12 | coordinator (5) imperium = dominion | [1476C]Command governed. | [1476C]Dominion governed. |
+| 0008 | ⟦p66⟧ XVII 64 | coordinator (5) vis = force | Malice does violence. | Malice does force. |
+| 0008 | ⟦p60⟧ note XVII:58 | TERMS militia (military service) | having now discharged that service, ascended | having now discharged that military service, ascended |
 
-Counts by class: LS5 points 45 (all verse; 3 lemma copies); TERMS-RULING 33 (virtus→virtue 15, potestas→might 5, pius/pietas 4,
-primitiae 13 tokens in one row of the table, asylum 1, militia 1); glossary/LS4 one-word 11 (vis, Ecce, numen, odor, fortis, potens,
-clarus ×2); names 14 tokens (Sarah, Elisha ×6, Isaiah ×2, Jeremiah, Judah, Sinai, Dacian ×2); locators as printed 8 (*chap.*→*cap.*);
-Pattern 17 3.
+Counts (112 table rows, 129 replacements): LS5 points 46 (verse rows; lemma copies changed with them); *virtus* -> virtue 15;
+*potestas* -> might 4 (+ *potenter* "powerfully" 1, *validius* "more strongly" 1); *pius/pietas/pie* 4; *primitiae* firstfruits 13;
+*asylum* 1; *militia* 2; *imperium* dominion 3; *memoria* 1; *vis* force 3; *Ecce* Behold 2; *numen*, *fortis*, *potens* 1 each;
+*clarus/claruit* 2; *odor* 4; names 15 (Sarah 2, Elisha 6, Isaiah 2, Jeremiah, Judah, Sinai, Dacian 2); locators *chap.* -> *cap.*
+7 rows (8 sites); Pattern 17 3.
+
+## Coordinator rulings received mid-pass (from H2), checked over my range
+1. *virtus* "virtue" everywhere, Scripture included: done in the main pass (15 sites, incl. Ps 58:12 and 1 Cor 1:24 as Clichtove
+   quotes them); no *virtus* is left as power/strength/might. *potentia* alone is "power".
+2. Torture words: *tormentum* "torment" (I 29, 32) and *cruciatur* "is tormented" (XVIII 32) were already so; no *torqueo/tortor*
+   in range.
+3. *clarissimus*: does not occur in 0000–0008.
+4. *gaudia* "joys": held everywhere (III 62 "joys" sits one row up, as moved).
+5. *poena* pain, *memoria* remembrance, *imperium* dominion, *vis* force: changed XIV 54 "memory" -> "remembrance", XVII 12
+   "Command governed." -> "Dominion governed.", XVII 64 "Malice does violence." -> "Malice does force." (*vim facit*), and notes
+   III:5 and IV:14 "rule" -> "dominion" (the last rows of the table). **Left for a RULING (7 below):** *imperio* meaning "command,
+   order" in V:58 ("by the command of God the Father"), VII:24 ("by the sole command of his word") and XVI:47 ("the nod and command").
+6. Job 7:1 *militia*: not in range. XVII:58's three *militia* = "military service" (TERMS-RULING).
 
 ## Negations (Latin list incl. *nec neque neu null- nihil nil nunquam nondum necdum nusquam nequit nesci- nol- haud ne non minime sine nisi nemo nequaquam absque*; English *not no nor neither never none nothing nobody cannot unless lest without nowhere nay save except*)
 
@@ -146,11 +166,11 @@ Pattern 17 3.
 | 11328 | 1/1 | – | – |
 
 Every segment whose counts differ was read; **no negation added or dropped, none of my edits touches one.** The differences are:
-- not negations in sense: *nonnunquam* "now and then" (I intro, V intro), *nonnulli* "some" (I:66), *neutro* "neuter" (XI:20),
+- not negations in sense: *nonnunquam* "now and then" (I intro, V intro), *nonnulli* "some" (I:65), *neutro* "neuter" (XI:20),
   *Nihilominus* "nevertheless" (XI:10), *nescio quis* "some … or other" (XVII:72, Plautus); English *foris* "without" (II 14, 55),
-  *Imo* "Nay" (II 38), *quinimo* "nay" (I:19, III:34, V:25, VI:7, XIII:67, XVII intro), *salvet* "save" (V 86), *praeter* "except"
+  *Imo* "Nay" (II 38), *quinimo* "nay" (I:19, III:34, V:25, VI:1, XIII:67, XVII intro), *salvet* "save" (V 86), *praeter* "except"
   (III intro, X intro, XVII intro), *expers/exors/indiscrete* "without" (VI:29, XI:34, XVI 44), *procul dubio* "without doubt" (VII intro);
-- one negation carried in a verb: XVII:67 *ne … prohibuit* "forbade it to be touched"; VI:20 *prohibuit … ne* "forbade … that he
+- one negation carried in a verb: XVII:57 (lemma line 67) *ne … prohibuit* "forbade it to be touched"; V:25 *prohibuit … ne* "forbade … that he
   should not" (both one-for-one in sense);
 - the swapped rows VI 33–34 (*nescia* sits one row up in the English);
 - II:34 *nullæ* from s262's restoration of the plate's eye-skip (S1-1; already in cruces-S1).
@@ -206,10 +226,12 @@ TEI patch A: 0001 `[sic: *Fondis*]` (III 31, TEI *Frondis* → *Fondis*) and 000
    *venere in potestatem* (XVII:82, "came into their power"): kept "power(s)"; "mights" would be nonsense. Every other
    *potestas* in range is now "might" (II 22, III 3, IX 39, IX:29, X 65, XI:16).
 3. **G1 and Clichtove's *clarus* = "clear"**: XI intro *plana satis et clara* "plain and clear", adverb *clarius* "more clearly"
-   (II:43, III:56, XIII:67) left as they are; G1 lists the XI intro among its occurrences. "Plain and bright enough" if G1 is meant
+   (II:42, III:56, XIII:67) left as they are; G1 lists the XI intro among its occurrences. "Plain and bright enough" if G1 is meant
    to reach the prose's sense of "clear".
 4. **Scripture inside the notes** keeps its received adjectives where *potens*/*fortis* occur (VII:27 Is 9:6 "God the Mighty",
    Ps 23:8 "strong and mighty … mighty in battle"), as scripture echo; Clichtove's own *potens* is "powerful".
-5. *vim facere* (XVII 64 "Malice does violence") left as the idiom; *impetus* "force" (VII:24) collides with *vis* "force".
+5. *vim facere* (XVII 64) is now "Malice does force" under the coordinator ruling on *vis*; *impetus* "force" (VII:24) collides with *vis* "force".
 6. TERMS-RULING says " " only for our glosses; Pattern 6 also allows " " for a quotation Clichtove leaves unmarked (X:40 antiphon,
    S2's convention). Kept; one line in the ruling would settle it.
+7. *imperium* where Clichtove means "command" (V:58, VII:24, XVI:47 *nutum et imperium*): kept "command"; "dominion" would
+   misread them. Every *imperium* meaning rule or sway is now "dominion".

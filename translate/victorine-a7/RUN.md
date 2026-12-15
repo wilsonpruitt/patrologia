@@ -172,3 +172,13 @@ plate defect, recorded, no action.
   (a Scripture quotation; the two-sense rule is for Adam's verse). **H2-3** *tormentum* torment, *cruciari* be tormented, *torqueo*
   family torture/torturer: accepted. **H2-4** *clarissimus vir* as an honorific is "most illustrious" (G1 is the poems' light-word,
   not a title): revert that one. **H2-5** *gaudia* "joys" as the ANCHOR (English bears the plural): accepted.
+- 2026-12-15: **H1 DONE** (0000–0008 + 11328): 112 rows / 129 replacements (46 point fixes, terms, names, locators, Pattern 17);
+  structure, N1, LS9, « » all clean; negations none added/dropped. 11328 unchanged.
+  Rulings: **H1-1** strict LS5 over the ANCHOR's vocative/appositive commas: accepted; the chunks supersede the ANCHOR's rows (header
+  note added to ANCHOR.en.md). **H1-2** *potestates* "powers" (spirits) and idioms keep "power": accepted. **H1-3** *clarus/clare* in
+  Clichtove's sense of exposition is "clear(ly)": accepted (G1 is the poems' light-word). **H1-4** Scripture quotations keep received
+  adjectives for *potens*/*fortis*: accepted. **H1-5** *impetus* "onset" (VII:24), so *vis* alone is "force": integration applies it.
+  **H1-6** " " around an unmarked antiphon (X:40) is ours: allowed (Pattern 6). **H1-7** *imperium* "command" where it is an order:
+  accepted. **S2-1 settled: *Huc* does not construe → revert to *Hic*.** Six line-end full stops (III 6, 15, 28, 40; IV 13; V 51)
+  owe cruces (integration).
+- 2026-12-15: integration launched (`INTEGRATION-BRIEF.md`).

@@ -1,5 +1,7 @@
 # ANCHOR — Adam of St Victor, *Sequentiae* (PL 196.1423–1534): the register, worked (Fable pilot, 2026-12-15)
 
+> ⚑ **Superseded where they differ (H1-1, 2026-12-15):** the harmonised chunks `src/english/11514/0000–0005` are the text of record for I, IV and XII; the harmoniser applied LS5 strictly (no point where the plate has none) and the run's term rulings, so rows I 11–67, IV 8–33, XII 7–27 here differ. Read the rules and notes here; read the English there.
+
 Rules: `translation-style.md`, "Latin rhymed sequences (Adam of St Victor, PL 196)", LS1–LS12, which stand on LV1–LV11.
 Glossary: `GLOSSARY.md` beside this file. Scope findings and what the run still owes: `PILOT.md` beside this file.
 One row = one printed line. Read the rows across. Where the English moves a word out of its row, a note says why.
