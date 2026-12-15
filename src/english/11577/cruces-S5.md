@@ -164,3 +164,14 @@ Inherits S4's TERMS in full. Additions and applications in Lib. III (⚑ = a cho
 - *Euticius* (*Euticii papae*), *Gaius*, *Cataphriga* kept in the printed forms (S4).
 - *Lugdunenses* → of Lyon; *Cantuariensis archiepiscopus* → archbishop of Canterbury.
 - Numerals in roman (CC, CD, DCXXX, DCCCXXX) kept as printed ⚑.
+
+## Harmonisation A8 (H2, 2026-12-14)
+Full record: `translate/victorine-a/HARMONISE-A8.md`; rulings: `GLOSSARY.md` § A8.
+- **1147B `[sic: *erga*]` KEPT**: both copies mid-line (a593L, b591L), no break; a preposition with no object; no source variant on disk (Peter of Poitiers 11777 lacks the passage).
+- **1148C `[sic: *hominis*]` WITHDRAWN.** Both copies set *ho-|minis* across a line end (a593R, b591R). The break does not make the *-s*, but the printed form CONSTRUES: *uni hominis* (neuter dative, "to one [thing] of the man") set against *toti homini* ("to the whole man") is the part→whole argument. Rendered literally: "upon one [thing] of the man". Crux only.
+- **1149A `[sic: *desineret*]` KEPT**: both mid-line (a594L, b592L); *desinere* cannot govern the acc. + inf.
+- **1151D `[sic: *ipse*]` KEPT**: a sets *eo* | *ipse* at a line end (a595L; no hyphen, two words), b mid-line (b593L). No slot. Augustine's tradition on disk reads *eo ipso* (7727 Eugippius, 8887 Rabanus).
+- **1158C `[sic: *caret*]` WITHDRAWN, RECAST.** Both copies mid-line, clean (a598R, b596R). "is careful" was a silent conjecture (*curat*). Now: "does without saying *blood*" (*careo*, "do without, abstain from"), crux only. ⚑ The conjecture worth recording is **_cavet_** ("is wary of saying", one letter r/v), not *curat*. In the Ambrose quotation that follows, *sanguine* is said of **John** (*frigido sanguine nascitur*), while the Lord *flore progreditur*. Ambrose therefore avoids "blood" for the Lord, which parallels *vitasse*. The S5 note above, that *cavet* would contradict the quotation, misreads it. No `[cj:]`: the literal English asserts nothing false.
+- **1160A `[sic: *penserunt*]` KEPT**: a non-word, both copies mid-line (a599R, b597R); Augustine ep. 82 reads *senserunt* (7864, 7132, 10722).
+- **1157D `[cj:]` KEPT**: Cyril anath. 10 *factum non ipsum Dei Verbum* in TEI 7526 (PL 48.841A) and 8222; the English has no printed negation to lose.
+- Term edits in 0005–0009: see HARMONISE-A8 § 1 (Bernard *suscipiens* 1155B; Augustine to Consentius 1147A thou/thee; *unitatem* 1153A).

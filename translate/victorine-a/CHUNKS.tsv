@@ -1,7 +1,7 @@
 chunk	idno	work	PL_colFirst	PL_colLast	pdf_pages	latin_words	units/heads	numbered_foot_notes_on_pages (keys; shared boundary pages counted by each chunk touching them)	stint	round
 0000	11513	A1	1381B	1382D	711	417	I. *Ad Henricum II Anglorum regem.--Ut Richardum de Ely, the ... II. *Ad A. episcopum Lexoviensem.--Commendat ei ec	(30),(31)	S1	1
 0000	11517	A2	1379A	1382A	710-711	439	I. *Ad episcopum Belvacensem.--Commendat ei presbyterum, cuj ... II. *Litterae Gilduini de ecclesia S. Petri de Mon	(28),(29)	S1	1
-0000	10826	A3	1335C	1338D	675-676	1027	Epistola	(1)	S1	1
+0000	10826	A3	1335C	1338D	675-676	1022	Epistola	(1)	S1	1
 0000	11516	A4	1381D	1386C	711-713	1368	I. *De Ervisio abbate S. Victoris, patrino Philippi regis.* ... IX. *Epistola R. abbatis S. Evurtii ad Ervisium ab	(32)	S1	1
 0001	11516	A4	1386D	1388D	713-714	715	X. *Epistola Ricardi abbatis Bristoliensis ad Ervisium abbat ... XIII. *Epistola Jonae canonici ad Ervisium abbatem	0	S1	1
 0000	11518	A5	1387D	1391D	714-716	1079	I. *Alexandri et Theoderici cardinalium ad Guarinum abbatem. ... VII. *Joannis, comitis Augi, ad Guarinum, abbatem 	(33),(34),(35),(36)	S2	1
@@ -10,10 +10,10 @@ chunk	idno	work	PL_colFirst	PL_colLast	pdf_pages	latin_words	units/heads	numbere
 0000	11525	A6	1399A	1403B	720-722	1245	EPISTOLA PRIMA. Fratri R. Frater ODO Canonicae professionis 	0	S2	1
 0001	11525	A6	1403C	1404B	722	350	EPISTOLA II.	0	S2	1
 0002	11525	A6	1404C	1406C	722-723	903	EPISTOLA III.	0	S3	2
-0003	11525	A6	1406D	1408D	723-724	1021	EPISTOLA IV.	0	S3	2
+0003	11525	A6	1406D	1408D	723-724	1020	EPISTOLA IV.	0	S3	2
 0004	11525	A6	1409A	1411D	725-726	1215	EPISTOLA V.	0	S3	2
 0005	11525	A6	1412A	1415A	726-728	1307	EPISTOLA VI.	0	S3	2
-0006	11525	A6	1415B	1418B	728-729	1055	EPISTOLA VII.	0	S3	2
+0006	11525	A6	1415B	1418B	728-729	1054	EPISTOLA VII.	0	S3	2
 0000	11577	A8	1129A	1132B	584-585 (10unkngoog: 582-583)	1280	Lib I (Bulaeus intro + 18 capitula + excerpts)	0	S4	1
 0001	11577	A8	1131	1135D	585-587 (10unkngoog: 583-585)	1438	Lib II start: capitula (8), Innocent II bull, HAERESIS/CATHOLICA	0	S4	1
 0002	11577	A8	1136A	1138D	587-588 (10unkngoog: 585-586)	1405	EX LIBRO SECUNDO (cont.)	0	S4	1
@@ -24,7 +24,7 @@ chunk	idno	work	PL_colFirst	PL_colLast	pdf_pages	latin_words	units/heads	numbere
 0007	11577	A8	1151D	1154C	595-596 (10unkngoog: 593-594)	1343	EX LIBRO TERTIO. (cont.)	0	S5	2
 0008	11577	A8	1154D	1158A	596-598 (10unkngoog: 594-596)	1484	EX LIBRO TERTIO. (cont.)	0	S5	2
 0009	11577	A8	1158B	1160B	598-599 (10unkngoog: 596-597)	645	EX LIBRO TERTIO. (cont.)	0	S5	2
-0010	11577	A8	1159	1163A	599-601 (10unkngoog: 597-599)	1553	Lib IV start: capitula (26 printed, 18 said)	0	S6	2
-0011	11577	A8	1163B	1166C	601-602 (10unkngoog: 599-600)	1540	EX LIBRO QUARTO. (cont.)	0	S6	2
+0010	11577	A8	1159	1163A	599-601 (10unkngoog: 597-599)	1552	Lib IV start: capitula (26 printed, 18 said)	0	S6	2
+0011	11577	A8	1163B	1166C	601-602 (10unkngoog: 599-600)	1541	EX LIBRO QUARTO. (cont.)	0	S6	2
 0012	11577	A8	1166D	1168C	602-603 (10unkngoog: 600-601)	900	EX LIBRO QUARTO. (cont.)	0	S6	2
 0013	11577	A8	1168D	1172A	603-605 (10unkngoog: 601-603)	1245	EX LIBRO QUARTO. (cont.)	0	S6	2

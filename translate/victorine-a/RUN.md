@@ -97,3 +97,18 @@ re-check corners at this range). PL 166 + PL 199: to download at setup (rule 6, 
   ⚑ Several A8 `[sic:]` sit on REAL words (*erga*, *hominis*, *ipse*): a `[sic:]` accuses the TYPE; a real word that construes may be Bulaeus's
   or Walter's own reading → harmoniser tests each (8a: single-word `[sic:]` is the class that falls).
 - 2026-12-14: all 29 chunks translated. A8 harmoniser launched beside the letters harmoniser.
+- 2026-12-14: **LETTERS HARMONISED** (`HARMONISE-LETTERS.md`, GLOSSARY § LETTERS L1–L7): 76 replacements; verify OK ×6; negations unchanged.
+  `[var:]` 5 → 17 (on-disk Clementine; R1 applied to all stints). Coordinator: R1 was meant as ONE rule for all stints — L7 stands, all 12
+  additions kept. Names Guarin, Gilduin, Fontaine-Jean, Arrouaise: YES (English usage where identified). `[nt:]` without the printed number
+  (E10 precedent): YES.
+- 2026-12-14: **A8 HARMONISED** (`HARMONISE-A8.md`, GLOSSARY § A8): 20 sites; verify OK; negations unchanged. `[sic:]` 11 → 8; `[cj:]` 6; `[var:]` 6.
+  1158C now literal "does without" + crux (conjecture *cavet*, not *curat*). 1166C break hypothesis FAILED (mid-line) → marker stands.
+
+### Coordinator ruling R5 (2026-12-14) — `[sic:]` vs `[cj:]` on A8 (translation-style Patterns 12 and 18)
+`[sic:]` wraps CARRIED type: a run that is not a Latin word or cannot be rendered (*penserunt*, *Abae lardosanctus*, *erga* with no object).
+A printed form that IS a real Latin word and construes but misleads (*tractatui*, *desineret*?, *ipse*, *Humanitatis*, *libri*) takes Pattern 18:
+rendered as printed + `[cj: *printed*; read *…*, "…"]`, additive. 1161D *libri*: the point leaves an abbreviation reading open → crux only.
+The blind-read fixer applies R5 to each A8 `[sic:]`, deciding per site with the reason.
+- 2026-12-14: **INTEGRATION DONE** (Sonnet; `INTEGRATION.md`): 46 TEI patches merged + hand-applied to stamped Latin; A6 title *Spteilegio*;
+  notes TSV to plate; 1160D fixed both sides; plate reads merged (text insertion); verify ×7 OK; plate-gate ×7 exit 0; align 100% (11516 97.7%,
+  S1's salutation merge). Coordinator: no new ⟦s⟧ ids at the 5 new stops (segmenter is heuristic; runbook 1a′). Blind reads launched (3 Opus).

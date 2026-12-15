@@ -5,8 +5,106 @@
             "work": "11525 Odo, Epistolae (PL 196)",
             "col": "1399A",
             "find": "<head>EPISTOLA PRIMA.",
-            "replace": "<head type=\"book-title\">ODONIS EPISTOLAE</head>\n<head type=\"book-title\">DE OBSERVANTIA CANONICAE PROFESSIONIS RECTE PRAESTANDA.</head>\n<head type=\"book-title\">(Ex domni Lucae d'ACHERY <hi>Spicilegio,</hi> edit. nov. tom. III, p. 529.)</head>\n        <head>EPISTOLA PRIMA.",
-            "why": "PLATE p720 (archive PDF; read at 600 dpi): the title block ODONIS EPISTOLAE / DE OBSERVANTIA CANONICAE PROFESSIONIS RECTE PRAESTANDA. / the source line is missing from the TEI (RULING 4; the setup quoted it with the Oudin Notitia above it, which is not ours). ⚑ The source line's italic word prints 'Spteilegio' on the archive plate (two worn sorts: t for i, e for c); written Spicilegio, no [sic:], candidate in PREP.md (one copy only; Google serves no PA1399/1401)."
+            "replace": "<head type=\"book-title\">ODONIS EPISTOLAE</head>\n<head type=\"book-title\">DE OBSERVANTIA CANONICAE PROFESSIONIS RECTE PRAESTANDA.</head>\n<head type=\"book-title\">(Ex domni Lucae d'ACHERY <hi>Spteilegio,</hi> edit. nov. tom. III, p. 529).</head>\n        <head>EPISTOLA PRIMA.",
+            "why": "PLATE p720 (archive PDF; read at 600 dpi): the title block ODONIS EPISTOLAE / DE OBSERVANTIA CANONICAE PROFESSIONIS RECTE PRAESTANDA. / the source line is missing from the TEI (RULING 4; the setup quoted it with the Oudin Notitia above it, which is not ours). ⚑ The source line's italic word prints 'Spteilegio' on the archive plate (two worn sorts: t for i, e for c); written Spicilegio, no [sic:], candidate in PREP.md (one copy only; Google serves no PA1399/1401). INTEGRATION 2026-12-14 (coordinator ruling, RUN.md): Latin follows the plate: Spteilegio (plate misprint of Spicilegio, kept; English keeps Spicilegium with the crux); stop after the closing parenthesis as the plate prints (S2 patch row 6)."
+        },
+        {
+            "work": "11525 Odo, Epistolae (PL 196)",
+            "col": "1401D",
+            "find": "immunda violatio",
+            "replace": "immunda violentia",
+            "why": "Stint S2 (11525-PENDING-TEI-PATCHES-S2.md), letters I-II, archive p720-722, single witness; plate `immunda vio-|lentia corrumpat carnem`. Accepted at integration."
+        },
+        {
+            "work": "11525 Odo, Epistolae (PL 196)",
+            "col": "1402A",
+            "find": "esse conjunctum.\net per",
+            "replace": "esse conjunctum\net per",
+            "why": "Stint S2 (11525-PENDING-TEI-PATCHES-S2.md), letters I-II, archive p720-722, single witness; plate has no stop after conjunctum. Accepted at integration."
+        },
+        {
+            "work": "11525 Odo, Epistolae (PL 196)",
+            "col": "1403C",
+            "find": "Non miror ista;\nsunt enim",
+            "replace": "Non miror ista\nsunt enim",
+            "why": "Stint S2 (11525-PENDING-TEI-PATCHES-S2.md), letters I-II, archive p720-722, single witness; plate has no semicolon. Accepted at integration."
+        },
+        {
+            "work": "11525 Odo, Epistolae (PL 196)",
+            "col": "1404A",
+            "find": "Quis quaeso docuit",
+            "replace": "Quis, quaeso, docuit",
+            "why": "Stint S2 (11525-PENDING-TEI-PATCHES-S2.md), letters I-II, archive p720-722, single witness; plate `Quis, quaeso, decuit`: decuit is the plate's own misprint (NOT taken), commas taken. Accepted at integration."
+        },
+        {
+            "work": "11525 Odo, Epistolae (PL 196)",
+            "col": "1404B",
+            "find": "abbas Antonius,\nHabes",
+            "replace": "abbas Antonius.\nHabes",
+            "why": "Stint S2 (11525-PENDING-TEI-PATCHES-S2.md), letters I-II, archive p720-722, single witness; plate `ibi erit u[bi abbas] Antonius. Habes certe`. Accepted at integration."
+        },
+        {
+            "work": "11525 Odo, Epistolae (PL 196)",
+            "col": "1404B",
+            "find": "<head>EPISTOLA III.</head>",
+            "replace": "<head>EPISTOLA III</head>",
+            "why": "Stint S3 (11525-PENDING-TEI-PATCHES-S3.md), letters III-VII, archive p722-728, 300/600 dpi, single witness; plate `EPISTOLA III` without stop (600 dpi; IV-VII have stops). Accepted at integration (plate punctuation kept, RUN R3)."
+        },
+        {
+            "work": "11525 Odo, Epistolae (PL 196)",
+            "col": "1404C",
+            "find": "quiddam tibi aliua agere",
+            "replace": "quiddam tibi aliud agere",
+            "why": "Stint S3 (11525-PENDING-TEI-PATCHES-S3.md), letters III-VII, archive p722-728, 300/600 dpi, single witness; plate `aliud`; `quidam` on the plate is a single-letter misprint, NOT taken. Accepted at integration."
+        },
+        {
+            "work": "11525 Odo, Epistolae (PL 196)",
+            "col": "1406A",
+            "find": "(Matth, VI, 2)",
+            "replace": "(Matth. VI, 2)",
+            "why": "Stint S3 (11525-PENDING-TEI-PATCHES-S3.md), letters III-VII, archive p722-728, 300/600 dpi, single witness; plate `(Matth. vi, 2)`; case of the numeral not changed. Accepted at integration."
+        },
+        {
+            "work": "11525 Odo, Epistolae (PL 196)",
+            "col": "1408D",
+            "find": "omnes pariter ac monerem",
+            "replace": "omnes pariter admonerem",
+            "why": "Stint S3 (11525-PENDING-TEI-PATCHES-S3.md), letters III-VII, archive p722-728, 300/600 dpi, single witness; plate `admonere[m]` (final letter clipped). Accepted at integration."
+        },
+        {
+            "work": "11525 Odo, Epistolae (PL 196)",
+            "col": "1409C",
+            "find": "Deo igitur, qui intus videt",
+            "replace": "Deo igitur, quia intus videt",
+            "why": "Stint S3 (11525-PENDING-TEI-PATCHES-S3.md), letters III-VII, archive p722-728, 300/600 dpi, single witness; plate `Deo igitur, quia intus videt`. Accepted at integration."
+        },
+        {
+            "work": "11525 Odo, Epistolae (PL 196)",
+            "col": "1412B",
+            "find": "saecularibus\ncuris incubare",
+            "replace": "saecularibus\nsuis incubare",
+            "why": "Stint S3 (11525-PENDING-TEI-PATCHES-S3.md), letters III-VII, archive p722-728, 300/600 dpi, single witness; plate `saecularibus suis incubare`; two printings (R2: plate clean and construes, TEI moved). Accepted at integration."
+        },
+        {
+            "work": "11525 Odo, Epistolae (PL 196)",
+            "col": "1412C",
+            "find": "perfecte cognosces\nRecole",
+            "replace": "perfecte cognosces.\nRecole",
+            "why": "Stint S3 (11525-PENDING-TEI-PATCHES-S3.md), letters III-VII, archive p722-728, 300/600 dpi, single witness; plate `perfecte cognosces.Recole`. Accepted at integration; sentence boundary already stamped before Recole."
+        },
+        {
+            "work": "11525 Odo, Epistolae (PL 196)",
+            "col": "1415D",
+            "find": "aliorum voluntates bonas in omnibus",
+            "replace": "aliorum voluntates in omnibus",
+            "why": "Stint S3 (11525-PENDING-TEI-PATCHES-S3.md), letters III-VII, archive p722-728, 300/600 dpi, single witness; plate has no `bonas` (line end checked wide); two printings (R2). Accepted at integration."
+        },
+        {
+            "work": "11525 Odo, Epistolae (PL 196)",
+            "col": "1416C",
+            "find": "si intorserit concupiscentiae",
+            "replace": "si inserit concupiscentiae",
+            "why": "Stint S3 (11525-PENDING-TEI-PATCHES-S3.md), letters III-VII, archive p722-728, 300/600 dpi, single witness; plate `si inserit concupiscentiae jaculum`; two printings (R2). Accepted at integration."
         }
     ]
 }

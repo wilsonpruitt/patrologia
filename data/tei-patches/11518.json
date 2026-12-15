@@ -7,6 +7,48 @@
             "find": "<head>I. <hi>Alexandri et Theoderici cardinalium",
             "replace": "<head type=\"book-title\">EPISTOLAE GUARINI ABBATIS</head>\n        <head>I. <hi>Alexandri et Theoderici cardinalium",
             "why": "PLATE p714 foot (full width, under the end of Ervisius; corners 1387/1388): the title EPISTOLAE GUARINI ABBATIS is missing from the TEI (RULING 4)."
+        },
+        {
+            "work": "11518 Guarinus, Epistolae (PL 196)",
+            "col": "1391B",
+            "find": "vestros canonicas",
+            "replace": "vestros canonicos",
+            "why": "Stint S2 (11518-PENDING-TEI-PATCHES-S2.md), archive p716-719, 300/600 dpi, single witness, plate clean where the TEI differs; plate `contra institutum` / `vestros canonicos`. Accepted at integration."
+        },
+        {
+            "work": "11518 Guarinus, Epistolae (PL 196)",
+            "col": "1395D",
+            "find": "melius, et tolleretur",
+            "replace": "melius et tolleretur",
+            "why": "Stint S2 (11518-PENDING-TEI-PATCHES-S2.md), archive p716-719, 300/600 dpi, single witness, plate clean where the TEI differs; plate has no comma. Accepted at integration."
+        },
+        {
+            "work": "11518 Guarinus, Epistolae (PL 196)",
+            "col": "1395D",
+            "find": "terminum maris,\net dixit ei",
+            "replace": "terminum maris\net dixit ei",
+            "why": "Stint S2 (11518-PENDING-TEI-PATCHES-S2.md), archive p716-719, 300/600 dpi, single witness, plate clean where the TEI differs; plate has no comma. Accepted at integration."
+        },
+        {
+            "work": "11518 Guarinus, Epistolae (PL 196)",
+            "col": "1396C",
+            "find": "ut negotia Ecclesiae",
+            "replace": "ut negotia. Ecclesiae",
+            "why": "Stint S2 (11518-PENDING-TEI-PATCHES-S2.md), archive p716-719, 300/600 dpi, single witness, plate clean where the TEI differs; plate `ut negotia (41). Ecclesiae vestrae, etc.` (full stop after the note key; the injected (41) stays before the stop). Accepted at integration; sentence boundary reported."
+        },
+        {
+            "work": "11518 Guarinus, Epistolae (PL 196)",
+            "col": "1397A",
+            "find": "dignatione, pauperum",
+            "replace": "dignatione pauperum",
+            "why": "Stint S2 (11518-PENDING-TEI-PATCHES-S2.md), archive p716-719, 300/600 dpi, single witness, plate clean where the TEI differs; plate has no comma. Accepted at integration."
+        },
+        {
+            "work": "11518 Guarinus, Epistolae (PL 196)",
+            "col": "1397B",
+            "find": "esse debuerant",
+            "replace": "esse debuerunt",
+            "why": "Stint S2 (11518-PENDING-TEI-PATCHES-S2.md), archive p716-719, 300/600 dpi, single witness, plate clean where the TEI differs; plate `fratres esse debuerunt, inhoneste`. Accepted at integration."
         }
     ]
 }

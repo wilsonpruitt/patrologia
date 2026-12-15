@@ -128,3 +128,12 @@ S4's `## TERMS` applied throughout without change. Additions and ⚑ choices in 
 - *pseudo-scholastici* → pseudo-scholastics. *Willielmus de Conchis* → William of Conches.
 - Second person: *tu* to the heretic (Peter) → **thou**, per Pattern 17 and S4's 0003; *vos* → you.
 - Heads: `EX LIBRO QUARTO.` → `FROM BOOK FOUR.`; `(cont.)` left untranslated.
+
+## Harmonisation A8 (H2, 2026-12-14)
+Full record: `translate/victorine-a/HARMONISE-A8.md`; rulings: `GLOSSARY.md` § A8.
+- **1161D `[sic: *libri*]` KEPT**: both copies mid-line (a600L, b598L), no break; no slot after *in*. Peter of Poitiers (TEI 11777, PL 211.1180C) reads *in libro Praedicamentorum*. ⚑ The point after *libri* leaves an abbreviation reading open (*libri[s]*); the coordinator may withdraw on that ground.
+- **1164A `[sic: *Humanitatis*]` KEPT**: both mid-line (a601R, b599R); Peter's own sentence (11777) reads *non enim humanitas facit eum quid, nisi quasi per violentiam*.
+- **1166C `[sic: *Abae lardosanctus*]` KEPT, break hypothesis TESTED AND FAILED.** In both copies the run sits mid-line on the FIRST line of its paragraph (a602R, b600R: *« De Petro Abæ lardosanctus Bernardus ad papam*). There is no line or column break near it. It is a displaced word space (*Abælardo sanctus* → *Abæ lardosanctus*) in two printings.
+- **1170A `[cj:]` KEPT**: Jerome, TEI 7170: *quare LXX … in Graecum noluerint vertere*.
+- **1160D:** the second `[1160C]` is 1160D on the plate (S6). Not edited here; the integrator patches Latin + English together.
+- Term edits in 0010–0013: see HARMONISE-A8 § 1.

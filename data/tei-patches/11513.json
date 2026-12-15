@@ -7,6 +7,13 @@
             "find": "<head>I. <hi>Ad Henricum II Anglorum regem.",
             "replace": "<head type=\"book-title\">EPISTOLAE ACHARDI ABBATIS</head>\n<head type=\"book-title\">POSTMODUM</head>\n<head type=\"book-title\">ABRINCENSIS EPISCOPI</head>\n        <head>I. <hi>Ad Henricum II Anglorum regem.",
             "why": "PLATE p711 (archive PDF, corners 1381/1382) + Google PA1381: the full-width title block EPISTOLAE ACHARDI ABBATIS / POSTMODUM / ABRINCENSIS EPISCOPI stands above letter I and is missing from the TEI (RULING 4, victorine-a RUN.md). Three lines as printed (AE ligature spelled AE as in the TEI); Google prints a full stop after EPISCOPI, the archive copy none: two printings, archive followed. Markup (head type=\"book-title\") per the E7/E13 banner convention."
+        },
+        {
+            "work": "11513 Achard, Epistolae (PL 196)",
+            "col": "1382D",
+            "find": "solvantur impedendatis",
+            "replace": "solvantur impendatis",
+            "why": "Two printings: archive p711 (PL196 1382D) prints impendatis; Google PA1381 and the TEI's copy-text print the non-word impedendatis. Patched toward the printing that construes (E11, PL 63/64 extension; RUN R2). Stint S1, accepted at integration; no [sic:]."
         }
     ]
 }

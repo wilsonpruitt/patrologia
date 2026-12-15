@@ -132,3 +132,12 @@ Binding for S5 and S6 (A8 continues in 11577/0005–0013). ⚑ = a choice anothe
 
 **Heads**
 - `EX LIBRO PRIMO.` → `FROM BOOK ONE.`; `EX LIBRO SECUNDO` → `FROM BOOK TWO`; `(cont.)` left untranslated.
+
+## Harmonisation A8 (H2, 2026-12-14)
+Full record: `translate/victorine-a/HARMONISE-A8.md`; rulings: `GLOSSARY.md` § A8.
+- **1136A `[sic: *tractatui*]` KEPT.** Both copies mid-line (a587R, b585R), no break; no slot. Walter re-quotes the same Lombard sentence at 1148B and there the plate prints *tractavi* (0005 ⟦p34⟧), and Lombard's TEI (11468) and the *Eulogium* (11579) read *tractavimus*. The sense "I have treated" stands.
+- **1138A `[sic: *connivit*]` WITHDRAWN → `[cj: *connivit*; read *univit*, "united"]`.** Both copies print *connivit* mid-line, clean. The source's own PL text (ps.-Jerome, TEI 7258, PL 30.134D–135A) prints *hancque sibi … connivit* with *Al. tacet*. So the form is the transmitted reading, not Migne's type. Literal English: "connived at"; the Cyrilline formula *sibi secundum subsistentiam unisse / univit* (TEI 7912, 7526) is the control.
+- **1139B `[cj:]` KEPT**: Leo's Tome in TEI 7630 (PL 54.763B) reads *natura inviolabilis naturae est unita passibili*; also 9324, 7626, 9234. **1130B–C and 1133A `[cj:]` KEPT** on internal control (no source on disk).
+- **1130A–B *vel est*:** Lombard (11468) reads *vel aliquid dicatur esse Deus*. Walter re-quotes the title as *vel esse aliquid vel non* at 1136A and 1145B. Left literal, no marker (no false assertion).
+- **VULGATE re-checked on disk** (`sources/vulgate/clementine-flat.txt`): every item above confirmed. Missed and now listed: John 1:14 (×2, 1131–1132) = Vulg.; John 14:28 (1131, 1135A) = Vulg. No new `[var:]`.
+- Term edits in 0000–0004: see HARMONISE-A8 § 1.

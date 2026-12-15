@@ -7,6 +7,48 @@
             "find": "<head>Epistola</head>",
             "replace": "<head type=\"book-title\">ANNO DOMINI MCXXX</head>\n<head type=\"book-title\">EPISTOLA G. ABBATIS</head>\n<head type=\"book-title\">AD</head>\n<head type=\"book-title\">A. PRIOREM S. VICTORIS MASSILIENSIS</head>\n<head type=\"book-title\"><hi>Arguit Massilienses fratres quod mortuum extumulaverint, queriturque quod debitam sibi non impendant reverentiam.</hi></head>\n<head type=\"book-title\">(Ex archivis S. Victoris eruit D. Furnerius, edidit D. MARTENE, <hi>ampliss. Collect.</hi> t. I, col. 691.)</head>\n        <head>Epistola</head>",
             "why": "PLATE PL166 p675 (corners 1335/1336; clean): the whole title block is missing from the TEI (its only head is the invented Epistola): ANNO DOMINI MCXXX / EPISTOLA G. ABBATIS / AD / A. PRIOREM S. VICTORIS MASSILIENSIS / the italic argument line / the source line (Furnerius, Martene, Collect. t. I, col. 691). RULING 4: patched with the argument and source lines as plate-ordered book-title heads (they stand above the first text head on the plate; a leading <p> before the head would break the unit/incipit logic). The TEI head Epistola is kept (it is not on the plate)."
+        },
+        {
+            "work": "10826 Gausselmus(?) Epistola (PL 166)",
+            "col": "1337A",
+            "find": "tam\ncoeli a vestra paternitate",
+            "replace": "tam\ncrudeli a vestra paternitate",
+            "why": "Stint S1 (data/briefs/10826-PENDING-TEI-PATCHES-S1.md), PL166 archive p676, 300 dpi, clean; plate `tam crudeli a vestra paternitate feriri sententia`; TEI `coeli`. Accepted at integration (Victorine A)."
+        },
+        {
+            "work": "10826 Gausselmus(?) Epistola (PL 166)",
+            "col": "1337B",
+            "find": "eoram metropolitano",
+            "replace": "coram metropolitano",
+            "why": "Stint S1 (data/briefs/10826-PENDING-TEI-PATCHES-S1.md), PL166 archive p676, 300 dpi, clean; plate `injuria,coram metropolitano`; TEI `eoram`. Accepted at integration."
+        },
+        {
+            "work": "10826 Gausselmus(?) Epistola (PL 166)",
+            "col": "1337B",
+            "find": "tunc . . . . supersedeo",
+            "replace": "tunc . . . supersedeo",
+            "why": "Stint S1 (data/briefs/10826-PENDING-TEI-PATCHES-S1.md), PL166 archive p676, 300 dpi, clean; lacuna leader dots: plate `tunc... supersedeo` (3). Accepted at integration."
+        },
+        {
+            "work": "10826 Gausselmus(?) Epistola (PL 166)",
+            "col": "1337C",
+            "find": "gratia . . . sive",
+            "replace": "gratia . . . . sive",
+            "why": "Stint S1 (data/briefs/10826-PENDING-TEI-PATCHES-S1.md), PL166 archive p676, 300 dpi, clean; lacuna leader dots: plate `gratia....sive` (4). Accepted at integration."
+        },
+        {
+            "work": "10826 Gausselmus(?) Epistola (PL 166)",
+            "col": "1337C",
+            "find": "Et ne . . . . . . . a vestra",
+            "replace": "Et ne . . . . a vestra",
+            "why": "Stint S1 (data/briefs/10826-PENDING-TEI-PATCHES-S1.md), PL166 archive p676, 300 dpi, clean; lacuna leader dots: plate `Et ne.... a` (4). Accepted at integration."
+        },
+        {
+            "work": "10826 Gausselmus(?) Epistola (PL 166)",
+            "col": "1338A",
+            "find": "corpora . . . . . . tumulari",
+            "replace": "corpora . . . . tumulari",
+            "why": "Stint S1 (data/briefs/10826-PENDING-TEI-PATCHES-S1.md), PL166 archive p676, 300 dpi, clean; lacuna leader dots: plate `corpora.... tumulari` (4). Accepted at integration."
         }
     ]
 }

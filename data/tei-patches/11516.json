@@ -7,6 +7,27 @@
             "find": "<head>I. <hi>De Ervisio abbate S. Victoris, patrino",
             "replace": "<head type=\"book-title\">EPISTOLAE ERVISII ABBATIS</head>\n        <head>I. <hi>De Ervisio abbate S. Victoris, patrino",
             "why": "PLATE p711 foot (full width, under the end of Achard) + Google PA1381: the title EPISTOLAE ERVISII ABBATIS is missing from the TEI (RULING 4). Google prints a full stop after ABBATIS, the archive copy none; archive followed."
+        },
+        {
+            "work": "11516 Ervisius, Epistolae (PL 196)",
+            "col": "1385C",
+            "find": "arbitrabibimur",
+            "replace": "arbitrabimur",
+            "why": "Stint S1 (11516-PENDING-TEI-PATCHES-S1.md), archive p712-713, single witness, plate clean where the TEI is defective; plate `arbitrabimur impensum` (letter VII). Accepted at integration."
+        },
+        {
+            "work": "11516 Ervisius, Epistolae (PL 196)",
+            "col": "1384A",
+            "find": "E. S, Victoris",
+            "replace": "E. S. Victoris",
+            "why": "Stint S1 (11516-PENDING-TEI-PATCHES-S1.md), archive p712-713, single witness, plate clean where the TEI is defective; plate `E. S. Victoris` (letter IV salutation). Accepted at integration."
+        },
+        {
+            "work": "11516 Ervisius, Epistolae (PL 196)",
+            "col": "1386C",
+            "find": "apud ipsum decanum,",
+            "replace": "apud ipsum decanum.",
+            "why": "Stint S1 (11516-PENDING-TEI-PATCHES-S1.md), archive p712-713, single witness, plate clean where the TEI is defective; plate `apud ipsum decanum. Valete.` (end of letter IX). Accepted at integration; sentence boundary already stamped before Valete (English carries it)."
         }
     ]
 }

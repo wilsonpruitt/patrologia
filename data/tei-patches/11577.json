@@ -70,6 +70,118 @@
             "find": "exsufflantur.</hi> </item>\n        </p>",
             "replace": "exsufflantur.</hi> </item>\n</list>\n        </p>",
             "why": "RULING 5, step 5 of 5: the list of Lib IV capitula (1-26) is closed after item 26 (it was never closed in the TEI: items 5-26 stood outside any list)."
+        },
+        {
+            "work": "11577 Walter of St Victor, Excerpta contra IV labyrinthos (PL 199)",
+            "col": "1135D",
+            "find": "cum\nsub auctore",
+            "replace": "cum\nsuo auctore",
+            "why": "Stint S4 (11577-PENDING-TEI-PATCHES-S4.md), PL199 both copies (a 1855 = TEI copy-text, b 1860); plate `cum suo auctore damnamus` (b clean; a bloomed but suo). Accepted at integration."
+        },
+        {
+            "work": "11577 Walter of St Victor, Excerpta contra IV labyrinthos (PL 199)",
+            "col": "1138A",
+            "find": "aut\nommistione",
+            "replace": "aut\ncommistione",
+            "why": "Stint S4 (11577-PENDING-TEI-PATCHES-S4.md), PL199 both copies (a 1855 = TEI copy-text, b 1860); plate b `aut commistione creditur`. Accepted at integration."
+        },
+        {
+            "work": "11577 Walter of St Victor, Excerpta contra IV labyrinthos (PL 199)",
+            "col": "1138B",
+            "find": "possit eis discretio",
+            "replace": "possit esse discretio",
+            "why": "Stint S4 (11577-PENDING-TEI-PATCHES-S4.md), PL199 both copies (a 1855 = TEI copy-text, b 1860); both copies `in eis possit esse discretio`. Accepted at integration."
+        },
+        {
+            "work": "11577 Walter of St Victor, Excerpta contra IV labyrinthos (PL 199)",
+            "col": "1142D",
+            "find": "singulare coedi posse",
+            "replace": "singulare caedi posse",
+            "why": "Stint S4 (11577-PENDING-TEI-PATCHES-S4.md), PL199 both copies (a 1855 = TEI copy-text, b 1860); both copies `cædi` (oe for ae normalization slip). Accepted at integration."
+        },
+        {
+            "work": "11577 Walter of St Victor, Excerpta contra IV labyrinthos (PL 199)",
+            "col": "1143C",
+            "find": "fermentata in, panem unum",
+            "replace": "fermentata in panem unum",
+            "why": "Stint S4 (11577-PENDING-TEI-PATCHES-S4.md), PL199 both copies (a 1855 = TEI copy-text, b 1860); both copies, no comma. Accepted at integration."
+        },
+        {
+            "work": "11577 Walter of St Victor, Excerpta contra IV labyrinthos (PL 199)",
+            "col": "1132D",
+            "find": "suffraganeos hac bulla.</p>",
+            "replace": "suffraganeos hac bulla:</p>",
+            "why": "Stint S4 (11577-PENDING-TEI-PATCHES-S4.md), PL199 both copies (a 1855 = TEI copy-text, b 1860); b p583 `hac bulla :` (colon introducing the bull's text); a smudged, consistent. Accepted at integration (sentence boundary reported)."
+        },
+        {
+            "work": "11577 Walter of St Victor, Excerpta contra IV labyrinthos (PL 199)",
+            "col": "1145B",
+            "find": "mundatam dicit quoque\nmodo.",
+            "replace": "mundatam dicit quoquo\nmodo.",
+            "why": "Stint S5 (11577-PENDING-TEI-PATCHES-S5.md), PL199 both copies; capitula list Lib. III, both copies `quoquo modo`. Accepted at integration."
+        },
+        {
+            "work": "11577 Walter of St Victor, Excerpta contra IV labyrinthos (PL 199)",
+            "col": "1157C",
+            "find": "Evangelio\nabscribimus, uni",
+            "replace": "Evangelio\nadscribimus, uni",
+            "why": "Stint S5 (11577-PENDING-TEI-PATCHES-S5.md), PL199 both copies; both copies `adscribimus`. Accepted at integration. (S5's 1150D `vet` was withdrawn: press variant of copy a, crux only; not patched.)"
+        },
+        {
+            "work": "11577 Walter of St Victor, Excerpta contra IV labyrinthos (PL 199)",
+            "col": "1160D",
+            "find": "Petrus est\n<pb n=\"1160C\"/>\nhomo; vel,",
+            "replace": "Petrus est\n<pb n=\"1160D\"/>\nhomo; vel,",
+            "why": "Stint S6 (11577-PENDING-TEI-PATCHES-S6.md), PL199 both copies; the second 1160C pb is 1160D on the plate (a p599 marginal D beside `homo; vel, Christus et Petrus sunt homines`; confirmed by harmoniser H2). Anchor change, Latin and English together at integration."
+        },
+        {
+            "work": "11577 Walter of St Victor, Excerpta contra IV labyrinthos (PL 199)",
+            "col": "1161A",
+            "find": "<hi>? <note>(C. 2.)</note>\n          </hi>",
+            "replace": "<note>(C. 2.)</note>",
+            "why": "Stint S6 (11577-PENDING-TEI-PATCHES-S6.md), PL199 both copies; stray `?` in an italic before the locator; neither plate prints it. Accepted at integration."
+        },
+        {
+            "work": "11577 Walter of St Victor, Excerpta contra IV labyrinthos (PL 199)",
+            "col": "1161D",
+            "find": "Eadem ratione eum dissimiliter",
+            "replace": "Eadem ratione cum dissimiliter",
+            "why": "Stint S6 (11577-PENDING-TEI-PATCHES-S6.md), PL199 both copies; both copies `cum`. Accepted at integration."
+        },
+        {
+            "work": "11577 Walter of St Victor, Excerpta contra IV labyrinthos (PL 199)",
+            "col": "1163A",
+            "find": "<hi>mortuus est Christus est non est mortuus</hi>",
+            "replace": "<hi>mortuus est Christus et non est mortuus</hi>",
+            "why": "Stint S6 (11577-PENDING-TEI-PATCHES-S6.md), PL199 both copies; both copies `et`. Accepted at integration."
+        },
+        {
+            "work": "11577 Walter of St Victor, Excerpta contra IV labyrinthos (PL 199)",
+            "col": "1164C",
+            "find": "nec quidquam eum corpore",
+            "replace": "nec quidquam cum corpore",
+            "why": "Stint S6 (11577-PENDING-TEI-PATCHES-S6.md), PL199 both copies; both copies `cum`. Accepted at integration."
+        },
+        {
+            "work": "11577 Walter of St Victor, Excerpta contra IV labyrinthos (PL 199)",
+            "col": "1165A",
+            "find": "nec incorpore\nfuit",
+            "replace": "nec in corpore\nfuit",
+            "why": "Stint S6 (11577-PENDING-TEI-PATCHES-S6.md), PL199 both copies; a breaks `in | corpore` at the line end, b sets `in corpore`: fusion across the line break in the digitization. Accepted at integration."
+        },
+        {
+            "work": "11577 Walter of St Victor, Excerpta contra IV labyrinthos (PL 199)",
+            "col": "1170B",
+            "find": "minustissimorum",
+            "replace": "minutissimorum",
+            "why": "Stint S6 (11577-PENDING-TEI-PATCHES-S6.md), PL199 both copies; both copies `minutissimorum`. Accepted at integration."
+        },
+        {
+            "work": "11577 Walter of St Victor, Excerpta contra IV labyrinthos (PL 199)",
+            "col": "1170D",
+            "find": "substilius",
+            "replace": "subtilius",
+            "why": "Stint S6 (11577-PENDING-TEI-PATCHES-S6.md), PL199 both copies; both copies `subtilius`. Accepted at integration."
         }
     ]
 }

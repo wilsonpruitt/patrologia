@@ -36809,6 +36809,1493 @@
     }
    ]
   },
+  "11517": {
+   "series": "pl",
+   "volume": 196,
+   "scan": "raw/scans/pl196/patrologiaecurs104unkngoog.pdf (archive.org), 300 dpi, 600 dpi for single letters",
+   "page_map": "PDF page = (odd column + 41)/2; corners read first on every page: p710=1379/(1380 clipped), p711=(1381 clipped)/1382, p712=1383/(1384 clipped), p713=1385 (partly clipped)/1386, p714=1387/(1388 clipped)",
+   "second_witness": "Google Books PcYUAAAAQAAJ PA1379 + PA1381 only (raw/scans/pl196/google/); pp 712-714 single witness. The two copies are different printings (letter-level differences both ways on p711).",
+   "reads": [
+    {
+     "page": 710,
+     "cols": [
+      "1379",
+      "1380"
+     ],
+     "from": "1379A",
+     "to": "1380B",
+     "depth": "full",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "source": "archive p710 + Google PA1379",
+     "found": "corners 1379 / 1380 (R clipped; Google clean). Gilduin I-II collated; archive mortuus, est (Google = TEI), maximae / et ligionis (archive defects; Google = TEI). Foot: (28), (29) agree with TSV; (27) is the Epitaphium's."
+    },
+    {
+     "page": 711,
+     "cols": [
+      "1381",
+      "1382"
+     ],
+     "from": "1381A",
+     "to": "1382A",
+     "depth": "full",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "source": "archive p711 + Google PA1381",
+     "found": "Gilduin II end: archive ab / subscrisimus, Google ad / subscripsimus = TEI. No marker."
+    }
+   ]
+  },
+  "11513": {
+   "series": "pl",
+   "volume": 196,
+   "scan": "raw/scans/pl196/patrologiaecurs104unkngoog.pdf (archive.org), 300 dpi, 600 dpi for single letters",
+   "page_map": "PDF page = (odd column + 41)/2; corners read first on every page: p710=1379/(1380 clipped), p711=(1381 clipped)/1382, p712=1383/(1384 clipped), p713=1385 (partly clipped)/1386, p714=1387/(1388 clipped)",
+   "second_witness": "Google Books PcYUAAAAQAAJ PA1379 + PA1381 only (raw/scans/pl196/google/); pp 712-714 single witness. The two copies are different printings (letter-level differences both ways on p711).",
+   "reads": [
+    {
+     "page": 711,
+     "cols": [
+      "1381",
+      "1382"
+     ],
+     "from": "1381B",
+     "to": "1382D",
+     "depth": "full",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "source": "archive p711 + Google PA1381",
+     "found": "Achard I-II collated. 1382D: Google impedendatis (= TEI, non-word), archive impendatis (sound): printing difference, English follows impendatis, pending patch filed. Archive Bichardo (worn). Foot (30), (31) agree with TSV."
+    }
+   ]
+  },
+  "10826": {
+   "series": "pl",
+   "volume": 166,
+   "scan": "raw/scans/pl166/patrologiaecurs11goog.pdf (archive.org), 300 dpi",
+   "page_map": "PDF page = (odd column + 15)/2; corners read first: p675=1335/1336, p676=1337/1338 (all clean)",
+   "second_witness": "none on disk (Gallica ark:/12148/bpt6k56967414 not fetched)",
+   "reads": [
+    {
+     "page": 675,
+     "cols": [
+      "1335",
+      "1336"
+     ],
+     "from": "1335C",
+     "to": "1336C",
+     "depth": "full",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "found": "title block = patched TEI; text agrees. Foot (1): plate se reclusit, TSV se recluserit (PREP misread)."
+    },
+    {
+     "page": 676,
+     "cols": [
+      "1337",
+      "1338"
+     ],
+     "from": "1337A",
+     "to": "1338D",
+     "depth": "full",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "found": "plate crudeli (TEI coeli), coram (TEI eoram): TEI defects, patches filed; lacuna dot counts differ at 4 sites; plate lacui (TEI tacui) and no point before Verumtamen: single witness, TEI followed. [var:] at 1338A amabant (John 11:36 amabat) stands on this read. No foot note."
+    }
+   ]
+  },
+  "11516": {
+   "series": "pl",
+   "volume": 196,
+   "scan": "raw/scans/pl196/patrologiaecurs104unkngoog.pdf (archive.org), 300 dpi, 600 dpi for single letters",
+   "page_map": "PDF page = (odd column + 41)/2; corners read first on every page: p710=1379/(1380 clipped), p711=(1381 clipped)/1382, p712=1383/(1384 clipped), p713=1385 (partly clipped)/1386, p714=1387/(1388 clipped)",
+   "second_witness": "Google Books PcYUAAAAQAAJ PA1379 + PA1381 only (raw/scans/pl196/google/); pp 712-714 single witness. The two copies are different printings (letter-level differences both ways on p711).",
+   "reads": [
+    {
+     "page": 711,
+     "cols": [
+      "1381",
+      "1382"
+     ],
+     "from": "1381D",
+     "to": "1382D",
+     "depth": "full",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "source": "archive p711 + Google PA1381",
+     "found": "Ervisius title block and I start (1381D, 1382D) agree with TEI; no note for A4 on this page."
+    },
+    {
+     "page": 712,
+     "cols": [
+      "1383",
+      "1384"
+     ],
+     "from": "1383A",
+     "to": "1384D",
+     "depth": "full",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "source": "archive p712 (single witness)",
+     "found": "plate de Patris (TEI Pratis), Wirgoniensis x2 (TEI Wigorniensis), E. S. Victoris (TEI S,). Lower halves of both columns 1-bit blown out and R-col line ends clipped: TEI followed there. No foot note: checked zero."
+    },
+    {
+     "page": 713,
+     "cols": [
+      "1385",
+      "1386"
+     ],
+     "from": "1385A",
+     "to": "1386D",
+     "depth": "full",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "source": "archive p713 (single witness)",
+     "found": "plate arbitrabimur (TEI arbitrabibimur: TEI defect, patch filed); plate decanum. Valete (TEI comma). Foot (32) agrees with TSV."
+    },
+    {
+     "page": 714,
+     "cols": [
+      "1387",
+      "1388"
+     ],
+     "from": "1387A",
+     "to": "1388D",
+     "depth": "full",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "source": "archive p714 (single witness)",
+     "found": "plate delegantur (TEI detegantur), Latorum (TEI Latorem), quibusbam (TEI quibusdam): one letter, one witness, TEI followed, no marker. Verse lineation as TEI. R-col line ends clipped: TEI followed. No foot note: checked zero."
+    },
+    {
+     "page": 712,
+     "cols": [
+      "1383",
+      "1384"
+     ],
+     "from": "1383A",
+     "to": "1384D",
+     "depth": "spot",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "found": "Harmoniser H1 (letters), 200 dpi, re-read to test a [var:] marker site; inside the stint's own full read of this page, no range widened. Top of the left column (1383A): 'Benedictus Deus Israel' is mid-line and clean (Lc 1:68 [var:] stands); the blow-out is lower.",
+     "source": "archive p712 (H1 re-read, single witness)"
+    }
+   ]
+  },
+  "11518": {
+   "series": "pl",
+   "volume": 196,
+   "scan": "raw/scans/pl196/patrologiaecurs104unkngoog.pdf (archive.org), rendered pdftoppm -r 300 per page, 600 dpi for suspect spots and every clipped foot note, to the S2 scratchpad",
+   "page_map": "PDF page = (odd column + 41)/2. Corners read first on every page: p714 L=1387 (R corner outside the scan), p715 R=1390 (L clipped), p716 L=1391, p717 R=1394, p718 L=1395 (R under a black bar, '13..'), p719 L=1397 R=1398, p720 L=1399 (R under a black bar), p721 1401/1402, p722 L=1403 (R clipped). Map holds throughout.",
+   "second_witness": "NONE: Google PcYUAAAAQAAJ serves only PA1379/1381 (PREP.md). Single witness: no [sic:]/[var:] fired.",
+   "reads": [
+    {
+     "page": 714,
+     "cols": [
+      "1387",
+      "1388"
+     ],
+     "from": "1387D",
+     "to": "1388D",
+     "depth": "full",
+     "found": "corner 1387 read. Upper page is A4 (Ervisius X-XIII, not mine). Guarinus title + I head + salutation to *Ecclesiae*: agree with TEI; R line ends clipped (*Vitalis*, *legati*, *Victoris*, *Bituricensi*), TEI followed. No foot notes on the page (checked zero).",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "source": "archive p714 (single witness)"
+    },
+    {
+     "page": 715,
+     "cols": [
+      "1389",
+      "1390"
+     ],
+     "from": "1389A",
+     "to": "1390D",
+     "depth": "full",
+     "found": "corner 1390. L column loses ~6-7 chars at every line start (TEI followed). Text agrees with TEI. Foot (33) [one word lost, last letter only; foot numeral clipped] and (34) [Cis…sis; plate *Guillemus* vs TSV *Guillelmus*]. Keys (33),(34) in place.",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "source": "archive p715 (single witness)"
+    },
+    {
+     "page": 716,
+     "cols": [
+      "1391",
+      "1392"
+     ],
+     "from": "1391A",
+     "to": "1392D",
+     "depth": "full",
+     "found": "corner 1391. R column (VIII) loses ~8 chars at line ends. Plate *canonicos* (TEI *canonicas*: TEI error, patch); plate misprints *mano* (TEI mando), *Dominis* (TEI Dominicis), *lapsas* (TEI lapsus); no stop visible at *debemus Sed* (TEI has one; unresolved). Foot (35) [tome numeral illegible at 600 dpi], (36) [R edge clip; likely loss after *caput* not marked by PREP].",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "source": "archive p716 (single witness)"
+    },
+    {
+     "page": 717,
+     "cols": [
+      "1393",
+      "1394"
+     ],
+     "from": "1393A",
+     "to": "1394D",
+     "depth": "full",
+     "found": "corner 1394. L column line starts clipped (incl. *non omisimus*, *non modicum*: TEI followed). Plate full stop after *Dei gratia.* (= TEI). Plate misprint *vocis* (TEI vobis). Foot (37) [dia…us, …cotia], (38) [partial E: …Eugenio; tran…s], (39) complete.",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "source": "archive p717 (single witness)"
+    },
+    {
+     "page": 718,
+     "cols": [
+      "1395",
+      "1396"
+     ],
+     "from": "1395A",
+     "to": "1396D",
+     "depth": "full",
+     "found": "corner 1395. *non interve-|niamini* (= TEI), plate misprint *nimimo* (TEI minimo); plate omits commas at *melius et*, *maris et*, *dignatione pauperum* (TEI has them: patches); plate stop after *negotia (41).* (TEI none: patch). Foot (40),(41),(42) complete. Job XXXVIII, 11 locator agrees.",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "source": "archive p718 (single witness)"
+    },
+    {
+     "page": 719,
+     "cols": [
+      "1397",
+      "1398"
+     ],
+     "from": "1397A",
+     "to": "1398B",
+     "depth": "full",
+     "found": "corners 1397/1398. Plate *debuerunt* (TEI debuerant: patch); plate misprints *Regi* (TEI Regis), *sanntae*, *ineolumem*. Lower page = Oudin's Odo Notitia (not in the run). Foot (43),(44) complete; plate *Robertam*, *videntnr* in (44) (TSV normalised).",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "source": "archive p719 (single witness)"
+    }
+   ]
+  },
+  "11525": {
+   "series": "pl",
+   "volume": 196,
+   "scan": "[S2] raw/scans/pl196/patrologiaecurs104unkngoog.pdf (archive.org), rendered pdftoppm -r 300 per page, 600 dpi for suspect spots and every clipped foot note, to the S2 scratchpad | [S3] raw/scans/pl196/patrologiaecurs104unkngoog.pdf (archive.org), rendered pdftoppm -r 300 per page, 600 dpi for every suspect spot, to the S3 scratchpad",
+   "page_map": "[S2] PDF page = (odd column + 41)/2. Corners read first on every page: p714 L=1387 (R corner outside the scan), p715 R=1390 (L clipped), p716 L=1391, p717 R=1394, p718 L=1395 (R under a black bar, '13..'), p719 L=1397 R=1398, p720 L=1399 (R under a black bar), p721 1401/1402, p722 L=1403 (R clipped). Map holds throughout. | [S3] PDF page = (odd column + 41)/2. Corners read first on every page: p722 L=1403 (S2; R clipped), p723 R=1406 (L lost to the clip), p724 L=1407 (R lost), p725 R=1410 (L lost), p726 L=1411 (R lost), p727 R=1414 (smudged, legible; L lost), p728 L=1415 (R lost), p729 R=1418 (L lost to a heavy clip). Map holds throughout.",
+   "second_witness": "[S2] NONE: Google PcYUAAAAQAAJ serves only PA1379/1381 (PREP.md). Single witness: no [sic:]/[var:] fired. | [S3] NONE: Google PcYUAAAAQAAJ serves only PA1379/1381 (PREP.md). Single witness. S3 fired [var:] x4 and [sic:] x1 only where plate = TEI on a whole word or quoted clause (see cruces-S3.md; flagged for harmonisation with S2, which fired none).",
+   "reads": [
+    {
+     "page": 720,
+     "cols": [
+      "1399",
+      "1400"
+     ],
+     "from": "1399A",
+     "to": "1400D",
+     "depth": "full",
+     "found": "corner 1399. Upper page Notitia/epitaph (not the run). Title block: plate *Spteilegio* and *529).*; text agrees with TEI except plate misprints *promissimus*, *ceterior*, *et omnibus* (TEI promisimus, deterior, est). *necdum non* = TEI (600 dpi). No foot notes (checked zero).",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "source": "archive p720 (single witness)"
+    },
+    {
+     "page": 721,
+     "cols": [
+      "1401",
+      "1402"
+     ],
+     "from": "1401A",
+     "to": "1402D",
+     "depth": "full",
+     "found": "corners 1401/1402. Plate *violentia* (TEI violatio: patch); no stop after *conjunctum* (TEI has one: patch); misprints *divitans*, *obedieniia*. Act. IV, 31 (= TEI). No foot notes (checked zero).",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "source": "archive p721 (single witness)"
+    },
+    {
+     "page": 722,
+     "cols": [
+      "1403",
+      "1404"
+     ],
+     "from": "1403A",
+     "to": "1404B",
+     "depth": "full",
+     "found": "corner 1403. *cam*, *fatres* = TEI (Migne's misprints); plate *magnam* (TEI magnum), *decuit* (TEI docuit), commas *Quis, quaeso,* and stop *Antonius. Habes* and no semicolon *ista sunt* (TEI differs: patches). R column clipped ~8 chars per line (Non of *Non docuit* lost). 1404C-D (Ep III head onward) read but NOT collated: S3's range. No foot notes (checked zero).",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "source": "archive p722 (single witness)"
+    },
+    {
+     "page": 722,
+     "cols": [
+      "1404"
+     ],
+     "from": "1404B",
+     "to": "1404D",
+     "depth": "full",
+     "found": "right column. Head EPISTOLA III with NO stop (600; TEI has one: patch). Plate *aliud* (TEI *aliua*: patch); *quidam* (TEI quiddam, TEI followed); `suscepisti. continuo` point vs TEI comma (TEI followed). Prov. locators XVI,32 / XXI,28 swapped = TEI (Migne's). R line ends clipped. No foot notes (checked zero).",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "source": "archive p722 (single witness)"
+    },
+    {
+     "page": 723,
+     "cols": [
+      "1405",
+      "1406"
+     ],
+     "from": "1405A",
+     "to": "1406D",
+     "depth": "full",
+     "found": "corner 1406 (1405 lost to the L clip). `(Matth. vi, 2)` point (TEI `Matth,`: patch). Misprints *abcondit*, *sic et* (TEI est): TEI followed. *oscultant* = TEI. EPISTOLA IV. with stop. No foot notes (checked zero).",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "source": "archive p723 (single witness)"
+    },
+    {
+     "page": 724,
+     "cols": [
+      "1407",
+      "1408"
+     ],
+     "from": "1407A",
+     "to": "1408D",
+     "depth": "full",
+     "found": "corner 1407 (R lost). Plate *admonerem* (TEI *ac monerem*: patch). Misprints/points *proper*, *exolvitur*, `audit Si`, *Oportet ego* (TEI ergo), *qui a|[clip]laris*: TEI followed. Psal. XIV, 3 after Ps 14:1 = TEI. No foot notes (checked zero).",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "source": "archive p724 (single witness)"
+    },
+    {
+     "page": 725,
+     "cols": [
+      "1409",
+      "1410"
+     ],
+     "from": "1409A",
+     "to": "1410D",
+     "depth": "full",
+     "found": "corner 1410 (1409 lost to the L clip). EPISTOLA V. Plate *quia intus videt* (TEI qui: patch). *qui incassum* = TEI. (Eccle. I, 28) and *dolorem* = TEI at 600 ([var:] laborem). *commisit*, *forsitam*, `(II Cor I, 12)`: TEI followed. Foot = signature PATROL. CXCVI. / 45; no foot notes (checked zero).",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "source": "archive p725 (single witness)"
+    },
+    {
+     "page": 726,
+     "cols": [
+      "1411",
+      "1412"
+     ],
+     "from": "1411A",
+     "to": "1412D",
+     "depth": "full",
+     "found": "corner 1411 (R lost). EPISTOLA VI. Plate lacks *Debeo* (does not construe: TEI followed, no patch); plate *saecularibus suis* (TEI curis: patch); `cognosces.Recole` (patch). `viscitur)` closing round paren vs TEI [obliviscitur]: TEI kept, flagged. *concientiae*, *augustia*, *sibimeptipsi*, `optio.mallem`: TEI followed. No foot notes (checked zero).",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "source": "archive p726 (single witness)"
+    },
+    {
+     "page": 727,
+     "cols": [
+      "1413",
+      "1414"
+     ],
+     "from": "1413A",
+     "to": "1414D",
+     "depth": "full",
+     "found": "corner 1414 (smudged; 1413 lost to the L clip). *peribit* = TEI ([var:] transit). (Galat. V, 21) = TEI, not that verse. *constituteur*, (II Leg. xvi, 12), `impelleret, Cum`: TEI followed. (Hebr. x, 13) and *in manu* = TEI at 600. *omni augustia* = TEI. No foot notes (checked zero).",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "source": "archive p727 (single witness)"
+    },
+    {
+     "page": 728,
+     "cols": [
+      "1415",
+      "1416"
+     ],
+     "from": "1415A",
+     "to": "1416D",
+     "depth": "full",
+     "found": "corner 1415 (R lost). EPISTOLA VII. *Tentatio est* and *cor tuum* = TEI ([var:] Militia, animam). Plate lacks *bonas* (patch); plate *desiderare* (TEI considerare; does not construe: TEI followed, no patch); plate *si inserit* (TEI intorserit: patch). *ut in et intus* = TEI ([sic: in]). `ad priora, peccata` comma: TEI followed. No foot notes (checked zero).",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "source": "archive p728 (single witness)"
+    },
+    {
+     "page": 729,
+     "cols": [
+      "1417",
+      "1418"
+     ],
+     "from": "1417A",
+     "to": "1418B",
+     "depth": "full",
+     "found": "corner 1418 (1417 lost to a heavy L clip, 5-10 letters). `et [ad] Deum` square brackets = TEI. Text = TEI wherever legible. Plate prints band letters 1417D and 1418D that the TEI lacks (no text lost). Odo ends top half; 11515 Godefridus Notitia follows (not ours). No foot notes (checked zero).",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "source": "archive p729 (single witness)"
+    },
+    {
+     "page": 722,
+     "cols": [
+      "1403",
+      "1404"
+     ],
+     "from": "1403A",
+     "to": "1404D",
+     "depth": "spot",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "found": "Harmoniser H1 (letters), 200 dpi, re-read to test a [var:] marker site; inside the stint's own full read of this page, no range widened. Right column (1404D): 'Non veni facere volu-' clean, '-ntatem' lost at the line-end clip after the divergent words (Jo 5:30 [var:] stands).",
+     "source": "archive p722 (H1 re-read, single witness)"
+    },
+    {
+     "page": 727,
+     "cols": [
+      "1413",
+      "1414"
+     ],
+     "from": "1413A",
+     "to": "1414D",
+     "depth": "spot",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "found": "Harmoniser H1 (letters), 200 dpi, re-read to test a [var:] marker site; inside the stint's own full read of this page, no range widened. 1413D: the line start that would hold 'filium' is clipped (Heb 12:6 [var:] WITHHELD); 1414A 'si forte reddat mihi Dominus benedictionem' mid-line (2 Sam 16 [var:] stands); 1414C-D 'secundum Psalmi sententiam ... nec in fi-|liis' read.",
+     "source": "archive p727 (H1 re-read, single witness)"
+    }
+   ]
+  },
+  "11577": {
+   "series": "pl",
+   "volume": 199,
+   "scan": "raw/scans/pl199/patrologiaecurs145unkngoog.pdf",
+   "page_map": "PDF page = (odd column + 39) / 2",
+   "second_witness": {
+    "scan": "raw/scans/pl199/patrologiaecurs10unkngoog.pdf",
+    "page_map": "PDF page = (odd column + 35) / 2",
+    "reads": [
+     {
+      "page": 582,
+      "cols": [
+       "1129",
+       "1130"
+      ],
+      "from": "1129A",
+      "to": "1130D",
+      "depth": "full",
+      "date": "2026-12-14",
+      "corners_checked": true,
+      "found": "title, Bulaeus's source line, Lib. I head and capitula; a QUARTUOR / b QUATUOR, a Caesare / b Caesaro (press variants); no foot notes [copy b]"
+     },
+     {
+      "page": 583,
+      "cols": [
+       "1131",
+       "1132"
+      ],
+      "from": "1131A",
+      "to": "1132D",
+      "depth": "full",
+      "date": "2026-12-14",
+      "corners_checked": true,
+      "found": "Lib. I prologue and Lombard chapter (vel est. on both copies); 1130B guillemet count differs a/b (press variant); 1130B-C 'homo assumptus non est homo' on both ([cj:]); a 'allis' / b 'aliis'; ubicunque/ubicumque; Lib. II capitula begin col 1131 (Quod non re . . . . on both); no foot notes [copy b]"
+     },
+     {
+      "page": 584,
+      "cols": [
+       "1133",
+       "1134"
+      ],
+      "from": "1133A",
+      "to": "1134D",
+      "depth": "full",
+      "date": "2026-12-14",
+      "corners_checked": true,
+      "found": "Innocent II bull: 1132D 'hac bulla' + colon on b, a smudged (TEI period; patch candidate); 1133A S et H. (a) / S. et H. (b); 1133A 'Personae et personales' on both ([cj:]); 1133D disimilis (a) / dissimilis (b); no foot notes [copy b]"
+     },
+     {
+      "page": 585,
+      "cols": [
+       "1135",
+       "1136"
+      ],
+      "from": "1135A",
+      "to": "1136D",
+      "depth": "full",
+      "date": "2026-12-14",
+      "corners_checked": true,
+      "found": "1134A-B semeptipso (a) / semetipso (b); D ATHAN. / D. ATHAN.; 1135A (Joan. IV) on both (locator misprint for XIV); 1135D/1136A 'cum suo auctore' on both (TEI 'sub': patch); no foot notes [copy b]"
+     },
+     {
+      "page": 586,
+      "cols": [
+       "1137",
+       "1138"
+      ],
+      "from": "1137A",
+      "to": "1138D",
+      "depth": "full",
+      "date": "2026-12-14",
+      "corners_checked": true,
+      "found": "1136A 'tractatui' on both ([sic:]); 1137D (Matth. IV) as TEI; 1138A 'commistione' (b clear, a clipped at margin; TEI 'ommistione': patch); 'connivit' on both ([sic:]); 1138B 'possit esse discretio' on both (TEI 'eis': patch); no foot notes [copy b]"
+     },
+     {
+      "page": 587,
+      "cols": [
+       "1139",
+       "1140"
+      ],
+      "from": "1139A",
+      "to": "1140D",
+      "depth": "full",
+      "date": "2026-12-14",
+      "corners_checked": true,
+      "found": "1139A 'ex Maria.' (a) / comma (b); 1139B 'natura inviolabilis non est unita passibili' on both ([cj:]); Ephesus anathema as TEI; no foot notes [copy b]"
+     },
+     {
+      "page": 588,
+      "cols": [
+       "1141",
+       "1142"
+      ],
+      "from": "1141A",
+      "to": "1142D",
+      "depth": "full",
+      "date": "2026-12-14",
+      "corners_checked": true,
+      "found": "1140D Acts 17:21 as TEI; 1141C 'creabit' on both ([var:]); 1142A 'unu est' (a) / 'unus est' (b); 1142D 'cædi' on both (TEI coedi: patch); 'vosse' (both) and 'ver vartes' (a) where TEI has posse / per partes (plate defect, TEI clean, reported only); no foot notes [copy b]"
+     },
+     {
+      "page": 589,
+      "cols": [
+       "1143",
+       "1144"
+      ],
+      "from": "1143A",
+      "to": "1144D",
+      "depth": "full",
+      "date": "2026-12-14",
+      "corners_checked": true,
+      "found": "1143C 'in panem unum' on both (TEI stray comma: patch); 'novum, aeternum, antiquum, aeternum' on both ([d:]); 1143D 'apostolica decreto' on both; 1144B iniqius (a) / iniquius (b); chunk 0004 ends 1144D at foot of page; no foot notes [copy b]"
+     },
+     {
+      "page": 589,
+      "cols": [
+       "1143",
+       "1144"
+      ],
+      "from": "1143D",
+      "to": "1144D",
+      "depth": "full",
+      "date": "2026-12-14",
+      "corners_checked": true,
+      "found": "lower half: Lib III head and capitula 1-3; capitulum 3 'mandarunt'; no foot notes [copy b]"
+     },
+     {
+      "page": 590,
+      "cols": [
+       "1145",
+       "1146"
+      ],
+      "from": "1145A",
+      "to": "1146D",
+      "depth": "full",
+      "date": "2026-12-14",
+      "corners_checked": true,
+      "found": "1145B 'quoquo modo'; no « visible before CATHOLICA EXPOSITIO; 1145D 'homo vetus'; 1146D 'catholica est.'; no foot notes [copy b]"
+     },
+     {
+      "page": 591,
+      "cols": [
+       "1147",
+       "1148"
+      ],
+      "from": "1147A",
+      "to": "1148D",
+      "depth": "full",
+      "date": "2026-12-14",
+      "corners_checked": true,
+      "found": "1147B 'erga potuit'; 1147D 'Isaiam.', 'pariet' clean twice; 1148C 'uni hominis'; no foot notes [copy b]"
+     },
+     {
+      "page": 592,
+      "cols": [
+       "1149",
+       "1150"
+      ],
+      "from": "1149A",
+      "to": "1150D",
+      "depth": "full",
+      "date": "2026-12-14",
+      "corners_checked": true,
+      "found": "1149A 'desineret'; 1149D stops after (Joan. VIII) and (ibid.); 1150C 'Dei : Verbum'; 1150D 'vel extra' clean; no foot notes [copy b]"
+     },
+     {
+      "page": 593,
+      "cols": [
+       "1151",
+       "1152"
+      ],
+      "from": "1151A",
+      "to": "1152D",
+      "depth": "full",
+      "date": "2026-12-14",
+      "corners_checked": true,
+      "found": "1151B 'bonum et malum et malum bonum'; 1151C 'justa'; 1151D 'Scriptura', 'eo ipse quod'; 1152B ':'; 1152C '.'; no foot notes [copy b]"
+     },
+     {
+      "page": 594,
+      "cols": [
+       "1153",
+       "1154"
+      ],
+      "from": "1153A",
+      "to": "1154D",
+      "depth": "full",
+      "date": "2026-12-14",
+      "corners_checked": true,
+      "found": "1153A 'velut inimicum'; 1153C 'inconvenienta'; 1153D 'sacramento'; 1154C 'moriemini'; foot: signature 'PATROL. CXCIX.', gathering 37, no notes [copy b]"
+     },
+     {
+      "page": 595,
+      "cols": [
+       "1155",
+       "1156"
+      ],
+      "from": "1155A",
+      "to": "1156D",
+      "depth": "full",
+      "date": "2026-12-14",
+      "corners_checked": true,
+      "found": "corners 1155/1156 correct; 1155B 'eum omni animo'; verse lineation 'Primam' / 'Nec similem'; 1156A '(Math. II)'; 1156B 'transgressionis'; 1156D 'sanctificatos', 'pontificis'; no foot notes [copy b]"
+     },
+     {
+      "page": 596,
+      "cols": [
+       "1157",
+       "1158"
+      ],
+      "from": "1157A",
+      "to": "1158D",
+      "depth": "full",
+      "date": "2026-12-14",
+      "corners_checked": true,
+      "found": "1157C 'adscribimus'; 1157D 'factum ipsum Dei Verbum'; 1158B 'est (C. 14).'; 1158C 'caret dicere'; no foot notes [copy b]"
+     },
+     {
+      "page": 597,
+      "cols": [
+       "1159",
+       "1160"
+      ],
+      "from": "1159A",
+      "to": "1160B",
+      "depth": "full",
+      "date": "2026-12-14",
+      "corners_checked": true,
+      "found": "Lib III to 1159B and 1160A-B above the EX LIBRO QUARTO rule; 1160A 'penserunt', 'praepolleant' without comma; 1160B 'damnat. «'; no foot notes [copy b]"
+     },
+     {
+      "page": 597,
+      "cols": [
+       "1159",
+       "1160"
+      ],
+      "from": "1159A",
+      "to": "1160D",
+      "depth": "full",
+      "date": "2026-12-14",
+      "corners_checked": true,
+      "found": "cols 1159/1160: head 'EX LIBRO QUARTO' (no point); 'dialectirorum' (b misprint), 'illorum.', 'opprimuntur.', 'sententia,' (press variants); D set one line lower than a, beside 'dicunt, in quorum opinione'; no foot notes [copy b]"
+     },
+     {
+      "page": 598,
+      "cols": [
+       "1161",
+       "1162"
+      ],
+      "from": "1161A",
+      "to": "1162D",
+      "depth": "full",
+      "date": "2026-12-14",
+      "corners_checked": true,
+      "found": "cols 1161/1162: '(C. 2.) «' no '?'; 'natum est ex Virgine' (press variant); 'cum dissimiliter'; 'in libri. Praedicam,' (comma, press variant); no foot notes [copy b]"
+     },
+     {
+      "page": 599,
+      "cols": [
+       "1163",
+       "1164"
+      ],
+      "from": "1163A",
+      "to": "1164D",
+      "depth": "full",
+      "date": "2026-12-14",
+      "corners_checked": true,
+      "found": "cols 1163/1164: 'et non est mortuus'; 'collige,' and 'violentiam.' (press variants); 'Humanitatis'; 'cum corpore'; no foot notes [copy b]"
+     },
+     {
+      "page": 600,
+      "cols": [
+       "1165",
+       "1166"
+      ],
+      "from": "1165A",
+      "to": "1166D",
+      "depth": "full",
+      "date": "2026-12-14",
+      "corners_checked": true,
+      "found": "cols 1165/1166: 'in corpore'; 'fabularum.' (press variant); 'abuisse' (b misprint); 'Abae lardosanctus'; no foot notes [copy b]"
+     },
+     {
+      "page": 601,
+      "cols": [
+       "1167",
+       "1168"
+      ],
+      "from": "1167A",
+      "to": "1168D",
+      "depth": "full",
+      "date": "2026-12-14",
+      "corners_checked": true,
+      "found": "cols 1167/1168: 'angustiamini' x2, no comma after 'dilatatum est', no stop after 'a Deo', 'una persona non sicut, Petrus' (press variants); '[abs]'; no foot notes [copy b]"
+     },
+     {
+      "page": 602,
+      "cols": [
+       "1169",
+       "1170"
+      ],
+      "from": "1169A",
+      "to": "1170D",
+      "depth": "full",
+      "date": "2026-12-14",
+      "corners_checked": true,
+      "found": "cols 1169/1170: 'ad' without brackets (press variant); 'voluerint', 'habitum', 'minutissimorum', 'subtilius'; no foot notes [copy b]"
+     },
+     {
+      "page": 603,
+      "cols": [
+       "1171",
+       "1172"
+      ],
+      "from": "1171A",
+      "to": "1172B",
+      "depth": "full",
+      "date": "2026-12-14",
+      "corners_checked": true,
+      "found": "cols 1171/1172: no band letters printed; close of A8, then INDEX ALPHABETICUS; no foot notes [copy b]"
+     },
+     {
+      "page": 582,
+      "cols": [
+       "1129",
+       "1130"
+      ],
+      "from": "1129A",
+      "to": "1130D",
+      "depth": "spot",
+      "date": "2026-12-14",
+      "corners_checked": true,
+      "found": "Harmoniser H2 (A8), 300 dpi, corners first, marker words located by OCR then cropped; re-read of the [sic:]/[cj:]/[var:] columns on this page; inside the stint's own full read of the page, no range widened. Copy b (1860).",
+      "source": "10unk p582 (H2 re-read)"
+     },
+     {
+      "page": 584,
+      "cols": [
+       "1133",
+       "1134"
+      ],
+      "from": "1133A",
+      "to": "1134D",
+      "depth": "spot",
+      "date": "2026-12-14",
+      "corners_checked": true,
+      "found": "Harmoniser H2 (A8), 300 dpi, corners first, marker words located by OCR then cropped; re-read of the [sic:]/[cj:]/[var:] columns on this page; inside the stint's own full read of the page, no range widened. Copy b (1860).",
+      "source": "10unk p584 (H2 re-read)"
+     },
+     {
+      "page": 585,
+      "cols": [
+       "1135",
+       "1136"
+      ],
+      "from": "1135A",
+      "to": "1136D",
+      "depth": "spot",
+      "date": "2026-12-14",
+      "corners_checked": true,
+      "found": "Harmoniser H2 (A8), 300 dpi, corners first, marker words located by OCR then cropped; re-read of the [sic:]/[cj:]/[var:] columns on this page; inside the stint's own full read of the page, no range widened. Copy b (1860).",
+      "source": "10unk p585 (H2 re-read)"
+     },
+     {
+      "page": 586,
+      "cols": [
+       "1137",
+       "1138"
+      ],
+      "from": "1137A",
+      "to": "1138D",
+      "depth": "spot",
+      "date": "2026-12-14",
+      "corners_checked": true,
+      "found": "Harmoniser H2 (A8), 300 dpi, corners first, marker words located by OCR then cropped; re-read of the [sic:]/[cj:]/[var:] columns on this page; inside the stint's own full read of the page, no range widened. Copy b (1860).",
+      "source": "10unk p586 (H2 re-read)"
+     },
+     {
+      "page": 587,
+      "cols": [
+       "1139",
+       "1140"
+      ],
+      "from": "1139A",
+      "to": "1140D",
+      "depth": "spot",
+      "date": "2026-12-14",
+      "corners_checked": true,
+      "found": "Harmoniser H2 (A8), 300 dpi, corners first, marker words located by OCR then cropped; re-read of the [sic:]/[cj:]/[var:] columns on this page; inside the stint's own full read of the page, no range widened. Copy b (1860).",
+      "source": "10unk p587 (H2 re-read)"
+     },
+     {
+      "page": 591,
+      "cols": [
+       "1147",
+       "1148"
+      ],
+      "from": "1147A",
+      "to": "1148D",
+      "depth": "spot",
+      "date": "2026-12-14",
+      "corners_checked": true,
+      "found": "Harmoniser H2 (A8), 300 dpi, corners first, marker words located by OCR then cropped; re-read of the [sic:]/[cj:]/[var:] columns on this page; inside the stint's own full read of the page, no range widened. Copy b (1860).",
+      "source": "10unk p591 (H2 re-read)"
+     },
+     {
+      "page": 592,
+      "cols": [
+       "1149",
+       "1150"
+      ],
+      "from": "1149A",
+      "to": "1150D",
+      "depth": "spot",
+      "date": "2026-12-14",
+      "corners_checked": true,
+      "found": "Harmoniser H2 (A8), 300 dpi, corners first, marker words located by OCR then cropped; re-read of the [sic:]/[cj:]/[var:] columns on this page; inside the stint's own full read of the page, no range widened. Copy b (1860).",
+      "source": "10unk p592 (H2 re-read)"
+     },
+     {
+      "page": 593,
+      "cols": [
+       "1151",
+       "1152"
+      ],
+      "from": "1151A",
+      "to": "1152D",
+      "depth": "spot",
+      "date": "2026-12-14",
+      "corners_checked": true,
+      "found": "Harmoniser H2 (A8), 300 dpi, corners first, marker words located by OCR then cropped; re-read of the [sic:]/[cj:]/[var:] columns on this page; inside the stint's own full read of the page, no range widened. Copy b (1860).",
+      "source": "10unk p593 (H2 re-read)"
+     },
+     {
+      "page": 596,
+      "cols": [
+       "1157",
+       "1158"
+      ],
+      "from": "1157A",
+      "to": "1158D",
+      "depth": "spot",
+      "date": "2026-12-14",
+      "corners_checked": true,
+      "found": "Harmoniser H2 (A8), 300 dpi, corners first, marker words located by OCR then cropped; re-read of the [sic:]/[cj:]/[var:] columns on this page; inside the stint's own full read of the page, no range widened. Copy b (1860).",
+      "source": "10unk p596 (H2 re-read)"
+     },
+     {
+      "page": 597,
+      "cols": [
+       "1159",
+       "1160"
+      ],
+      "from": "1159A",
+      "to": "1160D",
+      "depth": "spot",
+      "date": "2026-12-14",
+      "corners_checked": true,
+      "found": "Harmoniser H2 (A8), 300 dpi, corners first, marker words located by OCR then cropped; re-read of the [sic:]/[cj:]/[var:] columns on this page; inside the stint's own full read of the page, no range widened. Copy b (1860).",
+      "source": "10unk p597 (H2 re-read)"
+     },
+     {
+      "page": 598,
+      "cols": [
+       "1161",
+       "1162"
+      ],
+      "from": "1161A",
+      "to": "1162D",
+      "depth": "spot",
+      "date": "2026-12-14",
+      "corners_checked": true,
+      "found": "Harmoniser H2 (A8), 300 dpi, corners first, marker words located by OCR then cropped; re-read of the [sic:]/[cj:]/[var:] columns on this page; inside the stint's own full read of the page, no range widened. Copy b (1860).",
+      "source": "10unk p598 (H2 re-read)"
+     },
+     {
+      "page": 599,
+      "cols": [
+       "1163",
+       "1164"
+      ],
+      "from": "1163A",
+      "to": "1164D",
+      "depth": "spot",
+      "date": "2026-12-14",
+      "corners_checked": true,
+      "found": "Harmoniser H2 (A8), 300 dpi, corners first, marker words located by OCR then cropped; re-read of the [sic:]/[cj:]/[var:] columns on this page; inside the stint's own full read of the page, no range widened. Copy b (1860).",
+      "source": "10unk p599 (H2 re-read)"
+     },
+     {
+      "page": 600,
+      "cols": [
+       "1165",
+       "1166"
+      ],
+      "from": "1165A",
+      "to": "1166D",
+      "depth": "spot",
+      "date": "2026-12-14",
+      "corners_checked": true,
+      "found": "Harmoniser H2 (A8), 300 dpi, corners first, marker words located by OCR then cropped; re-read of the [sic:]/[cj:]/[var:] columns on this page; inside the stint's own full read of the page, no range widened. Copy b (1860).",
+      "source": "10unk p600 (H2 re-read)"
+     },
+     {
+      "page": 602,
+      "cols": [
+       "1169",
+       "1170"
+      ],
+      "from": "1169A",
+      "to": "1170D",
+      "depth": "spot",
+      "date": "2026-12-14",
+      "corners_checked": true,
+      "found": "Harmoniser H2 (A8), 300 dpi, corners first, marker words located by OCR then cropped; re-read of the [sic:]/[cj:]/[var:] columns on this page; inside the stint's own full read of the page, no range widened. Copy b (1860).",
+      "source": "10unk p602 (H2 re-read)"
+     }
+    ]
+   },
+   "reads": [
+    {
+     "page": 584,
+     "cols": [
+      "1129",
+      "1130"
+     ],
+     "from": "1129A",
+     "to": "1130D",
+     "depth": "full",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "found": "title, Bulaeus's source line, Lib. I head and capitula; a QUARTUOR / b QUATUOR, a Caesare / b Caesaro (press variants); no foot notes [copy a]"
+    },
+    {
+     "page": 585,
+     "cols": [
+      "1131",
+      "1132"
+     ],
+     "from": "1131A",
+     "to": "1132D",
+     "depth": "full",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "found": "Lib. I prologue and Lombard chapter (vel est. on both copies); 1130B guillemet count differs a/b (press variant); 1130B-C 'homo assumptus non est homo' on both ([cj:]); a 'allis' / b 'aliis'; ubicunque/ubicumque; Lib. II capitula begin col 1131 (Quod non re . . . . on both); no foot notes [copy a]"
+    },
+    {
+     "page": 586,
+     "cols": [
+      "1133",
+      "1134"
+     ],
+     "from": "1133A",
+     "to": "1134D",
+     "depth": "full",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "found": "Innocent II bull: 1132D 'hac bulla' + colon on b, a smudged (TEI period; patch candidate); 1133A S et H. (a) / S. et H. (b); 1133A 'Personae et personales' on both ([cj:]); 1133D disimilis (a) / dissimilis (b); no foot notes [copy a]"
+    },
+    {
+     "page": 587,
+     "cols": [
+      "1135",
+      "1136"
+     ],
+     "from": "1135A",
+     "to": "1136D",
+     "depth": "full",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "found": "1134A-B semeptipso (a) / semetipso (b); D ATHAN. / D. ATHAN.; 1135A (Joan. IV) on both (locator misprint for XIV); 1135D/1136A 'cum suo auctore' on both (TEI 'sub': patch); no foot notes [copy a]"
+    },
+    {
+     "page": 588,
+     "cols": [
+      "1137",
+      "1138"
+     ],
+     "from": "1137A",
+     "to": "1138D",
+     "depth": "full",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "found": "1136A 'tractatui' on both ([sic:]); 1137D (Matth. IV) as TEI; 1138A 'commistione' (b clear, a clipped at margin; TEI 'ommistione': patch); 'connivit' on both ([sic:]); 1138B 'possit esse discretio' on both (TEI 'eis': patch); no foot notes [copy a]"
+    },
+    {
+     "page": 589,
+     "cols": [
+      "1139",
+      "1140"
+     ],
+     "from": "1139A",
+     "to": "1140D",
+     "depth": "full",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "found": "1139A 'ex Maria.' (a) / comma (b); 1139B 'natura inviolabilis non est unita passibili' on both ([cj:]); Ephesus anathema as TEI; no foot notes [copy a]"
+    },
+    {
+     "page": 590,
+     "cols": [
+      "1141",
+      "1142"
+     ],
+     "from": "1141A",
+     "to": "1142D",
+     "depth": "full",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "found": "1140D Acts 17:21 as TEI; 1141C 'creabit' on both ([var:]); 1142A 'unu est' (a) / 'unus est' (b); 1142D 'cædi' on both (TEI coedi: patch); 'vosse' (both) and 'ver vartes' (a) where TEI has posse / per partes (plate defect, TEI clean, reported only); no foot notes [copy a]"
+    },
+    {
+     "page": 591,
+     "cols": [
+      "1143",
+      "1144"
+     ],
+     "from": "1143A",
+     "to": "1144D",
+     "depth": "full",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "found": "1143C 'in panem unum' on both (TEI stray comma: patch); 'novum, aeternum, antiquum, aeternum' on both ([d:]); 1143D 'apostolica decreto' on both; 1144B iniqius (a) / iniquius (b); chunk 0004 ends 1144D at foot of page; no foot notes [copy a]"
+    },
+    {
+     "page": 591,
+     "cols": [
+      "1143",
+      "1144"
+     ],
+     "from": "1143D",
+     "to": "1144D",
+     "depth": "full",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "found": "lower half read by S5 (upper half S4's): EX LIBRO TERTIO head + capitula 1 (L) and 2-3 (R); capitulum 3 'mandarun' (600-dpi zoom: a really prints mandarun = TEI; b mandarunt: press variant); no foot notes [copy a]"
+    },
+    {
+     "page": 592,
+     "cols": [
+      "1145",
+      "1146"
+     ],
+     "from": "1145A",
+     "to": "1146D",
+     "depth": "full",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "found": "capitula 4-15; 1145B cap. 13 'quoquo modo' (TEI quoque: patch); « before CATHOLICA EXPOSITIO (b shows none: press variant); 1145D 'omnis homo vetus' (both; Lombard reads verus, not marked); 1146B 'compositam ea divinitate' (both); 1146D 'catholica est' no stop (b 'est.'); no foot notes [copy a]"
+    },
+    {
+     "page": 593,
+     "cols": [
+      "1147",
+      "1148"
+     ],
+     "from": "1147A",
+     "to": "1148D",
+     "depth": "full",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "found": "1147B 'erga potuit' (both: [sic:]); 1147D 'Isaiam :' (b 'Isaiam.'); 1147D second 'pariet' prints with no descender, reads 'variet' (b and TEI pariet: plate defect of copy a only, reported); (Num. XXXIII) as printed for Num 23:19; 1148C 'uni hominis' (both: [sic:]); no foot notes [copy a]"
+    },
+    {
+     "page": 594,
+     "cols": [
+      "1149",
+      "1150"
+     ],
+     "from": "1149A",
+     "to": "1150D",
+     "depth": "full",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "found": "1149A 'desineret' (both: [sic:]); 1149C 'uti non esse' (both); 1149D (Joan. VIII) and (ibid.) without stop (b with stop); 1150A 'Flius' (bloom; TEI Filius); 1150B DCXXX; 1150C 'Dei : Verbum' (both); 1150D 'vet extra' (600-dpi zoom: t-form, = TEI; b 'vel': press variant, no patch); no foot notes [copy a]"
+    },
+    {
+     "page": 595,
+     "cols": [
+      "1151",
+      "1152"
+     ],
+     "from": "1151A",
+     "to": "1152D",
+     "depth": "full",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "found": "1151A 'in nulla naturam differentias' (both); 1151B Isa 5:20 'bonum et malum et malum bonum' (both: [var:]); 1151C 'juxta' (b 'justa'); 1151D 'Scritura' (= TEI; b 'Scriptura': press variant); 1151D 'eo ipse quod' (both: [sic:]); 1152B '(Ephes. I);' (b ':'); 1152C 'disputationem,' (b '.'); no foot notes [copy a]"
+    },
+    {
+     "page": 596,
+     "cols": [
+      "1153",
+      "1154"
+     ],
+     "from": "1153A",
+     "to": "1154D",
+     "depth": "full",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "found": "1153A 'velut inimicum sibi' (both); 1153C 'inconvenientia' (b 'inconvenienta'); 1153D 'non solum sacramenta' (b 'sacramento'); 1154C 'moriemimi' (= TEI; b 'moriemini': press variant); foot carries signature 'PATROL. CXCIX.' and gathering number 37, no notes [copy a]"
+    },
+    {
+     "page": 597,
+     "cols": [
+      "1155",
+      "1156"
+     ],
+     "from": "1155A",
+     "to": "1156D",
+     "depth": "full",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "found": "right corner prints '1155' for 1156 (misprint; b prints 1156); 1155B 'eum omni animo' (both; Bernard reads anno); 1155D verse 'Primam' / 'Nec similem ...' lineation (both); 1156A '(Matth. II)' (b 'Math.'); 1156B 'trangressionis' (= TEI; b 'transgressionis'); 1156D 'santificatos' (= TEI; b 'sanctificatos'), 'Pontificis' (b 'pontificis'); no foot notes [copy a]"
+    },
+    {
+     "page": 598,
+     "cols": [
+      "1157",
+      "1158"
+     ],
+     "from": "1157A",
+     "to": "1158D",
+     "depth": "full",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "found": "1157C 'adscribimus' (both; TEI abscribimus: patch); 1157D 'dicit factum ipsum Dei Verbum' (both: [cj:], Cyril's anathema has non ipsum); 1158B 'anathema est. (C. 14.)' (= TEI; b 'est (C. 14).'); 1158C 'caret dicere' (both: [sic:]); no foot notes [copy a]"
+    },
+    {
+     "page": 599,
+     "cols": [
+      "1159",
+      "1160"
+     ],
+     "from": "1159A",
+     "to": "1160B",
+     "depth": "full",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "found": "Lib III ends 1159B (L) and resumes 1160A-B (R) above the full-width EX LIBRO QUARTO. rule; 1160A 'penserunt' (both: [sic:]; Augustine senserunt); 'praepolleant,' (b no comma); 1160B 'damnat. »' (b sets a reversed «); below the rule is S6's; no foot notes [copy a]"
+    },
+    {
+     "page": 599,
+     "cols": [
+      "1159",
+      "1160"
+     ],
+     "from": "1159A",
+     "to": "1160D",
+     "depth": "full",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "found": "cols 1159/1160: EX LIBRO QUARTO. head (a with point), Bulaeus's 'decem et octo' against 26 capitula printed in TEI order; band C beside item 4, D beside item 12 (= TEI); second TEI [1160C] is 1160D on the plate (D in gutter beside 'homo; vel, Christus et Petrus sunt homines. Alii'); press variants vs b in items 9, 10, 20, 26; no foot notes [copy a]"
+    },
+    {
+     "page": 600,
+     "cols": [
+      "1161",
+      "1162"
+     ],
+     "from": "1161A",
+     "to": "1162D",
+     "depth": "full",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "found": "cols 1161/1162: plate '(C. 2.) «' with no '?' (TEI stray '*?'); 1161B 'natum ex est' (= TEI, b differs); 1161D plate 'cum dissimiliter' (TEI 'eum'); 1161D 'in libri. Praedicam.' ([sic: *libri*]); no foot notes [copy a]"
+    },
+    {
+     "page": 601,
+     "cols": [
+      "1163",
+      "1164"
+     ],
+     "from": "1163A",
+     "to": "1164D",
+     "depth": "full",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "found": "cols 1163/1164: 1163A plate 'et non est mortuus' (TEI 'est non est'); plate dashes at 1163C; 1164A 'Humanitatis' ([sic:]); 1164C plate 'cum corpore' (TEI 'eum'); no foot notes [copy a]"
+    },
+    {
+     "page": 602,
+     "cols": [
+      "1165",
+      "1166"
+     ],
+     "from": "1165A",
+     "to": "1166D",
+     "depth": "full",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "found": "cols 1165/1166: 1165A 'in | corpore' at line end (TEI 'incorpore'); 1166C 'Abae lardosanctus' ([sic:]); no foot notes [copy a]"
+    },
+    {
+     "page": 603,
+     "cols": [
+      "1167",
+      "1168"
+     ],
+     "from": "1167A",
+     "to": "1168D",
+     "depth": "full",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "found": "cols 1167/1168: 'augustiamini' x2 (= TEI; b 'angustiamini'), '[abs]' Migne's bracket; no foot notes [copy a]"
+    },
+    {
+     "page": 604,
+     "cols": [
+      "1169",
+      "1170"
+     ],
+     "from": "1169A",
+     "to": "1170D",
+     "depth": "full",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "found": "cols 1169/1170: '[ad]' Migne's bracket; 1170A 'voluerint' (cj: Jerome 'noluerint') and 'habitum' (Jerome 'halitum'); 1170B 'minutissimorum' (TEI 'minustissimorum'); 1170D 'subtilius' (TEI 'substilius'); no foot notes [copy a]"
+    },
+    {
+     "page": 605,
+     "cols": [
+      "1171",
+      "1172"
+     ],
+     "from": "1171A",
+     "to": "1172B",
+     "depth": "full",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "found": "cols 1171/1172: no band letters printed on either column; close of A8 at 1172A-B, then INDEX ALPHABETICUS (not 11577); no foot notes [copy a]"
+    },
+    {
+     "page": 584,
+     "cols": [
+      "1129",
+      "1130"
+     ],
+     "from": "1129A",
+     "to": "1130D",
+     "depth": "spot",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "found": "Harmoniser H2 (A8), 300 dpi, corners first, marker words located by OCR then cropped; re-read of the [sic:]/[cj:]/[var:] columns on this page; inside the stint's own full read of the page, no range widened. Copy a (1855).",
+     "source": "145unk p584 (H2 re-read)"
+    },
+    {
+     "page": 586,
+     "cols": [
+      "1133",
+      "1134"
+     ],
+     "from": "1133A",
+     "to": "1134D",
+     "depth": "spot",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "found": "Harmoniser H2 (A8), 300 dpi, corners first, marker words located by OCR then cropped; re-read of the [sic:]/[cj:]/[var:] columns on this page; inside the stint's own full read of the page, no range widened. Copy a (1855).",
+     "source": "145unk p586 (H2 re-read)"
+    },
+    {
+     "page": 587,
+     "cols": [
+      "1135",
+      "1136"
+     ],
+     "from": "1135A",
+     "to": "1136D",
+     "depth": "spot",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "found": "Harmoniser H2 (A8), 300 dpi, corners first, marker words located by OCR then cropped; re-read of the [sic:]/[cj:]/[var:] columns on this page; inside the stint's own full read of the page, no range widened. Copy a (1855).",
+     "source": "145unk p587 (H2 re-read)"
+    },
+    {
+     "page": 588,
+     "cols": [
+      "1137",
+      "1138"
+     ],
+     "from": "1137A",
+     "to": "1138D",
+     "depth": "spot",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "found": "Harmoniser H2 (A8), 300 dpi, corners first, marker words located by OCR then cropped; re-read of the [sic:]/[cj:]/[var:] columns on this page; inside the stint's own full read of the page, no range widened. Copy a (1855).",
+     "source": "145unk p588 (H2 re-read)"
+    },
+    {
+     "page": 589,
+     "cols": [
+      "1139",
+      "1140"
+     ],
+     "from": "1139A",
+     "to": "1140D",
+     "depth": "spot",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "found": "Harmoniser H2 (A8), 300 dpi, corners first, marker words located by OCR then cropped; re-read of the [sic:]/[cj:]/[var:] columns on this page; inside the stint's own full read of the page, no range widened. Copy a (1855).",
+     "source": "145unk p589 (H2 re-read)"
+    },
+    {
+     "page": 593,
+     "cols": [
+      "1147",
+      "1148"
+     ],
+     "from": "1147A",
+     "to": "1148D",
+     "depth": "spot",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "found": "Harmoniser H2 (A8), 300 dpi, corners first, marker words located by OCR then cropped; re-read of the [sic:]/[cj:]/[var:] columns on this page; inside the stint's own full read of the page, no range widened. Copy a (1855).",
+     "source": "145unk p593 (H2 re-read)"
+    },
+    {
+     "page": 594,
+     "cols": [
+      "1149",
+      "1150"
+     ],
+     "from": "1149A",
+     "to": "1150D",
+     "depth": "spot",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "found": "Harmoniser H2 (A8), 300 dpi, corners first, marker words located by OCR then cropped; re-read of the [sic:]/[cj:]/[var:] columns on this page; inside the stint's own full read of the page, no range widened. Copy a (1855).",
+     "source": "145unk p594 (H2 re-read)"
+    },
+    {
+     "page": 595,
+     "cols": [
+      "1151",
+      "1152"
+     ],
+     "from": "1151A",
+     "to": "1152D",
+     "depth": "spot",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "found": "Harmoniser H2 (A8), 300 dpi, corners first, marker words located by OCR then cropped; re-read of the [sic:]/[cj:]/[var:] columns on this page; inside the stint's own full read of the page, no range widened. Copy a (1855).",
+     "source": "145unk p595 (H2 re-read)"
+    },
+    {
+     "page": 598,
+     "cols": [
+      "1157",
+      "1158"
+     ],
+     "from": "1157A",
+     "to": "1158D",
+     "depth": "spot",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "found": "Harmoniser H2 (A8), 300 dpi, corners first, marker words located by OCR then cropped; re-read of the [sic:]/[cj:]/[var:] columns on this page; inside the stint's own full read of the page, no range widened. Copy a (1855).",
+     "source": "145unk p598 (H2 re-read)"
+    },
+    {
+     "page": 599,
+     "cols": [
+      "1159",
+      "1160"
+     ],
+     "from": "1159A",
+     "to": "1160D",
+     "depth": "spot",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "found": "Harmoniser H2 (A8), 300 dpi, corners first, marker words located by OCR then cropped; re-read of the [sic:]/[cj:]/[var:] columns on this page; inside the stint's own full read of the page, no range widened. Copy a (1855).",
+     "source": "145unk p599 (H2 re-read)"
+    },
+    {
+     "page": 600,
+     "cols": [
+      "1161",
+      "1162"
+     ],
+     "from": "1161A",
+     "to": "1162D",
+     "depth": "spot",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "found": "Harmoniser H2 (A8), 300 dpi, corners first, marker words located by OCR then cropped; re-read of the [sic:]/[cj:]/[var:] columns on this page; inside the stint's own full read of the page, no range widened. Copy a (1855).",
+     "source": "145unk p600 (H2 re-read)"
+    },
+    {
+     "page": 601,
+     "cols": [
+      "1163",
+      "1164"
+     ],
+     "from": "1163A",
+     "to": "1164D",
+     "depth": "spot",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "found": "Harmoniser H2 (A8), 300 dpi, corners first, marker words located by OCR then cropped; re-read of the [sic:]/[cj:]/[var:] columns on this page; inside the stint's own full read of the page, no range widened. Copy a (1855).",
+     "source": "145unk p601 (H2 re-read)"
+    },
+    {
+     "page": 602,
+     "cols": [
+      "1165",
+      "1166"
+     ],
+     "from": "1165A",
+     "to": "1166D",
+     "depth": "spot",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "found": "Harmoniser H2 (A8), 300 dpi, corners first, marker words located by OCR then cropped; re-read of the [sic:]/[cj:]/[var:] columns on this page; inside the stint's own full read of the page, no range widened. Copy a (1855).",
+     "source": "145unk p602 (H2 re-read)"
+    },
+    {
+     "page": 604,
+     "cols": [
+      "1169",
+      "1170"
+     ],
+     "from": "1169A",
+     "to": "1170D",
+     "depth": "spot",
+     "date": "2026-12-14",
+     "corners_checked": true,
+     "found": "Harmoniser H2 (A8), 300 dpi, corners first, marker words located by OCR then cropped; re-read of the [sic:]/[cj:]/[var:] columns on this page; inside the stint's own full read of the page, no range widened. Copy a (1855).",
+     "source": "145unk p604 (H2 re-read)"
+    }
+   ]
+  },
   "9185": {
   "series": "pl",
   "volume": 122,
