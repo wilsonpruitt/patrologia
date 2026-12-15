@@ -79,7 +79,8 @@ Conventions used throughout (not repeated per item):
 - **XII 29–64** are new. Points: the plate's colons at 29, 38, 41, 42, 49 weighed (LS5); full stops at 46 and 58 weighed as a
   comma / dropped (the sentence runs on: *Quo unitur … In quo …*; *Intuitu solius gratiæ. Sic prævidit*); 62 *deliciis.*
   dropped (the clause closes at *Electorum*). No point added inside any line (35 *Omnis ævi sexus simul una* is rendered
-  "Of every age and sex at once she alone" for that reason).
+  "Of every age and sex at once she being one" for that reason; "she alone" until the blind fix, which restores *una* = "one"
+  as in row 33, LS4).
 - **XII 30** *Ut luna, sol fulget spectabilis*: "As the moon, as a sun she shines conspicuous" ("as" before *sol* is grammar,
   the plate's comma marks the parallel).
 - **XII 37** ⚑ plate ***Jordana*** (u0, cur, ours; T3 at 600 dpi), **s262 *Jordanis*** (p824, right col.), lemma *Jordanis*.
@@ -212,8 +213,9 @@ Conventions used throughout (not repeated per item):
 - **XVII 24** ⚑ plate ***Præsidiis invidia***, **s262 *Præsidis*** (p832), TEI *Praesidis*: plate-only misprint; "The governor's envy".
 - **XVII 35** ⚑ plate ***Si pro posse nocuit***, **s262 *Sic*** (p832), TEI *Sic*; the plate's own XVII:35 lemma prints *Sic*: plate-only
   misprint; "So".
-- **XVII 37–38** *Quia suos aluit / Christi providentia.*: "Because his own were nourished by / The providence of Christ." (passive to
-  keep the subject at the row's end).
+- **XVII 37–38** *Quia suos aluit / Christi providentia.*: "Because the providence of Christ / Nourished his own." (rows exchanged
+  inside the stanza, LS1; the earlier passive "Because his own were nourished by / The providence of Christ" bound "his own" to
+  the persecutor of the rows before, where *suos* is Christ's: blind fix).
 - **XVII 40–41** *Juniorem reservat supplicio / Præses acerbiori.*: *Præses* moves up one row ("The younger the governor reserves for a
   punishment / More bitter.").
 - **XVII 43** *Vincentius, conscendit*: the comma between subject and verb is dropped (LS5 permits).
@@ -232,7 +234,9 @@ Conventions used throughout (not repeated per item):
   "Sing a triumphal melody", crux only, no marker. ⚑ *Triumphante* was a PREP PATCH (T5) from the TEI's original
   *Triumphale*, REVERTED at integration: the Latin twin reads *Triumphale*. (*Triumphante* barely construes, as an ablative
   absolute with Paul understood from line 4; *Triumphale* agrees with *melos*.)
-- **XVIII 21–24**: *Mutat virus in pigmentum / Unda salutifera.*: "Changes poison into balm / The saving wave." (subject left in its row).
+- **XVIII 21–24**: *Mutat virus in pigmentum / Unda salutifera.*: "Changes poison into spice / The saving wave." (subject left in its
+  row). *pigmentum* "spice" as in XXV 16 and Clichtove's definition there (XXV:15 *confectio ex diversis speciebus aromaticis*;
+  "balm" until the blind fix, LS12).
 - **XVIII 28–33**: the Latin twin runs six lines without a stanza break (*serie.* / *Verbum crucis*), and so does the English. On the
   plate line 31 *Verbum crucis protestatur :* is set flush with the continuation lines rather than indented as a stanza opening
   (u0 p760; s262 p833 indents it). Plate layout only; nothing.
@@ -612,3 +616,22 @@ Collated against `sources/vulgate/clementine-flat.txt`.
 | emeritus | his service done | XVII 58, XVII:58 |
 | vas electionis | vessel of election | XVIII:25 |
 | segregare | set apart | XVIII 37, XVIII:37 (Acts 13:2 *Segregate* "Separate", the Douay word) |
+
+## BLIND FIXES (fixer F1, 2026-12-15; reports `data/briefs/VICA7-BLIND-READ-{A,B,C}.md`, record `translate/victorine-a7/BLIND-FIXES-F1.md`)
+
+- **XII 35** see VERSE (XII 29–64): *una* "one" restored (LS4).
+- **XV:27 / XV:58 stanza counts** (reader C thought the 17th and the 21st/22nd could not all fit): they do. s262 (p829) indents
+  *Ex ipsius tumba*, *Quae infirmos*, *Nos, qui sumus*, *Gloriose Nicolae*, *Ipsam nobis* as verse openings; on that division the
+  oil from the tomb is the 17th verse, *Nos, qui sumus in hoc mundo* opens the 19th (the petition for the haven), *Ipsam nobis
+  unctionem* is the 21st and *Quae sanavit* opens the 22nd, which is every count Clichtove gives. No defect; carried as numbers.
+- **XV:58** eye-skip (S1-1): **s262 read at the plate** (p829 = cols 1471/1472, corners read; 300 dpi, the word at 600): s262
+  prints *Quamvis enim qui pronomen ad antecedens Domino posset referri, non tamen tantæ significantiæ est oratio* (the *n* of
+  *non* ink-filled, *ta-|men* across the line). The English's "not" is s262's *non*; it stands.
+- **XVI:19** ⚑ ***longe patentibus suam ostendit virtutem*** in the plate (the `[cl:]` row) **and s262** (p830, read at 300 dpi):
+  Migne's type in both printings. *patentibus* is a real form with no slot (nothing for a dative/ablative plural to agree with);
+  *patentius*, "more openly", is the sense (*quam in viris* follows). R5 would fire `[cj:]`; under N1 rendered by sense ("far
+  more openly"), no marker. ⚑ **Ruling N1: no marker inside an `[nt:]`. Translated by sense; this entry is the record** (the
+  silent repair had no crux until the blind fix).
+- **XVIII 38–39** *Mundi vincit sapientes / Dei sapientia.*: "The wise of the world overcomes / The wisdom of God." → **"The wise of
+  the world are overcome by / The wisdom of God."** The active English let "the wise" read as the subject (7a, agency); the
+  passive keeps every word on its row.

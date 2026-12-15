@@ -16,7 +16,7 @@
 - The `[nt:]` opens with the lemma as the English verse row (LS9), with no key.
 - Clichtove's locators are carried as printed, e.g. `(*Psal.* LXXXIII)`, `(*Joan.* II)`, `(*Psal.* 35)` (Pattern 4). A wrong locator is kept and cruxed here.
 - « » are carried 1:1 with the Latin twin (Pattern 6). Clichtove's unbalanced parentheses are kept: XXXIV:18 `(*Psal.* X)` leaves the outer parenthesis open; XXXVI:8-9 `(Virg. *Æneid.* l. IV, 569. /` is never closed.
-- Latin verse quoted by Clichtove (Horace, Virgil) stays in italic Latin with an English gloss in " ", slashes kept. Variant readings of Adam's own text that Clichtove cites (XXXIII:1, XXXIII:39, XXXIV:41) also stay in italic Latin, glossed where they are more than a word. Liturgical texts (the Introit at XXIX:18, the Martin office at XXXV:19 and :45) are translated, kept in italics where the Latin italicises them.
+- Latin verse quoted by Clichtove (Horace, Virgil) stays in italic Latin, slashes kept, **unglossed** (blind fix F2, 2026-12-15: our glosses removed, LS6 spirit). Variant readings of Adam's own text that Clichtove cites (XXXIII:1, XXXIII:39, XXXIV:41) also stay in italic Latin, glossed where they are more than a word. Liturgical texts (the Introit at XXIX:18, the Martin office at XXXV:19 and :45) are translated, kept in italics where the Latin italicises them.
 - A plate misprint inside a note that s262 corrects is translated as s262 reads, crux only (class 1 by analogy).
 - ⚑ **No marker is nested inside an `[nt:]` (N1).** Markers owed inside notes are listed under NOTES.
 - The only marker fired in the English is `[sic: *Nestra*]` (XXXVI 66, verse).
@@ -43,7 +43,7 @@
 - **28** MISPRINTS: plate *Quam*, s262 p853 *Quem*: class 1. TEI *Quem* stands: "Whom he formed, man." Crux only.
 - **47** *Quatuor describunt isti;*: the semicolon falls between verb and object (*Quadriformes actus Christi*), so it is dropped (LS5).
 - **53** "Born a man he is declared," keeps the row's words in English order.
-- **57–60** *his* ×3 is "by these" each time (LS4): "Paradise is watered by these: … By these it abounds, by these it is glad / The four rivers."
+- **57–60** *his* ×3 is "by these" each time (LS4): "Paradise is watered by these: … By these it abounds, by these it is glad / By the four rivers." (*Quatuor fluminibus* is the ablative in apposition to *his*: blind fix F2, "By" restored.)
 - **63** ⚑ **plate *Ut saporem fontis vivi.* with a full stop** (u0 p781, cur p779, zoomed); s262 p854 and TEI have no point. Plate clean and construes: **class 3**, patch row B1 (new, missed by T7). The point falls between object and verb (*Ministrent*), so the English carries none.
 - **69** *Horum fonte debriatis*: dative plural participle, "For those made drunk at their fountain".
 
@@ -105,14 +105,14 @@
 ### XXXVI (chunk 0017)
 - **7–9** *Per quem plebs Alexandrina, / Feminae non feminina / Stupuit ingenia.*: "Through whom the Alexandrian people, / At a woman's not womanish / Wits was astounded."
 - **13–15** *mores* ×2 is "ways" (LS4).
-- **37–39** *Quinquaginta sapientes / Mutos reddit et silentes / Virginis facundia.*: "Fifty wise men / Mute renders and silent / The eloquence of the virgin."
+- **37–39** *Quinquaginta sapientes / Mutos reddit et silentes / Virginis facundia.*: "Fifty wise men / Renders mute and silent / The eloquence of the virgin." (blind fix F2: plain order inside the row, LS2.)
 - **49–51** *Torta superat tortorem, / Superat imperatorem / Feminae constantia,*: "The tortured overcomes the torturer, / Overcomes the emperor / The constancy of the woman,".
 - **52** ⚑ *Quia caedit cruentator*: *cædit* in u0 p788 and in **s262 p861** (both zoomed). It is a real word and construes ("strikes"): "Because the bloodletter strikes,". *cedit* ("yields") would give an easier sense, but both printings set *cædit*, and nothing marks the type as wrong. No marker, recorded for a reviewer.
 - **55** *capite punitur*: "she is punished capitally".
 - **64** *ungentum*: patched to the plate at prep (RULING T8-3). It construes as a medieval spelling: "A good ointment"; s262 has *unguentum*. No marker.
 - **66** ⚑ **`[sic: *Nestra*]`**: all four copies (u0 p789 read at this stint; T8 read s262 at 800 dpi). It is a non-word, Migne's type in both printings, and the column has been read. Sense rendered: "She heals our [sic: *Nestra*] vices." **The only marker in the English of S4.**
 - **67** *Gaudens ipsa videat.* (prep patch, plate point): the point falls between verb and object (*gaudia*, 68), so it is dropped.
-- **69–70** *Et futura praebeat, / Quae dedit praesentia.*: "And may she bestow the future, / Which she gave as present." (following Clichtove's XXXVI:67 gloss *quae praesentia indulsit*).
+- **69–70** *Et futura praebeat, / Quae dedit praesentia.*: "And may she bestow the future, / She who gave the present." (blind fix F2: *Quae* is Catherine, *praesentia* the present joys, as Clichtove's XXXVI:67 gloss *gaudia, quae praesentia indulsit in hac die … laeta, festa et jucunda* shows; his note is rendered "she who granted the present ones on this day".)
 
 ## INTRODUCTIONS
 - **XXIX intro** ⚑ **plate (u0 p779, cur p777) *et quam unaquaeque suum habeat responsum*, omitting *ad*.** s262 p852 *et ad quam* = TEI. Class 1 (new, not in MISPRINTS.tsv): TEI stands, rendered "and to which each has its answer". Crux only. *sextum.* (prep patch) confirmed on the plate.
@@ -302,3 +302,16 @@ Grepped in `sources/pl/tei/` (5,276 files).
 - *mores* "ways" (XXXVI 15, 17).
 - Names: Michael, Dionysius, Rusticus, Eleutherius, Domitian, Sisinnius, Luke, Mark, Matthew, John, Martin, Severinus, Ambrose, Sulpicius (verse *Sulpitius*; intro *Sulpicio Severo*), Catherine, Maxentius, Heraclius, **Chosroe** (as printed), Constantine, Baptist of Mantua / "the Mantuan", Lutetia, Paris.
 - No clash with ANCHOR.en.md found.
+
+## BLIND FIXES (F2, 2026-12-15; `translate/victorine-a7/BLIND-FIXES-F2.md`)
+
+- **XXXII:32** *propemodum vera dixerunt, nempe Mercurii nomine, dæmon intelligitur*: "said what was almost true: namely, by the name of Mercury a
+  demon is understood" (was "namely that", which made Clichtove's gloss the content of what the poets said).
+- **XXXII:68** Horace, Virgil ×2 and **XXXVI:8-9** Virgil: our English glosses removed (none in the Latin). The glosses of Adam's variant readings
+  (XXXIII:1, XXXIII:39, XXXIV:41) are kept: ⚑ for a ruling.
+- **XXXIII:46** *equos in eis varios*: "dappled horses" (was "horses of various colours": no noun added; *varius* of a horse is dappled).
+- **XXXIV intro** ⚑ *Laudamus omnes, inclyta Bartholomaei merita* … *prius expositam*: the incipit of XXVI is *Laudemus omnes inclyta* (verse
+  XXVI 1; XXVII intro cites it *Laudemus*). *Laudamus* and *expositam* (for *expositae*) are on the plate (u0 p785) **and in s262 p858** (both read
+  by F2, corners 1525/1526): Clichtove's or Migne's, both printings. A real word in a cited incipit, carried in Latin as printed; crux only.
+- **XXXIV:41** *in vicesimo primo versu: Nos ad sanctorum gloriam*: checked (reader C B9 "fits no division"): it is the **21st stanza** of XXXIV as
+  the plate divides it (twelve couplets, four quatrains, then couplets 17–21). Clichtove's count is right; nothing to log against him.

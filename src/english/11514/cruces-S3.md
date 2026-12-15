@@ -21,7 +21,7 @@
 - The `[nt:]` opens with the lemma as the English verse row (LS9), with no key.
 - Clichtove's locators are carried as printed, e.g. `(*Judic.* IV)`, `(*Mala.* XXXII)` (Pattern 4). A locator wrong on the plate is kept as printed and cruxed below.
 - « » are carried 1:1 with the Latin twin (Pattern 6), including his unbalanced ones (XX:30 closes with «; XXIII:42, XXIV:31, XXIV:42, XXIV:53, XXIV:59, XXV:15, XXVII:41 and XXVIII:11 leave a quotation open; XX:82 the same).
-- Latin verse quoted by Clichtove (Virgil, Ovid, Martial) is kept in italic Latin with an English gloss in " ". The hymn *Crux fidelis* (XX:71) is translated, kept in italics with its slashes.
+- Latin verse quoted by Clichtove (Virgil, Ovid, Martial) is kept in italic Latin, **unglossed** (blind fix F2, 2026-12-15: the stint's English glosses were ours and are removed, LS6 spirit; Clichtove glosses none of them). Variant readings of Adam's own lines that he cites keep their gloss (see BLIND FIXES). The hymn *Crux fidelis* (XX:71) is translated, kept in italics with its slashes.
 - A plate misprint inside a note that s262 corrects is translated as s262 reads (class 1 by analogy), crux only. Where Latin forms are cited as words, they are also given as s262 prints them (XXI:63 *hic et hæc*, XXII:1 *dominos*, XXIV:15 *surgat*).
 - ⚑ **No marker is nested inside an `[nt:]`.** See "Markers owed inside [nt:]" under NOTES.
 
@@ -107,7 +107,7 @@
 - **XXIV 5–7**: *Accusatus non negavit / Sed pulsatus resultavit*: "Accused he did not deny / But struck he resounded". No commas, because the plate has none.
 - **XXIV 13** *Tandem sonum dat sonorum*: "At length gives a sonorous sound".
 - **XXIV 28** *Hos in Christo coacervat*: no point on the plate, none in the English ("These in Christ he heaps up / His fight Christ keeps").
-- **XXIV 31–33** *ut in poenis quid impurum / Fide tractet dubia*: "So that in pains anything impure / He should handle with doubtful faith."
+- **XXIV 31–33** *Nescit sancti nox obscurum: / Ut in poenis quid impurum / Fide tractet dubia*: "The night of the saint knows no darkness, / Such that in pains anything impure / He should handle with doubtful faith." (blind fix F2: the *ut*-clause is the consecutive under *nescit*; the earlier "So that" after a colon read as an affirmed result. The plate's colon is weighted as a comma, LS5. Clichtove's source, *Mea nox obscurum non habet*, confirms the negative. Negations 1 = 1.)
 - **XXIV 57** *Velut testem solidatum*: *testem* is *testis*, "witness" (the martyr), not *testa*: "Like a witness made solid".
 - **XXIV 71** *Parum sapis*: "Little dost thou savour". This keeps the *sapis / sinapis* sense of taste, but the pun is not manufactured (LS4).
 - **XXIV 79** *laute nimis*: "exceedingly splendid".
@@ -123,7 +123,7 @@
 - **XXV 81** "Amen." stands as its own row ⟦p82⟧ with no ⟦s2⟧, as the Latin twin has it.
 
 ### XXVI (chunk 0012)
-- **XXVI 15–16**: *Nec fallere, nec laedere, / Nec laesis potest parcere*: three negations kept.
+- **XXVI 15–16**: *Nec fallere, nec laedere, / Nec laesis potest parcere*: "Neither can he deceive, nor harm, / Nor spare the harmed." Three negations kept. The infinitives hang on *potest* in their own stanza, not on *permisit* in the stanza before (blind fix F2; "can" moves up one row; the XXVI:16 lemma is the row, "Nor spare the harmed").
 - **XXVI 50** *Astiagen*: "Astyages" (see TERMS).
 - **XXVI 51–52** *Athletam jam emeritum / Poscentes ad interitum*: "The athlete now discharged / Demanding for his death."
 - **Numeral:** XXVI 55 (*Sic triumphavit*) reads **35** on u0 and cur (1.0 zoom: a round-topped 3 against the flat 5 of "50" two rows up). It is a numeral misprint with no text effect. s262 is unsettled at 300 dpi.
@@ -179,7 +179,7 @@
 | XXIII:10 | lemma *Itidem saga* (T6-3) | *Iidem saga* | lemma as the verse row, "The same, hangings who are curtains" |
 | XXIII:58-59 | *superstionum* | *superstitionum* | "superstitions" |
 | XXIV:9 | lemma *dictilibus* | *ductilibus* | "ductile" |
-| XXIV:15 | *surat*, *tertia declinationis*, *abblativum*, *ujus* | *surgat*, *tertiæ*, *ablativum*, *hujus* | as s262 |
+| XXIV:15 | *surat*, *tertia declinationis*, *abblativum*, *ujus*, *id tormentorum acerbitate* | *surgat*, *tertiæ*, *ablativum*, *hujus*, *in tormentorum* (p845, read by F2) | as s262 ("set in the bitterness of torments") |
 | XXIV:31 | *Nemo ascendit lucernam* | *accendit* | "No man lights a lamp" |
 | XXIV:42 | *Beatii Pauli* | *Beati* | "blessed Paul" |
 | XXIV:53 | *ei invenit*, *holaucausti* | *et invenit*, *holocausti* | "and found", "holocaust" |
@@ -464,4 +464,35 @@ Recurring Latin → English as used in 0009–0013. ⚑ = clash with GLOSSARY.md
 - Locator errors are kept as printed and cruxed: XIX:31 *Judic. IV*; XIX:34 *Num. XXVII*; XXI:27 *Mala. XXXII*; XXII:1 *Joan. XI*; XXVII:15 *Psal. LXXXIV*, *Psal. XLVIII*; XXVIII:22 *cap. II*.
 - ⚑ for the coordinator: one style for the whole work.
 
-⚑ **Quotation marks.** ANCHOR uses " ". S3 uses « » 1:1 with the twin (Pattern 6). Where Clichtove quotes unmarked, no marks are added. English glosses of quoted Latin verse use " ".
+⚑ **Quotation marks.** ANCHOR uses " ". S3 uses « » 1:1 with the twin (Pattern 6). Where Clichtove quotes unmarked, no marks are added. Quoted Latin verse carries no English gloss (F2); " " remain only on the glosses of Adam's variant readings and single words.
+
+## BLIND FIXES (F2, 2026-12-15; `translate/victorine-a7/BLIND-FIXES-F2.md`)
+
+- **XXI 27 (row ⟦p28⟧) *Quod aetate praematura*** "That at an age past its time": **kept** against reader A's "untimely". *praematurus* here is the
+  intensive *prae-* ("over-ripe, far advanced"), not "premature": Clichtove's own XXI:27 note reads the line as old age (Abraham
+  *centenarius*, Sarah *nonagenaria*, *ex infecundis etiam parentibus*), and the verse goes on *infecunda / Diu* and *Contra carnis …
+  jura*. English "untimely" means "too early" and would put the opposite sense on the page.
+- **XXII 67–68** *Crucifigi se testatur / In hoc Christus iterum*: "Christ bears witness that crucified / In him he is again." *Christus* is the
+  subject of *testatur* (the *Quo vadis* of the XXII:67 note); it comes up one row. The lemma is its own words: "He bears witness that he is
+  crucified."
+- **XXIII 60–62** *Fatui, doctrinae*: "those of doctrine" kept (ellipsis of *remediis*, parallel to *Vitae remediis*); a dative *doctrinae*
+  ("the fools resist doctrine") is possible and is not taken: the parallel with row 60 decides.
+- **XXIV ⟦p174⟧** *Contemplanda bona Christi*: gerundive, "The good things of Christ to be contemplated:" (was the active participle
+  "Contemplating").
+- **XXIV:53** *in multis bene disponentur*: "in many they shall be well ordered" (was Douay's "well rewarded", which is not the printed verb).
+- **XXV:15** *pigmentum* stays "spice" (coordinator, 2026-12-15: F1 conformed 0008 to "spice" to match this note, where Clichtove defines
+  it). Reader B #33 settled that way. ⚑ The note's *aromata, pigmenta* reads "spices, aromatics", so the English gives *pigmenta* as "aromatics"
+  inside a note that otherwise renders it "spice": left as is, for the coordinator.
+- **XXV:58-59** *Cur igitur … non habitavit Spiritus sanctus*: indicative kept, "did not the Holy Spirit also dwell in her" (was "should not … have
+  dwelt"). Negation 1 = 1.
+- **XXVI ⟦p104–105⟧** *Quanta fit ejus tortio, / Berith patet indicio*: "How great his torture is, / Is plain by Berith's disclosure." *patet* is
+  intransitive (was "Berith makes plain").
+- **XXVI:29** *Deum suum quem hactenus coluerant*: "their god whom they had hitherto worshipped": the demon they had served, not the true God.
+- **XXVIII:19** *nulla vitia molliter dissimulasse, aut tacita dimisisse, vel … reprehendisse*: "or rather rebuked" (was "or else", which let
+  the "no" be carried onto the rebuke). Negation 1 = 1.
+- **Glosses removed** after quoted Latin verse (no gloss in the Latin): XIX:2 Virgil ×2; XXI:63 Virgil, Ovid; XXII:1 Virgil ×2; XXIII:78 Virgil;
+  XXIV:15 Martial, Virgil; XXIV:42 Virgil; XXVIII:11 the line Clichtove gives to Ovid. Kept: the glosses of Adam's variant readings (XXII:53
+  *Hic a Petro petra dictus*, XXVIII:11 *Nullus martyr huic secundus*), of single words (*delectat*, *lyram citharamque*) and of the prose
+  incipit at XXV:8 (which carries the N1 sense rendering *golden*). ⚑ for a ruling: whether variant readings lose theirs too.
+- **XX:71** the hymn *Crux fidelis* stays translated (reader B #32): Clichtove cites it as liturgy for its sense, like the Introit and the Martin
+  office in S4, not as a classical line cited for a word.

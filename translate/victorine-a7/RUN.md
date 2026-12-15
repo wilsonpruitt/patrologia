@@ -196,3 +196,13 @@ plate defect, recorded, no action.
   (0009–0017) launched, `BLIND-FIXES-BRIEF.md`.
   ⚑ For Wilson after ship: N1 means a corrected misprint INSIDE a Clichtove note shows no marker on the page (the evidence is on the
   cruces page). Showing it needs nested-marker support in ~12 corpus-wide parsers: a separate, small engineering job.
+- 2026-12-15: **F1 DONE** (0000–0008 + 11328): FIXED 11 (VI:1 subject/object; V:25 pleonastic *ne*; IX 39–40 "of the gift"; XVII 37–38;
+  XVIII 38 agency; III 10 *luctum*; XII 35; …), REJECTED 7, LOGGED 16. s262 read: II:34 *nullæ*, XV:58 *non tamen* — both English
+  negations stand. 0002 negations 14→13 (the ruled V:25 *ne*). Coordinator: dropped the doubled ⟦s1⟧ at 0005 ⟦p16⟧ (the Latin has one);
+  *pigmentum* "spice" in both 0008 and 0012 (F2 told); XII 35 "she being one" accepted.
+- 2026-12-15: **F2 DONE** (0009–0017): FIXED 17 (XXIV 31–33 scope under *nescit*; XXVI 15–16; XXII 67–68 *Christus* subject; XXVI:29
+  "their god"; XXXVI 69–70; 15 glosses of ours after classical verse removed), REJECTED 7 (*aetate praematura* "past its time" stands:
+  Clichtove reads old age; crux), LOGGED 31. New cruces XXIV:15 *id* (plate-only), XXXIV intro *Laudamus* (both). Negations equal; three
+  chunks −1 each = a gloss of ours removed. Rulings: **F2-1** glosses on Adam's variant readings and on words discussed as words STAY
+  (the note's argument needs them; the rule was about verse quotations). **F2-2** XXV:15 *aromata, pigmenta* → "aromatics, spices"
+  (coordinator, to match *pigmentum* "spice"). F1+F2 reads (7) merged into plate-reads.json by insertion (98 lines, 0 deletions); gate OK.

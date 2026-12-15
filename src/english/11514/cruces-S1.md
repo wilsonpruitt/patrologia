@@ -98,7 +98,8 @@ Abbreviations: "plate" = u0 = cur = ours (one printing); "s262" = the corrected 
 - **VII 4** *Dætis* (plate) / s262 *Lætis* (p815) = TEI: plate-only, crux only. **VII 17** *Arædam* (plate, with a raised stray
   mark) / s262 *Prædam* = TEI: plate-only.
 - **VII 1–2** flush (T2-4): carried as the Latin. **VII 54** *Amen.* at its own indent: kept as its own row.
-- **VII 2–4** *Lux succedit tenebris / Morti resurrectio*: "Light succeeds the darkness / Resurrection to death." **VII 8–10**
+- **VII 2–4** *Lux succedit tenebris / Morti resurrectio*: "Light succeeds the darkness / Resurrection succeeds death." (the gapped
+  *succedit* is repeated, as *fert* at III 28–30; "Resurrection to death" read as resurrection unto death: blind fix) **VII 8–10**
   *fugat* understood in 9–10: "Newness the oldness, / Consolation the mourning."
 - **VII 16–17** *Hostis qui nos circuit: / Praedam Christus eruit.*: genitive *hostis* depends on *praedam*: "Of the foe who goes
   about us: / Christ has rescued the prey." (*circuit* as 1 Pt 5:8, "goeth about").
@@ -219,7 +220,7 @@ Abbreviations: "plate" = u0 = cur = ours (one printing); "s262" = the corrected 
   "threshing-floor". **III:41** *vere lucis* (s262 *veræ*), "true light". **III:45** *carum* (s262 *earum*); *suavis. et* (s262
   comma).
 - **IV:22** *hiberum* (s262 *hibernum*); *amissise* (s262 *amisisse*). IV:22's tail is on p739, read.
-- **V:25** lemma *noslri* (s262 *nostri*); "forbade Abraham that he should not sacrifice" keeps the *ne*. **V:59** *reduxft*
+- **V:25** lemma *noslri* (s262 *nostri*); *prohibuit … ne immolaret* "forbade Abraham to sacrifice" (the pleonastic *ne* after a verb of forbidding takes no English "not": blind-fix ruling, see BLIND FIXES). **V:59** *reduxft*
   (*reduxit*). **V:74** *venicntes*, *sepulerum* (*venientes*, *sepulcrum*); lemma *Mane, novum mane lætum* (s262 *Mane novum,
   mane lætum*).
 - **VI:5** *Christum surrexit* (s262 *Christus*); *singularisque* (s262 *singularique*). **VI:21** *dilituerant* (s262
@@ -387,3 +388,28 @@ divergences that would carry one are recorded here with their plate evidence. Al
 | *Paracletus*; *paraclisis*; *consolator* | Paraclete; paraclisis; Consoler | |
 | *distrahere* | sell away | II, IX 52–53 |
 | *jubilaeus* | jubilee | |
+
+## BLIND FIXES (fixer F1, 2026-12-15; reports `data/briefs/VICA7-BLIND-READ-{A,B,C}.md`, record `translate/victorine-a7/BLIND-FIXES-F1.md`)
+
+- **III 10** *Eva luctum: vitae fructum*: "Eve mourning" → **"Eve grief: the fruit of life"**. *luctum* is the noun, object of the
+  gapped *edidit* (Eve brought forth grief, the Virgin the fruit of life); "mourning" read it as a participle parallel to *gaudens*.
+- **III:25** Num 17:8 *germinasset virga Aaron in domo Levi*: "for the house of Levi" (the Douay wording) → "in the house of Levi"
+  (as printed).
+- **III 54** *fomentum* "nourishment": kept. The triad *Lux … unguentum … fomentum* (54–56) answers the nut's three gifts
+  *unctionem, Lumen et aedulium* (46–47), so *fomentum* is the food of the triad; the word bears "nourishment" in medieval Latin
+  (*fovere*), and Clichtove's III:45 *nutrimentum* confirms the construal (LS7) rather than supplying the word.
+- **V:25** *prohibuit Abrahæ ne immolaret filium suum*: "forbade Abraham that he should not sacrifice" → **"forbade Abraham to
+  sacrifice his son"**. Coordinator's ruling (BLIND-FIXES-BRIEF): the pleonastic *ne* after a verb of forbidding takes no English
+  "not"; the doubled negative read as an order to sacrifice (7a protects the sense, not the token). Negation count of the note
+  drops by one by that ruling.
+- **VI:1** *quæ Sabbatum proxime consequitur, imo potius quam Sabbatum septimo loco sequitur*: "nay rather which follows the
+  Sabbath in the seventh place" → **"nay rather, which the Sabbath follows in the seventh place"**. *quam* is the accusative
+  relative (antecedent *dies*), *Sabbatum* the subject: Sunday is first, the Sabbath seventh after it, as the next sentence says.
+- **VII 3** see VERSE (VII 2–4).
+- **IX 39–40** *Et perfectae libertatis / Dignos reddat munere.*: "And of perfect liberty / May it make us worthy by the gift." →
+  **"And of the gift of perfect liberty / May it make us worthy."** *dignus* takes the ablative of the thing deserved, so *munere*
+  (with its genitive *perfectae libertatis*) is what we are made worthy of; "the gift" moves up one row inside the stanza (LS1).
+  The rival construal (*dignos* + genitive, *munere* instrumental) is possible in late Latin; Clichtove has no note here.
+- **II:34** eye-skip (S1-1): **s262 read at the plate** (p808 = cols 1429/1430, corners read; 300 dpi): s262 prints *quod nullæ
+  sacri illius corporis reliquiæ aut vestigia, in loco sepulturæ ejus postea sunt inventa*. The English's "no relics" is s262's
+  *nullæ*; it stands.

@@ -1,0 +1,65 @@
+{
+ "note": "Blind-read fixer F2 (11514 chunks 0009-0017), 2026-12-15. Re-reads for named questions; integrator merges into data/plate-reads.json works['11514'].reads. s262 reads class a divergence only (R2/LS10), never witness a plate letter.",
+ "works": {
+  "11514": {
+   "reads": [
+    {
+     "page": 772,
+     "cols": [
+      "1499",
+      "1500"
+     ],
+     "from": "1499C",
+     "to": "1500D",
+     "depth": "read",
+     "date": "2026-12-15",
+     "corners_checked": true,
+     "source": "raw/scans/pl196/w-u0196/patrologiaecursu0196mign.pdf p772 (= cur + 2; cur = (odd col + 41)/2 = 770), pdftoppm -r 150; corners 1499/1500 read first",
+     "found": "XXIV:15 note prints 'beatus Laurentius id tormentorum acerbitate constitutus' (id for in); Martial/Virgil lines printed without any gloss; XXIV 31 'Nescit sancti nox obscurum :' colon; XXIV:53 'in multis bene disponentur'."
+    },
+    {
+     "page": 845,
+     "cols": [
+      "1499",
+      "1500"
+     ],
+     "from": "1499C",
+     "to": "1499D",
+     "depth": "read",
+     "date": "2026-12-15",
+     "corners_checked": true,
+     "source": "raw/scans/pl196/w-s262/patrologiaecurs262unkngoog.pdf p845 (= cur + 75), pdftoppm -r 150; corner 1499 read first",
+     "found": "s262 (corrected printing) prints 'in tormentorum acerbitate': XXIV:15 'id' is a plate-only misprint, class 1, crux only (cruces-S3 notes table)."
+    },
+    {
+     "page": 785,
+     "cols": [
+      "1525",
+      "1526"
+     ],
+     "from": "1526A",
+     "to": "1526B",
+     "depth": "read",
+     "date": "2026-12-15",
+     "corners_checked": true,
+     "source": "raw/scans/pl196/w-u0196/patrologiaecursu0196mign.pdf p785 (cur 783), pdftoppm -r 150; corners 1525/1526 read first",
+     "found": "XXXIV intro prints 'prius expositam : Laudamus omnes, inclyta Bartholomæi merita.'; XXXIII:46 'equos in eis varios' (no colour word)."
+    },
+    {
+     "page": 858,
+     "cols": [
+      "1525",
+      "1526"
+     ],
+     "from": "1526B",
+     "to": "1526B",
+     "depth": "read",
+     "date": "2026-12-15",
+     "corners_checked": true,
+     "source": "raw/scans/pl196/w-s262/patrologiaecurs262unkngoog.pdf p858 (= cur + 75), pdftoppm -r 150, top crop; corners 1525/1526 read first",
+     "found": "s262 also prints 'expositam: Laudamus omnes, inclyta Bartholomæi merita.': both printings; real word in a cited incipit, crux only (cruces-S4 BLIND FIXES)."
+    }
+   ]
+  }
+ }
+}

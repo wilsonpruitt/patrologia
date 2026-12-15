@@ -1,0 +1,42 @@
+{
+ "note": "Blind-read fixer F1 (A7), 2026-12-15. Reads of s262 (the corrected printing, raw/scans/pl196/w-s262/patrologiaecurs262unkngoog.pdf) for named questions; s262 is not a witness to the plate printing's letters (RUN.md R2) and these reads class a divergence only. Integrator merges into data/plate-reads.json works[<idno>].reads as additional 'read' visits if the house records s262 visits there.",
+ "works": {
+  "11514": {
+   "reads": [
+    {
+     "page": 808,
+     "cols": ["1429", "1430"],
+     "from": "1429C",
+     "to": "1429D",
+     "depth": "read",
+     "date": "2026-12-15",
+     "corners_checked": true,
+     "source": "raw/scans/pl196/w-s262/patrologiaecurs262unkngoog.pdf p808 (s262), pdftoppm -r 300; map cur + 73, corners 1429/1430 read first",
+     "found": "II:34 eye-skip: s262 prints 'quod nullæ sacri illius corporis reliquiæ aut vestigia, in loco sepulturæ ejus postea sunt inventa'. English 'no relics' = s262's nullæ: stands (S1-1)."
+    },
+    {
+     "page": 829,
+     "cols": ["1471", "1472"],
+     "from": "1472C",
+     "to": "1472D",
+     "depth": "read",
+     "date": "2026-12-15",
+     "corners_checked": true,
+     "source": "raw/scans/pl196/w-s262/patrologiaecurs262unkngoog.pdf p829 (s262), pdftoppm -r 300, the word at 600; map cur + 73, corners 1471/1472 read first",
+     "found": "XV:58 eye-skip: s262 prints 'Quamvis enim qui pronomen ad antecedens Domino posset referri, non ta-|men tantæ significantiæ est oratio' (n of non ink-filled). English 'not' = s262's non: stands. Also: s262 indents Ex ipsius tumba / Quae infirmos / Nos, qui sumus / Gloriose Nicolae / Ipsam nobis as verse openings, which reconciles Clichtove's XV:27 and XV:58 counts (17th, 19th, 21st, 22nd)."
+    },
+    {
+     "page": 830,
+     "cols": ["1473", "1474"],
+     "from": "1474D",
+     "to": "1474D",
+     "depth": "read",
+     "date": "2026-12-15",
+     "corners_checked": true,
+     "source": "raw/scans/pl196/w-s262/patrologiaecurs262unkngoog.pdf p830 (s262), pdftoppm -r 300; map cur + 73, corners 1473/1474 read first",
+     "found": "XVI:19: s262 prints 'Nempe longe patentibus suam ostendit virtutem' as the plate-notes row does: both printings. Silent repair to 'more openly' (patentius) now cruxed (cruces-S2 BLIND FIXES; N1, no marker)."
+    }
+   ]
+  }
+ }
+}
