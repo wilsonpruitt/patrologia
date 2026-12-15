@@ -135,3 +135,4 @@ plate defect, recorded, no action.
   marks, 83 words conserved), restamped (10 ⟦p⟧), English frontmatter recopied; volumes.json md5 unchanged. ⚑ the work now starts at
   568, a column it shares with Baptista Mantuanus's *Carmen*: the resolver's chooser is checked at build. **P2-3** numerals: each stint
   checks every printed numeral of its range at its plate read (only T1's six were re-checked by prep).
+- 2026-12-15: stints S1 (0000–0003 + 11328), S2 (0004–0008), S3 (0009–0013) launched, Opus, brief `data/briefs/VICA7-STINT-BRIEF.md`. S4 (0014–0017) follows.
