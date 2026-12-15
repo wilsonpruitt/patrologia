@@ -43,3 +43,54 @@ Clichtove's foot commentary, recovered and translated). Rules: `translation-styl
 - **T1 Opus agents**, not the API: Wilson's go was on agents, and API spend needs his own OK on a low balance.
 
 - 2026-12-15: transcription round 1 (T1–T3) launched with `TRANSCRIPTION-BRIEF.md`.
+- 2026-12-15: **T3 DONE** (pp 746–752, VIII–XIII): 33 notes, 3,906 words, 0 OPEN; 19 plate-vs-TEI items; XII needs 16 `indent2`
+  lines, the other proses one level. *Jordana* and *Haec qui* read at 600 dpi on all three copies (W2: Migne's type).
+  Rulings: **T3-1** XI:29 *e-|Filius* (sense *et*): carried as printed `e- Filius`; the stint renders "and" with `[sic: *e-*]` (R5,
+  non-word). **T3-2** XI:16 *pœnitentia* (sense *potentia*): carried as printed; the stint fires `[cj: *pœnitentia*; read
+  *potentia*, "power"]` (R5: a real word that misleads). **T3-3** a key slip anchors at its LEMMA's line (XII:35 → line 33);
+  the key is carried as printed and the crux says so. **T3-4** indents in the Latin follow the plate (IX 2 indented as printed);
+  the LS1 stanza unit follows the plate's stanza starts as Clichtove counts them, and a stray indent is a crux, not a stanza.
+  T4 launched.
+- 2026-12-15: **T2 DONE** (pp 739–745, IV–VIII): 36 notes, ≈4,438 words, 1 OPEN (VIII:53 *sanctific…t*, a/e). 19 plate-vs-TEI items
+  + 9 punctuation/case: 4 TEI errors (V intro *graviter*, VI 11 *meriti*, VII 42 *deletur*, VIII 53 *Aquæ ditans*), 9 Migne
+  misprints (*pachalem*, *Eam*, *faucidus*, *Dætis*, *Arædam*, *pcpulo*, *æstiva*, *tuo*, *multo*). Tails: IV:22 tail top of p739 is T1's;
+  VIII:57 tail on p746 is T2's (T3 skipped it: consistent).
+  Rulings: **T2-1** broken type common to all copies (one printing) is restored ONLY where the visible strokes admit one Latin word;
+  each restoration listed in the row's remark; no English marker (it is damaged type, not a wrong sort). Where two completions remain
+  (*sanctific…t*) the row keeps `…`, the note stays OPEN, and the stint renders by sense with a crux. **T2-2** a real word is never
+  `[sic:]` (R5): *æstiva* gets `[cj: *æstiva*; read *festiva*, …]` only if the stint finds it misleads; if it construes, crux only.
+  **T2-3** *tuo*/*multo* re-classed as Migne's misprints: accepted (the patch is the same). **T2-4** VII 1–2 flush: accepted.
+  **T2-5 (all eight files)** `note_text` excludes the `VERS. N. —` key (it is `note_no`); the merge normalises French spacing
+  (no space before `: ; ? !`) in note text only. Verse and introductions keep the TEI's spacing.
+- 2026-12-15: **T1 DONE** (pp 732–738, I–IV): 38 notes, 3,871 words (+99 tail on p739), 0 OPEN. 7 Migne misprints (verse *Penetra*,
+  *pluvit*, *Fondis*, *imtepuit*; intros *postrenis*, *modulantis*, *quodam*), 11 TEI departures (II intro *exultavit*, I intro
+  *creberrima.*, 9 verse points). IV 9 *volubilis.* is the plate's: no patch (the ANCHOR's comma note is superseded). I 44: plate
+  prints 45 there itself: carried. Rulings: **T1-1** = T3-3 (III:45 anchors at line 44). **T1-2** = T2-1 (*numerum*, *cæteros*
+  restored, listed). **T1-3** *quodam*: patch TEI to plate; `[cj:]` only if it misleads (R5). **T1-4** *creberrima.* patched to the
+  plate. **T1-5** drop the TEI's `n="20"` at I 20 (P3). **T1-6** all plate-vs-TEI patches go to the TEI at prep.
+- 2026-12-15: **T4 DONE** (pp 753–759, XIII–XVII): 33 rows (32 keyed + XIII:end), 3,340 words, 0 OPEN. 17 TEI errors, 10 Migne
+  misprints (*Varias*, *tecto*, *Andræ*, *ejudem*, *Ab summa*, *præcedens*, *consonatia*, *vicessimus*, *Præsidiis*, *Si*). Key slips:
+  XVII:57 (= 67), XV:60-61 (lemma 61–62). XIII:70 missed by census/PROSE-TABLE. **s262 is a different printing (a reprint)**: it can
+  confirm that a word exists, never Migne's type.
+  Rulings: **T4-R1** XIII:70 *millium,* comma (cur), crux records u0's point. **T4-R2** s262 = reprint, reserve only, never a witness to
+  Migne's type (W1 amended). Where cur and ours both clip (p757 left line starts), u0 alone stands for the TRANSCRIPTION, and **no
+  `[sic:]`/`[cj:]` may rest on a u0-only letter** (R1). **T4-R3** marker class for each W2 case is the stint's, at its read, by R5;
+  T4's table is advice. **T4-R4** XVII 50 `n="60"` as printed (P3, LS11). **T4-R5** one crux per prose where the plate's numerals
+  run ahead and the keys follow them (XIV, V), not one per note. **T4-R6** prep adds XIII:70 to PAGE-CENSUS/PROSE-TABLE.
+- 2026-12-15: **T5 DONE** (pp 760–766, XVII–XXII): 37 notes, 3,834 words, 0 OPEN; 29 plate-vs-TEI items (6 TEI errors, 11 misprints in
+  our three copies). PROSE-TABLE misses XXII:1, XXII:19. **s262 is a CORRECTED printing and the TEI's copy-text appears to be it**
+  (s262 prints *Germinans*, *Nec sic*, the TEI's points, where u0/cur/ours print *Germinaus*, *Nec si*).
+
+## ⚑ RULING W2 WITHDRAWN → tier A's R2 applies to A7 (2026-12-15, after T4 + T5)
+PL 196 is TWO printings after all: u0 = cur = ours (one printing, "the plate") and s262 (a corrected printing, the TEI's source).
+So, exactly as tier A's R2 (E11 by analogy):
+- **Plate misprint, s262 = TEI correct** → a plate-only misprint: the TEI stands, **crux only, no `[sic:]`, no `[cj:]`, no patch**.
+- **All four copies carry it (s262 too)** → Migne's type in both printings: patch the TEI to the plate, marker by R5.
+- **Plate clean and construes, differs from TEI** → patch the TEI to the plate (the plate is the text, 2026-09-04), crux naming
+  s262's reading where s262 sides with the TEI.
+- So **every misprint candidate must be read in s262 too** (by the stint, at its plate read; s262's map is per page, T4 calibrated
+  p830 = 1473/1474). s262 never witnesses a letter of the plate printing; it only decides which class a divergence is.
+- The ANCHOR's original pilot notes ("TEI followed, crux only") are RIGHT for any misprint s262 corrects; LS10 reverts accordingly.
+T5 rulings: **T5-1/2/3** by the above: marker only where s262 also carries it, then R5. **T5-4** indents follow the plate (T3-4).
+**T5-5** fusions carried as printed in note text (`auctorpenultinam`); the English renders the words. **T5-6** p761 corner "148":
+plate defect, recorded, no action.

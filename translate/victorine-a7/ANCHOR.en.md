@@ -22,7 +22,8 @@ line is clipped.
   TEI and the commentary's own lemma *intepuit*. XII line 37: plate *Jordana*; TEI and the lemma *Jordanis*. XII line
   38: plate *Hæc qui venit*; TEI *quae*. All five read at 600 dpi. In each the TEI's word is the one that construes, so
   the TEI is followed and each is a crux, never a `[sic:]` (ruling R2 of `translate/victorine-a/RUN.md`; LS10).
-  ⚑ **SUPERSEDED by ruling W2 (setup, 2026-12-15):** all three copies of PL 196 are one printing and print these five
+  ⚑ (Ruling W2 below was WITHDRAWN after the transcription: s262 is a corrected printing and the TEI's source, so the
+  original note above stands for every misprint s262 corrects; see LS10.) Former text: all three copies of PL 196 are one printing and print these five
   words, so they are Migne's type: the TEI is patched to the plate and the English carries `[sic:]` (R5), after the 600
   dpi read on two copies. The English rows below are unchanged; the run adds the markers.
 - XII line 4: plate *Haleluia.* (the type parts after *Halelu*); TEI *Haleulia*, which is the TEI's own slip. Patch.

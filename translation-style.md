@@ -1174,15 +1174,14 @@ explains the two counts. The stint never renumbers either.
   under the plate gate.
 
 ### LS10. The plate, the TEI and the misprints
-Amended by the A7 setup (ruling W2, `translate/victorine-a7/RUN.md`): **the three complete copies of PL 196 are ONE printing**
-(same line breaks, same misprints), so tier A's "two printings" ruling R2 does not apply here. In the piloted pages the plate
-prints five words the TEI corrects (*Penetra*, *pluvit*, *imtepuit*, *Jordana*, *Haec qui*). A misprint in every copy is
-Migne's type: **patch the TEI to the plate, and fire the marker R5 gives** (`[sic:]` for a non-word or a word with no
-grammatical slot, `[cj:]` for a real word that misleads), each only after a 600 dpi read on two copies. Where the plate is
-clean and differs, patch the TEI. A line that will not rhyme or will not count is a
-lead to look at the plate, never a licence to emend (LV8). Nothing stands on one witness: the run finds a second copy
-of PL 196 cols 1423–1534 before any `[sic:]` is fired, and the right column of every recto is clipped at the gutter
-in ours.
+Settled by the A7 transcription (`translate/victorine-a7/RUN.md`, "RULING W2 WITHDRAWN"): PL 196 is **two printings**. Our
+three complete copies (u0, cur, ours) are one printing, the plate; s262 is a corrected printing and is the TEI's copy-text. So
+tier A's R2 holds. **A misprint in the plate that s262 corrects is a crux only: the TEI stands, no `[sic:]`, no `[cj:]`, no
+patch** (*Penetra*, *Germinaus*, *Nec si*, …). **A misprint s262 carries too is Migne's type in both printings: patch the TEI
+to the plate and fire the marker R5 gives.** Where the plate is clean, construes and differs, patch the TEI to the plate and
+let the crux give s262's reading. Every candidate is therefore read in s262 as well; s262 never witnesses a letter of the
+plate printing, it only decides the class. A line that will not rhyme or will not count is a lead to look at the plate, never
+a licence to emend (LV8).
 
 ### LS11. Mechanism (owed by the run's setup, before chunking)
 - **List 11514 and 11328 in `data/pl-verse.json` before chunking** (LV11). One printed line is one line of the file
