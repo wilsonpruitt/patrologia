@@ -32,7 +32,8 @@ re-check corners at this range). PL 166 + PL 199: to download at setup (rule 6, 
 - 2026-12-14: **Absalon check DONE** (`ABSALON-CHECK.md`): identity with Absalon abbot of St Victor 1198–1203 **disputed** (Poirel 1998,
   Ziegler 1998, Prelog distinguish; Courcelle 1972, Rouzies 1912, Bonnard conflate; Włosiński 2024 agnostic). Common ground: the
   Springiersbach abbot was earlier a canon at St Victor, Paris. PL 211.13–294D, 113,447 words (TEI 11771, work 6721). English: Feiss 2018
-  (VTT 8) has 4 sermons only. ⬜ A9 = Wilson's call (≈12–17M at queue rates); if added, byline as Migne, About says the identity is unproved.
+  (VTT 8) has 4 sermons only. A9 = Wilson's call (≈12–17M at queue rates); if added, byline as Migne, About says the identity is unproved.
+- 2026-12-15: **Wilson: skip A9 for now.** Absalon parked (not dropped); `ABSALON-CHECK.md` stands if he revisits.
 - 2026-12-14: **SETUP DONE** (Sonnet, ≈0.5M; `SETUP.md`): 29 chunks / 32,113 words; maps PL196 (odd col+41)/2 pp710–729, PL166 (odd col+15)/2
   pp675–676, PL199 145unk (odd col+39)/2 pp584–605, PL199 10unk (odd col+35)/2 (second witness for A8). One apparatus layer: 18 numbered
   historical foot notes (A3 (1); PL196 (28)–(44)), absent from the TEI. Burn re-estimate 4.3–4.6M (inside the stated 3.5–4.7M go).
