@@ -1,0 +1,51 @@
+{
+ "_note": "Stint-scoped plate-read record, C12c (stint 3) for 7778, 2026-12-19. MERGE INTO data/plate-reads.json under works.7778 (stint 4 writes data/briefs/7778-PLATE-READS-d.json). p534 below the 1054B lemma (owed from stint 2), pp. 535, 536, and p537 down to the end of the Cicero lemma 'non est igitur liber.' (1060B) collated WORD BY WORD at 300 dpi (600 dpi at one site) against src/latin/7778 chunks 0004-0005; corners read; every foot of page viewed (no notes); variant sites re-read on the second printing (w2 pp. 521, 522, 523). p537 below the lemma (1060B 'Sit quaestio' onward, chunk 0006) viewed whole for notes but NOT collated: stint 4 collates it.",
+ "7778": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 15)/2 (confirmed at the corners pp. 534-537)",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf; PDF page = (column - 13)/2 (confirmed: w2 p521 = .../1056, p522 = 1057/1058, p523 = 1059/1060)",
+  "reads": [
+   {
+    "page": "p534",
+    "from": "1054B",
+    "to": "1054D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1053 / 1054",
+    "found": "owed from stint 2: right column below the lemma, 'Post diffinitionem loci atque argumenti' (1054B) to 'Nam cum de alterutra quae-' (1054D foot) collated word by word against chunk 0004; = TEI throughout; Cicero's words quoted in the prose (1054C 'Ex his locis ... extrinsecus assumi') set roman; band marks C, D where the TEI anchors them; foot of page empty (no notes; as stint 2)"
+   },
+   {
+    "page": "p535",
+    "from": "1055A",
+    "to": "1056D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1055 / 1056",
+    "found": "both columns collated word by word against chunk 0004; = TEI throughout; 1055B 'nihil ett' worn 'est' (TEI est); 1056A 'claudunt in so' worn 'se' (TEI se; w2 p521 'se'); 1056B and 1056C quotations of Cicero roman; no figures; no foot notes"
+   },
+   {
+    "page": "p536",
+    "from": "1057A",
+    "to": "1058D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1057 / 1058",
+    "found": "both columns collated word by word against chunks 0004-0005; = TEI throughout; 1057D 'et quot sunt partes' both printings (= TEI; w2 p522); lemma 'Sed ad id totum ... juris civilis scientia.' (1058D) italic, indented, own paragraph; a black risen-space mark at the indent before 'Post locorum bifariam' (600 dpi: not a letter; absent from w2 p522): not text; no figures; no foot notes (page foot: rules/specks only)"
+   },
+   {
+    "page": "p537",
+    "from": "1059A",
+    "to": "1060B",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1059 / 1060",
+    "found": "left column and right column down to the end of the lemma 'non est igitur liber.' (1060B) collated word by word against chunk 0005; = TEI throughout; 1059D 'Diffinio igitur jus civile' ours (= TEI; w2 p523 'Diffinitio', which does not construe: TEI sound, nothing changes); 1059D 'quae diffinitio quaestionum totum est' both printings (= TEI); 1059A 'Tum, inquit, dicimus' and the in-text formula roman; lemma 'Tum partium enumeratio ... non est igitur liber.' italic, indented, own paragraph; below it 'Sit quaestio utrum aliquis' (1060B, chunk 0006) viewed for notes only, collation owed to stint 4; no figures; no foot notes (whole page foot viewed: a stray stroke only)"
+   }
+  ]
+ }
+}

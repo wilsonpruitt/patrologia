@@ -288,3 +288,93 @@ sed*; ⟦s6⟧ *non sunt, ne … quidem … non est … ne … quidem*; ⟦s9⟧
 ### Owed to stint 3
 - **Page split at the boundary:** p534 below the lemma (*Post diffinitionem loci*, 1054B/C onward, chunk 0004) is NOT collated; stint 3
   collates it (p534 foot already viewed: no notes).
+
+## Stint 3 (chunks 0004–0005, 1054B–1060B, 2,715 Latin words; p534 lower right column–p537 to 1060B collated word by word)
+
+### Collation result
+p534 right column below the lemma (*Post diffinitionem loci*, 1054B, owed from stint 2), pp. 535 and 536 whole, and p537 down to the end of
+the lemma *non est igitur liber.* (1060B), read at 300 dpi against the chunk text (600 dpi at one site), corners first (1053/1054,
+1055/1056, 1057/1058, 1059/1060; running heads as stint 2). Column marks A–D all where the TEI anchors them. No figures; **no foot notes
+on any of the four pages** (each page foot viewed whole: rules, specks, a stray stroke on p537). **The TEI is the plate word for word over
+the whole range: no TEI fault, no pending patch.** Variant sites re-read on the second printing (w2 pp. 521, 522, 523; map (col − 13)/2
+holds: w2 p522 = 1057/1058, p523 = 1059/1060).
+Setting: chunk 0004 is one printed paragraph, roman, indented, 1054B–1058D; the lemma *Sed ad id totum … juris civilis scientia.* (1058D,
+0005 ⟦p1⟧) and the lemma *Tum partium enumeratio … non est igitur liber.* (1060B, 0005 ⟦p3⟧) are italic, indented, each its own paragraph
+(kept wholly italic); 0005 ⟦p2⟧ roman, indented. Cicero's words quoted inside Boethius's prose (1054C *Ex his locis …*, 1056B *In ipso tum
+ex toto …*, 1056C/D, 1059A *Tum, inquit, dicimus …*, and the in-text formula 1059C/D) are ROMAN on the plate and roman in the English.
+
+### Markers
+None fired.
+
+### Printing differences and plate marks (E11; no marker, no patch)
+- **1058D** before *Post locorum bifariam* (0005 ⟦p2⟧ ⟦s1⟧): our p536 prints a black mark at the indent; at 600 dpi it is no letter (a
+  risen space), and w2 p522 has nothing there. Not text; nothing added.
+- **1059D ⟦s15⟧** *Diffinio igitur jus civile*: ours *Diffinio* (= TEI), w2 p523 *Diffinitio*. Ours construes ("I define"); nothing changes.
+- **1055B ⟦s20⟧** *nihil est*: our p535 worn, reads *ett*; TEI *est*. **1056A ⟦s34⟧** *claudunt in se*: our p535 worn *so*, w2 p521 *se* (=
+  TEI). Worn sorts; nothing changes.
+
+### Sense, as printed (no marker)
+- **1054C 0004 ⟦s5⟧** *Id autem minime extrinsecus positos esse designat, quod si inter id quod dicimus … haerere argumentorum locos, et
+  non haerere nihil est medium*: *id … minime* = the *aut minime* of ⟦s4⟧; the *quod si* clause has no apodosis (anacoluthon). Rendered
+  as printed: "And that "not at all" designates that they are placed from without, because if between … there is nothing middle."
+- **1055C 0004 ⟦s24⟧** *Quaerit enim quaestio ipsa de quo agitur an habeat locum*: nominative *quaestio* fronted out of the indirect
+  question; rendered "he asks whether the question itself, which is treated, has a place" (Victorinus the subject of *quaerit*).
+- **1055D 0004 ⟦s31⟧** *ut brevi sententia colligam*: literal gathering (summing up), rendered "to gather it in a brief sentence" and
+  logged (§0 *colligere* rule).
+- **0004 ⟦s52⟧–⟦s57⟧, ⟦s61⟧** *idem est A quod B* (*Unaquaeque res idem est quod totum*; *idem est Roma quod tota civitas*; *idem est
+  dicere … quod …*; *idem rei diffinitio quod nomen significat*): the identity idiom, rendered "is the same as" (symmetric); NOT the
+  ruled *hoc esse A quod B*. **⟦s68⟧** *Quis enim dicat id esse cujuslibet rei vocabulum quod ipsa res est, quam designat?* IS the ruled
+  idiom, rendered subject-first: "who would say that what the thing itself is, which it designates, is the word of any thing you please?"
+- **1057C/D 0004 ⟦s66⟧** *licet unum sit, quod ipsum est totum, et quot sunt partes undique confluentes*: *quot* in both printings (our
+  p536, w2 p522); construes thinly ("as many as are the parts"); rendered as printed.
+- **1058C 0004 ⟦s79⟧–⟦s80⟧** *non igitur locus esse poterit loci, sed velut genera in species. Ita nunc sit divisio locorum*: the
+  segmenter's break after *species*; the English keeps it ("but as genera into species. So let the division of places now be").
+- **1058C 0004 ⟦s82⟧** *quod in locorum speciebus, aliter sese habet* "which stands otherwise in the species of places".
+- **0005 ⟦p1⟧ ⟦s1⟧** lemma *Sed ad id totum … quasi involutum evolvit id de quo quaeritur*: no expressed subject for *evolvit*; "it
+  unrolls", nothing supplied.
+- **1059D 0005 ⟦s16⟧** *quae diffinitio quaestionum totum est*: plural *quaestionum* in both printings (our p537, w2 p523) where ⟦s8⟧ has
+  *ejus termini totum*. A real word; the English "the whole of the questions" asserts nothing false (the term is in the question), so no
+  `[cj:]`; logged.
+- **1060A 0005 ⟦s22⟧** *eodem autem loco qui in ipso est, et a toto*: elliptical ablative, "and in the same place which is in the thing
+  itself, and from the whole"; nothing supplied.
+- **0005 ⟦p3⟧** lemma *censu … vindicta … testamento*: "by census, nor by the rod, nor by testament" (§0; 7781 1185B "by the census, … by
+  testament, or by the rod").
+- **0004 ⟦s14⟧** *in quaestionibus disceptandis* "in questions that are to be disputed".
+
+### Glossary additions (stint 3; §0 kept)
+| Latin | English | first / note |
+|---|---|---|
+| *ipsum (de quo agitur); in ipso; de quo agitur* | the very thing (which is treated); in the thing itself; which is treated | 1054C (0003 lemma "that very thing which is treated"; 7781 0004 "in the thing itself") |
+| *haerere; inhaerere; adhaerere* | to be fixed; to inhere; to adhere | 1054C, 1054D, 1059C (*haerere* as stint 2) |
+| *affecta; ab / ex affectis* | the things disposed; from the things disposed | 1056B (7781) |
+| *partium enumeratio; ex partibus; a / ex toto; a / ex nota* | enumeration of parts; from the parts; from the whole; from the mark | 1056B (§0, 7781) |
+| *tractare; tractatus* | to handle; treatment | 1056B, 1058A; kept apart from *agitur* "is treated" (*de quo agitur*) |
+| *principales ac maximi loci* | principal and maximal places | 1056A |
+| *res; per se* | thing; through itself | 1055D |
+| *copia (argumentorum)* | abundance (of arguments) | 1055B |
+| *relatio; cognatio; referre; reducere* | relation; kinship; to refer; to lead back | 1056B, 1058A (*cognatio* as 7771) |
+| *vocabulum; nomen; oratio* | word; name; speech | 1056C (7781/7771); *simplex orationis pars* "a simple part of speech", *orationes integrae* "entire speeches" 1060A |
+| *involutus; involute; evolvere; explicare; explicatio; complicatus; coactus* | wrapped up; wrapped up (adv.); to unroll; to unfold (to explain, of exposition: 1056C *explicabo*); unfolding; folded together; compressed | 1057B, 1058D |
+| *partes substantiales; magnitudo* | substantial parts; magnitude | 1057B–C |
+| *ratus (conjunctio)* | ratified | 1055B |
+| *jus civile; aequitas constituta; formula* | the civil law; equity established; formula | 1058D lemma (§0; 7782 "established equity") |
+| *census; vindicta; testamento liber factus* | census; the rod; made free by testament | 1060B lemma (§0; 7781) |
+| *Victorinus* | Victorinus | 1055B |
+
+**placitum sites:** none in 0004–0005 (none in the work, §0).
+
+### Polarity read (own, stint 3)
+Every *non / nec / neque / nisi / ne / nullus / nihil / nondum / minime / nequit* in 0004–0005 checked against the English: 0004 ⟦s2⟧
+*neque … nec*; ⟦s3⟧ *Nihil … addi vel minui*; ⟦s4⟧ *aut minime*; ⟦s5⟧ *minime … et non haerere nihil est medium*; ⟦s6⟧ *nulla est
+medietas*; ⟦s7⟧ *non inhaerere … dubium non est quin nihil*; ⟦s12⟧ *an minime*; ⟦s13⟧ *si non inest*; ⟦s14⟧ *non inesse*; ⟦s20⟧ *nihil …
+nisi*; ⟦s21⟧ *non possunt, neque*; ⟦s22⟧ *nullam … neque … neque*; ⟦s23⟧ *ne … quidem*; ⟦s24⟧ *minime oportuit*; ⟦s25⟧ *non … sed*;
+⟦s26⟧ *non potest … non est dubium quin … non possit*; ⟦s28⟧ *Non est … non sunt*; ⟦s29⟧ *non possunt*; ⟦s30⟧ *nondum*; ⟦s31⟧ *nihil …
+aliud nisi*; ⟦s32⟧ *non possunt, neque*; ⟦s33⟧ *nec … nec*; ⟦s49⟧ *Nihil*; ⟦s50⟧ *non est dubium quin*; ⟦s51⟧ *tanquam non*; ⟦s56⟧ *Nihil
+differt*; ⟦s57⟧ *ne … quidem … nihil*; ⟦s64⟧ *non quae … sed*; ⟦s66⟧ *nihil … nisi … non tamen*; ⟦s71⟧ *in nulla*; ⟦s77⟧ *Nihil … non
+convenit*; ⟦s79⟧ *non essent … non igitur*; ⟦s80⟧ *nec*; ⟦s82⟧ *non possunt*; ⟦s84⟧ *nequit*. 0005 ⟦p2⟧ ⟦s2⟧ *minime divisurus*; ⟦s5⟧ *non
+terminus … sed*; ⟦s7⟧ *non recedit, ne … quidem recedit, neque enim … sed*; ⟦s15⟧ *non potero … non sejungitur, ne … quidem*; ⟦s18⟧ *Nec
+… ulla*; ⟦s19⟧ *Non … sed*; ⟦p3⟧ lemma *neque … neque … neque … non est … nec ulla … non est*. All carried; no litotes resolved.
+
+### Owed to stint 4
+- **Page split at the boundary:** p537 below the 1060B lemma (*Sit quaestio utrum aliquis*, chunk 0006) is NOT collated; stint 4 collates
+  it (p537 foot already viewed: no notes).

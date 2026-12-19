@@ -6,6 +6,7 @@ Wilson 2026-12-19: "Opus go" (≈6–6.5M). Brief `data/briefs/BOETHIUS-C12-BRIE
 |---|---|---|---|---|
 | 1 | 0000–0001 (1039D–1048A) | 3,017 | cj 1041D *si*→*sit*; cj 1044D *ascensus*→*assensus*; cj 1047B *in indicando*→*judicando* | setup: map (col+15)/2 pp.527–594, no break, corners all 68 pp.; w2 (col−13)/2 pp.513–580; 7778 begins p527 under a title block the TEI lacks (not added); Boethius stops 1169D, 1169D–1174A = Cicero's text, italic; 5 anchor descents at book heads = plate order; 0 figures (checked); 3 asterisk notes (1096B, 1119B, 1169D → [nt:] owed by stints at 0016, 0023, 0040); Greek all agrees (accents to re-read 1108D/1109B, 1112B, 1115D); 2 patches applied pre-chunk (1044C, 1048A); 1 pending (1042C *egis*→*eges*); 42 chunks; 0 placitum sites |
 | 2 | 0002–0003 (1048A–1054B) | 2,614 | cj 1049B *prohibetur*→*perhibetur* | 0 notes pp.531–534; 2 pending patches (1048D *explicandis*→*explicandi*; 1050A *Ili*→*Hi*); E11 1049B *ipse/ipso*, *utrumne/utrumque*; 1053D *maxime* = e/ae spelling; 17 glossary rows (propositio major/minor "greater/lesser"; differentia divisibilis "divisive"); p534 below 1054B owed to 0004 |
+| 3 | 0004–0005 (1054B–1060B) | 2,715 | none | 0 notes pp.534–537; 0 pending patches; E11 1059D *Diffinio/Diffinitio*; lemmata italic, indented, own paragraph (Cicero inside prose stays roman); 16 glossary rows (haerere/inhaerere/adhaerere; tractare "handle"); p537 below 1060B owed to 0006 |
 
 ## Orchestrator rulings
 - 2026-12-19 1042C *eges* patch: leave pending; fold after the stints (chunks edited in place, stamps unchanged), as C11.
@@ -13,7 +14,8 @@ Wilson 2026-12-19: "Opus go" (≈6–6.5M). Brief `data/briefs/BOETHIUS-C12-BRIE
 
 ## Owed to later stints
 - ~~p531 below 1048B: collate with chunk 0002~~ done, stint 2.
-- p534 below the 1054B lemma: collate with chunk 0004 (foot already checked zero).
+- ~~p534 below the 1054B lemma~~ done, stint 3.
+- p537 below the 1060B lemma: collate with chunk 0006 (foot checked zero).
 - [nt:] for asterisk notes at 1096B (0016), 1119B (0023), 1169D (0040).
 - Greek accents at 150 dpi only: 1108D/1109B σχήματα, 1112B συζυγίαν, 1115D ἐπαγωγὴ: re-read at 300+.
 
