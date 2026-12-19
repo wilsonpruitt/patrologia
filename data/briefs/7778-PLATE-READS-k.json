@@ -1,0 +1,52 @@
+{
+ "_note": "Stint-scoped plate-read record, C12k (stint 11) for 7778, 2026-12-19. MERGE INTO data/plate-reads.json under works.7778 (stint 12 writes data/briefs/7778-PLATE-READS-l.json). p563 below 1111B (owed from stint 10: left column 'Post enumerationem partium recto ordine ...' to the foot and the whole right column 1112), pp. 564 and 565 whole, and p566 left column whole and right column down to the end of the lemma '... eodem modo solvere.' (1118A) collated against src/latin/7778 chunks 0021-0022 at 300 dpi (600 dpi at every Greek word and at 1111C, 1113A, 1113D, 1115A, 1117C, 1117D); corners read; every foot of page viewed whole. Variant sites and the Greek re-read on the second printing (w2 p549 = 1111/1112, p550 = 1113/1114, p551 = 1115/1116, p552 = 1117/1118, 600 dpi; map (col - 13)/2 holds) and 1113D also on the third copy (raw/scans/pl064-w3/pl64-w3.pdf p563 = 1113/1114, a first-printing copy). p566 right column below the 1118A lemma ('Ejusdem facultatis est similitudines ...', chunk 0023) viewed for notes only (none), NOT collated: stint 12 collates it.",
+ "7778": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 15)/2 (confirmed at the corners pp. 563-566)",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf; PDF page = (column - 13)/2 (confirmed at the corners w2 p549 = 1111/1112, p550 = 1113/1114, p551 = 1115/1116, p552 = 1117/1118)",
+  "third_witness": "raw/scans/pl064-w3/pl64-w3.pdf; PDF page = (column + 13)/2 here (p563 = 1113/1114, corners read)",
+  "reads": [
+   {
+    "page": "p563",
+    "from": "1111B",
+    "to": "1112D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1111 / 1112",
+    "found": "owed from stint 10: left column from 'Post enumerationem partium recto ordine de notatione perpendit.' (roman, indented) to the foot, and the whole right column 1112 (prose to '... rediisse defensus est.'; the lemma 'Sequitur is locus qui constat ... quae pluendo crevisset.' italic, indented, own paragraph; 'Cum locum qui ipsis ...' roman, indented, to '... Si fluvius igitur plu-') collated against chunk 0021 p1-p3; = TEI except 1111C 'id Aritstoteles σύμβολον': ours prints 'Aritstoteles' (600 dpi, = TEI), w2 p549 prints 'Aristoteles' -> PENDING patch toward w2 (E11). 'post liminio' printed as two words (1111C, both = TEI). GREEK: 1111C σύμβολον (acute on υ), ἐτυμολογία, ἔτυμον (smooth breathing and acute), λογός (acute on the final syllable, as printed; w2 p549 prints λόγος: printing difference, TEI = ours, nothing changes); 1112B συζυγίαν (lemma; ours at 600 dpi acute on ι; w2 p549 at 600 dpi acute on ι) = TEI. Gutter letters A-D where the TEI anchors them. Foot viewed whole: empty. No figures"
+   },
+   {
+    "page": "p564",
+    "from": "1113A",
+    "to": "1114D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1113 / 1114",
+    "found": "both columns collated against chunks 0021 (p3 s9 to p6) and 0022 (p1 s1-s6): lemma 'Cum autem a genere ducetur argumentum ... altera non jubetur.' (1113A) and lemma 'Commode etiam tractatur ... firmum videri solet.' (1114C) italic, indented, own paragraphs; commentary roman, indented. = TEI except: 1113D 'ne id quod est interius superiori praeponatur': ours prints 'inferius' (600 dpi: f with its top hook; the t of this face has none), the third copy w3 p563 'inferius' clear; w2 p550 'interius' (= TEI) -> PENDING patch toward the first printing (E11, the construing reading: the contrast is superius/inferius, cf. 1113C 'id quod est inferius collocetur'); 1114C lemma 'persequare partes hoc modo; Si dolus': both printings print a colon ('modo :' ours, 'modo:' w2) -> PENDING patch. 1113A lemma 'dummodo supra si quod sumitur': 'si' in both printings (600 dpi; w2 p550) -> [cj:] read 'sit' (stint 1's 1041D precedent). 1113D 'ex alterius constitutis' both printings (= TEI): as printed, logged. 1113A 'Mutius' printed (both). Worn sorts, TEI sound: 'vitiosnm' (vitiosum). Gutter letters A-D where the TEI anchors them. Foot viewed whole: a stray hook-shaped mark under the left column, no text. No figures"
+   },
+   {
+    "page": "p565",
+    "from": "1115A",
+    "to": "1116D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1115 / 1116",
+    "found": "both columns collated against chunk 0022 (p1 s6 to p3 s9): commentary roman to '... praedicatur.' (1115D); lemma 'Similitudo sequitur ... hoc modo :' (1115D) running on at the top of the right column 'Quemadmodum si in urbe ... argumenta ducunt.' (1116A-B), italic, indented, one paragraph; 'De similitudinis loco plane ...' roman, indented, to '... dubium ti-'. = TEI word for word. Printing difference: 1115A 'sed Cicero rationalis est. animal igitur est': ours a point (or a worn comma), w2 p551 a comma (= TEI); nothing changes. 1116B lemma 'quae hyperbole dicitur' Latin in italic (no Greek). GREEK: 1115D ἐπαγωγὴ (lemma; ours 600 dpi smooth breathing and GRAVE on η, = TEI; w2 p551 600 dpi prints ἐπαγωγή with an ACUTE: printing difference, nothing changes); 1116D ἐπαγωγὴν (ours 600 dpi grave on η) = TEI. Gutter letters A-D where the TEI anchors them. Foot viewed whole: empty (specks). No figures"
+   },
+   {
+    "page": "p566",
+    "from": "1117A",
+    "to": "1118A",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1117 / 1118",
+    "found": "left column whole and right column down to the end of the lemma 'Sequitur similitudinem differentia ... eodem modo solvere.' (1118A, italic, indented, own paragraph) collated against chunk 0022 (p3 s9 to p4); = TEI word for word. Printing differences, TEI = w2, nothing changes: 1117C ours 'non succederet, quae vocatur substitutio pupillaris', w2 p552 'succederet quae' (= TEI; w2 also 'substituto'); 1117C ours 'cum fingitur. id est', w2 'fingitur,id est' (= TEI). 1117D 'Cœlium' printed. A black blot in the left margin beside 'tuit obligasse?' (1117D) and a black wedge at the right edge near the foot: ink/scan, no letter, nothing in w2. Below the lemma ('Ejusdem facultatis est similitudines ...', chunk 0023) NOT collated: owed to stint 12. Gutter letters A-D where the TEI anchors them. Foot viewed whole: empty. No figures"
+   }
+  ]
+ }
+}

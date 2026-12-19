@@ -1566,3 +1566,214 @@ resolved.
 - For the blind read: 0020 ⟦p5⟧ ⟦s10⟧ (`[cj:]` *exceptione*); 0019 ⟦p2⟧ ⟦s1⟧ *distribuit nequaquam … turbaretur* (purpose clause, polarity-adjacent);
   0019 ⟦p2⟧ ⟦s3⟧ *partes totius membra conjungunt* (subject/object); 0019 ⟦s47⟧ *habentis rei nomen*; 0020 ⟦p2⟧ ⟦s7⟧ *te amici pudor dignus possit
   convenire*; 0020 ⟦p4⟧ ⟦s18⟧ *nescio an*.
+
+## Stint 11 (chunks 0021–0022, 1111C–1118A, 2,940 Latin words; p563 below 1111B–p566 right column to 1118A collated word by word)
+
+### Collation result
+p563 below *… sine exceptione intelligi posse.* (1111B, owed from stint 10: left column *Post enumerationem partium …* to the foot and the
+whole right column 1112), pp. 564 and 565 whole, and p566 left column whole and right column down to the end of the lemma *… eodem modo
+solvere.* (1118A), read at 300 dpi against the chunk text (600 dpi at every Greek word and at 1111C, 1113A, 1113D, 1114C, 1115A, 1117C,
+1117D), corners first (1111/1112, 1113/1114, 1115/1116, 1117/1118; running heads AN. MANL. SEV. BOETII / IN TOPICA CICERONIS COMMENTARIA.
+LIB IV.). Column marks A–D all where the TEI anchors them. No figures. **No foot notes on any of the four pages** (each foot viewed whole:
+p564 a stray hook-shaped mark under the left column, p566 a blot in the left margin at 1117D and a black wedge at the right edge, ink, no
+text, nothing in w2). Three TEI faults → PENDING patches (below); otherwise the TEI is the plate word for word. Every variant site and the
+Greek re-read on the second printing (w2 p549 = 1111/1112, p550 = 1113/1114, p551 = 1115/1116, p552 = 1117/1118, 600 dpi; map (col − 13)/2
+holds), and 1113D also on the third copy `raw/scans/pl064-w3/pl64-w3.pdf` (p563 = 1113/1114 there, map (col + 13)/2 here; first printing).
+**Greek** (C1 rule; the owed 150-dpi accents re-read): **1112B συζυγίαν** (lemma): ours at 600 dpi acute on ι, w2 p549 at 600 dpi acute on ι;
+= TEI. **1115D ἐπαγωγὴ** (lemma): ours at 600 dpi smooth breathing and a GRAVE on η (= TEI); w2 p551 at 600 dpi prints ἐπαγωγή with an
+ACUTE. A printing difference in the accent only; the TEI follows ours and construes; nothing changes, no patch. 1116D ἐπαγωγὴν (grave, 600
+dpi) = TEI. 1111C σύμβολον, ἐτυμολογία, ἔτυμον = TEI; **λογός** printed with the acute on the final syllable in ours (600 dpi, = TEI), w2 p549
+prints λόγος: printing difference, nothing changes (the English keeps λογός as the Latin pane has it; see Questions). All kept in Greek; in the
+italic lemmata they stand outside the italic, as the Latin chunk sets them.
+Setting: lemmata italic, indented, each its own paragraph: *Sequitur is locus qui constat …* (1112B–C, 0021 ⟦p2⟧), *Cum autem a genere ducetur
+argumentum …* (1113A, ⟦p4⟧), *Commode etiam tractatur …* (1114C, ⟦p6⟧), *Similitudo sequitur …* (1115D–1116B across the column turn, 0022
+⟦p2⟧), *Sequitur similitudinem differentia …* (1118A, ⟦p4⟧). All kept wholly italic. Cicero's words quoted inside the prose (1112D–1113A the
+Mucius response, 1114D *Sit dolus malus …*, 1116D–1117D the induction, the Curian case and the jurists' example) are ROMAN on the plate and
+roman in the English. Commentary paragraphs roman, indented.
+
+### PENDING TEI patches (stint 11; the English renders the plate / the construing printing; no marker)
+- **1111C** (0021 ⟦p1⟧ ⟦s4⟧) *id Aritstoteles σύμβολον nominavit* → *Aristoteles*. Our p563 prints *Aritstoteles* (600 dpi, = TEI; stint 1 saw
+  it on ours only); w2 p549 prints *Aristoteles*. E11 (the construing printing; a printing difference, no `[sic:]`; stint 9's 1100A *neri*
+  precedent). English "Aristotle". Proposed patch:
+  `{"col":"1111C","find":"id Aritstoteles σύμβολον","replace":"id Aristoteles σύμβολον"}`.
+- **1113D** (0021 ⟦p5⟧ ⟦s13⟧) *ne id quod est interius superiori praeponatur ut genus* → *inferius*. Our p564 prints *inferius* (600 dpi: the
+  third letter has the f's top hook; this face's t has a short stub and no hook, compare *ut*, *Et* on the same line), and the third copy (w3
+  p563, first printing) prints *inferius* clearly; w2 p550 prints *interius* (= TEI). The two printings differ; *inferius* is the reading that
+  construes in the argument (the opposition is *superius / inferius* throughout: 1113C *id quod est inferius collocetur*, 1114A *paulo inferius
+  invenire*); *interius* "more inward" names nothing in the scheme. E11, patched toward the first printing (the TEI follows the second here, as
+  at 1095A). English "that which is lower". Proposed patch:
+  `{"col":"1113D","find":"ne id quod est interius superiori","replace":"ne id quod est inferius superiori"}`.
+  ⚑ Judgement for the orchestrator: if *interius* is held to construe, E11 leaves the TEI and the English becomes "more inward".
+- **1114C** (0021 ⟦p6⟧ ⟦s1⟧, lemma) *persequare partes hoc modo; Si dolus malus est* → *hoc modo: Si dolus*. Both printings print a colon (our
+  p564 *modo :*, w2 p550 *modo:*, 600 dpi); the TEI's semicolon is the digitization's. English carries the colon ("in this way: If …").
+  Proposed patch: `{"col":"1114C","find":"partes hoc modo; Si dolus","replace":"partes hoc modo: Si dolus"}`.
+
+### Markers
+- **1113A, 0021 ⟦p4⟧ ⟦s1⟧ `[cj: *si*; read *sit*, "is"]`** (lemma). *dummodo supra si quod sumitur quam id ad quod sumitur*: *si* in both
+  printings (our p564 at 600 dpi, w2 p550), = TEI. A real word that wrecks the clause: *dummodo* wants its verb (*dummodo supra sit quod
+  sumitur* "provided that what is taken is above that to which it is taken"), and Boethius's own paraphrase gives the sense (1113B *ut semper
+  genus superius sit eo ad quod praedicatur*). Same defect and same treatment as stint 1's 1041D *si* → *sit*. Faithful English kept ("provided
+  that above if what is taken than that to which it is taken"), gloss beside it. For the blind read.
+
+### Printing differences and plate marks (E11; no marker, no patch)
+- **1111C** ours λογός, w2 λόγος (above). **1115D** ours ἐπαγωγὴ, w2 ἐπαγωγή (above).
+- **1115A 0022 ⟦s9⟧** ours *rationalis est. animal* (a point, or a worn comma, then lower case), w2 p551 *est, animal* (= TEI). English as the TEI.
+- **1117C 0022 ⟦s19⟧** ours *non succederet, quae vocatur* (comma, 600 dpi), w2 p552 *succederet quae* (= TEI; w2 also misprints *substituto*).
+  The English has the comma (the reading of our printing, which English punctuation needs here); the TEI is not patched (both construe).
+- **1117C 0022 ⟦s21⟧** ours *fingitur. id est*, w2 *fingitur,id est* (= TEI). English as the TEI.
+- Worn sorts, TEI sound: p564 *vitiosnm* (vitiosum).
+
+### Sense, as printed (no marker)
+- **0021 ⟦p1⟧ ⟦s4⟧** *quod notam facit rem* "that it makes known the thing" (*notus*; the *nota* link is not reproducible in English).
+- **0021 ⟦s5⟧** *quoties aliquid ex notatione … colligitur* draws a conclusion → "is inferred" (§0 ruling). [1111C] falls before *colligitur*; kept
+  there ("is [1111C] inferred").
+- **0021 ⟦s6⟧, ⟦s7⟧** *veriloquium* "true-speaking" (stint 10). ⟦s7⟧ *interpretatione nominis notationem Tullius appellat*: ablative
+  *interpretatione*; rendered "Tullius calls the interpretation of the name notation" (the sense of the sentence: the Latin name for the thing).
+  Logged.
+- **0021 ⟦s9⟧** *post liminio* printed as two words (both printings, = TEI, mid-line, not a break); no English exponent ("by postliminium").
+- **0021 ⟦s10⟧** *equa quae frenos recipere solet, id est domita* "a mare which is wont to take the bridles, that is, a tamed one" (plural
+  *frenos*; the lemma 1111A has *frena*).
+- **0021 ⟦s13⟧–⟦s17⟧** the word-pieces of the etymology *post, liminium, meditullium, tullium, legitimum, aeditimum, timum, lex, aedes, limen,
+  limine* kept Latin, italic in the roman prose (stint 10's practice in the lemma); *postliminium* the legal term stays roman (§0). ⟦s13⟧ *supervacuo
+  … productum* "lengthened superfluously"; *protractionem* "a protraction". ⟦s14⟧ *Ad horum nominum formam, meditullium* (no verb) "After the form
+  of these names, *meditullium*", nothing supplied.
+- **0021 ⟦s17⟧** *Scevola P. filius* (both printings *Scevola*): **Scaevola**, the son of P. (ORCHESTRATOR RULING).
+- **0021 ⟦s19⟧** *quem cum populus Romanus … dedisset* "had given him over" (*dare*, kept apart from *dedere* "surrender"); the anchor [1112B] falls
+  before *videbatur*: "who, when he had returned, [1112B] seemed to have returned by postliminium".
+- **0021 ⟦s20⟧** *Idcirco quia si cum hostes recepissent deditum …, non videretur*: *si cum* as printed, "because if, when the enemies had received
+  the one surrendered …, he would not seem"; *praeter acceptionem* "apart from acceptance" (this is the paraphrase that settles stint 10's 1111B
+  `[cj:]`).
+- **0021 ⟦s21⟧** *jure postliminio rediisse* "to have returned by right by postliminium" (*jure* "by right", stint 9).
+- **0021 ⟦p2⟧** lemma: *Mutius* printed (1112C and 1113A, both printings): **Mucius**, the established English form of the jurist's name (the
+  Scaevola ruling applied to a t/c spelling; no earlier occurrence in the work). If the orchestrator wants the printed form, the two sites are
+  0021 ⟦p2⟧ ⟦s2⟧ and ⟦p3⟧ ⟦s9⟧. *pluvia et pluendo* kept Latin (the conjugates named; in the italic lemma they run in its italic; in the prose ⟦p3⟧
+  ⟦s6⟧ italic); *aqua pluvia* "rain water"; *pluendo* "by raining"; *finitimus notationi* "neighbouring to notation" (stint 4). *ambigitur* "there is
+  doubt" (the work's practice).
+- **0021 ⟦p3⟧ ⟦s3⟧** *confinium* "common border". ⟦s7⟧ *diversus nominum terminus* "a diverse ending of the names": *terminus* here the word's
+  ending, not the logical "term" (§0 split by sense; logged).
+- **0021 ⟦p3⟧ ⟦s5⟧, ⟦s8⟧, ⟦p5⟧ ⟦s1⟧, ⟦s15⟧** *colligitur / colligatur / colliguntur*: rain water collecting, and genera and species gathered up the tree:
+  literal gathering, "gathered", logged (§0 *colligere* rule).
+- **0021 ⟦p3⟧ ⟦s8⟧** *Jus est aquam pluviam arceri* "It is right that rain water be kept off"; *nocitura concrescat* "grows together so as to harm".
+  ⟦s9⟧ *atque arceri deberi* "and ought to be kept off" (passive *deberi* as printed; no English exponent).
+- **0021 ⟦p4⟧** lemma: *usque a capite arcessere* "to fetch it all the way from the head"; *citra* "short of it"; *ultimo genere* "by its last genus";
+  *loci vitio, et manu nocens* "by fault of the place, and harming by hand"; *ab arbitro coerceri* "to be restrained by the arbiter".
+- **0021 ⟦p5⟧ ⟦s3⟧** *corpus alterius genus invenies* "thou wilt find body the genus of the other" (*alterius* = of animate body; construes).
+- **0021 ⟦p5⟧ ⟦s12⟧** *ita etiam ex alterius constitutis* "so also from those established of another": *alterius* in both printings (our p564 at
+  600 dpi, w2 p550), = TEI. The sense wanted is "from genera set higher" (*altius*?); a real word, obscure rather than misleading (it asserts
+  nothing false), so no `[cj:]`; rendered as printed. **For the blind read.**
+- **0021 ⟦p5⟧ ⟦s14⟧** *Et sententia quidem talis est* "And the meaning indeed is such" (*sententia* logical "meaning", stint 2).
+- **0021 ⟦p5⟧ ⟦s18⟧** *Si igitur ejus aquae quam quis arceri velit, ne sibi noceat, a vicino genus velit exquirere*: the plate's commas leave *a
+  vicino* between *noceat* and *genus … exquirere*; the English keeps the order and the ambiguity ("which someone would have kept off, lest it
+  harm him, from a neighbour, he should wish to seek out the genus").
+- **0021 ⟦p5⟧ ⟦s19⟧** *hoc enim arceri quis cogitur quod manu fit noxium* "for one is compelled to keep off this, what becomes noxious by hand".
+- **0021 ⟦p5⟧ ⟦s23⟧** *commentarios quos de genere, specie, differentia, proprio, atque accidenti, composuimus, libris quinque digestos* (the second
+  Isagoge commentary, 7777): "property" for *proprium* (7777 / stint 8); *quo caliget* "at which he would grow dim".
+- **0021 ⟦p6⟧** lemma: wording as 7781's rendering of the same Cicero (*dolus malus* "malicious fraud"); *hoc modo* "in this way" (the work's
+  practice) with the plate's colon (pending patch).
+- **0022 ⟦p1⟧ ⟦s1⟧** *ut nisi id quod est superius adhiberi non debeat* "that, unless it is that which is higher, it ought not to be applied": both
+  negatives carried (the rule restated, not reversed).
+- **0022 ⟦s5⟧** *scilicet ut si ita contingit dolus malus* "namely as, if it so happens, malicious fraud" (elliptical as printed; nothing supplied).
+- **0022 ⟦s6⟧** *Nec si enumeramus partes, … idcirco non a genere, sed ab enumeratione partium ducitur argumentum* "Nor, if we enumerate parts, …,
+  is the argument therefore drawn not from the genus, but from the enumeration of parts": both negatives carried; Boethius's point (enumerating
+  species does not turn a genus argument into a partition argument), as ⟦s9⟧ confirms.
+- **0022 ⟦s9⟧** *aggregamus* "join"; *in unaqualibet divisione* "in any one division you please"; *in assumpti continentia generis redigeretur* "might
+  be reduced into the containing of the assumed genus" (*redigere* "reduce", stint 9; *continentia* "containing", stint 2); *fides fieret* "assurance
+  might be produced" (§0).
+- **0022 ⟦s10⟧** *jure dicetur* "it will rightly be called" (adverbial, stint 9's ⟦s59⟧).
+- **0022 ⟦s14⟧** the rule *Quae de genere praedicantur, eadem de specie modis omnibus praedicari* (infinitive, capital as printed): "What things are
+  predicated of the genus, that the same are predicated of the species in all modes".
+- **0022 ⟦s16⟧** *superpositum genus semper species probare desiderat* "the genus set above always desires to prove species".
+- **0022 ⟦s17⟧** *Socrates vero cui fidem praestat homo, quoniam rationalis est, genus hominis non est*: as printed the subject is *Socrates* and the
+  statement ("is not the genus of man") is true but beside the point; the argument wants "man is not Socrates' genus" (*homo* is a species, ⟦s16⟧).
+  Real words, construe; no negative missing; rendered as printed. **For the blind read (polarity-adjacent: which term the *non est* denies of).**
+  *fidem praestat* here logical "furnishes assurance" (§0 *fides* "assurance").
+- **0022 ⟦s18⟧** *et de substantia fides praedicati ducitur* "the assurance of the predicate is drawn also concerning substance"; *quam sortem …
+  speciem … obtinere* "which lot … the species obtains".
+- **0022 ⟦p2⟧** lemma: *vobis*, *vestra*, *vos* (the jurists) "you", plural; *tibi*, *utare*, *te*, *mandaris* thou (§1). *collatio* "collation" (kept apart
+  from *comparatio* "comparison", §0, and *conferre* "bring together", stint 4); *perveniunt quo volunt* "arrive where they wish". *adjicere arbitrum*
+  (lemma) "to add an arbiter", kept apart from Boethius's *arbitrum adigere* (0022 ⟦s15⟧, ⟦s17⟧) "to bring in an arbiter". *Curiana causa* "the Curian
+  case"; *in suam tutelam venisset* "had come into his own tutelage" (literal; no note). *Finge* "Suppose": the anchor [1116B] falls after it in the
+  Latin; placed "Suppose [1116B] that someone". *quae hyperbole dicitur*: Latin on the plate (not Greek), "which is called hyperbole".
+  *ab inferis excitentur* "are raised from the underworld" (also ⟦s22⟧).
+- **0022 ⟦p2⟧ ⟦s4⟧, ⟦p3⟧ ⟦s7⟧–⟦s9⟧** *fidem praestare* of the tutor, partner, procurator: the LEGAL sense, "to keep faith"; *restituendi fides* "the
+  faith of restoring". Departs from §0 *fides* "assurance" (the rhetorical *facere fidem*) because the sense is the law's good faith; ⟦s17⟧ and
+  ⟦p1⟧ ⟦s9⟧ keep "assurance".
+- **0022 ⟦p3⟧ ⟦s1⟧** *expedite* "readily"; *quibus magis … contingerent* "to whom … would rather befall".
+- **0022 ⟦p3⟧ ⟦s3⟧** *sed aliquoties verisimilia colligunt* draws conclusions → "infer verisimilar things" (§0 ruling). The rest of the sentence
+  (*quo id facilius persuadeant …, similitudo rerum saepe est inquirenda*) runs on without a new main clause (anacoluthon); commas as printed.
+- **0022 ⟦p3⟧ ⟦s6⟧, ⟦s10⟧, ⟦s11⟧** *ex pluribus similitudo colligitur*, *Hac similitudinis collectione*, *hoc modo colligitur argumentum*: assembling (the
+  likeness gathered from several instances; the argument put together), "gathered", "gathering", logged (§0 *colligere* rule).
+- **0022 ⟦p3⟧ ⟦s9⟧** *mancipare; remancipare; mancipans; mancipatio fiduciaria* "to mancipate; to remancipate; the one mancipating; fiduciary
+  mancipation" (§0 *mancipatio* "mancipation").
+- **0022 ⟦p3⟧ ⟦s12⟧** *finalia litigia* "boundary disputes"; *arbitrio* "by their decision" (stint 6 *arbitrium* "decision").
+- **0022 ⟦p3⟧ ⟦s17⟧** *ne aquae quidem arcendae … possis adigere* "not even for keeping off water canst thou bring in an arbiter" (*ne … quidem*
+  carried).
+- **0022 ⟦p3⟧ ⟦s19⟧** the Curian case: *scripsit haeredem posthumum* "wrote as heir a posthumous child"; *ante obiret diem* "should meet his day";
+  *firmo judicio* "with firm judgement"; *jure civili instituto … haerede defungi* "die with an heir instituted by civil law"; *substitutio pupillaris*
+  "pupillary substitution" (the standard English term of Roman law); *valeret ita instituta ratio* "whether a method so instituted availed" (*ratio*
+  "method", §0; *valere* "avail", stint 6).
+- **0022 ⟦p3⟧ ⟦s20⟧** *Crassus, igitur multa protulit exempla, quibus ita institutus haeres obtinuisse haereditatem, quae exemplorum commemoratio judices
+  movit*: the accusative-infinitive has no governing verb (anacoluthon; *ostendit* or the like understood); the comma after *Crassus* as printed.
+  Rendered as printed, "by which an heir so instituted to have obtained the inheritance", nothing supplied. For the blind read.
+- **0022 ⟦p3⟧ ⟦s21⟧** *cum fingitur, id est imaginatur, propositio* "when a proposition is feigned, that is, imagined"; *aut se reo facto potuit
+  obligasse* "or could he have bound himself, made a party liable" (*reus* the party bound in the transaction, new row); *minime* "by no means";
+  *nil retinet firmitatis* "retains nothing of firmness".
+- **0022 ⟦p3⟧ ⟦s22⟧** *qua Coelium defendit* (printed *Cœlium*): **Caelius**, the established English form (Cicero's *Pro Caelio*; names ruling).
+- **0022 ⟦p3⟧ ⟦s23⟧** *spatiari ac devagari* "to roam and to wander off"; *causis* "cases" (§0 forensic sense).
+- **0022 ⟦p4⟧** lemma: *sine tutore auctore* "without a tutor authorizing" (stint 5 *tutoris auctoritas* "the authority of a tutor"); *pupillo aut
+  pupillae* "to a male or a female ward"; *Non quemadmodum …, ita …* "Not as …, so canst thou …" (the negative kept at the head, as printed).
+
+### Glossary additions (stint 11; §0 kept)
+| Latin | English | first / note |
+|---|---|---|
+| *nota; notam facere; notatio; veriloquium; ἐτυμολογία, ἔτυμον, λογός; σύμβολον* | mark (§0); to make known; notation (§0); true-speaking (stint 10); Greek kept | 1111B–C |
+| *postliminium; postliminio redire / reverti / regredi; captivitas; jus civis; reversio; protractio; productum* | postliminium (§0); to return / come back by postliminium; captivity; the right of a citizen; reversion; protraction; lengthened | 1111C–D |
+| *dare (Mancinum); dedere; deditio; datio; donatio; acceptio; suscipere* | to give over; to surrender; surrender; giving; gift; acceptance; to take up | 1112A–B (stint 10 *deditio*, *donatio*) |
+| *foedus male ictum* | a treaty badly struck | 1112A |
+| *conjugatio; conjugata (verba); συζυγία; derivatio; confinium; terminus (of a word)* | conjugation; conjugate (words) (§0); Greek kept; derivation; common border; ending | 1112B–D |
+| *aqua pluvia; pluere (pluendo); imber; arcere; arcendae aquae arbiter; fines regere; finium regendorum arbiter; finalia litigia; fluvius; fruges; pascua; campi* | rain water; to rain (by raining); shower; to keep off (stint 6); arbiter for keeping off water; to regulate boundaries (stint 6); arbiter for regulating boundaries; boundary disputes; river; crops; pastures; plains | 1112C–1117B |
+| *manu nocens; loci vitio (nocens); noxius; incommoditas; coercere* | harming by hand; (harming) by fault of the place; noxious; inconvenience; to restrain | 1113A–1114B |
+| *arbiter; arbitrum adigere / adjicere; arbitrium; magistratus* | arbiter; to bring in / to add an arbiter; decision (stint 6); magistrate | 1113A, 1116A, 1117A–B |
+| *ascendere; descensus; maxima / principalia genera; ultimum genus; proximum genus; superponere; praeponere* | to ascend; descent; greatest / principal genera; last genus; nearest genus; to place over; to put before (stint 7) | 1113A–D |
+| *inscitia; vitiosus* | ignorance; faulty | 1113C |
+| *continens (ex continenti); amplior* | the containing (stint 2); ampler | 1113D, 1115C |
+| *dolus malus* | malicious fraud | 1114C (7781's rendering of the same lemma) |
+| *aggregare; redigere (in continentiam)* | to join; to reduce (into the containing) (stint 9) | 1115A–B |
+| *regula* | rule | 1115B |
+| *collatio; collectio (similitudinis); inductio; ἐπαγωγή* | collation; gathering (of likeness); induction (§0); Greek kept | 1115D–1117A |
+| *fidem praestare (legal); fides (restituendi); fiducia; fiduciam accipere; mandare; socius; procurator* | to keep faith; faith (of restoring); trust (§0); to receive a trust; to commission (§0); partner (§0); procurator (§0) | 1115D, 1116D |
+| *mancipare; remancipare; mancipio dare; mancipatio fiduciaria; res non mancipi* | to mancipate; to remancipate; to give by mancipium; fiduciary mancipation; a thing not of mancipium (stint 8) | 1116B, 1116D–1117D |
+| *exempla; ficta exempla; fingere; imaginari; commemoratio exemplorum; hyperbole; muta; ab inferis excitare* | examples; feigned examples; to feign; to imagine; recounting of examples; hyperbole; mute things; to raise from the underworld | 1116A–1117D |
+| *Curiana causa; Curius; Crassus; haeres posthumus / posthumus; substituere; secundus haeres; substitutio pupillaris; obire diem; haerede defungi* | the Curian case; Curius; Crassus; posthumous heir / posthumous child; to substitute (stint 6); second heir (stint 6); pupillary substitution; to meet one's day; to die with an heir | 1116A, 1117B–C |
+| *reus (se reo facto obligare); obligare; contrahere (non jure contractum); momentum; firmitas* | party liable; to bind; to contract (what has not been contracted by right); moment; firmness | 1116B, 1117D |
+| *tutor auctor (sine tutore auctore); pupillus / pupilla* | a tutor authorizing (without a tutor authorizing); male ward / female ward | 1118A lemma |
+| *Mutius (printed); Coelius (printed); Mancinus; Servius; Socrates; Plato* | Mucius; Caelius (established English forms, names ruling); Mancinus; Servius; Socrates; Plato | 1112C, 1117D, 1112A, 1111D, 1115C–1117A |
+
+**placitum sites:** none in 0021–0022 (none in the work, §0; no *placet* either).
+
+### Polarity read (own, stint 11)
+Every *non / nec / neque / nisi / ne / nullus / nihil / nil / nemo / minime / nolle* (and *sine*, *praeter*) in 0021–0022 checked against the English:
+0021 ⟦p1⟧ ⟦s9⟧ *non illud videtur*; ⟦s14⟧ *tullium vero nihil*; ⟦s16⟧ *timum vero nihil omnino*; ⟦s19⟧ *suscipere noluere* "would not receive"; ⟦s20⟧
+*non videretur … nec … nec … nec … praeter acceptionem … qui non sit susceptus, ne deditus quidem*; ⟦s21⟧ *qui non deditus*; ⟦p3⟧ ⟦s2⟧ *multum … non
+differunt*; ⟦s8⟧ *ne defluat*; ⟦p4⟧ lemma *non erit necesse … altera non jubetur*; ⟦p5⟧ ⟦s4⟧ *non necesse erit*; ⟦s7⟧ *non erit necesse … non necesse
+est*; ⟦s8⟧ *nihil differt*; ⟦s13⟧ *ne id quod*; ⟦s15⟧ *non nocens*; ⟦s17⟧ *si locus is non sit*; ⟦s18⟧ *ne sibi noceat … non necesse est*; ⟦s20⟧ *non
+cogitur*; ⟦s22⟧ *in nulla individua … nec est … sed*; ⟦s23⟧ *nihil horum*. 0022 ⟦p1⟧ ⟦s1⟧ *nisi … non debeat* (flagged above, carried); ⟦s6⟧ *Nec si …
+non a genere, sed*; ⟦s9⟧ *non partitione … sed*; ⟦s12⟧ *non id efficit … sed*; ⟦s16⟧ *non potest*; ⟦s17⟧ *non est, sed* (flagged above); ⟦s18⟧ *nemo
+dubitat*; ⟦p2⟧ lemma ⟦s6⟧ *non possis ×2*; ⟦s8⟧ *non potest*; ⟦s10⟧ *nullo modo*; ⟦p3⟧ ⟦s3⟧ *non in omnibus … non tamen solis*; ⟦s13⟧ *non possunt*;
+⟦s17⟧ *non possis, ne … quidem*; ⟦s19⟧ *non succederet*; ⟦s21⟧ *non jure … nullius … non mancipi … minime … non jure … nil*; ⟦s23⟧ *nec idcirco minus*;
+⟦p4⟧ lemma *Non quemadmodum … sine tutore auctore*. All carried; no litotes resolved.
+
+### Owed to stint 12
+- **Page split at the boundary:** p566 right column below the 1118A lemma (*Ejusdem facultatis est similitudines differentiasque cognoscere …* to the
+  foot, chunk 0023) is NOT collated; stint 12 collates it (p566 foot already viewed: no notes; corner 1118 read). Stint 12's 0023 also carries the
+  asterisk note 1119B (p567) and its `[nt:]`.
+- For the blind read: 0021 ⟦p4⟧ ⟦s1⟧ (`[cj:]` *si*); 0021 ⟦p5⟧ ⟦s12⟧ *ex alterius constitutis*; 0021 ⟦p5⟧ ⟦s13⟧ *inferius* (E11 against the TEI's
+  *interius*); 0022 ⟦s17⟧ *Socrates … genus hominis non est*; 0022 ⟦p3⟧ ⟦s20⟧ *quibus … obtinuisse haereditatem* (anacoluthon); 0021 ⟦p1⟧ ⟦s7⟧ ablative
+  *interpretatione*.
+
+### Questions for the orchestrator
+- *Mutius* → "Mucius" and *Coelius* → "Caelius" applied under the names ruling (established English forms); confirm, or the printed forms at
+  0021 ⟦p2⟧ ⟦s2⟧, ⟦p3⟧ ⟦s9⟧ and 0022 ⟦p3⟧ ⟦s22⟧.
+- 1113D *inferius* (first printing, ours + w3) against *interius* (second printing = TEI): E11 applied toward the first printing; confirm that
+  *interius* counts as not construing.
+- Greek accent printing differences (1111C λογός / w2 λόγος; 1115D ἐπαγωγὴ / w2 ἐπαγωγή): left as the TEI and ours print; no patch.
