@@ -1,4 +1,18 @@
-⏸ **UI change ready, deploy held** (Wilson 2026-12-06): uneven column split (PL 1:1.35, PG 1:1.2; source .93/.9rem) + Computus table overrun fix, committed locally (d0683d22, 103a17bd); ships with the next work's deploy (R3 Ad Thalassium), which still needs its own OK.
+## ▶ 2026-12-19 — RULINGS (Wilson: "All your picks with E9 in") + C11 RUNNING
+- **Boethius C11** (7771, *In De int.* ed. minor): ✅ GO, Opus, ≈5M. Brief `data/briefs/BOETHIUS-C11-BRIEF.md` (page map drifts +2 pages
+  in cols 295–386). Glossary RULED: *colligere* = "to infer" (drawing a conclusion), *subalternus* = "subaltern"; live outliers 7788/7787 left as shipped.
+  ▶ Stint 1 launched 2026-12-19. Run file to follow at `translate/boethius-c11/RUN.md`.
+- **D1 *Consolatio***: scope (a) text tier only; Interpretatio as witness, Notae unrecovered and said so on the page. Glossary rows *aevum*, *animus* still owed.
+- **E9 *Periphyseon***: IN, last (after Boethius and the Victorines).
+- **Maximus print Step 0**: ✅ GO, Sonnet (running 2026-12-19 → `translate/MAXIMUS-CANON.md`).
+- ***Capita alia* About fix** (Elias Ekdikos): ships in ONE deploy with the five *Ambigua* source repairs. Deploy still needs Wilson's per-action OK.
+- **PL notes on cruces pages**: numbered-anchor rule applies to NEW work; live phrase-keyed pages left alone.
+- **1204B *intelligibilis***: logged, kept as printed.
+- ✅ **works.json 4152/4154** (9176 Commentarius in Joannem, 9178 De egressu): englishState ours (pages were live; workStatus untouched), 8162212d.
+- **KDP**: lean to keep Vol II/III OUT of KDP Select (free English on migne.app). Prices + per-format submit still Wilson's. Vol II back cover
+  claims the Greek is on migne.app but Declerck QD aren't: reword or note the exception (owed).
+
+✅ (shipped 2026-12-15) **UI change ready, deploy held** (Wilson 2026-12-06): uneven column split (PL 1:1.35, PG 1:1.2; source .93/.9rem) + Computus table overrun fix, committed locally (d0683d22, 103a17bd); ships with the next work's deploy (R3 Ad Thalassium), which still needs its own OK.
 
 ## ▶ 2026-12-14 — VICTORINE TIER A (A1–A6 letters + A8 Walter) BUILT LOCALLY, preflight 13/13 (ecf07b05, local, unpushed)
 - Run file `translate/victorine-a/RUN.md` (all rulings R1–R5, blind fixes). 7 works, 29 chunks, ≈32K words; 18 editors' numbered foot notes recovered (`[fn: N]`, "(N) Ed. note").
