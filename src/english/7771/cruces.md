@@ -631,3 +631,133 @@ take counsel about nothing at all"; 337B *nihil illi negatio officit … nihil a
 nothing"; 337D lemma *non omnia ex necessitate* "not all things" (never "nothing"); *alterum vero minime* "the one not at all"; 338A *non
 fit ex necessitate … non tamen necesse sit … sed non est necesse*; 338B *ut non fieri impossibile non sit* "that not to come about is
 not impossible"; 338C *sed ut non eveniant necesse non est* "but it is not necessary that they not come about".
+
+## Stint 7 (chunks 0016–0018)
+
+Stint 7 (C11g, Opus, 2026-12-19): chunks **0016–0018** (cols 338C/D–346D, 3,763 Latin words) translated and collated word by word
+at the plate. **PDF pages read (our scan `pl064.pdf`, (col+11)/2), corners first:** **p174** (337/338) collated below 338C (lemma
+*Igitur esse quod est …* and 338C–D, the item stint 6 owed); **p175** (339/340); **p176** (341/342, *LIBER SECUNDUS*); **p177**
+(343/344); **p178** (345/346). **Second printing** (`patrologiaecurs12unkngoog.pdf`, (col+7)/2, no repeat): corners read on w2 p172
+(337/338), p173 (339/340), p174 (341/342), p175 (343/344), p176 (345/346); every marker site, every TEI fault and every doubtful reading
+re-read there. **Foot notes: checked zero on pp. 174 (below 338C), 175, 176, 177, 178** (every layer, foot of both columns). No Greek,
+no figure. Tables the TEI carries as text: 345B (full width) and the two squares at 345D and 346D (below). Stopped at 0018 (3,763
+words; 0016–0017 alone would have been 2,227).
+
+**Apparatus fired in 0016–0018: 0 `[sic:]` · 1 `[cj:]` · 0 `[var:]` · 0 `[d:]` · 0 `[ed:]` · 0 `[nt:]` (no `[cn:]`).**
+**TEI faults found: 3** (one word E11, two punctuation E11), filed in `data/briefs/7771-PENDING-TEI-PATCHES.md`.
+
+- **344D, 0018 ⟦p1⟧ s28 `[cj: *finitimis*; read *finitis*, "finite"]`.** Both printings (ours p177, w2 p175) set *ex finiti-*|*mis
+  nominibus*: the word printed is *finitimis*, "neighbouring", a real word. The four propositions are two from finite names and two
+  from infinite names (the same sentence goes on *duae ex infinitis nominibus*; 345C *ex finito nomine et infinito*); "neighbouring
+  names" misleads. Literal + `[cj:]` (Pattern 18), the anchor `[0344D]` after the marker (Latin *finitimis [0344D] nominibus*).
+- **338C lemma, 0016 ⟦p1⟧ s1, TEI fault (E11):** TEI *et non esse, quoa non est*; our scan p174 (300 and 600 dpi) prints *quoa* (italic,
+  the last letter without an ascender), second printing p172 *quod* cleanly. English "what is not"; pending patch toward w2; no marker.
+- **344A, 0018 ⟦p1⟧ s10, TEI fault (E11, punctuation):** TEI *rursus adjunximus Iterum, est non justus homo*; our scan p177 sets
+  *adjunximus* at a line end with no mark, *Iterum* capitalised on the next line; w2 p175 *adjunximus.Iterum,est*. The English carries
+  the stop ("we have adjoined again to just. Again, a man is not-just."); pending patch.
+- **344B–C, 0018 ⟦p1⟧ s22, TEI fault (E11, punctuation):** TEI *privatoria est quae dicit. [0344C] homo est injustus.* (lower-case
+  *homo*, inside one stamped sentence); our scan p177 *dicit.* (a point), w2 p175 *dicit,*. The point strands the example; the English
+  follows w2 with a comma ("that which says, [0344C] man is unjust."); pending patch.
+- **344B, 0018 ⟦p1⟧ s16 *per strinxit*:** both printings *per-*|*strinxit* (ours p177, w2 p175), hyphenated at the line end: one
+  word, *perstrinxit*, "compressed" (2026-12-04 join ruling). TEI `per strinxit` carried as is (a line-break artefact, not patched, as
+  stint 5's *id circo*).
+- **LIBER SECUNDUS (p176, 0016/0017 edge).** Full width across p176 under a rule; 341A and 342A above it close Book I (0016 ends
+  `[0342A]`), 341B and 342B below open Book II (0017 begins `[0341B]`), as stint 1 recorded: the plate's reading order, no fault. Under
+  it, at the head of the left column, *DE ENUNTIATIONIBUS INFINITIS* (ours no stop; w2 *INFINITIS.*), = TEI; the English heads "BOOK
+  TWO." / "ON INFINITE ENUNCIATIONS". On our scan the one gutter letter **B** stands at the first line below the head; on w2 p174 the B
+  stands at the last line ABOVE the rule (*divise ac* B *definita*): a different setting of the band letter; our TEI follows our scan.
+  The empty paragraph 0017 ⟦p1⟧ `[0341B]` is mirrored.
+- **345B–346D, 0018: reading order around the full-width table.** p178 sets 345A–B (left) and 346A–B (right) above a full-width
+  three-row table, then the left column below it (TEI repeats `[0345B]`, *Sed hae, inquit*) and the right column below it (TEI repeats
+  `[0346B]` inside *nisi in his tan-*|*tum*): exactly the TEI's sequence (stint 1). The two squares (345D *Angu-lares* ×2 cut across the
+  diagonals; 346D *non sit / verae* and *Simul / verae* on the diagonals) are carried as the TEI's paragraphs, one English row per
+  printed row: "Angulars" (×2); "not be true", "Together true" (capitals as cut).
+- **346D square, 0018 ⟦p12⟧ *non sit verae*.** Both printings *sit* (ours p178, w2 p176) with plural *verae*; the two diagonals together
+  read *non sit … verae* / *Simul … verae* (the universal angulars cannot be true together; the particular ones can). Rendered "not be
+  true", the number kept; crux only.
+- **0018 tables, ours *nomo*:** the 345D table on our scan p178 prints *Est justus nomo. Non est justus nomo.* (600 dpi), w2 p176 *homo*
+  = TEI. A printing difference; English "man".
+- **0016 ⟦p4⟧ s8 *non tantum jam semper veram vel falsam*:** both printings (ours p175, w2 p173) *tantum*, where the lemma (⟦p3⟧ s3)
+  has *non tamen jam veram vel falsam*. Rendered as printed, "not only already always true or false"; crux only.
+- **0016 ⟦p4⟧ s9 *non necesse esse omnes affirmationes et negationes definite veras esse, sed deest definite*:** both printings print
+  *definite* in the paraphrase AND say it is lacking (Boethius supplies the word in the paraphrase that the lemma, 340B, lacks).
+  Rendered as printed; *subaudiendum est* "it must be understood" (supplied in thought).
+- **0016 ⟦p4⟧ s17 *Quod si res illae minime sunt, constat unam quidem veram esse*:** "But if those things are not at all" (the three
+  cases just refuted), literal; construes.
+- **0016 ⟦p1⟧ s2, s5 (lemma) and ⟦p2⟧ s8 (re-quotation):** *Sed non omne quod est, necesse est esse* "But not everything which is, is it
+  necessary to be" keeps *non* on *omne* (never "it is not necessary that everything be"); *esse quidem vel non esse omne, necesse est,
+  et futurum esse, vel non* "that everything indeed be or not be, is necessary, and that it be future, or not", the same words at ⟦p2⟧ s8 and
+  in 0016 ⟦p4⟧ s14 (where the plate's colon, *non esse: omne necesse est*, is kept).
+- **0016 ⟦p2⟧ s17 *in quo igitur similitudo est contingentis contradictionis et temporalis, neque simplicis necessitatis?*:** "and not of
+  simple necessity", the question mark and the lower-case sequel (*in eo scilicet*) as printed.
+- **0016 ⟦p2⟧ s14 *constitute et definite*** "settledly and definitely"; *res constituta* (⟦p4⟧ s4) "the thing … settled".
+- **0017 ⟦p2⟧ lemma *alia … verba*:** our scan p176 *alis … verbu* (worn sorts, 600 dpi), w2 p174 *alia … verba* = TEI. No action.
+- **0017 ⟦p3⟧ s9–s10:** ours p176 *Nam qui dicit currit currens est dicit … et qui dicit curret* = TEI; w2 p174 *qui dicit curro …
+  et quid dicit curret*. A printing difference; ours construes. *currens est / fuit / erit* "is / was / will be running".
+- **0017 ⟦p3⟧ s6 *Erunt igitur … praeter verbum autem nulla est affirmatio vel negatio, planissime docuit, quae pars …*:** the
+  quotation runs into *planissime docuit* without a connective (both printings); kept as printed.
+- **0017 ⟦p3⟧ s1 *apud veteres … apud antiquos*:** two words, kept apart: "among the men of old … among the ancients".
+- **0017 ⟦p5⟧ s12 *intelligamus*:** ours p177 no stop at the paragraph end (600 dpi), w2 p175 and TEI *intelligamus.*. No action.
+- **0017 ⟦p6⟧ lemma s2 *Dico autem, ut est justus homo est, tertium dico adjacere nomen vel verbum in affirmatione*:** both *est*
+  carried, and both *dico*: "But I say, as, a man is just, is, I say, lies adjacent as a third name or verb in the affirmation" (the
+  second *est* is the word "is", as Boethius's re-quotation at 344A shows, *est tertium adjacere his*). s1 *est tertium, adjacens* "is,
+  a third, is predicated adjacent" (comma as printed). s11 *Est … et non est justo et non justo adjacet* singular kept ("lies").
+- **Examples, 0017–0018 (a convention for C14):** *est homo / non est homo* "man is / man is not" (as 0000); *est non homo* "not-man
+  is" (*non homo* "not-man", hyphenated, as 0003); *est justus homo* "a man is just" (as 0010's *est albus homo*), *est non justus homo*
+  "a man is not-just" (the hyphen marks the infinite name: an affirmation, never "a man is not just"); *non est non justus homo* "a man
+  is not not-just"; *est injustus homo* "a man is unjust"; *est omnis homo (non) justus* and *omnis est homo (non) justus* both "every
+  man is (not-)just"; *est homo non animal / non lapis* "a man is a not-animal / a not-stone". *non currit* "not runs" (as 0005). The
+  verb *est* mentioned as a word: "is" (*verbum est* "the verb is").
+- **0018 ⟦p1⟧ s3 *quanquam primo dicantur in eo quod est, est justus homo*:** in the Latin *est* and *justus* stand first; the English
+  example ("a man is just") puts "man" first, so "although they are said first" refers to the Latin order. Recorded here; the example is
+  rendered by the convention above.
+- **0018 ⟦p1⟧ s25 *Nec his rursus pura negatio est*:** both printings *his* (the sense is *haec*, "nor is this a pure negation").
+  Construes as a dative: "Nor again for these is it a pure negation"; crux only.
+- **0018 ⟦p1⟧ s15:** TEI *quia superius* = w2 p175 *quia*; our scan p177 *quis* (600 dpi; the last letter as *s*). Printing difference;
+  English "because". *eo scilicet loco* (ours *eo* at the line end, w2 *eo*).
+- **0018 ⟦p1⟧ s17, s41 *ad consequentiam*** "with respect to consequence" (*ad similitudinem* "with respect to likeness"), kept apart from
+  the lemma's *secundum consequentiam* "according to consequence" (0017 ⟦p6⟧ s3).
+- **0018 ⟦p5⟧ s1 *in Analyticis, id est resolutoriis*** "in the *Analytics*, that is, the *Resolutories*" (7789/7781); s2 *duos
+  resolutorios libros de Syllogismo* "two resolutory books on the Syllogism"; 0017 ⟦p6⟧ lemma *in resolutoriis* "in the *Resolutories*".
+- **0018 ⟦p10⟧ s5 *de Sylla … de Catone*** "of Sulla … of Cato" (names in English form, as the tier).
+- **0018 ⟦p10⟧ s1 *nunquam cum hac vera esse potest: illa quae dicit*:** the plate's colon (both printings) kept: "never can it be true
+  with this: that which [0346C] says …".
+- **Anchors:** 0016 ⟦p2⟧ s10 `[0339C]` inside "one true [0339C] part" (Latin *unam veram [0339C] habere partem*); s17 `[0340A]` before
+  "what is apart from the addition of time"; 0017 ⟦p4⟧ s1 "man [0342C] is not", ⟦p5⟧ s3 "not-man [0342D] is not"; 0018 ⟦p5⟧ s2 "two
+  [0345C] resolutory books", s9 "of the [0345D] infinite name". Order unchanged throughout.
+
+**Terms §0 lacks (used here; propose for the glossary):** *innominatum* "the unnamed" (341B); *cognatio* "kinship" (340B, as 7789);
+*nuncupatio* "naming" (339A, as 7777); *necessarium temporale; temporaliter* "the temporal necessary; temporally" (338D); *constitute*
+"settledly"; *divise* "dividedly" (341D); *dividere* (a contradiction) "to divide"; *provenire* "to come forth"; *dubitabilis* "doubtful";
+*diversitas* "diversity" (342A); *subaudire* "to understand (supply in thought)"; *informare* "to give form to" (341C); *principatus*
+"primacy"; *veteres / antiqui* "the men of old / the ancients"; *extrinsecus (tempora)* "(the times) outside" (342C); *quantitas* "quantity"
+(342D, the determinations *omnis/quidam*); *habitus* "habit" (344C, as 7784); *privatorius* "privative" (§0) and *privatoriae* (pl.)
+"privative (ones)"; *injustus; justitia* "unjust; justice"; *finitimus* "neighbouring" (the `[cj:]`); *resolutorius* "resolutory",
+*Resolutorii / Analytica* "the *Resolutories* / the *Analytics*"; *expositio; explanatio; expositor* "exposition; explanation;
+expositor"; *perstringere* "to compress"; *secludere* "to shut off"; *compar* "peer"; *reponere* "to restore"; *fugare* "to put to
+flight"; *subtrahere* "to withdraw"; *recedere* "to recede"; *subscribere* "to write below"; *Alexander, Porphyrius, Aspasius,
+Herminus* "Alexander, Porphyry, Aspasius, Herminus"; *Philoxenus, Romulus, Sylla, Cato* "Philoxenus, Romulus, Sulla, Cato".
+
+**Differences between the two printings, 338C–346D (no action unless stated):** 338C ours *quoa* / w2 *quod* (pending patch); 341A–B
+the band letter B set above the rule on w2, below it on ours; 341B head ours *INFINITIS* / w2 *INFINITIS.*; 341B lemma ours *alis …
+verbu* / w2 *alia … verba* = TEI; 342A ours *currit … qui dicit curret* = TEI / w2 *curro … quid dicit*; 343A ours *intelligamus* / w2
+*intelligamus.* = TEI; 344A ours *adjunximus Iterum* / w2 *adjunximus.Iterum* (pending patch); 344A ours *quis* / w2 *quia* = TEI; 344B ours
+*dicit.* = TEI / w2 *dicit,* (pending patch); 345D ours *nomo* (×2) / w2 *homo* = TEI. The two printings set every page of the range with
+different line breaks.
+
+**Polarity read (0016–0018), every *non, nec, neque, nisi, nullus, nihil, nunquam, minime, ne … quidem* checked paragraph by paragraph
+against the English:** all carried. 338C lemma *non omne … nec omne … non esse* "not everything … nor everything … not to be" (never
+"nothing"); 339A *non sedeam … non ex necessitate inest* "that I not sit … is in me not from necessity"; 339A *fieri ut non sit non
+potest* "it cannot come about that it not be"; 339B *nec idem est … non esse … non inest … non habeo* (eight negatives, eight in the
+English); 339C *sed non est necesse esse, nec rursus necesse est non esse*; 339C *non erit ipsorum una definite vera* "one of them will
+not be definitely true" (never "neither"); 339D *nullus potest dividere* "no one can divide"; 340A *neque simplicis necessitatis* "and not
+of simple necessity"; 340A lemma *non semper sunt, et non semper non sunt* both kept; 340B lemma *non est necesse omnis affirmationis*
+"it is not necessary, of every affirmation"; 340C *si … semper non essent, eas non esse, necesse esset* both kept; 341A *nunquam
+definite* "never … definitely"; 342A *utraeque enim non erunt simul … nec quoniam neutrum verum est*; 342A *minime sunt* "are not at
+all"; 341B lemma *non homo … non dico … non currit, non verbum dico*; 342D *in terminis non haberi* "are not had in the terms"; 343A–B
+lemma *duae vero minime* "but two not at all"; *non est non justus homo* "a man is not not-just" (two negations, the second the
+infinite name's); 344C *neque illa … plena affirmatio est* "neither is that a full affirmation"; *Nec his … pura negatio est*; 345A
+*non solum negatio* "not only a negation"; 345B *Nihil enim similis* "in nothing similar"; *nulla rationis similitudine* "by no
+likeness"; 346A *non conjunguntur*; *Neque enim quisquam … nec vero*; 346B *a se … non recedunt* "do not recede from one another";
+346C *nunquam cum hac vera esse potest* "never can it be true with this"; *ne hae quidem simul verae esse possunt* "not even these can
+be true at once"; 346C *non insint … non insunt* "are not in naturally"; 346D square *non sit verae* "not be true".

@@ -1,0 +1,61 @@
+{
+ "_note": "Stint-scoped plate-read record, C11g (stint 7) for 7771, 2026-12-19. MERGE INTO data/plate-reads.json under works.7771. Corners read FIRST on every page. Our scan pp. 174 (below 338C, the item stint 6 owed), 175, 176, 177, 178 (cols 338C-346D) collated WORD BY WORD against src/latin/7771 chunks 0016-0018 (depth 'full'). Every marker site, TEI fault and doubtful reading re-read on the second printing (w2 pp. 172-176 = (col+7)/2, corners read on all five). RESULT: checked zero on foot notes (pp. 174-178, every layer, foot of both columns); no Greek, no figure; tables 345B (full width), 345D, 346D carried as TEI text; one [cj:] fired (344D finitimis, both printings); three TEI faults (338C quoa -> quod E11; 344A missing stop before Iterum E11; 344B dicit. -> dicit, E11: pending patches).",
+ "7771": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 11)/2 from p173 (p174 = 337/338 ... p178 = 345/346), read at the corners",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf; PDF page = (column + 7)/2, no repeat: corners read at p172 (337/338), p173 (339/340), p174 (341/342), p175 (343/344), p176 (345/346)",
+  "reads": [
+   {
+    "page": "p174",
+    "from": "0338C",
+    "to": "0338D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "337 / 338",
+    "found": "337/338; no notes (foot of both columns read); lemma 'Igitur esse quod est' and 338C-D ('Nunc quid sit ... sicut') collated word by word against chunk 0016, the item stint 6 owed; lemma ours 'quoa' (600 dpi) / w2 p172 'quod': TEI 'quoa', pending patch toward w2 (E11)"
+   },
+   {
+    "page": "p175",
+    "from": "0339A",
+    "to": "0340D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "339 / 340",
+    "found": "339/340; no notes; collated word by word against chunk 0016; plate = TEI; 340D 'non tantum jam semper' and 'sed deest definite' both printings (w2 p173), crux only"
+   },
+   {
+    "page": "p176",
+    "from": "0341A",
+    "to": "0342D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "341 / 342",
+    "found": "341/342; full-width LIBER SECUNDUS under a rule mid-page (341A, 342A above close Book I; 341B-D, 342B-D below), left-column head DE ENUNTIATIONIBUS INFINITIS (no stop; w2 p174 with stop); one gutter B below the head (w2: above the rule); no notes; collated word by word against chunks 0016-0017; lemma ours 'alis ... verbu' (worn) / w2 'alia ... verba' = TEI; 342A ours 'currit ... et qui dicit curret' = TEI / w2 'curro ... et quid dicit'"
+   },
+   {
+    "page": "p177",
+    "from": "0343A",
+    "to": "0344D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "343 / 344",
+    "found": "343/344; no notes; collated word by word against chunks 0017-0018; 343A ours 'intelligamus' no stop / w2 p175 stop = TEI; 344A ours 'adjunximus Iterum' (no mark) / w2 'adjunximus.Iterum' (pending patch); 344A ours 'quis' / w2 'quia' = TEI; 344B 'per-|strinxit' both (TEI 'per strinxit', line-break artefact, not patched); 344B ours 'dicit.' = TEI / w2 'dicit,' (pending patch); 344C-D 'ex finiti-|mis' = finitimis both printings: [cj:]; 'Nec his' both (crux)"
+   },
+   {
+    "page": "p178",
+    "from": "0345A",
+    "to": "0346D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "345 / 346",
+    "found": "345/346; no notes; collated word by word against chunk 0018; reading order 345A-B, 346A-B, full-width three-row table, 345B-D below it, 346B-D below it = TEI; square at 345D ours 'Est justus nomo. Non est justus nomo.' (600 dpi) / w2 p176 'homo' = TEI, 'Angu-lares' x2 on the diagonals; square at 346D 'non sit / verae', 'Simul / verae' both printings (crux)"
+   }
+  ]
+ }
+}
