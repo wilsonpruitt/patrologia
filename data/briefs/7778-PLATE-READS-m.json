@@ -1,0 +1,51 @@
+{
+ "_note": "Stint-scoped plate-read record, C12m (stint 13) for 7778, 2026-12-19. MERGE INTO data/plate-reads.json under works.7778 (stint 14 writes data/briefs/7778-PLATE-READS-n.json). p569 right column below the 1124B lemma (owed from stint 12: 'Expedito adjunctorum loco ...' to the foot), pp. 570 and 571 whole, and p572 upper section (1129A-C left, 1130A-C right) down to the full-width LIBER QUINTUS head, collated against src/latin/7778 chunks 0026-0027 at 300 dpi (600 dpi at 1124D 'et id' and 1130C 'dil gentius'); corners read; every foot of page viewed whole. Variant and defect sites re-read on the second printing (w2 p555 = 1123/1124, p556 = 1125/1126, p557 = 1127/1128, p558 = 1129/1130, 300 dpi; map (col - 13)/2 holds). p572 lower section below the LIBER QUINTUS head (1129C-D left 'De omnibus quidem hypotheticis syllogismis', 1130C-D right, chunk 0028) viewed for notes only (none; signature PATROL. LXIV. / 36), NOT collated: stint 14 collates it.",
+ "7778": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 15)/2 (confirmed at the corners pp. 569-572)",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf; PDF page = (column - 13)/2 (confirmed at the corners w2 p555 = 1123/1124, p556 = 1125/1126, p557 = 1127/1128, p558 = 1129/1130)",
+  "reads": [
+   {
+    "page": "p569",
+    "from": "1124B",
+    "to": "1124D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1123 / 1124",
+    "found": "owed from stint 12: right column below the lemma '... ut cohaerere nunquam possit.' from 'Expedito adjunctorum loco' (roman, indented) to the foot ('... eodem quoque modo') collated against chunk 0026 s1-s14; = TEI word for word except two sites: 1124D 'id quod praecedit et id quod comitatur' (600 dpi: 'et'; w2 p555 'et') where the TEI has 'si' (digitization fault, PENDING patch); 1124D 'sed eo distant, quod' (comma, both printings) where the TEI has no comma (PENDING punctuation patch). Gutter letters C, D where the TEI anchors them. Foot viewed whole: empty. No figures"
+   },
+   {
+    "page": "p570",
+    "from": "1125A",
+    "to": "1126D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1125 / 1126",
+    "found": "both columns collated against chunk 0026 s14-s50; = TEI word for word. Plate defects carried by the TEI: 1125C 'Repugantia sunt ita' (non-word; w2 p556 the same) -> [sic:]; 1126D 'rei perititiam profitetur' (non-word, mid-line; w2 p556 the same) -> [sic:]. Printing differences (ours = TEI, construes; nothing changes): 1126A w2 'nisi conditione,copulentur' for ours 'nisi a conditione copulentur'; 1126D w2 'Neque etiam ambulationem' for ours 'Neque enim'. Gutter letters A-D where the TEI anchors them. Foot viewed whole: empty. No figures"
+   },
+   {
+    "page": "p571",
+    "from": "1127A",
+    "to": "1128D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1127 / 1128",
+    "found": "both columns collated against chunk 0026 s50-s83; = TEI word for word, including 1127C 'speciem genus praecedit' (w2 p557 the same) -> [cj:] (real word, reverses the sense). Gutter letters A-D where the TEI anchors them. Foot viewed whole: empty. No figures"
+   },
+   {
+    "page": "p572",
+    "from": "1129A",
+    "to": "1130C",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1129 / 1130 (running head LIB. V.)",
+    "found": "upper section (1129A-C left, 1130A-C right) collated against chunk 0026 s83-s99; = TEI word for word except 1130C 'dil gentius': our copy sets 'dil' + a low point + 'gentius' (600 dpi: the i dropped), w2 p558 'diligentius' -> E11 PENDING patch toward the second printing. Double rule; full-width 'LIBER QUINTUS.' (chunk 0027, empty anchor paragraph [1129], plate order as stint 1 found). Lower section (chunk 0028) viewed for notes only, NOT collated. Foot viewed whole: signature PATROL. LXIV. / 36, no notes. No figures"
+   }
+  ]
+ }
+}
