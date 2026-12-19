@@ -1,0 +1,51 @@
+{
+ "_note": "Stint-scoped plate-read record, C12b (stint 2) for 7778, 2026-12-19. MERGE INTO data/plate-reads.json under works.7778 (stint 3 writes data/briefs/7778-PLATE-READS-c.json). Pages 531 (lower right column, 1048A 'Post divisionem' onward), 532, 533 and 534 (to 1054B, end of the Cicero lemma 'longeque disjuncta sunt.') collated WORD BY WORD at 300 dpi against src/latin/7778 chunks 0002-0003; corners read; every foot of page viewed (no notes); variant sites re-read on the second printing (w2 pp. 517, 518, 520). p534 below the lemma (1054B 'Post diffinitionem loci' onward, chunk 0004) viewed whole for notes but NOT collated: stint 3 collates it.",
+ "7778": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 15)/2 (confirmed at the corners pp. 531-534)",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf; PDF page = (column - 13)/2 (confirmed: w2 p517 = 1047/1048, p518 = 1049/1050, p520 = 1053/1054)",
+  "reads": [
+   {
+    "page": "p531",
+    "from": "1048A",
+    "to": "1048D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1047 / 1048",
+    "found": "right column from 'Post divisionem logicae disciplinae' (1048A) to 'Ad' (1048D) collated word by word against chunk 0002; 1048D both printings 'nunc explicandi locus' (TEI 'explicandis': PENDING patch); 1048B 'quod rationem quae faciat fidem' both printings (= TEI); no figures; no foot notes"
+   },
+   {
+    "page": "p532",
+    "from": "1049A",
+    "to": "1050D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1049 / 1050",
+    "found": "1049/1050; running head IN TOPICA CICERONIS COMMENTARIA. LIB. I.; collated word by word against chunk 0002; 1049B 'contradictio prohibetur' both printings (w2 p518 worn 'probibetur') -> [cj:]; 1049B ours 'hoc enim ipse quo', w2 p518 'ipso' (= TEI; printing difference, no change); 1049B ours 'utrumne' (= TEI), w2 'utrumque'; 1050A both printings 'Hi vero sunt' (TEI 'Ili': PENDING patch); no figures; no foot notes"
+   },
+   {
+    "page": "p533",
+    "from": "1051A",
+    "to": "1052D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1051 / 1052",
+    "found": "1051/1052; collated word by word against chunk 0002; text = TEI; no figures; no foot notes"
+   },
+   {
+    "page": "p534",
+    "from": "1053A",
+    "to": "1054B",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1053 / 1054",
+    "found": "1053/1054; collated word by word against chunks 0002-0003 down to the end of the italic lemma 'longeque disjuncta sunt.' (1054B); 1053D 'maxime propositionis differentia' both printings (= TEI; w2 p520); 1054B 'Topica Ciceronis' roman; lemma italic, indented, own paragraph; below it 'Post diffinitionem loci' (chunk 0004, 1054B-) viewed for notes only, collation owed to stint 3; no figures; no foot notes"
+   }
+  ]
+ }
+}

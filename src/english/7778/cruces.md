@@ -141,6 +141,12 @@ of *placitum* in 7778. Later stints: nothing to add unless a re-chunk changes th
 - **1042C** Cicero's proem *et si admonitore non egis* → *eges*. Our p528 prints a dropped sort *eg s,*; the second printing (w2 p514,
   300 dpi) prints *eges*; the TEI's *egis* is the digitizer's guess at our damaged copy. E11: English follows the construing printing,
   "even if thou needest no reminder". Proposed patch: `{"col":"1042C","find":"admonitore non egis","replace":"admonitore non eges"}`.
+- **1048D** (stint 2, chunk 0002 ⟦s20⟧) *nunc explicandis locus* → *explicandi*. Both printings print *explicandi* (our p531, w2 p517,
+  300 dpi, zoomed: no *s*); the TEI's *explicandis* does not construe. English renders the plate, "the place does not now seem suited
+  for explaining". Proposed patch: `{"col":"1048D","find":"nunc explicandis locus","replace":"nunc explicandi locus"}`.
+- **1050A** (stint 2, chunk 0002 ⟦s42⟧) *Ili vero sunt praedicatus* → *Hi*. Both printings print *Hi* (our p532, w2 p518); *Ili* is a
+  non-word of the digitization. English renders the plate, "And these are". Proposed patch:
+  `{"col":"1050A","find":"Ili vero sunt praedicatus","replace":"Hi vero sunt praedicatus"}`.
 
 ## Stint 1 (chunks 0000–0001, 1039D–1048A, 3,017 Latin words; pp. 527–531 collated word by word)
 
@@ -191,3 +197,94 @@ All carried; no litotes resolved.
 - Collate p531 lower half (1048B–) and onward from p532; chunk 0002 is one printed paragraph of 2,556 words (1048B–1054B).
 - File the 1042C *eges* patch (orchestrator decides whether to re-chunk; re-chunking erases the sentence stamps, and mark-sentences is
   not to be re-run by a stint).
+
+## Stint 2 (chunks 0002–0003, 1048A–1054B, 2,614 Latin words; pp. 531 lower right column–534 collated word by word)
+
+### Collation result
+p531 right column from *Post divisionem* (1048A), pp. 532, 533, and p534 down to the end of the lemma *longeque disjuncta sunt.* (1054B),
+read at 300 dpi against the chunk text, corners first (1047/1048, 1049/1050, 1051/1052, 1053/1054; running heads AN. MANL. SEV. BOETII /
+IN TOPICA CICERONIS COMMENTARIA. LIB. I.). Column marks A–D all where the TEI anchors them. No figures; **no foot notes on any of the four
+pages** (each page foot viewed whole). Two TEI faults → PENDING patches (§2: 1048D *explicandi*, 1050A *Hi*); otherwise the TEI is the
+plate word for word, including the readings below. Variant sites re-read on the second printing (w2 pp. 517, 518, 520).
+Setting: chunk 0002 is one printed paragraph, roman, indented, 1048A–1054B (no break inside it on the plate); chunk 0003 is Cicero's
+lemma, italic, indented, its own paragraph (kept wholly italic, wording as 7781 0004 ⟦s7⟧/⟦s10⟧–⟦s11⟧ for the same lemma).
+
+### Markers
+- **1049B, 0002 ⟦s25⟧ `[cj: *prohibetur*; read *perhibetur*, "is called"]`.** *Coelum rotundum esse, et non esse, contradictio
+  prohibetur*: printed *prohibetur* in both printings (our p532 clean; w2 p518 worn *probibetur*); the TEI the same. A real word ("is
+  prohibited") where the sentence names the pair (⟦s24⟧ *totum hoc contradictio nuncupatur*); the work's own *perhibetur* "is termed"
+  (1045C *sophistica … cavillatoria perhibetur*) is the verb wanted. Faithful English kept: "is a contradiction prohibited".
+
+### Printing differences (E11; no marker, no patch)
+- **1049B ⟦s26⟧** *hoc enim ipso quo dubitabilis est*: our p532 prints *ipse*, w2 p518 *ipso* (= TEI). *ipse* does not construe; the
+  TEI already carries the construing printing; English "by this very thing".
+- **1049B ⟦s27⟧** *utrumne coelum rotundum sit*: ours *utrumne* (= TEI), w2 *utrumque*; ours construes; nothing changes.
+
+### Sense, as printed (no marker)
+- **1048B ⟦s8⟧** *et id esse argumentum dicamus, quod rationem quae faciat fidem*: both printings print the accusative *rationem* with
+  no verb in the *quod* clause. Construed as ⟦s13⟧'s full form *id esse argumentum quod sit ratio* and rendered by the tier ruling,
+  subject-first: "say that what is a reason which produces assurance is an argument". Nothing supplied in brackets.
+- **⟦s13⟧** *id esse argumentum quod sit ratio, rei dubiae faciens fidem* "what is a reason producing assurance for a doubtful matter is
+  an argument" (*hoc esse A quod B* ruling; the definition is thereby subject-first, as ruled).
+- **⟦s17⟧** *Propositio vero est ratio verum falsumve designans*: *ratio* "account" here (§0 split: the definiens of a proposition, not
+  the faculty); ⟦s5⟧/⟦s105⟧ *ratio … faciat fidem* stays "reason" (the definition of argument, as 1041C/1048A).
+- **⟦s32⟧** *eam sibi quaestionis partem assumpserit, quam esse defendit*: "that part of the question which he defends, that it is" (the
+  affirmative part, *esse*, against ⟦s33⟧ *non esse*).
+- **⟦s37⟧** *ne dum stupeamus* (printed in two words, both printings) "much less should we be astonished".
+- **⟦s47⟧** *Omnis autem quaestio … necesse est ut …*: anacoluthon as printed; the English keeps the hanging subject.
+- **⟦s63⟧** *ejus conclusionis … illa quasi effectrix et propria propositio videtur esse, quae prima est; haec autem est, omnis homo
+  substantia est*: *haec* most naturally the conclusion just named; the English keeps the printed order and the ambiguity ("and this is,
+  every man is substance").
+- **⟦s82⟧** *in paucas atque universales colligere differentias*: literal gathering, rendered "gather" and logged (§0 *colligere* rule).
+- **⟦s91⟧** *Item propositiones a partibus ductae … genus est, quod a partibus*: nominative *propositiones* where ⟦s90⟧'s pattern wants a
+  genitive; anacoluthon rendered as printed ("Likewise propositions drawn from the parts, … the genus is that which is from the parts").
+- **⟦s95⟧** *ut fit integer locus argumenti sedes*: indicative *fit* after *ut*; rendered "so that the place comes to be, entire, the seat
+  of an argument".
+- **1053D ⟦s102⟧** *locus putabitur maxime propositionis differentia*: both printings (our p534, w2 p520) *maxime* for *maximae*, the
+  e/ae spelling (Pattern 9, attested orthography, not a defect); the run of the paragraph (*maximae propositionis differentia* ×3) settles
+  the sense: "the difference of the maximal proposition". Logged, no marker.
+- **⟦s105⟧** *quae sit vero res dubia, id est pars altera quaestionis* "the one part of the question" (*altera* = one of the two, as
+  ⟦s29⟧ *ex alterutra parte*).
+- **⟦s107⟧** *Topica Ciceronis atque Aristotelis* is roman on the plate; italic *Topics* in the English per §0 (the books are meant).
+- **⟦s20⟧ / ⟦s49⟧** Boethius's own *De topicis differentiis*: ⟦s20⟧ printed lower-case *de topicis differentiis* "concerning topical
+  differences" (roman, the subject); ⟦s49⟧ *in Topicis differentiis*, capital, "in the *Topical Differences*" (the title).
+
+### Glossary additions (stint 2; §0 kept)
+| Latin | English | first / note |
+|---|---|---|
+| *praedicatus (terminus); subjectus; praedicare; subjicere; supponere* | predicate; subject; to predicate; to subject; to place under | 1050A |
+| *terminus major / minor / medius; extremi termini* | greater / lesser / middle term; extreme terms | 1050A (7787 "greater / lesser") |
+| *propositio major / minor* | greater / lesser proposition | 1051A. Kept "greater / lesser", not "major / minor premise", so the link to the greater/lesser term and to *maxima propositio* "maximal proposition" stays visible (⟦s66⟧–⟦s67⟧ build the maximal on the greater and lesser) |
+| *medietas* | middle | 1050C, 1051A (*medietatis inventio* "the discovery of a middle"); as 1047B *de medietate* "about the middle" |
+| *dubitabilis; indubitatus; ambiguus* | doubtable; undoubted; ambiguous | 1048D |
+| *contradictio; affirmatio; negatio* | contradiction; affirmation; negation | 1049A |
+| *astruere; destruere; ponere; oppugnare; labefactare* | to establish; to destroy; to posit; to attack; to shake | 1049B (*astruere* as 7781/7771) |
+| *ratiocinatio* | reasoning | 1053B (7781) |
+| *contextio; contexio; elocutio; prolatio / proferre* | contexture; contexture; elocution; proffering / to proffer | 1050B, 1053B (*prolatio* as 7771; *elocutio* as 7781) |
+| *sententia; mens; sensus* | meaning; mind; sense | 1053B–D (*sententia* "meaning" as 7781's logical sense) |
+| *continentia (differentiarum); continens* | containing; containing | 1052D (7771 "containing") |
+| *differentia divisibilis / specifica* | divisive / specific difference | 1052C. "divisive" for the technical dividing difference; 1046A *divisibilis* (of the power of discovery) stays "divisible" |
+| *universalis; particularis; indefinitus; singularis; individuus* | universal; particular; indefinite; singular; individual | 1051C (7781/7771) |
+| *enthymema* | enthymeme | 1050B (§0) |
+| *constanter; pronuntiative* | firmly; declaratively | 1048D |
+| *haerere (in ipso); extrinsecus; quodammodo affecta* | to be fixed (in the thing itself); from without; in some manner disposed | 1054B lemma, as 7781 0004 |
+| *Analytici (priores, posteriores); Topicae differentiae* | *Analytics* (prior, posterior); *Topical Differences* | 1051B, 1050B; italic as titles |
+| *regnum; consulatus* | kingship; consulate | 1051D |
+
+**placitum sites:** none in 0002–0003 (none in the work, §0).
+
+### Polarity read (own, stint 2)
+Every *non / nec / neque / nisi / ne / nullus / nihil / nemo / minime* in 0002–0003 checked against the English: ⟦s4⟧ *Non … docet …
+sed*; ⟦s6⟧ *non sunt, ne … quidem … non est … ne … quidem*; ⟦s9⟧ *Minime* "By no means"; ⟦s10⟧ *nemo dubitat*; ⟦s11⟧ *Nullo modo … nihil
+… nisi*; ⟦s12⟧ *Nisi … non poterit*; ⟦s15⟧ *non poterit, nullo modo*; ⟦s20⟧ *non videtur*; ⟦s21⟧ *non vero … neque … nemo … et non esse*;
+⟦s22⟧ *an non sit*; ⟦s24⟧ *non est*; ⟦s25⟧ *et non esse*; ⟦s27⟧ *an non sit*; ⟦s28⟧ *non est … nec*; ⟦s30⟧ *Nihil … interest*; ⟦s33⟧
+*non esse*; ⟦s34⟧ *non totam … sed*; ⟦s36⟧ *minus … ne … causetur* "let him not allege"; ⟦s37⟧ *ne dum … non omnia*; ⟦s44⟧ *nullo modo*;
+⟦s45⟧ *non dicitur, nemo*; ⟦s48⟧ *nisi … non poterit*; ⟦s52⟧ *non recedit*; ⟦s53⟧ *non potest … nisi*; ⟦s61⟧ *nihil … aliud*; ⟦s64⟧
+*minime dubitat* "does not doubt at all"; ⟦s65⟧ *non intelligit minime comprehendit* "does not at all grasp … does not understand";
+⟦s69⟧ *nullus … non est … non est*; ⟦s71⟧ *non egeant*; ⟦s72⟧ *non quaeritur*; ⟦s74⟧ *minime continentur* "are in no way contained";
+⟦s75⟧ *neque indigens*; ⟦s77⟧ *non esse … non autem … non est*; ⟦s78⟧ *non videtur … sed*; ⟦s84⟧ *et si non vere*; ⟦s96⟧, ⟦s102⟧ ×1,
+⟦s104⟧ *non est dubium quin*; ⟦s102⟧ *nihilominus*; ⟦s109⟧ *non … sed*. 0003: none. All carried; no litotes resolved.
+
+### Owed to stint 3
+- **Page split at the boundary:** p534 below the lemma (*Post diffinitionem loci*, 1054B/C onward, chunk 0004) is NOT collated; stint 3
+  collates it (p534 foot already viewed: no notes).
