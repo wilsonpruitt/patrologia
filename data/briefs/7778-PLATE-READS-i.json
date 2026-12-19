@@ -1,0 +1,51 @@
+{
+ "_note": "Stint-scoped plate-read record, C12i (stint 9) for 7778, 2026-12-19. MERGE INTO data/plate-reads.json under works.7778 (stint 10 writes data/briefs/7778-PLATE-READS-j.json). p556 right column below 1098A (owed from stint 8: the italic lemma 'Sunt etiam alia genera definitionum ... qui sit definitionis modus.' and 'Hunc locum Victorinus ...' to the foot), pp. 557 and 558 whole, and p559 down to 1104D '... ex accidentibus communitatibus congregantur.' collated WORD BY WORD at 300 dpi against src/latin/7778 chunks 0017-0018 (600 dpi at the Greek of 1099A-D and at 1100A 'neri'); corners read; every foot of page viewed whole. Variant site and Greek re-read on the second printing (w2 p543 = 1099/1100 at 600 dpi; map (col - 13)/2 holds there). p559 right column below 1104D (the italic lemma 'Partitionum autem et divisionum genus ...' with Greek eidéas, chunk 0019) viewed for notes only (none), NOT collated: stint 10 collates it.",
+ "7778": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 15)/2 (confirmed at the corners pp. 556-559)",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf; PDF page = (column - 13)/2 (confirmed at the corners w2 p543 = 1099/1100)",
+  "reads": [
+   {
+    "page": "p556",
+    "from": "1098A",
+    "to": "1098D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1097 / 1098",
+    "found": "owed from stint 8: right column below '... tectumque perficiunt.': the italic lemma 'Sunt etiam alia genera definitionum, sed ad hujus libri institutum illa non pertinent, tantum est dicendum qui sit definitionis modus.' (indented, own paragraph) and 'Hunc locum Victorinus ...' to '... aliae sunt quae singulis nomi-' at the foot (roman, indented), collated against chunk 0017; = TEI word for word (1098B 'conticescere'; 'promuntur' worn). Gutter letters B, C, D where the TEI anchors them. Foot: signature PATROL. LXIV. / 35; no note (as stint 8 recorded). No figures; no Greek in this part"
+   },
+   {
+    "page": "p557",
+    "from": "1099A",
+    "to": "1100D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1099 / 1100",
+    "found": "both columns collated word by word against chunks 0017 (to the end of the lemma 'Sic igitur veteres praecipiunt ... definiendum est.', 1100C-D, italic, indented, own paragraph) and 0018 (from 'Definitionis ratione proposita', 1100D, roman, indented, to 'Qui sit in omnibus, quae-' at the column foot; 'cunque' opens p558); = TEI except 1100A 'per quamdam laudem neri potest': ours prints 'neri' (600 dpi: the fi ligature has lost its top), = TEI; w2 p543 prints 'fieri' -> PENDING patch neri->fieri (E11, the construing printing). 1099A 'conticere?' printed (against 1098B 'conticescere'), = TEI. GREEK read at 300 dpi ours and 600 dpi w2 p543 (ours is 1-bit and fills the accents at 600): 1099A κατ' ἀν-|τίλεξιν, τύπος (ours a comma after it, w2 none); 1099B ἐννοηματική; 1099C ποιῶδες, ὑπογραφική (acute, w2 at 600 dpi zoomed); 1099D κατὰ διαφοράν, ὑποτύπωσις: all = TEI; no Greek patch. 1100B 'atque ita diem definitionem monstravimus' as printed in both printings (w2 p543 the same; = TEI). Printing differences, ours = TEI: 1100A ours 'per proportionem', w2 'proportionum'; 1100B ours 'respondetur, Cui', w2 'respondetur. Cui'. 1100D 'Scevolam' printed (e for ae). Worn: 'Adolesceatia', 'dicát'. Running head AN. MANL. SEV. BOETII. Foot empty. No figures"
+   },
+   {
+    "page": "p558",
+    "from": "1101A",
+    "to": "1102D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1101 / 1102",
+    "found": "both columns collated word by word against chunk 0018; = TEI throughout. 1101A opens 'cunque quomodolibet' (the word 'quae-|cunque' divided across the page turn from p557; TEI 'quae [1101A] cunque'). 1101A 'maximeque totam definitionem intelligentiam significare potest' printed (= TEI). 1101D 'animalia rationabilia'. Worn: 'H.ered tas', 'p opriotas'. Running head IN TOPICA CICERONIS COMMENTARIA. LIB. III. Foot empty. No figures; no Greek"
+   },
+   {
+    "page": "p559",
+    "from": "1103A",
+    "to": "1104D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1103 / 1104",
+    "found": "both columns collated word by word against chunk 0018 down to '... ex accidentibus communitatibus congregantur.' (1104D); = TEI throughout. 1103A 'pervenisset, jure ait :' (comma before jure) printed; 1104A 'Jam a communitate res disjuncta videtur' (against the lemma's 'videbitur') printed; 1104B 'Neque capite sunt diminuti' (against the lemma's 'Qui capite non sunt diminuti') printed; 1104B 'Scevolae'. Below 1104D the italic lemma 'Partitionum autem et divisionum genus quale esset ... Genus et' (chunk 0019, Greek εἰδέας) viewed for notes only, NOT collated (owed to stint 10). Running head AN. MANL. SEV. BOETII. Foot empty. No figures"
+   }
+  ]
+ }
+}
