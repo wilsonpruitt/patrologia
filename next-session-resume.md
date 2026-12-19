@@ -1,7 +1,8 @@
 ## ▶ 2026-12-19 — RULINGS (Wilson: "All your picks with E9 in") + C11 RUNNING
 - **Boethius C11** (7771, *In De int.* ed. minor): ✅ GO, Opus, ≈5M. Brief `data/briefs/BOETHIUS-C11-BRIEF.md` (page map drifts +2 pages
   in cols 295–386). Glossary RULED: *colligere* = "to infer" (drawing a conclusion), *subalternus* = "subaltern"; live outliers 7788/7787 left as shipped.
-  ▶ Stint 1 launched 2026-12-19. Run file to follow at `translate/boethius-c11/RUN.md`.
+  ✅ **ALL 14 STINTS DONE + blind read (0 neg) + fixes; BUILT LOCALLY, preflight 13/13** (≈4.7M). Run file `translate/boethius-c11/RUN.md` "After the stints".
+  ⬜ Wilson: read DRAFT About (work-about 7771) → deploy OK → push OK → ours OK. ⬜ placitum tier split (RUN.md).
 - **D1 *Consolatio***: scope (a) text tier only; Interpretatio as witness, Notae unrecovered and said so on the page. Glossary rows *aevum*, *animus* still owed.
 - **E9 *Periphyseon***: IN, last (after Boethius and the Victorines).
 - **Maximus print Step 0**: ✅ GO, Sonnet (running 2026-12-19 → `translate/MAXIMUS-CANON.md`).

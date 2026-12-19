@@ -48,3 +48,13 @@ pp. 150–170 (col+7)/2 · pp. 171–172 our scan REPEATS 169–170 · pp. 173�
 0018 1536 343C–346D · 0019 1577 347A–350C · 0020 1269 350D–353B · 0021 461 353C–354B · 0022 1189 354C–356D · 0023 1121 357A–359B ·
 0024 1426 359C–362B · 0025 1444 362C–365B · 0026 1506 365C–368C · 0027 1592 368D–372C · 0028 1549 371C–375D · 0029 1555 376A–379A ·
 0030 1542 379B–382B · 0031 510 382C–383C · 0032 1284 383D–386B · 0033 1588 386C–389C · 0034 1533 389D–392D
+
+## After the stints (2026-12-19)
+- 33 pending TEI patches FOLDED (42 total in data/tei-patches/7771.json); chunks edited in place, stamps unchanged; regen text identical.
+- Plate reads merged: 73 (text splice); plate-gate OK; coverage.json 7771 = full, 0 notes.
+- Blind read, 3 Opus readers by range: 0 negation defects of ours; 9 new findings → 4 fixed (323A, 308A, 301A, 346D), 3 register rewordings,
+  1 crux (361B), 1 Migne [cj:] (325B *hominem esse foedum* → *non esse pulchrum*; both printings read). data/polarity/7771.json.
+- Built locally: /pl/64/in-librum-de-interpretatione-aristotelis-minor/ with DRAFT About (data/work-about.json 7771) + RECENT line. Preflight 13/13.
+- Burn (subagent totals): stints ≈3.86M + fold 0.09M + blind reads 0.64M + fixer 0.12M ≈ 4.7M (est. 5M).
+- ⬜ Wilson: read the DRAFT About → strip DRAFT → rebuild → ONE deploy (OK) → push (OK) → englishState ours (OK).
+- ⬜ Wilson (tier glossary, later): *secundum placitum* / *ad placitum* "according to / at pleasure" (7771, 7787) vs 7784 "by convention", 7774 "by agreement".

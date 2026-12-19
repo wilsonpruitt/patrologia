@@ -1744,3 +1744,58 @@ potest* "It cannot therefore come about".
 `node scripts/verify-english.mjs 7771` run over all 35 chunks after 0033–0034 were written: **`verify OK: 35 chunks, columns/notes/
 sections aligned, no duplicate paragraphs`**, no warnings printed. The pre-stint run failed only on the two missing chunks (0033, 0034).
 **No fix to any earlier chunk was needed; none was made.**
+
+## Blind read (R-A/R-B/R-C) and fixes, 2026-12-19
+
+Reports: `data/briefs/7771-BLIND-READ-{A,B,C}.md` (chunks 0000–0011 / 0012–0023 / 0024–0034). **Our-defect negation sites: 0
+across all three readers.** Orchestrator rulings applied by the fixer; every ⟦p⟧/⟦s⟧ stamp, anchor and marker kept.
+**Apparatus added: 1 `[cj:]` (325B); no `[sic:]`/`[var:]`.**
+
+**Fixed (English edited):**
+- **A#1, 323A, 0010 ⟦p7⟧ s7 *ut dicatur, omne animal esse hominem*.** The acc.+inf. construes either way; the argument (the universal
+  *animal* predicated universally, s4 *omnis homo omne animal est*) needs *hominem* as subject. A construal, not an emendation: no
+  `[cj:]`. Now "so that it be said that man is every animal".
+- **A#3, 308A, 0005 ⟦p8⟧ s3 *quod neque oratio est*.** *quod* "that", not causal. Now "will be shown a little later, and that it is
+  not a speech either."
+- **A#4, 301A, 0002 ⟦p5⟧ s7.** Pattern 8: the plate's comma restored after *falsitatemque*, so *praeter …* stays in the *si*-clause.
+  Now "And if he enunciates nothing apart from truth and falsity, the hearer understands …".
+- **B#1, 346D, 0018 ⟦p10⟧ s6 *semper angulares simul veras esse contingit*.** Modal *contingere* (§0; as 0019 ⟦p1⟧ s2). Now "it is
+  always possible for the angulars to be true at once."
+- **A#5, 325D, 0011 ⟦p8⟧ s6 *non tamen ex necessitate idem utraque significat*.** Scope made unambiguous. Now "yet not by necessity do
+  both signify the same."
+- **C#4, 361B, 0024 ⟦p5⟧ s5.** The acc.+inf. hangs on s4 *verius dicitur quoniam*; supplied "[it is said more truly] that not always
+  is any of those …".
+- **C#8, 382A, 0030 ⟦p3⟧ s30.** Reordered so "follows" runs possible ← necessary: "namely, that proposition which says possible to be
+  follows the proposition which says necessary to be".
+
+**`[cj:]` (plate-read, both printings):**
+- **A#2, 325B, 0011 ⟦p6⟧ s2 `[cj: *hominem esse foedum*; read *hominem non esse pulchrum*, "a man is not beautiful"]`.** Our scan p166
+  (corners 325/326) and second printing p166 (corners 325/326), 300 dpi, both print *verum est dicere hominem esse pulchrum et
+  hominem esse foedum, uno eodemque tempore*. The premise *qui autem foedus est, pulcher non est* exists only to convert *foedus*
+  into *non pulcher*; the parallel s1 concludes *est homo albus, et non est homo albus*, and the lemma ⟦p5⟧ has *et quoniam est homo
+  pulcher, et non est homo pulcher*. As printed the conclusion restates the premise. Literal + `[cj:]` (tier ruling: printed
+  reversals). May be Boethius's own looseness; the marker records the reading the argument needs, not a plate fault.
+
+**Crux only (no edit):**
+- **C#3, 361B, 0024 ⟦p5⟧ s4 *Quando autem hujusmodi oppositioni ei quod praedicatur, non jungitur*.** Printed dative *oppositioni*
+  leaves the clause without a subject; a literal "when to an opposition of this sort, to that which is predicated, [it] is not
+  joined" names nothing that is joined. English keeps the sense (nominative *oppositio*: "when an opposition of this sort is not
+  joined to that which is predicated"); recorded here. Not plate-read.
+- **A#8, 326A, 0011 ⟦p8⟧ s11 *potest quidam esse non albus … neque tamen omnes esse non albi*.** Left unhyphenated. *esse non albus*
+  here is the truth-maker of the negation *homo albus non est*, and *neque omnes esse non albi* stands for the universal negation
+  *nullus homo albus est*: plain predicate negation, not the infinite name of stint 7's *est non albus homo*. Hyphenating would import
+  the infinite-name doctrine into an argument about negations.
+
+**Left (blind-read concurrence with existing entries; no edit):**
+- **B#2, 346D, 0018 ⟦p12⟧ square cell *non sit verae*:** concurs with the stint 7 crux (both printings *sit*); kept literal.
+- **B#3, 353D, 0021 ⟦p1⟧ s11 *non est albus homo*:** concurs with the stint 8 crux; crux kept, the s12 `[cj:]` not extended.
+- **B#4, 333B, 0014 ⟦p1⟧ s19 *aut* (for *autem*):** concurs with the logged crux; literal.
+- **B#5, 340D, 0016 ⟦p4⟧ s8 *tantum* (for *tamen*):** concurs with the logged crux; literal.
+- **B#6, 331A / 334D "can not" for *potest non*:** the logged choice stands.
+- **C#1, 362A, 0024 ⟦p7⟧ s7 *quod est, opinabile est*:** concurs with the logged punctuation crux.
+- **C#2, 361B–C *praedicamentum* "category":** glossary held.
+- **C#5, 370A, 0027 ⟦p26⟧ s7:** concurs with the logged repunctuation crux.
+- **C#6, 370D, 0027 ⟦p28⟧ s8 *impossibilia*:** concurs with the logged crux.
+- **C#7, 380C/381A *similiter* / *simpliciter*:** concurs with the logged crux; both literal.
+- **A#6, 311C, 0006 ⟦p5⟧ s10:** concurs with the stint 3 crux.
+- **A#7, 327A, 0011 ⟦p14⟧ s4 *quod ait aliquis*:** concurs with the stint 5 crux.
