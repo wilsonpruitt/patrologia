@@ -1,0 +1,691 @@
+{
+ "_note": "Stint-scoped plate-read record, C12a (stint 1) for 7778, 2026-12-19. MERGE INTO data/plate-reads.json under works.7778 (stint 2 writes data/briefs/7778-PLATE-READS-b.json). Corners read on all 68 pages pp. 527-594 of our scan; every page viewed whole for paragraphs, foot notes (3, asterisk layer: 1096B, 1119B, 1169D), figures (none) and Greek (all = TEI). Pages 527-531 (1039D-1048A, chunks 0000-0001) collated WORD BY WORD at 300 dpi (depth full); 528, 529, 531 variant sites re-read on the second witness. p531 lower half (1048B-) belongs to chunk 0002: stint 2 collates it. Pages 532-594 depth 'read'.",
+ "7778": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 15)/2 throughout, p527 = 1039/1040 to p594 = 1173/1174, no break",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (a different printing of PL 64); PDF page = (column - 13)/2, corners checked p510-520 (p513 = 1039/1040) and p575-580 (p580 = 1173/1174); w2 running heads at 1165/1166 and 1169/1170 read LIB. IV. (ours LIB. VI.)",
+  "reads": [
+   {
+    "page": "p527",
+    "from": "1039D",
+    "to": "1040D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1039 / 1040",
+    "found": "1039/1040; 7772 ends 1039D/1040D over a double rule; full-width title block AN. MANL. SEV. BOETII / IN TOPICA CICERONIS COMMENTARIORUM / LIBRI SEX. / LIBER PRIMUS. (TEI has only LIBER PRIMUS.); 7778 opens with two lines per column; no figures; collated word by word against src/latin/7778 chunks 0000-0001; no foot notes"
+   },
+   {
+    "page": "p528",
+    "from": "1041A",
+    "to": "1042D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1041 / 1042",
+    "found": "1041/1042; no figures; collated word by word against src/latin/7778 chunks 0000-0001; 1042C ours 'eg s,' (broken sort), w2 p514 'eges', TEI 'egis' (PENDING patch, English renders 'needest'); 1041D 'reliqua si' both printings; no foot notes"
+   },
+   {
+    "page": "p529",
+    "from": "1043A",
+    "to": "1044D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1043 / 1044",
+    "found": "1043/1044; no figures; collated word by word against src/latin/7778 chunks 0000-0001; 1044C lemma 'unum inveniendi' both printings (TEI unam; PATCHED); 1044D 'ascensus' printed; no foot notes"
+   },
+   {
+    "page": "p530",
+    "from": "1045A",
+    "to": "1046D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1045 / 1046",
+    "found": "1045/1046; no figures; collated word by word against src/latin/7778 chunks 0000-0001; text = TEI; no foot notes"
+   },
+   {
+    "page": "p531",
+    "from": "1047A",
+    "to": "1048A",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1047 / 1048",
+    "found": "1047/1048; no figures; collated word by word against src/latin/7778 chunks 0000-0001; 1048A lemma 'sic cum' both printings (TEI eum; PATCHED); 1047B 'in indicando' printed; lower 1048 = chunk 0002, stint 2 collates; no foot notes"
+   },
+   {
+    "page": "p532",
+    "from": "1049A",
+    "to": "1050D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1049 / 1050",
+    "found": "1049/1050; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "page": "p533",
+    "from": "1051A",
+    "to": "1052D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1051 / 1052",
+    "found": "1051/1052; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "page": "p534",
+    "from": "1053A",
+    "to": "1054D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1053 / 1054",
+    "found": "1053/1054; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "page": "p535",
+    "from": "1055A",
+    "to": "1056D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1055 / 1056",
+    "found": "1055/1056; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "page": "p536",
+    "from": "1057A",
+    "to": "1058D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1057 / 1058",
+    "found": "1057/1058; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "page": "p537",
+    "from": "1059A",
+    "to": "1060D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1059 / 1060",
+    "found": "1059/1060; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "page": "p538",
+    "from": "1061A",
+    "to": "1062D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1061 / 1062",
+    "found": "1061/1062; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "page": "p539",
+    "from": "1063A",
+    "to": "1064D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1063 / 1064",
+    "found": "1063/1064; LIBER SECUNDUS head (descent 1064B->1063); no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "page": "p540",
+    "from": "1065A",
+    "to": "1066D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1065 / 1066",
+    "found": "1065/1066; sig PATROL. LXIV. 34; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "page": "p541",
+    "from": "1067A",
+    "to": "1068D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1067 / 1068",
+    "found": "1067/1068; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "page": "p542",
+    "from": "1069A",
+    "to": "1070D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1069 / 1070",
+    "found": "1069/1070; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "page": "p543",
+    "from": "1071A",
+    "to": "1072D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1071 / 1072",
+    "found": "1071/1072; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "page": "p544",
+    "from": "1073A",
+    "to": "1074D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1073 / 1074",
+    "found": "1073/1074; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "page": "p545",
+    "from": "1075A",
+    "to": "1076D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1075 / 1076",
+    "found": "1075/1076; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "page": "p546",
+    "from": "1077A",
+    "to": "1078D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1077 / 1078",
+    "found": "1077/1078; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "page": "p547",
+    "from": "1079A",
+    "to": "1080D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1079 / 1080",
+    "found": "1079/1080; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "page": "p548",
+    "from": "1081A",
+    "to": "1082D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1081 / 1082",
+    "found": "1081/1082; ink blot before 'Ut si ita respondeas' 1082B (not text); no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "page": "p549",
+    "from": "1083A",
+    "to": "1084D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1083 / 1084",
+    "found": "1083/1084; LIBER TERTIUS head (descent 1084B->1083); no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "page": "p550",
+    "from": "1085A",
+    "to": "1086D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1085 / 1086",
+    "found": "1085/1086; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "page": "p551",
+    "from": "1087A",
+    "to": "1088D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1087 / 1088",
+    "found": "1087/1088; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "page": "p552",
+    "from": "1089A",
+    "to": "1090D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1089 / 1090",
+    "found": "1089/1090; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "page": "p553",
+    "from": "1091A",
+    "to": "1092D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1091 / 1092",
+    "found": "1091/1092; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "page": "p554",
+    "from": "1093A",
+    "to": "1094D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1093 / 1094",
+    "found": "1093/1094; Greek 1093B ἔννοιαν (badly inked) = TEI; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "page": "p555",
+    "from": "1095A",
+    "to": "1096D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1095 / 1096",
+    "found": "1095/1096; asterisk key 1096B + note *Haec verba, nam quia, redundare videntur.*; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate)"
+   },
+   {
+    "page": "p556",
+    "from": "1097A",
+    "to": "1098D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1097 / 1098",
+    "found": "1097/1098; sig PATROL. LXIV. 35; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "page": "p557",
+    "from": "1099A",
+    "to": "1100D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1099 / 1100",
+    "found": "1099/1100; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "page": "p558",
+    "from": "1101A",
+    "to": "1102D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1101 / 1102",
+    "found": "1101/1102; Greek 1099A-D = TEI; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "page": "p559",
+    "from": "1103A",
+    "to": "1104D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1103 / 1104",
+    "found": "1103/1104; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "page": "p560",
+    "from": "1105A",
+    "to": "1106D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1105 / 1106",
+    "found": "1105/1106; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "page": "p561",
+    "from": "1107A",
+    "to": "1108D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1107 / 1108",
+    "found": "1107/1108; LIBER QUARTUS head (descent 1108B->1107 = plate order); no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "page": "p562",
+    "from": "1109A",
+    "to": "1110D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1109 / 1110",
+    "found": "1109/1110; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "page": "p563",
+    "from": "1111A",
+    "to": "1112D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1111 / 1112",
+    "found": "1111/1112; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "page": "p564",
+    "from": "1113A",
+    "to": "1114D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1113 / 1114",
+    "found": "1113/1114; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "page": "p565",
+    "from": "1115A",
+    "to": "1116D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1115 / 1116",
+    "found": "1115/1116; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "page": "p566",
+    "from": "1117A",
+    "to": "1118D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1117 / 1118",
+    "found": "1117/1118; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "page": "p567",
+    "from": "1119A",
+    "to": "1120D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1119 / 1120",
+    "found": "1119/1120; asterisk key 1119B in lemma + note *Legendumne, ea ἀποφατικά Graecis aientibus?* (acute in note, grave in text; w2 p553 same); Greek 1119A-C = TEI; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate)"
+   },
+   {
+    "page": "p568",
+    "from": "1121A",
+    "to": "1122D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1121 / 1122",
+    "found": "1121/1122; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "page": "p569",
+    "from": "1123A",
+    "to": "1124D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1123 / 1124",
+    "found": "1123/1124; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "page": "p570",
+    "from": "1125A",
+    "to": "1126D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1125 / 1126",
+    "found": "1125/1126; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "page": "p571",
+    "from": "1127A",
+    "to": "1128D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1127 / 1128",
+    "found": "1127/1128; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "page": "p572",
+    "from": "1129A",
+    "to": "1130D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1129 / 1130",
+    "found": "1129/1130; sig PATROL. LXIV. 36; LIBER QUINTUS head (descent 1130C->1129); no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "page": "p573",
+    "from": "1131A",
+    "to": "1132D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1131 / 1132",
+    "found": "1131/1132; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "page": "p574",
+    "from": "1133A",
+    "to": "1134D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1133 / 1134",
+    "found": "1133/1134; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "page": "p575",
+    "from": "1135A",
+    "to": "1136D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1135 / 1136",
+    "found": "1135/1136; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "page": "p576",
+    "from": "1137A",
+    "to": "1138D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1137 / 1138",
+    "found": "1137/1138; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "page": "p577",
+    "from": "1139A",
+    "to": "1140D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1139 / 1140",
+    "found": "1139/1140; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "page": "p578",
+    "from": "1141A",
+    "to": "1142D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1141 / 1142",
+    "found": "1141/1142; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "page": "p579",
+    "from": "1143A",
+    "to": "1144D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1143 / 1144",
+    "found": "1143/1144; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "page": "p580",
+    "from": "1145A",
+    "to": "1146D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1145 / 1146",
+    "found": "1145/1146; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "page": "p581",
+    "from": "1147A",
+    "to": "1148D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1147 / 1148",
+    "found": "1147/1148; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "page": "p582",
+    "from": "1149A",
+    "to": "1150D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1149 / 1150",
+    "found": "1149/1150; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "page": "p583",
+    "from": "1151A",
+    "to": "1152D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1151 / 1152",
+    "found": "1151/1152; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "page": "p584",
+    "from": "1153A",
+    "to": "1154D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1153 / 1154",
+    "found": "1153/1154; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "page": "p585",
+    "from": "1155A",
+    "to": "1156D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1155 / 1156",
+    "found": "1155/1156; LIBER SEXTUS head (descent 1156A->1155); no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "page": "p586",
+    "from": "1157A",
+    "to": "1158D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1157 / 1158",
+    "found": "1157/1158; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "page": "p587",
+    "from": "1159A",
+    "to": "1160D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1159 / 1160",
+    "found": "1159/1160; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "page": "p588",
+    "from": "1161A",
+    "to": "1162D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1161 / 1162",
+    "found": "1161/1162; sig PATROL. LXIV. 37; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "page": "p589",
+    "from": "1163A",
+    "to": "1164D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1163 / 1164",
+    "found": "1163/1164; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "page": "p590",
+    "from": "1165A",
+    "to": "1166D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1165 / 1166",
+    "found": "1165/1166; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "page": "p591",
+    "from": "1167A",
+    "to": "1168D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1167 / 1168",
+    "found": "1167/1168; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "page": "p592",
+    "from": "1169A",
+    "to": "1170D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1169 / 1170",
+    "found": "1169/1170; asterisk key 1169D + note *Finis hujus sexti desideratur et totus septimus, quo sequens Ciceronis textus exponebatur.* (w2 p578 'Fini'); Cicero text italic 1169D-; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate)"
+   },
+   {
+    "page": "p593",
+    "from": "1171A",
+    "to": "1172D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1171 / 1172",
+    "found": "1171/1172; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "page": "p594",
+    "from": "1173A",
+    "to": "1174D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1173 / 1174",
+    "found": "1173/1174; 7778 ends 1174A 'non debita accedere.' over a double rule; 7781 title block + LIBER PRIMUS below; running head DE DIFFERENTIIS TOPICIS. LIB. I.; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   }
+  ]
+ }
+}

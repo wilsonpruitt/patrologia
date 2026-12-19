@@ -1,0 +1,17 @@
+{
+ "note": "Corrections to the Corpus Corporum TEI for 7778 (Boethius, Commentaria in Topica Ciceronis, PL 64.1039D-1174A), applied by chunk-work.mjs BEFORE the transform. Stint 1 (C12a, Opus, 2026-12-19) read all 68 pages pp. 527-594 of raw/scans/pl064/pl064.pdf at the corners (every page) and in full-page view for paragraphs, foot notes, figures and Greek. PAGE MAP: (col+15)/2 on every page, p527 = 1039/1040 to p594 = 1173/1174, no break. SECOND PRINTING raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf: (col-13)/2 at p513 (1039/1040) to p520 and p575 (1163/1164) to p580 (1173/1174). PARAGRAPHS: the TEI's paragraphs are the plate's (lemmata set as separate italic paragraphs, commentary paragraphs indented); none added; printed paragraphs over 1,600 words stand (1048A-1054B, 1083B-1090D, 1124B-1130C, 1129C-1137A, 1151A-1156A region; see cruces). FOOT NOTES: three, the asterisk layer (1096B, 1119B, 1169D), data/plate-notes/7778.tsv. GREEK: every printed Greek word (1068C-1172C) agrees with the TEI; no Greek patch. FIGURES: none on any page (checked zero). Patches below: text collated word by word on pp. 527-531 (1039D-1048A).",
+ "patches": [
+  {
+   "col": "1044C",
+   "find": "partes, unam inveniendi, alteram judicandi, utriusque",
+   "replace": "partes, unum inveniendi, alteram judicandi, utriusque",
+   "why": "Digitization fault: Cicero's lemma at 1044C prints 'duas habeat | partes, unum inveniendi, alteram judicandi, utriusque' on our scan p529 (300 dpi, zoomed) AND on the second printing p515 (corners 1043/1044); the TEI reads 'unam'. Patched toward the plate (both printings). The gender slip is Migne's (Pattern 9: no English exponent); no marker. The same clause quoted at 1041C prints 'unam' (p528), and 1045C 'unam' (p530): not touched."
+  },
+  {
+   "col": "1048A",
+   "find": "facilis inventio est, sic eum",
+   "replace": "facilis inventio est, sic cum",
+   "why": "Digitization fault: Cicero's lemma at 1048A prints 'facilis inventio est, sic cum | pervestigare argumentum aliquod volumus' on our scan p531 (300 dpi, zoomed) AND on the second printing p517 (corners 1047/1048); the TEI reads 'eum'. Patched toward the plate."
+  }
+ ]
+}
