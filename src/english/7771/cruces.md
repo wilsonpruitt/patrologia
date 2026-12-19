@@ -1040,3 +1040,126 @@ ideo … sed hoc non secundum accidens*; *neque oppositio … nec ipsa per accid
 non est, quoniam est* "For the opining is not that it is"; *id quod non est … quod non est igitur est … non opinabilia … quod autem non
 est … nulla etiam scientia claudi* "enclosed by no science"; 362B *non idcirco est opinabile … quoniam non est … sed est non per se …
 non tamen est per se … non tamen est aliquid per se*.
+
+## Stint 10 (chunks 0025–0026)
+
+Stint 10 (C11j, Opus, 2026-12-19): chunks **0025–0026** (cols 362C–368C, 2,950 Latin words) translated and collated word by word
+at the plate. **PDF pages read (our scan `pl064.pdf`, (col+11)/2), corners first:** **p186** (361/362; the left numeral damaged;
+signature `PATROL. LXIV.` / `12`) collated below 362B (head *DE ENUNTIATIONIBUS MODORUM …*, lemma *His vero determinatis …*, 362C–D:
+the item stint 9 owed); **p187** (363/364); **p188** (365/366); **p189** (367/368), collated to the end of the lemma *Universaliter vero
+… verum, non verum.* (368C). The rest of p189 (commentary *Regulam dat universalem …*, 368C–D, and the full-width *Oppositiones* table
+across the foot of the page, the TEI's bare `0367` anchor) read for notes only and owed to 0027. **Second printing**
+(`patrologiaecurs12unkngoog.pdf`, (col+7)/2): corners read on w2 p184 (361/362), p185 (363/364), p186 (365/366), p187 (367/368); every
+marker site, TEI fault and doubtful reading re-read there (p187 also at 600 dpi). **Foot notes: checked zero on pp. 186 (below 362B),
+187, 188, 189** (every layer, foot of both columns). No Greek, no figure; the only table in sight (p189 foot) is 0027's.
+
+**Apparatus fired in 0025–0026: 0 `[sic:]` · 1 `[cj:]` · 0 `[var:]` · 0 `[d:]` · 0 `[ed:]` · 0 `[nt:]` (no `[cn:]`).**
+**TEI faults found: 3** (one letter E11, one punctuation E11, one letter), filed in `data/briefs/7771-PENDING-TEI-PATCHES.md`.
+
+- **366D, 0026 ⟦p5⟧ s4 `[cj: *deesse*; read *de esse*, "of to be"]`.** Both printings (ours p188 at 300 and 600 dpi, w2 p186) set
+  *Modus autem* at a line end and *deesse prædicatur* at the start of the next: one word, mid-line, not a line-break division (so the
+  2026-12-04 join ruling does not reach it). *deesse* is a real word ("to be lacking") and the faithful English, "the mode is predicated
+  to be lacking", misleads: the sentence before has just made *esse* the subject (*esse quidem subjectum est*) and the next one says
+  *esse subjecimus, possibile prædicamus*, i.e. the mode is predicated OF to be. Literal + `[cj:]` (Pattern 18); a fused word printed so
+  in both printings is Migne's (CLAUDE.md, 9004 *prava indirecta*).
+- **366D, 0026 ⟦p5⟧ s2, TEI fault (E11):** TEI *appositiones quaed m*; our scan p188 *quæd m* (worn sort), w2 p186 *quædam*. English
+  "certain"; pending patch; no marker.
+- **366C–D, 0026 ⟦p5⟧ s2, TEI fault (E11, punctuation):** TEI *res subjectum est Appositio autem* (no stop, one stamped sentence); our scan
+  p188 no mark at the line end (capital *Appositio* follows), w2 p186 *subjectum est.* The English carries the stop inside s2; pending
+  patch.
+- **368A, 0026 ⟦p9⟧ s8, TEI fault:** TEI *siquidem barum negatio*; our scan p189 (600 dpi) an *h* with a worn stem, w2 p187 (600 dpi)
+  *harum* cleanly. English "of these"; pending patch.
+- **363D, 0025 ⟦p4⟧ s6 *Igitur nec ea quae dicit, est albus non homo, negatio est ejus quae dicit, est albus homo*:** both printings
+  (ours p187, w2 p185) *albus non homo* ("a not-man is white"), where the whole paragraph has argued about *est non albus homo* ("a man is
+  not-white", three times in s4–s6, refuted by the wood). *Igitur* reads as that argument's conclusion, which wants *est non albus homo*;
+  but *nec* ("neither … either") can also add a further, unargued proposition with an infinite subject, which is true and construes.
+  E13: no internal control settles the order, so **crux only**, rendered as printed ("a not-man is white", the stint 8 convention).
+- **367C lemma, 0026 ⟦p8⟧ s7 *At vero, nec possibile est non esse, et non possibile est non esse, nunquam simul verae sunt*:** printed so
+  in both printings (ours p189, w2 p187). *nec … nunquam* is cumulative (the preceding sentence has *nunquam simul … verae sunt* of the
+  other pair, and Boethius's restatement at 368A, 0026 ⟦p9⟧ s7, is *simul esse non poterit*: never true together). Both negatives carried
+  without letting them cancel: "But indeed, neither these, it is possible not to be, and it is not possible not to be, never are they true
+  at once" (*nec* as "neither these", additive to the pair before; *nunquam* "never"). No marker: the sense is not flipped.
+- **366A, 0026 ⟦p1⟧ s12 *Secundum esse autem et non esse affirmationem non fieri et negationem non esse impossibile est*:** both printings
+  (ours p188, w2 p186). The argument requires "is NOT impossible" (that, not according to to be, is the merely less possible branch; the
+  first branch is the impossible one). *non esse impossibile est* is taken as the negated predicate ("it is not impossible"; the *esse …
+  est* doubling has no English exponent): "But for the affirmation not to come about according to to be and not to be, and the negation,
+  it is not impossible". Three negatives, three in the English. Crux only.
+- **363A, 0025 ⟦p3⟧ lemma s3, s20 *aut dictio est, aut negatio*:** *dictio* "diction" per §0; Boethius glosses it *id est affirmatio* (s20),
+  rendered as printed.
+- **363A lemma s4 *quibuscunque* / 364B re-quotation s23 *quantiscunque*:** two printed words (both printings), "for whatever things" /
+  "for however many things".
+- **0025 ⟦p4⟧ s1 *illae solae sunt, inquit, contradictiones. Quaecunque secundum esse …*:** the plate's stop splits the lemma's relative
+  clause from its antecedent (both printings); kept (Pattern 8), the stranded *Quaecunque* clause opening s2.
+- **0025 ⟦p4⟧ s18 *Rursus de his in quibus est tertium praedicatur*:** "in which is is predicated as a third" (stint 8's *verbum tertium
+  praedicatum*). *non hic subaudiendum est, illa est negatio …* "it must not be understood here, that is the negation …".
+- **0025 ⟦p2⟧ s6 *multa causatio est*** "there is much complaint" (*causatio*, a grievance or pretext; not "causation").
+- **0026 ⟦p6⟧ lemma *posse vero et contingere appositiones determinantes quemadmodum in illis esse et non esse veritatem et falsitatem*:**
+  no finite verb (both printings); kept elliptical: "but can, and to be contingent, appositions determining, as in those to be and not to
+  be, truth and falsity".
+- **0026 ⟦p10⟧ lemma *affirmationem vero et negationem haec facientem ad esse et non esse apponere*:** *haec* = the modes (Boethius's gloss
+  in 0027: *modos enim ipsos … pro affirmationibus ordinantes*): "but, making these the affirmation and negation, appose them to to be and
+  not to be".
+- **0026 ⟦p5⟧ s2 *Appositio autem quaedam et praedicatio est et non est*:** "But a certain apposition and predication is, is and is not"
+  (the second and third *est* are the words mentioned). s1 *si contingens est ad contingere, si possibilis ad possibile …*: the genders
+  (*possibilis*, *impossibilis* agreeing with *propositio*; *necessarium* neuter) have no English exponent.
+- **CONVENTION, the modal formulae (0025–0026; a convention for C14 and 0027–0030).** *possibile est esse* "it is possible to be";
+  *possibile est non esse* "it is possible not to be"; *non possibile est (non) esse* "it is not possible (not) to be"; without *est*,
+  *possibile esse* "possible to be", *non possibile esse* "not possible to be"; *esse possibile / esse non possibile* "to be possible / to
+  be not possible" (word order kept: the argument is about which word is subject); the same for *necessarium, impossibile, contingens*.
+  *contingere esse* "to be contingent to be", *contingere non esse* "to be contingent not to be", *non contingere esse* "not to be
+  contingent to be" (see new terms). Accusative-infinitive examples: *esse hominem* "to be a man", *esse non hominem* "to be a not-man",
+  *esse (non) album hominem* "to be a (not-)white man" (the infinite name hyphenated, as stint 7). Finite examples by the stint 7
+  convention (*est non albus homo* "a man is not-white", *non est albus homo* "a man is not white", *est albus non homo* "a not-man is
+  white"; *ambulat homo* "a man walks", *ambulat non homo* "a not-man walks", *non ambulat homo* "a man does not walk"; *est ambulans homo*
+  "a man is walking"). *potest non ambulare* "can not walk" (the possibility of failing, as stints 5–6). *possibile est hodie pluviam non
+  esse* "it is possible for there not to be rain today"; *hodie pluviam esse possibile est* "that rain be today is possible" (*esse* first,
+  because the next words are *esse subjecimus*).
+- **Glossary held:** *potentia, potestas, colligere, casus, praedicere, liberum arbitrium, per accidens* do not occur in the range.
+  *posse* "can" (§0; 0026 ⟦p6⟧ *posse vero* "but can"); *actus / actu* "act / in act", *opere* "in work"; *contrajacens* "contrajacent"
+  (§0); *dictio* "diction"; *modus* "mode" (modal), "manner" (*hoc modo* "in this manner", *simili modo* "in a like manner").
+- **Anchors:** 0025 ⟦p2⟧ s4 `[0362D]` after "similarly" (Latin *Similiter [0362D] autem*); ⟦p4⟧ s6 holds two printed sentences across
+  `[0363D]` and the English repeats the id (one-to-many); ⟦p4⟧ s24 "in them is [0364C] enunciated"; 0026 ⟦p1⟧ s7 "to be is [0365D]
+  possible"; ⟦p5⟧ s2 `[0366D]` at the end of "is, is and is not" (Latin *est et non [0366D] est*). Order unchanged throughout.
+
+**Terms §0 lacks (used here; propose for the glossary):** *modus* (the modal sense, §0) and *secundum modum* "according to the mode";
+*praeter modum* "without a mode"; *contingere* in the modal formula "to be contingent" (kept apart from *posse / possibile*, which the
+argument sets beside it; non-modal *contingit* "it happens", 365A lemma, 365C s7); *appositio; apponere; appositum* "apposition; to
+appose; what is apposed"; *determinare* "to determine" (§0; *appositiones determinantes* "appositions determining"); *complecti* "to be
+combined" (passive sense, glossed by Boethius *quarum natura in complexione est*; stint 9 "to combine"); *complexio* "combination" (as
+stint 9); *disponere* "to dispose"; *digerere* "to set out" (*quas supra digessimus*; *oppositiones digerit*); *exsequi* "to set out"
+(*planius exsequitur*), *persequi* "to pursue"; *perspicere* "to examine"; *speculari* "to consider"; *miscere* "to mix"; *causatio*
+"complaint"; *terminare* "to settle" (362D *terminata sunt*), "bounded" (367A *falsitas terminata*); *subaudire* "to understand" (as stint
+7); *pronuntiare* "to pronounce" (as stint 6); *sermo* "discourse" (§0); *obscurus* "obscure"; *inductio* "induction" (as stint 5);
+*probare* "to prove", *approbare* "to confirm" (kept apart, both in 0025 ⟦p4⟧); *valere* "to be worth"; *possibilitas* "possibility";
+*possibilius / impossibilius* "more possible / more impossible"; *minus possibile* "less possible"; *eligere* "to choose"; *referre* "to
+refer"; *dimovere* "to move away"; *ambulabilis; visibilis* "walkable; visible"; *secari* "to be cut"; *actu et opere* "in act and in
+work"; *coelum; motus; moveri* "the heaven; motion; to be moved"; *pluvia* "rain"; *lignum* "wood"; *aptare* "to fit"; *accommodare* "to
+accommodate"; *convenientes (negationes)* "agreeing (negations)" (*convenire* "to agree", as stints 8–9); *consentire / dissentire* "to
+consent / to dissent"; *disjungere* "to disjoin"; *perimere* "to do away with" (as stint 4); *integer* "entire"; *naturaliter* "naturally";
+*singuli (modi)* "the single (modes)"; *universaliter* "universally" (§0).
+
+**Differences between the two printings, 362C–368C (no action; our TEI follows a reading that construes at each):** 363A lemma ours
+*ejus auæ est* (italic *q* worn to an *a*-shape, 600 dpi) / w2 *quæ* = TEI; 364A ours *negatio est. non esse hominem* (a point, 600 dpi)
+/ w2 *est,* = TEI; 366B lemma ours *contingens esse, etenim* = TEI / w2 *contingens, etenim* (no *esse*); 366C lemma ours *simili modo.
+ut* (a point, 600 dpi) / w2 *modo, ut* = TEI; 367C lemma ours *sed non impossibile esse* = TEI / w2 *sed non impossibile est*. Worn sorts
+on ours only (TEI follows the sound reading): 362C lemma *determ natis*, 365B *Cur aut m*, 368A *dicit eni n*. The two printings set every
+page of the range with different line breaks.
+
+**Polarity read (0025–0026), every *non, nec, neque, nullus, nihil, nunquam, nisi, minime* counted paragraph by paragraph against the
+English (*not, no, never, neither, nor, nothing, none, cannot*): Latin and English agree in all 15 paragraphs** (0025: 2/2, 2/2, 19/19,
+67/67, 7/7; 0026: 31/31, 4/4, 6/6, 1/1, 5/5, 3/3, 4/4, 31/31, 30/30, 7/7). All carried. Lemma 362C *de possibili esse et non possibili,
+de contingenti et non contingenti*; 362C *non possibile est hoc fieri* "it is not possible for this to come about"; lemma 363A *negatio
+est, non esse hominem, non, esse non hominem* (the bare *non,* carried as "not,"); *sed non, esse non album hominem*; lemma 363A *ambulat
+non homo … non ambulat homo* kept apart ("a not-man walks" / "a man does not walk"); 363B lemma *et non ambulare et non dividi*;
+363B–C *non est negatio … est non homo … non est non homo* (every infinite *non* hyphenated, every negating *non* free); 363C *hominem
+quidem esse non tamen album* "a man, yet not white"; *quare non sunt sibimet oppositae*; 363D *Igitur nec* "Therefore neither"; 364A–B
+*non illa negatio est … Non illa quae dicit … non hic subaudiendum est*; 364D *sed non ea quae est non possibile est esse*; 365B lemma
+*non semper in actu est … et non ambulare … et non videri … Non igitur … negatio est possibile est non esse*; 365B *nulla ratione possunt
+non esse* "can on no account not be"; 365C *non potest convenire* "cannot agree"; *nulla ratione conveniunt* "on no account agree";
+365D *potest non ambulare* "can not walk"; 366A s10 *non sic dictum est … et non secundum esse, vel non esse*; s12 (crux above); s13
+*quam ut non secundum esse et non esse*; 366B lemma *et non ea quae est possibile non esse*; 366B *inveniri non possunt … fieri non
+potest, nec hoc in solis possibilibus*; 367C lemma *nunquam simul in eodem verae sunt* "are never true at once"; s7 *nec … nunquam*
+(crux above); 367D *non modo non esse negationem … sed omnino negationem non esse* "not only is not … but is not a negation at all";
+368A *simul esse non possint* "cannot be at once"; *simul esse non poterit* "will not be able to be at once"; 368A *non oportet dici*
+"one ought not to say"; 368B *non dicenda est illa esse negatio* "that must not be said to be the negation"; lemma 368C *non possibile,
+non contingens, non impossibile, non necessarium, non verum* (five carried).

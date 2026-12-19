@@ -16,6 +16,7 @@ pp. 150–170 (col+7)/2 · pp. 171–172 our scan REPEATS 169–170 · pp. 173�
 | 7 | 0016–0018 (338C/D–346D) | 3,763 | cj 344D *finitimis* (→ *finitis*) | 0 notes pp.174–178; p174 owed item collated; LIBER SECUNDUS edge (342A→341B) = plate order, no fault; 345B/346B table reading order = TEI; 3 pending patches (338C *quoa*→*quod* E11; 344A stop before *Iterum* E11; 344B *dicit.*→*dicit,* E11); ~9 printing differences, no action; chunk 0018 ends at the foot of p178 (346D): nothing owed |
 | 8 | 0019–0021 (347A–354B) | 3,307 | cj 347C *definitae* (→ *indefinitae*); cj 354A *non est albus homo* (→ *non est homo albus*, E13 transposition) | 0 notes pp.179–182; tables 350D, 354A–B = TEI text; 5 pending patches (347D dropped *non* in lemma; 351A *Hoec*→*Haec*; 351B *Haec*→*Hoc*; 352D *elque*→*eique* E11; 354B table stop not on plate); transposition-passage example convention (word order kept: *est albus homo* "is white man"); ~8 printing differences, no action; p182 below 354B owed to 0022 |
 | 9 | 0022–0024 (354C–362B) | 3,736 | none | 0 notes pp.182–186; p182 owed item collated; 362B modal head confirmed at the plate (p186); 5 pending patches, all E11 toward w2 (355A *tates*→*tales*; 356B stop after *non est*; 358D *autunum*→*aut unum*; 360A *animal s*→*animalis*; 360D *sea*→*sed*); combination-passage example convention (stacked words in Latin order: *homo homo albus albus est* "man is man white white"); ~14 printing differences, no action; p186 below 362B owed to 0025 |
+| 10 | 0025–0026 (362C–368C) | 2,950 | cj 366D *deesse* (→ *de esse*, both printings) | 0 notes pp.186–189; p186 owed item collated; 3 pending patches (366D *quaed m*→*quaedam* E11; 366C–D stop after *subjectum est* E11; 368A *barum*→*harum*); modal-formula example convention (*possibile est (non) esse* "it is possible (not) to be"; *contingere esse* "to be contingent to be"); cruces 363D *albus non homo*, 366A *non esse impossibile est*, 367C *nec … nunquam*; 5 printing differences, no action; p189 below 368C owed to 0027 |
 
 ## Orchestrator rulings
 - 2026-12-19 *potestas* = "power", *potentia* = "potency" (as 7773): 0030 contrasts them. 330D fixed in 0013. 7774 *potestas* "potency" left as shipped.
@@ -28,7 +29,8 @@ pp. 150–170 (col+7)/2 · pp. 171–172 our scan REPEATS 169–170 · pp. 173�
 - ~~p169 below 332B: collate with chunk 0014~~ done, stint 6.
 - ~~p174 below 338C: collate with chunk 0016~~ done, stint 7.
 - ~~p182 below 354B: collate with chunk 0022~~ done, stint 9.
-- p186 below 362B (head *DE ENUNTIATIONIBUS MODORUM …*, lemma *His vero determinatis …*, 362C–D): collate with chunk 0025 (read for notes by stint 9: zero).
+- ~~p186 below 362B: collate with chunk 0025~~ done, stint 10.
+- p189 below 368C (commentary *Regulam dat universalem …*, 368C–D, and the full-width *Oppositiones* table at the foot, TEI bare `0367`): collate with chunk 0027 (read for notes by stint 10: zero).
 - 389A "mulum": check the second printing.
 
 ## Chunk table (Latin words, columns), from stint 1

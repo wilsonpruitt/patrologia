@@ -1,0 +1,51 @@
+{
+ "_note": "Stint-scoped plate-read record, C11j (stint 10) for 7771, 2026-12-19. MERGE INTO data/plate-reads.json under works.7771. Corners read FIRST on every page. Our scan p186 below 362B (head DE ENUNTIATIONIBUS MODORUM ..., lemma His vero determinatis ..., 362C-D: the item stint 9 owed) and pp. 187, 188, 189 (to 368C) collated WORD BY WORD against src/latin/7771 chunks 0025-0026 (depth 'full'); p189 below 368C (commentary Regulam dat universalem ..., 368C-D, and the full-width Oppositiones table at the foot) read for notes only and owed to chunk 0027. Every marker site, TEI fault and doubtful reading re-read on the second printing (w2 pp. 184-187 = (col+7)/2, corners read on all four). RESULT: checked zero on foot notes (pp. 186-189, every layer, foot of both columns); no Greek, no figure; one [cj:] (366D 'deesse', both printings); three TEI faults (366D 'quaed m' -> 'quaedam' E11; 366C-D stop after 'subjectum est' E11; 368A 'barum' -> 'harum'): pending patches.",
+ "7771": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 11)/2 from p173 (p186 = 361/362 ... p189 = 367/368), read at the corners",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf; PDF page = (column + 7)/2: corners read at p184 (361/362), p185 (363/364), p186 (365/366), p187 (367/368)",
+  "reads": [
+   {
+    "page": "p186",
+    "from": "0362C",
+    "to": "0362D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "361 / 362",
+    "found": "361/362 (left numeral damaged); signature PATROL. LXIV. / 12; below 362B: head DE ENUNTIATIONIBUS MODORUM, POSSIBILIS, CONTINGENTIS, IMPOSSIBILIS, ET NECESSARII. (centred small capitals, two lines), lemma His vero determinatis ... dubitationes (italic, 'determ natis' worn), 362C-D commentary to the lemma Nam si eorum ... quaecunque secundum; collated word by word against chunk 0025 = TEI; no notes (foot of both columns read)"
+   },
+   {
+    "page": "p187",
+    "from": "0363A",
+    "to": "0364D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "363 / 364",
+    "found": "363/364; no notes; collated word by word against chunk 0025; 363A lemma 'ejus auae est' (italic q worn, 600 dpi) / w2 p185 'quae' = TEI; 363D 'est albus non homo' both printings (crux); 364A 'negatio est. non esse' (point, 600 dpi) / w2 comma = TEI; 364B 'quantiscunque' both printings"
+   },
+   {
+    "page": "p188",
+    "from": "0365A",
+    "to": "0366D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "365 / 366",
+    "found": "365/366; no notes; collated word by word against chunks 0025-0026; 366A 'negationem non esse impossibile est' both printings (crux); 366B lemma ours 'contingens esse, etenim' = TEI / w2 p186 'contingens, etenim'; 366C lemma ours 'simili modo.' (point, 600 dpi) / w2 comma = TEI; 366D 'quaed m' (worn) / w2 'quaedam' (pending patch, E11); 366C-D 'subjectum est' no stop at line end / w2 'est.' (pending patch, E11 punctuation); 366D 'deesse praedicatur' one word mid-line, both printings (300 and 600 dpi; [cj:])"
+   },
+   {
+    "page": "p189",
+    "from": "0367A",
+    "to": "0368C",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "367 / 368",
+    "found": "367/368; no notes (foot of both columns read; the foot carries the full-width Oppositiones table, 0027's); collated word by word against chunk 0026 to the end of the lemma Universaliter vero ... non verum. (368C); 367C lemma 'nec ... nunquam' both printings (crux); 367C lemma ours 'sed non impossibile esse' = TEI / w2 p187 'impossibile est'; 368A 'barum' (h with worn stem, 600 dpi) / w2 p187 'harum' (600 dpi) (pending patch); below 368C (Regulam dat universalem ..., 368C-D, and the table) read for notes only, owed to chunk 0027"
+   }
+  ]
+ }
+}
