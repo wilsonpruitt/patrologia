@@ -1,3 +1,11 @@
+## ▶ 2026-12-19 (late) — C12 7778 *In Topica Ciceronis* BUILT LOCALLY, preflight 13/13 · ⏸ PAUSED HERE (Wilson: "pause after this run")
+- Run file `translate/boethius-c12/RUN.md` (19 stints, all rulings, blind-read fixes). Brief `data/briefs/BOETHIUS-C12-BRIEF.md`. ≈6.4M (est. 6–6.5M).
+- 57.3K words, 42 chunks, cols 1039D–1174A; map (col+15)/2 pp. 527–594, no break; 3 asterisk notes recovered + translated (1096B, 1119B, 1169D);
+  commentary breaks off 1169D, rest of Cicero's text in italic; 54 TEI patches; blind read 0 negation defects of ours (15 fixes, 2 new cj).
+- ⬜ **Wilson: read the DRAFT About** (`data/work-about.json` "7778"; it says "An English translation exists, so the badge is the weak one" — Stump 1988, from memory, unchecked: keep or drop the sentence). Then strip DRAFT → `build-site.mjs 7778` → preflight → ONE deploy (OK) → push (OK) → englishState ours (OK).
+- ⚠ Found + fixed today: `merge-stint-plate-reads.mjs` dropped every stint's "full" page read behind stint 1's "read" survey (range-only dedup). Restored 7778 (+49) and 7771 (+34, live work, record only). Other works merged after a whole-work survey stint may have the same gap in `data/plate-reads.json` (gates stay green, the record just understates depth): not swept.
+- Next in queue (not opened): C13 *In Categorias* (58.3K, ≈6.5M) needs "which model, and go". Lookup venv is `~/.venvs/collatinus-arm` (hint fixed in preflight).
+
 ## ▶ 2026-12-19 — RULINGS (Wilson: "All your picks with E9 in") + C11 RUNNING
 - **Boethius C11** (7771, *In De int.* ed. minor): ✅ GO, Opus, ≈5M. Brief `data/briefs/BOETHIUS-C11-BRIEF.md` (page map drifts +2 pages
   in cols 295–386). Glossary RULED: *colligere* = "to infer" (drawing a conclusion), *subalternus* = "subaltern"; live outliers 7788/7787 left as shipped.
