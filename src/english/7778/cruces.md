@@ -2203,3 +2203,219 @@ valeat, nisi*; ⟦s94⟧ *nec … nec … nec ullum*; ⟦s96⟧ *non potest*; �
   ⟦s60⟧ *nec omnis species antecedens* (taken "nor every antecedent a species"); ⟦s72⟧ *ad id quod praecedit, quod sequitur igitur* (verbless
   formula); ⟦s73⟧ the enumeration argument (logic as printed); ⟦s81⟧ / ⟦s83⟧ the *id esse quod* forms (⟦s81⟧ not the ruled idiom, ⟦s83⟧ the ruled
   idiom); ⟦s84⟧ *si id quod antecedens fuerit*; ⟦s99⟧ verbless *Quae … pars*.
+
+## Stint 14 (chunks 0028–0029, 1129C–1137B, 3,131 Latin words; p572 lower section–p576 left column to 1137B collated word by word)
+
+### Collation result
+p572 below the full-width LIBER QUINTUS head (owed from stint 13: left 1129C–D *De omnibus quidem hypotheticis syllogismis …*, right
+1130C–D), pp. 573, 574, 575 whole, and p576 left column down to the end of the lemma *… legata igitur numerata pecunia est.* (1137B), read at
+300 dpi against the chunk text (600 dpi at 1130D, 1131B and the Greek), corners first (1129/1130, 1131/1132, 1133/1134, 1135/1136, 1137/1138;
+our p574 left corner prints a worn 3 that reads like 1135, the right corner sits at the trimmed edge; w2 p560 reads 1133/1134 clean; running
+heads LIB. V.). Column marks A–D all where the TEI anchors them. No figures. **No foot notes on any of the five pages** (each foot viewed
+whole). Five TEI faults → PENDING patches (below); two `[cj:]`; otherwise the TEI is the plate word for word. Every variant and defect site
+re-read on the second printing (w2 p558 = 1129/1130, p559 = 1131/1132, p560 = 1133/1134, p561 = 1135/1136, p562 = 1137/1138; map (col − 13)/2
+holds).
+**Greek** (C1 rule, 600 dpi): 1134A ὑπεραποφαντική (breathing and accent on υ, acute on the final η; w2 p560 the same) = TEI; no patch. Kept in
+Greek.
+Setting: chunk 0028 is ONE printed paragraph, roman, indented (*De omnibus*), 1129C–1137A, 115 sentences (stint 1's 3,030-word paragraph);
+no lemma inside it. The Virgil line 1134A *Nec non Ausonii Troja gens missa coloni* is ITALIC on the plate and italic in the English. Chunk
+0029 is Cicero's lemma *Cum tripartito igitur … numerata pecunia est.* (1137A–B), italic, indented, its own paragraph: kept wholly italic.
+
+### PENDING TEI patches (stint 14; the English renders the plate / the construing printing; no marker)
+- **1130D** (0028 ⟦s14⟧) *si e verbo autem nulla est propositio* → *sine*. Our p572 sets *si*, two dots where the minims of the *n* stand, *e* (a
+  broken sort, 600 dpi); w2 p558 prints *sine verbo*. E11 (stint 13's 1130C *dil gentius* precedent). English "without a verb". Proposed
+  patch: `{"col":"1130D","find":"si e verbo autem nulla","replace":"sine verbo autem nulla"}`.
+- **1130D** (0028 ⟦s14⟧) *aut non esse d catur* → *dicatur*. Our p572 *dica-|tur* (worn *i*), w2 p558 *dicatur*; the TEI's gap is the
+  digitization's. English "is said". Proposed patch: `{"col":"1130D","find":"aut non esse d catur","replace":"aut non esse dicatur"}`.
+- **1131B** (0028 ⟦s28⟧) *al ae ex duabus affirmativis* → *aliae*. Our p573 prints *al æ* (the *i* dropped), = TEI; w2 p559 *aliae*. E11.
+  English "some". Proposed patch: `{"col":"1131B","find":"fiunt, al ae ex duabus","replace":"fiunt, aliae ex duabus"}`.
+- **1132D** (0028 ⟦s50⟧) *probatio praedecente propositione* → *praecedente*. Both printings print *præcedente* (our p573, w2 p559); the TEI's
+  *praedecente* is a non-word of the digitization. English "the preceding proposition". Proposed patch:
+  `{"col":"1132D","find":"probatio praedecente propositione","replace":"probatio praecedente propositione"}`.
+- **1134B** (0028 ⟦s79⟧) *subsequens, u id quod praecesserat* → *ut*. Our p574 prints *u* (the *t* dropped), = TEI; w2 p560 *ut id quod*. E11.
+  English "so that". Proposed patch: `{"col":"1134B","find":"subsequens, u id quod","replace":"subsequens, ut id quod"}`.
+
+### Markers
+- **1131D, 0028 ⟦s34⟧ `[cj: *nox non est*; read *nox est*, "it is night"]`.** *sive priori auferatur, ut sit ita, si dies est, nox non est,
+  repugnantem fieri propositionem necesse est*: both printings (our p573, w2 p559), = TEI. Taking the negation away from the prior part of *si
+  dies non est, nox est* (⟦s32⟧–⟦s33⟧) gives *si dies est, nox est*, which is incompatible; the printed *nox non est* is the sound conditional
+  (day excludes night) and the sentence calls it incompatible. Boethius's own restatement settles it: ⟦s87⟧ *si a priori parte negatio
+  subtrahatur, fiet repugnans, hoc modo: si dies est, nox est*, and ⟦s106⟧ *non si dies est, nox est*. A printed reversal (tier ruling (1));
+  faithful English kept, gloss beside it (Pattern 18). For the blind read.
+- **1135C, 0028 ⟦s98⟧ `[cj: *is*; read *si*, "if"]`.** *in qua is assumatur esse diem, noctem non esse consequitur*: both printings (our p575, w2
+  p561), = TEI. *is* "he" is a real word with no construction (no masculine antecedent; the passive *assumatur* wants an impersonal *si*
+  clause), and the sense is the conditional of every parallel step (⟦s103⟧–⟦s113⟧ *assumitur … ut*; ⟦s92⟧ *sed dies est, nox igitur non est*). A
+  transposition of the two letters; faithful English "in which he is assumed that it is day" kept, gloss beside it (stint 1's 1041D and stint
+  11's 1113A *si*/*sit* treatment).
+
+### Printing differences and plate marks (E11; no marker, no patch)
+- **1131A ⟦s19⟧** ours *aliae quidem … aliae vero* (= TEI), w2 p559 *alia … alia*. **1134A ⟦s75⟧** ours *Nec non* (two words, = TEI), w2 p560
+  *Necnon*. Ours construes each time; nothing changes.
+- **1131B ⟦s22⟧** *His si conjunctis interveniat*: ours worn at the word's end (could be read *conjunctio*); w2 p559 clear *conjunctis*; = TEI.
+  Not a variant (see Sense).
+- Worn sorts, TEI sound: p573 *d cativæ* (1131A, praedicativae), *negatior.em*; p574 *nox* for *non* (1133C, worn n), *quıd* (1135B).
+
+### Sense, as printed (no marker)
+- **⟦s1⟧** *Patrici rhetorum peritissime* "Patricius, most skilled of rhetoricians" (§1 thou for the address; *rhetor* "rhetorician", §0);
+  *digessimus* "we have set things out in order" (stint 8 *digerere*); *de eorum principaliter institutione* "principally on their
+  instruction" (7781/7788 *institutio* "instruction"; Boethius's *De hypotheticis syllogismis*, 7788); *cui resolvendi illa vacuum tempus est*
+  "who has free time for resolving them".
+- **⟦s2⟧** *rite praelibata* "duly foretasted"; *contextio* "contexture" (stint 2).
+- **⟦s8⟧, ⟦s13⟧–⟦s15⟧** the parts of a simple proposition: *nomen et verbum* "name and verb" (§0 *nomen* "name"); *incompositam propositionem* "an
+  uncompounded proposition" (kept apart from *simplex* "simple" and *compositus* "composite"); *dies vernus est* "it is a spring day"; *dies
+  serenus est* "the day is clear". Where Boethius cites single words of an example as terms (*dies … serenus … est verbum*; *transire in Africam
+  … utile … Romanis*), the English sets them in quotation marks ("day", "clear", "is"), as stint 3's "not at all" and stint 8's "unfolds";
+  whole example propositions run on without quotation marks (§1). *dies est* "it is day" throughout (0026), so ⟦s14⟧'s analysis reads ""day" is
+  subjected, "is" … predicated" over "it is day"; the English cannot do better without abandoning the work's rendering of the example.
+- **⟦s14⟧** *sine verbo* (pending patch) "without a verb": the plate's broken *n*, not a negation; the English is the sense both printings
+  carry.
+- **⟦s19⟧** *copulativa conjunctione nectuntur* "are bound by a copulative conjunction"; *et dies est, et lux est* "both it is day, and there is
+  light" (*et … et*; likewise ⟦s95⟧ ff. *non et … et* "not both … and").
+- **⟦s20⟧** *ad consequentiam conditionesque ducuntur* "are drawn to consequence and conditions" (*consequentia* "consequence", §0; the new
+  *consecutio* ruling does not touch it).
+- **⟦s22⟧** *His si conjunctis interveniat, faciet, si homo est, animal est*: no expressed subject for *interveniat* and *faciet* (the
+  *conjunctio* of ⟦s20⟧ and ⟦s23⟧ is meant); rendered "If it intervenes between these, conjoined, it will make, if it is a man, it is an animal",
+  "it" the minimum English needs (stint 13 ⟦s84⟧ precedent). Whether the first *si* is the conditional or the cited conjunction itself is
+  open; the English keeps it as the conditional. For the blind read.
+- **⟦s21⟧, ⟦s37⟧** *Age enim* "For come"; ⟦s23⟧ *Vides* generic → thou (§1).
+- **⟦s26⟧–⟦s36⟧** the example propositions: *lux est* "there is light", *lux non est* "there is not light" (0026), *lucet* "it shines" (0026;
+  ⟦s63⟧ ff.), *nox est* "it is night", *vigilat* "he is awake", *stertit* "he snores", *homo / animal est* "it is a man / an animal" (0026's
+  wording). *negativum adverbium* "the negative adverb"; *dematur* "is taken away" (stint 12 *demere*); *detrahatur* "is drawn off";
+  *subtrahatur* "is withdrawn"; *auferatur* "is taken away" in ⟦s32⟧–⟦s34⟧ (with *negatio*), "is removed" from ⟦s70⟧ on (with a part of the
+  proposition); see glossary.
+- **⟦s31⟧** *haec connexio est ex duabus proposita negativis* "this connexion has been proposed out of two negatives" (*est … proposita*,
+  perfect passive). The example ⟦s29⟧–⟦s32⟧ offers first is the sound base proposition and then the incompatible, as printed.
+- **⟦s36⟧** *et vis quaestionis includitur et argumenti* "both the force of the question is included and that of the argument".
+- **⟦s37⟧** *idque approbandum sit* "and let this be to be approved" (*approbare* "approve", stint 12; *approbatio* "approval", ⟦s46⟧, ⟦s49⟧).
+- **⟦s38⟧** *quaestionis est* "is the question's".
+- **⟦s42⟧** *partem alteram quaestionis* "the one part of the question" (stint 2 ⟦s105⟧ *altera*); *dubitabilis / indubitabilis* "doubtable /
+  undoubtable" (stint 2); *in veritate patentibus* "lying plain in truth".
+- **⟦s45⟧** *capient fidem* "will take assurance" (§0 *fides*).
+- **⟦s47⟧** *quinquepartitus (ut Cicero etiam in Rhetoricis auctor est)*: the parenthesis as printed; *Rhetoricis* lower in rank than a title
+  on the plate (roman, capital) but the book is meant: "in the *Rhetorics*" (§0 practice for books); *auctor est* "is the author" (stint 13).
+  *quinquepartitus / tripartitus / quadripartitus* "five-part / three-part / four-part" (7788).
+- **⟦s50⟧** *praecedente* (pending patch).
+- **⟦s53⟧** *Dies est praecedit, annectitur lux est.* "It is day precedes, there is light is annexed." The examples stand as subjects,
+  without quotation marks (§1); obscure in English only as the Latin is.
+- **⟦s55⟧** *jure antecedens vocatur … jure subsequens dicitur* "is rightly called antecedent … is rightly called subsequent" (adverbial *jure*,
+  stint 9). *subsequens* "subsequent" kept apart from *consequens* "consequent" and from the verb *subsequi* "follow after" (stint 13).
+- **⟦s57⟧** *atque insuper denegata* "and this being besides denied utterly" (7788 *denegare* "deny utterly"; *negare* "deny", ⟦s70⟧;
+  *abnuere* "refuse", ⟦s86⟧, 7788).
+- **⟦s60⟧** *hypotheticae conclusiones* "hypothetical conclusions"; *in Topicis* "in the *Topics*".
+- **⟦s61⟧, ⟦s70⟧** *prolatum* "proffered" (stint 2 *prolatio*); ⟦s70⟧ *contrario modo atque in propositione prolatum est* "in the contrary manner
+  to that in which it is proffered in the proposition"; *non mox sequitur* "it does not straightway follow"; *potest enim non esse dies, et
+  tamen lucere* "for it can be not day, and yet shine" (the *non* kept with *esse*, as the Latin); *non tollitur* "is not done away with" (see
+  glossary: *tollere*).
+- **⟦s63⟧** *si igitur lucere monstremus, assumamus, necesse est diem esse* "if then we would show that it shines, it is necessary that we
+  assume that it is day" (the asyndetic *assumamus, necesse est* rendered as one clause; nothing supplied).
+- **⟦s66⟧** *Inveniuntur tamen in quibus …* "Yet there are found some in which …" ("some" the minimum English needs).
+- **⟦s68⟧** *aequi sunt termini* "are equal terms"; *risibile* "risible" (stint 6).
+- **⟦s74⟧–⟦s75⟧** *ὑπεραποφαντική* Greek kept; *superabnegativa* "superabnegative" (new row; no Tier C precedent: the Latin calque rendered
+  by its own elements, *super-ab-negativus*). *non si dies est, lux non est* "not if it is day, there is not light" (no colon after "not":
+  the plate sets none). ⟦s75⟧ *ut non est dies* as printed (a single negation offered as the instance; nothing adjusted).
+- **⟦s75⟧** the Virgil line *Nec non Ausonii Troja gens missa coloni* (italic) "*Nor not the Ausonian settlers, the race sent from Troy*": the
+  two negatives are the point of the citation, so *nec non* is rendered word for word ("Nor not"), not by the idiom "and also". Translated
+  from the Latin as printed (brief: no English Virgil).
+- **⟦s77⟧** *in eo modo qui sit ab antecedentibus* "in that mode which is from antecedents" (*sit* printed, both printings).
+- **⟦s80⟧** *adversum quippe est ac repugnat* "for it is adverse and incompatible" (*adversus* "adverse", stint 4).
+- **⟦s81⟧** *rata positio est* "the position is fixed" (7788 *ratus* "fixed"; stint 2's 1055B *ratus* "ratified" is of a conjunction in law-like
+  sense; here the logical term, 7788's word). *revocatur* "is called back".
+- **⟦s82⟧** *et sit consimilis affirmationi* "and is quite like the affirmation" (*sit* printed, both printings; the subjunctive has no English
+  exponent here); *geminata negatio* "a doubled negation".
+- **⟦s83⟧** *argumenta … jungatur*: singular *jungatur* (the proposition understood) as printed, "whether it is joined by …".
+- **⟦s86⟧** *haec nihilominus abnuatur* "let this none the less be refused" (*abnuere*, 7788).
+- **⟦s90⟧** *praecepto … exemplo* "by precept … by example"; *procreatur* "is procreated" (stint 6 *procreare*).
+- **⟦s95⟧** *et disjunctiva propositione detracta* "and the disjunctive proposition being drawn off": as printed (the disjunctive conjunction is
+  meant, ⟦s97⟧); nothing adjusted. *additaque conjunctiva* "and a conjunctive added".
+- **⟦s97⟧** *Ex hac igitur propositione sublata, aut conjunctione, quae erat disjunctiva adjecimus, et quae copulativa est, praeposuimusque
+  negationem*: the commas as printed (both printings) do not mark the construction. Construed with *aut* and *et* as the cited conjunctions
+  (the operation ⟦s95⟧ describes): "the conjunction *or*, which was disjunctive, having been removed, we added *and*, which is copulative, and
+  put the negation before". The cited words are set in English italics (*or*, *and*), as 7788's cited *aut*. For the blind read.
+- **⟦s100⟧** *aegritudinem vel salutem* "sickness or health".
+- **⟦s102⟧** *apposuimus* "we have set beside" (stint 7 *apponere*); *M. Tullii sententiam* "M. Tullius's meaning" (stint 2's logical
+  *sententia*).
+- **⟦s103⟧** *Ut … cuncta quae diximus breviter colligantur*: summing up, literal gathering, "may be gathered briefly", logged (§0 *colligere*
+  rule).
+- **⟦s105⟧** *quod prius est* "what is prior"; *sic ut in propositione est enuntiatum* "just as it has been enunciated in the proposition".
+- **⟦s106⟧** one long sentence, the four further third-mode cases, as printed; each example checked step by step against its description
+  (all four sound as printed).
+- **⟦s108⟧** *Nam non sicut in propositione conditionali quia negata repugnantia partium fit vera, prior pars ponitur, …, ita eam reddit
+  assumptio* "For not as, in the conditional proposition, since it becomes true when the incompatibility of the parts has been denied, the
+  prior part is posited, whether affirmatively or negatively, so does the assumption render it": the *quia* clause has no expressed subject
+  (the proposition); rendered as printed. ⟦s109⟧ the stamp covers two printed sentences ([1136D] between them); kept.
+- **⟦s113⟧** *Sextus modus cum …* (no verb) "The sixth mode, when …", nothing supplied; *medietate carentibus* "lacking a middle" (stint 2
+  *medietas*).
+- **⟦s115⟧** *His … ita praedictis* "These things having been thus said beforehand".
+- **0029 (lemma)** *Cum tripartito … distribuatur locus hic in consecutionem, antecessionem, repugnantiam* "Since, then, this place is
+  distributed in three, into sequel, antecedence, incompatibility" (ORCHESTRATOR RULING: *consecutio* "sequel"; *antecessio* "antecedence",
+  stint 13; *repugnantia* "incompatibility", §0). *reperiendi argumenti locus est simplex, tractandi triplex* "the place of finding the argument
+  is simple, of handling it threefold" (*reperire* "find", kept apart from *invenire* "discover", §0; *tractare* "handle", stint 3). *quid
+  interest* "what difference does it make"; *sumpseris*, *concludas* thou (§1). *pecunia numerata* "counted money", *pecunia signata* "stamped
+  money", *argentum* "silver", *legare* "bequeath" (stint 5). The three model arguments as printed, every negative carried; the third is
+  Cicero's *Non et … et non …* "Not both … and … not …". The anchor [1137B] falls inside *non est numerata pecunia [1137B] argentum*: "counted
+  money is not [1137B] silver".
+
+### Glossary additions (stint 14; §0 kept)
+| Latin | English | first / note |
+|---|---|---|
+| *syllogismus hypotheticus / conditionalis / praedicativus; propositio praedicativa; enuntiatio conditionalis* | hypothetical / conditional / predicative syllogism; predicative proposition; conditional enunciation | 1129C–1131A (7788) |
+| *propositio simplex / composita / incomposita* | simple / composite / uncompounded proposition | 1129D |
+| *nomen; verbum; subjectum; praedicatum; subjicere; adjungere* | name; verb; subject; predicate; to subject; to adjoin | 1129D–1130D (§0, stint 2) |
+| *connexio; connexus; annectere; disjunctio; disjunctivus; disjunctus* | connexion; connected; to annex; disjunction; disjunctive; disjoined | 1131B (7788; stint 13 *connexus*, *disjunctus*) |
+| *conjunctio copulativa; conjunctivus; copulare; nectere; jungere; conjungere* | copulative conjunction; conjunctive; to couple; to bind; to join; to conjoin | 1131A, 1135C (7788) |
+| *negativum adverbium; negatio media; geminata negatio* | the negative adverb; a middle negation; a doubled negation | 1131C–1134C |
+| *negare; denegare; abnuere; denegatio* | to deny; to deny utterly; to refuse; denial | 1133A–1136C (7788) |
+| *demere; detrahere; subtrahere; auferre; tollere* | to take away (stint 12); to draw off; to withdraw; to take away (of a negation) / to remove (of a part of the proposition); to do away with | 1131C–1137A. *tollere* departs from 7788's "take away" because *demere* already holds "take away" in this work (stint 12); one occurrence (1133D) |
+| *ponere; positio; ratus; interimere; perimere; evertere; astruere; confirmare* | to posit; position; fixed (7788); to destroy; to destroy (stint 12); to overturn; to establish (§0); to confirm | 1133B–1136C |
+| *praecedens; subsequens; antecedens; consequens* | preceding; subsequent; antecedent; consequent | 1132D–1133A (stint 13 *praecedere* "precede", *subsequi* "follow after") |
+| *modus (of a syllogism); primus … septimus modus* | mode; the first … seventh mode | 1129D, 1133A (7788) |
+| *assumere; assumptio; atqui; concludere; conclusio* | to assume; assumption; but; to conclude; conclusion | 1132B (7788, stint 13) |
+| *probatio; approbatio; adjumenta approbationis* | proof; approval; the aids of approval | 1132B–D (stint 12 *approbare*) |
+| *quinquepartitus; quadripartitus; tripartitus* | five-part; four-part; three-part | 1132C (7788) |
+| *ὑπεραποφαντική; superabnegativus* | Greek kept; superabnegative | 1134A (new) |
+| *aequi termini* | equal terms | 1133C |
+| *Rhetorici (libri)* | the *Rhetorics* | 1132C |
+| *consecutio; antecessio; repugnantia* | sequel (ORCHESTRATOR RULING); antecedence (stint 13); incompatibility (§0) | 1137A lemma |
+| *reperire* | to find | 1137A lemma (kept apart from *invenire* "discover") |
+| *pecunia numerata / signata; argentum* | counted / stamped money; silver | 1137A lemma (stint 5) |
+| *vigilare; stertere; lucere; lux; nox; dies vernus / serenus* | to be awake; to snore; to shine (0026); light; night; a spring day / the day is clear | 1129D–1136C |
+| *aegritudo; salus* | sickness; health | 1135D |
+| *Ausonii coloni; Troja gens missa* | the Ausonian settlers; the race sent from Troy | 1134A (Virgil, italic) |
+
+**placitum sites:** none in 0028–0029 (none in the work, §0; no *placet* either).
+
+**consecutio sites (new ruling, binding from this stint):** 0029 ⟦s1⟧ *in consecutionem* "into sequel". None in 0028.
+
+### Polarity read (own, stint 14)
+Every *non / nec / neque / nisi / nullus / nihil / nil / ne … quidem / neutrum / sine* (and *negatio*, *denegare*, *abnuere*, *auferre*,
+*interimere*) in 0028–0029 checked against the English, and every model proposition and conclusion of the seven modes checked against the
+operation the sentence describes: 0028 ⟦s14⟧ *sine verbo* (pending patch) *… nulla … nisi … aut non esse … nulla*; ⟦s28⟧ the four connected
+forms (*si lux non est, dies non est; lucem non esse, et diem non esse; si dies est, nox non est; si dies non est, nox est*); ⟦s29⟧–⟦s30⟧ *lux
+non est*; ⟦s31⟧–⟦s32⟧ *si animal non est, homo non est … homo non est … si animal non est, homo est*; ⟦s32⟧ *si dies non est, nox est*; ⟦s34⟧ *si
+dies non est, nox non est* (sound) and *si dies est, nox non est* (`[cj:]`, above); ⟦s35⟧–⟦s36⟧ *non stertit … si vigilat stertit*; ⟦s54⟧ *non est
+… non possint, nullo modo*; ⟦s62⟧ *nullus omnino*; ⟦s64⟧ *non necesse … nulla … nulla … ne … quidem*; ⟦s69⟧ *non est … non esse universale*;
+⟦s70⟧ *non lucere … non lucet … non esse diem … non tollitur … non est dies, non mox sequitur, non lucere … non esse dies*; ⟦s71⟧ *non lucet, non
+est*; ⟦s72⟧–⟦s73⟧ *non potest*; ⟦s74⟧ *lux non est … non si … lux non est … fieri non potest ut lux non sit*; ⟦s75⟧ *non est dies … Nec non*
+("Nor not"); ⟦s76⟧ *non si … lux non est*; ⟦s79⟧ *neutrum … neque … nec*; ⟦s80⟧ *non esse lucem*; ⟦s82⟧ *non esse lucem … non si … lux non est*;
+⟦s85⟧ *si non est lux, dies non est … si non est lux, est dies … non si lux non est, dies est … lux non est … dies igitur non est*; ⟦s86⟧ *si dies
+non est, nox est … nox non est … non si dies non est, nox non est … dies non est … nox igitur est*; ⟦s87⟧ *si dies non est, nox est … si dies
+est, nox est … non si dies est, nox est … nox igitur non est*; ⟦s88⟧–⟦s89⟧ *si vigilat non stertit … si vigilat stertit … non si vigilat stertit
+… non stertit igitur*; ⟦s92⟧ *nox igitur non est*; ⟦s93⟧ *non esse noctem*; ⟦s94⟧ *dies non est*; ⟦s95⟧, ⟦s98⟧, ⟦s99⟧, ⟦s113⟧, ⟦s114⟧ *non et …
+et* "not both … and", *noctem non esse … non est igitur nox … dies non est, nox igitur est*; ⟦s100⟧ *medium non habet*; ⟦s102⟧ *non quod … sed*;
+⟦s104⟧ *non est lux, non est igitur dies*; ⟦s105⟧ *non si dies est, lux non est*; ⟦s106⟧ *non esse lucem* and the four further cases (each sound
+against its description); ⟦s108⟧ *Nam non sicut … ita*; ⟦s109⟧–⟦s110⟧ *negativa … affirmativa*; ⟦s111⟧ *nox igitur non est*; ⟦s112⟧ *non est
+autem dies*. 0029 ⟦s2⟧ *Si numerata pecunia non est legata, non est numerata pecunia argentum*; ⟦s3⟧ *Non et legatum argentum est, et non legata
+est numerata pecunia*. All carried; no litotes resolved. One printed reversal fired (⟦s34⟧, `[cj:]`).
+
+### Owed to stint 15
+- **Page split at the boundary:** p576 below the 1137B lemma (left column *Eum locum qui ex antecedentibus, consequentibus et repugnantibus
+  esset …* to the foot, and the whole right column 1138, chunk 0030) is NOT collated; stint 15 collates it (p576 foot already viewed: no notes;
+  corners 1137/1138 read).
+- For the blind read: 0028 ⟦s34⟧ (`[cj:]` *nox non est*, polarity); ⟦s98⟧ (`[cj:]` *is*); ⟦s22⟧ *His si conjunctis interveniat* (no subject;
+  "it"); ⟦s97⟧ the cited conjunctions *aut* / *et* (commas as printed); ⟦s75⟧ *ut non est dies* and "Nor not"; ⟦s53⟧ the verbless *Dies est
+  praecedit, annectitur lux est*; ⟦s108⟧ *quia … fit vera*; ⟦s13⟧–⟦s15⟧ the quotation marks for cited single words (a convention question).
+
+### Questions for the orchestrator
+- Cited single words (⟦s13⟧–⟦s15⟧ "day", "clear", "is") put in quotation marks, whole example propositions left without (§1): confirm, or
+  name the convention.
+- *tollere* "do away with" (one site, 1133D) departs from 7788's "take away", because this work's *demere* holds "take away" (stint 12): confirm.

@@ -1,0 +1,61 @@
+{
+ "_note": "Stint-scoped plate-read record, C12n (stint 14) for 7778, 2026-12-19. MERGE INTO data/plate-reads.json under works.7778 (stint 15 writes data/briefs/7778-PLATE-READS-o.json). p572 lower section below the full-width LIBER QUINTUS head (1129C-D left 'De omnibus quidem hypotheticis syllogismis', 1130C-D right; owed from stint 13), pp. 573, 574, 575 whole, and p576 left column down to the end of the italic lemma '... legata igitur numerata pecunia est.' (1137B), collated against src/latin/7778 chunks 0028-0029 at 300 dpi (600 dpi at 1130D 'si.e verbo', 1131B 'conjunctis', 1134A the Greek); corners read; every foot of page viewed whole. Variant and defect sites re-read on the second printing (w2 p558 = 1129/1130, p559 = 1131/1132, p560 = 1133/1134, p561 = 1135/1136, p562 = 1137/1138; map (col - 13)/2 holds). p576 below 1137B (left column 'Eum locum qui ex antecedentibus ...' to the foot and the whole right column 1138, chunk 0030) viewed for notes only (none), NOT collated: stint 15 collates it.",
+ "7778": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 15)/2 (confirmed at the corners pp. 572-576)",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf; PDF page = (column - 13)/2 (confirmed at the corners w2 p558 = 1129/1130, p559 = 1131, p560 = 1134, p561 = 1135/1136, p562 = 1137/1138)",
+  "reads": [
+   {
+    "page": "p572",
+    "from": "1129C",
+    "to": "1130D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1129 / 1130 (running head LIB. V.)",
+    "found": "owed from stint 13: lower section below the LIBER QUINTUS head (1129C-D left, 1130C-D right) collated against chunk 0028 s1-s16; = TEI word for word except two sites in 1130D: 'si.e verbo autem nulla est propositio' (ours a broken n, two dots for the minims, 600 dpi; w2 p558 'sine verbo') where the TEI has 'si e verbo' (E11 PENDING patch toward the construing printing); 'esse dica-|tur' (ours worn i; w2 'dicatur') where the TEI has 'd catur' (PENDING patch). Gutter letters C, D where the TEI anchors them. Foot viewed whole: signature PATROL. LXIV. / 36, no notes. No figures"
+   },
+   {
+    "page": "p573",
+    "from": "1131A",
+    "to": "1132D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1131 / 1132",
+    "found": "both columns collated against chunk 0028 s16-s55; = TEI word for word except: 1131B 'al ae ex duabus affirmativis' (ours drops the i, = TEI; w2 p559 'aliae') -> E11 PENDING patch; 1132D 'praecedente propositione' printed in both printings where the TEI has 'praedecente' -> PENDING patch. 1131B 'His si conjunctis interveniat': ours worn at the word end, w2 p559 clear 'conjunctis' (= TEI); real word, construes thinly; logged. 1131D 'si dies est, nox non est' (both printings) offered as an incompatible where the scheme wants 'nox est' -> [cj:] (polarity reversal, plate behind it). Printing difference: 1131A ours 'aliae quidem ... aliae vero' (= TEI), w2 'alia ... alia'. Gutter letters A-D where the TEI anchors them. Foot viewed whole: empty. No figures"
+   },
+   {
+    "page": "p574",
+    "from": "1133A",
+    "to": "1134D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1133 (worn 3, reads like 1135; w2 p560 confirms 1133/1134) / 1134 (at the trimmed edge, worn)",
+    "found": "both columns collated against chunk 0028 s55-s88; = TEI word for word except 1134B 'u id quod praecesserat' (ours drops the t, = TEI; w2 p560 'ut id quod') -> E11 PENDING patch. Greek 1134A ὑπεραποφαντική (600 dpi: breathing and accent on υ, acute on η; w2 p560 the same) = TEI. Verse 1134A 'Nec non Ausonii Troja gens missa coloni' italic (w2 'Necnon', one word: printing difference, TEI = ours). Gutter letters A-D where the TEI anchors them. Foot viewed whole: empty. No figures"
+   },
+   {
+    "page": "p575",
+    "from": "1135A",
+    "to": "1136D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1135 / 1136",
+    "found": "both columns collated against chunk 0028 s88-s113; = TEI word for word, including 1135C 'in qua is assumatur esse diem' (w2 p561 the same) -> [cj:] *is* -> *si* (real word, no construction). Gutter letters A-D where the TEI anchors them. Foot viewed whole: empty. No figures"
+   },
+   {
+    "page": "p576",
+    "from": "1137A",
+    "to": "1137B",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1137 / 1138 (running head LIB. V.)",
+    "found": "left column from the top down to the end of the italic lemma '... legata igitur numerata pecunia est.' collated against chunk 0028 s113-s115 and chunk 0029 (the lemma, italic, indented, its own paragraph); = TEI word for word. Gutter letters A, B where the TEI anchors them. Below 1137B ('Eum locum qui ex antecedentibus', chunk 0030) and the right column 1138 NOT collated (stint 15). Foot viewed whole: empty. No figures"
+   }
+  ]
+ }
+}
