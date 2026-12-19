@@ -1,0 +1,41 @@
+{
+ "_note": "Stint-scoped plate-read record, C12p (stint 16) for 7778, 2026-12-19. MERGE INTO data/plate-reads.json under works.7778 (stint 17 writes data/briefs/7778-PLATE-READS-q.json). p580 below 1145B (owed from stint 15: the italic lemma 'Proximus est locus rerum efficientium ...' and 'Post eum locum ...' to the foot of the left column, and the whole right column 1146), p581 whole, and p582 left column whole and right column down to the end of the lemma '... aut certe ignorata videantur.' (1150D), collated against src/latin/7778 chunks 0033-0034 at 300 dpi (600 dpi at 1148A); corners read; every foot of page viewed whole. Variant and defect sites re-read on the second printing (w2 p566 = 1145/1146, p567 = 1147/1148, p568 = 1149/1150; map (col - 13)/2 holds) and 1148A also on the third copy (w3 p580 = 1147/1148, first printing; map (col + 13)/2 holds here). p582 right column below the 1150D lemma ('Rursus causarum divisionem aliam claram ...', chunk 0035) viewed for notes only (none), NOT collated: stint 17 collates it.",
+ "7778": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 15)/2 (confirmed at the corners pp. 580-582)",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf; PDF page = (column - 13)/2 (confirmed at the corners w2 p566 = 1145/1146, p567 = 1147/1148, p568 = 1149); third copy raw/scans/pl064-w3/pl64-w3.pdf p580 = 1147/1148",
+  "reads": [
+   {
+    "page": "p580",
+    "from": "1145C",
+    "to": "1146D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1145 / 1146 (running head IN TOPICA CICERONIS COMMENTARIA. LIB. V.)",
+    "found": "owed from stint 15: left column below 1145B, the lemma 'Proximus est locus rerum efficientium ... quaestio est.' (italic, indented, own paragraph) and 'Post eum locum qui in conditione' (roman, indented) to the foot, and the whole right column 1146, collated against chunk 0033 s1-s16; = TEI word for word, including 1146D 'parentum iracundiam successione non ferebat' (w2 p566 the same; logged) and 1146C 'ad aliquid explicandum'. 1146D 'causá' a worn sort (TEI sound). Gutter letters C, D (left), A-D (right) where the TEI anchors them. Foot viewed whole: empty. No figures, no Greek"
+   },
+   {
+    "page": "p581",
+    "from": "1147A",
+    "to": "1148D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1147 / 1148 (running head AN. MANL. SEV. BOETII)",
+    "found": "both columns collated against chunk 0033 s16-p3 s7 and chunk 0034 s1-s16; = TEI word for word except 1148A (lemma, top of the right column, 600 dpi): ours prints 'nisi enimc ecidissent' and 'in hic trabibus' (= TEI), the third copy w3 p580 the same (first printing, two copies); w2 p567 prints 'nisi enim cecidissent' and 'in his trabibus' -> E11, two PENDING patches toward w2. 1147B-C 'non in-|terea enumeravit, quae habent efficiendi vim' (printed hyphen; w2 p567 the same line break and word) -> [cj:] 'inter ea'. 1147C Migne's inline bracket '[an solitum?]' printed. 1148D 'navim. quia' (ours a point or worn comma, lower-case 'quia'), w2 'navim, quia' (= TEI): nothing changes. 1148A ours 'trabes !', w2 'trabes ?' (= TEI '!'): nothing changes. Gutter letters A-D both columns where the TEI anchors them. Foot viewed whole: empty (an ink mark in the lower left margin, no text). No figures, no Greek"
+   },
+   {
+    "page": "p582",
+    "from": "1149A",
+    "to": "1150D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1149 / 1150 (right corner worn; running head IN TOPICA CICERONIS COMMENTARIA. LIB. V.)",
+    "found": "left column whole and right column down to the end of the lemma '... aut certe ignorata videantur.' (1150D) collated against chunk 0034 s16-p4 s9; = TEI word for word, including 1149A 'neutro conveniens exemplum similitudine dedit' (w2 p568 the same). Lemmata 'Atque etiam est causarum dissimilitudo ...' (1149C-D) and 'Omnium autem causarum ...' (1150C-D) italic, indented, own paragraphs; Cicero quoted inside the prose (1148D-1149B) roman. Below the 1150D lemma ('Rursus causarum divisionem aliam claram ...', chunk 0035) NOT collated (stint 17). Gutter letters A-D both columns where the TEI anchors them. Foot viewed whole: empty. No figures, no Greek"
+   }
+  ]
+ }
+}

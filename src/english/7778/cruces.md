@@ -2677,3 +2677,221 @@ autem est, non igitur dies est*: sound; ⟦s45⟧ seventh mode *non et nox et di
   it should stand as a crux only.
 - 0030 ⟦s42⟧ *casualem*: the conjecture rests on the grammarians' class of *si* (*causales*), not on this work's text; fired as misleading
   ("casual"). Confirm or withdraw to a crux.
+
+## Stint 16 (chunks 0033–0034, 1145C–1150D, 2,392 Latin words; p580 below 1145B–p582 right column to 1150D collated word by word)
+
+### Collation result
+p580 below *… videntur adjecti.* (1145B, owed from stint 15: the lemma *Proximus est locus rerum efficientium …* and *Post eum locum …* to the
+foot of the left column, and the whole right column 1146), p581 whole, and p582 left column whole and right column down to the end of the
+lemma *… aut certe ignorata videantur.* (1150D), read at 300 dpi against the chunk text (600 dpi at 1148A), corners first (1145/1146,
+1147/1148, 1149/1150 with the right corner worn; running heads IN TOPICA CICERONIS COMMENTARIA. LIB. V. / AN. MANL. SEV. BOETII). Column
+marks A–D all where the TEI anchors them. No figures. No Greek in the range. **No foot notes on any of the three pages** (each foot viewed
+whole: p581 an ink mark in the lower left margin, no text). Two TEI readings → PENDING patches (E11, below); one `[cj:]`; otherwise the TEI
+is the plate word for word. Every variant site re-read on the second printing (w2 p566 = 1145/1146, p567 = 1147/1148, p568 = 1149/1150; map
+(col − 13)/2 holds), and 1148A also on the third copy (w3 p580 = 1147/1148, first printing; (col + 13)/2 holds here).
+Setting: lemmata italic, indented, each its own paragraph: *Proximus est locus rerum efficientium … quaestio est.* (1145C–D, 0033 ⟦p1⟧),
+*Quare cum in disputationem … inflammatur navis necessario.* (1147D–1148A across the column turn, 0033 ⟦p3⟧), *Atque etiam est causarum
+dissimilitudo … causae non necessariae.* (1149C–D, 0034 ⟦p2⟧), *Omnium autem causarum … ignorata videantur.* (1150C–D, 0034 ⟦p4⟧). All kept
+wholly italic. Cicero quoted inside the prose (1148D–1149B: *Atque illud quidem genus causarum …*, *Non enim si sine parentibus …*, the
+Ennian line *Nisi enim cecidissent …*) is ROMAN on the plate and roman in the English. Commentary paragraphs roman, indented.
+**Page split at the end:** chunk 0034 ends at 1150D with the lemma; the plate continues on p582 right column below it with *Rursus causarum
+divisionem aliam claram ac perspicuam prodit …* (chunk 0035, whose TEI *colFirst* is 1151A): owed to stint 17.
+
+### PENDING TEI patches (stint 16; the English renders the construing printing; no marker)
+- **1148A** (0033 ⟦p3⟧ ⟦s6⟧, lemma) *nisi enimc ecidissent abiegnae* → *nisi enim cecidissent abiegnae*. Our p581 (600 dpi) and the third copy
+  (w3 p580) both print *enimc ecidissent* (the space set one sort late, first printing, two copies), = TEI; w2 p567 prints *enim cecidissent*.
+  E11 (the first printing gives two non-words; the construing printing; no `[sic:]`; stint 12's 1122C *puliare* class, but here the TEI
+  follows the defective printing, so patch). Boethius's own quotation 1148D (0034 ⟦s13⟧ *Nisi enim cecidissent abiegnae trabes*) agrees.
+  English "for unless the fir beams had fallen". Proposed patch:
+  `{"col":"1148A","find":"trabes! nisi enimc ecidissent abiegnae","replace":"trabes! nisi enim cecidissent abiegnae"}`.
+- **1148A** (0033 ⟦p3⟧ ⟦s6⟧, lemma) *nec tamen fuit in hic trabibus* → *in his trabibus*. Our p581 (600 dpi; the last sort c-shaped, compare
+  *enimc*) and w3 p580 print *hic* (first printing, two copies), = TEI; w2 p567 prints *his*. *in hic trabibus* does not construe (the adverb
+  "here" has no place between the preposition and its noun). E11, toward the construing printing. English "in these beams". Proposed patch
+  (the TEI breaks the line after *hic*): `{"col":"1148A","find":"fuit in hic\ntrabibus efficiendi","replace":"fuit in his\ntrabibus efficiendi"}`.
+
+### Markers
+- **1147B, 0033 ⟦p2⟧ ⟦s22⟧ `[cj: *interea*; read *inter ea*, "among those"]`.** *Sed mirum videri potest cur congressionem amoris causam non
+  interea enumeravit, quae habent efficiendi vim, sed inter eas posuerit causas, sine quibus effici non potest*: both printings set *in-|terea*,
+  ONE word divided by a printed hyphen at the line end (our p581, w2 p567, the same line break in both settings), = TEI. *interea* "meanwhile" is
+  a real word whose faithful English makes the sentence ask why Cicero did not "meanwhile" enumerate meeting, leaving *quae habent efficiendi
+  vim* (plural) with no antecedent; the antithesis in the same sentence (*non inter ea … quae habent …, sed inter eas posuerit causas sine
+  quibus …*) and Boethius's own conclusion two sentences on (1147D *recte inter praecursorias, ac non inter efficientes causas est collocata*)
+  give *inter ea* "among those [causes] which have the force of effecting". A division at a printed hyphen, Migne's own (not the TEI's
+  hyphen-break class). Faithful English "meanwhile" kept, gloss beside it (Pattern 18; E13: the author's own text settles it). **For the blind
+  read and the orchestrator** (a `[cj:]` on a word division: confirm, or withdraw to a crux).
+
+### Printing differences and plate marks (E11; no marker, no patch)
+- **1148A 0033 ⟦p3⟧ ⟦s6⟧** ours and w3 *trabes !* (= TEI), w2 p567 *trabes ?*. Ours construes (Cicero's exclamation); nothing changes.
+- **1148D 0034 ⟦s15⟧** ours *navim. quia* (a point or a worn comma, then lower case), w2 p567 *navim, quia* (= TEI); ours *causa est; et*
+  (= TEI), w2 *causa est , et*. English as the TEI.
+- Worn sorts, TEI sound: p580 1146D *causá* (a worn sort, accent-like mark; no English effect).
+
+### Sense, as printed (no marker)
+- **0033 ⟦p1⟧** lemma: *rerum efficientium … rerum effectarum* "things efficient … things effected" (stint 6's lemma *ab effectis rebus* "from
+  things effected"); *aes* "bronze" (stint 8, the metal); *ferramenta* "iron tools"; *quieta … stolida quodammodo* "quiet … stolid in a manner";
+  *praecursio* "precursion" (new row); *ut amori congressio causam attulerat, amor flagitio* "as meeting had brought a cause to love, love to
+  the shameful deed" (the verb of the second member supplied from the first, stint 5 precedent); *fatum a Stoicis nectitur* "fate is bound by
+  the Stoics" (stint 14 *nectere* "bind"). ⟦s4⟧ *genera dividi, sic etiam … dividi possunt*: the first member has the infinitive only; "can be
+  divided" supplied from the second member of the same sentence (stint 5 precedent). ⟦s5⟧ *beatos efficiat* "effects the happy" (*beatus*
+  "happy", new row: the Stoic question of the happy life); *necne sola per se* "or not alone, of itself".
+- **0033 ⟦p2⟧ ⟦s1⟧** *consequens erat is qui considerabatur ex causis* "the one consequent was that which was considered from causes" (the place
+  next in order; *consequens* "consequent", §0, not the *consecutio* ruling). *praestabat* "furnished" (stint 4).
+- **0033 ⟦s3⟧** Aristotle's four causes: *quae movendi principium est* "which is the principle of moving"; *materia* "matter"; *rationem ac
+  speciem, qua unumquodque formatur* "the account and species, by which each thing is formed" (*species* here Aristotle's form, which the
+  Latin calls *species*; kept "species", §0, as the philosophical term; stint 15's "beauty" at 1143A was appearance, a different sense);
+  *finem* "the end". *conficitur* "is made up" (stint 7). The *Cum … at vero* period kept ("Since, then, … yet M. Tullius …"). *tum … tum*
+  "at one time … at another time".
+- **0033 ⟦s4⟧** [1146B] after *ignis* in the Latin; "the cause is fire [1146B]". *permutat* "changes".
+- **0033 ⟦s5⟧, ⟦s25⟧–⟦s28⟧** *existere* "arise" (stint 12) throughout, including *statua non possit existere* "a statue could not arise".
+  *clarescet* "will become clear".
+- **0033 ⟦s6⟧** *nisi agendi extra motus accesserit* "unless a motion of acting has come to them from outside" (*extra* "outside", kept apart
+  from *extrinsecus* "from without", §0).
+- **0033 ⟦s7⟧** *ad aliquid explicandum* "for unfolding anything" (*ad* + gerundive; NOT the category *ad aliquid* "towards something", stint 4's
+  row does not apply); *egerint* "will have done" (future perfect as printed; likewise ⟦s8⟧ *perfecerit*). *artifex* "craftsman".
+- **0033 ⟦s12⟧** the Stoic chain: *perplexio* "entanglement"; *catenae more continentiam* "a holding-together in the manner of a chain"
+  (*continentia* departs here from stint 2's logical "containing": the sense is the links' cohesion, not one thing containing another);
+  *amica* "a mistress" (the noun, not stint 4's neuter plural *amica* "friendly things"); *idcirco parentum iracundiam successione non ferebat*:
+  *successione* printed in both printings (our p580, w2 p566), = TEI; rendered as printed, "he did not bear the anger of his parents in
+  succession" (obscure: the chain is a succession; no witness offers another word, nothing conjectured). For the blind read. *quod saepe fuerat
+  ante congressus*, *ideo congressus est*, *ut congrederetur*: no object printed; none supplied ("he had often met before", "he met").
+- **0033 ⟦s14⟧, ⟦s23⟧** *adminiculatio* "propping", *adminiculum* "a prop"; ⟦s17⟧ *juvamen* "help"; *adjumentum* "aid"; 0034 *auxilium*
+  "assistance"; *extrapositus* "placed outside" (new rows, one each).
+- **0033 ⟦s16⟧** *itaque ea causa quae vi sua efficit aliquid, aut talis est, ut ei nulla sint extrinsecus adjumenta quaerenda, veluti artifici
+  instrumenta quaedam …*: the *aut* has no second member (anacoluthon), and the *veluti* example belongs logically to the missing one (a cause
+  that does need aids); rendered as printed. *fortunae bona, vel corporis* "the goods of fortune, or of the body".
+- **0033 ⟦s20⟧** *quae sunt efficienti substantia naturae* "which are to the efficient the substance of nature": both printings (our p581, w2
+  p567), = TEI; obscure, rendered word for word, nothing supplied. *instrumenta vero ei causae sunt quae ad finem spectant, sed non ipsa finis*:
+  plural *spectant* goes with *instrumenta*, "instruments are, to that cause, things which regard the end, but are not themselves the end"
+  (*spectare* "regard", stint 13; *respicere* "look back upon", stint 7). *vel materiae vice supposita* "or placed under in the stead of matter".
+- **0033 ⟦s22⟧** the `[cj:]` above; *congressionem amoris causam* "meeting, the cause of love" (apposition).
+- **0033 ⟦s24⟧** *Merobaudes rhetor* "Merobaudes the rhetorician" (stint 10).
+- **0033 ⟦s25⟧** *praecursoriae* "precursory" (new row, on *praecursio*); *etiamsi eis antecedentibus aliquid existit* "even if something arises
+  when they antecede" (*antecedere* "antecede", stint 13); *principaliter operatur* "principally operate".
+- **0033 ⟦s26⟧** *ista … praecurrit, illa vero res* "this … runs before, but that thing"; *sub quadam occasione* "under a certain occasion".
+  *velut in congressione solum [ an solitum?] est fieri*: Migne's inline bracket (Pattern 19, his apparatus), translated and kept in brackets at
+  the word it questions, "as in meeting it is only [perhaps: wont?] to come about" (stint 4's "[perhaps: to be]" form).
+- **0033 ⟦s27⟧** *quem non congressio principaliter appetebat* "which meeting was not principally seeking" (*appetere* "seek").
+- **0033 ⟦s28⟧** *quandoquidem nec principaliter ut efficiat, spectat* "inasmuch as it does not even principally regard that it should effect"
+  (the comma as printed).
+- **0033 ⟦p3⟧** lemma: *non fere solet* "is hardly wont" (also 0034 ⟦s15⟧, ⟦s19⟧ in Boethius's quotations); *conturbat* "disturbs" (stint 12
+  *conturbatio* "disturbance"); ⟦s5⟧ *Non enim si …, propterea …* "For not, if …, was there therefore …" (the negative kept at the head, stint 11's
+  0022 ⟦p4⟧ precedent). ⟦s6⟧ Ennius as printed: *Utinam ne in nemore Pelio cecidissent abiegnae ad terram trabes!* "Would that in the Pelian grove
+  the fir beams had not fallen to the earth!" (translated from the Latin as printed; no English Ennius); *Argo illa* "that Argo". ⟦s7⟧
+  *crispisulcans igneum fulmen* "the crisp-furrowing fiery thunderbolt" (the compound kept as one epithet); *inflammatur* "is set aflame",
+  kept apart from *accendere* "kindle".
+- **0034 ⟦s1⟧** *in gemina item partitus est* "he likewise partitioned in twain" (*partiri* "partition", §0; no noun supplied for *gemina*).
+- **0034 ⟦s2⟧** *statim secum conclusionem comitem trahit* "at once draws the conclusion with it as a companion"; *adfuisse* "has been present".
+- **0034 ⟦s5⟧** *nullam in efficiendis rebus adhibet necessitatem* "it applies no necessity in effecting things": no expressed subject (the
+  non-necessary cause of ⟦s4⟧); "it" the minimum English needs.
+- **0034 ⟦s6⟧** *Neque enim si congressus est, mox amavit* "For neither, if he has met, has he straightway loved" (*mox* "straightway", stint 14).
+- **0034 ⟦s10⟧** *Non necessariarum vero, quae sunt partim efficientes, quod nunc tacuit, sed paulo ante praedixit, non habent …*: the commas
+  as printed; *partim* has no second *partim* (the other part, the causes without which, is what he "has now passed over in silence"); rendered
+  as printed.
+- **0034 ⟦s11⟧** *in parentibus efficiendi causa necessaria* "a necessary cause of effecting" (Boethius's restatement; the lemma has
+  *gignendi* "of begetting"): each as printed. *in hominum esse potestate ne gignant* "that it is in the power of men not to beget" (*ne*
+  carried).
+- **0034 ⟦s16⟧** *neutro conveniens exemplum similitudine dedit* "he gave to neither a fitting example by likeness": both printings
+  *similitudine* (our p582, w2 p568), = TEI; construes as printed.
+- **0034 ⟦s18⟧** *Parentes enim et maxime masculini sexus efficiens causa est*: plural *Parentes* with singular *est* (both = TEI); "For parents,
+  and most of all of the male sex, are the efficient cause" (number, Pattern 9).
+- **0034 ⟦s19⟧** *videtur tacuisse in propositione id cujus posuit exemplum* "he seems to have been silent in the proposition about that of
+  which he set down the example" (*propositio* here Cicero's statement, "proposition", §0).
+- **0034 ⟦s21⟧** *Quod vero subjecit* "But what he set beneath" (stint 15 *subjecit exemplum* "set beneath").
+- **0034 ⟦s24⟧** *praemittenda* "to be sent before"; *subsequatur* "follow after" (stint 13); *pervidenda* "seen through".
+- **0034 ⟦p2⟧** lemma: *appetitio animi* "appetition of the mind" (kept apart from ⟦p3⟧ ⟦s2⟧ *appetitus* "appetite"); *voluntas* "will";
+  *opinio* "opinion"; *perturbatio animi* "perturbation of the mind" (7775); *habitus* "habit" (stint 12 *privatio et habitus*); *casus* "chance"
+  (7781/7771's non-grammatical *casus*, split by sense from §0's grammatical "case"); *omne intereat quod ortum est* "everything which has
+  originated perishes" (*oriri* "originate", *ortus* the noun "origin", kept apart from *existere* "arise", *fieri* "come about", *nasci* "be
+  born"); *ut tu cum hunc libellum legis* thou (§1: Trebatius); *libellus* "little book"; ⟦s10⟧ *sed hujusmodi causae non necessariae*
+  verbless, "but causes of this kind not necessary" (nothing supplied).
+- **0034 ⟦p3⟧ ⟦s1⟧** the anchor [1149D] stands fused to *Facit* in the Latin; kept so in the English ("[1149D]He makes"). *ut est interire omnia
+  quae orta sunt* "as it is for all things which have originated to perish". ⟦s2⟧ *idcirco etiam necesse interire* (no *est*) "for this reason it
+  is also necessary to perish"; *ab aeterno rerum statu* "from the eternal state of things" (§0 *status* "state").
+- **0034 ⟦p3⟧ ⟦s6⟧** *de juris ratione* "about the account of the law" (*jus* as the discipline, the orchestrator's *nihil hoc ad jus* ruling);
+  *civilis scientiae habitum* "a habit of civil knowledge"; *efferatus* "made savage"; *iracundia* "anger", *iracundus* "irascible", *irasci*
+  "be angered".
+- **0034 ⟦p3⟧ ⟦s8⟧** *quia ejus artis peritus esse proponatur* "because he is put forward as skilled in that art".
+- **0034 ⟦p3⟧ ⟦s10⟧** *nec quidquam est in rebus quod non aliqua causa perficiat* "nor is there anything in things which some cause does not
+  perfect" (both negatives carried). The stamp covers two printed sentences ([1150B] between them); kept.
+- **0034 ⟦p3⟧ ⟦s11⟧** *Id est enim causa propter quam unumquodque fit* IS the ruled *hoc esse A quod B* idiom (the subject in the relative):
+  subject-first, "For that on account of which each thing comes about is the cause".
+- **0034 ⟦p3⟧ ⟦s13⟧–⟦s14⟧** *illa causa est, quae in ratione consistit* "that cause is the one which consists in the account"; *Species … ac ratio*
+  "the species and account" (the formal cause of ⟦s3⟧ 0033, same rendering).
+- **0034 ⟦p3⟧ ⟦s15⟧** *exterior causa* "an exterior cause"; *annumeratur* "is numbered among" (stint 7).
+- **0034 ⟦p4⟧** lemma: *constantia* "constancy"; *perspicuus* "perspicuous"; *latere* "lie hidden", *latenter* "hiddenly", *latens* "hidden";
+  *fortuna* "fortune"; *fortunae eventus* "the outcome of fortune"; *ignorata … voluntaria* "unwitting … voluntary" (*ignoratus* of what is
+  done without knowing; kept apart from ⟦s9⟧ *ignoratio* "ignorance"); *consilium* "counsel" (7781); ⟦s7⟧ *ferire quem volueris* thou
+  (generic, §1); ⟦s8⟧ *aries ille subjicitur in vestris actionibus* "that ram is substituted in your actions" (*vestris*: the jurists, "you"
+  plural; *subjicere* here the putting of the ram in the slayer's place, so "substituted", departing from §0's "to subject" by sense; *actio*
+  "action", stint 8 *legis actio*; no note on the law); *si telum manu fugit, magis quam jecit* "if the weapon has fled from the hand rather
+  than he has thrown it". ⟦s9⟧ *ignoratio* "ignorance" (⚑ the work already has *inscitia* "ignorance", stint 11, one site at 1113C; English
+  cannot keep the two apart without coining; logged); *imprudentia* "inadvertence" (the legal sense, want of intent; not "imprudence");
+  *objurgatio* "rebuke"; *admonitio* "admonition"; *dejiciuntur* "they are cast down".
+
+### Glossary additions (stint 16; §0 kept)
+| Latin | English | first / note |
+|---|---|---|
+| *res efficientes / effectae; causa efficiens; vis (sua)* | things efficient / effected; efficient cause; (its own) force | 1145C lemma (§0, stint 6) |
+| *causa sine qua non efficitur / fit* | the cause without which it is not effected / does not come about | 1145C |
+| *quietus; stolidus; immobilis* | quiet; stolid; immovable | 1145C, 1146B |
+| *praecursio; praecursorius; praecurrere; praeparatio* | precursion; precursory; to run before; preparation | 1145C, 1146C, 1147C |
+| *adjumentum; adminiculum; adminiculatio; juvamen; auxilium; adjuvare; juvare* | aid; prop; propping; help; assistance; to help; to help | 1145C–1148B |
+| *extrapositus; extra* | placed outside; outside | 1148B, 1146B (kept apart from *extrinsecus* "from without", §0) |
+| *fatum; Stoici; Stoica disputatio; perplexio; catena; continentia (catenae more)* | fate; the Stoics; the Stoic disputation; entanglement; chain; holding-together (in the manner of a chain) | 1145D, 1146C (*continentia* by sense here; stint 2's "containing" elsewhere) |
+| *congressio; congredi; amica; flagitium* | meeting; to meet; mistress; shameful deed | 1145C, 1146C–D |
+| *aes; statua; ferramenta; instrumentum; artifex* | bronze (stint 8); statue; iron tools; instrument; craftsman | 1145C–1147A |
+| *materia; finis; movendi principium; principium motus; ratio ac species (formal cause)* | matter; end; the principle of moving; the principle of motion; the account and species | 1145D–1146A, 1150B |
+| *accendere; accensio; inflammare* | to kindle; kindling; to set aflame | 1145C, 1146A, 1148A |
+| *sapientia; sapiens; beatus* | wisdom (stint 12); the wise; happy | 1145D, 1146D |
+| *bona fortunae / corporis* | the goods of fortune / of the body | 1146D |
+| *existere; oriri; ortus (noun); interire* | to arise (stint 12); to originate; origin; to perish | 1146A, 1149C–D |
+| *occasio; appetere* | occasion; to seek | 1147C |
+| *Argo; Ajax; nemus Pelium; abiegnae trabes; crispisulcans fulmen; Ennianus versus* | the Argo; Ajax; the Pelian grove; fir beams; crisp-furrowing thunderbolt; the Ennian verse | 1147D–1148D |
+| *appetitio animi; appetitus; voluntas; opinio; perturbatio animi; habitus; natura; ars; casus (= chance)* | appetition of the mind; appetite; will; opinion; perturbation of the mind (7775); habit; nature; art; chance (7781/7771) | 1149C–1150B |
+| *libellus; pallescere; bella civilia; efferatus; iracundia; iracundus; irasci; prosperitas navigandi* | little book; to grow pale; civil wars; made savage; anger; irascible; to be angered; the prosperity of sailing | 1149C–1150A |
+| *constantia; constans; perspicuus; latere; latenter; latens; exterior causa* | constancy; constant; perspicuous; to lie hidden; hiddenly; hidden; exterior cause | 1150B–C |
+| *fortuna; eventus; ignoratus; voluntarius; ignoratio; imprudentia; consilium* | fortune; outcome; unwitting; voluntary; ignorance; inadvertence; counsel (7781) | 1150C–D |
+| *telum; jacere; ferire; aries (subjicitur); actiones (vestrae); objurgatio; admonitio* | weapon; to throw; to strike; ram (is substituted); (your) actions; rebuke; admonition | 1150C–D |
+| *Merobaudes rhetor; Trebatius; Aristoteles; Stoici* | Merobaudes the rhetorician (stint 10); Trebatius; Aristotle; the Stoics | 1147B, 1149D |
+
+**placitum sites:** none in 0033–0034 (none in the work, §0; no *placet* either).
+
+**consecutio sites (ruling):** none in 0033–0034. *consequens* 0033 ⟦p2⟧ ⟦s1⟧ "consequent" (the place next in order); *consequentium* 0033 ⟦s13⟧
+"consequent things".
+
+### Polarity read (own, stint 16)
+Every *non / nec / neque / nisi / ne / nullus / nihil / necne / nequit / nequeant / minime / sine / praeter* in 0033–0034 checked against the
+English: 0033 ⟦p1⟧ ⟦s2⟧ *non habet, sed sine quo … non possit … sine eo non possit*; ⟦s3⟧ *sine quo non efficitur … nihil agentia … etsi non
+necessaria*; ⟦s4⟧ *sine quibus … non potest*; ⟦s5⟧ *nulla re adjuvante … necne* "or not". ⟦p2⟧ ⟦s3⟧ *sine quibus … nequeant … sine quo non fit*;
+⟦s5⟧ *sine qua … nequit … sine eo … non possit … non ea ipsa … sine qua non efficitur, sed*; ⟦s6⟧ *sine qua … non potest … nihil agentia … nisi*;
+⟦s7⟧ *nisi … nisi … nihil*; ⟦s8⟧ *nihil*; ⟦s9⟧ *nihil agentia*; ⟦s12⟧ *non poterat … non ferebat*; ⟦s15⟧ *nullo penitus* "by nothing at all";
+⟦s16⟧ *nulla … adjumenta*; ⟦s18⟧ *non convenit … sed potius*; ⟦s20⟧ *sine qua non fit … sed non ipsa … non finis … sed*; ⟦s22⟧ *non interea …
+sed … sine quibus … non potest* (the `[cj:]` keeps the *non* and both members); ⟦s23⟧ *sine adminiculo non potest*; ⟦s25⟧ *non tamen*; ⟦s27⟧
+*non propter amorem … sed … non … appetebat*; ⟦s28⟧ *praeter … non potuit … sine quibus non efficitur … non efficit … nec principaliter … ac
+non inter*. ⟦p3⟧ ⟦s1⟧ *sine dubitatione*; ⟦s2⟧ *non sit … non sequitur*; ⟦s3⟧ *non fere* "hardly"; ⟦s4⟧ *sine quo non efficitur*; ⟦s5⟧ *Non enim si
+sine … non possunt, propterea … sine quo non fit*; ⟦s6⟧ *Utinam ne … cecidissent* "Would that … had not fallen" *… nisi … non esset, nec*.
+0034 ⟦s1⟧ *sine quibus … non posset … neque ullius … nisi … non posset*; ⟦s3⟧ *non eadem … neque enim … ita necesse*; ⟦s4⟧ *Non … nisi … non habet …
+sine ea non provenit*; ⟦s5⟧ *nullam … non statim*; ⟦s6⟧ *Neque … nec*; ⟦s7⟧ *minime* "by no means"; ⟦s8⟧ *Non necessariarum … sine quibus non*;
+⟦s9⟧ *non solet*; ⟦s10⟧ *Non necessariarum … non habent*; ⟦s11⟧ *Neque … sine parentibus non sunt … ne gignant* "not to beget"; ⟦s12⟧ *non
+efficit … sine ipsa … non potest*; ⟦s13⟧ *Nisi … non esset*; ⟦s14⟧ *nulla … necessitas*; ⟦s15⟧ *non fere … sine quo non*; ⟦s16⟧ *neutro*; ⟦s17⟧
+*sine qua non … non sine … Non enim si sine … non possunt*; ⟦s18⟧ *non sine … non sine … sine qua … non possit … non habeat*; ⟦s19⟧ *nec … nec …
+sine qua … nihil … non tamen … non fere … non habet … sine quo non*; ⟦s20⟧ *nullum*; ⟦s21⟧ *non necessariae … sine qua nihil*; ⟦s22⟧ *non
+necessaria*; ⟦s23⟧ *non efficiat … sine qua … non possit*; ⟦s24⟧ *nec omnis … sed … tantum*; ⟦p2⟧ ⟦s1⟧ *sine ulla … sine … sine*; ⟦s9⟧ *Nihil
+… sine*; ⟦s10⟧ *Nec quidquam … non necessariae*; ⟦p3⟧ ⟦s1⟧ *sine ×3*; ⟦s2⟧ *nec tamen*; ⟦s9⟧ *nullo modo … tamen*; ⟦s10⟧ *nihil … vacuum … nec
+quidquam … quod non*; ⟦s15⟧ *nec inter*; ⟦p4⟧ ⟦s1⟧ *non inest*; ⟦s2⟧ *nulla*; ⟦s3⟧ *non sunt*; ⟦s5⟧ *nihil sine causa*. All carried; no litotes
+resolved. No printed reversal found.
+
+### Owed to stint 17
+- **Page split at the boundary:** p582 right column below the 1150D lemma (*Rursus causarum divisionem aliam claram ac perspicuam prodit …* to the
+  foot, the opening of chunk 0035, whose TEI *colFirst* is 1151A) is NOT collated; stint 17 collates it (p582 foot already viewed: no notes;
+  corners 1149/1150 read).
+- For the blind read: 0033 ⟦p2⟧ ⟦s22⟧ (`[cj:]` *interea* / *inter ea*, a word division at a printed hyphen); 0033 ⟦s12⟧ *successione non ferebat*
+  (as printed); 0033 ⟦s20⟧ *quae sunt efficienti substantia naturae* (obscure, literal); 0033 ⟦s16⟧ the *aut* without a second member; 0033 ⟦s26⟧
+  "[perhaps: wont?]"; 0034 ⟦s10⟧ *partim* without its pair; 0034 ⟦s18⟧ *Parentes … est* (number); 0034 ⟦p4⟧ ⟦s8⟧ *aries ille subjicitur*
+  "substituted".
+
+### Questions for the orchestrator
+- 0033 ⟦p2⟧ ⟦s22⟧: a `[cj:]` on Migne's own word division (*in-|terea*, both printings, printed hyphen) where *inter ea* construes and the same
+  sentence and 1147D settle it. Confirm, or withdraw to a crux ("meanwhile" kept either way).
+- 1148A two E11 patches toward the second printing (*enim cecidissent*, *his*) against the first printing read in two copies (ours, w3): the
+  base-text ruling's E11 exception (first printing does not construe) applied.
