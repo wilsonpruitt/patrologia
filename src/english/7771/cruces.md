@@ -1304,3 +1304,170 @@ cold, it is not necessary for fire to be cold"; ⟦p6⟧ *quae non sunt contradi
 one would say"; *non ergo necesse est esse* "not therefore is it necessary to be"; s5 *hoc necesse est non esse* carried and marked
 `[cj:]`; *ut igni impossibile est non inesse calorem* "as it is impossible for heat not to be in fire"; ⟦p25⟧ *nam si non* "for if not";
 *non a possibili inchoandum* "one must not begin from the possible"; *non igitur verum est* "therefore it is not true".
+
+## Stint 12 (chunks 0029–0030)
+
+Stint 12 (C11l, Opus, 2026-12-19): chunks **0029–0030** (cols 375D–382B, 3,097 Latin words) translated and collated word by word
+at the plate. **PDF pages read (our scan `pl064.pdf`, (col+11)/2), corners first:** **p193** (375/376) collated below 375D (commentary
+*Dicimus ei quod …* and all of col. 376: the item stint 11 owed); **p194** (377/378); **p195** (379/380); **p196** (381/382; the first
+digit of 381 and the last of 382 damaged, the sequence confirmed by p195 and w2 p193), collated to the end of the lemma *Et est quidem
+fortasse … considerare oportet.* (382B). The rest of p196 (382C *Principium, inquit …* to the foot) read for notes only and owed to
+0031. **Second printing** (`patrologiaecurs12unkngoog.pdf`, (col+5)/2): corners read on w2 p190 (375/376), p191 (377/378), p192
+(379/380), p193 (381/382); every marker site, TEI fault and doubtful reading re-read there (600 dpi where a point or a letter was in
+doubt). **Foot notes: checked zero on pp. 193 (below 375D), 194, 195, 196** (every layer, foot of both columns). No Greek, no figure.
+
+**Apparatus fired in 0029–0030: 0 `[sic:]` · 1 `[cj:]` · 0 `[var:]` · 0 `[d:]` · 0 `[ed:]` · 0 `[nt:]` (no `[cn:]`).**
+**TEI faults found: 2** (punctuation; one where both printings agree against the TEI, one E11), filed in
+`data/briefs/7771-PENDING-TEI-PATCHES.md`.
+
+- **⭐ *potestas* "power" / *potentia* "potency" (orchestrator ruling 2026-12-19): THE PASSAGE THE RULING WAS MADE FOR, and the ruling
+  holds.** Every *potestas* in the range is "power" (0029 ⟦p10⟧ lemma ×3; 0030 ⟦p1⟧ passim, ⟦p2⟧ s3, ⟦p3⟧ s9, s12, s13, s16, s21), every
+  *potentia* "potency" (two, both read at the plate on both printings: 380B, 381B); *actus* "act", *actu* and *in actu* "in act",
+  *agere* "to act", *possibilitas* "possibility", *vis* "force" (379A lemma *vim irrationabilem* "an irrational force"). The two key
+  sentences read:
+  - 380B (0030 ⟦p1⟧ s16), *ut doceremus non omnem potestatem oppositorum esse potentiam, sed alias veras esse hujusmodi potestates quae
+    actu essent, et unam rem solam possent, ab oppositorum vero potestate discederent*: "that we might teach that not every power is a
+    potency of opposites, but that others are true powers of this sort, which were in act, and could do one thing alone, but departed
+    from the power of opposites." *oppositorum* is construed with *potentiam* (the lemma glossed, 379A, is *non omnis potestas
+    oppositorum est*, "not every power is of opposites"); the other construal ("not every power of opposites is a potency") says
+    nothing the passage argues. With the ruling the English says exactly what the Latin says and shows the reader that Boethius
+    changes the word inside the sentence; the sense is not falsified.
+  - 381B (0030 ⟦p3⟧ s13), *illa vero quae sunt immobilia … id est divina solam illam habent potentiam quae secundum actum dicitur*: "but
+    those which are immovable … that is, divine things, have only that potency which is said according to act." Read against the
+    sentence before (*illa potestas, quae non secundum actum dicitur*, "that power … which is said not according to act"), Boethius
+    uses *potentia* here for the same genus he has just called *potestas*; the English shows the change and does not hide it. ⚠ In
+    English school vocabulary "potency" and "act" are opposites, so "potency … according to act" can read as a paradox. The paradox is
+    the Latin's own (*potentia secundum actum*: the "power" of what already is, as fire's to be hot, 381D *eam quae secundum actum est
+    potestatem*), not one the ruling creates. **Readable and true as ruled; no alternative needed.** (Were one wanted, "power" for both
+    words would read more smoothly and lose the visible change of word at both sites; not recommended.)
+- **379D, 0030 ⟦p1⟧ s8 `[cj: *et non*; read *et non calefacere. Omnis*, "and not to heat. Every"]`.** Both printings (ours p195, w2 p192)
+  *Irrationabilis vero non omnis, sed quemadmodum dictum est, ignem non est possibile calefacere, et non omnis, inquit, secundum rationem
+  potestas opposita quoque valet.* The sentence copies the lemma (379A) word for word as far as *calefacere, et non*, then runs into a new
+  clause without the lemma's *calefacere*. As printed the English says "not every power according to reason is capable of the opposites
+  too", which contradicts the lemma (*secundum rationem potestates eaedem plurimorum etiam contrariorum sunt*), s4–s5 of the same paragraph
+  (rational powers *non unius possibilitatis, sed plurimorum … atque oppositorum*), and s9, which sets the irrational against it
+  (*Irrationabilium vero non omnis*). The author's text settles it: the printed *non* belongs to the lost *non calefacere*, and *omnis …
+  secundum rationem potestas opposita quoque valet* is the affirmative re-statement. Literal + `[cj:]` (Wilson's ruling (2), tier brief).
+  The printed form opened in the marker is *et non*: the anchor `[0379D]` stands between *non* and *omnis* in the Latin twin, so *non
+  omnis* is not a verifiable string. The English keeps "and not [0379D] every".
+- **377D lemma, 0029 ⟦p8⟧ s1, TEI fault (punctuation):** TEI *quod necessarium esse, possibile esse sequatur*; both printings (ours p194,
+  w2 p191, both at 600 dpi) print a point after *esse* with lower-case *possibile* following (a round dot; the comma after *sequetur* on the
+  next line has its tail). Pattern 8, as 0020 ⟦p10⟧ s3: the English carries the stop inside the one stamped sentence ("whether to that which
+  is necessary to be. possible to be follows."); pending patch.
+- **382A, 0030 ⟦p3⟧ s30, TEI fault (E11, punctuation):** TEI *possibile esse eique consentit* (no mark); ours p196 a point (lower-case
+  *eique*; *consen·it*, the *t* worn), w2 p193 a comma. The English carries the comma; pending patch.
+- **0029 ⟦p1⟧ s1 *sequitur ergo eam quae est non necesse esse, illam quae dicit, necesse est esse, eique consentit*:** both pronouns are
+  accusative (both printings); no subject is printed for *consentit*. The chain argued (necessary → possible, as proposed → not impossible →
+  not necessary) makes "not necessary to be" the follower: "therefore that which is, not necessary to be, follows that which says, it is
+  necessary to be, and consents with it, which is impossible." Crux only.
+- **0029 ⟦p3⟧ s2 *quod autem necesse esse non esse, non potest esse*:** the first *esse* is the copula of *necesse* (the pair of *quod
+  necesse est esse* before it): "but what is necessary not to be, cannot be". ⟦p3⟧ s14 *non necesse esse non esse* "not necessary to be not
+  to be" is kept word for word (it is the proposition named).
+- **0029 ⟦p3⟧ s14 *unde etiam secutus est*:** masculine (Aristotle): "whence too he has followed". Both printings.
+- **0029 ⟦p8⟧ lemma s2 *necesse esse est ipsum dicere possibile non esse*:** "it must needs be that he himself say possible not to be"
+  (*necesse esse est* = "it must needs be"; *ipsum* "he himself"). Boethius's gloss (⟦p9⟧ s3) confirms the sense: the objector must name
+  *possibile est non esse* as the negation. s4 *Quare erit necesse esse, contingens non esse* rendered word for word, "Wherefore it will
+  be necessary to be, contingent not to be" (Boethius: *erit contingens quod necessarium est*).
+- **0029 ⟦p2⟧ lemma s2 *Illi enim utraque contingit accidere, horum autem utrumlibet verum fuerit, nondum erunt illa vera*:** *contingit*
+  is modal here (Boethius's gloss, ⟦p3⟧ s9: *id est posse esse et posse non esse*): "For to it both are possible to befall" (§0
+  *contingere* "to be possible" by sense; not the modal formula *contingit esse*). The lemma prints no *si*; the conditional is carried
+  by inversion, "should either one of these have been true" (*utrumlibet* the plain pronoun "either one", stints 3 and 5); the gloss
+  (⟦p3⟧ s11) has *si utrumlibet*, "if either one".
+- **0030 ⟦p2⟧ lemma s2 *non similiter dicitur* / re-quotation ⟦p3⟧ s7 *non simpliciter dicitur*:** two printed words, in both printings
+  (w2 p192 *similiter dicetur*, w2 p193 *simpliciter*): "is not said similarly" / "is not said simply".
+- **0030 ⟦p2⟧ lemma s1 *Quaedam vero potestates aequivoce sunt*** (and the re-quotation ⟦p3⟧ s6): "But certain powers are so equivocally"
+  (*aequivoce* the adverb, §0's family; "so" = powers).
+- **0030 ⟦p1⟧ s5 *ut possibilitas medicinae est curare, quae quoniam … non solum potest curare*:** *quae* (the possibility) is left as the
+  subject of *potest*, though the sense is the physician's: "which … not only can cure"; *est rationabilis potestas medico curandi* "the
+  physician has a rational power of curing" (dative of possession). Anacoluthon kept.
+- **0030 ⟦p1⟧ s9 *ignis autem cum irrationabilis potestas sit calefacere non potest et non calefacere*:** parallel to *cum ferrum calere
+  sine ratione potestas sit … potest etiam non calere*: "but fire, since to heat is an irrational power, cannot also not heat". s10
+  *irrationabiles potestates non omnes non posse contraria* "the irrational powers not all cannot do contraries" (both negations); *non
+  calefactibilis non est* "is not not-capable of heating" (the infinite term hyphenated).
+- **0030 ⟦p3⟧ s21 *et nunquam esse non potest calidus*:** both printings. Taken word for word, "and it never cannot be hot", a weaker claim
+  than the parallel *nunquam possit non esse* ("can never not be") in the same sentence, but not a false one (fire is never unable to be
+  hot), so no marker: rendered literally, crux only.
+- **0030 ⟦p1⟧ s3 *Alia vero sunt quae mutari possunt, ut coelum unam rem solam potest*:** the heaven is printed as the example of things
+  that can be changed, and then as able to do one thing alone (to be moved); as printed.
+- ***posse* + accusative / *valere*:** *opposita possunt / potest* "can do (the) opposites", *unum possunt* "can do one thing" ("do"
+  supplied, as English needs an object verb); absolute *possunt* "are able" (0029 ⟦p10⟧ lemma *in his quae non secundum rationem
+  possunt* "in those which are able not according to reason", so the English does not read "cannot"). ***opposita valet*** (0029 ⟦p10⟧
+  lemma; 0030 ⟦p1⟧ s3, s8, s9) "is capable of the opposites": the sense differs from stints 10–11's *valere* "to be worth" (*idem valet*),
+  which stands for that sense; here it is Aristotle's capacity.
+- ***lumen* / *lux*:** 381C *habet in se lumen* and *habere lucem* both "light" (no second English word that is not a gloss); recorded
+  here. *lucidus* "bright", *lucere* "to shine".
+- ***praeter rationem aliquam*** "without any reason" (*praeter* "without", stint 9) and ***sine ratione*** "without reason" (*sine*
+  "without", as 0003 *sine tempore*): the work already renders both "without"; recorded.
+- **Ambiguous *sequi* (stint 11's rule):** where two neuter terms or two infinitive phrases leave the direction open, the English takes
+  the direction the argument fixes (possible → not impossible → not necessary not; not possible → impossible, necessary not): 0029 ⟦p1⟧
+  s1, s5, ⟦p7⟧ s9 ("not possible to be is followed by both of these"), s11; 0030 ⟦p2⟧ s7 ("what is from necessity is followed by can be",
+  as Boethius's gloss ⟦p3⟧ s27 *consequens est id quod est posse esse* shows). The lemma 0029 ⟦p2⟧ s5 keeps the Latin order and its
+  ambiguity ("For that follows this which is, impossible to be, and necessary not to be"). ⟦p9⟧ s11 *ita sequitur* "he follows on
+  thus" (proceeding, not consequence).
+- **The table (377A/378A, 0029 ⟦p4⟧–⟦p6⟧):** full width across p194 between the upper and the lower halves of both columns; three rows,
+  four cells each, carried as the TEI's paragraphs by the stint 11 convention: "Affirmation. It is impossible to be. Contradict. It is
+  not impossible to be." / "Negation. It is not possible to be. Contradict. It is possible to be." / "Affirmation. It is necessary not to
+  be. Contradict. It is not necessary not to be." **Reading order at the descent 378A→377A:** p194 sets 377A (left) and 378A (right) above
+  the table, then the lower left (377A–D, the TEI repeats `[0377A]` at *Haec enim quae dicit*), then the lower right (378A–D, `[0378A]`
+  repeated at *ipsum [0378A] dicere*): = TEI, no fault.
+- **0030 ⟦p3⟧ s10** holds two printed sentences (*… et in immobilibus. [0381B] Mobilia vocat …*); the English keeps them in the one stamp,
+  the anchor between them.
+- **Glossary held:** *praedicare* "to predicate" throughout 0030 (*praedicatur, praedicentur, praedicari, praedicantur*); *secundum praedictum modum* (0029 lemma ⟦p2⟧ s6, ⟦p7⟧ s11) "according to the aforesaid manner" (*praedicere* in its plain sense "to say before", not "to foretell": nothing is foretold). *colligere, casus, liberum arbitrium, placitum, subalternus* do not occur. *contingere* non-modal "to happen" (*nihil impossibile contingit* "nothing impossible happens"; *aliquid impossibile … contingit* "something impossible … happens"), modal at 0029 ⟦p2⟧ s2 (above); *contingens* "contingent".
+- **Anchors:** 0029 ⟦p1⟧ s1 "not impossible [0376A] to be"; ⟦p2⟧ s6 "These [0376C] contradictions" (Latin *Sequuntur [0376C] igitur*);
+  ⟦p3⟧ s13 "to walk, [0378A] it is not necessary" (the first of the two `[0378A]`, at the top of the right column above the table);
+  ⟦p8⟧ s2 "he himself say [0378A]"; ⟦p9⟧ s6 "will be contingent [0378D]" (Latin *contingens [0378D] quod necessarium est*); 0030 ⟦p1⟧
+  s16 "a skin can be cut [0380B]" (Latin *secari [0380B] pellis*); ⟦p3⟧ s5 "cannot [0381A] be not hot" (Latin *non [0381A] potest*); s24
+  "can not [0382A] be". Order unchanged throughout.
+
+**Terms §0 lacks (used here; propose for the glossary):** *rationabilis / irrationabilis* "rational / irrational" (as C6/C9);
+*secundum rationem* "according to reason"; *vis* "force"; *possibilitas* "possibility" (as stint 10); *aequivoce* "equivocally";
+*calidus* "hot"; *calere* "to be warm"; *calefacere* "to heat"; *calefactibilis* "capable of heating"; *frigidus; frigus* "cold (adj.);
+cold (n.)"; *lucidus; lucere* "bright; to shine"; *lumen; lux* "light" (both); *sol* "the sun"; *nix* "snow"; *ferrum* "iron";
+*pellis* "skin"; *secari* "to be cut" (as stint 10); *incidi* "to be cut" (lemma 378A; the same English, a different verb, recorded);
+*medicina; medicus; curare* "medicine; physician; to cure"; *mobilis / immobilis* "movable / immovable"; *generatio; corruptio;
+corrumpi* "generation; corruption; to be corrupted"; *generatus* "generated"; *mortalis* "mortal"; *nasci; mortem oppetere* "to be
+born; to meet death"; *divina* "divine things"; *sempiternus* "everlasting"; *fixus; constitutus* "fixed; settled" (stint 7
+*constitute* "settledly"); *universalitas* "universality" (as stint 4); *significatio possibilitatis* "signification of possibility";
+*principium* "principle" (as stint 6); *consequentia* (n. pl.) "the consequents" (lemma 382B); *oportet* "it behoves"; *subruere*
+"to undermine"; *subvertere* "to overturn"; *auferre* "to take away"; *suscipere* "to receive"; *capere (frigus)* "to admit (cold)";
+*discedere* "to depart"; *discernere* "to discern"; *vertere* "to turn"; *interclusus* "shut off" (as stint 5); *eventus* "outcome"
+(as stint 5); *dictio* "diction" (§0; *ad contrariam dictionem* "toward the contrary diction"); *subaudire* "to understand" (as stint
+7); *sequentia* "sequence"; *permutare* "to interchange" (as stint 8); *statuere* "to settle"; *explicare* "to unfold"; *cogitare;
+perspicere* "to think; to examine" (as stint 10); *dubitatio; dubitare* "doubt; to doubt" (as stint 5); *ordinare* "to order" (as
+stint 11); *conversim* "conversely" (as stint 11); *converso ordine* "in converse order" (as stint 11); *ordo verborum* "the order of
+the words"; *sermonum ratio* "the account of the discourses" (§0 *sermo* "discourse").
+
+**Differences between the two printings, 375D–382B (no action unless stated):** 376A w2 *non cesse est esse*, *Qui igitur* / ours
+*necesse*, *Quid* = TEI; 376B w2 *consentiunt possibile esse* (no comma) / ours comma = TEI; 376D ours *possibile est esse. nec* and *quæ
+dicit. necessarium* (round marks) / w2 commas = TEI; 377D lemma ours AND w2 *necessarium esse. possibile* / TEI comma (pending patch);
+379A lemma ours *irrationabilem. ergo* / w2 comma = TEI; 379A lemma w2 *plurimum* / ours *plurimorum* = TEI; 379B ours *ambulare. id
+est* / w2 comma = TEI; 379B w2 *non omue* / ours *omne* = TEI; 380A ours *contraria. sed* / w2 comma = TEI; 380A w2 *uec quæcunque* /
+ours *nec* = TEI; 380C lemma ours *aget. ut* / w2 comma = TEI; 380C lemma w2 *dicetur* (600 dpi) / ours *dicitur* = TEI; 381 running
+head ours *IN LIBRUM INTERPRETATIONE* / w2 *IN LIBRUM DE INTERPRETATIONE* (a running head, not text); 382A ours *esse. eique consen·it*
+/ w2 *esse,eique consentit* / TEI no mark (pending patch). Worn sorts on ours only (TEI follows the sound reading): 379B *poss bilitas*,
+379C *contr·ria*, 380A *potes·atem*, 381D *quidem·sit*. The two printings set every page of the range with different line breaks.
+
+**Polarity read (0029–0030), every *non, nec, neque, nullus, nihil, nunquam, nisi, minime, neuter, nondum, nusquam* counted paragraph by
+paragraph against the English (*not, no, never, neither, nor, nothing, none, cannot, nowhere*), the `[cj:]` text excluded: Latin and
+English agree in 12 of 14 paragraphs;** the two differences are 0029 ⟦p9⟧ s3 (*ne haec quidem* "not even this", which the Latin count
+does not match) and 0030 ⟦p3⟧ s13 (*nisi* "except", which the English count does not match). All carried. The modal formulas keep every
+*non* in place (*non necesse est non esse* "it is not necessary not to be", never "it is possible to be"); 0029 lemma ⟦p2⟧ *neque … neque*
+"neither … nor", *nondum erunt* "will not yet be", *non erit possibile utrumque* "both will not be possible" (never "neither will be");
+⟦p3⟧ s5 *et potest esse, et potest non esse* "both it can be, and it can not be" (the possibility of failing, as stints 5–6); s6 *neutra
+… nec … nec* "neither … not … nor"; s11 *quod si neque … nec … consequetur* "if neither … nor … will follow"; s13 *non est necesse non
+ambulare* "it is not necessary not to walk"; ⟦p7⟧ s4, s11 *nihil evenit / contingit impossibile* "nothing impossible comes about /
+happens"; ⟦p8⟧ lemma *Nam si non sequitur … non hanc esse contradictionem* "if it does not follow … that this is not the contradiction";
+⟦p9⟧ s3 *ne haec quidem … convenire potest* "not even this can agree"; s5 *dici non potest fieri posse ut non sit, sed potius non posse
+fieri ut non sit* (four carried); s9 *ut non sit, fieri non potest* "that it not be cannot come about"; ⟦p10⟧ lemma *non omne possibile*
+"not every possible" (never "nothing possible"), *irrationabiles vero non omnes* "the irrational not all"; *non omnis potestas
+oppositorum est* "not every power is of opposites"; 0030 ⟦p1⟧ s1 *non etiam aliud aliquid quod non sunt*; s3 *non moveri non potest* "not
+to be moved, it cannot"; *non omne … non omne* "not everything … not everything"; s4 *non est enim reddere rationem* "there is no
+rendering a reason"; *non potest non calere* "it cannot not be warm"; s8 *et non omnis* carried and marked `[cj:]`; s10 *non omnes non
+posse contraria* (both); *non calefactibilis non est* (both); s12 *non potest non lucere* "it cannot not shine", *nunquam potest esse non
+frigida* "can never be not cold"; s13 *non capit … nec illa* "does not admit … neither can those"; s16 *non omnem potestatem* "not every
+power"; s20 *nulla oppositorum est illi potestas* "it has no power of opposites"; ⟦p2⟧ lemma *non impossibile est* "it is not
+impossible"; *possibile non est verum … dicere* "it is not true to say possible"; ⟦p3⟧ s5 *non esse non possit … non potest esse non
+calidus*; s13 *Nusquam … nisi* "nowhere … except"; *mutari moverique non possint* "cannot be changed and moved"; s14 *non permutatur,
+neque movetur … ut non habere non possit*; s21 *nunquam possit non esse … nunquam esse non potest* (crux above); s22 *nullo modo
+praedicatur* "is in no manner predicated"; s30 *non omnis significatio* "not every signification", *nulla ratione* "on no account";
+s31 *non modo … sed etiam* "not only … but also"; ⟦p4⟧ lemma *quod non necessarium est … vel non esse*.

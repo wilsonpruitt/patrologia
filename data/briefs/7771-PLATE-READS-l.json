@@ -1,0 +1,51 @@
+{
+ "_note": "Stint-scoped plate-read record, C11l (stint 12) for 7771, 2026-12-19. MERGE INTO data/plate-reads.json under works.7771. Corners read FIRST on every page. Our scan p193 below 375D (commentary Dicimus ei quod ..., 375D, and all of col. 376: the item stint 11 owed), pp. 194, 195, and p196 down to the end of the lemma Et est quidem fortasse ... considerare oportet. (382B) collated WORD BY WORD against src/latin/7771 chunks 0029-0030 (depth 'full'); p196 below that (382C Principium, inquit ... and 382C-D) read for notes only and owed to chunk 0031. Second printing w2 p190 = 375/376, p191 = 377/378, p192 = 379/380, p193 = 381/382 ((col+5)/2, corners read on all four); every marker site, TEI fault and doubtful reading re-read there (600 dpi where a point/comma or letter was in doubt). RESULT: checked zero on foot notes (pp. 193-196, every layer, foot of both columns); no Greek, no figure; one table (377A/378A, full width, 3 rows) carried as TEI text, reading order around the descent 378A->377A = TEI; one [cj:] (379D 'et non', both printings); two TEI faults filed as pending patches (377D lemma comma where both printings print a point; 382A missing mark before 'eique', E11 toward w2 comma).",
+ "7771": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 11)/2 (p193 = 375/376 ... p196 = 381/382), read at the corners",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf; p190 = 375/376, p191 = 377/378, p192 = 379/380, p193 = 381/382: PDF page = (column + 5)/2 (corners read on 190-193)",
+  "reads": [
+   {
+    "page": "p193",
+    "from": "0375D",
+    "to": "0376D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "375 / 376",
+    "found": "375/376; no notes (foot of both columns read); 375D Dicimus ei quod ... non impossibile and all of col. 376 (band letters A, B, C, D) collated word by word against chunk 0029 = TEI; 376D 'possibile est esse. nec ea' and 'vel quae dicit. necessarium' round marks on ours / w2 p190 commas = TEI, no action; w2 p190 'non cesse est esse', 'Qui igitur', 'consentiunt possibile esse' (no comma) are w2's own / ours = TEI"
+   },
+   {
+    "page": "p194",
+    "from": "0377A",
+    "to": "0378D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "377 / 378",
+    "found": "377/378; no notes; reading order: 377A left and 378A right above, full-width table (3 rows: Affirmatio./Negatio./Affirmatio. | Impossibile est esse./Non possibile est esse./Necesse est non esse. | Contradict. | Non impossibile est esse./Possibile est esse./Non necesse est non esse.) = TEI p4-p6, then lower left 377A-D, then lower right 378A-D (TEI repeats 0377A and 0378A) = TEI; collated word by word against chunk 0029; 377D lemma 'quod necessarium esse. possibile esse sequatur' a point on ours and on w2 p191 (600 dpi, both) / TEI comma (pending patch; the English carries the point)"
+   },
+   {
+    "page": "p195",
+    "from": "0379A",
+    "to": "0380D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "379 / 380",
+    "found": "379/380; no notes; collated word by word against chunks 0029-0030 = TEI; 379D 'ignem non est possibile calefacere, et non omnis, inquit, secundum rationem potestas opposita quoque valet' printed so on ours and on w2 p192 ([cj:] 'et non'); 380B 'non omnem potestatem oppositorum esse potentiam' read at 600 dpi (potentiam, clean) and on w2 p192; round marks for commas on ours only (379A lemma 'irrationabilem. ergo', 379B 'ambulare. id est', 380A 'contraria. sed', 380C lemma 'aget. ut') / w2 commas = TEI, no action; w2 'plurimum' (379A lemma), 'omue', 'uec', lemma 'dicetur' (600 dpi) / ours 'plurimorum', 'omne', 'nec', 'dicitur' = TEI"
+   },
+   {
+    "page": "p196",
+    "from": "0381A",
+    "to": "0382B",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "381 / 382 (first digit of 381 and last digit of 382 damaged; sequence confirmed by p195 and w2 p193)",
+    "found": "381/382; no notes (foot of both columns read); running head on ours 'IN LIBRUM INTERPRETATIONE EDITIO PRIMA.' (no DE) / w2 p193 'IN LIBRUM DE INTERPRETATIONE' (running head, not text); col. 381 and col. 382 to the end of the lemma Et est quidem fortasse ... considerare oportet. collated word by word against chunk 0030 = TEI; 381B 'divina solam illam habent potentiam' (ours and w2 p193); 382A 'possibile esse. eique consen·it' on ours (a point; t worn) / w2 p193 'possibile esse,eique consentit' / TEI no mark (pending patch, E11 toward w2); 382C Principium, inquit ... to the foot read for notes only, owed to chunk 0031"
+   }
+  ]
+ }
+}
