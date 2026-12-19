@@ -3138,3 +3138,235 @@ carried; no litotes resolved. No printed reversal found.
   TEI and let the English carry the point.
 - *arbitrium rei uxoriae* "the arbitration of the wife's estate" departs from stint 6's *arbitrium* "decision" by sense (the named action);
   confirm the split.
+
+## Stint 18 (chunks 0037–0039, 1159B–1166D, 3,395 Latin words; p587 below the 1159A lemma–p590 to 1166D collated word by word)
+
+### Collation result
+p587 left column below the 1159A lemma (owed from stint 17: *Omnia quae ad se referuntur recte dicuntur esse conjuncta …*) and the whole
+right column (col. 1160), pp. 588 and 589 whole, and p590 whole, read at 300 dpi against the chunk text (600 dpi at 1159C and for the Greek
+at 1165B–C), corners first (1159/1160, 1161/1162 with the right corner printed *1102*, a worn 6, 1163/1164 worn, 1165/1166; running heads AN.
+MANL. SEV. BOETII / IN TOPICA CICERONIS COMMENTARIA. LIB VI.; signature PATROL. LXIV. 37 at the foot of p588). Column marks A–D where the TEI
+anchors them (each within its line). No figures. **No foot notes on any of the four pages** (each foot viewed whole; p590's right foot carries
+an ink blot, not text). Greek at 600 dpi = TEI: 1165B κατ' ἀντίλεξιν, ὡς τύπος, ἐννοηματικὴ; 1165C ποιώδης, ὑποτύπωσεις (as stint 1 listed).
+Four TEI readings → PENDING patches (below); two `[cj:]`, one `[sic:]`; otherwise the TEI is the plate word for word. Every variant site re-read
+on the second printing (w2 p573 = 1159/1160, p575 = 1163/1164, p576 = 1165/1166 with its left margin clipped and its running head LIB. IV.;
+map (col − 13)/2 holds) and on the third copy of the first printing (w3 p586 = 1159/1160, p588 = 1163/1164, p589 = 1165/1166; map (col + 13)/2
+holds).
+**Setting.** Lemmata italic, indented, each its own paragraph: 1159B–1160A *Reliquus est comparationis locus … quod sequitur igitur.* (0037 ⟦p2⟧,
+running over the column turn to the top of 1160); 1164A–B *Perfecta est omnis argumentorum inveniendorum praeceptio … quaerenda sit.* (0039
+⟦p1⟧); 1166B–C *Sed quoniam ita a principio divisimus … prodesse possimus.* (0039 ⟦p3⟧); 1166D *Haec ergo argumentatio … ad faciendam fidem.*
+(0039 ⟦p5⟧). All kept wholly italic, sentence by sentence as 0036. Cicero quoted inside the prose (1163C–1164A, the *Si consilio juvare cives*
+syllogism; 1164A *Atqui primum est*) is ROMAN on the plate and roman in the English. Commentary paragraphs roman, indented.
+**Page split at the end: none owed.** Chunk 0039 ends at 1166D with the lemma *… ad faciendam fidem.*; p590's last line below it, *Extrinsecus
+positum argumenti locum, quem M.* (the opening of chunk 0040), was collated too (= TEI) and the foot viewed. Stint 19 begins on p591 (1167/1168).
+
+### PENDING TEI patches (stint 18; the English renders the construing reading; no marker)
+- **1159C** (0037 ⟦p2⟧ ⟦s4⟧, lemma) *ipsis etiam utilibus, proclavia laboriosis* → *proclivia*. Ours (600 dpi) and w3 p586 print *procl.via*: an
+  *i* whose dot is set low beside a short stem (a broken or loose sort), no *a*; w2 p573 prints *proclivia* clean; Boethius's own commentary
+  prints *proclivia* (1161B, twice with *proclivi*). The TEI's *proclavia* is the digitizer's guess at the broken sort, a non-word. English
+  "downhill things". Proposed patch: `{"col":"1159C","find":"utilibus, proclavia laboriosis","replace":"utilibus, proclivia laboriosis"}`.
+- **1163A** (0038 ⟦s59⟧) *ex affectione videntur es e meliora* → *esse*. Ours and w3 p588 print *es e* with a blank where the second *s*
+  stands (a dropped sort, first printing, two copies), = TEI; w2 p575 prints *esse*. E11 (stint 17's 1154A *ne essitas* class). English "to be".
+  Proposed patch: `{"col":"1163A","find":"videntur es e meliora","replace":"videntur esse meliora"}`.
+- **1166D** (0039 ⟦p4⟧ ⟦s2⟧) *plurimis pro utura conscriberet* → *profutura*. Ours and w3 p589 print *pro utura* (the *f* not set; w3 a stray
+  mark in the gap), = TEI; w2 p576 prints *profutura*. E11. English "to be of profit". Proposed patch:
+  `{"col":"1166D","find":"plurimis pro utura conscriberet","replace":"plurimis profutura conscriberet"}`.
+- **1166D** (0039 ⟦p5⟧ ⟦s1⟧, lemma) *argumentatio quae dici ur artis expers* → *dicitur*. Ours and w3 p589 print *dici ur* (the *t* not set),
+  = TEI; w2 p576 prints *dicitur*. E11. English "is called". Proposed patch:
+  `{"col":"1166D","find":"quae dici ur artis expers","replace":"quae dicitur artis expers"}`.
+
+### Markers
+- **1159D, 0037 ⟦p2⟧ ⟦s8⟧ (lemma) `[cj: *Parum*; read *Parium*, "the comparison of equals"]`.** *Parum autem comparatio nec elationem habet, nec
+  submissionem; est enim aequalis*: *Parum* in all three copies (ours p587, w3 p586, w2 p573; clean, mid-line), = TEI. *Parum* ("too little") is a
+  real word, so no `[sic:]`; but the faithful English ("But too little comparison has neither elevation nor lowering") breaks the lemma's own
+  scheme (*majora, minora, paria*: ⟦s2⟧ *aut paria dicuntur*), and Boethius's own commentary on this very sentence reads *Parium vero nulla
+  discretio est. Neque enim quod par est, aut intentionem sumere, aut remissionem potest* (1163B, 0038 ⟦s62⟧–⟦s63⟧). Class of 1131D / 1141D
+  (printed sense contradicted by the work's own exposition). Faithful English kept, gloss beside it (Pattern 18; italic closed around the marker,
+  as 0031 ⟦s8⟧). **For the blind read and the orchestrator.**
+- **1165A, 0039 ⟦p2⟧ ⟦s22⟧ `[sic: *ambigitu*]`.** *Is vero locus qui in ipsis de quibus ambigitu positus est*: ours (300 dpi) and w3 p589 print
+  *ambigitu* with a blank after it (the *r* not set), = TEI; **w2 p576 prints *ambigitus*, also a non-word** (a different defect in the other
+  setting). No printing construes, so E11 cannot apply; a non-word on the plate in both printings takes `[sic:]` with the sense beside it (stint
+  7 *relatiotionem*, stint 13 *Repugantia*, *perititiam*): "about which there is doubt [sic: *ambigitu*]" (*de quo ambigitur* "about which there
+  is doubt", 0014, 0021, and the lemma ⟦p3⟧ ⟦s1⟧ two columns on). Nothing governed is lost. ⚑ For the orchestrator: if a dropped sort (a gap,
+  not a wrong letter) should rather be a PENDING patch to *ambigitur* (as 1154A *ne essitas*, where w2 was sound), the English stands either way.
+- **1166B, 0039 ⟦p2⟧ ⟦s46⟧ `[cj: *in scientia*; read *inscientia*, "in ignorance"]`.** *Necessariarum pars in vi, pars in scientia posita est*:
+  both printings break the line after *in* with no hyphen (*pars in | scientia*: ours p590, w2 p576 alike; w3 = ours), = TEI. As divided the words
+  construe ("placed in knowledge"), so the 2026-12-04 line-break ruling (join only where one word alone construes) does not license a silent join.
+  But the sense reverses the work's own division: these are the *ignoratae* causes (⟦s44⟧–⟦s45⟧ *aliae ignoratae. Ignoratarum pars in casu, pars in
+  necessitate*), and Boethius's exposition of that necessity at 1154A (0035 ⟦s56⟧–⟦s59⟧) splits it into the force of nature (*validiore necessitate
+  constringitur*) and the unknowing act (*ut aliquis ignorans jacto … lapide*): force and ignorance, never knowledge. Polarity-class, like 0035
+  ⟦s66⟧'s question but here the printed word itself carries the reversal. Faithful English kept, "part in knowledge", gloss beside it (Pattern 18;
+  E13: the author's own exposition settles it). **For the blind read and the orchestrator** (confirm, or withdraw to a crux).
+
+### Printing differences and plate marks (E11; no marker, no patch)
+- w2's running head on p576 (1165/1166) reads LIB. IV. (ours LIB VI.): the running-head difference stint 1 logged.
+- p588 right corner printed *1102* for 1162 (a worn 6); p589 corners worn.
+- Worn sorts, TEI sound: p587 *recte-|que ,ai',* (= *recteque, ait,*), *pl..ribus*, *compa atione*, *conclu luntur*, *elation.m*, *quam!quae*; p588
+  *pulchritud.nis*, *ne:essariis*, *me'ior*, *immot.*, *indig:t*, *comparat.*, *plur bus*, *mult.s*; p589 *pro.osita*, *loci.*, *pa.ia*, *jur.s*,
+  *vocabu'o*, *jit* (= *ut*); p590 *partitionè* (stray mark over the e), *cumquo* (= *cumque*), *negli.entiam*.
+
+### Sense, as printed (no marker)
+- **0037 ⟦p1⟧ ⟦s1⟧** *quod si causa alicujus causa est, non alterius, nisi sui effectus est causa* "for if a cause is the cause of something, it is the
+  cause of no other except of its own effect" (*non … nisi* carried). *ab effectis locus* "the place from effects" (tier ruling (6)).
+- **0037 ⟦p1⟧ ⟦s2⟧** *ubertas* "richness" (new row; kept apart from *copia* "abundance", stint 3, and *uber* "abundant", 0036). *aequantur* "are
+  equalled" (stint 9).
+- **0037 ⟦p1⟧ ⟦s3⟧** *causa praeter effectum esse non potest* "a cause cannot be apart from its effect"; *cum sit causa super effectum* "since the
+  cause is over the effect" (as printed); *plurima contrahuntur* "very many are drawn together" (*contrahere* by sense; stint 9's "contract" is of
+  quantity, stint 5's legal "be contracted"; logged).
+- **0037 ⟦p1⟧ ⟦s4⟧** *Nam sicut cujuslibet effectus potest causa tractari, si ex qualibet causa potest, qui sit eventus ostendi, recteque, ait, …*:
+  *si* as printed (one might expect *sic* to answer *sicut*; both printings *si*, clean), so the *sicut* clause has no main clause of its own and
+  runs on into *recteque, ait*; rendered literally, "For just as the cause of any effect whatever can be handled, if from any cause whatever it
+  can be shown what the outcome is, and rightly, he says, …". Nothing supplied. *in praedicamentis* "in the categories" (stint 7). For the blind read.
+- **0037 ⟦p2⟧** lemma: *genus et exemplum … positum est* singular verb kept ("has been set down"); *tractatio* "handling" (stint 15); *spectantur*
+  "are regarded"; *affectio* "affection" (new row, 7781's rendering of the same word; it keeps the tie to *affecta* "things disposed" and
+  *affectus* that runs through the work); *quaeque plures imitentur et faciant* "those which more people imitate and do" (*plures* the subject;
+  Boethius's paraphrase 0038 ⟦s18⟧ *quod plures imitentur ut faciant*); *proclivia* "downhill things" (new row; after the patch), Boethius's own
+  *proclivi facilique itinere* "by a downhill and easy route" (0038 ⟦s25⟧); *ratione vigentia* "things thriving in reason" (0017 *vigere*
+  "thrive"); *rationis expertibus* "void of reason" (*artis expers* "void of art", 0039 ⟦p5⟧); *possis* "thou canst" (§1 thou);
+  *Principum commoda* "the advantages of the chief men"; *ab optimo quoque* "by each of the best"; *elatio / submissio* "elevation / lowering"
+  (new rows); ⟦s9⟧ *at quod primum est, quod sequitur igitur* "but what is first is; what follows, therefore" (the dialecticians' formula, as
+  Boethius parses it 0038 ⟦s75⟧–⟦s77⟧; the order of *igitur* kept). The anchor [1160A] after *ponendum* in the Latin, before "those who
+  counsel" in the English (the page turns mid-sentence).
+- **0038 ⟦s6⟧** *in aliqua locata extrinsecus affectione* "in some affection located from without" (§0 *extrinsecus* "from without").
+- **0038 ⟦s7⟧** *ex aliorum quodammodo continentia* "from the containing, in a manner, of other things" (stint 2 *continentia* "containing");
+  *circumstantium* "the things standing around it".
+- **0038 ⟦s10⟧** *compensantur* "are set in the balance against each other" (stint 17 *compensem* "set in the balance against").
+- **0038 ⟦s11⟧** *e regione locata* "located … as from opposite quarters" (stint 4 *e regione*).
+- **0038 ⟦s13⟧** *quod in numero positum esse nullus ignorat* "which no one is ignorant is placed in number" (*ignorare* "be ignorant", the verb).
+- **0038 ⟦s14⟧** *diuturnitas* "long continuance" (stint 17); *fatetur* "confesses".
+- **0038 ⟦s18⟧** *quae in numero constare quis nesciat* "and who would not know that these consist in number": the relative *quae* rendered as a
+  connective "and … these" (the double question as printed).
+- **0038 ⟦s20⟧** *salus* "health" (stint 14); *judicium promimus* "we bring forth this judgement" (stint 9 *promere*).
+- **0038 ⟦s27⟧** *appetitio* "appetition" (stint 16); *indigentia* "want" (stint 9); *expleant* "fill" (kept apart from *adimplere* "fill up",
+  stint 13).
+- **0038 ⟦s31⟧** *alienus* "another's" throughout (*illud alienum* "the latter another's"), not "foreign", to keep the lemma's *sua alienis*.
+- **0038 ⟦s32⟧, ⟦s33⟧** *approbat* "approves" (stint 14 *approbatio* "approval": the place approves = confirms); *antecedunt* "antecede" (stint 13
+  *antecedere*; here of rank).
+- **0038 ⟦s34⟧** *quod his facile, illo aequo animo carere non possumus* "because these we can lack easily, that we cannot lack with an even mind":
+  the first member's *possumus* is understood from the second (the Latin's ellipsis carried by English order; the negative governs only *illo*).
+  For the blind read (polarity-adjacent; checked).
+- **0038 ⟦s42⟧** *inertia* "inertness" (the want of art, against *ars*; new row).
+- **0038 ⟦s47⟧** *Nec aliquid efficiens, nisi formam … susceperit* verbless as printed: "Nor effecting anything, unless it has received form …"
+  (the matter is the subject carried from ⟦s46⟧). For the blind read.
+- **0038 ⟦s52⟧** *si horum adversa videamus* "if we look at their adverse things" (stint 12 *adversa* "adverse").
+- **0038 ⟦s53⟧** *pensetur* "is weighed" (*pensare* by sense; stint 6's legal "make good" is the damages sense; *perpendere* "weigh", stint 5).
+- **0038 ⟦s54⟧** *id est ut reipublicae vel principibus non considerantes ut sese res habeat, sed quantum … adjuncta sit*: anacoluthon (*ut* with no
+  verb, the participle unattached), rendered literally, "that is, so that, as to the commonwealth or the chief men, not considering how the thing
+  holds in itself, but how much …". For the blind read.
+- **0038 ⟦s55⟧** *statum* "state" (§0).
+- **0038 ⟦s58⟧** *ad aliquid esse* "to be towards something" (stint 4); *ad alatum* "towards the winged".
+- **0038 ⟦s60⟧** *quod tu melius re proposita monstrare contendas* "that which thou strivest to show to be better than the thing proposed"
+  (*re proposita* ablative of comparison). The anchor [1163B] before *monstraveris* in the Latin; English "if thou show that he has agreed with
+  thee, [1163B] and …" (English order puts the verb first; the anchor kept at the clause boundary).
+- **0038 ⟦s63⟧** *intentionem … remissionem* "intension … remission" (degree; *intentio* "intent" elsewhere, stint 6, is the mind's aim; new row).
+- **0038 ⟦s65⟧** *Nam quae vel numero, vel specie, vel vi, vel affectione fuerint, aeque paria esse dicuntur* "For things which have been either by
+  number, or by species, or by force, or by affection, are said to be equally equal": *fuerint* without a predicate, as printed; nothing
+  supplied. For the blind read.
+- **0038 ⟦s67⟧** *una quaedam qualitas* "a certain one quality".
+- **0038 ⟦s70⟧** *jurisperiti / periti juris* "those skilled in law" (§0); *valet* "avails" (stint 6); *blandiendum* "flatter".
+- **0038 ⟦s72⟧** Migne's own *( Supple, …)*, the word *Supple* italic inside the parentheses (an editor's direction printed in the text):
+  "(*Supply,* of equal glory ought to be those who counsel, …)", italic and parentheses as printed (Pattern 19: Migne's apparatus inside the
+  text, not ours).
+- **0038 ⟦s74⟧–⟦s78⟧** *lucet* "it shines", *lux est* "there is light" (stint 13); *Atqui / At* "but" (stint 13); *tantumdem est ac si*
+  "is as much as if".
+- **0038 ⟦s79⟧–⟦s80⟧** the reported conclusions in the infinitive (*pari gloria esse oratores …*; *pares esse …*) kept as reported speech, "that
+  orators … were of equal glory", "that those who counsel and defend are equal" (tense as printed: *esse* after *dicebat / statuebat*).
+  *jurisque consultos* "those learned in law" (§0 *consultus juris*).
+- **0039 ⟦p1⟧** lemma: *ab affectis* in the list where Cicero's order (*a causis*, then the effects) and Boethius's own summary (0039 ⟦s31⟧ *alii a
+  causa, alii ab effectis*) lead one to expect *ab effectis*: both printings print *ab affectis* (ours p589, w2 p575), = TEI. A real place name
+  of the work ("from things disposed"), so the sentence is not reversed, only odd; translated as printed, no marker (the 1068C *affecta/effecta*
+  class was a printing difference; here there is none). **For the orchestrator** (keep, or `[cj:]` as the 1141D class).
+- **0039 ⟦p2⟧ ⟦s1⟧** *ad ampliorem doctrinae fidem approbandam reor* "I think … is to be approved for the ampler assurance of the doctrine"
+  (*fides* "assurance", §0; *approbare* "approve"); *certa ratione* "by a definite method" (§0 *ratio* "method").
+- **0039 ⟦p2⟧ ⟦s2⟧** *partitur* "partitions" (§0); *deducens* "leading down" (stint 5).
+- **0039 ⟦p2⟧ ⟦s4⟧, ⟦s21⟧** *de quo quaeritur* "about which it is asked" (0014); ⟦s22⟧ and ⟦p3⟧ ⟦s1⟧ *de quo ambigitur* "about which there is doubt".
+- **0039 ⟦p2⟧ ⟦s5⟧** the anchor [1164C] between *omittentem* and *divisionem* in the Latin; English "through a [1164C] division that omits nothing".
+- **0039 ⟦p2⟧ ⟦s7⟧** *perspicue apparet* "it appears perspicuously" (stint 16 *perspicuus*); *discretio* "distinction" (stint 9).
+- **0039 ⟦p2⟧ ⟦s8⟧** *voce … prodit* "sets forth by voice" (stint 13 *prodere*); *intellectus* "understanding" (§0 / 7771).
+- **0039 ⟦p2⟧ ⟦s11⟧, ⟦s21⟧** *colligemus*, *colligatur* "we shall gather", "may be gathered" (literal summing-up, not inference; logged below).
+- **0039 ⟦p2⟧ ⟦s13⟧, ⟦s17⟧, ⟦s19⟧** *accidentia* (adjectival, beside *substantialia*) "accidental"; ⟦s18⟧ *in accidentibus* "among accidents"
+  (the noun, tier *accidens* "accident"); ⟦s19⟧ *accidentes* "accidental".
+- **0039 ⟦p2⟧ ⟦s17⟧** *Est etiam substantiale, genus, …* singular verb as printed: "Substantial also is genus, species, …".
+- **0039 ⟦p2⟧ ⟦s25⟧–⟦s27⟧** the definitions as Victorinus's list at 1099A–D (stint 9, 0017): Greek kept; *pandere* "lay open"; *subjicere nomen*
+  "subjoin a name"; *praeter genus* "apart from the genus" (0017 "do not add the genus"); *collectio* "gathering" (stint 11's *collectio
+  similitudinis*; not inference); *ad differentiam* "towards a difference" (0017's κατὰ διαφοράν kind); *per translationem* "through transference",
+  *ex privatione contrarii*, *per indigentiam pleni*, *per proportionem* as stint 9; *per relationem* "through relation" (0017 *a relationibus*
+  "from relations").
+- **0039 ⟦p2⟧ ⟦s32⟧–⟦s33⟧** *suprema genera* "supreme genera"; *ultimas species* "last species" (stint 11 *ultimum genus* "last genus").
+- **0039 ⟦p2⟧ ⟦s34⟧** *Similium* "of like things" (*a simili* "from the like", ⟦s31⟧; *similitudo* "likeness", §0).
+- **0039 ⟦p2⟧ ⟦s37⟧** *existunt* "arise" (stint 12, stint 16 *existere*).
+- **0039 ⟦p2⟧ ⟦s40⟧** *aliae sunt necessariae nihilo indigentes ut efficiant, aliae vero indigentes ut efficiant, aliae vero indigentes et non
+  necessariae* as printed (three members; the second has no *necessariae*); nothing supplied.
+- **0039 ⟦p2⟧ ⟦s42⟧** *non spontaneae* "not spontaneous" (new row); *ex perturbatione* "from perturbation" (stint 16).
+- **0039 ⟦p2⟧ ⟦s44⟧–⟦s45⟧** *ignoratae* "unwitting" (stint 16). The anchor [1166B] after *necessitate* in the Latin, at the end of the English
+  sentence.
+- **0039 ⟦p2⟧ ⟦s50⟧** *nihil jurisconsultis est utilis* "it is of no use to jurisconsults"; *perfecto operi* "the perfected work".
+- **0039 ⟦p3⟧** lemma: *vestras disputationes* "your disputations" (plural, the jurists, as 0036 ⟦p3⟧); *detur opera* "let pains be given";
+  *recta studia* "right studies"; *tu is es* "thou art one" (§1 thou).
+- **0039 ⟦p4⟧ ⟦s1⟧** *Ne locus nihil jurisperito profuturus negligentiam sui faceret* "Lest the place, being about to profit the man skilled in law
+  nothing, should cause neglect of itself"; *reddit attentum* "renders … attentive" (0000); *idonee disputatum sit* "there has been fit
+  disputation".
+- **0039 ⟦p4⟧ ⟦s2⟧** the indirect statement *Neque enim hunc esse Trebatium, qui …* (still governed by ⟦s1⟧ *ait*) rendered as direct statement,
+  "For Trebatius is not such a one as …", nothing supplied; *plurimum valens* "very powerful"; the anchor [1166D] between *ingenio* and
+  *plurimum* in the Latin, English "in diligence and [1166D] talent"; *prodesse iis integrum posset* "it might be able, entire, to profit those";
+  *beneficii nomine* "under the name of a favour"; *profutura* (after the patch) "to be of profit".
+- **0039 ⟦p5⟧** lemma: *artis expers* "void of art" (0012/0013); *ad faciendam fidem* "to produce assurance" (§0).
+
+### Glossary additions (stint 18; §0 kept)
+| Latin | English | first / note |
+|---|---|---|
+| *ubertas* | richness | 1159A (kept apart from *copia* "abundance") |
+| *affectio (ad res aliquas / alias)* | affection (towards some / other things) | 1159B lemma (7781 "affection") |
+| *numerus; species; vis* (of comparison) | number; species; force | 1159B lemma |
+| *diuturnior; pervagatus; angustus; coarctatus; propagare* | longer-lasting; spread; narrow; squeezed; to propagate | 1159C, 1160C–D |
+| *innatus; insitus; assumptus; adventitius; integer; contaminatus; vitiatus* | innate; inborn; assumed; adventitious; entire; contaminated; vitiated | 1159C, 1161A |
+| *jocundus / jucundus; honestus; proclivis; laboriosus; desiderabilis; inchoatus* | pleasant; honest; downhill; laborious; desirable; begun | 1159C, 1161B |
+| *ratione vigentia; rationis expers; animatus / inanimatus; artificiosus / inartificiosus* | thriving in reason; void of reason; animate / inanimate; artificial / inartificial | 1159C |
+| *principes (in comparison)* | the chief men | 1159D |
+| *elatio; submissio; intentio (of degree); remissio* | elevation; lowering; intension; remission | 1159D, 1163B |
+| *pulchritudo; pulcher* | beauty; beautiful | 1160D (*species* stays "species"; stint 15's "beauty" for *species* at 1143A only) |
+| *inertia* | inertness | 1162A |
+| *exemplar* | exemplar | 1160A |
+| *non spontaneus* | not spontaneous | 1166A |
+| *praeceptio* | precept | 1164A lemma |
+| *Supple* (Migne's direction) | *Supply* | 1163C (italic, in Migne's parentheses) |
+
+**placitum sites:** none in 0037–0039 (none in the work, §0; no *placet* either).
+
+**consecutio sites (ruling):** none in 0037–0039. *consequens* 0038 ⟦s80⟧ "the consequent"; 0039 ⟦s18⟧, ⟦s31⟧, ⟦s38⟧ *consequentia /
+consequentibus / consequens* "consequents / consequent" (the place); none is *consecutio*.
+
+**colligere sites:** 0039 ⟦p2⟧ ⟦s11⟧ *colligemus* "we shall gather"; ⟦s21⟧ *colligatur* "may be gathered" (the division summed up: literal,
+logged). *conclusio / concludere* 0038 ⟦s73⟧, ⟦s77⟧; 0039 ⟦s49⟧ *partitionem conclusit* "concluded the partition".
+
+### Polarity read (own, stint 18)
+Every *non / nec / neque / nisi / ne / nullus / nihil / nemo / nondum / minime / sine / praeter* in 0037–0039 checked against the English: 0037
+⟦p1⟧ ⟦s1⟧ *non alterius, nisi sui* "of no other except of its own"; ⟦s3⟧ *praeter effectum esse non potest*; ⟦s4⟧ *non potest, praeter*; ⟦p2⟧ ⟦s4⟧
+*necessaria non necessariis, naturalia non naturalibus, artificiosa non artificiosis*; ⟦s5⟧ *non efficiens … eripi non possunt*; ⟦s8⟧ *nec … nec*
+(with the `[cj:]` *Parum*). 0038 ⟦s3⟧ *non per se … sed*; ⟦s9⟧ *nullo modo*; ⟦s10⟧ *non in contrario*; ⟦s11⟧ *non possunt*; ⟦s13⟧ *nullus ignorat*
+"no one is ignorant" (litotes kept); ⟦s17⟧ *quis non judicet*; ⟦s18⟧ *quis … non arbitretur … non sint … quis nesciat*; ⟦s20⟧ *non ad … nec
+postremo … sed*; ⟦s25⟧ *nemo*; ⟦s27⟧ *non necessariis … non boni ratione, sed … nullus sapiens*; ⟦s28⟧ *cum non necessaria sint*; ⟦s29⟧ *sine eo
+… nequit*; ⟦s30⟧ *non est necessarium*; ⟦s34⟧ *carere non possumus* (scope: *illo* only); ⟦s35⟧ *minime* "not at all"; ⟦s37⟧ *nondum … nisi*;
+⟦s38⟧ *nullus dubitat*; ⟦s39⟧ *non necessaria … non fuerint necessaria*; ⟦s40⟧ *Non necessaria … negatione*; ⟦s41⟧ *non naturalibus*; ⟦s44⟧ *non …
+solum, verum etiam*; ⟦s46⟧ *nihil efficit*; ⟦s47⟧ *Nec … nisi*; ⟦s48⟧ *nullo indiget*; ⟦s51⟧ *quis non intelligat … non possunt*; ⟦s53⟧ *non per
+semetipsam, sed*; ⟦s54⟧ *non considerantes … sed*; ⟦s58⟧ *nihil … impedit*; ⟦s62⟧ *nulla discretio*; ⟦s63⟧ *Neque … aut … aut* "neither … nor".
+0039 ⟦p1⟧ *nulla praeterea*; ⟦p2⟧ ⟦s1⟧ *nullum … nihil omisisse … nihil omnino*; ⟦s2⟧ *Nulla … non potest*; ⟦s4⟧ *nihil medium*; ⟦s5⟧ *nihil
+omittentem*; ⟦s7⟧ *nihil relictum*; ⟦s15⟧ *Nec id dico … sed*; ⟦s24⟧–⟦s25⟧ *non propriae*; ⟦s27⟧ *non singulis, sed*; ⟦s35⟧ *non substantiales …
+neque … neque*; ⟦s39⟧, ⟦s41⟧ *sine quibus … non*; ⟦s40⟧ *nihilo indigentes … non necessariae*; ⟦s42⟧ *non spontaneae*; ⟦s49⟧ *nihil … nullam*;
+⟦s50⟧ *nihil … non … sed ne quid*; ⟦p3⟧ ⟦s1⟧ *nihil omnino*; ⟦s2⟧ *Neque … nihil nisi*; ⟦p4⟧ ⟦s1⟧ *Ne … nihil … non oportere*; ⟦s2⟧ *Neque … qui
+… negligat, verum*. All carried; no litotes resolved. **Printed reversals: two, both `[cj:]`:** 1159D *Parum* (the lemma's comparison of equals)
+and 1166B *in scientia* (knowledge for ignorance, against 1154A). One to watch without a marker: 0039 ⟦p1⟧ *ab affectis* (above).
+
+### Owed to stint 19
+- **Nothing at the boundary:** p590 is collated to its last line (chunk 0040's *Extrinsecus positum argumenti locum, quem M.*, = TEI) and its foot
+  viewed; stint 19 begins on p591 (1167/1168).
+- For the blind read: 0037 ⟦p2⟧ ⟦s8⟧ `[cj:]` *Parum*; 0039 ⟦p2⟧ ⟦s46⟧ `[cj:]` *in scientia* (POLARITY); 0039 ⟦p2⟧ ⟦s22⟧ `[sic:]` *ambigitu*;
+  0039 ⟦p1⟧ *ab affectis* (as printed); 0037 ⟦p1⟧ ⟦s4⟧ *si* for *sic*? (anacoluthon as printed); 0038 ⟦s34⟧ ellipsis and negative scope; ⟦s47⟧
+  verbless; ⟦s54⟧ anacoluthon; ⟦s65⟧ *fuerint* without predicate; ⟦s18⟧ relative as connective; 0039 ⟦p4⟧ ⟦s2⟧ indirect statement made direct.
+
+### Questions for the orchestrator
+- 1159D `[cj:]` *Parum* → *Parium* (all three copies print *Parum*; Boethius's own 1163B *Parium vero …*): confirm, or withdraw to a crux.
+- 1166B `[cj:]` *in scientia* → *inscientia* (a line-break division without a hyphen in both printings; as divided it construes but reverses the
+  work's own division of necessity): confirm, or withdraw to a crux.
+- 1165A *ambigitu*: `[sic:]` (no printing construes: w2 *ambigitus*), or a PENDING patch to *ambigitur* as a dropped sort.
+- 0039 ⟦p1⟧ lemma *ab affectis* where *ab effectis* is expected (both printings *affectis*): keep as printed (done), or `[cj:]`.

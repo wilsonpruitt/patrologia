@@ -1,0 +1,51 @@
+{
+ "_note": "Stint-scoped plate-read record, C12r (stint 18) for 7778, 2026-12-19. MERGE INTO data/plate-reads.json under works.7778 (stint 19 writes data/briefs/7778-PLATE-READS-s.json). p587 left column below the 1159A lemma (owed from stint 17: 'Omnia quae ad se referuntur ...') and the whole right column (1160), pp. 588 and 589 whole, and p590 whole (to the last line 'Extrinsecus positum argumenti locum, quem M.', which opens chunk 0040 and was collated too), against src/latin/7778 chunks 0037-0039 at 300 dpi (600 dpi on p587 at 1159C and on p590 for the Greek at 1165B-C); corners read; every foot of page viewed whole. Variant and defect sites re-read on the second printing (w2 p573 = 1159/1160, p575 = 1163/1164, p576 = 1165/1166 (left margin clipped); map (col - 13)/2 holds) and on the third copy of the first printing (w3 p586 = 1159/1160, p588 = 1163/1164, p589 = 1165/1166; map (col + 13)/2 holds).",
+ "7778": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 15)/2 (confirmed at the corners pp. 587-590)",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf; PDF page = (column - 13)/2 (confirmed w2 p573 = 1159/1160, p575 = 1163/1164, p576 = -/1166, running head LIB. IV.); third copy raw/scans/pl064-w3/pl64-w3.pdf, PDF page = (column + 13)/2 (confirmed w3 p586 = 1159/1160, p589 = 1165/1166)",
+  "reads": [
+   {
+    "page": "p587",
+    "from": "1159A",
+    "to": "1160D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1159 / 1160; running head AN. MANL. SEV. BOETII",
+    "found": "Left column below the 1159A lemma ('Omnia quae ad se referuntur ...', roman, indented) and the lemma 'Reliquus est comparationis locus ... aequa in laude ponendum' (italic, indented, its own paragraph, running on to the top of the right column 'est, pari gloria ... quod sequitur igitur.'), then the right column 'Omnis comparatio duplex est ...' to the foot: = TEI word for word except 1159C lemma 'procl.via' (a broken i with its dot set low, ours at 600 dpi and w3 p586 alike; TEI proclavia; w2 p573 proclivia): PENDING patch. 1159D lemma 'Parum autem comparatio' printed Parum in all three copies (ours, w3 p586, w2 p573) = TEI: [cj:] Parium in the English (Boethius's own 1163B 'Parium vero nulla discretio est'). Worn sorts, TEI sound ('recte-|que ,ai',' = recteque, ait; 'pl..ribus', 'compa atione', 'conclu luntur', 'elation.m', 'quam!quae'). Column marks A-D as the TEI anchors. Foot empty; no figures, no Greek."
+   },
+   {
+    "page": "p588",
+    "from": "1161A",
+    "to": "1162D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1161 / 1162 (the right corner printed '1102', a worn 6); running head IN TOPICA CICERONIS COMMENTARIA. LIB VI.; signature PATROL. LXIV. 37",
+    "found": "Both columns = TEI word for word; column marks A-D as the TEI anchors. Worn sorts, TEI sound ('pulchritud.nis', 'ne:essariis', 'e.t', 'me'ior', 'immot.', 'indig:t', 'comparat.', 'plur bus', 'mult.s'). Foot empty but the signature; no figures, no Greek."
+   },
+   {
+    "page": "p589",
+    "from": "1163A",
+    "to": "1164D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1163 / 1164 (both worn); running head AN. MANL. SEV. BOETII",
+    "found": "= TEI word for word except 1163A 'videntur es e meliora' (a dropped s, ours and w3 p588 alike = TEI; w2 p575 'esse'): PENDING patch. 1163C-D '(Supple, pari gloria ... oratores)' Supple italic inside the parentheses, as TEI. Lemma 'Perfecta est omnis ... quaerenda sit.' (1164A-B) italic, indented, its own paragraph; 'a causis, ab affectis' as TEI (w2 p575 the same). Commentary 1164B line-initial B, roman. Worn sorts ('re pro.osita', 'loci.', 'pa.ia', 'jur.s', 'sæpi.s', 'vocabu'o', 'jit' = ut). Column marks A-D as the TEI anchors. Foot empty; no figures, no Greek."
+   },
+   {
+    "page": "p590",
+    "from": "1165A",
+    "to": "1166D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1165 / 1166; running head IN TOPICA CICERONIS COMMENTARIA. LIB VI.",
+    "found": "= TEI except: 1165A 'de quibus ambigitu  positus' (r not set, a gap; ours and w3 p589 alike = TEI; w2 p576 'ambigitus', also a non-word): [sic:] in the English. 1166D 'pro utura' (f not set; ours and w3) and lemma 'dici ur' (t not set; ours and w3) = TEI; w2 p576 'profutura', 'dicitur': PENDING patches. 1166B 'pars in | scientia' broken at the line end without a hyphen in both printings (ours, w2 p576) = TEI: [cj:] inscientia in the English (Boethius's own division of necessity, 1154A). Greek at 600 dpi = TEI: 1165B κατ' ἀντίλεξιν, ὡς τύπος, ἐννοηματικὴ; 1165C ποιώδης, ὑποτύπωσεις. Lemmata 1166B-C 'Sed quoniam ita a principio ...' and 1166D 'Haec ergo argumentatio ... ad faciendam fidem.' italic, indented; last line 'Extrinsecus positum argumenti locum, quem M.' (chunk 0040's opening) = TEI. Stray marks ('partitionè', 'cumquo' = cumque). Column marks A-D as the TEI anchors. Foot empty (an ink blot at the right foot, not text); no figures."
+   }
+  ]
+ }
+}
