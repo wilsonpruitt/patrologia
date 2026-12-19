@@ -1,0 +1,71 @@
+{
+ "_note": "Stint-scoped plate-read record, C12q (stint 17) for 7778, 2026-12-19. MERGE INTO data/plate-reads.json under works.7778 (stint 18 writes data/briefs/7778-PLATE-READS-r.json). p582 right column below the 1150D lemma (owed from stint 16: 'Rursus causarum divisionem aliam claram ...' to the foot), p583, p584, p585 and p586 whole, and p587 left column down to the end of the lemma '... cognitionem eventorum facit.' (1159A), collated against src/latin/7778 chunks 0035-0036 at 300 dpi (600 dpi at 1154A-B, 1155C, 1156C, 1157A-B); corners read; every foot of page viewed whole. Variant and defect sites re-read on the second printing (w2 p569 = 1151/1152 at 1152A, p570 = 1153/1154, p571 = 1155/1156, p572 = 1157/1158; map (col - 13)/2 holds) and on the third copy of the first printing (w3 p583 = 1153/1154, p584 = 1155/1156, p585 = 1157/1158; map (col + 13)/2 holds). p587 below the 1159A lemma ('Omnia quae ad se referuntur ...', chunk 0037) viewed for notes only (none), NOT collated: stint 18 collates it.",
+ "7778": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 15)/2 (confirmed at the corners pp. 582-587)",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf; PDF page = (column - 13)/2 (confirmed at the corners w2 p569 = 1151/1152, p570 = 1153/1154, p571 = 1155/1156, p572 = 1157/1158); third copy raw/scans/pl064-w3/pl64-w3.pdf, PDF page = (column + 13)/2 (confirmed w3 p583 = 1153/1154, p584 = 1155/1156, p585 = 1157/1158)",
+  "reads": [
+   {
+    "page": "p582",
+    "from": "1150D",
+    "to": "1150D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1149 / 1150 (right worn); running head IN TOPICA CICERONIS COMMENTARIA. LIB. V.",
+    "found": "Right column below the 1150D lemma only (the rest collated by stint 16): 'Rursus causarum divisionem aliam claram ac perspicuam prodit ... non admodum similes sta-' roman, its own paragraph, = TEI word for word. Foot empty; no figures, no Greek."
+   },
+   {
+    "page": "p583",
+    "from": "1151A",
+    "to": "1152D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1151 / 1152; running head AN. MANL. SEV. BOETII",
+    "found": "Both columns = TEI word for word; column marks A-D as the TEI anchors. Cicero quoted in the prose (1151D 'Cum omnia certis de causis ...', 1152B the Tusculans) roman. Worn sorts, TEI sound (ve:o, qu:les, e:se). 1152A 'si aliter effectae rei noverit causam' printed aliter (= TEI; w2 p569 also aliter; [cj:] alter in the English). Foot empty; no figures, no Greek."
+   },
+   {
+    "page": "p584",
+    "from": "1153A",
+    "to": "1154D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1153 / 1154; running head IN TOPICA CICERONIS COMMENTARIA. LIB V.",
+    "found": "= TEI except two sites, both first-printing type defects (ours at 600 dpi and w3 p583 alike), w2 p570 clean: 1154A 'ne essitas' (c dropped; w2 necessitas) and 1154B 'te'um' (broken l; TEI tetum; w2 telum). PENDING patches toward w2 (E11). Column marks A-D as the TEI anchors. Worn sorts, TEI sound (fac t, e,t, percute:e). Foot empty; no figures, no Greek."
+   },
+   {
+    "page": "p585",
+    "from": "1155A",
+    "to": "1156D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1155 / 1156; running head AN. MANL. SEV. BOETII",
+    "found": "Upper section (left 1155A-B, right 1156A to 'obnitatur.'), rule, book head LIBER SEXTUS. full width, rule; lower section left 'Fore quosdam ...' (1155B-D), right 1156B-D: the descent 1156A -> 1155B is the plate's reading order, as the TEI. = TEI except: 1155C 'decipi pa?itur' (broken t, ours and w3 p584; TEI panitur; w2 p571 patitur) and 1156C 'Victori?us' (damaged sort, ours and w3; TEI Victorimus; w2 Victorinus): PENDING patches. 'in Topic s' (dropped sort, TEI Topicis sound), 'reperiri|quiddam' stray mark, 'possunt;' with a stray mark (TEI comma). Column marks as the TEI anchors. Foot empty; no figures, no Greek."
+   },
+   {
+    "page": "p586",
+    "from": "1157A",
+    "to": "1158D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1157 / 1158; running head IN TOPICA CICERONIS COMMENTARIA. LIB VI.",
+    "found": "= TEI except: 1157A 'susceptae' printed clean (TEI suceptae: ours, PENDING patch); 1157B lemma 'parati esse de-|bent  Illi' no point (ours and w3 p585; w2 p572 'debent. Illi'): PENDING patch toward w2; 1157B lemma 'aui mandasset' (italic q without its descender, ours and w3; w2 'qui'): PENDING patch. 'copia . in' (a point or worn comma before lower-case in; w2 and TEI comma) no patch. Lemmata 1157A-C and 1158D italic. Column marks within a line of the TEI anchors (B, C, D on the right column set one line above the TEI's word). 'oratoribus'' stray mark. Foot empty; no figures, no Greek."
+   },
+   {
+    "page": "p587",
+    "from": "1159A",
+    "to": "1159A",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1159 / 1160; running head AN. MANL. SEV. BOETII",
+    "found": "Left column top to the end of the lemma '... cognitionem eventorum facit.' (italic) = TEI. Below it ('Omnia quae ad se referuntur ...', chunk 0037) NOT collated: owed to stint 18. Foot viewed whole: empty; no figures, no Greek."
+   }
+  ]
+ }
+}

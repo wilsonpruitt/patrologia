@@ -2895,3 +2895,246 @@ resolved. No printed reversal found.
   sentence and 1147D settle it. Confirm, or withdraw to a crux ("meanwhile" kept either way).
 - 1148A two E11 patches toward the second printing (*enim cecidissent*, *his*) against the first printing read in two copies (ours, w3): the
   base-text ruling's E11 exception (first printing does not construe) applied.
+
+## Stint 17 (chunks 0035–0036, 1150D–1159A, 3,522 Latin words; p582 right column below 1150D–p587 to the 1159A lemma collated word by word)
+
+### Collation result
+p582 right column below the 1150D lemma (owed from stint 16: *Rursus causarum divisionem aliam claram ac perspicuam prodit …* to the foot),
+pp. 583, 584, 585 and 586 whole, and p587 left column down to the end of the lemma *… cognitionem eventorum facit.* (1159A), read at 300 dpi
+against the chunk text (600 dpi at 1154A–B, 1155C, 1156C, 1157A–B), corners first (1149/1150, 1151/1152, 1153/1154, 1155/1156, 1157/1158,
+1159/1160; running heads IN TOPICA CICERONIS COMMENTARIA. LIB. V. / AN. MANL. SEV. BOETII, and from p586 LIB VI.). Column marks A–D where the
+TEI anchors them (p586 right column B, C, D stand beside the line above the TEI's word: within a line, no patch). No figures. No Greek in the
+range. **No foot notes on any of the six pages** (each foot viewed whole). Seven TEI readings → PENDING patches (E11 / TEI defect, below);
+one `[cj:]`; otherwise the TEI is the plate word for word. Every variant site re-read on the second printing (w2 p570 = 1153/1154, p571 =
+1155/1156, p572 = 1157/1158, and p569 = 1151/1152 at 1152A; map (col − 13)/2 holds; w2's running head on p572 reads LIB. VI.) and on the third copy of the first printing
+(w3 p583 = 1153/1154, p584 = 1155/1156, p585 = 1157/1158; map (col + 13)/2 holds).
+**Book head (p585):** upper section (left 1155A–B, right 1156A to *… obnitatur.*), full-width rule, **LIBER SEXTUS.**, rule, then the lower
+section (left *Fore quosdam …* 1155B–D, right 1156B–D). The descent 1156A → 1155B is the plate's reading order, as the TEI and stint 1 have
+it; 0036 ⟦p1⟧ ⟦s1⟧ [1155] kept as the empty anchor paragraph, ⟦p2⟧ ⟦s1⟧ "[1155B]I should not doubt" fused as the Latin.
+Setting: lemmata italic, indented, each its own paragraph: *Toto igitur loco causarum … de consultationibus suis disputare.* (1157A–C, 0036
+⟦p3⟧) and *Conjunctus huic causarum loco … cognitionem eventorum facit.* (1158D–1159A, 0036 ⟦p5⟧ across the page turn). Both kept wholly
+italic, sentence by sentence as 0034. Cicero quoted inside the prose is ROMAN on the plate and roman in the English: 1151D *Cum omnia certis de
+causis fiant …*; 1152B the Tusculans *Sed tamen tantum abest …* and *Et rursus, nos qui sequimur probabilia …*; 1154C *Si telum manu fugit
+magis quam jecit*; 1154D *Tamen habent tantos motus …*; 1155A *Aut necessaria esse, aut ignorata*; 1156D the definition *Argumentum est ratio
+…*; 1157D–1158A *Etsi non tam uberes opportunitates …*; 1158C *Illi enim, inquit, dolum malum …*. Commentary paragraphs roman, indented.
+**Page split at the end:** chunk 0036 ends at 1159A with the lemma; the plate continues on p587 left column below it with *Omnia quae ad se
+referuntur recte dicuntur esse conjuncta …* (chunk 0037): owed to stint 18 (foot already viewed: no notes; corners 1159/1160 read).
+
+### PENDING TEI patches (stint 17; the English renders the construing reading; no marker)
+- **1154A** (0035 ⟦s59⟧) *Prior vero ne essitas jam* → *necessitas*. Ours (600 dpi) and w3 p583 print *ne essitas* with a blank where the *c*
+  stands (a dropped sort, first printing, two copies), = TEI; w2 p570 prints *necessitas*. E11 (the first printing gives a non-word; the TEI
+  copies it; stint 16's 1148A class). English "necessity". Proposed patch:
+  `{"col":"1154A","find":"Prior vero ne essitas jam","replace":"Prior vero necessitas jam"}`.
+- **1154B** (0035 ⟦s61⟧) *veluti si tetum manu jaciat* → *telum*. Ours (600 dpi) and w3 p583 print *te'um*, the *l* broken to an apostrophe-like
+  stub (first printing, two copies); the TEI reads the stub as *t*. w2 p570 prints *telum*, and both printings print *telum* clean twice in the
+  same paragraph (1154C *Si telum manu fugit*, *fugisse manu telum*). E11. English "weapon". Proposed patch:
+  `{"col":"1154B","find":"veluti si tetum manu jaciat","replace":"veluti si telum manu jaciat"}`.
+- **1155C** (0036 ⟦p2⟧ ⟦s3⟧) *decipi panitur* → *patitur*. Ours (600 dpi) and w3 p584 print *pa?itur*, the *t* broken to a short stem (no *n*);
+  w2 p571 prints *patitur*. *panitur* is a non-word; the TEI misread the broken sort. English "suffers". Proposed patch:
+  `{"col":"1155C","find":"decipi panitur","replace":"decipi patitur"}`.
+- **1156C** (0036 ⟦p2⟧ ⟦s16⟧) *quos Victorimus* → *Victorinus*. Ours (600 dpi) and w3 p584 set *Vi-|ctori?us* with a damaged sort after the *i*
+  (an *n* filled to an *m*-like mark); w2 p571 prints *Victorinus*, and the work has *Victorinus* throughout (§ stint 3, 1055B; stint 9). E11.
+  English "Victorinus". Proposed patch: `{"col":"1156C","find":"quos Victorimus","replace":"quos Victorinus"}`.
+- **1157A** (0036 ⟦p2⟧ ⟦s29⟧) *Nunc suceptae expositionis* → *susceptae*. Ours p586 prints *susceptæ* clean (w2 p572 the same); the TEI dropped
+  the *s*. A TEI defect, not a printing difference. English "undertaken". Proposed patch:
+  `{"col":"1157A","find":"Nunc suceptae expositionis","replace":"Nunc susceptae expositionis"}`.
+- **1157B** (0036 ⟦p3⟧ ⟦s4⟧, lemma) *aequius parati esse debent* / *Illi dolum malum* → *debent.* Ours (600 dpi) and w3 p585 set *de-|bent  Illi*
+  with a wide space and no point (first printing, two copies), = TEI; w2 p572 prints *debent. Illi*. Without the point the capital *Illi* opens
+  nothing and *debent* runs into the list of what the jurists handed down; E11, toward the construing printing (a point, not a word). English
+  "they ought to be ready. They malicious fraud, …". Proposed patch (the TEI breaks the line after *debent*):
+  `{"col":"1157B","find":"parati esse debent\nIlli dolum malum","replace":"parati esse debent.\nIlli dolum malum"}`. ⚑ If the fold declines
+  punctuation patches, the English stands either way (the point is the minimum English needs); for the orchestrator.
+- **1157B** (0036 ⟦p3⟧ ⟦s6⟧, lemma) *Quid eum aui mandasset* → *qui*. Ours (600 dpi) and w3 p585 print an italic *a*-shaped sort (the italic *q*
+  without its descender, first printing, two copies), = TEI; w2 p572 prints *qui*. *aui* is a non-word; the parallel *Quid eum qui negotia aliena
+  curasset* two lines above and Boethius's own 1158C *quid is qui mandaverit* settle it. E11. English "he who had commissioned". Proposed patch:
+  `{"col":"1157B","find":"aui mandasset, eumve","replace":"qui mandasset, eumve"}`.
+
+### Markers
+- **1152A, 0035 ⟦s21⟧ `[cj: *aliter*; read *alter*, "the one"]`.** *Quo fit ut si aliter effectae rei noverit causam, id quod accidit fortunae non
+  sit eventus; idem tamen sit alteri fortunae eventus, si rationem alter ignoret*: our p583 and w2 p569 both print *aliter* (= TEI; no witness
+  offers another word). *aliter* "otherwise" is a real word whose faithful English leaves *noverit* without a
+  subject and breaks the pairing the sentence builds (*alter … alteri … alter*: to the one who knows the cause the thing is not fortune, to the
+  other who does not, it is), which is the whole point of ⟦s20⟧ (*casum … non re, sed opinione metitur*). Faithful English kept, "if one knows
+  otherwise", gloss beside it (Pattern 18; E13: the author's own sentence settles it). **For the blind read and the orchestrator** (confirm,
+  or withdraw to a crux).
+
+### Printing differences and plate marks (E11; no marker, no patch)
+- **1155C 0036 ⟦p2⟧ ⟦s4⟧** ours and w3 *ab oratoria facultate* (= TEI), w2 p571 *ab oratorio facultate*. Ours construes; nothing changes.
+- **1156D 0036 ⟦p2⟧ ⟦s22⟧** ours *si nihil oratione aliud agimus* (= TEI), w2 p571 *orationes*. Ours construes.
+- **1157A 0036 ⟦p2⟧ ⟦s25⟧–⟦s26⟧** ours *queruli*, *ferre nolimus* (= TEI), w2 p572 *querili*, *fere nolimus*. Ours construes.
+- **1157B 0036 ⟦p3⟧ ⟦s1⟧** ours *copia . in vestris* (a point or a worn comma, then lower case), w2 p572 *copia, in* (= TEI). English as the TEI.
+- **1156D 0036 ⟦p2⟧ ⟦s24⟧** ours *possunt;* with a stray raised mark, w2 *possunt,* (= TEI). **1158D** ours *oratoribus'* a stray mark.
+- p585/w2 p571 lower section: w2's gutter letters stand on other lines (B beside *Fore quosdam*, its own line breaks): a reset, not a variant.
+- Worn sorts, TEI sound: p584 *fac t*, *e,t*, *percute:e*; p585 *in Topic s* (*Topicis*), *reperiri|quiddam* (stray mark), *crimèn*; p586 *has'as*
+  (*hastas*), *tradid runt*, *cogni'is*, *perit:s*.
+
+### Sense, as printed (no marker)
+- **0035 ⟦s3⟧** *non fere variatur* "hardly varies" (stint 16 *non fere*). *facilioribus mutationibus* "by quite easy changes".
+- **0035 ⟦s6⟧** the anchor [1151A] stands after *statuas* in the Latin (*similes statuas [1151A] format*); in the English after "statues not very
+  similar [1151A]" (the English order puts the verb first). *tum … tum* "at one time … at another" (stint 16). *efficientia* "effecting".
+- **0035 ⟦s8⟧** *materiae potius applicatur* "it is applied rather to the matter" (*applicare*: the blame laid on the matter); *diuturnitate
+  habendi* "by long continuance of having" (the etymology of *habitus* from *habere* kept visible).
+- **0035 ⟦s9⟧** *habitus … consuetudine quadam collectus est* "habit … has been gathered by a certain custom": *colligere* literal gathering,
+  "gather" (logged per the *colligere* practice; not "infer"). *propria ratione* "their own account".
+- **0035 ⟦s11⟧** *judicii ratione* "the reason of judgement" (*ratio* by sense, the faculty).
+- **0035 ⟦s12⟧** *qui tametsi boni aliquando habet judicium, nunquam tamen ejus rei quam efficit notionem relinquit* "which, even though it
+  sometimes has a judgement of the good, yet never leaves behind the notion of that thing which it effects": as printed (one might expect
+  "not of the good"; both printings carry no negative at this site, nothing supplied). *funditus mente capiuntur* "are utterly taken in mind"
+  (the Latin idiom for the insane, kept literal). For the blind read.
+- **0035 ⟦s14⟧** *aeque incerta … atque* "as uncertain as".
+- **0035 ⟦s15⟧–⟦s16⟧** *solis defectus lunaeve* "the failings of the sun or of the moon" (eclipses; *defectus* literal, new row); *quae …
+  administratur* singular as printed, "which is administered". ⟦s16⟧ *An casus quidem putaretur …* closes with a point on the plate (= TEI), not
+  a question; rendered as a statement, "Or rather, it would indeed be thought chance …" (the verifier's question-mark count kept equal).
+- **0035 ⟦s17⟧** the order of the Latin (*non quod videretur …, sed quid omnino … esset diffinitionis rationem monstrabat*) recast so that the
+  object *rationem* governs both members: "was showing the account of the definition, not of what might seem …, but of what …".
+- **0035 ⟦s18⟧** *certis de causis* "from definite causes" (*certus* "definite", as 0035 ⟦s43⟧ *certam … utilitatem*).
+- **0035 ⟦s22⟧** *nec de fortuna ipsa, quorum eventum causa sit, monstrat* "he does not show, concerning fortune itself either, of what things it is
+  the cause of the outcome": *eventum* accusative with *causa sit* does not construe word for word; rendered by the sense of the clause, nothing
+  supplied. For the blind read.
+- **0035 ⟦s23⟧** *Nec me saevae hominum mentes arrogantiae notent* "Nor let the fierce minds of men brand me with arrogance" (*arrogantiae*
+  genitive of the charge with *notare*, not with *saevae*); *Tullianis sententiis* "Tullian thoughts" (rhetorical *sententia*, §0); *compensem*
+  "I set in the balance against them".
+- **0035 ⟦s26⟧** *secundo Tusculanarum disputationum libro* "in the second book of the *Tusculan Disputations*" (italic as a title).
+- **0035 ⟦s28⟧** *quod verisimile occurrit* "what has met us as likely".
+- **0035 ⟦s29⟧, 0036 ⟦p2⟧ ⟦s22⟧** *quae malum ratio est* "what reason, plague take it, is there" (*malum* the interjection, as in Cicero; both sites
+  alike; new row).
+- **0035 ⟦s30⟧** *ex Aristotelis secundo Physicorum volumine* "from the second volume of Aristotle's *Physics*"; *advertisse* "noted";
+  *quae sunt profundiora naturae* "things which are the more profound of nature" (as printed); *pigrescere ac dilassari* "grow sluggish and
+  wearied out"; *ut ad legendum studiosos teneat, nullum cogat ignavum* "holds the studious to reading, and compels no idle man".
+- **0035 ⟦s31⟧** *sors* "lot" (new row).
+- **0035 ⟦s32⟧** anchor [1152D] after *quadrupes* in the Latin; English "a horse is born four-footed [1152D]" (the word order of English).
+- **0035 ⟦s43⟧** *respiciunt* "look back upon" (stint 7); *momenta* "movements".
+- **0035 ⟦s44⟧, ⟦s46⟧–⟦s48⟧** *casus lapidis* "the fall of the stone": *casus* literal, "fall", where the Latin plays on the word; ⟦s48⟧ *incertis
+  casibus* "uncertain chances" (the glossary's sense). The pun cannot be kept in English; logged.
+- **0035 ⟦s49⟧** *extra tamen accidit* "yet … happens outside" (*extra* "outside", stint 16).
+- **0035 ⟦s50⟧** *et voluntates consuetudo ministrat* "custom both supplies wills" (*ministrare* "supply", as 0036 ⟦p3⟧ ⟦s2⟧ *hastas ministrant*
+  "supply spears"); *peritia* "skill" (§0).
+- **0035 ⟦s54⟧** *habilitas* "aptitude", *habiles* "apt" (new rows).
+- **0035 ⟦s55⟧** *Sed natura inter perspicuas causas ponitur, quae judicio quoque conjuncta est* "But that nature is placed among the perspicuous
+  causes which is joined also to judgement" (the relative restricts *natura*; "that … which" carries it).
+- **0035 ⟦s57⟧, ⟦s73⟧, ⟦s76⟧** *ignorans* "unknowing" (the participle; kept apart from *ignoratus* "unwitting", stint 16); *peremerit* "has slain".
+- **0035 ⟦s59⟧** *Prior vero necessitas jam talis est* "But the former necessity now is such" (after the patch).
+- **0035 ⟦s61⟧** *Voluntatem … secrevit* "will he separated".
+- **0035 ⟦s67⟧** *machinamentum* "contrivance" (new row); *caedis accusetur* "is accused of slaying"; *ignorantia* "ignorance" (⚑ the third Latin
+  word the work renders "ignorance", with *ignoratio* and *inscitia*; English cannot keep them apart without coining; logged, as stint 16 did
+  for *ignoratio*). The quotation *Si telum manu fugit magis quam jecit* in stint 16's English for the lemma ("If the weapon has fled from the
+  hand rather than he has thrown it").
+- **0035 ⟦s71⟧** *intantum … ut* "so far … that"; *discretio* "distinction" (stint 9).
+- **0035 ⟦s73⟧** the Cicero quoted as stint 16's lemma English ("Yet they have such great motions that the things which are voluntary seem
+  either at times necessary, or certainly unwitting"); *rationis retinaculis* "the reins of reason"; the semicolons kept: "unknowing; as when
+  one transgresses unknowing by chance, …; or does it knowing". *delinquere* "transgress", ⟦s76⟧ *delictum* "transgression" (new rows; *culpa*
+  stays "fault").
+- **0036 ⟦p2⟧ ⟦s1⟧** *in Topicis* "in the *Topics*" (§0, the book meant); *quia inter logicam disputationem physicam interposuit* "because he has set
+  physics in among a logical disputation": third person as printed (Boethius of himself, or of the work's author; nothing supplied); *Patrici*
+  vocative, Patricius (§1).
+- **0036 ⟦p2⟧ ⟦s12⟧** *artificialiter vestigentur* "be tracked out with art" (*vestigare* "track", as ⟦p4⟧ ⟦s4⟧); *sub exempli notatione* "under
+  the notation of an example" (§0 *notatio*).
+- **0036 ⟦p2⟧ ⟦s14⟧** *qui ab Aristotele topica vocati sunt* "which were called 'topica' by Aristotle": the plate prints *topica* lower-case,
+  roman, the word cited, not the book; kept Latin in quotation marks (§0's cited-word rule), not italic *Topics*.
+- **0036 ⟦p2⟧ ⟦s19⟧** Cicero's definition in the work's established English (stint 2 and after): "An argument is a reason which produces assurance
+  for a doubtful matter."
+- **0036 ⟦p2⟧ ⟦s21⟧–⟦s22⟧** *oratio* "speech" (§0); *sententiarum gravitas* "the weight of thoughts".
+- **0036 ⟦p2⟧ ⟦s25⟧** *provectus suos culpare volentium quibus provectibus proficerent* "wishing to blame their own advancements, by which advancements
+  they would profit" (the repeated noun kept); ⟦s26⟧ *antiqua … aetas* "the ancient age".
+- **0036 ⟦p3⟧** lemma: *in magnis quidem causis vel oratorum vel philosophorum* "in great cases indeed, whether of orators or of philosophers"
+  (§0 *causa* split: the forensic/rhetorical case; *causarum locus* stays "the place of causes"); *in vestris* "in yours" (plural, the jurists,
+  §1); *privata … judicia* "private trials" (§0 forensic); *prudentia* "prudence" (new row); *hastas ministrant* "supply spears"; *ex fide bona*
+  and *ut inter bonos bene agi oportet* in quotation marks inside the italic, as the formulae "added" to the trial; *arbitrium rei uxoriae*
+  "the arbitration of the wife's estate" (⚑ *arbitrium* departs here from stint 6's "decision": this is the named action, the arbitration;
+  *res uxoria* "the wife's estate", stint 12's *res* of property); *quid melius, aequius* "what is better, more equitable"; ⟦s4⟧–⟦s7⟧ *Illi
+  dolum malum, illi fidem bonam, illi aequum bonum, illi quid socium socio. … tradiderunt* "They malicious fraud, they good faith, they the
+  equitable good, they what partner to partner. … they have handed down": *illi* nominative, the subject of the closing *tradiderunt*, the
+  members verbless as printed (one verb for the whole list); *curasset* "had cared for"; *alterum alteri praestare* "furnish, the one to the
+  other" (*praestare* "furnish"; stint 11's *fidem praestare* "keep faith" is the fixed phrase); *de consultationibus suis* "about their
+  consultations". The anchor [1157C] after *argumentorum* in the Latin; English "the places of arguments [1157C]".
+- **0036 ⟦p4⟧ ⟦s2⟧** *multa … copia* "much abundance" (the lemma's *magna … copia* "a great abundance"; each as printed).
+- **0036 ⟦p4⟧ ⟦s3⟧** *his … illis* "these … those" (the philosophers, the orators).
+- **0036 ⟦p4⟧ ⟦s8⟧** *Sed ut … videatur* purpose: "But that M. Tullius … may be seen to have given almost everything to Trebatius, he shows …";
+  *juris … consultis* "those learned in law" (§0 *consultus juris*); the Cicero as printed, *subtilius [1158A] certe atque acutius … tractari
+  potest* "it can more subtly certainly and more acutely be treated" (the order kept around the anchor).
+- **0036 ⟦p4⟧ ⟦s9⟧** *enitere* "shine forth" (*enitere*, not *eniti*).
+- **0036 ⟦p4⟧ ⟦s10⟧** *maximeque in illis negotiis; hic causarum locus examinabitur, in quibus bonae fidei judicia nectuntur*: the semicolon is the
+  plate's (= TEI); the *in quibus* clause belongs to *negotiis* across it. Rendered with the printed semicolon, "and most of all in those affairs;
+  here the place of causes will be examined, in which trials of good faith are bound" (*nectere* "bind", stint 14). For the blind read.
+- **0036 ⟦p4⟧ ⟦s12⟧** *statuitur quibus, quidque de causis administratum sit*: the comma is the plate's, but *quibus … de causis* is one phrase;
+  rendered by the construing sense, "it is settled from what causes each thing has been [1158B] administered" (the anchor, after *de* in the
+  Latin, set before the verb). For the blind read.
+- **0036 ⟦p4⟧ ⟦s15⟧** *matrimonio constante* "while the marriage stands"; *in uxoris jure* "in the right of the wife".
+- **0036 ⟦p4⟧ ⟦s16⟧–⟦s20⟧** *quod melius aequius* "what is better, more equitable"; *aequius melius* "more equitable, better" (each in the printed
+  order); *sextans* "a sixth" (stint 6's plural *sextas* "the sixths"; here singular as printed).
+- **0036 ⟦p4⟧ ⟦s23⟧** *Illi enim, inquit, dolum malum, …, quid vir uxori, quid uxor viro tradiderit* "For they, he says, malicious fraud, …, what
+  the husband to the wife, what the wife to the husband has delivered": Boethius's paraphrase has the singular *tradiderit* governing only the
+  last members, so *illi* has no verb of its own (verbless as printed, nothing supplied); *tradere* "deliver" here (the dowry), the lemma's
+  *tradiderunt* "handed down". *ad posteriora causae sunt* "are causes to the later things". For the blind read.
+- **0036 ⟦p4⟧ ⟦s24⟧** *verbi gratia* "by way of example"; *in uxoris ac viri causa* "in the case of wife and husband" (§0 forensic *causa*);
+  *mandato rei cui mandaverit, obligatus esse judicandus est* "he is to be judged to be bound by the commission of the thing to him whom he has
+  commissioned"; *mandator* "commissioner", *susceptor* "undertaker" (new rows).
+- **0036 ⟦p5⟧** lemma: *ille locus est qui efficitur ex causis* "that place which is effected from causes"; *denuntiant* "announce".
+
+### Glossary additions (stint 17; §0 kept)
+| Latin | English | first / note |
+|---|---|---|
+| *constans; inconstans; mutatio* | constant; inconstant; change | 1150D |
+| *monstrosus; diuturnitas habendi* | monstrous; long continuance of having | 1151A |
+| *defectus (solis, lunae)* | failing (of the sun, of the moon) | 1151C |
+| *sors* | lot | 1152C |
+| *quae malum ratio est* | what reason, plague take it, is there | 1152B, 1156D |
+| *Tusculanae disputationes; Physica (Aristotelis)* | the *Tusculan Disputations*; the *Physics* | 1152A, 1152C; italic as titles |
+| *habilitas; habilis* | aptitude; apt | 1153D |
+| *ignorans; ignorantia* | unknowing; ignorance | 1154A, 1154C (*ignoratus* "unwitting"; ⚑ *ignorantia* the third "ignorance", with *ignoratio*, *inscitia*) |
+| *machinamentum; caedes* | contrivance; slaying | 1154B–C |
+| *delinquere; delictum* | to transgress; transgression | 1155A, 1156A (*culpa* "fault") |
+| *cupiditas; honestas* | desire; honesty | 1156A |
+| *vestigare; notatio exempli* | to track; the notation of an example | 1155D, 1157C |
+| *topica (Aristotle's word, lower-case)* | "topica" | 1156B (cited Latin, not the title) |
+| *prudentia; hasta; consultatio* | prudence; spear; consultation | 1157A–C |
+| *arbitrium rei uxoriae; judicium uxoriae rei; res uxoria* | the arbitration of the wife's estate; the trial of the wife's estate; the wife's estate | 1157B, 1158A–B (⚑ *arbitrium* "arbitration" here, the action; stint 6 "decision" elsewhere) |
+| *quod melius aequius; aequum (et) bonum; sextans* | what is better, more equitable; the equitable (and) good; a sixth | 1157B, 1158B–C |
+| *mandator; susceptor (negotii); negotia (aliena) curare* | commissioner; undertaker (of the business); to care for (another's) affairs | 1157B, 1158D |
+| *contrahentes; litigantes; stipulationes strictae* | the contracting parties; the litigants; strict stipulations | 1158A |
+| *matrimonium; divortium; dos* | marriage; divorce; dowry | 1158B |
+
+**placitum sites:** none in 0035–0036 (none in the work, §0). 0035 ⟦s25⟧ *si eis M. Tullius … nimium placet* is the ordinary verb, "pleases
+ them overmuch", not the *placitum* term; logged.
+
+**consecutio sites (ruling):** none in 0035–0036. *consequamur* 0036 ⟦p2⟧ ⟦s26⟧ "attain" (the verb, not the logical term).
+
+**colligere sites:** 0035 ⟦s9⟧ *collectus est* "has been gathered" (literal, logged). *conclusit* 0036 ⟦p4⟧ ⟦s25⟧ "concluded"; *concludendum* ⟦s5⟧.
+
+### Polarity read (own, stint 17)
+Every *non / nec / neque / nisi / ne / nullus / nihil / nunquam / minime / sine / praeter* in 0035–0036 checked against the English: 0035 ⟦s3⟧
+*non fere* "hardly"; ⟦s5⟧ *nisi … obstet*; ⟦s6⟧ *non admodum similes … non est … non potest … non aequaliter*; ⟦s8⟧ *non naturae vitio … non ita
+potuit … nec mutabile*; ⟦s9⟧ *non tam … quam … non ratione*; ⟦s10⟧ *non sunt constantia*; ⟦s12⟧ *non ignorat … nunquam tamen … nulla voluntas*;
+⟦s15⟧ *non videtur integra*; ⟦s16⟧ *non possent … nullo quidem modo*; ⟦s17⟧ *non quod … minime perspexissent, sed*; ⟦s18⟧ *non posse … nulla ratione*;
+⟦s20⟧ *non re, sed opinione*; ⟦s21⟧ *non sit eventus*; ⟦s22⟧ *non determinat … nec de fortuna*; ⟦s23⟧ *Nec … notent … non nostra, sed*; ⟦s24⟧ *non
+personarum … sed … nec odisse potius … quam*; ⟦s26⟧ *ut scribi contra nos nolimus* "so far are we from not wishing" (both negatives carried);
+⟦s27⟧ *nunquam … nisi*; ⟦s28⟧ *nec ultra … sine pertinacia … sine iracundia*; ⟦s30⟧ *non est … invidendum … neque pigrescere … nullum cogat*;
+⟦s32⟧ *nihil interest*; ⟦s33⟧ *nihil habet … neque … ac non semper, nisi*; ⟦s34⟧ *non est*; ⟦s35⟧ *Ne … quidem … nullus*; ⟦s36⟧ *Nec vero … non
+videntur*; ⟦s38⟧ *minime* "not at all"; ⟦s39⟧ *nullis usibus*; ⟦s49⟧ *nec ab eo fine*; ⟦s51⟧ *in non perspicuis*; ⟦s52⟧ *nulla ratio*; ⟦s54⟧
+*Neque … nisi forte*; ⟦s56⟧ *non volumus … ne si velimus quidem* "not even if we should will"; ⟦s58⟧ *non quod … non potuisset, nisi … non idcirco*;
+⟦s59⟧ *nulla voluntas … ne id quod cupit efficiat* "lest it effect"; ⟦s60⟧ *nulla … non cadendi* "not to fall" *… quo non vult*; ⟦s64⟧ *neque …
+jecisset*; ⟦s65⟧ *Neque jecit*; **⟦s66⟧ *Si autem non ignorasset, non percutere potuisset* "if he had not been ignorant, he could have not struck":
+the second *non* governs *percutere*, not *potuisset* (he could have refrained); carried literally, not resolved to "he could not have struck",
+which would reverse it**; ⟦s67⟧ *si alia non suppetit … non voluntati … sed*; ⟦s70⟧ *non fugienda … non appetenda*; ⟦s71⟧ *neque … aliter … nisi
+… ut nollet … non inter voluntarias, sed*; ⟦s74⟧ *non pugnat*; ⟦s75⟧ *nulla … nequit … nulla*; ⟦s76⟧ *sine dubio … non possit … nulla … non
+habent … nullo modo*. 0036 ⟦p2⟧ ⟦s1⟧ *non dubitaverim*; ⟦s2⟧ *non existiment*; ⟦s3⟧ *neque decipi … neque ullo modo*; ⟦s11⟧ *nemo … nisi*; ⟦s15⟧
+*non uno modo*; ⟦s18⟧ *non cujuslibet … sed tantum*; ⟦s22⟧ *nihil … aliud … nisi*; ⟦s23⟧ *sine*; ⟦s24⟧ *nisi*; ⟦s25⟧ *Neque ita cursim*; ⟦s26⟧
+*neque … nec … nolimus*; ⟦p3⟧ ⟦s1⟧ *si non uberior*; ⟦s8⟧ *non modo … sed*; ⟦p4⟧ ⟦s6⟧ *neque … neque … praeter … sine*; ⟦s8⟧ *non tam*; ⟦s11⟧ *vix …
+nisi*; ⟦s12⟧ *non strictas … sed*; ⟦s16⟧ *non esset*; ⟦s17⟧ *non tantum … verum etiam … non tam … sed*; ⟦s19⟧ *nihil*; ⟦s25⟧ *non defuturam*. All
+carried; no litotes resolved. No printed reversal found.
+
+### Owed to stint 18
+- **Page split at the boundary:** p587 below the 1159A lemma (*Omnia quae ad se referuntur recte dicuntur esse conjuncta …*, the opening of chunk
+  0037, to the foot of the left column, and the whole right column 1160) is NOT collated; stint 18 collates it (p587 foot already viewed: no
+  notes; corners 1159/1160 read).
+- For the blind read: 0035 ⟦s21⟧ (`[cj:]` *aliter* / *alter*); 0035 ⟦s12⟧ *boni aliquando habet judicium* (no negative, as printed); 0035 ⟦s22⟧
+  *quorum eventum causa sit* (by sense; w2 p569 the same); 0035 ⟦s66⟧ "he could have not struck" (polarity); 0036 ⟦p3⟧ ⟦s4⟧–⟦s7⟧ the verbless *Illi …* list with
+  *tradiderunt*; 0036 ⟦p4⟧ ⟦s10⟧ the printed semicolon; ⟦s12⟧ *quibus, quidque de causis* (by the construing sense); ⟦s23⟧ verbless *illi*;
+  0036 ⟦p2⟧ ⟦s1⟧ third-person *interposuit*.
+
+### Questions for the orchestrator
+- 0035 ⟦s21⟧: a `[cj:]` (*aliter* read *alter*) on the sentence's own *alter … alteri … alter* pairing; confirm, or withdraw to a crux.
+- 1157B: one of the seven patches is punctuation only (*debent.* toward w2, first printing two copies without the point). Fold it, or leave the
+  TEI and let the English carry the point.
+- *arbitrium rei uxoriae* "the arbitration of the wife's estate" departs from stint 6's *arbitrium* "decision" by sense (the named action);
+  confirm the split.
