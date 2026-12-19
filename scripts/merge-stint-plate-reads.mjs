@@ -98,7 +98,11 @@ for (const f of files) {
   for (const raw of found) {
     const r = normalize(raw, s.date);
     if (!r) { bad++; console.error(`  ⚠ ${f}: read with no column range, skipped: ${JSON.stringify(raw).slice(0, 120)}`); continue; }
-    if (work.reads.some(x => x.from === r.from && x.to === r.to)) { skipped++; continue; }
+    // ⛔ Dedup on range AND depth (2026-12-19). Keyed on range alone, a later stint's word-by-word
+    // "full" collation of a page was dropped behind stint 1's whole-work "read" survey of the same
+    // page: 7771 lost 38 full reads and 7778 lost 49, and plate-gate stayed green (a "read" licenses
+    // a marker), so nothing showed it. Two depths of one page are two different facts.
+    if (work.reads.some(x => x.from === r.from && x.to === r.to && (x.depth || '') === (r.depth || ''))) { skipped++; continue; }
     work.reads.push(r); added++;
   }
 }

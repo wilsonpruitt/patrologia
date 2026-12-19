@@ -1,0 +1,11 @@
+{
+ "idno": "7778",
+ "method": "blind-opus-read-of-pair",
+ "sweep": "ad-hoc",
+ "chunksRead": 42,
+ "sites": 35,
+ "ours": 11,
+ "units": [],
+ "date": "2026-12-19",
+ "note": "Three blind Opus readers by range (A 0000-0013, B 0014-0027, C 0028-0041): 0 dropped or added negations of ours. 35 dispositions: 11 ours fixed (5 negation-scope: 1047C nihil tertium, 1042B minime, 1084A non desit aliquid, 1167C omnia non, 1170B nec fere omnes; 6 construal: 1049B an non sit, 1115C species/genus, 1110A ita ut, 1139C counted money is silver, 1141A quem, 1139D inconveniens + dative), 4 register rewordings, 2 Migne [cj:] (1159B si/sic, 1164A lemma ab affectis/ab effectis; both printings), 15 crux only, 3 rejected. Reports data/briefs/7778-BLIND-READ-{A,B,C}.md; dispositions in src/english/7778/cruces.md."
+}

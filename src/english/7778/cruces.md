@@ -3599,3 +3599,112 @@ Fold + reconcile pass, 2026-12-19. Word-level edits only; no stamp, anchor or ma
 **4. *privatoria* "privatory" (4 sites, all 0024 ⟦p1⟧).** ⟦s17⟧ *neque privatoria* "nor privatives" → "nor privatories"; ⟦s18⟧ *contraria ad se et privatoria* "privatives" → "privatories"; ⟦s21⟧ *contraria vero et privatoria et relationes* "privatives" → "privatories"; ⟦s31⟧ *tum privatoriis syllabis* "with privative syllables" (first) → "with privatory syllables". The neuter-plural substantive is rendered "privatories" (parallel to "contraries"); the adjective use "privatory". ⚑ If the ruling meant "privatory" even as the noun, change the three. Checked and left: every *privantia / privantibus / privantium / Privantia* site (0023 ⟦p2⟧⟦s4⟧; 0024 ⟦s23⟧ ⟦s25⟧ ⟦s28⟧ ⟦s31⟧ ⟦s31⟧ second *privantibus* syllables; 0039 ⟦p2⟧) stays "privative"; *privatio/privationes* stays "privation". No *privatori-* site in 0023, 0025 or elsewhere.
 
 **5. *consecutio* "sequel" (3 sites).** 0010 ⟦p7⟧⟦s28⟧ *Nec tamen necessaria est consecutio* "the consequence is not necessary" → "the sequel is not necessary"; 0026 ⟦s87⟧ *in antecessione et consecutione* "antecedence and consequence" → "antecedence and sequel"; 0026 ⟦s90⟧ the same. Checked and left: 0029 ⟦s1⟧, 0030 ⟦p1⟧⟦s12⟧, 0032 ⟦p1⟧⟦s52⟧ (*consecutionem/-e*, already "sequel"); 0014 ⟦p1⟧⟦s61⟧ *Consecutum est* and 0040 ⟦p1⟧⟦s5⟧ *consecuta sunt* (participles of *consequor*, "it has followed" / "have followed", not the noun); every *consequentia/consequens* site stays "consequence/consequent".
+
+## Blind read (A, B, C): findings and fixes
+Fixer pass, 2026-12-19. Reports `data/briefs/7778-BLIND-READ-{A,B,C}.md` (A 0000–0013, B 0014–0027, C 0028–0041). Every finding re-read
+Latin twin against English; the reader is evidence, not authority. Edits are minimal and inside the stamped sentence; no stamp, anchor or
+existing marker touched. **No printed negation is dropped or added by the English anywhere in the work (all three readers); five negation-SCOPE
+defects of ours (A1, A2, A3, C7, C9), fixed.** Totals: **15 fixed** (11 ours, 4 register), **2 new `[cj:]`**, **15 crux only**, **3 rejected**.
+
+### Fixed (before → after)
+- **A1 0001 ⟦p2⟧⟦s53⟧ 1047C–D** *de duobus, ultra quae nihil est, tertium disseruit*: *nihil … tertium* is one phrase ("no third"); the
+  English made "a third" the object of *disseruit*. "since he discoursed of the two, beyond which there is nothing, a third, [1047D] namely" →
+  "since he discoursed of the two, beyond which there is no third, [1047D] namely". Anchor unmoved (still after "third", as after *tertium*).
+- **A2 0000 ⟦p2⟧⟦s8⟧ 1042B** (lemma) *minime sum admiratus*: "very little" weakened the denial; Boethius's own paraphrase ⟦p3⟧⟦s18⟧ *minime se
+  miratum esse* is "by no means wondered". "Which indeed I wondered at very little, that" → "Which indeed I by no means wondered at, that".
+- **A3 0013 ⟦p5⟧⟦s8⟧ 1084A** *ut non desit aliquid*: "so that something be not lacking" → "so that nothing be lacking" (*aliquid* inside the
+  negation).
+- **A4 0002 ⟦p1⟧⟦s27⟧ 1049B** *sive adjungat, an non sit, sive reticeat*: *an non sit* is the words added, not a third option. "whether he adds,
+  or is not, or keeps silent," → "whether he adds "or is it not", or keeps silent," (cited words in quotation marks, the standing ruling).
+- **B1 0022 ⟦p1⟧⟦s16⟧ 1115C** *superpositum genus semper species probare desiderat*: both nouns nom./acc.; the argument from the form proves of
+  the GENUS (0014 ⟦s43⟧ *a forma … in genere esse monstratur*; 0026 ⟦s69⟧), and only so does the dilemma have two horns. "the genus set above
+  always desires to prove species." → "the species always desires to prove the genus set above."
+- **B6 0020 ⟦p4⟧⟦s25⟧ 1110A** *quae figuras jungant, ita ut …*: the *ita ut* clause belongs to *jungant*; as it stood, "so that" read as the
+  result of "there are no parts", asserting the opposite of ⟦s24⟧. "which join figures, so that the single figures" → "which join figures in
+  such a way that the single figures".
+- **B12 0018 ⟦p1⟧⟦s16⟧ 1101D** (register, Latin word order carried): "Less, then, is the animal [1101D] rational than animal properly." → "The
+  animal [1101D] that is rational, then, is less than animal properly." Anchor unmoved (between *animal* and *rationale*).
+- **B13 0017 ⟦p2⟧⟦s8⟧ 1098D** (register) *ut nec vera definitio nesciatur, et …*: "so that neither the true definition be unknown, and what is
+  not" → "so that the true definition may not be unknown, and what is not". Polarity unchanged.
+- **C1 0030 ⟦s26⟧ 1139C** *dicendum est argentum esse pecuniam numeratam*: the printed order is *argentum* first, but the accusative-and-
+  infinitive does not fix the subject (stint 15's own note), and the order is not the evidence here: the sentence removes *non esse numeratam
+  pecuniam argentum* "counted money is not silver", and the assumption that does so is printed at ⟦s17⟧/⟦s19⟧ *atqui est (argentum) numerata
+  pecunia (argentum)*, which the English already renders "counted money is silver" with the same *argentum*-first order at ⟦s19⟧. So the
+  printed order is NOT kept: "it must be said that silver is counted money;" → "it must be said that counted money is silver;".
+- **C2 0030 ⟦s48⟧ 1141A** *eumdem locum … esse a genere, quem ab antecedentibus … esse diximus*: masc. *quem* takes *locum*, not *genere*.
+  "he will judge that the same place is from the genus which we said is from antecedents, and consequents, and incompatibles;" → "he will judge
+  that the same place which we said is from antecedents, and consequents, and incompatibles is from the genus;".
+- **C7 0040 ⟦p1⟧⟦s13⟧ 1167C** *Omnia … affecta … non videntur externa*: "all … do not" reads as "not all", against the contrast with the witness
+  (⟦s14⟧ *nulla cognatione*). "For all things disposed do not seem external to those things towards which they are disposed." → "For none of
+  the things disposed seems external to those things towards which it is disposed." (0040 ⟦p3⟧⟦s9⟧, same shape, left: the context fixes it.)
+- **C8 0030 ⟦s28⟧ 1139D** *inconveniens secundo conditionalium syllogismorum modo subjecit exemplum*: the dative goes with *inconveniens*,
+  parallel to *primo convenit modo* in the same sentence. "set beneath the second mode of conditional syllogisms an unfitting example of this
+  place, which is drawn from consequents, and it rather fits the first mode" → "subjoined an example of this place, which is drawn from
+  consequents, unfitting to the second mode of conditional syllogisms, and it rather fits the first mode". *subjicere exemplum* "subjoin an
+  example" (by sense; §0 "to subject" is the logical term).
+- **C9 0041 ⟦p1⟧⟦s11⟧ 1170B** (Cicero's text) *nec fere omnes locos incidere*: "nor that" could deny the *intelligendum est*. "nor that nearly all
+  places fall into every question," → "and that not nearly all places fall into every question,".
+- **C11 0028 ⟦s37⟧ 1132A** (register) "and let this be to be approved from this, that it is day." → "and let this have to be approved from this,
+  that it is day." (*approbare* "approve" kept, stint 12.)
+- **C12 0035 ⟦p1⟧⟦s38⟧ 1153A** (register) *partim … partim minime*: the distributive was doubled. "some partly regard some end, partly not at
+  all." → "some regard some end, some not at all."
+
+### New `[cj:]` (English keeps the printed reading, marker beside it, Pattern 18)
+- **C3 0037 ⟦p1⟧⟦s4⟧ 1159B** *Nam sicut … potest causa tractari, si ex qualibet causa potest, qui sit eventus ostendi*: *sicut* has no
+  correlative, and *si* makes the knowledge of causes conditional on that of outcomes, against the sentence's own point (relatives known
+  together, ⟦s1⟧–⟦s3⟧ and the *praedicamenta* clause). Both printings *si* (stint 18). The correlative class exactly (11064 @1142D, *si* for
+  *sic*). "can be handled, if from any cause" → "can be handled, if [cj: *si*; read *sic*, "so"] from any cause".
+- **0039 ⟦p1⟧ lemma 1164A** *a causis, ab affectis, a comparatione*: Boethius's own summary of the same list prints *alii a causa, alii ab
+  effectis* (0039 ⟦p2⟧⟦s31⟧), and 0037 ⟦p1⟧⟦s1⟧ joins *ab effectis locus* to the place of causes; as printed the list names the genus
+  (*affecta*, which heads the summary) where a place belongs and omits the place from effects. Both printings *affectis* (stint 18: ours p589,
+  w2 p575). Settled by the work's own text, the 1141D class. "from causes, from things disposed, from comparison" → "from causes, from things
+  disposed* [cj: *ab affectis*; read *ab effectis*, "from effects"]*, from comparison" (marker outside the lemma's italic, as 0031). The
+  orchestrator's earlier "crux only" ruling (RUN.md) is superseded by this pass's ruling.
+- Plate: both sites stand on pages the stint collated against both printings (cruces stint 18). ⚑ `data/plate-reads.json` records pp. 588–590
+  at depth `read` only, and p587 `full` only to 1159A: stint 18's collation of 1159B–1166D is in this file, not in a `full` read entry.
+  `[cj:]` is not gated by `plate-gate.mjs` (it counts `[sic:]`/`[var:]`); gate OK.
+
+### Crux only (no marker, no change to the English)
+- **A6 0006 ⟦p3⟧⟦s26⟧ 1064A** *et hanc intulit conclusionem*: contradicts ⟦s25⟧ as printed (the proof follows the conclusion); *hanc intulit
+  [post] conclusionem* / *conclusioni* is the likely sense. Already logged (stint 4); Migne query.
+- **A7 0006 ⟦p1⟧⟦s47⟧ 1062B** *totaque et continentia diffiniri*: *diffiniti* ("containing the defined") would give ⟦s44⟧–⟦s45⟧'s sense. Already
+  logged; Migne query.
+- **A8 0013 ⟦p3⟧⟦s4⟧ 1082C** `[cj: *angendi*; read *tegendi*]`: agreed that the printed word fails; *augendi* (n/u, one letter) is the
+  palaeographically closer alternative, already named in the stint 6 crux. Marker stands.
+- **B2 0025 ⟦p1⟧⟦s9⟧ 1123A** *facere ad Trebatium locum miscuit*: *facete … jocum* ("wittily mixed in a jest for Trebatius") fits the joke it
+  introduces (0024 ⟦p2⟧⟦s5⟧); but the printed words construe and assert nothing Boethius argues against. Crux.
+- **B3 0021 ⟦p5⟧⟦s12⟧ 1113D** *ex alterius constitutis*: *altius* ("set higher") fits ⟦s8⟧–⟦s11⟧; printed *alterius* construes thinly. Crux.
+- **B4 0026 ⟦p1⟧⟦s72⟧ 1128B** *ad id quod praecedit, quod sequitur igitur*: *at* for *ad* gives the modus ponens that ⟦s73⟧'s *At si …* answers;
+  a verbless formula, not a false claim. Crux.
+- **B5 0018 ⟦p1⟧⟦s1⟧ 1101A** *totam definitionem intelligentiam*: *definitionis* would construe; rendered as printed (two accusatives). Crux.
+- **B7 0026 ⟦p1⟧⟦s73⟧ 1128C** the enumeration inferences are formally valid only if the enumeration is exhaustive; author's logic as printed.
+- **B8 0014 ⟦s86⟧ 1088B** *a se non … separentur*: a possibly intrusive *non*, defensible; both printings. Migne query.
+- **B9 0022 ⟦p1⟧⟦s17⟧ 1115C** *genus hominis non est*: true as printed, beside the point. Migne query.
+- **C4 0033 ⟦p2⟧⟦s16⟧ 1146D–1147A** lone *aut*: the craftsman's-instruments example belongs to the missing second limb (causes needing outside
+  aids); a probable saut du même au même. As printed the English says the example illustrates a cause needing none. Migne query; already logged.
+- **C5 0028 ⟦s22⟧ 1131A** *His si conjunctis interveniat*: no subject; the sense (⟦s23⟧ *conjunctio copulaverit*) is "the conjunction".
+  *conjunctio* for *conjunctis* is possible; but a person/subject gap, not a negation or correlative. Crux; "it" = the conjunction *si*.
+- **C6 0028 ⟦s75⟧ 1134A** *ut non est dies* offered as an instance of a negation set before a negation carries one *non*: either *non non est
+  dies* has lost a *non*, or the phrase names the negation that the second is set before. Migne query.
+- **C10 0035 ⟦p1⟧⟦s12⟧ 1151B** *tametsi boni aliquando habet judicium*: the concessive wants a privation (*non habet*?); both printings without.
+  Migne query.
+- **0032 ⟦s15⟧ 1143B** *duae negationes uni affirmationi partes sunt*: *pares* "equal to" is the plainer sense (0028 ⟦s82⟧), but *partes* with
+  the dative construes ("are parts to one affirmation") and asserts nothing false, so the printed Latin does not fail: no `[cj:]` (the bar
+  for this pass), crux as stint 15 logged it.
+
+### Rejected
+- **A5 0002 ⟦p1⟧⟦s77⟧ 1052A** *non autem sapiens est quem felicitas aliena contristat*: the reader would make *quem …* the subject. The
+  syllogism is Camestres (envious = grieving; the wise is not grieving; so the wise is not envious): its minor's subject is the wise man, and
+  the major (*Invidus est qui …*, "The envious man is he who …") and the conclusion (*non est igitur invidus sapiens*) put the named term first
+  the same way. The English "the wise man is not one whom another's happiness saddens" is right; no change.
+- **B10 0026 ⟦p1⟧⟦s35⟧ 1126A** *quoniam duae sunt ex illis quoque propositionibus …*: the forward construal ("since they are two; out of those
+  propositions also …, one will not be able to be") is supported by the sentence's own *ex his propositionibus … una esse non potest*, but it
+  needs a point the plate does not print (Pattern 8). The English follows the printed run-on; both construals stay open. No change.
+- **B11 0024 ⟦p1⟧⟦s21⟧ 1120C** Migne's *[an. inveniuntur?]* "[perhaps: are found?]": stands as the stint wrote it (Pattern 19, Migne's own
+  bracket translated, as 1068B and 1147C).
+- Not a finding: the anchor order at 0035/0036 ([1156A] in 0035, 0036 opening at 1155B) is the Book VI head descent, plate order, no fault
+  (§ Titles, bounds, layout).
+
+### Gates
+`node scripts/verify-english.mjs 7778` → `verify OK: 42 chunks, columns/notes/sections aligned, no duplicate paragraphs`.
+`node scripts/plate-gate.mjs 7778` → `gate OK — every marker stands on a column that was read.` (5 `[sic:]`/`[var:]`, 99 reads).
