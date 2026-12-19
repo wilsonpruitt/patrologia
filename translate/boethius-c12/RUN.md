@@ -65,3 +65,9 @@ Wilson 2026-12-19: "Opus go" (≈6–6.5M). Brief `data/briefs/BOETHIUS-C12-BRIE
 
 ## Chunk table (Latin words, columns), from stint 1
 0000 1553 1039D–1044C · 0001 1464 1044D–1048A · 0002 2556 1048B–1054B · 0003 58 1054B · 0004 2030 1054C–1058D · 0005 685 1059A–1060B · 0006 1443 1060C–1064B · 0007 312 1063–1064B · 0008 1895 1064C–1068C · 0009 1462 1068D–1072A · 0010 1499 1072B–1075C · 0011 1404 1075D–1078C · 0012 1546 1078D–1082A · 0013 670 1082B–1083 · 0014 3244 1083B–1090D · 0015 1523 1091A–1094B · 0016 1587 1094C–1098A · 0017 1139 1098B–1100D · 0018 1671 1101A–1104D · 0019 1308 1105A–1108B · 0020 1448 1107–1111B · 0021 1426 1111C–1114C · 0022 1514 1114D–1118A · 0023 550 1118B–1119B · 0024 1444 1119C–1122C · 0025 701 1122D–1124B · 0026 2450 1124C–1130C · 0027 3 1129 · 0028 3030 1129C–1137A · 0029 101 1137B · 0030 1729 1137C–1141B · 0031 297 1141C–1142A · 0032 1489 1142B–1145B · 0033 1157 1145C–1148A · 0034 1235 1148B–1150D · 0035 2060 1151A–1156A · 0036 1462 1155–1159A · 0037 400 1159B–1160A · 0038 1756 1160B–1164A · 0039 1239 1164B–1166D · 0040 1247 1167A–1169D · 0041 1677 1170A–1174A
+
+## After the stints (2026-12-19)
+- 52 pending TEI patches FOLDED (54 total in data/tei-patches/7778.json; patch-audit 54/0 failed); chunks edited in place, stamps unchanged; regen body text identical (bar the 3 [cn:] injections, which --out does not reproduce); one re-declared column (1111C→1111B). Ten `words:` counts left ±1–3 to match the English, as C11.
+- Reconciliation to late rulings: 16 word-level edits (intelligence ×10, Scaevola ×2, "nothing to the law" ×1, privatory ×4 incl. noun "privatories" (ACCEPTED, parallel to "contraries"), sequel ×3). Listed in cruces "Post-stint reconciliation".
+- Plate reads merged: 99 (text splice, insertions only); plate-gate OK; coverage.json 7778 = full, 3 notes recovered/placed (6718a59b).
+- verify-english 7778: OK, 42 chunks.

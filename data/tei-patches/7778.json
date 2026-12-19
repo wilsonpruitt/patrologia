@@ -12,6 +12,318 @@
    "find": "facilis inventio est, sic eum",
    "replace": "facilis inventio est, sic cum",
    "why": "Digitization fault: Cicero's lemma at 1048A prints 'facilis inventio est, sic cum | pervestigare argumentum aliquod volumus' on our scan p531 (300 dpi, zoomed) AND on the second printing p517 (corners 1047/1048); the TEI reads 'eum'. Patched toward the plate."
+  },
+  {
+   "col": "1042C",
+   "find": "admonitore non egis",
+   "replace": "admonitore non eges",
+   "why": "E11: our p528 prints dropped sort eg s; second printing (w2 p514) prints eges; TEI egis is the digitizer's guess. (stint 1) (folded post-stint 2026-12-19)"
+  },
+  {
+   "col": "1048D",
+   "find": "nunc explicandis locus",
+   "replace": "nunc explicandi locus",
+   "why": "Both printings print explicandi (our p531, w2 p517); TEI explicandis does not construe. (stint 2, 0002 s20) (folded post-stint 2026-12-19)"
+  },
+  {
+   "col": "1050A",
+   "find": "Ili vero sunt praedicatus",
+   "replace": "Hi vero sunt praedicatus",
+   "why": "Both printings print Hi (our p532, w2 p518); Ili is a non-word of the digitization. (stint 2, 0002 s42) (folded post-stint 2026-12-19)"
+  },
+  {
+   "col": "1069D",
+   "find": "testamento\nmulien argentum",
+   "replace": "testamento\nmulieri argentum",
+   "why": "Both printings print mulieri (our p542, w2 p528); mulien a non-word. (stint 5, 0009 p4 s10) (folded post-stint 2026-12-19)"
+  },
+  {
+   "col": "1070D",
+   "find": "in\nquamdam contrabitur portionem",
+   "replace": "in\nquamdam contrahitur portionem",
+   "why": "Both printings print contrahitur (our p542, w2 p528). (stint 5, 0009 p6 s4) (folded post-stint 2026-12-19)"
+  },
+  {
+   "col": "1074D",
+   "find": "quae testamentum confeceret",
+   "replace": "quae testamentum confecerat",
+   "why": "Both printings print confecerat (our p544, w2 p530); confeceret a non-word. (stint 5, 0010 p7 s22) (folded post-stint 2026-12-19)"
+  },
+  {
+   "col": "1077D",
+   "find": "uxori ancillarum\nusum fructum legavit",
+   "replace": "uxori ancillarum\nusumfructum legavit",
+   "why": "Word division of the digitization; our p546 prints one word. (stint 6, 0011 p4 s1 lemma) (folded post-stint 2026-12-19)"
+  },
+  {
+   "col": "1086B",
+   "find": "In hoc igitur quaetio est",
+   "replace": "In hoc igitur quaestio est",
+   "why": "E11: our p550 prints quaetio (s not set); w2 p536 quaestio. (stint 7, 0014 s49) (folded post-stint 2026-12-19)"
+  },
+  {
+   "col": "1086D",
+   "find": "eum fuerit in usu quaestio",
+   "replace": "cum fuerit in usu quaestio",
+   "why": "Both printings print cum (our p550, w2 p536); eum is the digitization's. (stint 7, 0014 s55) (folded post-stint 2026-12-19)"
+  },
+  {
+   "col": "1087A",
+   "find": "nupta esset\nmuner quicum",
+   "replace": "nupta esset\nmulier quicum",
+   "why": "E11: our p551 prints muner; w2 p537 mulier. (stint 7, 0014 s62) (folded post-stint 2026-12-19)"
+  },
+  {
+   "col": "1087D",
+   "find": "ab effectis\nEfficitur enim",
+   "replace": "ab effectis.\nEfficitur enim",
+   "why": "Both printings print the point (our p551, w2 p537); TEI drops it. English carries it inside s77. (stint 7, 0014 s77) (folded post-stint 2026-12-19)"
+  },
+  {
+   "col": "1091A",
+   "find": "et convenentia membra",
+   "replace": "et convenientia membra",
+   "why": "E11: our p553 prints convenentia (= TEI); w2 p539 convenientia. (stint 8, 0015 p2 s1) (folded post-stint 2026-12-19)"
+  },
+  {
+   "col": "1091C",
+   "find": "cautissime exlicat",
+   "replace": "cautissime explicat",
+   "why": "Our p553 prints expli-|cat clear; exlicat is the digitization's. (stint 8, 0015 p2 s14) (folded post-stint 2026-12-19)"
+  },
+  {
+   "col": "1095A",
+   "find": "libro primo Institutionem de nexu",
+   "replace": "libro primo Institutionum de nexu",
+   "why": "First printing (ours p555) prints Institutionum; TEI follows w2 p541 Institutionem; base-text ruling: patch toward first printing. (stint 8, 0016 s20) (folded post-stint 2026-12-19)"
+  },
+  {
+   "col": "1100A",
+   "find": "laudem neri potest",
+   "replace": "laudem fieri potest",
+   "why": "E11: our p557 prints neri (fi ligature lost its top stroke); w2 p543 fieri. (stint 9, 0017 s28) (folded post-stint 2026-12-19)"
+  },
+  {
+   "col": "1105B",
+   "find": "vultis, quarentibus iis",
+   "replace": "vultis, quaerentibus iis",
+   "why": "Our p560 prints quaerentibus clear; TEI quarentibus is the digitization's. (stint 10, 0019 p1 s14 lemma) (folded post-stint 2026-12-19)"
+  },
+  {
+   "col": "1108A",
+   "find": "quibus lucutenta\noratio",
+   "replace": "quibus luculenta\noratio",
+   "why": "Both printings print luculenta (our p561, w2 p547); lucutenta a non-word. (stint 10, 0019 s41) (folded post-stint 2026-12-19)"
+  },
+  {
+   "col": "1108D",
+   "find": "comprehensibilesque partes hebent",
+   "replace": "comprehensibilesque partes habent",
+   "why": "E11: our p561 prints hebent (= TEI); w2 p547 habent. (stint 10, 0020 p4 s2) (folded post-stint 2026-12-19)"
+  },
+  {
+   "col": "1111A",
+   "find": "in meditullio\nullium",
+   "replace": "in meditullio\ntullium",
+   "why": "E11: our p563 dropped sort at line start; w2 p549 tullium; Boethius's own 1112A has tullium. (stint 10, 0020 p5 s7 lemma) (folded post-stint 2026-12-19)"
+  },
+  {
+   "col": "1111B",
+   "find": "qua praedicatur, id Aritstoteles",
+   "replace": "qua praedicatur, id Aristoteles",
+   "why": "E11: our p563 prints Aritstoteles (= TEI); w2 p549 Aristoteles. (stint 11, 0021 p1 s4) (folded post-stint 2026-12-19)"
+  },
+  {
+   "col": "1113D",
+   "find": "est\ninterius superiori",
+   "replace": "est\ninferius superiori",
+   "why": "First printing (our p564, w3 p563) prints inferius; TEI follows w2 interius; base-text ruling: patch toward first printing. (stint 11, 0021 p5 s13) (folded post-stint 2026-12-19)"
+  },
+  {
+   "col": "1114C",
+   "find": "persequare partes hoc\nmodo; Si dolus",
+   "replace": "persequare partes hoc\nmodo: Si dolus",
+   "why": "Both printings print a colon (our p564, w2 p550); TEI semicolon is the digitization's. (stint 11, 0021 p6 s1 lemma) (folded post-stint 2026-12-19)"
+  },
+  {
+   "col": "1117C",
+   "find": "non succederet\nquae vocatur",
+   "replace": "non succederet,\nquae vocatur",
+   "why": "ORCHESTRATOR RULING: first printing (ours, 600 dpi) prints succederet, quae; TEI and w2 have no comma; English already has it. (stint 11, 0022 s19) (folded post-stint 2026-12-19)"
+  },
+  {
+   "col": "1120C",
+   "find": "neque falsitas in est",
+   "replace": "neque falsitas inest",
+   "why": "Word division of the digitization; our p567 prints inest as one word. (stint 12, 0024 p1 s21) (folded post-stint 2026-12-19)"
+  },
+  {
+   "col": "1122B",
+   "find": "hic locus ut quaeretur quid",
+   "replace": "hic locus ut quaeratur quid",
+   "why": "Both printings print quaeratur (our p568, w2 p554). (stint 12, 0024 p2 s4 lemma) (folded post-stint 2026-12-19)"
+  },
+  {
+   "col": "1124A",
+   "find": "priorem posteriorem ve rationem",
+   "replace": "priorem posterioremve rationem",
+   "why": "Word division of the digitization; our p569 prints one word. (stint 12, 0025 p1 s22) (folded post-stint 2026-12-19)"
+  },
+  {
+   "col": "1124D",
+   "find": "praecedit si id\nquod comitatur",
+   "replace": "praecedit et id\nquod comitatur",
+   "why": "Our p569 prints et (600 dpi), w2 p555 et; TEI si is the digitization's. (stint 13, 0026 s13) (folded post-stint 2026-12-19)"
+  },
+  {
+   "col": "1124D",
+   "find": "sed eo distant quod antecedentium",
+   "replace": "sed eo distant, quod antecedentium",
+   "why": "Both printings print the comma (our p569, w2 p555); TEI drops it. (stint 13, 0026 s13) (folded post-stint 2026-12-19)"
+  },
+  {
+   "col": "1130C",
+   "find": "quoniam dil gentius\nexplananda",
+   "replace": "quoniam diligentius\nexplananda",
+   "why": "E11: our p572 dropped i (damaged sort); w2 p558 diligentius. (stint 13, 0026 s99) (folded post-stint 2026-12-19)"
+  },
+  {
+   "col": "1130D",
+   "find": "si e verbo\nautem nulla",
+   "replace": "sine verbo\nautem nulla",
+   "why": "E11: our p572 broken n (two dots, e); w2 p558 sine. (stint 14, 0028 s14) (folded post-stint 2026-12-19)"
+  },
+  {
+   "col": "1130D",
+   "find": "aut non esse d catur",
+   "replace": "aut non esse dicatur",
+   "why": "Our p572 dica-|tur (worn i), w2 p558 dicatur. (stint 14, 0028 s14) (folded post-stint 2026-12-19)"
+  },
+  {
+   "col": "1131B",
+   "find": "fiunt, al ae ex duabus",
+   "replace": "fiunt, aliae ex duabus",
+   "why": "E11: our p573 prints al ae (i dropped); w2 p559 aliae. (stint 14, 0028 s28) (folded post-stint 2026-12-19)"
+  },
+  {
+   "col": "1132D",
+   "find": "probatio praedecente propositione",
+   "replace": "probatio praecedente propositione",
+   "why": "Both printings print praecedente (our p573, w2 p559); praedecente a non-word. (stint 14, 0028 s50) (folded post-stint 2026-12-19)"
+  },
+  {
+   "col": "1134B",
+   "find": "subsequens, u id quod",
+   "replace": "subsequens, ut id quod",
+   "why": "E11: our p574 prints u (t dropped); w2 p560 ut. (stint 14, 0028 s79) (folded post-stint 2026-12-19)"
+  },
+  {
+   "col": "1139B",
+   "find": "deneganda est Dicam igitur",
+   "replace": "deneganda est. Dicam igitur",
+   "why": "E11: our p577 no point before capital Dicam; w2 p563 prints the point. (stint 15, 0030 s23) (folded post-stint 2026-12-19)"
+  },
+  {
+   "col": "1141C",
+   "find": "<pb n=\"1141C\"/>\nmenti, in qua",
+   "replace": "<pb n=\"1141C\"/>\nin qua",
+   "why": "Both printings print argu-|menti once across the line break; TEI doubles the second line's menti (hyphen-break class). Anchor stays. (stint 15, 0031 s1 lemma) (folded post-stint 2026-12-19)"
+  },
+  {
+   "col": "1145A",
+   "find": "non consequitur. ut sit nigrum",
+   "replace": "non consequitur ut sit nigrum",
+   "why": "Neither printing prints a point after consequitur (our p580, w2 p566). (stint 15, 0032 s47) (folded post-stint 2026-12-19)"
+  },
+  {
+   "col": "1148A",
+   "find": "trabes! nisi enimc ecidissent abiegnae",
+   "replace": "trabes! nisi enim cecidissent abiegnae",
+   "why": "E11: first printing (ours, w3 p580) prints enimc ecidissent; w2 p567 enim cecidissent; Boethius's quotation 1148D agrees. (stint 16, 0033 p3 s6 lemma) (folded post-stint 2026-12-19)"
+  },
+  {
+   "col": "1148A",
+   "find": "fuit in hic\ntrabibus efficiendi",
+   "replace": "fuit in his\ntrabibus efficiendi",
+   "why": "E11: first printing (ours, w3 p580) prints hic; w2 p567 his; hic does not construe. (stint 16, 0033 p3 s6 lemma) (folded post-stint 2026-12-19)"
+  },
+  {
+   "col": "1154A",
+   "find": "Prior vero ne essitas jam",
+   "replace": "Prior vero necessitas jam",
+   "why": "E11: first printing (ours, w3 p583) blank where c stands; w2 p570 necessitas. (stint 17, 0035 s59) (folded post-stint 2026-12-19)"
+  },
+  {
+   "col": "1154B",
+   "find": "veluti si tetum manu jaciat",
+   "replace": "veluti si telum manu jaciat",
+   "why": "E11: first printing (ours, w3 p583) te'um, l broken; w2 p570 telum; telum clean twice in same paragraph. (stint 17, 0035 s61) (folded post-stint 2026-12-19)"
+  },
+  {
+   "col": "1155C",
+   "find": "decipi panitur",
+   "replace": "decipi patitur",
+   "why": "First printing (ours, w3 p584) pa?itur, t broken; w2 p571 patitur; panitur a non-word. (stint 17, 0036 p2 s3) (folded post-stint 2026-12-19)"
+  },
+  {
+   "col": "1156C",
+   "find": "quos Victorimus",
+   "replace": "quos Victorinus",
+   "why": "E11: first printing damaged n; w2 p571 Victorinus; Victorinus throughout the work. (stint 17, 0036 p2 s16) (folded post-stint 2026-12-19)"
+  },
+  {
+   "col": "1157A",
+   "find": "Nunc suceptae expositionis",
+   "replace": "Nunc susceptae expositionis",
+   "why": "TEI defect: ours p586 and w2 p572 print susceptae clean; TEI dropped the s. (stint 17, 0036 p2 s29) (folded post-stint 2026-12-19)"
+  },
+  {
+   "col": "1157B",
+   "find": "parati esse debent\nIlli dolum malum",
+   "replace": "parati esse debent.\nIlli dolum malum",
+   "why": "ORCHESTRATOR RULING (fold): first printing sets de-|bent Illi with a wide space and no point; w2 p572 prints debent. Illi; without the point it does not construe. (stint 17, 0036 p3 s4 lemma) (folded post-stint 2026-12-19)"
+  },
+  {
+   "col": "1157B",
+   "find": "aui mandasset, eumve",
+   "replace": "qui mandasset, eumve",
+   "why": "E11: first printing italic a-shaped sort (q without descender); w2 p572 qui; parallel qui negotia aliena curasset. (stint 17, 0036 p3 s6 lemma) (folded post-stint 2026-12-19)"
+  },
+  {
+   "col": "1159C",
+   "find": "utilibus, proclavia laboriosis",
+   "replace": "utilibus, proclivia laboriosis",
+   "why": "E11: first printing procl.via (loose sort); w2 p573 proclivia; Boethius's commentary 1161B proclivia. (stint 18, 0037 p2 s4 lemma) (folded post-stint 2026-12-19)"
+  },
+  {
+   "col": "1163A",
+   "find": "videntur es e meliora",
+   "replace": "videntur esse meliora",
+   "why": "E11: first printing blank where second s stands; w2 p575 esse. (stint 18, 0038 s59) (folded post-stint 2026-12-19)"
+  },
+  {
+   "col": "1166D",
+   "find": "plurimis pro utura conscriberet",
+   "replace": "plurimis profutura conscriberet",
+   "why": "E11: first printing f not set; w2 p576 profutura. (stint 18, 0039 p4 s2) (folded post-stint 2026-12-19)"
+  },
+  {
+   "col": "1166D",
+   "find": "quae dici ur artis expers",
+   "replace": "quae dicitur artis expers",
+   "why": "E11: first printing t not set; w2 p576 dicitur. (stint 18, 0039 p5 s1 lemma) (folded post-stint 2026-12-19)"
+  },
+  {
+   "col": "1168B",
+   "find": "damnatus\nest Huic simile",
+   "replace": "damnatus\nest. Huic simile",
+   "why": "E11: ours sets est and a space before capital Huic, no point; w2 p577 prints the point. (stint 19, 0040 p2 s10 lemma) (folded post-stint 2026-12-19)"
+  },
+  {
+   "col": "1172C",
+   "find": "de\nut litate, honestate",
+   "replace": "de\nutilitate, honestate",
+   "why": "E11: first printing blank where i stands; w2 p579 utilitate. (stint 19, 0041 s75 lemma) (folded post-stint 2026-12-19)"
   }
  ]
 }
