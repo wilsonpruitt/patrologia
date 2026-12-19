@@ -179,7 +179,7 @@ only after its own check (`MAXIMUS-ENGLISH-STATUS.md` grades that row "medium").
 2. Four volumes as in §3, or two? (recommended: four)
 3. Documents volume C in or out? (recommended: in, as an appendix to IV)
 4. ✅ Rights: option 2 (ruled 2026-12-05, §4). ✅ **4a ruled (Wilson 2026-12-05): our 79 are NOT revised against Declerck: "the mission of migne.app is to print migne."** Volume II prints Migne's 79 as they stand (our migne.app English), then the questions Migne lacks, translated from Declerck, as their own section, each headed with his number. Whether that section also gets a migne.app page is a later call (it is not Migne).
-5. Go for Step 0 (Sonnet, ≈0.3–0.5M)?
+5. ✅ **GO, Sonnet (Wilson 2026-12-19).** Go for Step 0 (Sonnet, ≈0.3–0.5M)?
 6. Print licence: conventional copyright or CC BY-NC?
 
 ## 8. Order of work after Step 0

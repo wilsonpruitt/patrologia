@@ -47,7 +47,7 @@ tier C measured ≈ 111K; short works with dense notes ≈ 150K): **E1–E8 ≈ 
 - Byline is part of the text: E1 Ps.-Eriugena; E2 "Auctores varii".
 
 ## Decisions owed by Wilson (one word each)
-1. **E9 *Periphyseon*: in or out?** (September said never: well translated, in print, half the tome.) Recommended: in, last.
+1. ✅ **RULED IN, LAST (Wilson 2026-12-19).** **E9 *Periphyseon*: in or out?** (September said never: well translated, in print, half the tome.) Recommended: in, last.
 2. **E2 badge:** its `none` rests on a note about another work. Recommended: render "New" (leave `workStatus` as is, add the
    idno to the fail-safe override), no research.
 3. **Class C (E6, E8), translating Eriugena's Latin versions:** in? Recommended: yes. E6 beside Maximus #17; E8 after E7.
