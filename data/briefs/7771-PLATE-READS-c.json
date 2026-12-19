@@ -1,0 +1,61 @@
+{
+ "_note": "Stint-scoped plate-read record, C11c (stint 3) for 7771, 2026-12-19. MERGE INTO data/plate-reads.json under works.7771. Corners read FIRST on every page. Pages 158-162 (cols 309C-317B) collated WORD BY WORD against src/latin/7771 chunks 0006-0008 (depth 'full'); every marker site and every doubtful reading re-read on the second printing (w2 p159, p160, p161). RESULT: checked zero on foot notes (pp. 158-162, every layer); Greek 309C and 314C agree with the TEI; no figure, no table; one TEI fault (313C signficant, pending patch); two [cj:] fired in 0006-0008.",
+ "7771": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 7)/2 for pp. 150-170 (p158 = 309/310 ... p162 = 317/318, read at the corners)",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf; PDF page = (column + 7)/2, corners read at p159 (311/312), p160 (313/314), p161 (315/316)",
+  "reads": [
+   {
+    "page": "p158",
+    "from": "0309C",
+    "to": "0310D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "309 / 310",
+    "found": "309/310; no notes (stint 2's zero confirmed); 309C-310D collated word by word against chunk 0006 (the part above 309C was stint 2's); Greek 309C τὸ τρέχειν, τοῦ τρέχειν = TEI; plate = TEI"
+   },
+   {
+    "page": "p159",
+    "from": "0311A",
+    "to": "0312D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "311 / 312",
+    "found": "311/312; no notes; DE ORATIONE head 311D; 311C 'Haec igitur sine compositis in verbo est, nullus valet advertere' (both printings, crux); 312B ours 'scpra' and lemma 'honinis' worn / w2 'supra', 'hominis' (TEI follows w2); 312D 'affirmatio negatione perficitur' (both printings) [cj:]; collated word by word against chunks 0006-0007"
+   },
+   {
+    "page": "p160",
+    "from": "0313A",
+    "to": "0314D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "313 / 314",
+    "found": "313/314; no notes; 313C plate 'significant' (both printings) / TEI 'signficant' (pending TEI patch); 313A ours 'rex significat,' / w2 'rex, significat,'; 313B ours 'oratio rerum naturalium' / w2 'oratorio'; 313B ours 'supellectilem' / w2 'suppellectilem'; 313D 'ut. Utinam' (both printings); Greek 314C λόγον, λόγος, λόγον = TEI; collated word by word against chunk 0007"
+   },
+   {
+    "page": "p161",
+    "from": "0315A",
+    "to": "0316D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "315 / 316",
+    "found": "315/316; no notes; 316A 'quod et cum superiore interrogatione conjungat' (crux); 316C 'a non Socrate alio termino' (both printings) [cj:]; collated word by word against chunks 0007-0008"
+   },
+   {
+    "page": "p162",
+    "from": "0317A",
+    "to": "0317B",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "317 / 318",
+    "found": "317/318; no notes (foot of page read, both columns); collated word by word to 317B (end of chunk 0008, before the head DE SUBJECTIS ET PRAEDICATIS ENUNTIATIONUM); 317B-318D read for notes only, owed to the stint translating 0009"
+   }
+  ]
+ }
+}

@@ -254,3 +254,70 @@ against the English:** all carried. *nulla … ne imaginatio quidem* (302B) "not
 emphatic pair); *Nec non etiam* (307C) is litotes, "And also"; 304A *nomina sunt* carried without its missing *non* and marked
 `[cj:]`; 307D *de nullo alio praedicatur subjecto, nisi tantum in subjecto est* "of no other subject, except that it is only in a
 subject"; lemma 305D *neque verum neque falsum* kept as two negations; *nondum* "not yet".
+
+## Stint 3 (chunks 0006–0008)
+
+Stint 3 (C11c, Opus, 2026-12-19): chunks **0006–0008** (cols 309C–317B, 3,490 Latin words) translated and collated word by word
+at the plate on our scan pp. 158–162 (corners 309/310, 311/312, 313/314, 315/316, 317/318; p158 collated from 309C, the part stint 2
+owed; p162 collated to 317B, the rest read for notes only). **Foot notes: checked zero on pp. 158–162** (every layer, foot of both
+columns on every page). Greek re-read: 309C τὸ τρέχειν, τοῦ τρέχειν; 314C λόγον, λόγος, λόγον (agree with the TEI). No figure, no
+table in the range. Marker sites and doubtful readings re-read on the second printing (w2 pp. 159, 160, 161 = (col+7)/2, corners
+311/312, 313/314, 315/316 read).
+
+**Apparatus fired in 0006–0008: 0 `[sic:]` · 2 `[cj:]` · 0 `[var:]` · 0 `[d:]` · 0 `[ed:]` · 0 `[nt:]` (no `[cn:]`).**
+**TEI faults found: 1**, filed in `data/briefs/7771-PENDING-TEI-PATCHES.md`.
+
+- **312D, 0007 ⟦p4⟧ s8 `[cj: *negatione*; read *negatiove*, "or negation"]`.** Both printings (ours p159, w2 p159) *ut enuntiatio
+  constitui possit, affirmatio negatione perficitur*: the faithful English says the affirmation is accomplished by negation, while
+  the lemma just glossed (*erit affirmatio vel negatio, si quid addatur*) and the next sentence (*homo vivit, affirmatio est; homo non
+  vivit, negatio*) want the pair.
+- **316C, 0008 ⟦p6⟧ s7 `[cj: *a non Socrate*; read *a Socrate*, "from Socrates"]`.** Both printings (ours p161, w2 p161) *disputare
+  unum terminum, a non Socrate alio termino, praedicando disjunxi*: the negation *Socrates non disputat* disjoins disputing from
+  Socrates, the other term; the printed *non* makes it "from not Socrates". An intrusive negative that flips the sense: literal +
+  `[cj:]` (Wilson's ruling (2), tier brief).
+- **313C, 0007 ⟦p8⟧ s11, TEI fault:** TEI `signficant`, plate (ours p160 and w2 p160) *significant*. English "signify"; pending patch.
+- **311C, 0006 ⟦p5⟧ s10 *Haec igitur sine compositis in verbo est, nullus valet advertere.*** Both printings (ours p159, w2 p159).
+  No construction joins the clauses (the sense wants *hanc … esse*, "that this [force] is in the verb without the things composed, no
+  one can perceive"). Rendered as printed, "This therefore without the things composed is in the verb, no one is able to perceive."
+  Crux only: every word is sound and no reading of ours is offered.
+- **316A, 0008 ⟦p4⟧ s5 *enuntiatio nulla est, quod et cum superiore interrogatione conjungat, tunc …*** (ours p161): *quod* has no
+  construction (*quod si*, "but if", is the sense). Rendered literally, "there is no enunciation, that he also join it with the
+  question above, then from the conjunction … an enunciation is born". Crux only.
+- **316A, 0008 ⟦p4⟧ s6 *neque dicente aliquo … nec respondente, potest quisquam dicere*:** the negation rides on *neque … nec*;
+  "neither when … nor when he answers, can anyone say": both negatives carried, no marker.
+- **313D, 0007 ⟦p10⟧ s1–s2 *ut. Utinam*:** the plate's stop after *ut* (both printings) is kept: "as. Would that …" (Pattern 8).
+  **s4 *Cape, da hoc, Portio*:** printed so (ours p160); *Portio* carried as a name.
+- **313D, 0007 ⟦p10⟧ s5:** Virgil's line as stint 1 rendered it at 296B, "Almighty Jupiter: if thou art bent by any prayers"
+  (the plate's colon kept). Species names as 0001: optative, vocative, imperative, deprecative, enunciative; *deprecatio*
+  "deprecation" to keep it visibly the deprecative species.
+- **314A, 0007 ⟦p12⟧ s3 *utrumlibet horum*** "either of these": the plain pronoun, not the modal *(ad) utrumlibet* of §0.
+- **313B–C, 0007 ⟦p8⟧ *sententia(e)*** kept "sentence(s)" (as 0005), here in the older sense of a thought held (*instrumentum, id est
+  sententiarum*; *per quas proprias sententias demonstremus*); *sensa* "thoughts".
+- **315A, 0008 ⟦p1⟧ lemma *Plures autem, quae plura, et non unum*:** elliptical; "which signify" supplied from the first clause.
+- **315B, 0007 ⟦p18⟧ s7 *quod est primi opus philosophi*** "which is the work of the first philosopher": literal (first
+  philosophy is meant).
+- **309D–310A, 0006 ⟦p1⟧:** the Latin examples are rendered in English where they are argued as phrases (*id quod est currere* "that
+  which is to run"; *hac ambulatione* "than this walking"); *cur, re, re* (syllables of *currere*) and 0007 *sorex, rex, so, ho, mo*
+  are carried in Latin, since the argument divides them into syllables (as stint 2's *equiferus*).
+- **Anchor placement:** 0008 ⟦p2⟧ s1 `[0315C]` and ⟦p6⟧ s7 `[0316D]` stand at the end of their clause in the English (the Latin
+  word order puts them before the last word); order unchanged.
+
+**Terms §0 lacks (used here; propose for the glossary):** *ad placitum* "at pleasure" (313C; keeps *placitum* one word with
+*secundum placitum* "according to pleasure"; 7774 has "by agreement"); *articulus; articularia praepositiva* "article; prepositive
+articles" (309C–D; *articulus* "article" as in the tier glossaries); *supellex* "equipment" (313B, as the tier); *sensa* "thoughts" (313B); *instrumentum* "instrument";
+*optativa, vocativa, imperativa, deprecativa* (*oratio*) "optative, vocative, imperative, deprecative"; *deprecatio* "deprecation";
+*gressibile; bipes* "walking; two-footed" (315A, as 7773); *Hippocentaurus* "Hippocentaur" (310A); *speculatio* "speculation"
+(314A); *discretio* "discerning"; *affectus* "affections"; *translatio* "translation" (314C, Boethius's own); *terminus minor / major*
+"the lesser / greater term" (316C); *propinque; continue* "near together; continuously"; *inconjunctus* "unconjoined"; *canis
+latrabilis / marinus / coelestis* "the barking / sea / heavenly (dog)"; *Metaphysica* "Metaphysics" (315B).
+
+**Differences between the two printings, 309C–317B (no action; our TEI follows a reading that construes at each):** 313A ours *rex
+significat,* / w2 *rex, significat,*; 313B ours *oratio rerum naturalium* / w2 *oratorio*; 313B ours *supellectilem* / w2
+*suppellectilem*; 312B ours *scpra* and lemma *honinis* (worn sorts on our scan at 300 dpi) / w2 *supra*, *hominis* (TEI follows w2).
+
+**Polarity read (0006–0008), every *non, nec, neque, nisi, nullus, nihil, nondum, minime* checked paragraph by paragraph against
+the English:** all carried. 310B *non consistit … nisi in toto* "does not stand, except in the whole"; lemma 311A *Nec si …*
+"Not even if thou say"; 311A–B *Non quod omnino nihil … non nihil est* kept as printed; 313C *non dicit non per hoc instrumentum
+sensa proferri* kept as two negations; lemma 314B and 315A *si non … addatur* "be not added" carried; 313D *minime* "not at all";
+316A *neque … nec … potest quisquam* (above); 316C *a non Socrate* carried and marked `[cj:]`; 317A *Socrates non vivit / non vixit /
+victurus non est* carried.
