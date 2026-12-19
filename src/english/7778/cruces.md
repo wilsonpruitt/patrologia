@@ -147,6 +147,15 @@ of *placitum* in 7778. Later stints: nothing to add unless a re-chunk changes th
 - **1050A** (stint 2, chunk 0002 ⟦s42⟧) *Ili vero sunt praedicatus* → *Hi*. Both printings print *Hi* (our p532, w2 p518); *Ili* is a
   non-word of the digitization. English renders the plate, "And these are". Proposed patch:
   `{"col":"1050A","find":"Ili vero sunt praedicatus","replace":"Hi vero sunt praedicatus"}`.
+- **1069D** (stint 5, chunk 0009 ⟦p4⟧ ⟦s10⟧) *quidam testamento mulien argentum* → *mulieri*. Both printings print *mulieri* (our p542, w2 p528);
+  *mulien* is a non-word of the digitization. English renders the plate, "to a woman". Proposed patch:
+  `{"col":"1069D","find":"testamento mulien argentum","replace":"testamento mulieri argentum"}`.
+- **1070D** (stint 5, chunk 0009 ⟦p6⟧ ⟦s4⟧) *in quamdam contrabitur portionem* → *contrahitur*. Both printings print *contrahitur* (our p542,
+  w2 p528). English renders the plate, "is contracted". Proposed patch:
+  `{"col":"1070D","find":"in quamdam contrabitur portionem","replace":"in quamdam contrahitur portionem"}`.
+- **1074D** (stint 5, chunk 0010 ⟦p7⟧ ⟦s22⟧) *quae testamentum confeceret* → *confecerat*. Both printings print *confecerat* (our p544,
+  w2 p530); *confeceret* is a non-word. English renders the plate, "had made". Proposed patch:
+  `{"col":"1074D","find":"quae testamentum confeceret","replace":"quae testamentum confecerat"}`.
 
 ## Stint 1 (chunks 0000–0001, 1039D–1048A, 3,017 Latin words; pp. 527–531 collated word by word)
 
@@ -530,3 +539,127 @@ negative printed, none supplied).
 ### Owed to stint 5
 - **Page split at the boundary:** p541 below 1068C (the lemma *Conjugata dicuntur … jus est compascere.* and *Diffinitio conjugatorum …*,
   chunk 0009, with the Greek συζυγία ×3 at 1068C/D) is NOT collated; stint 5 collates it (p541 foot already viewed: no notes).
+
+## Stint 5 (chunks 0009–0010, 1068C–1075C, 2,961 Latin words; p541 lower right column–p545 left column to 1075C collated word by word)
+
+### Collation result
+p541 right column below *subjungam.* (1068C, owed from stint 4), pp. 542, 543, 544 whole, and p545 left column down to the end of the lemma
+*… nihil oportet.* (1075C), read at 300 dpi against the chunk text (600 dpi at the Greek and at 1075B), corners first (1067/1068,
+1069/1070, 1071/1072, 1073/1074, 1075/1076; running heads LIB. II. / AN. MANL. SEV. BOETII). Column marks A–D all where the TEI anchors
+them. No figures; **no foot notes on any of the five pages** (each page foot viewed whole: rules, blots). Three TEI faults → PENDING
+patches (§2: 1069D *mulieri*, 1070D *contrahitur*, 1074D *confecerat*); otherwise the TEI is the plate word for word. Every variant and
+defect site re-read on the second printing (w2 pp. 527–531; map (col − 13)/2 holds at every corner).
+**Greek** (C1 rule, 600 dpi): 1068C/D συζυγία ×3. Our p541 lemma prints συζυγια with no accent visible (worn; the body's two print the
+acute on ι, the second with a speck over the sigma); w2 p527 prints συζυγία with the acute in all three. TEI συζυγία ×3 = the plate; no
+patch. Kept in Greek in the English, outside the lemma's italic as in the Latin.
+Setting: lemmata italic, indented, each its own paragraph: *Conjugata dicuntur …* (1068C–D), *A genere sic ducitur …* (1069B), *A forma
+generis …* (1070C), *A similitudine …* (1071D–1072A, across the column turn), *A differentia …* (1072C–D), *Ex contrario autem sic …*
+(1073B–C), *Ab adjunctis …* (1074A), *Ab antecedentibus autem …* (1075B–C). All kept wholly italic. Cicero quoted inside the prose (1070B–C
+*Forma enim a genere … legata igitur videtur*) is roman on the plate and roman in the English. Commentary paragraphs roman, indented.
+
+### Markers
+- **1073C, 0010 ⟦p5⟧ ⟦s3⟧ `[cj: *oleasque*; read *oleariasque*, "and oil cellars"]`.** *mulier cellas vinarias oleasque plenas ad
+  usumfructum proprium devocabat*: *oleasque* in both printings (our p544, w2 p530 *oleas-|que*), = TEI. A real word ("and olives"); the
+  faithful English says the woman claimed olives, where the lemma (*cellis vinariis et oleariis plenis*) and ⟦s5⟧ (*cellae autem vinariae
+  atque oleariae*) put the case on the oil cellars. Faithful "the wine cellars and olives, full" kept, gloss beside it.
+- **1075B, 0010 ⟦p7⟧ ⟦s32⟧ `[cj: *abjunctis*; read *adjunctis*, "adjuncts"]`.** *ab affectis scilicet ab abjunctis*: our p545 at 600 dpi
+  prints *ab ab-|junctis* (hyphen at the line end), w2 p531 the same; = TEI. *abjunctis* (from *abjungere*, to unyoke) is a real word whose
+  faithful English, "from things unyoked", names the opposite of the place being argued (⟦s31⟧ *ab adjunctis*, ⟦s33⟧ *ex adjunctis
+  adjuncta*). Faithful English kept, gloss beside it. (Not a line-break artefact: the break falls after *ab-*, and both letters read *b*.)
+
+### Printing differences and plate marks (E11; no marker, no patch)
+- **1070B 0009 ⟦p4⟧ ⟦s18⟧** *ut dictum est; an*: ours a semicolon, w2 p528 a comma (= TEI). English as the TEI.
+- Worn sorts, TEI sound: p542 1069D *eum* (cum), 1069B lemma *aulem* (autem); p543 1071D *cam* (eam), *subjectuur* (subjectum).
+
+### Sense, as printed (no marker)
+- **1068D 0009 ⟦p1⟧ ⟦s2⟧ / ⟦p2⟧ ⟦s4⟧** *haec verborum conjugatio συζυγία dicitur*: the Greek kept in Greek, nothing glossed (Boethius glosses
+  it himself in ⟦p2⟧ ⟦s4⟧). ⟦p2⟧ ⟦s3⟧ *justitia, justus, juste, justum*: "justice, just, justly, just" (English cannot tell *justus* from
+  *justum*; stint 4 precedent).
+- **0009 ⟦p1⟧ / ⟦p2⟧** *compascuus (ager); compascuum; compascere*: "(the field) of common pasture; common pasture; to pasture in common".
+  The conjugate tie is the *compasc-* stem; the English keeps "common pasture" / "pasture in common" so the kinship stays visible.
+- **0009 ⟦p3⟧** lemma *non potest ea pecunia … non esse legata*: the double negative carried, "cannot not have been bequeathed".
+- **0009 ⟦p4⟧ ⟦s6⟧** the anchor [1069D] falls inside ⟦s6⟧ before *Ubicunque* (no stamp of its own); kept there.
+- **0009 ⟦p6⟧ ⟦s10⟧** *mater vero familias esse non poterat*: Migne prints *mater … familias* split by *vero*; the English cannot split
+  "mother of the family", rendered whole. *nisi quae convenisset* "except one who had come".
+- **0009 ⟦p6⟧ ⟦s18⟧** *Quidam igitur extremo judicio omne Fabiae uxori legavit argentum, si quidem …, quaeritur an …*: two main clauses
+  run together (anacoluthon) as printed; *extremo judicio* "by his last judgement" (the will; literal kept).
+- **0009 ⟦p6⟧ ⟦s26⟧** *Omnis enim species ad suum genus refertur, id est forma*: *id est forma* glosses *species*; placed beside it in the
+  English ("every species, that is, form, is referred to its genus").
+- **0009 ⟦p6⟧ ⟦s25⟧** *species uxoris, ea scilicet quae in manum non convenit quae ad eam affecta est*: two relatives unjoined, as printed.
+- **1072B 0010 ⟦p1⟧ ⟦s7⟧** *Similes est enim servi ususfructus legatio*: plural *similes* with singular *est* and *legatio*, both printings
+  (our p543, w2 p529), = TEI. "is like" has no number exponent (Pattern 9); logged, no marker.
+- **0010 ⟦p1⟧ ⟦s1⟧** *aedes … hae coeperunt*: *aedes* "house" (§0), so the plural pronoun and verbs go singular in English ("this began").
+- **1072D 0010 ⟦p2⟧ ⟦s3⟧ / ⟦p3⟧ ⟦s7⟧** *in arca ne positum sit argentum, an …*: the plate sets the enclitic *-ne* as a separate word
+  (*arca ne*) in the lemma and the prose, both printings; it is the interrogative of the double question, rendered "whether … or …". Not
+  a negative; no marker.
+- **1073B 0010 ⟦p3⟧ ⟦s12⟧** *ab eo quod in arca positum est plurimum differet*: future *differet* in both printings (our p544, w2 p530),
+  where ⟦s7⟧ has *differt*. A real form that asserts nothing false; rendered "will differ very greatly". Logged.
+- **0010 ⟦p4⟧** lemma *cui vir bonorum suorum ususfructus legavit*: nominative *ususfructus* as object of *legavit*; no English exponent
+  ("bequeathed the usufruct of his goods"). Logged.
+- **0010 ⟦p5⟧ ⟦s8⟧** *non id quod sunt … sed hoc ipsum quod contraria sunt, in contrariis esse dicuntur*: accusatives of respect rendered
+  "not by that which they are … but by this very thing, that they are contraries".
+- **0010 ⟦p7⟧ ⟦s2⟧** *haec vel antecedere rem volunt, ut amor saepe concubitum*: *volunt* "wish" literal ("either wish to precede the
+  thing"); the ellipsis of the example filled with the clause's own verb ("as love often precedes lying together"), nothing else.
+- **0010 ⟦p7⟧ ⟦s4⟧, ⟦s7⟧** *potitus est*, *concubuisse*: no object printed; none supplied ("has … obtained", "has lain together").
+- **0010 ⟦p7⟧ ⟦s7⟧** *ex vicinis vicina colligimus*: draws a conclusion → "we infer" (§0 ruling).
+- **0010 ⟦p7⟧ ⟦s8⟧** *haec similitudo est* "this is the likeness" (*similitudo* §0, here the illustrating example; kept).
+- **0010 ⟦p7⟧ ⟦s21⟧** *Quid enim officere potest, ne … possessio deferatur?*: *officere … ne* (hindering) rendered with its negative
+  carried, "what can stand in the way, that possession should not be conferred …?". Polarity-adjacent: for the blind read.
+- **0010 ⟦p7⟧ ⟦s25⟧** *Proxima namque est rei de qua quaeritur, quod ejus est consequens*: feminine *proxima* with no feminine noun;
+  rendered impersonally, "For next to the thing … is what is its consequent". ⟦s27⟧ *Quam rem consequitur ut …* "Upon which thing it follows
+  that …".
+- **0010 ⟦p7⟧ ⟦s32⟧** *de mulieris nunquam diminutae tabulis*: *capite* absent here (present in ⟦s18⟧, ⟦s20⟧, ⟦s26⟧); rendered as printed,
+  "of a woman never diminished".
+- **0010 ⟦p8⟧** lemma *et si mulier nuntium remisit*: "even if the woman sent back notice" (*nuntium remittere*, the notice of divorce; no
+  note).
+
+### Glossary additions (stint 5; §0 kept)
+| Latin | English | first / note |
+|---|---|---|
+| *conjugatio; συζυγία; inflectere; varie commutari* | conjugation; συζυγία (Greek kept); to inflect; to be varied in different ways | 1068C |
+| *compascuus (ager); compascuum; compascere; jus compascendi* | (field) of common pasture; common pasture; to pasture in common; right of pasturing in common | 1068D |
+| *argentum; pecunia; pecunia numerata; signatum / non signatum* | silver; money; counted money; stamped / not stamped | 1069B, 1073A |
+| *legare; legatum; legatio (ususfructus); legans; testator* | to bequeath; legacy / bequeathed; bequest (of usufruct); the bequeather; the testator | 1069B (§0 *legare, legatum*) |
+| *extremum judicium; supremae voluntatis arbitrium* | last judgement; the decision of his last will | 1071B, 1073C (§0 *suprema voluntas* "last will") |
+| *sejungere; separare; dispartiri; deducere; contrahi* | to disjoin; to separate; to be parted; to lead down; to be contracted | 1069B–1070D (*sejungere* as 0004–0006) |
+| *uxor; vir; materfamilias (mater … familias); paterfamilias* | wife; husband / man; mother of the family; father of the family | 1069D. English, not Latin italic: the phrase is literal English and the argument turns on it as a species of *uxor* |
+| *in manum convenire; in manum conventio* | to come into the hand (of a husband); the coming into the hand | 1070C |
+| *usus; farreatio; confarreatio; coemptio; in coemendo; nuptiae* | use; farreation; confarreation; coemption; *in coemendo* "in the coemption"; nuptials | 1071A–B. *usus* the mode of marriage "use"; the same word against *abusus* (1073C) also "use" |
+| *pontifex; solemnitas; Ulpianus, Instituta* | pontiff; solemnity; Ulpian, *Institutes* | 1071B |
+| *ususfructus; usus / abusus; uti / abuti* | usufruct (§0); use / abuse; to use / to abuse | 1071D, 1073C |
+| *aedes; exesus; vitium facere; ruina; corruere; restituere; reficere; deperire; damna compensare* | house (§0); eaten away; to make a fault; ruin; to fall (down); to restore; to rebuild; to perish; to make good the damages | 1071D–1072A |
+| *haeres; restitutio* | heir (§0); restoration | 1072A |
+| *nomina (in nominibus esse / debere); tabulae (in tabulis debere); arca* | book-entries (to be / be owed in book-entries); tablets (be owed in the tablets); chest | 1072C. One rendering of *tabulae* for the account and the will (1074A *secundum tabulas* "according to the tablets") |
+| *mutuum dare; debitor; creditor* | to give as a loan; debtor; creditor | 1073A |
+| *bona; penus; cellae vinariae / oleariae; vinum; oleum* | goods; store; wine cellars / oil cellars; wine; oil | 1073B–D |
+| *edictum praetoris; possessio (bonorum) secundum tabulas; possessionis concessio; deferre; permittere* | the edict of the praetor; possession (of goods) according to the tablets; granting of possession; to confer; to permit | 1074A |
+| *capite (se) diminuere; capite diminutus; capitis diminutio maxima / media / minima* | to diminish (oneself) in head; diminished in head; diminution of head (§0), greatest / middle / least | 1074A, 1074C |
+| *libertas; civitas; deportatio; in Latinas colonias transmigratio; adoptatio; status prior* | liberty; citizenship; deportation; migration into Latin colonies; adoption; prior state | 1074C (§0 *status* "state") |
+| *tutela; tutor; tutoris auctoritas; dominus* | tutelage (§0); tutor; the authority of a tutor; master | 1074C–D |
+| *servi; exsules; pueruli; pueri* | slaves; exiles; little boys; boys | 1074A |
+| *proximus; finitimus; vicinus; consecutio* | next; neighbouring (stint 4); neighbouring / neighbours; consequence | 1074A–B, 1075B |
+| *divortium; nuntium remittere; liberi* | divorce; to send back notice; children | 1075C |
+| *perpendere* | to weigh | 1072C, 1075B |
+
+**placitum sites:** none in 0009–0010 (none in the work, §0).
+
+### Polarity read (own, stint 5)
+Every *non / nec / neque / nisi / ne / nullus / nihil / nunquam / minime* in 0009–0010 checked against the English: 0009 ⟦p3⟧ lemma *non
+potest … non esse legata … nunquam sejungitur* ("cannot not have been bequeathed … never disjoined"); ⟦p4⟧ ⟦s4⟧ *nullo modo*; ⟦s6⟧ *non
+relinquat*; ⟦s8⟧ *nullo modo*; ⟦s14⟧ *non relinquit*; ⟦s15⟧ *nihil … non … sed*; ⟦s16⟧ *nulla*; ⟦p5⟧ lemma *non convenerat, nihil … non
+videtur*; ⟦p6⟧ ⟦s3⟧ *non posse … non possit*; ⟦s5⟧ *non utique … nisi tantum* "by no means … but only"; ⟦s10⟧ *non poterat, nisi*; ⟦s12⟧
+*minime* "by no means"; ⟦s21⟧ *non convenit, nec … non fuit*; ⟦s22⟧ *non convenit … non videtur*; ⟦s25⟧ *non convenit*; ⟦s27⟧ *non
+convenire*; ⟦p7⟧ lemma *non debet, nec … non magis quam*. 0010 ⟦p1⟧ ⟦s6⟧ *non cogitur … ne nunc quidem*; ⟦s8⟧ *non restitui … non refici*;
+⟦s13⟧ *non cogitur*; ⟦p2⟧ lemma *Non si … idcirco* "Not, if …, have … therefore"; ⟦p3⟧ ⟦s1⟧ *non videtur*; ⟦s6⟧ *non potest*; ⟦s8⟧ *non est
+… non cogitur … sed*; ⟦s9⟧ *non sunt … sed*; ⟦s10⟧ *vel non positae, sed non modis omnibus … ne quis non … sed*; ⟦s11⟧ *non … sed*; ⟦s12⟧
+*non potest*; ⟦s17⟧ *non posse*; ⟦p4⟧ lemma *Non debet … non abusus*; ⟦p5⟧ ⟦s1⟧ *non potest*; ⟦s2⟧ *nullo modo*; ⟦s5⟧ *non potest … sed
+potius*; ⟦s6⟧ *non potuit … non potest*; ⟦s7⟧ *non ita … sed*; ⟦s8⟧ *non id … sed … non secundum … sed*; ⟦s9⟧ *non convenire*; ⟦p6⟧ lemma
+*nunquam … non videtur*; ⟦p7⟧ ⟦s4⟧ *neque … non amavit*; ⟦s5⟧ *Nec … non timens*; ⟦s6⟧ *Nec … non iratus*; ⟦s7⟧ *non quod … sed*; ⟦s13⟧
+*nec … nec*; ⟦s16⟧ *nunquam … minime*; ⟦s18⟧, ⟦s20⟧ *nunquam … nihil causae … cur non*; ⟦s21⟧ *ne … nunquam* (flagged above); ⟦s22⟧ *non
+fuit*; ⟦s24⟧ *non esset … minime*; ⟦s26⟧ *nunquam*; ⟦s27⟧ *non oportet, ne … quidem*; ⟦s28⟧ *Nec … sed*; ⟦s29⟧ *non vero*; ⟦s32⟧ *nunquam*;
+⟦p8⟧ lemma *nihil oportet*. All carried; no litotes resolved.
+
+### Owed to stint 6
+- **Page split at the boundary:** p545 below the 1075C lemma (*Antecedentia sunt*, chunk 0011, and the whole right column 1076) is NOT
+  collated; stint 6 collates it (p545 foot already viewed: no notes).
+- For the blind read: 0010 ⟦p7⟧ ⟦s21⟧ *officere … ne* (polarity-adjacent); 0010 ⟦p2⟧ ⟦s2⟧ lemma *Non si … idcirco* word order.

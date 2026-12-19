@@ -1,0 +1,61 @@
+{
+ "_note": "Stint-scoped plate-read record, C12e (stint 5) for 7778, 2026-12-19. MERGE INTO data/plate-reads.json under works.7778 (stint 6 writes data/briefs/7778-PLATE-READS-f.json). p541 below 1068C (owed from stint 4: the lemma 'Conjugata dicuntur' and 'Diffinitio conjugatorum ...', Greek συζυγία x3), pp. 542, 543, 544 whole, and p545 left column down to the end of the lemma '... nihil oportet.' (1075C) collated WORD BY WORD at 300 dpi against src/latin/7778 chunks 0009-0010 (600 dpi at the Greek and at 1075B); corners read; every foot of page viewed whole (no notes); variant and defect sites re-read on the second printing (w2 p527 = 1067/1068, p528 = 1069/1070, p529 = 1071/1072, p530 = 1073/1074, p531 = 1075/1076). p545 below 1075C (left column 'Antecedentia sunt' onward and the whole right column, chunk 0011) viewed for notes only, NOT collated: stint 6 collates it.",
+ "7778": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 15)/2 (confirmed at the corners pp. 541-545)",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf; PDF page = (column - 13)/2 (confirmed at the corners w2 pp. 527-531)",
+  "reads": [
+   {
+    "page": "p541",
+    "from": "1068C",
+    "to": "1068D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1067 / 1068",
+    "found": "owed from stint 4: right column below 'subjungam.' collated word by word against chunk 0009: lemma 'Conjugata dicuntur ... jus est compascere.' italic, indented, own paragraph ('conjugati◌' broken final o; D band mark at 'hujusmodi'), then 'Diffinitio conjugatorum ... in varias' (roman, indented) = TEI throughout. Greek at 600 dpi: lemma συζυγια (our copy shows no accent: worn), body συζυγία twice (second with a speck over the sigma); w2 p527 prints συζυγία with the acute in all three; TEI συζυγία x3 agrees; no patch. Foot of page empty (as stint 4)"
+   },
+   {
+    "page": "p542",
+    "from": "1069A",
+    "to": "1070D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1069 / 1070",
+    "found": "both columns collated word by word against chunk 0009. TEI faults (both printings, w2 p528): 1069D TEI 'mulien' / plate 'testamento mulieri'; 1070D TEI 'contrabitur' / plate 'in quamdam contrahitur portionem' (PENDING patches). Otherwise = TEI, incl. lemma 'A genere sic ducitur ... legata igitur videtur.' (1069B, italic, own paragraph; 'autem' worn) and lemma 'A forma generis ... legatum ei non videtur.' (1070C, italic, own paragraph); Cicero quoted in the prose 1070B-C 'Forma enim a genere ...' roman. Worn sorts, TEI sound: 1069D 'eum' for cum. Punctuation: 1070B 'ut dictum est;' (ours) / ',' (w2, TEI). Running head IN TOPICA CICERONIS COMMENTARIA. LIB. II.; no figures; foot: a faint broken rule and a blot under the left column, no note"
+   },
+   {
+    "page": "p543",
+    "from": "1071A",
+    "to": "1072D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1071 / 1072",
+    "found": "both columns collated word by word against chunks 0009-0010; = TEI throughout, incl. lemma 'A similitudine ... deperisset.' italic, own paragraph across the column turn (1071D-1072A), lemma 'A differentia. Non si uxori ... an in tabulis debeatur.' (1072C-D, italic, own paragraph), 'in arca ne' set as two words in the lemma and in the prose (w2 the same). Real-word reading in both printings (w2 p529): 1072B 'Similes est enim servi ususfructus legatio' (logged, no English exponent). Worn: 1071D 'cam' (eam), 'subjectuur'. Running head AN. MANL. SEV. BOETII; no figures; foot: a short rule under the right column, no note"
+   },
+   {
+    "page": "p544",
+    "from": "1073A",
+    "to": "1074D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1073 / 1074",
+    "found": "both columns collated word by word against chunk 0010. TEI fault (both printings, w2 p530): 1074D TEI 'confeceret' / plate 'testamentum confecerat' (PENDING patch). Real-word readings in both printings (w2 p530): 1073B 'plurimum differet' (logged); 1073C 'cellas vinarias oleasque plenas' ([cj:] oleariasque). Otherwise = TEI, incl. lemma 'Ex contrario autem sic ... contraria.' (1073B-C) and lemma 'Ab adjunctis ... ex edicto dari.' (1074A), both italic, own paragraphs; 1073D 'definitio' spelled with e (TEI the same). Running head LIB. II.; no figures; no foot notes"
+   },
+   {
+    "page": "p545",
+    "from": "1075A",
+    "to": "1075C",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1075 / 1076",
+    "found": "left column from the top down to the end of the lemma 'Ab antecedentibus autem ... nihil oportet.' (1075B-C, italic, own paragraph) collated word by word against chunk 0010; = TEI, incl. 1075B 'ab affectis scilicet ab ab-|junctis' (600 dpi; w2 p531 the same, 'ab ab-|junctis') ([cj:] adjunctis). Below 1075C ('Antecedentia sunt', chunk 0011) and the whole right column viewed for notes only, collation owed to stint 6. Running head AN. MANL. SEV. BOETII; no figures; no foot notes (whole page foot viewed)"
+   }
+  ]
+ }
+}

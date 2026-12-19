@@ -8,6 +8,7 @@ Wilson 2026-12-19: "Opus go" (≈6–6.5M). Brief `data/briefs/BOETHIUS-C12-BRIE
 | 2 | 0002–0003 (1048A–1054B) | 2,614 | cj 1049B *prohibetur*→*perhibetur* | 0 notes pp.531–534; 2 pending patches (1048D *explicandis*→*explicandi*; 1050A *Ili*→*Hi*); E11 1049B *ipse/ipso*, *utrumne/utrumque*; 1053D *maxime* = e/ae spelling; 17 glossary rows (propositio major/minor "greater/lesser"; differentia divisibilis "divisive"); p534 below 1054B owed to 0004 |
 | 3 | 0004–0005 (1054B–1060B) | 2,715 | none | 0 notes pp.534–537; 0 pending patches; E11 1059D *Diffinio/Diffinitio*; lemmata italic, indented, own paragraph (Cicero inside prose stays roman); 16 glossary rows (haerere/inhaerere/adhaerere; tractare "handle"); p537 below 1060B owed to 0006 |
 | 4 | 0006–0008 (1060B–1068C) | 3,650 | cj 1063A *nomina*→*nominis*; cj 1063C *mentientes*→*metientes*; cj 1068A *nos*→*eos*; d 1068C *ad … ad* | 0 notes pp.537–541; 0 patches; LIBER SECUNDUS head "BOOK TWO."; E11 1068C *affecta/effecta*, *vel quae sit/vel sit*; 27 glossary rows (lex Aeliasanctia as printed; *assiduus/as/aes* kept Latin; *finitimus* "neighbouring", departs from tier, reason in cruces); p541 below 1068C owed to 0009 |
+| 5 | 0009–0010 (1068C–1075C) | 2,961 | cj 1073C *oleasque*→*oleariasque*; cj 1075B *abjunctis*→*adjunctis* | 0 notes pp.541–545; συζυγία ×3 read 600 dpi (accent worn on ours, w2 acute); 3 pending patches (1069D *mulien*; 1070D *contrabitur*; 1074D *confeceret*); 23 glossary rows (Roman-law: in manum convenire, farreatio/coemptio, capite diminutus, tabulae "tablets", nomina "book-entries"); p545 below 1075C owed to 0011 |
 
 ## Orchestrator rulings
 - 2026-12-19 1042C *eges* patch: leave pending; fold after the stints (chunks edited in place, stamps unchanged), as C11.
@@ -17,8 +18,9 @@ Wilson 2026-12-19: "Opus go" (≈6–6.5M). Brief `data/briefs/BOETHIUS-C12-BRIE
 - ~~p531 below 1048B: collate with chunk 0002~~ done, stint 2.
 - ~~p534 below the 1054B lemma~~ done, stint 3.
 - ~~p537 below the 1060B lemma~~ done, stint 4.
-- p541 below 1068C (*Conjugata dicuntur*, συζυγία ×3): collate with chunk 0009 (foot checked zero).
-- For the blind read: 1066B ⟦s41⟧ (polarity question, nothing fired); 1064A ⟦s26⟧ *hanc intulit conclusionem*.
+- ~~p541 below 1068C~~ done, stint 5.
+- p545 below the 1075C lemma + col. 1076: collate with chunk 0011 (foot checked zero).
+- For the blind read: 1066B ⟦s41⟧ (polarity question, nothing fired); 1064A ⟦s26⟧ *hanc intulit conclusionem*; 0010 ⟦p7⟧⟦s21⟧ *Quid enim officere potest, ne …*; 0010 ⟦p2⟧⟦s2⟧ lemma *Non si … idcirco*.
 - [nt:] for asterisk notes at 1096B (0016), 1119B (0023), 1169D (0040).
 - Greek accents at 150 dpi only: 1108D/1109B σχήματα, 1112B συζυγίαν, 1115D ἐπαγωγὴ: re-read at 300+.
 
