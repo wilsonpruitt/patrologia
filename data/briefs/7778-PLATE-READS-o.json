@@ -1,0 +1,61 @@
+{
+ "_note": "Stint-scoped plate-read record, C12o (stint 15) for 7778, 2026-12-19. MERGE INTO data/plate-reads.json under works.7778 (stint 16 writes data/briefs/7778-PLATE-READS-p.json). p576 below the 1137B lemma (left column 'Eum locum qui ex antecedentibus ...' to the foot, and the whole right column 1138; owed from stint 14), pp. 577, 578, 579 whole, and p580 left column down to '... videntur adjecti.' (1145B), collated against src/latin/7778 chunks 0030-0032 at 300 dpi (600 dpi at 1139B 'deneganda est Dicam' and 1145A 'consequitur ut'); corners read; every foot of page viewed whole. Variant and defect sites re-read on the second printing (w2 p562 = 1137/1138, p563 = 1139/1140, p564 = 1141/1142, p565 = 1143/1144, p566 = 1145/1146; map (col - 13)/2 holds). p580 below 1145B (the italic lemma 'Proximus est locus rerum efficientium ...' and the commentary to the foot of the left column, and the whole right column 1146, chunk 0033) viewed for notes only (none), NOT collated: stint 16 collates it.",
+ "7778": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 15)/2 (confirmed at the corners pp. 576-580)",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf; PDF page = (column - 13)/2 (confirmed at the corners w2 p562 = 1137/1138, p563 = 1139/1140, p564 = 1141/1142, p565 = 1143/1144, p566 = 1145)",
+  "reads": [
+   {
+    "page": "p576",
+    "from": "1137B",
+    "to": "1138D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1137 / 1138 (running head IN TOPICA CICERONIS COMMENTARIA. LIB. V.)",
+    "found": "owed from stint 14: left column below the 1137B lemma ('Eum locum qui ex antecedentibus', indented roman paragraph) and the whole right column 1138 collated against chunk 0030 s1-s19; = TEI word for word (worn sorts only: 'consecut one', 'posili', 'p cunia', TEI sound). Cicero's 'Nam quid interest ... probes?' (1138A-B) roman inside the prose. Gutter letters C, D (left), A-D (right) where the TEI anchors them (within the line). Foot viewed whole: empty. No figures"
+   },
+   {
+    "page": "p577",
+    "from": "1139A",
+    "to": "1140D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1139 (worn) / 1140 (running head AN. MANL. SEV. BOETII)",
+    "found": "both columns collated against chunk 0030 s19-s48; = TEI word for word, including 1140A 'id quod assumendum; est posterius' (semicolon, w2 p563 the same), 1140B 'pecunia enumerata' (w2 the same), 1139C 'utraeque.in' (point printed), 1140C 'casualem conjunctionem' and 1140D 'nulla aeque ut sit conjunctio' (w2 p563 both the same; *si* and *et* italic, 'sit' roman) -> two [cj:]. 1139B 'deneganda est Dicam igitur': ours prints no point after 'est' (600 dpi: space, no point), w2 p563 'deneganda est. Dicam' -> E11 PENDING punctuation patch toward w2. Gutter letters A-D both columns where the TEI anchors them (within the line). Foot viewed whole: empty. No figures"
+   },
+   {
+    "page": "p578",
+    "from": "1141A",
+    "to": "1142D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1141 / 1142 (running head IN TOPICA CICERONIS COMMENTARIA. LIB. V.)",
+    "found": "left column to 'dinumerat hoc modo:' collated against chunk 0030 s48-s54 (1141A 'enumerationem proponere', w2 p564 the same); Cicero's lemma 'Appellant autem dialectici ... ad hanc institutionem necessariae.' (1141B-1142A, italic, indented, own paragraph) against chunk 0031; right column from 'Etsi multipliciter' (roman, indented) against chunk 0032 s1-s9. TEI fault: 1141B/C the plate prints 'conclusionem argu-|menti, in qua' (both printings, w2 p564), the TEI 'argumenti, <pb 1141C> menti, in qua' (a doubled syllable at the line break) -> PENDING patch. 1141D lemma 'hoc autem non, igitur illud' (both printings) where the fourth mode wants 'hoc autem, non igitur illud' (Boethius's own 1144C) -> [cj:]. Gutter letters A-D both columns where the TEI anchors them. Foot viewed whole: empty. No figures"
+   },
+   {
+    "page": "p579",
+    "from": "1143A",
+    "to": "1144D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1143 / 1144 (running head AN. MANL. SEV. BOETII)",
+    "found": "both columns collated against chunk 0032 s9-s45; = TEI word for word, including 1143B 'Quae duae negationes uni affirmationi partes sunt' (w2 p565 the same; logged, no marker). Gutter letters A-D both columns where the TEI anchors them. Foot viewed whole: empty. No figures"
+   },
+   {
+    "page": "p580",
+    "from": "1145A",
+    "to": "1145B",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1145 / 1146 (running head IN TOPICA CICERONIS COMMENTARIA. LIB. V.)",
+    "found": "left column from the top down to '... videntur adjecti.' (1145B) collated against chunk 0032 s45-s53; = TEI word for word except 1145A 'non consequitur ut sit nigrum': no point after 'consequitur' in either printing (ours 600 dpi, w2 p566) where the TEI has 'consequitur. ut' -> PENDING punctuation patch. 1145A 'nox non autem est' (w2 the same) as printed. Below 1145B (italic lemma 'Proximus est locus rerum efficientium', chunk 0033) and the right column 1146 NOT collated (stint 16). Foot viewed whole: empty. No figures"
+   }
+  ]
+ }
+}

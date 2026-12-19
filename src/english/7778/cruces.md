@@ -2419,3 +2419,261 @@ est numerata pecunia*. All carried; no litotes resolved. One printed reversal fi
 - Cited single words (⟦s13⟧–⟦s15⟧ "day", "clear", "is") put in quotation marks, whole example propositions left without (§1): confirm, or
   name the convention.
 - *tollere* "do away with" (one site, 1133D) departs from 7788's "take away", because this work's *demere* holds "take away" (stint 12): confirm.
+
+## Stint 15 (chunks 0030–0032, 1137B–1145B, 3,515 Latin words; p576 below 1137B–p580 left column to 1145B collated word by word)
+
+### Collation result
+p576 below the 1137B lemma (owed from stint 14: left column *Eum locum qui ex antecedentibus …* to the foot, and the whole right column 1138),
+pp. 577, 578, 579 whole, and p580 left column down to *… videntur adjecti.* (1145B), read at 300 dpi against the chunk text (600 dpi at 1139B
+and 1145A), corners first (1137/1138, 1139/1140, 1141/1142, 1143/1144, 1145/1146; running heads LIB. V. / AN. MANL. SEV. BOETII). Column marks
+A–D all where the TEI anchors them (within the printed line every time). No figures. **No foot notes on any of the five pages** (each foot
+viewed whole). No Greek in the range. Three TEI faults → PENDING patches (below); three `[cj:]`; otherwise the TEI is the plate word for word.
+Every variant and defect site re-read on the second printing (w2 p562 = 1137/1138, p563 = 1139/1140, p564 = 1141/1142, p565 = 1143/1144,
+p566 = 1145/1146; map (col − 13)/2 holds).
+Setting: chunk 0030 is one printed paragraph, roman, indented (*Eum locum*), 1137B–1141B, ending *… dinumerat hoc modo:*; chunk 0031 is
+Cicero's lemma *Appellant autem dialectici … ad hanc institutionem necessariae.* (1141B–1142A), italic, indented, its own paragraph: kept
+wholly italic; chunk 0032 is one printed paragraph, roman, indented (*Etsi multipliciter*), 1142A–1145B. Cicero quoted inside the prose
+(1138A–B *Nam quid interest … probes?*; 1142C *cum id quod annexum est negaris …*; 1144C–D *Reliqui … modi plures sunt*, *Deinde … addunt
+conjunctionum negantiam*; 1145B *Ex his igitur … modis*) is ROMAN on the plate and roman in the English. The plate sets the cited conjunctions
+*si* and *et* (1140C–D) in italic; the English puts them in quotation marks ("if", "and") under the ruling for cited single words.
+
+### PENDING TEI patches (stint 15; the English renders the plate / the construing printing; no marker)
+- **1139B** (0030 ⟦s23⟧) *deneganda est Dicam igitur* → *deneganda est. Dicam igitur*. Our p577 (600 dpi) sets a space and no point after
+  *est* before the capital *Dicam* (= TEI); w2 p563 prints the point. E11 toward the construing printing (the capital opens a new sentence);
+  the English has the stop ("it must be denied utterly. I shall say, then:"). Proposed patch:
+  `{"col":"1139B","find":"deneganda est Dicam igitur","replace":"deneganda est. Dicam igitur"}`.
+- **1141C** (0031 ⟦s1⟧, lemma) *conclusionem argumenti, [1141C] menti, in qua* → *conclusionem argumenti, [1141C] in qua*. Both printings
+  print *argu-|menti, in qua* (one word across the line break: our p578, w2 p564); the TEI carries the word whole AND the second line's
+  *menti,* again (a doubled syllable of the digitization, the hyphen-break class). The anchor stays where it is (the gutter C stands on the line
+  *menti, in qua cum primum assumpseris*). English renders the plate, "that conclusion of the argument, [1141C] in which". Proposed patch:
+  `{"col":"1141C","find":"argumenti,\n<pb n=\"1141C\"/>\nmenti, in qua","replace":"argumenti,\n<pb n=\"1141C\"/>\nin qua"}` (unique in the TEI).
+- **1145A** (0032 ⟦s47⟧) *non consequitur. ut sit nigrum* → *non consequitur ut sit nigrum*. Neither printing prints a point after
+  *consequitur* (our p580 at 600 dpi, w2 p566); the TEI's point is the digitization's. English "it does not follow that it is black". Proposed
+  patch: `{"col":"1145A","find":"non consequitur. ut sit nigrum","replace":"non consequitur ut sit nigrum"}`.
+
+### Markers
+- **1141D, 0031 ⟦s8⟧ (lemma) `[cj: *hoc autem non, igitur illud*; read *hoc autem, non igitur illud*, "but this, therefore not that"]`.**
+  Cicero's lemma gives the fourth mode as *aut hoc, aut illud, hoc autem non, igitur illud*: both printings (our p578, w2 p564), = TEI. The
+  words are in the fourth mode's order; the comma stands after *non*, which makes the line read as the FIFTH mode (but this not, therefore
+  that), the mode the lemma gives next (⟦s9⟧ *non autem hoc, illud igitur*) and calls the later of the two (⟦s10⟧ *prior quartus, posterior
+  quintus*). Boethius's own quotation settles it: 1144C (0032 ⟦s37⟧) *aut hoc, aut illud, hoc autem, non igitur illud, qui est quartus
+  modus*, and his day/night instance *Dies autem est, non igitur nox est*. A printed reversal of a mode (tier ruling (1); E13: the author's own
+  text settles it); faithful English "but this not, therefore that" kept, gloss beside it. The marker stands outside the lemma's italic run
+  (the run closed and reopened around it). For the blind read.
+- **1140C, 0030 ⟦s42⟧ `[cj: *casualem*; read *causalem*, "causal"]`.** *Sed nos idcirco casualem conjunctionem apposuimus eam quae est si*:
+  both printings (our p577, w2 p563), = TEI. *casualis* is a real word ("of case", the grammarians' term for what belongs to the cases of a
+  noun), and "the casual conjunction" tells the English reader that *si* is accidental; the grammarians' class of *si* is the causal
+  conjunctions (*causales: si, etsi, …*), one transposed letter away. Faithful English kept, gloss beside it. For the blind read (the conjecture
+  rests on the grammatical tradition, not on this work's own text).
+- **1140D, 0030 ⟦s44⟧ `[cj: *sit*; read *si*, "if"]`.** *Connexum vero nulla aeque ut sit conjunctio posset ostendere, quanquam idem efficiat
+  et copulativa conjunctio*: both printings (our p577, w2 p563), = TEI. *ut sit* "as it is" is a real verb with no construction here; the
+  sentence compares *si* (named in ⟦s42⟧) with *et*, the copulative, and the plate itself sets the two cited conjunctions in italic while
+  *sit* is roman. Faithful English "could show the connected equally as it is" kept, gloss beside it (stint 1's 1041D and stint 11's 1113A
+  *si*/*sit* treatment, here the other way).
+
+### Printing differences and plate marks (E11; no marker, no patch)
+- **1141D lemma** w2 p564 *rethoribus*, ours *rhetoribus* (= TEI). Ours construes; nothing changes.
+- Worn sorts, TEI sound: p576 *consecut one*, *posili* (positi), *p cunia*; p577 *manero* (manere), *pecuni a'*, *Qĥoniam* (Quoniam); p578 *ex c u-*
+  (contrariis, line end); p579 *metu t* (metuit); p580 *posuci it* (posuerit, in chunk 0033's range).
+
+### Sense, as printed (no marker)
+- **0030 ⟦s1⟧** *intellectum quidem ejus considerationemque … unam esse* "its understanding indeed and its consideration … is one" (§0
+  *intellectus* "understanding"); *per argumentationis tractationem* "through the handling of the argumentation" (*tractatio* new row, on the
+  *tractare* "handle" stem, stint 3); *tripartito dividi* "is divided in three" (0029 *tripartito* "in three").
+- **0030 ⟦s3⟧** *exercitata intelligentia* "the intelligence, first exercised" (ORCHESTRATOR RULING *intelligentia* "intelligence"; likewise
+  ⟦s20⟧ *apertioris intelligentiae causa* "for the sake of a more open intelligence"); *sine magno negotio* "without great business" (§0
+  *negotium*). [1137C] falls inside *primo statim auditu [1137C] comprehendantur*: placed after "hearing".
+- **0030 ⟦s4⟧, ⟦s10⟧** *inferatur*, *intulimus* "may be brought in", "we have brought in" (stint 4 *inferre* "bring in"; kept apart from
+  *colligere* "infer"). *rata propositio* "this proposition be fixed" (stint 14 *ratus* "fixed"). *antecedit* "antecedes" / *praecedit*
+  "precedes" kept apart (stint 13).
+- **0030 ⟦s7⟧** the second-mode demonstration with its commas as printed (Pattern 8): "I shall say, but he is not an animal, it follows that he
+  is not even a man, but that is plainly false, …". *ne esse hominem quidem* "that he is not even a man".
+- **0030 ⟦s9⟧** *repugnat enim esse hominem et animal non esse* "for to be a man and not to be an animal is incompatible" (singular verb kept);
+  *conversus est* "has been converted".
+- **0030 ⟦s10⟧** *repugnantiam denegantes eorum quae sibi sunt consequentia* "denying utterly the incompatibility of those things which are
+  consequent to one another" (*consequentia* here the neuter plural participle, not the abstract "consequence").
+- **0030 ⟦s12⟧** *loci in consecutione, antecessione et repugnantia positi* "of the place placed in sequel, antecedence and incompatibility"
+  (ORCHESTRATOR RULING *consecutio* "sequel"); *reperiendi … argumenti simplicem esse intellectum, tractandi autem triplicem* "the
+  understanding is indeed simple for finding the argument, but for handling it threefold" (0029's lemma wording). Cicero's sentence after
+  *adjecit:* roman, unquoted, as the plate; *cum tibi sumpseris* thou (§1).
+- **0030 ⟦s13⟧** *eadem sententia in conclusione colligitur* "the same meaning is inferred in the conclusion" (*colligere* draws a
+  conclusion → "infer", §0; *sententia* logical "meaning", stint 2).
+- **0030 ⟦s14⟧** *tali ratione contexitur* "is woven together by such a method" (§0 *ratio* "method"); *totius argumentationis hic textus*
+  "the texture of the whole argumentation" (new row: *texere / contexere / textus*). [1138C] inside *numerataque argentum [1138C] est*:
+  placed after "silver".
+- **0030 ⟦s15⟧** *ad saepius praemissa … superius enodata* "to the things set forth more often before and unknotted above" (stint 10
+  *enodatio* "unknotting").
+- **0030 ⟦s16⟧–⟦s20⟧, ⟦s46⟧** the clause *cum (ei) sit argentum omne legatum* rendered "when all the silver has been bequeathed (to her)"
+  every time (one rendering for Boethius's added clause, whether it reads as concessive or causal); *Sed cum sit* ⟦s19⟧ "But since it is".
+- **0030 ⟦s17⟧, ⟦s18⟧, ⟦s22⟧, ⟦s24⟧, ⟦s26⟧** *auferre* of a part of the proposition "remove" (stint 14); ⟦s17⟧ *affirmatio namque tollit
+  negationem* "for an affirmation does away with a negation", ⟦s23⟧ *negatione tollamus* "we do away with … by a negation" (ORCHESTRATOR
+  RULING *tollere* "do away with"); *interimere* "destroy" (stint 14).
+- **0030 ⟦s22⟧** *utraeque ex affirmatione sunt constitutae* "both are established from affirmation" (the plural as printed).
+- **0030 ⟦s26⟧** *utraeque. in negatione sunt positae*: the point printed mid-sentence (our p577, = TEI) kept, "both. are placed in negation"
+  (Pattern 8; stint 4's 1061D precedent). *dicendum est argentum esse pecuniam numeratam* "it must be said that silver is counted money": the
+  accusative-and-infinitive does not fix which is subject; the English keeps the printed order, which inverts ⟦s16⟧'s *numeratam pecuniam
+  argentum non esse*. Logged for the blind read.
+- **0030 ⟦s28⟧** *inconveniens … subjecit exemplum* "set beneath … an unfitting example" (stint 9 *inconveniens* "unfitting").
+- **0030 ⟦s29⟧–⟦s36⟧** the connubium case in the wording of the lemma at 0011 ⟦p2⟧: *nuntium remisit* "sent back notice", *pro liberis manere
+  nihil oportet* "it is fitting that nothing remain for the children", *connubii jus* "the right of connubium" (stint 6). ⟦s29⟧ *quicum
+  connubii jus concessum non esset* "with whom the right of connubium had not been granted"; ⟦s31⟧ *nupta mulier praeter connubii jus* "the
+  woman married outside the right of connubium". **⟦s33⟧** *et id quod assumendum; est posterius*: both printings set the semicolon after
+  *assumendum* (our p577, w2 p563), = TEI; rendered with it, "and that which is to be assumed; is later" (Pattern 8). The worked argument
+  ⟦s33⟧–⟦s36⟧ checked step by step: the conditional puts the question first (something of the dowry must remain) and the connubium second;
+  the assumption denies the second; the conclusion destroys the first. Sound as printed.
+- **0030 ⟦s38⟧** *pecunia enumerata* both printings (our p577, w2 p563), = TEI, against *numerata* everywhere else: a real word ("money
+  counted out"), rendered as printed, "money counted out"; asserts nothing false.
+- **0030 ⟦s39⟧** *pugnat* "fights" (stint 7 *pugnare* "fight", kept apart from *repugnare*); *ad veritatem … reducitur* "is led back to truth".
+  The acc.-inf. clauses after *consequens erat:* and *dictumque est* keep their "that" ("that counted money too had been bequeathed").
+- **0030 ⟦s43⟧** *id ex consequenti connexo negatione addita fit repugnans* "it becomes incompatible from the connected consequent, a negation
+  having been added" (*consequens connexum* taken as one phrase).
+- **0030 ⟦s45⟧** *ex hoc quod paulo ante diximus; quod argumentum …* "from this which we said a little before; that the argument …" (the
+  semicolon as printed; the *quod* clause states what was said).
+- **0030 ⟦s48⟧** the stamp covers two printed sentences ([1141A] between *satis est.* and *Illud autem*; the plate's p578 opens with *Illud*
+  flush, a page turn, not a paragraph); kept. *minus callidus* "less shrewd".
+- **0030 ⟦s50⟧** *in conditione enumerationem proponere* "to propose an enumeration in a condition": both printings *enumerationem* (our p578,
+  w2 p564), = TEI. *enuntiationem* "enunciation" would be smoother, but with *eisdem partibus assumptis* an enumeration of parts construes;
+  no marker, for the blind read. *quoniam nunquam species a genere separatur* "since a species is never separated from its genus".
+- **0030 ⟦s51⟧** *Nam neque dies lucis, neque lux diei species, aut genus est* "For neither day of light, nor light of day, is a species, or a
+  genus" (the comma before *aut* kept).
+- **0030 ⟦s53⟧** *ex universalitatis speciei ac partis ratione* "from the account of the universality of species and of part" (genitives as
+  printed; *ratio* "account", §0).
+- **0031 (lemma)** *annexum* "annexed" (stint 14 *annectere*); *rhetorum ex contrariis conclusa* "those things of the rhetoricians concluded
+  from contraries"; *sententia* here Cicero's rhetorical "thought" (stint 10, the third sense), ⟦s2⟧ ×2 and ⟦s7⟧ *ex repugnantibus sententiis*
+  "from incompatible thoughts"; Boethius's own ⟦s13⟧ 0030, ⟦s22⟧/⟦s33⟧ 0032 *sententia* is the logical "meaning". *vestras … disputationes*
+  "your disputations" (plural: the jurists; Pattern 17). ⟦s3⟧–⟦s5⟧ the three enthymemes, Cicero's second singular → thou; *Bene quam meritam
+  esse dicis* with its printed capital. **⟦s7⟧** *Sed philosophorum magis, quibus cum oratoribus illa … communis conclusio, quae …* has no verb
+  in the relative clause; "is common" is the minimum English needs (stint 14 ⟦s22⟧ precedent), logged. ⟦s11⟧ *conjunctionem negativam* "a
+  negative conjunction"; ⟦s14⟧ *institutionem* "instruction" (7781/7788).
+- **0031 ⟦s12⟧ / 0032 ⟦s45⟧** the seventh mode as printed (*non et hoc et illud, non autem hoc, illud igitur*): sound only for disjoined
+  things lacking a middle, which Boethius says himself (0032 ⟦s46⟧–⟦s48⟧); no marker.
+- **0032 ⟦s1⟧** *mediocris lucem commentationis* "the light of a moderate commentation" (*commentatio* "commentation", kept apart from
+  *commentarius* "commentary", stint 8); *operae pretium* "worth the labour".
+- **0032 ⟦s2⟧, ⟦s38⟧** *quod dicit hoc, primum est, quod vero ait illud, secundum* "what he says, "this", is the first, and what he says,
+  "that", the second": the cited words in quotation marks (ruling). ⟦s38⟧ *et semper, quod ait Cicero; hoc ad praecedens spectat* "and always,
+  what Cicero says; "this" regards the preceding": the semicolon as printed (both printings) falls between *Cicero* and the cited *hoc*.
+- **0032 ⟦s4⟧** *connexis propositionibus textum* "woven of connected propositions"; *abnuatur* "is refused" (7788/stint 14 *abnuere*).
+- **0032 ⟦s6⟧** *quasi connexa propositione affirmativis partibus juncta* "as though with the connected proposition joined of affirmative parts"
+  (ablative absolute rendered with "with"); *universaliter autem rectius diceretur* "but it would be said more rightly universally".
+- **0032 ⟦s9⟧** *propter excellentiam speciemque inventionis* "on account of the excellence and beauty of the discovery": *species* here is
+  the outward look of the thing, not the logical species; rendered "beauty" (departure from §0 *species* "species" for this one site, by
+  sense; the logical rendering would assert something Boethius does not). *enthymema … est mentis conceptio* "a conception of the mind";
+  ⟦s16⟧ *brevis animi conceptio* "a brief conception of the mind" (*animus* "mind", as 0000). *inventio / inventa* "discovery / things
+  discovered" (§0). *ex contrariis colliguntur* "are inferred from contraries" (draws a conclusion, §0 "infer").
+- **0032 ⟦s10⟧** *Hunc versum poeta locutus est* "The poet spoke this verse": an example sentence, unquoted (§1).
+- **0032 ⟦s11⟧** *Paucos cives interficere metuis, ne respublica intereat nihil laboras* "Thou fearest to kill a few citizens, that the
+  commonwealth may not perish thou labourest not at all": active *interficere* as printed (⟦s14⟧ has the passive *interfici*, "be killed");
+  *ne* carried. Lentulus, Cethegus (established forms). ⟦s12⟧ *noluit interire paucos cives* "has been unwilling that a few citizens perish".
+- **0032 ⟦s15⟧** *Quae duae negationes uni affirmationi partes sunt* "Which two negations are parts to one affirmation": both printings *partes*
+  (our p579, w2 p565), = TEI. *pares* "equal" would give the plainer sense (two negations equal one affirmation; stint 14 ⟦s82⟧ *geminata
+  negatio … consimilis affirmationi*); *partes* construes thinly and asserts nothing false. No marker; for the blind read. *tantumdem valet*
+  "is worth just as much" (stint 4).
+- **0032 ⟦s18⟧** *haec … Ciceronis similitudo* "this likeness of Cicero's" (*similitudo* of an illustrating example, stint 5 ⟦s8⟧).
+- **0032 ⟦s19⟧, ⟦s22⟧** *verborum prolatio* "the proffering of the words" (stint 2 *prolatio*).
+- **0032 ⟦s25⟧** the sentence runs Cicero's second enthymeme into the first's question form (*quam nihil accusas, damnas, bene quam meritam
+  esse autumas, male mereri.*) as printed (both printings); rendered as printed. *autumare* "affirm" (stint 10). *detracta* "drawn off"
+  (stint 14 *detrahere*).
+- **0032 ⟦s26⟧** *collectio* of the enthymeme's syllogism "inference" (§0). **⟦s28⟧** *dempta negatione* "the negation having been taken away"
+  (stint 12 *demere*); *in interrogationem deductum* "led down into a question" (stint 5 *deducere*).
+- **0032 ⟦s34⟧** *male mereri de ea* "to deserve ill of her" (*mereri de* "deserve of", i.e. to treat); the Cicero lemma's bare *male mereri*
+  stays "to deserve ill". *in causa* "in the case" (§0 *causa* forensic "case").
+- **0032 ⟦s36⟧** *plures dixit* "he said "more"" (the cited word in quotation marks). [1144C] between *plures* and *dixit*: placed before
+  the cited word.
+- **0032 ⟦s43⟧** *Sed si ponamus esse album vel auferamus, non necesse erit non esse vel esse nigrum* "if we posit that it is white or remove
+  it, it will not be necessary that it is not, or is, black": the positing half is false logic (white excludes black), but nothing is
+  reversed on the plate (both printings); Boethius's claim rendered as printed. For the blind read (polarity-adjacent, no marker).
+- **0032 ⟦s44⟧** *addunt conjunctionum negantiam* "they add the negating of the conjunctions" (*negantia* on 7781's "negating"), against
+  the lemma's own *conjunctionem negativam* "a negative conjunction" (0031 ⟦s11⟧): Boethius's quotation differs from the lemma; both as
+  printed. *praedictus est* "has been said beforehand".
+- **0032 ⟦s45⟧** *nox non autem est* (word order as printed, both printings) "but it is not night".
+- **0032 ⟦s51⟧** *quilibet* "any … you please"; *persequi* "follow out" (stint 6).
+
+### Glossary additions (stint 15; §0 kept)
+| Latin | English | first / note |
+|---|---|---|
+| *tractatio* | handling | 1137B (on *tractare* "handle", stint 3; *tractatus* "treatment" kept apart) |
+| *texere; contexere; textus* | to weave; to weave together; texture | 1138B–C, 1142B, 1143A (stint 2 *contextio* "contexture") |
+| *annexum; annectere* | annexed; to annex (stint 14) | 1141B lemma, 1142B–C |
+| *conjunctio casualis* (printed) | casual conjunction (`[cj:]` *causalem* "causal") | 1140C |
+| *conjunctio negativa; conjunctionum negantia* | negative conjunction; the negating of the conjunctions | 1142A lemma, 1144D (7781 *negantia* "negating") |
+| *enthymema; mentis / animi conceptio; inventio; inventum* | enthymeme (§0); conception of the mind; discovery; thing discovered (§0) | 1141C lemma, 1142D–1143C |
+| *sententia* (Cicero's lemma, rhetorical) | thought | 1141C (stint 10's third sense); Boethius's logical *sententia* "meaning" (stint 2) at 1138B, 1143D, 1144B |
+| *commentatio* | commentation | 1142B (kept apart from *commentarius* "commentary", stint 8) |
+| *species* (= appearance, beauty) | beauty | 1143A only, by sense (see Sense) |
+| *autumare; male mereri (de); bene meritam esse* | to affirm (stint 10); to deserve ill (of); to have deserved well | 1141D lemma, 1143D–1144B |
+| *damnare; accusare; prodesse; obesse* | to condemn; to accuse; to profit; to harm | 1141D lemma |
+| *metuere; in metu ponere* | to fear; to place in fear | 1141D lemma |
+| *Homerus; poeta; Lentulus; Cethegus* | Homer; the poet; Lentulus; Cethegus | 1141C, 1143A |
+| *callidus* | shrewd | 1141A |
+| *universalitas* | universality | 1141B |
+| *album; nigrum; rubrum* | white; black; red | 1144D |
+| *quartus … septimus modus* | the fourth … seventh mode (stint 14) | 1141D–1145B |
+
+**placitum sites:** none in 0030–0032 (none in the work, §0; no *placet* either).
+
+**consecutio sites (ruling):** 0030 ⟦s12⟧ *in consecutione* "in sequel"; 0032 ⟦s52⟧ *consecutionem* "sequel". *consequentia* the abstract
+"consequence": 0030 ⟦s39⟧ *huic consequentiae*, ⟦s53⟧ *consequentiae … ordine*; 0030 ⟦s10⟧ *consequentia* the participle "consequent".
+
+### Polarity read (own, stint 15)
+Every *non / nec / neque / nisi / ne / nullus / nihil / nunquam / neutrum / sine / praeter* (and *negatio*, *negare*, *denegare*, *abnuere*,
+*auferre*, *tollere*, *perimere*, *interimere*, *demere*, *detrahere*) in 0030–0032 checked against the English, and every model proposition,
+assumption and conclusion checked step by step against the operation the sentence describes:
+0030 ⟦s3⟧ *sine magno negotio*; ⟦s4⟧ first mode (*Tullius si homo est, animal est … sed homo est … animal esse*): sound; ⟦s5⟧–⟦s8⟧ second mode
+(*atqui non est animal … ne esse hominem quidem … falsum est … animal non esse … Tullius igitur animal est*): the reductio as printed, sound;
+⟦s9⟧ third mode (*non si homo est Tullius, animal non est … esse hominem et animal non esse … atqui homo est, animal igitur est*), converted from
+*si homo est, animal est* (two affirmatives): sound; ⟦s10⟧ *non esse animal … repugnantiam denegantes*; ⟦s13⟧ *non in re, sed*; ⟦s14⟧ the first
+mode on the legacy (*Si pecunia signata numerataque argentum est, legata mulieri est; at est …, igitur legata est*): sound; ⟦s15⟧ *non
+ignorabit … non est legata … non est argentum*; ⟦s16⟧–⟦s19⟧ the second mode with two negative parts (*Si non est … legata …, non est argentum;
+atqui est argentum, legata est igitur*): the consequent *non est argentum* removed by the affirmation, the antecedent *non est legata* removed by
+the affirmation: sound; ⟦s20⟧ *nec perturbare … per negationem … per negationem … per affirmationem*; ⟦s22⟧–⟦s23⟧ *Si dies est, lux est … Atqui
+non est lux … dies igitur non est*: sound; ⟦s24⟧ *non ab aliis nisi ab affirmationibus*; ⟦s25⟧–⟦s26⟧ *si legata non est …, non est … argentum …
+non esse legatam … non esse … argentum … argentum esse … Legata igitur … est*: sound; ⟦s28⟧ *non a consequentibus … sed ab antecedentibus*;
+⟦s29⟧–⟦s31⟧ *concessum non esset … non sequuntur … nihil oportet … non fuit … non sequuntur … nihil oportet … non est a consequentibus … non id
+quod consequebatur … sed … praeter connubii jus … non sequebantur … nihil*: Boethius's demonstration that Cicero's example assumes the
+antecedent, sound; ⟦s33⟧–⟦s36⟧ the corrected second mode (*Si quid … manere oportebit …, cum eo nupta est … quicum connubii jus esset … Sed
+non est nupta … patrem non sequuntur … nihil oportet*): sound; ⟦s37⟧ *nihil … praetermissum*; ⟦s38⟧ *Non et legatum omne argentum est, et non
+est legata … enumerata*; ⟦s39⟧ the construction of the third-mode proposition (*Si … legatum, … legatam* → middle negation *numeratam pecuniam
+non esse legatam* → *Non si legatum argentum est, non est legata numerata pecunia*, agreeing with the affirmation): sound; ⟦s40⟧ *Non si …, non
+est legata …, atqui legatum argentum est, legata est igitur*: sound; ⟦s41⟧ *Non et … et non est legata*: sound; ⟦s44⟧ *nulla … ut sit*
+(`[cj:]`, not a negative); ⟦s45⟧ *juncta negatione … denegata*; ⟦s48⟧ *minus callidus*; ⟦s50⟧ *nunquam … separatur … praeter genera*; ⟦s51⟧
+*neque … neque … aut*.
+0031 ⟦s1⟧ the three modes (*negaris … negandum … negaris … alia negatio … tollendum*): sound; ⟦s2⟧ *non quod omnis sententia … enthymema non
+dicatur*: carried (double negative, "not that every thought is not called"); ⟦s3⟧–⟦s5⟧ *in metu non ponere … nihil accusas … nihil … obest*;
+⟦s8⟧ the fourth mode `[cj:]` (above); ⟦s9⟧ *non autem hoc, illud igitur* (fifth): sound; ⟦s10⟧ *plus uno verum esse non potest*; ⟦s11⟧ *non et
+hoc est et illud, hoc autem est, non igitur illud* (sixth): sound; ⟦s12⟧ *non et hoc et illud, non autem hoc, illud igitur* (seventh): as
+printed (see Sense); ⟦s14⟧ *ne … quidem*.
+0032 ⟦s1⟧ *nec … indiget*; ⟦s2⟧–⟦s3⟧ first mode: sound; ⟦s4⟧–⟦s5⟧ second mode (*illud autem non est, igitur ne hoc quidem est … animal autem
+non est, homo igitur non est*): sound; ⟦s6⟧ the universal statement of the second mode (affirmative annexed part destroyed by negation,
+negative by affirmation; affirmed first part denied in the conclusion, negative first part done away with by the affirmation): sound;
+⟦s7⟧–⟦s8⟧ third mode (*Non et homo et non animal est … Atqui homo est … non est animal, aufertur … animal igitur est*): sound; ⟦s9⟧ *non quod …
+non possit*; ⟦s10⟧ *non alius … praeter … non quod … non sint*; ⟦s11⟧ *in metu non ponere … ne respublica intereat nihil laboras*; ⟦s12⟧
+*noluit … nolit*; ⟦s14⟧ *Si quis metuit …, is metuit … → is non metuit … → Non si …, non metuit*: sound; ⟦s15⟧ *hoc metuis, illud non metuis*;
+⟦s16⟧ *non totus … sed*; ⟦s18⟧ *non tam … quam*; ⟦s19⟧–⟦s22⟧ *non metuere … nisi … in metu non ponere … non metuere … non ponere*; ⟦s24⟧ *non si
+nihil accusas damnas, sed nihil accusas, non damnas igitur*: sound; ⟦s25⟧ base *si nihil accusas, non damnas* (two negatives), negation drawn
+off the later part, whole denied → *non si nihil accusas, damnas*: sound; ⟦s26⟧ *non et bene … et male mereri, atqui bene …, non male igitur
+mereri*: sound; ⟦s27⟧–⟦s28⟧ base *si bene …, non male mereri* (affirmation and negation) → *non si bene …, male mereri*: sound; ⟦s29⟧–⟦s30⟧
+*non id quod scis prodest, et id quod nescis non obest. At id quod scis prodest, obest igitur id quod nescis*: sound; ⟦s31⟧ two affirmations,
+middle negation, denied: sound; ⟦s32⟧ *nihil … obest*; ⟦s34⟧ *nihil accusat … non potest*; ⟦s37⟧ fourth mode *hoc autem, non igitur illud …
+Dies autem est, non igitur nox est*: sound; ⟦s38⟧–⟦s39⟧ fifth mode *non autem hoc, illud igitur … non autem dies, nox igitur est*: sound;
+⟦s40⟧ *medium non … uno sublato alterum esse, unoque posito alterum non esse*: sound; ⟦s41⟧ *nec vera … nec rata*; ⟦s43⟧ *non necesse erit non
+esse vel esse* (logged above, as printed); ⟦s44⟧ sixth mode *non et hoc et illud, hoc autem, non igitur illud; … non et nox et dies est, nox
+autem est, non igitur dies est*: sound; ⟦s45⟧ seventh mode *non et nox et dies est, nox non autem est, dies igitur est*: sound for day/night
+(no middle); ⟦s46⟧ *nisi … non poterunt*; ⟦s47⟧ *non et album, et nigrum … non esse album, non consequitur ut sit nigrum*: sound (the middle);
+⟦s48⟧ *per negationem … non erit*; ⟦s51⟧ *nullus est numerus*. All carried; no litotes resolved. One printed reversal fired (0031 ⟦s8⟧,
+`[cj:]`).
+
+### Owed to stint 16
+- **Page split at the boundary:** p580 below 1145B (left column from the italic lemma *Proximus est locus rerum efficientium, quae causae
+  appellantur …* (1145C) to the foot, and the whole right column 1146, chunk 0033) is NOT collated; stint 16 collates it (p580 foot already
+  viewed: no notes; corners 1145/1146 read).
+- For the blind read: 0031 ⟦s8⟧ (`[cj:]` the fourth mode's comma, polarity); 0030 ⟦s42⟧ (`[cj:]` *casualem*); 0030 ⟦s44⟧ (`[cj:]` *sit*);
+  0030 ⟦s26⟧ *argentum esse pecuniam numeratam* (order kept); 0030 ⟦s50⟧ *enumerationem*; 0032 ⟦s15⟧ *partes* (*pares*?); 0032 ⟦s43⟧ *non
+  necesse erit non esse vel esse nigrum* (logic as printed); 0031 ⟦s7⟧ verbless relative ("is common"); 0032 ⟦s9⟧ *speciem* "beauty";
+  0030 ⟦s33⟧ the printed semicolon *assumendum; est*.
+
+### Questions for the orchestrator
+- 0031 ⟦s8⟧: a `[cj:]` whose printed form differs from the reading only by the place of a comma (words identical, order identical). Fired
+  because the comma reverses the mode and Boethius's own 1144C settles it; confirm that a punctuation reversal takes `[cj:]`, or say whether
+  it should stand as a crux only.
+- 0030 ⟦s42⟧ *casualem*: the conjecture rests on the grammarians' class of *si* (*causales*), not on this work's text; fired as misleading
+  ("casual"). Confirm or withdraw to a crux.
