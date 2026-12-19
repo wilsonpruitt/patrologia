@@ -22578,6 +22578,745 @@
     }
    ]
   },
+  "7771": {
+   "series": "pl",
+   "volume": 64,
+   "scan": "raw/scans/pl064/pl064.pdf (archive.org patrologiaecurs16goog)",
+   "page_map": "PDF page = (column + 7)/2 from p150 = 293/294 to p170 = 333/334; pp. 171-172 are a second photograph of 169-170; then (column + 11)/2 from p173 = 335/336 to p201 = 391/392. Corners read on every page.",
+   "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf, a different printing: (col + 7)/2 to col 368 (no 369/370 leaf), (col + 5)/2 from 371; third copy raw/scans/pl064-w3/pl64-w3.pdf (first printing, (col + 13)/2) for cols 369-370 and 389-390",
+   "reads": [
+    {
+     "from": "0293D",
+     "to": "0294D",
+     "depth": "full",
+     "date": "2026-12-19",
+     "page": "p150",
+     "corners_checked": true,
+     "corners_read": "293 / 294",
+     "found": "293/294 head IN LIBRUM DE INTERPRETATIONE EDITIO PRIMA (Categ. end) ; title block; no notes; Greek 294D; collated word by word against src/latin/7771"
+    },
+    {
+     "from": "0295A",
+     "to": "0296D",
+     "depth": "full",
+     "date": "2026-12-19",
+     "page": "p151",
+     "corners_checked": true,
+     "corners_read": "295 / 296",
+     "found": "295/296 AN. MANL. SEV. BOETII; no notes; paras match; collated word by word against src/latin/7771"
+    },
+    {
+     "from": "0297A",
+     "to": "0298D",
+     "depth": "full",
+     "date": "2026-12-19",
+     "page": "p152",
+     "corners_checked": true,
+     "corners_read": "297 / 298",
+     "found": "297/298; sig PATROL. LXIV. / 10; no notes; 297B \"Cum rigitur\" both printings; 297B \"intellectus,, vox littera\" ours / w2 \"intellectus, vox, littera\"; 298D \"intellectum lapides\" both; collated word by word against src/latin/7771"
+    },
+    {
+     "from": "0299A",
+     "to": "0300D",
+     "depth": "full",
+     "date": "2026-12-19",
+     "page": "p153",
+     "corners_checked": true,
+     "corners_read": "299 / 300",
+     "found": "299/300; no notes; 300D \"falsitate ac mendacio\" both printings; collated word by word against src/latin/7771"
+    },
+    {
+     "from": "0301A",
+     "to": "0301C",
+     "depth": "full",
+     "date": "2026-12-19",
+     "page": "p154",
+     "corners_checked": true,
+     "corners_read": "301 / 302",
+     "found": "301/302; no notes; 301A plate \"Sed nisi ei aut esse\" TEI lacks ei; collated word by word to 301C (end of chunk 0002); 301C-302D read for notes/paras only"
+    },
+    {
+     "from": "0301C",
+     "to": "0302D",
+     "depth": "full",
+     "date": "2026-12-19",
+     "page": "p154",
+     "corners_checked": true,
+     "corners_read": "301 / 302",
+     "found": "301/302; no notes; DE NOMINE head 301C; 301C-302D collated word by word against chunk 0003 (the part of p154 before 301C was stint 1's); plate = TEI"
+    },
+    {
+     "from": "0303A",
+     "to": "0304D",
+     "depth": "read",
+     "date": "2026-12-19",
+     "page": "p155",
+     "corners_checked": true,
+     "corners_read": "303 / 304",
+     "found": "303/304 no notes; paras match"
+    },
+    {
+     "from": "0305A",
+     "to": "0306D",
+     "depth": "read",
+     "date": "2026-12-19",
+     "page": "p156",
+     "corners_checked": true,
+     "corners_read": "305 / 306",
+     "found": "305/306 no notes; paras match"
+    },
+    {
+     "from": "0307A",
+     "to": "0308D",
+     "depth": "read",
+     "date": "2026-12-19",
+     "page": "p157",
+     "corners_checked": true,
+     "corners_read": "307 / 308",
+     "found": "307/308 no notes; paras match"
+    },
+    {
+     "from": "0309A",
+     "to": "0310D",
+     "depth": "read",
+     "date": "2026-12-19",
+     "page": "p158",
+     "corners_checked": true,
+     "corners_read": "309 / 310",
+     "found": "309/310 no notes; paras match; Greek 309C τὸ τρέχειν, τοῦ τρέχειν read 400dpi = TEI"
+    },
+    {
+     "from": "0309A",
+     "to": "0309B",
+     "depth": "full",
+     "date": "2026-12-19",
+     "page": "p158",
+     "corners_checked": true,
+     "corners_read": "309 / 310",
+     "found": "309/310; no notes (foot of page read, both columns); collated word by word to 309B (end of chunk 0005, lemma 'Ipsa itaque ... quiescit'); 309B-310D read for notes only, owed to the stint translating 0006"
+    },
+    {
+     "from": "0309C",
+     "to": "0310D",
+     "depth": "full",
+     "date": "2026-12-19",
+     "page": "p158",
+     "corners_checked": true,
+     "corners_read": "309 / 310",
+     "found": "309/310; no notes (stint 2's zero confirmed); 309C-310D collated word by word against chunk 0006 (the part above 309C was stint 2's); Greek 309C τὸ τρέχειν, τοῦ τρέχειν = TEI; plate = TEI"
+    },
+    {
+     "from": "0311A",
+     "to": "0312D",
+     "depth": "read",
+     "date": "2026-12-19",
+     "page": "p159",
+     "corners_checked": true,
+     "corners_read": "311 / 312",
+     "found": "311/312 no notes; paras match"
+    },
+    {
+     "from": "0313A",
+     "to": "0314D",
+     "depth": "read",
+     "date": "2026-12-19",
+     "page": "p160",
+     "corners_checked": true,
+     "corners_read": "313 / 314",
+     "found": "313/314 no notes; paras match; Greek 314C λόγον λόγος λόγον = TEI (400dpi); 314D '(Ratio enim hominis est speciei definitio.)' printed inline roman in parens, TEI wraps in <note> -> patch markup"
+    },
+    {
+     "from": "0315A",
+     "to": "0316D",
+     "depth": "read",
+     "date": "2026-12-19",
+     "page": "p161",
+     "corners_checked": true,
+     "corners_read": "315 / 316",
+     "found": "315/316 no notes; paras match"
+    },
+    {
+     "from": "0317A",
+     "to": "0318D",
+     "depth": "read",
+     "date": "2026-12-19",
+     "page": "p162",
+     "corners_checked": true,
+     "corners_read": "317 / 318",
+     "found": "317/318 no notes; paras match; Greek 318C Περὶ σοφιστικῶν ἐλέγχων = TEI"
+    },
+    {
+     "from": "0317A",
+     "to": "0317B",
+     "depth": "full",
+     "date": "2026-12-19",
+     "page": "p162",
+     "corners_checked": true,
+     "corners_read": "317 / 318",
+     "found": "317/318; no notes (foot of page read, both columns); collated word by word to 317B (end of chunk 0008, before the head DE SUBJECTIS ET PRAEDICATIS ENUNTIATIONUM); 317B-318D read for notes only, owed to the stint translating 0009"
+    },
+    {
+     "from": "0317C",
+     "to": "0318D",
+     "depth": "full",
+     "date": "2026-12-19",
+     "page": "p162",
+     "corners_checked": true,
+     "corners_read": "317 / 318",
+     "found": "317/318; no notes (foot of both columns read); head DE SUBJECTIS ET PRAEDICATIS ENUNTIATIONUM 317B; 317C-318D collated word by word against chunk 0009 (the part below 317B that stint 3 owed); 317D 'contigit' and 318A re-quote 'opposita' (lemma 'oppositae') printed so; Greek 318C Περὶ σοφιστικῶν ἐλέγχων = TEI (600 dpi); plate = TEI"
+    },
+    {
+     "from": "0319A",
+     "to": "0320D",
+     "depth": "read",
+     "date": "2026-12-19",
+     "page": "p163",
+     "corners_checked": true,
+     "corners_read": "319 / 320",
+     "found": "319/320 no notes; paras match; FIGURE right col bottom 320C-D after 'sit autem harum talis descriptio:' (Substantia/Accidens/Universale/Particulare woodcut w/ Greek Asystaton?) NOT in TEI"
+    },
+    {
+     "from": "0321A",
+     "to": "0322D",
+     "depth": "read",
+     "date": "2026-12-19",
+     "page": "p164",
+     "corners_checked": true,
+     "corners_read": "321 / 322",
+     "found": "321/322 no notes; paras match; FIGURE left col 321B after 'Sit autem plenissima hoc modo descriptio.' square of opposition (Affirmatio universalis / Negatio universali[s] heads; omnis homo iustus est...) NOT in TEI"
+    },
+    {
+     "from": "0323A",
+     "to": "0324D",
+     "depth": "read",
+     "date": "2026-12-19",
+     "page": "p165",
+     "corners_checked": true,
+     "corners_read": "323 / 324",
+     "found": "323/324 no notes; paras match"
+    },
+    {
+     "from": "0323A",
+     "to": "0324B",
+     "depth": "full",
+     "date": "2026-12-19",
+     "page": "p165",
+     "corners_checked": true,
+     "corners_read": "323 / 324",
+     "found": "323/324; no notes (foot of both columns read); 323A 'Ergo hoc non dicit' (both printings, w2 p165) [cj:]; 323A ours 'De omni enim homine' / w2 'De omni homine' (TEI follows ours); collated word by word to 324B (end of chunk 0010); head DE REGULIS OPPOSITORUM and 324C-324D read for notes only, owed to the stint translating 0011"
+    },
+    {
+     "from": "0324C",
+     "to": "0324D",
+     "depth": "full",
+     "date": "2026-12-19",
+     "page": "p165",
+     "corners_checked": true,
+     "corners_read": "323 / 324",
+     "found": "323/324; no notes (foot of both columns read); head DE REGULIS OPPOSITORUM and 324C-D collated word by word against chunk 0011 (the part stint 4 owed); 324D 'definitae' (both printings, w2 p165) [cj:]; 324C ours 'universalter' (600 dpi, li worn) / w2 'universaliter' = TEI; w2 'sum universaliter', w2 omits 'si' before 'sibi angulariter' (printing differences, no action)"
+    },
+    {
+     "from": "0325A",
+     "to": "0326D",
+     "depth": "read",
+     "date": "2026-12-19",
+     "page": "p166",
+     "corners_checked": true,
+     "corners_read": "325 / 326",
+     "found": "325/326 no notes; paras match"
+    },
+    {
+     "from": "0327A",
+     "to": "0328D",
+     "depth": "read",
+     "date": "2026-12-19",
+     "page": "p167",
+     "corners_checked": true,
+     "corners_read": "327 / 328",
+     "found": "327/328 no notes; paras match"
+    },
+    {
+     "from": "0329A",
+     "to": "0330D",
+     "depth": "read",
+     "date": "2026-12-19",
+     "page": "p168",
+     "corners_checked": true,
+     "corners_read": "329 / 330",
+     "found": "329/330 sig PATROL. LXIV. / 11; no notes; paras match"
+    },
+    {
+     "from": "0331A",
+     "to": "0332D",
+     "depth": "read",
+     "date": "2026-12-19",
+     "page": "p169",
+     "corners_checked": true,
+     "corners_read": "331 / 332",
+     "found": "331/332 no notes; paras match"
+    },
+    {
+     "from": "0331A",
+     "to": "0332B",
+     "depth": "full",
+     "date": "2026-12-19",
+     "page": "p169",
+     "corners_checked": true,
+     "corners_read": "331 / 332",
+     "found": "331/332; no notes (foot of both columns read); collated word by word to 332B (end of chunk 0013); 332A no stop after 'alioque negante' (600 dpi; w2 p169 the same), TEI has one (pending patch); 332A 'dicturus, est alius' (both printings, crux); 332B-332D read for notes only, owed to the stint translating 0014"
+    },
+    {
+     "from": "0332B",
+     "to": "0332D",
+     "depth": "full",
+     "date": "2026-12-19",
+     "page": "p169",
+     "corners_checked": true,
+     "corners_read": "331 / 332",
+     "found": "331/332; no notes (foot of both columns read); 332B-D (from 'Quod de futuro') collated word by word against chunk 0014, the item stint 5 owed; plate = TEI"
+    },
+    {
+     "from": "0333A",
+     "to": "0334D",
+     "depth": "read",
+     "date": "2026-12-19",
+     "page": "p170",
+     "corners_checked": true,
+     "corners_read": "333 / 334",
+     "found": "333/334 no notes; paras match"
+    },
+    {
+     "from": "0335A",
+     "to": "0336D",
+     "depth": "read",
+     "date": "2026-12-19",
+     "page": "p173",
+     "corners_checked": true,
+     "corners_read": "335 / 336",
+     "found": "335/336 no notes; paras match"
+    },
+    {
+     "from": "0337A",
+     "to": "0338D",
+     "depth": "read",
+     "date": "2026-12-19",
+     "page": "p174",
+     "corners_checked": true,
+     "corners_read": "337 / 338",
+     "found": "337/338 no notes; paras match"
+    },
+    {
+     "from": "0337A",
+     "to": "0338C",
+     "depth": "full",
+     "date": "2026-12-19",
+     "page": "p174",
+     "corners_checked": true,
+     "corners_read": "337 / 338",
+     "found": "337/338; no notes (foot of both columns read); collated word by word against chunk 0015 to 338C ('necesse non est.'); 338B 'vel sunt, vel fiunt' (both printings, w2 p172), TEI 'vel fiunt, vel fiunt' (pending patch); 338B 'fit enim hoc et fit aequaliter' both (crux); lemma 'Igitur esse quod est' and 338C-D read for notes only, owed to the stint translating 0016"
+    },
+    {
+     "from": "0338C",
+     "to": "0338D",
+     "depth": "full",
+     "date": "2026-12-19",
+     "page": "p174",
+     "corners_checked": true,
+     "corners_read": "337 / 338",
+     "found": "337/338; no notes (foot of both columns read); lemma 'Igitur esse quod est' and 338C-D ('Nunc quid sit ... sicut') collated word by word against chunk 0016, the item stint 6 owed; lemma ours 'quoa' (600 dpi) / w2 p172 'quod': TEI 'quoa', pending patch toward w2 (E11)"
+    },
+    {
+     "from": "0339A",
+     "to": "0340D",
+     "depth": "read",
+     "date": "2026-12-19",
+     "page": "p175",
+     "corners_checked": true,
+     "corners_read": "339 / 340",
+     "found": "339/340 no notes; paras match"
+    },
+    {
+     "from": "0341A",
+     "to": "0342D",
+     "depth": "read",
+     "date": "2026-12-19",
+     "page": "p176",
+     "corners_checked": true,
+     "corners_read": "341 / 342",
+     "found": "341/342; LIBER SECUNDUS full width mid-page: 341A,342A above (Book I end), 341B-D,342B-D below -> TEI order 341A,342A,341B... is plate two-col order, NOT a fault; no notes; paras match"
+    },
+    {
+     "from": "0343A",
+     "to": "0344D",
+     "depth": "read",
+     "date": "2026-12-19",
+     "page": "p177",
+     "corners_checked": true,
+     "corners_read": "343 / 344",
+     "found": "343/344 no notes; paras match"
+    },
+    {
+     "from": "0345A",
+     "to": "0346D",
+     "depth": "read",
+     "date": "2026-12-19",
+     "page": "p178",
+     "corners_checked": true,
+     "corners_read": "345 / 346",
+     "found": "345/346 no notes; full-width table (Affirmatio/Negatio x3, TEI <list>) between 345A/346A and 345B/346B -> TEI 346A,346B,[list],345B..345D,346B,346C = plate reading order, NOT fault (346B twice: once above table, once below at 'quae aut naturaliter'); left table 345D (Angulares) and right table 346D (non sit verae/Simul verae) carried by TEI as <p> text; paras match"
+    },
+    {
+     "from": "0347A",
+     "to": "0348D",
+     "depth": "read",
+     "date": "2026-12-19",
+     "page": "p179",
+     "corners_checked": true,
+     "corners_read": "347 / 348",
+     "found": "347/348 no notes; paras match"
+    },
+    {
+     "from": "0349A",
+     "to": "0350D",
+     "depth": "read",
+     "date": "2026-12-19",
+     "page": "p180",
+     "corners_checked": true,
+     "corners_read": "349 / 350",
+     "found": "349/350 no notes; paras match; full-width table 349D/350D (Negatio/Consentaneae/Affirmatio; Oppositae vertical both sides) carried by TEI as <p>; 350D(left below table) our scan drops 'dicatum,' after 'prae-' (blank space); w2 p178 (=349/350, map col+7/2) prints 'prae-|dicatum, ea quae dicit'; TEI 'prae-<LACUNA> ea quae dicit ... necesse est.</LACUNA>' -> patch"
+    },
+    {
+     "from": "0351A",
+     "to": "0352D",
+     "depth": "read",
+     "date": "2026-12-19",
+     "page": "p181",
+     "corners_checked": true,
+     "corners_read": "351 / 352",
+     "found": "351/352 no notes; paras match"
+    },
+    {
+     "from": "0353A",
+     "to": "0354D",
+     "depth": "read",
+     "date": "2026-12-19",
+     "page": "p182",
+     "corners_checked": true,
+     "corners_read": "353 / 354",
+     "found": "353/354 no notes; paras match; right col diagram 354A-B (Contradictio/Contra dictio crossing) carried by TEI as <p> text"
+    },
+    {
+     "from": "0353A",
+     "to": "0354B",
+     "depth": "full",
+     "date": "2026-12-19",
+     "page": "p182",
+     "corners_checked": true,
+     "corners_read": "353 / 354",
+     "found": "353/354 (left numeral damaged, read 353); no notes (foot of both columns read); collated word by word against chunks 0020-0021 to the end of the Contradictio table at 354B; 353D-354A 'non est albus homo' printed throughout both printings (w2 p180), [cj:] at 354A 'illam quoque quae dicit non est albus homo'; 354A 'ne-|gatio nem' (line-break division, one word); table 354A-B 'Contradictio.' / 'Est albus homo' 'Non est albus homo' / diagonals 'Contra dictio' x2 crossed / 'Est homo albus' 'Non est homo albus' (no stop, both printings; TEI stop, pending patch) / 'Contradictio.'; below 354B (head DE CONJUNCTIS ET DIVISIS ENUNTIATIONIBUS, lemma, 354C-D) read for notes only, owed to chunk 0022"
+    },
+    {
+     "from": "0354C",
+     "to": "0354D",
+     "depth": "full",
+     "date": "2026-12-19",
+     "page": "p182",
+     "corners_checked": true,
+     "corners_read": "353 / 354",
+     "found": "353/354 (left numeral damaged); below 354B: head DE CONJUNCTIS ET DIVISIS ENUNTIATIONIBUS. (small capitals, centred, right column), lemma At vero unum de pluribus ... similiter plures (italic), 354C-D commentary to 'tamen quoniam ex omni-'; collated word by word against chunk 0022 = TEI (lemma 'a ffir|matio' at the line end, worn); no notes (foot of both columns read)"
+    },
+    {
+     "from": "0355A",
+     "to": "0356D",
+     "depth": "read",
+     "date": "2026-12-19",
+     "page": "p183",
+     "corners_checked": true,
+     "corners_read": "355 / 356",
+     "found": "355/356 no notes; paras match"
+    },
+    {
+     "from": "0357A",
+     "to": "0358D",
+     "depth": "read",
+     "date": "2026-12-19",
+     "page": "p184",
+     "corners_checked": true,
+     "corners_read": "357 / 358",
+     "found": "357/358 no notes; paras match"
+    },
+    {
+     "from": "0359A",
+     "to": "0360D",
+     "depth": "read",
+     "date": "2026-12-19",
+     "page": "p185",
+     "corners_checked": true,
+     "corners_read": "359 / 360",
+     "found": "359/360 no notes; paras match"
+    },
+    {
+     "from": "0361A",
+     "to": "0362D",
+     "depth": "read",
+     "date": "2026-12-19",
+     "page": "p186",
+     "corners_checked": true,
+     "corners_read": "361 / 362",
+     "found": "361/362 sig PATROL. LXIV. / 12; no notes; paras match; 362B plate sets small-caps centred head DE ENUNTIATIONIBUS MODORUM, POSSIBILIS, CONTINGENTIS, IMPOSSIBILIS, ET NECESSARII. (TEI: <p><emph>, not head)"
+    },
+    {
+     "from": "0361A",
+     "to": "0362B",
+     "depth": "full",
+     "date": "2026-12-19",
+     "page": "p186",
+     "corners_checked": true,
+     "corners_read": "361 / 362",
+     "found": "361/362; signature PATROL. LXIV. / 12; no notes (foot of both columns read); collated word by word against chunk 0024 to 362B ('per se in natura.'); 362A 'quod est, opinabile est' (comma) = TEI / w2 p184 no comma (crux); 362B head DE ENUNTIATIONIBUS MODORUM, POSSIBILIS, CONTINGENTIS, IMPOSSIBILIS, ET NECESSARII. centred small capitals over two lines = the applied TEI patch (chapter head); below it (lemma His vero determinatis ..., 362C-D) read for notes only, owed to chunk 0025"
+    },
+    {
+     "from": "0362C",
+     "to": "0362D",
+     "depth": "full",
+     "date": "2026-12-19",
+     "page": "p186",
+     "corners_checked": true,
+     "corners_read": "361 / 362",
+     "found": "361/362 (left numeral damaged); signature PATROL. LXIV. / 12; below 362B: head DE ENUNTIATIONIBUS MODORUM, POSSIBILIS, CONTINGENTIS, IMPOSSIBILIS, ET NECESSARII. (centred small capitals, two lines), lemma His vero determinatis ... dubitationes (italic, 'determ natis' worn), 362C-D commentary to the lemma Nam si eorum ... quaecunque secundum; collated word by word against chunk 0025 = TEI; no notes (foot of both columns read)"
+    },
+    {
+     "from": "0363A",
+     "to": "0364D",
+     "depth": "read",
+     "date": "2026-12-19",
+     "page": "p187",
+     "corners_checked": true,
+     "corners_read": "363 / 364",
+     "found": "363/364 no notes; paras match"
+    },
+    {
+     "from": "0365A",
+     "to": "0366D",
+     "depth": "read",
+     "date": "2026-12-19",
+     "page": "p188",
+     "corners_checked": true,
+     "corners_read": "365 / 366",
+     "found": "365/366 no notes; paras match"
+    },
+    {
+     "from": "0367A",
+     "to": "0368D",
+     "depth": "read",
+     "date": "2026-12-19",
+     "page": "p189",
+     "corners_checked": true,
+     "corners_read": "367 / 368",
+     "found": "367/368 no notes; paras match; full-width table at foot (Possibile est esse.../ Oppositiones (centre label) / Non possibile est esse...) = TEI 0367 table; 'Oppositiones' is the table's label, not a head"
+    },
+    {
+     "from": "0367A",
+     "to": "0368C",
+     "depth": "full",
+     "date": "2026-12-19",
+     "page": "p189",
+     "corners_checked": true,
+     "corners_read": "367 / 368",
+     "found": "367/368; no notes (foot of both columns read; the foot carries the full-width Oppositiones table, 0027's); collated word by word against chunk 0026 to the end of the lemma Universaliter vero ... non verum. (368C); 367C lemma 'nec ... nunquam' both printings (crux); 367C lemma ours 'sed non impossibile esse' = TEI / w2 p187 'impossibile est'; 368A 'barum' (h with worn stem, 600 dpi) / w2 p187 'harum' (600 dpi) (pending patch); below 368C (Regulam dat universalem ..., 368C-D, and the table) read for notes only, owed to chunk 0027"
+    },
+    {
+     "from": "0368C",
+     "to": "0368D",
+     "depth": "full",
+     "date": "2026-12-19",
+     "page": "p189",
+     "corners_checked": true,
+     "corners_read": "367 / 368",
+     "found": "367/368; no notes (foot of both columns and below the table read); below 368C: Regulam dat universalem ... in contrarium disponantur. collated word by word against chunk 0027 = TEI (band D at 'praedica-|tum est'); full-width table across the foot: 'Possibile est esse / Contingit esse / Impossibile est esse / Necessarium est esse' | 'Oppositiones' (centred on the first row) | 'Non possibile est esse / Non contingit esse / Non impossibile est esse / Non necessarium est esse', no stops = TEI 0367 rows"
+    },
+    {
+     "from": "0369A",
+     "to": "0370D",
+     "depth": "read",
+     "date": "2026-12-19",
+     "page": "p190",
+     "corners_checked": true,
+     "corners_read": "369 / 370",
+     "found": "369/370 no notes; paras match; top full-width table 2 (Possibile est non esse... / Oppositiones label / Non possibile est non esse...) = TEI div2 head 'Oppositiones' + 0369 table; 369B-C two-column list table (TEI <list>s) text; STRUCT PATCH: modal head at 362B -> div2 head; 'Oppositiones' x2 -> table labels"
+    },
+    {
+     "from": "0371A",
+     "to": "0372D",
+     "depth": "read",
+     "date": "2026-12-19",
+     "page": "p191",
+     "corners_checked": true,
+     "corners_read": "371 / 372",
+     "found": "371/372 no notes; paras match; top full-width table (cont. of 370D table, TEI <table>); 371C/372C full-width brace table (TEI <p> rows) -> TEI 372C,[table],371C..,372C = plate order; TEI 'Necesse est sese.' plate 'Necesse est esse.' (300dpi) -> patch"
+    },
+    {
+     "from": "0373A",
+     "to": "0374D",
+     "depth": "read",
+     "date": "2026-12-19",
+     "page": "p192",
+     "corners_checked": true,
+     "corners_read": "373 / 374",
+     "found": "373/374 no notes; paras match; top full-width table (Affirmatio Possibile est esse Contradict...) TEI <p> under 372D; mid-page full-width table 373B/374B (TEI <p> rows) -> TEI 374A,374B,[table],0373(bare),373C,373D = plate order"
+    },
+    {
+     "from": "0375A",
+     "to": "0376D",
+     "depth": "read",
+     "date": "2026-12-19",
+     "page": "p193",
+     "corners_checked": true,
+     "corners_read": "375 / 376",
+     "found": "375/376 no notes; paras match; in-column table 375A (Consentientes, TEI <list>) text"
+    },
+    {
+     "from": "0375A",
+     "to": "0375D",
+     "depth": "full",
+     "date": "2026-12-19",
+     "page": "p193",
+     "corners_checked": true,
+     "corners_read": "375 / 376",
+     "found": "375/376; no notes (foot of both columns read); left column collated word by word against chunk 0028 to the end of the lemma At vero illud ... inconveniens. (375D); Consentientes table 375A in the left column, 8 rows = TEI, = w2 p190; below the lemma (375D Dicimus ei quod ...) and col. 376 read for notes only, owed to chunk 0029"
+    },
+    {
+     "from": "0375D",
+     "to": "0376D",
+     "depth": "full",
+     "date": "2026-12-19",
+     "page": "p193",
+     "corners_checked": true,
+     "corners_read": "375 / 376",
+     "found": "375/376; no notes (foot of both columns read); 375D Dicimus ei quod ... non impossibile and all of col. 376 (band letters A, B, C, D) collated word by word against chunk 0029 = TEI; 376D 'possibile est esse. nec ea' and 'vel quae dicit. necessarium' round marks on ours / w2 p190 commas = TEI, no action; w2 p190 'non cesse est esse', 'Qui igitur', 'consentiunt possibile esse' (no comma) are w2's own / ours = TEI"
+    },
+    {
+     "from": "0377A",
+     "to": "0378D",
+     "depth": "read",
+     "date": "2026-12-19",
+     "page": "p194",
+     "corners_checked": true,
+     "corners_read": "377 / 378",
+     "found": "377/378 no notes; paras match; full-width table at A level (TEI <p> rows) -> TEI 377A,378A,[table],377A,377B.. = plate order (377A twice)"
+    },
+    {
+     "from": "0379A",
+     "to": "0380D",
+     "depth": "read",
+     "date": "2026-12-19",
+     "page": "p195",
+     "corners_checked": true,
+     "corners_read": "379 / 380",
+     "found": "379/380 no notes; paras match"
+    },
+    {
+     "from": "0381A",
+     "to": "0382D",
+     "depth": "read",
+     "date": "2026-12-19",
+     "page": "p196",
+     "corners_checked": true,
+     "corners_read": "381 / 382",
+     "found": "381/382 no notes; paras match"
+    },
+    {
+     "from": "0381A",
+     "to": "0382B",
+     "depth": "full",
+     "date": "2026-12-19",
+     "page": "p196",
+     "corners_checked": true,
+     "corners_read": "381 / 382 (first digit of 381 and last digit of 382 damaged; sequence confirmed by p195 and w2 p193)",
+     "found": "381/382; no notes (foot of both columns read); running head on ours 'IN LIBRUM INTERPRETATIONE EDITIO PRIMA.' (no DE) / w2 p193 'IN LIBRUM DE INTERPRETATIONE' (running head, not text); col. 381 and col. 382 to the end of the lemma Et est quidem fortasse ... considerare oportet. collated word by word against chunk 0030 = TEI; 381B 'divina solam illam habent potentiam' (ours and w2 p193); 382A 'possibile esse. eique consen·it' on ours (a point; t worn) / w2 p193 'possibile esse,eique consentit' / TEI no mark (pending patch, E11 toward w2); 382C Principium, inquit ... to the foot read for notes only, owed to chunk 0031"
+    },
+    {
+     "from": "0382B",
+     "to": "0382D",
+     "depth": "full",
+     "date": "2026-12-19",
+     "page": "p196",
+     "corners_checked": true,
+     "corners_read": "381 / 382 (first digit of 381 and last digit of 382 damaged; sequence confirmed by p197 and w2 p193)",
+     "found": "381/382; no notes (foot of both columns read); right column below the lemma Et est quidem fortasse ... (382B): Principium, inquit ... to the foot (382C-D, lemma Manifestum est autem ..., Patet, inquit ... Quocirca si quae) collated word by word against chunk 0031 = TEI; 382C 'quæ. harum' a low round mark on ours (600 dpi) / w2 p193 'quæ harum' = TEI, no action; 382C 'ex bis' (worn h, 600 dpi) / w2 'his' = TEI"
+    },
+    {
+     "from": "0383A",
+     "to": "0384D",
+     "depth": "read",
+     "date": "2026-12-19",
+     "page": "p197",
+     "corners_checked": true,
+     "corners_read": "383 / 384",
+     "found": "383/384 no notes; paras match"
+    },
+    {
+     "from": "0385A",
+     "to": "0386D",
+     "depth": "read",
+     "date": "2026-12-19",
+     "page": "p198",
+     "corners_checked": true,
+     "corners_read": "385 / 386",
+     "found": "385/386 no notes; paras match"
+    },
+    {
+     "from": "0385A",
+     "to": "0386B",
+     "depth": "full",
+     "date": "2026-12-19",
+     "page": "p198",
+     "corners_checked": true,
+     "corners_read": "385 / 386",
+     "found": "385/386; no notes (foot of both columns read); col. 385 and col. 386 down to the end of the lemma Si ergo boni ... Quare etiam fallaciae. (386B) collated word by word against chunk 0032 = TEI; 600 dpi: 385B 'affirma-|tio,' 385C 'boni,' 386A 'subjecto,' commas (= TEI); 386A lemma 'alia vero•' a round mark, not decidable / w2 p195 'vero,' = TEI, no action; w2 'tracta', 'falsem' / ours 'tractat', 'falsam' = TEI; 386B Hujus argumenti principium est ... to the foot of 386D read for notes only, owed to chunk 0033"
+    },
+    {
+     "from": "0386B",
+     "to": "0386D",
+     "depth": "full",
+     "date": "2026-12-19",
+     "page": "p198",
+     "corners_checked": true,
+     "corners_read": "385 / 386",
+     "found": "385/386; no notes (foot of both columns read); right column below the lemma ... Quare etiam fallaciae. (386B): Hujus argumenti principium est ... to the foot (386B-D, ... Ex quibus sunt et generationes falla-) collated word by word against chunk 0033 = TEI; 386C ours 'Infinita erge' / w2 p195 'orgo' (worn sorts, different letters) = TEI 'ergo'; 386C 'est, quod ait' a tail on the t (600 dpi) / w2 none = TEI; 386D w2 'opinionum sumendae' / ours 'opinionem' = TEI"
+    },
+    {
+     "from": "0387A",
+     "to": "0388D",
+     "depth": "read",
+     "date": "2026-12-19",
+     "page": "p199",
+     "corners_checked": true,
+     "corners_read": "387 / 388",
+     "found": "387/388 no notes; paras match"
+    },
+    {
+     "from": "0389A",
+     "to": "0390D",
+     "depth": "read",
+     "date": "2026-12-19",
+     "page": "p200",
+     "corners_checked": true,
+     "corners_read": "389 / 390",
+     "found": "389/390 no notes; paras match; in-column list table 390A-B (TEI <list>) text; 389A lemma plate 'mulum' = TEI (our scan, 300dpi; w2 not checked - later stint)"
+    },
+    {
+     "from": "0391A",
+     "to": "0392D",
+     "depth": "read",
+     "date": "2026-12-19",
+     "page": "p201",
+     "corners_checked": true,
+     "corners_read": "391 / 392",
+     "found": "391/392 no notes; paras match; work ends 392D 'secundae editionis series explicabit.' over double rule (end of page)"
+    }
+   ]
+  },
   "7775": {
    "series": "pl",
    "volume": 64,

@@ -1800,6 +1800,17 @@
    "method": "Every plate page read, 2026-12-04, by the C10a stint, corners first on every page. Our scan raw/scans/pl064/pl064.pdf p460-p511: (col + 11)/2 to col 1002, but pp. 497-500 and 507-508 are duplicate leaves and cols 983-990 are MISSING; those read on the third copy raw/scans/pl064-w3 (first printing, (col + 13)/2, pp. 498-501). Numbered, letter and asterisk layers: checked zero. No figures, no Greek type."
   },
   {
+   "idno": "7771",
+   "series": "pl",
+   "volume": 64,
+   "tier": 3,
+   "coverage": "full",
+   "notes_recovered": 0,
+   "notes_placed": 0,
+   "columns": "293D-392D (whole work)",
+   "method": "Every plate page read, 2026-12-19, by the C11 stints (stint 1 read all 52 pages for notes/figures/Greek first; each later stint re-read its own pages while collating), corners first on every page. Our scan raw/scans/pl064/pl064.pdf p150-p201: (col + 7)/2 to col 334, pp. 171-172 a second photograph of 169-170, then (col + 11)/2. Second printing (raw/scans/pl064-w2) lacks the 369/370 leaf: those columns read on the third copy raw/scans/pl064-w3. Numbered, letter and asterisk layers: checked zero. Two figures (f01 p163, f02 p164) recovered via data/plate-figures/7771.tsv; Greek read at the plate, no patch needed."
+  },
+  {
    "idno": "7782",
    "series": "pl",
    "volume": 64,
