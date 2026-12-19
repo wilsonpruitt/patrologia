@@ -850,3 +850,170 @@ sed*; ⟦s7⟧ *non habeat*; ⟦s8⟧ *non vult … sed … non desit … sed*. 
   1084C–D, chunk 0014) is NOT collated; stint 7 collates it (p549 foot already viewed: no notes).
 - For the blind read: 0012 ⟦p1⟧ ⟦s14⟧ (`[cj:]` *effecto*) and ⟦p3⟧ ⟦s8⟧ *ab effectis, id est a causae effectis* (same formula, left literal);
   0013 ⟦p3⟧ ⟦s4⟧ (`[cj:]` *angendi*; *augendi* the alternative); 0011 ⟦p3⟧ ⟦s16⟧–⟦s18⟧ the model argument from consequents.
+
+## Stint 7 (chunk 0014, 1083B–1090D, 3,244 Latin words; p549 lower section–p552 to 1090D collated word by word)
+
+### Collation result
+p549 below the LIBER TERTIUS head (left 1083B–D, right 1084B–D, owed from stint 6), pp. 550 and 551 whole, and p552 down to *… quod uno
+declaratur exemplo.* (1090D), read at 300 dpi against the chunk text (600 dpi at 1086B, 1086D, 1087A, 1087D, 1088D and the p552 foot),
+corners first (1083/1084, 1085/1086, 1087/1088, 1089/1090; running heads AN. MANL. SEV. BOETII / IN TOPICA CICERONIS COMMENTARIA. LIB. III.).
+Column marks A–D all where the TEI anchors them (the gutter letters serve both columns: 1083C/1084C, 1083D/1084D on p549). No figures;
+**no foot notes on any of the four pages** (each page foot viewed whole; p552 a short rule and a raised sort under the right column, spacing
+material, no text, w2 nothing there). Three TEI faults and one point → PENDING patches (§2 form, below); one plate defect → `[sic:]`;
+otherwise the TEI is the plate word for word. Every variant and defect site re-read on the second printing (w2 p536 = 1085/1086, p537 =
+1087/1088, p538 = 1089/1090; map (col − 13)/2 holds; w2 p536's left margin is clipped by about six sorts), and 1085B also on the third copy
+`raw/scans/pl064-w3/pl64-w3.pdf` (p549 = 1085/1086 there; a first-printing copy).
+Setting: chunk 0014 is ONE printed paragraph, roman, indented (*Antequam*), 1083B–1090D, 146 sentences; no lemma inside it; Cicero is not
+quoted in it. The anchors [1083B]→[1083D]→[1084B]→[1084C]→[1084D] follow the plate's lower section (left column, then right), as stint 1
+found. [1089B] and [1090D] stand between sentences without stamps of their own (⟦s108⟧, ⟦s144⟧); kept there.
+
+### PENDING TEI patches (stint 7; the English renders the construing printing; no marker)
+- **1086B** (0014 ⟦s49⟧) *In hoc igitur quaetio est* → *quaestio*. Our p550 prints *quætio* (the *s* not set, 600 dpi); w2 p536 prints
+  *quaestio*. E11 (the construing printing; a printing difference, no `[sic:]`). English "the question". Proposed patch:
+  `{"col":"1086B","find":"In hoc igitur quaetio est","replace":"In hoc igitur quaestio est"}`.
+- **1086D** (0014 ⟦s55⟧) *eum fuerit in usu quaestio* → *cum*. Both printings print *cum* (our p550 at 600 dpi, w2 p536); *eum* is the
+  digitization's. English "since the question was in use". Proposed patch:
+  `{"col":"1086D","find":"eum fuerit in usu quaestio","replace":"cum fuerit in usu quaestio"}`.
+- **1087A** (0014 ⟦s62⟧) *cum eo nupta esset muner quicum* → *mulier*. Our p551 prints *muner* (600 dpi, clear); w2 p537 prints *mulier*.
+  E11, as 1086B. English "the woman". Proposed patch:
+  `{"col":"1087A","find":"nupta esset muner quicum","replace":"nupta esset mulier quicum"}`.
+- **1087D** (0014 ⟦s77⟧) *argumentum ducitur ab effectis Efficitur enim* → *ab effectis. Efficitur*. Both printings print the point (our p551
+  at 600 dpi, *ab ef-|fectis.*; w2 p537); the TEI drops it, running two printed sentences into one stamp. English carries the plate's point
+  ("from effects. For it is effected …") inside ⟦s77⟧ (no new stamp: mark-sentences is not re-run). Proposed patch:
+  `{"col":"1087D","find":"ducitur ab effectis Efficitur","replace":"ducitur ab effectis. Efficitur"}`.
+
+### Markers
+- **1085B, 0014 ⟦s30⟧ `[sic: *relatiotionem*]`.** *quod ad ejus ducitur relatiotionem*: our p550 prints *relatio-|tionem*, the syllable
+  *tio* set twice across the line break (300 dpi, clear); the third copy (w3 p549, first printing) the same; = TEI. A non-word, Migne's
+  type in the first printing (two physical copies agree), so `[sic:]` with the sense beside it: "to its relation [sic: *relatiotionem*]"
+  (Pattern 7 amended; 7a⁗: nothing governed is lost). ⚑ **w2 p536 is clipped here**: it sets *rela-|* and the next line opens with about
+  six sorts cut off before *, ac sine*; the width fits *tionem* and not *tiotionem*, so the second printing very probably prints
+  *relationem*. That is inference from a margin, not a reading, so E11 is not applied. **For the orchestrator:** if another copy of the
+  second printing shows *relationem*, this becomes an E11 printing difference: withdraw the `[sic:]`, keep "relation", and file the patch
+  `{"col":"1085B","find":"ducitur relatiotionem","replace":"ducitur relationem"}`.
+- **1089D, 0014 ⟦s122⟧ `[cj: *similitudinis*; read *dissimilitudinis*, "of unlikeness"]`.** *Rursus quoniam differentia similitudinis
+  auctor est, dissimilius est id quod ab aliquo differt, quam id quod consequitur vel antecedit*: *similitudinis* in both printings (our
+  p552, w2 p538), = TEI. A real word whose faithful English ("difference is the author of likeness") gives the premise the opposite force
+  to its own conclusion (what differs is MORE UNLIKE); the parallel steps ⟦s121⟧ (likeness holds nearness) and ⟦s123⟧ (the contrary departs
+  furthest) want "difference is the author of unlikeness". Faithful English kept, gloss beside it (Pattern 18).
+
+### Printing differences and plate marks (E11; no marker, no patch)
+- **1086B ⟦s44⟧** *matrifamilias uxori.*: ours a worn low mark (comma or point), w2 p536 a point (= TEI). **1088D ⟦s101⟧** *justum est.*:
+  ours a worn low mark, w2 p537 a point (= TEI). Nothing changes.
+- Worn sorts, TEI sound: p549 *terminuuque* (terminumque); p550 *codcm* (eodem), *ci ox* (ei ex), *carum* (earum); p552 *illud 'dem* (idem;
+  w2 *idem*).
+
+### Sense, as printed (no marker)
+- **⟦s1⟧** *pauca … mihi videntur esse tractanda* "a few things … seem to me to need handling" (gerundive; *tractare* "handle", stint 3).
+- **⟦s2⟧** *atque illud quidem planissime expeditum est, ipsos dici terminos illos …, horum esse alterum praedicatum, alterum vero subjectum,
+  superior expeditio patefecit*: two main verbs for one object clause (anacoluthon), commas as printed; "and that indeed has been most plainly
+  disentangled, that those terms … are said to be the very things, …, the earlier disentangling laid open." *expedire / expeditio*
+  "disentangle / disentangling" (stint 4); *qui in quaestione versantur* "which turn about in the question" (*versari*, here and ⟦s21⟧, ⟦s88⟧).
+- **⟦s3⟧, ⟦s4⟧, ⟦s7⟧, ⟦s9⟧, ⟦s14⟧–⟦s16⟧, ⟦s138⟧, ⟦s143⟧** *idem (esse) … quod …*: the identity idiom, "is the same as" (stint 3), NOT the ruled
+  *hoc esse A quod B*. ⟦s3⟧ *neque enim est aliud esse quemlibet terminum in quaestione propositum, quam totum esse terminum eumdem …*:
+  "it is not one thing that any term you please be proposed in the question, and another that the whole be the same term …".
+- **⟦s9⟧** *si locus haeret …, atque ab ipso de quo quaeritur capi non potest, argumentum fieri potest*: no expressed subject for *capi*;
+  rendered "and from the very thing about which it is asked it cannot be taken", nothing supplied.
+- **⟦s10⟧** *Sed haec differentia ipsum est quod confuse ac singulariter intelligitur*: *haec differentia* has no verb of its own (the
+  difference is then stated); rendered "But this difference, the thing itself is that which is understood confusedly and singly", no verb
+  supplied and no stronger mark than the comma English needs. [1084B] falls between *singulariter* and *intelligitur*; placed after "singly".
+- **⟦s13⟧** *illud … illud* "the one … the other"; *res significationi supposita* "the thing placed under the signification".
+- **⟦s19⟧** *siquidem orationem, rem vocari placet* "if indeed it is pleasing to call a speech, a thing" (the printed comma kept between the
+  two accusatives). *placet* (impersonal), not *placitum*: no placitum site.
+- **⟦s23⟧** *quem partium collectione conjungit*: literal gathering, "by the gathering of the parts", logged (§0 *colligere/collectio*).
+  ⟦s26⟧ *conventus partium* "the coming-together of the parts".
+- **⟦s27⟧** *cujus intelligentiam signat* "whose understanding it signs" (*signare* kept apart from *designare* "designate" and *significare*
+  "signify"); *de quo versatur intentio* "about which the intent turns" (stint 6).
+- **⟦s29⟧, ⟦s31⟧–⟦s35⟧, ⟦s128⟧, ⟦s130⟧** *ad aliquid* "towards something" (stint 4's row, kept even where the category of relatives is meant);
+  *relativa praedicatione* "relative predication"; *relative* "relatively"; ⟦s31⟧ *in praedicamentis* lower case on the plate: "in the
+  categories", roman (7771 *praedicamentum* "category"; stint 2's lower-case rule).
+- **⟦s31⟧** *Nam si id de quo quaeritur … perpendas, ea quae perhibentur affecta … consideres, nihil enim …*: the *si* clause's apodosis runs
+  into a fresh *enim* clause (anacoluthon), rendered as printed with "thou wouldst consider" (§1 thou).
+- **⟦s32⟧** *alterius se statim subjicit intellectus* "the understanding of the other at once subjects itself" (*subjicere* "subject", §0).
+- **⟦s39⟧** *id de quo quaeritur in forma, haerere necesse est*: the printed comma kept, "that about which it is asked, in the form, must
+  needs be fixed".
+- **⟦s48⟧** *res siquidem de quo quaeritur*: masculine *quo* after *res*; no English exponent (Pattern 9).
+- **⟦s53⟧** *in arca ne sit positum, an in nominibus scriptum*: the enclitic *-ne* set apart (stint 5's 1072D case), "whether it is placed
+  in the chest, or written in book-entries". Not a negative.
+- **⟦s61⟧** *Consecutum est viri culpa factum esse divortium, nihil apud patrem pro liberis permanere*: two accusative-infinitive clauses in
+  asyndeton; rendered as printed, "It has followed, that the divorce was made by the husband's fault, that nothing remains …".
+- **⟦s62⟧–⟦s66⟧** the model argument "from consequents" (stint 6's 0011 ⟦p3⟧ case restated): ⟦s63⟧ *Si quid … oporteret, … cum eo nupta
+  esset mulier, quicum connubii jus esset* (affirmative consequent), ⟦s65⟧ *non cum eo nupta esse cum quo connubii jus erat … nihil … manere
+  oportere*. Every negative carried; the logic is Boethius's. ⟦s64⟧ *Consequens vero, cum eo mulier nupta, …* has no verb: none supplied
+  ("But the consequent, the woman married …").
+- **⟦s70⟧** *Pugnat … invitam reddere et recte accipere* "to give back unwilling and to receive rightly fight" (*pugnare* "fight", kept
+  apart from *repugnare* "be incompatible"; singular verb, plural English).
+- **⟦s77⟧** *Quoniam ergo in manum ex conventione perficitur*: *in manum … conventione* split by *ex* as printed; "since therefore from the
+  coming into the hand it is perfected".
+- **1088A ⟦s82⟧** *Contrariae vero, si a minore argumentum ducatur, …*: *Contrariae* in both printings (our p551, w2 p537), = TEI; a real
+  form (feminine plural) with no noun and no construction (*Contra vero* or *E contrario* would give "But conversely"). The sentence's sense
+  is clear either way, so no `[cj:]`; rendered "But contrary ones, if …". For the blind read.
+- **1088B ⟦s86⟧** *Ac de vi quidem locorum, quoque a se non quaestiones et loci argumentorum separentur, haec dicta sint*: both printings
+  (our p551, w2 p537), = TEI. *quoque* taken as *quo* + *-que* (the subjunctive wants an interrogative): "and by what questions and the places
+  of arguments are not separated from one another". The *non* is printed and carried; whether Boethius summed up how question and place are
+  NOT separated (⟦s21⟧–⟦s27⟧, the places fixed in the term) or how they ARE (⟦s36⟧–⟦s85⟧, "in the one … in the other") is not decidable from the
+  plate. **For the blind read (polarity-adjacent; nothing fired).**
+- **⟦s99⟧** *quoniam sine his esse non possunt quorum prima sunt conjugata*: the relative left ambiguous as printed, "since they cannot be
+  without those of which the first are conjugates".
+- **1088D ⟦s101⟧** *Nam id quod justum est. et justitia participat, et …*: point and lower case as printed (Pattern 8; w2 the same): "For that
+  which is just. both participates in justice, and …".
+- **⟦s108⟧** *illud idem … illud idem* "that same thing … that same thing".
+- **⟦s111⟧** *ad amica sibi affecta* "to the things disposed that are friendly to itself" (*sibi* reflexive to *res*, the subject).
+- **⟦s112⟧** *sed inter se judicii* "but of judgement among themselves": printed *judicii* in both printings (*indicii* "of indication"?
+  would ease it); real word, construes thinly, rendered as printed. Logged.
+- **⟦s120⟧** *plus etiam est contrarium quam repugnans* "more also is the contrary than the incompatible" (no infinitive in this member,
+  against *simile esse*, *differre* before it).
+- **⟦s123⟧** *ab eo qui contrarium est* "from that which is contrary" (masculine *qui*; Pattern 9).
+- **⟦s125⟧** *Praeterea a comparatione loci, postremum ordinem tenent*: the printed comma kept.
+- **⟦s135⟧** *quia non si quid in argumentis fuerit sumptum, illud … locus dicendus est, nisi non solum insit …*: "that not, if anything has
+  been taken up in arguments, is that to be called the place …, unless it not only is in …".
+- **⟦s141⟧** *animalium inanimatum* "of animals the inanimate" (genitive plural as printed); *igitur ne animal quidem vivere* "therefore not
+  even does to live follow the animal" (the verb supplied from the same sentence, stint 5 precedent).
+- **⟦s142⟧** *quamvis genus hujusmodi contineat argumentum* "although an argument of this kind contains the genus" (subject fixed by ⟦s144⟧
+  *Hoc … argumentum, et genus continet*); *animali esse, substantiae est esse* "for an animal to be is to be of substance".
+- **⟦s146⟧** *facile in reliquis colliget* draws a conclusion → "he will easily infer" (§0 ruling).
+
+### Glossary additions (stint 7; §0 kept)
+| Latin | English | first / note |
+|---|---|---|
+| *vis atque ordo locorum* | the force and order of the places | 1083B |
+| *versari (in quaestione)* | to turn about (in the question) | 1083C |
+| *expeditio* | disentangling | 1083C (stint 4 *expedire* "disentangle") |
+| *confuse; singulariter; implicite* | confusedly; singly; implicitly | 1083D, 1088C |
+| *dispertire; dinumerare* | to part out; to count out | 1084B, 1088D |
+| *significatio; signare; denotare* | signification; to sign; to denote | 1083D, 1084C, 1085A |
+| *respicere; respicientia* | to look back upon; looking back upon | 1085A (as 0004/0008) |
+| *ad aliquid; relatio; relativa praedicatio; relative* | towards something (stint 4); relation; relative predication; relatively | 1085B–D |
+| *praedicamenta (in praedicamentis)* | the categories | 1085C (7771 "category") |
+| *conventus partium; conjunctio partium* | the coming-together of the parts; the conjunction of the parts | 1085A |
+| *altrinsecus* | on the other side | 1085D |
+| *pugnare* | to fight | 1087C (kept apart from *repugnare* "be incompatible") |
+| *apponere; annumerare; praeponere* | to set beside; to number in addition / to number among; to put before | 1088C–1089A |
+| *inflexio; inflexum vocabulum* | inflexion; inflected word | 1088D (stint 4 *inflectere* "inflect") |
+| *conformare; conficere* | to shape; to make up | 1090A (0002 *conformat* "shapes") |
+| *amica (sibi)* | friendly (to itself) | 1089B (stint 4 *amica* "friendly things") |
+| *vicinitas (naturalis)* | (natural) neighbourhood | 1089C |
+| *evidens* | evident | 1089C |
+| *fusilia metalla; lapides; inanimatum; animal* | fusible metals; stones; the inanimate; animal | 1090C |
+
+**placitum sites:** none in 0014 (none in the work, §0; ⟦s19⟧ *placet* is impersonal "it is pleasing").
+
+### Polarity read (own, stint 7)
+Every *non / nec / neque / nisi / ne / nullus / nihil / nunquam / minime* in 0014 checked against the English: ⟦s3⟧ *neque … aliud … quam*;
+⟦s4⟧ *non est dubium quin*; ⟦s9⟧ *Neque … non potest … potest*; ⟦s13⟧ *non sunt dubiae*; ⟦s17⟧ *neque … nec … nec*; ⟦s28⟧ *non idem*; ⟦s29⟧
+*non videntur*; ⟦s30⟧ *nunquam*; ⟦s31⟧ *nihil … ex se ipso esse potest … non tamen ita*; ⟦s32⟧ *non potest*; ⟦s33⟧ *nec*; ⟦s44⟧ *non esse …
+non fuerit … tantum*; ⟦s48⟧ *non sibi, sed*; ⟦s49⟧ *non oportet … sicut nec*; ⟦s53⟧ *minime*; ⟦s55⟧ *minime … non potest … sed potius*; ⟦s57⟧
+*nunquam*; ⟦s58⟧ *minime*; ⟦s60⟧ *nullo modo*; ⟦s61⟧ *nihil*; ⟦s62⟧ *non esset*; ⟦s65⟧ *non cum eo … minime … nihil*; ⟦s66⟧ *nulla*; ⟦s68⟧
+*minime*; ⟦s73⟧ *non oportere … non is*; ⟦s81⟧ *minime … neque*; ⟦s82⟧ *minime … ne … quidem*; ⟦s86⟧ *non* (flagged above); ⟦s94⟧ *nihil*;
+⟦s98⟧ *nihil … sed tantum*; ⟦s99⟧ *jam non … sed … non possunt*; ⟦s100⟧ *Nihil … nisi*; ⟦s104⟧ *ne … quidem … sed*; ⟦s105⟧ *nihil*; ⟦s108⟧
+*nec … sed*; ⟦s109⟧ *nihil … nisi*; ⟦s112⟧ *non eo modo … non sunt … sed*; ⟦s122⟧ the `[cj:]` (no negative involved; the polarity of
+*similitudinis/dissimilius* is the crux); ⟦s133⟧ *non faciant … non inter … sed*; ⟦s135⟧ *non si … nisi non solum … verum etiam*; ⟦s137⟧
+*non statim … nisi*; ⟦s138⟧ *non idem … ne … quidem … neque*; ⟦s139⟧ *nunquam … ne … quidem*; ⟦s140⟧ *non ex genere … sed potius*; ⟦s141⟧
+*non sequitur … ne … quidem*; ⟦s142⟧ *Non ergo … sed potius … non est, sed*; ⟦s143⟧ *Non est*; ⟦s145⟧ *non quid … sed … neque*. All carried;
+no litotes resolved.
+
+### Owed to stint 8
+- **Page split at the boundary:** p552 right column below 1090D (the italic lemma *Quando ergo unusquisque … explicat quid sit.* and
+  *Propositis igitur breviter argumentorum locis, eos-*, chunk 0015) is NOT collated; stint 8 collates it (p552 foot already viewed: no notes).
+- For the blind read: 0014 ⟦s122⟧ (`[cj:]` *similitudinis*); ⟦s86⟧ *quoque a se non … separentur* (polarity-adjacent, nothing fired); ⟦s82⟧
+  *Contrariae vero*; ⟦s30⟧ `[sic: *relatiotionem*]` (E11 question above); ⟦s112⟧ *inter se judicii*.

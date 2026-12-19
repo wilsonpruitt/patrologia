@@ -1,0 +1,51 @@
+{
+ "_note": "Stint-scoped plate-read record, C12g (stint 7) for 7778, 2026-12-19. MERGE INTO data/plate-reads.json under works.7778 (stint 8 writes data/briefs/7778-PLATE-READS-h.json). p549 below the LIBER TERTIUS head (left 1083B-D 'Antequam latiorem ... ac singulariter', right 1084B-D 'intelligitur, ut homo ... quod totum, quo-', owed from stint 6), pp. 550 and 551 whole, and p552 down to 1090D '... quod uno declaratur exemplo.' collated WORD BY WORD at 300 dpi against src/latin/7778 chunk 0014 (600 dpi at 1086B, 1086D, 1087A, 1087D, 1088D and the p552 foot); corners read; every foot of page viewed whole (no notes). Variant and defect sites re-read on the second printing (w2 p536 = 1085/1086, p537 = 1087/1088, p538 = 1089/1090 at 300 dpi; map (col - 13)/2 holds) and, for 1085B, on the third copy raw/scans/pl064-w3/pl64-w3.pdf p549 = 1085/1086 (first printing, 100 dpi). p552 right column below 1090D (the lemma 'Quando ergo unusquisque ...' and 'Propositis igitur breviter ...', chunk 0015) viewed for notes only, NOT collated: stint 8 collates it.",
+ "7778": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 15)/2 (confirmed at the corners pp. 549-552)",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf; PDF page = (column - 13)/2 (confirmed at the corners w2 pp. 536, 537, 538; the left margin of w2 p536 is clipped by about six sorts)",
+  "reads": [
+   {
+    "page": "p549",
+    "from": "1083B",
+    "to": "1084D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1083 / 1084",
+    "found": "owed from stint 6: the lower section below the full-width LIBER TERTIUS head, left 1083B-D ('Antequam latiorem M. Tullii divisionem ... Sed haec differentia ipsum est quod confuse ac singulariter') and right 1084B-D ('intelligitur, ut homo, in eo inest totum suum ... fit ipsum totum, locus; quod totum, quo-'), collated word by word against chunk 0014; = TEI throughout (worn: 'terminuuque' = terminumque). Gutter marks C and D at the heights the TEI anchors 1083C/1084C and 1083D/1084D. One printed paragraph, roman, indented ('Antequam'), running on to 1090D. No figures; foot of page empty"
+   },
+   {
+    "page": "p550",
+    "from": "1085A",
+    "to": "1086D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1085 / 1086",
+    "found": "both columns collated word by word against chunk 0014; = TEI except: 1085B plate 'relatio-|tionem' (syllable doubled across the line break; third copy w3 p549 the same; w2 p536 sets 'rela-|' with the next line's opening clipped, about six sorts, which fits 'tionem' but is not read) = TEI 'relatiotionem' -> [sic:]; 1086B plate 'quætio' (s dropped; 600 dpi), w2 p536 'quaestio' -> PENDING patch quaetio->quaestio (E11); 1086D plate 'cum fuerit in usu quaestio' (600 dpi; w2 p536 the same), TEI 'eum' -> PENDING patch. 1086B ours 'matrifamilias uxori' + a worn low mark, w2 'uxori.' (= TEI); nothing changes. Worn sorts, TEI sound: 'codcm' (eodem), 'ci ox' (ei ex), 'carum' (earum). Running head IN TOPICA CICERONIS COMMENTARIA. LIB. III. No figures; foot of page empty"
+   },
+   {
+    "page": "p551",
+    "from": "1087A",
+    "to": "1088D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1087 / 1088",
+    "found": "both columns collated word by word against chunk 0014; = TEI except: 1087A plate 'muner quicum connubii' (600 dpi), w2 p537 'mulier' -> PENDING patch muner->mulier (E11); 1087D plate 'ab ef-|fectis. Efficitur' (point printed, 600 dpi; w2 p537 the same), TEI 'ab effectis Efficitur' -> PENDING patch (point). 1088A 'Contrariae vero' and 1088B 'quoque a se non quaestiones' printed so in both printings (w2 p537), = TEI. 1088D 'justum est.' ours a worn low mark, w2 p537 a point (= TEI). Running head AN. MANL. SEV. BOETII. No figures; foot of page empty"
+   },
+   {
+    "page": "p552",
+    "from": "1089A",
+    "to": "1090D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1089 / 1090",
+    "found": "left column and right column down to '... quod uno declaratur exemplo.' (1090D) collated word by word against chunk 0014; = TEI throughout, incl. 1089D 'quoniam differentia similitudinis auctor est' (w2 p538 the same; [cj:] dissimilitudinis). Worn: 'illud 'dem' (idem; w2 'idem'). Below 1090D in the right column the italic lemma 'Quando ergo unusquisque ... quid sit.' and 'Propositis igitur breviter argumentorum locis, eos-' (chunk 0015) viewed for notes only, NOT collated (owed to stint 8). Foot: a short rule and a small raised sort under the head of the right column's last line (600 dpi: spacing material, no text follows; w2 p538 nothing there); no note. Running head IN TOPICA CICERONIS COMMENTARIA. LIB. III. No figures"
+   }
+  ]
+ }
+}
