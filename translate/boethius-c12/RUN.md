@@ -9,6 +9,7 @@ Wilson 2026-12-19: "Opus go" (≈6–6.5M). Brief `data/briefs/BOETHIUS-C12-BRIE
 | 3 | 0004–0005 (1054B–1060B) | 2,715 | none | 0 notes pp.534–537; 0 pending patches; E11 1059D *Diffinio/Diffinitio*; lemmata italic, indented, own paragraph (Cicero inside prose stays roman); 16 glossary rows (haerere/inhaerere/adhaerere; tractare "handle"); p537 below 1060B owed to 0006 |
 | 4 | 0006–0008 (1060B–1068C) | 3,650 | cj 1063A *nomina*→*nominis*; cj 1063C *mentientes*→*metientes*; cj 1068A *nos*→*eos*; d 1068C *ad … ad* | 0 notes pp.537–541; 0 patches; LIBER SECUNDUS head "BOOK TWO."; E11 1068C *affecta/effecta*, *vel quae sit/vel sit*; 27 glossary rows (lex Aeliasanctia as printed; *assiduus/as/aes* kept Latin; *finitimus* "neighbouring", departs from tier, reason in cruces); p541 below 1068C owed to 0009 |
 | 5 | 0009–0010 (1068C–1075C) | 2,961 | cj 1073C *oleasque*→*oleariasque*; cj 1075B *abjunctis*→*adjunctis* | 0 notes pp.541–545; συζυγία ×3 read 600 dpi (accent worn on ours, w2 acute); 3 pending patches (1069D *mulien*; 1070D *contrabitur*; 1074D *confeceret*); 23 glossary rows (Roman-law: in manum convenire, farreatio/coemptio, capite diminutus, tabulae "tablets", nomina "book-entries"); p545 below 1075C owed to 0011 |
+| 6 | 0011–0013 (1075C–1084B) | 3,620 | cj 1079B *effecto*→*affecto*; cj 1082C *angendi*→*tegendi* (alt. *augendi*) | 0 notes pp.545–549; LIBER TERTIUS "BOOK THREE."; ἀτέχνους read 600 dpi, TEI agrees; 1 pending patch (1077D *usum fructum*→*usumfructum*, division only); ~35 glossary rows (damnum infectum "threatened damage", stillicidium "eavesdrip", usucapere "to usucapt" ⬜ register check); p549 below the book head owed to 0014 |
 
 ## Orchestrator rulings
 - 2026-12-19 1042C *eges* patch: leave pending; fold after the stints (chunks edited in place, stamps unchanged), as C11.
@@ -19,8 +20,9 @@ Wilson 2026-12-19: "Opus go" (≈6–6.5M). Brief `data/briefs/BOETHIUS-C12-BRIE
 - ~~p534 below the 1054B lemma~~ done, stint 3.
 - ~~p537 below the 1060B lemma~~ done, stint 4.
 - ~~p541 below 1068C~~ done, stint 5.
-- p545 below the 1075C lemma + col. 1076: collate with chunk 0011 (foot checked zero).
-- For the blind read: 1066B ⟦s41⟧ (polarity question, nothing fired); 1064A ⟦s26⟧ *hanc intulit conclusionem*; 0010 ⟦p7⟧⟦s21⟧ *Quid enim officere potest, ne …*; 0010 ⟦p2⟧⟦s2⟧ lemma *Non si … idcirco*.
+- ~~p545 below 1075C + col. 1076~~ done, stint 6.
+- p549 below the LIBER TERTIUS head (1083B, 1084C–D): collate with chunk 0014 (foot checked zero).
+- For the blind read: 1066B ⟦s41⟧ (polarity question, nothing fired); 1064A ⟦s26⟧ *hanc intulit conclusionem*; 0010 ⟦p7⟧⟦s21⟧ *Quid enim officere potest, ne …*; 0010 ⟦p2⟧⟦s2⟧ lemma *Non si … idcirco*; 0012 ⟦p1⟧⟦s14⟧ *effecto* cj; 0012 ⟦p3⟧⟦s8⟧ *ab effectis, id est a causae effectis* (literal); 0013 ⟦p3⟧⟦s4⟧ *angendi* cj; 0011 ⟦p3⟧⟦s16⟧–⟦s18⟧ consequents example as printed. Register: *usucapere* "to usucapt".
 - [nt:] for asterisk notes at 1096B (0016), 1119B (0023), 1169D (0040).
 - Greek accents at 150 dpi only: 1108D/1109B σχήματα, 1112B συζυγίαν, 1115D ἐπαγωγὴ: re-read at 300+.
 

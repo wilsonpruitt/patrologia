@@ -1,0 +1,61 @@
+{
+ "_note": "Stint-scoped plate-read record, C12f (stint 6) for 7778, 2026-12-19. MERGE INTO data/plate-reads.json under works.7778 (stint 7 writes data/briefs/7778-PLATE-READS-g.json). p545 below the 1075C lemma (left column 'Antecedentia sunt' onward and the whole right column, owed from stint 5), pp. 546, 547, 548 whole, and p549 upper section (1083A-B left, 1084A-B right) down to the full-width LIBER TERTIUS head, collated WORD BY WORD at 300 dpi against src/latin/7778 chunks 0011-0013 (600 dpi at the Greek 1082A/B); corners read; every foot of page viewed whole (no notes); variant and defect sites re-read on the second printing (w2 p531 = 1075/1076, p533 = 1079/1080 at 300 dpi, p534 = 1081/1082 at 300/600 dpi; w2 p532 and p535 not needed: no variant site on those columns). p549 below the LIBER TERTIUS head (1083B 'Antequam latiorem' onward, chunk 0014) viewed for notes only, NOT collated: stint 7 collates it.",
+ "7778": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 15)/2 (confirmed at the corners pp. 545-549)",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf; PDF page = (column - 13)/2 (confirmed at the corners w2 pp. 531, 533, 534)",
+  "reads": [
+   {
+    "page": "p545",
+    "from": "1075C",
+    "to": "1076D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1075 / 1076",
+    "found": "owed from stint 5: left column below the lemma 'Ab antecedentibus ... nihil oportet.' ('Antecedentia sunt ... a marito retinetur,') and the whole right column ('usque ad mediam partem ... Non autem omnibus erat connubium cum Romanis,') collated word by word against chunk 0011; = TEI throughout, incl. the lemma 'A consequentibus: Si mulier ... pro liberis manere nihil oportet' (1076D, italic, indented, own paragraph, printed WITHOUT a final point, as the TEI). D band mark beside 'Antecedens vero prius est'. Punctuation: 1076B ours 'divortium factum est, Non igitur' (comma before a capital), w2 p531 'factum est.Non igitur' (= TEI); nothing changes. Worn sorts, TEI sound: 'nibil' (nihil). No figures; foot of page empty"
+   },
+   {
+    "page": "p546",
+    "from": "1077A",
+    "to": "1078D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1077 / 1078",
+    "found": "both columns collated word by word against chunk 0011 and the head of 0012; = TEI except one word division: 1077D lemma plate 'ancillarum / usumfructum legavit a filio' (one word at the line start), TEI 'usum fructum' (PENDING patch, no English effect). Lemmata 'A repugnantibus ... invitum reddere.' (1077D) and 'Ab efficientibus causis ... ut suspendi non possit.' (1078C) italic, indented, own paragraphs; 1078C 'quod fornix vitii fecerit' printed vitii (= TEI). Running head IN TOPICA CICERONIS COMMENTARIA. LIB. II.; corner 1078 worn (8 broken). No figures; foot of page empty"
+   },
+   {
+    "page": "p547",
+    "from": "1079A",
+    "to": "1080D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1079 / 1080",
+    "found": "both columns collated word by word against chunk 0012; = TEI throughout, incl. 1079B 'in vitii restitutione, ex effecto, id est ex causa' (w2 p533 the same; [cj:] affecto), lemma 'Ab effectis rebus ... dotis nomine.' (1079B-C) and lemma 'Ex comparatione autem omnia valent ... paria jura desiderat.' (1080B), both italic, own paragraphs. Running head AN. MANL. SEV. BOETII. No figures; foot of page empty"
+   },
+   {
+    "page": "p548",
+    "from": "1081A",
+    "to": "1082D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1081 / 1082",
+    "found": "both columns collated word by word against chunks 0012-0013; = TEI throughout, incl. 1082C 'id jus esse angendi parietis communis' (w2 p534 at 600 dpi the same 'angendi'; [cj:] tegendi). Greek at 600 dpi: lemma (1082A) ἀτέχνους, smooth breathing clear, the epsilon and its accent worn on our copy, w2 p534 ἀτέχνους acute on the epsilon; body (1082B) ἀτέχνους, smooth breathing and acute clear; TEI agrees, no patch. Lemmata 'Quae autem assumuntur extrinsecus ... artis expertes.' (1082A), 'Ut si ita respondeas ... id tibi jus videri.' (1082B-C) and the head of 'His igitur locis qui sunt expositi' (1082D) italic, own paragraphs. The black blot before 'Ut si ita respondeas' (1082B, stint 1) confirmed: ink, not text. Worn: 'argumentnm'. Running head LIB. II.; no figures; foot: a short stroke under the left column, no note"
+   },
+   {
+    "page": "p549",
+    "from": "1083A",
+    "to": "1084B",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1083 / 1084",
+    "found": "upper section collated word by word against chunk 0013: left 1083A-B (end of the lemma '... non satiatum discedere.', italic, then 'Omne elementum ... et id', B band mark beside 'Cautissimeque adjecit'), right 1084A-B ('quod ex elementis efficitur ... habet proprium modum.'); = TEI throughout. Then a double rule and the full-width head LIBER TERTIUS., and the plate's reading order runs into 1083B lower left (stint 1's descent 1084B->1083 confirmed: plate order, no fault). Lower section (chunk 0014) viewed for notes only, NOT collated (owed to stint 7). Running head AN. MANL. SEV. BOETII; no figures; foot of page empty"
+   }
+  ]
+ }
+}

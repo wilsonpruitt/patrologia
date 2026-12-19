@@ -156,6 +156,10 @@ of *placitum* in 7778. Later stints: nothing to add unless a re-chunk changes th
 - **1074D** (stint 5, chunk 0010 ⟦p7⟧ ⟦s22⟧) *quae testamentum confeceret* → *confecerat*. Both printings print *confecerat* (our p544,
   w2 p530); *confeceret* is a non-word. English renders the plate, "had made". Proposed patch:
   `{"col":"1074D","find":"quae testamentum confeceret","replace":"quae testamentum confecerat"}`.
+- **1077D** (stint 6, chunk 0011 ⟦p4⟧ ⟦s1⟧, lemma) *ancillarum usum fructum legavit a filio* → *usumfructum*. Our p546 prints one word at
+  the line start (*ancillarum / usumfructum legavit*), as the lemma's own *usumfructum non amittet* and the prose throughout. A word
+  division of the digitization; no English effect ("the usufruct"). Proposed patch:
+  `{"col":"1077D","find":"ancillarum usum fructum legavit","replace":"ancillarum usumfructum legavit"}`.
 
 ## Stint 1 (chunks 0000–0001, 1039D–1048A, 3,017 Latin words; pp. 527–531 collated word by word)
 
@@ -663,3 +667,186 @@ fuit*; ⟦s24⟧ *non esset … minime*; ⟦s26⟧ *nunquam*; ⟦s27⟧ *non opo
 - **Page split at the boundary:** p545 below the 1075C lemma (*Antecedentia sunt*, chunk 0011, and the whole right column 1076) is NOT
   collated; stint 6 collates it (p545 foot already viewed: no notes).
 - For the blind read: 0010 ⟦p7⟧ ⟦s21⟧ *officere … ne* (polarity-adjacent); 0010 ⟦p2⟧ ⟦s2⟧ lemma *Non si … idcirco* word order.
+
+## Stint 6 (chunks 0011–0013, 1075C–1084B, 3,620 Latin words; p545 below the 1075C lemma–p549 upper section collated word by word)
+
+### Collation result
+p545 below the lemma *… nihil oportet.* (1075C, owed from stint 5: left column *Antecedentia sunt* onward and the whole right column
+1076), pp. 546, 547, 548 whole, and p549's upper section (1083A–B left, 1084A–B right) down to the full-width head, read at 300 dpi against
+the chunk text (600 dpi at the Greek), corners first (1075/1076, 1077/1078, 1079/1080, 1081/1082, 1083/1084; running heads AN. MANL. SEV.
+BOETII / IN TOPICA CICERONIS COMMENTARIA. LIB. II.). Column marks A–D all where the TEI anchors them. No figures; **no foot notes on any of
+the five pages** (each page foot viewed whole). One TEI word division → PENDING patch (§2: 1077D *usumfructum*); otherwise the TEI is the
+plate word for word. Variant and defect sites re-read on the second printing (w2 p531 = 1075/1076, p533 = 1079/1080, p534 = 1081/1082;
+map (col − 13)/2 holds).
+**p549 and the book head.** Upper section: 1083A–B left (end of the lemma *… non satiatum discedere.*, then *Omne elementum … et id*) and
+1084A–B right (*quod ex elementis efficitur … habet proprium modum.*); double rule; full-width **LIBER TERTIUS.**; the lower section
+(1083B *Antequam latiorem* …, chunk 0014) begins back at the left column. Stint 1's descent 1084B→1083 is the plate's reading order. Chunk
+0013's ⟦p6⟧ ⟦s1⟧ `[1083]` is the empty anchor paragraph of the head, kept empty in the English (stint 4's 0007 precedent); head
+`## BOOK THREE.`
+**Greek** (C1 rule, 600 dpi): 1082A lemma ἀτέχνους (our copy: smooth breathing clear, epsilon and accent worn; w2 p534 ἀτέχνους, acute on
+the epsilon); 1082B body ἀτέχνους (breathing and acute clear). TEI = plate; no patch. Kept in Greek; in the lemma it stands outside the
+italic, as the Latin chunk sets it.
+Setting: lemmata italic, indented, each its own paragraph: *A consequentibus …* (1076D, printed with NO final point, kept so), *A
+repugnantibus …* (1077D), *Ab efficientibus causis …* (1078C), *Ab effectis rebus …* (1079B–C), *Ex comparatione autem …* (1080B), *Quae autem
+assumuntur extrinsecus …* (1082A), *Ut si ita respondeas …* (1082B–C), *His igitur locis …* (1082D–1083A). All kept wholly italic. Cicero
+quoted inside the prose (1080D *Quod in re majori valet, valeat in minori*; 1081A, 1081B–C the *usus auctoritas* clauses; 1082C–D the
+Scaevola response) is roman on the plate and roman in the English. Commentary paragraphs roman, indented.
+
+### Markers
+- **1079B, 0012 ⟦p1⟧ ⟦s14⟧ `[cj: *effecto*; read *affecto*, "a thing disposed"]`.** *Argumentum ab eo quod in ipso est de quo agitur, id
+  est in vitii restitutione, ex effecto, id est ex causa*: *effecto* in both printings (our p547, w2 p533), = TEI. A real word whose faithful
+  English ("from a thing effected, that is, from the cause") makes the argument from efficient causes an argument from the effect, the
+  very place Cicero takes next (0012 ⟦p2⟧–⟦p3⟧). Every other place in this book is assigned by the same formula *ab affecto, id est …*
+  (1076C *affectum est*, 1077D *Ex affectis*, 1080D *ab affecto scilicet, id est a majori*, 1081A, 1081D, 1078C *velut affectum*), and the
+  cause is here the thing disposed. Faithful English kept, gloss beside it.
+- **1082C, 0013 ⟦p3⟧ ⟦s4⟧ `[cj: *angendi*; read *tegendi*, "of roofing"]`.** *Respondeas tu, inquit, Trebati, id jus esse angendi parietis
+  communis*: *angendi* in both printings (our p548, w2 p534 at 600 dpi), = TEI. A real word (*angere*, to squeeze, choke) whose faithful
+  English, "the right of choking a common wall", has no sense in the case; the question just put is *an sit aliquod jus tegendi* (⟦s3⟧) and
+  the lemma's *parietis communis tegendi causa*. A turned sort would give *augendi* ("of raising") instead; *tegendi* is preferred because
+  the sentence answers ⟦s3⟧'s question in its own word. Faithful English kept, gloss beside it.
+
+### Printing differences and plate marks (E11; no marker, no patch)
+- **1076B 0011 ⟦p1⟧ ⟦s23⟧/⟦s24⟧** ours *divortium factum est, Non igitur* (a comma before the capital), w2 p531 *factum est.Non igitur*
+  (= TEI). English follows the TEI's point.
+- **1082B** the black blot before *Ut si ita respondeas* (stint 1): ink, not text; nothing added.
+- Worn sorts, TEI sound: p545 *nibil* (nihil); p548 *argumentnm*; p546 corner 1078 (broken 8).
+
+### Sense, as printed (no marker)
+- **0011 ⟦p1⟧ ⟦s7⟧** the anchor [1075D] falls inside ⟦s7⟧ before *Antecedens vero prius est* (no stamp of its own); kept there.
+- **0011 ⟦p1⟧ ⟦s10⟧** *liberi retinentur in patrum arbitrio* "in the decision of their fathers" (*arbitrium* literal). *multabatur* "she was
+  mulcted" (*multare* "mulct" throughout).
+- **0011 ⟦p1⟧ ⟦s11⟧** Paulus, *Institutionum libri secundi titulo de Dotibus*: "in the title On Dowries of the second book of the
+  *Institutes*" (title italic, as Ulpian's *Institutes*, stint 5).
+- **0011 ⟦p1⟧ ⟦s19⟧** *quod non sua factum est, sed viri culpa divortium* "because the divorce was made not by her own fault, but by the
+  husband's" (word order normalized only within the clause; nothing supplied).
+- **0011 ⟦p1⟧ ⟦s27⟧** *versatur … intentio* "the intent turns on"; *quod quia praecedens est, affectum est* "which, because it is preceding,
+  is a thing disposed".
+- **0011 ⟦p1⟧ ⟦s28⟧** *sextas non retineri* "that the sixths are not retained" (plural as printed).
+- **0011 ⟦p2⟧** lemma printed without a closing point on our p545 (= TEI; w2 p531 prints *oportet.*): the English, following ours,
+  ends without a point (Pattern 8).
+- **0011 ⟦p3⟧ ⟦s4⟧** *cui princeps populusve … non permisisset*: dative *cui* with no antecedent; rendered "by one to whom"; *princeps*
+  "the emperor".
+- **0011 ⟦p3⟧ ⟦s15⟧** *Quod si per quod nihil dotis nomine manere oporteret, probaretur …*: construes thinly; rendered as printed, "But
+  if, by that through which it would be fitting that nothing remain …, it were proved …".
+- **0011 ⟦p3⟧ ⟦s16⟧–⟦s18⟧** the model argument "from consequents" as printed: the conditional in ⟦s16⟧ (*Si quid … oporteret, probatur …
+  cum eo nupta esse mulier, cum quo connubii jus erat*), the assumption ⟦s17⟧, and ⟦s18⟧ *Concludo antecedens: Nihil igitur …* (what is
+  concluded is the denial of ⟦s16⟧'s antecedent). The logic is Boethius's; nothing adjusted. For the blind read (polarity-adjacent; no
+  negative missing on the plate).
+- **0011 ⟦p4⟧ / ⟦p5⟧** *usumfructum legavit a filio … a secundo haerede* "bequeathed … the usufruct … from his son … from the second
+  heir" (the legacy charged on the heir; literal *a*, no explaining). *invitus* "unwilling"; *invito eo* "against the will of him".
+- **0011 ⟦p5⟧ ⟦s5⟧** the anchor [1078B] falls inside ⟦s5⟧ before *Quaeritur*; kept there.
+- **0011 ⟦p5⟧ ⟦s9⟧** *Repugnans vero est, si …* "And it is incompatible if …"; ⟦s11⟧ *Repugnat … invitum reddere ei quod est recte
+  accipere* "To give back unwilling … is incompatible with that which is to receive rightly".
+- **0011 ⟦p6⟧** lemma *non debebit praestare quod fornix vitii fecerit* "what fault the arch has made" (partitive *quod … vitii*); 0012
+  ⟦s13⟧ *quod fornix vitium fecerit* the same in English.
+- **0012 ⟦p1⟧ ⟦s7⟧** *signinam fabricam* "Signine work".
+- **0012 ⟦p1⟧ ⟦s11⟧** *Si penes parietis formam constitit ut eo adjungente parietem qui … promiserat, vitium fieret*: the relative *qui*
+  after *eo … parietem* rendered "when he was adjoining a wall who had promised" (the printed order kept as far as English allows).
+- **0012 ⟦p3⟧ ⟦s1⟧** *velut si quaerat* "as if one should ask" (no expressed subject).
+- **0012 ⟦p3⟧ ⟦s8⟧** *scilicet ab effectis, id est a causae effectis* "namely from effects, that is, from the effects of a cause": here, in the
+  place from effects, *effectis* construes and asserts nothing false, so no `[cj:]`; but the book's formula is *ab affecto/affectis, id est
+  …* (see the 1079B marker). Logged for the blind read.
+- **0012 ⟦p3⟧ ⟦s12⟧** *Sed dicat quis, ex eo quod …, id est approbare quod defunctae bona ad virum debeant pertinere*: no governing verb
+  for the *ex eo quod* clause (anacoluthon); rendered as printed. *id est* = "that is", not the *hoc esse A quod B* idiom.
+- **0012 ⟦p3⟧ ⟦s13⟧** *vel idem est, vel neutrum alteri causa est* "either is the same, or neither is cause to the other"; *ab effectis vero
+  non oportet aliud nisi causam probari* "but from effects it is fitting that nothing other be proved than the cause".
+- **0012 ⟦p4⟧** lemma *ut si in urbe fines non reguntur, nec aqua in urbe arceatur* "neither let water be kept off"; *licet idem exemplum
+  convertere, item.* "it is permitted to convert the same example, likewise." (printed point and word order kept); *et sunt caeterarum
+  omnium* "and it is among all the other things" (*aedes* "house", singular in English, §0 / stint 5).
+- **0012 ⟦p5⟧ ⟦s1⟧** the anchor [1080C] opens ⟦s1⟧ with no space before *A comparatione*, as the Latin; kept.
+- **0012 ⟦p5⟧ ⟦s8⟧** the anchor [1080D] stands between ⟦s8⟧ and *Hic igitur* (no stamp); kept there. Likewise [1081D] in ⟦s31⟧.
+- **0012 ⟦p5⟧ ⟦s19⟧** *eas firma juris auctoritate possideat* "possesses them by the firm authority of the law" (*auctoritas* here is not
+  the Roman-law *usus auctoritas*; §0 "authority").
+- **0012 ⟦p5⟧ ⟦s21⟧** *usus aedium unone anno, an biennio capiatur* "whether the use of a house is taken in one year, or in two years"
+  (*capere* = the *-capio* of usucapion; "taken" kept).
+- **0012 ⟦p5⟧ ⟦s27⟧** *concludit nihil definiens, nisi valeat aequitas …* "he concludes defining nothing, except, let equity avail …".
+- **0012 ⟦p5⟧ ⟦s37⟧** *ut quod medico in medicina, geometrae in geometria, caeterisque in propria studiorum facultate veritatis*: the genitive
+  *veritatis* hangs at the end (no noun to govern it); rendered "as what seems so to a physician in medicine, … of truth", the verb supplied
+  from *videntur* in the same sentence only.
+- **0012 ⟦p6⟧** lemma *ἀτέχνους* Greek kept; *artis expertes* "void of art" (7781 *artis expers* "void of art"). 0013 ⟦s4⟧ *inartificiales*
+  "inartificial" (7781).
+- **0013 ⟦p2⟧ ⟦s1⟧, ⟦p3⟧ ⟦s2⟧, ⟦s6⟧** the Scaevola definition: ⟦s2⟧ *id esse ambitus aedium solum, quod tecti diffusione tegeretur* IS the
+  ruled idiom, rendered subject-first, "what was covered by the spreading of the roof is the ground of the compass of the house"; the lemma's
+  and ⟦s6⟧'s *id/hoc … esse … quantum* are rendered the same way for consistency ("as much as the roof was projected … is the ground of the
+  compass of the house"). *solum* = "ground" (the noun), not "only", throughout.
+- **0013 ⟦p2⟧** lemma *ex quo in tectum ejus aedes qui protexisset aqua deflueret*: *aedes* (nominative/accusative) has no slot; rendered
+  "onto the roof of him who had roofed it over", *aedes* without an exponent. Logged.
+- **0013 ⟦p3⟧ ⟦s4⟧** *ut in ejus qui tegit non aliud quodlibet tectum stillicidii aqua fundatur*: *in ejus* with *tectum* understood from
+  *aliud … tectum*; rendered "onto the roof of him who roofs, and not any other roof you please". *Trebati* vocative "Trebatius"; *Respondeas
+  tu* "Thou shouldst respond" (§1 thou).
+- **0013 ⟦p3⟧ ⟦s7⟧** *Jus est igitur projicere tectum, qui intra ambitum … tegit* "It is the right therefore of him to project the roof who
+  roofs …" (*qui* without antecedent; "of him" the minimum English needs).
+- **0013 ⟦p4⟧** lemma *Utrum igitur hactenus satis est, … ? puto;* "Whether then thus far is it enough …? I think so;" (*puto* answers
+  the question); *sic accipiam* "I shall so entertain thee" (*accipere* of a guest; the feast image of the next clause).
+- **0013 ⟦p5⟧ ⟦s4⟧** *Idcirco quoniam argumentorum quaedam videntur esse principia, alioqui elementum omne …*: the *quoniam* clause has no
+  main clause (the plate's point after *principia* is a comma); rendered as printed, "Therefore, since they seem to be certain principles of
+  arguments; otherwise every element …". [1084A] falls between *id* and *quod*; kept.
+- **0013 ⟦p5⟧ ⟦s8⟧** *factaque est a convivando translatio jucundissima* "and a most pleasant transference has been made from feasting"
+  (*translatio* = metaphor; "transference" kept literal).
+- **0013 ⟦p5⟧ ⟦s10⟧** *quoniam secundus liber habet proprium modum* "since the second book has its own measure".
+
+### Glossary additions (stint 6; §0 kept)
+| Latin | English | first / note |
+|---|---|---|
+| *antecedens; consequens; repugnans; repugnare* | antecedent; consequent; incompatible; to be incompatible | 1075C (§0 *antecedentia, consequentia, repugnantia*) |
+| *aequale; simul; prius / posterius; minus* | equal; simultaneous; prior / later; lesser | 1075C |
+| *risibilis; arrogans; odiosus* | risible; arrogant; hateful | 1075C (*risibilis* as 7777/7789) |
+| *emancipatio; in patrum arbitrio; in patris potestate* | emancipation (§0); in the decision of their fathers; in the power of the father | 1075D |
+| *divortium; repudium; libellus repudii; nuntium mittere / remittere; nuntiare* | divorce; repudiation; bill of repudiation; to send / send back notice (stint 5); to announce | 1075D–1076B |
+| *multare (dotis parte); multandus; damnum (= loss)* | to mulct (of part of the dowry); to be mulcted; loss | 1075D, 1076B. *damnum* "damage" in the *damni infecti* case (below) |
+| *dos; dotis nomine; repetere; retinere; retentio; permansio* | dowry (§0); under the name of dowry; to claim back; to retain; retention; remaining | 1075D–1076A |
+| *Paulus, Institutiones, titulus de Dotibus* | Paulus, *Institutes*, the title On Dowries | 1075D |
+| *connubium; jus connubii; nuptiae; nupta* | connubium; right of connubium; nuptials (stint 5); married | 1076D. *connubium* kept as the Roman-law term, roman type, as *mancipium*/*nexum* (§0) |
+| *civis Romanus / Romana; Latinus; peregrinus; servus; princeps populusve* | Roman citizen / citizeness; a Latin; a foreigner; a slave; the emperor or the people | 1077A |
+| *impar matrimonium; suscipere (filios); procreare; applicari (matri)* | unequal marriage; to beget; to procreate; to be attached (to the mother) | 1077A–B |
+| *paterfamilias; ancillae; secundus haeres; haeres institutus; substituere; pubertas; succedere; agere; extorquere* | father of the family (stint 5); handmaids; second heir; instituted heir; to substitute; puberty; to succeed; to bring an action; to wrest | 1077D–1078A |
+| *recte accipere; invitus reddere; invito eo* | to receive rightly; to give back unwilling; against his will | 1077D, 1078B |
+| *contrarietas* | contrariety (stint 4) | 1078C |
+| *causae efficientes; efficiens causa; effecta / effectus; ab effectis rebus* | efficient causes; efficient cause; effects / effect; from things effected | 1078C–1079C (§0 *causa; effecta; efficiens*). The lemma's *effectis rebus* "things effected"; Boethius's *effecta* "effects" |
+| *damnum infectum; damni infecti promissio / promittere; satis dare (damni infecti)* | threatened damage; the promise / to promise against threatened damage; to give security (against threatened damage) | 1078C. The standard English term of Roman law (*cautio damni infecti*); no note |
+| *paries communis; paries directus / solidus / fornicatus; fornix; arcus; signina fabrica; demoliri; suspendi; sustineri; junctura* | common wall; straight / solid / arched wall; arch; arch; Signine work; to demolish; to be suspended; to be sustained; juncture | 1078C–1079A |
+| *praestare; restituere; restitutio; restaurare; pensare; obstringere* | to make good; to restore; restitution; to repair; to make good; to bind | 1078C–1079A (stint 5 *damna compensare* "make good the damages") |
+| *culpa; vitium (facere)* | fault / blame; fault (to make a fault, stint 5) | 1075C (*culpa* "fault" of the spouses in the divorce case; "blame" in the wall case, where *vitium* is already "fault") |
+| *in manum conventio; in manus viri conventio* | the coming into the hand (stint 5); the coming into the hands of the husband | 1079C |
+| *ex comparatione; a comparatione majorum / minorum / parium; tripartito scindi* | from comparison; from comparison of greater / lesser / equal things (§0); to be cut in three | 1080B–C |
+| *fines regere; aquam arcere; jus arcendi; meare; spatia* | to regulate boundaries; to keep off water; the right of keeping off; to pass; spaces | 1080B–C |
+| *valere* | to avail | 1080B (Cicero's *Quod in re majore valet, valeat in minore*) |
+| *usucapio; usucapere; usus (aedium); annuus; biennium; usus auctoritas* | usucapion (§0); to usucapt; use (of a house); annual; two years; use-and-warranty (§0) | 1080B–1081C |
+| *res mobilis; immobilis; fundus; aedes* | movable thing; immovable; land; house (§0) | 1081A–B |
+| *lex duodecim tabularum; taciturnitas legis; praescribere* | the law of the Twelve Tables; the silence of the law; to prescribe | 1081C |
+| *extrinsecus; ex auctoritate; auctoritas judicii* | from without (§0); from authority; the authority of judgement | 1081D–1082A |
+| *ἀτέχνους; artis expers; inartificialis* | ἀτέχνους (Greek kept); void of art; inartificial | 1082A–B (7781) |
+| *testimonia; tabulae; fama; rumor* | testimonies; tablets (stint 5); report; rumour | 1082A |
+| *solum (aedium); ambitus aedium; tectum; tegere; protegere; projicere tectum; stillicidium; servitus; vicinus* | ground (of the house); the compass of the house; roof; to roof; to roof over; to project the roof; eavesdrip; servitude (§0); neighbour | 1082B–D |
+| *respondere; responsum* | to respond; response | 1082B (the jurist's answer) |
+| *P. Scaevola; Trebatius* | P. Scaevola; Trebatius | 1082B |
+| *elementum; principium* | element; principle | 1083A |
+| *significatio; demonstratio* | signification; demonstration | 1083A (lemma) |
+| *epulae; avidus; satiatus; degustatus; reliquiae; convivari; translatio* | feasts; greedy; sated; having tasted; leftovers; to feast; transference | 1083A, 1084A |
+
+**placitum sites:** none in 0011–0013 (none in the work, §0).
+
+### Polarity read (own, stint 6)
+Every *non / nec / neque / nisi / ne / nullus / nihil / minime / neutrum* (and *invitus*) in 0011–0013 checked against the English: 0011
+⟦p1⟧ ⟦s17⟧ *non posse*; ⟦s18⟧ *non permittit*; ⟦s19⟧ *Non … sed … non sua … sed*; ⟦s20⟧ *non retineri*; ⟦s22⟧ *nullo modo*; ⟦s24⟧ *Non
+igitur*; ⟦s25⟧ *non multabitur … nihil … non multabitur … nihil*; ⟦s26⟧ *nihil*; ⟦s28⟧ *non retineri*; ⟦p2⟧ lemma *non esset … non
+sequuntur … nihil*; ⟦p3⟧ ⟦s2⟧ *non satis*; ⟦s3⟧ *non jure … non erant*; ⟦s4⟧ *Non … nec … non inter … non permisisset*; ⟦s5⟧ *non patrem*;
+⟦s6⟧ *non erat ×2*; ⟦s7⟧ *non erat*; ⟦s9⟧ *nullum … non sequantur*; ⟦s10⟧ *non sequuntur, ne … quidem … non sunt … non poterit*; ⟦s11⟧ *non
+erat … nihil*; ⟦s12⟧ *non permisso … non sequuntur, ne … quidem … non patrem*; ⟦s13⟧ *nihil … non erat*; ⟦s14⟧ *Non … sed*; ⟦s15⟧ *nihil …
+non esset*; ⟦s17⟧ *non est*; ⟦s18⟧ *Nihil … non sequuntur*; ⟦s20⟧ *nullum*; ⟦s22⟧ *non est … ne … quidem*; ⟦p4⟧ lemma *neque … non amittet
+… invito … non potest … invitum*; ⟦p5⟧ ⟦s3⟧ *neque*; ⟦s5⟧ *minime … invita*; ⟦s7⟧ *invitam*; ⟦s9⟧ *non recte ×2 … invitum*; ⟦s10⟧ *invitus …
+non*; ⟦s11⟧ *invitum*; ⟦s12⟧ *invito … non potest … invitae non poterit*; ⟦s16⟧ *non posse*; ⟦p6⟧ lemma *non debebit … Non … sed … non
+possit*. 0012 ⟦p1⟧ ⟦s3⟧ *non tempore, sed*; ⟦s10⟧ *non posset … non ea natura … non cogitur*; ⟦s11⟧ *non cogitur*; ⟦s12⟧ *non posset*; ⟦s13⟧
+*Non igitur*; ⟦s15⟧ *non culpa*; ⟦p3⟧ ⟦s1⟧ *non tempore … sed*; ⟦s4⟧ *non … sed*; ⟦s9⟧ *non ab effectis, sed*; ⟦s13⟧ *neutrum … ac non … non
+oportet aliud nisi*; ⟦s15⟧ *non separari*; ⟦p4⟧ lemma *non reguntur, nec … non appellantur*; ⟦p5⟧ ⟦s6⟧ *non patitur*; ⟦s8⟧ *non reguntur …
+ne … quidem*; ⟦s20⟧ *nihil*; ⟦s24⟧ *nec*; ⟦s26⟧ *non appellantur*; ⟦s27⟧ *nihil … nisi*; ⟦s28⟧ *nihil*; ⟦s34⟧ *etiamsi non*. 0013 ⟦p1⟧ ⟦s2⟧
+*non ipse … sed*; ⟦s3⟧ *Non … sed … nec … sed*; ⟦s5⟧ *non … sed*; ⟦p3⟧ ⟦s2⟧ *nec*; ⟦s4⟧ *non aliud … non esse juris*; ⟦s5⟧ *nisi … nihil*; ⟦s6⟧
+*ne … quidem … non quantum*; ⟦s7⟧ *nec*; ⟦s8⟧ *neque … neque*; ⟦p4⟧ lemma *non satiatum*; ⟦p5⟧ ⟦s3⟧ *non … integre … sed*; ⟦s5⟧ *non pars …
+sed*; ⟦s7⟧ *non habeat*; ⟦s8⟧ *non vult … sed … non desit … sed*. All carried; no litotes resolved. 0011 ⟦p3⟧ ⟦s16⟧–⟦s18⟧ flagged above
+(logic as printed; no negative missing on the plate).
+
+### Owed to stint 7
+- **Page split at the boundary:** p549 below the LIBER TERTIUS head (1083B *Antequam latiorem M. Tullii divisionem* … and the right column
+  1084C–D, chunk 0014) is NOT collated; stint 7 collates it (p549 foot already viewed: no notes).
+- For the blind read: 0012 ⟦p1⟧ ⟦s14⟧ (`[cj:]` *effecto*) and ⟦p3⟧ ⟦s8⟧ *ab effectis, id est a causae effectis* (same formula, left literal);
+  0013 ⟦p3⟧ ⟦s4⟧ (`[cj:]` *angendi*; *augendi* the alternative); 0011 ⟦p3⟧ ⟦s16⟧–⟦s18⟧ the model argument from consequents.
