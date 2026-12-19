@@ -11,11 +11,14 @@ Wilson 2026-12-19: "Opus go" (≈6–6.5M). Brief `data/briefs/BOETHIUS-C12-BRIE
 | 5 | 0009–0010 (1068C–1075C) | 2,961 | cj 1073C *oleasque*→*oleariasque*; cj 1075B *abjunctis*→*adjunctis* | 0 notes pp.541–545; συζυγία ×3 read 600 dpi (accent worn on ours, w2 acute); 3 pending patches (1069D *mulien*; 1070D *contrabitur*; 1074D *confeceret*); 23 glossary rows (Roman-law: in manum convenire, farreatio/coemptio, capite diminutus, tabulae "tablets", nomina "book-entries"); p545 below 1075C owed to 0011 |
 | 6 | 0011–0013 (1075C–1084B) | 3,620 | cj 1079B *effecto*→*affecto*; cj 1082C *angendi*→*tegendi* (alt. *augendi*) | 0 notes pp.545–549; LIBER TERTIUS "BOOK THREE."; ἀτέχνους read 600 dpi, TEI agrees; 1 pending patch (1077D *usum fructum*→*usumfructum*, division only); ~35 glossary rows (damnum infectum "threatened damage", stillicidium "eavesdrip", usucapere "to usucapt" ⬜ register check); p549 below the book head owed to 0014 |
 | 7 | 0014 (1083B–1090D) | 3,244 | sic 1085B *relatiotionem* (first printing, 2 copies); cj 1089D *similitudinis*→*dissimilitudinis* | 0 notes pp.549–552; 4 pending patches (1086B *quaetio*; 1086D *eum*→*cum*; 1087A *muner*→*mulier*; 1087D stop); 19 glossary rows (*ad aliquid* "towards something"; *signare* "to sign"; *pugnare*/*repugnare* kept apart); p552 right col. below 1090D owed to 0015 |
+| 8 | 0015–0016 (1090D–1098A) | 3,110 | cj 1094C *civerit*→*sciverit*; sic 1097B *sigillalatim* | 1 asterisk note placed (1096B, [nt:] at 0016 ⟦s46⟧); ἔννοιαν read; 3 pending patches (1091A *convenentia*; 1091C *exlicat*; 1095A *Institutionem*→*Institutionum*, TEI follows w2); 26 glossary rows (res nec mancipi, nexum, libripens Latin, *sententia* legal "sentence"); p556 right col. below 1098A owed to 0017 |
 
 ## Orchestrator rulings
 - 2026-12-19 1042C *eges* patch: leave pending; fold after the stints (chunks edited in place, stamps unchanged), as C11.
 - 2026-12-19 STANDING: every pending TEI patch from every stint is folded after the stints, in place, stamps unchanged. Stints need not ask.
 - 2026-12-19 1085B `[sic: *relatiotionem*]` KEPT: true of the first printing (pl064 + w3 both read); w2 margin clipped at the site (inferred *relationem*, not read). No other w2 copy on disk. Withdraw only if a second-printing copy is read.
+- 2026-12-19 *intelligentia* = "intelligence" (7777; keeps it apart from *intellectus* "understanding"), binding from stint 9. ⬜ The 10 earlier sites (0000, 0014, 0015) are reconciled in the post-stint fix pass.
+- 2026-12-19 1094C *civerit* `[cj:]` STANDS: a non-word cannot be translated faithfully; *sciverit* ("has enacted", the legal *sciscere*) is the construing reading.
 
 ## Owed to later stints
 - ~~p531 below 1048B: collate with chunk 0002~~ done, stint 2.
@@ -24,8 +27,9 @@ Wilson 2026-12-19: "Opus go" (≈6–6.5M). Brief `data/briefs/BOETHIUS-C12-BRIE
 - ~~p541 below 1068C~~ done, stint 5.
 - ~~p545 below 1075C + col. 1076~~ done, stint 6.
 - ~~p549 below the LIBER TERTIUS head~~ done, stint 7.
-- p552 right col. below 1090D (lemma *Quando ergo unusquisque*, *Propositis igitur*): collate with chunk 0015 (foot checked zero).
-- For the blind read: 1066B ⟦s41⟧ (polarity question, nothing fired); 1064A ⟦s26⟧ *hanc intulit conclusionem*; 0010 ⟦p7⟧⟦s21⟧ *Quid enim officere potest, ne …*; 0010 ⟦p2⟧⟦s2⟧ lemma *Non si … idcirco*; 0012 ⟦p1⟧⟦s14⟧ *effecto* cj; 0012 ⟦p3⟧⟦s8⟧ *ab effectis, id est a causae effectis* (literal); 0013 ⟦p3⟧⟦s4⟧ *angendi* cj; 0011 ⟦p3⟧⟦s16⟧–⟦s18⟧ consequents example as printed. 0014 ⟦s122⟧ *similitudinis* cj; ⟦s86⟧ *a se non … separentur* (polarity, nothing fired); ⟦s82⟧ *Contrariae vero*; ⟦s112⟧ *inter se judicii*; ⟦s30⟧ sic. Register: *usucapere* "to usucapt".
+- ~~p552 right col. below 1090D~~ done, stint 8.
+- p556 right col. below 1098A (lemma *Sunt etiam alia genera definitionum*): collate with chunk 0017 (foot checked zero).
+- For the blind read: 1066B ⟦s41⟧ (polarity question, nothing fired); 1064A ⟦s26⟧ *hanc intulit conclusionem*; 0010 ⟦p7⟧⟦s21⟧ *Quid enim officere potest, ne …*; 0010 ⟦p2⟧⟦s2⟧ lemma *Non si … idcirco*; 0012 ⟦p1⟧⟦s14⟧ *effecto* cj; 0012 ⟦p3⟧⟦s8⟧ *ab effectis, id est a causae effectis* (literal); 0013 ⟦p3⟧⟦s4⟧ *angendi* cj; 0011 ⟦p3⟧⟦s16⟧–⟦s18⟧ consequents example as printed. 0014 ⟦s122⟧ *similitudinis* cj; ⟦s86⟧ *a se non … separentur* (polarity, nothing fired); ⟦s82⟧ *Contrariae vero*; ⟦s112⟧ *inter se judicii*; ⟦s30⟧ sic; 0016 ⟦s6⟧ *civerit* cj; 0016 ⟦s68⟧ *sigillalatim* sic; 0015 ⟦s19⟧ *quid sit quod*; 0016 ⟦s36⟧ *per partium divisionem* as printed; 0016 ⟦s23⟧ anacoluthon. Register: *usucapere* "to usucapt".
 - [nt:] for asterisk notes at 1096B (0016), 1119B (0023), 1169D (0040).
 - Greek accents at 150 dpi only: 1108D/1109B σχήματα, 1112B συζυγίαν, 1115D ἐπαγωγὴ: re-read at 300+.
 

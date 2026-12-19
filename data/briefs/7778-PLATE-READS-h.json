@@ -1,0 +1,61 @@
+{
+ "_note": "Stint-scoped plate-read record, C12h (stint 8) for 7778, 2026-12-19. MERGE INTO data/plate-reads.json under works.7778 (stint 9 writes data/briefs/7778-PLATE-READS-i.json). p552 right column below 1090D (owed from stint 7: the italic lemma 'Quando ergo unusquisque ... quid sit.' and 'Propositis igitur breviter argumentorum locis, eos-'), pp. 553, 554, 555 whole, and p556 down to 1098A '... tectumque perficiunt.' collated WORD BY WORD at 300 dpi against src/latin/7778 chunks 0015-0016 (600 dpi at 1093B Greek, 1094A, 1094C); corners read; every foot of page viewed whole. Variant and defect sites re-read on the second printing (w2 p539 = 1091/1092, p540 = 1093/1094, p541 = 1095/1096, p542 = 1097/1098; map (col - 13)/2 holds). p556 right column below 1098A (the lemma 'Sunt etiam alia genera definitionum ...' and 'Hunc locum Victorinus ...', chunk 0017) and the rest of p556 viewed for notes only (none), NOT collated: stint 9 collates it.",
+ "7778": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 15)/2 (confirmed at the corners pp. 552-556)",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf; PDF page = (column - 13)/2 (confirmed at the corners w2 pp. 539, 540, 541, 542)",
+  "reads": [
+   {
+    "page": "p552",
+    "from": "1090D",
+    "to": "1090D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1089 / 1090",
+    "found": "owed from stint 7: right column below '... quod uno declaratur exemplo.': the italic lemma 'Quando ergo unusquisque eorum locorum quos exposui, sua quaedam membra habet, ea quam subtilissime persequamur, et primum de ipsa definitione dicatur. Definitio est oratio quae id quod definitur explicat quid sit.' (indented, own paragraph) and 'Propositis igitur breviter argumentorum locis, eos-' (roman, indented), collated against chunk 0015; = TEI. Foot as stint 7 recorded (spacing material, no note)"
+   },
+   {
+    "page": "p553",
+    "from": "1091A",
+    "to": "1092D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1091 / 1092",
+    "found": "both columns collated word by word against chunk 0015; = TEI except: 1091A plate 'convenentia membra' (= TEI), w2 p539 'convenientia' -> PENDING patch convenentia->convenientia (E11); 1091C plate 'cautissime expli-|cat' (clear at 300 dpi zoom), TEI 'exlicat' -> PENDING patch. Lemma 'Definitionum autem duo sunt genera ... explicanda est.' (1092A) italic, indented, own paragraph. Worn: 'opiulonem' (opinionem). Running head AN. MANL. SEV. BOETII. No figures; no Greek; foot of page empty"
+   },
+   {
+    "page": "p554",
+    "from": "1093A",
+    "to": "1094D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1093 / 1094",
+    "found": "both columns collated word by word against chunks 0015 (to the end of the lemma 'Atque etiam definitiones ... fieri possunt.', 1094B, italic, indented, own paragraph) and 0016 (from 'Quoniam definitio ita'); = TEI throughout. Greek 1093B: ours overinked (letters only); w2 p540 at 600 dpi prints ἔννοιαν (smooth breathing and acute on the epsilon) = TEI; no patch. 1094A ours 'cur eum dixisset' (600 dpi), w2 p540 'cur cum' (= TEI): E11, nothing changes. 1094C 'populus centuriatis comitiis civerit' in both printings (600 dpi; ours worn 'eiverit'), = TEI -> [cj:] sciverit. Cicero's definitions inside the prose (1094C-D) roman. Worn: 'ereditaeque' (creditaeque). A small stray sort in the gutter below the text; no note text. Running head IN TOPICA CICERONIS COMMENTARIA: LIB. III. No figures"
+   },
+   {
+    "page": "p555",
+    "from": "1095A",
+    "to": "1096D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1095 / 1096",
+    "found": "both columns collated word by word against chunk 0016; = TEI except: 1095A plate 'libro primo Institutionum de nexu' (clear), w2 p541 'Institutionem' (= TEI) -> PENDING patch Institutionem->Institutionum (E11, the construing printing). Printing differences, ours = TEI: 1095A ours 'traditio alteri nexu', w2 'altera'; 1095D ours 'Quod si etiam in jure cedat', w2 'Quid si'. 1096A 'divisionem. utraque' point and lower case as printed. FOOT NOTE (asterisk layer) under the left column: '* Haec verba, nam quia, redundare videntur.' (nam quia italic), key after 'sic disseram:' at 1096B in the right column; w2 p541 the same = data/plate-notes/7778.tsv row = the injected [cn: * | ...] in chunk 0016 s46. No other note. Running head AN. MANL. SEV. BOETII. No figures; no Greek"
+   },
+   {
+    "page": "p556",
+    "from": "1097A",
+    "to": "1098A",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1097 / 1098",
+    "found": "left column and right column down to '... parietes tectumque perficiunt.' (1098A) collated word by word against chunk 0016; = TEI except 1097B plate 'eidem quo sigilla-|latim majora' (syllable la set twice across the line break), w2 p542 the same setting, = TEI 'sigillalatim' -> [sic:]. w2 'substantia ratione' (ours 'substantiae', = TEI): nothing changes. Below 1098A the italic lemma 'Sunt etiam alia genera definitionum ...' and 'Hunc locum Victorinus ...' (chunk 0017) viewed for notes only, NOT collated (owed to stint 9). Foot: signature PATROL. LXIV. / 35; no note. Running head IN TOPICA CICERONIS COMMENTARIA. LIB. III. No figures"
+   }
+  ]
+ }
+}

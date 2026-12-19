@@ -1017,3 +1017,175 @@ no litotes resolved.
   *Propositis igitur breviter argumentorum locis, eos-*, chunk 0015) is NOT collated; stint 8 collates it (p552 foot already viewed: no notes).
 - For the blind read: 0014 ⟦s122⟧ (`[cj:]` *similitudinis*); ⟦s86⟧ *quoque a se non … separentur* (polarity-adjacent, nothing fired); ⟦s82⟧
   *Contrariae vero*; ⟦s30⟧ `[sic: *relatiotionem*]` (E11 question above); ⟦s112⟧ *inter se judicii*.
+
+## Stint 8 (chunks 0015–0016, 1090D–1098A, 3,110 Latin words; p552 right column below 1090D–p556 to 1098A collated word by word)
+
+### Collation result
+p552 right column below *… quod uno declaratur exemplo.* (1090D, owed from stint 7: the lemma *Quando ergo unusquisque … quid sit.* and
+*Propositis igitur breviter argumentorum locis, eos-*), pp. 553, 554, 555 whole, and p556 down to *… parietes tectumque perficiunt.* (1098A),
+read at 300 dpi against the chunk text (600 dpi at the Greek and at 1094A, 1094C), corners first (1089/1090, 1091/1092, 1093/1094,
+1095/1096, 1097/1098; running heads AN. MANL. SEV. BOETII / IN TOPICA CICERONIS COMMENTARIA. LIB. III.). Column marks A–D all where the TEI
+anchors them. No figures. **Foot notes: one, the asterisk note on p555** (below); every other foot viewed whole and empty (p554 a small stray
+sort in the gutter below the text, no note text; p556 signature PATROL. LXIV. / 35). Three TEI faults → PENDING patches (below); one plate
+defect → `[sic:]`; otherwise the TEI is the plate word for word. Every variant and defect site re-read on the second printing (w2 p539 =
+1091/1092, p540 = 1093/1094, p541 = 1095/1096, p542 = 1097/1098; map (col − 13)/2 holds).
+**Greek** (C1 rule): 1093B ἔννοιαν. Our p554 is overinked there (letters only, at 600 dpi); w2 p540 at 600 dpi prints ἔννοιαν, smooth
+breathing and acute on the epsilon. TEI = plate; no patch. Kept in Greek.
+Setting: lemmata italic, indented, each its own paragraph: *Quando ergo unusquisque …* (1090D, 0015 ⟦p1⟧), *Definitionum autem duo sunt
+genera …* (1092A, ⟦p3⟧), *Atque etiam definitiones …* (1094A–B, ⟦p5⟧). All kept wholly italic. Cicero quoted inside the prose (1091C
+*Definitio, inquit, est oratio …*; 1094C *Jus civile est quod in legibus …*; 1094D–1095A *Abalienatio est ejus rei …*), Aristotle (1092A),
+Cicero's *Timaeus* (1092D) and Caius (1095A–C) are ROMAN on the plate and roman in the English. Commentary paragraphs roman, indented.
+
+### The asterisk note (1096B; stint 1's note 1)
+p555, under the left column: *\* Haec verba,* nam quia, *redundare videntur.* (the two words italic); key after *sic disseram:* in the right
+column; w2 p541 the same. = `data/plate-notes/7778.tsv` = the `[cn: * | …]` injected at 0016 ⟦s46⟧. English opposite it, same point:
+`[nt: These words, *nam quia*, seem to be redundant.]`. The text itself is rendered as printed, *nam quia* included ("for since every
+definition unfolds …"). Notes found 1, placed 1.
+
+### PENDING TEI patches (stint 8; the English renders the plate / the construing printing; no marker)
+- **1091A** (0015 ⟦p2⟧ ⟦s1⟧) *per suas partes et convenentia membra* → *convenientia*. Our p553 prints *convenentia* (= TEI); w2 p539 prints
+  *convenientia*. E11 (the construing printing; a printing difference, no `[sic:]`; stint 7's 1086B *quaetio* precedent). English "fitting
+  members". Proposed patch: `{"col":"1091A","find":"et convenentia membra","replace":"et convenientia membra"}`.
+- **1091C** (0015 ⟦p2⟧ ⟦s14⟧) *Dictum vero cautissime exlicat* → *explicat*. Our p553 prints *expli-|cat* (clear at a 300 dpi zoom); *exlicat*
+  is the digitization's. English "unfolds". Proposed patch: `{"col":"1091C","find":"cautissime exlicat","replace":"cautissime explicat"}`.
+- **1095A** (0016 ⟦s20⟧) *Caii libro primo Institutionem de nexu* → *Institutionum*. Our p555 prints *Institutionum* (clear); w2 p541 prints
+  *Institutionem* (= TEI, which follows the second printing here). The accusative has no construction; E11, the construing printing (ours).
+  English "in the first book of the *Institutes*". Proposed patch:
+  `{"col":"1095A","find":"libro primo Institutionem de nexu","replace":"libro primo Institutionum de nexu"}`.
+
+### Markers
+- **1094C, 0016 ⟦s6⟧ `[cj: *civerit*; read *sciverit*, "has enacted"]`.** *Lex igitur est quam populus centuriatis comitiis civerit*: both
+  printings (our p554 worn *eiverit* at 600 dpi; w2 p540 *civerit*), = TEI. *civerit* is a real form (*ciere*, to summon, set in motion); the
+  faithful English "what the people has called forth in the centuriate assemblies" does not say what a law is; *sciscere* (*populus jubet,
+  plebs sciscit*) is the verb of enacting. Faithful English kept, gloss beside it (Pattern 18). For the blind read.
+- **1097B, 0016 ⟦s68⟧ `[sic: *sigillalatim*]`.** *eidem quo sigillalatim majora sunt*: our p556 prints *sigilla-|latim*, the syllable *la* set
+  twice across the line break (300 dpi, clear); w2 p542 the same setting (*sigilla-|latim*); = TEI. A non-word, Migne's type in both
+  printings, so `[sic:]` with the sense beside it: "than which they are severally [sic: *sigillalatim*] greater" (stint 7's 1085B
+  *relatiotionem* precedent; Pattern 7 amended, nothing governed lost). Not our line-break join: the plate itself carries both syllables.
+
+### Printing differences and plate marks (E11; no marker, no patch)
+- **1094A 0015 ⟦s42⟧** ours *cur eum dixisset* (600 dpi), w2 p540 *cur cum* (= TEI). The TEI carries the construing printing; "why, when he
+  had said".
+- **1095A 0016 ⟦s15⟧** ours *traditio alteri nexu* (= TEI), w2 p541 *altera*. **1095D ⟦s34⟧** ours *Quod si* (= TEI), w2 *Quid si*. **1097B
+  ⟦s69⟧** ours *substantiae ratione* (= TEI), w2 *substantia*. Ours construes each time; nothing changes.
+- Worn sorts, TEI sound: p553 *opiulonem* (opinionem); p554 *ereditaeque* (creditaeque), *eiverit* (civerit).
+
+### Sense, as printed (no marker)
+- **0015 ⟦p1⟧ ⟦s2⟧, ⟦s13⟧** Cicero's definition *Definitio est oratio quae id quod definitur explicat quid sit* "Definition is a speech which
+  unfolds what that which is defined is" (*explicare* "unfold", stint 3's row); not the *hoc esse A quod B* idiom.
+- **0015 ⟦s14⟧** *Dictum vero cautissime explicat* (after the pending patch): the cited word of the definition; "And "unfolds" has been said
+  most cautiously" (quotation marks ours, as stint 3's "not at all").
+- **0015 ⟦s4⟧** *Ex tot … partibus …, quantas …* (mixed correlative *tot … quantas*) "from as many parts … as".
+- **0015 ⟦s6⟧, ⟦s21⟧** *confuse atque indigeste* "confusedly and without order"; *substantiam digerit* "sets out the substance in order" (the
+  *digerere / indigeste* link kept by "order").
+- **0015 ⟦s19⟧** *Sola enim definitio explicat quid sit quod oratione perficitur*: no comma printed; *quod* taken as the relative to
+  *definitio* ("definition alone … unfolds what it is, which is perfected by a speech"), the reading the next clause's contrast (genus
+  proffered by single names) supports. Logged.
+- **0015 ⟦s20⟧** *non in eo quod quale vel quantum est* "not in this, that it is qualified or so much" (*quale* "qualified", stint 4).
+- **0015 ⟦s21⟧** *sicut in his dictum est, ubi de genere … tractatum est* "as has been said in those where genus … were handled": *his*
+  without a noun (Boethius's Isagoge commentaries); nothing supplied.
+- **0015 ⟦s23⟧** Aristotle's *oratio quid est esse significans* "a speech signifying what it is to be".
+- **0015 ⟦p3⟧** lemma: *fundum, aedem, … mancipium, pecudem, supellectilem, penus* "a piece of land, a house, a wall, an eavesdrip, a mancipium,
+  a beast, furniture, a store" (§0 / stint 5–6 rows; *mancipium* the thing held, left "mancipium"); *quarum rerum nullum subest quasi corpus*
+  "of which things no body, as it were, lies beneath"; *conformatio insignita, et impressa intelligentia* "a certain shaping marked out, and
+  an understanding impressed" (stint 7 *conformare* "shape"); *definias* generic → thou (§1).
+- **0015 ⟦s17⟧** *Quorum alterum, intelligentiae ratione comprehenditur*: the printed comma kept, "Of which the one, is grasped …";
+  *alterum affert opinionem sensui rationis expers* "the other, void of reason, brings opinion to sense" (*expers* with *alterum*; "void of",
+  stint 6).
+- **0015 ⟦s28⟧** *communis nominis liberorum societas* "the society of the children of a common name" (*liberi* "children", stint 5).
+- **0015 ⟦s28⟧–⟦s29⟧** *intelligentia* and *intellectus* both "understanding" (the work's practice for *intelligentia* since stint 7 ⟦s27⟧;
+  7777 has *intellectus* "understanding", *intelligentia* "intelligence"). Logged, not changed mid-work.
+- **0015 ⟦s34⟧** *Sed occurritur, quoniam …* "But it is countered, since …"; *tanquam umbrae quaedam corpus* elliptical, "as certain shadows a
+  body", no verb supplied; the sentence ends with *et caetera.* and ⟦s35⟧ opens *Aut si quando* (the plate's point), kept.
+- **0015 ⟦s37⟧** *exaequatur* "is made level with"; ⟦s41⟧ *coaequantur* "are made equal" (kept apart).
+- **0015 ⟦s7⟧–⟦s20⟧** *corporalis / corporeus*, *incorporalis / incorporeus*: "corporal / corporeal", "incorporal / incorporeal", as printed.
+- **0015 ⟦p5⟧ ⟦s3⟧** lemma *Ut si quis jus civile dicat id esse quod in legibus … consistat* IS the ruled idiom: "As if anyone should say that
+  what consists in laws, … equity, is the civil law" (subject-first). 0016 ⟦s5⟧ *Jus civile est quod … consistit* is a plain copula, "The
+  civil law is what consists in …". 0016 ⟦s79⟧ *definitio …, domum esse quam fundamenta, parietes tectumque perficiunt* IS the idiom:
+  "that what foundations, walls and roof perfect is a house".
+- **0016 ⟦s8⟧** the stamp covers two printed sentences (the plate's point after *judicantur.*; [1094D] stands between them); English keeps
+  both in ⟦s8⟧. *sententia judicum* "the sentence of judges"; *probatae … creditaeque sententiae* "the sentences, approved … and believed"
+  (legal sense, the jurists' opinions; departs from 0002's logical *sententia* "meaning" because the sense is the law's).
+- **0016 ⟦s9⟧** *quae praetores … jura dixere* "those rights which the … praetors … have declared".
+- **0016 ⟦s10⟧** *quod in civitatem solitum est fieri*: accusative *civitatem* after *in*; "in the city", no exponent (Pattern 9).
+- **0016 ⟦s12⟧** *velut hominem, caput, brachia, …* elliptical: "as head, arms, chest, belly, legs and feet a man"; no verb supplied.
+- **0016 ⟦s20⟧–⟦s22⟧** Caius: *puberibus* "past puberty" (stint 6 *pubertas*); *libripens* named, kept Latin italic (*assiduus* precedent:
+  the word is what is named); *isque mihi emptus est* "and he has been bought for me" (indicative as printed); *aes* "bronze" (the
+  metal; stint 4's italic *aes* was the etymology).
+- **0016 ⟦s23⟧** *Quaecunque igitur res, lege duodecim tabularum, aliter nisi per hanc solemnitatem abalienari non poterat.*: a *quaecunque*
+  relative with no main clause (anacoluthon); rendered as printed, "Whatever thing, then, … could not be alienated otherwise than through
+  this solemnity."
+- **0016 ⟦s24⟧** *Sui juris autem caeterae res nec mancipi vocabantur, eaedem vero etiam in jure cedebantur*: "But the other things, of their
+  own right, were called not of mancipium, and these same were also ceded at law" (*sui juris* §0).
+- **0016 ⟦s27⟧** *an contra vindicet* "whether he vindicates in turn"; *legis actio* "an action of the law".
+- **0016 ⟦s36⟧** *alteram quae per partium divisionem. utraque vero …*: *partium* (where *specierum* is meant) and the lower case after the
+  point both printed (both printings); rendered as printed (Pattern 8), "the other which through the division of parts. but each definition
+  …". ⟦s37⟧ *haec … illa* "this one … that one".
+- **0016 ⟦s41⟧** *idem … quod* ×3: the identity idiom, "is the same as" (stint 3), not the ruled idiom.
+- **0016 ⟦s42⟧** *si definitionum ipsarum formas ac distantias colligamus*: literal gathering (assembling the kinds), "gather", logged (§0
+  *colligere*). Likewise ⟦s62⟧ *in unum accidentia colliguntur … accidentium collectione* "gathered … gathering", ⟦s73⟧ *per accidentium
+  enumerationem colligitur* "is gathered", ⟦s79⟧ *partium illa collectio* "that gathering of parts".
+- **0016 ⟦s44⟧** *per abusionem* "by abuse" (stint 5 *abusus* "abuse").
+- **0016 ⟦s46⟧** *nam quia omnis definitio …*: Migne's note calls *nam quia* redundant; the English renders them ("for since …") and carries the
+  note.
+- **0016 ⟦s53⟧** *proprietatis partes* "parts of the property" (*proprietas* "property", as 7777 and 0015 ⟦s2⟧).
+- **0016 ⟦s57⟧** *Non enim solum speciem complet, nisi …* "For it does not alone complete the species unless …".
+- **0016 ⟦s67⟧** *majores … ab ea re*, *majus … ab homine*: *ab* of comparison, "greater than".
+- **0016 ⟦s68⟧** *eidem quo … majora sunt coaequantur* "are made equal to the same thing than which they are … greater" (*quo* ablative of
+  comparison). *sigillatim* "severally", kept apart from *singulariter* "singly" (stint 7).
+- **0016 ⟦s77⟧** *fundamenta, parietes et tectum domus est, id non est necesse*: singular *est* with the plural list, as printed; the plate's
+  comma before *id* kept.
+- **0016 ⟦s78⟧** *propter ampliores sonitus exhibendos* "for the sake of exhibiting fuller sounds".
+
+### Glossary additions (stint 8; §0 kept)
+| Latin | English | first / note |
+|---|---|---|
+| *membra; convenientia membra; substantialia membra* | members; fitting members; substantial members | 1091A (stint 4 *membra*) |
+| *distributim; enodatius; indigeste; digerere* | distributively; more lucidly; without order; to set out in order | 1091A–D |
+| *explicare; explicatio* | to unfold; unfolding | 1091C (stint 3); kept for the definition formula throughout |
+| *proprietas* | property | 1091A (7777 "property (abstract)"); *proprium* the predicable also "property" (7777) |
+| *notio; ἔννοια; conformatio; conceptio; imaginatio* | notion; ἔννοιαν (Greek kept); shaping; conception; imagination | 1092A–1093B (7777 *notio*, *imaginatio*) |
+| *intelligentia; intellectus* | understanding; understanding | 1092A, 1093B (see Sense) |
+| *corporalis / incorporalis; corporeus / incorporeus; moles* | corporal / incorporal; corporeal / incorporeal; mass | 1092C–1093A |
+| *demonstrative* | demonstratively | 1092A |
+| *fundus; pecus; supellex; penus* | piece of land; beast; furniture; store | 1092A lemma (*fundus* "land", stint 6) |
+| *usucapio; usucapere; tutela; tueri; gens; gentilitas; agnatio* | usucapion; to usucapt; tutelage; to protect; gens; gentility; agnation | 1092A–1093B (§0) |
+| *exaequari; coaequari; aequivocus; multivocus* | to be made level with; to be made equal; equivocal; multivocal | 1093D–1094A |
+| *abalienatio; abalienare; dominium* | alienation; to alienate; ownership | 1094B |
+| *res mancipi / nec mancipi; mancipium; mancipatio; nexus (nexum)* | thing(s) of mancipium / not of mancipium; mancipium; mancipation; nexum | 1094B–1095A (§0). *nexus* (4th decl.) rendered "nexum" with §0's *nexum* |
+| *traditio; pura traditio; in jure cessio; in jure cedere* | delivery; pure delivery; cession at law; to cede at law | 1094B–1095D (§0) |
+| *senatusconsultum; res judicatae; jurisperitorum auctoritas; edicta magistratuum; mos* | decree of the senate; things judged; the authority of those skilled in law; edicts of magistrates; custom | 1094A lemma |
+| *comitia centuriata; praetores urbani / peregrini; aediles curules; jus dicere* | centuriate assemblies; urban / peregrine praetors; curule aediles; to declare rights | 1094C–D |
+| *Caius, Institutiones; commentarius* | Caius, *Institutes*; commentary | 1095A–C |
+| *imaginaria venditio; libra aenea; libripens; aes; pretium* | imaginary sale; bronze scale; *libripens*; bronze; price | 1095A–B |
+| *ex jure Quiritium; vindicare; contra vindicare; addicere; legis actio; praeses provinciae* | by the right of the Quirites; to vindicate (stint 4); to vindicate in turn; to adjudge; action of the law; governor of a province | 1095B–C |
+| *solemnitas; pleno jure* | solemnity; with full right | 1095A, 1095D |
+| *per abusionem; abusivus* | by abuse | 1096B (stint 5 *abusus* "abuse") |
+| *distantia; absolutio (quaestionis)* | distance; resolution | 1096B |
+| *nuncupatio; distributio* | naming; distribution | 1096C |
+| *descriptio* | description | 1097A (7777) |
+| *sigillatim; universalior; transgredi* | severally; more universal; to pass beyond | 1097B |
+| *porticus; theatrum* | portico; theatre | 1097D |
+
+**placitum sites:** none in 0015–0016 (none in the work, §0).
+
+### Polarity read (own, stint 8)
+Every *non / nec / neque / nisi / nullus / nihil / nunquam / minime* in 0015–0016 checked against the English: 0015 ⟦p2⟧ ⟦s2⟧ *si non …
+solum, verum etiam*; ⟦s5⟧ *non latebit*; ⟦s8⟧ *non principaliter … sed*; ⟦s17⟧ *nisi ita dixisset*; ⟦s18⟧ *sed non explicat*; ⟦s19⟧
+*minime*; ⟦s20⟧ *non quoquo modo … non in eo … non in quolibet … sed*; ⟦p3⟧ lemma *Non esse … non possunt … nullum subest*; ⟦p4⟧ ⟦s3⟧ *non
+potest esse idem*; ⟦s9⟧ *non esse, non quod … non sint, … nec*; ⟦s10⟧ *omnino non est, nec … ulla*; ⟦s12⟧ *non magis … non sensibus, sed*;
+⟦s13⟧ *minime*; ⟦s14⟧ *non ad veritatem*; ⟦s16⟧ *nec ullum … nec unquam*; ⟦s18⟧ *nunquam*; ⟦s19⟧ *non esse, non ad veritatem, sed*; ⟦s20⟧
+*non sunt … non posse, sed*; ⟦s21⟧ *non esse … nullum … nec*; ⟦s23⟧ *non est*; ⟦s26⟧ *nihil omnino*; ⟦s31⟧ *non inter affecta*; ⟦s33⟧ *nec
+est*; ⟦s34⟧ *non possunt … non significant*; ⟦s36⟧ *Non … non solum … sed … nec … non sola … sed*; ⟦s37⟧ *neque … neque … sed*; ⟦s41⟧ *si non
+sit … non sit*; ⟦s42⟧ *non ipsas … sed*. 0016 ⟦s1⟧ *non relinquat*; ⟦s16⟧ *non inter alios, nisi*; ⟦s17⟧ *aut non mancipi*; ⟦s20⟧ *non minus
+quam*; ⟦s23⟧ *aliter nisi … non poterat*; ⟦s24⟧ *nec mancipi*; ⟦s30⟧ *nulla … non poterit, nisi*; ⟦s32⟧ *non explicatur*; ⟦s33⟧ *non partes*;
+⟦s41⟧ *non est dubium quin*; ⟦s47⟧ *minime cognita*; ⟦s51⟧ *non potest, nisi … nihil*; ⟦s57⟧ *Non … solum … nisi*; ⟦s58⟧ *non solum … sed
+etiam*; ⟦s62⟧ *non in substantia, sed*; ⟦s63⟧ *non substantialiter … sed*; ⟦s64⟧ *non accidentia … sed*; ⟦s65⟧ *non … membra, sed*; ⟦s70⟧
+*non possint ×2*; ⟦s75⟧ *non ad definitionem, sed*; ⟦s76⟧ *nullam aliam … nisi*; ⟦s77⟧ *Nec … non est necesse*; ⟦s79⟧ *si nihil esset aliud
+… nisi*. All carried; no litotes resolved; nothing flagged.
+
+### Owed to stint 9
+- **Page split at the boundary:** p556 right column below 1098A (the italic lemma *Sunt etiam alia genera definitionum … qui sit definitionis
+  modus.* and *Hunc locum Victorinus …* to 1098D, chunk 0017) is NOT collated; stint 9 collates it (p556 foot already viewed: no notes).
+- For the blind read: 0016 ⟦s6⟧ (`[cj:]` *civerit*); ⟦s68⟧ `[sic: *sigillalatim*]`; 0015 ⟦s19⟧ *quid sit quod oratione perficitur*; 0016
+  ⟦s36⟧ *per partium divisionem* (as printed, where *specierum* is meant); 0016 ⟦s23⟧ anacoluthon.
