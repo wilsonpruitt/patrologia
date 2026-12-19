@@ -1,0 +1,71 @@
+{
+ "_note": "Stint-scoped plate-read record, C11f (stint 6) for 7771, 2026-12-19. MERGE INTO data/plate-reads.json under works.7771. Corners read FIRST on every page. Our scan pp. 169, 170, 173, 174 (cols 332B-338C) collated WORD BY WORD against src/latin/7771 chunks 0014-0015 (depth 'full'); p169 collated below 332B (the item stint 5 owed); p174 collated to 338C, the rest (338C-D) read for notes only (owed to the stint translating 0016). pp. 171-172 are the scan's repeated leaves (331/332 and 333/334 again), opened and read at the corners and against p169/p170 (same type, same damage; not pixel-identical): depth 'read'. Marker site and doubtful readings re-read on the second printing (w2 pp. 170-172 = (col+7)/2, corners read; w2 does NOT repeat). RESULT: checked zero on foot notes (pp. 169, 170, 173, 174, every layer, foot of both columns); no Greek, figure or table; one [sic:] fired (333B emaque, both printings); three TEI faults (333B missing mark, 334C atcere -> dicere E11, 338B vel fiunt -> vel sunt: pending patches).",
+ "7771": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 7)/2 for pp. 150-170 (p169 = 331/332, p170 = 333/334); pp. 171-172 REPEAT 331/332 and 333/334; PDF page = (column + 11)/2 from p173 (p173 = 335/336, p174 = 337/338), read at the corners",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf; PDF page = (column + 7)/2, no repeat: corners read at p170 (333/334), p171 (335/336), p172 (337/338)",
+  "reads": [
+   {
+    "page": "p169",
+    "from": "0332B",
+    "to": "0332D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "331 / 332",
+    "found": "331/332; no notes (foot of both columns read); 332B-D (from 'Quod de futuro') collated word by word against chunk 0014, the item stint 5 owed; plate = TEI"
+   },
+   {
+    "page": "p170",
+    "from": "0333A",
+    "to": "0334D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "333 / 334",
+    "found": "333/334; no notes; collated word by word against chunk 0014; 333A ours 'nen fiat' (600 dpi) / w2 p170 'non fiat' = TEI; 333B 'contingent. emaque' (ours, 600 dpi) / w2 'contingent,emaque': emaque in both printings [sic:], the mark missing from the TEI (pending patch); 333B ours 'p ssibilitas' / w2 'possibilitas' = TEI; 333B 'Syllogismus aut' both (crux); 333C lemma 'qui dicit; verus est;' ours / 'verus est,' w2 = TEI; 334A ours 'ut non fiat' no stop / w2 stop = TEI; 334C lemma ours 'contingit a-|cere' (damaged sort, 600 dpi) / w2 'di-|cere': TEI 'atcere', pending patch toward w2 (E11); 334C lemma w2 'sis falsa' / ours 'sit' = TEI"
+   },
+   {
+    "page": "p171",
+    "from": "0331A",
+    "to": "0332D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "331 / 332",
+    "found": "REPEAT of p169 (a second photograph of the same leaf: same type and damage, not pixel-identical); no notes"
+   },
+   {
+    "page": "p172",
+    "from": "0333A",
+    "to": "0334D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "333 / 334",
+    "found": "REPEAT of p170 (same type and damage, 'nen fiat', 'emaque'; not pixel-identical); no notes"
+   },
+   {
+    "page": "p173",
+    "from": "0335A",
+    "to": "0336D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "335 / 336",
+    "found": "335/336; no notes (foot of both columns read); collated word by word against chunks 0014-0015; plate = TEI (ours 'utrnmlibet' 336B, 'differi', 'Non e im' 335D: worn sorts, w2 p171 clean = TEI)"
+   },
+   {
+    "page": "p174",
+    "from": "0337A",
+    "to": "0338C",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "337 / 338",
+    "found": "337/338; no notes (foot of both columns read); collated word by word against chunk 0015 to 338C ('necesse non est.'); 338B 'vel sunt, vel fiunt' (both printings, w2 p172), TEI 'vel fiunt, vel fiunt' (pending patch); 338B 'fit enim hoc et fit aequaliter' both (crux); lemma 'Igitur esse quod est' and 338C-D read for notes only, owed to the stint translating 0016"
+   }
+  ]
+ }
+}

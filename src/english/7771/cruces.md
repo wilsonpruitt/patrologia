@@ -521,3 +521,113 @@ and marked `[cj:]`; 328B *non est illa una affirmatio, neque una negatio*; 329A 
 *non interclusum est* "it is not shut off"; 331A *potest non evenire negatio* "the negation can not come about" (the possibility of
 failing, not an impossibility); 331C *non est impossibile* "it is not impossible"; 332A *veri … esse non possunt* "cannot both be in
 the true" (not "neither"); 332B lemma *et si non est, mentitur*.
+
+## Stint 6 (chunks 0014–0015)
+
+Stint 6 (C11f, Opus, 2026-12-19): chunks **0014–0015** (cols 332B/C–338C, 2,940 Latin words) translated and collated word by word
+at the plate. **PDF pages read, column by column (our scan `pl064.pdf`):** 332B–D on **p169** (corners 331/332; the item stint 5 owed,
+collated below 332B from *Quod de futuro*); 333–334 on **p170** (333/334); **p171 and p172 opened and read at the corners: 331/332 and
+333/334 again** (the scan's repeated leaves; not pixel-identical to p169/p170, a second photograph of the same leaves, same type and
+same damage, e.g. *nen fiat*, *emaque*); 335–336 on **p173** (335/336); 337–338 on **p174** (337/338), collated to 338C (*necesse non
+est.*), the rest of p174 (lemma *Igitur esse quod est …* and 338C–D) read for notes only and owed to 0016. **Second printing**
+(`patrologiaecurs12unkngoog.pdf`): (col+7)/2 holds through the range, it does **not** share our scan's repeat: w2 p170 = 333/334,
+p171 = 335/336, p172 = 337/338 (corners read on all three). **Foot notes: checked zero on pp. 169, 170, 173, 174** (every layer, foot of
+both columns). No Greek, no figure, no table in the range. Stopped at 0015 (2,940 words): with 0016 the stint would have run to 4,298.
+
+**Apparatus fired in 0014–0015: 1 `[sic:]` · 0 `[cj:]` · 0 `[var:]` · 0 `[d:]` · 0 `[ed:]` · 0 `[nt:]` (no `[cn:]`).**
+**TEI faults found: 3** (one punctuation, one E11, one word), filed in `data/briefs/7771-PENDING-TEI-PATCHES.md`.
+
+- **333B, 0014 ⟦p1⟧ s18 `[sic: *emaque*]`.** Our scan p170 (300 and 600 dpi) *omnia ex necessitate contingent, vel non contingent.
+  emaque et casus, et p ssibilitas, et liberum perit arbitrium*; second printing p170 *contingent,emaque et casus,et possibilitas*. A
+  non-word in BOTH printings: Migne's. Carried, with the rest rendered: "[sic: *emaque*] both chance, and possibility, and free choice
+  perish" (the singular *perit* has three subjects; English "perish" hides nothing that matters). The sense wanted is a connective or
+  a verb of destroying (*itaque*? *perimiturque*?): not decidable from the page, so no reading is offered in the text. The mark after
+  *contingent* (ours a point, w2 a comma) is absent from the TEI: pending patch; the English has the comma. *p ssibilitas* (dropped *o*)
+  is our scan only (w2 and TEI *possibilitas*).
+- **334C lemma, 0014 ⟦p10⟧ s1, TEI fault (E11):** TEI *contingit atcere*; our scan p170 prints *contingit a*-|*cere* with a damaged
+  sort at the line end (600 dpi: no clean *d*), second printing p170 *contingit di-*|*cere*. Boethius's re-quotation at 335A (0014
+  ⟦p11⟧ s6) has *contingit dicere*. English "to say"; pending patch toward the second printing; no marker.
+- **338B, 0015 ⟦p4⟧ s11, TEI fault:** TEI *non omnia ex necessitate vel fiunt, vel fiunt*; both printings (ours p174, w2 p172) *vel sunt,
+  vel fiunt*, as the lemma at 337D. English "either are, or come about"; pending patch.
+- **333B, 0014 ⟦p1⟧ s19 *Syllogismus aut hujusmodi est*:** both printings *aut* (sense *autem*). A real word; "Or the syllogism is of
+  this sort" asserts nothing false (it reads as a second statement of the argument), so rendered literally, crux only.
+- **333C lemma, 0014 ⟦p2⟧ *aut enim qui dicit; verus est, aut qui negat*:** the semicolon after *dicit* is printed in both printings
+  and kept (Pattern 8: "for either he who says; is true, or he who denies"). After *verus est* ours prints a semicolon (or a comma
+  with a speck), w2 a comma, = TEI: the English has the comma. *Nihil igitur neque est, neque fit, nec …*: "Nothing therefore is, nor
+  comes about, nor by chance …": the first *neque* is absorbed into "Nothing … , nor" (English cannot carry *nihil … neque … neque*
+  without flipping); every other negative is carried.
+- **334B, 0014 ⟦p7⟧ s4 *quare definite quoque fuit quodlibet eorum quae facta sunt vere praedicere*:** both printings; *fuit* has no
+  complement (sense: "it was [possible/true] to foretell"). Rendered literally, "wherefore definitely too it was, to foretell truly
+  whichever of those things which have come about". Crux only.
+- **334A, 0014 ⟦p7⟧ s1 *ne forte necesse sit suspicari id quod jam factum est vere dici potuisse antequam fieret, esse faciendum*:** two
+  accusative-infinitives on one *id*; rendered "lest perhaps it be necessary to suspect that what has already come about could truly
+  have been said before it came about, that it was to be done", the construction left as printed.
+- **334B, 0014 ⟦p7⟧ s7 *Non enim qui haec dicit, licet ei laqueum … effugere*:** *non … licet*, "it is not open to him who says these
+  things to escape the snare": one negation, carried.
+- ***praedicare* / *praedicere*.** The range alternates them (332D–338C). Held apart by the glossary: *praedicare* "to predicate"
+  (*praedicari*, *praedicatur*, *praedicatum erat*), *praedicere* "to foretell" (*praedici*, *praedicitur*, *praediceretur*, *praedixit*).
+  At 337A (0015 ⟦p2⟧ s20–s21) the two run in one argument (*quidquid vere praedici potest, illud etiam si non praedicatur …*; *sive enim
+  praedicatur, sive non praedicatur*), where *praedicare* has its older sense "to proclaim": kept "predicated" so the reader sees the
+  printed verb change. 0014 ⟦p9⟧ s1 *quod vere definite praedicatum erat* "what had been truly definitely predicated" likewise.
+- **335A, 0014 ⟦p11⟧ s1–s2 *Quatuor differentiis*:** the four are both-true, both-false, one-true-definitely, one-true-indefinitely;
+  the plate's punctuation (semicolons) shows them; nothing missing.
+- **335C–D lemma, 0015 ⟦p1⟧ s7 *Quare non oportebit neque consulere, neque negotiari*:** "it will not be needful, neither to deliberate,
+  nor to busy ourselves": all three negatives carried with the comma, so the English does not read as "need not refrain". s11
+  *etiamsi non hic quidem affirmaverit ille vero negaverit* "even if this one has not affirmed, and that one denied" (the *non* covers
+  both clauses in the Latin; the English keeps one *not*).
+- **0015 lemma ⟦p3⟧ s7 and ⟦p4⟧ s13–s14 *alterum … alterum … alterum*:** Boethius's gloss fixes the reference (more often = growing grey;
+  "the other" possible = not growing grey; *alterum vero minime* = growing grey): rendered "the one … the other … the one", the
+  lemma and the gloss alike.
+- **338B, 0015 ⟦p4⟧ s11 *et aequaliter quidem fiunt, ut egredientem domo amicum videre, fit enim hoc et fit aequaliter*:** both printings
+  (ours p174, w2 p172). The clause sits after *in paucioribus vero non fiunt*, so the order of the classes is odd and *fit et fit
+  aequaliter* is not the "comes about and does not come about equally" the class wants. Every word real, no false assertion beyond
+  the oddity: rendered literally, crux only. *frequentius fiunt; quam non fiunt*: the semicolon is printed in both, kept.
+- **338C, 0015 ⟦p4⟧ s16 *Quod si haec impossibilia videmus, quod sumus enim aliquibus ipsi principium*:** both printings; Boethius's
+  continuous restatement of the lemma's *Quod si haec non sunt possibilia*, with *quod … enim* not construing smoothly. Rendered as
+  printed ("for that we ourselves are the principle for some things"). Crux only.
+- **0015 ⟦p2⟧ s19 *scrupulum ipse dissolvit dicens.*** the plate's stop after *dicens* (both printings) kept: "saying." then the
+  quotation as its own sentence.
+- **0014 ⟦p1⟧ s9 *Evenient namque omnia, quaecunque sunt vel fiunt ex necessitate fieri*:** personal *evenient* with an infinitive,
+  kept personal: "For all things will turn out, whatever are or come about, to come about from necessity".
+- **Glossary held:** *potestas* "power" (338A, *sed potestate, quae potestas*), *potentia* "potency" (337D lemma *secundum potentiam*),
+  per the 2026-12-19 ruling. *utrumlibet* "either-way" throughout (the term, including the lemma's *nec utrumlibet* and *utrumlibet
+  fieri* "to come about either-way"); no plain-pronoun use in the range. *colligere* does not occur. *contingere* "to happen" /
+  "to be possible" by sense (*contingit dicere* "it is possible to say"; *contingunt inconvenientia* "the inconveniences which
+  happen").
+- **Anchors:** 0014 ⟦p1⟧ s1 `[0332C]` before "the proposition speaks" (Latin *loquitur [0332C] propositio*); s17 `[0333B]` after "are
+  followed by" (Latin *sequitur [0333B] eventus*, passive English); 0015 ⟦p3⟧ s5 `[0337D]` inside "that it [0337D] is first worn out";
+  ⟦p4⟧ s10 `[0338B]` before "will come about" (Latin *mutabiliter [0338B] evenient*). Order unchanged throughout.
+
+**Terms §0 lacks (used here; propose for the glossary):** *casus* (non-grammatical) "chance" (*a casu* "by chance"), split by sense
+from §0's grammatical *casus* "case", as 7781's split; *liberum arbitrium* "free choice" (333A, kept apart from *libera voluntas* "free
+will" 333C and *propria voluntas* "one's own will"); *moderamen* "governance"; *inconveniens* "inconvenient; (pl.) inconveniences" (335B,
+as 7773); *incommodum* "disadvantage" (334B, 334C; NOT 7772's "the inconvenient", so the two Latin words stay apart here, where both
+occur); *consilium; consiliari; consiliatio* "counsel; to take counsel; taking counsel"; *consulere; consultare* "to deliberate"
+(lemma); *negotiari* "to busy oneself" (intransitive here; 7775 "to deal with"); *praedicere* "to foretell" (above); *pronuntiare* "to
+pronounce"; *essentia* "essence" (332C); *eventus* "outcome" (as stint 5); *exitus* "issue" (334B); *principium* "principle" (337C–338C);
+*hyperbaton* carried; *continuare* "to set out continuously"; *navale bellum* "naval war"; *vestis* "garment"; *tunica* "tunic" (stint
+5); *incidere* "to cut"; *exterere* "to wear out"; *vetustare* "to grow old"; *attritus* "wearing"; *canescere* "to grow grey";
+*sexagenarius* "a man of sixty"; *scrupulus* "scruple"; *laqueus* "snare"; *supervacuus* "needless" (kept apart from *superfluus*
+"superfluous"); *immutabilis; immutabiliter; mutabiliter* "unchangeable; unchangeably; changeably"; *inevitabilis* "inevitable";
+*solertia* "skill"; *verus* (of a speaker) "true".
+
+**Differences between the two printings, 332B–338C (no action unless stated):** 333A ours *nen fiat* (600 dpi; a filled *o*) / w2 *non
+fiat* = TEI; 333B ours *contingent.* / w2 *contingent,* / TEI no mark (pending patch, above); 333B ours *p ssibilitas* / w2 *possibilitas* =
+TEI; 333C lemma ours *verus est;* / w2 *verus est,* = TEI; 334A ours *ut non fiat* (no stop) / w2 *ut non fiat.* = TEI; 334C lemma ours *a*-|
+*cere* (damaged) / w2 *di-*|*cere* (pending patch, above); 334C lemma ours *cum hæc sit falsa* = TEI / w2 *sis*; 333B w2 *necessaries* /
+ours *necessarius* = TEI; 336B ours *utrnmlibet* (a turned *u*) / w2 *utrumlibet* = TEI; 336D ours *differi*, *Non e im* (worn sorts in
+the 335D lemma) / w2 clean = TEI. The two printings set every page of the range with different line breaks.
+
+**Polarity read (0014–0015), every *non, nec, neque, nisi, nihil, neutrum, minime, ne* checked paragraph by paragraph against the English
+(counted per paragraph: Latin and English agree in 12 of 15; the three differences are 0014 ⟦p2⟧ *Nihil … neque* (above), 0014 ⟦p7⟧
+and 0015 ⟦p2⟧ *ne* "lest", which the count does not match):** all carried. 333A *ut non fiat non potest evenire* "it cannot come
+about that it not come about"; 333C *non erit* … *nec non erit* kept as printed throughout; 334C–D *non evenire non poterat* "could not
+not come about"; *potest non fieri* "it can not come about" (the possibility of failing, as stint 5); 334C lemma *nec quoniam neutrum
+verum est … neque erit, neque non erit … negatio non vera … affirmationem esse non veram*: seven negatives, seven in the English;
+335A *Non enim esse quidem et affirmationem et negationem veram* "that the affirmation and the negation are not indeed both true"
+(never "neither is true", which is the next case); 335B *nec quod non esse negatio diceret, non esset* both negatives kept; 336A *nec non
+erit ex necessitate* "nor will … not be from necessity"; 337A *quod nihil omnino homines oporteat consiliari* "that it behoves men to
+take counsel about nothing at all"; 337B *nihil illi negatio officit … nihil affirmatio prodest* "harms it in nothing … profits it
+nothing"; 337D lemma *non omnia ex necessitate* "not all things" (never "nothing"); *alterum vero minime* "the one not at all"; 338A *non
+fit ex necessitate … non tamen necesse sit … sed non est necesse*; 338B *ut non fieri impossibile non sit* "that not to come about is
+not impossible"; 338C *sed ut non eveniant necesse non est* "but it is not necessary that they not come about".

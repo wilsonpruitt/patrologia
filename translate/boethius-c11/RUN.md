@@ -12,6 +12,7 @@ pp. 150–170 (col+7)/2 · pp. 171–172 our scan REPEATS 169–170 · pp. 173�
 
 | 4 | 0009–0010 (317C–324B) | 2,711 | cj 323A *hoc non dicit* (→ *nunc*) | 0 notes pp.162–165; p162 owed item collated; f01/f02 captions translated; 1 pending patch (319C *e se* → *esse*, E11); p165 below 324B owed to 0011 |
 | 5 | 0011–0013 (324C–332B) | 3,510 | cj 324D *definitae* (→ *indefinitae*); cj 327C *ut non sit simplex* (intrusive *non*) | 0 notes pp.165–169; p165 owed item collated; 2 pending patches (326D stop missing in TEI; 332A TEI stop not on the plate); 6 printing differences, no action; p169 below 332B owed to 0014 |
+| 6 | 0014–0015 (332B/C–338C) | 2,940 | sic 333B *emaque* (both printings) | 0 notes pp.169,170,173,174; pp.171–172 = repeats of 169–170 (corners read; w2 does NOT repeat: w2 p170–172 = 333–338); p169 owed item collated; 3 pending patches (333B mark missing; 334C *atcere*→*dicere* E11; 338B *vel fiunt*→*vel sunt*); ~10 printing differences, no action; p174 below 338C owed to 0016 |
 
 ## Orchestrator rulings
 - 2026-12-19 *potestas* = "power", *potentia* = "potency" (as 7773): 0030 contrasts them. 330D fixed in 0013. 7774 *potestas* "potency" left as shipped.
@@ -21,7 +22,8 @@ pp. 150–170 (col+7)/2 · pp. 171–172 our scan REPEATS 169–170 · pp. 173�
 ## Owed to later stints
 - ~~p162 below 317B: collate with chunk 0009~~ done, stint 4.
 - ~~p165 below 324B: collate with chunk 0011~~ done, stint 5.
-- p169 below 332B (332B–D): collate with chunk 0014 (stint 5 read it for notes only).
+- ~~p169 below 332B: collate with chunk 0014~~ done, stint 6.
+- p174 below 338C (lemma *Igitur esse quod est* and 338C–D): collate with chunk 0016 (stint 6 read it for notes only).
 - 389A "mulum": check the second printing.
 
 ## Chunk table (Latin words, columns), from stint 1
