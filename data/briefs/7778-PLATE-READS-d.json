@@ -1,0 +1,61 @@
+{
+ "_note": "Stint-scoped plate-read record, C12d (stint 4) for 7778, 2026-12-19. MERGE INTO data/plate-reads.json under works.7778 (stint 5 writes data/briefs/7778-PLATE-READS-e.json). p537 below the 1060B lemma (owed from stint 3), pp. 538, 539, 540, and p541 down to 'subjungam.' (1068C) collated WORD BY WORD at 300 dpi against src/latin/7778 chunks 0006-0008; corners read; every foot of page viewed whole (no notes); variant sites re-read on the second printing (w2 p524 = .../1062, p525 = 1063/1064, p527 = 1067/1068). p541 below 1068C (the lemma 'Conjugata dicuntur' and the commentary with the Greek συζυγία, chunk 0009) viewed for notes only, NOT collated: stint 5 collates it.",
+ "7778": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 15)/2 (confirmed at the corners pp. 537-541)",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf; PDF page = (column - 13)/2 (confirmed: w2 p524 = .../1062, p525 = 1063/1064, p527 = .../1068)",
+  "reads": [
+   {
+    "page": "p537",
+    "from": "1060B",
+    "to": "1060D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1059 / 1060",
+    "found": "owed from stint 3: right column below the lemma, 'Sit quaestio utrum aliquis' (1060B) to 'abjunxeris, non' (1060D foot) collated word by word against chunk 0006; = TEI throughout (worn 'nou' for non twice, 'Roman:.' = Romani.); band marks C, D where the TEI anchors them; foot of page empty (as stint 3)"
+   },
+   {
+    "page": "p538",
+    "from": "1061A",
+    "to": "1062D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1061 / 1062",
+    "found": "both columns collated word by word against chunk 0006; = TEI throughout, incl. 1061C 'constitit', 1061D 'enumerantur. qui est terminus' (lower-case after the point, as printed), 1062B 'continentia diffiniri' (w2 p524 the same); lemma 'Tum notatio, tum ex vi verbi ... ab aere dando.' (1062B-C) italic, indented, own paragraph, 'jubèat' with the grave as printed, 'Æliasanctia'/'Ælius' ligatured (TEI ae); 1062D 'assem da s' worn (TEI dans); running head LIB. I.; no figures; no foot notes"
+   },
+   {
+    "page": "p539",
+    "from": "1063",
+    "to": "1064C",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1063 / 1064",
+    "found": "upper section (1063A-B left, 1064A-B right, ending 'hucusque sistamus.') over a double rule; full-width head LIBER SECUNDUS.; lower section left 1063B-D 'In tam difficillimi ... Sed hoc', right 1064B-C 'genus in plures ...' then 'Postquam locos'. Plate reading order = TEI order (stint 1 finding confirmed). All collated word by word against chunks 0006-0008: = TEI throughout. Real-word readings in BOTH printings (w2 p525): 1063A 'interpretationem nomina idem valere' ([cj:] nominis), 1063C 'sua caeteros segnitie mentientes' ([cj:] metientes), 1063C 'tanto nos operam pares' (logged). Lemma 'Ducuntur etiam ... aut minorum.' italic, indented, own paragraph across the column turn; no figures; no foot notes"
+   },
+   {
+    "page": "p540",
+    "from": "1065A",
+    "to": "1066D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1065 / 1066",
+    "found": "both columns collated word by word against chunk 0008; = TEI throughout, incl. Migne's inline '[est]' (1065B); running head LIB. II.; signature 'PATROL. LXIV.' (left) and '34' (right) at the foot; no figures; no foot notes"
+   },
+   {
+    "page": "p541",
+    "from": "1067A",
+    "to": "1068C",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1067 / 1068",
+    "found": "left column and right column down to 'subjungam.' (1068C) collated word by word against chunk 0008; = TEI throughout, incl. Migne's inline '[F. esse]' (1068B), 1067D 'Sed hoc genus in plures partes distributum est' roman inside the prose. Both printings (w2 p527): 1068A 'inter nos numeravit locos' ([cj:] eos). Printing differences (w2 p527): 1068C ours 'ad quae ad affecta sunt' / w2 'ad quae ad effecta sunt'; ours 'vel quae sit alia' / w2 'vel sit alia' (TEI = ours; ours construes; nothing changes). Below 1068C the lemma 'Conjugata dicuntur ... jus est compascere.' and 'Diffinitio conjugatorum ...' (chunk 0009, Greek συζυγία) viewed for notes only, collation owed to stint 5; no figures; no foot notes (whole page foot viewed)"
+   }
+  ]
+ }
+}

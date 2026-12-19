@@ -378,3 +378,155 @@ terminus … sed*; ⟦s7⟧ *non recedit, ne … quidem recedit, neque enim … 
 ### Owed to stint 4
 - **Page split at the boundary:** p537 below the 1060B lemma (*Sit quaestio utrum aliquis*, chunk 0006) is NOT collated; stint 4 collates
   it (p537 foot already viewed: no notes).
+
+## Stint 4 (chunks 0006–0008, 1060B–1068C, 3,650 Latin words; p537 lower right column–p541 to 1068C collated word by word)
+
+### Collation result
+p537 right column below the lemma (*Sit quaestio utrum aliquis*, 1060B, owed from stint 3), pp. 538, 539, 540 whole, and p541 down to
+*subjungam.* (1068C), read at 300 dpi against the chunk text, corners first (1059/1060, 1061/1062, 1063/1064, 1065/1066, 1067/1068; our
+p539 left corner prints a worn 3 that looks like 5, w2 p525 reads 1063 clean). Running heads LIB. I. on p538, LIB. II. from p540. Column
+marks A–D all where the TEI anchors them. No figures; **no foot notes on any of the five pages** (each page foot viewed whole; p540
+signature PATROL. LXIV. / 34). **The TEI is the plate word for word over the whole range: no TEI fault, no pending patch.** Variant sites
+re-read on the second printing (w2 p525 = 1063/1064, p527 = 1067/1068; map (col − 13)/2 holds).
+**p539 and the book head.** Upper section: 1063A–B left (*jubet locupleti … jubet*) and 1064A–B right (*locupleti et caetera … hucusque
+sistamus.*); double rule; full-width **LIBER SECUNDUS.**; lower section left 1063B–D (*In tam difficillimi … Sed hoc*), right 1064B
+(*genus in plures …*), 1064C (*Postquam locos*). The plate's reading order is the TEI's (stint 1's finding confirmed); chunk 0007's
+⟦p1⟧ ⟦s1⟧ `[1063]` is the empty anchor paragraph of the head, kept empty in the English (7781 0006 ⟦p24⟧ precedent); head `## BOOK TWO.`
+Setting: 0006 ⟦p1⟧ and ⟦p3⟧ roman, indented; lemma *Tum notatio … ab aere dando.* (1062B–C, 0006 ⟦p2⟧) italic, indented, own paragraph;
+0007 ⟦p2⟧ (the prooemium to Patricius) roman, indented; lemma *Ducuntur etiam … aut minorum.* (1063D–1064B, 0007 ⟦p3⟧) italic, indented,
+own paragraph across the column turn; 0008 one printed paragraph, roman (1064C–1068C). Cicero quoted inside the prose (1067C/D *Sed hoc
+genus in plures partes distributum est*; 1063B *Cum lex Aeliasanctia … et caetera*) roman, roman in the English. Migne's inline brackets
+1065B *[est]* "[is]" and 1068B *[F. esse]* "[perhaps: to be]" translated and kept in brackets (§1).
+
+### Markers
+- **1063A, 0006 ⟦p3⟧ ⟦s18⟧ `[cj: *nomina*; read *nominis*, "of a name"]`.** *Maxima propositio est, interpretationem nomina idem valere
+  quod nomen*: *nomina* in both printings (our p539, w2 p525), = TEI. A real word with no slot in the clause (the maximal proposition is
+  about the interpretation OF a name, ⟦s15⟧–⟦s17⟧ *a nominis interpretatione* ×3); faithful English "that the interpretation names is
+  worth the same as the name" kept.
+- **1063C, 0007 ⟦p2⟧ ⟦s2⟧ `[cj: *mentientes*; read *metientes*, "measuring"]`.** *qui maximum hujus scientiae fructum putant, sua caeteros
+  segnitie mentientes*: both printings (our p539, w2 p525) *mentientes*, = TEI. *mentiri* with an accusative person and an instrumental
+  ablative does not give the sense; *sua … segnitie metientes* "measuring the rest by their own sloth" is what the antithesis (they rate
+  the science highly but think us unequal to it) wants. Faithful English "counterfeiting the rest by their own sloth" kept.
+- **1068A, 0008 ⟦s85⟧ `[cj: *nos*; read *eos*, "those"]`.** *Cur igitur ea etiam quae affecta sunt … inter nos numeravit locos, qui ipsi
+  de quo quaeritur termino cohaerent*: *nos* in both printings (our p541, w2 p527), = TEI. "Among us" has no sense here; the question is
+  why Cicero counted the things disposed among THOSE places which cohere with the term (⟦s80⟧–⟦s84⟧). Faithful "among us … places" kept.
+- **1068C, 0008 ⟦s92⟧ `[d: towards]`.** *in ipsis haerere dicuntur ad quae ad affecta sunt*: the preposition printed twice, our p541
+  (w2 p527 the same, *ad quae ad effecta*). The first *ad* governs *quae*; the second is the intrusive copy (Pattern 11/11a), marked on it:
+  "to which [d: towards] they are disposed". A compositor's doubling (the *affecta ad* collocation of the whole paragraph).
+
+### Printing differences (E11; no marker, no patch)
+- **1068C 0008 ⟦s92⟧** ours *ad affecta*, w2 p527 *ad effecta*; ours (= TEI) is the paragraph's term. **⟦s93⟧** ours *vel quae sit alia
+  locorum partitio*, w2 *vel sit alia*; ours (= TEI) construes. Nothing changes.
+- Worn sorts, TEI sound: p537 *nou* (non) ×2; p538 1062D *assem da s* (dans); p539 left corner *1065*-like (1063).
+
+### Sense, as printed (no marker)
+- **1060B 0006 ⟦s2⟧** *Quoniam faciendi liberi tres sunt partes.*: a *quoniam* clause standing as its own sentence (the plate's point);
+  rendered as printed, "Since there are three parts of making free."
+- **0006 ⟦s5⟧** *vindicabat … vindicta*: the etymological link (*vindicare* / *vindicta*) is not reproducible; "claimed … into liberty",
+  "the rod" (§0). Nothing added.
+- **1061C 0006 ⟦s27⟧** *is quem servum fuisse, subjectus est terminus*: the term is cited clipped (no *constitit*); rendered as clipped,
+  "he whom to have been a slave is the subject term". Nothing supplied. ⟦s27⟧ *constitit* (perfect) vs ⟦s35⟧ *constiterit*: both as printed.
+- **1061D 0006 ⟦s34⟧** *Hic vero libertatis partes enumerantur. qui est terminus praedicatus.*: point and lower case as printed (Pattern 8);
+  the relative refers back to *libertatis*.
+- **0006 ⟦s36⟧** *in ipso, id est in praedicato*: §0/stint 3 *in ipso* "in the thing itself", here glossed by Boethius as the predicate.
+- **1062B 0006 ⟦s47⟧** *universalia sunt per se totaque et continentia diffiniri*: the passive infinitive has no construction (*diffiniti*
+  "of what is defined" would give it). Both printings *diffiniri* (our p538, w2 p524), = TEI. Obscure rather than misleading, so no
+  `[cj:]`; rendered as printed, "universal through themselves, and whole, and containing, to be defined". Logged for the blind read.
+- **1062B 0006 ⟦p2⟧** lemma *Tum notatio, tum ex vi verbi argumentum aliquod elicitur*: printed *tum … tum* (both = TEI); rendered "Then
+  notation, then from the force of the word …", no correction toward a modern *Topica* (brief). *jubèat* printed with a grave: no English
+  exponent.
+- **0006 ⟦p2⟧ ⟦s1⟧ / ⟦p3⟧** the Aelia Sentia vocabulary: see glossary. *is est assiduus* "that man is an *assiduus*" (no "for"; nothing
+  supplied).
+- **1063B 0006 ⟦s19⟧** *maximum praestat errorem* "furnishes the greatest error" (superlative kept, not "very great").
+- **1064A 0006 ⟦s24⟧** *hoc autem tantumdem valet, quod ait …* "this is worth just as much as what he says": an equivalence idiom, not the
+  ruled *hoc esse A quod B*. ⟦s18⟧ *idem valere quod nomen* likewise "is worth the same as" (stint 3: identity idiom, symmetric).
+- **1064A 0006 ⟦s26⟧** *probatio vero est rationis assiduum esse locupletem … et hanc intulit conclusionem*: genitive *rationis* rendered
+  "the proof is of the reason, that …"; *hanc … conclusionem* calls the proof a conclusion, against *conclusionem priorem posuit, subjecit
+  vero probationem* in ⟦s25⟧. Real words, construe; rendered as printed, "and this conclusion he brought in". Logged.
+- **1063C 0007 ⟦s2⟧** *tanto nos operam pares esse non existimant*: accusative *operam* where *tanto … operi* is wanted; both printings
+  (our p539, w2 p525), = TEI. Construed as an accusative of respect, "do not reckon us equal in effort to so much"; the English asserts
+  nothing the sentence does not, so no `[cj:]`. ⟦s2⟧ *quorum quidem priores si non invidia … sed … consentiunt, nullo modo ferendos esse
+  puto*: the conditional is odd in sense (unbearable if NOT from envy) but construes; rendered as printed.
+- **0007 ⟦s1⟧** *In tam difficillimi operis* "so most difficult": *tam* with a superlative, carried.
+- **0007 ⟦s4⟧** *proh divinam atque humanam fidem* "by divine and human faith" (exclamation kept, no idiom substituted).
+- **0007 ⟦s7⟧** *ut cujus opinionem affectes, ejusdem despicias veritatem*: generic 2nd singular → thou (§1).
+- **0007 ⟦s8⟧** *ut cantor ille discipulum sibi ac Musis canere jubebat*: the singer is not named; nothing added. *Musarum praesidi*
+  "the president of the Muses". *quod multo labore studioque collegi*: literal gathering, rendered "gathered" and logged (§0 *colligere*).
+- **1064D 0008 ⟦s6⟧** *quae quodammodo aliquid referri possunt, ad id ad quod referuntur*: *aliquid* (for *ad aliquid*?) printed in both
+  printings (our p539, w2 p525); taken as an accusative of respect, "can in some manner be referred in some respect to that to which they
+  are referred". Logged.
+- **0008 ⟦s15⟧** *ut a justitia justus, justum, juste* "as from justice just, just, justly": English cannot tell *justus* from *justum*;
+  carried twice, as 7781 ("as from justice, just, justly"), nothing added.
+- **0008 ⟦s17⟧** *in eo quod quid est praedicatur* "is predicated in what it is" (7773/7777 row).
+- **0008 ⟦s30⟧** *Quod enim nigrum est, quale est* "what is black is qualified" (*quale* the qualified thing, as against ⟦s31⟧'s relation).
+- **0008 ⟦s41⟧** *Saepe quae naturaliter antecedunt, et in propositione priora sunt; namque inimicitiae prius existere quam bella solent*:
+  the *namque* clause illustrates natural priority, which in the example is NOT priority in the proposition (⟦s42⟧–⟦s43⟧); the sentence
+  as printed is true of ⟦s44⟧'s case (pride) and is not a dropped negative on the plate's evidence. Rendered as printed; flagged for the
+  blind read (polarity-adjacent, no marker).
+- **1066D 0008 ⟦s50⟧** *multo magis ne Tullius quidem* "much more not even Tullius" (ellipsis of *pelli debet* kept).
+- **0008 ⟦s52⟧** anchor [1067A] falls between *contulit* and *merita*: "has conferred on the commonwealth no [1067A] merits".
+- **0008 ⟦s77⟧** *Sed, ut in superioribus locis dictum est, qui … haerebant, … ut ex toto eo intelligatur termino …*: no main verb after
+  the *ut* clause (anacoluthon); rendered as printed.
+- **0008 ⟦s83⟧** *Partes etiam in ipso illo sunt, quod collectione conjungunt*: literal gathering, "which they conjoin by gathering",
+  logged (§0 *colligere/collectio*).
+- **0008 ⟦s84⟧** *ad id de quo agitur quae non referuntur, nisi extrinsecus posita intelligerentur*: the relative clause and the past
+  subjunctive as printed: "and which are not referred to that which is treated, unless they were understood to be placed from without".
+- **0008 ⟦s88⟧** *nihil vero ipsum e sese [F. esse] clarius*: printed *e sese* with Migne's bracketed conjecture *esse*; rendered "from
+  itself [perhaps: to be]" (Pattern 19; Migne's own apparatus, not ours).
+- **0008 ⟦s91⟧** *illae … illae* "the former … the latter". [1068C] falls inside *proposito termino [1068C] cognationem*: placed "having
+  some [1068C] kinship with the proposed term".
+- **0008 ⟦s93⟧** *in topicis differentiis* lower-case on the plate: "in the topical differences", roman (stint 2's rule for the lower-case
+  form).
+
+### Glossary additions (stint 4; §0 kept)
+| Latin | English | first / note |
+|---|---|---|
+| *lex Aeliasanctia* | the Aeliasanctian law | 1062B lemma. Migne prints one word *Aeliasanctia* (plate *Æliasanctia*); rendered as printed, not normalized to "Aelia Sentia" |
+| *assiduus; as (assem dare); aes (ab aere dando)* | *assiduus*; *as* (to give an *as*); *aes* (from giving *aes*) | 1062B. Left in Latin, italic, because the argument IS the etymology (*assiduus* < *assem dans*); inside the italic lemma they run in the lemma's italic. No [nt:] |
+| *vindex; vindicare* | vindex; to vindicate | 1062B, 1062C (Roman law, roman type; Boethius glosses it himself: *veluti quos nunc procuratores vocamus*). 1060C *vindicabat* of the lictor "claimed (into liberty)" |
+| *locuples* | wealthy man; wealthy | 1062B |
+| *procurator* | procurator | 1062C (§0) |
+| *census; censeri; vindicta; lictor; manumittere; testamentum; suprema voluntas; servitus* | census; to be entered in the census; the rod; lictor; to manumit; testament; last will; servitude | 1060B–C (§0) |
+| *faciendi liberi partes / species* | parts / species of making free | 1060B |
+| *species; membra; fundamentum; paries; tectum* | species; members; foundation; wall; roof | 1060D |
+| *notatio; notare; interpretatio nominis; vis verbi* | notation; to note; interpretation of the name; force of the word | 1062B (§0 *notatio*) |
+| *declarare; expedire; diffundere; evolute; involute confuseque* | to declare; to disentangle; to spread out; unrolled (adv.); wrapped up and confusedly | 1062C (stint 3 *involute/evolvere*) |
+| *affecta; affecta (esse) ad; ab / ex affectis* | the things disposed; (to be) disposed towards; from the things disposed | 1064B (§0, 7781) |
+| *amica; dissidentia; adversa; differentia (pl. adj.)* | friendly things; disagreeing things; adverse; different things | 1064D–1065A (7775 *dissidens* "disagreeing"; 7775 *adversa* "adverse") |
+| *conjuncta; adjuncta; adjungere; finitimus* | things conjoined; adjuncts; to adjoin; neighbouring | 1064B lemma, 1065D (7781 *ex conjunctis* "from things conjoined"). *finitimus* "neighbouring" here (a nature bordering on a thing), departing from the geometric "bounding" of 7745/A-tier, because the sense is not a boundary line |
+| *comparatio majorum / parium / minorum; comparare; conferre* | comparison of greater things / of equal / of lesser; to compare; to bring together | 1064B, 1066D. *conferre* kept apart from *comparare* |
+| *cognatio; cognatus; congruentia; e regione conspicere* | kinship; akin; congruence; to look upon one another as from opposite quarters | 1065A, 1067A |
+| *inflectere; flectere; varia prolatio* | to inflect; to inflect; varied proffering | 1065B (7781 "inflected"; stint 2 *prolatio* "proffering") |
+| *rationabilitas* | rationability | 1065D (7789/7777 *rationabilis* "rationable") |
+| *unitas qualitatis; quale* | unity of quality; qualified | 1065C, 1065D |
+| *discrepare; differre; recedere* | to be at variance; to differ; to recede | 1065D |
+| *pallor; timor; metus; dissimulatio; indicium* | pallor; fear; fear; dissimulation; sign | 1066A |
+| *nocendi voluntas; contrarietas* | the will to harm; contrariety | 1066C |
+| *proponere; praeponere; in propositione* | to put first / to propose; to put first; in the proposition | 1066B |
+| *perficere; efficere; emittere* | to perfect; to effect; to send forth | 1066C–D, 1067A |
+| *liberator patriae; exsilium; respublica* | liberator of his country; exile; commonwealth | 1066D |
+| *ad aliquid* | towards something | 1067D (kept on the *affecta ad* line, not "relative") |
+| *perhiberi* | to be termed | 1068C (as 1045C) |
+| *mi Patrici; Musae; Musarum praeses; cantor* | my Patricius; the Muses; president of the Muses; singer | 1063B–D |
+| *reprehensio; cavillatio; segnitia; invidia* | reproof; cavil (§0); sloth; envy / odium (*invidia pravae opinionis* "the odium of a depraved opinion") | 1063B–C |
+
+**placitum sites:** none in 0006–0008 (none in the work, §0).
+
+### Polarity read (own, stint 4)
+Every *non / nec / neque / nisi / ne / nullus / nihil / nemo / minime / neutrum / nequeunt / nolit* in 0006–0008 checked against the
+English: 0006 ⟦p1⟧ ⟦s7⟧ *non esse … neque … neque … neque … non est*; ⟦s8⟧ *nulla*; ⟦s9⟧ *Non*; ⟦s11⟧ *nulla*; ⟦s15⟧ *nullo modo … minime …
+neque … neque*; ⟦s16⟧ *nisi … non possis*; ⟦s20⟧ *nisi … non potes*; ⟦s21⟧ *non sufficit … non esse factum … nullo*; ⟦s24⟧ *non esse …
+non esse … non potest*; ⟦s25⟧ *nisi … non valebis*; ⟦s27⟧ *neutrum*; ⟦s28⟧ *non possunt*; ⟦s30⟧ *nulla*; ⟦s31⟧ *non esse*; ⟦s32⟧ *non
+solum*; ⟦s37⟧ *nihil … ne … quidem*; ⟦s39⟧ *non conjungitur*; ⟦p3⟧ ⟦s5⟧ *non potest dubitari*; ⟦s10⟧ *non potero*; ⟦s11⟧ *nulla*; ⟦s13⟧
+*nisi … nisi … non potest*; ⟦s25⟧ *Nisi … non consequitur*. 0007 ⟦s1⟧ *non sum nescius quin*; ⟦s2⟧ *non existimant … si non invidia …
+nullo modo*; ⟦s5⟧ *Nullus … qui … nolit* "no one who does not wish"; ⟦s8⟧ *non Musae … non … tantum*. 0008 ⟦s2⟧ *non potuit*; ⟦s22⟧ *non
+potest*; ⟦s23⟧ *non poterit, nisi*; ⟦s28⟧ *nullus ignorat*; ⟦s33⟧ *neque … cogantur*; ⟦s34⟧ *non tamen semper*; ⟦s39⟧ *nequeunt*; ⟦s42⟧
+*non possumus*; ⟦s43⟧ *Non … possumus*; ⟦s45⟧ *Nec interest*; ⟦s50⟧ *nemo … ne … quidem … non … solum*; ⟦s51⟧ *non debet … nec … quidem*;
+⟦s52⟧ *nemo … nemo … nulla*; ⟦s53⟧ *nullus ignorat*; ⟦s55⟧ *non modo*; ⟦s56⟧ *Neque idem*; ⟦s58⟧ *dubium non est*; ⟦s59⟧ *non sint*;
+⟦s61⟧ *non … potest*; ⟦s64⟧ *nisi … non potest … nisi … non potest*; ⟦s71⟧ *nihil*; ⟦s84⟧ *non referuntur, nisi*; ⟦s86⟧ *non idem*;
+⟦s87⟧ *non idem*; ⟦s88⟧ *nihil*; ⟦s89⟧ *non recedit*; ⟦s92⟧ *neque … idem*. All carried; no litotes resolved. ⟦s41⟧ flagged above (no
+negative printed, none supplied).
+
+### Owed to stint 5
+- **Page split at the boundary:** p541 below 1068C (the lemma *Conjugata dicuntur … jus est compascere.* and *Diffinitio conjugatorum …*,
+  chunk 0009, with the Greek συζυγία ×3 at 1068C/D) is NOT collated; stint 5 collates it (p541 foot already viewed: no notes).
