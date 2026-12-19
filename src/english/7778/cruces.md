@@ -1777,3 +1777,214 @@ dubitat*; ⟦p2⟧ lemma ⟦s6⟧ *non possis ×2*; ⟦s8⟧ *non potest*; ⟦s1
 - 1113D *inferius* (first printing, ours + w3) against *interius* (second printing = TEI): E11 applied toward the first printing; confirm that
   *interius* counts as not construing.
 - Greek accent printing differences (1111C λογός / w2 λόγος; 1115D ἐπαγωγὴ / w2 ἐπαγωγή): left as the TEI and ours print; no patch.
+
+## Stint 12 (chunks 0023–0025, 1118A–1124B, 2,695 Latin words; p566 right column below 1118A–p569 to 1124B collated word by word)
+
+### Collation result
+p566 right column below the lemma *… eodem modo solvere.* (1118A, owed from stint 11: *Ejusdem facultatis est similitudines …* to the foot),
+pp. 567 and 568 whole, and p569 left column whole and right column down to the end of the lemma *… ut cohaerere nunquam possit.* (1124B), read
+at 300 dpi against the chunk text (600 dpi at every Greek word, the asterisk note, and at 1120C, 1122B, 1123B), corners first (1117/1118,
+1119/1120, 1121/1122, 1123/1124; running heads IN TOPICA CICERONIS COMMENTARIA. LIB IV. / AN. MANL. SEV. BOETII). Column marks A–D all where the
+TEI anchors them. No figures. **Foot notes: one, the asterisk note on p567** (below); every other foot viewed whole and empty. Three TEI faults →
+PENDING patches (below); otherwise the TEI is the plate word for word. Variant sites re-read on the second printing (w2 p554 = 1121/1122 at 600
+dpi, p555 = 1123/1124; map (col − 13)/2 holds) and 1122C also on the third copy (w3 p567 = 1121/1122, map (col + 13)/2 here; first printing).
+**Greek** (C1 rule, 600 dpi): 1119A στερητικὰ (grave on the final α), 1119B ἀποφατικὰ (smooth breathing, grave), 1119C ἀντικείμενα (smooth
+breathing, acute on ι), 1121B στερητικὰ (grave), 1122A ἀποφατικά (ACUTE, clear at 300 dpi): = TEI everywhere, no patch. The text thus prints the
+word grave at 1119B and acute at 1122A; both kept as printed. All kept in Greek; in the italic lemma they stand outside the italic, as the Latin
+chunk sets them.
+Setting: lemmata italic, indented, each its own paragraph: *Deinceps locus est qui a contrario dicitur … contraria non convenire.* (1119A–B, 0023
+⟦p2⟧; the two *in* set ROMAN inside the italic, kept so in the English), *Ab adjunctis autem posui equidem exemplum … possunt movere.* (1122B–C,
+0024 ⟦p2⟧), *Deinceps est locus dialecticorum proprius … nunquam possit.* (1124A–B, 0025 ⟦p2⟧). All kept wholly italic. Cicero quoted inside the
+prose (1122D *Si secundum mulieris …*, 1123B *Quanquam locus hic ab adjunctis … tractandus est*) is ROMAN on the plate and roman in the English.
+Commentary paragraphs roman, indented. Chunk 0023 ⟦p1⟧ runs on from 1118A to 1119A as one printed paragraph.
+
+### The asterisk note (1119B; stint 1's note 2)
+p567, under the left column: *\* Legendumne,* ea ἀποφατικά Graecis aientibus? (*Legendumne,* roman, the rest italic; ἀποφατικά ACUTE in the note,
+600 dpi, against the grave of the text). Key after *contraria aientibus* inside the italic lemma, followed on the plate by a comma. = `data/plate-notes/7778.tsv`
+= the `[cn: * | …]` injected at 0023 ⟦p2⟧ ⟦s7⟧. English opposite it, same point: `[nt: Should it be read, *ea ἀποφατικά Graecis aientibus*?]` (the
+proposed reading kept in Latin and Greek, as stint 8 kept *nam quia*: a reading needs no translation; the question around it is translated). The
+text itself is rendered as printed, with no verb for *Graeci*: "these ἀποφατικὰ the Greeks, contrary to affirming things". Notes found 1, placed 1.
+
+### PENDING TEI patches (stint 12; the English renders the plate; no marker)
+- **1120C** (0024 ⟦p1⟧ ⟦s21⟧) *neque veritas neque falsitas in est* → *inest*. Our p567 prints *inest* as one word (600 dpi); a word division of the
+  digitization. No English effect ("there is neither truth nor falsity"). Proposed patch:
+  `{"col":"1120C","find":"neque falsitas in est","replace":"neque falsitas inest"}`.
+- **1122B** (0024 ⟦p2⟧ ⟦s4⟧, lemma) *Admonet autem hic locus ut quaeretur quid ante rem* → *quaeratur*. Both printings print *quaeratur* (our p568 at
+  600 dpi, w2 p554 at 600 dpi); *quaeretur* is the digitization's. English "that it be asked". Proposed patch:
+  `{"col":"1122B","find":"hic locus ut quaeretur quid","replace":"hic locus ut quaeratur quid"}`.
+- **1124A** (0025 ⟦p1⟧ ⟦s22⟧) *secundum temporis priorem posteriorem ve rationem* → *posterioremve*. Our p569 prints one word (w2 p555 the same); a word
+  division of the digitization. No English effect ("the prior or later account"). Proposed patch:
+  `{"col":"1124A","find":"priorem posteriorem ve rationem","replace":"priorem posterioremve rationem"}`.
+
+### Markers
+None fired. `[nt:]` placed opposite the asterisk `[cn:]` (above).
+
+### Printing differences and plate marks (E11; no marker, no patch)
+- **1122C 0024 ⟦p2⟧ ⟦s5⟧** (lemma) *tu tamen patiare*: our p568 prints *puliare* (the second letter an open *u*, compare the closed italic *a* later in
+  the same word, 600 dpi), and the third copy (w3 p567, first printing) the same; w2 p554 prints *patiare* (= TEI). A non-word of the first printing
+  (two copies agree); E11, the construing printing, which the TEI already carries. English "do thou allow". Nothing changes. (Not a `[sic:]`: the
+  second printing is read and construes, unlike 1085B, where it was clipped.)
+- Worn sorts, TEI sound: p566 *diffesentiae*; p567 lemma *eôdem* (a mark over the o); p568 1122D *possessie*.
+
+### Sense, as printed (no marker)
+- **0023 ⟦s3⟧** *Omnis quippe res aut substantia eaedem sunt*: singular *omnis res* with plural *eaedem sunt* (both as printed); "For indeed all
+  things whatever are the same either in substance …" (number slip, Pattern 9).
+- **0023 ⟦s5⟧** *sed simile idem est, differentia vero diversum* "but the like is the same, and difference the diverse"; ⟦s6⟧ *eademque intelligentia*
+  "and the same intelligence" (ORCHESTRATOR RULING).
+- **0023 ⟦s8⟧, ⟦s12⟧** *differentiae … generum divisibiles* "divisive of genera" (stint 2's row: the technical dividing difference "divisive");
+  *constitutivae* "constitutive". ⟦s10⟧ *si … intelligentur* (future, as printed) "shall be understood"; *fides … aptabitur* "assurance will be fitted".
+- **0023 ⟦s13⟧** *quia contrariae veluti differentiae comparantur* "because contrary ones are compared as it were as differences".
+- **0023 ⟦s14⟧–⟦s16⟧** the tutelage example: *pupilli … agunt* "wards … live"; *renuente tutore* "the tutor refusing"; *exsolvere* "pay off", *solvere*
+  "pay"; ⟦s15⟧ *illae … continentur* "the former are kept" (kept apart from ⟦s14⟧ *tenebantur* "were held"); *illorum tutelae certus annorum numerus
+  terminum facit* "of the latter a certain number of years makes the end of their tutelage" (*terminus* here the limit in time, not the logical
+  "term": §0 split by sense, as stint 11's word-ending). ⟦s16⟧ *cum sit aliquis mulieribus, et si non firmus, … delectus*: *aliquis* agrees with
+  the noun *delectus* "discernment" (4th declension), "while there is in women some discernment, even if not firm"; *suae rei administrandae*,
+  *familiaris rei* "of administering his own estate", "the household estate" (*res* of property "estate", new row); *utilitas* "utility" (0000).
+- **0023 ⟦p2⟧ ⟦s2⟧** lemma *eodem autem genere dicuntur, quibus propositis occurrunt, tanquam e regione quadam contraria*: "and those are said to be of
+  the same genus to which, when they are proposed, contraries run to meet as if from some opposite quarter" (*e regione* as stint 4's "from opposite
+  quarters"); *ut celeritati tarditas, non debilitas* "as to swiftness slowness, not weakness".
+- **0023 ⟦p2⟧ ⟦s4⟧–⟦s5⟧** *privantia licet appellemus Latine* "which we may call privative in Latin"; *Praepositio enim* in *privat verbum ea vi …* "For
+  the preposition *in* deprives the word of that force …"; the roman *in* inside the italic lemma kept roman.
+- **0023 ⟦p2⟧ ⟦s8⟧** *tantum intelligatur … contrariis omnibus contraria non convenire* "let it only be understood … that to all contraries contraries do
+  not fit": the scope as printed (the dative *contrariis omnibus*, the negative with the infinitive); not "not all". *convenire* "fit" (0022).
+- **0024 ⟦p1⟧ ⟦s1⟧** *Divisio, differentiae loco, nunc de contrariis tractat* "The division, in the place of difference, now handles contraries":
+  *Divisio* (Cicero's division of the places) the subject as printed; *loco* literal; *tractare* "handle" (stint 3).
+- **0024 ⟦s2⟧** *uti rerum ordo clarius colliquescat* "that the order of things may become clearer" (*colliquescere*, to melt, of becoming plain);
+  *re quidem* "in the thing indeed". [1119C] after *interpretatione*: "in the interpretation of names [1119C]".
+- **0024 ⟦s6⟧** *dominus, servus* "master, slave" (stint 5 *servi* "slaves"); *est dies, non est dies* "it is day, it is not day".
+- **0024 ⟦s8⟧, ⟦s9⟧** *rubeus*, *rubrum*: both "red" (English cannot tell them apart; as *conticescere / conticere*, stint 9). *medius … color*
+  "the middle of these"; ⟦s9⟧ *in horum medietate* "in the middle of these" (*medietas* "middle", stint 2).
+- **0024 ⟦s12⟧** *Quod autem sit corpus quod neque sursum neque deorsum feratur, nihil poterit inveniri* "But that there should be a body which is borne
+  neither upward nor downward, nothing can be found" (both negatives carried).
+- **0024 ⟦s15⟧** *quoniam horum contrariorum alterum semper subjecto inesse est*: *inesse est* (no *necesse*) printed, our p567, = TEI; rendered as
+  printed, "the one is always to be in the subject". *non omne quod videri potest, aut videt, aut caecum est*: passive *videri* printed (our p567
+  clear, = TEI), where the argument wants what is apt to see; rendered as printed, "not everything which can be seen either sees or is blind". A
+  real word, the sentence asserts nothing false, so no `[cj:]`. **For the blind read.** *nondum processit in luce* "has not yet come forth in light"
+  (ablative as printed).
+- **0024 ⟦s17⟧** *ex habitus absentia colliguntur* draws a conclusion → "are inferred" (§0 ruling). *privatoria* "privatives"; Boethius's *privatoria*
+  and Cicero's *privantia* are both "privative(s)" in English (7781 *privantia* "privative"; 7771 *privatorius* "privative"); likewise ⟦s31⟧
+  *privatoriis syllabis* and *privantibus syllabis*, "privative syllables" both. Logged; English cannot keep them apart without coining.
+  *simul esse* "be simultaneous" (stint 6 *simul* "simultaneous").
+- **0024 ⟦s21⟧** *contraria vero et privatoria et relationes … invenitur [ *an.* inveniuntur?]*: the singular verb printed with Migne's bracketed query
+  (Pattern 19, his apparatus, not ours); the English keeps the singular so that the bracket has something to answer: "is found [perhaps: are
+  found?]" (stint 4's "[perhaps: to be]" form). *in est* (TEI) is *inest* on the plate (pending patch).
+- **0024 ⟦s22⟧** *neque verum, neque mendacium* "neither the true nor a lie" (*mendacium* kept apart from *falsitas* "falsity"); *orationes sunt*
+  "are speeches" (*oratio* "speech", §0).
+- **0024 ⟦s24⟧** *ad aliquid* "towards something" (stint 4's row); *signentur* "are signed" (stint 7 *signare*); *quos edidimus libris* "the books which
+  we have set out" (stint 10 *edere* "set out"); *in collatione* "in collation" (stint 11 *collatio*); ⟦s23⟧ *in comparatione* "in comparison" (§0).
+- **0024 ⟦s25⟧** *e contrario aientibus constituta* "established as contrary to affirming things".
+- **0024 ⟦s31⟧** *ut ea ( in ) praepositio* "as that (*in*) preposition" (the parenthesis and italic *in* as printed); *semper fere* "almost always";
+  *apposita* "set beside" (stint 7), *praeposita* "put before"; *confirmat* "confirms" (0022); *finitur* "is bounded"; *efferri* "are brought out";
+  *cum … tum* "both … and".
+- **0024 ⟦s32⟧** *ex qua privationes arbitrantur existere* "from which they judge privations to arise" (no expressed subject; "they" the minimum).
+- **0024 ⟦s35⟧** *Id tantumdem est tanquam si diceret* "This is just as much as if he said" (stint 4's equivalence idiom, not the ruled *hoc esse A
+  quod B*); *reciprocantia* "reciprocating"; *septimo casu*, *secundum septimum casum* "in the seventh case", "according to the seventh case" (the
+  grammarians' name for the ablative; literal, no note); *duplum simplo duplum est* "the double is double to the single"; *pauca ad multa, et
+  magnum ad parvum* "few towards many, and great towards small" (*ad* "towards", the *ad aliquid* row).
+- **0024 ⟦s37⟧** *fieri non potest quin ei filius sit* "it cannot come about but that he has a son" (*non … quin* carried).
+- **0024 ⟦s38⟧** *haec … affirmatio illam perimit negationem* "this affirmation destroys that negation"; *cur … constituerit mirandum est* "why he has
+  established these to be negating is to be wondered at".
+- **0024 ⟦s39⟧** [1122B] stands between two printed sentences inside one stamp (*nox non est. [1122B] Atque …*); kept there.
+- **0024 ⟦p2⟧** lemma: *ex edicto* "by the edict"; *secundum eas tabulas possessionem dari* "that possession is given according to those tablets"
+  (stint 5); *cui testamenti factio nulla esset* "who had no testamentary capacity" (the standard English term of Roman law; new row);
+  *conjecturales causas quae versantur in judiciis* "conjectural cases which turn about in trials" (*causa* forensic "case", *judicium* forensic
+  "trial", *versari* "turn about", all §0/stint 7); *formula* "formula" (§0).
+- **0024 ⟦p2⟧ ⟦s4⟧–⟦s5⟧** *nihil hoc ad jus* "this is nothing to right" (*jus* alone "right", stint 10's row, literal). *Ad Ciceronem inquiebat Gallus
+  noster, si quis …* "To Cicero, our Gallus used to say, if anyone had referred …" (the elliptical answer, as printed; Boethius explains it at 0025
+  ⟦s8⟧). *artis institutae* "of the art established"; *patiare* thou (§1); *ne si … putaris, nimium te amare videar* "lest, if thou thinkest …, I seem
+  to love thee too much".
+- **0024 ⟦p2⟧ ⟦s7⟧–⟦s8⟧** the signs: *apparatus* "preparations"; *colloquia* "conversations" (7775 *colloquium*); *locus* "place" (here the physical
+  place, the same English as the topical "place", as the Latin); *constitutum convivium* "an appointed banquet"; *pedum crepitus* "the noise of
+  feet"; *strepitus hominum* "the din of men"; *corporum umbrae* "the shadows of bodies"; *pallor* (stint 4), *rubor* "blushing", *titubatio*
+  "faltering"; *signa conturbationis et conscientiae* "signs of disturbance and of conscience"; *restinctus ignis* "a fire put out"; *gladius
+  cruentus* "a bloody sword"; *suspicionem facti* "suspicion of the fact" (*factum* "fact" throughout, as *de facto* "about the fact", stint 10).
+- **0025 ⟦s1⟧** [1122D] falls after *Si secundum*; placed "If, according to [1122D] the tablets …". *pueri* "boys" (stint 5).
+- **0025 ⟦s2⟧, ⟦s6⟧** ⟦s2⟧ *argumentatione colligitur* draws a conclusion → "is inferred by argumentation" (§0 ruling). ⟦s6⟧ *multa … quae unicuique
+  adjuncta rei variorum eventu temporum colliguntur*: literal gathering (things accumulating around a fact), "are gathered by the event of various
+  times", logged (§0 *colligere* rule). ⟦s6⟧ *qui vel fuerit, vel sit, vel futurum sit* taken as the adverb *qui* "how" (no masculine antecedent;
+  *id factum* is the subject); "how it either was, or is, or will be". Logged.
+- **0025 ⟦s3⟧** *Approbatur* "it is approved" (0012 *approbare* "approve").
+- **0025 ⟦s4⟧** *circa rem fere quae quaeritur inveniantur* "they are found, for the most part, around the thing which is asked".
+- **0025 ⟦s7⟧** *communio* "communion" (kept apart from *communitas* "community", stint 9); *rhetorica facultas* "the rhetorical faculty"; *peritus juris*
+  "one skilled in law" (§0).
+- **0025 ⟦s9⟧** *In quo Tullius facere ad Trebatium locum miscuit dicens*: printed so in both printings (our p569 at 600 dpi; w2 p555), = TEI. *facere ad*
+  taken in its sense "to bear upon, to be relevant to"; rendered as printed, "In which Tullius mixed in the place, to bear upon Trebatius, saying". The
+  sentence is obscure: the context (Cicero's half-joking apology to Trebatius) would read more easily with a word for a jest, but no witness offers
+  one, so nothing is conjectured and no `[cj:]` is fired. **For the blind read.** *consultorum juris* "of those learned in law" (new row, kept apart
+  from *jurisconsultus* "jurisconsult" and *jurisperitus* "one skilled in law"); *patiere* "thou wilt allow" (§1); *tuae tantum gratiae videatur
+  addictus* "it seem devoted only to thy favour" (third person as printed, against *conscripsero*; "it", the book). **Polarity:** *qui non modo
+  jurisconsultis, sed ne philosophis quidem praeter oratores non patet*: the printed *non* with *patet* goes with *praeter oratores* ("lies open to
+  none but orators"); a word-for-word English ("not even to philosophers … does not lie open") would read as an affirmative, so the English sets
+  the clause in the order that keeps every negative and the sense: "which does not lie open, apart from orators, not only to jurisconsults, but not
+  even to philosophers". All three negatives carried; no `[cj:]` (the English does not flip the sense: tier ruling (2)). For the blind read.
+- **0025 ⟦s11⟧** *colloquia fieri enim potuit ut amaverit*: no point after *colloquia* (both = TEI); "conversations, for it could come about that he loved".
+- **0025 ⟦s13⟧** *arguatur* "is argued" (0022 "argue"); *atque horum omnium ante rem … exempla sunt* "and of all these there are examples before the
+  thing …" (literal).
+- **0025 ⟦s14⟧** *haec cum ipsis … inspecta, eisdem tamen intelliguntur adjuncta* "these, inspected together with the very things …, are yet
+  understood as adjoined to them".
+- **0025 ⟦s15⟧** *ut tutius notitiam submoventibus tenebris committeretur* "so that it might be committed more safely, the darkness removing notice"
+  (*notitia* "notice", stint 9).
+- **0025 ⟦s17⟧** *et semper ante rem, cum re, et post rem, … intelligendum est* impersonal, "and always before the thing, with the thing, and after the
+  thing is to be understood …" (singular as printed).
+- **0025 ⟦s19⟧** *Omnia quippe simul sunt* "For all are simultaneous" (*simul*); *statim* "at once" (stint 7), kept apart.
+- **0025 ⟦s21⟧** *secundum principalitatem naturae* "according to the principality of a nature" (new row; literal, keeping the link with *principalis /
+  principaliter* "principal / principally"); *secum simul aliquid trahentis* "drawing something along with itself simultaneously".
+- **0025 ⟦s22⟧** *coepere vocabulum* "have taken up the word".
+- **0025 ⟦p2⟧** lemma *conjuncta* "the things conjoined" (§0/stint 4), [1124B] after it; *repugnantia* "incompatibles", *repugnat* "is incompatible"
+  (§0); *cohaeret* "coheres".
+
+### Glossary additions (stint 12; §0 kept)
+| Latin | English | first / note |
+|---|---|---|
+| *differentiae substantiales / inseparabiles / mobiles; constitutivae / divisibiles* | substantial / inseparable / movable differences; constitutive / divisive | 1118B–C (stint 2 *divisibilis* "divisive") |
+| *distare* | to stand apart | 1118B (stint 9 *distant* "stand apart") |
+| *tutela perpetua; tutoris auctoritas; renuente tutore; pupillus; persona* | perpetual tutelage; the authority of a tutor (stint 5); the tutor refusing; ward (stint 11); person | 1118C–D |
+| *solvere; exsolvere; debitum* | to pay; to pay off; debt / what is owed | 1118D |
+| *res (of property); res familiaris; utilitas; delectus* | estate; the household estate; utility (0000); discernment | 1119A |
+| *contrarium; contrarietas; opposita (ἀντικείμενα); privatio et habitus; relativa; contradictoria; contradictio* | contrary; contrariety (stint 4); opposites (Greek kept); privation and habit; relatives; contradictories; contradiction | 1119A–1120C (7781/7784/7771) |
+| *adversa; privantia (στερητικά); privatoria; negantia (ἀποφατικά); aientia; quae cum aliquo conferuntur; in comparatione; in collatione* | adverse; privative (Greek kept); privative; negating (Greek kept); affirming; those which are brought together with something; in comparison; in collation | 1119A–1121D (7781 "adverse; privative; relative; negating"; stint 4 *conferre* "bring together") |
+| *mediata / immediata; medium; medietas* | mediate / immediate; middle; middle (stint 2) | 1119C–1120A |
+| *celeritas; tarditas; debilitas; firma valetudo; motus* | swiftness; slowness; weakness; firm health; motion | 1119A, 1121A |
+| *sapientia; stultitia; bonitas; malitia; dignitas; indignitas; humanitas; inhumanitas* | wisdom; folly; goodness; malice (stint 9); dignity; indignity; humanity (stint 10); inhumanity | 1119A–B |
+| *duplum; simplum; dimidium; multa / pauca; longum / breve; majus / minus* | the double; the single; the half; many / few; long / short; greater / lesser | 1119B, 1120C |
+| *visus; caecitas; videns; caecus; catuli; infans* | sight; blindness; seeing; blind; whelps; infant | 1119C–1120B |
+| *gravitas; levitas; sursum / deorsum ferri; rubeus / rubrum; pallidus* | heaviness; lightness; to be borne upward / downward; red (both); pale | 1119C–D |
+| *abscessus; absentia* | departure; absence | 1120B |
+| *mendacium; falsitas; veritas* | a lie; falsity; truth | 1120C–D |
+| *reciprocantia; conversio; septimus casus; genitivus; accusativus* | reciprocating; conversion; the seventh case; the genitive; the accusative | 1121D |
+| *perimere; aversari; consectari* | to destroy; to turn away from; to pursue | 1121D, 1122A |
+| *syllaba; praepositio; praeponere; apponere; demere* | syllable; preposition; to put before; to set beside (stint 7); to take away | 1119A, 1121B–C |
+| *Peripatetici* | the Peripatetics | 1121C |
+| *testamenti factio* | testamentary capacity | 1122B lemma (standard English of Roman law) |
+| *causae conjecturales; quaestio facti; factum* | conjectural cases; question of fact; fact | 1122B, 1123A–B (stint 10 *de facto* "about the fact") |
+| *apparatus; colloquium; constitutum convivium; pedum crepitus; strepitus; umbra corporis; rubor; titubatio; conturbatio; conscientia; restinctus / exstinctus ignis; gladius cruentus; facinus; adulter; cubiculum* | preparation; conversation (7775); an appointed banquet; the noise of feet; din; shadow of a body; blushing; faltering; disturbance; conscience; a fire put out / extinguished; a bloody sword; crime; adulterer; bedchamber | 1122C, 1123C–D |
+| *Gallus; Trebatius* | Gallus; Trebatius | 1122B, 1123B |
+| *consulti juris; jurisconsultus; peritus juris* | those learned in law; jurisconsult (§0); one skilled in law (§0) | 1123B |
+| *communio* | communion | 1123A (kept apart from *communitas* "community", stint 9) |
+| *principalitas (naturae)* | principality (of nature) | 1124A |
+| *simul; statim* | simultaneous / at once (adv. "simultaneously"); at once | 1120B, 1123D (stint 6, stint 7) |
+
+**placitum sites:** none in 0023–0025 (none in the work, §0; no *placet* either).
+
+### Polarity read (own, stint 12)
+Every *non / nec / neque / nisi / ne / nullus / nihil / nemo / nondum / nunquam / minime / nequeunt / quin* (and *sine*, *praeter*) in 0023–0025
+checked against the English: 0023 ⟦s7⟧ *non substantiales … neque constantes*; ⟦s14⟧ *sine … minime* "by no means"; ⟦s15⟧ *Non sicut … sine … nisi
+… non poterit*; ⟦s16⟧ *non perpetua … nullum … et si non firmus*; ⟦p2⟧ lemma ⟦s2⟧ *non debilitas*; ⟦s5⟧ *si in praepositio non fuisset*; ⟦s7⟧ *illud
+non est*; ⟦s8⟧ *contraria non convenire* (scope noted above). 0024 ⟦s8⟧ *non necesse*; ⟦s9⟧ *Neque … aut … aut*; ⟦s10⟧ *nihil medium … nihil est
+medium*; ⟦s12⟧ *neque … neque … nihil*; ⟦s14⟧ *medium non habent*; ⟦s15⟧ *non habent … non semper … non omne … nondum … neque … nondum … neque …
+nondum*; ⟦s16⟧ *nequeunt … nec … nec*; ⟦s17⟧ *non quod … neque … neque … neque … non poterit … nequeunt … neque … sine … nec … non sit*; ⟦s18⟧ *non
+referuntur*; ⟦s19⟧ *Nemo*; ⟦s21⟧ *neque … neque*; ⟦s22⟧ *neque … neque … nulla … non est*; ⟦s23⟧ *non tam … quam*; ⟦s25⟧ *illud non est*; ⟦s27⟧ *neque
+… opponenda*; ⟦s28⟧ *nec quidquam … nisi*; ⟦s31⟧ *non haberet*; ⟦s32⟧ *non erit … sed … non habet*; ⟦s36⟧ *non est … non est*; ⟦s37⟧ *fieri non potest
+quin* "it cannot come about but that"; ⟦s38⟧ *non potuit*; ⟦s39⟧ *non possunt … non esse … non est … non est … nequeunt … non est*; ⟦p2⟧ lemma ⟦s1⟧
+*nulla*; ⟦s4⟧ *nihil hoc ad jus*; ⟦s5⟧ *nullum … ne si nihil nisi*; ⟦s6⟧ *non modo non … sed ne … quidem*. 0025 ⟦s1⟧, ⟦s3⟧ *nunquam* (*non debere …
+nunquam*); ⟦s4⟧ *neque … necesse*; ⟦s7⟧ *neque … ulla … non etiam*; ⟦s8⟧ *nihil ad nos*; ⟦s9⟧ *nihil … nullam … ne si … nihil praeter … non modo … sed ne
+… quidem praeter … non patet* (flagged above); ⟦s17⟧ *neque ita*; ⟦s19⟧ *nec*; ⟦s21⟧ *non secundum … sed*; ⟦p2⟧ ⟦s1⟧ *non semper*; ⟦s5⟧ *nunquam*. All
+carried; no litotes resolved.
+
+### Owed to stint 13
+- **Page split at the boundary:** p569 right column below the 1124B lemma (*Expedito adjunctorum loco, nunc de antecedentibus …* to the foot, chunk
+  0026) is NOT collated; stint 13 collates it (p569 foot already viewed: no notes; corner 1124 read).
+- For the blind read: 0024 ⟦s15⟧ *non omne quod videri potest* (passive as printed); 0025 ⟦s9⟧ *facere ad Trebatium locum miscuit* (obscure, as printed)
+  and its *non modo … sed ne … quidem praeter oratores non patet* (word order of the English, polarity); 0023 ⟦p2⟧ ⟦s8⟧ *contrariis omnibus contraria non
+  convenire* (scope); 0023 ⟦p2⟧ ⟦s7⟧ the verbless *ea ἀποφατικὰ Graeci* (Migne's asterisk note); 0024 ⟦s21⟧ "is found [perhaps: are found?]"; 0025 ⟦s6⟧
+  *qui* "how".

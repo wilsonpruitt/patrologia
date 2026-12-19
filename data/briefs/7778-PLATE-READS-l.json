@@ -1,0 +1,52 @@
+{
+ "_note": "Stint-scoped plate-read record, C12l (stint 12) for 7778, 2026-12-19. MERGE INTO data/plate-reads.json under works.7778 (stint 13 writes data/briefs/7778-PLATE-READS-m.json). p566 right column below the 1118A lemma (owed from stint 11: 'Ejusdem facultatis est similitudines ...' to the foot), pp. 567 and 568 whole, and p569 left column whole and right column down to the end of the lemma '... ut cohaerere nunquam possit.' (1124B) collated against src/latin/7778 chunks 0023-0025 at 300 dpi (600 dpi at every Greek word, the asterisk note, and at 1120C, 1122B, 1123B); corners read; every foot of page viewed whole. Variant sites re-read on the second printing (w2 p554 = 1121/1122 at 600 dpi, p555 = 1123/1124 at 100 dpi; map (col - 13)/2 holds) and 1122B also on the third copy (raw/scans/pl064-w3/pl64-w3.pdf p567 = 1121/1122, a first-printing copy). p569 right column below 1124B ('Expedito adjunctorum loco ...', chunk 0026) viewed for notes only (none), NOT collated: stint 13 collates it.",
+ "7778": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 15)/2 (confirmed at the corners pp. 566-569)",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf; PDF page = (column - 13)/2 (confirmed at the corners w2 p554 = 1121/1122, p555 = 1123/1124)",
+  "third_witness": "raw/scans/pl064-w3/pl64-w3.pdf; PDF page = (column + 13)/2 here (p567 = 1121/1122, corners read)",
+  "reads": [
+   {
+    "page": "p566",
+    "from": "1118A",
+    "to": "1118D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1117 / 1118",
+    "found": "owed from stint 11: right column below the lemma '... eodem modo solvere.' from 'Ejusdem facultatis est similitudines differentiasque cognoscere' (roman, indented) to the foot ('... utilitatis jud-') collated against chunk 0023 p1; = TEI word for word ('eaedem sunt' after 'Omnis quippe res' as printed; 'intelligentur' as printed). Worn sorts, TEI sound: 'diffesentiae'. Gutter letters B, C, D where the TEI anchors them. Foot viewed whole: empty (a black wedge at the right edge, ink). No figures"
+   },
+   {
+    "page": "p567",
+    "from": "1119A",
+    "to": "1120D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1119 / 1120",
+    "found": "both columns collated against chunks 0023 (p1 s16 to p2) and 0024 (p1 s1-s25): lemma 'Deinceps locus est qui a contrario dicitur ... contraria non convenire.' (1119A-B) italic, indented, own paragraph, the two 'in' set roman inside it; 'Divisio, differentiae loco ...' roman, indented, running on through the right column. = TEI except 1120C 'neque veritas neque falsitas in est': the plate prints 'inest' as one word (600 dpi) -> PENDING patch (word division, no English effect). Migne's bracket 1120C '[an. inveniuntur?]' printed ('an.' italic) = TEI. Worn sorts, TEI sound: lemma 'eodem' with a mark over the o. ASTERISK NOTE (stint 1's note 2): key '*' after 'contraria aientibus' in the lemma (1119B), followed by a comma; note under the left column: '* Legendumne, ea ἀποφατικά Graecis aientibus?' ('Legendumne,' roman, the rest italic; ἀποφατικά acute in the note at 600 dpi) = data/plate-notes/7778.tsv = the injected [cn: * | ...]; placed with [nt:] at 0023 p2 s7. GREEK (600 dpi): 1119A στερητικὰ (grave on final α), 1119B ἀποφατικὰ (smooth breathing, grave on final α), 1119C ἀντικείμενα (smooth breathing, acute on ι) = TEI. Gutter letters A-D where the TEI anchors them. Foot viewed whole: the one note, nothing else. No figures"
+   },
+   {
+    "page": "p568",
+    "from": "1121A",
+    "to": "1122D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1121 / 1122",
+    "found": "both columns collated against chunks 0024 (p1 s25 to p2) and 0025 (p1 s1-s3): commentary roman to '... contrarium non est.' (1122B); lemma 'Ab adjunctis autem posui equidem exemplum ... suspicionem facti possunt movere.' (1122B-C) italic, indented, own paragraph; 'Qui sit ab adjunctis locus ...' roman, indented, to '... adjuncta, ut'. = TEI except 1122B lemma 'ut quaeretur quid ante rem': both printings print 'quaeratur' (ours 600 dpi, w2 p554 600 dpi) -> PENDING patch. Printing difference, TEI = w2, nothing changes: 1122C lemma 'tu tamen patiare': ours prints 'puliare' (u for a, 600 dpi), the third copy w3 p567 the same (first printing), w2 p554 'patiare' (= TEI): E11, the construing printing; no marker, no patch. 1121C '( in )' with italic in, as TEI. GREEK: 1121B στερητικὰ (600 dpi, grave on final α); 1122A ἀποφατικά (acute, 300 dpi clear) = TEI. Worn sorts, TEI sound: 1122D 'possessie'. Gutter letters A-D where the TEI anchors them. Foot viewed whole: empty. No figures"
+   },
+   {
+    "page": "p569",
+    "from": "1123A",
+    "to": "1124B",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1123 / 1124",
+    "found": "left column whole and right column down to the end of the lemma 'Deinceps est locus dialecticorum proprius ... ut cohaerere nunquam possit.' (1124B, italic, indented, own paragraph) collated against chunk 0025; = TEI except 1124A 'temporis priorem posteriorem ve rationem': the plate prints 'posterioremve' as one word (w2 p555 the same) -> PENDING patch (word division, no English effect). 1123B 'facere ad Trebatium locum miscuit' printed so (600 dpi; w2 p555 the same) = TEI: as printed, logged. Below the lemma ('Expedito adjunctorum loco ...', chunk 0026) NOT collated: owed to stint 13. Gutter letters A-D where the TEI anchors them. Foot viewed whole: empty (specks). No figures"
+   }
+  ]
+ }
+}
