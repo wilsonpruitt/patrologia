@@ -71,3 +71,9 @@ Wilson 2026-12-19: "Opus go" (≈6–6.5M). Brief `data/briefs/BOETHIUS-C12-BRIE
 - Reconciliation to late rulings: 16 word-level edits (intelligence ×10, Scaevola ×2, "nothing to the law" ×1, privatory ×4 incl. noun "privatories" (ACCEPTED, parallel to "contraries"), sequel ×3). Listed in cruces "Post-stint reconciliation".
 - Plate reads merged: 99 (text splice, insertions only); plate-gate OK; coverage.json 7778 = full, 3 notes recovered/placed (6718a59b).
 - verify-english 7778: OK, 42 chunks.
+- Blind read, 3 Opus readers by range (A 0000–0013, B 0014–0027, C 0028–0041): **0 negation defects of ours**. Fixer: 15 fixed (5 negation-scope: A1 1047C "no third", A2, A3, C7, C9; B1 species/genus; C1 "counted money is silver"; …), 2 new [cj:] (1159B *si*→*sic*; 1164A lemma *ab affectis*→*ab effectis*), 15 crux only (incl. 0032 s15 *partes*: construes, no marker), 3 rejected. data/polarity/7778.json (35 sites, 11 ours).
+- ⚠ Found + fixed: `merge-stint-plate-reads.mjs` deduped on range only, so each stint's "full" page collation was dropped behind stint 1's "read" survey of the same page (7778 lost 49, 7771 lost 34 net). Now keyed on range+depth; both records restored (insertions only); gates OK. Live site unaffected (record only).
+- Built locally: /pl/64/commentaria-in-topica-ciceronis/ with DRAFT About (data/work-about.json 7778) + RECENT line; lookup rebuilt (collatinus-arm venv; preflight fix hint corrected). **Preflight 13/13.**
+- Burn (subagent totals): stints ≈5.24M + fold 0.14M + blind reads 0.81M + fixer 0.18M ≈ **6.4M** (est. 6–6.5M).
+- ⬜ Wilson: read the DRAFT About (data/work-about.json "7778"), then strip DRAFT → rebuild → ONE deploy (OK) → push (OK) → englishState ours (OK).
+- ⬜ PAUSED after C12 (Wilson 2026-12-19). C13 *In Categorias* not opened.

@@ -115,7 +115,7 @@ run('index freshness — no index older than the newest work page', () => {
 //     words would answer "no analysis". Count AND mtime, same instrument as 3a.
 run('word lookup — site/lex covers every shipped Latin work', () => {
   const man = path.join(ROOT, 'site/lex/manifest.json');
-  if (!fs.existsSync(man)) throw new Error('site/lex/manifest.json missing; fix: ~/.venvs/collatinus/bin/python scripts/build-lookup.py');
+  if (!fs.existsSync(man)) throw new Error('site/lex/manifest.json missing; fix: ~/.venvs/collatinus-arm/bin/python scripts/build-lookup.py');
   const latDir = path.join(ROOT, 'src/latin');
   let works = 0, newest = 0;
   for (const d of fs.readdirSync(latDir, { withFileTypes: true })) {
@@ -127,7 +127,7 @@ run('word lookup — site/lex covers every shipped Latin work', () => {
   }
   const m = JSON.parse(fs.readFileSync(man, 'utf8'));
   if (m.works !== works || fs.statSync(man).mtimeMs < newest - 1000) throw new Error(
-    `lookup layer built over ${m.works} works, ${works} are shipped (or a chunk is newer than the layer)\n  fix: ~/.venvs/collatinus/bin/python scripts/build-lookup.py`);
+    `lookup layer built over ${m.works} works, ${works} are shipped (or a chunk is newer than the layer)\n  fix: ~/.venvs/collatinus-arm/bin/python scripts/build-lookup.py`);
   return `${works} works, ${m.forms_n} forms, ${m.lemmas_n} lemmas`;
 });
 

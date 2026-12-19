@@ -6,7 +6,7 @@
   site/lex/manifest.json    which 2-letter prefixes were split to 3 letters (big shards)
 Latin source = every src/latin/<idno>/ work that carries ⟦pN⟧ markers (i.e. shipped). Re-run after shipping a work;
 it only adds forms. Inputs: sources/lexica/ls/ls.xml, sources/lexica/ducange/split/v*.jsonl.
-Run: ~/.venvs/collatinus/bin/python scripts/build-lookup.py [--limit-works N]"""
+Run: ~/.venvs/collatinus-arm/bin/python scripts/build-lookup.py [--limit-works N]"""
 import re, glob, json, os, sys, unicodedata, shutil
 import xml.etree.ElementTree as ET
 from pycollatinus import Lemmatiseur
