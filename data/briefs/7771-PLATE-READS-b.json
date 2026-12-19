@@ -1,0 +1,61 @@
+{
+ "_note": "Stint-scoped plate-read record, C11b (stint 2) for 7771, 2026-12-19. MERGE INTO data/plate-reads.json under works.7771. Corners read FIRST on every page. Pages 154-158 (cols 301C-309B) collated WORD BY WORD against src/latin/7771 chunks 0003-0005 (depth 'full'); every marker site and every doubtful reading re-read on the second printing (w2 p155, p156). RESULT: checked zero on foot notes (pp. 154-158, every layer); no Greek, no figure, no table; no TEI fault; one [sic:] and two [cj:] fired in 0003-0005.",
+ "7771": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 7)/2 for pp. 150-170 (p154 = 301/302 ... p158 = 309/310, read at the corners)",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf; PDF page = (column + 7)/2, corners read at p155 (303/304) and p156 (305/306); different line breaks from ours from col 303",
+  "reads": [
+   {
+    "page": "p154",
+    "from": "0301C",
+    "to": "0302D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "301 / 302",
+    "found": "301/302; no notes; DE NOMINE head 301C; 301C-302D collated word by word against chunk 0003 (the part of p154 before 301C was stint 1's); plate = TEI"
+   },
+   {
+    "page": "p155",
+    "from": "0303A",
+    "to": "0304D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "303 / 304",
+    "found": "303/304; no notes; 303A 'se juncta' (both printings) [sic:]; 303C ours 'Non gitur' / w2 'Non igitur' (TEI igitur); 303C ours 'nullius' / w2 'nullus'; 304A 'atque ideo nomina sunt' (both printings) [cj:]; collated word by word against chunk 0003"
+   },
+   {
+    "page": "p156",
+    "from": "0305A",
+    "to": "0306D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "305 / 306",
+    "found": "305/306; no notes; DE VERBO head 306B; 306A ours 'aut non est junctum' / w2 'aut non junctum'; 306B 'aut passionem designat, ut actum' (both printings) [cj:]; collated word by word against chunks 0003-0005"
+   },
+   {
+    "page": "p157",
+    "from": "0307A",
+    "to": "0308D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "307 / 308",
+    "found": "307/308; no notes; 308A 'contendit Ait' no stop (both printings); collated word by word against chunk 0005"
+   },
+   {
+    "page": "p158",
+    "from": "0309A",
+    "to": "0309B",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "309 / 310",
+    "found": "309/310; no notes (foot of page read, both columns); collated word by word to 309B (end of chunk 0005, lemma 'Ipsa itaque ... quiescit'); 309B-310D read for notes only, owed to the stint translating 0006"
+   }
+  ]
+ }
+}

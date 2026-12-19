@@ -195,3 +195,62 @@ w2 clean; 298D ours *quae prima* / w2 *quae primae*.
 
 **Polarity read (0000–0002):** every *non, nec, neque, nullus, nihil, nisi* carried; *neque verum neque falsum* kept as two
 negations; 297D *Neque … non … est* / *neque … putant* kept; lemma 300D *si non esse* carried.
+
+## Stint 2 (chunks 0003–0005)
+
+Stint 2 (C11b, Opus, 2026-12-19): chunks **0003–0005** (cols 301C/D–309B, 3,462 Latin words) translated and collated word by
+word at the plate on our scan pp. 154–158 (corners 301/302, 303/304, 305/306, 307/308, 309/310; p158 to 309B only, the rest read for
+notes). **Foot notes: checked zero on pp. 154–158** (every layer; stint 1's zero confirmed). No Greek, no figure, no table in the
+range. Every site below re-read on the second printing (w2 pp. 155–156 = (col+7)/2, corners 303/304, 305/306 read).
+
+**Apparatus fired in 0003–0005: 1 `[sic:]` · 2 `[cj:]` · 0 `[var:]` · 0 `[d:]` · 0 `[ed:]` · 0 `[nt:]` (no `[cn:]`).**
+**TEI faults found: none** (no entry owed to `data/briefs/7771-PENDING-TEI-PATCHES.md`; the file is not created).
+
+- **303A, 0003 ⟦p4⟧ s5 `severed [sic: *se juncta*]`.** Our scan p155 and w2 p155 both print *a tota compositione se juncta* (two
+  words, mid-line, not a line-break division, so the 2026-12-04 join ruling does not reach it): the split of *sejuncta*. Rendered by
+  sense beside the marker, as stint 1's *rigitur* (Pattern 10 + 7a⁗-b: the sense is kept outside the quarantine).
+- **304A, 0003 ⟦p10⟧ s7 `[cj: *nomina sunt*; read *nomina non sunt*, "they are not names"]`.** Both printings (ours p155, w2 p155)
+  *Sed haec naturaliter significant, atque ideo nomina sunt; quod igitur naturaliter significat, nomen non est.* The printed clause
+  contradicts the next one and the whole paragraph (animal cries are not names). A dropped negative: literal, with `[cj:]`
+  (Wilson's ruling (2), tier brief).
+- **306B, 0005 ⟦p2⟧ s4 `[cj: *ut actum*; read *aut actum*, "or an act"]`.** Both printings (ours p156, w2 p156) *principaliter enim
+  aut passionem designat, ut actum, ut cum dico, accuso vel accusor*: the *aut … aut* pair is broken and the faithful English makes
+  act an instance of passion; the examples (*accuso / accusor*) and the next sentence (*actus passionisque*) want *aut actum*.
+- **303C, 0003 ⟦p8⟧ s5 *Ac rursus est hujus constituere subjectum, nominis autem significare subjectum est.*** Both printings.
+  Rendered literally "to constitute the subject belongs to this one"; *hujus* has no clear referent (the positor? *hominis*?). Crux
+  only: it construes.
+- **303D, 0003 ⟦p8⟧ s6 *nomen dicatur quasi notamen*:** Boethius's etymology; *notamen* carried in italics (it is the word argued).
+- **302C–303B, 0003 ⟦p3⟧–⟦p6⟧ *equiferus, ferus, equi, homo*:** carried in Latin (roman, as the plate sets mentioned words) because
+  the argument divides them into syllables (*fe* and *rus*, *ho* and *mo*); the speech *equus ferus* is "wild horse" (its two words
+  are argued as two signifying things, which English keeps). *So, cra, tes* stand with "Socrates".
+- **302D, 0003 ⟦p4⟧ s4 *aliquid significare; arbitremur*:** the plate's semicolon (both printings) is kept at the same point
+  (Pattern 8).
+- **304C–D, 0003 ⟦p12⟧ s17–s18:** *Quare quoniam … intelligit.* has no main clause; the plate's full stop before *Dicatur, inquit* is
+  kept (Pattern 8), anacoluthon and all.
+- **305C, 0004 ⟦p1⟧ s8 *Catonis, et Catoni, et Catonem*:** "of Cato, and to Cato, and Catonem": the accusative has no English
+  exponent and would collide with the nominative Cato that the argument sets against it, so it is carried.
+- **305D, 0004 ⟦p2⟧ lemma *nomen vero semper, ut Catonis est, vel non est*:** printed so in both printings; rendered literally ("but
+  the name always, as of Cato is, or is not"), no correction toward the sense the commentary gives.
+- **308A, 0005 ⟦p8⟧ s1 *proprietatemque contendit Ait enim*:** no stop on the plate (both printings); none supplied.
+- **308D, 0005 ⟦p10⟧ s6 *quod cui dicit currit*:** construes ("to whomever he says runs"); no marker.
+- **Glossary held:** *praedicamentum* "category" at 305A (*hujusmodi praedicamentum*), 307A (*idem praedicamentum*), 308B (*hujus
+  praedicamenti … ipsum praedicamentum*): as at 295B, the sense is "the predicated term", kept per §0.
+- **Terms §0 lacks (used here; propose for the glossary):** *inflexio; inflectere* "inflection; to inflect" (305B); *casus rectus*
+  "the upright" (305C, *rectum, quasi a nullo inflexum*); *nominativus, genitivus, dativus, accusativus, vocativus, ablativus* by their
+  English names (305B–C); *illitteratus sonus* "unlettered sound" (303D); *notamen* carried (303D); *permistio* "mixture" (302D);
+  *consignificatio* "co-signification" (303B); *imaginatio* "imagination" (302B); *significantia* "significance" (303A);
+  *designativus* "designative" (302C); *quale* "quality" (302C, *unum substantia, alterum quale*); *individuus / generalis* (accidents)
+  "individual / general" (307C); *denominative* "denominatively" (307C); *subsistere* "to subsist" (308C); *actio; actus* "action;
+  act" (306B); *sibilus* "whistle" (304A); *definitum* "defined" (304D).
+
+**Differences between the two printings, 301C–309B (no action; our TEI follows our scan, which construes at each):** 303C ours
+*Non gitur* (the *i* not printed or not inked) / w2 *Non igitur* (TEI *igitur*); 303C ours *nullius separatim* / w2 *nullus
+separatim*; 306A ours *aut non est junctum* / w2 *aut non junctum*; 306B lemma ours *de altero praedicantur* / w2 *praedicatur*;
+306C ours *segregatur* / w2 *segregratur*; 306C ours *inter haec est* / w2 *inter hae est*. The two printings set the columns with
+different line breaks from 303 on (w2 p155–156).
+
+**Polarity read (0003–0005), every *non, nec, neque, nisi, nullus, nihil, nondum, ne … quidem* checked paragraph by paragraph
+against the English:** all carried. *nulla … ne imaginatio quidem* (302B) "not even an imagination" (one English negation for the
+emphatic pair); *Nec non etiam* (307C) is litotes, "And also"; 304A *nomina sunt* carried without its missing *non* and marked
+`[cj:]`; 307D *de nullo alio praedicatur subjecto, nisi tantum in subjecto est* "of no other subject, except that it is only in a
+subject"; lemma 305D *neque verum neque falsum* kept as two negations; *nondum* "not yet".
