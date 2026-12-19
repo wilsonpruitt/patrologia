@@ -328,3 +328,65 @@ Source: Jankowiak & Booth, "A New Date-List of the Works of Maximus the Confesso
   RM and DB (n. 9 → Noret 1999). Keep, as the plan says, as the record of his debate.
 - **Genuine letters NOT in Vol. I**: Ep. A (PL 129.583D–586B, Latin), Ep. B (Epifanovich 84–5), Ep. C (CCSG 39: 160–3, 658),
   Ep. D (unedited), Ep. E (Gitlbauer 1878: 84), Ep. secunda ad Thomam (CCSG 48). Candidates for a later volume / reprint.
+
+## 10. Step 0 re-run, 2026-12-19 (Sonnet 5.5): checks added to §§1–9, measurements (item 5), re-drafted Capita alia text
+
+Method note: §§1–9 above were already written (2026-12-05 to 12-10, incl. the J–B read in §9). This pass did NOT overwrite them. It re-checked the
+points the plan asks for on the live web, recorded what could not be reached, and did item 5. Calls this pass: 11 web searches + 9 page fetches
+(2 Pinakes fetches timed out at 30 s; 1 Oxford/CUP PDF and 1 lesetudesclassiques.be PDF returned binary the fetch tool could not read; the oeaw.ac.at TOC returned 403).
+Nothing below is from the unauthorized full-book PDF.
+
+### 10a. Agreement with table 2 (net result, one line each; J–B verdicts are in §9, read from the Handbook PDF Wilson supplied)
+| row | agrees with table 2? / differs how |
+|---|---|
+| 7699 Epistulae 1–45 | agrees: J–B accept and date all 45; **differs only** in that Ep. 24 = Ep. 43 (one letter printed twice by Migne, §9). Not re-checked on web (J–B itself is paywalled; ORA/CUP Booth chapter unreadable by the fetch tool). |
+| 7697 Opuscula 1–27 | agrees except **Opusc. 23a–c = Add. 22, "spurious"** (J–B, §9); 2–3 one work; 14 = Add. 21; 11/12 doubted by Larchet but dated by J–B. |
+| 7698 Disputatio cum Pyrrho | agrees (keep, label): J–B §90 "possible that Maximus is the author". |
+| 7704, 7692, 7693, 7694, 7691, 7690, 7696, 7688, 7705 | agree (no doubt found anywhere). CPG numbers 7688, 7689, 7693, 7694, 7704 re-seen in Pinakes/manuscript-catalogue snippets this pass. |
+| 7695 Capita XV | **differs on the column range**: I.1–15 end inside 1185–1188, so cite 1177–1187 (own plate text, §1a); the CPG-level identity with *Diversa capita* I.1–15 is still unverified against CPG itself. |
+| 7689 QD | agrees that Migne is partial; **differs on size of the remainder** (10b: 160 units, ≈20.5–24K Greek words, not 12–16K). |
+| 7706 Computus | agrees (treated as his, dated 640/41; PG 19 only). **Differs on size** (10b). No authenticity ruling found beyond "treated as his". |
+| 7700, 7701, 7702, 7703 | 7700 **differs**: an English exists (Lollar, Brepols CCT 2, 2010, §1); others agree. |
+| 7707 Additamenta | differs in scope: only J–B/Roosen-genuine items (§3a). |
+| 7715, 7716, 7718, 7708 | agree (not his). 7716: see 10c. 7718 is the right number for Loci communes (the status file's "7711?" is wrong). |
+| Hymni "7719?" | **unconfirmed**: Pinakes (earlier pass) and this pass's searches gave no CPG number; keep "no CPG number found". Margunius's 1601 *Hymni Anacreontici* (Augsburg, Praetorius; Latin by Rittershusius) is confirmed by library catalogues (katalog.snk.sk record 960217 and Deutsche Digitale Bibliothek records); the link to PG 91.1417 itself is from the repo's own RUN.md, not re-sourced. |
+
+Missing from the canon (table 2): Letters A–E and Ep. secunda ad Thomam are in §9; 7717 *Opusculum de anima*, 7721 *Definitiones in Isagogen*, 3020 *Scholia in Gregorii Nazianzeni* are listed in §4 as unassessed spurious/dubia. No clearly genuine work found missing beyond §9's Letters A–E. In the built volumes, the only piece the sources judge not his is Opusc. 23a–c (inside Opusc. 23, Vol. I) and, among the Additamenta, Add. 32 (Gregory of Nazianzus, not translated).
+
+### 10b. Measurements (item 5)
+**Computus (CPG 7706, PG 19.1217–1280).**
+- Greek on disk: Kraken output at `raw/kraken/maximus-computus/` (`pages/`, `text/` via `raw/kraken/pg-019/`), corrected into `src/greek/maximus-confessor-computus/0001–0008.md`; chunk scaffolds `translate/maximus-computus/cp-001…cp-008.md`.
+- Method 1: sum of the `greek_words` column of `translate/maximus-computus/CHUNKS.tsv` = **12,637 Greek words** (the chunker's count, numerals counted as words, Latin strays excluded).
+- Method 2 (independent): regex count of runs of Greek-block letters in `src/greek/maximus-confessor-computus/0*.md` = **12,472**. Agreement within 1.3 %.
+- So the plan's "≈15,000 English" is low only if read as Greek×1.27 (= ≈16,000 at that ratio); but **the built English is larger than that**: alphabetic words in `translate/maximus-computus/cp-00?.en.md`, footnote definitions excluded = **≈24,750** (plus ≈2,350 in notes; ≈2,700 numeric tokens not counted). Ratio ≈1.96, well above 1.27: the work is table- and number-heavy and the English carries bracketed glosses/markers, so treat 24.7K as an upper count and rebuild the words figure from the page build before spec. Volume II's "≈120–140,000" should be re-summed from built pages.
+
+**Quaestiones et dubia remainder (Declerck, CCSG 10).**
+- Source on disk: `raw/maximus-qd-declerck/declerck-ccsg10.pdf`; the table of contents the plan asked for already exists as `translate/maximus-qd-declerck/DECLERCK-MAP.tsv/.md` (made 2026-12-05 from the page images). Web: no page I could open states the unit count (corps-cmhl.huji.ac.il/node/11166 gives only the edition; Prassas TOC on oeaw.ac.at 403).
+- 239 text units; 79 carry a PG column (Migne; 1,090 printed lines); **160 units not in Migne = 2,692 printed lines**. `CHUNKS.tsv` Greek estimate for those 13 chunks = **20,458 Greek words** (≈7.6 words/line); the map's rougher ≈9 w/line gives ≈24,000. **Remainder = ≈20.5–24K Greek words, not the plan's 12–16K.**
+- The English already built from them (`translate/maximus-qd-declerck/dq-001…013.en.md`, footnote definitions excluded) = **≈28,000 alphabetic words**, vs the plan's "15–20K English to add". Same caveat as the Computus count (headings/markers inflate slightly).
+- Table 2's rows to correct: Computus English ≈15K → ≈25K; QD remainder 15–20K → ≈28K. Both rows are translated, so the print totals in the plan's §2 "Totals" paragraph are understated by ≈20K words.
+
+### 10c. Capita alia — the live text, the badge, and a re-drafted correction (DRAFT; not applied)
+- **Live text:** `data/work-about.json`, key `pg:maximus-confessor-capita-alia`; author fields in `data/pg-works.json` (`key: maximus-confessor-capita-alia`, `author: "Maximus the Confessor"`, `authorNote`, `translationStatus: "unclear"`, `translationStatusNote`, `englishState: "ours"`). The model is the Hymni entry in both files (`pg:maximus-confessor-hymni`; `author: "Maximus Margunius"` with an authorNote naming the true author).
+- **Badge finding:** `translationStatus: "unclear"` + `englishState: "ours"` renders **"New English translation"**, never "First" (rule 8 fail-safe). **No badge change is needed.** What is stale is the About sentence "We found no published English translation of the collection as a whole; some chapters may circulate in other collections of Maximus, which we have not checked", and `translationStatusNote` ("e.g. in the Philokalia, which we have not checked").
+- **Is Philokalia vol. 3 the existing English?** Established this pass: Wikipedia's *Ilias the Presbyter* article names him "Ilias the Presbyter and Ekdikos", lists the *Gnomic Anthology* among his works as "compiled as part of the Philokalia", and cites *The Philokalia: The Complete Text*, vol. 3 (1986); the Bodleian catalogue lists *Anthologium gnomicum* under "Elias, Ecdicus, ca. 11th–12th cent." and a separate "Maximus, Confessor, pseudo: Anthologia gnomica". The researchportal.be record (2015 critical edition, 510 pp.) equates *Anthologium gnomicum of Elias Ekdikos* (CPG 7716) with "the so-called Capita alia" and says the MSS attribute it to John of Karpathos, Maximus, and Elias. Earlier pass (§5a): the Greek Philokalia's Ilias opens with our chapters 1–2. **Not established:** that the Philokalia's English contains all 243 of Migne's chapters (Wikipedia and the searches do not say; the translators are Palmer, Sherrard and Ware per the navbox, the chapter count is not given). Therefore: say it is "in the recension the Philokalia gives", do not say "complete".
+- **Not confirmed on the web this pass:** the plan's "De Ridder, *REB* 73, 2015" citation (searches found the 2015 edition record but no REB 73 article and no author on the researchportal page). The draft therefore cites the edition by title and year only.
+
+> **DRAFT — Wilson to read; not applied anywhere.** Replacement for the opening and the English paragraph of `pg:maximus-confessor-capita-alia` (the description of the chapters stays word for word):
+>
+> Two hundred and forty-three short chapters (PG 90.1401–1461) which Migne prints under the name of Maximus the Confessor, from a Vatican manuscript, with a Latin version facing; his running head reads *Alia ex Vatic. capita*, "other chapters from the Vatican". [… the paragraph on the chapters, unchanged …] **Authorship.** They are probably not the Confessor's. The collection is the *Anthologium gnomicum* (CPG 7716) of Elias Ekdikos, "the advocate", a Byzantine writer of the eleventh or twelfth century; the manuscripts attribute it variously to John of Karpathos, to Maximus, and to Elias, and a 2015 critical edition of it (*The Fruitful Vineyard of Prayer*, a Belgian doctoral thesis) takes it as Elias's. The dedicatory verses that name Maximus belong to the collection as the Vatican manuscript gives it. Migne's heading, «Other chapters of our holy father Maximus», is his, and we keep it as printed. **On the text.** [… unchanged …] **English.** The collection has long stood in English as "A Gnomic Anthology" by Ilias the Presbyter, in the third volume of *The Philokalia* (translated by G. E. H. Palmer, Philip Sherrard and Kallistos Ware; Faber, 1986), in the Philokalia's own recension; we have not compared its chapters with Migne's. This is a new translation of the chapters as Migne prints them, with the Greek beside the English, line-tagged to Migne's columns; it is offered as new, not as the first.
+>
+> Companion edits (not done): `pg-works.json` `author` → "Elias Ekdikos (printed under Maximus the Confessor)" and `authorNote` on the Hymni model; replace `translationStatusNote`'s "which we have not checked" with the Philokalia vol. 3 pointer. (The "1986" is Wikipedia's citation of *The Philokalia: The Complete Text*, vol. 3.)
+
+### 10d. Claim wording (§5), re-checked
+- Searches this pass (one for a collected/complete English Maximus; one on Clarke's CUA volume) again found **no collected, multi-volume or "complete works" English Maximus** and no announced one, but a negative from a search engine is not a proof of absence.
+- New/confirmed competing facts: CUA, Fathers of the Church: Clarke, *The Opuscula and the Dispute with Pyrrhus* (2026; cloth 978-0-8132-4082-4; retailer date 20 Jun 2026; publisher's page says "no longer available from this publisher at this time"); its blurb says the Opuscula are offered "for the first time in a complete English translation" (publisher blurb only; independent confirmation not found). FOTC 136 (Constas, Thalassios) and Constas's Ambigua (Harvard DOML) are described as complete English of those works.
+- **Verdict:** "The first collected edition in English" is not provable and should not go on a cover (agrees with §6 above and with Wilson's no-"First" rule); "Collected Works of Maximus the Confessor in English, in one edition, with the Greek on migne.app" and "the works of Maximus the Confessor in English" are true. Never claim "first" for the Opuscula or the Dispute (Clarke 2026), the Ambigua or Thalassios (Constas).
+
+### 10e. KDP limits (re-confirmed 2026-12-19, KDP's own help pages)
+- https://kdp.amazon.com/en_US/help/topic/G201857950, 6 x 9 in row: **black ink / white 24–828; black ink / cream 24–776**; groundwood 24–812; standard color / white **72–600**; premium color / white 24–828. Inside (gutter) margin: 24–150 pp 0.375"; 151–300 0.5"; 301–500 0.625"; 501–700 0.75"; 701–828 0.875". Page count is rounded up to an even number.
+- https://kdp.amazon.com/en_US/help/topic/G201834180 (Print Options): paperback ranges vary by trim size (a table is given per trim; 5 x 8 shows 828 white / 776 cream); **hardcover black or cream, 75–550**.
+- **The plan's §3 "≈828 pages" is the white-paper limit; for the cream paper the plan specifies, the ceiling is 776.** Largest planned volume (IV ≈ 390–440 pp.) fits; the plan's rejected two-volume fallback (≈800 pp.) would not.
+
+### 10f. What stayed unreached, so nobody has to repeat it
+Pinakes author page (timed out twice), the Booth CUP chapter and the lesetudesclassiques.be Computus article (PDF binary unreadable by the fetch tool; both saved by the harness under the tool-results folder, not opened further), the OUP chapter text, CPG III itself, Roosen 2001, the Oxford/Prassas TOC. Hymni CPG number: none found. De Ridder REB 73: not found.
