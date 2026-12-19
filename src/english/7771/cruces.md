@@ -321,3 +321,103 @@ the English:** all carried. 310B *non consistit … nisi in toto* "does not stan
 sensa proferri* kept as two negations; lemma 314B and 315A *si non … addatur* "be not added" carried; 313D *minime* "not at all";
 316A *neque … nec … potest quisquam* (above); 316C *a non Socrate* carried and marked `[cj:]`; 317A *Socrates non vivit / non vixit /
 victurus non est* carried.
+
+## Stint 4 (chunks 0009–0010)
+
+Stint 4 (C11d, Opus, 2026-12-19): chunks **0009–0010** (cols 317C–324B, 2,711 Latin words) translated and collated word by word
+at the plate on our scan pp. 162–165 (corners 317/318, 319/320, 321/322, 323/324; p162 collated from 317C, the part stint 3 owed;
+p165 collated to 324B, the rest of it, head *DE REGULIS OPPOSITORUM* and 324C–D, read for notes only and owed to 0011). **Foot
+notes: checked zero on pp. 162–165** (every layer, foot of both columns). Greek re-read at 600 dpi: 318C Περὶ σοφιστικῶν ἐλέγχων
+(agrees with the TEI; the third letter of the second word is worn). Both figures read at the plate (f01 p163, f02 p164) and their
+traced SVGs viewed (clean, same blocks). Marker site and doubtful readings re-read on the second printing (w2 p163, p165 = (col+7)/2,
+corners 319/320, 323/324 read). Stopped at 0010 (2,711 words): with 0011 the stint would have run to 4,009.
+
+**Apparatus fired in 0009–0010: 0 `[sic:]` · 1 `[cj:]` · 0 `[var:]` · 0 `[d:]` · 0 `[ed:]` · 0 `[nt:]` (no `[cn:]`).**
+**TEI faults found: 1**, filed in `data/briefs/7771-PENDING-TEI-PATCHES.md`.
+
+- **323A, 0010 ⟦p7⟧ s5 `[cj: *hoc non dicit*; read *hoc nunc dicit*, "this he now says"]`.** Both printings (ours p165, w2 p165)
+  *Ergo hoc non dicit, in eo vero quod universale praedicatur, ut animal de homine*: the faithful English ("Therefore he does not say
+  this") denies what the next clauses go on to state as Aristotle's point (the lemma just glossed, *In eo vero quod universale
+  praedicatur … non est verum*). The same formula with *nunc* stands at 318D (*Ergo nunc hoc dicit*). Literal + `[cj:]`.
+- **319C, 0009 ⟦p8⟧ s5, TEI fault (E11):** our scan p163 prints *e·se* (the first *s* a damaged sort: a mark at mid-height, read at
+  600 dpi), which the TEI copied as `e se`; the second printing p163 prints *esse* cleanly. English "to be"; pending patch toward the
+  construing printing. No marker (a printing difference accuses no one).
+- **f01, 0009 ⟦p11⟧ caption.** Translated in the order of the tsv row: *Substantia.* "Substance.", *Accidens.* "Accident.",
+  *Vniuersale.* "Universal.", *Particulare.* "Particular.", *neq; in subiecto est* "nor is in a subject", *& in subiecto est* "& is in a
+  subject" (the ampersand as cut), *Et in subiecto non est* "And is not in a subject", *De subiecto (non) dicitur* "Is (not) said of a
+  subject", *de subiecto dicitur* "is said of a subject", *neq; de subiecto dicitur* "nor is said of a subject"; *Asystaton* carried
+  (§0). The block's line-break hyphens (*subie-cto*) are not carried. **"And is in a subject" renders *Et in subiecto e t.***, where the
+  block has lost the *s* of *est* (both printings; stint 1): sense plus crux (E12), the gap recorded here, not in the caption. Capitals
+  as cut (the diagonals lower-case, the bars capitalised). Stint 1's crux stands: the woodcut is the fourfold division of things, not
+  the square of contraries and subcontraries that *sit autem harum talis descriptio* (320C) announces; translated as printed. The marker
+  stands after 321B with f02 (injector placement, RUN.md ruling), so 321A *Ergo neque superiores …* runs on in the English from 320C,
+  as in the Latin, with the anchors `[0320D] [0321A]` adjacent.
+- **f02, 0009 ⟦p12⟧ caption.** *Negatio universali* (final *s* absent in both printings, stint 1) rendered "Universal negation", the
+  heading's pair with *Affirmatio universalis*: sense plus crux (E12; the dative/ablative *universali* would make no heading).
+  *Contrariae, Subalternae, Cōtradictoriae, Subcōtrariae* "Contraries, Subalterns, Contradictories, Subcontraries" (the adjectives
+  agree with *propositiones* understood; the text's *hae dicuntur subalternae* is rendered "these are called subalterns" to match);
+  *omnis / nullus / quidā homo iustus (non) est* "every / no / some man is (not) just", lower-case as cut; *quidā* expanded.
+- **318A, 0009 ⟦p2⟧ s18:** the re-quoted lemma prints *affirmatio et negatio opposita* (singular), the lemma *oppositae* (both read on
+  p162); English has one form for both ("opposed").
+- **317D, 0009 ⟦p2⟧ s12 *omne contigit*:** printed so (perfect; the lemma has *contingit*). Rendered "it has been possible"; a real form,
+  the English does not mislead, no marker.
+- **318B–C, 0009 ⟦p3⟧ lemma *Dico autem opponi ejusdem de eodem*:** subject understood; "But I say that they are opposed of the same
+  concerning the same" (the affirmation and negation of the previous lemma), kept in the re-quotation at s8.
+- **318D, 0009 ⟦p4⟧ s10 *mendaces colligunt syllogismos*:** *colligere* "to infer" per the ruling ("infer lying syllogisms": the
+  sophists draw false conclusions). *fallaces argumentatores* "deceitful arguers"; *importunitas* "importunity".
+- **322C–D, 0010 ⟦p5⟧ s1 *colligit … totam colligit humanitatem*:** literal gathering (*omnis* "gathers that of which it is predicated,
+  and brings it into one body"), so rendered "gathers", not "infers" (the ruling's carve-out).
+- **319A–B, 0009 ⟦p6⟧ s6–s7 *si hoc est universale quod de pluribus praedicatur … si hoc rursus est singulare, quod de nullo alio
+  praedicatur*:** the *hoc esse A quod B* idiom, subject-first per the ruling ("if what is predicated of several is universal"). The
+  definitions without *hoc* (s4 *Universale est quod …*; 0010 ⟦p9⟧ s6 *proprium … est hominis, quod est risibile* → "what is risible is
+  a property of man") likewise keep the *quod* clause as subject where the idiom is in play; s4's definition kept "Universal is that
+  which …" (the defined term is the subject).
+- **319B–C, 0009 ⟦p8⟧ s4 *animal illi inesse affirmatio proposuit. Quae dixit, Homo animal est, et non inesse negatio quae ait …*:**
+  the plate's full stop after *proposuit* (both printings) is kept (Pattern 8): "the affirmation put forward that animal is in him.
+  Which said, Man is an animal, and the negation which says, Man is not an animal, that it is not in him." The relative *Quae dixit*
+  belongs to *affirmatio*; the stop strands it, and the English keeps it stranded.
+- **319D, 0009 ⟦p10⟧ s5 *sed etiam omne et universale, id est omne adjecimus universali*:** construes loosely ("but also every and
+  universal, that is, we have added every to the universal"); rendered literally. Crux only.
+- **321A, 0009 ⟦p10⟧ s19 *hae enim neque verae possunt inveniri, neque falsae*:** the plural predicates say "both"; rendered "can be
+  found neither true together, nor false together" so the English does not deny each a truth value (the next clause, *una vera est,
+  altera falsa*, is the sense). Both negations carried.
+- **321A, 0009 ⟦p10⟧ s22 *si despexeris*:** printed *despexer s* (worn *i*) on our scan, = TEI. *despicere* in its literal sense "to look
+  down upon (from above)", "if thou look down upon this in any terms whatever"; not "despise". Pattern 17 "thou". No marker.
+- **322C, 0010 ⟦p2⟧ lemma *ut est albus homo, non est albus homo*:** read as Aristotle's pair *est albus homo / non est albus homo*
+  after *ut* ("as, a man is white, a man is not white"), not *ut est* "as is" + *albus homo* (which breaks the pair). Both printings
+  have no comma after *ut*.
+- **322C, 0010 ⟦p3⟧ *Et quod dicat esse universale, non universaliter praedicare*:** literal ("what he means by saying to be universal,
+  not to predicate universally").
+- **322D, 0010 ⟦p6⟧ lemma *In eo vero quod universale praedicatur, id quod est universaliter praedicare, non est verum*:** "But in that
+  in which a universal is predicated, that which is to predicate universally is not true." Kept as printed; the re-quotation at 323A
+  is rendered the same way.
+- **323C–D, 0010 ⟦p10⟧ lemma *quae universaliter significat ei quae non universaliter*** and the re-quotation (⟦p11⟧ s5) ***quae
+  universale significat eidem quoniam non universaliter***: two different printed wordings, both rendered as printed ("that which
+  signifies universally to that which not universally" / "that which signifies the universal, to the same, that not universally").
+- **324A, 0010 ⟦p12⟧ lemma *ut, omnis homo justus est.*** one example only (both printings); not completed.
+- **324A–B, 0010 ⟦p13⟧ s5 *sic quoque nec contrarie, ut utraeque simul sint verae fieri potest*:** *nec* governs *fieri potest*: "so too
+  neither contrarily can it come about that both be true at once". One negation, carried.
+- **Anchors:** 0009 ⟦p4⟧ s6 and ⟦p10⟧ s6, and 0010 ⟦p5⟧ s1, each hold two printed sentences across a column anchor (`[0318C]`,
+  `[0320A]`, `[0322D]`); the English repeats the id (one-to-many), order unchanged. 0009 ⟦p1⟧ `[0317C]` stands after "what is not" (the
+  Latin *non [0317C] est*).
+
+**Terms §0 lacks (used here; propose for the glossary):** *inesse* "to be in" (319B, as 7781); *abnuere / annuere* "to refuse / to
+assent" (319B; 323C *abnuit* "refuses", as 7788); *importunitas* "importunity" (318B); *argumentator* "arguer"; *fallax* "deceitful";
+*sophista* "sophist"; *pugna* "fight" (318A); *perimere* "to do away with" (318B); *natum est (praedicari)* "is of a nature to (be
+predicated)" (318D lemma); *universalitas* "universality" (320A, as 7773); *humanitas* "humanity" (322D); *risibilis* "risible" (323B,
+as C6/C9); *superfluus* "superfluous"; *angularis* "angular" (§0); *subalternae / subcontrariae / contradictoriae* (as nouns)
+"subalterns / subcontraries / contradictories"; *contrarie; contradictorie* "contrarily; contradictorily"; *Alexander Magnus /
+Trojanus* "Alexander the Great / the Trojan"; *descriptio* "description" (the figure, 320C, 321B, 322A, 323D).
+
+**Differences between the two printings, 317C–324B (no action unless stated):** 319C ours *e·se* (damaged sort) / w2 *esse* (pending
+patch, above); 320A ours *falsæ;inveniri* (a mark squeezed in without a space: a speck) / w2 *falsæ inveniri* (TEI follows w2); 323A
+ours *De omni enim homine* / w2 *De omni homine* (TEI follows ours; both construe). The two printings set these columns with different
+line breaks (w2 p163, p165).
+
+**Polarity read (0009–0010), every *non, nec, neque, nisi, nullus, nihil, nunquam, neq;* checked paragraph by paragraph against the
+English (counted per paragraph: Latin and English agree in all 25 paragraphs):** all carried. The four *non esse* of the 317B lemma kept
+in their places ("what is, not to be … what is not, not to be"); 318B *Neque enim se perimunt* "For they do not do away with each other";
+320C *nec istae etiam* "not even these"; 321A *neque superiores … neque inferiores* "neither the upper … nor the lower"; 321A *neque verae
+… neque falsae* (above); 322A–B *contrariae non sunt … contraria non est*; 322D lemma *non est verum*; 323A *hoc non dicit* carried and
+marked `[cj:]`; 323A *in nulla … affirmatione concedit* "he grants … in no affirmation"; 323C–D *non omnis homo albus est* "not every man
+is white" (never "no man"); 324A–B *nec contrarie* (above); f01 *neq;* "nor" (×2) and *non est / non dicitur*; f02 *non est*.

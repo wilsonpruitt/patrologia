@@ -1,0 +1,51 @@
+{
+ "_note": "Stint-scoped plate-read record, C11d (stint 4) for 7771, 2026-12-19. MERGE INTO data/plate-reads.json under works.7771. Corners read FIRST on every page. Pages 162-165 (cols 317C-324B) collated WORD BY WORD against src/latin/7771 chunks 0009-0010 (depth 'full'); p162 below 317B collated (the item stint 3 owed); p165 collated to 324B, 324C-D read for notes only (owed to the stint translating 0011). Marker site and doubtful readings re-read on the second printing (w2 p163, p165; corners 319/320, 323/324). RESULT: checked zero on foot notes (pp. 162-165, every layer, foot of both columns); Greek 318C Περὶ σοφιστικῶν ἐλέγχων = TEI (600 dpi; third letter of the second word worn); figures f01 (p163) and f02 (p164) read at the plate and their traced SVGs viewed: same blocks, captions as rowed; one TEI fault (319C 'e se', pending patch, E11); one [cj:] fired (323A).",
+ "7771": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 7)/2 for pp. 150-170 (p162 = 317/318 ... p165 = 323/324, read at the corners)",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf; PDF page = (column + 7)/2, corners read at p163 (319/320), p165 (323/324)",
+  "reads": [
+   {
+    "page": "p162",
+    "from": "0317C",
+    "to": "0318D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "317 / 318",
+    "found": "317/318; no notes (foot of both columns read); head DE SUBJECTIS ET PRAEDICATIS ENUNTIATIONUM 317B; 317C-318D collated word by word against chunk 0009 (the part below 317B that stint 3 owed); 317D 'contigit' and 318A re-quote 'opposita' (lemma 'oppositae') printed so; Greek 318C Περὶ σοφιστικῶν ἐλέγχων = TEI (600 dpi); plate = TEI"
+   },
+   {
+    "page": "p163",
+    "from": "0319A",
+    "to": "0320D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "319 / 320",
+    "found": "319/320; no notes; 319C ours 'e·se' (damaged first s, 600 dpi) / w2 p163 'esse' / TEI 'e se' (pending TEI patch, E11); 320A ours 'falsæ;inveniri' (a mark squeezed between the words, no space: a speck) / w2 'falsæ inveniri' (TEI follows w2); woodcut f01 at 320C-D read, = data/plate-figures/7771.tsv row and f01.svg; collated word by word against chunk 0009"
+   },
+   {
+    "page": "p164",
+    "from": "0321A",
+    "to": "0322D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "321 / 322",
+    "found": "321/322; no notes; woodcut f02 and its two roman headings (321B) read, = tsv row and f02.svg ('Negatio universali' without final s); 321A ours 'despexer s' (worn i) = TEI 'despexeris'; collated word by word against chunks 0009-0010"
+   },
+   {
+    "page": "p165",
+    "from": "0323A",
+    "to": "0324B",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "323 / 324",
+    "found": "323/324; no notes (foot of both columns read); 323A 'Ergo hoc non dicit' (both printings, w2 p165) [cj:]; 323A ours 'De omni enim homine' / w2 'De omni homine' (TEI follows ours); collated word by word to 324B (end of chunk 0010); head DE REGULIS OPPOSITORUM and 324C-324D read for notes only, owed to the stint translating 0011"
+   }
+  ]
+ }
+}
