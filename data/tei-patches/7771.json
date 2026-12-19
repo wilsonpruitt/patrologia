@@ -54,6 +54,204 @@
    "find": "<p>Contraria Necesse est sese. Affirmatio</p>",
    "replace": "<p>Contraria Necesse est esse. Affirmatio</p>",
    "why": "Digitization fault: the brace table full width across cols 371C/372C (our scan p191, 300 dpi) prints 'Contraria | Necesse est esse. | Affirmatio' in its last row; the TEI has the non-word 'sese'. Patched toward the plate."
+  },
+  {
+   "col": "0313C",
+   "find": "signficant.",
+   "replace": "significant.",
+   "why": "plate reading, p160 both printings (C11 stint 3); was pending"
+  },
+  {
+   "col": "0319C",
+   "find": "singularia e se et",
+   "replace": "singularia esse et",
+   "why": "plate reading, our scan p163 prints e·se (damaged first s), second printing p163 esse (C11 stint 4, E11: patch toward the construing printing); was pending"
+  },
+  {
+   "col": "0326D",
+   "find": "exemplorum subjecit</p>",
+   "replace": "exemplorum subjecit.</p>",
+   "why": "plate reading, full stop printed on our scan p166 and second printing p166; punctuation only (C11 stint 5); was pending"
+  },
+  {
+   "col": "0333B",
+   "find": "contingent emaque",
+   "replace": "contingent, emaque",
+   "why": "plate reading, both printings set a mark after contingent (second printing p170 comma, our scan p170 baseline point); punctuation only, English carries the comma (C11 stint 6); was pending"
+  },
+  {
+   "col": "0338B",
+   "find": "necessitate vel fiunt, vel fiunt",
+   "replace": "necessitate vel sunt, vel fiunt",
+   "why": "plate reading, our scan p174 and second printing p172 both print vel sunt, vel fiunt (cf. lemma 337D) (C11 stint 6); was pending"
+  },
+  {
+   "col": "0338C",
+   "find": "non esse, quoa",
+   "replace": "non esse, quod",
+   "why": "plate reading, our scan p174 prints quoa (italic d without ascender), second printing p172 prints quod cleanly; E11, patch toward the construing printing (C11 stint 7); was pending"
+  },
+  {
+   "col": "0344A",
+   "find": "adjunximus\nIterum",
+   "replace": "adjunximus.\nIterum",
+   "why": "plate reading, our scan p177 no mark at line end, second printing p175 prints adjunximus.; E11 punctuation, patch toward the construing printing (C11 stint 7); was pending"
+  },
+  {
+   "col": "0344B",
+   "find": "dicit.\n<pb n=\"0344C\"/>\nhomo",
+   "replace": "dicit,\n<pb n=\"0344C\"/>\nhomo",
+   "why": "plate reading, second printing p175 prints dicit, (our scan p177 a point); E11 punctuation, the point strands the example from its verb; one stamped sentence s22 unaffected (C11 stint 7); was pending"
+  },
+  {
+   "col": "0347D",
+   "find": "Est\nnon justus non homo, non est justus non homo.",
+   "replace": "Est\nnon justus non homo, non est non justus non homo.",
+   "why": "plate reading, our scan p179 and second printing p177 both print non est non justus non homo; the TEI dropped the second non (C11 stint 8); was pending"
+  },
+  {
+   "col": "0351A",
+   "find": "Hoec enim opposita",
+   "replace": "Haec enim opposita",
+   "why": "plate reading, our scan p181 and second printing p179 both print Hæc (C11 stint 8); was pending"
+  },
+  {
+   "col": "0351B",
+   "find": "Haec enim ex illius",
+   "replace": "Hoc enim ex illius",
+   "why": "plate reading, our scan p181 and second printing p179 both print Hoc (C11 stint 8); was pending"
+  },
+  {
+   "col": "0352D",
+   "find": "elque consentit",
+   "replace": "eique consentit",
+   "why": "plate reading, our scan p181 prints e·que with a damaged i, second printing p179 prints eique; E11, patch toward the construing printing (C11 stint 8); was pending"
+  },
+  {
+   "col": "0354B",
+   "find": "<p>Est homo albus. Non est homo albus</p>",
+   "replace": "<p>Est homo albus Non est homo albus</p>",
+   "why": "plate reading, no stop after the first cell on our scan p182 or second printing p180; punctuation only, both stamped sentences kept (C11 stint 8); was pending"
+  },
+  {
+   "col": "0355A",
+   "find": "res tates",
+   "replace": "res tales",
+   "why": "plate reading, our scan p183 prints ta·es with a worn sort, second printing p181 prints tales; E11, patch toward the construing printing (C11 stint 9); was pending"
+  },
+  {
+   "col": "0356B",
+   "find": "non est Qui autem",
+   "replace": "non est. Qui autem",
+   "why": "plate reading, second printing p181 prints non est.; our scan p183 no mark; E11 punctuation, English carries the stop inside the one stamped sentence s18 (C11 stint 9); was pending"
+  },
+  {
+   "col": "0360A",
+   "find": "animal s bipes",
+   "replace": "animalis bipes",
+   "why": "plate reading, our scan p185 prints animal s (i not inked), second printing p183 prints animalis; E11, patch toward the construing printing (C11 stint 9); was pending"
+  },
+  {
+   "col": "0360D",
+   "find": "semper, sea quando",
+   "replace": "semper, sed quando",
+   "why": "plate reading, our scan p185 prints italic sea (d without ascender), second printing p183 prints sed; E11, patch toward the construing printing (C11 stint 9); was pending"
+  },
+  {
+   "col": "0366C",
+   "find": "subjectum est\nAppositio",
+   "replace": "subjectum est.\nAppositio",
+   "why": "plate reading, second printing p186 prints subjectum est.; our scan p188 no mark at line end; E11 punctuation, English carries the stop inside the one stamped sentence s2 (C11 stint 10); was pending"
+  },
+  {
+   "col": "0368A",
+   "find": "siquidem barum",
+   "replace": "siquidem harum",
+   "why": "plate reading, our scan p189 prints h with worn stem (not b), second printing p187 prints harum; barum is no word (C11 stint 10); was pending"
+  },
+  {
+   "col": "0371B",
+   "find": "contrad ctoriae",
+   "replace": "contradictoriae",
+   "why": "plate reading, our scan p191 prints contrad ctoriæ (i not inked), second printing p188 prints contradictoriæ; E11, patch toward the construing printing (C11 stint 11); was pending"
+  },
+  {
+   "col": "0372A",
+   "find": "ejus-quae",
+   "replace": "ejus quae",
+   "why": "plate reading, no hyphen on our scan p191 or second printing p188; markup only (C11 stint 11); was pending"
+  },
+  {
+   "col": "0371D",
+   "find": "non possibile est esse.\n<pb n=\"0372C\"/>\nilla",
+   "replace": "non possibile est esse,\n<pb n=\"0372C\"/>\nilla",
+   "why": "plate reading, second printing p188 prints a comma, our scan p191 an undecidable round mark; E11 punctuation, the TEI stop breaks the construction eam ... comitatur; one stamped sentence s2 (C11 stint 11); was pending"
+  },
+  {
+   "col": "0373D",
+   "find": "junctum\neum esse",
+   "replace": "junctum\ncum esse",
+   "why": "plate reading, our scan p192 heavy ink reads eum, second printing p189 prints cum cleanly; cum esse answers ad id quod est non esse; E11, patch toward the construing printing (C11 stint 11); was pending"
+  },
+  {
+   "col": "0377D",
+   "find": "necessarium\nesse, possibile",
+   "replace": "necessarium\nesse. possibile",
+   "why": "plate reading, a point (lower-case possibile following) on our scan p194 and second printing p191, both at 600 dpi; punctuation only, one stamped sentence s1 (C11 stint 12); was pending"
+  },
+  {
+   "col": "0382A",
+   "find": "possibile esse eique",
+   "replace": "possibile esse, eique",
+   "why": "plate reading, second printing p193 prints a comma, our scan p196 a point; E11 punctuation, the TEI has no mark (C11 stint 12); was pending"
+  },
+  {
+   "col": "0384D",
+   "find": "monstravit\nPotest",
+   "replace": "monstravit.\nPotest",
+   "why": "plate reading, second printing p194 prints monstravit.; our scan p197 no mark at line end; E11 punctuation, English carries the stop inside the one stamped sentence s16 (C11 stint 13); was pending"
+  },
+  {
+   "col": "0389A",
+   "find": "quoniam mulum est",
+   "replace": "quoniam malum est",
+   "why": "plate reading, first printing prints italic mulum (scan p200, third copy p201), second printing p197 prints malum; mulum does not construe; E11, patch toward the construing printing (C11 stint 14); was pending"
+  },
+  {
+   "col": "0390D",
+   "find": "sic opininio",
+   "replace": "sic opinio",
+   "why": "plate reading, our scan p200 prints non-word opininio, second printing p197 prints opinio; E11, patch toward the construing printing (C11 stint 14); was pending"
+  },
+  {
+   "col": "0390D",
+   "find": "bonum\nni non est, opinionon boni",
+   "replace": "bonum\nnon est, opinio non boni",
+   "why": "plate reading, our scan p200 prints stray ni and fused opinionon, second printing p197 prints bonum non est, opinio non boni cleanly; E11, patch toward the construing printing (C11 stint 14); was pending"
+  },
+  {
+   "col": "0331D",
+   "find": "negante. Socrates",
+   "replace": "negante Socrates",
+   "why": "plate reading, no stop on our scan p169 or second printing p169; the TEI's stop is not on the plate; both stamped sentences kept, English runs on (C11 stint 5); was pending"
+  },
+  {
+   "col": "0334D",
+   "find": "contingit atcere",
+   "replace": "contingit dicere",
+   "why": "plate reading, our scan p170 damaged sort at line end, second printing p170 prints dicere cleanly; E11, patch toward the construing printing; Boethius re-quotes contingit dicere at 335A (C11 stint 6); was pending"
+  },
+  {
+   "col": "0358C",
+   "find": "autunum",
+   "replace": "aut unum",
+   "why": "plate reading, our scan p184 sets autunum fused, second printing p182 prints aut unum; E11, patch toward the construing printing (C11 stint 9); was pending"
+  },
+  {
+   "col": "0366C",
+   "find": "quaed m, id est",
+   "replace": "quaedam, id est",
+   "why": "plate reading, our scan p188 prints quæd m (worn a), second printing p186 prints quædam; E11, patch toward the construing printing (C11 stint 10); was pending"
   }
  ]
 }

@@ -1,3 +1,6 @@
+FOLDED 2026-12-19: ALL 33 rows into data/tei-patches/7771.json (42 patches total); chunks edited in place, stamps unchanged; regenerated body text identical (only five frontmatter `words:` counts differ by ±1, kept to match the English twins); verify OK.
+29 folded by the Sonnet fold pass; 4 re-declared at the TEI's own pb column by the orchestrator (0332A→0331D, 0334C→0334D, 0358D→0358C, 0366D→0366C: each site sits before the next pb mark) and folded.
+
 # 7771 — pending TEI patches, read at the plate 2026-12-19 (stint 3, C11c; stint 4, C11d; stint 5, C11e; stint 6, C11f; stint 7, C11g; stint 8, C11h; stint 9, C11i; stint 10, C11j; stint 11, C11k; stint 12, C11l; stint 13, C11m; stint 14, C11n)
 
 Each is a Corpus Corporum transcription error against the plate (`raw/scans/pl064/pl064.pdf`, 300 dpi), not a Migne defect.
