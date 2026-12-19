@@ -1,0 +1,61 @@
+{
+ "_note": "Stint-scoped plate-read record, C11i (stint 9) for 7771, 2026-12-19. MERGE INTO data/plate-reads.json under works.7771. Corners read FIRST on every page. Our scan p182 below 354B (head DE CONJUNCTIS ET DIVISIS ENUNTIATIONIBUS, lemma, 354C-D: the item stint 8 owed) and pp. 183, 184, 185, 186 (to 362B) collated WORD BY WORD against src/latin/7771 chunks 0022-0024 (depth 'full'); p186 below 362B (head DE ENUNTIATIONIBUS MODORUM ..., lemma, 362C-D) read for notes only and owed to chunk 0025. Every TEI fault, marker candidate and doubtful reading re-read on the second printing (w2 pp. 181-184 = (col+7)/2, corners read on all four). RESULT: checked zero on foot notes (pp. 182-186, every layer, foot of both columns); no Greek, no figure, no table; 362B modal head confirmed as a centred small-capital chapter head (stint 1's applied patch); no marker fired; five TEI faults, all E11 toward the second printing (355A 'tates' -> 'tales'; 356B stop after 'non est'; 358D 'autunum' -> 'aut unum'; 360A 'animal s' -> 'animalis'; 360D lemma 'sea' -> 'sed'): pending patches.",
+ "7771": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 11)/2 from p173 (p182 = 353/354 ... p186 = 361/362), read at the corners",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf; PDF page = (column + 7)/2: corners read at p181 (355/356), p182 (357/358), p183 (360; left numeral clipped), p184 (361/362)",
+  "reads": [
+   {
+    "page": "p182",
+    "from": "0354C",
+    "to": "0354D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "353 / 354",
+    "found": "353/354 (left numeral damaged); below 354B: head DE CONJUNCTIS ET DIVISIS ENUNTIATIONIBUS. (small capitals, centred, right column), lemma At vero unum de pluribus ... similiter plures (italic), 354C-D commentary to 'tamen quoniam ex omni-'; collated word by word against chunk 0022 = TEI (lemma 'a ffir|matio' at the line end, worn); no notes (foot of both columns read)"
+   },
+   {
+    "page": "p183",
+    "from": "0355A",
+    "to": "0356D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "355 / 356",
+    "found": "355/356; no notes; collated word by word against chunk 0022; 355A 'res ta.es' (third letter worn, not t; 600 dpi) / w2 p181 'tales' / TEI 'tates' (pending patch, E11); 355B 'quis ducat' both printings (crux); 356B 'aut non est Qui' no stop / w2 'non est.Qui' (pending patch, E11 punctuation); 356B 'ad causam' both printings (crux); 356D lemma 'Quare et omne' = TEI"
+   },
+   {
+    "page": "p184",
+    "from": "0357A",
+    "to": "0358D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "357 / 358",
+    "found": "357/358; no notes; collated word by word against chunk 0023; 358D 'autunum accidens' fused (600 dpi) / w2 p182 'aut unum' (pending patch, E11); 358D 'ut illud album musicum, est non idem est album musicum' both printings (crux); 358C ours 'subjecto praedicatur' = TEI / w2 'praedicantur'"
+   },
+   {
+    "page": "p185",
+    "from": "0359A",
+    "to": "0360D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "359 / 360",
+    "found": "359/360 (left numeral damaged); no notes; collated word by word against chunks 0023-0024; 360A 'animal s bipes' (i not inked, 600 dpi) / w2 p183 'animalis' (pending patch, E11); 360A 'al quibus' (worn) / w2 'aliquibus' = TEI; 360D lemma italic 'sea' (d without ascender) / w2 'sed' (pending patch, E11); 360D lemma w2 'idest' / ours 'inest' = TEI"
+   },
+   {
+    "page": "p186",
+    "from": "0361A",
+    "to": "0362B",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "361 / 362",
+    "found": "361/362; signature PATROL. LXIV. / 12; no notes (foot of both columns read); collated word by word against chunk 0024 to 362B ('per se in natura.'); 362A 'quod est, opinabile est' (comma) = TEI / w2 p184 no comma (crux); 362B head DE ENUNTIATIONIBUS MODORUM, POSSIBILIS, CONTINGENTIS, IMPOSSIBILIS, ET NECESSARII. centred small capitals over two lines = the applied TEI patch (chapter head); below it (lemma His vero determinatis ..., 362C-D) read for notes only, owed to chunk 0025"
+   }
+  ]
+ }
+}

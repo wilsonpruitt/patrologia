@@ -890,3 +890,153 @@ to be done so"; 352A lemma *sed non sunt*; *non plus … si non aliquid addatur*
 as none of those, nor does its opposite"; 352D *nulli enim similis est earum, … nec … ulli earum idem significat*; 353A lemma *si non
 est eadem*; 353B *non eaedem … non idem significat*; 353C *si non est eadem*; 354A *Neque enim fieri potest … ut utraeque sint verae*
 "For it cannot come about that … both be true" (never "neither").
+
+## Stint 9 (chunks 0022–0024)
+
+Stint 9 (C11i, Opus, 2026-12-19): chunks **0022–0024** (cols 354C–362B, 3,736 Latin words) translated and collated word by word
+at the plate. **PDF pages read (our scan `pl064.pdf`, (col+11)/2), corners first:** **p182** (353/354, the left numeral damaged)
+collated below 354B (head *DE CONJUNCTIS ET DIVISIS ENUNTIATIONIBUS*, lemma *At vero unum de pluribus …*, 354C–D: the item stint 8
+owed); **p183** (355/356); **p184** (357/358); **p185** (359/360, the left numeral damaged); **p186** (361/362; signature `PATROL.
+LXIV.` / `12`), collated to 362B (*… per se in natura.*). The rest of p186 (head *DE ENUNTIATIONIBUS MODORUM …*, its lemma, 362C–D)
+read for notes only and owed to 0025. **Second printing** (`patrologiaecurs12unkngoog.pdf`, (col+7)/2): corners read on w2 p181
+(355/356), p182 (357/358), p183 (360; the left numeral clipped), p184 (361/362); every marker candidate, TEI fault and doubtful
+reading re-read there. **Foot notes: checked zero on pp. 182 (below 354B), 183, 184, 185, 186** (every layer, foot of both columns).
+No Greek, no figure, no table in the range. Stopped at 0024 (3,736 words), at the chapter end before the modal head.
+
+**Apparatus fired in 0022–0024: 0 `[sic:]` · 0 `[cj:]` · 0 `[var:]` · 0 `[d:]` · 0 `[ed:]` · 0 `[nt:]` (no `[cn:]`).**
+**TEI faults found: 5** (four letter/word faults, all E11 toward the second printing, and one punctuation E11), filed in
+`data/briefs/7771-PENDING-TEI-PATCHES.md`.
+
+- **362B head, checked at the plate (stint 1's applied patch):** p186 right column, under 362B, sets *DE ENUNTIATIONIBUS MODORUM,
+  POSSIBILIS, CONTINGENTIS, IMPOSSIBILIS, ET NECESSARII.* centred in small capitals over two lines, then the italic lemma *His vero
+  determinatis …*: a chapter head, as patched. It opens chunk 0025 (`heads` of 0025), not ours.
+- **355A, 0022 ⟦p2⟧ s8, TEI fault (E11):** TEI *duae res tates*; our scan p183 (300 and 600 dpi) *ta·es*, the third letter a worn
+  sort (no full ascender, no crossbar: not a *t*); second printing p181 *tales* cleanly. English "such"; pending patch; no marker.
+- **356B, 0022 ⟦p4⟧ s18, TEI fault (E11, punctuation):** TEI *aut non est Qui autem ita interrogat* (no stop, one stamped sentence);
+  our scan p183 prints no mark after *est* (capital *Qui* follows), second printing p181 *aut non est.Qui*. The English carries the
+  stop inside s18 ("either is, or is not. But he who asks thus"); pending patch. w2 also prints *interrogante aliquo. Quid est
+  animale?dicturus est.Non?* and *velit patrem* (its own misprints); ours = TEI, no action.
+- **358D, 0023 ⟦p3⟧ s2, TEI fault (E11):** TEI *autunum accidens*; our scan p184 (600 dpi) sets *autunum* fused, no space; second
+  printing p182 *aut unum*. English "or one accident"; pending patch toward w2; no marker (a printing difference accuses no one).
+- **360A, 0024 ⟦p1⟧ s19, TEI fault (E11):** TEI *in definitione animal s bipes*; our scan p185 (600 dpi) *animal s* (the *i* not
+  inked, a gap where it stood); second printing p183 *animalis*. English "of animal"; pending patch; no marker.
+- **360D lemma, 0024 ⟦p4⟧ s1, TEI fault (E11):** TEI *Non autem semper, sea quando*; our scan p185 italic *sea* (the *d* without its
+  ascender, the class of stints 7–8's *quoa*); second printing p183 *sed quando*. English "but when"; pending patch; no marker. In
+  the same lemma w2 prints *oppositorum idest* where ours = TEI *inest*: ours construes, no action.
+- **355B, 0022 ⟦p2⟧ s12 *Sin vero quis ducat*:** both printings *ducat* (ours p183, w2 p181), where the parallel clause before it has
+  *si quis dicat*. *ducere* "to reckon" construes ("But if anyone reckon, a man is white walking") and asserts nothing false, so
+  crux only (as stint 5's *et tunica alba*); the sense is "say".
+- **356B, 0022 ⟦p4⟧ s19 *Eodem modo quoque si dicat est animal, ad causam.*** Both printings (ours p183, w2 p181). After *Quid est
+  animal?* the answer *est animal* is as unfit as *Non*; *ad causam* "to the cause" does not say so plainly (the sense wanted is
+  "beside the point" or "no answer to the case"). Rendered literally, "In the same way too if he say, is animal, to the cause."
+  Crux only: no reading of ours is offered.
+- **356B, 0022 ⟦p4⟧ s15 *Similiter autem manifestum est, quoniam nec hoc ipsum quid est, dialectica est interrogatio, qualis …
+  exsequitur*:** the re-quotation has *Similiter* where the lemma (s3) has *simul*, and no construction joins it to *exsequitur*.
+  Both as printed; anacoluthon kept.
+- **357A, 0023 ⟦p1⟧ s2 *in quibus plura saepe de uno sigillatim veraciter praedicant*:** both printings active *praedicant* (sense
+  passive). Rendered literally, "in which several things often predicate truly of one, one by one"; crux only (as stint 5's
+  *servet*). s1 *Postquam … terminavit.* has no main clause; the plate's full stop kept (Pattern 8).
+- **358D–359A, 0023 ⟦p3⟧ s5 *ut illud album musicum, est non idem est album musicum*:** printed so in both printings (ours p184, w2
+  p182). Rendered word for word, "as, that white musical, is not the same is white musical"; crux only. s6 *Quare non erit album
+  musicum* lacks the lemma's *unum aliquid* (s5 of the lemma): rendered as printed, "the white musical will not be".
+- **362A, 0024 ⟦p7⟧ s7 *tali utebantur syllogismo, quod est, opinabile est*:** our scan p186 prints the comma after the first *est*
+  (= TEI): "what is, is opinable". The second printing p184 prints *quod est opinabile est* with no comma, which reads "what is
+  opinable, is", the premise the argument wants (with *quod non est opinabile est* understood, the conclusion *quod non est igitur
+  est* follows). Our reading construes grammatically, so E11 does not reach it: rendered as our plate prints; recorded here for C14
+  and the blind read.
+- **0022 ⟦p5⟧ lemma *Quare et omne. Rursus si album, et omne*:** *omne* "the whole" (the compound *homo albus*), literal. s9
+  *Socrates est, et homo* "Socrates is, and man" (the elliptical lemma kept).
+- **CONVENTION, the combination passage (0022 ⟦p5⟧ lemma to 0024 ⟦p2⟧; a convention for C14).** The argument stacks and doubles the
+  words of a predication (*homo homo albus albus est*), which the ordinary English example ("a man is white") cannot show without
+  reordering. In this passage the stacked examples keep the Latin words in the Latin order, without articles, with "is" placed after
+  the subject word as English needs: *homo albus est* "man is white" (of the man), *homo homo albus albus est* "man is man white
+  white", *ille homo homo albus est* "that man is man white", *Callias homo albus (albus) est* "Callias is man white (white)",
+  *Socrates Socrates homo est* "Socrates is Socrates man", *homo animal animal est* "man is animal animal", *homo bipes bipes est* "man
+  is two-footed two-footed", *homo musicus albus ambulans est* "man is musical white walking"; without *est*, *erit homo albus albus
+  (albus)* "there will be man white white (white)", *erit Socrates Socrates homo (bipes)* "there will be Socrates Socrates man
+  (two-footed)", *homo homo bipes* "man man two-footed". The est-first example *ut est musicus albus* (358D) is rendered by
+  stint 8's est-first convention, "as, is musical white". Plain examples outside the stacking keep natural English (*Marius malus
+  dux est* "Marius is a bad general"; *homo animal est* "man is an animal"; *animal rationale bipes homo est* "a man is a rational
+  two-footed animal", the subject *homo* first as Boethius's gloss *unum hominem … subjecit* requires).
+- **Glossary held, with the sense recorded:** *praedicamentum* "category" (0022 ⟦p5⟧ lemma *ut unum sit omne praedicamentum*; 0023
+  ⟦p1⟧ s10 *ut eorum praedicamentum unum sit*; 0024 ⟦p5⟧ s9 *unum praedicamentorum*): the sense is "predicate / predication", kept per
+  §0 as stints 1–5. *convenire* "to agree" (0022 s9 *in unam naturam non conveniunt* "do not agree into one nature"; 0024 s2 *haec ratio
+  et accidentibus convenit* "this account agrees"); *congruere* "to accord" (0023 s10 *in unum congruat* "accords into one").
+  *opinio* "opinion" (0024 s8) kept apart from *opinatio* "opining" (lemma 361D, s6). *colligere*, *potestas*, *potentia*, *casus*,
+  *praedicere* do not occur.
+- ***extra / praeter / separatim / sigillatim* kept apart:** "apart" / "without" / "separately" / "one by one" (*praeter mortuum*
+  "without dead", *praeter animam* "without soul", *praeter poetam* "without poet").
+- **0022 ⟦p2⟧ s9 *candido aliquo homine ambulante*** "when some fair man is walking": *candidus* "fair", kept apart from *albus*
+  "white" (the example's own word).
+- **0022 lemma ⟦p3⟧ s3 and ⟦p4⟧ s14 *in Topicis*** "in the *Topics*" (title italic; inside the italic lemma it toggles to roman, as
+  0017's *Resolutories*).
+- **0024 ⟦p4⟧ lemma *semper non verum est*** "it is always not true" (word order kept, never "never true"); *quod consequitur
+  contradictio* "which a contradiction follows" (*contradictio* the subject).
+- **0024 ⟦p5⟧ s5** is an accusative-infinitive hanging on s4's *verius dicitur*: "that not always is any of those … truly predicated
+  simply", the construction kept.
+- **Anchors:** 0022 ⟦p2⟧ s11 `[0355B]` inside "a rational [0355B] two-footed animal" (Latin *homo animal [0355B] rationale bipes est*);
+  0023 ⟦p3⟧ s4 `[0358D]` after "according to accident," (Latin *accidens [0358D] dicuntur*); 0024 ⟦p7⟧ s2 `[0362A]` after "true"
+  (Latin *verum [0362A] fortasse dixerit*). Order unchanged throughout.
+
+**Terms §0 lacks (used here; propose for the glossary):** *conjunctus / divisus* (head) "joined / divided"; *unitas* "unity";
+*sigillatim* "one by one" (§0); *separatim* "separately"; *discretim* "discretely" (354D, kept apart from *separatim*); *discerptim*
+"piecemeal"; *extra* "apart"; *praeter* "without"; *mansuetus* "tame"; *informare* "to give form to" (as stint 7); *coire* "to come
+together"; *multiplex* "manifold" (as stint 5); *latrabilis / marinus (canis)* "barking / sea (dog)" (as stint 3); *dialecticus;
+dialectica ars* "dialectical; the dialectical art"; *interrogatio; interrogare* "question; to ask"; *responsio; respondere* "answer;
+to answer" (as stint 8); *petitio; petere* "asking; to ask for"; *optio* "option"; *electio* "choice" (as 7774); *particula* "small
+part"; *Topica* "the *Topics*"; *citharoedus / citharaedus* (both spellings printed) "lyre-player"; *imperitus* "unskilled"; *dux*
+"general"; *orator* "orator"; *calvus* "bald" (as stint 5); *musicus* "musical"; *complexio; complecti* "combination; to combine"
+(as 7775); *implicitus* "involved"; *locutio* "locution" (as 7772/7775); *superfluus* "superfluous" (as stint 4); *inconveniens*
+"inconvenient; (pl.) inconveniences" (as stint 6); *incongruus* "incongruous"; *continentia* "containing" (as the tier); *adjicere;
+adjectum* "to add; what is adjoined"; *animatus* "animate"; *cadaver* "corpse" (the tier's "carcass", 8961, is a different register:
+the dead man here); *jacere* "to lie"; *comitari* "to accompany"; *patefacere* "to disclose"; *conjuncte* "conjointly"; *opinabilis*
+"opinable" (as the tier); *opinatio* "opining"; *scibilis* "knowable"; *ignorabilis* "ignorable"; *nescibilis* "unknowable";
+*scientia* "science"; *accidere* "to befall"; *per accidens* "by accident" (kept apart from *secundum accidens* "according to
+accident"); *per se / secundum se* "through itself / according to itself"; *substantialiter; substantialis* "substantially;
+substantial"; *ratio* "account" (0023 ⟦p3⟧ s1 *duplex ratio* "the account is twofold"; 0024 s2), *nulla ratione* "on no account".
+
+**Differences between the two printings, 354C–362B (no action unless stated):** 355A ours *ta·es* (worn) / w2 *tales* / TEI *tates*
+(pending patch); 356B ours *non est Qui* / w2 *non est.Qui* (pending patch); 356B w2 *interrogante aliquo. Quid est animale?dicturus
+est.Non?* / ours = TEI; 356C w2 *patrem* / ours *partem* = TEI; 358B ours lemma *Eorum igitur* / w2 *Eorum, igitur*; 358C ours
+*subjecto prædicatur* = TEI / w2 *prædicantur*; 358D ours *autunum* = TEI / w2 *aut unum* (pending patch); 360A ours *animal s* = TEI /
+w2 *animalis* (pending patch); 360A ours *al quibus* (worn) / w2 *aliquibus* = TEI; 360D lemma ours *sea* = TEI / w2 *sed* (pending
+patch); 360D lemma w2 *idest* / ours *inest* = TEI; 362A ours *quod est, opinabile est* = TEI / w2 no comma (crux above); 362A w2
+*Opinato* / ours *Opinatio* = TEI; 362A w2 *per accidens prædicatio est illa* / ours *est, illa* = TEI. Worn sorts on ours only (TEI
+follows the sound reading): 354B lemma *a ffir|matio* (line end), 355C *aliad*, 361C *prædicamentoı um*. The two printings set every
+page of the range with different line breaks.
+
+**Polarity read (0022–0024), every *non, nec, neque, nullus, nihil, nunquam, nisi, nequeat* checked paragraph by paragraph against the
+English (counted per paragraph: Latin and English agree in 15 of 16; the difference is 0023 ⟦p1⟧ s26 *Nec non* "And also", litotes,
+as stint 2's 307C):** all carried. 0022 lemma *non est affirmatio una, neque negatio* "is not one affirmation, nor negation"; *non si
+unum nomen* "not if one name"; *non fit autem unum ex illis* carried as printed; *Quare nec si … erit affirmatio una* "not even if …
+will there be one affirmation"; 355A *nequeat* "cannot"; 355A *non conveniunt, nec fit*; 355B *nihil unum fit* "nothing one comes
+about"; *nulla una natura … nulla una substantia* "no one nature … no one substance"; *et non una* "and not one"; 0022 lemma ⟦p3⟧
+*Neque enim est una interrogatio, nec si sit vera* "For neither is it one question, not even if it be true"; *nec hoc ipsum* "not
+even this very thing"; *an non hoc* "or not this"; 355D *aut est … aut non*; *anima immortalis non est*; *Videtur mihi non esse
+immortalis*; 356A *non facit … ad quam sit una negatio*; *nec si vera sit, debet esse una responsio* "not even if it be true ought
+there to be one answer"; *non est ad hanc una facienda responsio* "one answer is not to be made to this"; 356B *haec non est dialectica
+interrogatio*; *aut est, aut non est*; *nullum illi locum … relinquit* "leaves him no place"; *dicturus est, Non?*; lemma *alia vero
+non*; *Sed non si citharaedus est et bonus, est et citharaedus bonus* "But not, if he is a lyre-player and good, is he also a good
+lyre-player" (never "if he is not"); 357A *nulla ratione sunt vera* "are on no account true"; 357B *quae non sunt eo modo*; 357C *Sed
+non et si … idcirco jam bonus est etiam citharoedus*; 358B *nullus ignorat* "no one is ignorant"; *Non igitur dicendum est … semper
+poterunt* "It must not therefore be said … will always be able" (never "will never"); 0023 lemma *haec non erunt unum*; *Sed non est
+idem*; *nec si … tamen erit* "not even if … yet will"; *Quare non erit … unum aliquid*; *Quocirca nec citharaedus bonus simpliciter*
+"Wherefore neither a good lyre-player simply"; *Non enim sunt secundum accidens*; 358D *copularique non possunt*; *unum non faciunt*;
+*est non idem est*; *nec in unam substantiam coeunt*; 359A *non quod ex his unum aliquid fiat*; *Quare non erit album musicum*; *Nec
+rursus … neque enim bonus et citharoedus talia sunt*; *non secundum accidens*; lemma *Amplius nec quaecunque insunt in altero. Quare
+neque album frequenter, neque homo* "Further, not whatever … Wherefore neither white frequently, nor man"; 0024 s1 *non posse*; s2
+*non semper simul juncta* "not always … joined at once"; s7 *non in prolatione … non recte fecerit*; s12 *nihil differt* "differs in
+nothing"; s15 *Nihil … aliud dicit*; s16 *Quare neque … nec ea quae … non sunt* (three carried); *si nec accidentia sint, nec alterum
+in altero*; s18 *Nam neque … nec*; s19 *Non enim sumitur … non inest*; s21 *neque accidentia … nec alterum … non posse praedicari*;
+360C *hoc non in omnibus eveniet* "this will not come about in all things"; *non potest praedicari … dicere non potest*; 360D *non
+potest praedicari*; lemma *Non autem semper … non verum … Quando autem non est … semper non verum est … non inest, non semper verum
+est … an non … sed non secundum se* (eight carried, *semper non* kept apart from *non semper*); 361A *qui mortuus est non vivit; vivit
+autem et non vivit*; 361B *non est verum unum simpliciter praedicari*; *non jungitur … sed nec hoc semper … nunquam verum est* "not
+joined … but not even this always … it is never true"; *non inest, non semper vere*; *non sunt opposita*; *Ergo non semper quando
+oppositio non est … verum est* "Therefore not always, when there is no opposition … is it true" (never "never true"); 361C *non
+simpliciter*; *Non enim quia est*; *non per se*; lemma 361C–D *contrarietas non inest … et non secundum accidens … Quod autem non est
+… non est verum … non quoniam est, sed quoniam non est*; 361D *non apparet … opposita non sunt*; *non secundum accidens*; 362A *non
+ideo … sed hoc non secundum accidens*; *neque oppositio … nec ipsa per accidens*; *non est verum dicere esse aliquid*; *Opinatio enim
+non est, quoniam est* "For the opining is not that it is"; *id quod non est … quod non est igitur est … non opinabilia … quod autem non
+est … nulla etiam scientia claudi* "enclosed by no science"; 362B *non idcirco est opinabile … quoniam non est … sed est non per se …
+non tamen est per se … non tamen est aliquid per se*.
