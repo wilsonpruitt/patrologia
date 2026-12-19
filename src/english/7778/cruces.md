@@ -1387,3 +1387,182 @@ satis*; ⟦s63⟧ *num ulla*; ⟦s64⟧ *Minime*; ⟦s66⟧ *num … ulla*; ⟦s
   chunk 0019, with the Greek εἰδέας) is NOT collated; stint 10 collates it (p559 foot already viewed: no notes).
 - For the blind read: 0017 ⟦s12⟧–⟦s13⟧ *haurit* "pierces"; 0017 ⟦s37⟧ *diem definitionem monstravimus*; 0018 ⟦s1⟧ *totam definitionem
   intelligentiam*; 0018 ⟦s43⟧ *pervenisset, jure ait* (comma placement).
+
+## Stint 10 (chunks 0019–0020, 1104D–1111B, 2,756 Latin words; p559 right column below 1104D–p563 left column to 1111B collated word by word)
+
+### Collation result
+p559 right column below *… congregantur.* (1104D, owed from stint 9: the italic lemma *Partitionum autem et divisionum genus …*), pp. 560,
+561 and 562 whole, and p563 left column down to *… sine exceptione intelligi posse.* (1111B), read at 300 dpi against the chunk text (600 dpi
+at every Greek word and at 1105B, 1108A, 1108D, 1111A), corners first (1103/1104, 1105/1106, 1107/1108, 1109/1110, 1111/1112; running heads
+LIB. III. on p560, LIB. IV. on p562). Column marks A–D all where the TEI anchors them. No figures. **No foot notes on any of the five pages**
+(each foot viewed whole; p563's foot too, though p563 below 1111B is stint 11's). Four TEI faults → PENDING patches (below); otherwise the TEI
+is the plate word for word. Variant sites and the Greek re-read on the second printing (w2 p545 = 1103/1104, p547 = 1107/1108, p548 =
+1109/1110, p549 = 1111/1112, 600 dpi; map (col − 13)/2 holds).
+**p561 and the book head.** Upper section: 1107A–B left (*munitas quaedam … sed splen-*) and 1108A–B right (*doris atque ornatus … in posterum
+differamus.*); double rule; full-width **LIBER QUARTUS.**; lower section 1107C–D left (*Explicare non possum, mi Patrici …*) and 1108C–D right
+(*superiore tractatu.* …). Stint 1's descent 1108B→1107 is the plate's reading order. Chunk 0020's ⟦p1⟧ ⟦s1⟧ `[1107]` is the empty anchor
+paragraph of the head, kept empty in the English (0007, 0013 precedent); head `## BOOK FOUR.`
+**Greek** (C1 rule; owed re-read of the 150-dpi accents): 1108D σχήματα and 1109B σχήματα: our copy at 600 dpi shows the acute on η clearly at
+both sites, and w2 p547/p548 at 600 dpi the same; = TEI. 1104D εἰδέας: ours fills the accents (1-bit), w2 p545 at 600 dpi shows the marks over
+ι and ε as the TEI; w2 sets a point after the word, ours none (nothing changes). 1105A ἔννοιαν, πρόληψιν, 1106C ἔννοιαν, 1110D ἐτυμολογῖαν
+(circumflex on ι as printed, 600 dpi), 1111A σύμβολον (acute on υ, 600 dpi): = TEI. No Greek patch. All kept in Greek; inside an italic lemma
+they stand outside the italic, as the Latin chunk sets them.
+Setting: lemmata italic, indented, each its own paragraph: *Partitionum autem … reliqua videamus.* (1104D–1105B, 0019 ⟦p1⟧), *Partitione autem sic
+utendum est … distare voluerunt.* (1108C–D, 0020 ⟦p3⟧), *Multa etiam ex notatione … intelligi posse.* (1110D–1111B, 0020 ⟦p5⟧). All kept wholly
+italic. Cicero's words quoted inside Boethius's prose (1106A–C the definitions of genus and form, 1106C the definition of notion, 1109D *Partitione
+sic utendum est, ut nullam partem praetermittas*) are ROMAN on the plate and roman in the English. The prooemium to Patricius (1107C–1108C) roman,
+indented. Commentary paragraphs roman, indented.
+
+### PENDING TEI patches (stint 10; the English renders the plate / the construing printing; no marker)
+- **1105B** (0019 ⟦p1⟧ ⟦s14⟧, lemma) *quarentibus iis ad quos id pertinebat* → *quaerentibus*. Our p560 prints *quærentibus* (600 dpi, clear); the
+  TEI's *quarentibus* is the digitization's. English "asked". Proposed patch:
+  `{"col":"1105B","find":"vultis, quarentibus iis","replace":"vultis, quaerentibus iis"}`.
+- **1108A** (0019 ⟦s41⟧) *quibus lucutenta oratio curae est* → *luculenta*. Both printings print *luculenta* (our p561 at 600 dpi, w2 p547); the
+  TEI's *lucutenta* is a non-word of the digitization. English "brilliant speech". Proposed patch:
+  `{"col":"1108A","find":"quibus lucutenta oratio","replace":"quibus luculenta oratio"}`.
+- **1108D** (0020 ⟦p4⟧ ⟦s2⟧) *comprehensibilesque partes hebent* → *habent*. Our p561 prints *hebent* (600 dpi), = TEI; w2 p547 prints *habent*.
+  E11 (the construing printing; a printing difference, no `[sic:]`; stint 9's 1100A *neri* precedent). English "have". Proposed patch:
+  `{"col":"1108D","find":"comprehensibilesque partes hebent","replace":"comprehensibilesque partes habent"}`.
+- **1111A** (0020 ⟦p5⟧ ⟦s7⟧, lemma) *quam in meditullio ullium* → *tullium*. Our p563 opens the line with a space before *ullium* (a dropped sort at
+  the line start), = TEI; w2 p549 prints *meditullio tullium*. *ullium* breaks the parallel the sentence draws (*fini-timo*, *legi-timo*,
+  *aedi-timo* : *medi-tullio*), and Boethius's own commentary at 1112A (read at the corner check: *pars medium significat, tullium vero nihil*)
+  has *tullium*. E11. English "tullium". Proposed patch:
+  `{"col":"1111A","find":"quam in meditullio ullium","replace":"quam in meditullio tullium"}`.
+
+### Markers
+- **1111B, 0020 ⟦p5⟧ ⟦s10⟧ `[cj: *exceptione*; read *acceptione*, "acceptance"]`.** *Nam neque deditionem, neque donationem sine exceptione
+  intelligi posse*: *exce-|ptione* in both printings (our p563, w2 p549), = TEI. A real word whose faithful English ("without exception") does not
+  give the reason the lemma's own clause states (*quoniam non sit receptus*: Mancinus was not received); Boethius's own paraphrase of this lemma
+  (chunk 0021 ⟦s20⟧, 1112: *nec deditio, nec datio, nec donatio, praeter acceptionem videtur posse consistere*) reads *acceptionem*. The author's own
+  text settles it (as 1079B *effecto*), not a modern *Topica*. Faithful English kept, gloss beside it (Pattern 18). For the blind read.
+
+### Printing differences and plate marks (E11; no marker, no patch)
+- **1108D 0020 ⟦p4⟧ ⟦s4⟧** ours *infinitior numerus est, et confusior perspectio minus vitiosum* (= TEI), w2 p547 *numerus est et confusior
+  perspectio, minus vitiosum*. Ours construes; the English puts the comma where the sense falls ("and the inspection more confused, it is less
+  faulty"), as w2 prints it. **1108D ⟦p3⟧ ⟦s6⟧** ours *σχήματα, non fit*, w2 no comma. **1104D** w2 a point after εἰδέας. **1111A** w2 *equa, quae
+  frena*, ours *equa quae*. Nothing changes.
+- Worn sorts, TEI sound: p560 *eit* (est), *Gehus* (Genus), *totnm* (totum); p561 heavily overinked upper right and lower left (legible).
+
+### Sense, as printed (no marker)
+- **0019 ⟦p1⟧ ⟦s3⟧–⟦s4⟧ / ⟦p2⟧ ⟦s15⟧–⟦s16⟧** the argument is about the Latin case forms: *specierum, speciebus, speciei* and *formis, formarum* are
+  kept Latin (italic in the roman prose; in the italic lemma they run in the lemma's italic), as stint 4's *assiduus / as*. *species* the term
+  itself stays "species" and *forma* "form" (§0). ⟦s16⟧ *non arbitratus est negligendum* (neuter after *commoditatem*): no exponent (Pattern 9).
+- **0019 ⟦p1⟧ ⟦s9⟧, ⟦p2⟧ ⟦s28⟧, ⟦s35⟧** *enodationis indigens*, *enodatione ac divisione* "needing unknotting", "unknotting and division": the noun
+  of the definition keeps its image (7781 *enodatis partibus* "unknotted parts"); stint 8's adverb *enodatius* "more lucidly" is not touched.
+- **0019 ⟦p1⟧ ⟦s10⟧, ⟦s38⟧–⟦s39⟧** *jus in legem, morem, aequitatem* "right into law, custom, equity": *jus* "right" (stint 9 *jure* "by right"), kept
+  apart from *lex* "law"; ⟦s39⟧ *juris vocabulo* "to the word right".
+- **0019 ⟦p1⟧ ⟦s14⟧** *cum de littoribus ageretur, omnia publica esse vultis, quaerentibus iis …*: no *quae*, so *omnia publica esse vultis* stands
+  as a clause of its own between commas; rendered as printed, "when shores were being treated, you would have all to be public, used, when those
+  … asked …". *vultis* plural: "you" (the jurists), not thou. *qua fluctus eluderet* "where the wave sported" (⟦s43⟧, ⟦s48⟧ the same).
+- **0019 ⟦s43⟧** *dicebat littus esse quo fluctus eluderet* IS a definition in the ruled form: "said that where the wave sported is a shore"
+  (subject-first, stint 8's 0016 ⟦s79⟧ precedent for definitions in this shape).
+- **0019 ⟦s44⟧–⟦s48⟧** *eludere … lusus*: "to sport … sport", so that the transference Boethius explains (*eludere* from those who move *causa lusus*)
+  stays visible in English. *agitatio* "agitation".
+- **0019 ⟦p2⟧ ⟦s1⟧** *Quoniam definitionum formas in partitionem divisionemque, distribuit nequaquam rerum auditor similitudine turbaretur*: a purpose
+  clause with no *ut* and with *nequaquam* (where *ne quaquam* "lest in any way" is the usual form); the comma after *divisionemque* as printed.
+  Rendered "Since he distributed …, so that the hearer would by no means be troubled". **Polarity-adjacent: for the blind read** (the negative is
+  carried; the sense is the same either way).
+- **0019 ⟦p2⟧ ⟦s3⟧** *partes totius membra conjungunt, species vero genus dividit*: subject and object are not marked by case; taken by the parallel
+  of the second member (object first, *genus* the subject of singular *dividit*): "the members conjoin the parts of the whole, but the genus
+  divides … the species". [1105C] stands between two printed sentences inside one stamp; kept there.
+- **0019 ⟦p2⟧ ⟦s5⟧** *species vero non totius, scilicet universalis rei, id est generis, species esse dicuntur*: no *sed* before *scilicet*; rendered as
+  printed, "species to be species not of the whole, namely of the universal thing, that is, of the genus".
+- **0019 ⟦p2⟧ ⟦s12⟧** *maneat genus quod in partibus totoque contrarium est* "the genus remains, which is the contrary in parts and whole" (the
+  relative refers to the whole state of affairs; literal).
+- **0019 ⟦p2⟧ ⟦s15⟧** *Idcirco, quoniam …* a causal fragment standing as a sentence (the plate's point); rendered as printed.
+- **0019 ⟦p2⟧ ⟦s21⟧** *Idem vero significat haec definitio quod etiam vetus* "signifies the same as the old one too": the identity idiom (stint 3), not
+  the ruled *hoc esse A quod B*. *in eo quod quid est praedicatur* "is predicated in what it is" (stint 4).
+- **0019 ⟦p2⟧ ⟦s29⟧** [1106D] stands between two printed sentences inside one stamp (*fierent. [1106D] At vero Aristoteles*); kept there. *ideas*
+  "ideas" (Plato's word, lower case on the plate).
+- **0019 ⟦p2⟧ ⟦s35⟧** *similium intelligentia est omnis notio* "every notion is an intelligence of similar things" (*intelligentia* "intelligence",
+  ORCHESTRATOR RULING); ⟦s18⟧ *intellectus* "understanding".
+- **0019 ⟦p2⟧ ⟦s36⟧** *deducitur inquirendum* (gerundive, no noun) "is led down … to inquire".
+- **0019 ⟦p2⟧ ⟦s38⟧** *si qua dividentem forma praetereat* "if any form slip past the one dividing" (0020 ⟦p4⟧ ⟦s4⟧ *si qua dividentem pars … praetereat*
+  the same). *vitium vel maximum* "a fault, even the greatest".
+- **0019 ⟦p2⟧ ⟦s47⟧** *quoties habentis rei nomen … a re simili nomen imponitur*: genitive *habentis rei* where a dative is wanted; rendered as printed,
+  "whenever, of a thing having a name, … a name is imposed from the like thing". Logged.
+- **0019 ⟦s50⟧** *tertio volumini* "for the third volume" (stint 6 0013 ⟦s10⟧ "volume").
+- **0020 ⟦p2⟧** prooemium to Patricius: thou (§1). ⟦s1⟧ *Explicare* "unfold" (§0 / stint 3 *explicare*). ⟦s2⟧ *injudicata atque etiam incastigata
+  promuntur* "brought forth unjudged and even uncorrected" (*promere* "bring forth", stint 9). ⟦s3⟧ *voluptarium* "pleasurable"; *quod in tuae
+  praescriptum jucunditatis impenditur* "which is spent on what thy pleasantness has prescribed". ⟦s4⟧ *vereor ne … par esse non possim* "I fear that I
+  may not be able to be equal" (the negative carried: the fear is of failing); *imparato muneri* "to an unprepared office"; *deficientis culpa in
+  adhortantis cedat injuriam* "the fault of the one who fails may pass over into a wrong done to the one who exhorts". ⟦s6⟧ *oblatrantis … invidiae*
+  "of barking envy"; *livor* "spite". ⟦s7⟧ *te amici pudor dignus possit convenire, si displicet* "a fitting shame of a friend may meet thee, if it
+  displeases" (*convenire* + accusative "meet"; obscure in the Latin; literal). *assertor* "defender".
+- **0020 ⟦p2⟧ ⟦s9⟧** *a nota* "from the mark", *ex affectis* "from the things disposed" (§0). ⟦s10⟧ *rectam ordinis viam scilicet insistens* "keeping,
+  that is, to the right way of order".
+- **0020 ⟦p3⟧** lemma: *partiare* (generic) → thou (§1); *in re infinita* "in an infinite thing"; *infinitior* "more infinite" (kept through ⟦p4⟧);
+  *subjungitur absolute* "is subjoined absolutely"; *ornamenta verborum sententiarumque* "the ornaments of words and of thoughts" (see glossary:
+  *sententia* in its rhetorical sense); *quod velimus … interesse* "what we would have the difference to be".
+- **0020 ⟦p4⟧ ⟦s3⟧** *sub intelligentiam cadunt* "fall under the intelligence" (ruling). ⟦s8⟧ *partium natura multiplex saepius obtendit errorem*
+  "the manifold nature of the parts more often spreads error before him" (*obtendere* "spread before"; "him" the partitioner of the clause).
+- **0020 ⟦p4⟧ ⟦s16⟧** *in promptu vero est exemplum partium, quod de tutelis est dictum, magis enim ut genus in formas … tutela divisa est*: "the example
+  of parts which has been said of tutelages is ready to hand, for tutelage has been divided rather as genus into forms": Boethius's point (the
+  tutelage example is really a division) as printed.
+- **0020 ⟦p4⟧ ⟦s18⟧** *quod nescio an quisquam jurisperitiae professor tales tutelae partes ediderit* "and I do not know whether any professor of skill
+  in law has set out such parts" (literal *nescio an*; not resolved to the idiomatic "I rather think someone has"). For the blind read.
+- **0020 ⟦p4⟧ ⟦s19⟧** Merobaudes quotes the lemma as *ut nullam partem praetermittas* (the lemma has *relinquas*): as printed, roman, "that thou pass
+  over no part".
+- **0020 ⟦p4⟧ ⟦s27⟧** *respondebo leviter, Elocutione mutata, figuram quoque mutari*: the capital after the comma as printed; the accusative-infinitive
+  rendered "that, the elocution having been changed, the figure also is changed".
+- **0020 ⟦p4⟧ ⟦s28⟧** *sed ne id quidem rerum ratio permittit* "but not even that does the account of things permit" (*ratio* "account", §0).
+- **0020 ⟦p4⟧ ⟦s37⟧** *ut in ea non queat aliquid sine culpa praeteriri* "that in it something cannot be passed by without fault" (*culpa* "fault", stint
+  6; "something" keeps the scope of the negative clear).
+- **0020 ⟦p4⟧ ⟦s38⟧** *ut … diversa etiam vocabula rebus inter se distantibus viderentur*: no complement for *viderentur*; rendered "diverse words also
+  should be seen for things standing apart among themselves", nothing supplied.
+- **0020 ⟦p5⟧ ⟦s1⟧** *id est verbum ex verbo veriloquium* "that is, word from word, true-speaking". ⟦s3⟧ *quod Latine est nota* "which in Latin is mark".
+- **0020 ⟦p5⟧ ⟦s7⟧–⟦s8⟧** the etymology of *postliminium*: *post*, *liminium*, *limen*, *timum*, *tullium* and the printed ablatives *finitimo, legitimo,
+  aeditimo, meditullio* kept Latin (they are the words being taken apart; in the italic lemma they run in its italic), as stint 4's *assiduus*. *limen*
+  is kept Latin also where the things go out *ex suo tanquam limine* and return *ad idem limen*, so that the etymology stays visible; nothing added.
+  *productionem esse verbi* "is a lengthening of the word".
+- **0020 ⟦p5⟧ ⟦s8⟧** *Scevola autem P. filius* (printed *Scevola*, both printings): **Scaevola** (ORCHESTRATOR RULING, established English form); *P.
+  filius* "the son of P.". [1111B] falls inside the relative clause before *alienata*; kept there ("so that the things which, [1111B] alienated from
+  us, …").
+- **0020 ⟦p5⟧ ⟦s9⟧** *postliminio rediisse, deditum non esse, quoniam non sit receptus* "that he returned by postliminium, that he was not surrendered,
+  since he was not received".
+
+### Glossary additions (stint 10; §0 kept)
+| Latin | English | first / note |
+|---|---|---|
+| *notio; ἔννοια; πρόληψις; cognitio; insitus; ante perceptus; enodatio* | notion (stint 8); ἔννοιαν, πρόληψιν (Greek kept); cognition; inborn; beforehand-perceived; unknotting | 1105A (*cognitio* "cognition", kept apart from *scientia* "knowledge", §0, and *notitia* "notice", stint 9) |
+| *forma; species; εἰδέας; formis, formarum; speciei, specierum, speciebus* | form; species (§0); Greek kept; case forms kept Latin | 1104D lemma |
+| *commoditas (in dicendo); inflexio casuum; asperitas; usurpare* | convenience (in speaking); inflexion of the cases (stint 7 *inflexio*); roughness; to usurp | 1104D–1106A |
+| *membra; caput, humeri, manus, latera, crura, pedes; thorax, venter, surae; oculi, labia, nares, aures; particulae* | members; head, shoulders, hands, sides, legs, feet; chest, belly, calves; eyes, lips, nostrils, ears; particles | 1104D, 1109A (0016 "head, arms, chest, belly, legs and feet") |
+| *jus (alone); lex; mos; aequitas* | right; law; custom; equity (§0) | 1105A |
+| *translatio; eludere; lusus; agitatio; littus; flos aetatis; occasus vitae; adolescentia; senectus* | transference (stint 6); to sport; sport; agitation; shore; flower of age; setting of life; youth (stint 9); old age | 1105A–1108B |
+| *Aquilius; Merobaudes rhetor; Servius noster; Scaevola, P. filius; Mancinus* | Aquilius; Merobaudes the rhetorician; our Servius; Scaevola, the son of P.; Mancinus | 1105A, 1109D, 1111A–B |
+| *ideae; participare; humanitas; rationabilitas / irrationabilitas* | ideas; to participate; humanity; rationability / irrationability (stint 4 *rationabilitas*) | 1106C–D |
+| *ambulabilis; reptibilis; volatilis; natabilis* | walking; creeping; flying; swimming | 1106B |
+| *splendor; ornatus; luculentus; autumare* | splendour; ornament; brilliant; to affirm | 1107B–1108A, 1110C |
+| *infinitus; infinitior; finitus; absolute* | infinite; more infinite; finite; absolutely | 1108C–1110A |
+| *sententia (rhetorical); ornamenta verborum sententiarumque; figurae loquendi / locutionum / sententiarum; σχήματα; figura generalis / universalis* | thought; the ornaments of words and of thoughts; figures of speaking / of locutions / of thoughts; Greek kept; the general / universal figure | 1108D. A THIRD sense of *sententia* beside stint 2's logical "meaning" and stint 8's legal "sentence": here the rhetorical *figurae sententiarum*, "figures of thought" in the standard English of rhetoric |
+| *elocutio; locutio; univocus* | elocution (stint 2); locution; univocal | 1110A–C |
+| *tutela; tutor; gradus consanguinitatis; jus patronatus; jurisdictio urbani praetoris; jurisperitiae professor* | tutelage (§0); tutor (stint 5); degree of consanguinity; right of patronage; jurisdiction of the urban praetor; professor of skill in law | 1108C–1109D |
+| *quaestio de facto / de qualitate facti / de nomine* | (question) about the fact / about the quality of the fact / about the name | 1110A |
+| *notatio; nota; ἐτυμολογῖαν; veriloquium; σύμβολον* | notation; mark (§0); Greek kept; true-speaking; Greek kept | 1110D–1111A |
+| *postliminium; postliminio redire; mulus clitellarius; frena recipere; productio verbi; limen* | postliminium (§0); to return by postliminium; pack-mule; to take the bridle; lengthening of the word; *limen* (Latin, the etymology) | 1111A–B |
+| *deditio; dedere; donatio; exceptio* | surrender; to surrender; gift (stint 9); exception (`[cj:]` *acceptione* "acceptance") | 1111B |
+| *amicitiae contemplatio; munus; assertor; livor; invidia oblatrans; sarcina* | the contemplation of friendship; office; defender; spite; barking envy; burden | 1107C–D |
+
+**placitum sites:** none in 0019–0020 (none in the work, §0; no *placet* either).
+
+### Polarity read (own, stint 10)
+Every *non / nec / neque / nisi / ne / nullus / nihil / nunquam / minime / nequaquam / nescio* (and *sine ullius*) in 0019–0020 checked against the
+English: 0019 ⟦p1⟧ lemma ⟦s3⟧ *non pessime* "not at all badly"; ⟦s4⟧ *Nolim … ne si … quidem*; ⟦s5⟧ *non arbitror*; ⟦s10⟧ *sine ullius praetermissione*;
+⟦s11⟧ *non satis acute*; ⟦s13⟧ *nisi necessario non recedam*; ⟦p2⟧ ⟦s1⟧ *nequaquam* (flagged above); ⟦s2⟧ *nunquam*; ⟦s3⟧ *non suscipiunt*; ⟦s4⟧ *Neque
+… nisi … non habebunt*; ⟦s5⟧ *non totius*; ⟦s6⟧ *minime*; ⟦s7⟧ *non suscipiunt … non est*; ⟦s11⟧ *Nisi … non potest*; ⟦s13⟧ *non erit*; ⟦s15⟧ *non satis*;
+⟦s16⟧ *non arbitratus est … nulla*; ⟦s17⟧ *non potest … nihil*; ⟦s29⟧ *nullas*; ⟦s35⟧ *non sufficit*; ⟦s37⟧ *nullam*; ⟦s40⟧ *non curant*; ⟦s41⟧ *non
+proprietatis … sed*; ⟦s42⟧ *non aliter … quam si*. 0020 ⟦p2⟧ ⟦s1⟧ *non possum*; ⟦s2⟧ *nihil … periculi*; ⟦s4⟧ *vereor ne … non possim* "I fear that I may
+not be able"; ⟦s5⟧ *ne … feras* "lest"; ⟦s10⟧ *non solum … verum*; ⟦p3⟧ lemma *nullam … si ullam*; *non est vitium*; *non fit idem*; ⟦p4⟧ ⟦s5⟧ *non solum
+… verum etiam*; ⟦s6⟧ *nihil*; ⟦s7⟧ *non sit facilis*; ⟦s8⟧ *non erit*; ⟦s13⟧ *non difficulter*; ⟦s16⟧ *non erit*; ⟦s17⟧ *non solet*; ⟦s18⟧ *non quae …
+nescio an* (flagged above); ⟦s19⟧ *nullam*; ⟦s20⟧ *minime*; ⟦s23⟧ *non erit*; ⟦s24⟧ *non ita … sed*; ⟦s25⟧ *Nullae … non possint*; ⟦s27⟧ *non … sed
+potius*; ⟦s28⟧ *ne id quidem*; ⟦s33⟧ *non species*; ⟦s35⟧ *non genus … sed*; ⟦s36⟧ *nihil … vitii*; ⟦s37⟧ *non queat … sine culpa*; ⟦p5⟧ ⟦s2⟧ *non satis
+apti*; ⟦s5⟧ *non dico*; ⟦s7⟧ *nihil … nisi … non plus … quam*; ⟦s9⟧ *non esse … non sit receptus*; ⟦s10⟧ *neque … neque … sine*. All carried; no litotes
+resolved.
+
+### Owed to stint 11
+- **Page split at the boundary:** p563 below 1111B (left column *Post enumerationem partium recto ordine de notatione perpendit …* to the foot, and
+  the whole right column 1112, chunk 0021) is NOT collated; stint 11 collates it (p563 foot already viewed: no notes; corner 1112 read).
+- For the blind read: 0020 ⟦p5⟧ ⟦s10⟧ (`[cj:]` *exceptione*); 0019 ⟦p2⟧ ⟦s1⟧ *distribuit nequaquam … turbaretur* (purpose clause, polarity-adjacent);
+  0019 ⟦p2⟧ ⟦s3⟧ *partes totius membra conjungunt* (subject/object); 0019 ⟦s47⟧ *habentis rei nomen*; 0020 ⟦p2⟧ ⟦s7⟧ *te amici pudor dignus possit
+  convenire*; 0020 ⟦p4⟧ ⟦s18⟧ *nescio an*.

@@ -1,0 +1,61 @@
+{
+ "_note": "Stint-scoped plate-read record, C12j (stint 10) for 7778, 2026-12-19. MERGE INTO data/plate-reads.json under works.7778 (stint 11 writes data/briefs/7778-PLATE-READS-k.json). p559 right column below 1104D (owed from stint 9: the italic lemma 'Partitionum autem et divisionum genus quale esset ... Genus et'), pp. 560 and 561 whole (p561 = upper section 1107A-B / 1108A-B, the full-width LIBER QUARTUS head, lower section 1107C-D / 1108C-D), and p562 whole, and p563 left column down to 1111B '... sine exceptione intelligi posse.' collated against src/latin/7778 chunks 0019-0020 at 300 dpi (600 dpi at every Greek word and at 1105B, 1108A, 1108D/1109A, 1111A); corners read; every foot of page viewed whole. Variant sites and the Greek re-read on the second printing (w2 p545 = 1103/1104, p547 = 1107/1108, p548 = 1109/1110, p549 = 1111/1112, 600 dpi; map (col - 13)/2 holds). p563 below 1111B (left column 'Post enumerationem partium recto ordine ...' and the whole right column 1112) viewed for notes only (none), NOT collated: stint 11 collates it.",
+ "7778": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 15)/2 (confirmed at the corners pp. 559-563)",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf; PDF page = (column - 13)/2 (confirmed at the corners w2 p545 = 1103/1104, p547 = 1107/1108, p548 = 1109/1110, p549 = 1111/1112)",
+  "reads": [
+   {
+    "page": "p559",
+    "from": "1104D",
+    "to": "1104D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1103 / 1104",
+    "found": "owed from stint 9: right column below '... congregantur.': the italic lemma 'Partitionum autem et divisionum genus quale esset, ostendimus, ... commoditatem in dicendo non arbitror negligendam. Genus et' (indented, own paragraph, runs on to p560) collated against chunk 0019 p1; = TEI word for word. GREEK 1104D εἰδέας: ours at 600 dpi fills the accents (1-bit; letters clear); w2 p545 at 600 dpi shows the breathing and accent marks over ι and the accent over ε, = TEI εἰδέας; w2 prints a point/semicolon after it, ours none (printing difference, nothing changes). Foot empty (as stint 9 recorded). No figures"
+   },
+   {
+    "page": "p560",
+    "from": "1105A",
+    "to": "1106D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1105 / 1106 (right corner worn, reads like 1105)",
+    "found": "both columns collated against chunk 0019 (lemma continued to '... reliqua videamus.' 1105B, italic; 'Quoniam definitionum formas' 1105B roman, indented, to 'Ergo com-' at the right-column foot); = TEI except 1105B 'quaerentibus iis ad quos id pertinebat': the plate prints 'quaerentibus' (600 dpi, clear), TEI 'quarentibus' -> PENDING patch (no English effect). GREEK: 1105A ἔννοιαν, πρόληψιν; 1106C ἔννοιαν: = TEI (stint 1). Gutter letters B, C, D (both columns) where the TEI anchors them. Worn sorts, TEI sound: 'eit' (est), 'Gehus' (Genus), 'totnm' (totum). Running head IN TOPICA CICERONIS COMMENTARIA. LIB. III. Foot empty. No figures"
+   },
+   {
+    "page": "p561",
+    "from": "1107A",
+    "to": "1108D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1107 / 1108",
+    "found": "upper section: 1107A-B left ('munitas quaedam ... sed splen-') and 1108A-B right ('doris atque ornatus ... reliqua in posterum differamus.'), double rule, full-width head LIBER QUARTUS., lower section 1107C-D left ('Explicare non possum, mi Patrici ...' to '... sufficienter disseruit') and 1108C-D right ('superiore tractatu.' ... the lemma 'Partitione autem sic utendum est ...' italic, indented, own paragraph, then 'Sensus hujusmodi est.' roman to '... minus vitio-'): stint 1's descent 1108B -> 1107 confirmed as plate reading order; chunk 0020 p1 [1107] is the empty anchor paragraph of the head. Collated against chunks 0019 (s34-s50) and 0020 (p1-p4 s4); = TEI except: 1108A 'quibus luculenta oratio curae est': plate 'luculenta' (600 dpi; w2 p547 the same), TEI 'lucutenta' -> PENDING patch; 1108D 'partes hebent': ours prints 'hebent' (600 dpi), = TEI; w2 p547 prints 'habent' -> PENDING patch toward w2 (E11). Printing differences, ours = TEI: 1108D ours 'est, et confusior perspectio minus vitiosum', w2 'est et confusior perspectio, minus'; 1108D ours 'σχήματα, non fit', w2 no comma. GREEK 1108D σχήματα: ours at 600 dpi acute on η clear; w2 p547 at 600 dpi acute; = TEI. Heavy overinking on the upper right and lower left (legible). Foot empty. No figures"
+   },
+   {
+    "page": "p562",
+    "from": "1109A",
+    "to": "1110D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1109 / 1110",
+    "found": "both columns collated against chunk 0020 (p4 continued to '... viderentur.' 1110D, roman; the lemma 'Multa etiam ex notatione sumuntur ...' italic, indented, own paragraph, from 1110D to the foot); = TEI word for word. Gutter letters A-D where the TEI anchors them. GREEK: 1109B σχήματα (ours 600 dpi acute on η clear; w2 p548 600 dpi acute), 1110D ἐτυμολογῖαν (circumflex on ι as printed, 600 dpi): = TEI. Running head IN TOPICA CICERONIS COMMENTARIA. LIB. IV. Foot empty. No figures"
+   },
+   {
+    "page": "p563",
+    "from": "1111A",
+    "to": "1111B",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1111 / 1112",
+    "found": "left column down to '... sine exceptione intelligi posse.' (end of the lemma, 1111B) collated against chunk 0020 p5; = TEI except 1111A 'quam in meditullio ullium': ours prints the line opening ' ullium' with a space before it (a dropped sort at the line start), = TEI; w2 p549 prints 'meditullio tullium' -> PENDING patch toward w2 (E11; the parallel fini-timum / medi-tullium). 1111B 'sine exce-|ptione' in both printings (= TEI) -> [cj:] (Boethius's own paraphrase 1112 'praeter acceptionem'). 1111A 'Scevola autem P. filius' printed (both printings). GREEK 1111A σύμβολον: acute on υ (600 dpi), = TEI. Gutter letters A, B where the TEI anchors them. Below 1111B (the commentary 'Post enumerationem partium recto ordine ...' and the right column 1112) NOT collated: owed to stint 11. Foot viewed whole: empty. No figures"
+   }
+  ]
+ }
+}
