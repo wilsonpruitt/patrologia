@@ -1,0 +1,59 @@
+{
+ "note": "Corrections to the Corpus Corporum TEI for 7771 (Boethius, In librum De interpretatione editio prima, PL 64.293D-392D), applied by chunk-work.mjs BEFORE the transform. Stint 1 (C11a, Opus, 2026-12-19) read all 52 pages pp. 150-201 of raw/scans/pl064/pl064.pdf at the plate, corners first. PAGE MAP: (col+7)/2 from p150 (293/294) to p170 (333/334); our scan then REPEATS two leaves (p171 = 331/332 again, p172 = 333/334 again); from p173 (335/336) to p201 (391/392) the map is (col+11)/2. SECOND PRINTING raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf: (col+7)/2 at p144 (281/282), p150, p152, p153, p163, p164, p178 (349/350). PARAGRAPHS: the TEI's paragraphs are the plate's on every page (lemma paragraphs in italic, commentary paragraphs indented); none added. FOOT NOTES: none on any page, any layer (checked zero). GREEK: 294D, 309C, 314C (3), 318C, read at 400-600 dpi; all agree with the TEI (294D prints ἑρμενείας in both printings). FIGURES: two woodcuts the TEI lacks (data/plate-figures/7771.tsv f01 p163 320C, f02 p164 321B); every table the plate prints (345B, 345D, 346D, 349D/350D, 354A, 367D/368D, 369A/370A, 369B-C, 370D/371A, 371C/372C, 372D/373A, 373B/374B, 375A, 377A/378A, 390A-B) is carried by the TEI as text. TEI ANCHOR SEQUENCE (pbMonotonic false): the six descents (341A>342A>341B; 346B>345B; 368D>0367; 372C>371C; 374B>0373; 378A>377A) are the plate's two-column reading order around LIBER SECUNDUS (full width mid p176) and around full-width tables: not faults, no patch. Collated word by word in stint 1: cols 293D-301C (pp. 150-154).",
+ "patches": [
+  {
+   "col": "0297B",
+   "find": "res, intellectus,,\nvox littera; rem concipit",
+   "replace": "res, intellectus,\nvox, littera; rem concipit",
+   "why": "E11 (PL 64), punctuation: our scan p152 col 297B prints the list as 'res, intelle-|ctus,, vox littera;' (a doubled comma and none after vox, read at 300 dpi) and the TEI follows it; the second printing (patrologiaecurs12unkngoog p152, corners 297/298; map (col+7)/2) prints 'res, intellectus, vox, littera ;'. Patched toward the sound printing. The neighbouring non-word 'Cum rigitur' is printed so in BOTH printings and is NOT patched (Migne's own: [sic:] in the English)."
+  },
+  {
+   "col": "0301A",
+   "find": "hircum et cervum. Sed nisi aut esse aut non",
+   "replace": "hircum et cervum. Sed nisi ei aut esse aut non",
+   "why": "Digitization fault: our scan p154 col 301A (300 dpi) prints 'Sed nisi ei aut esse aut non | esse addatur'; the TEI drops 'ei'. Patched toward the plate (the same formula 'nisi ei aut esse aut non esse addatur' prints at 301B)."
+  },
+  {
+   "col": "0314D",
+   "find": "hominis. <note>(Ratio enim hominis est speciei definitio.)</note>",
+   "replace": "hominis. (Ratio enim hominis est speciei definitio.)",
+   "why": "Markup fault, no word changed: our scan p160 col 314D prints '( Ratio enim hominis est speciei defi-|nitio.)' inline in the running roman text, in parentheses, exactly as the TEI carries other parentheses as text ('(ut dictum est)' 296B, 298B). Corpus Corporum wrapped it in <note>, which the chunker would turn into a citation note [n:]; it is not a citation and not a foot note. The <note> element is dropped and the parenthesis kept as text (the 11085 precedent: a patch corrects the markup, never the words)."
+  },
+  {
+   "col": "0350D",
+   "find": "habens prae-<LACUNA> \nea quae dicit",
+   "replace": "habens praedicatum,\nea quae dicit",
+   "why": "E11 (PL 64): our scan p180 col 350D prints 'infinitum habens prae-' and then a blank where the next line's first word should be ('[blank] ea quae dicit, omnis homo non justus est', read at 300 dpi: dropped type); the TEI marks the hole with a <LACUNA> element. The second printing (patrologiaecurs12unkngoog p178, corners 349/350) prints 'infinitum habens præ-|dicatum, ea quae dicit' clean. Patched toward the printing that carries the text; the closing </LACUNA> is removed by the next patch."
+  },
+  {
+   "col": "0351A",
+   "find": "aliquem justum esse necesse est.</LACUNA>",
+   "replace": "aliquem justum esse necesse est.",
+   "why": "Closing tag of the <LACUNA> element opened at 350D (previous patch). No word changed."
+  },
+  {
+   "col": "0362B",
+   "find": "<p>\n            <emph>DE ENUNTIATIONIBUS MODORUM, POSSIBILIS, CONTINGENTIS,\nIMPOSSIBILIS, ET NECESSARII.</emph>\n          </p>",
+   "replace": "</div2>\n<div2>\n          <head>DE ENUNTIATIONIBUS MODORUM, POSSIBILIS, CONTINGENTIS,\nIMPOSSIBILIS, ET NECESSARII.</head>",
+   "why": "Markup fault, no word changed: our scan p186 col 362B sets 'DE ENUNTIATIONIBUS MODORUM, POSSIBILIS, CONTINGENTIS, IMPOSSIBILIS, ET NECESSARII.' as a centred small-capital chapter head, the same setting as every other head of the work (DE SIGNIS 296B, DE NOMINE 301C, … QUAE MAGIS APTAE … 383C). The TEI carries it as an emphasised paragraph inside the preceding chapter, and instead opens a chapter (div2) at the word 'Oppositiones', which on the plate is only the centred label of two tables (pp. 189-190, cols 367D/368D and 369A/370A). This patch makes the plate's head a head; the next two move the chapter boundary off the table label. Div balance kept."
+  },
+  {
+   "col": "0368D",
+   "find": "in contrarium disponantur.</p>\n        </div2>\n<p>Oppositiones",
+   "replace": "in contrarium disponantur.</p>\n<p>Oppositiones",
+   "why": "Markup fault (see 0362B): the chapter does not end at the first 'Oppositiones' table (our scan p189 foot, full width under cols 367D/368D): no head is printed there; the text runs on. The </div2> is removed so the modal chapter continues."
+  },
+  {
+   "col": "0369",
+   "find": "<div2>\n          <head>Oppositiones</head>",
+   "replace": "<p>Oppositiones</p>",
+   "why": "Markup fault (see 0362B): 'Oppositiones' at the head of p190 (full width over cols 369A/370A) is the centred label of the second table (Possibile est non esse … / Non possibile est non esse …), set between its two lists exactly as on the first table (p189). The TEI made it a chapter head; restored as the table's label line. Its chapter is the modal one opened at 362B, whose closing </div2> already stands after col. 383C."
+  },
+  {
+   "col": "0372C",
+   "find": "<p>Contraria Necesse est sese. Affirmatio</p>",
+   "replace": "<p>Contraria Necesse est esse. Affirmatio</p>",
+   "why": "Digitization fault: the brace table full width across cols 371C/372C (our scan p191, 300 dpi) prints 'Contraria | Necesse est esse. | Affirmatio' in its last row; the TEI has the non-word 'sese'. Patched toward the plate."
+  }
+ ]
+}
