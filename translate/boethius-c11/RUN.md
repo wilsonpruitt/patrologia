@@ -56,5 +56,5 @@ pp. 150–170 (col+7)/2 · pp. 171–172 our scan REPEATS 169–170 · pp. 173�
   1 crux (361B), 1 Migne [cj:] (325B *hominem esse foedum* → *non esse pulchrum*; both printings read). data/polarity/7771.json.
 - Built locally: /pl/64/in-librum-de-interpretatione-aristotelis-minor/ with DRAFT About (data/work-about.json 7771) + RECENT line. Preflight 13/13.
 - Burn (subagent totals): stints ≈3.86M + fold 0.09M + blind reads 0.64M + fixer 0.12M ≈ 4.7M (est. 5M).
-- ⬜ Wilson: read the DRAFT About → strip DRAFT → rebuild → ONE deploy (OK) → push (OK) → englishState ours (OK).
+- ✅ About approved, DRAFT stripped, deployed dpl_5C8bbgomjH9zhGoujq7bLTUSdW3r, pushed 48b2610b (Wilson: "Approve deploy push"). ⬜ englishState ours: awaiting OK.
 - ⬜ Wilson (tier glossary, later): *secundum placitum* / *ad placitum* "according to / at pleasure" (7771, 7787) vs 7784 "by convention", 7774 "by agreement".
