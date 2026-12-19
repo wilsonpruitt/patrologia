@@ -1,0 +1,51 @@
+{
+ "_note": "Stint-scoped plate-read record, C11n (stint 14, the last) for 7771, 2026-12-19. MERGE INTO data/plate-reads.json under works.7771. Corners read FIRST on every page. Our scan p198 below 386B (commentary Hujus argumenti principium est ... to the foot of 386D: the item stint 13 owed), p199, p200 and p201 collated WORD BY WORD against src/latin/7771 chunks 0033-0034 (depth 'full'). Second printing w2 p195 = 385/386, p196 = 387/388, p197 = 389/390, p198 = 391/392 ((col+5)/2, corners read on all four); every marker site, TEI fault and doubtful reading re-read there (p197 at 600 dpi). Third copy pl64-w3 (first printing) p201 = 389/390 (corners read) for 389A and 390D at 600 dpi. RESULT: checked zero on foot notes (pp. 198-201, every layer, foot of both columns); no Greek, no figure; table 390A-B (four rows in the right column) = TEI; one [cj:] fired (390C); three TEI faults filed as pending patches (389A mulum -> malum E11; 390D opininio -> opinio E11; 390D 'ni non est, opinionon' -> 'non est, opinio non' E11). The work ends at 392D over a full-width double rule at about five-sixths of p201's height; the rest of p201 is blank; C14 begins at the head of p202 (393/394).",
+ "7771": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 11)/2 (p198 = 385/386, p199 = 387/388, p200 = 389/390, p201 = 391/392), read at the corners",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf; p195 = 385/386, p196 = 387/388, p197 = 389/390, p198 = 391/392: PDF page = (column + 5)/2 (corners read on 195-198); third copy raw/scans/pl064-w3/pl64-w3.pdf (first printing) p201 = 389/390, (column + 13)/2",
+  "reads": [
+   {
+    "page": "p198",
+    "from": "0386B",
+    "to": "0386D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "385 / 386",
+    "found": "385/386; no notes (foot of both columns read); right column below the lemma ... Quare etiam fallaciae. (386B): Hujus argumenti principium est ... to the foot (386B-D, ... Ex quibus sunt et generationes falla-) collated word by word against chunk 0033 = TEI; 386C ours 'Infinita erge' / w2 p195 'orgo' (worn sorts, different letters) = TEI 'ergo'; 386C 'est, quod ait' a tail on the t (600 dpi) / w2 none = TEI; 386D w2 'opinionum sumendae' / ours 'opinionem' = TEI"
+   },
+   {
+    "page": "p199",
+    "from": "0387A",
+    "to": "0388D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "387 / 388 (last digit of 387 damaged; sequence confirmed by p198, p200 and w2 p196)",
+    "found": "387/388 (running head AN. MANL. SEV. BOETII); no notes (foot of both columns read); cols 387-388 collated word by word against chunk 0033 = TEI; 387C 'formata est' a worn colon / w2 p196 'est:' = TEI; 388C 'peremptoria est ea, vero quae dicit' (displaced comma) printed so in both printings (crux); worn sorts on ours only (oppo ita, a.tem, s.ilicet, no est, n n esse, acc dentaliter)"
+   },
+   {
+    "page": "p200",
+    "from": "0389A",
+    "to": "0390D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "389 / 390",
+    "found": "389/390; no notes (foot of both columns read); cols 389-390 collated word by word against chunks 0033-0034 = TEI except: 389A lemma 'quoniam mulum est' (600 dpi; also w3 p201 600 dpi) / w2 p197 'malum' (pending patch E11; English 'bad'); 390D 'sic opininio boni' = TEI / w2 'opinio' (pending patch E11); 390D 'bonum | ni non est, opiniouon boni' (also w3 p201) = TEI 'ni non est, opinionon' / w2 'bonum non est, opinio non boni' (pending patch E11). 389A lemma ours and w3 'fore' = TEI / w2 'forte'; 389A 'quam e. quae dicit' worn / w2 'ea' = TEI; 390C ours no stop after 'non est' / w2 and TEI 'est. Sunt'; 390C 'malum esse quod bonum non est' in both printings ([cj:] fired, dropped non); table 390A-B four rows in the right column, band B beside the fourth (TEI empty [0390B] paragraph) = TEI"
+   },
+   {
+    "page": "p201",
+    "from": "0391A",
+    "to": "0392D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "391 / 392",
+    "found": "391/392 (running head AN. MANL. SEV. BOETII); no notes (foot of both columns and the blank space under the rule read: specks only); cols 391-392 collated word by word against chunk 0034 = TEI; the work ends at 392D 'secundae editionis series explicabit.' over a full-width double rule at about five-sixths of the page height, the rest of the page blank (w2 p198: a short single centred rule); C14 begins at the head of p202 (393/394, corners read); w2 'contraria quidem negationi' (391A-B lemma) / ours 'negatio' = TEI"
+   }
+  ]
+ }
+}

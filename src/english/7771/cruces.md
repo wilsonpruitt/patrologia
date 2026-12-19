@@ -1599,3 +1599,148 @@ both be true" (never "neither can be true"); s8 *contraria esse non poterunt* "w
 quod … non tamen contraria … non eo quod* carried; s11 *verae simul esse non possunt* "cannot be true at once"; lemma ⟦p5⟧ *quoniam non
 est bonum … quod non est, neque potest esse … nulla ponenda est, neque … neque … non esse quod est … quod non est … non esse quod est*
 (ten carried, every *quod non est* "what is not" and *non esse* "is not" in place).
+
+## Stint 14 (chunks 0033–0034)
+
+Stint 14 (C11n, Opus, 2026-12-19; the LAST stint): chunks **0033–0034** (cols 386B/C–392D, 3,121 Latin words) translated and
+collated word by word at the plate. **PDF pages read (our scan `pl064.pdf`, (col+11)/2), corners first:** **p198** (385/386)
+collated below 386B (commentary *Hujus argumenti principium est …* to the foot of 386D: the item stint 13 owed); **p199** (387/388;
+the last digit of 387 damaged, the sequence confirmed by p198, p200 and w2 p196; running head *AN. MANL. SEV. BOETII*); **p200**
+(389/390); **p201** (391/392). **Second printing** (`patrologiaecurs12unkngoog.pdf`, (col+5)/2 holds): corners read on w2 p195
+(385/386), p196 (387/388), p197 (389/390), p198 (391/392); every marker site, TEI fault and doubtful reading re-read there (p197 at 600
+dpi). **Third copy** `pl64-w3` (first printing) p201 = 389/390 (corners read; (col+13)/2 holds) for 389A and 390D at 600 dpi. 600 dpi
+on ours for p198 (386C) and p200 (389A, 390D). **Foot notes: checked zero on pp. 198 (below 386B), 199, 200, 201** (every layer, foot
+of both columns; on p201 the space under the rule is blank but for specks). No Greek, no figure. Table: 390A–B (four rows, below).
+
+**THE END OF THE WORK (p201).** *… secundae editionis series explicabit.* closes the right column at 392D about five-sixths of the way
+down p201; the left column (391C–D) runs to the same depth; a **full-width double rule** crosses the page under both columns, and the
+rest of p201 is blank. C14 (*editio secunda*) begins at the head of the NEXT page, p202 (393/394, running head *… EDITIO SECUNDA*),
+under its own title block. Nothing of C14 stands on p201. (w2 p198 sets a short single centred rule instead: a setting difference.)
+
+**Apparatus fired in 0033–0034: 0 `[sic:]` · 1 `[cj:]` · 0 `[var:]` · 0 `[d:]` · 0 `[ed:]` · 0 `[nt:]` (no `[cn:]`).**
+**TEI faults found: 3** (all E11 toward the second printing), filed in `data/briefs/7771-PENDING-TEI-PATCHES.md`.
+
+- **389A "mulum" (owed since stint 1), 0033 ⟦p6⟧ s1 lemma — DECIDED: E11, no marker.** The FIRST printing prints italic *quoniam
+  mulum est quod bonum est* (our scan p200 at 300 and 600 dpi: the second letter an open italic *u*, not the closed bowl of the italic
+  *a* in the same line; the third copy w3 p201 at 600 dpi, a second photograph of the first printing, also *mulum*). The SECOND
+  printing w2 p197 (600 dpi) prints *malum* cleanly. *mulum* ("mule") is a real word that does not construe with the argument (the
+  lemma restates the opinion *quoniam malum est* named at 386B, 388D and 389A, and Boethius glosses it at 389B *malum esse quod bonum
+  est*). Both printings are Migne; the English follows the one that construes, "that what is good is bad"; pending patch toward w2;
+  no `[sic:]` (a printing difference accuses no one), no `[cj:]` (a printed reading exists). Same lemma: ours and w3 *necesse est fore
+  idem ipsum opinari* = TEI, w2 *forte*; both construe, so E11 does not reach it: "it is necessary that the same man himself will
+  opine" (*fore* future).
+- **390C, 0034 ⟦p9⟧ s12 `[cj: *malum esse quod bonum non est*; read *malum non esse quod bonum non est*, "that what is not good is not
+  bad"]`.** Both printings (ours p200, w2 p197 at 600 dpi) *sed nec illa poterit esse contraria huic, quae dicit malum esse quod bonum
+  non est.* s8–s11 have just disposed of the opinion that the not-good is bad; this clause introduces the second candidate, and the
+  reason given (s13, *Possunt enim quaedam non quidem esse bona, non esse tamen mala*), the conclusion (s14, *id quod est non bonum
+  quoniam malum non est*) and the lemma glossed (390A, *At vero nec illa quae est, quoniam non malum*) all name the opinion that the
+  not-good is NOT bad. A dropped negative, the author's own text settling it: literal + `[cj:]` (Wilson's ruling (2), tier brief).
+- **390D, 0034 ⟦p9⟧ s16, TEI fault (E11):** TEI *sic opininio boni*; our scan p200 *opininio* (a non-word), = TEI; w2 p197 *opinio*.
+  English "the opinion"; pending patch; no marker.
+- **390D, 0034 ⟦p9⟧ s17, TEI fault (E11):** TEI *quoniam bonum* / *ni non est, opinionon boni quoniam bonum est;*; our scan p200 and
+  w3 p201 (600 dpi) *bonum* | *ni non est, opiniouon boni* (a stray *ni* opening the line; a fused non-word); w2 p197 *bonum non est,
+  opinio non boni quoniam bonum est;*. English follows w2: "the opinion of the not-good, that it is not good, the opinion of the
+  not-good, that it is good;" (w2's two nominatives kept as printed; the sense is the dative of the next clause, *opinioni*, which no
+  printing gives here). Pending patch; no marker.
+- **0033 ⟦p1⟧ s13 *Ex oppositis vero generationes, quare etiam fallacia opinioni, inquit, de bono …*:** both printings run the
+  re-quoted lemma (*Quare etiam fallaciae*, 386B, plural) into the next clause with the singular *fallacia* and no stop. Rendered as
+  printed, "wherefore also deceit to the opinion, he says, of the good, …, that one alone is to be posited contrary"; crux only.
+- **0033 ⟦p1⟧ s20–s22 *Prima … fallacia est non putare aliquid esse quod est. Secunda putare esse quod non est … Secunda malum esse
+  arbitrari quod bonum est*:** two "second" deceits, both printings; as printed.
+- **0033 ⟦p3⟧ s17 *secundum se veritatis peremptoria est ea, vero quae dicit*:** both printings (ours p199, w2 p196) put the comma
+  after *ea* (sense *est, ea vero quae dicit*). Rendered by the sense ("is destructive of truth according to itself, but that which
+  says"); the displaced comma recorded here, not reproduced (it would strand *vero*), as stint 5 at 332A and stint 11 at 370A.
+- **0033 ⟦p3⟧ s10 *opinionem eam quae putat bonum esse, quod bonum est, secundum se esse*:** the comma after *esse* is printed (both);
+  kept ("which thinks to be good, what is good, is according to itself").
+- **0033 ⟦p3⟧ s1 *tali ratione*** "on such an account" (§0 *ratio* by sense); *proxime* "most nearly"; *propinquius* "more nearly";
+  *mendacior* "more lying" (*mendax* "lying", stint 5); *fallacior* "more deceitful"; *peremptorius* "destructive" (*perimere* "to do
+  away with"); *interimere* "to destroy"; *tollere* "to remove"; *intercipere* "to intercept".
+- **0033 ⟦p6⟧ s2 / ⟦p7⟧ *implicita*** "involved" (as stint 9's *implicitus*).
+- **0034 ⟦p1⟧ s4 *Si quis enim putet hominem hominem esse, vera esse, verum est*:** both printings (ours p200, w2 p197). *vera esse*
+  has no construction (sense: the opinion is true, *vera est*). Rendered word for word, "that it is true, is true"; crux only.
+- **0034 ⟦p2⟧ lemma s9 *ei quae est non bonum quoniam non bonum est, contraria ea quae est non bonum quoniam bonum est*:** both
+  printings (w2 p197 at 600 dpi) print the nominative *non bonum* where the paired formula is *non boni* (s1–s3). Rendered as printed,
+  "that which is, not-good, that it is not good"; crux only.
+- **0034 ⟦p2⟧ lemma s3 *… quaenam est contraria.*** an unmarked question, stop as printed.
+- **0034 ⟦p10⟧ lemma s3 *Nam ejus quae est boni quoniam bonum est, si universaliter sit bonum, eadem est ei quae opinatur, id quod
+  bonum est quoniam bonum est*:** the genitive *ejus* has no construction with *eadem est ei*; rendered literally, crux only.
+- **0034 ⟦p10⟧ s8, ⟦p11⟧ s10–s11 *nullum / nullus*; *non omne / non omnis*:** the neuter (of *bonum*) and the masculine (of *homo*)
+  have one English word each unless kept apart: "none / no one", "not every / not every one"; s11 *Nullus illi … opponit* "No one … he
+  opposes". 
+- **0034 tables (390A–B, ⟦p4⟧–⟦p8⟧):** four rows set IN THE RIGHT COLUMN (not full width), one row per line, each with a stop (both printings); the band letter B in the gutter beside the fourth row, the TEI's empty ⟦p7⟧ `[0390B]`, mirrored. Rows
+  rendered "True of the good that it is good." etc. (*Vera / Falsa* "True / False", the opinion understood, not supplied).
+- **Examples, 0033–0034 (a convention for C14):** *opinio boni quoniam bonum est* "the opinion of the good, that it is good"; *non boni
+  quoniam non bonum est* "of the not-good, that it is not good" (the subject term *non bonum* hyphenated as the infinite name, stint 7;
+  the predicate *non bonum est* / *bonum non est* "is not good", a negation; Boethius treats the two orders as one, 390A–B); *quod non
+  bonum est* in a *quod* clause "what is not good"; *omne bonum bonum est* "every good is good", *nullum bonum bonum est* "no good is
+  good", *omne bonum malum est* "every good is bad"; *quidquid bonum est bonum non est* "whatever is good is not good". The *hoc esse A
+  quod B* ruling governs *putat bonum esse quod bonum est* "thinks that what is good is good" throughout.
+- **Glossary held:** *colligere* "to infer" (0034 ⟦p13⟧ s1 *illud quoque colligit, quod …* and s2 *per syllogismum colligit*: both
+  draw a conclusion); *in praedicamentis* "in the *Categories*" (0034 ⟦p13⟧ s6, the book: stint 13's ruling); *contingere* modal "to be
+  possible" in the lemma ⟦p12⟧ (*non contingit esse contrariam*, *contingit verum dicere*, *non contingit eidem inesse*) and in s6, s8
+  repeating it; non-modal "to happen" at 0034 ⟦p2⟧ s7 (*Quare contingit simul esse veras*, as stint 11's lemma *contingit enim esse
+  veras utrasque*), ⟦p11⟧ s8 (*quidquid contingit in anima*) and ⟦p13⟧ s1 (*ut … contingat*). *nota* "mark" (0034 ⟦p10⟧ s7, ⟦p11⟧ s8);
+  *passiones animae* "the passions of the soul"; *convertitur* "it is converted"; *angulares* "angular"; *contrarie* "contrarily".
+  *potestas, potentia, casus, praedicere, placitum, subalternus, liberum arbitrium* do not occur. *praedicari* "to be predicated".
+- **Anchors:** 0033 ⟦p1⟧ s22 "to be bad [0387B] what is good"; ⟦p2⟧ s2 "but more [0387C] in each one"; ⟦p3⟧ s4 "truer [0387D] is";
+  s7 "according to itself [0388A]," (Latin *secundum se [0388A] est*); s12 "the nature [0388B] of the good itself" (Latin *ipsius boni
+  [0388B] naturam*); s16 "nearer [0388C] is"; ⟦p8⟧ "the true [0389C] one"; 0034 ⟦p9⟧ s7 "not [0390C] good"; s13 "neither bad [0390D]
+  nor good"; ⟦p10⟧ s8 "contrary [0391B] indeed"; ⟦p11⟧ s9 "in utterances [0391D]"; s10 "every good is good [0392A]" (Latin *bonum
+  [0392A] est*); ⟦p13⟧ s9 "true at once [0392D]" (Latin *simul [0392D] esse*). Order unchanged throughout.
+
+**Terms §0 lacks (used here; propose for the glossary):** *confessus* "admitted" (*pro confesso*); *probatus* "proved"; *honestus*
+"honourable"; *utilis / inutilis* "useful / useless"; *utilitas* "usefulness"; *expetendus* "to be sought"; *turpis; turpitudo* "base;
+baseness"; *quantitas* "quantity" (as stint 7); *rejicere* "to reject"; *sumere* "to take up"; *fallacia* "deceit" (as stint 13);
+*fallax* comparative *fallacior* "more deceitful"; *generatio* "generation" (as stints 12–13); *oriri* "to arise"; *dulcis; durus;
+liquidus; calidus* "sweet; hard; liquid; hot"; *qualitas* "quality"; *accidentaliter* "accidentally"; *naturalius* "more naturally";
+*proxime / propinquius / propior* "most nearly / more nearly / nearer"; *verior / verius* "truer"; *mendacior* "more lying";
+*persubtilis* "very subtle"; *subnectere* "to subjoin"; *intercipere* "to intercept"; *interimere* "to destroy"; *auferre* "to take away"
+(as stint 12); *tollere* "to remove"; *peremptorius* "destructive"; *consistere* "to consist" (*secundum se consistentis* "of a thing
+consisting according to itself"); *distare* "to stand apart"; *cogitare* "to think" (as stint 12); *implicitus* "involved" (as stint 9);
+*duplex / simplex* "twofold / simple"; *vestigare* "to track"; *proportio* "proportion"; *similitudo* "likeness" (§0); *disponere* "to
+dispose" (as stint 10); *exsequi* "to set out" (as stint 10); *Aristotelicus* "Aristotelian"; *arbor; ramus; defringere; laedere* "tree;
+branch; to break off; to harm"; *commemorare* "to recall"; *constitutus* "constituted"; *redire* "to return"; *universalitas*
+"universality" (as stint 4); *edocere* "to teach"; *pati* "to suffer" (§0; *natura non patitur* "nature does not suffer"); *permittere*
+"to permit"; *convertere* "to convert"; *suspicari* "to suspect" (as stint 13); *exprimere* "to express"; *brevitas expositionis* "the
+brevity of the exposition"; *tractatus* "treatment"; *altior* "loftier"; *series* "series" (as stint 11); *explicare* "to unfold" (as
+stint 12); *secunda editio* "the second edition" (§1.8).
+
+**Differences between the printings and copies, 386B–392D (no action unless stated):** 389A lemma ours and w3 *mulum* / w2 *malum*
+(pending patch, E11); 389A lemma ours and w3 *fore* = TEI / w2 *forte*; 389A ours *quam e· quæ dicit* (worn sort, 600 dpi) / w2 *ea* =
+TEI; 390C ours *bonum non est Sunt* (no stop) / w2 *non est. Sunt* = TEI; 390D ours *opininio* = TEI / w2 *opinio* (pending patch);
+390D ours and w3 *ni non est, opiniouon* / w2 *non est, opinio non* (pending patch); 386D ours *opinionem sumendæ* = TEI / w2 *opinionum
+sumendæ*; 386C ours *Infinita erge* / w2 *Infinita orgo* (a worn sort in each, different letters) = TEI *ergo*; 387C ours *formata
+est ·* (a worn colon) / w2 *formata est:* = TEI; 390C w2 *pona* / ours *bona* = TEI; 391A–B lemma w2 *contraria quidem negationi* /
+ours *negatio* = TEI; p201 the double rule full width on ours, a short single rule on w2. Specks, no mark (= TEI): 386C *est, quod ait*
+(a tail on the *t*, 600 dpi), 388C a dot before the lemma *Falsus*. Worn sorts on ours only (TEI follows the sound reading): 387A
+*oppo ita*, 387C *a·tem*, *s·ilicet*, 388A *no est*, 388B *n n esse*, *acc dentaliter*, 390B *fals·r*, 391C *b·num*. The two printings
+set 386–392 with nearly the same line breaks.
+
+**Polarity read (0033–0034), every *non, nec, neque, nullus, nihil, nunquam, nisi, minime, nusquam, ne, nequeunt* counted paragraph by
+paragraph against the English (*not, no, never, neither, nor, nothing, none, cannot, nowhere, except*), the `[cj:]` text excluded:
+Latin and English agree in all 8 paragraphs of 0033 and in 12 of 13 of 0034** (0033: 46/46, 3/3, 17/17, 0/0, 3/3, 1/1, 5/5, 3/3); the
+one difference is 0034 ⟦p9⟧ s17, where the plate's fused *opinionon* hides the *non* that the English (following w2 *opinio non*)
+carries. All carried. 0033 ⟦p1⟧ s1 *non possint esse contraria* "cannot be contraries"; s5 *multa non esse, quae sunt* "many things
+not to be … which are"; *honestum non est … utile non est … expetendum non est*; s8 *nec ea … nec ea … non esse* "neither those … nor
+those … not to be"; s9 *nulla ponenda est, neque … neque … non esse … non est … non est*; s11 *ad nullam … opinionem* "for no opinion";
+s15–s16 *non fit … nec … nec … sed ex non albo … neque … nec … nec … nisi … non dulci*; s20 *non putare* "not to think"; s26 *non illud
+quod est malum esse* "not that which is, to be bad"; ⟦p3⟧ s1–s18 every *non malum / non esse malum / non esse bonum* in place
+(*aufert non malum* "takes away not-bad"); ⟦p5⟧ s7 *nullum bonum bonum est* "no good is good"; ⟦p7⟧ s2 *aliter non potest, nisi …
+non esse bonum* "it cannot … otherwise, except … not good"; ⟦p8⟧ lemma *aut nusquam, quibus vero non est contrarium … non putat*.
+0034 ⟦p1⟧ s2 *ne hic quidem* "not even here"; s3 *contrarium non habent*; s5 *nullus dixerit* "no one would say", *non esse hominem*;
+s6 *non contrarii affirmationis, sed negationis*; ⟦p2⟧ lemma *Non enim ea … nunquam autem vera verae … nec illa … non malum* (all);
+⟦p9⟧ s8 *sed non est contraria*; s11 *contrariae non sunt*; s12 *nequeunt … nunquam … nec illa* (and the `[cj:]`); s13 *non … bona,
+non … mala, … nullius utilitatis … nihil laedat, neque malum neque bonum* (six); s15 *nec hae*; ⟦p10⟧ lemma *nihil interest, nec si*
+"it matters nothing, not even if"; *nihil horum* "nothing of those"; *non omne, aut non omnis* "not every, or not every one"; ⟦p11⟧
+*nihil differt* ×3 "differs nothing"; *non universaliter*; *nullum bonum bonum esse* "no good to be good"; *bonum non est* ×2; ⟦p12⟧
+lemma *non contingit … nec … nec … non contingit*; ⟦p13⟧ s1 *nec … nec … non solum … neque enim* "neither … nor … not only … for
+neither"; s4 *inesse non possunt … non patitur … inesse non possunt*; s5 *nulla naturae ratione* "by no reason of nature"; s6 *nec fieri
+potest … non contineantur* "nor can it come about … are not contained"; *aliquid bonum non esse* "that something is not good"; s7
+*bona non sint … bona … non est*; s8 *non contingit*; s9 *inesse non possunt … esse non possunt … nec … possunt*; s10 *Non igitur fieri
+potest* "It cannot therefore come about".
+
+## Stint 14: whole-work verify fixes
+
+`node scripts/verify-english.mjs 7771` run over all 35 chunks after 0033–0034 were written: **`verify OK: 35 chunks, columns/notes/
+sections aligned, no duplicate paragraphs`**, no warnings printed. The pre-stint run failed only on the two missing chunks (0033, 0034).
+**No fix to any earlier chunk was needed; none was made.**
