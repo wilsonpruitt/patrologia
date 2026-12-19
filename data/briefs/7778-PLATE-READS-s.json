@@ -1,0 +1,51 @@
+{
+ "_note": "Stint-scoped plate-read record, C12s (stint 19, the last) for 7778, 2026-12-19. MERGE INTO data/plate-reads.json under works.7778. pp. 591, 592, 593 whole and p594 top section (1173A left / 1174A right, down to 'non debita accedere.' above the double rule and 7781's title block) against src/latin/7778 chunks 0040-0041 at 300 dpi (600 dpi on p591 at 1168B, on p592 for the Greek and the asterisk note, on p593 at 1172C and for the Greek, on p594 at 1173A and 1174A); corners read; every foot of page viewed whole. Variant sites re-read on the second printing (w2 p577 = 1167/1168, p579 = 1171/1172, p580 = 1173/1174; map (col - 13)/2 holds) and on the third copy of the first printing (w3 p592 = 1171/1172, p593 = 1173/1174; map (col + 13)/2 holds).",
+ "7778": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 15)/2 (confirmed at the corners pp. 591-594)",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf; PDF page = (column - 13)/2 (confirmed w2 p577 = 1167/1168, p579 = 1171/1172, p580 = 1173/1174); third copy raw/scans/pl064-w3/pl64-w3.pdf, PDF page = (column + 13)/2 (confirmed w3 p592 = 1171/1172, p593 = 1173/1174)",
+  "reads": [
+   {
+    "page": "p591",
+    "from": "1167A",
+    "to": "1168D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1167 / 1168 (right corner worn, '1:68'); running head AN. MANL. SEV. BOETII",
+    "found": "Both columns = TEI word for word except 1168B lemma 'jure damnatus est  Huic simile' set with a space and no point before the capital (ours at 600 dpi; w2 p577 'damnatus est.Huic'): PENDING punctuation patch (E11, class of 1139B/1157B). Lemma 'Persona autem non qualiscunque ... veritas vix potest.' (1167D-1168B) italic, indented, its own paragraph; commentary 'Quoniam locum artis expertem ...' (1168B) roman, indented. Worn sorts, TEI sound ('qual t.te', 'not tia', 'mu aretur', 'absump is', 'diriqunt', 'ex -affectis'). Column marks A-D as the TEI anchors. Foot empty; no figures, no Greek."
+   },
+   {
+    "page": "p592",
+    "from": "1169A",
+    "to": "1170D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1169 / 1170; running head IN TOPICA CICERONIS COMMENTARIA. LIB VI.",
+    "found": "= TEI word for word. 1169D 'Hinc dicit Cicero : Talis etiam fortuitarum rerum concursio est *.' (roman, the asterisk after est, then the point) and the foot note under the left column, full width: '* Finis hujus sexti desideratur et totus septimus, quo sequens Ciceronis textus exponebatur.' (roman; worn sorts 'Fiuis', 'seuuens', 'expenebatur') = the [cn: *] already injected; English [nt:] placed at 0040 s28. Then 'Hujus etiam generis est fama vulgi ...' italic, indented, a new paragraph, running through the right column (Cicero's text, one paragraph to 1174A). Greek at 600 dpi = TEI: 1170B ὑπόθεσιν, θέσιν; 1170D ὑπογραφήν (upright Greek inside the italic). 1170A 'quorumque viam constantem' as TEI. Column marks A-D as the TEI anchors. No figures."
+   },
+   {
+    "page": "p593",
+    "from": "1171A",
+    "to": "1172D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1171 / 1172; running head AN. MANL. SEV. BOETII",
+    "found": "Both columns italic (Cicero's text), = TEI word for word except 1172C 'de ut litate' (a blank where the i stands, a dropped sort; ours at 600 dpi and w3 p592 alike = TEI; w2 p579 'utilitate'): PENDING patch (E11). 1171B 'de eodem et alio. ut si' the comma worn to a dot (w2 p579 and TEI a comma). 1171A 'Simplicium tria genera sunt, expetendo fugiendoque' (no de) = TEI, w2 the same. Greek at 600 dpi = TEI: 1172B στάσις; 1172C κρινόμενον. Worn sorts ('Cæs r', 'h:bentur', 'q..o', 'honestas,'' stray mark). Column marks A-D as the TEI anchors. Foot empty; no figures."
+   },
+   {
+    "page": "p594",
+    "from": "1173A",
+    "to": "1174A",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "1173 / 1174; running head DE DIFFERENTIIS TOPICIS. LIB. I.",
+    "found": "Top section only is 7778 (both columns, italic) to 'non debita accedere.' over a double rule; below it 7781's title block AN. MANL. SEV. BOETII / DE DIFFERENTIIS TOPICIS / LIBRI QUATUOR. / LIBER PRIMUS. (not ours). = TEI except 1174A 'plura quum a te desiderata' (ours at 600 dpi and w3 p593 'quum'; w2 p580 'quam' = TEI): a press variant, TEI follows w2; logged for the orchestrator (first-printing base-text ruling vs a reading that does not construe). Worn sorts, TEI sound ('Hotum' = Horum, 'ccncedant', 'od.um', 'vendiderint.,' stray point, 'legere,-cum'). Foot (below 7781's text) not ours; viewed, no note keyed to 7778. No figures, no Greek in our section."
+   }
+  ]
+ }
+}
