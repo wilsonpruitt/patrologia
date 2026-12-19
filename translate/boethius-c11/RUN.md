@@ -19,6 +19,7 @@ pp. 150–170 (col+7)/2 · pp. 171–172 our scan REPEATS 169–170 · pp. 173�
 | 10 | 0025–0026 (362C–368C) | 2,950 | cj 366D *deesse* (→ *de esse*, both printings) | 0 notes pp.186–189; p186 owed item collated; 3 pending patches (366D *quaed m*→*quaedam* E11; 366C–D stop after *subjectum est* E11; 368A *barum*→*harum*); modal-formula example convention (*possibile est (non) esse* "it is possible (not) to be"; *contingere esse* "to be contingent to be"); cruces 363D *albus non homo*, 366A *non esse impossibile est*, 367C *nec … nunquam*; 5 printing differences, no action; p189 below 368C owed to 0027 |
 | 11 | 0027–0028 (368C/D–375D) | 3,141 | cj 369D *ut sit* (→ *ut non sit*; first-printing copies only, w2 lacks the leaf); cj 374B *hoc necesse est non esse* (→ *esse*, both printings) | 0 notes pp.189–193; p189 owed item collated; 8 tables carried as TEI text, reading order at the three descents (368D→0367, 372C→371C, 374B→0373) = plate; ⚠ w2 has NO 369/370 leaf and runs (col+5)/2 from 371 (p188 = 371/372); 369–370 re-read on w3 p191 ((col+13)/2); 4 pending patches (371B *contrad ctoriae* E11; 372A *ejus-quae*; 371D/372C stop→comma E11; 373D *eum*→*cum* E11); 370D *impossibilia* crux (damaged sort, no patch); modal-table convention (finite *contingit esse* "it is contingent to be"); p193 below 375D owed to 0029 |
 | 12 | 0029–0030 (375D–382B) | 3,097 | cj 379D *et non* (lemma's *et non calefacere* cut off; the printed *non* makes rational powers NOT capable of opposites; both printings) | 0 notes pp.193–196; p193 owed item collated; *potestas* "power" / *potentia* "potency" held at 380B and 381B (crux: readable and true as ruled, no alternative proposed); table 377A/378A carried as TEI text, descent 378A→377A = plate; w2 (col+5)/2 confirmed p190–193; 2 pending patches (377D lemma comma where both printings print a point; 382A mark before *eique* E11); ~14 printing differences, no action; p196 below 382B owed to 0031 |
+| 13 | 0031–0032 (382B/C–386B) | 1,794 | none | 0 notes pp.196–198; p196 owed item collated; head *QUAE MAGIS APTAE …* (383C) = plate; w2 (col+5)/2 confirmed p193–195; 1 pending patch (384D stop after *monstravit* E11); *in praedicamentis* "in the *Categories*" (book title, as *Resolutories*); ~10 printing differences, no action; p198 below 386B owed to 0033 |
 
 ## Orchestrator rulings
 - 2026-12-19 *potestas* = "power", *potentia* = "potency" (as 7773): 0030 contrasts them. 330D fixed in 0013. 7774 *potestas* "potency" left as shipped.
@@ -34,7 +35,8 @@ pp. 150–170 (col+7)/2 · pp. 171–172 our scan REPEATS 169–170 · pp. 173�
 - ~~p186 below 362B: collate with chunk 0025~~ done, stint 10.
 - ~~p189 below 368C: collate with chunk 0027~~ done, stint 11.
 - ~~p193 below 375D and col. 376: collate with chunk 0029~~ done, stint 12.
-- p196 below 382B (commentary *Principium, inquit …*, 382C–D): collate with chunk 0031 (read for notes by stint 12: zero). Second printing: w2 p193 = 381/382, p194 = 383/384 expected at (col+5)/2: calibrate at the corners.
+- ~~p196 below 382B: collate with chunk 0031~~ done, stint 13.
+- p198 below 386B (commentary *Hujus argumenti principium est …*, 386B–D): collate with chunk 0033 (read for notes by stint 13: zero). Second printing: w2 p195 = 385/386, (col+5)/2 confirmed through p195; calibrate p196–198 at the corners.
 - 389A "mulum": check the second printing.
 
 ## Chunk table (Latin words, columns), from stint 1

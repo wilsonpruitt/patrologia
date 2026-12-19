@@ -1,0 +1,41 @@
+{
+ "_note": "Stint-scoped plate-read record, C11m (stint 13) for 7771, 2026-12-19. MERGE INTO data/plate-reads.json under works.7771. Corners read FIRST on every page. Our scan p196 below 382B (commentary Principium, inquit ..., 382C-D: the item stint 12 owed), p197, and p198 down the right column to the end of the lemma ... Quare etiam fallaciae. (386B) collated WORD BY WORD against src/latin/7771 chunks 0031-0032 (depth 'full'); p198 below that (386B Hujus argumenti principium est ... to the foot of 386D) read for notes only and owed to chunk 0033. Second printing w2 p193 = 381/382, p194 = 383/384, p195 = 385/386 ((col+5)/2, corners read on all three); every TEI fault and doubtful reading re-read there. 600 dpi on ours for p196 and p198 where a point/comma or letter was in doubt. RESULT: checked zero on foot notes (pp. 196-198, every layer, foot of both columns); no Greek, no figure, no table; no marker fired; one TEI fault filed as a pending patch (384D missing stop after 'monstravit', E11 toward w2).",
+ "7771": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 11)/2 (p196 = 381/382, p197 = 383/384, p198 = 385/386), read at the corners",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf; p193 = 381/382, p194 = 383/384, p195 = 385/386: PDF page = (column + 5)/2 (corners read on 193-195)",
+  "reads": [
+   {
+    "page": "p196",
+    "from": "0382B",
+    "to": "0382D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "381 / 382 (first digit of 381 and last digit of 382 damaged; sequence confirmed by p197 and w2 p193)",
+    "found": "381/382; no notes (foot of both columns read); right column below the lemma Et est quidem fortasse ... (382B): Principium, inquit ... to the foot (382C-D, lemma Manifestum est autem ..., Patet, inquit ... Quocirca si quae) collated word by word against chunk 0031 = TEI; 382C 'quæ. harum' a low round mark on ours (600 dpi) / w2 p193 'quæ harum' = TEI, no action; 382C 'ex bis' (worn h, 600 dpi) / w2 'his' = TEI"
+   },
+   {
+    "page": "p197",
+    "from": "0383A",
+    "to": "0384D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "383 / 384",
+    "found": "383/384 (running head AN. MANL. SEV. BOETII); no notes (foot of both columns read); head QUÆ MAGIS APTÆ ENUNTIATIONES CONTRARIÆ DICANTUR. at 383C in small capitals (both printings) = TEI; cols 383-384 collated word by word against chunks 0031-0032 = TEI except 384D 'nigrum esse monstravit' at a line end with no mark, capital 'Potest' following = TEI / w2 p194 'monstravit.' (pending patch, E11; the English carries the stop); w2 p194 lemma 'qua sunt', 'esse habere', 'ea que', 'De quare', 'meditate' are w2's own / ours = TEI"
+   },
+   {
+    "page": "p198",
+    "from": "0385A",
+    "to": "0386B",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "385 / 386",
+    "found": "385/386; no notes (foot of both columns read); col. 385 and col. 386 down to the end of the lemma Si ergo boni ... Quare etiam fallaciae. (386B) collated word by word against chunk 0032 = TEI; 600 dpi: 385B 'affirma-|tio,' 385C 'boni,' 386A 'subjecto,' commas (= TEI); 386A lemma 'alia vero•' a round mark, not decidable / w2 p195 'vero,' = TEI, no action; w2 'tracta', 'falsem' / ours 'tractat', 'falsam' = TEI; 386B Hujus argumenti principium est ... to the foot of 386D read for notes only, owed to chunk 0033"
+   }
+  ]
+ }
+}

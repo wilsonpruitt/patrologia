@@ -1471,3 +1471,131 @@ calidus*; s13 *Nusquam … nisi* "nowhere … except"; *mutari moverique non pos
 neque movetur … ut non habere non possit*; s21 *nunquam possit non esse … nunquam esse non potest* (crux above); s22 *nullo modo
 praedicatur* "is in no manner predicated"; s30 *non omnis significatio* "not every signification", *nulla ratione* "on no account";
 s31 *non modo … sed etiam* "not only … but also"; ⟦p4⟧ lemma *quod non necessarium est … vel non esse*.
+
+## Stint 13 (chunks 0031–0032)
+
+Stint 13 (C11m, Opus, 2026-12-19): chunks **0031–0032** (cols 382B/C–386B, 1,794 Latin words) translated and collated word by word
+at the plate. **PDF pages read (our scan `pl064.pdf`, (col+11)/2), corners first:** **p196** (381/382; the first digit of 381 and the
+last of 382 damaged, as stint 12 recorded) collated below 382B (commentary *Principium, inquit …*, 382C–D, the lemma *Manifestum est
+autem …* and *Patet, inquit …* to the foot: the item stint 12 owed); **p197** (383/384; running head *AN. MANL. SEV. BOETII*);
+**p198** (385/386), collated down the right column to the end of the lemma *… Quare etiam fallaciae.* (386B). The rest of p198 (386B
+*Hujus argumenti principium est …* to the foot of 386D) read for notes only and owed to 0033. **Second printing**
+(`patrologiaecurs12unkngoog.pdf`, (col+5)/2 holds): corners read on w2 p193 (381/382), p194 (383/384), p195 (385/386); every TEI fault
+and doubtful reading re-read there. 600 dpi on ours for p196 (382C) and p198 (385B, 385C, 386A). **Foot notes: checked zero on pp. 196
+(below 382B), 197, 198** (every layer, foot of both columns; w2 pp. 193–195 also show none). No Greek, no figure, no table in the range.
+The head *QUÆ MAGIS APTÆ ENUNTIATIONES CONTRARIÆ DICANTUR.* is printed at 383C, left column, in small capitals (both printings) = TEI.
+
+**Apparatus fired in 0031–0032: 0 `[sic:]` · 0 `[cj:]` · 0 `[var:]` · 0 `[d:]` · 0 `[ed:]` · 0 `[nt:]` (no `[cn:]`).**
+**TEI faults found: 1** (punctuation, E11), filed in `data/briefs/7771-PENDING-TEI-PATCHES.md`.
+
+- **384D, 0032 ⟦p2⟧ s16, TEI fault (E11, punctuation):** TEI *nigrum esse monstravit Potest enim esse et rubrum* (no stop, one stamped
+  sentence); our scan p197 sets *monstravit* at a line end with no mark (capital *Potest* on the next line), w2 p194 *monstravit.* The
+  English carries the stop inside s16 ("he has not for that reason shown it to be black. For it can also be red."); pending patch; no
+  marker (the class of 344A, 356B, 366C–D).
+- **382B–C, 0031 ⟦p1⟧ s1–s2 *Principium, inquit, est fortasse harum propositionum consequentias inveniendi. Si quis primo in loco …*:**
+  both printings put the full stop after *inveniendi*. *est* is taken as existential ("There is perhaps, he says, a principle of finding
+  …"), the reading under which the stop stands; the *Si quis … ponat* clause of s2 then has no apodosis of its own (the sentence runs
+  on through *naturaliter enim … nam si …* to *recte … sumemus*). Anacoluthon kept; crux only.
+- **0031 ⟦p1⟧ s4 *velut in natura ipsa praecedentes subsequuntur*:** accusative *praecedentes* with *esse necessarium et non
+  necessarium*: "follow after to be necessary and not necessary, as things preceding in nature itself". Word order of the modal terms
+  as stint 10's convention (*esse necessarium* "to be necessary").
+- **0031 ⟦p1⟧ s5:** the re-quoted lemma (382B) rendered as stint 12 rendered it (0030 ⟦p4⟧ s2: "And it behoves to consider the others
+  as the consequents of these"), Boethius's *id est* gloss set inside it. s2 *quae harum propositionum consequentia sit* "what the
+  consequence of these propositions is"; s1, s3 *consequentias inveniendi* "of finding the consequences" (§0 *consequentia*).
+- **0031 ⟦p2⟧ lemma s2 *et quae actu sunt, potestate priora sunt*:** *potestate* is an ablative of comparison, as Boethius's gloss
+  shows (⟦p3⟧ s3 *his quae sunt potestate priora sunt*): "the things also which are in act are prior to power".
+- **383A, 0031 ⟦p3⟧ s5 *non eas quas in praedicamentis primas esse monstravit*:** Aristotle's book, rendered "in the *Categories*"
+  (title italic, as stint 7's *in resolutoriis* "in the *Resolutories*"). §0 *praedicamentum* "category" is held for the term; the
+  book's English title happens to be the same word.
+- **0031 ⟦p3⟧ s4 *a potestate vero quae praeter actum solet esse, relinquitur*** "but it is left behind by the power which is wont to
+  be without act" (*praeter* "without", stint 9).
+- **0031 ⟦p3⟧ s8 *Ars vero ipsa actum cogitatione praecipit*** "art itself anticipates the act in thought" (*praecipere*, to take
+  beforehand; not "to command").
+- **0031 ⟦p3⟧ s9 *ut numerus infinitus quidem est, quod cum semper in infinitum possis augere, sed actu infinitus non est*:** both
+  printings; the *cum* clause has no main clause before *sed*. Rendered as printed, "in that since thou canst always increase it into
+  the infinite, but in act it is not infinite"; crux only. Pattern 17 "thou" (*possis, sumpseris, dicas*).
+- **0032 head *QUAE MAGIS APTAE ENUNTIATIONES CONTRARIAE DICANTUR.*** "WHICH ENUNCIATIONS, AS MORE APT, ARE CALLED CONTRARY." (*aptae*
+  kept as an adjective on *enuntiationes*).
+- **0032 ⟦p1⟧ lemma s1 *ut quae dicit omnis, homo justus est*:** the comma after *omnis* is printed in both printings: kept ("as that
+  which says every, man is just"). s2 *Quaenam harum contraria est.* an unmarked question, stop as printed. s3 holds two printed
+  sentences across `[0383D]` (*sese habere. [0383D] Quod si …*): one stamp, as printed.
+- **0032 ⟦p2⟧ s9 *considerandum est cui opinioni falsae opinio vera sit contraria*:** the paraphrase inverts the lemma's *quae opinio
+  falsa opinioni verae contraria sit* (⟦p1⟧ s4) (both printings). It construes and asserts nothing false: rendered as printed ("to which
+  false opinion the true opinion is contrary"); crux only.
+- **0032 ⟦p2⟧ s6 *Quod autem dicit, quod si neque illic contrarii opinatio contraria est.*** a sentence with no main verb between
+  stops, kept (Pattern 8): "But as to what he says, but if neither there is the opining of the contrary contrary." Likewise s17 *Et
+  quidquid aliud in talium contrariorum medietate locatum est.* and s22's last member (*… et sint unae significatione.* before
+  *Quaerendum est*), and 0032 ⟦p4⟧ s6.
+- **0032 ⟦p2⟧ s12 *ei quae dicit esse, id quod est*:** the comma after *esse* (both printings) kept: "to that which says that it is,
+  that which is".
+- **0032 ⟦p2⟧ s14–s15 *alia vero sunt non habentia … illorum quae habent*:** no object printed: "others are not having … of those which
+  have" (*medium* understood).
+- **0032 ⟦p2⟧ s20 *Hoc est enim diem non esse, quod esse noctem.*** The *hoc esse A quod B* ruling, subject-first: "For that night is,
+  is this: that day is not." The examples *diem (non) esse / noctem esse* are "that day is (not) / that night is" throughout s19–s24.
+- **0032 ⟦p2⟧ s22 *idem valet / idem valeat*** "is worth the same / are worth the same" (*valere* "to be worth", stints 10–11; not
+  stint 12's capacity sense *opposita valet*).
+- **0032 ⟦p3⟧ lemma s3 *sed magis in eo quod contrarie* / re-quotation ⟦p4⟧ s9 *sed magis eo quod contrariae*:** the lemma prints the
+  adverb, the re-quotation the feminine plural (and *contrariae sunt* for the lemma's *contraria*), in both printings. Two printed
+  wordings, both rendered as printed: "but rather in that contrarily" / "but rather in that they are contrary".
+- **0032 ⟦p3⟧ lemma s2 *eadem fortasse opinio est et vera*** "the same opinion perhaps is, and true" (word order kept: Boethius's gloss
+  ⟦p4⟧ s7 argues what *eadem* goes with). ⟦p4⟧ s7 *vera namque verae … eadem sunt* "for true ones are the same as true ones" (feminine:
+  opinions understood, not supplied); *ad id … quod post secutus est* "to that which he followed with afterwards" (the lemma's *et vera*).
+- **0032 ⟦p4⟧ s10–s12 *contrariae suspicantur*:** nominative feminine plural (the opinions), "they suspect as contraries"; s10
+  *diverso modo et contrariae* "in a diverse manner, and as contraries"; s12 *nunc bene, nunc vero male* "now well, but now badly",
+  literal.
+- **0032 ⟦p5⟧ lemma s3:** the parenthesis as printed, closing before lower-case *sed in quibus fallacia est*, which continues the
+  sentence outside it (both printings): kept.
+- **Glossary held:** *potestas* "power" throughout 0031 (no *potentia* in the range); *actus / actu* "act / in act"; *possibilitas*
+  "possibility"; *sempiternus* "everlasting"; *principium* "principle", *initium* "beginning" (kept apart, 0031 ⟦p1⟧ s2); *opinio*
+  "opinion" and *opinatio* "opining" kept apart (stint 9; the lemma's *opinatio vera boni* "true opining of the good"); *opinari* "to
+  opine", *arbitrari* "to judge", *putare* "to think", *suspicari* "to suspect" (stint 6); *proponere* "to put forward" (*res proposita*
+  "the thing put forward", *propositae enuntiationi* "the enunciation put forward"); *ponere* "to posit"; *habitus et privatio* "habit
+  and privation" (as stint 7); *contrarie* "contrarily" (stint 4). *colligere, casus, praedicere, placitum, subalternus, liberum
+  arbitrium, potentia* do not occur.
+- **Anchors:** 0031 ⟦p1⟧ s2 "for if necessary [0382C] are those things" (Latin *si necessaria [0382C] sunt ea*); ⟦p3⟧ s3 "those things
+  which [0383A] are everlasting"; s6 "divine [0383B] and everlasting"; s10 "a finite [0383C] numerousness"; 0032 ⟦p2⟧ s4 "every man to
+  be unjust, [0384B] in utterances" (Latin *injustum [0384B] esse*); s11 "that [0384D] it is bad" (Latin *quoniam [0384D] malum est*);
+  s25 "if it is one [0385B] according to which"; ⟦p4⟧ s7 "to that [0385D] which he followed with"; ⟦p5⟧ s3 "that what [0386B] is, is not"
+  (Latin *quod [0386B] est*). Order unchanged throughout.
+
+**Terms §0 lacks (used here; propose for the glossary):** *bonum / malum* "good / bad" (the lemma's *boni … mali*; *malus* "bad" as
+stint 9's *malus dux*); *bene / male* "well / badly"; *injustus* "unjust" (as stint 7); *medium* "middle"; *medietas* "midst"; *carere*
+"to lack"; *album / nigrum / rubrum* "white / black / red"; *dies / nox* "day / night"; *fallacia* "deceit" (*fallax* "deceitful", stint
+4); *generatio* "generation" (as stint 12); *famulari* "to serve"; *suspicari* "to suspect"; *quaestio* "question" (*propositio
+quaestionis* "the proposition of the question"), kept apart from *interrogatio* "question" only by context (both "question"; recorded);
+*disputatio* "disputation"; *investigare* "to investigate"; *requirere* "to inquire"; *quaerere* "to ask"; *tractare* "to treat";
+*definire / determinare* "to define / to determine" (§0); *patere; liquere* "to be open; to be clear"; *praecipere* "to anticipate";
+*fabricari* "to be built"; *designare* "to designate" (§0); *efficere* "to effect"; *ars* "art"; *cogitatio* "thought"; *forma* "form";
+*domus* "house"; *numerus; numerositas* "number; numerousness"; *augere* "to increase"; *concrescere* "to grow together"; *complecti*
+"to embrace" (here active, of number; stints 9–10 "to combine" for the propositions); *finitus / infinitus* "finite / infinite" (§0);
+*in infinitum* "into the infinite"; *primae substantiae* "the first substances"; *individuus* "individual" (as stint 2); *divinus*
+"divine"; *sempiternus* "everlasting" (as stint 12); *initium* "beginning"; *speculari* "to consider" (as stint 10); *praecedere /
+subsequi* "to precede / to follow after"; *relinquere* "to leave behind".
+
+**Differences between the two printings, 382B–386B (no action unless stated):** 384D ours *monstravit* (no mark, line end) / w2
+*monstravit.* (pending patch, above); 382C ours *quæ. harum* (a low round mark, 600 dpi) / w2 *quæ harum* = TEI; 383C lemma w2 *qua
+sunt in voce*, *similiter esse habere*, *ea que dicta est* / ours *quæ*, *sese*, *quæ* = TEI; 384A w2 *De* | *quare hanc viam* (one word
+after the line break) / ours *De qua re* = TEI; 384D w2 *meditate* / ours *medietate* = TEI; 385C w2 *tracta*, *falsem* / ours *tractat*,
+*falsam* = TEI; 386A lemma ours *alia vero•* (a round mark, 600 dpi: point or worn comma, not decidable) / w2 *vero,* = TEI. Worn sorts on
+ours only (TEI follows the sound reading): 382C and 383B *ex bis*, *de bis* (an *h* with a broken arch, 600 dpi; the class of stint 10's
+368A *barum*, here the TEI already reads *his*), 383D lemma *similitrr*, 385D *c ntraria*, 386A lemma *a'ia*, *nnlla*, *n i i* (for
+*non*). Specks, no mark: 385A *propositiones•*; 385B *affirma-*|*tio,* and 385C *boni,* and 386A *subjecto,* are commas at 600 dpi (= TEI).
+The two printings set 383–386 with nearly the same line breaks (w2 p194 begins col. 384 one line earlier).
+
+**Polarity read (0031–0032), every *non, nec, neque, nullus, nihil, nunquam, nisi, minime, nemo* counted paragraph by paragraph against
+the English (*not, no, never, neither, nor, nothing, none, cannot, nowhere*): Latin and English agree in all 8 paragraphs** (0031: 5/5,
+1/1, 9/9; 0032: 5/5, 24/24, 1/1, 6/6, 10/10). All carried. 0031 ⟦p1⟧ *et non necessarium* "and the not necessary" (never "the
+unnecessary": the term is named); lemma ⟦p2⟧ *alia vero nunquam sunt actu* "others are never in act"; ⟦p3⟧ s4 *ut sol non potestate
+movetur … potestatem non habet, quae non est quidem* "is moved not in power … does not have that power … which is not indeed"; s5
+*nunquam vero potestate* "but never in power", *non eas quas* "not those which"; s9 *actu quidem nunquam sunt … actu infinitus non est*;
+s11 *non tamen ut quilibet actu sit numerus infinitus* "yet not so that any number whatever be infinite in act" (never "no number").
+0032 lemma ⟦p1⟧ s1 *Callias justus non est* "Callias is not just" (kept apart from *Callias injustus est* "Callias is unjust"); s3 *Quod
+si neque illic … nec affirmatio … erit* "But if neither there … neither will the affirmation be"; s6 *quoniam bonum non est* "that it is
+not good"; ⟦p2⟧ *nullus homo justus est* "no man is just" every time (never "not every"); s5 *non haec magis opponitur* "this one is not
+more opposed"; s8 *contraria non est, non erit* "is not contrary, neither … will"; s15 *non necesse est* "it is not necessary"; s16 *non
+est album, non idcirco … monstravit* "it is not white, he has not for that reason shown"; s18 *nihil differt* "it differs nothing"; s19
+*diem non esse* "that day is not"; s21 *Nihil enim est inter* "there is nothing between"; ⟦p4⟧ s4 *utraeque verae esse non possunt* "cannot
+both be true" (never "neither can be true"); s8 *contraria esse non poterunt* "will not be able to be contraries"; s9–s11 *sed non eo
+quod … non tamen contraria … non eo quod* carried; s11 *verae simul esse non possunt* "cannot be true at once"; lemma ⟦p5⟧ *quoniam non
+est bonum … quod non est, neque potest esse … nulla ponenda est, neque … neque … non esse quod est … quod non est … non esse quod est*
+(ten carried, every *quod non est* "what is not" and *non esse* "is not" in place).
