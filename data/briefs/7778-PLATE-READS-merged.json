@@ -1,0 +1,1001 @@
+{
+ "7778": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf (archive.org patrologiaecurs16goog)",
+  "page_map": "PDF page = (column + 15)/2 from p527 = 1039/1040 to p594 = 1173/1174, no break. Corners read on every page.",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf, a different printing: (col - 13)/2, p513 = 1039/1040 to p580 = 1173/1174; third copy raw/scans/pl064-w3 (first printing, (col + 13)/2)",
+  "reads": [
+   {
+    "from": "1039D",
+    "to": "1040D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "page": "p527",
+    "corners_checked": true,
+    "corners_read": "1039 / 1040",
+    "found": "1039/1040; 7772 ends 1039D/1040D over a double rule; full-width title block AN. MANL. SEV. BOETII / IN TOPICA CICERONIS COMMENTARIORUM / LIBRI SEX. / LIBER PRIMUS. (TEI has only LIBER PRIMUS.); 7778 opens with two lines per column; no figures; collated word by word against src/latin/7778 chunks 0000-0001; no foot notes"
+   },
+   {
+    "from": "1041A",
+    "to": "1042D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "page": "p528",
+    "corners_checked": true,
+    "corners_read": "1041 / 1042",
+    "found": "1041/1042; no figures; collated word by word against src/latin/7778 chunks 0000-0001; 1042C ours 'eg s,' (broken sort), w2 p514 'eges', TEI 'egis' (PENDING patch, English renders 'needest'); 1041D 'reliqua si' both printings; no foot notes"
+   },
+   {
+    "from": "1043A",
+    "to": "1044D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "page": "p529",
+    "corners_checked": true,
+    "corners_read": "1043 / 1044",
+    "found": "1043/1044; no figures; collated word by word against src/latin/7778 chunks 0000-0001; 1044C lemma 'unum inveniendi' both printings (TEI unam; PATCHED); 1044D 'ascensus' printed; no foot notes"
+   },
+   {
+    "from": "1045A",
+    "to": "1046D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "page": "p530",
+    "corners_checked": true,
+    "corners_read": "1045 / 1046",
+    "found": "1045/1046; no figures; collated word by word against src/latin/7778 chunks 0000-0001; text = TEI; no foot notes"
+   },
+   {
+    "from": "1047A",
+    "to": "1048A",
+    "depth": "full",
+    "date": "2026-12-19",
+    "page": "p531",
+    "corners_checked": true,
+    "corners_read": "1047 / 1048",
+    "found": "1047/1048; no figures; collated word by word against src/latin/7778 chunks 0000-0001; 1048A lemma 'sic cum' both printings (TEI eum; PATCHED); 1047B 'in indicando' printed; lower 1048 = chunk 0002, stint 2 collates; no foot notes"
+   },
+   {
+    "from": "1048A",
+    "to": "1048D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "page": "p531",
+    "corners_checked": true,
+    "corners_read": "1047 / 1048",
+    "found": "right column from 'Post divisionem logicae disciplinae' (1048A) to 'Ad' (1048D) collated word by word against chunk 0002; 1048D both printings 'nunc explicandi locus' (TEI 'explicandis': PENDING patch); 1048B 'quod rationem quae faciat fidem' both printings (= TEI); no figures; no foot notes"
+   },
+   {
+    "from": "1049A",
+    "to": "1050D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "page": "p532",
+    "corners_checked": true,
+    "corners_read": "1049 / 1050",
+    "found": "1049/1050; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "from": "1051A",
+    "to": "1052D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "page": "p533",
+    "corners_checked": true,
+    "corners_read": "1051 / 1052",
+    "found": "1051/1052; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "from": "1053A",
+    "to": "1054D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "page": "p534",
+    "corners_checked": true,
+    "corners_read": "1053 / 1054",
+    "found": "1053/1054; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "from": "1053A",
+    "to": "1054B",
+    "depth": "full",
+    "date": "2026-12-19",
+    "page": "p534",
+    "corners_checked": true,
+    "corners_read": "1053 / 1054",
+    "found": "1053/1054; collated word by word against chunks 0002-0003 down to the end of the italic lemma 'longeque disjuncta sunt.' (1054B); 1053D 'maxime propositionis differentia' both printings (= TEI; w2 p520); 1054B 'Topica Ciceronis' roman; lemma italic, indented, own paragraph; below it 'Post diffinitionem loci' (chunk 0004, 1054B-) viewed for notes only, collation owed to stint 3; no figures; no foot notes"
+   },
+   {
+    "from": "1054B",
+    "to": "1054D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "page": "p534",
+    "corners_checked": true,
+    "corners_read": "1053 / 1054",
+    "found": "owed from stint 2: right column below the lemma, 'Post diffinitionem loci atque argumenti' (1054B) to 'Nam cum de alterutra quae-' (1054D foot) collated word by word against chunk 0004; = TEI throughout; Cicero's words quoted in the prose (1054C 'Ex his locis ... extrinsecus assumi') set roman; band marks C, D where the TEI anchors them; foot of page empty (no notes; as stint 2)"
+   },
+   {
+    "from": "1055A",
+    "to": "1056D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "page": "p535",
+    "corners_checked": true,
+    "corners_read": "1055 / 1056",
+    "found": "1055/1056; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "from": "1057A",
+    "to": "1058D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "page": "p536",
+    "corners_checked": true,
+    "corners_read": "1057 / 1058",
+    "found": "1057/1058; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "from": "1059A",
+    "to": "1060D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "page": "p537",
+    "corners_checked": true,
+    "corners_read": "1059 / 1060",
+    "found": "1059/1060; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "from": "1059A",
+    "to": "1060B",
+    "depth": "full",
+    "date": "2026-12-19",
+    "page": "p537",
+    "corners_checked": true,
+    "corners_read": "1059 / 1060",
+    "found": "left column and right column down to the end of the lemma 'non est igitur liber.' (1060B) collated word by word against chunk 0005; = TEI throughout; 1059D 'Diffinio igitur jus civile' ours (= TEI; w2 p523 'Diffinitio', which does not construe: TEI sound, nothing changes); 1059D 'quae diffinitio quaestionum totum est' both printings (= TEI); 1059A 'Tum, inquit, dicimus' and the in-text formula roman; lemma 'Tum partium enumeratio ... non est igitur liber.' italic, indented, own paragraph; below it 'Sit quaestio utrum aliquis' (1060B, chunk 0006) viewed for notes only, collation owed to stint 4; no figures; no foot notes (whole page foot viewed: a stray stroke only)"
+   },
+   {
+    "from": "1060B",
+    "to": "1060D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "page": "p537",
+    "corners_checked": true,
+    "corners_read": "1059 / 1060",
+    "found": "owed from stint 3: right column below the lemma, 'Sit quaestio utrum aliquis' (1060B) to 'abjunxeris, non' (1060D foot) collated word by word against chunk 0006; = TEI throughout (worn 'nou' for non twice, 'Roman:.' = Romani.); band marks C, D where the TEI anchors them; foot of page empty (as stint 3)"
+   },
+   {
+    "from": "1061A",
+    "to": "1062D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "page": "p538",
+    "corners_checked": true,
+    "corners_read": "1061 / 1062",
+    "found": "1061/1062; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "from": "1063",
+    "to": "1064C",
+    "depth": "full",
+    "date": "2026-12-19",
+    "page": "p539",
+    "corners_checked": true,
+    "corners_read": "1063 / 1064",
+    "found": "upper section (1063A-B left, 1064A-B right, ending 'hucusque sistamus.') over a double rule; full-width head LIBER SECUNDUS.; lower section left 1063B-D 'In tam difficillimi ... Sed hoc', right 1064B-C 'genus in plures ...' then 'Postquam locos'. Plate reading order = TEI order (stint 1 finding confirmed). All collated word by word against chunks 0006-0008: = TEI throughout. Real-word readings in BOTH printings (w2 p525): 1063A 'interpretationem nomina idem valere' ([cj:] nominis), 1063C 'sua caeteros segnitie mentientes' ([cj:] metientes), 1063C 'tanto nos operam pares' (logged). Lemma 'Ducuntur etiam ... aut minorum.' italic, indented, own paragraph across the column turn; no figures; no foot notes"
+   },
+   {
+    "from": "1063A",
+    "to": "1064D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "page": "p539",
+    "corners_checked": true,
+    "corners_read": "1063 / 1064",
+    "found": "1063/1064; LIBER SECUNDUS head (descent 1064B->1063); no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "from": "1065A",
+    "to": "1066D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "page": "p540",
+    "corners_checked": true,
+    "corners_read": "1065 / 1066",
+    "found": "1065/1066; sig PATROL. LXIV. 34; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "from": "1067A",
+    "to": "1068D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "page": "p541",
+    "corners_checked": true,
+    "corners_read": "1067 / 1068",
+    "found": "1067/1068; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "from": "1067A",
+    "to": "1068C",
+    "depth": "full",
+    "date": "2026-12-19",
+    "page": "p541",
+    "corners_checked": true,
+    "corners_read": "1067 / 1068",
+    "found": "left column and right column down to 'subjungam.' (1068C) collated word by word against chunk 0008; = TEI throughout, incl. Migne's inline '[F. esse]' (1068B), 1067D 'Sed hoc genus in plures partes distributum est' roman inside the prose. Both printings (w2 p527): 1068A 'inter nos numeravit locos' ([cj:] eos). Printing differences (w2 p527): 1068C ours 'ad quae ad affecta sunt' / w2 'ad quae ad effecta sunt'; ours 'vel quae sit alia' / w2 'vel sit alia' (TEI = ours; ours construes; nothing changes). Below 1068C the lemma 'Conjugata dicuntur ... jus est compascere.' and 'Diffinitio conjugatorum ...' (chunk 0009, Greek συζυγία) viewed for notes only, collation owed to stint 5; no figures; no foot notes (whole page foot viewed)"
+   },
+   {
+    "from": "1068C",
+    "to": "1068D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "page": "p541",
+    "corners_checked": true,
+    "corners_read": "1067 / 1068",
+    "found": "owed from stint 4: right column below 'subjungam.' collated word by word against chunk 0009: lemma 'Conjugata dicuntur ... jus est compascere.' italic, indented, own paragraph ('conjugati◌' broken final o; D band mark at 'hujusmodi'), then 'Diffinitio conjugatorum ... in varias' (roman, indented) = TEI throughout. Greek at 600 dpi: lemma συζυγια (our copy shows no accent: worn), body συζυγία twice (second with a speck over the sigma); w2 p527 prints συζυγία with the acute in all three; TEI συζυγία x3 agrees; no patch. Foot of page empty (as stint 4)"
+   },
+   {
+    "from": "1069A",
+    "to": "1070D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "page": "p542",
+    "corners_checked": true,
+    "corners_read": "1069 / 1070",
+    "found": "1069/1070; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "from": "1071A",
+    "to": "1072D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "page": "p543",
+    "corners_checked": true,
+    "corners_read": "1071 / 1072",
+    "found": "1071/1072; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "from": "1073A",
+    "to": "1074D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "page": "p544",
+    "corners_checked": true,
+    "corners_read": "1073 / 1074",
+    "found": "1073/1074; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "from": "1075A",
+    "to": "1076D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "page": "p545",
+    "corners_checked": true,
+    "corners_read": "1075 / 1076",
+    "found": "1075/1076; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "from": "1075A",
+    "to": "1075C",
+    "depth": "full",
+    "date": "2026-12-19",
+    "page": "p545",
+    "corners_checked": true,
+    "corners_read": "1075 / 1076",
+    "found": "left column from the top down to the end of the lemma 'Ab antecedentibus autem ... nihil oportet.' (1075B-C, italic, own paragraph) collated word by word against chunk 0010; = TEI, incl. 1075B 'ab affectis scilicet ab ab-|junctis' (600 dpi; w2 p531 the same, 'ab ab-|junctis') ([cj:] adjunctis). Below 1075C ('Antecedentia sunt', chunk 0011) and the whole right column viewed for notes only, collation owed to stint 6. Running head AN. MANL. SEV. BOETII; no figures; no foot notes (whole page foot viewed)"
+   },
+   {
+    "from": "1075C",
+    "to": "1076D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "page": "p545",
+    "corners_checked": true,
+    "corners_read": "1075 / 1076",
+    "found": "owed from stint 5: left column below the lemma 'Ab antecedentibus ... nihil oportet.' ('Antecedentia sunt ... a marito retinetur,') and the whole right column ('usque ad mediam partem ... Non autem omnibus erat connubium cum Romanis,') collated word by word against chunk 0011; = TEI throughout, incl. the lemma 'A consequentibus: Si mulier ... pro liberis manere nihil oportet' (1076D, italic, indented, own paragraph, printed WITHOUT a final point, as the TEI). D band mark beside 'Antecedens vero prius est'. Punctuation: 1076B ours 'divortium factum est, Non igitur' (comma before a capital), w2 p531 'factum est.Non igitur' (= TEI); nothing changes. Worn sorts, TEI sound: 'nibil' (nihil). No figures; foot of page empty"
+   },
+   {
+    "from": "1077A",
+    "to": "1078D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "page": "p546",
+    "corners_checked": true,
+    "corners_read": "1077 / 1078",
+    "found": "1077/1078; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "from": "1079A",
+    "to": "1080D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "page": "p547",
+    "corners_checked": true,
+    "corners_read": "1079 / 1080",
+    "found": "1079/1080; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "from": "1081A",
+    "to": "1082D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "page": "p548",
+    "corners_checked": true,
+    "corners_read": "1081 / 1082",
+    "found": "1081/1082; ink blot before 'Ut si ita respondeas' 1082B (not text); no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "from": "1083A",
+    "to": "1084D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "page": "p549",
+    "corners_checked": true,
+    "corners_read": "1083 / 1084",
+    "found": "1083/1084; LIBER TERTIUS head (descent 1084B->1083); no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "from": "1083A",
+    "to": "1084B",
+    "depth": "full",
+    "date": "2026-12-19",
+    "page": "p549",
+    "corners_checked": true,
+    "corners_read": "1083 / 1084",
+    "found": "upper section collated word by word against chunk 0013: left 1083A-B (end of the lemma '... non satiatum discedere.', italic, then 'Omne elementum ... et id', B band mark beside 'Cautissimeque adjecit'), right 1084A-B ('quod ex elementis efficitur ... habet proprium modum.'); = TEI throughout. Then a double rule and the full-width head LIBER TERTIUS., and the plate's reading order runs into 1083B lower left (stint 1's descent 1084B->1083 confirmed: plate order, no fault). Lower section (chunk 0014) viewed for notes only, NOT collated (owed to stint 7). Running head AN. MANL. SEV. BOETII; no figures; foot of page empty"
+   },
+   {
+    "from": "1083B",
+    "to": "1084D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "page": "p549",
+    "corners_checked": true,
+    "corners_read": "1083 / 1084",
+    "found": "owed from stint 6: the lower section below the full-width LIBER TERTIUS head, left 1083B-D ('Antequam latiorem M. Tullii divisionem ... Sed haec differentia ipsum est quod confuse ac singulariter') and right 1084B-D ('intelligitur, ut homo, in eo inest totum suum ... fit ipsum totum, locus; quod totum, quo-'), collated word by word against chunk 0014; = TEI throughout (worn: 'terminuuque' = terminumque). Gutter marks C and D at the heights the TEI anchors 1083C/1084C and 1083D/1084D. One printed paragraph, roman, indented ('Antequam'), running on to 1090D. No figures; foot of page empty"
+   },
+   {
+    "from": "1085A",
+    "to": "1086D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "page": "p550",
+    "corners_checked": true,
+    "corners_read": "1085 / 1086",
+    "found": "1085/1086; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "from": "1087A",
+    "to": "1088D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "page": "p551",
+    "corners_checked": true,
+    "corners_read": "1087 / 1088",
+    "found": "1087/1088; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "from": "1089A",
+    "to": "1090D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "page": "p552",
+    "corners_checked": true,
+    "corners_read": "1089 / 1090",
+    "found": "1089/1090; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "from": "1090D",
+    "to": "1090D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "page": "p552",
+    "corners_checked": true,
+    "corners_read": "1089 / 1090",
+    "found": "owed from stint 7: right column below '... quod uno declaratur exemplo.': the italic lemma 'Quando ergo unusquisque eorum locorum quos exposui, sua quaedam membra habet, ea quam subtilissime persequamur, et primum de ipsa definitione dicatur. Definitio est oratio quae id quod definitur explicat quid sit.' (indented, own paragraph) and 'Propositis igitur breviter argumentorum locis, eos-' (roman, indented), collated against chunk 0015; = TEI. Foot as stint 7 recorded (spacing material, no note)"
+   },
+   {
+    "from": "1091A",
+    "to": "1092D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "page": "p553",
+    "corners_checked": true,
+    "corners_read": "1091 / 1092",
+    "found": "1091/1092; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "from": "1093A",
+    "to": "1094D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "page": "p554",
+    "corners_checked": true,
+    "corners_read": "1093 / 1094",
+    "found": "1093/1094; Greek 1093B ἔννοιαν (badly inked) = TEI; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "from": "1095A",
+    "to": "1096D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "page": "p555",
+    "corners_checked": true,
+    "corners_read": "1095 / 1096",
+    "found": "1095/1096; asterisk key 1096B + note *Haec verba, nam quia, redundare videntur.*; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate)"
+   },
+   {
+    "from": "1097A",
+    "to": "1098D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "page": "p556",
+    "corners_checked": true,
+    "corners_read": "1097 / 1098",
+    "found": "1097/1098; sig PATROL. LXIV. 35; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "from": "1097A",
+    "to": "1098A",
+    "depth": "full",
+    "date": "2026-12-19",
+    "page": "p556",
+    "corners_checked": true,
+    "corners_read": "1097 / 1098",
+    "found": "left column and right column down to '... parietes tectumque perficiunt.' (1098A) collated word by word against chunk 0016; = TEI except 1097B plate 'eidem quo sigilla-|latim majora' (syllable la set twice across the line break), w2 p542 the same setting, = TEI 'sigillalatim' -> [sic:]. w2 'substantia ratione' (ours 'substantiae', = TEI): nothing changes. Below 1098A the italic lemma 'Sunt etiam alia genera definitionum ...' and 'Hunc locum Victorinus ...' (chunk 0017) viewed for notes only, NOT collated (owed to stint 9). Foot: signature PATROL. LXIV. / 35; no note. Running head IN TOPICA CICERONIS COMMENTARIA. LIB. III. No figures"
+   },
+   {
+    "from": "1098A",
+    "to": "1098D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "page": "p556",
+    "corners_checked": true,
+    "corners_read": "1097 / 1098",
+    "found": "owed from stint 8: right column below '... tectumque perficiunt.': the italic lemma 'Sunt etiam alia genera definitionum, sed ad hujus libri institutum illa non pertinent, tantum est dicendum qui sit definitionis modus.' (indented, own paragraph) and 'Hunc locum Victorinus ...' to '... aliae sunt quae singulis nomi-' at the foot (roman, indented), collated against chunk 0017; = TEI word for word (1098B 'conticescere'; 'promuntur' worn). Gutter letters B, C, D where the TEI anchors them. Foot: signature PATROL. LXIV. / 35; no note (as stint 8 recorded). No figures; no Greek in this part"
+   },
+   {
+    "from": "1099A",
+    "to": "1100D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "page": "p557",
+    "corners_checked": true,
+    "corners_read": "1099 / 1100",
+    "found": "1099/1100; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "from": "1101A",
+    "to": "1102D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "page": "p558",
+    "corners_checked": true,
+    "corners_read": "1101 / 1102",
+    "found": "1101/1102; Greek 1099A-D = TEI; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "from": "1103A",
+    "to": "1104D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "page": "p559",
+    "corners_checked": true,
+    "corners_read": "1103 / 1104",
+    "found": "1103/1104; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "from": "1104D",
+    "to": "1104D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "page": "p559",
+    "corners_checked": true,
+    "corners_read": "1103 / 1104",
+    "found": "owed from stint 9: right column below '... congregantur.': the italic lemma 'Partitionum autem et divisionum genus quale esset, ostendimus, ... commoditatem in dicendo non arbitror negligendam. Genus et' (indented, own paragraph, runs on to p560) collated against chunk 0019 p1; = TEI word for word. GREEK 1104D εἰδέας: ours at 600 dpi fills the accents (1-bit; letters clear); w2 p545 at 600 dpi shows the breathing and accent marks over ι and the accent over ε, = TEI εἰδέας; w2 prints a point/semicolon after it, ours none (printing difference, nothing changes). Foot empty (as stint 9 recorded). No figures"
+   },
+   {
+    "from": "1105A",
+    "to": "1106D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "page": "p560",
+    "corners_checked": true,
+    "corners_read": "1105 / 1106",
+    "found": "1105/1106; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "from": "1107A",
+    "to": "1108D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "page": "p561",
+    "corners_checked": true,
+    "corners_read": "1107 / 1108",
+    "found": "1107/1108; LIBER QUARTUS head (descent 1108B->1107 = plate order); no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "from": "1109A",
+    "to": "1110D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "page": "p562",
+    "corners_checked": true,
+    "corners_read": "1109 / 1110",
+    "found": "1109/1110; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "from": "1111A",
+    "to": "1112D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "page": "p563",
+    "corners_checked": true,
+    "corners_read": "1111 / 1112",
+    "found": "1111/1112; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "from": "1111A",
+    "to": "1111B",
+    "depth": "full",
+    "date": "2026-12-19",
+    "page": "p563",
+    "corners_checked": true,
+    "corners_read": "1111 / 1112",
+    "found": "left column down to '... sine exceptione intelligi posse.' (end of the lemma, 1111B) collated against chunk 0020 p5; = TEI except 1111A 'quam in meditullio ullium': ours prints the line opening ' ullium' with a space before it (a dropped sort at the line start), = TEI; w2 p549 prints 'meditullio tullium' -> PENDING patch toward w2 (E11; the parallel fini-timum / medi-tullium). 1111B 'sine exce-|ptione' in both printings (= TEI) -> [cj:] (Boethius's own paraphrase 1112 'praeter acceptionem'). 1111A 'Scevola autem P. filius' printed (both printings). GREEK 1111A σύμβολον: acute on υ (600 dpi), = TEI. Gutter letters A, B where the TEI anchors them. Below 1111B (the commentary 'Post enumerationem partium recto ordine ...' and the right column 1112) NOT collated: owed to stint 11. Foot viewed whole: empty. No figures"
+   },
+   {
+    "from": "1111B",
+    "to": "1112D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "page": "p563",
+    "corners_checked": true,
+    "corners_read": "1111 / 1112",
+    "found": "owed from stint 10: left column from 'Post enumerationem partium recto ordine de notatione perpendit.' (roman, indented) to the foot, and the whole right column 1112 (prose to '... rediisse defensus est.'; the lemma 'Sequitur is locus qui constat ... quae pluendo crevisset.' italic, indented, own paragraph; 'Cum locum qui ipsis ...' roman, indented, to '... Si fluvius igitur plu-') collated against chunk 0021 p1-p3; = TEI except 1111C 'id Aritstoteles σύμβολον': ours prints 'Aritstoteles' (600 dpi, = TEI), w2 p549 prints 'Aristoteles' -> PENDING patch toward w2 (E11). 'post liminio' printed as two words (1111C, both = TEI). GREEK: 1111C σύμβολον (acute on υ), ἐτυμολογία, ἔτυμον (smooth breathing and acute), λογός (acute on the final syllable, as printed; w2 p549 prints λόγος: printing difference, TEI = ours, nothing changes); 1112B συζυγίαν (lemma; ours at 600 dpi acute on ι; w2 p549 at 600 dpi acute on ι) = TEI. Gutter letters A-D where the TEI anchors them. Foot viewed whole: empty. No figures"
+   },
+   {
+    "from": "1113A",
+    "to": "1114D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "page": "p564",
+    "corners_checked": true,
+    "corners_read": "1113 / 1114",
+    "found": "1113/1114; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "from": "1115A",
+    "to": "1116D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "page": "p565",
+    "corners_checked": true,
+    "corners_read": "1115 / 1116",
+    "found": "1115/1116; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "from": "1117A",
+    "to": "1118D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "page": "p566",
+    "corners_checked": true,
+    "corners_read": "1117 / 1118",
+    "found": "1117/1118; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "from": "1117A",
+    "to": "1118A",
+    "depth": "full",
+    "date": "2026-12-19",
+    "page": "p566",
+    "corners_checked": true,
+    "corners_read": "1117 / 1118",
+    "found": "left column whole and right column down to the end of the lemma 'Sequitur similitudinem differentia ... eodem modo solvere.' (1118A, italic, indented, own paragraph) collated against chunk 0022 (p3 s9 to p4); = TEI word for word. Printing differences, TEI = w2, nothing changes: 1117C ours 'non succederet, quae vocatur substitutio pupillaris', w2 p552 'succederet quae' (= TEI; w2 also 'substituto'); 1117C ours 'cum fingitur. id est', w2 'fingitur,id est' (= TEI). 1117D 'Cœlium' printed. A black blot in the left margin beside 'tuit obligasse?' (1117D) and a black wedge at the right edge near the foot: ink/scan, no letter, nothing in w2. Below the lemma ('Ejusdem facultatis est similitudines ...', chunk 0023) NOT collated: owed to stint 12. Gutter letters A-D where the TEI anchors them. Foot viewed whole: empty. No figures"
+   },
+   {
+    "from": "1118A",
+    "to": "1118D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "page": "p566",
+    "corners_checked": true,
+    "corners_read": "1117 / 1118",
+    "found": "owed from stint 11: right column below the lemma '... eodem modo solvere.' from 'Ejusdem facultatis est similitudines differentiasque cognoscere' (roman, indented) to the foot ('... utilitatis jud-') collated against chunk 0023 p1; = TEI word for word ('eaedem sunt' after 'Omnis quippe res' as printed; 'intelligentur' as printed). Worn sorts, TEI sound: 'diffesentiae'. Gutter letters B, C, D where the TEI anchors them. Foot viewed whole: empty (a black wedge at the right edge, ink). No figures"
+   },
+   {
+    "from": "1119A",
+    "to": "1120D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "page": "p567",
+    "corners_checked": true,
+    "corners_read": "1119 / 1120",
+    "found": "1119/1120; asterisk key 1119B in lemma + note *Legendumne, ea ἀποφατικά Graecis aientibus?* (acute in note, grave in text; w2 p553 same); Greek 1119A-C = TEI; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate)"
+   },
+   {
+    "from": "1121A",
+    "to": "1122D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "page": "p568",
+    "corners_checked": true,
+    "corners_read": "1121 / 1122",
+    "found": "1121/1122; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "from": "1123A",
+    "to": "1124D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "page": "p569",
+    "corners_checked": true,
+    "corners_read": "1123 / 1124",
+    "found": "1123/1124; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "from": "1123A",
+    "to": "1124B",
+    "depth": "full",
+    "date": "2026-12-19",
+    "page": "p569",
+    "corners_checked": true,
+    "corners_read": "1123 / 1124",
+    "found": "left column whole and right column down to the end of the lemma 'Deinceps est locus dialecticorum proprius ... ut cohaerere nunquam possit.' (1124B, italic, indented, own paragraph) collated against chunk 0025; = TEI except 1124A 'temporis priorem posteriorem ve rationem': the plate prints 'posterioremve' as one word (w2 p555 the same) -> PENDING patch (word division, no English effect). 1123B 'facere ad Trebatium locum miscuit' printed so (600 dpi; w2 p555 the same) = TEI: as printed, logged. Below the lemma ('Expedito adjunctorum loco ...', chunk 0026) NOT collated: owed to stint 13. Gutter letters A-D where the TEI anchors them. Foot viewed whole: empty (specks). No figures"
+   },
+   {
+    "from": "1124B",
+    "to": "1124D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "page": "p569",
+    "corners_checked": true,
+    "corners_read": "1123 / 1124",
+    "found": "owed from stint 12: right column below the lemma '... ut cohaerere nunquam possit.' from 'Expedito adjunctorum loco' (roman, indented) to the foot ('... eodem quoque modo') collated against chunk 0026 s1-s14; = TEI word for word except two sites: 1124D 'id quod praecedit et id quod comitatur' (600 dpi: 'et'; w2 p555 'et') where the TEI has 'si' (digitization fault, PENDING patch); 1124D 'sed eo distant, quod' (comma, both printings) where the TEI has no comma (PENDING punctuation patch). Gutter letters C, D where the TEI anchors them. Foot viewed whole: empty. No figures"
+   },
+   {
+    "from": "1125A",
+    "to": "1126D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "page": "p570",
+    "corners_checked": true,
+    "corners_read": "1125 / 1126",
+    "found": "1125/1126; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "from": "1127A",
+    "to": "1128D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "page": "p571",
+    "corners_checked": true,
+    "corners_read": "1127 / 1128",
+    "found": "1127/1128; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "from": "1129A",
+    "to": "1130D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "page": "p572",
+    "corners_checked": true,
+    "corners_read": "1129 / 1130",
+    "found": "1129/1130; sig PATROL. LXIV. 36; LIBER QUINTUS head (descent 1130C->1129); no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "from": "1129A",
+    "to": "1130C",
+    "depth": "full",
+    "date": "2026-12-19",
+    "page": "p572",
+    "corners_checked": true,
+    "corners_read": "1129 / 1130 (running head LIB. V.)",
+    "found": "upper section (1129A-C left, 1130A-C right) collated against chunk 0026 s83-s99; = TEI word for word except 1130C 'dil gentius': our copy sets 'dil' + a low point + 'gentius' (600 dpi: the i dropped), w2 p558 'diligentius' -> E11 PENDING patch toward the second printing. Double rule; full-width 'LIBER QUINTUS.' (chunk 0027, empty anchor paragraph [1129], plate order as stint 1 found). Lower section (chunk 0028) viewed for notes only, NOT collated. Foot viewed whole: signature PATROL. LXIV. / 36, no notes. No figures"
+   },
+   {
+    "from": "1129C",
+    "to": "1130D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "page": "p572",
+    "corners_checked": true,
+    "corners_read": "1129 / 1130 (running head LIB. V.)",
+    "found": "owed from stint 13: lower section below the LIBER QUINTUS head (1129C-D left, 1130C-D right) collated against chunk 0028 s1-s16; = TEI word for word except two sites in 1130D: 'si.e verbo autem nulla est propositio' (ours a broken n, two dots for the minims, 600 dpi; w2 p558 'sine verbo') where the TEI has 'si e verbo' (E11 PENDING patch toward the construing printing); 'esse dica-|tur' (ours worn i; w2 'dicatur') where the TEI has 'd catur' (PENDING patch). Gutter letters C, D where the TEI anchors them. Foot viewed whole: signature PATROL. LXIV. / 36, no notes. No figures"
+   },
+   {
+    "from": "1131A",
+    "to": "1132D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "page": "p573",
+    "corners_checked": true,
+    "corners_read": "1131 / 1132",
+    "found": "1131/1132; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "from": "1133A",
+    "to": "1134D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "page": "p574",
+    "corners_checked": true,
+    "corners_read": "1133 / 1134",
+    "found": "1133/1134; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "from": "1135A",
+    "to": "1136D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "page": "p575",
+    "corners_checked": true,
+    "corners_read": "1135 / 1136",
+    "found": "1135/1136; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "from": "1137A",
+    "to": "1138D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "page": "p576",
+    "corners_checked": true,
+    "corners_read": "1137 / 1138",
+    "found": "1137/1138; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "from": "1137A",
+    "to": "1137B",
+    "depth": "full",
+    "date": "2026-12-19",
+    "page": "p576",
+    "corners_checked": true,
+    "corners_read": "1137 / 1138 (running head LIB. V.)",
+    "found": "left column from the top down to the end of the italic lemma '... legata igitur numerata pecunia est.' collated against chunk 0028 s113-s115 and chunk 0029 (the lemma, italic, indented, its own paragraph); = TEI word for word. Gutter letters A, B where the TEI anchors them. Below 1137B ('Eum locum qui ex antecedentibus', chunk 0030) and the right column 1138 NOT collated (stint 15). Foot viewed whole: empty. No figures"
+   },
+   {
+    "from": "1137B",
+    "to": "1138D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "page": "p576",
+    "corners_checked": true,
+    "corners_read": "1137 / 1138 (running head IN TOPICA CICERONIS COMMENTARIA. LIB. V.)",
+    "found": "owed from stint 14: left column below the 1137B lemma ('Eum locum qui ex antecedentibus', indented roman paragraph) and the whole right column 1138 collated against chunk 0030 s1-s19; = TEI word for word (worn sorts only: 'consecut one', 'posili', 'p cunia', TEI sound). Cicero's 'Nam quid interest ... probes?' (1138A-B) roman inside the prose. Gutter letters C, D (left), A-D (right) where the TEI anchors them (within the line). Foot viewed whole: empty. No figures"
+   },
+   {
+    "from": "1139A",
+    "to": "1140D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "page": "p577",
+    "corners_checked": true,
+    "corners_read": "1139 / 1140",
+    "found": "1139/1140; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "from": "1141A",
+    "to": "1142D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "page": "p578",
+    "corners_checked": true,
+    "corners_read": "1141 / 1142",
+    "found": "1141/1142; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "from": "1143A",
+    "to": "1144D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "page": "p579",
+    "corners_checked": true,
+    "corners_read": "1143 / 1144",
+    "found": "1143/1144; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "from": "1145A",
+    "to": "1146D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "page": "p580",
+    "corners_checked": true,
+    "corners_read": "1145 / 1146",
+    "found": "1145/1146; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "from": "1145A",
+    "to": "1145B",
+    "depth": "full",
+    "date": "2026-12-19",
+    "page": "p580",
+    "corners_checked": true,
+    "corners_read": "1145 / 1146 (running head IN TOPICA CICERONIS COMMENTARIA. LIB. V.)",
+    "found": "left column from the top down to '... videntur adjecti.' (1145B) collated against chunk 0032 s45-s53; = TEI word for word except 1145A 'non consequitur ut sit nigrum': no point after 'consequitur' in either printing (ours 600 dpi, w2 p566) where the TEI has 'consequitur. ut' -> PENDING punctuation patch. 1145A 'nox non autem est' (w2 the same) as printed. Below 1145B (italic lemma 'Proximus est locus rerum efficientium', chunk 0033) and the right column 1146 NOT collated (stint 16). Foot viewed whole: empty. No figures"
+   },
+   {
+    "from": "1145C",
+    "to": "1146D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "page": "p580",
+    "corners_checked": true,
+    "corners_read": "1145 / 1146 (running head IN TOPICA CICERONIS COMMENTARIA. LIB. V.)",
+    "found": "owed from stint 15: left column below 1145B, the lemma 'Proximus est locus rerum efficientium ... quaestio est.' (italic, indented, own paragraph) and 'Post eum locum qui in conditione' (roman, indented) to the foot, and the whole right column 1146, collated against chunk 0033 s1-s16; = TEI word for word, including 1146D 'parentum iracundiam successione non ferebat' (w2 p566 the same; logged) and 1146C 'ad aliquid explicandum'. 1146D 'causá' a worn sort (TEI sound). Gutter letters C, D (left), A-D (right) where the TEI anchors them. Foot viewed whole: empty. No figures, no Greek"
+   },
+   {
+    "from": "1147A",
+    "to": "1148D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "page": "p581",
+    "corners_checked": true,
+    "corners_read": "1147 / 1148",
+    "found": "1147/1148; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "from": "1149A",
+    "to": "1150D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "page": "p582",
+    "corners_checked": true,
+    "corners_read": "1149 / 1150",
+    "found": "1149/1150; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "from": "1150D",
+    "to": "1150D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "page": "p582",
+    "corners_checked": true,
+    "corners_read": "1149 / 1150 (right worn); running head IN TOPICA CICERONIS COMMENTARIA. LIB. V.",
+    "found": "Right column below the 1150D lemma only (the rest collated by stint 16): 'Rursus causarum divisionem aliam claram ac perspicuam prodit ... non admodum similes sta-' roman, its own paragraph, = TEI word for word. Foot empty; no figures, no Greek."
+   },
+   {
+    "from": "1151A",
+    "to": "1152D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "page": "p583",
+    "corners_checked": true,
+    "corners_read": "1151 / 1152",
+    "found": "1151/1152; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "from": "1153A",
+    "to": "1154D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "page": "p584",
+    "corners_checked": true,
+    "corners_read": "1153 / 1154",
+    "found": "1153/1154; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "from": "1155A",
+    "to": "1156D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "page": "p585",
+    "corners_checked": true,
+    "corners_read": "1155 / 1156",
+    "found": "1155/1156; LIBER SEXTUS head (descent 1156A->1155); no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "from": "1157A",
+    "to": "1158D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "page": "p586",
+    "corners_checked": true,
+    "corners_read": "1157 / 1158",
+    "found": "1157/1158; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "from": "1159A",
+    "to": "1160D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "page": "p587",
+    "corners_checked": true,
+    "corners_read": "1159 / 1160",
+    "found": "1159/1160; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "from": "1159A",
+    "to": "1159A",
+    "depth": "full",
+    "date": "2026-12-19",
+    "page": "p587",
+    "corners_checked": true,
+    "corners_read": "1159 / 1160; running head AN. MANL. SEV. BOETII",
+    "found": "Left column top to the end of the lemma '... cognitionem eventorum facit.' (italic) = TEI. Below it ('Omnia quae ad se referuntur ...', chunk 0037) NOT collated: owed to stint 18. Foot viewed whole: empty; no figures, no Greek."
+   },
+   {
+    "from": "1161A",
+    "to": "1162D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "page": "p588",
+    "corners_checked": true,
+    "corners_read": "1161 / 1162",
+    "found": "1161/1162; sig PATROL. LXIV. 37; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "from": "1163A",
+    "to": "1164D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "page": "p589",
+    "corners_checked": true,
+    "corners_read": "1163 / 1164",
+    "found": "1163/1164; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "from": "1165A",
+    "to": "1166D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "page": "p590",
+    "corners_checked": true,
+    "corners_read": "1165 / 1166",
+    "found": "1165/1166; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "from": "1167A",
+    "to": "1168D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "page": "p591",
+    "corners_checked": true,
+    "corners_read": "1167 / 1168",
+    "found": "1167/1168; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "from": "1169A",
+    "to": "1170D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "page": "p592",
+    "corners_checked": true,
+    "corners_read": "1169 / 1170",
+    "found": "1169/1170; asterisk key 1169D + note *Finis hujus sexti desideratur et totus septimus, quo sequens Ciceronis textus exponebatur.* (w2 p578 'Fini'); Cicero text italic 1169D-; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate)"
+   },
+   {
+    "from": "1171A",
+    "to": "1172D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "page": "p593",
+    "corners_checked": true,
+    "corners_read": "1171 / 1172",
+    "found": "1171/1172; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "from": "1173A",
+    "to": "1174D",
+    "depth": "read",
+    "date": "2026-12-19",
+    "page": "p594",
+    "corners_checked": true,
+    "corners_read": "1173 / 1174",
+    "found": "1173/1174; 7778 ends 1174A 'non debita accedere.' over a double rule; 7781 title block + LIBER PRIMUS below; running head DE DIFFERENTIIS TOPICIS. LIB. I.; no figures; read for corners, paragraphs, foot notes, figures, Greek; NOT collated (later stints collate); no foot notes"
+   },
+   {
+    "from": "1173A",
+    "to": "1174A",
+    "depth": "full",
+    "date": "2026-12-19",
+    "page": "p594",
+    "corners_checked": true,
+    "corners_read": "1173 / 1174; running head DE DIFFERENTIIS TOPICIS. LIB. I.",
+    "found": "Top section only is 7778 (both columns, italic) to 'non debita accedere.' over a double rule; below it 7781's title block AN. MANL. SEV. BOETII / DE DIFFERENTIIS TOPICIS / LIBRI QUATUOR. / LIBER PRIMUS. (not ours). = TEI except 1174A 'plura quum a te desiderata' (ours at 600 dpi and w3 p593 'quum'; w2 p580 'quam' = TEI): a press variant, TEI follows w2; logged for the orchestrator (first-printing base-text ruling vs a reading that does not construe). Worn sorts, TEI sound ('Hotum' = Horum, 'ccncedant', 'od.um', 'vendiderint.,' stray point, 'legere,-cum'). Foot (below 7781's text) not ours; viewed, no note keyed to 7778. No figures, no Greek in our section."
+   }
+  ]
+ }
+}

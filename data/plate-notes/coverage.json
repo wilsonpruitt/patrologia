@@ -1811,6 +1811,17 @@
    "method": "Every plate page read, 2026-12-19, by the C11 stints (stint 1 read all 52 pages for notes/figures/Greek first; each later stint re-read its own pages while collating), corners first on every page. Our scan raw/scans/pl064/pl064.pdf p150-p201: (col + 7)/2 to col 334, pp. 171-172 a second photograph of 169-170, then (col + 11)/2. Second printing (raw/scans/pl064-w2) lacks the 369/370 leaf: those columns read on the third copy raw/scans/pl064-w3. Numbered, letter and asterisk layers: checked zero. Two figures (f01 p163, f02 p164) recovered via data/plate-figures/7771.tsv; Greek read at the plate, no patch needed."
   },
   {
+   "idno": "7778",
+   "series": "pl",
+   "volume": 64,
+   "tier": 3,
+   "coverage": "full",
+   "notes_recovered": 3,
+   "notes_placed": 3,
+   "columns": "1039D-1174A (whole work)",
+   "method": "Every plate page read, 2026-12-19, by the C12 stints (stint 1 read all 68 pages for notes/figures/Greek first; each later stint re-read its own pages while collating), corners first on every page. Our scan raw/scans/pl064/pl064.pdf p527-p594: (col + 15)/2, no break. Second printing raw/scans/pl064-w2 (col - 13)/2; third copy raw/scans/pl064-w3 (first printing, (col + 13)/2). Numbered and letter layers: checked zero. Asterisk layer: 3 notes (1096B p555, 1119B p567, 1169D p592) recovered to data/plate-notes/7778.tsv, each with an English [nt:]. No figures; Greek read at the plate, no patch needed."
+  },
+  {
    "idno": "7782",
    "series": "pl",
    "volume": 64,
