@@ -18,6 +18,8 @@ const read = f => fs.readFileSync(path.join(ROOT, f), 'utf8');
 
 // Recently Englished is editorial: newest first. Prepend when a work ships.
 const RECENT = [
+  // — 2026-12-19 session (DRAFT line, Wilson to read before any deploy; LOCAL BUILD): Boethius's first commentary on Aristotle's On Interpretation, PL 64.293D–392D (7771), two books on his own translation: name and verb, affirmation and negation, future contingents, infinite names, modal propositions.
+  'pl/64/in-librum-de-interpretatione-aristotelis-minor',
   // — 2026-12-15 session (DRAFT line, Wilson to read before any deploy; LOCAL BUILD): Adam of St Victor, Epitaphium S. Bernardi, PL 185.568–569 (11328), eight lines on St Bernard of Clairvaux.
   'pl/185/epitaphium',
   // — 2026-12-15 session (DRAFT line, Wilson to read before any deploy; LOCAL BUILD): Adam of St Victor, Sequentiae, PL 196.1423A–1534A (11514), thirty-six proses with Clichtove's introductions and foot commentary, the commentary transcribed from the plate.

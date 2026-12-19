@@ -1,0 +1,120 @@
+{
+  "generated": "scripts/index-work.mjs",
+  "workIdno": 2778,
+  "textIdno": 7771,
+  "title": "In librum De interpretatione Aristotelis Minor",
+  "authors": [
+    "Boetius"
+  ],
+  "authorsDisplay": [
+    "Boethius"
+  ],
+  "series": "pl",
+  "volume": 64,
+  "colFirst": "293d",
+  "colLast": "392d",
+  "counts": {
+    "scripture": 0,
+    "fontes": 0,
+    "heads": 15,
+    "headnotes": 0,
+    "unparsed": 0
+  },
+  "scripture": [],
+  "fontes": [],
+  "heads": [
+    {
+      "la": "EDITIO PRIMA, SEU MINORA COMMENTARIA.",
+      "column": "293d",
+      "chunk": 0,
+      "en": "FIRST EDITION, OR THE LESSER COMMENTARIES."
+    },
+    {
+      "la": "LIBER PRIMUS.",
+      "column": "293d",
+      "chunk": 0,
+      "en": "BOOK ONE."
+    },
+    {
+      "la": "DE SIGNIS.",
+      "column": "296b",
+      "chunk": 1,
+      "en": "ON SIGNS."
+    },
+    {
+      "la": "DE NOMINE.",
+      "column": "301c",
+      "chunk": 3,
+      "en": "ON THE NAME."
+    },
+    {
+      "la": "DE VERBO.",
+      "column": "306b",
+      "chunk": 5,
+      "en": "ON THE VERB."
+    },
+    {
+      "la": "DE ORATIONE.",
+      "column": "311d",
+      "chunk": 7,
+      "en": "ON SPEECH."
+    },
+    {
+      "la": "DE SUBJECTIS ET PRAEDICATIS ENUNTIATIONUM.",
+      "column": "317b",
+      "chunk": 9,
+      "en": "ON THE SUBJECTS AND PREDICATES OF ENUNCIATIONS."
+    },
+    {
+      "la": "DE REGULIS OPPOSITORUM.",
+      "column": "324b",
+      "chunk": 11,
+      "en": "ON THE RULES OF OPPOSITES."
+    },
+    {
+      "la": "DE AFFIRMATIONE ET NEGATIONE UNA.",
+      "column": "327b",
+      "chunk": 12,
+      "en": "ON ONE AFFIRMATION AND NEGATION."
+    },
+    {
+      "la": "DE FUTURIS CONTINGENTIBUS.",
+      "column": "329b",
+      "chunk": 13,
+      "en": "ON FUTURE CONTINGENTS."
+    },
+    {
+      "la": "LIBER SECUNDUS.",
+      "column": "342a",
+      "chunk": 17,
+      "en": "BOOK TWO."
+    },
+    {
+      "la": "DE ENUNTIATIONIBUS INFINITIS",
+      "column": "342a",
+      "chunk": 17,
+      "en": "ON INFINITE ENUNCIATIONS"
+    },
+    {
+      "la": "DE CONJUNCTIS ET DIVISIS ENUNTIATIONIBUS.",
+      "column": "354b",
+      "chunk": 22,
+      "en": "ON JOINED AND DIVIDED ENUNCIATIONS."
+    },
+    {
+      "la": "DE ENUNTIATIONIBUS MODORUM, POSSIBILIS, CONTINGENTIS, IMPOSSIBILIS, ET NECESSARII.",
+      "column": "362b",
+      "chunk": 25,
+      "en": "ON ENUNCIATIONS OF MODES, OF THE POSSIBLE, OF THE CONTINGENT, OF THE IMPOSSIBLE, AND OF THE NECESSARY."
+    },
+    {
+      "la": "QUAE MAGIS APTAE ENUNTIATIONES CONTRARIAE DICANTUR.",
+      "column": "383c",
+      "chunk": 32,
+      "en": "WHICH ENUNCIATIONS, AS MORE APT, ARE CALLED CONTRARY."
+    }
+  ],
+  "headnotes": [],
+  "unparsed": [],
+  "proseNotes": []
+}
