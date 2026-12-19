@@ -761,3 +761,132 @@ infinite name's); 344C *neque illa … plena affirmatio est* "neither is that a 
 likeness"; 346A *non conjunguntur*; *Neque enim quisquam … nec vero*; 346B *a se … non recedunt* "do not recede from one another";
 346C *nunquam cum hac vera esse potest* "never can it be true with this"; *ne hae quidem simul verae esse possunt* "not even these can
 be true at once"; 346C *non insint … non insunt* "are not in naturally"; 346D square *non sit verae* "not be true".
+
+## Stint 8 (chunks 0019–0021)
+
+Stint 8 (C11h, Opus, 2026-12-19): chunks **0019–0021** (cols 347A–354B, 3,307 Latin words) translated and collated word by word
+at the plate. **PDF pages read (our scan `pl064.pdf`, (col+11)/2), corners first:** **p179** (347/348), **p180** (349/350), **p181**
+(351/352), **p182** (353/354; the left numeral damaged), collated to the end of the *Contradictio* table at 354B; the rest of p182 (head
+*DE CONJUNCTIS ET DIVISIS ENUNTIATIONIBUS*, lemma *At vero unum de pluribus …*, 354C–D) read for notes only and owed to 0022.
+**Second printing** (`patrologiaecurs12unkngoog.pdf`, (col+7)/2): corners read on w2 p177 (347/348), p178 (349/350), p179 (351/352),
+p180 (353/354); every marker site, every TEI fault and every doubtful reading re-read there. **Foot notes: checked zero on pp. 179–182**
+(every layer, foot of both columns). No Greek, no figure. Tables the TEI carries as text: 350D (full width) and 354A–B (below). Stopped
+at 0021 (3,307 words): with 0022 the stint would have run to 4,496.
+
+**Apparatus fired in 0019–0021: 0 `[sic:]` · 2 `[cj:]` · 0 `[var:]` · 0 `[d:]` · 0 `[ed:]` · 0 `[nt:]` (no `[cn:]`).**
+**TEI faults found: 5** (two words, one letter, one E11 letter, one punctuation), filed in `data/briefs/7771-PENDING-TEI-PATCHES.md`.
+
+- **347C, 0019 ⟦p1⟧ s11 `[cj: *definitae*; read *indefinitae*, "indefinite"]`.** Both printings (ours p179, w2 p177) *Non ergo
+  similiter in his quae sunt definitae, angulares sibimet congruunt, ut in his quae definitae sunt.* The comparison is between the
+  definite (quantified) and the indefinite propositions: the same paragraph says *sed hoc dissimiliter quam in indefinitis* (s8) and
+  *quod in his quae indefinitae sunt, contingebat* (s17). The faithful English compares the definite with the definite. A dropped
+  *in-*, as stint 5's 324D: literal + `[cj:]`.
+- **354A, 0021 ⟦p1⟧ s12 `[cj: *non est albus homo*; read *non est homo albus*, "is not man white"]`** (E13 transposition). Both
+  printings (ours p182, w2 p180) *Nunc vero monstramus illam quoque quae dicit non est albus homo ejus affirmationis negationem esse
+  quae dicit est albus homo*. The sentence before has just said that *non est albus homo* was laid down before (*posita est quidem
+  prius*) as the negation of *est albus homo*; *illam quoque* "that one too" needs the other, transposed negation, which is what the
+  next sentence pairs with *est albus homo* (*est albus homo, et non est homo albus*) and what the table under it sets on the crossed
+  diagonal. The author's own text settles the order, so `[cj:]`, not a crux. **Not fired, crux only:** in s11 the three earlier
+  *non est albus homo* (*et negatur non est albus homo*; *de Socrate … non est albus homo*; *negatio sit ea quae dicit non est albus
+  homo*) may want the transposed order too, but each also reads as the plain pair it states; printed so in both printings, rendered as
+  printed.
+- **347D lemma, 0019 ⟦p2⟧ s2, TEI fault:** TEI *Est non justus non homo, non est justus non homo*; both printings (ours p179, w2 p177)
+  *non est non justus non homo*: the TEI dropped the second *non* (the negation of *est non justus non homo*, as the commentary lists
+  it at 348A–B). English "a not-man is not not-just"; pending patch.
+- **351A lemma, 0020 ⟦p9⟧ s8, TEI fault:** TEI *Hoec*; both printings *Hæc*. English "this"; pending patch.
+- **351B–C, 0020 ⟦p10⟧ s6, TEI fault:** TEI *Haec enim ex illius responsione*; both printings *Hoc enim* (ours at 600 dpi). English
+  "this" for either; pending patch.
+- **352D, 0020 ⟦p14⟧ s2, TEI fault (E11):** TEI *elque consentit*; our scan p181 *e·que* (the *i* a damaged sort, 600 dpi), w2 p179
+  *ei-*|*que*. English "and consents with it"; pending patch toward w2; no marker.
+- **354B table, 0021 ⟦p6⟧, TEI fault (punctuation):** TEI *Est homo albus.* with a stop (and so a stamped s1/s2 split); both printings
+  set the cell with no stop (ours p182 at 600 dpi). The English row has no stop; the stamps are kept. Pending patch.
+- **CONVENTION, the transposition passage (0020 ⟦p15⟧ lemma, all of 0021, a convention for C14):** the argument turns on the ORDER
+  of *albus* and *homo*, which the ordinary English example ("a man is white") cannot show. In this passage only, the examples keep
+  the Latin word order, *est* first: *est albus homo* "is white man", *est homo albus* "is man white", *non est albus homo* "is not
+  white man", *non est homo albus* "is not man white", *est non homo albus* "is not-man white", *non est non homo albus* "is not
+  not-man white" (*non homo* "not-man", hyphenated, as before). Everywhere else the stint 7 convention holds (*est justus homo* "a man
+  is just"; *est non justus homo* "a man is not-just").
+- **Examples with an infinite subject (0019, 0020; a convention for C14):** *est justus non homo* "a not-man is just"; *non est justus
+  non homo* "a not-man is not just"; *est non justus non homo* "a not-man is not-just"; *non est non justus non homo* "a not-man is not
+  not-just"; *est omnis non homo justus* "every not-man is just"; *omnis non justus non homo est* and *est omnis non justus non homo*
+  "every not-man is not-just" (predicate *non justus*, subject *non homo*, as Boethius sorts them at 352D–353A); *nullus est justus
+  non homo* "no not-man is just". With a verb other than *est*: *currit omnis homo / omnis homo currit* "every man runs"; *non currit
+  omnis homo / omnis homo non currit* "every man does not run" (the *non* on the verb; Boethius equates it with *omnis homo currens non
+  est* "every man is not running"); *currit non omnis homo* "not every man runs" (the *non* on the determination). *Socrates non
+  sapiens est* (concluded from a *Non*, an affirmation from an infinite name) "Socrates is not-wise". *non currit* mentioned as the
+  infinite verb stays "not runs" (stint 7).
+- **0019 ⟦p1⟧ s6 *ea quae dicit, et omnis homo non justus*:** both printings *et* (sense *est*, "every man is not-just"). "And" misleads
+  no one, so crux only: rendered "that which says, and every man not-just".
+- **0019 ⟦p1⟧ s15 *Sed non similiter angulares, contingit veras esse*:** the re-quotation with the plate's comma (the lemma at 343B has
+  none): "But not similarly the angulars, is it possible to be true."
+- **0019 ⟦p3⟧ s5, s6 *in quibus est verbum tertium praedicatum (sit)*:** "in which the verb is is predicated as third"; s6's trailing
+  *sit* has no construction and is not rendered separately (it repeats the predication). Crux only.
+- **0019 ⟦p3⟧ s9 *tamen cum infinito junctum nomen est*:** literal, "yet when joined with an infinite it is a name" (sense: the word
+  *nomen* with *infinitum* joined, "infinite name", is a kind of name).
+- **0019 ⟦p8⟧ lemma *Sequuntur vero hae, eam quidem quae est, nullus est homo justus, illa quae est, omnis est homo non justus*:** the
+  case says which follows which (*eam* accusative, *illa* nominative); the English states it: "that which is, every man is not-just,
+  follows the one which is, no man is just", and in s2 "the opposite, not every man is not-just, follows that which is, some man is
+  just".
+- **0020 ⟦p8⟧ s1–s2 *huic opposita est, contradictoriae particularis affirmatio*; *huic contradictoriae particularis opponitur*:**
+  both printings *contradictoriae* (dative/genitive, where the adverb *contradictorie* is the sense). Rendered "as contradictory" both
+  times; crux only.
+- **0020 tables (350D):** labels "Negation. / Consentaneous. / Affirmation." and the vertical *Oppositae* on both sides "Opposites
+  Opposites" (as the TEI's row); rows as the TEI's paragraphs, one English row per printed row.
+- **0020 ⟦p9⟧ lemma *Putasne …?*** "Dost thou think …?" (Pattern 17), and *tu concludas / concludes tu* "thou must conclude / thou
+  wilt conclude"; *concludere* "to conclude", *conclusio* "conclusion" (*colligere* does not occur in the range).
+- **0020 ⟦p10⟧ s3 *omnis igitur homo non sapiens est. hoc enim falsum est*** and s9 *quae dicit. omnis homo igitur*: the plate's
+  stops with lower-case sequels (both printings) kept (Pattern 8).
+- **0020 ⟦p11⟧ lemma *Qui vero dixit non homo, non plus dicente homo, sed etiam minus, verus vel falsus fuit*:** "not more than one
+  saying man, but even less, was true or false", the comparison kept as printed; s10's paraphrase *nihil magis de homine* "nothing more
+  than of man".
+- **0020 ⟦p12⟧ s11 *ipsam quidem rem tulit*:** *tulit* in the sense of *sustulit*, "has taken away the thing itself" (the contrast with
+  *rem constituit*, *nihil addidit*).
+- **0020 ⟦p12⟧ s6 *quare in his quae infinita sunt; minus illa veritas*:** the plate's semicolon kept (Pattern 8).
+- **0020 ⟦p7⟧ s1 *aureo … saeculo … ferreo*** "in the golden age … in the iron"; *coelestes potestates* "the heavenly powers" (*potestas*
+  "power" per the ruling).
+- **0021 ⟦p1⟧ s13 *quare evenit ut unius affirmationis duplex sit negatio*:** the reductio's conclusion ("wherefore it comes about that
+  of one affirmation the negation is twofold"), which the argument rejects; rendered as printed.
+- **354A *ne-*|*gatio nem*:** our scan sets *gatio nem* with a space after the line-break hyphen; w2 *ne-*|*gationem*. One word by the
+  2026-12-04 join ruling; TEI `negatio [0354A] nem` carried as is (the anchor sits in the space), English "the negation [0354A]".
+- **354A–B table:** "Contradiction." above and below; the two diagonals *Contra / dictio* (the word cut across the crossing, both
+  printings) are the TEI's "Contradictio" paragraphs, "Contradiction" (one word each); the diagonals join *Est albus homo* with *Non est
+  homo albus* and *Est homo albus* with *Non est albus homo*, as the argument needs. Rows: "Is white man Is not white man", "Is man white
+  Is not man white".
+- **Anchors:** 0019 ⟦p5⟧ s12 `[0349D]` inside "not every [0349D] man runs" (Latin *currit [0349D] non omnis homo*); 0020 ⟦p8⟧ s7
+  "not every man [0351A] is not-just"; ⟦p14⟧ s1 "signifies nothing the same [0352D] as"; 0021 ⟦p1⟧ s12 "the negation [0354A] of".
+  Order unchanged throughout.
+
+**Terms §0 lacks (used here; propose for the glossary):** *consentaneus* "consentaneous" (§0; the table label *Consentaneae*
+"Consentaneous"); *oppositae* (table label) "Opposites"; *contrajacens* "contrajacent" (§0, 351C, 352A); *interrogare; interrogatum;
+interrogatus* "to ask; the thing asked; the one asked"; *respondere; responsio* "to answer; answer"; *concludere; conclusio* "to
+conclude; conclusion"; *sapiens* "wise"; *permutare* "to interchange"; *transponere; transpositus* "to transpose; transposed" (§0);
+*descriptio* "description" (the tables); *dividere verum falsumque* "to divide the true and the false"; *vivens* "living thing";
+*coelestes potestates* "the heavenly powers"; *aureum / ferreum saeculum* "the golden / iron age"; *laborare* "to labour"; *propinquus*
+"near"; *prolatio* "proffering" (§0); *angulariter* "angularly"; *dissimilitudo; dissimiliter* "unlikeness; dissimilarly"; *convenire;
+congruere; consentire* "to agree; to accord; to consent" (kept apart); *perimere* "to do away with" (as stint 4).
+
+**Differences between the two printings, 347A–354B (no action unless stated):** 348C lemma ours *non currit non homo* = TEI / w2 *non
+currit non.*; 348D lemma ours *nisi quoa* (italic *d* without its ascender, as stint 7's 338C) / w2 *quod* = TEI; 350C lemma ours *illa
+quæ est, omnis* = TEI / w2 *est;omnis*; 350D table ours *Nullus homo justus est,* = TEI / w2 *est.*; 352D ours *e·que* / w2 *ei-*|*que*
+(pending patch); 354A ours *ne-*|*gatio nem* / w2 *ne-*|*gationem*. Worn sorts on ours only (TEI follows the sound reading): 347B
+*dissimilit r*, 348A *inveuiri*, 350B *e dem*.
+
+**Polarity read (0019–0021), every *non, nec, neque, nullus, nihil, nunquam, nisi, nihilominus, ullus* checked paragraph by paragraph
+against the English (counted per paragraph: Latin and English agree in 25 of 30; the five differences are 0019 ⟦p1⟧ *in nullo* "in no"
+(not in the count's word list), 0019 ⟦p2⟧ the plate's extra *non* (TEI fault above), 0019 ⟦p3⟧ *nihilominus* "nevertheless", 0020 ⟦p14⟧
+*ulli earum* "any of them" under *nec*, 0021 ⟦p1⟧ before a wording fix, now equal):** all carried. 347A *nunquam vera esse potest*
+"can never be true"; 347B *in his quae naturaliter non sunt* "in those things which are not naturally"; *non est non justus homo* "a
+man is not not-just" (two negations, the second the infinite name's); 347C–D *affirmativas nunquam simul veras* "never … true
+together"; 348C lemma *Non enim dicendum est non omnis homo* "For one must not say not every man"; *Omnis enim non universale
+significat* "For every does not signify the universal"; 349B *ipsum enim omnis non est universalis terminus, nec omnino terminus*;
+349C *non dicamus, currit non omnis homo* "let us not say, not every man runs"; 350A lemma *nunquam erunt, neque vere simul, neque in
+eodem ipso* (all three); 350A *simul verae esse non possunt, neque in eodem*; 350B *sed non eodem tempore*; *Nullum vivens justum est*;
+351A *si … non omnis homo non justus est* "if not every man is not-just"; 351A lemma *Non. Socrates igitur non sapiens est* "No.
+Socrates therefore is not-wise"; *In universalibus vero non est vera quae similiter dicitur*; *sed non igitur omnis homo sapiens est*
+"but, not therefore every man is wise"; 351B *non necesse est ita concludere* "it is not necessary so to conclude"; *nec hoc evenit
+necessario*; 351D *verum falsumque non dividit* "does not divide true and false"; *Non igitur ita debet fieri* "Not therefore ought it
+to be done so"; 352A lemma *sed non sunt*; *non plus … si non aliquid addatur*; 352A *neque verum aliquid enuntiavit neque falsum*;
+352B *nisi aliquid addatur*; *neque nomina sunt simpliciter, neque verba*; 352C lemma *nulli illarum idem, nec huic opposita* "the same
+as none of those, nor does its opposite"; 352D *nulli enim similis est earum, … nec … ulli earum idem significat*; 353A lemma *si non
+est eadem*; 353B *non eaedem … non idem significat*; 353C *si non est eadem*; 354A *Neque enim fieri potest … ut utraeque sint verae*
+"For it cannot come about that … both be true" (never "neither").

@@ -1,0 +1,51 @@
+{
+ "_note": "Stint-scoped plate-read record, C11h (stint 8) for 7771, 2026-12-19. MERGE INTO data/plate-reads.json under works.7771. Corners read FIRST on every page. Our scan pp. 179, 180, 181, 182 (cols 347A-354B) collated WORD BY WORD against src/latin/7771 chunks 0019-0021 (depth 'full'); p182 below 354B (head DE CONJUNCTIS ET DIVISIS ENUNTIATIONIBUS, lemma, 354C-D) read for notes only and owed to chunk 0022. Every marker site, TEI fault and doubtful reading re-read on the second printing (w2 pp. 177-180 = (col+7)/2, corners read on all four). RESULT: checked zero on foot notes (pp. 179-182, every layer, foot of both columns); no Greek, no figure; tables 350D (full width, Oppositae/Consentaneae) and 354A-B (Contradictio, crossed diagonals) carried as TEI text; two [cj:] fired (347C 'definitae' for 'indefinitae', both printings; 354A transposition 'non est albus homo' for 'non est homo albus', both printings); five TEI faults (347D dropped 'non'; 351A 'Hoec'; 351B 'Haec' for 'Hoc'; 352D 'elque' -> 'eique' E11; 354B stop not on the plate: pending patches).",
+ "7771": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 11)/2 from p173 (p179 = 347/348 ... p182 = 353/354), read at the corners",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf; PDF page = (column + 7)/2: corners read at p177 (347/348), p178 (349/350), p179 (351/352), p180 (353/354)",
+  "reads": [
+   {
+    "page": "p179",
+    "from": "0347A",
+    "to": "0348D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "347 / 348",
+    "found": "347/348; no notes (foot of both columns read); collated word by word against chunk 0019; 347C 'ut in his quae definitae sunt' both printings (w2 p177): [cj:] read 'indefinitae'; 347D lemma 'non est non justus non homo' both printings, TEI drops the second 'non' (pending patch); 348D lemma ours 'nisi quoa' (italic d without ascender) / w2 'quod' = TEI; 348C lemma ours 'non currit non homo' = TEI / w2 'non currit non.'"
+   },
+   {
+    "page": "p180",
+    "from": "0349A",
+    "to": "0350D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "349 / 350",
+    "found": "349/350; no notes; collated word by word against chunks 0019-0020; full-width table at 350D (Negatio. Consentaneae. Affirmatio. / Nullus homo justus est, | Omnis homo non justus est / Oppositae (vertical, both sides) / Affirmatio. Negatio. / Quidam homo justus est. | Non omnis homo non justus est. / Consentaneae.) = TEI; 350D 'prae-' then blank line (dropped type, stint 1 patch from w2); w2 p178 table 'justus est.' (stop) / ours comma; 350C lemma w2 'est;omnis' / ours 'est, omnis' = TEI"
+   },
+   {
+    "page": "p181",
+    "from": "0351A",
+    "to": "0352D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "351 / 352",
+    "found": "351/352; no notes; collated word by word against chunk 0020; 351A lemma 'Hæc enim opposita' both printings / TEI 'Hoec' (pending patch); 351B 'Hoc enim ex illius' both printings (600 dpi on ours; w2 p179) / TEI 'Haec' (pending patch); 352D ours 'e·que' (damaged i, 600 dpi) / w2 'ei-|que' / TEI 'elque' (pending patch, E11)"
+   },
+   {
+    "page": "p182",
+    "from": "0353A",
+    "to": "0354B",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "353 / 354",
+    "found": "353/354 (left numeral damaged, read 353); no notes (foot of both columns read); collated word by word against chunks 0020-0021 to the end of the Contradictio table at 354B; 353D-354A 'non est albus homo' printed throughout both printings (w2 p180), [cj:] at 354A 'illam quoque quae dicit non est albus homo'; 354A 'ne-|gatio nem' (line-break division, one word); table 354A-B 'Contradictio.' / 'Est albus homo' 'Non est albus homo' / diagonals 'Contra dictio' x2 crossed / 'Est homo albus' 'Non est homo albus' (no stop, both printings; TEI stop, pending patch) / 'Contradictio.'; below 354B (head DE CONJUNCTIS ET DIVISIS ENUNTIATIONIBUS, lemma, 354C-D) read for notes only, owed to chunk 0022"
+   }
+  ]
+ }
+}

@@ -14,6 +14,7 @@ pp. 150–170 (col+7)/2 · pp. 171–172 our scan REPEATS 169–170 · pp. 173�
 | 5 | 0011–0013 (324C–332B) | 3,510 | cj 324D *definitae* (→ *indefinitae*); cj 327C *ut non sit simplex* (intrusive *non*) | 0 notes pp.165–169; p165 owed item collated; 2 pending patches (326D stop missing in TEI; 332A TEI stop not on the plate); 6 printing differences, no action; p169 below 332B owed to 0014 |
 | 6 | 0014–0015 (332B/C–338C) | 2,940 | sic 333B *emaque* (both printings) | 0 notes pp.169,170,173,174; pp.171–172 = repeats of 169–170 (corners read; w2 does NOT repeat: w2 p170–172 = 333–338); p169 owed item collated; 3 pending patches (333B mark missing; 334C *atcere*→*dicere* E11; 338B *vel fiunt*→*vel sunt*); ~10 printing differences, no action; p174 below 338C owed to 0016 |
 | 7 | 0016–0018 (338C/D–346D) | 3,763 | cj 344D *finitimis* (→ *finitis*) | 0 notes pp.174–178; p174 owed item collated; LIBER SECUNDUS edge (342A→341B) = plate order, no fault; 345B/346B table reading order = TEI; 3 pending patches (338C *quoa*→*quod* E11; 344A stop before *Iterum* E11; 344B *dicit.*→*dicit,* E11); ~9 printing differences, no action; chunk 0018 ends at the foot of p178 (346D): nothing owed |
+| 8 | 0019–0021 (347A–354B) | 3,307 | cj 347C *definitae* (→ *indefinitae*); cj 354A *non est albus homo* (→ *non est homo albus*, E13 transposition) | 0 notes pp.179–182; tables 350D, 354A–B = TEI text; 5 pending patches (347D dropped *non* in lemma; 351A *Hoec*→*Haec*; 351B *Haec*→*Hoc*; 352D *elque*→*eique* E11; 354B table stop not on plate); transposition-passage example convention (word order kept: *est albus homo* "is white man"); ~8 printing differences, no action; p182 below 354B owed to 0022 |
 
 ## Orchestrator rulings
 - 2026-12-19 *potestas* = "power", *potentia* = "potency" (as 7773): 0030 contrasts them. 330D fixed in 0013. 7774 *potestas* "potency" left as shipped.
@@ -25,6 +26,7 @@ pp. 150–170 (col+7)/2 · pp. 171–172 our scan REPEATS 169–170 · pp. 173�
 - ~~p165 below 324B: collate with chunk 0011~~ done, stint 5.
 - ~~p169 below 332B: collate with chunk 0014~~ done, stint 6.
 - ~~p174 below 338C: collate with chunk 0016~~ done, stint 7.
+- p182 below 354B (head *DE CONJUNCTIS ET DIVISIS ENUNTIATIONIBUS*, lemma, 354C–D): collate with chunk 0022 (read for notes by stint 8: zero).
 - 389A "mulum": check the second printing.
 
 ## Chunk table (Latin words, columns), from stint 1
