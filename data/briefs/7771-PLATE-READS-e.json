@@ -1,0 +1,61 @@
+{
+ "_note": "Stint-scoped plate-read record, C11e (stint 5) for 7771, 2026-12-19. MERGE INTO data/plate-reads.json under works.7771. Corners read FIRST on every page. Pages 165-169 (cols 324C-332B) collated WORD BY WORD against src/latin/7771 chunks 0011-0013 (depth 'full'); p165 collated below 324B (head DE REGULIS OPPOSITORUM and 324C-D, the item stint 4 owed); p169 collated to 332B, 332B-D read for notes only (owed to the stint translating 0014). Marker sites and doubtful readings re-read on the second printing (w2 pp. 165-169, corners read). RESULT: checked zero on foot notes (pp. 165-169, every layer, foot of both columns); no Greek, figure or table; two TEI punctuation faults (326D, 332A: pending patches); two [cj:] fired (324D, 327C).",
+ "7771": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 7)/2 for pp. 150-170 (p165 = 323/324 ... p169 = 331/332, read at the corners)",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf; PDF page = (column + 7)/2, corners read at p165 (323/324), p166 (325/326), p167 (327/328), p168 (329/330), p169 (331/332)",
+  "reads": [
+   {
+    "page": "p165",
+    "from": "0324C",
+    "to": "0324D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "323 / 324",
+    "found": "323/324; no notes (foot of both columns read); head DE REGULIS OPPOSITORUM and 324C-D collated word by word against chunk 0011 (the part stint 4 owed); 324D 'definitae' (both printings, w2 p165) [cj:]; 324C ours 'universalter' (600 dpi, li worn) / w2 'universaliter' = TEI; w2 'sum universaliter', w2 omits 'si' before 'sibi angulariter' (printing differences, no action)"
+   },
+   {
+    "page": "p166",
+    "from": "0325A",
+    "to": "0326D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "325 / 326",
+    "found": "325/326; no notes; collated word by word against chunk 0011; 326C 'demonstrat;' semicolon (600 dpi) = TEI; 326D 'subjecit.' stop printed (both printings, w2 p166), TEI lacks it (pending patch)"
+   },
+   {
+    "page": "p167",
+    "from": "0327A",
+    "to": "0328D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "327 / 328",
+    "found": "327/328; no notes; collated word by word against chunks 0011-0012; 327A 'aliquis' (both printings, crux); 327C 'ut non sit simplex' (both printings, w2 p167) [cj:]; 328C 'et tunica alba' (both, crux); 328D 'id | circo' line-break division (w2 'id-|circo'); w2 'si quid dicat' / ours 'si quis'; w2 'non erit nullus intellectus' / ours 'ullus' (TEI follows ours)"
+   },
+   {
+    "page": "p168",
+    "from": "0329A",
+    "to": "0330D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "329 / 330",
+    "found": "329/330; no notes (foot of both columns read); signature PATROL. LXIV. / 11; head DE FUTURIS CONTINGENTIBUS (329B); collated word by word against chunks 0012-0013; plate = TEI"
+   },
+   {
+    "page": "p169",
+    "from": "0331A",
+    "to": "0332B",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "331 / 332",
+    "found": "331/332; no notes (foot of both columns read); collated word by word to 332B (end of chunk 0013); 332A no stop after 'alioque negante' (600 dpi; w2 p169 the same), TEI has one (pending patch); 332A 'dicturus, est alius' (both printings, crux); 332B-332D read for notes only, owed to the stint translating 0014"
+   }
+  ]
+ }
+}

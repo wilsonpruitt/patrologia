@@ -109,7 +109,7 @@ Wilson's rulings are binding: *colligere* "to infer", *subalternus* "subaltern".
 | *possibilis; impossibilis; posse* | possible; impossible; can | 330B | |
 | *contingens; contingere* | contingent; to be possible / to happen (by sense) | 329B | *futura contingentia* "future contingents" |
 | *utrumlibet; ad utrumlibet* | either-way; to either way | 314A | **new**. *ad utrumlibet* "to either way" |
-| *potestas; actus* | potency; act | 306C | *actu* "in act" |
+| *potestas; potentia; actus* | power; potency; act | 306C | *actu* "in act". **ORCHESTRATOR RULING 2026-12-19:** *potestas* "power", *potentia* "potency" (as 7773), because 0030 (381A) sets them against each other (*non omnem potestatem … esse potentiam*); 7774's *potestas* "potency" left as shipped. 330D *potentia* corrected to "potency" |
 | *modus* | mode / manner | 295A | "mode" for the modal propositions (*DE ENUNTIATIONIBUS MODORUM*), "manner / way" otherwise |
 | *substantia; accidens* | substance; accident | 297D | *secundum accidens* "according to accident" |
 | *genus; species; differentia; proprium* | genus; species; difference; property | 296B | |
@@ -421,3 +421,103 @@ in their places ("what is, not to be … what is not, not to be"); 318B *Neque e
 … neque falsae* (above); 322A–B *contrariae non sunt … contraria non est*; 322D lemma *non est verum*; 323A *hoc non dicit* carried and
 marked `[cj:]`; 323A *in nulla … affirmatione concedit* "he grants … in no affirmation"; 323C–D *non omnis homo albus est* "not every man
 is white" (never "no man"); 324A–B *nec contrarie* (above); f01 *neq;* "nor" (×2) and *non est / non dicitur*; f02 *non est*.
+
+## Stint 5 (chunks 0011–0013)
+
+Stint 5 (C11e, Opus, 2026-12-19): chunks **0011–0013** (cols 324C–332B, 3,510 Latin words) translated and collated word by word
+at the plate on our scan pp. 165–169 (corners 323/324, 325/326, 327/328, 329/330, 331/332; p165 collated below 324B, the item stint 4
+owed: head *DE REGULIS OPPOSITORUM* and 324C–D; p169 collated to 332B, the rest of the page, 332B–D, read for notes only and owed to
+0014). Signatures p168 `PATROL. LXIV.` / `11`. **Foot notes: checked zero on pp. 165–169** (every layer, foot of both columns). No
+Greek, no figure, no table in the range. Every marker site and doubtful reading re-read on the second printing (w2 pp. 165–169 =
+(col+7)/2, corners 323/324, 325/326, 327/328, 329/330, 331/332 read). Stopped at 0013 (3,510 words): with 0014 the stint would have run
+to 4,949.
+
+**Apparatus fired in 0011–0013: 0 `[sic:]` · 2 `[cj:]` · 0 `[var:]` · 0 `[d:]` · 0 `[ed:]` · 0 `[nt:]` (no `[cn:]`).**
+**TEI faults found: 2** (punctuation), filed in `data/briefs/7771-PENDING-TEI-PATCHES.md`.
+
+- **324D, 0011 ⟦p4⟧ s1 `[cj: *definitae*; read *indefinitae*, "indefinite"]`.** Both printings (ours p165, w2 p165) *Quae vero sunt,
+  inquit, definitae, ut neque universalem habeant, neque particularem determinationem*: propositions with neither determination are
+  the indefinite ones (the lemma glossed, *universalium non universaliter*; 0010 ⟦p1⟧ s2 *indefinitae vocantur*; 325B *indefinitam
+  affirmationem negationemque*). The faithful English calls them "definite": a dropped *in-*, literal + `[cj:]`.
+- **327C, 0012 ⟦p2⟧ s6 `[cj: *ut non sit simplex*; read *ut sit simplex*, "that it is simple"]`.** Both printings (ours p167, w2 p167)
+  *Eoque fit, ut non sit simplex propositionis significatio, et quae unum significet, una sit*: the paragraph has just shown that one
+  predicate of one subject signifies single things, so the signification is simple and the proposition one; the printed *non* makes the
+  English deny it in the same breath as *una sit*. An intrusive negative: literal + `[cj:]` (Wilson's ruling (2), tier brief).
+- **326D, 0011 ⟦p12⟧ s1, TEI fault:** TEI *exemplorum subjecit* without a stop; both printings print *subjecit.* The English has the
+  stop. The clause *et in medio exemplorum subjecit* "and he subjoined in the middle of the examples" has no object (the lemma that
+  follows is what he subjoined); rendered as printed.
+- **332A, 0013 ⟦p6⟧ s3–s4, TEI fault:** TEI *alioque negante. Socrates coenaturus non est*; both printings (ours p169 at 600 dpi, w2
+  p169) have NO stop after *negante*: the stamped sentence break is the TEI's, not Migne's. The English runs on across ⟦s4⟧ ("and
+  another denying ⟦s4⟧ Socrates is not going to sup [0332A], that both happen true …?"), the question closing at s4's end as printed.
+  The anchor `[0332A]` (Latin *coenaturus [0332A] non est*) stands at the end of its clause.
+- **327A, 0011 ⟦p14⟧ s4 *Et erit id quod ait aliquis, vel de alio idem.*** Both printings *aliquis*. The words cited are the lemma's
+  second clause (*Si autem aliud aliquid de eodem vel de alio, idem*), so *aliquid* (or *ait: aliud*) is the likely sense; but
+  "what someone says" asserts nothing false about the argument, so crux only, rendered literally: "And this will be what someone says,
+  or of another the same."
+- **328C, 0012 ⟦p10⟧ s2 *si quis enim dicat, et tunica alba*:** both printings *et* (sense *est*, "a tunic is white", as the lemma and
+  s3). A real word that misleads no one: rendered "and a tunic white", crux only.
+- **328D, 0012 ⟦p12⟧ s2 *Nihil autem id circo*:** ours prints *id* at the end of a line and *circo* at the start of the next, no hyphen
+  (w2 *id-|circo*, hyphenated): one word by the 2026-12-04 line-break ruling, "for this reason". TEI `id circo` carried as is (a
+  line-break artefact, not patched).
+- **328A, 0012 ⟦p6⟧ s2 *ut subjecti quoque simplex significatio servet*:** both printings *servet* (intransitive; sense *servetur*).
+  Rendered "keep simple"; crux only.
+- **328A, 0012 ⟦p6⟧ s3 *vel quodlibet in propositione verbum*:** §0 holds *verbum* = "verb" throughout; here the sense is "any word"
+  (the example that follows equivocates in the SUBJECT, *tunica*). Kept "any verb whatever" per §0; the sense is recorded here.
+- **328B–329A, 0012 ⟦p8⟧, ⟦p12⟧ *liber*:** the equivocation (*liber* "free" / *Liber* = Dionysius) has no English carrier, so the word is
+  carried in Latin, in italics as a carried Latin word (as stint 2's *notamen*), lower-case as printed: "as *liber*", "Dionysius is
+  called *liber*, and the free-born man", "a man is *liber* if thou refer it to free birth". *ingenuus* "free-born (man)";
+  *ingenuitas* "free birth".
+- **328D, 0012 ⟦p12⟧ s2 *talis juncturae quae res sibimet incontextas copulant*:** singular *juncturae*, plural *copulant*; rendered
+  "of such a juncture, which couple things not interwoven with one another", the mismatch kept.
+- **328D–329A lemma *neque enim est aliquis homo equus*** "for neither is anyone a man horse" and the re-quotation (329A) ***Neque enim
+  est aliquid homo equus*** "For neither is anything a man horse": two printed wordings, both rendered as printed. *homo equus* "a man
+  horse" (no hyphen, as printed).
+- **332A, 0013 ⟦p6⟧ s5 *unus ergo eorum verum dicturus, est alius mentietur*:** both printings put the comma before *est* (sense
+  *dicturus est, alius mentietur*). Rendered "one of them therefore is about to speak the truth, the other will lie"; the displaced
+  comma is recorded here, not reproduced (it would strand *est*).
+- **329D, 0013 ⟦p2⟧ s4 *et ita rursus falsa negatio est in praesentibus quoque idem esse necesse est*:** no stop between the clauses
+  on the plate (ours p168); the run-on kept (Pattern 8). s3–s4: the plate's full stop after *veneno peremptus est* splits the example
+  pair (*Socrates veneno peremptus est. Socrates veneno peremptus non est, vera est affirmatio*): kept.
+- **325D, 0011 ⟦p8⟧ s3** ends with a full stop on the plate (an unmarked question): kept.
+- **0013 *utrumlibet*:** the term (*utrumlibet vocamus / vocatur*, 330C–D, s10, s14) "either-way" per §0; where it is the plain pronoun
+  with a partitive or an apposed pair (s11 *utrumlibet contingit, aut affirmatio, aut negatio*; s15; s29 *utrumlibet ipsorum*) "either
+  one", as stint 3's *utrumlibet horum*. *potentia* (s14) "power" (kept apart from *potestas* "potency") [superseded by the orchestrator ruling in §0: "potency"].
+- **0013 ⟦p2⟧ s8 *in singularibus atque individuis praedicamentis*; ⟦p4⟧ s23 *singularium praedicamentorum*:** "categories" per §0
+  (sense: the singular predicated terms), as stints 1–2 held it.
+- **0013 ⟦p2⟧ s1 *dicit definite, unam semper veram*:** the plate's comma after *definite* is kept ("He says of … , definitely, that one
+  is always true"). *privata conspiratione* "by a private conspiracy"; *Veientes* "the Veientes"; *veneno peremptus* "done away with by
+  poison" (*perimere* as stint 4).
+- **0013 *pransurus / prandere*** "going to dine / to dine"; ***coenaturus*** "going to sup" (two meals, two verbs). *in Arietem* "into
+  the Ram". *lavandus* "to be washed".
+- **0011 ⟦p6⟧ s1 *Documentum*** "evidence"; *probatio* "proof". ⟦p8⟧ s1 *Tacitae hominum dubitationi* "the unspoken doubt of men".
+  ⟦p14⟧ s5 *contendit* "presses on"; 0013 *contendit astruere / probare* "strives to establish / to prove".
+- **0012 ⟦p1⟧ lemma *vel cum sit universale universaliter, vel non similiter*** rendered literally "either when the universal is
+  universally, or not similarly".
+- **0011 ⟦p2⟧ s7 *ad unum idemque relatum*** "to one and the same relative" (the relative term of the familiar list of conditions).
+
+**Terms §0 lacks (used here; propose for the glossary):** *documentum* "evidence" (325A); *probatio* "proof" (325B); *dubitatio* "doubt"
+(325C); *inductio* "induction" (326C); *proportionaliter* "proportionally" (326B); *revolvere* "to go back over" (327B, 327C);
+*fictitius (exemplum)* "feigned (example)" (328B); *ingenuus; ingenuitas* "free-born; free birth" (328B, 329A); *liber* carried (328B);
+*tunica* "tunic" (328B); *junctura* "juncture"; *incontextus* "not interwoven" (328D); *multiplex* "manifold" (329A); *particularitas*
+"particularity" (329C); *individuum* "individual" (329C); *calvus; calvitium* "bald; baldness" (330B); *potentia* "power" (330D);
+*argumentatio* "argumentation" (330D, as the tier); *astruere* "to establish"; *indiscretus* "undiscerned"; *volubilis* "shifting"
+(331C); *eventus* "outcome" (331B); *variabilis; instabilis* "variable; unstable"; *mendax* "lying" (329C).
+
+**Differences between the two printings, 324C–332B (no action; our TEI follows our scan, which construes at each):** 324C ours
+*universalter* (so it reads at 600 dpi: *li* worn or run together, no dot) / w2 *universaliter* (TEI *universaliter*); 324C w2 *sum
+universaliter* (for *sunt*) / ours *sunt*; 324C–D w2 *negationes sunt, sibi angulariter* (no *si*) / ours *si sibi*; 328C ours *si quis
+dicat* / w2 *si quid dicat*; 328D ours *non erit ullus intellectus* / w2 *non erit nullus intellectus* (a double negative in w2 only);
+328D ours *id | circo* (no hyphen) / w2 *id-|circo*. The two printings set every page of the range with different line breaks.
+
+**Polarity read (0011–0013), every *non, nec, neque, nisi, nullus, nihil, nemo, nondum, nunquam* checked paragraph by paragraph against
+the English (counted per paragraph; where the counts differ the English splits a *neque … aut … aut* into "neither … nor … nor" or
+renders *non possit / non potest* as "cannot"):** all carried. 324D lemma *non semper haec quidem vera est* "not always is this one
+true"; 325A *Neque enim quidam, aut nullus, aut omnis* "neither some, nor no, nor every"; 325C lemma *nondum est* "it is not yet", and
+the re-quotation *et non est* "it also is not"; 325D–326A *non est homo albus / nullus homo albus est* kept apart throughout ("a man is
+not white" / "no man is white", never conflated); 326A *neque tamen omnes esse non albi* "and yet not all be not white" (both
+negations); 327B *non omnis vera vel falsa contradictio* "not every contradiction is true or false"; 327C *ut non sit simplex* carried
+and marked `[cj:]`; 328B *non est illa una affirmatio, neque una negatio*; 329A *nam si jungantur homo et equus, fit nihil*; 329B lemma
+*nec in his necesse est*; 329C *non omnes Fabii perierunt* "not all the Fabii perished" (never "none"); 330C *nondum facta est*; 330D
+*non interclusum est* "it is not shut off"; 331A *potest non evenire negatio* "the negation can not come about" (the possibility of
+failing, not an impossibility); 331C *non est impossibile* "it is not impossible"; 332A *veri … esse non possunt* "cannot both be in
+the true" (not "neither"); 332B lemma *et si non est, mentitur*.
