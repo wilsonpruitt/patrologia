@@ -1163,3 +1163,144 @@ potest, nec hoc in solis possibilibus*; 367C lemma *nunquam simul in eodem verae
 368A *simul esse non possint* "cannot be at once"; *simul esse non poterit* "will not be able to be at once"; 368A *non oportet dici*
 "one ought not to say"; 368B *non dicenda est illa esse negatio* "that must not be said to be the negation"; lemma 368C *non possibile,
 non contingens, non impossibile, non necessarium, non verum* (five carried).
+
+## Stint 11 (chunks 0027–0028)
+
+Stint 11 (C11k, Opus, 2026-12-19): chunks **0027–0028** (cols 368C/D–375D, 3,141 Latin words) translated and collated word by word
+at the plate. **PDF pages read (our scan `pl064.pdf`, (col+11)/2), corners first:** **p189** (367/368) collated below 368C (commentary
+*Regulam dat universalem …*, 368C–D, and the full-width *Oppositiones* table at the foot: the item stint 10 owed); **p190** (369/370);
+**p191** (371/372); **p192** (373/374); **p193** (375/376), collated down the left column to the end of the lemma *At vero illud … quod sane
+est inconveniens.* (375D). The rest of p193 (375D *Dicimus ei quod …* and all of col. 376) read for notes only and owed to 0029.
+**Second printing** (`patrologiaecurs12unkngoog.pdf`): ⚠ **the map shifts and a leaf is missing.** w2 p187 = 367/368 (stint 10),
+**p188 = 371/372**, p189 = 373/374, p190 = 375/376, p191 = 377/378 (corners read on all): from 371 the map is **(col+5)/2**, and **the
+w2 scan has no 369/370 page at all.** For cols 369–370 the only other witness is the THIRD COPY `raw/scans/pl064-w3/pl64-w3.pdf`
+(a Google scan of the FIRST printing, same setting as ours): **p191 = 369/370, (col+13)/2** (corners read), used for every doubtful
+reading on 369–370; it is a second photograph, not a second printing. Every marker site, TEI fault and doubtful reading on 371–375 re-read
+on w2. **Foot notes: checked zero on pp. 189 (below 368C), 190, 191, 192, 193** (every layer, foot of both columns). No Greek, no figure.
+
+**Apparatus fired in 0027–0028: 0 `[sic:]` · 2 `[cj:]` · 0 `[var:]` · 0 `[d:]` · 0 `[ed:]` · 0 `[nt:]` (no `[cn:]`).**
+**TEI faults found: 4** (one letter E11, one word E11, one punctuation E11, one hyphen), filed in `data/briefs/7771-PENDING-TEI-PATCHES.md`.
+
+- **369D, 0027 ⟦p26⟧ s5 `[cj: *ut sit*; read *ut non sit*, "that it not be"]`.** Our scan p190 and the third copy p191 (both first
+  printing; no second printing exists for this leaf) *sed quod potest fieri ut non sit, non est impossibile ut non sit: ergo quod contingit
+  non esse, non est impossibile ut sit, sed quod non est impossibile non esse, non idcirco …*. The second order runs *possibile non esse →
+  contingit non esse → non impossibile non esse → non necessarium non esse*; the conclusion drawn after *ergo* repeats the clause just
+  proved, which has *ut non sit*, and the next clause takes it up as *quod non est impossibile non esse*. The faithful English concludes
+  a different (unargued) proposition. A dropped *non*, the author's own text settling it: literal + `[cj:]` (Wilson's ruling (2)).
+- **374B, 0028 ⟦p14⟧ s5 `[cj: *hoc necesse est non esse*; read *hoc necesse est esse*, "this is necessary to be"]`.** Both printings (ours
+  p192, w2 p189) *Rursus quod impossibile est non esse, hoc necesse est non esse. Rursus quod impossibile est non esse, hoc necesse est esse,
+  ut igni …*. The first sentence states the contrary of the lemma (*Quod vero impossibile est non esse, hoc necessarium est esse*, 373C) and
+  of the sentence that follows it; an intrusive *non*, literal + `[cj:]`. With the conjectured reading s5 and s6 say the same thing (the
+  first is probably a garbled anticipation of the second); the marker does not resolve that, it only stops the English asserting the false
+  equivalence.
+- **0371B, 0027 ⟦p32⟧ s4, TEI fault (E11):** TEI `contrad ctoriae`; ours p191 *contrad ctoriæ* (the *i* not inked), w2 p188
+  *contradictoriæ*. English "as contradictories"; pending patch. (Ours sets the same worn gap in *contrad ctoria* at 372C, where the TEI
+  already reads *contradictoria*.)
+- **0372A, 0027 ⟦p34⟧ s1, TEI fault:** TEI `ejus-quae`; both printings *ejus quæ* (no hyphen, mid-line). Markup; pending patch.
+- **0371D–0372C, 0028 ⟦p3⟧ s2, TEI fault (E11, punctuation):** TEI *non possibile est esse.* at the foot of 371D, then `[0372C]` *illa quae
+  dicit … comitatur*; ours p191 a round mark at the baseline (600 dpi: point or worn comma, not decidable), w2 p188 a comma. The stop breaks
+  *eam … comitatur*; the English carries the comma; pending patch. (w2 *ea quæ* for ours *eam quæ* = TEI: ours construes, no action.)
+- **0373D–0374B, 0028 ⟦p14⟧ s4, TEI fault (E11):** TEI and ours p192 (300 and 600 dpi, heavy ink) *junctum eum esse efficit*; w2 p189
+  *junctum cum esse efficit*. *cum esse* answers *ad id quod est non esse* in the same sentence; *eum* has no antecedent. English "joined
+  with to be"; pending patch; no marker.
+- **370D, 0027 ⟦p28⟧ s8 *Negatio vero impossibilia*:** TEI *impossibilia*. On our scan p190 (300 and 600 dpi) and on the third copy p191
+  the last letter of the word is a damaged sort (not a clean *a*, not a clean *s*), and no second printing exists for this leaf. The
+  sentence is the pair of s7 (*affirmatio impossibilis*) and of s6 (*Negatio vero impossibilis, ea quae dicit*): sense "the negation of
+  the impossible", E12 style, **crux only, no patch** (a reading not seen is not written), no marker.
+- **370A, 0027 ⟦p26⟧ s7 *quod igitur necesse est, non esse impossibile est esse*:** both first-printing copies (ours p190, w3 p191) set the
+  comma after *necesse est* (sense *necesse est non esse, impossibile est esse*, the third order's last step). Rendered by the sense,
+  "what therefore is necessary not to be, is impossible to be"; the displaced comma is recorded here, not reproduced (it would strand *non
+  esse*), as stint 5 did at 332A.
+- **369A, 0027 ⟦p13⟧ *verum est / verum non est / non verum est / non verum non est*:** the argument is where *non* stands, so the
+  Latin word order is kept (as stint 8's transposition passage): "true is / true is not / not true is / not true is not". Elsewhere
+  *verum, non verum* (the lemma's pair) "true, not true".
+- **CONVENTION, the modal tables (0027–0028; for C14).** Cells by stint 10's modal formulas, capitalised as the plate's cells: *Possibile est
+  (non) esse* "It is possible (not) to be", *Non possibile est (non) esse* "It is not possible (not) to be"; the same for *impossibile,
+  necessarium / necesse* (both "necessary": §0 gives one English to *necesse* and *necessarius*, so *Necessarium est esse* (the
+  *Oppositiones* tables) and *Necesse est esse* (the others) read alike; recorded here). **Finite *contingit esse*** (new in this range)
+  "it is contingent to be", *non contingit esse* "it is not contingent to be" (stint 10's infinitive *contingere esse* "to be contingent to
+  be" kept for the infinitive, 371A); *contingens esse* "contingent to be". In the argument *contingit aliquando ut sit* "it is contingent at
+  some time that it be" (Boethius equates it with *contingit esse*: *et hoc est contingit esse*), but non-modal *contingit* "it happens"
+  (0027 ⟦p33⟧ s3 lemma *contingit enim esse veras utrasque* "for it happens that both are true"; 0028 ⟦p26⟧ s2 lemma *Quare contingit*).
+  Labels: *Oppositiones* "Oppositions"; *Affirmatio / Negatio* "Affirmation / Negation"; *Contradictio* "Contradiction"; *Contraria*
+  "Contrary"; *Consentientes* "Consenting"; the plate's abbreviations carried as abbreviations (*contradict.* "contradict.", *Affirm.*
+  "Affirm.", *impossib.* "impossib.", *possib.* "possib."); stops and their absence as printed in each cell.
+- **The tables: how many, where, reading order.** Eight in the range, all carried as the TEI's text paragraphs (§1.7), one English row per
+  printed row, in the TEI's order, which is the plate's: **(1)** p189 foot, full width under 367D/368D, *Oppositiones* I (4 rows, two
+  cells); **(2)** p190 head, full width over 369A/370A, *Oppositiones* II (label on the first row, as on the plate; TEI bare `[0369]`);
+  **(3)** p190 left column 369B–C, the *subscriptio* (8 rows of two cells, in the column, not full width; the band letter C beside row 5,
+  the TEI's `[0369C]`); **(4)** p191 head, full width over 371A/372A (3 rows, four cells, *contradict.*; TEI bare `[0371]`); **(5)** p191
+  middle, full width between 371C/372C above and 371C–D/372C–D below, the brace table (two braced groups: *Affirmatio. Necesse est (non)
+  esse. { Contradictio / Contraria } { … } { Negatio / Affirmatio }*), carried as the TEI's two lines per group, 0027 ⟦p35⟧–⟦p36⟧ and 0028
+  ⟦p1⟧–⟦p2⟧ (stint 1's patch *sese* → *esse* confirmed at the plate: *Necesse est esse.*); **(6)** p192 head, full width over 373A/374A (2
+  rows); **(7)** p192 middle, full width between 373B/374B above and 373C/374B below (5 centred lines); **(8)** p193 left column 375A, the
+  *Consentientes* table (8 rows in the column). **Reading order confirmed at the plate for all three TEI descents:** 368D→`0367` (p189: both
+  columns end, then table 1 across the foot; p190 opens with table 2, then 369A); 372C→371C (p191: 371A–C left and 372A–C right above,
+  table 5 across, then the LEFT column below, 371C–D, then the RIGHT, 372C–D; the TEI repeats `[0371C]` and `[0372C]` at the resumptions);
+  374B→`0373` (p192: 373A–B left, 374A–B right, table 7 across, then 373C–D left, then 374B–D right; the TEI's bare `[0373]` opens the
+  lower left column and `[0374B]` repeats at the lower right). TEI = plate throughout: no fault.
+- **Ambiguous *sequi*.** With two neuter terms (*id … illud*) or two infinitive phrases, the Latin does not show which follows which; the
+  English takes the direction the argument and the tables fix (possible → not impossible → not necessary; not possible → impossible →
+  necessary not), using "is followed by" where the following term stands second (0027 ⟦p14⟧ lemma, ⟦p27⟧ s2; 0028 ⟦p3⟧, ⟦p6⟧ s3, ⟦p14⟧,
+  ⟦p25⟧ s2, where *ut id quod esset possibile sequeretur illud quod est non necessarium* is fixed by *secundum praecessionem possibilis*).
+  The lemma 0028 ⟦p26⟧ s1 keeps the Latin order and its ambiguity ("that which is possible to be, not impossible to be follows").
+- **0028 ⟦p3⟧ s3 and ⟦p6⟧ s1 *contradictio ejus quae est, necesse (est) esse*:** both printings. Read as "the contradiction of that which
+  is, necessary to be", this misnames the term (the contradiction of *necesse esse* is *non necesse esse*); read as "its contradiction,
+  which is, necessary to be" (*ejus* = *non necesse esse*), it says what the argument needs. Rendered literally by the formula used
+  everywhere else ("the contradiction of that which is, it is necessary to be"); crux only.
+- **0028 ⟦p14⟧ s17 *et hanc quoque sequitur id quod proponimus, non impossibile est non esse, non necesse est non esse*:** *hanc* has no
+  clear antecedent; the pair named is the second row of the *Consentientes* table. Rendered literally; crux only.
+- **0028 ⟦p6⟧ s7–s8:** the plate's stop after *possibile est non esse* (both printings) strands *sed negationem eam quae est …* from the verb
+  of the next sentence (*Non sequitur affirmatio …*): kept (Pattern 8), the English s7 ending on "of that affirmation which is, it is possible
+  not to be." **⟦p14⟧ s10, s12** (*Nam quoniam non impossibile esse, sequitur possibile esse.*; *Rursus id quod est impossibile esse, quoniam
+  sequitur non possibile esse.*): subordinate clauses standing alone between stops, kept as printed.
+- **0028 ⟦p24⟧ s1 lemma *An certe impossibile est sic poni necessarii contradictiones.*** an unmarked question, stop as printed (both
+  printings). ⟦p25⟧ s1 *Forte, inquit* is Boethius's "Perhaps, he says", not an editor's *Forte*.
+- **0027 ⟦p1⟧ s3:** *aut ad id quod dicimus est, et non est, apponamus* has no second *aut*; "either to that which we say" kept. *in
+  contrarium disponantur* "are disposed contrariwise".
+- **0027 ⟦p13⟧ s1 *ad demonstrationem omnium modorum valet*** "is of worth for the demonstration of all the modes" (*valere* "to be worth",
+  as stint 10; *idem valere* "to be worth the same", 0028 ⟦p14⟧).
+- **0028 ⟦p13⟧ lemma s1 *quoniam contrariae impossibile necessario redditur idem valens*** "that the impossible is rendered to the
+  necessary of the contrary as worth the same"; s4 *haec econtrario* "these from the contrary".
+- **0028 ⟦p12⟧ s4 *integre descriptum esse ratione perspiciet*** "he will perceive by reason that it has been described entirely"
+  (*perspicere* "to perceive" here; stint 10 "to examine").
+- **Anchors:** 0027 ⟦p1⟧ s3 `[0368D]` after "a certain predicate" (Latin *praedicatum [0368D] est … quoddam*); ⟦p14⟧ s5 "not [0369B] to
+  be"; ⟦p26⟧ s5 "has such [0369D] a consequence"; ⟦p27⟧ s2 "the negation [0370C] of the impossible"; 0028 ⟦p3⟧ s2 `[0372C]` before "is
+  accompanied" (Latin *esse. [0372C] illa quae dicit … comitatur*), "to be [0372D] cold"; ⟦p6⟧ s4 "necessary [0374A] to be"; ⟦p14⟧ s16
+  "in converse manner [0375A] rendered"; ⟦p23⟧ s1 "made [0375B] contrariwise". Order unchanged throughout.
+
+**Terms §0 lacks (used here; propose for the glossary):** *regula* "rule"; *ordinare* "to order"; *ordo* "order" (*ordine converso* "in
+converse order"); *series* "series"; *in contrarium* "contrariwise" (*in contrarium locatae / ductae* "placed / drawn contrariwise");
+*conversim* "conversely" (§0 *convertere* "to convert": *convertitur* "is converted", *conversae* "converted", *conversio* "conversion");
+*econtrario* "from the contrary"; *contrario modo* "in a contrary manner"; *contrarietas* "contrariety"; *subscriptio* "subscription" (the
+table written below); *descriptio* "description" (as stint 4); *praecessio* "precedence"; *socius* "companion"; *comitari* "to accompany" (as
+stint 9); *expedire* "to dispatch"; *pertractare* "to treat thoroughly"; *commode* "fittingly"; *consequentes / consequentia* "consequents /
+consequence"; *demonstratio* "demonstration"; *liquere* "to be clear"; *reticere* "to pass over in silence"; *reprehendere* "to reprove";
+*flectere* "to bend"; *proprietas* "property"; *collocare* "to place"; *inchoare* "to begin"; *permutare* "to interchange" (as stint 8);
+*speculari* "to consider" (as stint 10); *idem posse* "to be able to do the same" ("can do the same"); *valere* "to be worth" (as stint
+10); *ignis; calor; frigidus* "fire; heat; cold"; *inesse* "to be in" (as stint 4); table labels *Oppositiones, Consentientes, Contraria*
+(above).
+
+**Differences between the printings and copies, 368C–375D (no action unless stated):** 369–370 have no second-printing leaf (w2 skips from
+367/368 to 371/372); 369B lemma ours and w3 *illa quæ est. necesse* (a point) / TEI comma: construes either way, no action; 371B ours
+*contrad ctoriæ* / w2 clean (pending patch); 371D ours *eam quæ* = TEI / w2 *ea quæ*; 371D foot ours a round mark / w2 comma / TEI stop
+(pending patch); 372A lemma w2 *sequntur* / ours *sequuntur* = TEI; 372A ours *non impossibile. contradictionem* (a point) / w2 comma = TEI;
+373D ours *eum* = TEI / w2 *cum* (pending patch). Worn sorts on ours only (TEI follows the sound reading): 372C *contrad ctoria*, 372D
+*ne·esse*, *quæ e t*, 373A *Dissimill*, 373B *inte re*, 369B lemma *Consequen'iæ … nen'ibus*. The two printings set 371–375 with different
+line breaks.
+
+**Polarity read (0027–0028), every *non, nec, neque, nullus, nihil, nunquam, nisi, minime, nemo* counted paragraph by paragraph against the
+English (*not, no, never, neither, nor, nothing, none, cannot*), the `[cj:]` text excluded: Latin and English agree in all 36 paragraphs of
+0027 and in 25 of 26 of 0028**; the one difference is 0028 ⟦p12⟧, where the English *unlike* (for *Dissimili*) is counted and the Latin
+*dis-* is not (2/3). All carried. The modal formulas keep every *non* in its place: *non possibile est non esse* "it is not possible not to
+be", never "it is necessary"; 0027 ⟦p13⟧ *verum non est … non verum est … non verum non est* in the Latin order; 0027 ⟦p26⟧ (72 negatives)
+*non idcirco jam necesse est esse* "is not for that reason already necessary to be", *non est impossibile ut non sit*, *ut sit* carried and
+marked `[cj:]`, *quod nunquam contingit, nunquam esse potest* "what is never contingent, can never be", *non contingit coelum non moveri*
+"it is not contingent for the heaven not to be moved"; 0027 ⟦p32⟧ *affirmatio non sequitur affirmationem*; ⟦p33⟧ lemma *Non enim est
+negatio … non necesse est esse* "For the negation … is not, it is not necessary to be"; *non eodem modo* "not in the same manner"; ⟦p34⟧ *non
+sequitur … sed potius contraria*; *quae tametsi non significent necessitatem*; 0028 ⟦p3⟧ *neque enim dici potest consentire* "for neither
+can … be said to consent"; *necesse est non esse ignem frigidum, non necesse est esse ignem frigidum* "it is necessary for fire not to be
+cold, it is not necessary for fire to be cold"; ⟦p6⟧ *quae non sunt contradictoriae*; *non sequitur*; ⟦p14⟧ *nullus enim dixerit* "for no
+one would say"; *non ergo necesse est esse* "not therefore is it necessary to be"; s5 *hoc necesse est non esse* carried and marked
+`[cj:]`; *ut igni impossibile est non inesse calorem* "as it is impossible for heat not to be in fire"; ⟦p25⟧ *nam si non* "for if not";
+*non a possibili inchoandum* "one must not begin from the possible"; *non igitur verum est* "therefore it is not true".

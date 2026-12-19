@@ -1,7 +1,7 @@
 # C11 run — 7771 *In De interpretatione, editio prima* (PL 64.293D–392D). Opus, Wilson GO 2026-12-19. Brief `data/briefs/BOETHIUS-C11-BRIEF.md`.
 
 ## Page map (stint 1, all 52 pages read at the corners)
-pp. 150–170 (col+7)/2 · pp. 171–172 our scan REPEATS 169–170 · pp. 173–201 (col+11)/2. Second printing (col+7)/2 (p144, 150–153, 163–164, 178).
+pp. 150–170 (col+7)/2 · pp. 171–172 our scan REPEATS 169–170 · pp. 173–201 (col+11)/2. Second printing (col+7)/2 (p144, 150–153, 163–164, 178) to p187 = 367/368; **w2 has no 369/370 leaf**, then (col+5)/2 (p188 = 371/372 … p191 = 377/378; stint 11). Third copy `pl064-w3` (first printing) p191 = 369/370, (col+13)/2.
 
 ## Stint log
 | stint | chunks | Latin words | markers | notes |
@@ -17,6 +17,7 @@ pp. 150–170 (col+7)/2 · pp. 171–172 our scan REPEATS 169–170 · pp. 173�
 | 8 | 0019–0021 (347A–354B) | 3,307 | cj 347C *definitae* (→ *indefinitae*); cj 354A *non est albus homo* (→ *non est homo albus*, E13 transposition) | 0 notes pp.179–182; tables 350D, 354A–B = TEI text; 5 pending patches (347D dropped *non* in lemma; 351A *Hoec*→*Haec*; 351B *Haec*→*Hoc*; 352D *elque*→*eique* E11; 354B table stop not on plate); transposition-passage example convention (word order kept: *est albus homo* "is white man"); ~8 printing differences, no action; p182 below 354B owed to 0022 |
 | 9 | 0022–0024 (354C–362B) | 3,736 | none | 0 notes pp.182–186; p182 owed item collated; 362B modal head confirmed at the plate (p186); 5 pending patches, all E11 toward w2 (355A *tates*→*tales*; 356B stop after *non est*; 358D *autunum*→*aut unum*; 360A *animal s*→*animalis*; 360D *sea*→*sed*); combination-passage example convention (stacked words in Latin order: *homo homo albus albus est* "man is man white white"); ~14 printing differences, no action; p186 below 362B owed to 0025 |
 | 10 | 0025–0026 (362C–368C) | 2,950 | cj 366D *deesse* (→ *de esse*, both printings) | 0 notes pp.186–189; p186 owed item collated; 3 pending patches (366D *quaed m*→*quaedam* E11; 366C–D stop after *subjectum est* E11; 368A *barum*→*harum*); modal-formula example convention (*possibile est (non) esse* "it is possible (not) to be"; *contingere esse* "to be contingent to be"); cruces 363D *albus non homo*, 366A *non esse impossibile est*, 367C *nec … nunquam*; 5 printing differences, no action; p189 below 368C owed to 0027 |
+| 11 | 0027–0028 (368C/D–375D) | 3,141 | cj 369D *ut sit* (→ *ut non sit*; first-printing copies only, w2 lacks the leaf); cj 374B *hoc necesse est non esse* (→ *esse*, both printings) | 0 notes pp.189–193; p189 owed item collated; 8 tables carried as TEI text, reading order at the three descents (368D→0367, 372C→371C, 374B→0373) = plate; ⚠ w2 has NO 369/370 leaf and runs (col+5)/2 from 371 (p188 = 371/372); 369–370 re-read on w3 p191 ((col+13)/2); 4 pending patches (371B *contrad ctoriae* E11; 372A *ejus-quae*; 371D/372C stop→comma E11; 373D *eum*→*cum* E11); 370D *impossibilia* crux (damaged sort, no patch); modal-table convention (finite *contingit esse* "it is contingent to be"); p193 below 375D owed to 0029 |
 
 ## Orchestrator rulings
 - 2026-12-19 *potestas* = "power", *potentia* = "potency" (as 7773): 0030 contrasts them. 330D fixed in 0013. 7774 *potestas* "potency" left as shipped.
@@ -30,7 +31,8 @@ pp. 150–170 (col+7)/2 · pp. 171–172 our scan REPEATS 169–170 · pp. 173�
 - ~~p174 below 338C: collate with chunk 0016~~ done, stint 7.
 - ~~p182 below 354B: collate with chunk 0022~~ done, stint 9.
 - ~~p186 below 362B: collate with chunk 0025~~ done, stint 10.
-- p189 below 368C (commentary *Regulam dat universalem …*, 368C–D, and the full-width *Oppositiones* table at the foot, TEI bare `0367`): collate with chunk 0027 (read for notes by stint 10: zero).
+- ~~p189 below 368C: collate with chunk 0027~~ done, stint 11.
+- p193 below 375D (commentary *Dicimus ei quod …*, 375D) and col. 376: collate with chunk 0029 (read for notes by stint 11: zero). ⚠ Second printing for 0029: w2 p190 = 375/376, p191 = 377/378, i.e. (col+5)/2 from 371 (w2 has no 369/370 leaf).
 - 389A "mulum": check the second printing.
 
 ## Chunk table (Latin words, columns), from stint 1

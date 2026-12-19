@@ -1,0 +1,62 @@
+{
+ "_note": "Stint-scoped plate-read record, C11k (stint 11) for 7771, 2026-12-19. MERGE INTO data/plate-reads.json under works.7771. Corners read FIRST on every page. Our scan p189 below 368C (commentary Regulam dat universalem ..., 368C-D, and the full-width Oppositiones table at the foot: the item stint 10 owed), pp. 190, 191, 192, and p193 down the left column to the end of the lemma At vero illud ... inconveniens (375D) collated WORD BY WORD against src/latin/7771 chunks 0027-0028 (depth 'full'); p193 below that (375D Dicimus ei quod ... and col. 376) read for notes only and owed to chunk 0029. Second printing: w2 p188 = 371/372, p189 = 373/374, p190 = 375/376 ((col+5)/2 from 371); w2 HAS NO 369/370 LEAF (p187 = 367/368, p188 = 371/372), so cols 369-370 were re-read on the third copy pl64-w3.pdf p191 (first printing, (col+13)/2). RESULT: checked zero on foot notes (pp. 189-193, every layer, foot of both columns); no Greek, no figure; eight tables carried as TEI text, reading order around the three full-width descents (368D->0367, 372C->371C, 374B->0373) = TEI; two [cj:] (369D 'ut sit', first-printing copies only; 374B 'hoc necesse est non esse', both printings); four TEI faults: pending patches (371B 'contrad ctoriae' E11; 372A 'ejus-quae'; 371D/372C stop -> comma E11; 373D 'eum' -> 'cum' E11).",
+ "7771": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf; PDF page = (column + 11)/2 (p189 = 367/368 ... p193 = 375/376), read at the corners",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf; p187 = 367/368, then NO 369/370 leaf, p188 = 371/372, p189 = 373/374, p190 = 375/376, p191 = 377/378: PDF page = (column + 5)/2 from 371 (corners read on 188-191)",
+  "third_witness": "raw/scans/pl064-w3/pl64-w3.pdf (first printing, a second copy); p191 = 369/370, PDF page = (column + 13)/2 here (corners read); used for 369-370 only",
+  "reads": [
+   {
+    "page": "p189",
+    "from": "0368C",
+    "to": "0368D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "367 / 368",
+    "found": "367/368; no notes (foot of both columns and below the table read); below 368C: Regulam dat universalem ... in contrarium disponantur. collated word by word against chunk 0027 = TEI (band D at 'praedica-|tum est'); full-width table across the foot: 'Possibile est esse / Contingit esse / Impossibile est esse / Necessarium est esse' | 'Oppositiones' (centred on the first row) | 'Non possibile est esse / Non contingit esse / Non impossibile est esse / Non necessarium est esse', no stops = TEI 0367 rows"
+   },
+   {
+    "page": "p190",
+    "from": "0369A",
+    "to": "0370D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "369 / 370",
+    "found": "369/370; no notes; full-width Oppositiones table II at the head (label on the first row) = TEI; collated word by word against chunk 0027; 369B lemma 'illa quae est. necesse' (a point, also on w3 p191) / TEI comma, no action; subscriptio table 369B-C in the left column, 8 rows = TEI; 369D 'non est impossibile ut sit' (also w3 p191; [cj:]); 370A 'quod igitur necesse est, non esse impossibile est esse' comma displaced (also w3; crux); 370D 'Negatio vero impossibili?' last letter a damaged sort at 300 and 600 dpi (also w3; TEI 'impossibilia'; crux, no patch); no second-printing leaf exists for this page"
+   },
+   {
+    "page": "p191",
+    "from": "0371A",
+    "to": "0372D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "371 / 372",
+    "found": "371/372; no notes; full-width table at the head (3 rows, 'contradict.') = TEI; collated word by word against chunks 0027-0028; full-width brace table between 371C/372C and the lower columns (stint 1's 'sese' -> 'esse' confirmed: 'Necesse est esse.'); reading order: upper left, upper right, table, lower left (371C-D), lower right (372C-D) = TEI; 371B 'contrad ctoriae' (i not inked) / w2 p188 clean (pending patch, E11); 372A 'ejus quae' no hyphen, both printings (pending patch); 372A 'non impossibile. contradictionem' (point) / w2 comma = TEI; 371D foot 'non possibile est esse' + round mark (600 dpi undecidable) / w2 p188 comma (pending patch, E11); w2 'ea quae' / ours 'eam' = TEI; w2 lemma 'sequntur' / ours 'sequuntur' = TEI"
+   },
+   {
+    "page": "p192",
+    "from": "0373A",
+    "to": "0374D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "373 / 374",
+    "found": "373/374; no notes; full-width table at the head (2 rows) and full-width centred table mid-page (5 lines) = TEI; reading order: upper left 373A-B, upper right 374A-B, table, lower left 373C-D, lower right 374B-D = TEI (bare 0373, repeated 0374B); collated word by word against chunk 0028; 373D-374B 'junctum eum esse efficit' (heavy ink, 300 and 600 dpi) / w2 p189 'cum' (pending patch, E11); 374B 'Rursus quod impossibile est non esse, hoc necesse est non esse.' both printings ([cj:])"
+   },
+   {
+    "page": "p193",
+    "from": "0375A",
+    "to": "0375D",
+    "depth": "full",
+    "date": "2026-12-19",
+    "corners_checked": true,
+    "corners_read": "375 / 376",
+    "found": "375/376; no notes (foot of both columns read); left column collated word by word against chunk 0028 to the end of the lemma At vero illud ... inconveniens. (375D); Consentientes table 375A in the left column, 8 rows = TEI, = w2 p190; below the lemma (375D Dicimus ei quod ...) and col. 376 read for notes only, owed to chunk 0029"
+   }
+  ]
+ }
+}
