@@ -341,6 +341,17 @@ From stint 15 (chunks 0037–0039; the English already renders the plate at each
   non-word; w2 p141 (600 dpi) prints *frigidum*, as the line above prints *frigidum* in both printings. E11. TEI line 7470. The English has "what
   is cold".
 
+From stint 16 (chunks 0040–0042; the English already renders the plate at each):
+- **P39. 282D** (0040 ⟦p5⟧ ⟦s13⟧) `quod Socratis sanitati est contrarium\nSocrates enim` → `quod Socratis sanitati est contrarium.\nSocrates enim`.
+  Both printings print the point before the capital (ours p144 at 600 dpi, w2 p144). The TEI drops it and runs two sentences together: a
+  digitization fault, plate read (as P14, P18). TEI line 7839. Both sentences stay inside ⟦s13⟧; the English has the stop.
+- **P40. 282D** (0040 ⟦p6⟧ ⟦s1⟧, lemma) `albede` → `albedo`. The first printing has a worn line-end *albed[a/e]* (ours p144 at 600 dpi; w3 p147 the
+  same), a non-word; w2 p144 prints *albedo*, the form the same chunk prints at 282B and 283A. E11. TEI line 7845. The English has "whiteness".
+- **P41. 283C** (0040 ⟦p9⟧ ⟦s3⟧) `Haec igtur` → `Haec igitur`. The first printing prints *igtur* (ours p145 at 600 dpi), a non-word; w2 p145
+  prints *igitur*. E11. TEI line 7882. The English has "therefore".
+- **P42. 285A** (0041 ⟦p5⟧ ⟦s2⟧, lemma) `proaemium` → `prooemium`. Both printings print *proœmium* with the oe ligature (ours p146 at 600 dpi, w2
+  p146). No copy prints *ae*: a digitization fault (ligature misread), plate read. TEI line 7987. The English has "proem" either way.
+
 ## Stint 1 (chunks 0000–0001; 159A–167A; 3,248 Latin words)
 
 **Collation result.** Collated word by word at 300 dpi (half-column crops):
@@ -2712,3 +2723,135 @@ negation; 0037 ⟦p2⟧ ⟦s2⟧ construal of *caecitas … homo dicitur*; 0037 
 ⟦s3⟧ lemma without *aliquando*; 0038 ⟦p4⟧ ⟦s13⟧ *diffinite subaudiendum*; 0038 ⟦p4⟧ ⟦s17⟧ *Possunt … non esse*; 0038 ⟦p4⟧ ⟦s18⟧ *id* placement; 0039 ⟦p1⟧ ⟦s8⟧
 *comatur*; 0039 ⟦p5⟧ ⟦s5⟧ *utrumlibet eorum verum est*; 0039 ⟦p5⟧ ⟦s14⟧ *videt atque caecus est*; 0039 ⟦p2⟧ ⟦s2⟧–⟦s3⟧ doubled negatives; *non omnino* sites
 listed above; 273B press variant w2 *nullo* / *ullo*.
+
+## Stint 16 (chunks 0040–0042; 280B *In affirmatione, inquit*–289B; 4,068 Latin words)
+
+**Read first:** `data/briefs/BOETHIUS-C13-BRIEF.md` and the briefs it names (Tier C, C8–C10, C1, C12), `translate/boethius-c12/RUN.md` and
+`translate/boethius-c13/RUN.md`, `translation-style.md` (the plate rule, E11, Pattern 18), §0–§2 and stints 1–15 above, and 0039 as the style anchor.
+0042 was taken as well (room to spare). 0043 (f05) and 0044 are left for stint 17.
+
+**Collation.** Every page collated word by word at 300 dpi (600 dpi at 282D, 283C, 285A, 286D, 287A on ours; w3 at 600 dpi at 282D and 287A),
+corners first:
+- **p143** (279/280) col. 280 from *In affirmatione, inquit* (280B, owed by stint 15) to the foot; **p144** (281/282); **p145** (283/284); **p146**
+  (285/286); **p147** (287/288); **p148** (289/290) col. 289 from the top to the end of 0042, *…et sex numero esse pronuntiat.* (289B).
+- Corners: ours (col+7)/2 holds (p143–p148). w2 (col+7)/2 holds (p144 = 281/282 … p147 = 287/288). w3 (col+13)/2 holds (p147 = 281/282, p150 =
+  287/288).
+- **Foot notes: a checked zero** under col. 280 and on p144–p147 (no number, asterisk or letter; each foot viewed whole). p148's foot not read (owed).
+- **Greek:** none in 0040–0042. No figure.
+- No *placitum* (grep of 0040–0042: 0).
+- Band letters agree with the TEI on every page (280C at *dicere [0280C] caecum*, 280D at *neque [0280D] subsistit*, 282A at *inductione [0282A]
+  firmavit*, 286C inside 0041 ⟦p10⟧ ⟦s13⟧ before *Quod Aristoteles*: each inside the printed band).
+- Plate reads: `data/briefs/7769-PLATE-READS-p.json`, one `"depth": "full"` entry per page (6; p143 and p148 partial).
+- **Owed to stint 17: p148 from the head *DE SPECIEBUS MOTUS* (289B) to the foot, col. 290 whole, and both feet** (chunk 0043).
+
+The TEI matches the plate except P39–P42 (§2). Kept as printed, no marker:
+- **282D lemma *justitia vero*** (0040 ⟦p6⟧ ⟦s1⟧): the first printing prints *vere* at the line end (ours p144 at 600 dpi; w3 p147 the same). The
+  same three consecutive line ends are worn in that copy (*et* prints as *er*, *albed[a/e]* = P40, *vere*); w2 p144 and the TEI have *vero*. Read
+  as a worn sort of *vero*, crux only; the English has "but". **Question to the orchestrator** (C12: patch toward the first printing where it is a
+  real reading). *vere* is a word ("truly") but construes only awkwardly (*justitia vere in anima hominis et injustitia*), and the lemma's
+  *autem … vero* run is the parallel. My read: worn type, no patch.
+- **286D lemma *Simul itaque*** (0042 ⟦p1⟧ ⟦s2⟧): the first printing prints *itaqua* (ours p146 at 600 dpi), a non-word, as at P37 *rursusqua*;
+  w2 p146 and the TEI *itaque*. E11, TEI already right: no patch, crux only.
+- **Press variants** (first printing = TEI; w2 differs): 282A lemma, w2 prints *cum enim hoc alterum contrarium sit, et reliquum esse;* twice
+  (dittography; 0040 ⟦p4⟧ ⟦s4⟧); 285A lemma w2 *elementa priore sunt* / *priora* (0041 ⟦p5⟧ ⟦s2⟧). Crux only.
+- **283B *vestigari*** (0040 ⟦p9⟧ ⟦s1⟧) printed so (for *vestigare*, deponent use): "be tracked".
+- **282A *mali esse contrarium*** (0040 ⟦p3⟧ ⟦s14⟧): genitive in all copies; "the contrary of an evil".
+- Specks and worn sorts (TEI right): 280C *videre : qui* (colon = TEI); 287A *auferunt, simul* (a stray mark on ours; w3 600 dpi clean, *auferunt
+  simul,*); 287B *Ascan us*, 287C *pr.dicatio*, 288A *si.ul*, 289A *non ,est*, 289B *divi ionem*.
+
+**Markers (in 0040–0042): none.** 0 `[cj:]` · 0 `[sic:]` · 0 `[var:]` · 0 `[d:]` · 0 `[ed:]` · 0 `[nt:]` · 0 `[cn:]` · 0 `[fig:]`.
+
+**Sense, as printed** (crux only):
+- **0040 ⟦p1⟧ ⟦s15⟧** *Quocirca quoniam in contrariis … falsa sunt utraque quae praedicantur.* The printed point closes it (p143), so it is a
+  fragment (a *quoniam* clause with no main verb of its own; ⟦s16⟧ *Cum hoc idem … dissentiunt* is the apodosis). Kept as a fragment: "Wherefore,
+  since in contraries … both which are predicated are false."
+- **0040 ⟦p1⟧ ⟦s17⟧** *Monstratae sunt … oppositiones quatuor et sex differentiae*: the six are the pairs of the four (C(4,2)); the list is printed in
+  that order.
+- **0040 ⟦p2⟧ ⟦s3⟧** (lemma) *mediocritas … contraria utrique cum sit, bonum est*: "the mean too, since it is contrary to each, is a good".
+- **0040 ⟦p3⟧ ⟦s12⟧** *Illud quoque addidit mala posse malis esse contraria, in paucissimis inveniri*: two infinitive clauses in asyndeton, kept
+  ("that evils can be contrary to evils, to be found in very few").
+- **0040 ⟦p5⟧ ⟦s1⟧** *ut cum sit filius, pater est, cum vero sit pater, sine filio esse non posse*: indicative then infinitive (mixed construction),
+  kept: "as when there is a son, there is a father, but when there is a father, that he cannot be without a son".
+- **0040 ⟦p5⟧ ⟦s8⟧** *Nam quod duo contraria …*: a *quod* clause followed by *ut … et … non esse poterit*; construed as printed ("For since …").
+- **0040 ⟦p9⟧ ⟦s7⟧** *Sed particularium bonorum et malorum non esse alia genera*: accusative-infinitive hanging on ⟦s6⟧'s *dicitur*; "But that of
+  particular goods and evils there are no other genera …".
+- **0041 ⟦p2⟧ ⟦s3⟧** *antiquius* "older" (inanimate) / *senius* "more aged" (animate), Porphyry's distinction; kept apart throughout.
+- **0041 ⟦p4⟧ ⟦s2⟧** *si una sit, necesse sit esse aliam, et si alia sit, non necesse sit esse aliam*: *alia … aliam* "the other … the other",
+  as printed; the sense (unity prior to the binary) is ⟦s4⟧–⟦s9⟧'s.
+- **0041 ⟦p8⟧ ⟦s1⟧** *ut sol, luna prior est*: "as the sun is prior to the moon" (*luna* ablative of comparison, unmarked).
+- **0041 ⟦p10⟧ ⟦s11⟧** *Idcirco quoniam quamvis convertantur, tamen una … causa est*: "For this reason, since, although they convert, yet one …";
+  the *idcirco* has no main clause of its own. Kept.
+- **0041 ⟦p10⟧ ⟦s16⟧** *secundum tempus, scilicet secundum id quod non convertitur …*: the *scilicet* is printed (all copies) where the list
+  wants a plain comma; five modes as listed (time; non-conversion; order; reverence; conversion with cause). Kept, "according to time, namely
+  according to …". **For the blind read.**
+- **0041 ⟦p10⟧ ⟦s17⟧** *Sed quoniam de priori dictum est.* A fragment as printed (point after *est*, p146): "But since it has been said about the
+  prior."
+- **0042 ⟦p2⟧ ⟦s2⟧** *cur quoque non simul editam naturam tempus efficiet?*: "why shall time not also make a nature brought forth together?"
+- **0042 ⟦p2⟧ ⟦s4⟧** *duplum et medium*: "the double and the half" (stint 8 ruling, §0 row). ⟦p3⟧ lemma *duplo et dimidio* the same.
+- **0042 ⟦p2⟧ ⟦s13⟧** *quin pater atque filius, quae utraeque praedicationes …, neutra neutri causa sit*: nominative anacoluthon, kept.
+- **0042 ⟦p8⟧ ⟦s2⟧** *Nam si quaecunque sub genere sunt, simul sunt.* A protasis closed by a point (all copies); kept as a fragment. ⟦s4⟧ *quia
+  illud est, quod …* "since that is what it is, that …".
+- **0042 ⟦p8⟧ ⟦s22⟧** *tres esse species … secundum tempus, secundum naturam cum utraque ita convertuntur …*: the third species is ⟦s23⟧; the
+  English sets "according to time; according to nature, when …" with a semicolon for the printed comma (the list, not a change of sense).
+
+**Glossary additions (stint 16).**
+
+| Latin | English | First at | Note |
+|---|---|---|---|
+| *timiditas; temeritas; fortitudo* | timidity; rashness; fortitude | 281A lemma / 281C | |
+| *nequitia* | wickedness | 283B lemma | kept apart from *malitia* "malice" |
+| *mediocritas* | the mean | 281B lemma | kept apart from *medium/medietas* "middle" |
+| *egestas; superabundantia* | want; superabundance | 281B lemma | |
+| *felicitas; infelicitas* | happiness; unhappiness | 281C | |
+| *aegritudo; aegrotare; aeger* | sickness; to be sick; sick | 280B | *languor* "languor" (stint 15) |
+| *cygnus* | swan | 282C | |
+| *vestigare* | to track | 283B | |
+| *antiquius; senius* | older; more aged | 283D lemma / 284A | Porphyry's inanimate / animate split |
+| *praecessio; praecedere* | precedence; to precede | 284A | |
+| *dominatio; consul; magistratus* | dominion; consul; magistrate | 284A | |
+| *unitas; binarius* | unity; the binary | 284C | *binarius* as stint 6 |
+| *disciplina demonstrativa* | demonstrative discipline | 285A lemma | |
+| *problema* | problem | 285A | *theorema* "theorem" (§0) |
+| *prooemium; exordium; narratio* | proem; exordium; narration | 285A lemma / 285B | |
+| *rhetor; causas agere* | rhetor; to plead causes | 285B | |
+| *nexus* | nexus | 285B | |
+| *honorabilis; venerabilis; pretiosus; reverentia* | honourable; venerable; precious; reverence | 285B lemma / 285C / 286C | |
+| *abusio; proprietas* | abuse; propriety | 285D | *proprietas* "propriety" in the sense of correct usage (as 162A), not "property" |
+| *essentiae consequentia* | consequence of essence | 285D lemma | beside *subsistendi consequentia* |
+| *dictum* | saying | 286B | |
+| *e diverso dividi* | to be divided by opposition | 287D lemma | |
+| *Aeneas; Ascanius; Thebani; Troja* | Aeneas; Ascanius; Thebans; Troy | 287B / 284A | |
+| *Diomedes; Tydeus; Sthenelus; Capaneus* | the same | 284A | TEI *Tydaei*, *Stenelus*, as printed; English in the established form |
+
+**Polarity read (own).** Every negative in 0040–0042 (0040: 58 *non*, 2 *neque*, 1 *nec*, 2 *null-*, 1 *nihil*, 2 *nisi*; 0041: 19 *non*, 3 *neque*, 2
+*nec*, 2 *null-*, 1 *nihil*, 1 *nondum*, 1 *nequaquam*, 1 *quin*; 0042: 27 *non*, 6 *neque*, 2 *nec*, 3 *null-*, 1 *nihil*, 3 *nisi*, 8 *neutr-*, 2
+*nequaquam*, 1 *quin*) reread against the English with the lemma in view. **None fired; no flip of ours.** Checked closely:
+- **0040:** ⟦p1⟧ s2 (*Non esse … idem … quod non esse sanum, nec idem*), s4–s7, s11–s13 (the negation true of a non-subsistent: consistent with the
+  lemma 0039 ⟦p6⟧); ⟦p3⟧ s1 (*non autem omni malo semper bonum*: right, the lemma's *aliquando … aliquando*), s14 (*non necesse … alii vero malo
+  contraria non est*); ⟦p4⟧ lemma (*non necessarium*, *non erit* ×3, *non sit possibile*); ⟦p5⟧ s3–s12 (the contraries need not be together: *non
+  necesse*, *non erit*, *non esse poterit*, *Non est … necesse*, *aliud non sit*: consistent throughout); ⟦p9⟧ s6 (*non hoc nunc dicitur quod … nulli
+  alii generi subduntur*: right, they ARE under quality), s7.
+- **0041:** ⟦p3⟧ lemma and ⟦p4⟧ s1–s11 (*non convertitur*, *non est necessarium duo esse*, *non est aliam esse necesse*, *nondum necesse*, *non indiget*,
+  *non omne animal homo*: all coherent; unity is prior); ⟦p7⟧–⟦p8⟧ (*neque … neque … nec*); ⟦p9⟧ lemma (*nequaquam causa*, *vel non est*); ⟦p10⟧ s6
+  (*nulla … dubitatio … quin*: positive, right), s8–s9 (*sed non idcirco*, *sed non ut res subsistat*), s13 (*nullo modo causa*), s15 (*Neque enim*).
+- **0042:** ⟦p2⟧ s3 (*non aequali*, *non praecedunt*), s4 (*neque … neque*), s7 (*pater non est*), s8 (*penitus non sit*, *neque … nec*), **s9** (*non
+  dicimus, quoniam non fuit Aeneas causa …, sed non fuit pater causa …*: printed so in all three copies; coherent as a double negative, "we do not
+  say that Aeneas was not the cause …, but that the father was not the cause …", and ⟦s11⟧ states it positively; no flip. **For the blind read.**),
+  s11 (*sed non est causa pater*), s13 (*non sunt*, *neutra neutri*), s17 (*non ita est*); ⟦p3⟧ lemma (*nequaquam*, *neutrum*); ⟦p4⟧ s2 (*neutra
+  neutri*); ⟦p5⟧ lemma (*nihil horum prius vel posterius*); ⟦p7⟧ lemma (*neque enim convertuntur*, *non est necesse ut sit aquatile*, *nequaquam*);
+  ⟦p8⟧ s1–s4 (a genus cannot have one species: *non potest*, *nisi plura*, *non potest* ×2: consistent), s6–s8, s11–s14, s15 (*illata non inferunt*),
+  s16, s18 (*sublata non auferunt*), s20, s22 (*neutra neutri*).
+
+***non omnino* / *omnino* sites:** 0040 has 10 *omnino*, all with a negative and all total in sense: ⟦p1⟧ s1, s4, s5, s6, s7, s11, s13 ("not at all",
+of the non-subsistent); ⟦p3⟧ s5 *nihil timet omnino* "fears nothing at all"; ⟦p5⟧ s4 *alia omnino non erit* "the other will not be at all"; s6 *omnino
+nigredo non erit* "blackness will not be at all". None is "not altogether". 0041–0042: none.
+
+**placitum sites:** none in 0040–0042 (grep confirmed).
+
+**Apparatus fired in 0040–0042:** none. 4 pending patches (P39 point, P42 ligature: digitization; P40, P41: E11).
+
+**verify-english 7769:** fails only on the missing chunks 0043–0044 (no other line).
+
+**For the blind read:** 0042 ⟦p2⟧ ⟦s9⟧ Aeneas/Ascanius double negative; 282D lemma *vere*/*vero* (rendered "but"); 0041 ⟦p10⟧ ⟦s16⟧ *scilicet* in the
+list of five modes; 0040 ⟦p1⟧ ⟦s15⟧ and 0041 ⟦p10⟧ ⟦s17⟧, 0042 ⟦p8⟧ ⟦s2⟧ fragments; 0040 ⟦p5⟧ ⟦s1⟧ mixed construction; 0040 ⟦p2⟧ ⟦s3⟧ *mediocritas* "the
+mean"; 0041 ⟦p4⟧ ⟦s2⟧ *alia … aliam*.

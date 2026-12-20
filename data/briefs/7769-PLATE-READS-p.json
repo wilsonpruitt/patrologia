@@ -1,0 +1,71 @@
+{
+ "_note": "Stint-scoped plate-read record, C13p (stint 16) for 7769, 2026-12-20. MERGE INTO data/plate-reads.json under works.7769. Chunks 0040-0042 (280B 'In affirmatione, inquit'-289B '...et sex numero esse pronuntiat.'). Every page collated word by word against src/latin/7769/0040-0042 at 300 dpi (600 dpi at 282D, 283C, 285A, 286D, 287A on ours); corners read; candidates checked on w2 ((col+7)/2: p144-p147) and w3 ((col+13)/2: p147 = 281/282, p150 = 287/288). p143 is the part owed by stint 15. p148 is split: from DE SPECIEBUS MOTUS (289B) on owed to stint 17.",
+ "7769": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf (first printing); PDF page = (column + 7)/2",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing), (column + 7)/2 (p144 = 281/282 ... p147 = 287/288); third copy raw/scans/pl064-w3/pl64-w3.pdf (first printing), (column + 13)/2 (p147 = 281/282, p150 = 287/288)",
+  "reads": [
+   {
+    "page": "p143",
+    "from": "0280B",
+    "to": "0280D",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "279 / 280 (ours)",
+    "found": "Partial page owed by stint 15: col. 280 from 'In affirmatione, inquit' (280B) to the foot, collated word by word against 0040 p1 s1-s16. TEI agrees throughout ('quod non videre : qui enim' colon = TEI; 'praedicantur. Cum hoc idem' a printed point, so 0040 p1 s15 is a fragment as printed). Gutter C beside 'et de caecitate ... idem est di-' (TEI [0280C] at 'dicere caecum', inside the band); D beside 'Nostro enim tempore' (TEI 'neque [0280D] subsistit', inside the band). Foot under col. 280 viewed whole: no foot notes. No Greek; no figure."
+   },
+   {
+    "page": "p144",
+    "from": "0281A",
+    "to": "0282D",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "281 / 282 (ours); w2 p144 = 281/282; w3 p147 = 281/282",
+    "found": "Both columns collated word by word: 0040 p1 s17 to p7 s2. TEI agrees except: (a) 282D 0040 p5 s13 plate prints 'contrarium. Socrates enim' (ours 600 dpi and w2), TEI lacks the point: pending P39. (b) 282D lemma 0040 p6 s1 TEI 'albede': first printing a worn line-end 'albed[a/e]' (ours 600 dpi, w3), w2 'albedo': E11, pending P40. (c) same lemma, first printing line-end 'justitia vere' (worn line-final sorts on three consecutive lines; w3 the same), w2 and TEI 'vero': read as a worn 'vero', crux only, question to orchestrator. w2-only dittography in the 282A lemma ('cum enim hoc alterum contrarium sit, et reliquum esse;' twice); first printing and TEI once: press variant, crux only. 282A 'mali esse contrarium' genitive in all copies. Gutter letters agree with the TEI. Both feet viewed whole: no foot notes. No Greek; no figure."
+   },
+   {
+    "page": "p145",
+    "from": "0283A",
+    "to": "0284D",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "283 / 284 (ours); w2 p145 = 283/284",
+    "found": "Both columns collated word by word: 0040 p7 s2 to end, the head DE MODIS PRIORIS (283D), 0041 p1 to p4 s11. TEI agrees except 283C 0040 p9 s3 'Haec igtur': the first printing prints 'igtur' (ours 600 dpi), a non-word; w2 prints 'igitur': E11, pending P41. 283B 'vestigari' printed so (crux only). 'Tydaei', 'Stenelus', 'Capanei' printed so. Gutter letters agree with the TEI. Both feet viewed whole: no foot notes. No Greek; no figure."
+   },
+   {
+    "page": "p146",
+    "from": "0285A",
+    "to": "0286D",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "285 / 286 (ours); w2 p146 = 285/286",
+    "found": "Both columns collated word by word: 0041 p5 lemma to end, the head DE MODIS SIMUL (286C), 0042 p1 to p2 s3 '...rectissime simul esse ponuntur.' TEI agrees except 285A lemma 0041 p5 s2: both printings print 'prooemium' (oe ligature; ours 600 dpi, w2), TEI 'proaemium': a digitization fault, pending P42. 286D lemma 'Simul itaqua' in the first printing (worn final e), w2 and TEI 'itaque': E11, TEI kept, crux only. w2-only 'elementa priore sunt' (285A lemma; first printing and TEI 'priora'): press variant, crux only. Gutter letters agree with the TEI ([0286C] inside 0041 p10 s13 before 'Quod Aristoteles'). Both feet viewed whole: no foot notes. No Greek; no figure."
+   },
+   {
+    "page": "p147",
+    "from": "0287A",
+    "to": "0288D",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "287 / 288 (ours); w2 p147 = 287/288; w3 p150 = 287/288",
+    "found": "Both columns collated word by word: 0042 p2 s3 'Quae enim uno tempore' to p8 s10 '...animal quoque esse'. TEI agrees throughout. 287A 'auferunt, simul' in ours is a stray mark (w3 600 dpi 'auferunt simul,' clean; TEI = w3). 287B 'non dicimus, quoniam non fuit Aeneas causa' printed so in all three copies (double negative coherent, crux only). 'Ascan us', 'pr.dicatio', 'si.ul' worn sorts (TEI Ascanius, praedicatio, simul). Gutter letters agree with the TEI. Both feet viewed whole: no foot notes. No Greek; no figure."
+   },
+   {
+    "page": "p148",
+    "from": "0289A",
+    "to": "0289B",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "289 / 290 (ours)",
+    "found": "Partial page: col. 289 from the top to the end of 0042 (p8 s24 '...et sex numero esse pronuntiat.', 289B, just above the head DE SPECIEBUS MOTUS) collated word by word. TEI agrees ('non ,est necesse' and 'divi ionem' specks/worn sorts; TEI 'non est', 'divisionem'). Gutter A, B agree with the TEI. Rest of p148 (col. 289 from DE SPECIEBUS MOTUS, all of col. 290, both feet) owed to stint 17 (chunk 0043). No Greek on the part read."
+   }
+  ]
+ }
+}
