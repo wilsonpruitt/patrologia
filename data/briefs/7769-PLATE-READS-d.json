@@ -1,0 +1,51 @@
+{
+ "_note": "Stint-scoped plate-read record, C13d (stint 4) for 7769, 2026-12-20. MERGE INTO data/plate-reads.json under works.7769. Chunks 0007-0008 (181D DE SUBSTANTIA head-187D). Every page collated word by word against src/latin/7769/0007-0008 at 300 dpi (600 dpi at the 181D lemma end and the 183A mark); corners read in all three copies; candidates checked on w2 (pp. 95-98, (col+9)/2) and w3 (pp. 97-100, (col+13)/2). Each page one full entry; p94 is the part owed by stint 3 (below 181D); p97 is split at the 187D lemma end (the paragraph 'Praedictum est quoque...' below it and all of col. 188 are owed to stint 5, chunk 0009).",
+ "7769": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf (first printing); PDF page = (column + 7)/2",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing), (column + 9)/2 here (p95 = 181/182, p98 = 187/188); third copy raw/scans/pl064-w3/pl64-w3.pdf (first printing), (column + 13)/2 (p97 = 181/182, p100 = 187/188)",
+  "reads": [
+   {
+    "page": "p94",
+    "from": "0181D",
+    "to": "0182D",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "181 / 182 (ours '18+', worn 2; w2 and w3 181/182)",
+    "found": "Collated word by word from the DE SUBSTANTIA head at the foot of col. 181 (owed by stint 3) through the lemma 'Substantia autem quae proprie...' and 'Quaeritur cur praedicamentorum tractatum a sub-|stantiis' to the foot of col. 182 (chunk 0007 p1-p2 s15). Lemma ends 'ut est homo atque animal,' with a COMMA in the first printing (ours 600 dpi and w3 p97); w2 p95 and TEI a full stop: E11, crux only, no patch (a paragraph cannot close on a comma). Lemma 'subj cto' broken e (TEI subjecto, w2 subjecto). 182A 'aut subjecto non est' printed without 'in' (all three copies; TEI agrees). 182B 'ne nullo subjecto praedicantur' printed so in all three copies (TEI agrees): [cj: *ne*; read *de*] fired. 182C 'hominem quidem idem ipsam speciem' printed so in all three copies (TEI agrees): crux only. Otherwise the TEI agrees. No foot notes; no Greek; no figure."
+   },
+   {
+    "page": "p95",
+    "from": "0183A",
+    "to": "0184D",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "183 / 184 (ours filled, read with w2 p96 183/184 and w3 p98)",
+    "found": "Running head AN. MANL. SEV. BOETII. Collated word by word (chunk 0007 p2 s15 to the end of the 184D lemma, and chunk 0008 p1 s1-s2 to 'Convenit namque primarum et secundarum substan-'). 183C first printing 'sed in om ibus singulis' (broken n; ours 600 dpi, w3 p98 'om ibus'), w2 p96 'in omnibus singulis'; TEI 'in hominibus singulis' = digitization fault: PENDING patch hominibus->omnibus. 183A 'accidentia;' on ours is a speck over a comma (w3 p98 and w2 comma; TEI comma kept). 184A 'in hoc opera' printed (w2 too): kept. Otherwise the TEI agrees. No foot notes; no Greek; no figure."
+   },
+   {
+    "page": "p96",
+    "from": "0185A",
+    "to": "0186D",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "185 / 186",
+    "found": "Running head IN CATEGORIAS ARISTOTELIS LIB. I. Collated word by word (chunk 0008 p1 s3 to p3 s8 '...planta autem'); the TEI agrees with the plate throughout, including the 186B lemma 'Secundarum vero substantiarum magis substantia est species quam genus' and 'Et cum aliquam arborem reddideris ... cum arborem reddideris, quam plantam' as printed. No foot notes; no Greek; no figure."
+   },
+   {
+    "page": "p97",
+    "from": "0187A",
+    "to": "0187D",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "187 / 188",
+    "found": "Running head AN. MANL. SEV. BOETII. Col. 187 collated word by word from the column head to the end of the 187D lemma '...quam aliquis bos.' (end of chunk 0008); the TEI agrees. The paragraph 'Praedictum est quoque, ut Porphyrius...' below it at the foot of col. 187 and all of col. 188 NOT collated: owed to stint 5 (chunk 0009). Foot of the whole page viewed: no foot notes. No Greek; no figure."
+   }
+  ]
+ }
+}

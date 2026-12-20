@@ -223,6 +223,10 @@ From stint 3 (chunks 0004–0006; the English already renders the plate at each)
 - **P8. 178D** (0005 ⟦s30⟧) `cum dicit; Quare` → `cum dicit: Quare`. Both printings print a colon (ours p92, w2 p93); the TEI has a
   semicolon. Punctuation, plate read.
 
+From stint 4 (chunks 0007–0008; the English already renders the plate at the site):
+- **P9. 183C** (0007 ⟦p2⟧ ⟦s25⟧) `sed in hominibus singulis` → `sed in omnibus singulis`. The first printing prints *om ibus* with a broken n
+  (ours p95 at 600 dpi; w3 p98 *om ibus*); w2 p96 prints *omnibus*. No copy prints *hominibus*: a digitization fault, plate read.
+
 ## Stint 1 (chunks 0000–0001; 159A–167A; 3,248 Latin words)
 
 **Collation result.** Collated word by word at 300 dpi (half-column crops):
@@ -481,3 +485,123 @@ printed), s51; 0006 s1, s3, s9–s12, s15, s18 (*ex neutris*), s20 (*nulli unqua
 **For the blind read:** 0004 ⟦p2⟧ ⟦s15⟧ construal of *illam esse diffinitionem … quae*; 0004 ⟦p2⟧ ⟦s1⟧ *illud esse quod* (subject-first);
 0004 ⟦s20⟧ *praedicatio perveniri*; 0005 ⟦s43⟧ *aliquando non … non possunt*; 0005 ⟦s40⟧ *potest eam non habere*; 0005 ⟦s50⟧ *ad quodcunque
 ut subjecto*; 0005 ⟦s30⟧–⟦s32⟧ the emenders' readings; 0006 ⟦s1⟧ unpunctuated *quare*.
+
+## Stint 4 (chunks 0007–0008; 181D *DE SUBSTANTIA*–187D; 2,597 Latin words)
+
+**Read first:** the C13 brief and every file it names, `translate/boethius-c13/RUN.md`, §0–§2 and stints 1–3 above, and 0004–0006 as
+the style anchor.
+
+**Collation.** Every page collated word by word at 300 dpi (600 dpi at the 181D lemma end and the 183A/183C sites), corners first:
+- **p94** (181/182) from the *DE SUBSTANTIA* head at the foot of col. 181 (owed by stint 3), through the lemma and *Quaeritur cur
+  praedicamentorum tractatum a sub-*, and all of col. 182; **p95** (183/184); **p96** (185/186); **p97** (187/188) col. 187 only, to the end
+  of the 187D lemma *…quam aliquis bos.*
+- Corners in all three copies: ours p94 right corner prints a worn "18+" (= 182; w2 p95 and w3 p97 read 181/182); p95 = 183/184 (ours
+  filled, w2 p96 clear); p96 = 185/186; p97 = 187/188. w2 (col+9)/2 holds (p95–p98); w3 (col+13)/2 holds (p97–p100).
+- **Foot notes: a checked zero** on all four pages (no number, asterisk or letter). No Greek; no figure.
+- Plate reads: `data/briefs/7769-PLATE-READS-d.json`, one `"depth": "full"` entry per page (4).
+- **Owed to stint 5: p97 below the 187D lemma** (the paragraph *Praedictum est quoque, ut Porphyrius…*, set at the foot of col. 187)
+  **and all of col. 188**: chunk 0009.
+
+The TEI matches the plate except P9 (§2). Kept as printed, no marker:
+- **181D lemma end** (0007 ⟦p1⟧ ⟦s4⟧) *ut est homo atque animal,*: the first printing closes the lemma with a **comma** (ours p94 at 600 dpi,
+  and w3 p97, same shape); w2 p95 prints a full stop and the TEI has the stop. A paragraph cannot close on a comma, so E11: the TEI's
+  stop is kept, no patch, crux only. **Question for the orchestrator** (C12 ruling "patch toward the first printing" vs E11 for a mark
+  that does not construe): I read it as the E11 case, like 1157B.
+- 181D lemma *subj cto* (broken e, first printing): TEI and w2 *subjecto*. Nothing to do.
+- 183A *accidentia;* on ours is a speck over a comma (w3 p98 and w2 p96 print a comma; TEI comma kept).
+- 184A *in hoc opera* (both printings): *opera* (ablative of *opera*, "work") construes, "in this work". Kept.
+
+**Markers (1).**
+- **182B, 0007 ⟦p2⟧ ⟦s7⟧** `[cj: *ne*; read *de*, "of"]`. All three copies print *Quoniam vero particulares individuique sunt, ne nullo
+  subjecto praedicantur* (ours p94, w2 p95, w3 p97). *ne* is a real word, so not E11 and not `[sic:]`; but the faithful English ("lest …
+  no subject", or *ne* as "not", a double negative) asserts that first substances are predicated of some subject, the opposite of the
+  sentence's own argument: s4 *de subjecto non praedicatur*, s5 *neque de subjecto dicuntur*, the parallel s6 *in subjecto nullo sunt*,
+  and the lemma. *de nullo subjecto praedicantur* is the work's own formula (0008 ⟦s16⟧, ⟦s18⟧). **Polarity-class; for the blind read.**
+
+**Sense, as printed** (crux only):
+- **0007 ⟦p2⟧ ⟦s1⟧** *omnis res aut in subjecto est, aut subjecto non est* (all three copies, no second *in*): the English carries the
+  preposition of the first member into the second ("or is not in a subject"), an ellipsis of the printed construction, not an
+  emendation; "or is not a subject" would change the division.
+- **0007 ⟦p2⟧ ⟦s10⟧** *quod hominem quidem idem ipsam speciem, et animal, quod est genus, non nisi ex individuorum cognitione colligimus*
+  (all three copies *idem*): rendered literally, "man indeed, the same, the species itself"; the sense wanted is probably *id est*, but
+  *idem* construes in apposition and the English does not mislead, so no marker. *colligimus* "gather" (literal: abstraction, not a
+  conclusion).
+- **0007 ⟦p1⟧ ⟦s3⟧** (lemma) *Et hae quidem et harum specierum genera, ut aliquis homo, in specie quidem est in homine*: elliptical as
+  printed (understand *secundae substantiae dicuntur*); rendered "And these indeed, and the genera of these species, as some man is
+  indeed in a species, in man…".
+- **0007 ⟦p2⟧ ⟦s15⟧** *Maxime autem substantia prima dicitur*: *substantia* taken as predicate, *prima* as subject, "the first is called
+  substance most of all" (the sentence explains why first substance is *maxime* substance; s17 *maxime substantiae nuncupantur*).
+- **0007 ⟦p2⟧ ⟦s14⟧** *quod prius subjectum est, hoc substantia principaliter appellatur*: *hoc … quod*, subject-first (tier ruling): "what is
+  first subject is principally called substance".
+- **0007 ⟦p2⟧ ⟦s22⟧** *Sed dicat aliquis quemadmodum … pereant?*: Pattern 8b, the indirect question put direct behind a colon, "But
+  someone may say: how will individuals be able to be first substances, when … do not perish?"
+- **0007 ⟦p2⟧ ⟦s27⟧** holds two printed sentences (*…arbitramur. [0183D] Qui enim primus…*): the stamper did not split at the anchor; both
+  stay inside ⟦s27⟧, anchor in place (as 0003 ⟦s94⟧). *proxime nuncupanda* "to be named nearest". *hominem dixit* "said 'man'" (cited word).
+- **0007 ⟦p2⟧ ⟦s33⟧–⟦s34⟧** *materia, species, et quae ex utrisque conficitur*: *species* here is the form of the matter–form pair; the
+  glossary's one rendering "species" is kept (Boethius's word), not "form" (*forma* holds "form").
+- **0007 ⟦p2⟧ ⟦s20⟧** Boethius's re-quotation *in quibus speciebus illae … insunt; haec et harum specierum genera* differs from the lemma
+  (*species, in quibus*; *Et hae quidem*): rendered as he quotes it (as stint 3, 0006 ⟦s7⟧); roman, unquoted.
+- **0008 ⟦p1⟧ ⟦s1⟧** *sed non omnia quaecunque in subjecto sunt, de subjectis propriis dicuntur, namque quod in subjecto aliquo est, de
+  proprio subjecto praedicatur*: the *namque* clause seems to give the reverse of what it explains; printed so (p95), rendered literally
+  ("for what is in some subject is predicated of its proper subject"). No marker: it is not a negation fault and the passage's point
+  (s6–s8) is made unambiguously after it. **For the blind read.**
+- **0008 ⟦p1⟧ ⟦s27⟧** Boethius's paraphrase of the lemma (*Si accidens in nullo subjecto corpore esset, nec in corpore esset omnino*)
+  rendered as he gives it.
+- **0008 ⟦p2⟧ ⟦s3⟧** (lemma) *Et cum aliquam arborem reddideris, manifestius assignabis, cum arborem reddideris, quam plantam*: the
+  doubled *cum … reddideris* as printed (p96).
+- **0008 ⟦p3⟧ ⟦s9⟧** *Et quod in eo quod quid sit, assignata species convenientius … assignet, genus vero longinquius atque communius*:
+  a printed fragment (a *quod* clause with no governing verb), kept as a fragment.
+- **0008 ⟦p5⟧ ⟦s11⟧** *Sed ne quis nos arbitretur dicere quod … non possunt, sed in eo quod sunt genera, species esse non possunt*: a
+  printed fragment (the *ne* clause has no main clause); kept so, polarity unchanged.
+- **0008 ⟦p3⟧ ⟦s8⟧** *primis et maxime substantiis* "the first and most of all substances" (adverb with the noun, as printed).
+- **0008 ⟦p1⟧ ⟦s11⟧** *recto nomine* "by the direct name", kept apart from *proprio nomine* "by the proper name" (s8).
+- **0008 ⟦p1⟧ ⟦s8⟧, ⟦p3⟧ ⟦s3⟧** *ad corpus … dicitur*, *ad primam substantiam dicitur*: "is said to body / to first substance"; "towards"
+  is kept for *ad aliquid* alone.
+- **Lemma vs commentary *dicitur*.** Where *dici* takes a predicate (*substantiae dicuntur*) the English is "are called"; *dici de
+  subjecto* is always "said of a subject".
+- ***tollere*** (C12 ruling "do away with"): *sublatis* "done away with" throughout 0007 ⟦s22⟧–⟦s28⟧; *auferre* "take away".
+
+**Glossary additions** (from 181D; one English each):
+| Latin | English | first | note |
+|---|---|---|---|
+| *principaliter; principalis* | principally; principal | 181D | as 0000; *principales substantiae* "principal substances" |
+| *maxime; maximus* | most of all; greatest | 181D / 186D | *maximae substantiae* "greatest substances"; *maxime substantiae* "substances most of all" |
+| *inesse* | to be in | 181D | 7771/7781 tier |
+| *subsistentia* | subsistence | 183A | |
+| *generalitas* | generality | 182C | |
+| *singulus; singula* | single; single things / single ones | 182C | *singularis* "singular" |
+| *cognitio* | cognition | 182C | as 0000 |
+| *intellectibilis; intelligibilis* | intellectible; intelligible | 183D / 184A | kept apart: both in two sentences (⟦s31⟧–⟦s32⟧) |
+| *incorporalitas* | incorporeality | 184A | |
+| *materia* | matter | 184A | as 0000 |
+| *compactus; incompositus* | compacted; incomposite | 184A / 184B | *compositus* "composite / composed" |
+| *per transitum* | in passing | 184B | |
+| *animus; anima; mens* | mind; soul; mind | 183D / 185A / 183C | *animus* "mind" as 0000 (7775/7778 have "spirit"; this work's 0000 set "mind"); *anima* "soul" (*virtus in anima*) |
+| *se habere ad* | to be disposed to | 187A | 7773 §0 "to be disposed"; "towards" reserved for *ad aliquid* |
+| *rectum nomen; proprium nomen* | the direct name; the proper name | 185C / 185A | |
+| *assignare; reddere* | to assign; to render | 186B | as 0001 |
+| *subjacere; subjicere* | to underlie; to subject | 184A | *subjectus* "subject" (§0) |
+| *perimere* | to destroy | 183C | *perire* "to perish"; *interire* "to perish" |
+| *niti* | to lean on | 186A | as 0003 (*nititur*) |
+| *objicere* | to present | 183D | *sensibus objiciuntur* "are presented to the senses" |
+| *univoca praedicatio* | univocal predication | 185A | |
+| *trina partitio* | threefold partition | 185C | *partitio* "partition" (tier) |
+| *propinquus; proxime; longinquius* | near; nearest; more remotely | 186B / 183C / 187A | |
+| *familiarius* | more familiarly | 187D | |
+| *manere; remanere; permanere* | to abide; to remain; to remain | 186B / 183D / 182A | *permanere* "remain" as 0004 |
+
+**Polarity read (own).** Every *non / neque / nec / nullus / nihil / nisi / minime / nunquam* in 0007–0008 reread against the English.
+One fired (*ne nullo*, above). Checked closely: 0007 ⟦p2⟧ s1 (*nihil eorum … praeter substantiam poterit permanere* "nothing … apart
+from substance"), s2, s4, s6, s8, s10 (*non nisi* "do not … except"), s18, s20, s21, s22, s25–s28, s31, s33; ⟦p3⟧ lemma s3–s6, s8
+(*Non existentibus* "if … do not exist"); 0008 ⟦p1⟧ s1, s6 (*neque nomen ipsum* "not even the name itself"), s7–s9, s16, s18, s21, s23,
+s27–s30; ⟦p3⟧ s2, s5–s6, s8; ⟦p4⟧ s2; ⟦p5⟧ s5–s7, s9, s11–s13; ⟦p6⟧ (*nihil magis* "in nothing more", *nihil … familiarius*).
+
+**placitum sites:** none in 0007–0008.
+
+**Apparatus fired in 0007–0008:** 0 `[sic:]` · 0 `[var:]` · 0 `[d:]` · 1 `[cj:]` (182B) · 0 `[ed:]` · 0 `[nt:]` · 0 `[cn:]` · 0 `[fig:]`.
+
+**verify-english 7769:** fails only on the missing chunks 0009–0044 (no other line).
+
+**For the blind read:** 0007 ⟦p2⟧ ⟦s7⟧ *ne nullo* cj (polarity); 0007 ⟦s1⟧ *aut subjecto non est* (ellipsis); 0007 ⟦s10⟧ *idem ipsam
+speciem*; 0007 ⟦s15⟧ *substantia prima dicitur* construal; 0007 ⟦p1⟧ ⟦s3⟧ lemma ellipsis; 0008 ⟦p1⟧ ⟦s1⟧ *namque* clause; 0008 ⟦p3⟧ ⟦s9⟧ and
+⟦p5⟧ ⟦s11⟧ fragments; 0008 ⟦p4⟧ ⟦s2⟧ *se habere ad* "disposed to".
