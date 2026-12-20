@@ -1,0 +1,41 @@
+{
+ "_note": "Stint-scoped plate-read record, C13q (stint 17, the last) for 7769, 2026-12-20. MERGE INTO data/plate-reads.json under works.7769. Chunks 0043-0044 (289B head DE SPECIEBUS MOTUS - 294C '...quod sub se aliquas partes speciesque contineat.', the end of the work). Every page collated word by word against src/latin/7769/0043-0044 at 300 dpi (600 dpi for figure f05 on all three copies); corners read; candidates checked on w2 ((col+7)/2: p148 = 289/290, p149 = 291/292, p150 = 293/294) and w3 ((col+13)/2: p151 = 289/290, p152 = 291/292). p148 is the part owed by stint 16 (from the head 289B).",
+ "7769": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf (first printing); PDF page = (column + 7)/2",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing), (column + 7)/2 (p148 = 289/290, p149 = 291/292, p150 = 293/294); third copy raw/scans/pl064-w3/pl64-w3.pdf (first printing), (column + 13)/2 (p151 = 289/290, p152 = 291/292)",
+  "reads": [
+   {
+    "page": "p148",
+    "from": "0289B",
+    "to": "0290D",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "289 / 290 (ours); w2 p148 = 289/290; w3 p151 = 289/290",
+    "found": "Partial page owed by stint 16: col. 289 from the head DE SPECIEBUS MOTUS (289B) to the foot, and col. 290 whole, collated word by word against 0043 p1 s1 to p6 s4. TEI agrees except 290B 0043 p4 s2 'tranferri': the first printing prints 'tran-|ferri' (ours and w3), a non-word; w2 prints 'trans-|ferri': E11, pending P43. Printed so in all three copies (crux only): 290C 'sed nec loci translatio nulla est' (doubled negative against the argument: [cj:] in the English); 290D 'quatuor latera a c, a b, b d, a c' (a c twice); 289D 'ut intus in longitudinem' and 'et intus quidem in longitudinem'. w2-only press variants: 290B 'differe' (first printing 'differre' = TEI); 290D 'ducantur g h, f, e lineae' (first printing 'g h f e' = TEI). Gutter C beside 'cem sunt. Non est enim' (TEI 'ab invicem [0289C] sunt'), D beside 'locum. Et secundum substantiam' (TEI [0289D] before 'locum'); col. 290 A at the top, B beside 'res, alterari accidit', C beside 'bus caeteris hanc differre', D beside 'quadratum, circumposito gnomone': each anchor inside its printed band. Both feet viewed whole: no foot notes (any layer). No Greek."
+   },
+   {
+    "page": "p149",
+    "from": "0291A",
+    "to": "0292D",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "291 / 292 (ours); w2 p149 = 291/292; w3 p152 = 291/292",
+    "found": "Both columns collated word by word: 0043 p6 s4 to p11 s5, with figure f05 (291C) between 291B '...atque diversi sunt.' and the lemma 'Est autem simpliciter quidem motui quies contrarium.'. TEI agrees throughout (292C 'esse contraria?' question mark = TEI; specks at 291D 'motus.contrarii', 292A 'non moveri,'/et est'). Figure f05 read label by label at 600 dpi on all three copies: top-left cell 'Gn' (set sideways on the first printing; w2 italic, reads 'Cn' at 600 dpi), top-right 'Quadra', lower in the same cell 'aun', bottom-left 'o' and 'm', bottom-right 'o'. The word below 'Quadra' reads 'aun' UPRIGHT in all three copies: w2 a clean italic 'aun'; ours and w3 the same italic letter shapes (single-storey a, u, n with the out-turned tail), ours ink-filled so the u looks doubled. It is not inverted: pending P44 (caption 'aun [?]' -> 'aun', tsv note). w2-only press variant 292C 'commutat est' (first printing 'commutata est' = TEI). Gutter B beside 'bus motibus haec motus species distat' / 'ponit:' (TEI [0291B], [0292B] at the lemma's first line just below), C beside 'qualitatem quietem: ut si lapis' (TEI [0292C]; col. 291's C falls in the figure, TEI [0291C] after 'diversi sunt.'), D beside 'Quod si maxime' (TEI [0292D]). Both feet viewed whole: no foot notes. No Greek."
+   },
+   {
+    "page": "p150",
+    "from": "0293A",
+    "to": "0294C",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "293 (worn on ours) / 294 (ours); w2 p150 = 293/294 clear",
+    "found": "Both columns collated word by word to the end of the work: 0043 p12 s1 (lemma) to p13 s2, the head DE MODIS HABERE (293A), 0044 p1 s1 to p2 s14 '...quod sub se aliquas partes speciesque contineat.' (294C). TEI agrees throughout. w2-only press variants in the 293A-B lemma: 'ut manu vel pedem', 'langena', 'modios grana'; 294A 'annulos Circa' (no point), 'dolio;haec' (first printing = TEI in every case). Gutter A at the top of both columns, B beside 'ea quae circa corpus' / 'que Aristoteles', C beside 'aequivoce praedicetur' / 'dicitur autem et ipsum nomen': TEI anchors inside the bands. 7769 ends at 294C over a double rule; below it 7771's title block (AN. MANL. SEV. BOETII / IN LIBRUM ARISTOTELIS DE INTERPRETATIONE / LIBRI DUO. / EDITIO PRIMA, SEU MINORA COMMENTARIA. / LIBER PRIMUS.) and 7771's first lines (with its Greek Περὶ ἑρμενείας, not ours). The foot read whole: no foot notes in either work. No Greek in 7769 here; no figure."
+   }
+  ]
+ }
+}

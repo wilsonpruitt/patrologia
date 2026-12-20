@@ -352,6 +352,19 @@ From stint 16 (chunks 0040–0042; the English already renders the plate at each
 - **P42. 285A** (0041 ⟦p5⟧ ⟦s2⟧, lemma) `proaemium` → `prooemium`. Both printings print *proœmium* with the oe ligature (ours p146 at 600 dpi, w2
   p146). No copy prints *ae*: a digitization fault (ligature misread), plate read. TEI line 7987. The English has "proem" either way.
 
+From stint 17 (chunks 0043–0044; the English already renders the plate at each):
+- **P43. 290B** (0043 ⟦p4⟧ ⟦s2⟧) `secundum locum tranferri necesse est` → `secundum locum transferri necesse est`. The first printing prints
+  *tran-|ferri* at the line end (ours p148, w3 p151, both 300 dpi), a non-word; w2 p148 prints *trans-|ferri*. E11. TEI line 8332. The English
+  has "be transferred".
+- **P44. f05 caption** (0043 ⟦p7⟧ ⟦s1⟧, and `data/plate-figures/7769.tsv` `caption_la` + `note`) `aun [?]` (Latin `[fig:]` line `aun (?)`) →
+  `aun`. Re-read at 600 dpi on all three copies (ours p149, w2 p149, w3 p152): the word under *Quadra* reads **aun, upright**, in every copy.
+  w2 sets a clean italic *aun*; the first printing (ours and w3) has the same italic shapes (single-storey a, u, n with its out-turned tail),
+  ink-filled on ours so that the u looks doubled (stint 1's "auun"). It is not printed upside down: the tsv note's "printed upside down on
+  ours" should read "italic, upright in all three copies; sense unknown (not a Latin word; not guessed)". As a caption fault, the fold edits
+  the tsv row and the Latin chunk's `[fig:]` line in place together (P6 precedent), then preflight's figure check. The English caption already
+  reads "aun". If the orchestrator prefers to keep the query mark for the word's unexplained sense, the English becomes "aun (?)" at that one
+  place and nothing else changes.
+
 ## Stint 1 (chunks 0000–0001; 159A–167A; 3,248 Latin words)
 
 **Collation result.** Collated word by word at 300 dpi (half-column crops):
@@ -2855,3 +2868,145 @@ nigredo non erit* "blackness will not be at all". None is "not altogether". 0041
 **For the blind read:** 0042 ⟦p2⟧ ⟦s9⟧ Aeneas/Ascanius double negative; 282D lemma *vere*/*vero* (rendered "but"); 0041 ⟦p10⟧ ⟦s16⟧ *scilicet* in the
 list of five modes; 0040 ⟦p1⟧ ⟦s15⟧ and 0041 ⟦p10⟧ ⟦s17⟧, 0042 ⟦p8⟧ ⟦s2⟧ fragments; 0040 ⟦p5⟧ ⟦s1⟧ mixed construction; 0040 ⟦p2⟧ ⟦s3⟧ *mediocritas* "the
 mean"; 0041 ⟦p4⟧ ⟦s2⟧ *alia … aliam*.
+
+## Stint 17 (chunks 0043–0044; 289B *DE SPECIEBUS MOTUS*–294C, the end of the work; 1,860 Latin words)
+
+**Read first:** `data/briefs/BOETHIUS-C13-BRIEF.md` and the briefs it names (Tier C, C8–C10, C1, C12), `translate/boethius-c12/RUN.md` and
+`translate/boethius-c13/RUN.md` (rulings), `translation-style.md` (register, the plate rule, E11, Pattern 18), `CLAUDE.md`, §0–§2 and stints 1–16
+above, and 0042 as the style anchor. The last translating stint.
+
+**Collation.** Every page collated word by word at 300 dpi (figure f05 at 600 dpi on all three copies), corners first:
+- **p148** (289/290) from the head *DE SPECIEBUS MOTUS* (289B, owed by stint 16) to the foot of col. 289, and col. 290 whole; **p149** (291/292);
+  **p150** (293/294) to 294C *…quod sub se aliquas partes speciesque contineat.*, the double rule, 7771's title block and the foot.
+- Corners: ours (col+7)/2 holds (p150's 293 worn on ours, clear on w2). w2 (col+7)/2 holds (p148–p150). w3 (col+13)/2 holds (p151 = 289/290,
+  p152 = 291/292).
+- **Foot notes: a checked zero** on p148 (both feet), p149 and p150 (read whole, under 7769 and 7771 alike).
+- **Greek:** none in 0043–0044 (7771's Περὶ ἑρμενείας on p150 is 7771's).
+- **Band letters** agree with the TEI on every page (each anchor inside its printed band; col. 291's C falls beside the figure, the TEI's
+  `[0291C]` after *diversi sunt.*).
+- **Where it ends.** 294C *contineat.* closes the right column of p150 over a double rule; 7771's title block follows (as §"Titles"). The TEI's
+  last words are the plate's.
+- Plate reads: `data/briefs/7769-PLATE-READS-q.json`, one `"depth": "full"` entry per page (3; p148 from 289B).
+
+The TEI matches the plate except P43 (§2). Kept as printed, no marker unless stated:
+- **290C *sed nec loci translatio nulla est*** (0043 ⟦p4⟧ ⟦s3⟧): printed so in all three copies (ours p148, w2 p148, w3 p151). POLARITY: see below,
+  `[cj:]` fired.
+- **290D *quatuor latera a c, a b, b d, a c*** (0043 ⟦p6⟧ ⟦s3⟧): *a c* twice in all three copies, where the square *a b c d* wants *c d* for the fourth
+  side. A label slip, not a reading that fails to construe and not a negative: crux only, the English carries the letters as printed. **For the blind
+  read.** Likewise the gnomon's labels (⟦s4⟧ *e g, f g, e h, h f* then *e g, g f, f h*; *m n*; *a b e h*) are carried as printed; they do not
+  match f05's printed letters (stint 1's note), nor need to.
+- **289D *ut intus in longitudinem … et intus quidem in longitudinem*** (0043 ⟦p2⟧ ⟦s11⟧): *intus* printed twice in both printings. It construes as
+  an adverb ("inward into length"), set against *in curvaturam flexus*; whatever word the source may have had (straight motion) is not
+  conjectured. Crux only. **For the blind read.**
+- **w2-only press variants** (first printing = TEI): 290B *differe*; 290D *ducantur g h, f, e*; 292C *commutat est*; 293A–B lemma *ut manu*,
+  *langena*, *modios*; 294A *annulos Circa* (no point), *dolio;haec*. Crux only.
+- Specks (TEI right): 291D *motus.contrarii*; 292A *non moveri,'/et est*.
+
+**Figure f05** (0043 ⟦p7⟧ ⟦s1⟧): `[fig: f05 | Gn · Square · aun · o · m · o]`, the same id at the same point, label by label against the plate in the
+Latin's order: *Gn* kept (a fragment, letters unchanged); *Quadra* translated "Square" (a word, *quadra* "a square", or the head of *quadratum*
+"square": the English is the same either way); *aun* kept; *o*, *m*, *o* kept. **The word stint 1 left unread:** re-read at 600 dpi on ours (p149),
+w2 (p149) and w3 (p152), it is **aun, upright, in all three copies** (detail in P44). It is not inverted, so the reading is now secure; the "[?]"
+recorded the doubt of the READING, which is gone, so P44 proposes the caption *aun*. What *aun* means is not settled (not a Latin word; perhaps
+part of a label scheme with *Gn* … *o m o* = *Gnomo*; not guessed). The English follows the plate ("aun"); the Latin `[fig:]` line still carries
+`aun (?)` until the fold. ⚑ *Gn*: w2 at 600 dpi reads more like *Cn* (italic C, no spur); ours sets the label sideways and the glyph allows G
+or C. Stint 1's *Gn* stands (the gnomon reading); noted for the orchestrator, no patch.
+
+**Markers (in 0043–0044): 1 `[cj:]`, 1 `[fig:]`.** 0 `[sic:]` · 0 `[var:]` · 0 `[d:]` · 0 `[ed:]` · 0 `[nt:]` · 0 `[cn:]`.
+- **`[cj: *nulla*; read *ulla*, …]`** 0043 ⟦p4⟧ ⟦s3⟧, 290C, POLARITY. *Sed quoniam quod commutatur non omnino neque generatur, neque corrumpitur:
+  ut qui in sole diutius stetit … commutatus quidem secundum colorem dicitur, non tamen generatus est aut corruptus, nec vero illi aliquod vel
+  crementum factum est vel diminutio, sed nec loci translatio nulla est, potest enim aliquis uno eodemque loco consistens … permutari.* The
+  sentence lists the motions the sunburnt man has NOT undergone (not generated, not corrupted, no growth, no diminution) and its own *enim*
+  clause gives the reason for the last item: he can be changed "standing in one and the same place". As printed, *nec … nulla* is a doubled
+  negative, and the literal English ("neither is there no transference of place") asserts that he HAS changed place, which contradicts the
+  *enim* clause and the lemma's point that alteration needs no other motion (⟦p3⟧ ⟦s2⟧ *nulla aliarum motionum communicante*). Printed so in all
+  three copies. Late Latin can pile negatives for emphasis, but the tier rulings (doubled negatives literal + `[cj:]` where the English flips; the
+  construe test does not govern a doubled negative, 2026-12-20) make this a `[cj:]`, Pattern 18 form, printed word first. **For the blind read.**
+- **`[fig: f05 | …]`** above.
+
+**Sense, as printed** (crux only):
+- **0043 ⟦p1⟧ ⟦s2⟧** (lemma) *Alii itaque motus palam est quia alii ab invicem sunt*: *quia* = "that" after *palam est*; "It is plain therefore that
+  the motions are other from one another".
+- **0043 ⟦p2⟧ ⟦s4⟧** *noluit nimis divisionis attenuare rationem*: *ratio* "account" (§0), "to thin down the account of the division".
+- **0043 ⟦p2⟧ ⟦s9⟧** *vel aucta crevisse, vel detracta diminuta esse dicuntur*: participles rendered as such ("being augmented, to have grown").
+- **0043 ⟦p2⟧ ⟦s14⟧** *quod non videatur a superioribus discrepare*: "in that it may seem not to differ".
+- **0043 ⟦p4⟧ ⟦s3⟧** *Sed quoniam …*: a *quoniam* clause that never reaches a main verb of its own before *quod ipse Aristoteles ita pronuntiat*;
+  kept as printed (cf. 0040 ⟦p1⟧ ⟦s15⟧). *praeter qualitatis commutationem* "apart from the commutation of quality".
+- **0043 ⟦p6⟧ ⟦s4⟧** *Divisus igitur quadratus a d … si demantur, figura ipsa gnomo vocatur*: the nominative participle phrase has no verb of its
+  own (anacoluthon); rendered as an absolute ("The square *a d* therefore having been divided …").
+- **0043 ⟦p9⟧ ⟦s3⟧** *diverso modo … quam genus dudum habere monstravimus*: *diverso … quam* "in another manner than".
+- **0043 ⟦p11⟧ ⟦s4⟧** two sentences under one stamp (*… secundum qualitatem. [0292D] Quod si …*), as the plate and TEI; kept in ⟦s4⟧.
+- **0043 ⟦p13⟧ ⟦s1⟧** *apertissimo vulgatur exemplo* "is published by a most open example".
+- **0044 ⟦p1⟧ ⟦s9⟧** (lemma) *alienissimus … esse in eo quod est habere*: "most alien in that which is to have".
+- **0044 ⟦p2⟧ ⟦s7⟧** *quae, scilicet significatio nulli supradictae communis est*: the relative with its noun repeated, kept ("which, namely,
+  signification"). *habere enim habitare dicimus, ut est Socratem habent*: cited words quoted ("to have" for "to dwell"), the example
+  proposition unquoted (§1.3). *colunt* "cherish".
+- **0044 ⟦p2⟧ ⟦s8⟧** *per quos … alios possit habere praedicari*: *alios* (modes) as object of *per quos* sense: "through which others … 'to have'
+  can be predicated".
+- **0044 ⟦p2⟧ ⟦s14⟧** *Quod si et habet … dicitur autem et ipsum nomen multipliciter*: "both … and yet"; the work's last sentence.
+- **Heads:** *DE SPECIEBUS MOTUS.* "ON THE SPECIES OF MOTION."; *DE MODIS HABERE.* "ON THE MODES OF HAVING." (§1.6). The category word
+  *habere* unquoted where it is the verb or the predicament ("to have is said in many modes", as 0034 "Having"); quoted where it is cited as a
+  word (0044 ⟦p2⟧ ⟦s7⟧, ⟦s8⟧, ⟦s10⟧).
+
+**Glossary additions (stint 17).**
+
+| Latin | English | First at | Note |
+|---|---|---|---|
+| *commutatio; commutare* | commutation; to commute | 289D | NEW. Boethius's word for qualitative change in this section, kept apart from *mutatio*/*permutatio* "change" (§0, both "change") and *alteratio* "alteration" (the lemma's word; ⟦p11⟧ ⟦s4⟧ defines *commutatio* as *translatio secundum qualitatem*) |
+| *translatio* (local motion) | transference | 290A | §0 "transference" kept (the metaphor sense); here *secundum locum translatio* "transference according to place". Not "translation", which stint 7 holds for Boethius's own translating |
+| *motio* | motion | 290A lemma | the lemma's word beside *motus*; one English (the two are not contrasted) |
+| *augmentatio* | augmentation | 291C lemma | beside *augmentum* "increase", *crementum* "growth" (stint 13), *incrementum* "increment" (stint 11) |
+| *quies; quietus; quiescere* | rest; at rest; to rest | 291C lemma | §0 *quies* |
+| *permutatio* (Physics: change vs motion) | change | 289C | §0; ⟦p2⟧ ⟦s2⟧ *aliud esse permutationem, aliud motum* "change is one thing, motion another" |
+| *ingressus; egressus* | entrance; exit | 290A | |
+| *flexus; curvatura; longitudo* | bending; curvature; length | 289D | |
+| *gnomo / gnomon* | gnomon | 290D lemma | |
+| *quadratus / quadratum; tetragonus* | square; tetragon | 290D lemma / 291A | kept apart (stint 12 *quadratum* "square") |
+| *angularis* (line) | angular line | 290D | stint 10 |
+| *tepere; tepor; frigor; frigidus* | to grow tepid; tepidity; cold; cold | 292C | stint 14 *tepor* |
+| *assignare* | to assign | 292B lemma | |
+| *vulgare* | to publish | 293A | |
+| *affectus* (noun) | affect | 293A lemma | stint 8 |
+| *tricubitus; quadricubitus* | three-cubit; four-cubit | 293A lemma | stint 6 |
+| *vestimentum; tunica; annulus* | garment; tunic; ring | 293A–B lemma | |
+| *modius; lagena; dolium; granum tritici* | peck; flagon; cask; grain of wheat | 293B lemma / 294A | *modius* as stint 7 |
+| *possessio; domus; ager* | possession; house; field | 293B lemma | *possessio* stint 10 |
+| *cohabitare; habitare; colere* | to cohabit; to dwell; to cherish | 293B lemma / 294A | |
+| *alienissimus* | most alien | 293B lemma | |
+| *hortari; inquisitio* | to exhort; inquiry | 294B | |
+| *univoce; aequivoce; multipliciter* | univocally; equivocally; in many ways | 294B | §0 |
+| *incongruus* | incongruous | 294C | |
+
+**Polarity read (own).** Every negative in 0043–0044 (0043: 23 *non*, 7 *neque*, 4 *nec*, 4 *null-*, 3 *nihil*, 2 *nisi*, 3 *ne*, 1 *quin*; 0044: 3
+*non*, 2 *nec non/necnon*, 2 *nihil*, 1 *nisi*, 1 *nulli*) reread against the English with the lemma in view. **One fired (290C, above); no flip of
+ours.** Checked closely:
+- **0043:** ⟦p1⟧ s3 (*Non est … neque … neque*); ⟦p2⟧ s12 (*nullo … nisi solo*, *neque … idem*), s13 (*Nec … nec*), s14 (*quod non videatur …
+  discrepare*: the doubt is that commutation may NOT differ; right, ⟦p4⟧ s2 states it); ⟦p3⟧ lemma (*ne forte … hoc autem non est verum*; *nulla
+  aliarum motionum communicante*; *Neque … neque*; *sed non est necesse*: consistent: alteration needs no other motion); ⟦p4⟧ s1 (*ne forte*), s2
+  (*dubium non est nihil … differre*: "there is no doubt that … differs in nothing", the conditional's consequent, which Aristotle rejects:
+  right), s3 (*non omnino neque … neque*, *non tamen*, *nec vero … vel … vel*, **nec … nulla** = the `[cj:]`); ⟦p5⟧ lemma (*quae non alterantur*,
+  *alteratum vero nihil*); ⟦p6⟧ s1, s2, s5, s6 (*non tamen commutatur*, *sed non commutatur*, *non tamen formam … commutavit*, *sed non commutatus
+  est*: all the gnomon cases deny commutation, as the lemma), s8 (*ut non omnino … separaretur, nulla esset dubitatio quin … oporteret*:
+  counterfactual, right), s10 (*Quod quoniam non est*); ⟦p9⟧ s4 (*non quies tantum, sed alii motus*), s5 (*non moveri* ×2); ⟦p10⟧ lemma (*non facile*,
+  *nihil … nisi*); ⟦p11⟧ s3 (*omnino contrarium non habere … cur non quoque*), s4 (*non solum … sed etiam*, *non solum … sed maxime*).
+- **0044:** ⟦p1⟧ s9 (*nihil … aliud … nisi*); ⟦p2⟧ s4, s6 (*Nec non*, *Necnon* = "moreover", affirmative), s7 (*nulli supradictae communis*, *non enim
+  proprie*), s11 (*Non absurdum*), s14 (*nihil est incongruum*).
+
+***non omnino* / *omnino* sites (ruling 2026-12-20, each by sense):**
+- 0043 ⟦p4⟧ ⟦s3⟧ *quod commutatur non omnino neque generatur, neque corrumpitur*: **"not altogether"**. The sentence answers a NECESSITY (⟦s1⟧ *ne
+  forte necesse sit*), which one counter-case refutes; "not at all" would overstate it into a universal denial.
+- 0043 ⟦p6⟧ ⟦s8⟧ *ut non omnino a superioribus separaretur*: **"not altogether"** (not wholly separated).
+- 0043 ⟦p11⟧ ⟦s3⟧ *omnino contrarium non habere*: **"to have no contrary at all"** (total, the lemma's *nihil ei contrarium esse*).
+- 0044: none.
+
+**placitum sites:** none in 0043–0044 (grep: 0). The work's list closes at one site, 198D.
+
+**Apparatus fired in 0043–0044:** 1 `[cj:]` (290C, polarity), 1 `[fig:]` (f05). 2 pending patches (P43 *tranferri* E11; P44 f05 caption).
+
+**verify-english 7769:** `verify OK: 45 chunks, columns/notes/sections aligned, no duplicate paragraphs`.
+
+**plate-gate 7769** (plate reads not yet merged; reported as is, not fixed): `plate gate 7769 — 1 [sic:]/[var:] marker(s), 0 recorded plate
+read(s)` / `⛔ GATE FAILED` / `⛔ 0255A 0031.md [sic: *quaerunque*]` (exit 1). 255A is read in stint 12's `7769-PLATE-READS-l.json` (p131, 600 dpi);
+the gate clears when the stint files are merged into `data/plate-reads.json`.
+
+**For the blind read:** 0043 ⟦p4⟧ ⟦s3⟧ 290C *nec … nulla* POLARITY `[cj:]`; ⟦p4⟧ ⟦s3⟧ and ⟦p6⟧ ⟦s8⟧ *non omnino* "not altogether"; ⟦p6⟧ ⟦s3⟧ *a c* twice;
+⟦p2⟧ ⟦s11⟧ *intus*; ⟦p6⟧ ⟦s4⟧ anacoluthon; ⟦p4⟧ ⟦s2⟧ *dubium non est nihil … differre*; f05 caption *aun* (P44) and *Gn*/*Cn*; 0044 ⟦p2⟧ ⟦s8⟧ *alios*.
