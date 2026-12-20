@@ -1,4 +1,7 @@
-## ▶ 2026-12-19 (late) — C12 7778 *In Topica Ciceronis* BUILT LOCALLY, preflight 13/13 · ⏸ PAUSED HERE (Wilson: "pause after this run")
+## ▶ 2026-12-20 — C12 7778 *In Topica Ciceronis* LIVE (dpl_Bau1pwt9rwd3UEaB8fC2YW83ffMB), englishState ours, pushed 68a2b68a · ⏸ queue PAUSED (Wilson)
+- migne.app/pl/64/commentaria-in-topica-ciceronis/ + cruces 200, no DRAFT; About approved as drafted (Stump sentence kept).
+- ⬜ The ours flag moved site index counts 261→262 (7 index files, committed); live indexes still say 261 until the next deploy (rides with the next work, or its own OK).
+### (2026-12-19 late) — C12 7778 *In Topica Ciceronis* BUILT LOCALLY, preflight 13/13 · ⏸ PAUSED HERE (Wilson: "pause after this run")
 - Run file `translate/boethius-c12/RUN.md` (19 stints, all rulings, blind-read fixes). Brief `data/briefs/BOETHIUS-C12-BRIEF.md`. ≈6.4M (est. 6–6.5M).
 - 57.3K words, 42 chunks, cols 1039D–1174A; map (col+15)/2 pp. 527–594, no break; 3 asterisk notes recovered + translated (1096B, 1119B, 1169D);
   commentary breaks off 1169D, rest of Cicero's text in italic; 54 TEI patches; blind read 0 negation defects of ours (15 fixes, 2 new cj).

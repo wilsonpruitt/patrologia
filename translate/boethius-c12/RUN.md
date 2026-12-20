@@ -77,3 +77,4 @@ Wilson 2026-12-19: "Opus go" (≈6–6.5M). Brief `data/briefs/BOETHIUS-C12-BRIE
 - Burn (subagent totals): stints ≈5.24M + fold 0.14M + blind reads 0.81M + fixer 0.18M ≈ **6.4M** (est. 6–6.5M).
 - ⬜ Wilson: read the DRAFT About (data/work-about.json "7778"), then strip DRAFT → rebuild → ONE deploy (OK) → push (OK) → englishState ours (OK).
 - ⬜ PAUSED after C12 (Wilson 2026-12-19). C13 *In Categorias* not opened.
+- ✅ 2026-12-20 (Wilson: "approve the draft push, flag and deploy"): DRAFT stripped, deployed dpl_Bau1pwt9rwd3UEaB8fC2YW83ffMB (page + cruces 200, no DRAFT), englishState ours, pushed 68a2b68a. Index counts 261→262 built after the flag, not yet live. C12 CLOSED.
