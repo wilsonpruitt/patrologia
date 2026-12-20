@@ -1,0 +1,41 @@
+{
+ "note": "Corrections to the Corpus Corporum TEI for 7769 (Boethius, In Categorias Aristotelis, PL 64.159A-294C), applied by chunk-work.mjs BEFORE the transform. Stint 1 (C13a, Opus, 2026-12-20) read all 68 pages pp. 83-150 of raw/scans/pl064/pl064.pdf at the corners (every page) and in full-page view for paragraphs, foot notes, figures and Greek, and collated pp. 83-86 and p87 to 167A word by word at 300 dpi. PAGE MAP: first printing (col+7)/2 on every page, p83 = 159/160 to p150 = 293/294, no break; third copy w3 (first printing) (col+13)/2, p86-p153, no break; second printing w2 (col+9)/2 p84-p112 (159-216), cols 217/218 ABSENT from w2, then (col+7)/2 p113-p150 (219-294). PARAGRAPHS: the TEI's 250 paragraphs are the plate's (indent detector over pp. 83-150 plus visual check); none added. FOOT NOTES: none on any page (checked zero). FIGURES: five (data/plate-figures/7769.tsv). GREEK: 13 TEI foreign words read at the plate; one patch (162A). Base text = the first printing (C12 ruling), E11 where it is a non-word.",
+ "patches": [
+  {
+   "col": "0159D",
+   "find": "aut hominem, aut\neduum, aut individuum",
+   "replace": "aut hominem, aut\nequum, aut individuum",
+   "why": "E11: the first printing prints a broken sort at 159D, 'eouum' (our scan p83, 600 dpi; third copy w3 p86 the same); the second printing prints 'equum' (w2 p84, 400 dpi). The TEI's 'eduum' is the digitizer's guess at the damaged q and is a non-word. Patched toward the construing printing ('or a horse'). No marker."
+  },
+  {
+   "col": "0162A",
+   "find": "Καθόλους Λόγους",
+   "replace": "καθόλους Λόγους",
+   "why": "Greek at 162A: the first printing prints lower-case 'καθόλους Λόγους' (our scan p84 at 600 dpi and the third copy w3 p87 at 600 dpi); the second printing (w2 p85) prints capital 'Καθόλους'. The TEI follows w2. Patched toward the first printing, the base text (C12 ruling 2026-12-19); a press variant, no English effect."
+  },
+  {
+   "col": "0166C",
+   "find": "salutaris vectatio est, salutaris\ne ca est,",
+   "replace": "salutaris vectatio est, salutaris\nesca est,",
+   "why": "E11: the first printing drops the s at 166C, 'saluta-|ris e ca est' (our scan p86, 300 dpi; w3 p89 the same); the second printing prints 'esca' (w2 p87, 400 dpi). 'e ca' does not construe. Patched toward the construing printing ('wholesome food'). No marker."
+  },
+  {
+   "col": "0166D",
+   "find": "nullius proprietatis est\nQuare secundum",
+   "replace": "nullius proprietatis est.\nQuare secundum",
+   "why": "E11 (punctuation, as C12 1157B): the first printing ends the line 'nullius proprietatis est' with no point and begins 'Quare' on the next line (our p86, w3 p89); the second printing prints 'est.' (w2 p87). Two sentences run together do not construe; patched toward the construing printing."
+  },
+  {
+   "col": "0278D",
+   "find": "sine complexione dicuntur <note>(ubi autem complexio",
+   "replace": "sine complexione dicuntur (ubi autem complexio",
+   "why": "Digitization fault: the TEI wraps Boethius's own parenthesis at 278D '(ubi autem complexio non est ... aut falsitas reperitur)' in <note>, which the chunker turns into an [n:] citation note. The plate (our p142, right column, 300 dpi) prints it in the running text, roman, in round brackets, as part of the sentence ('quae quoniam sine complexione dicuntur (ubi autem ... reperitur), secundum affirmationem ...'). The <note> tags are removed (this patch and the next); the words are unchanged."
+  },
+  {
+   "col": "0278D",
+   "find": "falsitas reperitur)</note>, secundum",
+   "replace": "falsitas reperitur), secundum",
+   "why": "Second half of the 278D <note> removal (see previous patch): the parenthesis is running text on the plate (our p142)."
+  }
+ ]
+}

@@ -1,0 +1,253 @@
+# *In Categorias Aristotelis* (text 7769, work 2776; PL 64.159A–294C), cruces
+
+Boethius's commentary on the *Categories* in four books. The lemmata are Boethius's own Latin Aristotle. Migne prints it between 7777
+(*In Porphyrium commentaria*, which ends p82 at 157/158) and 7771 (*In librum De interpretatione editio prima*, which begins on p150
+below 7769's last lines).
+
+**Stint 1 (C13a, Opus, 2026-12-20).** Stint 1 did the following:
+- read the corners of all 68 pages (pp. 83–150) in our copy, and the corners in w2 and w3;
+- viewed every page whole for paragraphs, foot notes, figures and Greek;
+- inventoried 5 figures and traced them;
+- wrote 6 TEI patches (`data/tei-patches/7769.json`);
+- chunked once: 45 chunks, 58,309 words, 545 column marks;
+- stamped sentences once: 257 paragraphs, 2,505 sentences;
+- restored `coverage.json` from the backup (verified with cmp);
+- translated chunks **0000–0001** (159A–167A, 3,248 Latin words), collated word by word at the plate before chunking.
+
+Later stints append below under their own headings and KEEP §0–§2.
+
+**Apparatus fired in 0000–0001: 0 `[sic:]` · 0 `[var:]` · 0 `[d:]` · 1 `[cj:]` (164A) · 0 `[ed:]` · 0 `[nt:]` · 0 `[cn:]`.**
+
+## Titles, bounds, layout (reported, NOT changed)
+
+- **Page maps.** Calibrated at the corners of every page, in all three copies:
+  - **Ours** (`raw/scans/pl064/pl064.pdf`, first printing): **PDF page = (col + 7)/2**, p83 = 159/160 to p150 = 293/294. No break.
+  - **w2** (`raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf`, second printing): **(col + 9)/2** for p84–p112 (159/160–215/216).
+    **Cols 217/218 are ABSENT from w2.** Then **(col + 7)/2** for p113–p150 (219/220–293/294). w2's line breaks largely match ours.
+  - **w3** (`raw/scans/pl064-w3/pl64-w3.pdf`, first printing): **(col + 13)/2**, p86 = 159/160 to p153 = 293/294. No break.
+  - ⚠ **Any reading in cols 217/218 has no w2 witness. Use w3.**
+- **Where it begins.** p83 opens with a full-width title block, *AN. MANL. SEV. BOETII / IN CATEGORIAS ARISTOTELIS / LIBRI QUATUOR. /
+  LIBER PRIMUS.*, and then 159A *Expeditis his…*. The TEI carries only *LIBER PRIMUS.*; the title block is not added, as precedent.
+  There is no prooemium or dedication: the preface is the running text of 159A–163C.
+- **Where it ends.** p150: 293 (*DE MODIS HABERE*) into the right column, and 294C *…quod sub se aliquas partes speciesque contineat.*
+  Below it are a double rule and 7771's title block. p150's running head is already *IN LIBRUM DE INTERPRETATIONE EDITIO PRIMA.*
+- **Anchor order.** 545 column marks. There are two descents, both at full-width book heads, and both are plate order, not a fault (no
+  patch): 0202A→0201 (*LIBER SECUNDUS*, p104) and 0264A→0263 (*LIBER QUARTUS*, p135). *LIBER TERTIUS* stands at the top of p123
+  (col 239) with no descent; *DE QUALITATE* heads col 240.
+- **Heads (TEI = plate).** LIBER PRIMUS; DE AEQUIVOCIS; DE UNIVOCIS; DE DENOMINATIVIS; DE SUBSTANTIA; LIBER SECUNDUS; DE QUANTITATE;
+  LIBER TERTIUS; DE QUALITATE; DE FACERE ET PATI; DE SITU ET POSITIONE; DE UBI ET QUANDO; DE HABERE; LIBER QUARTUS; DE OPPOSITIS; DE
+  MODIS PRIORIS; DE MODIS SIMUL; DE SPECIEBUS MOTUS; DE MODIS HABERE.
+  - There is no *DE AD ALIQUID* head. The relatives are treated inside book 2 under *DE QUANTITATE*'s run, and the TEI agrees with the
+    plate.
+- **Paragraphs.** The TEI has 250 `<p>`. The chunker has 257 paragraphs, because the figure blocks are counted. Indents detected on the
+  plate total 228, and the per-page comparison agrees within ±1.
+  - Every mismatch was checked by eye (p87, 96, 118, 128, 147). Each time the plate has the TEI's break: italic lemmata and commentary
+    are both indented.
+  - TEI paragraphs = plate paragraphs. No paragraph patches.
+- **Lemmata.** Boethius's Latin Aristotle is set as italic paragraphs of its own (our Latin `*…*`, stamps inside). The English keeps
+  them italic, as whole paragraphs. Re-quotations inside the commentary are roman as printed and stay roman and unquoted.
+- **Foot notes: a checked zero, all layers.** No numbered, asterisk or letter note on any of the 68 pages. Every foot was viewed in
+  foot-strip montages and full-page thumbnails.
+  - `data/plate-notes/7769.tsv` is written header-only. That records the checked zero, so that `chunk-work` would not print the
+    owed-spot-check line on a re-chunk.
+  - **The coverage entry is the orchestrator's to write** (proposed: `"full"`). `chunk-work` did write coverage; it was restored from
+    the backup and verified with cmp.
+  - Signatures: PATROL. LXIV. 6 (p88), 7 (p104), 8 (p120), 9 (p136).
+- **TEI `<note>` at 278D.** It wraps Boethius's own parenthesis *(ubi autem complexio non est … aut falsitas reperitur)*, which the
+  plate (p142, right column) prints inline as running text. The tags were removed by a patch (§2) and the words are unchanged. 0 notes
+  remain in the chunks.
+- **Figures: five**, in `data/plate-figures/7769.tsv`, traced to `data/plate-figures/7769/f01–f05.svg`. Each anchor was checked
+  unique. Woodcut long s is given as s.
+  - **f01**: p91, 175B–176B, the woodcut square: *Substantia / Accidens / Vniuersale / Particulare / Asystaton*, *in subiecto / de
+    subiecto*. Chunk 0003. The top band is smudged "Asystatan" on ours; w2 p92 reads *Asystaton*. The caption gives *Asystaton*.
+  - **f02**: p119, 231A, a numbered square (*iiij a c iiij / xvi / iiij b iiij*). It stands mid-sentence at the top of col 231; the
+    injector puts it after the paragraph ending 231B *…ulla notitia.* (chunk 0023).
+  - **f03**: p119, 231A, a rectangle (*d viij c iiij / xvi xvi / iiij f viij e*). It is placed with f02 (chunk 0023).
+  - **f04**: p140, 273B, the triangle of numbers *1 1 1 / 2 2 / 3* (chunk 0037).
+  - **f05**: p149, 291C, the gnomon: *Gn* (= gnomon) / *Quadra*(tum) / an inverted word / *o m o*. The inverted word is unread on ours;
+    w2 prints *aun*. The caption carries "aun [?]". Chunk 0043.
+  - **For the stints that translate 0003, 0023, 0037, 0043:** the English carries `[fig: fNN | …]` at the same point, with letters and
+    numerals unchanged and Latin words translated (e.g. "Substance (Substantia)", keep *Asystaton*, "not in a subject"…).
+- **Greek** (13 TEI `<foreign>`). Every word was read at the plate (300–600 dpi), with accents read on w2:
+  - **162A**: the first printing (ours and w3, 600 dpi) has lower-case **καθόλους Λόγους**; w2 and the TEI have *Καθόλους*. **Patched**
+    toward the first printing.
+  - 204A–B λόγος / λόγον ×6 (w2 accents acute; ours blotted), 212B σχέσεις, 252C and 262A Μετὰ τὰ φυσικὰ, and 259D ἐπιχείρημα agree.
+  - **262A** Περὶ γενέσεος καὶ φθορᾶς: the first printing (ours and w3, filled) has γενέσεος; w2 has γενέσεως. A press variant: crux
+    only, the TEI kept, no patch.
+  - 272A Περὶ ἑρμενείας: printed so in all copies (Migne's spelling), kept.
+  - The English keeps the Greek exactly as the Latin uses it.
+- **Inline brackets.** Migne's round parentheses, such as 161D *(quanquam enim … partes)* and 166C *(ut dictum est)*, are kept as
+  printed.
+
+## §0. GLOSSARY (whole work; binding on every stint)
+
+These renderings are inherited. C6 7789 and C10 7777 (the Porphyry commentaries) and C11 7771 (*De int.* ed. min.) are the closest
+kin; 7784, 7772, 7781, 7773, 7788, 7787, 7774, 7775 and 7778 were read too. Departures are stated with the reason. The "first" column
+is the first column where the term occurs in our Latin.
+
+Ruled tier-wide and binding:
+- *ad aliquid* "towards something";
+- *colligere* "to infer" where it concludes;
+- *subalternus* "subaltern";
+- *intelligentia* "intelligence" / *intellectus* "understanding";
+- *consecutio* "sequel" / *consequentia* "consequence";
+- *hoc esse A quod B* = "what is B is A".
+
+| Latin | English | first | note |
+|---|---|---|---|
+| ***praedicamentum*** | **predicament** | 159A | **Departure from 7771/7772/7773 ("category"); follows 7789/7777 and 7784's *Predicaments*.** This work sets *praedicamenta* and *categoriae* side by side (160A *de eisdem categoriis … quid praedicamentorum velit intentio*), and 162D argues the book's TITLE should be *de decem Praedicamentis*. One English word would erase both. |
+| *categoria*; *Categoriae* (the book) | category; the *Categories* | 160A | *Categorias* in the title; 0000 s18 *categoriis* "categories" |
+| *praedicare; praedicari; praedicatio* | to predicate; to be predicated; predication | 164A | *praedicationis vocabulum* "word of predication" (166C) |
+| *aequivocus, -a; aequivocatio; aequivoce* | equivocal (*aequivoca* substantive "equivocals"); equivocation; equivocally | 163B | 166D *aequivocatio vero vocabulum* "equivocation is the word's" |
+| *univocus, -a; univoce* | univocal ("univocals"); univocally | 163B | |
+| *denominativus, -a* | denominative ("denominatives") | 163B | |
+| *diversivocus; multivocus* | diversivocal; multivocal | 164A | Boethius's quartet, kept Latin-shaped |
+| *substantia* | substance | 159C | *prima / secunda substantia* "first / second substance" (182B ff.); *substantialis* "substantial" |
+| *accidens* | accident | 169A | *secundum accidens* "according to accident" |
+| *in subjecto / de subjecto* | in a subject / of a subject | 169B | as 7771 f01; *subjectus* "subject" (*subjecta res* "a subject thing") |
+| *genus; species; differentia; proprium* | genus; species; difference; property | 166A | plurals genera, species, differences, properties |
+| *generalissimum; specialissimum* | most general; most special | 166A / 244D | |
+| *individuum* | individual | 159D | |
+| *quantitas; continua / discreta* | quantity; continuous / discrete | 169C / 201C | *quantum* "how much"; 164A *discreta sunt* "are distinct" (not the category sense) |
+| ***ad aliquid*; *relativus*; *relatio*** | **towards something**; relative; relation | 169C / 211A | Tier ruling. **The category name**: *ad aliquid* is rendered "towards something" every time, including where the category is named (*ea quae ad aliquid* "those which are towards something"; *in ad aliquid* "in towards something"). *relativa* "relatives", kept apart from it. |
+| *qualitas; quale* | quality; of what quality | 160D | |
+| *habitus; dispositio* | habit; disposition | 218B / 175A | 7784 *habitus*; *habitus et privatio* "habit and privation" |
+| *naturalis potentia / impotentia* | natural potency / impotency | 249C / 244B | *potentia* "potency" (orchestrator ruling 2026-12-19, 7771 §0); *potestas* "power" |
+| *passio; passibilis (qualitas)* | passion; passible (quality) | 199D / 245D | **Departure from 7772/7778 "affection":** this work has ***affectio*** too (46×, 216A), so ***affectio* = "affection"**, *passio* = "passion" (7771) |
+| *figura; forma* | figure; form | 159B | the 159B–163A figures of words (name and verb) are *figurae* as well, so the same English |
+| *facere; pati* | to do; to suffer | 159D | **Departure from 7789 ("being affected")**: *pati* stays visibly kin to *passio* "passion" (7771 *pati* "to suffer"). Heads: *DE FACERE ET PATI* "ON DOING AND SUFFERING" |
+| *situs; positio; jacere* | situation; position / positing; to lie | 169D | *positio* "positing" where names are posited (159B, 7771), "position" for the category (*DE SITU ET POSITIONE* "ON SITUATION AND POSITION") |
+| *ubi; quando* | where; when | 161C / 169C | the category as substantive: "the where", "the when" |
+| *habere* | to have; having | 164C | *DE HABERE* "ON HAVING"; *DE MODIS HABERE* "ON THE MODES OF HAVING" |
+| *opposita; oppositio* | opposites; opposition | 200C | |
+| *contrarius; contrarietas* | contrary; contrariety | 163A | |
+| *privatio* | privation | 211D | |
+| *affirmatio; negatio* | affirmation; negation | 162B / 180B | |
+| *prius; simul* | prior; together (*simul esse* "to be together") | 159A / 192B | *DE MODIS PRIORIS* "ON THE MODES OF THE PRIOR"; *DE MODIS SIMUL* "ON THE MODES OF TOGETHER" |
+| *motus* | motion | 160B | 160B *simplices … motus* "simple motions" (of beginners' minds), same word |
+| *generatio; corruptio; augmentum; diminutio; alteratio; secundum locum mutatio* | generation; corruption; increase; diminution; alteration; change according to place | 270A ff. | *mutatio* "change"; *permutatio* "change" / "to be changed" (159D *permutari*) |
+| *quies* | rest | 250C | |
+| *significare; significatio; significativus* | to signify; signification; significative | 159C | *in eo quod significantes sunt* "in that they are signifying" |
+| *vox* | utterance | 160B | 7784/7771 |
+| *vocabulum* | word | 159A | |
+| *nomen* | name | 159B | also the part of speech ("name" and "verb", 159B) |
+| *verbum* | verb | 159B | |
+| *sermo* | discourse | 161B | 7771 (not 7789 "utterance", which is *vox*) |
+| *oratio* | speech | 161D | |
+| *res* | thing | 159B | |
+| *intellectus* | understanding | 159B | |
+| *ratio* | account (the defining account, *ratio substantiae* "account of substance"); reason elsewhere | 159A | 166A *Ratio quoque multimodo dicitur*: the Latin word is cited and its senses are rendered by sense ("reason of the soul", "reckoning of computing", "reason of nature", "account") |
+| *diffinitio / definitio; diffinire* | definition; to define | 161B | both spellings, one English |
+| *descriptio* | description | 166A | |
+| *proprietas* | property | 159B | **162A *proprietatis … calculum*** "the vote of propriety": see Stint 1 |
+| *translatio; transferre* | transference; to transfer | 166D | the metaphor sense (*pes navis*); "transference", not "translation" or "metaphor" |
+| *complexio* | complexion | 162B | *secundum nullam complexionem* "according to no complexion" |
+| *convertere* | to convert | 165A | of definitions and predications |
+| *consequentia* | consequence | 176B | ruled |
+| *colligere* | to infer (concluding) / to gather (literal) | 169C | ruled |
+| *casus / consilium* | chance / counsel | 166B | of equivocals |
+| *proportio; similitudo* | proportion; likeness | 166B | |
+| *scientia; scibile* | knowledge; knowable | 160B / 218A | |
+| *sensus; sensibile* | sense; sensible | 172C / 167C | |
+| *disciplina* | discipline | 160B | |
+| *placitum* | see the running list | 198D | |
+
+**Persons and books.** Names take their established English: *Archites* Archytas, *Jamblicus* Iamblichus, *Themistius*, *Porphyrius*
+Porphyry, *Pyrrhus*, *Achilles*, *Priamus* Priam, *Alexander Magnus* Alexander the Great, *Pythagoricus* Pythagorean, *Tarentinus*
+Tarentine, *Epirotes* the Epirote. Book titles are in italic: *Topics*, *Physics*, the first *Resolutories* (7789), *Perihermenias*
+(kept as printed), *On things* / *On the genera of things* / *On the ten Predicaments* (162B–D).
+
+**placitum sites** (running list; render "at / according to pleasure" unless the sense is otherwise, and say so):
+- **198D** (chunk 0012 ⟦p2⟧ s9): *si quis recipiat placitum et orationem susceptibilia esse contrariorum*. This is the only site in the
+  work (`placit`, whole Latin).
+  - Here *placitum* stands beside *oratio* as a thing receptive of contraries. The previous sentence ends *opinione*, so the sense is
+    probably "opinion / tenet" (Aristotle's δόξα), not "pleasure".
+  - **The stint that translates 0012 decides, and states the reason.** Stint 1 leans "what is held (*placitum*)".
+
+## §1. CONVENTIONS
+
+1. **Base text = the first printing** (pl064, w3). Where it is a non-word, E11: follow the construing printing (w2) and patch the TEI
+   toward it, with no marker. A printing difference gets no `[sic:]`/`[var:]`.
+2. **Lemmata**: italic whole paragraphs; Boethius's Latin translated as Latin (no English Aristotle, no correction toward the Greek).
+3. **Cited single words** go in quotation marks ("man", "animal", "only", "common"). Whole example propositions stay unquoted
+   (*what is man, a rational mortal animal, it is true*).
+   - Where a cited Latin form IS the point (*complector te / complector a te*, 164B; *Ratio*, 166A), the Latin is kept in italic or
+     quotes with the English beside it.
+   - 164A *gladius, ensis*: two names for one thing, rendered "sword", "brand" so that the multivocal point survives.
+4. **Second person singular = "thou"** (165A *si dicas* "if thou say").
+5. **Doubled negatives stay literal**, with `[cj:]` where the English flips the sense. Migne's brackets are kept. Line-break word
+   divisions are joined.
+6. **Book heads**: "BOOK ONE." … "BOOK FOUR."; the section heads are translated ("ON EQUIVOCALS.", "ON UNIVOCALS.", "ON
+   DENOMINATIVES.", "ON SUBSTANCE.", "ON QUANTITY.", "ON QUALITY.", "ON DOING AND SUFFERING.", "ON SITUATION AND POSITION.", "ON WHERE
+   AND WHEN.", "ON HAVING.", "ON OPPOSITES.", "ON THE MODES OF THE PRIOR.", "ON THE MODES OF TOGETHER.", "ON THE SPECIES OF MOTION.",
+   "ON THE MODES OF HAVING.").
+7. **Pattern 18** `[cj: *printed*; read *x*, "gloss"]` is used where a printed real word makes the English mislead. `[sic:]` is used
+   only for a non-word that is Migne's own (it does not arise where a construing printing exists: E11).
+
+## §2. TEI PATCHES
+
+**Written before chunking** (`data/tei-patches/7769.json`, 6 patches, all applied; "applied 6 TEI patch(es)" at chunking):
+1. **159D** `eduum` → `equum`. The first printing has a broken q, *eouum* (ours p83 at 600 dpi; w3 p86); w2 p84 has *equum*. E11.
+2. **162A** `Καθόλους Λόγους` → `καθόλους Λόγους`. The first printing (ours p84, w3 p87, 600 dpi) has lower case; w2 has a capital.
+   Patched toward the base text.
+3. **166C** `salutaris\ne ca est` → `salutaris\nesca est`. The first printing has *saluta-|ris e ca est* (ours p86, w3 p89); w2 p87 has
+   *esca*. E11.
+4. **166D** `proprietatis est\nQuare` → `proprietatis est.\nQuare`. There is no point in the first printing (ours p86, w3 p89); w2
+   has one. E11 (punctuation, as C12 1157B).
+5–6. **278D** the `<note>` tags around Boethius's inline parenthesis were removed. The plate (ours p142, right column) prints it as
+   running text.
+
+**PENDING** (found after chunking; fold after the stints): none from stint 1.
+
+## Stint 1 (chunks 0000–0001; 159A–167A; 3,248 Latin words)
+
+**Collation result.** Collated word by word at 300 dpi (half-column crops):
+- pp. 83–86 whole, and p87 from the column head to 167A *nunc de univocis pertractemus.*;
+- candidates were checked on w2 (p84–p88) and w3 (p86–p90).
+
+The TEI matches the plate everywhere except the four sites patched above (159D, 162A, 166C, 166D). Printed forms kept as printed:
+- 162B *que* (= *quae*) and 165D *ex equivocis*: e/ae spelling, Pattern 9, no marker;
+- 165A *labet ac titubet*;
+- 165A *hoc hac significatione praemittit*;
+- 162A *Archites*;
+- 166C *libri hujus intentio est. Cur* (the point is printed).
+
+**Markers (1).**
+- **164A, 0001 ⟦p2⟧ s6** `[cj: *vacatur*; read *vocatur*, "is called"]`. All three copies print *vacatur* (ours and w3 damaged
+  "vac.tur", w2 clear). It is a real word ("is vacated"), so not E11. The quartet's other three members each say *vocantur* (s4, s5,
+  s8), so the printed word misleads.
+
+**Sense, as printed** (crux only, no marker):
+- **163B, 0000 s58** *post theorematum ordo conteritur*. All three copies have *conteritur* ("is worn / trodden"). It is rendered
+  "the order of the theorems is trodden through". The sense ("is gone through") stands without emendation; it does not meet the
+  Pattern 18 bar.
+- **160D, 0000 s22** *et si qua sunt alia quae certae sunt infinita vocabula*. *certae* agrees with nothing in the clause. It is
+  construed as a genitive with an understood noun: "which are infinite words of a certain kind" (the "kind" is ours). Not emended.
+- **160A, 0000 s18** *quod nemo huic in praesentia sententiae repugnare miretur*: *quod* is taken as the subject of *repugnare* ("our
+  judgement … which no one should wonder is at odds with this view at present").
+- **162A, 0000 s38** *sed hic proprietatis liber calculum coepit*: "but this book has taken the vote of propriety", that is, it has
+  been judged Aristotle's own.
+  - *proprietas* here means genuineness, not the glossary's "property". It is rendered "propriety" to keep the vote metaphor and
+    avoid a false technical sense.
+  - Printed *coepit* (for *cepit*) is construed as *cepit*.
+- **159C, 0000 s12** *id quod dicitur homo, nomen est hominis*. It is rendered "of that which is said, 'man', 'name' is the name": the
+  second-order name of the word "man".
+- **166C, 0001 s55–s56**. The printed point splits *At si … intentio est.* from *Cur de aequivocis … tractavit?*; the English keeps
+  the two sentences, as printed.
+- **167A, 0001 s64** *ut quia jam dicitur quidam auriga, dicitur etiam gubernator*. The second subject is unexpressed; the English
+  supplies "another" ("because a certain one is already called charioteer, and another is called helmsman too").
+- **165D, 0001 s32** *rationabilia* is rendered "reasonable", kept apart from *rationalis* "rational".
+
+**Polarity read (own).** Every *non / neque / nec / nullus / nisi* in 0000–0001 was reread against the English. No flip.
+- 0000 s34 *Nec illud fere dubium est* is rendered "Nor is that almost doubtful", literal.
+- 0001 s24 *hoc non modis omnibus verum est* is rendered "not true in all ways".
+- 0001 s57 *nihil … nisi* is kept.
+
+**placitum sites:** none in 0000–0001.
+
+**Owed to stint 2** (from chunk 0002, 167B):
+- open p87 again from 167A (the DE UNIVOCIS lemma onward) and collate it; stint 1 collated it only to 167A;
+- read the glossary rows marked as departures (*praedicamentum*, *passio/affectio*, *pati*) before translating;
+- the figure stints are 0003 (f01), 0023 (f02/f03), 0037 (f04) and 0043 (f05);
+- the *placitum* decision at 198D (0012);
+- cols 217/218 (chunk 0019) have no w2 witness: use w3.
