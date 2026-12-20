@@ -1,0 +1,51 @@
+{
+ "_note": "Stint-scoped plate-read record, C13n (stint 14) for 7769, 2026-12-20. MERGE INTO data/plate-reads.json under works.7769. Chunks 0035-0036 (264B head 'DE OPPOSITIS'-270B '...caecum vere esse privari et non privatio est.'). Every page collated word by word against src/latin/7769/0035-0036 at 300 dpi (600 dpi at 268C and 270B on ours); corners read; candidates checked on w2 ((col+7)/2: p136 = 265/266 ... p138 = 269/270) and w3 ((col+13)/2: p141 = 269/270). p135 is the part owed by stint 13. p138 is split: col. 270 from 'Hic verissima ratione' (270B) to the foot owed to stint 15.",
+ "7769": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf (first printing); PDF page = (column + 7)/2",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing), (column + 7)/2 (p136 = 265/266 ... p138 = 269/270); third copy raw/scans/pl064-w3/pl64-w3.pdf (first printing), (column + 13)/2 (p141 = 269/270)",
+  "reads": [
+   {
+    "page": "p135",
+    "from": "0264B",
+    "to": "0264D",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "263 / 264 (ours; w2 p135 263/264; w3 p138 263/264)",
+    "found": "The part owed by stint 13: col. 264 from the centred head DE OPPOSITIS (264B) to the foot, collated word by word against chunk 0035 p1-p2 s7 '...Sunt enim opposita quae in'. TEI agrees throughout. The lemma (italic) agrees; gutter C at the line 'unumquodque istorum' (TEI [0264C] before it). The commentary prints 'aut ut aliquid' (no 'ad'): Migne's own, crux only. Band D beside 'sententia est, praetermittatur' (TEI [0264D] after 'longa'). Foot under col. 264 viewed whole: no foot notes. No Greek; no figure."
+   },
+   {
+    "page": "p136",
+    "from": "0265A",
+    "to": "0266D",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "265 / 266 (ours; w2 p136 265/266)",
+    "found": "Running head IN CATEGORIAS ARISTOTELIS LIB. IV.; signature PATROL. LXIV. 9 (w2 PATROL. LXIV.). Collated word by word: chunk 0035 p2 s7 'eodem, secundum idem' to p7 s4 '...ut albi quidem et nigri' (266D). TEI agrees throughout. 266A lemma 'contraria vero sibi invicem dicuntur. neque enim': first printing a point with lower case after, w2 p136 a comma; worn-mark rule, TEI comma kept. 266B 'ea quae similiter ad aliquid opponuntur' printed so (crux). 266C 'oppositi suj non boni' a speck on the i (TEI 'sui'). Band letters agree with the TEI. Both feet viewed whole: no foot notes. No Greek; no figure."
+   },
+   {
+    "page": "p137",
+    "from": "0267A",
+    "to": "0268D",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "267 / 268 (ours; w2 p137 267/268)",
+    "found": "Running head AN. MANL. SEV. BOETII. Collated word by word: chunk 0035 p7 s4 'fuscum et pallidum' to the end of 0035 and chunk 0036 p1 s1-s32 '...una sola est medietas, tepor.' (268D foot). TEI agrees throughout. Printed so in both printings (crux only unless noted): 267C 'necesse alterum interesse subjecto'; 'quae possit interea subjectae' (one word); 'nec est quod propterea numero'; 267D 'fieri non posse quin illic medietas ulla sit' (POLARITY, [cj:] fired in the English: read 'ut'); 268B 'ut interest virtutem atque turpitudinem' (joined in both); 268B '(ut Stbici putant)' ours a broken o, w2 'Stoici'; 268C 'utriusque contrarii negotiatione diffinivit' (600 dpi ours, w2: 'negotiatione'); 268D 'alia vero quae multas, et multas' ([d:] in the English); 268D 'calidum teporem.' (ours a damaged m). Band letters agree with the TEI. Both feet viewed whole: no foot notes. No Greek; no figure."
+   },
+   {
+    "page": "p138",
+    "from": "0269A",
+    "to": "0270B",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "269 / 270 (ours; w2 p138 269/270; w3 p141 269/270)",
+    "found": "Running head IN CATEGORIAS ARISTOTELIS LIB. IV. Collated word by word: col. 269 whole and col. 270 to the end of the 270B lemma 'caecum vere esse privari et non privatio est.' (chunk 0036 p1 s32 'Horum autem quae unam' to p8). TEI agrees with the first printing throughout. 269C 'ab auribus non recedit;' (ours a damaged semicolon). 270A 'omnino nullum creaverit' printed so in both (against 270B 'creverint'; crux). 270B 'is habitum non habet' ours and TEI, w2 'si habitum': press variant, crux. 270B 'id quod casu' ours and TEI, w2 'id quo casu': press variant, crux. 270B lemma 'caecum vere esse' (ours 600 dpi, w2, w3 p141: 'vere'); crux. Gutter B beside 'esse compos habitus' (TEI [0270B] before it). Foot under both columns viewed whole: no foot notes. Partial page: col. 270 from 'Hic verissima ratione' (270B) to the foot, owed to stint 15 (chunk 0037). No Greek; no figure."
+   }
+  ]
+ }
+}
