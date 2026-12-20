@@ -1,3 +1,5 @@
+> 📌 **Queued, not started (2026-12-20, Wilson): build a paragraph-level "Cite" bar like Bonaventure's** — spec and porting notes in `CITATION-AID.md`; template is `~/bonaventure-sentences/site/src/components/cite-box.tsx`. Then the other large-text Wroot Press sites. Do it after the current queue pause lifts; it produces no new work, so it does not move the funding lever (hard rule: say so when proposing it).
+
 ## ▶ 2026-12-20 — C12 7778 *In Topica Ciceronis* LIVE (dpl_Bau1pwt9rwd3UEaB8fC2YW83ffMB), englishState ours, pushed 68a2b68a · ⏸ queue PAUSED (Wilson)
 - migne.app/pl/64/commentaria-in-topica-ciceronis/ + cruces 200, no DRAFT; About approved as drafted (Stump sentence kept).
 - ⬜ The ours flag moved site index counts 261→262 (7 index files, committed); live indexes still say 261 until the next deploy (rides with the next work, or its own OK).
