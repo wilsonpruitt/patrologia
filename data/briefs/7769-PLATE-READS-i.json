@@ -1,0 +1,71 @@
+{
+ "_note": "Stint-scoped plate-read record, C13i (stint 9) for 7769, 2026-12-20. MERGE INTO data/plate-reads.json under works.7769. Chunks 0020-0022 (219C lemma 'Ad aliquid ergo sunt quaecunque'-229A lemma end 'scientiam esse factam.'). Every page collated word by word against src/latin/7769/0020-0022 at 300 dpi (600 dpi at the 223C lemma punctuation); corners read in all copies used; candidates checked on w2 ((col+7)/2 from p113: p113 = 219/220 ... p118 = 229/230) and w3 ((col+13)/2: p119 = 225/226, p120 = 227/228). p113 is the part owed by stint 8 (219C lemma to the foot of col. 220); p118 is split: col. 229 to the end of the 229A lemma collated here, the rest owed to stint 10 (chunk 0023).",
+ "7769": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf (first printing); PDF page = (column + 7)/2",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing), (column + 7)/2 (p113 = 219/220 ... p118 = 229/230); third copy raw/scans/pl064-w3/pl64-w3.pdf (first printing), (column + 13)/2 (p119 = 225/226, p120 = 227/228)",
+  "reads": [
+   {
+    "page": "p113",
+    "from": "0219C",
+    "to": "0220D",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "219 / 220 (ours; w2 p113 219/220)",
+    "found": "Running head AN. MANL. SEV. BOETII. The part owed by stint 8: col. 219 from the italic lemma 'Ad aliquid ergo sunt quaecunque id quod sunt aliorum...' (219C, own paragraph) to the foot, and all of col. 220, collated word by word against chunk 0020 p1 s1-p4 s6 ('...Potest enim in'). Band letters D (219D at 'talia similiter'), A-D (220) agree with the TEI. TEI agrees throughout. Foot viewed whole: no foot notes. No Greek; no figure."
+   },
+   {
+    "page": "p114",
+    "from": "0221A",
+    "to": "0222D",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "221 / 222 (ours '221', blotted '22?'; w2 p114 221/222)",
+    "found": "Running head IN CATEGORIAS ARISTOTELIS LIB. II. Collated word by word: chunk 0020 p4 s6 'qualitate poni habitus' to p8 s8 'Sed nec omnia dicun-'. Worn-mark sites (first printing low point, lower case after; w2 p114 comma; TEI comma): 221D lemma 'duplex . nec talium ullum' (0020 p5 s2), 222D 'ad secundam . secunda' (0020 p8 s4). TEI agrees otherwise. Band letters agree. Foot viewed whole: no foot notes (an ink blot only). No Greek; no figure."
+   },
+   {
+    "page": "p115",
+    "from": "0223A",
+    "to": "0224D",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "223 / 224 (ours; w2 p115 223/224)",
+    "found": "Running head AN. MANL. SEV. BOETII. Collated word by word (600 dpi at the 223B-C lemma punctuation): chunk 0020 p8 s8 'tur secundum eamdem vocis prolationem' to the end of 0020, and chunk 0021 p1 (lemma 'At vero aliquoties non videbitur converti...', 223A-C, italic, own paragraph) to p2 s28 '...ex ipsa Aristote-'. 223C lemma 'remus remitae rei remus . aut' low point, lower case after; w2 p115 comma; TEI comma (worn-mark rule). 223C 'aliter : nomen' colon confirmed at 600 dpi (TEI colon). Band letters (B at 'signat, ut ala', C, D; 224 A-D) agree. TEI agrees throughout. Foot viewed whole: no foot notes. No Greek; no figure."
+   },
+   {
+    "page": "p116",
+    "from": "0225A",
+    "to": "0226D",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "225 / 226 (ours worn '22?' / '226'; w2 p116 225/226; w3 p119 225/226)",
+    "found": "Running head IN CATEGORIAS ARISTOTELIS LIB. II. Collated word by word: chunk 0021 p2 s28 'lis auctoritate dictorum' to the end of 0021 (lemma 'Nam si ad quodlibet aliud assignentur...' 226A) and chunk 0022 p1-p2 s2 (to the foot '...assignetur enim servus hominis,'). 225B lemma 'Sic autem fortasse quis facile sumet in quibus nomen est positum' printed so (no non) in all three copies (ours, w2 p116, w3 p119): [cj:] (polarity; Boethius's own 225A 'sicubi desunt', the 223B lemma 'si non fuerit positum nomen', and the continuation 227A 'Ac si sit nomen positum ... sin autem non sit ... fingere nomen'). 225D 'statim reddit ex more conversio' and 'Dicimus enim esse remum remitae rei esse remum' printed so (w2 and w3 agree); crux. Band letters agree. TEI agrees throughout. Foot viewed whole: no foot notes. No Greek; no figure."
+   },
+   {
+    "page": "p117",
+    "from": "0227A",
+    "to": "0228D",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "227 / 228 (ours '227' blotted, '228'; w2 p117 227/228; w3 p120 227/228)",
+    "found": "Running head AN. MANL. SEV. BOETII. Collated word by word: chunk 0022 p2 s2 'et ala avis, circumscribaturque' to p5 s13 '...sed omnibus his'. Ours is smeared (a doubled impression) at the head of col. 227 and in its last nine lines; w3 p120 (first printing) carries the same smear; the lines were read on ours and w3 together and on w2 p117. 227A 'Aliud quoque validum addidit argumentum in omni secundum ad aliquid' (ours, w3 p120, w2 p117 all 'omni'); TEI 'omnia' = PENDING patch P27 (digitization, plate read). 227D 'ut sunt propria et species  Relativa quoque': no point in the first printing (ours and w3, a wide space, capital after); w2 p117 prints 'species.Relativa'; TEI none = PENDING patch P28 (E11, punctuation). Band letters agree. Foot viewed whole: no foot notes. No Greek; no figure."
+   },
+   {
+    "page": "p118",
+    "from": "0229A",
+    "to": "0229A",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "229 / 230 (ours '229' blotted; w2 p118 229/230)",
+    "found": "Running head IN CATEGORIAS ARISTOTELIS LIB. II. PARTIAL: col. 229 from the column head to the end of the lemma 'Non autem in omnibus relativis verum videtur esse...' ('...simul cum scibili scientiam esse factam.'), the end of chunk 0022, collated word by word; ours over-inked at the head of col. 229, every word legible. TEI agrees. The rest of col. 229 from 'Proposuit non in omnibus relativis esse hoc', all of col. 230 and the foot owed to stint 10 (chunk 0023)."
+   }
+  ]
+ }
+}

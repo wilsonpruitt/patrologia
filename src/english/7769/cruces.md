@@ -298,6 +298,13 @@ From stint 8 (chunks 0017–0019; the English already renders the plate at P23�
   ⟦p2⟧ ⟦s1⟧ stamp sits on it. Until then the English mirrors the Latin: ⟦p2⟧ ⟦s1⟧ *ON RELATIVES.* (italic). Stint 1's §"Heads" list ("There
   is no *DE AD ALIQUID* head") should read: there is a *DE RELATIVIS* head at 216D, which the TEI does not mark as a head.
 
+From stint 9 (chunks 0020–0022; the English already renders the plate at each):
+- **P27. 227A** (0022 ⟦p3⟧ ⟦s1⟧) `argumentum in omnia secundum ad aliquid, praedicatione` → `argumentum in omni secundum ad aliquid, praedicatione`.
+  All three copies print *omni* (ours p117, w3 p120, w2 p117). No copy prints *omnia*: a digitization fault, plate read.
+- **P28. 227D** (0022 ⟦p3⟧ ⟦s15⟧) `ut sunt propria et species Relativa quoque` → `ut sunt propria et species. Relativa quoque`. The first
+  printing has no point (ours p117 and w3 p120: a wide space, then a capital, in a smeared line); w2 p117 prints *species.Relativa*. Two
+  sentences run together do not construe: E11 (punctuation, as 166D, P14, P18). Both sentences stay inside ⟦s15⟧; the English has the stop.
+
 ## Stint 1 (chunks 0000–0001; 159A–167A; 3,248 Latin words)
 
 **Collation result.** Collated word by word at 300 dpi (half-column crops):
@@ -1329,3 +1336,189 @@ error*), s4 (*non facile*), s6 (*non autem omnis*), s7 (*ne multa*, *non similit
 quantitatis* "the greatest quantity"; 0019 ⟦p4⟧ ⟦s4⟧ *non sicut … non potest* (polarity-adjacent); 0018 ⟦s10⟧ *nunquam … aliquando … nunquam*;
 0018 ⟦p3⟧ ⟦s7⟧ *Cujus enim esset alterius*; 0017 ⟦p2⟧ ⟦s4⟧ unpunctuated *est Linea*; 0017 ⟦p2⟧ ⟦s23⟧ *Est enim res sursum atque deorsum*; 0018 ⟦s24⟧
 run-on list; 0019 ⟦s16⟧–⟦s18⟧ copula supplied in the examples; 0019 ⟦s25⟧ *jam diximus nunc quid sit*; 0017 ⟦p1⟧ ⟦s2⟧ *qui* (w2 *quis*).
+
+## Stint 9 (chunks 0020–0022; 219C *Ad aliquid ergo sunt*–229A; 4,321 Latin words)
+
+**Read first:** the C13 brief and every file it names (tier brief, C8–C10, C1, C12 briefs, C12 RUN.md rulings, `translation-style.md`
+register, plate and pattern sections incl. E11, Patterns 7, 8, 18), `translate/boethius-c13/RUN.md`, §0–§2 and stints 1–8 above, and
+0017–0019 as the style anchor. Chunk 0022 was taken as well (room to spare).
+
+**Collation.** Every page collated word by word at 300 dpi (600 dpi at the 223C lemma punctuation), corners first:
+- **p113** (219/220) from the lemma *Ad aliquid ergo sunt quaecunque…* (219C, owed by stint 8) to the foot of col. 219, and all of col. 220;
+  **p114** (221/222); **p115** (223/224); **p116** (225/226); **p117** (227/228); **p118** (229/230) col. 229 from the head to the end of the
+  229A lemma *…simul cum scibili scientiam esse factam.*
+- Corners: ours (col+7)/2 holds (p113–p118; p114 right, p116 left and p118 left corners worn). w2 (col+7)/2 holds (p113 = 219/220, p114,
+  p115, p116, p117, p118 = 229/230). w3 (col+13)/2 holds (p119 = 225/226, p120 = 227/228).
+- Ours is smeared (a doubled impression) at the head and foot of col. 227 and at the head of col. 229; **w3 p120 carries the same smear**
+  (it is in the first printing, not in our photograph). Those lines were read on ours and w3 together and on w2 p117.
+- **Foot notes: a checked zero** on p113–p117 (no number, asterisk or letter; each foot viewed whole). p118's foot is stint 10's.
+- No Greek; no figure; no *placitum*.
+- Plate reads: `data/briefs/7769-PLATE-READS-i.json`, one `"depth": "full"` entry per page (6; p118 partial).
+- **Owed to stint 10: p118 below the 229A lemma** (the paragraph *Proposuit non in omnibus relativis esse hoc…*, the rest of col. 229),
+  **all of col. 230, and p118's foot**: chunk 0023 (which also carries f02/f03, p119).
+
+The TEI matches the plate except P27–P28 (§2). Kept as printed, no marker:
+- **Worn-mark rule** (RUN.md, extended): 221D lemma *duplex . nec talium ullum* (0020 ⟦p5⟧ ⟦s2⟧), 222D *ad secundam . secunda* (0020 ⟦p8⟧
+  ⟦s4⟧), 223C lemma *remus remitae rei remus . aut* (0021 ⟦p1⟧ ⟦s6⟧, 600 dpi): a low point in the first printing with lower case after; w2
+  p114 / p115 a comma at each; the TEI has commas; the English follows them.
+- 223C lemma *aliter : nomen* is a colon at 600 dpi (TEI colon).
+- Specks over commas: 227B *bipes; idem*, 227C *referatur; pereatque* (ours; w3 p120 commas; TEI commas).
+- Band letters agree with the TEI on every page (223B: the gutter B stands at the lemma line *signat, ut ala si assignetur avis*).
+
+**Markers (1).**
+- **225B, 0021 ⟦p3⟧ ⟦s1⟧** (lemma) `[cj: *nomen est positum*; read *non est nomen positum*, "no name is posited"]`. All three copies print
+  *Sic autem fortasse quis facile sumet in quibus nomen est positum* (ours p116, w2 p116, w3 p119). The words construe, but the faithful
+  English says that one will easily take the names "in those in which a name is posited", which is the opposite of what the lemma is
+  about: the art of fashioning names where none exists. The work's own text says so four times: Boethius's lead-in just before
+  (0021 ⟦p2⟧ ⟦s34⟧ *quae sit ars fingendi nomina sicubi desunt*), the earlier lemma (0021 ⟦p1⟧ ⟦s4⟧ *si non fuerit positum nomen*), the
+  continuation of the same Aristotle passage (0022 ⟦p2⟧ ⟦s5⟧ *Ac si sit nomen positum, facilis erit assignatio; sin autem non sit … fingere
+  nomen*) and Boethius's paraphrase (0022 ⟦p3⟧ ⟦s21⟧–⟦s22⟧). **Polarity class** (a dropped negative; tier ruling "printed reversals take
+  `[cj:]`", as stint 4's 182B *ne nullo*). ⚑ **Question for the orchestrator:** the stint-8 ruling ("`[cj:]` only where the printed Latin
+  fails to construe") was made on a non-negation site (*maximae*). I read the polarity ruling as governing here. If the stint-8 ruling is
+  meant to cover polarity too, remove the bracket and nothing else changes in the English. **For the blind read.**
+
+**Sense, as printed** (crux only):
+- **0020 ⟦p1⟧ ⟦s1⟧** (lemma) *id quod sunt aliorum esse dicuntur*: "are said to be that which they are of others" (the 216D lemma's *hoc
+  ipsum quod sunt* is "this very thing which they are", stint 8).
+- **0020 ⟦p2⟧ ⟦s2⟧** *expediemus, in relatione per quam …*: comma, not a stop, on the plate and in the TEI; the English keeps one sentence.
+- **0020 ⟦p2⟧ ⟦s3⟧–⟦s4⟧** *ad* in *mons magnus ad parvum montem* is "towards" (the relatives' *ad*, stint 8); the cited phrase *magnus mons
+  parvum montem* (the accusative without the preposition) is rendered word for word, "great mountain small mountain".
+- **0020 ⟦p4⟧ ⟦s1⟧** *virtus et vitia* (plural *vitia*, printed): "virtue and vices".
+- **0020 ⟦p4⟧ ⟦s6⟧** *habentes enim dicimus aliquos rei habitus retinentes*: "for we call some men having, who retain the habits of a thing".
+- **0020 ⟦p4⟧ ⟦s23⟧** *Quod vero neque soli neque omnibus inest*: "what is in neither one alone nor in all".
+- **0020 ⟦p6⟧ ⟦s8⟧** *quod quoniam non est idem proprium quod est illud cujus est proprium*: *idem … quod* "the same as" (not the *hoc esse
+  A quod B* idiom; as stint 8, 0019 ⟦p6⟧ ⟦s3⟧). Connective *quod* rendered "and".
+- **0020 ⟦p6⟧ ⟦s9⟧** *simile similis simile*: genitive as printed, "the like is like of the like" (beside *aequale aequali aequale*, dative).
+- **0020 ⟦p6⟧ ⟦s11⟧** *aeque uterque medietas*: "each equally a half" (the denary and the quaternary are each "a half" only of their double;
+  as printed, all copies).
+- **0020 ⟦p8⟧ ⟦s10⟧–⟦s11⟧** *hic genitivus est medius* "here the genitive is the middle"; *hic septimus praedicationem tenet* "here the
+  seventh holds the predication" (the seventh case, stint 8).
+- **0020 ⟦p8⟧ ⟦s14⟧** *nimis diligenter* "exceedingly diligently" (*nimis* as intensive, not "too").
+- **0021 ⟦p1⟧ ⟦s2⟧, ⟦s5⟧** (lemma) *neque enim in eo quod avis est, in eo avis ala dicitur*: the doubled *in eo* kept ("for not in that it is
+  a bird, in that is the wing called the bird's"); likewise ⟦s5⟧ and the commentary 0021 ⟦p2⟧ ⟦s10⟧–⟦s13⟧.
+- **0021 ⟦p1⟧ ⟦s4⟧** (lemma) *si non fuerit positum nomen, et ad quod convenienter assignetur*: "if a name has not been posited, and one to
+  which it may be fittingly assigned".
+- **0021 ⟦p2⟧ ⟦s5⟧** *non uno modo, nec quomodolibet fieri potest*: "can come about not in one way, nor in any way you please" (the
+  printed order kept; "cannot come about in one way only" would assert something the Latin does not).
+- **0021 ⟦p2⟧ ⟦s24⟧** the objectors' example *cum dies est super terram, sol est*: word order as printed ("when it is day above the earth,
+  there is sun"); Boethius's restatement at ⟦s30⟧ has *cum dies est, sol est super terram*. Not assimilated.
+- **0021 ⟦p2⟧ ⟦s27⟧** *non enim inquit Aristoteles solis hoc relativis esse, sed, omnibus namque hoc relativis inest*: the lemma's words
+  (0020 ⟦p7⟧ ⟦s1⟧ paraphrased) after *sed* are given as a quotation behind a colon, "but: for this is in all relatives".
+- **0021 ⟦p2⟧ ⟦s28⟧** *Sed hoc potius accidentis est quam naturae*: "this [the first solution] is rather of accident than of nature",
+  literal.
+- **0021 ⟦p2⟧ ⟦s31⟧, ⟦s33⟧** *continentia utrorumque* "the contiguity of both": stint 7's one rendering of *continentia* is kept, though the
+  sense here is the holding-together of correlatives, not the touching of parts. Logged.
+- **0021 ⟦p3⟧ ⟦s1⟧** (lemma) *ab ala alatum, a remo remitum*: "from wing winged, from oar oared". The coined words are given as English
+  coinages so that the derivation stays visible (0021 ⟦p2⟧ ⟦s20⟧ *alatum enim noviter factum est* "winged has been newly made").
+- **0021 ⟦p4⟧ ⟦s7⟧** *statim reddit ex more conversio*: printed *reddit* in all copies (ours p116, w2 p116, w3 p119), "the conversion
+  forthwith renders according to custom". Without an object *reddit* reads oddly, and four sentences earlier (⟦s3⟧) the same point is made
+  with *redit consueta conversio* "the customary conversion returns", so *redit* is an attractive conjecture. It construes (*reddere*
+  with an understood object), so crux only (stint 8 ruling). **For the blind read.**
+- **0021 ⟦p4⟧ ⟦s8⟧** *Dicimus enim esse remum remitae rei esse remum*: the doubled *esse* is printed in all copies; the English keeps both
+  verbs ("we say that the oar is, is the oar of an oared thing"). Not adjacent, so not Pattern 11's dittography; no marker.
+- **0021 ⟦p4⟧ ⟦s14⟧** *ut ea quae prius dicitur ala, rei ad quam convertitur … fingendum est nomen alatum*: *ea quae* (ablative, "for that
+  which") construed with *ala*; the English follows the printed order around the [0226A] anchor.
+- **0022 ⟦p1⟧ ⟦s8⟧** *non quod homo sit accidens, aut bipes, differentia hominis accidenter insit*: two members with no connective before the
+  second, as printed; "not because man is an accident, or two-footed, a difference of man, is in it accidentally".
+- **0022 ⟦p1⟧ ⟦s12⟧** *secundum accidens dixit secundo loco*: "he said according to accident for in the second place".
+- **0022 ⟦p1⟧ ⟦s13⟧** *Manifestum igitur est quoniam in his quoque quae confessae sunt ad aliquid, et in quibus nomina sunt.*: the *quoniam*
+  clause has no verb; printed with a stop (all copies); kept as a fragment (cf. 0018 ⟦s46⟧).
+- **0022 ⟦p1⟧ ⟦s14⟧** holds two printed sentences (*…fingeret Aristoteles. [0226D] Cum ergo…*): the stamper did not split at the anchor;
+  both stay inside ⟦s14⟧, anchor in place (as 0003 ⟦s94⟧).
+- **0022 ⟦p3⟧ ⟦s2⟧** *Quo enim permanente … et quo pereunte …, illud est ad quod convenienter nominis relatio referatur*: "For that by whose
+  remaining … and by whose perishing …, that is what the relation of the name is fittingly referred to"; ⟦s13⟧ the same shape.
+- **0022 ⟦p3⟧ ⟦s3⟧, ⟦s6⟧–⟦s7⟧, ⟦s12⟧** *scientiae perceptibilis*, *disciplinae perceptibile*: "perceptible of knowledge / of discipline",
+  literal (the sense is "capable of receiving"; the lemma has *scientiae susceptibilis* "susceptible of knowledge", kept apart).
+- **0022 ⟦p3⟧ ⟦s14⟧** *omnia quaecunque ad aliquid sunt aequa praedicatione converti*: Boethius's summary of Aristotle, rendered as
+  reported speech behind the printed colon.
+- **0022 ⟦p3⟧ ⟦s16⟧** *in eo quod est ala avis, minus est avis ala*: "the bird is less than the wing" (the wing has the wider extension;
+  consistent with ⟦s17⟧ *major est navis remo*).
+- **0022 ⟦p4⟧ ⟦s2⟧** (lemma) *In aliquibus autem verum non est: simul enim duplum est, et dimidium …*: the colon is printed (all copies), so
+  the *enim* clause reads as if it gave the exceptions, though its examples (double and half, master and slave) are the cases where it IS
+  true; the exceptions come in the next lemma (0022 ⟦p6⟧, knowledge and the knowable). Rendered as printed; not a negation fault (the
+  *non* is right where it stands). **Polarity-adjacent; for the blind read.**
+- **0022 ⟦p5⟧ ⟦s3⟧** *ut pereunte Hectore Priamus pereat* "as, when Hector perishes, Priam would perish" (names in English form).
+- **0022 ⟦p5⟧ ⟦s4⟧** *Ergo quoniam vel interempto patris nomine, filii nomen perit, sublato quoque filii nomine nomen patris perit.*: the
+  *quoniam* clause takes the first member and the second stands as main clause; *vel … quoque* kept ("either … too").
+- **0022 ⟦p6⟧ ⟦s3⟧** (lemma) *prius rebus subsistentibus scientias accepimus*: "we have received knowledges of things subsisting before".
+- *hoc esse A quod B*: no instance in 0020–0022.
+
+**Glossary additions** (from 219C; one English each):
+| Latin | English | first | note |
+|---|---|---|---|
+| *convertentia* (neut. pl. participle); *ad convertentia dici* | converting things; to be said towards converting things | 222C lemma | 7773 has "convertibles", but this work has *convertibilis* "convertible" (226A lemma) too, so the participle is kept apart |
+| *convertentia* (fem. noun); *ad convertentiam dici* | convertence; to be said towards convertence | 224C / 225B lemma | kept apart from *conversio* "conversion" |
+| *convertibilis; conversim* | convertible; convertibly | 226A / 227A | |
+| *conversio; reversio; reciprocus* | conversion; reversion; reciprocal | 222D / 224B / 224C | |
+| *assignare; assignatio* | to assign; assignment | 223A | stint 4 *assignare* |
+| *convenienter; conveniens; convenientia; inconveniens; incongruus* | fittingly; fitting; fittingness; unfitting; incongruous | 223A / 223A / 224A / 225C / 225C | as stint 8 *convenientibus … exemplis* "fitting examples" |
+| *aptare* | to fit | 224B | *aptari* "to be fitted" (stint 8) |
+| *ala; alatus, alatum; avis* | wing; winged, the winged; bird | 223A | *alatum* an Aristotelian coinage, given an English coinage |
+| *remus; remitus, remitum, remita res; navis; linter; contus* | oar; oared, the oared, an oared thing; ship; skiff; pole | 223B / 224B | |
+| *caput; capitatum, capitata res* | head; the headed, a headed thing | 223C | |
+| *apis; vespertilio; ostreum; conchylium* | bee; bat; oyster; shellfish | 224A / 224B | |
+| *fingere; effingere; confingere* | to fashion; to fashion out; to devise | 223B / 224C / 224C | *ars fingendi nomina* "the art of fashioning names"; *componere* "to compose" |
+| *nomen ponere; positum nomen* | to posit a name; a posited name | 223B | *ponere* "posit" as §0 *positio* "positing" of names |
+| *denominatio; denominare; denominative* | denomination; to denominate; denominatively | 219D / 220B | §0 *denominativus* "denominative" |
+| *situs* (the predicament) | situation | 220C | §0 |
+| *inscientia; inscius* | ignorance; unknowing | 220C / 221B | |
+| *rimari* | to search out | 220C | |
+| *commutabilis; mobilis* | commutable; mobile | 220C | kept apart from *permutabilis* "changeable" (stint 8) |
+| *diuturnitas; perdurare* | long continuance; to endure | 220D | |
+| *substituere* | to substitute | 221A | *supponere* "place under" (stint 5) |
+| *pugnare* | to fight | 221C | *contrariis pugnat* "fights with contraries" |
+| *intensio; remissio* | intension; remission | 222A | as *intentio/remissio* (C12, stint 7) |
+| *locutio* | locution | 222C lemma | |
+| *involutus; patefacere* | involved; to lay open | 222C | |
+| *nuncupatio; sortiri* | naming; to obtain by lot | 223C | |
+| *alternus; alterutra nuncupatio* | alternate; the naming of either | 224B / 223D | |
+| *speculari; spectare* | to contemplate; to behold | 224B / 225A | |
+| *purgare; culpandi studium* | to clear away; zeal of blaming | 224C | |
+| *Jamblicus* | Iamblichus | 224D | §0 "Persons" |
+| *pervacuus; perfortis; gravis; graviter* | very empty; very strong; weighty; weightily | 224D / 225A | |
+| *officere; morari* | to hinder; to hold up | 224D | |
+| *refugium; propugnaculum; concurrere; comparare* (procure) | refuge; bulwark; to run together; to procure | 224D | *comparare* "to compare" elsewhere (stint 6); here with *propugnaculum*, by sense |
+| *concedere* | to yield | 225B | |
+| *circumscribere; adimere; auferre* | to circumscribe; to remove; to take away | 226D lemma / 227A / 227C | *tollere* "do away with" (C12), *perimere* "destroy", *interimere* "abolish", *deperire* "perish utterly" |
+| *intercipere* | to intercept | 227D | |
+| *perceptibilis* | perceptible | 227B | *scientiae perceptibilis* "perceptible of knowledge"; kept apart from *susceptibilis* "susceptible" (stint 6) |
+| *amplior; aequalis; dimensio* | ampler; equal; dimension | 227D / 228A | |
+| *retorquere; fugere* | to turn back; to flee | 227D / 228A | |
+| *consuetudo Aristotelica; accidenter; extraneus* | Aristotelian custom; accidentally; extraneous | 226C | *extranee* "extraneously" (stint 5) |
+| *simul natura* | together by nature | 228B lemma | §0 *simul* "together"; *naturaliter* "naturally" |
+| *inferre* | to bring in | 228C | |
+| *essentia* | essence | 228D | |
+| *aequare* | to make equal | 228D | |
+| *Hector; Priamus* | Hector; Priam | 228C | §0 *Priamus* Priam |
+
+**Polarity read (own).** Every *non / neque / nec / nullus / nihil / nisi / nunquam / nemo* in 0020–0022 reread against the English. One
+fired (225B, a dropped negative, above); no flip of ours. Checked closely: 0020 ⟦p1⟧ s4 (*ipsa quidem non sunt positiones*); ⟦p2⟧ s2 (*nulla
+conjunctio … nisi tantum*), s3 (*nullorum casuum*, *non tenet*, *nihil significet*), s4 (*non tamen hic vim casus tenet*, *nullis casibus*), s5
+(*nulla relatio est*), s7 (*non est id quod*, *non enim idem*), s8 (*non tenentur*), s9 (*non ad relativa, sed*); ⟦p3⟧ lemma (*Non autem omnibus
+… nihil … neque … nec*); ⟦p4⟧ s1 (*non recusant*), s3–s4 (*nihil prohibet* ×2), s9 (*nihil impedit*), s10 (*non possumus*), s14 (*nullus
+intelliget*, *non recipit*), s15 (*non est … nisi*), s17 (*non habere*, *nec … pugnat*), s18 (*non carent*), s20 (*nec … ulla unquam*), s21
+(*non est, nam neque … nec*), s22 (*non recipiunt*, *nullo modo*), s23 (*neque … neque … non est; non est igitur*); ⟦p5⟧ lemma (*Non autem omnia
+… non dicitur … nec*); ⟦p6⟧ s2, s6 (*non suscipiat*), s7 (*non est proprium*, *non hoc ipsum*), s8 (*non est idem … non est quantitas*), s10
+(*non capiunt*), s11 (*Nullus*), s13 (*neque … neque … non est*); ⟦p8⟧ s1 (*non involuta*), s8 (*nec omnia*), s10, s12 (*nullo … casu*), s13;
+0021 ⟦p1⟧ lemma s1–s7 (*non videbitur … nisi*, *non convertitur*, *neque enim* ×2, *non sunt aves*, *si non fuerit*, *non erit*, *Neque enim …
+non sunt … non convertitur … non dicitur*, *non est positum*, *neque enim … non habent*); ⟦p2⟧ s2 (*nullius … nisi*), s5 (above), s6–s10, s13,
+s17–s18 (*penitus non utuntur* "use no oars at all"), s20 (*nunquam*), s23, s25, s27 (*nihil officere*, *non … solis*, *nec ulla ratione*, *non
+dixit*, *non moratur*), s29–s30; ⟦p3⟧ (the cj); ⟦p4⟧ s1–s3, s7, s10; ⟦p5⟧ lemma (*non ad illud … non convertuntur*, *nec eorum … ullum … non ad
+ea … non assignetur … non convertitur*, *Non enim*); 0022 ⟦p1⟧ s2 (*nullus negare poterit, quin*), s3–s5, s7, s8 (*non quod*), s12, s14 (*non
+quemadmodum … neque … neque … nisi*; *si non … non teneret*); ⟦p2⟧ lemma (*non convenienter*, *non dicetur*, *non amplius* ×2, *non sit … non
+est*, *non erit*, *nec ala*, *sin autem non sit*); ⟦p3⟧ s2, s4 (*non praedicabitur, si … non sit … nihil impedit*), s6 (*non dicitur*, *nulla*,
+*non referatur*, *non erit*), s7–s10 (*non solum non convertitur, sed nec … ulla … nisi*), s16–s19 (*non habent*, *non sunt*, *non fit*, *nulla*,
+*non fugit*, *Nunquam … nisi* ×2), s22; ⟦p4⟧ lemma (above; *non sit … non est* ×4); ⟦p5⟧ s3 (*non quod*), s5 (*nunquam*), s13 (*non
+aequentur*); ⟦p6⟧ lemma (*Non autem in omnibus*, *In paucis vero vel nullis*).
+
+**placitum sites:** none in 0020–0022.
+
+**Apparatus fired in 0020–0022:** 0 `[sic:]` · 0 `[var:]` · 0 `[d:]` · 1 `[cj:]` (225B) · 0 `[ed:]` · 0 `[nt:]` · 0 `[cn:]` · 0 `[fig:]`. 2 pending
+patches (P27 text, P28 punctuation).
+
+**verify-english 7769:** fails only on the missing chunks 0023–0044 (no other line).
+
+**For the blind read:** 0021 ⟦p3⟧ ⟦s1⟧ *nomen est positum* cj (POLARITY); 0021 ⟦p4⟧ ⟦s7⟧ *reddit* (cj *redit*?); 0022 ⟦p4⟧ ⟦s2⟧ lemma colon
+after *verum non est* (polarity-adjacent); 0021 ⟦p2⟧ ⟦s5⟧ *non uno modo, nec quomodolibet*; 0021 ⟦p4⟧ ⟦s8⟧ doubled *esse*; 0022 ⟦p1⟧ ⟦s13⟧
+fragment; 0022 ⟦p5⟧ ⟦s4⟧ *quoniam vel … quoque*; 0020 ⟦p6⟧ ⟦s11⟧ *aeque uterque medietas*; 0020 ⟦p6⟧ ⟦s8⟧ *quod quoniam … idem … quod*;
+0022 ⟦p3⟧ ⟦s16⟧ *minus est avis ala*; 0021 ⟦p2⟧ ⟦s31⟧ *continentia* "contiguity".
