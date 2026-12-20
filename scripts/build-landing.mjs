@@ -18,7 +18,7 @@ const read = f => fs.readFileSync(path.join(ROOT, f), 'utf8');
 
 // Recently Englished is editorial: newest first. Prepend when a work ships.
 const RECENT = [
-  // — 2026-12-19 session (DRAFT line, Wilson to read before any deploy; LOCAL BUILD): Boethius's commentary on Cicero's Topics, PL 64.1039D–1174A (7778), five books and part of a sixth: the places of argument on Cicero's civil-law cases, the seven modes of the hypothetical syllogism, then the rest of Cicero's text.
+  // — 2026-12-19 session: Boethius's commentary on Cicero's Topics, PL 64.1039D–1174A (7778), five books and part of a sixth: the places of argument on Cicero's civil-law cases, the seven modes of the hypothetical syllogism, then the rest of Cicero's text.
   'pl/64/commentaria-in-topica-ciceronis',
   // — 2026-12-19 session: Boethius's first commentary on Aristotle's On Interpretation, PL 64.293D–392D (7771), two books on his own translation: name and verb, affirmation and negation, future contingents, infinite names, modal propositions.
   'pl/64/in-librum-de-interpretatione-aristotelis-minor',
