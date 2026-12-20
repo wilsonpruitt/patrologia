@@ -199,6 +199,23 @@ Tarentine, *Epirotes* the Epirote. Book titles are in italic: *Topics*, *Physics
 
 **PENDING** (found after chunking; fold after the stints): none from stint 1.
 
+From stint 2 (chunks 0002–0003; the English already renders the plate at each):
+- **P1. 168D** (0002 ⟦p5⟧ ⟦s1⟧, lemma) `Aeorum quae dicuntur` → `Eorum quae dicuntur`. The first printing prints *Æorum* (ours p87, w3 p90), a
+  non-word; w2 p88 has *Eorum*. E11.
+- **P2. 170B** (0003 ⟦s11⟧) `fit universalia substantia` → `fit universalis substantia`. All three copies print *universalis* (ours p88,
+  w3 p91, w2 p89). A digitization fault, plate read.
+- **P3. 170C** (0003 ⟦s17⟧) `Aristote is scientia` → `Aristotelis scientia`. The first printing has a broken l, *Aristote is* (ours p88,
+  w3 p91); w2 p89 has *Aristotelis*. E11.
+- **P4. 170D** (0003 ⟦s26⟧) `in subjecto est ut color` → `in subjecto est, ut color`. The first printing has a low mark (point or worn
+  comma, 600 dpi), w2 p89 a comma; the TEI has none. Punctuation, E11 (as 166D).
+- **P5. 173C** (0003 ⟦s80⟧) `particulare a cidens` → `particulare accidens`. The first printing has a broken c (ours p90); w2 p91 has
+  *accidens*. E11.
+- **P6. f01 caption** (0003 ⟦p2⟧, and `data/plate-figures/7769.tsv` `caption_la`) `non in subiecto est` → `neque in subiecto est`. The
+  woodcut's upper-left diagonal reads *neq; in subie-|cto est* (ours p91 at 600 dpi), the same abbreviation as the lower-right *neq; de
+  sub-|iecto dicitur* (w2 p92 at 600 dpi), which the tsv already expands to *neque*; 7771 f01 (the same woodcut) reads *neq; in
+  subie-cto est*. The English caption already reads "nor is in a subject". A caption fault, not a TEI one: the fold edits the tsv row
+  and the Latin chunk's `[fig:]` line in place, together (no re-chunk).
+
 ## Stint 1 (chunks 0000–0001; 159A–167A; 3,248 Latin words)
 
 **Collation result.** Collated word by word at 300 dpi (half-column crops):
@@ -251,3 +268,102 @@ The TEI matches the plate everywhere except the four sites patched above (159D, 
 - the figure stints are 0003 (f01), 0023 (f02/f03), 0037 (f04) and 0043 (f05);
 - the *placitum* decision at 198D (0012);
 - cols 217/218 (chunk 0019) have no w2 witness: use w3.
+
+## Stint 2 (chunks 0002–0003; 167B–175C; 3,620 Latin words)
+
+**Read first:** the C13 brief and every file it names, `translate/boethius-c13/RUN.md`, §0–§2 and stint 1 above, 0000–0001 as the style
+anchor, and the 7771 f01 precedent (`src/english/7771/0009.md` ⟦p11⟧).
+
+**Collation.** Every page collated word by word at 300 dpi (600 dpi at the punctuation sites and the f01 diagonal), corners first:
+- **p87** from the 167A DE UNIVOCIS head and lemma to the foot (owed by stint 1); **p88** (169/170, signature 6); **p89** (171/172);
+  **p90** (173/174); **p91** (175/176) from the column head to 175C *…angulariter et per latera designantes.* and the woodcut below it.
+- Candidates checked on w2 (pp. 88–92, (col+9)/2, calibrated at the corners) and w3 (pp. 90–94, (col+13)/2).
+- **Foot notes: a checked zero** on all five pages (no number, asterisk or letter). No Greek in 0002–0003.
+- Plate reads: `data/briefs/7769-PLATE-READS-b.json`, one `"depth": "full"` entry per page (5).
+- **Owed to stint 3: p91 below 175C** (the lemma *Quando alterum de altero praedicatur…* and all of col. 176), chunk 0004.
+
+The TEI matches the plate except the six PENDING items in §2 (P1–P6). Kept as printed, no marker:
+- **173B** *quod ita sit in altero* (first printing; w2 *sint*): press variant, the TEI follows the first printing.
+- **168D** *Marcus Portius Cato* (first printing; w2 *Porcius*): press variant. The English gives the established name, "Marcus Porcius
+  Cato" (names ruling, C12).
+- **Low marks in the first printing where w2 has a colon or comma** (169B lemma *in quo est . ut*, 169C lemma *aliqua esse. quaedam*,
+  173A *separari . ut*): each is a single low point, set off with the space the printing puts before a colon, with lower case after; in
+  every case w2 prints a colon or comma and the TEI agrees with w2. Read as worn colon/comma; the English follows the TEI (colon, comma,
+  comma). Where the TEI has nothing, P4. Where the first printing's point is clear and the TEI keeps it (170C *fiat. neque*, 173A
+  *discedere . accidens*, 173C *est. Ad universale*), the English keeps the full stop.
+
+**Markers (1).**
+- **168D, 0002 ⟦p4⟧ ⟦s21⟧** `[cj: *Diversifica*; read *Diversivoca*, "diversivocals"]`. All three copies print *Diversifica*. It is a real
+  late-Latin word (*diversificus*, "diversifying"), so not E11 and not `[sic:]`. But s18 has just named the pair *Multivoca vero et
+  diversivoca respuit … utraque diffinienda sunt*, and s20 defines the first; s21 defines the second under a different name, so the
+  faithful English would introduce a third class. The definition (neither name nor definition the same) is the diversivocals' (0001 s5).
+
+**Sense, as printed** (crux only):
+- **170A, 0003 ⟦s9⟧** *quoniam Socrates de nudo subjecto dicitur*: "Socrates is said of a bare subject". Two sentences later (s13)
+  the particular is "predicated of no subject"; *nudo* is not emended (it construes, and may mean the bare individual itself). **For
+  the blind read.**
+- **170B, 0003 ⟦s9⟧** *ut si omnis res aut substantia aut accidens*: verbless; "as if every thing were either substance or accident".
+- **0003 ⟦s94⟧** holds two printed sentences (*…dividuntur. [0174C] Omne individuum…*): the stamper did not split at the anchor. The
+  English keeps both inside ⟦s94⟧, anchor in place.
+- **0003 ⟦s19⟧** *fiat. neque enim* (point, lower case; w2 colon): kept as a full stop inside the one stamp.
+- **0003 ⟦s80⟧** is a printed fragment (*Postquam igitur … in quo est.*) whose main verb is in s81 (*revertitur*); kept as two
+  sentences, as printed (cf. stint 1, 166C).
+- ***hoc esse A quod B*** (tier ruling) at 0003 ⟦s25⟧ *id substantiam esse dicens quod in subjecto non esset* ("saying that what would
+  not be in a subject is substance"), ⟦s66⟧ *Hoc … dico esse accidens, quod sit in subjecto* ("What is in a subject, he says, this I say
+  is accident") and ⟦s68⟧ *illud est accidens quod semper ita …* ("what is always so … that is accident"): subject-first.
+- **0003 ⟦s98⟧** *in subjecto autem ea nihil prohibet eorum aliqua esse*: *ea* and *eorum aliqua* both stand; "nothing prevents them,
+  some of them, from being in a subject".
+- **0003 ⟦s103⟧, ⟦s106⟧** *non omnia individua non sunt in subjecto*, *non omnia non sunt in subjecto*: doubled negatives, literal ("not
+  all individuals are not in a subject"); the sense is right as printed (some individuals are in a subject), so no `[cj:]`.
+- **0002 ⟦p4⟧ ⟦s12⟧** *ut si quis, cum sit virtus, virtute ipsa participet, nullo eum alio nomine nisi sapientem vocamus*: "since there
+  is virtue" (*cum sit virtus*), as printed.
+- **0002 ⟦p4⟧ ⟦s14⟧–⟦s15⟧** *musica*: a woman musician and the discipline share the word, so the English quotes "music" for both
+  (the equivocal point); *mulier musica* "woman musician".
+- **0002 ⟦p2⟧ ⟦s1⟧** *terminus* "term": here it means the definition (*ipso quoque termino conjunguntur*), rendered "term" both times.
+- **0003 ⟦s29⟧** *cunctis ipsa substantia est* "itself is substance to all things" (the etymology of *sub-stare*), literal.
+- **0003 ⟦s113⟧** *contrariam superiori accidenti* "contrary to the accident above" (the universal accident set earlier in the order).
+- **0003 ⟦s27⟧** *tollat* "do away with" (C12 ruling on *tollere*).
+
+**Figure f01** (0003 ⟦p2⟧ ⟦s1⟧): `[fig: f01 | …]` carried with the same id; the caption translated item by item in the Latin order, as
+7771 f01: "Substance. · Asystaton · Accident. · nor is in a subject · & is in a subject · And is not in a subject · Is said of a subject ·
+Is not said of a subject · And is in a subject · is said of a subject · nor is said of a subject · Universal. · Asystaton · Particular."
+*Asystaton* kept (Greek in Latin letters, as printed). The fourth item follows the plate (*neq;*), not the tsv's *non*: P6.
+
+**Glossary additions** (from 167B; one English each):
+| Latin | English | first | note |
+|---|---|---|---|
+| *nuncupare; nuncupatio* | to name; naming | 167B | 7777; *nominare* also "to name" |
+| *appellatio* | appellation | 167D | 7789 |
+| *casus* (grammatical) | case | 167D | the grammarians' *casus*; *casus* "chance" (§0) holds for equivocals by chance |
+| *transfiguratio; transfigurare* | transfiguration; to transfigure | 167D | change of a name's ending |
+| *participare; participatio* | to participate (in); participation | 168A | |
+| *principale nomen* | principal name | 168A | |
+| *terminus* | term | 167B | of a definition here; "ending" for *terminus syllabarum* (168C) by sense |
+| *designatio; designare* | designation; to designate | 167B | |
+| *univocatio* | univocation | 167D | |
+| *diversificus* | diversifical | 168D | only in the `[cj:]` site |
+| *prolatio; proferre* | proffering; to proffer | 168D | 7771 §0 (*vox* holds "utterance") |
+| *complecti* | to complex | 169A | kin to *complexio* "complexion" (§0) |
+| *universalitas; particularitas* | universality; particularity | 169D | *universaliter / particulariter* "universally / particularly" |
+| *descriptio* | description | 170D | as §0 (the descriptions of the most general genera) |
+| *permiscere* | to mingle | 171C | *miscere* "to mingle" too |
+| *individuus; individuum* | individual | 170A | as §0 |
+| *subaudire* | to understand beneath | 174D | *Subaudiendo* "By understanding beneath it" |
+| *congregatim* | collectively | 174D | |
+| *disgregare; segregare; separare* | to sunder; to set apart; to separate | 175A / 173A / 172D | kept apart |
+| *latus; angulariter* | side; angularly | 175A / 175B | of the figure |
+| *intelligentia* | intelligence | 173B | tier ruling, here *si intelligentia capiamus* "if we grasp it by intelligence" |
+
+**Polarity read (own).** Every *non / neque / nec / nullus / nihil / nisi / minime / nusquam* in 0002–0003 reread against the English.
+No flip. Checked closely: 0002 ⟦p2⟧ s1 *nihil aliud … nisi*; ⟦p4⟧ s10–s13 (*re non participet, neque nomine*; *nomine vero minime*);
+s16; 0003 s2, s5–s6, s9 (*non potest nisi*), s19–s22, s29 (*nec ullo subjecto alio nititur*), s38, s40 (*erit substantia non in
+subjecto*), s66 (*color nusquam est*), s77 (*Sed non hoc ait … non potest*), s103 and s106 (double negatives, literal), s111.
+
+**placitum sites:** none in 0002–0003.
+
+**Apparatus fired in 0002–0003:** 0 `[sic:]` · 0 `[var:]` · 0 `[d:]` · 1 `[cj:]` (168D) · 0 `[ed:]` · 0 `[nt:]` · 0 `[cn:]`; 1 `[fig:]` (f01).
+
+**verify-english 7769:** fails only on the missing chunks 0004–0044 (no other line).
+
+**For the blind read:** 0003 ⟦s9⟧ *de nudo subjecto*; 0002 ⟦p4⟧ ⟦s21⟧ *Diversifica* cj; 0003 ⟦s103⟧/⟦s106⟧ doubled negatives;
+0003 ⟦s25⟧/⟦s66⟧/⟦s68⟧ *hoc esse A quod B*; 0003 ⟦s98⟧ *ea … eorum aliqua*; 0003 ⟦s80⟧–⟦s81⟧ fragment; 0002 ⟦p4⟧ ⟦s12⟧ *cum sit virtus*.

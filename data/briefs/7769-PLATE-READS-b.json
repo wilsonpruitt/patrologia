@@ -1,0 +1,61 @@
+{
+ "_note": "Stint-scoped plate-read record, C13b (stint 2) for 7769, 2026-12-20. MERGE INTO data/plate-reads.json under works.7769. Chunks 0002-0003 (167B-175C). Every page collated word by word against src/latin/7769/0002-0003 at 300 dpi (600 dpi at the punctuation sites and the f01 diagonal); candidates checked on w2 (pp. 88-92, (col+9)/2) and w3 (pp. 90-94, (col+13)/2). Each page one full entry; p91 is split at 175C (rest owed to stint 3).",
+ "7769": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf (first printing); PDF page = (column + 7)/2",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing), (column + 9)/2 here; third copy raw/scans/pl064-w3/pl64-w3.pdf (first printing), (column + 13)/2",
+  "reads": [
+   {
+    "page": "p87",
+    "from": "0167A",
+    "to": "0168D",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "167 / 168",
+    "found": "167/168; collated word by word from the 167A DE UNIVOCIS head and lemma to the foot of 168D (the rest of the page owed by stint 1; chunk 0002 to s6 of p6). 168D lemma first printing 'Æorum' (ours and w3 p90) is a non-word, w2 p88 'Eorum': PENDING patch Aeorum->Eorum (E11). 168D 'Portius' (first printing; w2 'Porcius'): press variant, TEI kept, English the established 'Porcius'. 168D 'Diversifica' in all three copies: [cj:] (read Diversivoca). No foot notes; no figures; no Greek."
+   },
+   {
+    "page": "p88",
+    "from": "0169A",
+    "to": "0170D",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "169 / 170",
+    "found": "169/170; signature PATROL. LXIV. 6; collated word by word (chunks 0002 end, 0003 start). 170B first printing (ours, w3 p91) and w2 p89 all print 'universalis substantia'; TEI 'universalia': PENDING patch (plate read). 170C first printing 'Aristote is' (broken l, ours and w3), w2 'Aristotelis': PENDING patch (E11). Low marks of indeterminate shape in the first printing where w2 has colon/comma: 169B lemma 'in quo est . ut' (w2 ':', TEI ':'), 169C lemma 'aliqua esse. quaedam' (w2 ',', TEI ','), 170D 'subjecto est. ut' (w2 ',', TEI none: PENDING comma), read at 600 dpi; 170C 'fiat. neque' point kept (TEI = first printing; w2 colon). No foot notes; no figures; no Greek."
+   },
+   {
+    "page": "p89",
+    "from": "0171A",
+    "to": "0172D",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "171 / 172",
+    "found": "171/172; collated word by word (chunk 0003); TEI agrees with the plate throughout; no foot notes; no figures; no Greek."
+   },
+   {
+    "page": "p90",
+    "from": "0173A",
+    "to": "0174D",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "173 / 174",
+    "found": "173/174; collated word by word (chunk 0003). 173A first printing 'separari . ut' (w2 p91 comma; TEI comma) kept as comma; 173A 'discedere . accidens' point kept (TEI = plate). 173C first printing 'a cidens' (broken c, ours), w2 'accidens': PENDING patch (E11). 173B first printing 'quod ita sit' / w2 'sint': press variant, TEI = first printing. No foot notes; no figures; no Greek."
+   },
+   {
+    "page": "p91",
+    "from": "0175A",
+    "to": "0175C",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "175 / 176",
+    "found": "175/176; collated word by word from the column head to 175C '...angulariter et per latera designantes.' and the woodcut f01 below it (end of chunk 0003); the 175C lemma 'Quando alterum de altero...' and the rest of the page NOT collated: owed to stint 3 (chunk 0004). f01 upper-left diagonal read at 600 dpi: 'neq; in subie-cto est' (ours; same glyph as the lower-right 'neq; de sub-iecto dicitur', w2 p92), not 'non in subiecto est' as in the tsv caption: PENDING caption fix. No foot notes on the page; no Greek."
+   }
+  ]
+ }
+}
