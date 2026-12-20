@@ -8,6 +8,7 @@ Wilson 2026-12-20: "let's keep going with c13" (≈6.5M, Opus). Brief `data/brie
 | 2 | 0002–0003 (167B–175C) | 3,620 | cj 168D *Diversifica*→*Diversivoca* | 0 notes pp.87–91; f01 placed (caption translated; plate reads *neq;* not tsv *non*: P6); 6 pending patches (168D *Aeorum* E11; 170B *universalia*; 170C *Aristote is*; 170D comma; 173C *a cidens*; P6 f01 caption); 21 glossary rows (*complecti* "to complex", *subaudire* "to understand beneath"); p91 below 175C + col. 176 owed to 0004 |
 | 3 | 0004–0006 (175C–181D) | 2,707 | none | 0 notes pp.91–94; 2 pending patches (P7 175C lemma *alter mode*→*alterum de* E11, fix `incipit:` too; P8 178D colon); 3 worn-mark sites (cruces); 20 glossary rows (*in eo quod quid / quale sit*, *subalternatim*, *divisivus/divisibilis*); foot of col. 181 below 181D (*DE SUBSTANTIA* head) + col. 182 owed to 0007 |
 | 4 | 0007–0008 (181D–187D) | 2,597 | cj 182B *ne nullo*→*de nullo* (POLARITY; the work's own formula 0008 s16, s18) | 0 notes pp.94–97; 1 pending patch (P9 183C *hominibus*→*omnibus*, digitization); 181D lemma-end comma (first printing) vs stop: E11, crux; ~25 glossary rows (*animus* "mind" — 7775/7778 "spirit": logged, tier split for D1; *se habere ad* "be disposed to"); p97 below 187D + col. 188 owed to 0009 |
+| 5 | 0009–0010 (187D–194C) | 2,926 | none | 0 notes pp.97–100; w2 a different setting from p99 (line breaks diverge); 4 pending patches (P10 189B lemma *grammaticam*; P11 190B *in venerit*; P12 192D *sub tantia* E11; P13 194B *se sibile* E11); 2 worn-mark sites (no space before; ruled below); ~22 glossary rows (*interimere* "abolish" vs *perimere*/*interire*; *hoc aliquid* "this something"; *complectitur* "embraces" at 194C, extension sense); p100 below 194C owed to 0011 |
 
 ## Orchestrator rulings
 - 2026-12-20 STANDING (from C12): every pending TEI patch is folded after the stints, in place, stamps unchanged. Stints need not ask.
@@ -15,13 +16,15 @@ Wilson 2026-12-20: "let's keep going with c13" (≈6.5M, Opus). Brief `data/brie
 - 2026-12-20 P6 (f01 caption *non*→*neque*): fold edits the tsv row AND the Latin `[fig:]` line in place together (the caption is our plate transcription, not TEI); preflight's figure check must pass after. Worn-mark rule ACCEPTED: a low point in the first printing with a space before it and lower case after is read as a worn colon/comma (w2 corroborating); keep the TEI/w2 mark, log each site as a crux.
 - 2026-12-20 *divisivus* and *divisibilis* both "divisive" ONLY where they qualify a difference (*differentia divisiva/divisibilis*, C12 precedent); *divisibilis* elsewhere "divisible". "in respect of of-what-quality it is" (*in eo quod quale sit*): CONFIRMED for tier consistency (7777/7789).
 - 2026-12-20 181D: a paragraph cannot close on a comma, so the first printing's comma does not construe: E11, TEI stop kept, crux only (as C12 1157B).
+- 2026-12-20 Worn-mark rule EXTENDED: a first-printing point with lower case after, where w2 prints a comma, is read as a worn comma whether or not a space precedes it; crux each site. *complecti* "embraces" where it is about extension (194C): ACCEPTED; "to complex" stays for the joining of terms.
 
 ## Owed to later stints
 - ~~p87 from 167A~~ done, stint 2.
 - ~~p91 below 175C + col. 176~~ done, stint 3.
 - ~~p94 below 181D + col. 182~~ done, stint 4.
-- p97 below the 187D lemma (*Praedictum est quoque, ut Porphyrius*) + all of col. 188: collate with chunk 0009.
-- For the blind read: 0003 ⟦s9⟧ *de nudo subjecto*; 0002 ⟦p4⟧⟦s21⟧ *Diversifica* cj; 0003 ⟦s103⟧ ⟦s106⟧ double negatives; ⟦s25⟧ ⟦s66⟧ ⟦s68⟧ *hoc esse A quod B*; ⟦s98⟧; ⟦s80⟧–⟦s81⟧ fragment; 0002 ⟦p4⟧⟦s12⟧ *cum sit virtus*; 0004 ⟦p2⟧⟦s15⟧ *illam esse diffinitionem … quae*; 0004 ⟦p2⟧⟦s1⟧; ⟦s20⟧; 0005 ⟦s43⟧ ⟦s40⟧ (polarity-adjacent); ⟦s50⟧; ⟦s30⟧–⟦s32⟧; 0006 ⟦s1⟧ *quare*; 0007 ⟦p2⟧⟦s7⟧ *ne nullo* POLARITY cj; 0007 ⟦s1⟧ ellipsis of *in*; ⟦s10⟧ *idem*/*id est*; ⟦s15⟧; ⟦p1⟧⟦s3⟧; 0008 ⟦p1⟧⟦s1⟧ *namque* (reversed as printed?); ⟦p3⟧⟦s9⟧ ⟦p5⟧⟦s11⟧ fragments; ⟦p4⟧⟦s2⟧ "disposed to".
+- ~~p97 below 187D + col. 188~~ done, stint 5.
+- p100 below the 194C lemma (*Postquam superius geminas dixit*): collate with chunk 0011.
+- For the blind read: 0003 ⟦s9⟧ *de nudo subjecto*; 0002 ⟦p4⟧⟦s21⟧ *Diversifica* cj; 0003 ⟦s103⟧ ⟦s106⟧ double negatives; ⟦s25⟧ ⟦s66⟧ ⟦s68⟧ *hoc esse A quod B*; ⟦s98⟧; ⟦s80⟧–⟦s81⟧ fragment; 0002 ⟦p4⟧⟦s12⟧ *cum sit virtus*; 0004 ⟦p2⟧⟦s15⟧ *illam esse diffinitionem … quae*; 0004 ⟦p2⟧⟦s1⟧; ⟦s20⟧; 0005 ⟦s43⟧ ⟦s40⟧ (polarity-adjacent); ⟦s50⟧; ⟦s30⟧–⟦s32⟧; 0006 ⟦s1⟧ *quare*; 0007 ⟦p2⟧⟦s7⟧ *ne nullo* POLARITY cj; 0007 ⟦s1⟧ ellipsis of *in*; ⟦s10⟧ *idem*/*id est*; ⟦s15⟧; ⟦p1⟧⟦s3⟧; 0008 ⟦p1⟧⟦s1⟧ *namque* (reversed as printed?); ⟦p3⟧⟦s9⟧ ⟦p5⟧⟦s11⟧ fragments; ⟦p4⟧⟦s2⟧ "disposed to"; 0010 ⟦p2⟧⟦s7⟧⟦s8⟧⟦s12⟧ counterfactuals (polarity-adjacent); ⟦p4⟧⟦s4⟧ *partes*; ⟦p6⟧⟦s12⟧; 0009 ⟦p1⟧⟦s6⟧; ⟦p3⟧⟦s3⟧ *interrogatus*; ⟦p7⟧⟦s9⟧; 0010 ⟦p2⟧⟦s13⟧ *An magis*; ⟦p4⟧⟦s2⟧; ⟦p6⟧⟦s18⟧.
 - 0019 (cols 217/218): no w2 leaf, use w3.
 - Figure chunks: 0003 (f01), 0023 (f02, f03), 0037 (f04), 0043 (f05).
 - *placitum* 198D (0012).

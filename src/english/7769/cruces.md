@@ -227,6 +227,17 @@ From stint 4 (chunks 0007–0008; the English already renders the plate at the s
 - **P9. 183C** (0007 ⟦p2⟧ ⟦s25⟧) `sed in hominibus singulis` → `sed in omnibus singulis`. The first printing prints *om ibus* with a broken n
   (ours p95 at 600 dpi; w3 p98 *om ibus*); w2 p96 prints *omnibus*. No copy prints *hominibus*: a digitization fault, plate read.
 
+From stint 5 (chunks 0009–0010; the English already renders the plate at each):
+- **P10. 189B** (0009 ⟦p4⟧ ⟦s3⟧, lemma) `et animal grammaticam dicis` → `et animal grammaticum dicis`. The first printing prints *grammaticum*
+  (ours p98 at 600 dpi, the i's dot worn); w2 p99 prints *gram-|maticum*. No copy prints *grammaticam*: a digitization fault, plate read.
+- **P11. 190B** (0009 ⟦p7⟧ ⟦s10⟧) `Aristoteles in venerit` → `Aristoteles invenerit`. The first printing sets the line tight and the gap
+  after *in* is no wider than the letter spacing (ours p98 and w3 p101, both at 600 dpi: ambiguous); w2 p99 prints *invenerit*. As divided
+  it does not construe: joined (tier ruling on word divisions; E11).
+- **P12. 192D** (0010 ⟦p2⟧ ⟦s19⟧) `in ipsa composita sub tantia sunt` → `in ipsa composita substantia sunt`. The first printing has a broken
+  s, *sub·tantia* (ours p99 at 600 dpi); w2 p100 prints *substantia*. E11.
+- **P13. 194B** (0010 ⟦p6⟧ ⟦s19⟧) `animatum atque se sibile` → `animatum atque sensibile`. The first printing has a broken n, *se sibile*
+  (ours p100 at 600 dpi); w2 p101 prints *sensibile*. E11.
+
 ## Stint 1 (chunks 0000–0001; 159A–167A; 3,248 Latin words)
 
 **Collation result.** Collated word by word at 300 dpi (half-column crops):
@@ -605,3 +616,123 @@ s27–s30; ⟦p3⟧ s2, s5–s6, s8; ⟦p4⟧ s2; ⟦p5⟧ s5–s7, s9, s11–s1
 **For the blind read:** 0007 ⟦p2⟧ ⟦s7⟧ *ne nullo* cj (polarity); 0007 ⟦s1⟧ *aut subjecto non est* (ellipsis); 0007 ⟦s10⟧ *idem ipsam
 speciem*; 0007 ⟦s15⟧ *substantia prima dicitur* construal; 0007 ⟦p1⟧ ⟦s3⟧ lemma ellipsis; 0008 ⟦p1⟧ ⟦s1⟧ *namque* clause; 0008 ⟦p3⟧ ⟦s9⟧ and
 ⟦p5⟧ ⟦s11⟧ fragments; 0008 ⟦p4⟧ ⟦s2⟧ *se habere ad* "disposed to".
+
+## Stint 5 (chunks 0009–0010; 187D *Praedictum est quoque*–194C; 2,926 Latin words)
+
+**Read first:** the C13 brief and every file it names (tier brief, C8–C10, C1, C12 briefs, C12 RUN.md rulings, `translation-style.md`
+register and plate sections), `translate/boethius-c13/RUN.md`, §0–§2 and stints 1–4 above, and 0007–0008 as the style anchor.
+
+**Collation.** Every page collated word by word at 300 dpi (600 dpi at 189B, 190B–C, 191A–B, 192D, 193C, 194B–C), corners first:
+- **p97** (187/188) from the paragraph *Praedictum est quoque, ut Porphyrius…* at the foot of col. 187 (owed by stint 4) and all of col. 188;
+  **p98** (189/190); **p99** (191/192); **p100** (193/194) col. 193 whole and col. 194 to the end of the 194C lemma *…quam hominem.*
+- Corners: ours (col+7)/2 holds (p97–p100). w2 (col+9)/2 holds: p99 = 189/190, p100 = 191/192, p101 = 193/194; from p99 w2 is a
+  different setting (its line breaks diverge from ours). w3 (col+13)/2 holds: p101 = 189/190, p102 = 191/192.
+- **Foot notes: a checked zero** on all four pages (no number, asterisk or letter; each foot viewed whole). No Greek; no figure.
+- Plate reads: `data/briefs/7769-PLATE-READS-e.json`, one `"depth": "full"` entry per page (4).
+- **Owed to stint 6: p100 below the 194C lemma** (the paragraph *Postquam superius geminas dixit substantiae consequentias…* in col. 194)
+  and everything after it: chunk 0011.
+
+The TEI matches the plate except P10–P13 (§2). Kept as printed, no marker:
+- **Worn-mark class** (RUN.md ruling): 190B *consequentia quidem dicuntur. non tamen vere propria* (0009 ⟦p7⟧ ⟦s9⟧; the point is in both
+  first-printing copies, ours and w3 p101 at 600 dpi, with lower case after; w2 p99 a comma) and 193C *de aliquo ho-|mine. et homo dicitur*
+  (0010 ⟦p6⟧ ⟦s5⟧; w2 p101 a comma). The TEI has a comma at each and the English follows it. Neither point has the space before it that the
+  ruling describes; both are read as worn commas because the sentence runs on in lower case and w2 corroborates.
+- **Specks over commas** (as stint 4's 183A): 191B *quod in subjecto non sit; verum* (ours reads as a semicolon at 600 dpi, but w3 p102,
+  the same printing, prints a comma, and w2 p100 a comma), 194B *se sibile;* and the 194C lemma *qualitatem ;* (w2 p101 commas). TEI commas
+  kept; no patch.
+- 191A *in subjecto non,esse* (0009 ⟦p7⟧ ⟦s27⟧): a stray speck between the words on ours; w2 p100 has nothing; TEI nothing.
+- 189D lemma *s c etiam* (broken i): TEI *sic*. 188A *Porp' yrius* (broken h): TEI *Porphyrius*.
+
+**Markers: none.** 0 `[sic:]` · 0 `[var:]` · 0 `[d:]` · 0 `[cj:]` · 0 `[ed:]` · 0 `[nt:]` · 0 `[cn:]` · 0 `[fig:]`.
+
+**Sense, as printed** (crux only):
+- **0009 ⟦p1⟧ ⟦s5⟧** *si aequaliter species hae … ad primas substantias sunt*: "stand equally to first substances" (the verb "stand" for bare
+  *sunt ad*; "towards" is kept for *ad aliquid*, stint 4).
+- **0009 ⟦p1⟧ ⟦s6⟧** *una quaelibet species sit, quae comparata ad propriam speciem minus illa superior videatur esse substantia*: the
+  relative *quae* is left without a verb and *illa superior* takes over as subject, as printed; the English keeps the anacoluthon.
+- **0009 ⟦p1⟧ ⟦s13⟧** *Quod quoniam species hae … absunt, aequaliter substantiae dicuntur*: connective *quod*, rendered "Now since …".
+- **0009 ⟦p3⟧ ⟦s3⟧** *et in eo quod quid sit Socrates interrogatus, recte hominem vel animal esse respondet*: *interrogatus* is the one
+  questioned, not Socrates; "and one asked in respect of what Socrates is rightly answers that he is man or animal".
+- **0009 ⟦p4⟧ ⟦s3⟧** (lemma) "grammarian" for *grammaticum* (the plate's reading; P10).
+- **0009 ⟦p5⟧ ⟦s2⟧** *idcirco primae dicuntur esse substantiae, et quod aliis cunctis subjaceant*: *idcirco … et quod* as printed, "for
+  this reason, and because they underlie all others" (the *idcirco* points forward to s3).
+- **0009 ⟦p7⟧ ⟦s8⟧** *illa duo superiora … esse quaedam propria dicebamus*: "those two above … we were saying are certain properties", one
+  sentence as printed.
+- **0009 ⟦p7⟧ ⟦s9⟧** *illa autem superiora consequentia quidem dicuntur*: *consequentia* is the neuter plural of *consequens*, rendered
+  "consequents"; the ruled noun *consequentia* "consequence" is a different word.
+- **0009 ⟦p7⟧ ⟦s12⟧, ⟦s29⟧** *hoc esse A quod B*, subject-first: "what are converted, those are properties"; "what would be in all and
+  alone, this has been said to be most of all a property". 0009 ⟦p7⟧ ⟦s3⟧ and 0010 ⟦p2⟧ ⟦s10⟧ are definitions with a noun subject and keep it
+  first ("a property is what befalls…", "difference is what is predicated…"; 0005 convention).
+- **0009 ⟦p7⟧ ⟦s12⟧** *ad loci ipsius orationem expositionemque*: "the speech and exposition of the passage itself" (*oratio* "speech", §0).
+- **0009 ⟦p7⟧ ⟦s24⟧** *omne quod est in subjecto, aequivoce de subjecto dicitur*: "equivocally", as printed (Boethius's contrast with
+  *univoce* in s25); not adjusted to "denominatively".
+- **0010 ⟦p2⟧ ⟦s1⟧** *ad illud namque recurritur*: impersonal, "for recourse is had to that".
+- **0010 ⟦p2⟧ ⟦s7⟧** *Esset enim proprium substantiae in subjecto non esse*: a bare counterfactual (understand "if difference were
+  substance"); rendered literally, "For it would be proper to substance not to be in a subject". Likewise ⟦s8⟧ *esset enim in subjecto*
+  and ⟦s12⟧. **Polarity-adjacent; for the blind read.**
+- **0010 ⟦p2⟧ ⟦s13⟧** *An magis ex substantia et qualitate differentia ipsa conficitur, … aqua non peribit.*: printed with a full stop, not a
+  question mark; "Or rather difference itself is made up…", as a statement. The heat-in-water example runs on as printed.
+- **0010 ⟦p2⟧ ⟦s16⟧** *quoniam qualitas est, a substantia relinquitur*: "it is left behind by substance" (as 0006 *a diffinitione
+  relinquitur*).
+- **0010 ⟦p2⟧ ⟦s18⟧** *Post hoc illuc quoque dicit*: *illuc* ("thither") as printed (all copies); "he says there too".
+- **0010 ⟦p4⟧ ⟦s2⟧** *Illa enim accidentia esse diffinita sunt in subjecto, quae non essent ut quaedam pars*: subject-first (tier ruling),
+  "For what would not be as a certain part, those were defined to be accidents in a subject".
+- **0010 ⟦p4⟧ ⟦s3⟧** Boethius's re-quotation of the definition adds *et* (*non sicut quaedam pars et impossibile est*); rendered with
+  "and", otherwise in 0003's words.
+- **0010 ⟦p4⟧ ⟦s4⟧** *partes substantiarum, partes accidentium esse nullus recte suspicari potest*: literal, "to be parts of accidents".
+  The sense wanted is "to be accidents"; *partes* may be "role" ("to play the part of accidents"). Printed so (p100, w2 p101); construes;
+  no marker. **For the blind read.**
+- **0010 ⟦p6⟧ ⟦s12⟧** *Nam cum sit gressibilis differentia de aliquo homine praedicatur*: no subject is expressed for *praedicatur* apart
+  from the *cum* clause; rendered "For since walking is a difference, it is predicated of some man" (the "it" is ours). **For the blind read.**
+- **0010 ⟦p6⟧ ⟦s15⟧** the quoted definition *Homo est quod …* (capital on the plate) behind a colon.
+- **0010 ⟦p6⟧ ⟦s18⟧** *illa quam supra docuit Aristoteles nos admonens dixit*: Aristotle taken as subject of both verbs, "that which
+  Aristotle taught above he stated, admonishing us".
+- **0010 ⟦p7⟧ ⟦s4⟧** (lemma) *complectitur*: "embraces". **Departure from the glossary's *complecti* "to complex" (stint 2)**: here
+  the word is about extension (animal comprehends more than man), not the joining of terms, and "complexes more" would mislead. Logged.
+
+**Glossary additions** (from 187D; one English each):
+| Latin | English | first | note |
+|---|---|---|---|
+| *praeesse* | to be set over | 188A | species *solis individuis praesunt* |
+| *consentire; dissentire* | to agree; to dissent | 191B / 188B | 7778 family |
+| *extranee* | extraneously | 188D | lemma |
+| *alienus; alienissime* | alien; most alienly | 190B / 189A | |
+| *evenire* | to befall (with dative); to come about (impersonal) | 190A | as 0003/0005 |
+| *accidere* | to happen to | 190D | kin to *accidens*; kept apart from *evenire* |
+| *contingere* | to fall to | 190C | |
+| *interimere* | to abolish | 192A | kept apart from *perimere* "destroy" and *interire* "perish" (stint 4) |
+| *risibilis* | risible | 190B | |
+| *consequentia* (neut. pl. of *consequens*); *consequens est* | consequents; it is consequent | 190B / 191B | the ruled noun *consequentia* stays "consequence" |
+| *hoc aliquid; quale aliquid / quale quid* | this something; something of what quality | 194B lemma | 7773/7774 *hoc aliquid*; *quale* "of what quality" (§0) |
+| *communitas* | community | 193B | 7777/7778 |
+| *appellatio; nuncupatio* | appellation; naming | 193D / 192A | as stint 2 |
+| *determinare; determinatio* | to determine; determination | 192A | |
+| *conturbare; praemonere; suspicari; confiteri* | to trouble; to forewarn; to suspect; to confess | 192C–D | |
+| *substantialis; substantialiter* | substantial; substantially | 192B | |
+| *subdere; supponere* | to put under; to place under | 189C | *subjacere* "underlie" (stint 4) |
+| *constare* (personal) | to stand | 189D lemma | impersonal *constat* "it is established" |
+| *interrogatio; interrogare* | question; to ask | 189A | |
+| *imago* | image | 190C | |
+| *complecti* (extension) | to embrace | 194C lemma | departure, above |
+| *accipiter; vultur* | hawk; vulture | 188B | |
+
+**Persons.** *Porphyrius* Porphyry (his book on the five, 188A, given by its subject, not titled); *Aristarchus*; *Plato*; *Cicero*.
+
+**Polarity read (own).** Every *non / neque / nec / nullus / nihil / nisi / nunquam / nequaquam / impossibile* in 0009–0010 reread
+against the English. No flip; nothing fired. Checked closely: 0009 ⟦p1⟧ s5 (*non quod omnes … sed quae*), s6, s11, s15 (*neque minus,
+neque magis*); ⟦p3⟧ s2 (*nihil aliud … nisi*), s4 (*nihil convenienter unquam profert*), s5 (*nihil eorum quae non sunt*); ⟦p6⟧ lemma; ⟦p7⟧
+s3–s5 (*omni et non soli*, *soli et non omni*), s9 (*non tamen vere propria*), s10, s12 (*neque ulli alii magis, neque ulli minus*),
+s14–s19 (*Nunquam*, *non in ipsis sunt*, *nec eorum universalia*, *non etiam ut*), s20 (*rationem vero nunquam*), s25–s29; 0010 ⟦p1⟧
+lemma (*nihil prohibet*, *impossibile est*, *non … neque*); ⟦p2⟧ s5 (*nequaquam*), s6–s8 (counterfactuals), s9–s10 (*non veniunt*, *non
+perimunt*, *non vocamus*), s11–s13, s17 (*proprium substantiae non est non esse in subjecto*), s18, s20; ⟦p3⟧; ⟦p4⟧ s1–s4; ⟦p5⟧ s2; ⟦p6⟧
+s2; ⟦p7⟧ s3–s4.
+
+**placitum sites:** none in 0009–0010.
+
+**Apparatus fired in 0009–0010:** none. 4 pending patches (P10–P13).
+
+**verify-english 7769:** fails only on the missing chunks 0011–0044 (no other line).
+
+**For the blind read:** 0010 ⟦p2⟧ ⟦s7⟧ / ⟦s8⟧ / ⟦s12⟧ bare counterfactuals (polarity-adjacent); 0010 ⟦p4⟧ ⟦s4⟧ *partes accidentium*;
+0010 ⟦p6⟧ ⟦s12⟧ *cum sit gressibilis differentia*; 0009 ⟦p1⟧ ⟦s6⟧ anacoluthon; 0009 ⟦p3⟧ ⟦s3⟧ *interrogatus*; 0009 ⟦p7⟧ ⟦s9⟧ *consequentia*
+"consequents"; 0010 ⟦p2⟧ ⟦s13⟧ *An magis* as a statement; 0010 ⟦p4⟧ ⟦s2⟧ subject-first; 0010 ⟦p6⟧ ⟦s18⟧ subject of *dixit*.

@@ -1,0 +1,51 @@
+{
+ "_note": "Stint-scoped plate-read record, C13e (stint 5) for 7769, 2026-12-20. MERGE INTO data/plate-reads.json under works.7769. Chunks 0009-0010 (187D 'Praedictum est quoque'-194C). Every page collated word by word against src/latin/7769/0009-0010 at 300 dpi (600 dpi at the 189B lemma, 190B-C, 191A-B, 192D, 193C and 194B-C sites); corners read; candidates checked on w2 (pp. 98-101, (col+9)/2: p99 = 189/190, p100 = 191/192, p101 = 193/194) and w3 (pp. 101-102, (col+13)/2: p101 = 189/190, p102 = 191/192). Each page one full entry; p97 is the part owed by stint 4 (below the 187D lemma); p100 is split at the end of the 194C lemma ('...quam hominem.'): the paragraph 'Postquam superius geminas...' below it in col. 194 is owed to stint 6 (chunk 0011).",
+ "7769": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf (first printing); PDF page = (column + 7)/2",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing), (column + 9)/2 here (p99 = 189/190, p100 = 191/192, p101 = 193/194; a different setting from p99 on, line breaks diverge); third copy raw/scans/pl064-w3/pl64-w3.pdf (first printing), (column + 13)/2 (p101 = 189/190, p102 = 191/192)",
+  "reads": [
+   {
+    "page": "p97",
+    "from": "0187D",
+    "to": "0188D",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "187 / 188",
+    "found": "Collated word by word from the paragraph 'Praedictum est quoque, ut Porp'yrius...' at the foot of col. 187 (below the 187D lemma; owed by stint 4) through all of col. 188 to 'In diffinitionibus enim ubi sub-' (chunk 0009 p1-p3 s2). The TEI agrees with the plate throughout (broken sorts only: 'Porp' yrius', 'at|ue', 'ge-|uera', 'quo ibet'; the 188D lemma 'Eorum enim quae praedicantur' as printed). No foot notes (whole foot viewed); no Greek; no figure."
+   },
+   {
+    "page": "p98",
+    "from": "0189A",
+    "to": "0190D",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "189 / 190",
+    "found": "Running head IN CATEGORIAS ARISTOTELIS LIB. I. Collated word by word (chunk 0009 p3 s2 to p7 s18 '...Illud quoque maximum argu-'). 189B lemma 'ergo et hominem et animal grammaticum dicis' (ours 600 dpi; w2 p99 'gram-|maticum'): TEI 'grammaticam' = digitization fault, PENDING patch P10. 190C 'Aristoteles in venerit' set tight in the first printing (ours 600 dpi, w3 p101 600 dpi: the gap after 'in' no wider than the letter spacing of the line; ambiguous), w2 p99 'invenerit'; TEI 'in venerit' does not construe: PENDING patch P11 (join). 190B 'consequentia quidem dicuntur. non tamen' prints a point after 'dicuntur' in the first printing (ours and w3 p101 600 dpi; lower case after), w2 p99 a comma, TEI a comma: worn-mark class, TEI comma kept, crux only. 189D lemma 's c etiam' (broken i; TEI sic). Otherwise the TEI agrees. No foot notes; no Greek; no figure."
+   },
+   {
+    "page": "p99",
+    "from": "0191A",
+    "to": "0192D",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "191 / 192 (ours worn '19+' / '1+2', w2 p100 191/192)",
+    "found": "Running head AN. MANL. SEV. BOETII. Collated word by word (chunk 0009 p7 s18 'mentum est secundas' to the end of chunk 0009, and chunk 0010 p1-p4 s3 to '...non sicut qua-'). 192D 'in ipsa composita sub·tantia sunt' (first printing broken s, ours 600 dpi), w2 p100 'substantia'; TEI 'sub tantia' = PENDING patch P12 (E11). 191B 'quod in subjecto non sit; verum' on ours reads as a semicolon at 600 dpi, but w3 p102 (the same printing) prints a comma and w2 p100 a comma: a speck over a comma (as stint 4's 183A); TEI comma kept, no patch. 191A 'in subjecto non,esse' a stray speck between the words (ours 600 dpi), w2 p100 'non esse' with nothing: TEI kept. Lemma 191C-D agrees ('nomen quidem de subjecto aliquando nihil prohibet praedicari', 'Ratio quoque differentiae'). Otherwise the TEI agrees. No foot notes; no Greek; no figure."
+   },
+   {
+    "page": "p100",
+    "from": "0193A",
+    "to": "0194C",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "193 / 194",
+    "found": "Running head IN CATEGORIAS ARISTOTELIS LIB. I. Col. 193 collated word by word whole, and col. 194 from the column head to the end of the 194C lemma '...dicens enim animal plus complectitur quam hominem.' (end of chunk 0010). 194B 'animatum atque se sibile' (first printing broken n, ours 600 dpi), w2 p101 'sensibile': TEI 'se sibile' = PENDING patch P13 (E11). 193C 'de aliquo ho-|mine. et homo dicitur' prints a point (ours 600 dpi, lower case after), w2 p101 'homine,et': worn-mark class, TEI comma kept, crux only. 194B 'se sibile;' and 194C lemma 'qualitatem ;' read as specks over commas (w2 commas; TEI commas kept). Otherwise the TEI agrees. The paragraph 'Postquam superius geminas dixit...' below the lemma in col. 194 NOT collated: owed to stint 6 (chunk 0011). Foot of the whole page viewed: no foot notes. No Greek; no figure."
+   }
+  ]
+ }
+}
