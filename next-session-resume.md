@@ -1,3 +1,6 @@
+## ▶ 2026-12-20 — C13 7769 *In Categorias* BUILT LOCALLY, awaiting Wilson
+All 45 chunks translated (17 stints), 43/44 patches folded (P26 *DE RELATIVIS* head recorded, not converted: would re-chunk), plate reads merged (every page full), coverage full / 0 notes, blind read A/B/C + fixer (4 negation fixes of ours), 17 `[cj:]` + 1 `[sic:]` + 1 `[d:]`, 5 figures. Preflight 13/13 (7344917b). ⬜ Wilson reads DRAFT About (data/work-about.json "7769") → strip DRAFT → rebuild → ONE deploy → englishState ours on work 2776 → push. Record: `translate/boethius-c13/RUN.md`. Next in queue (needs its own go): C14 108,131 ≈12M.
+
 > 📌 **Queued, not started (2026-12-20, Wilson): build a paragraph-level "Cite" bar like Bonaventure's** — spec and porting notes in `CITATION-AID.md`; template is `~/bonaventure-sentences/site/src/components/cite-box.tsx`. Then the other large-text Wroot Press sites. Do it after the current queue pause lifts; it produces no new work, so it does not move the funding lever (hard rule: say so when proposing it).
 
 ## ▶ 2026-12-20 — C12 7778 *In Topica Ciceronis* LIVE (dpl_Bau1pwt9rwd3UEaB8fC2YW83ffMB), englishState ours, pushed 68a2b68a · ⏸ queue PAUSED (Wilson)
