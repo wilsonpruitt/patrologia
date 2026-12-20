@@ -281,6 +281,23 @@ Latin chunk has it, so that verify passes until the fold):
   "keep the TEI/w2 mark", and here the two differ; I have read the site as a comma (the sentence runs on, *non secundum se* qualifies the
   clause before it) and filed it as a patch. If the point is to stand, the English changes at that one mark and nowhere else.
 
+From stint 8 (chunks 0017–0019; the English already renders the plate at P23–P25; at P26 the English mirrors the Latin's present shape):
+- **P23. 210B** (0017 ⟦p1⟧ ⟦s1⟧, lemma) `in definiti enim` → `in definitis enim`. The lemma's right margin is damaged in the first printing:
+  *in definiti* stands at the line end with a vertical remnant after it (ours p108 at 600 dpi; w3 p111 the same); w2 p109 prints *definitis*.
+  As printed in the TEI it does not construe (*in* + genitive). E11 (as P3 *Aristote is*, P12 *sub tantia*).
+- **P24. 210B** (0017 ⟦p1⟧ ⟦s1⟧, lemma) `nihil est contrarium ut bicubito` → `nihil est contrarium, ut bicubito`. The first printing shows a low
+  comma-shaped mark at the damaged line end (ours p108 at 600 dpi, w3 p111); w2 p109 prints a semicolon; the TEI has nothing. Toward the
+  mark the first printing shows (C12 ruling: the first printing is the base text; a semicolon whose dot is lost at the margin cannot be
+  excluded, and w2 is recorded here).
+- **P25. 211C** (0017 ⟦p2⟧ ⟦s10⟧) `E dem quoque modo` → `Eadem quoque modo`. The first printing drops the a, *E dem* (ours p109; w3 p112);
+  w2 p110 prints *Eadem*. E11.
+- **P26. 216D, STRUCTURE** (0019 ⟦p2⟧ ⟦s1⟧) `*DE RELATIVIS.*` is carried as an italic paragraph; the plate (ours p111, w3 p114, w2 p112) sets
+  it as a centred section head in small capitals, roman, exactly as *DE QUANTITATE* and the other section heads. Proposed: the fold
+  makes it a head (`<head>` in the TEI; `## DE RELATIVIS.` in 0019's Latin and `## ON RELATIVES.` in the English at the same point, and
+  `heads:` in both frontmatters), stamps unchanged. ⚑ **Question for the orchestrator**, since a head is not a word-level patch and the
+  ⟦p2⟧ ⟦s1⟧ stamp sits on it. Until then the English mirrors the Latin: ⟦p2⟧ ⟦s1⟧ *ON RELATIVES.* (italic). Stint 1's §"Heads" list ("There
+  is no *DE AD ALIQUID* head") should read: there is a *DE RELATIVIS* head at 216D, which the TEI does not mark as a head.
+
 ## Stint 1 (chunks 0000–0001; 159A–167A; 3,248 Latin words)
 
 **Collation result.** Collated word by word at 300 dpi (half-column crops):
@@ -1092,3 +1109,223 @@ patches (P19 anchor, P20–P22 punctuation).
 ⟦p1⟧ ⟦s9⟧ anacoluthon; 0014 ⟦p2⟧ ⟦s8⟧ *id … quod* subject-first; 0014 ⟦p2⟧ ⟦s34⟧ *quod est Cicero, ceroci*; 0014 ⟦p2⟧ ⟦s42⟧ *Latinam orationem …
 conveniens*; 0015 ⟦p6⟧ ⟦s4⟧ lemma ellipsis *et non amplius sumi hoc*; 0016 ⟦p3⟧ ⟦s3⟧ no main clause; 0016 ⟦p1⟧ ⟦s25⟧ *si tamen … his dictis*;
 0016 ⟦p3⟧ ⟦s6⟧ P22 comma (if the orchestrator rules for the point).
+
+## Stint 8 (chunks 0017–0019; 210B *Amplius quantitati*–219C; 4,178 Latin words)
+
+**Read first:** the C13 brief and every file it names (tier brief, C8–C10, C1, C12 briefs, C12 RUN.md rulings, `translation-style.md`
+register, plate and pattern sections incl. E11, Patterns 7, 8, 8b, 9, 18, the runbook's 1a′–4b), `translate/boethius-c13/RUN.md`, §0–§2
+and stints 1–7 above, and 0014–0016 as the style anchor. Chunk 0019 was taken as well (room to spare).
+
+**Collation.** Every page collated word by word at 300 dpi (600 dpi at the 210B lemma line ends, 211B *est Linea*, the 211D column foot,
+the 212B Greek and 218A *ad genitivum*), corners first, in all three copies:
+- **p108** (209/210) col. 210 from the lemma *Amplius quantitati nihil est contrarium…* (owed by stint 7) to the foot; **p109** (211/212);
+  **p110** (213/214); **p111** (215/216); **p112** (217/218); **p113** (219/220) col. 219 to 219C *…probat exemplis; ait enim.*
+- Corners: ours (col+7)/2 holds (p108–p113). w2 (col+9)/2 holds to p112 (= 215/216); **w2 has no leaf for 217/218**; w2 p113 = 219/220
+  ((col+7)/2 from there, as stint 1). w3 (col+13)/2 holds (p111 = 209/210 … p116 = 219/220). **For p112 (217/218) the second witness is
+  w3 p115**, which is the same (first) printing; there was no candidate on that page that needed the other printing.
+- **Foot notes: a checked zero** on p108–p112 (no number, asterisk or letter; each foot viewed whole). p113's foot is stint 9's.
+- **Greek** 212B σχέσεις: acute on the first ε, read at 600 dpi on ours and w3 p112 (w2 p110 clips the right margin there and shows
+  nothing); agrees with the TEI; kept in the English as the Latin uses it.
+- No figure.
+- Plate reads: `data/briefs/7769-PLATE-READS-h.json`, one `"depth": "full"` entry per page (6).
+- **Owed to stint 9: p113 below 219C**: the lemma *Ad aliquid ergo sunt quaecunque id quod sunt aliorum…* and the rest of col. 219, all of
+  col. 220, and p113's foot (chunk 0020).
+
+The TEI matches the plate except P23–P26 (§2). Kept as printed, no marker:
+- **210B lemma *Nisi forte qui*** (0017 ⟦p1⟧ ⟦s2⟧): the first printing has a remnant after *qui* at the damaged margin (ours and w3, unread);
+  w2 p109 prints *quis*. *qui* construes (the indefinite after *nisi*), so no patch: "Unless perhaps one should say". Boethius re-quotes
+  it *Nisi multa paucis dicat quis* (0018 ⟦s7⟧).
+- **Worn-mark rule** (RUN.md, extended): 212D lemma *mundi sit . videntur* (0017 ⟦p3⟧ ⟦s1⟧) and 213D *mons semper magnus . semperque*
+  (0018 ⟦s19⟧): a low point with lower case after on the first printing; w2 p110 / p111 a comma; the TEI has a comma at each and the English
+  follows it.
+- **Specks**: 218A *ad genitivum; secunda* (0019 ⟦s29⟧) reads as a semicolon on ours at 600 dpi, but w3 p115 (the same printing) prints a
+  clean comma: a speck over a comma; TEI comma kept. 211D column foot *habere contrarium,* (comma; TEI comma).
+- **Press variant**: 211D *cui si quis dicat* (first printing; w2 *qui*); the TEI follows the first printing.
+- **Broken sorts**: 213A *poss : esse* (TEI *posse*), *piures* (p110, TEI *plures*), 216B *simi'e* (TEI *simile*); the TEI already reads
+  them.
+
+**Markers: none.** 0 `[sic:]` · 0 `[var:]` · 0 `[d:]` · 0 `[cj:]` · 0 `[ed:]` · 0 `[nt:]` · 0 `[cn:]` · 0 `[fig:]`.
+
+**Sense, as printed** (crux only):
+- **0017 ⟦p1⟧ ⟦s2⟧** (lemma) *eo quod hoc quidem sui generis majus sit, illud vero minus sui generis*: "greater within its genus … less
+  within its genus" (genitive of the class compared within). *milium* "millet" (a grain of it, as 0018 ⟦s20⟧ *grana milii*).
+- ***plures*** (0017 ⟦p1⟧ ⟦s3⟧; 0018 ⟦s11⟧, ⟦s21⟧): "many" where it stands alone (*in vico plures homines esse dicimus*), "more" with the
+  comparative (*cum tamen sint eis multo plures* "although there are many more in it"; *cum sint plures* "although there are more").
+  *multos* "many" too: the lemma pairs them, and the English cannot keep three words apart without "more men in a village" reading as a
+  comparison the Latin does not make.
+- **0017 ⟦p1⟧ ⟦s7⟧, 0018 ⟦s33⟧** *ad hoc quidem parvum, ad aliud vero … magnum*: "small to this, but to another … great". "Towards" is kept
+  for *ad aliquid* and the relatives' *dicitur ad* (0019 ⟦s10⟧ *dicitur enim ad servum* "he is said towards a slave"); *se habere ad*
+  stays "disposed to" (stint 4).
+- **0017 ⟦p2⟧ ⟦s1⟧** *quae alicujus termino numeri coercetur*: "confined by the boundary of some number" (*terminus* of a limit, stint 7;
+  *terminare* "to bound", stint 6). *coercere* "to confine" (7789). Likewise *terminos mundi* "the boundaries of the world" (0017 ⟦p3⟧,
+  0018 ⟦s1⟧–⟦s2⟧) and *terminum medietatis* "the boundary of its middle" (0017 ⟦p2⟧ ⟦s24⟧).
+- **0017 ⟦p2⟧ ⟦s3⟧** *haec sibi Aristoteles opponit*: "Aristotle objects these to himself" (*opponere* of an objection, stint 6).
+- **0017 ⟦p2⟧ ⟦s4⟧** *considerandum est Linea quidem contrario caret*: no point between *est* and *Linea* in either printing (ours p109
+  at 600 dpi, broken t; w2 p110), and the TEI agrees. Pattern 8: none supplied. The English runs on as printed, "…or which have them
+  Line indeed lacks a contrary", the capital marking where Migne's sentence turns. The stamper left both inside ⟦s4⟧.
+- **0017 ⟦p2⟧ ⟦s9⟧** *quae contraria esse quis dubitat?*: "which who doubts to be contraries?" (the relative-interrogative kept).
+- **0017 ⟦p2⟧ ⟦s10⟧–⟦s11⟧** *refellitur* "he is rebutted", *refutabitur* "he will be refuted": two verbs in two sentences, kept apart.
+- **0017 ⟦p2⟧ ⟦s22⟧** *Herminius*: the Peripatetic whose established English name is **Herminus** (names ruling, C12/§0 "Persons"). Rendered
+  "Herminus". ⚑ Orchestrator: confirm (the Latin form differs by a syllable, not by spelling only, as *Scevola*/*Scaevola* did).
+- **0017 ⟦p2⟧ ⟦s23⟧** *Est enim res sursum atque deorsum, non est autem idem esse aliquid loci, quod locum*: "For up and down is a thing,
+  but to be something of place is not the same as to be place"; *loci enim est positio in loco* "for of place is position in place".
+- **0017 ⟦p2⟧ ⟦s26⟧** *quod esse contrarium longissime distare diffiniunt*: "they define that to be contrary is to be most far distant";
+  *distare* "to be distant", *a se longe disjuncta* "far disjoined from one another" (*disjunctus*, stint 7).
+- **0018 ⟦p1⟧ ⟦s2⟧** *ex hac igitur loci contrarietate et caetera definita esse contraria sic demonstrat*: "he thus demonstrates that the rest
+  too have been defined to be contraries".
+- **0018 ⟦s4⟧** *Sed quoniam ne ordo … impediretur, idcirco … adjecimus, et quaedam in medio praetermissa sunt, rursus … redeamus*: the
+  *quoniam* clause takes in both members and the main verb is *redeamus*; kept as one printed sentence.
+- **0018 ⟦s6⟧** *sed quaedam cum sint indefinita, nec quantitates et contraria videantur, haec rursus adjecit*: printed so in all three copies
+  (ours p110, w2 p111, w3 p113). Construed with *nec* going with *sint* ("since certain things are indefinite, and not quantities, and seem
+  to be contraries"), which is the argument (0017 ⟦p2⟧ ⟦s3⟧ *quae videntur esse contraria … dicens non esse quantitates*). The other
+  construal ("and seem neither quantities and contraries") would deny what 0017 ⟦p2⟧ ⟦s3⟧ and 0018 ⟦s13⟧ (*dant imaginem contrarietatis*) assert.
+  The printed words construe, so no `[cj:]`. **Polarity-adjacent; for the blind read.**
+- **0018 ⟦s10⟧** *nunquam mons quidem aliquando parvus, milium vero nunquam magnum diceretur*: both *nunquam* and *aliquando* printed (p110);
+  "a mountain would never indeed at any time be called small, and millet never be called great". No double negative: the second *nunquam*
+  governs the second member.
+- **0018 ⟦s13⟧** *Quemadmodum diffinitae quantitates contrariis non tenentur, ipse superius comprobavit*: *quemadmodum* "how" (an indirect
+  question, object of *comprobavit*). *contrariis teneri* "to be held by contraries".
+- **0018 ⟦s24⟧** *ut tres, duo, quatuor, lineam, superficiem, magnum parvumque, multa et pauca, a quantitatis divisione disjuncta sunt*:
+  the list of proper quantities runs straight on into the new subject (*magnum parvumque …*) with only a comma, as printed (p110); kept so.
+  *consistit* (impersonal) "it stands firm".
+- **0018 ⟦s26⟧** *quomodo huic aliquid erit contrarium.*: a point, not a question mark, on the plate and in the TEI (0017 ⟦s6⟧ has the
+  question mark); kept (Pattern 8).
+- **0018 ⟦s38⟧** *Constat hoc et immutabile in propria ratione consistit*: "This is established, and consists unchangeable in its own account".
+- **0018 ⟦s46⟧** *Nam si parvum magno est contrarium, eadem vero res … comparata.*: a protasis printed as a sentence; kept as a fragment
+  (cf. 0014 ⟦p2⟧ ⟦s31⟧).
+- **0018 ⟦s49⟧** *fastidio sit potius quam doctrinae*: double dative, "be a matter of distaste rather than of teaching".
+- **0018 ⟦p2⟧** (lemma) *nihil enim magis tria dicentur quam quinque*: "for in nothing more will three be said than five" (*nihil magis*, as
+  stint 4); *nec … magis et minus omnino dicitur* "nor … is more and less said at all" (*omnino* with the negative, stint 7).
+- **0018 ⟦p3⟧ ⟦s7⟧** *Cujus enim esset alterius non suscipere magis et minus, tunc dixit cum de substantia disputaret*: "For of what other
+  thing it would be not to receive more and less, he said then, when he was disputing about substance" (an indirect question: he said
+  then whose property it was).
+- **0018 ⟦p3⟧ ⟦s8⟧** *ad maxime propria solita constituendi ratione regressus est*: "he has gone back to the things most of all proper, by his
+  accustomed reason of constituting".
+- **0018 ⟦p4⟧ ⟦s1⟧, ⟦s5⟧** (lemma) *Proprium autem maximae quantitatis est* / *quantitatis maximae est proprium*: *maximae* is printed in both
+  sentences (p111, both printings), agreeing with *quantitatis*: "a property of the greatest quantity". Rendered literally, as stint 6
+  rendered *a maximae proprio substantiae* (0011 ⟦p1⟧ ⟦s1⟧). The sense wanted is the adverb ("most of all a property of quantity"), which
+  Boethius himself uses one sentence earlier (0018 ⟦p3⟧ ⟦s8⟧ *ad maxime propria*) and glosses at 0019 ⟦s1⟧ (*Quantitatis proprium
+  apertissime designat*). Printed twice, construes, not a negation: no marker. **For the blind read** (and for the orchestrator, since
+  "the greatest quantity" will puzzle a reader; a `[cj:]` with *maxime* would have Boethius's own adverb behind it).
+- **0018 ⟦p4⟧ ⟦s4⟧** (lemma) *non multum videbitur … non multum dicitur*: "will not much seem … is not much called" (stint 7's *non multum*
+  "not much"; Boethius has not glossed it here).
+- **0019 ⟦p2⟧** *DE RELATIVIS.*: "ON RELATIVES.", italic as the Latin carries it until P26 is ruled.
+- **0019 ⟦p3⟧** (lemma) *quaecunque hoc ipsum quod sunt aliorum esse dicuntur*: "whatever are said to be, this very thing which they are,
+  of others" (the clause kept between commas so that "of others" stays with *dicuntur esse*); *ut majus id quod est alterius dicitur*
+  "as the greater is said to be that which it is of another". Boethius's re-quotations (0019 ⟦s4⟧, ⟦s6⟧, ⟦s25⟧) drop *esse* and are rendered
+  as he gives them.
+- **0019 ⟦p4⟧ ⟦s3⟧** *ideo quantitate finita de relatione, proposuit*: the printed comma before *proposuit* kept ("about relation, he put it
+  forward").
+- **0019 ⟦p4⟧ ⟦s4⟧** *hoc monstrat, quod non sicut quantitas per se et singulariter intelligi potest, eodem quoque modo substantia …, sicut per
+  se constat, ita etiam … intelligitur: sic ad aliquid per se et singulariter capi intellectu non potest*: the *non* before *sicut* and the
+  *non potest* of the main clause are both printed (p112); rendered literally ("not as quantity can be understood …: so towards something
+  cannot be grasped"). The sense is plain (relatives, unlike the other predicaments, cannot be grasped singly); the doubled negative does
+  not flip it. **Polarity-adjacent; for the blind read.**
+- **0019 ⟦p4⟧ ⟦s6⟧** *relativorum intelligentiam* "the intelligence of relatives" (tier ruling *intelligentia* "intelligence").
+- **0019 ⟦s16⟧–⟦s18⟧** the grammatical examples *dominus servi dominus*, *servus domini servus*, *pater filii pater* …: the Latin has no
+  verb in these; the English supplies "is" once in each ("the master is master of a slave"), as the later examples print *est* (*sensus
+  sensibilis rei sensus est*, ⟦s25⟧). *magister/discipulus* "teacher/pupil", kept apart from *dominus/servus* "master/slave" (0001 *servus*
+  "slave"). *Eodem quoque modo sese habet* "In the same way too is disposed:".
+- **0019 ⟦s22⟧** *at si convertas, fiet.*: the point is printed after *fiet* (p112), and ⟦s23⟧ gives the converted form; "it will become."
+  kept with its stop.
+- **0019 ⟦s24⟧, ⟦s26⟧, ⟦s29⟧** *casus septimus*: "the seventh case" (Boethius's name for the ablative), kept.
+- **0019 ⟦s30⟧–⟦s31⟧, ⟦s24⟧** *duplum … medium* and *dimidium*: both "the half" (two Latin words, one English, logged; *medium* "middle"
+  would make *duplum medii* nonsense).
+- **0019 ⟦p5⟧** (lemma) *ut habitus, affectus, scientia, sensus, positio*: *affectus* (noun) "affect", kept apart from *affectio* "affection".
+- **0019 ⟦p6⟧ ⟦s3⟧** *Idem vero est affectio quod dispositio*: *idem … quod* "the same as", not the *hoc esse A quod B* idiom.
+- **0019 ⟦p6⟧ ⟦s17⟧–⟦s19⟧** *calens* "the warm" (and *caleat* "is warm"), kept apart from *calidus* "hot" (stint 6): ⟦s19⟧ *calens calore fit
+  calidum* "the warm becomes hot by heat" turns on the pair.
+- **0019 ⟦p6⟧ ⟦s25⟧** *vel quomodolibet, aliter ad aliud* (comma printed) and *jam diximus nunc quid sit; quod ait …* (no stop after
+  *diximus*): both as printed (p113, TEI agrees); "we have already said now what it is; what he says, … must be inquired into".
+- *hoc esse A quod B*: no instance in 0017–0019.
+
+**Glossary additions** (from 210B; one English each):
+| Latin | English | first | note |
+|---|---|---|---|
+| *magnus; parvus; magnitudo; parvitas* | great; small; magnitude; smallness | 210B / 213D | as 0011 "great or small" |
+| *multa; pauca* | many; few | 210B | *plures* "many" / "more" by construction (above) |
+| *bicubitum; tricubitum* | two-cubit; three-cubit | 210B | as 0005, 0011 |
+| *milium* | millet | 210B | *grana milii* "grains of millet" |
+| *mons; collis* | mountain; hill | 210B / 213D | *Atlas* (*Atlantis altitudo*) |
+| *vicus; civitas; domus; theatrum* | village; city; house; theatre | 210B | |
+| *relatio; relativus; relative* | relation; relative; relatively | 210B / 216D / 218D | §0 |
+| *habitudo* | habitude | 212B | 7789/7777/7781 (glossary of record); kept apart from *habitus* "habit" and *relatio* "relation" |
+| *σχέσεις* | σχέσεις | 212B | Greek kept as printed |
+| *coercere* | to confine | 211A | 7789 |
+| *refellere; refutare* | to rebut; to refute | 211C / 211D | kept apart |
+| *occurrere* | to meet (an objection) | 211C | *illud occurrit* "this comes to meet it" (213C) |
+| *astruere* | to establish | 211B | |
+| *rectitudo; curvitas; rectus; curvus* | straightness; curvature; straight; curved | 211B | |
+| *lenis; asper; lenitas; asperitas* | smooth; rough; smoothness; roughness | 211C | |
+| *corporalis; incorporalis* | corporeal; incorporeal | 211D | *incorporalitas* "incorporeality" (stint 4) |
+| *lucidus; obscurus; lumen; obscuritas* | bright; dark; light; darkness | 211D | |
+| *metiri* | to measure | 212A | *mensura* "measure" |
+| *prolatio; proferre* | proffering; to proffer | 212A | as stint 2 |
+| *sursum; deorsum* | up; down | 212A | |
+| *distare; distantia; longe; longissime* | to be distant; distance; far; most far | 212C | |
+| *convexitas; ambitus; vertigo* | convexity; circuit; whirling | 212C / 212B / 212D | *ordinata vertigo* "ordered whirling" (of the stars) |
+| *medietas; medium* (place) | middle; the middle | 212C | *medium* "half" in the relatives (below) |
+| *aequatio* | equating | 213C | with *comparatio* "comparison" |
+| *inductio* | induction | 213D | as stint 6 |
+| *consistere* | to consist; (impersonal) to stand firm | 214A | *constare* personal "to stand", impersonal *constat* "it is established" (stint 5) |
+| *validus; firmus* | valid; firm | 214B / 215B | *validissimo argumento* "by a most valid argument" |
+| *iteratio; fastidium* | iteration; distaste | 215B | |
+| *aequalis; inaequalis; aequalitas; inaequalitas; aequaliter* | equal; unequal; equality; inequality; equally | 215D / 216B | tier |
+| *similis; dissimilis; similiter* | like; unlike; alike / likewise | 216A | |
+| *accommodatio; accommodatus; applicatio* | accommodation; accommodated; application | 216C / 218B | |
+| *usurpatio* | usage | 216C | *recta nominis usurpatio* "the right usage of the name" |
+| *perficere* | to accomplish | 216C | |
+| *perdiscere* | to learn thoroughly | 216C | |
+| *tractatus* | treatise | 216D | as 0014 |
+| *dominus; servus; magister; discipulus; pater; filius* | master; slave; teacher; pupil; father; son | 217A / 217D | 0001 *servus* "slave" |
+| *singulariter; simplicitas; pluralitas* | singly; simplicity; plurality | 217A / 217B | |
+| *subsistere* | to subsist | 217B | *subsistentia* "subsistence" (stint 4) |
+| *casus* (grammatical); *genitivus; nominativus; septimus casus* | case; genitive; nominative; the seventh case | 217C | §0/stint 2 |
+| *conversio* | conversion | 218A | *convertere* "to convert" (§0) |
+| *aptari* | to be fitted | 218A | |
+| *duplum; dimidium; medium* | double; half; half | 216D / 218B | two Latin words one English, logged above |
+| *affectus* (noun) | affect | 218B lemma | kept apart from *affectio* "affection" (§0) |
+| *mobilis; permutabilis; immutabiliter* | mobile; changeable; unchangeably | 218B / 218C | *immutabilis* "unchangeable" (stint 6) |
+| *accessio* | accession | 218C | |
+| *inveteratus* | inveterate | 218C | |
+| *inficere; fuscus* | to dye; swarthy | 218C | *fuscior* "swarthier" |
+| *calere; calens* | to be warm; the warm | 218B / 219A | kept apart from *calidus* "hot" (stint 6) |
+| *collocatio; collocare* | placing; to place | 218D | |
+| *statio; sessio; inclinatio; accubatio; accubitus; accumbere* | standing; sitting; inclining; reclining; recumbency; to recline | 218D / 219B | *accubatio* and *accubitus* kept apart |
+| *habilis* | habile | 219A | kept visibly kin to *habitus* and *haberi* ("what can be had"), which is Boethius's point |
+| *documentum* | proof | 218D | *documento fuit* "served as a proof" |
+| *dispar* | disparate | 219B | *disparibus vocabulis* "with disparate words" |
+| *continens* (of the work) | connected | 216D | kept apart from *continuus* "continuous" and *continentia* "contiguity" (stint 7) |
+| *continuo* (adverb) | forthwith | 216D | |
+| *textus* | text | 217C | |
+
+**Persons.** *Herminius* Herminus (above, question); *Plato* (the definition of relatives, 217C); *Atlas* (the mountain, 213D).
+
+**Polarity read (own).** Every *non / neque / nec / nullus / nihil / nisi / minime / nunquam / nondum / ne* in 0017–0019 reread against the
+English. No flip; nothing fired. Checked closely: 0017 ⟦p1⟧ s1 (*nihil est contrarium* ×3), s2 (*Nisi forte*, *nihil … nunquam*), s4 (*non
+significat*), s5 (*sive non ponat, nihil*), s6 (*non potest*), s9 (*nihil … nullus … nec … nihilque*), s11 (*non est igitur … nec*), s12
+(*non relativorum … nihil*); ⟦p2⟧ s2 (*nulla ulli … neque … sicut neque … nec … nec*), s3, s4 (*non est hoc proprium … non habere*, *non enim
+omnis*, *non habeant*, *non est*), s5–s7 (*Non enim in eo …*, *non lineae*, *non in eo quod quantitas*, *non secundum quod lineae*), s8–s11
+(*nec superficies*, *non esse contraria*, *non secundum quantitatem*, *nec corpori quidquam*, *non secundum contrarietatem*), s13–s19 (*Nec
+tempori*, *neque … neque*, *non habet*, *quod non est*, *non secundum id* ×2, *non esse contraria … non sunt, nec ullus*), s21–s23 (*non esse
+quantitatis*, *non esse loca*, *non est autem idem … positio non est*), s24 (*nihil … nisi*), s26 (*non ob aliam causam … nisi*); 0018 ⟦p1⟧ s4
+(*ne ordo … impediretur*), s6 (*nec quantitates*, above), s8, s10 (above), s12–s15, s18–s19 (*non ad … nunquam*), s24–s28 (*nihil ad aliud*,
+*non quantitates*, *nihil illis … non est sumere*, *nihil … nisi soli*, *non tenentur*), s29 (*nec … non dicitur … nec*), s31, s34 (*non
+suscipit … nullus … nec … nihilque*), s36–s39 (*non posse*, *non eodem tempore*, *fieri nequit*), s43–s48, s49 (*ne … fastidio sit*); ⟦p2⟧
+lemma (*neque … neque … nihil … magis … nec … neque … nec … non suscipit*); ⟦p3⟧ s1–s8 (*non sit*, *cur tamen non sit*, *nullus … nec … nec*,
+*non est magis homo, nec minus*, *hoc non est*, *non esse hoc proprium*, *non suscipere*, *nunquam*); ⟦p4⟧ lemma (*non sunt*, *non multum* ×3);
+0019 ⟦p1⟧ s4 (*non est facile*, *non dicuntur*), s5 (*nondum*), s6 (*minime … non*), s7 (*non utitur*), s9 (*non dicitur, ita nec … nisi*);
+⟦p4⟧ s4 (above), s5 (*nihil … si … desit*), s6 (*non potest*, *non dixit*, *non in simplicitate*, *non esse … sine*), s9–s11 (*nihil interest*,
+*nihil sit … non est … non posse*), s19, s24, s26 (*non patitur*), s27 (*non eadem ratione, nec*); ⟦p5⟧ lemma (*non aliud*); ⟦p6⟧ s3 (*ne …
+error*), s4 (*non facile*), s6 (*non autem omnis*), s7 (*ne multa*, *non similiter*).
+
+**placitum sites:** none in 0017–0019.
+
+**Apparatus fired in 0017–0019:** none. 4 pending patches (P23–P25 text and punctuation; P26 the *DE RELATIVIS* head).
+
+**verify-english 7769:** fails only on the missing chunks 0020–0044 (no other line).
+
+**For the blind read:** 0018 ⟦p1⟧ ⟦s6⟧ *nec quantitates et contraria videantur* (construal; polarity-adjacent); 0018 ⟦p4⟧ ⟦s1⟧/⟦s5⟧ *maximae
+quantitatis* "the greatest quantity"; 0019 ⟦p4⟧ ⟦s4⟧ *non sicut … non potest* (polarity-adjacent); 0018 ⟦s10⟧ *nunquam … aliquando … nunquam*;
+0018 ⟦p3⟧ ⟦s7⟧ *Cujus enim esset alterius*; 0017 ⟦p2⟧ ⟦s4⟧ unpunctuated *est Linea*; 0017 ⟦p2⟧ ⟦s23⟧ *Est enim res sursum atque deorsum*; 0018 ⟦s24⟧
+run-on list; 0019 ⟦s16⟧–⟦s18⟧ copula supplied in the examples; 0019 ⟦s25⟧ *jam diximus nunc quid sit*; 0017 ⟦p1⟧ ⟦s2⟧ *qui* (w2 *quis*).

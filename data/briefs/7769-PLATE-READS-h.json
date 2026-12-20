@@ -1,0 +1,71 @@
+{
+ "_note": "Stint-scoped plate-read record, C13h (stint 8) for 7769, 2026-12-20. MERGE INTO data/plate-reads.json under works.7769. Chunks 0017-0019 (210B lemma 'Amplius quantitati nihil est contrarium'-219C 'ait enim.'). Every page collated word by word against src/latin/7769/0017-0019 at 300 dpi (600 dpi at the 210B lemma line ends, 211B 'est Linea', 211D column foot, the 212B Greek and 218A 'ad genitivum'); corners read in all three copies; candidates checked on w2 ((col+9)/2 to p112: p109 = 209/210, p110 = 211/212, p111 = 213/214, p112 = 215/216; w2 LACKS cols 217/218; p113 = 219/220, (col+7)/2) and w3 ((col+13)/2: p111 = 209/210, p112 = 211/212, p113 = 213/214, p114 = 215/216, p115 = 217/218, p116 = 219/220). Cols 217/218 (p112) have no w2 leaf: w3 p115 is the second witness there. Each page one full entry; p108 is the part owed by stint 7 (210B lemma to the foot of col. 210); p113 is split: col. 219 to 219C 'ait enim.' collated here, the lemma 'Ad aliquid ergo sunt quaecunque...' (219C) and all below it, and col. 220, owed to stint 9 (chunk 0020).",
+ "7769": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf (first printing); PDF page = (column + 7)/2",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing), (column + 9)/2 for p109-p112 (209/210-215/216), cols 217/218 ABSENT, p113 = 219/220 (column + 7)/2; third copy raw/scans/pl064-w3/pl64-w3.pdf (first printing), (column + 13)/2 (p111 = 209/210 ... p116 = 219/220)",
+  "reads": [
+   {
+    "page": "p108",
+    "from": "0210B",
+    "to": "0210D",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "209 / 210 (ours '20S' = 209; w2 p109 and w3 p111 209/210)",
+    "found": "Running head IN CATEGORIAS ARISTOTELIS LIB. II. Collated word by word (owed by stint 7): col. 210 from the italic lemma 'Amplius quantitati nihil est contrarium...' (210B, own paragraph) to the foot ('...ipsum autem idem simul est et parvum et magnum,', chunk 0017 p1 s1-s10). The lemma's right margin is damaged in the FIRST PRINTING (ours at 600 dpi and w3 p111, the same marks): line 1 'in definiti' + a vertical remnant at the margin, line 2 'contrarium' + a low comma-shaped mark, line 4 'Nisi forte qui' + a remnant. w2 p109 prints 'in definitis enim', 'contrarium;' and 'Nisi forte quis'. TEI 'in definiti enim' (does not construe) = PENDING patch P23 (E11 toward w2, the first printing's s worn at the margin); TEI 'contrarium ut' with no mark = PENDING patch P24 (comma, the mark the first printing shows; w2 semicolon); TEI 'qui' kept (construes as the indefinite after nisi; first printing's remnant unread; w2 'quis'; crux). Band letters C at 'generis ; ergo' (TEI 0210C after 'minus sui') and D at 'Amplius si erunt' (TEI 0210D) agree. Otherwise the TEI agrees. Foot viewed whole: no foot notes. No Greek; no figure."
+   },
+   {
+    "page": "p109",
+    "from": "0211A",
+    "to": "0212D",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "211 / 212 (ours '211' and worn '21?'; w2 p110 and w3 p112 211/212)",
+    "found": "Running head AN. MANL. SEV. BOETII. Collated word by word: chunk 0017 p1 s10 'ipsum sibi erit contrarium' to p3 (the 212D lemma 'Maxime autem circa locum...', italic, own paragraph) and chunk 0018 p1 s1-s2 ('In omni enim sphaera ... ex hac igitur loci contrarietate et caetera', foot of col. 212). 211C first printing 'E dem quoque modo' (a dropped a, ours and w3 p112); w2 p110 'Eadem'; TEI 'E dem' = PENDING patch P25 (E11). 211B 'considerandum est Linea quidem': no point in either printing (first printing broken t; w2 'est Linea'); TEI agrees; none supplied (Pattern 8). 211D 'cui si quis dicat' first printing (w2 'qui'): press variant, TEI follows the first printing. 211D column foot 'habere contrarium,' (comma on ours at 600 dpi; TEI comma). 212D lemma 'mundi sit . videntur': low point, lower case after; w2 p110 comma; TEI comma (worn-mark rule, crux). Greek 212B: sigma-chi-epsilon(acute)-sigma-epsilon-iota-sigma read at 600 dpi on ours and w3 p112 (acute on the first epsilon visible in both first-printing copies); w2 p110 clips the right margin and has no Greek at the site; agrees with the TEI. Right column lower half over-inked/streaked on ours; every line legible at 300 dpi. Band letters A-D agree with the TEI. Foot viewed whole: no foot notes. No figure."
+   },
+   {
+    "page": "p110",
+    "from": "0213A",
+    "to": "0214D",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "213 / 214 (ours '213' and '214'; w2 p111 and w3 p113 213/214)",
+    "found": "Running head IN CATEGORIAS ARISTOTELIS LIB. II. Collated word by word: chunk 0018 p1 s2 'definita esse contraria sic demonstrat' to s40 '...Ponamus enim magnum parvo'. 213B 'nec quantitates et contraria videantur' printed so in all three copies (ours, w2 p111, w3 p113); construes (nec with sint): crux, no marker. 213A 'nihil poss : esse' broken e (TEI posse). 213D 'mons semper magnus . semperque': low point with lower case after on ours; w2 p111 comma; TEI comma (worn-mark rule, crux). 214B 'quomodo huic aliquid erit contrarium.' a point, not a question mark; TEI agrees (kept, Pattern 8). TEI agrees throughout. Band letters agree. Foot viewed whole: no foot notes. No Greek; no figure."
+   },
+   {
+    "page": "p111",
+    "from": "0215A",
+    "to": "0216D",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "215 / 216 (ours '215' and '216'; w2 p112 and w3 p114 215/216)",
+    "found": "Running head AN. MANL. SEV. BOETII. Collated word by word: chunk 0018 p1 s40 'esse contrarium, sed una atque eadem res' through the lemmata 215C 'Non videtur autem quantitas suscipere magis et minus...' and 216A-B 'Proprium autem maximae quantitatis est...' (italic, own paragraphs; 'maximae' printed in both, s1 and s5) to the end of 0018, and chunk 0019 p1-p4 s2 (216B 'Quantitatis proprium apertissime...' to the foot 'recte post quantitatem relativorum series'). 216D: the plate sets 'DE RELATIVIS.' as a centred section head in small capitals (roman), the same setting as every other section head; the TEI carries it as an italic paragraph (0019 p2) and the chunk's heads list omits it = PENDING patch P26 (structure; question for the orchestrator). 216B lemma 'sed simi'e' broken l (TEI simile). TEI agrees throughout otherwise. Band letters agree. Foot viewed whole: no foot notes. No Greek; no figure."
+   },
+   {
+    "page": "p112",
+    "from": "0217A",
+    "to": "0218D",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "217 / 218 (ours '217' and '218'; w3 p115 217/218; w2 has NO leaf for these columns)",
+    "found": "Running head IN CATEGORIAS ARISTOTELIS LIB. II. Collated word by word: chunk 0019 p4 s2 '[0217A] ordinata est' to p6 s12 '...Idcirco enim dictum'. SECOND WITNESS = w3 p115 (first printing), since w2 lacks the leaf. 218A 'prima relatio ad genitivum; secunda': ours reads a semicolon at 600 dpi, w3 p115 a clean comma (the same printing): a speck over a comma on ours; TEI comma kept, no patch. 217A 'de relatione, proposuit' comma printed; kept. TEI agrees throughout. Band letters agree. Foot viewed whole: no foot notes. No Greek; no figure."
+   },
+   {
+    "page": "p113",
+    "from": "0219A",
+    "to": "0219C",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "219 / 220 (ours '219'; w2 p113 and w3 p116 219/220)",
+    "found": "Running head AN. MANL. SEV. BOETII. Collated word by word: col. 219 from the top ('est sensum sensibilis rei esse sensum', chunk 0019 p6 s12) to 219C '...convenientibus in ordine probat exemplis; ait enim.' (p6 s26). 219C 'vel quomodolibet, aliter ad aliud' (comma printed) and 'jam diximus nunc quid sit ;' printed so; TEI agrees. TEI agrees throughout. The lemma 'Ad aliquid ergo sunt quaecunque...' (219C) and everything below it in col. 219, and all of col. 220, NOT collated: owed to stint 9 (chunk 0020). Foot not reached (stint 9). No Greek; no figure in the part read."
+   }
+  ]
+ }
+}
