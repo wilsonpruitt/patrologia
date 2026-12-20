@@ -6,16 +6,19 @@ Wilson 2026-12-20: "let's keep going with c13" (≈6.5M, Opus). Brief `data/brie
 |---|---|---|---|---|
 | 1 | 0000–0001 (159A–167A) | 3,248 | cj 164A *vacatur*→*vocatur* (all 3 copies) | setup: ours (col+7)/2 pp.83–150 no break; w2 (col+9)/2 to p112 then (col+7)/2, **lacks 217/218** (use w3); w3 (col+13)/2; begins p83 under a title block the TEI lacks (not added), ends 294C over a double rule; 2 descents at book heads (202A→201, 264A→263) = plate order; 0 notes all layers, 68 pp. (checked zero); 5 figures f01–f05 traced + injected; Greek 13 words read; 6 patches applied pre-chunk; 0 pending; 45 chunks |
 | 2 | 0002–0003 (167B–175C) | 3,620 | cj 168D *Diversifica*→*Diversivoca* | 0 notes pp.87–91; f01 placed (caption translated; plate reads *neq;* not tsv *non*: P6); 6 pending patches (168D *Aeorum* E11; 170B *universalia*; 170C *Aristote is*; 170D comma; 173C *a cidens*; P6 f01 caption); 21 glossary rows (*complecti* "to complex", *subaudire* "to understand beneath"); p91 below 175C + col. 176 owed to 0004 |
+| 3 | 0004–0006 (175C–181D) | 2,707 | none | 0 notes pp.91–94; 2 pending patches (P7 175C lemma *alter mode*→*alterum de* E11, fix `incipit:` too; P8 178D colon); 3 worn-mark sites (cruces); 20 glossary rows (*in eo quod quid / quale sit*, *subalternatim*, *divisivus/divisibilis*); foot of col. 181 below 181D (*DE SUBSTANTIA* head) + col. 182 owed to 0007 |
 
 ## Orchestrator rulings
 - 2026-12-20 STANDING (from C12): every pending TEI patch is folded after the stints, in place, stamps unchanged. Stints need not ask.
 - 2026-12-20 *praedicamentum* "predicament" (7789/7777), kept apart from *categoria* "category" (this work sets them side by side); *passio* "passion", *affectio* "affection"; *pati* "to suffer" (kin to *passio*): ACCEPTED. f05 caption "aun [?]" (w2 reading, ours unread): ACCEPTED. f02/f03 after the 231B paragraph (7789 precedent): ACCEPTED. 198D *placitum*: the translating stint renders by sense and logs it (C12 rule). Coverage = full, written by the orchestrator at the end.
 - 2026-12-20 P6 (f01 caption *non*→*neque*): fold edits the tsv row AND the Latin `[fig:]` line in place together (the caption is our plate transcription, not TEI); preflight's figure check must pass after. Worn-mark rule ACCEPTED: a low point in the first printing with a space before it and lower case after is read as a worn colon/comma (w2 corroborating); keep the TEI/w2 mark, log each site as a crux.
+- 2026-12-20 *divisivus* and *divisibilis* both "divisive" ONLY where they qualify a difference (*differentia divisiva/divisibilis*, C12 precedent); *divisibilis* elsewhere "divisible". "in respect of of-what-quality it is" (*in eo quod quale sit*): CONFIRMED for tier consistency (7777/7789).
 
 ## Owed to later stints
 - ~~p87 from 167A~~ done, stint 2.
-- p91 below 175C (lemma *Quando alterum de altero*) + col. 176: collate with chunk 0004.
-- For the blind read: 0003 ⟦s9⟧ *de nudo subjecto*; 0002 ⟦p4⟧⟦s21⟧ *Diversifica* cj; 0003 ⟦s103⟧ ⟦s106⟧ double negatives; ⟦s25⟧ ⟦s66⟧ ⟦s68⟧ *hoc esse A quod B*; ⟦s98⟧; ⟦s80⟧–⟦s81⟧ fragment; 0002 ⟦p4⟧⟦s12⟧ *cum sit virtus*.
+- ~~p91 below 175C + col. 176~~ done, stint 3.
+- p94 below 181D (*DE SUBSTANTIA* head, its lemma, *Quaeritur cur praedicamentorum*) + all of col. 182: collate with chunk 0007.
+- For the blind read: 0003 ⟦s9⟧ *de nudo subjecto*; 0002 ⟦p4⟧⟦s21⟧ *Diversifica* cj; 0003 ⟦s103⟧ ⟦s106⟧ double negatives; ⟦s25⟧ ⟦s66⟧ ⟦s68⟧ *hoc esse A quod B*; ⟦s98⟧; ⟦s80⟧–⟦s81⟧ fragment; 0002 ⟦p4⟧⟦s12⟧ *cum sit virtus*; 0004 ⟦p2⟧⟦s15⟧ *illam esse diffinitionem … quae*; 0004 ⟦p2⟧⟦s1⟧; ⟦s20⟧; 0005 ⟦s43⟧ ⟦s40⟧ (polarity-adjacent); ⟦s50⟧; ⟦s30⟧–⟦s32⟧; 0006 ⟦s1⟧ *quare*.
 - 0019 (cols 217/218): no w2 leaf, use w3.
 - Figure chunks: 0003 (f01), 0023 (f02, f03), 0037 (f04), 0043 (f05).
 - *placitum* 198D (0012).

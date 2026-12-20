@@ -1,0 +1,51 @@
+{
+ "_note": "Stint-scoped plate-read record, C13c (stint 3) for 7769, 2026-12-20. MERGE INTO data/plate-reads.json under works.7769. Chunks 0004-0006 (175C lemma-181D). Every page collated word by word against src/latin/7769/0004-0006 at 300 dpi (600 dpi at the 175C lemma and the 177D/178D punctuation sites); corners read in all three copies; candidates checked on w2 (pp. 92-95, (col+9)/2) and w3 (pp. 94-97, (col+13)/2). Each page one full entry; p91 is the part owed by stint 2 (below 175C); p94 is split at 181D 'transeamus.' (the DE SUBSTANTIA head, lemma and col. 182 are owed to stint 4).",
+ "7769": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf (first printing); PDF page = (column + 7)/2",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing), (column + 9)/2 here (p92 = 175/176, p95 = 181/182); third copy raw/scans/pl064-w3/pl64-w3.pdf (first printing), (column + 13)/2 (p94 = 175/176, p97 = 181/182)",
+  "reads": [
+   {
+    "page": "p91",
+    "from": "0175C",
+    "to": "0176D",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "175 / 176",
+    "found": "175/176; collated word by word from the 175C lemma 'Quando alterum de altero...' below the woodcut f01 to the foot of col. 176 (chunk 0004 to p2 s19; the column head to 175C was stint 2's). Lemma: first printing 'Quando alter m de altero' (u missing, ours at 600 dpi and w3 p94), w2 p92 'alterum de'; TEI 'alter mode': PENDING patch alter mode->alterum de (E11; Boethius's own re-quotation at 179C prints 'alterum de altero'). Rest of the page agrees with the TEI. No foot notes; no Greek; no figure below f01."
+   },
+   {
+    "page": "p92",
+    "from": "0177A",
+    "to": "0178D",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "177 / 178",
+    "found": "177/178; running head IN CATEGORIAS ARISTOTELIS LIB. I; collated word by word (chunks 0004 end, 0005 to p1 s30). 178D first printing 'cum dicit : Quare' and w2 p93 'cum dicit :Quare' both print a colon; TEI semicolon: PENDING patch (punctuation, both printings). Worn-mark sites (first printing low point, space before, lower case after; w2 comma; TEI comma kept): 178D 'diversas . cui', 'videtur . cum' (600 dpi). 177D 'genera ut' blot on the a, no mark (600 dpi; w2 none). No foot notes; no figures; no Greek."
+   },
+   {
+    "page": "p93",
+    "from": "0179A",
+    "to": "0180D",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "179 / 180",
+    "found": "179/180; collated word by word (chunk 0005 from p1 s30, chunk 0006 to s9); TEI agrees with the plate. 179C 'aliquando non praedicari de subjecto non possunt' as printed (both negatives present). Worn-mark site 180D lemma-quotation 'currit . vincit' (first printing; w2 p94 comma; TEI comma kept). No foot notes; no figures; no Greek."
+   },
+   {
+    "page": "p94",
+    "from": "0181A",
+    "to": "0181D",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "181 / 182",
+    "found": "181/182; col. 181 collated word by word from the column head to 181D '...ad tractatum substantiae transeamus.' (end of chunk 0006); TEI agrees. The DE SUBSTANTIA head, the lemma 'Substantia autem quae proprie...' and 'Quaeritur cur praedicamentorum tractatum a sub-' at the foot of col. 181, and all of col. 182, NOT collated: owed to stint 4 (chunk 0007). Foot of the whole page viewed: no foot notes. No Greek; no figure."
+   }
+  ]
+ }
+}

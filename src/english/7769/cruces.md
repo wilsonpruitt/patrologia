@@ -216,6 +216,13 @@ From stint 2 (chunks 0002–0003; the English already renders the plate at each)
   subie-cto est*. The English caption already reads "nor is in a subject". A caption fault, not a TEI one: the fold edits the tsv row
   and the Latin chunk's `[fig:]` line in place, together (no re-chunk).
 
+From stint 3 (chunks 0004–0006; the English already renders the plate at each):
+- **P7. 175C** (0004 ⟦p1⟧ ⟦s1⟧, lemma; also the chunk's `incipit:` line) `Quando alter mode altero` → `Quando alterum de altero`. The first
+  printing prints *alter m de* with the u missing (ours p91 at 600 dpi; w3 p94), a broken run the digitization read as *alter mode*;
+  w2 p92 has *alterum de*. Boethius's own re-quotation of the lemma at 179C (0005 ⟦s47⟧) prints *Quando alterum de altero*. E11.
+- **P8. 178D** (0005 ⟦s30⟧) `cum dicit; Quare` → `cum dicit: Quare`. Both printings print a colon (ours p92, w2 p93); the TEI has a
+  semicolon. Punctuation, plate read.
+
 ## Stint 1 (chunks 0000–0001; 159A–167A; 3,248 Latin words)
 
 **Collation result.** Collated word by word at 300 dpi (half-column crops):
@@ -367,3 +374,110 @@ subjecto*), s66 (*color nusquam est*), s77 (*Sed non hoc ait … non potest*), s
 
 **For the blind read:** 0003 ⟦s9⟧ *de nudo subjecto*; 0002 ⟦p4⟧ ⟦s21⟧ *Diversifica* cj; 0003 ⟦s103⟧/⟦s106⟧ doubled negatives;
 0003 ⟦s25⟧/⟦s66⟧/⟦s68⟧ *hoc esse A quod B*; 0003 ⟦s98⟧ *ea … eorum aliqua*; 0003 ⟦s80⟧–⟦s81⟧ fragment; 0002 ⟦p4⟧ ⟦s12⟧ *cum sit virtus*.
+
+## Stint 3 (chunks 0004–0006; 175C lemma–181D; 2,707 Latin words)
+
+**Read first:** the C13 brief and every file it names, `translate/boethius-c13/RUN.md` (rulings incl. the worn-mark rule), §0–§2 and
+stints 1–2 above, 0000–0003 as the style anchor, and the 7777 conventions for *in eo quod quid / quale sit* (7777 cruces "Conventions
+added", from C6).
+
+**Collation.** Every page collated word by word at 300 dpi (600 dpi at the 175C lemma and the 177D/178D punctuation sites), corners first:
+- **p91** (175/176) from the 175C lemma *Quando alterum de altero…* below f01 to the foot of col. 176 (owed by stint 2); **p92** (177/178);
+  **p93** (179/180); **p94** (181/182) col. 181 only, to 181D *…ad tractatum substantiae transeamus.*
+- Corners read in all three copies: w2 p92 = 175/176, p93 = 177/178, p94 = 179/180, p95 = 181/182 ((col+9)/2 holds); w3 p94 = 175/176 …
+  p97 = 181/182 ((col+13)/2 holds). Candidates checked on both.
+- **Foot notes: a checked zero** on all four pages (no number, asterisk or letter; p94's foot viewed whole). No Greek; no figure.
+- Plate reads: `data/briefs/7769-PLATE-READS-c.json`, one `"depth": "full"` entry per page (4).
+- **Owed to stint 4: p94 below 181D** (the *DE SUBSTANTIA* head, its lemma *Substantia autem quae proprie…* and *Quaeritur cur
+  praedicamentorum tractatum a sub-*, all set at the foot of col. 181 in band D) **and all of col. 182**: chunk 0007.
+
+The TEI matches the plate except P7 and P8 (§2). Kept as printed, no marker:
+- **Worn-mark rule** (RUN.md ruling): 178D *diversas . cui* and *videtur . cum* (0005 ⟦s30⟧), 180D *currit . vincit* (0006 ⟦s8⟧): a low
+  point in the first printing with a space before and lower case after; w2 prints a comma at each and the TEI agrees with w2. Read as
+  worn commas; the English follows the TEI (commas).
+- 177D *genera ut substantia* (0005 ⟦s13⟧): the first printing has a blot on the *a* of *genera*, no space, no mark (600 dpi); w2 has
+  nothing. No punctuation.
+
+**Markers: none.** 0 `[sic:]` · 0 `[var:]` · 0 `[d:]` · 0 `[cj:]` · 0 `[ed:]` · 0 `[nt:]` · 0 `[cn:]` · 0 `[fig:]`.
+
+**Sense, as printed** (crux only):
+- **0004 ⟦p2⟧ ⟦s1⟧** *dicens illud esse quod neque pars esset alicujus, nec sine subjecto posset ullo modo permanere*: *hoc esse A quod B*,
+  subject-first: "saying that what would neither be a part of anything nor be able in any way to remain without a subject is that thing".
+- **0004 ⟦p2⟧ ⟦s9⟧** *Ergo quoniam ista consequentia, et animal de Socrate … praedicabitur*: verbless *quoniam* clause (copula understood).
+  Rendered "since that is the consequence"; *consequentia* "consequence" (ruled).
+- **0004 ⟦p2⟧ ⟦s15⟧** *quod minus adverterint illam esse diffinitionem de subjecto praedicationis, quae in eo quod quid sit unumquodque et in
+  ejus substantia praedicaretur*: *quae* is taken with the predicated thing (the definition is OF what is predicated in respect of what
+  it is), not as the *hoc esse A quod B* idiom: "that this is the definition of predication of a subject: what would be predicated in
+  respect of what each thing is and in its substance". **For the blind read.**
+- **0004 ⟦p2⟧ ⟦s20⟧** *si ad eorum subjectum … praedicatio perveniri non potest*: impersonal passive *perveniri* with a nominative
+  *praedicatio* standing beside it; rendered "if to the subject … the predication … cannot come", the sense the sentence plainly carries.
+- **0004 ⟦p2⟧ ⟦s6⟧ / ⟦s8⟧** *in eo quod quid sit* of Socrates: the fixed formula "in respect of what it is" is kept even where the
+  subject is a person (7777 convention).
+- **0005 ⟦s2⟧–⟦s6⟧** the definitions *Dicitur enim genus quod …*, *Species vero est quod …*, *Differentia vero est quae …*: definitions with
+  a noun subject keep it first (7777 stint 4 convention), "genus is said to be what is predicated …".
+- **0005 ⟦s9⟧** *ut gravitas de sola terra, levitas de solo igne, proprie dicitur*: the trailing *proprie dicitur* kept at the end, as
+  printed ("is properly said").
+- **0005 ⟦s28⟧** *animalium alia sunt quae pascantur herbis*: Pattern 1 (no "of animals some"): "some animals are those which feed on
+  grasses"; *avium sunt aliae* "there are some birds".
+- **0005 ⟦s30⟧–⟦s32⟧** *ut emendandum crederent locum non ut esset ita. Quare … subjecti, sed ut hoc modo. Quare … praedicati.*: the
+  would-be emenders' two readings are given as Boethius sets them, three printed sentences; ⟦s31⟧ ends "but as in this way."
+- **0005 ⟦s35⟧** *completivae praedicati et cujuslibet illius speciem informantes*: "completive of the predicate and informing the species of
+  whatever thing of it you please" (literal; *illius* = the predicate).
+- **0005 ⟦s40⟧** *potest eam non habere avis*: "is able not to have it" (not "cannot have it", which would flip the sense).
+- **0005 ⟦s43⟧** *aliquando non praedicari de subjecto non possunt*: both negatives printed (p93, checked); *aliquando* with the double
+  negative = "cannot at any time not be predicated", i.e. are always predicated; consistent with ⟦s44⟧, ⟦s48⟧, ⟦s50⟧. No marker.
+- **0005 ⟦s50⟧** *ad quodcunque ut subjecto praedicatur illud quod ipsae differentiae informant*: *ad … ut subjecto* (not *de … ut de
+  subjecto*) as printed, both printings; "to whatever, as to a subject, that is predicated which the differences themselves inform".
+- **0005 ⟦p2⟧** (lemma) *Situm, ut sedet, jacet*: the category name in the accusative as printed, rendered "Situation"; the example verbs
+  as bare verbs, "sits, lies". *figuraliter* "in outline" (7775). *superiori anno* "last year".
+- **0006 ⟦s1⟧** *excogitari potest quare [0180C] facit*: no mark before *quare* in either printing; the English supplies none (Pattern 8):
+  "…be rightly devised beyond ten wherefore he makes…".
+- **0006 ⟦s7⟧** Boethius's re-quotation of the lemma omits *aut negatione* and *vel negatio*, and has *videtur enim … vel falsa esse vel
+  vera*; rendered as he quotes it, not assimilated to the lemma.
+- **0006 ⟦s17⟧–⟦s18⟧** *ex integris compositis* "out of entire things put together"; *ex neutris integris* "from neither entire" (of the
+  two members of a compound word); *flammiger, multisonus, fluctivagus* "flame-bearing", "many-sounding", "wave-wandering".
+- **0006 ⟦s21⟧** *a diffinitione relinquitur* "is left behind by definition".
+- **Cited words.** Single cited words take quotation marks where they are cited AS words (0004 ⟦s16⟧ "man"; 0006 ⟦s4⟧ "are said", ⟦s9⟧,
+  ⟦s17⟧, ⟦s18⟧); the lemma's and the commentary's example lists (*homo, album, currit, vincit*; *gressibile, volatile …*) stay unquoted,
+  as 0003 does with its examples.
+
+**Glossary additions** (from 175C; one English each):
+| Latin | English | first | note |
+|---|---|---|---|
+| *in eo quod quid sit* | in respect of what it is | 176A | 7777/7789 convention |
+| *in eo quod quale sit* | in respect of of-what-quality it is | 177C | 7777/7789 convention (kept for tier consistency) |
+| *designativus* | designative | 176D | 7784, 7787, 7771 |
+| *nominum nomina* | names of names | 176D | |
+| *subalternatim* | subalternately | 177A | 7775, 7777 (same lemma, 7777 0002 s33) |
+| *gressibilis; volatilis; bipes; aquatilis; quadrupes; multipes* | walking; flying; two-footed; aquatic; four-footed; many-footed | 177A / 178A | *gressibile, bipes* as 7773 |
+| *disterminare* | to mark off | 177B | |
+| *rationabilitas; irrationabilitas* | rationability; irrationability | 177C | 7777; kept apart from *rationalis* "rational" |
+| *discrepare* | to be at variance | 178A | tier |
+| *informare* | to inform | 178A | 7777 |
+| *adjectio* | adjection | 178B | 7775 |
+| *completivus; specificus; effectivus* | completive; specific; effective | 179A / 179C | 7777 *completivus*, *differentia specifica*; 7775 *effectivus* |
+| *divisivus; divisibilis* (of a difference) | divisive; divisive | 179B | **One English for two Latin words**, by C12 7778 stint 2 (*differentia divisibilis* "divisive"): Boethius uses them as synonyms here (⟦s40⟧ *divisivae … divisibilis*), and "divisible" would say the difference is divided rather than dividing. Logged. |
+| *redundare* | to redound | 179A | |
+| *theorema* | theorem | 180A | as 0000 *theorematum* |
+| *figuraliter* | in outline | 180A | 7775 |
+| *enumeratio; partitio; divisio* | enumeration; partition; division | 180B | tier; kept apart (⟦s1⟧–⟦s2⟧ turn on *enumeratio* vs *divisio*) |
+| *propositio* | proposition | 180D | tier |
+| *integer* | entire | 181B | tier |
+| *conficere* | to make up | 181B | |
+| *pronuntiare* | to pronounce | 181A | tier |
+
+**Polarity read (own).** Every *non / neque / nec / nullus / nihil / nisi / minime / neuter / nunquam* in 0004–0006 reread against the
+English. No flip. Checked closely: 0004 ⟦p2⟧ s1, s4, s13–s16 (*minime verum*; *non dicitur … non est, sed tantum*; *Neque enim si quis …
+nominavit*), s19–s20; ⟦p3⟧ lemma (*nulla harum est, neque enim … differt*); 0005 s9 (*non nisi de una specie* "of no more than one
+species"), s12, s27, s30 (*non ut esset ita*), s33, s38, s40, s43–s44, s48, s50 (doubled negatives, literal, and the sense right as
+printed), s51; 0006 s1, s3, s9–s12, s15, s18 (*ex neutris*), s20 (*nulli unquam* "never … to any"), s22.
+
+**placitum sites:** none in 0004–0006.
+
+**Apparatus fired in 0004–0006:** 0 `[sic:]` · 0 `[var:]` · 0 `[d:]` · 0 `[cj:]` · 0 `[ed:]` · 0 `[nt:]` · 0 `[cn:]` · 0 `[fig:]`.
+
+**verify-english 7769:** fails only on the missing chunks 0007–0044 (no other line).
+
+**For the blind read:** 0004 ⟦p2⟧ ⟦s15⟧ construal of *illam esse diffinitionem … quae*; 0004 ⟦p2⟧ ⟦s1⟧ *illud esse quod* (subject-first);
+0004 ⟦s20⟧ *praedicatio perveniri*; 0005 ⟦s43⟧ *aliquando non … non possunt*; 0005 ⟦s40⟧ *potest eam non habere*; 0005 ⟦s50⟧ *ad quodcunque
+ut subjecto*; 0005 ⟦s30⟧–⟦s32⟧ the emenders' readings; 0006 ⟦s1⟧ unpunctuated *quare*.
