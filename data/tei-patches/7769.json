@@ -1,5 +1,5 @@
 {
- "note": "Corrections to the Corpus Corporum TEI for 7769 (Boethius, In Categorias Aristotelis, PL 64.159A-294C), applied by chunk-work.mjs BEFORE the transform. Stint 1 (C13a, Opus, 2026-12-20) read all 68 pages pp. 83-150 of raw/scans/pl064/pl064.pdf at the corners (every page) and in full-page view for paragraphs, foot notes, figures and Greek, and collated pp. 83-86 and p87 to 167A word by word at 300 dpi. PAGE MAP: first printing (col+7)/2 on every page, p83 = 159/160 to p150 = 293/294, no break; third copy w3 (first printing) (col+13)/2, p86-p153, no break; second printing w2 (col+9)/2 p84-p112 (159-216), cols 217/218 ABSENT from w2, then (col+7)/2 p113-p150 (219-294). PARAGRAPHS: the TEI's 250 paragraphs are the plate's (indent detector over pp. 83-150 plus visual check); none added. FOOT NOTES: none on any page (checked zero). FIGURES: five (data/plate-figures/7769.tsv). GREEK: 13 TEI foreign words read at the plate; one patch (162A). Base text = the first printing (C12 ruling), E11 where it is a non-word.",
+ "note": "Corrections to the Corpus Corporum TEI for 7769 (Boethius, In Categorias Aristotelis, PL 64.159A-294C), applied by chunk-work.mjs BEFORE the transform. Stint 1 (C13a, Opus, 2026-12-20) read all 68 pages pp. 83-150 of raw/scans/pl064/pl064.pdf at the corners (every page) and in full-page view for paragraphs, foot notes, figures and Greek, and collated pp. 83-86 and p87 to 167A word by word at 300 dpi. PAGE MAP: first printing (col+7)/2 on every page, p83 = 159/160 to p150 = 293/294, no break; third copy w3 (first printing) (col+13)/2, p86-p153, no break; second printing w2 (col+9)/2 p84-p112 (159-216), cols 217/218 ABSENT from w2, then (col+7)/2 p113-p150 (219-294). PARAGRAPHS: the TEI's 250 paragraphs are the plate's (indent detector over pp. 83-150 plus visual check); none added. FOOT NOTES: none on any page (checked zero). FIGURES: five (data/plate-figures/7769.tsv). GREEK: 13 TEI foreign words read at the plate; one patch (162A). Base text = the first printing (C12 ruling), E11 where it is a non-word. FOLD (post-stint, 2026-12-20): 41 pending TEI patches (P1-P5, P7-P25, P27-P43, incl. the P19 band-letter anchor) of src/english/7769/cruces.md §2 (P6 and P44 are figure-caption corrections in data/plate-figures/7769.tsv, not TEI; P26, the DE RELATIVIS head at 216D, is NOT patched: as a new div1 it re-chunks the work 45->46 chunks, and as an in-division head it cannot reach the heads lists or the (cont.) headings and would drop the 0019 p2 stamp; recorded in cruces instead) added here and folded into the chunks in place, stamps unchanged, no re-chunk; list sorted by column.",
  "patches": [
   {
    "col": "0159D",
@@ -26,6 +26,222 @@
    "why": "E11 (punctuation, as C12 1157B): the first printing ends the line 'nullius proprietatis est' with no point and begins 'Quare' on the next line (our p86, w3 p89); the second printing prints 'est.' (w2 p87). Two sentences run together do not construe; patched toward the construing printing."
   },
   {
+   "col": "0168D",
+   "find": "Aeorum quae dicuntur",
+   "replace": "Eorum quae dicuntur",
+   "why": "P1 E11: first printing Æorum (ours p87, w3 p90), non-word; w2 p88 Eorum. (stint 2, 0002 p5 s1 lemma)"
+  },
+  {
+   "col": "0170B",
+   "find": "fit universalia\nsubstantia",
+   "replace": "fit universalis\nsubstantia",
+   "why": "P2 All three copies print universalis (ours p88, w3 p91, w2 p89); digitization fault. (stint 2, 0003 s11)"
+  },
+  {
+   "col": "0170C",
+   "find": "Aristote is scientia",
+   "replace": "Aristotelis scientia",
+   "why": "P3 E11: first printing broken l, Aristote is (ours p88, w3 p91); w2 p89 Aristotelis. (stint 2, 0003 s17)"
+  },
+  {
+   "col": "0170D",
+   "find": "in subjecto est ut\ncolor",
+   "replace": "in subjecto est, ut\ncolor",
+   "why": "P4 Punctuation E11: first printing low mark (point or worn comma, 600 dpi), w2 p89 comma; TEI none. (stint 2, 0003 s26)"
+  },
+  {
+   "col": "0173C",
+   "find": "particulare\na cidens",
+   "replace": "particulare\naccidens",
+   "why": "P5 E11: first printing broken c (ours p90); w2 p91 accidens. (stint 2, 0003 s80)"
+  },
+  {
+   "col": "0175C",
+   "find": "alter mode altero",
+   "replace": "alterum de altero",
+   "why": "P7 E11: first printing alter m de, u missing (ours p91 600 dpi; w3 p94); w2 p92 alterum de; Boethius re-quotes Quando alterum de altero at 179C. (stint 3, 0004 p1 s1 lemma; incipit fixed too)"
+  },
+  {
+   "col": "0178D",
+   "find": "cum dicit; Quare",
+   "replace": "cum dicit: Quare",
+   "why": "P8 Both printings print a colon (ours p92, w2 p93); TEI semicolon. (stint 3, 0005 s30)"
+  },
+  {
+   "col": "0183C",
+   "find": "sed in hominibus singulis",
+   "replace": "sed in omnibus singulis",
+   "why": "P9 First printing om ibus (broken n; ours p95, w3 p98), w2 p96 omnibus; no copy prints hominibus: digitization fault. (stint 4, 0007 p2 s25)"
+  },
+  {
+   "col": "0189B",
+   "find": "et animal grammaticam dicis",
+   "replace": "et animal grammaticum dicis",
+   "why": "P10 First printing grammaticum (ours p98 600 dpi), w2 p99 grammaticum; digitization fault. (stint 5, 0009 p4 s3 lemma)"
+  },
+  {
+   "col": "0190B",
+   "find": "Aristoteles in venerit",
+   "replace": "Aristoteles invenerit",
+   "why": "P11 Word division: first printing tight (ours p98, w3 p101, ambiguous), w2 p99 invenerit; as divided it does not construe. (stint 5, 0009 p7 s10)"
+  },
+  {
+   "col": "0192D",
+   "find": "composita sub tantia sunt",
+   "replace": "composita substantia sunt",
+   "why": "P12 E11: first printing broken s, sub·tantia (ours p99 600 dpi); w2 p100 substantia. (stint 5, 0010 p2 s19)"
+  },
+  {
+   "col": "0194B",
+   "find": "animatum atque se sibile",
+   "replace": "animatum atque sensibile",
+   "why": "P13 E11: first printing broken n, se sibile (ours p100 600 dpi); w2 p101 sensibile. (stint 5, 0010 p6 s19)"
+  },
+  {
+   "col": "0194D",
+   "find": "significari In secundis",
+   "replace": "significari. In secundis",
+   "why": "P14 E11 punctuation: first printing no point, capital after (ours p100, w3 p103); w2 p101 significari. In. (stint 6, 0011 p1 s4)"
+  },
+  {
+   "col": "0196A",
+   "find": "ipsas substant as",
+   "replace": "ipsas substantias",
+   "why": "P15 E11: first printing broken i, substant'as (ours p101; w3 p104); w2 p102 substantias. (stint 6, 0011 p3 s5)"
+  },
+  {
+   "col": "0196A",
+   "find": "quatuor ve quinque",
+   "replace": "quatuor vel quinque",
+   "why": "P16 E11: first printing broken l, ve! (ours p101 600 dpi); w2 p102 vel. (stint 6, 0011 p3 s7)"
+  },
+  {
+   "col": "0196B",
+   "find": "non sunt quantum enim",
+   "replace": "non sunt, quantum enim",
+   "why": "P17 Both printings print a comma (ours p101, w2 p102); TEI none. (stint 6, 0011 p3 s10)"
+  },
+  {
+   "col": "0200A",
+   "find": "sui ipsius\nAc de substantia",
+   "replace": "sui ipsius.\nAc de substantia",
+   "why": "P18 E11 punctuation: first printing no point at line end, capital after (ours p103; w3 p106); w2 p104 sui ipsius. (stint 6, 0012 p4 s6 lemma)"
+  },
+  {
+   "col": "0202C",
+   "find": "tribus constare dimensionibus\n<pb n=\"0202B\"/>\nquam esse album",
+   "replace": "tribus constare dimensionibus\n<pb n=\"0202C\"/>\nquam esse album",
+   "why": "P19 ANCHOR (band letter): the TEI carries a second <pb n=\"0202B\"/> at 'dimensionibus | quam esse album'. Migne's gutter letter serves both columns; the first printing prints B twice on p104 (ours 600 dpi, w3 p107), which does not construe as an address sequence (A, B, B, D); the second printing (w2 p105, 600 dpi) prints C at the same line, and the TEI already reads that same printed mark as C for col. 201 ([0201C]). E11 applied to a band letter (orchestrator ruling 2026-12-20, P19 CONFIRMED). Latin and English anchor in chunk 0014 edited together at the fold. (stint 7, 0014 p2 s5)"
+  },
+  {
+   "col": "0207D",
+   "find": "futurum praesente; praesensque",
+   "replace": "futurum praesente, praesensque",
+   "why": "P20 All three copies print a comma (ours p107, w3 p110, w2 p108); TEI semicolon. (stint 7, 0016 p1 s9)"
+  },
+  {
+   "col": "0208C",
+   "find": "significationis evertitur,\nhic vero",
+   "replace": "significationis evertitur;\nhic vero",
+   "why": "P21 First printing semicolon (ours p107, w3 p110); w2 p108 comma, TEI follows w2; toward the base text. (stint 7, 0016 p1 s18)"
+  },
+  {
+   "col": "0209C",
+   "find": "album multum dicitur. non secundum",
+   "replace": "album multum dicitur, non secundum",
+   "why": "P22 Worn-mark rule (extended): first printing point with lower case after (ours p108, w3 p111), w2 p109 comma; ACCEPTED by orchestrator. (stint 7, 0016 p3 s6)"
+  },
+  {
+   "col": "0210B",
+   "find": "contrarium, in definiti\nenim",
+   "replace": "contrarium, in definitis\nenim",
+   "why": "P23 E11: first printing damaged margin, in definiti (ours p108, w3 p111); w2 p109 definitis. (stint 8, 0017 p1 s1 lemma)"
+  },
+  {
+   "col": "0210B",
+   "find": "nihil est contrarium\nut bicubito",
+   "replace": "nihil est contrarium,\nut bicubito",
+   "why": "P24 First printing low comma-shaped mark at damaged line end (ours p108, w3 p111); w2 p109 semicolon; TEI none; toward the base text. (stint 8, 0017 p1 s1 lemma)"
+  },
+  {
+   "col": "0211C",
+   "find": "E dem quoque modo",
+   "replace": "Eadem quoque modo",
+   "why": "P25 E11: first printing drops a, E dem (ours p109; w3 p112); w2 p110 Eadem. (stint 8, 0017 p2 s10)"
+  },
+  {
+   "col": "0227A",
+   "find": "argumentum in\nomnia secundum",
+   "replace": "argumentum in\nomni secundum",
+   "why": "P27 All three copies print omni (ours p117, w3 p120, w2 p117); digitization fault. (stint 9, 0022 p3 s1)"
+  },
+  {
+   "col": "0227D",
+   "find": "propria et species Relativa quoque",
+   "replace": "propria et species. Relativa quoque",
+   "why": "P28 E11 punctuation: first printing no point (ours p117, w3 p120, smeared line); w2 p117 species.Relativa. (stint 9, 0022 p3 s15)"
+  },
+  {
+   "col": "0238D",
+   "find": "minime ravabimur.",
+   "replace": "minime gravabimur.",
+   "why": "P29 E11: first printing drops g (ours p122, w3 p125); w2 p122 gravabimur. (stint 11, 0026 p3 s2)"
+  },
+  {
+   "col": "0252B",
+   "find": "animos non\ndum ad scientiam",
+   "replace": "animos\nnondum ad scientiam",
+   "why": "P30 Word division: first printing non | dum at line end, no hyphen (ours p129); w2 p129 non-|dum; as divided it does not construe. (stint 12, 0030 p3 s16)"
+  },
+  {
+   "col": "0255A",
+   "find": "rel quomodolibet alio",
+   "replace": "vel quomodolibet alio",
+   "why": "P31 E11: first printing worn line-initial v reads rel (ours p131, w3 p134 600 dpi); w2 p131 vel. (stint 12, 0031 p1 s36)"
+  },
+  {
+   "col": "0262A",
+   "find": "facere et patre in his",
+   "replace": "facere et pati in his",
+   "why": "P32 First printing pati (ours p134 600 dpi, dot worn); w2 p134 pati; digitization fault. (stint 13, 0033 p7 s2)"
+  },
+  {
+   "col": "0264B",
+   "find": "diligenter explicat\nFaciendi vero",
+   "replace": "diligenter explicat.\nFaciendi vero",
+   "why": "P33 E11 punctuation: first printing no mark at line end, capital after (ours p135, w3 p138); w2 p135 explicat. (stint 13, 0034 p6 s13)"
+  },
+  {
+   "col": "0264B",
+   "find": "agitatioque consideratur\nnecesse igitur",
+   "replace": "agitatioque consideratur;\nnecesse igitur",
+   "why": "P34 E11 punctuation: first printing no mark (ours p135, w3 p138); w2 p135 considera-|tur;necesse. (stint 13, 0034 p6 s13)"
+  },
+  {
+   "col": "0273B",
+   "find": "non sic oppoununtur",
+   "replace": "non sic opponuntur",
+   "why": "P35 All three copies print opponuntur (ours p140, w3 p143, w2 p140); digitization fault. (stint 15, 0037 p9 s1 lemma)"
+  },
+  {
+   "col": "0276D",
+   "find": "rursusqua",
+   "replace": "rursusque",
+   "why": "P37 E11: first printing rursusqua (ours p141 600 dpi); w2 p141 rursusque. (stint 15, 0039 p1 s3)"
+  },
+  {
+   "col": "0276D",
+   "find": "quod trigidum est",
+   "replace": "quod frigidum est",
+   "why": "P38 E11: first printing broken f, trigidum (ours p141 600 dpi); w2 p141 frigidum. (stint 15, 0039 p1 s3)"
+  },
+  {
+   "col": "0278A",
+   "find": "fieri negatio non potest",
+   "replace": "fieri non potest",
+   "why": "P36 All three copies print fieri non potest, no negatio (ours p142, w3 p145, w2 p142); intruded word, digitization fault. (stint 15, 0039 p3 s2)"
+  },
+  {
    "col": "0278D",
    "find": "sine complexione dicuntur <note>(ubi autem complexio",
    "replace": "sine complexione dicuntur (ubi autem complexio",
@@ -36,6 +252,36 @@
    "find": "falsitas reperitur)</note>, secundum",
    "replace": "falsitas reperitur), secundum",
    "why": "Second half of the 278D <note> removal (see previous patch): the parenthesis is running text on the plate (our p142)."
+  },
+  {
+   "col": "0282D",
+   "find": "sanitati est contrarium\nSocrates enim",
+   "replace": "sanitati est contrarium.\nSocrates enim",
+   "why": "P39 Both printings print the point (ours p144, w2 p144); TEI drops it. (stint 16, 0040 p5 s13)"
+  },
+  {
+   "col": "0282D",
+   "find": "albede",
+   "replace": "albedo",
+   "why": "P40 E11: first printing worn line-end albed[a/e] (ours p144, w3 p147); w2 p144 albedo. (stint 16, 0040 p6 s1 lemma)"
+  },
+  {
+   "col": "0283C",
+   "find": "Haec igtur",
+   "replace": "Haec igitur",
+   "why": "P41 E11: first printing igtur (ours p145 600 dpi); w2 p145 igitur. (stint 16, 0040 p9 s3)"
+  },
+  {
+   "col": "0285A",
+   "find": "proaemium",
+   "replace": "prooemium",
+   "why": "P42 Both printings print proœmium (ours p146, w2 p146); ligature misread, digitization fault. (stint 16, 0041 p5 s2 lemma)"
+  },
+  {
+   "col": "0290B",
+   "find": "locum tranferri\nnecesse",
+   "replace": "locum transferri\nnecesse",
+   "why": "P43 E11: first printing tran-|ferri (ours p148, w3 p151); w2 p148 trans-|ferri. (stint 17, 0043 p4 s2)"
   }
  ]
 }

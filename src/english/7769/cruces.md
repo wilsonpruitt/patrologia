@@ -39,6 +39,9 @@ Later stints append below under their own headings and KEEP §0–§2.
   MODIS PRIORIS; DE MODIS SIMUL; DE SPECIEBUS MOTUS; DE MODIS HABERE.
   - There is no *DE AD ALIQUID* head. The relatives are treated inside book 2 under *DE QUANTITATE*'s run, and the TEI agrees with the
     plate.
+  - ⚑ Corrected by stint 8 (P26) and recorded at the fold: there IS a *DE RELATIVIS.* head at 216D on the plate (centred, small
+    capitals, roman, as the other section heads; ours p111, w3 p114, w2 p112). The TEI carries it as an italic paragraph and the chunks
+    keep that form (0019 ⟦p2⟧ ⟦s1⟧); see "Fold (post-stint)" for why it was not converted.
 - **Paragraphs.** The TEI has 250 `<p>`. The chunker has 257 paragraphs, because the figure blocks are counted. Indents detected on the
   plate total 228, and the per-page comparison agrees within ±1.
   - Every mismatch was checked by eye (p87, 96, 118, 128, 147). Each time the plate has the TEI's break: italic lemmata and commentary
@@ -971,7 +974,7 @@ anyone should admit that the tenet and the speech are susceptible of contraries"
 | *transducere* | to carry over | 197C | |
 | *opponere* (an objection) | to object | 199B / 200C | *opponuntur* of qualities (196A) "are opposed"; *opposita* "opposites" (§0) |
 | *insistere* | to insist | 198B | |
-| *studiosus; pravus* | virtuous; depraved | 198B | |
+| *studiosus; pravus* | zealous; depraved | 198B | was "virtuous"; harmonized at the fold to the work-wide ruling (*studiosus* "zealous", RUN.md 2026-12-20), 0012 ⟦p2⟧ ⟦s1⟧ ⟦s3⟧ ⟦s6⟧ (3 sites) |
 | *candidus; candor; albus; albedo; niger; nigredo; nigrescere* | fair; fairness; white; whiteness; black; blackness; to grow black | 199A / 200A / 194D / 195A / 198B / 200A / 199A | |
 | *sanus; sanitas; aeger; aegrotus; aegritudo; languor* | healthy; health; sick; ailing; sickness; languor | 198D / 198D / 198D / 201A / 198D / 200A | |
 | *calor; frigus; calidus; frigidus; fervens; tepidus* | heat; cold; hot; cold; fervid; tepid | 196A / 196A / 196D / 198B / 197C | |
@@ -3010,3 +3013,60 @@ the gate clears when the stint files are merged into `data/plate-reads.json`.
 
 **For the blind read:** 0043 ⟦p4⟧ ⟦s3⟧ 290C *nec … nulla* POLARITY `[cj:]`; ⟦p4⟧ ⟦s3⟧ and ⟦p6⟧ ⟦s8⟧ *non omnino* "not altogether"; ⟦p6⟧ ⟦s3⟧ *a c* twice;
 ⟦p2⟧ ⟦s11⟧ *intus*; ⟦p6⟧ ⟦s4⟧ anacoluthon; ⟦p4⟧ ⟦s2⟧ *dubium non est nihil … differre*; f05 caption *aun* (P44) and *Gn*/*Cn*; 0044 ⟦p2⟧ ⟦s8⟧ *alios*.
+
+## Fold (post-stint)
+Fold pass, 2026-12-20 (standing ruling: every pending TEI patch folded after the stints, in place, stamps unchanged). No re-chunk, no
+re-run of `mark-sentences`. `data/tei-patches/7769.json` now holds **47 patches** (the 6 applied before chunking + 41 folded here),
+sorted by column; `node scripts/patch-audit.mjs 7769`: 47 patches, 0 failed, 1 warning (P19, band differs by design: the edit is the
+band letter itself). Each patch was built from the PENDING list by `scripts/patch-build.mjs` (40 reported, 40 resolved, 0 refused;
+P19 written by hand), and the Latin chunk edited at the same words. **Identity check:** `chunk-work.mjs 7769 --out` (scratch) with the
+patches, compared with the edited chunks stamp-stripped: bodies identical in all 45 chunks; the only differences are seven frontmatter
+`words:` counts, 1–2 lower in the regeneration where a split word was joined or an intruded word removed (0003 2615/2613, 0009
+1566/1565, 0010 1360/1358, 0011 1066/1065, 0017 1151/1150, 0030 932/931, 0039 1553/1552), kept to match the English twins (C11/C12
+precedent). `data/plate-notes/coverage.json` restored after each scratch run.
+
+**Folded, text (TEI patch + Latin chunk; the English already rendered the plate, unchanged):**
+- P1 168D *Eorum* (0002) · P2 170B *universalis* · P3 170C *Aristotelis* · P5 173C *accidens* (0003) · P7 175C *alterum de* (0004, body
+  AND the `incipit:` line, Latin and English frontmatter together) · P9 183C *omnibus* (0007) · P10 189B *grammaticum* · P11 190B
+  *invenerit* (0009) · P12 192D *substantia* · P13 194B *sensibile* (0010) · P15 196A *substantias* · P16 196A *vel* (0011) · P23 210B
+  *definitis* (0017, body AND `incipit:`, Latin and English) · P25 211C *Eadem* (0017) · P27 227A *omni* (0022) · P29 238D *gravabimur*
+  (0026) · P30 252B *nondum* (0030) · P31 255A *vel* (0031) · P32 262A *pati* (0033) · P35 273B *opponuntur* (0037) · P36 278A *negatio*
+  removed · P37 276D *rursusque* · P38 276D *frigidum* (0039) · P40 282D *albedo* · P41 283C *igitur* (0040) · P42 285A *prooemium*
+  (0041) · P43 290B *transferri* (0043). **27.**
+
+**Folded, punctuation (TEI patch + Latin chunk; English unchanged, it already had the mark or the stop):**
+- P4 170D comma (0003) · P8 178D colon (0005) · P14 194D point · P17 196B comma (0011) · P18 200A point (0012) · P20 207D comma · P21
+  208C semicolon · P22 209C comma (0016) · P24 210B comma (0017) · P28 227D point (0022) · P33 264B point · P34 264B semicolon (0034) ·
+  P39 282D point (0040). **13.** No stamp moved: each new stop falls inside the existing ⟦s⟧ (P14 ⟦s4⟧, P18 ⟦s6⟧, P28 ⟦s15⟧, P33/P34
+  ⟦s13⟧, P39 ⟦s13⟧), as the stints recorded.
+
+**Folded, anchor (TEI patch + Latin AND English chunk):**
+- P19 202C: the second `[0202B]` in 0014 ⟦p2⟧ ⟦s5⟧ (*dimensionibus [0202C] quam esse album* / "three dimensions [0202C] than to be
+  white") → `[0202C]`. The first `[0202B]` (⟦s3⟧) stays. 0014 `colFirst`/`colLast` unaffected. **1.**
+
+**Folded, figure captions (our plate transcription, not TEI: `data/plate-figures/7769.tsv` row + Latin `[fig:]` line together; no
+tei-patches entry):**
+- P6 f01 (0003 ⟦p2⟧ ⟦s1⟧): *non in subiecto est* → *neque in subiecto est*. English already "nor is in a subject": unchanged.
+- P44 f05 (0043 ⟦p7⟧ ⟦s1⟧): `aun [?]` (Latin `aun (?)`) → `aun`, and the tsv note's "printed upside down on ours … recorded as 'aun
+  [?]'" → italic, upright in all three copies (600 dpi), sense unknown, not guessed. English already plain "aun": unchanged. The
+  regenerated Latin `[fig:]` lines match the edited chunks. Figure ids unchanged, so preflight 6b (id present + trace) is unaffected. **2.**
+
+**NOT folded:**
+- **P26 216D *DE RELATIVIS.* head.** Tested both TEI forms against the chunker (scratch, `--out`). (a) As a new `<div1><head>`, the form
+  the TEI gives every other section head, the one that puts it in the `heads:` lists and the "(cont.)" headings: **the chunker re-cuts
+  the work, 45 → 46 chunks** (0019 becomes 216C–216D, 220 words, and every later chunk number shifts), i.e. a re-chunk and re-stamp of
+  0019–0044. (b) As a `<head>` inside the *DE QUANTITATE* division: boundaries hold, but the chunker emits it only as a body `## ` line,
+  so the `heads:` lists and the 0019–0026 "DE QUANTITATE. (cont.)" headings stay as they are, and the line would lose its ⟦p2⟧ ⟦s1⟧ stamp
+  (heads carry no id), leaving 0019 ⟦p1⟧ ⟦p3⟧. Form (a) needs a re-stamp, which the ruling's proviso excludes; form (b) does not
+  deliver the ruling's heads list or headings and still changes a stamp. **So, per the ruling: left as the italic paragraph (0019 ⟦p2⟧
+  ⟦s1⟧ *DE RELATIVIS.* / *ON RELATIVES.*), and the head is recorded here and under "Titles, bounds, layout".** The 0019–0026 headings
+  still read "DE QUANTITATE. (cont.)" / "ON QUANTITY. (cont.)"; they change only if the work is ever re-chunked, at which point the
+  div1 patch above is the one to file. **1.**
+
+**Reconciliation edit (ruling: *studiosus* "zealous" work-wide):** 0012 ⟦p2⟧ had three "virtuous" for *studiosa/studiosus/studiosum*
+(⟦s1⟧ "depraved and virtuous", ⟦s3⟧ "depraved and virtuous", ⟦s6⟧ "virtuous from depraved"), not one: all three → "zealous". Stint-6
+glossary row updated. Grep of the whole English: no other "virtuous"; every other *studios-* site (0026 ⟦p1⟧ ⟦s9⟧, 0030 ⟦p4⟧ ×2, 0035
+×4, 0038 ×2) already "zealous".
+
+**Gates after the fold:** `verify-english 7769`: OK, 45 chunks. `plate-gate 7769`: FAILED on 0255A 0031 `[sic: *quaerunque*]` only
+(0 recorded plate reads: the stint plate-read files are not merged yet; the merge clears it).
