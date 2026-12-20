@@ -1,0 +1,61 @@
+{
+ "_note": "Stint-scoped plate-read record, C13m (stint 13) for 7769, 2026-12-20. MERGE INTO data/plate-reads.json under works.7769. Chunks 0032-0034 (256C lemma 'Suscipit autem qualitas'-264B '...de habendi aequivocatione tractasse.'). Every page collated word by word against src/latin/7769/0032-0034 at 300 dpi (600 dpi at 259A, 262A, 263C, 264B on ours; 259D, 262A, 264B on w2); corners read; candidates checked on w2 ((col+7)/2: p131 = 255/256 ... p135 = 263/264) and w3 ((col+13)/2: p138 = 263/264). p131 is the part owed by stint 12. p135 is split: the rest of col. 264 from DE OPPOSITIS owed to stint 14.",
+ "7769": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf (first printing); PDF page = (column + 7)/2",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing), (column + 7)/2 (p131 = 255/256 ... p135 = 263/264); third copy raw/scans/pl064-w3/pl64-w3.pdf (first printing), (column + 13)/2 (p134 = 255/256 ... p138 = 263/264)",
+  "reads": [
+   {
+    "page": "p131",
+    "from": "0256C",
+    "to": "0256D",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "255 / 256 (ours; w2 p131 255/256; w3 p134 255/256)",
+    "found": "Running head AN. MANL. SEV. BOETII. The part owed by stint 12: col. 256 from the lemma 'Suscipit autem qualitas magis et minus...' (256C, italic, own paragraph) to the foot, collated word by word against chunk 0032 p1 and p2 s1-s5 ('...comparata intentione crescit,'). TEI agrees throughout (lemma 'affectibus :' colon; specks 'qualitatis .exclusit', 'alterum. altero' with nothing in the TEI). Band D beside 'in-|dubitanter' (TEI [0256D] after 'indubitanter', within the line). Foot under col. 256 viewed whole: no foot notes. No Greek; no figure."
+   },
+   {
+    "page": "p132",
+    "from": "0257A",
+    "to": "0258D",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "257 / 258 (ours; w2 p132 257/258)",
+    "found": "Running head IN CATEGORIAS ARISTOTELIS LIB. III. Collated word by word: chunk 0032 p2 s5 'et relaxatione minuitur' to p6 s6 '...Quodnam' (258D). TEI agrees throughout. 257A 'comparationem: Dicitur' colon; 258A 'diffinitur : Circulus' and 'talis est : Quadratum' colons; 'ipsam est,. omnes', 'quadratum,; neque', 'est,; suscipiunt' specks over commas (TEI commas). 258B 'quam quatuor lineae aequae sibi quidem non sunt' printed so (crux). 258D 'qualitates aequae' (adjective) printed so. Band letters agree with the TEI. Both feet viewed whole: no foot notes. No Greek; no figure."
+   },
+   {
+    "page": "p133",
+    "from": "0259A",
+    "to": "0260D",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "259 / 260 (ours; w2 p133 259/260)",
+    "found": "Running head AN. MANL. SEV. BOETII. Collated word by word: chunk 0032 p6 s6 'igitur qualitatis proprium' to p9 (end of 0032, 259D) and chunk 0033 p1 s1-p3 s2 '...nisi a singulatim' (260D). TEI agrees throughout. 259A 'quale est. Nam' a filled point at 600 dpi (TEI point). Greek 259D ἐπιχείρημα: ours filled; w2 p133 at 600 dpi smooth breathing and acute on -ει-; TEI agrees. Band letters agree with the TEI (260D beside the lemma line 'Dicimur autem...'; TEI [0260D] after 'Haec enim' at the next line head). Both feet viewed whole: no foot notes. No figure."
+   },
+   {
+    "page": "p134",
+    "from": "0261A",
+    "to": "0262D",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "261 / 262 (ours; w2 p134 261/262)",
+    "found": "Running head IN CATEGORIAS ARISTOTELIS LIB. III. Collated word by word: chunk 0033 p3 s2 'scientia sciens' to the end of 0033 (262B lemma '...sufficiant quae dicta sunt.'), the DE FACERE ET PATI head, and chunk 0034 from the DE SITU ET POSITIONE head (262C) to p3 s3 '...comi-' (262D). 262A 'de | facere et pati in his libris': ours at 600 dpi prints 'pati' (the i's dot worn), w2 p134 at 600 dpi 'pati' clean; TEI 'patre': digitization fault, PENDING patch P32. Greek 262A Περὶ γενέσεος καὶ φθορᾶς (first printing γενέσεος, w2 γενέσεως: press variant already logged by stint 1) and Μετὰ τὰ φυσικὰ (w2 grave accents); TEI agrees with the first printing. Band letters agree with the TEI. Both feet viewed whole: no foot notes. No figure."
+   },
+   {
+    "page": "p135",
+    "from": "0263A",
+    "to": "0264B",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "263 / 264 (ours; w2 p135 263/264; w3 p138 263/264)",
+    "found": "Running head AN. MANL. SEV. BOETII. SPLIT PAGE. Collated word by word: chunk 0034 p3 s3 'tatur. Non est autem' (263A) through DE HABERE, the full-width LIBER QUARTUS head with rules, the left column (263B-263D) and the right column 264B to '...de habendi aequivocatione tractasse.' above the DE OPPOSITIS head. Anchor descent 264A -> 263B at the book head is plate order (stint 1): the top band holds 263A/264A, the head spans both columns, the gutter B serves 263B and 264B. 264B 'quod nunc diligenter explicat | Faciendi' and 'agitatioque consideratur | necesse igitur': no mark at either line end in the first printing (ours at 600 dpi; w3 p138 the same); w2 p135 prints 'explicat.' and 'considera-|tur;' (600 dpi); TEI nothing: two sentences run together do not construe, E11, PENDING patches P33, P34. Press variant 264B: w2 'fuit motu dicere', first printing 'fuit de motu dicere' (TEI follows the first printing). 263C 'non putat. Cujus' a filled point at 600 dpi (TEI point). Foot viewed whole (thumbnail and left column at 300 dpi): no foot notes. No Greek; no figure. OWED to stint 14 (chunk 0035): p135 col. 264 from the DE OPPOSITIS head (264B) to the foot."
+   }
+  ]
+ }
+}
