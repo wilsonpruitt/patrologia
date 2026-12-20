@@ -1,0 +1,81 @@
+{
+ "_note": "Stint-scoped plate-read record, C13k (stint 11) for 7769, 2026-12-20. MERGE INTO data/plate-reads.json under works.7769. Chunks 0026-0028 (238B 'In capite, inquit, et in manu'-247A '...non quod ipsa extrinsecus aliquid patiantur.'). Every page collated word by word against src/latin/7769/0026-0028 at 300 dpi (600 dpi at 236A on both printings, 238D 'minime ravabimur', 239D 'qualitate,', 241D 'perma-|neat . ille', 243C 'genus, non', 244B lemma); corners read in all copies used; candidates checked on w2 ((col+7)/2: p121 = 235/236, p122 = 237/238 ... p127 = 247/248) and w3 ((col+13)/2: p125 = 237/238, p126 = 239/240, p127 = 241/242, p128 = 243/244, p129 = 245/246, p130 = 247/248). p122 is the part owed by stint 10 (col. 238 from 238B to the end of Book II, and the foot). p127 is split: col. 247 to 247A 'patiantur.' collated here; the rest of p127 owed to stint 12 (chunk 0029). Also the owed 600-dpi check of 236A (p121, col. 236 top line) on w2 and ours, recorded on the p121 entry below as a read (not a re-collation).",
+ "7769": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf (first printing); PDF page = (column + 7)/2",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing), (column + 7)/2 (p121 = 235/236 ... p127 = 247/248); third copy raw/scans/pl064-w3/pl64-w3.pdf (first printing), (column + 13)/2 (p125 = 237/238 ... p130 = 247/248)",
+  "reads": [
+   {
+    "page": "p121",
+    "from": "0236A",
+    "to": "0236A",
+    "depth": "read",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "236 (ours worn '?36'; w2 p121 '236')",
+    "found": "Owed check from stint 10, one line at 600 dpi on both printings: the head line of col. 236 (chunk 0025 p1 s14). First printing (ours) 'naturam, medietas vero secundum quaternarii rela-|tionem'; second printing (w2) 'naturam,medietas vero secundum quaternarius rela-|tionem'. CONFIRMED press variant. w2's nominative does not construe after 'secundum'; the first printing (base text) construes and the TEI follows it. Crux only, no patch."
+   },
+   {
+    "page": "p122",
+    "from": "0238B",
+    "to": "0238D",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "237 / 238 (ours; w2 p122 237/238; w3 p125 237/238)",
+    "found": "Running head IN CATEGORIAS ARISTOTELIS LIB. II. The part owed by stint 10: col. 238 from 'In capite, inquit, et in manu' (238B) to the end of LIBER II, collated word by word against chunk 0026 p1 s1-p3 s2 (lemma 'Fortasse difficile est...' 238D, italic, own paragraph). 238D 'ponere minime ravabimur.': the first printing prints 'ravabimur' with a gap before it (ours and w3 p125, the same), a non-word; w2 p122 prints 'gravabimur'; TEI 'ravabimur'. E11: PENDING patch P29 toward w2. Broken sorts and specks the TEI reads rightly: 'dlci' (dici), 'hujusm·di' (hujusmodi), a speck in 'diffinite´sciturus'; 'inaliis' set tight (TEI 'in aliis'). Band letters (238 C at 'cujus sint', D at 'ita rem ipsam') agree with the TEI. Foot viewed whole: no foot notes (specks only). No Greek; no figure."
+   },
+   {
+    "page": "p123",
+    "from": "0239",
+    "to": "0240D",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "239 / 240 (ours '239' with the 3 filled / '240'; w2 p123 239/240; w3 p126 239/240)",
+    "found": "Running head AN. MANL. SEV. BOETII. Full-width head LIBER TERTIUS. over both columns at the top of the page (no title block, no descent: 239 follows 238), a rule, then col. 239 'Consueta in principio quaestio est...' (A in the gutter at its first line) and the centred head DE QUALITATE. at the top of col. 240, then the lemma 'Qualitatem autem dico...' (italic, own paragraph). Collated word by word: chunk 0026 p5 s1-s18 and chunk 0027 p2-p4 s3 ('...vel ab aliquo hujusmodi. Si-'). 239D 'incipiendum est de qualitate,' closes the paragraph and Book III's prologue with a COMMA-shaped mark in the first printing (ours at 600 dpi and w3 p126, the same); w2 p123 prints a full stop and the TEI has the stop: E11 by the 181D ruling (a paragraph cannot close on a comma), TEI kept, crux only. 240C 'absurda calumnia est , rebus': a comma with a speck (TEI comma). Broken sorts the TEI reads rightly: 'propric' (proprie). Band letters: 239 A at 'Consueta', B at 'vel frigidum', C at 'dicitur. Res enim', D at 'superius in aliis'; 240 A at the head, B at 'sit. Nam sic', C at 'nitio est', D at 'naturam rei': all agree with the TEI. (w2 prints B, not A, beside the first line of col. 239 and its letters sit at different lines: second-printing setting, not ours.) Foot viewed whole: no foot notes. No Greek; no figure."
+   },
+   {
+    "page": "p124",
+    "from": "0241A",
+    "to": "0242D",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "241 / 242 (ours; w2 p124 241/242; w3 p127 241/242)",
+    "found": "Running head IN CATEGORIAS ARISTOTELIS LIB. III. Collated word by word: chunk 0027 p4 s3 'Similiter autem et virtus' (lemma continued, italic) to p6 (lemma 'Manifestum est autem quoniam haec volunt habitudines nominari...' 242D, italic, own paragraph) and p7 s1 'Habitus esse qualitates difficile mobiles et diutur-'. Worn-mark rule: 241D 'si in pictura hic quidem perma-|neat . ille vero' (0027 p5 s17): a point with a space before and lower case after in the first printing (ours at 600 dpi); w2 p124 prints a comma; TEI comma; the English follows it. 241D 'Habitus namque dispositio idem est' printed without a conjunction (both printings, TEI the same): crux. 242B 'tres interiores similes habere angulos' (both printings): crux. Broken sort the TEI reads rightly: 'ēt' (et). Band letters (241 A-D, 242 A-D) agree with the TEI (w2 prints B beside 241D: second-printing setting). Foot viewed whole: no foot notes. No Greek; no figure."
+   },
+   {
+    "page": "p125",
+    "from": "0243A",
+    "to": "0244D",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "243 / 244 (ours; w2 p125 243/244; w3 p128 243/244)",
+    "found": "Running head AN. MANL. SEV. BOETII. Collated word by word: chunk 0027 p7 s1 '-nissime permanentes' to the end of 0027 (lemma 'Sunt autem habitus etiam dispositiones...' 243B, italic, own paragraph; the gutter B stands at its first line = TEI [0243B]) and chunk 0028 p1 s1 to p3 s6 '...speciesque specialissimas sunt, communi' (lemma 'Aliud vero genus qualitatis est...' 244A-B, italic, own paragraph). 243B 'ab aliquo immuta-|biliter vel difficile immutabiliter habeatur': the first printing clean (ours, w3 p128); w2 p125 'immu:tabilitur' (broken sort, worn ending, but the 'im-' plain); TEI 'immutabiliter'. The doubled negative is Migne's in both printings: POLARITY [cj:] at 0028 p1 s4 (the work's own 'difficile mutabilis / mobilis', 0027 p4-p7). 243C 'Ubi autem sit genus, non' is a comma at 600 dpi (TEI comma). Col. 244 is heavily spotted in the italic lemma (specks above many letters): read through; 244B lemma 'quiá' (a speck over the a; w2 p125 'quia'; TEI 'quia'); 244B 'pati , ut' a comma (TEI comma); 243C 'necessari›o' a speck (TEI 'necessario'). From 'Sensus quidem' w2 is a different setting (line breaks diverge); Band letters (243 A-D; 244 A-D) agree with the TEI. Foot viewed whole: no foot notes. No Greek; no figure."
+   },
+   {
+    "page": "p126",
+    "from": "0245A",
+    "to": "0246D",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "245 / 246 (ours; w2 p126 245/246; w3 p129 245/246)",
+    "found": "Running head IN CATEGORIAS ARISTOTELIS LIB. III. Collated word by word: chunk 0028 p3 s6 'posse generis et speciei nomine nuncupari' to p7 s5 '...aliquam in nobis effi-' (lemmata 'Tertia vero species qualitatis est passibiles qualitates...' 245D, 'Passibiles vero qualitates dicuntur...' 246B-C, italic, own paragraphs). Ours carries a doubled impression over the middle of col. 245 (245B 'minentur. Sed si qua tamen' to 245C 'praedicare. Alia vero est qualitas ... vocamus'); every word legible through it and agreeing with w2 p126. 246A 'Quod si secundum qualitatis quales vocamur' printed so in both printings (w2 p126 the same): crux. Press variant, lemma 245D: w2 'Amplius, et calor: et frigus', first printing 'Amplius et calor, et frigus' (TEI follows the first printing). 'illax' a broken sort (TEI reads rightly). Band letters (245 A-D, 246 A-D) agree with the TEI. Foot viewed whole: no foot notes (one speck). No Greek; no figure."
+   },
+   {
+    "page": "p127",
+    "from": "0247A",
+    "to": "0247A",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "247 / 248 (ours; w2 p127 247/248; w3 p130 247/248)",
+    "found": "Running head AN. MANL. SEV. BOETII. SPLIT PAGE. Collated word by word here: col. 247 lines 1-2 only, 'ciant passionem, non quod ipsa extrinsecus aliquid patiantur.' (the end of chunk 0028). TEI agrees. OWED to stint 12 (chunk 0029): col. 247 from the lemma 'Albedo autem et nigredo et alii colores...' (247A) to the foot, all of col. 248, and p127's foot."
+   }
+  ]
+ }
+}
