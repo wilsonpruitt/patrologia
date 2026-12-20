@@ -1,0 +1,61 @@
+{
+ "_note": "Stint-scoped plate-read record, C13f (stint 6) for 7769, 2026-12-20. MERGE INTO data/plate-reads.json under works.7769. Chunks 0011-0013 (194C 'Postquam superius geminas'-201B 'ordinemque contexam.'). Every page collated word by word against src/latin/7769/0011-0013 at 300 dpi (600 dpi at 194D 'significari In', 196A 'quatuor ve!', 196B 'non sunt,quantum'); corners read in all three copies; candidates checked on w2 (pp. 101-105, (col+9)/2: p101 = 193/194, p102 = 195/196, p103 = 197/198, p104 = 199/200, p105 = 201/202) and w3 (pp. 103-107, (col+13)/2: p103 = 193/194 ... p107 = 201/202). Each page one full entry; p100 is the part owed by stint 5 (below the 194C lemma); p104 is split: the top band (201A, 202A), the LIBER SECUNDUS head and the prologue 201B 'Et si nos curae...contexam.' are collated here; DE QUANTITATE and everything below it (201C-D, 202B-D) is owed to stint 7 (chunk 0014).",
+ "7769": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf (first printing); PDF page = (column + 7)/2",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing), (column + 9)/2 here (p101 = 193/194 ... p105 = 201/202); third copy raw/scans/pl064-w3/pl64-w3.pdf (first printing), (column + 13)/2 (p103 = 193/194 ... p107 = 201/202)",
+  "reads": [
+   {
+    "page": "p100",
+    "from": "0194C",
+    "to": "0194D",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "193 / 194",
+    "found": "Running head IN CATEGORIAS ARISTOTELIS LIB. I. Col. 194 collated word by word from the paragraph 'Postquam superius geminas dixit substantiae consequentias...' below the 194C lemma (owed by stint 5) to the foot of the column ('...qualis enim substantia sit demonstratur, cum dicitur'; chunk 0011 p1 s1-s5). 194D 'verum est hoc aliquid a substantiis significari In secundis vero': no point after 'significari' in the first printing (ours 600 dpi, w3 p103), capital after; w2 p101 'significari. In secundis'. TEI has no point: PENDING patch P14 (E11, as 166D). 'con-|sequen ias' (broken t; TEI consequentias). Otherwise the TEI agrees. Foot of the page viewed whole: no foot notes. No Greek; no figure."
+   },
+   {
+    "page": "p101",
+    "from": "0195A",
+    "to": "0196D",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "195 / 196",
+    "found": "Running head AN. MANL. SEV. BOETII. Collated word by word (chunk 0011 p1 s5 'homo. Qualitas autem' to p4 s3 '...non enim homo'). 196A 'ipsas substant as' (first printing broken i, 'substant'as'; ours and w3), w2 p102 'substantias': TEI 'substant as' = PENDING patch P15 (E11). 196A 'quatuor ve! quinque' (first printing broken l, ours 600 dpi), w2 p102 'quatuor vel quinque': TEI 've' = PENDING patch P16 (E11). 196B 'quantitates non sunt,quantum enim' (comma in the first printing, ours 600 dpi, and w2 p102 'non sunt,quantum'): TEI lacks the comma = PENDING patch P17 (plate read). 195B 'Qualitas.vero' and 196C 'quantitatibus.consideratur' specks mid-sentence (w2 nothing; TEI nothing). Lemma 195D and 196D agree. No foot notes; no Greek; no figure."
+   },
+   {
+    "page": "p102",
+    "from": "0197A",
+    "to": "0198D",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "197 / 198",
+    "found": "Running head IN CATEGORIAS ARISTOTELIS LIB. I. Collated word by word (chunk 0011 p4 s3 'magis nunc homo' to chunk 0012 p3 s3 '...declaratum est substantiam posse'). TEI agrees throughout. 197D 'duplus est quaternarius : ad binarium' (colon printed, both printings; TEI colon, kept). 198C lemma 'tamen modo differt . nam ea quae' and 198D 'autem falsa fit . similiter' print low points with a space before and lower case after (first printing); w2 p103 commas at both; TEI commas: worn-mark rule, crux only. 198D lemma 'Quapropter quo admodum saltem' two words in both printings (w2 p103 'quo admodum'): kept as printed, crux. 198D lemma 'si quis recipiat placitum et orationem' = the work's only placitum site, read in both printings. No foot notes; no Greek; no figure."
+   },
+   {
+    "page": "p103",
+    "from": "0199A",
+    "to": "0200D",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "199 / 200",
+    "found": "Running head AN. MANL. SEV. BOETII. Collated word by word (chunk 0012 p3 s3 'contraria suscipere' to chunk 0013 p1 s15 '...sed etiam substan-'). 200A lemma 'cum permutatione sui ipsius Ac de substantia': no point after 'ipsius' in the first printing (ours, w3 p106), capital after; w2 p104 'sui ipsius. Ac de substantia'. TEI has no point: PENDING patch P18 (E11, as 166D). Broken sorts only otherwise ('sus ipere', 'nul is', 'subs'an ia', 'sanus fi ,', 'cipi ns'); w2 p104 lemma 'verum;' (semicolon) vs ours 'verum,' (comma, TEI follows ours). TEI agrees. No foot notes; no Greek; no figure."
+   },
+   {
+    "page": "p104",
+    "from": "0201A",
+    "to": "0201B",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "201 / 202 (ours worn '20+'; w2 p105 and w3 p107 201/202)",
+    "found": "Running head IN CATEGORIAS ARISTOTELIS LIB. II. Collated word by word: the top band of both columns above the rule (201A 'tiales igni et aquae qualitates...uno quod' and 202A 'de pluribus praedicentur...inchoabitur quantitatis.', chunk 0013 p1 s15-s20), the full-width head LIBER SECUNDUS, and the left column below it from 'Et si nos curae officii consularis' to '...ordinemque contexam.' (201B, chunk 0013 p3). TEI agrees ('susceptibilis et frigoris': a speck over the e on ours). Anchor order 0202A then 0201(B) under the head = plate order (stint 1). The DE QUANTITATE head, its lemma and all of col. 202 below the head NOT collated: owed to stint 7 (chunk 0014). Foot viewed whole: signature PATROL. LXIV. 7; no foot notes. No Greek; no figure."
+   }
+  ]
+ }
+}

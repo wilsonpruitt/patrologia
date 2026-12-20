@@ -163,6 +163,11 @@ Tarentine, *Epirotes* the Epirote. Book titles are in italic: *Topics*, *Physics
   - Here *placitum* stands beside *oratio* as a thing receptive of contraries. The previous sentence ends *opinione*, so the sense is
     probably "opinion / tenet" (Aristotle's δόξα), not "pleasure".
   - **The stint that translates 0012 decides, and states the reason.** Stint 1 leans "what is held (*placitum*)".
+  - **DECIDED (stint 6): "the tenet"**, by sense, not "pleasure". Reason, in brief: the lemma pairs speech with *opinio* every other time
+    (s4 *orationem et opinionem*, s8 *Oratio autem et opinio*), so *placitum* here is the second of the same two things, what is held; "if
+    anyone should admit that pleasure and speech are susceptible of contraries" says nothing. "Tenet" (what one holds) is used, not
+    "opinion", so that the reader can see a different Latin word from *opinio* "opinion" three sentences earlier. Read at the plate in
+    both printings (ours p102, w2 p103): *placitum*. Not a legal sense. Full entry under Stint 6.
 
 ## §1. CONVENTIONS
 
@@ -237,6 +242,20 @@ From stint 5 (chunks 0009–0010; the English already renders the plate at each)
   s, *sub·tantia* (ours p99 at 600 dpi); w2 p100 prints *substantia*. E11.
 - **P13. 194B** (0010 ⟦p6⟧ ⟦s19⟧) `animatum atque se sibile` → `animatum atque sensibile`. The first printing has a broken n, *se sibile*
   (ours p100 at 600 dpi); w2 p101 prints *sensibile*. E11.
+
+From stint 6 (chunks 0011–0013; the English already renders the plate at each):
+- **P14. 194D** (0011 ⟦p1⟧ ⟦s4⟧) `significari In secundis` → `significari. In secundis`. The first printing has no point and a capital after
+  (ours p100 at 600 dpi; w3 p103); w2 p101 prints *significari. In*. Two sentences run together do not construe: E11 (punctuation, as 166D).
+  The stamper left both inside ⟦s4⟧; the English keeps the anchor and has the stop.
+- **P15. 196A** (0011 ⟦p3⟧ ⟦s5⟧) `ipsas substant as` → `ipsas substantias`. The first printing has a broken i, *substant'as* (ours p101; w3
+  p104); w2 p102 prints *substantias*. E11.
+- **P16. 196A** (0011 ⟦p3⟧ ⟦s7⟧) `quatuor ve quinque` → `quatuor vel quinque`. The first printing has a broken l, *ve!* (ours p101 at 600
+  dpi); w2 p102 prints *vel*. E11 (the same pair prints *quatuor vel quinque* in the next clause).
+- **P17. 196B** (0011 ⟦p3⟧ ⟦s10⟧) `non sunt quantum enim` → `non sunt, quantum enim`. Both printings print a comma (ours p101 at 600 dpi,
+  w2 p102 *non sunt,quantum*); the TEI has none. Punctuation, plate read.
+- **P18. 200A** (0012 ⟦p4⟧ ⟦s6⟧, lemma) `sui ipsius\nAc de substantia` → `sui ipsius.\nAc de substantia`. The first printing has no point at the
+  line end and a capital after (ours p103; w3 p106); w2 p104 prints *sui ipsius.* E11 (punctuation, as 166D and P14). Both sentences stay
+  inside ⟦s6⟧; the English has the stop.
 
 ## Stint 1 (chunks 0000–0001; 159A–167A; 3,248 Latin words)
 
@@ -736,3 +755,148 @@ s2; ⟦p7⟧ s3–s4.
 **For the blind read:** 0010 ⟦p2⟧ ⟦s7⟧ / ⟦s8⟧ / ⟦s12⟧ bare counterfactuals (polarity-adjacent); 0010 ⟦p4⟧ ⟦s4⟧ *partes accidentium*;
 0010 ⟦p6⟧ ⟦s12⟧ *cum sit gressibilis differentia*; 0009 ⟦p1⟧ ⟦s6⟧ anacoluthon; 0009 ⟦p3⟧ ⟦s3⟧ *interrogatus*; 0009 ⟦p7⟧ ⟦s9⟧ *consequentia*
 "consequents"; 0010 ⟦p2⟧ ⟦s13⟧ *An magis* as a statement; 0010 ⟦p4⟧ ⟦s2⟧ subject-first; 0010 ⟦p6⟧ ⟦s18⟧ subject of *dixit*.
+
+## Stint 6 (chunks 0011–0013; 194C *Postquam superius*–201B; 3,160 Latin words)
+
+**Read first:** the C13 brief and every file it names (tier brief, C8–C10, C1, C12 briefs, C12 RUN.md rulings, `translation-style.md`
+register, plate and pattern sections, the runbook's 1a–4b), `translate/boethius-c13/RUN.md`, §0–§2 and stints 1–5 above, and 0009–0010 as
+the style anchor.
+
+**Collation.** Every page collated word by word at 300 dpi (600 dpi at 194D, 196A, 196B), corners first:
+- **p100** (193/194) col. 194 from the paragraph *Postquam superius geminas dixit…* below the 194C lemma (owed by stint 5) to the foot;
+  **p101** (195/196); **p102** (197/198); **p103** (199/200); **p104** (201/202) the top band of both columns (201A, 202A), the full-width
+  *LIBER SECUNDUS* head and the prologue in the left column below it, 201B *Et si nos curae…ordinemque contexam.*
+- Corners in all three copies: ours (col+7)/2 holds (p100–p104; p104's right corner worn "20+"). w2 (col+9)/2 holds: p101 = 193/194 …
+  p105 = 201/202. w3 (col+13)/2 holds: p103 = 193/194 … p107 = 201/202. Candidates checked on both.
+- **Foot notes: a checked zero** on all five pages (no number, asterisk or letter; each foot viewed whole; p104 carries the signature
+  PATROL. LXIV. 7). No Greek; no figure.
+- Plate reads: `data/briefs/7769-PLATE-READS-f.json`, one `"depth": "full"` entry per page (5).
+- **Owed to stint 7: p104 below the prologue** (the *DE QUANTITATE* head at the foot of 201B, its lemma *Quantitatis autem…*, the rest of
+  col. 201 and all of col. 202 below the head): chunk 0014. ⚑ **Heads-up for stint 7:** 0014's Latin carries **two `[0202B]` anchors**
+  (*aliquam accipit [0202B] qualitatem* and *tribus constare dimensionibus [0202B] quam esse album*). The plate (ours p104) prints a B in
+  the gutter at the first line below the head, between the columns, and a second B at col. 202 *sionibus quam esse album*, then D at
+  *sumit intentionem*; I saw no C in col. 202. Not collated by me (not my range): stint 7 settles it at the plate (patch or crux).
+
+The TEI matches the plate except P14–P18 (§2). Kept as printed, no marker:
+- **Worn-mark rule** (RUN.md): 198C lemma *tamen modo differt . nam ea quae* (0012 ⟦p2⟧ ⟦s6⟧) and 198D lemma *autem falsa fit . similiter*
+  (⟦s8⟧): low points with a space before and lower case after in the first printing; w2 p103 prints a comma at each and the TEI has
+  commas. Read as worn commas; the English follows the TEI.
+- 197D *aequaliter enim duplus est quaternarius : ad binarium* (0012 ⟦p1⟧ ⟦s10⟧): the colon is printed in both printings; kept (Pattern 8),
+  "the quaternary: to the binary".
+- 197A *qua propter* (0011 ⟦p4⟧ ⟦s3⟧, lemma, two words, both printings): construes as *quapropter*, "wherefore".
+- 0011 ⟦p2⟧ ⟦s1⟧ (lemma) *primae enim substantiae quid erit contrarium, ut alicui homini vel alicui animali, nihil enim est contrarium*: no
+  question mark in either printing (commas). Pattern 8: none supplied; "for what will be contrary to first substance, as to some man or to
+  some animal, for nothing is contrary," reads as printed.
+- Specks mid-sentence (195B *Qualitas.vero*, 196C *quantitatibus.consideratur*, 201A *èt*): nothing in w2 or the TEI; ignored.
+
+**Markers: none.** 0 `[sic:]` · 0 `[var:]` · 0 `[d:]` · 0 `[cj:]` · 0 `[ed:]` · 0 `[nt:]` · 0 `[cn:]` · 0 `[fig:]`.
+
+***placitum* (198D, 0012 ⟦p2⟧ ⟦s9⟧, lemma): "the tenet".** *si quis recipiat placitum et orationem susceptibilia esse contrariorum*, "if
+anyone should admit that the tenet and the speech are susceptible of contraries". Rendered by sense, not "at / according to pleasure":
+- the lemma treats two things throughout, speech and *opinio* (⟦s4⟧ *orationem et opinionem*, ⟦s8⟧ *Oratio autem et opinio*), and
+  Boethius's exposition picks them up as *oratio et opinio* (⟦p3⟧ ⟦s7⟧, ⟦s14⟧; ⟦p4⟧). *placitum* is the lemma's word for the second of
+  the pair: what is held. "Pleasure" makes the clause say nothing;
+- "tenet" and not "opinion", so that the English shows a different Latin word from *opinio* (glossary "opinion") three sentences earlier.
+  Not a legal sense. The only site in the work.
+
+**Sense, as printed** (crux only):
+- **0012 ⟦p2⟧ ⟦s9⟧** (lemma) *Quapropter quo admodum saltem substantiae proprium est, eo quod secundum mutationem suam captabilis est
+  contrariorum*: *quo admodum* is two words in both printings (ours p102, w2 p103). Construed with *eo quod* as a correlative ("that
+  whereby … is this, that"): "Wherefore that whereby, at least, it is quite proper to substance is this, that according to its own change
+  it is apt to take contraries". *admodum* "quite". A run-together *quodammodo* ("in a certain way") is a possible reading; not adopted,
+  since the printed words construe and the English does not mislead. **For the blind read.**
+- **0012 ⟦p1⟧ ⟦s5⟧** *quaelibet illa substantia non dicitur magis et minus substantia*: the clause says "is not said more and less
+  substance", and the next clause says Aristotle does *not* deny that man is more and less substance (*non dicit quoniam homo non est magis
+  et minus substantia*). Both printings agree. Boethius's own point (⟦s6⟧) is "not more or less *man*"; *substantia* here seems to mean
+  "this substance, as what it is". Rendered literally; no marker (no negation is at fault, and ⟦s6⟧ states the point at once).
+  **Polarity-adjacent; for the blind read.**
+- **0011 ⟦p1⟧ ⟦s1⟧** *et eas a maximae proprio substantiae separavit*: *maximae* agrees with *substantiae*: "from what is proper to the
+  greatest substance" (§0 stint 4: *maximae substantiae* "greatest substances"). Not adjusted to "what is most of all proper".
+- **0011 ⟦p1⟧ ⟦s7⟧** *talem scilicet quae individuis nominetur*: dative, "such, namely, as is named for individuals".
+- **0011 ⟦p1⟧ ⟦s12⟧** *Qualem ergo substantiam monstrant secundae substantiae*: "a substance of a certain quality" (as 0010 ⟦p7⟧ *qualem quamdam
+  substantiam*).
+- **0011 ⟦p3⟧ ⟦s10⟧** *multae paucis* (feminine, agreeing with nothing; both printings): Pattern 9, "many to few".
+- **0011 ⟦p4⟧ ⟦s1⟧** (lemma) *non quod substantia a substantia non sit magis et minus substantia*: *a* with the comparative is "than"
+  (also 0012 ⟦p1⟧ ⟦s1⟧–⟦s3⟧ *magis … ab alia substantia*, *ab homine*, *ab animali*).
+- **0012 ⟦p1⟧ ⟦s8⟧** *fit enim aliquoties bono melius et deterius, et calido ferventius et tepidius*: dative of reference, "for at times
+  good becomes better and worse, and hot more fervid and more tepid".
+- **0012 ⟦p1⟧ ⟦s7⟧** *conferatur … comparatus*: "brought together with … compared to", kept apart.
+- **0012 ⟦p3⟧ ⟦s7⟧** the long *Si quis autem opponat …* period: protasis, the objector's case, a colon, then *videtur …*; kept as one
+  sentence with the printed colons. Example propositions (*Cicero sedet*) unquoted (§1.3).
+- **0012 ⟦p3⟧ ⟦s15⟧** *Ipse rursus adjecit.* closes with a full stop on the plate, not a colon: kept, "He himself has added again."
+- **0013 ⟦p1⟧ ⟦s1⟧** *hoc est circa hoc esse opinionem vel orationem*: "that is, that the opinion or speech is about this".
+- **0013 ⟦p1⟧ ⟦s4⟧** *nec quidquam in eis fit, atque evenit contrarium*: the *nec* is taken to govern both members ("nor does anything come
+  about in them and a contrary befall them"); "and a contrary befalls" would assert what the sentence denies. **Polarity-adjacent; for the
+  blind read.**
+- **0013 ⟦p1⟧ ⟦s8⟧** *Sed si quis forsitan dicat cur … siccitatem.*: a protasis with no apodosis, printed as a sentence; kept as a fragment
+  (cf. 0008 ⟦p5⟧ ⟦s11⟧).
+- **0013 ⟦p1⟧ ⟦s10⟧** *ea contraria suscipere videntur substantiae quae sunt in ejus natura non insita*: plural *substantiae*, singular
+  *ejus* and *suscipit*, as printed: "substances seem … its nature; otherwise it does not receive".
+- **0013 ⟦p1⟧ ⟦s13⟧** *Frigus enim non suscipit*: *enim* where *vero* is expected; "For it does not receive cold", as printed.
+- **0013 ⟦p2⟧** the bare anchor paragraph `[0201]` under the book head is carried as is (stint 1: plate order).
+- **0013 ⟦p3⟧** (the Book II prologue, Boethius's consular preface): *elucubratae rei doctrina* "by the teaching of a thing worked out by
+  lamplight"; *ego id saltem quod reliquum est … instruxero* "I at least, what remains, shall have instructed"; *ne hoc quidem ipsum
+  consulis vacat officio* "not even this very thing is free of the office of a consul"; *Romani … fuerit moris* "it has always been of the
+  custom of the Romans"; *propositi sententiam operis ordinemque contexam* "weave together the sense and the order of the proposed work".
+  The head *LIBER SECUNDUS* "BOOK TWO." (§1.6).
+- *hoc esse A quod B*: no instance in 0011–0013.
+
+**Glossary additions** (from 194C; one English each):
+| Latin | English | first | note |
+|---|---|---|---|
+| *consequentia* (fem. noun, pl.) | consequences | 194C | *geminas … substantiae consequentias*; ruled noun. 198A *consequentia substantiae* (neut. pl. of *consequens*) "consequents" (stint 5) |
+| *quale quiddam* | something of what quality | 194D | as *quale aliquid* (stint 5) |
+| *terminare; terminatus* | to bound; bounded | 195A / 196B | *circa substantiam terminatur* "is bounded about substance"; *terminata quantitas* "bounded quantity"; *determinare* "determine" (stint 5) |
+| *determinatus; definitus / diffinitus; indeterminatus; indefinitus* | determinate; definite / defined; indeterminate; indefinite | 195D / 196A / 196B | |
+| *concludere; includere; claudere* | to enclose; to include; to shut in | 195C / 194D / 195A | kept apart |
+| *communio* | communion | 195C | kept apart from *communitas* "community" (stint 5) |
+| *inductio; sigillatim* | induction; one by one | 195D | |
+| *suscipere* | to receive | 196D | as 0010 (7771); also of accepting a claim (198C *si quis hoc suscipiat*) |
+| *recipere* | to admit | 197A | *non recipit magis et minus* "does not admit more and less"; *si quis recipiat* "if anyone should admit" |
+| *susceptibilis; susceptivus; capax; captabilis* | susceptible; susceptive; capable; apt to take | 198B / 198D / 198B / 198D | kept apart (7777 *susceptibilis* "susceptible"; 7789 *capax* "capable") |
+| *magis et minus; plus* | more and less; more | 196D / 197C | 7777 |
+| *placitum* | tenet | 198D | by sense; above and the running list |
+| *opinio; opinatio; opinari; putare; arbitrari* | opinion; opining; to opine; to think; to deem | 198B / 198C / 199B / 198C / 199B | |
+| *mutatio; mutare; permutare; alterare* | change; to change; to change; to alter | 198C / 198C / 197D / 198C | §0 (*permutatio* "change") |
+| *immutatus / impermutatus; immutabilis; immutabiliter* | unchanged; unchangeable; unchangeably | 199C / 199D / 200D | two Latin words, one English, logged |
+| *movere; immobilis* | to move; immobile | 198C | *motus* "motion" (§0) |
+| *transducere* | to carry over | 197C | |
+| *opponere* (an objection) | to object | 199B / 200C | *opponuntur* of qualities (196A) "are opposed"; *opposita* "opposites" (§0) |
+| *insistere* | to insist | 198B | |
+| *studiosus; pravus* | virtuous; depraved | 198B | |
+| *candidus; candor; albus; albedo; niger; nigredo; nigrescere* | fair; fairness; white; whiteness; black; blackness; to grow black | 199A / 200A / 194D / 195A / 198B / 200A / 199A | |
+| *sanus; sanitas; aeger; aegrotus; aegritudo; languor* | healthy; health; sick; ailing; sickness; languor | 198D / 198D / 198D / 201A / 198D / 200A | |
+| *calor; frigus; calidus; frigidus; fervens; tepidus* | heat; cold; hot; cold; fervid; tepid | 196A / 196A / 196D / 198B / 197C | |
+| *humor; humiditas; humidus; siccitas* | moisture; humidity; moist; dryness | 196A / 200D / 200C / 196A | kept apart |
+| *substantialiter; extrinsecus; insitus* | substantially; from outside / outside; implanted | 200C / 200C / 200B | |
+| *bicubitus; tricubitus* | two-cubit; three-cubit | 195D | lemma |
+| *quaternarius; binarius; denarius; quinarius; duplum* | the quaternary; the binary; the denary; the quinary; the double | 197D | Boethius's arithmetical terms kept |
+| *conjunctio* | conjunction | 197C | *sub eadem conjunctione* |
+| *conferre; comparare* | to bring together; to compare | 197C | |
+| *conticere* | to pass over in silence | 197D | |
+| *repudiare; adhaerere* | to repudiate; to adhere | 200D | |
+| *praeesse* | to be set over | 202A | as stint 5 |
+| *otium; opera; respublica; dominatio; imperium; mores* | leisure; effort; commonwealth; dominion; empire; ways | 201B | the Book II prologue |
+| *elucubrare* | to work out by lamplight | 201B | |
+
+**Polarity read (own).** Every *non / neque / nec / nullus / nihil / nisi / nunquam / nondum* in 0011–0013 reread against the English. No
+flip; nothing fired. Checked closely: 0011 ⟦p1⟧ s1 (*quod non sit in omni substantia*), s3, s5 (*non sunt unae, nec … non hoc aliquid
+significavi, neque enim*), s9, s13–s14, s17 (*non tam plurima*), s20; ⟦p2⟧ lemma (*nihil … at vero nec … nec*, *Nisi quis forte*,
+*nullum ulli*); ⟦p3⟧ s2, s5 (*sed non sunt*, *nihil quisquam*), s7 (*neque … nec … nec*, *cur non*, *nulla … cur … non sint*), s8, s10,
+s13 (*non habent … nihil omnino impedit … proprium non esse … non habere*), s14, s16; ⟦p4⟧ lemma (*non quod … non sit*, *nec ipse seipso,
+nec alter altero*, *nec recipit*); 0012 ⟦p1⟧ s1, s3 (*non hoc dicit, quoniam non inveniuntur*), s5 (above), s6 (*non est enim aliquis homo*
+"no man is"), s7, s8 (*neque … neque*), s9–s10 (*non solum … non suscipiunt*), s12–s13 (*nondum*); ⟦p2⟧ lemma (*non habebit quisquam* "no
+one will have", *non erit … neque*, *In nullis … nisi*); ⟦p3⟧ s2–s4, s6 (*Nulli … nisi*), s7 (*quod non sedet*, *non recipiunt*, *non
+tamen*), s10 (*nihil passa*), s12–s14; ⟦p4⟧ lemma (*a nullo nec … nec* "neither … by anything"); 0013 s1 (*contrarii nullius … neque
+enim*), s2–s4 (above), s8–s13, s15–s17; prologue *Nec male … merear*, *ne hoc quidem … vacat*, *quo minus*.
+
+**placitum sites:** 198D only (decided above).
+
+**Apparatus fired in 0011–0013:** none. 5 pending patches (P14–P18).
+
+**verify-english 7769:** fails only on the missing chunks 0014–0044 (no other line).
+
+**For the blind read:** 0012 ⟦p2⟧ ⟦s9⟧ *quo admodum … eo quod* construal and *placitum* "tenet"; 0012 ⟦p1⟧ ⟦s5⟧ *non dicitur magis et minus
+substantia* (polarity-adjacent); 0013 ⟦p1⟧ ⟦s4⟧ *nec … atque evenit contrarium* (scope of *nec*); 0011 ⟦p2⟧ ⟦s1⟧ unpunctuated *quid erit
+contrarium*; 0011 ⟦p1⟧ ⟦s1⟧ *a maximae proprio substantiae*; 0013 ⟦p1⟧ ⟦s8⟧ fragment; 0013 ⟦p1⟧ ⟦s10⟧ *substantiae … ejus*; 0012 ⟦p1⟧ ⟦s8⟧
+*bono melius*.
