@@ -1,0 +1,61 @@
+{
+ "_note": "Stint-scoped plate-read record, C13j (stint 10) for 7769, 2026-12-20. MERGE INTO data/plate-reads.json under works.7769. Chunks 0023-0025 (229A 'Proposuit non in omnibus relativis'-238B lemma end 'nulla substantia relativorum est.'). Every page collated word by word against src/latin/7769/0023-0025 at 300 dpi (600 dpi at 236D 'quo dicamus' and the 236D/237 punctuation sites); corners read in all copies used; candidates checked on w2 ((col+7)/2: p118 = 229/230 ... p122 = 237/238) and w3 ((col+13)/2: p121 = 229/230, p122 = 231/232, p123 = 233/234, p124 = 235/236, p125 = 237/238). p118 is the part owed by stint 9 (below the 229A lemma, the rest of col. 229, all of col. 230, the foot). p122 is split: col. 237 whole and col. 238 to the end of the 238B lemma collated here; col. 238 from 'In capite, inquit, et in manu...' (238B) to the foot owed to stint 11 (chunk 0026).",
+ "7769": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf (first printing); PDF page = (column + 7)/2",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing), (column + 7)/2 (p118 = 229/230 ... p122 = 237/238); third copy raw/scans/pl064-w3/pl64-w3.pdf (first printing), (column + 13)/2 (p121 = 229/230 ... p125 = 237/238)",
+  "reads": [
+   {
+    "page": "p118",
+    "from": "0229A",
+    "to": "0230D",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "229 / 230 (ours worn '2?9' / '230'; w2 p118 229/230; w3 p121 229/230)",
+    "found": "Running head IN CATEGORIAS ARISTOTELIS LIB. II. The part owed by stint 9: col. 229 from 'Proposuit non in omnibus relativis esse hoc' below the 229A lemma to the foot, all of col. 230 (the lemma 'Amplius scibile quidem sublatum...' 230A, italic, own paragraph; 'Diximus illa esse simul...' to 230D '...modo quaesi-'), collated word by word against chunk 0023 p1 s1-p3 s25. Ours carries a doubled impression over much of the page that turns several commas into apparent semicolons ('hoc; ut', 'dicitur); non', 'factam; tale', 'necesse est; alterum', 'tollunt; ipsa', 'inferunt; ut', 'probat; quod', 'c f; dico'): w3 p121 (first printing) and w2 p118 print commas at every one, and the TEI has commas; 'possit: Hanc' on ours is a point in w3 and w2 (TEI point); 230D 'angularis e f' on ours is italic c in w3 and w2 (TEI 'c f'). Band letters (229 B, C, D; 230 A-D) agree with the TEI. TEI agrees throughout. Foot viewed whole: no foot notes (a stray mark in the left margin beside 229D 'cum scibili simul natura sit', absent from w3; no note text). No Greek; no figure on this page."
+   },
+   {
+    "page": "p119",
+    "from": "0231A",
+    "to": "0232D",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "231 / 232 (ours; w2 p119 231/232; w3 p122 231/232)",
+    "found": "Running head AN. MANL. SEV. BOETII. Figures f02 (square: iiij, a, c iiij, xvi, iiij, b, iiij) and f03 (rectangle d c e f with the diagonal f c: d, viij, c, iiij, xvi, xvi, iiij, f, viij, e) at the head of col. 231, above the text 'tum est si sit propositum circulo aequum fieri quadratum'; read at 300 dpi on ours (top 'viij' of f03 broken 'vi'j', left 'iiij' of each figure blotted) and on w2 p119 (clean); both captions in data/plate-figures/7769.tsv agree with the plate item for item. Collated word by word: chunk 0023 p3 s25 '-tum est si sit propositum' to the end of 0023 (lemmata 'Amplius, animali quidem sublato...' 231C, 'Similiter his sese habent...' 231D, 'Amplius sensus quidem simul cum sensato fit...' 232C-D, italic, own paragraphs) and chunk 0024 p1 s1-s4 'In compositis rebus...versu ipso' (232D). 231D lemma 'de sensu. sunt' on ours is a speck (w2 p119 'de sensu sunt,'; TEI none). Band letters agree (231 B at 'tum. Quadratum', C, D at 'Quod / si omnino'; 232 A-D). TEI agrees throughout. Foot viewed whole: no foot notes. No Greek."
+   },
+   {
+    "page": "p120",
+    "from": "0233A",
+    "to": "0234D",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "233 / 234 (ours '233' with the 3 filled like a 5; w2 p120 233/234; w3 p123 233/234)",
+    "found": "Running head IN CATEGORIAS ARISTOTELIS LIB. II. Signature PATROL. LXIV. 8 at the foot. Collated word by word: chunk 0024 p1 s4 'priora esse necesse est' to p3 s18 '...Sed posita' (lemma 'Habet autem quaestionem...' 233D-234A, italic, own paragraph). 233D 'adjecit quoqu: alias' on ours is a broken e and a speck (w2 p120 'quoque alias'; TEI 'quoque'). Press variant: w2 234A lemma 'et quoddam caput: non dicitur', first printing comma; the TEI follows the first printing. Band letters agree. TEI agrees throughout. Foot viewed whole: no foot notes. No Greek; no figure."
+   },
+   {
+    "page": "p121",
+    "from": "0235A",
+    "to": "0236D",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "235 / 236 (ours; w2 p121 235/236; w3 p124 235/236)",
+    "found": "Running head AN. MANL. SEV. BOETII. Collated word by word: chunk 0024 p3 s18 'atque constituta priori diffinitione' to the end of 0024 (lemma 'Si igitur sufficienter...' 235A, italic, own paragraph) and chunk 0025 p1 s1-s24 '...quoniam alterius esse'. Press variant at 236D: the first printing prints 'solvi dubitatio, quo dicamus id quod ipse posteriore' (ours at 600 dpi; w3 p124 the same), w2 p121 prints 'quod dicamus'; the TEI follows the first printing; both construe; crux only. Press variant 236A: w2 'quaternarius rela-|tionem' at low resolution, first printing 'quaternarii' (TEI). 235D 'binarius est, et medietas': ours ink-filled, a low comma at 600 dpi; w2 comma; TEI comma. 235C 'diffin t' (broken i) = TEI 'diffinit'. Band letters agree. TEI agrees throughout. Foot viewed whole: no foot notes. No Greek; no figure."
+   },
+   {
+    "page": "p122",
+    "from": "0237A",
+    "to": "0238B",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "237 / 238 (ours '2?7' / '238'; w2 p122 237/238; w3 p125 237/238)",
+    "found": "Running head IN CATEGORIAS ARISTOTELIS LIB. II. SPLIT PAGE. Collated word by word here: all of col. 237 and col. 238 to the end of the 238B lemma 'Caput vero, et manus...nulla substantia relativorum est.' (chunk 0025 p1 s24 'dicitur. Sed tunc merito' to the end of 0025; lemmata 'Ex his ergo manifestum est...' 237A, 'Si enim id non noverit omnino...' 237C-D, 'Caput vero, et manus...' 238A-B, italic, own paragraphs). Printed so in both printings (w2 p122 agrees): 237A lemma 'eorum quae sunt aliquid (est autem esse eorum quae sunt ad aliquid' (no 'ad' before the first 'aliquid'), and 237B 'ad quem quaternarius duplus est fieri ; enim nullo modo potest' (the semicolon before 'enim', not before 'fieri'): TEI agrees; crux only. Band letters (237 A-D; 238 A, B at 'scire diffinite') agree. TEI agrees throughout the collated part. Foot viewed whole: no foot notes. No Greek; no figure. OWED to stint 11: col. 238 from 'In capite, inquit, et in manu...' (238B) to the foot (the end of LIBER II, '...minime gravabimur.'), chunk 0026."
+   }
+  ]
+ }
+}

@@ -1522,3 +1522,127 @@ patches (P27 text, P28 punctuation).
 after *verum non est* (polarity-adjacent); 0021 ⟦p2⟧ ⟦s5⟧ *non uno modo, nec quomodolibet*; 0021 ⟦p4⟧ ⟦s8⟧ doubled *esse*; 0022 ⟦p1⟧ ⟦s13⟧
 fragment; 0022 ⟦p5⟧ ⟦s4⟧ *quoniam vel … quoque*; 0020 ⟦p6⟧ ⟦s11⟧ *aeque uterque medietas*; 0020 ⟦p6⟧ ⟦s8⟧ *quod quoniam … idem … quod*;
 0022 ⟦p3⟧ ⟦s16⟧ *minus est avis ala*; 0021 ⟦p2⟧ ⟦s31⟧ *continentia* "contiguity".
+
+## Stint 10 (chunks 0023–0025; 229A *Proposuit non in omnibus*–238B; 4,066 Latin words)
+
+**Read first:** the C13 brief and every file it names (tier brief, C8–C10, C1, C12 briefs, C12 RUN.md rulings, `translation-style.md`
+register, plate and pattern sections incl. E11, Patterns 7, 8, 8b, 18), `translate/boethius-c13/RUN.md`, §0–§2 and stints 1–9 above,
+`data/plate-figures/7769.tsv`, and 0021–0022 as the style anchor. Chunk 0025 was taken as well (room to spare).
+
+**Collation.** Every page collated word by word at 300 dpi (600 dpi at 236D *quo dicamus*, 235D *binarius est, et*), corners first:
+- **p118** (229/230) from below the 229A lemma (*Proposuit non in omnibus relativis esse hoc…*, owed by stint 9) to the foot of col. 229, all
+  of col. 230 and the foot; **p119** (231/232, with f02/f03); **p120** (233/234); **p121** (235/236); **p122** (237/238) col. 237 whole and
+  col. 238 to the end of the 238B lemma *…nulla substantia relativorum est.*
+- Corners: ours (col+7)/2 holds (p118–p122; p118 left and p122 left worn). w2 (col+7)/2 holds (p118 = 229/230 … p122 = 237/238). w3
+  (col+13)/2 holds (p121 = 229/230 … p125 = 237/238).
+- Ours carries a doubled impression over much of p118: semicolon-looking marks at 229A *hoc, ut*, *dicitur), non*, *factam, tale*, 230B
+  *necesse est, alterum*, *tollunt, ipsa*, *inferunt, ut*, 230C *probat, quod*, 230D *c f, dico* are specks over commas (w3 p121 and w2
+  p118 commas; TEI commas); 229A *possit. Hanc* looks like a colon on ours, a point in w3 and w2 (TEI point); 230D *angularis c f* looks like
+  *e f* on ours, *c* in w3 and w2 (TEI *c*).
+- Broken sorts the TEI already reads rightly: 231D lemma *de sensu. sunt* (a speck; w2 no point), 233D *quoqu: alias* (= *quoque*; w2
+  *quoque*), 235C *diffin t* (= *diffinit*), 235D *binarius est, et* (a filled comma; w2 comma).
+- **Foot notes: a checked zero** on p118–p121 and on p122 to the 238B lemma (no number, asterisk or letter; each foot viewed whole; a stray
+  margin mark beside 229D on ours only, not in w3, no text). No Greek; no *placitum*.
+- **Figures f02, f03** (p119, head of col. 231): every label in `data/plate-figures/7769.tsv` agrees with the plate (ours broken *vi'j* and
+  blotted *iiij*; w2 p119 clean). The captions are numerals and letters only and stand unchanged in the English. No caption patch.
+- Plate reads: `data/briefs/7769-PLATE-READS-j.json`, one `"depth": "full"` entry per page (5; p122 partial).
+- **Owed to stint 11: p122 col. 238 from the paragraph *In capite, inquit, et in manu…* (238B) to the end of Book II, and p122's foot**
+  (chunk 0026). LIBER TERTIUS stands at the head of p123.
+
+The TEI matches the plate throughout 229A–238B. **No pending patch** (P-numbers stay at P28). Kept as printed, no marker:
+- **Press variant 236D** (0025 ⟦p1⟧ ⟦s23⟧): the first printing (ours p121, w3 p124, 600 dpi) prints *solvi dubitatio, quo dicamus id quod
+  ipse posteriore*; w2 p121 prints *quod dicamus*. The TEI follows the first printing; both construe. Rendered *quo* "whereby we may say".
+  Crux only (as 8950's *Mititte*/*Mittite*).
+- 236A: w2 appears to read *quaternarius rela-|tionem* where the first printing has *secundum quaternarii relationem* (TEI); seen at low
+  resolution only, not confirmed. The English follows the TEI. Crux only.
+- 234A lemma: w2 *et quoddam caput: non dicitur*, the first printing a comma (TEI). Crux only.
+
+**Markers (0).** No `[cj:]`, `[sic:]`, `[var:]`, `[d:]`, `[ed:]`.
+
+**Sense, as printed** (crux only):
+- **0023 ⟦p1⟧ ⟦s4⟧** the re-quotation *Namque in pluribus subsistentibus rebus scientias accipimus* differs from the lemma (0022 ⟦p6⟧ ⟦s3⟧
+  *ut plurimum … prius rebus subsistentibus … accepimus*); rendered as Boethius gives it, "For in many things subsisting we receive
+  knowledges".
+- **0023 ⟦p1⟧ ⟦s16⟧** a long sentence whose *Sed quoniam …* never reaches its main clause cleanly (*atque ideo non est eorum scientia ulla*);
+  kept as one sentence.
+- **0023 ⟦p3⟧ ⟦s17⟧** *prius est id quod sciri potest quam illud quod comprehendere videlicet atque complecti notitia*: no finite verb in the
+  *quod* clause; rendered literally, "prior to that which is, to wit, to comprehend and to embrace by notice".
+- **0023 ⟦p3⟧ ⟦s21⟧–⟦s24⟧** the letters of the figure are italic in the Latin (*a b*, *c d e f*, *c f*, *f c*) and stay italic. ⟦s22⟧
+  *angularis* "angular line" (the diagonal); *ab angulari* f c "the angular line *f c*".
+- **0023 ⟦p3⟧ ⟦s25⟧** two anchors adjacent, `[0231A] … [0231B]`, because f02/f03 fill 231A; kept in place. *quaesitum est si sit propositum
+  …* "it has been inquired if it be proposed that …".
+- **0023 ⟦p3⟧ ⟦s27⟧** *quod (ut potuimus) conjectura depinximus* "which (as we could) we have depicted by conjecture": Boethius's own
+  figure; the plate's f02/f03 follow the paragraph.
+- **0023 ⟦p9⟧ ⟦s7⟧** *Nam cum ea quae sunt in rebus … teneatur.* has no main clause (anacoluthon); kept as one sentence.
+- **0023 ⟦p9⟧ ⟦s11⟧** *Non igitur sicut sensibilis interemptio sensus interimit, sic …* rendered in order, "Not, therefore, as …".
+- **0024 ⟦p1⟧ ⟦s13⟧–⟦s23⟧** Porphyry's quotation, introduced *Ait enim:* and closed *Haec Porphyrius.* "Thus far Porphyry." Not italic (not
+  a lemma). ⟦s18⟧ *gustabile* "tasteable".
+- **0024 ⟦p2⟧ ⟦s1⟧** (lemma) *utrum nulla substantia ad aliquid dicatur, quemadmodum videtur, si hoc contingat …*: *utrum … si*, as printed,
+  "whether … , as it seems, if this happens …".
+- **0024 ⟦p3⟧ ⟦s1⟧** *hoc ipsum quod essent aliorum dicerentur* "were said, this very thing which they were, of others" (stint 8's form).
+- **0024 ⟦p3⟧ ⟦s17⟧** *Quid igitur dicendum est? aut enim …*: lower case after `?` kept, one sentence (Pattern 8).
+- **0024 ⟦p4⟧ ⟦s3⟧** (lemma) and **0025 ⟦p1⟧ ⟦s24⟧** (its re-quotation) differ: the lemma *non tamen quod ipsa sint ad aliquid est hoc quod
+  ipsa quae sunt aliorum dicuntur*, the re-quotation *non tamen hoc eis est esse, quod sint ad aliquid, quod ea ipsa quae sunt aliorum
+  dicuntur*; each rendered as printed. Polarity read: the *non tamen* is the argument's (the prior definition follows all relatives, but
+  is not their being).
+- **0025 ⟦p1⟧ ⟦s1⟧** *difficile defendi poterit, aut fortasse nunquam, quasdam substantias non esse relativas*: as printed (it is hard to
+  defend that some substances are not relative, under the prior definition); agrees with the lemma 0024 ⟦p4⟧ ⟦s1⟧. Polarity checked; no flip.
+- **0025 ⟦p1⟧ ⟦s6⟧** *quae magis est apertior diffinitio* (doubled comparative) "what definition is more clearer"; direct question as printed.
+- **0025 ⟦p1⟧ ⟦s8⟧** *hoc ipsum esse hominem quod hominem*: Boethius's example of a circular definition, rendered as the *hoc esse A quod B*
+  idiom, "what is man, this very thing is man".
+- **0025 ⟦p1⟧ ⟦s11⟧–⟦s17⟧** the quaternary/binary argument, as printed: ⟦s17⟧ *ut sit duplus quaternarius, non duobus, sed medietate
+  eget* "that the quaternary may be double, it needs not two but a half" (it needs the binary *as* half, not as two).
+- **0025 ⟦p1⟧ ⟦s18⟧** *Videsne …? et mutuantur …*: direct question, lower case continuing after `?`, one sentence (Pattern 8).
+- **0025 ⟦p2⟧ ⟦s2⟧** (lemma) *eorum quae sunt aliquid* (no *ad*, both printings): "of those which are something"; the parenthesis after it
+  has *ad aliquid*. Not marked: it construes.
+- **0025 ⟦p3⟧ ⟦s2⟧** *ad quem quaternarius duplus est fieri; enim nullo modo potest, ut …*: the semicolon stands after *fieri*, not before it
+  (both printings). Pattern 8, preserved: "towards which the quaternary is double to come about; for in no way is it possible that …".
+- **0025 ⟦p4⟧ ⟦s3⟧** (lemma) *opinio enim id quidem sit, non disciplina* "for that indeed would be opinion, not discipline"; polarity checked.
+
+**Glossary additions:**
+
+| Latin | English | First | Note |
+|---|---|---|---|
+| *notitia* | notice | 229B | kept apart from *scientia* "knowledge", *cognitio* |
+| *mathesis* (*in matheseos disciplina*) | the discipline of mathesis | 229A | |
+| *quadratura circuli* | the squaring of the circle | 230A lemma | |
+| *angularis* (line) | angular line | 230D | the diagonal of f03 |
+| *spatium quatuor laterum* | a space of four sides | 230D | |
+| *sensile; sensatum* | the sensile; the sensed | 231D lemma / 232C lemma | Aristotle's lemma words, kept apart from *sensibile* "sensible" |
+| *sentire* | to sense | 231D | |
+| *gustabile; gustare* | tasteable; to taste | 233C / 232C | |
+| *comprehendere* / *complecti* | to comprehend / to embrace | 230C | |
+| *dubietas* | dubiety | 234D | *dubitatio* "doubt" |
+| *possessio* | possession | 234A lemma | |
+| *mutuari* | to borrow | 236A | |
+| *diffinite; indiffinite* | definitely; indefinitely | 237A lemma | |
+| *opinio; disciplina* | opinion; discipline | 237C lemma | |
+| *apertior; planior* | clearer; plainer | 235C | |
+| *Anchises; Aeneas* | Anchises; Aeneas | 237D | |
+
+**Polarity read (own).** Every *non / neque / nec / nullus / nihil / nisi / nunquam / nondum / minime* in 0023–0025 (0023: 40 *non*, 3
+*neque*, 3 *nihil*, 2 *nisi*, 6 *nondum*, 7 *nullus*; 0024: 30 *non*, 13 *neque*, 5 *nec*, 1 *nisi*, 2 *nullus*, 1 *nunquam*; 0025: 32 *non*,
+2 *neque*, 2 *nec*, 4 *nihil*, 1 *nisi*, 3 *nullus*, 1 *nunquam*, 1 *minime*) reread against the English. None fired; no flip of ours.
+Checked closely: 0023 ⟦p1⟧ s1 (*non poterit esse scientia, nisi*), s16 (*nihil quod … non permanet, neque … consistit*; *non dicitur*; *non est
+eorum scientia ulla*), s18 (*nulla*), s21 (*in nullis … in omnibus*); ⟦p2⟧ lemma (*non simul aufert*, *nihil prohibet*, *nondum*); ⟦p3⟧ s5,
+s8–s10 (*nondum* ×2), s12, s13 (*non omnino*), s14, s17, s29–s32 (*nondum* ×3, *nullus*, *nulla*); ⟦p7⟧ s4 (*non sit … nullus … nihil
+prohibet*); ⟦p8⟧ lemma (*non simul aufert*, *non perimit*, *non*); ⟦p9⟧ s3 (*non … perirent*, *non permanebit*), s5, s8, s11; 0024 ⟦p1⟧ s14–s22
+(Porphyry: *non poterit*, *non sunt scibilia*, *non poterit sciri*, *non est scibilis*, *non erit gustabile*, *non sint*, *neque … neque*,
+*nunquam … nisi*); ⟦p2⟧ lemma (*neque tota neque partes*, *non dicitur* ×6, *neque … nec*); ⟦p3⟧ s3, s5–s12 (*non dicuntur*, *neque* ×n,
+*non in eo … sed in eo*); 0025 ⟦p1⟧ s1 (above), s4 (*non esse integram, nec … magis*), s5 (*nec … omnino*), s8 (*nihilo planior*), s13,
+s15–s18 (*non … sed*, *nihil … mutatis* ×2), s21–s24 (*non necesse est* ×2, *non necessario*, *non omnino*, *non idcirco*); ⟦p3⟧ s2 (*nullo
+modo … non illud quoque sciat*), s3 (*nullus … nisi*), s4 (*nesciat*); ⟦p4⟧ lemma (*non noverit … neque sciet*, *nihil … non novit*, *non
+sciet* ×2, *non disciplina*, *nihil est pejus*); ⟦p5⟧ s1 (*non novimus … non possumus*), s6 (*non eodem modo*); ⟦p6⟧ lemma (*non necesse est*,
+*non est … non erunt*, *nulla*).
+
+**placitum sites:** none in 0023–0025 (grep confirmed).
+
+**Apparatus fired in 0023–0025:** 0 `[sic:]` · 0 `[var:]` · 0 `[d:]` · 0 `[cj:]` · 0 `[ed:]` · 0 `[nt:]` · 0 `[cn:]` · 2 `[fig:]` (f02, f03,
+carried from the Latin). 0 pending patches.
+
+**verify-english 7769:** fails only on the missing chunks 0026–0044 (no other line).
+
+**For the blind read:** 0025 ⟦p1⟧ ⟦s23⟧ *quo dicamus* (press variant, w2 *quod*); 0025 ⟦p3⟧ ⟦s2⟧ *fieri; enim*; 0025 ⟦p2⟧ ⟦s2⟧ lemma *eorum
+quae sunt aliquid*; 0025 ⟦p1⟧ ⟦s1⟧ *quasdam substantias non esse relativas* (polarity-adjacent); 0024 ⟦p4⟧ ⟦s3⟧ / 0025 ⟦p1⟧ ⟦s24⟧ the two
+forms of the *non tamen* clause; 0023 ⟦p3⟧ ⟦s17⟧ verbless *quod* clause; 0023 ⟦p1⟧ ⟦s16⟧ and ⟦p9⟧ ⟦s7⟧ anacolutha; 0023 ⟦p3⟧ ⟦s22⟧ the
+geometry as printed; *notitia* "notice" and *sensile* "the sensile" (new terms).
