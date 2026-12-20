@@ -1,0 +1,144 @@
+{
+  "generated": "scripts/index-work.mjs",
+  "workIdno": 2776,
+  "textIdno": 7769,
+  "title": "In Categorias Aristotelis",
+  "authors": [
+    "Boetius"
+  ],
+  "authorsDisplay": [
+    "Boethius"
+  ],
+  "series": "pl",
+  "volume": 64,
+  "colFirst": "159a",
+  "colLast": "294c",
+  "counts": {
+    "scripture": 0,
+    "fontes": 0,
+    "heads": 19,
+    "headnotes": 0,
+    "unparsed": 0
+  },
+  "scripture": [],
+  "fontes": [],
+  "heads": [
+    {
+      "la": "LIBER PRIMUS.",
+      "column": "159a",
+      "chunk": 0,
+      "en": "BOOK ONE."
+    },
+    {
+      "la": "DE AEQUIVOCIS.",
+      "column": "163c",
+      "chunk": 1,
+      "en": "ON EQUIVOCALS."
+    },
+    {
+      "la": "DE UNIVOCIS.",
+      "column": "167a",
+      "chunk": 2,
+      "en": "ON UNIVOCALS."
+    },
+    {
+      "la": "DE DENOMINATIVIS.",
+      "column": "167d",
+      "chunk": 2,
+      "en": "ON DENOMINATIVES."
+    },
+    {
+      "la": "DE SUBSTANTIA.",
+      "column": "181d",
+      "chunk": 7,
+      "en": "ON SUBSTANCE."
+    },
+    {
+      "la": "LIBER SECUNDUS.",
+      "column": "202a",
+      "chunk": 13,
+      "en": "BOOK TWO."
+    },
+    {
+      "la": "DE QUANTITATE.",
+      "column": "201b",
+      "chunk": 14,
+      "en": "ON QUANTITY."
+    },
+    {
+      "la": "LIBER TERTIUS.",
+      "column": "238d",
+      "chunk": 26,
+      "en": "BOOK THREE."
+    },
+    {
+      "la": "DE QUALITATE.",
+      "column": "239d",
+      "chunk": 27,
+      "en": "ON QUALITY."
+    },
+    {
+      "la": "DE FACERE ET PATI.",
+      "column": "261c",
+      "chunk": 33,
+      "en": "ON DOING AND SUFFERING."
+    },
+    {
+      "la": "DE SITU ET POSITIONE.",
+      "column": "262b",
+      "chunk": 34,
+      "en": "ON SITUATION AND POSITION."
+    },
+    {
+      "la": "DE UBI ET QUANDO.",
+      "column": "262d",
+      "chunk": 34,
+      "en": "ON WHERE AND WHEN."
+    },
+    {
+      "la": "DE HABERE.",
+      "column": "264a",
+      "chunk": 34,
+      "en": "ON HAVING."
+    },
+    {
+      "la": "LIBER QUARTUS.",
+      "column": "264a",
+      "chunk": 34,
+      "en": "BOOK FOUR."
+    },
+    {
+      "la": "DE OPPOSITIS.",
+      "column": "264b",
+      "chunk": 35,
+      "en": "ON OPPOSITES."
+    },
+    {
+      "la": "DE MODIS PRIORIS.",
+      "column": "283d",
+      "chunk": 41,
+      "en": "ON THE MODES OF THE PRIOR."
+    },
+    {
+      "la": "DE MODIS SIMUL.",
+      "column": "286c",
+      "chunk": 42,
+      "en": "ON THE MODES OF TOGETHER."
+    },
+    {
+      "la": "DE SPECIEBUS MOTUS.",
+      "column": "289b",
+      "chunk": 43,
+      "en": "ON THE SPECIES OF MOTION."
+    },
+    {
+      "la": "DE MODIS HABERE.",
+      "column": "293a",
+      "chunk": 44,
+      "en": "ON THE MODES OF HAVING."
+    }
+  ],
+  "headnotes": [],
+  "unparsed": [],
+  "proseNotes": []
+}

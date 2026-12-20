@@ -18,6 +18,8 @@ const read = f => fs.readFileSync(path.join(ROOT, f), 'utf8');
 
 // Recently Englished is editorial: newest first. Prepend when a work ships.
 const RECENT = [
+  // — 2026-12-20 session: Boethius's commentary on Aristotle's Categories, PL 64.159A–294C (7769), four books on his own translation: substance, quantity, relatives, quality, and the opposites, with Migne's five figures.
+  'pl/64/in-categorias-aristotelis',
   // — 2026-12-19 session: Boethius's commentary on Cicero's Topics, PL 64.1039D–1174A (7778), five books and part of a sixth: the places of argument on Cicero's civil-law cases, the seven modes of the hypothetical syllogism, then the rest of Cicero's text.
   'pl/64/commentaria-in-topica-ciceronis',
   // — 2026-12-19 session: Boethius's first commentary on Aristotle's On Interpretation, PL 64.293D–392D (7771), two books on his own translation: name and verb, affirmation and negation, future contingents, infinite names, modal propositions.
