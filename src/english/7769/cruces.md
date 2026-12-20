@@ -310,6 +310,14 @@ From stint 11 (chunks 0026–0028; the English already renders the plate at the 
   drops the g, *minime  ravabimur* with a gap before it (ours p122 at 300 dpi; w3 p125 the same), a non-word; w2 p122 prints *gravabimur*.
   E11. TEI `sources/pl/tei/7769.xml` line 5084 `ponere minime ravabimur.</p>`. The English has "we shall by no means be loath".
 
+From stint 12 (chunks 0029–0031; the English already renders the plate at each):
+- **P30. 252B** (0030 ⟦p3⟧ ⟦s16⟧) `animos non dum ad scientiam` → `animos nondum ad scientiam`. The first printing breaks the word at a line end
+  with no hyphen, *non | dum* (ours p129; TEI lines 5931–5932 copy the break as two words); w2 p129 prints *non-|dum*. As divided it does not
+  construe (*dum* has no clause): joined (tier ruling on word divisions; as P11 *in venerit*). The English has "not yet firm".
+- **P31. 255A** (0031 ⟦p1⟧ ⟦s36⟧) `rel quomodolibet alio ab ipsis modo` → `vel quomodolibet alio ab ipsis modo`. The first printing's line-initial
+  letters are worn on this run of lines (ours p131 and w3 p134 at 600 dpi, the same: *1apientiae*, *runque*, *rel*), and the v of *vel* prints
+  with its left arm lost, reading as *rel*, a non-word; w2 p131 prints *vel*. E11. TEI line 6097. The English has "or".
+
 ## Stint 1 (chunks 0000–0001; 159A–167A; 3,248 Latin words)
 
 **Collation result.** Collated word by word at 300 dpi (half-column crops):
@@ -1896,3 +1904,209 @@ diffinitione sumimus* (polarity-adjacent); 0027 ⟦p8⟧ and 0028 ⟦p1⟧ ⟦s1
 ⟦s12⟧ *ne distent … praevenit*; 0027 ⟦p3⟧ ⟦s3⟧ *minus … obscurius*; 0028 ⟦p5⟧ ⟦s5⟧ *secundum qualitatis*; 0028 ⟦p3⟧ ⟦s11⟧ *Pugilis*; 0028 ⟦p1⟧
 ⟦s10⟧ *genus intentionis, remissionem*; 0027 ⟦p5⟧ ⟦s28⟧ *similes* angles; 0028 ⟦p3⟧ ⟦s4⟧ *secundum genus* "a second genus"; "the
 of-what-quality" for substantive *quale*.
+
+## Stint 12 (chunks 0029–0031; 247A *Albedo autem et nigredo*–256C; 3,992 Latin words)
+
+**Read first:** the C13 brief and every file it names (tier brief, C8–C10, C1, C12 briefs, C12 RUN.md rulings, `translation-style.md`
+register, plate and pattern sections incl. E11, Patterns 7, 8, 8b, 9, 18), `translate/boethius-c13/RUN.md` (incl. the *non omnino* ruling),
+§0–§2 and stints 1–11 above, and 0027–0028 as the style anchor. Chunk 0031 was taken as well (room to spare).
+
+**Collation.** Every page collated word by word at 300 dpi (600 dpi at 247B *pallidus . et*, 247C *lecturus*, 255A line starts), corners first:
+- **p127** (247/248) from the 247A lemma *Albedo autem et nigredo…* (owed by stint 11) to the foot of col. 247, all of col. 248 and the foot;
+  **p128** (249/250); **p129** (251/252); **p130** (253/254); **p131** (255/256) col. 255 whole and col. 256 to 256C *…ad aliud nobis est transeundum.*
+- Corners: ours (col+7)/2 holds (p127–p131). w2 (col+7)/2 holds (p127 = 247/248 … p131 = 255/256). w3 (col+13)/2 holds (p130 = 247/248 …
+  p134 = 255/256).
+- **Foot notes: a checked zero** on p127–p130 and under col. 255 (no number, asterisk or letter; each foot viewed whole). p131's foot under
+  col. 256 is stint 13's.
+- **Greek** 252C Μετὰ τὰ φυσικὰ: grave accents read on w2 p129; TEI agrees; kept in the English as the Latin uses it.
+- No figure; no *placitum* (grep of 0029–0031 confirmed).
+- Plate reads: `data/briefs/7769-PLATE-READS-l.json`, one `"depth": "full"` entry per page (5; p131 partial).
+- **Owed to stint 13: p131 col. 256 from the lemma *Suscipit autem qualitas magis et minus…* (256C) to the foot, and p131's foot** (chunk 0032).
+
+The TEI matches the plate except P30–P31 (§2) and the `[sic:]` site below. Kept as printed, no marker:
+- **Press variant 247C** (0029 ⟦p4⟧ ⟦s4⟧) *et velut delictum lecturus effunditur*: the first printing prints *lecturus* (ours p127 and w3 p130 at
+  600 dpi: a tall l, no crossbar, beside the crossbarred t's of *velut*, *delictum*); w2 p127 prints *tecturus*. Both are real words; the
+  first printing is the base text and construes, and the TEI follows it. Rendered literally, "as if about to read the offence". *tecturus*
+  ("as if about to cover the offence", the blush as a veil) is the better sense, but a printed variant is not a conjecture: no marker (as 236D
+  *quo*/*quod*). ⚑ **Question for the orchestrator:** E11 governs only where the base does not construe; here it construes but reads oddly.
+  If w2's reading should be followed (patch toward w2), the English changes at one word. **For the blind read.**
+- **Worn-mark rule** (RUN.md, extended): 247B lemma *et timens pallidus . et unumquodque* (0029 ⟦p3⟧ ⟦s1⟧): a point with a space before and lower
+  case after (ours 600 dpi); w2 p127 *pallidus,et*; TEI comma; the English follows it.
+- **Press variants**: 253A lemma *tale est; quae* (first printing; w2 colon); 255A *eadem enim qualitas* (first printing; w2 *eamdem*, which does
+  not construe). The TEI follows the first printing at both.
+- Blots and worn sorts the TEI reads rightly: 247C left-margin blots (*ex quadam*, *naturali*, *rationem.*; read on w3 p130 and w2 p127); 250B
+  *qu·dam*; 252A *na a est* (*nata*); 255A *1apientiae*.
+- Band letters agree with the TEI on every page. 254B: the gutter B stands beside the line *nominative non dici, ut virtus; nam cum virtus qua-*;
+  the TEI's `[0254B]` falls after *qualitas* at the next line's head (within the band; no patch).
+
+**Markers (2).**
+- **247C, 0029 ⟦p4⟧ ⟦s5⟧** `[cj: *innaturali*; read *naturali*, "a natural"]`. All three copies print *Quocirca si hoc ex innaturali passione
+  contigerit, naturali facies rubore perfunditur* (ours p127, w3 p130, w2 p127). As printed, the prefix negates the condition: a blush from an
+  UNnatural passion would leave natural redness. That is the opposite of the paragraph's argument, which runs from the passing blush of shame
+  to the same effect coming about by a natural passion: ⟦s7⟧ *Quod si haec quoque naturalis passio det* (the parallel for pallor), the lemma
+  ⟦p5⟧ ⟦s1⟧–⟦s2⟧ *si quis naturaliter aliquid talium passus est … secundum naturalem passionem eadem fiet affectio*, and ⟦p6⟧ ⟦s1⟧ *hi si naturaliter
+  contigerint*. Polarity class (a negative prefix printed against the work's own argument, as 243B *immutabiliter*; RUN.md 2026-12-20: the construe
+  test does not govern it). **For the blind read** (an *innaturalis* = "inborn" reading is not attested, so far as I know; the blind read may
+  weigh it).
+- **255A, 0031 ⟦p1⟧ ⟦s36⟧** `[sic: *quaerunque*]`. The first printing sets *quae-|runque* (ours p131 and w3 p134: the line start worn, but *runque*
+  legible at 600 dpi) and w2 p131 prints *quae-|runque* cleanly. A non-word in both printings, with no construing printing (so not E11), so
+  Migne's own: Pattern 12, the sense rendered ("whatever"), as C12's 1165A *ambigitu*. (Its neighbour two lines down, *rel* for *vel*, IS a
+  first-printing-only fault: P31.)
+
+**Sense, as printed** (crux only):
+- **0029 ⟦p2⟧ ⟦s1⟧, ⟦s4⟧** two printed fragments: the *Quoniam* clause (⟦s1⟧) has no main clause, the sentence turning at the printed point to
+  ⟦s2⟧; ⟦s4⟧ *Non enim quod … sed quod …* has no verb of its own. Kept as fragments (as 0028 ⟦p1⟧ ⟦s4⟧). ⟦s3⟧ *albedo vero et nigredo contrariae*
+  "but whiteness and blackness the contrary" (verbless).
+- **0029 ⟦p4⟧ ⟦s7⟧** *verisimile est eodem infectum calore procreari*: *calore* in all copies, "begotten dyed with the same heat". *colore*
+  ("colour") is what the passage wants (dyeing, pallor); *calore* construes. Crux only.
+- **0029 ⟦p6⟧ ⟦s1⟧** a long period whose last member (*et quae nunc non naturales … hi si naturaliter contigerint eisdem, … vultus aspicietur*)
+  changes construction twice; kept as printed. ⟦s2⟧ *aestus* "burning heat" (kept apart from *calor* "heat").
+- **0029 ⟦p10⟧ ⟦s8⟧** holds two printed sentences (*…inhaeserit. [0249C] Nam si quis…*): the stamper did not split at the anchor; both stay
+  inside ⟦s8⟧, anchor in place (as 0003 ⟦s94⟧). Likewise ⟦s22⟧ (*…nuncupantur. [0250C] Si qua vero…*).
+- **0029 ⟦p10⟧ ⟦s11⟧** *Sed quoniam … partitus est,* a long *quoniam* clause printed as a sentence; its question is ⟦s12⟧ *Quaeri potest*. Kept
+  as a fragment. ⟦s13⟧ *quem sumpsit atque habuit* (masculine *quem* after *calorem atque frigus*) "which he took and had".
+- **0029 ⟦p10⟧ ⟦s15⟧** *unam eamdemque rem gemino generi speciei suae supponere* "placing one and the same thing under a twin genus of its own
+  species", literal.
+- **0029 ⟦p10⟧ ⟦s20⟧** *Sed quod dudum promiscue passiones affectionum nomine vocabamus* "as for our calling passions … by the name of
+  affections" (*affectio* "affection", §0; *passio* "passion").
+- **0029 ⟦p10⟧ ⟦s22⟧** *ut hic sit integrum passionum affectionumque et habitus augmentum* "an entire increase of passions and affections and
+  habit"; *augmentum* "increase" (§0).
+- **0030 ⟦p1⟧ ⟦s2⟧, ⟦s4⟧** *formosos*, *formosus*: Boethius's point is that *formosus* is denominated from *forma*. The English "beautiful" hides it,
+  so the Latin stands beside the English (§1.3), as *figuratus* "figured".
+- **0030 ⟦p1⟧ ⟦s3⟧** *qualitas formaque nominatur: Has autem*: the colon and capital are printed; kept (Pattern 8).
+- **0030 ⟦p1⟧ ⟦s6⟧** *est enim figura (ut geometrici diffiniunt) quae sub aliquo vel aliquibus terminis continetur*: definition with a noun
+  subject, kept first; *terminus* "boundary" (stint 7, the geometric sense).
+- **0030 ⟦p1⟧ ⟦s9⟧** *in dilatione quadam et spatio* (all copies) "in a certain extension and space".
+- **0030 ⟦p3⟧ ⟦s2⟧** *mente atque animo judicantibus* "judge … with mind and spirit". **Departure** from §0/stint 4 (*animus*, *mens* both
+  "mind"): the pair stands together here, and "with mind and mind" says nothing. By sense, this one site. Logged.
+- **0030 ⟦p3⟧ ⟦s6⟧** *nec vero illud quoque distat, quod dicitur lene* "nor indeed is that which is called smooth distant from it either":
+  i.e. smoothness too is a position of parts (⟦s7⟧). Polarity checked.
+- **0030 ⟦p3⟧ ⟦s12⟧** *enumerationes … hic terminat* "here brings to a bound the enumerations" (*terminare* "to bound", stint 6).
+- **0030 ⟦p3⟧ ⟦s15⟧** *elementi vicem* "the place of an element" (the book as an elementary text); *aditus atque pons* "an approach and a
+  bridge".
+- **0030 ⟦p3⟧ ⟦s19⟧** *ut nos ad exquirendas alias qualitates, non solum propriorum doctorum, sed etiam nostrorum aliquid inveniendi incitator,
+  admitteret*: the nominative *incitator* stands in apposition to the subject of *admitteret*; "that he, an inciter of finding something not only
+  of the proper teachers but also of our own, might admit us to seeking out other qualities". Printed so in both printings; literal.
+- **0030 ⟦p3⟧ ⟦s20⟧** *quae sit hujusce propositionis sententia*: an indirect question with no mark, object of *contexit*; "what the sense of this
+  proposition is, the following order of the exposition has woven together".
+- **0030 ⟦p4⟧ ⟦s1⟧** (lemma) *ut cursor aut, pugillator*: the comma after *aut* is printed (both printings, TEI); kept, "as runner or, pugilist".
+- **0030 ⟦p4⟧ ⟦s4⟧–⟦s5⟧** (lemma) *a virtute studiosus* "from virtue one is called zealous (*studiosus*)". **Departure** from the glossary's
+  ethical *studiosus* "virtuous" (stint 6): the lemma's point is that *studiosus* is NOT named denominatively from *virtus*, and "virtuous" is
+  denominated from "virtue" in English, so it would make the English assert the opposite. "zealous" (stint 11's sense rendering) keeps the
+  point. Same in 0031 ⟦s23⟧–⟦s26⟧ (there Boethius's own examples are *probus*, *sapiens*: "upright", "wise").
+- **0031 ⟦p1⟧ ⟦s5⟧** *quales quidem quia alia qualitate participant*: *alia* (ablative) "in another quality", as printed.
+- **0031 ⟦p1⟧ ⟦s7⟧–⟦s14⟧** *pugil* "boxer", *pugillator* "pugilist", *pugillatorius* "pugilistic" (stint 11, kept apart: this is the passage the
+  distinction serves). *palaestra* "the palaestra", *palaestricus* "palaestric", *palaestrizare* "to wrestle", *pugillare* "to box".
+- **0031 ⟦p1⟧ ⟦s12⟧–⟦s13⟧** *Cur enim dicitur cursor, si interrogemur …? dicimus …*: direct questions, lower case after `?` kept (Pattern 8).
+- **0031 ⟦p1⟧ ⟦s14⟧** *pugillator qui nondum est pugilis* (all copies): genitive *pugilis*, "who is not yet of a boxer" (as 0028 ⟦p3⟧ ⟦s11⟧
+  *Pugilis*). Construes as a genitive of description; crux only.
+- **0031 ⟦p1⟧ ⟦s17⟧** *Ut hoc scilicet demonstraret …* a purpose clause printed as a sentence (hanging on ⟦s16⟧, the quoted lemma); kept.
+- **0031 ⟦p1⟧ ⟦s19⟧** Boethius's re-quotation of the lemma (*Non ita esse secundum potentiam naturalem, quemadmodum etiam in disciplinis…*) as
+  reported speech after *dicens*, roman, unquoted; rendered as he gives it.
+- **0031 ⟦p1⟧ ⟦s20⟧** *qui ad eas sunt continentes* "who are connected to them" (*continens* "connected", stint 8).
+- **0031 ⟦p1⟧ ⟦s21⟧** *Docuit igitur omnia quae a quibusdam qualitatibus dici putarentur, vere quoque a qualitatibus non praedicari*: rendered in
+  the printed order, "that all things which were thought to be said from certain qualities are also not truly predicated from the qualities";
+  the sense is "not all" (the limiting case of the nameless qualities follows). **Polarity-adjacent; for the blind read.**
+- **0031 ⟦p1⟧ ⟦s28⟧** *Dat … pluralitatis calculum* "gives the vote of plurality" (stint 1's *calculum* "vote").
+- **0031 ⟦p1⟧ ⟦s32⟧, ⟦s34⟧** two *quoniam* clauses printed as sentences (the first resumed by ⟦s33⟧'s *hoc addidit*, the second by ⟦s35⟧); kept as
+  fragments.
+- **0031 ⟦p1⟧ ⟦s33⟧** *aut quomodolibet, aliter, id est …*: the printed commas kept, "or in any way you please, otherwise, that is …".
+- **0031 ⟦p3⟧ ⟦s10⟧** *Contraria enim propriis nominibus … nominari, … habere tamen justitiam aliquam contrarietatem*: the objectors' view in
+  reported speech (infinitives, no governing verb but ⟦s9⟧'s *putant*); rendered as their claim, closed by *quod omnino falsum est* "which is
+  altogether false" (*omnino* with no negative).
+- **0031 ⟦p3⟧ ⟦s11⟧** *habitudines* "habitudes" (§0 stint 8).
+- **0031 ⟦p3⟧ ⟦s14⟧** *inauditio … invisio* "non-hearing … non-seeing" (the cited words in their bare form, as Boethius's examples of forms
+  nobody uses).
+- **0031 ⟦p4⟧ ⟦s3⟧** (lemma) ***nec omnino talium aliud*** "nor at all any other of such": a *non omnino*-class site (RUN.md ruling: by the sense
+  of the site, logged). Here the sense is total exclusion (no predicament but *quale* fits), so "at all", not "altogether". Logged for the
+  blind read's *non omnino* sweep.
+- **0031 ⟦p4⟧ ⟦s1⟧, ⟦s3⟧; ⟦p2⟧ ⟦s1⟧** *quale* as the category's name (*secundum quale*, *nisi quale*) "the of-what-quality" (stint 11 ruling);
+  *quale* as predicate "of what quality".
+- **0031 ⟦p5⟧ ⟦s2⟧** *idcirco quod neque qualitas, neque ad aliquid, neque ubi, nec quando, nec aliud ullum praedicamentum est, … nisi sub sola
+  qualitate*: printed *qualitas* in both printings (ours p131, w2 p131). As printed the sentence says justice is "neither quality … except under
+  quality alone", self-contradictory; the lemma it paraphrases (⟦p4⟧ ⟦s3⟧) has *nec quantitas*, so *quantitas* is what was meant. A real word,
+  not a negation, and it construes: by the stint-8 ruling, crux only, rendered literally ("neither quality"). ⚑ **Question for the
+  orchestrator:** this is the 210B *proprietas* / 0018 *maximae* class with a sharper edge (the English asserts a contradiction); if a `[cj:
+  *qualitas*; read *quantitas*, "quantity"]` is wanted, it is a one-bracket addition. **For the blind read.**
+- *hoc esse A quod B*: no instance in 0029–0031.
+
+**Glossary additions** (from 247A; one English each):
+| Latin | English | first | note |
+|---|---|---|---|
+| *color; coloratus* | colour | 247A | |
+| *rubor; rubeus; rubescere; ruber / rubrum* | redness; red; to blush; red | 247B / 247A / 247A / 255A | *rubeus* (the man) and *rubrum* (the colour) both "red", logged |
+| *pallor; pallidus* | pallor; pallid | 247C / 247A | |
+| *verecundia; timor; metuere; timere* | shame; fear; to be afraid; to fear | 247B | |
+| *innasci* | to be born (from) | 247A | stint 11 "to be born in" |
+| *probabilitas* | probability | 247B | *rationis probabilitas* "the probability of the reasoning" |
+| *praecordia* | the vitals | 247C | |
+| *aestus* | burning heat | 248A | kept apart from *calor* "heat" |
+| *decoquere; perurere* | to boil down; to burn through | 248A | |
+| *infans* | infant | 247D | |
+| *comessatio; comessator; comessari* | revelling; reveller; to revel | 248C | |
+| *dissolutio; solvi* | dissolution; to be dissolved | 248C / 248C | |
+| *dementia; demens; ira; iracundia; iracundus; iratus* | madness; mad; anger; irascibility; irascible; angered | 248D / 249C | |
+| *alienatio* | alienation | 248D | of the mind |
+| *contristatus* | saddened | 249A | |
+| *duplicitas* | doubleness | 249D | |
+| *persentire* | to feel through | 249D | |
+| *filum* | thread | 250A | *ordine et filo quodam* |
+| *possibilitas* | possibility | 250B | |
+| *promiscue* | indiscriminately | 250B | |
+| *calefacere* | to heat | 250B | *calefactio* "heating" (stint 11) |
+| *prolixitas; brevitas; planities; longinquitas* | prolixity; brevity; plainness; length | 250C | |
+| *figuratus; formosus* | figured; beautiful (*formosus*) | 251A | Latin kept beside where the derivation is the point |
+| *triangulum, triangulus; quadratum, quadratus; quadrangulus; circulus* | triangle; square; quadrangular; circle | 250D / 251A | |
+| *triangulatio; quadratura* | triangulation; quadrature | 251A | |
+| *geometrici* | the geometers | 251A | |
+| *dilatio* | extension | 251B | |
+| *rarus; spissus; raritas; spissitas; spissitudo* | rare; dense; rarity; density; denseness | 251B / 251C / 252A | *spissitas* and *spissitudo* kept apart |
+| *spongia; pumex; caverna; surculus; rima* | sponge; pumice; hollow; twig; cleft | 251D | |
+| *ferrum; adamas; argentum; lima* | iron; adamant; silver; file | 252A | |
+| *eminere; deprimere; extremitas* | to stand out; to press down; extremity | 252A | |
+| *elementum; aditus; pons; introitus* | element; approach; bridge; entrance | 252B | |
+| *incitator* | inciter | 252C | |
+| *aptitudo* | aptitude | 252D lemma | |
+| *palaestra; palaestricus; palaestrizare; pugillare* | the palaestra; palaestric; to wrestle; to box | 252D / 253C | |
+| *studiosus* (lemma 252D, of the denomination point) | zealous | 252D | departure, above |
+| *probus; sapiens; bonitas* | upright; wise; goodness | 254B | |
+| *denominatio* | denomination | 254B | as stint 9 |
+| *pluralitas* | plurality | 254C | stint 8 |
+| *medietas* (of colours) | the middle | 255A | stint 8 *medietas* "middle" |
+| *illiberalitas; imprudentia* | illiberality; imprudence | 255D | |
+| *surditas; caecitas; inauditio; invisio; visus; auditus* | deafness; blindness; non-hearing; non-seeing; sight; hearing | 256A | |
+| *subnectere* | to subjoin | 256C | *subjicere* "to subjoin" (stint 11, by sense) shares the English; logged |
+| *animus* (with *mens*) | spirit | 251D | departure, this site only (above) |
+
+**Polarity read (own).** Every *non / neque / nec / nullus / nihil / nisi / nunquam / nondum / minime / haud / ne* and every negating *in-/im-* in
+0029–0031 reread against the English. One fired (247C *innaturali*). No flip of ours. Checked closely:
+- **0029:** ⟦p1⟧ lemma (*non similiter*); ⟦p2⟧ s2 (*Non autem eodem modo*), s3–s4 (*non quod … sed quod*); ⟦p4⟧ s1 (*ex non longi temporis*), s5
+  (the `[cj:]`), s8 (*quod naturale non est*); ⟦p6⟧ s1 (*nondum natus*, *non naturales*), s3 (*nondum geniti*), s4 (*non quod*); ⟦p7⟧ lemma (*non
+  facile praeterit*); ⟦p8⟧ s3 (*non … solum*); ⟦p9⟧ lemma (*qualitates vero minime* ×3, *non enim dicimur*, *neque … nec*, *non naturales*, *omnino
+  immobiles* (no negative), *non enim iracundus*); ⟦p10⟧ s1 (*non obscura*), s2 (*immutabiliter permanerent*; *non qualitates*), s3 (*non permanet*,
+  *non vocatur*), s4 (*nullo modo*, *non qualitas*, *non ita*), s5 (*Non igitur … haud multo*), s8 (*non idcirco … sed si*), s10 (*non permanent*,
+  *non qualitates*), s16–s17 (*eo modo minime*), s19 (*non secundum … sed*), s20 (*non longa*); s25 (*ne aut … aut*).
+- **0030:** ⟦p1⟧ s3 (*nullus dubitat*), s6 (*non est qui dubitet*); ⟦p3⟧ s2 (*nec solum … sed etiam*, *non oportere*), s3 (*non qualitas*), s5
+  (*nullum corpus*), s6 (*non qualitas, nec … distat*), s7 (*neutra … neutra*), s8 (*non aequalis*), s10 and s12 (*Non igitur*), s13 (*Non sunt
+  tamen*), s15 (*nec perfectam*), s16 (*ne … nondum*), s18 (*non ingredientibus*), s19 (*non solum … sed etiam*); ⟦p4⟧ lemma (*non sint posita*, *non
+  contingit*, *a nulla qualitate*, *Non enim posita sunt*, *non dicitur*, *non denominative*, *Non autem in pluribus*).
+- **0031:** ⟦p1⟧ s5 (*non sit … non secundum eam*), s6 (*nullo proprio nomine*), s9 (*nondum … non secundum*), s10 (*non est*), s11 (*non eodem modo*,
+  *distincta non est*), s12, s14 (*nondum*), s16 (*non sunt posita*, *impossibile*), s17 (*non vocari*, *non esset*), s18 (*a nulla*), s19 (*non ex
+  potentia*, *Non ita*), s21 (above), s23 (*non dici*, *non secundum eam*), s25 (*nulla*), s26 (*neque … neque*, *non dicitur*), s27 (*non omisit*,
+  *non potest*, *non dicantur*), s32–s35 (*non dicerentur*, *non esset*, *non secundum nomen*, *non sit*, *neutra*, *non denominative*); ⟦p2⟧ lemma
+  (*non autem in omnibus*, *nihil contrarium*); ⟦p3⟧ s1 (*non est* ×2, *nullus*, *non habent*), s2 (*non potest*), s3–s7 (*Non est igitur*, *non
+  esse*, *nihil*, *non in omni*, *non est*, *nec … neque … neque … nec ulla*, *non esse proprium*), s9 (*non esse contrariam*, *non tamen*), s10
+  (*non contrarii*, *non sit inventum*), s11 (*nunquam … nisi*; *immutabiliter*), s12 (*neque … verum*), s14 (*Nullus … neque … nec*); ⟦p4⟧ lemma
+  (*Nullum … nec … nec … nec … nec omnino … nisi*); ⟦p5⟧ s2 (*neque qualitas* (above) *… nec … nisi*, *non est dubium*).
+
+**placitum sites:** none in 0029–0031 (grep confirmed).
+
+**Apparatus fired in 0029–0031:** 1 `[sic:]` (255A) · 0 `[var:]` · 0 `[d:]` · 1 `[cj:]` (247C, polarity) · 0 `[ed:]` · 0 `[nt:]` · 0 `[cn:]` · 0
+`[fig:]`. 2 pending patches (P30, P31).
+
+**verify-english 7769:** fails only on the missing chunks 0032–0044 (no other line).
+
+**For the blind read:** 0029 ⟦p4⟧ ⟦s5⟧ *innaturali* cj (POLARITY); 0029 ⟦p4⟧ ⟦s4⟧ *lecturus* / w2 *tecturus* (press variant); 0031 ⟦p5⟧ ⟦s2⟧
+*neque qualitas* (cj *quantitas*?); 0031 ⟦p1⟧ ⟦s36⟧ `[sic: *quaerunque*]`; 0031 ⟦p1⟧ ⟦s21⟧ *omnia … non praedicari* (polarity-adjacent); 0031 ⟦p4⟧
+⟦s3⟧ *nec omnino* "at all" (*non omnino* sweep); 0029 ⟦p4⟧ ⟦s7⟧ *calore* (*colore*?); 0030 ⟦p3⟧ ⟦s19⟧ *incitator*; 0030 ⟦p4⟧ ⟦s4⟧ *studiosus*
+"zealous" (departure); 0031 ⟦p1⟧ ⟦s14⟧ *pugilis*; 0029 ⟦p2⟧ ⟦s1⟧/⟦s4⟧ fragments; 0030 ⟦p3⟧ ⟦s2⟧ *animo* "spirit".

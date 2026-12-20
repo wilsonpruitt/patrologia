@@ -1,0 +1,61 @@
+{
+ "_note": "Stint-scoped plate-read record, C13l (stint 12) for 7769, 2026-12-20. MERGE INTO data/plate-reads.json under works.7769. Chunks 0029-0031 (247A lemma 'Albedo autem et nigredo'-256C '...ad aliud nobis est transeundum.'). Every page collated word by word against src/latin/7769/0029-0031 at 300 dpi (600 dpi at 247A 'pallidus. et', 247C 'lecturus' on ours and w3); corners read in all copies; candidates checked on w2 ((col+7)/2: p127 = 247/248 ... p131 = 255/256) and w3 ((col+13)/2: p130 = 247/248 ... p134 = 255/256). p127 is the part owed by stint 11 (col. 247 from the 247A lemma, col. 248, the foot). p131 is split: col. 255 and col. 256 to 256C 'transeundum.' collated here; the rest of p131 (the lemma 'Suscipit autem qualitas magis et minus...' and below) owed to stint 13 (chunk 0032).",
+ "7769": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf (first printing); PDF page = (column + 7)/2",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing), (column + 7)/2 (p127 = 247/248 ... p131 = 255/256); third copy raw/scans/pl064-w3/pl64-w3.pdf (first printing), (column + 13)/2 (p130 = 247/248 ... p134 = 255/256)",
+  "reads": [
+   {
+    "page": "p127",
+    "from": "0247A",
+    "to": "0248D",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "247 / 248 (ours; w2 p127 247/248; w3 p130 247/248)",
+    "found": "Running head AN. MANL. SEV. BOETII. The part owed by stint 11: col. 247 from the lemma 'Albedo autem et nigredo...' (italic, own paragraph) to the foot, all of col. 248, and the foot; collated word by word against chunk 0029 p1-p9 s5 ('...Quaecunque vero ex his quae facile'). 247C 'velut delictum lecturus effunditur': the first printing prints 'lecturus' (ours and w3 at 600 dpi: tall l without the t's crossbar); w2 p127 prints 'tecturus'. Both real words; first printing construes; TEI follows it: PRESS VARIANT, crux only. 247C 'si hoc ex innaturali passione contigerit, naturali facies rubore' printed so in all three copies: POLARITY [cj:] at 0029 p4 s5 (the work's own 'naturalis passio' s7, lemma p5). 247C 'eodem infectum calore' all copies (crux: 'colore'?). Worn-mark rule: 247B lemma 'timens pallidus . et unum-' a point with a space before and lower case after (ours 600 dpi); w2 'pallidus,et'; TEI comma. Over-inked blots at the left margin of 247C ('ex quadam', 'naturali', 'rationem.') read on w3 p130 and w2 p127; TEI agrees. Band letters (247 B at 'sensibus', C at 'vultum', D at 'eo quod'; 248 A-D) agree with the TEI. Foot viewed whole: no foot notes (a blot). No Greek; no figure."
+   },
+   {
+    "page": "p128",
+    "from": "0249A",
+    "to": "0250D",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "249 / 250 (ours; w2 p128 249/250; w3 p131 249/250)",
+    "found": "Running head IN CATEGORIAS ARISTOTELIS LIB. III. Collated word by word: chunk 0029 p9 s5 'et citius praetereunt' to p11 (lemma 'Quartum vero genus qualitatis est figura...' 250D, italic, own paragraph) and chunk 0030 p1 s1-s3 '...Figura enim quaedam vel' (250D). TEI agrees throughout. Broken sorts the TEI reads rightly: 250B 'qu.dam' (quodam). 249D 'qualitate .numerantur' a speck. Band letters agree with the TEI. Foot viewed whole: no foot notes. No Greek; no figure."
+   },
+   {
+    "page": "p129",
+    "from": "0251A",
+    "to": "0252D",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "251 / 252 (ours; w2 p129 251/252; w3 p132 251/252)",
+    "found": "Running head AN. MANL. SEV. BOETII. Collated word by word: chunk 0030 p1 s3 'pulchrior' to p4 s6 '...Non autem in pluribus hoc'. 252B 'ne eorum animos non | dum ad scientiam' (first printing: line end, no hyphen; w2 p129 'non-|dum'): TEI 'non dum' as two words: PENDING patch P30 (join; tier word-division ruling). Greek 252C Μετὰ τὰ φυσικὰ: grave accents read on w2 p129; TEI agrees. 251A 'nominatur: Has' colon (TEI colon). 252A 'na a est' broken t (TEI 'nata'). Left-margin blots in col. 251 (est, dictis, quantitas, quadam, sitio, lineae) read through. Band letters agree with the TEI. Foot viewed whole: no foot notes. No figure."
+   },
+   {
+    "page": "p130",
+    "from": "0253A",
+    "to": "0254D",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "253 / 254 (ours; w2 p130 253/254; w3 p133 253/254)",
+    "found": "Running head IN CATEGORIAS ARISTOTELIS LIB. III. Collated word by word: chunk 0030 p4 s6 'tale est; quae autem...' (end of lemma, 253A) and chunk 0031 p1 s1-s35 '...aut quomodolibet aliter ab ipsis, ut'. 253C 'qui nondum est pugilis' printed so (crux). Press variant 253A lemma: w2 'tale est : quae', first printing 'tale est; quae' (TEI semicolon). Band letters agree with the TEI (254B stands beside the line 'nominative non dici, ut virtus; nam cum virtus qua-'; TEI [0254B] after 'qualitas', within a line: no patch). Foot viewed whole: no foot notes. No Greek; no figure."
+   },
+   {
+    "page": "p131",
+    "from": "0255A",
+    "to": "0256C",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "255 / 256 (ours; w2 p131 255/256; w3 p134 255/256)",
+    "found": "Running head AN. MANL. SEV. BOETII. SPLIT PAGE. Collated word by word: chunk 0031 p1 s35 'non denominative' to p5 s2 '...ad aliud nobis est transeundum.' (256C). 255A first printing worn line starts (ours and w3 p134 600 dpi, the same): 'quae-|runque' in all copies (w2 p131 'quae-|runque' clean): Migne's non-word in both printings, no construing printing: [sic: *quaerunque*] at 0031 p1 s36. 255A 'rel quomodolibet' (first printing, a v broken at the line start, ours and w3); w2 'vel'; TEI 'rel': E11, PENDING patch P31. Press variant 255A: w2 'eamdem enim qualitas', first printing 'eadem' (TEI eadem). 256B 'neque qualitas, neque ad aliquid' printed so in both printings (crux, for the blind read). Band letters agree with the TEI. OWED to stint 13 (chunk 0032): p131 col. 256 from the lemma 'Suscipit autem qualitas magis et minus...' (256C) to the foot, and p131's foot. No Greek; no figure."
+   }
+  ]
+ }
+}
