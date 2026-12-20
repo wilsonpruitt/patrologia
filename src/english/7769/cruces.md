@@ -329,6 +329,18 @@ From stint 13 (chunks 0032–0034; the English already renders the plate at each
   no mark at the line end (ours p135 at 600 dpi; w3 p138); w2 p135 prints *considera-|tur;necesse*. The *igitur* clause cannot run on from the
   *in quibus* clause unpunctuated: E11 (punctuation), toward w2's semicolon. TEI line 6689. Inside ⟦s13⟧; the English has the semicolon.
 
+From stint 15 (chunks 0037–0039; the English already renders the plate at each):
+- **P35. 273B** (0037 ⟦p9⟧ ⟦s1⟧, lemma) `non sic oppoununtur` → `non sic opponuntur`. All three copies print *opponuntur* (ours p140 at 600 dpi, w3
+  p143, w2 p140). No copy prints *oppoununtur*: a digitization fault, plate read. TEI line 7247. The English has "are not so opposed".
+- **P36. 278A** (0039 ⟦p3⟧ ⟦s2⟧) `et negatione fieri negatio non potest, ut si` → `et negatione fieri non potest, ut si`. All three copies print *fieri non
+  potest* with no *negatio* (ours p142 at 600 dpi, w3 p145, w2 p142). No copy prints the intruded word: a digitization fault, plate read (as the
+  TEI stands, *negatio* has no verb and the sentence does not construe). TEI line 7543. The English has "it cannot come about that".
+- **P37. 276D** (0039 ⟦p1⟧ ⟦s3⟧) `rursusqua` → `rursusque`. The first printing prints *rursusqua* (ours p141 at 600 dpi), a non-word; w2 p141
+  (600 dpi) prints *rursusque*. E11. TEI line 7469. The English has "and again".
+- **P38. 276D** (0039 ⟦p1⟧ ⟦s3⟧) `quod trigidum est` → `quod frigidum est`. The first printing has a broken f, *trigidum* (ours p141 at 600 dpi), a
+  non-word; w2 p141 (600 dpi) prints *frigidum*, as the line above prints *frigidum* in both printings. E11. TEI line 7470. The English has "what
+  is cold".
+
 ## Stint 1 (chunks 0000–0001; 159A–167A; 3,248 Latin words)
 
 **Collation result.** Collated word by word at 300 dpi (half-column crops):
@@ -2480,3 +2492,223 @@ The TEI matches the first printing everywhere in the range: **no pending patch**
 to the orchestrator); 0036 ⟦p1⟧ ⟦s23⟧ *interest* (*inter est*); 0036 ⟦p1⟧ ⟦s31⟧ `[d: and many]`; 0036 ⟦p1⟧ ⟦s12⟧ *interea*, *propterea*;
 0036 ⟦p1⟧ ⟦s10⟧ *interesse*; 0035 ⟦p2⟧ ⟦s2⟧ *aut ut aliquid*; 0035 ⟦p6⟧ ⟦s14⟧ *similiter*; 0036 ⟦p1⟧ ⟦s30⟧ elliptical list; 0036 ⟦p5⟧ ⟦s8⟧
 *creaverit*; 0036 ⟦p8⟧ ⟦s2⟧ *vere*; 0036 ⟦p7⟧ ⟦s3⟧ *omnino non* "at all" (*non omnino* sweep); 270B press variants *is*/*si*, *quod*/*quo*.
+
+## Stint 15 (chunks 0037–0039; 270C *Hic verissima ratione*–280B; 4,314 Latin words)
+
+**Read first:** `data/briefs/BOETHIUS-C13-BRIEF.md` and the briefs it names (Tier C, C8–C10, C1, C12), `translate/boethius-c12/RUN.md` and
+`translate/boethius-c13/RUN.md` (incl. the 268C *negotiatione* ruling), `translation-style.md` (register, the plate rule, E11, Patterns 1, 7–11,
+18), §0–§2 and stints 1–14 above, and 0036 as the style anchor. 0039 was taken as well (room to spare).
+
+**The owed 0036 edit (orchestrator ruling, RUN.md 2026-12-20).** 0036 ⟦p1⟧ ⟦s24⟧ (268C) now reads "but he defined it by the negotiation
+[cj: *negotiatione*; read *negatione*, "by negation"] of each contrary." Pattern 18 form: the printed word's English ("negotiation") stays, the
+reading is in the bracket (as 0031 ⟦p5⟧ ⟦s2⟧). Class: a paraphrase that misnames its own lemma's defining term (the lemma 0035 ⟦p7⟧ ⟦s6⟧, ⟦s26⟧,
+⟦s35⟧ all *negatione*). Nothing else in 0036 was touched.
+
+**Collation.** Every page collated word by word at 300 dpi (600 dpi at 273B, 274D, 276D, 277D, 278A on ours; 271A, 272A, 276D on w2), corners first:
+- **p138** (269/270) col. 270 from *Hic verissima ratione* (270B, owed by stint 14) to the foot; **p139** (271/272); **p140** (273/274, f04);
+  **p141** (275/276); **p142** (277/278); **p143** (279/280) col. 279 whole and col. 280 to the end of the 280B lemma *…quaecunque tanquam affirmatio
+  et negatio opposita sunt.*
+- Corners: ours (col+7)/2 holds (p138–p143). w2 (col+7)/2 holds (p139 = 271/272 … p142 = 277/278). w3 (col+13)/2 holds (p143 = 273/274, p145 =
+  277/278).
+- **Foot notes: a checked zero** under col. 270 and on p139–p142, and under col. 279 (no number, asterisk or letter; each foot viewed whole).
+- **Greek:** 272A Περὶ ἑρμενείας (0037 ⟦p7⟧ ⟦s11⟧), read on w2 at 600 dpi: grave on the iota, acute on -εί-, the breathing worn; agrees with the TEI
+  and stint 1's read (Migne's spelling, kept). The English keeps the Greek as the Latin uses it.
+- No *placitum* (grep of 0037–0039: 0).
+- Band letters agree with the TEI on every page. Reader's ink on ours (p139 line 1 underline and dash before *Distat*; p141 margin brackets) is not
+  type: w2 has neither.
+- Plate reads: `data/briefs/7769-PLATE-READS-o.json`, one `"depth": "full"` entry per page (6; p138 and p143 partial).
+- **Owed to stint 16: p143 col. 280 from *In affirmatione, inquit* (280B) to the foot** (chunk 0040).
+
+**Figure f04 (0037 ⟦p8⟧ ⟦s1⟧, 273B).** Read label by label on ours (p140, 300 dpi) against `data/plate-figures/7769.tsv`: three small arcs at the top
+each marked *1*, two middle arcs each *2*, the great arc *3*; w2 p140 and w3 p143 print the same woodcut with the same numerals. The caption `1 · 1 · 1
+· 2 · 2 · 3` is right; the English carries it unchanged (numerals only, nothing to translate). No caption patch. The figure is the count of 0037 ⟦p7⟧
+⟦s20⟧–⟦s31⟧: four species joined pairwise, three differences at one step, two at two, one at three, six in all.
+
+The TEI matches the plate except P35–P38 (§2). Kept as printed, no marker:
+- **Press variants** (first printing = TEI; w2 differs; both construe): 271A w2 *privati* / *privari* (0037 ⟦p1⟧ ⟦s12⟧); 273B lemma w2 *nec alio
+  nullo modo* / *ullo* (0037 ⟦p9⟧ ⟦s1⟧: w2 doubles the negative; the first printing's *ullo* is the text, "nor … in any other way"); 277A w2 *inseriri*
+  / *inseri*; 277D lemma w2 *isti* / *istis*. Crux only.
+- **Worn marks** (first printing a point with lower case after; w2 and TEI a comma; worn-mark rule, TEI kept): 274D *tepidum. sed* (0038 ⟦p2⟧ ⟦s7⟧);
+  274D *includunt. et* (0038 ⟦p2⟧ ⟦s8⟧).
+- **277D** *et dat signum.proprium* (0039 ⟦p3⟧ ⟦s1⟧): a point mid-phrase in the first printing (ours, w3); none in w2 or the TEI. It does not construe
+  (*proprium* is the adjective of *signum*): E11, TEI kept, crux only (181D class).
+- Specks: 270B *facit· Videre*; 272C *sex : nam*; 273B lemma *sïc*; 277A *libid nem* (TEI *libidinem*), 277D *scilic t* (TEI *scilicet*); 280A
+  *dicitur·non*.
+
+**Markers (in 0037–0039): 1 `[cj:]`, 1 `[fig:]`.** 0 `[sic:]` · 0 `[var:]` · 0 `[d:]` · 0 `[ed:]` · 0 `[nt:]` · 0 `[cn:]`. Outside the range: 1 `[cj:]`
+added at 0036 ⟦p1⟧ ⟦s24⟧ by ruling (above).
+- **`[cj:]` 277D, 0039 ⟦p2⟧ ⟦s4⟧ (lemma) — POLARITY.** *Omnino autem eorum quae secundum complexionem ullam dicuntur, nihil neque verum, neque falsum
+  est*, printed so in all three copies (ours p142 at 600 dpi, w2 p142, w3 p145). As printed it says that of things said according to ANY complexion
+  nothing is true or false. That reverses the claim the lemma exists to make and contradicts itself and the work: the same sentence goes on *porro
+  autem quae dicta sunt, sine complexione dicuntur* (the reason given only works for things said without complexion); Boethius's paraphrase 0039 ⟦p3⟧
+  ⟦s9⟧ (*omnia … in quibus aut falsitas aut veritas invenitur, secundum aliquam complexionem dicuntur*), ⟦s10⟧, ⟦s14⟧–⟦s16⟧ (*quoniam sine complexione
+  dicuntur … ubi autem complexio non est, illic nec falsitas neque veritas est*); and the work's own formula *secundum nullam complexionem* (§0,
+  162B). The class is a negative printed dropped (*nullam* → *ullam*) against the work's own argument (the 182B/225B/243B/247C/267D precedents).
+  The English keeps "any" for *ullam*; the bracket follows: `[cj: *ullam*; read *nullam*, "no"]`. **For the blind read.**
+- **`[fig: f04 | …]`** 0037 ⟦p8⟧ ⟦s1⟧, above.
+
+**Sense, as printed** (crux only):
+- **0037 ⟦p1⟧ ⟦s1⟧** *perspicaciter intuentibus aliud quoddam est habere aliquid quod habetur*: no *quam*; "to those looking perspicaciously, to have
+  something is a certain other thing than what is had" ("than" carries *aliud … quod*; no word supplied beyond it).
+- **0037 ⟦p1⟧ ⟦s2⟧** *et hoc ipsum quod ex utrisque, fit ex eo scilicet qui videt et visu, quod est videre*: the plate's comma after *utrisque* kept;
+  "and this very thing which is from both, comes about, namely, from him who sees and from the sight, which is to see".
+- **0037 ⟦p1⟧ ⟦s5⟧** *videns* "the one seeing" (kept participial, against *is qui videt* "he who sees"). ⟦s6⟧ *geritur* "is carried on".
+- **0037 ⟦p1⟧ ⟦s8⟧** *et quid est sub habitu* (all copies *quid*): "and what is under the habit".
+- **0037 ⟦p1⟧ ⟦s11⟧** a printed fragment (a *Quod si* protasis closed by a point; its apodosis is ⟦s12⟧). Kept, with the point.
+- **0037 ⟦p2⟧ ⟦s2⟧** (lemma) *caecitas vero nullo modo homo dicitur*: taken with *homo* as subject, parallel to *caecus dicitur homo* and as Boethius's
+  own paraphrase reads it (⟦p3⟧ ⟦s1⟧ *caecitatem vero ipsum hominem nullus dicit*): "but a man is in no way called blindness".
+- **0037 ⟦p3⟧ ⟦s1⟧** *aequali tamen oppositionis vice funguntur* "yet they discharge an equal office of opposition" (*vice fungi*; 0036's *contrarietatis
+  vice* "by way of contrariety" is a different construction).
+- **0037 ⟦p5⟧ ⟦s2⟧** *Cur enim si … opponantur.* a question closed by a point in both printings: kept with the point (Pattern 8).
+- **0037 ⟦p6⟧ ⟦s3⟧** (lemma) *ut quae sedet ei quae non sedet*: "as the one, "he sits", to the one, "he does not sit"" (cited forms in quotation
+  marks, §1.3; no verb supplied).
+- **0037 ⟦p7⟧ ⟦s3⟧–⟦s4⟧** the example *Omnis homo est animal* (an affirmation) is printed after the definition of negation, and the negation's own
+  example (*homo lapis non est*) follows in ⟦s4⟧. Order as printed; no marker.
+- **0037 ⟦p7⟧ ⟦s10⟧** *Idcirco quod si quis nescit …* a sentence hanging on ⟦s9⟧; kept. *nesciturus est* "will … not know".
+- **0037 ⟦p7⟧ ⟦s14⟧** *id est hoc quod sub affirmatione dicit facere*: *facere* governs *hoc quod … dicit* (parallel to ⟦s15⟧ *non facere id quod negatio
+  submovet*): "that is, to do this which it says under the affirmation". Both sentences are verbless as printed.
+- **0037 ⟦p7⟧ ⟦s26⟧** *Nam primae ad secundam atque tertiam demonstrata est discrepantia …*: the reason for "there remains the third to the fourth"
+  would want the third's distance from the first and second; as printed it is the first's. It construes; crux only.
+- **0037 ⟦p7⟧ ⟦s28⟧–⟦s31⟧** the order of the six differences: relatives against the other three (3), privation-habit against contraries and
+  affirmation-negation (2), contraries against affirmation-negation (1). ⟦s31⟧'s colon and commas as printed.
+- **0037 ⟦p9⟧ ⟦s1⟧** (lemma) *neque enim dicitur hoc ipsum quod est oppositi* "for it is not said to be this very thing which it is of the opposite".
+  ⟦s2⟧ *caecitas vero visus non dicitur* "but blindness is not said to be of sight". ⟦s3⟧ *Amplius ad aliquid omnia, reciproce dicuntur* (comma as
+  printed). *dici ad* "to be said towards" (the relative formula, §0).
+- **0037 ⟦p10⟧ ⟦s1⟧** *Et caetera quidem quae sunt differentia perspicue superius in contrariorum differentia relativa oppositione ante praemissa sunt*:
+  *differentia* taken as the neuter plural participle ("which are differing"); *relativa oppositione* an ablative with no preposition, rendered
+  "with relative opposition" (the sense is the difference of contraries FROM relative opposition, 0021–0022). *praemittere* "to put first" (0000).
+  Crux only. **For the blind read.**
+- **0037 ⟦p10⟧ ⟦s7⟧–⟦s8⟧** ⟦s7⟧ is a *Quocirca si … quoniam …* protasis closed by a point (both printings); its apodosis (*recte privatio atque habitus …
+  numerata sunt*) ends ⟦s8⟧ after a comma. Kept as printed.
+- **0038 ⟦p1⟧ ⟦s3⟧** (lemma) *horum etiam erat aliquid medium …* runs on after a comma (no stop); kept. *ut igni calidum esse, et nivi candidum* "as
+  for fire to be hot, and for snow to be fair" (*candidus* "fair", §0 stint 6; *albus* "white").
+- **0038 ⟦p1⟧ ⟦s4⟧–⟦s5⟧; ⟦p3⟧ ⟦s4⟧–⟦s5⟧** *determinate* "determinately" kept apart from *diffinite* "definitely" (0034) and *indiffinite* "indefinitely";
+  *alterutrum* "one or the other" (0036), *utrumlibet* "whichever you please", *quod contingit* "whichever falls" (*contingere* "to fall (to)", stint 5).
+- **0038 ⟦p2⟧ ⟦s1⟧** *nec longior ordo possit aliquod creare fastidium*: "nor might a longer order create some distaste" (the *nec* clause continues the
+  *quod* of reason). *sejungere* "to sever".
+- **0038 ⟦p3⟧ ⟦s3⟧** (lemma) *sed neque quorum est medium, necessarium enim est omni susceptibili alterum istorum inesse*: no *aliquando* ("at some time");
+  as printed the reason is unrestricted, and the lemma's ⟦s1⟧ says it is not ALWAYS necessary. ⟦s4⟧ (*Quando enim jam natum fuerit …*) supplies the
+  restriction. No negative is in question; it construes; crux only. **For the blind read.**
+- **0038 ⟦p4⟧ ⟦s4⟧** *quando utrumque non habeat* "when it does not have either" (the *non* kept with the verb; sense: it has neither).
+- **0038 ⟦p4⟧ ⟦s13⟧** *Neque enim necesse est aut caecum esse, aut habentem visum diffinite subaudiendum est*: Boethius says "definitely" is to be
+  understood beneath the lemma's *necessarium*; no mark on the plate before *diffinite*. Rendered with the cited word in quotation marks and no mark
+  supplied: "For neither is it necessary either to be blind, or having sight "definitely" is to be understood beneath, …".
+- **0038 ⟦p4⟧ ⟦s17⟧** *Possunt enim utraque non esse in corporibus* "For both can be not in bodies" (the possibility of not-being; not "cannot").
+- **0038 ⟦p4⟧ ⟦s18⟧** *In privatione vero id et habitu non est*: *id* stands between the two nouns in all copies; "But in privation this, and in habit,
+  is not the case".
+- **0038 ⟦p4⟧ ⟦s19⟧** singular *poterit*, plural *possunt*, as printed. ⟦s22⟧ *fieri non potest nisi eorum habeat alterum* "it cannot come about unless it
+  has one of them" (positive requirement; checked).
+- **0038 ⟦p5⟧ ⟦s2⟧** (lemma) a verbless fragment (*Pravus enim … ut melior sit.*), kept. ⟦s3⟧ *vel modicum* "even a little"; *satis multum incrementum*
+  "a quite great increment". ⟦s4⟧ *vel quodcunque crementum sumpserit a principio* "or whatever growth he has taken from the beginning", as printed.
+  ⟦s5⟧ *nisi forte tempore suspensum sit* (neuter) "unless perhaps it be suspended by time".
+- **0039 ⟦p1⟧ ⟦s2⟧** *possunt in alterna variatis vicibus permutari* "can be changed into the alternate, by varied turns".
+- **0039 ⟦p1⟧ ⟦s5⟧** the Terence line *A labore proclivem ad libidinem* (roman after a colon, as printed): "From toil prone to lust", translated as
+  printed, no English Terence. *probitas* "uprightness" (kin to *probus* "upright"), *malitia* "malice".
+- **0039 ⟦p1⟧ ⟦s8⟧** *sapientium consuetudine confabulationeque comatur*: *comatur* in all copies ("be adorned", *comere*); *comitatur* is a possible
+  reading but *comatur* construes. Crux only. *consuetudo* "custom" here and at ⟦s10⟧ and 0038 ⟦p5⟧ (one English; the sense here is familiarity).
+- **0039 ⟦p1⟧ ⟦s9⟧** *deinde jam jamque aliquantulum bonus* "then now, and now, somewhat good".
+- **0039 ⟦p1⟧ ⟦s10⟧** *nec parvitate temporis praeveniatur, aut ei terminus mortis offecerit*: the *nec* carries over *aut* ("nor be forestalled …,
+  or the boundary of death have hindered him"); the English "nor … or" keeps the same scope. Polarity checked.
+- **0039 ⟦p1⟧ ⟦s12⟧** Boethius's quotation of the lemma (*Ab habitu ad privationem permutatio, a privatione vero ad habitum impossibile est*) has no
+  verb in its first member; kept. ⟦s14⟧ *crinitus* "long-haired", kept apart from the lemma's *comatus* "hairy".
+- **0039 ⟦p2⟧ ⟦s2⟧** (lemma) *et neutrum neque verum neque falsum est*: the doubled negative stays literal as "neither is either true or false" (§1.5:
+  the English keeps the sense; no flip). ⟦s3⟧ *et non est eorum alterum, neque verum, neque falsum* "and there is not one of them, either true, or
+  false".
+- **0039 ⟦p3⟧ ⟦s2⟧** *fieri non potest, ut si affirmatio vera sit, statim falsa negatio non sit; si negatio vera, affirmatio mendacii nota carere
+  possit*: both members under *fieri non potest*; "the mark of a lie". The English renders the plate at P36.
+- **0039 ⟦p3⟧ ⟦s5⟧** *nulla omnino neque veritas, neque falsitas* "no truth at all, nor falsity"; ⟦s7⟧ *nulla … neque falsitas, neque veritas est* "there is
+  … none, neither falsity, nor truth" (doubled negatives literal, sense kept).
+- **0039 ⟦p3⟧ ⟦s8⟧** *Eodem quoque se modo habet* "It is disposed in the same way" (*se habere* "be disposed", stint 4).
+- **0039 ⟦p3⟧ ⟦s11⟧** *Si quidem* (two words, all copies) is *siquidem* (attested spelling, Pattern 9): "Since indeed this is manifest by example too."
+- **0039 ⟦p3⟧ ⟦s16⟧–⟦s17⟧** the parenthesis contains a full stop on the plate (*… veritas est. In affirmationibus … reperitur)*); the stamper split it
+  across two stamps; kept.
+- **0039 ⟦p5⟧ ⟦s5⟧** *Quod igitur haec distant …, hoc scilicet quod …*: a printed fragment, kept. *utrumlibet eorum verum est* "whichever you please of
+  them is true" (the sense is "one or the other", as ⟦s5⟧'s end says *unam veram, unam falsam*); construes; crux only.
+- **0039 ⟦p5⟧ ⟦s11⟧** *et nondum sit genitus in lucem quidem editus non est*: no mark between *genitus* and *in lucem* on the plate; none supplied.
+- **0039 ⟦p5⟧ ⟦s14⟧** *Ille enim videt atque caecus est qui vivit atque subsistit*: *atque* (not *aut*) in all copies; "For he sees and is blind who lives
+  and subsists" (the living subject is the bearer of both predicates). Crux only. **For the blind read.**
+- ***non omnino* sweep (RUN.md ruling):** 0039 ⟦p4⟧ ⟦s2⟧ *cum non sit ipse Socrates omnino* "when Socrates himself is not at all"; ⟦p4⟧ ⟦s5⟧, ⟦p5⟧ ⟦s10⟧,
+  ⟦s13⟧, ⟦s14⟧, ⟦s16⟧ *omnino non sit / sint / est* "is / are not at all"; ⟦p5⟧ ⟦s6⟧ *neque omnino sit* "nor is at all"; ⟦s7⟧ *omnino non est, neque
+  omnino poterit* "is not at all, neither will he at all be able": all total (non-existence). ⟦p3⟧ ⟦s5⟧ *nulla omnino* "no … at all". 0039 ⟦p2⟧ ⟦s4⟧
+  *Omnino autem* and ⟦p5⟧ ⟦s13⟧ *omnino … necesse est* have no negative: "altogether". 0037 ⟦p1⟧ ⟦s1⟧ *an minime* "or not at all", ⟦p3⟧ ⟦s1⟧ no
+  *omnino*.
+- *hoc esse A quod B*: no instance in 0037–0039 (*idem … quod* "the same as" at 0037 ⟦p1⟧ ⟦s1⟧, ⟦p3⟧ ⟦s1⟧, ⟦p7⟧ ⟦s12⟧ is not the idiom).
+
+**Glossary additions** (from 270C; one English each):
+| Latin | English | first | note |
+|---|---|---|---|
+| *caecus; caecitas; caecum esse* | blind; blindness; to be blind | 270C | *visus* "sight" (stint 12) |
+| *privari; habitum habere* | to be deprived; to have a habit | 270C | *privatus* "deprived" |
+| *videns; videre* | the one seeing / seeing; to see | 270C | *is qui videt* "he who sees" |
+| *operari; geri; efficere* | to work; to be carried on; to bring about | 270C / 270D | |
+| *vice fungi* | to discharge the office | 271B | |
+| *affirmativus; negativus* | affirmative; negative | 271C lemma | |
+| *participatio; separatio* | participation; separation | 271D | *disjungere* "to disjoin" |
+| *instituere; incuriose; examinatius; indulgentius* | to instruct; carelessly; more searchingly; more indulgently | 271D / 272A | |
+| *submovere* | to remove | 272B | |
+| *reciproce* | reciprocally | 273B lemma | |
+| *praemittere* | to put first | 273C | as 0000 |
+| *malitia; bonitas* | malice; goodness | 273C | |
+| *mediatus; immediatus* | mediate; immediate | 274D / 275B | |
+| *determinate* | determinately | 274B lemma | kept apart from *diffinite* "definitely" |
+| *utrumlibet* | whichever you please | 274D | *alterutrum* "one or the other" |
+| *contrahere; sejungere* | to contract; to sever | 274B | |
+| *succendere* | to kindle | 274D | |
+| *corvus* | crow | 275C | |
+| *languere* | to languish | 276C lemma | *languor* "languor" |
+| *consuetudo; doctrina; proficere* | custom; teaching; to make progress | 276C lemma | |
+| *mobilior; suspendere* | more mobile; to suspend | 276C lemma | *mobilis* "mobile" (stint 8) |
+| *calvus; comatus; crinitus* | bald; hairy; long-haired | 276D lemma / 277C | kept apart |
+| *alternus; vicis* | alternate; turn | 276D | |
+| *proclivis; semita; probitas* | prone / downhill; path; uprightness | 277A | |
+| *Terentianus* | Terentian | 277A | |
+| *transitus* | passage | 271D / 277A | |
+| *discibilis; inserere* | learnable; to plant in | 277A | |
+| *obnoxius; illecebra; exuere; comere* | liable; enticement; to strip; to adorn | 277A–B | |
+| *confabulatio* | conversation | 277B | |
+| *intensio; parvitas; praevenire* | intension; smallness; to forestall | 277B | *intensio* stint 9 |
+| *procreare* | to produce | 277C | |
+| *mendacium* | lie | 278A | |
+| *gignere; edocere* | to beget; to teach thoroughly | 278C | |
+| *genitus; in lucem edere; alvus* | begotten; to bring forth into the light; womb | 279D | |
+| *subsistere* | to subsist | 279B | stint 8 |
+
+**Polarity read (own).** Every *non / neque / nec / nullus / nihil / nisi / nunquam / nondum / minime / quin* in 0037–0039 (0037: 31 *non*, 11 *neque*,
+2 *nec*, 4 *nullus*, 1 *nunquam*, 1 *minime*, 1 *quin*; 0038: 34 *non*, 12 *neque*, 8 *nec*, 1 *nullus*, 4 *nihil*, 3 *nisi*, 2 *nunquam*, 3 *nondum*;
+0039: 42 *non*, 33 *neque*, 3 *nec*, 6 *nullus*, 3 *nihil*, 4 *nondum*, 1 *minime*) reread against the English with the lemma in view. **One fired
+(277D *ullam*, above); no flip of ours.** Checked closely:
+- **0037:** ⟦p1⟧ s1 (*an minime*), s8 (*Non est … idem*), s13 (*neque … neque*), s14 (*non esse* ×2); ⟦p2⟧ lemma (*nullo modo*); ⟦p3⟧ s1 (*nullus dicit*, *non de
+  eo*, *dici non potest*, *non est dubium quin*: the *quin* is right, the claim positive); ⟦p5⟧ s2 (*non etiam … opponantur*); ⟦p6⟧ lemma (*Non est … neque*,
+  *nullum est*, *non sedet*, *non sedere*); ⟦p7⟧ s4 (*non est*), s8 (*non diffiniret*), s9 (*nihilo magis*), s10 (*nescit … nesciturus*), s12 (*non est idem …
+  non idem est*), s13–s17 (*non sedet*, *non sedere*, *non facere*, *non sunt*), s19, s30 (*non est … dubium*); ⟦p9⟧ lemma (*non sic*, *neque enim*, *non est*,
+  *nec … ullo*, *neque caecitas*, *non dicitur*, *non convertitur, neque*); ⟦p10⟧ s2–s3 (*non ita*, *Neque … neque*), s5 (*non eodem modo*), s6 (*Nullus …
+  nec*), s7 (*non dicitur*), s8 (*Neque enim*, *nunquam*, *neque convertitur*, *neque enim*, *non in eadem*).
+- **0038:** ⟦p1⟧ lemma (*nihil est medium* ×2, *nunquam necessitas*, *neque … neque … neque*, *nihil prohibet*, *non erat necessarium*, *non alterutrum*, *non
+  enim possibile … neque*, *non est necessarium*, *non alterutrum*); ⟦p2⟧ s1 (*nec longior*), s4 (*non necesse est* ×2), s5 (*non carent*), s6 (*non aliam,
+  nec utrumlibet*), s7 (*non venit*, *nec … nec … nec ullis*); ⟦p3⟧ lemma (*neutrum*, *neque enim semper*, *nondum*, *neque … neque*, *non erunt*, *nihil … sed
+  neque*, *non determinate*, *non enim necessarium*, *nunquam necessarium*, *sed non*, *secundum neutrum*); ⟦p4⟧ s2 (*non habent*), s3, s4 (*Non … semper*,
+  *utrumque non habeat*, *nondum*), s5 (*nec … non vident, nec … non possunt*), s6 (*non semper*), s10–s13 (*nullo modo*, *Non enim … sed*, *non aut … sed*,
+  *non potest*, *non diffinite*, *Neque enim*, *nondum*, *non diffinite*), s16–s19 (*non semper*, *non est*, *non esse*, *non est*, *non possunt*), s22 (*non
+  carent*, *non sint*, *non potest nisi*); ⟦p5⟧ lemma (*nisi alterum*, *nisi forte*, *neque … neque … nec*).
+- **0039:** ⟦p1⟧ s4 (*non potest*, *non per naturam*), s7 (*non esse*, *neque*), s9 (*non malus*), s10 (*nec … aut*, *non est dubium*), s12 (*non fit*, *nulla
+  ratione*), s15 (*non fit*); ⟦p2⟧ lemma (*nullo*, *neque enim*, *neque … neque*, *neutrum neque … neque*, *non est … neque … neque*, *sed neque*, *ullam*:
+  FIRED, *nihil neque … neque*); ⟦p3⟧ s1 (*minime*), s2 (*non potest … non sit … carere*), s4 (*nullus unquam*), s5 (*non solum non … nulla omnino neque … neque*),
+  s6–s7 (*neque … neque*, *nulla … neque … neque*), s9 (*nihil neque … neque*), s10 (*nulla affirmatione*, *non posse*), s13 (*nihil … neque … neque*), s15
+  (*sine ulla*), s16 (*non est … nec … neque*); ⟦p4⟧ lemma (*neque … necessarium*, *non sit*, *neque … neque*, *non sit … omnino*, *non sit, neutrum*, *non
+  semper*, *non est*, *nondum*, *non sit omnino*); ⟦p5⟧ s1 (*neque … neque*), s6 (*non subsistat neque omnino*), s7 (*non est, neque … nec*), s9–s13 (*Non
+  subsistente*, *non necesse*, *non sit*, *nondum* ×2, *non est* ×2, *non dicitur*, *non poterat*, *non sit*, *non est*), s14–s17 (*non sit*, *neque … neque*,
+  *nondum*, *non sint*, *non ita*); ⟦p6⟧ lemma (*non sit*, *non languere* ×2, *non sit* ×2).
+
+**placitum sites:** none in 0037–0039 (grep confirmed).
+
+**Apparatus fired in 0037–0039:** 1 `[cj:]` (277D, polarity), 1 `[fig:]` (f04). 4 pending patches (P35, P36 digitization; P37, P38 E11). Outside the
+range: 1 `[cj:]` (0036, by ruling).
+
+**verify-english 7769:** fails only on the missing chunks 0040–0044 (no other line).
+
+**For the blind read:** 0039 ⟦p2⟧ ⟦s4⟧ 277D `[cj: *ullam*; read *nullam*]` (polarity); 0036 ⟦p1⟧ ⟦s24⟧ `[cj: *negotiatione*]` (added by ruling); 0037 ⟦p10⟧
+⟦s1⟧ *quae sunt differentia … relativa oppositione*; 0037 ⟦p7⟧ ⟦s26⟧ *primae ad secundam atque tertiam*; 0037 ⟦p7⟧ ⟦s3⟧ affirmation example after the
+negation; 0037 ⟦p2⟧ ⟦s2⟧ construal of *caecitas … homo dicitur*; 0037 ⟦p9⟧ ⟦s1⟧ *hoc ipsum quod est oppositi*; 0037 ⟦p7⟧ ⟦s14⟧ *dicit facere*; 0038 ⟦p3⟧
+⟦s3⟧ lemma without *aliquando*; 0038 ⟦p4⟧ ⟦s13⟧ *diffinite subaudiendum*; 0038 ⟦p4⟧ ⟦s17⟧ *Possunt … non esse*; 0038 ⟦p4⟧ ⟦s18⟧ *id* placement; 0039 ⟦p1⟧ ⟦s8⟧
+*comatur*; 0039 ⟦p5⟧ ⟦s5⟧ *utrumlibet eorum verum est*; 0039 ⟦p5⟧ ⟦s14⟧ *videt atque caecus est*; 0039 ⟦p2⟧ ⟦s2⟧–⟦s3⟧ doubled negatives; *non omnino* sites
+listed above; 273B press variant w2 *nullo* / *ullo*.

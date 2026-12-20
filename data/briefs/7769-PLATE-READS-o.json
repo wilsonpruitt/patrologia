@@ -1,0 +1,71 @@
+{
+ "_note": "Stint-scoped plate-read record, C13o (stint 15) for 7769, 2026-12-20. MERGE INTO data/plate-reads.json under works.7769. Chunks 0037-0039 (270B 'Hic verissima ratione'-280B '...quaecunque tanquam affirmatio et negatio opposita sunt.'). Every page collated word by word against src/latin/7769/0037-0039 at 300 dpi (600 dpi at 273B, 273D-274D, 276D, 277D, 278A on ours); corners read; candidates checked on w2 ((col+7)/2: p139 = 271/272 ... p142 = 277/278) and w3 ((col+13)/2: p143 = 273/274, p145 = 277/278). p138 is the part owed by stint 14. p143 is split: col. 280 from 'In affirmatione, inquit' (280B) to the foot owed to stint 16 (chunk 0040).",
+ "7769": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf (first printing); PDF page = (column + 7)/2",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing), (column + 7)/2 (p139 = 271/272, p140 = 273/274, p141 = 275/276, p142 = 277/278); third copy raw/scans/pl064-w3/pl64-w3.pdf (first printing), (column + 13)/2 (p143 = 273/274, p145 = 277/278)",
+  "reads": [
+   {
+    "page": "p138",
+    "from": "0270B",
+    "to": "0270D",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "269 / 270 (ours; w2 p138 269/270)",
+    "found": "The part owed by stint 14: col. 270 from 'Hic verissima ratione' (270B, gutter C) to the foot '...Quod si etiam distat quod est habere ha-', collated word by word against chunk 0037 p1 s1-s11. TEI agrees throughout. Gutter D beside 'ratur, aliud est igitur videre' (TEI [0270D] before 'aliud'). Foot under col. 270 viewed whole: no foot notes. No Greek; no figure."
+   },
+   {
+    "page": "p139",
+    "from": "0271A",
+    "to": "0272D",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "271 / 272 (ours; w2 p139 271/272)",
+    "found": "Running head AN. MANL. SEV. BOETII. Collated word by word: chunk 0037 p1 s11 'bitum illo ipso' to p7 s29 '...a contrariis et ab affirmatione negationeque discre-' (272D foot). TEI agrees throughout. Ours line 1 'habitu qui habetur.-Distat' carries a reader's ink underline and dash (w2 'habetur.Distat', no mark): not type. 271A w2 'id quod est privati' / first printing 'privari' (TEI): press variant, crux. 271C 'Cur enim si ... opponantur.' a question closed by a point in both printings (kept). 272A Greek 'Περὶ ἑρμενείας' read on w2 at 600 dpi (grave on the iota, acute on -εί-; breathing on epsilon worn): agrees with the TEI and stint 1. 272C 'numero sex : nam si' (specks round the colon). Band letters A B C D agree with the TEI both columns. Both feet viewed whole: no foot notes. No figure."
+   },
+   {
+    "page": "p140",
+    "from": "0273A",
+    "to": "0274D",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "273 / 274 (ours; w2 p140 273/274; w3 p143 273/274)",
+    "found": "Running head IN CATEGORIAS ARISTOTELIS LIB. IV. Collated word by word: chunk 0037 p7 s29 'pat, duae sunt differentiae' to the end of 0037, and chunk 0038 p1-p2 s8 '...et ab his quoque quae, cum me-' (274D foot). Figure f04 (left col., 273B, between '...ad sequentis operis ordinem veniamus.' and the lemma) read label by label at 300 dpi: three small arcs at the top each '1', two middle arcs each '2', the great arc '3'; w2 and w3 print the same figure with the same numerals: caption '1 · 1 · 1 · 2 · 2 · 3' confirmed. 273B lemma prints 'opponuntur' (ours 600 dpi, w2, w3); TEI 'oppoununtur' is a digitization fault: PENDING P35. 273B lemma first printing 'nec alio ullo modo' (ours, w3; TEI), w2 'nec alio nullo modo': press variant (w2 doubles the negative), crux. 274D 'tepidum. sed' and 'includunt. et' (ours 600 dpi: points with lower case after; w2 commas; TEI commas): worn-mark rule, crux. Gutter B beside the top of f04 (left) / 'nivi candidum' (right); C beside 'ad illud ad quod dicitur' / 'rietates suscipere'; D beside 'bitu atque privatione est' / 'camus, exceptis': all agree with the TEI. Both feet viewed whole: no foot notes. No Greek."
+   },
+   {
+    "page": "p141",
+    "from": "0275A",
+    "to": "0276D",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "275 / 276 (ours; w2 p141 275/276)",
+    "found": "Running head AN. MANL. SEV. BOETII. Collated word by word: chunk 0038 p2 s8 'diata sint, tamen diffinite' to the end of 0038 (276D lemma '...dentes iterum orti sunt.'), then chunk 0039 p1 s1-s4 'Aliam rursus' to '...non per naturam sub-' (276D foot). TEI agrees except: 276D first printing 'rursusqua' (ours 600 dpi), w2 600 dpi 'rursusque': E11, PENDING P37; 276D first printing 'trigidum' (broken f, ours 600 dpi), w2 'frigidum': E11, PENDING P38. Reader's ink brackets in the left margin of col. 275 (not type). Band letters A B C D agree with the TEI both columns. Both feet viewed whole: no foot notes. No Greek; no figure."
+   },
+   {
+    "page": "p142",
+    "from": "0277A",
+    "to": "0278D",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "277 / 278 (ours; w2 p142 277/278; w3 p145 277/278)",
+    "found": "Running head IN CATEGORIAS ARISTOTELIS LIB. IV. Collated word by word: chunk 0039 p1 s4 'jectis eveniunt' to p4 s2 '...alterum autem falsum esse, cum enim' (278D foot). TEI agrees except: 278A 'In affirmatione enim et negatione fieri non potest' in all three copies (ours 600 dpi, w2, w3); TEI 'fieri negatio non potest' is a digitization fault: PENDING P36. 277D lemma 'secundum complexionem ullam dicuntur' printed so in all three copies (ours 600 dpi, w2, w3): POLARITY, [cj:] fired in the English (read 'nullam'; the lemma's own 'sine complexione dicuntur' and Boethius 278B-D). 277A 'A labore proclivem ad libid nem' (ours broken i; TEI 'libidinem'). 277B 'confabulationeque comatur' all copies (crux). 277D 'scilic t' broken e (TEI 'scilicet'). 277D first printing 'signum.proprium' (ours, w3: a point mid-phrase, no construe), w2 and TEI no point: E11, crux only. w2 press variants 'mentibus inseriri' and lemma 'isti necessarium' (first printing 'inseri', 'istis'; TEI = first printing): crux. Band letters A B C D agree with the TEI both columns. Both feet viewed whole: no foot notes. No Greek; no figure."
+   },
+   {
+    "page": "p143",
+    "from": "0279A",
+    "to": "0280B",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "279 / 280 (ours)",
+    "found": "Running head AN. MANL. SEV. BOETII. Collated word by word: chunk 0039 p4 s2 'Socrates sit, erit illud' to the end of 0039 (280B lemma '...quaecunque tanquam affirmatio et negatio opposita sunt.'). TEI agrees throughout. 280A 'dicitur·non sit' a speck (TEI no mark). Gutter B beside 'aut veritas, sed neque' (left) / 'tem verum' (right); C beside 'traria sunt'; D beside 'tur, si cum complexione': all agree with the TEI. Foot under the left column viewed whole: no foot notes. Partial page: col. 280 from 'In affirmatione, inquit' (280B) to the foot owed to stint 16 (chunk 0040). No Greek; no figure."
+   }
+  ]
+ }
+}
