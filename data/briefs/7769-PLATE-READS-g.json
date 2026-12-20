@@ -1,0 +1,61 @@
+{
+ "_note": "Stint-scoped plate-read record, C13g (stint 7) for 7769, 2026-12-20. MERGE INTO data/plate-reads.json under works.7769. Chunks 0014-0016 (201C DE QUANTITATE 'Quantitatis autem'-210B 'quantitatum proprietas ingreditur.'). Every page collated word by word against src/latin/7769/0014-0016 at 300 dpi (600 dpi at the p104 gutter letters); corners read in all three copies; candidates checked on w2 (pp. 105-109, (col+9)/2: p105 = 201/202, p106 = 203/204, p107 = 205/206, p108 = 207/208, p109 = 209/210) and w3 (pp. 107-111, (col+13)/2: p107 = 201/202 ... p111 = 209/210). Each page one full entry; p104 is the part owed by stint 6 (below the LIBER SECUNDUS head: DE QUANTITATE and its lemma in col. 201, all of col. 202 below the head); p108 is split: col. 209 whole and col. 210 to 210B 'ingreditur.' collated here; the lemma 'Amplius quantitati nihil est contrarium...' and everything below it in col. 210 (210B-D) is owed to stint 8 (chunk 0017).",
+ "7769": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf (first printing); PDF page = (column + 7)/2",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing), (column + 9)/2 here (p105 = 201/202 ... p109 = 209/210); third copy raw/scans/pl064-w3/pl64-w3.pdf (first printing), (column + 13)/2 (p107 = 201/202 ... p111 = 209/210)",
+  "reads": [
+   {
+    "page": "p104",
+    "from": "0201C",
+    "to": "0202D",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "201 / 202 (ours worn '20+'; w2 p105 and w3 p107 201/202)",
+    "found": "Running head IN CATEGORIAS ARISTOTELIS LIB. II. Collated word by word below the LIBER SECUNDUS head (owed by stint 6): col. 201 from the DE QUANTITATE head and the italic lemma 'Quantitatis autem, aliud quidem est discretum...' to the foot ('...aliquam accipit', chunk 0014 p1-p2 s3), and col. 202 below the head from 'qualitatem, ipsa enim materia' to the foot ('...alia modo partiamur, ut est', p2 s3-s12). GUTTER LETTERS (shared by both columns): B at the first line below the head (= TEI 0201B prologue / 0202B 'accipit [0202B] qualitatem'); a SECOND B at col. 202 'sionibus quam esse album' / col. 201 lemma line 1 (ours at 600 dpi and w3 p107: B, clearly; w2 p105: C); D at 'sumit intentionem' / 201 'Quod autem oratio'. No C anywhere in the first printing. The TEI reads that second mark as C for col. 201 (0201C) and B for col. 202 (the second [0202B]): PENDING anchor patch P19 (second [0202B] -> [0202C], w2 behind it). 202A 'Omnc enim corpus' (broken e; TEI Omne); 201D 'syl aba' (broken l). 202D 'alia modo partiamur' printed so (w2 p105 the same). Otherwise the TEI agrees. Foot viewed whole: signature PATROL. LXIV. 7; no foot notes. No Greek; no figure."
+   },
+   {
+    "page": "p105",
+    "from": "0203A",
+    "to": "0204D",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "203 / 204 (ours blotted '20?'/'204'; w2 p106 and w3 p108 203/204)",
+    "found": "Running head AN. MANL. SEV. BOETII. Collated word by word (chunk 0014 p2 s12 'Animalium alia sunt gressibilia' to chunk 0015 p1 s11 '...certe simul aliae'). Ours over-inked at the top of both columns (203A, 204A-B): those lines read on w3 p108 (first printing) and w2 p106. Greek 204A-B: lambda-omicron-gamma-omicron-sigma/nu x6 read on w2 p106 (accents acute, as stint 1: logos, logos, logon, logon, logon, logos); agrees with the TEI. 0203B, 0203C, 0203D, 0204A, 0204B, 0204C, 0204D at the printed letters. TEI agrees throughout. Foot viewed whole: no foot notes. No figure."
+   },
+   {
+    "page": "p106",
+    "from": "0205A",
+    "to": "0206D",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "205 / 206 (ours '205' blotted; w2 p107 and w3 p109 205/206)",
+    "found": "Running head IN CATEGORIAS ARISTOTELIS LIB. II. Collated word by word (chunk 0015 p1 s11 'partes vicinae movebuntur' to p5 s13 '...habere positionem par-'). Lemmata 205B-C 'Talium est autem et tempus et locus...' and 206A-B 'Amplius autem aliae quidem constant...' italic, own paragraphs; agree. 206D 'loco deesse; eo quod' a speck over a comma on ours; w3 p109 comma, w2 p107 a point-like comma; TEI comma kept. 205A 'movero ; caeteri' speck; TEI comma. TEI agrees throughout. Foot viewed whole: no foot notes. No Greek; no figure."
+   },
+   {
+    "page": "p107",
+    "from": "0207A",
+    "to": "0208D",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "207 / 208 (ours right corner worn '2?8'; w2 p108 and w3 p110 207/208)",
+    "found": "Running head AN. MANL. SEV. BOETII. Collated word by word (chunk 0015 p5 s13 'tium dicuntur' and the lemma 207A-B 'In numero autem non poterit...' to chunk 0016 p1 s25 '...Hac igitur divisione finita'). 207D 'Posterius enim futurum praesente, praesensque praeterito': comma in all three copies (ours, w3 p110, w2 p108); TEI semicolon = PENDING patch P20 (plate read). 208C 'vis significationis evertitur; hic vero': semicolon in the first printing (ours and w3 p110, the dot clear above the comma), w2 p108 comma, TEI comma = PENDING patch P21 (toward the first printing, C12 base-text ruling). 207A lemma 'habebit , sed magis' no question mark (none supplied). 208B 'scindapsus' printed roman. Foot viewed whole: no foot notes. No Greek; no figure."
+   },
+   {
+    "page": "p108",
+    "from": "0209A",
+    "to": "0210B",
+    "depth": "full",
+    "date": "2026-12-20",
+    "corners_checked": true,
+    "corners_read": "209 / 210 (ours '20S' = 209; w2 p109 and w3 p111 209/210)",
+    "found": "Running head IN CATEGORIAS ARISTOTELIS LIB. II. Collated word by word: col. 209 whole (chunk 0016 p1 s26 'transit ad caetera' through the lemma 209A-B 'Propriae autem quantitates hae solae...' and p3 to 'et mo-') and col. 210 to 210B '...quantitatum proprietas ingreditur.' (p3 s13). 209C 'album multum dicitur. non secundum se': point with lower case after in the first printing (ours and w3 p111), w2 p109 comma, TEI point = PENDING patch P22 (worn-mark rule, extended 2026-12-20; question for the orchestrator). 210A 'quod per se non est . secundum accidens': low point with a space before on ours, w3 p111 and w2 p109 commas, TEI comma (worn-mark rule, crux only). 210B 'quantitatum proprietas ingreditur' in all three copies (cj, not a patch). The lemma 'Amplius quantitati nihil est contrarium...' (210B) and the rest of col. 210 NOT collated: owed to stint 8 (chunk 0017). Foot viewed whole: no foot notes. No Greek; no figure."
+   }
+  ]
+ }
+}

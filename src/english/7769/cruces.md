@@ -257,6 +257,30 @@ From stint 6 (chunks 0011–0013; the English already renders the plate at each)
   line end and a capital after (ours p103; w3 p106); w2 p104 prints *sui ipsius.* E11 (punctuation, as 166D and P14). Both sentences stay
   inside ⟦s6⟧; the English has the stop.
 
+From stint 7 (chunks 0014–0016; the English already renders the plate at P20–P22; at P19 the English keeps the anchor exactly as the
+Latin chunk has it, so that verify passes until the fold):
+- **P19. 202C, ANCHOR** (0014 ⟦p2⟧ ⟦s5⟧) the SECOND `[0202B]` (*tribus constare dimensionibus [0202B] quam esse album*) → `[0202C]`. The
+  first `[0202B]` (⟦s3⟧ *aliquam accipit [0202B] qualitatem*) is right and stays. Plate: Migne's band letters stand in the gutter and serve
+  both columns. On p104 the gutter prints B at the first line below the *LIBER SECUNDUS* head (= 0201B, the prologue, and 0202B), a
+  **second B** at the line *sionibus quam esse album* (col. 202) / *Quantitatis autem, aliud quidem est discretum, aliud* (col. 201, the
+  lemma's first line), then D at *sumit intentionem* / *Quod autem oratio*. There is no C anywhere on the page in the first printing:
+  ours p104 at 600 dpi and w3 p107 both print B, unmistakably. **The second printing corrects it: w2 p105 prints C at the same line**
+  (600 dpi). The TEI already reads that one shared mark as C for the left column (`[0201C]` at the lemma) and as B for the right (the
+  second `[0202B]`), so it contradicts itself at a single printed letter. A column with A, B, B, D is not an address sequence (two
+  `0202B` anchors make migne.app/pl/64/202b ambiguous); E11 (the construing printing, w2) for the band letter, as for a non-word. Fold
+  edits the Latin anchor AND the English anchor in 0014 together (`[0202B] than to be white` → `[0202C] than to be white`), then
+  verify-english. Not a re-chunk; `colFirst`/`colLast` unaffected.
+- **P20. 207D** (0016 ⟦p1⟧ ⟦s9⟧) `futurum praesente; praesensque praeterito` → `futurum praesente, praesensque praeterito`. All three copies
+  print a comma (ours p107, w3 p110, w2 p108); the TEI has a semicolon. Punctuation, plate read.
+- **P21. 208C** (0016 ⟦p1⟧ ⟦s18⟧) `vis significationis evertitur, hic vero` → `vis significationis evertitur; hic vero`. The first printing prints
+  a semicolon (ours p107 and w3 p110, the dot clear over the comma); w2 p108 prints a comma and the TEI follows w2. Toward the first
+  printing (C12 ruling: the first printing is the base text).
+- **P22. 209C** (0016 ⟦p3⟧ ⟦s6⟧) `album multum dicitur. non secundum se` → `album multum dicitur, non secundum se`. The first printing prints a
+  point with lower case after (ours p108, w3 p111); w2 p109 prints a comma; the TEI keeps the point. Read as a worn comma by the
+  worn-mark rule as extended (2026-12-20: a point with lower case after, w2 a comma). **Question for the orchestrator:** the rule says
+  "keep the TEI/w2 mark", and here the two differ; I have read the site as a comma (the sentence runs on, *non secundum se* qualifies the
+  clause before it) and filed it as a patch. If the point is to stand, the English changes at that one mark and nowhere else.
+
 ## Stint 1 (chunks 0000–0001; 159A–167A; 3,248 Latin words)
 
 **Collation result.** Collated word by word at 300 dpi (half-column crops):
@@ -900,3 +924,171 @@ enim*), s2–s4 (above), s8–s13, s15–s17; prologue *Nec male … merear*, *n
 substantia* (polarity-adjacent); 0013 ⟦p1⟧ ⟦s4⟧ *nec … atque evenit contrarium* (scope of *nec*); 0011 ⟦p2⟧ ⟦s1⟧ unpunctuated *quid erit
 contrarium*; 0011 ⟦p1⟧ ⟦s1⟧ *a maximae proprio substantiae*; 0013 ⟦p1⟧ ⟦s8⟧ fragment; 0013 ⟦p1⟧ ⟦s10⟧ *substantiae … ejus*; 0012 ⟦p1⟧ ⟦s8⟧
 *bono melius*.
+
+## Stint 7 (chunks 0014–0016; 201C *DE QUANTITATE*–210B; 3,773 Latin words)
+
+**Read first:** the C13 brief and every file it names (tier brief, C8–C10, C1, C12 briefs, C12 RUN.md rulings, `translation-style.md`
+register, plate and pattern sections, the runbook's agent template), `translate/boethius-c13/RUN.md`, §0–§2 and stints 1–6 above, and
+0011–0013 as the style anchor. Chunk 0016 was taken as well (room to spare).
+
+**Collation.** Every page collated word by word at 300 dpi (600 dpi at the p104 gutter letters), corners first, in all three copies:
+- **p104** (201/202) below the *LIBER SECUNDUS* head (owed by stint 6): the *DE QUANTITATE* head, the lemma and the rest of col. 201, and
+  all of col. 202 below the head; **p105** (203/204); **p106** (205/206); **p107** (207/208); **p108** (209/210) col. 209 whole and col. 210
+  to 210B *…quantitatum proprietas ingreditur.*
+- Corners: ours (col+7)/2 holds (p104–p108; p104 right corner worn "20+", p108 left corner a broken "20S" = 209, the same in w3). w2
+  (col+9)/2 holds: p105 = 201/202 … p109 = 209/210. w3 (col+13)/2 holds: p107 = 201/202 … p111 = 209/210.
+- Ours is over-inked at the top of p105 (203A, 204A–B): those lines were read on w3 p108 (first printing) and w2 p106.
+- **Foot notes: a checked zero** on all five pages (no number, asterisk or letter; each foot viewed whole). No figure.
+- **Greek** 204A–B: λόγος, λόγος, λόγον, λόγον, λόγον, λόγος, read on w2 p106 (acute accents, as stint 1); TEI agrees; kept in the English as
+  the Latin uses it.
+- Plate reads: `data/briefs/7769-PLATE-READS-g.json`, one `"depth": "full"` entry per page (5).
+- **Owed to stint 8: p108 right column below 210B**: the lemma *Amplius quantitati nihil est contrarium…* and the rest of col. 210
+  (chunk 0017).
+
+**The `[0202B]` finding (owed by stint 6).** Migne's first printing prints **B twice** in the p104 gutter (ours at 600 dpi and w3 p107) and
+no C; the second printing (w2 p105) prints **C** at the second mark. The TEI reads the one shared mark as C for col. 201 and B for col.
+202. The second `[0202B]` should be `[0202C]`: PENDING anchor patch **P19** (§2). Not edited here: the Latin and English chunks both
+carry `[0202B]` twice, so verify passes, and the fold edits both together.
+
+The TEI matches the plate except P19–P22 (§2). Kept as printed, no marker:
+- **Worn-mark rule** (RUN.md): 210A *quod per se non est . secundum accidens est* (0016 ⟦p3⟧ ⟦s10⟧): a low point with a space before and lower
+  case after on ours; w3 p111 and w2 p109 print commas; TEI comma; the English follows it. P22 (209C) is the case where the TEI keeps the
+  first printing's point (§2, question).
+- Specks: 206D *loco deesse; eo quod* (0015 ⟦p5⟧ ⟦s12⟧; w3 comma, TEI comma), 205A *movero ; caeteri* (0015 ⟦p1⟧ ⟦s14⟧; TEI comma).
+- Broken sorts: 202A *Omnc* (TEI *Omne*), 201D *syl aba*, ours' blotted top of p105.
+- 0015 ⟦p6⟧ ⟦s2⟧ (lemma) *quomodo positionem aliquam habebit, sed magis*: no question mark in any copy; none supplied (Pattern 8).
+
+**Markers (1).**
+- **210B, 0016 ⟦p3⟧ ⟦s13⟧** `[cj: *proprietas*; read *proprietates*, "the properties"]`. All three copies print *viam inveniendi quantitatum
+  proprietas ingreditur* (ours p108, w2 p109, w3 p111). *proprietas* is a real word, so not E11 and not `[sic:]`; but as printed it is
+  the nominative and so the subject of *ingreditur*: "the property of quantities enters upon the way of finding", which takes the act
+  away from Aristotle, who is the subject of every verb of this kind in the passage (*transit*, *digerit*, *concludit*, *adjecit*), and
+  leaves *inveniendi* with no object. *viam inveniendi quantitatum proprietates ingreditur* ("he enters upon the way of finding the
+  properties of quantities") is what the next section does (the properties of quantity, *Amplius quantitati nihil est contrarium*).
+  **For the blind read.**
+
+**Sense, as printed** (crux only):
+- **0014 ⟦p2⟧ ⟦s1⟧, ⟦s3⟧, ⟦s9⟧** *de quantitate … proposuerit / proposuit*: "put forward quantity" (*de* + the subject of a treatise, as
+  ⟦s7⟧ *tractatus de quantitate* "the treatise on quantity").
+- **0014 ⟦p2⟧ ⟦s8⟧** *id enim sumit intentionem quod potest sumere diminutionem*: *hoc esse A quod B*, subject-first: "for what can take
+  diminution, that takes intension". *intentio* "intension" (C12 *intentio/remissio*).
+- **0014 ⟦p2⟧ ⟦s12⟧** *alia modo partiamur* (feminine *alia* with *modo*; ours p104, w2 p105): Pattern 9, "in another way". *ut est:* "as
+  is:" before the second division.
+- **0014 ⟦p2⟧ ⟦s26⟧** *quod ex quantitatibus constat, id quantitatem esse quis dubitet?*: subject-first, "who would doubt that what consists
+  of quantities is quantity?".
+- **0014 ⟦p2⟧ ⟦s31⟧** *Sed si quis fortasse dicat …* a protasis printed as a sentence; the answer comes at ⟦s33⟧ *Illi dicendum est*. Kept as a
+  fragment (as 0013 ⟦p1⟧ ⟦s8⟧).
+- **0014 ⟦p2⟧ ⟦s34⟧** *si quis dicat, permutatis syllabis, quod est Cicero, ceroci*: "if anyone should say, with the syllables changed about,
+  what is Cicero as *ceroci*".
+- **0014 ⟦p2⟧ ⟦s36⟧–⟦s42⟧** Boethius speaks as the translator of the lemma: *hoc addidi* "I have added this" (the lemma's *Dico autem
+  orationem cum voce factam*), *mendax translatio* "a lying translation", *transtuli* "I have translated". *translatio* here is his own
+  translating, so "translation", not §0's "transference" (the metaphor sense); logged below. His re-quotations of his own lemma
+  (⟦s37⟧ *Dico autem illam quae fit cum voce orationem*, ⟦s40⟧ *Dico vero …*) differ from the lemma's wording and are rendered as he gives
+  them ("Now I mean that speech which comes about with utterance"), roman and unquoted. ⟦s40⟧ ends in a stray accusative
+  (*praeter hanc solam quae fit cum voce orationem*), rendered "besides this speech alone which comes about with utterance".
+- **0014 ⟦p2⟧ ⟦s42⟧** *etiam hoc quod Latinam orationem minus esset conveniens*: accusative where a dative is wanted; "this too, which was
+  less fitting for Latin speech".
+- **0014 ⟦p1⟧** (lemma) *Est autem discreta quantitas, ut numerus et oratio*: "Discrete quantity is, for example, number and speech"; *omnino
+  autem non habeas … accipere* "thou canst not at all take" (*habere* + infinitive).
+- **0015 ⟦p1⟧ ⟦s9⟧** *Corpus quoque solidum cum diviseris, duas … superficies facies, quae cum conjuncta sint atque indivisa, punctum quidem
+  partium lineae intelligitur communis terminus*: the *quae* clause is left without its verb and the sentence turns back to the line's point,
+  as printed (ours p105, w2 p106); the English keeps the anacoluthon. ⟦s10⟧ is verbless (*Linea vero superficiei, superficies autem solidi
+  corporis*), kept.
+- **0015 ⟦p1⟧ ⟦s6⟧** *quoddam parvissimum*: "a certain smallest thing" (the late superlative printed).
+- **0015 ⟦p2⟧** (lemma) *Talium est autem et tempus et locus*: singular verb, "Of such things, moreover, is both time and place". Boethius
+  re-quotes it twice in 0015 ⟦p3⟧ ⟦s9⟧ as *Sunt autem talium et locus et tempus* and *Sunt autem talium et tempus et locus*: rendered as he
+  gives each ("And of such things are both place and time" / "… both time and place").
+- **0015 ⟦p3⟧ ⟦s2⟧–⟦s3⟧** *res illa demonstrat, quod*: "that thing shows, that".
+- **0015 ⟦p5⟧ ⟦s3⟧, ⟦s11⟧** *ne pereant* / *ut partes illae non pereant*: "that they do not perish" (the negative kept, not "that they
+  perish").
+- **0015 ⟦p5⟧ ⟦s12⟧** *Quod si quis dicat hanc rem loco deesse …* a protasis printed as a sentence; ⟦s13⟧ *Dicendum est* answers it. Kept.
+- **0015 ⟦p5⟧ ⟦s14⟧** *cujus neque partes pereunt, et sibi … conjunctae sunt*: "whose parts do not perish, and are … conjoined to one another".
+- **0015 ⟦p6⟧ ⟦s3⟧–⟦s4⟧** (lemma) *positionem vero non multum accipies* "but position thou wilt not much accept"; *sed et dictum est et non
+  amplius sumi hoc*, elliptical, "but it both has been said, and this no longer to be taken"; *siquidem nihil permanent* (plural verb with
+  *nihil*) "since nothing of them remains".
+- **0016 ⟦p1⟧ ⟦s11⟧–⟦s12⟧** Boethius's gloss of the lemma's *non multum*: *penitus non accipias* "thou mayest utterly not accept it"; *Multum
+  enim pro omnino videtur adjunctum, ac si diceret positionem vero non omnino accipies* "For 'much' seems to have been added for 'at all',
+  as if he said, but position thou wilt not at all accept". *omnino* with the negative is "at all" here (so too 0014 ⟦p1⟧ ⟦s6⟧): "not
+  altogether" would say position is partly accepted, the opposite of *penitus non*. **Polarity-adjacent; for the blind read.**
+- **0016 ⟦p1⟧ ⟦s15⟧** Boethius's re-quotation *Sed dictum est, et non est ultra hoc sumi* differs from the lemma (*sed et dictum est et non
+  amplius sumi hoc*); *est* + infinitive "it is not possible to take this any further" (as the lemma 0014 ⟦p3⟧ *est enim sumere* "it is
+  possible to take").
+- **0016 ⟦p1⟧ ⟦s16⟧** *nec ulla ratione poterit permanere*: "nor will it be able by any means to remain" (*ratio* in the idiom, by sense).
+- **0016 ⟦p1⟧ ⟦s18⟧** *ut scindapsus nihil quidem significat*: the nonsense word is cited as a word, in quotation marks ("scindapsus"),
+  unchanged.
+- **0016 ⟦p1⟧ ⟦s25⟧** *si tamen oratio nihil significans dici possit, his dictis ipse concludit dicens*: one printed sentence (commas);
+  "if, however, speech signifying nothing can be so called, with these things said he himself concludes".
+- **0016 ⟦p3⟧ ⟦s1⟧** *Principaliter aliquid esse dicitur, quod per se tale est quale esse demonstratur*: subject-first, "What is through itself
+  such as it is shown to be is said to be something principally". Likewise ⟦s7⟧ (*multum cursum illum dicat esse qui sit velocissimus*
+  "that that running which is swiftest is much"), ⟦s9⟧ ×2 (*multum esse album quod in multa jaceat superficie* "what lies in much surface is
+  much white"; *motum atque actionem multam quae …*), ⟦s10⟧ (*quod per se non est, secundum accidens est*).
+- **0016 ⟦p3⟧ ⟦s3⟧** *Ergo quemadmodum … ; et dicitur …*: the *quemadmodum* clause has no main clause of its own; kept as printed. ⟦s4⟧'s list
+  of quantities *per se* omits place (*linea, superficies, corpus, numerus, oratio, tempus*), as printed.
+- **0016 ⟦p3⟧ ⟦s6⟧** holds two printed sentences (*…multum dicitur. [0209D] Actio quoque…*): the stamper did not split at the anchor;
+  both stay inside ⟦s6⟧, anchor in place (as 0003 ⟦s94⟧). *multam aegritudinem* "a sickness much" kept literal (the word is the point).
+- **0016 ⟦p3⟧ ⟦s9⟧** *proprio termino rationis includere*: "to include it within the proper term of an account" (*terminus* of a definition
+  keeps "term"; see the glossary below for *communis terminus*).
+
+**Glossary additions** (from 201C; one English each):
+| Latin | English | first | note |
+|---|---|---|---|
+| ***communis terminus; terminus*** (of a continuum) | **common boundary; boundary** | 201C | **Departure from §0/stint 2 *terminus* "term"**: here the limit where the parts of a continuum meet (point, line, surface; *Lineae termini puncta sunt*), the geometric sense 7784 renders "boundary". "Common term" would read as logic. *terminus* of a definition keeps "term" (209D *proprio termino rationis*). |
+| *particula* | particle | 201C | the lemma's word, kept apart from *pars* "part" |
+| *copulare; conjungere; jungere; nectere; continuare* | to couple; to conjoin; to join; to knit; to continue | 201C / 201C / 203B / 207A / 206C | kept apart |
+| *continuus; continuatio; continuatim; continentia* | continuous; continuation; continuously; contiguity | 201C / 202B / 207A / 206D | |
+| *discretus; disgregatus; disjunctus; separatus* | discrete; sundered; disjoined; separated | 201C / 202D / 203B / 201C | *disgregare* "to sunder" (stint 2) |
+| *positio* (of parts) | position | 201C | §0 "position" for the category, "positing" for names |
+| *ad se invicem* | with respect to one another | 201C | "towards" reserved for *ad aliquid* (§0); "relation" reserved for *relatio* |
+| *linea; superficies; planum; punctum* | line; surface; plane; point | 201C / 201C / 204C / 204C | |
+| *corpus solidum; soliditas; crassitudo* | solid body; solidity; thickness | 204C / 205B | |
+| *longitudo; latitudo; altitudo; dimensio; spatium* | length; breadth; height; dimension; space | 202A | |
+| *praesens; praeteritum; futurum* | present; past; future | 205B | of time |
+| *intentio; diminutio* | intension; diminution | 202D | C12 *intentio* "intension" |
+| *afficere* | to affect | 202A | *afficitur qualitate* |
+| *accipere* | to accept | 201D / 202A | as 0013 ⟦s14⟧; *suscipere* "receive", *recipere* "admit" (stint 6) |
+| *constare ex* | to consist of | 201C | as 0000–0013 ("consist"); bare personal *constare* "to stand" (stint 5; 207C *positio … constat* "stands") |
+| *quantum; multus, multum* | how much; much | 209A | §0 *quantum* "how much" |
+| *per se; per accidens; secundum se* | through itself; through accident; according to itself | 209A | *secundum accidens* "according to accident" (§0) |
+| *propriae quantitates; proprie* | proper quantities; properly | 209A | |
+| *ordo; inordinatus* | order; unordered | 207D / 208D | |
+| *cogitatio; ratiocinatio* | thought; reasoning | 204A | *animi cogitatio* "the thought of the mind" |
+| *translatio; transferre* (translating) | translation; to translate | 204A / 204B | **Departure from §0 "transference / to transfer"** (the metaphor sense): here Boethius's own translating of Aristotle |
+| *syllaba* | syllable | 201D | |
+| *ternarius* | the ternary | 207D | with stint 6's arithmetical terms |
+| *apponere* | to set beside | 203D / 204D | |
+| *explicare; digerere* | to unfold; to set out | 204D / 206B | |
+| *velocitas; velox* | swiftness; swift | 209D | |
+| *modius; virgula; fistula* | peck; little rod; pipe | 205A / 204D / 208A | |
+| *pelagus; fluvius; amnis; alluvio* | the sea; river; stream; flood | 208A–B | |
+| *aes* | bronze | 205A | |
+| *scindapsus* | "scindapsus" | 208C | the nonsense word, cited |
+
+**Polarity read (own).** Every *non / neque / nec / nullus / nihil / nisi / minime / nunquam / nondum* in 0014–0016 reread against the
+English. No flip; nothing fired on a negation (the one `[cj:]` above is not a negation). Checked closely: 0014 ⟦p1⟧ s5–s6 (*nullus est … ad nullum
+… omnino autem non habeas*), s9–s10 (*ad nullum*, *Non enim est*); ⟦p2⟧ s1 (*ac non de qualitate*), s3 (*non omnis res*, *sub qualitatem vero
+minime*, *qualitate vero nulla*, *non autem omnis res*), s8 (*nihil est contrarium … non recipit … nec quantitas recipit*), s12 (*alia non
+gressibilia*), s14 (*et quae non haberent*), s17 (*nullo communi termino*), s20 (*nemo dubitat*), s21 (*non potest inveniri*), s22 (*nullus
+inveniet*), s23 (*Nullus enim numerus*), s28–s29, s32 (*nihil significabit*), s33 (*sive nihil significent … nullus est*), s34–s36, s38–s42
+(*nulla alia oratio … nequid deesset*); 0015 ⟦p1⟧ s5 (*divisa non esset*), s6 (*non possit*), s13–s14 (*non est*, *non moventur*, *non
+omnia*, *nec granum*), s16 (*Non autem … nullaque res*), s17–s18 (*non erit pars*, *non erunt partes*); ⟦p4⟧ lemma (*ex non habentibus*);
+⟦p5⟧ s2 (*nullam partium*), s3 (*ne pereant*), s4 (*non pereunt*), s6–s7, s11 (*non pereant*), s12 (*in loco non sit … non poterit*), s14
+(*neque partes pereunt*), s15; ⟦p6⟧ lemma (*non poterit quisquam*, *neque illae*, *non enim permanent*, *non est permanens*, *non multum*, *non
+amplius*, *non erit*, *nihil permanent*); 0016 ⟦p1⟧ s1 (*nullam positionem*), s2–s5 (*nec partes*, *non est ex iis*, *nec vero possis*, *nihil
+horum*, *neque … nec*, *non permanent*, *non dicitur*), s6 (*in nulla unquam statione*, *non permanent*, *non dicitur*), s7, s10, s11–s12
+(above), s13 (*cum nondum … permista est*), s14 (*nec … nec … nec cum*), s15 (*non est ultra*), s16 (*nec ulla ratione*, *non possunt*), s17,
+s18 (*nihil significet, nec ordinem*, *nihil quidem*, *nulla est … nihil interest*), s19–s20 (*nec ordo*, *dici non potest quae nihil*, *nulla
+est oratio, quae ordinem non habeat*), s24–s25; ⟦p2⟧ lemma (*neque enim horum singulum*, *aliorum vero nihil*); ⟦p3⟧ s2 (*non per se*, *color
+non est*), s5–s6 (*non per se*, *non idcirco quod*, *non quoniam*, *non secundum se*, *non per se, nec principaliter*), s7 (*non utitur*), s8
+(*non quantitas … non quanti*), s9 (*non per se*), s10 (*per se non est*, *non per se*), s12 (*non sunt*).
+
+**placitum sites:** none in 0014–0016.
+
+**Apparatus fired in 0014–0016:** 0 `[sic:]` · 0 `[var:]` · 0 `[d:]` · 1 `[cj:]` (210B) · 0 `[ed:]` · 0 `[nt:]` · 0 `[cn:]` · 0 `[fig:]`. 4 pending
+patches (P19 anchor, P20–P22 punctuation).
+
+**verify-english 7769:** fails only on the missing chunks 0017–0044 (no other line).
+
+**For the blind read:** 0016 ⟦p3⟧ ⟦s13⟧ *proprietas* cj; 0016 ⟦p1⟧ ⟦s11⟧–⟦s12⟧ *non multum* / *non omnino* "at all" (polarity-adjacent); 0015
+⟦p1⟧ ⟦s9⟧ anacoluthon; 0014 ⟦p2⟧ ⟦s8⟧ *id … quod* subject-first; 0014 ⟦p2⟧ ⟦s34⟧ *quod est Cicero, ceroci*; 0014 ⟦p2⟧ ⟦s42⟧ *Latinam orationem …
+conveniens*; 0015 ⟦p6⟧ ⟦s4⟧ lemma ellipsis *et non amplius sumi hoc*; 0016 ⟦p3⟧ ⟦s3⟧ no main clause; 0016 ⟦p1⟧ ⟦s25⟧ *si tamen … his dictis*;
+0016 ⟦p3⟧ ⟦s6⟧ P22 comma (if the orchestrator rules for the point).
