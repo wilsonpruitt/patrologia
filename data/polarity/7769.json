@@ -1,0 +1,11 @@
+{
+ "idno": "7769",
+ "method": "blind-opus-read-of-pair",
+ "sweep": "ad-hoc",
+ "chunksRead": 45,
+ "sites": 34,
+ "ours": 13,
+ "units": [],
+ "date": "2026-12-20",
+ "note": "Three blind Opus readers by range (A 0000-0014, B 0015-0028, C 0029-0044). 34 dispositions: 18 fixed (13 ours: 4 negation - 160A non nimium doubled, 254D non secundum nomen scope, 257D indubitate non possit scope, 290C non omnino 'not in every case'; 9 construal - 159C nomen est hominis, 232C sensatum 'the sentient', 233A una earum/altera ablatives of comparison, 219C nunc quid sit, 225D reddit 'returns', 237B fieri; enim, 254A ergo, 276C vel 'even', 288A cujus causa erat; 5 register incl. 161C fere 'hardly', 220B 'no denomination', 242C excepto ut non), 4 new [cj:] in 5 markers (215D/216B lemma maximae->maxime x2, 264D ut aliquid->ut ad aliquid, 238C omnino verum->non omnino verum (dropped negative, class 2), 267C interea->inter ea), 10 crux only, 2 rejected (213A nec ... videantur, 247C lecturus). All 12 existing [cj:] agreed by their readers. Reports data/briefs/7769-BLIND-READ-{A,B,C}.md; dispositions in src/english/7769/cruces.md."
+}

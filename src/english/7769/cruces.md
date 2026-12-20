@@ -1675,7 +1675,7 @@ The TEI matches the plate throughout 229A–238B. **No pending patch** (P-number
 | *quadratura circuli* | the squaring of the circle | 230A lemma | |
 | *angularis* (line) | angular line | 230D | the diagonal of f03 |
 | *spatium quatuor laterum* | a space of four sides | 230D | |
-| *sensile; sensatum* | the sensile; the sensed | 231D lemma / 232C lemma | Aristotle's lemma words, kept apart from *sensibile* "sensible" |
+| *sensile; sensatum* | the sensile; the sentient | 231D lemma / 232C lemma | Aristotle's lemma words, kept apart from *sensibile* "sensible". *sensatum* was "the sensed" until the blind-read fixer (B1): at its one site (232C lemma) it is the sense-endowed animal (*simul enim et animal fit et sensus*), so "the sentient" |
 | *sentire* | to sense | 231D | |
 | *gustabile; gustare* | tasteable; to taste | 233C / 232C | |
 | *comprehendere* / *complecti* | to comprehend / to embrace | 230C | |
@@ -3070,3 +3070,124 @@ glossary row updated. Grep of the whole English: no other "virtuous"; every othe
 
 **Gates after the fold:** `verify-english 7769`: OK, 45 chunks. `plate-gate 7769`: FAILED on 0255A 0031 `[sic: *quaerunque*]` only
 (0 recorded plate reads: the stint plate-read files are not merged yet; the merge clears it).
+
+## Blind read (A, B, C): findings and fixes
+Fixer pass, 2026-12-20. Reports `data/briefs/7769-BLIND-READ-{A,B,C}.md` (A 0000–0014, B 0015–0028, C 0029–0044); orchestrator rulings
+in `translate/boethius-c13/RUN.md` ("Rulings for the fixer"). Each finding re-read Latin twin against English; edits minimal, inside the
+stamped sentence; no ⟦p⟧/⟦s⟧ stamp, column anchor or existing marker moved (checked by diff of stamps and anchors on every edited chunk).
+No Latin chunk edited. Totals: **34 findings: 18 fixed** (13 ours, 5 register), **4 new `[cj:]`** (5 markers), **10 crux only**, **2 rejected**.
+Our negation defects fixed: A1 (doubled), C1 and C9 (scope), C2 (*non omnino* value); register fixes touching a negative: A3, B9, B12.
+
+### Fixed (before → after)
+- **A1 0000 ⟦p1⟧⟦s18⟧ 160A** *cujus non nimium ingredientium mentes capaces esse potuissent* (one *non*, rendered twice): "of which the minds
+  of those entering not very far could not have been capable" → "of which the minds of those entering could not have been very capable".
+- **A2 0000 ⟦p1⟧⟦s12⟧ 159C** *id quod dicitur homo, nomen est hominis*: *hominis* had been folded into the apposition. "of that which is said,
+  "man", "name" is the name, which is" → "that which is said, "man", "name" is the name of "man", which is".
+- **A3 0000 ⟦p1⟧⟦s34⟧ 161C** *Nec illud fere dubium est* (*fere* under a negative = "hardly"): "Nor is that almost doubtful" → "And that is hardly
+  doubtful".
+- **A8 0013 ⟦p3⟧⟦s3⟧ 201B** *ne hoc quidem ipsum consulis vacat officio*: "is free of the office of a consul" → "lies outside the office of a
+  consul" (removes the reversed reading "is exempt from").
+- **B1 0023 ⟦p10⟧⟦s1⟧ 232C** (lemma) *simul cum sensato*: the sense-endowed animal (the lemma's own *simul enim et animal fit et sensus*); "the
+  sensed" made the lemma contradict ⟦s2⟧ *Sensile autem ante est*. "together with the sensed" → "together with the sentient". **Every *sensat-*
+  site in the work checked: this is the only one** (grep of all 45 Latin chunks); the English "sensed" elsewhere renders *sentiri* (verb),
+  untouched. Glossary row (*sensile; sensatum*) updated.
+- **B2 0024 ⟦p1⟧⟦s12⟧ 233A–B** *cum quaelibet res una earum prior sit, et altera prior erit* (*una*, *altera* ablatives of comparison): "when any
+  one of them is prior, the other too will be prior" → "when any thing whatever is prior to one of them, it will be prior to the other too".
+- **B6 0019 ⟦p6⟧⟦s25⟧ 219C** *jam diximus nunc quid sit; quod ait …, requirendum est*: "we have already said now what it is; what he says, …, must
+  be inquired into" → "we have already said; now what it is, what he says, …, must be inquired into" (the plate's point after *sit* is not moved
+  in the Latin; the English construes *nunc quid sit* with *requirendum est*).
+- **B7 0021 ⟦p4⟧⟦s7⟧ 225D** *statim reddit ex more conversio* (intransitive; cf. ⟦s3⟧ *mox redit consueta conversio*): "renders" → "returns".
+  *reddit* stands in the Latin; no `[sic:]`.
+- **B9 0020 ⟦p2⟧⟦s7⟧ 220B** *Omnis autem denominatio non est id quod …* (none is): "But every denomination is not that which" → "But no
+  denomination is that which".
+- **B11 0025 ⟦p3⟧⟦s2⟧ 237B** *duplus est fieri; enim nullo modo potest, ut …* (*enim* cannot open its clause; the sense is *… duplus est; fieri
+  enim nullo modo potest, ut …*): "towards which the quaternary is double to come about; for in no way is it possible that" → "towards which the
+  quaternary is double; for it can in no way come about that". The printed point stays in the Latin (Pattern 8); the English follows the
+  construal.
+- **B12 0027 ⟦p5⟧⟦s32⟧ 242C** *hoc tantum excepto, ut non eas vis aliqua major … impellat et destruat*: "this alone excepted, that some greater
+  force of some change does not drive them and destroy them" → "this alone excepted: that no greater force of some change drive them and
+  destroy them".
+- **B13 0026 ⟦p1⟧⟦s2⟧ 238B** *manum foras exerat*: "should put a hand out of doors" → "should put a hand out".
+- **C1 0031 ⟦p1⟧⟦s34⟧ 254D** *vel posito nomine non secundum nomen quae sunt, qualia denominative dicuntur*: the *non* governs *dicuntur*; the
+  English asserted they ARE said denominatively, against the sentence's own *neutra … denominative fit*. "those which are not according to the
+  name are said denominatively of what quality" → "the things which are of what quality are not said denominatively according to the name".
+- **C2 0043 ⟦p4⟧⟦s3⟧ 290C** *quod commutatur non omnino neque generatur, neque corrumpitur* (ruled: "not in every case"): "is not altogether
+  either generated or corrupted" → "is not in every case either generated or corrupted".
+- **C6 0042 ⟦p4⟧⟦s1⟧ 288A** *ea quidem cujus causa erat*: "that one, namely, of which it was the cause." → "that one, namely, on account of which
+  the other was." (judged; reasoning below).
+- **C8 0031 ⟦p1⟧⟦s23⟧ 254A–B** *nam cum virtus qualitas sit …, ergo quicunque …*: *ergo* had been smoothed to "yet". "for although virtue is a
+  quality … yet whoever" → "for when virtue is a quality … then whoever".
+- **C9 0032 ⟦p2⟧⟦s22⟧ 257D** *quibus indubitate comparatio inveniri non possit*: the adverb had gone under the negation. "comparison cannot
+  undoubtedly be found" → "comparison undoubtedly cannot be found".
+- **C10 0038 ⟦p5⟧⟦s4⟧ 276C** (lemma) *vel quodcunque crementum sumpserit* (*vel* "even", as ⟦s3⟧ *vel modicum* "even a little"): "or whatever
+  growth he has taken" → "even whatever growth he has taken".
+
+### New `[cj:]` (Pattern 18: the printed word's English stays, the reading in the bracket)
+- **B5 0018 ⟦p4⟧⟦s1⟧ and ⟦s5⟧ 215D–216B** (lemma, both sites) *maximae quantitatis*: Boethius's own adjacent paraphrase reads the adverb on both
+  sides (0018 ⟦p3⟧⟦s8⟧ *ad maxime propria … regressus est*; 0019 ⟦p1⟧⟦s1⟧ *Quantitatis proprium apertissime designat*). "the greatest quantity"
+  → "the greatest* [cj: *maximae*; read *maxime*, "most of all"] *quantity" at each site (marker outside the lemma's italic, as 0021). 0011
+  ⟦p1⟧⟦s1⟧ *a maximae proprio substantiae* stays crux (ruled).
+- **C5 0035 ⟦p2⟧⟦s2⟧ 264D** *aut ut aliquid* (the lemma two lines above, ⟦p1⟧⟦s2⟧, *aut ut ad aliquid*): "or as something" → "or as something
+  [cj: *ut aliquid*; read *ut ad aliquid*, "as towards something"]".
+- **B4 0026 ⟦p1⟧⟦s5⟧ 238C** *quod omnino verum est* (judged): "which is altogether true" → "which is altogether true [cj: *omnino verum est*;
+  read *non omnino verum est*, "not altogether true"]".
+- **0036 ⟦p1⟧⟦s12⟧ 267C** *interea* (judged; C13 of reader C): "which could meanwhile be" → "which could meanwhile [cj: *interea*; read *inter
+  ea*, "between them"] be".
+- `[cj:]` is not gated by `plate-gate.mjs`; all four sites stand on pages collated against both printings (stints 7, 11, 14; cruces above).
+
+### Judged at the text (reasoning)
+- **B4 0026 *omnino verum*: `[cj:]`.** Test: dropped *non* only if the printed sense contradicts the adjacent argument (class 2). It does, on
+  three counts within the paragraph. ⟦s6⟧ *Multa enim sunt quae aliter … diffiniuntur, et aliter accipiuntur* gives, with *enim*, a reason
+  against the rule just called altogether true; ⟦s7⟧ then frames the definition *Album est quod … color nigro contrarium*, which takes the
+  defined thing into its definition; and ⟦s8⟧ says so outright (*Atque ita rem ipsam in sua diffinitione sumimus*) and files the rule among
+  Aristotle's *verisimilia topicorum … argumenta*, merely likely arguments, which is the opposite of *omnino verum*. *tamen* in ⟦s5⟧ also wants
+  a concession, which only the negated reading supplies. Read as printed, the paragraph asserts a rule and in the same breath breaks it and
+  demotes it; with *non* it is a single argument. This is a dropped negative, so the tier polarity ruling governs, not the construe test. Both
+  printings agree (stint 11). The stint-11 crux above ("no negative is at fault: *non oportere* stands") is superseded: the *non* missing is the
+  one before *omnino*, not the one with *oportere*.
+- **C6 0042 *cujus causa erat*: English fixed.** Test: fix the English if it misconstrues; crux if the Latin itself says the effect. The doctrine
+  is fixed by the lemma's gloss at 0041 ⟦p9⟧⟦s2⟧ and ⟦p10⟧⟦s12⟧: of convertibles, *id quod alterius … causa est* is prior. The printed *ea quidem
+  cujus causa erat* has no expressed subject for *erat*, so it admits two construals of equal ellipsis: (a) *causa* nominative, "that one of
+  which [the other] was the cause", which names the effect; (b) *causa* the ablative with the genitive ("on account of which"), with *erat*
+  "was, existed": "that one on account of which [the other] was", which names the cause and agrees with the same sentence's *alia res alii
+  causa atque principium est* and with 0041. Since the words themselves do not force the effect and one construal gives Boethius's doctrine, the
+  Latin does not say the effect; the English had chosen the construal that reverses it. Fixed to (b), supplying "the other" for the unexpressed
+  subject. Crux note: (a) remains grammatically possible; if it were meant, it would be an author's slip, not Migne's.
+- **0036 ⟦s12⟧ *interea*: `[cj:]`.** Test: if it does not construe as "meanwhile", `[cj:]` reading *inter ea*. "no middle which could meanwhile
+  be in the subject substance": the sentence has no time frame for "meanwhile" to refer to (it states a standing condition of number and of
+  health/sickness), so the adverb does no work and the sentence does not construe as "meanwhile". The sense wanted is spatial, the middle that
+  lies between the contraries, and the work prints exactly *inter ea* two sentences earlier (⟦s10⟧ *nulla inter ea medietas clauditur*) and the
+  same idea at ⟦s13⟧ (*inter se medietatem*). One word in all copies (stint 14), so a fused-division reading, kept as printed with the
+  bracket beside it.
+- ***propterea*/*praeterea* (0036 ⟦p1⟧⟦s12⟧, reader C7): crux only.** *nec est quod propterea numero inesse possit* "nor is there anything which
+  on that account could be in number". *propterea* is odd (it points back to the even/odd disjunction as a reason) but the clause construes,
+  and its claim, that nothing further can be in number, is true and is the argument; it reverses nothing and has no witness in the work for
+  *praeterea*. That is a merely odd reading, which the class-3 ruling does not license. Crux stands as stint 14 logged it.
+
+### Crux only (no change to the English)
+- **A4 0007 ⟦p2⟧⟦s1⟧ 182A** *aut subjecto non est* (no *in*): Boethius's ellipsis (three copies agree; reader withdrew the Migne claim). Logged.
+- **A5 0007 ⟦p2⟧⟦s20⟧ 183B** *Non omnia genera neque omnes substantias dico, sed eas tantum species*: the contrast wants *species*; *substantias*
+  is probably an anticipation. It construes; crux only (ruled). New to this file.
+- **A6 0010 ⟦p4⟧⟦s4⟧ 193A** *partes accidentium* (sense "to be accidents", ⟦p4⟧⟦s1⟧): construes; crux only (ruled). Logged.
+- **A7 0007 ⟦p2⟧⟦s32⟧ 184A *in hoc opera*; 0014 ⟦p2⟧⟦s12⟧ 202D *alia modo***: case-ending slips rendered by sense; no polarity effect. Logged;
+  reader: no action.
+- **B8 0022 ⟦p4⟧⟦s1⟧–⟦s2⟧ 228B** (lemma) *In aliquibus autem verum non est*: the *enim* examples support "true in most"; Migne's/the lemma's
+  sequence, English faithful. Logged; crux only.
+- **B10 0021 ⟦p4⟧⟦s10⟧ 225D** *quoniam prius ad avem non dicitur*: a possibly intrusive *non*; read as "not [fittingly] said" the text survives.
+  Crux only (ruled). New to this file.
+- **C4 0029 ⟦p4⟧⟦s7⟧ 247C** *eodem infectum calore* (*colore*?): construes; crux only. Logged.
+- **C7 0036 ⟦p1⟧⟦s12⟧ 267C** *propterea* (*praeterea*?): judged above; crux only.
+- **C11 0035 ⟦p6⟧⟦s15⟧ 266C** *oppositi sui non boni* "of its opposite, not the good of it": the genitive reads as apposition ("the not-good").
+  Not listed in the fixer rulings; the English gives the sense and asserts nothing false, so no change; crux only, for the orchestrator.
+- **C12 0043 ⟦p6⟧⟦s3⟧ 290D** *a c, a b, b d, a c* (*c d* wanted): figure letters as printed; crux only. Logged.
+- Reader B's minor list (0025 ⟦p2⟧⟦s2⟧ lemma without *ad*; 0028 ⟦p5⟧⟦s5⟧ *secundum qualitatis*; 0028 ⟦p3⟧⟦s11⟧ *Pugilis*; *Herminius*
+  "Herminus", ruled; 0018 ⟦p1⟧⟦s24⟧ comma run): all logged; no change.
+
+### Rejected
+- **B3 0018 ⟦p1⟧⟦s6⟧ 213A–B** *nec quantitates et contraria videantur*: the stint's construal (*nec quantitates [sint], et contraria videantur*)
+  is grammatical and is the argument (0017 ⟦p2⟧⟦s3⟧ *dicens non esse quantitates*); withdrawn by the reader. No change.
+- **C3 0029 ⟦p4⟧⟦s4⟧ 247C** *lecturus* (w2 *tecturus*): the first printing construes; base text stands (ruled). Crux as logged.
+
+### Gates
+`node scripts/verify-english.mjs 7769` → `verify OK: 45 chunks, columns/notes/sections aligned, no duplicate paragraphs`.
+`node scripts/plate-gate.mjs 7769` → `gate OK — every marker stands on a column that was read.` (1 `[sic:]`/`[var:]`, 148 reads).
