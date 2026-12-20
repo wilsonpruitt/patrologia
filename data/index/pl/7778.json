@@ -1,0 +1,66 @@
+{
+  "generated": "scripts/index-work.mjs",
+  "workIdno": 2785,
+  "textIdno": 7778,
+  "title": "Commentaria in Topica Ciceronis",
+  "authors": [
+    "Boetius"
+  ],
+  "authorsDisplay": [
+    "Boethius"
+  ],
+  "series": "pl",
+  "volume": 64,
+  "colFirst": "1039d",
+  "colLast": "1174a",
+  "counts": {
+    "scripture": 0,
+    "fontes": 0,
+    "heads": 6,
+    "headnotes": 0,
+    "unparsed": 0
+  },
+  "scripture": [],
+  "fontes": [],
+  "heads": [
+    {
+      "la": "LIBER PRIMUS.",
+      "column": "1039d",
+      "chunk": 0,
+      "en": "BOOK ONE."
+    },
+    {
+      "la": "LIBER SECUNDUS.",
+      "column": "1064b",
+      "chunk": 7,
+      "en": "BOOK TWO."
+    },
+    {
+      "la": "LIBER TERTIUS.",
+      "column": "1084b",
+      "chunk": 13,
+      "en": "BOOK THREE."
+    },
+    {
+      "la": "LIBER QUARTUS.",
+      "column": "1108b",
+      "chunk": 20,
+      "en": "BOOK FOUR."
+    },
+    {
+      "la": "LIBER QUINTUS.",
+      "column": "1130c",
+      "chunk": 27,
+      "en": "BOOK FIVE."
+    },
+    {
+      "la": "LIBER SEXTUS.",
+      "column": "1156a",
+      "chunk": 36,
+      "en": "BOOK SIX."
+    }
+  ],
+  "headnotes": [],
+  "unparsed": [],
+  "proseNotes": []
+}
