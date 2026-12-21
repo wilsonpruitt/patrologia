@@ -1,6 +1,6 @@
-## ▶ 2026-12-21 — ⏸ C14 PAUSED before start (Wilson). Dark mode for migne.app BUILT + committed f3660a84, NOT deployed.
+## ▶ 2026-12-21 — ⏸ C14 PAUSED before start (Wilson). Dark mode for migne.app LIVE (dpl_GGTBwLwuXtWAw4pHoCiEptzaMQ6C), f3660a84.
 - `prefers-color-scheme: dark` block at the END of the css template in `scripts/build-work-page.mjs` (site/styles.css is generated: sketch + that block). New role vars `--vert-texte` / `--maroquin-texte` in `sketch/styles.css`: green/red AS TEXT lighten, as BACKGROUND (spines, badges) keep their cloth. Plate figures inverted. Light mode byte-equivalent apart from the var renames. Follows the system setting; no manual toggle (that would mean a script in every builder + full rebuild).
-- Preflight 13/13. ⬜ ONE deploy needs Wilson's OK (also carries the pending 261→262 index counts). C14 still needs "which model, and go" (≈9–12M).
+- Preflight 13/13; deployed 2026-12-21, live styles.css carries the dark block; the 261→262 index counts rode along. C14 still needs "which model, and go" (≈9–12M).
 
 ## ▶ 2026-12-20 — C13 7769 *In Categorias* LIVE (dpl_6vTcqoFR9DuQbwAGQZE4ZR7BuCRG), ours, pushed. ⬜ index counts after the flag ride the next deploy.
 All 45 chunks translated (17 stints), 43/44 patches folded (P26 *DE RELATIVIS* head recorded, not converted: would re-chunk), plate reads merged (every page full), coverage full / 0 notes, blind read A/B/C + fixer (4 negation fixes of ours), 17 `[cj:]` + 1 `[sic:]` + 1 `[d:]`, 5 figures. Preflight 13/13 (7344917b). ⬜ Wilson reads DRAFT About (data/work-about.json "7769") → strip DRAFT → rebuild → ONE deploy → englishState ours on work 2776 → push. Record: `translate/boethius-c13/RUN.md`. Next in queue (needs its own go): C14 108,131 ≈12M.
