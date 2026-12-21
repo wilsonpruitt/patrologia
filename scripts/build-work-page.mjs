@@ -733,7 +733,7 @@ css += `
    on the Latin side only, and only in works whose plate has been read (tier 3 in
    data/plate-notes/coverage.json). */
 .notecite.conj {
-  color: var(--maroquin);
+  color: var(--maroquin-texte);
   border-bottom: 1px dotted var(--maroquin);
   cursor: help;
 }
@@ -790,7 +790,7 @@ css += `
 .cjnote {
   font-family: var(--didot);
   font-size: .8rem;
-  color: var(--maroquin);
+  color: var(--maroquin-texte);
   font-style: normal;
   cursor: help;
 }
@@ -880,7 +880,7 @@ css += `
   cursor: pointer; text-decoration: underline; text-decoration-color: var(--dorure);
   text-underline-offset: .18em; text-decoration-thickness: 1px;
 }
-.author-pop:hover { color: var(--maroquin); text-decoration-color: var(--maroquin); }
+.author-pop:hover { color: var(--maroquin-texte); text-decoration-color: var(--maroquin-texte); }
 .crumbs .author-pop { text-decoration: none; }
 .crumbs .author-pop:hover { text-decoration: underline; }
 .author-card {
@@ -905,7 +905,7 @@ css += `
    only a maroquin dotted rule marks it, with the resolved reference on hover. The
    correction is ATTACHED to the printed number, never substituted for it. */
 .notecite.corrected {
-  border-bottom: 1px dotted var(--maroquin, #7E2D26);
+  border-bottom: 1px dotted var(--maroquin-texte);
   cursor: help;
 }
 .author-card::backdrop { background: rgba(20, 37, 25, .35); }
@@ -956,7 +956,7 @@ css += `
 }
 .cm-en { background: var(--vert); color: var(--papier); }
 .cm-no { color: var(--encre-douce); border: 1px solid rgba(0,0,0,.18); }
-.cm-app { grid-column: 1; font-size: .6rem; color: var(--maroquin); border: 0; }
+.cm-app { grid-column: 1; font-size: .6rem; color: var(--maroquin-texte); border: 0; }
 .cm-t { font-size: 1rem; }
 .cm-t a { color: var(--encre); text-decoration: none; border-bottom: 1px solid var(--dorure); }
 .cm-t a:hover { background: rgba(195,163,67,.16); }
@@ -983,7 +983,7 @@ css += `
 /* Migne's printed form beside a corrected reference — the index files the citation
    under its TRUE place, but never hides what he actually set. */
 .chapter li .printed {
-  font-size: .78em; color: var(--maroquin, #7E2D26);
+  font-size: .78em; color: var(--maroquin-texte);
   border-bottom: 1px dotted currentColor; cursor: help;
 }
 /* a citation Migne sets in the chapter head governs its whole section */
@@ -1064,6 +1064,36 @@ css += `
 /* Clichtove's commentary ([cl:], LS9): a block of small type under the verse line it keys, label in small capitals. */
 .coltext p.verse .clnote { display: block; white-space: normal; margin: .25em 0 .55em 1.5em; font-size: .82em; line-height: 1.45; text-align: justify; hyphens: auto; }
 .clnote .cl-label { font-variant: small-caps; letter-spacing: .04em; }
+
+/* ---------- dark mode: follows the reader's system setting ----------
+   The volume read by lamplight: paper goes to a dark board, ink to toned paper.
+   The bindings (spines, badges, buttons: --vert, --maroquin, --dorure as BACKGROUNDS)
+   keep their cloth; only green and red used AS TEXT lighten (--vert-texte, --maroquin-texte).
+   Last in the file so it wins over every rule above. */
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --papier: #17140F;
+    --papier-ombre: #0C0A07;
+    --encre: #E8DFCB;
+    --encre-douce: #A89B82;
+    --rule: #4B4335;
+    --vert-texte: #9CC4A8;
+    --maroquin-texte: #E0907F;
+  }
+  body { background: radial-gradient(ellipse 120% 70% at 50% -10%, rgba(255,240,200,.04), transparent 60%), var(--papier); }
+  :focus-visible { outline-color: var(--maroquin-texte); }
+  .resolver form, .support-tiers a, .br-controls input[type=search] { background: #211D17; }
+  .recent .work .first, .work-id .meta .first, .cm-en { color: #F2EAD8; }
+  .colophon { color: #E7DCC2; }
+  .g-honest { background: rgba(255,255,255,.02); }
+  .cm-list li { border-bottom-color: rgba(255,255,255,.08); }
+  .cm-no { border-color: rgba(255,255,255,.2); }
+  ::highlight(sentence) { background-color: rgba(195,163,67,.30); }
+  ::highlight(lookup) { background-color: rgba(156,196,168,.26); }
+  /* plate figures are black potrace lines on transparent: turn them to toned-paper lines */
+  .plate-fig img { filter: invert(.88) sepia(.25); }
+}
 `;
 fs.writeFileSync(path.join(SITE, 'styles.css'), css);
 

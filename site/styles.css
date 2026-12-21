@@ -12,6 +12,8 @@
   --encre: #2A241C;       /* warm ink */
   --encre-douce: #6B5F4C;
   --rule: #B4A78A;
+  --vert-texte: var(--vert);       /* green and red AS TEXT: lighten in dark mode */
+  --maroquin-texte: var(--maroquin);
 
   --didot: "GFS Didot", "Didot", serif;
   --garamond: "EB Garamond", Garamond, serif;
@@ -44,13 +46,13 @@ a { color: inherit; }
   font-family: var(--didot);
   font-size: 1.05rem; letter-spacing: .22em; text-decoration: none;
 }
-.bar .wordmark .tld { color: var(--maroquin); }
+.bar .wordmark .tld { color: var(--maroquin-texte); }
 .bar nav { display: flex; gap: 1.6rem; font-size: .82rem; }
 .bar nav a {
   text-decoration: none; letter-spacing: .14em; text-transform: uppercase;
   color: var(--encre-douce);
 }
-.bar nav a:hover, .bar nav a[aria-current] { color: var(--maroquin); }
+.bar nav a:hover, .bar nav a[aria-current] { color: var(--maroquin-texte); }
 
 /* ---------- hero: the title-page stack ---------- */
 
@@ -70,7 +72,7 @@ a { color: inherit; }
   font-size: clamp(.8rem, 1.8vw, 1.05rem);
   letter-spacing: .3em; margin-top: 1rem; color: var(--encre-douce);
 }
-.titlepage .fleuron { color: var(--maroquin); font-size: 1.2rem; margin: 1.4rem 0; }
+.titlepage .fleuron { color: var(--maroquin-texte); font-size: 1.2rem; margin: 1.4rem 0; }
 .titlepage .thesis {
   font-size: 1.18rem; max-width: 34em; margin: 0 auto;
   font-style: italic;
@@ -101,7 +103,7 @@ a { color: inherit; }
 }
 .resolver button:hover { background: var(--vert-ombre); }
 .resolver .hint { font-size: .85rem; color: var(--encre-douce); margin-top: .6rem; }
-.resolver .hint a { color: var(--maroquin); }
+.resolver .hint a { color: var(--maroquin-texte); }
 
 /* ---------- the shelf ---------- */
 
@@ -180,7 +182,7 @@ a { color: inherit; }
 .ledger .entry { border-top: 2px solid var(--encre); padding-top: .8rem; }
 .ledger .figure { font-family: var(--didot); font-size: 2rem; line-height: 1.1; }
 .ledger .gloss { font-size: .95rem; color: var(--encre-douce); margin-top: .3rem; }
-.ledger .gloss em { color: var(--maroquin); font-style: normal; }
+.ledger .gloss em { color: var(--maroquin-texte); font-style: normal; }
 
 /* ---------- recently englished ---------- */
 
@@ -196,7 +198,7 @@ a { color: inherit; }
 }
 .recent li:first-child { border-top: 1px solid var(--rule); }
 .recent .work a { font-size: 1.12rem; text-decoration: none; }
-.recent .work a:hover { color: var(--maroquin); }
+.recent .work a:hover { color: var(--maroquin-texte); }
 .recent .work .first {
   font-size: .72rem; letter-spacing: .12em; text-transform: uppercase;
   color: var(--papier); background: var(--maroquin);
@@ -227,7 +229,7 @@ a { color: inherit; }
   border: 1px solid var(--encre); background: #FBF6E9;
   box-shadow: 2px 2px 0 var(--papier-ombre);
 }
-.support-tiers a:hover { color: var(--maroquin); border-color: var(--maroquin); }
+.support-tiers a:hover { color: var(--maroquin-texte); border-color: var(--maroquin-texte); }
 .support .support-fine { font-size: .78rem; line-height: 1.5; margin-bottom: 0; }
 
 /* ---------- footer ---------- */
@@ -262,7 +264,7 @@ a { color: inherit; }
 
 .work-id .crumbs { font-size: .82rem; letter-spacing: .12em; text-transform: uppercase; color: var(--encre-douce); }
 .work-id .crumbs a { text-decoration: none; }
-.work-id .crumbs a:hover { color: var(--maroquin); }
+.work-id .crumbs a:hover { color: var(--maroquin-texte); }
 .work-id h1 { font-family: var(--didot); font-weight: 400; font-size: 2.6rem; letter-spacing: .05em; margin-top: .4rem; }
 .work-id .byline { font-size: 1.15rem; font-style: italic; }
 .work-id .meta { font-size: .9rem; color: var(--encre-douce); margin-top: .5rem; }
@@ -304,7 +306,7 @@ a { color: inherit; }
   border-right: 2px solid var(--dorure); padding-right: .35rem;
   cursor: pointer; text-decoration: none;
 }
-.anchor:hover { color: var(--maroquin); border-color: var(--maroquin); }
+.anchor:hover { color: var(--maroquin-texte); border-color: var(--maroquin-texte); }
 
 .apparatus {
   max-width: 72rem; margin: 2.5rem auto 0; padding: 1.2rem 2rem 0;
@@ -340,11 +342,11 @@ a { color: inherit; }
 .vi-head, .essay-head { text-align: center; margin-bottom: 2.6rem; }
 .kicker {
   font-family: var(--didot); font-size: .82rem; letter-spacing: .28em;
-  text-transform: uppercase; color: var(--maroquin); margin: 0 0 .5rem;
+  text-transform: uppercase; color: var(--maroquin-texte); margin: 0 0 .5rem;
 }
 .vi-head h1, .essay-head h1 {
   font-family: var(--didot); font-weight: 400; font-size: 2.4rem;
-  color: var(--vert); margin: 0 0 .9rem; line-height: 1.1;
+  color: var(--vert-texte); margin: 0 0 .9rem; line-height: 1.1;
 }
 .vi-head .lede {
   font-size: 1.05rem; max-width: 42em; margin: 0 auto 1rem; color: var(--encre-douce);
@@ -358,7 +360,7 @@ a { color: inherit; }
 /* ---- volume indexes ---- */
 .vol-index h2 {
   font-family: var(--didot); font-weight: 400; font-size: 1.15rem; letter-spacing: .14em;
-  color: var(--vert); margin: 2.4rem 0 .8rem; padding-bottom: .3rem;
+  color: var(--vert-texte); margin: 2.4rem 0 .8rem; padding-bottom: .3rem;
   border-bottom: 1px solid var(--rule);
 }
 .vols { list-style: none; margin: 0; padding: 0; columns: 2; column-gap: 2.4rem; }
@@ -376,7 +378,7 @@ a { color: inherit; }
 .vlabel { color: var(--encre); }
 .vlabel .anon, .vlabel .etal { color: var(--encre-douce); font-style: italic; font-size: .92em; }
 .ven { display: block; margin: .1rem 0 .2rem 2.6em; font-style: italic; }
-.ven a { color: var(--maroquin); text-decoration: none; }
+.ven a { color: var(--maroquin-texte); text-decoration: none; }
 .ven a:hover { text-decoration: underline; }
 .vrow.ghost { color: var(--encre-douce); }
 .vrow.ghost .vnum { border-bottom: 1px dashed var(--rule); }
@@ -384,14 +386,14 @@ a { color: inherit; }
 
 /* ---- authors ---- */
 .author { border-top: 1px solid var(--rule); padding: 1.6rem 0; max-width: 42rem; margin: 0 auto; }
-.author h2 { font-family: var(--didot); font-weight: 400; font-size: 1.5rem; color: var(--vert); margin: 0 0 .3rem; }
+.author h2 { font-family: var(--didot); font-weight: 400; font-size: 1.5rem; color: var(--vert-texte); margin: 0 0 .3rem; }
 .a-meta { margin: 0 0 .6rem; font-size: .95rem; color: var(--encre-douce); }
 .a-latin { font-style: italic; margin-right: .8em; }
 .a-dates::before { content: "· "; }
 .author .a-bio { margin: 0 0 .8rem; color: var(--encre); max-width: 38em; }
 .a-works { list-style: none; margin: 0; padding: 0; }
 .a-works li { padding: .2rem 0; }
-.a-works a { color: var(--maroquin); text-decoration: none; }
+.a-works a { color: var(--maroquin-texte); text-decoration: none; }
 .a-works a:hover { text-decoration: underline; }
 .a-cite { font-family: var(--didot); font-size: .82rem; color: var(--encre-douce); margin-left: .5em; }
 
@@ -417,16 +419,16 @@ a { color: inherit; }
   padding: .55rem 0; border-bottom: 1px dotted var(--rule);
 }
 .g-book { flex: 0 0 auto; }
-.g-book a { color: var(--vert); text-decoration: none; border-bottom: 1px solid var(--dorure); }
+.g-book a { color: var(--vert-texte); text-decoration: none; border-bottom: 1px solid var(--dorure); }
 .g-name { color: var(--encre-douce); }
 .g-latin { flex: 1 1 auto; padding: 0 .8rem; font-size: .88rem; color: var(--encre-douce); }
 .g-meta { display: flex; gap: .9rem; white-space: nowrap; font-size: .8rem; color: var(--encre-douce); }
 .g-cite { font-family: var(--didot); color: var(--dorure); }
 .g-state { font-family: var(--didot); letter-spacing: .04em; }
-.g-done { color: var(--vert); }
+.g-done { color: var(--vert-texte); }
 .g-prep { color: var(--encre-douce); }
 .g-testament {
-  font-family: var(--didot); font-weight: 400; font-size: 1.35rem; color: var(--vert);
+  font-family: var(--didot); font-weight: 400; font-size: 1.35rem; color: var(--vert-texte);
   text-align: center; margin: 2.6rem 0 0; letter-spacing: .04em;
 }
 .g-honest {
@@ -434,7 +436,7 @@ a { color: inherit; }
   border: 1px solid var(--rule); background: rgba(0,0,0,.015);
 }
 .g-honest h2 {
-  font-family: var(--didot); font-weight: 400; font-size: 1.15rem; color: var(--vert);
+  font-family: var(--didot); font-weight: 400; font-size: 1.15rem; color: var(--vert-texte);
   margin: 0 0 .7rem; letter-spacing: .04em;
 }
 .g-honest p, .g-honest li { font-size: .95rem; line-height: 1.55; }
@@ -443,20 +445,20 @@ a { color: inherit; }
 .glossa .g-foot { max-width: 42em; margin: 2rem auto 0; font-style: italic; color: var(--encre-douce); text-align: center; }
 /* the collection link on a Glossa work page — quiet, and only on those works */
 .w-collection { font-family: var(--didot); font-size: .9rem; color: var(--encre-douce); margin: .4rem 0 0; }
-.w-collection a { color: var(--vert); }
+.w-collection a { color: var(--vert-texte); }
 
 /* ---- Migne essay ---- */
 .essay-sub { font-family: var(--didot); font-style: italic; color: var(--encre-douce); font-size: 1.05rem; margin: 0; }
 .essay-body { max-width: 37rem; margin: 0 auto; font-size: 1.08rem; line-height: 1.62; }
 .essay-body h2 {
-  font-family: var(--didot); font-weight: 400; font-size: 1.5rem; color: var(--vert);
+  font-family: var(--didot); font-weight: 400; font-size: 1.5rem; color: var(--vert-texte);
   margin: 2.4rem 0 .8rem;
 }
 .essay-body p { margin: 0 0 1.1rem; }
 .essay-body .fnref { font-size: .7em; vertical-align: super; line-height: 0; }
 .essay-body .fnref a { color: var(--dorure); text-decoration: none; padding: 0 .1em; }
 .footnotes { margin-top: 2.4rem; font-size: .9rem; color: var(--encre-douce); }
-.footnotes h2 { font-family: var(--didot); font-weight: 400; font-size: 1.1rem; letter-spacing: .1em; color: var(--vert); }
+.footnotes h2 { font-family: var(--didot); font-weight: 400; font-size: 1.1rem; letter-spacing: .1em; color: var(--vert-texte); }
 .footnotes ol { padding-left: 1.4rem; }
 .footnotes li { margin-bottom: .6rem; line-height: 1.5; }
 .footnotes li em { font-style: italic; }
@@ -480,12 +482,12 @@ a { color: inherit; }
 .browse summary { cursor: pointer; }
 .br-series { max-width: 42rem; margin: 0 auto 1.4rem; }
 .br-series > summary { padding: .5rem 0; border-bottom: 2px solid var(--dorure); }
-.br-series > summary h2 { display: inline; font-family: var(--didot); font-weight: 400; font-size: 1.5rem; color: var(--vert); }
+.br-series > summary h2 { display: inline; font-family: var(--didot); font-weight: 400; font-size: 1.5rem; color: var(--vert-texte); }
 .br-author { border-bottom: 1px solid var(--rule); padding: .35rem 0; }
 .br-author > summary { padding: .15rem 0; }
-.br-name { color: var(--vert); }
+.br-name { color: var(--vert-texte); }
 .br-n { float: right; font-family: var(--didot); font-size: .82rem; color: var(--encre-douce); }
-.br-n b { color: var(--maroquin); font-weight: 400; }
+.br-n b { color: var(--maroquin-texte); font-weight: 400; }
 .br-author .a-works { padding: .3rem 0 .6rem 1.2rem; }
 .br-author .a-latin, .br-author .a-dates { font-size: .85rem; color: var(--encre-douce); margin-left: .5em; }
 .br-en-work { font-weight: 600; }
@@ -575,7 +577,7 @@ a { color: inherit; }
    on the Latin side only, and only in works whose plate has been read (tier 3 in
    data/plate-notes/coverage.json). */
 .notecite.conj {
-  color: var(--maroquin);
+  color: var(--maroquin-texte);
   border-bottom: 1px dotted var(--maroquin);
   cursor: help;
 }
@@ -632,7 +634,7 @@ a { color: inherit; }
 .cjnote {
   font-family: var(--didot);
   font-size: .8rem;
-  color: var(--maroquin);
+  color: var(--maroquin-texte);
   font-style: normal;
   cursor: help;
 }
@@ -722,7 +724,7 @@ a { color: inherit; }
   cursor: pointer; text-decoration: underline; text-decoration-color: var(--dorure);
   text-underline-offset: .18em; text-decoration-thickness: 1px;
 }
-.author-pop:hover { color: var(--maroquin); text-decoration-color: var(--maroquin); }
+.author-pop:hover { color: var(--maroquin-texte); text-decoration-color: var(--maroquin-texte); }
 .crumbs .author-pop { text-decoration: none; }
 .crumbs .author-pop:hover { text-decoration: underline; }
 .author-card {
@@ -747,7 +749,7 @@ a { color: inherit; }
    only a maroquin dotted rule marks it, with the resolved reference on hover. The
    correction is ATTACHED to the printed number, never substituted for it. */
 .notecite.corrected {
-  border-bottom: 1px dotted var(--maroquin, #7E2D26);
+  border-bottom: 1px dotted var(--maroquin-texte);
   cursor: help;
 }
 .author-card::backdrop { background: rgba(20, 37, 25, .35); }
@@ -798,7 +800,7 @@ a { color: inherit; }
 }
 .cm-en { background: var(--vert); color: var(--papier); }
 .cm-no { color: var(--encre-douce); border: 1px solid rgba(0,0,0,.18); }
-.cm-app { grid-column: 1; font-size: .6rem; color: var(--maroquin); border: 0; }
+.cm-app { grid-column: 1; font-size: .6rem; color: var(--maroquin-texte); border: 0; }
 .cm-t { font-size: 1rem; }
 .cm-t a { color: var(--encre); text-decoration: none; border-bottom: 1px solid var(--dorure); }
 .cm-t a:hover { background: rgba(195,163,67,.16); }
@@ -825,7 +827,7 @@ a { color: inherit; }
 /* Migne's printed form beside a corrected reference — the index files the citation
    under its TRUE place, but never hides what he actually set. */
 .chapter li .printed {
-  font-size: .78em; color: var(--maroquin, #7E2D26);
+  font-size: .78em; color: var(--maroquin-texte);
   border-bottom: 1px dotted currentColor; cursor: help;
 }
 /* a citation Migne sets in the chapter head governs its whole section */
@@ -906,3 +908,33 @@ a { color: inherit; }
 /* Clichtove's commentary ([cl:], LS9): a block of small type under the verse line it keys, label in small capitals. */
 .coltext p.verse .clnote { display: block; white-space: normal; margin: .25em 0 .55em 1.5em; font-size: .82em; line-height: 1.45; text-align: justify; hyphens: auto; }
 .clnote .cl-label { font-variant: small-caps; letter-spacing: .04em; }
+
+/* ---------- dark mode: follows the reader's system setting ----------
+   The volume read by lamplight: paper goes to a dark board, ink to toned paper.
+   The bindings (spines, badges, buttons: --vert, --maroquin, --dorure as BACKGROUNDS)
+   keep their cloth; only green and red used AS TEXT lighten (--vert-texte, --maroquin-texte).
+   Last in the file so it wins over every rule above. */
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --papier: #17140F;
+    --papier-ombre: #0C0A07;
+    --encre: #E8DFCB;
+    --encre-douce: #A89B82;
+    --rule: #4B4335;
+    --vert-texte: #9CC4A8;
+    --maroquin-texte: #E0907F;
+  }
+  body { background: radial-gradient(ellipse 120% 70% at 50% -10%, rgba(255,240,200,.04), transparent 60%), var(--papier); }
+  :focus-visible { outline-color: var(--maroquin-texte); }
+  .resolver form, .support-tiers a, .br-controls input[type=search] { background: #211D17; }
+  .recent .work .first, .work-id .meta .first, .cm-en { color: #F2EAD8; }
+  .colophon { color: #E7DCC2; }
+  .g-honest { background: rgba(255,255,255,.02); }
+  .cm-list li { border-bottom-color: rgba(255,255,255,.08); }
+  .cm-no { border-color: rgba(255,255,255,.2); }
+  ::highlight(sentence) { background-color: rgba(195,163,67,.30); }
+  ::highlight(lookup) { background-color: rgba(156,196,168,.26); }
+  /* plate figures are black potrace lines on transparent: turn them to toned-paper lines */
+  .plate-fig img { filter: invert(.88) sepia(.25); }
+}
