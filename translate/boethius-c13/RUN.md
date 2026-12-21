@@ -78,3 +78,4 @@ Wilson 2026-12-20: "let's keep going with c13" (≈6.5M, Opus). Brief `data/brie
 - Built locally (7344917b): /pl/64/in-categorias-aristotelis/ with DRAFT About (data/work-about.json "7769") + RECENT line; 5 figures render; lookup rebuilt; **preflight 13/13**.
 - Burn (subagent totals): stints ≈3.76M + fold 0.18M + blind reads 0.81M + fixer 0.18M ≈ **4.9M** (est. 6.5M).
 - ⬜ Wilson: read the DRAFT About, then strip DRAFT → rebuild → ONE deploy (OK) → englishState ours on work 2776 (texts.length 1) (OK) → push (OK).
+- ✅ 2026-12-20 (Wilson: "Yes approve all"): DRAFT stripped, deployed dpl_6vTcqoFR9DuQbwAGQZE4ZR7BuCRG (page + cruces 200, no DRAFT, landing links the slug), englishState ours on work 2776, pushed. Index counts rebuilt after the flag, not yet live. C13 CLOSED.
