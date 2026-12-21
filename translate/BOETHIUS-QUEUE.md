@@ -172,3 +172,9 @@ TEI faults already seen in three metra: two full stops where the plate has comma
 1. Did the donor name a work? (If so, it jumps the queue.)
 2. Shipping target: migne.app only, or also a Wroot Press book? (Tier A/B together ≈ 44K words would make a small volume.)
 3. Start with A1 + A2 as the calibration pair?
+
+## Print edition: Greek comparison (Wilson, 2026-12-20)
+Wilson: *"When we do the print edition I want to compare the Latin to a Greek version."* Applies first to C13 7769 *In Categorias*, and by the same logic to the other commentaries on a Greek text: 7771 (*De interpretatione*, ed. minor), C14 (ed. maior, if shipped), 7789/7777 (Porphyry's *Isagoge*).
+- **What is compared:** Boethius's lemmata (his own Latin translation) against the Greek. In 7769 they are 121 whole italic paragraphs, ≈9,500 of 58,200 Latin words (16%), so each aligns to a Bekker range.
+- **Which Greek:** a public-domain text only, e.g. Bekker (Berlin 1831) or Waitz (*Organon*, 1844–46) for Aristotle, Busse (CAG IV.1, 1887) for Porphyry. Minio-Paluello's OCT (1949) and the *Aristoteles Latinus* edition of Boethius's translation are in copyright: Zelzer rules (local verifier only, never transcribed or republished).
+- **Not on the site.** The web edition stays as built (Latin as printed, no correction toward the Greek, per the tier rule). The comparison is a print-layer apparatus, decided per work at the print promotion.
