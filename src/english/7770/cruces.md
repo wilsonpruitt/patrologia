@@ -128,7 +128,7 @@ is B is A"; *tu* "thou". First column = 7771's unless marked 7770.
 | *mendacium; mentiri* | falsehood; to lie | 300A | as 7787 |
 | *necesse; necessarius; necessitas* | necessary (*necesse est* "it is necessary"); necessary; necessity | 299B | |
 | *possibilis; impossibilis; posse* | possible; impossible; can | 330B | |
-| *contingens; contingere* | contingent; to be possible / to happen (by sense) | 329B | *futura contingentia* "future contingents" |
+| *contingens; contingere* | contingent; to be possible / to happen (by sense) | 329B | *futura contingentia* "future contingents". **Senses (fixer, after the blind read):** (a) "it is possible" where *contingit* renders the lemma's modal ἐνδέχεται and the commentary itself equates it with possibility (501C–D 0039 ⟦s7⟧ *non nobis contingit dicere, hoc est impossibile est dicere*; the *angulares contingit veras esse* lemmata 0053–0055; 0094); (b) "it happens" of an outcome (0023, 0038 ⟦p2⟧⟦s28⟧ ×3, 0043, 0045, 0078–0082); (c) *contingit dicere* of a consequence an argument is driven to, "it follows that one says": **departure**, 575A 0066 ⟦p3⟧⟦s1⟧ (lemma) and 575D 0067 ⟦s7⟧ only (blind read D, ruled); (d) in the modal chapters (0069–0082), where *contingens* is a mode beside *possibile*, "contingent" (*contingens esse* "contingent to be", *contingere esse* "to be contingent to be") |
 | *utrumlibet; ad utrumlibet* | either-way; to either way | 314A | **new**. *ad utrumlibet* "to either way" |
 | *potestas; potentia; actus* | power; potency; act | 306C | *actu* "in act". **ORCHESTRATOR RULING 2026-12-19:** *potestas* "power", *potentia* "potency" (as 7773), because 0030 (381A) sets them against each other (*non omnem potestatem … esse potentiam*); 7774's *potestas* "potency" left as shipped. 330D *potentia* corrected to "potency" |
 | *modus* | mode / manner | 295A | "mode" for the modal propositions (*DE ENUNTIATIONIBUS MODORUM*), "manner / way" otherwise |
@@ -151,7 +151,7 @@ is B is A"; *tu* "thou". First column = 7771's unless marked 7770.
 | *dialecticus* | dialectical | 355C | |
 | *adjacere; tertium adjacens* | to lie adjacent; third adjacent | 343A | |
 | *transpositio; transponere* | transposition; to transpose | 353A | |
-| *sigillatim* | one by one | 354C | |
+| *sigillatim* | one by one | 354C | (*singulatim*: see the consolidated rows below; two renderings, reported) |
 | *hircocervus* | goat-stag | 300D | |
 | *Peripateticus* | Peripatetic | 293D | |
 | *Asystaton* (f01 caption) | Asystaton | 321B | Latin-letter transliteration printed in the woodcut; carried as printed |
@@ -174,7 +174,7 @@ is B is A"; *tu* "thou". First column = 7771's unless marked 7770.
 | *intentio (libri)* | intention (of the book) | 393B | |
 | *titulus; inscriptio; inscribere* | title; inscription; to inscribe | 396D / 397B | |
 | *perfectus / imperfectus (oratio)* | perfect / imperfect | 396A | as 7774; the five *partes* of perfect speech: *deprecativa, imperativa, interrogativa, vocativa, enuntiativa* deprecative, imperative, interrogative, vocative, enunciative (as 7771 0001) |
-| *medietas* | mediation | 395B | *per intellectuum medietatem* "through the mediation of the understandings" |
+| *medietas* | mediation | 395B | *per intellectuum medietatem* "through the mediation of the understandings". **Departures by sense (ruled):** "middle" where it is the middle between contraries (stint 9; 0087 ⟦p2⟧⟦s12⟧–⟦s17⟧, 0091 ⟦p1⟧⟦s8⟧); "half" at the numerical site of stint 28 (0092 ⟦p2⟧⟦s9⟧, the proportion argument) |
 | *conceptio (animi)* | conception (of the mind) | 395C | |
 | *qualitas* | quality | 395C | *vocis quaedam qualitas* "a certain quality of utterance"; of propositions (*qualitas* = affirmative/negative) also "quality" |
 | *quantitas* | quantity | 400C | of propositions (universal/particular) "quantity" (7784/7787/7789) |
@@ -182,10 +182,164 @@ is B is A"; *tu* "thou". First column = 7771's unless marked 7770.
 | *secundum aliquid* | in respect of something | — | not in this work's Latin (0 hits); listed by the brief |
 | *determinatus / indeterminatus; determinatio* | determinate / indeterminate; determination | 394A / 466D | 394A *per linguam determinata* "determined through the tongue" (participle) |
 | *consequentia* | consequence | 398C | *consecutio* does not occur (0 hits) |
-| *colligere* | to infer | (ruled) | 398B *colligerentur* is the literal "be gathered together" (of men), and 398B *collecti* "gathered" (understandings): not the logical sense |
+| *colligere* | to infer | (ruled) | 398B *colligerentur* is the literal "be gathered together" (of men), and 398B *collecti* "gathered" (understandings): not the logical sense. **Literal (non-inferential) sites, stints 15–29, each a stated departure:** 0048 ⟦s8⟧ *Haec igitur colligens* "gathering"; 0050 ⟦s60⟧ *colligens* "gathering"; 0057 ⟦s46⟧ *colligitur … numerus* "is gathered" (a count); 0058 ⟦p26⟧⟦s1⟧ *calculis colligente* "gathering by reckonings"; 0064 ⟦p2⟧⟦s20⟧ *in unum collecta* "gathered into one"; 579A 0069 ⟦s1⟧ *una ratione colligit* "gathers together in one account" (summing up). Logical sense "infer": 0057 ⟦s11⟧, 589A 0072 ⟦s44⟧, 635C (0092). *congregare* "gather together" is not this term |
 | *passibilis* | passible | 398B | kin to *passio* |
 | *utilitas* | utility | 398B | |
 | *considerator* | considerer | 398C | the agent noun kept |
+
+**Consolidated from the stint sections, stints 15–29 (fixer, after the blind read, 2026-12-22).** Each row transcribed from the
+"Terms" bullet of its stint (cited); one rendering per term; departures stated with their sites. No English in any chunk was changed
+to make this table. Where the English carries two renderings of one term in one sense with no stated reason, the row says
+**CONFLICT** and the case is reported (Fixer section, below) rather than changed. Terms already in the rows above are amended there
+(*contingere*, *medietas*, *colligere*, *sigillatim*), not repeated. Stints 2–14 keep their rows in their own sections (outside this
+consolidation's brief).
+
+| Latin | English | first (7770) | stint / note |
+|---|---|---|---|
+| *breviarium* | breviary | 518D (0046) | 15; the promised abridgement |
+| *commentatio* | commentation | 433C (0014) | 15, 20, 24; also 0035, 0046 ×2, 0062, 0077. **CONFLICT:** 589D 0072 ⟦p1⟧⟦s63⟧ *commentationis virtus* "commentary" (stint 23, no reason stated). *commentum* "commentary", *commentari* "to comment" (601B, stint 24); *commentarius* "commentary" (row above) |
+| *diffusio; diffundere; diffuse* | diffusion; to diffuse; diffusely | 518D | 15 |
+| *stylus* | style | 518D | 15; manner of writing |
+| *altitudo; subtilitas; prolixitas* | depth; subtlety; prolixity | 518D | 15, 17 |
+| *ambulabilis* | walkable | 519C (0046) | 23, 26 (7771's English); *visibilis* "visible". **CONFLICT:** 0046 ⟦p4⟧⟦s12⟧, ⟦s29⟧ "able to walk" (stint 15) against "walkable" 0073 ⟦p3⟧⟦s2⟧, ⟦p4⟧⟦s7⟧, 0084 ⟦p1⟧⟦s4⟧, ⟦p2⟧⟦s50⟧–⟦s52⟧; no reason stated |
+| *universalitas; particularitas* | universality; particularity | 0046 | 15, 18, 20, 29 |
+| *proprietas* | property | 0046 | 15 |
+| *subripere* | to steal away | 522D | 15 |
+| *subaudire; subauditio; subintelligere* | to understand beneath; understanding beneath | 523A | 15, 20, 25, 27; two verbs, one English (no pair set against each other) |
+| *perficere* | to effect | 522B | 15 |
+| *privare ac destruere* | to deprive and destroy | 524B | 15; *destruere* "destroy" (stint 2 row); **departure** "pull down" at the 622D doublet *destruat ac perimat* only (stint 27, logged) |
+| *perimere; interitus; auferre; subruere* | to destroy; destruction; to take away; to undermine | 0067–0070 | 22, 27, 28 |
+| *tollere* | to do away with | 400B (ruled) | 22 (*tollit* ⟦s30⟧ 0070 "does away with"); "take (up)" where a word or syllable is moved (0015, 637A 0093 ⟦p6⟧⟦s1⟧ "takes up", stint 29; 0063 ⟦p1⟧⟦s7⟧ *sublatis omnis et non omnis* "taken away", 0068 ⟦p4⟧⟦s8⟧, ⟦s10⟧, the predicate removed). **CONFLICT:** 0060 ⟦p2⟧⟦s42⟧ *tollit* "destroys" (stint 20); 0060 ⟦p2⟧⟦s14⟧ *ab omni homine sapientiam tollere* "take away", 0085 ⟦p5⟧⟦s3⟧ *tollit … possibile* "takes away" (no reason stated; the same split also stands at 0040 ⟦s13⟧, 0041 ⟦p2⟧⟦s19⟧ in stints 13–14) |
+| *contrajacens* | contrajacent | 0047 | 15, 20 |
+| *extrinsecus* (of times) | outside | 0047 | 15 (7771) |
+| *ratio* (lemma 520C) | account | 520C | 15 (7771); *ratio substantiae* "the account of substance" (stint 19) |
+| *disputare; philosophari* | to dispute; to philosophize | 0046 | 15 |
+| *Lycaeum; Stoici* | the Lyceum; the Stoics | 0046–0048 | 15 |
+| *accidentia* | accidence | 0050 ⟦s28⟧ | 16; what befalls the four propositions; kept apart from *accidens* "accident" |
+| *scriptura; scriptio* | writing | 0050 | 16; Alexander's emendation of Aristotle's text |
+| *editio; edere* | edition; to put forth | 0050 ⟦s69⟧ | 16, 17, 24; *in prima editione* "in the first edition" (Boethius's own first commentary; 601C *editio prima / secunda*); *edere* of an expositor's exposition |
+| *binarius; ternarius; quaternarius; quinarius; senarius; duodenarius* | binary; ternary; quaternary; quinary; senary; duodenary | 0050 / 0057 | 16, 19, 28 (*numerus* "number") |
+| *rationabiliter; irrationabiliter* | reasonably; irrationally | 0050 / 0083 | 16, 26 |
+| *solertissimus; acumen; facultas* | most skilful; acumen; faculty | 0050 | 16 |
+| *concordare; concordans* | to accord; concordant | 0052 | 17 (*concordia* "concord") |
+| *discrepare; discrepantia* | to disagree; disagreement | 424B | 17, 24, 29 |
+| *dissidere; dissentire* | to dissent | 0052 / 0074 | 17, 24; two verbs one English, kept apart from *discrepare* |
+| *discordare* | to be at discord | 0052 | 17 |
+| *consentire; consentiens; consensus* | to consent (with); consenting; agreement | 0050 | 16–25 (§0 *consentiens*). **CONFLICT:** "agree" for propositions consenting at 0071 ⟦p6⟧⟦s28⟧ and 0073 ⟦p4⟧⟦s10⟧ ×3, ⟦s14⟧, ⟦s18⟧ (stint 23; noted by stint 24, not resolved). Of persons ("agreeing with Porphyry" 0050 ⟦s85⟧; 0070 ⟦s22⟧, 0072 ⟦s50⟧ a speaker conceding) "agree" is a second sense, stated here |
+| *convenire; convenientia* | to agree; agreement | 514C | 18, 25 |
+| *angulariter respicere; angulares* | to look at angularly; the angulars | 0052 | 17, 18 (*angularis* row above) |
+| *secundum diametrum* | according to the diameter | 0055 | 18; the diagonal of the description |
+| *dissimilitudo* | unlikeness | 0052 | 17 (against *similitudo* "likeness") |
+| *conversio; convertere; econverso; conversim* | conversion; to convert (of propositions "to be converted with"); conversely; conversely | 0052 | 17, 23, 24, 25 |
+| *praeloqui* | to say beforehand | 0052 | 17 |
+| *latitudo* | breadth | 0052 | 17 |
+| *caligo* | fog | 486D | 11, 17 (0026, 0034, 0052 ⟦s100⟧). **CONFLICT:** 0064 ⟦p2⟧⟦s1⟧ "darkness" (stint 21, marked "new"; no reason) |
+| *animadvertere* | to take notice | 0052 ⟦s94⟧ | 17 |
+| *definitus / diffinitus; indefinitus* | definite; indefinite | 0054 | 18, 20, 27, 29 (both spellings one English); *definito modo* "in a definite manner" |
+| *participes* | partakers | 0054 | 18 |
+| *rationalitas; rationabilitas* | rationality | 0054 / 0083 | 18, 26 |
+| *rationabilis; irrationalis; irrationabilis; non rationalis* | rational; irrational; irrational; not-rational | 0054 / 0083 | 18, 26 |
+| *naturalis / impossibilis / possibilis* (of terms) | natural / impossible / possible | 0054 | 18 |
+| *distantia; distare* | distance; to stand apart | 0054 | 18, 29; kept apart from *differentia* "difference" |
+| *speculari; speculatio* | to consider; consideration (7771) | 0054 / 0057 | 18, 19. **CONFLICT:** *speculari* "speculate" (0001 ⟦s67⟧, 0072 ⟦s41⟧, 0078 ⟦p2⟧⟦s4⟧, 0081 ⟦p1⟧⟦s4⟧), "contemplate" (0025 ⟦p1⟧⟦s8⟧, 0070 ⟦s50⟧), "regard" (0072 ⟦s36⟧), "consider" (0054 ⟦s7⟧); *speculatio* "speculation" (0016 ⟦p3⟧⟦s2⟧, 0094 ⟦p2⟧⟦s1⟧) against "consideration" (0057 ⟦s33⟧). Stints 23 and 29 list two of them without a reason |
+| *perspicere; respicere; aspicere* | to examine; to look back; to look at | 0054 | 18 (7771) |
+| *varietas; enumerare* | variety; to enumerate | 0054 | 18 |
+| *agnoscere / cognoscere* | to recognize / to know | 0054 | 18, kept apart |
+| *expositio; exponere; expositor* | exposition; to expound; expositor | 0055 | 16, 18, 21 |
+| *ordinem turbare* | to disturb the order | 0055 | 18 |
+| *nulla ratione; nulla rerum ratione* | by no reason; by no reason of things | 0043 | 18, 19 (house) |
+| *nec non; sine nulla; potius quam nulla; nullus … nec … nec* | and also; without any; rather than … any; no one … either … or | 0003 / 0053 / 0046 / 0041 | 18; the Latin negative idioms rendered by their sense (fixer, idiom ruling): 0053 ⟦p2⟧⟦s1⟧, 0046 ⟦p4⟧⟦s17⟧, 0041 ⟦p2⟧⟦s6⟧ |
+| *tertium adjacens* | third adjacent | 0057 | 19 |
+| *solvere in participium atque verbum; participium* | to resolve into a participle and a verb; participle | 0057 | 19 |
+| *notio veritatis* | the notion of truth | 0057 | 19 |
+| *interrogare syllogismum* | to ask a syllogism | 0057 | 19 |
+| *categoricus; praedicativus* | categorical; predicative | 0057 | 19 |
+| *multiplicare; ducere per / in* | to multiply; to lead through / into | 0058 | 19 |
+| *numerositas* | multitude | 0058 | 19, 27 |
+| *perpendere; calculus; nominatim* | to weigh; reckoning; by name | 0058 | 19 |
+| *dispositio; disponere* | disposition; to dispose (to set out) | 0058 | 19, 25, 29 |
+| *subcontrarius* | subcontrary | 0058 | 19 |
+| *aureum / ferreum saeculum* | the golden / iron age | 0058 | 19 |
+| *particula negativa* | the negative particle | 0060 | 20 |
+| *significantia* | significance | 0060 | 20 |
+| *interrogatio; interrogare; responsio; respondere; petitio* | question; to ask; answer; to answer; asking | 0060 | 20, 21 (7771) |
+| *conclusio* | conclusion | 0060 | 20 |
+| *transponere; transferre* | to transpose; to transfer | 0062 | 20 |
+| *permutare; permutatio* | to exchange; change | 0062 | 20 ("exchange" of a transposition); **by sense:** "to change" 0078–0081 (stint 25), *permutatio* "change" (stint 27) |
+| *compositio orationis; mutatus ordo; ornamentum* | the composition of speech; the changed order; ornament | 0062 | 20 |
+| *quadrupes; Romanus* | four-footed; Roman | 0062 | 20 |
+| *extra* | apart | 0066 lemma | 21 (7771's row; 7771 prints *separatim* there) |
+| *singulatim* | one by one | 0066 ⟦p2⟧⟦s1⟧ | 21. **CONFLICT:** 0076 ⟦p11⟧⟦s2⟧ (602A) "singly" (stint 24, "beside *sigillatim* 'one by one' (601D)": a reason of nearness, but the two Latin words are not set against each other) |
+| *complexio; complecti* (of propositions) | complexion; to be complexed | 406C / 0066 | 21, 23 (7771's English "combinations / combined") |
+| *citharoedus; simus; calvus / calvitium; latrabilis* | lyre-player; snub-nosed; bald / baldness; barking | 0066–0067 | 21 |
+| *coelestis / marinus / terrenus; mansuetus* | heavenly / marine / terrestrial; tame | 0067 | 21 |
+| *intercapedo; intervallum; requiescere* | interruption; interval; to rest | 0067 | 21 |
+| *simplicitas; cautela; secta* | simplicity; caution; sect | 0067 | 21 |
+| *dialectice; imperite / captiose* | dialectically; unskilfully / captiously | 0065 | 21 |
+| *reprehendere; reprehensibilis* | to reprehend; reprehensible | 0065 | 21 |
+| *optio; copia; annuere / abnuere* | option; opportunity; to assent / to refuse | 0065 | 21 |
+| *hypotheticus modus … indemonstrabilis* | hypothetical mode … indemonstrable | 0067 | 21 |
+| *substantialis; loquacitas* | substantial; loquacity | 0067 | 21 |
+| *veraciter / vere* | truthfully / truly | 0067 ⟦s1⟧ | 22 (0067 ⟦s1⟧, 0068 ⟦s9⟧ "truthfully"; *vere* "truly" throughout) |
+| *disjungere; dividere; subtrahere* | to disjoin; to divide; to subtract | 0068 | 22 |
+| *modus* | mode | 0070 | 22; **by sense:** "manner" 0069 ⟦s18⟧ and in *quemadmodum* "how" |
+| *circenses; incontingens; opinabilis / scibilis* | circus games; incontingent; opinable / knowable | 0069–0070 | 22 |
+| *essentia* | essence | 585A (0071 ⟦s8⟧) | 23, 27 |
+| *subsistentia; subsistendi qualitas / possibilitas* | subsistence; quality / possibility of subsisting | 587D | 23, 24 |
+| *intercludere* | to shut off | 0071 ⟦p6⟧⟦s5⟧ | 23, 24 |
+| *confinis* | borders on | 0072 | 23 |
+| *possibilitas; impossibilitas; necessitas; contingentia; non impossibilitas* | possibility; impossibility; necessity; contingency; not-impossibility | 0071 | 23, 24, 25 |
+| modal formulas | *possibile esse* "possible to be", *non possibile esse* "not possible to be", *possibile non esse* "possible not to be", *contingens esse* "contingent to be", *contingere esse* "to be contingent to be", *necesse esse* "necessary to be", *necesse esse non esse* "to be necessary not to be" beside *necesse (est) non esse* "(it is) necessary not to be" (each its printed form), *posse esse / non posse esse / posse non esse* "to be able to be / not to be able to be / to be able not to be", *potest non* "is able not to" (never "cannot"); *possibile est* "it is possible" as a mode, "the possible is" as subject | 0070 | 22, 23, 25 |
+| *appositio* | apposition | 593C | 24 (7771) |
+| *subscriptio; descriptio; ordo* (of a table) | subscription; description; order | 598C / 601A | 24 |
+| *sempiternus; aeternus* | everlasting; eternal | 596D / 597A | 24, 27 |
+| *susceptibilis* | receptive | 597C | 24 |
+| *potestas / potentia* | power / potency | 597C | 24, 26 (ruled, kept apart) |
+| *actus; actu; in actu* | act; in act | 597C | 24, 26 |
+| *peripatetica disciplina; prooemium* | the Peripatetic discipline; prooemium | 601B / 601D | 24 |
+| *contrarie; contradictorie* | contrarily; contradictorily | 0078 | 25, 27 |
+| *idem valere* | to be worth the same | 0078 | 25 (7771) |
+| *inconveniens* | inconvenient | 0078 | 25 (7771); *plurima inconvenientia* "very many inconveniences" (0066–0067) |
+| *impedimentum; dubitatio* | impediment; doubt | 0079 | 25 |
+| *aequivocus; aequivoce* | equivocal; equivocally | 0083 | 26 |
+| *opposita valere / posse* | to be capable of opposites / can (do) opposites | 0083 | 26 (7771) |
+| *calefactibilis; calefacere; frigefacere; frigescere; humectari* | capable of heating; to heat; to make cold; to grow cold; to be moistened | 0083 | 26 |
+| *mobilis / immobilis* | movable / immovable | 0083 | 26 (7771) |
+| *migrare; remigrare; transire; verti* | to migrate; to migrate back; to pass; to be turned | 0083 / 0089 | 26, 27 |
+| *corporalis / incorporalis; corporeus; corruptibilis; divinus* | corporeal / incorporeal; bodily; corruptible; divine | 0083 | 26 |
+| *motus* | motion | 0083 | 26 (*sex motus species* "six species of motion"; *motus animi* "motion of the mind", stint 27) |
+| *incommodum; incongruus; ambiguitas; ambigere* | disadvantage; incongruous; ambiguity; to be in two minds | 0082–0084 | 26 |
+| *adminiculari; disgregare; compensare; astruere; libare; memoriter* | to prop up; to disjoin; to make up; to establish; to sample; from memory | 0082–0084 | 26 |
+| *integra consequentia* | a sound consequence | 0084 | 26 |
+| *opinio / opinatio; opinari* | opinion / opining; to opine | 0086 | 27, 28 (7771, kept apart) |
+| *arbitrari; putare; suspicari* | to judge; to think; to suspect | 0086 | 27, 28 |
+| *oppugnare* | to assail | 0087 | 27 |
+| *immediatus; immedietas* | immediate; immediacy | 0087 | 27 |
+| *fallacia* | deceit | 0087 | 27 (7771) |
+| *generatio; gigni; genitum / ingenitum* | generation; to be begotten; begotten / unbegotten | 0089 | 27 |
+| *detrimentum* | loss | 0089 | 27 |
+| *infinitas* | infinity | 0089 | 27 |
+| *contrarietas* | contrariety | 0086 | 27, 29 |
+| *affectio animi* | affection of the mind | 0089 | 27 (ruled *affectio* "affection") |
+| *mendax; mendacior; mendacium* | lying; more lying; falsehood | 0089 | 27, 28 (7771) |
+| *integerrima falsitas; bonitas* | the most entire falsity; goodness | 0089 | 27, 28 |
+| *expetendus; vitabilis* | to be sought; to be avoided | 0089 | 27 |
+| *usurpare* | to use | 0083 | 26, 27 |
+| *nobilius; generosius* | nobler; more excellent | 0089 | 27 |
+| *in Praedicamentis / in Categoriis* | in the *Predicaments* / in the *Categories* | 0083 / 0089 | 26–28 (predicament ruling; the title as printed, C13 *categoria* ruling) |
+| *consequentia* (n. pl.) | consequents | 619C lemma | 27 (P193); "consequence" otherwise (§0) |
+| *secundum se / per se; secundum accidens / per accidens; accidenter* | according to itself / through itself; according to accident / through accident; accidentally | 0090 | 28 (7771) |
+| *secundum rem ipsam; secundo loco; principaliter* | according to the thing itself; in the second place; principally | 0090 | 28 |
+| *implicitus; simplex* | involved; simple | 0090 | 28 (7771) |
+| *proportio; praecedens / sequens* | proportion; preceding / following | 0092 | 28 |
+| *verior / falsior; magis falsior* | truer / falser; more falser | 0091 | 28 |
+| *parricidium* | parricide | 0091 | 28 |
+| *expedire* | to dispatch | 0092 | 28, 29; **by sense:** "unfold" 637C *expediemus* (of a later treatment, as 7771) |
+| *sententia; ordo sermonum* | sentence; the order of the speeches | 0089 / 0092 | 27, 28 |
+| *argumentatio; argumentum (determinationis)* | argumentation; argument (of determination) | 0093 | 29 |
+| *demonstratio; proponere; proferre* | demonstration; to put forward; to proffer | 0094 | 29 |
+| *disjunctim; ingressus; enodare; notitia; Latinitas* | disjointly; entry; to unknot; knowledge; Latinity | 0093–0094 | 29 |
+| *passiones animae / animi* | passions of the soul / of the mind | 637B | 29 (*anima* "soul", *animus* "mind", §0) |
 
 **Running lists (binding to keep up, every stint):**
 
@@ -3719,6 +3873,12 @@ Corners read on each (ours 555/556 … 565/566). **Foot notes: none, any layer, 
 - **0060 ⟦p2⟧⟦s42⟧ *Haec ergo simplex oppositio sibi consentire non potest, nam et illa quae est universalis negatio perimit, et
   illa, quae est particularis negatio, definite partem*:** the object of *perimit* is understood (the affirmation); rendered "takes
   away … a part definitely". Construes; crux only.
+  **CORRECTED by the fixer (blind read D):** the quotation above is not what the Latin twin carries. Twin 0060 ⟦p2⟧⟦s42⟧ (= TEI, no
+  pending or folded patch at this site): *Simplex ergo haec oppositio sibi non potest consentire, illa enim tollit quae est universalis
+  negatio, illa partem diffinite, quae est particularis negatio* (*Simplex* first, *non potest consentire*, *enim tollit*, no
+  *perimit*, *diffinite*). The English renders the twin: "This simple opposition therefore cannot consent to itself, for that one
+  which is the universal negation destroys, that one, which is the particular negation, a part definitely." Object of *tollit*
+  understood (the affirmation). The fixer did not re-open the plate. Verdict on *Simplex* (reader D: read *Duplex*?) below, Fixer section.
 - **0061 ⟦p2⟧⟦s5⟧ *secundum infinitum nomen verbum*:** no *vel* (plate p286 = TEI): asyndeton; "according to the infinite name,
   verb". Crux only.
 - **0061 ⟦p2⟧⟦s6⟧ *non quod simplicia aliquid verum falsumve significent*:** a concessive correction, kept negative ("not that the
@@ -4026,7 +4186,7 @@ Plates read in full, every word collated and every foot strip read across the fu
 
 Plates read in full, every word collated and every foot strip read across the full width: ours p306 from the 601D lemma *Ergo impossibile et non impossibile* (left column) and the whole right column below the LIBER SEXTUS head (602B–D) (stint 24 read the rest of p306), p307 (603/604), p308 (605/606), p309 (607/608), p310 (609/610), and p311 (611/612) to 611B *rursus adjicit dubitationes.*. Corners read on every page. Second witnesses at every site in question: w3 (first printing) p307–p312 and w2 (second printing) p302–p307 (calibrations (col+13)/2 and (col+3)/2 hold; w2 p305 clips the right margin of col. 608). **No foot-of-page note on any page, 306–311, on any layer.** No Greek (Latin grep: zero Greek characters). Record: `data/briefs/7770-PLATE-READS-Y.json`.
 
-- **`[cj:]` 602C (0078 ⟦p2⟧⟦s12⟧)** *Alioquin si ea quae dicit, non impossibile esse non sequitur possibilitatem, sequitur ejus affirmatio, id est impossibile esse. Erit ergo quod possibile est impossibile, quod **fieri potest**.* Ours p306, w3 p307 and w2 p302 all print *quod fieri potest*. The sentence is the absurd conclusion of an *Alioquin* reductio (what is possible will be impossible), and the next sentence draws the consequence of rejecting it (*Quod si impossibilitas possibilitatem non sequitur, non impossibile esse sequitur possibilitatem*); "which can come about" leaves the reductio without its absurdity. A dropped negative the argument requires (polarity by effect; 443C *Alioqui* class; compare 0080 ⟦s18⟧ *Sed hoc fieri non potest* in the same shape). Form: `[cj: *fieri potest*; read *fieri non potest*, "cannot come about"]`. The English keeps the printed sense ("which can come about").
+- **`[cj:]` 602C (0078 ⟦p2⟧⟦s12⟧)** *Alioquin si ea quae dicit, non impossibile esse non sequitur possibilitatem, sequitur ejus affirmatio, id est impossibile esse. Erit ergo quod possibile est impossibile, quod **fieri potest**.* Ours p306, w3 p307 and w2 p302 all print *quod fieri potest*. The sentence is the absurd conclusion of an *Alioquin* reductio (what is possible will be impossible), and the next sentence draws the consequence of rejecting it (*Quod si impossibilitas possibilitatem non sequitur, non impossibile esse sequitur possibilitatem*); "which can come about" leaves the reductio without its absurdity. A dropped negative the argument requires (polarity by effect; 443C *Alioqui* class; compare 0080 ⟦s18⟧ *Sed hoc fieri non potest* in the same shape). Form: `[cj: *fieri potest*; read *fieri non potest*, "cannot come about"]`. The English keeps the printed sense ("which can come about"). **Added by the fixer (blind read E, ruled):** the printed *quod fieri potest* can also be construed as an appositive restating *quod possibile est* ("what is possible, what can come about, will be impossible"), so the printed Latin does not strictly fail; the `[cj:]` stands on the reading of the clause as the reductio's closing comment (the stock *quod fieri non potest*).
 - **`[cj:]` 602D (0078 ⟦p2⟧⟦s17⟧)** *Et de contingenti hoc modo. Nam quod contingens est esse, illud est **non possibile**.* All three copies (ours p306, w3 p307, w2 p302). The sentence opens the contingent's half of the lemma (contingent → not impossible) and ⟦s18⟧ proves exactly that: *contingens etiam et non impossibile idem designant*. "What is contingent to be, that is not possible" makes the contingent the negation of the possible, which ⟦s18⟧ (*contingens et possibile sequuntur se*) and ⟦s26⟧ (*Affirmationem namque contingentis sequitur negatio impossibilitatis*) contradict. A lost privative *in-* that reverses the sentence (404D, 413D, 602A table class). Form: `[cj: *non possibile*; read *non impossibile*, "not impossible"]`. English "that is not possible".
 - **`[cj:]` 603D lemma (0078 ⟦p7⟧⟦s1⟧)** *Necessarium vero quemadmodum **fit**, considerandum est.* Clear *fit* on ours p307 and w2 p303. 7771's lemma (0027) has *sit*, and Boethius's own commentary quotes the lemma as *sit* and glosses it (604D, 0078 ⟦p12⟧⟦s5⟧ *necessarium vero, inquit, quemadmodum sit, id est, quas habeat consequentias considerandum est*). Under this run's lemma rule (a lemma word the commentary quotes and comments on in a different form, 7771 agreeing: 592A *impossibile*→*impossibilius*), the bracket: `[cj: *fit*; read *sit*, "is"]`. The English keeps "comes about". ⚑ **Question for the orchestrator:** stint 13 left 501C's lemma *fit*/*sit* as crux only (construes), before the 592A ruling; here *fit* also construes ("how the necessary comes about"), and the commentary's comment is a gloss on the clause (*id est quas habeat consequentias*) rather than an argument from the very word, as 592A's was. If the 592A class is meant to need an argument from the word, delete the bracket; nothing else changes.
 - **`[cj:]` 608D (0080 ⟦p5⟧⟦s1⟧)** *Si igitur neque ea quae dicit necesse est esse, neque huic opposita quae proponit non necesse est esse, nec necessitati contraria …, restat ut ei consentiat, quarta quae dicit, **non necesse est esse**, quae scilicet quarta aliquatenus etiam ipsi necessitati consentit.* Ours p309 and w3 p310 alike (w2 p305 clipped at the line end). The 608D table just above sets four propositions; the sentence has excluded three (*necesse est esse*, *non necesse est esse*, *necesse est non esse*) and names the remaining "fourth", which is *non necesse est non esse* (table row 2 right; ⟦s3⟧ *haec propositio quae dicit, non necesse est non esse, necessitati consentit*; ⟦s6⟧–⟦s7⟧; 0081 ⟦s26⟧ *quarta propositio … id est non necessarium non esse sequi possibile esse*). As printed the "fourth" is the second, which the same sentence has just excluded. A member given a proposition with different truth conditions (dropped negative; 533B / 590C class). Form: `[cj: *non necesse est esse*; read *non necesse est non esse*, "it is not necessary not to be"]`. English "it is not necessary to be". ⚑ w2 p305 also prints the excluded second member without its *non* (*huic opposita quae proponit necesse est ess[e]*): a second-printing fault, no bearing on the base text.
@@ -4051,7 +4211,7 @@ Plates read in full, every word collated and every foot strip read across the fu
   - 0080 ⟦s24⟧ *quod [0608A] si ita est, aliquid impossibile consequentiis propositionum permutandum est*: *aliquid impossibile* is odd (one expects "something must be changed"), but construes: "something impossible must be changed in the consequences of propositions". For the blind read.
   - 0080 ⟦s26⟧ *Nullus enim dixerit necessitati possibilitatem esse contrariam, evenit enim quod necesse est, hoc fieri non posse*: the *evenit* clause is the absurdity that would follow if possibility were contrary to necessity (what is necessary could not come about); literal, the conditional unexpressed in the Latin and the English. ⟦s27⟧ *sicut potius contradictio necessarii … non sequatur* "just as rather … does not follow": as printed.
   - 0080 ⟦p5⟧⟦s1⟧ *necessitas vero ipsi possibilitati minime* (no verb; *consentit* understood): "but necessity with possibility itself by no means".
-  - 0081 ⟦s10⟧ *quare si non possibile est esse, …, quod impossibile est, fiet id quod necessarium est esse*: the apodosis lacks its predicate (presumably *impossibile*, as ⟦s11⟧ states); rendered as printed, "that will come about which is necessary to be". Not polarity; for the blind read.
+  - 0081 ⟦s10⟧ *quare si non possibile est esse, …, quod impossibile est, fiet id quod necessarium est esse*: the apodosis lacks its predicate (presumably *impossibile*, as ⟦s11⟧ states); rendered as printed, "that will come about which is necessary to be". Not polarity; for the blind read. **CORRECTED by the fixer (blind read E, ruled):** the apodosis does not lack its predicate: *quod impossibile est* IS the predicate (*fiet id quod necessarium est esse* [subject] *quod impossibile est* [predicate], hyperbaton), as ⟦s11⟧ *impossibile est esse, id quod necesse est esse* states. English now "that which is necessary to be will become what is impossible". Latin unchanged; no marker.
   - 0081 ⟦s14⟧ *non impossibilitatem* "not-impossibility" (the infinite noun, hyphen as house).
   - 0081 ⟦s29⟧ a *Nam cum … sequetur* clause closed by a printed stop with no main clause (= plate): kept as a fragment.
   - Commentary quotations that differ from their own lemma (logged with the lemma differences): 610B *At vero neque necessarium sequitur possibile esse* (lemma *necessarium esse sequitur ad*); 610C *non erunt* (lemma *nondum*); *Sin vero … necesse est esse et non esse* (lemma *Si vero … vel non esse*); 610D *de necessitate esse* (lemma and 7771 *de necesse esse*); 611A *Haec enim sit contradictio ejus quae sequitur id quod est non possibile esse* (lemma and 7771 *fit … ad non possibile esse*). In each, 7771 agrees with THIS work's lemma, so the commentary's form is not a witness against it: crux only, English renders each as printed ("of necessity to be", "let this be").
@@ -4359,3 +4519,125 @@ illa* (P114; the chunker's 8-word cut now ends one word later), 0051 *Affirmatio
   colon.
 - P166: one P-number, two TEI entries (522A table row; 525 list row *Homo justus non est*).
 - P192: the edit is the one character before ⟦s46⟧; the stamp is kept (checked: every chunk's stamp and anchor sequence unchanged).
+
+## Fixer (after the blind read)
+Fixer pass, 2026-12-22. Reports `data/briefs/7770-BLIND-READ-{A,B,C,D,E}.md` (A 0000–0017, B 0018–0035, C 0036–0053, D 0054–0072,
+E 0073–0094); orchestrator rulings as given to the fixer. Each item re-read Latin twin against English before editing. English only;
+no Latin chunk edited; no ⟦p⟧/⟦s⟧ stamp, column anchor or frontmatter changed (checked by script on all 28 edited chunks against the
+pre-fix copies). `verify-english 7770` OK (95 chunks); `plate-gate 7770` OK.
+
+### Part 1. Fixes (before → after)
+**Our negation-scope fixes (12 sites):**
+- **B-3 0025 ⟦p1⟧⟦s63⟧ 466C** *non enim est justus omnis homo*: "for every man is not just" → "for not every man is just". DONE.
+- **B-8 0031 ⟦p2⟧⟦s25⟧ 480D** *nec omnino quotiescunque*: "not at all, whenever" → "not altogether, whenever" (= ⟦s28⟧). DONE.
+- **C 0042 ⟦p1⟧⟦s6⟧ (lemma 510B)** *alterum vero minime*: "but the one not at all" → "and the one not" (the lemma's English names the
+  usual outcome "the one"). **0043 ⟦p1⟧⟦s81⟧** "But the other not at all" → "And the other not". DONE (both).
+- **D F58-1/F61-1 0058 table**, the six *Non est … omnis* rows (⟦p2⟧, ⟦p6⟧, ⟦p10⟧, ⟦p14⟧, ⟦p18⟧, ⟦p23⟧): "Every man is not" etc. → "Not
+  every man is.", "Not every not-man is just.", "Not every not-man is.", "Not every man is not-just.", "Not every man is just.", "Not
+  every not-man is not-just." 0061 ⟦p15⟧ already "Not every …": unchanged. Every row of both tables re-checked against its Latin row
+  after the change (the *Est …* cells, the *quidam* and singular rows, the hyphen of the infinite term): all consistent. DONE.
+- **D F66-2 0066 ⟦p2⟧⟦s8⟧ 573C** *Haec conjungere non necesse est, ut sit verum*: judged at the text: the *non necesse* governs *ut sit
+  verum* (⟦s7⟧ *juncta vero qualitatem veritatis amittunt*, ⟦s9⟧ *Potest enim … non tamen esse bonus*), not *conjungere*. "It is not
+  necessary to join these so that it be true" → "To join these, it is not necessary that it be true". DONE.
+- **D F55-1 0055 ⟦p3⟧⟦s19⟧ 547D** *non omnino veram necesse est esse*: judged: the sentence's own conclusion is the flat *ergo non necesse
+  est … veram esse* and *potest fieri ut utraeque sint falsae*; necessity has no degrees, so "not altogether necessary" says what the
+  argument does not. → "not at all necessary". DONE. (⟦s16⟧ *sed non, inquit, omnino* "not altogether" = "not in every case": stands.)
+- **D F71-2 0071 ⟦p6⟧⟦s5⟧ 584D and ⟦s11⟧ 585B** *non omnino interclusum est ut esse non possit*: judged: the claim (Trajan's forum,
+  ⟦s5⟧–⟦s6⟧) is that what is not is not barred at all from being possible; "being shut off so that it cannot be" is all-or-nothing, so
+  "not altogether" implies a partial shutting-off the argument never has. → "not at all shut off" (both). Supersedes stint 23's
+  *non omnino* note (which held "not at all" would assert the opposite strength). DONE.
+- **E 0083 ⟦p2⟧⟦s15⟧ 614B** "For to practise medicine is both possible for me, and not possible." → "For it is both possible for me to
+  practise medicine, and possible not to." (the *non* with the act; ⟦s16⟧ *ambulare et non ambulare*). DONE.
+- **E 0083 ⟦p2⟧⟦s41⟧ 615D** *Non modo omne … non potest*: "Not only everything which is said to be possible cannot be of contraries" →
+  "Not only is not everything which is said to be possible able to be of contraries" (⟦s21⟧ *non omnis potestas valet opposita*). DONE.
+- **E 0080 ⟦p1⟧⟦s13⟧ (lemma 606D), 0081 ⟦p1⟧⟦s25⟧ 610C** *non erit possibile utrumque*: "both will not be possible" → "it will not be
+  possible for both". DONE (both).
+
+**Other fixes (construal, quotation, referent, idiom, register):**
+- **B-1 0023 ⟦p2⟧⟦s23⟧ 460C** "if only" → "merely if". DONE.
+- **A-2 0001 ⟦p1⟧⟦s80⟧ 397B** "For Andronicus, whom Alexander has truly and stoutly refuted, does not think this book to be
+  Aristotle's." DONE.
+- **A-8 0017 ⟦p1⟧⟦s8⟧ 443A** "but since he did not say thus: But there is one enunciative speech, …" (the wording Aristotle avoided, set
+  as ⟦s12⟧ sets it). DONE.
+- **A-3 0003 ⟦p1⟧⟦s118⟧ 404C** *proxime*: "nearly" → "proximately". §0 had no row; the other *proxim-* sites are comparative of closeness
+  (0086 ⟦s16⟧, 0089 ⟦s25⟧ "most nearly", 0003 ⟦s22⟧ *non proxime* "not from close at hand") and stand. DONE.
+- **C 0050 ⟦p1⟧⟦s15⟧** list comma supplied in the English only: "just is not, not-just is". DONE.
+- **C 0038 ⟦p2⟧⟦s28⟧** *sed magis quoniam contingit esse*: "that it is possible for it to be" → "that it happens to be" (the same
+  sentence renders its two earlier *contingit* "happens"). DONE.
+- **D F66-3 0066 ⟦p3⟧⟦s1⟧ (lemma 575A)** "*That therefore, if anyone say simply that complexions come about, it follows that one says very
+  many inconveniences, is manifest.*" (*quoniam* = "that", *contingit dicere* "it follows that one says"). DONE.
+- **D F67-1 0067 ⟦p1⟧⟦s7⟧ 575D** *dicere contingit*: "it is possible to say" → "it follows that one says". (*Quoniam igitur* there opens
+  Boethius's paraphrase without *manifestum est*: "Since therefore" kept.) DONE.
+- **D F63-3 0063 ⟦p2⟧⟦s1⟧ (lemma 567C)** "*That therefore, the name and the verb being transposed, the affirmation and negation be the
+  same, is manifest.*" DONE.
+- ***contingit*, the rest of the work:** 85 sites surveyed. Kept "it is possible" where *contingit* renders the lemma's modal (the
+  *angulares contingit veras esse* lemma and its quotations 0053–0055; 0039 where Boethius himself glosses *non nobis contingit dicere,
+  hoc est impossibile est dicere*; 0094) and "contingent" in the modal chapters; "it happens" elsewhere. No further site changed.
+  §0 row amended with the four senses and the 0066/0067 departure.
+- **D F58-2 0058 ⟦p26⟧⟦s2⟧ 555A** "putting affirmations indeed in the place of negations, but through negations in the place of
+  affirmations, was confounding the whole order." DONE.
+- **D F72-1 0072 ⟦p1⟧⟦s35⟧, ⟦s85⟧** *Videsne* "Do you see" → "Dost thou see" (as 0062, 0085). DONE (both; no other "Do you see" in the work).
+- **E 0081 ⟦p1⟧⟦s10⟧ 609D** "…that which is necessary to be will become what is impossible." Stint 25's crux corrected in place. DONE.
+- **E 0074 ⟦p2⟧⟦s13⟧** "never opposed to an affirmation as its contradictory"; **0089 ⟦p2⟧⟦s43⟧** "why these are not opined to be
+  contraries"; **0082 ⟦p2⟧⟦s10⟧** *dandae tamen manus sunt* "yet we must yield the point". DONE (all three).
+- **Latin negative idioms (ruled):** **0053 ⟦p2⟧⟦s1⟧** *quae sine nulla determinatione dicebantur*: "without no determination" →
+  "without any determination". **0041 ⟦p2⟧⟦s6⟧** *an nullus omnino aliquid, nec in affirmatione nec in negatione praedicat*: "anything
+  neither in affirmation nor in negation" → "anything, either in affirmation or in negation". **0046 ⟦p4⟧⟦s17⟧** *Qualitate igitur
+  potius quam nulla discrepant quantitate*: "rather than by no quantity" → "rather than by any quantity". ⚑ JUDGED: the ruling keeps a
+  literal English "that already reads correctly (e.g. 'rather than none')"; this site's English was not "rather than none" but
+  "rather than by no quantity", which for an English reader names *no quantity* as the rejected alternative and so implies they DO
+  differ in quantity (reader C). *quam nulla* after *potius* is the pleonastic *nullus* = *ullus* after a comparative, the *sine nulla*
+  class; rendered by its sense. Orchestrator to revert if "rather than by no quantity" was meant to stand. Each of the three: Latin
+  printed negative kept in the twin; its earlier crux (0053, 0046 stint 15/17; 0041 none) now carries this rendering.
+
+### Part 1. New `[cj:]`
+- **FIRED 0052 ⟦p1⟧⟦s4⟧ 531D** (second occurrence): `man is not unjust [cj: *non est injustus homo*; read *non est non justus homo*, "man
+  is not not-just"]`. The gloss is the house form of 0051's and 0052's glosses ("man is not not-just") rather than the ruling's word
+  order "is not not-just man"; same sense. Stint 17's crux-only verdict (531D class) superseded by ruling.
+- **FIRED 0071 ⟦p6⟧⟦s8⟧ 585A**: `of what is able not to be [cj: *non esse potest*; read *non potest esse*, "what cannot be"]`. At the
+  text: ⟦s7⟧ has just said what can not-be is *non necesse esse*; ⟦s8⟧ as printed denies exactly that of it and assigns it *necesse est
+  non esse, id est, nullam essentiam habere*, which is the profile of what cannot be (⟦s20⟧). The placement of *non* reverses the
+  sentence: polarity by effect.
+- **FIRED 0013 ⟦p1⟧⟦s50⟧ 434A**: `is nothing not, [cj: *nihil est non, quoniam*; read *nihil est, non quoniam*, "is nothing, not
+  because"] since it signifies nothing, but since …`. The plate's comma (all copies, stint 6) makes the English give as the reason the
+  very ground the *sed* clause rejects; 582C comma-shift form.
+- **NOT FIRED 0012 ⟦p1⟧⟦s5⟧ lemma 429A** *quae circa sunt* (A-6). The commentary does argue from *complectitur* (⟦p2⟧⟦s6⟧), but 7771's
+  printing of the same lemma (src/latin/7771/0005 ⟦p11⟧⟦s2⟧) also reads *illa vero quae circa sunt*, and 7771's commentary uses both
+  (*circa ipsum praesens est, idque complectitur*). The second condition fails: crux only, stint 5's crux stands.
+
+### Part 1. Crux only / stands (verdicts recorded)
+- **A-1** 393A *Vegetius* → "Vettius": stands (RULED: a variant of the same person's name is normalized). **421B *Aristoteles***
+  "Aristotle": stays crux (a printed name naming a DIFFERENT person is rendered as printed). **A-4** = 421B: crux stands. **A-5**
+  *Tirtamus* "Tyrtamus": stands (normalized spelling, ruled). **A-9** 0017 ⟦s65⟧ *unum quodque subjectum*: crux stands, no marker.
+- ***coeperit*** read *ceperit* (430B, 431B, 431C): stands (Pattern 9 ruling); reader A's request for a marker declined by ruling.
+- **B-4** 0025 ⟦s75⟧ *Haec ergo, non omnis, et quidam*: crux only (English literal). **B-5** skipped (ruled). **B-9** 0034 ⟦s14⟧
+  *sententia Aristotelis omnino non sequitur*: stands.
+- **C 0052 ⟦s7⟧ *privatoriam*** (case slip): crux only (stint 17's crux stands; reader C's lean to `[cj:]` declined). The ***infinitae /
+  indefinita*** items (0047 ⟦s24⟧, 0052 ⟦s37⟧, 0053 ⟦s3⟧, 0054 ⟦s31⟧ = F54-1): crux only.
+- **D F63-1** 566D repeated example: crux stands (ruled). **F72-2** 589A *Non autem perfecte*: stands as read. **F57-1** 551A *principio*:
+  crux only (531D class, ruled). **F67-2** 576C *neque hac differentia*: crux only (recorded here; English literal). **F54-1/F54-2**:
+  crux / no smoothing. **F72-3** *Plures*: crux. **F55-2** 547B *contrariae* construal: stands. **F66-1** *non re tenent*: stands (crux,
+  ruled).
+- **D F60-1 0060 ⟦p2⟧⟦s42⟧ *Simplex*** judged at the text: crux only, no marker. *Simplex … haec oppositio* construes as the opposition of
+  the SIMPLE (finite-name) propositions, set against ⟦s43⟧'s *universali affirmationi ex infinito nomine*; it does not reverse the
+  sentence (both negations do oppose the universal affirmation, which is what ⟦s42⟧ says), so it is not polarity by effect.
+  **Stint 20's crux corrected** in place: it quoted *Haec ergo simplex oppositio sibi consentire non potest, nam et illa … perimit, et
+  illa …*, which the twin does not carry (twin: *Simplex ergo haec oppositio sibi non potest consentire, illa enim tollit …, illa partem
+  diffinite …*); the English renders the twin. The fixer did not re-open the plate.
+- **E 0074 ⟦p2⟧⟦s36⟧** *quas negationes esse dicit*: crux only (English literal). **0093 ⟦p4⟧⟦s4⟧ *homini***: crux (stint 29's crux stands;
+  all three copies print it). **0089 ⟦p2⟧⟦s39⟧ *ei opinioni***: crux (ruled). **0078 ⟦p2⟧⟦s12⟧** `[cj:]` stands; its crux now adds the
+  appositive construal (done).
+
+### Part 2. Glossary consolidation
+DONE: a consolidated table after the stint-1 additions in §0 (about 150 terms from the "Terms" bullets of stints 15–29), plus four §0
+rows amended with their stated departures (*contingere* four senses + the 0066/0067 departure; *medietas* "middle"/"half"; *colligere*
+literal sites; *sigillatim*/*singulatim* pointer). No chunk English changed for it. **Two renderings of one term in one sense, no
+stated reason (REPORTED, not changed):**
+1. *commentatio*: "commentation" (0014, 0035, 0046 ×2, 0062, 0077) vs "commentary" 0072 ⟦p1⟧⟦s63⟧.
+2. *caligo*: "fog" (0026, 0034, 0052) vs "darkness" 0064 ⟦p2⟧⟦s1⟧.
+3. *ambulabilis*: "able to walk" 0046 ⟦p4⟧⟦s12⟧, ⟦s29⟧ vs "walkable" (0073, 0084, 7771).
+4. *singulatim*: "one by one" 0066 ⟦p2⟧⟦s1⟧ vs "singly" 0076 ⟦p11⟧⟦s2⟧ (stint 24 gives a nearness reason only).
+5. *speculari*: "speculate" / "contemplate" / "regard" / "consider"; *speculatio*: "speculation" (0016, 0094) vs "consideration" (0057).
+6. *tollere* (not the moved-word sense): "do away with" (ruled, most sites) vs "destroys" 0060 ⟦p2⟧⟦s42⟧, "take away" 0060 ⟦p2⟧⟦s14⟧,
+   0085 ⟦p5⟧⟦s3⟧ (and 0040 ⟦s13⟧, 0041 ⟦p2⟧⟦s19⟧ in stints 13–14).
+7. *consentire* of propositions: "consent" (house) vs "agree" 0071 ⟦p6⟧⟦s28⟧, 0073 ⟦p4⟧⟦s10⟧ ×3, ⟦s14⟧, ⟦s18⟧.
