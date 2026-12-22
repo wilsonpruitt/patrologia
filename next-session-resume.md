@@ -1,3 +1,5 @@
+## ▶ 2026-12-22 — C14 7770 *In De int.* ed. maior RUNNING (Wilson: "Keep going with c14", Opus). Stints one at a time; record `translate/boethius-c14/RUN.md`, brief `data/briefs/BOETHIUS-C14-BRIEF.md`. Check disk before resuming a stint.
+
 ## ▶ 2026-12-21 — ⏸ C14 PAUSED before start (Wilson). Dark mode for migne.app LIVE (dpl_GGTBwLwuXtWAw4pHoCiEptzaMQ6C), f3660a84.
 - `prefers-color-scheme: dark` block at the END of the css template in `scripts/build-work-page.mjs` (site/styles.css is generated: sketch + that block). New role vars `--vert-texte` / `--maroquin-texte` in `sketch/styles.css`: green/red AS TEXT lighten, as BACKGROUND (spines, badges) keep their cloth. Plate figures inverted. Light mode byte-equivalent apart from the var renames. Follows the system setting; no manual toggle (that would mean a script in every builder + full rebuild).
 - Preflight 13/13; deployed 2026-12-21, live styles.css carries the dark block; the 261→262 index counts rode along. C14 still needs "which model, and go" (≈9–12M).
