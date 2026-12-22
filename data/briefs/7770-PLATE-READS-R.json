@@ -1,0 +1,61 @@
+{
+ "_note": "Stint-scoped plate-read record, C14 stint 18 for 7770, 2026-12-22. MERGE INTO data/plate-reads.json under works.7770 (stint 19 writes its own file). Collated word by word at 300 dpi (column strips), the 549A table, 543D 'hoc', 547 lemma 'auae' and the p277 corner at 600 dpi; w3 (first printing) and w2 (second printing) opened at every site in question; every foot strip read full width. p276 above its table and the table were collated by stint 17 (7770-PLATE-READS-Q.json); this record is the text below the table. p280 right column (col. 550, chunk 0057) is owed to stint 19.",
+ "7770": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf (first printing); PDF page = (column + 11)/2",
+  "second_witness": "raw/scans/pl064-w3/pl64-w3.pdf (first printing), (column + 13)/2 here (p278 = 543/544, p280 = 547/548, p281 = 549/550 opened); raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing, reset), (column + 3)/2 here (p275 = 547/548, p276 = 549/550 opened)",
+  "reads": [
+   {
+    "page": "p276",
+    "from": "0541B",
+    "to": "0542D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "541 / 542",
+    "found": "both columns below the full-width 541/542 table (541B-D left, 542B-D right) collated = TEI (541C 'asp ciat' and 'ju tus' worn on the plate, TEI right); foot strip: no notes"
+   },
+   {
+    "page": "p277",
+    "from": "0543A",
+    "to": "0544D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "543 / 544 (ours prints the left numeral ink-filled, reading like 545; w3 p278 clear 543)",
+    "found": "collated = TEI; 544C 'privatoria et indefinita non sequuntur' (indefinita for infinita, crux); 544D 'atque hoc' worn on ours (reads 'hec'), w3 p278 'hoc' = TEI; foot strip: no notes"
+   },
+   {
+    "page": "p278",
+    "from": "0545A",
+    "to": "0546D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "545 / 546",
+    "found": "collated = TEI; 546A 'ad infinitas angulares' (crux); 546B 'Et ea quae dicit. non' worn point, lower case after, TEI comma (worn-mark rule, crux); foot strip: no notes"
+   },
+   {
+    "page": "p279",
+    "from": "0547A",
+    "to": "0548D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "547 / 548",
+    "found": "547A/548A text above the full-width 2x2 table, the table (4 cells = TEI), then both columns below; descent 548A->547 = plate reading order (confirmed). 547A 'si mo strat' (dropped n, ours and w3; TEI monstrat = w2: crux); 547C 'continge·at' broken b on ours and w3, w2 p275 'contingebat', TEI 'continge at' (P172); 548B lemma 'auae' on ours (600 dpi) and w3 p280, w2 p275 'duae' (P173, E11); foot strip: no notes"
+   },
+   {
+    "page": "p280",
+    "from": "0549A",
+    "to": "0549D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "549 / 550",
+    "found": "left column (col. 549) collated through the 549D lemma and the first line of 0057 ('Sunt quaedam propositiones in quibus est quidem'); 549A table 2x2: row 1 cell 1 plate 'Est non homo justus' clear at 600 dpi, TEI 'jutus' (P174); row 2 cell 1 'Est homo non justus' on ours, w3 p281 and w2 p276 (polarity [cj:]); 549A 'infinitum quod est non injustus' on ours, w3 p281, w2 p276 (polarity [cj:]); 549D lemma 'oportet apponi' (7771 'opponi': lemma difference); foot strip full width: no notes. Right column (col. 550, chunk 0057) NOT collated: owed to stint 19"
+   }
+  ]
+ }
+}
