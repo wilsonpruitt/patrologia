@@ -1,0 +1,71 @@
+{
+ "_note": "Stint-scoped plate-read record, C14 stint 6 for 7770, 2026-12-22. MERGE INTO data/plate-reads.json under works.7770 (stint 7 writes data/briefs/7770-PLATE-READS-G.json). Collated word by word at 300 dpi (600 dpi at 430D), w3/w2 at every difference, every foot strip read (no notes, any layer). p220 = 429C from 'Hoc in loco Porphyrius' (chunk 0013) to the foot, and col. 430 whole (the lines above were collated by stint 5). p225 = col. 439 whole and col. 440 to 440D 'nihil extra significat.' (end of chunk 0015); the 440D lemma 'Est autem oratio omnis' (chunk 0016) and the text below it to the foot are owed to stint 7 (foot strip of p225 viewed: no notes).",
+ "7770": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf (first printing); PDF page = (column + 11)/2",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing), (column + 5)/2 here (p217-p222); third copy raw/scans/pl064-w3/pl64-w3.pdf (first printing), (column + 13)/2 (p221, p224)",
+  "reads": [
+   {
+    "page": "p220",
+    "from": "0429C",
+    "to": "0430D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "429 / 430",
+    "found": "429C 'Hoc in loco Porphyrius' to the foot and col. 430 collated = TEI; Greek 430A τὸ περιπατεῖν, τοῦ περιπατεῖν, τῷ περιπατεῖν = TEI; 430D 'et qui audit quiescit Vel certe': no stop in the first printing (ours 600 dpi, w3 p221), w2 p217 'quiescit.': TEI stop kept, crux only (181D class); no foot notes"
+   },
+   {
+    "page": "p221",
+    "from": "0431A",
+    "to": "0432D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "431 / 432",
+    "found": "collated word by word = TEI; 431A-B 'constituit enim quod dicit intellectum, et quod audit quiescit ... neque quod audit' printed so in both printings (w2 p218): crux only; no foot notes"
+   },
+   {
+    "page": "p222",
+    "from": "0433A",
+    "to": "0434D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "433 / 434",
+    "found": "collated word by word = TEI; Book I ends top of both columns (433A-B, 434A-B, 'Secundo vero volumine de oratione est considerandum.'), rule, full-width LIBER SECUNDUS., then the prooemium 'In quantum labor' (indented) in the left column below the head (433B-D) running on into 'Sed nunc ad proposita revertamur. Aristoteles namque' and the right column (434B-C), centred head DE ORATIONE., lemma (italic, indented) 'Oratio autem est vox significativa ... quemadmodum dictum est.', then 'Videtur Aristoteles' (indented, 0015); worn points 433C 'vertens. eorum' and 434D 'constent. non' (w2 p219 commas): TEI commas kept, crux only; descent 434B->433 = plate reading order; no foot notes"
+   },
+   {
+    "page": "p223",
+    "from": "0435A",
+    "to": "0436D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "435 / 436",
+    "found": "collated word by word = TEI; 435C 'nucupationem' printed in the first printing (ours, w3 p224) and the second (w2 p220): [sic:] in 0015 s13; no foot notes"
+   },
+   {
+    "page": "p224",
+    "from": "0437A",
+    "to": "0438D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "437 / 438",
+    "found": "collated word by word = TEI (italics Mezentius, mezenti, mezen, me, zen = TEI); no foot notes"
+   },
+   {
+    "page": "p225",
+    "from": "0439A",
+    "to": "0440D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "439 / 440",
+    "found": "col. 439 whole and col. 440 to 'nihil extra significat.' (440D) collated = TEI; 439A 'ut cum est oratio. Plato disputat' stop printed in both printings (w2 p222): crux only; the 440D lemma and below owed to stint 7; no foot notes"
+   }
+  ]
+ }
+}

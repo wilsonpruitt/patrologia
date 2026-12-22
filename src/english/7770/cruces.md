@@ -227,6 +227,10 @@ is B is A"; *tu* "thou". First column = 7771's unless marked 7770.
   27. 427A ⟦s3⟧ *et significativam, et secundum placitum* "and significative, and according to pleasure";
   28. 427B ⟦s11⟧ *voces significativae sint, et secundum placitum* "are significative utterances, and according to pleasure".
   (Again *ad placitum* "at pleasure", *secundum placitum* "according to pleasure", kept apart as 7771. 0012 has none.)
+  **Stint 6 (0013–0015, 1 site; running total 29 of 39):**
+  29. 436B 0015 ⟦s29⟧ *Oratio est vox significativa secundum placitum* "Speech is a significative utterance according to pleasure"
+      (Boethius's own restatement of the speech definition; the same sense, imposition, as every earlier site). 0013, 0014 have none.
+      (The next lemma, 440D *secundum placitum* (0016), and its comment are stint 7's.)
 - ***animus*** (rendered "mind", as 7769; tier split pending "mind"/"spirit"): 74 hits. Logged: 395A s39 *in animi intellectibus*
   "in the understandings of the mind"; 395B s40 *intellectus animi* "the understandings of the mind"; 395C s41 *animi medius …
   intellectus* "the mediating understanding of the mind"; 395C s44 *conceptiones animi* "the conceptions … of the mind"; 396A s53
@@ -249,6 +253,18 @@ is B is A"; *tu* "thou". First column = 7771's unless marked 7770.
   of the mind or of the body" (against *corporis*); 422C ⟦s42⟧ *unam tantum animi passionem intellectumque* "only one passion of
   the mind and understanding" (beside *animae passionum* "passions of the soul" in 0007 ⟦s1⟧, ⟦s35⟧, ⟦s37⟧: kept apart).
   Stint 5 (0009–0012): **no *animus* site** (and no *anima*); *animal / animalia* "animal(s)" only.
+  Stint 6 (16 sites, all "mind"): 0013 (430B–431C, the hearer's mind coming to rest): ⟦s11⟧ *audientis quoque animus progreditur*
+  "the mind of the hearer also progresses", *animus audientis … vadit* "the mind of the hearer goes"; ⟦s12⟧ *audientis animus
+  conquiescit* "the mind of the hearer comes to rest"; ⟦s13⟧ *animus audientis* "the mind of the hearer", *ejus animus … constituitur*
+  "his mind is established"; ⟦s14⟧ *audientis animum constituit* "establishes the mind of the hearer", *animus auditoris* "the mind of
+  the hearer"; ⟦s16⟧ *animus audientis* "the mind of the hearer"; ⟦s23⟧ *audientis animus requirit* and *animus audientis requirit*
+  "the mind of the hearer asks" (×2); ⟦s25⟧ *coeperit animo* "has taken in … in mind", *constituitque animo* "establishes in mind",
+  *animus ejus … errat* "his mind … wanders". 0014 (the Book II prooemium, 433B–C): ⟦s1⟧ *ubi desidia demittit animos* "when sloth
+  lets the minds down", *animi uber horrescit* "the fertility of the mind bristles"; ⟦s3⟧ *amitti animum* "the mind is lost". *mens*
+  is also "mind" (0013 ⟦s25⟧ *mente comprehendit* "comprehends with the mind"; 0014 ⟦s1⟧ *exercendae mentis* "of exercising the
+  mind", ⟦s3⟧ *vis mentis* "the force of the mind"; 0015 ⟦s69⟧ *Aristotelis mentem* "the mind … of Aristotle"): never set against
+  *animus* in these chunks, so the one English serves (7769 §0 row *animus; anima; mens* "mind; soul; mind"). A "spirit" ruling
+  would touch 0014 ⟦s1⟧ *animi uber* first. 0015 has no *animus*.
 - **Lemma differences from 7771's printing of the same lemma:** 398D *Primum oportet constituere quid sit nomen, et quid **sit**
   verbum, postea quid negatio* (7770) vs 7771 (296C) *… et quid verbum, postea quid **est** negatio*. Each translated as printed.
   405A (0004) *Sunt ergo ea quae sunt in voce earum quae sunt in anima passionum notae, et ea quae scribuntur eorum quae sunt in
@@ -312,6 +328,28 @@ is B is A"; *tu* "thou". First column = 7771's unless marked 7770.
   rei**,** esse vel non esse.* / *Nec si **hoc** ipsum**, est,** purum dixeris**,** ipsum enim nihil est …*. 7770: commas after *dicit*
   and *audit* (kept in English, "For he establishes, who speaks, an understanding, and he who hears, rests"), one sentence through
   *dixeris*, no *hoc* ("nor if thou say the very is pure").
+  **Stint 6 (0013–0015; lemma read at the plate p222):** Boethius's own quotations of the 429C lemma inside 0013 differ from it, and
+  agree with 7771's lemma where 7771 differs: 430A ⟦s10⟧, 430C ⟦s13⟧, 430D ⟦s18⟧ *Constituit enim qui dicit intellectum, et qui audit
+  quiescit* (no commas after *dicit*/*audit*; rendered in plain order, "he who speaks establishes an understanding, and he who hears
+  rests"); 431C ⟦s26⟧ *sed si est vel non est nondum **significant*** (plural; the lemma *significat*): "they do not yet signify";
+  432C–D ⟦s40⟧, 433A ⟦s48⟧ *Nec si **hoc** ipsum est, purum dixeris* (with *hoc*, as 7771's lemma; the 429C lemma has none) and the
+  variant Boethius offers, *Nec si hoc ipsum ens, purum dixeris*. Each rendered as printed.
+  **434C (0014 ⟦p3⟧, under the centred head *DE ORATIONE.*, ONE italic indented paragraph)** *Oratio autem est vox significativa, cujus
+  partium aliquid significativum est separatum, ut dictio, non ut affirmatio vel negatio. Dico autem, ut homo significat aliquid, sed
+  non quoniam est aut non est, sed erit affirmatio vel negatio**,** si aliquid addatur, sed non una hominis syllaba, **nec enim in hoc
+  quidem** quod est sorex, rex significat, sed vox **est nunc** sola. In duplicibus vero significat quidem aliquid, sed non secundum se,
+  quemadmodum dictum est.* vs 7771 (0007 ⟦p1⟧, ⟦p3⟧, ⟦p5⟧, three lemmata) *… non ut affirmatio**,** vel negatio.* / *Dico autem, ut
+  homo**, significat enim** aliquid, sed non quoniam est**,** aut non est, sed erit affirmatio vel negatio si aliquid addatur**. Sed**
+  non una hominis syllaba.* / ***Neque enim in eo** quod est sorex, rex significat, sed vox **nunc est** sola. In duplicibus …*. 7770:
+  *ut homo significat aliquid* (no comma, no *enim*: "as man signifies something", where 7771's English has "as man, for it signifies
+  something"); *nec enim in hoc quidem* for *Neque enim in eo*; *vox est nunc sola* order; the whole in one paragraph and two
+  sentences. English follows 7770; *sola* "alone" (7771's English "only"; changed here because 0015 ⟦s99⟧ prints *vox est nunc sola
+  nihil significans*, where "only signifying nothing" would mislead, and the one English is kept for the lemma and its quotations).
+  Boethius's quotations of it inside 0015: 439A–B ⟦s74⟧ *… sed non quoniam est**,** aut non est, … si **quid** addatur*; ⟦s76⟧ *nec in
+  **eo** quod est sorex*; ⟦s77⟧ *In duplicibus vero significat quidem, sed **nihil** secundum se* (the lemma *sed non secundum se*:
+  both negative; "but nothing according to itself"); ⟦s82⟧ *si quid addatur*; ⟦s91⟧ the definition with a semicolon and *dico autem ut
+  homo significat aliquid, et est quaedam dictio simplex* (a paraphrase that runs on into comment); ⟦s99⟧ *nec in eo quod est sorex
+  rex significat, sed vox est nunc sola nihil significans*. Each rendered as printed.
 
 ## §1. CONVENTIONS
 
@@ -826,3 +864,203 @@ foot, col. 430 whole** (foot strip of p220 already viewed: no notes).
   `[sic:]` or `[d:]`).
 - **Question for the orchestrator:** none binding. (Information only: 7771's English renders its lemma's printed *fit infinitum
   verbum* as "let it be an infinite verb"; ours follows *fit*, "it becomes".)
+
+## Stint 6 (chunks 0013–0015; 429C–440D; 4,847 Latin words)
+
+Pages collated word by word at the plate (300 dpi; 600 dpi at 430D; w3/w2 at every difference), every foot strip read: **p220 (429C
+from *Hoc in loco Porphyrius* to the foot; col. 430 whole), p221 (431/432), p222 (433/434), p223 (435/436), p224 (437/438), p225 (col.
+439 whole; col. 440 to *nihil extra significat.*, 440D)**. Corners read on each (429/430 … 439/440). **Foot notes: none, any layer,
+pp. 220–225** (checked zero). Text = TEI everywhere (no pending patch from this stint; P-numbers stay at P96). **Owed to stint 7: p225
+col. 440D from the lemma *Est autem oratio omnis quidem significativa* (0016) to the foot** (foot strip of p225 already viewed: no
+notes).
+
+- **The Book I / Book II transition (p222, cols. 433/434), as the plate sets it.** Book I ends at the top of BOTH columns: col. 433
+  (433A–B, *… significare potest,*) runs on to the top of col. 434 (434A–B, *sine compositis vero … Secundo vero volumine de oratione
+  est considerandum.*), the last line short. Then a full-width rule and the full-width head **LIBER SECUNDUS.** Below it the left column
+  resumes as col. 433 (gutter C, D), the prooemium *In quantum labor humanum genus excolit* opening with an indented first line, and
+  the right column resumes as col. 434 (434B–C). **No separate prooemium head, no dedication**: the prooemium is one printed paragraph
+  that runs straight on, without a break, from Boethius's programme (*Ego omne Aristotelis opus … in Latinam redigam formam. His
+  peractis … quos nulla coquit invidia.*) into *Sed nunc ad proposita revertamur. Aristoteles namque inchoans librum …* and ends *ait
+  enim :* (colon) in 434C; then the centred head **DE ORATIONE.** and the lemma (one italic indented paragraph). The TEI = the plate:
+  0013 ends 434B (*Secundo vero volumine …*), 0014 holds the head, the bare anchor paragraph ⟦p1⟧ `[0433]` (the TEI's column restart
+  below the head), the prooemium paragraph ⟦p2⟧ from `[0433B]` (no space before *In*, kept), the head and the lemma. English
+  mirrors it exactly: `## BOOK TWO.` (7771 0017 / 7769 0013 "BOOK TWO."), the bare ⟦p1⟧ ⟦s1⟧ `[0433]`, ⟦p2⟧ `[0433B]To the degree that
+  …`, `## ON SPEECH.` (7771 0007's English), the italic lemma. The descent 434B → 433 is the plate's two-column reading order at the
+  full-width head (stint 1's verdict confirmed on the page). Translated as printed, no commentary of ours.
+- **0014 ⟦s4⟧–⟦s6⟧ the programme, construal notes.** ⟦s4⟧ *haec fixa sententia est, ut quanquam fuerint praeclara ingenia …, non tamen
+  … disciplinarum gradus ediderunt* is printed as one sentence and the *ut* clause reports the predecessors' failure (it is not the
+  resolve itself; the resolve is ⟦s5⟧ *Ego … perscribam*): rendered so, "this sentence is fixed, that although there have been
+  illustrious talents …, yet they did not put forth a certain order …"; *sententia* "sentence" as everywhere in this work.
+  ⟦s5⟧ *in Romanum stylum vertens* "turning … into the Roman style" (*stylus* by sense: stint 3's row "stylus" is the writing instrument;
+  here the manner of writing); *eorum omnium commenta* "the commentaries on them all"; *ordinatum* "set in order"; *commentationis*
+  "of commentation". ⟦s6⟧ *non equidem contempserim Aristotelis Platonisque sententias, in unam quodammodo revocare concordiam* (the
+  comma printed after *sententias*) "I would not indeed disdain the sentences of Aristotle and Plato, to call them back, in a certain
+  manner, into one concord"; *et in his eos non ut plerique dissentire in omnibus … demonstrem* "and would show that in these they, not
+  as most suppose, disagree in all things": the verb of *ut plerique* is gapped and "suppose" is supplied as the ellipsis requires (as
+  stint 2 at 402C–D); the *non* is carried on the disagreeing ("not … disagree in all things, but … agree"). *nec non etiam laude*
+  "and also with praise" (the affirming idiom). *quos nulla coquit invidia* "whom no envy consumes" (*coquere* in its figurative
+  sense, "to vex, consume"). ⟦s1⟧ *animi uber* "the fertility of the mind" (*uber*, the noun, "teat, fertility"); *feralibus
+  seminariis* "with deadly seed-beds", the printed comma before *animi* kept.
+- **0013 ⟦s18⟧ 430D *et qui audit quiescit Vel certe*.** No stop in the first printing (ours p220 at 600 dpi: a clean line end; w3
+  p221 the same); w2 p217 *quiescit.*; the TEI has the stop. The first printing runs two sentences together with a capital and does not
+  construe as one: the 181D/239D class (C13 ruling), TEI stop kept, crux only, no patch. English "and he who hears rests."
+- **0013 ⟦s22⟧–⟦s23⟧ 431A–B *constituit enim quod dicit intellectum, et quod audit quiescit … neque quod audit quiescit*.** *quod*
+  (neuter) for the lemma's *qui*, three times, printed so in both printings (ours p221, w2 p218), between *Nam neque qui dicit*. A real
+  word that construes ("that which speaks … that which hears"), odd rather than reversed: crux only (C13 limit). English "that which
+  speaks … that which hears".
+- **0013 ⟦s13⟧, ⟦s25⟧ *coeperit* (×3, 430B, 431B, 431C).** The plate prints *cœperit* each time; *coepi* "begin" takes no such object
+  (*cum significationem coeperit*, *cum significativam vocem coeperit animo*, *hujuscemodi vocem coeperit*), and the sense is *ceperit*
+  (*capere*, "take in"). Read as the late spelling (*oe* for *e*), as stint 5's *branciis* for *branchiis*: "has taken in". No marker;
+  for the blind read.
+- **0013 ⟦s14⟧ *(Non est enim quo progrediatur intelligentia) ipsoque*:** the parenthesis and the lower case after it as printed; "(For
+  there is not anywhere for intelligence to progress) and with the name itself terminated". *sed hoc verbo nominique commune est, sed si
+  verbum solum dicatur* "but this is common to verb and name, but if the verb is said alone" (two *sed* as printed).
+- **0013 ⟦s11⟧ *Omne nomen auditum, quoniam … , in ipsa progressione … audientis quoque animus progreditur*:** the opening nominative
+  hangs (anacoluthon, as printed); carried. *imperterritus* (cited) in quotation marks, its syllables *im*, *per*, *ter* in italics as
+  the plate sets them.
+- **0013 ⟦s19⟧ *nec rursus cum dico sapit, illum ipsum quod sapit in altero esse*:** an accusative and infinitive with no governing verb
+  (the *significat* of the preceding clause is understood); carried without supply: "nor again, when I say "is wise", that that very one
+  which is wise is in another". *sapit* "is wise" (cited, in quotation marks).
+- **0013 ⟦s20⟧–⟦s21⟧, ⟦s25⟧, ⟦s32⟧ *niti* "to lean on"**, kept apart from *quiescere* "to rest", *conquiescere* "to come to rest",
+  *consistere* "to come to a stand" (this passage sets all four side by side; stint 3's 409C "resting on" for *nitens* is a different
+  context). ⟦s25⟧ *ejus intelligentia nititur* has no object: "his intelligence leans upon it".
+- **0013 ⟦s23⟧ *quid Socrates, facitne aliquid an patitur? et nondum*:** punctuation as printed (no colon supplied; lower case after the
+  question mark): "asks what Socrates, does he do something or does he suffer? and the understanding …".
+- **0013 ⟦s25⟧ *animal rationale mortale*:** "animal rational mortal" in the printed order (the definition heard, not an English phrase).
+  ⟦s25⟧ marks two printed sentences (*… mortale. [0431C] Si quis vero …*); the English mirrors (one marker, the stop kept), as earlier
+  stints.
+- **0013 ⟦s35⟧ *tale quiddam est esse, quod verbum est, vel non esse, quod infinitum verbum est, indicat, non est signum rei*:** the
+  intrusive *indicat* is printed (all copies); carried, no colon supplied: "is some such thing, to be, which is a verb, or not to be,
+  which is an infinite verb, he indicates, is not a sign of a thing". No marker.
+- **0013 ⟦s39⟧** the long reconstrual of *rei esse vel non esse*: Boethius takes it first as "of the thing, its to be or not to be",
+  then as *rem ipsam significare esse vel non esse*, then glosses *esse vel non esse* by the genitives *subsistendi … vel non
+  subsistendi*. Rendered in the printed order with the infinitives as nouns ("of to be or not to be subsisting, namely, or not
+  subsisting"), *illud … illud* "the one … the other".
+- **0013 ⟦s40⟧** a verbless sentence as printed (*Sed quod addidit, Nec si … dixeris, vel si ita dicamus, Nec si … dixeris.*): carried.
+  *ens* "being" (Boethius's alternative Latin for the lemma's *est*, and Alexander's *est vel ens aequivocum*, ⟦s41⟧).
+- **0013 ⟦s44⟧ *dicere videtur ipsum ens vel est … per se nihil designat*:** indicative after *dicere videtur*, no "that" and no colon
+  supplied: "he seems to say being itself or is, whence to be is derived, designates nothing through itself".
+- **0013 ⟦s48⟧ *quod si propositionem aliquam copulationemque promittit*:** *quod si* "but if", as everywhere; *et quod secutus est
+  planum fecit* "and what he followed with, he made plain" (Aristotle the subject of both verbs).
+- **0013 ⟦s49⟧ *sed eam ipsam compositionem, quam designat cum fuerit conjunctum, ea quae componuntur, significare potest*:** the
+  printed commas set *ea quae componuntur* in apposition; rendered with them ("that very composition, which it designates when it has been
+  joined, the things which are composed, it can signify"). Loose, not reversed.
+- **0013 ⟦s50⟧ *ipsum quidem nihil est non, quoniam nihil significet, sed quoniam*:** the plate prints the comma AFTER *non* (p222, all
+  copies). The sense is "it is nothing, not because it signifies nothing, but because …"; the English keeps the printed mark: "it itself
+  indeed is nothing not, since it signifies nothing, but since it demonstrates nothing true or false" (Pattern 8: unreadable-looking,
+  rendered as printed, logged here). Every *non*/*nihil* carried.
+- **0013 ⟦s52⟧ *aliquid ex eo verum vel falsum poterit invenire*:** no subject printed; "will one be able to find".
+- **0015 ⟦s13⟧ 435C *dictionem simplicis nominis aut verbi nucupationem ponens*.** `[sic: *nucupationem*]`. Printed thus in the first
+  printing (ours p223, w3 p224) AND the second (w2 p220): a non-word (*nuncupationem*, the *n* dropped), Migne's type in both
+  printings, so no E11 patch. English renders the sense, Migne's type in the marker (Pattern 7 as amended): "positing diction as the
+  naming [sic: *nucupationem*] of a simple name or verb". The marker swallows no verb, negation or conjunction (7a⁗).
+- **Worn points, TEI comma kept, crux only (worn-mark rule as extended):** 433C 0014 ⟦s5⟧ *stylum vertens. eorum* (ours p222, lower case
+  after; w2 p219 comma); 434D 0015 ⟦s1⟧ *constent. non tantum* (ours p222; w2 p219 comma).
+- **0015 ⟦s1⟧ *non tantum quae integrum colligant intellectum*:** *colligere* here is not inference (nothing is concluded): the gathering
+  of a whole understanding, "which gather an entire understanding" (the §0 row's literal-gathering clause; cf. stint 4, 419C–D).
+- **0015 ⟦s3⟧, ⟦s4⟧ *equus ferus*:** "wild horse" (stint 4's rendering of the speech; *equiferus*, *ferus* stay Latin in quotation marks).
+  *Docet autem illa quoque res …, quod ait* "And that thing too teaches …, that which he says".
+- **0015 ⟦s10⟧ *Aio te Aeacida Romanos vincere posse*** (Ennius, the ambiguous oracle): both accusatives kept so the ambiguity the example
+  turns on survives: "I say thee, Aeacides, the Romans to be able to conquer". Boethius's point (*ex orationibus non ex affirmationibus
+  componitur*) is about its composition, not its sense.
+- **0015 ⟦s16⟧ *Omnem … diffinitionem vel contractiorem esse … vel excedere non oportet*:** scope kept: "Every definition … ought not
+  either to be more contracted than the species defined, or to exceed it".
+- **0015 ⟦s22⟧–⟦s24⟧ the Virgil line** *Desine meque tuis incendere teque querelis*: rendered whole in ⟦s22⟧ ("Cease to inflame both me
+  and thyself with thy complaints"); ⟦s24⟧ prints it again divided by a comma into the two parts Alexander names (*Desine meque tuis
+  incendere, teque querelis, alia*), and the English divides it the same way, which exposes the hyperbaton: "Cease to inflame me with
+  thy, and thyself with complaints, the other". ⟦s23⟧ *Est ergo hujus orationis pars una.* stands as its own printed sentence. ⟦s22⟧
+  *nec si quaedam orationes in partibus continent* has no object (sc. *orationes*): the gap left, "contain in their parts".
+- **0015 ⟦s28⟧ *Hujusmodi enim orationes cum sint ejus partes ex orationibus junctae, non tamen …*:** the plural subject and singular
+  *ejus* as printed: "For speeches of this sort, although its parts are joined from speeches, yet the whole body of the speech itself is
+  not effected from affirmations."
+- **0015 ⟦s30⟧ *ut nomen aut verbum cum inveniri possit, ut ita extra significent …*:** *cum* "since"; as printed.
+- **0015 ⟦s32⟧ *illas orationes in diffinitione reliquisset*:** the sense wanted is exclusion (⟦s31⟧ *non circumscripsisset*);
+  *relinquere in* is rendered literally "would have left behind in the definition", which carries it. Not a printed negative; no marker.
+- **0015 ⟦s33⟧ *non omnino ut affirmationes*:** *non omnino* by sense (C13 ruling): "not altogether as affirmations", i.e. not universally
+  (⟦s29⟧ *non tamen semper, ut affirmatio*; ⟦s57⟧ *non tamen semper ut affirmationes*). Logged for the blind read's *non omnino* sweep.
+- **0015 ⟦s45⟧ *quas enuntiationis nuncupari posterius est dicendum*:** the bare genitive (sc. *nomine*, from *dictionis nomine nuncupantur*
+  in the same sentence): "which it must be said later are named by the name of enunciation" ("by the name" supplied from the parallel).
+  *et cum dico Socrates et Plato*, *ut est equiferus et homo*: the printed examples, "and when I say Socrates and Plato", "as is equiferus
+  and man".
+- **0015 ⟦s54⟧ *in lycaeo*** (lower case on the plate): "in the Lyceum" (names ruling). *Socrates in lycaeo* is called *composita ex
+  verbis nominibusque* though it has no verb: as printed.
+- **0015 ⟦s60⟧ *cur hanc quaestionem in Aristotelem jaciat, ratione relinquitur*:** "why he should cast this question at Aristotle is
+  forsaken by reason" (ablative without *a*; i.e. there is no reason for it).
+- **0015 ⟦s62⟧ *Nam cum dicit Plato in Academia disputans, haec quoniam perfecta non est, partes, inquit, non habet*:** *Plato in
+  Academia disputans* is the example (an imperfect speech), not the subject of *dicit*: "For when he says, Plato disputing in the
+  Academy, this, since it is not perfect, does not, he says, have parts". *ipsius enim partes esse verba et nomina* continues the
+  indirect speech: "for that its parts are verbs and names".
+- **0015 ⟦s66⟧ *prioris effecti compositique partes sunt, nulla ratio est imperfectae rei partes dici non posse*:** both negatives kept,
+  *partes* as predicate: "there is no reason that they cannot be called parts of an imperfect thing". *prioris effecti* "of the prior
+  thing effected" as printed.
+- **0015 ⟦s67⟧ *Neque enim dicitur totius compositi partes esse, quae sint imperfecti*:** literal, "For neither is it said that those which
+  are of the imperfect are parts of the whole composite": it agrees with the example that follows (the syllables of *mezen* are parts of
+  *mezen*, not of *Mezentius*). Polarity-adjacent; no marker; for the blind read. *vel si unam rursus duasque ponam, ut sunt mezen* "or if
+  again I put one and two, as are mezen": *ponam* as printed (the sense is removal, *demam*/*deponam*); crux only.
+- **0015 ⟦s71⟧–⟦s72⟧ 439A *ut cum est oratio. Plato disputat, dictiones quidem sunt*:** the stop between *oratio* and its example is
+  printed in both printings (ours p225; w2 p222 *oratio.Plato*); carried: "as when the speech is. ⟦s72⟧ Plato disputes, they are indeed
+  dictions". ⟦s73⟧ *Si Plato disputat verum dicit* (no comma) as printed.
+- **0015 ⟦s80⟧, ⟦s83⟧ *tollere* "to take / take up"** where a syllable is physically lifted from one word and set beside another (*ex eo
+  quod est homo tollat unam syllabam, eamque … aptet*; *si quis velut partem tollat, id quod est rex, apponatque ei quod est sorex*):
+  the glossary's "do away with" (C12 ruling) would assert destruction where Boethius describes transfer, so the literal sense is
+  rendered here; "do away with" stands at every other site (⟦s21⟧ *interempta … interimitur* "done away with", tier row for
+  *interimere*). ⟦s80⟧ *dicatque homo*: the printed example is the bare *homo* (the syllable added is not shown); carried: "and say homo".
+  "homo" stays Latin in ⟦s80⟧ and ⟦s96⟧, where its syllables are the point; elsewhere "man".
+- **0015 ⟦s81⟧ *Quod si hoc est, nec affirmationem nec negationem, quaedam sunt orationes.*:** elliptical as printed (sc. *faciet*, and
+  *hae enim* before *quaedam sunt orationes*, as ⟦s80⟧); carried with the gaps: "But if this is so, neither an affirmation nor a negation,
+  they are certain speeches." Both negatives kept.
+- **0015 ⟦s82⟧ *nec cuilibet alterius dictionis*:** the dative as printed ("nor to any whatever of another diction"); a genitive
+  *cujuslibet* would be expected. *ut in eo quod est sorex rex non significat* (no comma) as printed.
+- **0015 ⟦s87⟧ *Dictiones namque constituit vocem per se significantem*:** plural *Dictiones* as printed: "For he constituted dictions as
+  utterance signifying through itself".
+- **0015 ⟦s94⟧ *Sed quod ad dictionem esse id quod dicimus homo.*:** a fragment as printed (accusative and infinitive with no governing
+  verb); carried: "But as to diction, that that which we say, man, is." ⟦s95⟧ follows as printed (*Idcirco dictio est …*).
+  ⟦s97⟧ *Hoc est enim, sed non una hominis syllaba, vel si videatur …* (the lemma phrase then a subjunctive gloss) carried in order.
+  ⟦s104⟧ *Idcirco quoniam …* ends the chunk as a dependent clause, as printed.
+- **0015 ⟦s102⟧ *nec imaginatio ulla significandi est*** "neither is there any imagination of signifying"; *praeter cujuslibet
+  imaginationis similitudinem* "apart from the likeness … of any imagination whatever".
+- **Cited words:** single cited words in quotation marks ("walks", "is wise", "reads", "Socrates", "man", "is", "being", "day", "light",
+  "equiferus", "ferus", "rex", "sorex", "homo", "Cicero", "imperterritus"); whole examples unquoted (Socrates walks; if it is day, there
+  is light; sorex rex; equiferus runs); Boethius's quotations of lemma phrases unquoted, as §1.1 and stint 3.
+- **Glossary rows added (7770 first columns):** *articularia praepositiva* "prepositive articulars" (430A, new; the Greek article, the
+  adjective-noun kept); *ens* "being" (432D); *niti* "to lean on" (430D; above); *consistere* "to come to a stand"; *conquiescere* "to
+  come to rest"; *quiescere* "to rest" (430B, the lemma's word); *progredi; progressio* "to progress; progression" (430B, §0 stint 4);
+  *decerpere* "to pluck off" (430B); *expletio / explere (nomen)* "to fill out" (430B); *explicatio* "unfolding" (430C); *expeditus*
+  "made clear" (430C); *participatio* "participation" (433A, 7769); *copulatio* "coupling" (433A); *purus* "pure" (lemma, 429C);
+  *aequivocus* (§0) of *est*/*ens* (432D); *traducere* "to derive" (432D); *designativus* (tier) "designative" (432D); *ingenium*
+  "talent" (433B); *desidia* "sloth" (433B); *seminarium* "seed-bed" (433C); *uber* "fertility" (433C); *peritia* "skill"; *subtilitas*
+  "subtlety"; *gravitas* "gravity"; *acumen* "acumen" (433C–D); *commentum* "commentary" (433C; = *commentarius*); *commentatio*
+  "commentation" (433D); *commentari* "to comment" (433D); *stylus* "style" (433C, by sense; above); *concordia* "concord" (433D);
+  *disciplina* "discipline" (433C); *nuncupatio* "naming" (435C, tier; printed *nucupationem*); *contractior* "more contracted"
+  (435D); *secludere* "to shut out" (435D); *interimere* "to do away with" (436A, tier); *circumscribere* "to circumscribe" (436C);
+  *versus* "verse" (436C); *parvissimus* "smallest" (436D); *interstrepere* "to make a din" (438A); *imago significandi* "image of
+  signifying" (440C; *imaginatio significandi* "imagination of signifying", §0 393C); *particula* (§0) "particle" (440C); *procreare*
+  "to procreate" (439C); *labare* "to totter" (438D); *ridiculus* "ridiculous" (438C).
+- **Negations:** every printed negative in 0013–0015 carried. 0013: s3 *non secundum*, *neque addito*; s5 *Nulla*; s7 *non possunt,
+  nisi*; s8 *neque cum aliis*; s14 *Non est … quo*, *non procedit*; s15 *nondum*; s17 *non per se*, *non in solo*; s19 *neque … nihil
+  omnino*, *nec si … non possit*, *non idcirco nihil*, *non possit*, *nec rursus*; s20 *non audiat*, *non est*, *nihil*; s21 *non per
+  se*; s22 *non enim*; s23 *neque … neque*, *nondum*; s24 *Nondum … nec*; s25 *nihil omnino*, *nulla … neque*, *nec ullis*; s26
+  *non est*, *nondum*, *nulla*; s27 *nihil … non esse*, *neque … neque*, *neque … neque … ullam*; s28 *non in rebus*; s30 *non
+  videtur*, *nulla*; s31 *nondum*, *non esse*; s32 *nihil*, *non est*, *nihil*; s33 *non tamen*, *non esse*; s34 *Nisi*, *non fit*,
+  *nisi*, *non est*; s35 *neque … non esse*, *non esse*, *non est*, *nihil*; s36 *nisi … non*; s37 *non est*, *nondum*; s38 *Non …
+  non esse*; s39 *Neque … non esse*, *non esse non est*, *Neque … non esse*, *non esse* ×2, *non sit*, *non esse*, *non subsistendi*,
+  *neque … non subsistendi*; s40 *Nec* ×2; s42 *nulli*; s44 *nihil*; s45 *nihil*, *nisi*, *nullorum*; s47 *nullam*; s48 *non rei*,
+  *nihil omnino*, *nec si*, *non modo neque … neque*, *omnino nihil*, *non est*; s49 *nihil*, *non est*; s50 *nihil … non*, *nihil*,
+  *nihil*; s51 *nulla*, *nondum*; s52 *nondum*, *nec si*; s53 *nondum*. 0014: s1 *non tam*; s2 *Nec*, *unquam*; s4 *non tamen*; s6 *non
+  equidem*, *non ut*, *nec non* ("and also"), *nulla*; lemma *non ut*, *non quoniam … non est*, *non una*, *nec enim*, *non secundum*.
+  0015: s1 *non tantum*, *non sint*; s2 *non consignificarent*; s3 *non habet*; s4 *cur non*; s5, s6 *non consignificant*; s7 *dubium non
+  est*; s8 *non ut*; s10 *non ex*; s13 *non ut*; s16 *ac non ut*, *non oportet*; s17 *non ut*; s19 *nec ulla*; s20 *Neque*, *nulla*,
+  *nulla*, *nec ulla*; s21 *nulla omnino*, *non recta*; s22 *nec si*; s25 *Neutra*; s26 *nec*; s28 *non tamen*; s29 *non autem*, *non
+  tamen semper*; s30 *Neque*, *non ita*, *non sint*; s31 *non circumscripsisset*, *non affirmationes*; s33 *non omnino*; s38 *non ut*;
+  s41 *ne forte*, *non ut*; s42 *non ut*; s45 *nec non* ("and also"); s47 *non ambulat*; s49 *non dicitur*; s53 *non tamen*; s54 *non
+  ut*, *non tamen*, *neque ut*, *neque … neque*; s55 *non est* ×4; s56 *nec*; s57 *non omnis* ×2, *non tamen semper*; s58 *non in
+  omnes*; s59 *Neque … non*; s60 *non etiam*; s61 *non putat*, *nec*; s62 *non est*, *non habet*, *nullis*; s64 *Neque … nisi*; s65
+  *minime*; s66 *nulla … non posse*; s67 *Neque*; s68 *minime*; s69 *non faciat*; s71 *non omnem*, *non ut*; s72 *non ut*; s73 *non
+  sunt*; s74 *Neque*, *non quoniam … non est*; s75 *non facit, nisi*, *non est*; s76 *non una*, *nec*; s77 *nihil*; s79 *Non si*, *nec
+  vero*, *neque … non per se*, *neque … non est … ulla*; s80 *non sit, nec*, *non faciet*; s81 *nec … nec*; s82 *non quoniam … non est*,
+  *non ut*, *nec cuilibet*, *non per se*, *non significat*; s83 *nulla*, *neque … neque*; s85 *nihil*; s86 *non aptemus*, *non ut*; s87
+  *non una*; s88 *non partes*; s89 *non est*; s90 *nihil* ×2, *nec*; s91 *non ut*; s92 *neque*, *nec … neque*, *non significat … non
+  esse*; s96 *nihil*, *non est*; s97 *non una*, *nihil*; s98 *Neque*; s99 *nec*, *nihil*, *non esse*; s100 *non est*; s101 *nihil*;
+  s102 *nec … ulla*; s103 *nullius*; s104 *nihil*. None added. New markers: **1 `[sic:]`** (435C *nucupationem*); no `[cj:]`, no `[d:]`.
+- **Question for the orchestrator:** none binding. Two renderings to confirm or overrule: (1) *tollere* "take / take up" at 0015 ⟦s80⟧,
+  ⟦s83⟧ against the C12 "do away with" (above); (2) *coeperit* read as *ceperit* "has taken in" (0013 ⟦s13⟧, ⟦s25⟧ ×2), no marker.
