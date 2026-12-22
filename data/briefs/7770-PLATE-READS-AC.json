@@ -1,0 +1,41 @@
+{
+ "_note": "Stint-scoped plate-read record, C14 stint 29 (the last translation stint) for 7770, 2026-12-22. MERGE INTO data/plate-reads.json under works.7770. Collated word by word at 300 dpi (column halves cut in fifths), 600-dpi zooms at 636B 'part cularitatis', 635D lemma 'interest .', and the 639A/640A editor's note; w3 (first printing) p324-p326 rendered and opened at every site in question; w2 (second printing) p316 (635/636) and p317 (639/640); w2 LACKS 637/638, so w3 is the sole second copy for p324. p323's left column above the 635D lemma was collated by stint 28 (7770-PLATE-READS-AB.json); p325 below the rule (7774, Prior Analytics) is not 7770's.",
+ "7770": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf (first printing); PDF page = (column + 11)/2",
+  "second_witness": "raw/scans/pl064-w3/pl64-w3.pdf (first printing), (column + 13)/2 here (p324-p326); raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing), (column - 3)/2 p316 = 635/636, 637/638 ABSENT, p317 = 639/640",
+  "reads": [
+   {
+    "page": "p323",
+    "from": "0635D",
+    "to": "0636D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "635 / 636",
+    "found": "the 635D lemma 'Manifestum est autem quoniam nihil interest' (last two lines of the left column) and the whole right column (636A-D) = TEI except 636B 'part cularitatis' (both first-printing copies, dropped i; w2 'particularitatis': P200, E11); lemma 'interest . nec si' (worn mark, both first-printing copies; w2 comma; TEI comma kept); w2 lemma lacks 'enim' (press variant); 636D 'homini' and 'quantitati opponitur' on all three copies: crux; foot strip read by stint 28: no notes"
+   },
+   {
+    "page": "p324",
+    "from": "0637A",
+    "to": "0638D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "637 / 638",
+    "found": "= TEI throughout, both columns (ours + w3 p325; w2 lacks the leaf); 637A 'ad bonum tollit', 638B 'contraria;' (worn/raised mark), 638D closing sentence 'labori nostro nihil ut alii nocituro': crux; 639A editor's note opens at the foot of the right column after a space ('Ne quid in his Anicii Manlii Severini Boetii operibus'); foot strip read full width: no notes, no signature"
+   },
+   {
+    "page": "p325",
+    "from": "0639A",
+    "to": "0640A",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "639 / 640",
+    "found": "the editor's note ends at the top of both columns (639A two lines, 640A two lines), italic, no signature: '... ne nostro deluisse videamur' with NO 'officio' and NO final stop in both first-printing copies (ours p325, w3 p326; 'deluisse' = worn f); w2 p317 'ne nostro of-|ficio defuisse videamur.' Then a heavy rule, then 7774's title block PRIORUM ANALYTICORUM ARISTOTELIS / LIBRI DUO / AN. MANL. SEV. BOETIO INTERPRETE. / LIBER PRIMUS / CAPUT PRIMUM (not 7770's). No FINIS. Foot strip read full width: no notes"
+   }
+  ]
+ }
+}
