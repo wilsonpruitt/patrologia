@@ -1,0 +1,1251 @@
+{
+ "_note": "Stint-scoped plate-read record, C14 stint 1 for 7770, 2026-12-22. MERGE INTO data/plate-reads.json under works.7770 (stint 2 writes data/briefs/7770-PLATE-READS-B.json). Corners read on all 124 pages pp. 202-325 of our scan and in all three copies; foot strips of every page viewed (NONE, any layer: a checked zero); figures inventoried on every page (2 traced: f01 p239, f02 p241); paragraph indents measured on every page by line geometry (TEI paragraphing = plate; no patches); Greek: all 18 TEI <foreign> sites read on ours and w3/w2 (letters = TEI; diacritics below scan resolution kept). Collated word by word: pp. 202-204 (chunks 0000-0002, to 398D). p205 (399/400) onward is owed to stint 2.",
+ "7770": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf (first printing); PDF page = (column + 11)/2 throughout, p202 = 393/394 to p325 = 639/640, no break",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing): (column + 5)/2 for p199-p246 (393/394-487/488); 489/490 ABSENT; (column + 3)/2 for p247-p307 (491/492-611/612); 613/614 ABSENT; p308 = 615/616; 617/618 ABSENT; p309 = 619/620; 621/622 ABSENT; (column - 3)/2 for p310-p316 (623/624-635/636); 637/638 ABSENT; p317 = 639/640. Third copy raw/scans/pl064-w3/pl64-w3.pdf (first printing): PDF page = (column + 13)/2, p203 = 393/394 to p326 = 639/640, no break",
+  "reads": [
+   {
+    "page": "p202",
+    "from": "0393A",
+    "to": "0394C",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "393 / 394",
+    "found": "393/394; full-width title block (AN. MANL. SEV. BOETII / IN LIBRUM ARISTOTELIS DE INTERPRETATIONE / LIBRI SEX. / EDITIO SECUNDA, SEU MAJORA COMMENTARIA. / LIBER PRIMUS) heads the page, so both columns have bands A-C only (TEI correctly lacks 393D/394D); 393A 'Alexander in commentariis'; collated word by word = TEI; no foot notes; Greek λέξις, λέξιν, φάσιν, λέξιν (393C) = TEI"
+   },
+   {
+    "page": "p203",
+    "from": "0395A",
+    "to": "0396D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "395 / 396",
+    "found": "395/396; collated word by word; 395B 'præd camen-|torum' (first printing, also w3 p204; w2 p200 'præ-|dicamentorum'): pending P84 E11; 396A 'verbis | tque' (first printing, also w3; w2 'atque'): pending P85 E11; 396D-397A 'Cui enim putaret' worn on our copy, w3 'Cui', w2 'Cur': pending P83 (ruling asked); Greek λέξις (395D), Περὶ ἀξιωμάτων (396C) = TEI; no foot notes"
+   },
+   {
+    "page": "p204",
+    "from": "0397A",
+    "to": "0398D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "397 / 398",
+    "found": "397/398; collated word by word = TEI; 397C 'posuisse His Alexander' no stop printed (crux); 398C 'variæ', 'considerat[o]r' worn; DE SIGNIS. centred head 398D (real); lemma 398D 'et enun-|tiatio. et oratio.' point before lower case (worn-comma rule; TEI comma, crux); no foot notes"
+   },
+   {
+    "page": "p205",
+    "from": "0399A",
+    "to": "0400D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "399 / 400",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p206",
+    "from": "0401A",
+    "to": "0402D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "401 / 402",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p207",
+    "from": "0403A",
+    "to": "0404D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "403 / 404",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p208",
+    "from": "0405A",
+    "to": "0406D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "405 / 406",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p209",
+    "from": "0407A",
+    "to": "0408D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "407 / 408",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p210",
+    "from": "0409A",
+    "to": "0410D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "409 / 410",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p211",
+    "from": "0411A",
+    "to": "0412D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "411 / 412",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p212",
+    "from": "0413A",
+    "to": "0414D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "413 / 414",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p213",
+    "from": "0415A",
+    "to": "0416D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "415 / 416",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p214",
+    "from": "0417A",
+    "to": "0418D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "417 / 418",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p215",
+    "from": "0419A",
+    "to": "0420D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "419 / 420",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p216",
+    "from": "0421A",
+    "to": "0422D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "421 / 422",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p217",
+    "from": "0423A",
+    "to": "0424D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "423 / 424",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p218",
+    "from": "0425A",
+    "to": "0426D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "425 / 426",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p219",
+    "from": "0427A",
+    "to": "0428D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "427 / 428",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p220",
+    "from": "0429A",
+    "to": "0430D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "429 / 430",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p221",
+    "from": "0431A",
+    "to": "0432D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "431 / 432",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p222",
+    "from": "0433A",
+    "to": "0434D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "433 / 434",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p223",
+    "from": "0435A",
+    "to": "0436D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "435 / 436",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p224",
+    "from": "0437A",
+    "to": "0438D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "437 / 438",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p225",
+    "from": "0439A",
+    "to": "0440D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "439 / 440",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p226",
+    "from": "0441A",
+    "to": "0442D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "441 / 442",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p227",
+    "from": "0443A",
+    "to": "0444D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "443 / 444",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p228",
+    "from": "0445A",
+    "to": "0446D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "445 / 446",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p229",
+    "from": "0447A",
+    "to": "0448D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "447 / 448",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p230",
+    "from": "0449A",
+    "to": "0450D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "449 / 450",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p231",
+    "from": "0451A",
+    "to": "0452D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "451 / 452",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p232",
+    "from": "0453A",
+    "to": "0454D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "453 / 454",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p233",
+    "from": "0455A",
+    "to": "0456D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "455 / 456",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p234",
+    "from": "0457A",
+    "to": "0458D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "457 / 458",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p235",
+    "from": "0459A",
+    "to": "0460D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "459 / 460",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p236",
+    "from": "0461A",
+    "to": "0462D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "461 / 462",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p237",
+    "from": "0463A",
+    "to": "0464D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "463 / 464",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p238",
+    "from": "0465A",
+    "to": "0466D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "465 / 466",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p239",
+    "from": "0467A",
+    "to": "0468D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "467 / 468",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p240",
+    "from": "0469A",
+    "to": "0470D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "469 / 470",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p241",
+    "from": "0471A",
+    "to": "0472D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "471 / 472",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p242",
+    "from": "0473A",
+    "to": "0474D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "473 / 474",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p243",
+    "from": "0475A",
+    "to": "0476D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "475 / 476",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p244",
+    "from": "0477A",
+    "to": "0478D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "477 / 478",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p245",
+    "from": "0479A",
+    "to": "0480D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "479 / 480",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p246",
+    "from": "0481A",
+    "to": "0482D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "481 / 482",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p247",
+    "from": "0483A",
+    "to": "0484D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "483 / 484",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p248",
+    "from": "0485A",
+    "to": "0486D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "485 / 486",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p249",
+    "from": "0487A",
+    "to": "0488D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "487 / 488",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p250",
+    "from": "0489A",
+    "to": "0490D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "489 / 490",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p251",
+    "from": "0491A",
+    "to": "0492D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "491 / 492",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p252",
+    "from": "0493A",
+    "to": "0494D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "493 / 494",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p253",
+    "from": "0495A",
+    "to": "0496D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "495 / 496",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p254",
+    "from": "0497A",
+    "to": "0498D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "497 / 498",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p255",
+    "from": "0499A",
+    "to": "0500D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "499 / 500",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p256",
+    "from": "0501A",
+    "to": "0502D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "501 / 502",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p257",
+    "from": "0503A",
+    "to": "0504D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "503 / 504",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p258",
+    "from": "0505A",
+    "to": "0506D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "505 / 506",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p259",
+    "from": "0507A",
+    "to": "0508D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "507 / 508",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p260",
+    "from": "0509A",
+    "to": "0510D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "509 / 510",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p261",
+    "from": "0511A",
+    "to": "0512D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "511 / 512",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p262",
+    "from": "0513A",
+    "to": "0514D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "513 / 514",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p263",
+    "from": "0515A",
+    "to": "0516D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "515 / 516",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p264",
+    "from": "0517A",
+    "to": "0518D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "517 / 518",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p265",
+    "from": "0519A",
+    "to": "0520D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "519 / 520",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p266",
+    "from": "0521A",
+    "to": "0522D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "521 / 522",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p267",
+    "from": "0523A",
+    "to": "0524D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "523 / 524",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p268",
+    "from": "0525A",
+    "to": "0526D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "525 / 526",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p269",
+    "from": "0527A",
+    "to": "0528D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "527 / 528",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p270",
+    "from": "0529A",
+    "to": "0530D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "529 / 530",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p271",
+    "from": "0531A",
+    "to": "0532D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "531 / 532",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p272",
+    "from": "0533A",
+    "to": "0534D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "533 / 534",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p273",
+    "from": "0535A",
+    "to": "0536D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "535 / 536",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p274",
+    "from": "0537A",
+    "to": "0538D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "537 / 538",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p275",
+    "from": "0539A",
+    "to": "0540D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "539 / 540",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p276",
+    "from": "0541A",
+    "to": "0542D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "541 / 542",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p277",
+    "from": "0543A",
+    "to": "0544D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "543 / 544",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p278",
+    "from": "0545A",
+    "to": "0546D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "545 / 546",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p279",
+    "from": "0547A",
+    "to": "0548D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "547 / 548",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p280",
+    "from": "0549A",
+    "to": "0550D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "549 / 550",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p281",
+    "from": "0551A",
+    "to": "0552D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "551 / 552",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p282",
+    "from": "0553A",
+    "to": "0554D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "553 / 554",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p283",
+    "from": "0555A",
+    "to": "0556D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "555 / 556",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p284",
+    "from": "0557A",
+    "to": "0558D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "557 / 558",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p285",
+    "from": "0559A",
+    "to": "0560D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "559 / 560",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p286",
+    "from": "0561A",
+    "to": "0562D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "561 / 562",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p287",
+    "from": "0563A",
+    "to": "0564D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "563 / 564",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p288",
+    "from": "0565A",
+    "to": "0566D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "565 / 566",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p289",
+    "from": "0567A",
+    "to": "0568D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "567 / 568",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p290",
+    "from": "0569A",
+    "to": "0570D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "569 / 570",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p291",
+    "from": "0571A",
+    "to": "0572D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "571 / 572",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p292",
+    "from": "0573A",
+    "to": "0574D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "573 / 574",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p293",
+    "from": "0575A",
+    "to": "0576D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "575 / 576",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p294",
+    "from": "0577A",
+    "to": "0578D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "577 / 578",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p295",
+    "from": "0579A",
+    "to": "0580D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "579 / 580",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p296",
+    "from": "0581A",
+    "to": "0582D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "581 / 582",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p297",
+    "from": "0583A",
+    "to": "0584D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "583 / 584",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p298",
+    "from": "0585A",
+    "to": "0586D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "585 / 586",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p299",
+    "from": "0587A",
+    "to": "0588D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "587 / 588",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p300",
+    "from": "0589A",
+    "to": "0590D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "589 / 590",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p301",
+    "from": "0591A",
+    "to": "0592D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "591 / 592",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p302",
+    "from": "0593A",
+    "to": "0594D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "593 / 594",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p303",
+    "from": "0595A",
+    "to": "0596D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "595 / 596",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p304",
+    "from": "0597A",
+    "to": "0598D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "597 / 598",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p305",
+    "from": "0599A",
+    "to": "0600D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "599 / 600",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p306",
+    "from": "0601A",
+    "to": "0602D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "601 / 602",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p307",
+    "from": "0603A",
+    "to": "0604D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "603 / 604",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p308",
+    "from": "0605A",
+    "to": "0606D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "605 / 606",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p309",
+    "from": "0607A",
+    "to": "0608D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "607 / 608",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p310",
+    "from": "0609A",
+    "to": "0610D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "609 / 610",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p311",
+    "from": "0611A",
+    "to": "0612D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "611 / 612",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p312",
+    "from": "0613A",
+    "to": "0614D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "613 / 614",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p313",
+    "from": "0615A",
+    "to": "0616D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "615 / 616",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p314",
+    "from": "0617A",
+    "to": "0618D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "617 / 618",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p315",
+    "from": "0619A",
+    "to": "0620D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "619 / 620",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p316",
+    "from": "0621A",
+    "to": "0622D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "621 / 622",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p317",
+    "from": "0623A",
+    "to": "0624D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "623 / 624",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p318",
+    "from": "0625A",
+    "to": "0626D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "625 / 626",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p319",
+    "from": "0627A",
+    "to": "0628D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "627 / 628",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p320",
+    "from": "0629A",
+    "to": "0630D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "629 / 630",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p321",
+    "from": "0631A",
+    "to": "0632D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "631 / 632",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p322",
+    "from": "0633A",
+    "to": "0634D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "633 / 634",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p323",
+    "from": "0635A",
+    "to": "0636D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "635 / 636",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p324",
+    "from": "0637A",
+    "to": "0638D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "637 / 638",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   },
+   {
+    "page": "p325",
+    "from": "0639A",
+    "to": "0640D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "639 / 640",
+    "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+   }
+  ]
+ }
+}

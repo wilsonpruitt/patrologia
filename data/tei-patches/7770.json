@@ -1,0 +1,497 @@
+{
+ "note": "PL 64.393-640A, Boethius In De interpretatione ed. secunda (7770). Pre-chunk patches, C14 stint 1 (2026-12-22). P1-P82: synthetic heads removed. Every find matches exactly once.",
+ "patches": [
+  {
+   "col": "0405A",
+   "find": "<head>Sunt ergo ea quae sunt in voce earum quae sunt in ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0414C",
+   "find": "<head>Est autem quemadmodum in anima aliquoties quidem ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0419C",
+   "find": "<head>Nomen igitur est vox significativa, ad placitum, ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0422D",
+   "find": "<head>At vero non quemadmodum in simplicibus nominibus, ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0424A",
+   "find": "<head>Non homo vero non est nomen, at vero nec positum ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0426D",
+   "find": "<head>Verbum autem est quod consignificat tempus, cujus ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0428D",
+   "find": "<head>Non currit autem, et non laborat, verbum non dico, ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0429C",
+   "find": "<head>Ipsa itaque secundum se dicta verba, nomina sunt, ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0434C",
+   "find": "<head>Oratio autem est vox significativa, cujus partium ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0440D",
+   "find": "<head>Est autem oratio omnis quidem significativa non sicut ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0441D",
+   "find": "<head>Enuntiativa vero non omnis, sed illa in qua verum vel ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0442C",
+   "find": "<head>Est autem una prima oratio enuntiativa, affirmatio, ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0447C",
+   "find": "<head>Est autem una oratio enuntiativa, vel quae unum significat, ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0451D",
+   "find": "<head>Harum autem, haec simplex quidem est enuntiatio, ut ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0453C",
+   "find": "<head>Est autem simplex enuntiatio vox significativa de eo ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0457C",
+   "find": "<head>Quoniam autem est enuntiare et quod est non esse, ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0459A",
+   "find": "<head>Dico autem opponi ejusdem de eodem, non autem ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0462B",
+   "find": "<head>Quoniam autem sunt haec quidem rerum un versalia, illa ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0468A",
+   "find": "<head>Si ergo universaliter enuntiet de universali, quoniam ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0472D",
+   "find": "<head>Quando autem de universalibus non universaliter, ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0475D",
+   "find": "<head>In eo vero quod universale praedicatur, id quod est ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0476D",
+   "find": "<head>Opponi itaque dico affirmationem negationi contradictorie ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0478D",
+   "find": "<head>Quaecunque igitur contradictiones universalium sunt ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0479B",
+   "find": "<head>Quaecunque autem universalium non universaliter, ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0481C",
+   "find": "<head>Manifestum est autem quoniam negatio una unius ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0483A",
+   "find": "<head>Quod igitur una affirmatio uni negationi opponitur ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0484A",
+   "find": "<head>Una autem affirmatio et negatio est, quae unum de uno ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0485B",
+   "find": "<head>Ut si quis ponat hoc nomen tunica homini et equo, ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0485D",
+   "find": "<head>Si ergo hae multa significant, et sunt plures, manifestum ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0495A",
+   "find": "<head>In singularibus vero et futuris non similiter. Nam si ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0498B",
+   "find": "<head>Utrumlibet enim nihil magis sic vel non sic se habet, ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0498D",
+   "find": "<head>Amplius si est album nunc, verum erat dicere prius, ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0501C",
+   "find": "<head>At vero nec quoniam verum est, neutrum contingit ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0502C",
+   "find": "<head>Quae ergo contingunt inconvenientia, haec sunt et ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0510B",
+   "find": "<head>Et quoniam est omnino in his quae non semper actu ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0513D",
+   "find": "<head>Igitur esse quod est, quando est, et non esse quod non ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0515B",
+   "find": "<head>Et in contradictione eadem ratio est. Esse quidem ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0516C",
+   "find": "<head>Quare quoniam orationes similiter verae sunt, quemadmodum ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0517B",
+   "find": "<head>Horum enim necesse est alteram partem contradictionis ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0518A",
+   "find": "<head>Neque enim quemadmodum in his quae sunt, sic se ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0520B",
+   "find": "<head>Quoniam autem est affirmatio de aliquo significans ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0524D",
+   "find": "<head>Quando autem est tertium adjacens praedicatur, dupliciter ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0540A",
+   "find": "<head>Similiter autem se nabent, et si universalis nominis ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0548B",
+   "find": "<head>Hae igitur auae oppositae sunt, aliae autem ad id quod ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0549C",
+   "find": "<head>In his vero in quibus, est, non convenit, ut in eo ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0555A",
+   "find": "<head>Quoniam vero contraria est negatio ei quae est, omne ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0556B",
+   "find": "<head>Sequitur vero hanc quidem quae est, nullus homo ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0558B",
+   "find": "<head>Manifestum est autem, quoniam etiam in singularibus, ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0560D",
+   "find": "<head>Illae vero quae sunt contrajacentes secundum infinita ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0563C",
+   "find": "<head>Transposita vero nomina et verba idem significant, ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0567C",
+   "find": "<head>Quoniam igitur transposito nomine et verbo, eadem ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0567D",
+   "find": "<head>At vero unum de pluribus, vel plura de uno affirmare ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0570C",
+   "find": "<head>Si ergo dialectica interrogatio responsionis est petitio, ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0572D",
+   "find": "<head>Quoniam vero haec quidem praedicantur composita, ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0576D",
+   "find": "<head>Verum autem est dicere de aliquo et simpliciter, ut ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0578B",
+   "find": "<head>Vel etiam, quando inest, semper non verum est, ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0579A",
+   "find": "<head>Quare in quibuscunque praedicatis contrarietas non ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0580A",
+   "find": "<head>His vero determinatis, perspiciendum est quemadmodum ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0586B",
+   "find": "<head>Nam si eorum quae complectuntur illae sibi invicem ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0591C",
+   "find": "<head>Quare si hoc modo in omnibus, et ejus quae est, ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0592A",
+   "find": "<head>Ratio autem est, quoniam omne quod sic possibile ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0593C",
+   "find": "<head>Fiunt enim quemadmodum in illis esse et non esse ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0596A",
+   "find": "<head>Universaliter vero (quemadmodum dictum est) esse ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0598C",
+   "find": "<head>Consequentiae vero secundum ordinem fiunt ita ponentibus. ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0601D",
+   "find": "<head>Ergo impossibile et non impossibile, ad illud quod ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0605B",
+   "find": "<head>Causa autem cur non sequantur similiter caeteris est, ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0606C",
+   "find": "<head>An certe impossibile est sic poni necessarii contradictiones. ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0611B",
+   "find": "<head>Dubitabit autem aliquis si ad illud quod est necessarium ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0613B",
+   "find": "<head>Manifestum est autem quoniam non omne possibile ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0616A",
+   "find": "<head>Quaedam vero potestates aequivocae sunt. Possibile ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0619C",
+   "find": "<head>Et est quidem fortasse principium quod necessarium ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0621C",
+   "find": "<head>Utrum autem contraria sit affirmatio negationi, an ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0622D",
+   "find": "<head>Nam si ea quae sunt in voce sequuntur ea quae sunt ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0624B",
+   "find": "<head>Nam arbitrari contrarias opiniones definiri in eo ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0625C",
+   "find": "<head>Si ergo est boni quoniam est bonum opinatio, alia vero ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0627D",
+   "find": "<head>Si ergo quod bonum est, et bonum, et non malum ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0631C",
+   "find": "<head>Amplius si etiam similiter in aliis oportet se habere, ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0632D",
+   "find": "<head>Amplius, similiter se habent boni quoniam bonum ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0635D",
+   "find": "<head>Manifestum est autem quoniam nihil interest, nec si ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0636B",
+   "find": "<head>Nam ea quae est boni quoniam bonum est, si universaliter ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0637A",
+   "find": "<head>Quare si in opinione sic se habet: sunt autem hae ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0638A",
+   "find": "<head>Manifestum est autem quoniam et veram verae non ...</head>",
+   "replace": "",
+   "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  }
+ ]
+}
