@@ -1,0 +1,71 @@
+{
+ "_note": "Stint-scoped plate-read record, C14 stint 10 for 7770, 2026-12-22. MERGE INTO data/plate-reads.json under works.7770 (stint 11 writes data/briefs/7770-PLATE-READS-K.json). Collated word by word at 300 dpi (column crops), zooms at 600 dpi at 473A-B, 475A, 476A, 476D, 477A, 477D; w3 (first printing, (column + 13)/2: p243-p247) and w2 (second printing, (column + 5)/2: p239-p243) at every difference; every foot strip read full width (no notes, any layer). p241 = col. 472D from the lemma 'Quando autem de universalibus non universaliter' to the foot (the debt from stint 9; the rest of p241 is in PLATE-READS-I). p246 = col. 481 to 481C '... ad sequentia convertamus.' (end of chunk 0031); the rest of p246 (col. 481C from the lemma 'Manifestum est autem' and col. 482) is owed to stint 11 (foot strip of p246 viewed full width: no notes).",
+ "7770": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf (first printing); PDF page = (column + 11)/2",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing), (column + 5)/2 here (p239-p243); raw/scans/pl064-w3/pl64-w3.pdf (first printing), (column + 13)/2 here (p243-p247)",
+  "reads": [
+   {
+    "page": "p241",
+    "from": "0472D",
+    "to": "0472D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "471 / 472",
+    "found": "col. 472D from the lemma 'Quando autem de universalibus non universaliter' (indented italic paragraph) to the foot: = TEI; no foot notes"
+   },
+   {
+    "page": "p242",
+    "from": "0473A",
+    "to": "0474D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "473 / 474",
+    "found": "collated = TEI except 473A 'non est albus homo. Quod si' (plate a stop, ours and w2 p239; TEI a comma): P121; 473B 'ex tota auferat' (ours 300+600 dpi, w3 p243 600 dpi, w2 p239 600 dpi; TEI 'lota'): P122; 473B 'terminum universalem' (TEI 'terminu'): P123; worn sort 'ver:ales' (= universales, TEI right); no foot notes"
+   },
+   {
+    "page": "p243",
+    "from": "0475A",
+    "to": "0476D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "475 / 476",
+    "found": "collated = TEI except 475A 'esse meliorem' (ours 600 dpi, w3 p244, w2 p240; TEI 'meliorum'): P124; 475A 'non universaliter' (TEI 'univeraliter'): P125; 476A 'atque angustius' (600 dpi; TEI 'augustius'): P126; 475A worn mark after 'universalibus' (TEI comma kept); 476B 'homo est animal' with no 'omne' in all three copies (crux only); 476C 'Eisque rei' printed so in ours and w2 p240 (TEI right; crux only); head 'DE REGULIS OPPOSITORUM.' centred small caps after 476D; lemma 476D first printing 'contra-|dictoria' (ours 600 dpi, w3 p244), w2 p240 'contradictorie' = TEI (question to orchestrator, nothing filed); no foot notes"
+   },
+   {
+    "page": "p244",
+    "from": "0477A",
+    "to": "0478D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "477 / 478",
+    "found": "collated = TEI except 477A 'universalis affirmatio' (600 dpi; TEI 'universatis'): P127; 477B 'in his qu.s supra diximus' (ours and w3 p245 a worn 'a'; w2 p241 'quas'; TEI 'quis'): P128; 477D 'et universali negationi' (ours, w2 p241; TEI 'universale'): P129; 477D 'Hisvero' fused in all three copies (ours 600 dpi, w3 p245, w2 p241): [sic: *Hisvero*] in 0030 s12; 478A 'est quidam homo albus' as TEI; 478B 'justus est :.sed' (colon + speck) = TEI; no foot notes"
+   },
+   {
+    "page": "p245",
+    "from": "0479A",
+    "to": "0480D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "479 / 480",
+    "found": "collated = TEI except 479D 'est homo turpis verum est' (ours; w2 p242 'turpis'; TEI 'tupris'): P130; 480A 'Sed quod fit, inondum est adhuc' printed so in ours, w3 p246 and w2 p242 (no printing construes): [sic: *inondum*] in 0031 s14; lemmata 479A (end of 0030 p3) and 479C (0031 p1) = TEI; no foot notes"
+   },
+   {
+    "page": "p246",
+    "from": "0481A",
+    "to": "0481C",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "481 / 482",
+    "found": "col. 481 to 481C '... ad sequentia convertamus.': = TEI; the plate sets NO head between 'convertamus.' and the lemma 'Manifestum est autem' (TEI/0032 heads[] carries 'DE AFFIRMATIONE ET NEGATIONE UNA.': for stint 11); rest of p246 from the lemma (481C) owed to stint 11; foot strip viewed full width: no notes"
+   }
+  ]
+ }
+}

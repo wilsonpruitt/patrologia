@@ -249,6 +249,8 @@ is B is A"; *tu* "thou". First column = 7771's unless marked 7770.
   462B.
   **Stint 9 (0024–0027): no *placit-* site** (grep of the four Latin chunks: zero). Running total 39 of 40; the fortieth lies beyond
   472D.
+  **Stint 10 (0028–0031): no *placit-* site** (grep of the four Latin chunks: zero). Running total 39 of 40; the fortieth lies beyond
+  481C.
 - ***animus*** (rendered "mind", as 7769; tier split pending "mind"/"spirit"): 74 hits. Logged: 395A s39 *in animi intellectibus*
   "in the understandings of the mind"; 395B s40 *intellectus animi* "the understandings of the mind"; 395C s41 *animi medius …
   intellectus* "the mediating understanding of the mind"; 395C s44 *conceptiones animi* "the conceptions … of the mind"; 396A s53
@@ -295,6 +297,9 @@ is B is A"; *tu* "thou". First column = 7771's unless marked 7770.
   "mind", never set against each other); 463A ⟦s12⟧ *audientis animus* "the mind of the hearer"; 471A 0027 ⟦s49⟧ *quod animo
   cogitationeque conceptum est* "what has been conceived by the mind and by thinking". One more *mens*: 470D 0027 ⟦s45⟧ *quoscunque
   sibi mens considerantis effinxerit* "whatever the mind of one considering has fashioned for itself". No *anima*.
+  Stint 10 (0028–0031): **no *animus* and no *anima* site** (grep: zero; *animal* "animal" only). One *mens*: 474C 0028 ⟦s26⟧ *ad
+  subcontrarias mens ducitur auditoris* "the mind of the hearer is led … to subcontraries". (The grep's 0031 hit *mentis* is *argumentis*,
+  481A ⟦s32⟧, not a *mens* form.)
 - **Lemma differences from 7771's printing of the same lemma:** 398D *Primum oportet constituere quid sit nomen, et quid **sit**
   verbum, postea quid negatio* (7770) vs 7771 (296C) *… et quid verbum, postea quid **est** negatio*. Each translated as printed.
   405A (0004) *Sunt ergo ea quae sunt in voce earum quae sunt in anima passionum notae, et ea quae scribuntur eorum quae sunt in
@@ -456,6 +461,51 @@ is B is A"; *tu* "thou". First column = 7771's unless marked 7770.
   est, aut non, erunt contrariae enuntiationes. Dico autem **de** universali enuntiationem universalem …* 7770: *aut non est* (English
   "that it is or is not"), *in universali* for *de universali* ("in a universal"), one sentence. Boethius's quotation at 472C (0027
   ⟦s65⟧): *dico autem universalem enuntiationem in universali* (word order inverted; *in* as the lemma). Each rendered as printed.
+  **Stint 10 (0028–0031; all five lemmata read at the plate pp. 241, 243, 244, 245; 7771 = its 0009 ⟦p9⟧⟦s3⟧, 0010 ⟦p2⟧–⟦p12⟧, 0011
+  ⟦p1⟧–⟦p7⟧). In 7770 each lemma is ONE indented italic paragraph where 7771 splits it into two or three:**
+  **472D (0028 ⟦p1⟧)** *Quando autem de universalibus non universaliter, … Dico autem non universaliter enuntiare de his quae sunt
+  universalia, ut est albus homo, non est albus homo; cum enim … Omnis namque non universale significat, sed quoniam universaliter.* vs
+  7771 *Quando autem de universalibus**,** non universaliter* (0009) and the *Dico autem* and *Cum enim* sentences as separate lemmata
+  (0010 ⟦p2⟧, ⟦p4⟧). 7770: no comma after *universalibus*; all in one paragraph. The *est*-first examples *est albus homo, non est albus
+  homo* are rendered in the house style "man is white, man is not white" (7771's English "a man is white"); the *est*-first order is
+  not reproduced (Latin order carries no logical difference here). Boethius's quotations: 473A ⟦s5⟧ *in his quae sunt universalia*
+  (*in* for the lemma's *de*: "in those which are universal"); 473A ⟦s2⟧, 473B ⟦s6⟧, 473D ⟦s15⟧, ⟦s16⟧, 475A ⟦s36⟧ *Quando autem in
+  universalibus* (*in* for *de*: "in universals").
+  **475D (0029 ⟦p1⟧)** *In eo vero quod universale praedicatur, id quod est universaliter praedicare, non est verum; nulla enim
+  affirmatio erit vera in qua …, ut, omnis homo est omne animal.* vs 7771 two lemmata (0010 ⟦p6⟧, ⟦p8⟧), *Nulla enim affirmatio
+  **vera erit** …, ut omnis homo …*. 7770: one sentence (semicolon); *erit vera*; *ut, omnis*. Quotation at 476C ⟦s12⟧ *In eo vero
+  quod praedicatur universale* (word order).
+  **476D (0030 ⟦p1⟧)** *Opponi itaque dico affirmationem negationi contradictorie quae universaliter significat ei quae non
+  universaliter, ut omnis homo albus est, non omnis homo albus est; nullus homo albus est, quidam homo albus est: contrariae vero
+  universalem affirmationem et universalem negationem, ut omnis homo justus est, nullus homo justus est. Quocirca has quidem impossibile
+  est simul esse veras, his vero oppositas contingit aliquando in eodem, ut non omnis homo albus est, et quidam homo albus est.* vs 7771
+  (0010 ⟦p10⟧, ⟦p12⟧) *… contradictorie, quae …, non omnis homo albus est**,** nullus …* / *Contrari**e** vero universalem affirmationem
+  et universalem negationem, ut, omnis homo justus est. Quocirca has quidem impossibile est simul esse veras. His vero oppositas …*
+  7770: a semicolon before *nullus*; a colon before *contrariae*; *contrariae* (adjective, "contrary") for 7771's adverb *Contrarie*
+  ("contrarily"); adds *nullus homo justus est*; *Quocirca … veras, his vero* in one sentence. ⚑ The FIRST printing sets
+  *contra-|dictoria* (ours p243 at 600 dpi and w3 p244, both a clear final *a*); w2 p240 and the TEI *contradictorie* (question to the
+  orchestrator, Stint 10 below). Quotations: 477A ⟦p2⟧⟦s1⟧ *Opponi **autem** affirmationem negationi dico contradictorie, quae
+  universaliter significat, **eidem** quae non universaliter* ("to the same one which"); 477C ⟦s6⟧ *contrariae vero universalem
+  affirmationem, et universalem negationem*; 477D ⟦s12⟧ *Hisvero oppositas contingit in eodem* (no *aliquando*; fused *Hisvero*,
+  `[sic:]`), with the examples *ut non omnis homo albus est, est quidam homo albus* (no *et*; *est*-first).
+  **478D (0030 ⟦p3⟧)** *Quaecunque igitur contradictiones universalium sunt universaliter, necesse est alteram esse veram, vel falsam.
+  Et quaecunque in singularibus sunt, ut est Socrates albus est, non est Socrates albus.* vs 7771 (0011 ⟦p1⟧) *… veram vel falsam* (no
+  comma), *ut Socrates albus est, non est Socrates albus*. 7770: comma before *vel*; *ut est Socrates albus est* (an *est* before
+  *Socrates*, all three copies: ours p245, w3 p246, w2 p241). Rendered "as is, Socrates is white", reading *ut est* as the formula
+  "as is" (the same shape at 474B 0028 ⟦s22⟧ *ut est quidam homo rationalis est*); crux only. Quotation 479A ⟦p4⟧⟦s3⟧ *Quaecunque igitur
+  contradictiones **sunt universalium** universaliter* (word order).
+  **479B (0031 ⟦p1⟧)** *Quaecunque autem universalium non universaliter, non haec quidem semper vera est, illa vero falsa. Simul enim
+  verum est dicere quoniam est homo albus, et non est homo albus, et est homo **probus**; et non est homo **probus**. Si enim **turpis
+  est, non probus est**, et si fit aliquid, **etiamnum** non est. Videbitur autem subito inconveniens esse, idcirco quoniam videtur
+  significare non est homo albus, simul etiam quoniam nemo homo **est albus**. Hoc autem neque idem significat, neque simul
+  necessario.* vs 7771 (0011 ⟦p3⟧, ⟦p5⟧, ⟦p7⟧) *non semper haec quidem vera est*; *… et non est homo albus**;** et quoniam est homo
+  **pulcher**, et non est homo **pulcher**. Si enim **foedus, et non pulcher**, et si fit aliquid, **nondum** est.* / *Videbitur autem
+  subito inconveniens esse. Idcirco …, non est homo albus, simul etiam quoniam nemo homo **albus**.* 7770: *non haec quidem semper*;
+  *probus/turpis* for *pulcher/foedus* (English "upright"/"base", where 7771's English has "beautiful"/"ugly"); *Si enim turpis est,
+  non probus est*; *etiamnum non est* ("it is not yet"); *Videbitur … esse, idcirco* in one sentence; *nemo homo est albus*.
+  Quotations: 475B 0028 ⟦s40⟧ *et est homo probus, et non est homo probus: si enim turpis est, **non est probus**; et si fit aliquid,
+  **etiam** non est* ("he is not upright"; "it also is not": *etiam* for the lemma's *etiamnum*, printed so); 480B 0031 ⟦s18⟧ *videtur
+  significare non est **albus homo**, simul etiam quoniam nemo homo **albus est***. Each rendered as printed.
 
 ## §1. CONVENTIONS
 
@@ -603,6 +653,32 @@ is B is A"; *tu* "thou". First column = 7771's unless marked 7770.
   wrong on one bar. Fix the caption's first *Subal-ternae* (the left bar, the order the caption follows) and the note's "(both)" →
   "(the left with a point, the right without)". 7771 f02 (the same woodcut) caption has *Subal.-ternae* for both; not checked here
   (7771 is another work). No English effect ("Subalterns").
+- **P121** (stint 10) 473A (0028 ⟦p2⟧⟦s5⟧) *non est albus homo, Quod si particularem* → *non est albus homo. Quod si*: the plate prints a
+  STOP (ours p242 at 300 dpi; w2 p239 a stop); the capital after it agrees. Digitization fault. The TEI keeps one ⟦s5⟧; the English
+  keeps the printed stop inside it ("…man is not white. But if he had wished…").
+- **P122** (stint 10) 473B (0028 ⟦s6⟧) *ut et particularitatem et universalitatem ex lota auferat dictione* → *ex tota*: the plate
+  prints *tota* (ours at 300 and 600 dpi, w3 p243 at 600 dpi, w2 p239 at 600 dpi: the first sort has the shape of the word's own
+  second *t*). *lota* does not construe. Digitization fault. English "from the whole diction".
+- **P123** (stint 10) 473B (0028 ⟦s8⟧) *ad universalem terminu universalem determinationem* → *terminum*: the plate prints *terminum*
+  (ours at 600 dpi, clear). Digitization fault. English "at the universal term".
+- **P124** (stint 10) 475A (0028 ⟦s35⟧) *sed hanc Porphyrii esse meliorum* → *meliorem*: the plate prints *meliorem* (ours at 600 dpi;
+  w3 p244 and w2 p240 the same). Digitization fault. English "that this of Porphyry is better".
+- **P125** (stint 10) 475A (0028 ⟦s36⟧) *quando autem in universalibus, non univeraliter* → *universaliter*: the plate prints
+  *universaliter* (ours, clear). Digitization fault. English "not universally".
+- **P126** (stint 10) 476A (0029 ⟦p2⟧⟦s5⟧) *atque augustius subjecto* → *angustius*: the plate prints *angustius* (ours at 600 dpi,
+  clear). Digitization fault (*augustius* "more august" does not construe against *minus praedicatum*). English "less and narrower
+  than the subject".
+- **P127** (stint 10) 477A (0030 ⟦p2⟧⟦s1⟧) *ut si sit universatis affirmatio* → *universalis*: the plate prints *universalis* (ours at
+  600 dpi, clear). Digitization fault. English "if the affirmation be universal".
+- **P128** (stint 10) 477B (0030 ⟦s2⟧) *ut in his quis supra diximus* → *quas*: the first printing sets *qu·s* with a worn sort where
+  the *a* stands (ours p244, w3 p245: a thin trace, no *i* dot or stem); w2 p241 clearly *quas*. *quis* (archaic *quibus*) gives no
+  construction with *diximus* (the relative is its object); the TEI has read the worn sort as *i*. The first printing is not CLEAR
+  (P83, P90 precedent); E11 toward w2. English "as in those which we said above".
+- **P129** (stint 10) 477D (0030 ⟦s9⟧) *et universale negationi particularis affirmatio opposita est* → *universali*: the plate prints
+  *universali* (ours p244 at 300 dpi; w2 p241 *universali*). Digitization fault (*universale* does not agree with *negationi*).
+  English "to the universal negation".
+- **P130** (stint 10) 479D (0031 ⟦p2⟧⟦s7⟧) *quoniam est homo tupris verum est* → *turpis*: the plate prints *turpis* (ours p245; w2 p242
+  *turpis*). Digitization fault (a non-word the TEI has made). English "that man is base".
 
 ## Stint 1 (chunks 0000–0002; 393A–398D; 2,298 Latin words)
 
@@ -1579,3 +1655,115 @@ already viewed full width: no notes).
   the tsv note says *Subal.|ternae (both)* but the right bar prints no point on either printing at 600 dpi; patch the first label only,
   as filed? (3) P119 and P117 follow E11 against a clean (not worn) first-printing non-word: confirm that E11 governs a clean non-word
   as well as a worn one (P99, P101 precedent).
+
+## Stint 10 (chunks 0028–0031; 472D–481C; 3,862 Latin words)
+
+Pages collated word by word at the plate (300 dpi column crops; zooms at 600 dpi at 473A–B, 475A, 476A, 476D, 477A, 477D), first-printing
+second copy w3 (`pl64-w3.pdf`, (column + 13)/2: p243–p247) and second printing w2 (p239–p243) at every difference, every foot strip
+read full width: **p241 (col. 472D from the lemma *Quando autem de universalibus non universaliter* to the foot: the debt from stint
+9), p242 (473/474), p243 (475/476), p244 (477/478), p245 (479/480), p246 (col. 481 to 481C *… ad sequentia convertamus.*)**. Corners
+read on each (471/472 … 481/482). **Foot notes: none, any layer, pp. 241–246** (checked zero). Text = TEI except P121–P130 (§2) and
+the two `[sic:]` below. All five lemmata are indented italic paragraphs, each ONE paragraph where 7771 splits it (lemma-difference
+list, §0). The head *DE REGULIS OPPOSITORUM.* (476D) is centred small caps, = TEI; English `## ON THE RULES OF OPPOSITES.` (as 7771).
+**Owed to stint 11: p246 from the lemma *Manifestum est autem quoniam negatio una* (481C, the start of 0032) to the foot of col. 482**
+(foot strip already viewed full width: no notes). ⚑ For stint 11: the plate sets NO head between 481C *convertamus.* and the lemma
+*Manifestum est autem* (ours p246, left column), but 0032's frontmatter carries `heads: ["DE AFFIRMATIONE ET NEGATIONE UNA."]`. Check
+whether it is one of the synthetic heads (P1–P82 class) before translating it as Migne's.
+
+- **0030 ⟦p2⟧⟦s12⟧ 477D *Hisvero oppositas contingit in eodem*: `[sic: *Hisvero*]`.** Fused in all three copies with normal spacing
+  either side (ours p244 at 300 and 600 dpi; w3 p245; w2 p241 *Hisvero*), so no printing construes and the plate has been read (P91
+  differs: there w2 separated the words). Boethius's quotation of the lemma's *his vero*. English "But for those opposed to these
+  [sic: *Hisvero*] it is possible in the same".
+- **0031 ⟦p2⟧⟦s14⟧ 480A *Sed quod fit, inondum est adhuc cum fit*: `[sic: *inondum*]`.** Printed so in all three copies (ours p245;
+  w3 p246; w2 p242), a non-word; the sense wants *nondum* (the same sentence: *quare nondum est probus qui fit probus*) or *id nondum*.
+  English "But what comes to be, is not yet [sic: *inondum*] while it is still coming to be". The negative is carried (the *n* of
+  *nondum* is inside the printed word; no polarity question).
+- **0029 ⟦s7⟧ 476B *Nam si dicamus, homo est animal, animal quod majus est homine per hanc determinationem … contrahimus*:** no *omne*
+  in any copy (ours at 600 dpi, w3 p244, w2 p240), though the argument (a universal determination at the predicate) wants *homo est
+  omne animal*, and *per hanc determinationem* points at a determination not printed. An odd reading, not polarity (no negative
+  involved, nothing reversed); crux only, English literal "For if we say, man is an animal, by this determination we contract
+  animal…".
+- **0029 ⟦s4⟧ 476A *neque enim verum est dicere omne animal omnis homo est*:** the determined predicate is set first. Rendered in the
+  printed order "every animal every man is" (English cannot keep the Latin's ambiguity of subject; the order is kept rather than
+  resolved). Crux only.
+- **0029 ⟦s14⟧ 476C *Eisque rei notionem exemplo aperit*:** printed *Eisque* in ours and w2 p240. It construes (*eis* dative, "to
+  them", the readers), so no marker; English "And to them he lays open the notion of the thing by an example". *Ejusque* ("and of
+  that thing") would be the smoother text; not conjectured.
+- **0030 lemma 476D *contradictorie* / first printing *contradictoria*:** see question (1). English follows the TEI ("contradictorily",
+  as 7771 and Boethius's own quotation at 477A).
+- **0028 ⟦s22⟧ 474B *ut est quidam homo rationalis est* and 0030 ⟦p3⟧ 479A *ut est Socrates albus est*:** a doubled *est* printed in
+  all copies; *ut est* rendered as Boethius's formula "as is," ("as is, some man is rational"; "as is, Socrates is white"). Crux only.
+- **0028 ⟦s28⟧ *et meliorem sententiam sponte rejecit*:** the grammatical subject is *haec sententia* (Alexander's); the sense is
+  Alexander (⟦s39⟧ *Eam tamen … sponte rejecit*). English keeps the Latin's subject ("and it rejected of its own accord").
+- **0028 ⟦s30⟧ *sed nigrum esse et album non esse contrarium est*:** literal "but to be black and not to be white is contrary": the
+  printed *non* is carried. It agrees with the argument (the negation *not white* holds within itself the contrary *black*); not a
+  polarity reversal. Crux only.
+- **0028 ⟦s40⟧ *utraeque recipiendae expositiones videntur*:** "both expositions seem fit to be received".
+- **0028 ⟦s44⟧ *Contraria enim sunt, quae significant*:** "For contraries are what they signify" (of *Socrates sanus est, Socrates
+  aeger est*: the propositions are contrary because their significates are).
+- **0028 ⟦s43⟧, 0031 ⟦s23⟧:** the TEI holds two printed sentences in one ⟦s⟧ (stops at 475C *aeger est.* and 480D *proponit.*); the
+  English keeps the stop inside the one marker. 0028 ⟦s5⟧ likewise after P121.
+- **0030 ⟦s18⟧ *non est oppositio contradictoria, utraeque enim falsae sunt*:** "for both are false": as printed (the point is that
+  they CAN both be false, ⟦s28⟧ *possunt utraeque esse falsae*). Merely compressed; crux only.
+- **0030 ⟦s12⟧ *ut non omnis homo albus est, est quidam homo albus*:** the lemma's *et quidam homo albus est* quoted without *et* and
+  *est*-first; English "as not every man is white, some man is white" (lemma list, §0).
+- **0030 ⟦s13⟧ *ars danda est quatenus earum inveniantur opposita*:** "an art must be given whereby their opposites may be found".
+- **0030 ⟦s19⟧ *pro exspectatione auditoris*:** "according to the expectation of the hearer".
+- **0031 *probus / turpis*:** "upright / base" (Boethius's moral examples: the philosopher, Sulla; 7771's lemma has *pulcher/foedus*,
+  "beautiful/ugly"). *fit homo probus* "man comes to be upright". *Gallus … candidus, Aethiops nigerrimus* "a Gaul … fair, an
+  Ethiopian … most black". *Sylla* "Sulla" (names ruling).
+- **0031 ⟦s16⟧ *licet non invalida exempla sint posita de contrariis*:** both negatives kept ("although the examples set down from
+  contraries are not invalid").
+- **0031 ⟦s30⟧, ⟦s31⟧ *secundum subsistendi consequentiam*, *ad consequentiam subsistendi*:** literal (§0), "according to the
+  consequence of subsisting", "to the consequence of subsisting".
+- **0031 ⟦s34⟧ *in his libris quos de Categoricis Syllogismis composuimus*:** "in those books which we composed *On Categorical
+  Syllogisms*". ⟦s35⟧ *in Analyticis* "in the *Analytics*"; *collectio* "inference" (with *colligere* "to infer", §0). ⟦s31⟧
+  *Praedicamentorum liber* "the book of the *Predicaments*".
+- **0031 ⟦s36⟧ *negationis universalis et particularis affirmationis vim*:** chiastic against *affirmatio et negatio* (Syrianus's
+  pairing: indefinite affirmation = particular, indefinite negation = universal); rendered in the printed order.
+- ***non omnino* (four sites, all 0031, each by sense per the C13 ruling):** 480D ⟦s23⟧ *non omnino de tota universalitate negat* "does
+  not altogether deny about the whole universality"; 480D ⟦s25⟧ *Dico autem quoniam nec omnino quotiescunque dictum fuerit … mox
+  significat* "But I say that not at all, whenever it has been said …, does it forthwith signify"; 481A ⟦s28⟧ *non omnino significat*
+  "it does not altogether signify"; 481A ⟦s30⟧ *non omnino est universalis negatio* "there is not altogether the universal negation".
+  Logged for the blind read's *non omnino* sweep.
+- **Running lists:** *placitum* none (39 of 40; the fortieth lies beyond 481C); *animus* none (§0); *mens* one (474C, §0).
+- **New markers:** `[sic: *Hisvero*]` (0030 ⟦s12⟧), `[sic: *inondum*]` (0031 ⟦s14⟧). No `[cj:]`, no `[d:]`. Every other non-word in
+  the TEI has the plate or a construing printing behind it (P121–P130), and no paraphrase misnames its lemma.
+- **Glossary rows (propose for §0):** *probus / turpis* "upright / base" (475B, 479B–480A); *fieri* (of becoming upright) "to come to
+  be" (480A); *angustus* "narrow" (476A, P126); *contrahere* "to contract" (476B); *risibilis / risibile* "risible" (476A, §0);
+  *rationalitas* "rationality" (474A, §0); *ambulatio* "walking" (474D, §0); *imaginatio* "imagination" (480C); *incongruus*
+  "incongruous" (480C); *collectio* "inference" (481C); *definitus* (of a negation) "definite" (481A); *nebula argumentorum* "clouds
+  of arguments" (479B); *ars* "art" (478A); *exspectatio auditoris* "the expectation of the hearer" (478B); *Gallus / Aethiops* "a
+  Gaul / an Ethiopian" (479C–D); *candidus* "fair" (479D, against *albus* "white").
+- **Negations:** every printed negative in 0028–0031 carried. 0028: lemma *non universaliter*, *non sunt*, *non universaliter* ×2, *non
+  est*, *non universale*; s1 *non modo*; s2 *non universaliter neque*, *non sunt*; s3 *non addidit neque*, *non de*, *neque … neque*,
+  *non etiam*; s4 *Non enim*; s5 *non universaliter*, *non est* ×2; s6 *non universaliter*, *non eum*; s7 *neque … neque*, *non sunt*;
+  s8 *non habent*; s9 *non particularitatem*, *non etiam*; s10 *neque … neque* ×3; s11 *neque … neque* ×2; s12 *non sunt*, *non
+  habent*, *non sunt*, *non est*; s13 *non esse*, *non habent*, *non esse*; s14 *non adjecit*, *non habere*, *non etiam*; s15 *non
+  universaliter nec*, *non sunt neque*; s16 *non … volebat*, *non esse* ×2, *non universaliter*, *non addidit*, *nihil*, *non habent*,
+  *non sunt*; s17 *non sunt*; s19 *non habent*, *non est*; s21 *nihil*; s22 *non est*; s23 *non sunt*; s24 *nihil*, *non est*; s25 *non
+  est*, *nullus*; s26 *non ambulat*, *non ad*; s27 *nihil*; s28 *non tamen*; s29 *non est* ×2; s30 *non est* ×2, *non esse*; s31 *non
+  semper*, *non ambulat*, *nullum*; s32 *nihil*, *non esse*, *non universaliter*; s34 *non probant*; s35 *non … abhorrere*; s36 *non
+  universaliter*, *non sunt*, *non est*; s40 *non est* ×3, *etiam non est*; s42 *nihil*; s43 *Non tamen*, *neque … neque*; s45 *non
+  necesse*; s46 *non significarent*; s47 *non est*, *nulla … neque … neque*. 0029: lemma *non est*, *nulla*; s2 *non oportere*; s4
+  *neutrum*, *nunquam*, *neque enim*; s5 *non potest*; s7 *non solum*; s10 *non potest*; s11 *Non … sed*; s12 *non est* ×2; s13 *non
+  est*, *neque enim*. 0030: lemma *non universaliter*, *non omnis* ×2, *nullus* ×2; s1 *non esse universaliter*, *non universaliter*
+  ×3, *non tamen*, *non est*, *non omnis*; s2 *non universaliter* ×2, *non omnis* ×2; s3 *nullus* ×2; s4 *non universaliter* ×2; s10
+  *non est* ×2, *nullus*; s11 *non est*; s12 *non omnis*; s14 *non contrarie, neque*; s15 *nullus* ×2, *non est* ×2, *non omnis*; s17
+  *neque … neque*; s18 *nullus*, *non est*; s19 *non est*, *nec*; s20 *nec*; s21 *non omnis*, *non est*; s23 *non est*, *non omnis*;
+  s24 *non est* ×2, *non omnis* ×2; s26 *neque … neque*; s27 *nullus*; s28 *nullus*, *non opponuntur*; s30 *nullus*, *non est*; s31
+  *nullus*; ⟦p3⟧ *non est*; ⟦p4⟧ s6 *nullae*, *non est*, *nulla*. 0031: lemma *non universaliter*, *non haec*, *non est* ×2, *non
+  probus*, *non est* ×2, *nemo*, *neque … neque*; s1 *non universaliter*, *non semper*; s2 *non est*, *non posse*; s5 *non est* ×2; s7
+  *non est*; s8 *non est*; s11 *non sint*; s12 *Nihil*, *neque enim*; s13 *nihil*, *non est*; s14 *inondum* (as printed), *nondum*;
+  s15 *non est*; s16 *non est*, *non invalida*; s17 *Nihil*, *non semper*; s18 *non est*, *nemo*; s19 *non est*; s20 *non est* ×2,
+  *nullus*; s21 *non est* ×2, *nullus* ×2; s22 *non est*, *nullus*, *neque … neque*; s23 *nullus* ×2, *non est*, *non omnino*; s24 *non
+  est*, *non fuerit*, *non significat*; s25 *nec omnino*, *non est*, *nullus*; s26 *nullus*, *non est*; s28 *non est*, *non omnino*,
+  *nullus*, *non … continet*; s30 *non omnino*, *non convertitur*, *non sunt*; s31 *non convertuntur*, *non sunt*, *neque … neque*,
+  *non est*, *nullus*, *non convertuntur*; s32 *neque … tantum*, *non est*, *nullus*; s35 *non posse*; s36 *nunquam*, *non
+  colligere*; s37 *nihil* ×2. None added.
+- **Questions for the orchestrator:** (1) 476D lemma: the FIRST printing sets *contradictoria* (ours p243 at 600 dpi, w3 p244: a clear
+  final *a*); w2, the TEI, 7771 and Boethius's own quotation at 477A have *contradictorie*. *contradictoria* gives no clean
+  construction (no noun for it to agree with; an ablative "by contradictory [opposition]" is strained). Nothing filed: the TEI already
+  holds the construing reading, and a patch toward the first printing would put a non-construing word into the base text. Confirm
+  that E11 (follow the printing that construes) outranks the base-text rule here, i.e. TEI kept, crux only? (2) 0032's head *DE
+  AFFIRMATIONE ET NEGATIONE UNA.* has no plate behind it at 481C (above): stint 11 to confirm and, if synthetic, patch as P1–P82.
