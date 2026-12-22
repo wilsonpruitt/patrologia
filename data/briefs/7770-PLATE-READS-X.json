@@ -1,0 +1,61 @@
+{
+ "_note": "Stint-scoped plate-read record, C14 stint 24 for 7770, 2026-12-22. MERGE INTO data/plate-reads.json under works.7770 (stint 25 writes its own file). Collated word by word at 300 dpi (column strips, zooms at sites); w3 (first printing) and w2 (second printing) opened at every site in question; every foot strip read full width; no notes on any page. p302 above 593C was collated by stint 23 (7770-PLATE-READS-W.json). p306 below 'Ait enim ita :' (601D lemma 'Ergo impossibile et non impossibile') and the right column 602B-D below the LIBER SEXTUS head are owed to stint 25.",
+ "7770": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf (first printing); PDF page = (column + 11)/2",
+  "second_witness": "raw/scans/pl064-w3/pl64-w3.pdf (first printing), (column + 13)/2 here (p305-p307 rendered and opened at sites); raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing, reset), (column + 3)/2 here (p300-p302 rendered and opened at sites)",
+  "reads": [
+   {
+    "page": "p302",
+    "from": "0593C",
+    "to": "0594D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "593 / 594",
+    "found": "593C-D lemma 'Fiunt enim quemadmodum' and col. 594 = TEI; 594B 'admodum' printed fused (cj, crux); stray marks 594A 'impossibile 'est', 'contradictiones.ponuntur'; foot strip read full width: no notes"
+   },
+   {
+    "page": "p303",
+    "from": "0595A",
+    "to": "0596D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "595 / 596",
+    "found": "= TEI; 596A 'admodum habet' printed fused (cj, crux); foot strip: no notes"
+   },
+   {
+    "page": "p304",
+    "from": "0597A",
+    "to": "0598D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "597 / 598",
+    "found": "= TEI except 597C 'partes sunt : una' clear colon (TEI semicolon; w2 p300 colon) -> P184; 597D 'sentiretur' comma with stray raised mark (w3 p305, w2 plain comma; TEI kept); 597B Diodorus 'quod est aut non est' as TEI (all 3 copies); 598D last line 'impossi-|bile' all 3 copies (cj); foot strip: no notes"
+   },
+   {
+    "page": "p305",
+    "from": "0599A",
+    "to": "0600D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "599 / 600",
+    "found": "= TEI incl. 599D 'possibibile est' on ours, w3 p306, w2 p301 ([sic:]); 600B 'Nec eam quae dicit aliquid posse non esse' ours and w3 clear (w2 gutter-clipped) (cj); foot strip: no notes"
+   },
+   {
+    "page": "p306",
+    "from": "0601A",
+    "to": "0601D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "601 / 602",
+    "found": "top of both columns (601A; 602A eight-row italic table + 'Hac ergo descriptione ... sextum volumen expediet.'), full-width rule, full-width head LIBER SEXTUS., left column 601B-601D prooemium to 'Ait enim ita :' = TEI; table row 4 right 'Non possibile non esse' (w2 same) (cj); row 6 right 'Impossibile esse,' comma on ours (w2 stop = TEI; crux only); descent 602A -> 601B confirmed; foot strip read full width: no notes. Owed to stint 25: 601D lemma 'Ergo impossibile et non impossibile' and 602B-D"
+   }
+  ]
+ }
+}
