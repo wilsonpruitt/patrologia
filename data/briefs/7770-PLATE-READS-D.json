@@ -1,0 +1,61 @@
+{
+ "_note": "Stint-scoped plate-read record, C14 stint 4 for 7770, 2026-12-22. MERGE INTO data/plate-reads.json under works.7770 (stint 5 writes data/briefs/7770-PLATE-READS-E.json). Collated word by word at 300 dpi (600 dpi at the crux sites), w3/w2 at every difference, every foot strip read (no notes, any layer). p212 = 414D below the 414C-D lemma ('Quoniam nomen et verbum ...', chunk 0007) to the foot (the lines above were collated by stint 3). p216 = col. 421 whole and col. 422 to 'hoc est ergo quod ait :' (422D); the lemma 'At vero non quemadmodum ...' and the text below it (chunk 0009) are owed to stint 5 (foot strip of p216 viewed: no notes).",
+ "7770": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf (first printing); PDF page = (column + 11)/2",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing), (column + 5)/2 here (p209-213); third copy raw/scans/pl064-w3/pl64-w3.pdf (first printing), (column + 13)/2 (p213-217)",
+  "reads": [
+   {
+    "page": "p212",
+    "from": "0414D",
+    "to": "0414D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "413 / 414",
+    "found": "414D below the lemma ('Quoniam nomen et verbum' to 'perpendimus') collated = TEI; 'Quoniam. inquit,' first-printing point with lower case after (TEI comma): worn comma, crux only; a speck in the right margin; no foot notes"
+   },
+   {
+    "page": "p213",
+    "from": "0415A",
+    "to": "0416D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "415 / 416",
+    "found": "collated word by word = TEI except 415D 'vol falsitate' (ours 600 dpi and w3 p214 'vol', a non-word; w2 p210 'vel'): pending P89 (E11); 416A 'in hie' (ours, w3 p214 'hie'/'hic', does not construe; w2 p210 and TEI 'his'): E11, TEI right, crux only; 416D-417A 'tanquam ei' (TEI): first printing blotted at 600 dpi (ours), w3 p214 ambiguous, w2 p210 clearly 'si': pending P90; no foot notes"
+   },
+   {
+    "page": "p214",
+    "from": "0417A",
+    "to": "0418D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "417 / 418",
+    "found": "collated word by word = TEI except 417B 'in divisionedeclarat' (first printing fused, ours; w2 p211 at 600 dpi 'divisione declarat' with a space): pending P91 (E11); 417D 'esse a Socrates ejunxi' printed thus in ours (600 dpi), w3 and w2 p211 (both printings): [sic:] (a misplaced word division, Socrate sejunxi); 417D w2 'separavit' vs first printing 'separavi' (press variant; first printing = TEI); 418D 'confinium tempus, temporum' (all copies): crux only; no foot notes"
+   },
+   {
+    "page": "p215",
+    "from": "0419A",
+    "to": "0420D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "419 / 420",
+    "found": "collated word by word = TEI except 420C 'in a i quibusaffectibus' (ours 600 dpi and w3 p216 'in a i quibusaffecti-|bus', a dropped l and no space; w2 p212 'in aliquibus affecti-|bus'): pending P92 (E11); 420D 'vigeret. nomina' (first printing point, lower case after; w2 p212 comma): pending P93 (worn-mark rule as extended); worn points with TEI and w2 commas, crux only: 419A 'hircocervus. fuit', 419C lemma 'significativa. separata'; DE NOMINE head and the 419C lemma (italic, hanging indent) = TEI; no foot notes"
+   },
+   {
+    "page": "p216",
+    "from": "0421A",
+    "to": "0422D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "421 / 422",
+    "found": "col. 421 whole and col. 422 to 'hoc est ergo quod ait :' collated = TEI except 422B 'verbisque nomi-|ni usque' (ours 600 dpi and w3 p217: a dropped b with its space; w2 p213 'nomi-|nibusque'): pending P94 (E11); 422B 'partes .quoque' (first printing a low point after a space, lower case after; w2 p213 'partes, quoque'; TEI no mark): pending P95 (worn-mark rule as extended); worn points, TEI comma, crux only: 421B 'gentes. nec' (w2 comma), 421D 'nomine. quod' (w2 no mark), 422A 'hodie. vel' (w2 comma); 421B 'Aristoteles' for Plato and 'Tirtamus' printed in all copies (crux); the 422D lemma 'At vero non quemadmodum' and below owed to stint 5; no foot notes"
+   }
+  ]
+ }
+}

@@ -191,6 +191,22 @@ is B is A"; *tu* "thou". First column = 7771's unless marked 7770.
 
 - ***placitum*** (7771 "pleasure; according to pleasure"; tier ruling OPEN, do not switch): 39 hits in our Latin, first in chunk 0008.
   Sites logged so far: none (chunks 0000–0002 have none).
+  **Stint 4 (0008, 11 sites; all the *nomen* definition, sense "imposition by those who name", 7771's rendering kept):**
+  1. 419C lemma ⟦p1⟧⟦s1⟧ *vox significativa, ad placitum, sine tempore* "an utterance significative, at pleasure, without time"
+     (*ad placitum* "at pleasure", 7771 313C; 7771's lemma prints *secundum placitum* here: see lemma differences);
+  2. 420D ⟦p2⟧⟦s15⟧ *non simpliciter, sed secundum placitum* "not simply, but according to pleasure";
+  3. 420D ⟦s16⟧ *Secundum placitum vero est* "But that is according to pleasure";
+  4. 420D ⟦s16⟧ *secundum quamdam positionem placitumque ponentis* "according to a certain positing and pleasure of the one who posits";
+  5. 421B ⟦s24⟧ *ad ponentium placitum voluntatemque* "at the pleasure and will of those who posit";
+  6. 421C ⟦s28⟧ *nomina esse secundum placitum* "names are according to pleasure";
+  7. 421C ⟦s28⟧ *id est secundum ponentium placitum* "that is, according to the pleasure of those who posit";
+  8. 421C ⟦s28⟧ *secundum placitum voluntatemque ponentis* "according to the pleasure and will of the one who posits";
+  9. 421D ⟦s30⟧ *vox designativa et secundum placitum* "an utterance designative and according to pleasure";
+  10. 422A ⟦s39⟧ *et significativae et secundum placitum* "both significative and according to pleasure";
+  11. 422B ⟦s39⟧ *vox … significativa secundum placitum* "an utterance significative according to pleasure".
+  (Sense at every site: what a name has by the positing will of those who impose it, against what signifies *naturaliter*;
+  Boethius glosses it himself at ⟦s16⟧ and ⟦s28⟧ with *positio* and *voluntas*. A ruling of "convention" or "agreement" would
+  replace "pleasure" at all eleven; "of the one who posits / those who posit" stands either way.)
 - ***animus*** (rendered "mind", as 7769; tier split pending "mind"/"spirit"): 74 hits. Logged: 395A s39 *in animi intellectibus*
   "in the understandings of the mind"; 395B s40 *intellectus animi* "the understandings of the mind"; 395C s41 *animi medius …
   intellectus* "the mediating understanding of the mind"; 395C s44 *conceptiones animi* "the conceptions … of the mind"; 396A s53
@@ -208,6 +224,10 @@ is B is A"; *tu* "thou". First column = 7771's unless marked 7770.
   understandings of the mind"; 411B s85 *animi intellectus* "the understandings of the mind"; 411C s91 *intellectus animi* "the
   understandings of the mind"; 412D s114 *accommodat animum* "fits his mind"; 413C s126 *passionem animi* "a passion of the mind"
   (beside *passiones animae* "passions of the soul" throughout: kept apart). *placitum*: none in 0005–0006.
+  Stint 4 (4 hits, all "mind"): 414D ⟦s3⟧ (0007) *quae in animo et cogitatione versantur* "which dwell in the mind and in
+  thinking"; 420C ⟦p2⟧⟦s14⟧ (0008) *doloris animi* "of grief of the mind" and *vel animi vel corporis passionem* "some passion either
+  of the mind or of the body" (against *corporis*); 422C ⟦s42⟧ *unam tantum animi passionem intellectumque* "only one passion of
+  the mind and understanding" (beside *animae passionum* "passions of the soul" in 0007 ⟦s1⟧, ⟦s35⟧, ⟦s37⟧: kept apart).
 - **Lemma differences from 7771's printing of the same lemma:** 398D *Primum oportet constituere quid sit nomen, et quid **sit**
   verbum, postea quid negatio* (7770) vs 7771 (296C) *… et quid verbum, postea quid **est** negatio*. Each translated as printed.
   405A (0004) *Sunt ergo ea quae sunt in voce earum quae sunt in anima passionum notae, et ea quae scribuntur eorum quae sunt in
@@ -232,6 +252,16 @@ is B is A"; *tu* "thou". First column = 7771's unless marked 7770.
   Boethius's own quotations of the 405A lemma inside 0005 vary (408C/410C/411C *et quemadmodum nec litterae omnibus eaedem*, word
   order *omnibus eaedem* against the 405A lemma's *eaedem omnibus*; 411C Alexander's reading *et quorum eaedem similitudines, res etiam
   eaedem*; 412C Herminus's *hae omnibus passiones animae sunt*; 414B *nec littera omnibus*): each rendered as printed.
+  **419C (0008, stint 4)** *Nomen igitur est vox significativa, **ad placitum,** sine tempore, cujus nulla pars est significativa,
+  separata. In nomine enim quod est equiferus, ferus per se nihil significat, quemadmodum in oratione quae est**,** equus ferus.*
+  (7770: ONE italic paragraph, hanging indent, under the head *DE NOMINE.*; read at the plate p215) vs 7771 (0003 ⟦p2⟧, ⟦p3⟧, two
+  lemmata) *Nomen igitur est vox significativa **secundum placitum** sine tempore, cujus nulla pars est significativa, separata.* /
+  *In nomine enim quod est equiferus, … in oratione quae est equus ferus.* 7770: *ad placitum* for *secundum placitum*, commas
+  round it, the two sentences in one lemma, a comma after *quae est*. English follows 7770 ("at pleasure", commas kept, one
+  paragraph, "which is, wild horse"). Boethius's own quotations of the 414C–D lemma inside 0007 differ from the 0006 lemma
+  (415C/415D *veritas falsitasque*, *sine compositione **vel** divisione*; 419B *si non esse vel non esse, addatur* and *si non
+  esse vel non esse addatur* without the lemma's comma after *non*; *sed nondum verum vel falsum **est***), and he quotes 398D as
+  *quid sit nomen et quid verbum* (419C, no second *sit*, as 399C): each rendered as printed.
 
 ## §1. CONVENTIONS
 
@@ -272,6 +302,31 @@ is B is A"; *tu* "thou". First column = 7771's unless marked 7770.
   case *licet* after (ours p209, 300 dpi); w2 p206 prints a comma. Under the worn-mark rule as extended (C13 ruling, P22 precedent:
   a first-printing point with lower case after, where w2 prints a comma, is a worn comma) the patch moves the TEI to the comma. The
   TEI holds both clauses in one sentence (⟦s49⟧) already; English "which must be understood beneath in common, although …".
+- **P89** (stint 4) 415D *in hac veritate vol falsitate* → *vel falsitate*: the first printing prints *vol* (ours p213 at 600 dpi;
+  w3 p214 the same), a non-word; w2 p210 *vel*. TEI = first printing. E11 toward w2 (as P84, P85). English (0007 ⟦s13⟧) "in this
+  truth or falsity".
+- **P90** (stint 4) 416D–417A *tanquam ei [0417A] dicat, ego lego* → *tanquam si*: the first printing is a blot at 600 dpi (ours
+  p213, the last line of col. 416: one round inked sort, no counter readable); w3 p214 ambiguous; w2 p210 clearly *si*. *ei* is a
+  word but does not construe (*tanquam ei dicat* "as if he says to him" has no "him"); *tanquam si dicat* is Boethius's formula
+  (⟦s40⟧, ⟦s51⟧, ⟦s54⟧ *tanquam si dicam / diceret / dicamus*). The first printing is not CLEAR, so the base-text rule does not
+  bind (P83 precedent). English (0007 ⟦s31⟧) "as if he should say".
+- **P91** (stint 4) 417B *ut posterius ipse in divisionedeclarat, dicens* → *in divisione declarat*: the first printing sets the
+  two words fused with normal spacing either side (ours p214 at 300 dpi); w2 p211 at 600 dpi sets a space (*divisione declarat*).
+  The fused token is a non-word; E11 toward w2. English (0007 ⟦s38⟧) "as he himself declares later in the division".
+- **P92** (stint 4) 420C *ut ea quae a nobis in a i quibusaffectibus proferuntur* → *in aliquibus affectibus*: the first printing
+  prints *in a i quibusaffecti-|bus* (ours p215 at 600 dpi, w3 p216: a dropped *l* left as a gap, no space before *affecti-*); w2
+  p212 *in aliquibus affecti-|bus*. Non-word run; E11. English (0008 ⟦p2⟧⟦s13⟧) "in certain affections".
+- **P93** (stint 4) 420D *quod et ratione et oratione vigeret. nomina posuit* → *vigeret, nomina*: the first printing prints a point
+  with lower case after (ours p215); w2 p212 a comma; the TEI keeps the point. Worn-mark rule as extended (P22, P88): a worn comma;
+  the patch moves the TEI to the comma. English (0008 ⟦p2⟧⟦s17⟧) runs on with commas ("which flourished … , posited names").
+- **P94** (stint 4) 422B *Oratio enim quoniam verbisque nomini usque conjungitur* → *verbisque nominibusque*: the first printing
+  prints *nomi-|ni usque* with a gap where the *b* stood (ours p216 at 600 dpi; w3 p217 the same); w2 p213 *nomi-|nibusque*. As
+  printed *nomini usque* ("to the name all the way") does not construe with *verbisque … conjungitur*; the dropped sort is the
+  printer's, w2 is the construing printing. E11. English (0008 ⟦s40⟧) "joined both of verbs and of names".
+- **P95** (stint 4) 422B *partes quoque orationis significare* → *partes, quoque*: the first printing prints a low point after a
+  space, lower case after (*partes .quoque*, ours p216 at 600 dpi; w3 p217 the same); w2 p213 *partes, quoque*; the TEI has no
+  mark. Worn-mark rule as extended: a worn comma, and the w2 comma is the printed mark. English (0008 ⟦s40⟧) "the parts, too, of
+  speech". (Sense unchanged either way; filed so the Latin carries the mark the English follows.)
 
 ## Stint 1 (chunks 0000–0002; 393A–398D; 2,298 Latin words)
 
@@ -490,3 +545,115 @@ foot** (foot strip of p212 already viewed: no notes).
   that reverses its own sentence and two earlier statements of the work, and the reading is one letter (e/æ) away; but the tier
   class was written for dropped/doubled/reversed particles and in-/im- prefixes. If it is ruled crux-only, the bracket comes out of
   0005 ⟦s132⟧ and the English stays "by no means".
+
+## Stint 4 (chunks 0007–0008; 414D–422D; 3,369 Latin words)
+
+Pages collated word by word at the plate (300 dpi; 600 dpi at the crux sites; w3/w2 at every difference), every foot strip read:
+**p212 (414D below the 414C–D lemma, from *Quoniam nomen et verbum*, to the foot), p213 (415/416), p214 (417/418), p215 (419/420),
+p216 (col. 421 whole; col. 422 to *hoc est ergo quod ait :*, 422D)**. Corners read on each (413/414, 415/416, 417/418, 419/420,
+421/422). **Foot notes: none, any layer, pp. 212–216** (checked zero). Text = TEI except P89–P95 and the crux sites below. 0007 is
+one printed paragraph (2,036 words), roman, kept whole; the 419C lemma (0008 ⟦p1⟧) is an italic paragraph with a hanging indent under
+the centred head *DE NOMINE.* ("ON THE NAME.", 7771's English). **Owed to stint 5: p216 col. 422D from the lemma *At vero non
+quemadmodum in simplicibus nominibus* (0009) to the foot** (foot strip of p216 already viewed: no notes).
+
+- **0007 ⟦s42⟧ 417D *esse a Socrates ejunxi*.** `[sic: *Socrates ejunxi*]`. Printed thus in the first printing (ours p214 at 600
+  dpi; w3 p215) AND the second (w2 p211 at 600 dpi): *ejunxi* is a non-word and *a Socrates* takes a nominative after *a*; the space
+  has slipped one letter (*a Socrate sejunxi* "I have severed from Socrates", parallel to *Socratem … separavi* in the same
+  sentence). Both printings carry it, so it is Migne's type, not ours; no printing construes, so no E11 patch. The whole broken run is
+  carried (Pattern 10); the English renders the sense with Migne's type in the marker (Pattern 7 as amended 2026-09-05): "I have
+  severed "to be" from Socrates [sic: *Socrates ejunxi*]".
+- **0007 ⟦s13⟧ 415D *vol falsitate*:** P89 (above). **⟦s31⟧ 417A *tanquam ei*:** P90. **⟦s38⟧ 417B *divisionedeclarat*:** P91.
+- **0007 ⟦s17⟧ 416A *in his*:** the first printing reads *in hie* (ours p213 at 600 dpi; w3 p214 *hie* or *hic*), which does not
+  construe after *in*; w2 p210 and the TEI *his*. E11, TEI right, crux only, no patch (as C13 286D *itaqua*).
+- **0007 ⟦s31⟧ *lego* … *ego lego*:** the point is Latin morphology (the one word *lego* carries its own subject, so it is already a
+  composition, "I read" = *ego lego*); an English "I read" cannot show it, so the two cited Latin forms are kept in italics
+  untranslated (as Greek is), no gloss added.
+- **0007 ⟦s41⟧ 417C *quae secundum esse verbum vel substantiam constituat, vel res conjungat*:** the *vel … vel* pair is *vel
+  substantiam constituat, vel res conjungat*, so *secundum esse verbum* is one phrase: "according to the verb "to be"" (the verb
+  *est* of ⟦s39⟧–⟦s40⟧). Not a slip for *verum*; no marker. The blind read may check the construal.
+- **0007 ⟦s41⟧** *et ad id quod esse Socrates dictus est, non, negatio apponitur* "and to that which Socrates was said to be, "not",
+  the negation, is set beside" (the cited *non* in quotation marks; every printed comma kept). The long sentence runs on through
+  three semicolons and ends *divisio vocatur* with the subject unexpressed: carried so ("it is called division").
+- **0007 ⟦s51⟧ 418B *ut non videretur veritatis falsitatisque causa esse, eo quoniam nihil significaret*:** rendered literally, "so
+  that it should not seem to be the cause of truth and falsity by this, that it signified nothing". The sense wanted is "so that the
+  lack of truth and falsity should not seem to be caused by its signifying nothing" (the point of choosing a significant name); the
+  Latin is compressed, not reversed (the *non* governs *videretur* and is carried). No marker; for the blind read.
+- **0007 ⟦s54⟧ 418D *simpliciter est addimus*:** "we add "is" simply" (Boethius: when *esse* designates substance we add, as the
+  lemma's qualifier, *simpliciter*; the cited *est* may be the object of *addimus* or the copula of an elided clause). Literal order
+  kept; no marker.
+- **0007 ⟦s57⟧ 418D *sed confinium tempus, temporum*:** printed thus in all three copies (ours p214, w3 p215, w2 p211). The stray
+  *tempus* (perhaps carried from *tempus non est* just before) is a real word and the clause half-construes: rendered literally "but
+  a border time, of times" (glossary *confinium temporum* "the border of times"). Odd, not reversed: crux only, no marker.
+- **0007 ⟦s57⟧** *Esse aliquid duobus modis dicitur* "To be something is said in two ways" (*modus* non-modal: "way").
+- **0007 ⟦s63⟧ / ⟦s64⟧** Boethius's two quotations of the lemma's *si non, esse, vel non esse, addatur*: ⟦s63⟧ *si non esse vel non
+  esse, addatur* (one comma), ⟦s64⟧ *si non esse vel non esse addatur* (none). Rendered on the lemma's pattern (0006 ⟦s6⟧), every
+  printed comma kept: "if there is not to be or not to be, added" / "if there is not to be or not to be added". Both negatives
+  carried each time.
+- **0007 ⟦s65⟧** *ad id quod primum proposuit … ad haec inquam quae promiserat diffinire revertitur*: the resumptive *ad haec inquam*
+  kept ("to that which he first put forward, … to these, I say, which he had promised to define, he returns").
+- **0007 ⟦s11⟧ 415C–D:** the TEI marks one sentence over two printed ones (*… quaedam vero minime. [0415D] Illud quoque an …*); the
+  English mirrors (one marker, the stop kept), as stints 2 and 3.
+- **0007 ⟦s17⟧ 416A–B** *ubi est igitur compositio … junguntur.* a question closed with a point on the plate (ours p213, TEI): no
+  question mark supplied (Pattern 8).
+- **0007 ⟦s26⟧** *et Socrates et Plato … nec Socrates nec Plato*: example conjunctions of names, unquoted; both *nec* carried.
+- **0008 ⟦p2⟧⟦s2⟧ 419C–D *si ad propositum genus differentias colligamus … collectio illa*:** literal gathering of differences to a
+  genus, not inference: "if we gather differences", "that gathering" (the §0 *colligere* row's literal-gathering clause; cf. 398B).
+  So too 422A ⟦s39⟧ *nominibus colligatae* "bound together from names".
+- **0008 ⟦s4⟧ 420A** *quae arteriae vocantur quia aliqua linguae impressione formatur*: *quia* as printed, "because it is formed"
+  (a *quae*/*qua* is likely meant; it construes as printed): crux only.
+- **0008 ⟦s8⟧ 420A–B** *quod nomen sicut vox a sonis aliis segregavit, ita quoque hae differentiae … dividant*: *vox* is the subject
+  of *segregavit* (the genus "utterance" set the name apart from sounds): "so that, just as utterance segregated the name from other
+  sounds, so also these differences might divide". *disgregavit* "severed" (kin to *segregare* "to segregate", kept distinct).
+- **0008 ⟦s17⟧ 420D** *vigeret. nomina*: P93. ⟦s13⟧ *in a i quibusaffectibus*: P92. ⟦s40⟧ *nomini usque*, *partes .quoque*: P94, P95.
+- **0008 ⟦s25⟧ 421B *Quem enim nunc vocamus Platonem, Aristoteles antea vocabatur*:** *Aristoteles* in all three copies (ours p216,
+  w3 p217, w2 p213). The tradition gives Plato's first name as Aristocles; whether the slip is Boethius's, his manuscripts' or the
+  printer's is not ours to say from one site. A real name, so Pattern 7: "was formerly called Aristotle" (names ruling). Crux only;
+  it is not the polarity or paraphrase-against-lemma class. **Question for the orchestrator** (below) only if a `[cj:]` is wanted.
+- **0008 ⟦s25⟧ 421B *Tirtamus*:** printed *Tirtamus* (all copies); Theophrastus's birth-name in established English form
+  "Tyrtamus" (names ruling, as *Vegetius* → Vettius). *ante Aristotelem* "before Aristotle" kept ambiguous as printed.
+- **0008 ⟦s23⟧ 421A–B** *si naturalia esse videntur, eaedem essent*: indicative *videntur* with the unreal *essent*, and feminine
+  *eaedem* with neuter *nomina* (both as printed, all copies): "if they seem to be natural, would be the same".
+- **0008 ⟦s26⟧ 421C** *Quid enim attinet … concurrerent.* a question closed with a point (plate, TEI): carried.
+- **0008 ⟦s27⟧** *gladius, ensis, mucro*: three Latin words for "sword"; English cannot show three, so the cited words stay Latin in
+  quotation marks (§1.1). Likewise *scindapsus*, *blitiri* (as printed here; 0001 prints *blictiri*), *suburbanum / urbanum*,
+  *equiferus / ferus / equi / equiferum*, *hodie / cras* rendered "today" / "tomorrow" (their sense is the point).
+- **0008 ⟦s19⟧** *non aliis nisi solis oculis* "with no others except the eyes alone" (both negatives carried).
+- **0008 ⟦s45⟧** *equus ferus oratio* "the speech wild horse" (the lemma's example, unquoted as there).
+- **Worn points, TEI comma kept, crux only (worn-mark rule):** 414D ⟦s3⟧ *Quoniam. inquit,* (ours p212); 419A ⟦s61⟧ *est
+  hircocervus. fuit* (ours p215; w2 p212 comma); 419C lemma *significativa. separata* (ours p215; w2 comma); 421B ⟦s23⟧ *gentes. nec*
+  (ours p216; w2 p213 comma); 421D ⟦s30⟧ *cum nomine. quod* (ours p216; w2 sets no mark; TEI comma); 422A ⟦s34⟧ *hodie. vel cras*
+  (ours p216; w2 comma).
+- **Press variants (w2 only; first printing = TEI):** 417D w2 *separavit* (first printing *separavi*, the construing first person,
+  parallel to *ejunxi*); 420C w2 *non suct* (w2's typo).
+- **Worn sorts, TEI right, no crux beyond this line:** 415A *nascitur* (ours *na·citur*), 416B *tantum* (*tantu n*), 417A
+  *perfalsum* (*perfal·um*), 421B *placitum* (*pl·citum*), 420A *tantum* (*an tum*), 421C *naturalibus* (*na uralibus*), 422A
+  *consignificatur* (*con ignificatur*), *modum* (*n odum*), 422B *orationis* (*o·atio·is*).
+- **Glossary rows added (7770 first columns):** *habitudo* "habitude" (415D, as tier); *inspectio* "inspection" (415A); *cogitabilis*
+  "thinkable" (415A); *versari* "to dwell" (414D, 415D, 416D); *sejungere* "to sever" (415B; also the conjectured *sejunxi* 417D);
+  *collatio* "bringing together" (416B); *progressio* "progression" (416B); *enucleatius* "more distinctly" (416C); *particula*
+  "particle" (417A, 422C); *praesentia* "presence" (418C); *immutabilitas* "immutability" (418C); *confinium* "border" (418D, §0);
+  *indefinite* "indefinitely" (419A); *sonus* "sound" (419D); *percussio aeris* "striking of the air" (419D, §0 *percussio*);
+  *guttur* "throat" (420A); *conflictatio* "collision" (420A); *animans* "living thing"; *inanimatus* "inanimate" (420A); *distribuere*
+  "to distribute" (420A, as *distributio* "arrangement" 401D, the verb kept literal); *segregare* "to segregate" (420A, tier);
+  *disgregare* "to sever" (420B); *discernere* "to discern" (420B); *gemitus; clamor* "groan; cry" (420C); *latratus* "barking" (420C);
+  *blandimentum* "fawning" (420C, as stint 3 408D); *voluntas* "will" (421B); *nuncupare* "to name" (420D, tier); *appositus*
+  (*nomina*) "applied" (421B); *consignificare* "to co-signify" (421D, §0); *designativus* "designative" (421D, tier); *vacare
+  (tempore)* "to be void of (time)" (422B).
+- **Negations:** every printed negative in 0007–0008 carried. 0007: s1 *sine dubio*; s3 *nulla*, *non esse* ×3, *non est* ×2
+  (examples), *vel non est*; s8 *non subsistentis*; s9 *Nec*; s11 *minime*, *non generaliter*; s12 *non ex subjecto*, *non habet*,
+  *nihil … nisi*; s13 *nullus*; s14 *nullus ne … quidem*; s16 *non … accidentaliter* ×2; s17 *nullus*, *nihil*, *nec ulla*; s18 *non
+  omnis … neque*; s19 *nulla*; s20 *nulla*; s26 *nec … nec*; s27 *neque … neque*; s28 *non tamen*; s34 *Non*; s41 *non ea*, *non
+  Socrates est*, *non est*, the cited *non*, *non esse*; s42 *non est* ×2; s43 *nullam*; s46 *neque … neque*, *nulla tamen*; s47
+  *nulla*, *non designat*; s48 *Nisi*, *non esse*, *non sit*, *nihil*; s50 *non sit*, *non est*, *non … ulla … unquam*; s51 *Nec*,
+  *non ponere*, *nihil* ×2, *non posset*, *non videretur*, *non solum* ×2, *si non habeant*, *non esse* ×2, *non posse*, *nisi*; s52
+  *non substantiam*; s53 *non … dicimus*; s54 *nullam … nisi*; s57 *non est*; s58 *non simpliciter*; s63 *si non … non esse*; s64
+  *nihil*, *nondum*, *si non … non esse*, *non esse*. 0008: lemma *nulla*, *nihil*; s3 *non voces*; s5 *nisi … non est*; s6 *non
+  sunt*; s7 *nihil ulla*, *non potest*; s8 *nihil omnino*; s9 *nihil*; s10 *nullam*; s11 *non aliter … nisi*, *non significantibus*;
+  s12 *nihil*; s13 *nondum*, *neque solum*, *non sunt*; s14 *nullus*; s15 *non tenerentur*, *non simpliciter*; s16 *nullum*, *neque
+  unquam*; s19 *non aliis nisi*, *non mutantur*; s21 *Neque*, *nec*, *nisi*, *nihil*; s23 *nec ullam*; s24 *non naturaliter*; s25 *non
+  naturalibus*; s28 *non naturaliter*; s29 *nondum*; s30 *neque … ullum*; s31 *nullius*, *non carent*; s33 *nemo*, *nullum*; s34
+  *non*; s37 *non profertur*, *non dicimus*, *non significet*, *non sequatur*; s39 *non est*, *nulla*; s40 *non est*; s41 *nihil*;
+  s42 *non simplex*, *non unam*; s43 *nihil* ×2; s45 *nihil*; s46 *nihil*. None added. New markers: **1 `[sic:]`** (417D *Socrates
+  ejunxi*); no `[cj:]`, no `[d:]`.
+- **Question for the orchestrator:** none binding. 421B *Aristoteles* (for Plato's Aristocles) is logged crux-only as a merely odd
+  reading under the C13 limit; say if it should take `[cj:]`.
