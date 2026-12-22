@@ -1,0 +1,51 @@
+{
+ "_note": "Stint-scoped plate-read record, C14 stint 11 for 7770, 2026-12-22. MERGE INTO data/plate-reads.json under works.7770 (stint 12 writes data/briefs/7770-PLATE-READS-L.json). Collated word by word at 300 dpi (column crops), zooms at 600 dpi at 481C-D, 483B, 483C, 484A, 484C, 485A; w3 (first printing, (column + 13)/2: p248-p250) and w2 (second printing, (column + 5)/2: p244-p245) at every difference; every foot strip read full width (no notes, any layer). p246 = col. 481C from the lemma 'Manifestum est autem' + col. 482 (the debt from stint 10; the rest of p246 is in PLATE-READS-J). p249 = the upper half above the full-width rule and LIBER TERTIUS head (487A-B, 488A-B, the end of Book II and of chunk 0034); the lower half (cols 487C-D / 488C-D under the head, chunk 0035) is owed to stint 12 (foot strip of p249 viewed full width: no notes).",
+ "7770": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf (first printing); PDF page = (column + 11)/2",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing), (column + 5)/2 here (p244-p245); raw/scans/pl064-w3/pl64-w3.pdf (first printing), (column + 13)/2 here (p248-p250)",
+  "reads": [
+   {
+    "page": "p246",
+    "from": "0481C",
+    "to": "0482D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "481 / 482",
+    "found": "col. 481C from the lemma 'Manifestum est autem quoniam negatio una' (indented italic paragraph; NO head before it) to the foot of col. 482: = TEI except 482D 'universaliter affirmativa' (TEI 'affimativa'): P131; 481D 'contradicit illa' worn t (TEI right); 482B 'aufe rt' slipped space (TEI 'aufert' right); no foot notes"
+   },
+   {
+    "page": "p247",
+    "from": "0483A",
+    "to": "0484D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "483 / 484",
+    "found": "collated = TEI except 483B 'contrariae. aliae' (first printing point, lower case after, ours and w3 p248; w2 p244 comma; TEI no mark): P132; 483C 'De his autem' (all copies; TEI 'bis'): P133; 483C 'inveniri' (first printing worn r, ours 600 dpi, w3; w2 'inveniri'; TEI 'inveniti'): P134; 483D 'praedicentur. utraeque' (first printing point, w2 comma; first printing also drops the r, 'paedicentur', TEI right): P135; 484C 'universalitas' (first printing worn t trace, ours and w3; w2 press variant 'universalis'; TEI 'universali as'): P136; 484D 'omnis homo albus est' (TEI 'albos'): P137; worn 'quo:iam' (= quoniam, w3 clear), 'Contiariae' (= Contrariae), 'subcontrariae. ut est.' (w2 'subcontrariae ut est,'; TEI comma kept); 484A spatter after 'natura' and 'falsa est' (w3 commas = TEI); head 'DE AFFIRMATIONE ET NEGATIONE UNA.' centred small caps at 484A between 'vera negatio.' and the lemma 'Una autem affirmatio' = where the TEI sets it (end of chunk 0032); no foot notes"
+   },
+   {
+    "page": "p248",
+    "from": "0485A",
+    "to": "0486D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "485 / 486",
+    "found": "collated = TEI except 486A lemma 'affirmationem vel negationem veram vel falsam esse' (ours and w3 p249 clear; TEI 'verum'): P138; 485A 'mortale. Quare' (ours spatter reads as colon; w3 point = TEI); 486B 'junctum. quoniam' and 486C 'positum. ex quibus' worn marks (w3 comma at the first; TEI commas kept); 486A 'significa s' worn n (TEI right); no foot notes"
+   },
+   {
+    "page": "p249",
+    "from": "0487A",
+    "to": "0488B",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "487 / 488",
+    "found": "upper half (above the full-width rule and the head LIBER TERTIUS.): cols 487A-B and 488A-B collated = TEI; 488A 'atque hoc cat' (= est, worn s, ours and w3 p250; TEI right); running head 'AN. MANL. SEV. BOETI' (single I, ours and w3); Book II ends 488B 'terminemus.' atop the right column; lower half (0035) owed to stint 12; foot strip: no notes"
+   }
+  ]
+ }
+}
