@@ -1,0 +1,61 @@
+{
+ "_note": "Stint-scoped plate-read record, C14 stint 5 for 7770, 2026-12-22. MERGE INTO data/plate-reads.json under works.7770 (stint 6 writes data/briefs/7770-PLATE-READS-F.json). Collated word by word at 300 dpi (600 dpi at the crux sites), w3/w2 at every difference, every foot strip read (no notes, any layer). p216 = 422D from the lemma 'At vero non quemadmodum' to the foot (the lines above were collated by stint 4). p220 = col. 429 to the end of the 429C lemma ('... quam sine compositis non est intelligere.', chunk 0012); the text below it ('Hoc in loco Porphyrius', chunk 0013) and col. 430 are owed to stint 6 (foot strip of p220 viewed: no notes).",
+ "7770": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf (first printing); PDF page = (column + 11)/2",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing), (column + 5)/2 here (p214, p216); third copy raw/scans/pl064-w3/pl64-w3.pdf (first printing), (column + 13)/2 (p218)",
+  "reads": [
+   {
+    "page": "p216",
+    "from": "0422D",
+    "to": "0422D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "421 / 422",
+    "found": "422D lemma 'At vero non quemadmodum ... nullus est nomen.' (italic, indented) and 'Simplex enim nomen ... quod ejus par-' to the foot collated = TEI (worn sorts only: 'n·m·n nu l m' = nomen nullum); no foot notes"
+   },
+   {
+    "page": "p217",
+    "from": "0423A",
+    "to": "0424D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "423 / 424",
+    "found": "collated word by word = TEI except 424B lemma 'vel fuit, et erit' (TEI): first printing 'vel fuit, vel erit' with a worn v (ours 600 dpi, w3 p218 the same), w2 p214 clearly 'vel erit': pending P96 (digitization); 424A lemma 'Non homo vero non est nomen' (italic, indented) = TEI; no foot notes"
+   },
+   {
+    "page": "p218",
+    "from": "0425A",
+    "to": "0426D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "425 / 426",
+    "found": "collated word by word = TEI; DE VERBO head (centred) and the 426D lemma opening (italic, indented) = TEI; signature PATROL. LXIV. 14; no foot notes"
+   },
+   {
+    "page": "p219",
+    "from": "0427A",
+    "to": "0428D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "427 / 428",
+    "found": "collated word by word = TEI; 427C 'designare. propter' first-printing point with lower case after (ours 600 dpi), w2 p216 comma, TEI comma: worn comma, crux only; 428D lemma opening 'Non currit autem' = TEI; no foot notes"
+   },
+   {
+    "page": "p220",
+    "from": "0429A",
+    "to": "0429C",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "429 / 430",
+    "found": "col. 429 to the end of the 429C lemma ('Ipsa itaque ... non est intelligere.') collated = TEI; the 428D-429A lemma ends 'quae circa sunt' with no stop (plate = TEI); 429C Greek τὰ δὲ τῶν πέριξ = TEI; worn 'verbu' for verba in the 429C lemma; text below the lemma ('Hoc in loco Porphyrius') and col. 430 owed to stint 6; foot strip viewed: no notes"
+   }
+  ]
+ }
+}
