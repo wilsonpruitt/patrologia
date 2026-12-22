@@ -1,0 +1,71 @@
+{
+ "_note": "Stint-scoped plate-read record, C14 stint 23 for 7770, 2026-12-22. MERGE INTO data/plate-reads.json under works.7770 (stint 24 writes its own file). Collated word by word at 300 dpi (column strips), 600 dpi at 586C lemma 'non esse non hominem' / 'sed non,', 591D lemma 'impossibile est,', 592D 'at unum' / 'essent. simul'; w3 (first printing) and w2 (second printing) opened at every site in question; every foot strip read full width. p297 above the 584C table was collated by stint 22 (7770-PLATE-READS-V.json). p302 below 593C (the 593C-D lemma 'Fiunt enim quemadmodum' and col. 594) is owed to stint 24.",
+ "7770": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf (first printing); PDF page = (column + 11)/2",
+  "second_witness": "raw/scans/pl064-w3/pl64-w3.pdf (first printing), (column + 13)/2 here (p298-p303 rendered; p299, p300, p301 opened at sites); raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing, reset), (column + 3)/2 here (p293-p298 rendered; p293, p294, p295, p296, p297 opened at sites)",
+  "reads": [
+   {
+    "page": "p297",
+    "from": "0584C",
+    "to": "0584D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "583 / 584",
+    "found": "right column below 584C: the 4-row table (Possibile esse. | Non possibile esse. / Contingens esse. | Non contingens esse. / Esse. | Non esse. / Necesse esse. | Non necesse esse.) = TEI cell for cell (w2 p293 the same); band D level with table row 2, TEI [0584D] between rows 2 and 3; 'Repetendum igitur' to 'ut esse non possit.' = TEI ('e\\identius', 'cont'ngentia' worn sorts); foot strip read: no notes"
+   },
+   {
+    "page": "p298",
+    "from": "0585A",
+    "to": "0586D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "585 / 586",
+    "found": "both columns = TEI except: 586B 'in his multae' (TEI 'bis': P179); 586C lemma 'sed non, esse' clear comma at 600 dpi (TEI semicolon: P180); 586C lemma 'non esse hominem, non esse non hominem' NO comma after the second non (600 dpi; w3 p299 and w2 p294 the same; 7771 has 'non, esse'): crux; 585A 'videbit' (all three copies), 585A 'Quod enim non esse potest', 586D 'impediente causam': as TEI; 586B lemma 'Nam si eorum' italic indented = TEI; foot strip: signature PATROL. LXIV. 19, no notes"
+   },
+   {
+    "page": "p299",
+    "from": "0587A",
+    "to": "0588D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "587 / 588",
+    "found": "both columns = TEI; 587A 'idem in significationibus, sit diversum' comma as TEI (crux); 587C 'in falsitate'; 588A 'Plures autem propositiones' (w3 p300, w2 p295 the same; crux); foot strip: no notes"
+   },
+   {
+    "page": "p300",
+    "from": "0589A",
+    "to": "0590D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "589 / 590",
+    "found": "both columns = TEI except 590B 'in-|quit' at a line end (TEI 'in quit': P181); 589A 'Non autem perfecte speculantibus ... Id enim praedicatur semper' stops as TEI; 590C 'non ea quae proponit, est albus homo' without non (w3 p301, w2 p296 the same): [cj:]; 590C 'si affirma-|to vera est' (w3 p301 the same; w2 p296 'sit affirma-|to'): [sic:]; 590C-D 'lignum, hoc est,' commas as TEI; foot strip: no notes"
+   },
+   {
+    "page": "p301",
+    "from": "0591A",
+    "to": "0592D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "591 / 592",
+    "found": "both columns = TEI except 591D 'in iis quae aliquid possibile esse pronuntiant' (TEI 'pronuntiat': P182) and 592D 'idem essent. simul' low point, lower case after, w2 p297 comma (TEI no mark: P183, worn-mark rule); 591B 'quantiscunque' as TEI (w2 p297 dittography 'modo et in caeteris eodem modo est. Quod si hoc' and lacks 'in quantiscunque ... idem': second-printing fault, crux); 591C lemma 'Quare si hoc modo' and 592A lemma 'Ratio autem est' italic indented = TEI; 592A lemma 'Si ergo illud impossibile est' clear at 600 dpi (w2 p297 the same; 7771 'impossibilius'; commentary 592D 'impossibilius'): crux; 592D 'at unum' clear at 600 dpi (w2 p297 the same): crux; foot strip: no notes"
+   },
+   {
+    "page": "p302",
+    "from": "0593A",
+    "to": "0593C",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "593 / 594",
+    "found": "left column 593A 'non secundum esse' to 593C 'expositione communicet.' = TEI; foot strip read full width: no notes; the rest of p302 (593C-D lemma 'Fiunt enim quemadmodum', col. 594) owed to stint 24"
+   }
+  ]
+ }
+}

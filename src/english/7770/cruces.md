@@ -348,6 +348,11 @@ is B is A"; *tu* "thou". First column = 7771's unless marked 7770.
   Stint 22 (0067–0070): **no *animus* and no *anima* site** (grep: zero; *inanimatum* 579B "inanimate", *animal* "animal" only).
   One *mens*: 582D 0070 ⟦s38⟧ *et Analyticorum mentem nobis apertissima luce vulgabit* "and it will publish to us the mind of the
   *Analytics* in a most open light" (the intention of a book, as 540C *Aristotelis animum* and 0015 ⟦s69⟧ *Aristotelis mentem*).
+  Stint 23 (0071–0073, 4 *animus* sites, all "mind"; no *anima*, no *mens*): 589B 0072 ⟦s49⟧ *In id enim intendendus est animus*
+  "For the mind must be directed to this"; 589C ⟦s51⟧ *Quare ad modum intendendus est animus* "Wherefore the mind must be directed
+  to the mode"; 589D ⟦s58⟧ *ut non intendere debeat animum auditor* "that the hearer ought not to direct his mind"; ⟦s59⟧ *illuc
+  animi dirigenda intentio est* "the intention of the mind must be directed there" (the hearer's attention: a "spirit" ruling would
+  not suit these four). *animal* 589A ⟦s45⟧ is not this term.
 - **Lemma differences from 7771's printing of the same lemma:** 398D *Primum oportet constituere quid sit nomen, et quid **sit**
   verbum, postea quid negatio* (7770) vs 7771 (296C) *… et quid verbum, postea quid **est** negatio*. Each translated as printed.
   405A (0004) *Sunt ergo ea quae sunt in voce earum quae sunt in anima passionum notae, et ea quae scribuntur eorum quae sunt in
@@ -896,6 +901,39 @@ is B is A"; *tu* "thou". First column = 7771's unless marked 7770.
   p295, = TEI); 7771's head has *MODORUM, POSSIBILIS*. English "ON ENUNCIATIONS OF THE MODES OF THE POSSIBLE, OF THE CONTINGENT, OF
   THE IMPOSSIBLE, AND OF THE NECESSARY." (the genitives depending on *modorum*; 7771's English "OF MODES, OF THE POSSIBLE, …").
   (0070 has no lemma; its only quotation is 582D ⟦s39⟧ the title *de Interpretatione*.)
+  **Stint 23 (0071–0073; every lemma read at the plate pp. 298, 301; 7771 = its 0025 ⟦p3⟧, ⟦p5⟧ and 0026's *Est igitur negatio*
+  lemma):**
+  **586B–C (0071 ⟦p7⟧, ONE italic indented paragraph, four sentences)** *ut ejus quae est, esse hominem negatio est, non esse
+  hominem**,** non esse non hominem.* (first printing ours p298 at 600 dpi, w3 p299; w2 p294 also without the comma after the first
+  *hominem*) vs 7771 (0025 ⟦p3⟧⟦s1⟧–⟦s5⟧) *esse hominem**,** negatio est, non esse hominem, **non, esse** non hominem*: 7770 has NO
+  comma after the second *non*. As printed the Latin still construes in the contrastive sense (*A, non B*: "not to be a man, not to be
+  a not-man"), which is what the argument and the next sentence's *sed non, esse non album hominem* require, so no marker; the
+  English sets "the negation is not to be a man, not, to be a not-man" (the comma is our English punctuation for the construal, as
+  7771's English has it), and a reader of the Latin should know the plate lacks it. *sed non, esse* (comma, = 7771; TEI semicolon:
+  P180); *lignum erit verum dicere**,** esse non album hominem* (7771 no comma); *nihil enim differt …* run on in ⟦s4⟧ (7771 a
+  separate ⟦s5⟧). 7771 continues the same lemma with *Quare si hoc modo …* (its ⟦s6⟧); 7770 sets that as its own lemma at 591C.
+  **Boethius's quotations of this lemma inside 0072 (roman):** ⟦s69⟧ *quaecunque secundum esse **vel** non esse disponuntur* (lemma
+  *et*); ⟦s72⟧ *verum dicere esse non album hominem* (no comma, = 7771); ⟦s87⟧ *Quod si hoc modo et in **quantiscunque** esse non
+  additur, idem faciet quod pro esse dicitur* (lemma *quibuscunque … id quod*), rendered "in however many things"; ⟦s87⟧–⟦s88⟧ the
+  negation clause in the order *non ea … negatio est. Sed ea …*. And of the 580A lemma: ⟦s64⟧ *His vero determinatis perspiciendum
+  est, quemadmodum se habent **negationes et affirmationes** ad invicem, … possibili esse et non possibili esse, **contingere et non
+  contingere**, de impossibili et necessario* (lemma *affirmationes et negationes*; *de contingenti et non contingenti*), ⟦s66⟧ a
+  paraphrase with *inquit*.
+  **591C–D (0073 ⟦p1⟧, ONE italic indented paragraph, three sentences)** *… non possibile est esse. Videtur autem idem posse **et**
+  esse et non esse. Omne enim quod est possibile dividi, vel ambulare, et non ambulare, et non dividi, possibile est.* vs 7771 (0025
+  ⟦p3⟧⟦s6⟧, the tail of one long sentence) *… non possibile est esse; videtur autem idem posse esse et non esse, omne enim … dividi
+  vel ambulare, et non ambulare et non dividi possibile est.* 7770 adds *et* before *esse* ("seems to be able both to be and not to
+  be").
+  **592A–B (0073 ⟦p3⟧, ONE italic indented paragraph, nine sentences)** *Ratio autem est**,** quoniam …; Quare inerit ipsi etiam
+  negatio**,** potest igitur …, quod est ambulabile, et non videri …; … negatio est**,** possibile est non esse; … **Si ergo illud
+  impossibile est**, hoc erit magis eligendum. Est igitur negatio … Eadem quoque ratio … Et in aliis quoque simili modo, ut in
+  necessario et impossibili.* vs 7771 (0025 ⟦p5⟧ and 0026's lemma *Est igitur negatio …*, two lemmata with commentary between):
+  *Ratio autem est quoniam*; semicolon after *negatio*; ***impossibilius***; and 7771's second lemma ends at *non contingens esse*,
+  WITHOUT *Et in aliis quoque simili modo, ut in necessario et impossibili*. ⚑ *impossibile* is clear on the first printing (ours p301
+  at 600 dpi) and on w2 p297; Boethius's own commentary quotes and discusses the comparative (0073 ⟦p4⟧⟦s12⟧ *Si ergo, inquit,
+  illud impossibilius est*; ⟦s18⟧; ⟦s19⟧ *Non autem dixit ita impossibilius est*). Translated as printed ("If therefore that is
+  impossible"), crux only; see the stint 23 section (question for the orchestrator). Boethius's quotation at 593B ⟦s20⟧ *Est ergo
+  negatio ejus quae est possibile esse, ea quae est, non possibile esse* (lemma *igitur*).
 
 ## §1. CONVENTIONS
 
@@ -1228,6 +1266,19 @@ is B is A"; *tu* "thou". First column = 7771's unless marked 7770.
   this differs from 569D/570A (clear comma + capital, TEI stop kept, ruled) because there the stop was the construing reading and
   here the comma is; if the 569D ruling is meant to cover every comma + capital, P178 is withdrawn and the English gets a stop ("is in.
   What a contradiction follows is not true …").
+- **P179** (stint 23) 586B (0071 ⟦p6⟧⟦s32⟧) *Sunt enim, ut ipse Aristoteles ait, in bis multae dubitationes* → *in his*: the plate
+  prints *his* clearly (ours p298; w3 p299 and w2 p294 the same). Digitization fault. English "in these".
+- **P180** (stint 23) 586C (0071 ⟦p7⟧⟦s2⟧, the lemma) *non esse album hominem, sed non; esse non album hominem* → *sed non, esse*:
+  the plate sets a clear comma (ours p298 at 600 dpi; w3 p299 and w2 p294 the same; 7771's lemma *sed non, esse*). Digitization fault.
+  English "but not, to be a not-white man".
+- **P181** (stint 23) 590B (0072 ⟦s68⟧) *Habent enim, in quit, aliquas dubitationes* → *inquit*: the plate divides *in-|quit* at a
+  line end (ours p300; w3 p301 and w2 p296 the same). The TEI kept the line-break division as two words. English "he says".
+- **P182** (stint 23) 591D (0073 ⟦p2⟧⟦s1⟧) *in iis quae aliquid possibile esse pronuntiat* → *pronuntiant*: the plate prints
+  *pronuntiant* (ours p301; w2 p297 the same). Digitization fault. English "in those which pronounce".
+- **P183** (stint 23) 592D (0073 ⟦p4⟧⟦s13⟧) *ut et dictio et negatio idem essent simul de eodem praedicatae* → *idem essent, simul*:
+  the first printing (ours p301 at 600 dpi) sets a low point after *essent* with lower case *simul* after it, and w2 p297 prints a comma;
+  under the extended worn-mark rule (C13) the point is a worn comma. The TEI has no mark. English as with the comma ("would be the
+  same and agree with each other", *simul de eodem praedicatae* set off as "predicated at once of the same").
 
 ## Stint 1 (chunks 0000–0002; 393A–398D; 2,298 Latin words)
 
@@ -3767,3 +3818,47 @@ Plates read in full, every word collated and every foot strip read across the fu
 - **New markers:** two `[cj:]` (582B *positam*, 582C *ponatur non, praedicatum*). No `[sic:]`, no `[d:]`. One pending patch (P178).
 - **For the blind read:** 0070 ⟦s32⟧ and ⟦s36⟧ cj; 0068 ⟦p1⟧⟦s2⟧ (the P178 comma) and ⟦p3⟧ *semper non verum*; 0069 ⟦p1⟧ *in his aliquid* placement; 0070 ⟦s21⟧–⟦s22⟧ order; ⟦s23⟧ *scit*; ⟦s67⟧ *possibilem*; ⟦s72⟧ no stop; ⟦s79⟧–⟦s81⟧ (the consequences of the negatives).
 - **Owed to stint 23:** p297 below 584C: the table (*Possibile esse. | Non possibile esse.* …, 584C–D) and *Repetendum igitur …*, chunk 0071, with p297's lower right column. The p297 entry here runs to 584C only; p297's foot strip has been read (no notes).
+
+## Stint 23 (chunks 0071–0073; 584C–593C; 3,979 Latin words)
+
+Plates read in full, every word collated and every foot strip read across the full width: ours p297 below 584C (the table and 584C–D; stint 22 read p297 to 584C) through p298–p301 and p302's left column to 593C *communicet.*. Second witnesses opened at every site in question: w3 (first printing) p299–p301 and w2 (second printing) p293–p297. At 600 dpi: 586C lemma *non esse non hominem* and *sed non,*; 591D lemma *impossibile est,*; 592D *at unum* and *essent. simul*. **No foot-of-page note on any page, 297–302, on any layer.** No Greek. Record: `data/briefs/7770-PLATE-READS-W.json`.
+
+- **Table (0071 ⟦p1⟧–⟦p5⟧, 584C–D):** the plate (ours p297; w2 p293 the same) prints one table of four rows and two columns, centred in the right column below *Disponantur enim in ordinem omnes hoc modo:*: *Possibile esse. | Non possibile esse.* / *Contingens esse. | Non contingens esse.* / *Esse. | Non esse.* / *Necesse esse. | Non necesse esse.* Every cell = TEI, polarity included (each left cell affirmative, each right cell the same mode with *non* at the mode). English one paragraph per printed row, cells ` | ` (0051 setting): "Possible to be. | Not possible to be." etc. The band D stands level with row 2; the TEI's anchor-only ⟦p3⟧ [0584D] between rows 2 and 3 is kept as the Latin has it (band letters are positional guides: no patch).
+- **`[cj:]` 590C (0072 ⟦s71⟧)** *et rursus ejus quae proponit, est albus homo, illa negatio est quae dicit, non est albus homo, non ea quae proponit, **est albus homo**, hoc ipsum autem quoniam ejus quae dicit, est homo albus, negatio est, quae dicit, non est albus homo, non ea quae proponit, est non albus homo, sic demonstrat.* All three copies print the second *est albus homo* without *non* (ours p300, w3 p301, w2 p296). As printed, the rejected candidate negation is the affirmation itself, which no one proposes as its own negation; the argument (the lemma 586C *sed non, esse non album hominem*, the restatement in the same sentence *non ea quae proponit, est non albus homo*, and ⟦s76⟧–⟦s83⟧) names the infinite affirmation *est non albus homo* as the rejected member. A member given a proposition with different truth conditions; dropped negative (polarity by effect, 533B class). Form: `[cj: *est albus homo*; read *est non albus homo*, "is not-white man"]`. The English keeps the printed words ("is white man").
+- **`[sic:]` 590C (0072 ⟦s73⟧)** *si **affirmato** vera est, falsam esse negationem*: ours p300 *affirma-|to*, w3 p301 the same, w2 p296 *sit affirma-|to* (worse). *affirmato* does not construe (*vera* wants its noun; the restatement in the same sentence has *falsa affirmatio*). No printing construes, the plate read on all three copies: `[sic: *affirmato*]` after "the affirmation". (A hyphenation where *affirma-|tio* lost its *i* is the likeliest history; the type is Migne's in both settings.)
+- **Pending patches P179–P183 (§2):** P179 586B *in bis*→*in his*; P180 586C lemma *sed non;*→*sed non,*; P181 590B *in quit*→*inquit*; P182 591D *pronuntiat*→*pronuntiant*; P183 592D *essent simul*→*essent, simul* (worn-mark rule). All digitization or worn-mark; the English follows the plate.
+- **Cruces (no marker):**
+  - 592A lemma (0073 ⟦p3⟧⟦s6⟧) *Si ergo illud **impossibile** est, hoc erit magis eligendum*: clear on ours p301 (600 dpi) and w2 p297. 7771's lemma (0025 ⟦p5⟧⟦s6⟧) has *impossibilius*, and Boethius's own commentary quotes it as *impossibilius* (0073 ⟦p4⟧⟦s12⟧ *Si ergo, inquit, illud impossibilius est*), argues from the comparative (⟦s15⟧–⟦s18⟧ *minus … impossibile*, *impossibilius*) and names the word (⟦s19⟧ *Non autem dixit ita impossibilius est, tanquam si alterum impossibile sit*). Not a polarity reversal and the positive construes, so under this run's limits it is a crux, rendered as printed: "If therefore that is impossible". ⚑ **Question for the orchestrator:** C13's blind-read ruling gave a `[cj:]` where Boethius's adjacent paraphrase is the witness to his own lemma (0018 *maximae*→*maxime*, "class-3 logic in reverse"). Here the commentary does more than paraphrase: it quotes the lemma and comments on the very word. If that precedent governs, the form would be `[cj: *impossibile*; read *impossibilius*, "more impossible"]` in 0073 ⟦p3⟧⟦s6⟧ (one bracket; English otherwise unchanged).
+  - 586C lemma *non esse hominem, non esse non hominem* without 7771's comma after the second *non* (all three copies): construes in the contrastive sense; the English comma ("not, to be a not-man") is ours. See §0 Stint 23. Named for the blind read.
+  - 585A (0071 ⟦p6⟧⟦s7⟧) *non **videbit** vere dici*: all three copies (= TEI). ⟦s8⟧ has *videbitur*. *videbit* construes with an indefinite subject ("one will not see it truly said"), so rendered so.
+  - 585A (⟦s8⟧) *Quod enim non esse potest, non videbitur vere dici, quoniam illud non necesse est esse, sed potius, quoniam illud necesse est non esse*: plate = TEI. As printed, of "what is able not to be" it denies that it is "not necessary to be" and asserts "necessary not to be", which fits *non potest esse* ("what cannot be"; compare ⟦s14⟧, ⟦s20⟧) rather than *non esse potest*. The order of *non* is the subject matter here, but the passage (⟦s6⟧–⟦s8⟧) is compressed and the intended member is not certain, so no marker: rendered literally ("what is able not to be"), for the blind read.
+  - 585A (⟦s10⟧) *nec rursus quod non est necesse, id non potest fieri*: rendered "nor again is it that what is not necessary, that cannot come about" (the *nec* negates the whole clause; the resumptive *id* kept).
+  - 586D (0072 ⟦s2⟧) *nullo extrinsecus impediente **causam***: accusative as printed (all copies); rendered "with nothing from outside impeding the cause".
+  - 587A (⟦s4⟧) *cum possibile atque contingens idem in significationibus**,** sit diversum esse in enuntiationibus videatur*: the comma precedes *sit* on the plate (= TEI), leaving *sit … videatur* doubled. Construes only if *sit* is taken with the *cum* clause; English "although the possible and the contingent are the same in significations, it seems to be different in enunciations".
+  - 587B (⟦s17⟧) the Stoic division ends *Rursus non necessariarum aliae possibiles* with no second member (= plate): rendered as printed.
+  - 587C (⟦s20⟧) *ex veritate in **falsitate*** (ablative; ⟦s21⟧ *in falsitatem*): as printed, "from truth into falsity".
+  - 588A (⟦s28⟧) ***Plures** autem propositiones vel contingentes eas esse dicimus*: all three copies. A word that construes ("several"), though *Possibiles* would pair with *vel contingentes*; crux only, rendered "But we say that those are several propositions, or contingent ones". For the blind read.
+  - 589A (⟦s41⟧–⟦s43⟧) *Non autem perfecte speculantibus idem semper videri debet subjectum, quod primo loco reperiri dicitur. Id enim praedicatur semper, quod secundo loco praedicatur. In quibusdam enim verum est.* (= plate). The *non* is read with *perfecte* ("to those who do not speculate perfectly"), the naive view that ⟦s43⟧ grants "in some" and ⟦s44⟧ corrects; taken with *debet*, ⟦s42⟧ would contradict it. Named for the blind read (polarity-adjacent).
+  - 589D (⟦s56⟧) *Quare quaecunque propositiones quemlibet illum in se retineant modum.* a stop before *Dubitandum* (= plate): fragment kept as two sentences. *quin non ad id quod ponit esse* rendered "that the negation is justly applied not to that which posits to be".
+  - 590C–D (⟦s74⟧, ⟦s76⟧) *quoniam lignum**,** hoc est**,** albus homo* (commas printed): *hoc* read as the demonstrative of *lignum* and *est* the copula ("that the wood, this one, is a white man"), as 591A ⟦s82⟧ prints it without commas (*quoniam lignum hoc est non albus homo*).
+  - 591B (⟦s87⟧) *in **quantiscunque*** (lemma *quibuscunque*): first printing = TEI. ⚑ w2 p297 has a dittography here (*… eodem modo est Quod si hoc | modo et in caeteris eodem modo est. Quod si hoc | faciet …*) and lacks *in quantiscunque esse non additur, idem*: a second-printing fault, no bearing on the base text.
+  - 591C (⟦s93⟧) a fragment ending at a stop (= plate), kept.
+  - 591D (0073 ⟦p2⟧⟦s1⟧) *in iis quae … pronuntiant* (P182).
+  - 592D (0073 ⟦p4⟧⟦s13⟧) ***at** unum et idem dicere*: clear *at* at 600 dpi (ours p301; w2 p297 the same), where the pairing with the following *aut non secundum esse* (and ⟦s10⟧ *aut idem ipsum … aut non*) wants *aut*. A word that construes, however strained ("but to say …"): crux only, rendered "but". For the blind read.
+  - 0072 ⟦s19⟧ *Novit autem Aristoteles id possibile quod non necessarium esse potest* rendered "which can be not necessary" (the *non* with *necessarium*, not with *potest*).
+  - 0072 ⟦s67⟧ and 0073 ⟦p4⟧⟦s9⟧: verbless fragments ending at printed stops, kept.
+- **Worn and stray marks (TEI kept):** 584D *e\identius* (worn v), *cont'ngentia* (worn i); 586B *Theophrastus* and *procedamus* stray raised marks; 586C lemma *aut negatio. lignum* (low point, lower case after: worn comma, = TEI comma; 590C ⟦s72⟧ prints the comma); 592C *non ambulare; et* (comma with a stray mark, = TEI comma).
+- **Lemma differences:** logged in §0 under "Stint 23" (586B–C, 591C–D, 592A–B; Boethius's quotations in 0072 and 0073).
+- **Terms (glossary rows added):** *essentia* "essence" (585A, 0071 ⟦s8⟧, ⟦s13⟧, ⟦s21⟧; Boethius's noun for *esse* beside *possibilitas* "possibility", *contingentia* "contingency", *necessitas* "necessity"); *subsistentia* "subsistence", *subsistendi qualitas* "quality of subsisting" (587D–588A); *commentatio* "commentary" (589D ⟦s63⟧ *commentationis virtus* "the virtue of a commentary"); *ambulabilis / visibilis* "walkable / visible" (lemma, 7771's English); *complecti* (of propositions) "to be complexed", *complexio* "complexion" (house usage from 0067; 7771's English "combined"); *speculari* "to regard / to speculate" (⟦s36⟧ "we regard", ⟦s41⟧ "who speculate"); *interclusum* "shut off"; *conversio* "conversion"; *confinis* "borders on". Modal formulas as 0070: *possibile esse* "possible to be", *non possibile esse* "not possible to be", *possibile non esse* "possible not to be", *contingens esse* "contingent to be", *contingere esse* "to be contingent to be", *necesse esse* "necessary to be", *posse esse / non posse esse / posse non esse* "to be able to be / not to be able to be / to be able not to be"; *potest non* "is able not to" (never "cannot"); *possibile est* "it is possible" where it is a mode (⟦s29⟧, ⟦s34⟧) and "the possible is" where the mode is the subject (⟦s32⟧, ⟦s38⟧–⟦s39⟧, Boethius's own gloss *tanquam si diceremus possibilitas est*). Cited single words in quotation marks ("well", "is speaking", "every", "none", "not every", "to be" as the place of the negation); whole example propositions unquoted ("is white man", "is not white man", "is not-white man", the hyphen marking the infinite name as house). *intelligentia* "intelligence" (593C, ruled). *colligimus* 589A ⟦s44⟧ "we infer" (it concludes: ruled sense).
+- **Running lists:**
+  - *placitum*: none (list closed at 39).
+  - *animus*: 4 sites, all "mind" (589B ⟦s49⟧, 589C ⟦s51⟧, 589D ⟦s58⟧, ⟦s59⟧ *animi intentio*); logged in §0. *anima*: none. *mens*: none.
+  - *non omnino*: 2 sites, both "not altogether": 584D 0071 ⟦s5⟧ *quod enim non est, non omnino interclusum est ut esse non possit* "what is not is not altogether shut off so that it cannot be"; 585B ⟦s11⟧ *quod non est necesse esse, non omnino interclusum est ut esse non possit* (same form). Sense: not completely precluded (not "not at all", which would assert the opposite strength). *omnino* elsewhere: 590D 0072 ⟦s79⟧ *Quod enim omnino non est homo* "what is not a man at all".
+  - Greek: none.
+- **Anchors:** every ⟦p⟧, ⟦s⟧ and column anchor in 0071–0073 (60, 116, 53 tokens) is identical in sequence to the Latin; checked by script.
+- **Negations:** every *non/nec/neque/nihil/nullus/minime/nunquam/ne* counted per sentence by script against the English; the counts agree everywhere except 0071 ⟦p6⟧⟦s13⟧ (*neque … vel … nec* → "neither … nor … nor") and ⟦s32⟧ (*ne* → "lest"). Sites read closely against the argument and the tables: 0071 ⟦s4⟧–⟦s15⟧ (each consequence checked against the 584C table and the affirmative order: not to be follows not possible; not possible does not follow not to be or not necessary; not to be and not possible do not follow not necessary), ⟦s18⟧–⟦s29⟧ (Theophrastus's ordering: *non necesse esse* with the possible, *non possibile esse* with the necessary), the lemma's *non esse non hominem*; 0072 ⟦s6⟧–⟦s10⟧, ⟦s19⟧, ⟦s41⟧, ⟦s48⟧–⟦s59⟧ (*non si loquatur*, *quin non ad id*, *ut non intendere*), ⟦s61⟧ (*possibile non esse* vs *non possibile esse*, the placement kept), ⟦s70⟧–⟦s89⟧ (cj ⟦s71⟧); 0073 ⟦p1⟧, ⟦p2⟧⟦s1⟧–⟦s5⟧, ⟦p3⟧⟦s4⟧, ⟦s7⟧, ⟦p4⟧⟦s2⟧, ⟦s5⟧–⟦s11⟧, ⟦s16⟧ *ut … non fiant* "do not come about", ⟦s18⟧, ⟦s20⟧ *non ad esse verbum, sed ad modum*.
+- **New markers:** one `[cj:]` (590C *est albus homo*), one `[sic:]` (590C *affirmato*). No `[d:]`. Five pending patches (P179–P183).
+- **For the blind read:** 0072 ⟦s71⟧ cj; ⟦s73⟧ sic; 0073 ⟦p3⟧⟦s6⟧ *impossibile* (question above); 0071 ⟦p7⟧⟦s1⟧ *non esse non hominem*; 0071 ⟦s7⟧–⟦s8⟧ (*videbit*; *non esse potest*); ⟦s10⟧; ⟦s14⟧–⟦s15⟧ (subject/object of *sequitur* with infinitives); ⟦s26⟧; 0072 ⟦s4⟧, ⟦s28⟧ *Plures*, ⟦s41⟧–⟦s43⟧, ⟦s74⟧/⟦s76⟧ *lignum, hoc est,*; 0073 ⟦s13⟧ *at*.
+- **Owed to stint 24:** p302 below 593C: the lemma *Fiunt enim quemadmodum in illis esse et non esse appositiones* (593C–D) and col. 594 (right column), chunk 0074. The p302 entry here covers 593A–593C only; p302's foot strip has been read (no notes).
+
+- **Orchestrator ruling 2026-12-22, 592A lemma (0073 ⟦p3⟧⟦s6⟧):** `[cj: *impossibile*; read *impossibilius*]` ADDED. The commentary quotes the lemma as *impossibilius* (⟦p4⟧⟦s12⟧) and comments on that very word (⟦s19⟧), and 7771 agrees: the commentary is the witness to its own lemma (C13 B5, 0018 *maximae*→*maxime*). The English keeps the printed "impossible".
