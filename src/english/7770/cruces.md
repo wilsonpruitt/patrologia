@@ -335,6 +335,9 @@ is B is A"; *tu* "thou". First column = 7771's unless marked 7770.
   not this term.)
   Stint 16 (0050–0051, 1 *animus* site, "mind"; no *anima*, no *mens*): 530B 0050 ⟦s70⟧ *et quantum valet animum lector intendat*
   "and let the reader direct his mind as far as he is able" (the same phrase as 524C).
+  Stint 17 (0052–0053, 1 *animus* site, "mind"; no *anima*, no *mens*): 540C 0053 ⟦p2⟧⟦s8⟧ *Alii vero qui Aristotelis animum
+  penitus inspexerint* "But others, who have looked deeply into the mind of Aristotle" (the intention of the author, as 0015
+  ⟦s69⟧ *Aristotelis mentem*: a "spirit" ruling would want care here). 539A 0052 ⟦s94⟧ *animadvertit* is the verb, not this term.
 - **Lemma differences from 7771's printing of the same lemma:** 398D *Primum oportet constituere quid sit nomen, et quid **sit**
   verbum, postea quid negatio* (7770) vs 7771 (296C) *… et quid verbum, postea quid **est** negatio*. Each translated as printed.
   405A (0004) *Sunt ergo ea quae sunt in voce earum quae sunt in anima passionum notae, et ea quae scribuntur eorum quae sunt in
@@ -710,6 +713,23 @@ is B is A"; *tu* "thou". First column = 7771's unless marked 7770.
   idcirco quatuor istae erunt, quarum quidem duae ad affirmationem sese habent secundum consequentiam, ut privationes, duae vero
   minime* (adds *idcirco*; *istae erunt*; *quidem duae* order; no *et negationem*; present *habent* for *habebunt*). Each rendered as
   printed.
+  **Stint 17 (0052–0053; the 540A lemma read at the plate p275 on ours, w3 p276, w2 p271; 7771 = its 0017 ⟦p1⟧⟦s13⟧–⟦s16⟧):**
+  **540A (0053 ⟦p1⟧, ONE italic indented paragraph, three sentences)** *Similiter autem se habent* (TEI *nabent*: P171)*, et si
+  universalis nominis sit affirmatio, ut omnis est homo justus. Negatio, non omnis est homo justus, omnis est homo non justus, non
+  omnis est homo non justus. Sed non similiter angulares contingit veras esse, contingit autem aliquando.* vs 7771 *Similiter autem
+  se habent**;** et si … ut omnis est homo justus**, negatio**, non omnis est homo justus**. Omnis** est homo non justus, non omnis est
+  homo non justus. Sed non similiter angulares contingit veras esse**. Contingit** autem aliquando.* 7770: a comma after *habent*; a
+  STOP after the first example, so *Negatio* opens a sentence that runs on through all three remaining examples; *contingit autem
+  aliquando* in the same sentence. Words identical. (w2, the second printing, sets *Negatio non* without the comma: press variant;
+  base = the first printing's comma.) English per 7770, 7771's words otherwise kept ("But they hold themselves similarly, and if
+  …"). Boethius's quotations inside 0053: ⟦p2⟧⟦s2⟧ *Similiter autem se habent et si universalis nominis affirmatio sit* (no comma;
+  *affirmatio sit* order): rendered "Similarly however they hold themselves and if the affirmation be of a universal name"; ⟦s9⟧ *sed
+  non similiter angulares contingit esse veras, contingit autem aliquando* (*esse veras* order). Of the 524D–525A lemma (0049) inside
+  0052: ⟦s62⟧ *Quatuor istae erunt* (lemma *quatuor erunt istae*); ⟦s90⟧ *Quarum duae quidem ad affirmationem et negationem sese
+  habebunt secundum consequentiam, ut privationes, duae vero minime* = lemma ⟦s4⟧ word for word; ⟦s92⟧ *Quare quatuor istae erunt*;
+  ⟦s93⟧ *ad affirmationem et negationem sic se habebunt secundum consequentiam* (*sic se* for *sese*, word order); ⟦s98⟧ *ita sese
+  habent ad affirmationem et negationem, ut privationes, duae vero minime* (Alexander's reading, present *habent*); ⟦s99⟧ *Haec
+  igitur, quemadmodum in resolutoriis dictum est, sic sunt disposita* = lemma ⟦s13⟧. Each rendered as printed.
 
 ## §1. CONVENTIONS
 
@@ -994,6 +1014,15 @@ is B is A"; *tu* "thou". First column = 7771's unless marked 7770.
   a stop after *Affirmatio*, as after every other label of the table (ours p271 at 600 dpi; w2 p267 the same). Digitization
   punctuation; the colon also merged the first two cells into one TEI sentence (⟦s1⟧), which stands (⟦s⟧ numbering unaffected).
   English "Affirmation. | Man is just."
+- **P169** (stint 17) 536B (0052 ⟦p1⟧⟦s63⟧) *sic se habebunt ad affirmationem et negationum secundum consequentiam* → *negationem*:
+  the plate is clear *negationem* (ours p273 at 300 dpi; the same phrase *ad affirmationem et negationem* throughout the page).
+  Digitization fault. English "to the affirmation and negation".
+- **P170** (stint 17) 538D (0052 ⟦p1⟧⟦s92⟧) *id est duarum simplicium et duarum infinitorum* → *infinitarum*: the plate sets
+  *infini-|tarum* across the line break (ours p274 at 600 dpi, w3 p275 at 600 dpi: the *a* is clear on both, the *t* inked).
+  Digitization fault. English "the two infinite".
+- **P171** (stint 17) 540A (0053 ⟦p1⟧⟦s1⟧, lemma) *Similiter autem se nabent* → *habent*: the first printing sets a broken sort (ours
+  p275 *naoent*, w3 p276 *naeent*), a non-word in both copies; w2 p271 clearly *habent*. E11 toward the construing printing (P152
+  class). English "they hold themselves".
 
 ## Stint 1 (chunks 0000–0002; 393A–398D; 2,298 Latin words)
 
@@ -2910,3 +2939,139 @@ printing second copy w3 (`pl64-w3.pdf`, (column + 13)/2: p270, p271, p272 opened
   *exponent*; ⟦s91⟧ *injustitia … privat*; 0051 row 2 cj ×2.
 - **Owed to stint 17:** p271 below the 531B table (531C–D, 532C–D: chunk 0052 onward), with its foot strip (read here: no notes) to be
   recorded in its own full read.
+
+## Stint 17 (chunks 0052–0053; 531C–542A + the 541/542 table; 4,052 Latin words)
+
+Stint 17 (C14, Opus, 2026-12-22). Pages collated word by word at the plate (300 dpi column strips; the 541/542 table and 538D at 600
+dpi), first printing second copy w3 (`pl64-w3.pdf`, (column + 13)/2: p272–p276 opened) and second printing w2
+(`patrologiaecurs12unkngoog.pdf`, (column + 3)/2: p267, p268, p269, p271 opened) at every site in question, every foot strip read full
+width: **p271 below the 531B table (531C–D, 532C–D; the debt from stint 16), p272 (533/534), p273 (535/536), p274 (537/538), p275
+(539/540), p276 (541A and 542A above the table, and the table)**. Corners read on each (ours 531/532 … 541/542; w3 p272–p276 = 531/532 …
+539/540; w2 p267 = 531/532, p268 = 533/534, p269 = 535/536, p271 = 539/540). **Foot notes: none,
+any layer, pp. 271–276** (checked zero). Text = TEI except P169, P170, P171 (§2). Plate reads in `data/briefs/7770-PLATE-READS-Q.json`.
+
+- **The 541/542 table (0053 ⟦p3⟧–⟦p16⟧; the descent 542A→541B is the plate's reading order at a full-width element, as stint 1
+  found).** Set full width under 541A/542A in two blocks. Block 1: three rows label | proposition (*Affirmatio simplex. | Homo justus
+  est.* …), then the head *Indefinitae.* centred, then three rows proposition | label (*Homo justus non est. | Negatio simplex* …).
+  Block 2 the same with *Definitae* (no stop) centred between its halves. At 600 dpi all 24 cells and both heads = TEI, cell for cell,
+  including the bare *Negatio simplex* (no stop) and the bare *Definitae*. ⚑ The only difference is PLACEMENT: the TEI sets both heads
+  first, as ⟦p3⟧ and ⟦p4⟧, before the twelve rows; the plate centres each between the third and fourth row of its own block. Moving
+  them would renumber the chunk's ⟦p⟧ stamps (the P26 proviso forbids a re-stamp), so no patch: recorded here, the English mirrors
+  the chunk's order. English: one paragraph per printed row, cells ` | ` (§1 conv. 4, as 0047 and 0051); heads "Indefinites." /
+  "Definites" (italic as the chunk sets them). The table agrees with the text that announces it (0053 ⟦s13⟧–⟦s20⟧) at every cell.
+- **`[cj:]` 533B (0052 ⟦s26⟧, polarity, an affirmation printed as a negation):** *Affirmatio enim privatoria quae dicit, est injustus
+  homo, consentit infinitae affirmationi, quae dicit non est justus homo.* On ours p272, w3 p273 and w2 p268 alike, so it is Migne's.
+  The member named "the infinite AFFIRMATION" is given as *non est justus homo*, the simple NEGATION, which reverses its quality: the
+  printed *non* stands before *est* where the infinite affirmation has it after (*est non justus homo*, the form at ⟦s5⟧, ⟦s6⟧, ⟦s32⟧,
+  ⟦s95⟧ and the 531B table). And the clause as printed contradicts the sentence's own *idem enim significant utraeque privatoria
+  affirmatio et infinita affirmatio*, and ⟦s96⟧–⟦s97⟧, where the simple negation *plurimum dissidet* from the privative. Polarity by
+  effect (C13/C14 rulings). English: "man is not just [cj: *non est justus homo*; read *est non justus homo*, "man is not-just"]".
+  No patch.
+- **`[cj:]` 534A (0052 ⟦s36⟧, polarity, a lost privative *in-*, the 530C class):** *quoniam affirmatio simplex quae dicit est justus
+  homo, non sequitur privatoriam negationem quae est, non est justus homo*. On ours p272, w3 p273 and w2 p268. The member named "the
+  privative negation" is given as the SIMPLE negation, which is not a privative at all (530C ruling); the same sentence names the
+  privative negation correctly a line above (*privatoria negatio quae est, non est injustus homo*), and the point "as we have shown
+  above" (⟦s9⟧–⟦s14⟧) is about *non est injustus homo*. English: "man is not just [cj: *non est justus homo*; read *non est injustus
+  homo*, "man is not unjust"]". No patch.
+- **`[cj:]` 536D (0052 ⟦s69⟧, polarity, *finita* for *infinita*, the 522A class):** *neque enim sequebatur negationem infinitam simplex
+  affirmatio, aut simplicem negationem finita affirmatio*. On ours p273 and w3 p274 (w2 p269 clips the right margin at the site). The
+  sentence restates the two that do NOT follow: the simple affirmation (to the infinite negation) and the INFINITE affirmation (to the
+  simple negation), as ⟦s60⟧ *aut infinita affirmativa simplicem negativam sequitur*, ⟦s64⟧, ⟦s93⟧. As printed the second member is
+  the finite (= simple) affirmation, which the work never says of the simple negation; the prefix loss reverses the member. English:
+  "or the finite [cj: *finita*; read *infinita*, "the infinite"] affirmation the simple negation". (Contrast ⟦s35⟧ and ⟦s76⟧, where
+  *finita affirmatio* is right: there it IS the simple affirmation, *est justus homo*.) No patch.
+- **531D (0052 ⟦s4⟧) *duae negationes, una privatoria quae est non est injustus homo, et altera infinita quae est non est injustus
+  homo*: CRUX ONLY, and a QUESTION for the orchestrator.** All three copies (ours p271, w3 p272, w2 p267) give the INFINITE negation
+  the privative's proposition, word for word; the 531B table sets *Non est non justus homo* in the Infinitae row, and the parallel
+  ⟦s5⟧ gives the infinite affirmation correctly (*est non justus homo*). This is a misnaming, not a reversal: *injustus* and *non
+  justus* are both negative of *justus*, and Boethius holds that the privative and the infinite *idem significant* (⟦s26⟧). Under the
+  C14 limits (polarity by effect; a merely odd reading crux only) I have NOT fired it: the English carries the print, "and the other
+  infinite which is man is not unjust". If the orchestrator holds that a member naming the wrong one of two propositions the
+  description itself distinguishes is a `[cj:]` (the 530C logic, where the misnamed member was "not a privative at all"), the bracket
+  is `[cj: *non est injustus homo*; read *non est non justus homo*, "man is not not-just"]` on the second occurrence.
+- **532A–B (0052 ⟦s7⟧) *et in veritate simplicem affirmationem privatoriam negatio sequitur*:** = plate (ours p271, w3, w2).
+  *privatoriam* agrees with *affirmationem*, so the Latin says "negation follows the simple privative affirmation"; the sense (⟦s8⟧
+  *Sequitur ergo affirmationem simplicem privatoria negatio*) wants *privatoria negatio*. A case slip in a word that construes (C14
+  limit): rendered as printed, "the negation follows the simple privative affirmation", crux only. **For the blind read.**
+- **534B (0052 ⟦s37⟧) *sequitur indefinita affirmatio*:** = plate (ours p272, w3 p273): *indefinita* for *infinita* (cf. 521C, stint
+  15, *infinitae* for the indefinites). Not a reversal (both privative-prefixed); rendered "indefinite", crux only.
+- **534B–C (0052 ⟦s39⟧) *Dico enim affirmationem simplicem … sequi infinitam negationem*:** a double accusative with an infinitive;
+  either can be the subject. The English takes *infinitam negationem* as the subject ("the infinite negation … follows the simple
+  affirmation"), as the sentence's own *sicut eamdem quoque simplicem affirmationem sequebatur privatoria negatio* and ⟦s40⟧ *simplicem
+  affirmationem sequitur infinita negatio* fix it. Same reading at ⟦s52⟧ *affirmationem infinitam sequi simplicem negationem* ("the
+  simple negation follows the infinite affirmation", ⟦s49⟧).
+- **535B (0052 ⟦s52⟧) *sicut affirmatio quoque privatoria sequebatur*:** = plate. Nominative: as printed the privative affirmation is
+  the one that "used to follow", which the next sentence denies (⟦s53⟧ *sicut eam nec privatoria affirmatio sequebatur*); the sense
+  wants the accusative (*affirmationem … privatoriam*, the simple negation following it, as ⟦s49⟧). A case slip that construes:
+  rendered as printed, "as the privative affirmation also used to follow", crux only. **For the blind read** (agency mis-bound by the
+  print, 7a mechanism 5, ours not repaired).
+- **538B (0052 ⟦s89⟧) *si quemadmodum affirmativa privatoria quae dicit, est injustus homo, non ita infinita affirmatio … non
+  sequeretur simplicem negationem*:** = plate. The *quemadmodum* member has no verb, and *non ita … non sequeretur* doubles the
+  negative. Read with the ellipsis (*non sequitur*) the double negative is coherent: a disagreement would exist only if the infinite
+  affirmation DID follow where the privative does not. Both negatives carried ("not so the infinite affirmation … did not follow");
+  no marker (the doubled negative agrees with the argument). **For the blind read.**
+- **539B (0052 ⟦s95⟧) *nam omnino non contingit simplex affirmatio privatoriam affirmationem*:** = plate (ours p275, w3 p276, w2
+  p271). *contingere* + accusative "to touch, reach"; the sense of the passage is *consentit* (⟦s96⟧). A word that construes:
+  rendered "for the simple affirmation does not at all touch the privative affirmation", crux only (§0 *contingere* "to be possible /
+  to happen" is the modal sense; this is the literal one).
+- **538B (0052 ⟦s90⟧) *et illos nihil per hanc rationem, quam volunt addere recte disserere*:** = plate. Read as *illos … nihil … recte
+  disserere* ("that they … discourse nothing rightly") with *quam volunt addere* as the relative; rendered so, crux only.
+- **0052 ⟦s82⟧, ⟦s89⟧ anacolutha:** *Illi autem qui sumpserunt … non ita oportuit discrepantiam sumere* and *Illi vero qui … voluerunt
+  … non ita oportuit colligi discrepantiam*: the nominative *Illi* has no verb of its own; rendered as printed ("But those who …, it
+  was not fitting so to …"). *colligi* (⟦s89⟧) "to infer" (ruled; the logical sense). ⟦s66⟧ and ⟦s67⟧ are *quoniam* clauses with no
+  main clause, and ⟦s70⟧ a *ne* clause standing alone: all rendered as printed, no verb supplied.
+- **0052 ⟦s28⟧, ⟦s29⟧, ⟦s56⟧, ⟦s73⟧, ⟦s93⟧:** where the Latin fronts the followed proposition and the anchor or the following
+  relative clause needs the Latin order, the English uses the passive ("is followed by"); the direction of following is the
+  Latin's at every site (checked against the case endings).
+- **0053 ⟦p2⟧⟦s1⟧ *quae sine nulla determinatione dicebantur*:** = plate p275. An emphatic negative after *sine* that agrees with
+  the argument (they had no determination): crux only (461A–B, 519C class). Carried literally, "which were spoken without no
+  determination". **For the blind read.**
+- **0053 ⟦s8⟧ *non aiunt similiter solum se habere determinatas propositiones … sed etiam ad consequentiam*:** the *non* is printed
+  before *aiunt* and governs *solum … sed etiam*: rendered "do not say that the determined propositions hold themselves similarly only
+  …, but also as to consequence", the negative where it stands.
+- **0053 ⟦s3⟧ *in his quae infinitae sunt et indeterminatae*:** = plate: Boethius's *infinitae* for the indeterminate (unquantified)
+  propositions, as 521C; rendered "infinite", crux only.
+- **Worn marks and press variants (crux only, no patch):** 538A (⟦s89⟧) ours a speck after *simplicem* reads as a semicolon, w3 p275 a
+  clear comma = TEI (worn-mark rule); 538B ours *di^ere* (a worn *c*), w3 the same, TEI *dicere* (E11, TEI already right); 539D
+  (⟦s100⟧) ours *locum ;* a speck, w3 p276 a comma = TEI; 540A (0052 ⟦s101⟧) *videamus* with NO stop on both first-printing copies
+  (ours p275, w3 p276; = TEI), w2 p271 *videamus.*: base text, the English ends without a stop (Pattern 8); 540A lemma *Negatio,
+  non omnis* comma on ours and w3, w2 *Negatio non*: press variant.
+- **Greek:** 539D ἀναλυτικὰ = TEI (stint 1's read); carried verbatim. *in primi libri priorum resolutoriorum … fine* "at the end of
+  the first book of the *Prior Resolutories*"; *in resolutoriis* "in the *Resolutories*" (as 0049).
+- **Names:** *Porphyrius* Porphyry; *Herminus* (printed *Hermino*) Herminus; *Aspasius*; *Alexander*; *Aristoteles* Aristotle.
+- **Terms (used here; §0 or earlier stints unless marked new):** *consentire* "to consent" (*consentiens* "consenting"); *concordare;
+  concordans* "to accord; concordant" (new as verb; *concordia* "concord" §0); *discrepare; discrepantia* "to disagree;
+  disagreement" (stint 5 row); *dissidere* "to dissent" (new; 7778 *dissidens* "disagreeing"; "dissent" keeps it apart from
+  *discrepare*); *discordare* "to be at discord" (new); *angulariter respicere* "to look at angularly"; *angulares* "the angulars"
+  (7771 lemma English); *dissimilitudo* "unlikeness" (new, against *similitudo* "likeness" §0); *conversio; convertere* "conversion;
+  to convert" (7771); *econverso* "conversely" (7775/7777); *continua … et conjuncta propositio* "a continuous and joined proposition"
+  (the conditional); *praeloqui* "to say beforehand" (new); *latitudo* "breadth" (new); *prolixitas* "prolixity" (stint 15);
+  *caligo* "fog" (§0 486D); *edere* "to put forth" (of an expositor's exposition; *editio* "edition" for Boethius's own first
+  commentary, stint 16); *animadvertere* "to take notice" (⟦s94⟧, new; the verb, not *animus*); *privatio* "privation",
+  *privationes* "the privations" (the lemma's word, 0049); *privatorius* "privative" (7771; stint 16).
+- **Running lists:** *placitum*: none (list closed at 39). *animus*: 1 site, 540C ⟦s8⟧ "mind" (§0). No *anima*, no *mens*.
+  ***omnino* / *non omnino* sites** (by sense, each logged): 0052 ⟦s10⟧ *non omnino verum est dicere* "it is not altogether true to
+  say" (not necessarily: the horse); ⟦s19⟧ *non est omnino verum* "it is not altogether true"; ⟦s50⟧ *non omnino necesse est* "it
+  is not altogether necessary"; ⟦s95⟧ *omnino non contingit* "does not at all touch"; ⟦s100⟧ *exponi omnino non posse* "could not …
+  be expounded at all" (*omnino non*, the negative after: "not at all"); ⟦s82⟧ *nulla est omnino discrepantia* "there is no
+  disagreement at all"; ⟦s83⟧ *nihil omnino discrepant* "they disagree … in nothing at all"; *omnino homo* (⟦s11⟧ *neque enim omnino
+  homo est*, ⟦s19⟧, ⟦s41⟧, ⟦s42⟧, ⟦s51⟧) "a man at all". Lemma differences for 540A and the commentary's quotations of the 524D and
+  540A lemmata logged (§0).
+- **Anchors:** every column anchor reproduced in order (script check): 0052 [0531C] [0531D] [0532B] [0532C] [0532D] [0533A]–[0533D]
+  [0534A]–[0534D] [0535A]–[0535D] [0536A]–[0536D] [0537A]–[0537D] [0538A]–[0538D] [0539A]–[0539D] [0540A]; 0053 [0540B] [0540C]
+  [0540D] [0541A] [0542A]. Mid-proposition where the chunk sets them ("man is [0533A] unjust", "man is not [0532D] unjust", "man is
+  not [0539B] unjust"). ⟦p⟧/⟦s⟧ markers identical to the Latin in both chunks; frontmatter copied verbatim. Bands on the plate
+  checked at each anchor: positional, all printed.
+- **Negations:** every printed negative in 0052–0053 carried (script count sentence by sentence against the Latin; the only
+  differences are *non … potest* / *nec … potest* rendered "cannot" at 0052 ⟦s12⟧, ⟦s20⟧, ⟦s51⟧). Doubled negatives carried at
+  ⟦s64⟧ (*Duae vero minime … non sese habebunt* "But two not at all … will not hold themselves"), ⟦s89⟧ (above), 0053 ⟦s1⟧ (above).
+  *nunquam* ⟦s72⟧ "never"; *nemo* ⟦s51⟧ "no one" ×2 (*nullus … potest* "no one can"); *nil* ⟦s26⟧ "in nothing"; *nisi tantum*
+  ⟦s26⟧ "except only". None added, none dropped; the three `[cj:]` gloss a misprinted member, the printed words keep their English.
+- **New markers:** three `[cj:]`, all polarity, all in 0052: 533B ⟦s26⟧, 534A ⟦s36⟧, 536D ⟦s69⟧. No `[sic:]`, no `[d:]`.
+- **Pending patches:** P169 (536B *negationum* → *negationem*), P170 (538D *infinitorum* → *infinitarum*), both digitization; P171
+  (540A lemma *nabent* → *habent*, E11) (§2).
+- **For the blind read:** 0052 ⟦s4⟧ (question above); ⟦s7⟧ *privatoriam*; ⟦s26⟧, ⟦s36⟧, ⟦s69⟧ cj; ⟦s37⟧ *indefinita*; ⟦s39⟧/⟦s52⟧
+  subject of the double accusative; ⟦s52⟧ nominative *affirmatio … privatoria*; ⟦s89⟧ *non ita … non*; ⟦s95⟧ *contingit*; ⟦s90⟧
+  *recte disserere*; 0053 ⟦s1⟧ *sine nulla*; ⟦s8⟧ *non aiunt … solum*.
+- **Owed to stint 18:** p276 below the 541/542 table (541B–D, 542B–D: chunk 0054 onward, opening *In hoc ordine propositionum*), with
+  its foot strip (read here: no notes) to be recorded in its own full read.

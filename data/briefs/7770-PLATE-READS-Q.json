@@ -1,0 +1,71 @@
+{
+ "_note": "Stint-scoped plate-read record, C14 stint 17 for 7770, 2026-12-22. MERGE INTO data/plate-reads.json under works.7770 (stint 18 writes its own file). Collated word by word at 300 dpi (column strips), the 541/542 table and 538D 'infinitarum' at 600 dpi; w3 (first printing) and w2 (second printing) opened at every site in question; every foot strip read full width. p271 above the 531B table and the table itself were collated by stint 16 (7770-PLATE-READS-P.json); this record is the text below the table. p276 below its table (541B-D, 542B-D) is owed to stint 18.",
+ "7770": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf (first printing); PDF page = (column + 11)/2",
+  "second_witness": "raw/scans/pl064-w3/pl64-w3.pdf (first printing), (column + 13)/2 here (p272, p273, p274, p275, p276 opened; corners 531/532, 533/534, 535/536, 537/538, 539/540); raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing, reset), (column + 3)/2 here (p267 = 531/532, p268 = 533/534, p269 = 535/536, p271 = 539/540 opened)",
+  "reads": [
+   {
+    "page": "p271",
+    "from": "0531C",
+    "to": "0532D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "531 / 532",
+    "found": "both columns below the full-width table (531B-D left, 532B-D right) collated = TEI; 531D 'altera infinita quae est non est injustus homo' on ours, w3 p272 and w2 p267 (crux, question); 532A-B 'simplicem affirmationem privatoriam negatio sequitur' (crux); foot strip: no notes"
+   },
+   {
+    "page": "p272",
+    "from": "0533A",
+    "to": "0534D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "533 / 534",
+    "found": "collated = TEI; 533B 'infinitae affirmationi, quae dicit non est justus homo' on ours, w3 p273 and w2 p268 (polarity [cj:]); 534A 'privatoriam negationem quae est, non est justus homo' on ours, w3 p273, w2 p268 (polarity [cj:]); 534B 'indefinita affirmatio' (crux); bands positional; no foot notes"
+   },
+   {
+    "page": "p273",
+    "from": "0535A",
+    "to": "0536D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "535 / 536",
+    "found": "collated = TEI except P169 (536B plate 'ad affirmationem et negationem', TEI 'negationum'); 536D 'aut simplicem negationem finita affirmatio' on ours and w3 p274 (w2 p269 margin clipped) (polarity [cj:]); no foot notes"
+   },
+   {
+    "page": "p274",
+    "from": "0537A",
+    "to": "0538D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "537 / 538",
+    "found": "collated = TEI except P170 (538D plate 'duarum infini-|tarum' at 600 dpi on ours and w3 p275 600 dpi, TEI 'infinitorum'); 538A ours a speck reads as a semicolon after 'simplicem', w3 p275 a clear comma = TEI (worn-mark crux, no patch); 538B ours 'di^ere' worn c, w3 the same, TEI 'dicere' (crux, no patch); no foot notes"
+   },
+   {
+    "page": "p275",
+    "from": "0539A",
+    "to": "0540D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "539 / 540",
+    "found": "collated = TEI except P171 (540A lemma: ours 'se naoent', w3 p276 'se naeent' (broken sort), w2 p271 'se habent'; TEI 'nabent': E11); 540A 'videamus' no stop on ours and w3 (w2 'videamus.': press variant, crux); lemma 'Negatio, non omnis' comma on ours (w2 'Negatio non': press variant); 539D 'locum ;' speck on ours, w3 comma = TEI (crux); Greek 539D ἀναλυτικὰ = TEI; no foot notes"
+   },
+   {
+    "page": "p276",
+    "from": "0541A",
+    "to": "0542A",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "541 / 542",
+    "found": "541A (left column above the table) and 542A (right column above the table) collated = TEI; the full-width table at 600 dpi, all 26 cells = TEI (two blocks of three rows each for Indefinitae and Definitae: labels left/propositions right, then propositions left/labels right; the heads 'Indefinitae.' and 'Definitae' (no stop) are centred BETWEEN the third and fourth row of each block, where the TEI sets both heads before the rows: crux, a move would need a re-stamp); 'Negatio simplex' no stop = TEI; foot strip read full width: no notes. Below the table (541B-D, 542B-D, chunk 0054) NOT collated here: owed to stint 18."
+   }
+  ]
+ }
+}
