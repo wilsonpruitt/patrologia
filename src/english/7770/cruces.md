@@ -255,6 +255,8 @@ is B is A"; *tu* "thou". First column = 7771's unless marked 7770.
   488B.
   **Stint 12 (0035–0036): no *placit-* site** (grep of the two Latin chunks: zero). Running total 39 of 40; the fortieth lies beyond
   498B.
+  **Stint 13 (0037–0040): no *placit-* site** (grep of the four Latin chunks: zero). Running total 39 of 40; the fortieth lies beyond
+  507C.
 - ***animus*** (rendered "mind", as 7769; tier split pending "mind"/"spirit"): 74 hits. Logged: 395A s39 *in animi intellectibus*
   "in the understandings of the mind"; 395B s40 *intellectus animi* "the understandings of the mind"; 395C s41 *animi medius …
   intellectus* "the mediating understanding of the mind"; 395C s44 *conceptiones animi* "the conceptions … of the mind"; 396A s53
@@ -310,6 +312,10 @@ is B is A"; *tu* "thou". First column = 7771's unless marked 7770.
   (beside *ratio perpendit* "reason weighs": never set against *anima*). *anima*: 492B ⟦s79⟧ *naturaliter … animam habere quamdam
   voluntatem* "the soul naturally has a certain will" (the Stoic doctrine; kept "soul"). No *mens*. *animal(ia)* "animal(s)";
   *animantibus* (P146) "living things"; *inanimatus* "inanimate".
+  Stint 13 (0037–0040, 4 *animus* sites, all "mind"; no *anima*, no *mens*): 502C 0039 ⟦p2⟧⟦s17⟧ *hanc ineptiam, nec animus sibi ipse
+  fingere potest* "this ineptitude, not even the mind itself can feign to itself"; 506B 0040 ⟦s73⟧ *peccantium animus magis
+  consideretur* "the mind of those who sin is considered more" and *puniatur animus non perfectio* "the mind is punished, not the
+  accomplishment"; 506D 0040 ⟦s87⟧ *tam impia ratione animo torqueatur* "be tormented in mind by so impious a reasoning".
 - **Lemma differences from 7771's printing of the same lemma:** 398D *Primum oportet constituere quid sit nomen, et quid **sit**
   verbum, postea quid negatio* (7770) vs 7771 (296C) *… et quid verbum, postea quid **est** negatio*. Each translated as printed.
   405A (0004) *Sunt ergo ea quae sunt in voce earum quae sunt in anima passionum notae, et ea quae scribuntur eorum quae sunt in
@@ -591,6 +597,38 @@ is B is A"; *tu* "thou". First column = 7771's unless marked 7770.
   falsam, et in his quae sunt singularia quemadmodum dictum est, in his vero … non est necesse.* vs the 7770 lemma: no *et … quae*
   (7771's lemma's form), no *Ac*, no *universaliter* after *in universalibus quidem*, no *esse* after *falsam*, *his* for *iis*, commas
   for the stops and semicolon. English follows the quotation ("in universals indeed always this one indeed true", no "universally").
+  **Stint 13 (0037–0040; every lemma read at the plate, pp. 254–256; 7771 = its 0014 ⟦p4⟧, ⟦p6⟧, ⟦p8⟧, ⟦p10⟧ and 0015 ⟦p1⟧):**
+  **498B (0037 ⟦p1⟧)** *Utrumlibet enim nihil magis sic vel non sic se habet, aut habebit.*: the same words as the tail of 7771's
+  lemma (0014 ⟦p4⟧ *Similiter enim, vel fieret, vel non fieret, utrumlibet enim …*); 7770 ends the 495A lemma at *non fieret* and opens
+  a new lemma here with a capital.
+  **498D–499A (0038 ⟦p1⟧)** *Amplius si est album nunc, verum erat dicere prius**,** quoniam erit album, quare semper **fuit verum**
+  dicere**,** quodlibet eorum quae facta sunt, quoniam est**,** vel erit. **Quod si semper fuit dicere**, quoniam est vel erit, non potest
+  hoc non esse, vel non futurum esse. Quod autem non potest non fieri, impossibile est non fieri**. Et** quod impossibile … neque casu
+  erit**,** nam si casu, non ex necessitate.* vs 7771 (two lemmata, 334A and 334C, with Boethius's commentary between): *verum fuit
+  dicere quodlibet*; ***Quod si semper verum fuit dicere** quoniam*; *non fieri; et quod*; *casu erit; nam*. 7770 runs both as ONE
+  lemma. ⚑ ***Quod si semper fuit dicere* has no *verum*** (the plate, ours p254–255; TEI = plate); Boethius's own
+  restatement 499D ⟦p2⟧⟦s12⟧ has it (*Si semper, inquit, verum est dicere*). Not a polarity site and it construes after a fashion
+  ("if it always was [so] to say"): rendered as printed, "But if it always was to say", crux only.
+  **501C (0039 ⟦p1⟧)** *At vero nec quoniam verum est, neutrum contingit dicere, ut quoniam neque erit, neque non erit. Primum enim cum
+  sit affirmatio falsa, erit negatio non vera, et cum haec **fit** falsa … Adhaec si verum est dicere, quoniam album est et magnum,
+  oportet esse utrumque; si vero erit cras, oportet esse cras, si autem … ut navale bellum, **oportet** enim neque fieri navale bellum,
+  neque non fieri.* vs 7771 (0014 ⟦p10⟧ + 0015 ⟦p1⟧ s1–s4): ***nec quoniam neutrum verum est, contingit dicere***; *cum haec **sit**
+  falsa*; *Ad haec*; *utrumque. Si vero erit cras, oportet esse cras. Si autem*; ***Oportebit** enim*. 7770 joins the two 7771 lemmata.
+  ⚑ The displaced *neutrum* (TEI = plate, ours p256) is answered by Boethius's own quotation 502A ⟦p2⟧⟦s7⟧ *at vero nec quoniam neutrum
+  verum est, contingit dicere*: the printed order still construes as a hyperbaton (*neutrum* the subject of *verum est*) and says the
+  same thing, so it is NOT the reversed-lemma class: rendered "But truly neither is it possible to say that it is true, neither, as
+  that …" (the word kept where it stands), crux only. *fit* for *sit* (TEI = plate, ours p256): "when this becomes false", crux only.
+  **502C–D (0039 ⟦p3⟧)** *Quae ergo contingunt inconvenientia, haec sunt et alia hujusmodi … necesse est**,** oppositarum … Quare non
+  oportebit neque **consultare**, neque negotiari … Quare ex necessitate erit**,** quodlibet eorum, quod **tum** ab eo verum erat dicere.*
+  vs 7771 (0015 ⟦p1⟧ s5–s9): *haec sunt, **et hujusmodi alia***; ***consulere***; *tunc*; no comma after *erit*. 7770 ends at *verum erat
+  dicere*; 7771's lemma runs on with *At vero neque hoc differt …* (7770's next lemma, 507C, stint 14's).
+  Boethius's quotations of these lemmata inside 0040 (roman in the running text, plate pp. 257–258): 504A ⟦s15⟧ and 504C ⟦s28⟧ *in
+  his quae **in** universalibus dicuntur* (lemma *de*) and ⟦s15⟧ *hanc quidem **esse veram*** (⟦s28⟧ the lemma's *veram esse*); 504C
+  ⟦s26⟧ *haec sunt et **hujusmodi alia*** (7771's order, not the 7770 lemma's); 504D ⟦s32⟧ *neque **consiliari** neque negotiari, quoniam
+  si hoc facimus, erit hoc, si vero non, **hoc non erit hoc*** (the lemma *si vero non hoc, non erit hoc*: the *hoc* displaced; rendered
+  as printed "but if not, this will not be this", crux only); 505A ⟦s38⟧ *si vero non hoc, non erit hoc* (= lemma); 505B ⟦s47⟧–⟦s49⟧
+  *neque consiliari … hunc vero non dicere … quodlibet eorum verum erat dicere tunc* (lemma *illum*, *quod tum ab eo*). Each rendered as
+  printed.
 
 ## §1. CONVENTIONS
 
@@ -828,6 +866,23 @@ is B is A"; *tu* "thou". First column = 7771's unless marked 7770.
 - **P150** (stint 12) 496B (0036 ⟦p2⟧⟦s19⟧) *id est negati nes atque affirmationes* → *negationes*: the first printing sets *negati·nes*
   with the *o* worn (ours p253, w3 p254); w2 p249 clearly *negationes*. Non-word run; E11. English "that is, negations and
   affirmations".
+- **P151** (stint 13) 498B (0037 ⟦p2⟧⟦s2⟧) *neque veras enim neque falsas esse arbitrari sunt* → *arbitrati sunt*: the plate is clear
+  *arbitrati* (ours p254 at 600 dpi); a digitization fault (the form recurs correctly at 502A ⟦s8⟧ *arbitrati sunt*). English
+  "for they judged them to be neither true nor false".
+- **P152** (stint 13) 499B (0038 ⟦p2⟧⟦s3⟧) *necessitatis nexu evemus rerum omnium contineri* → *eventus*: the first printing sets
+  *even·us* with the *t* worn to a stub (ours p255, w3 p256 alike); w2 p251 clearly *eventus*. Non-word in the base text; E11. English
+  "the outcome of all things is held by the bond of necessity".
+- **P153** (stint 13) 500A (0038 ⟦p2⟧⟦s19⟧) *et contrari se eodem modo habebunt* → *contraria se*: the plate is clear *contraria* (ours
+  p255 at 600 dpi). Digitization fault. English "contraries too will hold themselves in the same way".
+- **P154** (stint 13) 500C (0038 ⟦p2⟧⟦s30⟧) *ille tamen mentius est* → *mentitus est*: the plate is clear *mentitus* (ours p255).
+  Digitization fault. English "he has nevertheless lied".
+- **P155** (stint 13) 501B (0038 ⟦p2⟧⟦s49⟧) *nequo utraeque falsae* → *neque*: the first printing sets *nequ* and a broken sort (ours
+  p256, w3 p257); w2 p252 clearly *neque*. Not clear in the base text; E11. English "nor both false".
+- **P156** (stint 13) 503D (0040 ⟦s11⟧) *Haec enim id rebus ita constituta putat* → *in rebus*: the first printing sets *i·n* with the
+  *n* worn and no *d* ascender (ours p257, w3 p258); w2 p253 clearly *in rebus*. E11 (the P128 class). English "so established in
+  things".
+- **P157** (stint 13) 507A (0040 ⟦s93⟧) *sed aliqua contingentur* → *contingenter*: the plate is clear *contingenter* (ours p259 at
+  600 dpi; w3 p260 the same). Digitization fault. English "but some contingently".
 
 ## Stint 1 (chunks 0000–0002; 393A–398D; 2,298 Latin words)
 
@@ -2210,3 +2265,131 @@ nihil magis sic vel non sic se habet, aut habebit.* to the foot of 498D (chunk 0
   No `[sic:]`, no `[d:]`.
 - **Pending patches:** P139–P150 (§2): 6 digitization faults (P139–P143, P145) and 6 E11 on worn first-printing sorts toward w2 (P144,
   P146–P150).
+
+## Stint 13 (chunks 0037–0040; 498B–507C; 4,320 Latin words)
+
+Stint 13 (C14, Opus, 2026-12-22). Pages collated word by word at the plate (300 dpi column-sixth crops, 600 dpi zooms at every
+difference), first-printing second copy w3 (`pl64-w3.pdf`, (column + 13)/2: p255–p260) and second printing w2
+(`patrologiaecurs12unkngoog.pdf`, (column + 3)/2 in this range: p250–p253) at every difference, every foot strip read full width:
+**p254 (right column from the 498B lemma to the foot: the debt from stint 12), p255 (499/500), p256 (501/502), p257 (503/504), p258
+(505/506), p259 (col. 507 whole: 507A–C to *dicit autem hoc modo:*, and the 507C–D lemma *At vero neque hoc differt …* seen)**. Corners
+read on each (497/498 … 507/508). **Foot notes: none, any layer, pp. 254–259** (checked zero). Text = TEI except P151–P157 (§2).
+**Owed to stint 14: p259 from the 507C lemma *At vero neque hoc differt, si aliquis dixerit contradictionem* to the foot of 507D, and
+col. 508 whole (chunk 0041)**; foot strip of p259 already viewed full width: no notes.
+
+- **Missing band 508A (stint 1's flag).** The plate DOES print it: on p259 (ours, and w3 p260) the marginal **A** stands in the gutter
+  beside the first line of col. 508, *Eventum necessarium rerum Aristoteles non ex praedicentium veritate …*. The TEI (0041) runs
+  `[0507D]` → `[0508B]` with no `[0508A]`. Not in my range (0041 is stint 14's): the anchor belongs immediately before *Eventum
+  necessarium*. Recorded here for stint 14 and the orchestrator (an anchor patch, if the pipeline takes one; not numbered by me).
+- **w2's band letters** sit at different lines from the first printing's at 501C and 503D (w2 resets the page); the TEI follows the
+  first printing throughout. No action.
+- **0037 ⟦p2⟧⟦s7⟧ 498D *Videmus aut quasdam esse casu*:** *aut* in all three copies (perhaps *autem*); a lone *aut* construes as "or":
+  "Or we see that some are by chance …". The sentence then runs into *frustra putatur* with no connective (⟦s6⟧ *Quod si hoc
+  impossibile est* is its protasis, closed by a printed stop). Crux only, punctuation as printed.
+- **0037 ⟦p2⟧⟦s5⟧ 498D** *veram,"* in ours and w3 is a spatter; *enuntiationibns* (ours, a turned *u*) / w3 *enuntiationibus* = TEI.
+  498D w2 *Quare his quidem* against the first printing's *hic* (= TEI): press variant, no action.
+- **0038 ⟦p1⟧ 499A lemma *nam si casu, non*:** a low point in the first printing with lower case after; w2 comma. Worn comma (worn-mark
+  rule): TEI comma kept.
+- **0038 ⟦p1⟧⟦s2⟧ lemma *Quod si semper fuit dicere* (no *verum*):** see §0 lemma differences; "But if it always was to say", crux only.
+- **0038 ⟦p2⟧⟦s3⟧ *argumenta·ionem*** worn in both first-printing copies; TEI right; no patch.
+- **0038 ⟦p2⟧⟦s30⟧ 500B *Hoc autem ex necessitate sit fieri*:** *sit* as printed (perhaps *est*); rendered as a potential, "But this
+  would be to come about from necessity". Crux only.
+- **0038 ⟦p2⟧⟦s31⟧ *ut potuerit non evenire*:** "in such a way that it could have not turned out" (the possibility of not turning out;
+  never "could not have turned out", which reverses it).
+- **0038 ⟦p2⟧⟦s42⟧ 501A *praedixerit. ille*:** first printing a point (ours, w3), w2 comma: worn comma, TEI comma kept. ⟦s43⟧ *mentitus
+  est;* in ours is a spatter (w3, w2 comma = TEI).
+- **0038 ⟦p2⟧⟦s44⟧** *Cum ergo sint quatuor … praedicantur.* is a fragment closed by a printed stop; ⟦s45⟧ carries its main clause.
+  Kept as printed.
+- **0039 ⟦p1⟧ lemma** *nec quoniam verum est, neutrum contingit dicere* (displaced *neutrum*, construing as hyperbaton) and *cum haec
+  fit falsa*: §0 lemma differences; crux only, neither is the reversed-lemma class.
+- **0039 ⟦p2⟧⟦s7⟧ *quoniam neutrum verum est dicere*:** the gloss doubles *dicere*; "that it is true to say neither", as printed.
+- **0039 ⟦p2⟧⟦s10⟧ 502B *sed quoniam neutra vera sit definite, aut quaelibet ipsarum definite sit falsa* (polarity-adjacent):** the
+  second clause stands under *neutra*'s scope ("neither definitely true, or any one definitely false"); rendered "because neither is
+  definitely true, or any one of them definitely false", so the English keeps the scope and adds no negative. Crux only (an emphatic
+  scope that agrees with the argument).
+- **0039 ⟦p3⟧ 502D lemma:** ours shows semicolon-like marks at *facimus; erit hoc;* (spatters); w3 commas = TEI. 0040 ⟦s1⟧
+  *arbitrantes;* in ours likewise a spatter (TEI comma). 502D ours *libere* / w3 *libero* = TEI.
+- **0040 ⟦s1⟧ *Omnia … arbitrantes, impossibilitas ista consequitur*:** a hanging nominative participle, as printed ("Judging that … ,
+  this impossibility follows").
+- **0040 ⟦s10⟧ 503D *ut opinionem qua quis arbitratur, enuntiationes in futuro omnes veras esse*:** "all true" where the argument
+  wants "true or false definitely" (⟦s1⟧, ⟦s13⟧); every copy prints it and it is not a negative: an odd reading, crux only.
+- **0040 ⟦s12⟧ *Et casum quidem quemadmodum definita … destruat, veritas supra monstravit*:** *veritas* is the subject of *destruat*
+  (hyperbaton); English "how definite truth … destroys chance indeed, he showed above".
+- **0040 ⟦s14⟧ *cum hujus disputationis expositionem cepimus*:** Pattern 9 spelling, "when we took up"; *praediximus* here "we said
+  beforehand" (of the commentator's own earlier remark, not a prophecy).
+- **0040 ⟦s17⟧ *unam semper non necesse est veram esse*:** "it is not necessary that the one always be true" (the negative on
+  *necesse*, *semper* inside it).
+- **0040 ⟦s32⟧ *si vero non, hoc non erit hoc*:** Boethius's quotation of the lemma with *hoc* displaced (§0); as printed, crux only.
+- **0040 ⟦s54⟧ *nec negotiari oportebit, id est nullum incipere negotium*:** the gloss restates *nec negotiari* with its own negative;
+  rendered "nor will it be needful to busy oneself, that is, to begin no business" (one negative per Latin negative).
+- **0040 ⟦s62⟧ 505D *et hi qui impermista hac mundana mole, non permistas quoque actorum causas accipiunt, repudiandi*:** the ablative
+  absolute and *non permistas quoque* construe ("this worldly mass being unmixed, take the causes of acts as not mixed also"); the
+  sense is hard but no word is a non-word and no negative reverses the clause (the school rejected holds unmixed causes; Boethius
+  holds mixed, ⟦s63⟧). Crux only.
+- **0040 ⟦s82⟧ 506C *non eveniet Quasi interdici possit*:** no mark and a capital on the plate (TEI the same); kept ("it will not turn
+  out As though it could be forbidden").
+- **0040 ⟦s86⟧ *Nam scientiam Dei sequitur eventuum necessitas*:** the necessity follows the knowledge (consequent), so removing the
+  necessity removes the knowledge: the modus tollens the sentence draws. Not reversed; rendered as printed.
+- **0040 ⟦s95⟧ *persciscat*** (*perscisco*) "discerns thoroughly", as printed in both first-printing copies.
+- **0040 ⟦s97⟧ *ista quoque vis impossibilitas eveniet*:** printed thus in ours and w3; *vis* does not sit easily (perhaps *ista quoque
+  impossibilitas*, or *vi*); rendered "this impossibility of force too will turn out". Crux only.
+- **Lemma style:** lemmata in italic, each as its own paragraph (0037 ⟦p1⟧, 0038 ⟦p1⟧, 0039 ⟦p1⟧ and ⟦p3⟧); 0040 is one roman
+  paragraph (Boethius's quotations inside it roman, as printed). No heads in the range (all four chunks `heads: []`; none printed).
+- **Anchors:** every column anchor reproduced in order; 0038 ⟦s16⟧ `[0500A]` after "necessity" (Latin *necessitati [0500A] valet*);
+  ⟦s50⟧ `[0501C]` after "turn out" (Latin *evenire necesse [0501C] sit*); 0040 ⟦s7⟧ `[0503C]` after "by necessity" (Latin *necessitate
+  [0503C] constringunt*); ⟦s89⟧ `[0507A]` after "know all things" (Latin *omnia [0507A] scire*); ⟦s95⟧ `[0507B]` inside "the very
+  [0507B] men" (Latin *ipsorum [0507B] hominum*).
+- **`non omnino` / *omnino* sites (C13 ruling, by sense):** 500A 0038 ⟦p2⟧⟦s23⟧ *neque omnino secundum liberum arbitrium* "nor at all
+  according to free choice"; 502A 0039 ⟦p2⟧⟦s10⟧ *non dicitur, quoniam utraeque omnino falsae sint* "is not said because both are
+  altogether false" (the *non* on *dicitur*, *omnino* on *falsae*: "altogether", not "at all"); 505C 0040 ⟦s54⟧ *consiliari omnino non
+  oportet* "it is not at all needful to take counsel".
+- **Glossary held:** *utrumlibet* "either-way" throughout; *liberum arbitrium* "free choice" (*liberum voluntatis arbitrium* "free choice
+  of the will"), *libera voluntas* "free will" (503C ⟦s9⟧); *casus* "chance"; *colligere* "to infer" (499A ⟦s2⟧); *arbitrari* "to judge";
+  *eventus* "outcome"; *evenire* "to turn out", *fieri* "to come about", *contingere* "to happen" / "to be possible" by sense,
+  *provenire* "to come forth"; *praedicere* "to foretell"; *praedicare* "to predicate" (7771's older-sense note); *mendacium*
+  "falsehood"; *animus* "mind"; *judicium* "judgement"; *fatum* "fate"; *providentia* "providence"; *navale bellum* "naval war";
+  *scrobs* "pit"; *thesaurus* "treasure".
+
+**Terms §0 lacks (used here; propose for the glossary):** *consiliari; consiliatio; consilium* "to take counsel; taking counsel; counsel"
+(504B–505D, as 7771's proposed row); *consultare* "to deliberate" (502D lemma; 7771 *consulere* the same); *negotiari; negotium;
+negotiatio* "to busy oneself; business; busying" (504D–505C; 505A ⟦s36⟧ *non lucrum* shows the commercial sense set aside);
+*fatalis* "of fate" (*fatalis ratio* "the reason of fate", *fatalis necessitas* "the necessity of fate"); *divinatio; divinare*
+"divination; to divine" (506C); *praedicatio* "prediction" (500B–501A); *perfectio* "accomplishment" (506B–C); *proventus* "result"
+(505D); *benevolentia; benignitas; benefacere* "benevolence; kindness; doing good" (507B); *scientia; notitia; notio* "knowledge;
+knowledge; notion" (506C–507A); *poples* "knee" (503C); *scalpere* "to scratch"; *infodere vitem* "to plant a vine"; *demittere
+scrobem* "to sink a pit" (506A); *interstrepere* "to break in"; *ingenuus* "freeborn" (503B); *Scipio; Hannibal; Africa; Italia;
+Persae; Romanus* (names, 505A, 506B); *Porphyrius; Alexander* (504A); *angulariter* "angularly" (504C, as before); *impermistus;
+permistus; mistus* "unmixed; mixed; mixed" (505D–506A); *mundana moles* "worldly mass"; *impotentia* "impotence" (507A); *binarius
+numerus* "the number two"; *subruere* "to undermine" (507B).
+
+- **Negations:** every printed negative in 0037–0040 carried. 0037: lemma *nihil magis … non sic*; ⟦p2⟧ s1 *non esse*, *neque … neque
+  … non esse*; s2 *nec … nec*, *nihil … non esse*, *nihil … interesset*, *neque … neque*, *non enim*, *nec … nec*; s3 *Non tamen*, *nec*,
+  *non modo*, *non ad*; s4 *nihil*, *neque*, *nec … aut non esse*, *aut non esse*; s5 *non fieret*; s6 *non sunt*. 0038: lemma *non potest
+  hoc non esse, vel non futurum*, *non potest non fieri*, *non fieri* ×2, *nihil … neque*, *non ex*; ⟦p2⟧ s1 *non esse*; s2 *nondum*; s6
+  *nondum*; s12 *non potest non esse, nec non futurum*, *non potest non esse*, *non potest non futurum*; s13 *non potest non fieri*, *non
+  fieri*; s14 *non potest non fieri*, *non fieri*; s15 *non fieri*; s17 *non esse*; s18 *possibile non est … non esse*, *possibile non
+  est*, *non esse*; s20 *non esse*; s21 *non esse*; s23 *Nihil … neque … neque omnino*; s25 *nihil*; s26 *non ex*, *nihil*; s28 *non
+  contingit*, *non potius*; s29 *non fieri*; s30 *non enim*; s31 *non evenire*; s34 *non jam*; s35 *Non ergo*; s36 *non in eo*, *non in
+  eo*, *non ita*; s39 *non in*; s40 *non sit*; s45 *non erit* ×3, *nec … nec non erit*; s45 *non posse*; s46 *non erunt*; s47 *non esse*
+  ×2; s48 *neque … neque non*, *nec*; s49 *neque … neque … neque*; s50 *non tamen*, *non proveniat*, *non possit*; s51 *non esse*. 0039:
+  lemma *nec*, *neque … neque non*, *non vera*, *non veram*, *neque … neque non*, *non erit*, *neque … neque non*; ⟦p2⟧ s1 *Nec*; s2
+  *nihil*; s3 *non possunt* ×2, *non reperiuntur*; s4 *neque … neque*; s5 *non veram*, *non vera*; s6 *nec*, *non verae*; s7 *nec*,
+  *non nobis*; s8 *nunquam*; s9 *Neque*; s10 *non futurum*, *non dicitur*, *non tamen*; s13 *nec … nec non*, *nec … nec*; s14 *non erit*;
+  s15 *non erit*; s16 *neque … nec non*; s17 *nec*; s18 *nec … nec non*; ⟦p3⟧ s2 *Nihil*; s3 *non … neque … neque*, *non hoc, non erit*;
+  s4 *Nihil*, *non dicere*. 0040: s2 *Nihil … neque … neque … neque*, *non dubitaverunt*; s4 *neque*, *nolumus*; s6 *non faciendi*, *non
+  erit*, *nec*; s7 *non flectere nisi*; s8 *non scalpere*, *nec … nec*; s9 *neque … neque … nec*; s10 *non exponat*, *nec*; s11 *non …
+  ulla*; s17 *non sunt*, *non necesse*; s18 *neutram*; s20 *non frustra*; s23 *non est*; s25 *Non*; s32 *non … neque … neque*, *non, hoc
+  non erit*; s34 *nihil*; s35 *non oportebit*, *non debet*; s36 *non lucrum*; s37 *Nihil … nisi*; s38 *non hoc, non erit*; s40 *non
+  ducam, non eripietur*; s41 *non hoc*, *non erit*, *non eripietur*; s43 *non esse*; s44 *non*, *non erit*, *non faceret*; s45 *non
+  fit*; s47 *non … neque*; s48 *non hoc, non erit*, *nihil*, *non dicere*; s50 *Neque*; s51 *non oportet*, *non facimus, non
+  proveniet*; s52 *Nihil*, *non erit*; s54 *omnino non*, *nec*, *nullum*; s55 *non incipiat*, *sine ulla*; s56 *nihil*; s57 *nihil*; s58
+  *nihil*; s60 *Non aliter … nisi*, *non in fato*; s61 *nulla*, *non sit*; s62 *neque*, *non permistas*; s63 *neque … neque … neque*;
+  s65 *non eodem*; s67 *Nisi*, *non esset*; s73 *Nec*, *non perfectio*; s74 *nec … nec … nec ullae*; s75 *non omnia*; s79 *non novit*;
+  s82 *non eveniet*; s83 *non evenit*; s85 *non contingunt*, *non posse*; s86 *non sit*; s88 *non potest*, *non noverit*; s89 *nescire*;
+  s90 *non ille noverit*, *nescit*; s91 *non est*, *impotentiae*; s92 *non eveniunt*; s93 *non enim*; s95 *non ut*, *non ignoret*; s96
+  *nihil*, *non ex*, *nulla*, *non omnia*; s100 *Non … immerito*, *nequit*; s102 *Nihil*, *non est*, *non facienda*, *non dicant*, *non
+  dicentibus*. None added, none dropped.
+- **New markers:** none. No `[cj:]`, no `[sic:]`, no `[d:]` (no printed negative in the range reverses its clause; no dropped negative
+  the argument requires; the two lemma oddities construe and do not contradict Boethius's quotations).
+- **Pending patches:** P151–P157 (§2): 4 digitization faults (P151, P153, P154, P157) and 3 E11 on worn first-printing sorts toward w2
+  (P152, P155, P156).

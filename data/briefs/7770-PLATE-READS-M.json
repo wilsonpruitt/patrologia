@@ -1,0 +1,71 @@
+{
+  "_note": "Stint-scoped plate-read record, C14 stint 13 for 7770, 2026-12-22. MERGE INTO data/plate-reads.json under works.7770 (stint 14 writes its own file). Collated word by word at 300 dpi (column-sixth crops), zooms at 600 dpi at 498B, 499B, 500A, 500C, 501B, 503D, 507A; w3 and w2 opened at every difference; every foot strip read full width.",
+  "7770": {
+    "series": "pl",
+    "volume": 64,
+    "scan": "raw/scans/pl064/pl064.pdf (first printing); PDF page = (column + 11)/2",
+    "second_witness": "raw/scans/pl064-w3/pl64-w3.pdf (first printing), (column + 13)/2 here (p255-p260); raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing), (column + 3)/2 here (p250-p255)",
+    "reads": [
+      {
+        "page": "p254",
+        "from": "0498B",
+        "to": "0498D",
+        "depth": "full",
+        "date": "2026-12-22",
+        "corners_checked": true,
+        "corners_read": "497 / 498",
+        "found": "right column from the 498B lemma 'Utrumlibet enim nihil magis' to the foot (the debt from stint 12); collated = TEI except P151 (arbitrari -> arbitrati, digitization); 498D 'Videmus aut' (all three copies) crux; spatters at 'veram,'; ours 'enuntiationibns' turned u, w3 = TEI; w2 'his' vs first printing 'hic' press variant; no foot notes"
+      },
+      {
+        "page": "p255",
+        "from": "0499A",
+        "to": "0500D",
+        "depth": "full",
+        "date": "2026-12-22",
+        "corners_checked": true,
+        "corners_read": "499 / 500",
+        "found": "collated = TEI except P152 (499B evemus -> eventus, worn t in ours and w3, w2 clear; E11), P153 (500A contrari -> contraria, digitization), P154 (500C mentius -> mentitus, digitization); 499A lemma 'Quod si semper fuit dicere' printed without verum (crux); 499A 'casu . non' worn comma; 500B 'sit fieri' crux; no foot notes"
+      },
+      {
+        "page": "p256",
+        "from": "0501A",
+        "to": "0502D",
+        "depth": "full",
+        "date": "2026-12-22",
+        "corners_checked": true,
+        "corners_read": "501 / 502",
+        "found": "collated = TEI except P155 (501B nequo -> neque, broken sort in ours and w3, w2 clear; E11); 501A worn comma at 'praedixerit'; 501C lemma 'nec quoniam verum est, neutrum' and 'fit falsa' as printed (crux); 502D lemma spatters, w3 commas = TEI; w2 band letters set at different lines; no foot notes"
+      },
+      {
+        "page": "p257",
+        "from": "0503A",
+        "to": "0504D",
+        "depth": "full",
+        "date": "2026-12-22",
+        "corners_checked": true,
+        "corners_read": "503 / 504",
+        "found": "collated = TEI except P156 (503D 'id rebus' -> 'in rebus', worn n in ours and w3, w2 clear; E11); 503D 'omnes veras' crux; 504A 'cepimus' Pattern 9; no foot notes"
+      },
+      {
+        "page": "p258",
+        "from": "0505A",
+        "to": "0506D",
+        "depth": "full",
+        "date": "2026-12-22",
+        "corners_checked": true,
+        "corners_read": "505 / 506",
+        "found": "collated = TEI; 505D 'impermista ... non permistas quoque' crux; 506C 'non eveniet Quasi' no mark, capital (= TEI); no foot notes"
+      },
+      {
+        "page": "p259",
+        "from": "0507A",
+        "to": "0507C",
+        "depth": "full",
+        "date": "2026-12-22",
+        "corners_checked": true,
+        "corners_read": "507 / 508",
+        "found": "col. 507 collated = TEI to 'dicit autem hoc modo:' (end of chunk 0040) except P157 (507A contingentur -> contingenter, clear in ours at 600 dpi and w3 p260; digitization); 'ista quoque vis impossibilitas' and 'persciscat' as printed (crux). Band letter A IS printed beside the first line of col. 508 ('Eventum necessarium rerum'), which the TEI lacks ([0507D] -> [0508B] in 0041). OWED TO STINT 14: 507C-D from the lemma 'At vero neque hoc differt' and col. 508 whole; foot strip viewed full width: no notes"
+      }
+    ]
+  }
+}
