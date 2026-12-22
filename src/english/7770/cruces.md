@@ -200,6 +200,14 @@ is B is A"; *tu* "thou". First column = 7771's unless marked 7770.
   mind"; 402D s90 *in animi conceptione* "in the conception of the mind"; 404D s123 *animi atque intellectus orationem* "the speech
   of the mind and of the understanding"; 404D s124 *animi conceptiones* "the conceptions of the mind". (0004 lemma *anima* "soul",
   kept apart.) *placitum*: none in 0003–0004.
+  Stint 3 (0005, 14 hits in 12 sentences, all "mind"): 406D/407C s40 *in animo* "in the mind"; 407D s45 *conceptiones animi* "the
+  conceptions … of the mind"; 408D s58 *animi conceptionem* "conception of the mind"; 409D s70 *in animo* "in the mind"; 409D s71
+  *ad animum* "to the mind" (beside *in animam*, *in anima* "into / in the soul" in the same sentence, kept apart); 410A s72
+  *passiones animorum* "these passions of minds" (plural; beside *animae passio* "passion of the soul" in the same sentence) and *in
+  animi intelligentia* "in the intelligence of the mind"; 410A s73 *in animo* ×2 "in the mind"; 410C s79 *intellectus animi* "the
+  understandings of the mind"; 411B s85 *animi intellectus* "the understandings of the mind"; 411C s91 *intellectus animi* "the
+  understandings of the mind"; 412D s114 *accommodat animum* "fits his mind"; 413C s126 *passionem animi* "a passion of the mind"
+  (beside *passiones animae* "passions of the soul" throughout: kept apart). *placitum*: none in 0005–0006.
 - **Lemma differences from 7771's printing of the same lemma:** 398D *Primum oportet constituere quid sit nomen, et quid **sit**
   verbum, postea quid negatio* (7770) vs 7771 (296C) *… et quid verbum, postea quid **est** negatio*. Each translated as printed.
   405A (0004) *Sunt ergo ea quae sunt in voce earum quae sunt in anima passionum notae, et ea quae scribuntur eorum quae sunt in
@@ -209,6 +217,21 @@ is B is A"; *tu* "thou". First column = 7771's unless marked 7770.
   eaedem … quorum hae similitudines, res **jam** eaedem*. 7770 adds *sunt* twice and lacks *jam*; English follows 7770 ("are the
   same things", no "now"). Boethius's own quotations of the 398D lemma inside 0003 (399C *quid sit nomen et quid verbum*, no
   second *sit*; 401C *… et quid verbum, postea quid negatio et affirmatio*) are rendered as each prints.
+  **414C–D (0006)** *Est autem quemadmodum in anima aliquoties quidem intellectus sine vero vel falso. Aliquoties autem cui jam … sic
+  etiam in voce. Circa compositionem enim et divisionem est **veritas et falsitas**. Nomina igitur ipsa et verba consimilia sunt sine
+  compositione **et** divisione intellectui, ut homo vel album, quando non additur aliquid. Neque enim **adhuc** verum **vel** falsum
+  est, signum autem hujus est. Hircocervus **enim** significat aliquid, sed nondum verum vel falsum, si non, esse, vel non esse,
+  addatur, vel simpliciter, vel secundum tempus.* (7770, one italic indented paragraph, read at the plate p212) vs 7771 (0001 ⟦p5⟧,
+  0002 ⟦p2⟧, ⟦p4⟧, three lemmata) *Est autem, quemadmodum in anima, aliquoties … sine vero vel falso, aliquoties autem* (one
+  sentence) *… est **falsitas et veritas** … consimilia sunt, sine compositione **vel** divisione intellectui, ut homo, vel album,
+  quando non additur aliquid, neque enim verum **aut** falsum est … Signum autem hujus est, **etenim** hircocervus significat
+  **quidem** aliquid, sed **quod** nondum verum vel falsum, si non esse, vel non esse, addatur …*. 7770: two sentences for the first,
+  *veritas et falsitas* order, *et* for *vel*, *adhuc* added, *vel* for *aut*, *Hircocervus enim* for *etenim hircocervus*, no
+  *quidem*, no *quod*, a comma after *si non*. English follows 7770 (two sentences; "truth and falsity"; "composition and division";
+  "not yet true or false"; "if there is not, to be, or not to be, added", the printed comma after *non* kept as a comma in English).
+  Boethius's own quotations of the 405A lemma inside 0005 vary (408C/410C/411C *et quemadmodum nec litterae omnibus eaedem*, word
+  order *omnibus eaedem* against the 405A lemma's *eaedem omnibus*; 411C Alexander's reading *et quorum eaedem similitudines, res etiam
+  eaedem*; 412C Herminus's *hae omnibus passiones animae sunt*; 414B *nec littera omnibus*): each rendered as printed.
 
 ## §1. CONVENTIONS
 
@@ -241,6 +264,14 @@ is B is A"; *tu* "thou". First column = 7771's unless marked 7770.
   first printing points it, *est* opens a clause that already has its verb (*minor oratio est*) and the first clause has none: it
   does not construe. E11 toward w2 (as C12 1157B, a point that does not construe). TEI = first printing; the English (0003 ⟦s49⟧)
   follows the construing reading, no marker.
+- **P87** (stint 3) 410D–411A *Et ea qua [0411A] scribuntur* → *Et ea quae*: the plate prints *quæ* (ours p210, heavily inked, the
+  ligature's width read at 600 dpi; w3 p211 *quæ*; w2 p208 *quæ scribuntur* at the head of col. 411). The TEI has dropped the *e*.
+  The phrase is Boethius's quotation of the lemma *et ea quae scribuntur* (quoted so a dozen times in 0005); *qua* does not construe
+  with *scribuntur*. A digitization fault, plate behind it. English (0005 ⟦s82⟧) "And those things which are written".
+- **P88** (stint 3) 408A *subintelligendum est. licet* → *subintelligendum est, licet*: the first printing prints a point with lower
+  case *licet* after (ours p209, 300 dpi); w2 p206 prints a comma. Under the worn-mark rule as extended (C13 ruling, P22 precedent:
+  a first-printing point with lower case after, where w2 prints a comma, is a worn comma) the patch moves the TEI to the comma. The
+  TEI holds both clauses in one sentence (⟦s49⟧) already; English "which must be understood beneath in common, although …".
 
 ## Stint 1 (chunks 0000–0002; 393A–398D; 2,298 Latin words)
 
@@ -348,3 +379,114 @@ p208 from 405A *Cum igitur prius praeposuisset* (0005) to the foot, col. 406 who
   s103 *Neque*, s104, s107 ×4, s109 ×2, s124 ×3; 0004 s2 *nec … nec*). None added. New markers: **1 `[cj:]`** (404D *mutabiles*);
   no `[sic:]`, no `[d:]`.
 
+
+## Stint 3 (chunks 0005–0006; 405A–414D; 4,231 Latin words)
+
+Pages collated word by word at the plate (300 dpi; 600 dpi at the Greek and the crux sites; w3/w2 at every difference), every foot
+strip read: **p208 (405A from *Cum igitur prius praeposuisset*, below the lemma, to the foot; col. 406 whole), p209 (407/408), p210
+(409/410), p211 (411/412), p212 (col. 413 whole; col. 414 to the end of the 414C–D lemma)**. Corners read on each (405/406, 407/408,
+409/410, 411/412, 413/414). **Foot notes: none, any layer, pp. 208–212** (checked zero). Text = TEI except P87, P88 and the crux
+sites below. 0005 is one printed paragraph (4,145 words), kept whole; the 414C–D lemma (0006) is an indented italic paragraph, as
+398D and 405A. **Owed to stint 4: p212 col. 414D below the lemma, from *Quoniam nomen et verbum atque omnis oratio* (0007) to the
+foot** (foot strip of p212 already viewed: no notes).
+
+- **Greek re-reads owed by stint 1 (both done).** 406B **Ἦ**, at 600 dpi on ours p208, w3 p209, w2 p205: one combined sort, a
+  circumflex with a breathing under it whose descender tapers downward and leftward from the bar (the smooth breathing's tail; a
+  rough breathing would show its bulb at the foot); w3's foot is ink-filled, w2's H has lost its crossbar (ΙΙ). Read as Ἦ = TEI, no
+  patch. 406A at 600 dpi on ours: *διηνέ-|χθησαντάτε* run together and *αἰσθηματα* with no accent on the η (the ι carries its
+  breathing): stint 1's reading confirmed. Both carried verbatim (C1 Greek rule; no correcting toward Aristotle).
+- **0005 ⟦s132⟧ 413D *hae minime partes orationis sunt*.** `[cj: *minime*; read *minimae*, "these are the least parts of speech"]`
+  (POLARITY). Printed *minime* in the first printing (ours p212 at 600 dpi: a clear *e*, no ligature) and in w2 p209. As printed the
+  name and the verb "are by no means parts of speech", which contradicts the same sentence (*partibus enim ad orationem usque
+  pervenit*: Boethius is retracing Aristotle's order from the parts up to speech; affirmation and negation are next called *partes
+  … enuntiationis*, enunciation a *pars* of speech), 0003 ⟦s16⟧ (*hae duae proprie partes orationis dicendae sint, nomen scilicet
+  atque verbum*) and 0005 ⟦s42⟧ (*verbum et nomen principaliter orationis partes sunt*). *minimae* (the smallest parts, from which he rises
+  to speech) is one ligature away. A printed negative that reverses its own clause: the tier polarity class (C13 rulings: the
+  construe test does not govern it). English carries the printed negative ("these are by no means parts of speech") + the bracket.
+  **Asked for an orchestrator ruling** (below), since the reversal is by *e*/*æ* rather than a dropped or doubled particle.
+- **0005 ⟦s136⟧ 414B *et quemadmodum nec littera omnibus eaedem*.** *littera* in all three copies (ours p212 at 600 dpi and w3 p213,
+  each with a wide gap after the word as if a sort had dropped; w2 p209 *littera* closed up). The singular does not agree with
+  *eaedem*; Boethius is quoting the lemma (*litterae*). A real word, odd rather than reversed: crux only, no marker (C13 limit).
+  English "neither is the letter the same for all".
+- **0005 ⟦s82⟧ 410D *Et ea qua*:** P87 (above). English "And those things which are written".
+- **0005 ⟦s49⟧ 408A *est. licet*:** P88 (above). English runs on with a comma.
+- **Worn points, TEI = w2 comma kept, crux only (worn-mark rule):** 408C ⟦s56⟧ *intra vocem. recte* and *in voce. velut* (ours p209;
+  w2 p206 commas); 412C ⟦s110⟧ *significativae sint. vel* (ours p211; w2 p208 comma); 414A ⟦s136⟧ *intellectus. demonstravit* (ours p212
+  at 600 dpi; w2 p209 comma). 414A *in voce, et demonstrat* is a comma on ours at 600 dpi.
+- **Press variants (w2 only; first printing = TEI, nothing to accuse):** 412C w2 p208 *quorum voces significativae. Quid enim* (no
+  *sunt*; first printing and TEI *significativae sunt*); 414B w2 p209 *varias, ut et, est quemadmodum* (first printing *ut est, et
+  quemadmodum*); 414A w2 p209 *significatica* (w2's typo; ours *significativa*).
+- **0005 ⟦s58⟧ 408C–D:** the TEI marks one sentence over two printed ones (*… significationem. [0408D] Vox enim quae nihil designat …*);
+  the English mirrors (one marker, the stop kept), as stint 2 at 401B. *gargulus* (the grammarians' non-significant "name") is a cited
+  word: in quotation marks, carried as printed; its sense is the point (it signifies nothing).
+- **0005 ⟦s65⟧–⟦s67⟧ 409B** *cur non ita dixerit. Sunt ergo ea quae sunt in voce intellectuum notae. Sed ita, earum quae sunt in anima
+  passionum notae.* Three printed sentences for what is one thought ("why he did not say thus: … but thus: …"): points as printed,
+  English "… why he did not say thus. Those things, then, which are in utterance are marks of understandings. But thus, of the
+  passions which are in the soul marks."
+- **0005 ⟦s13⟧ 405D** *putabant … arbitrantur*: the tense shift as printed ("thought … judge").
+- **0005 ⟦s14⟧ 405D** *Platonis … species incorporeas aemulati dicentis, hoc ipsum homo et hoc ipsum equus*: Plato's "man itself /
+  horse itself" rendered "this very man and this very horse" (the phrase as Boethius writes it; no Platonic English imported).
+- **0005 ⟦s18⟧ 406A** *in opere de justitia*: "in the work on justice" (Aristotle's dialogue; Boethius describes it rather than titles
+  it, so roman). The Latin rendering of the Greek is set in italic on the plate: kept italic.
+- **0005 ⟦s29⟧ 406C–D** *ait enim an certe neque haec sunt imaginationes, sed non sine imaginationibus sunt*: Boethius's re-quotation of
+  his own Latin (⟦s26⟧ *Certe neque … sed sine imaginationibus non sunt*), here with *an* and *non sine*: "or certainly these too are
+  not imaginations, but they are not without imaginations". Both negatives carried each time.
+- **0005 ⟦s39⟧ 407B** Porphyry's question quotes three phrases inside one sentence, no colons beyond the plate's: "why he said thus:
+  Those things, then, which are in utterance, and not thus, utterances, then, are; and again why thus, and those things which are
+  written, and did not say, and the letters".
+- **0005 ⟦s54⟧ 408A–C**, one printed sentence of ~150 words (two *quoniam* clauses, the main verb *non dixit* at the end, then *namque*
+  and *quod si*): kept as one sentence. *ut lacrymae, gemitus atque moeror* "as tears, groaning and grief" (the natural utterances);
+  *ex canum latrantibus iracundia … blandimenta* "from dogs barking anger is shown, and … fawnings".
+- **0005 ⟦s60⟧ 409A** *horum vero … aliquo modo sese habente*: a singular ablative absolute with no subject expressed (the *vox* of
+  ⟦s56⟧ *vox certo modo se habens*): "holding itself in some manner", the gap left.
+- **0005 ⟦s69⟧ 409C–D**, the account of how a passion becomes speech: *explicat … et effudit* (present beside perfect, both printings)
+  "unfolds and has poured out"; *nitens ea quae primitus in mente fundata est passione* "resting on that passion which was first
+  founded in the mind" (ablative with *niti*); the closing ablative absolutes (*progressa oratio, progrediente … significatione … se
+  … adaequante*) carried as printed, *oratio* nominative after *sive* as the plate has it.
+- **0005 ⟦s83⟧ 411A** *tam brevis ordo, tanquam necessaria orationis non est intercidenda partitio*: as printed, "so short an order, as
+  if a necessary partition of speech, is not to be cut through".
+- **0005 ⟦s86⟧ 411B** *quidquid … videtur adjungere, aequaliter non dubitatur errare*: the personal passive *dubitatur* with *errare*
+  rendered impersonally ("it is not doubted that he errs equally"); the negative kept.
+- **0005 ⟦s109⟧ 412C** *dicetur? ubi*: question mark then lower case, as printed.
+- **0005 ⟦s119⟧ 413B** *id est animalis, rationalis, mortalis* "that is, of an animal, rational, mortal" (the commas kept).
+- **0005 ⟦s120⟧** *magis … potius quam* (pleonasm): "rather … rather than", both kept.
+- **0005 ⟦s124⟧ 413B** *At enim qui fieri potest*: Aspasius's objection; *qui* "how".
+- **0005 ⟦s129⟧ 413C** *civile jus, aut civilis injuria* "civil right or civil wrong" (*jus* "right", C12 split; the pair *jus / injuria*
+  wants it); *et si* "and if".
+- **0005 ⟦s137⟧, ⟦s136⟧** *ut est,* "as it is," (introducing the quotation), comma kept.
+- **0006 ⟦s5⟧–⟦s6⟧ (lemma)** *signum autem hujus est. Hircocervus enim …*: the stop after *est* kept ("but of this there is a sign. For
+  goat-stag …"); *si non, esse, vel non esse, addatur* "if there is not, to be, or not to be, added" (every comma kept; the negative
+  carried).
+- **Cited words / lemma phrases:** single cited words in quotation marks ("utterances" ⟦s55⟧, "letters" ⟦s62⟧, "gargulus" ⟦s58⟧);
+  Boethius's quotations of lemma phrases roman and unquoted, capitalised as printed (§1.1; the plate sets them roman).
+- **Worn sorts, TEI right, no crux beyond this line:** 405C *Nihil* (ours *N hil*), 405D *omnem* (ours *Cnmem*), 405B *bujusmodi*
+  (*hujusmodi*), 408D *non° vox* (a raised speck; no foot note on p209), 409B *ad ea* (*ad eá*), 412A *sententia* (*sente:tia*).
+- **Glossary rows added (7770 first columns):** *interpositio; interponere* "interposition; to interpose" (405A); *momentum* "weight"
+  (405C); *continentia* "contiguity" (405C, as 7769); *species (Platonis)* "species" (405D); *imaginatio* "imagination" (406A, = §0
+  393C), Greek φαντασία carried; *complexio* "complexion" (406C, as 7769); *cogitatio* "thinking" (406D, as 404D *tacita cogitatio*);
+  *perceptio* "perception" (406D); *lineatim* "in lines"; *substernere* "to lay beneath" (406D); *curtus* "curtailed" (407A);
+  *denuntiare* "to announce" (407C); *praeesse* "to preside over" (407D); *subaudire* / *subintelligere* "to understand beneath";
+  *subnectere* "to subjoin" (407D–408A); *nummus; aes; pretium* "coin; bronze; price" (408C); *cera; membrana; calamus; stylus*
+  "wax; parchment; reed; stylus" (409A–B; *stylus* and 404A *graphium* both "stylus", never contrasted); *effingere* "to fashion";
+  *impressio* "impression" (409D); *imago* "image" beside *similitudo* "likeness" (410A); *lectio* "reading" (411C, *duplex lectio*
+  "a double reading"); *intercidere* "to cut through" (411A); *dissimulare* "to dissemble" (412D); *significantia* "significance"
+  (413B, as 7771); *permolestus* "very troublesome"; *perfalsus* "utterly false" (413B–C); *civile jus; civilis injuria* "civil
+  right; civil wrong" (413C); *cultura* (of God) "worship" (413D); *reputatio* "reckoning" (414C); *complecti* (by understanding)
+  "to embrace" (409C, C13 ruling: "embraces" where it is grasping, not the joining of terms).
+- **Negations:** every printed negative in 0005–0006 carried (s5 *nullus*, *non nescire*, *neque … nisi*; s10 *Nihil*; s11 *non tamen*;
+  s17 *non putat, nec vero*; s18 *non esse*; s19 *non de sensibus*; s22 *non sensus*; s25 *ut non sint*; s26 *neque … non sunt*; s28
+  *nihil neque … neque*; s29 *neque … non sine*; s30 *non est*, *non potest*; s36 *non curta*, *neque … neque*; s38 *nihil* ×2; s39
+  *non sic*, *non dixerit*; s41 *nulla dubitatio*; s48 *nihil … omnino*; s49 *non est disjuncta*; s54 *non omnis* ×2, *nunquam*, *nec
+  solum* ×2, *non natura*, *non dixit*, *neque omnis*, *non positione*, *nihil*; s55 *non voluit*; s57 *Non*; s58 *non solum* ×2,
+  *nihil* ×2, *non putavit*, *nisi*, *nullius* ×2, *nec … quidem*; s59 *non* ×2; s60 *nihil aliud … nisi*, *non solum*; s62 *non
+  dixit*; s64 *non potius*; s65 *non*; s68 *non sine*; s71 *non eodem*; s75 *nullatenus … nisi*; s76 *nihil differt*; s78, s80, s90,
+  s96, s100, s136 *nec … nec* / *nec … sic nec*; s81 *non eaedem*; s82 *nec … nec*; s83 *nihil*, *non est*, *non fit*; s85 *non* ×2;
+  s86 *non dubitatur*; s92 *nec … neque*, *non esse*; s96 *non* ×3; s98 *Neque*; s100 *non mutari*, *nec ulla*, *non possunt*; s101
+  *nec ulla*; s102 *Nec*; s103 *non* ×2; s108 *non esse*; s113 *non debere*; s116 *Neque*, *non diceret*, *non eo*; s120 *non*; s121
+  *non idcirco*; s125 *non*; s126 *Neque … unquam*, *non eodem*, *non dicitur*; s128 *Neque*; s129 *Neque*, *non eaedem*, *non natura*;
+  s132 *minime*; s136 *non esse*, *non easdem*, *nec … nec*; s139 *nihil … nisi*; 0006 s4 *non additur*, s5 *Neque … adhuc*, s6
+  *nondum*, *si non*, *non esse*). None added. New markers: **1 `[cj:]`** (413D *minime*); no `[sic:]`, no `[d:]`.
+- **Question for the orchestrator:** does 413D *minime* → *minimae* stand as a polarity `[cj:]`? The printed adverb is a negative
+  that reverses its own sentence and two earlier statements of the work, and the reading is one letter (e/æ) away; but the tier
+  class was written for dropped/doubled/reversed particles and in-/im- prefixes. If it is ruled crux-only, the bracket comes out of
+  0005 ⟦s132⟧ and the English stays "by no means".

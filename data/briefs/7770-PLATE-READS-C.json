@@ -1,0 +1,61 @@
+{
+ "_note": "Stint-scoped plate-read record, C14 stint 3 for 7770, 2026-12-22. MERGE INTO data/plate-reads.json under works.7770 (stint 4 writes data/briefs/7770-PLATE-READS-D.json). Collated word by word at 300 dpi (600 dpi at the crux sites and the Greek), every foot strip read (no notes, any layer). p208 = 405A from 'Cum igitur prius praeposuisset' (below the lemma) to the foot, col. 406 whole (the lines above were collated by stint 2). p212 = cols 413 whole and 414 to the end of the 414C-D lemma ('vel secundum tempus.'); the 414D text below the lemma ('Quoniam nomen et verbum ...', chunk 0007) is owed to stint 4 (foot strip of p212 viewed: no notes).",
+ "7770": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf (first printing); PDF page = (column + 11)/2",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing), (column + 5)/2 here (p205-209); third copy raw/scans/pl064-w3/pl64-w3.pdf (first printing), (column + 13)/2 (p209-213)",
+  "reads": [
+   {
+    "page": "p208",
+    "from": "0405A",
+    "to": "0406D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "405 / 406",
+    "found": "405A (below the lemma) to 406D collated = TEI; 406A Greek re-read at 600 dpi: διηνέ-|χθησαντάτε run together, αἰσθηματα unaccented (stint 1's reading confirmed); 406B Ἦ re-read at 600 dpi on ours, w3 p209, w2 p205: a combined circumflex-over-breathing sort whose descender tapers downward (smooth), = TEI, no patch (w2's H lacks its crossbar); worn sorts N hil, Cnmem; no foot notes"
+   },
+   {
+    "page": "p209",
+    "from": "0407A",
+    "to": "0408D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "407 / 408",
+    "found": "collated word by word = TEI except 408A 'subintelligendum est. licet' (first printing point, lower case after; w2 p206 comma): pending P88 (worn-mark rule, extended); 408C 'intra vocem. recte' and 'in voce. velut' (first printing points; TEI and w2 p206 commas): worn commas, crux only; 408D 'non° vox' a raised speck (no foot note on the page); no foot notes"
+   },
+   {
+    "page": "p210",
+    "from": "0409A",
+    "to": "0410D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "409 / 410",
+    "found": "collated word by word = TEI except 410D 'Et ea qua' (TEI): the plate prints 'quæ' (ours heavily inked at 600 dpi, w3 p211 the same, w2 p208 'quæ scribuntur'): pending P87; no foot notes"
+   },
+   {
+    "page": "p211",
+    "from": "0411A",
+    "to": "0412D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "411 / 412",
+    "found": "collated word by word = TEI; 412C 'significativae sint. vel' (first printing point; TEI and w2 p208 comma): worn comma, crux only; 412C w2 p208 lacks 'sunt' after 'significativae' (press variant; first printing and TEI have it); no foot notes"
+   },
+   {
+    "page": "p212",
+    "from": "0413A",
+    "to": "0414D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "413 / 414",
+    "found": "cols 413 and 414 to the end of the 414C-D lemma collated = TEI; 413D 'hae minime partes orationis sunt' (ours 600 dpi, w2 p209 the same): [cj:] read minimae; 414B 'nec littera omnibus eaedem' (ours, w3 p213, w2 p209 all 'littera'; first printing a wide gap after it): crux only; 414A 'intellectus. demonstravit' (first printing point; TEI and w2 comma): worn comma, crux only; 414B w2 'ut et,est' (press variant, first printing 'ut est, et'); lemma 414C-D italic indented = TEI; 414D text below the lemma (chunk 0007) owed to stint 4; no foot notes"
+   }
+  ]
+ }
+}
