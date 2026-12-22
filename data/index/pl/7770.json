@@ -1,0 +1,150 @@
+{
+  "generated": "scripts/index-work.mjs",
+  "workIdno": 2777,
+  "textIdno": 7770,
+  "title": "In librum De interpretatione Aristotelis Maior",
+  "authors": [
+    "Boetius"
+  ],
+  "authorsDisplay": [
+    "Boethius"
+  ],
+  "series": "pl",
+  "volume": 64,
+  "colFirst": "393",
+  "colLast": "640a",
+  "counts": {
+    "scripture": 0,
+    "fontes": 0,
+    "heads": 19,
+    "headnotes": 0,
+    "unparsed": 0
+  },
+  "scripture": [],
+  "fontes": [],
+  "heads": [
+    {
+      "la": "AN. MANL. SEV. BOETII IN LIBRUM ARISTOTELIS DE INTERPRETATIONE LIBRI SEX. EDITIO SECUNDA, SEU MAJORA COMMENTARIA.",
+      "column": "393",
+      "chunk": 0,
+      "en": "OF AN. MANL. SEV. BOETHIUS ON THE BOOK OF ARISTOTLE ON INTERPRETATION SIX BOOKS. SECOND EDITION, OR THE GREATER COMMENTARIES."
+    },
+    {
+      "la": "LIBER PRIMUS",
+      "column": "393",
+      "chunk": 0,
+      "en": "BOOK ONE"
+    },
+    {
+      "la": "DE SIGNIS.",
+      "column": "398c",
+      "chunk": 2,
+      "en": "ON SIGNS."
+    },
+    {
+      "la": "DE NOMINE.",
+      "column": "419c",
+      "chunk": 8,
+      "en": "ON THE NAME."
+    },
+    {
+      "la": "DE VERBO.",
+      "column": "426d",
+      "chunk": 11,
+      "en": "ON THE VERB."
+    },
+    {
+      "la": "LIBER SECUNDUS.",
+      "column": "434b",
+      "chunk": 14,
+      "en": "BOOK TWO."
+    },
+    {
+      "la": "DE ORATIONE.",
+      "column": "434c",
+      "chunk": 14,
+      "en": "ON SPEECH."
+    },
+    {
+      "la": "DE SUBJECTIS ET PRAEDICATIS ENUNTIATIONUM.",
+      "column": "462b",
+      "chunk": 24,
+      "en": "ON THE SUBJECTS AND PREDICATES OF ENUNCIATIONS."
+    },
+    {
+      "la": "DE REGULIS OPPOSITORUM.",
+      "column": "476d",
+      "chunk": 29,
+      "en": "ON THE RULES OF OPPOSITES."
+    },
+    {
+      "la": "DE AFFIRMATIONE ET NEGATIONE UNA.",
+      "column": "484a",
+      "chunk": 32,
+      "en": "ON ONE AFFIRMATION AND NEGATION."
+    },
+    {
+      "la": "LIBER TERTIUS.",
+      "column": "488b",
+      "chunk": 34,
+      "en": "BOOK THREE."
+    },
+    {
+      "la": "DE FUTURIS CONTINGENTIBUS.",
+      "column": "495a",
+      "chunk": 36,
+      "en": "ON FUTURE CONTINGENTS."
+    },
+    {
+      "la": "LIBER QUARTUS.",
+      "column": "518d",
+      "chunk": 46,
+      "en": "BOOK FOUR."
+    },
+    {
+      "la": "DE ENUNTIATIONIBUS INFINITIS.",
+      "column": "520b",
+      "chunk": 46,
+      "en": "ON INFINITE ENUNCIATIONS."
+    },
+    {
+      "la": "LIBER QUINTUS.",
+      "column": "564b",
+      "chunk": 62,
+      "en": "BOOK FIVE."
+    },
+    {
+      "la": "DE CONJUNCTIS ET DIVISIS ENUNTIATIONIBUS.",
+      "column": "567d",
+      "chunk": 63,
+      "en": "ON CONJOINED AND DIVIDED ENUNCIATIONS."
+    },
+    {
+      "la": "DE ENUNTIATIONIBUS MODORUM POSSIBILIS, CONTINGENTIS, IMPOSSIBILIS, ET NECESSARII.",
+      "column": "580a",
+      "chunk": 69,
+      "en": "ON ENUNCIATIONS OF THE MODES OF THE POSSIBLE, OF THE CONTINGENT, OF THE IMPOSSIBLE, AND OF THE NECESSARY."
+    },
+    {
+      "la": "LIBER SEXTUS.",
+      "column": "602a",
+      "chunk": 77,
+      "en": "BOOK SIX."
+    },
+    {
+      "la": "QUAE MAGIS APTAE ENUNTIATIONES CONTRARIAE DICANTUR.",
+      "column": "621c",
+      "chunk": 85,
+      "en": "WHICH ENUNCIATIONS ARE MORE APTLY CALLED CONTRARY."
+    }
+  ],
+  "headnotes": [],
+  "unparsed": [],
+  "proseNotes": [
+    {
+      "raw": "(hoc quasi interrogativo modo dictum est.)",
+      "column": "635c",
+      "chunk": 92
+    }
+  ]
+}
