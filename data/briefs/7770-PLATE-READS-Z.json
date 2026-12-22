@@ -1,0 +1,61 @@
+{
+ "_note": "Stint-scoped plate-read record, C14 stint 26 for 7770, 2026-12-22. MERGE INTO data/plate-reads.json under works.7770. Collated word by word at 300 dpi (column quarters; zooms at sites, 600 dpi at 614C); w3 (first printing) p312-p316 rendered and opened at every site in question; w2 (second printing) p308 (615/616) opened (w2 LACKS 613/614 and 617/618: w3 used there). p311 above the 611B lemma was collated by stint 25 (7770-PLATE-READS-Y.json). p315 from the 619C lemma 'Et est quidem fortasse principium' and the whole of col. 620 are owed to stint 27.",
+ "7770": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf (first printing); PDF page = (column + 11)/2",
+  "second_witness": "raw/scans/pl064-w3/pl64-w3.pdf (first printing), (column + 13)/2 here (p312-p316); raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing), p308 = 615/616 (613/614 and 617/618 absent)",
+  "reads": [
+   {
+    "page": "p311",
+    "from": "0611B",
+    "to": "0612D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "611 / 612",
+    "found": "lemma 'Dubitabit autem aliquis' (611B-D) and the whole right column (612A-D) = TEI except 612B TEI 'volant' = plate 'volunt' (P187); 612C 'Dubitabit autem , inquit' stray/worn mark after 'autem' (TEI none, crux); 612A stray tick under 'esse'; 'dictum supra fit' clear; foot strip read full width: no notes"
+   },
+   {
+    "page": "p312",
+    "from": "0613A",
+    "to": "0614D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "613 / 614",
+    "found": "= TEI except 613B TEI 'disreget' = plate 'disgreget' (P188), 614B TEI 'mibi' = plate 'mihi' (P189); 613B 'Aristoteles verbis' on ours and w3 p313 (w2 lacks 613/614): sic; 613C-D 'si possibilitas necessitate consentiret' (also w3): polarity cj; 614C 'potestatem; dum' on ours (a comma with a speck above; w3 p313 plain comma = TEI): crux; lemma 613B-C = TEI; foot strip: no notes (a blot in the left margin at 613A, not a key)"
+   },
+   {
+    "page": "p313",
+    "from": "0615A",
+    "to": "0616D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "615 / 616",
+    "found": "= TEI except 616A 'ne in nis quidem inveniri potest': TEI 'invenire' = plate 'inveniri' on ours, w3 p314, w2 p308 (P191); 'nis' on ours and w3 (first printing), w2 'his': E11 (P190); 615A 'in bis quidem' on ours (w3 p314 and w2 p308 'his' = TEI): worn sort, crux; 616B lemma 'et quod ambulantia' on all three copies: cj; 'ambulabile 'est' stray mark; foot strip: no notes"
+   },
+   {
+    "page": "p314",
+    "from": "0617A",
+    "to": "0618D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "617 / 618",
+    "found": "= TEI except 618C 'quoniam ambulabit: Non ergo' a clear colon on ours and w3 p315 (w2 lacks 617/618), TEI stop (P192); 617A 'Neque ignis ut nunc non caleret, aliquando non caluit' = plate (crux); stray marks 617C 'duo. sint', 618D 'enim 'est'; foot strip: signature PATROL. LXIV. 20 only, no notes"
+   },
+   {
+    "page": "p315",
+    "from": "0619A",
+    "to": "0619C",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "619 / 620",
+    "found": "left column 619A-619C to 'memoriter subjicit dicens :' = TEI (stray mark in the left margin at 619A); the lemma 'Et est quidem fortasse principium' (619C) and col. 620 (incl. the table) owed to stint 27; foot strip read full width: no notes"
+   }
+  ]
+ }
+}
