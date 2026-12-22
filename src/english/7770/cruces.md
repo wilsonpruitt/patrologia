@@ -4286,3 +4286,76 @@ Plates read in full, every word collated and every foot strip read across the fu
 - **New markers:** none. No `[cj:]`, no `[sic:]`, no `[d:]`, no `[nt:]`. Two pending patches (P200–P201).
 - **For the blind read:** 0093 ⟦p4⟧⟦s3⟧ *quantitati opponitur*; ⟦s4⟧ *homini*; ⟦p6⟧⟦s1⟧ *tollit*; ⟦s3⟧ anacoluthon; 0094 ⟦p2⟧⟦s2⟧ semicolon; ⟦s9⟧ *Idcirco quoniam*; ⟦s21⟧ *nihil ut alii nocituro … obloquitur*; ⟦p3⟧ the *officio* decision.
 - **Owed:** nothing. 7770 is translated to its end (640A). Verify (`node scripts/verify-english.mjs 7770`): fails only on the expected 0026 guillemets error (until P118 folds).
+
+## Fold (after the stints)
+Fold pass, 2026-12-22 (standing ruling, C13 precedent b9121c24: every pending TEI patch folded after the stints, in place, stamps
+unchanged). No re-chunk, no re-stamp, no `mark-sentences` run. Every pending patch P83–P201 of §2 was checked against RUN.md's
+Orchestrator rulings and the stint-section rulings: **none is withdrawn or ruled crux-only** (P83, P111, P118, P120, P128, P136, P178,
+P192, P196, P201 ruled or accepted as filed). `data/tei-patches/7770.json` now holds **201 entries**: P1–P82 (pre-chunk, kept first: P114,
+P171 and P173 would otherwise also match the synthetic heads P1–P82 remove) + **119 new, in P-number order** (P83–P201 less P120, with
+P166 as two entries, 522A and 525). Each find was resolved mechanically against the TEI with P1–P82 applied, unique and in its
+declared column, and the Latin chunk edited at the same words, only the characters the patch changes. **Tally: 119 P-numbers,
+118 folded here (95 text, 22 punctuation, 1 figure caption), P175 already in its chunk (TEI entry added), 0 not folded.**
+
+**Gates.** `node scripts/patch-audit.mjs 7770`: 201 patches, 0 failed, 0 warnings. `node scripts/verify-english.mjs 7770`: **verify OK,
+95 chunks** (the 0026 guillemets error is gone with P118). `plate-gate 7770`: OK. Every edited chunk's sequence of ⟦p⟧/⟦s⟧ stamps and
+column anchors checked identical to the committed one. **Identity check:** `chunk-work.mjs 7770 --out` (scratch) with all 201 patches,
+compared with the edited chunks stamp-stripped: **bodies identical in all 95 chunks.** Frontmatter differences left: the `words:` counts
+of 16 chunks, ±1–2 where a patch joined, split or added a word (0001 2256/2255, 0007 2036/2037, 0008 1333/1331, 0020 790/789, 0022
+626/627, 0023 1368/1367, 0026 243/242, 0033 779/778, 0036 1442/1441, 0055 1166/1165, 0057 1885/1884, 0072 2179/2178, 0089 1126/1125,
+0093 947/946; ours/regenerated), kept to match the English twins (C13 practice); 0058 833/853, the regeneration also counting the 20
+` | ` separators the restored list rows carry (the orchestrator's stint-19 count did not); and 0058's `incipit:` (ours `"- Est homo. |
+Non est homo."`, regenerated `"- Est homo. | Non est homo. -"`), the orchestrator's stint-19 call, left. `data/plate-notes/coverage.json`
+unchanged by the scratch runs. `src/latin/7770/manifest.json` not edited (C13 did not edit 7769's).
+
+**Folded, text (TEI patch + Latin chunk; English already rendered the plate, unchanged):** P83 *Cur* · P84 *praedicamentorum* · P85
+*atque* (0001) · P87 *quae* (0005) · P89 *vel* · P90 *si* · P91 *divisione declarat* (0007) · P92 *aliquibus affectibus* · P94
+*nominibusque* (0008) · P96 *vel erit* (0010) · P97 *veritas* (0017) · P98 *philosophum* (0019) · P99 *conjunctione* (0020) · P101 *ponat*
+· P102 *prolatione* · P103 *negationis* (0021) · P104 *enuntiatione* · P105 *in Cancro* · P106 *monstrabo* · P107 *affirmationes* (0022) ·
+P108 *affirmatione* · P109 *simul esse* · P110 *praedicata* · P111 *Censorio* · P112 *junxit* (0023) · P114 *universalia* · P115 *quod* (0024)
+· P116 *qualitates* · P117 *aequaliter* (0025) · P119 *affirmatio* (0027) · P122 *tota* · P123 *terminum* · P124 *meliorem* · P125
+*universaliter* (0028) · P126 *angustius* (0029) · P127 *universalis* · P128 *quas* · P129 *universali* (0030) · P130 *turpis* (0031) · P131
+*affirmativa* · P133 *his* · P134 *inveniri* (0032) · P136 *universalitas* · P137 *albus* (0033) · P138 *veram* (0034) · P141 *fieri* · P142
+*Aristotelica* · P144 *dulcia et* · P145 *principia* · P146 *animantibus* · P147 *His* · P148 *pertinentibus* (0035) · P149 *ullus* · P150
+*negationes* (0036) · P151 *arbitrati* (0037) · P152 *eventus* · P153 *contraria* · P154 *mentitus* · P155 *neque* (0038) · P156 *in* · P157
+*contingenter* (0040) · P158 *praediceretur* · P159 *propositionum* · P160 *vere* · P161 *fiat* · P162 *facultate* (0041) · P164 *vera* · P165
+*cras* (0045) · P167 *fecit* (0050) · P169 *negationem* · P170 *infinitarum* (0052) · P171 *habent* (0053) · P172 *contingebat* · P173 *duae*
+· P174 *justus* (0055) · P176 *dubio* (0057) · P177 *monstrabunt* (0061) · P179 *his* (0071) · P181 *inquit* (0072) · P182 *pronuntiant*
+(0073) · P185 *necessitatem* (0080) · P186 *consentit* (0081) · P187 *volunt* · P188 *disgreget* (0082) · P189 *mihi* · P190 *his* · P191
+*inveniri* (0083) · P193 *consequentia* (0085) · P194 *an* (0086) · P195 *ponunt* (0087) · P196 *pervagatum* (0089) · P197 *ei* (0090) ·
+P198 *tale* (0091) · P199 *per se* (0092) · P200 *particularitatis* (0093). **95.**
+
+**Folded, punctuation (TEI patch + Latin chunk; English unchanged, it already followed the patched mark):** P86 *quantitas est; sed*
+(0003) · P88 comma (0005) · P93 comma · P95 comma (0008) · P100 comma (0021) · P113 colon *habebit:* (0023) · P118 » → colon *subjecta:*
+(0026; this is what clears verify's guillemet error: the Latin no longer has a » for the English to carry) · P121 stop (0028) · P132
+comma · P135 comma (0032) · P139 stop · P140 stop · P143 comma (0035) · P163 comma (0043) · P166 no stop ×2 (0047 522A table row, 0049
+525 list row) · P168 *Affirmatio.* (0051) · P178 comma *inest,* (0068) · P180 comma (0071) · P183 comma (0073) · P184 colon (0075) ·
+P192 colon *ambulabit:* (0084, the character before the ⟦s46⟧ stamp, stamp kept) · P201 no final stop (0094). **22 P-numbers** (23
+entries). No stamp moved: every new or removed stop falls inside an existing ⟦s⟧ or, for P192, beside the existing ⟦s46⟧.
+
+**Folded, figure caption (`data/plate-figures/7770.tsv` + Latin `[fig:]` together, no tei-patches entry):** P120 f02: the first
+(left-bar) *Subal-ternae* → *Subal.-ternae* in the tsv caption and the Latin `[fig: f02 | …]` line (0027 ⟦p2⟧ ⟦s1⟧); the tsv note's
+"side bars Subal.|ternae (both)" → the left with a point, the right without. English caption "Subalterns": unchanged. **1.**
+
+**Recorded, already folded:** P175 (553–556 table): the TEI entry is added now (the `<list>` items get their left cells as `cell |
+cell`, row 14's *non*, rows 21–24's left cells corrected, `<pb n="0553"/>` moved from the table's first cell to the first list item);
+Latin 0058 body unchanged since the orchestrator's stint-19 fold, and the regeneration reproduces it exactly. **1.**
+
+**Frontmatter that followed a patch (Latin AND English together, C13 P7/P23 precedent):** `incipit:` 0024 *un versalia,* → *universalia,
+illa* (P114; the chunker's 8-word cut now ends one word later), 0051 *Affirmatio:* → *Affirmatio.* (P168), 0053 *nabent* → *habent*
+(P171). **0058 `colFirst` "0555" → "0553"** (Latin and English): with [0553] at ⟦p1⟧ since the stint-19 fold the chunk's first anchor is
+0553, and the regeneration says so; the stint-19 fold had left the old value. 0057 `colLast` "0554C" unaffected.
+
+**NOT folded:** none.
+
+**Applied otherwise than written (each a matter of form, sense as filed):**
+- P143: filed at 492B; the comma stands before `<pb n="0492B"/>`, so the entry declares **0492A** (the audit checks the column of the
+  edit).
+- P175: declared **0554C**, the column of the first changed character (the first list item, before the moved mark); the table spans
+  553–555.
+- P108, P110: the TEI and the chunk carry a column mark inside the filed phrase (*in [0459C] affirmat one*; *praedicta [0459D] sint*);
+  the finds include it, the edits do not touch it.
+- P113, P118: colon set close (*habebit:*, *subjecta:*), the TEI's and the chunks' style (no ` : ` anywhere in the TEI), not w2's spaced
+  colon.
+- P166: one P-number, two TEI entries (522A table row; 525 list row *Homo justus non est*).
+- P192: the edit is the one character before ⟦s46⟧; the stamp is kept (checked: every chunk's stamp and anchor sequence unchanged).

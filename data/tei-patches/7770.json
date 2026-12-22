@@ -1,5 +1,5 @@
 {
- "note": "PL 64.393-640A, Boethius In De interpretatione ed. secunda (7770). Pre-chunk patches, C14 stint 1 (2026-12-22). P1-P82: synthetic heads removed. Every find matches exactly once.",
+ "note": "PL 64.393-640A, Boethius In De interpretatione ed. secunda (7770). Pre-chunk patches, C14 stint 1 (2026-12-22). P1-P82: synthetic heads removed. Every find matches exactly once. FOLD (after the stints, C14, 2026-12-22): P83-P201 of src/english/7770/cruces.md §2 added here in P-number order after the pre-chunk block P1-P82, and folded into the chunks in place, stamps unchanged, no re-chunk: 118 TEI patches (P166 is two entries, 522A and 525; P175 is the 553-556 table, whose chunk 0058 the orchestrator had folded at stint 19). P120 is a figure-caption correction in data/plate-figures/7770.tsv (f02), not TEI. Each find was resolved against the TEI with P1-P82 applied (they must stay first: P114, P171, P173 match the synthetic heads they remove).",
  "patches": [
   {
    "col": "0405A",
@@ -492,6 +492,720 @@
    "find": "<head>Manifestum est autem quoniam et veram verae non ...</head>",
    "replace": "",
    "why": "Synthetic head: Corpus Corporum's 2023 restructuring ('isolated heads moved to corresponding divs') repeated the opening words of the following lemma as a <head> ending in '...'. The plate prints no head here; the lemma is an indented italic paragraph (seen at p208, 405A, 200 dpi, and in the page thumbnails of every page pp. 202-325, which show only the 19 real centred heads). Markup only: the div structure and the lemma paragraph are untouched; no English effect."
+  },
+  {
+   "col": "0396D",
+   "find": "Cui\nenim putaret",
+   "replace": "Cur\nenim putaret",
+   "why": "P83 E11: first printing worn (ours p203 Cu+blot; w3 p204 Cui, a word with no role in the sentence); w2 p200 Cur, construes, = the 397A question. Ruled 2026-12-22. (stint 1)"
+  },
+  {
+   "col": "0395B",
+   "find": "a praed camentorum",
+   "replace": "a praedicamentorum",
+   "why": "P84 E11: first printing dropped sort, praed camen-torum (ours p203, w3 p204); w2 p200 praedicamentorum. (stint 1)"
+  },
+  {
+   "col": "0396A",
+   "find": "verbis\ntque nominibus",
+   "replace": "verbis\natque nominibus",
+   "why": "P85 E11: first printing tque at a line start (ours p203, w3 p204); w2 p200 atque. (stint 1)"
+  },
+  {
+   "col": "0400C",
+   "find": "quantitas; est sed cum dico",
+   "replace": "quantitas est; sed cum dico",
+   "why": "P86 E11 punctuation: first printing sets the semicolon before est (ours p205, w3 p206), does not construe; w2 p202 quantitas est; sed. (stint 2, 0003 s49)"
+  },
+  {
+   "col": "0410D",
+   "find": "Et ea qua\n<pb n=\"0411A\"/>\nscribuntur",
+   "replace": "Et ea quae\n<pb n=\"0411A\"/>\nscribuntur",
+   "why": "P87 Plate prints quae (ours p210 600 dpi, w3 p211, w2 p208); digitization fault; Boethius's quotation of the lemma. (stint 3, 0005 s82)"
+  },
+  {
+   "col": "0408A",
+   "find": "subintelligendum est.\nlicet",
+   "replace": "subintelligendum est, licet",
+   "why": "P88 Worn-mark rule (C13 P22): first printing point + lower case (ours p209), w2 p206 comma. (stint 3, 0005 s49)"
+  },
+  {
+   "col": "0415D",
+   "find": "veritate\nvol falsitate",
+   "replace": "veritate\nvel falsitate",
+   "why": "P89 E11: first printing vol (ours p213 600 dpi, w3 p214), non-word; w2 p210 vel. (stint 4, 0007 s13)"
+  },
+  {
+   "col": "0416D",
+   "find": "tanquam ei\n<pb n=\"0417A\"/>\ndicat",
+   "replace": "tanquam si\n<pb n=\"0417A\"/>\ndicat",
+   "why": "P90 E11: first printing a blot (ours p213 600 dpi), w3 p214 ambiguous; w2 p210 si; Boethius's formula tanquam si dicat. (stint 4, 0007 s31)"
+  },
+  {
+   "col": "0417B",
+   "find": "in divisionedeclarat",
+   "replace": "in divisione declarat",
+   "why": "P91 E11: first printing fused (ours p214), non-word; w2 p211 divisione declarat. (stint 4, 0007 s38)"
+  },
+  {
+   "col": "0420C",
+   "find": "in a i quibusaffectibus",
+   "replace": "in aliquibus affectibus",
+   "why": "P92 E11: first printing dropped l, a i quibusaffecti-bus (ours p215 600 dpi, w3 p216); w2 p212 aliquibus affecti-bus. (stint 4, 0008 p2 s13)"
+  },
+  {
+   "col": "0420D",
+   "find": "vigeret. nomina posuit",
+   "replace": "vigeret, nomina posuit",
+   "why": "P93 Worn-mark rule: first printing point + lower case (ours p215); w2 p212 comma. (stint 4, 0008 p2 s17)"
+  },
+  {
+   "col": "0422B",
+   "find": "verbisque nomini\nusque conjungitur",
+   "replace": "verbisque nominibusque conjungitur",
+   "why": "P94 E11: first printing nomi-ni usque, dropped b (ours p216 600 dpi, w3 p217); w2 p213 nominibusque. (stint 4, 0008 s40)"
+  },
+  {
+   "col": "0422B",
+   "find": "partes quoque orationis significare",
+   "replace": "partes, quoque orationis significare",
+   "why": "P95 Worn-mark rule: first printing low point after a space (ours p216 600 dpi, w3 p217); w2 p213 partes, quoque. (stint 4, 0008 s40)"
+  },
+  {
+   "col": "0424B",
+   "find": "vel fuit, et erit, adjunctum",
+   "replace": "vel fuit, vel erit, adjunctum",
+   "why": "P96 Plate prints vel erit (ours p217 600 dpi worn v, w3 p218; w2 p214 clear); digitization fault; Boethius quotes it at 426C. (stint 5, 0010 p1 s5 lemma)"
+  },
+  {
+   "col": "0445A",
+   "find": "nulla me veritis mendaciumve",
+   "replace": "nulla me veritas mendaciumve",
+   "why": "P97 Plate prints veritas (ours p228); digitization fault. (stint 7, 0017 s37)"
+  },
+  {
+   "col": "0449B",
+   "find": "aliud esse philisophum",
+   "replace": "aliud esse philosophum",
+   "why": "P98 Plate prints philosophum (ours p230); digitization fault. (stint 7, 0019 s30)"
+  },
+  {
+   "col": "0452D",
+   "find": "vel conjunctio\nne una",
+   "replace": "vel conjunctione una",
+   "why": "P99 E11: first printing conjun-ctio ne, a gap inside the hyphenated word (ours p231 600 dpi, w3 p232); w2 p228 conjunctione; the lemma 4 lines above. (stint 8, 0020 s17)"
+  },
+  {
+   "col": "0455D",
+   "find": "vel\nnon est; de tota",
+   "replace": "vel\nnon est, de tota",
+   "why": "P100 Plate prints a comma (ours p233); digitization fault. (stint 8, 0021 s32)"
+  },
+  {
+   "col": "0456C",
+   "find": "et praeteritum porat",
+   "replace": "et praeteritum ponat",
+   "why": "P101 E11: first printing broken n, po-r at (ours p233, w3 p234); w2 p230 po-nat; ponat ... et auferat x3. (stint 8, 0021 s40)"
+  },
+  {
+   "col": "0457B",
+   "find": "in prolationem tamen",
+   "replace": "in prolatione tamen",
+   "why": "P102 Plate prints in prolatione (ours p234); digitization fault. (stint 8, 0021 s52)"
+  },
+  {
+   "col": "0457B",
+   "find": "et negatinis esset",
+   "replace": "et negationis esset",
+   "why": "P103 Plate prints negationis (ours p234); digitization fault. (stint 8, 0021 s51)"
+  },
+  {
+   "col": "0458A",
+   "find": "esse enuntiatone constituat",
+   "replace": "esse enuntiatione constituat",
+   "why": "P104 Plate prints enuntiatione (ours p234); digitization fault. (stint 8, 0022 s2)"
+  },
+  {
+   "col": "0458D",
+   "find": "sol aestate Cancro",
+   "replace": "sol aestate in Cancro",
+   "why": "P105 Plate prints in (ours p234 300 dpi); the TEI dropped a word. (stint 8, 0022 s11)"
+  },
+  {
+   "col": "0458C",
+   "find": "ratione monstawbo",
+   "replace": "ratione monstrabo",
+   "why": "P106 Plate prints monstrabo (ours p234); digitization fault. (stint 8, 0022 s10)"
+  },
+  {
+   "col": "0458D",
+   "find": "posse afirmationes",
+   "replace": "posse affirmationes",
+   "why": "P107 Plate prints the ffi ligature (ours p234); digitization fault. (stint 8, 0022 s14)"
+  },
+  {
+   "col": "0459C",
+   "find": "in\n<pb n=\"0459C\"/>\naffirmat one enim",
+   "replace": "in\n<pb n=\"0459C\"/>\naffirmatione enim",
+   "why": "P108 E11: first printing dropped i (ours p235, w3 p236); w2 p232 affirmatione. (stint 8, 0023 s3)"
+  },
+  {
+   "col": "0459C",
+   "find": "utraeque simule sse falsae",
+   "replace": "utraeque simul esse falsae",
+   "why": "P109 Plate prints simul es se (ours p235, w3 p236), w2 p232 simul esse; the TEI moved the space. (stint 8, 0023 s4)"
+  },
+  {
+   "col": "0459C",
+   "find": "si subjecta aut praedicta\n<pb n=\"0459D\"/>\nsint",
+   "replace": "si subjecta aut praedicata\n<pb n=\"0459D\"/>\nsint",
+   "why": "P110 Plate prints prae-dicata (ours p235, w3 p236, w2 p232); digitization fault. (stint 8, 0023 s5)"
+  },
+  {
+   "col": "0459D",
+   "find": "de\nCatone Censurio",
+   "replace": "de\nCatone Censorio",
+   "why": "P111 E11: first printing worn sort, Cens.rio (ours p235 600 dpi, w3 p236); w2 p232 Censorio; next sentence Cato Censorius. Ruled 2026-12-22. (stint 8, 0023 s9)"
+  },
+  {
+   "col": "0460B",
+   "find": "praedicavit et junxti",
+   "replace": "praedicavit et junxit",
+   "why": "P112 Plate prints junxit (ours p235, w2 p232); digitization fault. (stint 8, 0023 s18)"
+  },
+  {
+   "col": "0460D",
+   "find": "penitus non habebit\n<pb n=\"0461A\"/>\nest enim",
+   "replace": "penitus non habebit:\n<pb n=\"0461A\"/>\nest enim",
+   "why": "P113 Worn-mark class: first printing worn colon at the column foot (ours p235); w2 p232 habebit :; TEI none. (stint 8, 0023 s27)"
+  },
+  {
+   "col": "0462B",
+   "find": "haec quidem rerum un versalia",
+   "replace": "haec quidem rerum universalia",
+   "why": "P114 E11: first printing dropped i (ours p236, w3 p237); w2 p233 universalia. (stint 9, 0024 s1 lemma)"
+  },
+  {
+   "col": "0462B",
+   "find": "Dico autem universale de pluribus",
+   "replace": "Dico autem universale quod de pluribus",
+   "why": "P115 Plate prints quod, all three copies (ours p236, w3 p237, w2 p233); 7771's lemma and 464D have it; the TEI dropped a word. (stint 9, 0024 s2 lemma)"
+  },
+  {
+   "col": "0462D",
+   "find": "in rebus hujusmodi qualitate, quae",
+   "replace": "in rebus hujusmodi qualitates, quae",
+   "why": "P116 Plate prints qualitates (ours p236 worn s, w3 p237, w2 p233); digitization fault. (stint 9, 0025 s6)"
+  },
+  {
+   "col": "0463B",
+   "find": "aequalitater cuncti homines",
+   "replace": "aequaliter cuncti homines",
+   "why": "P117 E11: first printing aequalitater, clean non-word (ours p237, w3 p238); w2 p234 aequaliter. (stint 9, 0025 s12)"
+  },
+  {
+   "col": "0468C",
+   "find": "demonstrat descriptio subjecta »",
+   "replace": "demonstrat descriptio subjecta:",
+   "why": "P118 First printing an ink-filled blot at the colon's height (ours p239, w3 p240); w2 p236 clear colon; the TEI's guillemet is a digitization of the blot. Ruled 2026-12-22. (stint 9, 0026 p2 s11)"
+  },
+  {
+   "col": "0471A",
+   "find": "et particularis\naffirmati, quae",
+   "replace": "et particularis\naffirmatio, quae",
+   "why": "P119 E11: first printing broken o (ours p241, w3 p242); w2 p238 affirmatio. (stint 9, 0027 s47)"
+  },
+  {
+   "col": "0473A",
+   "find": "non est albus homo,\nQuod si",
+   "replace": "non est albus homo. Quod si",
+   "why": "P121 Plate prints a stop, capital after (ours p242, w2 p239); digitization fault. (stint 10, 0028 p2 s5)"
+  },
+  {
+   "col": "0473B",
+   "find": "ex lota auferat",
+   "replace": "ex tota auferat",
+   "why": "P122 Plate prints tota (ours 600 dpi, w3 p243, w2 p239); digitization fault. (stint 10, 0028 s6)"
+  },
+  {
+   "col": "0473B",
+   "find": "ad universalem terminu\nuniversalem",
+   "replace": "ad universalem terminum\nuniversalem",
+   "why": "P123 Plate prints terminum (ours 600 dpi); digitization fault. (stint 10, 0028 s8)"
+  },
+  {
+   "col": "0475A",
+   "find": "Porphyrii esse meliorum",
+   "replace": "Porphyrii esse meliorem",
+   "why": "P124 Plate prints meliorem (ours 600 dpi, w3 p244, w2 p240); digitization fault. (stint 10, 0028 s35)"
+  },
+  {
+   "col": "0475A",
+   "find": "non univeraliter",
+   "replace": "non universaliter",
+   "why": "P125 Plate prints universaliter (ours); digitization fault. (stint 10, 0028 s36)"
+  },
+  {
+   "col": "0476A",
+   "find": "atque augustius subjecto",
+   "replace": "atque angustius subjecto",
+   "why": "P126 Plate prints angustius (ours 600 dpi); digitization fault. (stint 10, 0029 p2 s5)"
+  },
+  {
+   "col": "0477A",
+   "find": "sit universatis affirmatio",
+   "replace": "sit universalis affirmatio",
+   "why": "P127 Plate prints universalis (ours 600 dpi); digitization fault. (stint 10, 0030 p2 s1)"
+  },
+  {
+   "col": "0477B",
+   "find": "in his quis supra diximus",
+   "replace": "in his quas supra diximus",
+   "why": "P128 E11: first printing worn sort, qu.s (ours p244, w3 p245); w2 p241 quas. Ruled. (stint 10, 0030 s2)"
+  },
+  {
+   "col": "0477D",
+   "find": "et universale negationi",
+   "replace": "et universali negationi",
+   "why": "P129 Plate prints universali (ours p244, w2 p241); digitization fault. (stint 10, 0030 s9)"
+  },
+  {
+   "col": "0479D",
+   "find": "homo tupris verum",
+   "replace": "homo turpis verum",
+   "why": "P130 Plate prints turpis (ours p245, w2 p242); digitization fault. (stint 10, 0031 p2 s7)"
+  },
+  {
+   "col": "0482D",
+   "find": "universaliter affimativa",
+   "replace": "universaliter affirmativa",
+   "why": "P131 Plate prints affirmativa (ours p246); digitization fault. (stint 11, 0032 p2 s14)"
+  },
+  {
+   "col": "0483B",
+   "find": "aliae\nsunt contrariae aliae contradictoriae",
+   "replace": "aliae\nsunt contrariae, aliae contradictoriae",
+   "why": "P132 Worn-mark rule: first printing point + lower case (ours p247 600 dpi, w3 p248); w2 p244 comma; TEI none. (stint 11, 0032 p4 s3)"
+  },
+  {
+   "col": "0483C",
+   "find": "De bis\nautem quae",
+   "replace": "De his\nautem quae",
+   "why": "P133 Plate prints De his (ours p247, w3 p248, w2 p244); digitization fault. (stint 11, 0032 p4 s7)"
+  },
+  {
+   "col": "0483C",
+   "find": "verae\ninveniti non possunt",
+   "replace": "verae\ninveniri non possunt",
+   "why": "P134 E11: first printing worn r (ours p247 600 dpi, w3 p248); w2 p244 inveniri. (stint 11, 0032 s10)"
+  },
+  {
+   "col": "0483D",
+   "find": "naturaliter praedicentur. utraeque",
+   "replace": "naturaliter praedicentur, utraeque",
+   "why": "P135 Worn-mark rule: first printing point + lower case (ours p247, w3 p248); w2 p244 comma. (stint 11, 0032 s13)"
+  },
+  {
+   "col": "0484C",
+   "find": "ipsa universali as de pluribus",
+   "replace": "ipsa universalitas de pluribus",
+   "why": "P136 First printing universali.as, a worn t (ours p247 300/600 dpi, w3 p248); base text; w2 p244 resets universalis (press variant, crux). Ruled 2026-12-22. (stint 11, 0033 p2 s6)"
+  },
+  {
+   "col": "0484D",
+   "find": "omnis homo albos est",
+   "replace": "omnis homo albus est",
+   "why": "P137 Plate prints albus (ours p247, w3 p248, w2 p244); digitization fault. (stint 11, 0033 s9)"
+  },
+  {
+   "col": "0486A",
+   "find": "vel negationem verum vel\nfalsam esse",
+   "replace": "vel negationem veram vel\nfalsam esse",
+   "why": "P138 Plate prints veram (ours p248, w3 p249); 7771's lemma and 488A have it; digitization fault. (stint 11, 0034 p1 s2 lemma)"
+  },
+  {
+   "col": "0490C",
+   "find": "in utraque parte contingunt,\nQuod autem dico",
+   "replace": "in utraque parte contingunt. Quod autem dico",
+   "why": "P139 Plate prints a stop, capital after (ours p250 600 dpi, w3 p251; w2 lacks 489/490); digitization fault. (stint 12, 0035 s50)"
+  },
+  {
+   "col": "0490C",
+   "find": "non invenire necesse est,\nIn omnibus",
+   "replace": "non invenire necesse est. In omnibus",
+   "why": "P140 Plate prints a stop, capital after (ours p250, w3 p251); digitization fault. (stint 12, 0035 s50)"
+  },
+  {
+   "col": "0490C",
+   "find": "certus sit, heri non potest",
+   "replace": "certus sit, fieri non potest",
+   "why": "P141 Plate prints fieri (ours p250, w3 p251); digitization fault. (stint 12, 0035 s52)"
+  },
+  {
+   "col": "0491A",
+   "find": "Aritotelica subtilitas",
+   "replace": "Aristotelica subtilitas",
+   "why": "P142 Plate prints Aristotelica (ours p251, w2 p247); digitization fault. (stint 12, 0035 s61)"
+  },
+  {
+   "col": "0492A",
+   "find": "cum necessitate sit\n<pb n=\"0492B\"/>\ntamen",
+   "replace": "cum necessitate sit,\n<pb n=\"0492B\"/>\ntamen",
+   "why": "P143 Plate prints a comma (ours p251, w2 p247); digitization fault. (stint 12, 0035 s75)"
+  },
+  {
+   "col": "0493A",
+   "find": "quaedam dulciret\nspeciem",
+   "replace": "quaedam dulcia et\nspeciem",
+   "why": "P144 First printing dul-ci.a et, worn a (ours p252 600 dpi, w3 p253); w2 p248 dul-cia et; the TEI's dulciret has no plate behind it. (stint 12, 0035 s86)"
+  },
+  {
+   "col": "0493A",
+   "find": "ipsi pricipia non\nsequaces",
+   "replace": "ipsi principia non\nsequaces",
+   "why": "P145 Plate prints principia (ours p252, w3 p253, w2 p248); digitization fault. (stint 12, 0035 s87)"
+  },
+  {
+   "col": "0493A",
+   "find": "caeteris\nanimanlibus",
+   "replace": "caeteris\nanimantibus",
+   "why": "P146 E11: first printing worn t (ours p252 600 dpi, w3 p253); w2 p248 animantibus. (stint 12, 0035 s89)"
+  },
+  {
+   "col": "0493C",
+   "find": "Ilis igitur expeditis",
+   "replace": "His igitur expeditis",
+   "why": "P147 E11: first printing H with a worn cross-bar (ours p252, w3 p253); w2 p248 His. (stint 12, 0035 s101)"
+  },
+  {
+   "col": "0493D",
+   "find": "fortasse\nnon per inentibus",
+   "replace": "fortasse\nnon pertinentibus",
+   "why": "P148 E11: first printing worn t, per.inentibus (ours p252, w3 p253); w2 p248 pertinentibus. (stint 12, 0035 s103)"
+  },
+  {
+   "col": "0496A",
+   "find": "in rebus ullas casus",
+   "replace": "in rebus ullus casus",
+   "why": "P149 E11: first printing worn vowel (ours p253 600 dpi, w3 p254); w2 p249 ullus. (stint 12, 0036 p2 s17)"
+  },
+  {
+   "col": "0496B",
+   "find": "id est negati nes\natque",
+   "replace": "id est negationes\natque",
+   "why": "P150 E11: first printing worn o (ours p253, w3 p254); w2 p249 negationes. (stint 12, 0036 p2 s19)"
+  },
+  {
+   "col": "0498B",
+   "find": "esse arbitrari sunt",
+   "replace": "esse arbitrati sunt",
+   "why": "P151 Plate prints arbitrati (ours p254 600 dpi); digitization fault. (stint 13, 0037 p2 s2)"
+  },
+  {
+   "col": "0499B",
+   "find": "necessitatis nexu\nevemus",
+   "replace": "necessitatis nexu\neventus",
+   "why": "P152 E11: first printing worn t (ours p255, w3 p256); w2 p251 eventus. (stint 13, 0038 p2 s3)"
+  },
+  {
+   "col": "0500A",
+   "find": "et contrari se eodem",
+   "replace": "et contraria se eodem",
+   "why": "P153 Plate prints contraria (ours p255 600 dpi); digitization fault. (stint 13, 0038 p2 s19)"
+  },
+  {
+   "col": "0500C",
+   "find": "ille tamen mentius est",
+   "replace": "ille tamen mentitus est",
+   "why": "P154 Plate prints mentitus (ours p255); digitization fault. (stint 13, 0038 p2 s30)"
+  },
+  {
+   "col": "0501B",
+   "find": "nequo utraeque falsae",
+   "replace": "neque utraeque falsae",
+   "why": "P155 E11: first printing nequ + a broken sort (ours p256, w3 p257); w2 p252 neque. (stint 13, 0038 p2 s49)"
+  },
+  {
+   "col": "0503D",
+   "find": "Haec enim id rebus\nita",
+   "replace": "Haec enim in rebus\nita",
+   "why": "P156 E11: first printing worn n, no d ascender (ours p257, w3 p258); w2 p253 in rebus. (stint 13, 0040 s11)"
+  },
+  {
+   "col": "0507A",
+   "find": "sed aliqua\ncontingentur",
+   "replace": "sed aliqua\ncontingenter",
+   "why": "P157 Plate prints contingenter (ours p259 600 dpi, w3 p260); digitization fault. (stint 13, 0040 s93)"
+  },
+  {
+   "col": "0508C",
+   "find": "an non prediceretur",
+   "replace": "an non praediceretur",
+   "why": "P158 Plate prints praediceretur (ours p259, w3 p260, w2 p255); digitization fault. (stint 14, 0041 p2 s6)"
+  },
+  {
+   "col": "0508D",
+   "find": "ex ipsa propositionem veritate",
+   "replace": "ex ipsa propositionum veritate",
+   "why": "P159 E11: first printing worn (ours p259, w3 p260); w2 p255 propositionum. (stint 14, 0041 p2 s8)"
+  },
+  {
+   "col": "0508D",
+   "find": "praedictum est vero evenire",
+   "replace": "praedictum est vere evenire",
+   "why": "P160 First printing broken e, verc (ours p259, w3 p260); w2 p255 vere; digitization fault. (stint 14, 0041 p2 s8)"
+  },
+  {
+   "col": "0508D",
+   "find": "sic se habet, ut ex necessitate est",
+   "replace": "sic se habet, ut ex necessitate fiat",
+   "why": "P161 First printing worn fi ligature, .at (ours p259, w3 p260); w2 p255 fiat; the TEI's est is on no copy. (stint 14, 0041 p2 s8)"
+  },
+  {
+   "col": "0509D",
+   "find": "liberi\narbitrii falcultate",
+   "replace": "liberi\narbitrii facultate",
+   "why": "P162 E11: first printing a short raised sort after fa (ours p260, w3 p261); w2 p256 facultate. (stint 14, 0041 p2 s32)"
+  },
+  {
+   "col": "0512B",
+   "find": "id est; et esse et non esse",
+   "replace": "id est, et esse et non esse",
+   "why": "P163 Plate prints a comma (ours p261); digitization punctuation. (stint 14, 0043 p1 s45)"
+  },
+  {
+   "col": "0515D",
+   "find": "contradictionis una vere est",
+   "replace": "contradictionis una vera est",
+   "why": "P164 Plate prints vera (ours p263); digitization fault. (stint 14, 0045 p2 s5)"
+  },
+  {
+   "col": "0516B",
+   "find": "dicens, eras fiet",
+   "replace": "dicens, cras fiet",
+   "why": "P165 Plate prints cras (ours p263); digitization fault. (stint 14, 0045 p2 s13)"
+  },
+  {
+   "col": "0522A",
+   "find": "Omnis homo ambulat Nullus homo ambulat.",
+   "replace": "Omnis homo ambulat Nullus homo ambulat",
+   "why": "P166 Table row: the plate sets no stop after the second ambulat (ours p266 600 dpi, w3 p267, w2 p262), as its neighbouring rows; digitization punctuation. (stint 15, 0047 p8 s1)"
+  },
+  {
+   "col": "0525",
+   "find": "Oppositio una. Homo justus non est.",
+   "replace": "Oppositio una. Homo justus non est",
+   "why": "P166 List row: the plate sets no stop (ours p268), as its neighbouring rows; digitization punctuation. (P166, second site; stint 15, 0049 p4 s3)"
+  },
+  {
+   "col": "0530D",
+   "find": "nihil planum fecii",
+   "replace": "nihil planum fecit",
+   "why": "P167 E11: first printing worn final sort (ours p270, w3 p271); w2 p266 fecit. (stint 16, 0050 p1 s84)"
+  },
+  {
+   "col": "0531B",
+   "find": "Affirmatio: Est justus homo.",
+   "replace": "Affirmatio. Est justus homo.",
+   "why": "P168 Table label: the plate sets a stop after Affirmatio, as after every other label (ours p271 600 dpi, w2 p267); digitization punctuation. (stint 16, 0051 p1 s1)"
+  },
+  {
+   "col": "0536B",
+   "find": "affirmationem et negationum\nsecundum",
+   "replace": "affirmationem et negationem\nsecundum",
+   "why": "P169 Plate prints negationem (ours p273); digitization fault. (stint 17, 0052 p1 s63)"
+  },
+  {
+   "col": "0538D",
+   "find": "duarum infinitorum",
+   "replace": "duarum infinitarum",
+   "why": "P170 Plate prints infini-tarum (ours p274 600 dpi, w3 p275); digitization fault. (stint 17, 0052 p1 s92)"
+  },
+  {
+   "col": "0540A",
+   "find": "Similiter autem se nabent",
+   "replace": "Similiter autem se habent",
+   "why": "P171 E11: first printing broken sort (ours p275 naoent, w3 p276 naeent); w2 p271 habent. (stint 17, 0053 p1 s1 lemma)"
+  },
+  {
+   "col": "0547C",
+   "find": "esse continge at\net",
+   "replace": "esse contingebat\net",
+   "why": "P172 E11: first printing broken b (ours p279, w3 p280); w2 p275 contingebat. (stint 18, 0055 p3 s7)"
+  },
+  {
+   "col": "0548B",
+   "find": "Hae igitur auae oppositae",
+   "replace": "Hae igitur duae oppositae",
+   "why": "P173 E11: first printing italic d without its ascender (ours p279 600 dpi, w3 p280); w2 p275 duae; 7771's lemma duae. (stint 18, 0055 p4 s1 lemma)"
+  },
+  {
+   "col": "0549A",
+   "find": "Est non homo jutus",
+   "replace": "Est non homo justus",
+   "why": "P174 Plate prints justus (ours p280 600 dpi, w3 p281, w2 p276); digitization fault. (stint 18, 0055 p6 s1)"
+  },
+  {
+   "col": "0554C",
+   "find": "<list>\n<item>Non est homo.</item>\n<item>Non est omnis homo.</item>\n<item>Non est quidam homo.</item>\n<item>Non est Socrates.</item>\n<item>Non est justus non homo.</item>\n<item>Non est justus omnis non homo.</item>\n<item>Non est justus quidam non homo.</item>\n<item>Non est justus non Socrates.</item>\n<item>Non est non homo.</item>\n<item>Non est omnis non homo.</item>\n<item>Non est quidam non homo.</item>\n<item>Non est non Socrates.</item>\n<item>Non est non justus homo.</item>\n<item>Non est justus omnis homo.</item>\n<item>Non est non justus quidam homo.</item>\n<item>Non est non justus Socrates.</item>\n<item>Non est justus homo.</item>\n<item>Non est justus omnis homo.</item>\n<item>Non est justus quidam homo.</item>\n<item>Non est justus Socrates.</item>\n              </list>\n\n<pb n=\"0555\"/>\n<table>\n<row>\n                  <cell>\n<pb n=\"0553\"/>Est homo.</cell>\n                  <cell>Non est non justus non homo.</cell>\n                </row>\n<row>\n                  <cell>Est omnis homo.</cell>\n                  <cell>Non est non justus omnis non homo.</cell>\n                </row>\n<row>\n                  <cell>Est quidam homo.</cell>\n                  <cell>Non est non justus quidam non homo.</cell>\n                </row>\n<row>\n                  <cell>Est Socrates.</cell>\n                  <cell>Non est non justus non Socrates.</cell>\n                </row>\n</table>",
+   "replace": "<list>\n<item><pb n=\"0553\"/>Est homo. | Non est homo.</item>\n<item>Est omnis homo. | Non est omnis homo.</item>\n<item>Est quidam homo. | Non est quidam homo.</item>\n<item>Est Socrates. | Non est Socrates.</item>\n<item>Est justus non homo. | Non est justus non homo.</item>\n<item>Est justus omnis non homo. | Non est justus omnis non homo.</item>\n<item>Est justus quidam non homo. | Non est justus quidam non homo.</item>\n<item>Est justus non Socrates. | Non est justus non Socrates.</item>\n<item>Est non homo. | Non est non homo.</item>\n<item>Est omnis non homo. | Non est omnis non homo.</item>\n<item>Est quidam non homo. | Non est quidam non homo.</item>\n<item>Est non Socrates. | Non est non Socrates.</item>\n<item>Est non justus homo. | Non est non justus homo.</item>\n<item>Est non justus omnis homo. | Non est non justus omnis homo.</item>\n<item>Est non justus quidam homo. | Non est non justus quidam homo.</item>\n<item>Est non justus Socrates. | Non est non justus Socrates.</item>\n<item>Est justus homo. | Non est justus homo.</item>\n<item>Est justus omnis homo. | Non est justus omnis homo.</item>\n<item>Est justus quidam homo. | Non est justus quidam homo.</item>\n<item>Est justus Socrates. | Non est justus Socrates.</item>\n              </list>\n\n<pb n=\"0555\"/>\n<table>\n<row>\n                  <cell>Est non justus non homo.</cell>\n                  <cell>Non est non justus non homo.</cell>\n                </row>\n<row>\n                  <cell>Est non justus omnis non homo.</cell>\n                  <cell>Non est non justus omnis non homo.</cell>\n                </row>\n<row>\n                  <cell>Est non justus quidam non homo.</cell>\n                  <cell>Non est non justus quidam non homo.</cell>\n                </row>\n<row>\n                  <cell>Est non justus non Socrates.</cell>\n                  <cell>Non est non justus non Socrates.</cell>\n                </row>\n</table>",
+   "why": "P175 Syrianus's table restored from the plate (ours p282-p283 600 dpi; w3 p283-p284 and w2 p278-p279 identical cell for cell): 24 rows x 2 cells, 6 blocks of 4. The TEI kept only the right (Non est ...) column for rows 1-20, dropped non in row 14, gave rows 21-24 block 1's left cells, and set <pb n=\"0553\"/> in row 21 after <pb n=\"0555\"/>; here the 20 left cells are added (cell | cell, as the chunk), row 14 and rows 21-24 corrected, and 0553 moved to row 1, the plate's order (declared 0554C: the edit begins in the first list item, before the moved mark) (descent 554C -> 553 -> 555, as the 548A -> 547 table). Transcription: data/briefs/7770-TABLE-553-556.md. Chunk 0058 already folded by the orchestrator (stint 19, stamps unchanged)."
+  },
+  {
+   "col": "0550D",
+   "find": "sed sine dub o negationem",
+   "replace": "sed sine dubio negationem",
+   "why": "P176 E11: first printing dropped i (ours p280, w3 p281); w2 p276 dubio. (stint 19, 0057 s10)"
+  },
+  {
+   "col": "0564B",
+   "find": "consensumque mostrabunt",
+   "replace": "consensumque monstrabunt",
+   "why": "P177 Plate prints monstrabunt (ours p287 600 dpi, w2 p283); digitization fault. (stint 20, 0061 p16 s1)"
+  },
+  {
+   "col": "0576D",
+   "find": "quidem oppositorum inest.\n<pb n=\"0577A\"/>\nQuod consequitur",
+   "replace": "quidem oppositorum inest,\n<pb n=\"0577A\"/>\nQuod consequitur",
+   "why": "P178 Base text: the first printing sets a CLEAR comma (ours p293 600 dpi, w3 p294) and it construes (quod the relative; 7771's lemma; Boethius at 0068 s23); capital Quod kept; w2 clipped. Ruled 2026-12-22. (stint 22, 0068 p1 s2 lemma)"
+  },
+  {
+   "col": "0586B",
+   "find": "in bis multae dubitationes",
+   "replace": "in his multae dubitationes",
+   "why": "P179 Plate prints his (ours p298, w3 p299, w2 p294); digitization fault. (stint 23, 0071 p6 s32)"
+  },
+  {
+   "col": "0586C",
+   "find": "sed non;\nesse non album",
+   "replace": "sed non, esse non album",
+   "why": "P180 Plate prints a comma (ours p298 600 dpi, w3 p299, w2 p294; 7771's lemma); digitization fault. (stint 23, 0071 p7 s2 lemma)"
+  },
+  {
+   "col": "0590B",
+   "find": "Habent enim, in\nquit, aliquas",
+   "replace": "Habent enim, inquit, aliquas",
+   "why": "P181 Plate divides in-quit at a line end (ours p300, w3 p301, w2 p296); the TEI kept the line-break division as two words. (stint 23, 0072 s68)"
+  },
+  {
+   "col": "0591D",
+   "find": "possibile\nesse pronuntiat",
+   "replace": "possibile\nesse pronuntiant",
+   "why": "P182 Plate prints pronuntiant (ours p301, w2 p297); digitization fault. (stint 23, 0073 p2 s1)"
+  },
+  {
+   "col": "0592D",
+   "find": "et negatio idem essent\nsimul de eodem",
+   "replace": "et negatio idem essent, simul de eodem",
+   "why": "P183 Worn-mark rule (C13): first printing low point + lower case (ours p301 600 dpi); w2 p297 comma; TEI none. (stint 23, 0073 p4 s13)"
+  },
+  {
+   "col": "0597C",
+   "find": "duae rursus partes sunt; una quae",
+   "replace": "duae rursus partes sunt: una quae",
+   "why": "P184 Plate prints a clear colon (ours p304, w3 p305, w2 p300), as at 597C docuimus: unam; digitization fault. (stint 24, 0075 p2 s26)"
+  },
+  {
+   "col": "0607C",
+   "find": "non sequitur necessitarem",
+   "replace": "non sequitur necessitatem",
+   "why": "P185 Plate prints necessitatem (ours p309); digitization fault. (stint 25, 0080 p2 s19)"
+  },
+  {
+   "col": "0610D",
+   "find": "haec quoque cosentit",
+   "replace": "haec quoque consentit",
+   "why": "P186 Plate prints consentit (ours p310); digitization fault. (stint 25, 0081 s26)"
+  },
+  {
+   "col": "0612B",
+   "find": "quam ipsi volant",
+   "replace": "quam ipsi volunt",
+   "why": "P187 Plate prints volunt (ours p311); digitization fault. (stint 26, 0082 p2 s11)"
+  },
+  {
+   "col": "0613B",
+   "find": "separationem disreget",
+   "replace": "separationem disgreget",
+   "why": "P188 Plate prints disgreget (ours p312, w3 p313; w2 lacks 613/614); digitization fault. (stint 26, 0082 p2 s29)"
+  },
+  {
+   "col": "0614B",
+   "find": "Medicinam namque mibi",
+   "replace": "Medicinam namque mihi",
+   "why": "P189 Plate prints mihi (ours p312, w3 p313); digitization fault. (stint 26, 0083 p2 s15)"
+  },
+  {
+   "col": "0616A",
+   "find": "tamen ne in nis quidem",
+   "replace": "tamen ne in his quidem",
+   "why": "P190 E11: first printing nis (ours p313, w3 p314), non-word; w2 p308 his. (stint 26, 0083 p2 s42)"
+  },
+  {
+   "col": "0616A",
+   "find": "quidem\ninvenire potest",
+   "replace": "quidem\ninveniri potest",
+   "why": "P191 All three copies print inveniri (ours p313, w3 p314, w2 p308); digitization fault. (stint 26, 0083 p2 s42)"
+  },
+  {
+   "col": "0618C",
+   "find": "quoniam ambulabit. Non ergo",
+   "replace": "quoniam ambulabit: Non ergo",
+   "why": "P192 Base text: the first printing sets a CLEAR colon before capital Non (ours p314, w3 p315; w2 lacks 617/618), and it construes (P178 rule); the TEI's stop has no plate behind it. Accepted 2026-12-22. (stint 26, 0084 p2 s45/s46)"
+  },
+  {
+   "col": "0620A",
+   "find": "sintque consquentiae hoc modo",
+   "replace": "sintque consequentia hoc modo",
+   "why": "P193 E11: first printing consquentiae, non-word (ours p315 600 dpi, w3 p316); w2 p309 consequentia (600 dpi). (stint 27, 0085 p2 s7)"
+  },
+  {
+   "col": "0621C",
+   "find": "justus est, en omnis",
+   "replace": "justus est, an omnis",
+   "why": "P194 Plate prints an (ours p316, w3 p317; w2 lacks 621/622); 7771's lemma an; digitization fault. (stint 27, 0086 p1 s1 lemma)"
+  },
+  {
+   "col": "0624B",
+   "find": "vel privationem nonunt",
+   "replace": "vel privationem ponunt",
+   "why": "P195 E11: first printing faint at a line end (ours p317 600 dpi, w3 p318); w2 p310 po-nunt. (stint 27, 0087 p2 s26)"
+  },
+  {
+   "col": "0626A",
+   "find": "Ut autem hoc per vagatum luceat",
+   "replace": "Ut autem hoc pervagatum luceat",
+   "why": "P196 E11: first printing per vagatum, clear, does not construe (ours p318, w3 p319); w2 p311 pervagatum (reset line). Ruled 2026-12-22. (stint 27, 0089 p2 s13)"
+  },
+  {
+   "col": "0629C",
+   "find": "et apta éi propositioni",
+   "replace": "et apta ei propositioni",
+   "why": "P197 Plate prints plain ei, no accent, all three copies (ours p320 600 dpi, w3 p321, w2 p313); the acute is the digitization's. (stint 28, 0090 p2 s27)"
+  },
+  {
+   "col": "0632B",
+   "find": "ut breviter explicem, talc\nest",
+   "replace": "ut breviter explicem, tale\nest",
+   "why": "P198 E11 (C13 P37/P38): first printing talc, non-word (ours p321, w3 p322); w2 p314 tale. (stint 28, 0091 p3 s13)"
+  },
+  {
+   "col": "0634D",
+   "find": "quod pe se bonum",
+   "replace": "quod per se bonum",
+   "why": "P199 Plate prints per se (ours p322, w3 p323, w2 p315); digitization fault. (stint 28, 0092 p12 s14)"
+  },
+  {
+   "col": "0636B",
+   "find": "vel universalitatis vel part cularitatis",
+   "replace": "vel universalitatis vel particularitatis",
+   "why": "P200 E11 (C13 P37/P38): first printing dropped i (ours p323 600 dpi, w3 p324); w2 p316 particularitatis. (stint 29, 0093 p2 s4)"
+  },
+  {
+   "col": "0640A",
+   "find": "ne nostro\ndefuisse videamur.",
+   "replace": "ne nostro\ndefuisse videamur",
+   "why": "P201 Base text: the first printing ends the note with NO stop, clear in both copies (ours p325, w3 p326, 600 dpi); w2 p317 videamur. (with officio) is the second printing. Ruled. (stint 29, 0094 p3 s1)"
   }
  ]
 }
