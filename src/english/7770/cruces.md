@@ -245,6 +245,8 @@ is B is A"; *tu* "thou". First column = 7771's unless marked 7770.
   38. 441C ⟦s13⟧ *secundum placitum omnis oratio esse monstratur* "every speech is shown to be according to pleasure";
   39. 441C ⟦s13⟧ *quod autem secundum placitum est, non est secundum naturam* "but what is according to pleasure is not according to
       nature" (the site that sets *placitum* directly against *natura*: a "convention" ruling reads cleanly here too).
+  **Stint 8 (0020–0023): no *placit-* site** (grep of the four Latin chunks: zero). Running total 39 of 40; the fortieth lies beyond
+  462B.
 - ***animus*** (rendered "mind", as 7769; tier split pending "mind"/"spirit"): 74 hits. Logged: 395A s39 *in animi intellectibus*
   "in the understandings of the mind"; 395B s40 *intellectus animi* "the understandings of the mind"; 395C s41 *animi medius …
   intellectus* "the mediating understanding of the mind"; 395C s44 *conceptiones animi* "the conceptions … of the mind"; 396A s53
@@ -282,6 +284,9 @@ is B is A"; *tu* "thou". First column = 7771's unless marked 7770.
   Stint 7 (0016–0019, 1 site, "mind"): 446C 0017 ⟦s61⟧ *Convertamus nunc animum ad eas* "Let us now turn the mind to those" (the
   expositor's own turn of attention). No *anima*/*mens* site except 0019 ⟦s57⟧ *anima immortalis* "the soul is immortal" (the
   example proposition, *anima*, kept apart as "soul").
+  Stint 8 (0020–0023): **no *animus* and no *anima* site** (grep: zero; 0021 *animal* "animal" only). One *mens*: 460A 0023 ⟦s17⟧
+  *praedicet de Catone fortitudinem mentis* "predicate of Cato fortitude of mind" (set against *imbecillitatem corporis* "the
+  weakness of the body").
 - **Lemma differences from 7771's printing of the same lemma:** 398D *Primum oportet constituere quid sit nomen, et quid **sit**
   verbum, postea quid negatio* (7770) vs 7771 (296C) *… et quid verbum, postea quid **est** negatio*. Each translated as printed.
   405A (0004) *Sunt ergo ea quae sunt in voce earum quae sunt in anima passionum notae, et ea quae scribuntur eorum quae sunt in
@@ -399,6 +404,32 @@ is B is A"; *tu* "thou". First column = 7771's unless marked 7770.
   450A ⟦s44⟧–⟦s45⟧ *Est autem una oratio enuntiativa quae unum significat, vel conjunctione una. **Plures autem** quae plura et non
   unum, vel inconjunctae* (7771's *Plures autem*, two sentences); 450B ⟦s49⟧ *plures autem, quae plura, et non unum*; 450D ⟦s55⟧
   *Nomen ergo, et verbum dictio sit sola*; 451A ⟦s56⟧ *… significantem voce enuntiare* (no comma, as 7771). Each rendered as printed.
+  **Stint 8 (0020–0023; every lemma read at the plate pp. 231, 232, 234, 235; 7771 = its 0008–0009 Latin):**
+  **451D (0020 ⟦p1⟧)** *Harum autem, haec **simplex quidem** est enuntiatio, ut aliquid de aliquo …* vs 7771 *haec **quidem simplex**
+  est*; otherwise the same (English "this one indeed is a simple enunciation"). Boethius's quotations inside 0020: 452A ⟦s3⟧ and 453A
+  ⟦s20⟧ *haec quidem simplex est enuntiatio* (7771's order); 452D ⟦s14⟧ *Harum autem haec simplex quidem est* (the lemma's order, no
+  comma after *autem*); 453B ⟦s24⟧ *harum autem haec quidem **est simplex** enuntiatio*, no comma after *de aliquo*, the second sentence
+  run on; 453C ⟦s30⟧ the paraphrase *aliquid de quo* (see the `[cj:]` below). Each
+  rendered as printed.
+  **453C–D (0020 ⟦p3⟧, ONE italic indented paragraph, three sentences)** *Est autem simplex enuntiatio vox significativa …
+  Affirmatio vero est enuntiatio alicujus de aliquo. Negatio vero **est** enuntiatio alicujus ab aliquo.* vs 7771 (0008 ⟦p7⟧, ⟦p9⟧, two
+  lemmata) *Est autem simplex enuntiatio**,** vox …* / *… Negatio vero enuntiatio alicujus ab aliquo.* 7770: no comma after
+  *enuntiatio*, *est* in the negation sentence (English "But a negation is an enunciation"), the three in one paragraph. Boethius's
+  quotation at 457C (0021 ⟦s54⟧): ***Est autem** affirmatio enuntiatio alicujus de aliquo* (for *Affirmatio vero est*) and *Negatio
+  vero alicujus enuntiatio ab aliquo* (no *est*, *alicujus* before *enuntiatio*); also *quod est aliquid vel non est* (no comma).
+  Each rendered as printed.
+  **457C–D (0022 ⟦p1⟧)** *Quoniam autem est enuntiare et quod est non esse, et quod non est esse, et quod est esse, et quod non est
+  non esse, et circa ea … tempora similiter omne contingit quod quis affirmaverit negare, et quod negaverit affirmare; quare … omni
+  affirmationi **negatio est** opposita, et omni negationi affirmatio, et sit hoc contradictio …* (ONE sentence) vs 7771 (0009,
+  two lemma sentences) *… enuntiare, et quod est, non esse: et quod non est, esse: et quod est, esse: et quod non est, non esse; …
+  tempora, similiter … affirmaverit, negare, et quod **quis** negaverit, affirmare; … **est negatio** opposita, et omni negationi
+  affirmatio. Et sit hoc contradictio …* 7770: none of 7771's internal commas or colons, *quod negaverit* without *quis* (English
+  "what he has denied"), *negatio est opposita* order, *et sit* in the same sentence. Boethius's quotation at 458D ⟦s14⟧ has *quod
+  quis negaverit* (with *quis*: "what anyone has denied").
+  **459A (0023 ⟦p1⟧)** *Dico autem opponi ejusdem de eodem, non autem aequivoce, et quaecunque …* (ONE sentence) vs 7771 *… de eodem.
+  Non autem aequivoce …* (two). Boethius's quotations: 460C ⟦s21⟧ *Dico autem opponi ejusdem de eodem, non autem aequivoce* (as the
+  lemma); 460C–D ⟦s24⟧ *Et quaecunque caetera talium **determinamus** contra sophisticas importunitates* (present, for the lemma's
+  *determinavimus*: English "we determine" there, "we have determined" in the lemma). Each rendered as printed.
 
 ## §1. CONVENTIONS
 
@@ -474,6 +505,50 @@ is B is A"; *tu* "thou". First column = 7771's unless marked 7770.
   English "no truth or falsehood follows me".
 - **P98** (stint 7) 449B (0019 ⟦s30⟧) *aliud esse philisophum* → *philosophum*: the plate prints *philosophum* clearly (ours p230 at 300
   dpi, zoomed). Digitization fault, plate behind it. English "another to be a philosopher".
+- **P99** (stint 8) 452D (0020 ⟦s17⟧) *vel conjunctio ne una* → *vel conjunctione una*: the first printing hyphenates *conjun-|ctio ne
+  una* with a narrow gap inside the continued word (ours p231 at 600 dpi; w3 p232 the same); w2 p228 *conjun-|ctione una*. The phrase is
+  Boethius's quotation of the lemma (*vel conjunctione una*, ⟦s13⟧ four lines above, same column); *conjunctio ne una* does not construe.
+  A gap inside a hyphenated word is a line-break word division, not a word space (CLAUDE.md hyphen class); E11 toward w2. English "or
+  is one by conjunction".
+- **P100** (stint 8) 455D (0021 ⟦s32⟧) *aliquid vel non est; de tota utrorumque vi* → *non est, de tota*: the plate prints a comma
+  (ours p233 at 300 dpi, zoomed: *non est, de tota*; the semicolon is after *videretur* one line up, as TEI). A digitization fault,
+  plate behind it. English runs on with a comma.
+- **P101** (stint 8) 456C (0021 ⟦s40⟧) *et praeteritum porat* → *ponat*: the first printing prints *po-|r at* (ours p233 at 300 dpi
+  zoomed, w3 p234 the same: a broken *n*, its right stem gone, leaving *r* + gap); w2 p230 *po-|nat*. TEI *porat*, a non-word. The
+  first printing is not clear and does not construe; the sentence's own *ponat … et auferat* ×3 fixes the reading. E11 toward w2.
+  English "and posit and take away the past".
+- **P102** (stint 8) 457B (0021 ⟦s52⟧) *in prolationem tamen prior est* → *in prolatione*: the plate prints *in prolatione tamen*
+  (ours p234, zoomed). Digitization fault, plate behind it. English "is yet prior in proffering".
+- **P103** (stint 8) 457B (0021 ⟦s51⟧) *affirmationis tamen et negatinis esset genus* → *negationis*: the plate prints *negationis*
+  (ours p234, zoomed). Digitization fault. English "of affirmation and negation".
+- **P104** (stint 8) 458A (0022 ⟦s2⟧) *esse enuntiatone constituat* → *enuntiatione*: the plate prints *enuntiatione* (ours p234).
+  Digitization fault. English "establishes by enunciation".
+- **P105** (stint 8) 458D (0022 ⟦s11⟧) *sol aestate Cancro futurus est* → *sol aestate in Cancro futurus est*: the plate prints *in*
+  (ours p234 at 300 dpi, zoomed: *sol æstate in Cancro futurus est*). The TEI has dropped a word; plate behind it. English "the sun
+  in summer will be in Cancer".
+- **P106** (stint 8) 458C (0022 ⟦s10⟧) *post diligentissima ratione monstawbo* → *monstrabo*: the plate prints *monstrabo* (ours p234).
+  Digitization fault (a non-word the TEI has made). English "I shall show afterwards".
+- **P107** (stint 8) 458D (0022 ⟦s14⟧) *hujusmodi posse afirmationes negationesque* → *affirmationes*: the plate prints the *ffi*
+  ligature (ours p234, zoomed). Digitization fault. English "affirmations and negations".
+- **P108** (stint 8) 459C (0023 ⟦s3⟧) *in affirmat one enim album praedicatur* → *in affirmatione*: the first printing prints *affirmat
+  one* with a gap where the *i* stood (ours p235, w3 p236: a dropped sort); w2 p232 *affirmatione*. TEI = first printing, a non-word
+  run. E11 toward w2 (as P84, P85, P92). English "in the affirmation "white" is predicated".
+- **P109** (stint 8) 459C (0023 ⟦s4⟧) *utraeque simule sse falsae* → *simul esse*: the plate prints *simul es se* (ours p235: the space
+  after *simul*, the second *s* of *esse* worn; w3 p236 the same; w2 p232 *simul esse*). The TEI's *simule sse* has moved the space;
+  digitization fault, plate behind it. English "both be false at once".
+- **P110** (stint 8) 459C (0023 ⟦s5⟧) *si subjecta aut praedicta sint* → *praedicata*: the plate prints *præ-|dicata* (ours p235, w3
+  p236, w2 p232). Digitization fault (*praedicta* is a word, "foretold", and does not construe against *subjecta*). English "if they
+  are subjects or predicates".
+- **P111** (stint 8) 459D (0023 ⟦s9⟧) *de Catone Censurio* → *Censorio*: the first printing prints *Cens·rio* with a worn sort that
+  reads as neither *o* nor *u* (ours p235 at 600 dpi, w3 p236 the same); w2 p232 clearly *Censorio*; the next sentence prints *Cato
+  Censorius* (all copies). The TEI's *u* has no plate behind it; the first printing is not clear, so the base-text rule does not bind
+  (P83 precedent); E11 toward w2. English "Cato the Censor".
+- **P112** (stint 8) 460B (0023 ⟦s18⟧) *praedicavit et junxti* → *junxit*: the plate prints *junxit* (ours p235, heavily inked; w2 p232
+  *junxit*). Digitization fault (a non-word the TEI has made). English "predicated and joined".
+- **P113** (stint 8) 460D (0023 ⟦s27⟧) *penitus non habebit [0461A] est enim* → *non habebit : [0461A] est enim*: the first printing
+  sets a worn mark after *habebit* at the column foot (ours p235: one dot at x-height, the lower dot gone); w2 p232 *habebit :*; the
+  TEI has no mark. Worn-mark class (P95 precedent: filed so the Latin carries the mark the English follows). English "will not have
+  contradiction at all: for that is an opposition …".
 
 ## Stint 1 (chunks 0000–0002; 393A–398D; 2,298 Latin words)
 
@@ -1240,3 +1315,97 @@ foot, col. 452 whole** (foot strip of p231 already viewed: no notes).
   ⟦s17⟧ and the English stays "that it is necessary".
 
 - **Orchestrator ruling 2026-12-22, 443C (0017 ⟦s17⟧):** the polarity `[cj:]` STANDS, re-formed as `[cj: *nam oportere*; read *non oportere*]`. The fault is most likely the one-letter *nam*/*non*: *nam* has no construction with the accusative-and-infinitive after *dictum est*, while *dictum est non oportere* construes and gives exactly the sense *Alioqui* (⟦s18⟧) and ⟦s20⟧ require. The English keeps the printed *nam* ("for").
+
+## Stint 8 (chunks 0020–0023; 451D–462B; 4,564 Latin words)
+
+Pages collated word by word at the plate (300 dpi column crops; zooms at 300–600 dpi at 452D, 455D, 456C, 458D, 459C–D, 460D),
+first-printing second copy w3 (`pl64-w3.pdf`, (column + 13)/2) and second printing w2 (p228–p233) at every difference, every foot strip
+read full width: **p231 (the 451D lemma *Harum autem, haec simplex* to the foot, col. 452 whole), p232 (453/454), p233 (455/456), p234
+(457/458), p235 (459/460), p236 (col. 461 whole, col. 462 to *… an in utroque propositionum contradictio sit.*, 462B)**. Corners read
+on each (451/452 … 461/462). **Foot notes: none, any layer, pp. 231–236** (checked zero; p234 carries only the signature *PATROL. LXIV.
+15*). Text = TEI except P99–P113 (§2) and the sites below. Every lemma is an indented italic paragraph (451D, 453C, 457C, 459A), each
+ONE paragraph where 7771 splits it (lemma-difference list, §0). **Owed to stint 9: p236 from the centred head *DE SUBJECTIS ET
+PRAEDICATIS ENUNTIATIONUM.* (462B, below the end of 0023) to the foot of col. 462** (foot strip of p236 already viewed: no notes).
+
+- **0020 ⟦s30⟧ 453C *ergo hoc quod ait, aliquid de quo, simplicem affirmationem significavit*:** `[cj: *aliquid de quo*; read *aliquid de
+  aliquo*, "something of something"]`. Printed so in the first printing (ours p232) and in w2 p229. The clause quotes its own lemma
+  (*ut aliquid de aliquo, vel aliquid ab aliquo*, quoted correctly five times in 0020 and again in this same sentence's second half,
+  *quod ait aliquid ab aliquo*), and *aliquid de quo* "something of which" misnames it: a quotation that misnames its lemma (the 268C
+  class under the C13/C14 rulings). The English keeps the printed words ("something of which"). **Question below.**
+- **0020 ⟦s24⟧ 453B *hoc sequatur. harum autem*:** the first printing sets a point with lower case after (ours p232); w2 p229 and TEI a
+  comma. Worn-mark rule: TEI kept, English a comma. Same sentence, *affirmationum autem et nega-|tio;*: a speck that may be the upper
+  dot of a semicolon after *negationum* is a fault of ink, w2 and TEI a comma. Crux only.
+- **0020 ⟦s12⟧ *ea paululum differentes … neque enim simile videtur quod ait*:** *differre* "to defer" (he puts the mingled matters off a
+  little); *neque enim simile* "for neither does what he says seem alike" (the three lemmata do not look alike until the hyperbaton is
+  cut back). Literal.
+- **0020 ⟦s25⟧ *Multiplex autem vel cujus partes conjunctione copulantur, quae multa significat, vel quae conjunctione non jungitur*:**
+  odd as a division (a speech whose parts a conjunction couples is elsewhere *una conjunctione*, 447C), but it construes and is
+  printed so (ours p232, w2 p229). Rendered literally; crux only.
+- **0021 ⟦s6⟧ 454A *omnis enim diffinitio aut generis*:** *aut* printed in both printings (ours p232, w2 p229); *autem* ("every
+  definition of a genus") is what the argument wants, and *aut* has no answering disjunct. Not a polarity case, merely odd: crux only,
+  English "every definition, or of a genus".
+- **0021 ⟦s24⟧ *in resolutoriis*:** "in the *Resolutories*" (stint 1/3 practice, 7771 cruces); the definition quoted is *Prior
+  Analytics* 24a16.
+- **0021 ⟦s38⟧ *in tribus divisa sunt tempora*:** "divided into three" (the ablative after *in* with a verb of division).
+- **0021 ⟦s45⟧ *Rursus in compositis … cum verba et nomina … essent, oratio vero … prior*:** the *cum* clause never reaches a main verb
+  (the sentence closes on *ut ipse testatus est*); carried as printed, an anacoluthon in English too.
+- **0021 ⟦s23⟧ *vel si quis hominem definire volens dicat: Homo est, aut animal rationale mortale, aut hujusmodi coloribus, vel metallo facta simulatio*:** *simulatio* "semblance" (a painted
+  or cast man, the equivocal sense of *homo*).
+- **0022 ⟦s11⟧ 458D *sol aestate in Cancro futurus est*:** English "the sun in summer will be in Cancer" (P105, *in* on the plate).
+- **0023 ⟦s7⟧–⟦s15⟧ the two Catos:** *Orator* "the Orator", *qui exercitum duxit in Africam* "this one who led an army into Africa",
+  *Catone Marciae* "Marcia's Cato", *Cato Censorius* "Cato the Censor" (P111). Boethius identifies the Utica Cato as Marcia's and the
+  other as the Orator / Censor; the historical tangle (the Censor was not the general who died at Utica, and Uticensis did lead an army
+  in Africa) is a fact outside the text: crux only, nothing marked.
+- **0023 ⟦s11⟧ 459D *Et non omnino perimit negatio quod affirmatio constituit*:** *non omnino* by sense (C13 ruling): "does not at all do
+  away with" (the two propositions are about different Catos, so the negation destroys nothing of the affirmation; ⟦s14⟧–⟦s15⟧ both
+  are true). Logged for the blind read's *non omnino* sweep.
+- **0023 ⟦s30⟧ 461A–B *nec si ad aliud atque aliud referens dicat, nulla inde contradictio procreatur*:** both negatives carried: "nor if
+  he should speak referring to one thing and another, no contradiction is thence procreated". Printed so in the first printing (ours
+  p236, w3 p237) and w2 p233. Here the *nec si … nulla* series reads emphatically and gives the sense the passage requires (after
+  ⟦s29⟧ *nec si … fit … ulla … divisio*, the third case of no contradiction; ⟦s31⟧ continues *nec si … tempus sumatur*). Unlike 290C,
+  the emphatic reading agrees with the argument, so no polarity `[cj:]`; crux only. **Question below.**
+- **0023 ⟦s27⟧ *sed etiam si univocatio in negatione ponitur, illa oppositio contradictionem penitus non habebit*:** *univocatio*
+  "univocation" (⟦s28⟧ the special and the particular man taken univocally). Literal; P113 supplies the colon the English carries.
+- **0023 ⟦s34⟧ *catulus*:** "puppy" (a whelp sees in power before its eyes open).
+- **0023 ⟦s51⟧ 462B *Estque haec oppositio aut in qualitate oppositionum, aut in quantitate*:** *oppositionum* printed (ours p236, w3
+  p237); the same sentence continues *et de qualitate propositionum*, and ⟦s47⟧ has *quantitas propositionum*, so *propositionum* is
+  likely meant. A misnamed word that does not contradict its lemma: crux only, English "of oppositions".
+- **0023 ⟦s50⟧ *Quare quoniam contradictio in oppositione est, qualis autem oppositio hanc contradictionem faciat adhuc ignota est*:**
+  the *quoniam* clause has no apodosis; carried as printed.
+- **459C press variant:** w2 p232 *falsum altera reperiri*, first printing (ours and w3) *falsam alteram* = TEI. Crux only, no patch.
+- **461D worn mark:** *aut est. aut non est* (ours p236, a point with lower case after); w2 and TEI a comma. Worn-mark rule, TEI kept.
+- **Worn sorts, TEI right, nothing filed:** 451D *si·plex* (the lemma); 457A *negatio* speck; 459B a raised speck after *oppositio* (w2 no
+  mark); 460B *aequivocatio, ratio* (ours blotted, w3 a comma = TEI); 460D *determinamus* (ours worn, TEI right); 461A *In alia enim
+  parte albus est, in alia albus non est :* and 462A *dictionem faciat adhuc ignota est. Estque haec op-* (faint on ours, read on w3
+  p237 = TEI).
+- **Glossary rows (propose for §0):** *ternarius numerus* "the number three" (455A); *simulatio* "semblance" (455B); *annuere / abnuere*
+  "to assent / to refuse" (455C, as 7771); *disjungere* "to disjoin" (455C, 460B, as 7771); *auferre* "to take away" (455C–456C, as
+  7771); *vis* "force" (455C–456A, *tota vis*); *univocatio* "univocation" (460D); *univoce* "univocally" (454A, 461C); *catulus* "puppy"
+  (461B); *potestate / actu* "in power / in act" (461B); *importunitas* "importunity" (459A, as 7771); *litigium* "strife" (461C);
+  *consuetudo colloquendi* "custom of conversing" (461D); *Cancer* "Cancer" (458D); *quinarius / senarius* "five / six" (461B, *ad
+  quinarium … ad senarium*); *duplus* "double" (461B); *fortitudo / imbecillitas* "fortitude / weakness" (460A); *ambiguitas*
+  "ambiguity" (460B); *praeteritum / futurum / praesens tempus* "past / future / present time" (456B–C); *mistum* "mixed" (456B);
+  *aequaevus* "of equal age" (457B); *hyperbaton* "hyperbaton" (452C); *series* "series" (452C); *proferre / prolatio* as §0.
+- **Negations:** every printed negative in 0020–0023 carried. 0020: s8 *non simplex*; s12 *neque enim*; s14 *non unum*; s18 *non
+  unum*; s19 *nulla*; s24 *non unum*; s25 *non jungitur*; s28 *non disputat*; ⟦p3⟧ lemma *vel non est*. 0021: s1 *nec non*, *non
+  esse*; s3 *non esset*; s4 *non omnia*, *non esse*; s5 *non esse* ×2, *non videntes*, *non esse*; s6 *non est*, *non esse*; s7 *Neque
+  enim*, *non esse* ×3, *non de*; s9 *non potest*, *non sunt*; s10 *non esse* ×2; s11 *nihil*, *nisi*; s12–s20 *non est* / *non esse*
+  (each); s21 *non desistit*, *nec alio*; s22 *non esse*; s23 *non est*, *nec videns*, *neque … neque ullus*; s28, s29 *non inesse*;
+  s30 *non est*; s32 *non est* ×2; s33 *non est*, *non esse* ×2; s37 *non est*, *non solum* (its scope kept on *praesentis*: "not only
+  of the present time"), *non est*; s39 *non esse*; s40 *non solum*, *non esse* ×2, *non est*, *non fuit*, *non erit*; s41 *non esse*,
+  *non est* ×2; s45 *neque … neque … neque … neque*; s54 *non est*. 0022: lemma *non esse*, *non est* ×2, *non esse*; s1 *non esse* ×2;
+  s2 *non esse*, *non vivit*, *non est*, *non vivente*; s3 *non est*, *non vivente*, *non vivit*; s5 *non esse*, *non est*; s6 *non est*,
+  *non esse*; s7 *non esse* ×2, *non est* ×2; s8 *nec*, *non contradicat*, *nec*, *nulla*. 0023: lemma *non autem*; s1 *neque … neque*,
+  *non erit*, *nec aliqua*, *non est*, *non sunt*; s3 *non est*, *nec haec*; s4 *nulla*, *non est*, *neque … neque*, *nulla*, *nec non*
+  ("and also"); s5 *non perimunt*, *nihil*, *non dicimus*, *nec illa*; s6 *non faciet*; s9 *non occidit*; s11 *non omnino*; s13 *non
+  se*; s14 *non constituunt*; s15 *non occidit*, *nullo modo*; s16 *non fit*; s17 *non est*, *nulla*, *non oppositae*, *nec*; s20
+  *nulla*; s21 *non ita*, *non autem*; s22 *non sint*, *neque … neque*; s23 *non autem*, *nec*, *non sit*; s26 *non gravamur*; s27 *Non
+  enim*, *nulla*, *non habebit*; s28 *non ambulat*; s29 *non fit*, *nec si*, *non est*; s30 *non est*, *nec si*, *nulla*, *non sunt*; s31
+  *nec si*, *non sedet*; s32 *non sedere*; s34 *non videt* ×2; s35 *non aequivoce*; s38 *non esse* ×2, *non est*; s39 *non est*; s40
+  *neque … neque*; s41 *non dividat*, *non ad*; s45 *non est*, *non esse*, *nihil*, *non possunt*. None added. New markers: **1 `[cj:]`**
+  (453C *aliquid de quo*, a quotation misnaming its lemma); no `[sic:]`, no `[d:]`.
+- **Questions for the orchestrator:** (1) 453C `[cj: *aliquid de quo*; read *aliquid de aliquo*]`: does a misquotation of the lemma's
+  own example phrase take the `[cj:]` (268C class), or is it crux only? If crux only, the bracket comes out of 0020 ⟦s30⟧ and the
+  English stays "something of which". (2) 461A–B *nec si … nulla … procreatur*: crux only as filed (the emphatic double negative
+  agrees with the argument), or a `[cj:]` on *nulla*? (3) P111 *Censurio* → *Censorio* toward w2: the first printing's vowel is
+  worn in both copies, so the base-text rule was not applied; confirm.

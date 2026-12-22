@@ -1,0 +1,71 @@
+{
+ "_note": "Stint-scoped plate-read record, C14 stint 8 for 7770, 2026-12-22. MERGE INTO data/plate-reads.json under works.7770 (stint 9 writes data/briefs/7770-PLATE-READS-I.json). Collated word by word at 300 dpi (column crops), zooms at 300-600 dpi at the sites named; w3 (first printing, (column + 13)/2: p232, p234, p236, p237) and w2 (second printing, (column + 5)/2: p228-p233) at every difference; every foot strip read (no notes, any layer; p234 signature PATROL. LXIV. 15 only). p231 = the 451D lemma 'Harum autem, haec simplex quidem est enuntiatio' to the foot of col. 451 and col. 452 whole (the lines above were collated by stint 7). p236 = col. 461 whole and col. 462 to 462B '... an in utroque propositionum contradictio sit.' (end of chunk 0023); col. 462 from the head 'DE SUBJECTIS ET PRAEDICATIS ENUNTIATIONUM.' to the foot is owed to stint 9 (foot strip of p236 viewed: no notes).",
+ "7770": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf (first printing); PDF page = (column + 11)/2",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing), (column + 5)/2 here (p228-p233); raw/scans/pl064-w3/pl64-w3.pdf (first printing), (column + 13)/2 here",
+  "reads": [
+   {
+    "page": "p231",
+    "from": "0451D",
+    "to": "0452D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "451 / 452",
+    "found": "451D lemma (italic, indented; 'si plex' worn m) and col. 452 collated = TEI except 452D 'conjun-|ctio ne una' (a narrow gap after the hyphenated line break; w2 p228 'conjun-|ctione una'; TEI 'conjunctio ne'): P99; no foot notes"
+   },
+   {
+    "page": "p232",
+    "from": "0453A",
+    "to": "0454D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "453 / 454",
+    "found": "collated = TEI; 453C 'aliquid de quo' printed (w2 p229 the same; cj, paraphrase misnaming its lemma); 453B 'sequatur. harum' worn comma (w2 comma; crux); 453B 'nega-|tio;' speck (w2, TEI comma; crux); 453C-D lemma 'Est autem simplex enuntiatio ... Negatio vero est enuntiatio alicujus ab aliquo.' (italic, indented) = TEI; 454A 'omnis aut generis' (w2 the same; crux); no foot notes"
+   },
+   {
+    "page": "p233",
+    "from": "0455A",
+    "to": "0456D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "455 / 456",
+    "found": "collated = TEI except 455D 'vel non est, de tota' (plate comma, TEI semicolon): P100; 456C 'po-|r at' (broken n; w3 p234 the same; w2 p230 'po-|nat'; TEI 'porat'): P101; no foot notes"
+   },
+   {
+    "page": "p234",
+    "from": "0457A",
+    "to": "0458D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "457 / 458",
+    "found": "collated = TEI except 457A 'negationis' (TEI 'negatinis'): P103; 457B 'in prolatione' (TEI 'in prolationem'): P102; 458A 'enuntiatione' (TEI 'enuntiatone'): P104; 458C 'monstrabo' (TEI 'monstawbo'): P106; 458D 'sol aestate in Cancro' (TEI drops 'in'): P105; 458D 'affirmationes' (TEI 'afirmationes'): P107; 457C-D lemma 'Quoniam autem est enuntiare ...' (italic, indented) = TEI; foot: signature PATROL. LXIV. 15 only, no notes"
+   },
+   {
+    "page": "p235",
+    "from": "0459A",
+    "to": "0460D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "459 / 460",
+    "found": "collated = TEI except 459C 'affirmat one' (a dropped i; w3 the same; w2 p232 'affirmatione'): P108; 459C 'simul es se' (s worn; TEI 'simule sse'): P109; 459C 'prædicata' (TEI 'praedicta'): P110; 459D 'Cens rio' (worn sort, both first-printing copies; w2 'Censorio'; TEI 'Censurio'): P111; 460B 'junxit' (TEI 'junxti'): P112; 460D 'habebit' + worn mark (w2 colon; TEI none): P113; 459A lemma 'Dico autem opponi ...' (italic, indented) = TEI; heavy inking cols 460A-D read on w3 p236 and w2 p232; w2 press variant 459C 'falsum altera' (first printing 'falsam alteram' = TEI); no foot notes"
+   },
+   {
+    "page": "p236",
+    "from": "0461A",
+    "to": "0462B",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "461 / 462",
+    "found": "collated = TEI to 462B '... contradictio sit.'; two faint lines (461A 'In alia enim parte albus est, in alia albus non est :'; 462A 'dictionem faciat adhuc ignota est. Estque haec op-') read on w3 p237 = TEI; 461D 'est. aut non est' worn comma (w2 p233 comma; crux); 462B 'in qualitate oppositionum' printed (w3 the same; crux); col. 462 from the head 'DE SUBJECTIS ET PRAEDICATIS ENUNTIATIONUM.' owed to stint 9; no foot notes"
+   }
+  ]
+ }
+}
