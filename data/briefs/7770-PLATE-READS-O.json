@@ -1,0 +1,61 @@
+{
+ "_note": "Stint-scoped plate-read record, C14 stint 15 for 7770, 2026-12-22. MERGE INTO data/plate-reads.json under works.7770 (stint 16 writes its own file). Collated word by word at 300 dpi (column strips), zooms at 600 dpi on p264 (517D Greek), p266 (522A table, 522B finito and negative example lines); w3 and w2 opened at every site in question (w3 p265 and p267, w2 p260 and p262); every foot strip read full width.",
+ "7770": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf (first printing); PDF page = (column + 11)/2",
+  "second_witness": "raw/scans/pl064-w3/pl64-w3.pdf (first printing), (column + 13)/2 here (p265, p267 opened; 517D Greek at 600 dpi); raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing, reset), (column + 3)/2 here (p260, p262 opened; 517D Greek at 600 dpi)",
+  "reads": [
+   {
+    "page": "p264",
+    "from": "0518B",
+    "to": "0518D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "517 / 518",
+    "found": "from the 518B lemma 'Neque enim quemadmodum' (the debt from stint 14) to the foot: col. 518 upper to 518D 'terminemus.', a full-width rule, the full-width centred head LIBER QUARTUS. (where the TEI puts it; no separate prooemium head, no dedication), then the Book IV prooemium in two columns, left headed 517D ('Est siquidem libri hujus' … 'lectoris et diligentiae'), right 518D ('et studio' … 'ab Aristotele su-'); collated = TEI; 517D Greek 'Περὶ ἐρμηνείας' at 600 dpi on ours (breathing ink-filled), w3 p265 and w2 p260 (both a smooth breathing, comma form, over epsilon; no rough breathing on any copy) = TEI ἐρμηνείας, carried verbatim, crux; band C beside the line above the TEI [0518C] (positional); no foot notes"
+   },
+   {
+    "page": "p265",
+    "from": "0519A",
+    "to": "0520D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "519 / 520",
+    "found": "collated = TEI (worn sorts only: 'ambnlat', 'omuino', 'rcxio', all read as TEI); the head DE ENUNTIATIONIBUS INFINITIS. printed in small capitals in col. 520 directly above the 520B lemma 'Quoniam autem est affirmatio', where the TEI puts it; 519B 'infiniti. Sed quoniam' printed as two sentences inside the TEI's one s9 (kept, Pattern 8); 519C 'Qualitate igitur potius quam nulla discrepant quantitate' = TEI (crux); no foot notes"
+   },
+   {
+    "page": "p266",
+    "from": "0521A",
+    "to": "0522D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "521 / 522",
+    "found": "collated = TEI except P166 (522A table row 'Nullus homo ambulat' printed without the TEI's stop); the table set as text, its first two rows at the foot of col. 521 above PATROL. LXIV., the rest at the head of col. 522; 522A 'Propositionum aliae sunt ex finito nomine, aliae ex finito' printed so on ours (600 dpi), w3 p267 and w2 p262 (polarity [cj:]); 522B 'negativa autem est, ut est non homo ambulat' printed so on all three copies (polarity [cj:]); 522C 'ostendi dicens' on all three (crux); 521D 'Sunt enim infinitae propositiones simplices' = TEI (crux); signature '17' at the foot; no foot notes"
+   },
+   {
+    "page": "p267",
+    "from": "0523A",
+    "to": "0524D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "523 / 524",
+    "found": "collated = TEI; 523A 'cum diffinitio verborum, daretur' comma printed; 523D 'est non infinitum verbum' printed; the 524D lemma 'Quando autem est tertium adjacens' begins at the foot of col. 524 ('Dico autem, ut est justus homo. Est tertium dico adjacere'); no foot notes"
+   },
+   {
+    "page": "p268",
+    "from": "0525A",
+    "to": "0526D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "525 / 526",
+    "found": "cols. 525 and 526 to the end of the full-width list 'Affirmatio simplex. / Homo justus est. Oppositio una. Homo justus non est / Affirmatio ex infinito. / Negatio ex infinito. / Homo non justus est. Oppositio una. Homo non justus non est.' that crosses both columns between 525D/526D and the text below; collated = TEI except P166 (list row 'Homo justus non est' printed without the TEI's stop); 526C s37 'homo justus est, homo est non justus, non est non justus homo, non est justus homo' = TEI; no foot notes. The text BELOW the list (0050, 525D 'Simplices in supraposita descriptione' and 526D 'est primo praedicatur sive postea') was read as part of this page visit but belongs to stint 16's chunk; collated = TEI there too"
+   }
+  ]
+ }
+}

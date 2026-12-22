@@ -259,6 +259,11 @@ is B is A"; *tu* "thou". First column = 7771's unless marked 7770.
   507C.
   **Stint 14 (0041–0045): no *placit-* site** (grep of the five Latin chunks: zero). Running total 39 of 40; the fortieth lies beyond
   518A.
+  **Stint 15 (0046–0049): no *placit-* site** (grep of the four Latin chunks: zero). ⚑ **The fortieth token is found, and it is not
+  a site:** a grep of all 95 Latin chunks returns 40 *placit-* tokens, every one in 0008–0016 (0008 twelve, 0009 ten, 0010 four,
+  0011 three, 0015 one, 0016 ten), and the twelfth in 0008 is the chunk's frontmatter `incipit:` line (*Nomen igitur est vox
+  significativa, ad placitum, sine*), a copy of site 1 (419C lemma), not text. Stint 7's grep counted it. **The list is complete at
+  39 sites; no *placitum* site remains for any later stint** (0050–0094 have none).
 - ***animus*** (rendered "mind", as 7769; tier split pending "mind"/"spirit"): 74 hits. Logged: 395A s39 *in animi intellectibus*
   "in the understandings of the mind"; 395B s40 *intellectus animi* "the understandings of the mind"; 395C s41 *animi medius …
   intellectus* "the mediating understanding of the mind"; 395C s44 *conceptiones animi* "the conceptions … of the mind"; 396A s53
@@ -325,6 +330,9 @@ is B is A"; *tu* "thou". First column = 7771's unless marked 7770.
   doublet is visible only in the Latin, logged for the tier's "mind"/"spirit" ruling); 509D ⟦s32⟧ *et animi quoque ratione* "and also
   in the reason of the mind". *Anima* 509D ⟦s33⟧ *Anima vero velut alligata corporibus* "But the soul as though bound to bodies"
   (kept apart). None in 0042–0045.
+  Stint 15 (0046–0049, 1 *animus* site, "mind"; no *anima*, no *mens*): 524C 0048 ⟦p1⟧⟦s54⟧ *quod si quis ad illa revertitur vel hic
+  intendit animum* "but if anyone returns to those or directs his mind here". (*animal*, *animalia* 520A 0046 ⟦s27⟧, ⟦s29⟧: "animal",
+  not this term.)
 - **Lemma differences from 7771's printing of the same lemma:** 398D *Primum oportet constituere quid sit nomen, et quid **sit**
   verbum, postea quid negatio* (7770) vs 7771 (296C) *… et quid verbum, postea quid **est** negatio*. Each translated as printed.
   405A (0004) *Sunt ergo ea quae sunt in voce earum quae sunt in anima passionum notae, et ea quae scribuntur eorum quae sunt in
@@ -668,6 +676,24 @@ is B is A"; *tu* "thou". First column = 7771's unless marked 7770.
   necesse …* vs 7771: ***Non** tamen hoc vel illud*; *Quare manifestum est, quoniam*; 7771 runs on with *Neque enim quemadmodum …*
   (7770's next lemma, 518B, stint 15's). ⚑ *Nam* is on all three copies (ours p264 at 600 dpi, w3, w2 p260): the polarity `[cj:]`
   below.
+  **Stint 15 (0046–0049; every lemma read at the plate, pp. 264, 265, 267–268; 7771 = its 0016 ⟦p3⟧ s5 and 0017 ⟦p2⟧, ⟦p4⟧, ⟦p6⟧):**
+  **518B (0046 ⟦p1⟧)** *… possibilibus tamen esse vel non esse, sed quemadmodum dictum est.* vs 7771 (0016 ⟦p3⟧⟦s5⟧, the end of its
+  517B lemma): *esse, vel non esse*. English "yet possible to be or not to be" (7771's words, its comma dropped).
+  **520B–C (0047 ⟦p1⟧)** 7770 sets in ONE italic paragraph (nine sentences) what 7771 sets as two lemmata (0017 ⟦p2⟧ and ⟦p4⟧) with a
+  commentary paragraph between. Within it: *et innominatum. Unum autem* and *nomen infinitum. Unum enim* (stops; 7771 commas through
+  one sentence); *non verbum dico, sed infinitum.* vs 7771 *sed infinitum **verbum***; ***Erit** omnis* (capital, new sentence) vs
+  7771 *verbum; erit*; *negatio est, est enim* vs 7771 *negatio est. Est enim*; *vel **fit*** vs 7771 *vel **sit*** ("comes about" /
+  7771 "be"); *ex his sunt quae sunt posita, consignificant* vs 7771 *posita. Consignificant*; *deinde, est non homo* (comma) vs 7771
+  *deinde est non homo*; *non est omnis non homo, et in extrinsecus temporibus* (one sentence) vs 7771 *non homo. Et in extrinsecus*.
+  Translated as 7770 prints, 7771's English otherwise kept ("in the times outside the account is the same").
+  **524D–525A (0049 ⟦p1⟧)** *Quando autem est tertium adjacens praedicatur* vs 7771 (0017 ⟦p6⟧) *est tertium**,** adjacens*; *Dico autem,
+  ut est justus homo. Est tertium dico adjacere* vs 7771 *ut est justus homo **est**, tertium dico adjacere* (7770 has no second
+  *est* and a stop before *Est tertium*; the plate p267 confirms both); *quatuor erunt istae, quarum duae … **sese** habebunt* vs 7771
+  *istae quarum … **se** habebunt*; *aut justo adjacebit, aut non justo. Quare etiam negatio.* vs 7771 one sentence; *ex **iis** quae
+  subscripta sunt, est justus homo. Hujus negatio, non est* vs 7771 *ex **his** … sunt. Est justus homo. Hujus negatio: Non est*;
+  *hoc loco et non est, justo* (comma) vs 7771 *et non est justo*. 7770 closes the lemma at *sic sunt disposita.*; 7771 runs on in
+  the same lemma with *Similiter autem se habent …* (7770's next lemma, stint 16's). English per 7770, in the house example style
+  ("man is just", "man is not not-just"; 7771 "a man is just").
 
 ## §1. CONVENTIONS
 
@@ -941,6 +967,10 @@ is B is A"; *tu* "thou". First column = 7771's unless marked 7770.
   (ours p263). Digitization fault. English "one is true".
 - **P165** (stint 14) 516B (0045 ⟦p2⟧⟦s13⟧) *dicens, eras fiet* → *cras fiet*: the plate is clear *cras* (ours p263). Digitization
   fault. English "it will come about tomorrow".
+- **P166** (stint 15) 522A (0047 ⟦p8⟧⟦s1⟧) table row *Omnis homo ambulat Nullus homo ambulat.* → no stop after *ambulat*; and 525
+  (0049 ⟦p4⟧⟦s3⟧) list row *Homo justus non est.* → no stop. Both plate rows end bare (ours p266 at 600 dpi and w3 p267 for the
+  first; ours p268 for the second; w2 p262 also bare at 522A), as do their neighbouring rows, which the TEI also leaves bare.
+  Digitization punctuation. The English carries the plate (no stop in either row); ⟦s⟧ numbering unaffected.
 
 ## Stint 1 (chunks 0000–0002; 393A–398D; 2,298 Latin words)
 
@@ -2607,3 +2637,135 @@ Theocritus"; *Virgilius* "Virgil"; *Plato*; *Sagittarius; Aquarius*; *Athenae* "
   *non*). No `[sic:]`, no `[d:]`.
 - **Pending patches:** P158–P165 (§2): 5 digitization faults (P158, P160, P161, P164, P165), 1 digitization punctuation (P163), and
   2 E11 on worn first-printing sorts toward w2 (P159, P162).
+
+## Stint 15 (chunks 0046–0049; 518B–525; 3,752 Latin words)
+
+Stint 15 (C14, Opus, 2026-12-22). Pages collated word by word at the plate (300 dpi column strips, 600 dpi zooms at 517D, 522A and
+522B), first-printing second copy w3 (`pl64-w3.pdf`, (column + 13)/2: p265, p267 opened) and second printing w2
+(`patrologiaecurs12unkngoog.pdf`, (column + 3)/2: p260, p262 opened) at every site in question, every foot strip read full width:
+**p264 (from the 518B lemma *Neque enim quemadmodum*, the debt from stint 14, to the foot: the LIBER QUARTUS head and the prooemium
+cols. 517D/518D), p265 (519/520), p266 (521/522), p267 (523/524), p268 (525/526, through the full-width 525 list and the lines
+below it)**. Corners read on each (517/518 … 525/526). **Foot notes: none, any layer, pp. 264–268** (checked zero). Text = TEI
+except P166 (§2). Plate reads in `data/briefs/7770-PLATE-READS-O.json`.
+
+- **How Book IV opens on the plate (p264).** Col. 518 runs down to 518D *prolixitatem voluminis terminemus.*; a full-width rule;
+  the head **LIBER QUARTUS.** set full width and centred; then two columns, the left headed with band **D** in the gutter and numbered
+  by the TEI 517D (*Est siquidem libri hujus … lectoris et diligentiae*), the right 518D (*et studio, cupientis … ab Aristotele su-*).
+  The column numbers therefore step back from 518 to 517 at the head, which is why the TEI (and the chunk) set a bare `[0517]` in
+  its own paragraph (⟦p3⟧) before `[0517D]`. No separate head for the prooemium, no dedication, no ornament: Boethius's prooemium
+  (on the obscurity of the book, the two commentaries, and the promised *breviarium*) runs straight into the commentary at 519A
+  (*Nunc vero quoniam ab Aristotele supra monstratum est …*) with no break, in the same paragraph (⟦p4⟧). Translated as printed,
+  no comment of ours: `## BOOK FOUR.`, the bare `⟦p3⟧ ⟦s1⟧ [0517]` mirrored (precedent 0034 `## BOOK THREE.`), then ⟦p4⟧.
+- **Head DE ENUNTIATIONIBUS INFINITIS. (standing-heads ruling).** Printed on p265, col. 520, in small capitals centred directly above
+  the 520B lemma *Quoniam autem est affirmatio*, exactly where the TEI puts it (the last line of 0046). Translated: `## ON INFINITE
+  ENUNCIATIONS.` (7771's English head, with 7770's printed stop).
+- **517D Greek *Περὶ ἐρμηνείας* (the owed breathing read).** At 600 dpi: ours p264 ink-filled (no decision); **w3 p265 and w2 p260 both
+  set a smooth breathing over the epsilon** (a comma-form mark, head on top and tail descending on its right; a rough breathing would
+  turn the other way). Correct Greek is ἑρμηνείας; Migne prints ἐ on both copies that can be read. TEI ἐρμηνείας = plate: no patch,
+  carried verbatim (C1 Greek rule). *Περὶ*: the accent on iota is not separable from the sort at any resolution; TEI's grave kept.
+  The only Greek in the range.
+- **`[cj:]` 522A (0048 ⟦p1⟧⟦s1⟧, polarity, *finito* for *infinito*):** *faciens hujusmodi divisionem principalem, ut sit:
+  Propositionum aliae sunt ex finito nomine, aliae ex finito.* All three copies print *finito* twice (ours p266 at 600 dpi, w3 p267,
+  w2 p262), so it is Migne's. As printed the "principal division" divides propositions into the finite and the finite; the
+  sentence's own lead-in names the two members (*quae ex infinito nomine, et finito nomine fiunt*), and so do 521A ⟦s11⟧ (*aut
+  ex infinito … aut ex simplici et finito*) and 521B ⟦s15⟧ (*aliae … ex infinito nomine subjecto, aliae vero ex finito*), each time
+  infinite first. One member lost its privative *in-*, which reverses that member: polarity class by effect. The bracket goes on the
+  first *ex finito nomine*, since Boethius puts the infinite first all three times; the fault could equally sit on the second, and
+  the gloss is the same either way. English: "some are from a finite name [cj: *ex finito nomine*; read *ex infinito nomine*, "from an
+  infinite name"], others from a finite." No patch (the plate prints it).
+- **`[cj:]` 522B (0048 ⟦p1⟧⟦s4⟧, polarity, dropped *non*):** *Si negativa, negativam servaret enuntiationem, negativa autem est, ut
+  est non homo ambulat.* All three copies print the example without a second *non* (ours at 600 dpi, w3, w2). The sentence gives the
+  example of a NEGATIVE that the infinite name keeps negative, and prints the affirmative of ⟦s3⟧ word for word (*ut est non homo
+  ambulat*). The argument requires *non homo non ambulat*, the negative from an infinite name in Boethius's own table (522A ⟦p6⟧).
+  English: "but a negative is, as is not-man walks [cj: *non homo ambulat*; read *non homo non ambulat*, "not-man does not walk"]."
+  No patch.
+- **0048 ⟦s12⟧ 522C *Qualis autem debeat esse propositio de qua tractat, ostendi dicens, unum autem oportet esse …*:** *ostendi* on all
+  three copies. It parses (first person perfect, "I have shown"), but what follows *dicens* is Aristotle's lemma (520B), so the sense
+  wants *ostendit* ("he showed, saying"). A merely odd reading that construes: rendered as printed, "I have shown, saying", crux only.
+  **Question for the orchestrator** whether this is rather a `[sic:]` (no printing gives *ostendit*).
+- **0047 ⟦s24⟧ 521C–D *Sunt enim infinitae propositiones simplices hae: homo ambulat, homo non ambulat*:** = plate. These are the
+  *indefinitae* of the table (522A ⟦p3⟧ *Indefinitae ex simplici nomine subjecto*); Boethius calls the indefinite *infinitae* here.
+  Not a reversal (both privative); rendered "the infinite simple propositions", crux only.
+- **0046 ⟦s17⟧ 519C *Qualitate igitur potius quam nulla discrepant quantitate*:** = plate p265. The sense wanted is "by quality rather
+  than by any quantity"; *nulla* after *quam* reads as an emphatic negative agreeing with the argument (they do not differ in
+  quantity), not a reversal of its clause. Rendered literally, negative carried: "They differ therefore by quality rather than by no
+  quantity." Crux only. **Flag for the blind read.**
+- **0046 ⟦s30⟧ 520A *sed non est verum homo ambulat, si non homo ipse ambulet*:** the *si non homo ipse ambulet* can be "if man himself
+  does not walk" (as ⟦s34⟧ *nisi ipse homo ambulet*) or "if not-man itself walks" (the horse, ox, lion). Rendered "if man himself does
+  not walk", the negative carried; the second reading noted here. Crux only.
+- **0046 ⟦s9⟧ 519B:** *… adjectione nominis infiniti. [0519B] Sed quoniam propositiones omnes …*: two printed sentences in one TEI ⟦s⟧
+  (= plate *infiniti. Sed*). Pattern 8: stop kept inside ⟦s9⟧. ⟦s9⟧'s second sentence, like 0047 ⟦s6⟧ (*Sed quoniam cum de nomine
+  loqueretur … profertur.*), is a *quoniam* clause with no main verb before the printed stop: rendered as printed.
+- **0047 ⟦s2⟧ 520D *homo rationalis … ut totus intellectus sit homo rationabilis est*:** = plate. *rationabilis* for the *rationalis* of
+  the same example: both rendered "rational", since the example is one. Crux only.
+- **0047 ⟦s9⟧ 521A *Quandoque in nomine infinitum etiam nomen dicitur*:** rendered "Since at times under name an infinite name too is
+  spoken of" (*quandoque* as causal, the clause giving the reason for *necesse est*). Crux only.
+- **0048 ⟦s5⟧ 522B *Verba vero quae sunt infinita juncta in propositione non affirmationem, sed perficere negationem*:** an
+  accusative-infinitive with its governing verb (*noverat*, ⟦s3⟧) before two printed stops. Rendered "But that verbs which are
+  infinite, joined in a proposition, effect not an affirmation, but a negation, …", the "that" carrying the dependency. Crux only.
+- **0048 ⟦s22⟧ 523A *cum diffinitio verborum, daretur*:** the comma between subject and verb is printed (p267). Kept: "when the
+  definition of verbs, was given".
+- **0048 ⟦s38⟧ 523D–524A (the Stoics):** *ut esset non homo ambulat negatio … cum dicimus non homo, an infinitum nomen esset, an vero
+  finitum cum negatione conjunctum*: the point is the ambiguity, so the English leaves both *non homo* UNHYPHENATED here ("not man
+  walks", "not man"), against the house hyphen for the infinite name, which would settle the question the sentence leaves open.
+- **0049 ⟦s20⟧–⟦s27⟧ 525D–526B *Socrates philosophus est*:** the same Latin is read two ways (*Socrates-philosopher exists* = lives;
+  *Socrates is a philosopher*). The English keeps one rendering of the printed example both times, word for word, "Socrates
+  philosopher is" (and "Socrates philosopher lives", "Socrates philosopher"), so the ambiguity Boethius is exploiting survives; the
+  glosses inside ⟦s25⟧ (*Socratem philosophum esse atque vivere* / *Socratem philosophari et philosophum esse*) are rendered in
+  ordinary English. *Lycaeo* "the Lyceum".
+- **0049 ⟦s11⟧ 525C *in quibus est tertium adjacens est, secundum praedicatum*:** *secundum praedicatum* = "according to the predicate"
+  (answering *de subjecto considerationem fecit* in the same sentence), not "the second predicate". Crux.
+- **0049 ⟦s37⟧ 526C:** the four propositions are listed *homo justus est, homo est non justus, non est non justus homo, non est justus
+  homo* (= plate), in a different order and word order from the lemma (⟦s8⟧–⟦s11⟧) and the list (⟦p3⟧–⟦p6⟧). House example style
+  throughout ("man is just, man is not-just, man is not not-just, man is not just"); order as printed.
+- **0049 lemma ⟦s1⟧ *Quando autem est tertium adjacens praedicatur*:** without 7771's comma after *tertium*; rendered "But when is is
+  predicated third adjacent" (*tertium adjacens* "third adjacent", §0). In the commentary the cited word is quoted ("is"); where
+  Boethius re-quotes the lemma's clause (⟦s5⟧, ⟦s10⟧) it is set as in the lemma.
+- **Tables and list.** 521/522 (0047 ⟦p3⟧–⟦p14⟧): one English row per printed row, two cells ` | ` (§1 conv. 4); the last row's *amb.*
+  (printed abbreviation, for width) is expanded "walks", the row kept as the TEI's two ⟦s⟧. 525 (0049 ⟦p3⟧–⟦p6⟧): the TEI `<list>`
+  carried as the chunk's four bullets with their ⟦s⟧, in the plate's reading order (row by row across both columns). Stops: P166.
+- **`non omnino` / *omnino* sites:** one *omnino*, no *non omnino*: 520D 0047 ⟦s4⟧ *aut omnino nomen esset* "was either altogether a
+  name".
+- **Running lists:** *placitum* none, and the list is now closed at 39 (the fortieth token is 0008's frontmatter incipit; §0).
+  *animus* 1 site "mind" (524C); no *anima*, no *mens* (§0). Lemma differences for 518B, 520B, 524D logged (§0).
+- **Anchors:** every column anchor reproduced in order (script check), mid-sentence where the chunk sets it: 0046 ⟦s5⟧ "he has not
+  [0518C] posited", ⟦s27⟧ "But not [0520A] Socrates walks", ⟦s33⟧ "in that which is, [0520B] man walks"; 0047 ⟦s24⟧ "man does not
+  [0521D] walk"; 0048 ⟦s56⟧ "only those contrajacent [0524D] contradictorily" (*solum [0524D] contradictorie*); 0049 lemma ⟦s5⟧ "to
+  just, [0525A] or to not-just", ⟦s16⟧ "the whole [0526A] proposition". The bare `[0525]` opening the 525 list kept as the chunk sets
+  it. ⟦p⟧/⟦s⟧ markers identical to the Latin in all four chunks; frontmatter copied verbatim; both heads mirrored.
+- **Lemmata:** italic paragraphs 0046 ⟦p1⟧, 0047 ⟦p1⟧, 0049 ⟦p1⟧. Boethius's quotations of them inside the commentary are roman.
+
+**Terms §0 lacks (used here; propose for the glossary):** *breviarium* "breviary" (518D, the promised abridgement); *commentatio*
+"commentation" (held); *diffusio; diffundere; diffuse* "diffusion; to diffuse; diffusely"; *stylus* "style" (manner, 518D);
+*altitudo* "depth"; *subtilitas* "subtlety"; *prolixitas* "prolixity"; *ambulabilis* "able to walk"; *particularitas;
+universalitas* "particularity; universality"; *proprietas* "property"; *privatio* "privation" (held); *subripere* "to steal away"
+(522D); *subauditio* "understanding beneath" (523A; from *subaudire*); *perficere* "to effect" (522B); *privare ac destruere* "to
+deprive and destroy" (524B); *contrajacens* "contrajacent" (held); *extrinsecus* (of times) "outside" (7771); *ratio* (lemma 520C)
+"account" (7771); *disputare* "to dispute"; *philosophari* "to philosophize"; *Lycaeum* "the Lyceum"; *Stoici* "the Stoics" (held).
+
+- **Negations:** every printed negative in 0046–0049 carried (checked by script, sentence by sentence, against the Latin; the five
+  count-differences it reports are *non posse*/*non possit* rendered "cannot"). 0046: lemma *Neque … non sunt … non esse*; ⟦p2⟧ s3
+  *Non enim*; s4 *non eumdem*, *minime*; s5 *non utraque*; s7 *non sunt*, *non sint*; s8 *Non enim*; s10 *nulla*; ⟦p4⟧ s1 *non
+  hanc … nisi*, *nihil labori*; s5 *non stabili neque*; s6 *non homo*; s8 *non homo*; s11 *non homo*; s13 *non homo* ×2; s14 *non
+  homo* ×2; s17 *nulla*; s19 *non homo*; s20 *non est necesse*; s21 *non ambulare*; s25 *Nisi*, *non est verum*; s27 *Non autem*,
+  *nisi*, *non homo*; s28 *non homo*, *non quidem*; s30 *non homo*, *non est verum*, *si non*; s33 *Non etiam*, *nisi*, *non homo*;
+  s34 *non homines*, *non homo*, *non autem*, *nisi*; s35 *non homo*. 0047: lemma s3 *non homo*, *non dico*; s5 *non currit, non
+  verbum*; s7 *nulla*; s8 *non est* ×2, *non homo* ×2; s9 *non est* ×2, *non homo* ×2; ⟦p2⟧ s6 *non esset*; s12 *non homo*; s24 *non ambulat* ×2, *non homo* ×2, *nullus*; s25 *non homo* ×2, *nullus*; s26 *non ambulat*; s27 *non homo* ×2, *non ambulat*;
+  table rows ⟦p4⟧–⟦p14⟧ every *non*/*Nullus*. 0048: s1 (the `[cj:]`); s2 *non solum*; s3 *non homo*; s4 *non homo* (and the `[cj:]`);
+  s5 *non affirmationem*; s10 *non homo*; s11 *non homo*; s13 *non homo*, *non diceret*, *non vocaret*, *non homo*; s14 *non currit*,
+  *non simpliciter*; s18 *Neque … unquam ulla … non possit*; s20 *non est nomen*, *non potest*; s23 *non est dubium*, *nulla*; s24
+  *non posse*; s25 *nulla ratione*, *nihil*, *non debet*; s26 *non homo*; s28 *Ne*, *non potest*, *nemo*, *nec*; s29 *nulla …
+  unquam*; s31 *non ambulat*; s32 *non jam*, *non* (the particle), *non ambulat* ×2, *non ambulare*, *non posse*; s33 *non
+  infinitum*, *non particula*; s34 *nullam*; s36 *non … jam*; s38 *non homo* ×2; s41 *non ambulat*; s42 *non etiam*; s44 *Neque*;
+  s45 *non est*, *non necesse*; s46 *non homo*, *non negatio*; s47 *non homo*, *non homine*; s48 *non ambulat*, *non potius*; s49
+  *non ambulat*, *non … praedicat*; s53 *Non est*; s56 *non solum*. 0049: lemma s4 *minime*; s5 *non justo*; s9 *non est*; s10 *non
+  justus*; s11 *non est non justus*; s12 *non est*, *non justo*; ⟦p2⟧ s5 *non enim*; s7 *non ita*; s8 *non tertium*; s10 *non
+  quoniam*; s11 *non etiam*; s15 *non praedicatur*; s16 *non quasi*; s17 *non constituit*, *non dixit*; s18 *Non enim*; s23 *non
+  etiam*; s25 *non jam*; s27 *non simpliciter*; s30 *nihil*; s36 *non subjectum*; s37 *non justus* ×2, *non est* ×2; list ⟦p4⟧ s3,
+  ⟦p6⟧ s1, s3. None added, none dropped.
+- **New markers:** two `[cj:]`, both polarity, both in 0048: 522A ⟦s1⟧ (*finito* for *infinito*) and 522B ⟦s4⟧ (dropped *non*). No
+  `[sic:]`, no `[d:]`.
+- **Pending patches:** P166 (§2): digitization punctuation, two unprinted stops in the table and list rows.
+- **Owed to stint 16:** nothing from p268: its text below the 525 list (0050 ⟦s1⟧–⟦s4⟧, 525D *Simplices in supraposita descriptione*
+  … 526D *ad pau-*) was collated in this visit (= TEI) and its foot strip read (no notes), recorded in the p268 entry. Stint 16 opens
+  at p269 (527/528).
