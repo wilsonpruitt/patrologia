@@ -1,0 +1,71 @@
+{
+  "_note": "Stint-scoped plate-read record, C14 stint 14 for 7770, 2026-12-22. MERGE INTO data/plate-reads.json under works.7770 (stint 15 writes its own file). Collated word by word at 300 dpi (column strips), zooms at 600 dpi on p259, p260 and p264; w3 and w2 opened at every difference; every foot strip read full width.",
+  "7770": {
+    "series": "pl",
+    "volume": 64,
+    "scan": "raw/scans/pl064/pl064.pdf (first printing); PDF page = (column + 11)/2",
+    "second_witness": "raw/scans/pl064-w3/pl64-w3.pdf (first printing), (column + 13)/2 here (p260, p261, p264 opened); raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing), (column + 3)/2 here (p255, p256, p258, p260 opened)",
+    "reads": [
+      {
+        "page": "p259",
+        "from": "0507C",
+        "to": "0508D",
+        "depth": "full",
+        "date": "2026-12-22",
+        "corners_checked": true,
+        "corners_read": "507 / 508",
+        "found": "from the 507C lemma 'At vero neque hoc differt' to the foot of col. 508 (the debt from stint 13); collated = TEI except P158 (508C prediceretur -> praediceretur, digitization), P159 (508D propositionem -> propositionum, worn in ours and w3, w2 clear; E11), P160 (508D vero evenire -> vere, broken e; w2 clear), P161 (508D ut ex necessitate est -> fiat, worn fi ligature in ours and w3, w2 clear); band 508A printed beside 'Eventum necessarium' and absent from the TEI (crux only, per ruling); 507C 'erit, Quod si' a spatter (w3 point = TEI); 508A 'sunt ;' 'futura ;' spatters (w3 commas = TEI); no foot notes"
+      },
+      {
+        "page": "p260",
+        "from": "0509A",
+        "to": "0510D",
+        "depth": "full",
+        "date": "2026-12-22",
+        "corners_checked": true,
+        "corners_read": "509 / 510",
+        "found": "collated = TEI except P162 (509D falcultate -> facultate, a raised short sort in ours and w3 reading as a non-word, w2 clear; E11); the 510B lemma 'Et quoniam est omnino' and the 510C commentary read; no foot notes"
+      },
+      {
+        "page": "p261",
+        "from": "0511A",
+        "to": "0512D",
+        "depth": "full",
+        "date": "2026-12-22",
+        "corners_checked": true,
+        "corners_read": "511 / 512",
+        "found": "collated = TEI except P163 (512B 'id est; et esse' -> comma, clear on the plate; digitization punctuation); 511A 'de possibilitate Philo enim' printed with no stop (= TEI, crux); no foot notes"
+      },
+      {
+        "page": "p262",
+        "from": "0513A",
+        "to": "0514D",
+        "depth": "full",
+        "date": "2026-12-22",
+        "corners_checked": true,
+        "corners_read": "513 / 514",
+        "found": "collated = TEI; the 513D lemma 'Igitur esse quod est' read; 514A 'Aliter vero qui cum conditione' as printed (crux); 514D 'necesse est. si fortasse' first-printing point with lower case, w2 p258 comma: worn-mark rule, TEI comma kept (crux); no foot notes"
+      },
+      {
+        "page": "p263",
+        "from": "0515A",
+        "to": "0516D",
+        "depth": "full",
+        "date": "2026-12-22",
+        "corners_checked": true,
+        "corners_read": "515 / 516",
+        "found": "collated = TEI except P164 (515D-516A 'una vere est' -> 'vera', clear; digitization) and P165 (516B 'eras fiet' -> 'cras', clear; digitization); the 515B and 516C lemmata read; 515D 'quod sunt ;' a spatter (w3 p264 comma = TEI); 516A 'lecturum cum esse' a worn e in ours (w3 'eum' = TEI); no foot notes"
+      },
+      {
+        "page": "p264",
+        "from": "0517A",
+        "to": "0518A",
+        "depth": "full",
+        "date": "2026-12-22",
+        "corners_checked": true,
+        "corners_read": "517 / 518",
+        "found": "col. 517 whole and col. 518 to 518A 'contendit.' (end of chunk 0045) collated = TEI; 517B lemma 'Nam tamen hoc vel illud' (ours at 600 dpi, w3, w2 p260 all print Nam): polarity [cj:] read Non (7771's lemma and Boethius's paraphrase); 517C 'Potest enim et canescere' (ours at 600 dpi and w2 print no non): dropped-negative [cj:]. OWED TO STINT 15: p264 from the 518B lemma 'Neque enim quemadmodum' to the foot (incl. the LIBER QUARTUS head, the prooemium with its 517D Greek, where the column numbers descend from 518D to 517); the foot strip of p264 was already viewed full width: no notes"
+      }
+    ]
+  }
+}
