@@ -342,6 +342,9 @@ is B is A"; *tu* "thou". First column = 7771's unless marked 7770.
   Stint 20 (0059–0062, 1 *animus* site, "mind"; no *anima*, no *mens*): 564C 0062 ⟦p4⟧⟦s5⟧ *et sese vel nolentibus hominum auribus
   animisque patefacit* "lays itself open even to the unwilling ears and minds of men" (Book V prooemium's sequel, on Cicero's word
   order). *animosius* (563C 0062 ⟦p2⟧, the prooemium) is the adverb "more spiritedly", not this term.
+  Stint 21 (0063–0066): **no *animus* and no *mens* site** (grep: zero). *anima* ×5, 571D–572A 0065 ⟦p2⟧⟦s19⟧–⟦s21⟧ (*putasne anima
+  ignis est … ut sit anima … aquam esse animam vel terram … neque aquam animam esse … Quae res est ergo anima?*): "the soul" (the
+  question about the soul's substance), kept apart. *animal*, *animata* ("animate") are not this term.
 - **Lemma differences from 7771's printing of the same lemma:** 398D *Primum oportet constituere quid sit nomen, et quid **sit**
   verbum, postea quid negatio* (7770) vs 7771 (296C) *… et quid verbum, postea quid **est** negatio*. Each translated as printed.
   405A (0004) *Sunt ergo ea quae sunt in voce earum quae sunt in anima passionum notae, et ea quae scribuntur eorum quae sunt in
@@ -803,6 +806,55 @@ is B is A"; *tu* "thou". First column = 7771's unless marked 7770.
   sapiens est* (⟦s28⟧, for the lemma's *non igitur omnis homo*); 565C (0062 ⟦p4⟧⟦s27⟧) *transposita vero **verba et nomina** idem
   significant, ut est albus homo* (lemma *nomina et verba*; no comma after *ut*). Each
   rendered as printed.
+  **Stint 21 (0063–0066; every lemma read at the plate pp. 289–293; 7771 = its 0020 ⟦p15⟧⟦s7⟧, 0022 ⟦p1⟧, ⟦p3⟧, ⟦p5⟧, 0023 ⟦p2⟧
+  (*Eorum igitur*), ⟦p4⟧ (*Amplius nec*)):**
+  **567C (0063 ⟦p2⟧, own italic indented paragraph)** *Quoniam igitur transposito nomine et verbo**,** eadem **sit** affirmatio et
+  negatio manifestum est.* vs 7771 (0020 ⟦p15⟧⟦s7⟧, the last sentence of its long lemma) *… nomine et verbo eadem **fit** affirmatio et negatio**,**
+  manifestum est.* ⚑ **7770 *sit* where 7771 prints *fit*** (ours p289 at 600 dpi: the round italic *s* of *si*, not *f*; w2 p285 the
+  same). Construes ("the affirmation and negation be the same"): crux only. Comma after *verbo*, none before *manifestum*.
+  **567D–568A (0064 ⟦p1⟧, ONE italic paragraph, four sentences, under the head *DE CONJUNCTIS ET DIVISIS ENUNTIATIONIBUS.*)** *… non
+  est **affirmatio una** neque negatio. Dico autem unum, non si unum nomen positum sit, non **sit** autem unum ex illis, ut homo est
+  fortasse et animal **et mansuetum et bipes**, sed ex his etiam unum fit, ex albo autem … non fit unum. Quare nec si … sed vox quidem
+  una. Affirmationes vero multae, nec si de uno ista, sed similiter plures.* vs 7771 (0022 ⟦p1⟧) *affirmatio una**,** neque*; *positum
+  sit**:** non **fit** autem*; ***et animal, et bipes, et mansuetum**; sed ex his etiam unum fit.* / *Ex albo autem et homine, et
+  ambulare …* / *… sed vox quidem una, affirmationes vero multae.* / *Nec si de uno ista …* ⚑ **7770 *non sit* for 7771 *non fit*** (both
+  copies of the first printing and w2: round *s*; construes, "but it is not one from them"); **7770's order *mansuetum et bipes*** (7771
+  *bipes, et mansuetum*); *sed ex his* in the same sentence; *Affirmationes vero multae* opens a sentence. Crux only (construe).
+  Boethius's quotations inside 0064: ⟦s11⟧ *non est **una affirmatio** neque negatio* (order); ⟦s17⟧ *non si unum nomen **sit
+  positum**, non sit autem unum ex illis* (*sit* again); ⟦s21⟧ *ut homo est fortasse et animal et **bipes mansuetum*** and ⟦s29⟧, ⟦s36⟧
+  *et animal, et bipes, et mansuetum* (7771's order); ⟦s22⟧ *ex albo autem et homine et ambulare **non unum*** (no *fit*). Each rendered
+  as printed.
+  **570C–D (0065 ⟦p1⟧)** *… non erit una responsio ad haec. Neque enim est una interrogatio, nec si sit vera**;** dictum est autem de his
+  in Topicis. Simul autem manifestum est quoniam nec hoc ipsum quid est, dialectica interrogatio est. Oportet enim **esse datum** ut …
+  Sed oportet **interrogantem determinare**, …* vs 7771 (0022 ⟦p3⟧) *nec si sit vera**. Dictum** … in Topicis**, simul** … est**,** quoniam nec
+  hoc ipsum**,** quid est**,** …* / *Oportet enim **datum esse*** / *oportet interrogantem**,** determinare*. Punctuation and *esse datum*
+  order only.
+  **572D–573A (0066 ⟦p1⟧, ONE italic paragraph, ten sentences)** *… ut unum sit omne praedicamentum eorum quae **extra** praedicantur,
+  alia vero non, quae differentia est**, de** homine enim verum est dicere, et **extra** animal, et **extra** bipes … Et hominem, et album, et
+  haec ut unum. Sed non si **citharoedus est, et bonus est et** citharoedus bonus. … De homine enim … album dicere, quare et omne.
+  Rursus si album, et omne. **Quare erit homo albus**, et hoc in infinitum. … **Amplius si Socrates, Socrates est et homo**, et Socrates
+  Socrates homo. …* vs 7771 (0022 ⟦p5⟧ s1–s10) *separatim* ×3 (7770 *extra*: English "apart" either way, 7771's English
+  "separately"); *differentia est. De homine*; *verum est dicere et separatim*; *unum; et hominem*; *si citharaedus est et bonus,
+  est et citharaedus bonus*; *dicere. Quare et omne.*; ***quare erit homo albus albus***; ***Amplius Socrates. Socrates est, et homo***.
+  ⚑ **7770's lemma lacks the second *albus*** (ours p292 and w2 p288 alike; TEI = plate): the absurd iteration the lemma is
+  about (Boethius's own exposition 574B–C ⟦p2⟧⟦s22⟧ *homo albus albus albus est, atque hoc in infinitum*) is lost from the lemma,
+  but nothing is reversed and the sentence construes: crux only, rendered as printed ("Wherefore there will be man white").
+  *citharoedus est, et bonus est et citharoedus bonus*: the comma after *citharoedus est* (none after *bonus est*; ours p292, w2
+  p288 the same) makes *et bonus est* a second condition; rendered "But not, if he is a lyre-player, and is good, is he also a
+  good lyre-player" (the sense 7771's punctuation gives). *Amplius si Socrates, Socrates est et homo*: "Further, if Socrates,
+  Socrates is both man". Boethius's restatement 573D ⟦p2⟧⟦s13⟧ *ut ex his unum praedicamentum fiat, eorum quae extra vere
+  praedicata sunt, alia vero cum extra sigillatim vere praedicarentur, juncta veram non faciunt praedicationem* is a paraphrase (his
+  own *inquit*), rendered as printed.
+  **575A–B (0066 ⟦p3⟧, ONE italic paragraph, six sentences)** *… complexiones fieri, plurima inconvenientia contingit dicere,
+  manifestum est. Quemadmodum autem ponendum sit nunc **dicimus**. Eorum igitur … secundum accidens dicuntur, vel de eodem …, ut homo
+  albus est et musicus, sed non est idem **musicum et album**; accidentia enim **sunt** utraque eidem, nec si album musicum verum est dicere,
+  tamen erit album musicum unum aliquid, secundum accidens enim album musicum dicitur. Quare … unum aliquid, quocirca nec citharoedus
+  bonus simpliciter, sed animal bipes, non enim sunt secundum accidens. Amplius nec quaecunque insunt in **alio**. Quare neque album
+  frequenter, neque homo, homo animal est vel bipes; sunt enim in homine **animal et bipes**.* vs 7771 (0022 ⟦p5⟧ s11–s12, 0023 ⟦p2⟧
+  s1–s7, ⟦p4⟧): *complexiones fieri plurima inconvenientia, contingit dicere* (comma moved); *nunc **dicamus*** (7770 indicative "we
+  now say"); *non est idem **album et musicum***; *Accidentia enim utraque eidem* (no *sunt*); *in **altero***; *vel bipes, sunt enim
+  in homine **bipes et animal***; 7771 sets 0023 as two lemmata with a commentary between, and its sentence breaks fall
+  elsewhere. Crux only (all construe). (Boethius's quotations of this lemma fall in 0067, stint 22's.)
 
 ## §1. CONVENTIONS
 
@@ -3508,3 +3560,110 @@ Corners read on each (ours 555/556 … 565/566). **Foot notes: none, any layer, 
   ⟦s12⟧–⟦s31⟧; Cicero and Virgil word-for-word.
 - **Owed to stint 21:** p288 right column below the 566A table (566B *His igitur ita discretis* through 566D, chunk 0063); p288's
   foot strip was read here (no notes) and the p288 entry covers 565A–566A only.
+
+## Stint 21 (chunks 0063–0066; 566B–575B; 4,180 Latin words)
+
+Stint 21 (C14, Opus, 2026-12-22). Pages collated word by word at the plate (300 dpi column strips; 600 dpi at the 567C/567D lemma
+*sit*, 568B *de*, 569D *propositiones,*, 571D *utquid*, 573B *re | tenent*, 575A *dicuntur*), first printing second copy w3
+(`pl64-w3.pdf`, (column + 13)/2: p289–p294 rendered; p290, p291, p294 opened at sites) and second printing w2
+(`patrologiaecurs12unkngoog.pdf`, (column + 3)/2: p284–p289 rendered; p284–p288 opened at sites), every foot strip read full
+width: **p288 right column below the 566A table (the debt from stint 20), p289 (567/568), p290 (569/570), p291 (571/572), p292
+(573/574), p293 left column 575A–B (the lemma, to *animal et bipes.*)**. Corners read on each (ours 565/566 … 575/576). **Foot notes:
+none, any layer, pp. 288–292** (checked zero; p293's foot strip goes with the rest of that page to stint 22). Text = TEI throughout
+(no pending patch). Plate reads in `data/briefs/7770-PLATE-READS-U.json`.
+
+- **HEAD *DE CONJUNCTIS ET DIVISIS ENUNTIATIONIBUS.* (STANDING HEADS):** printed at the plate, centred small capitals at the foot of
+  col. 567 (p289), between Boethius's 567D sentence *… transpositis verbis et nominibus.* and the 567D lemma *At vero unum de pluribus*,
+  exactly where the TEI sets it (end of 0063). Translated: `## ON CONJOINED AND DIVIDED ENUNCIATIONS.` No patch.
+- **`[cj:]` 571D (0065 ⟦p2⟧⟦s18⟧, word division that does not construe; the 529B *quod liber* class, ruled):** *Qui vero sic
+  interrogat, utquid est aliqua res, velit dicere respondentem, non est illa interrogatio dialectica.* Fused *utquid* on ours (600
+  dpi, *interrogat,utquid* set tight) and w2 p287 alike. As one word (*utquid* = *ut quid*, "why") the clause has no construction with
+  *velit dicere respondentem*; divided, *ut quid est aliqua res velit dicere respondentem* "so that he wishes the one answering to say
+  what some thing is" is exactly the *quid est animal?* question of ⟦s17⟧ and the *Quae res est ergo anima?* of ⟦s21⟧ that the
+  passage rules undialectical (and the lemma's *nec hoc ipsum quid est*). English "But he who asks thus, why [cj: *utquid*; read *ut
+  quid*, "so that … what"] some thing is, he wishes the one answering to say, that question is not dialectical." No patch.
+  **Question for the orchestrator:** *utquid* is an attested (Vulgate) spelling of interrogative *ut quid* "why"; if that is held to
+  construe, this falls to crux only (the 552A *intercurrit* class).
+- **566D (0063 ⟦p1⟧⟦s9⟧) *Duae igitur negationes non est albus homo, et non est albus homo*:** the same example printed twice (ours
+  p288, w2 p284 alike; TEI = plate) where the two negations must be *non est albus homo* and *non est homo albus* (the clause that
+  follows names them so). Under the thesis being proved the two have the same truth conditions, so nothing is reversed; a repeated
+  example, not a dittography of running text: crux only, rendered as printed. **For the blind read** (if held a member given the
+  wrong proposition, it becomes `[cj:]` on the second).
+- **567B (0063 ⟦p1⟧⟦s21⟧) *erit negatio vel ea quae est, non est albus homo, vel quaecunque alia*:** Boethius's paraphrase names *non
+  est albus homo* as the first candidate where the lemma (0062 ⟦p3⟧) has *non est non homo albus, vel … non est homo albus*; the
+  general *vel quaecunque alia, … quam hic quoque posuit* then covers the lemma's candidates and ⟦s22⟧ names both correctly. A
+  generalising restatement, not a misnaming of the lemma's defining term: crux only (C13 268C limit). **For the blind read.**
+- **566B–C (0063 ⟦p1⟧⟦s6⟧) *ut magis secundum quantitatem non sint sibi oppositae potius quam secundum qualitatem*:** read with the
+  negative on *sint oppositae* (indefinites failing to divide true and false is a matter of quantity, not of the negation's form);
+  *magis … potius quam* doubled comparative kept ("rather … more than"). Polarity checked against the example that follows. ⟦s5⟧
+  *si verum est esse album hominem, falsum est non esse hominem album*: infinitive phrases in the Latin order ("for white man to be …
+  for man white not to be").
+- **568B (0064 ⟦p2⟧⟦s6⟧) *nam de° animali*:** a raised round mark after *de* on ours p289 and w3 p290 (none on w2 p285); no note at
+  the foot of p289 (read full width). A stray mark of the first printing, not a key: no marker. Likewise 568C (⟦s12⟧) *calvus .est*
+  stray point (ours), and w3 p294's mark after 575A *musicum* (absent on ours). Crux only.
+- **569D/570A (0064 ⟦p2⟧⟦s35⟧) *multae sunt propositiones, Nec differt*:** the first printing (ours at 600 dpi, w3 p291) sets a clear
+  comma at the column foot and a capital *Nec* at the head of col. 570; w2 p286 a stop (= TEI). The comma followed by a capital is the
+  converse of the worn-mark case; TEI stop kept (181D/239D rule: the construing printing), English a stop. Crux only.
+  **Question for the orchestrator** if a ruling on the converse case (clear comma + capital) is wanted.
+- **573B (0066 ⟦p2⟧⟦s2⟧) *veritatem in praedicatione non re | tenent*:** a line end with no hyphen (600 dpi: the line above ends
+  *con-* hyphenated, this one *re* bare). *retenent* is not a word (*retinent*); *re tenent* construes (*re* "in reality"), so the
+  printed division stands (tier ruling 2026-12-04 joins only where the one word alone construes): "they do not in reality hold truth
+  in predication". The *retinent* reading (a lost hyphen and *e*/*i*) is noted for the blind read; crux only.
+- **575A (0066 ⟦p3⟧⟦s3⟧) *dicuntur, vel*:** ours a blot after *dicuntur*; w3 p294 a clean comma (= TEI). Worn/blotted mark, crux only.
+- **0064 ⟦p2⟧⟦s40⟧ *quoniam nec si … unum aliquid praedicetur, … non fit una affirmatio nec una negatio*:** *nec si … non fit*: the
+  emphatic negative agreeing with the argument (the lemma's *Quare nec si … erit affirmatio una*), the 461A–B class: rendered "that,
+  not even if …, … there does not come about one affirmation nor one negation", both negatives carried; crux only.
+- **0064 ⟦p2⟧⟦s36⟧ *et de homine quidem, et bipede, et mansueto fit unum*:** *homine* where the gloss of *animal, bipes, mansuetum*
+  wants *animali*; it construes ("from man indeed, and two-footed, and tame one comes about"): crux only, rendered as printed.
+- **0066 ⟦p2⟧⟦s15⟧ *et de eodem praedicare animal bipes, a veritate non discrepat*:** after *hominem extra et album* the joined
+  example expected is *homo albus*; the printed *animal bipes* repeats the first example. Construes; crux only.
+- **0066 ⟦p2⟧⟦s3⟧ *a propria veritate non discrepat*:** "it does not differ from its own truth" (*discrepare* "to differ / depart",
+  ⟦s15⟧ "does not depart from the truth"). ⟦s9⟧ *non tamen esse bonus* "yet not be good" (no supplement). ⟦s11⟧ Tiberius Gracchus: the
+  orator-definition *vir bonus dicendi peritus* (Cato, not named): no `[f:]`, Migne prints no locator.
+- **Iterated predications (0066 ⟦p2⟧⟦s22⟧–⟦s27⟧):** the strings *Socrates homo albus albus est*, *homo ambulans ambulans musicus musicus
+  est*, *Socrates Socrates bipes bipes homo est*, *Socrates igitur homo bipes bipes bipes est* rendered word for word in the Latin order
+  with *is* where the Latin sets *est* ("Socrates man white white is"), because the point is the pile-up; the plain two-term examples
+  in house style ("Socrates is a bald man", "a dog is an animal").
+- **Interrogative examples (0065):** *Socrates animal est?* "Socrates is an animal?" (the Latin's statement-form question kept);
+  *aut ita, aut non* "either so, or not"; *dies est?* "it is day?"; *non* as an answer "not"; *ita est* "it is so".
+- **Names:** *Porphyrius* "Porphyry"; *Tiberius Gracchus*; *Cicero* (*domum Ciceronis* "the house of Cicero"); *Socrates*.
+- **Terms (§0 or earlier stints unless marked new):** *praedicamentum* "predicament" (0066 lemma and ⟦s13⟧, C13 ruling; 7771's English
+  "category"); *extra* "apart" (7771's row; 7770's lemma prints it where 7771 has *separatim*); *sigillatim* and *singulatim* "one by
+  one" (*singulatim* new, ⟦p2⟧⟦s1⟧ only, never set against *sigillatim*); *complexio* "complexion" (§0, 406C row; 7771's English
+  "combinations"); *citharoedus* "lyre-player" (7771); *simus* "snub-nosed" (new); *calvus / calvitium* "bald / baldness" (new);
+  *latrabilis* "barking" (new); *coelestis / marinus / terrenus* "heavenly / marine / terrestrial"; *mansuetus* "tame"; *intercapedo*
+  "interruption" (new); *intervallum* "interval"; *requiescere* "to rest"; *simplicitas* "simplicity"; *cautela* "caution" (new);
+  *caligo* "darkness" (new); *secta* "sect"; *interrogatio* "question", *interrogare* "to ask", *responsio* "answer", *respondere* "to
+  answer", *petitio* "asking" (7771); *dialectice* "dialectically"; *imperite / captiose* "unskilfully / captiously" (new);
+  *reprehendere; reprehensibilis* "to reprehend; reprehensible" (new); *optio* "option"; *copia* "opportunity"; *annuere / abnuere*
+  "to assent / to refuse"; *expositio* "exposition"; *hypotheticus modus … indemonstrabilis* "hypothetical mode … indemonstrable";
+  *substantialis* "substantial"; *loquacitas* "loquacity"; *praedicatio* "predication".
+- **Literal *colligere* (glossary "to infer"; literal gathering logged):** 0064 ⟦p2⟧⟦s20⟧ *vel si plura sint in unum collecta* "if there
+  are several gathered into one". *congregare* (⟦s13⟧ *congregatis* "gathered together", ⟦s42⟧ *congregare* "gather together") is
+  not this term.
+- **Running lists:** *placitum*: none (closed at 39). *animus*: none; *anima* ×5 "soul" (§0); no *mens*. ***omnino* (no *non omnino*):**
+  0064 ⟦p2⟧⟦s24⟧ *ne quis omnino putaret* "lest anyone at all should think"; ⟦s27⟧ *nihil omnino intelligunt* "understand nothing at
+  all"; ⟦s39⟧ *nulla omnino species fit* "no species at all comes about"; ⟦s41⟧ *omnino non fit una affirmatio* "there does not at all
+  come about one affirmation". **Greek: none** printed in 566B–575B (read at the plate). Lemma differences (567C, 567D, 570C, 572D,
+  575A) and Boethius's quotations logged in §0.
+- **Anchors:** every column anchor reproduced in order (verify): 0063 [0566B] [0566C] [0566D] [0567A] [0567B] [0567C] [0567D]; 0064
+  [0568A]–[0568D] [0569A]–[0569D] [0570A] [0570B] [0570C]; 0065 [0570D] [0571A]–[0571D] [0572A]–[0572D]; 0066 [0573A]–[0573D]
+  [0574A]–[0574D] [0575A] [0575B]. Moved by a word for English order, order kept: 0063 ⟦s18⟧ "a negation [0567B] is one" (Latin
+  *negatio [0567B] una*); 0065 ⟦s6⟧ "to which thou hast assented, [0571A] to the affirmation" (Latin *annueris [0571A] ignoratur*);
+  0066 ⟦p1⟧⟦s1⟧ "predicated [0573A] apart" (Latin *extra [0573A] praedicantur*), ⟦p2⟧⟦s1⟧ "hold [0573B] a true predication", ⟦s5⟧
+  "a true [0573C] predication". ⟦p⟧/⟦s⟧ markers identical to the Latin in all four chunks; frontmatter copied verbatim; the 0063 head
+  set as the Latin sets it (after ⟦p3⟧).
+- **Negations:** every printed negative carried (script count sentence by sentence against the Latin: all equal, the only differences
+  being *non posse / non possit / nequit / non poterit* "cannot" and *ignoratur / nescitur* "it is not known"). Traps read against the
+  argument: 0063 ⟦s6⟧ (above); ⟦s10⟧ *hae a se diversae non sunt*; ⟦p3⟧ the second hypothetical mode (*secundum non est, primum igitur non
+  est*, the *non sunt eaedem … duae sunt negationes; sed hoc impossibile est. Non igitur diversae*); 0064 ⟦s7⟧ *neque si … neque si …
+  una affirmatio vel negatio est* "neither if … nor if … is it one affirmation"; ⟦s40⟧ (above); 0065 ⟦s14⟧ *non debet adhiberi, etiamsi
+  vere*; ⟦s21⟧ *neque terram, neque aquam animam esse consenserit* "has agreed that the soul is neither earth nor water"; 0066 ⟦s2⟧ *non
+  re tenent*; ⟦s15⟧ *nec si conjuncta sunt … amittunt* "and do not, if they are joined, lose"; lemma ⟦p3⟧⟦s3⟧ *nec si … tamen erit …
+  unum aliquid* "nor, if …, yet will … be some one thing".
+- **New markers:** one `[cj:]` (571D *utquid*, word division). No `[sic:]`, no `[d:]`. No pending patch (P178 not used).
+- **For the blind read:** 0065 ⟦s18⟧ cj; 0063 ⟦s9⟧ repeated example; ⟦s21⟧ *non est albus homo* candidate; ⟦s6⟧ *magis … non sint …
+  potius quam*; 0064 ⟦s36⟧ *de homine*; ⟦s40⟧ *nec si … non fit*; ⟦s23⟧ *exempli gratia* placement; 0066 lemma ⟦s7⟧ one *albus*; lemma
+  ⟦s3⟧ comma; ⟦p2⟧⟦s2⟧ *re tenent*; ⟦s15⟧ *animal bipes*; the Latin-order iterations ⟦s22⟧–⟦s27⟧.
+- **Owed to stint 22:** p293 below 575B (575B *Quae superius comprehendit* on, 575C–D, col. 576, chunk 0067) and p293's foot strip;
+  the p293 entry here covers 575A–B only.

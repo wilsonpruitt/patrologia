@@ -1,0 +1,71 @@
+{
+ "_note": "Stint-scoped plate-read record, C14 stint 21 for 7770, 2026-12-22. MERGE INTO data/plate-reads.json under works.7770 (stint 22 writes its own file). Collated word by word at 300 dpi (column strips), 600 dpi at 567C/567D lemma 'sit' (round s), 568B 'de' mark, 569D 'propositiones,', 571D 'utquid', 573B 're | tenent', 575A 'dicuntur'; w3 (first printing) and w2 (second printing) opened at every site in question; every foot strip read full width. p288's left column and right column to the 566A table were collated by stint 20 (7770-PLATE-READS-T.json); this record's p288 entry is the right column below the table. p293 below 575B (575B 'Quae superius comprehendit' on, 575C-D, col. 576) is owed to stint 22.",
+ "7770": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf (first printing); PDF page = (column + 11)/2",
+  "second_witness": "raw/scans/pl064-w3/pl64-w3.pdf (first printing), (column + 13)/2 here (p289-p294 rendered; p290, p291, p294 opened at sites); raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing, reset), (column + 3)/2 here (p284-p289 rendered; p284, p285, p286, p287, p288 opened at sites)",
+  "reads": [
+   {
+    "page": "p288",
+    "from": "0566B",
+    "to": "0566D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "565 / 566",
+    "found": "right column below the 566A table: 'His igitur ita discretis' through 'sibi-' = TEI; 566A 'i-ta' worn s (TEI ista); 566D 'non est albus homo, et non est albus homo' (the same example twice) on ours and w2 p284 alike (crux); foot strip: no notes (also read by stint 20)"
+   },
+   {
+    "page": "p289",
+    "from": "0567A",
+    "to": "0568D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "567 / 568",
+    "found": "both columns = TEI; 567C lemma 'eadem sit' and 567D lemma 'positum sit, non sit autem' round italic s at 600 dpi (7771 'fit'); head DE CONJUNCTIS ET DIVISIS ENUNTIATIONIBUS. centred at the foot of col. 567, where the TEI sets it; 568B 'de animali' with a raised round mark after 'de' on ours and w3 p290, none on w2 p285, no foot note (stray mark, crux); 568C 'calvus .est' stray point (crux); foot strip: no notes"
+   },
+   {
+    "page": "p290",
+    "from": "0569A",
+    "to": "0570D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "569 / 570",
+    "found": "both columns = TEI; 569D foot 'propositiones,' a clear comma on ours (600 dpi) and w3 p291, then 570A 'Nec' capital; w2 p286 a stop = TEI (crux, TEI kept); 570C-D lemma 'Si ergo dialectica' italic indented = TEI; foot strip: no notes"
+   },
+   {
+    "page": "p291",
+    "from": "0571A",
+    "to": "0572D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "571 / 572",
+    "found": "both columns = TEI; 571D 'interrogat,utquid est aliqua res' fused on ours (600 dpi) and w2 p287 ([cj:] word division); 572D lemma 'Quoniam vero haec quidem praedicantur composita' begins at the foot of col. 572 = TEI; foot strip: no notes"
+   },
+   {
+    "page": "p292",
+    "from": "0573A",
+    "to": "0574D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "573 / 574",
+    "found": "both columns = TEI; 573A lemma 'Quare erit homo albus, et hoc in infinitum' (one 'albus'; 7771 'albus albus') on ours and w2 p288 alike (crux); 573B 'non re | tenent' at a line end with no hyphen (600 dpi; previous line 'con-' hyphenated) (crux); 574D 'homo e-t' worn (TEI est); foot strip: no notes"
+   },
+   {
+    "page": "p293",
+    "from": "0575A",
+    "to": "0575B",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "575 / 576",
+    "found": "left column lemma 575A-B 'Quoniam ergo si quis simpliciter' to 'animal et bipes.' = TEI; 575A 'dicuntur' followed by a blot on ours, w3 p294 a clean comma = TEI (crux); B band at the lemma's last line 'vel bipes' = TEI anchor; the rest of the page (575B 'Quae superius comprehendit' on, 575C-D, col. 576) and the foot strip are owed to stint 22"
+   }
+  ]
+ }
+}
