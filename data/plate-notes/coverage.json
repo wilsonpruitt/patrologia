@@ -1833,6 +1833,17 @@
    "method": "Every plate page read, 2026-12-20, by the C13 stints (stint 1 read all 68 pages for notes/figures/Greek first; each later stint collated its own pages word by word, every page logged at depth full), corners first on every page. Our scan raw/scans/pl064/pl064.pdf p83-p150: (col + 7)/2, no break. Second printing raw/scans/pl064-w2: (col + 9)/2 for p84-112, then (col + 7)/2 for p113-150; it lacks the 217/218 leaf (third copy used there). Third copy raw/scans/pl064-w3 (first printing, (col + 13)/2, p86-p153). Numbered, letter and asterisk layers: checked zero on all 68 pages; data/plate-notes/7769.tsv header-only by design. Five figures (f01 p91, f02/f03 p119, f04 p140, f05 p149) recovered via data/plate-figures/7769.tsv; Greek (13 words) read at the plate, one patch (162A)."
   },
   {
+   "idno": "7770",
+   "series": "pl",
+   "volume": 64,
+   "tier": 3,
+   "coverage": "full",
+   "notes_recovered": 0,
+   "notes_placed": 0,
+   "columns": "393A-640A (whole work)",
+   "method": "Every plate page read, 2026-12-22, by the C14 stints (stint 1 read all 124 pages for notes/figures/Greek/descents first; each later stint collated its own pages word by word, every page logged at depth full: 272 reads, 151 full), corners first on every page. Our scan raw/scans/pl064/pl064.pdf p202-p325: (col + 11)/2, no break. Third copy raw/scans/pl064-w3 (first printing, (col + 13)/2). Second printing raw/scans/pl064-w2: (col + 5)/2 to 488, (col + 3)/2 491-612, (col - 3)/2 623-636; lacks 489/490, 613/614, 617/618, 621/622, 637/638 (w3 used there). Numbered, letter and asterisk layers: checked zero on all 124 pages; data/plate-notes/7770.tsv header-only by design. Two figures (f01 468C, f02 471A) via data/plate-figures/7770.tsv; 553-556 table restored from the plate (P175); Greek (18 sites) read at the plate."
+  },
+  {
    "idno": "7782",
    "series": "pl",
    "volume": 64,

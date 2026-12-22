@@ -24067,6 +24067,2735 @@
     }
    ]
   },
+  "7770": {
+   "series": "pl",
+   "volume": 64,
+   "scan": "raw/scans/pl064/pl064.pdf (archive.org patrologiaecurs16goog)",
+   "page_map": "PDF page = (column + 11)/2 from p202 = 393/394 to p325 = 639/640, no break. Corners read on every page.",
+   "second_witness": "raw/scans/pl064-w3 (first printing, (col + 13)/2, p203-p326); raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf, a different printing: (col + 5)/2 p199-246 (393-488), LACKS 489/490, (col + 3)/2 p247-307 (491-612), LACKS 613/614, 617/618, 621/622, 637/638 (p308 = 615/616, p309 = 619/620), (col - 3)/2 p310-316 (623-636), p317 = 639/640; w3 used where w2 lacks",
+   "reads": [
+    {
+     "from": "0393A",
+     "to": "0394C",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p202",
+     "corners_checked": true,
+     "corners_read": "393 / 394",
+     "found": "393/394; full-width title block (AN. MANL. SEV. BOETII / IN LIBRUM ARISTOTELIS DE INTERPRETATIONE / LIBRI SEX. / EDITIO SECUNDA, SEU MAJORA COMMENTARIA. / LIBER PRIMUS) heads the page, so both columns have bands A-C only (TEI correctly lacks 393D/394D); 393A 'Alexander in commentariis'; collated word by word = TEI; no foot notes; Greek λέξις, λέξιν, φάσιν, λέξιν (393C) = TEI"
+    },
+    {
+     "from": "0395A",
+     "to": "0396D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p203",
+     "corners_checked": true,
+     "corners_read": "395 / 396",
+     "found": "395/396; collated word by word; 395B 'præd camen-|torum' (first printing, also w3 p204; w2 p200 'præ-|dicamentorum'): pending P84 E11; 396A 'verbis | tque' (first printing, also w3; w2 'atque'): pending P85 E11; 396D-397A 'Cui enim putaret' worn on our copy, w3 'Cui', w2 'Cur': pending P83 (ruling asked); Greek λέξις (395D), Περὶ ἀξιωμάτων (396C) = TEI; no foot notes"
+    },
+    {
+     "from": "0397A",
+     "to": "0398D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p204",
+     "corners_checked": true,
+     "corners_read": "397 / 398",
+     "found": "397/398; collated word by word = TEI; 397C 'posuisse His Alexander' no stop printed (crux); 398C 'variæ', 'considerat[o]r' worn; DE SIGNIS. centred head 398D (real); lemma 398D 'et enun-|tiatio. et oratio.' point before lower case (worn-comma rule; TEI comma, crux); no foot notes"
+    },
+    {
+     "from": "0398D",
+     "to": "0398D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p204",
+     "corners_checked": true,
+     "corners_read": "397 / 398",
+     "found": "398D below the DE SIGNIS lemma (Librum inchoans … cur duo tan-) collated = TEI; no foot notes"
+    },
+    {
+     "from": "0399A",
+     "to": "0400D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p205",
+     "corners_checked": true,
+     "corners_read": "399 / 400",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0399A",
+     "to": "0400D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p205",
+     "corners_checked": true,
+     "corners_read": "399 / 400",
+     "found": "collated word by word = TEI except 400C 'quantitas; est sed' (first printing, w3 p206 the same; w2 p202 'quantitas est; sed'): pending P86 E11; 400C 'plns' (turned/worn u, w3 the same, w2 clipped; TEI plus, crux only); no foot notes"
+    },
+    {
+     "from": "0401A",
+     "to": "0402D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p206",
+     "corners_checked": true,
+     "corners_read": "401 / 402",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0401A",
+     "to": "0402D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p206",
+     "corners_checked": true,
+     "corners_read": "401 / 402",
+     "found": "collated word by word = TEI; 402D 'apud quod' (all three copies; crux, question to orchestrator); 401D 'oratio-|ñem' stray mark; no foot notes"
+    },
+    {
+     "from": "0403A",
+     "to": "0404D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p207",
+     "corners_checked": true,
+     "corners_read": "403 / 404",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0403A",
+     "to": "0404D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p207",
+     "corners_checked": true,
+     "corners_read": "403 / 404",
+     "found": "collated word by word = TEI; 404D 'mutabiles' (both printings, w2 p204): [cj:] read immutabiles (polarity); 403B 'aliquas' (both printings, crux); 403C 'pertinet Neque' point worn (w2 point; TEI stop kept, crux); 403D 'neque ad litteras … non esse' both printings (crux); 404C 'pr ncipa iter' worn; no foot notes"
+    },
+    {
+     "from": "0405A",
+     "to": "0406D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p208",
+     "corners_checked": true,
+     "corners_read": "405 / 406",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0405A",
+     "to": "0405A",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p208",
+     "corners_checked": true,
+     "corners_read": "405 / 406",
+     "found": "405A 'aut eisdem utantur elementis. Atque hoc est quod ait:' and the italic indented lemma 'Sunt ergo ea … alterius enim est negotii.' collated = TEI ('eaed.m' worn); rest of p208 (from 'Cum igitur prius praeposuisset', col. 405 below the lemma and col. 406) owed to stint 3; foot strip viewed: no notes"
+    },
+    {
+     "from": "0405A",
+     "to": "0406D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p208",
+     "corners_checked": true,
+     "corners_read": "405 / 406",
+     "found": "405A (below the lemma) to 406D collated = TEI; 406A Greek re-read at 600 dpi: διηνέ-|χθησαντάτε run together, αἰσθηματα unaccented (stint 1's reading confirmed); 406B Ἦ re-read at 600 dpi on ours, w3 p209, w2 p205: a combined circumflex-over-breathing sort whose descender tapers downward (smooth), = TEI, no patch (w2's H lacks its crossbar); worn sorts N hil, Cnmem; no foot notes"
+    },
+    {
+     "from": "0407A",
+     "to": "0408D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p209",
+     "corners_checked": true,
+     "corners_read": "407 / 408",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0407A",
+     "to": "0408D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p209",
+     "corners_checked": true,
+     "corners_read": "407 / 408",
+     "found": "collated word by word = TEI except 408A 'subintelligendum est. licet' (first printing point, lower case after; w2 p206 comma): pending P88 (worn-mark rule, extended); 408C 'intra vocem. recte' and 'in voce. velut' (first printing points; TEI and w2 p206 commas): worn commas, crux only; 408D 'non° vox' a raised speck (no foot note on the page); no foot notes"
+    },
+    {
+     "from": "0409A",
+     "to": "0410D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p210",
+     "corners_checked": true,
+     "corners_read": "409 / 410",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0409A",
+     "to": "0410D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p210",
+     "corners_checked": true,
+     "corners_read": "409 / 410",
+     "found": "collated word by word = TEI except 410D 'Et ea qua' (TEI): the plate prints 'quæ' (ours heavily inked at 600 dpi, w3 p211 the same, w2 p208 'quæ scribuntur'): pending P87; no foot notes"
+    },
+    {
+     "from": "0411A",
+     "to": "0412D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p211",
+     "corners_checked": true,
+     "corners_read": "411 / 412",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0411A",
+     "to": "0412D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p211",
+     "corners_checked": true,
+     "corners_read": "411 / 412",
+     "found": "collated word by word = TEI; 412C 'significativae sint. vel' (first printing point; TEI and w2 p208 comma): worn comma, crux only; 412C w2 p208 lacks 'sunt' after 'significativae' (press variant; first printing and TEI have it); no foot notes"
+    },
+    {
+     "from": "0413A",
+     "to": "0414D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p212",
+     "corners_checked": true,
+     "corners_read": "413 / 414",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0413A",
+     "to": "0414D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p212",
+     "corners_checked": true,
+     "corners_read": "413 / 414",
+     "found": "cols 413 and 414 to the end of the 414C-D lemma collated = TEI; 413D 'hae minime partes orationis sunt' (ours 600 dpi, w2 p209 the same): [cj:] read minimae; 414B 'nec littera omnibus eaedem' (ours, w3 p213, w2 p209 all 'littera'; first printing a wide gap after it): crux only; 414A 'intellectus. demonstravit' (first printing point; TEI and w2 comma): worn comma, crux only; 414B w2 'ut et,est' (press variant, first printing 'ut est, et'); lemma 414C-D italic indented = TEI; 414D text below the lemma (chunk 0007) owed to stint 4; no foot notes"
+    },
+    {
+     "from": "0414D",
+     "to": "0414D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p212",
+     "corners_checked": true,
+     "corners_read": "413 / 414",
+     "found": "414D below the lemma ('Quoniam nomen et verbum' to 'perpendimus') collated = TEI; 'Quoniam. inquit,' first-printing point with lower case after (TEI comma): worn comma, crux only; a speck in the right margin; no foot notes"
+    },
+    {
+     "from": "0415A",
+     "to": "0416D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p213",
+     "corners_checked": true,
+     "corners_read": "415 / 416",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0415A",
+     "to": "0416D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p213",
+     "corners_checked": true,
+     "corners_read": "415 / 416",
+     "found": "collated word by word = TEI except 415D 'vol falsitate' (ours 600 dpi and w3 p214 'vol', a non-word; w2 p210 'vel'): pending P89 (E11); 416A 'in hie' (ours, w3 p214 'hie'/'hic', does not construe; w2 p210 and TEI 'his'): E11, TEI right, crux only; 416D-417A 'tanquam ei' (TEI): first printing blotted at 600 dpi (ours), w3 p214 ambiguous, w2 p210 clearly 'si': pending P90; no foot notes"
+    },
+    {
+     "from": "0417A",
+     "to": "0418D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p214",
+     "corners_checked": true,
+     "corners_read": "417 / 418",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0417A",
+     "to": "0418D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p214",
+     "corners_checked": true,
+     "corners_read": "417 / 418",
+     "found": "collated word by word = TEI except 417B 'in divisionedeclarat' (first printing fused, ours; w2 p211 at 600 dpi 'divisione declarat' with a space): pending P91 (E11); 417D 'esse a Socrates ejunxi' printed thus in ours (600 dpi), w3 and w2 p211 (both printings): [sic:] (a misplaced word division, Socrate sejunxi); 417D w2 'separavit' vs first printing 'separavi' (press variant; first printing = TEI); 418D 'confinium tempus, temporum' (all copies): crux only; no foot notes"
+    },
+    {
+     "from": "0419A",
+     "to": "0420D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p215",
+     "corners_checked": true,
+     "corners_read": "419 / 420",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0419A",
+     "to": "0420D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p215",
+     "corners_checked": true,
+     "corners_read": "419 / 420",
+     "found": "collated word by word = TEI except 420C 'in a i quibusaffectibus' (ours 600 dpi and w3 p216 'in a i quibusaffecti-|bus', a dropped l and no space; w2 p212 'in aliquibus affecti-|bus'): pending P92 (E11); 420D 'vigeret. nomina' (first printing point, lower case after; w2 p212 comma): pending P93 (worn-mark rule as extended); worn points with TEI and w2 commas, crux only: 419A 'hircocervus. fuit', 419C lemma 'significativa. separata'; DE NOMINE head and the 419C lemma (italic, hanging indent) = TEI; no foot notes"
+    },
+    {
+     "from": "0421A",
+     "to": "0422D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p216",
+     "corners_checked": true,
+     "corners_read": "421 / 422",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0421A",
+     "to": "0422D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p216",
+     "corners_checked": true,
+     "corners_read": "421 / 422",
+     "found": "col. 421 whole and col. 422 to 'hoc est ergo quod ait :' collated = TEI except 422B 'verbisque nomi-|ni usque' (ours 600 dpi and w3 p217: a dropped b with its space; w2 p213 'nomi-|nibusque'): pending P94 (E11); 422B 'partes .quoque' (first printing a low point after a space, lower case after; w2 p213 'partes, quoque'; TEI no mark): pending P95 (worn-mark rule as extended); worn points, TEI comma, crux only: 421B 'gentes. nec' (w2 comma), 421D 'nomine. quod' (w2 no mark), 422A 'hodie. vel' (w2 comma); 421B 'Aristoteles' for Plato and 'Tirtamus' printed in all copies (crux); the 422D lemma 'At vero non quemadmodum' and below owed to stint 5; no foot notes"
+    },
+    {
+     "from": "0422D",
+     "to": "0422D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p216",
+     "corners_checked": true,
+     "corners_read": "421 / 422",
+     "found": "422D lemma 'At vero non quemadmodum ... nullus est nomen.' (italic, indented) and 'Simplex enim nomen ... quod ejus par-' to the foot collated = TEI (worn sorts only: 'n·m·n nu l m' = nomen nullum); no foot notes"
+    },
+    {
+     "from": "0423A",
+     "to": "0424D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p217",
+     "corners_checked": true,
+     "corners_read": "423 / 424",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0423A",
+     "to": "0424D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p217",
+     "corners_checked": true,
+     "corners_read": "423 / 424",
+     "found": "collated word by word = TEI except 424B lemma 'vel fuit, et erit' (TEI): first printing 'vel fuit, vel erit' with a worn v (ours 600 dpi, w3 p218 the same), w2 p214 clearly 'vel erit': pending P96 (digitization); 424A lemma 'Non homo vero non est nomen' (italic, indented) = TEI; no foot notes"
+    },
+    {
+     "from": "0425A",
+     "to": "0426D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p218",
+     "corners_checked": true,
+     "corners_read": "425 / 426",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0425A",
+     "to": "0426D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p218",
+     "corners_checked": true,
+     "corners_read": "425 / 426",
+     "found": "collated word by word = TEI; DE VERBO head (centred) and the 426D lemma opening (italic, indented) = TEI; signature PATROL. LXIV. 14; no foot notes"
+    },
+    {
+     "from": "0427A",
+     "to": "0428D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p219",
+     "corners_checked": true,
+     "corners_read": "427 / 428",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0427A",
+     "to": "0428D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p219",
+     "corners_checked": true,
+     "corners_read": "427 / 428",
+     "found": "collated word by word = TEI; 427C 'designare. propter' first-printing point with lower case after (ours 600 dpi), w2 p216 comma, TEI comma: worn comma, crux only; 428D lemma opening 'Non currit autem' = TEI; no foot notes"
+    },
+    {
+     "from": "0429A",
+     "to": "0430D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p220",
+     "corners_checked": true,
+     "corners_read": "429 / 430",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0429A",
+     "to": "0429C",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p220",
+     "corners_checked": true,
+     "corners_read": "429 / 430",
+     "found": "col. 429 to the end of the 429C lemma ('Ipsa itaque ... non est intelligere.') collated = TEI; the 428D-429A lemma ends 'quae circa sunt' with no stop (plate = TEI); 429C Greek τὰ δὲ τῶν πέριξ = TEI; worn 'verbu' for verba in the 429C lemma; text below the lemma ('Hoc in loco Porphyrius') and col. 430 owed to stint 6; foot strip viewed: no notes"
+    },
+    {
+     "from": "0429C",
+     "to": "0430D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p220",
+     "corners_checked": true,
+     "corners_read": "429 / 430",
+     "found": "429C 'Hoc in loco Porphyrius' to the foot and col. 430 collated = TEI; Greek 430A τὸ περιπατεῖν, τοῦ περιπατεῖν, τῷ περιπατεῖν = TEI; 430D 'et qui audit quiescit Vel certe': no stop in the first printing (ours 600 dpi, w3 p221), w2 p217 'quiescit.': TEI stop kept, crux only (181D class); no foot notes"
+    },
+    {
+     "from": "0431A",
+     "to": "0432D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p221",
+     "corners_checked": true,
+     "corners_read": "431 / 432",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0431A",
+     "to": "0432D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p221",
+     "corners_checked": true,
+     "corners_read": "431 / 432",
+     "found": "collated word by word = TEI; 431A-B 'constituit enim quod dicit intellectum, et quod audit quiescit ... neque quod audit' printed so in both printings (w2 p218): crux only; no foot notes"
+    },
+    {
+     "from": "0433A",
+     "to": "0434D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p222",
+     "corners_checked": true,
+     "corners_read": "433 / 434",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0433A",
+     "to": "0434D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p222",
+     "corners_checked": true,
+     "corners_read": "433 / 434",
+     "found": "collated word by word = TEI; Book I ends top of both columns (433A-B, 434A-B, 'Secundo vero volumine de oratione est considerandum.'), rule, full-width LIBER SECUNDUS., then the prooemium 'In quantum labor' (indented) in the left column below the head (433B-D) running on into 'Sed nunc ad proposita revertamur. Aristoteles namque' and the right column (434B-C), centred head DE ORATIONE., lemma (italic, indented) 'Oratio autem est vox significativa ... quemadmodum dictum est.', then 'Videtur Aristoteles' (indented, 0015); worn points 433C 'vertens. eorum' and 434D 'constent. non' (w2 p219 commas): TEI commas kept, crux only; descent 434B->433 = plate reading order; no foot notes"
+    },
+    {
+     "from": "0435A",
+     "to": "0436D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p223",
+     "corners_checked": true,
+     "corners_read": "435 / 436",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0435A",
+     "to": "0436D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p223",
+     "corners_checked": true,
+     "corners_read": "435 / 436",
+     "found": "collated word by word = TEI; 435C 'nucupationem' printed in the first printing (ours, w3 p224) and the second (w2 p220): [sic:] in 0015 s13; no foot notes"
+    },
+    {
+     "from": "0437A",
+     "to": "0438D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p224",
+     "corners_checked": true,
+     "corners_read": "437 / 438",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0437A",
+     "to": "0438D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p224",
+     "corners_checked": true,
+     "corners_read": "437 / 438",
+     "found": "collated word by word = TEI (italics Mezentius, mezenti, mezen, me, zen = TEI); no foot notes"
+    },
+    {
+     "from": "0439A",
+     "to": "0440D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p225",
+     "corners_checked": true,
+     "corners_read": "439 / 440",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0439A",
+     "to": "0440D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p225",
+     "corners_checked": true,
+     "corners_read": "439 / 440",
+     "found": "col. 439 whole and col. 440 to 'nihil extra significat.' (440D) collated = TEI; 439A 'ut cum est oratio. Plato disputat' stop printed in both printings (w2 p222): crux only; the 440D lemma and below owed to stint 7; no foot notes"
+    },
+    {
+     "from": "0440D",
+     "to": "0440D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p225",
+     "corners_checked": true,
+     "corners_read": "439 / 440",
+     "found": "440D lemma 'Est autem oratio omnis quidem significativa non sicut instrumentum, sed (quemadmodum dictum est) secundum placitum.' (italic, indented) and the comment to the foot 'supellectilem quamdam' collated = TEI; no foot notes"
+    },
+    {
+     "from": "0441A",
+     "to": "0442D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p226",
+     "corners_checked": true,
+     "corners_read": "441 / 442",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0441A",
+     "to": "0442D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p226",
+     "corners_checked": true,
+     "corners_read": "441 / 442",
+     "found": "collated word by word = TEI; lemmata 441D 'Enuntiativa vero non omnis' and 442C 'Est autem una prima oratio' (italic, indented) = TEI; 442A Virgil 'O qui rex hominumque deumque' printed 'rex' (crux only); no foot notes"
+    },
+    {
+     "from": "0443A",
+     "to": "0444D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p227",
+     "corners_checked": true,
+     "corners_read": "443 / 444",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0443A",
+     "to": "0444D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p227",
+     "corners_checked": true,
+     "corners_read": "443 / 444",
+     "found": "collated word by word = TEI; 443C 'nam oportere omnia ... a genere communi secernere' printed without a negative here and in w2 p224: polarity cj; 444D 'videtur ; Diffinitio' heavy-inked mark, w2 colon: TEI colon kept, crux only; no foot notes"
+    },
+    {
+     "from": "0445A",
+     "to": "0446D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p228",
+     "corners_checked": true,
+     "corners_read": "445 / 446",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0445A",
+     "to": "0446D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p228",
+     "corners_checked": true,
+     "corners_read": "445 / 446",
+     "found": "collated word by word = TEI except 445A plate 'veritas' (TEI 'veritis', digitization: P97); Greek 445D Μετὰ τὰ φυσικὰ = TEI; no foot notes"
+    },
+    {
+     "from": "0447A",
+     "to": "0448D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p229",
+     "corners_checked": true,
+     "corners_read": "447 / 448",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0447A",
+     "to": "0448D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p229",
+     "corners_checked": true,
+     "corners_read": "447 / 448",
+     "found": "collated word by word = TEI; Greek 447B κατηγορικαί = TEI; lemma 447C 'Est autem una oratio enuntiativa, vel quae unum significat' (italic, indented) = TEI; 448A 'multiplex .oratio' a speck; no foot notes"
+    },
+    {
+     "from": "0449A",
+     "to": "0450D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p230",
+     "corners_checked": true,
+     "corners_read": "449 / 450",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0449A",
+     "to": "0450D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p230",
+     "corners_checked": true,
+     "corners_read": "449 / 450",
+     "found": "collated word by word = TEI except 449B plate 'philosophum' (TEI 'philisophum', digitization: P98); Greek 450C κατηγορικήν = TEI; 450D col. foot 'quod jam supra dictum est' no stop (= TEI, runs on to 451A 'Cur autem'); no foot notes"
+    },
+    {
+     "from": "0451A",
+     "to": "0452D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p231",
+     "corners_checked": true,
+     "corners_read": "451 / 452",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0451A",
+     "to": "0451D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p231",
+     "corners_checked": true,
+     "corners_read": "451 / 452",
+     "found": "col. 451 from the head to 451D 'Enuntiare autem est orationem dicere quae verum falsumve designat.' collated = TEI ('Erunt enim aliae' printed so: crux only); the 451D lemma 'Harum autem' and col. 452 owed to stint 8; no foot notes"
+    },
+    {
+     "from": "0451D",
+     "to": "0452D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p231",
+     "corners_checked": true,
+     "corners_read": "451 / 452",
+     "found": "451D lemma (italic, indented; 'si plex' worn m) and col. 452 collated = TEI except 452D 'conjun-|ctio ne una' (a narrow gap after the hyphenated line break; w2 p228 'conjun-|ctione una'; TEI 'conjunctio ne'): P99; no foot notes"
+    },
+    {
+     "from": "0453A",
+     "to": "0454D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p232",
+     "corners_checked": true,
+     "corners_read": "453 / 454",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0453A",
+     "to": "0454D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p232",
+     "corners_checked": true,
+     "corners_read": "453 / 454",
+     "found": "collated = TEI; 453C 'aliquid de quo' printed (w2 p229 the same; cj, paraphrase misnaming its lemma); 453B 'sequatur. harum' worn comma (w2 comma; crux); 453B 'nega-|tio;' speck (w2, TEI comma; crux); 453C-D lemma 'Est autem simplex enuntiatio ... Negatio vero est enuntiatio alicujus ab aliquo.' (italic, indented) = TEI; 454A 'omnis aut generis' (w2 the same; crux); no foot notes"
+    },
+    {
+     "from": "0455A",
+     "to": "0456D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p233",
+     "corners_checked": true,
+     "corners_read": "455 / 456",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0455A",
+     "to": "0456D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p233",
+     "corners_checked": true,
+     "corners_read": "455 / 456",
+     "found": "collated = TEI except 455D 'vel non est, de tota' (plate comma, TEI semicolon): P100; 456C 'po-|r at' (broken n; w3 p234 the same; w2 p230 'po-|nat'; TEI 'porat'): P101; no foot notes"
+    },
+    {
+     "from": "0457A",
+     "to": "0458D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p234",
+     "corners_checked": true,
+     "corners_read": "457 / 458",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0457A",
+     "to": "0458D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p234",
+     "corners_checked": true,
+     "corners_read": "457 / 458",
+     "found": "collated = TEI except 457A 'negationis' (TEI 'negatinis'): P103; 457B 'in prolatione' (TEI 'in prolationem'): P102; 458A 'enuntiatione' (TEI 'enuntiatone'): P104; 458C 'monstrabo' (TEI 'monstawbo'): P106; 458D 'sol aestate in Cancro' (TEI drops 'in'): P105; 458D 'affirmationes' (TEI 'afirmationes'): P107; 457C-D lemma 'Quoniam autem est enuntiare ...' (italic, indented) = TEI; foot: signature PATROL. LXIV. 15 only, no notes"
+    },
+    {
+     "from": "0459A",
+     "to": "0460D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p235",
+     "corners_checked": true,
+     "corners_read": "459 / 460",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0459A",
+     "to": "0460D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p235",
+     "corners_checked": true,
+     "corners_read": "459 / 460",
+     "found": "collated = TEI except 459C 'affirmat one' (a dropped i; w3 the same; w2 p232 'affirmatione'): P108; 459C 'simul es se' (s worn; TEI 'simule sse'): P109; 459C 'prædicata' (TEI 'praedicta'): P110; 459D 'Cens rio' (worn sort, both first-printing copies; w2 'Censorio'; TEI 'Censurio'): P111; 460B 'junxit' (TEI 'junxti'): P112; 460D 'habebit' + worn mark (w2 colon; TEI none): P113; 459A lemma 'Dico autem opponi ...' (italic, indented) = TEI; heavy inking cols 460A-D read on w3 p236 and w2 p232; w2 press variant 459C 'falsum altera' (first printing 'falsam alteram' = TEI); no foot notes"
+    },
+    {
+     "from": "0461A",
+     "to": "0462D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p236",
+     "corners_checked": true,
+     "corners_read": "461 / 462",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0461A",
+     "to": "0462B",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p236",
+     "corners_checked": true,
+     "corners_read": "461 / 462",
+     "found": "collated = TEI to 462B '... contradictio sit.'; two faint lines (461A 'In alia enim parte albus est, in alia albus non est :'; 462A 'dictionem faciat adhuc ignota est. Estque haec op-') read on w3 p237 = TEI; 461D 'est. aut non est' worn comma (w2 p233 comma; crux); 462B 'in qualitate oppositionum' printed (w3 the same; crux); col. 462 from the head 'DE SUBJECTIS ET PRAEDICATIS ENUNTIATIONUM.' owed to stint 9; no foot notes"
+    },
+    {
+     "from": "0462B",
+     "to": "0462D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p236",
+     "corners_checked": true,
+     "corners_read": "461 / 462",
+     "found": "col. 462 from the head to the foot: head and 462B lemma (italic, indented) = TEI except 'un versalia' (dropped i in both first-printing copies; w2 p233 'universalia'): P114, and 'universale quod de pluribus' (all three copies; TEI lacks 'quod'): P115; lemma 'quoni.n' worn sort; 462D 'qualitates,' (ours worn s, w3 raised s, w2 clean; TEI 'qualitate,'): P116; no foot notes"
+    },
+    {
+     "from": "0463A",
+     "to": "0464D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p237",
+     "corners_checked": true,
+     "corners_read": "463 / 464",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0463A",
+     "to": "0464D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p237",
+     "corners_checked": true,
+     "corners_read": "463 / 464",
+     "found": "collated = TEI except 463B 'aequalitater' (ours and w3 clean type; w2 p234 'aequaliter'): P117; 464A-B stop before 'Hoc vero' as TEI; no foot notes"
+    },
+    {
+     "from": "0465A",
+     "to": "0466D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p238",
+     "corners_checked": true,
+     "corners_read": "465 / 466",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0465A",
+     "to": "0466D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p238",
+     "corners_checked": true,
+     "corners_read": "465 / 466",
+     "found": "collated = TEI; 466C 'non repugnat ne vera sit' printed (crux); worn specks only; no foot notes"
+    },
+    {
+     "from": "0467A",
+     "to": "0468D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p239",
+     "corners_checked": true,
+     "corners_read": "467 / 468",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0467A",
+     "to": "0468D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p239",
+     "corners_checked": true,
+     "corners_read": "467 / 468",
+     "found": "collated = TEI except 468C 'descriptio subjecta' followed by an ink-filled blot (ours and w3; w2 p236 a colon; TEI '»'): P118; 467D 'nec ullus: Tenet' worn mark (w2 point = TEI; crux); 468C 'justus est, Sub his' comma with capital (w2, TEI a stop; crux); 468B lemma (italic, indented) = TEI; f01 (X of rules, four corner labels = TEI paragraphs) checked label by label at 600 dpi, empty caption correct; no foot notes"
+    },
+    {
+     "from": "0469A",
+     "to": "0470D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p240",
+     "corners_checked": true,
+     "corners_read": "469 / 470",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0469A",
+     "to": "0470D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p240",
+     "corners_checked": true,
+     "corners_read": "469 / 470",
+     "found": "collated = TEI; no foot notes"
+    },
+    {
+     "from": "0471A",
+     "to": "0472D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p241",
+     "corners_checked": true,
+     "corners_read": "471 / 472",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0471A",
+     "to": "0472D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p241",
+     "corners_checked": true,
+     "corners_read": "471 / 472",
+     "found": "col. 471 whole and col. 472 to 472D 'digessimus.': collated = TEI except 471A 'particularis affirmati .,' (both first-printing copies; w2 p238 'affirmatio,'; TEI 'affirmati,'): P119; worn sorts 471C 'fakitatemque', 'est. homo', 'verita is', 472A 'jdstus', 472B 'd.ae', 472C 'universali. ut' (w2 comma = TEI); f02 checked label by label at 600 dpi on ours and w2 p238: all labels = tsv caption except the LEFT side bar prints 'Subal.' with a point (right bar 'Subal' without): P120 (caption patch, tsv + Latin together); col. 472D from the lemma 'Quando autem' to the foot owed to stint 10; no foot notes"
+    },
+    {
+     "from": "0472D",
+     "to": "0472D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p241",
+     "corners_checked": true,
+     "corners_read": "471 / 472",
+     "found": "col. 472D from the lemma 'Quando autem de universalibus non universaliter' (indented italic paragraph) to the foot: = TEI; no foot notes"
+    },
+    {
+     "from": "0473A",
+     "to": "0474D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p242",
+     "corners_checked": true,
+     "corners_read": "473 / 474",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0473A",
+     "to": "0474D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p242",
+     "corners_checked": true,
+     "corners_read": "473 / 474",
+     "found": "collated = TEI except 473A 'non est albus homo. Quod si' (plate a stop, ours and w2 p239; TEI a comma): P121; 473B 'ex tota auferat' (ours 300+600 dpi, w3 p243 600 dpi, w2 p239 600 dpi; TEI 'lota'): P122; 473B 'terminum universalem' (TEI 'terminu'): P123; worn sort 'ver:ales' (= universales, TEI right); no foot notes"
+    },
+    {
+     "from": "0475A",
+     "to": "0476D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p243",
+     "corners_checked": true,
+     "corners_read": "475 / 476",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0475A",
+     "to": "0476D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p243",
+     "corners_checked": true,
+     "corners_read": "475 / 476",
+     "found": "collated = TEI except 475A 'esse meliorem' (ours 600 dpi, w3 p244, w2 p240; TEI 'meliorum'): P124; 475A 'non universaliter' (TEI 'univeraliter'): P125; 476A 'atque angustius' (600 dpi; TEI 'augustius'): P126; 475A worn mark after 'universalibus' (TEI comma kept); 476B 'homo est animal' with no 'omne' in all three copies (crux only); 476C 'Eisque rei' printed so in ours and w2 p240 (TEI right; crux only); head 'DE REGULIS OPPOSITORUM.' centred small caps after 476D; lemma 476D first printing 'contra-|dictoria' (ours 600 dpi, w3 p244), w2 p240 'contradictorie' = TEI (question to orchestrator, nothing filed); no foot notes"
+    },
+    {
+     "from": "0477A",
+     "to": "0478D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p244",
+     "corners_checked": true,
+     "corners_read": "477 / 478",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0477A",
+     "to": "0478D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p244",
+     "corners_checked": true,
+     "corners_read": "477 / 478",
+     "found": "collated = TEI except 477A 'universalis affirmatio' (600 dpi; TEI 'universatis'): P127; 477B 'in his qu.s supra diximus' (ours and w3 p245 a worn 'a'; w2 p241 'quas'; TEI 'quis'): P128; 477D 'et universali negationi' (ours, w2 p241; TEI 'universale'): P129; 477D 'Hisvero' fused in all three copies (ours 600 dpi, w3 p245, w2 p241): [sic: *Hisvero*] in 0030 s12; 478A 'est quidam homo albus' as TEI; 478B 'justus est :.sed' (colon + speck) = TEI; no foot notes"
+    },
+    {
+     "from": "0479A",
+     "to": "0480D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p245",
+     "corners_checked": true,
+     "corners_read": "479 / 480",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0479A",
+     "to": "0480D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p245",
+     "corners_checked": true,
+     "corners_read": "479 / 480",
+     "found": "collated = TEI except 479D 'est homo turpis verum est' (ours; w2 p242 'turpis'; TEI 'tupris'): P130; 480A 'Sed quod fit, inondum est adhuc' printed so in ours, w3 p246 and w2 p242 (no printing construes): [sic: *inondum*] in 0031 s14; lemmata 479A (end of 0030 p3) and 479C (0031 p1) = TEI; no foot notes"
+    },
+    {
+     "from": "0481A",
+     "to": "0482D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p246",
+     "corners_checked": true,
+     "corners_read": "481 / 482",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0481A",
+     "to": "0481C",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p246",
+     "corners_checked": true,
+     "corners_read": "481 / 482",
+     "found": "col. 481 to 481C '... ad sequentia convertamus.': = TEI; the plate sets NO head between 'convertamus.' and the lemma 'Manifestum est autem' (TEI/0032 heads[] carries 'DE AFFIRMATIONE ET NEGATIONE UNA.': for stint 11); rest of p246 from the lemma (481C) owed to stint 11; foot strip viewed full width: no notes"
+    },
+    {
+     "from": "0481C",
+     "to": "0482D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p246",
+     "corners_checked": true,
+     "corners_read": "481 / 482",
+     "found": "col. 481C from the lemma 'Manifestum est autem quoniam negatio una' (indented italic paragraph; NO head before it) to the foot of col. 482: = TEI except 482D 'universaliter affirmativa' (TEI 'affimativa'): P131; 481D 'contradicit illa' worn t (TEI right); 482B 'aufe rt' slipped space (TEI 'aufert' right); no foot notes"
+    },
+    {
+     "from": "0483A",
+     "to": "0484D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p247",
+     "corners_checked": true,
+     "corners_read": "483 / 484",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0483A",
+     "to": "0484D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p247",
+     "corners_checked": true,
+     "corners_read": "483 / 484",
+     "found": "collated = TEI except 483B 'contrariae. aliae' (first printing point, lower case after, ours and w3 p248; w2 p244 comma; TEI no mark): P132; 483C 'De his autem' (all copies; TEI 'bis'): P133; 483C 'inveniri' (first printing worn r, ours 600 dpi, w3; w2 'inveniri'; TEI 'inveniti'): P134; 483D 'praedicentur. utraeque' (first printing point, w2 comma; first printing also drops the r, 'paedicentur', TEI right): P135; 484C 'universalitas' (first printing worn t trace, ours and w3; w2 press variant 'universalis'; TEI 'universali as'): P136; 484D 'omnis homo albus est' (TEI 'albos'): P137; worn 'quo:iam' (= quoniam, w3 clear), 'Contiariae' (= Contrariae), 'subcontrariae. ut est.' (w2 'subcontrariae ut est,'; TEI comma kept); 484A spatter after 'natura' and 'falsa est' (w3 commas = TEI); head 'DE AFFIRMATIONE ET NEGATIONE UNA.' centred small caps at 484A between 'vera negatio.' and the lemma 'Una autem affirmatio' = where the TEI sets it (end of chunk 0032); no foot notes"
+    },
+    {
+     "from": "0485A",
+     "to": "0486D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p248",
+     "corners_checked": true,
+     "corners_read": "485 / 486",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0485A",
+     "to": "0486D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p248",
+     "corners_checked": true,
+     "corners_read": "485 / 486",
+     "found": "collated = TEI except 486A lemma 'affirmationem vel negationem veram vel falsam esse' (ours and w3 p249 clear; TEI 'verum'): P138; 485A 'mortale. Quare' (ours spatter reads as colon; w3 point = TEI); 486B 'junctum. quoniam' and 486C 'positum. ex quibus' worn marks (w3 comma at the first; TEI commas kept); 486A 'significa s' worn n (TEI right); no foot notes"
+    },
+    {
+     "from": "0487A",
+     "to": "0488D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p249",
+     "corners_checked": true,
+     "corners_read": "487 / 488",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0487A",
+     "to": "0488B",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p249",
+     "corners_checked": true,
+     "corners_read": "487 / 488",
+     "found": "upper half (above the full-width rule and the head LIBER TERTIUS.): cols 487A-B and 488A-B collated = TEI; 488A 'atque hoc cat' (= est, worn s, ours and w3 p250; TEI right); running head 'AN. MANL. SEV. BOETI' (single I, ours and w3); Book II ends 488B 'terminemus.' atop the right column; lower half (0035) owed to stint 12; foot strip: no notes"
+    },
+    {
+     "from": "0487B",
+     "to": "0488D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p249",
+     "corners_checked": true,
+     "corners_read": "487 / 488",
+     "found": "lower half under the full-width rule and head LIBER TERTIUS.: Book III opens with Boethius's own prooemium in roman ('Ea quae hujus libri series continebit'), no further head, no lemma; cols 487B-D and 488B-D collated = TEI (Greek κατηγορία, κατηγορικαί as stint 1 read); no foot notes"
+    },
+    {
+     "from": "0489A",
+     "to": "0490D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p250",
+     "corners_checked": true,
+     "corners_read": "489 / 490",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0489A",
+     "to": "0490D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p250",
+     "corners_checked": true,
+     "corners_read": "489 / 490",
+     "found": "collated = TEI except 490C 'contingunt. Quod' and 'necesse est. In omnibus' (stops, ours 600 dpi and w3 p251; TEI commas): P139, P140; 490C 'fieri non potest' (TEI 'heri'): P141; 489A 'lavandum, Nihil' comma + capital printed (= TEI, crux); 490A 'non-fiant' spatter (TEI right); 490D 'notum vero naturae non enim hoc naturaliter' no mark after naturae (ours and w3): polarity [cj:]; w2 lacks this leaf; signature PATROL. LXIV. 16; no foot notes"
+    },
+    {
+     "from": "0491A",
+     "to": "0492D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p251",
+     "corners_checked": true,
+     "corners_read": "491 / 492",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0491A",
+     "to": "0492D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p251",
+     "corners_checked": true,
+     "corners_read": "491 / 492",
+     "found": "collated = TEI except 491A 'Aristotelica' (TEI 'Aritotelica'): P142; 492B 'sit, tamen' (ours and w2 p247 comma; TEI none): P143; 491A 'sed' first word worn d (ours, w3 p252; w2 clear = TEI); no foot notes"
+    },
+    {
+     "from": "0493A",
+     "to": "0494D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p252",
+     "corners_checked": true,
+     "corners_read": "493 / 494",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0493A",
+     "to": "0494D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p252",
+     "corners_checked": true,
+     "corners_read": "493 / 494",
+     "found": "collated = TEI except 493A 'dul-|cia et' (first printing worn a, ours 600 dpi and w3 p253; w2 p248 clear; TEI 'dulciret'): P144; 493A 'principia' (TEI 'pricipia'): P145; 493A 'animan.ibus' worn t (ours, w3; w2 'animantibus'; TEI 'animanlibus'): P146; 493C 'His' worn H (w2 clear; TEI 'Ilis'): P147; 493D 'per.inentibus' worn t (ours, w3; w2 'pertinentibus'; TEI 'per inentibus'): P148; 493D 'probavisset.' (w3, w2 point = TEI); 494A Boethius's quotation of the 485D lemma set roman in the running text; no foot notes"
+    },
+    {
+     "from": "0495A",
+     "to": "0496D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p253",
+     "corners_checked": true,
+     "corners_read": "495 / 496",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0495A",
+     "to": "0496D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p253",
+     "corners_checked": true,
+     "corners_read": "495 / 496",
+     "found": "head 'DE FUTURIS CONTINGENTIBUS.' centred at 495A-B between 'studio praetermittemus.' and the lemma = where the TEI sets it (head of chunk 0036); lemma 'In singularibus vero et futuris non similiter ... vel non fieret.' one italic indented paragraph, prints 'et si non mentitur, non est' (ours, w3 p254, w2 p249): polarity [cj:]; collated = TEI except 496A 'ullus casus' (first printing worn vowel, ours 600 dpi, w3; w2 'ullus'; TEI 'ullas'): P149; 496B 'negationes' worn o (ours, w3; w2 clear; TEI 'negati nes'): P150; 495C 'pugnaturus non est, Non autem' ours a spattered point (w3, w2 a point = TEI); no foot notes"
+    },
+    {
+     "from": "0497A",
+     "to": "0498D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p254",
+     "corners_checked": true,
+     "corners_read": "497 / 498",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0497A",
+     "to": "0498B",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p254",
+     "corners_checked": true,
+     "corners_read": "497 / 498",
+     "found": "col. 497 whole and col. 498A-B to 'dicens:' (end of chunk 0036) collated = TEI; 497B Boethius's quotation 'et si mentitur, non est' (no non); the rest of p254 (498B lemma 'Utrumlibet enim' to 498D) owed to stint 13; no foot notes"
+    },
+    {
+     "from": "0498B",
+     "to": "0498D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p254",
+     "corners_checked": true,
+     "corners_read": "497 / 498",
+     "found": "right column from the 498B lemma 'Utrumlibet enim nihil magis' to the foot (the debt from stint 12); collated = TEI except P151 (arbitrari -> arbitrati, digitization); 498D 'Videmus aut' (all three copies) crux; spatters at 'veram,'; ours 'enuntiationibns' turned u, w3 = TEI; w2 'his' vs first printing 'hic' press variant; no foot notes"
+    },
+    {
+     "from": "0499A",
+     "to": "0500D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p255",
+     "corners_checked": true,
+     "corners_read": "499 / 500",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0499A",
+     "to": "0500D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p255",
+     "corners_checked": true,
+     "corners_read": "499 / 500",
+     "found": "collated = TEI except P152 (499B evemus -> eventus, worn t in ours and w3, w2 clear; E11), P153 (500A contrari -> contraria, digitization), P154 (500C mentius -> mentitus, digitization); 499A lemma 'Quod si semper fuit dicere' printed without verum (crux); 499A 'casu . non' worn comma; 500B 'sit fieri' crux; no foot notes"
+    },
+    {
+     "from": "0501A",
+     "to": "0502D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p256",
+     "corners_checked": true,
+     "corners_read": "501 / 502",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0501A",
+     "to": "0502D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p256",
+     "corners_checked": true,
+     "corners_read": "501 / 502",
+     "found": "collated = TEI except P155 (501B nequo -> neque, broken sort in ours and w3, w2 clear; E11); 501A worn comma at 'praedixerit'; 501C lemma 'nec quoniam verum est, neutrum' and 'fit falsa' as printed (crux); 502D lemma spatters, w3 commas = TEI; w2 band letters set at different lines; no foot notes"
+    },
+    {
+     "from": "0503A",
+     "to": "0504D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p257",
+     "corners_checked": true,
+     "corners_read": "503 / 504",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0503A",
+     "to": "0504D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p257",
+     "corners_checked": true,
+     "corners_read": "503 / 504",
+     "found": "collated = TEI except P156 (503D 'id rebus' -> 'in rebus', worn n in ours and w3, w2 clear; E11); 503D 'omnes veras' crux; 504A 'cepimus' Pattern 9; no foot notes"
+    },
+    {
+     "from": "0505A",
+     "to": "0506D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p258",
+     "corners_checked": true,
+     "corners_read": "505 / 506",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0505A",
+     "to": "0506D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p258",
+     "corners_checked": true,
+     "corners_read": "505 / 506",
+     "found": "collated = TEI; 505D 'impermista ... non permistas quoque' crux; 506C 'non eveniet Quasi' no mark, capital (= TEI); no foot notes"
+    },
+    {
+     "from": "0507A",
+     "to": "0508D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p259",
+     "corners_checked": true,
+     "corners_read": "507 / 508",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0507A",
+     "to": "0507C",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p259",
+     "corners_checked": true,
+     "corners_read": "507 / 508",
+     "found": "col. 507 collated = TEI to 'dicit autem hoc modo:' (end of chunk 0040) except P157 (507A contingentur -> contingenter, clear in ours at 600 dpi and w3 p260; digitization); 'ista quoque vis impossibilitas' and 'persciscat' as printed (crux). Band letter A IS printed beside the first line of col. 508 ('Eventum necessarium rerum'), which the TEI lacks ([0507D] -> [0508B] in 0041). OWED TO STINT 14: 507C-D from the lemma 'At vero neque hoc differt' and col. 508 whole; foot strip viewed full width: no notes"
+    },
+    {
+     "from": "0507C",
+     "to": "0508D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p259",
+     "corners_checked": true,
+     "corners_read": "507 / 508",
+     "found": "from the 507C lemma 'At vero neque hoc differt' to the foot of col. 508 (the debt from stint 13); collated = TEI except P158 (508C prediceretur -> praediceretur, digitization), P159 (508D propositionem -> propositionum, worn in ours and w3, w2 clear; E11), P160 (508D vero evenire -> vere, broken e; w2 clear), P161 (508D ut ex necessitate est -> fiat, worn fi ligature in ours and w3, w2 clear); band 508A printed beside 'Eventum necessarium' and absent from the TEI (crux only, per ruling); 507C 'erit, Quod si' a spatter (w3 point = TEI); 508A 'sunt ;' 'futura ;' spatters (w3 commas = TEI); no foot notes"
+    },
+    {
+     "from": "0509A",
+     "to": "0510D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p260",
+     "corners_checked": true,
+     "corners_read": "509 / 510",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0509A",
+     "to": "0510D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p260",
+     "corners_checked": true,
+     "corners_read": "509 / 510",
+     "found": "collated = TEI except P162 (509D falcultate -> facultate, a raised short sort in ours and w3 reading as a non-word, w2 clear; E11); the 510B lemma 'Et quoniam est omnino' and the 510C commentary read; no foot notes"
+    },
+    {
+     "from": "0511A",
+     "to": "0512D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p261",
+     "corners_checked": true,
+     "corners_read": "511 / 512",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0511A",
+     "to": "0512D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p261",
+     "corners_checked": true,
+     "corners_read": "511 / 512",
+     "found": "collated = TEI except P163 (512B 'id est; et esse' -> comma, clear on the plate; digitization punctuation); 511A 'de possibilitate Philo enim' printed with no stop (= TEI, crux); no foot notes"
+    },
+    {
+     "from": "0513A",
+     "to": "0514D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p262",
+     "corners_checked": true,
+     "corners_read": "513 / 514",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0513A",
+     "to": "0514D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p262",
+     "corners_checked": true,
+     "corners_read": "513 / 514",
+     "found": "collated = TEI; the 513D lemma 'Igitur esse quod est' read; 514A 'Aliter vero qui cum conditione' as printed (crux); 514D 'necesse est. si fortasse' first-printing point with lower case, w2 p258 comma: worn-mark rule, TEI comma kept (crux); no foot notes"
+    },
+    {
+     "from": "0515A",
+     "to": "0516D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p263",
+     "corners_checked": true,
+     "corners_read": "515 / 516",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0515A",
+     "to": "0516D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p263",
+     "corners_checked": true,
+     "corners_read": "515 / 516",
+     "found": "collated = TEI except P164 (515D-516A 'una vere est' -> 'vera', clear; digitization) and P165 (516B 'eras fiet' -> 'cras', clear; digitization); the 515B and 516C lemmata read; 515D 'quod sunt ;' a spatter (w3 p264 comma = TEI); 516A 'lecturum cum esse' a worn e in ours (w3 'eum' = TEI); no foot notes"
+    },
+    {
+     "from": "0517A",
+     "to": "0518D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p264",
+     "corners_checked": true,
+     "corners_read": "517 / 518",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0517A",
+     "to": "0518A",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p264",
+     "corners_checked": true,
+     "corners_read": "517 / 518",
+     "found": "col. 517 whole and col. 518 to 518A 'contendit.' (end of chunk 0045) collated = TEI; 517B lemma 'Nam tamen hoc vel illud' (ours at 600 dpi, w3, w2 p260 all print Nam): polarity [cj:] read Non (7771's lemma and Boethius's paraphrase); 517C 'Potest enim et canescere' (ours at 600 dpi and w2 print no non): dropped-negative [cj:]. OWED TO STINT 15: p264 from the 518B lemma 'Neque enim quemadmodum' to the foot (incl. the LIBER QUARTUS head, the prooemium with its 517D Greek, where the column numbers descend from 518D to 517); the foot strip of p264 was already viewed full width: no notes"
+    },
+    {
+     "from": "0518B",
+     "to": "0518D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p264",
+     "corners_checked": true,
+     "corners_read": "517 / 518",
+     "found": "from the 518B lemma 'Neque enim quemadmodum' (the debt from stint 14) to the foot: col. 518 upper to 518D 'terminemus.', a full-width rule, the full-width centred head LIBER QUARTUS. (where the TEI puts it; no separate prooemium head, no dedication), then the Book IV prooemium in two columns, left headed 517D ('Est siquidem libri hujus' … 'lectoris et diligentiae'), right 518D ('et studio' … 'ab Aristotele su-'); collated = TEI; 517D Greek 'Περὶ ἐρμηνείας' at 600 dpi on ours (breathing ink-filled), w3 p265 and w2 p260 (both a smooth breathing, comma form, over epsilon; no rough breathing on any copy) = TEI ἐρμηνείας, carried verbatim, crux; band C beside the line above the TEI [0518C] (positional); no foot notes"
+    },
+    {
+     "from": "0519A",
+     "to": "0520D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p265",
+     "corners_checked": true,
+     "corners_read": "519 / 520",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0519A",
+     "to": "0520D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p265",
+     "corners_checked": true,
+     "corners_read": "519 / 520",
+     "found": "collated = TEI (worn sorts only: 'ambnlat', 'omuino', 'rcxio', all read as TEI); the head DE ENUNTIATIONIBUS INFINITIS. printed in small capitals in col. 520 directly above the 520B lemma 'Quoniam autem est affirmatio', where the TEI puts it; 519B 'infiniti. Sed quoniam' printed as two sentences inside the TEI's one s9 (kept, Pattern 8); 519C 'Qualitate igitur potius quam nulla discrepant quantitate' = TEI (crux); no foot notes"
+    },
+    {
+     "from": "0521A",
+     "to": "0522D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p266",
+     "corners_checked": true,
+     "corners_read": "521 / 522",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0521A",
+     "to": "0522D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p266",
+     "corners_checked": true,
+     "corners_read": "521 / 522",
+     "found": "collated = TEI except P166 (522A table row 'Nullus homo ambulat' printed without the TEI's stop); the table set as text, its first two rows at the foot of col. 521 above PATROL. LXIV., the rest at the head of col. 522; 522A 'Propositionum aliae sunt ex finito nomine, aliae ex finito' printed so on ours (600 dpi), w3 p267 and w2 p262 (polarity [cj:]); 522B 'negativa autem est, ut est non homo ambulat' printed so on all three copies (polarity [cj:]); 522C 'ostendi dicens' on all three (crux); 521D 'Sunt enim infinitae propositiones simplices' = TEI (crux); signature '17' at the foot; no foot notes"
+    },
+    {
+     "from": "0523A",
+     "to": "0524D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p267",
+     "corners_checked": true,
+     "corners_read": "523 / 524",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0523A",
+     "to": "0524D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p267",
+     "corners_checked": true,
+     "corners_read": "523 / 524",
+     "found": "collated = TEI; 523A 'cum diffinitio verborum, daretur' comma printed; 523D 'est non infinitum verbum' printed; the 524D lemma 'Quando autem est tertium adjacens' begins at the foot of col. 524 ('Dico autem, ut est justus homo. Est tertium dico adjacere'); no foot notes"
+    },
+    {
+     "from": "0525A",
+     "to": "0526D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p268",
+     "corners_checked": true,
+     "corners_read": "525 / 526",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0525A",
+     "to": "0526D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p268",
+     "corners_checked": true,
+     "corners_read": "525 / 526",
+     "found": "cols. 525 and 526 to the end of the full-width list 'Affirmatio simplex. / Homo justus est. Oppositio una. Homo justus non est / Affirmatio ex infinito. / Negatio ex infinito. / Homo non justus est. Oppositio una. Homo non justus non est.' that crosses both columns between 525D/526D and the text below; collated = TEI except P166 (list row 'Homo justus non est' printed without the TEI's stop); 526C s37 'homo justus est, homo est non justus, non est non justus homo, non est justus homo' = TEI; no foot notes. The text BELOW the list (0050, 525D 'Simplices in supraposita descriptione' and 526D 'est primo praedicatur sive postea') was read as part of this page visit but belongs to stint 16's chunk; collated = TEI there too"
+    },
+    {
+     "from": "0527A",
+     "to": "0528D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p269",
+     "corners_checked": true,
+     "corners_read": "527 / 528",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0527A",
+     "to": "0528D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p269",
+     "corners_checked": true,
+     "corners_read": "527 / 528",
+     "found": "collated = TEI; 527D 'resolvere praepositiones' printed so (also w3 p270): crux; 528D 'sed justo non justo dicens' (no et) = TEI; bands positional; no foot notes"
+    },
+    {
+     "from": "0529A",
+     "to": "0530D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p270",
+     "corners_checked": true,
+     "corners_read": "529 / 530",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0529A",
+     "to": "0530D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p270",
+     "corners_checked": true,
+     "corners_read": "529 / 530",
+     "found": "collated = TEI except P167 (530D TEI 'fecii': ours worn 'fecit', w3 p271 worn, w2 p266 clear 'fecit'); 529A 'sed non eum oportuit' (w3 = eum); 529B 'quod liber praedicatum sit' on ours, w3 and w2 ([cj:] quodlibet); 530C 'homo injustus est, homo justus non est' on ours, w3 and w2 (polarity [cj:]); 530D 'quae vero non exponent' on all three (crux); 530D 'a toto intellectum' (crux); no foot notes"
+    },
+    {
+     "from": "0531A",
+     "to": "0532D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p271",
+     "corners_checked": true,
+     "corners_read": "531 / 532",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0531A",
+     "to": "0532B",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p271",
+     "corners_checked": true,
+     "corners_read": "531 / 532",
+     "found": "both columns from the head to the full-width table (531A-B, 532A-B) and the table itself: collated = TEI except P168 (table row 1 TEI 'Affirmatio:' colon, plate a stop). Table: three rows, five cells each (label, proposition, row label, proposition, label), at 600 dpi: 'Affirmatio. Est justus homo. Simplices. Non est justus homo. Negatio.' / 'Negatio. Non est justus homo. Privatoriae. Est justus homo. Affirmatio.' / 'Negatio. Non est non justus homo. Infinitae. Est non justus homo. Affirmatio.' Row 2 lacks 'in-' in both cells on ours, w3 p272 and w2 p267 (two polarity [cj:]). No foot notes on the page. Below the table (531C-D, 532C-D) NOT collated here: owed to stint 17 (chunk 0052)."
+    },
+    {
+     "from": "0531C",
+     "to": "0532D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p271",
+     "corners_checked": true,
+     "corners_read": "531 / 532",
+     "found": "both columns below the full-width table (531B-D left, 532B-D right) collated = TEI; 531D 'altera infinita quae est non est injustus homo' on ours, w3 p272 and w2 p267 (crux, question); 532A-B 'simplicem affirmationem privatoriam negatio sequitur' (crux); foot strip: no notes"
+    },
+    {
+     "from": "0533A",
+     "to": "0534D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p272",
+     "corners_checked": true,
+     "corners_read": "533 / 534",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0533A",
+     "to": "0534D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p272",
+     "corners_checked": true,
+     "corners_read": "533 / 534",
+     "found": "collated = TEI; 533B 'infinitae affirmationi, quae dicit non est justus homo' on ours, w3 p273 and w2 p268 (polarity [cj:]); 534A 'privatoriam negationem quae est, non est justus homo' on ours, w3 p273, w2 p268 (polarity [cj:]); 534B 'indefinita affirmatio' (crux); bands positional; no foot notes"
+    },
+    {
+     "from": "0535A",
+     "to": "0536D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p273",
+     "corners_checked": true,
+     "corners_read": "535 / 536",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0535A",
+     "to": "0536D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p273",
+     "corners_checked": true,
+     "corners_read": "535 / 536",
+     "found": "collated = TEI except P169 (536B plate 'ad affirmationem et negationem', TEI 'negationum'); 536D 'aut simplicem negationem finita affirmatio' on ours and w3 p274 (w2 p269 margin clipped) (polarity [cj:]); no foot notes"
+    },
+    {
+     "from": "0537A",
+     "to": "0538D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p274",
+     "corners_checked": true,
+     "corners_read": "537 / 538",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0537A",
+     "to": "0538D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p274",
+     "corners_checked": true,
+     "corners_read": "537 / 538",
+     "found": "collated = TEI except P170 (538D plate 'duarum infini-|tarum' at 600 dpi on ours and w3 p275 600 dpi, TEI 'infinitorum'); 538A ours a speck reads as a semicolon after 'simplicem', w3 p275 a clear comma = TEI (worn-mark crux, no patch); 538B ours 'di^ere' worn c, w3 the same, TEI 'dicere' (crux, no patch); no foot notes"
+    },
+    {
+     "from": "0539A",
+     "to": "0540D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p275",
+     "corners_checked": true,
+     "corners_read": "539 / 540",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0539A",
+     "to": "0540D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p275",
+     "corners_checked": true,
+     "corners_read": "539 / 540",
+     "found": "collated = TEI except P171 (540A lemma: ours 'se naoent', w3 p276 'se naeent' (broken sort), w2 p271 'se habent'; TEI 'nabent': E11); 540A 'videamus' no stop on ours and w3 (w2 'videamus.': press variant, crux); lemma 'Negatio, non omnis' comma on ours (w2 'Negatio non': press variant); 539D 'locum ;' speck on ours, w3 comma = TEI (crux); Greek 539D ἀναλυτικὰ = TEI; no foot notes"
+    },
+    {
+     "from": "0541A",
+     "to": "0542D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p276",
+     "corners_checked": true,
+     "corners_read": "541 / 542",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0541A",
+     "to": "0542A",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p276",
+     "corners_checked": true,
+     "corners_read": "541 / 542",
+     "found": "541A (left column above the table) and 542A (right column above the table) collated = TEI; the full-width table at 600 dpi, all 26 cells = TEI (two blocks of three rows each for Indefinitae and Definitae: labels left/propositions right, then propositions left/labels right; the heads 'Indefinitae.' and 'Definitae' (no stop) are centred BETWEEN the third and fourth row of each block, where the TEI sets both heads before the rows: crux, a move would need a re-stamp); 'Negatio simplex' no stop = TEI; foot strip read full width: no notes. Below the table (541B-D, 542B-D, chunk 0054) NOT collated here: owed to stint 18."
+    },
+    {
+     "from": "0541B",
+     "to": "0542D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p276",
+     "corners_checked": true,
+     "corners_read": "541 / 542",
+     "found": "both columns below the full-width 541/542 table (541B-D left, 542B-D right) collated = TEI (541C 'asp ciat' and 'ju tus' worn on the plate, TEI right); foot strip: no notes"
+    },
+    {
+     "from": "0543A",
+     "to": "0544D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p277",
+     "corners_checked": true,
+     "corners_read": "543 / 544",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0543A",
+     "to": "0544D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p277",
+     "corners_checked": true,
+     "corners_read": "543 / 544 (ours prints the left numeral ink-filled, reading like 545; w3 p278 clear 543)",
+     "found": "collated = TEI; 544C 'privatoria et indefinita non sequuntur' (indefinita for infinita, crux); 544D 'atque hoc' worn on ours (reads 'hec'), w3 p278 'hoc' = TEI; foot strip: no notes"
+    },
+    {
+     "from": "0545A",
+     "to": "0546D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p278",
+     "corners_checked": true,
+     "corners_read": "545 / 546",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0545A",
+     "to": "0546D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p278",
+     "corners_checked": true,
+     "corners_read": "545 / 546",
+     "found": "collated = TEI; 546A 'ad infinitas angulares' (crux); 546B 'Et ea quae dicit. non' worn point, lower case after, TEI comma (worn-mark rule, crux); foot strip: no notes"
+    },
+    {
+     "from": "0547A",
+     "to": "0548D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p279",
+     "corners_checked": true,
+     "corners_read": "547 / 548",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0547A",
+     "to": "0548D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p279",
+     "corners_checked": true,
+     "corners_read": "547 / 548",
+     "found": "547A/548A text above the full-width 2x2 table, the table (4 cells = TEI), then both columns below; descent 548A->547 = plate reading order (confirmed). 547A 'si mo strat' (dropped n, ours and w3; TEI monstrat = w2: crux); 547C 'continge·at' broken b on ours and w3, w2 p275 'contingebat', TEI 'continge at' (P172); 548B lemma 'auae' on ours (600 dpi) and w3 p280, w2 p275 'duae' (P173, E11); foot strip: no notes"
+    },
+    {
+     "from": "0549A",
+     "to": "0550D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p280",
+     "corners_checked": true,
+     "corners_read": "549 / 550",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0549A",
+     "to": "0549D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p280",
+     "corners_checked": true,
+     "corners_read": "549 / 550",
+     "found": "left column (col. 549) collated through the 549D lemma and the first line of 0057 ('Sunt quaedam propositiones in quibus est quidem'); 549A table 2x2: row 1 cell 1 plate 'Est non homo justus' clear at 600 dpi, TEI 'jutus' (P174); row 2 cell 1 'Est homo non justus' on ours, w3 p281 and w2 p276 (polarity [cj:]); 549A 'infinitum quod est non injustus' on ours, w3 p281, w2 p276 (polarity [cj:]); 549D lemma 'oportet apponi' (7771 'opponi': lemma difference); foot strip full width: no notes. Right column (col. 550, chunk 0057) NOT collated: owed to stint 19"
+    },
+    {
+     "from": "0550A",
+     "to": "0550D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p280",
+     "corners_checked": true,
+     "corners_read": "549 / 550",
+     "found": "right column (550A-D, chunk 0057 from 'tertium adjacens praedicatum est') collated = TEI except 550D 'sine dub o' (worn i in both first-printing copies; w2 'dubio': P176); 550A 'determinat o', 550D 'sem er' worn, TEI right; foot strip: no notes (also read by stint 18)"
+    },
+    {
+     "from": "0551A",
+     "to": "0552D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p281",
+     "corners_checked": true,
+     "corners_read": "551 / 552",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0551A",
+     "to": "0552D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p281",
+     "corners_checked": true,
+     "corners_read": "551 / 552",
+     "found": "both columns = TEI; 551A Plato's minor premise prints 'ipsius veritatis notionem contingit' without 'non' on ours, w3 p282 and w2 p277 ([cj:]); 551A 'pro principio infinito profuisse' (ours, w3); 552A 'intercurrit' fused on all three copies; 551C 'fie i' worn, TEI right; foot strip: no notes"
+    },
+    {
+     "from": "0553A",
+     "to": "0554D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p282",
+     "corners_checked": true,
+     "corners_read": "553 / 554",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0553A",
+     "to": "0554C",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p282",
+     "corners_checked": true,
+     "corners_read": "553 / 554",
+     "found": "both columns above the table = TEI (553C 'perspi-|tiamus' as TEI, first letter worn on ours/w3, w2 prints t); 554B second 'utraque finita' ([cj:]); bands A-C printed, NO D on 553/554 (the table fills the place); full-width table rows 1-20 (blocks 1-5) read at 600 dpi, confirmed on w3 p283 and w2 p278: TEI lacks the left column and drops 'non' in row 14 (P175); foot strip: signature 'PATROL. LXIV.' and '18' only, no notes"
+    },
+    {
+     "from": "0555",
+     "to": "0556B",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p283",
+     "corners_checked": true,
+     "corners_read": "555 / 556 (right numeral ink-filled, w3 p284 the same)",
+     "found": "table rows 21-24 (block 6) full width at the head, 600 dpi, confirmed on w3 p284 and w2 p279: TEI left cells wrong and [0553] misplaced (P175); 555A-D and 556A-B to 'nihil prohibet inveniri' = TEI (555D 'simul-' worn point); 556B lemma 'Sequitur vero' and 556C-D owed to stint 20; foot strip: no notes"
+    },
+    {
+     "from": "0555A",
+     "to": "0556D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p283",
+     "corners_checked": true,
+     "corners_read": "555 / 556",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0556B",
+     "to": "0556D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p283",
+     "corners_checked": true,
+     "corners_read": "555 / 556",
+     "found": "right column below 556B: the lemma 'Sequitur vero hanc quidem' (italic, indented) and 556C-D = TEI; foot strip: no notes (also read by stint 19)"
+    },
+    {
+     "from": "0557",
+     "to": "0558B",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p284",
+     "corners_checked": true,
+     "corners_read": "557 / 558",
+     "found": "full-width 2x2 table at the head (Omnis est homo non justus. / Est aliquis homo justus. // Nullus est homo justus. / Non omnis est homo non justus.) = TEI; both columns = TEI; 557B 'quem dicit non esse non injustum' on ours, w3 p285, w2 p280 alike ([cj:] polarity); 557A 'Hisergo ita' tightly set (hair space; w2 p280 'His ergo'), TEI right; 558C-D line ends worn ('infinite', 'mode'), TEI right; 558B lemma 'Manifestum est autem' = TEI; foot strip: no notes"
+    },
+    {
+     "from": "0557A",
+     "to": "0558D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p284",
+     "corners_checked": true,
+     "corners_read": "557 / 558",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0559A",
+     "to": "0560D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p285",
+     "corners_checked": true,
+     "corners_read": "559 / 560",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0559A",
+     "to": "0560D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p285",
+     "corners_checked": true,
+     "corners_read": "559 / 560",
+     "found": "both columns = TEI; 560C 'tamtum' on ours, w3 p286, w2 p281 ([sic:]); 559A 'dicit enim;' worn mark (w2 comma = TEI); 559D 'sapiens est. ut' worn point, lower case after (TEI comma); 560D lemma 'Illae vero quae sunt contrajacentes' = TEI; foot strip: no notes"
+    },
+    {
+     "from": "0561A",
+     "to": "0562D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p286",
+     "corners_checked": true,
+     "corners_read": "561 / 562",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0561A",
+     "to": "0562D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p286",
+     "corners_checked": true,
+     "corners_read": "561 / 562",
+     "found": "both columns = TEI; 561B 'secundum infinitum nomen verbum' (no vel) as TEI; 561D lemma 'Significat autem' = TEI; 562B diagram in col. 562 (type set at angles, no rules: Est omnis homo justus / Nullus est homo justus, Consentientes vertical twice, Con-trariae diagonal twice, Nullus est homo non justus / Est omnis homo non justus) = TEI p5-p10; foot strip: no notes"
+    },
+    {
+     "from": "0563A",
+     "to": "0564D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p287",
+     "corners_checked": true,
+     "corners_read": "563 / 564",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0563A",
+     "to": "0564D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p287",
+     "corners_checked": true,
+     "corners_read": "563 / 564",
+     "found": "563A-B and 564A-B above two small 4-line tables (one in each column) = TEI; 564B plate 'monstrabunt', TEI 'mostrabunt' (P177); rule, full-width centred LIBER QUINTUS. and a short rule (descent 564B -> 563 = plate order); Book V prooemium 'Maximam operis hujus emensi partem' roman, one paragraph, no own head, at 563C; lemma 'Transposita vero nomina' italic at 563C-D ending 'duae unius,' (first printing a comma; w2 p283 a stop = TEI); 563D and 564C-D = TEI; foot strip: no notes"
+    },
+    {
+     "from": "0565A",
+     "to": "0566D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p288",
+     "corners_checked": true,
+     "corners_read": "565 / 566",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0565A",
+     "to": "0566A",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p288",
+     "corners_checked": true,
+     "corners_read": "565 / 566",
+     "found": "left column 565A-D with the 3-line list (Est albus homo. / Non est albus homo, / Est homo albus.) = TEI; right column 566A to the 3-row table (Est albus homo. Non est albus homo. / Est homo albus. Non est homo albus. / Non est non homo albus.) = TEI; 566B-D (chunk 0063, from 'His igitur ita discretis') owed to stint 21; foot strip read full width: no notes"
+    },
+    {
+     "from": "0566B",
+     "to": "0566D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p288",
+     "corners_checked": true,
+     "corners_read": "565 / 566",
+     "found": "right column below the 566A table: 'His igitur ita discretis' through 'sibi-' = TEI; 566A 'i-ta' worn s (TEI ista); 566D 'non est albus homo, et non est albus homo' (the same example twice) on ours and w2 p284 alike (crux); foot strip: no notes (also read by stint 20)"
+    },
+    {
+     "from": "0567A",
+     "to": "0568D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p289",
+     "corners_checked": true,
+     "corners_read": "567 / 568",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0567A",
+     "to": "0568D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p289",
+     "corners_checked": true,
+     "corners_read": "567 / 568",
+     "found": "both columns = TEI; 567C lemma 'eadem sit' and 567D lemma 'positum sit, non sit autem' round italic s at 600 dpi (7771 'fit'); head DE CONJUNCTIS ET DIVISIS ENUNTIATIONIBUS. centred at the foot of col. 567, where the TEI sets it; 568B 'de animali' with a raised round mark after 'de' on ours and w3 p290, none on w2 p285, no foot note (stray mark, crux); 568C 'calvus .est' stray point (crux); foot strip: no notes"
+    },
+    {
+     "from": "0569A",
+     "to": "0570D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p290",
+     "corners_checked": true,
+     "corners_read": "569 / 570",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0569A",
+     "to": "0570D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p290",
+     "corners_checked": true,
+     "corners_read": "569 / 570",
+     "found": "both columns = TEI; 569D foot 'propositiones,' a clear comma on ours (600 dpi) and w3 p291, then 570A 'Nec' capital; w2 p286 a stop = TEI (crux, TEI kept); 570C-D lemma 'Si ergo dialectica' italic indented = TEI; foot strip: no notes"
+    },
+    {
+     "from": "0571A",
+     "to": "0572D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p291",
+     "corners_checked": true,
+     "corners_read": "571 / 572",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0571A",
+     "to": "0572D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p291",
+     "corners_checked": true,
+     "corners_read": "571 / 572",
+     "found": "both columns = TEI; 571D 'interrogat,utquid est aliqua res' fused on ours (600 dpi) and w2 p287 ([cj:] word division); 572D lemma 'Quoniam vero haec quidem praedicantur composita' begins at the foot of col. 572 = TEI; foot strip: no notes"
+    },
+    {
+     "from": "0573A",
+     "to": "0574D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p292",
+     "corners_checked": true,
+     "corners_read": "573 / 574",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0573A",
+     "to": "0574D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p292",
+     "corners_checked": true,
+     "corners_read": "573 / 574",
+     "found": "both columns = TEI; 573A lemma 'Quare erit homo albus, et hoc in infinitum' (one 'albus'; 7771 'albus albus') on ours and w2 p288 alike (crux); 573B 'non re | tenent' at a line end with no hyphen (600 dpi; previous line 'con-' hyphenated) (crux); 574D 'homo e-t' worn (TEI est); foot strip: no notes"
+    },
+    {
+     "from": "0575A",
+     "to": "0576D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p293",
+     "corners_checked": true,
+     "corners_read": "575 / 576",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0575A",
+     "to": "0575B",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p293",
+     "corners_checked": true,
+     "corners_read": "575 / 576",
+     "found": "left column lemma 575A-B 'Quoniam ergo si quis simpliciter' to 'animal et bipes.' = TEI; 575A 'dicuntur' followed by a blot on ours, w3 p294 a clean comma = TEI (crux); B band at the lemma's last line 'vel bipes' = TEI anchor; the rest of the page (575B 'Quae superius comprehendit' on, 575C-D, col. 576) and the foot strip are owed to stint 22"
+    },
+    {
+     "from": "0575B",
+     "to": "0576D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p293",
+     "corners_checked": true,
+     "corners_read": "575 / 576",
+     "found": "575B 'Quae superius comprehendit' through 576D 'oppositorum inest,' = TEI; 575D 'accideus' worn n (TEI accidens); 576B 'aliquid ; quanquam' a comma with a stray dot (w3 p294 comma = TEI, crux); 576D lemma ends 'inest,' with a CLEAR comma at 600 dpi (w3 p294 the same; w2 p289 clipped at the mark) and p294 opens with capital 'Quod': P178 (pending, comma); foot strip read full width: no notes"
+    },
+    {
+     "from": "0577A",
+     "to": "0578D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p294",
+     "corners_checked": true,
+     "corners_read": "577 / 578",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0577A",
+     "to": "0578D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p294",
+     "corners_checked": true,
+     "corners_read": "577 / 578",
+     "found": "both columns = TEI; 577A lemma 'Quod consequitur contradictio, nor ·erum' worn n/v (TEI non verum); 577A 'homo· mortuus' stray raised mark; 578C 'aliqua˙ contradictio' stray raised mark (no note); 578B lemma 'Vel etiam' italic indented = TEI; foot strip: no notes"
+    },
+    {
+     "from": "0579A",
+     "to": "0580D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p295",
+     "corners_checked": true,
+     "corners_read": "579 / 580",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0579A",
+     "to": "0580D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p295",
+     "corners_checked": true,
+     "corners_read": "579 / 580",
+     "found": "both columns = TEI; 579A lemma 'Quare in quibuscunque' italic = TEI ('diffinitiones', 'praedicatur' singular); 579D 'dubitatum e t' worn s (TEI est); head DE ENUNTIATIONIBUS MODORUM POSSIBILIS, CONTINGENTIS, IMPOSSIBILIS, ET NECESSARII. centred small capitals at the top of col. 580, where the TEI sets it (no comma after MODORUM; NECESSARII worn); 580A lemma 'His vero determinatis' italic indented = TEI; 580D 'a'bus' worn l; foot strip: no notes"
+    },
+    {
+     "from": "0581A",
+     "to": "0582D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p296",
+     "corners_checked": true,
+     "corners_read": "581 / 582",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0581A",
+     "to": "0582D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p296",
+     "corners_checked": true,
+     "corners_read": "581 / [right corner blotted, 582 by sequence; w3 p297 also blotted]",
+     "found": "both columns = TEI; 581D 'eum scit ambulare possibile' (ours, w3 p297, w2 p292 alike: crux); 581D 'ut supra dictum est' (ours blotted, w3 p297 'ut'; w2 p292 'et': press variant, crux); 582B 'quippe quam negatio positam invenit' (all three copies: polarity [cj:]); 582C 'Sin vero ad modum ponatur non, praedicatum' (all three copies: polarity [cj:]); 582C 'quid in esse' two words (crux); foot strip: no notes"
+    },
+    {
+     "from": "0583A",
+     "to": "0584D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p297",
+     "corners_checked": true,
+     "corners_read": "583 / 584",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0583A",
+     "to": "0584C",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p297",
+     "corners_checked": true,
+     "corners_read": "583 / 584",
+     "found": "left column and right column to 584C 'Disponantur enim in ordinem omnes hoc modo:' = TEI; 584A 'possibilem autem esse' (crux); 584A 'possibilium ; unum' comma with a stray dot (w3 p298 comma = TEI); 584B 'moveatur, hoc etiam possibile est cum dico' no mark after 'est' (= TEI, crux); foot strip read (no notes); the 584C table (Possibile esse. | Non possibile esse. ...) and 584C-D below it are owed to stint 23"
+    },
+    {
+     "from": "0584C",
+     "to": "0584D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p297",
+     "corners_checked": true,
+     "corners_read": "583 / 584",
+     "found": "right column below 584C: the 4-row table (Possibile esse. | Non possibile esse. / Contingens esse. | Non contingens esse. / Esse. | Non esse. / Necesse esse. | Non necesse esse.) = TEI cell for cell (w2 p293 the same); band D level with table row 2, TEI [0584D] between rows 2 and 3; 'Repetendum igitur' to 'ut esse non possit.' = TEI ('e\\identius', 'cont'ngentia' worn sorts); foot strip read: no notes"
+    },
+    {
+     "from": "0585A",
+     "to": "0586D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p298",
+     "corners_checked": true,
+     "corners_read": "585 / 586",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0585A",
+     "to": "0586D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p298",
+     "corners_checked": true,
+     "corners_read": "585 / 586",
+     "found": "both columns = TEI except: 586B 'in his multae' (TEI 'bis': P179); 586C lemma 'sed non, esse' clear comma at 600 dpi (TEI semicolon: P180); 586C lemma 'non esse hominem, non esse non hominem' NO comma after the second non (600 dpi; w3 p299 and w2 p294 the same; 7771 has 'non, esse'): crux; 585A 'videbit' (all three copies), 585A 'Quod enim non esse potest', 586D 'impediente causam': as TEI; 586B lemma 'Nam si eorum' italic indented = TEI; foot strip: signature PATROL. LXIV. 19, no notes"
+    },
+    {
+     "from": "0587A",
+     "to": "0588D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p299",
+     "corners_checked": true,
+     "corners_read": "587 / 588",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0587A",
+     "to": "0588D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p299",
+     "corners_checked": true,
+     "corners_read": "587 / 588",
+     "found": "both columns = TEI; 587A 'idem in significationibus, sit diversum' comma as TEI (crux); 587C 'in falsitate'; 588A 'Plures autem propositiones' (w3 p300, w2 p295 the same; crux); foot strip: no notes"
+    },
+    {
+     "from": "0589A",
+     "to": "0590D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p300",
+     "corners_checked": true,
+     "corners_read": "589 / 590",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0589A",
+     "to": "0590D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p300",
+     "corners_checked": true,
+     "corners_read": "589 / 590",
+     "found": "both columns = TEI except 590B 'in-|quit' at a line end (TEI 'in quit': P181); 589A 'Non autem perfecte speculantibus ... Id enim praedicatur semper' stops as TEI; 590C 'non ea quae proponit, est albus homo' without non (w3 p301, w2 p296 the same): [cj:]; 590C 'si affirma-|to vera est' (w3 p301 the same; w2 p296 'sit affirma-|to'): [sic:]; 590C-D 'lignum, hoc est,' commas as TEI; foot strip: no notes"
+    },
+    {
+     "from": "0591A",
+     "to": "0592D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p301",
+     "corners_checked": true,
+     "corners_read": "591 / 592",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0591A",
+     "to": "0592D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p301",
+     "corners_checked": true,
+     "corners_read": "591 / 592",
+     "found": "both columns = TEI except 591D 'in iis quae aliquid possibile esse pronuntiant' (TEI 'pronuntiat': P182) and 592D 'idem essent. simul' low point, lower case after, w2 p297 comma (TEI no mark: P183, worn-mark rule); 591B 'quantiscunque' as TEI (w2 p297 dittography 'modo et in caeteris eodem modo est. Quod si hoc' and lacks 'in quantiscunque ... idem': second-printing fault, crux); 591C lemma 'Quare si hoc modo' and 592A lemma 'Ratio autem est' italic indented = TEI; 592A lemma 'Si ergo illud impossibile est' clear at 600 dpi (w2 p297 the same; 7771 'impossibilius'; commentary 592D 'impossibilius'): crux; 592D 'at unum' clear at 600 dpi (w2 p297 the same): crux; foot strip: no notes"
+    },
+    {
+     "from": "0593A",
+     "to": "0594D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p302",
+     "corners_checked": true,
+     "corners_read": "593 / 594",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0593A",
+     "to": "0593C",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p302",
+     "corners_checked": true,
+     "corners_read": "593 / 594",
+     "found": "left column 593A 'non secundum esse' to 593C 'expositione communicet.' = TEI; foot strip read full width: no notes; the rest of p302 (593C-D lemma 'Fiunt enim quemadmodum', col. 594) owed to stint 24"
+    },
+    {
+     "from": "0593C",
+     "to": "0594D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p302",
+     "corners_checked": true,
+     "corners_read": "593 / 594",
+     "found": "593C-D lemma 'Fiunt enim quemadmodum' and col. 594 = TEI; 594B 'admodum' printed fused (cj, crux); stray marks 594A 'impossibile 'est', 'contradictiones.ponuntur'; foot strip read full width: no notes"
+    },
+    {
+     "from": "0595A",
+     "to": "0596D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p303",
+     "corners_checked": true,
+     "corners_read": "595 / 596",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0595A",
+     "to": "0596D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p303",
+     "corners_checked": true,
+     "corners_read": "595 / 596",
+     "found": "= TEI; 596A 'admodum habet' printed fused (cj, crux); foot strip: no notes"
+    },
+    {
+     "from": "0597A",
+     "to": "0598D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p304",
+     "corners_checked": true,
+     "corners_read": "597 / 598",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0597A",
+     "to": "0598D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p304",
+     "corners_checked": true,
+     "corners_read": "597 / 598",
+     "found": "= TEI except 597C 'partes sunt : una' clear colon (TEI semicolon; w2 p300 colon) -> P184; 597D 'sentiretur' comma with stray raised mark (w3 p305, w2 plain comma; TEI kept); 597B Diodorus 'quod est aut non est' as TEI (all 3 copies); 598D last line 'impossi-|bile' all 3 copies (cj); foot strip: no notes"
+    },
+    {
+     "from": "0599A",
+     "to": "0600D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p305",
+     "corners_checked": true,
+     "corners_read": "599 / 600",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0599A",
+     "to": "0600D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p305",
+     "corners_checked": true,
+     "corners_read": "599 / 600",
+     "found": "= TEI incl. 599D 'possibibile est' on ours, w3 p306, w2 p301 ([sic:]); 600B 'Nec eam quae dicit aliquid posse non esse' ours and w3 clear (w2 gutter-clipped) (cj); foot strip: no notes"
+    },
+    {
+     "from": "0601A",
+     "to": "0602D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p306",
+     "corners_checked": true,
+     "corners_read": "601 / 602",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0601A",
+     "to": "0601D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p306",
+     "corners_checked": true,
+     "corners_read": "601 / 602",
+     "found": "top of both columns (601A; 602A eight-row italic table + 'Hac ergo descriptione ... sextum volumen expediet.'), full-width rule, full-width head LIBER SEXTUS., left column 601B-601D prooemium to 'Ait enim ita :' = TEI; table row 4 right 'Non possibile non esse' (w2 same) (cj); row 6 right 'Impossibile esse,' comma on ours (w2 stop = TEI; crux only); descent 602A -> 601B confirmed; foot strip read full width: no notes. Owed to stint 25: 601D lemma 'Ergo impossibile et non impossibile' and 602B-D"
+    },
+    {
+     "from": "0601D",
+     "to": "0602D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p306",
+     "corners_checked": true,
+     "corners_read": "601 / 602",
+     "found": "601D lemma 'Ergo impossibile et non impossibile ... Ad enim quod est' and right column 602B-D below the LIBER SEXTUS head = TEI; 602C 'quod fieri potest' and 602D 'illud est non possibile' on ours, w3 p307, w2 p302 alike (two polarity cj); foot strip read full width: no notes"
+    },
+    {
+     "from": "0603A",
+     "to": "0604D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p307",
+     "corners_checked": true,
+     "corners_read": "603 / 604",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0603A",
+     "to": "0604D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p307",
+     "corners_checked": true,
+     "corners_read": "603 / 604",
+     "found": "= TEI; 603B three-row table (roman) = TEI; 603D lemma 'quemadmodum fit' (w2 p303 'fit' too) (cj, commentary 604D quotes 'sit', 7771 'sit'); 603D lemma 'autem· sunt' stray mark; 604C two-row table + V-shaped diagram ('Contradictoriae' and 'Contrariae' set diagonally, converging on 'Necesse esse.') which the TEI linearizes as one row: text, crux; foot strip: no notes"
+    },
+    {
+     "from": "0605A",
+     "to": "0606D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p308",
+     "corners_checked": true,
+     "corners_read": "605 / 606",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0605A",
+     "to": "0606D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p308",
+     "corners_checked": true,
+     "corners_read": "605 / 606",
+     "found": "= TEI (605C lemma 'Causa autem cur non sequantur'; 606C lemma 'An certe impossibile', 'non necessarium est esse'); foot strip: no notes"
+    },
+    {
+     "from": "0607A",
+     "to": "0608D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p309",
+     "corners_checked": true,
+     "corners_read": "607 / 608",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0607A",
+     "to": "0608D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p309",
+     "corners_checked": true,
+     "corners_read": "607 / 608",
+     "found": "= TEI except 607C 'necessitatem' (TEI 'necessitarem') -> P185; 608D two-row table = TEI; 608D 'quarta quae dicit, non necesse est esse' (w3 p310 the same; w2 p305 clipped) (cj); stray marks 607D 'consentit,.consentiet', 'modo :'', 'est'esse'; foot strip: no notes"
+    },
+    {
+     "from": "0609A",
+     "to": "0610D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p310",
+     "corners_checked": true,
+     "corners_read": "609 / 610",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0609A",
+     "to": "0610D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p310",
+     "corners_checked": true,
+     "corners_read": "609 / 610",
+     "found": "= TEI except 610D 'haec quoque consentit' (TEI 'cosentit') -> P186; 609B two-row table = TEI; foot strip: no notes"
+    },
+    {
+     "from": "0611A",
+     "to": "0612D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p311",
+     "corners_checked": true,
+     "corners_read": "611 / 612",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0611A",
+     "to": "0611B",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p311",
+     "corners_checked": true,
+     "corners_read": "611 / 612",
+     "found": "611A-B to 'rursus adjicit dubitationes.' = TEI; foot strip read full width: no notes. Owed to stint 26: the lemma 'Dubitabit autem aliquis' (611B) and the rest of p311 (611C-D, col. 612)"
+    },
+    {
+     "from": "0611B",
+     "to": "0612D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p311",
+     "corners_checked": true,
+     "corners_read": "611 / 612",
+     "found": "lemma 'Dubitabit autem aliquis' (611B-D) and the whole right column (612A-D) = TEI except 612B TEI 'volant' = plate 'volunt' (P187); 612C 'Dubitabit autem , inquit' stray/worn mark after 'autem' (TEI none, crux); 612A stray tick under 'esse'; 'dictum supra fit' clear; foot strip read full width: no notes"
+    },
+    {
+     "from": "0613A",
+     "to": "0614D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p312",
+     "corners_checked": true,
+     "corners_read": "613 / 614",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0613A",
+     "to": "0614D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p312",
+     "corners_checked": true,
+     "corners_read": "613 / 614",
+     "found": "= TEI except 613B TEI 'disreget' = plate 'disgreget' (P188), 614B TEI 'mibi' = plate 'mihi' (P189); 613B 'Aristoteles verbis' on ours and w3 p313 (w2 lacks 613/614): sic; 613C-D 'si possibilitas necessitate consentiret' (also w3): polarity cj; 614C 'potestatem; dum' on ours (a comma with a speck above; w3 p313 plain comma = TEI): crux; lemma 613B-C = TEI; foot strip: no notes (a blot in the left margin at 613A, not a key)"
+    },
+    {
+     "from": "0615A",
+     "to": "0616D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p313",
+     "corners_checked": true,
+     "corners_read": "615 / 616",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0615A",
+     "to": "0616D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p313",
+     "corners_checked": true,
+     "corners_read": "615 / 616",
+     "found": "= TEI except 616A 'ne in nis quidem inveniri potest': TEI 'invenire' = plate 'inveniri' on ours, w3 p314, w2 p308 (P191); 'nis' on ours and w3 (first printing), w2 'his': E11 (P190); 615A 'in bis quidem' on ours (w3 p314 and w2 p308 'his' = TEI): worn sort, crux; 616B lemma 'et quod ambulantia' on all three copies: cj; 'ambulabile 'est' stray mark; foot strip: no notes"
+    },
+    {
+     "from": "0617A",
+     "to": "0618D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p314",
+     "corners_checked": true,
+     "corners_read": "617 / 618",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0617A",
+     "to": "0618D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p314",
+     "corners_checked": true,
+     "corners_read": "617 / 618",
+     "found": "= TEI except 618C 'quoniam ambulabit: Non ergo' a clear colon on ours and w3 p315 (w2 lacks 617/618), TEI stop (P192); 617A 'Neque ignis ut nunc non caleret, aliquando non caluit' = plate (crux); stray marks 617C 'duo. sint', 618D 'enim 'est'; foot strip: signature PATROL. LXIV. 20 only, no notes"
+    },
+    {
+     "from": "0619A",
+     "to": "0620D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p315",
+     "corners_checked": true,
+     "corners_read": "619 / 620",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0619A",
+     "to": "0619C",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p315",
+     "corners_checked": true,
+     "corners_read": "619 / 620",
+     "found": "left column 619A-619C to 'memoriter subjicit dicens :' = TEI (stray mark in the left margin at 619A); the lemma 'Et est quidem fortasse principium' (619C) and col. 620 (incl. the table) owed to stint 27; foot strip read full width: no notes"
+    },
+    {
+     "from": "0619C",
+     "to": "0620D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p315",
+     "corners_checked": true,
+     "corners_read": "619 / 620",
+     "found": "lemma 'Et est quidem fortasse principium' (619C) and 619C-D, the whole right column (620A-D) with the two-row table 'Necesse esse. | Non necesse esse.' / 'Non possibile non esse. | Possibile non esse.' = TEI cell by cell (polarity included) except 620A 'sintque consquentiae' (non-word on ours at 600 dpi and on w3 p316; w2 p309 'consequentia'): E11 (P193); 'consequen'ia' (lemma) worn t; foot strip read full width: no notes"
+    },
+    {
+     "from": "0621A",
+     "to": "0622D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p316",
+     "corners_checked": true,
+     "corners_read": "621 / 622",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0621A",
+     "to": "0622D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p316",
+     "corners_checked": true,
+     "corners_read": "621 / 622",
+     "found": "= TEI except 621C lemma TEI 'en omnis homo' = plate 'an' (ours and w3 p317; P194); head QUAE MAGIS APTAE ENUNTIATIONES CONTRARIAE DICANTUR. printed at 621C above the lemma, where the TEI sets it; 621A 'ut numerus infinitus Crescere' no stop (ours and w3, = TEI): crux; 'Nibii', 'nnnquam', 'ut d ctum' worn sorts; 623A lemma 'quae opinatio vera, falsae opinationi' (ours and w3 p317): cj; foot strip: no notes"
+    },
+    {
+     "from": "0623A",
+     "to": "0624D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p317",
+     "corners_checked": true,
+     "corners_read": "623 / 624",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0623A",
+     "to": "0624D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p317",
+     "corners_checked": true,
+     "corners_read": "623 / 624",
+     "found": "= TEI except 624B TEI 'privationem nonunt': worn 'no-|nunt' on ours (600 dpi) and w3 p318, w2 p310 'po-|nunt' (E11, P195); 623D 'immedietas' (all three copies, = TEI): crux; 624A 'negationem ponit, id quod est dicit esse' (all three): polarity cj; 624D 'contrariae esse possunt' (all three): polarity cj; 'Haec est investigatio?' question mark printed (= TEI); 623D 'privatoria .affirmatio' stray point; foot strip: no notes"
+    },
+    {
+     "from": "0625A",
+     "to": "0626D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p318",
+     "corners_checked": true,
+     "corners_read": "625 / 626",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0625A",
+     "to": "0626D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p318",
+     "corners_checked": true,
+     "corners_read": "625 / 626",
+     "found": "= TEI except 626A 'per vagatum' (ours and w3 p319 two words, w2 p311 'pervagatum'): first printing does not construe, E11 (P196); 625D 'infinitas propositionem uni propositioni' (case slip, = TEI): crux; lemma 625C-D = TEI; 'et vera.' italic in the commentary (= TEI); foot strip: no notes"
+    },
+    {
+     "from": "0627A",
+     "to": "0628D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p319",
+     "corners_checked": true,
+     "corners_read": "627 / 628",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0627A",
+     "to": "0627D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p319",
+     "corners_checked": true,
+     "corners_read": "627 / 628",
+     "found": "left column 627A-D to 'ex quibus est ipsa fallacia.' = TEI; 627B 'ex generationibus' and 627C 'magis contraria sit ei opinioni quae contrarium' (= TEI): crux; 627D fragment 'generatio ex eo quod non est id quod fuit' (= TEI); the 627D lemma 'Si ergo quod bonum est' and col. 628 not collated (stint 28); foot strip read full width: no notes"
+    },
+    {
+     "from": "0627D",
+     "to": "0628D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p319",
+     "corners_checked": true,
+     "corners_read": "627 / 628",
+     "found": "627D lemma 'Si ergo quod bonum est' (left column foot) and the whole right column (628A-D) = TEI; 628C inline bracket '[F. quae vera]' printed in the running text on all three copies (Migne's conjecture, = TEI); lemma 'ejus quae secundum se et falsa est' (= TEI; Boethius quotes 'est'): crux; 628A 'opinio,`' stray mark; foot strip read full width: no notes"
+    },
+    {
+     "from": "0629A",
+     "to": "0630D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p320",
+     "corners_checked": true,
+     "corners_read": "629 / 630",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0629A",
+     "to": "0630D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p320",
+     "corners_checked": true,
+     "corners_read": "629 / 630",
+     "found": "= TEI except 629C TEI 'éi' = plate 'ei' on all three copies (P197, digitization); 629C 'apta ei propositioni' (all three): crux; lemma 630A and lemma 630D ('necesse est forte', 7771 'fore') = TEI; 630B 'abs:stentes' worn i; foot strip: no notes"
+    },
+    {
+     "from": "0631A",
+     "to": "0632D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p321",
+     "corners_checked": true,
+     "corners_read": "631 / 632",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0631A",
+     "to": "0632D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p321",
+     "corners_checked": true,
+     "corners_read": "631 / 632",
+     "found": "= TEI except 632B 'talc' (first printing, ours and w3 p322; w2 p314 'tale': E11, P198); 631A 'non sit, Quare' comma + capital (= TEI); 631C lemma 'contradictiones' no visible stop; 632A 'huic contrariae opinioni' and 632C 'Hoc enim sola contrarietas': crux; 632B 'manifestum est Quod si' no stop (ours, w3; w2 'est. Quod'): first printing kept; 632D lemma 'sc habent' worn e; foot strip: no notes"
+    },
+    {
+     "from": "0633A",
+     "to": "0634D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p322",
+     "corners_checked": true,
+     "corners_read": "633 / 634",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0633A",
+     "to": "0634D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p322",
+     "corners_checked": true,
+     "corners_read": "633 / 634",
+     "found": "= TEI except 634D TEI 'pe se' = plate 'per se' on all three copies (P199, digitization); two full-width tables (633B/634B Praecedentes | Sequentes, 2 rows; 633C/634C with 'Verae.' centred above and 'Falsae.' below, 2 rows) = TEI cell by cell, polarity included; TEI sets Verae/Falsae before the heads (placement crux, re-stamp proviso); 633D 'huic opinioni quae arbitratur non esse bonum quod bonum est' and 'quae id quod bonum non est, bonum putat' (all three copies): two polarity cj; 634D 'falsitatis incurrit' (first printing) vs w2 'falsitas': press variant; foot strip: no notes"
+    },
+    {
+     "from": "0635A",
+     "to": "0636D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p323",
+     "corners_checked": true,
+     "corners_read": "635 / 636",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0635A",
+     "to": "0635D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p323",
+     "corners_checked": true,
+     "corners_read": "635 / 636",
+     "found": "left column 635A-D to 'nec quidquam in ordine fallitur.' = TEI; 635C inline parenthesis '(hoc quasi interrogativo modo dictum est.)' printed in the running text (= the TEI <note>); 635A proportion with one side inverted (= TEI): crux; the 635D lemma 'Manifestum est autem' (last two lines of the left column) and the whole right column (col. 636) not collated (stint 29); foot strip read full width: no notes"
+    },
+    {
+     "from": "0635D",
+     "to": "0636D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p323",
+     "corners_checked": true,
+     "corners_read": "635 / 636",
+     "found": "the 635D lemma 'Manifestum est autem quoniam nihil interest' (last two lines of the left column) and the whole right column (636A-D) = TEI except 636B 'part cularitatis' (both first-printing copies, dropped i; w2 'particularitatis': P200, E11); lemma 'interest . nec si' (worn mark, both first-printing copies; w2 comma; TEI comma kept); w2 lemma lacks 'enim' (press variant); 636D 'homini' and 'quantitati opponitur' on all three copies: crux; foot strip read by stint 28: no notes"
+    },
+    {
+     "from": "0637A",
+     "to": "0638D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p324",
+     "corners_checked": true,
+     "corners_read": "637 / 638",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0637A",
+     "to": "0638D",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p324",
+     "corners_checked": true,
+     "corners_read": "637 / 638",
+     "found": "= TEI throughout, both columns (ours + w3 p325; w2 lacks the leaf); 637A 'ad bonum tollit', 638B 'contraria;' (worn/raised mark), 638D closing sentence 'labori nostro nihil ut alii nocituro': crux; 639A editor's note opens at the foot of the right column after a space ('Ne quid in his Anicii Manlii Severini Boetii operibus'); foot strip read full width: no notes, no signature"
+    },
+    {
+     "from": "0639A",
+     "to": "0640D",
+     "depth": "read",
+     "date": "2026-12-22",
+     "page": "p325",
+     "corners_checked": true,
+     "corners_read": "639 / 640",
+     "found": "corners read (header montage, all three copies where present); foot strip viewed: no notes, any layer"
+    },
+    {
+     "from": "0639A",
+     "to": "0640A",
+     "depth": "full",
+     "date": "2026-12-22",
+     "page": "p325",
+     "corners_checked": true,
+     "corners_read": "639 / 640",
+     "found": "the editor's note ends at the top of both columns (639A two lines, 640A two lines), italic, no signature: '... ne nostro deluisse videamur' with NO 'officio' and NO final stop in both first-printing copies (ours p325, w3 p326; 'deluisse' = worn f); w2 p317 'ne nostro of-|ficio defuisse videamur.' Then a heavy rule, then 7774's title block PRIORUM ANALYTICORUM ARISTOTELIS / LIBRI DUO / AN. MANL. SEV. BOETIO INTERPRETE. / LIBER PRIMUS / CAPUT PRIMUM (not 7770's). No FINIS. Foot strip read full width: no notes"
+    }
+   ]
+  },
   "7778": {
    "series": "pl",
    "volume": 64,
