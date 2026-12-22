@@ -1,0 +1,71 @@
+{
+ "_note": "Stint-scoped plate-read record, C14 stint 20 for 7770, 2026-12-22. MERGE INTO data/plate-reads.json under works.7770 (stint 21 writes its own file). Collated word by word at 300 dpi (column strips), 600 dpi at 557A 'His ergo', 558D 'infinito', 564B 'monstrabunt', 563D 'duae unius'; w3 (first printing) and w2 (second printing) opened at every site in question; every foot strip read full width. p283's left column and right column to 556B were collated by stint 19 (7770-PLATE-READS-S.json); this record's p283 entry is the right column below 556B. p288 right column below the 566A table (566B-D, chunk 0063) is owed to stint 21.",
+ "7770": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf (first printing); PDF page = (column + 11)/2",
+  "second_witness": "raw/scans/pl064-w3/pl64-w3.pdf (first printing), (column + 13)/2 here (p285 = 557/558, p286 = 559/560, p288 = 563/564 opened); raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing, reset), (column + 3)/2 here (p279-p284 = 555/556 ... 565/566 rendered; p280, p281, p283 opened at sites)",
+  "reads": [
+   {
+    "page": "p283",
+    "from": "0556B",
+    "to": "0556D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "555 / 556",
+    "found": "right column below 556B: the lemma 'Sequitur vero hanc quidem' (italic, indented) and 556C-D = TEI; foot strip: no notes (also read by stint 19)"
+   },
+   {
+    "page": "p284",
+    "from": "0557",
+    "to": "0558B",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "557 / 558",
+    "found": "full-width 2x2 table at the head (Omnis est homo non justus. / Est aliquis homo justus. // Nullus est homo justus. / Non omnis est homo non justus.) = TEI; both columns = TEI; 557B 'quem dicit non esse non injustum' on ours, w3 p285, w2 p280 alike ([cj:] polarity); 557A 'Hisergo ita' tightly set (hair space; w2 p280 'His ergo'), TEI right; 558C-D line ends worn ('infinite', 'mode'), TEI right; 558B lemma 'Manifestum est autem' = TEI; foot strip: no notes"
+   },
+   {
+    "page": "p285",
+    "from": "0559A",
+    "to": "0560D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "559 / 560",
+    "found": "both columns = TEI; 560C 'tamtum' on ours, w3 p286, w2 p281 ([sic:]); 559A 'dicit enim;' worn mark (w2 comma = TEI); 559D 'sapiens est. ut' worn point, lower case after (TEI comma); 560D lemma 'Illae vero quae sunt contrajacentes' = TEI; foot strip: no notes"
+   },
+   {
+    "page": "p286",
+    "from": "0561A",
+    "to": "0562D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "561 / 562",
+    "found": "both columns = TEI; 561B 'secundum infinitum nomen verbum' (no vel) as TEI; 561D lemma 'Significat autem' = TEI; 562B diagram in col. 562 (type set at angles, no rules: Est omnis homo justus / Nullus est homo justus, Consentientes vertical twice, Con-trariae diagonal twice, Nullus est homo non justus / Est omnis homo non justus) = TEI p5-p10; foot strip: no notes"
+   },
+   {
+    "page": "p287",
+    "from": "0563A",
+    "to": "0564D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "563 / 564",
+    "found": "563A-B and 564A-B above two small 4-line tables (one in each column) = TEI; 564B plate 'monstrabunt', TEI 'mostrabunt' (P177); rule, full-width centred LIBER QUINTUS. and a short rule (descent 564B -> 563 = plate order); Book V prooemium 'Maximam operis hujus emensi partem' roman, one paragraph, no own head, at 563C; lemma 'Transposita vero nomina' italic at 563C-D ending 'duae unius,' (first printing a comma; w2 p283 a stop = TEI); 563D and 564C-D = TEI; foot strip: no notes"
+   },
+   {
+    "page": "p288",
+    "from": "0565A",
+    "to": "0566A",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "565 / 566",
+    "found": "left column 565A-D with the 3-line list (Est albus homo. / Non est albus homo, / Est homo albus.) = TEI; right column 566A to the 3-row table (Est albus homo. Non est albus homo. / Est homo albus. Non est homo albus. / Non est non homo albus.) = TEI; 566B-D (chunk 0063, from 'His igitur ita discretis') owed to stint 21; foot strip read full width: no notes"
+   }
+  ]
+ }
+}
