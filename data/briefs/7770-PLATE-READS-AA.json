@@ -1,0 +1,61 @@
+{
+ "_note": "Stint-scoped plate-read record, C14 stint 27 for 7770, 2026-12-22. MERGE INTO data/plate-reads.json under works.7770. Collated word by word at 300 dpi (column halves cut in quarters; zooms at sites, 600 dpi at 620A and 624B); w3 (first printing) p316-p320 rendered and opened at every site in question; w2 (second printing) p309 (619/620), p310 (623/624), p311 (625/626) opened (w2 LACKS 621/622: w3 p317 the only second copy there). p315 above the 619C lemma was collated by stint 26 (7770-PLATE-READS-Z.json). p319 from the 627D lemma 'Si ergo quod bonum est' (left column foot) and the whole right column (col. 628) are owed to stint 28; p319's foot strip has been read (no notes).",
+ "7770": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf (first printing); PDF page = (column + 11)/2",
+  "second_witness": "raw/scans/pl064-w3/pl64-w3.pdf (first printing), (column + 13)/2 here (p316-p320); raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing), p309 = 619/620, 621/622 ABSENT, (column - 3)/2 p310-p312 (623/624-627/628)",
+  "reads": [
+   {
+    "page": "p315",
+    "from": "0619C",
+    "to": "0620D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "619 / 620",
+    "found": "lemma 'Et est quidem fortasse principium' (619C) and 619C-D, the whole right column (620A-D) with the two-row table 'Necesse esse. | Non necesse esse.' / 'Non possibile non esse. | Possibile non esse.' = TEI cell by cell (polarity included) except 620A 'sintque consquentiae' (non-word on ours at 600 dpi and on w3 p316; w2 p309 'consequentia'): E11 (P193); 'consequen'ia' (lemma) worn t; foot strip read full width: no notes"
+   },
+   {
+    "page": "p316",
+    "from": "0621A",
+    "to": "0622D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "621 / 622",
+    "found": "= TEI except 621C lemma TEI 'en omnis homo' = plate 'an' (ours and w3 p317; P194); head QUAE MAGIS APTAE ENUNTIATIONES CONTRARIAE DICANTUR. printed at 621C above the lemma, where the TEI sets it; 621A 'ut numerus infinitus Crescere' no stop (ours and w3, = TEI): crux; 'Nibii', 'nnnquam', 'ut d ctum' worn sorts; 623A lemma 'quae opinatio vera, falsae opinationi' (ours and w3 p317): cj; foot strip: no notes"
+   },
+   {
+    "page": "p317",
+    "from": "0623A",
+    "to": "0624D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "623 / 624",
+    "found": "= TEI except 624B TEI 'privationem nonunt': worn 'no-|nunt' on ours (600 dpi) and w3 p318, w2 p310 'po-|nunt' (E11, P195); 623D 'immedietas' (all three copies, = TEI): crux; 624A 'negationem ponit, id quod est dicit esse' (all three): polarity cj; 624D 'contrariae esse possunt' (all three): polarity cj; 'Haec est investigatio?' question mark printed (= TEI); 623D 'privatoria .affirmatio' stray point; foot strip: no notes"
+   },
+   {
+    "page": "p318",
+    "from": "0625A",
+    "to": "0626D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "625 / 626",
+    "found": "= TEI except 626A 'per vagatum' (ours and w3 p319 two words, w2 p311 'pervagatum'): first printing does not construe, E11 (P196); 625D 'infinitas propositionem uni propositioni' (case slip, = TEI): crux; lemma 625C-D = TEI; 'et vera.' italic in the commentary (= TEI); foot strip: no notes"
+   },
+   {
+    "page": "p319",
+    "from": "0627A",
+    "to": "0627D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "627 / 628",
+    "found": "left column 627A-D to 'ex quibus est ipsa fallacia.' = TEI; 627B 'ex generationibus' and 627C 'magis contraria sit ei opinioni quae contrarium' (= TEI): crux; 627D fragment 'generatio ex eo quod non est id quod fuit' (= TEI); the 627D lemma 'Si ergo quod bonum est' and col. 628 not collated (stint 28); foot strip read full width: no notes"
+   }
+  ]
+ }
+}
