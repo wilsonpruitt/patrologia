@@ -1,0 +1,71 @@
+{
+ "_note": "Stint-scoped plate-read record, C14 stint 9 for 7770, 2026-12-22. MERGE INTO data/plate-reads.json under works.7770 (stint 10 writes data/briefs/7770-PLATE-READS-J.json). Collated word by word at 300 dpi (column crops), zooms at 300-600 dpi at the sites named; both figures (f01 p239, f02 p241) checked label by label at 600 dpi on our scan and on w2; w3 (first printing, (column + 13)/2: p237-p242) and w2 (second printing, (column + 5)/2: p233-p238) at every difference; every foot strip read full width (no notes, any layer). p236 = col. 462 from the centred head 'DE SUBJECTIS ET PRAEDICATIS ENUNTIATIONUM.' (462B) to the foot (the rest of p236 was read by stint 8, PLATE-READS-H). p241 = col. 471 whole and col. 472 to 472D '... et nos superiori expositione digessimus.' (end of chunk 0027); col. 472D from the lemma 'Quando autem de universalibus non universaliter' to the foot is owed to stint 10 (foot strip of p241 viewed: no notes).",
+ "7770": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf (first printing); PDF page = (column + 11)/2",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing), (column + 5)/2 here (p233-p238); raw/scans/pl064-w3/pl64-w3.pdf (first printing), (column + 13)/2 here (p237-p242)",
+  "reads": [
+   {
+    "page": "p236",
+    "from": "0462B",
+    "to": "0462D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "461 / 462",
+    "found": "col. 462 from the head to the foot: head and 462B lemma (italic, indented) = TEI except 'un versalia' (dropped i in both first-printing copies; w2 p233 'universalia'): P114, and 'universale quod de pluribus' (all three copies; TEI lacks 'quod'): P115; lemma 'quoni.n' worn sort; 462D 'qualitates,' (ours worn s, w3 raised s, w2 clean; TEI 'qualitate,'): P116; no foot notes"
+   },
+   {
+    "page": "p237",
+    "from": "0463A",
+    "to": "0464D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "463 / 464",
+    "found": "collated = TEI except 463B 'aequalitater' (ours and w3 clean type; w2 p234 'aequaliter'): P117; 464A-B stop before 'Hoc vero' as TEI; no foot notes"
+   },
+   {
+    "page": "p238",
+    "from": "0465A",
+    "to": "0466D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "465 / 466",
+    "found": "collated = TEI; 466C 'non repugnat ne vera sit' printed (crux); worn specks only; no foot notes"
+   },
+   {
+    "page": "p239",
+    "from": "0467A",
+    "to": "0468D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "467 / 468",
+    "found": "collated = TEI except 468C 'descriptio subjecta' followed by an ink-filled blot (ours and w3; w2 p236 a colon; TEI '»'): P118; 467D 'nec ullus: Tenet' worn mark (w2 point = TEI; crux); 468C 'justus est, Sub his' comma with capital (w2, TEI a stop; crux); 468B lemma (italic, indented) = TEI; f01 (X of rules, four corner labels = TEI paragraphs) checked label by label at 600 dpi, empty caption correct; no foot notes"
+   },
+   {
+    "page": "p240",
+    "from": "0469A",
+    "to": "0470D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "469 / 470",
+    "found": "collated = TEI; no foot notes"
+   },
+   {
+    "page": "p241",
+    "from": "0471A",
+    "to": "0472D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "471 / 472",
+    "found": "col. 471 whole and col. 472 to 472D 'digessimus.': collated = TEI except 471A 'particularis affirmati .,' (both first-printing copies; w2 p238 'affirmatio,'; TEI 'affirmati,'): P119; worn sorts 471C 'fakitatemque', 'est. homo', 'verita is', 472A 'jdstus', 472B 'd.ae', 472C 'universali. ut' (w2 comma = TEI); f02 checked label by label at 600 dpi on ours and w2 p238: all labels = tsv caption except the LEFT side bar prints 'Subal.' with a point (right bar 'Subal' without): P120 (caption patch, tsv + Latin together); col. 472D from the lemma 'Quando autem' to the foot owed to stint 10; no foot notes"
+   }
+  ]
+ }
+}
