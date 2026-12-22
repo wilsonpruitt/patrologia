@@ -1,0 +1,61 @@
+{
+ "_note": "Stint-scoped plate-read record, C14 stint 28 for 7770, 2026-12-22. MERGE INTO data/plate-reads.json under works.7770. Collated word by word at 300 dpi (column halves cut in fifths; both tables cropped full width; zoom at 629C 'ei'); w3 (first printing) p320-p323 and w2 (second printing) p312-p315 rendered and opened at every site in question. p319 above the 627D lemma was collated by stint 27 (7770-PLATE-READS-AA.json). p323's right column (col. 636) and the last two lines of its left column (the 635D lemma 'Manifestum est autem quoniam nihil interest') are owed to stint 29; p323's foot strip has been read (no notes).",
+ "7770": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf (first printing); PDF page = (column + 11)/2",
+  "second_witness": "raw/scans/pl064-w3/pl64-w3.pdf (first printing), (column + 13)/2 here (p320-p323); raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing), (column - 3)/2 here (p312-p315)",
+  "reads": [
+   {
+    "page": "p319",
+    "from": "0627D",
+    "to": "0628D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "627 / 628",
+    "found": "627D lemma 'Si ergo quod bonum est' (left column foot) and the whole right column (628A-D) = TEI; 628C inline bracket '[F. quae vera]' printed in the running text on all three copies (Migne's conjecture, = TEI); lemma 'ejus quae secundum se et falsa est' (= TEI; Boethius quotes 'est'): crux; 628A 'opinio,`' stray mark; foot strip read full width: no notes"
+   },
+   {
+    "page": "p320",
+    "from": "0629A",
+    "to": "0630D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "629 / 630",
+    "found": "= TEI except 629C TEI 'éi' = plate 'ei' on all three copies (P197, digitization); 629C 'apta ei propositioni' (all three): crux; lemma 630A and lemma 630D ('necesse est forte', 7771 'fore') = TEI; 630B 'abs:stentes' worn i; foot strip: no notes"
+   },
+   {
+    "page": "p321",
+    "from": "0631A",
+    "to": "0632D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "631 / 632",
+    "found": "= TEI except 632B 'talc' (first printing, ours and w3 p322; w2 p314 'tale': E11, P198); 631A 'non sit, Quare' comma + capital (= TEI); 631C lemma 'contradictiones' no visible stop; 632A 'huic contrariae opinioni' and 632C 'Hoc enim sola contrarietas': crux; 632B 'manifestum est Quod si' no stop (ours, w3; w2 'est. Quod'): first printing kept; 632D lemma 'sc habent' worn e; foot strip: no notes"
+   },
+   {
+    "page": "p322",
+    "from": "0633A",
+    "to": "0634D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "633 / 634",
+    "found": "= TEI except 634D TEI 'pe se' = plate 'per se' on all three copies (P199, digitization); two full-width tables (633B/634B Praecedentes | Sequentes, 2 rows; 633C/634C with 'Verae.' centred above and 'Falsae.' below, 2 rows) = TEI cell by cell, polarity included; TEI sets Verae/Falsae before the heads (placement crux, re-stamp proviso); 633D 'huic opinioni quae arbitratur non esse bonum quod bonum est' and 'quae id quod bonum non est, bonum putat' (all three copies): two polarity cj; 634D 'falsitatis incurrit' (first printing) vs w2 'falsitas': press variant; foot strip: no notes"
+   },
+   {
+    "page": "p323",
+    "from": "0635A",
+    "to": "0635D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "635 / 636",
+    "found": "left column 635A-D to 'nec quidquam in ordine fallitur.' = TEI; 635C inline parenthesis '(hoc quasi interrogativo modo dictum est.)' printed in the running text (= the TEI <note>); 635A proportion with one side inverted (= TEI): crux; the 635D lemma 'Manifestum est autem' (last two lines of the left column) and the whole right column (col. 636) not collated (stint 29); foot strip read full width: no notes"
+   }
+  ]
+ }
+}
