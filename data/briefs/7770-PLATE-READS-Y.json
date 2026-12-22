@@ -1,0 +1,71 @@
+{
+ "_note": "Stint-scoped plate-read record, C14 stint 25 for 7770, 2026-12-22. MERGE INTO data/plate-reads.json under works.7770 (stint 26 writes its own file). Collated word by word at 300 dpi (whole page, then zooms at sites); w3 (first printing) and w2 (second printing) opened at every site in question; every foot strip read full width; no notes on any page. p306 above the 601D lemma (left column) and 602A above the LIBER SEXTUS head were collated by stint 24 (7770-PLATE-READS-X.json). p311 below 611B (the lemma 'Dubitabit autem aliquis', 611B-D, and col. 612) is owed to stint 26.",
+ "7770": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf (first printing); PDF page = (column + 11)/2",
+  "second_witness": "raw/scans/pl064-w3/pl64-w3.pdf (first printing), (column + 13)/2 here (p307-p312 rendered, opened at sites); raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing, reset), (column + 3)/2 here (p302-p307 rendered, opened at sites; right margin clipped on p305)",
+  "reads": [
+   {
+    "page": "p306",
+    "from": "0601D",
+    "to": "0602D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "601 / 602",
+    "found": "601D lemma 'Ergo impossibile et non impossibile ... Ad enim quod est' and right column 602B-D below the LIBER SEXTUS head = TEI; 602C 'quod fieri potest' and 602D 'illud est non possibile' on ours, w3 p307, w2 p302 alike (two polarity cj); foot strip read full width: no notes"
+   },
+   {
+    "page": "p307",
+    "from": "0603A",
+    "to": "0604D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "603 / 604",
+    "found": "= TEI; 603B three-row table (roman) = TEI; 603D lemma 'quemadmodum fit' (w2 p303 'fit' too) (cj, commentary 604D quotes 'sit', 7771 'sit'); 603D lemma 'autem· sunt' stray mark; 604C two-row table + V-shaped diagram ('Contradictoriae' and 'Contrariae' set diagonally, converging on 'Necesse esse.') which the TEI linearizes as one row: text, crux; foot strip: no notes"
+   },
+   {
+    "page": "p308",
+    "from": "0605A",
+    "to": "0606D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "605 / 606",
+    "found": "= TEI (605C lemma 'Causa autem cur non sequantur'; 606C lemma 'An certe impossibile', 'non necessarium est esse'); foot strip: no notes"
+   },
+   {
+    "page": "p309",
+    "from": "0607A",
+    "to": "0608D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "607 / 608",
+    "found": "= TEI except 607C 'necessitatem' (TEI 'necessitarem') -> P185; 608D two-row table = TEI; 608D 'quarta quae dicit, non necesse est esse' (w3 p310 the same; w2 p305 clipped) (cj); stray marks 607D 'consentit,.consentiet', 'modo :'', 'est'esse'; foot strip: no notes"
+   },
+   {
+    "page": "p310",
+    "from": "0609A",
+    "to": "0610D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "609 / 610",
+    "found": "= TEI except 610D 'haec quoque consentit' (TEI 'cosentit') -> P186; 609B two-row table = TEI; foot strip: no notes"
+   },
+   {
+    "page": "p311",
+    "from": "0611A",
+    "to": "0611B",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "611 / 612",
+    "found": "611A-B to 'rursus adjicit dubitationes.' = TEI; foot strip read full width: no notes. Owed to stint 26: the lemma 'Dubitabit autem aliquis' (611B) and the rest of p311 (611C-D, col. 612)"
+   }
+  ]
+ }
+}
