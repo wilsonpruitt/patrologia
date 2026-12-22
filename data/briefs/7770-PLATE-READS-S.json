@@ -1,0 +1,51 @@
+{
+ "_note": "Stint-scoped plate-read record, C14 stint 19 for 7770, 2026-12-22. MERGE INTO data/plate-reads.json under works.7770 (stint 20 writes its own file). Collated word by word at 300 dpi (column strips); the 553-556 table at 600 dpi on ours and 300 dpi on w3 and w2 cell by cell; w3 (first printing) and w2 (second printing) opened at every site in question; every foot strip read full width. p280 left column (549A-D) was collated by stint 18 (7770-PLATE-READS-R.json); this record's p280 entry is the right column. p283 right column below 556B (the lemma Sequitur vero, 556C-D) is owed to stint 20.",
+ "7770": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf (first printing); PDF page = (column + 11)/2",
+  "second_witness": "raw/scans/pl064-w3/pl64-w3.pdf (first printing), (column + 13)/2 here (p281 = 549/550, p282 = 551/552, p283 = 553/554, p284 = 555/556 opened); raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing, reset), (column + 3)/2 here (p276 = 549/550, p277 = 551/552, p278 = 553/554, p279 = 555/556 opened)",
+  "reads": [
+   {
+    "page": "p280",
+    "from": "0550A",
+    "to": "0550D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "549 / 550",
+    "found": "right column (550A-D, chunk 0057 from 'tertium adjacens praedicatum est') collated = TEI except 550D 'sine dub o' (worn i in both first-printing copies; w2 'dubio': P176); 550A 'determinat o', 550D 'sem er' worn, TEI right; foot strip: no notes (also read by stint 18)"
+   },
+   {
+    "page": "p281",
+    "from": "0551A",
+    "to": "0552D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "551 / 552",
+    "found": "both columns = TEI; 551A Plato's minor premise prints 'ipsius veritatis notionem contingit' without 'non' on ours, w3 p282 and w2 p277 ([cj:]); 551A 'pro principio infinito profuisse' (ours, w3); 552A 'intercurrit' fused on all three copies; 551C 'fie i' worn, TEI right; foot strip: no notes"
+   },
+   {
+    "page": "p282",
+    "from": "0553A",
+    "to": "0554C",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "553 / 554",
+    "found": "both columns above the table = TEI (553C 'perspi-|tiamus' as TEI, first letter worn on ours/w3, w2 prints t); 554B second 'utraque finita' ([cj:]); bands A-C printed, NO D on 553/554 (the table fills the place); full-width table rows 1-20 (blocks 1-5) read at 600 dpi, confirmed on w3 p283 and w2 p278: TEI lacks the left column and drops 'non' in row 14 (P175); foot strip: signature 'PATROL. LXIV.' and '18' only, no notes"
+   },
+   {
+    "page": "p283",
+    "from": "0555",
+    "to": "0556B",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "555 / 556 (right numeral ink-filled, w3 p284 the same)",
+    "found": "table rows 21-24 (block 6) full width at the head, 600 dpi, confirmed on w3 p284 and w2 p279: TEI left cells wrong and [0553] misplaced (P175); 555A-D and 556A-B to 'nihil prohibet inveniri' = TEI (555D 'simul-' worn point); 556B lemma 'Sequitur vero' and 556C-D owed to stint 20; foot strip: no notes"
+   }
+  ]
+ }
+}

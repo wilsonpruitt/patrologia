@@ -755,6 +755,23 @@ is B is A"; *tu* "thou". First column = 7771's unless marked 7770.
   construes ("the rest too must be added in the same way"), no reversal: crux only, for the print edition's Greek comparison. Also
   7770 *ut in eo* (with *in*), *est* set off by commas, four sentences for 7771's nine. English per 7770, 7771's words otherwise
   kept ("every man does not run", "every not-man runs"). (Boethius's quotations of this lemma fall in 0057, stint 19's.)
+  **Stint 19: Boethius's quotations of the 549C–D lemma (0057, roman):** 551D ⟦s19⟧ *In his vero in quibus est non convenit, ut in eo
+  quod est currere vel ambulare, idem **faciunt**, sic **posita** ac si est adderetur* (lemma *idem facit sic positum*: plural for
+  singular) and *ut currit omnis homo*; 552A ⟦s24⟧ *non enim dicendum est, non omnis homo, sed non **negatio** ad id quod est homo
+  **addenda** est* (lemma *negationem … addendum*); 552B ⟦s26⟧ *sed non negatio ad homo addenda est* (no *id quod est*). Each
+  rendered as printed ("they do the same, so placed"; "the negation not is to be added"). ⚑ 0057 renders *currit omnis homo* /
+  *non currit omnis (non) homo* in the LATIN word order ("runs every man", "does not run every not-man", "does not run not every
+  man"), departing from 0056's lemma English ("every man runs"), because ⟦s22⟧ (*mediam ponens determinationem*) and ⟦s25⟧–⟦s28⟧
+  (where the *non* stands) argue from that order; *omnis homo currit* stays "every man runs".
+  **555A (0058 ⟦p27⟧, ONE italic indented paragraph, two sentences)** *Quoniam vero contraria est negatio ei quae est, omne **animal
+  est** justum, illa quae significat quoniam nullum **animal est** justum, hae quidem manifestum est quod nunquam erunt neque
+  **verae** simul neque in eodem ipso. His vero oppositae erunt aliquando, ut non omne animal justum est, et est aliquod animal
+  justum.* (= plate p283, ours; no commas after *significat*, *est*, *erunt*) vs 7771 (0019 ⟦p6⟧) *… omne **est animal** justum, illa
+  quae significat**,** quoniam nullum **est animal** justum, hae quidem manifestum est**,** quod nunquam erunt**,** neque **vere**
+  simul**,** neque in eodem ipso.* ⚑ **7770 *verae* ("true") where 7771 prints *vere* ("truly")**; Boethius's own quotations
+  (555B–D ⟦p28⟧⟦s2⟧, ⟦s7⟧ *neque verae simul*) agree with 7770's lemma, and the commentary's requotation ⟦s2⟧ has 7771's word order
+  *omne est animal justum*, *nullum est animal justum*. Construes; crux only. English "neither true at once, nor in the same itself"
+  (7771's English "neither truly together").
   **0054 (no lemma; Boethius's quotations of the 540A lemma, roman, plate pp. 278–279):** 546A ⟦s51⟧ *Quod autem addidit Contingit
   autem aliquando* (= lemma, rendered "But it is possible sometimes"); 546C ⟦s57⟧ *Similiter autem, inquit, se **habet*** (singular for
   the lemma's *habent*: "it holds itself"), *etiamsi universalis nominis sit affirmatio* (*etiamsi* for *et si*: "even if"); 546D
@@ -1063,6 +1080,20 @@ is B is A"; *tu* "thou". First column = 7771's unless marked 7770.
 - **P174** (stint 18) 549A (0055 ⟦p6⟧⟦s1⟧, table row 1 cell 1) *Est non homo jutus* → *justus*: the plate is clear *justus* at
   600 dpi (ours p280; w3 p281 and w2 p276 the same). Digitization fault (the 549A *jutus* stint 1 flagged). English "Not-man is
   just".
+- **P175** (stint 19) 553–555 (0058 ⟦p1⟧–⟦p25⟧, Syrianus's table): **restore the table from the plate, stamp-preserving.** The
+  plate (ours p282–p283 at 600 dpi; w3 p283–p284 and w2 p278–p279 identical cell for cell) prints a two-column table of 24 rows,
+  6 blocks of 4, no heads: rows 1–20 full width below 553C/554C, rows 21–24 at the head of 555/556 above 555A. The TEI keeps only
+  the right (*Non est …*) column for rows 1–20, drops *non* in row 14 (*Non est justus omnis homo.* for the plate's *Non est non
+  justus omnis homo.*), gives rows 21–24 the wrong left cells (*Est homo. / Est omnis homo. / Est quidam homo. / Est Socrates.* for
+  *Est non justus non homo. / Est non justus omnis non homo. / Est non justus quidam non homo. / Est non justus non Socrates.*), and
+  sets the anchor [0553] at row 21 (⟦p22⟧) after [0555] (⟦p21⟧), where the plate's rows 21–24 stand on col. 555. One printed row =
+  one existing ⟦pN⟧ (rows 1–20 → ⟦p1⟧–⟦p20⟧, anchor-only ⟦p21⟧ [0555] kept, rows 21–24 → ⟦p22⟧–⟦p25⟧): left cells added with
+  ` | `, row 14 and rows 21–24 corrected, **[0553] moved from ⟦p22⟧ to ⟦p1⟧** (the 548A→[0547] table precedent: the descent
+  554C→[0553] is the table's plate order). No re-stamp. Full transcription, the ready-to-apply block and the alternative (if the
+  anchor is not to move) in `data/briefs/7770-TABLE-553-556.md`. The English 0058 is written to the restored block.
+- **P176** (stint 19) 550D (0057 ⟦s10⟧) *sed sine dub o negationem facit* → *dubio*: the first printing has a worn/dropped *i* (ours
+  p280 *dub o*, w3 p281 *dub'o*, a mark where the *i* should be), a non-word in both first-printing copies; w2 p276 *dubio* clean.
+  E11 toward the construing printing (P171/P173 class). English "without doubt".
 
 ## Stint 1 (chunks 0000–0002; 393A–398D; 2,298 Latin words)
 
@@ -3234,3 +3265,108 @@ on each (ours 541/542 … 549/550; ours p277's left numeral is ink-filled and re
   0057; p280's foot strip read here full width (no notes) and recorded in the p280 entry, which covers col. 549 only. 0057's first line
   (549D *Sunt quaedam propositiones in quibus est quidem*) was collated here (= TEI). The 553–556 table (pp. 282–283) and missing bands
   553D/554D remain stint 19's.
+
+## Stint 19 (chunks 0057–0058; 549D–556B + the 553–556 table; 2,631 Latin words)
+
+Stint 19 (C14, Opus, 2026-12-22). Pages collated word by word at the plate (300 dpi column strips; the table and the 553C
+*perspi-|tiamus* line at 600 dpi), first printing second copy w3 (`pl64-w3.pdf`, (column + 13)/2: p281, p282, p283, p284 opened) and
+second printing w2 (`patrologiaecurs12unkngoog.pdf`, (column + 3)/2: p276, p277, p278, p279 opened) at every site in question, every
+foot strip read full width: **p280 right column (550A–D, the debt from stint 18), p281 (551/552), p282 (553/554 with table rows
+1–20), p283 (table rows 21–24, 555A–D, 556A–B to *nihil prohibet inveniri*)**. Corners read on each (ours 549/550 … 555/556).
+**Foot notes: none, any layer, pp. 280–283** (checked zero; p282's foot carries only the signature *PATROL. LXIV.* and *18*). Text =
+TEI except P175 (the table) and P176 (§2). Plate reads in `data/briefs/7770-PLATE-READS-S.json`.
+
+- **THE 553–556 TABLE (owed since stint 1): P175, full write-up `data/briefs/7770-TABLE-553-556.md`.** Syrianus's enumeration as
+  Migne prints it: two columns (affirmations *Est …* | negations *Non est …*), no heads, every cell with its stop, **24 rows in 6
+  blocks of 4** (bare · *omnis* · *quidam* · *Socrates*): *est* alone with finite subject; *justus* with infinite subject; *est*
+  alone with infinite subject; *non justus* with finite subject; *justus* with finite subject; *non justus* with infinite subject
+  (= the six affirmations of 554A–B, ×4 = 24, + negations = the 48 of ⟦s50⟧). Rows 1–20 full width at the foot of p282 under
+  553C/554C; rows 21–24 at the head of p283 (col. 555). Ours, w3 and w2 identical cell for cell. **Polarity: every right cell is
+  *Non* + its left cell, every block's *non* as its type requires: the plate has no wrong cell, no `[cj:]`.** TEI: left column lost
+  for rows 1–20; row 14 drops *non* (*Non est justus omnis homo.* for *Non est non justus omnis homo.*); rows 21–24 carry block 1's
+  left cells (*Est homo.* … *Est Socrates.*) against block 6's negations; [0553] set at row 21 after [0555]. **Mapping 1:1 onto the
+  existing stamps** (rows 1–20 → ⟦p1⟧–⟦p20⟧, anchor-only ⟦p21⟧ [0555] kept, rows 21–24 → ⟦p22⟧–⟦p25⟧): a stamp-preserving fold,
+  cells added with ` | `, plus **[0553] moved from ⟦p22⟧ to ⟦p1⟧** (548A→[0547] precedent). Ready-to-apply block in the brief file;
+  NOT applied to `src/latin/7770/0058.md` (orchestrator folds). **The English 0058 is written to the restored block** (one ⟦pN⟧ ⟦s1⟧
+  per row, cells ` | `, bullets kept as the chunk sets them). House renderings: *Est homo.* "Man is.", *Non est omnis homo.* "Every
+  man is not." (negation on the verb, as *omnis homo non currit* "every man does not run"), *non Socrates* "not-Socrates".
+- **Missing bands 553D/554D (ruling: crux only):** p282 prints A, B, C between the columns and **no D on cols 553/554**: the
+  full-width table occupies the lower quarter where D would stand (w3 p283, w2 p278 the same). p283 prints A–D.
+- **`[cj:]` 551A (0057 ⟦s12⟧, polarity, dropped negative the argument requires):** Plato's syllogism *Sensus … non contingit
+  rationem substantiae, quod non contingit rationem substantiae, ipsius veritatis notionem contingit. Sensus igitur veritatis
+  notionem non contingit.* The minor premise prints no *non* on ours p281, w3 p282 and w2 p277 alike (Migne's). Boethius's whole
+  point is that the syllogism is *ex duabus negativis* (⟦s11⟧) / *ex omnibus negativis* (⟦s14⟧), and the conclusion's *non contingit*
+  follows only from a negative minor; as printed the premises yield the opposite of the conclusion. English "attains the notion of
+  truth itself [cj: *ipsius veritatis notionem contingit*; read *ipsius veritatis notionem non contingit*, "does not attain the
+  notion of truth itself"]". No patch.
+- **`[cj:]` 554A–B (0057 ⟦s48⟧, polarity, an *in-* lost; the 522A/536D class):** *aut cum utraque finita sunt, ut est, justus homo,
+  aut cum utraque finita sunt, ut est, non justus non homo.* The second member is the both-infinite proposition (its own example;
+  the table's block 6; 0055 ⟦p8⟧⟦s7⟧ *ex utrisque infinitis*), named with the first member's *finita*: plate p282 (ours, w3 p283,
+  w2 p278 all *finita* twice). Bracket on the second (the first is right). English "or when both are finite [cj: *utraque finita
+  sunt*; read *utraque infinita sunt*, "both are infinite"], as, not-man is not-just". No patch.
+- **Pending patches** (§2): **P175** the table (one patch, stamp-preserving, anchor move named); **P176** 550D *sine dub o* →
+  *dubio* (E11, worn *i* in both first-printing copies; w2 *dubio*).
+- **551A–B (0057 ⟦s14⟧) *aiunt infinitum verbum quod est non contingit pro principio infinito profuisse, id est non contingens
+  est*:** = plate (ours, w3 p282). *principio* where ⟦s15⟧ restates the same doctrine as *pro participio esse positum*, and the
+  gloss *id est non contingens est* is a participle; *profuisse* "served" where *posuisse/positum* is the sense. Both words construe
+  ("served for an infinite principle"); the gloss keeps the sense intact: a misnaming of form (531D class), crux only, rendered as
+  printed. **For the blind read.**
+- **552A (0057 ⟦s22⟧) *mediam ponens determinationem, quae est omnis, intercurrit quod est praedicatio, et subjectum quod est
+  homo*:** *intercurrit* fused on all three copies (ours p281, w3 p282, w2 p277). The sense wanted is *inter currit … et subjectum*
+  ("between *currit*, which is the predication, and the subject"); as printed the relative clause has a verb of its own, *intercurrit*
+  "runs between", whose objects are *quod est praedicatio* and *subjectum*. It construes (barely), so crux only (not the 529B *quod
+  liber* class, which did not construe); rendered as printed, "which is "every", runs between that which is the predication, and the
+  subject which is "man"". **Question for the orchestrator:** if this is held not to construe, it becomes `[cj: *intercurrit*; read
+  *inter currit*, "between "runs""]` (529B).
+- **550D (0057 ⟦s9⟧) *in quibuscunque infinitum verbo praedicatur*:** = plate (ours, w3, w2 *verbo*); "in whatever ones the infinite
+  is predicated with the verb" (*verbum* would be smoother); construes, crux only.
+- **553C (0057 ⟦s44⟧) *perspitiamus*:** ours *perspi-|[t]iamus* (first letter worn), w3 the same, w2 p278 *tiamus* clearly *t*;
+  *ti*/*ci* before a vowel is an attested spelling (Pattern 9, the *coeperit/ceperit* ruling): no marker, no patch; "let us examine".
+- **552C (0057 ⟦s28⟧) *quod omnis determinatio in terminorum numero non ascribitur*:** read as "the determination "every"" (⟦s29⟧
+  *determinatio omnis*), not "every determination … is not", which would move the negative's scope; *sed significat quidem
+  universale, quod est homo universaliter*: as printed ("it signifies indeed the universal, which is man, universally"), the lemma's
+  *sed quoniam universaliter* paraphrased. Crux only.
+- **Anacolutha and odd members, rendered as printed:** 0057 ⟦s30⟧ (*sed ne forte quis dubitet, ut … dicat*: no main clause); ⟦s37⟧–⟦s38⟧
+  (*quod cum in affirmatione fuerit infinitum.* ends ⟦s37⟧ at a printed stop; ⟦s38⟧ *sicut enim … ut dicamus …* has no *ita* until
+  ⟦s39⟧ *Ita quoque*); ⟦s40⟧ *praeter universalitatis determinationem determinatae* ("determinate apart from the determination of
+  universality"); ⟦s52⟧ (*eas quae sunt, quadraginta octo propositiones … subter ascripsimus*: object resumed); 0058 ⟦p26⟧⟦s2⟧ (*Simul
+  etiam, quoniam male doctus … confundebat*: no main clause); 0058 ⟦p28⟧⟦s10⟧ (*Sed quoniam his oppositae erunt …*: no main clause).
+- **0057 ⟦s49⟧ *Magis autem plures his non erunt oppositiones*:** "But there will not be more oppositions than these" (*magis*
+  redundant with *plures*; stint 18's rendering of the same phrase in 0055 ⟦p8⟧⟦s5⟧ kept).
+- **Word order of the lemma's examples (0057 ⟦s19⟧–⟦s28⟧):** *currit omnis homo* "runs every man" etc., in the Latin order, because
+  the commentary argues from it (the determination "in the middle"; where *non* stands); logged with the lemma differences (§0).
+- **Literal *colligere* (glossary "to infer", ruled; literal gathering gets a crux):** 0057 ⟦s46⟧ *colligitur mihi numerus
+  affirmationum … colligitur etiam negationum* "the number … is gathered for me" (a count); 0058 ⟦p26⟧⟦s1⟧ *Syriano calculis
+  colligente* "Syrianus gathering them by reckonings". 0057 ⟦s11⟧ *colligerent* is the logical sense: "inferred".
+- **Names:** *Alexander Aphrodiseus* → "Alexander of Aphrodisias" (established form); *Syrianus … cui Philoxeno cognomen* "whose
+  surname … Philoxenus" (0003, 0015 precedent); *Plato*; *Socrates*, *non Socrates* "not-Socrates".
+- **Terms (§0 or earlier stints unless marked new):** *tertium adjacens* "third adjacent"; *solvere in participium atque verbum*
+  "to resolve into a participle and a verb" (new); *prolatio* "proffering"; *sonus* "sound"; *potestate* "in power" (*potestas*
+  "power", ruled); *participium* "participle"; *currens est* "is running", *non currens* "not-running"; *praedicamentum* "predicament"
+  (⟦s10⟧, C13 ruling); *ratio substantiae* "the account of substance", *notio veritatis* "the notion of truth" (new); *interrogare
+  syllogismum* "to ask a syllogism" (new); *categoricus* "categorical"; *praedicativus* "predicative"; *qualitas* "quality";
+  *quaternarius / binarius / ternarius numerus* "the quaternary / binary / ternary number" (new); *multiplicare* "to multiply";
+  *ducere per / in* "to lead through / into" (new); *numerositas* "multitude" (new); *inesse* "to be in"; *speculatio*
+  "consideration"; *disputatio* "disputation"; *perpendere* "to weigh" (new); *calculus* "reckoning" (new); *nominatim* "by name"
+  (new); *dispositio; disponere* "disposition; to set out / dispose"; *subcontrarius* "subcontrary"; *aureum / ferreum saeculum*
+  "the golden / iron age" (new); *nihil prohibet* "nothing prevents"; *nulla rerum ratione* "by no reason of things".
+- **Running lists:** *placitum*: none (closed). *animus*: none; no *anima*, no *mens* (only *animal* ×10, 0058). ***omnino* / *non
+  omnino***: none in 0057–0058. Lemma differences: 555A lemma vs 7771 (*verae*/*vere*, word order) and Boethius's quotations of the
+  549C–D lemma logged in §0.
+- **Anchors:** every column anchor reproduced in order (verify): 0057 [0550A]–[0550D] [0551A]–[0551D] [0552A]–[0552D]
+  [0553A]–[0553C] [0554A]–[0554C]; 0058 (restored order) [0553] [0555] [0555A]–[0555D] [0556A] [0556B]. Moved by a word for English
+  order, order kept: 0057 ⟦s10⟧ "every man is running [0551A]" (Latin *currens [0551A] est*), ⟦s31⟧ "opposed as a contradictory
+  [0552D]" (Latin *contradictoriae [0552D] opposita*). ⟦p⟧/⟦s⟧ markers identical to the Latin in both chunks; frontmatter copied
+  verbatim (0058's from the UNFOLDED Latin: if the fold changes `words`/`incipit`, copy them across).
+- **Negations:** every printed negative carried (script count sentence by sentence against the Latin: 0057 all equal; 0058 prose all
+  equal; 0058 table rows differ from the unfolded Latin only by the restored cells, and equal the plate). *non possunt* "cannot"
+  (0058 ⟦s2⟧, ⟦s9⟧, ⟦s11⟧, ⟦s14⟧; 0057 ⟦s9⟧, ⟦s10⟧, ⟦s11⟧, ⟦s14⟧, ⟦s16⟧ *non posse*); *nunquam … neque … neque* "never … neither … nor"
+  (7771's English shape, 0058 ⟦p27⟧, ⟦s2⟧, ⟦s7⟧); ⟦s12⟧ *nunquam quisquam poterit* "never will anyone be able"; *nihil prohibet*
+  ⟦s3⟧, ⟦s14⟧; 0057 ⟦s9⟧ *non eodem modo*; ⟦s41⟧ *Nihil … nisi*; *ne quem* "lest … anyone" (0058 ⟦s3⟧).
+- **New markers:** two `[cj:]`, both polarity, both in 0057: 551A Plato's minor premise (⟦s12⟧), 554B *utraque finita* (⟦s48⟧). No
+  `[sic:]`, no `[d:]`. None in the table.
+- **For the blind read:** 0057 ⟦s12⟧ and ⟦s48⟧ cj; ⟦s14⟧ *principio … profuisse*; ⟦s22⟧ *intercurrit*; ⟦s28⟧ *omnis determinatio*;
+  ⟦s9⟧ *verbo*; ⟦s30⟧, ⟦s37⟧–⟦s38⟧, ⟦s40⟧, ⟦s52⟧ anacolutha; the Latin-order examples ⟦s19⟧–⟦s28⟧; 0058 table English ("Every man is
+  not" for *Non est omnis homo*); ⟦p26⟧⟦s2⟧, ⟦p28⟧⟦s10⟧ anacolutha; ⟦p28⟧⟦s11⟧ *quaedam* "in certain cases".
+- **Owed to stint 20:** p283 right column below 556B (the 556B lemma *Sequitur vero hanc quidem quae est, nullus homo est justus …*
+  and 556C–D, chunk 0059); p283's foot strip read here (no notes) and recorded in the p283 entry, which covers 555–556B only.
