@@ -1,0 +1,71 @@
+{
+ "_note": "Stint-scoped plate-read record, C14 stint 12 for 7770, 2026-12-22. MERGE INTO data/plate-reads.json under works.7770 (stint 13 writes data/briefs/7770-PLATE-READS-M.json). Collated word by word at 300 dpi (column-quarter crops), zooms at 600 dpi at 490C, 490D, 491A, 493A, 493C, 493D, 495C-D, 496A-B; w3 (first printing, (column + 13)/2: p250-p254) and w2 (second printing: 489/490 ABSENT; (column + 3)/2 from 491: p247-p249) at every difference; every foot strip read full width (no notes, any layer; p250 signature PATROL. LXIV. 16). p249 = the lower half under the full-width head LIBER TERTIUS. (487B-D, 488B-D; the upper half is in PLATE-READS-K). p254 = col. 497 whole and col. 498A-B to 'dicens:' (end of chunk 0036); 498B from the lemma 'Utrumlibet enim nihil magis' to the foot of 498D is owed to stint 13 (foot strip of p254 viewed full width: no notes).",
+ "7770": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf (first printing); PDF page = (column + 11)/2",
+  "second_witness": "raw/scans/pl064-w3/pl64-w3.pdf (first printing), (column + 13)/2 here (p250-p254); raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing), 489/490 ABSENT, (column + 3)/2 from 491 (p247-p249)",
+  "reads": [
+   {
+    "page": "p249",
+    "from": "0487B",
+    "to": "0488D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "487 / 488",
+    "found": "lower half under the full-width rule and head LIBER TERTIUS.: Book III opens with Boethius's own prooemium in roman ('Ea quae hujus libri series continebit'), no further head, no lemma; cols 487B-D and 488B-D collated = TEI (Greek κατηγορία, κατηγορικαί as stint 1 read); no foot notes"
+   },
+   {
+    "page": "p250",
+    "from": "0489A",
+    "to": "0490D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "489 / 490",
+    "found": "collated = TEI except 490C 'contingunt. Quod' and 'necesse est. In omnibus' (stops, ours 600 dpi and w3 p251; TEI commas): P139, P140; 490C 'fieri non potest' (TEI 'heri'): P141; 489A 'lavandum, Nihil' comma + capital printed (= TEI, crux); 490A 'non-fiant' spatter (TEI right); 490D 'notum vero naturae non enim hoc naturaliter' no mark after naturae (ours and w3): polarity [cj:]; w2 lacks this leaf; signature PATROL. LXIV. 16; no foot notes"
+   },
+   {
+    "page": "p251",
+    "from": "0491A",
+    "to": "0492D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "491 / 492",
+    "found": "collated = TEI except 491A 'Aristotelica' (TEI 'Aritotelica'): P142; 492B 'sit, tamen' (ours and w2 p247 comma; TEI none): P143; 491A 'sed' first word worn d (ours, w3 p252; w2 clear = TEI); no foot notes"
+   },
+   {
+    "page": "p252",
+    "from": "0493A",
+    "to": "0494D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "493 / 494",
+    "found": "collated = TEI except 493A 'dul-|cia et' (first printing worn a, ours 600 dpi and w3 p253; w2 p248 clear; TEI 'dulciret'): P144; 493A 'principia' (TEI 'pricipia'): P145; 493A 'animan.ibus' worn t (ours, w3; w2 'animantibus'; TEI 'animanlibus'): P146; 493C 'His' worn H (w2 clear; TEI 'Ilis'): P147; 493D 'per.inentibus' worn t (ours, w3; w2 'pertinentibus'; TEI 'per inentibus'): P148; 493D 'probavisset.' (w3, w2 point = TEI); 494A Boethius's quotation of the 485D lemma set roman in the running text; no foot notes"
+   },
+   {
+    "page": "p253",
+    "from": "0495A",
+    "to": "0496D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "495 / 496",
+    "found": "head 'DE FUTURIS CONTINGENTIBUS.' centred at 495A-B between 'studio praetermittemus.' and the lemma = where the TEI sets it (head of chunk 0036); lemma 'In singularibus vero et futuris non similiter ... vel non fieret.' one italic indented paragraph, prints 'et si non mentitur, non est' (ours, w3 p254, w2 p249): polarity [cj:]; collated = TEI except 496A 'ullus casus' (first printing worn vowel, ours 600 dpi, w3; w2 'ullus'; TEI 'ullas'): P149; 496B 'negationes' worn o (ours, w3; w2 clear; TEI 'negati nes'): P150; 495C 'pugnaturus non est, Non autem' ours a spattered point (w3, w2 a point = TEI); no foot notes"
+   },
+   {
+    "page": "p254",
+    "from": "0497A",
+    "to": "0498B",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "497 / 498",
+    "found": "col. 497 whole and col. 498A-B to 'dicens:' (end of chunk 0036) collated = TEI; 497B Boethius's quotation 'et si mentitur, non est' (no non); the rest of p254 (498B lemma 'Utrumlibet enim' to 498D) owed to stint 13; no foot notes"
+   }
+  ]
+ }
+}
