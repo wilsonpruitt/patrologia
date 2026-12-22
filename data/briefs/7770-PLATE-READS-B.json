@@ -1,0 +1,61 @@
+{
+ "_note": "Stint-scoped plate-read record, C14 stint 2 for 7770, 2026-12-22. MERGE INTO data/plate-reads.json under works.7770 (stint 3 writes data/briefs/7770-PLATE-READS-C.json). Collated word by word at 300 dpi (600 dpi at the crux sites), every foot strip read (no notes, any layer). p204 = only the 398D text below the lemma (rest of p204 collated by stint 1); p208 = only 405A to the end of the lemma (rest of p208 owed to stint 3; its foot strip viewed: no notes).",
+ "7770": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf (first printing); PDF page = (column + 11)/2",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing), (column + 5)/2 here (p202-204); third copy raw/scans/pl064-w3/pl64-w3.pdf (first printing), (column + 13)/2 (p206-208)",
+  "reads": [
+   {
+    "page": "p204",
+    "from": "0398D",
+    "to": "0398D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "397 / 398",
+    "found": "398D below the DE SIGNIS lemma (Librum inchoans … cur duo tan-) collated = TEI; no foot notes"
+   },
+   {
+    "page": "p205",
+    "from": "0399A",
+    "to": "0400D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "399 / 400",
+    "found": "collated word by word = TEI except 400C 'quantitas; est sed' (first printing, w3 p206 the same; w2 p202 'quantitas est; sed'): pending P86 E11; 400C 'plns' (turned/worn u, w3 the same, w2 clipped; TEI plus, crux only); no foot notes"
+   },
+   {
+    "page": "p206",
+    "from": "0401A",
+    "to": "0402D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "401 / 402",
+    "found": "collated word by word = TEI; 402D 'apud quod' (all three copies; crux, question to orchestrator); 401D 'oratio-|ñem' stray mark; no foot notes"
+   },
+   {
+    "page": "p207",
+    "from": "0403A",
+    "to": "0404D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "403 / 404",
+    "found": "collated word by word = TEI; 404D 'mutabiles' (both printings, w2 p204): [cj:] read immutabiles (polarity); 403B 'aliquas' (both printings, crux); 403C 'pertinet Neque' point worn (w2 point; TEI stop kept, crux); 403D 'neque ad litteras … non esse' both printings (crux); 404C 'pr ncipa iter' worn; no foot notes"
+   },
+   {
+    "page": "p208",
+    "from": "0405A",
+    "to": "0405A",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "405 / 406",
+    "found": "405A 'aut eisdem utantur elementis. Atque hoc est quod ait:' and the italic indented lemma 'Sunt ergo ea … alterius enim est negotii.' collated = TEI ('eaed.m' worn); rest of p208 (from 'Cum igitur prius praeposuisset', col. 405 below the lemma and col. 406) owed to stint 3; foot strip viewed: no notes"
+   }
+  ]
+ }
+}
