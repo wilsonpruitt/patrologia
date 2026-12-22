@@ -1,0 +1,41 @@
+{
+ "_note": "Stint-scoped plate-read record, C14 stint 16 for 7770, 2026-12-22. MERGE INTO data/plate-reads.json under works.7770 (stint 17 writes its own file). Collated word by word at 300 dpi (column strips), the 531B table at 600 dpi; w3 (first printing) and w2 (second printing) opened at every site in question; every foot strip read full width. p268 (525/526, the text below the 525 list, 0050 s1-s4 to 526D 'ad pau-') was collated by stint 15 in its p268 visit (= TEI, no notes): see 7770-PLATE-READS-O.json, not repeated here.",
+ "7770": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf (first printing); PDF page = (column + 11)/2",
+  "second_witness": "raw/scans/pl064-w3/pl64-w3.pdf (first printing), (column + 13)/2 here (p270, p271, p272 opened; corners 531/532 on p272); raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing, reset), (column + 3)/2 here (p266 = 529/530, p267 = 531/532 opened)",
+  "reads": [
+   {
+    "page": "p269",
+    "from": "0527A",
+    "to": "0528D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "527 / 528",
+    "found": "collated = TEI; 527D 'resolvere praepositiones' printed so (also w3 p270): crux; 528D 'sed justo non justo dicens' (no et) = TEI; bands positional; no foot notes"
+   },
+   {
+    "page": "p270",
+    "from": "0529A",
+    "to": "0530D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "529 / 530",
+    "found": "collated = TEI except P167 (530D TEI 'fecii': ours worn 'fecit', w3 p271 worn, w2 p266 clear 'fecit'); 529A 'sed non eum oportuit' (w3 = eum); 529B 'quod liber praedicatum sit' on ours, w3 and w2 ([cj:] quodlibet); 530C 'homo injustus est, homo justus non est' on ours, w3 and w2 (polarity [cj:]); 530D 'quae vero non exponent' on all three (crux); 530D 'a toto intellectum' (crux); no foot notes"
+   },
+   {
+    "page": "p271",
+    "from": "0531A",
+    "to": "0532B",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "531 / 532",
+    "found": "both columns from the head to the full-width table (531A-B, 532A-B) and the table itself: collated = TEI except P168 (table row 1 TEI 'Affirmatio:' colon, plate a stop). Table: three rows, five cells each (label, proposition, row label, proposition, label), at 600 dpi: 'Affirmatio. Est justus homo. Simplices. Non est justus homo. Negatio.' / 'Negatio. Non est justus homo. Privatoriae. Est justus homo. Affirmatio.' / 'Negatio. Non est non justus homo. Infinitae. Est non justus homo. Affirmatio.' Row 2 lacks 'in-' in both cells on ours, w3 p272 and w2 p267 (two polarity [cj:]). No foot notes on the page. Below the table (531C-D, 532C-D) NOT collated here: owed to stint 17 (chunk 0052)."
+   }
+  ]
+ }
+}

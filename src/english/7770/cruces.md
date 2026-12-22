@@ -333,6 +333,8 @@ is B is A"; *tu* "thou". First column = 7771's unless marked 7770.
   Stint 15 (0046–0049, 1 *animus* site, "mind"; no *anima*, no *mens*): 524C 0048 ⟦p1⟧⟦s54⟧ *quod si quis ad illa revertitur vel hic
   intendit animum* "but if anyone returns to those or directs his mind here". (*animal*, *animalia* 520A 0046 ⟦s27⟧, ⟦s29⟧: "animal",
   not this term.)
+  Stint 16 (0050–0051, 1 *animus* site, "mind"; no *anima*, no *mens*): 530B 0050 ⟦s70⟧ *et quantum valet animum lector intendat*
+  "and let the reader direct his mind as far as he is able" (the same phrase as 524C).
 - **Lemma differences from 7771's printing of the same lemma:** 398D *Primum oportet constituere quid sit nomen, et quid **sit**
   verbum, postea quid negatio* (7770) vs 7771 (296C) *… et quid verbum, postea quid **est** negatio*. Each translated as printed.
   405A (0004) *Sunt ergo ea quae sunt in voce earum quae sunt in anima passionum notae, et ea quae scribuntur eorum quae sunt in
@@ -694,6 +696,20 @@ is B is A"; *tu* "thou". First column = 7771's unless marked 7770.
   *hoc loco et non est, justo* (comma) vs 7771 *et non est justo*. 7770 closes the lemma at *sic sunt disposita.*; 7771 runs on in
   the same lemma with *Similiter autem se habent …* (7770's next lemma, stint 16's). English per 7770, in the house example style
   ("man is just", "man is not not-just"; 7771 "a man is just").
+  **Stint 16 (0050; no lemma in 0050–0051; Boethius's quotations of the 524D lemma, roman, read at the plate pp. 269–270):** 527C
+  ⟦s18⟧ *Dico autem ut est justus homo, est tertium dico adjacere nomen vel verbum in affirmatione* (comma for the lemma's stop, no
+  comma after *autem*); 528A ⟦s27⟧ *Quare quatuor istae erunt?* (*istae erunt* order, and a question mark: "Wherefore will these be
+  four?"); 528A ⟦s32⟧ *Dico autem quoniam est aut justo adjacebit, aut non justo* (lemma's comma after *est* absent); 528B ⟦s35⟧
+  *Dico autem quoniam est, aut justo aut non justo adjacebit* (verb moved to the end); 528C ⟦s43⟧ = lemma ⟦s1⟧ without *tunc*;
+  528C ⟦s44⟧ the "other description of the place" *Dico autem quoniam est aut homini adjacebit, aut non homini, quare et negatio;
+  quatuor ergo propositiones erunt* (*homini* for *justo*; *et* for *etiam*; *propositiones*); 528C ⟦s45⟧ *Intelligimus autem quod
+  diximus ex his* (lemma *vero quod dicitur ex iis*), 528D ⟦s48⟧ *Intelligimus vero quod dicitur ex iis* (= lemma); 528D ⟦s47⟧ and
+  529D ⟦s60⟧, ⟦s63⟧ *est enim hoc loco et non est, homini (et non homini) adjacet* (the reading Boethius discusses, *homini* for the
+  lemma's *justo*); 528D ⟦s50⟧ *Est autem hoc loco homini adjacet, et non homini* (*autem*, no *et non est*); 530A ⟦s65⟧ Alexander's
+  emendation *Est enim hoc loco et non est, justo et non justo adjacet* (= the 7770 lemma ⟦s12⟧ word for word); 530A ⟦s68⟧ *Quare
+  idcirco quatuor istae erunt, quarum quidem duae ad affirmationem sese habent secundum consequentiam, ut privationes, duae vero
+  minime* (adds *idcirco*; *istae erunt*; *quidem duae* order; no *et negationem*; present *habent* for *habebunt*). Each rendered as
+  printed.
 
 ## §1. CONVENTIONS
 
@@ -971,6 +987,13 @@ is B is A"; *tu* "thou". First column = 7771's unless marked 7770.
   (0049 ⟦p4⟧⟦s3⟧) list row *Homo justus non est.* → no stop. Both plate rows end bare (ours p266 at 600 dpi and w3 p267 for the
   first; ours p268 for the second; w2 p262 also bare at 522A), as do their neighbouring rows, which the TEI also leaves bare.
   Digitization punctuation. The English carries the plate (no stop in either row); ⟦s⟧ numbering unaffected.
+- **P167** (stint 16) 530D (0050 ⟦p1⟧⟦s84⟧) *nihil planum fecii* → *fecit*: ours p270 a worn final sort that reads *fecit* at 300 dpi,
+  w3 p271 worn (*fecii*/*fecil*), w2 p266 clear *fecit*. A non-word in the TEI; E11 toward the construing printing (P152 class).
+  English "he made".
+- **P168** (stint 16) 531B (0051 ⟦p1⟧⟦s1⟧) table row *Affirmatio: Est justus homo.* → *Affirmatio. Est justus homo.*: the plate sets
+  a stop after *Affirmatio*, as after every other label of the table (ours p271 at 600 dpi; w2 p267 the same). Digitization
+  punctuation; the colon also merged the first two cells into one TEI sentence (⟦s1⟧), which stands (⟦s⟧ numbering unaffected).
+  English "Affirmation. | Man is just."
 
 ## Stint 1 (chunks 0000–0002; 393A–398D; 2,298 Latin words)
 
@@ -2769,3 +2792,121 @@ deprive and destroy" (524B); *contrajacens* "contrajacent" (held); *extrinsecus*
 - **Owed to stint 16:** nothing from p268: its text below the 525 list (0050 ⟦s1⟧–⟦s4⟧, 525D *Simplices in supraposita descriptione*
   … 526D *ad pau-*) was collated in this visit (= TEI) and its foot strip read (no notes), recorded in the p268 entry. Stint 16 opens
   at p269 (527/528).
+
+## Stint 16 (chunks 0050–0051; 525D–532B; 2,307 Latin words)
+
+Stint 16 (C14, Opus, 2026-12-22). Pages collated word by word at the plate (300 dpi column strips; the 531B table at 600 dpi), first
+printing second copy w3 (`pl64-w3.pdf`, (column + 13)/2: p270, p271, p272 opened) and second printing w2
+(`patrologiaecurs12unkngoog.pdf`, (column + 3)/2: p266, p267 opened) at every site in question, every foot strip read full width:
+**p269 (527/528), p270 (529/530), p271 (531/532: both columns down to the full-width table, and the table)**. Corners read on each
+(527/528, 529/530, 531/532; w3 p272 = 531/532, w2 p266 = 529/530, p267 = 531/532). **p268** (525/526: 0050 ⟦s1⟧–⟦s4⟧, 525D
+*Simplices in supraposita descriptione* … 526D *ad pau-*) was collated by stint 15 in its p268 visit (= TEI, no notes; recorded in
+`7770-PLATE-READS-O.json`), not reopened. **Foot notes: none, any layer, pp. 269–271** (checked zero). Text = TEI except P167, P168
+(§2). Plate reads in `data/briefs/7770-PLATE-READS-P.json`.
+
+- **The 531B table (0051; the descent 532B→531B is the plate's reading order at a full-width element, as stint 1 found).** Set full
+  width across both columns under 531B/532B, three rows of five cells: a quality label, a proposition, the row label (centred in the
+  gutter), a proposition, a quality label. At 600 dpi (ours p271):
+  `Affirmatio. | Est justus homo. | Simplices. | Non est justus homo. | Negatio.`
+  `Negatio. | Non est justus homo. | Privatoriæ. | Est justus homo. | Affirmatio.`
+  `Negatio. | Non est non justus homo. | Infinitæ. | Est non justus homo. | Affirmatio.`
+  All 15 cells = TEI except P168 (row 1 *Affirmatio:* colon; the plate a stop). The TEI's row order and cell order are the plate's
+  (left to right across the gutter). English: one paragraph per printed row, cells ` | ` (§1 conv. 4, as 0047), ⟦s⟧ kept where the
+  chunk sets them (row 1's ⟦s1⟧ holds two cells because of the TEI colon: P168). Row labels "Simples. / Privatives. / Infinites."
+  (plural, as 0047's "Indefinites", "Universals").
+- **`[cj:]` ×2, 531B table row 2 (0051 ⟦p2⟧⟦s2⟧, ⟦s4⟧; polarity, a lost privative *in-*):** the PRIVATORIAE row prints *Non est justus
+  homo.* and *Est justus homo.*, on ours (600 dpi), w3 p272 and w2 p267 alike, so it is Migne's in both printings. As printed the
+  "privatives" are the two simple propositions over again with their quality swapped, and the table no longer shows what it was set
+  to show. The text that introduces it says exactly what goes there (0050 ⟦s93⟧ *sub ea quae dicit, est homo justus, ponatur quae dicit
+  non est homo injustus, et sub ea quae dicit non est homo justus, ponatur ea quae proponit est homo injustus*; ⟦s95⟧ *privatoria, quae
+  dicit est injustus homo … privatoria quae dicit non est injustus homo*), and ⟦s91⟧ names the privatives *est injustus homo* / *non
+  est injustus homo*. A prefix loss that reverses its member: the polarity class by effect (522A ruling). English: "Man is not just
+  [cj: *Non est justus homo*; read *Non est injustus homo*, "man is not unjust"]" and "Man is just [cj: *Est justus homo*; read *Est
+  injustus homo*, "man is unjust"]". No patch (the plate prints it). Two brackets, one per cell, because each cell is a separate
+  printed proposition; the orchestrator may prefer one bracket on the row.
+- **`[cj:]` 530C (0050 ⟦s75⟧, polarity, a lost privative *in-*):** *Denuntiant autem privationem hae quae dicunt, homo injustus est, homo
+  injustus non est; ergo istiusmodi, quae proponunt, homo injustus est, homo justus non est. Illae, inquit, consentiunt quae sunt ex
+  infinito praedicato …* All three copies print *homo justus non est* (ours p270, w3 p271, w2 p266). The *ergo istiusmodi* clause
+  repeats the privative pair just named, as the thing the infinite-predicate propositions *consentiunt* with (⟦s76⟧–⟦s77⟧, ⟦s81⟧
+  *hae privatoriis consentiunt*); its second member has lost *in-* and become the simple negation, which is not a privative at all
+  (⟦s91⟧). Bracket on the printed proposition: "man is not just [cj: *homo justus non est*; read *homo injustus non est*, "man is not
+  unjust"]". The sentence is Herminus reported, and still elliptical with the bracket (*istiusmodi … Illae … consentiunt* has no
+  verb of its own until ⟦s76⟧); the English keeps the stop where the plate has it.
+- **`[cj:]` 529B (0050 ⟦s54⟧, *quod liber* for *quodlibet*; NOT polarity — question for the orchestrator):** *qui dicunt exempla hic
+  esse finiti praedicati et infiniti, in quibus quod liber praedicatum sit, aeque accipi oportere*. All three copies print *quod liber*
+  as two words with normal spacing (ours p270, w3 p271, w2 p266). As divided it does not construe: *liber* is masculine nominative
+  and has nothing to agree with (*praedicatum* is neuter, which would want *liberum*), and "that the predicate be free" is not a
+  sense the sentence can carry. *quodlibet* gives exactly the sense of ⟦s52⟧ *volens sumere quodcunque praedicatum* and ⟦s55⟧ *in
+  quibuscunque nominibus*. Fired under the C12 1147B ruling (*interea*: "Migne's word division is printed text, and as divided it does
+  not construe" → `[cj:]`) and the C13 construe test for non-polarity conjectures; no printing construes, but the words are words, so
+  not `[sic:]`. English keeps the printed words' sense: "in which, that the predicate be free [cj: *quod liber*; read *quodlibet*,
+  "whatever"], must be accepted equally". **If the orchestrator holds this to the "merely odd reading" limit, it drops to a crux and
+  the bracket comes out; the English stays.**
+- **527D (0050 ⟦s21⟧) *si quis resolvere praepositiones velit in suis terminis*:** *praepositiones* on ours and w3 (p270), = TEI. The
+  sense wants *propositiones* (resolving a proposition into its terms). A real word (*praepositio* "preposition"), the clause construes,
+  and the slip names a fact, not a reversal: crux only. Rendered "prepositions".
+- **530D (0050 ⟦s84⟧) *quae vero non exponent nihil planum fecit*:** *exponent* (future, "they will expound") on all three copies; the
+  sense wants a participle, *exponens* ("expounding, he made nothing plain"). A word, construing after a fashion as an aside: crux
+  only. Rendered "and which not, they will expound, he made nothing plain". (*fecii* is P167.)
+- **530D (0050 ⟦s83⟧) *longe a toto intellectum et ratione sententiae discrepans*:** *intellectum* accusative after *a* beside the
+  ablative *ratione* (= plate, ours p270, w3 p271). A case slip that still reads: rendered "from the whole understanding and reason of
+  the sentence", crux only.
+- **527B (0050 ⟦s15⟧) *Ita igitur ex sex propositionibus, id est homo, non est homo, est justus, non est justus est non justus, non est
+  non justus*:** = plate p269. The first member lacks *est* (absorbed by *id est*?), and no comma between *non est justus* and *est non
+  justus*. Rendered as printed: "that is man, man is not, just is, just is not not-just is, not-just is not". Not polarity (no
+  negative reversed); crux only.
+- **529A (0050 ⟦s50⟧) *sed non eum oportuit confundi*:** *eum* on ours and w3 (= TEI). "but it was not fitting for him to be confused";
+  ⟦s53⟧ *Non ergo oportuit Alexandrum conturbari* the same construction. The negative carried both times.
+- **528D (0050 ⟦s47⟧)** *est enim hoc loco et non est, homini et non homini adjacet, turbabat expositores*: the quoted clause is the
+  subject of *turbabat*; rendered as printed with the quotation as subject ("for is in this place and is not, lies adjacent to man and
+  to not-man, troubled the expositors"), no "that" supplied. ⟦s47⟧ *sed justo non justo dicens* (no *et*, = plate): "but to just,
+  not-just, saying".
+- **528C (0050 ⟦s40⟧–⟦s41⟧):** two printed sentences without a main verb (*Hoc autem cur evenit, quoniam … duas faciens propositiones.
+  Non est iterum negatio cum justo et non justo alias duas negationes.*). Rendered as printed, no verb supplied.
+- **527C (0050 ⟦s18⟧) *ut hoc quod ait tertium non ad praedicationem referatur potius quam ad ordinem*:** the negative carried where it
+  stands, "is referred not to predication rather than to order" (the sense: to order rather than to predication; the scope is the
+  printed one).
+- **531B (0050 ⟦s91⟧) *haec rursus injustitia subjectum privat*:** the same construction as *justitia subjectum privat* in the same
+  sentence, rendered in parallel: "deprives the subject of justice … deprives the subject of injustice". Printed so; crux only.
+- **0050 ⟦s92⟧ *nec non etiam sint aliae duae infinitae*:** the affirming idiom, "and also there are" (399B precedent).
+- **0050 ⟦s29⟧, ⟦s68⟧ *duae vero minime*:** "but two not at all", as the 0049 lemma.
+- **Terms:** *colligens* (⟦s60⟧) "gathering" (literal gathering of what was said above, as stint 15's *Haec igitur colligens*; not the
+  ruled "to infer"); *accidentia* (⟦s28⟧, ⟦s30⟧) "accidence" (what befalls the four propositions; kept apart from *accidens*
+  "accident"); *denuntiare* "to announce" (§0 stint 3); *astringere* "to bind" (§0 stint 7); *consentire* "to consent" (§0
+  *consentiens* "consenting"); *privatorius* "privative" (7771 §0; the substantive *privatoriae* "privatives"; C12's "privatory" was
+  ruled for 7778, where Boethius sets *privatoria* against *privantia*: no such pair here); *descriptio* "description" (§0, the
+  tables); *expositor* "expositor"; *scriptura; scriptio* "writing" (Alexander's emendation of the text of Aristotle); *editio*
+  "edition" (⟦s69⟧ *in prima editione hujus operis* "in the first edition of this work"); *quinarius; senarius* "quinary; senary";
+  *rationabiliter* "reasonably"; *solertissimus* "most skilful"; *acumen* "acumen"; *facultas* "faculty".
+- **Running lists:** *placitum*: none (list closed at 39). *animus*: 1 site, 530B ⟦s70⟧ "mind" (§0). No *anima*, no *mens*. No
+  *omnino* / *non omnino* site in 0050–0051. Lemma quotations logged in §0 (no lemma in this range).
+- **Anchors:** every column anchor reproduced in order (script check): 0050 [0525D] [0526D] [0527A] [0527B] [0527C] [0527D] [0528A]
+  [0528B] [0528C] [0528D] [0529A] [0529B] [0529C] [0529D] [0530A] [0530B] [0530C] [0530D] [0531A] [0531B] [0532A] [0532B]; 0051
+  [0531B]. Mid-sentence where the chunk sets them ("to fewer [0527A]", "for is [0528D] in this place", "by false [0529D] writing",
+  "announce privation [0530C]", "man is not [0530D] unjust"). ⟦p⟧/⟦s⟧ markers identical to the Latin; frontmatter copied verbatim.
+- **Negations:** every printed negative in 0050–0051 carried (script count sentence by sentence against the Latin; the only
+  differences are ⟦s66⟧ *neutra* "neither" and ⟦s92⟧ *nec non* "and also"). 0050: s1 *non est*; s2 *non justus* ×2, *non est*; s4
+  *Nec*; s5 *non est* ×3, *non justus* ×2; s6 *non homo* ×2, *non est*; s11 *non est* ×2; s12 *non est*; s14 *non justus* ×2, *non est*;
+  s15 *non est* ×3, *non justus* ×2; s16 *non justo*; s17 *non intellexisse*; s18 *non ad praedicationem*, *non, inquit*; s19 *non
+  ad praedicationem*; s20 *non simpliciter*; s21 *Neque*, *non resolvit*; s23 *non in terminis*; s27 *non ad praedicationem*; s29
+  *minime*; s32 *non justo*; s34 *non justo* ×2; s35 *non justo* ×4, *non est* ×2, *non* (the particle); s36 *non justo*, *non
+  justus*; s37; s38 *non* (particle), *non justo*; s39 *non justo*, *non est* ×2, *non justus*; s40 *non est*, *non justo* ×2; s41
+  *Non est*, *non justo*; s44 *non homini*; s46 *non est*; s47 *non justus* ×2, *non est* ×3, *non homini* ×3, *non apposuit*, *non
+  justo*; s48 *non est*; s49 *non justus* ×2, *non est* ×2, *non justo*, *non dixit*, *non hominem*; s50 *non homini*, *non justo*,
+  *non est*, *non philosophi*, *non eum*, *non homine*, *non justum*; s51 *non homini*, *non homo*; s52 *non homo*, *non justus*,
+  *non justum*; s53 *Non ergo*; s54 *non turbabat*, *non homini*, *non est*, *non album*; s55 *non homini* ×2, *non ita*, *non homine*,
+  *non justo* ×2, *non homo* ×3; s56 *non justus*; s58 *non alba*, *non ergo*, *non homini*, *non justum*; s59 *non justum*, *non homo*;
+  s60 *non scriptura*, *non est*; s61 *non est* ×2; s62 *Non est*; s63 *non est*; s64 *non est*; s65 *non est*, *non justo*; s68
+  *minime*; s73 *non homo* ×2, *non justus* ×2; s75 *non est* ×2; s76 *non justus* ×2, *non est*; s77 *non justum*; s78 *non homo* ×2,
+  *non justus*, *non consentiunt*; s79 *Nulla*, *non homo*; s80 *Nec*, *non homo*, *non justus*, *non est*; s84 *non exponent*,
+  *nihil*, *nihilo*; s86 *non est*; s87 *non justus* ×2, *non est*; s88 *non justus* ×2, *non est*, *nullum*, *nec* ×2; s89 *non est*;
+  s91 *non est*; s92 *nec non*, *non est*; s93 *non est* ×2; s95 *non est* ×2, *non justus* ×2. 0051: every *Non*. None added, none
+  dropped; the three `[cj:]` sites gloss a lost *in-*, not a negative particle.
+- **New markers:** four `[cj:]`: three polarity (0050 ⟦s75⟧ 530C; 0051 ⟦p2⟧⟦s2⟧ and ⟦s4⟧ 531B table), one word-division (0050 ⟦s54⟧
+  529B *quod liber*, flagged for ruling). No `[sic:]`, no `[d:]`.
+- **Pending patches:** P167 (530D *fecii* → *fecit*, E11), P168 (531B table *Affirmatio:* → stop, digitization punctuation) (§2).
+- **For the blind read:** 0050 ⟦s15⟧ list as printed; ⟦s18⟧ *non … potius quam* scope; ⟦s21⟧ *praepositiones*; ⟦s47⟧ quoted clause as
+  subject; ⟦s54⟧ *quod liber* cj; ⟦s55⟧ *intulit justo et non justo* "brought it in to just and to not-just"; ⟦s75⟧ cj; ⟦s84⟧
+  *exponent*; ⟦s91⟧ *injustitia … privat*; 0051 row 2 cj ×2.
+- **Owed to stint 17:** p271 below the 531B table (531C–D, 532C–D: chunk 0052 onward), with its foot strip (read here: no notes) to be
+  recorded in its own full read.
