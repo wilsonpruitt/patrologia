@@ -345,6 +345,9 @@ is B is A"; *tu* "thou". First column = 7771's unless marked 7770.
   Stint 21 (0063–0066): **no *animus* and no *mens* site** (grep: zero). *anima* ×5, 571D–572A 0065 ⟦p2⟧⟦s19⟧–⟦s21⟧ (*putasne anima
   ignis est … ut sit anima … aquam esse animam vel terram … neque aquam animam esse … Quae res est ergo anima?*): "the soul" (the
   question about the soul's substance), kept apart. *animal*, *animata* ("animate") are not this term.
+  Stint 22 (0067–0070): **no *animus* and no *anima* site** (grep: zero; *inanimatum* 579B "inanimate", *animal* "animal" only).
+  One *mens*: 582D 0070 ⟦s38⟧ *et Analyticorum mentem nobis apertissima luce vulgabit* "and it will publish to us the mind of the
+  *Analytics* in a most open light" (the intention of a book, as 540C *Aristotelis animum* and 0015 ⟦s69⟧ *Aristotelis mentem*).
 - **Lemma differences from 7771's printing of the same lemma:** 398D *Primum oportet constituere quid sit nomen, et quid **sit**
   verbum, postea quid negatio* (7770) vs 7771 (296C) *… et quid verbum, postea quid **est** negatio*. Each translated as printed.
   405A (0004) *Sunt ergo ea quae sunt in voce earum quae sunt in anima passionum notae, et ea quae scribuntur eorum quae sunt in
@@ -855,6 +858,44 @@ is B is A"; *tu* "thou". First column = 7771's unless marked 7770.
   now say"); *non est idem **album et musicum***; *Accidentia enim utraque eidem* (no *sunt*); *in **altero***; *vel bipes, sunt enim
   in homine **bipes et animal***; 7771 sets 0023 as two lemmata with a commentary between, and its sentence breaks fall
   elsewhere. Crux only (all construe). (Boethius's quotations of this lemma fall in 0067, stint 22's.)
+  **Stint 22 (0067–0070; every lemma read at the plate pp. 293–295; 7771 = its 0024 ⟦p2⟧, ⟦p4⟧, ⟦p6⟧ and 0025 ⟦p1⟧):**
+  **Boethius's quotations of the 575A–B lemma inside 0067 (roman):** ⟦s7⟧ *Quoniam **igitur** si quis, inquit, dicat **omnino
+  quomodolibet** complexiones fieri, … plurima inconvenientia **dicere contingit*** (lemma *Quoniam ergo si quis simpliciter dicat …
+  contingit dicere*): "altogether in any way whatever" for the lemma's "simply", rendered as printed; ⟦s9⟧ *Quemadmodum ponendum
+  **est** nunc dicimus* (lemma *Quemadmodum **autem** ponendum **sit***); ⟦s27⟧ *Amplius nec quaecunque insunt in alio* = lemma.
+  ⟦s10⟧–⟦s11⟧ are paraphrase (*Eorum igitur quaecunque secundum accidens dicuntur … ut homo et albus est, et musicus*).
+  **576D–577A (0068 ⟦p1⟧, ONE italic indented paragraph, two sentences)** *Verum **autem est** dicere de aliquo et simpliciter, ut
+  quemdam hominem hominem, aut quemdam album hominem, hominem album. Non autem semper, sed quando in adjecto aliquid quidem oppositorum
+  inest**,** Quod* (first printing; TEI stop, P178) *consequitur contradictio, non verum, sed falsum est, ut hominem mortuum, hominem
+  dicere, quando autem non **inest**, verum est.* vs 7771 (0024 ⟦p2⟧ and ⟦p4⟧⟦s1⟧–⟦s2⟧, two lemmata with commentary between) *Verum
+  **est autem** dicere …, aut quemdam album hominem hominem album.* / *Non autem semper, sed quando … oppositorum inest quod consequitur
+  contradictio, non verum, sed falsum est, ut hominem mortuum, hominem dicere. **Quando autem non est**, verum est.* 7770: *autem est*
+  order; a comma after *album hominem*; the two in one paragraph; *quando autem non inest* (*inest* for *est*) run on in the same
+  sentence (English "but when it is not in, it is true"). Boethius's restatements inside 0068: ⟦s7⟧ *Verum est autem dicere de aliquo
+  compositum conjunctum quod aliquid, ut de aliquo homine hominem, aut de aliquo albo album* and ⟦s23⟧ *Verum est autem aliquid dicere
+  de aliquo composite et connexe, et rursus simpliciter, ut quemdam hominem aut quemdam album hominem, an certe non semper, sed tunc
+  quando in adjecto … inest aliquid oppositorum talium quaecunque consequitur contradictio* (7771's order *est autem*; the relative
+  run on, which is the witness for P178). Each rendered as printed.
+  **578B (0068 ⟦p3⟧, ONE italic indented paragraph, two sentences)** *Vel etiam**,** quando inest, semper non verum est**,** quando vero
+  non inest, non semper verum est, ut Homerus est aliquid, ut poeta, ergo etiam est, an non**. Secundum** accidens enim praedicatur esse
+  de Homero, quoniam est poeta, sed non secundum se praedicatur de Homero, quoniam est.* vs 7771 (0024 ⟦p4⟧⟦s3⟧) *Vel etiam quando
+  inest, … non verum est**;** quando vero … an non**; secundum** … de Homero quoniam est poeta, … de Homero quoniam est.* Punctuation
+  only; English 7771's words ("it is always not true").
+  **579A (0069 ⟦p1⟧, ONE italic indented paragraph, two sentences)** *Quare in quibuscunque praedicatis contrarietas non inest, si
+  **diffinitiones** pro nominibus dicantur, et secundum se **praedicatur**, et non secundum accidens**, in his aliquid et** simpliciter
+  verum erit dicere. Quod autem non est, quoniam opinabile est, non est verum dicere esse aliquid**; opinatio** enim ejus est, non
+  quoniam est, sed quoniam non est.* vs 7771 (0024 ⟦p6⟧, three sentences) *si **definitiones** …, et secundum se **praedicantur**, et
+  non secundum accidens **in his aliquid, et** simpliciter verum erit dicere.* / *… esse aliquid.* / *Opinatio enim …* 7770: the
+  singular *praedicatur* ("it is predicated"); the comma before *in his aliquid*, so that *in his aliquid* goes with the main clause
+  (English "in these it will be true to say something also simply", where 7771's English has "and not something in these according
+  to accident, it will also be true to say simply"); *opinatio enim* in the same sentence. Boethius's paraphrase 579A–C ⟦p2⟧⟦s1⟧,
+  ⟦s5⟧–⟦s6⟧, ⟦s8⟧ is his own (*inquit* at ⟦s8⟧ only: *si verum est praedicare, inquit, de eo quod non est, quoniam opinabile est*).
+  **580A (0069 ⟦p3⟧, under the head *DE ENUNTIATIONIBUS MODORUM POSSIBILIS, CONTINGENTIS, IMPOSSIBILIS, ET NECESSARII.*, ONE italic
+  indented paragraph, one sentence)** *… de impossibili et necessario**, habent** enim aliquas dubitationes.* vs 7771 (0025 ⟦p1⟧) *…
+  necessario**. Habent** enim …* (two sentences). Words identical. The HEAD: 7770 prints *MODORUM POSSIBILIS* with no comma (ours
+  p295, = TEI); 7771's head has *MODORUM, POSSIBILIS*. English "ON ENUNCIATIONS OF THE MODES OF THE POSSIBLE, OF THE CONTINGENT, OF
+  THE IMPOSSIBLE, AND OF THE NECESSARY." (the genitives depending on *modorum*; 7771's English "OF MODES, OF THE POSSIBLE, …").
+  (0070 has no lemma; its only quotation is 582D ⟦s39⟧ the title *de Interpretatione*.)
 
 ## §1. CONVENTIONS
 
@@ -1175,6 +1216,18 @@ is B is A"; *tu* "thou". First column = 7771's unless marked 7770.
 - **P177** (stint 20) 564B (0061 ⟦p16⟧⟦s1⟧) *convenientissimam consequentiam [0564B] consensumque mostrabunt* → *monstrabunt*: the
   plate prints *monstrabunt* (ours p287 at 600 dpi, the *n* clear; w2 p283 *monstrabunt*). A digitization fault, the P106
   *monstawbo* class. English "will show".
+- **P178** (stint 22) 576D–577A (0068 ⟦p1⟧⟦s2⟧, the lemma) *oppositorum inest. [0577A] Quod consequitur contradictio* →
+  *inest, [0577A] Quod*: the first printing sets a CLEAR comma after *inest* at the foot of col. 576 (ours p293 at 600 dpi; w3 p294
+  the same), and p294 (ours) / p295 (w3) open col. 577 with capital *Quod*; w2 p289 is clipped at the mark (its p290 opens *Quod*,
+  capital, indented). The TEI's stop has no first-printing plate behind it. The comma CONSTRUES, and better than the stop: *quod* is the
+  relative of *aliquid oppositorum* ("something of the opposites which a contradiction follows"), as 7771's lemma prints it (0024
+  ⟦p4⟧ *inest quod consequitur*) and as Boethius restates it (0068 ⟦s23⟧ *inest aliquid oppositorum talium quaecunque consequitur
+  contradictio*). Base text = the first printing where legible and construing (C12/C13 ruling), so the patch moves the TEI to the
+  comma, keeping the printed capital. Both sit inside ⟦s2⟧ already (mark-sentences did not split there): no re-stamp. English per
+  the comma ("is in, [0577A] which a contradiction follows, it is not true", 7771's English). ⚑ **Question for the orchestrator**:
+  this differs from 569D/570A (clear comma + capital, TEI stop kept, ruled) because there the stop was the construing reading and
+  here the comma is; if the 569D ruling is meant to cover every comma + capital, P178 is withdrawn and the English gets a stop ("is in.
+  What a contradiction follows is not true …").
 
 ## Stint 1 (chunks 0000–0002; 393A–398D; 2,298 Latin words)
 
@@ -3667,3 +3720,50 @@ none, any layer, pp. 288–292** (checked zero; p293's foot strip goes with the 
   ⟦s3⟧ comma; ⟦p2⟧⟦s2⟧ *re tenent*; ⟦s15⟧ *animal bipes*; the Latin-order iterations ⟦s22⟧–⟦s27⟧.
 - **Owed to stint 22:** p293 below 575B (575B *Quae superius comprehendit* on, 575C–D, col. 576, chunk 0067) and p293's foot strip;
   the p293 entry here covers 575A–B only.
+
+## Stint 22 (chunks 0067–0070; 575B–584C; 4,153 Latin words)
+
+Plates read in full, every word collated and every foot strip read across the full width: ours p293 (575B on; stint 21 read 575A–B) through p297 to 584C *hoc modo:*. Second witnesses opened at every site in question: w3 (first printing) p294–p298 and w2 (second printing) p289–p293. At 600 dpi: 576B *aliquid ;*, 576D lemma *inest,*, 582B *positam*, 582C *ponatur non,*, 584A *possibilium ;*. **No foot-of-page note on any page, 293–297, on any layer.** Record: `data/briefs/7770-PLATE-READS-V.json`.
+
+- **Head (0069, 580A):** *DE ENUNTIATIONIBUS MODORUM POSSIBILIS, CONTINGENTIS, IMPOSSIBILIS, ET NECESSARII.* is printed in centred small capitals at the top of col. 580 (ours p295), exactly where the TEI sets it. Under the STANDING HEADS ruling it is translated: "## ON ENUNCIATIONS OF THE MODES OF THE POSSIBLE, OF THE CONTINGENT, OF THE IMPOSSIBLE, AND OF THE NECESSARY." The blank-line structure is the Latin's. There is no comma after MODORUM on the plate (7771's head has one), so the genitives are rendered as depending on *modorum*. No patch.
+- **`[cj:]` 582B (0070 ⟦s32⟧)** *Atque ideo non a negatione perempta est res, quippe quam negatio **positam** invenit, sed tantum modum*. All three copies print *positam* (ours, w3 p297, w2 p292). As printed, the negation "found [the thing] posited". That contradicts ⟦s31⟧ (*nec in affirmatione quidem posita est res*), which is the reason given for the thing NOT being destroyed: a negation can destroy only what was posited. This is a dropped negative that the argument requires, and the class is polarity by effect. Form: `[cj: *positam*; read *non positam*, "not posited"]`. The English keeps the printed sense ("since the negation found it posited"). No patch (a `[cj:]` is not a TEI correction).
+- **`[cj:]` 582C (0070 ⟦s36⟧)** *Sin vero ad modum ponatur non, praedicatum a subjecto dividitur.* This prints identically on ours (600 dpi), w3 p297 and w2 p292. As printed it says that when "not" is put at the mode, the predicate IS divided from the subject, which is the very thing ⟦s34⟧ says of the negative put at the VERB (*praedicatum a subjecto disjungitur*). ⟦s37⟧ goes straight on with *Sed a praedicatione potius disjungitur modus … non ambulationem a Socrate propositio ista disjungit*. The argument needs "the predicate is NOT divided". The fault is a comma shift: *ponatur, non praedicatum* reads the *non* as negating *dividitur*, while the printed comma makes *non* the particle being placed. This is polarity by effect, on the C12 1141D comma-reversal precedent. Form: `[cj: *ponatur non, praedicatum*; read *ponatur, non praedicatum*, "is posited, the predicate is not"]`, placed after "But if 'not' is posited at the mode,". The English keeps the printed sense. ⚑ The printed form also construes as naming the particle (*ponatur non* "'not' is placed"), and the English gives that reading ("not" in quotation marks). The conjecture moves the comma only.
+- **P178 (pending, §2):** 576D–577A, 0068 ⟦p1⟧⟦s2⟧, the lemma: *inest. [0577A] Quod* → first printing *inest, [0577A] Quod*. The English follows the comma: "is in, [0577A] which a contradiction follows, it is not true". ⚑ Question for the orchestrator against the 569D ruling; see §2.
+- **Cruces (no marker):**
+  - 581D (0070 ⟦s23⟧) *sed quod eum **scit** ambulare possibile*: *scit* on ours, w3 and w2 alike. It construes ("but that he knows it possible for him to walk"); *sit* would be easier ("but that it be possible for him to walk"). This is a merely odd reading that construes, so it is rendered as printed: "but that he knows that it is possible for him to walk".
+  - 581D (⟦s24⟧) *ut supra dictum est*: ours is blotted, w3 p297 reads *ut*, w2 p292 reads *et supra*. This is a press variant between printings, and the TEI *ut* = the first printing.
+  - 581C (⟦s21⟧–⟦s22⟧): ⟦s21⟧ opens *In his autem quae cum modo sunt, modum neget* and then gives the simple example *Socrates ambulat … rem ipsam … neget*. ⟦s22⟧ repeats *In his autem quae cum modo sunt*. The first clause reads as if it belonged after the simple example; the text construes as printed, so it is rendered as printed (plate = TEI).
+  - 582C (⟦s38⟧) *quid **in esse** diffinire*: printed as two words. Compare ⟦s46⟧ *inesse tantum significantia*. Rendered "what to be in".
+  - 584A (⟦s67⟧) *possibilem autem esse non consequitur esse*: plate *possibilem* (the accusative where *possibile* is expected). Odd, but it construes. Rendered "but to be does not follow the possible to be".
+  - 584B (⟦s72⟧) *ut nunc sol moveatur, [0584B] hoc etiam possibile est cum dico, possibile est nunc me sumere codicem, non necesse est*: there is no stop after the first *est* on any copy (= TEI). The English uses a comma and does not supply a stop.
+  - 0067 ⟦s5⟧ *Socrates albus musicus est*, where the surrounding argument has the order *musicus albus* (⟦s4⟧, ⟦s6⟧): the word order is as printed (plate = TEI), and so is the English.
+  - 0067 ⟦s6⟧ *neque tunc cum vere praedicabatur …, neque tunc fuit vera*: an emphatic resumptive *neque … neque* agreeing with the argument. Rendered "not even then … not even then was it".
+  - 0067 ⟦s13⟧ *Nec si … et hoc verum sit, non tamen necesse est*: an emphatic negative that agrees with the argument (461A–B class). Rendered "Not even if … yet it is not necessary".
+  - 0068 ⟦s9⟧ *ut ea quae dicit cadaver, hominem mortuum vere dicit*: the construction is odd and is rendered literally ("as, of that which he calls a corpse, he truly says a dead man").
+  - 0068 ⟦s18⟧–⟦s19⟧: an anacoluthon split by a printed stop (plate = TEI). Rendered as two sentences, with the stop kept.
+- **Worn marks and stray marks (worn-mark rule; TEI kept):** 575D and 576B *accideus* (worn n); 576B *aliquid ; quanquam* (comma plus a stray dot; w3 p294 a clean comma = TEI); 577A *nor ·erum* (= *non verum*) and *homo· mortuus*; 578C *aliqua˙*; 579D *dubitatum e t* (= *est*); 580D *a'bus*; 584A *possibilium ; unum* (comma plus a stray dot; w3 p298 a comma = TEI).
+- **Lemma differences:** logged in §0 under "Stint 22". The 576D–577A lemma joins 7771's ⟦p2⟧ and ⟦p4⟧⟦s1⟧–⟦s2⟧ in a single paragraph. The 579A lemma has *praedicatur* (singular) and a comma before *in his aliquid*. The 580A lemma is one sentence, and its head has no comma after MODORUM.
+- **Terms:**
+  - *colligit* 579A (0069 ⟦s1⟧) *Ea quae supra dixit una ratione colligit*: here it means summing up, not inferring, and is rendered "gathers together in one account". It is logged against the "to infer" ruling as a non-inferential site.
+  - *veraciter* "truthfully" at 0067 ⟦s1⟧ and 0068 ⟦s9⟧; *vere* "truly" throughout.
+  - *subruitur* "is undermined" (⟦s24⟧, ⟦s25⟧); *perimit/perimat/perempta* "destroy(s)/destroyed"; *auferunt* "take away"; *tulisse* "to have done away with" (*tollere*); *tollit* "does away with" (⟦s30⟧); *disjungit/disjungitur* "disjoin(s)/is disjoined"; *dividitur* "is divided"; *subtractum* "subtracted".
+  - *modus*: "mode" for the modal sense throughout 0070. "Manner" at 0069 ⟦s18⟧ (*an idem modus esset propositionum*) and in *quemadmodum* "how". Elsewhere *hoc modo* "in this mode", *duplici modo* "in a twofold mode", and *contradictionis modo* "in the mode of contradiction", kept literal with the house usage.
+  - *circenses* "circus games"; *privatio* "privation"; *incontingens* "incontingent" (quoted as a word); *opinabile/scibile* "opinable/knowable"; *opinatio* "opining".
+  - The verb *est* named as a word is rendered "is" in quotation marks (0068 ⟦p4⟧, 0069 ⟦s5⟧, ⟦s8⟧, ⟦s9⟧). The particle *non* named as a word is rendered "not" in quotation marks (0070 ⟦s36⟧).
+  - *Analyticorum* "the *Analytics*" (italic title); *de Interpretatione* "*On Interpretation*".
+  - No new glossary row.
+- **Running lists:**
+  - *placitum*: none.
+  - *animus*: none. *anima*: none.
+  - *mens*: one, 582D (0070 ⟦s38⟧) *Analyticorum mentem* "the mind of the *Analytics*" (also logged in §0).
+  - *non omnino*: no collocation. *omnino* sites: 0067 ⟦s7⟧ *dicat omnino quomodolibet* "altogether in any way whatever"; 0070 ⟦s9⟧ *Omnino enim lapis homo non est* "For a stone is not a man at all"; ⟦s27⟧ *nullus omnino actus* "no act at all"; ⟦s54⟧ *omnino nec sic aliquid* "not even so … anything at all"; ⟦s62⟧ *non esset omnino* "it would not be at all".
+  - Greek: none.
+- **Anchors:** all 34 + 54 + 29 + 101 marker and anchor tokens in 0067–0070 (⟦p⟧, ⟦s⟧, [col] and head) are identical in sequence to the Latin; this was checked by script. [0578C] stands at the head of ⟦p4⟧⟦s1⟧ as in the Latin.
+- **Negations:** every *non/nec/neque/nihil/nullus/minime/nunquam/nusquam* was read against the argument and counted per sentence by script against the English. The counts agree everywhere except: 0070 ⟦s32⟧ and ⟦s36⟧ (the extra "not" is inside the `[cj:]` bracket), and ⟦s56⟧ (*ne non sint* rendered "lest they not be"; the *ne* is counted by the script but carries no separate English "not"). Sites read closely:
+  - 0067 ⟦s1⟧ *non posse unam praedicationem fieri veram*; ⟦s6⟧; ⟦s13⟧; ⟦s16⟧ *ut non possit … nec … faciant*; ⟦s18⟧ *neque … nec … non sunt enim*; ⟦s22⟧ *neque hac differentia*.
+  - 0068 ⟦s9⟧ *ut in se non habeant contradictionem*; ⟦s11⟧–⟦s12⟧ *non animal*; ⟦s19⟧ *non potest separari*; ⟦s23⟧ *an certe non semper*; ⟦p3⟧ *semper non verum … non semper verum* (the order kept: "always not true" / "not always true"); ⟦p4⟧⟦s2⟧ the same pair restated.
+  - 0069 ⟦s5⟧ *non praedicabuntur simpliciter vere*; ⟦s12⟧ *non opinabile … non quia per se est*; ⟦s15⟧.
+  - 0070 ⟦s7⟧–⟦s11⟧ *homo non albus est* against *homo albus non est* (the position of *non* kept in each example); ⟦s14⟧; ⟦s16⟧–⟦s17⟧ *posse non ambulare*; ⟦s18⟧ *Socrates velociter non ambulat* against *Socrates non velociter ambulat*; ⟦s19⟧ *non est negatio*; ⟦s23⟧ *in quibus non fieri quidem aliquid dicitur, et actus ipsius non additur modus*; ⟦s25⟧ *non perimant*; ⟦s28⟧ *non permanet … nec tunc … non est*; ⟦s32⟧ (cj); ⟦s36⟧ (cj); ⟦s37⟧ *non ambulationem … sed velocitatem*; ⟦s42⟧ *contingens vero minime*; ⟦s44⟧–⟦s45⟧ *nulla vero privatio … nullus dixerit*; ⟦s53⟧–⟦s56⟧; ⟦s59⟧ *nunquam esse non possit* "can never not be"; ⟦s62⟧–⟦s64⟧; ⟦s65⟧ *neque esse neque possibile esse necessitas ulla consequitur*; ⟦s67⟧–⟦s68⟧; ⟦s70⟧–⟦s71⟧; ⟦s76⟧–⟦s81⟧.
+- **New markers:** two `[cj:]` (582B *positam*, 582C *ponatur non, praedicatum*). No `[sic:]`, no `[d:]`. One pending patch (P178).
+- **For the blind read:** 0070 ⟦s32⟧ and ⟦s36⟧ cj; 0068 ⟦p1⟧⟦s2⟧ (the P178 comma) and ⟦p3⟧ *semper non verum*; 0069 ⟦p1⟧ *in his aliquid* placement; 0070 ⟦s21⟧–⟦s22⟧ order; ⟦s23⟧ *scit*; ⟦s67⟧ *possibilem*; ⟦s72⟧ no stop; ⟦s79⟧–⟦s81⟧ (the consequences of the negatives).
+- **Owed to stint 23:** p297 below 584C: the table (*Possibile esse. | Non possibile esse.* …, 584C–D) and *Repetendum igitur …*, chunk 0071, with p297's lower right column. The p297 entry here runs to 584C only; p297's foot strip has been read (no notes).

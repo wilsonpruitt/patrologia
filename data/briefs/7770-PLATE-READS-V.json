@@ -1,0 +1,61 @@
+{
+ "_note": "Stint-scoped plate-read record, C14 stint 22 for 7770, 2026-12-22. MERGE INTO data/plate-reads.json under works.7770 (stint 23 writes its own file). Collated word by word at 300 dpi (column strips), 600 dpi at 576B 'aliquid ;', 576D lemma 'inest,', 582B 'positam', 582C 'ponatur non,', 584A 'possibilium ;'; w3 (first printing) and w2 (second printing) opened at every site in question; every foot strip read full width. p293's 575A-B lemma was collated by stint 21 (7770-PLATE-READS-U.json). p297 below 584C (the table and 584C-D) is owed to stint 23.",
+ "7770": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf (first printing); PDF page = (column + 11)/2",
+  "second_witness": "raw/scans/pl064-w3/pl64-w3.pdf (first printing), (column + 13)/2 here (p294-p298 rendered; p294, p295, p297, p298 opened at sites); raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing, reset), (column + 3)/2 here (p289-p293 rendered; p289, p290, p292 opened at sites)",
+  "reads": [
+   {
+    "page": "p293",
+    "from": "0575B",
+    "to": "0576D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "575 / 576",
+    "found": "575B 'Quae superius comprehendit' through 576D 'oppositorum inest,' = TEI; 575D 'accideus' worn n (TEI accidens); 576B 'aliquid ; quanquam' a comma with a stray dot (w3 p294 comma = TEI, crux); 576D lemma ends 'inest,' with a CLEAR comma at 600 dpi (w3 p294 the same; w2 p289 clipped at the mark) and p294 opens with capital 'Quod': P178 (pending, comma); foot strip read full width: no notes"
+   },
+   {
+    "page": "p294",
+    "from": "0577A",
+    "to": "0578D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "577 / 578",
+    "found": "both columns = TEI; 577A lemma 'Quod consequitur contradictio, nor ·erum' worn n/v (TEI non verum); 577A 'homo· mortuus' stray raised mark; 578C 'aliqua˙ contradictio' stray raised mark (no note); 578B lemma 'Vel etiam' italic indented = TEI; foot strip: no notes"
+   },
+   {
+    "page": "p295",
+    "from": "0579A",
+    "to": "0580D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "579 / 580",
+    "found": "both columns = TEI; 579A lemma 'Quare in quibuscunque' italic = TEI ('diffinitiones', 'praedicatur' singular); 579D 'dubitatum e t' worn s (TEI est); head DE ENUNTIATIONIBUS MODORUM POSSIBILIS, CONTINGENTIS, IMPOSSIBILIS, ET NECESSARII. centred small capitals at the top of col. 580, where the TEI sets it (no comma after MODORUM; NECESSARII worn); 580A lemma 'His vero determinatis' italic indented = TEI; 580D 'a'bus' worn l; foot strip: no notes"
+   },
+   {
+    "page": "p296",
+    "from": "0581A",
+    "to": "0582D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "581 / [right corner blotted, 582 by sequence; w3 p297 also blotted]",
+    "found": "both columns = TEI; 581D 'eum scit ambulare possibile' (ours, w3 p297, w2 p292 alike: crux); 581D 'ut supra dictum est' (ours blotted, w3 p297 'ut'; w2 p292 'et': press variant, crux); 582B 'quippe quam negatio positam invenit' (all three copies: polarity [cj:]); 582C 'Sin vero ad modum ponatur non, praedicatum' (all three copies: polarity [cj:]); 582C 'quid in esse' two words (crux); foot strip: no notes"
+   },
+   {
+    "page": "p297",
+    "from": "0583A",
+    "to": "0584C",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "583 / 584",
+    "found": "left column and right column to 584C 'Disponantur enim in ordinem omnes hoc modo:' = TEI; 584A 'possibilem autem esse' (crux); 584A 'possibilium ; unum' comma with a stray dot (w3 p298 comma = TEI); 584B 'moveatur, hoc etiam possibile est cum dico' no mark after 'est' (= TEI, crux); foot strip read (no notes); the 584C table (Possibile esse. | Non possibile esse. ...) and 584C-D below it are owed to stint 23"
+   }
+  ]
+ }
+}
