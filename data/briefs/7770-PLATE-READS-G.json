@@ -1,0 +1,81 @@
+{
+ "_note": "Stint-scoped plate-read record, C14 stint 7 for 7770, 2026-12-22. MERGE INTO data/plate-reads.json under works.7770 (stint 8 writes data/briefs/7770-PLATE-READS-H.json). Collated word by word at 300 dpi (crops at 216-300 dpi; zooms at 300 dpi at 444D, 445A, 449B), w2 at 443C and 444D, every foot strip read (no notes, any layer). p225 = col. 440D from the lemma 'Est autem oratio omnis quidem significativa' (chunk 0016) to the foot (the lines above were collated by stint 6). p231 = col. 451 from the head to 451D 'quae verum falsumve designat.' (end of chunk 0019); the 451D lemma 'Harum autem, haec simplex' (chunk 0020) to the foot and col. 452 whole are owed to stint 8 (foot strip of p231 viewed: no notes).",
+ "7770": {
+  "series": "pl",
+  "volume": 64,
+  "scan": "raw/scans/pl064/pl064.pdf (first printing); PDF page = (column + 11)/2",
+  "second_witness": "raw/scans/pl064-w2/patrologiaecurs12unkngoog.pdf (second printing), (column + 5)/2 here (p224)",
+  "reads": [
+   {
+    "page": "p225",
+    "from": "0440D",
+    "to": "0440D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "439 / 440",
+    "found": "440D lemma 'Est autem oratio omnis quidem significativa non sicut instrumentum, sed (quemadmodum dictum est) secundum placitum.' (italic, indented) and the comment to the foot 'supellectilem quamdam' collated = TEI; no foot notes"
+   },
+   {
+    "page": "p226",
+    "from": "0441A",
+    "to": "0442D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "441 / 442",
+    "found": "collated word by word = TEI; lemmata 441D 'Enuntiativa vero non omnis' and 442C 'Est autem una prima oratio' (italic, indented) = TEI; 442A Virgil 'O qui rex hominumque deumque' printed 'rex' (crux only); no foot notes"
+   },
+   {
+    "page": "p227",
+    "from": "0443A",
+    "to": "0444D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "443 / 444",
+    "found": "collated word by word = TEI; 443C 'nam oportere omnia ... a genere communi secernere' printed without a negative here and in w2 p224: polarity cj; 444D 'videtur ; Diffinitio' heavy-inked mark, w2 colon: TEI colon kept, crux only; no foot notes"
+   },
+   {
+    "page": "p228",
+    "from": "0445A",
+    "to": "0446D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "445 / 446",
+    "found": "collated word by word = TEI except 445A plate 'veritas' (TEI 'veritis', digitization: P97); Greek 445D Μετὰ τὰ φυσικὰ = TEI; no foot notes"
+   },
+   {
+    "page": "p229",
+    "from": "0447A",
+    "to": "0448D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "447 / 448",
+    "found": "collated word by word = TEI; Greek 447B κατηγορικαί = TEI; lemma 447C 'Est autem una oratio enuntiativa, vel quae unum significat' (italic, indented) = TEI; 448A 'multiplex .oratio' a speck; no foot notes"
+   },
+   {
+    "page": "p230",
+    "from": "0449A",
+    "to": "0450D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "449 / 450",
+    "found": "collated word by word = TEI except 449B plate 'philosophum' (TEI 'philisophum', digitization: P98); Greek 450C κατηγορικήν = TEI; 450D col. foot 'quod jam supra dictum est' no stop (= TEI, runs on to 451A 'Cur autem'); no foot notes"
+   },
+   {
+    "page": "p231",
+    "from": "0451A",
+    "to": "0451D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "451 / 452",
+    "found": "col. 451 from the head to 451D 'Enuntiare autem est orationem dicere quae verum falsumve designat.' collated = TEI ('Erunt enim aliae' printed so: crux only); the 451D lemma 'Harum autem' and col. 452 owed to stint 8; no foot notes"
+   }
+  ]
+ }
+}
