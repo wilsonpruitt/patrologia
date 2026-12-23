@@ -135,6 +135,25 @@ trite / paranete / nete diezeugmenon, trite / paranete / nete hyperboleon*, with
 | *acuties* | acuteness | 1255B | beside *acumen*, the same word in English |
 | *Architas; Ptolemaeus; Philolaus* | Archytas; Ptolemy; Philolaus | 1236C; 1174D; 1229D | |
 
+### Added by stint 2 (0000–0002)
+| Latin | English | first | note |
+|---|---|---|---|
+| *pudens, pudenter; pudicus; modestus; inverecundus* | shamefast, shamefastly; chaste; modest; shameless | 1169A, 1170C | *pudens ac modesta musica* stands three times: two words. *lascivus* "wanton", *mollis* "soft", *asper* "rough", *durus* "hard" |
+| *multiplex, multiplicior (musica)* | manifold, more manifold | 1169D, 1170A | of Timotheus's music only; the kind of inequality is "multiple" |
+| *permuto, permutatio; mutatio, muto* | alter, alteration; change | 1168D, 1169A | of manners and of music; D2's "permute" is for terms and rows |
+| *incitatus, incito, incitatio* | roused, rouse, rousing | 1168D, 1170B, 1172A | §0's *incitatus* taken for the verb too: 1170B *sono incitatum*, 1173C *motibus incitantur*, 1172A *aequali incitatione* of the heavens |
+| *ferio; pello; percutio* | smite; strike; strike upon | 1167D, 1173A–B | §0 has *pello* "strike"; the three meet at 1173B |
+| *velox, velocitas; celer, celeritas; tardus; frequens* | swift, swiftness; quick, quickness; slow; frequent | 1171D, 1173A | against each other in I.3. *frequens* is kept from *spissus* "close-set" |
+| *raritas; tenuitas* | thin-setness; thinness | 1173A; 1172B | |
+| *solutus; laxior* | loosed; looser | 1173B | |
+| *virgula, virga (coloris)* | little stroke, stroke | 1173B–C | D2's *virgula*. *virga aerea* (1172D) is a "bronze rod"; the signs of IV.3 keep "little rod" |
+| *astringo* (of wrath and desire) | bind fast | 1171B | D2's row for the mind (1110B); 1168C, against *remitti*, "tighten". S24 |
+| *carmen (tubarum)* | strain | 1171B | kept from *cantilena* "song" |
+| *studium* | pursuit | 1168C, 1170D | |
+| *similitudo, dissimilitudo; convenientia, convenienter* | similarity, dissimilarity; agreement, agreeably | 1168C–D | D2 |
+| *distans; discordo* | distant; be discordant | 1173D | |
+| *momenta (inaequalitatis)* | moments | 1173D | |
+
 ## §1. CONVENTIONS
 
 1. **Base: the 208 printing** (`raw/scans/pl063-w2/patrologiaecurs208unkngoog.pdf`; the 204 copy is the same printing), as in D2. Evidence that our TEI transcribes it: it repeats that printing's words against `pl063.pdf`
@@ -591,3 +610,72 @@ The last is the only difference of a letter that makes a different form. The tex
 - 1295C: *hujus igitur erit*. **1296C *32 vero quod reliquum est*** (both): **30**, note *g*, and the *12, 18, 30* two lines above: `[cj:]`. 1296D–1297 *Nos totum negotium in tetrachordi hyperboleon ita*.
 - **1298B *id est 1762*** (both): **1792**, given at 1298A: `[cj:]`. **1298B *243 ad 257*** (both): **256**, given at 1298A: `[cj:]`. 1300A *24 unitatibus … quorum unitas 24 est*. The other numbers of cols. 1289–1300 were worked and hold.
 - *Ad lectorem* (1295B) and *Glareanus ad lectorem* (1296D–1297) are whole and in place in our TEI, read against both printings.
+
+## Stint 2 (chunks 0000–0002, Glareanus's line and I.1–I.4, 1167C–1174C)
+
+Pages 587–590 (to the end of I.4 on p. 590) collated on the 208 copy word by word, and read through in pl063 (pp. 589–592), every number-word in both. **No marker fired but the granted `[ed:]` of the Spartan decree. No pending patch:** our TEI has
+the words of the base throughout. The 23 notes and their keys were read again at the plate: all in place, none missing. No figure in the range.
+
+**Printing variants (pl063 only; the base stands).** 1167C head *Musica* · 1167D *a mathematica*, *modi sunt* (base *sint*) · 1168D *ac frangitur* · 1170B *sape*, *Phygii*, *Pytghagoras* · 1170C *Methymnaeus, Ismenias, cuncta abstersisse* · 1171A *Democriti vicibus* · **1172A *quaedam harmonica conjungeret*** ·
+1173A *Et sit tardus* · 1174B *suut*. Commas and stops lost or changed: 1167C *direxerit, Adest*, 1169C *arbitratur musicam*, 1172B *modus ne*, 1172D *potest. nisi*, 1173A *necesse, est*, 1174A *quadruplum. atque*, 1174B *sesquialiter. ut*, 1174C *conscripsimus. diligentius*.
+
+**The numbers of I.4, all worked.** 3 to 2: 2 + 1, the half. 4 to 3: 3 + 1, the third. 5 to 3: 3 + 2 thirds. 7 to 4: 4 + 3 fourths. 5 to 2: twice 2, + 1, the half. 7 to 3: twice 3, + 1, the third. 7 to 2: three times 2, + 1, the half. 8 to 3: twice 3, + 2 thirds. 11 to 3: three times 3, + 2 thirds.
+All right in both printings; the last two are named from the lesser term (S38).
+
+### Chunk 0001
+- **S1 · ⟦p2⟧⟦s4⟧** *quem conveniens investigatio veritatis contemplatione direxerit*: *veritatis* taken with *contemplatione*. It could go with *investigatio* (as ⟦s8⟧ *investigationem veritatis*).
+- **S2 · ⟦s7⟧, ⟦s8⟧, ⟦s12⟧** Glareanus's *a–d, f–i* change nothing in the sense. **⟦s9⟧** note *e* *Humanitatis*: "so proper to humanity" either way.
+- **S3 · ⟦s16⟧ *cito emollitur, at frangitur*.** "is quickly softened, but is broken": so the base. *ac* (pl063) is what one expects. It construes, so the base stands.
+- **S4 · ⟦s23⟧** *cavendum … ne*: "lest". **⟦s26⟧** *Nulla … magis … via, quam auribus*: *auribus* ablative, "by the ears".
+- **S5 · ⟦s25⟧** The infinitives *pati, discedere, retinere* go on from *Negat*: "[he says]" supplied. *mentibus … animos*: both "mind", the tier's ruling.
+- **S6 · ⟦s27⟧** *mentem atque ipsa sunt efficiant*: neuter *ipsa* for the rhythms and modes. Note *b* *Afficiant* ("affect") would leave *conforment* to govern *atque ipsa sunt*.
+- **S7 · ⟦s29⟧–⟦s30⟧** *quae asperiores sunt Getarum*: *gentes* understood. *Quae vero mansuete* (both): an adverb with no verb. *mansuetae* is meant, one letter: sense and crux, no marker.
+- **S8 · ⟦s31⟧** *Quod vero lascivum ac molle est genus humanum, id totum*: *Quod* taken as "because". It could also be "that part of the human kind which is wanton and soft".
+- **S9 · ⟦s32⟧–⟦s34⟧ The play on *modus*:** *modesta musica*, which *amisit gravitatis atque virtutis modum* and went over to *omnes modos*. "Modest … measure … modes": English shows only the first and last. *gravitas* here is of character, and is the word for low sound in I.3: "gravity" for both.
+- **S10 · ⟦s35⟧** *illud est retinendum, quod si … permutaretur, … sentiri, … facere, … delabi*: infinitives after *quod*, the thought reported from Plato. English makes them finite.
+- **S11 · ⟦s36⟧–⟦s37⟧ One sentence.** *magnam esse custodiam reipub. Plato arbitratur, musicam*: the point is that of the abbreviation *reipub.*, not a stop, though our sentence mark stands after it. *Plato arbitratur* has moved into ⟦s36⟧.
+- **S12 · ⟦s38⟧** *Taletas Cretensis Gortinus* (both; note *c* *Gortinius*): name as printed, "of Gortyn" for the adjective. **⟦s39⟧** *in morem* (note *d* *More*): the construction of 1171A *antiquis in morem*.
+- **S13 · ⟦s40⟧** *super eas quas ante repererat unum addidit nervum*: the feminine *eas* looks to *chordas*, the masculine is *nervum*; both are "string(s)" here since the English has only a pronoun. *exegere de laconica*, small letter in both, no object: "[him]".
+- **S14 · ⟦p3⟧ THE SPARTAN DECREE.** Greek verbatim; our English of it in `[ed:]` (granted, RUN.md), from the Greek as printed. The dialect is Laconian: final *-ρ* for *-ς* (Τιμόθεορ, τὰρ ἀκοὰρ, τᾶρ), as Boethius says, long *α* for *η* (ἁμετέραν, τὰν), *-ω* for *-ου* (τῶ), *ἐττὰν, ἐττὸν*
+  = ἐς τὰν, ἐς τὸν, *-σδ-* for *-ζ-* (ἀτιμάσδει). It is not carried through: τῶν νέων, διὰ, χρώματος, συνιστάμενος, παρακλαθεὶς.
+  **Slips and oddities of the print, both printings:** *ἀτιμάσδει, καὶ, τὰν* (the comma after καὶ, P1); *τὰν … κιθαρίζειν*, a feminine article with an infinitive, translated as "playing the cithara"; *παρακλαθεὶς*, taken as παρακληθείς "called to"; *τῶ μυθὼ*, accent; **οὐκ ἔνδεκα**, "not eleven", where
+  *ἔνδικα* "rightly" is wanted: the English has "not rightly" and says in round brackets what the plate has; *τῶρ βασιλέαρ* (pl063 *βασιλέωρ*) and *τῶρ ἐφόρωρ*, accusatives of the subject by their place with *μέμψασθαι*. *χορδᾶν* "chords", as *chorda*. *μοῦσαν* "the Muse": small letter in Greek.
+  *κ. τ. λ.* "And the rest": the text breaks off there, so the penalty is not in our Migne.
+- **S15 · ⟦p4⟧⟦s1⟧** *officeret* takes the dative *puerorum animis*; *praepediret* has no object of its own: "them" is the boys or their minds.
+- **S16 · ⟦p4⟧⟦s4⟧** *spondeo succinente*: ablative absolute, "by a spondee sung in answer". The sentence is a question and has a full stop in both printings: kept.
+- **S17 · ⟦p4⟧⟦s5⟧ Who does what.** The youth (*ille furens*) wants to burn the rival's house, where the harlot is; Pythagoras, watching the stars, learns (*intellexit*) that the youth, roused by the mode, would not listen to his friends, and has the mode changed. "[the youth]" is supplied as the
+  subject of *noluisse*. Note *e* leaves out *ad-*: *monitionibus*, "warnings".
+- **S18 · ⟦p4⟧⟦s6⟧–⟦s7⟧** *aliter quidem, sed hoc modo* as it stands. The words of Cicero have no marks in either printing, and get none. *consedasse* hangs on *dicitur*: Pythagoras quieted them, by the player's gravity. *Sed ut … conferam, ut cum* has no main clause of its own; left so.
+- **S19 · ⟦p4⟧⟦s8⟧–⟦s9⟧** *conquiram. Terpander*: a stop inside the sentence, both. One sentence in English. *Lesbios atque Iones* are the objects, *Terpander atque Arion* the healers. *Methimneus* as printed (pl063 *Methymnaeus*). **⟦s10⟧** *Hismenias* as printed (pl063 *Ismenias*);
+  *Boetiorum* = *Boeotorum*, the people, not our author; *tormenta vexabat*, singular verb with a plural, both.
+- **S20 · ⟦p4⟧⟦s10⟧ Empedocles.** *ejus hospitem*: Empedocles's guest (or host; *hospes* is both); *ejus patrem*: the attacker's father; *ille*: the guest. The attacker is the *adolescens* at the end.
+- **S21 · ⟦p4⟧⟦s11⟧** *philosophiae studiis … innotuit*: "became known to the pursuits"; note *f* *Studiosis*, "to those studious of ancient philosophy", is the easier reading. **⟦s12⟧–⟦s13⟧** *purgabant. Id … scientes*: a participle cut off by a stop, both. One sentence in English.
+- **S22 · ⟦p4⟧⟦s14⟧–⟦s15⟧** *pulsus cordis motibus*: *cordis* taken with *motibus*; "the pulses of the heart … by motions" is as good. Hippocrates visits Democritus, whom his city thinks insane; Democritus teaches Hippocrates: *eum* is Democritus, the subject of *viseret* Hippocrates.
+- **S23 · ⟦p4⟧⟦s25⟧, ⟦p5⟧ Statius.** The plate sets two lines, centred, in italic: a half-line *Cornu grave mugit adunco,* and a whole one. *tibia* is the subject of *mugit*, *cui … suetum* "to which it is customary". The words are kept in the order of the lines. Our Latin has the half-line at the
+  end of the prose sentence before it and the second as a paragraph of its own; so has the English. *hoc versu*: only a verse and a half, the beginning not quoted.
+- **S24 · ⟦p6⟧⟦s1⟧** *non quod eum … afficiat, sed quod … quoquomodo proferant, delectantur*: from one man to many. *quod* goes with *delectantur*, *quoquomodo* with *proferant*; so it construes, and no marker is needed. *proferat* or *proferentes* would be smoother. **⟦s3⟧–⟦s4⟧** *proferri. Non est
+  dubium*: a stop after the *si* clause, both. One sentence in English. *astringere* "bind fast": "tighten the wrath" would say the opposite of what is meant.
+- **S25 · ⟦p6⟧⟦s5⟧–⟦s6⟧** *Quid quod* "What of this, that". *non sponte* "not of his own accord". *Ut ex his … appareat* hangs on the question before it. *ne si velimus quidem carere possimus*: one negation; *carere* "be without". **⟦s7⟧** *intendenda* "strained", §0.
+
+### Chunk 0002
+- **S26 · ⟦p1⟧⟦s3⟧–⟦s4⟧** *prima quidem mundana est … ea quae est mundana*: "the music of the world", §0's phrase, needs the noun. *temporum* "seasons", as ⟦s10⟧ and ⟦s14⟧ show. Head: *in quibus* has only *musicas* to refer to.
+- **S27 · ⟦p1⟧⟦s6⟧ POLARITY.** *non poterit … nullos omnino sonos ciere*: two negatives, both carried: the heavens must sound.
+- **S28 · ⟦p1⟧⟦s7⟧** *aequali incitatione … per dispares inaequalitates*: equal in impulse, unlike in height. As printed, both.
+- **S29 · ⟦p1⟧⟦s9⟧** *nisi quaedam harmonia conjungeret*: *harmonica* in pl063 has no noun. *contrariasque potentias* "potencies".
+- **S30 · ⟦p1⟧⟦s11⟧** *discerpas* "tear apart"; note *d* *Decerpas* "pluck away", which suits *si quid horum* better: take one away and all perish. The base construes.
+- **S31 · ⟦p1⟧⟦s12⟧** *is vocis est modus … acuminis modus*: "measure". *Modus* as mode does not come in here. *tensi* "stretched", *tenuitate* "thinness".
+- **S32 · ⟦p1⟧⟦s17⟧ *gravium leviumque vocum*.** "grave and light": where the pair of the book is *gravis / acutus*, both printings have *levis*, the pair of bodies. Translated so, since it is of body and soul that he speaks.
+- **S33 · ⟦p1⟧⟦s22⟧** *vel his quae ad aquam moventur*: beside *tibiis*, under *spiritu*: the water-organ, which he does not name. *in his quae in concava quaedam virga aerea feriuntur*: *concava quaedam* neuter plural, *virga aerea* ablative (*æ*, bronze, not "of air").
+- **S34 · ⟦p2⟧⟦s1⟧–⟦s5⟧** *praeter* "without" (D2, S27). The chain consonance, sound, pulse and percussion, motion is kept word for word. ⟦s5⟧ *nullum fieri necesse est sonum*: "necessary that no sound", not "no necessity".
+- **S35 · ⟦p2⟧⟦s7⟧–⟦s13⟧** The pairs: *velox / tardus* of continuous motion, *frequens, spissus / rarus* of repeated motion. Slow and thin-set give grave, quick and close-set acute. All as they should be in both printings.
+- **S36 · ⟦p2⟧⟦s14⟧** *solutos ac tardos pulsus effert, rarusque*: *rarus* agrees with *nervus*, where *raros* with *pulsus* is expected. Both printings; it construes: "and is thin-set".
+- **S37 · ⟦p2⟧⟦s17⟧** *diligenter exornet* "adorn"; note *b* *Extornet*, "turn on the lathe", is the better sense for a top. The base is a real word and construes. *puras* "pure": not coloured. *comprehendat* "takes in". **⟦s19⟧** *intendi … laxari*: acuteness is stretched out of gravity, gravity
+  loosened out of acuteness, by adding and drawing off. **⟦s21⟧** *eam*: the plurality or the difference; "it" leaves both.
+- **S38 · ⟦p3⟧⟦s2⟧** *multiplicate transcenditur* (both): an adverb of *multiplicatus*, "in a multiplied way"; *multiplicitate* is expected, as twice in the sentence. **⟦s9⟧** note *c* *Non est* says that *quidem* is not in the copy (as *Est non legitur* on p. 587); it does not deny the similarity.
+  **⟦s13⟧** *sesquialiter* (both): *sesquialter*, a slip of one letter; translated so. **⟦s16⟧** *tres ad octo … tres ad undecim* (both): the lesser term first, where all the others have the greater first. The numbers are right and the names are those of the greater toward the lesser: as printed, no marker.
+- **S39 · ⟦p3⟧** D2's words for the five kinds, unchanged. *modis* (⟦s1⟧) "manners". ⟦s17⟧ *de Arithmetica Institutione*, capitals in both: his own title for 7746.
+
+### Negations
+Counted sentence by sentence, Latin against English, in both chunks. The differences: 0001 ⟦p2⟧⟦s3⟧ ("without labor" for *Illaboratum*), ⟦p2⟧⟦s10⟧ ("also" for *necnon*), ⟦p6⟧⟦s6⟧ ("be without" for *carere*). No negation dropped, none added.
+
+**For stint 3.** On p. 590, CAPUT V and what stands of CAPUT VI (1174C–D), with note *d*, are owed as running text.

@@ -1,0 +1,55 @@
+{
+ "_note": "Stint-scoped plate-read record, D3 stint 2 for 7748, 2026-12-23. MERGE INTO data/plate-reads.json under works.7748, after 7748-PLATE-READS-b.json. Running text collated word by word with the base.",
+ "7748": {
+  "series": "pl",
+  "volume": 63,
+  "scan": "raw/scans/pl063-w2/patrologiaecurs208unkngoog.pdf; PDF page = (column + 7)/2",
+  "second_witness": "raw/scans/pl063/pl063.pdf: (column + 11)/2",
+  "reads": [
+   {
+    "page": "p587",
+    "from": "1167C",
+    "to": "1168D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1167 / 1168",
+    "second_witness_page": "p589",
+    "found": "running text collated with the 208 copy and read through in pl063; TEI = base, no patch; foot notes abcdefghi and their keys read again; pl063: Musica (head), a mathematica, modi sunt, ac frangitur"
+   },
+   {
+    "page": "p588",
+    "from": "1169A",
+    "to": "1170D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1169 / 1170",
+    "second_witness_page": "p590",
+    "found": "running text collated with the 208 copy and read through in pl063; TEI = base, no patch; foot notes abcdef and their keys read again; pl063: sape, Phygii, Pytghagoras, Methymnaeus, Ismenias, cuncta; the decree read again in both, as stint 1a has it"
+   },
+   {
+    "page": "p589",
+    "from": "1171A",
+    "to": "1172D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1171 / 1172",
+    "second_witness_page": "p591",
+    "found": "running text collated with the 208 copy and read through in pl063; TEI = base, no patch; foot notes abcde and their keys read again; pl063: vicibus (its p. 590, last line), harmonica for harmonia; the verse of Statius stands in two centred lines"
+   },
+   {
+    "page": "p590",
+    "from": "1173A",
+    "to": "1174C",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1173 / 1174",
+    "second_witness_page": "p592",
+    "found": "running text collated with the 208 copy and read through in pl063; TEI = base, no patch; foot notes abc and their keys read again; to the end of I.4; every number of I.4 worked and right in both; pl063: Et sit tardus, suut; I.5-6 (1174C-D) with note d owed to stint 3"
+   }
+  ]
+ }
+}
