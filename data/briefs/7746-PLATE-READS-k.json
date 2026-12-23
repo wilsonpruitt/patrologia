@@ -1,0 +1,66 @@
+{
+ "_note": "Stint-scoped plate-read record, D2 stint 11 for 7746 (chunks 0029-0031, 1159C-1168A), 2026-12-23. MERGE INTO data/plate-reads.json under works.7746. 'page' and 'scan' are the BASE (208 copy of the second printing), as in file b; the witness is pl063.pdf.",
+ "7746": {
+  "series": "pl",
+  "volume": 63,
+  "scan": "raw/scans/pl063-w2/patrologiaecurs208unkngoog.pdf; PDF page = (column + 7)/2",
+  "second_witness": "raw/scans/pl063/pl063.pdf; PDF page = (column + 11)/2 here, corners read",
+  "reads": [
+   {
+    "page": "p583",
+    "from": "1159C",
+    "to": "1160D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1159 / 1160",
+    "second_witness_page": "p585",
+    "found": "Collated word by word and number by number on the base; every numeral read in the witness too. From CAPUT L on; the page above is stint 10's (file j). No numeral differs. 1159D permuta-ique broken in the base, permutarique in the witness: P52 (204 copy p589 also seen, 600 dpi). Witness 1160B lacks minoris before minorem. f113 right in both."
+   },
+   {
+    "page": "p584",
+    "from": "1161A",
+    "to": "1162D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1161 / 1162",
+    "second_witness_page": "p586",
+    "found": "Collated word by word and number by number on the base; every numeral read in the witness too. No numeral differs. 1161A '5, 9, 4, 5' in BOTH at 600 dpi: [cj:] 5, 9, 45. 1161A reperiri possimus in both: [cj:]. Witness sets one line of 1162A twice. f114, f115 right in both."
+   },
+   {
+    "page": "p585",
+    "from": "1163A",
+    "to": "1164D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1163 / 1164",
+    "second_witness_page": "p587",
+    "found": "Collated word by word and number by number on the base; every numeral read in the witness too. No numeral differs. f116, f117, f119, f120 right in both; f118 the same in both (2 over the arc 6-7: crux). Witness 1163C qui for quis, septima medietates."
+   },
+   {
+    "page": "p586",
+    "from": "1165A",
+    "to": "1166D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1165 / 1166",
+    "second_witness_page": "p588",
+    "found": "Collated word by word and number by number on the base; every numeral read in the witness too. No numeral differs. 1165B 'qualem idem esse' in both at 600 dpi: [cj:]. Last words without a stop in both. f121, f122 right in both."
+   },
+   {
+    "page": "p587",
+    "from": "1167A",
+    "to": "1168A",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1167 / 1168",
+    "second_witness_page": "p589",
+    "found": "Collated word by word and number by number on the base; every numeral read in the witness too. Figures only, to the double rule: f123 (1167), f124 (head of 1168), right in both, hand-lettered words read. No explicit. From the title on the page is De musica, not collated."
+   }
+  ]
+ }
+}
