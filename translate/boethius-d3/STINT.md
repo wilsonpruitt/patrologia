@@ -2,8 +2,14 @@
 You are an Opus translating agent in the D3 run (~/patrologia, migne.app): Boethius, *De musica*, PL 63, text **7748**, working for an orchestrator.
 Do NOT commit, build the site, deploy, push, call any API, use the web, or delegate.
 
-**Read first:** `data/briefs/BOETHIUS-D3-BRIEF.md` (binds you completely) and what it lists; `translate/boethius-d3/RUN.md`, ALL rulings; ALL of
-`src/english/7748/cruces.md`; the previous stint's English as house style.
+**Read first, and only this much** (the two cruces files are 370 KB together; read by section with offset/limit, headings by `grep -n '^## \|^### '`):
+1. `data/briefs/BOETHIUS-D3-BRIEF.md` and `translate/boethius-d3/RUN.md`, ALL rulings.
+2. `src/english/7748/cruces.md`: §0 entire (every "Added by stint" block), §1 entire, the pending patches at the end of the §2 list, the rows of §3 for YOUR figures, the "Leads for the stints" lines for YOUR columns, and the last stint's section as the form to follow. NOT the
+   earlier stints' cruces.
+3. `src/english/7746/cruces.md`: §0 only (it binds).
+4. `translation-style.md`: Pattern 7 / 7a, 17, 18 only; `data/briefs/BOETHIUS-TIER-C-BRIEF.md`. `translate/boethius-d2/RUN.md`, the rulings.
+5. The previous stint's English, one chunk, as house style; and, where your chapters retell another work, the passage your prompt names.
+When you need whether a term or a construction was settled before, `grep` for it.
 
 **Copies.** BASE `raw/scans/pl063-w2/patrologiaecurs208unkngoog.pdf`, PDF page = (col+7)/2. Witness `raw/scans/pl063/pl063.pdf`, (col+11)/2. For each page: corner numbers read; running text collated word by word AND number by number with the base; every numeral checked in the
 witness too. One `"depth": "full"` entry per page in your own `data/briefs/7748-PLATE-READS-<letter>.json` (form as file b; name the copy).
