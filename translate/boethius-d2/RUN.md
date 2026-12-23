@@ -11,7 +11,8 @@ Wilson 2026-12-23: "Yes and opus go" (≈4M; *18 [read 81]* for misprinted numbe
 | 1 | setup + 0000 (1079A–1080C) | 564 | cj 1080B *in errato*→*inerrato* (reverses the sense; two words in both printings) | All 45 pages, both printings: 124 rows (74 tables, 50 diagrams), all traced and viewed, 0 skipped; 1,043 table numbers checked, 5 marked misprints (1112C, 1116A ×2, 1116D ×2) + 2 in diagrams (1126D, 1091B rosette), each wrong in both printings; 129 TEI patches (33 lost letters, 4 column marks, 92 paragraph splits so each table stands at its words); foot notes a checked zero; 32 chunks stamped; 8 tiny words of the rosette unreadable; ≈691K. Orchestrator re-ran the checks and saw f03, f43, f62, f110 and the 1116A table |
 | 2 | 0001–0003 (1079C–1087D, I.1–9) | 3,036 | none | 5 pages on 208 + witness; every stated sum holds; witness-only slips 1086D 33, 1087D 46; P38 *quodlibet* 1082B, P39 *ea ipsa musica* 1082C pending (by hand, no re-stamp); 22 glossary rows; ≈299K |
 | 3 | 0004–0007 (1087D–1096A, I.10–17) | 3,441 | none | 5 pages on 208 + witness; every sum holds in the base; f03 rosette tested number by number (6272 = 28×224 confirmed; two squares not drawn: crux); witness-only slips 1092A 40, 1094D 13; P40 *a superioribus* 1090D pending; sieve worked skip by skip; *intermitto* "omit" → f92, f93 captions; ≈210K |
-| 4 | 0008–0010 (1096A–1103A, I.18–25) | 2,949 | none | 5 pages on 208 + witness; all part-lists and subtractions hold; 1101A 6 (witness 7); f04, f05 right; no patch (next P41); 1100C *sub propositione* and 1097B *8 vel 9* crux only; 20 glossary rows |
+| 4 | 0008–0010 (1096A–1103A, I.18–25) | 2,949 | none | 5 pages on 208 + witness; all part-lists and subtractions hold; 1101A 6 (witness 7); f04, f05 right; no patch (next P41); 1100C *sub propositione* and 1097B *8 vel 9* crux only; 20 glossary rows; ≈257K |
+| 5 | 0011–0014 (1103B–1114A, I.26–32, end of Book I) | 3,229 | none | 6 pages on 208 + witness; f06–f33 all right, f27 81 confirmed; all 13 uses of the three precepts worked; witness-only slips 1103C 8, 1108B clause lost, 1111B 4, f22 16; no patch (next P41); 14 glossary rows |
 
 Stint table: 2 = 0001–0003 · 3 = 0004–0007 · 4 = 0008–0010 · 5 = 0011–0014 · 6 = 0015–0016 · 7 = 0017–0019 · 8 = 0020–0022 · 9 = 0023–0025 · 10 = 0026–0028 · 11 = 0029–0031.
 
@@ -27,3 +28,4 @@ Stint table: 2 = 0001–0003 · 3 = 0004–0007 · 4 = 0008–0010 · 5 = 0011�
 - 2026-12-23 1084A *quilibet latus par numerus*: construes, crux only (*datus* wanted). No marker.
 - 2026-12-23 1097B *ut 8 vel 9*: crux only. 9 is truly diminished, so the text does not disprove it; 7745's "8, or 14" is cited there.
 - 2026-12-23 *ratio* beside *proportio* (1102C): "account" STANDS; "ratio" stays barred.
+- 2026-12-23 1112A *paribus multiplicatis* "the equals multiplied": ACCEPTED, no marker (*par* "equal" is a sense of the word, and the chapter starts from *termini aequales*).

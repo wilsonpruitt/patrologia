@@ -200,6 +200,25 @@ first occurrence. Never a modern word the Latin does not say (prime, square root
 | *subsesquialter, subsesquitertius, subsesquiquartus, subsesquiquintus* | subsesquialter, subsesquitertian, subsesquiquartan, subsesquiquintan | 1101D | |
 | *necesse est* | must needs | 1101B | |
 
+### Added by stint 5 (0011–0014)
+| Latin | English | first | note |
+|---|---|---|---|
+| *digesta formula* | the formula set out | 1103B, 1103C | heads XXVI, XXVII; *dispono* stays "arrange", *propono* "propose" |
+| *longilaterus; angularis (numerus)* | long-sided (one); corner number, corner tetragon | 1105C | *angulus* is "corner" in I.27 only (§0); in the figures of Book II it is "angle" |
+| *supervado; transcendo; supergredior, supergressio* | go above; transcend; overstep, overstepping | 1103C; 1105B | beside *transgredior* "go beyond", *transilio* "leap over", *praetereo* "pass by", *transeo* "pass", *supero* "surpass", *vinco* "conquer" |
+| *conjugatio; modulus; integritas; machinor* | pairing; module; integrity; contrive | 1105B, 1104C, 1110B | |
+| *superbitertius, supertriquartus, superquadriquintus* | superbitertian, supertriquartan, superquadriquintan | 1107C | §0's row, now in the text |
+| *superbipartiens tertias* | superbipartient of thirds | 1107B | the accusative is what is parted. *tribus superquartis* "three superquartan [parts]" |
+| *subaudio, subauditio* | is understood; the understanding | 1107B–C | of a word supplied in the mind. *intelligentia* is "understanding" too (1110B); they never meet |
+| *superhabeo; coerceo; claudo; contineo* | have over; hold in ("hold … within"); enclose; contain | 1106B, 1108B | |
+| *submultiplex superparticularis; subduplex sesquialter* | submultiple superparticular; subdouble sesquialter | 1107D, 1109C | *sub* on the first member here; 1100A has it on the second (S80). Each as printed |
+| *converto, conversus; verto; rectus* | convert, converted; turn; straight | 1110C–1112D | of a row set in the reverse order or left as it is. *converso ordine* "in converted order"; *conversim* stays "conversely" |
+| *praeceptum* | precept | 1110C | the three of I.32 |
+| *par (alicui); aequus, aequalis* | on a par with; equal | 1110D–1113A | stint 4's rows: the three precepts use all three words in turn |
+| *superparticularitas; duplicitas; interpolatio* | superparticularity; doubleness; interpolation | 1112A, 1111D | |
+| *orior, exorior; accresco; excresco; concresco; gigno, progenitus; profundo* | arise; grow on; grow out; grow together; beget, begotten; pour forth | 1110C–1113A | *nascor* "be born", *procreo* "procreate" |
+| *malitia; dedecus; decor; effrenatio; cupiditas* | malice; disgrace; comeliness; unbridledness; desire | 1110B | |
+
 ## §1. CONVENTIONS
 
 1. **Base.** Our TEI follows the **second printing** (`pl063-w2`: the 208 and 204 copies are one printing). Evidence: it repeats that printing's lost
@@ -674,3 +693,98 @@ Each list is complete. Generation: 1 + 2 = 3, 2 × 3 = 6; 3 + 4 = 7, 7 × 4 = 28
 Counted sentence by sentence by script, Latin against English, in all three chunks. The one difference is "without order" for the adverb *inordinate* (0009 ⟦p1⟧⟦s2⟧). None dropped, none added.
 
 **For stint 5.** Chunk 0011 opens at 1103B, CAPUT XXVI, on p. 555 of both printings; from there on the page is owed, with the 10 by 10 square f06.
+
+## Stint 5 (chunks 0011–0014, I.26–I.32 and the title of Book II, 1103B–1114A)
+
+Pages 555 (from CAPUT XXVI) to 560 (to the end of Book I) collated on the 208 copy, word by word and number by number, and read through in pl063, every numeral in both. **No marker fired in the prose. No pending patch:** the TEI agrees
+with the base at every word (next number still P41). No number in the running text is disproved by its own working. Chunk 0011 opens where 0010 ends (*quinta 4 intermittit.* | CAPUT XXVI): nothing lost. The column marks
+1103B, 1104A–B, 1103C, 1104C and 1113A, 1114A stand as in the Latin: they are the page's order (§1.8).
+
+**Printing variants (pl063 only; the base stands).** **1103C *ab 8* for *9*** (S93) · 1104B *super particulari*, *jucundissima* · 1105B *ternarius binarius* for *binarium* · 1106A head *inaequalitas* for *inaequalitatis* · 1106D *superpatiens* · 1107A *rurses* · 1108A *minorum* for
+*minorem* · **1108B a whole clause lost** (S103) · 1109C *comparentur* for *comparantur* · 1110A *praeposititione* · **1111B *qui sunt 4* for *3*** (S111) · 1111A, 1114A *?* for the stop (S112) · 1111D *sesundus* · 1112A *idem ne cunctis* for *de* · **f22 16 for 25** · some stops and commas.
+
+### The working
+**I.26–27, the 10 by 10 square (f06), each statement tested on it.**
+| the text says | in the square | |
+|---|---|---|
+| rows: natural, double, triple, quadruple … tenfold | row *n* is *n* times the first | all 100 right |
+| first two sides, from 1 to 10 and 10 | first row and first column | right |
+| second corner 4, ending at twenties; first by one, two, three, four | 4, with 20 at the end of its row and of its column; 2 − 1, 4 − 2, 6 − 3, 8 − 4 | right |
+| third corner 9, ending at thirties; by two, four, six | 9, 30 and 30; 3 − 1, 6 − 2, 9 − 3 | right |
+| fourth corner sixteen, ending at forties; by three, six, nine | 16, 40 and 40; 4 − 1, 8 − 2, 12 − 3 | right |
+| row 3 to row 2 sesquialter; by one, two, three | 3 to 2, 6 to 4, 9 to 6, 12 to 8 | right |
+| row 4 to row 3 sesquitertian | 4 to 3, 8 to 6, 12 to 9 | right |
+| all corner numbers tetragons | 1, 4, 9 … 100 down the diagonal | right |
+| around 4, 2 and 6; around nine, six and 12 | above and at the left 2, below and at the right 6; the same with 6 and 12 | right; 2 = 1 × 2, 6 = 2 × 3, 12 = 3 × 4 |
+| two long-sided and twice the middle tetragon make a tetragon | 2 + 6 + 2 × 4 = 16; 6 + 12 + 2 × 9 = 36 | right |
+| two tetragons and twice the middle long-sided make a tetragon | 1 + 4 + 2 × 2 = 9; 4 + 9 + 2 × 6 = 25 | right |
+| corners of the whole: first unity, opposite it the third, on either side the second | 1; 100; 10 and 10, and the outside words stand at those corners | right |
+| what the two tetragon corners contain equals what is made from one of the others | 1 × 100 = 10 × 10 | right |
+
+**I.28.** 5 to 3 = one and two thirds; 7 to 4 one and three fourths; 9 to 5 one and four fifths; so f07 to the end (19 to 10, nine tenths). Doubled 10 to 6; tripled 21 to 12; fourfold 36 to 20: each keeps its proportion. Two halves make the double, two fourths the sesquialter, two sixths
+the sesquitertian, as stated. **I.29.** 5 to 2, 7 to 3, 9 to 4, 11 to 5: two and a half, a third, a fourth, a fifth. **I.30.** Row 5 to row 3 is 5 to 3, superbipartient; rows 5, 7, 9 to row 2 are 5, 7, 9 to 2, double, triple and quadruple sesquialter.
+**I.31.** 8 to 3 and 16 to 6: two and two thirds.
+
+**I.32, the three precepts** (first = first; second = first + second; third = first + two seconds + third), every step:
+| from | second | third | gives | kind | strip |
+|---|---|---|---|---|---|
+| 1, 1, 1 | 1 + 1 | 1 + 2 + 1 | 1, 2, 4 | double | f15 |
+| 1, 2, 4 | 1 + 2 | 1 + 4 + 4 | 1, 3, 9 | triple | f16 |
+| 1, 3, 9 | 1 + 3 | 1 + 6 + 9 | 1, 4, 16 | quadruple | f17 |
+| 4, 2, 1 | 4 + 2 | 4 + 4 + 1 | 4, 6, 9 | sesquialter | f19 |
+| 9, 3, 1 | 9 + 3 | 9 + 6 + 1 | 9, 12, 16 | sesquitertian | f21 |
+| 16, 4, 1 | 16 + 4 | 16 + 8 + 1 | 16, 20, 25 | sesquiquartan | f22 |
+| 9, 6, 4 | 9 + 6 | 9 + 12 + 4 | 9, 15, 25 | superbipartient (5 to 3) | f24 |
+| 16, 12, 9 | 16 + 12 | 16 + 24 + 9 | 16, 28, 49 | supertripartient (7 to 4) | f26 |
+| 25, 20, 16 | 25 + 20 | 25 + 40 + 16 | 25, 45, **81** | superquadripartient (9 to 5) | f27, printed 18 |
+| 4, 6, 9 | 4 + 6 | 4 + 12 + 9 | 4, 10, 25 | double sesquialter | f29 |
+| 9, 12, 16 | 9 + 12 | 9 + 24 + 16 | 9, 21, 49 | double sesquitertian | f30 |
+| 9, 15, 25 | 9 + 15 | 9 + 30 + 25 | 9, 24, 64 | double superbipartient (8 to 3) | f32 |
+| 16, 28, 49 | 16 + 28 | 16 + 56 + 49 | 16, 44, 121 | double supertripartient (11 to 4) | f33 |
+
+Every number the prose states for these steps is right in the base.
+
+### Figures
+f06–f33: trace, table and both plates agree, number for number, except f22 (last number 25 in the base, 16 in pl063) and f27, *18 [read 81]*, in both. Each stands at the words that introduce it, and each strip holds exactly the numbers its sentence gives. **The running text never states 81
+or 18** (⟦p27⟧ gives no numbers for the sesquiquartan), so there is nothing to mark in the prose. All number tables: empty captions, no English twin. f06's caption is translated; its outside words read *Tetragona* twice, "Tetragons".
+
+### Chunk 0011
+- **S92 · head XXVI** *digestae formulae ratio et expositio*: *ratio* "account" (stint 4's ruling). **⟦p2⟧⟦s1⟧** *licet hoc nobis posterioris operis ordine clarescat*: a promise kept at I.32.
+- **S93 · ⟦p5⟧⟦s2⟧ PRINTINGS DIFFER.** *qui ab 9 inchoans* (base), *ab 8* (pl063). The third corner is 9, and ends at 30. The base is right.
+- **S94 · ⟦p5⟧⟦s2⟧, ⟦p6⟧⟦s2⟧ *per X litteram*.** The letter X, that is, the Greek chi: one compares crosswise, row with row and column with column. It is not the number ten, though the text of 7745, which copies this passage, has *per decimam litteram* and *per 10 litterae formam* (1363B–C). Rendered "by the letter X", nothing added.
+- **S95 · ⟦p5⟧⟦s3⟧** *secundum paritatis … connexionem*: "evenness", since the differences 2, 4, 6 are the even numbers. ⟦s1⟧ *latera … ab uno ad 10, et 10*: the second *10* is the other side's end; as printed.
+- **S96 · ⟦p6⟧⟦s8⟧** *atque hunc sequentem quis accommodet ordinem*: "[to it]" is ours. **⟦s9⟧** *tertius secundi versus, sesquialter est*: the third *row* to the second; *versus* serves both. The comma after *versus* is not rendered.
+- **S97 · ⟦p6⟧⟦s12⟧** *secundus vero secundum, duobus tertius, tertium tribus*: the commas fall one word late in both printings; the English keeps them where they fall. ⟦s13⟧ statement and question run together at a comma; so left.
+- **S98 · ⟦p6⟧⟦s18⟧** *in semetipsas multiplicationes*: the first order's numbers each by itself. **⟦s21⟧** *unitas a binario unitate praeceditur*: two is ahead of one by one: the two sides differ by one.
+- **S99 · ⟦p6⟧⟦s28⟧–⟦s31⟧** The clauses depend on *ita ut*; the stops are the plate's. *angulorum … positorum* go together. *aequum faciunt quod sub ipsis continetur, illi quod fit ab uno illorum*: the product of 1 and 100, and 10 by itself. The Latin says neither "product" nor "square"; nor does the English.
+
+### Chunk 0012
+- **S100 · ⟦p1⟧⟦s2⟧** *habet eum totum infra se*: *intra* wanted (⟦s4⟧, ⟦s12⟧ have it); both printings, and it construes: "below itself". **⟦s5⟧** *progredientibus*: "for those who go on", as 1101A.
+- **S101 · ⟦p3⟧⟦s8⟧** *et hujusmodi nascentur*: the numbers (21 and 12) are not given. **⟦s13⟧** *cum duae partes minore plus in majoribus sunt*: when the greater has two parts over; the name is always the next number, two of *thirds*, three of *fourths*.
+- **S102 · ⟦p3⟧⟦s15⟧ *superquartis*.** One word in both printings, a form on the pattern of *supertriquartus*: "by three superquartan [parts]". *super quartis* or *supra* may have been meant; it construes, crux only. **⟦s16⟧** *superquadripartienti*: dative, "with superquadripartient".
+- **S103 · ⟦p4⟧⟦s16⟧–⟦s17⟧ PRINTINGS DIFFER.** Base: *At vero novenarius ad quaternarium, duplex sesquiquartus. Si vero 11 ad 5, duplex sesquiquintus.* pl063: *novenarius ad qua-* | *duplex sesquiquartus. Et hi semper*: the end of the word and the next clause are lost. The base is whole, and 11 to 5 stands in f08.
+- **S104 · ⟦p4⟧⟦s8⟧** *Ita ex utroque nomine facto vocabulo, est*: *est* hangs with no complement, in the English also. **⟦s9⟧** *quae multiplicis nomine possessa est*: literal.
+- **S105 · ⟦p4⟧⟦s11⟧–⟦s13⟧** The accusatives *tertiam, quartam* depend on *habuerit*; "[shall have]" is ours. *quam vero partem*: "whichever part".
+- **S106 · ⟦p10⟧** *ut ad eos aptentur a novenario … inchoantes*: "those" is the article English needs, as in ⟦p12⟧ and ⟦p14⟧. The proportion is 9 to 4.
+
+### Chunk 0013
+- **S107 · ⟦p1⟧⟦s3⟧** *ordinatas species superparticularis*: row 3 to row 2 gives one species only, the sesquialter, ten times. The text says *species*, which may be singular or plural; *ordinatas* makes it plural. Nothing marked: 1105B went on to the other rows.
+- **S108 · ⟦p3⟧⟦s2⟧ POLARITY.** *non erunt … neque … neque*: "not … nor … nor". **⟦s3⟧, ⟦s7⟧** *Non est … difficile; Nec erit difficile*: one each. **⟦s8⟧** *non sine sub praepositione*: "not … without", both kept.
+
+### Chunk 0014
+- **S109 · ⟦p1⟧⟦s2⟧ POLARITY.** *si quis non nesciat*: two negatives, "be not ignorant". **⟦s11⟧** *Rectis … neque conversis*: "and not converted".
+- **S110 · ⟦p1⟧⟦s3⟧** *sed natura semper errans … impressa*: the feminines need *natura* nominative, "a nature always straying", in apposition to the *malitiae dedecus*; both printings. Malice has no form of its own and takes a shape only when the good stamps it. *optimae figurae* is the seal's.
+  **⟦s5⟧** *aequitas*: "equity" (§0), where *aequalitas* stands two words before.
+- **S111 · ⟦p5⟧⟦s2⟧ PRINTINGS DIFFER.** *id est uni et duobus, qui sunt 3* (base), *4* (pl063). 1 + 2 = 3, and f16 has 3 in both. The base is right.
+- **S112 · ⟦p5⟧⟦s1⟧, ⟦p39⟧⟦s1⟧** *Videsne …* ends with a stop in the base, *?* in pl063. The base's stop is kept (Pattern 8), in the Latin and the English.
+- **S113 · ⟦p1⟧⟦s6⟧–⟦s7⟧** *quantos ultra libet*: of any size. *in unis tribus terminis*: *unis* with a plural, "one set of three"; "set" is the English for the plural *uni*.
+- **S114 · ⟦p13⟧⟦s2⟧** *sicut duplex*: the comma after it is the plate's; "as the double" goes with *converso … ordine*.
+- **S115 · ⟦p19⟧⟦s1⟧ *de cunctis in infinitum paribus multiplicatis*.** *paribus* in both printings (P8). It is not "even": the triples are among them. The multiples were born from equal terms, and *par* is "equal" in all the precepts: "all the equals multiplied". *partibus* is in neither copy. **R?**
+- **S116 · ⟦p19⟧⟦s2⟧** *conversos superparticulares … convertat*: the verb is doubled in both. *Quod si … videat … procreatur*: moods mixed, as printed.
+- **S117 · ⟦p29⟧⟦s2⟧** *Quorum binas tantum faciam descriptiones*: two for each kind: f28–f30 and f31–f33.
+- **S118 · ⟦p39⟧⟦s2⟧ *duplex sine dubio tripartiens*.** Both printings; *supertripartiens* wanted (11 to 4 is twice and three fourths over). *tripartiens* is a word and the sentence construes: "the double tripartient", crux only.
+
+### Negations
+Counted sentence by sentence by script, Latin against English, in all four chunks. The only differences are lexical: *inoffensa* "without stumbling" (0012 ⟦p3⟧⟦s10⟧), *ignota* "unknown" (0011 ⟦p6⟧⟦s32⟧), *ne* "lest". None dropped, none added.
+
+**For stint 6.** Chunk 0015 opens at 1113B, Book II, CAPUT PRIMUM, on p. 560 of both printings; from the title on, the page is owed, with f34–f37.

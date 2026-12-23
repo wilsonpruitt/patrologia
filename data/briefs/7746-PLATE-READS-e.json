@@ -1,0 +1,77 @@
+{
+ "_note": "Stint-scoped plate-read record, D2 stint 5 for 7746 (chunks 0011-0014, 1103B-1114A), 2026-12-23. MERGE INTO data/plate-reads.json under works.7746. 'page' and 'scan' are the BASE (208 copy of the second printing), as in file b; the witness is pl063.pdf, same page numbers here.",
+ "7746": {
+  "series": "pl",
+  "volume": 63,
+  "scan": "raw/scans/pl063-w2/patrologiaecurs208unkngoog.pdf; PDF page = (column + 7)/2",
+  "second_witness": "raw/scans/pl063/pl063.pdf; PDF page = (column + 7)/2 on these pages, corners read",
+  "reads": [
+   {
+    "page": "p555",
+    "from": "1103B",
+    "to": "1104C",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1103 / 1104",
+    "second_witness_page": "p555",
+    "found": "From CAPUT XXVI to the foot of the page. Collated word by word and number by number on the base; every numeral read in the witness too. One differs: 1103C ab 9 in the base, ab 8 in the witness (the third corner is 9). The 10 by 10 square f06: all 100 numbers and the ten outside words the same in both. Witness 1104B super particulari in two words, jucundissima. The page above CAPUT XXVI is stint 4's (file d)."
+   },
+   {
+    "page": "p556",
+    "from": "1105A",
+    "to": "1106D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1105 / 1106",
+    "second_witness_page": "p556",
+    "found": "Collated word by word and number by number on the base; every numeral read in the witness too, none differs. Table f07 the same in both. Witness 1105B ternarius binarius for binarium, 1106A head inaequalitas for inaequalitatis, 1106D superpatiens."
+   },
+   {
+    "page": "p557",
+    "from": "1107A",
+    "to": "1108D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1107 / 1108",
+    "second_witness_page": "p557",
+    "found": "Collated word by word and number by number on the base; every numeral read in the witness too. 1108B: the witness has lost ternarium of quaternarium and the clause Si vero 11 ad 5, which the base prints in full. Tables f08-f10 the same in both. Witness 1107A rurses, 1108A minorum."
+   },
+   {
+    "page": "p558",
+    "from": "1109A",
+    "to": "1110D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1109 / 1110",
+    "second_witness_page": "p558",
+    "found": "Collated word by word and number by number on the base; every numeral read in the witness too, none differs. Tables f11-f13 the same in both. Witness 1109C comparentur for comparantur, 1110A praeposititione."
+   },
+   {
+    "page": "p559",
+    "from": "1111A",
+    "to": "1112D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1111 / 1112",
+    "second_witness_page": "p559",
+    "found": "Collated word by word and number by number on the base; every numeral read in the witness too. Two differ: 1111B qui sunt 3 in the base, 4 in the witness (1 and 2 are 3); f22, 1112A, last number 25 in the base, 16 in the witness (16 + 8 + 1). Both print 18 for 81 in f27, 1112C; the running text never states that number. Tables f14-f29 otherwise the same in both; the strips f14 and f18 are broken in the witness. Witness 1112A idem ne cunctis for de, sesundus 1111D."
+   },
+   {
+    "page": "p560",
+    "from": "1113A",
+    "to": "1114A",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1113 / 1114",
+    "second_witness_page": "p560",
+    "found": "To the end of Book I (ab utilioribus moraremur) and the title LIBER SECUNDUS. Collated word by word and number by number on the base; every numeral read in the witness too, none differs. Tables f30-f33 the same in both. The rest of the page owed to stint 6."
+   }
+  ]
+ }
+}
