@@ -214,6 +214,25 @@ trite / paranete / nete diezeugmenon, trite / paranete / nete hyperboleon*, with
 | *supponere; praeponere* (of a term) | set under; set before | 1206B | |
 | *investigo; inquiro; exquiro; requiro* | investigate; seek out; seek out; require | 1201B–1202D | note *f* of p. 604 has *inquirendis* for *exquirendis* |
 
+### Added by stint 6 (0011–0013)
+| Latin | English | first | note |
+|---|---|---|---|
+| *contraria divisio; contraria positio; oppono; appono* | **contrary division; contrary position**; oppose; set to | 1211C; 1212A, C | the half answering the double, the third part the triple. S134, S137 |
+| *augmentum; detrimentum; crementum; diminutio* | increase; **loss**; increase; diminution | 1211A, C; 1212A | D2 for the others |
+| *modus (consonantiarum, concinentiarum, proportionis)* | **measure** | 1210D, 1211B, 1217D | what neither exceeds the quadruple nor falls within the third part |
+| *succresco; concresco (multiplicatione)* | grow up; grow together | 1209B | of a number multiplied by itself |
+| *partior secundum 50; copulo* | part by 50; couple | 1210C | |
+| *impulsus; pulsus; motus* | **impulse**; pulse; motion | 1213A | |
+| *mediocritas, mediocriter* | mediocrity, middlingly | 1213B | |
+| *multimodus* | of many manners | 1213B | *multiplex* stays "multiple" |
+| *statuo; loco; colloco; pono* | **establish; locate**; place; set | 1214C–1216A | four verbs for one act in II.21–24; *constituo* "constitute" |
+| *superpartiens, mixta* | superpartient, mixed | 1214C | |
+| *inconveniens* | unfitting | 1215A | the absurd result |
+| *per impossibile* | *per impossibile* | heads XXI, XXII | term of art, kept |
+| *suppositus* (of consonances) | set under | 1217A | stint 5's row |
+| *supervenio* | come over | 1217B | D2 |
+| *bisdiatessaron* | bisdiatessaron, one word | 1214A | as *bisdiapason* |
+
 ## §1. CONVENTIONS
 
 1. **Base: the 208 printing** (`raw/scans/pl063-w2/patrologiaecurs208unkngoog.pdf`; the 204 copy is the same printing), as in D2. Evidence that our TEI transcribes it: it repeats that printing's words against `pl063.pdf`
@@ -945,3 +964,82 @@ In 208 *procreabuntur* (1201A) has lost its stop, *In* (1201D) its letters, and 
 Counted sentence by sentence, Latin against English, in the three chunks: one for one but for 0008 ⟦p1⟧⟦s6⟧ (*quo minus*: "to keep it from"). Not negations: *infinitus, interminabilis* "infinite, interminable", *inscitia* "unskilfulness", *expers* does not occur. None dropped, none added.
 
 **For stint 6.** On p. 606, from CAPUT XV (1206C–D) on, with note *e*, is owed as running text.
+
+## Stint 6 (chunks 0011–0013, II.15–II.26, 1206D–1218B)
+
+Pages 606 (from CAPUT XV) to 612 (to the end of II.26) collated on the 208 copy word by word and number by number, and read through in pl063 (pp. 608–614), every number in both. **No pending patch** (next P123). The 60 notes (*e* of p. 606, *a–i* of p. 607, *a–n* of p. 608, *a–k* of p. 609, *a–h* of p. 610, *a–k* of p. 611, *a–f* of p. 612) and their keys are all in place.
+**Five `[cj:]`,** each in both printings: 1207A *inaequalitate* (S124), 1211A *unibinarius* (S132), 1214D *incontinua* (S145), all three granted; 1207B *primo* (S126) and 1208A *Tertio* (S127), which do not construe and are mended by Glareanus's margin.
+
+**Printing variants (pl063 only; the base stands).** 1207B *primo ac secudo* · 1208C *duabus secundis* · **1211A *secundum Pythagorico, … multiplicitas augmenta*** · 1211C *multiplicatis augmenta* · 1211D *Ex que rursus* · 1213B *Qui oporteat* (head XX) · 1213C *duplicitalis, illus demonstrandum* · 1214C *per impossible* (head), *dixirit, mutiplici* · **1214D *in habitudinis musicis*** ·
+1215A *artihmeticis* · **1215C *ut si locus*** · 1216B *superpartisulares* · **1217B *quae sunt quae tertiae partes*** (*duae*) · **1217D *tonus 8 et 6; diapente 6 et 6*** (wrong twice: 9) · 1218A *hac tenusnunc*. In 1a's patches already: 1217A *efficiant*, 1217C *quod*, where the base is wrong. Stops and commas: 1207C *secundo, Secundus, quatuor,*, 1207C *constitutus, idem*, 1208D *disputationem, quae*, 1209C *9, Eodem, 16 12*,
+1211B *bis diapason cum*, 1212C *quadruplo quod*, 1212D *hoc modo.*, 1213C *fiat : ab, proportionem ; quae, proportio quae, proportionem sed*, 1214D *continua. ita*, 1215B *constabit ex*, 1215C *duplici scilicet*, 1216C *major diatessaron*, 1216D *monstravimus,*. Keys: 1216C *g* for *h*, *i* missing; 1209B *c* missing. 208 seems to have a semicolon at 1211A (*maxima; ei*) and 1213A (*habeat; inquit*), pl063 a comma:
+the page is full of specks above the line, and our comma stands.
+
+**The numbers, all worked; every one in the running text is right in the base.**
+- *II.15, arithmetic, first way* (1; 1 + 2; 1 + 2 + 3 of the three equals): 1, 2, 3 · 2, 4, 6 · 3, 6, 9: f45, f46, f47. Differences 1, 2, 3; omitted 0, 1, 2. *Second way* (1 + 2; 1 + 2 + 2; 1 + 2 + 2 + 3): 2, 3, 4 · 4, 6, 8 · 6, 9, 12: f48, f49, f50. Omitted: none; 5 and 7; two each time. *Geometric* (1; 1 + 2; 1 + 2 + 2 + 3): 1, 2, 4, by the precepts of II.7; no strip.
+- *Harmonic, double* (1 + 2 + 2; 1 + 1 + 2 + 2; 1 + 2 + 2 + 3 + 3 + 3): 3, 4, 6 · 6, 8, 12 · 9, 12, 18: f52. The extremes are double (6 to 3) and the differences double (2 to 1). **The first number of the last row is 8 in both printings: 3 + 3 + 3 = 9**, marked `[read 9]`. *Harmonic, triple* (1 + 2; 1 + 2 + 2; 1 + 2 + 2 + 3 + 3 + 3): 2, 3, 6 · 4, 6, 12 · 6, 9, 18: f53. Extremes triple (6 to 2), differences triple (3 to 1).
+- *1209.* 4 to 3, 6 to 4, 6 to 3; 2 to 1. 3 × 6 = 18, 4 × 4 = 16, and 18 = 16 + 2, its eighth. 3 × 3 = 9, 6 × 6 = 36, quadruple. 3 × 4 = 12, 3 × 6 = 18, 4 × 6 = 24. Diatessaron 24 : 18, 12 : 9; diapente 18 : 12, 24 : 16, 36 : 24; triple 36 : 12; quadruple 36 : 9; tone 18 : 16. The figure f56 adds what the text omits: diapason 24 : 12 and 18 : 9.
+- *II.16.* 40 − 10 = 30, half 15, and 10 = 25. 10 × 40 = 400 = 20 × 20. 10 + 40 = 50; 30 × 10 = 300; 300 / 50 = 6; and 10 = 16. Test: 40 − 16 = 24, 16 − 10 = 6, 24 to 6 as 40 to 10. As D2 (1161).
+- *II.18.* 2 × 3/2 = 3; 3 × 4/3 = 4. *II.20.* 3/2 less 4/3 is 9/8; twice 9/8 is 81/64, less than 4/3 by 256/243, the (lesser) semitone. 4/3 less 5/4 is 16/15; twice is 256/225, less than 5/4. *II.23.* Of superparticulars only 3/2 and 4/3 make 2. *II.25.* 2 × 3/2 = 3, × 4/3 = 4. *II.26.* 8 = 2 × 3 + 2; 8/3 × 9/8 = 3.
+- The suppositions of II.21–22: S144, S146–S149.
+
+**The figures f45–f62,** each trace or table beside both plates: placed at their words, numbers and captions right; no `.en.html` in the range and none needed. f58: the pairs that face each other are the pairs of the text. f59: 32 + 13 + 27 + 24 = 96, and 13 + 27 + 24 = 64: the caption's *69 (read 96)* is right, the 69 being in pl063 only (208 has no number at either word). f60: S151. f62: *eum* in 208's type for *cum*, a wrong
+sort; the caption has *cum*. *Dimid.* "Half"; *Sesquiter., Sesquioct.* written out; *Diapas, Diatess.* stay.
+
+### Chunk 0011
+- **S123 · Head XV** *processerant* (both): a pluperfect where *processerint* is wanted. "Had proceeded". **⟦p1⟧⟦s3⟧** *hi duo modi*: the second is ⟦p7⟧ (*alia via*). *primus primo aequus*: the first of the new row to the first of the equal row, and so throughout.
+- **S124 · ⟦p3⟧⟦s1⟧ `[cj:]` *tres binarii inaequalitate constituti*** (both; granted): "in inequality", of 2, 2, 2. *in aequalitate* reverses it.
+- **S125 · ⟦p5⟧ note *b* *Rursus idem de ternario*,** "again the same of three", set at *Sed in his*: another text had here, straight after 2, 4, 6, the strip of three that ours has only at f47. The base is whole without it: ⟦s2⟧ and *in hunc modum* lead to f47. ⟦s1⟧ note *c* *Sin*, ⟦s2⟧ *d* *Numeros*: no change. *nullum intermittunt*: one negation.
+- **S126 · ⟦p7⟧⟦s3⟧ `[cj:]` *Sit primo primo ac secundo aequus*** (both): no subject. *primus*: **so Glareanus's margin** (note *e*). *id est secundo … id est tertio … id est quatuor*: "to the second", "to the third": the second and third of the natural numbers, 2 and 3, are meant; the third time he names the number.
+- **⟦p11⟧⟦s3⟧** *ad regulas superiorum subtus*: loose; note *f* *Tres numeri*. **⟦p13⟧⟦s1⟧** *uno minus … semper numeris intermissis*: ablative absolute.
+- **S127 · ⟦p13⟧⟦s4⟧ `[cj:]` *Tertio primo duobus secundis ac tertio*** (both): a dative where the row of precepts has a subject. *Tertius*: **so Glareanus's margin** (note *h*). ⟦s2⟧ *quando … monstrabamus* is II.7. Note *g* *Profluat monstrabimus* would put it in the future: the base is right. ⟦s6⟧ *harum proportionum*: *proportionalitatum* is meant.
+- **S128 · ⟦p15⟧⟦s4⟧** *duplo a se terminis differentiisque distantibus*: the outer terms from each other, and the differences from each other. **⟦p17⟧** *in extremitatibus tripla proportio*.
+- **S129 · ⟦p21⟧⟦s7⟧ *haec erit omnis rei differentiarum vel terminorum … multiplicatio*** (both): "of the whole matter" is hard, and only terms are multiplied. Note *c* *Vel* ("every multiplication whether of the differences or of the terms") is the better sense. It construes: crux only. ⟦s10⟧–⟦s11⟧ *fiant* among *fient*: "let it become". ⟦s2⟧ *extremitates* 3 and 6, *medius* 4. *concordiam* of the tone, "concord": S61.
+- **S130 · ⟦p26⟧⟦s2⟧** *eademque dividenda*: into halves; the Latin does not say so (D2). ⟦s5⟧ note *i* *40 et 10*: the same pair, turned; no change of sense, and 40 and 10 are confirmed. ⟦s7⟧ *tetragonale latus* "tetragonal side". ⟦s8⟧ *Hos … 20 medios*: plural. ⟦s11⟧ *Quos*: the 6.
+
+### Chunk 0012
+- **S131 · THE ORDERS OF THE CONSONANCES, AND WHOSE.** All right in both printings.
+  | whose | order | ground |
+  |---|---|---|
+  | the Pythagoreans and **Nicomachus** (II.17) | diapason; diapason and diapente; bis diapason; diapente; diatessaron | the multiples by growth (2, 3, 4), then the superparticulars by loss (3/2, 4/3) |
+  | **Eubulides and Hippasus** (II.18) | diapason; diapente; diapason and diapente; diatessaron; bis diapason | each multiple with the superparticular of its contrary part: 2, its half 3/2; 3, its third 4/3; then 4 |
+  | **Nicomachus** on the contraries (II.19) | the diapason alone at the head; diapason and diapente against diapente; bis diapason against diatessaron | the double has no contrary; 3 is the first triple and the first sesquialter, 4 the first quadruple and the first sesquitertian |
+
+  ⟦p8⟧⟦s1⟧ *inquit … sicut paulo ante descripsimus*: Nicomachus returns to the order of II.17. From ⟦s2⟧ on the voice is not marked.
+- **S132 · ⟦p1⟧⟦s9⟧ `[cj:]` *unibinarius comparatus*** (both; 208 sets *unibinariuscomparatus* in one run): no such word; "one-two" stands for it. *uni binarius*, as *unitati ternarius*, *Quaternarius unitati* in the next sentences.
+- **S133 · ⟦p1⟧⟦s9⟧ *quae est maxima, ei simplicitate notissima*** (both): *ei* can only be taken with *notissima*, "best known to it", and has nothing to point to. Note *a* *Et*, "and by simplicity best known", is plainly the sense (cf. ⟦s5⟧). A real word that construes: crux only. **A ruling is asked.** ⟦s3⟧ *prima suavisque*. ⟦s12⟧ *ternario*: *comparetur* understood. ⟦s14⟧ *tertia gravioris parte*: 4 over 3 by a third of 3.
+  **POLARITY** *neque ultra quadruplam … neque intra partem tertiam*: both carried.
+- **S134 · ⟦p2⟧ POLARITY** *non posse esse duplum nisi dimidium, nec triplum praeter tertiam partem*: *sit* understood: no double but there is a half. "Not … without", "nor … apart from". All after *aiunt* hangs on it: "that" repeated. *contraria divisione*: from the half, the whole and a half; from the third, the whole and a third. ⟦s5⟧ *nascetur*: finite, both.
+- **S135 · ⟦p2⟧⟦s6⟧ *una continentia*** (both): "one containing" (D2). Note *d* *Concinentia*, "one accord", is the better sense. Both are real words: crux only.
+- **S136 · ⟦p4⟧⟦s1⟧–⟦s2⟧ POLARITY** *non eamdem*: one negation; *Sed potius* goes on after a stop. Note *e* *In*: no change.
+- **S137 · head XIX *apponantur*, ⟦p6⟧⟦s12⟧ *opponatur*:** Glareanus has *Apponatur* (note *k*) at the second. *opponi* follows in the same sentence and *oppositam* in ⟦s18⟧: the base is right there, and *opponantur* may have stood in the head. As printed, "set to".
+- **S138 · ⟦p6⟧⟦s3⟧** *eisdem* (both): "to the same", loose; note *h* *Ejusdem* "the half of the same unity" is better. ⟦s7⟧ *Sesquialter quidem triplo, sesquitertius vero quadruplo*: *opponitur* understood; the sentence is cut by a stop, both. ⟦s8⟧ *Idem primum est sesquialter*: note *j* *Primus*, "the same is the first sesquialter", as ⟦s10⟧ has it. *principalis, scilicet unitatis*: genitive, "of the principal".
+- **S139 · ⟦p6⟧⟦s11⟧, ⟦s16⟧** three less two is 1, and three is its triple; four less three is 1, and four its quadruple. *cujus*: of two. **⟦s15⟧** *si unitati primus sesquitertius*: a comma is wanted after *unitati*, both; the English has it.
+- **S140 · ⟦p6⟧⟦s18⟧ POLARITY** *nullam … nec … aut exstat*: *aut* goes on under *nec*, so "nor does there exist": three negatives in English for two and *aut*. *excedit*: "stands outside" is meant. ⟦s19⟧ *teneat*.
+- **S141 · ⟦p8⟧⟦s2⟧–⟦s4⟧** *Cum igitur … constet impulsu. Pulsus … inaequales. Ex aequalitate*: two stops inside the sentence, both printings; one in English, and the main clause is *Ex aequalitate nascitur*. *consonantiarum* with *proportiones*. ⟦s5⟧ *ea quae … inaequales sunt*: *eae* is meant; note *d* *Haec*. ⟦s6⟧ note *f* *Reliquisque*. *vel non ita claris*, *Nulla*: carried.
+- **S142 · ⟦p9⟧⟦s1⟧** *demonstrabitur … consonantiam … reperiri*: impersonal. **⟦s3⟧ THE LEMMA:** take from a superparticular the next lesser one, and what is left is less than half of what was taken. *ejus medietate, quae detracta est proportionis*: *ejus* goes with *proportionis*. *medietas* is "half" all through. **⟦s4⟧ POLARITY** four *non*, all carried. *ea distantia minor est*: ablative, "less by that distance". *non est integra sesquitertiae*: "not the whole of"; note *g* *Sesquitertia*,
+  "not a whole sesquitertian", is easier.
+- **S143 · ⟦p9⟧⟦s4⟧** *quae in semitonio reperitur*: 256 to 243, the lesser semitone.
+- **S144 · ⟦p10⟧ II.21 WORKED.** Suppose the diapason superparticular; take away the diapente, the next lesser; the diatessaron is left, and by the lemma must be less than half of the diapente. But twice 4/3 is 16/9, and 16/9 less 3/2 is 32/27, a tone and a (lesser) semitone MORE than the diapente. So ⟦s4⟧ *minus est*, *non implet* is the absurd result, not the doctrine. ⟦s6⟧ *nec … quidem* "neither, indeed": one negation. f59 shows the diapente and the
+  diatessaron, not the double diatessaron.
+
+### Chunk 0013
+- **⟦p2⟧⟦s2⟧** *Nam etsi id … id quoque … perclaruit*: *id* twice; *ponenda* neuter or feminine. **⟦s3⟧–⟦s4⟧ POLARITY** *non dixerit*: taken with *ponendas esse* ("say that they are not to be set"); *cur poni non possint*. Both carried.
+- **S145 · ⟦p2⟧⟦s7⟧ `[cj:]` *diapente incontinua duplicis poni*** (both; granted): "discontinuous to the double" reverses the argument, which is that the triple stands *next* to the double as the diapente next to the diatessaron. *in continua* (*proportione* understood), as 1215C *in continua enim proportione locabitur*. *continua duplicis*: genitive.
+- **S146 · FIRST SUPPOSITION (⟦s5⟧–⟦s16⟧):** diatessaron 2, diapente 3; the tone is 3 less 2, that is 3/2 (⟦s8⟧–⟦s11⟧ get it also from rank: below the double there is no multiple). Two tones 9/4, more than 2: they surpass the diatessaron. But it is two tones and a semitone. ⟦s12⟧ *si duplicem auferamus, triplici*: the comma is misplaced, both. ⟦s13⟧ note *a* *Sublatoque*; "[and]" supplied. ⟦s14⟧ *vincunt* "conquer".
+- **S147 · ⟦s16⟧ POLARITY** *Non … fieri potest ut non … collocetur*: two, both carried and both needed. **⟦s17⟧–⟦s18⟧** *quam diatessaron. Diatessaron vero*: a stop inside the sentence, both; one in English. Note *b* *Praescribat*.
+- **S148 · SECOND (⟦s17⟧–⟦s20⟧):** tone 2, diatessaron 3, diapente 4: but 3 and 2 joined make 6. **THIRD (⟦s21⟧–⟦s28⟧):** diatessaron 3, diapente 4; the tone 4/3. Three tones 64/27, less than 3: they do not fill the diatessaron, *quod est falsissimum*, since two tones and a lesser semitone fill it. *nulla ratione supplebunt* states the false result. ⟦s20⟧ *hanc rationem*: "reasoning".
+- **S149 · FOURTH, the diapente (⟦s29⟧–⟦s37⟧):** the diatessaron is not multiple; if the diapente were multiple and more than double, the diatessaron next below it would fall on a multiple; so the diapente could only be the double. Then the diatessaron is 3/2 and the tone 2 less 3/2, 4/3; two tones, 16/9, are more than 3/2. ⟦s29⟧ *scilicet ut sit locus*: the reason for *non locabitur in minimo*. ⟦s31⟧ *nec … potest*. **⟦s32⟧–⟦s34⟧** *Si igitur diapente in
+  minima … non potest. Non est enim … duplici. Sit igitur*: the *si* clause has no main clause but *Sit igitur sesquialtera* (of the diatessaron); two stops inside, both. One sentence; "[be]" supplied. ***quidquam minus a se duplici*** (both): *a se* is obscure, "of itself"; the sense is that no multiple is less than the double. ⟦s36⟧ *nulla ratione continget*. Every *major, minor, minus, ampliores, vincent* is right.
+- **S150 · ⟦p3⟧⟦s2⟧ *Sunt autem maxime sesquialtera et sesquitertia*** (both): *maximae*, "the greatest", is what the head and ⟦s1⟧ want. A real word that construes: crux only. **⟦s4⟧ POLARITY** *non est dubium quin … non efficiunt … nulla ratione concludunt*: carried; *quin* "that". *praeter* "except". ⟦s6⟧ *Aliter … non … nisi*. ⟦s7⟧ *hanc*: the double; note *g* *Duplicem*.
+- **S151 · f60** stands at the end of II.23 (both), but shows II.24: 9 to 6 the diapente, 8 to 6 the diatessaron, 9 to 8 the tone. The great arc has no word: *Sesquialter* is wanted. As printed.
+- **S152 · ⟦p5⟧⟦s2⟧ *majorem proportionem … esse … aptandum*** (both): gerund with an object. Note *h* *Aptandam* is the plain form. ⟦s4⟧ note *i* *Consonantia* "from the consonance diapente". **⟦s6⟧ *in sesquioctava ratione*:** the one place where *ratio* itself does duty for *proportio*; "account" (D2, 1102C). Note *j* *Comparatione* "comparison". ⟦s5⟧ *Sesquitertium … proportioni sesquialterae minuamus*. **Head XXIV** has no stop in 208.
+- **S153 · ⟦p7⟧⟦s1⟧** *diapente ac diapason*: one consonance, singular in English where the verb is of it.
+- **S154 · ⟦p9⟧⟦s1⟧ *alias quasdam consonantes*** (both): "certain other consonant ones"; note *a* *Consonantias* is smoother. **II.26 POLARITY.** *Minime*; *nec servat vel … vel*; *ne sit multiplex*; *neque eas simplices*; *neque duplum … neque triplum*; *inconsonum*; *nulla potest … proportio multiplicitatis*; *conjungi non posse*: every one carried. The diatessaron and diapason do **not** make a consonance: 8 to 3 is twice three and two thirds. ⟦s4⟧ *ullamne* "any". ⟦s9⟧ *qui octonarius*:
+  the relative with its noun. ⟦s10⟧ *Sed ne sit multiplex*: "that it be not".
+- **S155 · ⟦p11⟧⟦s1⟧ *Illud quoque quod inter duas … cadit*** (208 *quae*, P29): no main verb; "[is to be recognized]" from ⟦p9⟧⟦s1⟧. The two are 6 and 9 to 3. ⟦s4⟧ *quod nihil distabit utrum … sit*. Notes *c–f*: no change of sense; *d* *Consonantiae* gives "if the diatessaron be added to the consonance diapason". ⟦s6⟧ *de his multa Nicomachus*: "[says]" supplied. *posterius*: Ptolemy's answer is at V.7–10, above all V.8.
+
+### Negations
+Counted sentence by sentence, Latin against English, in the three chunks (and by a script): one for one but for 0012 ⟦p6⟧⟦s18⟧ (S140) and *quin* after *non est dubium, dubitari* (0013 ⟦p2⟧⟦s13⟧, ⟦p3⟧⟦s4⟧–⟦s5⟧), which is "that". "Unity", "unequal", "inconsonant", "discontinuous" are not counted. None dropped, none added.
+
+**For stint 7.** On p. 612, from CAPUT XXVII (1218B) on, with notes *g, h* and f63, is owed as running text.
