@@ -1,0 +1,319 @@
+{
+ "_note": "Stint-scoped plate-read record, D3 stint 1a for 7748, 2026-12-23. MERGE INTO data/plate-reads.json under works.7748. No page is 'full': every page is 'read' for its figures, notes, corners and column letters, in both printings; its running text is owed to the stint that translates it.",
+ "7748": {
+  "series": "pl",
+  "volume": 63,
+  "scan": "raw/scans/pl063-w2/patrologiaecurs208unkngoog.pdf; PDF page = (column + 7)/2, p587 = 1167/1168 to p614 = 1221/1222, no break (the printing the TEI transcribes)",
+  "second_witness": "raw/scans/pl063/pl063.pdf: (column + 11)/2, p589 to p616, no break; patrologiaecurs204unkngoog.pdf: (column + 19)/2, p593 to p620, same printing as 208: corners at 1179, 1193, 1207, 1221, the page recognised on all 28",
+  "reads": [
+   {
+    "page": "p587",
+    "from": "1167C",
+    "to": "1168D",
+    "depth": "read",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1167 / 1168",
+    "second_witness_page": "p589",
+    "found": "figures and notes only: no table or diagram of this work; foot notes abcdefghi, each read in both printings; running text NOT collated"
+   },
+   {
+    "page": "p588",
+    "from": "1169A",
+    "to": "1170D",
+    "depth": "read",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1169 / 1170",
+    "second_witness_page": "p590",
+    "found": "figures and notes only: no table or diagram of this work; foot notes abcdef, each read in both printings; running text NOT collated; the Greek of the Spartan decree read letter by letter at 600 dpi in both printings"
+   },
+   {
+    "page": "p589",
+    "from": "1171A",
+    "to": "1172D",
+    "depth": "read",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1171 / 1172",
+    "second_witness_page": "p591",
+    "found": "figures and notes only: no table or diagram of this work; foot notes abcde, each read in both printings; running text NOT collated"
+   },
+   {
+    "page": "p590",
+    "from": "1173A",
+    "to": "1174D",
+    "depth": "read",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1173 / 1174",
+    "second_witness_page": "p592",
+    "found": "figures and notes only: no table or diagram of this work; foot notes abcd, each read in both printings; running text NOT collated"
+   },
+   {
+    "page": "p591",
+    "from": "1175A",
+    "to": "1176D",
+    "depth": "read",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1175 / 1176",
+    "second_witness_page": "p593",
+    "found": "figures and notes only: no table or diagram of this work; foot notes abcd, each read in both printings; running text NOT collated"
+   },
+   {
+    "page": "p592",
+    "from": "1177A",
+    "to": "1178D",
+    "depth": "read",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1177 / 1178",
+    "second_witness_page": "p594",
+    "found": "figures and notes only: figures f01, f02; foot notes abcdefg, each read in both printings; running text NOT collated"
+   },
+   {
+    "page": "p593",
+    "from": "1179A",
+    "to": "1180D",
+    "depth": "read",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1179 / 1180",
+    "second_witness_page": "p595",
+    "found": "figures and notes only: figures f03, f04, f05, f06, f07, f08, f09; foot notes ab, each read in both printings; running text NOT collated"
+   },
+   {
+    "page": "p594",
+    "from": "1181A",
+    "to": "1182D",
+    "depth": "read",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1181 / 1182",
+    "second_witness_page": "p596",
+    "found": "figures and notes only: figures f10, f11; foot notes abcde, each read in both printings; running text NOT collated"
+   },
+   {
+    "page": "p595",
+    "from": "1183A",
+    "to": "1184D",
+    "depth": "read",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1183 / 1184",
+    "second_witness_page": "p597",
+    "found": "figures and notes only: figures f12, f13, f14; foot notes abcd, each read in both printings; running text NOT collated"
+   },
+   {
+    "page": "p596",
+    "from": "1185A",
+    "to": "1186D",
+    "depth": "read",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1185 / 1186",
+    "second_witness_page": "p598",
+    "found": "figures and notes only: figures f15, f16, f17; foot notes ab, each read in both printings; running text NOT collated"
+   },
+   {
+    "page": "p597",
+    "from": "1187A",
+    "to": "1188D",
+    "depth": "read",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1187 / 1188",
+    "second_witness_page": "p599",
+    "found": "figures and notes only: figures f18, f19; foot notes ab, each read in both printings; running text NOT collated"
+   },
+   {
+    "page": "p598",
+    "from": "1189A",
+    "to": "1190D",
+    "depth": "read",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1189 / 1190",
+    "second_witness_page": "p600",
+    "found": "figures and notes only: figures f20, f21, f22, f23; foot notes abcde, each read in both printings; running text NOT collated"
+   },
+   {
+    "page": "p599",
+    "from": "1191A",
+    "to": "1192D",
+    "depth": "read",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1191 / 1192",
+    "second_witness_page": "p601",
+    "found": "figures and notes only: figures f24, f25; foot notes abcd, each read in both printings; running text NOT collated"
+   },
+   {
+    "page": "p600",
+    "from": "1193A",
+    "to": "1194D",
+    "depth": "read",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1193 / 1194",
+    "second_witness_page": "p602",
+    "found": "figures and notes only: no table or diagram of this work; foot notes abcdefghijklmno, each read in both printings; running text NOT collated"
+   },
+   {
+    "page": "p601",
+    "from": "1195A",
+    "to": "1196D",
+    "depth": "read",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1195 / 1196",
+    "second_witness_page": "p603",
+    "found": "figures and notes only: no table or diagram of this work; foot notes abcdefa, each read in both printings; running text NOT collated"
+   },
+   {
+    "page": "p602",
+    "from": "1197A",
+    "to": "1198D",
+    "depth": "read",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1197 / 1198",
+    "second_witness_page": "p604",
+    "found": "figures and notes only: figures f26, f27, f28; foot notes abcdef, each read in both printings; running text NOT collated"
+   },
+   {
+    "page": "p603",
+    "from": "1199A",
+    "to": "1200D",
+    "depth": "read",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1199 / 1200",
+    "second_witness_page": "p605",
+    "found": "figures and notes only: figures f29, f30, f31, f32, f33, f34; foot notes abcdef, each read in both printings; running text NOT collated"
+   },
+   {
+    "page": "p604",
+    "from": "1201A",
+    "to": "1202D",
+    "depth": "read",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1201 / 1202",
+    "second_witness_page": "p606",
+    "found": "figures and notes only: figures f35, f36, f37, f38, f39; foot notes abcdef, each read in both printings; running text NOT collated"
+   },
+   {
+    "page": "p605",
+    "from": "1203A",
+    "to": "1204D",
+    "depth": "read",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1203 / 1204",
+    "second_witness_page": "p607",
+    "found": "figures and notes only: figures f40, f41, f42, f43; foot notes abcdefghi, each read in both printings; running text NOT collated"
+   },
+   {
+    "page": "p606",
+    "from": "1205A",
+    "to": "1206D",
+    "depth": "read",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1205 / 1206",
+    "second_witness_page": "p608",
+    "found": "figures and notes only: figures f44; foot notes abcde, each read in both printings; running text NOT collated"
+   },
+   {
+    "page": "p607",
+    "from": "1207A",
+    "to": "1208D",
+    "depth": "read",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1207 / 1208",
+    "second_witness_page": "p609",
+    "found": "figures and notes only: figures f45, f46, f47, f48, f49, f50, f51, f52, f53; foot notes abcdefghi, each read in both printings; running text NOT collated"
+   },
+   {
+    "page": "p608",
+    "from": "1209A",
+    "to": "1210D",
+    "depth": "read",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1209 / 1210",
+    "second_witness_page": "p610",
+    "found": "figures and notes only: figures f54, f55, f56; foot notes abcdefghijklmn, each read in both printings; running text NOT collated"
+   },
+   {
+    "page": "p609",
+    "from": "1211A",
+    "to": "1212D",
+    "depth": "read",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1211 / 1212",
+    "second_witness_page": "p611",
+    "found": "figures and notes only: figures f57; foot notes abcdefghijk, each read in both printings; running text NOT collated"
+   },
+   {
+    "page": "p610",
+    "from": "1213A",
+    "to": "1214D",
+    "depth": "read",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1213 / 1214",
+    "second_witness_page": "p612",
+    "found": "figures and notes only: figures f58, f59; foot notes abcdefgh, each read in both printings; running text NOT collated"
+   },
+   {
+    "page": "p611",
+    "from": "1215A",
+    "to": "1216D",
+    "depth": "read",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1215 / 1216",
+    "second_witness_page": "p613",
+    "found": "figures and notes only: figures f60; foot notes abcdefghijk, each read in both printings; running text NOT collated"
+   },
+   {
+    "page": "p612",
+    "from": "1217A",
+    "to": "1218D",
+    "depth": "read",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1217 / 1218",
+    "second_witness_page": "p614",
+    "found": "figures and notes only: figures f61, f62, f63; foot notes abcdefgh, each read in both printings; running text NOT collated"
+   },
+   {
+    "page": "p613",
+    "from": "1219A",
+    "to": "1220D",
+    "depth": "read",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1219 / 1220",
+    "second_witness_page": "p615",
+    "found": "figures and notes only: figures f64, f65, f66, f67; foot notes abcdef, each read in both printings; running text NOT collated"
+   },
+   {
+    "page": "p614",
+    "from": "1221A",
+    "to": "1222D",
+    "depth": "read",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1221 / 1222",
+    "second_witness_page": "p616",
+    "found": "figures and notes only: figures f68, f69, f70, f71, f72; foot notes abc, each read in both printings; running text NOT collated"
+   }
+  ]
+ }
+}

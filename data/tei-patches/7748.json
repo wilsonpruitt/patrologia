@@ -1,0 +1,527 @@
+{
+ "note": "PL 63.1167C-1300B, Boethius De musica (7748). D3 stint 1a, 2026-12-23: cols 1167C-1222 only; stint 1b adds its own, numbered on, BEFORE the work is chunked. Applied in this order. This TEI transcribes the second printing (pl063-w2, 204 and 208 copies). Kinds: words the TEI or the broken 208 type lost, each read on both printings; column marks; the list of strings at 1190 and Glareanus's sentence at 1220; paragraph splits at the tables and diagrams, which the TEI drops (data/plate-figures/7748.tsv). Reasoning: src/english/7748/cruces.md section 2.",
+ "patches": [
+  {
+   "col": "1169D",
+   "find": "ἀτιμάσδει, καὶ τὰν διὰ τᾶν",
+   "replace": "ἀτιμάσδει, καὶ, τὰν διὰ τᾶν",
+   "why": "P1. 1169D: the comma after καὶ stands in both printings (read at 600 dpi)"
+  },
+  {
+   "col": "1175D",
+   "find": "partim inaequalia.\n<pb n=\"1175D\"/>",
+   "replace": "partim inaequalia.\n<pb n=\"1173D\"/>",
+   "why": "P2. 1173D: misprinted column mark in the TEI (1175D between 1173C and 1174A); the plate prints D in col. 1173, both printings"
+  },
+  {
+   "col": "1175C",
+   "find": "diatessaron insonis.",
+   "replace": "diatessaron in sonis.",
+   "why": "P3. 1175C: 208 prints \"insonis\" in one word, which is no word; pl063 \"in sonis\", answered by \"in vocibus\" (E11)"
+  },
+  {
+   "col": "1177C",
+   "find": "esse probatus\n<pb n=\"1177C\"/> \n",
+   "replace": "esse probatus\n",
+   "why": "P4. 1177C: duplicate column mark; the letter C stands beside the square figure, so the first words of the band are CAPUT XI, where the TEI has the mark again"
+  },
+  {
+   "col": "1178B",
+   "find": "Arithmeticae.</hi> \n<pb n=\"1178C\"/> \n",
+   "replace": "Arithmeticae.</hi>\n",
+   "why": "P5. 1178C: duplicate column mark; the letter C stands beside the arcs, so the first words of the band are \"[col-]ligamus\", where the TEI has the mark again"
+  },
+  {
+   "col": "1179A",
+   "find": "paladibus vel quietis",
+   "replace": "paludibus vel quietis",
+   "why": "P6. 1179A: digitization: both printings \"paludibus\" (the u worn in 208)"
+  },
+  {
+   "col": "1179B",
+   "find": "eisdem undu is rotundatur",
+   "replace": "eisdem undulis rotundatur",
+   "why": "P7. 1179B: 208 has lost the l; pl063 \"undulis\""
+  },
+  {
+   "col": "1182B",
+   "find": "Diatessaron a diapente tono atstare.",
+   "replace": "Diatessaron a diapente tono distare.",
+   "why": "P8. 1182B: head: the first letters broken in 208; pl063 \"distare\""
+  },
+  {
+   "col": "1183B",
+   "find": "De additone chordarum",
+   "replace": "De additione chordarum",
+   "why": "P9. 1183B: head: 208 prints the non-word \"additone\"; pl063 \"additione\" (E11)"
+  },
+  {
+   "col": "1190C",
+   "find": "ac semitonio partiremur. Diciturque in hoc genere\n<pb n=\"1190C\"/>",
+   "replace": "ac semitonio partiremur. Diciturque in hoc genere\n<pb n=\"1190D\"/>",
+   "why": "P10. 1190D: the TEI repeats the mark 1190C; the words head the lower block of col. 1190, where pl063 prints D (208 prints no letter there)"
+  },
+  {
+   "col": "1190C",
+   "find": "<p>Hoc igitur modo per singula tetrachorda",
+   "replace": "<p><pb n=\"1189D\"/>Hoc igitur modo per singula tetrachorda",
+   "why": "P11. 1189D: missing column mark; under the page-wide list the page starts again in col. 1189, and pl063 prints the D at that height (208 prints none). A descent, as at 1177C"
+  },
+  {
+   "col": "1192B",
+   "find": "se pleno differre tono",
+   "replace": "se pleno differunt tono",
+   "why": "P12. 1192B: 208 prints \"differre\", which leaves \"quae\" without a verb; pl063 \"differunt\" (E11)"
+  },
+  {
+   "col": "1192C",
+   "find": "meten quasi quoddam",
+   "replace": "neten quasi quoddam",
+   "why": "P13. 1192C: digitization: both printings \"neten\""
+  },
+  {
+   "col": "1192D",
+   "find": "ille coeli stellifercursus",
+   "replace": "ille coeli stellifer cursus",
+   "why": "P14. 1192D: 208 runs two words together; pl063 \"stellifer cursus\" (E11)"
+  },
+  {
+   "col": "1193A",
+   "find": "divisione tracta vero, erit",
+   "replace": "divisione tractavero, erit",
+   "why": "P15. 1193A: digitization: one word in both printings"
+  },
+  {
+   "col": "1197B",
+   "find": "<p>Ac de ea quidem quantitate discreta",
+   "replace": "<p><pb n=\"1197C\"/>Ac de ea quidem quantitate discreta",
+   "why": "P16. 1197C: missing column mark; pl063 prints the C beside the head of chapter IV, so these are the first words of the band (208 has lost the letter)"
+  },
+  {
+   "col": "1197C",
+   "find": "multiplex superparticularis, e\nmultiplex superpartiens",
+   "replace": "multiplex superparticularis, et\nmultiplex superpartiens",
+   "why": "P17. 1197B: 208 has lost the t at the line end; pl063 \"et\""
+  },
+  {
+   "col": "1202A",
+   "find": "praecedunt, quote\nloco ipsi",
+   "replace": "praecedunt, quoto\nloco ipsi",
+   "why": "P18. 1202A: 208 prints \"quote\", or an o with a broken foot; pl063 \"quoto\", with \"loco\" (E11)"
+  },
+  {
+   "col": "1204C",
+   "find": "ante aeque pluralitatia\naugmentum",
+   "replace": "ante aequae pluralitatis\naugmentum",
+   "why": "P19. 1204C: \"pluralitatia\" is a digitization slip, both printings \"pluralitatis\"; 208 prints the adverb \"aeque\", which leaves the noun without its adjective; pl063 \"aequae\", as \"aequa pluralitas\" just before (E11)"
+  },
+  {
+   "col": "1205A",
+   "find": "et sesquitertius conjungantur duplicem",
+   "replace": "et sesquitertius si conjungantur duplicem",
+   "why": "P20. 1205A: 208 omits \"si\", without which \"creant\" has no clause to follow; pl063 \"si conjungantur\" (E11)"
+  },
+  {
+   "col": "1205D",
+   "find": "in qua aeque sunt differentiae",
+   "replace": "in qua aequae sunt differentiae",
+   "why": "P21. 1205D: digitization: both printings \"aequae\", as in the next clause"
+  },
+  {
+   "col": "1207A",
+   "find": "speculandum est, quod unitas fuerit",
+   "replace": "speculandum est, quod si unitas fuerit",
+   "why": "P22. 1207A: digitization: both printings \"quod si unitas\""
+  },
+  {
+   "col": "1207C",
+   "find": "lertio. Tertius autem primo, duobus secundis ac terlio,",
+   "replace": "tertio. Tertius autem primo, duobus secundis ac tertio,",
+   "why": "P23. 1207C: \"tertio\" twice in pl063; the t broken to an l in 208 both times"
+  },
+  {
+   "col": "1208C",
+   "find": "est subjecta\ndescriptio.\n\n<pb n=\"1208C\"/> \nSed ingressi",
+   "replace": "est subjecta\ndescriptio.\n\n<pb n=\"1208D\"/> \nSed ingressi",
+   "why": "P24. 1208D: the TEI repeats the mark 1208C; both printings have D here, at the head of the table"
+  },
+  {
+   "col": "1208D",
+   "find": "ordine termino\nrum inter",
+   "replace": "ordine terminorum\ninter",
+   "why": "P25. 1208D: 208 has lost the hyphen at the line end; pl063 \"termino-rum\""
+  },
+  {
+   "col": "1214A",
+   "find": "in multiplici genere linaequalitatis",
+   "replace": "in multiplici genere inaequalitatis",
+   "why": "P26. 1214A: digitization: \"inaequalitatis\" in pl063, the i thickened in 208"
+  },
+  {
+   "col": "1215B",
+   "find": "Duo enim toni ac semilonium",
+   "replace": "Duo enim toni ac semitonium",
+   "why": "P27. 1215B: \"semitonium\" in pl063; the t broken to an l in 208"
+  },
+  {
+   "col": "1217A",
+   "find": "alias quasdam\n consonantes efficere. Nam",
+   "replace": "alias quasdam\n consonantes efficiant. Nam",
+   "why": "P28. 1217A: 208 prints \"efficere\", an infinitive with a nominative after \"quod\"; pl063 \"efficiant\" (E11)"
+  },
+  {
+   "col": "1217C",
+   "find": "Illud quoque quae inter duas sibi",
+   "replace": "Illud quoque quod inter duas sibi",
+   "why": "P29. 1217C: 208 \"quae\", which agrees with nothing; pl063 \"quod\", with \"illud\" and \"duplum\" (E11)"
+  },
+  {
+   "col": "1220B",
+   "find": "apotome nun\ncupatur a Graecis",
+   "replace": "apotome nuncupatur\na Graecis",
+   "why": "P30. 1220B: one word over the line end; pl063 \"nun-cupatur\", the hyphen lost in 208"
+  },
+  {
+   "col": "1220C",
+   "find": "quarto minor pars\ndimidio",
+   "replace": "quanto minor pars\ndimidio",
+   "why": "P31. 1220C: 208 \"quarto\", which has no sense before \"tanto\"; pl063 \"quanto\" (E11)"
+  },
+  {
+   "col": "1220C",
+   "find": "apotome dicitur. In\nquibus possit",
+   "replace": "apotome dicitur, in\nquibus possit",
+   "why": "P32. 1220C: 208 sets a full stop and a capital inside the clause; pl063 \"dicitur, in quibus\" (E11)"
+  },
+  {
+   "col": "1222A",
+   "find": "primum octupiis terminis",
+   "replace": "primum octuplis terminis",
+   "why": "P33. 1222A: digitization: both printings \"octuplis\""
+  },
+  {
+   "col": "1220B",
+   "find": "<note>(Pinxissem",
+   "replace": "(Pinxissem",
+   "why": "P34. 1220B: Glareanus's added sentence stands in the text of the page, in round brackets, keyed f; the TEI makes it a note. Opening tag"
+  },
+  {
+   "col": "1220B",
+   "find": "comperies.)</note>",
+   "replace": "comperies.)",
+   "why": "P35. 1220B: the closing tag of the same"
+  },
+  {
+   "col": "1190C",
+   "find": "<p>DIATONICUM. CHROMATICUM. ENHARMONIUM.</p>\n<list>\n<item> <hi>Proslambanomenos. Proslambanomenos. Proslambanomenos.</hi> </item>\n<item> <hi>Hypate hypaton. Hypate hypaton. Hypate hypaton.</hi> </item>\n<item> <hi>Parhypate hypaton. Parhypate hypaton. Parhypate hypaton.</hi> </item>\n<item> <hi>Lichanos hypaton diatonos. Lichanos hypaton chromaticae. Lichanos hypaton enharmonios.</hi> </item>\n<item> <hi>Hypate meson. Hypate meson. Hypate meson.</hi> </item>\n<item> <hi>Parhypate meson. Parhypate meson. Parhypate meson.</hi> </item>\n<item> <hi>Lichanos meson diatonos. Lichanos meson chromaticae. Lichanos meson enharmonios.</hi> </item>\n<item> <hi>Mese. Mese. Mese.</hi> </item>\n<item> <hi>Trite synemmenon. Trite synemmenon. Trite synemmenon.</hi> </item>\n<item> <hi>Paranete synemmenon diatonos. Paranete synemmenon chromaticae. Paranete synemmenon enharmonios.</hi> </item>\n<item> <hi>Nete synemmenon. Nete synemmenon. Nete synemmenon.</hi> </item>\n<item> <hi>Paramese. Paramese. Paramese.</hi> </item>\n<item> <hi>Trite diezeugmenon. Trite diezeugmenon. Trite diezeugmenon.</hi> </item>\n<item> <hi>Paranete diezeugmenon diatonos. Paranete diezeugmenon chromaticae. Paranete diezeugmen. enharmonios.</hi> </item>\n<item> <hi>Nete diezeugmenon. Nete diezeugmenon. Nete diezeugmenon.</hi> </item>\n<item> <hi>Trite hyperboleon. Trite hyperboleon. Trite hyperboleon.</hi> </item>\n<item> <hi>Paranete hyperboleon diatonos. Paranete hyperboleon chromaticae. Paranete hyperboleon enharmonios.</hi> </item>\n<item> <hi>Nete hyperboleon. Nete hyperboleon. Nete hyperboleon.</hi> </item>\n          </list>\n",
+   "replace": "",
+   "why": "P36. 1190C: the three columns of strings, which the TEI runs together row by row in a <list>, stand in the text as the table f23 (data/plate-figures/7748/f23.html), as the page prints them; no word is lost"
+  },
+  {
+   "col": "1182C",
+   "find": "formata descriptio, 192, 216, 243, 256, 288.\n\n<pb n=\"1182D\"/> \nIn superiore igitur descriptione, 192",
+   "replace": "formata descriptio, 192, 216, 243, 256, 288.\n</p>\n<p><pb n=\"1182D\"/>In superiore igitur descriptione, 192",
+   "why": "Split 1. 1182C: paragraph split where the plate sets f11 (figure) between these words, both printings; the TEI drops it and runs the text on"
+  },
+  {
+   "col": "1183C",
+   "find": "Cujus quadrichordi\nMercurius dicitur inventor.\n\n<pb n=\"1183D\"/> \nQuintam vero chordam",
+   "replace": "Cujus quadrichordi\nMercurius dicitur inventor.\n</p>\n<p><pb n=\"1183D\"/>Quintam vero chordam",
+   "why": "Split 2. 1183C: paragraph split where the plate sets f12 (figure) between these words, both printings; the TEI drops it and runs the text on"
+  },
+  {
+   "col": "1184B",
+   "find": "ut sit\ndescriptio haec.\n \n\n<pb n=\"1184C\"/>\nHis octavam Samius",
+   "replace": "ut sit\ndescriptio haec.\n</p>\n<p><pb n=\"1184C\"/>His octavam Samius",
+   "why": "Split 3. 1184B: paragraph split where the plate sets f13 (figure) between these words, both printings; the TEI drops it and runs the text on"
+  },
+  {
+   "col": "1184C",
+   "find": "additionem, hoc modo:\n\n<pb n=\"1184D\"/> \n\n<pb n=\"1185A\"/>\nIn superioribus igitur duabus",
+   "replace": "additionem, hoc modo:\n<pb n=\"1184D\"/>\n</p>\n<p><pb n=\"1185A\"/>In superioribus igitur duabus",
+   "why": "Split 4. 1184C: paragraph split where the plate sets f14 (figure) between these words, both printings; the TEI drops it and runs the text on"
+  },
+  {
+   "col": "1186B",
+   "find": "ut sit descriptio hoc modo:\n\n<pb n=\"1186C\"/> \nEst igitur hic inter",
+   "replace": "ut sit descriptio hoc modo:\n</p>\n<p><pb n=\"1186C\"/>Est igitur hic inter",
+   "why": "Split 5. 1186B: paragraph split where the plate sets f16 (figure) between these words, both printings; the TEI drops it and runs the text on"
+  },
+  {
+   "col": "1186C",
+   "find": "synemmenon hoc modo:\n\n<pb n=\"1186D\"/> \n\n<pb n=\"1187A\"/>\nSed quoniam in hac vel",
+   "replace": "synemmenon hoc modo:\n<pb n=\"1186D\"/>\n</p>\n<p><pb n=\"1187A\"/>Sed quoniam in hac vel",
+   "why": "Split 6. 1186C: paragraph split where the plate sets f17 (figure) between these words, both printings; the TEI drops it and runs the text on"
+  },
+  {
+   "col": "1187A",
+   "find": "hyperboleon vocatum est hoc\nmodo:\n\n<pb n=\"1187B\"/> \n\n<pb n=\"1187C\"/>\nSed quoniam rursus mese",
+   "replace": "hyperboleon vocatum est hoc\nmodo:\n<pb n=\"1187B\"/>\n</p>\n<p><pb n=\"1187C\"/>Sed quoniam rursus mese",
+   "why": "Split 7. 1187A: paragraph split where the plate sets f18 (figure) between these words, both printings; the TEI drops it and runs the text on"
+  },
+  {
+   "col": "1191B",
+   "find": "in hoc tetrachordo:\n \n Hoc igitur est unum",
+   "replace": "in hoc tetrachordo:\n</p>\n<p><pb n=\"1191C\"/>Hoc igitur est unum",
+   "why": "Split 8. 1191B: paragraph split where the plate sets f24 (figure) between these words, both printings; the TEI drops it and runs the text on. The missing column mark 1191C is supplied here: the letter stands beside the figure, so these are the first words of the band"
+  },
+  {
+   "col": "1197C",
+   "find": "ut\nsubjecta descriptio docet.\n \nSi vero superparticularem",
+   "replace": "ut\nsubjecta descriptio docet.\n</p>\n<p><pb n=\"1197D\"/>Si vero superparticularem",
+   "why": "Split 9. 1197C: paragraph split where the plate sets f26 (figure) between these words, both printings; the TEI drops it and runs the text on. The missing column mark 1197D is supplied here: the letter stands beside the figure, so these are the first words of the band"
+  },
+  {
+   "col": "1198A",
+   "find": "quod monstrat\nsubjecta descriptio.\n \n\n<pb n=\"1198B\"/>\nSuperpartientes autem tali",
+   "replace": "quod monstrat\nsubjecta descriptio.\n</p>\n<p><pb n=\"1198B\"/>Superpartientes autem tali",
+   "why": "Split 10. 1198A: paragraph split where the plate sets f27 (figure) between these words, both printings; the TEI drops it and runs the text on"
+  },
+  {
+   "col": "1198B",
+   "find": "superquadripartientem, idemque in caeteris.\n \nAd hunc ordinem spectans",
+   "replace": "superquadripartientem, idemque in caeteris.\n</p>\n<p><pb n=\"1198C\"/>Ad hunc ordinem spectans",
+   "why": "Split 11. 1198B: paragraph split where the plate sets f28 (figure) between these words, both printings; the TEI drops it and runs the text on. The missing column mark 1198C is supplied here: the letter stands beside the figure, so these are the first words of the band (the letter in pl063 only)"
+  },
+  {
+   "col": "1199A",
+   "find": "quorum est ista\ndescriptio:\n\n<pb n=\"1199B\"/> \nSuperius igitur dispositus",
+   "replace": "quorum est ista\ndescriptio:\n</p>\n<p><pb n=\"1199B\"/>Superius igitur dispositus",
+   "why": "Split 12. 1199A: paragraph split where the plate sets f29 (table) between these words, both printings; the TEI drops it and runs the text on"
+  },
+  {
+   "col": "1199B",
+   "find": "ut 4, 9, 16, et caeteri.\n \nSi igitur continuum quadratum",
+   "replace": "ut 4, 9, 16, et caeteri.\n</p>\n<p>Si igitur continuum quadratum",
+   "why": "Split 13. 1199B: paragraph split where the plate sets f30 (figure) between these words, both printings; the TEI drops it and runs the text on"
+  },
+  {
+   "col": "1199C",
+   "find": "Idemque est in caeteris.\n \nQuod si non sint continui",
+   "replace": "Idemque est in caeteris.\n</p>\n<p>Quod si non sint continui",
+   "why": "Split 14. 1199C: paragraph split where the plate sets f31 (figure) between these words, both printings; the TEI drops it and runs the text on"
+  },
+  {
+   "col": "1200B",
+   "find": "subjecta descriptio monet.\n \nNam unitas in secundo",
+   "replace": "subjecta descriptio monet.\n</p>\n<p>Nam unitas in secundo",
+   "why": "Split 15. 1200B: paragraph split where the plate sets f32 (table) between these words, both printings; the TEI drops it and runs the text on"
+  },
+  {
+   "col": "1200C",
+   "find": "notatur esse\nproportio.\n \nAtque id si de triplis",
+   "replace": "notatur esse\nproportio.\n</p>\n<p>Atque id si de triplis",
+   "why": "Split 16. 1200C: paragraph split where the plate sets f33 (table) between these words, both printings; the TEI drops it and runs the text on"
+  },
+  {
+   "col": "1200D",
+   "find": "disponantur in ordinem hoc\nmodo:\n \nSuperbipartiens igitur ex",
+   "replace": "disponantur in ordinem hoc\nmodo:\n</p>\n<p>Superbipartiens igitur ex",
+   "why": "Split 17. 1200D: paragraph split where the plate sets f34 (table) between these words, both printings; the TEI drops it and runs the text on"
+  },
+  {
+   "col": "1201B",
+   "find": "duplorum subjecta descriptio.\n\n<pb n=\"1201C\"/> \nIn superiore igitur descriptione binarius",
+   "replace": "duplorum subjecta descriptio.\n</p>\n<p><pb n=\"1201C\"/>In superiore igitur descriptione binarius",
+   "why": "Split 18. 1201B: paragraph split where the plate sets f35 (table) between these words, both printings; the TEI drops it and runs the text on"
+  },
+  {
+   "col": "1201C",
+   "find": "similis in triplo descriptio.\n\n<pb n=\"1201D\"/> \nIn superiore igitur descriptione sesquitertias",
+   "replace": "similis in triplo descriptio.\n<pb n=\"1201D\"/>\n</p>\n<p>In superiore igitur descriptione sesquitertias",
+   "why": "Split 19. 1201C: paragraph split where the plate sets f36 (table) between these words, both printings; the TEI drops it and runs the text on"
+  },
+  {
+   "col": "1202A",
+   "find": "acumen mentis exerceat.\n \n\n<pb n=\"1202B\"/>\nHaec igitur speculatio",
+   "replace": "acumen mentis exerceat.\n</p>\n<p><pb n=\"1202B\"/>Haec igitur speculatio",
+   "why": "Split 20. 1202A: paragraph split where the plate sets f37 (table) between these words, both printings; the TEI drops it and runs the text on"
+  },
+  {
+   "col": "1202C",
+   "find": "naturalis, unitate multiplicatus.\n \nMinimae igitur proportiones",
+   "replace": "naturalis, unitate multiplicatus.\n</p>\n<p>Minimae igitur proportiones",
+   "why": "Split 21. 1202C: paragraph split where the plate sets f38 (table) between these words, both printings; the TEI drops it and runs the text on"
+  },
+  {
+   "col": "1202D",
+   "find": "qui disponuntur hoc modo:\n \nInvenimus igitur duas",
+   "replace": "qui disponuntur hoc modo:\n</p>\n<p>Invenimus igitur duas",
+   "why": "Split 22. 1202D: paragraph split where the plate sets f39 (table) between these words, both printings; the TEI drops it and runs the text on"
+  },
+  {
+   "col": "1203A",
+   "find": "Disponantur igitur hoc modo:\n \nAtque hic modus erit",
+   "replace": "Disponantur igitur hoc modo:\n</p>\n<p>Atque hic modus erit",
+   "why": "Split 23. 1203A: paragraph split where the plate sets f40 (table) between these words, both printings; the TEI drops it and runs the text on"
+  },
+  {
+   "col": "1203A",
+   "find": "ternarius ad se\ninvicem comparati.\n \n\n<pb n=\"1203B\"/>\nAtque ad hunc modum multiplices",
+   "replace": "ternarius ad se\ninvicem comparati.\n</p>\n<p><pb n=\"1203B\"/>Atque ad hunc modum multiplices",
+   "why": "Split 24. 1203A: paragraph split where the plate sets f41 (table) between these words, both printings; the TEI drops it and runs the text on"
+  },
+  {
+   "col": "1203D",
+   "find": "qui disponatur hoc\nmodo:\n \nIn hoc igitur manifestum",
+   "replace": "qui disponatur hoc\nmodo:\n</p>\n<p>In hoc igitur manifestum",
+   "why": "Split 25. 1203D: paragraph split where the plate sets f42 (table) between these words, both printings; the TEI drops it and runs the text on"
+  },
+  {
+   "col": "1204A",
+   "find": "et disponantur hoc\nmodo:\n\n<pb n=\"1204B\"/> \nMinores igitur sunt",
+   "replace": "et disponantur hoc\nmodo:\n</p>\n<p><pb n=\"1204B\"/>Minores igitur sunt",
+   "why": "Split 26. 1204A: paragraph split where the plate sets f43 (table) between these words, both printings; the TEI drops it and runs the text on"
+  },
+  {
+   "col": "1206A",
+   "find": "Quarum haec subjiciamus\nexempla:\n \nNon vero ignoramus",
+   "replace": "Quarum haec subjiciamus\nexempla:\n</p>\n<p>Non vero ignoramus",
+   "why": "Split 27. 1206A: paragraph split where the plate sets f44 (table) between these words, both printings; the TEI drops it and runs the text on"
+  },
+  {
+   "col": "1207A",
+   "find": "eritque\ndispositio talis:\n \nRursus sint tres binarii",
+   "replace": "eritque\ndispositio talis:\n</p>\n<p>Rursus sint tres binarii",
+   "why": "Split 28. 1207A: paragraph split where the plate sets f45 (table) between these words, both printings; the TEI drops it and runs the text on"
+  },
+  {
+   "col": "1207A",
+   "find": "et erit dispositio haec:\n \n Sed in his hoc speculandum",
+   "replace": "et erit dispositio haec:\n</p>\n<p>Sed in his hoc speculandum",
+   "why": "Split 29. 1207A: paragraph split where the plate sets f46 (table) between these words, both printings; the TEI drops it and runs the text on"
+  },
+  {
+   "col": "1207B",
+   "find": "ac deinceps\nin hunc modum:\n \nEst etiam alia proportionalitatem",
+   "replace": "ac deinceps\nin hunc modum:\n</p>\n<p>Est etiam alia proportionalitatem",
+   "why": "Split 30. 1207B: paragraph split where the plate sets f47 (table) between these words, both printings; the TEI drops it and runs the text on"
+  },
+  {
+   "col": "1207C",
+   "find": "id est quatuor.\n \nHic igitur terminorum differentiam",
+   "replace": "id est quatuor.\n</p>\n<p>Hic igitur terminorum differentiam",
+   "why": "Split 31. 1207C: paragraph split where the plate sets f48 (table) between these words, both printings; the TEI drops it and runs the text on"
+  },
+  {
+   "col": "1207C",
+   "find": "id est octonarius.\n\n<pb n=\"1207D\"/> \nHic quoque binarius",
+   "replace": "id est octonarius.\n</p>\n<p><pb n=\"1207D\"/>Hic quoque binarius",
+   "why": "Split 32. 1207C: paragraph split where the plate sets f49 (table) between these words, both printings; the TEI drops it and runs the text on"
+  },
+  {
+   "col": "1207D",
+   "find": "superiorum subtus.\n \nIn his ergo ternarius",
+   "replace": "superiorum subtus.\n</p>\n<p>In his ergo ternarius",
+   "why": "Split 33. 1207D: paragraph split where the plate sets f50 (table) between these words, both printings; the TEI drops it and runs the text on"
+  },
+  {
+   "col": "1208B",
+   "find": "hoc modo sint unitates.\n \nConstituatur igitur primus",
+   "replace": "hoc modo sint unitates.\n</p>\n<p>Constituatur igitur primus",
+   "why": "Split 34. 1208B: paragraph split where the plate sets f51 (table) between these words, both printings; the TEI drops it and runs the text on"
+  },
+  {
+   "col": "1208C",
+   "find": "ut subjectae descriptiones\nmonent.\n \nQuod si facienda est",
+   "replace": "ut subjectae descriptiones\nmonent.\n</p>\n<p>Quod si facienda est",
+   "why": "Split 35. 1208C: paragraph split where the plate sets f52 (table) between these words, both printings; the TEI drops it and runs the text on"
+  },
+  {
+   "col": "1208C",
+   "find": "ut est subjecta\ndescriptio.\n\n<pb n=\"1208D\"/> \nSed ingressi harmonicam",
+   "replace": "ut est subjecta\ndescriptio.\n<pb n=\"1208D\"/>\n</p>\n<p>Sed ingressi harmonicam",
+   "why": "Split 36. 1208C: paragraph split where the plate sets f53 (table) between these words, both printings; the TEI drops it and runs the text on"
+  },
+  {
+   "col": "1208D",
+   "find": "inter se differentiae disponantur.\n\n<pb n=\"1209A\"/> \nVidesne igitur",
+   "replace": "inter se differentiae disponantur.\n<pb n=\"1209A\"/>\n</p>\n<p>Videsne igitur",
+   "why": "Split 37. 1208D: paragraph split where the plate sets f54 (figure) between these words, both printings; the TEI drops it and runs the text on"
+  },
+  {
+   "col": "1209C",
+   "find": "24, 18, 16,\n12, 9.\n\n<pb n=\"1209D\"/> \nSunt igitur diatessaron",
+   "replace": "24, 18, 16,\n12, 9.\n</p>\n<p><pb n=\"1209D\"/>Sunt igitur diatessaron",
+   "why": "Split 38. 1209C: paragraph split where the plate sets f55 (figure) between these words, both printings; the TEI drops it and runs the text on"
+  },
+  {
+   "col": "1212A",
+   "find": "Sitque haec formula:\n\n<pb n=\"1212B\"/> \nEt ad hunc modum",
+   "replace": "Sitque haec formula:\n</p>\n<p><pb n=\"1212B\"/>Et ad hunc modum",
+   "why": "Split 39. 1212A: paragraph split where the plate sets f57 (figure) between these words, both printings; the TEI drops it and runs the text on"
+  },
+  {
+   "col": "1212D",
+   "find": "principium teneat hoc modo:\n\n<pb n=\"1213A\"/> \nSed quamvis ita sese",
+   "replace": "principium teneat hoc modo:\n<pb n=\"1213A\"/>\n</p>\n<p>Sed quamvis ita sese",
+   "why": "Split 40. 1212D: paragraph split where the plate sets f58 (figure) between these words, both printings; the TEI drops it and runs the text on"
+  },
+  {
+   "col": "1217B",
+   "find": "termini hi, 3, 6, 8.\n\n<pb n=\"1217C\"/> \nIllud quoque quod inter",
+   "replace": "termini hi, 3, 6, 8.\n</p>\n<p><pb n=\"1217C\"/>Illud quoque quod inter",
+   "why": "Split 41. 1217B: paragraph split where the plate sets f61 (figure) between these words, both printings; the TEI drops it and runs the text on"
+  },
+  {
+   "col": "1218C",
+   "find": "conscripti 64, 72, 81.\n\n<pb n=\"1218D\"/> \nNunc igitur 64 unitatum",
+   "replace": "conscripti 64, 72, 81.\n</p>\n<p><pb n=\"1218D\"/>Nunc igitur 64 unitatum",
+   "why": "Split 42. 1218C: paragraph split where the plate sets f63 (figure) between these words, both printings; the TEI drops it and runs the text on"
+  },
+  {
+   "col": "1219A",
+   "find": "192, 216,\n243, 256.\n \nIn hac dispositione proportionum",
+   "replace": "192, 216,\n243, 256.\n</p>\n<p>In hac dispositione proportionum",
+   "why": "Split 43. 1219A: paragraph split where the plate sets f64 (figure) between these words, both printings; the TEI drops it and runs the text on"
+  },
+  {
+   "col": "1219C",
+   "find": "medius collocetur hoc modo:\n \nIn eadem igitur sunt",
+   "replace": "medius collocetur hoc modo:\n</p>\n<p>In eadem igitur sunt",
+   "why": "Split 44. 1219C: paragraph split where the plate sets f65 (table) between these words, both printings; the TEI drops it and runs the text on"
+  },
+  {
+   "col": "1220A",
+   "find": "pars toni minor est quam dimidia.\n\n<pb n=\"1220B\"/> \n (Pinxissem totum",
+   "replace": "pars toni minor est quam dimidia.\n</p>\n<p><pb n=\"1220B\"/>(Pinxissem totum",
+   "why": "Split 45. 1220A: paragraph split where the plate sets f66 (figure) between these words, both printings; the TEI drops it and runs the text on"
+  },
+  {
+   "col": "1220D",
+   "find": "terminorum in medio collocetur.\n \n\n<pb n=\"1221A\"/>\nTertius igitur terminus",
+   "replace": "terminorum in medio collocetur.\n</p>\n<p><pb n=\"1221A\"/>Tertius igitur terminus",
+   "why": "Split 46. 1220D: paragraph split where the plate sets f67 (figure) between these words, both printings; the TEI drops it and runs the text on"
+  },
+  {
+   "col": "1221B",
+   "find": "192, 216, 243, 256.\n\n<pb n=\"1221C\"/> \nIn hac igitur dispositione",
+   "replace": "192, 216, 243, 256.\n</p>\n<p><pb n=\"1221C\"/>In hac igitur dispositione",
+   "why": "Split 47. 1221B: paragraph split where the plate sets f68 (figure) between these words, both printings; the TEI drops it and runs the text on"
+  },
+  {
+   "col": "1221C",
+   "find": "spatium proportionis efficiunt.\n \n\n<pb n=\"1221D\"/>\nQuocirca tres quidem",
+   "replace": "spatium proportionis efficiunt.\n</p>\n<p><pb n=\"1221D\"/>Quocirca tres quidem",
+   "why": "Split 48. 1221C: paragraph split where the plate sets f69 (figure) between these words, both printings; the TEI drops it and runs the text on"
+  },
+  {
+   "col": "1222A",
+   "find": "sexoctupli, hoc modo:\n \nAb hoc igitur ultimo",
+   "replace": "sexoctupli, hoc modo:\n</p>\n<p>Ab hoc igitur ultimo",
+   "why": "Split 49. 1222A: paragraph split where the plate sets f70 (table) between these words, both printings; the TEI drops it and runs the text on"
+  },
+  {
+   "col": "1222A",
+   "find": "sit autem descriptio talis:\n\n<pb n=\"1222B\"/> \nHujus igitur dispositionis",
+   "replace": "sit autem descriptio talis:\n</p>\n<p><pb n=\"1222B\"/>Hujus igitur dispositionis",
+   "why": "Split 50. 1222A: paragraph split where the plate sets f71 (table) between these words, both printings; the TEI drops it and runs the text on"
+  },
+  {
+   "col": "1222D",
+   "find": "531441.\n \nSed de his quid Aristoxenus",
+   "replace": "531441.\n</p>\n<p>Sed de his quid Aristoxenus",
+   "why": "Split 51. 1222D: paragraph split where the plate sets f72 (figure) between these words, both printings; the TEI drops it and runs the text on"
+  }
+ ]
+}
