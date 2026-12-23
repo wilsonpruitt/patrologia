@@ -154,6 +154,27 @@ trite / paranete / nete diezeugmenon, trite / paranete / nete hyperboleon*, with
 | *distans; discordo* | distant; be discordant | 1173D | |
 | *momenta (inaequalitatis)* | moments | 1173D | |
 
+### Added by stint 3 (0003–0004)
+| Latin | English | first | note |
+|---|---|---|---|
+| *consentaneus* | suitable to | 1174D | not "consonant", which is *consonus* |
+| *custodio; servo* | guard; keep | 1175A, 1178A | |
+| *singuli; simplex; minutior* | single; simple; more minute | 1175B–C | |
+| *discretus; indiscrete* | discrete; indiscriminately | 1175A, D | |
+| *superior (duplus, descriptio)* | the above-said; higher | 1177B; 1182D | "above-said" of the hammer, where "higher" would be taken of its voice |
+| *examinatio, examino; perpendo* | examination, examine; weigh | 1177A–C | |
+| *cyathus; acetabulum* | ladle; cup | 1177C | |
+| *inspectio* | inspection | 1177D | |
+| *finis; finio; terminus; modus* | end; bound (verb); term; measure | 1178D–1179A | D2's *finis* "boundary" is for terms and numbers. *modus* of hearing (I.14) "manner" |
+| *sensus* (of words) | senses | 1178C | the meanings: S55 |
+| *spiritus* (*humanus*) | breath | 1179A | as 1172C |
+| *unda, undula; fluctus* | wave, little wave; billow | 1179A–B | |
+| *diffundo; spargo; offundo* | spread; scatter; pour over | 1179A–B | S57 |
+| *inventio (harmonica)* | discovery | 1179B | |
+| *in aequa; in gemina aequa; ex aequo* | into equals; into twofold equals; in equal measure | 1181B–C | |
+| *semum* | *semum*, italic | 1181C | the word he explains |
+| *bisdiapason* | bisdiapason, one word | 1175D | *bis diapason* where our Latin has two |
+
 ## §1. CONVENTIONS
 
 1. **Base: the 208 printing** (`raw/scans/pl063-w2/patrologiaecurs208unkngoog.pdf`; the 204 copy is the same printing), as in D2. Evidence that our TEI transcribes it: it repeats that printing's words against `pl063.pdf`
@@ -679,3 +700,62 @@ All right in both printings; the last two are named from the lesser term (S38).
 Counted sentence by sentence, Latin against English, in both chunks. The differences: 0001 ⟦p2⟧⟦s3⟧ ("without labor" for *Illaboratum*), ⟦p2⟧⟦s10⟧ ("also" for *necnon*), ⟦p6⟧⟦s6⟧ ("be without" for *carere*). No negation dropped, none added.
 
 **For stint 3.** On p. 590, CAPUT V and what stands of CAPUT VI (1174C–D), with note *d*, are owed as running text.
+
+## Stint 3 (chunks 0003–0004, I.5–I.18, 1174D–1183A)
+
+Pages 590 (from CAPUT V) to 595 (to the end of I.18) collated on the 208 copy word by word and number by number, and read through in pl063 (pp. 592–597), every number in both. The Greek (*φθέγγεσθαι, συνεχὴς, διαστηματικὴ*) read at 600 dpi in both: our TEI has it right,
+grave accents included. **No pending patch** (next P122). The 19 notes (*d* of p. 590, *abcd* of p. 591, *abcdefg* of p. 592, *ab* of p. 593, *abcde* of p. 594) and their keys are all in place. **Four `[cj:]`:** 1177C *Hunc* (S50), 1178D *sed heroum* (S56), 1182D *contineri* (S69), 1182D *dubium* (S70), each in both printings.
+
+**Printing variants (pl063 only; the base stands).** 1174D *quibasdam* · **CAPUT VII numbered VIII** · 1176A *injucunda* · 1176B *semper aequalis?* without *est* · 1176B–C *judex vera*, *sensum occasione*, *mininae* · 1176D *nullius humanis auribus* · 1177A *maleos* · 1178A *contineatur* · 1177C *Quibusdam modis* (head), *imimttens* ·
+1179C *diutessaron* · **1181B *fiuntque bis 8 16, 9 18*** (the second *bis* lost) · **1181C *16 numerus medius*** (wrong: 17) · 1181D *pertinent*. f11 *Tonu* for the last *Tonus*. Commas and stops lost or changed: 1175A *minuitur, Multiplicitas*, 1175B *minuit proprietatem*, 1175D *vocibus Quae*, *dupla est diapason*, 1177A *diuque. considerans*,
+1178A *vocarentur primus*, 1179A *terminum. quae*, 1181D *256, Si*.
+
+**The numbers, all worked; every one right in the base.**
+- *The hammers (I.10).* 12 to 6 double, diapason. 12 to 9 and 8 to 6: 9 + 3, 6 + 2, the third: epitrite, diatessaron. 9 to 6 and 12 to 8: 6 + 3, 8 + 4, the half: diapente. 9 to 8: 8 + 1, the eighth: the tone. The story runs the same way: the hammer that is double of one (6) is sesquitertian of another (9) and sesquialter of a third (8), and those two, 9 and 8, are to each other sesquioctave.
+- *I.16.* 1, 2 · 2, 3 · 3, 4 · 8, 9; 2, 4, 6: 6 is three times 2; 2, 4, 8: 8 is four times 2; 2, 3, 4: 4 is twice 2. 17 = 16 + a sixteenth, 18 = 17 + a seventeenth; the seventeenth is the lesser part. 18 to 16 is 9 to 8.
+- *I.17.* 192 + 64 (its third) = 256. 216 − 192 = 24, eight times 24 = 192. 243 − 216 = 27, eight times 27 = 216. 256 − 243 = 13; eight times 13 = 104, and the half of 243 is 121½. *I.18.* 192 + 96 (its half) = 288. 288 − 256 = 32, eight times 32 = 256.
+- 13 "nineteen times" does not stand in this range: only *octies*, twice (1182A).
+
+**The figures f01–f11**, each trace beside both plates: placed at their words, captions right, every number as in the sentence. f01: the four sides and two diagonals join the pairs the text joins (12–9, 6–8 diatessaron; 12–6 diapason; 9–8 tone; 12–8, 9–6 diapente). f03–f09 draw the seven sets of I.16 in its order. f10: 64, 51 (243 − 192), 40 (256 − 216), 24, 27, 13. f11: 96, 51, 45 (288 − 243), 24, 27, 13, 32. The 51, 40 and 45 are in
+the figures only. No table and no `.en.html` in the range. Abbreviations: *Diatess.* stays; *sesquit., Sesquial., Sesquiter., Sesquiocta., Semiton.* are written out in English.
+
+### Chunk 0003
+- **S40 · ⟦p1⟧⟦s4⟧** *quibusdam praeter Ptolemaeum*: *praeter* is "except", as ⟦p2⟧⟦s23⟧ proves (Ptolemy does put the superpartient among the consonances). "Besides Ptolemy" would say the opposite. *potestatem* "power".
+- **S41 · ⟦p2⟧⟦s3⟧–⟦s9⟧ THE TWO DIRECTIONS.** Discrete quantity: finite at its smallest (unity), without end in growing. Continuous: finite as a whole (the line of two feet), without end in being made less. Multiplicity goes with the first, superparticularity with the second. Right in both printings. *per infinita, in infinita* "things infinite", *in infinitum* "to infinity".
+- **S42 · ⟦p2⟧⟦s7⟧–⟦s8⟧** *dividitur. Cum sit ejus summa*: a stop inside the sentence, both. One sentence in English; *cum* concessive.
+- **S43 · ⟦p2⟧⟦s11⟧–⟦s14⟧** *minorem minuit*: what is made less is the part of the lesser by which the greater exceeds it. *a majore numero denominata*: the greater the number that names a part, the smaller the part.
+- **S44 · ⟦p2⟧⟦s21⟧ POLARITY** *nec servat integrum nec singulis adimit partes*: two negatives, both carried. *singulis* dative with *adimit*; Glareanus's *a* *Singulas* ("nor takes away single parts") is the plainer reading and answers *singulis ac simplicibus partibus* of superparticularity. The base construes. *minime* "by no means" (stint 2).
+- **S45 · ⟦p3⟧⟦s1⟧** *quod … consistunt*. **⟦s2⟧–⟦s4⟧** *in sonis, in vocibus, in consonantiis*: three words, kept apart. **⟦s7⟧** *indiscrete* has nothing to do with discrete quantity.
+- **S46 · ⟦p4⟧⟦s1⟧–⟦s2⟧** *emmeles* as printed. *in unam intensionem* "upon one stretching": the voice falls on one tension and stays. *a similitudine loquendi*: the Greek verb is "to utter".
+- **S47 · ⟦p5⟧⟦s4⟧** note *c* *Erga* gives no sense. *nullo unquam errore*: one negation, "never … any". **⟦s8⟧** *non nisi* "not … except". **⟦s12⟧–⟦s13⟧** *confunditur. Ut in vocibus*: a stop inside the sentence, both. *intentione* "stretching", §0.
+- **S48 · ⟦p6⟧⟦s1⟧–⟦s3⟧** The sentence has a relative (*qui … credens … deditus*) with no verb of its own: left so. *dum nunc quidem* has no second *nunc*. *subtilior*: *chorda* understood. *perdisceret. Cum interea*: the *cum* clause hangs on *inquirebat*; one sentence in English. Note *a* *Permisceret* ("mix through") gives no sense here.
+- **S49 · ⟦p6⟧⟦s9⟧, ⟦s12⟧** *superioris duplum*: the double of the hammer named before. ***haec sonorum chorda* (both):** "this chord of sounds". *concordia* is meant, "this concord of sounds" (as 1173D *in unum redacta concordia*). A real word that reads oddly: crux only. ⚠ The English "chord of sounds" can be taken in the modern sense, which *chorda*, a string, never has.
+- **S50 · ⟦p11⟧⟦s1⟧ `[cj:]` *Hunc quidem … aptans … nunc vero … restituens*** (both): an accusative masculine with nothing to agree with or govern it. *Nunc … nunc* gives the construction, one letter off. Glareanus's *Haec* does not cure it. *duplicitatem medietatemque*: "doubleness and the half".
+- **S51 · ⟦p11⟧⟦s2⟧** *cyathos aequorum ponderum acetabulis immittens*: as printed, equal weights; *nihil esse diversum*: the outcome was the same as with the hammers.
+- **S52 · ⟦p11⟧⟦s4⟧ The play on *regula*.** The thing is "ruler", the precept "rule" (§0). *non quod regula sit linea* (both): "not because the ruler is a line". Glareanus's *g*, *Non quod lignea sit regula*, "not because the ruler is of wood", is the better sense (*ex re vocabulum*); the base construes. English loses the identity of the two words.
+- **S53 · f02 and ⟦p8⟧** *epitrita* under both arcs of the diapente (12–8, 9–6), both printings: *hemiolia* is wanted, and f01 has *Sesquialter* for the same pairs. Translated as printed (ruled). ⟦p8⟧, an editor's line, italic in both, stands over f02 and says that this figure is also at the end of the *Arithmetic*: that is f124 of 7746 (6, 8, 9, 12), which has *Sesquialter diapente*, rightly. "[stands]" supplied.
+
+### Chunk 0004
+- **S54 · ⟦p1⟧⟦s1⟧** Greek words verbatim, grave accents before a comma as printed. *διαστηματικὴ* in Latin letters is *diastematice* from ⟦s4⟧ on.
+- **S55 · ⟦p1⟧⟦s3⟧** *Festinat … non inhaerere*: the negation goes with *inhaerere*: "hastens not to cling". *expediendis sensibus*: the meanings of words, not the senses of I.9; one English word for both, as in the Latin. **⟦s4⟧** *non potius … sed*: "not … rather, but".
+- **S56 · ⟦p1⟧⟦s6⟧ `[cj:]` *sed heroum poemata legimus, neque … neque*** (both; granted in RUN.md). As printed a main clause cuts off *neque … neque* from what they describe. *cum* gives the sense: the third voice is the one we use when we read heroic verse, neither run together as prose nor suspended as song. The marker sets *cum* in the place of *sed*, since with both the clause still has no main verb.
+- **S57 · ⟦p3⟧⟦s5⟧** *offundere* (both), "pour over"; *offendere*, "strike against", is wanted for a thing that turns the waves back. A real word that construes: crux only. **⟦p2⟧⟦s3⟧** *vales*: *thou*.
+- **S58 · ⟦p2⟧⟦s2⟧** *nullus modus … fit*: "no measure". *modus* is "measure" here and in ⟦s6⟧, "manner" in I.14.
+- **S59 · ⟦p4⟧⟦s3⟧** *ad id quo nunc pluralitas est*; note *a* *Pluralitatis*, "to that point of plurality at which it now is", is smoother. Both construe.
+- **S60 · head XVI** *De consonantiis proportionum* (both): "of the proportions of consonances" is what the chapter does. As printed.
+- **S61 · ⟦p6⟧⟦s1⟧ and ⟦p14⟧⟦s2⟧ Is the tone a consonance?** ⟦p6⟧ *nondum est consonantia* (one negation, carried); ⟦p14⟧ *diapente, vel diatessaron, vel tonum consonantiam reddet* calls it one. Both as printed.
+- **S62 · ⟦p14⟧⟦s3⟧** *efficiant* "let them effect", where the sentences round it have the future. *triplam, et quae est*: one symphony, named twice. **⟦s5⟧** *dupla id est, diapason*: the comma belongs before *id est*, as f09 has it.
+- **S63 · ⟦p14⟧⟦s15⟧** *si … multiplicemus, fiuntque*: *-que* carried by "both … and". Notes *b, c* change nothing. **⟦s16⟧** *Qui disponantur*.
+- **S64 · ⟦p14⟧⟦s20⟧–⟦s24⟧ POLARITY.** 17 surpasses 16 by a sixteenth, the greater part, and is surpassed by 18 by a seventeenth, the lesser. ⟦s22⟧–⟦s23⟧ *nuncupantur. Non quod*: a stop inside the sentence, both; one sentence in English. *Non quod omnino semitonia ex aequo sint media*: the denial is that they are true halves. *media* (adjective) "halves".
+- **S65 · ⟦p15⟧⟦s1⟧ *Quod vero integrum sit semitonium*** (both): *quod* taken as the question "what", beside *in quibus*. The chapter shows that the semitone of the diatessaron is NOT whole, so *non integrum* may be what he wrote; neither printing has the *non*, no note mentions it, and as a question the clause construes. No marker.
+- **S66 · ⟦p15⟧⟦s2⟧–⟦s3⟧** *ostendere. Sed ad id potius*: a stop inside the sentence, both; one in English. *diceremus* "we said".
+- **S67 · ⟦p15⟧⟦s7⟧–⟦s8⟧** *192 numerus, 256 comparetur*: *ad* understood. *quae est octava pars, 192 est igitur tonus* (both): the stop belongs after 192, as *octava pars 256* at 1182D; 24 is the eighth of 192. Read so.
+- **S68 · ⟦p15⟧⟦s11⟧–⟦s14⟧ POLARITY.** 104 does not fill 121½: *non videntur implere*, *Non est igitur semitonium, sed minus*. *verum semitonium minus*: "the true lesser semitone", *minus* as the name, not "truly less than". **⟦p17⟧⟦s1⟧** *trium tonorum, et minore semitonio*: from genitive to ablative, both. **⟦s4⟧** *horum et superius deprehensorum 192*: *in medio* governs both genitives.
+- **S69 · ⟦p19⟧⟦s1⟧ `[cj:]` *192 et 256 duos tonos et semitonium contineri monstrati sunt*** (both): a passive infinitive with accusative objects. *continere* construes (cf. D2, 1161A *reperiri*). *In superiore descriptione*: f10.
+- **S70 · ⟦p19⟧⟦s4⟧ `[cj:]` *Sed dubium diatessaron consonantia … venerat*** (both): a neuter with nothing to agree with; nothing here is in doubt. *dudum*, answered by *Nunc vero*: **so Glareanus's margin** (note *e*).
+- **S71 · ⟦p19⟧⟦s6⟧** *at est hic tonus* (both): *atque* or *et* would suit better. It construes: "but".
+
+### Negations
+Counted sentence by sentence, Latin against English, in both chunks. The differences: 0003 ⟦p4⟧⟦s6⟧ and ⟦p2⟧⟦s22⟧ are one for one ("unwilling" for *nolunt*, "by no means" for *minime*); 0003 ⟦p6⟧⟦s1⟧ has "from without" for *extrinsecus*, no negation. No negation dropped, none added.
+
+**For stint 4.** On p. 595, from CAPUT XIX (1183A) on, with notes *abcd*, is owed as running text.

@@ -1,0 +1,77 @@
+{
+ "_note": "Stint-scoped plate-read record, D3 stint 3 for 7748, 2026-12-23. MERGE INTO data/plate-reads.json under works.7748, after 7748-PLATE-READS-c.json. Running text collated word by word and number by number with the base.",
+ "7748": {
+  "series": "pl",
+  "volume": 63,
+  "scan": "raw/scans/pl063-w2/patrologiaecurs208unkngoog.pdf; PDF page = (column + 7)/2",
+  "second_witness": "raw/scans/pl063/pl063.pdf: (column + 11)/2",
+  "reads": [
+   {
+    "page": "p590",
+    "from": "1174C",
+    "to": "1174D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1173 / 1174",
+    "second_witness_page": "p592",
+    "found": "running text collated with the 208 copy and read through in pl063; TEI = base, no patch; from CAPUT V; note d and its key read again; pl063: quibasdam"
+   },
+   {
+    "page": "p591",
+    "from": "1175A",
+    "to": "1176D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1175 / 1176",
+    "second_witness_page": "p593",
+    "found": "running text collated with the 208 copy and read through in pl063; TEI = base, no patch; notes abcd and keys read again; φθέγγεσθαι at 600 dpi in both; pl063: CAPUT VII numbered VIII, injucunda, est lost, vera, sensum, mininae, nullius"
+   },
+   {
+    "page": "p592",
+    "from": "1177A",
+    "to": "1178D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1177 / 1178",
+    "second_witness_page": "p594",
+    "found": "running text collated with the 208 copy and read through in pl063; TEI = base, no patch; notes abcdefg and keys read again; f01, f02 checked against text and plates; συνεχὴς, διαστηματικὴ at 600 dpi in both; Hunc, sed heroum in both; pl063: maleos, contineatur, Quibusdam, imimttens"
+   },
+   {
+    "page": "p593",
+    "from": "1179A",
+    "to": "1180D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1179 / 1180",
+    "second_witness_page": "p595",
+    "found": "running text collated with the 208 copy and read through in pl063; TEI = base, no patch; notes ab and keys read again; f03-f09 checked; pl063: diutessaron"
+   },
+   {
+    "page": "p594",
+    "from": "1181A",
+    "to": "1182D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1181 / 1182",
+    "second_witness_page": "p596",
+    "found": "running text collated with the 208 copy and read through in pl063; TEI = base, no patch; notes abcde and keys read again; f10, f11 checked; every number worked; contineri, dubium in both; pl063: bis lost before 9 18, 16 numerus medius for 17, pertinent, Tonu in f11"
+   },
+   {
+    "page": "p595",
+    "from": "1183A",
+    "to": "1183A",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1183 / 1184",
+    "second_witness_page": "p597",
+    "found": "running text collated with the 208 copy and read through in pl063; TEI = base, no patch; to the end of I.18; from CAPUT XIX on, with notes abcd, owed to stint 4"
+   }
+  ]
+ }
+}
