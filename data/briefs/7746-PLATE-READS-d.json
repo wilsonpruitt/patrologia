@@ -1,0 +1,66 @@
+{
+ "_note": "Stint-scoped plate-read record, D2 stint 4 for 7746 (chunks 0008-0010, 1096A-1103A), 2026-12-23. MERGE INTO data/plate-reads.json under works.7746. 'page' and 'scan' are the BASE (208 copy of the second printing), as in file b; the witness is pl063.pdf, same page numbers here.",
+ "7746": {
+  "series": "pl",
+  "volume": 63,
+  "scan": "raw/scans/pl063-w2/patrologiaecurs208unkngoog.pdf; PDF page = (column + 7)/2",
+  "second_witness": "raw/scans/pl063/pl063.pdf; PDF page = (column + 7)/2 on these pages, corners read",
+  "reads": [
+   {
+    "page": "p551",
+    "from": "1096A",
+    "to": "1096D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1095 / 1096",
+    "second_witness_page": "p551",
+    "found": "From CAPUT XVIII to the foot of col. 1096 collated word by word and number by number on the base; every numeral read in the witness too, none differs. The page above CAPUT XVIII is stint 3's (file c)."
+   },
+   {
+    "page": "p552",
+    "from": "1097A",
+    "to": "1098D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1097 / 1098",
+    "second_witness_page": "p552",
+    "found": "Collated word by word and number by number on the base; every numeral read in the witness too, none differs. 1097B 8 vel 9 in both (14 is worked). Witness 1097B In quare, 1097D Cyclopae, numeros for numerus."
+   },
+   {
+    "page": "p553",
+    "from": "1099A",
+    "to": "1100D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1099 / 1100",
+    "second_witness_page": "p553",
+    "found": "Collated word by word and number by number on the base; every numeral read in the witness too, none differs. Witness 1100B subsuper partiens in two words, 1100C his for bis. 1100C propositione in both."
+   },
+   {
+    "page": "p554",
+    "from": "1101A",
+    "to": "1102D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1101 / 1102",
+    "second_witness_page": "p554",
+    "found": "Collated word by word and number by number on the base; every numeral read in the witness too. One differs: 1101A id est 6 in the base, 7 in the witness (the double of three is 6). Witness 1101A Idem for Idemque, 1101C Quincupii, 1102A Super particularium. Tables f04 and f05 checked in both, every number."
+   },
+   {
+    "page": "p555",
+    "from": "1103A",
+    "to": "1103A",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1103 / 1104",
+    "second_witness_page": "p555",
+    "found": "To the end of I.25 (quinta 4 intermittit) collated word by word and number by number on the base; every numeral read in the witness too, none differs. CAPUT XXVI and the rest of the page owed to stint 5."
+   }
+  ]
+ }
+}

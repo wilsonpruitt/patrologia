@@ -174,6 +174,32 @@ first occurrence. Never a modern word the Latin does not say (prime, square root
 | *sequentia; consequentia; processio; vicissitudo* | sequence; consequence; procession; alternation | 1088B; 1093B; 1089A; 1095A | |
 | *principalis intelligentia; procreatrix; inquisitor* | principal understanding; procreatress; inquirer | 1093C; 1096A; 1095D | *genitrix* is "parent" (1085C) |
 
+### Added by stint 4 (0008–0010)
+| Latin | English | first | note |
+|---|---|---|---|
+| *aufero; detraho, detractio; retraho, retractio; demo; subtractio* | take away; draw off, drawing off; draw back, drawing back; remove; subtraction | 1096B | the five words for one act in I.18. *reciproca diminutio* "reciprocal diminution"; *minuo* "make less" |
+| *supersum; superstes; exubero; reliquus* | remain over; surviving; be in excess; remaining | 1096C | *relinquo* stays "leave" |
+| *vices; vicissim* | turns; by turns | 1096B, 1101B | *vicissitudo* is "alternation" |
+| *praecedo; supero; vinco* | precede; surpass; conquer | 1097A–B | of parts and body |
+| *redundo; exundo; rependo* | overflow; flood over; weigh out | 1097B | *redundo, rependo* as 7745 (1360D–1361A), which quotes this passage |
+| *inops; inopia; paupertas; egeo* | needy; want; poverty; be in need | 1097A, D | |
+| *plenitudo; abundantia; crassor* | fullness; abundance; be thickened | 1097A, D | |
+| *intemperantia; temperamentum; aemulator* | intemperance; tempering; emulator | 1097D | 7745. *virtus, vitium* "virtue, vice" |
+| *par (alicui); aequus; aequalis* | on a par with; equal; equal | 1097D, 1098D; 1097D, 1099B | *par* "equal" is never "even" here (as S39). *aequus* and *aequalis* share one word |
+| *supervacuus* | needless | 1097D | kept from *superfluus*, which stands in the same argument |
+| *transgredior* | go beyond | 1098C, 1099C | a seventh word beside stint 3's six |
+| *praetermitto* | let go by | 1101A | the eighth |
+| *aggrego; addo; adjungo; adjectio, accessio* | add together; add; adjoin; adding, accession | 1098B–1099A, 1101B | |
+| *continens* (of the next number) | contiguous | 1099A | *continuus* "continuous" |
+| *fungor* | discharge | 1099D, 1102A | as 1083D |
+| *signo; discrimino* | mark; distinguish | 1099D, 1100C | *pernoto* "mark out" |
+| *praepositio; propositio* | pre-position; proposition | 1100A; 1100C, 1101C | 7745 for the first. See S79 |
+| *multiplicitas; submultiplicitas* | multiplicity; submultiplicity | 1100D | |
+| *constitutio naturalis; dispositio naturalis; numerus naturalis* | natural constitution; natural arrangement; natural number | 1100D | |
+| *quincuplus; sexcuplus (sescuplus); septuplus* | quintuple; sextuple; septuple | 1101B | returns in f46, f47 and I.29–II.3 |
+| *subsesquialter, subsesquitertius, subsesquiquartus, subsesquiquintus* | subsesquialter, subsesquitertian, subsesquiquartan, subsesquiquintan | 1101D | |
+| *necesse est* | must needs | 1101B | |
+
 ## §1. CONVENTIONS
 
 1. **Base.** Our TEI follows the **second printing** (`pl063-w2`: the 208 and 204 copies are one printing). Evidence: it repeats that printing's lost
@@ -574,3 +600,77 @@ The number left out is twice the measurer's place: 2, 4, 6, 8, 10 (⟦s27⟧–�
 Counted sentence by sentence by script, each mismatch then read. The only differences are "except" for *praeter* (0006 ⟦p2⟧⟦s5⟧, ⟦s9⟧; 0007 ⟦s36⟧, ⟦s37⟧ twice). None dropped, none added.
 
 **For stint 4.** Chunk 0008 opens at 1096A, CAPUT XVIII, on p. 551 of both printings; the rest of that page is owed.
+
+## Stint 4 (chunks 0008–0010, I.18–I.25, 1096A–1103A)
+
+Pages 551 (from CAPUT XVIII) to 555 (to the end of I.25) collated on the 208 copy, word by word and number by number, and read through in pl063, every numeral in both. **No marker fired. No pending patch:** the TEI agrees with
+the base at every word. No number in the running text is disproved by its own sum. Chunk 0008 opens where 0007 ends (*mater unitas.* | CAPUT XVIII): nothing lost.
+
+**Printing variants (pl063 only; the base stands).** 1097B *In quare* · 1097D *Cyclopae frontis*, *ille numeros qui* · 1100B *subsuper partiens* · 1100C *Si igitur his solum* for *bis* · **1101A *id est 7* for *6*** (S83) · 1101A *Idem in
+caeteris* · 1101C *Quincupii* · 1102A *Super particularium* · some stops and commas.
+
+### The working
+**I.18, reciprocal subtraction.** 29 and 9: 29 − 9 = 20; 20 − 9 = 11; 11 − 9 = 2; 9 − 2 = 7; 7 − 2 = 5; 5 − 2 = 3; 3 − 2 = 1; 2 − 1 = 1. It ends in one: first against each other.
+21 and 9: 21 − 9 = 12; 12 − 9 = 3; 9 − 3 = 6; 6 − 3 = 3; 3 from 3 cannot be drawn off and leave a number. It ends in three: 21 = 7 × 3, 9 = 3 × 3. Every step the text states is right.
+
+**I.19–20, parts and sums.**
+| number | parts stated | sum | kind |
+|---|---|---|---|
+| 12 | 6, 4, 3, 2, 1 | 16, as stated | superfluous |
+| 24 | 12, 8, 6, 4, 3, 2, 1 | 36, as stated | superfluous |
+| 8 | 4, 2, 1 | 7, as stated | diminished |
+| 14 | 7, 2, 1 | 10, as stated | diminished |
+| 6 | 3, 2, 1 | 6 | perfect |
+| 28 | 14, 4, 7, 2, 1 | 28, as stated | perfect |
+
+Each list is complete. Generation: 1 + 2 = 3, 2 × 3 = 6; 3 + 4 = 7, 7 × 4 = 28; 7 + 8 = 15, passed by (it has a third and a fifth); 15 + 16 = 31, 16 × 31 = 496. 8128 = 64 × 127 is stated, not worked, and is right.
+
+**I.23.** Doubles 2, 4, 6, 8 of 1, 2, 3, 4. Triples 3, 6, 9 with 4, 5 and 7, 8 omitted. Quadruples 4, 8, 12 with 2, 3 · 5, 6, 7 · 9, 10, 11 omitted; among the evens, 2, 6 and 10 omitted. Omissions one less than the name: all right.
+**I.24.** 3 = 2 + 1, 6 = 4 + 2, 9 = 6 + 3; 4 = 3 + 1, 8 = 6 + 2. **I.25.** 3 and 4, none between; 6 and 8, one (7); 9 and 12, two (10, 11); 12 and 16, three; 15 and 20, four.
+
+### Figures
+- **f04** (1102A) and **f05** (1102C): trace, table and both plates agree, all 30 and 24 numbers. Placed at *et sit hoc modo:* and at *in ordinem dirigantur.* f04 has natural number, triples, doubles in that order, as ⟦p6⟧⟦s1⟧ says; f05 natural number, quadruples,
+  triples, as ⟦p4⟧–⟦p6⟧ and *sub eo … et sub eo* say. The pairs the text names (3 to 2, 6 to 4, 9 to 6; 4 to 3, 8 to 6) stand one over the other. Numbers only: empty captions, no English twin needed.
+
+### Chunk 0008
+- **S66 · ⟦p1⟧⟦s3⟧–⟦s4⟧, ⟦s20⟧** *sibi ipsi aequalem*: the number that stops the subtraction is equal to the one it should be drawn from, 3 from 3. *vicem retractionis*: the "turn" of the one that draws back.
+- **S67 · ⟦s6⟧** *erit ejus numerus qui metiatur*: *is* wanted; both printings *ejus*. It construes with *finis diminutionis*, "a number of it". Crux only.
+- **S68 · ⟦s12⟧, ⟦s13⟧** *et relicti sunt 7*: *et* "also". *quos … diminutos, sola unitas … egreditur*: the accusative hangs, in the English also.
+- **S69 · ⟦s14⟧ POLARITY.** *solum neque alium*: "alone, and no other". One for one. *haerebit* "will stick fast".
+- **S70 · ⟦p3⟧⟦s5⟧–⟦s6⟧** *proprii corporis modum*: "bound" (stint 2's row), not "measure". *Illos … minor … summa componit*: active, the sum composes them; the English keeps the object in front. *atque illi quidem* turns back to the superfluous.
+- **S71 · ⟦s13⟧ *ut 8 vel 9*. R?** Both printings, clear. The chapter divides the *even* numbers (⟦s2⟧), and the two examples then worked are 8 and **14**; our other witness to the passage, 7745 (1361A), which copies it, has *8, or 14*. So 14 was meant. But 9 is a
+  diminished number (3 + 1 = 4), no sum in the text disproves it, and the sentence construes: crux only. If a marker is wanted: "as 8 or 9 [cj: read *14*]".
+- **S72 · ⟦s5⟧–⟦s17⟧, the moral language.** Kept literal throughout: immoderate fullness, poverty, want, needy, oppressed; the hundred-handed Giant, threefold Geryon, the disgrace of the Cyclopean forehead; *aequales intemperantias* "equal intemperances";
+  *virtutis aemulator* "an emulator of virtue". *medietatis obtinens terminum* is the **mean** in the moral sense, between two vices: neither "half" nor a term of a row. *limitis* "limit". I.20 ⟦s1⟧ takes the same thought up, *similitudo virtutis et vitii*, "similarity to".
+- **S73 · ⟦s15⟧** *quidquid … monstruosum natura … surripuit*: *natura* nominative, "nature stole in". Ablative would give "crept in by nature"; 1105B *dissimilitudo surripiet* is intransitive. The sense is the same.
+- **S74 · ⟦s16⟧** *minus oculo nasceretur*: "short of an eye", as 7745. *dedecus … fuit* is the frontal eye. *curtatus membro* "of some other limb" (§0).
+- **S75 · ⟦s17⟧ POLARITY.** *nec … nec … nec … nec*: "neither … nor … neither … nor". Four for four.
+
+### Chunk 0009
+- **S76 · ⟦p1⟧⟦s4⟧** The endings in 6 and 8 by strict turns hold for the four numbers given. The rule beyond them is Boethius's claim, not ours; nothing marked. **⟦s8⟧** *Dispositos … numeros*: accusative without a verb; rendered as an absolute.
+- **S77 · ⟦s15⟧, ⟦s18⟧** *secundum dualitatem, secundum coacervationem*: a part is named from its partner: 3 is the half "according to two", 2 the third "according to three". *secundum omnium collectionem, quartum decimum, duo*: 14 = 1 + 2 + 4 + 7, so the fourteenth part, 2, answers the half,
+  14; hence *vocabulo medietatis opponitur*. *habens unum*: the part is 1.
+- **S78 · ⟦s24⟧** *quoniam secundus est compositus praeterito*: *et* is missing in both printings: "second, composite", the comma ours. *praeterito* is the imperative beside *adjunge*. **⟦s23⟧** *generis alterius*: "of another kind", the genitive of *alius*; not the *alterius naturae* of Book II.
+  **⟦s29⟧** *prima unitas virtute atque potentia, non etiam actu vel re*: §0's four words, and ⟦s31⟧ *potentia solum … actu atque opere*. *virtus* here is power of its own, not the moral virtue of ⟦s1⟧; the word is the same on purpose.
+- **S79 · ⟦p3⟧⟦s2⟧** *quidquid … metitur*: deponent used as a passive, "is measured". **⟦s5⟧** *hujusmodi*: "of this kind", said pointing. **⟦s7⟧** *Illud etiam quod*: no main verb, left so.
+  **0009 ⟦p5⟧⟦s3⟧ and 0010 ⟦p2⟧⟦s9⟧, *sub*.** 1100A *sola tantum sub praepositione distantes*, "the pre-position *sub*" (the Latin word named, italic by our choice). 1100C has *additaque … sub **propositione*** in both printings: *praepositione* wanted, but *propositio* is a word and construes
+  ("a thing set before"): rendered "proposition", no marker.
+- **S80 · ⟦p5⟧⟦s4⟧** *multiplex subsuperparticularis, multiplex subsuperpartiens*: *sub* inside the compound, both printings. Kept: not "submultiple superparticular".
+
+### Chunk 0010
+- **S81 · ⟦p2⟧⟦s7⟧–⟦s8⟧** *sua quantitate cum eo aequaliter inchoans, aequaliterque determinans*: laid along the greater, the lesser starts and stops with it. *numerat quod metitur*: the two verbs are quoted.
+- **S82 · ⟦s11⟧ POLARITY.** *terminus non deficit*: "the term does not fail": a further term is never wanting, so the series has no end. One negation, kept.
+- **S83 · ⟦s15⟧ PRINTINGS DIFFER.** *id est 6* (base, clear), *id est 7* (pl063, clear). The third even number, and the double of three, is 6; 7 is neither. The base is right (§1.1).
+- **S84 · ⟦s18⟧** *duo semper intermittantur … excepto ternario, qui … solum binarium praetermittit*: before 3 only the number two is let go by, since unity is the term compared; ⟦s19⟧ then counts *post unum et duo*. Both true.
+- **S85 · ⟦s27⟧–⟦s28⟧** *una terminorum intermissione si crescat adjectio*: each kind omits one more. *nomine uno minus intermissionis vocabulo*: the omission has a name less by one: triple, two.
+- **S86 · ⟦s32⟧, ⟦s36⟧** *Tripli vero, unus … invenitur*: the nominative hangs, in the English also. *Quincupli … propositio* "proposition", a setting out.
+- **S87 · ⟦p4⟧⟦s4⟧** *Voco … duces, minores comites*: the definition. Greater = leader, lesser = companion, whichever row it stands in. *minores … qui habentur toti*: contained whole in the greater.
+- **S88 · ⟦s6⟧–⟦s7⟧** *post ternarium*, *post binarium*: "after", but counted in: the first leader is 3, the first companion 2 (f04).
+- **S89 · ⟦p8⟧⟦s1⟧ GLOSSARY STRAINED.** *sesquitertia ratio continebitur*: *ratio* stands exactly where *proportio* stood at 1102B. §0 forbids "ratio", and "proportion" would cross two Latin words: "account".
+- **S90 · ⟦p8⟧⟦s3⟧** *3 comites sunt, duces 4*: plural because each number is felt as its unities. **⟦s4⟧** *posita … vocabula* taken together.
+- **S91 · head XXV** *utili ad cognitionem superparticularibus accidente*: *accidente* the participle, with the dative: something "that befalls the superparticulars", not "an accident". "of them" is ours. **⟦p9⟧⟦s2⟧** *una semper minore quam ipsi sunt*: one fewer than their place in the row.
+
+### Negations
+Counted sentence by sentence by script, Latin against English, in all three chunks. The one difference is "without order" for the adverb *inordinate* (0009 ⟦p1⟧⟦s2⟧). None dropped, none added.
+
+**For stint 5.** Chunk 0011 opens at 1103B, CAPUT XXVI, on p. 555 of both printings; from there on the page is owed, with the 10 by 10 square f06.
