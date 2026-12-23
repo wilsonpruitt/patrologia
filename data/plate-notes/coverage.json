@@ -2111,6 +2111,18 @@
    "coverage": "spot",
    "columns": "568-569",
    "method": "The whole work (eight lines, Epitaphium S. Bernardi, with the Aquicinctensis note under it) read at the plate at A7 setup, 2026-12-15 (translate/victorine-a7/SETUP.md section 1, PENDING-TEI-PATCHES.md section D): ONE witness only, bim_early-english-books-1641-1700_1855_185, leaves 281-282 (leaf = (odd col - 5)/2, corners read on both). No foot-of-page apparatus seen on the spread. A single-witness sample: no [sic:]/[var:] may rest on it (RULING W5)."
+  },
+  {
+   "idno": "7748",
+   "series": "pl",
+   "volume": 63,
+   "tier": 3,
+   "coverage": "full",
+   "notes_recovered": 387,
+   "notes_placed": 387,
+   "columns": "1167C-1300B",
+   "method": "Every page of the work (67: 208 pp. 587-653 = pl063.pdf pp. 589-655) read at the foot and in the text in both printings, D3 stints 1a and 1b, 2026-12-23. Glareanus's marginal readings, lettered from a on each page: layer vl (Latin only) 383, vl-prose (1220B f, 1248B e, 1250D c, 1287D f) 4. The letters run without a gap on every page. Three notes are in pl063 only (1292C g, 1292D h, 1294D f).",
+   "result": "COMPLETE. Not in the tsv, because their keys stand inside a diagram or a list and not in the text: the four notes with a dagger or an asterisk at 1239-1242 and note a of 1253; they are given in the captions of f97-f100 and f115."
   }
  ],
  "fields": {

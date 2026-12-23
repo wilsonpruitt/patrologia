@@ -15,6 +15,9 @@ commits. Ends at a LOCAL build with a DRAFT About; deploy gets its own OK. ⛔ I
 | stint | chunks | words | markers | notes |
 |---|---|---|---|---|
 | 1a | setup, 1167C–1222 (Bks I–II) | – | – | 28 pages, both printings: 183 notes (182 `vl`, 1 `vl-prose`; the orchestrator's own count agrees on every page), f01–f72 (27 tables, 45 diagrams), 238 table numbers checked, misprints marked 1200D ×2, 1203A, 1203B, 1208C (tables), 1222D, 1214B (diagrams); 87 patches (P1–P36, Split 1–51); base = 208 confirmed; Spartan decree = our TEI but one comma; §0 for all five books; ≈545K |
+| 1b | setup, 1223–1300 (Bks III–V) + chunk, stamp | – | – | 39 pages, both printings: 204 more notes (one, 1223C *c*, found by the orchestrator's count and placed by hand; 387 in all, 383 `vl` + 4 `vl-prose`, + 5 keyed inside diagrams), f73–f151 (13 tables, 66 diagrams; 151 in all), s01–s33; 533 table numbers checked, 30 marked misprints; 202 patches; 35 chunks, 35,058 words, stamped once; regeneration 35/35 identical; sign list 1253 a tracing with names as text; page-wide monochord tables turned (strings in rows); ≈638K |
+
+Setup 1a + 1b ≈ 1.18M, under the 2M stop. Stint table: 2 = 0000–0002 · 3 = 0003–0004 · 4 = 0005–0007 · 5 = 0008–0010 · 6 = 0011–0013 · 7 = 0014–0016 · 8 = 0017–0019 · 9 = 0020–0022 · 10 = 0023–0025 · 11 = 0026–0028 · 12 = 0029–0031 · 13 = 0032–0034.
 
 ## Orchestrator rulings
 - 2026-12-23 D2's rulings (`translate/boethius-d2/RUN.md`) carry over entire: *thou*; crux-only for a real word that reads oddly; `[cj:]` when the sentence does not construe, when the sense is reversed by effect, or when the text's own sum disproves a number; a sentence cut by a
@@ -23,3 +26,7 @@ commits. Ends at a LOCAL build with a DRAFT About; deploy gets its own OK. ⛔ I
 - 2026-12-23 `[cj:]` GRANTED, for the stints to fire after seeing the page: 1207A *inaequalitate*→*in aequalitate* and 1214D *incontinua*→*in continua* (sense reversed); 1211A *unibinarius*→*uni binarius*, 1193D *generis*, 1178D missing *cum* (do not construe).
 - 2026-12-23 1220B *f* is `vl-prose`: CONFIRMED. Column marks printed only in pl063 (1189D, 1190D, 1197C, 1198C): supplied, CONFIRMED.
 - 2026-12-23 Wrong WORDS in diagrams (f02 *epitrita*, f31 *tonus*, f69 *secupla*, f14 *Ortochordum*): caption as printed, crux only; the English translates what is printed.
+- 2026-12-23 **1255D / 1256D, two lines set in the wrong column** (*totius chordae modus … dupla ab* belongs after *Sitque*, both printings): translated in the printed order, with an `[ed:]` at each place saying where the words belong, and a crux.
+- 2026-12-23 `[cj:]` GRANTED for numbers the text disproves in both printings, each to be re-worked and seen by its stint: 1240D 249½→240½; 1244A 531451→531441, 590049→59049; 1244B 900→9; 1245A 70153→7153; 1248C 6 ad 6→4 ad 6; 1264B 414→4104; 1266A 6164→6144; 1267A 5888→5988; 1267B
+  6154→6144; 1274B 2829→2916 and 2916→2994; 1296C 32→30; 1298B 1762→1792, 257→256. And for letters and divisions: 1236A I D→L D, 1243B F→E, 1276C A B→A H, 1284C *r*→Γ, 1285B C K→E K, 1294B H K→H R, 1283D *gravioris*→*gravior is*, 1289C and 1292D *insuper particulari(bus)*→*in superparticulari(bus)*.
+- 2026-12-23 CONFIRMED: the three notes found only in pl063; 1229D and 1230D placed by position; `vl-prose` for 1248B *e*, 1250D *c*.

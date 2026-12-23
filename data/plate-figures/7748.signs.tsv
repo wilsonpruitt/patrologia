@@ -1,0 +1,36 @@
+# D3 De musica: the musical signs printed in the running text (IV.3, cols 1251D-1252D: s01-s27; IV.6, cols 1259D-1260C: s28-s33). Marker [sg: sNN], put into the Latin by data/tei-patches/7748.json.
+# bbox in pixels at 1200 dpi. Every sign is traced from the 208 copy, which has them all:  python3 scripts/trace-figure.py 7748 --all --signs --scan raw/scans/pl063-w2/patrologiaecurs208unkngoog.pdf
+id	page	col	bbox	kind	anchor_words	caption_la	note	scan
+s01	629	1251D	3784,9077,3886,9185	sign		proslambanomenos		w2-208
+s02	629	1251D	2572,9425,2674,9611	sign		hypate hypaton		w2-208
+s03	629	1251D	1768,9905,1924,10091	sign		parhypate hypaton		w2-208
+s04	629	1252A	6169,800,6307,983	sign		hypaton enharmonios		w2-208
+s05	629	1252A	7387,1235,7513,1424	sign		hypaton chromaticae		w2-208
+s06	629	1252A	6115,1865,6229,2066	sign		hypate meson		w2-208
+s07	629	1252A	4393,2285,4513,2465	sign		parhypate meson		w2-208
+s08	629	1252A	6541,2483,6679,2675	sign		meson enharmonios		w2-208
+s09	629	1252A	5047,3113,5203,3341	sign		meson chromaticae		w2-208
+s10	629	1252A	6991,3329,7108,3536	sign		meson diatonos		w2-208
+s11	629	1252B	6175,3539,6286,3722	sign		mese		w2-208
+s12	629	1252B	7177,3755,7282,3944	sign		trite synemmenon		w2-208
+s13	629	1252B	5995,4390,6145,4606	sign		synemmenon enharmonios		w2-208
+s14	629	1252B	4765,4978,4927,5206	sign		synemmenon chromaticae		w2-208
+s15	629	1252B	5581,5224,5683,5425	sign		synemmenon diatonos		w2-208
+s16	629	1252B	7417,5464,7531,5638	sign		nete synemmenon		w2-208
+s17	629	1252B	4735,5854,4861,6055	sign		paramese		w2-208
+s18	629	1252B	7003,6088,7165,6268	sign		trite diezeugmenon		w2-208
+s19	629	1252C	7045,6496,7183,6706	sign		diezeugmenon enharmonios		w2-208
+s20	629	1252C	6559,7118,6817,7394	sign		diezeugmenon chromaticae		w2-208
+s21	629	1252C	5461,7574,5557,7760	sign		diezeugmenon diatonos		w2-208
+s22	629	1252C	7459,7766,7561,7946	sign		nete diezeugmenon		w2-208
+s23	629	1252C	5053,8402,5159,8594	sign		trite hyperboleon		w2-208
+s24	629	1252C	5305,8804,5404,8993	sign		hyperboleon enharmonios		w2-208
+s25	629	1252D	4405,9476,4537,9680	sign		hyperboleon chromaticae		w2-208
+s26	629	1252D	5431,9842,5587,10064	sign		hyperboleon diatonos		w2-208
+s27	629	1252D	6643,10082,6787,10262	sign		nete hyperboleon		w2-208
+s28	633	1259D	3238,9982,3327,10144	sign		tonus		w2-208
+s29	633	1259D	1360,10708,1454,10885	sign		tonus		w2-208
+s30	633	1259D	2284,11083,2386,11248	sign		semitonium		w2-208
+s31	633	1260A	5311,3363,5625,3531	sign		tria semitonia		w2-208
+s32	633	1260B	7333,6071,7519,6239	sign		duo toni		w2-208
+s33	633	1260C	4777,7383,4885,7545	sign		diesis		w2-208

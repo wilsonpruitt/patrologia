@@ -1,4 +1,4 @@
-# D3 De musica: the rule each table follows, one line per row that holds numbers. Checked by scripts/check-arith-tables.py 7748. Stint 1a: cols 1167-1222 (f01-f72).
+# D3 De musica: the rule each table follows, one line per row that holds numbers. Checked by scripts/check-arith-tables.py 7748. Stint 1a: cols 1167-1222 (f01-f72); stint 1b: cols 1223-1300 (f73-f151).
 id	row	rule	source
 f29	1	n + 1	1199A bis duo, ter tres … sexies sex: the natural numbers, here to 10
 f29	2	r(1, n)**2	1199B latus est quadratorum inferius descriptorum
@@ -72,3 +72,147 @@ f71	7	(8 if n == 1 else 1)*(r(6, 2) + r(6, 2)//8)	1222B by the rule
 f71	8	(8 if n == 1 else 1)*(r(7, 2) + r(7, 2)//8)	1222B by the rule
 f71	9	(8 if n == 1 else 1)*(r(8, 2) + r(8, 2)//8)	1222B by the rule
 f71	10	r(9, 1) + r(9, 2)	1222C ultimus numerus qui est 531441
+f73	1	8**(n-1)	1222A sexoctupli: the octuples from the unity
+f73	2	9*8**(n-1)	1222B sesquioctavae proportiones ducuntur: each row is the sesquioctave of the row above (*Omnes sesquioctavi inferni supernorum*)
+f73	3	81*8**(n-1)	as row 2
+f73	4	729*8**(n-1)	as row 2
+f73	5	6561*8**(n-1)	as row 2
+f73	6	59049*8**(n-1)	as row 2
+f73	7	531441	1222C ultimus numerus qui est 531441
+f124	2	lit 2304 2304 2304	1257A sitque LL 2304, nete hyperboleon in all three kinds
+f124	4	lit 2592 2736 2916	1257A NN 2592; 1258A erunt mihi 2736; 1258B paranete autem hyperboleon enharmonios 2916
+f124	6	lit 2916 2916 2994	1257A FF 2916, eadem in chromatico; 1258B Hos adjicio 2916, fient 2994
+f124	8	lit 3072 3072 3072	1257B fient mihi 3072, nete diezeugmenon
+f128	2	lit 4608 4608 4608	1257A O vero horum dimidium, id est 4608, mese
+f128	4	lit 4374 4374 4491	1264A fient 4374, trite synemmenon; 1264C fient 4491
+f128	6	lit 3888 4104 4374	1264A fient 3888, paranete synemmenon; 1264B adjicio ad 3888 (216): 4104; 1264C habens summam 4374
+f128	8	lit 3456 3456 3456	1264A nete synemmenon, 3456, in tribus generibus
+f128	10	lit 4608 4608 4608	as row 2
+f128	12	lit 4096 4096 4096	1260D facient 4096, paramese
+f128	14	lit 3888 3888 3992	1261A erunt 3888; 1262B fient 3992
+f128	16	lit 3456 3648 3888	1261A fient 3456; 1261D fient 3648; 1262A paranete diezeugmenon enharmonios (3888)
+f128	18	lit 3072 3072 3072	1257B fient mihi 3072
+f128	20	lit 2916 2916 2994	1257A–B 2916; 1258B fient 2994
+f128	22	lit 2592 2736 2916	1257A 2592; 1258A 2736; 1258B 2916
+f128	24	lit 2304 2304 2304	1257A 2304
+f129	2	lit 6144 6144 6144	the text of IV.5-10: 1265A fient 6144
+f129	4	lit 5832 5832 5988	the text of IV.5-10: 1265A fient 5832; 1268A 5988 (5832 and 156)
+f129	6	lit 5184 5472 5832	the text of IV.5-10: 1265A fient 5184; 1266A fient 5472; 1265A fient 5832
+f129	8	lit 4608 4608 4608	the text of IV.5-10: 1257A 4608
+f129	10	lit 4374 4374 4491	the text of IV.5-10: 1264A fient 4374; 1264C fient 4491
+f129	12	lit 3888 4104 4374	the text of IV.5-10: 1261A erunt 3888; 1264B 3888 and 216; 1264A fient 4374
+f129	14	lit 3456 3456 3456	the text of IV.5-10: 1261A fient 3456
+f129	16	lit 4608 4608 4608	the text of IV.5-10: 1257A 4608
+f129	17	lit 4096 4096 4096	the text of IV.5-10: 1260D facient 4096
+f129	19	lit 3888 3888 3992	the text of IV.5-10: 1261A erunt 3888; 1262B fient 3992
+f129	21	lit 3456 3648 3888	the text of IV.5-10: 1261A fient 3456; 1261D fient 3648; 1261A erunt 3888
+f129	23	lit 3072 3072 3072	the text of IV.5-10: 1257B fient mihi 3072
+f129	25	lit 2916 2916 2994	the text of IV.5-10: 1257A erunt 2916; 1258B fient 2994
+f129	27	lit 2592 2736 2916	the text of IV.5-10: 1257A fient mihi 2592; 1258A erunt mihi 2736; 1257A erunt 2916
+f129	29	lit 2304 2304 2304	the text of IV.5-10: 1257A LL 2304
+f130	2	lit 9216	the text of IV.5-10: 1256D 9216
+f130	3	lit 8192	the text of IV.5-10: 1268A fient 8192
+f130	4	lit 7776	the text of IV.5-10: 1268B fient 7776
+f130	5	lit 6912	the text of IV.5-10: 1268B fient 6912
+f130	6	lit 6144	the text of IV.5-10: 1265A fient 6144
+f130	8	lit 8192	the text of IV.5-10: 1268A fient 8192
+f130	9	lit 7776	the text of IV.5-10: 1268B fient 7776
+f130	10	lit 7296	the text of IV.5-10: 1269A erunt 7296
+f130	11	lit 6144	the text of IV.5-10: 1265A fient 6144
+f130	13	lit 8192	the text of IV.5-10: 1268A fient 8192
+f130	14	lit 7984	the text of IV.5-10: 1270A fient 7984
+f130	15	lit 7776	the text of IV.5-10: 1268B fient 7776
+f130	16	lit 6144	the text of IV.5-10: 1265A fient 6144
+f130	18	lit 6144	the text of IV.5-10: 1265A fient 6144
+f130	19	lit 5832	the text of IV.5-10: 1265A fient 5832
+f130	20	lit 5184	the text of IV.5-10: 1265A fient 5184
+f130	21	lit 4608	the text of IV.5-10: 1257A 4608
+f130	23	lit 6144	the text of IV.5-10: 1265A fient 6144
+f130	24	lit 5832	the text of IV.5-10: 1265A fient 5832
+f130	25	lit 5472	the text of IV.5-10: 1266A fient 5472
+f130	26	lit 4608	the text of IV.5-10: 1257A 4608
+f130	28	lit 6144	the text of IV.5-10: 1265A fient 6144
+f130	29	lit 5988	the text of IV.5-10: 1268A 5988 (5832 and 156)
+f130	30	lit 5832	the text of IV.5-10: 1265A fient 5832
+f130	31	lit 4608	the text of IV.5-10: 1257A 4608
+f130	33	lit 4608	the text of IV.5-10: 1257A 4608
+f130	34	lit 4374	the text of IV.5-10: 1264A fient 4374
+f130	35	lit 3888	the text of IV.5-10: 1261A erunt 3888
+f130	36	lit 3456	the text of IV.5-10: 1261A fient 3456
+f130	38	lit 4608	the text of IV.5-10: 1257A 4608
+f130	39	lit 4374	the text of IV.5-10: 1264A fient 4374
+f130	40	lit 4104	the text of IV.5-10: 1264B 3888 and 216
+f130	41	lit 3456	the text of IV.5-10: 1261A fient 3456
+f130	43	lit 4608	the text of IV.5-10: 1257A 4608
+f130	44	lit 4491	the text of IV.5-10: 1264C fient 4491
+f130	45	lit 4374	the text of IV.5-10: 1264A fient 4374
+f130	46	lit 3456	the text of IV.5-10: 1261A fient 3456
+f130	48	lit 4096	the text of IV.5-10: 1260D facient 4096
+f130	49	lit 3888	the text of IV.5-10: 1261A erunt 3888
+f130	50	lit 3456	the text of IV.5-10: 1261A fient 3456
+f130	51	lit 3072	the text of IV.5-10: 1257B fient mihi 3072
+f131	2	lit 4096	the text of IV.5-10: 1260D facient 4096
+f131	3	lit 3888	the text of IV.5-10: 1261A erunt 3888
+f131	4	lit 3648	the text of IV.5-10: 1261D fient 3648
+f131	5	lit 3072	the text of IV.5-10: 1257B fient mihi 3072
+f131	7	lit 4096	the text of IV.5-10: 1260D facient 4096
+f131	8	lit 3992	the text of IV.5-10: 1262B fient 3992
+f131	9	lit 3888	the text of IV.5-10: 1261A erunt 3888
+f131	10	lit 3072	the text of IV.5-10: 1257B fient mihi 3072
+f131	12	lit 3072	the text of IV.5-10: 1257B fient mihi 3072
+f131	13	lit 2916	the text of IV.5-10: 1257A erunt 2916
+f131	14	lit 2592	the text of IV.5-10: 1257A fient mihi 2592
+f131	15	lit 2304	the text of IV.5-10: 1257A LL 2304
+f131	17	lit 3072	the text of IV.5-10: 1257B fient mihi 3072
+f131	18	lit 2916	the text of IV.5-10: 1257A erunt 2916
+f131	19	lit 2736	the text of IV.5-10: 1258A erunt mihi 2736
+f131	20	lit 2304	the text of IV.5-10: 1257A LL 2304
+f131	22	lit 3072	the text of IV.5-10: 1257B fient mihi 3072
+f131	23	lit 2994	the text of IV.5-10: 1258B fient 2994
+f131	24	lit 2916	the text of IV.5-10: 1257A erunt 2916
+f131	25	lit 2304	the text of IV.5-10: 1257A LL 2304
+f132	3	lit 9216	the text of IV.5-10: 1256D 9216
+f132	4	lit 8192 8192 8192	the text of IV.5-10: 1268A fient 8192
+f132	5	lit 7776 7776 7984	the text of IV.5-10: 1268B fient 7776; 1270A fient 7984
+f132	6	lit 6912 7296 7776	the text of IV.5-10: 1268B fient 6912; 1269A erunt 7296; 1268B fient 7776
+f132	7	lit 6144 6144 6144	the text of IV.5-10: 1265A fient 6144
+f132	10	lit 6144 6144 6144	the text of IV.5-10: 1265A fient 6144
+f132	11	lit 5832 5832 5988	the text of IV.5-10: 1265A fient 5832; 1268A 5988 (5832 and 156)
+f132	12	lit 5184 5472 5832	the text of IV.5-10: 1265A fient 5184; 1266A fient 5472; 1265A fient 5832
+f132	13	lit 4608 4608 4608	the text of IV.5-10: 1257A 4608
+f132	16	lit 4608 4608 4608	the text of IV.5-10: 1257A 4608
+f132	17	lit 4374 4374 4491	the text of IV.5-10: 1264A fient 4374; 1264C fient 4491
+f132	18	lit 3888 4104 4374	the text of IV.5-10: 1261A erunt 3888; 1264B 3888 and 216; 1264A fient 4374
+f132	19	lit 3456 3456 3456	the text of IV.5-10: 1261A fient 3456
+f132	22	lit 3072 3072 3072	the text of IV.5-10: 1257B fient mihi 3072
+f132	23	lit 2916 2916 2994	the text of IV.5-10: 1257A erunt 2916; 1258B fient 2994
+f132	24	lit 2592 2736 2916	the text of IV.5-10: 1257A fient mihi 2592; 1258A erunt mihi 2736; 1257A erunt 2916
+f132	25	lit 2304 2304 2304	the text of IV.5-10: 1257A LL 2304
+f133	3	lit 4096 4096 4096	the text of IV.5-10: 1260D facient 4096
+f133	4	lit 3888 3888 3992	the text of IV.5-10: 1261A erunt 3888; 1262B fient 3992
+f133	5	lit 3456 3648 3888	the text of IV.5-10: 1261A fient 3456; 1261D fient 3648; 1261A erunt 3888
+f133	6	lit 3072 3072 3072	the text of IV.5-10: 1257B fient mihi 3072
+f150	2	lit 48	1296A 6, 6, 48
+f150	3	lit 6	1296A 6, 6, 48
+f150	4	lit 6	1296A 6, 6, 48
+f150	6	lit 44	1296A 8, 8, 44
+f150	7	lit 8	1296A 8, 8, 44
+f150	8	lit 8	1296A 8, 8, 44
+f150	10	lit 42	1296B 9, 9, 42
+f150	11	lit 9	1296B 9, 9, 42
+f150	12	lit 9	1296B 9, 9, 42
+f150	14	lit 36	1296B 12, 12, 36
+f150	15	lit 12	1296B 12, 12, 36
+f150	16	lit 12	1296B 12, 12, 36
+f150	18	lit 30	1296B 12, 18, 30
+f150	19	lit 18	1296B 12, 18, 30
+f150	22	lit 24	1296C 12, 24, 24
+f150	23	lit 24	1296C 12, 24, 24
+f150	24	lit 12	1296C 12, 24, 24
+f151	2	1512	1297A acutissimos vero 1512
+f151	3	lit 1512 4 378 1512 1890 1512 8 189 1512 1701 280	1512 / 4 = 378, and 1890; 1512 / 8 = 189, and 1701; 1792 - 1512 = 280
+f151	4	lit 1890 1701 1792	1298A 1890, 1701, 1792
+f151	5	lit 1890 35 1890 1701 7 243 1701 1944 152	1890 / 35 = 54, and 1944; 1701 / 7 = 243, and 1944; 1944 - 1792 = 152
+f151	6	1944	1297B eum scilicet qui sit 1944, in tribus generibus
+f151	7	lit 1944 27 72	1944 / 27 = 72, and 2016
+f151	8	2016	1297A gravissimos sonos faciens 2016
