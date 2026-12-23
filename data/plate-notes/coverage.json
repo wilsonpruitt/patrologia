@@ -1844,6 +1844,17 @@
    "method": "Every plate page read, 2026-12-22, by the C14 stints (stint 1 read all 124 pages for notes/figures/Greek/descents first; each later stint collated its own pages word by word, every page logged at depth full: 272 reads, 151 full), corners first on every page. Our scan raw/scans/pl064/pl064.pdf p202-p325: (col + 11)/2, no break. Third copy raw/scans/pl064-w3 (first printing, (col + 13)/2). Second printing raw/scans/pl064-w2: (col + 5)/2 to 488, (col + 3)/2 491-612, (col - 3)/2 623-636; lacks 489/490, 613/614, 617/618, 621/622, 637/638 (w3 used there). Numbered, letter and asterisk layers: checked zero on all 124 pages; data/plate-notes/7770.tsv header-only by design. Two figures (f01 468C, f02 471A) via data/plate-figures/7770.tsv; 553-556 table restored from the plate (P175); Greek (18 sites) read at the plate."
   },
   {
+   "idno": "7747",
+   "series": "pl",
+   "volume": 63,
+   "tier": 3,
+   "coverage": "full",
+   "notes_recovered": 40,
+   "notes_placed": 40,
+   "columns": "579D-870A (whole work)",
+   "method": "Every page opened 2026-12-22 by the D1 stints, corners read. Layer recovered: the ASTERISK notes, 40 (39 metre notes, one per metrum, printed inside the NOTAE; one of Migne's own, EDIT., at 588A), each with an English [nt:]. No numbered or letter foot notes at the foot of any page. OUT OF SCOPE BY RULING (Wilson 2026-12-19) and NOT recovered: the Delphin edition's INTERPRETATIO and NOTAE. 'full' is therefore full for the asterisk layer, not for the Delphin commentary. No figures; Greek read at the plate."
+  },
+  {
    "idno": "7782",
    "series": "pl",
    "volume": 64,
