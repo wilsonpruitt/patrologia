@@ -1,0 +1,88 @@
+{
+ "_note": "Stint-scoped plate-read record, D3 stint 10 for 7748, 2026-12-23. MERGE INTO data/plate-reads.json under works.7748, after 7748-PLATE-READS-j.json. Running text collated word by word and number by number with the base.",
+ "7748": {
+  "series": "pl",
+  "volume": 63,
+  "scan": "raw/scans/pl063-w2/patrologiaecurs208unkngoog.pdf; PDF page = (column + 7)/2",
+  "second_witness": "raw/scans/pl063/pl063.pdf: (column + 11)/2",
+  "reads": [
+   {
+    "page": "p630",
+    "from": "1253A",
+    "to": "1254D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1253 / 1254",
+    "second_witness_page": "p632",
+    "found": "running text collated with the 208 copy and read through in pl063; TEI = base; IV.4 from its head; string A B, points C D E F; list of signs above it is stint 9's; pl063: signabamus, nihil; E B nete; netem"
+   },
+   {
+    "page": "p631",
+    "from": "1255A",
+    "to": "1256D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1255 / 1256",
+    "second_witness_page": "p633",
+    "found": "running text collated with the 208 copy and read through in pl063; TEI = base; IV.4 end, IV.5 beginning; notes a-d; f116-f119; three lines set in the wrong column in both; C B for E B twice in both (600 dpi); conspicitur 208, conspiciet pl063; pl063: modum, dupla ad, D N and N B for D M and M B, geminemus"
+   },
+   {
+    "page": "p632",
+    "from": "1257A",
+    "to": "1258D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1257 / 1258",
+    "second_witness_page": "p634",
+    "found": "running text collated with the 208 copy and read through in pl063; TEI = base; IV.5; notes a-d; f120-f122; totum, diatonum in both; every step worked; pl063: paranetem, sign of the mese lost in f120"
+   },
+   {
+    "page": "p633",
+    "from": "1259A",
+    "to": "1260D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1259 / 1260",
+    "second_witness_page": "p635",
+    "found": "running text collated with the 208 copy and read through in pl063; TEI = base; IV.5 figures, IV.6, IV.7 beginning; notes a-e; f123, f124; signs s28-s33 beside their words; pl063: s30 open circle, s32 lost, 2307 in f123, 2692 in f124"
+   },
+   {
+    "page": "p634",
+    "from": "1261A",
+    "to": "1262D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1261 / 1262",
+    "second_witness_page": "p636",
+    "found": "running text collated with the 208 copy and read through in pl063; TEI = base; IV.7; notes a, b; f125, f126; 1262A 3888: first sort broken in 208 and 204 (3 or 5), 5888 in pl063; pl063: quod nete, notetur, dizeugmenon"
+   },
+   {
+    "page": "p635",
+    "from": "1263A",
+    "to": "1264D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1263 / 1264",
+    "second_witness_page": "p637",
+    "found": "running text collated with the 208 copy and read through in pl063; TEI = base; IV.8; notes a-h; f127; 414, chronicam, meson in both; 1264A 3888: first sort broken in 208 and 204, 5888 in pl063"
+   },
+   {
+    "page": "p636",
+    "from": "1265",
+    "to": "1266",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1265 / 1266",
+    "second_witness_page": "p638",
+    "found": "running text collated with the 208 copy and read through in pl063; TEI = base; only the table f128 and the sentences under it, every number, letter and name; IV.9 below it left to stint 11"
+   }
+  ]
+ }
+}

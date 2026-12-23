@@ -294,6 +294,26 @@ The orchestrator's wording for IV.3 replaces three words of §0's rows for it: *
 | *sesquioctavus* | sesquioctave | 1250A | as 1220B |
 | *premissus; praedictus* | premised; said before | 1244C, 1246C | |
 
+### Added by stint 10 (0023–0025)
+| Latin | English | first | note |
+|---|---|---|---|
+| *spatium* (of a chord); *dupla spatio, dupla acumine* | space; **double in space, double in acuteness** | 1253A, 1254A | the length and the sound run contrary ways: S227 |
+| *contractior* | more contracted | 1253B | D2 |
+| *incisio* | incision | 1255C | S230 |
+| *modus* (of the chord; of the strings) | **measure** | 1255D, 1256D | *totius chordae modus*, *nervorum modus*: the whole extent |
+| *aufero octavam partem … adjicio* | **take away the eighth part … add** | 1257A | the part is found in the number, not subtracted from it. S234 |
+| *obtineo; retineo; servo; refero* | **hold; keep; keep; return** | 1257A, 1258B, 1259C–D | of a string that has an interval to another. *obtinet distantiam tonum* "holds a tone as its distance" |
+| *inscribo; insignio; signo; noto; consigno* | inscribe; **distinguish**; mark; mark; mark down | 1259D–1260C | of the signs of IV.6. *discerno* "distinguish" does not meet it |
+| *pernoto; adnoto; subnoto; designo* | mark out; **note**; mark beneath; designate | 1260D–1264C | of the letters of the strings |
+| *netarum* (*hyperboleon, diezeugmenon, synemmenon*), as a noun in the heads | the **netai** hyperboleon … | heads V, VII, VIII | §0's plural |
+| *paranete chromatica, chromatice; diatonica* | the paranete … chromatic; diatonic | 1258A | an adjective after the name; *diatonos, enharmonios* unchanged, also where our Latin has *diatonon, enharmonion, diatoni* |
+| *disto; absum* | be distant; be away | 1257B, 1261A | |
+| *partior, partio* | part | 1253D, 1260A | *divido* "divide" |
+| *sibimet conjuncta; continuum et conjunctum* | conjoined to each other; continuous and conjoined | 1263B, 1264B | his Latin for *synemmenon*; *jungo* "join" |
+| *commemoratio; immoror* | recounting; linger | 1260C | the second as 1192C |
+| *disdiatessaron; hemiditonus* | disdiatessaron; hemidit(one) | f128; f117 | Glareanus's words |
+| *summa* | sum | 1264A | of one number, as D2 |
+
 ## §1. CONVENTIONS
 
 1. **Base: the 208 printing** (`raw/scans/pl063-w2/patrologiaecurs208unkngoog.pdf`; the 204 copy is the same printing), as in D2. Evidence that our TEI transcribes it: it repeats that printing's words against `pl063.pdf`
@@ -1365,3 +1385,90 @@ A check from within: the nete synemmenon (s16) and the diatonic paranete diezeug
 Counted sentence by sentence by script and by eye: every *non, nec, neque, nullus, nulla, nullae, ne* has its one word in English, and "impossible" its *impossibile*; no sentence differs. *Multiple* and *not multiple, superparticular* and *nor superparticular* agree one for one in IV.2. Every numeral agrees with the Latin, in order.
 
 **For stint 10.** IV.4 begins on p. 630 under f115 (Sed jam tempus est). The signs s28–s33 of IV.6 use the words of §0 as changed above. The strings are now *lychanos*. *regularis monochordi*: S211. *regula* "ruler".
+
+## Stint 10 (chunks 0023–0025, IV.4–IV.8, the division of the monochord, 1253A–1265)
+
+Pages 630 (from CAPUT IV) to 636 (the table f128; IV.9 below it is stint 11's) collated on the 208 copy word by word and number by number, and read through in pl063 (pp. 632–638), every number and letter in both; doubtful sorts at 600–1200 dpi, two of them in the 204 copy too. **No patch (next is still P124).** The 23 notes (*a–d* of p. 631, *a–d* of p. 632, *a–e* of p. 633, *a, b* of p. 634, *a–h* of p. 635) are all in place and right; none is a sentence.
+**Seven `[cj:]`,** each in both printings. Granted before: 1264B *414* (S241). New, under the rulings on letters, intervals and string names (1185D, 1188D, 1235B): 1255B and 1255C *C B* (S229), 1257B *totum* and *diatonum* (S235), 1264B *chronicam* (S241), 1264C *meson* (S242). **A ruling is asked.** **Two `[ed:]`,** 1255D and 1256D, as ruled (S231).
+
+**Printing variants (pl063 only; the base stands unless said).** 1253B *contractior, vel* · **1253C *signabamus, nihil*** (S227) · **1254A *E B nete hyperboleon quoniam*** (S228) · 1254B *proslambanomenos; consonabit*, *netem* · **1255D *ad totius chordae modum ab eo***, *proslambenomenon*, **end of the column *dupla ad*** (S231) · **1256A *erit D N. Igitur N B erit nete synemmenon*** (wrong: M) · 1256C *non est; ut vero* · 1256D *nominibus. verum*, *geminemus* · 1257A *LL,* · 1258B *paranetem* · 1260A *modo.* and the sign · 1261A, D, 1263C *dizeugmenon* four times · 1262A *quod nete*, *notetur* · 1262B *104, hos* · 1263D *synemmenon. quod* · 1264A *proportionem quae*, *synemmenon, ad netem*. Signs: s30 has an open circle, s32 is lost. Figures: f120 the sign of the mese lost, f123 *2307*, f124 *2692*, *Paranote*, *darum*, f125 *180*, f126 *Trashemitonia* (?), f128 *L* for the D of the mese.
+**1255C *conspiciet*:** 208 has *conspicitur* (worn), which leaves *lector* without a verb; pl063 *conspiciet*, as our TEI has it. The good reading stands (E11); no patch.
+**1262A and 1264A, 3888.** pl063 prints ***5888*** both times, a plain 5. In 208 and 204 the first sort is broken at both places in the same way and may be either digit: the flat-topped 3 of that fount breaks just so in *432*, 1264A. 3888 is fixed by 3456 and 432 at 1261A and 1264A, by 1262B and by the tables. The good number stands, as our TEI has it; no patch, no marker.
+
+**IV.4, THE STRING A B, segment by segment.** Every segment is measured **to B**, so the later the letter, the shorter the string and the more acute. The numbers are those of IV.5–10 on A B = 9216.
+| segment | how found | fraction of A B | number | string | consonance stated | verdict |
+|---|---|---|---|---|---|---|
+| A B | the whole | 1 | 9216 | proslambanomenos, the gravest | – | right |
+| D B | two of four parts | 1/2 | 4608 | mese | A B : D B double, diapason | right |
+| E B | one of four | 1/4 | 2304 | nete hyperboleon | D B : E B double, diapason; A B : E B quadruple, bis diapason | right |
+| C B | three of four | 3/4 | 6912 | lychanos hypaton diatonos | A B : C B sesquitertian, diatessaron; C B : D B sesquialter, diapente; C B : E B triple, diapason and diapente | right |
+| F B | A B less its ninth, A F | 8/9 | 8192 | hypate hypaton | A B : F B sesquioctave, tone | right |
+| G B | A B less its third, A G | 2/3 | 6144 | hypate meson | A B : G B sesquialter, diapente; C B : G B sesquioctave, tone; G B : D B diatessaron | right |
+| K B | C B less its fourth, C K | 9/16 | 5184 | lychanos meson diatonos | C B : K B sesquitertian, diatessaron; K B : D B sesquioctave | right |
+| L B | D B less its ninth, D L | 4/9 | 4096 | paramese | (tone) | right |
+| M B | D B less its fourth, D M | 3/8 | 3456 | nete synemmenon | (diatessaron) | right |
+| N B | D B less its third, D N | 1/3 | 3072 | nete diezeugmenon | (diapente) | right |
+| X B | K B halved | 9/32 | 2592 | paranete hyperboleon | (diapason from K B) | right |
+
+**IV.5–8, THE NUMBERS OF THE STRINGS.** Each step worked; all hold but *414*.
+| column | working | number | letter | string |
+|---|---|---|---|---|
+| 1256D–1257A | given; halved; halved | 9216; 4608; 2304 | A; O; LL | proslambanomenos; mese; nete hyperboleon |
+| 1257A | 2304 / 8 = 288, added | 2592 | NN | paranete hyperboleon diatonos |
+| 1257A–B | 2592 / 8 = 324, added | 2916 | FF | trite hyperboleon diatonos and chromatic = paranete enharmonios |
+| 1257B | 2304 / 3 = 768, added | 3072 | DD | nete diezeugmenon |
+| 1258A | 2592 − 2304 = 288, half 144, added to 2592 | 2736 | – (NN in f122, f126) | paranete hyperboleon chromatic |
+| 1258B | 3072 − 2916 = 156, half 78, added to 2916 | 2994 | E E | trite hyperboleon enharmonios |
+| 1260D | 3072 / 2 = 1536, added | 4608 | O | mese |
+| 1260D | 3072 / 3 = 1024, added | 4096 | X | paramese |
+| 1261A | 3072 / 8 = 384, added | 3456 | CC | paranete diezeugmenon diatonos |
+| 1261A | 3456 / 8 = 432, added | 3888 | Y; AA | trite diezeugmenon diatonos and chromatic; paranete enharmonios |
+| 1261D | 3456 − 3072 = 384, half 192, added to 3456 | 3648 | BB | paranete diezeugmenon chromatic |
+| 1262B | 4096 − 3888 = 208, half 104, added to 3888 | 3992 | Z | trite diezeugmenon enharmonios |
+| 1263D–1264A | 3456 and its third (1152) make 4608 | 3456 | CC; Y | paranete diezeugmenon diatonos = nete synemmenon |
+| 1264A | 3456 / 8 = 432, added | 3888 | T | paranete synemmenon diatonos |
+| 1264A | 3888 / 8 = 486, added | 4374 | E; R | trite synemmenon diatonos and chromatic; paranete enharmonios |
+| 1264B | 3888 − 3456 = 432, half 216, added to 3888 | **4104**, printed *414* | S | paranete synemmenon chromatic |
+| 1264C | 4608 − 4374 = 234, half 117, added to 4374 | 4491 | P | trite synemmenon enharmonios |
+
+The intervals stated: 9 to 8 each time a tone is named; 3072 : 2916 = 4096 : 3888 = 4608 : 4374 = 256 : 243, the lesser semitone; 2916 : 2304 = 3888 : 3072 = 4374 : 3456 = 81 : 64, two tones; 3072 : 2304 = 4096 : 3072 = 4608 : 3456 = 4 : 3; 4608 : 3072 = 3 : 2. All right.
+**Which string changes its name:** the string two tones from the nete of its tetrachord is *trite* in the diatonic and the chromatic and *paranete* in the enharmonic (2916, 3888, 4374), because in the enharmonic no string stands between it and the nete (1262B). The netai, the mese and the paramese are the same in all three kinds.
+
+**The figures f116–f128,** each trace beside both plates: placed at their words, their numbers those of the text but for the misprints marked, no fault of ours; the labels of `f124.en.html` and `f128.en.html` agree with §0. Wrong as printed, crux only: f118 *Lychanos hypaton meson*; f126 *CC* for EE; f127 the second *Hemitonium minus* (3888 to 3648) for *majus*; f128 *Paran. diez.* for the paramese; f122 a sign over LL, after which no interval follows. f117 has the letters F and C joined by *hemidit.*, a tone and a half: 8192 : 6912 = 32 : 27, right.
+**f119:** its lower row is the signs of the strings struck (IV.3): A tau lying, F Γ, C digamma, G C, K Π, D Λ lying, L Π lying, X Π with an acute, E Λ lying, as s01, s02, ΦϜ, s06, s10, s11, s17, s26, s27. M has a sort like an X where the nete synemmenon has Ζ (s16), and N an Η where the nete diezeugmenon has Ν (s22).
+
+**The signs of IV.6.** s28 and s29 (tone): a T under a small circle, broken in s29. s30 (semitone): in 208 the same T, the circle filled with ink; in pl063 open, and so the same sign as the tone. s31 (three semitones): the T three times. s32 (two tones): the T twice; blank in pl063. s33 (diesis): an ο crossed by a stroke, where the figures have a D. Each stands where the text says *tali notula, hoc modo*. As printed the sign counts intervals and does not tell a tone from a semitone; the text means two signs.
+
+### Chunk 0023
+- **S227 · ⟦p2⟧⟦s2⟧–⟦s8⟧, LENGTH AGAINST SOUND.** Until now a greater number was given to the acuter sound, since only the space between two sounds was in question; from here the number is the length of string, and the greater is the graver. *ampliores … breviores*: *numeros* is understood, supplied in brackets once. ⟦s6⟧–⟦s7⟧ *signabamus. Nihil … laborantes*: a stop inside the sentence in 208 (pl063 a comma); one in English. ⟦s9⟧ *ea regula chorda apposita* (both): *chordae* is wanted, and the English gives that sense.
+- **S228 · ⟦s12⟧–⟦s15⟧.** *dupla spatio … dupla acumine*: A B is the double of B D in length, B D the double of A B in acuteness. *tanto … major in acumine, quanto … minor in spatio*: carried as they stand. **⟦s14⟧** *quocirca erit et E B. Nete hyperboleon quoniam* (208): a stop inside the sentence; pl063 has none. **⟦s19⟧** *Rursus quoniam aequae sunt … E B. Est autem*: the same. *qualis est una E B*: such a part as E B is one of. **⟦s21⟧** *hyberboleon* (both), carried.
+- **S229 · ⟦p5⟧ `[cj:]` *C B acutior in quadruplo* and *sic C B neten hyperbol. constituet*** (both, 208 at 600 dpi). E B is the fourth part of A B, quadruple in acuteness, and the nete hyperboleon (1254A–B, f116, f117); C B is three fourths, and two lines below is itself called lychanos hypaton diatonos. No note. The whole paragraph goes over ⟦p2⟧ again, calls on *doctus lector* and has *acuties* for *acumen*: it reads as a gloss upon the figure. Nothing in the plate says so. *A B … tono ab F B vincitur*: "conquered" in acuteness. *erit ergo hypate hypaton*: F B.
+- **S230 · ⟦p6⟧⟦s1⟧** *Superior … descriptio inferiora signa quae continet, ejus sunt descriptionis*: the relative clause comes first, "the lower signs which the description above contains". They are the signs of f115. **⟦s2⟧ *tribus incisionibus*:** two cuts make three parts; *tribus partibus* is meant. It construes: crux only. Note *a* *Quae* (for *Duae*) "Which, then, of the same", worse. Note *b* *Sesquioctavum*: gender. *idque ordine cadit*.
+- **S231 · 1255D and 1256D, THE LINES IN THE WRONG COLUMN.** The words *totius chordae modus … dupla ab* are the last three lines of col. 1255 in both printings; they belong after *Sitque*, the last word of col. 1256. Put back, both sentences are whole: *Lychanos autem hypaton, id est C B, ad hypaten meson comparata, id est G B, distabit tono* (6912 to 6144, a tone, as ⟦s3⟧) and *Sitque totius chordae modus, ab eo quod est A usque ad id quod est LL. Hanc … divido, dimidiam ad O, ut sit tota A dupla ab ea quae est O*. The letters prove it: IV.4 knows neither LL nor O, which IV.5 brings in. pl063 has *ad … modum* and *dupla ad*, an attempt to mend the grammar where the lines stand. The English follows the printed order, with an `[ed:]` at each place.
+- **⟦s7⟧–⟦s8⟧** *obtinet*, note *c* *Obtinebit*: tense. *K B … ab ea quae est D B sesquioctava proportione distabit*. *lychanos diatonon … erit … continens* (both). **⟦s12⟧** *K B … divisa, erit K X*: X B equals K X.
+
+### Chunk 0024
+- **S232 · ⟦p1⟧⟦s1⟧–⟦s2⟧** *princeps*: "first in rank". *ad conservandas scilicet proportiones, vel tonorum atque dieseon*: *vel* alone, "whether"; the dieses are why so large a number was wanted. *in horum medietate*: between the greatest and the least, "in the mean". ⟦s4⟧ *ab inferiore*: the nete, lowest in place (S75). Note *d* *Appositis* "set to them", for *oppositis*.
+- **S233 · THE LETTERS** (⟦s5⟧, tables above). From the mese O the Latin alphabet should run toward the nete, P, Q, R, S, T, V, X, Y, Z, AA, BB, CC, DD, EE, FF. As printed it has two breaks: **E** for the trite synemmenon diatonos, where Q is looked for (E returns at 1267B for another string), and **Y** for the nete synemmenon, where V is looked for, since Y is the trite diezeugmenon (1261A). f128 and f129 print E and Y too. Nothing the text counts disproves them: crux only. **NN** stands between FF and LL, and serves 2592, 2736 and 2916 in the figures by turns (f129 has KK for 2736).
+- **S234 · ⟦s10⟧–⟦s14⟧, *aufero octavam partem*.** Not subtraction: the eighth is found in the number and added to it. Note *a* *Extulero* "carried out", says that better. At 1258A *Aufero de 2592 … 2304* does subtract. The verb is the same in English also.
+- **S235 · ⟦s11⟧ `[cj:]` *totum quidem distans … diatonum vero*** (both): *tonum … ditonum*. 2916 to 2592 is a tone and to 2304 two; ⟦s16⟧ says of this same string *ditonum distat*, 1258A *duos tonos*. The same slips were marked at 1224C (*tonum* for *totum*) and 1188D (*diatonum* for *ditonum*). Note *b* *Non leguntur*: the second clause is not in Glareanus's other copy.
+- **⟦s13⟧ *si A sesquitertia*** (both, a capital): the preposition *a*, not the letter A: "from". The same at 1264C (S242). *Quorum est DD*: the letters belong to the number. **⟦s16⟧** *ab ea ditonum distat*: "it" is the nete hyperboleon; so note *c*, *Ad neten hyperboleon*.
+- **S236 · ⟦p3⟧ HALVES.** The chromatic paranete is found by halving a difference of numbers, so that the "three semitones" are 19 to 16 (2736 to 2304), a very little more than a tone and a lesser semitone (32 to 27); the two dieses are 78 each and so not the same proportion. The text says *sed non integre* of the first at 1260A, and of the diesis that it is half the space of the lesser semitone. Not explained away. ⟦s3⟧ Note *d* *Non habetur*, at *eadem*: without the word *eadem* the clause has no subject.
+- **S237 · ⟦p8⟧⟦s10⟧–⟦s11⟧** *et divisum rursus spatium … ad netes hyperboleon. Ita enim factum est, qui est dimidius tonus, sed non integre* (both): broken by the stop. The sense: it contains the whole tone and, over again, the half of the same space. Taken as one sentence, *Ita enim factum est* in brackets; *qui* looks to *tonus*. *ad netes* for *neten*. Note *c* *Qui*, for *quod est unus tonus*: gender. *chromatice*: Greek ending, "chromatic".
+- **⟦s15⟧–⟦s16⟧, ⟦s20⟧–⟦s21⟧, ⟦s23⟧–⟦s24⟧** (both): three stops inside a sentence; one each in English, the stamps kept. *trite … enharmonion Media interjecta*: ablative absolute. *Subtractis quatuor semitoniis*: the two tones, a greater and a lesser semitone each. Notes *a* *Resonat* "sounds back", *b* *Suprascriptis*, *d* *Facultas* "ability", *e* *Vero*: no change of sense.
+- **⟦s5⟧–⟦s8⟧** *refert* "returns". *hoc est totum spatium*: "this is", not "that is".
+- **f124** *Quae hic late tribus figuris dicuntur*: *late* clear in pl063. The three figures are f121–f123; *conspicis*, "thou".
+
+### Chunk 0025
+- **S238 · ⟦p1⟧** *Netes … si dimidium sumam, erunt 1536*. *eisdem netes diezeugmenon*: the same unities. *auferam*: S234. **⟦s10⟧** *tetrachordi … quod est netes … ad paramesen, diatessaron consonantia sit*. Note *a* *Diatonos duabus CC litteris*: fuller.
+- **S239 · ⟦p3⟧⟦s1⟧–⟦s2⟧** *dudum quidem diatonicam. Nunc vero chromaticam* (both): a stop inside the sentence. *distans nete*: note *b* *Distans a nete*, the ordinary construction, and so the English. *quod divisum est*: neuter, so of the semitone, though the tone is what was divided; "which" is as open. *ea quae est … subtractis duobus tonis*: *ea* takes up *consonantia*. *quos nete diezeugmenon chromatica … continebant*: the nete has no kind, being one in all three.
+- **S240 · ⟦s3⟧–⟦s4⟧** *diatonica est. In chromatico autem diezeugmenon chromatica* (both): a stop inside the sentence, and *trite* not said a second time; not supplied. **⟦s5⟧** *nulla interest chorda, atque ideo paranetes vocabulo*: *paranete*, "beside the nete".
+- **⟦p7⟧⟦s2⟧–⟦s6⟧:** one long sentence in English, from *Quoniam* to *Si … abstulerimus*, across four printed stops; the main clause is *poterimus*. *quidem* twice in ⟦s1⟧. Note *a* *Illud*; *b* *Diatoni*, the right case; *c* *Non habetur*, of *Nam*; *d* *Igitur*. *conjunctum hoc modo*. **⟦s7⟧** *sit nete … et ab ea octava pars auferatur … fient*: no *si*. Note *e* *Non leguntur*, plural: *littera pernotata*.
+- **S241 · ⟦s10⟧ `[cj:]` *erunt 414*** (both): 3888 and 216 are 4104, so f128 and f129. Granted. **⟦s11⟧ `[cj:]` *nunc vero chronicam*** (both): *chromaticam*, against *prius quidem diatonicam*, as 1262A; the next sentence names it *trite synemmenon chromatica*. *chronica* is a word, "of time". No note.
+- **S242 · ⟦s13⟧ *quae sit R, A, qua usque ad meson semitonium est*** (both): *quae sit R, a qua usque ad mesen*. *A* is the preposition (as 1257B) and the letter is R alone, as in f128. **`[cj:]` *meson*:** the genitive "of the middles" names a tetrachord, and what is meant is the mese, 4608, as the same sentence says (*et meses*) and ⟦s12⟧ (*usque mesen*). Note *f* *Ea est* "it is"; *g* *Ea*; *h* *Non legitur*, of *tetrachordis*.
+- **f128, Glareanus's sentences.** *non nisi disdiatessaron*: two diatessarons are 16 to 9, and the tone from the mese to the paramese makes 2 to 1, 4608 to 2304. *Qui est quidem a paramese ad mesen ratio verae distantiae dupla est*: a stop is wanted after *mesen*; the English has a semicolon. *ratio* "account". The caption speaks of two tetrachords; the table has the synemmenon also, above them.
+
+### Negations
+Counted by script and by eye, sentence by sentence: every *non, nec, nihil, nulla* has its one word in English; *non potest* "cannot"; *non nisi* (f128) "nothing but". No sentence differs. The numbers of the three chunks agree with the Latin in order (139), and the letters of the strings one for one (142).
+
+**For stint 11.** IV.9 begins on p. 636 under f128. The letter E comes back at 1267B for the lychanos hypaton diatonos (S233). *aufero* and *adjicio* of a part: S234. The sentences on halving: S236. **The 204 copy in this range is (col + 15)/2** (p. 638 = 1261/1262, p. 640 = 1265/1266, p. 641 = 1267/1268, corners read), not the (col + 19)/2 of §1.2, which was seen up to 1221.
