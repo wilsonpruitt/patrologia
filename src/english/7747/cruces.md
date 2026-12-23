@@ -216,6 +216,42 @@ count in the text; the column is the first occurrence. **R?** = a ruling is aske
 | *munus; officium* | function; duty | 737A | *munus* "gift" of fortune (690A) |
 | *beare* | to make blessed | 738B | with *beatus* |
 
+### Added by stint 5
+| Latin | English | first | note |
+|---|---|---|---|
+| *impotentia* | powerlessness | 741A | against *potestas* "power" |
+| *efficax* | effectual | 740A | |
+| *imbecillitas; imbecillus* | weakness; weak | 742A | "feeble" at 727A |
+| *sollicitudo; formido* | solicitude; dread | 741A | *timor, metus* "fear" |
+| *familiaris* | familiar | 742A | with *familiaritas* "familiarity" (659A) |
+| *ratio (summi boni)* | the character (of the highest good) | 749A | in the arguments; crux 13 |
+| *praedicare; praedicatio* (of men) | to proclaim; proclaiming | 745A | as 672A, 711B; the logic's "predicate" does not occur |
+| *turpis; foedus* | base ("ugly" of a body, 752A); foul | 745A | |
+| *ortus* (of men) | origin | 746B | "rising" of the sun and stars |
+| *germen* | seed | 748A | crux 12 |
+| *obscurus* (of persons) | obscure; *obscuritas* obscurity | 755B | "dim" of light, and of the soul's ruins (770A) |
+| *appetentia; appetere* | appetite; to desire, "strive after" beside *desiderare* | 749A; 768B | *petere* seek; *expetere* seek after; *optare* wish for; *cupere* long |
+| *forma* (of the body) | form | 751B | *pulchritudo* "beauty" |
+| *vilis; vilitas* | cheap; cheapness | 751A | |
+| *individuus; modus* (of a thing) | undivided; mode | 754A | the editor's argument |
+| *substantia* | substance | 755C | as the *Opuscula* |
+| *discrepare; diversus; differre* | to disagree; diverse; to differ | 755C | |
+| *perficere; perfectus, perfectio, imperfectus* | to make; perfect, perfection, imperfect | 752A | *perficere* of men made blessed or sufficient |
+| *integer; absolutus; inconsummatus; imminutio, diminutus* | whole; complete; unfinished; diminution, diminished | 764A | |
+| *princeps (rerum)* | prince | 765A | *principium* "beginning" |
+| *praestans, praestantius; praecellentissimus* | excellent; most surpassingly excellent | 765B | |
+| *conceptio* | conception | 765A | as 7791 |
+| *divinitas* | divinity | 767A | capital where the plate has it |
+| *participatio; particeps* | participation; partaker | 763A | as 7791 |
+| *adeptio, adipisci* | gaining, to gain | 767B | as 724A |
+| *constituere; colligere; concludere; inferre* | to settle ("set" of the seat of a thing); gather; conclude; infer | 764A | the verbs of the proof |
+| *concessum est; confiteri; probare* | it has been granted; to confess; to prove ("approve" 766A) | 755B | |
+| *Atqui* (second premise) | but now | 767A | elsewhere "and yet" |
+| *membrum; pars; portio* | member; part; portion | 756A; 767B | *membra* "limbs" of a body (747A) |
+| *summa; cardo* | sum; hinge | 756B; 768B | |
+| *capti* | captives | 769A | |
+| *candidus* | white | 770A | "snow-white" is *niveus* |
+
 ## §1. CONVENTIONS (binding on every stint)
 
 1. **The page.** Three tiers under the text, plus one: the TEXT (ours); INTERPRETATIO; NOTAE; and the asterisk notes. **The INTERPRETATIO is a
@@ -346,6 +382,17 @@ the wrong band. The plate order is restored; no word was added or lost.
 | P57 | 0736A | `Minime, Inest` | `Minime. Inest` | a full stop in all three copies (208 p371, 204 p375, witness p373). The TEI's comma runs the answer into the next sentence. The English has the stop and needs no change |
 
 Each `from` string occurs once in the TEI.
+
+### Pending (stint 5; not applied)
+
+| P | col | from | to | plate |
+|---|---|---|---|---|
+| P58 | 0746A | `gratiam,\nnec commemoratione quidem` | `gratiam,\nne commemoratione quidem` | all three copies *ne* (208 p376, 204 p380, witness p378, 600 dpi). A digitization fault. The English has "not even" and needs no change |
+| P59 | 0757A | `mortalibus.\ncaducisque` | `mortalibus\ncaducisque` | the base has a point standing off from the word at the end of the line (208 p382, 204 p386); the witness (p384) has none. A stop cuts *mortalibus caducisque rebus* in two (as P1, P5). The English has no stop |
+| P60 | 0764A | `(5)\nrerum datura possit` | `(5)\nrerum natura possit` | E11. The base has *datura* (208 p385, 204 p389), which does not construe; the witness (p387) has *natura*, clean. The English has "the nature of things" and needs no change |
+| P61 | 0769A | `esse substantiam\nNihil video` | `esse substantiam.\nNihil video` | a full stop in all three copies (208 p388, 204 p392, witness p390). Without it Boethius's answer runs into her sentence. The English has the stop. ⚠ The chunk is stamped: *Nihil video …* stays inside ⟦p2⟧⟦s67⟧, so patch the Latin chunk by hand and do not re-stamp |
+
+`\n` is a line break in the TEI. Each `from` string occurs once.
 
 ### Leads for the translating stints (NOT readings)
 Places where our printing appears to differ from the TEI (= second printing) in a real word. The verse ones marked † were seen at the plate by stint 1; the others come from an OCR
@@ -574,6 +621,77 @@ Counted by machine per sentence, then every mismatch read. All of form: 0009 ⟦
 
 ### Owed to stint 5
 - 208 p373 (739/740): III pr.5 begins there, head **198**, argument and the whole text tier of col. 740; read past, not collated. It has *felicitas*, *potestas*, *beatitudo* together (740A).
+
+## Stint 5 (chunks 0012–0014; 740A–771A; 3,468 Latin words)
+
+Text tier collated word by word on 208 pp. 373–389 (739/740 to 771/772), corners read on each, from the head of III pr.5 to the end of III m.10; INTERPRETATIO read for III m.5–m.10 (m.9 entire, the lines the pilot had not read
+included) and its lettered glosses under the prose; the six asterisk metre notes read in the NOTAE and checked against their `[cn:]`. All three copies compared by OCR over the range. NOTAE consulted only where a crux says so.
+**Markers fired: none.** `[nt:]`: 6. **Pending patches: P58–P61.** Bold **224** is absent from our text because it stands inside the NOTAE: SEEN at 760D, in the Virgil quoted on III m.9 l.13 (§1.4 had inferred it).
+
+### Readings
+1. **746A 0012 ⟦p16⟧⟦s6⟧ *nec commemoratione quidem***: P58. "not even".
+2. **757A 0013 ⟦p26⟧⟦s43⟧ *mortalibus.***: P59.
+3. **764A 0014 ⟦p2⟧⟦s2⟧ *rerum datura***: P60. "the nature of things". No marker: a copy prints the word rendered.
+4. **769A 0014 ⟦p2⟧⟦s67⟧**: P61. *Nihil video* is Boethius's reply, though no *inquam* says so.
+5. **Leads settled; the base stands in each:** 745A *maxima* (the witness's last letter is worn, *maxima* or *maxime*), 749A *PROSA VII.* (*VIII.*), 750A *similis* (*simili*) and *Apiumque* (*Apiunque*), 752A *bonorum* (*honorum*) and *propriam* (*proprium*).
+6. **767A–767B *περίσματα*, *περίσμα***: read at 600 dpi in all three copies; so printed in each, the witness with a stray mark over the first *ε*. *πορίσματα* is meant, and the NOTAE on the same page set it so. Greek stays as printed; the English sets "corollary" beside it as the Latin sets *corollarium*.
+   The INTERPRETATIO glosses *Consectaria*. **745A** *Ὦ δόξα …* reads as our text has it (P7); INTERPRETATIO: *O gloria, gloria, fecisti millibus mortalium nullius meriti magnam vitam*, "O glory, glory, thou hast made life great for thousands of mortals of no merit".
+7. VARIAE LECTIONES that touch the sense: 199,14 *situm est* / *situs est* (crux 9); 205,7 *maxima* / *proxima*; 212,8 *petis* / *petas*; 219,7 *si quis*, Vallinus's conjecture, afterwards confirmed; 230,2 the lemma lacks *est*, which our text has; 231,2 the editor approves *quod πόρισμα*;
+   232,21 *secure* / *securo*; **233,3 *habitans* / *hebetans*** ("dulling" earthly minds), which Vallinus thinks genuine. The printed text is rendered in each.
+
+### Construal: III pr.5 – pr.8
+8. **740A 0012 ⟦p2⟧⟦s2⟧ *Quidni … perdurat.*** An objector's words (INTERPRETATIO *Dicet aliquis*), printed with a full stop: kept. ⟦s3⟧ *qui reges … mutaverint* is an indirect question on *exemplorum*.
+9. **741A–742A ⟦s12⟧ *qui ut potens esse videatur, in servientium manu situm est***: the relative is left hanging; *situm est* is impersonal: "for whom … it lies in the hand".
+   ***potestas* and *potentia*, both "power".** *potestas*: 740A ⟦s5⟧, 741A ⟦s7⟧, ⟦s9⟧, ⟦s10⟧, 742A ⟦s13⟧, 751A (argument of pr.8). *potentia*: 740A (argument), ⟦s4⟧, 742A ⟦s16⟧, ⟦s18⟧, 744A m.5 l.10, 751A ⟦p48⟧⟦s5⟧, and pr.9–10 throughout. Never in one sentence.
+   At ⟦s7⟧ *potestas* is set against *impotentia*: "power … powerlessness" keeps the play.
+10. **742A–743A ⟦s18⟧ *quam, nec, cum habere velis, tutus sis***: *quam* is governed only by *habere* and *vitare*; "with which" is the least English will bear. **742A ⟦s17⟧ *moles*** wealth and power (gloss *Divitiarum et potestatis*). **⟦s14⟧ *arbitrium*** "judgment".
+11. **III m.5.** l.2 *animos* "spirits", temper (INTERPRETATIO *spiritus contumaces*). l.3 *colla* poetic plural; *submittat* (l.4) comes up one row. l.6 *jura* "rights" by the glossary; the NOTAE (read here) make them commands. **ll.8–10** *Non posse* comes up two rows, to stand before what it governs.
+12. **III m.6.** l.7 *Dedit* comes up one row. **ll.11–12 *Edit nobile germen***: *germen* is the subject ("a noble seed brings forth"), with the INTERPRETATIO (*Nobile ergo semen emittit omnes homines*) and against Sitzmann, who took it as "offspring" beside *mortales*, God being the subject (NOTAE, read here).
+    *Edit* comes up one row, *Mortales cunctos* goes down. ll.13–15: *strepitis* and *vestra* plural, *spectes* singular, as printed. l.17 *vitiis* "by vices" (*peccando*). *petitos* "Sought".
+13. **749A, 751A arguments, *rationem summi boni habere***: the scholastic *ratio*, what makes a thing count as the highest good: "character". Neither "reason" nor "account" is English here. Only the editor uses it so.
+14. **749A ⟦p38⟧⟦s4⟧ *beatos explicare***: "set forth men as blessed" (INTERPRETATIO *Demonstrare*). *lacunam* "hollow" (*Indigentiam*): the figure is kept. ⟦s2⟧ *dolores* "griefs", as 686A.
+15. **750A ⟦s5⟧ *nimis e natura dictum est***: "said too much from nature", literal; the gloss, *Experientia rerum naturalium nimis probat*, "experience proves it only too well". **⟦s5⟧ *neque alias expertum te, neque nunc anxium necesse est admonere***: both *neque* deny *necesse est*, not the experience:
+    "there is no need to remind thee, who either hast had trial … or art now anxious". A literal "neither … nor" beside the participles would say he had never had children. **⟦s6⟧ *infortunio … felicem*** "happy by a misfortune".
+16. **III m.7.** l.3 *par* "the equal of". l.6 *morsu* is divided between ll.5 and 6 with *tenaci*. **751A ⟦p48⟧⟦s7⟧ *degas*** "wouldst lead", like *velis* (⟦s4⟧).
+17. **752A ⟦s14⟧ *lynceis oculis***: "the eyes of Lynceus", the hero, with the NOTAE (read here), not the lynx. **⟦s16⟧ *aestimate, quam vultis nimio***: ablative of price. **⟦s17⟧** the semicolon after *haec* is the plate's; all four *nec* are carried.
+
+### Construal: III m.8 – m.9
+18. **III m.8.** l.1 *ignorantia* comes up one row. l.10 *Norunt* comes up one row; the subject turns from "you" to "they" with the Latin. ll.13–14 *Praestent … littora* come up one row. l.11 *gemmis* pearls (INTERPRETATIO *unionum candidorum*). **l.16 *Nescire … sustinent*** "endure not to know", are content in ignorance (*non indignantur se ignorare*).
+    l.21 *gravi mole* "with heavy mass", by the glossary, though toil is meant (*magno labore*). l.22 *bona* is shared: "goods" stands in l.21, "the true" in l.22.
+19. **754A ⟦p25⟧** *individuas* "undivided", inseparable from one another. **755A ⟦p26⟧⟦s9⟧ *Recte tu quidem***: the verb is supplied. **756A–756B ⟦s34⟧**: *summam quidem ille …* is Philosophy's reply, though the text does not mark it. **756A ⟦s30⟧ *posse*** "to have power".
+    **⟦s40⟧ *quae … hanc*** is the happiness of ⟦s39⟧: "that which … this".
+20. **III m.9 follows `ANCHOR.en.md` in all 28 lines, unchanged**, its argument too. The Latin of the anchor and of our chunk agree word for word and point for point. INTERPRETATIO of ll.1–4 and 25–28, not read by the pilot: *lege immutabili* for *perpetua ratione*; *Expelle nubem et gravitatem machinae terrestris* for l.25;
+    *nostra de te notio finis; quod sis principium, vector …* for ll.27–28. Nothing in them touches the construal.
+    **758A l.2 *tempus ab aevo***: "time from everlasting" (RULED, Wilson 2026-12-22). The Latin is *ab aevo*; "from eternity" is the other possible rendering, and *eternity* is kept for *aeternitas*, which V pr.6 defines against *perpetuum*. The INTERPRETATIO has *a prima aetate mundi*, "from the first age of the world", and the NOTAE
+    (read here) distinguish *aeternitas* (without beginning or end), *aevum* (with a beginning, without end) and *tempus* (with both): the editor would refuse "eternity" here.
+
+### The proof (III pr.9–10)
+21. **One English word per term**: *beatitudo* beatitude; *felicitas* happiness; *summum bonum* the highest good; *bonum* the good, a good; *perfectus* perfect; *substantia* substance; *natura* nature; *diversus* diverse; *discrepare* disagree; *igitur* "therefore" ("then" only in *Quid igitur?*); *quare* "wherefore";
+    *nam, enim, etenim* "for"; *quoniam, cum, siquidem* "since" ("if indeed" for *siquidem* where it is a condition); *atqui* "but now" for a second premise (767A ⟦s34⟧, 768A ⟦s53⟧), else "and yet".
+22. ***felicitas* and *beatitudo* stand together** in one sentence at **740A 0012 ⟦p2⟧⟦s5⟧** (*beatitudinis auctor … felicitatem minuat*); and in one argument at **756B–757A 0013** (*falsae felicitatis* ⟦s37⟧, *falsae beatitudinis* ⟦s38⟧, *perfecta felicitas* ⟦s39⟧, *plenam beatitudinem* ⟦s40⟧) and
+    **764A–765A 0014** (*felicitatis perfectio* ⟦s1⟧, *imperfecta felicitas* ⟦s8⟧, *veram … beatitudinem* ⟦s14⟧). The author uses the two for one thing there; the English keeps his alternation. Not crossed anywhere.
+23. **763A argument, *hanc ut a se indistinctam nec ab ullo acceperit***: *hanc* is said twice, in all three copies; God is the subject of *acceperit*. *hinc … inde* "hence … thence".
+24. **765A ⟦s11⟧ *communis … conceptio probat***: "proves"; she gives the reason in the next sentence. **765A–766A ⟦s17⟧ *probes*** "approvest". **765B ⟦s13⟧ *tale*** "such" (neuter, of the *princeps*); *hoc prius* ablative, "prior to him". **⟦s16⟧ *contradici*** "said against it".
+25. **766A ⟦s19⟧ *Ne … praesumas***: a prohibition ("Do not presume"), with the gloss *Inquit Philosophia*, not a final clause on ⟦s17⟧. **⟦s22⟧ *natura quidem inest, sed est ratione diversum***: "diverse in reason", in the notion of it. The printed question mark is kept.
+    **⟦s23⟧–⟦s25⟧** *sui natura, sui substantia* "by its own nature, substance".
+26. **767A ⟦s32⟧ *non esse alterum quod sit alterum***: "the one is not what the other is". **⟦s34⟧ *ipsam necesse est summam esse beatitudinem, quae sit summa Divinitas***: *ipsam* is drawn into the gender of the predicate; "the highest beatitude must needs be that very thing, which is the highest Divinity" states the identity. "That beatitude itself is highest" is possible, and weaker.
+27. **767B ⟦s38⟧ *natura quidem unus***: "God" is supplied, from *Deus*. **⟦s39⟧ *Et pulchrum … atque pretiosum***: "Both … and". **768A ⟦s46⟧**: *eadem* is beatitude; the second half has its own verb, *judicatur*.
+28. **768B ⟦s63⟧–⟦s65⟧ *causa* / *gratia***: "for whose cause", "for the cause of health", "for the sake of the good": kept apart, since ⟦s59⟧ and ⟦s62⟧ have just called the good the *causa* of all things sought. **⟦s65⟧ *non illa potius quam bonum ipsum***: "not those rather than the good itself".
+
+### Construal: III m.10
+29. l.1 *pariter* "together" (INTERPRETATIO *Convenite*); the NOTAE (read here) allow it with *capti*, "alike captive". l.2 *libido* comes up one row. **ll.7–12 *Non quidquid … Illustrant***: "Nothing that … Lights up", so that the negative stands where the poet has it and is not held four rows; the plural verb returns with "They bury".
+    l.11 *aciem* the keen sight of the mind (*mentes*). **l.11 *magisque caecos***: *magis* is with *caecos* (*magis obcaecatas*): "the more blind"; *animos* comes up one row. l.12 *suas* is the gems' own darkness (*in suam caliginem*); "their own" leaves it open. l.13 *Hoc quidquid placet* "This, whatever pleases".
+    **l.18 *Candidos … radios negabit***: predicative, "will deny that the rays are white" (*negabit radios solis esse aeque puros*).
+
+### *animus*
+"spirits": 744A III m.5 l.2 (temper). "mind(s)": 747A III m.6 l.9, 763A III m.9 l.24 (anchor), 765A (*humanorum … animorum*), 770A III m.10 l.12. In the last, *mentes* follows in the next sentence (l.13) and is "minds" too: the two are not set against each other, as *menti … animi* in III m.9 are not.
+
+### Negations
+Counted by machine per sentence, then every mismatch read. All of form: 0012 ⟦p2⟧⟦s2⟧ *Quidni* "Why should they not"; ⟦s9⟧ one *nequit* over two verbs, "cannot … cannot"; ⟦p11⟧/⟦p13⟧ *Non* crosses from l.10 to l.8; ⟦p16⟧⟦s6⟧ *nec unquam* "nor ever"; ⟦p38⟧⟦s4⟧ *nihil causae est quin* "no cause why … not"; ⟦p38⟧⟦s5⟧ crux 15.
+0013 ⟦p15⟧ *Nec non* "And also"; ⟦p26⟧⟦s18⟧, ⟦s28⟧ and 0014 ⟦p2⟧⟦s2⟧, ⟦s13⟧ *ne* "lest"; 0014 ⟦p2⟧⟦s24⟧ *nefas* "an abomination"; ⟦s35⟧ *Nihil nec … nec … nec* "Nothing either … or … or"; the metre note of m.10 *nisi quod* "except that".
+
+### Owed to stint 6
+- 208 p389 (771/772): III pr.11 begins there, head **236**; its argument and text tier were read past, not collated.
 
 ## STINT TABLE (proposed; every stint ends at a section boundary)
 

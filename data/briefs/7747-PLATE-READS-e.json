@@ -1,0 +1,181 @@
+{
+ "_note": "Stint-scoped plate-read record, D1 stint 5 for 7747, 2026-12-22. MERGE INTO data/plate-reads.json under works.7747. TEXT TIER ONLY (Wilson 2026-12-19): the NOTAE were never collated. PAGE NUMBERS ARE THOSE OF THE BASE COPY (208), as in files b, c and d. p373 was also entered by stint 4 for III m.4.",
+ "7747": {
+  "series": "pl",
+  "volume": 63,
+  "scan": "raw/scans/pl063-w2/patrologiaecurs208unkngoog.pdf (BASE); PDF page = (column + 7)/2, p373 = 739/740 to p389 = 771/772, no break",
+  "second_witness": "raw/scans/pl063-w2/patrologiaecurs204unkngoog.pdf, (column + 15)/2, and raw/scans/pl063/pl063.pdf, (column + 11)/2, the other printing: both compared by OCR over the whole range; crops of 204 seen at 746, 757, 764, 767, 769, of pl063.pdf at 745, 746, 749, 750, 752, 757, 763, 764, 767, 769",
+  "reads": [
+   {
+    "page": "p373",
+    "from": "0739A",
+    "to": "0740D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "739 / 740",
+    "found": "208 (base), text tier collated word by word (chunks 0012-0014); the NOTAE were not collated; III m.4 seen (stint 4); III pr.5 begins (owed by stint 4): head 198, argument and all of the text tier of col. 740 collated; lettered glosses read; no difference from the TEI"
+   },
+   {
+    "page": "p374",
+    "from": "0741A",
+    "to": "0742D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "741 / 742",
+    "found": "208 (base), text tier collated word by word (chunks 0012-0014); the NOTAE were not collated; III pr.5; bold 200, 201; lettered glosses read; no difference from the TEI"
+   },
+   {
+    "page": "p375",
+    "from": "0743A",
+    "to": "0744D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "743 / 744",
+    "found": "208 (base), text tier collated word by word (chunks 0012-0014); the NOTAE were not collated; end of III pr.5; III m.5 ll.1-10, its asterisk metre note read in the NOTAE and checked against the [cn:]; INTERPRETATIO read; no difference from the TEI"
+   },
+   {
+    "page": "p376",
+    "from": "0745A",
+    "to": "0746D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "745 / 746",
+    "found": "208 (base), text tier collated word by word (chunks 0012-0014); the NOTAE were not collated; III pr.6; Greek of 745A read at 500 dpi; ne commemoratione (TEI nec; 204 p380 and pl063.pdf p378 also ne): P58; maxima (witness worn, maxima or maxime); III m.6 ll.1-2, its asterisk metre note read and checked against the [cn:]; INTERPRETATIO begun; lettered glosses read"
+   },
+   {
+    "page": "p377",
+    "from": "0747A",
+    "to": "0748D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "747 / 748",
+    "found": "208 (base), text tier collated word by word (chunks 0012-0014); the NOTAE were not collated; III m.6 ll.3-18; INTERPRETATIO read; no difference from the TEI"
+   },
+   {
+    "page": "p378",
+    "from": "0749A",
+    "to": "0750D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "749 / 750",
+    "found": "208 (base), text tier collated word by word (chunks 0012-0014); the NOTAE were not collated; head PROSA VII. (witness VIII.); III pr.7; III m.7 ll.1-6, its asterisk metre note read and checked against the [cn:]; INTERPRETATIO and lettered glosses read; similis, Apiumque (witness simili, Apiunque); no difference from the TEI"
+   },
+   {
+    "page": "p379",
+    "from": "0751A",
+    "to": "0752D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "751 / 752",
+    "found": "208 (base), text tier collated word by word (chunks 0012-0014); the NOTAE were not collated; III pr.8; III m.8 argument and ll.1-5, its asterisk metre note read and checked against the [cn:]; INTERPRETATIO begun; lettered glosses read; bonorum, propriam (witness honorum, proprium); no difference from the TEI"
+   },
+   {
+    "page": "p380",
+    "from": "0753A",
+    "to": "0754D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "753 / 754",
+    "found": "208 (base), text tier collated word by word (chunks 0012-0014); the NOTAE were not collated; III m.8 ll.6-22; INTERPRETATIO read; III pr.9 argument and first words; no difference from the TEI"
+   },
+   {
+    "page": "p381",
+    "from": "0755A",
+    "to": "0756D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "755 / 756",
+    "found": "208 (base), text tier collated word by word (chunks 0012-0014); the NOTAE were not collated; III pr.9; lettered glosses read; no difference from the TEI"
+   },
+   {
+    "page": "p382",
+    "from": "0757A",
+    "to": "0758D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "757 / 758",
+    "found": "208 (base), text tier collated word by word (chunks 0012-0014); the NOTAE were not collated; end of III pr.9; mortalibus with a detached point at the line end (204 p386 the same, witness p384 none): P59; III m.9 argument and ll.1-7, its asterisk metre note read and checked against the [cn:]; INTERPRETATIO begun"
+   },
+   {
+    "page": "p383",
+    "from": "0759A",
+    "to": "0760D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "759 / 760",
+    "found": "208 (base), text tier collated word by word (chunks 0012-0014); the NOTAE were not collated; III m.9 ll.8-16; INTERPRETATIO read; bold 224 seen inside the NOTAE at 760D; no difference from the TEI"
+   },
+   {
+    "page": "p384",
+    "from": "0761A",
+    "to": "0762D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "761 / 762",
+    "found": "208 (base), text tier collated word by word (chunks 0012-0014); the NOTAE were not collated; III m.9 ll.17-21; INTERPRETATIO read; no difference from the TEI"
+   },
+   {
+    "page": "p385",
+    "from": "0763A",
+    "to": "0764D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "763 / 764",
+    "found": "208 (base), text tier collated word by word (chunks 0012-0014); the NOTAE were not collated; III m.9 ll.22-28; INTERPRETATIO read; III pr.10 begins; rerum datura (204 p389 the same; witness p387 natura): P60; lettered glosses read"
+   },
+   {
+    "page": "p386",
+    "from": "0765A",
+    "to": "0766D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "765 / 766",
+    "found": "208 (base), text tier collated word by word (chunks 0012-0014); the NOTAE were not collated; III pr.10; lettered glosses read; no difference from the TEI"
+   },
+   {
+    "page": "p387",
+    "from": "0767A",
+    "to": "0768D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "767 / 768",
+    "found": "208 (base), text tier collated word by word (chunks 0012-0014); the NOTAE were not collated; III pr.10; περίσματα and περίσμα read at 600 dpi in all three copies; lettered glosses read; no difference from the TEI"
+   },
+   {
+    "page": "p388",
+    "from": "0769A",
+    "to": "0770D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "769 / 770",
+    "found": "208 (base), text tier collated word by word (chunks 0012-0014); the NOTAE were not collated; end of III pr.10; substantiam. with a full stop (TEI none; 204 p392 and witness p390 also a stop): P61; III m.10 ll.1-16, its asterisk metre note read and checked against the [cn:]; INTERPRETATIO begun; lettered glosses read"
+   },
+   {
+    "page": "p389",
+    "from": "0771A",
+    "to": "0772D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "771 / 772",
+    "found": "208 (base), text tier collated word by word (chunks 0012-0014); the NOTAE were not collated; III m.10 ll.17-18; INTERPRETATIO read; III pr.11 begins on this page (head 236, argument, cols 771-772): NOT collated, stint 6"
+   }
+  ]
+ }
+}
