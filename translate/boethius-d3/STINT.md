@@ -22,7 +22,7 @@ its English is `[nt: …]` at the same place. Where a reading of his would chang
 
 **Translating.** Literal house register, Pattern 7/7a; *thou* for every second person singular; numerals stay numerals and number-words words, as printed; §0 binds, new
 terms get rows; pairs the Latin distinguishes never cross. Negations counted per sentence, Latin against English, mismatches explained. No modern mathematical word the Latin
-does not say. No published English of this work consulted, quoted or echoed. Em-dashes rare. Supplied words in `[ ]`, none carrying a negation or a number. A real word that
+does not say. No published English of this work consulted, quoted or echoed. British spelling (*labour, honour, colour*), with -ize. Em-dashes rare. Supplied words in `[ ]`, none carrying a negation or a number. A real word that
 reads oddly is a crux, not a marker.
 
 **Files.** Copy each Latin chunk's frontmatter verbatim; reproduce every ⟦p⟧, ⟦s⟧ and column mark. **Never edit a Latin chunk, re-chunk, re-stamp or run an injector.** Faults of our
