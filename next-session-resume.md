@@ -1,3 +1,5 @@
+## ▶ 2026-12-23 — D3 7748 *De musica* BUILT LOCALLY, preflight 13/13, awaiting Wilson (DRAFT About → ours on work 2755 → deploy → push). Record `translate/boethius-d3/RUN.md`. It is the LAST Boethius work.
+
 ## ▶ 2026-12-23 — D2 7746 *De arithmetica* LIVE (dpl_5s99fmUyhjRikddq9ECBHsavhoZr), ours, pushed (≈4.15M). Next: D3 *De musica* (7748), the LAST Boethius work: brief WRITTEN (`data/briefs/BOETHIUS-D3-BRIEF.md`, ≈6M); ⬜ Wilson: rulings A, B + "which model, and go". Reuse `translate/boethius-d2/STINT.md`, `check-arith-tables.py`, `fNN.en.html`; D2's §0 "Music (D3 inherits)" is binding. Record `translate/boethius-d2/RUN.md`
 
 ## ▶ 2026-12-23 — D1 7747 *De consolatione* LIVE (dpl_3ZFMTeya5TyNFjV3eeLNq9iUPFW5), ours, pushed (≈4.3M). Next: D2 *De arithmetica* (7746), then D3 *De musica* (7748); D2's brief is WRITTEN (`data/briefs/BOETHIUS-D2-BRIEF.md`, ≈4M; ⬜ misprinted-numbers ruling + go); D3 still needs one. Each needs the A8 figure/table machinery and "which model, and go" (raise the 3.5M / 4M estimates: D1 overran by about a quarter). Record `translate/boethius-d1/RUN.md`

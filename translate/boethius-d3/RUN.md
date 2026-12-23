@@ -59,4 +59,9 @@ Setup 1a + 1b ≈ 1.18M, under the 2M stop. Stint table: 2 = 0000–0002 · 3 = 
 ## After the stints (2026-12-23)
 - FOLDED by the orchestrator: P122–P128 (209 patches, audit clean); f143 note (nine lines); stint 13's glossary slips conformed (≈60 places: *arbitror* think, *puto* suppose, *appello / nuncupo* name …). Regeneration from TEI + patches + notes + figures: 35/35 bodies identical, live files untouched.
 - Blind read: 2 Opus readers (A 0000–0016, B 0017–0034), brief `data/briefs/7748-BLIND-READ-BRIEF.md`.
-- Burn: setup 1.18M + stints ≈4.26M (319+337+387+410+314+374+368+315+377+266+321+474K) = 5.44M.
+- Blind read DONE (A ≈354K, B ≈302K): 33 findings; one negation lost in scope (1286D) restored, one second member (1274A); no number of ours false; 20 of ours fixed, 4 `[cj:]` added (1202A, 1207B ×2, 1269A); dispositions in cruces "After the blind read"; data/polarity/7748.json.
+- Plate reads merged (144), plate-gate OK, index, RECENT line, DRAFT About. **`build-lookup.py` and preflight now test ANY chunk for ⟦p⟧, not only 0000** (7748's first chunk is a bare title: the work had been silently left out of the word lookup). Markers whose gloss repeated the reading (*read 6144, "6144"*) trimmed, 25 places (one in 7746 0029, page rebuilt).
+- **Built locally**: /pl/63/de-musica/, **preflight 13/13**; seen: IV.3 with its 27 signs, f129, f97, notes in heads, the closing `[ed:]`.
+- Burn: **≈6.10M** all in (setup 1.18 + stints 4.26 + blind read 0.66), orchestrator apart, against ≈6M estimated.
+- ⬜ Wilson: read the DRAFT About → strip DRAFT → englishState ours on work 2755 → ONE deploy (also carries 7746's one trimmed marker) → push.
+- Stint burn: setup 1.18M + stints ≈4.26M (319+337+387+410+314+374+368+315+377+266+321+474K) = 5.44M.

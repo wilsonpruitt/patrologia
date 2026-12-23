@@ -1,0 +1,762 @@
+{
+  "generated": "scripts/index-work.mjs",
+  "workIdno": 2755,
+  "textIdno": 7748,
+  "title": "De musica",
+  "authors": [
+    "Boetius"
+  ],
+  "authorsDisplay": [
+    "Boethius"
+  ],
+  "series": "pl",
+  "volume": 63,
+  "colFirst": "1167c",
+  "colLast": "1300b",
+  "counts": {
+    "scripture": 0,
+    "fontes": 0,
+    "heads": 122,
+    "headnotes": 0,
+    "unparsed": 0
+  },
+  "scripture": [],
+  "fontes": [],
+  "heads": [
+    {
+      "la": "Quae in margine Glareani editionis e regione textus notata sunt, nos ad columnarum nostrarum calcem exscripsimus.",
+      "column": null,
+      "chunk": 0,
+      "en": "What was noted in the margin of Glareanus's edition over against the text, we have written out at the foot of our columns."
+    },
+    {
+      "la": "LIBER PRIMUS.",
+      "column": null,
+      "chunk": 0,
+      "en": "BOOK ONE."
+    },
+    {
+      "la": "CAPUT PRIMUM. Musicam naturaliter nobis esse conjunctam, et mores vel honestare vel evertere.",
+      "column": "1167c",
+      "chunk": 1,
+      "en": "CHAPTER ONE. That music is naturally joined to us, and either ennobles manners or overturns them."
+    },
+    {
+      "la": "CAPUT II. Tres esse musicas, in quibus de vi musicae narratur.",
+      "column": "1171c",
+      "chunk": 2,
+      "en": "CHAPTER II. That there are three musics, in which it is told of the force of music."
+    },
+    {
+      "la": "CAPUT III. De vocibus ac de musicae elementis.",
+      "column": "1172d",
+      "chunk": 2,
+      "en": "CHAPTER III. Of voices, and of the elements of music."
+    },
+    {
+      "la": "CAPUT IV. De speciebus inaequalitatum.",
+      "column": "1173d",
+      "chunk": 2,
+      "en": "CHAPTER IV. Of the species of inequalities."
+    },
+    {
+      "la": "CAPUT V. Quae inaequalitatis species consonantiis aptentur.",
+      "column": "1174c",
+      "chunk": 3,
+      "en": "CHAPTER V. What species of inequality are fitted to the consonances."
+    },
+    {
+      "la": "CAPUT VI. Cur multiplicitas et superparticularitas consonantiis deputentur.",
+      "column": "1174d",
+      "chunk": 3,
+      "en": "CHAPTER VI. Why multiplicity and superparticularity are assigned to the consonances."
+    },
+    {
+      "la": "CAPUT VII. Quae proportiones quibus consonantiis musicis aptentur.",
+      "column": "1175c",
+      "chunk": 3,
+      "en": "CHAPTER VII. What proportions are fitted to what musical consonances."
+    },
+    {
+      "la": "CAPUT VIII. Quid sit sonus, quid intervallum, quid concinentia.",
+      "column": "1175d",
+      "chunk": 3,
+      "en": "CHAPTER VIII. What sound is, what an interval, what accord."
+    },
+    {
+      "la": "CAPUT IX. Non omne judicium dandum esse sensibus, sed amplius rationi esse credendum, in quo de sensuum fallacia.",
+      "column": "1176a",
+      "chunk": 3,
+      "en": "CHAPTER IX. That not all judgment is to be given to the senses, but that reason is more to be believed; in which it is told of the fallacy of the senses."
+    },
+    {
+      "la": "CAPUT X. Quemadmodum Pythagoras proportiones consonantiarum investigaverit.",
+      "column": "1176c",
+      "chunk": 3,
+      "en": "CHAPTER X. How Pythagoras investigated the proportions of the consonances."
+    },
+    {
+      "la": "CAPUT XI. Quibus modis varie a Pythagora proportiones consonantiarum perpensae sint.",
+      "column": "1178b",
+      "chunk": 3,
+      "en": "CHAPTER XI. In what ways the proportions of the consonances were variously weighed by Pythagoras."
+    },
+    {
+      "la": "CAPUT XII. De divisione vocum earumque explanatione.",
+      "column": "1177d",
+      "chunk": 4,
+      "en": "CHAPTER XII. Of the division of voices, and of their explanation."
+    },
+    {
+      "la": "CAPUT XIII. Quod infinitatem vocum humana natura finierit.",
+      "column": "1178d",
+      "chunk": 4,
+      "en": "CHAPTER XIII. That human nature has bounded the infinity of voices."
+    },
+    {
+      "la": "CAPUT XIV. Quis modus sit audiendi.",
+      "column": "1179a",
+      "chunk": 4,
+      "en": "CHAPTER XIV. What the manner of hearing is."
+    },
+    {
+      "la": "CAPUT XV. De ordine theorematum, id est speculationum.",
+      "column": "1179b",
+      "chunk": 4,
+      "en": "CHAPTER XV. Of the order of the theorems, that is, of the speculations."
+    },
+    {
+      "la": "CAPUT XVI. De consonantiis proportionum, et tono, et semitonio.",
+      "column": "1179b",
+      "chunk": 4,
+      "en": "CHAPTER XVI. Of the consonances of proportions, and of the tone, and of the semitone."
+    },
+    {
+      "la": "CAPUT XVII. In quibus primis numeris semitonium constet.",
+      "column": "1181d",
+      "chunk": 4,
+      "en": "CHAPTER XVII. In what first numbers the semitone consists."
+    },
+    {
+      "la": "CAPUT XVIII. Diatessaron a diapente tono distare.",
+      "column": "1182b",
+      "chunk": 4,
+      "en": "CHAPTER XVIII. That diatessaron is distant from diapente by a tone."
+    },
+    {
+      "la": "CAPUT XIX. Diapason quinque tonis et duobus semitoniis jungi.",
+      "column": "1183a",
+      "chunk": 5,
+      "en": "CHAPTER XIX. That diapason is joined of five tones and two semitones."
+    },
+    {
+      "la": "CAPUT XX. De additione chordarum earumque nominibus.",
+      "column": "1183b",
+      "chunk": 5,
+      "en": "CHAPTER XX. Of the addition of the chords, and of their names."
+    },
+    {
+      "la": "CAPUT XXI. De generibus cantilenarum.",
+      "column": "1188b",
+      "chunk": 6,
+      "en": "CHAPTER XXI. Of the kinds of songs."
+    },
+    {
+      "la": "CAPUT XXII. De ordine chordarum nominibusque in tribus generibus.",
+      "column": "1189b",
+      "chunk": 6,
+      "en": "CHAPTER XXII. Of the order of the chords, and of their names in the three kinds."
+    },
+    {
+      "la": "CAPUT XXIII. Quae sint inter voces in singulis generibus proportiones.",
+      "column": "1190c",
+      "chunk": 6,
+      "en": "CHAPTER XXIII. What are the proportions between the voices in the single kinds."
+    },
+    {
+      "la": "CAPUT XXIV. Quid sit synaphe.",
+      "column": "1191a",
+      "chunk": 6,
+      "en": "CHAPTER XXIV. What synaphe is."
+    },
+    {
+      "la": "CAPUT XXV. Quid sit diezeuxis.",
+      "column": "1191d",
+      "chunk": 6,
+      "en": "CHAPTER XXV. What diezeuxis is."
+    },
+    {
+      "la": "CAPUT XXVI. Quibus nominibus nervos appellaverit Albinus.",
+      "column": "1192b",
+      "chunk": 6,
+      "en": "CHAPTER XXVI. By what names Albinus called the strings."
+    },
+    {
+      "la": "CAPUT XXVII. Qui nervi quibus sideribus comparentur.",
+      "column": "1192c",
+      "chunk": 6,
+      "en": "CHAPTER XXVII. What strings are compared to what stars."
+    },
+    {
+      "la": "CAPUT XXVIII. Quae sit natura consonantiarum.",
+      "column": "1193a",
+      "chunk": 6,
+      "en": "CHAPTER XXVIII. What the nature of consonances is."
+    },
+    {
+      "la": "CAPUT XXIX. Ubi consonantiae reperiuntur.",
+      "column": "1193b",
+      "chunk": 7,
+      "en": "CHAPTER XXIX. Where consonances are found."
+    },
+    {
+      "la": "CAPUT XXX. Quemadmodum Plato dicat fieri consonantias.",
+      "column": "1193d",
+      "chunk": 7,
+      "en": "CHAPTER XXX. How Plato says that consonances come about."
+    },
+    {
+      "la": "CAPUT XXXI. Quid contra Platonem Nicomachus sentiat.",
+      "column": "1194a",
+      "chunk": 7,
+      "en": "CHAPTER XXXI. What Nicomachus thinks against Plato."
+    },
+    {
+      "la": "CAPUT XXXII. Quae consonantia quam merito praecedat.",
+      "column": "1194b",
+      "chunk": 7,
+      "en": "CHAPTER XXXII. Which consonance precedes which by merit."
+    },
+    {
+      "la": "CAPUT XXXIII. Quo sint modo accipienda quae dicta sunt.",
+      "column": "1194c",
+      "chunk": 7,
+      "en": "CHAPTER XXXIII. In what way the things which have been said are to be taken."
+    },
+    {
+      "la": "CAPUT XXXIV. Quid sit musicus.",
+      "column": "1195b",
+      "chunk": 7,
+      "en": "CHAPTER XXXIV. What a musician is."
+    },
+    {
+      "la": "LIBER SECUNDUS.",
+      "column": "1196c",
+      "chunk": 7,
+      "en": "BOOK TWO."
+    },
+    {
+      "la": "CAPUT PRIMUM. Prooemium.",
+      "column": "1196c",
+      "chunk": 7,
+      "en": "CHAPTER ONE. Proem."
+    },
+    {
+      "la": "CAPUT II. Quid Pythagoras esse philosophiam constituerit.",
+      "column": "1195d",
+      "chunk": 7,
+      "en": "CHAPTER II. What Pythagoras constituted philosophy to be."
+    },
+    {
+      "la": "CAPUT III. De differentiis quantitatis, et quae cui disciplinae sit deputata.",
+      "column": "1196d",
+      "chunk": 8,
+      "en": "CHAPTER III. Of the differences of quantity, and which is assigned to which discipline."
+    },
+    {
+      "la": "CAPUT IV. De relatae quantitatis differentiis.",
+      "column": "1197b",
+      "chunk": 8,
+      "en": "CHAPTER IV. Of the differences of related quantity."
+    },
+    {
+      "la": "CAPUT V. Cur multiplicitas antecellat.",
+      "column": "1198c",
+      "chunk": 8,
+      "en": "CHAPTER V. Why multiplicity excels."
+    },
+    {
+      "la": "CAPUT VI. Qui sint quadrati numeri deque his speculatio.",
+      "column": "1199a",
+      "chunk": 8,
+      "en": "CHAPTER VI. What square numbers are, and a speculation about these."
+    },
+    {
+      "la": "CAPUT VII. Omnem inaequalitatem ex aequalitate procedere, ejusque demonstratio.",
+      "column": "1200a",
+      "chunk": 8,
+      "en": "CHAPTER VII. That all inequality proceeds from equality, and the demonstration of it."
+    },
+    {
+      "la": "CAPUT VIII. Regula quotlibet continuas proportiones superparticulares inveniendi.",
+      "column": "1201a",
+      "chunk": 9,
+      "en": "CHAPTER VIII. A rule for finding however many continuous superparticular proportions."
+    },
+    {
+      "la": "CAPUT IX. De proportione numerorum qui ab aliis metiuntur.",
+      "column": "1203b",
+      "chunk": 9,
+      "en": "CHAPTER IX. Of the proportion of numbers which are measured by others."
+    },
+    {
+      "la": "CAPUT X. Quae ex multiplicibus et superparticularibus multiplicitates fiant.",
+      "column": "1204c",
+      "chunk": 9,
+      "en": "CHAPTER X. What multiplicities come about from multiples and superparticulars."
+    },
+    {
+      "la": "CAPUT XI. Qui superparticulares quos multiplices efficiant.",
+      "column": "1204d",
+      "chunk": 10,
+      "en": "CHAPTER XI. Which superparticulars effect which multiples."
+    },
+    {
+      "la": "CAPUT XII. De arithmetica, geometrica, harmonica medietate.",
+      "column": "1205b",
+      "chunk": 10,
+      "en": "CHAPTER XII. Of the arithmetic, geometric, harmonic mean."
+    },
+    {
+      "la": "CAPUT XIII. De continuis medietatibus et disjunctis",
+      "column": "1206a",
+      "chunk": 10,
+      "en": "CHAPTER XIII. Of continuous means and disjoined"
+    },
+    {
+      "la": "CAPUT XIV. Cur ita appellatae sint digestae superius medietates.",
+      "column": "1206c",
+      "chunk": 10,
+      "en": "CHAPTER XIV. Why the means set out above are so named."
+    },
+    {
+      "la": "CAPUT XV. Quemadmodum ab aequalitate supradictae processerant medietates.",
+      "column": "1206c",
+      "chunk": 11,
+      "en": "CHAPTER XV. How the aforesaid means had proceeded from equality."
+    },
+    {
+      "la": "CAPUT XVI. Quemadmodum inter duos terminos supradictae medietates vicissim collocentur.",
+      "column": "1210a",
+      "chunk": 11,
+      "en": "CHAPTER XVI. How between two terms the aforesaid means are placed by turns."
+    },
+    {
+      "la": "CAPUT XVII. De consonantiarum modo secundum Nicomachum.",
+      "column": "1210d",
+      "chunk": 12,
+      "en": "CHAPTER XVII. Of the measure of the consonances according to Nicomachus."
+    },
+    {
+      "la": "CAPUT XVIII. De ordine consonantiarum sententia Eubulidis et Hippasi.",
+      "column": "1211c",
+      "chunk": 12,
+      "en": "CHAPTER XVIII. Of the order of the consonances, the opinion of Eubulides and Hippasus."
+    },
+    {
+      "la": "CAPUT XIX. Sententia Nicomachi quae quibus consonantiis apponantur.",
+      "column": "1211d",
+      "chunk": 12,
+      "en": "CHAPTER XIX. The opinion of Nicomachus, which are set to which consonances."
+    },
+    {
+      "la": "CAPUT XX. Quid oporteat praemitti ut diapason in multiplici genere demonstretur.",
+      "column": "1213b",
+      "chunk": 12,
+      "en": "CHAPTER XX. What ought to be premised, that the diapason may be demonstrated in the multiple kind."
+    },
+    {
+      "la": "CAPUT XXI. Demonstratio per impossibile diapason in multiplici genere esse.",
+      "column": "1213d",
+      "chunk": 12,
+      "en": "CHAPTER XXI. Demonstration per impossibile that the diapason is in the multiple kind."
+    },
+    {
+      "la": "CAPUT XXII. Demonstratio per impossibile, diapente, diatessaron, et tonum in superparticulari esse.",
+      "column": "1214b",
+      "chunk": 13,
+      "en": "CHAPTER XXII. Demonstration per impossibile that the diapente, the diatessaron, and the tone are in the superparticular."
+    },
+    {
+      "la": "CAPUT XXIII. Demonstratio diapente et diatessaron in maximis superparticularibus collocari.",
+      "column": "1215d",
+      "chunk": 13,
+      "en": "CHAPTER XXIII. Demonstration that the diapente and the diatessaron are placed in the greatest superparticulars."
+    },
+    {
+      "la": "CAPUT XXIV Diapente in sesquialtera, diatessaron in sesquitertia esse, tonum in sesquioctava.",
+      "column": "1216b",
+      "chunk": 13,
+      "en": "CHAPTER XXIV That the diapente is in the sesquialter, the diatessaron in the sesquitertian, the tone in the sesquioctave."
+    },
+    {
+      "la": "CAPUT XXV. Diapason ac diapente in tripla proportione esse, bis diapason in quadrupla.",
+      "column": "1216c",
+      "chunk": 13,
+      "en": "CHAPTER XXV. That the diapason and diapente is in the triple proportion, the bis diapason in the quadruple."
+    },
+    {
+      "la": "CAPUT XXVI. Diatessaron ac diapason non esse consonantiam secundum Pythagoricos.",
+      "column": "1216d",
+      "chunk": 13,
+      "en": "CHAPTER XXVI. That the diatessaron and diapason is not a consonance according to the Pythagoreans."
+    },
+    {
+      "la": "CAPUT XXVII. De semitonio in quibus minimis numeris constet.",
+      "column": "1218b",
+      "chunk": 14,
+      "en": "CHAPTER XXVII. Of the semitone, in what least numbers it consists."
+    },
+    {
+      "la": "CAPUT XXVIII. Demonstrationes non esse: 243 ad 256 toni medietatem.",
+      "column": "1219b",
+      "chunk": 14,
+      "en": "CHAPTER XXVIII. Demonstrations that 243 to 256 is not the half of the tone."
+    },
+    {
+      "la": "CAPUT XXIX. De majore parte toni in quibus minimis numeris constet.",
+      "column": "1220b",
+      "chunk": 14,
+      "en": "CHAPTER XXIX. Of the greater part of the tone, in what least numbers it consists."
+    },
+    {
+      "la": "CAPUT XXX. Quibus proportionibus diapente, diapason, constent, et quoniam diapason sex tonis non constet.",
+      "column": "1221a",
+      "chunk": 15,
+      "en": "CHAPTER XXX. In what proportions the diapente, the diapason, consist, and that the diapason does not consist of six tones."
+    },
+    {
+      "la": "LIBER TERTIUS.",
+      "column": "1223",
+      "chunk": 15,
+      "en": "BOOK THREE."
+    },
+    {
+      "la": "CAPUT PRIMUM. Adversus Aristoxenum demonstratio superparticularem proportionem dividi in aequa non posse, atque ideo nec tonum.",
+      "column": "1223",
+      "chunk": 15,
+      "en": "CHAPTER ONE. Against Aristoxenus, a demonstration that the superparticular proportion cannot be divided into equals, and therefore neither can the tone."
+    },
+    {
+      "la": "CAPUT II. Ex sesquitertia proportione sublatis duobus tonis, toni dimidium non relinqui.",
+      "column": "1226a",
+      "chunk": 16,
+      "en": "CHAPTER II. That, two tones having been taken away from the sesquitertian proportion, the half of a tone is not left."
+    },
+    {
+      "la": "CAPUT III. Adversum Aristoxenum demonstrationes diatessaron consonantiam ex duobus tonis et semitonio non constare, nec diapason sex tonis.",
+      "column": "1227c",
+      "chunk": 16,
+      "en": "CHAPTER III. Demonstrations against Aristoxenus that the consonance diatessaron does not consist of two tones and a semitone, nor the diapason of six tones."
+    },
+    {
+      "la": "CAPUT IV. Diapason consonantiam a 6 tonis commate excedi, et qui sit minimus numerus commatis.",
+      "column": "1229a",
+      "chunk": 16,
+      "en": "CHAPTER IV. That the consonance diapason is exceeded by 6 tones by a comma, and what is the least number of the comma."
+    },
+    {
+      "la": "CAPUT V. Quemadmodum Philolaus tonum dividat.",
+      "column": "1230a",
+      "chunk": 16,
+      "en": "CHAPTER V. How Philolaus divides the tone."
+    },
+    {
+      "la": "CAPUT VI. Tonum ex duobus semitoniis ac commate constare.",
+      "column": "1231b",
+      "chunk": 16,
+      "en": "CHAPTER VI. That the tone consists of two semitones and a comma."
+    },
+    {
+      "la": "CAPUT VII. Demonstratio, tonum duobus semitoniis commate distare.",
+      "column": "1231c",
+      "chunk": 16,
+      "en": "CHAPTER VII. Demonstration that the tone is distant from two semitones by a comma."
+    },
+    {
+      "la": "CAPUT VIII. De minoribus semitonii intervallis.",
+      "column": "1232a",
+      "chunk": 16,
+      "en": "CHAPTER VIII. Of the lesser intervals of the semitone."
+    },
+    {
+      "la": "CAPUT IX De toni partibus per consonantias sumendis.",
+      "column": "1232d",
+      "chunk": 17,
+      "en": "CHAPTER IX. Of taking the parts of the tone by consonances."
+    },
+    {
+      "la": "CAPUT X. Regula sumendi semitonii.",
+      "column": "1235b",
+      "chunk": 17,
+      "en": "CHAPTER X. Rule of taking the semitone."
+    },
+    {
+      "la": "CAPUT XI. Demonstratio, Architae superparticularem in aequa dividi non posse, ejusque reprehensio.",
+      "column": "1236c",
+      "chunk": 17,
+      "en": "CHAPTER XI. Demonstration of Archytas that the superparticular cannot be divided into equals, and the censure of it."
+    },
+    {
+      "la": "CAPUT XII. In qua numerorum proportione sit comma, et quoniam in ea quae major sit quam 75 ad 74, minor quam 74 ad 73.",
+      "column": "1237c",
+      "chunk": 18,
+      "en": "CHAPTER XII. In what proportion of numbers the comma is, and that it is in that which is greater than 75 to 74, lesser than 74 to 73."
+    },
+    {
+      "la": "CAPUT XIII. Quod semitonium minus majus quidem sit quam 20 ad 19, minus quam 19 1/2 ad 18 1/2.",
+      "column": "1240b",
+      "chunk": 19,
+      "en": "CHAPTER XIII. That the lesser semitone is greater, indeed, than 20 to 19, lesser than 19 1/2 to 18 1/2."
+    },
+    {
+      "la": "CAPUT XIV. Semitonium minus majus quidem esse tribus commatibus, minus vero quatuor.",
+      "column": "1241c",
+      "chunk": 19,
+      "en": "CHAPTER XIV. That the lesser semitone is greater, indeed, than three commas, but lesser than four."
+    },
+    {
+      "la": "CAPUT XV. Apotome majorem esse quam 4 commata, minorem quam 5. Tonum majorem quam 8, minorem quam 9.",
+      "column": "1243",
+      "chunk": 19,
+      "en": "CHAPTER XV. That the apotome is greater than 4 commas, lesser than 5. That the tone is greater than 8, lesser than 9."
+    },
+    {
+      "la": "CAPUT XVI. Superius dictorum per numeros demonstratio.",
+      "column": "1243c",
+      "chunk": 20,
+      "en": "CHAPTER XVI. A demonstration by numbers of the things said above."
+    },
+    {
+      "la": "LIBER QUARTUS.",
+      "column": "1246b",
+      "chunk": 20,
+      "en": "BOOK FOUR."
+    },
+    {
+      "la": "CAPUT PRIMUM. Vocum differentias in quantitate consistere.",
+      "column": "1246b",
+      "chunk": 20,
+      "en": "CHAPTER ONE. That the differences of voices consist in quantity."
+    },
+    {
+      "la": "CAPUT II. Diversae de intervallis speculationes.",
+      "column": "1246c",
+      "chunk": 21,
+      "en": "CHAPTER II. Diverse speculations of intervals."
+    },
+    {
+      "la": "CAPUT III. Musicarum per Graecas ac Latinas litteras notarum nuncupatio.",
+      "column": "1251a",
+      "chunk": 22,
+      "en": "CHAPTER III. The naming of the musical signs by Greek and Latin letters."
+    },
+    {
+      "la": "CAPUT IV. Monochordi regularis partitio in genere diatonico.",
+      "column": "1253",
+      "chunk": 23,
+      "en": "CHAPTER IV. The partition of the monochord of the ruler in the diatonic kind."
+    },
+    {
+      "la": "CAPUT V. Monochordi netarum hyperboleon per tria genera partitio.",
+      "column": "1256c",
+      "chunk": 24,
+      "en": "CHAPTER V. The partition of the monochord of the netai hyperboleon through the three kinds."
+    },
+    {
+      "la": "CAPUT VI. Ratio superius digestae descriptionis.",
+      "column": "1259a",
+      "chunk": 24,
+      "en": "CHAPTER VI. An account of the description set out above."
+    },
+    {
+      "la": "CAPUT VII. Monochordi netarum diezeugmenon per tria genera partitio.",
+      "column": "1260c",
+      "chunk": 25,
+      "en": "CHAPTER VII. The partition of the monochord of the netai diezeugmenon through the three kinds."
+    },
+    {
+      "la": "CAPUT VIII. Monochordi netarum synemmenon per tria genera partitio.",
+      "column": "1263a",
+      "chunk": 25,
+      "en": "CHAPTER VIII. The partition of the monochord of the netai synemmenon through the three kinds."
+    },
+    {
+      "la": "CAPUT IX. Monochordi meson per tria genera partitio.",
+      "column": "1265",
+      "chunk": 26,
+      "en": "CHAPTER IX. The partition of the monochord of the meson through the three kinds."
+    },
+    {
+      "la": "CAPUT X. Monochordi hypaton per tria genera partitio, et totius dispositio descriptionis.",
+      "column": "1268a",
+      "chunk": 26,
+      "en": "CHAPTER X. The partition of the monochord of the hypaton through the three kinds, and the arrangement of the whole description."
+    },
+    {
+      "la": "CAPUT XI. Ratio superius dispositae descriptionis.",
+      "column": "1273a",
+      "chunk": 26,
+      "en": "CHAPTER XI. The account of the description arranged above."
+    },
+    {
+      "la": "CAPUT XII. De stantibus et mobilibus vocibus.",
+      "column": "1273c",
+      "chunk": 27,
+      "en": "CHAPTER XII. On the standing and the movable voices."
+    },
+    {
+      "la": "CAPUT XIII. De consonantiarum speciebus.",
+      "column": "1275a",
+      "chunk": 28,
+      "en": "CHAPTER XIII. On the species of the consonances."
+    },
+    {
+      "la": "CAPUT XIV. De modorum exordiis, in quo dispositio notarum per singulos modos ac voces.",
+      "column": "1277a",
+      "chunk": 28,
+      "en": "CHAPTER XIV. On the beginnings of the modes, in which is the arrangement of the signs through the single modes and voices."
+    },
+    {
+      "la": "CAPUT XV. Descriptio continens modorum ordinem ac differentias.",
+      "column": "1279",
+      "chunk": 28,
+      "en": "CHAPTER XV. A description containing the order and the differences of the modes."
+    },
+    {
+      "la": "CAPUT XVI. De superius disposita modorum descriptione.",
+      "column": "1281",
+      "chunk": 29,
+      "en": "CHAPTER XVI. On the above-arranged description of the modes."
+    },
+    {
+      "la": "CAPUT XVII. Ratio superius dispositae modorum descriptionis.",
+      "column": "1284c",
+      "chunk": 29,
+      "en": "CHAPTER XVII. The account of the above-arranged description of the modes."
+    },
+    {
+      "la": "CAPUT XVIII. Quemadmodum indubitanter musicae consonantiae aure dijudicari possint.",
+      "column": "1284d",
+      "chunk": 30,
+      "en": "CHAPTER XVIII. In what way the musical consonances can be judged by the ear without doubt."
+    },
+    {
+      "la": "LIBER QUINTUS.",
+      "column": "1286b",
+      "chunk": 30,
+      "en": "BOOK FIVE."
+    },
+    {
+      "la": "CAPUT PRIMUM. De vi harmonicae et quae sint ejus instrumenta judicii et quonam usque sensibus oporteat credi.",
+      "column": "1285c",
+      "chunk": 30,
+      "en": "CHAPTER ONE. Of the force of harmonics, and what are the instruments of its judgment, and how far one ought to trust the senses."
+    },
+    {
+      "la": "CAPUT II. Quid sid harmonica regula, vel quam intentionem harmonici Pythagorici vel Aristoxenus, vel Ptolemaeus esse dixere.",
+      "column": "1287d",
+      "chunk": 30,
+      "en": "CHAPTER II. What the harmonic ruler is [sic: sid], or what intention the Pythagorean harmonicists, or Aristoxenus, or Ptolemy, said that of harmonics to be."
+    },
+    {
+      "la": "CAPUT III. In quo Aristoxenus vel Pythagorici vel Ptolemaeus gravitatem atque acumen constare posuerunt.",
+      "column": "1288b",
+      "chunk": 31,
+      "en": "CHAPTER III. In what Aristoxenus, or the Pythagoreans, or Ptolemy set gravity and acuteness to consist."
+    },
+    {
+      "la": "CAPUT IV. De sonorum differentiis Ptolemaei sententia.",
+      "column": "1288c",
+      "chunk": 31,
+      "en": "CHAPTER IV. Of the differences of sounds, the opinion of Ptolemy."
+    },
+    {
+      "la": "CAPUT V. Quae voces enharmoniae sunt aptae.",
+      "column": "1289a",
+      "chunk": 31,
+      "en": "CHAPTER V. Which enharmonic voices are fit."
+    },
+    {
+      "la": "CAPUT VI. Quem numerum proportionum Pythagorici statuunt.",
+      "column": "1289b",
+      "chunk": 31,
+      "en": "CHAPTER VI. What number of proportions the Pythagoreans establish."
+    },
+    {
+      "la": "CAPUT VII. Quod reprehendat Ptolemaeus Pythagoricos in numero propositionum.",
+      "column": "1290a",
+      "chunk": 31,
+      "en": "CHAPTER VII. That Ptolemy censures the Pythagoreans in the number of propositions."
+    },
+    {
+      "la": "CAPUT VIII. Demonstratio secundum Ptolemaeum diapason et diatessaron consonantiae.",
+      "column": "1290b",
+      "chunk": 31,
+      "en": "CHAPTER VIII. A demonstration, according to Ptolemy, of the consonance diapason and diatessaron."
+    },
+    {
+      "la": "CAPUT IX. Quae sit proprietas diapason consonantiae.",
+      "column": "1291a",
+      "chunk": 31,
+      "en": "CHAPTER IX. What is the property of the consonance diapason."
+    },
+    {
+      "la": "CAPUT X. Quibus modis Ptolemaeus consonantias statuat.",
+      "column": "1292a",
+      "chunk": 32,
+      "en": "CHAPTER X. In what ways Ptolemy establishes the consonances."
+    },
+    {
+      "la": "CAPUT XI. Quae sunt aequisonae, vel quae consonae, vel quae emmelis.",
+      "column": "1292d",
+      "chunk": 32,
+      "en": "CHAPTER XI. Which are equisonant, or which consonant, or which emmelis."
+    },
+    {
+      "la": "CAPUT XII. Quemadmodum Aristoxenus intervallum consideret.",
+      "column": "1293b",
+      "chunk": 32,
+      "en": "CHAPTER XII. How Aristoxenus considers the interval."
+    },
+    {
+      "la": "CAPUT XIII. Descriptio octochordi, qua ostenditur diapason consonantiam minorem esse sex tonis.",
+      "column": "1293d",
+      "chunk": 32,
+      "en": "CHAPTER XIII. A description of the octochord, by which it is shown that the consonance diapason is lesser than six tones."
+    },
+    {
+      "la": "CAPUT XIV. Diatessaron consonantiam tetrachordo contineri.",
+      "column": "1294c",
+      "chunk": 32,
+      "en": "CHAPTER XIV. That the consonance diatessaron is contained by the tetrachord."
+    },
+    {
+      "la": "CAPUT XV. Quomodo Aristoxenus vel tonum dividat, vel genera ejusque divisionis dispositio.",
+      "column": "1294c",
+      "chunk": 33,
+      "en": "CHAPTER XV. How Aristoxenus either divides the tone, or the kinds, and the arrangement of his division."
+    },
+    {
+      "la": "CAPUT XVI. Quomodo Architas tetrachorda dividat eorumque descriptio.",
+      "column": "1297",
+      "chunk": 33,
+      "en": "CHAPTER XVI. How Archytas divides the tetrachords, and their description."
+    },
+    {
+      "la": "CAPUT XVII. Quemadmodum Ptolemaeus et Aristoxeni et Architae tetrachordorum divisiones deprehendat.",
+      "column": "1299",
+      "chunk": 34,
+      "en": "CHAPTER XVII. How Ptolemy apprehends the divisions of the tetrachords both of Aristoxenus and of Archytas."
+    },
+    {
+      "la": "CAPUT XVIII. Quemadmodum tetrachordorum divisionem fieri dicat oportere.",
+      "column": "1300a",
+      "chunk": 34,
+      "en": "CHAPTER XVIII. How he says that the division of the tetrachords ought to be made."
+    }
+  ],
+  "headnotes": [],
+  "unparsed": [],
+  "proseNotes": []
+}

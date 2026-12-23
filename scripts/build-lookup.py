@@ -37,7 +37,8 @@ def en(m): return re.sub(r'\s+', ' ', ' '.join(EN.get(w, w) for w in m.split()))
 works = []
 for d in sorted(glob.glob('src/latin/*/')):
     fs = sorted(glob.glob(d + '*.md'))
-    if fs and '⟦p' in open(fs[0]).read(): works.append(d)
+    # any chunk, not only the first: 7748's 0000.md is a bare title line with no ⟦p⟧, and the whole work was silently skipped (2026-12-23)
+    if any('⟦p' in open(f).read() for f in fs): works.append(d)
 if '--limit-works' in sys.argv: works = works[:int(sys.argv[sys.argv.index('--limit-works') + 1])]
 print(f'{len(works)} shipped Latin works', file=sys.stderr)
 surface = {}          # normalised form -> count

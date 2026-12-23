@@ -120,8 +120,8 @@ run('word lookup — site/lex covers every shipped Latin work', () => {
   let works = 0, newest = 0;
   for (const d of fs.readdirSync(latDir, { withFileTypes: true })) {
     if (!d.isDirectory()) continue;
-    const first = path.join(latDir, d.name, '0000.md');
-    if (!fs.existsSync(first) || !fs.readFileSync(first, 'utf8').includes('⟦p')) continue;
+    // any chunk, not only 0000 (a first chunk can be a bare title line with no ⟦p⟧: 7748); same rule as build-lookup.py
+    if (!fs.readdirSync(path.join(latDir, d.name)).some(f => /^\d{4}\.md$/.test(f) && fs.readFileSync(path.join(latDir, d.name, f), 'utf8').includes('⟦p'))) continue;
     works++;
     for (const f of fs.readdirSync(path.join(latDir, d.name))) newest = Math.max(newest, fs.statSync(path.join(latDir, d.name, f)).mtimeMs);
   }
