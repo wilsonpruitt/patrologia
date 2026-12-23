@@ -1,4 +1,4 @@
-## ▶ 2026-12-22 — D1 7747 *De consolatione* RUNNING (Wilson: "Opus go", ≈3.5M). Brief `data/briefs/BOETHIUS-D1-BRIEF.md`, record `translate/boethius-d1/RUN.md`
+## ▶ 2026-12-22 — D1 7747 *De consolatione* BUILT LOCALLY, preflight 13/13, awaiting Wilson (DRAFT About → ours on work 2754 → deploy → push). Record `translate/boethius-d1/RUN.md`
 
 ## ▶ 2026-12-22 — C14 7770 *In De int.* ed. maior LIVE (dpl_DkJYtj5a8Y9fCTPzSrVTHk5Ee6mL), englishState ours, pushed. C14 CLOSED
 - 95 chunks, 29 Opus stints, 5 blind readers + fixer, ≈9.7M. Record: `translate/boethius-c14/RUN.md`. Tier rulings (*placitum* "pleasure", *animus* "mind", About wording) in `data/briefs/BOETHIUS-TIER-C-BRIEF.md`.

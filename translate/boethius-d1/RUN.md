@@ -45,3 +45,8 @@ Wilson 2026-12-22: "Opus go" (≈3.5M; text tier only). Brief `data/briefs/BOETH
 - Head "VARIOUS READINGS" and Latin evidence phrases left Latin: ruled.
 - Blind read: 2 Opus readers (A 0000–0014, B 0015–0030), brief `data/briefs/7747-BLIND-READ-BRIEF.md`.
 - Burn: stints ≈3.73M (639+318+277+301+372+372+371+347+363+367K).
+- Blind read done (≈0.58M): 0 negation defects, 12 of ours fixed by the orchestrator (no fixer agent), new `[cj:]` 680A, P70; dispositions in cruces "After the blind read"; data/polarity/7747.json.
+- Layout: English metre notes stand after the whole head; `build-work-page.mjs` keeps a stamped bare column mark inside a list (also affects 9174 when next rebuilt: check it then); `index-work.mjs` strips apparatus from heads.
+- Built locally: /pl/63/de-consolatione-philosophiae/, DRAFT About, RECENT line; **preflight 13/13**; page seen at I m.1, I m.7, 863A.
+- Burn: ≈**4.3M** (stints 3.73 + blind read 0.58), against 3.5M estimated.
+- ⬜ Wilson: read the DRAFT About → strip DRAFT → englishState ours on work 2754 (texts.length 1) → ONE deploy → push.

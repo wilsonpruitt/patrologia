@@ -219,7 +219,7 @@ for (const c of manifest.chunks) {
       // because chunk-core deliberately strips markers from the repeated head only
       // when re-emitting, and a real citation must never be lost to this branch.
       if (CONT_HEAD.test(t[3].trim())) continue;
-      headsLa.push({ la: t[3].replace(/\[n: [^\]]*\]/g, '').replace(/\*/g, '')
+      headsLa.push({ la: t[3].replace(/\[(?:n|cn|vl|fn|cl): [^\]]*\]/g, '').replace(/\*/g, '')
         .replace(/\s+/g, ' ').replace(/\s+([.,;:])/g, '$1').trim(), // removing the note leaves "salutem ."
         column: citeCol(col), chunk: c.chunk });
       continue;
@@ -370,7 +370,7 @@ for (const c of manifest.chunks) {
   // skip "(cont.)" heads in step with the Latin side above, so the two lists pair
   for (const m of body.matchAll(/^## (.*)$/gm)) {
     if (CONT_HEAD.test(m[1].trim())) continue;
-    headsEn.push(m[1].replace(/\*/g, '').trim());
+    headsEn.push(m[1].replace(/\[nt: [^\]]*\]/g, '').replace(/\*/g, '').replace(/\s+/g, ' ').trim());
   }
 }
 if (headsEn.length !== headsLa.length) {

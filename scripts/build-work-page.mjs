@@ -413,7 +413,8 @@ function blockHtml(text, opts) {
       flush();
       continue;
     }
-    if (lines.every(l => l.startsWith('- ') || /^\[[0-9]{3,5}[A-D]?\]$/.test(l.trim()))) {
+    // A bare column mark inside a list may carry its sentence stamps (7747 0864C, 0865D): still a list.
+    if (lines.every(l => l.startsWith('- ') || /^(?:⟦[ps][0-9.]+[a-z]?⟧ ?)*\[[0-9]{3,5}[A-D]?\]$/.test(l.trim()))) {
       html.push('<ul>' + lines.map(l =>
         l.startsWith('- ') ? `<li>${inlineHtml(l.slice(2), opts)}</li>` : `<li class="colmark">${inlineHtml(l.trim(), opts)}</li>`
       ).join('') + '</ul>');

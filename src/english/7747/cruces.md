@@ -1252,3 +1252,4 @@ rendered it unmarked.
 **Noted:** 628A ⟦s68⟧ *si quidem* "indeed". VARIAE LECTIONES: closing stops supplied where an entry ends its line without one (0029 ⟦p19⟧, ⟦p30⟧; 0030 ⟦p126⟧,
 ⟦p127⟧ 352,5) and the two points set right at 265,3 and 299,5 are the layout of a list, logged here and not marked: the marker rule is about WORDS.
 **Not changed:** 781–786 *notitiam* "acquaintance" (ruled); 795A ⟦s58⟧ (ruled).
+**Layout, 2026-12-22:** in the ENGLISH the metre note stands after the whole head ("METRE VII. [nt: …]"); the Latin keeps it at the asterisk, inside the head.

@@ -1,0 +1,534 @@
+{
+  "generated": "scripts/index-work.mjs",
+  "workIdno": 2754,
+  "textIdno": 7747,
+  "title": "De consolatione philosophiae",
+  "authors": [
+    "Boetius"
+  ],
+  "authorsDisplay": [
+    "Boethius"
+  ],
+  "series": "pl",
+  "volume": 63,
+  "colFirst": "579d",
+  "colLast": "870a",
+  "counts": {
+    "scripture": 0,
+    "fontes": 0,
+    "heads": 84,
+    "headnotes": 0,
+    "unparsed": 0
+  },
+  "scripture": [],
+  "fontes": [],
+  "heads": [
+    {
+      "la": "LIBER PRIMUS.",
+      "column": "579d",
+      "chunk": 0,
+      "en": "BOOK ONE."
+    },
+    {
+      "la": "1 METRUM PRIMUM.",
+      "column": "579d",
+      "chunk": 0,
+      "en": "1 THE FIRST METRE."
+    },
+    {
+      "la": "9 PROSA PRIMA.",
+      "column": "586a",
+      "chunk": 0,
+      "en": "9 THE FIRST PROSE."
+    },
+    {
+      "la": "16 METRUM II.",
+      "column": "592a",
+      "chunk": 0,
+      "en": "16 METRE II."
+    },
+    {
+      "la": "23 PROSA II.",
+      "column": "598a",
+      "chunk": 0,
+      "en": "23 PROSE II."
+    },
+    {
+      "la": "26 METRUM III.",
+      "column": "600a",
+      "chunk": 0,
+      "en": "26 METRE III."
+    },
+    {
+      "la": "30 PROSA III.",
+      "column": "603a",
+      "chunk": 1,
+      "en": "30 PROSE III."
+    },
+    {
+      "la": "37 METRUM IV.",
+      "column": "610a",
+      "chunk": 1,
+      "en": "37 METRE IV."
+    },
+    {
+      "la": "42 PROSA IV.",
+      "column": "613a",
+      "chunk": 2,
+      "en": "42 PROSE IV."
+    },
+    {
+      "la": "63 METRUM V.",
+      "column": "633a",
+      "chunk": 3,
+      "en": "63 METRE V."
+    },
+    {
+      "la": "71 PROSA V.",
+      "column": "640a",
+      "chunk": 3,
+      "en": "71 PROSE V."
+    },
+    {
+      "la": "77 METRUM VI.",
+      "column": "646a",
+      "chunk": 3,
+      "en": "77 METRE VI."
+    },
+    {
+      "la": "82 PROSA VI.",
+      "column": "649a",
+      "chunk": 3,
+      "en": "82 PROSE VI."
+    },
+    {
+      "la": "88 METRUM VII.",
+      "column": "655a",
+      "chunk": 4,
+      "en": "88 METRE VII."
+    },
+    {
+      "la": "LIBER SECUNDUS.",
+      "column": "658a",
+      "chunk": 4,
+      "en": "BOOK TWO."
+    },
+    {
+      "la": "91 PROSA PRIMA.",
+      "column": "658a",
+      "chunk": 4,
+      "en": "91 THE FIRST PROSE."
+    },
+    {
+      "la": "97 METRUM PRIMUM.",
+      "column": "662a",
+      "chunk": 4,
+      "en": "97 THE FIRST METRE."
+    },
+    {
+      "la": "100 PROSA II.",
+      "column": "663a",
+      "chunk": 4,
+      "en": "100 PROSE II."
+    },
+    {
+      "la": "METRUM II.",
+      "column": "668a",
+      "chunk": 4,
+      "en": "METRE II."
+    },
+    {
+      "la": "108 PROSA III.",
+      "column": "670a",
+      "chunk": 5,
+      "en": "108 PROSE III."
+    },
+    {
+      "la": "113 METRUM III.",
+      "column": "674a",
+      "chunk": 5,
+      "en": "113 METRE III."
+    },
+    {
+      "la": "117 PROSA IV.",
+      "column": "676a",
+      "chunk": 6,
+      "en": "117 PROSE IV."
+    },
+    {
+      "la": "127 METRUM IV.",
+      "column": "686a",
+      "chunk": 6,
+      "en": "127 METRE IV."
+    },
+    {
+      "la": "131 PROSA V.",
+      "column": "689a",
+      "chunk": 7,
+      "en": "131 PROSE V."
+    },
+    {
+      "la": "138 METRUM V.",
+      "column": "696a",
+      "chunk": 7,
+      "en": "138 METRE V."
+    },
+    {
+      "la": "145 PROSA VI.",
+      "column": "701a",
+      "chunk": 8,
+      "en": "145 PROSE VI."
+    },
+    {
+      "la": "151 METRUM VI.",
+      "column": "706a",
+      "chunk": 8,
+      "en": "151 METRE VI."
+    },
+    {
+      "la": "155 PROSA VII.",
+      "column": "708a",
+      "chunk": 9,
+      "en": "155 PROSE VII."
+    },
+    {
+      "la": "161 METRUM VII.",
+      "column": "713a",
+      "chunk": 9,
+      "en": "161 METRE VII."
+    },
+    {
+      "la": "165 PROSA VIII.",
+      "column": "715a",
+      "chunk": 9,
+      "en": "165 PROSE VIII."
+    },
+    {
+      "la": "167 METRUM VIII.",
+      "column": "717b",
+      "chunk": 9,
+      "en": "167 METRE VIII."
+    },
+    {
+      "la": "LIBER TERTIUS.",
+      "column": "720a",
+      "chunk": 10,
+      "en": "BOOK THREE."
+    },
+    {
+      "la": "170 PROSA PRIMA.",
+      "column": "720a",
+      "chunk": 10,
+      "en": "170 THE FIRST PROSE."
+    },
+    {
+      "la": "173 METRUM PRIMUM.",
+      "column": "721a",
+      "chunk": 10,
+      "en": "173 THE FIRST METRE."
+    },
+    {
+      "la": "176 PROSA II.",
+      "column": "723a",
+      "chunk": 10,
+      "en": "176 PROSE II."
+    },
+    {
+      "la": "181 METRUM II.",
+      "column": "728a",
+      "chunk": 10,
+      "en": "181 METRE II."
+    },
+    {
+      "la": "186 PROSA III.",
+      "column": "731a",
+      "chunk": 11,
+      "en": "186 PROSE III."
+    },
+    {
+      "la": "190 METRUM III.",
+      "column": "734a",
+      "chunk": 11,
+      "en": "190 METRE III."
+    },
+    {
+      "la": "192 PROSA IV.",
+      "column": "735a",
+      "chunk": 11,
+      "en": "192 PROSE IV."
+    },
+    {
+      "la": "196 METRUM IV.",
+      "column": "738a",
+      "chunk": 11,
+      "en": "196 METRE IV."
+    },
+    {
+      "la": "198 PROSA V.",
+      "column": "739a",
+      "chunk": 12,
+      "en": "198 PROSE V."
+    },
+    {
+      "la": "202 METRUM V.",
+      "column": "743a",
+      "chunk": 12,
+      "en": "202 METRE V."
+    },
+    {
+      "la": "204 PROSA VI.",
+      "column": "744a",
+      "chunk": 12,
+      "en": "204 PROSE VI."
+    },
+    {
+      "la": "206 METRUM VI.",
+      "column": "746a",
+      "chunk": 12,
+      "en": "206 METRE VI."
+    },
+    {
+      "la": "209 PROSA VII.",
+      "column": "748a",
+      "chunk": 12,
+      "en": "209 PROSE VII."
+    },
+    {
+      "la": "211 METRUM VII.",
+      "column": "750a",
+      "chunk": 12,
+      "en": "211 METRE VII."
+    },
+    {
+      "la": "212 PROSA VIII.",
+      "column": "750a",
+      "chunk": 12,
+      "en": "212 PROSE VIII."
+    },
+    {
+      "la": "214 METRUM VIII.",
+      "column": "752a",
+      "chunk": 13,
+      "en": "214 METRE VIII."
+    },
+    {
+      "la": "217 PROSA IX.",
+      "column": "754a",
+      "chunk": 13,
+      "en": "217 PROSE IX."
+    },
+    {
+      "la": "220 METRUM IX.",
+      "column": "758a",
+      "chunk": 13,
+      "en": "220 METRE IX."
+    },
+    {
+      "la": "228 PROSA X.",
+      "column": "763a",
+      "chunk": 14,
+      "en": "228 PROSE X."
+    },
+    {
+      "la": "233 METRUM X.",
+      "column": "769a",
+      "chunk": 14,
+      "en": "233 METRE X."
+    },
+    {
+      "la": "236 PROSA XI.",
+      "column": "771a",
+      "chunk": 15,
+      "en": "236 PROSE XI."
+    },
+    {
+      "la": "241 METRUM XI.",
+      "column": "774c",
+      "chunk": 15,
+      "en": "241 METRE XI."
+    },
+    {
+      "la": "245 PROSA XII.",
+      "column": "777a",
+      "chunk": 16,
+      "en": "245 PROSE XII."
+    },
+    {
+      "la": "250 METRUM XII.",
+      "column": "782a",
+      "chunk": 16,
+      "en": "250 METRE XII."
+    },
+    {
+      "la": "LIBER QUARTUS.",
+      "column": "786a",
+      "chunk": 17,
+      "en": "BOOK FOUR."
+    },
+    {
+      "la": "256 PROSA PRIMA.",
+      "column": "786a",
+      "chunk": 17,
+      "en": "256 THE FIRST PROSE."
+    },
+    {
+      "la": "259 METRUM PRIMUM.",
+      "column": "788a",
+      "chunk": 17,
+      "en": "259 THE FIRST METRE."
+    },
+    {
+      "la": "264 PROSA II.",
+      "column": "791a",
+      "chunk": 18,
+      "en": "264 PROSE II."
+    },
+    {
+      "la": "269 METRUM II.",
+      "column": "796a",
+      "chunk": 18,
+      "en": "269 METRE II."
+    },
+    {
+      "la": "271 PROSA III.",
+      "column": "797a",
+      "chunk": 19,
+      "en": "271 PROSE III."
+    },
+    {
+      "la": "274 METRUM III.",
+      "column": "800b",
+      "chunk": 19,
+      "en": "274 METRE III."
+    },
+    {
+      "la": "279 PROSA IV.",
+      "column": "803b",
+      "chunk": 20,
+      "en": "279 PROSE IV."
+    },
+    {
+      "la": "285 METRUM IV.",
+      "column": "808b",
+      "chunk": 20,
+      "en": "285 METRE IV."
+    },
+    {
+      "la": "287 PROSA V.",
+      "column": "809a",
+      "chunk": 21,
+      "en": "287 PROSE V."
+    },
+    {
+      "la": "289 METRUM V.",
+      "column": "810b",
+      "chunk": 21,
+      "en": "289 METRE V."
+    },
+    {
+      "la": "292 PROSA VI.",
+      "column": "812a",
+      "chunk": 22,
+      "en": "292 PROSE VI."
+    },
+    {
+      "la": "300 METRUM VI.",
+      "column": "820b",
+      "chunk": 23,
+      "en": "300 METRE VI."
+    },
+    {
+      "la": "304 PROSA VII.",
+      "column": "823a",
+      "chunk": 23,
+      "en": "304 PROSE VII."
+    },
+    {
+      "la": "307 METRUM VII.",
+      "column": "825a",
+      "chunk": 23,
+      "en": "307 METRE VII."
+    },
+    {
+      "la": "LIBER QUINTUS.",
+      "column": "830a",
+      "chunk": 24,
+      "en": "BOOK FIVE."
+    },
+    {
+      "la": "312 PROSA PRIMA.",
+      "column": "830a",
+      "chunk": 24,
+      "en": "312 THE FIRST PROSE."
+    },
+    {
+      "la": "315 METRUM PRIMUM.",
+      "column": "832a",
+      "chunk": 24,
+      "en": "315 THE FIRST METRE."
+    },
+    {
+      "la": "318 PROSA II.",
+      "column": "834a",
+      "chunk": 24,
+      "en": "318 PROSE II."
+    },
+    {
+      "la": "322 METRUM II.",
+      "column": "837a",
+      "chunk": 24,
+      "en": "322 METRE II."
+    },
+    {
+      "la": "324 PROSA III.",
+      "column": "838a",
+      "chunk": 25,
+      "en": "324 PROSE III."
+    },
+    {
+      "la": "329 METRUM III.",
+      "column": "842b",
+      "chunk": 25,
+      "en": "329 METRE III."
+    },
+    {
+      "la": "334 PROSA IV.",
+      "column": "846a",
+      "chunk": 26,
+      "en": "334 PROSE IV."
+    },
+    {
+      "la": "339 METRUM IV.",
+      "column": "850b",
+      "chunk": 26,
+      "en": "339 METRE IV."
+    },
+    {
+      "la": "343 PROSA V.",
+      "column": "853b",
+      "chunk": 27,
+      "en": "343 PROSE V."
+    },
+    {
+      "la": "346 METRUM V.",
+      "column": "856a",
+      "chunk": 27,
+      "en": "346 METRE V."
+    },
+    {
+      "la": "348 PROSA VI.",
+      "column": "857a",
+      "chunk": 28,
+      "en": "348 PROSE VI."
+    },
+    {
+      "la": "VARIAE LECTIONES.",
+      "column": "862c",
+      "chunk": 29,
+      "en": "VARIOUS READINGS."
+    }
+  ],
+  "headnotes": [],
+  "unparsed": [],
+  "proseNotes": []
+}
