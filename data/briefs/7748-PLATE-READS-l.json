@@ -1,0 +1,110 @@
+{
+ "_note": "Stint-scoped plate-read record, D3 stint 11 for 7748, 2026-12-23. MERGE INTO data/plate-reads.json under works.7748, after 7748-PLATE-READS-k.json. Running text collated word by word and number by number with the base.",
+ "7748": {
+  "series": "pl",
+  "volume": 63,
+  "scan": "raw/scans/pl063-w2/patrologiaecurs208unkngoog.pdf; PDF page = (column + 7)/2",
+  "second_witness": "raw/scans/pl063/pl063.pdf: (column + 11)/2",
+  "reads": [
+   {
+    "page": "p636",
+    "from": "1265A",
+    "to": "1266B",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1265 / 1266",
+    "second_witness_page": "p638",
+    "found": "running text collated with the 208 copy and read through in pl063; TEI = base; IV.9 from its head; notes a-c; 6164, mesen in both; f128 above it is stint 10's; pl063: ptahypate, id es"
+   },
+   {
+    "page": "p637",
+    "from": "1267A",
+    "to": "1268B",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1267 / 1663 (misprint for 1268)",
+    "second_witness_page": "p639",
+    "found": "running text collated with the 208 copy and read through in pl063; TEI = base but for P97-P101; IV.9 end, IV.10; note a; f129; 5888, 6154 in both (600 dpi); pl063 corners misprinted 1265 / 1266, inier"
+   },
+   {
+    "page": "p638",
+    "from": "1269A",
+    "to": "1270B",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1269 / 1270",
+    "second_witness_page": "p640",
+    "found": "running text collated with the 208 copy and read through in pl063; IV.10; notes a-c; f130; P124 colon after 384; qua, differant, doubled inter in both; pl063: letters E for F and L in f130"
+   },
+   {
+    "page": "p639",
+    "from": "1271",
+    "to": "1272",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1271 / 1272",
+    "second_witness_page": "p641",
+    "found": "running text collated with the 208 copy and read through in pl063; tables only: f131, f132, every number, letter and name; pl063: 5998"
+   },
+   {
+    "page": "p640",
+    "from": "1273A",
+    "to": "1274D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1273 / 1274",
+    "second_witness_page": "p642",
+    "found": "running text collated with the 208 copy and read through in pl063; f133, IV.11, IV.12; notes a-k; 2829, 2916 in both (600 dpi); P125 colon after dissimilis (208 only); pl063: guia, Ted, no key i, et wanting"
+   },
+   {
+    "page": "p641",
+    "from": "1275A",
+    "to": "1276D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1275 / 1276",
+    "second_witness_page": "p643",
+    "found": "running text collated with the 208 copy and read through in pl063; TEI = base but for P102, P103; IV.12 end, IV.13; notes a-k; every letter; A B in both (600 dpi); pl063: ilchanos, quodque"
+   },
+   {
+    "page": "p642",
+    "from": "1277A",
+    "to": "1278D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1277 / 1278",
+    "second_witness_page": "p644",
+    "found": "running text collated with the 208 copy and read through in pl063; TEI = base; f134, f135, IV.14; notes a-c; in meson, intelligentiam in both; pl063: prolambanomene, rursum, nascentur"
+   },
+   {
+    "page": "p643",
+    "from": "1279",
+    "to": "1280A",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1279 / 1280",
+    "second_witness_page": "p645",
+    "found": "running text collated with the 208 copy and read through in pl063; TEI = base; f136 (names and letters; signs in the tracing by ruling B), IV.15; no notes; pl063: hos modo"
+   },
+   {
+    "page": "p644",
+    "from": "1281",
+    "to": "1282",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1231 (misprint for 1281) / 1282",
+    "second_witness_page": "p646",
+    "found": "running text collated with the 208 copy and read through in pl063; f137 only (names; steps of the stair checked); IV.16 below it left to stint 12; pl063: Plagi triti"
+   }
+  ]
+ }
+}

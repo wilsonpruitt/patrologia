@@ -314,6 +314,26 @@ The orchestrator's wording for IV.3 replaces three words of §0's rows for it: *
 | *disdiatessaron; hemiditonus* | disdiatessaron; hemidit(one) | f128; f117 | Glareanus's words |
 | *summa* | sum | 1264A | of one number, as D2 |
 
+### Added by stint 11 (0026–0028)
+| Latin | English | first | note |
+|---|---|---|---|
+| *stabiles* (f134); *instabiles* | stable; unstable | 1277A | §0's four words; `f134.en.html` had "Standing", which is *stans* (f135): corrected |
+| *permuto* (of strings); *muto; mutabilitas* | **alter**; change; changeability | 1273D, 1274C | *mobilis* stays "movable" |
+| *diversus; dissimilis; distans, disto* | diverse; dissimilar; distant, be distant | 1274A–C | |
+| *in totum (immobilis, mobilis)* | wholly | 1273C | the same English as *integre*; they do not meet |
+| *extimus; extremus* | **outmost; outermost** | 1276D; 1273C, 1278B | |
+| *termino; coerceo; includo; claudo; contineo* | bound; **confine**; include; enclose; contain | 1276A–D | five verbs for the ends of a species |
+| *species* (of a consonance); *positio* | species; position | 1275A | |
+| *probo, approbo* (*immobiles, instabiles*) | prove | 1276A, C | both |
+| *inchoo; ordior; incipio* | commence; begin; begin | 1276A–B | |
+| *interjectus; interpositus; annumero* | set between; interposed; count in | 1278A–B | |
+| *attenuo (hypaten)* | make thin | 1278C | D2's *tenuo* "thin". A string stretched is a string thinned |
+| *processus; progredior, procedo* | progression; go forward | 1278B–C; 1275C | *progressio* is "progression" too |
+| *dispectio* | view | 1278D | |
+| *colliquesco* | grow limpid | 1274C | S250 |
+| *adjungo; copulo; jungo; adjicio; aggrego* | join on; couple; join; add; add together | 1265A–1268A | five verbs for one sum |
+| *plagis; protus, deuterus, tritus, tetrardus* (f137) | plagis; protus, deuterus, tritus, tetrardus | 1281 | church words of the figure, not in Boethius: kept |
+
 ## §1. CONVENTIONS
 
 1. **Base: the 208 printing** (`raw/scans/pl063-w2/patrologiaecurs208unkngoog.pdf`; the 204 copy is the same printing), as in D2. Evidence that our TEI transcribes it: it repeats that printing's words against `pl063.pdf`
@@ -444,6 +464,9 @@ The orchestrator's wording for IV.3 replaces three words of §0's rows for it: *
 - P122. 1190B: digitization: our TEI lacks the comma after *nete hyperboleon* (*paranete hyperboleon, nete hyperboleon, et quae est paranete*), which stands in both printings (208 p. 598, pl063.pdf p. 600). The English has it.
 **Pending, not applied (stint 7):**
 - P123. 1229A: digitization: head of III.4, our TEI has *á 6 tonis* with an accent; both printings set a plain *a* (208 p. 618, pl063.pdf p. 620; 600 dpi). No effect on the English.
+**Pending, not applied (stint 11):**
+- P124. 1269A: digitization: our TEI has *fient 384; hanc adjicio*; both printings set a colon, *384 : hanc* (208 p. 638, pl063.pdf p. 640; 600 dpi). No effect on the English.
+- P125. 1274B: digitization: our TEI has a stop after *esse dissimilis*; 208 has a colon, *dissimilis : Non in totum* (pl063 a stop) (208 p. 640, pl063.pdf p. 642; 600 dpi). No effect on the English.
 
 **Paragraph splits (Split 1–51; stint 1b goes on from Split 52), each between the words that introduce the figure and the words after it:** 1 1182C f11 · 2 1183C f12 · 3 1184B f13 · 4 1184C f14 · 5 1186B f16 · 6 1186C f17 · 7 1187A f18 · 8 1191B f24 (with the mark 1191C) · 9 1197C f26 (with the mark 1197D) · 10 1198A f27 · 11 1198B f28 (with the mark 1198C) · 12 1199A f29 · 13 1199B f30 · 14 1199C f31 · 15 1200B f32 · 16 1200C f33 · 17 1200D f34 · 18 1201B f35 · 19 1201C f36 · 20 1202A f37 · 21 1202C f38 · 22 1202D f39 · 23 1203A f40 · 24 1203A f41 · 25 1203D f42 · 26 1204A f43 · 27 1206A f44 · 28 1207A f45 · 29 1207A f46 · 30 1207B f47 · 31 1207C f48 · 32 1207C f49 · 33 1207D f50 · 34 1208B f51 · 35 1208C f52 · 36 1208C f53 · 37 1208D f54 · 38 1209C f55 · 39 1212A f57 · 40 1212D f58 · 41 1217B f61 · 42 1218C f63 · 43 1219A f64 · 44 1219C f65 · 45 1220A f66 · 46 1220D f67 · 47 1221B f68 · 48 1221C f69 · 49 1222A f70 · 50 1222A f71 · 51 1222D f72.
 **Stint 1b (Split 52–81):** 52 1225A f74 · 53 1227D f78 · 54 1228C f80 · 55 1233B f85 · 56 1233C f86 · 57 1234A f88 · 58 1234B f89 · 59 1234C f90 · 60 1235A f91 · 61 1235A f92 · 62 1236B f94 · 63 1237B f95 · 64 1238B f96 · 65 1239B f97 · 66 1240D f99 · 67 1244B f103 · 68 1245A f104 · 69 1246A f105 · 70 1246D f106 · 71 1247B f107 · 72 1248A f108 · 73 1248C f109 · 74 1249A f110 · 75 1249B f111 · 76 1249D f112 · 77 1250B f113 · 78 1254D f116 · 79 1257C f120 · 80 1261B f125 · 81 1283B f138. The other figures of 1223–1300 fall at the end of a paragraph of the TEI.
@@ -1472,3 +1495,116 @@ The intervals stated: 9 to 8 each time a tone is named; 3072 : 2916 = 4096 : 388
 Counted by script and by eye, sentence by sentence: every *non, nec, nihil, nulla* has its one word in English; *non potest* "cannot"; *non nisi* (f128) "nothing but". No sentence differs. The numbers of the three chunks agree with the Latin in order (139), and the letters of the strings one for one (142).
 
 **For stint 11.** IV.9 begins on p. 636 under f128. The letter E comes back at 1267B for the lychanos hypaton diatonos (S233). *aufero* and *adjicio* of a part: S234. The sentences on halving: S236. **The 204 copy in this range is (col + 15)/2** (p. 638 = 1261/1262, p. 640 = 1265/1266, p. 641 = 1267/1268, corners read), not the (col + 19)/2 of §1.2, which was seen up to 1221.
+
+## Stint 11 (chunks 0026–0028, IV.9–IV.15, 1265A–1281)
+
+Pages 636 (from CAPUT IX) to 644 (the figure f137; IV.16 below it is stint 12's) collated on the 208 copy word by word and number by number, and read through in pl063 (pp. 638–646), every number and letter in both; the granted misprints and doubtful points at 600 dpi. **Two pending patches of punctuation, P124 and P125** (next is P126). The 32 notes (*a–c* of p. 636, *a* of p. 637, *a–c* of p. 638, *a–k* of p. 640, *a–k* of p. 641, *a–c* of p. 642) are all in place and right; none is a sentence.
+**Nine `[cj:]`,** each in both printings. Granted before: 1266A *6164* (S243), 1267A *5888* (S244), 1267B *6154* (S245), 1274B *2829* and *2916* (S249), 1276C *A B* (S255). New: 1266A *mesen* (S243) and 1278A *meson* (S257), under the ruling on string names and the example of 1264C; 1278C *intelligentiam* (S259), which does not construe, with Glareanus's margin. **A ruling is asked** on these three.
+
+**Printing variants (pl063 only; the base stands).** Corners of p. 639 *1265 / 1266* for 1267 / 1268 (208 has *1663* for 1268) · *lichanos* nearly throughout · 1266A *id es*, *ptahypate* · 1267B *hypaton, Igitur* · 1268A *inier* · **1273D *Tetrachorda vero ut … hypate meson ad mesen*, without *et*** · 1274A *guia* · 1274C no key *i* in the text, *Ted* for *Sed*, *superius trite ita* · 1275A *nete hyperboleon, mobiles* · 1275A *unum quodque* · 1275B *C hypate ilchanos* · 1275D *O ad G secunda* · 1276D *et trite, paranete*, *quodque* · 1278B *a prolambanomene* · 1278C *rursum*, *nascentur* · **1280A *hos modo diximus***. Figures: f129 no KK, the interval *Tonus* from the mese to the paramese; f130 E for F and for L, the last *Hemitonium* without *minus*; f132 *5998*.
+**Base only:** 1267A *diesis* (P99, already mended from pl063).
+
+**IV.9–10, THE NUMBERS.** Each step worked; all hold but the three marked.
+| column | working | number | letter | string |
+|---|---|---|---|---|
+| 1265A | 4608 / 3 = 1536, added | 6144 | H | hypate meson |
+| 1265A | 4608 / 8 = 576, added | 5184 | M | lychanos meson diatonos |
+| 1265A–B | 5184 / 8 = 648, added | 5832 | I; L | parhypate meson diatonos and chromatic; lychanos enharmonios |
+| 1266A | 5184 − 4608 = 576, half 288, added to 5184 | 5472 | N | lychanos meson chromatic |
+| 1267A | 6144 − 5832 = 312, half 156, added to 5832 | **5988**, printed *5888* | K | parhypate meson enharmonios |
+| 1267B | 6144 / 2 = 3072, added | 9216 | A | proslambanomenos |
+| 1267B | 6144 (printed *6154*) / 3 = 2048, added | 8192 | B | hypate hypaton |
+| 1268B | 6144 / 8 = 768, added | 6912 | E | lychanos hypaton diatonos |
+| 1268B | 6912 / 8 = 864, added | 7776 | C | parhypate hypaton diatonos and chromatic; lychanos enharmonios |
+| 1269A | 6912 − 6144 = 768, half 384, added to 6912 | 7296 | F | lychanos hypaton chromatic |
+| 1270A | 8192 − 7776 = 416, half 208, added to 7776 | 7984 | D | parhypate hypaton enharmonios |
+
+The intervals stated: 6144 : 5832 = 8192 : 7776 = 256 : 243, the lesser semitone; 6144 : 4608 = 8192 : 6144 = 4 : 3; 9216 : 6144 = 3 : 2; 9216 : 8192 = 9 : 8; 5832 : 4608 = 7776 : 6144 = 81 : 64, two tones. All right. 5832 to 5472 and 7776 to 7296 are 81 : 76, the greater semitone of the tables; the text says only *semitonia*.
+
+**IV.11, THE FIVE TETRACHORDS.** Hypaton: hypate hypaton to hypate meson. Meson: hypate meson to mese. Synemmenon: mese to nete synemmenon. Diezeugmenon: paramese to nete diezeugmenon. Hyperboleon: nete diezeugmenon to nete hyperboleon. Each 4 : 3; the first and last of each stand in all three kinds.
+
+**IV.12, WHICH STRING STANDS AND WHICH MOVES,** by the numbers of IV.5–10.
+| class | strings | diatonic, chromatic, enharmonic | in the text |
+|---|---|---|---|
+| wholly immovable | the eight of 1273D and 1274D–1275A | one number | right, the same list twice |
+| wholly movable | paranete hyperboleon | 2592, 2736, – | 1274A right |
+| | paranete diezeugmenon | 3456, 3648, – | right |
+| | paranete synemmenon | 3888, 4104, – | right |
+| | lychanos meson | 5184, 5472, – | right |
+| | lychanos hypaton | 6912, 7296, – | right |
+| | the trite and parhypate enharmonios | 2994, 3992, 4491, 5988, 7984, in that kind alone | right |
+| neither | trite hyperboleon, enharmonic paranete | 2916, 2916, 2916 | right, the numbers misprinted |
+| | trite diezeugmenon, enharmonic paranete | 3888 | right |
+| | trite synemmenon, enharmonic paranete | 4374 | right |
+| | parhypate meson, enharmonic lychanos | 5832 | right |
+| | parhypate hypaton, enharmonic lychanos | 7776 | right |
+
+**IV.13, THE SPECIES,** worked on A 8192, B 7776, C 6912, D 6144, E 5832, F 5184, G 4608, H 4096, I 3888, K 3456, L 3072, M 2916, N 2592, O 2304 (diatonic). *t* tone, *s* lesser semitone, from the graver string to the acuter. Standing: A, D, G, H, L, O.
+| consonance | pair | strings | steps | proportion | ends | verdict |
+|---|---|---|---|---|---|---|
+| diatessaron, 1275C | G D; F C; E B | 4 each | stt; tst; tts | 4 : 3 | standing; movable; movable | right: three species |
+| | D A | 4 | stt | 4 : 3 | standing | right: the same as G D |
+| 1276A | A D; B E; C F | 4 | stt; tts; tst | 4 : 3 | standing; movable; movable | right |
+| | D G ("G D"); **E H**; F I | 4 | stt; **ttt**; tts | 4 : 3; **729 : 512**; 4 : 3 | standing; **E movable, H standing**; movable | E H is no diatessaron (S253) |
+| 1276B | H L; I M; K N | 4 | stt; tts; tst | 4 : 3 | standing; movable; movable | right |
+| diapente, 1275D | H D; G C; F B | 5 | sttt; tstt; ttst | 3 : 2 | H D standing | right |
+| | **E A** | 5 | **stts** | **1024 : 729** | A standing | no diapente (S253) |
+| 1276B | D H; E I; F K; G L | 5 | sttt; ttts; ttst; tstt | 3 : 2 | D H and G L standing, the others movable | right: all four species, first and fourth in standing voices |
+| diapason, 1275D–1276A | O G; N F; M E; L D; K C; I B; H A | 8 | tsttstt; ttsttst; tttstts; stttstt; tstttst; ttsttts; sttsttt | 2 : 1 | O G, L D, H A standing, the others movable | right: seven species, all diverse |
+| 1276C–D | A H; D L; G O | 8 | | 2 : 1 | standing | first, fourth, seventh, counted from A: right |
+
+*Semper una minus species … quam voces*: 4 and 3, 5 and 4, 8 and 7. The rows of 1275C–1276A are counted from the acute, those of 1276C–D from the grave, so that A H is the seventh there and the first here.
+
+**The figures f129–f137,** each beside both plates: placed at their words; the numbers those of the text but for the misprints marked; no fault of ours in tables or traces. **Two labels of the English twins corrected:** `f134.en.html` *Stabiles* "Stable" (was "Standing", the word for *Stans* in f135); `f132.en.html` *Secupla* "Secupla" (was "Sescuple"), as f69 carries the same non-word under the ruling on wrong words in diagrams. Wrong as printed, crux only: f129 *Paranete, Paran. diez.* for the paramese; f130 the letters B and E for H (hypate meson), G for B (hypate hypaton), F for the enharmonic lychanos hypaton; f131 *Diesis* for *Ditonus*; f135 *Paranete* for *Trite* (I), *Mobilis* for *Stans* (L), where f134 and the text are right. **f135's arcs:** the outer from A to H, eight strings; the middle from C to G, five; the inner from D to G, four: right, the pairs of 1275B–C.
+
+**THE MODES (IV.14, f137).** The text names seven, and works three steps: hypodorian to hypophrygian a tone, to hypolydian a tone, to dorian a semitone; the rest *similis est*. The stair gives them all, a column a tone and a line a semitone: each strip begins to the right of the one below it by two places or by one.
+| step | hypodorian – hypophrygian | – hypolydian | – dorian | – phrygian | – lydian | – mixolydian | – hypermixolydian |
+|---|---|---|---|---|---|---|---|
+| in f137 | tone | tone | semitone | tone | tone | semitone | tone |
+
+The first and the last stand a diapason apart. The hypermixolydian is not among the seven of 1278B; IV.16 explains the eighth.
+
+### Chunk 0026
+- **S243 · ⟦p2⟧⟦s6⟧ `[cj:]` *inter 6164 et 5832*** (both, 600 dpi): **6144**, found in ⟦s4⟧ and named again in ⟦s9⟧. Granted. **⟦s9⟧ `[cj:]` *lychanon mesen chromaticen*** (both): there is no string "lychanos mese"; *meson*, "of the middles", as ⟦s8⟧ has it of the same string and 5472. The mirror of *meson* for *mesen* at 1264C (S242). No note.
+- **⟦s4⟧** *Meses enim quae est O 4608 sumo tertiam partem*: the third is found in the number and added (S234). One long sentence, *haec … dividitur*, with a colon before *Sumo*. Note *a* *Iterum* "again", for *interim* "meanwhile", gives the better sense; *b* *Sumatur*, mood; *c* *Eamdem*, the ordinary object, for *eadem*. ⟦s6⟧ *parhypaton meson* (both): *parhypaten*; the ending only.
+- **S244 · ⟦s12⟧ `[cj:]` *fient 5888*** (both, 600 dpi): 5832 and 156 are **5988**, printed twice in ⟦s13⟧. Granted. *Aufero differentiam*: found, not taken off.
+- **S245 · ⟦p4⟧⟦s3⟧–⟦s4⟧ `[cj:]` *6154*** (both): **6144**, so Glareanus's margin (*a*); its third is the 2048 of the next line. Granted. *Ejusdem autem hypaten meson 6154. Si auferam*: a stop inside the sentence; one in English. ⟦s2⟧ *id est 6144: dimidiam partem*: a colon likewise. *hypates* and *hypaten* stand side by side for the genitive.
+- **⟦s6⟧** *hypaten meson ad proslambanomenon diapente est consonantia* (both): accusative for the subject. **⟦s9⟧** *parhypate hypaton, diatonos ad lychanon*: the comma belongs after *diatonos*. **⟦s11⟧** *differentiam hypaten meson, et ejus*: *hypaten* for the genitive.
+- **S246 · ⟦s15⟧ *qua 7776 unitatibus insignita est*** (both): *quae* is wanted. *qua* construes as an adverb, "whereby": crux only. *quae … duobus integris differant tonis*: plural after a singular; note *a* *Distat*, "is distant", mends it. The English keeps "which differ". **⟦s16⟧** *et inter 8192*: note *b* *Non legitur*, of the second *inter*; carried. **⟦s17⟧** note *c* *9084*: wrong; 7776 and 208 are 7984.
+- **⟦s18⟧–⟦s21⟧** *Tonus vero ultimus*: under the lowest tetrachord stands one tone, down to the proslambanomenos, which f130 puts into the tetrachord. *Quod si … adjungatur*: the tetrachord just divided. *monochordi regularis*: "of the ruler" (1193A).
+- **S247 · f132, *Secupla ratio*:** *sescupla*, 9216 to 6144. *ratio* "account", as in f128. *Plana partitio*: "plain".
+- **S248 · ⟦p10⟧⟦s4⟧ *Hypate meson ad mesen mese, ad neten synemmenon*** (both): the comma belongs after *mesen*: hypate meson to mese, mese to nete synemmenon, two diatessarons. The English points it so. ⟦s5⟧ note *a* *Non habetur*, of *fit*: without it no verb. ⟦s6⟧ note *b* *Conspiciatur*; ⟦s9⟧ note *c* *Princeps*: no change of sense. *5 tantum*, "only 5", though f130 and f131 print fifteen, five in each kind.
+
+### Chunk 0027
+- **POLARITY, ⟦s1⟧, ⟦s12⟧, ⟦s29⟧.** Three classes: *in totum immobiles*; *in totum mobiles*; *nec in totum immobiles, nec in totum mobiles*, "neither wholly immovable, nor wholly movable". *Non in totum … immobiles aut mobiles* says the third again: the *non* is of *in totum*, with both adjectives. The table above has them all.
+- **⟦s3⟧–⟦s5⟧** *nec nomina nec loca permutantes*. The pentachords are diapentes, 9216 to 6144 and 4608 to 3072; the tetrachords diatessarons.
+- **S249 · ⟦s13⟧–⟦s14⟧ `[cj:]` *2829*, *2916*** (both, 600 dpi). The trite hyperboleon is **2916** in the diatonic and the chromatic (1257A–B) and **2994** in the enharmonic (1258B); f129, f131 and f132 agree. As printed, the right number stands in the wrong sentence. No note on the numbers; *h* *Eisdem* is of *hisdem*. Granted.
+- **NOTES *d*–*g*, 1274A–B.** The text as printed is **true, and nowhere false or broken without them**. It lists the wholly movable strings only. *d* adds the paranete hyperboleon enharmonios and the trite diatonos and chromatic; these are one string, 2916, and belong to the third class. *e* adds the paranete synemmenon enharmonios (4374), *f* the lychanos meson enharmonios (5832), *g* the lychanos hypaton enharmonios (7776, *hypate* in the note): the same. Each addition is true in itself (these do differ from their namesakes), and fills out the list by names; but each is a string the chapter then puts among those not wholly movable (⟦s24⟧–⟦s27⟧, ⟦s29⟧). So the shorter text is the more consistent. No marker; the notes stay in the Latin.
+- **⟦s9⟧** *neque eaedem sunt … et trite synemmenon enharmonios, his qui sunt … trite*: the one *neque* governs both; *his* "with those", and *qui* for *quae*. ⟦s10⟧ *Distant … et parhypate … nulli … similis invenitur*: a comma where a new clause begins. ⟦s11⟧ ***Nam** parhypate hypaton enharmonios*: no reason for what goes before, but a further case; "For" kept.
+- **⟦s7⟧–⟦s8⟧, ⟦s17⟧, ⟦s22⟧** number wavers between singular and plural (*eadem descripta est*; *eadem sunt*; *eadem est*), carried by the verb. ⟦s17⟧ *a superiore*: note *i* *Superioribus*, "from those above", as good. *in synemmenis* "in the synemmenai".
+- **S250 · ⟦s21⟧, ⟦s24⟧** *juxta hypates meson … inveniuntur, vi autem ac soni acumine diversae*: in every kind it is the string beside the hypate, and so has the name; the sound differs (5832, 5988). Note *j* *Hypaten*. *Sed ut harum non plena mutabilitas clarius colliquescat*: the *non* is of *plena*, "not full". *colliquescere* is to melt, or to grow clear as a liquid: the second. Note *k* *Haec*: "this not full changeability".
+- **S251 · ⟦s25⟧** *paranete in enharmonio dicitur quae trite synemmenon … fuit* (both): two statements with no stop between; a semicolon in the English.
+- **S252 · ⟦s28⟧–⟦s29⟧ *lychanos, vel paranetas, … vel enharmonicas*:** the enharmonic lychanos and paranete are said in the next line to be **not** wholly movable, and rightly. *enharmonicas* is true only of the trite and the parhypate, which 1274A names and this sentence leaves out. Both printings, no note (*a* is *Vocamus*). It construes: crux only. *in diatonico vel chromate* is of the parhypatai and tritai.
+
+### Chunk 0028
+- **⟦p1⟧⟦s2⟧–⟦s3⟧** *ut in diatonico genere. Nam si*: what follows is the diatonic alone. *inter hyperboleon tetrachordum mesenque*: note *b* *Mesonque*, "and the tetrachord meson", better, since the paramese stands next to the mese. Fifteen with the proslambanomenos: right. **⟦s6⟧ *C hypate lychanos*** (both): the lychanos hypaton, as ⟦s8⟧ and f134 have it. Its name turned about names no other string: crux only, "the hypate lychanos".
+- **⟦s12⟧–⟦s13⟧** *ut enim a mese caeteras ordinamus*: note *c* *Ordiamur*, "that we may begin the rest", which joins better with *a mese*. *species binos continet nervos*: the two **between** the ends (E F; D E; C D). Notes *d*, *e* *Non habetur*, each of *continent*: twice said. *G D*, two letters, takes a plural verb.
+- **⟦s14⟧** *Excessit*: the fourth from G D has gone past its one common string, and begins the same species again.
+- **S253 · TWO PAIRS THAT ARE NOT CONSONANCES.** **⟦s16⟧ *E ad A*** is given as the fourth diapente: 5832 to 8192, two tones and two lesser semitones, 1024 : 729. **⟦s20⟧ *E H*** is given among the diatessarons: 5832 to 4096, three tones, 729 : 512. Both printings, no note. The missing fourth species of the diapente (three tones and then the semitone) is E I, which ⟦s27⟧ has rightly. He counts strings and not steps: from the paramese down each fourth string and each fifth string is taken in turn, and across the disjunction and at the foot of the order that fails. No letter can be named instead without breaking the row, so this is his reasoning and not a misprint: **crux only**.
+- **⟦s16⟧** *semel tantum*: once in each run of three, from A, from D and from H, as the next sentences work it. **⟦s18⟧** *ut B E C F*: two pairs, B E and C F; printed so in both. *Nam*, note *f* *Non legitur*. **⟦s17⟧** *in meson hypaten*: the hypate meson, the two words turned about.
+- **S254 · ⟦s20⟧** *Nam parhypate meson et lychanos meson et trite diezeugmenon non probantur immobiles*: E, F, I. H, the paramese, is standing, and he does not say so; E H has one movable end, which is enough. *G D … ab hypate meson in mesen*: the letters run the other way from the words.
+- **⟦s21⟧** *si eamdem diatessaron paramese suscipiat ordiendam*. Note *g* *Non legitur*, of *quoque*. **⟦s24⟧** *duas tantummodo*: D H and G L, right. *haec vero est quarta*.
+- **⟦s30⟧–⟦s31⟧** *ducamus. Duarum* (both): a stop inside the sentence; one in English, the stamp kept. ***destructio***: note *i* *Distinctio*: "there will not be able to be a distinction of the two", that is, they come out the same. *destructio* construes, that the two are not done away: crux only. Note *h* *In*.
+- **S255 · ⟦s33⟧ `[cj:]` *una est A B*** (both, 600 dpi): **A H**. A diapason *ab hypate hypaton in paramese*; the paramese is H (⟦s6⟧, f134), and H A is the seventh of ⟦s16⟧; B is the string next to A. Granted. *ab hypaten hypaton ordientibus*: dative of those who begin; *in paramese, in nete*: ablatives after *in* of motion, as ⟦s21⟧.
+- **⟦s36⟧** *nullo modo immobilibus vocibus constitutae sunt*: right, both ends of N F, M E, K C and I B move. Note *j* *Non legitur*, of *immobilibus*, would leave nothing. **⟦s38⟧** *quorum omnium*: neuter or loose, for *specierum*. Note *k* *Faciet esse notiorem*, "will make better known".
+- **S256 · ⟦p5⟧⟦s2⟧ *vel diapason et diapente et diatessaron, vel bis diapason*.** A diapason, a diapente and a diatessaron together **are** a bis diapason, so the third names the second again. Note *a* *Non legitur*. ⟦s4⟧ treats of the *diapason et diatessaron*, 9216 to 3456, 8 : 3; and that is what is wanted here also. It construes: crux only. Note *b* *Diapente*, at ⟦s4⟧, is wrong: the diapason and diapente from the proslambanomenos would end at the nete diezeugmenon, 3072.
+- **S257 · ⟦s3⟧ `[cj:]` *a proslambanomenos in meson*** (both): the constitution is a diapason, 9216 to 4608, and ends at the **mese**: *mesen*, as *vel a mese rursus* shows. As at 1264C (S242). No note. The three diapasons: A′ to mese, mese to nete hyperboleon, hypate meson to nete diezeugmenon: right. *cum his quas … medias claudunt*.
+- **S258 · ⟦s6⟧–⟦s10⟧.** *secundum supradictas diapason consonantiae species efficiet modos septem*: he derives the modes from the seven species, and yet makes them by moving one whole order upward in acuteness, which leaves its species the same. Not explained away. *quam fuit prius quam toni susciperet intensionem*: the second *quam* belongs to *prius*. *in acumen intensionemque processus*. *a proslambanomene* (both).
+- **S259 · ⟦s11⟧ `[cj:]` *Quorum, non ut intelligentiam solummodo ratio comprehendatur*** (both): the accusative has nothing to govern it, *comprehendatur* being passive. So Glareanus's margin (*c*): ***Intelligentiae***, the account "of the understanding" over against the form seen by the eyes. *non … solummodo … verum … quoque*: "not only … but also".
+- **⟦p8⟧⟦s1⟧** *quae cujusque sit modi … vocabulorum signat adjectio*: the names of the modes at the head of f136. *Superior descriptio*: f136, in all its parts. ⟦s2⟧ *in speciebus diapason … reperiri*: as S258.
+- **f136, f137.** Ruling B: names in the caption, signs in the tracing. ΜΕΣΗ is set in Greek letters and stays. The letters at the edge (A, ♮, C …) are Glareanus's. *Plagis* is so spelled (pl063 once *Plagi triti*). The dorian strip has *Dorius* before *Protus*, the upper ones the other order: as printed.
+
+### Negations
+Counted by script and by eye, sentence by sentence: every *non, nec, neque, nullus, minime* has its one word in English, *nihilominus* "nonetheless", *instabiles* "unstable". *non poterit esse* "there will not be able to be". No sentence differs. The numbers of the three chunks agree with the Latin in order; the letters one for one.
+
+**For stint 12.** IV.16 begins on p. 644 under f137, and is about it: the table of the modes above gives the steps read off the figure. The hypermixolydian is named by the text for the first time there. The species of the diapason (table) are what IV.16–17 count upon; A here is the hypate hypaton, not the proslambanomenos.
