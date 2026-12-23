@@ -120,3 +120,12 @@
 3. **Speakers.** Floss prints *Magister* and *Discipulus* (Nutritor and Alumnus are not in this text at all). **Proposed: "Master" and "Disciple".** The other natural choice is "Teacher" and "Student".
 4. **The four divisions:** plain clauses ("that which creates and is not created"), as in table A. **Proposed: yes.**
 5. ***theophania*:** "theophany", already binding from E4. **Proposed: confirm.**
+
+## H. RULINGS (coordinator + Wilson, 2026-12-23): these bind; they override any PROPOSED row above
+- **Wilson:** title *Periphyseon: On the Division of Nature*; *tu* "thou"; *theophania* "theophany"; the four divisions as plain clauses; **MASTER** and **DISCIPLE**.
+- **Speakers are written out in full at every turn, both forms of the Latin mark alike:** `MASTER.` / `DISCIPLE.` (never MAST. / DISC.). The Latin keeps MAG./DISC./M./D. as printed.
+- **§ F 1, 2, 4, 5, 6, 7: as proposed.**
+- **§ F 3: *rationabilis* AND *rationalis* = "rational"; *irrationabilis* AND *irrationalis* = "irrational".** He uses them as synonyms, in one division of living things
+  (*aut rationabilia … aut irrationabilia. Ac per hoc una species vitae est rationalis, altera irrationalis*). "Reasonable" would invent a difference. A logged exception to E22.
+  *rationabiliter* "rationally"; *rationabilitas* "rationality". If a sentence sets the two against each other, log a crux.
+- All other PROPOSED rows stand for round 1; the harmoniser may move one with a reason.

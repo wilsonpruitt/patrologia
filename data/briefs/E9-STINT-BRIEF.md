@@ -1,6 +1,8 @@
 # E9 stint brief: 9177 *Periphyseon* (2026-12-23). Binds every E9 stint, with `PL122-RUN-BRIEF-2026-09-16.md`
 
-⛔ **Not usable until** Wilson has given model and go, the coordinator has settled `GLOSSARY.md` § F, and the letter sweep and layout patches for your Book are in the Latin.
+✅ **GO for Book I (Wilson 2026-12-23, Opus).** Book I is text **90011** (`src/latin/90011/`, 31 chunks). **Wherever this brief says 9177, read the Book's own idno** (90011), and
+**`STINTS-I.tsv`** for `STINTS.tsv` / `CHUNKS.tsv` (their chunk numbers are superseded). `GLOSSARY.md` § H binds. Chunk names in "Seams" below are the old ones: S01 = the start of the
+Book, S05 = its end at 0524B on n300 (Book II opens lower on that leaf: leave its notes).
 
 Work folder `translate/eriugena-e9-periphyseon/`. Read, in this order: `RUN.md` (rulings) · `SETUP.md` §§ 2–4 · your row in `STINTS.tsv` and your rows in `CHUNKS.tsv` · `PAGE-MAP.tsv` for your columns · `GLOSSARY.md` · `translation-style.md` E1–E13, E22–E24, Patterns 7, 8, 8b, 13–18 · the shipped English of 9182 (`src/english/9182/`) and one chunk of 9180 for his voice. From the second stint on: the latest `HARMONISE-*.md`.
 
@@ -10,7 +12,7 @@ Work folder `translate/eriugena-e9-periphyseon/`. Read, in this order: `RUN.md` 
   - Google Princeton `YkVOAAAAYAAJ`, `pg=PA<odd column>`, signed-src recipe in `PL122-WITNESSES.md`. Word level only. Never `q2mQHvy4_usC` (the same photographs as the archive).
   - **473, 479, 601, 613, 621, 689 (and each next column) are not in the archive scan.** Google alone: no letter-level claim, doubtful letters flagged.
   - One request at a time, a pause between, a plain browser User-Agent, nothing about the project or the person in any request.
-- **The Latin has been letter-swept.** Report what you still find; do not re-sweep.
+- **The Latin has been letter-swept (`LETTER-SWEEP-I.md`).** Report what you still find; do not re-sweep.
 - **Notes.** Expect about 170 *Variae lectiones* and perhaps one NOTA in your range (`STINTS.tsv` estimates; the plate governs). Keys restart on each page: **the highest key is your count**, a gap means you missed one. Watch starred seconds (`3*`), joined keys (`5-6`), keys lost at the clipped edge.
   - Bare readings, omissions, *Sic CDE; A …*: `vl`, Latin only, nothing in the English.
   - Notes that say something (a lacuna described, *addidi ex …*, *f. …*, a rubric or gloss of C, a transposition explained): `vl-prose`, with a translated `[nt:]`. Test: E3's GLOSSARY preamble.
