@@ -26,7 +26,7 @@ Each row still needs its own "which model, and go?".
 | C12 | Commentaria in Topica Ciceronis | 57,270 | ≈ 6.5M | ✅ GO Opus 2026-12-19; BUILT LOCALLY ≈6.4M, preflight 13/13; awaits Wilson's About read + deploy/push/ours OKs |
 | C13 | In Categorias Aristotelis | 58,284 | ≈ 6.5M | |
 | C14 | In De interpretatione, ed. maior | 108,131 | ≈ 12M | ✅ LIVE + ours 2026-12-22 (≈9.7M); text 7770; brief `data/briefs/BOETHIUS-C14-BRIEF.md`, run `translate/boethius-c14/RUN.md` |
-| D1 | De consolatione philosophiae | 26,419 (text tier) | ≈ 3.5M text tier; Interpretatio/Notae unestimated | ✅ **scope RULED (Wilson 2026-12-19): (a) text tier only**, Interpretatio as witness (LV7), Notae unrecovered and said so on the page; (b)/(c) kept for a print edition. Still owed: glossary rows *aevum*, *animus*; add 7747 to `data/pl-verse.json` |
+| D1 | De consolatione philosophiae | 26,419 (text tier) | ≈ 3.5M text tier; Interpretatio/Notae unestimated | ✅ **scope RULED (Wilson 2026-12-19): (a) text tier only**, Interpretatio as witness (LV7), Notae unrecovered and said so on the page; (b)/(c) kept for a print edition. ✅ glossary rows *aevum*, *animus* RULED 2026-12-22 (`translate/boethius-verse/GLOSSARY.md`); ✅ 7747 listed in `data/pl-verse.json`. ⬜ Needs only "which model, and go" |
 | D2 | De arithmetica | 28,432 | ≈ 3.5M | tables/figures: A8 machinery |
 | D3 | De musica | 34,158 | ≈ 4M | diagrams: A8 machinery |
 
@@ -159,7 +159,7 @@ numerals (342 in the TEI, as `<emph>`), which the VARIAE LECTIONES (cols 863–8
 **To decide:** (a) translate the text tier only, with the Interpretatio used as a witness (LV7) and the Notae left unrecovered, stated on the page;
 or (b) recover and translate the Interpretatio; or (c) recover and translate the Notae too (a plate-OCR job on ≈145 pages, of the Dorotheus kind).
 The exhaustiveness rule governs passes over a layer once it is in scope; WHICH tiers are in scope is this decision. (b) and (c) each need their own
-estimate. Two glossary rows are OPEN and must be settled first: *aevum* (against *aeternitas* in V pr. 6) and *animus* beside *mens*.
+estimate. The two glossary rows once open here (*aevum*, *animus*) were RULED 2026-12-22; *aevum* does not in fact occur in V pr. 6.
 TEI faults already seen in three metra: two full stops where the plate has commas (I m.1 line 1, I m.7 line 28), one missing pentameter indent.
 
 ## Not in this queue

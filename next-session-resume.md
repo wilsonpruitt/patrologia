@@ -1,6 +1,6 @@
 ## ▶ 2026-12-22 — C14 7770 *In De int.* ed. maior LIVE (dpl_DkJYtj5a8Y9fCTPzSrVTHk5Ee6mL), englishState ours, pushed. C14 CLOSED
 - 95 chunks, 29 Opus stints, 5 blind readers + fixer, ≈9.7M. Record: `translate/boethius-c14/RUN.md`. Tier rulings (*placitum* "pleasure", *animus* "mind", About wording) in `data/briefs/BOETHIUS-TIER-C-BRIEF.md`.
-- Next: see `translate/BOETHIUS-QUEUE.md`; each new work still needs "which model, and go".
+- Next: Tier D only. **D1 *Consolatio* (7747) is READY**: scope text-tier only, *aevum*/*animus* ruled, listed for verse mode (stint 1 confirms the lineation of 36 metra first). ⬜ Needs "which model, and go" (≈3.5M).
 
 ## ▶ 2026-12-21 — ⏸ C14 PAUSED before start (Wilson). Dark mode for migne.app LIVE (dpl_GGTBwLwuXtWAw4pHoCiEptzaMQ6C), f3660a84.
 - `prefers-color-scheme: dark` block at the END of the css template in `scripts/build-work-page.mjs` (site/styles.css is generated: sketch + that block). New role vars `--vert-texte` / `--maroquin-texte` in `sketch/styles.css`: green/red AS TEXT lighten, as BACKGROUND (spines, badges) keep their cloth. Plate figures inverted. Light mode byte-equivalent apart from the var renames. Follows the system setting; no manual toggle (that would mean a script in every builder + full rebuild).

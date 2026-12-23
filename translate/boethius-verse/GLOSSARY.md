@@ -69,7 +69,8 @@ translated, and say in the cruces how.
 | *sator* | sower | with *serere*, sow |
 | *ratio* | reason | |
 | *perpetuus* | perpetual | never "eternal" |
-| *aevum* | eternity | **OPEN**: fix against *aeternitas* in V pr. 6 |
+| *aevum* | by sense, four sites | **RULED** (Wilson 2026-12-22): I pr. 1 (588A) *aevi plena* "full of **years**"; I m. 4 (610A) *composito … aevo* "well-ordered **life**"; II m. 4 (689A) *Duces serenus aevum* "lead thy **life**"; III m. 9 (758A) *ab aevo* "from **everlasting**", with a note giving the Latin and "from eternity" as the other rendering. The word does NOT occur in V pr. 6 |
+| *aeternus; aeternitas* | eternal; eternity | kept for these words alone; V pr. 6 sets them against *perpetuus* |
 | *stabilis* | stable | I m.1 line 22, III m.9 line 3 |
 | *materia* | matter | |
 | *fluitans* | fluctuating | |
@@ -85,7 +86,7 @@ translated, and say in the cruces how.
 | *moles* | mass | |
 | *anima* | soul | so 7749 |
 | *mens* | mind | |
-| *animus* | mind | **OPEN**: collides with *mens*; 7745 has "mind". Fix before the *Consolatio* |
+| *animus* | mind | **RULED** (Wilson 2026-12-22, Boethius tier): "mind"; "spirit" only for courage or temper, or where *mens* stands beside it |
 | *vita* | life | |
 | *natura* | nature | |
 | *orbis* | circle | |

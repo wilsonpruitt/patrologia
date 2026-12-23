@@ -146,7 +146,7 @@ of the highest good.
 | # | Latin (plate) | English |
 |---|---|---|
 | 1 | O qui perpetua mundum ratione gubernas | O thou who governest the world by perpetual reason, |
-| 2 | Terrarum coelique sator, qui tempus ab aevo | Sower of the lands and of heaven, who biddest time from eternity[^16] |
+| 2 | Terrarum coelique sator, qui tempus ab aevo | Sower of the lands and of heaven, who biddest time from everlasting[^16] |
 | 3 | Ire jubes, stabilisque manens das cuncta moveri; | Go, and, abiding stable, grantest all things to be moved; |
 | 4 | Quem non externae pepulerunt fingere causae | Whom no external causes drove to fashion |
 | 5 | Materiae fluitantis opus, verum insita summi | The work of fluctuating matter, but the implanted[^17] |
@@ -174,8 +174,8 @@ of the highest good.
 | 27 | Tu requies tranquilla piis; te cernere finis, | Thou the tranquil rest of the pious; to discern thee is the end, |
 | 28 | Principium, vector, dux, semita, terminus idem. | Beginning, carrier, leader, path, limit, the same. |
 
-[^16]: *aevum* is rendered *eternity* here and is OPEN in the glossary: Book V distinguishes *aeternitas* from what is
-    merely *perpetuum*, and the word must be fixed against V pr. 6 before the *Consolatio* is translated.
+[^16]: *ab aevo*: *from everlasting* (Wilson 2026-12-22). *From eternity* is the other possible rendering; *eternity* is
+    kept for *aeternitas*, which V pr. 6 defines and sets against what is merely *perpetuum*.
 [^17]: *summi* (line 5) goes down one row, to stand with *boni*. INTERPRETATIO: *species tibi insita summi boni, expers
     invidiae.*
 [^18]: *Ducis* (line 7) comes up one row and *superno* (line 6) goes down one: the verb must stand before its phrase.
@@ -195,8 +195,7 @@ of the highest good.
     chariots.
 [^25]: *reduci … igne*: *by returning fire*. INTERPRETATIO construes it as a likeness: *instar ignis, ad locum unde
     venerat, regredientis*.
-[^26]: *animi* is *mind* here, as *menti* is in line 22: OPEN in the glossary (the earlier Boethius works render
-    *animus* "mind"). INTERPRETATIO: *defigere in te claros conspectus mentis*.
+[^26]: *animi* is *mind* here, as *menti* is in line 22 (*animus* "mind", ruled for the Boethius tier, Wilson 2026-12-22). INTERPRETATIO: *defigere in te claros conspectus mentis*.
 [^27]: *serenum* is the neuter noun, fair sky; *the serene* keeps the root of *serenis* (I m.7 line 9).
 
 ---

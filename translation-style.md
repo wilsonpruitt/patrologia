@@ -1075,7 +1075,7 @@ a word of the line.
   bold (LV10). **List a work BEFORE it is chunked for translation**: listing it afterwards is a re-chunk, a
   `mark-sentences --force`, and a renumbering of the English `⟦p⟧` ids (done for 7783, see its cruces Convention 5).
 - **Fixed vocabulary:** `translate/boethius-verse/GLOSSARY.md`. One English word per Latin word, the same each time;
-  two rows are OPEN (*aevum*, *animus*) and must be settled against the prose before the *Consolatio* is translated.
+  *aevum* and *animus* were settled by Wilson on 2026-12-22 (see their rows).
   The words for sorrow are kept apart (*moestus* sorrowful, *tristis* sad, *flebilis* tearful, *miser* wretched), and so
   are *finis* end and *terminus* limit.
 
