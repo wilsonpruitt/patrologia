@@ -1,0 +1,65 @@
+# BOETHIUS IN PRINT — design (✅ APPROVED by Wilson 2026-12-23: "The boethius plan is approved let's execute")
+
+Model on the Maximus edition (`translate/MAXIMUS-PRINT-PLAN.md` §9–10, builder
+`~/wroot-press/maximus-confessor/build/`).
+
+## 1. Size (measured from `src/english/`, all 29 works ours)
+986,954 English words; 430-odd tables and diagrams (arithmetic 125 figure rows+, music 152, geometry 138); 33 inline
+musical signs. Reader-facing notes are light: 364 `[cj:]`, 77 `[nt:]`, 30 `[sic:]`, 4 `[ed:]` (≈8K words).
+`cruces.md` files are working records and do NOT print. At Maximus density (≈385 words a page) ≈ 2,600 pages
+before figures, so ≈ 2,800 in all.
+
+## 2. Volumes (by subject; page counts are estimates)
+| Vol | Contents (text idno) | words | ≈ pp |
+|---|---|---|---|
+| I | The Consolation of Philosophy (7747); theological tractates (7780, 7786, 7791, 7785, 7779); appendix: 7783, 7749 | 89.6K | 260 |
+| II | Arithmetic (7746), Music (7748); appendix: Geometry (7764), 7745 | 128.3K | 460–500 |
+| III | On Porphyry, both (7789, 7777); On the Categories (7769) | 175.3K | 470 |
+| IV | On De interpretatione, both editions (7771, 7770) | 214.5K | 570 |
+| V | Syllogisms (7787, 7788); division (7784); topics (7781, 7778, 7790, 7792); appendix: 7782 | 209.9K | 560 |
+| VI | Aristotle in Boethius's Latin: Prior, Posterior, Topics, Refutations (7774, 7773, 7775, 7772) | 169.4K | 450 |
+
+KDP 6×9 cream limit is about 776 pages (verify), so no volume is at risk. Vol. I is the thin one and the one people buy.
+
+## 3. Attribution (⚠ SUPERSEDED by `BOETHIUS-ATTRIBUTION.md`, checked 2026-12-23; the list below is the unverified first guess)
+Migne prints under Boethius several works usually given to others: *De diffinitione* (Marius Victorinus), *De
+disciplina scholarium* (13th c.), *De unitate* (Gundissalinus), the two geometries (pseudonymous), and the Latin
+Posterior Analytics (James of Venice). Recommended: keep them, in labelled appendices, so the set is Migne's Boethius
+entire; never write "complete" on a cover (Maximus rule).
+
+## 4. Page design (inherited from Maximus unless ruled otherwise)
+6×9, cream, EB Garamond, endnotes numbered per work (per book in the long commentaries) with "Notes to pages N–M",
+Migne columns in the outer margin, English only (Latin at migne.app), no introduction or headnotes, Wilson's preface,
+print all rights reserved, FenMark cover family in a second colour.
+Aristotle's lemmata in the commentaries need their own visible style (as the site marks them).
+
+## 5. New engineering (what Maximus did not have)
+1. Figures: SVG → PDF; HTML tables (`fNN.en.html`) → print tables; the two full-page sign tables and any wide table
+   turned landscape. Gate: every figure row printed once, legible at 6×9 (minimum type 7 pt).
+2. Verse (the Consolation's 39 metra), line for line.
+3. Inline signs as images on the baseline.
+4. `[cj: / nt: / sic: / ed:]` → numbered endnotes; `[read N]` in tables and captions stays where it is.
+5. Greek glyph check.
+
+## 6. Order
+0. Attribution check + a figure census by print width (small). 1. Vol. II first as the proof of the hard machinery?
+Recommended: **Vol. I first** (cheap, sellable, settles verse and design), then II (settles figures), then III–VI in a batch.
+Rough build cost (not measured): ≈ 2–3M tokens for all six proofs, Sonnet building, Opus deciding. KDP is a separate OK
+per volume.
+
+## 7. Rulings (Wilson 2026-12-23, all as recommended)
+1. ✅ Six volumes as in §2.
+2. ✅ Doubtful and spurious works kept, in labelled appendices.
+3. ✅ Vol. VI in, last.
+4. ✅ English only.
+5. ⬜ Preface text: Wilson's, one for the series (placeholder in proofs).
+Proofs only: KDP is its own OK per volume.
+
+## 8. Run log
+- 2026-12-23: Step 0 attribution check (Sonnet, → `translate/BOETHIUS-ATTRIBUTION.md`) + Vol. I build (Sonnet, brief
+  `~/wroot-press/boethius/BUILD-BRIEF-VOL1.md`) started. Coordinator's print rulings for the *Consolation*: Delphin page and line numbers and the
+  closing Various Readings do not print; the editor's Arguments stay, small italic; verse line for line.
+- 2026-12-23: Step 0 DONE (≈0.17M). `BOETHIUS-ATTRIBUTION.md`. Changes to the plan: 7787 holds TWO genuine works (*Introductio ad syllogismos
+  categoricos* 761C ff., then *De syllogismo categorico* from ≈793C): title both in Vol. V. 7774/7775/7772 are Boethius's versions in a revised
+  printed text: say so in Vol. VI. 7773 = James of Venice. 7745/7764 "attributed, probably not his" (one source only; which is Geometry I / II
+  UNRESOLVED: settle before Vol. II). 7790/7792 doubtful, no source (before Vol. V). Vol. I: 7749 Gundissalinus, 7783 anonymous 13th c., 7779 accepted.

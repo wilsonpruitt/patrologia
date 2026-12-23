@@ -1,3 +1,5 @@
+## ▶ 2026-12-23 — TWO THINGS RUNNING: (1) Boethius in PRINT (plan approved, `translate/BOETHIUS-PRINT-PLAN.md`): Vol. I proof building in `~/wroot-press/boethius/`; attribution check done. (2) Eriugena E9 *Periphyseon* (9177) SETUP on Opus (≈1M; `translate/eriugena-e9-periphyseon/RUN.md`). ⬜ The translation run itself needs its price + "which model, and go".
+
 ## ▶ 2026-12-23 — D3 7748 *De musica* LIVE (dpl_CzmDUhzqcCgrRRxESXjNJ44SFzNR), ours, pushed (≈6.1M). The Boethius queue is COMPLETE. Record `translate/boethius-d3/RUN.md`
 
 ## ▶ 2026-12-23 — D2 7746 *De arithmetica* LIVE (dpl_5s99fmUyhjRikddq9ECBHsavhoZr), ours, pushed (≈4.15M). Next: D3 *De musica* (7748), the LAST Boethius work: brief WRITTEN (`data/briefs/BOETHIUS-D3-BRIEF.md`, ≈6M); ⬜ Wilson: rulings A, B + "which model, and go". Reuse `translate/boethius-d2/STINT.md`, `check-arith-tables.py`, `fNN.en.html`; D2's §0 "Music (D3 inherits)" is binding. Record `translate/boethius-d2/RUN.md`
