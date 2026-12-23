@@ -252,6 +252,27 @@ trite / paranete / nete diezeugmenon, trite / paranete / nete hyperboleon*, with
 | *vitator fastidii* | a shunner of weariness | 1222D | |
 | *novemcupli; latitudo; diagonii* | ninefold; breadth; diagonals | f73 | D2's pattern |
 
+### Added by stint 8 (0017–0019)
+| Latin | English | first | note |
+|---|---|---|---|
+| *in acutum, in acutam partem; ad gravem* | toward the acute, toward the acute part; toward the grave | 1233A | of a space taken from a sound on one side or the other |
+| *minor toni pars* | the lesser part of the tone | 1233D | the lesser semitone; the *apotome* is the greater |
+| *fluxus* (of a demonstration) | unsteady | 1236D | against *firmiter* "firmly"; "loose" is *laxus* |
+| *reprehensio; diffugio* | censure; shun | 1236C–D | |
+| *scindo* | cut | 1236D | as *seco* and *divido* stay "divide", "cut" (D2) |
+| *in eadem proportione minimi* | the least in the same proportion | 1236D | the smallest whole numbers of a proportion |
+| *sortior* | obtain by lot | 1237C | |
+| *arithmetici (nostri)* | our books of arithmetic | 1237C | as *in arithmeticis* (1216) |
+| *metior* with a count (*septuagies ter, 19 semis*) | measure … seventy-three times, 19 and a half times | 1238D | the multiple may go above the term or fall short of it, as in II.9. S198 |
+| *augeo; cresco, succresco; duco* | increase; grow, grow up; draw | 1238A–1242D | |
+| *antecedo; transcendo; supero; vinco* | go before; transcend; surpass; conquer | 1238D–1240A | D2; four verbs for one excess |
+| *necessarie est* | it is necessary; must necessarily | 1239A, 1242B | the note has *Necesse* each time |
+| *diminutio (differentiae)* | diminution | 1239D | |
+| *subtraho; aufero, sublatus* | subtract; take away | 1235D, 1240D | |
+| *monstro; ostendo; demonstro; comprobo* | show; show; demonstrate; prove | 1239C | |
+| *referor ad* | be referred to | 1242A | |
+| *ultimus* (of the comma) | last | 1236C, 1241C | the last thing the hearing can comprehend. Not "smallest" |
+
 ## §1. CONVENTIONS
 
 1. **Base: the 208 printing** (`raw/scans/pl063-w2/patrologiaecurs208unkngoog.pdf`; the 204 copy is the same printing), as in D2. Evidence that our TEI transcribes it: it repeats that printing's words against `pl063.pdf`
@@ -489,7 +510,7 @@ f115 (the list of the signs) is a `figure`: a transcribed table would need 30 mo
 | f84 | 1232D | figure | w2-208 p. 619 | Media toni pars. Media toni pars. ex diesi et schismate. ex diesi et schismate. diaschisma medium dieseos. diaschisma medium dieseos. schisma. diaschisma medium dieseos. diaschisma medium dieseos. hemitonium minus diesis. comma. hemitonium minus diesis. hemitonium majus apotome major toni pars. hemitonium majus apotome major toni pars. toni spacium. | set across the full width at the foot of the page; the whole tone as a bar, its parts in arcs above and below; *spatium* in pl063 |
 | f85 | 1233B | figure | w2-208 p. 620 | Diapente intensa. Tonus in acuto. Diatessaron remissa. B, D, C. | a bar with three letters, one arch over all and two inside it; the words are drawn by hand |
 | f86 | 1233C-D | figure | pl063 p. 622 | K, B, F. Tonus in gravi. Diatess. intensa. Diapente remissa. | the diagram before it turned over, for the graver part; *Tō. in gravi, Diatess. inten*; the F is broken in 208 |
-| f87 | 1234A | figure | w2-208 p. 620 | Diatess. intensa. Tonus. Tonus. Diatess. intensa. A, F, D, B, E, C. Semitonium minus. Diatess. intens. Diapente. Diapente remiss. | six letters in a bar, four arcs above and four below, drawn by hand; the word under *Semitonium* is worn in 208 and gone in pl063: *minus* is read from its sense and its strokes (?) |
+| f87 | 1234A | figure | w2-208 p. 620 | Diatess. intensa. Tonus. Tonus. Diatess. intensa. A, F, D, B, E, C. Semitonium (?). Diatess. intens. Diapente. Diapente remiss. | six letters in a bar, four arcs above and four below, drawn by hand; the word under *Semitonium* is worn in 208 and gone in pl063: it cannot be read (*minus* would suit the sense) |
 | f88 | 1234B | figure | w2-208 p. 620 | semiton. duo toni intensi. K, A, G. diatessaron intensa. | a bar with three letters, two arcs above and one below; the text has the diatessaron slackened from G to K, and both printings *intensa* |
 | f89 | 1234C | figure | w2-208 p. 620 | Diatessaron. Semiton. minus. Apotome. A, B, C, E, D. Tonus. Tonus. Tonus. | five letters in a bar, three arcs above and three below, drawn by hand |
 | f90 | 1234D | figure | w2-208 p. 620 | Tres toni intensi. Apoto. acu. A, C, B. Diatess. remissa. | three letters in a bar, two arcs above and one below, drawn by hand |
@@ -1133,3 +1154,80 @@ In 1a's and 1b's patches already: 1220B *nun cupatur*, 1220C *quarto*, *dicitur.
 Counted sentence by sentence by a script and by eye in the three chunks: one for one, but for *Ne longius progrediamur* ("that we may not", 0016 ⟦p2⟧⟦s9⟧) and *nihil … nisi* ("nothing … but", 0016 ⟦p17⟧⟦s2⟧). *quin* is "that". "Unity", "unequal", "unsuperparticular" are not counted. None dropped, none added. Every numeral agrees sentence by sentence.
 
 **For stint 8.** Page 619 is finished. III.9 begins at the head of p. 620. The *diesis* stays the lesser semitone (S156, S182).
+
+## Stint 8 (chunks 0017–0019, III.9–III.15, 1233A–1243C)
+
+Pages 620 to 625 (the last to the end of III.15 and f102) collated on the 208 copy word by word and number by number, and read through in pl063 (pp. 622–627), every number and letter in both. **No patch (next is still P124).** The 27 notes (*a–d* of p. 620, *a–d* of p. 621,
+*a–l* of p. 622, *a–c* of p. 623, *a–d* of p. 624) are all in place, with the four keyed inside f97–f100. At 1238B a speck stands over the comma of *minoris,* in 208 and makes it look like a semicolon; pl063 has a comma, and our TEI is right.
+**Eight `[cj:]`,** each in both printings. Granted before: 1236A *I D* (S189), 1240D *249½* (S199), 1243B *F* (S206). New: 1234A *semitonii* (S185), 1235B *C A* (S187), 1238A *Quid* (S194), 1238D *C numerum A* (S196), 1241B *C numerum* (S201).
+
+**Printing variants (pl063 only; the base stands).** 1233A *Ad hoc remitto* · 1233D *iterum ad E* · 1234A *duos tonos … ad C*, *vero ad G remitto* · 1234D *intende* · 1235A *remitto ad D* · 1235B *ad D vero* · 1235D *censeatur, unum dabimus* (one sentence, rightly), *substractis* · **1236A *remitto diatessaron A K*** (H K), *dua semitonia*,
+*gravem partem; totumque M N* (rightly) · 1236B *nequeunt, sed* (rightly) · 1236C *silligatim* · 1236D–1237C *Archytae, Archytas* · 1238A *Aufero igitur numerum* (no B), *Quodcirca* · **1240A *minorem vero quam 74 ad 75*** · **1240C *scilicet et 1/2*** (no *duo*) · **1240D *249*** (no half) · **1241C *20 ad 16*** · 1242A *ab B quidem* · head XV *minoem*. Figures: f98 *Septuages* for *Septuag. 4* ·
+f100 *280* · f101 *524283* · f102 *135765*, *B* for E, *minus* lost.
+
+**THE CONSTRUCTIONS OF III.9–10.** T = tone, s = lesser semitone, so diatessaron = 2T + s, diapente = 3T + s, *apotome* = T − s, comma = T − 2s. Every place is counted from the starting letter, + toward the acute (*intendo*), − toward the grave (*remitto*).
+| place, figure | steps | places | result stated | verdict |
+|---|---|---|---|---|
+| 1233A, f85 | B +diapente C, −diatessaron D | C 3T+s, D T | D B tone, acute | right |
+| 1233C, f86 | B +diatessaron F, −diapente K | F 2T+s, K −T | K B tone, grave | right |
+| 1233D, f87 | A +diat. B, +diat. C, −diap. D, +diat. E, −diap. F | B 2T+s, C 4T+2s, D T+s, E 3T+2s, F s | B D, D F tones; F A lesser part of the tone | right |
+| 1234A, f88 | A +2T G, −diat. K | G 2T, K −s | K A lesser part "of the semitone" | the space right, the name wrong: S185 |
+| 1234B, f89 | A B, B C, C D tones; A E diatessaron | C 2T, E 2T+s, D 3T | E C semitone, E D *apotome* | right |
+| 1234C, f90 | A +3T B, −diat. C | B 3T, C T−s | C A *apotome* | right |
+| 1234D, f91 | A +s D, −T E | D s, E s−T | E A *apotome* | right; f91 has B for E |
+| 1235A, f92 | A +*apotome* B, −s C | B T−s, C T−2s | C A comma | right |
+| 1235B, f93 | A +s D, −*apotome* E | D s, E 2s−T | "C A" comma | **E A**: S187; f93 has B |
+| 1235D–1236A, f94 | A B diat.; B C +diat., C D −diap.; D E +diat., E F −diap.; A G −diat., G H +diap.; H K −diat., K L +diap.; F M +diat.; L N −diat. | G −2T−s, K −T−s, N −s, A 0, F s, H T, D T+s, L 2T, B 2T+s, M 2T+2s, E 3T+2s, C 4T+2s | B D, D F, A H, H L tones; A F, L B, B M, N A semitones; F H, "I D" *apotome* | all right but **L D**: S189 |
+| 1236A–B | M N | 2T+3s = 5s + 2 *apotomae* | lesser than the diapente (3T+s) by T−2s | right |
+
+The order of the letters in the bar of f94 is the order of these places. One label in it is false: S190.
+
+**The numbers, all worked.** *III.12.* 531441 − 524288 = 7153. × 73 = 522169 (under B by 2119), × 74 = 529322 (over B by 5034, under A = 531441 by 2119), × 75 = 536475 (over A by 5034). *III.13.* 256 − 243 = 13. × 19½ = 253½ and × 18½ = **240½** (each 2½ under); × 20 = 260 and × 19 = 247 (each 4 over). *III.14.* 262144 × (9/8)⁵ = 472392; its two
+tones off, 373248; + diatessaron 497664; + diatessaron 663552; two tones off, 524288. 243 × 1944 = 472392, 256 × 1944 = 497664. 524288 − 497664 = 26624, between 21459 (3 × 7153) and 28612 (4 ×). *III.15.* 531441 − 497664 = 33777, between 28612 and 35765 (5 ×).
+
+**GREATER AND LESSER, the argument of III.12–13:** 75 to 74 < the comma < 74 to 73; 20 to 19 < the lesser semitone < 19½ to 18½. Added to both terms, one number lessens the proportion (E 5034, F 4); taken from both, it makes it greater (G 2119, F 2½). Every *major, minor, addito, sublato, adjecto, subtracto* is right in both printings and in the English.
+
+**The figures f85–f102,** each trace beside both plates: placed at their words, no `en.html` among them. The numbers the text states are the numbers in them, but for the misprints §3 marks. Faults inside them: S185 (f88), S187 (f91, f93), S190 (f94), S191 (f87), S197, S200 (f97–f100). None is of our making.
+
+### Chunk 0017
+- **S184 · ⟦p2⟧⟦s2⟧–⟦s4⟧** *imperata … spatia* "the spaces commanded", set as a task. *fiat … accipiuntur*: a subjunctive and an indicative; note *b* *Accipiantur* evens them. *ratio ipsa*: "the reason itself". **⟦s6⟧** *distet ad eum*: *sonum*. **⟦p4⟧⟦s2⟧** *ad D B … ad acutam*: *ad* in two senses, "at" and "toward".
+- **S185 · ⟦p8⟧⟦s1⟧ `[cj:]` *K A minor semitonii pars*** (both): K is one lesser semitone below A, so K A is the lesser part of the *tone*, as ⟦p6⟧⟦s2⟧ defines it (*Minor vero toni pars est spatium quo duos tonos diatessaron consonantia transcendit*) and ⟦s4⟧ says of the other side. As printed it would be some part of a semitone. An interval the text disproves (ruling on 1185D).
+  Stint 1b had put it down as a crux: **a ruling is asked.** f88 *semiton.* is right. **f88 *diatessaron intensa*** (both): it is slackened from G to K; as printed, crux only.
+- **S186 · ⟦p10⟧, ⟦p12⟧** *apotome fit reliqua*; *C A apotome reliqua*: here C, not B, is the end of the *apotome*. ⟦s2⟧ note *d* *Qui* for *quod*: no change. **⟦p14⟧** *ad gravem sonum*: "toward the grave sound", for *partem*.
+- **S187 · ⟦p18⟧⟦s1⟧ `[cj:]` *Erit igitur comma C A*** (both): this construction has A, D, E and no C; the words are carried over from ⟦p16⟧. The *apotome* D E passes the semitone A D by the comma **E A**. f91 and f93 have B at that place, for E. **⟦p16⟧⟦s1⟧** *fit sonus A* (both): *sit* wanted, as everywhere else; "there comes about". *hoc modo intendo: ab A sono*: the colon stands after the verb, both; the English puts it before "from".
+- **S188 · ⟦p21⟧⟦s2⟧–⟦s3⟧ *censeatur. Unum dabimus*** (208): a stop inside the sentence (*Ut … censeatur, unum dabimus*, pl063); one in English. **⟦s4⟧** *circa A B consonam*: *consonam* goes with A B, the diatessaron, not with *semitonium*; note *b* *Consonantiam*. **⟦s6⟧** *C B spatium ab C D spatio B D spatio transcenditur*: the two ablatives are agent and measure, "by … by". Right.
+- **S189 · ⟦s12⟧ `[cj:]` *Erit igitur I D apotome*** (both): there is no I. L B is a semitone and B D a tone, so **L D** is the *apotome* (T+s to 2T); f94 has *Apo* over D L. Granted. **⟦s13⟧** *partem totumque; M N* (208): the semicolon is one word late; pl063 *partem; totumque M N*. **⟦s14⟧** *apotome geminata ex duobus igitur tonis*: a stop is wanted after *geminata*. *nequeunt. Sed*: a stop inside the sentence; one in English.
+- **S190 · f94 *Coma*** (both printings), over M E: M E is a **tone** (F to E is a diapente, F to M a diatessaron), not a comma. The comma of ⟦s14⟧ is what M N wants to fill a diapente, and no letter marks its end. As printed, crux only. The other twenty-one labels were worked and are right.
+- **S191 · f87**, the word under *Semitonium*: the strokes in 208 do not plainly give *minus* (they look like *…culo*); the sense wants it. §3 marks it (?), the caption does not. Left; **reported**.
+- **S192 · ⟦p23⟧⟦s2⟧–⟦s3⟧** *quantis … videantur. Ipse quoque tonus quantis*: a second question hanging on *dicendum est*; one in English. *ultimum* "the last thing". Note *d* *Conjungatur* mends the mood.
+- **S193 · III.11, ARCHYTAS.** A B is any superparticular (6 to 4), C E its least numbers, **C the lesser (2), E the greater (3)**, D their difference. The bar of f95 runs A C D E B. *parte una sua ejusque*: by a part of itself and of the other, D being one part of each. The proof: if D were a number, it would measure E, and then C, and C and E would not be first toward each other; so D is unity, and between two numbers
+  a unity apart no number falls. **⟦s6⟧–⟦s7⟧ *metietur D numerus E numerum. Quocirca et E numerum metietur*** (both): the same thing twice; C, or nothing, is wanted, since ⟦s8⟧ draws C from it. It construes: crux only. **⟦s9⟧** least numbers *are* first toward each other, but not always a unity apart (5 to 3): true of the superparticular, of which he speaks.
+  **POLARITY** *non potest*; *non erit numerus, sed unitas*; *nullus incidet*; *nec inter eos*. All carried. Notes *a, d, e* leave a word out: no.
+- **⟦p27⟧, BOETHIUS'S CENSURE.** *Quasi vero non etiam …*: irony, "as if … did not". ⟦s2⟧–⟦s3⟧ are cut by a stop, both; one in English. The least numbers of a double also differ by unity (2 to 1); a middle term is found in other multiples, as 2 between 4 and 1. **⟦s5⟧–⟦s6⟧ *id ita evenire … in sola superparticulari proportione. Non autem universaliter est dicendum***: the reason (a difference of unity) serves in the superparticular only.
+  The firm proof promised in ⟦p25⟧⟦s2⟧ is IV.2.
+
+### Chunk 0018
+- **THE LETTERS CHANGE.** First proof (⟦p2⟧, f96): A 262144, B 524288, C 531441, D 7153, E × 73, F × 74. Second (⟦p4⟧, f97): **A 531441**, B 524288, C 7153, D × 75, E 5034, F × 74. Third (⟦p6⟧, f98): A, B, C as the second, F × 74, G 2119, K × 73. Head *et quoniam in ea quae major sit*: "and that".
+- **S194 · ⟦p2⟧⟦s6⟧ `[cj:]` *Quid numerus minor D est quam*** (both): a question that is not one, with *major vero est* hanging on it. *Qui numerus*: "which number D". So Glareanus's margin (note *f*). *relinquit … collocatus*: *relinquitur* wanted. 524288 / 73 = 7182, / 74 = 7085: D stands between. Note *g* leaves out *est*, *i* *Enim* for *eum*: no.
+- **S195 · ⟦s11⟧** *B numerum … ejus quod est B eumdem B superat*: B three times, the object taken up again by *eumdem*; "against the number B, surpasses the same B". Note *j* *Minorem*: no. **⟦s13⟧** *septuagesima quarta est minoris*: of the lesser term. The smaller the number of parts, the greater the part.
+- **S196 · ⟦p4⟧⟦s2⟧** *si cui proportioni propria differentia aequaliter augeatur*: loose for *addatur*; "added in increase". *quadam proportione distabant*. *majorem numerum eo qui est A*: a number greater than A, that is D; note *k* leaves *eo* out. **⟦s3⟧ `[cj:]` *Si igitur C numerum A septuagies quinquies multiplices, fiet mihi D*** (both): two objects and no link. The number made is 75 times C (536475) and not
+  75 times A; the A is carried over from *eo qui est A septuagies quinquies* above it. *C numerum*. **⟦s5⟧** *metiatur … multipliceturque*: note *l* *Multiplicetque*. **⟦s10⟧** *A atque B numerus … effecti sunt*: a singular with two letters; "the number A and B … have been". *necessarie*: note *a*. **⟦s11⟧** *Ac*: note *b* *Al.* in both, perhaps for *At*, which the argument wants.
+- **S197 · f97, f98.** The daggered note *Minor proportio 74 ad 73* and the starred *Major 75 ad 74* give each drawing the other bound of the comma. f97: *531226* and *52972*, and 5034 cut in two halves. f98: C for G at the left, E for K, *74 ad 74*. f98's top band breaks off at *quam 74* (*ad 73*). As printed, marked by §3.
+- **S198 · ⟦p6⟧⟦s2⟧–⟦s3⟧** *secundo volumine*: II.9 (1203B–1204C), where the difference *metitur* its numbers with something left or passed over; hence *metior* here of a multiple that does not reach the term, or goes above it. *majorem … his numeris qui erant*: ablative of comparison. ⟦s6⟧ *in superioribus … in hac*: plural, then singular. **⟦s8⟧** *iidem A atque B. Qui sunt*: a stop inside the sentence, both; one in English. *C numeri* genitive: "the difference of the
+  number C", for "the number C, the difference". *sit mihi*: *fit*. **⟦s12⟧–⟦s15⟧:** right; pl063's *74 ad 75* is its slip.
+
+### Chunk 0019
+- **S199 · ⟦p2⟧⟦s4⟧ `[cj:]` *fient 249½ quod sit E*** (208; pl063 *249*): 13 × 18½ is **240½**, and the next words say that E is less than B, 243, by two and a half; 249½ would be more than B. f99 has 240½. Granted. ⟦s1⟧–⟦s2⟧ *reperiemus. Quae constat*: kept as two. *Dico quoniam*: "that". *19 semis*, *octies decies semis*.
+- **S200 · f99, f100.** † *Major alias*, † *Minor alias*: another reading, or the other way of saying it: against the lower bar, 19½ to 18½ is greater than the semitone, and 20 to 19 lesser. "Greater, otherwise", "Lesser, otherwise". f99 *AB minor*: the proportion of A to B. The ends of the two side bands (*semis*) are read from the sense.
+- **S201 · ⟦p4⟧⟦s5⟧ `[cj:]` *Sed D atque E vigies atque decies novies multiplicatus, C numerum efficit*** (both): *multiplicatus* and *efficit* are singular and have no subject, and the sense is turned about: 13 is not made from 260 and 247, they are made from it. *C numerus*: D and E are the objects. The marker's gloss gives the whole clause.
+- **S202 · ⟦s1⟧** *Videtur tamen*: "Yet … appears", not doubt; ⟦s7⟧ has *Demonstratum est*. *major ab ea*: *ab* of comparison, as ⟦p7⟧⟦s24⟧ *major ab L*, ⟦p10⟧⟦s6⟧ *ab eo quod est E majus*. ⟦s3⟧ *eumdem quaternario*: A. **⟦s8⟧** *commati … quod est ultimum, auditui subjacens*: the relative goes with the comma.
+- **S203 · ⟦p7⟧⟦s7⟧ *ad id quo est F*** (both): *quod*; the sense, no marker (E12). ⟦s4⟧ *ad B … intendantur* begins from A. ⟦s6⟧ *id autem sit K*. **⟦s8⟧** two tones E B, diatessaron E F: B F is the semitone. **⟦s11⟧** *Quos necessarie est … continere*, **⟦s14⟧** *Quod P necessarie est, ut*: notes *c, d*. "[these]" supplied: it is 256 and 243 that have grown.
+- **S204 · ⟦s14⟧–⟦s20⟧, P AND C.** One number, 524288, reached by two roads: C as the double of A, P by five tones and two lesser semitones. It bears out the sum of III.7 (1231D–1232A: diapason = 5T + 2s). ⟦s16⟧ *superatur* (passive): six tones are the greater. Both letters stand in one cell of f101. ⟦s22⟧ M is the difference of the semitone F C, not of B F (25272), whose number is smaller though the interval is the same.
+- **S205 · ⟦s23⟧–⟦s25⟧ DIFFERENCES FOR INTERVALS.** He multiplies differences (7153 by 3 and 4) and compares them with the difference of the semitone at the same height in the row, as Philolaus did (S180). It is rough, but the bounds are true: the lesser semitone is between three and four commas, the *apotome* between four and five, the tone between eight and nine. *tertio* "three times" (D2). *hoc N*, *hic L*.
+- **S206 · ⟦p10⟧⟦s7⟧ `[cj:]` *F autem apotomes differentia est*** (both): F is the comma, 7153, and E the *apotome*, 33777, by his own words in ⟦s5⟧; and the sentence needs the thing that G passes and K does not reach. Granted. ⟦s1⟧ *quot commatum sit*: "of how many commas is". ⟦s4⟧ *apotome proportio*: apposition.
+- **S207 · ⟦s8⟧–⟦s10⟧ THE SUM DOES NOT GIVE EIGHT** (both, and the head). More than three and more than four make more than **seven**, not more than eight; less than four and less than five do make less than nine. What he states is true, and III.16 (1244A–B) proves it directly from the numbers of the tone (57224 < 59049 < 64377). The text's *8 commatibus* stands: crux only. *quam sunt octo commata*. ⟦s9⟧ *junctum … erit omne majus*: "the whole".
+
+### Negations
+Few in this range: every *non, nec, nisi, nullus, nequeunt, frustra, diffugiendum* of 0017 one for one (eleven sentences and the head of XI); *non potest*, *non posse* are "cannot". 0018 and 0019 print none, and the English has none. *Greater* and *lesser* counted sentence by sentence against *major, minor*: they agree. Every numeral and every letter agrees sentence by sentence.
+
+**For stint 9.** III.16 begins at the head of col. 1244, p. 625, whose left column, f101 and f102 are finished. In III.16 the letters change again. The definitions of S182 and the bounds of S205 are taken up there (S207). A band *Coma* in a diagram is "Comma"; *(Ad calcem paginae:)* is "(At the foot of the page:)".

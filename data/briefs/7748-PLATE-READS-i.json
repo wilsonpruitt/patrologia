@@ -1,0 +1,77 @@
+{
+ "_note": "Stint-scoped plate-read record, D3 stint 8 for 7748, 2026-12-23. MERGE INTO data/plate-reads.json under works.7748, after 7748-PLATE-READS-h.json. Running text collated word by word and number by number with the base.",
+ "7748": {
+  "series": "pl",
+  "volume": 63,
+  "scan": "raw/scans/pl063-w2/patrologiaecurs208unkngoog.pdf; PDF page = (column + 7)/2",
+  "second_witness": "raw/scans/pl063/pl063.pdf: (column + 11)/2",
+  "reads": [
+   {
+    "page": "p620",
+    "from": "1233A",
+    "to": "1234D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1233 / 1234",
+    "second_witness_page": "p622",
+    "found": "running text collated with the 208 copy and read through in pl063; TEI = base; notes a-d and keys read; f85-f90 checked, every construction worked; semitonii pars and f88 intensa in both; pl063: Ad hoc, ad E, ad C, ad G, intende"
+   },
+   {
+    "page": "p621",
+    "from": "1235A",
+    "to": "1236D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1235 / 1236",
+    "second_witness_page": "p623",
+    "found": "running text collated with the 208 copy and read through in pl063; TEI = base; notes a-d and keys read; f91-f94 checked, every construction worked; comma C A, I D apotome, B for E in f91 and f93, Coma over M E in f94 in both; pl063: A K, dua, silligatim, Archytae"
+   },
+   {
+    "page": "p622",
+    "from": "1237A",
+    "to": "1238D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1237 / 1238",
+    "second_witness_page": "p624",
+    "found": "running text collated with the 208 copy and read through in pl063; TEI = base; notes a-l and keys read; f95, f96 checked; 7153 by 73, 74, 75 worked; Quid numerus and C numerum A in both; a speck over the comma of minoris, 1238B; pl063: B lost 1238A, Quodcirca"
+   },
+   {
+    "page": "p623",
+    "from": "1239A",
+    "to": "1240D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1239 / 1240",
+    "second_witness_page": "p625",
+    "found": "running text collated with the 208 copy and read through in pl063; TEI = base; notes a-c and keys read (c printed a at the foot), the daggered and starred notes read; f97, f98 checked; 249 1/2 in the base, 249 in pl063; pl063: 74 ad 75, duo lost"
+   },
+   {
+    "page": "p624",
+    "from": "1241A",
+    "to": "1242D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1241 / 1242",
+    "second_witness_page": "p626",
+    "found": "running text collated with the 208 copy and read through in pl063; TEI = base; notes a-d and keys and two daggered notes read; f99, f100 checked; 13 by 19, 20, 19 1/2, 18 1/2 and all six-figure numbers worked; C numerum efficit and ad id quo est F in both; pl063: 20 ad 16, ab B, f100 280"
+   },
+   {
+    "page": "p625",
+    "from": "1243",
+    "to": "1243C",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1243 / 1244",
+    "second_witness_page": "p627",
+    "found": "running text collated with the 208 copy and read through in pl063; col. 1243 only (III.15); TEI = base; f101, f102 checked, every number worked; F autem apotomes in both; pl063: minoem, f101 524283, f102 135765. Col. 1244 belongs to stint 9"
+   }
+  ]
+ }
+}
