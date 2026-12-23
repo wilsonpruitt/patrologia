@@ -1,0 +1,77 @@
+{
+ "_note": "Stint-scoped plate-read record, D3 stint 12 for 7748, 2026-12-23. MERGE INTO data/plate-reads.json under works.7748, after 7748-PLATE-READS-l.json. Running text collated word by word and number by number with the base.",
+ "7748": {
+  "series": "pl",
+  "volume": 63,
+  "scan": "raw/scans/pl063-w2/patrologiaecurs208unkngoog.pdf; PDF page = (column + 7)/2",
+  "second_witness": "raw/scans/pl063/pl063.pdf: (column + 11)/2",
+  "reads": [
+   {
+    "page": "p644",
+    "from": "1281A",
+    "to": "1282D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1231 (misprint for 1281) / 1282",
+    "second_witness_page": "p646",
+    "found": "running text collated with the 208 copy and read through in pl063; TEI = base but for the patches; IV.16 from its head (f137 above it is stint 11's, read again here for the signs of each mese); notes a, b; pl063: nihi, dorian mese K for Pi, hypodorian mese a reversed omega; no key or note missing"
+   },
+   {
+    "page": "p645",
+    "from": "1283A",
+    "to": "1284D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1283 / 1284",
+    "second_witness_page": "p647",
+    "found": "running text collated with the 208 copy and read through in pl063; TEI = base but for the patches; IV.16 end, IV.17; notes a-o; f138, f139; gravioris, r (italic), mesen twice, meson in both (600 dpi); P126, P127 commas after H and Gamma; pl063: lichanos, hypophrygia, eadam, quovis without in, lichanos mese, mesem"
+   },
+   {
+    "page": "p646",
+    "from": "1285A",
+    "to": "1286D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1285 / 1286",
+    "second_witness_page": "p648",
+    "found": "running text collated with the 208 copy and read through in pl063; TEI = base but for the patches; IV.18, Book V prologue, V.1; notes a-n; f140, f141; C K in both (600 dpi), unoque in both; pl063: ab E ad without F, ita for itaque, cithara, quoniam usque in the head, ipsas quidem"
+   },
+   {
+    "page": "p647",
+    "from": "1287A",
+    "to": "1288D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1287 / 1288",
+    "second_witness_page": "p649",
+    "found": "running text collated with the 208 copy and read through in pl063; TEI = base but for the patches; V.1 end, V.2, V.3, V.4; notes a-n, f a sentence; ne, asciculum, sid, minimae in both (600 dpi for the first two and the last); pl063: unum quidem, acumem, no key g at the foot"
+   },
+   {
+    "page": "p648",
+    "from": "1289A",
+    "to": "1290D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1289 / 1270 (misprint for 1290)",
+    "second_witness_page": "p650",
+    "found": "running text collated with the 208 copy and read through in pl063; TEI = base but for the patches; V.4 end, V.5-V.8; notes a-i; Greek at 600 dpi in both; insuper particulari, propositionum, meses quidem hypaton in both; 8 4 3 right; pl063: semicolon after jungunt, triplicis hanc, superpatientibus, Quamcumque igttur, jungitur tamquam, deatessaron, ad hypate meson"
+   },
+   {
+    "page": "p649",
+    "from": "1291A",
+    "to": "1292A",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1291 / 1292",
+    "second_witness_page": "p651",
+    "found": "running text collated with the 208 copy and read through in pl063; TEI = base but for the patches; V.9 to the head of V.10; notes a, b; f142, f143, f144; ad ita minime in both; pl063: Lichanos meson and Paranete dizeugmenon in f142; c-f are stint 13's"
+   }
+  ]
+ }
+}

@@ -334,6 +334,33 @@ The orchestrator's wording for IV.3 replaces three words of §0's rows for it: *
 | *adjungo; copulo; jungo; adjicio; aggrego* | join on; couple; join; add; add together | 1265A–1268A | five verbs for one sum |
 | *plagis; protus, deuterus, tritus, tetrardus* (f137) | plagis; protus, deuterus, tritus, tetrardus | 1281 | church words of the figure, not in Boethius: kept |
 
+### Added by stint 12 (0029–0031)
+| Latin | English | first | note |
+|---|---|---|---|
+| *intercapedo (notularum)* | gap | 1282A | the blank column of the stair |
+| *pagina* | column; **page** at 1283C alone | 1283A, C | §0's row. S261 |
+| *disto; differo; disgrego; disjungo* | be distant; differ; scatter apart; disjoin | 1283A–1284B | *disteterit* (perfect) "has been distant" (1283C, 1289C) |
+| *designo; pernoto; annecto* | designate; mark out; annex | 1283A–D, 1281A | |
+| *proslambanomeni; netae* | the proslambanomenoi; the netai | 1283C–D | §0's plural |
+| *harmonica; harmonica facultas, ars, vis* | **harmonics**; the harmonic faculty, art, force | 1285D–1289B | *harmonicus* "harmonicist" (1288B) |
+| *advertit; invenit; accipit; concipit; dijudicat; persequitur* | takes notice of; **finds; receives**; conceives; judges; follows out | 1286C | what sense and reason each do (table in the stint's section). *persecutio* "following-out" (1287C) |
+| *integritas; integre; integrum; veritas; verisimilitudo* | integrity; wholly; whole; truth; likeness of truth | 1286C–1287D | §0. S265 |
+| *confusus; proximus (veritati)* | confused; **nearest** (to the truth) | 1286C | |
+| *inventio; conceptio* | discovery; conception | 1287B | |
+| *aestimo; aestimator; arbitror; puto* | appraise; appraiser; **think; suppose** | 1286D–1289C | |
+| *pecco; error, erro* | do amiss; error, err | 1286D–1287A | |
+| *duplus … octuplus (linea)* | double … octuple | 1287B–C | nouns of a line. D2 "tenfold" for *decuplus* |
+| *recido; reseco; seco* | cut back; cut off; cut | 1287B–C | |
+| *modus mensuraque* | manner and measure | 1287D | *modus* alone "measure" (1288A *rationis adhibito modo*) |
+| *credo* | trust | 1285D, 1288A–B | |
+| *intentio (harmonicae); intendo* | intention; intend | 1288A–B | §0: of purpose. *intensio* (1288C) "stretching" |
+| *reprehendo* | censure | 1288B, 1290A | as *reprehensio* |
+| *comes; secundarius; consensus; consentio* | companion; secondary; consent (both) | 1288A, 1290B | |
+| *vastus; subtilis; crassus* | vast; fine; thick | 1288C | with §0's *spissus, rarus* |
+| *ruber; pallidus* | red; pale | 1289A | |
+| *persono* | sound out | 1289B | |
+| *effingo; immuto; conservo; servo* | fashion; change; preserve; keep | 1291C–D | |
+
 ## §1. CONVENTIONS
 
 1. **Base: the 208 printing** (`raw/scans/pl063-w2/patrologiaecurs208unkngoog.pdf`; the 204 copy is the same printing), as in D2. Evidence that our TEI transcribes it: it repeats that printing's words against `pl063.pdf`
@@ -467,6 +494,10 @@ The orchestrator's wording for IV.3 replaces three words of §0's rows for it: *
 **Pending, not applied (stint 11):**
 - P124. 1269A: digitization: our TEI has *fient 384; hanc adjicio*; both printings set a colon, *384 : hanc* (208 p. 638, pl063.pdf p. 640; 600 dpi). No effect on the English.
 - P125. 1274B: digitization: our TEI has a stop after *esse dissimilis*; 208 has a colon, *dissimilis : Non in totum* (pl063 a stop) (208 p. 640, pl063.pdf p. 642; 600 dpi). No effect on the English.
+
+**Pending, not applied (stint 12):**
+- P126. 1284B: digitization: our TEI lacks the comma after the sign in *id est Η, semitonio distat*; both printings have it (208 p. 645, pl063.pdf p. 647). The English needs none.
+- P127. 1284B: digitization: likewise *id est Γ, toni differentiam facit*; both printings have the comma (208 p. 645, pl063.pdf p. 647). The English has it.
 
 **Paragraph splits (Split 1–51; stint 1b goes on from Split 52), each between the words that introduce the figure and the words after it:** 1 1182C f11 · 2 1183C f12 · 3 1184B f13 · 4 1184C f14 · 5 1186B f16 · 6 1186C f17 · 7 1187A f18 · 8 1191B f24 (with the mark 1191C) · 9 1197C f26 (with the mark 1197D) · 10 1198A f27 · 11 1198B f28 (with the mark 1198C) · 12 1199A f29 · 13 1199B f30 · 14 1199C f31 · 15 1200B f32 · 16 1200C f33 · 17 1200D f34 · 18 1201B f35 · 19 1201C f36 · 20 1202A f37 · 21 1202C f38 · 22 1202D f39 · 23 1203A f40 · 24 1203A f41 · 25 1203D f42 · 26 1204A f43 · 27 1206A f44 · 28 1207A f45 · 29 1207A f46 · 30 1207B f47 · 31 1207C f48 · 32 1207C f49 · 33 1207D f50 · 34 1208B f51 · 35 1208C f52 · 36 1208C f53 · 37 1208D f54 · 38 1209C f55 · 39 1212A f57 · 40 1212D f58 · 41 1217B f61 · 42 1218C f63 · 43 1219A f64 · 44 1219C f65 · 45 1220A f66 · 46 1220D f67 · 47 1221B f68 · 48 1221C f69 · 49 1222A f70 · 50 1222A f71 · 51 1222D f72.
 **Stint 1b (Split 52–81):** 52 1225A f74 · 53 1227D f78 · 54 1228C f80 · 55 1233B f85 · 56 1233C f86 · 57 1234A f88 · 58 1234B f89 · 59 1234C f90 · 60 1235A f91 · 61 1235A f92 · 62 1236B f94 · 63 1237B f95 · 64 1238B f96 · 65 1239B f97 · 66 1240D f99 · 67 1244B f103 · 68 1245A f104 · 69 1246A f105 · 70 1246D f106 · 71 1247B f107 · 72 1248A f108 · 73 1248C f109 · 74 1249A f110 · 75 1249B f111 · 76 1249D f112 · 77 1250B f113 · 78 1254D f116 · 79 1257C f120 · 80 1261B f125 · 81 1283B f138. The other figures of 1223–1300 fall at the end of a paragraph of the TEI.
@@ -1608,3 +1639,108 @@ The first and the last stand a diapason apart. The hypermixolydian is not among 
 Counted by script and by eye, sentence by sentence: every *non, nec, neque, nullus, minime* has its one word in English, *nihilominus* "nonetheless", *instabiles* "unstable". *non poterit esse* "there will not be able to be". No sentence differs. The numbers of the three chunks agree with the Latin in order; the letters one for one.
 
 **For stint 12.** IV.16 begins on p. 644 under f137, and is about it: the table of the modes above gives the steps read off the figure. The hypermixolydian is named by the text for the first time there. The species of the diapason (table) are what IV.16–17 count upon; A here is the hypate hypaton, not the proslambanomenos.
+
+## Stint 12 (chunks 0029–0031, IV.16–IV.18, the end of Book IV, and V.1–V.9, 1281A–1292A)
+
+Pages 644 (from CAPUT XVI) to 649 (to the head of V.10) collated on the 208 copy word by word and number by number, and read through in pl063 (pp. 646–651), every number and letter in both; the granted misprints, the Greek and the doubtful points at 600 dpi. A machine comparison of both printings with our Latin found nothing more. **Two pending patches of punctuation, P126 and P127** (next is P128). The 56 notes (*a, b* of p. 644, *a–o* of p. 645, *a–n* of p. 646, *a–n* of p. 647, *a–i* of p. 648, *a, b* of p. 649) are all in place and right; one is a sentence, 1287D *f*, carried as `[nt:]`.
+**Twelve `[cj:]` and one `[sic:]`,** each in both printings. Granted before: 1283D *gravioris* (S261), 1284C *r* (S263), 1285B *C K* (S264; it falls in IV.18, not IV.17: the *C K* of IV.17 is right), 1289C *insuper particulari* (S272). New: 1284A and 1284B *mesen*, 1284C *meson* (S262), under the ruling on string names; 1290C *meses quidem hypaton* (S274), under the same; 1285D *unoque* (S265) and 1287B *ne* (S267), which do not construe, with Glareanus's margin; 1288D *minimae* (S270), where the next sentence shows that a negation is lost; 1291C *ad* (S275), which does not construe. `[sic:]` 1287D head *sid* (S269), no word. **A ruling is asked** on these nine.
+
+**Printing variants (pl063 only; the base stands).** *lichanos* nearly throughout · 1281A *nihi* · 1283D *in hypophrygia autem* · 1284A *eadam*, *quovis modo* without *in* · 1284B *lichanos mese* · 1284C *mesem* · 1285D *cithara*, head *quoniam usque* · **1286A *ab E ad* without *F***, *ita semisphaerium* for *itaque* · **1286C *Ratio vero ipsas*** · 1287D *unum quidem* · 1288C head *acumem* · 1289C *triplicis hanc* · 1289D *superpatientibus* · 1290C *Quamcumque igttur*, *jungitur tamquam*, *deatessaron* · 1290D *ad hypate meson*. In f137 the mese of the dorian is *K* (208 Π, with the text), of the hypodorian an ω turned about. **Base only:** the three heads mended in P104, P106, P107; corner *1231* for 1281, *1270* for 1290.
+
+**IV.16, THE STAIR OF THE MODES.** Each mese read off f137 (208), and each step against stint 11's table. The strips are set so that one sign stands in the same upright column wherever it returns.
+| mode | mese | the same sign elsewhere | step to the next mode | in f137 | in the text |
+|---|---|---|---|---|---|
+| hypodorian | ω | lychanos meson of the hypophrygian; hypate meson of the dorian | tone | a blank column | 1283D, right |
+| hypophrygian | Φ (φ in the text) | lychanos meson of the hypolydian | tone | a blank column | 1284A, right |
+| hypolydian | C | | semitone | a line | 1284A, right |
+| dorian | Π (π in the text) | lychanos meson of the phrygian; hypate meson of the mixolydian; lychanos hypaton of the hypermixolydian | tone | a blank column | 1284B, right |
+| phrygian | M | lychanos meson of the lydian | tone | a blank column | 1284B, right |
+| lydian | I | | semitone | a line | 1284B, right |
+| mixolydian | Η | lychanos meson of the hypermixolydian | tone | a blank column | 1284B, right |
+| hypermixolydian | Γ | | | | 1284B, right; 1284C printed *r* |
+
+The sums: hypodorian to dorian, tone, tone, semitone, a diatessaron (1284A); dorian to mixolydian, the same (1284B); dorian to hypermixolydian, tone, tone, semitone, tone, a diapente (1284C). All right. In every order hypate meson to mese is 6144 to 4608, 4 : 3; lychanos hypaton to mese 6912 to 4608, 3 : 2, in the diatonic, as he says. In the hypermixolydian ω, blank, Φ, γ: columns one, two, three, four (1281A–1282A): right. *Four middles* (1283B) are those from the hypodorian to the dorian; *five* (1283C), a diapente with the semitone between the third and the fourth, are the dorian to the hypermixolydian.
+
+**IV.17, THE SPECIES OF THE DIAPASON,** on f139, fifteen letters, no J: A H, B I, C K, D L, E M, F N, G O, H P. Eight letters in each, eight pairs: right. A is here the **proslambanomenos**, and P the nete hyperboleon; in IV.13 A was the hypate hypaton and there were fourteen. H P has the same species as A H, a diapason higher, and so is outside the seven.
+
+**IV.18, THE RULER,** worked on f140 and f141 (f142 is the figure of V.8). E F is the sounding length.
+| consonance | parts of E F | the two lengths | proportion | verdict |
+|---|---|---|---|---|
+| diatessaron | seven | 4 and 3 | 4 : 3 | right: E K to K F sesquitertian |
+| diapente | five | 3 and 2 | 3 : 2 | right |
+| diapason | three | 1 and 2 | 2 : 1 | right |
+| diapason and diapente, "the triple" | four | 3 and 1 | 3 : 1 | right |
+
+The perpendiculars E B and F C, the string A E F D: so in both figures. K stands about the middle in both, not at four sevenths: the draughtsman's. f140 shows the third half-sphere at K, f141 only the letter.
+
+**V.1–V.2, WHOSE IS EACH CLAUSE.**
+| | finds of itself | receives from the other |
+|---|---|---|
+| sense | things confused and nearest to the truth | the integrity, from reason |
+| reason | the integrity | a confused and nearest likeness of truth, from sense |
+
+| | reason | sense |
+|---|---|---|
+| Pythagoreans (⟦s2⟧–⟦s3⟧) | all things are to follow it; it perfects | gives the seeds of knowledge |
+| Aristoxenus (⟦s4⟧) | companion and secondary | its judgment bounds all things |
+| Ptolemy (⟦s5⟧–⟦s6⟧) | weighs what sense judges; finds the proportions | must not cry out against them |
+| Ptolemy's censure (⟦s7⟧) | Aristoxenus trusts it in nothing; the Pythagoreans watch most for it | Aristoxenus trusts it alone; the Pythagoreans watch least for it |
+
+V.3: acuteness and gravity stand in **quality** for Aristoxenus, in **quantity** for the Pythagoreans and for Ptolemy. V.1's sums: three tones and a semitone, first voice to fifth, are a diapente; half of half of half an eighth, double of double of double an octuple: right.
+
+**V.6–V.9, THE PAIRS OF STRINGS,** by the numbers of IV.5–10 (hypate hypaton 8192, hypate meson 6144, mese 4608, paramese 4096, nete diezeugmenon 3072, nete hyperboleon 2304).
+| pair | numbers | proportion | in the text |
+|---|---|---|---|
+| hypate meson, nete diezeugmenon | 6144, 3072 | 2 : 1 diapason | right |
+| nete diezeugmenon, nete hyperboleon | 3072, 2304 | 4 : 3 | right, a diatessaron toward the acute |
+| hypate meson, mese | 6144, 4608 | 4 : 3 | right, likewise |
+| mese, nete diezeugmenon | 4608, 3072 | 3 : 2 | consonant, right |
+| nete hyperboleon, hypate meson | 2304, 6144 | 8 : 3 | right, diatessaron and diapason |
+| hypate hypaton, hypate meson | 8192, 6144 | 4 : 3 | right in ⟦s9⟧, ⟦s10⟧; ⟦s8⟧ printed *meses* (S274) |
+| paramese, nete diezeugmenon | 4096, 3072 | 4 : 3 | right, a diatessaron toward the grave |
+| hypate hypaton, nete diezeugmenon | 8192, 3072 | 8 : 3 | right, diatessaron and diapason |
+| hypate hypaton, paramese | 8192, 4096 | 2 : 1 | consonant, if ⟦s9⟧ says it |
+
+1289D: 8 to 4 the diapason, 4 to 3 the diatessaron, 8 to 3 multiple superpartient: right. 1291C–D: 2 and 3 are 5, 2 and 10 are 12: right. 1292A: eight is twice three and two thirds of it, 2 + 2/3: right.
+
+**The figures f138–f144,** each beside both plates; traces viewed, none cut, no fault of ours in them; no English twin is needed. **f138** the four middles: right. **f142,** the lengths checked by 9216 … 2304: small arcs from the top, nete hyperboleon to paranete diezeugmenon 3 : 2, to mese 4 : 3, to lychanos hypaton 3 : 2, to proslambanomenos 4 : 3; the diapasons paranete diezeugmenon to lychanos hypaton and mese to proslambanomenos 2 : 1; paranete diezeugmenon to proslambanomenos 8 : 3, "Diapas. et diatess."; the outermost is the disdiapason: all right, though other strings than the text's. **f143** is the proof of the text: the white notes are the hypate meson and the nete diezeugmenon, in both rows; the black notes in the first row the nete hyperboleon and the mese, in the second the paramese and the hypate hypaton. Right, by their places on the lines also. ⚠ **It has nine lines, not eight**, as the `note` in `7748.tsv` and §3 say: reported, not changed.
+
+### Chunk 0029
+- **⟦p2⟧⟦s3⟧–⟦s5⟧** *hae paginulae … aliae … habent … aliae vero minime*: the nominative hangs, "of these little columns". The full stop after *hypermixolydius* parts the example from its columns. Note *a* *Notulis*, "is empty of little signs", as good. **⟦s7⟧** *jamque hoc regulariter*: note *b* *Itaque*, "and so this", joins better; *jamque* "and now" carried. *proslambanomenon quod est ω*: the neuter is of the sign.
+- **S260 · ⟦s9⟧ *si proslambanomenos proslambanomene fuerit gravior*:** the string of one order against the same string of the other; *proslambanomene* is his ablative (as 1278C). Note *a* *Non legitur* would leave nothing to compare. **⟦s11⟧** note *b* *Ordinem*: no construction. **⟦s12⟧ *si id eodem genere sint*** (both): *in eodem genere* is wanted (⟦s9⟧ has it); *id* construes as "as to that": crux only. Note *c* *Singulis*, "to the single ones among themselves".
+- **S261 · ⟦p4⟧⟦s3⟧–⟦s5⟧.** *mediae … proslambanomenos accedunt*: *accedo* with a bare accusative: the nearer a mese stands to the left side, where the proslambanomenoi are, the graver the mode. *Quae netis*: dative, the verb understood; note *f* *Quaecunque*. ***in superiore pagina***: *pagina* has been a column all through; here it is the page with f137 on it. *tenent. Dextera*: a stop inside the sentence; one in English. **`[cj:]` *omnibus vero gravioris qui hypodorius*** (both, 600 dpi): *gravior is*, a word division; the hypodorian is the gravest (⟦s6⟧). Granted. Note *g* *Modus* would give the hypermixolydian its noun; *modis* stands. *legentis*: "of one reading". Notes *d, e* *Destiterit, Destiterint* "ceased", wrong; *h* *Distat*, tense.
+- **S262 · THREE STRING NAMES, `[cj:]`.** ⟦s11⟧ *hypolydii quidem lychanos **mesen*** and ⟦s18⟧ *in lydio est lychanos **mesen*** (both; pl063 *mese* at the second): *meson*, as ⟦s8⟧, ⟦s16⟧ and ⟦s21⟧ have it of the same string; as at 1266A (S243). ⟦s23⟧ *nam **meson** quae est dorii, id est π* (both, over the line end): *mese*, for π is the dorian mese in ⟦s15⟧, ⟦s16⟧, ⟦s22⟧ and ⟦s24⟧, and *quae* needs a string. As at 1278A (S257).
+- **⟦s13⟧** *ordinem sursum prodeuntem ejus meses*: the upright column of signs over that mese. *in sursum*, so both. **⟦s14⟧** *eadem est ω in dorio; hypate meson est ab ea*: the semicolon belongs after *hypate meson*: "the same is in the Dorian the hypate meson, which is different from the mese by …". Carried as printed. **⟦s20⟧** *Etenim si ordo qui rectus lydii continet mesen … comparatus … disjungitur*: *si* with a participle and no verb of its own; the English gives it "be". Note *i* *Is*, "for that order … is disjoined", mends it. Note *j* *Distinguitur*: his word in ⟦s13⟧.
+- **S263 · ⟦s23⟧–⟦s25⟧, NOTES *k, l, m, n*: *N* for π.** Four times Glareanus's edition has *N* where Migne prints π. It is the same sign misread: a worn or narrow Π has two uprights, as N has. The stair has Π at all three places named (mese of the dorian, hypate meson of the mixolydian, lychanos hypaton of the hypermixolydian), and N stands at none of them: in f137 it is an upper sign of the dorian proslambanomenos and the hypodorian lychanos hypaton, and a lower sign elsewhere. π is right. **⟦s24⟧ `[cj:]` *quae est r*** (italic, both, 600 dpi): **Γ**, printed rightly in ⟦s21⟧; a small *r* has its shape. Granted. ⟦s26⟧ note *o* *Hinc*, "from this". The sign H of the mixolydian is a Greek capital eta in our text; the plate's sort is the same.
+- **IV.17.** *ea quae est A H* (both): *eam* is wanted; no change of sense. *octavus modus, quem Ptolemaeus super annexuit*: he promised the reason at 1281A.
+
+### Chunk 0030
+- **⟦p2⟧⟦s1⟧** note *a* *Ergo*; ⟦s3⟧ note *b* *Non legitur*, of *igitur*. **⟦s3⟧** *Sint vero hae … perpolitae*: the feminine is of *magadas*, though *hemispheria* stands beside it. *sint eisdem aliae aequales paratae*: others for the moving bridge. *diatessaron consonantiam qualis sit*: the accusative drawn forward.
+- **S264 · ⟦s5⟧ `[cj:]` *partes idem C K et K F*** (both, 600 dpi): **E K**, twice in ⟦s4⟧. C is the foot of the perpendicular from F, and C K is no part of the string. Granted. *idem*: "I, the same man". **⟦s4⟧ and ⟦s5⟧:** struck by turns the lengths give the *distantia*, struck at once the *consonantia*; he keeps the two words apart.
+- **⟦s6⟧** *tres uni proportioni*: *portioni* is wanted, "to one portion"; it construes, crux only. *consonantias dissonantiasque perpendo*, *quid consonet, vel quod dissonet*; ⟦s7⟧ *triplae proportionis dissonantiam et consonantiam*: 3 : 1 is a consonance. *dissonantia* seems to be the sounding apart, one length after the other (*vicissim, alterutram*), against *simul*. Not explained in the text. Note *c* *Quod*. **⟦s7⟧** *ut si … partiamus, … dividatur, itaque … reddat*: the *si* clause has no end of its own; *itaque* "and so". Note *d* *Patiamur* "suffer": wrong.
+- **⟦p5⟧⟦s1⟧** *mediocris doctrinae dispositione*: modesty, his own middling teaching; note *e* *Dispensatione*. **⟦s2⟧** *nervus … qui positis proportionibus dividat*: note *f* *Dividatur*, "which may be divided", is what the monochord does; *dividat* construes: crux only. **⟦s3⟧** *Verum octo, atque ejusmodi cythara fiat, aut in pluribus*: broken; note *g* *Ut*: "that in more also". The stamp and Migne both set the prologue of Book V before CAPUT PRIMUM.
+- **S265 · ⟦p7⟧⟦s2⟧ `[cj:]` *Naturam vero ejus unoque exprimendam*** (both): *unoque* has nothing to agree with. So Glareanus's margin (*h*): ***Vimque***, "its nature and force", and ⟦s1⟧ has just asked *quae sit vis harmonicae*.
+- **⟦s6⟧ *unas persequitur differentias*** (both): "the differences that are one", or single; *imas*, "the lowest", the last differences, may be meant. It construes: crux only. Note *i* *Vero*. **⟦s8⟧** note *j* *Non legitur*, of *sensu*: then reason would receive the likeness from nowhere, and the pair with *accipit vero ratione* (⟦s7⟧) would be broken. **⟦s10⟧–⟦s11⟧** *Ratio vero dijudicat, velut si … arbitretur. Ratio vero … intelligit*: the first *Ratio* waits for its example.
+- **S266 · ⟦s12⟧–⟦s13⟧.** *speciesque in ea comprehenditur, quae ita sunt*: singular, then plural. *imperfecte. Neque determinate, et usque ad unguem expolite*: a stop inside the sentence; one in English; the one *neque* governs both adverbs: "not determinately, and [not] polished". Notes *k* *Nec*, *l* *Atque*. *ipsum quoque confusio sequitur*: sense; note *m* *Sensum* says so. *mentem vero atque rationem, … species … intuetur*: accusatives of *moratur* used as the subject of *intuetur*, singular. ***potiusque in sensum quod peccatur, aut minus est, aut emendat, aut complet***: note *n* *Potiusque quod in sensu aut peccatur* sets the first *aut* right: "what in sense is either done amiss or is less, it either amends or completes". The English follows that order of members, with *in sensum* "toward sense" kept.
+- **⟦s16⟧–⟦s17⟧** One long condition over three stops: joined, the stamp kept. *neque sit integra ac vera toni **sit** distantia* (both): *sit* twice; said once in English, no change of sense. *errent*: plural beside *putet*; "they err". Note *b* *Tonum*, *a* *Maximam*.
+- **S267 · ⟦s20⟧ `[cj:]` *majorem minorem ne aliam reperire*** (both, 600 dpi): *ne* has no clause. So Glareanus's margin (*c*, *Ve*): **minoremve**, and ⟦s22⟧ prints *majorem minoremve reperire*. **⟦s21⟧** *Proposita … mensura … reperiat, id non faciet*: *ut* unexpressed.
+- **⟦s23⟧** *nonne impossibile sit sensui … hoc ideo*: a question with no mark, running into its answer: no mark supplied. **⟦s24⟧** *quartae quae dimidium* (both): *quartaeque*, a word division (so *dimidiaeque*, *duplaeque*); note *e* *Non legitur*, of *quae*. It construes as "of the fourth, that which is the half": crux only. Note *d* *Dimidietatem*. **⟦s28⟧** *ratio quae … qua labens sensus … veluti baculo*: *qua* is reason.
+- **S268 · ⟦s29⟧ *asciculum*, NOTE *f*.** The rough tool against the compass: an *asciola*, a little adze, for the first shaping. *deprehendat*: singular after *informent*. *circinum. Ita etiam*: a stop inside the sentence, joined. **The note as printed, *Asciacum c post s abscindendo*** (both), makes a word *Asciacum*; it is plainly *Ascia, cum c post s, ab abscindendo*: "Calepinus: *Ascia*, with *c* after *s*, from cutting away, is a carpenter's instrument", which *Hujus diminutivum asciola* then follows. The English gives the word as printed.
+- **S269 · head of V.2 `[sic:]` *Quid sid*** (both): *sit*. *sid* is no word. The first in this work. Note *g* *Pythagorei*. **⟦p9⟧⟦s2⟧** *cuncta rationi consentanea sequerentur*: "suitable to" (stint 3). ⟦s1⟧ note *h* *Multa*, "many a discord". ⟦s4⟧ *ad ejus modulationem consensumque*: *ejus* is sense. Note *i* *Tendendum*, "one must strive". ⟦s6⟧ *ut ne sensus reclamet*: "that sense may not". ⟦s7⟧ *quod minimum sensibus … invigilent*: note *j* *Quia*.
+
+### Chunk 0031
+- **V.3 ⟦s1⟧** *Aristoxenum secuti et Pythagorici*: two parties. ⟦s5⟧ *corpora … edere*: hangs on *putat*, over a stop; "[he supposes]". **⟦s6⟧** *cum relaxatur aliqua quasi sit rarius*: neuter adjectives with no noun; note *l* *Aliquid*, "when anything is loosened", supplies it. *aliqua* taken as "in some way": crux only. Note *k* tense.
+- **S270 · ⟦p3⟧⟦s1⟧ `[cj:]` *Vocum aliae sunt unisonae, aliae minimae*** (both, 600 dpi): "others least" would make a class that does not exist. ⟦s3⟧ and 1289A–B name the second class *Non unisonae*: ***minime***, "not at all". A negation is lost by one letter. ⟦s3⟧ *Non unisonae vero; quando*: the semicolon is the plate's. Notes *m*, *n*: no change of sense.
+- **⟦s4⟧–⟦s7⟧** The two kinds of voices not unison: continuous, with a common boundary; discrete, with a silence between. *Sicut enim cum … ita colores*: *enim* idle. ⟦s7⟧ *continuique fiant … sonitus*. Note *a* *Disgregatur*, mood.
+- **S271 · V.5.** Head *Quae voces **enharmoniae** sunt aptae* (both): the chapter has nothing of the enharmonic kind, and says which voices are fit for harmonics: *harmoniae* or *harmonicae* is meant. It construes: crux only. **⟦p4⟧⟦s4⟧** *sibi ipsis dissimiles*: one voice unlike itself from moment to moment; the discrete are unlike *each other* (⟦s6⟧). **⟦s6⟧ GREEK:** *ἐμμελεὶς, ἐκμελεὶς* with a grave in 208, a circumflex in pl063 (ἐμμελεῖς, ἐκμελεῖς), which is right; the base is carried. In 208 the last letter of the first is broken. His Latin has *emmelis, ecmelis* at 1292.
+- **S272 · V.6 ⟦p6⟧⟦s5⟧ `[cj:]` *non insuper particulari vel multiplici cadit comparatione*** (both, 600 dpi, over the line end): ***in superparticulari***, a word division, as *in multiplici superpartiente* in the same sentence. The *non* governs both kinds. Granted. **⟦s4⟧** *quid a caeteris musicis … disteterit*: what Ptolemy has differed in; *disto* once more. *illam triplicis, hanc quadrupli*: genitives, "of the triple"; the diapason and diapente 3 : 1, the bis diapason 4 : 1: right. Note *b* *Triplici*.
+- **S273 · 1290A *ex secundo … Musicae libro quarto*** (both): "the second book, the fourth": *quartoque* is wanted, as ⟦s9⟧ *secundo quartoque*. Crux only. **V.7 head *in numero propositionum*:** *proportionum*, as the head of V.6; construes, crux only. **⟦p7⟧⟦s1⟧** *diatessaron ac diapente sesquialtero et sesquitertio*: the two pairs run crosswise (the diatessaron is the sesquitertian; so 1290A). The argument: they give consonances to two superparticulars and none to the rest. The sentence has no verb after *in quo*.
+- **⟦p8⟧⟦s2⟧** *Quoniam … quocirca*: no main clause but the second. Note *d* *Non legitur*. ⟦s4⟧ *inter hypaton meson* (both): *hypaten*, the ending only. ***at conjungitur***: note *e* *Atque*, "and is conjoined", is wanted; *at* construes: crux only. **⟦s6⟧** *Si … fuerint junctae, si conjungitur*: two conditions; note *f* *Sicut jungitur*, "as … is joined". *duae … diatessaron*: "two diatessarons". *et mese ad neten*: the pairs that sound together besides.
+- **S274 · ⟦s8⟧ `[cj:]` *erit ad meses quidem hypaton diatessaron retinens consonantiam hypate hypaton*** (both, 600 dpi): the hypate hypaton keeps a diatessaron to the **hypate meson**, as ⟦s9⟧ and ⟦s10⟧ say outright; to the mese it is 8192 to 4608, 16 : 9. *Meson quidem hypaten.* Note *h* *Mesen* does not mend it. *utriusque diatessaron consonantiae relaxentur*: *consonantiae* taken as the plural subject; note *g* *Utrisque*, "from both".
+- **⟦s9⟧** *et ad neten diezeugmenon ad paramesen et nete diezeugmenon, et ad hypaten meson* (both): run together. What is wanted is that the paramese sounds with the nete diezeugmenon (4 : 3) and with the hypate meson (3 : 2). Note *i* *A nete*. As printed no pair is false (table): crux only.
+- **S275 · V.9 ⟦p12⟧⟦s1⟧ `[cj:]` *cum in caeteris ad ita minime eveniat*** (both): *ad* has no word to govern: ***id***. No note. *qui fuerit additus intra eum positus*: a number within ten added to ten. Note *a* *Inviolatusque*. **⟦s4⟧** *nec immutat, nec … reddit*: two negatives. **⟦s5⟧** *alterius consonantiae additio **ejusque est** diapason ac diatessaron*: note *b* *Ejus quae*, "the adding of another consonance, of that which is the diapason and diatessaron", is the sense; the printed words construe: crux only.
+
+### Negations
+Counted by script and by eye, sentence by sentence: every *non, nec, neque, nihil, nullus, minime, nonne* has its one word in English; *nihilominus* "nonetheless", *nisi* "unless", *impossibile* "impossible"; *non ignoremus* "let us not be ignorant". No sentence differs. *minimae* (1288D) hides one: the marker says so; *ne* (1287B) is no negation. The numbers agree in order, the letters one for one.
+
+**For stint 13.** V.10 begins on p. 649, col. 1292A; notes *c–f* of that page are its own, and *g, h* stand in pl063 only. 1292D *insuper particularibus* is the same word division as S272. *emmelis, ecmelis* now come in Latin letters. *dissonus* of V.10 is Ptolemy's class, not the sounding apart of IV.18.
