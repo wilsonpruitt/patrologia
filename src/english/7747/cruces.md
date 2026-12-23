@@ -15,12 +15,12 @@ count in the text; the column is the first occurrence. **R?** = a ruling is aske
 | *beatitudo; beatus* | beatitude; blessed | 63, 672A; 17, 615A | never "happiness" |
 | *felicitas; felix; infelix* | happiness; happy; unhappy | 34, 631A; 31, 581A; 12, 632A | *felix* is fixed by the anchor (I m.1). II pr.4 (685A) and III pr.2 (725A ff.) set the two families side by side |
 | *fortunatus* | fortunate | 673A | |
-| *fortuna* | fortune | 64, 580D | "it"; "she" and *Fortune* only where the plate capitalises her or she speaks (II pr.2) |
+| *fortuna* | fortune | 64, 580D | **RULED 2026-12-22:** "she" from the opening of Book II wherever she speaks, acts, flatters, or has manners, a hand, a face; "it" for a lot or condition (*fortuna* as what befalls a man, *fortunae* plural), and in Book I. Lower case as the plate |
 | *infortunium; prosperus / prosperitas; adversus / adversitas* | misfortune; prosperous / prosperity; adverse / adversity | 677A; 580D | |
 | *bonum; summum bonum; bonitas* | the good, a good; the highest good; goodness | 585A; 685A; 706A | *bona* (pl.) "goods" |
 | *sufficientia; indigentia, indigere, egere* | sufficiency; need, to need | 727B; 692A | |
 | *potentia; potens* | power; powerful | 42, 701A | **R?** the worldly good (*opes, honores, potentia, gloria, voluptates*). The logic works have "potency"; that sense does not occur here |
-| *potestas* | authority; "power" where it is the power TO DO a thing | 21, 701A | **R?** "authority" of office or rule (II pr.6, III pr.5); "power" at IV pr.2 (*voluntas … ac potestas*) and V pr.6 (*de potestate facientium*), always with a crux where *potentia* stands beside it |
+| *potestas* | power | 21, 701A | **RULED 2026-12-22:** "power" throughout, like *potentia*; never "authority" (*auctoritas*). A crux where the two stand together and the difference matters (II pr.6: stint 3, crux 25) |
 | *dignitas; honor* | dignity (pl. dignities, the offices); honour | 628A; 665B | |
 | *gloria; fama* | glory; fame | 673A; 627A | |
 | *claritudo, claritas; clarus (of persons)* | renown; renowned | 725A | *clarus* of light "clear" (verse glossary) |
@@ -119,7 +119,7 @@ count in the text; the column is the first occurrence. **R?** = a ruling is aske
 | *majestas (crimen)* | treason | 623A | |
 | *existimatio* | estimation | 631A | in §0 already; *opinio laesa* (645A) stays "opinion" |
 | *respublica; magistratus; coemptio* | commonwealth; magistracy; forced purchase | 615A; 617A; 618A | |
-| *otium; auctoritas* | leisure; authority | 616A | *auctoritas* and *potestas* both "authority": no page yet sets them together |
+| *otium; auctoritas* | leisure; authority | 616A | "authority" is *auctoritas* alone; *potestas* is "power" (ruled 2026-12-22) |
 | *gubernaculum; gubernatio; rector* | helm; governance; ruler | 616A; 654A; 616A | |
 | *habitus* | condition (614A–615A, 658C); dress (607A) | 607A | crux 7 |
 | *imprudentia* | unwisdom | 607A | as stint 1 |
@@ -141,6 +141,39 @@ count in the text; the column is the first occurrence. **R?** = a ruling is aske
 | *copia* | plenty | 669A | lower case, "it" |
 | *avaritia; rapacitas* | avarice; rapacity | 618A; 669A | |
 | *questus; querela* | complaint | 641A | *querimonia* "plaint" |
+
+### Added by stint 3
+| Latin | English | first | note |
+|---|---|---|---|
+| *decus; decor; ornamentum* | adornment; comeliness; ornament | 675A; 707A; 680A | *pulchritudo* is "beauty" |
+| *caducus* | perishable | 676A | of fortunes, happiness, gifts; "failing" of age in the argument at 581A |
+| *constare; constans* | to stand constant (II m.3, II pr.5 argument); constant | 676A | *constat* "is agreed" 694A; *constare in* "consist in" 685A |
+| *genitus* | begotten | 674A | |
+| *pudor* | shame; "shamefastness" of a wife | 672A | crux 6 |
+| *cumulus* | heap | 672A | as 631A |
+| *ingenium* | talent; "disposition" of temper (627A, 679A *ingenio modesta*) | 673A | |
+| *delectare, jucundus; oblectare; demulcere* | to delight, delightful; to charm; to caress | 672A; 671A; 673A | |
+| *deliciae* | darling (673A); daintiness (680A) | 673A | |
+| *compos (sui)* | master (of himself) | 677A | |
+| *status* | state | 681A | |
+| *sors* | lot | 680A | |
+| *aequanimitas; aequo animo* | even-mindedness; with an even mind | 683A | |
+| *ignorantia; inscitia* | ignorance; want of knowledge | 685A; 684A | |
+| *perennis* | lasting | 686A | not "perpetual" (*perpetuus*) |
+| *zephyrus; auster; aquilo; eurus; notus* | zephyr; south wind; north wind; east wind; southerly | 674A; 687A; 707A | *notus* kept from *auster* |
+| *nebulosus; fervens* | misty; boiling | 675A | *fervidus* "fervid" (I m.5) |
+| *mirari, admirari; admiratio* | to marvel; marvelling | 691A | |
+| *compages* | framework | 691A | |
+| *species* (of a garment) | look | 692A | INTERPRETATIO *Forma* |
+| *largitio; largitas* | largess | 673A; 690A | |
+| *supellex; adminiculum* | furniture; prop | 693A | |
+| *superfluus; superfluitas; ambitus* | superfluous; superfluity; ambition | 692A | |
+| *conditor* (of man, of gems) | founder | 691A | as 634A |
+| *cruor; sanguis* | gore; blood | 699A; 700A | |
+| *venenum* | dye (697A); poison (708A) | 697A | crux 23 |
+| *imperium; regius* | command; royal, the king's | 702A; 673A | |
+| *tyrannus; supplicium; cruciatus* | tyrant; punishment; torture | 703A | *supplicium* also "penalty" (678A) |
+| *Aetna; Poeni; triones* | Etna; Carthaginians; plough-oxen | 700A; 704A; 707A | |
 
 ## §1. CONVENTIONS (binding on every stint)
 
@@ -353,13 +386,13 @@ I m.7 follows `ANCHOR.en.md` in all 31 lines, unchanged; its argument too, but f
 ### Construal: the metra, II pr.1 and pr.2
 21. **658C–659A 0004 ⟦p35⟧⟦s2⟧ *et eo usque … familiaritatem, dum***: there is no verb. The NOTAE (read here) report that some wished to add *exercet* or *exercere*, and the VARIAE LECTIONES give *exercet* from the Regius. "carried so far" supplies the least
     English can bear. *insperata* is fortune, *Ex inopinato*: "unlooked for".
-22. **Fortune in II pr.1 and II m.1 is "it"** though *domina*, by §0; "she" only in II pr.2, where she speaks. Its argument and ⟦p49⟧⟦s1⟧–⟦s2⟧ belong to that speech.
+22. **Fortune in II pr.1 and II m.1**: "it" in stint 2, now "she" by ruling (conformed by stint 3, see there). In II pr.2 she speaks; its argument and ⟦p49⟧⟦s1⟧–⟦s2⟧ belong to that speech.
 23. **I m.5.** ll.10–13: Hesperus comes up one row; *Phoebi* with *ortu* and *pallens* absolute (INTERPRETATIO *in ortu solis pallidus*). l.15 *lucem* is the day (*diem*); l.19 *spiritus* "breath". l.27 *Merito … modo* is one phrase, "the measure they merit" (*ut decet*).
     l.37 *ipsis* "these men" (*ipsis nocentibus*). ll.40–41 the *quos* clause keeps its row before *Summos … reges*. l.48 *foedere* comes up one row.
 24. **I m.6.** l.1 *grave* is with *sidus*. l.5 *Elusus Cereris fide* "Deluded by the faith": the INTERPRETATIO decides for "by" (*deceptus promisso Cereris*), against "cheated of". l.12 *stringere* "grip" (*vincire aut putare*, bind or prune: the
     paraphrase itself hesitates). l.14 *Autumno* "On autumn".
 25. **656A–658A I m.7**: the INTERPRETATIO, which the pilot had not read, agrees with the anchor throughout.
-26. **663A II m.1 l.9 *stratus ac felix***: both, in the one hour (*simul miser et beatus eadem hora*). *Suique … ostentum* "a great marvel of itself" (*miraculum suae virtutis*). l.6 *dura* is fortune.
+26. **663A II m.1 l.9 *stratus ac felix***: both, in the one hour (*simul miser et beatus eadem hora*). *Suique … ostentum* "a great marvel of herself" (*miraculum suae virtutis*). l.6 *dura* is fortune.
 27. **662A ⟦s24⟧ *aream***: "floor", a threshing-floor or an open place (NOTAE, read here); INTERPRETATIO *Regnum*. **660A ⟦s9⟧ *cumque hac*** is *cum hac* (rhetoric) with *-que*. **665A ⟦s8⟧ *fovi*** "fostered".
 28. **668A–669A II m.2.** ll.1–5 *quantas … Tantas* become "great as … Such"; *Copia* comes up one row. l.18 the metre note's *vis* is Ascensius's conjecture; *Sitis* is printed and rendered. The readings in the note stay Latin (M2).
 
@@ -373,6 +406,65 @@ l.2 to l.4 (anchor); ⟦p49⟧⟦s25⟧ *nisi* "but"; ⟦s30⟧ one *ne* over tw
 
 ### Owed to stint 3
 - 208 p338 (669/670): II pr.3 begins there, and its text tier in col. 670 is not collated. *maritus* (base) / *maritatus* (witness) is in its argument.
+
+## Stint 3 (chunks 0005–0008; 670A–708A; 3,022 Latin words)
+
+Text tier collated word by word on 208 pp. 338–357 (669/670 to 707/708), corners read on each; INTERPRETATIO read for II m.3, m.4, m.5, m.6 and its lettered glosses under the prose; the four asterisk metre notes read
+in the NOTAE and checked against their `[cn:]`. Both copies of the base and the witness were compared by OCR over the whole range. NOTAE consulted only where a crux says so. **Pending patches: none** (the next number is still P56).
+**Markers fired: one**, `[sic: *reliquunt*]` (crux 1). `[nt:]`: 4.
+
+### Rulings applied
+- **Fortune "she" in 0004 ⟦p34⟧–⟦p46⟧**: 51 pronouns changed, each read against its Latin (44 personal, possessive or reflexive; 7 in relative phrases, "which", "that which", "what" to "whom", "she who"). ⟦p47⟧ carries none. Left as "it": *fluctu … animorum*,
+  *sortem*, and ⟦p35⟧⟦s30⟧ *si manere incipit, fors esse desistit*, whose nearest subject is the wheel (*rotae*) and whose predicate is *fors* "luck", the lot, not the lady.
+- ***potestas* "power"**: §0 rows revised; sites in crux 25.
+
+### Readings
+1. **690A 0007 ⟦p2⟧⟦s9⟧ *reliquunt***: a non-word, clean in both copies of the base and in the witness; *relinquunt* is meant. No printing cures it: `[sic:]`, with the sense rendered ("leave").
+2. **691A 0007 ⟦p2⟧⟦s20⟧ *pro tui***: both printings; *pro tuis* is wanted. A case slip, the sense not in doubt: "for thine own", crux only.
+3. **694A 0007 ⟦p2⟧⟦s41⟧ *submittitis quod quidem***: neither printing has a point, only the raised note key 10 between the words. None added in the English.
+4. **702A 0008 ⟦p2⟧⟦s2⟧ *quae flammis Aetnae eructantibus***: both printings. The VARIAE LECTIONES (146,1) call *Aetna* the reading of all the old codices and the true one. The printed form construes as a nominative plural with
+   *quae* and *dederint* ("what Etnas, with flames belching out"), so no marker. The INTERPRETATIO takes *quae* as the dignities (*Igne voraciores*, *Aqua rapidiores*).
+5. **Leads settled; the base stands in each:** 670A *maritus* (witness *maritatus*), 673A *curia* (*cura*), 675A *inrubuit* (*irrubuit*), 688A *Totis* (*Totius*), 696A *quam nos* (*quum*) and *aetas* (*aestas*). 685A: the base sets *amiitat*; P33 stands.
+   VARIAE LECTIONES that touch the sense: 125,8 *caecitate* / *caecitati* (the editor half prefers the second); 126,4 *auferre* / *afferre*; 142,2 *arma* / *arva* (four codices: gore staining the fields); 118,2 *luis* / *luas*. The printed text is rendered in each.
+   So too 678A *(3)* for *(5)* (convention 3), and the argument of II pr.6 has no point at its end.
+
+### Construal
+6. **672A 0005 ⟦p2⟧⟦s11⟧ *conjugis pudore*; 679A 0006 ⟦p3⟧⟦s8⟧ *pudicitiae pudore***: "shamefastness", since "the shame of thy wife" would say the opposite. 681A *est pudori* "is a shame to him".
+7. **670A ⟦p2⟧⟦s1⟧ *hisceres***: "open thy mouth" (INTERPRETATIO *Reponeres*, "reply"). **671A ⟦s3⟧ *Speciosa***: "Fair-seeming"; the NOTAE (read here): not true, but having a look of the true. *oblita* is from *oblinere* (*Et illita*), "smeared".
+8. **672A ⟦s13⟧ *illius … lucis***: "that light"; the day is meant (*Diei*). The *cum* clauses explain it, across the printed question mark. *vidisti* comes up before its clause, so [0673A] stands at the clause's end.
+9. **673A ⟦s14⟧ *Dedisti … verba fortunae***: "Thou gavest words to fortune", literal. The idiom is "to cheat"; the INTERPRETATIO reads "thou didst praise fortune, then favouring thee". Left open. **⟦s15⟧ *calculum ponere*** "set the counter", to reckon accounts (*Repetere rationes*).
+10. **674A ⟦s19⟧ *fortunae … etiam manentis***: "even when she remains"; ⟦s21⟧ *illa* is the same person.
+11. **II m.3.** l.4 *Flammis* are the sun's. ll.7–8 *Spiret … abeat*: a condition without *si* (INTERPRETATIO *si auster flet … statim … recedat*): "Should … would depart". ll.13, 17, 18 *constat, Constat, constet* play on one verb: "stands constant" each time;
+    *Constat* at l.17 is also "it is agreed" (*Statutum est*). l.9 *tranquillo … sereno* is a noun phrase; *mare* comes up one row.
+12. **677A 0006 ⟦p3⟧⟦s2⟧ *coquit***: "sears" (INTERPRETATIO *Affligit*). **678A ⟦s7⟧ *suarum securus***: "unconcerned for his own" wrongs, with the gloss (*Nihil injuriarum sibi timens*), as stint 2's crux 14.
+13. **679A–680A ⟦s13⟧ *ad unum omnes exosa***: the INTERPRETATIO glosses *omnes* with *Ancoras*: "Not yet are they all to the last one loathed by fortune". The active *exosa* is turned to keep the anchor in its place.
+14. **680A ⟦s14⟧ *inquam***: Boethius speaks (*Ego Boetius*), so "I said"; ⟦s9⟧ *inquam* is Philosophy's emphasis, "I say".
+15. **683A ⟦s28⟧ *nisi cum putes***: "except when thou think it so" (gloss: that there is some misery in it). **⟦s29⟧ *dederit impatientiae manus*** "given his hands to impatience", yielded, literal (gloss *Putaverit impatibilem*).
+16. **685A ⟦s37⟧ *a ratione degentis***: "living by reason" (*Mentis ratione praeditae*). *nec illud est* "and that is not": the second premise. **686A ⟦s42⟧ *haec*** is the death (*Mors*); *mortis fine* "by the end that is death".
+17. **686A ⟦s43⟧ *doloribus***: "griefs", by the glossary, though bodily pains are meant. *miseros transacta non efficit* is one phrase.
+18. **II m.4.** ll.1–6: *volet* governs *ponere* and *Sterni*, *Curat* governs *spernere*, with the INTERPRETATIO. ll.7–8 *vitet* comes up one row. ll.9, 11 *Illud … Hae*: "The one" the summit, "The others" the sands. l.17 *ruinis* is with *Miscens* (*turbans maria naufragiis*), one row down.
+    ll.19–20 *quieti … valli* is one phrase (*constantis aggeris*). l.21 *aevum* "life", as ruled (*ages vitam*). l.22 *iras* singular (LV3).
+19. **690A 0007 ⟦p2⟧⟦s3⟧ *vel vestri, vel sui natura***: "by nature either yours, or their own". **⟦s4⟧ *potius*** with *pretiosus* understood, as glossed. *vis* "mass".
+20. **691A ⟦s13⟧ *conditoris opera***: ablative beside *distinctione* ("by the work"); it could be nominative, "works of the founder". *postremae* goes with *pulchritudinis*. **⟦s15⟧ *Quid ni*** is Boethius's answer (*Dicit Boetius*); at *attingit* Philosophy speaks again.
+21. **692A ⟦s23⟧ *petis***: indicative, kept: "there is nothing for which thou seekest". **695A ⟦s43⟧ *vitio venit*** "it comes of vice"; or "is counted a fault". **⟦s50⟧ *eoque*** "and for that".
+22. **696A ⟦s52⟧ *opum mortalium***: "of mortal wealth"; "the wealth of mortals" is possible.
+23. **II m.5.** l.9 *veneno* "dye" (INTERPRETATIO *succo purpureo*); the word is the "poison" of II m.6 l.17, and the poet may mean both. l.13 *hospes* comes up two rows, as subject of *secabat* (*ullus homo*) and *viderat*. l.23 *modo* "only". l.30 *fodit* comes up two rows.
+24. **704A 0008 ⟦p2⟧⟦s16⟧ *victorum catenis***: "of the conquered", from *victi*: the INTERPRETATIO decides (*Ab ipsis victis*); from *victor* it would be "of the victors". **703A ⟦s7⟧ *quibus qui*** is a double question.
+25. ***potestas* and *potentia*, both "power".** *potestas*: 701A ⟦p2⟧⟦s1⟧, 703A ⟦s8⟧, 704A ⟦s18⟧, 705A ⟦s26⟧, 706A ⟦p3⟧ (the argument), 707A ⟦p17⟧ (six in 0008, not seven). *potentia*: argument ⟦p1⟧ three times,
+    ⟦p2⟧⟦s1⟧, ⟦s6⟧, ⟦s17⟧, ⟦s28⟧. They stand together in one sentence only at **⟦s1⟧, *dignitatibus potentiaque … verae dignitatis ac potestatis inscii***, where *potestas* takes up *potentia* as *dignitas* takes up *dignitatibus*: the contrast is of false and true, not of the two
+    words. At ⟦s18⟧ *dignitatibus ac potestatibus* are the offices and the powers of office. At ⟦s26⟧ *potestas sui compotem* plays on *potis*; the pun is lost. The argument of II m.6 has *potestas* and *potentem* ("power", "powerful"). The INTERPRETATIO at 707A turns *potestas* into *potentia*.
+26. **II m.6.** l.4 *qui* reaches back to Nero, unnamed until l.15. l.5 *visu* with *pererrans* (*lustrans oculis*). l.7 *Censor* one who appraises (*censor majestatis interemptae*). l.11 *septem gelidi triones*: the Great Bear; the NOTAE (read here) derive the name from oxen, "plough-oxen".
+    l.12 *aestu* "surge" of heat. l.14 *num* expects no; the English is left open. l.16 *iniquus gladius* is unjust authority (*auctoritas injusta*).
+
+### Negations
+Counted by machine per sentence, then every mismatch read. All of form: 0005 ⟦p2⟧⟦s17⟧, 0006 ⟦p3⟧⟦s1⟧ *negare, infitiari* "deny"; 0006 ⟦s25⟧ *inexpertus* "has not tried"; 0006 ⟦s30⟧ *quominus … non possit* "cannot be kept back from"; 0007 ⟦p2⟧⟦s22⟧ *procul dubio* "without
+doubt"; ⟦s38⟧ *non aliter … nisi* "not … otherwise than"; 0008 ⟦p1⟧ *nonnisi* "only".
+
+### *animus*
+671A *animorum moeror* "minds"; 677A (argument) "mind"; 685B *aequo animo* "even mind"; **703A 0008 ⟦p2⟧⟦s11⟧ *libero … animo* "a free spirit"**, because *mentem* follows at once in the twin question ("a mind", ⟦s12⟧): the case the ruling keeps for "spirit".
+
+### Owed to stint 4
+- 208 p357 (707/708): II pr.7 begins there, head **155**, argument and first words; not collated.
 
 ## STINT TABLE (proposed; every stint ends at a section boundary)
 

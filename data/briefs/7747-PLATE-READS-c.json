@@ -1,0 +1,211 @@
+{
+ "_note": "Stint-scoped plate-read record, D1 stint 3 for 7747, 2026-12-22. MERGE INTO data/plate-reads.json under works.7747. TEXT TIER ONLY (Wilson 2026-12-19): the NOTAE were never collated. PAGE NUMBERS ARE THOSE OF THE BASE COPY (208), as in file b, not of pl063.pdf as in file a. p338 was also entered by stint 2 for col. 669.",
+ "7747": {
+  "series": "pl",
+  "volume": 63,
+  "scan": "raw/scans/pl063-w2/patrologiaecurs208unkngoog.pdf (BASE); PDF page = (column + 7)/2, p338 = 669/670 to p357 = 707/708, no break",
+  "second_witness": "raw/scans/pl063-w2/patrologiaecurs204unkngoog.pdf, (column + 15)/2, and raw/scans/pl063/pl063.pdf, (column + 11)/2, the other printing: both compared by OCR over the whole range; crops of 204 seen at 690, 694, 700, 702, of pl063.pdf at 670, 673, 681, 690, 691, 694, 696, 700, 702",
+  "reads": [
+   {
+    "page": "p338",
+    "from": "0669A",
+    "to": "0670D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "669 / 670",
+    "found": "text tier collated word by word (chunks 0005-0008); the NOTAE were not collated; INTERPRETATIO read; tail of II m.2 seen; II pr.3 begins: argument and first sentences collated (col. 670 was owed by stint 2); maritus (witness pl063.pdf p340: maritatus)"
+   },
+   {
+    "page": "p339",
+    "from": "0671A",
+    "to": "0672D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "671 / 672",
+    "found": "text tier collated word by word (chunks 0005-0008); the NOTAE were not collated; lettered glosses read; no difference from the TEI"
+   },
+   {
+    "page": "p340",
+    "from": "0673A",
+    "to": "0674D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "673 / 674",
+    "found": "text tier collated word by word (chunks 0005-0008); the NOTAE were not collated; INTERPRETATIO read; lettered glosses read; curia (witness p342: cura); II m.3 begins, its asterisk metre note read in the NOTAE and checked against the [cn:]; 111, 112, 113 bold"
+   },
+   {
+    "page": "p341",
+    "from": "0675A",
+    "to": "0676D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "675 / 676",
+    "found": "text tier collated word by word (chunks 0005-0008); the NOTAE were not collated; INTERPRETATIO read; II m.3 ll.4-18; line 6 inrubuit; line indents seen; no difference from the TEI"
+   },
+   {
+    "page": "p342",
+    "from": "0677A",
+    "to": "0678D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "677 / 678",
+    "found": "text tier collated word by word (chunks 0005-0008); the NOTAE were not collated; lettered glosses read; (3) for (5) in col. 678 confirmed; 118 bold; no difference from the TEI"
+   },
+   {
+    "page": "p343",
+    "from": "0679A",
+    "to": "0680D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "679 / 680",
+    "found": "text tier collated word by word (chunks 0005-0008); the NOTAE were not collated; lettered glosses read, among them f, Ancoras, on omnes; no difference from the TEI"
+   },
+   {
+    "page": "p344",
+    "from": "0681A",
+    "to": "0682D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "681 / 682",
+    "found": "text tier collated word by word (chunks 0005-0008); the NOTAE were not collated; lettered glosses read; no comma seen after concordat, col. 682 (TEI has one; a point only)"
+   },
+   {
+    "page": "p345",
+    "from": "0683A",
+    "to": "0684D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "683 / 684",
+    "found": "text tier collated word by word (chunks 0005-0008); the NOTAE were not collated; lettered glosses read; no difference from the TEI"
+   },
+   {
+    "page": "p346",
+    "from": "0685A",
+    "to": "0686D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "685 / 686",
+    "found": "text tier collated word by word (chunks 0005-0008); the NOTAE were not collated; INTERPRETATIO read; lettered glosses read; base sets amiitat, col. 685 (P33 stands); II m.4 begins, its asterisk metre note read and checked against the [cn:]"
+   },
+   {
+    "page": "p347",
+    "from": "0687A",
+    "to": "0688D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "687 / 688",
+    "found": "text tier collated word by word (chunks 0005-0008); the NOTAE were not collated; INTERPRETATIO read; II m.4 ll.2-17; line 10 Totis"
+   },
+   {
+    "page": "p348",
+    "from": "0689A",
+    "to": "0690D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "689 / 690",
+    "found": "text tier collated word by word (chunks 0005-0008); the NOTAE were not collated; INTERPRETATIO read; end of II m.4, II pr.5 begins; aevum line 21; reliquunt, col. 690, read at 300 dpi in 208, in 204 (p352) and in the witness (p350): [sic:]"
+   },
+   {
+    "page": "p349",
+    "from": "0691A",
+    "to": "0692D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "691 / 692",
+    "found": "text tier collated word by word (chunks 0005-0008); the NOTAE were not collated; lettered glosses read; pro tui, col. 691, in the base and in the witness (p351)"
+   },
+   {
+    "page": "p350",
+    "from": "0693A",
+    "to": "0694D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "693 / 694",
+    "found": "text tier collated word by word (chunks 0005-0008); the NOTAE were not collated; lettered glosses read; no point after submittitis, col. 694, in 208, 204 (p354) and the witness (p352): only the note key 10"
+   },
+   {
+    "page": "p351",
+    "from": "0695A",
+    "to": "0696D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "695 / 696",
+    "found": "text tier collated word by word (chunks 0005-0008); the NOTAE were not collated; INTERPRETATIO read; lettered glosses read; quam nos in the argument (witness p353: quum) and aetas, II m.5 l.1 (witness: aestas); asterisk metre note begins at the foot of col. 695 and ends in col. 696, read and checked against the [cn:]"
+   },
+   {
+    "page": "p352",
+    "from": "0697A",
+    "to": "0698D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "697 / 698",
+    "found": "text tier collated word by word (chunks 0005-0008); the NOTAE were not collated; INTERPRETATIO read; II m.5 ll.5-14; no difference from the TEI"
+   },
+   {
+    "page": "p353",
+    "from": "0699A",
+    "to": "0700D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "699 / 700",
+    "found": "text tier collated word by word (chunks 0005-0008); the NOTAE were not collated; INTERPRETATIO read; II m.5 ll.15-28; arma l.18, in 208, 204 (p357) and the witness (p355)"
+   },
+   {
+    "page": "p354",
+    "from": "0701A",
+    "to": "0702D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "701 / 702",
+    "found": "text tier collated word by word (chunks 0005-0008); the NOTAE were not collated; INTERPRETATIO read; end of II m.5, II pr.6 begins; the argument has no point at its end; Aetnae, col. 702, in 208, 204 (p358) and the witness (p356)"
+   },
+   {
+    "page": "p355",
+    "from": "0703A",
+    "to": "0704D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "703 / 704",
+    "found": "text tier collated word by word (chunks 0005-0008); the NOTAE were not collated; lettered glosses read; no difference from the TEI"
+   },
+   {
+    "page": "p356",
+    "from": "0705A",
+    "to": "0706D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "705 / 706",
+    "found": "text tier collated word by word (chunks 0005-0008); the NOTAE were not collated; INTERPRETATIO read; II m.6 begins; its asterisk metre note, foot of col. 705, read and checked against the [cn:]"
+   },
+   {
+    "page": "p357",
+    "from": "0707A",
+    "to": "0708D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "707 / 708",
+    "found": "text tier collated word by word (chunks 0005-0008); the NOTAE were not collated; INTERPRETATIO read; II m.6 ll.3-17 collated to the end; II pr.7 begins on this page (argument and first words): NOT collated, stint 4"
+   }
+  ]
+ }
+}
