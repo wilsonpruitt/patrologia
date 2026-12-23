@@ -48,7 +48,7 @@ count in the text; the column is the first occurrence. **R?** = a ruling is aske
 | *ratio; ratiocinatio* | reason; reasoning | 590A; 756B | "account", "way" only by sense, with a line in the cruces |
 | *intelligentia; intellectus* | intelligence; understanding | 613A | as 7770; V pr.4 sets *sensus, imaginatio, ratio, intelligentia* in order |
 | *imaginatio; sensus* | imagination; sense | 849A; 625A | |
-| *scientia; notitia; cognitio* | knowledge; acquaintance; cognition | 592A | |
+| *scientia; notitia; cognitio* | knowledge; acquaintance; cognition | 592A | ⚑ *notitia* "knowing" where it is the act or mode of knowing (854B–855A, 862A), ruled 2026-12-22; "acquaintance" only at 781–786 III m.12 argument |
 | *notio; praenotio; praesensio* | notion; prenotion; presentiment | 719C; 777A; 843A | |
 | *praescientia; praescire; praenoscere* | foreknowledge; to foreknow; to know beforehand | 839A | |
 | *providentia; providere* | providence; to foresee | 49, 774B; 631A | capital where the plate has one. *providere* in the plain sense "to provide" |
@@ -374,6 +374,40 @@ count in the text; the column is the first occurrence. **R?** = a ruling is aske
 | *viscera (terrae)* | entrails | 837B | |
 | *summa; singula* | the sum; the single things | 845A | |
 
+### Added by stint 9
+| Latin | English | first | note |
+|---|---|---|---|
+| *cognoscere; scire; nosse, notus* | to know | 846B | the noun of the first is "cognition", of the second "knowledge" (§0). English has one verb; crux 6 lists where two of the Latin ones meet |
+| *cognitio; praecognitio; scientia; notitia; notio* | cognition; precognition; knowledge; knowing; notion | 847B; 855B | five nouns, never crossed (crux 6) |
+| *agnoscere; dignoscere; discernere; cernere* | to recognize; to distinguish; to discern (both) | 849A; 860B | |
+| *intueri; intuitus; contueri; spectare; prospicere; conspicere* | to gaze upon; gaze; to look upon; to watch; to see before one; to view | 848A; 849A | *intuitus* 6 times in V pr.6: God's at ⟦s25⟧, ⟦s27⟧, ⟦s38⟧, ⟦s50⟧, a man's at ⟦s22⟧, ⟦s46⟧. *intueri* is "look upon" in Books I–III |
+| *providentia; praevidentia* | providence; prevision | 860B | set against each other in one sentence only, V pr.6 ⟦s20⟧ |
+| *species; forma; figura* | species; form; figure | 849A | *species* of the universal and of the kinds the mind holds (V m.4 l.36) alike; *forma* also of bodily shape (V m.5 l.8) |
+| *universalis, universale, universum; universitas* | universal, the universal; universality | 849A; 855A | crux 7. *universitas* is "the universe" at 780A |
+| *singularis; singula* | singular; the single things | 849A; 852A | |
+| *simplex; simplicitas* | simple; simplicity | 847A | of the form, of God's nature, of the one necessity |
+| *vis; facultas; potestas* | force; faculty; power | 846B; 850B | |
+| *amplecti; complecti* | to embrace | 849B; 859A | both. *comprehendere* "to comprehend" stands beside *complecti* at 859A |
+| *imaginabilis; sensibilis; imaginarius* | imaginable; sensible; imaginative | 850A | crux 8 |
+| *passio; pati; affectio; affectus* | passion; to suffer; affection (both) | 853A; 854A | |
+| *positio; statuere* | supposition; to lay down | 847B | |
+| *provenire; proventus* | to come forth; coming forth | 848A; 862B | kept from *evenire* "to come about"; so 677A, 705A |
+| *existere; exstiturus* | to exist; that will exist | 848A; 861A | *existendi necessitas* "the necessity of existing" |
+| *absolutus* | absolute (standing alone, of freedom); set free (from) | 847B; 848B | "complete" in III pr.10–11 is another sense |
+| *temporalis; temporarius* | temporal; temporary | 858A; 860B | |
+| *infinitas; plenitudo; spatium* | infinity; fullness; space | 859A | |
+| *manere; permanere* | to remain; to abide | 860A | as 772A |
+| *instantia* | instancy | 860B | the standing of the present |
+| *collatio* (temporalium, praesentis) | comparison | 858A | gloss *Comparatione*; "putting together" 804B |
+| *initium; defectus; deficere* | beginning; failing; to fall away | 859B | |
+| *conditio* | condition | 859A | of time (⟦s10⟧, ⟦s27⟧) and of the second necessity |
+| *instar* | in the likeness of | 857A; 861C | |
+| *incedere; gradi; ambulare* | to go; to step; to walk | 861B | gloss *Ambulantem* for *gradientem* |
+| *pariter; simul* | together; at once | 858A | |
+| *evacuare; vitare; praevenire* | to make void; to avoid; to come before | 862A | gloss *Destruam* |
+| *intemeratus; dissimulare; indictus* | inviolate; to dissemble; appointed | 862C | |
+| *Porticus* | the Porch | 850B | LV4; gloss *Atheniensis* |
+
 ## §1. CONVENTIONS (binding on every stint)
 
 1. **The page.** Three tiers under the text, plus one: the TEXT (ours); INTERPRETATIO; NOTAE; and the asterisk notes. **The INTERPRETATIO is a
@@ -531,6 +565,14 @@ Each `from` string occurs once in the TEI.
 | P65 | 0833A | `revocentur in unum</l>` | `revocentur in unum,</l>` | a comma after the turnover *[unum* in both copies of the base (208 p420, 204 p424), none in the witness (p422). It closes the condition and keeps *in unum* from *Confluat*. The English has the comma |
 
 Each `from` string occurs once in the TEI. ⚠ The chunks are stamped (0024 ⟦p18⟧⟦s11⟧, 0023 ⟦p66⟧, 0024 ⟦p9⟧): patch the Latin by hand and do not re-stamp.
+
+### Pending (stint 9; not applied)
+
+| P | col | from | to | plate |
+|---|---|---|---|---|
+| P66 | 0860A | `ut esse videantur, Quoniam vero` | `ut esse videantur. Quoniam vero` | E11. The base has a clear comma before the capital (208 p433, 204 p437, 600 dpi), which cannot open the new sentence *Quoniam vero manere non potuit*; the witness (p435) has a full stop. The English has the stop |
+
+The `from` string occurs once in the TEI. ⚠ The chunk is stamped: *Quoniam vero …* stays inside 0028 ⟦p2⟧⟦s16⟧, so patch the Latin by hand and do not re-stamp.
 
 ### Leads for the translating stints (NOT readings)
 Places where our printing appears to differ from the TEI (= second printing) in a real word. The verse ones marked † were seen at the plate by stint 1; the others come from an OCR
@@ -1012,6 +1054,79 @@ Counted by machine per sentence, Latin against English, then every mismatch read
 - 208 p426 (845/846): V pr.4 begins there, head **334**; its argument and text tier in col. 846 were read past, not collated.
 - V pr.4 and pr.6 take up this section's terms: the rows "Added by stint 8" (*evenire*, *necesse est*, the six verbs of foreseeing) bind them.
 
+## Stint 9 (chunks 0026–0028; 846B–862C; 2,930 Latin words)
+
+Text tier collated word by word on 208 pp. 426–434 (845/846 to 861/862), corners read on each, from the head of V pr.4 to the end of the *Consolation*; INTERPRETATIO read for V m.4, m.5 and its lettered glosses under the prose; the two asterisk
+metre notes read in the NOTAE and checked against their `[cn:]`. The other two copies compared by OCR over the range, with crops at 600 dpi where a crux says so. NOTAE consulted only where a crux says so. **Markers fired: none.** `[nt:]`: 2.
+**Pending patches: P66.** No Greek in the range. Bold **341**, absent from our text, SEEN inside the NOTAE (851C): §1.4 had it as inferred.
+
+### How the work ends
+**862C.** The text tier ends *cum ante oculos agitis judicis cuncta cernentis.*, with a note key (l, gloss *Dei*) before the point. There is no *Finis*, no *Explicit*, no closing formula, in either printing. Under it on the same page stand the INTERPRETATIO and the last of the NOTAE (on *Magna
+vobis est necessitas*, from Basil), and a short centred rule. The VARIAE LECTIONES open the next page (208 p435, 863/864) under a full-width rule and a new running head, *AN. MANL. SEV. BOETIUS.*, with their own title, *(Ex recensione Renati Vallini.)* and *Prior numerus paginam, posterior lineam notat.* Nothing is printed between.
+
+### Readings
+1. **860A 0028 ⟦p2⟧⟦s16⟧ *videantur, Quoniam***: P66. The English has the full stop.
+2. **862B 0028 ⟦p2⟧⟦s48⟧ *videatur***, the lead: base, both copies. The witness has *videantur*, whose subject could only be *vices*. *illa* (the knowledge) is the subject; the base stands.
+3. Also in the witness only: 860C *solum* for *solem*; 861C *profiscuntur*, a non-word; 862A **312** for **352**, set after *mea* (§1.4). **848A *aurigae*:** a semicolon in the base, a colon in the TEI and the witness: a point only, not patched.
+4. **859B 0028 ⟦p2⟧⟦s14⟧ *totam pariter complexam esse praesentiam***: *complexam* agrees with *praesentiam*, so the participle is passive: "that the whole presence … be embraced together". The active "to have embraced the whole presence" would want *complexum*. The printed form construes; no marker.
+5. VARIAE LECTIONES that touch the sense: 336,9 *quae incerti* / *quibus incerti*; 336,10 the lemma has *constat*, which our text lacks, as do the codices; 340,21 *desidit* / *decedit*; 344,7 the lemma has *quoddam*, our text *quiddam*, with the codices; 345,7 *possemus* / *possimus*; 349,16 *praesentiam*, Vallinus's restoration "by the consent of all the old codices" (crux 4);
+   **350,24 the lemma is *necessaria, quam non necessaria*, our text *necessarie … non necessarie*, with the codices**; 351,15 *voluntarie gradientem* / *voluntate*, *eum tamen* / *eum tum*; 351,24 *quae prius* / *qua prius* ("by which nature they could also not have come about": as printed, *quae* is the things); **352,5 *divinam te praescientiam* / *praesentiam***; 352,8 *illud velim* / *aliud velim*. The printed text is
+   rendered in each. ⚠ For stint 10: the entry after 350,24 is numbered **331,11** in our text, and belongs to p. **351** (*aliquem ambulare*, 861B): read it at the plate.
+
+### Construal: the ladder of knowing (V pr.4 – pr.5)
+6. **One English word per term.** *sensus* "sense" (pl. "the senses"), *imaginatio* "imagination", *ratio* "reason", *intelligentia* "intelligence" (⟦s35⟧–⟦s43⟧; 0027 ⟦s2⟧–⟦s4⟧); *intellectus* does not occur. *ratiocinatio* "reasoning". *comprehendere* "comprehend"; *capere* "take in". *materia* "matter"; *figura* "figure"; *species* "species"; *forma* "form".
+   **The nouns of knowing are five and are never crossed**: *cognitio* "cognition" 0027 ⟦s2⟧ twice, ⟦s6⟧ twice, 0028 ⟦p1⟧, ⟦s18⟧, ⟦s28⟧, ⟦s50⟧; *scientia* "knowledge"; *notitia* "acquaintance" 0027 ⟦s4⟧ twice, 0028 ⟦s43⟧; *notio* "notion" 0026 ⟦s46⟧, ⟦p20⟧, 0027 ⟦s6⟧, 0028 ⟦p1⟧, ⟦s30⟧, ⟦s38⟧, ⟦s54⟧; *praenotio* "prenotion".
+   **The verbs** *cognoscere*, *scire*, *nosse* are all "know". Two of them meet in one sentence at 0026 ⟦s31⟧ (*novit … cognosci … sciuntur*) and 0028 ⟦s1⟧ (*scitur … cognoscitur*); 0028 ⟦s28⟧ has *cognoscit* and *nesciat*. Nothing in the argument turns on the difference: it turns on whose nature the knowing follows.
+7. ***universale*, *universum*, *universitas*.** *rationis universum* (849B) and *id universum esse non posse* (855A) are the universal, not the universe, beside *universale* in the same argument: "universal". *universitas* (849A, 855A twice) is what makes it so, "universality"; *universitatis ambitum* "the circuit of universality" could be the universe's, and the English follows 855A.
+   **855A 0027 ⟦s6⟧ *in universitatis ratione***: "in the character of universality", the *ratio* of 749A, here in Boethius's own text.
+8. **850A 0026 ⟦s47⟧ *non sensibili, sed imaginaria ratione judicandi***: "by a way of judging not sensible, but imaginative". "Imaginary" would call the judgment unreal. *ratio* "way" by sense.
+9. **847B ⟦s4⟧ *non evenire non possunt***: "cannot not come about", both negatives, and so in V pr.6 (⟦s29⟧ twice, *non fieri non possunt* ⟦s41⟧). **847C ⟦s13⟧ *nihil non ex necessitate contingere***: "that nothing happens that is not of necessity".
+   **847A ⟦s2⟧ *quae si ullo modo cogitari queat***: the simplicity. **⟦s3⟧ *solventium***: those who "untie" (839A, *quaestionis nodum*); *causam necessitatis* is with the dative *futuris rebus*.
+10. **848C ⟦s31⟧** *quisque* is the subject both of *novit* and of *existimat*. **848B ⟦s28⟧–⟦s29⟧** all hang on *putasque*. **849A ⟦s34⟧ *Ille … hic***: sight, touch. *circa ipsum motus ambitum*: *motus* is the participle ("moved about the very circuit"). **⟦s36⟧** has no verb; *judicat* follows in ⟦s37⟧, and none is supplied.
+    **850A ⟦s45⟧ *Haec*** is reason. **⟦s46⟧ *Quae cum … tum***: "while … at the same time"; *quod illa … considerat* is what reason considers. **⟦s48⟧ *cuncta***: the subject of *utantur* (all the powers of knowing), or the object of *cognoscendo*. "in knowing all, they use" leaves it as open as the plate's comma does.
+    **850B ⟦s49⟧ *necesse est ut … perficiat***: the necessity governs the whole clause, "not out of another's, but out of his own power" included. *potestas* "power"; *potentia* is not in the range.
+11. **854A 0027 ⟦s1⟧** one long question with its condition said twice. *in se* "upon itself", the mind's; *subjectam corpori … passionem* "the passion that is subject to the body", literal. *expediunt* "release" ("set forth" at 847A, gloss *Explicare*).
+    **854B ⟦s4⟧ *intelligentia sola divini***: *sola* is with *intelligentia*. *notitiarum subjecta* the things under the other kinds (gloss *caeteris cognitionibus subjectam materiam*). **855A ⟦s5⟧ *sibi notum sit***: "to them", sense and imagination, who are speaking. **856A ⟦s12⟧ *certa … ac definita praenotio***: *certa* is taken with *praenotio*, not with the things seen; *tamen* sets it against *certos exitus non habent*.
+
+### Construal: V m.4 and m.5
+12. **V m.4.** l.1 *attulit* "brought" (*produxit*). ll.3–5 *Credant* comes up two rows. *sensus* plural (*sensus notionesque omnes*). l.6 *quondam* "at times", since *mos est* is present; the INTERPRETATIO has *veteres solebant*, "the ancients used to", and *quondam* in l.1 is "Once". l.7 *aequore* "the level". ll.10–11 *propriis* goes down with *motibus* (*propria sua cogitatione*).
+    ll.14–15 *Cassas* goes down, *reddit* comes up. ll.18–20 *Quae vis … quae … Quae*: "What force … what one … What one". l.21 *legens iter* "taking" a journey. ll.26–27 *magis* is with *efficiens* and *longe* with *potentior* (*multo magis efficax, et magis potens*). ll.30–32 *Praecedit* takes the subject *passio* from l.32: "there goes before".
+    ll.36–38 *vocans* comes up one row; *applicat* takes the species. ll.39–40 *Formis* comes up one row.
+13. **V m.5.** **l.5 *liquido longi spatia aetheris enatet volatu***: "through the spaces of the long ether in liquid flight", the epithets left where the poet put them. The NOTAE (read here) call it a confusion of words, since the ether is liquid and the flight long, and the INTERPRETATIO sets it so (*longo volatu … aeris liquidi*). ll.6–7 *gressibus* is with *transmittere*.
+    l.8 *formis* "forms" beside *figuris* (l.1). l.9 *hebetes* could be proleptic; "their" is the paraphrase's *earumdem* and no more than the sense wants. l.11 *despicit* "looks down upon", literal: the paraphrase has *contemnit*. l.12 *terrenus* is the man addressed (*obrutus terra*). ll.13–14 *feras* hangs on *admonet* (*te monet … ut … tu extollas*): "admonishes / Thee … / To bear".
+    ll.14–15 *pessum* stays at the end of l.14, "to the bottom".
+
+### V pr.6: the terms, every site (0028; ⟦s…⟧ are of ⟦p2⟧ unless ⟦p1⟧ is named)
+14. ***aeternitas* "eternity"**: ⟦s3⟧, ⟦s5⟧, ⟦s57⟧. ***aeternus* "eternal"**: ⟦p1⟧, ⟦s2⟧, ⟦s10⟧, ⟦s12⟧, ⟦s17⟧, ⟦s18⟧, ⟦s24⟧; *coaeternus* "coeternal" ⟦s13⟧. ***perpetuus* "perpetual"**: ⟦s17⟧ only. ***interminabilis* "interminable"**: ⟦s5⟧, ⟦s12⟧, ⟦s14⟧ twice. ***infinitus* "infinite"**: ⟦s11⟧, ⟦s16⟧ three times, ⟦s18⟧; *infinitas* "infinity" ⟦s10⟧, ⟦s12⟧.
+    ***praesentarius* "present-abiding"**: ⟦s16⟧, ⟦s18⟧, ⟦s54⟧ (with *notione*). *permanendo* "by abiding" (⟦s16⟧) is another word. ***praesentia* (noun) "presence"**: ⟦s14⟧, ⟦s16⟧ three times, ⟦s18⟧, ⟦s19⟧, ⟦s50⟧, ⟦s52⟧. ***praesens* "present"**: ⟦p1⟧, ⟦s7⟧, ⟦s12⟧ twice, ⟦s22⟧, ⟦s24⟧ twice, ⟦s25⟧, ⟦s27⟧, ⟦s36⟧, ⟦s37⟧, ⟦s42⟧, ⟦s46⟧ twice, ⟦s57⟧.
+    ***providentia* "providence"**: ⟦s20⟧, ⟦s36⟧, ⟦s45⟧, ⟦s46⟧. ***praevidentia* "prevision"**: ⟦s20⟧ only, against it. ***praescientia* "foreknowledge"**: ⟦s19⟧, ⟦s46⟧; *praescius* "who foreknows" ⟦s57⟧. ***praenotio* "prenotion"**: ⟦p1⟧, ⟦s25⟧. *praenoscere* "know beforehand": ⟦s39⟧, ⟦s45⟧, ⟦s51⟧. ***potestas* "power"**: ⟦s42⟧, ⟦s45⟧.
+    ***necesse est* "it is necessary that"**: ⟦s12⟧, ⟦s31⟧ twice, ⟦s36⟧, ⟦s41⟧ (*erat*); *necessarium sit* the same, ⟦s35⟧. *necessarius* ⟦s21⟧ twice, ⟦s26⟧, ⟦s30⟧, ⟦s38⟧, ⟦s40⟧, ⟦s43⟧; *necessarie* "necessarily" ⟦s25⟧ twice; *necessitas* ⟦s22⟧, ⟦s28⟧, ⟦s29⟧ twice, ⟦s31⟧, ⟦s34⟧, ⟦s35⟧, ⟦s36⟧, ⟦s40⟧, ⟦s42⟧, ⟦s43⟧, ⟦s56⟧, ⟦s60⟧.
+15. **858A ⟦s5⟧, the definition.** *Aeternitas igitur est, interminabilis vitae tota simul et perfecta possessio.* "Eternity therefore is the possession, whole at once and perfect, of interminable life." *tota* and *perfecta* are both of *possessio*, *simul* is with *tota* alone, *interminabilis* is of *vitae*. The plate's comma after *est* is kept. Glosses: *Infinitae* for *interminabilis*; ⟦s16⟧ *Qui sit totus simul* for *praesentarium*.
+    The words return in ⟦s11⟧–⟦s12⟧ (*totum simul*, *interminabilis vitae plenitudinem totam pariter comprehendit, ac possidet*): *simul* "at once", *pariter* "together", apart.
+16. **What the necessity governs.** ⟦s12⟧ both infinitives, *assistere* and *habere*. **⟦s31⟧, the two necessities**: *simplex* "simple": it is necessary that all men be mortal; *conditionis* "of condition": **if** thou know that someone walks, it is necessary that he walk; the *if*-clause stands outside the *necesse*, as in the Latin. ⟦s35⟧ *eum tamen, cum graditur, incedere necessarium sit*: the *cum*-clause stands
+    INSIDE, "it is necessary that he, when he steps, go". ⟦s36⟧ *id esse necesse est* "it is necessary that that be", denied at once of its nature. **⟦s41⟧ *prius quoque quam fieret, necesse erat existere***: the time is with *necesse erat*, "even before it came to be, it was necessary that the one exist"; *alterum vero minime* denies that whole.
+    **The adverbials**: *ad divinam notionem refertur* / *in sua natura perpenditur* ⟦s30⟧; *ad intuitum relata divinum* / *per se considerata* ⟦s38⟧; *ad divinam notitiam referantur* / *per se considerentur* ⟦s43⟧. (*cognitio* is in none of them.) ⟦s34⟧ *non propria facit natura, sed conditionis adjectio*: "a thing's own nature", not God's; ⟦s38⟧ *per conditionem divinae notionis*, ⟦s40⟧ *propter divinae scientiae conditionem*.
+    ⟦s42⟧ *hoc … illud*, the sun and the man; *de potestate facientium* "from the power of those who do them".
+17. **860B ⟦s20⟧ *non praevidentia, sed Providentia potius***: "not prevision, but rather Providence", the plate's capital kept. *quod porro ab rebus infimis constituta … prospiciat*: *porro* "far off", and *prospicere* "see before one", as everywhere; the etymology is of *pro-*, forward and at a distance, against *prae-*, beforehand.
+    ⟦s19⟧ *praesentiam pensare*: *praesentiam* in every copy, and construed so. The denial covers *praescientiam quasi futuri*, not foreknowledge altogether: God is *praescius* at ⟦s57⟧, and the *praescientia* cannot be avoided at ⟦s46⟧.
+
+### Construal: the rest of V pr.6
+18. **⟦s1⟧ *quantum fas est***: "lawful". ⟦s2⟧ *ratione degentium* "who live by reason", as 685A (*Viventium*). ⟦s9⟧ *vivitis* "you", men in general. ⟦s10⟧ *nondum … tale* "not yet such". ⟦s11⟧ *futura nondum transacta jam non habet*: *nondum* and *jam non* share the one *habet*, which the English says twice. **⟦s13⟧ *quidam, qui … putant***: "certain men are not right, who".
+    **⟦s16⟧** the subject is the motion from *imitatur* to *permanendo*. *quibuscunque contigerit* "to whatever things it falls": the presence is what falls to them, "they seem to be" having the existence of things. ⟦s18⟧ *secundum sui naturam* the judge's (gloss *Mentis judicantis*). ⟦s24⟧ *suo … aeterno*: *praesenti* understood, "in his eternal one".
+    ⟦s25⟧ *qualia in tempore olim futura provenient* "will one day come forth". **⟦s27⟧ *ad conditionem … temporis futurarum***: "as to the condition of time". ⟦s28⟧ *quod … carere non nesciat* "does not fail to know": two negatives, both carried. ⟦s29⟧ *divini* neuter (*rebus divinis contemplandis*). ⟦s36⟧ *praesens* can be the providence or the thing; "sees anything present" takes the thing, with ⟦s37⟧.
+    ⟦s39⟧ *non evenire potuissent* "could also have not come about": the negative is with *evenire*. ⟦s48⟧, ⟦s51⟧ *vices* "vicissitudes". **⟦s52⟧ *sortitus est*** "has been allotted". ⟦s54⟧ *modum* "measure", the limit set. **⟦s56⟧ *Nec iniquae leges … proponunt***: *iniquae* is predicative, "Nor are the laws unjust, which … propose"; "Nor do unjust laws propose" would say something else.
+    It answers 842A (⟦s35⟧–⟦s36⟧ there), as ⟦s58⟧ answers 842B. ⟦s59⟧–⟦s60⟧ *vos* "you": she turns from Boethius to all men, and the work closes in the plural.
+
+### *animus*, *mens*, *beatitudo*
+***animus*, all "mind"**: 852A V m.4 l.16 (pl.), 853A l.31, 854A 0027 ⟦s1⟧ twice, 857A V m.5 l.14, 862C 0028 ⟦s59⟧ (*animum sublevate*). *mens* stands beside it in one sentence at **854A** (*animi agentis vigorem … actum mentis provocet … animus … actum suae mentis*) and at **857A** (*feras animum quoque, ne … sidat mens*), and in the next sentence at 853A. In none are the two set against each other: they are one thing under two names (V m.4 has
+*vires animi* and *mentis vigor* of the same act), so "mind" for both, by the ruling on 770A. *beatitudo*, *felicitas* and their kin do not occur.
+
+### Negations
+Counted by machine per sentence, Latin against English, then every mismatch read. All of form: 0026 ⟦s4⟧ *aliunde … nisi* "from anywhere else, than"; ⟦s28⟧ *desit* "is lacking"; ⟦s42⟧ one *Neque* over three verbs, "neither … nor … nor"; 0027 ⟦s7⟧ *nonne* "should we not"; 0028 ⟦s12⟧ *absit* "absent"; ⟦s28⟧ *carere* "lacks"; ⟦s39⟧ *procul dubio*, ⟦s42⟧ *dubio procul* "without doubt".
+
+### Owed to stint 10
+- 208 p435 (863/864): the VARIAE LECTIONES begin there, seen for the end of the work, not collated. The number 331,11 (crux 5).
+
 ## STINT TABLE (proposed; every stint ends at a section boundary)
 
 | stint | chunks | cols | our PDF pages | words | holds |
@@ -1028,3 +1143,4 @@ Counted by machine per sentence, Latin against English, then every mismatch read
 | 10 | 0029–0030 | 863A–870A | 437–440 | 2,992 | VARIAE LECTIONES |
 
 Words are the chunker's (numerals and signs counted). A section's opening lines can stand on the page before its first anchor: open the page the section begins on.
+- **Orchestrator rulings 2026-12-22, stint 9:** *notitia* "knowing" at 854B, 855A, 862A ("divine acquaintance" misled). 858A: the plate's comma after *est* is not carried ("Eternity therefore is the possession, …"): a point of the printer's, no turn of the construction. *mens* / *animus* both "mind" at 854A, 857A: CONFIRMED.

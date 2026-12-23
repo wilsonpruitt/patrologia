@@ -12,6 +12,7 @@ Wilson 2026-12-22: "Opus go" (≈3.5M; text tier only). Brief `data/briefs/BOETH
 | 6 | 0015–0018 (771B–797A, Book IV opens) | 3,661 | none | 14 pages on 208; 4 metre notes; Parmenides line 781B read in all copies = text; eight leads: base stands in all; P62 (our own P45 left *neminem em*, 781A) APPLIED by the orchestrator, TEI patch and chunk; 795A ellipsis, 785A *liquerit* "until", 786A *occĭdit*: crux; *infirmitas* "infirmity" beside *imbecillitas* "weakness" in IV pr.2; 31 glossary rows; 208 p402 from IV pr.3 owed to 0019 |
 | 7 | 0019–0022 (797B–820B) | 3,764 | d 806A *est … est*; d 817C *Atqui qui* (dittography; both in all copies) | 12 pages on 208; 3 metre notes; Greek 819A, 820B = text; leads settled, base stands; no pending patch (next P63); 808A *relictas*, 819B *emendat*: number slips, crux; 818C *hinc* construes; 812A unidentified point: crux, no patch (ruled); *orbis* and *circulus* both "circle", *cardo* "hinge"; 37 glossary rows; 208 p413 from IV m.6 owed to 0023 |
 | 8 | 0023–0025 (820C–846A, Book V opens) | 2,798 | sic 842B *disceptum* (non-word, all copies) | 14 pages on 208; 5 metre notes; Greek 837A = text; P63 836A *divina*→*divinae speculatione*, P64 826A stop, P65 833A comma pending (by hand, no re-stamp); leads settled, base stands; 840A *opinio, quoniam sedet* "that he sits"; 826A *Foederat* "Covenants": crux; ~38 glossary rows; 208 p426 from V pr.4 owed to 0026 |
+| 9 | 0026–0028 (846B–862C, end of the *Consolation*) | 2,930 | none | 9 pages on 208; 2 metre notes; text ends 862C *cuncta cernentis.*, no *Finis*; VARIAE LECTIONES open the next page; P66 860A comma→stop (E11) pending; crux 14 lists every eternity/providence/necessity site for the blind read, crux 16 what each *necesse* governs; definition of eternity literal; *notitia* "knowing" (ruled); 29 glossary rows; bold 341 in the NOTAE; ⚠ for 0030: entry 331,11 looks misnumbered |
 
 ## Orchestrator rulings
 - 2026-12-22 *aevum*, *animus*: Wilson, see `translate/boethius-verse/GLOSSARY.md`.
@@ -35,4 +36,4 @@ Wilson 2026-12-22: "Opus go" (≈3.5M; text tier only). Brief `data/briefs/BOETH
 - ⚠ The injector strips the 39 metre notes if it touches the stamped chunks: see the end of the brief. Regeneration check 2026-12-22: 31/31 bodies identical.
 - About draft: one line on III m.9 *ab aevo* "from everlasting" ("from eternity" the other rendering).
 - Plate reads (files a–j) to merge into `data/plate-reads.json` after the stints; until then plate-gate fails on the `[sic:]` sites (690A, 842B), both read at the plate.
-- Fold: P55–P65 (P62 applied).
+- Fold: P55–P66 (P62 applied).

@@ -1,0 +1,101 @@
+{
+ "_note": "Stint-scoped plate-read record, D1 stint 9 for 7747, 2026-12-22. MERGE INTO data/plate-reads.json under works.7747. TEXT TIER ONLY (Wilson 2026-12-19): the NOTAE were never collated. PAGE NUMBERS ARE THOSE OF THE BASE COPY (208), as in files b to h. p426 was also entered by stint 8 for V m.3.",
+ "7747": {
+  "series": "pl",
+  "volume": 63,
+  "scan": "raw/scans/pl063-w2/patrologiaecurs208unkngoog.pdf (BASE); PDF page = (column + 7)/2, p426 = 845/846 to p434 = 861/862, no break",
+  "second_witness": "raw/scans/pl063-w2/patrologiaecurs204unkngoog.pdf, (column + 15)/2, and raw/scans/pl063/pl063.pdf, (column + 11)/2, the other printing: both compared by OCR over the range; crops of both seen at 600 dpi at 848, 850, 852, 860, 861, 862; the page 861/862 of pl063.pdf also viewed whole for the end of the work",
+  "reads": [
+   {
+    "page": "p426",
+    "from": "0845A",
+    "to": "0846D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "845 / 846",
+    "found": "208 (base), text tier collated word by word (chunks 0026-0028); the NOTAE were not collated; V pr.4 only (V m.3 on this page: stint 8): head 334, argument, first three lines of the prose; lettered glosses read; no difference from the TEI"
+   },
+   {
+    "page": "p427",
+    "from": "0847A",
+    "to": "0848D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "847 / 848",
+    "found": "208 (base), text tier collated word by word (chunks 0026-0028); the NOTAE were not collated; V pr.4, bold 335, 336; lettered glosses read; 848A aurigae has a semicolon in 208 and 204, a colon in the witness (p429) and the TEI: point only; no difference in a word"
+   },
+   {
+    "page": "p428",
+    "from": "0849A",
+    "to": "0850D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "849 / 850",
+    "found": "208 (base), text tier collated word by word (chunks 0026-0028); the NOTAE were not collated; end of V pr.4, bold 337, 338; V m.4 (339): argument and ll.1-2, its asterisk metre note read and checked against the [cn:]; INTERPRETATIO begun; no difference from the TEI"
+   },
+   {
+    "page": "p429",
+    "from": "0851A",
+    "to": "0852D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "851 / 852",
+    "found": "208 (base), text tier collated word by word (chunks 0026-0028); the NOTAE were not collated; V m.4 ll.3-24, bold 340; INTERPRETATIO read; bold 341 seen inside the NOTAE (851C), so absent from our text as conventions 4 says; no difference from the TEI"
+   },
+   {
+    "page": "p430",
+    "from": "0853A",
+    "to": "0854D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "853 / 854",
+    "found": "208 (base), text tier collated word by word (chunks 0026-0028); the NOTAE were not collated; V m.4 ll.25-40, bold 342, end of its INTERPRETATIO read; V pr.5 (343) begins; lettered glosses read; no difference from the TEI"
+   },
+   {
+    "page": "p431",
+    "from": "0855A",
+    "to": "0856D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "855 / 856",
+    "found": "208 (base), text tier collated word by word (chunks 0026-0028); the NOTAE were not collated; end of V pr.5, bold 344, 345; V m.5 (346): argument and ll.1-7, bold 347, its asterisk metre note read and checked against the [cn:]; INTERPRETATIO read; no difference from the TEI"
+   },
+   {
+    "page": "p432",
+    "from": "0857A",
+    "to": "0858D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "857 / 858",
+    "found": "208 (base), text tier collated word by word (chunks 0026-0028); the NOTAE were not collated; V m.5 ll.8-15, end of its INTERPRETATIO read; V pr.6 (348) begins; lettered glosses read; the definition of eternity 858A as the TEI has it, comma after est; no difference from the TEI"
+   },
+   {
+    "page": "p433",
+    "from": "0859A",
+    "to": "0860D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "859 / 860",
+    "found": "208 (base), text tier collated word by word (chunks 0026-0028); the NOTAE were not collated; V pr.6, bold 349, 350; lettered glosses read; 860A videantur, Quoniam: comma in 208 and 204 p437, full stop in the witness p435: P66 pending; 860C solem (witness solum); otherwise no difference from the TEI"
+   },
+   {
+    "page": "p434",
+    "from": "0861A",
+    "to": "0862D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "861 / 862",
+    "found": "208 (base), text tier collated word by word (chunks 0026-0028); the NOTAE were not collated; end of V pr.6, bold 351, 352; lettered glosses read; 861C proficiscuntur (witness p436 profiscuntur); 862B videatur (witness videantur); the text tier ends at cernentis, col. 862, level with band C-D, with no Finis or Explicit; INTERPRETATIO and NOTAE follow and a short centred rule closes the page; no difference from the TEI"
+   }
+  ]
+ }
+}
