@@ -20,3 +20,17 @@ Book I = **90011** (31 chunks, 330 marks). ⚠ 9177 itself is no longer chunked 
 Turn counts equal the setup's (Book I 183 / 185, with M. 0494A, 0512B and D. 0494A). Title block in chunk 0000 is a PLACEHOLDER until the sweep reads n256.
 ## Book I letter sweep (Sonnet), brief `data/briefs/E9-SWEEP-BRIEF.md`: ✅ DONE (0.30M + readers not metered): 29 letter/punctuation patches + title block, all applied (33 in `90011.json`); 170 `?` rows (40 never looked at) go to the stints as `SETTLE-S0N.tsv`
 ## Book I round 1: stints S01–S03 (Opus) RUNNING; then harmonise, S04–S05, harmonise, merge, blind read, build
+- **S01 DONE** (0.45M measured; 189 note rows, 188 place; 6 `[var:]`, 1 `[cj:]`) · **S02 DONE** (0.40M; 205 rows, all place; 1 `[var:]`, 1 `[cj:]`). Coordinator read 0459C, 0461C, 0462B, 0470C against the Latin: negations right.
+### Coordinator rulings after S01/S02 (bind the harmoniser and S04–S05)
+1. Sweep patches **withdrawn** (S02, E11 / worn type): 0472B *vocatur. numeros*, 0462B *arbitror.*, 0471B *solum modo*. Remove from `90011.json` once S03 is in (no re-chunk while a stint reads the Latin).
+2. 0439 *differant*: `[cj:]` stands (the bull forbids delay; as printed it orders it). 3. n260 key 10: `vl-prose` with `[nt:]` stands (a whole added question). 4. 0443B: as printed, crux.
+5. 0470C *nisi ut … perveniat, appetit*: does not construe on either copy → `[cj: *nisi*; read *nihil nisi*, "nothing except"]`, English "seeks nothing except that it may arrive …".
+6. *sermo* "speech" (E23), Ps 147 included. *nihil aliud nisi* "nothing other than" everywhere; *nihil aliud praeter* "nothing other besides". *ac per hoc* "and through this".
+7. *appetere*: "seek" (place, quantity: beside *desiderare* "desire"). *novissimus* "last" in Scripture and for order, never "newest". *cognoscere* "know", *cognitio* "knowledge" unless a sentence sets it against *scire / scientia*:
+   harmoniser checks E3/E7 first and reports if they bind otherwise. *suadere* "urge", *censere* "be of opinion", *superare* "surpass", *exuperare* "exceed", *intentio* "intention": as S01.
+8. Greek in the English = Greek in the (patched) Latin, accent for accent; the harmoniser checks by script.
+- **S03 DONE** (213 rows, all anchor; no markers). ⚑ **Lyon `LN69JIR37F8C` is ANOTHER PRINTING of PL 122** (line breaks differ at 0477A, 0480B–C), clean to both edges, and has readings our TEI has and the
+  archive / Michigan / Princeton printing lacks (0472B *vocatur, et numeros*; 0481D *comprehensum.*). Working hypothesis (A5/D1 precedent): **our TEI transcribes the Lyon printing**, so Lyon is the BASE for letter questions and the other is the witness (E11).
+  Every sweep patch is being re-tested on Lyon before it stands (`reports/LYON-CHECK-I.md`).
+9. S03's flags: *certus* "fixed", *incorporalis* "incorporal" / *incorporeus* "incorporeal", *conditio* "founding", *Num* "Can it be that …?", *concludere* enclose/conclude: accepted unless E3/E7 bind otherwise.
+   *verbi gratia* AND *exempli gratia* "for example". *perspicere* "see clearly"; *percipere* "perceive". *putare* "suppose". 0486C, 0481C, 0480C as printed, cruces.

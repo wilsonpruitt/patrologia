@@ -1,0 +1,100 @@
+{
+  "_note": "Stint-scoped plate reads for 90011 chunks 0013-0018 (stint S03). Merge into data/plate-reads.json. Notes: data/briefs/90011-PLATE-NOTES-S03.tsv (213 rows: 209 vl, 3 vl-prose, 1 fn). Nothing injected.",
+  "series": "pl",
+  "volume": 122,
+  "scan": "archive.org patrologiaecurs113unkngoog, page/n<LEAF>.jpg",
+  "page_map": "PAGE-MAP.tsv; 473/474 and 479/480 are not in the archive scan.",
+  "second_witness": "Google Books Lyon LN69JIR37F8C, every page whole: clean to both edges, and A DIFFERENT SETTING OF TYPE from the archive / Michigan / Princeton copies (line breaks differ at 0477A lines 2-3 and 0480B-C). Michigan AXTYAAAAMAAJ in addition where named. Word level only.",
+  "reads": [
+    {
+      "from": "0472C",
+      "to": "0472D",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "n272",
+      "source": "archive n272, corners 471 / 472; Google Lyon LN69JIR37F8C PA471; Michigan PA471",
+      "found": "Right-hand line ends blotted on the archive, whole on Lyon. No difference from our Latin in 0472B (§ 26) to D. VL 16-18 recovered (1-15 are S02's). NOTAE: checked zero."
+    },
+    {
+      "from": "0473A",
+      "to": "0474D",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "PA473",
+      "source": "Google Lyon LN69JIR37F8C PA473, corners 473 / 474; Michigan PA473; Princeton PA473 (foot). NOT in the archive scan: word level only",
+      "found": "No difference. VL 1-27 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0475A",
+      "to": "0476D",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "n274",
+      "source": "archive n274, corners 475 / 476 (475 damaged); Google Lyon LN69JIR37F8C PA475, corners whole",
+      "found": "No difference. VL 1-26, NOTA a recovered."
+    },
+    {
+      "from": "0477A",
+      "to": "0478D",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "n275",
+      "source": "archive n275, corners 477 / 478; Google Lyon LN69JIR37F8C PA477; Michigan PA477 (0478B)",
+      "found": "No difference. 0478B antem: turned letter on archive and Lyon, as in our Latin (E12). VL 1-26 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0479A",
+      "to": "0480D",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "PA479",
+      "source": "Google Lyon LN69JIR37F8C PA479, corners 479 / 480; Michigan PA479 (whole). NOT in the archive scan: word level only",
+      "found": "No difference. VL 1-23 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0481A",
+      "to": "0482D",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "n277",
+      "source": "archive n277, corners [clipped] / 482; Google Lyon LN69JIR37F8C PA481, corners 481 / 482",
+      "found": "ONE: 0481D comprehensum. — Lyon prints the full stop, archive and Michigan do not; the letter-sweep patch that removed it is to be withdrawn (E11). VL 1-22 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0483A",
+      "to": "0484D",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "n278",
+      "source": "archive n278, corners 483 / [clipped]; Google Lyon LN69JIR37F8C PA483, corners 483 / 484; Michigan PA483 and Princeton PA483 (foot)",
+      "found": "No difference. The archive leaf loses the right edge of col. 484; read on Lyon. VL 1-29 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0485A",
+      "to": "0486D",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "n279",
+      "source": "archive n279, corners [clipped] / 486; Google Lyon LN69JIR37F8C PA485, corners 485 / 486",
+      "found": "No difference. The archive leaf loses the left edge of col. 485; read on Lyon. ouod (0485D) on both: tail of q lost (E12). VL 1-24 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0487A",
+      "to": "0488D",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "n280",
+      "source": "archive n280, corners 487 / [clipped]; Google Lyon LN69JIR37F8C PA487, corners 487 / 488",
+      "found": "No difference. The archive leaf loses the right edge of col. 488; read on Lyon. VL 1-21 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0489A",
+      "to": "0490A",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "n281",
+      "source": "archive n281, corners [clipped] / 490; Google Lyon LN69JIR37F8C PA489, corners 489 / 490",
+      "found": "No difference to the end of § 47. The archive leaf loses the left edge of col. 489; read on Lyon. VL 1-11 recovered (12-22, from § 48 on, are S04's). NOTAE: checked zero."
+    }
+  ]
+}

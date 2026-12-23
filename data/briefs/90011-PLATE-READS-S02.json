@@ -1,0 +1,91 @@
+{
+  "_note": "Stint-scoped plate reads for 90011 chunks 0006–0012 (stint S02). Merge into data/plate-reads.json. Notes: data/briefs/90011-PLATE-NOTES-S02.tsv (205 rows, 204 vl, 1 vl-prose, 0 fn; all 205 inject on a scratch copy). Nothing injected into the Latin.",
+  "series": "pl",
+  "volume": 122,
+  "scan": "archive.org patrologiaecurs113unkngoog, page/n<LEAF>.jpg",
+  "page_map": "PAGE-MAP.tsv; leaf = (odd column + 73) / 2 holds n264–n272, corners read on each leaf (damaged but unambiguous on n264, n266, n269, whose text and order fix them).",
+  "second_witness": "Google Books Michigan AXTYAAAAMAAJ, whole page, every leaf. Word level only.",
+  "reads": [
+    {
+      "from": "0455A",
+      "to": "0456D",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "n264",
+      "source": "archive n264, corners 455 / 456; Google Michigan PA455, same corners",
+      "found": "Text collated word by word: right-hand line ends clipped on the archive, read on Michigan. No difference from our Latin; *contr.dicere* broken a. VARIAE LECTIONES 1–25 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0457A",
+      "to": "0458D",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "n265",
+      "source": "archive n265, corners 457 / 458; Google Michigan PA457, same corners",
+      "found": "Text collated word by word: No word differs; accent of ἑτερούσιον (patch). VARIAE LECTIONES 1–20 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0459A",
+      "to": "0460D",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "n266",
+      "source": "archive n266, corners 459 / 460; Google Michigan PA459, same corners",
+      "found": "Text collated word by word: *qualitates* (ours *qualitales*), three accents (patches); right line ends on Michigan. VARIAE LECTIONES 1–22 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0461A",
+      "to": "0462D",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "n267",
+      "source": "archive n267, corners 461 / 462; Google Michigan PA461, same corners",
+      "found": "Text collated word by word: no word differs; *arbitror* comma worn (reverse the sweep's point); left edge inked on the archive, read on Michigan. VARIAE LECTIONES 1–25 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0463A",
+      "to": "0464D",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "n268",
+      "source": "archive n268, corners 463 / 464; Google Michigan PA463, same corners; Princeton PA463 for single spots",
+      "found": "Text collated word by word: ἕξις for ἕζις (patch); line ends of 0464C–D on Michigan. VARIAE LECTIONES 1–24 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0465A",
+      "to": "0466D",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "n269",
+      "source": "archive n269, corners 465 / 466; Google Michigan PA465, same corners",
+      "found": "Text collated word by word: no difference. VARIAE LECTIONES 1–26 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0467A",
+      "to": "0468D",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "n270",
+      "source": "archive n270, corners 467 / 468; Google Michigan PA467, same corners",
+      "found": "Text collated word by word: no difference; the second DISC. at 0467B is on the plate. VARIAE LECTIONES 1–24 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0469A",
+      "to": "0470D",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "n271",
+      "source": "archive n271, corners 469 / 470; Google Michigan PA469, same corners; Princeton PA469 for single spots",
+      "found": "Text collated word by word: no difference; left edge blotted on the archive, read on Michigan. VARIAE LECTIONES 1, 1*, 2–23 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0471A",
+      "to": "0472B",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "n272",
+      "source": "archive n272, corners 471 / 472; Google Michigan PA471, same corners; Princeton PA471 for single spots",
+      "found": "Text collated word by word: SEAM leaf: read to *ea vero pati.* (end of § 25). 0472B *vocatur, et* and 0471B *solummodo*: see the patches file. Keys 16–18 stand in § 26 on and are left to S03. VARIAE LECTIONES 1–15 of 18 recovered. NOTAE: checked zero."
+    }
+  ]
+}
