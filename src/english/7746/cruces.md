@@ -445,7 +445,7 @@ before the next column mark, and f121–f124 stand after both `[1166C]` and `[11
 | f03 | 1091B | figure | pl063 p. 549 | Longitudo. Latitudo. Latitudo. Longitudo. 12, 24, 48, 96; 20, 40, 80, 160; 28, 56, 112, 224; 36, 72, 144, 288. 576, 1152, 2304, 1600, 6400, 3200; 80, 40, 48, 56, 112, 96; 160, 320, 384, 448, 224, 192; 2726 (read 6272), 5184, 20736, 10368. (?) (?) (?) (?) (?) (?) (?) (?) | traced from the pl063.pdf printing; --threshold 175 (the tracer's 150 breaks the pencil-thin lines); the hand-lettered rosette: a 4 by 4 square of numbers with an arched lobe on each side; Longitudo above and below, Latitudo at either side, set in type, the rest drawn by hand. Eight tiny words, two at the foot of each lobe (apparently one word repeated), cannot be read in either printing at 1200 dpi: (?). The block is the same in both printings. The numbers are sums (left, right) and products (above, below) of the square; 2726 in the lower lobe should be 6272 = 28 x 224 = 56 x 112 |
 | f04 | 1102A | table | pl063 p. 554 | – | traced from the pl063.pdf printing |
 | f05 | 1102C | table | pl063 p. 554 | – | traced from the pl063.pdf printing |
-| f06 | 1103B-1104B | table | pl063 p. 555 | Tetragona. Longitudo. Secunda unitas. Prima unitas. Latitudo. Latitudo. Tertia unitas. Secunda unitas. Longitudo. Tetragona. | traced from the pl063.pdf printing; heads above, at the left, at the right and below, in that order in the caption; set across the full width of the page; a small x at two corners of each diagonal cell 1, 4, 9 ... 100 marks the tetragons, and is not transcribed in the cells |
+| f06 | 1103B-1104B | table | pl063 p. 555 | Tetragona. Longitudo. Secunda unitas. Prima unitas. Latitudo. Latitudo. Tertia unitas. Secunda unitas. Longitudo. Tetragona. | traced from the pl063.pdf printing; heads above, at the left, at the right and below, in that order in the caption; set across the full width of the page; a small x at two corners of each diagonal cell 1, 4, 9 ... 100 marks the tetragons: set in the cells as raised and lowered x |
 | f07 | 1106D | table | pl063 p. 556 | – | traced from the pl063.pdf printing |
 | f08 | 1108C | table | pl063 p. 557 | – | traced from the pl063.pdf printing |
 | f09 | 1108C | table | pl063 p. 557 | – | traced from the pl063.pdf printing |
@@ -1500,3 +1500,13 @@ Every caption phrase of the 124 figures and every label of the English twins com
 | *gemina* | 0022 p1 s2 | two | twofold | by sense |
 | *continuo* (adverb) | 8 places | forthwith (0002), straightway | – | slip, slight, in the one place |
 | *transcurro; transmitto* | 0000 | run through; send over | – | by sense |
+
+## After the blind read (orchestrator, 2026-12-23)
+Two readers, 21 findings; no negation dropped, added or moved; every stated number worked from the English.
+- **Fixed in the English:** 1079D *recte* with *intuentis*; 1083A *illa* is music; 1101C *primo pari* "the first even"; **1105B** the numbers go with the pair before them (*secundum duobus, tertius tertium
+  tribus*): the page's comma is misplaced (supersedes S97); 1117C comma; 1119C *constituta* is arithmetic; 1125C *numeri*; 1131B *qui … quam*; 1136C *duos primos* "two, the first"; 1143B *primam*, and *magna* as
+  predicate; 1149C the differences make up the four; 1161D *eorum* is the ancients (supersedes S272).
+- **Marker added:** 1142D *vel*, read *et* (supersedes S218 and the ruling of the same day: as printed the sentence states a false origin for six).
+- **Left, crux only:** 1084A *latus*, 1092D *numerorum*, 1087B *imperfectosque* (*perfectosque* wanted? The word is clear on the page; the lessened numbers are indeed imperfect), 1115B *perficiens*, 1123A *primi anguli*.
+- **Conformed to §0** (stint 11's list): *vinco* 1087A, *transcendo* 1088C, *praetermitto* 1081C, *discrepo* ×5, *reddo* ×2, *perficio* 1089B, *conjunctio* ×2, *conficio* ×2, *continuo* 1085A.
+- **Joined across a printed stop:** 1150B–C (0026 ⟦p2⟧⟦s2⟧–⟦s4⟧), 1154A (0027 ⟦p2⟧⟦s1⟧–⟦s2⟧). Left as the text's own breaks: 1146C, 1156D.

@@ -18,6 +18,8 @@ const read = f => fs.readFileSync(path.join(ROOT, f), 'utf8');
 
 // Recently Englished is editorial: newest first. Prepend when a work ships.
 const RECENT = [
+  // — 2026-12-23 session: Boethius, On Arithmetic, PL 63.1079A–1167A (7746), two books, with Migne's 74 tables and 50 diagrams.
+  'pl/63/de-arithmetica',
   // — 2026-12-22 session: Boethius, The Consolation of Philosophy, PL 63.579D–870A (7747), five books, the thirty-nine poems line for line, with Migne's metre notes and the various readings.
   'pl/63/de-consolatione-philosophiae',
   // — 2026-12-22 session: Boethius's second commentary on Aristotle's On Interpretation, PL 64.393A–640A (7770), six books on his own translation: name and verb, affirmation and negation, future contingents, infinite names, transposition, modal propositions and their consequences, contrary opinions.

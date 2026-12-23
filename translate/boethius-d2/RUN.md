@@ -50,4 +50,9 @@ Stint table: 2 = 0001–0003 · 3 = 0004–0007 · 4 = 0008–0010 · 5 = 0011�
 ## After the stints (2026-12-23)
 - FOLDED by the orchestrator: P38–P52 (144 patches, audit clean; the paragraph splits relabelled "Split 1–92" to free the numbers); f47 anchor *sescupli*; f62, f63 notes. Regeneration from TEI + patches + figures: 32/32 bodies identical.
 - Blind read: 2 Opus readers (A 0000–0015, B 0016–0031), brief `data/briefs/7746-BLIND-READ-BRIEF.md`.
-- Burn: stints ≈3.64M (691+299+210+257+303+253+291+352+283+295+401K).
+- Blind read DONE (A 0–15 ≈248K, B 16–31 ≈263K): 21 findings, 0 negation, 0 crossed terms; 12 of ours fixed by the orchestrator, `[cj:]` added 1142D *vel*; slips of stint 11 conformed; dispositions in cruces "After the blind read"; data/polarity/7746.json.
+- Plate reads merged (99); plate-gate OK; index, RECENT line, DRAFT About; preflight now ignores `*.rules.tsv`.
+- **Built locally**: /pl/63/de-arithmetica/, **preflight 13/13**; f02, f03, f06, f38, f62, f80, f86, f120 seen rendered in both columns. f06 now carries the diagonal x's.
+- Burn: **≈4.15M** all in (stints 3.64 + blind read 0.51), orchestrator apart, against ≈4M estimated.
+- ⬜ Wilson: read the DRAFT About → strip DRAFT → englishState ours on work 2753 → ONE deploy → push.
+- Stint burn: stints ≈3.64M (691+299+210+257+303+253+291+352+283+295+401K).

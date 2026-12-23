@@ -320,7 +320,7 @@ run('plate figures (PG) — every figure row is in the Greek + English chunks, t
   const bad = []; let figs = 0, works = 0;
   const reg = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/pg-works.json'), 'utf8')).works;
   const kt = new Map([...fs.readFileSync(path.join(ROOT, 'scripts/kt-to-site.py'), 'utf8').matchAll(/^\s*'([a-z0-9-]+)':\s*dict\([^\n]*?\bkey='([^']+)'/gm)].map(m => [m[1], m[2]]));
-  for (const f of fs.readdirSync(dir).filter(f => f.endsWith('.tsv') && !/^[0-9]+\.tsv$/.test(f))) {
+  for (const f of fs.readdirSync(dir).filter(f => f.endsWith('.tsv') && !f.endsWith('.rules.tsv') && !/^[0-9]+\.tsv$/.test(f))) {
     const name = f.replace('.tsv', '');
     const ids = fs.readFileSync(path.join(dir, f), 'utf8').split('\n').filter(l => l.trim() && !l.startsWith('#')).slice(1)
       .map(l => l.split('\t')[0].trim()).filter(Boolean);

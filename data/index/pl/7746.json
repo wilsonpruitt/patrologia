@@ -1,0 +1,564 @@
+{
+  "generated": "scripts/index-work.mjs",
+  "workIdno": 2753,
+  "textIdno": 7746,
+  "title": "De arithmetica",
+  "authors": [
+    "Boetius"
+  ],
+  "authorsDisplay": [
+    "Boethius"
+  ],
+  "series": "pl",
+  "volume": 63,
+  "colFirst": "1079a",
+  "colLast": "1167a",
+  "counts": {
+    "scripture": 0,
+    "fontes": 0,
+    "heads": 89,
+    "headnotes": 0,
+    "unparsed": 0
+  },
+  "scripture": [],
+  "fontes": [],
+  "heads": [
+    {
+      "la": "PRAEFATIO.",
+      "column": "1079a",
+      "chunk": 0,
+      "en": "PREFACE."
+    },
+    {
+      "la": "LIBER PRIMUS.",
+      "column": "1080c",
+      "chunk": 0,
+      "en": "BOOK ONE."
+    },
+    {
+      "la": "CAPUT PRIMUM. Divisio mathematicae.",
+      "column": "1080c",
+      "chunk": 1,
+      "en": "CHAPTER ONE. Division of mathematics."
+    },
+    {
+      "la": "CAPUT II. De substantia numeri.",
+      "column": "1083a",
+      "chunk": 1,
+      "en": "CHAPTER II. Of the substance of number."
+    },
+    {
+      "la": "CAPUT III. De diffinitione et divisione numeri, et diffinitione paris et imparis.",
+      "column": "1083c",
+      "chunk": 2,
+      "en": "CHAPTER III. Of the definition and division of number, and the definition of even and odd."
+    },
+    {
+      "la": "CAPUT IV. Diffinitio numeri paris et imparis secundum Pythagoram.",
+      "column": "1083d",
+      "chunk": 2,
+      "en": "CHAPTER IV. Definition of even and odd number according to Pythagoras."
+    },
+    {
+      "la": "CAPUT V. Alia secundum antiquiorem modum diffinitio paris et imparis.",
+      "column": "1084b",
+      "chunk": 2,
+      "en": "CHAPTER V. Another definition of even and odd according to a more ancient manner."
+    },
+    {
+      "la": "CAPUT VI. Diffinitio paris et imparis per alterutrum.",
+      "column": "1085a",
+      "chunk": 2,
+      "en": "CHAPTER VI. Definition of even and odd through each other."
+    },
+    {
+      "la": "CAPUT VII. De principalitate unitatis.",
+      "column": "1085a",
+      "chunk": 2,
+      "en": "CHAPTER VII. Of the principality of unity."
+    },
+    {
+      "la": "CAPUT VIII. Divisio paris numeri",
+      "column": "1085c",
+      "chunk": 2,
+      "en": "CHAPTER VIII. Division of the even number"
+    },
+    {
+      "la": "CAPUT IX. De numero pariter pari ejusque proprietatibus.",
+      "column": "1085d",
+      "chunk": 3,
+      "en": "CHAPTER IX. Of the evenly even number and its properties."
+    },
+    {
+      "la": "CAPUT X. De numero pariter impari ejusque proprietatibus.",
+      "column": "1087d",
+      "chunk": 4,
+      "en": "CHAPTER X. Of the evenly odd number and its properties."
+    },
+    {
+      "la": "CAPUT XI. De numero impariter pari ejusque proprietatibus, et descriptionis ad impariter paris, in latitudine, in longitudine, ad pariter paris naturam pertinentis, expositio.",
+      "column": "1089b",
+      "chunk": 5,
+      "en": "CHAPTER XI. Of the oddly even number and its properties, and an exposition of the description pertaining to that of the oddly even, in breadth, in length, to the nature of the evenly even."
+    },
+    {
+      "la": "CAPUT XII. Descriptionis ad impariter paris, in latitudine, in longitudine, ad pariter paris naturam pertinentis expositio.",
+      "column": "1091b",
+      "chunk": 5,
+      "en": "CHAPTER XII. An exposition of the description pertaining to that of the oddly even, in breadth, in length, to the nature of the evenly even."
+    },
+    {
+      "la": "CAPUT XIII. De numero impari ejusque divisione",
+      "column": "1092a",
+      "chunk": 5,
+      "en": "CHAPTER XIII. Of the odd number and its division"
+    },
+    {
+      "la": "CAPUT XIV. De primo et incomposito.",
+      "column": "1092b",
+      "chunk": 6,
+      "en": "CHAPTER XIV. Of the first and incomposite."
+    },
+    {
+      "la": "CAPUT XV. De secundo et composito.",
+      "column": "1093a",
+      "chunk": 6,
+      "en": "CHAPTER XV. Of the second and composite."
+    },
+    {
+      "la": "CAPUT XVI. De eo qui per se secundus et compositus, ad alium primus et incompositus est.",
+      "column": "1093c",
+      "chunk": 6,
+      "en": "CHAPTER XVI. Of that which in itself is second and composite, toward another first and incomposite."
+    },
+    {
+      "la": "CAPUT XVII. De primi et incompositi, secundi et compositi, et ad se quidem secundi et compositi, ad alterutrum vero primi et incompositi procreatione.",
+      "column": "1094a",
+      "chunk": 7,
+      "en": "CHAPTER XVII. Of the procreation of the first and incomposite, of the second and composite, and of that which toward itself, indeed, is second and composite, but toward each other first and incomposite."
+    },
+    {
+      "la": "CAPUT XVIII. De inventione eorum numerorum, qui ad se secundi et compositi sunt, ad alios vero relati, primi et incompositi.",
+      "column": "1096a",
+      "chunk": 8,
+      "en": "CHAPTER XVIII. Of the finding of those numbers which toward themselves are second and composite, but, related to others, first and incomposite."
+    },
+    {
+      "la": "CAPUT XIX. Alia partitio paris secundum perfectos, imperfectos et ultra quam perfectos.",
+      "column": "1096d",
+      "chunk": 8,
+      "en": "CHAPTER XIX. Another partition of the even according to the perfect, the imperfect and the more than perfect."
+    },
+    {
+      "la": "CAPUT XX. De generatione numeri perfecti.",
+      "column": "1098a",
+      "chunk": 9,
+      "en": "CHAPTER XX. Of the generation of the perfect number."
+    },
+    {
+      "la": "CAPUT XXI. De relata ad aliquid quantitate.",
+      "column": "1099b",
+      "chunk": 9,
+      "en": "CHAPTER XXI. Of quantity related to something."
+    },
+    {
+      "la": "CAPUT XXII. De speciebus majoris inaequalitatis et minoris.",
+      "column": "1099d",
+      "chunk": 9,
+      "en": "CHAPTER XXII. Of the species of the greater inequality and of the lesser."
+    },
+    {
+      "la": "CAPUT XXIII. De multiplici ejusque speciebus, earumque generationibus.",
+      "column": "1100a",
+      "chunk": 10,
+      "en": "CHAPTER XXIII. Of the multiple and its species, and of their generations."
+    },
+    {
+      "la": "CAPUT XXIV. De superparticulari, ejusque speciebus, earumque generationibus.",
+      "column": "1101c",
+      "chunk": 10,
+      "en": "CHAPTER XXIV. Of the superparticular, and its species, and of their generations."
+    },
+    {
+      "la": "CAPUT XXV. De quodam utili ad cognitionem superparticularibus accidente.",
+      "column": "1102d",
+      "chunk": 10,
+      "en": "CHAPTER XXV. Of a certain thing, useful for the knowledge of them, that befalls the superparticulars."
+    },
+    {
+      "la": "CAPUT XXVI. Descriptio per quam docetur caeteris inaequalitatis speciebus antiquiorem esse multiplicem, et digestae formulae ratio et expositio.",
+      "column": "1103a",
+      "chunk": 11,
+      "en": "CHAPTER XXVI. A description by which it is taught that the multiple is more ancient than the other species of inequality, and an account and exposition of the formula set out."
+    },
+    {
+      "la": "CAPUT XXVII. Ratio atque expositio digestae formulae.",
+      "column": "1104b",
+      "chunk": 11,
+      "en": "CHAPTER XXVII. An account and exposition of the formula set out."
+    },
+    {
+      "la": "CAPUT XXVIII. De tertia inaequalitatis specie quae dicitur superpartiens, deque speciebus ejus, earumque generationibus.",
+      "column": "1106a",
+      "chunk": 12,
+      "en": "CHAPTER XXVIII. Of the third species of inequality, which is called superpartient, and of its species, and of their generations."
+    },
+    {
+      "la": "CAPUT XXIX. De multiplici superparticulari.",
+      "column": "1107c",
+      "chunk": 12,
+      "en": "CHAPTER XXIX. Of the multiple superparticular."
+    },
+    {
+      "la": "CAPUT XXX. De eorum exemplis in superiore formula inveniendis.",
+      "column": "1109b",
+      "chunk": 13,
+      "en": "CHAPTER XXX. Of finding the examples of these in the higher formula."
+    },
+    {
+      "la": "CAPUT XXXI. De multiplici superpartiente.",
+      "column": "1109c",
+      "chunk": 13,
+      "en": "CHAPTER XXXI. Of the multiple superpartient."
+    },
+    {
+      "la": "CAPUT XXXII. Demonstratio quemadmodum omnis inaequalitas ab aequalitate processerit.",
+      "column": "1110a",
+      "chunk": 14,
+      "en": "CHAPTER XXXII. A demonstration how all inequality has proceeded from equality."
+    },
+    {
+      "la": "LIBER SECUNDUS.",
+      "column": "1114a",
+      "chunk": 14,
+      "en": "BOOK TWO."
+    },
+    {
+      "la": "CAPUT PRIMUM. Quemadmodum ad aequalitatem omnis inaequalitas reducatur.",
+      "column": "1114a",
+      "chunk": 15,
+      "en": "CHAPTER ONE. How all inequality may be reduced to equality."
+    },
+    {
+      "la": "CAPUT II. De inveniendo in unoquoque numero quot numeros ejusdem proportionis possit praecedere, eorumque descriptio, descriptionisque expositio.",
+      "column": "1115a",
+      "chunk": 15,
+      "en": "CHAPTER II. On finding, in each number, how many numbers of the same proportion it can precede, and the description of them, and the exposition of the description."
+    },
+    {
+      "la": "CAPUT III. Quod multiplex intervallum ex quibus superparticularibus medietate posita, intervallis fiat, ejusque inveniendi regula.",
+      "column": "1117a",
+      "chunk": 16,
+      "en": "CHAPTER III. Which multiple interval is made from which superparticular intervals, a mean being set, and the rule of finding it."
+    },
+    {
+      "la": "CAPUT IV. De per se constante quantitate, quae in figuris geometricis consideratur; communis ratio omnium magnitudinum.",
+      "column": "1119b",
+      "chunk": 16,
+      "en": "CHAPTER IV. Of the quantity standing by itself, which is considered in geometric figures; the common account of all magnitudes."
+    },
+    {
+      "la": "CAPUT V. De numero lineari.",
+      "column": "1121b",
+      "chunk": 17,
+      "en": "CHAPTER V. Of the linear number."
+    },
+    {
+      "la": "CAPUT VI. De planis rectilineis figuris, quodque earum principium sit triangulus.",
+      "column": "1121c",
+      "chunk": 17,
+      "en": "CHAPTER VI. Of plane rectilinear figures, and that the triangle is the beginning of them."
+    },
+    {
+      "la": "CAPUT VII. Dispositio triangulorum numerorum.",
+      "column": "1122c",
+      "chunk": 17,
+      "en": "CHAPTER VII. The arrangement of the triangular numbers."
+    },
+    {
+      "la": "CAPUT VIII. De lateribus triangulorum numerorum.",
+      "column": "1122c",
+      "chunk": 17,
+      "en": "CHAPTER VIII. Of the sides of the triangular numbers."
+    },
+    {
+      "la": "CAPUT IX. De generatione triangulorum numerorum.",
+      "column": "1123b",
+      "chunk": 17,
+      "en": "CHAPTER IX. Of the generation of the triangular numbers."
+    },
+    {
+      "la": "CAPUT X. De quadratis numeris.",
+      "column": "1123d",
+      "chunk": 17,
+      "en": "CHAPTER X. Of square numbers."
+    },
+    {
+      "la": "CAPUT XI. De eorum lateribus.",
+      "column": "1124a",
+      "chunk": 17,
+      "en": "CHAPTER XI. Of their sides."
+    },
+    {
+      "la": "CAPUT XII. De quadratorum generatione, rursusque eorum lateribus.",
+      "column": "1124b",
+      "chunk": 17,
+      "en": "CHAPTER XII. Of the generation of squares, and again of their sides."
+    },
+    {
+      "la": "CAPUT XIII. De pentagonis eorumque lateribus.",
+      "column": "1124d",
+      "chunk": 17,
+      "en": "CHAPTER XIII. Of pentagons and their sides."
+    },
+    {
+      "la": "CAPUT XIV. De generatione pentagonorum.",
+      "column": "1125b",
+      "chunk": 17,
+      "en": "CHAPTER XIV. Of the generation of pentagons."
+    },
+    {
+      "la": "CAPUT XV. De hexagonis eorumque generationibus.",
+      "column": "1125d",
+      "chunk": 18,
+      "en": "CHAPTER XV. Of hexagons and their generations."
+    },
+    {
+      "la": "CAPUT XVI. De heptagonis eorumque generationibus, et communis omnium figurarum inveniendae generationis regula, descriptionisque.",
+      "column": "1126b",
+      "chunk": 18,
+      "en": "CHAPTER XVI. Of heptagons and their generations, and the common rule of finding the generation of all figures, and of their description."
+    },
+    {
+      "la": "CAPUT XVII. Descriptio figuratorum numerorum in ordine.",
+      "column": "1127a",
+      "chunk": 18,
+      "en": "CHAPTER XVII. The description of the figured numbers in order."
+    },
+    {
+      "la": "CAPUT XVIII. Qui figurati numeri ex quibus figuratis numeris fiant, atque quod triangulus numerus omnium reliquorum principium sit.",
+      "column": "1127d",
+      "chunk": 18,
+      "en": "CHAPTER XVIII. Which figured numbers are made from which figured numbers, and that the triangular number is the beginning of all the rest."
+    },
+    {
+      "la": "CAPUT XIX. Pertinens ad figuratorum numerorum descriptionem speculatio.",
+      "column": "1128c",
+      "chunk": 18,
+      "en": "CHAPTER XIX. A speculation pertaining to the description of the figured numbers."
+    },
+    {
+      "la": "CAPUT XX. De numeris solidis.",
+      "column": "1128d",
+      "chunk": 18,
+      "en": "CHAPTER XX. Of solid numbers."
+    },
+    {
+      "la": "CAPUT XXI. De pyramide, quod ea sit solidarum figurarum principium, sicut triangulus planarum, et de speciebus.",
+      "column": "1129a",
+      "chunk": 18,
+      "en": "CHAPTER XXI. Of the pyramid, that it is the beginning of solid figures, as the triangle of plane ones, and of its species."
+    },
+    {
+      "la": "CAPUT XXII. De his pyramidis quae a quadratis vel a caeteris multiangulis figuris proficiscuntur.",
+      "column": "1129c",
+      "chunk": 18,
+      "en": "CHAPTER XXII. Of those pyramids which set out from squares or from the other many-angled figures."
+    },
+    {
+      "la": "CAPUT XXIII. Solidorum generatio numerorum.",
+      "column": "1130a",
+      "chunk": 19,
+      "en": "CHAPTER XXIII. The generation of solid numbers."
+    },
+    {
+      "la": "CAPUT XXIV. De curtis pyramidis.",
+      "column": "1132a",
+      "chunk": 19,
+      "en": "CHAPTER XXIV. Of curtailed pyramids."
+    },
+    {
+      "la": "CAPUT XXV. De cubis, vel asseribus, vel laterculis, vel cuneis, vel sphaericis, et parallelipipedis numeris.",
+      "column": "1132c",
+      "chunk": 20,
+      "en": "CHAPTER XXV. Of cubes, or beams, or little bricks, or wedges, or spherical, and parallelepiped numbers."
+    },
+    {
+      "la": "CAPUT XXVI. De parte altera longioribus numeris, antelongioribus, eorumque generationibus.",
+      "column": "1134b",
+      "chunk": 20,
+      "en": "CHAPTER XXVI. Of numbers longer on one side, fore-longer ones, and their generations."
+    },
+    {
+      "la": "CAPUT XXVII. De antelongioribus numeris, et de vocabulo numeri parte altera longioris.",
+      "column": "1135a",
+      "chunk": 20,
+      "en": "CHAPTER XXVII. Of fore-longer numbers, and of the name-word of the number longer on one side."
+    },
+    {
+      "la": "CAPUT XXVIII. Quod ex imparibus quadrati, ex paribus parte altera longiores fiant.",
+      "column": "1135c",
+      "chunk": 21,
+      "en": "CHAPTER XXVIII. That from the odd are made squares, from the even those longer on one side."
+    },
+    {
+      "la": "CAPUT XXIX. De generatione laterculorum, eorumque diffinitione.",
+      "column": "1136d",
+      "chunk": 21,
+      "en": "CHAPTER XXIX. Of the generation of little bricks, and their definition."
+    },
+    {
+      "la": "CAPUT XXX. De circularibus vel sphaericis numeris.",
+      "column": "1137a",
+      "chunk": 21,
+      "en": "CHAPTER XXX. Of circular or spherical numbers."
+    },
+    {
+      "la": "CAPUT XXXI. De natura rerum quae dicitur ejusdem naturae, et de ea quae dicitur alterius naturae, et qui numeri cui naturae conjuncti sunt.",
+      "column": "1137d",
+      "chunk": 22,
+      "en": "CHAPTER XXXI. Of the nature of things which is called of the same nature, and of that which is called of the other nature, and which numbers have been joined together to which nature."
+    },
+    {
+      "la": "CAPUT XXXII. Quod omnia ex ejusdem natura et alterius natura consistunt, idque in numeris primum videri.",
+      "column": "1139a",
+      "chunk": 22,
+      "en": "CHAPTER XXXII. That all things consist of the nature of the same and the nature of the other, and that this is first seen in numbers."
+    },
+    {
+      "la": "CAPUT XXXIII. Ex ejusdem atque alterius numeri natura, qui sunt quadratus et parte altera longior, omnes proportionum habitudines constare.",
+      "column": "1139d",
+      "chunk": 23,
+      "en": "CHAPTER XXXIII. That from the nature of the number of the same and of the other, which are the square and the one longer on one side, all the habitudes of proportions consist."
+    },
+    {
+      "la": "CAPUT XXXIV. Quod ex quadratis ex parte altera longioribus, omnis formarum ratio consistat.",
+      "column": "1142c",
+      "chunk": 23,
+      "en": "CHAPTER XXXIV. That from squares, from those longer on one side, the whole account of forms consists."
+    },
+    {
+      "la": "CAPUT XXXV. Quemadmodum quadrati ex parte altera longioribus, vel parte altera longiores ex quadratis fiant.",
+      "column": "1143a",
+      "chunk": 23,
+      "en": "CHAPTER XXXV. In what way squares are made from those longer on one side, or those longer on one side from squares."
+    },
+    {
+      "la": "CAPUT XXXVI. Quod principaliter ejusdem quidem sit substantiae unitas, secundo vero loco impares numeri, tertio quadrati, et quod principaliter dualitas alterius sit substantiae, secundo vero loco pares numeri, tertio parte altera longiores.",
+      "column": "1143b",
+      "chunk": 23,
+      "en": "CHAPTER XXXVI. That principally indeed unity is of the same substance, but in the second place the odd numbers, in the third the squares, and that principally duality is of the other substance, but in the second place the even numbers, in the third those longer on one side."
+    },
+    {
+      "la": "CAPUT XXXVII. Alternatim positis quadratis, et parte altera longioribus, qui sit eorum consensus, in differentia et in proportione.",
+      "column": "1143c",
+      "chunk": 24,
+      "en": "CHAPTER XXXVII. Squares and those longer on one side being set alternately, what is their consent, in difference and in proportion."
+    },
+    {
+      "la": "CAPUT XXXVIII. Probatio, quadratos ejusdem esse naturae.",
+      "column": "1144d",
+      "chunk": 24,
+      "en": "CHAPTER XXXVIII. A proof that squares are of the same nature."
+    },
+    {
+      "la": "CAPUT XXXIX. Cubos ejusdem participare substantiae quod ab imparibus nascantur.",
+      "column": "1145a",
+      "chunk": 24,
+      "en": "CHAPTER XXXIX. That cubes partake of the same substance because they are born from the odd."
+    },
+    {
+      "la": "CAPUT XL. De proportionalitatibus.",
+      "column": "1145c",
+      "chunk": 24,
+      "en": "CHAPTER XL. Of proportionalities."
+    },
+    {
+      "la": "CAPUT XLI. Quae apud antiquos proportionalitas fuerit et quas posteri addiderint.",
+      "column": "1146c",
+      "chunk": 24,
+      "en": "CHAPTER XLI. What proportionality there was among the ancients, and which ones those who came after added."
+    },
+    {
+      "la": "CAPUT XLII. Quod primum de ea quae vocatur arithmetica proportionalitate dicendum est.",
+      "column": "1147a",
+      "chunk": 25,
+      "en": "CHAPTER XLII. That we must first speak of that proportionality which is called arithmetic."
+    },
+    {
+      "la": "CAPUT XLIII. De arithmetica medietate ejusque proprietatibus.",
+      "column": "1147c",
+      "chunk": 25,
+      "en": "CHAPTER XLIII. Of the arithmetic mean and its properties."
+    },
+    {
+      "la": "CAPUT XLIV De geometrica medietate ejusque proprietatibus.",
+      "column": "1150a",
+      "chunk": 26,
+      "en": "CHAPTER XLIV Of the geometric mean and its properties."
+    },
+    {
+      "la": "CAPUT XLV. Quae medietates, quibus rerum publicarum statibus comparentur.",
+      "column": "1152c",
+      "chunk": 26,
+      "en": "CHAPTER XLV. Which means are compared to which states of commonwealths."
+    },
+    {
+      "la": "CAPUT XLVI. Quod superficies una tantum in proportionalitatibus medietate jungantur, solidi vero numeri duabus medietatibus in medio collocantur.",
+      "column": "1152d",
+      "chunk": 27,
+      "en": "CHAPTER XLVI. That surfaces are joined in proportionalities by one mean only, but solid numbers are placed with two means in the middle."
+    },
+    {
+      "la": "CAPUT XLVII. De harmonica medietate ejusque proprietatibus.",
+      "column": "1153d",
+      "chunk": 27,
+      "en": "CHAPTER XLVII. Of the harmonic mean and its properties."
+    },
+    {
+      "la": "CAPUT XLVIII. Quare dicta sit harmonica medietas ea quae digesta est.",
+      "column": "1155c",
+      "chunk": 28,
+      "en": "CHAPTER XLVIII. Why that mean which has been set out is called harmonic."
+    },
+    {
+      "la": "CAPUT XLIX. De geometrica harmonia.",
+      "column": "1158b",
+      "chunk": 28,
+      "en": "CHAPTER XLIX. Of the geometric harmony."
+    },
+    {
+      "la": "CAPUT L. Quemadmodum constitutis altrinsecus duobus terminis, arithmetica, geometrica, et harmonica inter eos medietas alternetur, atque de eorum generationibus.",
+      "column": "1159b",
+      "chunk": 29,
+      "en": "CHAPTER L. How, two terms being constituted on either side, the arithmetic, geometric, and harmonic mean is alternated between them, and of their generations."
+    },
+    {
+      "la": "CAPUT LI. De tribus medietatibus quae harmonicae et geometricae contrariae sunt.",
+      "column": "1161d",
+      "chunk": 30,
+      "en": "CHAPTER LI. Of the three means which are contrary to the harmonic and the geometric."
+    },
+    {
+      "la": "CAPUT LII. De quatuor medietatibus quas posteri ad implendum denarium limitem adjecerunt.",
+      "column": "1163b",
+      "chunk": 30,
+      "en": "CHAPTER LII. Of the four means which those who came after added to fill out the limit of ten."
+    },
+    {
+      "la": "CAPUT LIII. Dispositio decem medietatum.",
+      "column": "1164c",
+      "chunk": 30,
+      "en": "CHAPTER LIII. The arrangement of the ten means."
+    },
+    {
+      "la": "CAPUT LIV. De maxima et perfecta symphonia, quae tribus distenditur intervallis.",
+      "column": "1164d",
+      "chunk": 31,
+      "en": "CHAPTER LIV. Of the greatest and perfect symphony, which is stretched out by three intervals."
+    }
+  ],
+  "headnotes": [],
+  "unparsed": [],
+  "proseNotes": []
+}
