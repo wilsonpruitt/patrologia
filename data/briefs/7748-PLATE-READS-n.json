@@ -1,0 +1,66 @@
+{
+ "_note": "Stint-scoped plate-read record, D3 stint 13 (the last) for 7748, 2026-12-23. MERGE INTO data/plate-reads.json under works.7748, after 7748-PLATE-READS-m.json. Running text collated word by word and number by number with the base.",
+ "7748": {
+  "series": "pl",
+  "volume": 63,
+  "scan": "raw/scans/pl063-w2/patrologiaecurs208unkngoog.pdf; PDF page = (column + 7)/2",
+  "second_witness": "raw/scans/pl063/pl063.pdf: (column + 11)/2",
+  "reads": [
+   {
+    "page": "p649",
+    "from": "1292A",
+    "to": "1292D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1291 / 1292",
+    "second_witness_page": "p651",
+    "found": "running text collated with the 208 copy and read through in pl063; TEI = base but for the patches; from CAPUT X; notes c-f in the base, g, h in pl063 only; insuper particularibus in both (600 dpi); aequo cum in both; f142-f144 above are stint 12's; pl063: no stop after tres, Quae sint, hemmelis"
+   },
+   {
+    "page": "p650",
+    "from": "1293A",
+    "to": "1294D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1293 / 1294",
+    "second_witness_page": "p652",
+    "found": "running text collated with the 208 copy and read through in pl063; TEI = base but for the patches; V.11 end-V.15 beginning; notes a-e, and f of pl063 (base f = pl063 g); f145, f146; numerus super semisphaeria, H K in both (600 dpi); pl063: semisphaeria, tendebatur; octochordi.; F G for F O; semi onii in both"
+   },
+   {
+    "page": "p651",
+    "from": "1295A",
+    "to": "1296D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1295 / 1296",
+    "second_witness_page": "p653",
+    "found": "running text collated with the 208 copy and read through in pl063; TEI = base but for the patches; V.15; notes a-g; f147, f148; all six divisions summed; ex his duodecim, 32 in both (600 dpi); P128 no comma after 3 (1295C) in either; pl063: lector. nam; non integros without in; key b for d"
+   },
+   {
+    "page": "p652",
+    "from": "1297",
+    "to": "1298B",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1297 / 1298",
+    "second_witness_page": "p654",
+    "found": "running text collated with the 208 copy and read through in pl063; TEI = base but for the patches; Glareanus ad lectorem end, V.16; notes a-d; f149, f150; every ratio worked; 1762, 257 in both (600 dpi); pl063: Archytas, 1954 for 1944, generi duo"
+   },
+   {
+    "page": "p653",
+    "from": "1299A",
+    "to": "1300B",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1299 / 1300",
+    "second_witness_page": "p655",
+    "found": "running text collated with the 208 copy and read through in pl063; TEI = base but for the patches; V.17, V.18, end of the work at the double rule, no explicit; notes a-h; f151; 180, 1945, 27 in the table in both; relinquuntur, proportione in both; pl063: running head NICOLAI JUDECI, hahuit, tetrachordo ... partitur, illud"
+   }
+  ]
+ }
+}

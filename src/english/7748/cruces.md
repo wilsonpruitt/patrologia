@@ -361,6 +361,22 @@ The orchestrator's wording for IV.3 replaces three words of §0's rows for it: *
 | *persono* | sound out | 1289B | |
 | *effingo; immuto; conservo; servo* | fashion; change; preserve; keep | 1291C–D | |
 
+### Added by stint 13 (0032–0034)
+| Latin | English | first | note |
+|---|---|---|---|
+| *emmelis, ecmelis* | *emmelis, ecmelis* | 1292A | §0. The Latin uses the one form for singular, plural and every gender: "*emmelis* sounds" |
+| *vestigo; sigillatim; insuaviter* | track; singly; unsweetly | 1292A–B | D2 for the first |
+| *transgredior; supervenio; transcendo* | go beyond; come over; transcend | 1292C | D2 |
+| *aptandus, aptor* | fit | 1292C | |
+| *chroma molle, hemiolium, thoniaeum; chromaticum molle …* | the soft, hemiolian, toniaean chroma; the soft chromatic … | 1294D, 1295C | noun and adjective kept apart as he has them; *diatonicum molle, incitatum* "the soft, the roused diatonic" |
+| *diesis enharmonios; diesis chromatis mollis, hemiolii* | the enharmonic *diesis*; the *diesis* of the soft, of the hemiolian chroma | 1294D | italic in the text, roman in Glareanus's italic lines and in captions. A third sense of *diesis*: a part of the tone for each kind (S280) |
+| *appono ad acutum; loco; pono* | set to toward the acute; locate; set | 1295D–1296A | |
+| *partitio; divisio* | partition; division | 1296B–C | D2 |
+| *expedio* | disentangle | 1297A | |
+| *culpo; reprehendo; deprehendo* | blame; censure; apprehend | 1299A–B | |
+| *internosco; sentio (auditus)* | discern; feel | 1299B, 1300A | |
+| *elaboro; declaro* (Glareanus) | work out; make plain | 1296D | |
+
 ## §1. CONVENTIONS
 
 1. **Base: the 208 printing** (`raw/scans/pl063-w2/patrologiaecurs208unkngoog.pdf`; the 204 copy is the same printing), as in D2. Evidence that our TEI transcribes it: it repeats that printing's words against `pl063.pdf`
@@ -498,6 +514,8 @@ The orchestrator's wording for IV.3 replaces three words of §0's rows for it: *
 **Pending, not applied (stint 12):**
 - P126. 1284B: digitization: our TEI lacks the comma after the sign in *id est Η, semitonio distat*; both printings have it (208 p. 645, pl063.pdf p. 647). The English needs none.
 - P127. 1284B: digitization: likewise *id est Γ, toni differentiam facit*; both printings have the comma (208 p. 645, pl063.pdf p. 647). The English has it.
+**Pending, not applied (stint 13):**
+- P128. 1295C: digitization: our TEI has *enharmonii, 3, autem chromatici*; both printings have *3 autem*, with no comma after the numeral (208 p. 651, pl063.pdf p. 653; 600 dpi). The English has none.
 
 **Paragraph splits (Split 1–51; stint 1b goes on from Split 52), each between the words that introduce the figure and the words after it:** 1 1182C f11 · 2 1183C f12 · 3 1184B f13 · 4 1184C f14 · 5 1186B f16 · 6 1186C f17 · 7 1187A f18 · 8 1191B f24 (with the mark 1191C) · 9 1197C f26 (with the mark 1197D) · 10 1198A f27 · 11 1198B f28 (with the mark 1198C) · 12 1199A f29 · 13 1199B f30 · 14 1199C f31 · 15 1200B f32 · 16 1200C f33 · 17 1200D f34 · 18 1201B f35 · 19 1201C f36 · 20 1202A f37 · 21 1202C f38 · 22 1202D f39 · 23 1203A f40 · 24 1203A f41 · 25 1203D f42 · 26 1204A f43 · 27 1206A f44 · 28 1207A f45 · 29 1207A f46 · 30 1207B f47 · 31 1207C f48 · 32 1207C f49 · 33 1207D f50 · 34 1208B f51 · 35 1208C f52 · 36 1208C f53 · 37 1208D f54 · 38 1209C f55 · 39 1212A f57 · 40 1212D f58 · 41 1217B f61 · 42 1218C f63 · 43 1219A f64 · 44 1219C f65 · 45 1220A f66 · 46 1220D f67 · 47 1221B f68 · 48 1221C f69 · 49 1222A f70 · 50 1222A f71 · 51 1222D f72.
 **Stint 1b (Split 52–81):** 52 1225A f74 · 53 1227D f78 · 54 1228C f80 · 55 1233B f85 · 56 1233C f86 · 57 1234A f88 · 58 1234B f89 · 59 1234C f90 · 60 1235A f91 · 61 1235A f92 · 62 1236B f94 · 63 1237B f95 · 64 1238B f96 · 65 1239B f97 · 66 1240D f99 · 67 1244B f103 · 68 1245A f104 · 69 1246A f105 · 70 1246D f106 · 71 1247B f107 · 72 1248A f108 · 73 1248C f109 · 74 1249A f110 · 75 1249B f111 · 76 1249D f112 · 77 1250B f113 · 78 1254D f116 · 79 1257C f120 · 80 1261B f125 · 81 1283B f138. The other figures of 1223–1300 fall at the end of a paragraph of the TEI.
@@ -1744,3 +1762,87 @@ V.3: acuteness and gravity stand in **quality** for Aristoxenus, in **quantity**
 Counted by script and by eye, sentence by sentence: every *non, nec, neque, nihil, nullus, minime, nonne* has its one word in English; *nihilominus* "nonetheless", *nisi* "unless", *impossibile* "impossible"; *non ignoremus* "let us not be ignorant". No sentence differs. *minimae* (1288D) hides one: the marker says so; *ne* (1287B) is no negation. The numbers agree in order, the letters one for one.
 
 **For stint 13.** V.10 begins on p. 649, col. 1292A; notes *c–f* of that page are its own, and *g, h* stand in pl063 only. 1292D *insuper particularibus* is the same word division as S272. *emmelis, ecmelis* now come in Latin letters. *dissonus* of V.10 is Ptolemy's class, not the sounding apart of IV.18.
+
+## Stint 13 (chunks 0032–0034, V.10–V.18, the end of the work, 1292A–1300B), and the closing of the translation
+
+Pages 649 (from CAPUT X) to 653 (to the double rule) collated on the 208 copy word by word and number by number, and read through in pl063 (pp. 651–655), every number and letter in both; the granted misprints and the doubtful points at 600 dpi. **One pending patch, P128** (next is P129). The 32 notes (*c–h* of p. 649, *a–g* of p. 650, *a–g* of p. 651, *a–d* of p. 652, *a–h* of p. 653) are all in place and right.
+**Seven `[cj:]`,** each in both printings. Granted before: 1292D *insuper particularibus* (S278), 1294B *H K* (S279), 1296C *32* (S282), 1298B *1762* and *257* (S285). **New, a ruling is asked:** 1293A *numerus* → *nervus* (S278, so Glareanus's margin), 1295C *his* → *bis* (S281, the text's own sum). **One `[ed:]`,** after the last word: the text breaks off (S288).
+
+**Printing variants (pl063 only; the base stands).** 1292C no stop after *octo ad tres* · head XI *Quae sint aequisonae*, *hemmelis* · 1293A *semisphaeria, tendebatur* · 1293D *octochordi.* · **1294A *inter F G et G P H*** · 1295A *Semitonium.* · 1295B *lector. nam* · **1295D *non integros numeros* without *in***, *tria genera, enharmonicum* · 1296A key *b* for *d* · 1297 *admoneri, in* · 1297A *Archytas* (head and text), **1954 for 1944** · 1298B *Archytae* · 1299 running head *NICOLAI JUDECI* · 1299A *hahuit* · **1300B *tetrachordo diversa ratione partitur, illud*** · the notes *Emmeles autem sunt reliqui* (1293 *a*). *semi onii* (1293C) in both: P114.
+
+**V.10–V.11, PTOLEMY'S CLASSES.**
+| class | what it is | its members | in the text |
+|---|---|---|---|
+| *unisonae* | struck singly, one and the same sound | | right |
+| *aequisonae* | struck at once, out of two one and in a manner simple sound | diapason 2 : 1, bis diapason 4 : 1 | right |
+| *consonae* | composite and commingled, yet sweet | diapente 3 : 2, diatessaron 4 : 3; and, joined with the equisonant, 3 : 1 and 8 : 3 | right; left out of the list at ⟦s3⟧ (S276) |
+| *emmelis* | not consonant, yet fit for *melos* | the tone, and the parts of the tetrachords | right |
+| *dissonae* | do not commingle, and smite unsweetly | none named | |
+| *ecmelis* | not received in the joining of the consonances | none named; promised for the division of the tetrachords, which is not there (S288) | |
+
+**V.13, THE OCTOCHORD,** the first string taken as 1:
+| string | length | in the text |
+|---|---|---|
+| A K | 1 | the gravest |
+| B L, C M, D N, E X | each eight ninths of the one before | five tones to F O |
+| F O | 0.5549 | |
+| H R | 0.5, the half of A K | the diapason; between F O and G P: right |
+| G P | (8/9)⁶ = 0.4933 | six tones; shorter than H R, so more acute: right (⟦s3⟧) |
+
+So H R is graver than G P (⟦s6⟧), six tones exceed the diapason (by the comma), and each of the two suppositions (⟦s4⟧, ⟦s5⟧) is contrary to fact and rightly drawn.
+
+**V.15, ARISTOXENUS'S SIX DIVISIONS OF 60,** tone 24, semitone 12, a quarter 6, an eighth 3, a third 8:
+| kind | from the grave | sum | close-set? | in f148–f150 |
+|---|---|---|---|---|
+| enharmonium | 6, 6, 48 | 60 | 12 under 48 | right |
+| soft chroma | 8, 8, 44 | 60 | 16 under 44 | right; *1/3* with the 44: 24 + 12 + 8 |
+| hemiolian chroma | 9, 9, 42 | 60 | 18 under 42 | right; *6/8 or 3/4*: 24 + 18 |
+| toniaean chroma | 12, 12, 36 | 60 | 24 under 36 | right |
+| soft diatonic | 12, 18, 30 | 60 (with the printed 32: 62) | 30 equal to 30, "not surpassed" | right; the 12 is blank in f150 |
+| roused diatonic | 12, 24, 24 | 60 | 36 over 24 | right |
+
+The tone as twelve: 3, 4, 6, and 4 1/2 (*Ad lectorem*): right; doubled, 6, 8, 12, 9.
+
+**V.16, ARCHYTAS.** All have 2016 to 1512, 4 : 3.
+| kind | steps from the grave | proportions | product | in the text and f151 |
+|---|---|---|---|---|
+| enharmonium | 2016, 1944, 1890, 1512 | 28 : 27, 36 : 35, 5 : 4 | 4 : 3 | right |
+| diatonic | 2016, 1944, 1701, 1512 | 28 : 27, 8 : 7, 9 : 8 | 4 : 3 | right; f151 *sesquiprima* for *sesquiseptima* |
+| chromatic | 2016, 1944, 1792, 1512 | 28 : 27, 243 : 224, 32 : 27 | 4 : 3 | right; 1792 : 1701 = 256 : 243 |
+
+V.17: neither 1792 : 1512 (32 : 27) nor 1944 : 1792 (243 : 224) is superparticular: right. 28 : 27 is less than 22 : 21, as Ptolemy's censure wants. 9 less 8 is 1, a twenty-fourth of the tone: right.
+
+**The figures f145–f151,** each beside both plates; traces viewed. **f145** eight pipes; the seventh is H (the diapason) and the eighth G (six tones), so the arcs are right. **f146** has H before G, as the text needs. **f147** right. **f148, f149** right; they run from the acute to the grave. **f150, f151** labels agree with the text, but for those of the table above; 180, 1945 and 27 are marked. In **f151** *Proportio hemitonii minoris superpartiens 180*: 1792 to 1512 is 32 : 27, a tone and a lesser semitone, not the lesser semitone alone; and it adds 5 parts of 27: a fault of Glareanus's figure, carried. *sesquiprima* "sesquiprime" as printed.
+
+### Chunk 0032
+- **S276 · ⟦p1⟧⟦s3⟧ THE CONSONANT ARE LEFT OUT.** The voices not unison are divided into four, and ⟦s6⟧ defines a fifth, *Consonae*. Note *c* *Aliae consonae* supplies it, and it is wanted. The printed list construes and says nothing false of the four: crux only.
+- **⟦s10⟧ *univocis … aequivocae*:** logic words (§0) used for *unisonis … aequisonae*. **⟦s12⟧ *aequo cum ipsi minori transcendit*** (both): *eum* is wanted, "transcends it by what is equal to the lesser". Rendered as printed, "by what is equal with". *qui eidem unitati aequalis est*: the one by which two exceed one. Note *d* *Minore*, "is above by the lesser number". **⟦s14⟧** *primae ac maximae*: taken with *proportiones*; it could go with *consonantiis*. Note *e* *Aequisonantiam*. **⟦s16⟧** note *f* *Consonae*; note *g*, and *h* in the head of XI, are in pl063 only.
+- **S277 · V.11.** *Consonantiae autem sunt, primae quidem …, et diapason ac diapente … hae sunt*: the second verb takes the sentence up again. *Emmelis autem **reliqui***: masculine, of sounds; note *a* *Emmelis autem sunt reliqui*, "but the rest are *emmelis*", is easier. *jungunturque quodammodo aequisonae quidem ex consonantibus*: the ladder tone, consonance, equisonance.
+- **S278 · ⟦p2⟧⟦s2⟧ `[cj:]` *insuper particularibus*** (both, over the line end, 600 dpi): *in superparticularibus*, as S272. Granted. **⟦s3⟧ `[cj:]` *ubi numerus super semisphaeria tendebatur*** (both, 600 dpi): so Glareanus's margin (*b*), ***Nervus***. IV.18, which he points to, stretches a string over half-spheres; no number can be stretched, and the text's own account there disproves the word.
+- **V.12.** *minime tractatum rationi constituit*: dative. note *c* *Ipse*. *earum in medio differentiam*: between them. *qui … arbitretur*: Aristoxenus. The one stamp ⟦s1⟧ of this chapter, and of others here, holds three sentences.
+- **S279 · V.13.** *Rursus inter F O et G P H ducatur medius nervus ad R* (208; pl063 *F G*): "between F O and G P let H, a middle string, be drawn to R"; the comma is wanting. Letters as printed. **⟦s6⟧ `[cj:]` *eadem H K*** (both; the K has a stroke before it in pl063): **H R**. H K would run from the head of one string to the foot of another. Granted. *inter sex tonos cadere*: note *d* *Intra*, as at 1294A: "within six tones"; *inter* construes: crux only. *pulsati*: masculine, of *nervi*.
+- **V.14 ⟦s2⟧** *nuncupatur, ut igitur … fiat, duos necesse est*: a new sentence begins at *ut igitur*. Note *e* *Ac*: "and sounding together".
+
+### Chunk 0033
+- **S280 · V.15 head** *vel genera ejusque divisionis dispositio*: broken; note *f* (pl063 only) *Ejus, quae* does not mend it. **⟦p2⟧⟦s3⟧** the tone is cut in three, in four, and by a quarter with an eighth. *cum propria medietate*: a quarter with its own half. Note *g* *Haec non leguntur*, of the last sentence: without it the enharmonic *diesis* of ⟦p8⟧⟦s7⟧ (*praedicta est*) would not have been spoken of before. ***diesis* here is a part of the tone,** a third, a quarter, or three eighths, by the kind: neither the half of the semitone (1189A) nor the lesser semitone (1218B).
+- ***Figura Glareani*, *Ad lectorem*, *Glareanus ad lectorem*** are Glareanus's own words in the text of the page, italic as there: "Boethius" is spoken of. *ut paulo post Boetius*: [does]. *demum* "lastly".
+- **⟦p8⟧⟦s3⟧–⟦s5⟧** six differences: one, three, two. *permixtorum generum*: the kinds as they are mingled of softness and rousing. **⟦s4⟧** P128.
+- **S281 · ⟦s8⟧ `[cj:]` *ex his duodecim ac sex unitatibus*** (both, 600 dpi): **bis**. Two tones of twelve and a semitone of six are thirty; twelve and six are eighteen; and the next sentence doubles the whole to 60. No note. New.
+- **⟦s9⟧** *idcirco quidem facienda*: note *a* *Non legitur*, of *quidem*. **⟦s12⟧** *proportiones: unam eam … non vincunt*: a colon inside the clause, not carried. Notes *b, c* *Qua*. **⟦s15⟧** *secundum intervallum a gravi nervo ad tertium*: from the second string to the third; "second" in the order from the grave. Note *d* *6*. **⟦s18⟧** *partitur*: Aristoxenus. **⟦s22⟧** note *f* *Magnitudinem*.
+- **S282 · ⟦s25⟧ `[cj:]` *32 vero quod reliquum est*** (both, 600 dpi): **30**, so Glareanus's margin (*g*), and *12, 18, 30* in the same sentence. Granted.
+- **S283 · ⟦p11⟧.** *in tetrachordi hyperboleon*: a genitive on nothing, "[that]" supplied. *quid me Deus voluit elaborare*. **⟦s5⟧–⟦s7⟧ HE OWNS TO A FAULT OF f150:** the numbers are of intervals, reckoned from the grave, 6, 6, 48; in the table the graver string, the nete diezeugmenon, has the greater number, 48, though the interval next above it is 6. The nete hyperboleon should stand there. *vertisse* has no subject: "[I]". *impediant*: "may not altogether hinder".
+- **S284 · V.16 ⟦p15⟧⟦s1⟧** *cuncta in ratione constituens*: note *a* *Non legitur*, of *in*. *non modo … neglexerit, verum etiam*: his fault, and what he did instead. Note *b* *Sensu*. **⟦s2⟧** *neque ea quam quaerebat* (both): *eam* is wanted, the *ratio*. *ratio* "account" here, "reason" in ⟦s1⟧. **⟦s4⟧** *ut ad eum 2016 … obtineant*: a number as a plural. Notes *c* here and *c, d, e* of p. 653, *Sesquingesimam* and its like: no word; a clipping of *sesquivigesimam*. **⟦s5⟧** *infra acutum*: place, as S75.
+- **S285 · ⟦s9⟧ `[cj:]` *1762*, *257*** (both, 600 dpi): 1792 and 256, given in the lines before; 1701 to 1792 is 243 to 256. Granted. Note *d* *Eamdem*.
+
+### Chunk 0034
+- **S286 · head of XVII *deprehendat*** (both): the chapter says *reprehendit* twice; *reprehendat*, "censures", is meant. It construes, "apprehends": crux only. **⟦s2⟧** note *a* *Habuerit*. **⟦s3⟧** note *b* *Sensus esse*: "apprehends … to be greater". *distare fecit … proportionem*: accusative for the ablative. **⟦s4⟧** *Item enharmonium genus ea proportio, quam … retinet*: the relative drawn round its noun. *dum primas a gravi **proportione** … ponit* (both): *proportiones* is wanted; rendered as printed.
+- **S287 · ⟦s5⟧** *a se a minimo et quantum sensus non possit*: so both. **⟦s6⟧** *in chromatis mollis, prima divisione*: note *f* *Non legitur*, of *prima*: then "in the division of the soft chroma". **⟦s8⟧–⟦s9⟧** *24* is both the count (*24 unitatibus*) and the part (*quorum unitas 24 est*, *24 parte toni*): "the 24th", since a unity is no 24 unities.
+- **⟦p3⟧⟦s3⟧** *in tribus*: the three kinds, or the three proportions. **⟦s4⟧** *ea proportione quae **relinquuntur*** (both): *relinquitur*. Note *g* *Enim*.
+- **S288 · THE END, 1300B.** *in non spissis vero ut in diatonicis generibus nusquam una.* Both printings set a full stop, then a double rule across the page, then *EPISTOLA PRAEFATORIA* of Nicolaus Judecus, before the *Geometria*. No *Explicit*, *Finis* or note. **The work breaks off, by the page's own evidence:** the last clause has no verb and no sense (what the first half of the sentence leads one to expect is that in the kinds not close-set no one proportion is greater than the other two); the chapter has laid down three conditions and given no division; and what V.10 twice promised, the *emmelis* and *ecmelis* "a little later in the division of the tetrachords", is not there. Note *h* *Non legitur*, of *in*, does not help. An `[ed:]` says it to the reader in two sentences: **new, a ruling is asked.**
+
+### Negations
+Counted by script and by eye in all three chunks: every one has its one word. *sine dubitatione* "without doubt"; *insuaviter* "unsweetly", *improvide* "improvidently", *inaequalibus* "unequal". The numbers agree in order, the letters one for one.
+
+### The closing of the translation: what was changed outside this range
+**Sentences cut by a printed stop, now joined (the Latin and the stamps keep the stop):** 0009 ⟦p1⟧⟦s3⟧–⟦s4⟧ · 0012 ⟦p2⟧⟦s1⟧–⟦s6⟧ (one indirect speech after *aiunt enim*, cut by five stops) · 0014 ⟦p3⟧⟦s4⟧–⟦s5⟧ · 0014 ⟦p10⟧⟦s2⟧–⟦s3⟧ · 0015 ⟦p14⟧⟦s1⟧–⟦s2⟧ · 0020 ⟦p2⟧⟦s2⟧–⟦s3⟧ · 0024 ⟦p1⟧⟦s4⟧–⟦s5⟧ · 0027 ⟦p1⟧⟦s2⟧–⟦s5⟧ · 0028 ⟦p1⟧⟦s12⟧–⟦s13⟧, ⟦s24⟧–⟦s25⟧ · 0030 ⟦p7⟧⟦s24⟧–⟦s25⟧ · 0031 ⟦p1⟧⟦s3⟧–⟦s4⟧ · 0031 ⟦p3⟧⟦s3⟧ (a semicolon) · 0031 ⟦p8⟧⟦s9⟧–⟦s10⟧ · and here 0033 ⟦p8⟧⟦s20⟧–⟦s21⟧, 0033 ⟦p15⟧⟦s1⟧–⟦s2⟧, 0034 ⟦p2⟧⟦s1⟧–⟦s3⟧, ⟦p3⟧⟦s1⟧–⟦s3⟧. Left: 0001 ⟦p6⟧⟦s6⟧ (*Ut … appareat* after a question) and the short sentences that take their verb from the one before.
+**Captions:** §1.5 applied throughout: what the printer cut short stays short where the English word has the same stem (*sesquit., sesquioct., sesquiter., sesquial., semiton.*); f01, f02, f07, f09, f10, f11, f59, f60, f62, f64, f66 had them written out. f62 *Diapas dupla* "Diapas, double"; f90 *Apoto. acu.* "Acute apoto."; f124.en *duarum chordarum* "of two chords". **Spelling:** 0001 "theatre".
