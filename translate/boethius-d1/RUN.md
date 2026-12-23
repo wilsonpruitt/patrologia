@@ -5,12 +5,14 @@ Wilson 2026-12-22: "Opus go" (≈3.5M; text tier only). Brief `data/briefs/BOETH
 | stint | chunks | words | markers | notes |
 |---|---|---|---|---|
 | 1 | 0000–0001 (579D–613A) + setup | 1,421 | none | SETUP: 31 chunks, 30,477 words; 39 metra / 908 lines confirmed at the plate; 40 asterisk notes recovered (39 metre notes + 588A EDIT.), printed inside the NOTAE; no other foot note; no figures; 17 Greek passages read; anchors 579D, 584, 593, 826 added, four descents = plate (book openings); VARIAE LECTIONES order restored (P11–P26); 11 bold numerals absent because those Delphin pages begin in the NOTAE; ≈639K |
+| 2 | 0002–0004 (614A–670A) | 3,577 | none | 29 pages on 208, corners read; 5 metre notes; P55 *Paullnum*→*Paulinum* (0619A) pending; *gaudent* 639A, *Unda* 656A stand; I m.7 = anchor unchanged; *pro \| pugnare* 625A, verbless *eo usque … dum* 658C, *Perses regis* 667A: crux; negations counted per sentence; ≈318K |
 
 ## Orchestrator rulings
 - 2026-12-22 *aevum*, *animus*: Wilson, see `translate/boethius-verse/GLOSSARY.md`.
 - 2026-12-22 **BASE = the `pl063-w2` printing** (the TEI's copy text), `pl063.pdf` the witness: A5's ruled convention. The brief had it backwards. P28 *acumine* and P31 *liquerant* WITHDRAWN. P1, P5 (commas) and P3, P6 (indents) stand: the base stop cuts the construction, and the indents are layout.
 - 2026-12-22 579D added (P54), seen at p295 of the witness: the work opens in the left column.
-- 2026-12-22 *potentia* "power"; *potestas* "authority", but "power" where it is the power to do something; log every *potestas* site. *beatitudo* "beatitude", *beatus* "blessed", *felicitas* "happiness", *felix* "happy": CONFIRMED, never crossed.
+- 2026-12-22 *potestas* AND *potentia* "power" (REVISED after stint 2: 0012 sets *potestas* against *impotentia* "powerlessness", and *auctoritas* is already "authority"; "power" is also the tier's *potestas*). Where the two Latin words stand in one sentence and the difference matters, say so in a crux.
+- 2026-12-22 FORTUNE is "she" from the opening of Book II, wherever *fortuna* speaks, acts, flatters or has manners, a hand, a face (II pr.1 and II m.1 included: stint 3 conforms 0004 ⟦p34⟧–⟦p47⟧). A lot or condition (*fortuna* as what befalls a man, *fortunae* plural) stays "it". *beatitudo* "beatitude", *beatus* "blessed", *felicitas* "happiness", *felix* "happy": CONFIRMED, never crossed.
 - 2026-12-22 Anchors standing between a head and its paragraph: left as the pipeline sets them.
 
 ## Stint table

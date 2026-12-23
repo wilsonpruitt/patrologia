@@ -1,0 +1,301 @@
+{
+ "_note": "Stint-scoped plate-read record, D1 stint 2 for 7747, 2026-12-22. MERGE INTO data/plate-reads.json under works.7747. TEXT TIER ONLY (Wilson 2026-12-19): the NOTAE were never collated. PAGE NUMBERS ARE THOSE OF THE BASE COPY (208), not of pl063.pdf as in file a.",
+ "7747": {
+  "series": "pl",
+  "volume": 63,
+  "scan": "raw/scans/pl063-w2/patrologiaecurs208unkngoog.pdf (BASE); PDF page = (column + 7)/2, p310 = 613/614 to p338 = 669/670, no break",
+  "second_witness": "raw/scans/pl063-w2/patrologiaecurs204unkngoog.pdf, (column + 15)/2, opened at 619, 625, 663; raw/scans/pl063/pl063.pdf, (column + 11)/2, the other printing: compared by OCR over the whole range, opened at 615, 619, 625, 635, 637, 639, 653, 655, 657, 661, 663, 667",
+  "reads": [
+   {
+    "page": "p310",
+    "from": "0613A",
+    "to": "0614D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "613 / 614",
+    "found": "text tier collated word by word (chunks 0002-0004); the NOTAE were not collated; interlinear INTERPRETATIO glosses viewed; I pr.4 begins; Greek ὄνος λύρας, Ἐξαύδα μὴ κεῦθε νόῳ read; I m.4 ll.13-18 (stint 1) also seen"
+   },
+   {
+    "page": "p311",
+    "from": "0615A",
+    "to": "0616D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "615 / 616",
+    "found": "text tier collated word by word (chunks 0002-0004); the NOTAE were not collated; interlinear INTERPRETATIO glosses viewed; no difference from the TEI"
+   },
+   {
+    "page": "p312",
+    "from": "0617A",
+    "to": "0618D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "617 / 618",
+    "found": "text tier collated word by word (chunks 0002-0004); the NOTAE were not collated; interlinear INTERPRETATIO glosses viewed; no difference from the TEI"
+   },
+   {
+    "page": "p313",
+    "from": "0619A",
+    "to": "0620D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "619 / 620",
+    "found": "text tier collated word by word (chunks 0002-0004); the NOTAE were not collated; interlinear INTERPRETATIO glosses viewed; base Paulinum at 600 dpi, both copies (TEI Paullnum: P55); witness pl063.pdf p315 opened: Paullnum"
+   },
+   {
+    "page": "p314",
+    "from": "0621A",
+    "to": "0622D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "621 / 622",
+    "found": "text tier collated word by word (chunks 0002-0004); the NOTAE were not collated; interlinear INTERPRETATIO glosses viewed; no difference from the TEI"
+   },
+   {
+    "page": "p315",
+    "from": "0623A",
+    "to": "0624D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "623 / 624",
+    "found": "text tier collated word by word (chunks 0002-0004); the NOTAE were not collated; interlinear INTERPRETATIO glosses viewed; no difference from the TEI"
+   },
+   {
+    "page": "p316",
+    "from": "0625A",
+    "to": "0626D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "625 / 626",
+    "found": "text tier collated word by word (chunks 0002-0004); the NOTAE were not collated; interlinear INTERPRETATIO glosses viewed; pro | pugnare: two words at a line end, no hyphen, in 208, 204 and the witness (p318): crux"
+   },
+   {
+    "page": "p317",
+    "from": "0627A",
+    "to": "0628D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "627 / 628",
+    "found": "text tier collated word by word (chunks 0002-0004); the NOTAE were not collated; interlinear INTERPRETATIO glosses viewed; no difference from the TEI"
+   },
+   {
+    "page": "p318",
+    "from": "0629A",
+    "to": "0630D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "629 / 630",
+    "found": "text tier collated word by word (chunks 0002-0004); the NOTAE were not collated; interlinear INTERPRETATIO glosses viewed; Greek ἕπου Θεῷ read"
+   },
+   {
+    "page": "p319",
+    "from": "0631A",
+    "to": "0632D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "631 / 632",
+    "found": "text tier collated word by word (chunks 0002-0004); the NOTAE were not collated; interlinear INTERPRETATIO glosses viewed; no difference from the TEI"
+   },
+   {
+    "page": "p320",
+    "from": "0633A",
+    "to": "0634D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "633 / 634",
+    "found": "text tier collated word by word (chunks 0002-0004); the NOTAE were not collated; interlinear INTERPRETATIO glosses viewed; metre note of I m.5 checked against [cn:]; INTERPRETATIO read"
+   },
+   {
+    "page": "p321",
+    "from": "0635A",
+    "to": "0636D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "635 / 636",
+    "found": "text tier collated word by word (chunks 0002-0004); the NOTAE were not collated; interlinear INTERPRETATIO glosses viewed; INTERPRETATIO read"
+   },
+   {
+    "page": "p322",
+    "from": "0637A",
+    "to": "0638D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "637 / 638",
+    "found": "text tier collated word by word (chunks 0002-0004); the NOTAE were not collated; interlinear INTERPRETATIO glosses viewed; INTERPRETATIO read; no point after opus (l.24) in the base or in the witness (p324)"
+   },
+   {
+    "page": "p323",
+    "from": "0639A",
+    "to": "0640D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "639 / 640",
+    "found": "text tier collated word by word (chunks 0002-0004); the NOTAE were not collated; interlinear INTERPRETATIO glosses viewed; INTERPRETATIO read; gaudent (l.41) confirmed; Crimen iniqui indented"
+   },
+   {
+    "page": "p324",
+    "from": "0641A",
+    "to": "0642D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "641 / 642",
+    "found": "text tier collated word by word (chunks 0002-0004); the NOTAE were not collated; interlinear INTERPRETATIO glosses viewed; Greek εἷς κοίρανος ἔστιν, εἷς βασιλεὺς read at 600 dpi"
+   },
+   {
+    "page": "p325",
+    "from": "0643A",
+    "to": "0644D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "643 / 644",
+    "found": "text tier collated word by word (chunks 0002-0004); the NOTAE were not collated; interlinear INTERPRETATIO glosses viewed; no difference from the TEI"
+   },
+   {
+    "page": "p326",
+    "from": "0645A",
+    "to": "0646D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "645 / 646",
+    "found": "text tier collated word by word (chunks 0002-0004); the NOTAE were not collated; interlinear INTERPRETATIO glosses viewed; metre note of I m.6 checked against [cn:]; INTERPRETATIO read"
+   },
+   {
+    "page": "p327",
+    "from": "0647A",
+    "to": "0648D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "647 / 648",
+    "found": "text tier collated word by word (chunks 0002-0004); the NOTAE were not collated; interlinear INTERPRETATIO glosses viewed; INTERPRETATIO read"
+   },
+   {
+    "page": "p328",
+    "from": "0649A",
+    "to": "0650D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "649 / 650",
+    "found": "text tier collated word by word (chunks 0002-0004); the NOTAE were not collated; interlinear INTERPRETATIO glosses viewed; INTERPRETATIO of I m.6 read"
+   },
+   {
+    "page": "p329",
+    "from": "0651A",
+    "to": "0652D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "651 / 652",
+    "found": "text tier collated word by word (chunks 0002-0004); the NOTAE were not collated; interlinear INTERPRETATIO glosses viewed; no difference from the TEI"
+   },
+   {
+    "page": "p330",
+    "from": "0653A",
+    "to": "0654D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "653 / 654",
+    "found": "text tier collated word by word (chunks 0002-0004); the NOTAE were not collated; interlinear INTERPRETATIO glosses viewed; no difference from the TEI"
+   },
+   {
+    "page": "p331",
+    "from": "0655A",
+    "to": "0656D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "655 / 656",
+    "found": "text tier collated word by word (chunks 0002-0004); the NOTAE were not collated; interlinear INTERPRETATIO glosses viewed; metre note of I m.7 checked against [cn:]; INTERPRETATIO read; Unda (l.10) confirmed, witness (p333) Una"
+   },
+   {
+    "page": "p332",
+    "from": "0657A",
+    "to": "0658D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "657 / 658",
+    "found": "text tier collated word by word (chunks 0002-0004); the NOTAE were not collated; interlinear INTERPRETATIO glosses viewed; both halves of the page: I m.7 ll.22-31 and, under the rule, LIBER SECUNDUS and II pr.1; INTERPRETATIO read; l.28 base adsit. (P5, comma, is the witness's)"
+   },
+   {
+    "page": "p333",
+    "from": "0659A",
+    "to": "0660D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "659 / 660",
+    "found": "text tier collated word by word (chunks 0002-0004); the NOTAE were not collated; interlinear INTERPRETATIO glosses viewed; no difference from the TEI"
+   },
+   {
+    "page": "p334",
+    "from": "0661A",
+    "to": "0662D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "661 / 662",
+    "found": "text tier collated word by word (chunks 0002-0004); the NOTAE were not collated; interlinear INTERPRETATIO glosses viewed; metre note of II m.1 checked against [cn:]; INTERPRETATIO read"
+   },
+   {
+    "page": "p335",
+    "from": "0663A",
+    "to": "0664D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "663 / 664",
+    "found": "text tier collated word by word (chunks 0002-0004); the NOTAE were not collated; interlinear INTERPRETATIO glosses viewed; INTERPRETATIO of II m.1 read; name in the argument read at 600 dpi on 208 and 204: Croeso rather than Craeso, not decisive (crux)"
+   },
+   {
+    "page": "p336",
+    "from": "0665A",
+    "to": "0666D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "665 / 666",
+    "found": "text tier collated word by word (chunks 0002-0004); the NOTAE were not collated; interlinear INTERPRETATIO glosses viewed; no difference from the TEI"
+   },
+   {
+    "page": "p337",
+    "from": "0667A",
+    "to": "0668D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "667 / 668",
+    "found": "text tier collated word by word (chunks 0002-0004); the NOTAE were not collated; interlinear INTERPRETATIO glosses viewed; Greek δύο τοὺς πίθους, τὸν μὲν ἕνα κακῶν, τὸν δὲ ἕτερον καλῶν read; metre note of II m.2 checked against [cn:]; Perses regis in base and witness (p339); INTERPRETATIO read"
+   },
+   {
+    "page": "p338",
+    "from": "0669A",
+    "to": "0670D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "669 / 670",
+    "found": "text tier collated word by word (chunks 0002-0004); the NOTAE were not collated; interlinear INTERPRETATIO glosses viewed; II m.2 to its end; INTERPRETATIO read; II pr.3 on this page is owed to stint 3"
+   }
+  ]
+ }
+}

@@ -106,6 +106,42 @@ count in the text; the column is the first occurrence. **R?** = a ruling is aske
 | *spondeus, dactylus, anapaestus, iambus, pyrrichius, tribrachus; trochaeus; coreus* | spondee, dactyl, anapaest, iamb, pyrrhic, tribrach; trochee; choree | notes | two words for one foot, kept apart as printed |
 | *trimeter, tetrameter, … ; endecasyllabus* | trimeter, tetrameter, …; hendecasyllable | notes | |
 
+### Added by stint 2
+| Latin | English | first | note |
+|---|---|---|---|
+| *sententia* | sentence (a saying, a court's sentence); opinion (a view held); "meaning" of a question | 615A; 632A, 651A, 654A; 651A | by sense: *opinio* is "opinion" throughout |
+| *vices, vicis* | vicissitude(s) | 633A | m.5 (argument, ll. 29, 33), m.6 l.19, 654A, II m.1 l.1 |
+| *jus; injuria* | right; wrong | 617A; 617A | *jus sui* "of her own right" |
+| *fas; nefas; nefarius* | lawful; an abomination; nefarious | 605A; 623A; 625A | |
+| *facinus; maleficium* | misdeed; evildoing | 627A; 631A | kept from *scelus* "crime" |
+| *delator; deferre, delatio* | informer; to denounce, denunciation | 619A; 620A | *documenta deferre* "to bring"; *crimen delatum* "laid" |
+| *arguere; criminari* | to accuse (argument of pr.5 "reproves"); to charge | 622A; 623A | *reus* "arraigned", so *reatus* "arraignment", *reum facere, ream agere* "to arraign" |
+| *majestas (crimen)* | treason | 623A | |
+| *existimatio* | estimation | 631A | in §0 already; *opinio laesa* (645A) stays "opinion" |
+| *respublica; magistratus; coemptio* | commonwealth; magistracy; forced purchase | 615A; 617A; 618A | |
+| *otium; auctoritas* | leisure; authority | 616A | *auctoritas* and *potestas* both "authority": no page yet sets them together |
+| *gubernaculum; gubernatio; rector* | helm; governance; ruler | 616A; 654A; 616A | |
+| *habitus* | condition (614A–615A, 658C); dress (607A) | 607A | crux 7 |
+| *imprudentia* | unwisdom | 607A | as stint 1 |
+| *insons; innocens* | guiltless; innocent | 633A; 605A | |
+| *securitas, securus* | security, secure; "unconcern" at 626A | 626A | crux 14 |
+| *temeritas (rerum, casuum)* | randomness | 651A | with *temerarius* "random"; "rashness" of a person (606A) |
+| *sospitas; salus* | soundness; health (654A), safety (623A) | 653A | |
+| *valentia; vires; vis; robur* | strength; strength; force; strength | 652A | |
+| *conditor; orbis; stellifer* | founder; circle; star-bearing | 634A | |
+| *foedus; nectere* | covenant; to link | 639A | |
+| *rapidus; lubricus; obscurus; lucidus* | rapid; slippery; dim; bright | 634A | *clarus* "clear", of honours "renowned" (II m.2 l.11) |
+| *finis (certo fine)* | a sure end | 637A, 669A | never "limit" |
+| *certus; laetus* | sure; glad | 637A; 649A | |
+| *blandiri; blandus; blanditiae* | to flatter; flattering; blandishments | 659A | *tactu blandiore* (646A) "more soothing" |
+| *moestitia* | sorrowfulness | 660A | with *moestus* |
+| *cupido, cupiditas; desiderium* | desire; longing | 629A; 658C | |
+| *numen* | godhead | 661A | *divinitas* "divinity" |
+| *fors* | luck | 662A | kept from *casus* "chance" and *fortuna* |
+| *copia* | plenty | 669A | lower case, "it" |
+| *avaritia; rapacitas* | avarice; rapacity | 618A; 669A | |
+| *questus; querela* | complaint | 641A | *querimonia* "plaint" |
+
 ## §1. CONVENTIONS (binding on every stint)
 
 1. **The page.** Three tiers under the text, plus one: the TEXT (ours); INTERPRETATIO; NOTAE; and the asterisk notes. **The INTERPRETATIO is a
@@ -222,6 +258,12 @@ bold numeral, *Leg.*/*Reg.* right at 869A; ours has 675, 775, the fat-face numer
 P11–P26 put the VARIAE LECTIONES back in order: nine entries that run over a column or band break had been cut in two and their first halves moved to the head of
 the wrong band. The plate order is restored; no word was added or lost.
 
+### Pending (stint 2; not applied)
+
+| P | col | from | to | plate |
+|---|---|---|---|---|
+| P55 | 0619A | `<emph>48</emph> Paullnum consularem` | `<emph>48</emph> Paulinum consularem` | base: 208 p313 at 600 dpi and 204 p317, *Paulinum*, the *i* worn but its dot and neck visible (*Paulino*, *Paulinus* clean in the NOTAE of 204 p317). The witness (p315) sets *Paullnum*. A non-word in the TEI. The English has "Paulinus" and needs no change |
+
 ### Leads for the translating stints (NOT readings)
 Places where our printing appears to differ from the TEI (= second printing) in a real word. The verse ones marked † were seen at the plate by stint 1; the others come from an OCR
 comparison of the text tier and must be read. ⚑ By revised convention 7 the TEI reading (left) STANDS wherever it construes and the base printing has it; a change is a P-numbered pending patch. The list is not complete.
@@ -269,6 +311,68 @@ I m.1 follows `ANCHOR.en.md` line for line, unchanged in all 22 lines (a colon a
 ### Negations
 Every printed negative in 0000–0001 is carried: I m.1 ll. 5, 6, 13, 16, 22; pr.1 *nullo modo, non modo nullis, non liberant, nihil, ne*; pr.2 *non, nisi, non modo, nihil*; m.3 l.5 *nondum*; pr.3 *Haud, nec, non, Nonne, nec ×3, nec ×2, nihil aliud
 … nisi, nihil est quod, nullo, non sit*; m.4 *Non, Nec, sine, Nec … nec, non sit*. None added.
+
+## Stint 2 (chunks 0002–0004; 614A–670A; 3,577 Latin words)
+
+Text tier collated word by word on 208 pp. 310–338 (613/614 to 669/670), corners read on each; INTERPRETATIO read for I m.5, m.6, m.7, II m.1, m.2, and its lettered glosses under the prose. The NOTAE were read only where
+a crux says so. A machine comparison of all 29 pages in both printings was run beside the reading. **Markers fired: none** (no `[cj:]`, `[sic:]`, `[d:]`). `[nt:]`: 5, each checked against its `[cn:]` at the plate.
+I m.7 follows `ANCHOR.en.md` in all 31 lines, unchanged; its argument too, but for the plate's semicolons, and it keeps the anchor's "knowledge" for *cognitio* (elsewhere "cognition").
+
+### Readings
+1. **619A 0002 ⟦p2⟧⟦s21⟧ *Paullnum***: P55. "Paulinus".
+2. **625A–626A ⟦s50⟧ *pro pugnare bonis senatuique***. Two words, *pro* closing one line and *pugnare* opening the next with no hyphen, in both copies of the base and in the witness. *propugnare* is meant, and its datives want it. "fight for good
+   men and for the senate" is the sense of either, so no marker.
+3. **637A–638A 0003 ⟦p25⟧–⟦p28⟧.** Neither printing has a point after *opus* (l.24), so *gubernans* seems to belong to *Nihil*. It belongs to the God of *respuis*, with the INTERPRETATIO (*Tu moderatus omnia … dedignaris*). No point is added (LV5);
+   "Thou" (the person of *respuis*) comes up one row to l.25 to show it.
+4. **639A ⟦p42⟧ *gaudent*; 656A 0004 ⟦p11⟧ *Unda***: the base, both construing. The witness has *gaudet* and *Una*. (The 670A lead, *maritus*, is in II pr.3: stint 3.)
+5. **663A–664A 0004 ⟦p48⟧ *Craeso***: at 600 dpi the italic ligature in both copies of the base looks like the *œ* of *cœli* two lines above rather than an *æ*, but it is too worn to decide. "Croesus" either way (*Croesum* 667A). Not patched.
+6. **667A ⟦p49⟧⟦s24⟧ *Paulum Perses regis***: so both printings, and the lemma in the NOTAE. *Perses* stands where a genitive is wanted; a case slip or an indeclinable name. "king Perses", crux only.
+   **658A ⟦p29⟧** the base has *adsit.*, as the TEI had: P5's comma is the witness's, and stands by ruling. **666A ⟦s21⟧** the base has *nè* with an accent, not recorded in the TEI.
+   VARIAE LECTIONES in this range that touch the sense: 45,5 *perpetrataque* (Vict. primus *imperataque jam*, preferred by the editor); 87,3 *veras* / *vera*; 92,5 *familiaritatem exercet, dum* (crux 21). The printed text is rendered in each.
+
+### Construal: I pr.4 – pr.6
+7. **614A–615A ⟦p1⟧, ⟦s8⟧ *habitus***: "condition". The INTERPRETATIO decides (*Habitudo*); stint 1's "dress" (607A) is a garment in the story. It reads *Talis habitus* as a question (gloss *An*), as pointed.
+8. **614A ⟦s2⟧, ⟦s5⟧ Greek** is left as printed. INTERPRETATIO: *Asinus lyrae*, "an ass at the lyre"; *Dic, neque mente tegas*, "speak, do not hide it in thy mind". **629A ⟦s62⟧** *Sequere Deum*, "follow God". **642A** *Unus est dominus, unus rex*.
+   **667A** *Duo dolia, unum quidem malorum, alterum autem bonorum*, "two jars, the one of evils, the other of goods".
+9. **615A ⟦s8⟧ *totius vitae rationem***: "the way of our whole life"; **618A ⟦s20⟧ *communis commodi ratione*** "by reason of"; **666B *ludicri mei ratio*** "reason". The first is the only "way".
+10. **617A ⟦s13⟧ *conscii***: "witnesses" (INTERPRETATIO *Testes estis*); 624A *conscius conjurationis* "privy to". *bonorum omnium* is masculine here ("of all good men"), as at 625A and 628A; "zeal for all goods" is possible.
+11. **617A ⟦s14⟧ *spreta … offensio***: "offence" is the displeasure of the more powerful (INTERPRETATIO *Inimicitia*). *quod conscientiae libertas habet* is a parenthesis.
+12. **625A ⟦s48⟧ *monstri simile***: "like a monster". INTERPRETATIO *Et veluti paradoxum*.
+13. **625A ⟦s49⟧ *haud injuria***: "not wrongly" (*Non immerito*). **⟦s51⟧ *num*** expects the answer no; the English question is left open.
+14. **626A ⟦s53⟧ *quanta mei securitate periculi***: "unconcern for my own danger". The INTERPRETATIO decides (*Contemptu*). "security from my danger" would say the opposite.
+15. **626A–627A ⟦s55⟧ *Minuit … se probantis conscientiae secretum***: *se* goes with *probantis* ("that approves itself"), the subject of *Minuit* is the *quis* of the next clause ("one lessens").
+16. **627A ⟦s58⟧ *ingenii***: "disposition". *submitteret* "make yield" (INTERPRETATIO *discederet* from the common sentence).
+17. **628A ⟦s61⟧ *O meritos de simili crimine neminem posse convinci!*** Irony, kept: the judges (*O nostri judices*) "have deserved" that nobody be convicted of loving the senate. *cujus … reatus* is one phrase.
+18. **631A ⟦s64⟧–⟦s65⟧.** *de te … fidem capiunt* "draw from thee their belief"; *tuam reverentiam* "reverence for thee"; *mea offensione* "the offence against me", not one he has given. *provisa* "provided for", with the
+    INTERPRETATIO's drift (men judge the merit by the fortune). *felicitas* "happiness", as ruled, though success is meant.
+19. **641A 0003 ⟦p51⟧⟦s1⟧ *deblateravi***: "babbled out" (*Stulte locutus sum*). **642A *cujus agi frenis*** depends on *patriae … rex*. **645A ⟦s17⟧ *opinionis*** is his reputation (*Existimationis*); "opinion" kept. **⟦s16⟧ *De nostra criminatione*** is
+    Philosophy's own accusation (*Accusatione nostri*): "of us".
+20. **651A–654A.** ⟦s12⟧ *Num me fefellit abesse aliquid* "Did it escape me": she means it did not (*Nonne recte judicavi*). **⟦s15⟧ *At qui scis*: the INTERPRETATIO decides, *Quomodo*: "But how dost thou know"**, not "dost thou, who".
+    ⟦s18⟧ *sibique totum exstirpare* "root him out whole for themselves", the subject being the perturbations. ⟦s26⟧ the comma after *tui* is the plate's. ⟦s34⟧ *illuxerit* is future perfect ("will have shone"; *Exorietur*).
+
+### Construal: the metra, II pr.1 and pr.2
+21. **658C–659A 0004 ⟦p35⟧⟦s2⟧ *et eo usque … familiaritatem, dum***: there is no verb. The NOTAE (read here) report that some wished to add *exercet* or *exercere*, and the VARIAE LECTIONES give *exercet* from the Regius. "carried so far" supplies the least
+    English can bear. *insperata* is fortune, *Ex inopinato*: "unlooked for".
+22. **Fortune in II pr.1 and II m.1 is "it"** though *domina*, by §0; "she" only in II pr.2, where she speaks. Its argument and ⟦p49⟧⟦s1⟧–⟦s2⟧ belong to that speech.
+23. **I m.5.** ll.10–13: Hesperus comes up one row; *Phoebi* with *ortu* and *pallens* absolute (INTERPRETATIO *in ortu solis pallidus*). l.15 *lucem* is the day (*diem*); l.19 *spiritus* "breath". l.27 *Merito … modo* is one phrase, "the measure they merit" (*ut decet*).
+    l.37 *ipsis* "these men" (*ipsis nocentibus*). ll.40–41 the *quos* clause keeps its row before *Summos … reges*. l.48 *foedere* comes up one row.
+24. **I m.6.** l.1 *grave* is with *sidus*. l.5 *Elusus Cereris fide* "Deluded by the faith": the INTERPRETATIO decides for "by" (*deceptus promisso Cereris*), against "cheated of". l.12 *stringere* "grip" (*vincire aut putare*, bind or prune: the
+    paraphrase itself hesitates). l.14 *Autumno* "On autumn".
+25. **656A–658A I m.7**: the INTERPRETATIO, which the pilot had not read, agrees with the anchor throughout.
+26. **663A II m.1 l.9 *stratus ac felix***: both, in the one hour (*simul miser et beatus eadem hora*). *Suique … ostentum* "a great marvel of itself" (*miraculum suae virtutis*). l.6 *dura* is fortune.
+27. **662A ⟦s24⟧ *aream***: "floor", a threshing-floor or an open place (NOTAE, read here); INTERPRETATIO *Regnum*. **660A ⟦s9⟧ *cumque hac*** is *cum hac* (rhetoric) with *-que*. **665A ⟦s8⟧ *fovi*** "fostered".
+28. **668A–669A II m.2.** ll.1–5 *quantas … Tantas* become "great as … Such"; *Copia* comes up one row. l.18 the metre note's *vis* is Ascensius's conjecture; *Sitis* is printed and rendered. The readings in the note stay Latin (M2).
+
+### Negations
+Counted by machine per sentence, Latin against English, then every mismatch read. In 0002 none. Mismatches, all of form: 0003 ⟦p76⟧⟦s6⟧ *exsortes* "without a lot"; ⟦s11⟧ *ne dum* "much less"; ⟦s20⟧ *Quidni* "Why should I not". 0004 ⟦p3⟧/⟦p5⟧ *nullum* crosses from
+l.2 to l.4 (anchor); ⟦p49⟧⟦s25⟧ *nisi* "but"; ⟦s30⟧ one *ne* over two verbs, "do not … nor".
+
+### Sites logged by ruling
+- ***potestas*: none in 614A–670A.** (*potentiorum* 617A "the more powerful", *potentes* 653A "powerful".)
+- ***animus*, all "mind":** 614A twice (⟦s6⟧ *collecto in vires animo* is the one that leans to courage), 629A, 650A, 652A, 658C, 659A, 662A, 668A. *mens* stands beside it nowhere in one sentence.
+
+### Owed to stint 3
+- 208 p338 (669/670): II pr.3 begins there, and its text tier in col. 670 is not collated. *maritus* (base) / *maritatus* (witness) is in its argument.
 
 ## STINT TABLE (proposed; every stint ends at a section boundary)
 
