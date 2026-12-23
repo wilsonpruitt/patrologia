@@ -158,6 +158,22 @@ first occurrence. Never a modern word the Latin does not say (prime, square root
 | *contractior* | more contracted | 1087A | |
 | *limes* | limit | 1086C | first occurrence is here, not 1097D |
 
+### Added by stint 3 (0004–0007)
+| Latin | English | first | note |
+|---|---|---|---|
+| *contrarius; contrarie* | contrary; contrariwise | 1087D, 1088A | of a part whose name is even and quantity odd, or the reverse |
+| *solvo; resolvo; dissolvo* | loose; resolve; dissolve | 1088D, 1089C; 1093A; 1093C | 1088D *sectione solutus* "loosed from cutting" (not cut), 1089C *in medietates solvuntur* "loosed into halves" (cut) |
+| *cognatio; participatio* | kinship; participation | 1089C; 1092A | |
+| *gemina (extremitas, membra)* | twofold | 1089C, 1092B | |
+| *alienus (vocabulum); alienigena (pars)* | foreign; foreign-born | 1093A, 1095D | not "another's" (*alterius*, 1093D) and not "other" (*alter*) |
+| *aequivocus* | equivocal | 1093D | of parts that share a name |
+| *numero* (verb) | number | 1092D | "2 do not number three"; kept apart from *metior* "measure" |
+| *ter; tertio* | thrice; three times | 1092D | *tertio* is the count of measurings, not "for the third time" |
+| *praetereo; transmitto; intermitto, intermissio; relinquo; transeo; transilio* | pass by; pass over; omit, omission; leave; pass; leap over | 1094B–1095C | the six words for the skipped numbers of the sieve. *Intermissi* returns in f92 and f93 |
+| *incommensurabilis; mensurae communio* | incommensurable; communion of measure | 1096A, 1095D | |
+| *sequentia; consequentia; processio; vicissitudo* | sequence; consequence; procession; alternation | 1088B; 1093B; 1089A; 1095A | |
+| *principalis intelligentia; procreatrix; inquisitor* | principal understanding; procreatress; inquirer | 1093C; 1096A; 1095D | *genitrix* is "parent" (1085C) |
+
 ## §1. CONVENTIONS
 
 1. **Base.** Our TEI follows the **second printing** (`pl063-w2`: the 208 and 204 copies are one printing). Evidence: it repeats that printing's lost
@@ -233,6 +249,7 @@ sets the words after a figure flush, without an indent. Two of them fall inside 
 **PENDING, for the fold** (found after the stamps; the Latin chunks are NOT edited; the English already renders the plate):
 - P38. 1082B, 0001 ⟦p2⟧⟦s39⟧: TEI "secum aliud quolibet inferunt" → "secum aliud quodlibet inferunt". Both copies of the second printing have *quodlibet* (208 p. 544, 204 p. 550); *quolibet* is in pl063 only (p. 544). The base construes ("anything else whatever"), so it stands.
 - P39. 1082C, 0001 ⟦p2⟧⟦s49⟧: TEI "sed etiam et ipsa musica modulatio" → "sed etiam ea ipsa musica modulatio". pl063 p. 544 *ea* clear; 208 p. 544 and 204 p. 550 show *e* and the left of an *a* at the clipped line end (600 dpi), the same clipping that turns *non* to *nor* three lines above (P2).
+- P40. 1090C–D, 0005 ⟦p4⟧⟦s6⟧: TEI "si omnes inferiores duplices, in superioribus multiplicentur" → "si omnes inferiores duplices, a superioribus multiplicentur". Both printings, p. 548: *a su-* | *perioribus*, clear. The English has "by the higher".
 
 **Leads for the stints** (seen in passing; the plates were NOT collated for text beyond p. 543, so these are not findings of a collation):
 - 1087B *supradictos extremitates* (both). 1119A *sine ulla rati ordinis permutatione* (both). 1123A *primi anguli* (for *trianguli*?). 1129B *ratarum … figurarum* (both).
@@ -484,3 +501,76 @@ Pages 543 (from LIBER PRIMUS) to 547 (to the end of I.9) collated on the 208 cop
 Counted sentence by sentence, Latin against English, in all three chunks. The only differences: 0002 ⟦p4⟧⟦s2⟧ ("except" for *praeter*) and ⟦p4⟧⟦s11⟧ ("without" for *praeter*). No negation dropped, none added.
 
 **For stint 3.** p. 547 from CAPUT X (1087D) and all of col. 1088 are owed. Seen in passing: 1088A *id est media* (base), pl063 *medio*.
+
+## Stint 3 (chunks 0004–0007, I.10–I.17, 1087D–1096A)
+
+Pages 547 (from CAPUT X) to 551 (to the end of I.17) collated on the 208 copy, word by word and number by number, and read through in pl063, every numeral in both. **No marker fired.** No number
+in the running text is wrong in the base. The TEI differs from the base once (P40). Chunk 0004 opens where 0003 ends (*varietate restituent.* | CAPUT X): nothing lost.
+
+**Printing variants (pl063 only; the base stands).** 1088A *id est medio* (S43) · 1088C *indivisibles* · 1089A *mediatates* · 1092A **40 for 48** (S53) · 1092B *Siquidem illi … potest* · 1093B **21 left out** of the row 9, 15, 21, 25, 27, 33,
+39 (the text goes on to treat 21) · 1094B *in indefinitum* for *in infinitum* · 1094D *sui* left out before *quantitate*; ***et 13* for *et 23*** (after 17, 19, 21) · 1095C *ab aliis metientur* · 1095D *sortientur*; *qui procreatur* · some stops and commas.
+
+**The sums, all worked, all right.** 1088A–B: 18 = 2 × 9 = 3 × 6 = 6 × 3 = 9 × 2. 1088C: 1, 3, 5, 7, 9, 11 doubled = 2, 6, 10, 14, 18, 22, each four more than the last. 1089A: 2 × 16 = 4 × 8 = 32; 2 × 8 = 4 × 4 = 16.
+1089B: 2 + 10 = 12 = 2 × 6; 2 + 14 = 6 + 10 = 16. 1090A: 24 = 4 × 6 = 2 × 12 = 6 × 4 = 12 × 2 = 3 × 8 = 8 × 3 = 24 × 1. 1090C: 3 × 4 = 12, 5 × 4 = 20, 7 × 4 = 28, 8 × 3 = 24, 8 × 5 = 40, 8 × 7 = 56.
+1091C–1092A: 36 + 20 = 56 = 2 × 28; 28 + 12 = 40 = 2 × 20; 12 + 36 = 20 + 28 = 48; 12 × 48 = 24 × 24 = 576; 24 × 96 = 48 × 48 = 2304; 12 × 96 = 24 × 48 = 1152. 1093B–1096A: the parts of 9, 15, 21 and 25; 9, 25, 49.
+
+### Figures
+- **f01** (1090B), **f02** (1091A): trace, table and English twin agree with both plates; placed at *hoc modo* and at *In hac formula sequenti*. f01 is the odds from 3 and the doubles from 4, as ⟦s17⟧ says.
+- **f03** (1091B). The square is f02 multiplied out (3, 5, 7, 9 by 4, 8, 16, 32), as ⟦p4⟧⟦s12⟧–⟦s14⟧ say. **Every number that I.12 states is in it:** 12, 20, 28, 36 down the first column; 24, 48, 96 in the first row; in the left lobe
+  40, 48, 56; in the upper lobe 576, 1152, 2304. The rest worked too. Left: 80 = 24 + 56, 112 = 40 + 72, 96 = 24 + 72 = 40 + 56. Right: 160 = 48 + 112, 224 = 80 + 144, 192 = 48 + 144 = 80 + 112;
+  320 = 96 + 224, 448 = 160 + 288, 384 = 96 + 288 = 160 + 224. Above: 1600 = 20 × 80, 6400 = 40 × 160, 3200 = 20 × 160 = 40 × 80. Below: 5184 = 36 × 144, 20736 = 72 × 288, 10368 = 36 × 288 = 72 × 144.
+  *2726 (read 6272)*: 28 × 224 = 56 × 112 = 6272, confirmed; the digits are 2 7 2 6 in both printings. The text never states this number. **The figure is also incomplete:** the third row's two squares of its means, 28 × 112 = 3136 and
+  56 × 224 = 12544, answering 1600 and 6400 above, are not drawn. Nothing marked: an absence, not a wrong number.
+
+### Chunk 0004
+- **S43 · ⟦s8⟧** *Secunda ejus pars est, id est media, quod paritatis nomen est 9*. Settled: *media* (base) agrees with *pars*, "the middle one", the half; pl063's *medio* agrees with nothing. The printed clause has
+  one *est* for two; the English sets it before "9".
+- **S44 · ⟦s14⟧** *id est omnibus imparibus … constitutis*: ablative absolute explaining *quicunque duobus differunt*.
+- **S45 · ⟦s27⟧** *quinto loco a se distant … 3 in medio transeuntes*: counted with both ends, 2, 3, 4, 5, 6. *solis 4 se praecedunt*: the difference. Three counts for one gap, all right.
+- **S46 · ⟦s28⟧ POLARITY.** *in illo vero solus minor terminus sectione solutus est*: *solutus* "loosed **from** cutting", that is, not cut. In the evenly even only the least term, unity, is uncut; 1089D says so with a
+  negation (*solus minor terminus non divideretur*). "Undone by cutting" would reverse it.
+- **S47 · ⟦s20⟧, ⟦s28⟧–⟦s39⟧** *medietas* is "half" at ⟦s20⟧, ⟦s36⟧–⟦s38⟧ (6 is half of 2 + 10) and "mean" at ⟦s29⟧, ⟦s30⟧, ⟦s34⟧, ⟦s39⟧. In I.12 (0005 ⟦p9⟧⟦s2⟧) both stand in one sentence: *una medietas … medietate propria* the mean, *quorum medietas est 28* the half.
+
+### Chunk 0005
+- **S48 · heads XI and XII** *descriptionis ad impariter paris, in latitudine, in longitudine, ad pariter paris naturam pertinentis*: both printings, twice. The sense wants the evenly odd for the breadth (⟦p4⟧⟦s7⟧ says so), and the first *ad* has no noun but
+  *naturam*. It is rendered as it stands, "to that of the oddly even … to the nature of the evenly even". The head of XI runs together the title of XII with its own. No marker.
+- **S49 · ⟦p2⟧⟦s1⟧** *ut qua ab utroque discrepet, eadem ad alterutrum cognatione jungatur*: *alterutrum* "to the one and to the other", since it is joined to both.
+- **S50 · ⟦p2⟧⟦s8⟧ POLARITY.** *solus minor terminus non divideretur … neque minor solus terminus a divisione sejungitur*: "nor is the lesser term alone separated from division": more than one term is uncut. Each negation carried.
+- **S51 · ⟦p4⟧⟦s1⟧–⟦s2⟧** *si quaternarii ternarius*: the nominative is the odd above, the genitive the double below. The *si* clauses end at the printed stop without a main clause; *Atque ita … multiplicent … procreabunt* takes it up. The stop stays.
+- **S52 · ⟦p4⟧⟦s6⟧** P40. **⟦s9⟧** *designat* has no subject: the *forma* of ⟦s7⟧. **⟦p9⟧⟦s4⟧** *notati sunt*: loose, "what numbers are made … have been noted". **⟦s5⟧** *utrisque latitudinis*: *utriusque* wanted, both printings; "[parts]" is ours.
+- **S53 · ⟦p9⟧⟦s12⟧ PRINTINGS DIFFER.** *id est 24 et 48* (base), *24 et 40* (pl063). 24 × 48 = 1152, the number stated; 24 × 40 = 960. The row is 12, 24, 48, 96. The base is right. *in semetipsas*: into each other.
+- **S54 · ⟦p11⟧⟦s2⟧** *hic ne secari queat, unitatis impedit interventus*: *ne* belongs to *impedit*: "hinders, so that it cannot be cut". One for one.
+
+### Chunk 0006
+- **S55 · ⟦p2⟧⟦s8⟧** *Metitur autem numerus numerorum*: *numerum* wanted; both printings, and it construes, "a number of the numbers". Crux only.
+- **S56 · ⟦p2⟧⟦s7⟧** *binarium … concrescit*: the accusative is taken as subject of *concrescit* also, "it".
+- **S57 · ⟦p3⟧⟦s1⟧** *quodlibet alias, quanti fuerint … numeri*: for *quotlibet*, *quot*; both printings, "as many as". ***quibus ille compositis***: "from which, being composed".
+- **S58 · ⟦p4⟧⟦s1⟧** *ut sunt 9 ad 25*: "as are 9 to 25", so both; *nulla hos …* follows without a conjunction, hence the semicolon.
+
+### Chunk 0007 (the sieve)
+**Each skip worked on the printed row 3, 5, 7 … 49.**
+| measurer | left out | next | measured by | ⟦s⟧ |
+|---|---|---|---|---|
+| 3 (first), two | 5, 7 | 9 | itself, 3 | s3, s8–s9 |
+| | 11, 13 | 15 | the second odd, 5 | s10–s11 |
+| | 17, 19 | 21 | the third, 7 | s12–s13 |
+| 5 (second), four | 7, 9, 11, 13 | 15, the fifth | the first, 3 | s15–s16 |
+| | 17, 19, 21, 23 | 25 | itself, 5 | s17–s19 |
+| | 27, 29, 31, 33 (not listed) | 35 | the third, 7 | s20 |
+| 7 (third), six | 9 to 19 (not listed) | 21, the seventh | the first, 3 | s22 |
+| | 23 to 33 | 35 | the second, 5 | s23 |
+| | 37 to 47 | 49 | itself, 7 | s24 |
+
+The number left out is twice the measurer's place: 2, 4, 6, 8, 10 (⟦s27⟧–⟦s32⟧). ⟦s34⟧–⟦s35⟧ give the same order again in words; all agree.
+- **S59 · ⟦s3⟧** *considerandum primus numerus quem … primum metiri possit*: "which … the first number can measure first": *primus* subject, *primum* with *quem*.
+- **S60 · ⟦s8⟧** *secundum se locatos*: *secundum* "next to"; everywhere else in the chapter "according to", or "the second". **⟦s34⟧** *secundum primus quem numerat*: "the second which the first numbers".
+- **S61 · ⟦s11⟧** *per quinarii*: *quantitatem* understood, "by that of five".
+- **S62 · ⟦s15⟧** *Si vero quinarius numerus … velit quis*: the nominative hangs, in the English also. **⟦s17⟧** *intermittat* has no subject: "one".
+- **S63 · ⟦s23⟧** *per secundum, tertii eum mensura percurret*: "the measure of the third will run through it by the second". The comma parts *secundum* from *tertii*: never "by the second of the third".
+- **S64 · ⟦s28⟧** *ternarius qui primus est numerus et unus (omnis enim primus, unus est)*: its place is one; not that three is unity.
+- **S65 · ⟦s36⟧ POLARITY.** *communem mensuram esse non posse, neque ut omnes quemquam alium simul numerent … ut praeter unitatem eorum nulla mensura sit*: three for three.
+
+### Negations
+Counted sentence by sentence by script, each mismatch then read. The only differences are "except" for *praeter* (0006 ⟦p2⟧⟦s5⟧, ⟦s9⟧; 0007 ⟦s36⟧, ⟦s37⟧ twice). None dropped, none added.
+
+**For stint 4.** Chunk 0008 opens at 1096A, CAPUT XVIII, on p. 551 of both printings; the rest of that page is owed.

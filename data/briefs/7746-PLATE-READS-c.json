@@ -1,0 +1,66 @@
+{
+ "_note": "Stint-scoped plate-read record, D2 stint 3 for 7746 (chunks 0004-0007, 1087D-1096A), 2026-12-23. MERGE INTO data/plate-reads.json under works.7746. 'page' and 'scan' are the BASE (208 copy of the second printing), as in file b; the witness is pl063.pdf, same page numbers here.",
+ "7746": {
+  "series": "pl",
+  "volume": 63,
+  "scan": "raw/scans/pl063-w2/patrologiaecurs208unkngoog.pdf; PDF page = (column + 7)/2",
+  "second_witness": "raw/scans/pl063/pl063.pdf; PDF page = (column + 7)/2 on these pages, corners read",
+  "reads": [
+   {
+    "page": "p547",
+    "from": "1087D",
+    "to": "1088D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1087 / 1088",
+    "second_witness_page": "p547",
+    "found": "From CAPUT X to the foot collated word by word and number by number on the base; every numeral read in the witness too, none differs. Witness 1088A id est medio (base media), 1088C indivisibles. Col. 1087 above CAPUT X is stint 2's (file b)."
+   },
+   {
+    "page": "p548",
+    "from": "1089A",
+    "to": "1090D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1089 / 1090",
+    "second_witness_page": "p548",
+    "found": "Collated word by word and number by number on the base; every numeral read in the witness too, none differs. 1090C-D both printings a superioribus, TEI in superioribus: P40 pending. Witness 1089A mediatates. Table f01 checked in both."
+   },
+   {
+    "page": "p549",
+    "from": "1091A",
+    "to": "1092D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1091 / 1092",
+    "second_witness_page": "p549",
+    "found": "Collated word by word and number by number on the base; every numeral read in the witness too. One differs: 1092A 24 et 48 in the base, 24 et 40 in the witness (24 x 48 = 1152, the number stated). Witness 1092B illi for ille. Table f02 and the rosette f03 checked in both, every number of f03 worked; 2726 for 6272 in both."
+   },
+   {
+    "page": "p550",
+    "from": "1093A",
+    "to": "1094D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1093 / 1094",
+    "second_witness_page": "p550",
+    "found": "Collated word by word and number by number on the base; every numeral read in the witness too. Two differ: 1093B the witness leaves 21 out of the row 9 ... 39; 1094D et 13 for et 23 in the witness. Witness 1094B indefinitum for infinitum, 1094D sui left out."
+   },
+   {
+    "page": "p551",
+    "from": "1095A",
+    "to": "1096A",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1095 / 1096",
+    "second_witness_page": "p551",
+    "found": "To the end of I.17 (mater unitas) collated word by word and number by number on the base; every numeral read in the witness too, none differs. Witness 1095C metientur, 1095D sortientur, procreatur. CAPUT XVIII and the rest of col. 1096 owed to stint 4."
+   }
+  ]
+ }
+}
