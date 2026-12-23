@@ -1,0 +1,122 @@
+# GLOSSARY (SEED): E9, Eriugena, *Periphyseon* (text 9177)
+
+**Written at setup, 2026-12-23. Every row is PROPOSED.** Counts are from `CENSUS.md` (stems, mechanical). No existing English of this work was consulted.
+**Order of authority:** `translation-style.md` E1–E13, E22, E23, E24 and Patterns 7–19 → E4's table → `eriugena-e3-ierarchia/GLOSSARY.md` → `eriugena-e7-praedestinatione/GLOSSARY.md` §§ R1–R2 and Blind fixes → 9176 cruces → E8 and E6 GLOSSARYs (his versions; they matter here because he quotes them). Round 1's harmoniser turns this file into the binding one.
+**E22 is the working rule:** two Latin words, two English words. The arguments here move by pairs (*creat / condit*, *natura / essentia*, *procedit / redit*).
+
+## A. The division of nature
+
+| Latin | count | PROPOSED | reason |
+|---|---|---|---|
+| *natura* | 2,259 | **nature** | E4, never "being" or "creation". His widest word: it covers what is and what is not (0441A), so English must not narrow it |
+| *divisio* · *partitio* · *discretio* · *differentia* | 249 · – · 66 · 173 | **division** · partition · distinction · difference | E8 § R1 has *discretio* "distinction"; *divisio* is the title word and may not share its English |
+| *species* · *forma* | 409 · 713 | **species · form** | E3 row 66, E7 § R1. The four are *species* at 0441B and *formae* at 0442A: the English must show the change |
+| the four: *quae creat et non creatur* · *quae et creatur et creat* · *quae creatur et non creat* · *quae nec creat nec creatur* | | **that which creates and is not created · that which is both created and creates · that which is created and does not create · that which neither creates nor is created** | Plain relative clauses in his order, active and passive kept. No "uncreated creating nature" labels: the Latin uses clauses. **→ Wilson 4** |
+| *creare* · *condere* · *facere* · *creatrix* · *conditor* · *Creator* · *factor* | 1,243 · 572 · – · 48 · 92 | create · **found** · make · **creatrix** · **founder** · Creator · maker | E3 row 150 and E7 § R1 bind. *causa creatrix* "creatrix cause" |
+| *universitas* | 198 | **the totality** ⚑ | E8 § R3. Often *universitas rerum*, *universitas condita* "the totality of things", "the founded totality"; *universum* stays "universe". See conflict 5 |
+| *processio, procedere* | 257 | **procession, proceed** | E3. One word for the Trinity (II, 0601–0615) and for creatures going out from God: the argument needs the same word |
+| *reditus, redire* · *reversio, reverti* · *restauratio* · *restitutio* · *revocatio* · *recapitulatio* | 212 · 133 · 43 · – · – · 10 | **return** · **reversion, revert** · restoration · restitution · recall · recapitulation | Six words, one theme (Book V). E3 has *revocatio* "recall", *restitutorius* "restoring" |
+| *adunatio, adunare* | 129 | **unification, make one** | E3 row 88 binds; E8 § R1 |
+| *resolutio, resolvere* · *solutio* | 36 | **resolution, resolve** · loosing | E3 row 164; ἀναλυτική stays Greek (0526) |
+| *causae primordiales* | 226 | **the primordial causes** | Transparent. *principales causae* "principal causes"; Greek πρωτότυπα, προορίσματα, ἰδέαι kept; *praedestinationes* "predestinations" |
+| *causa* · *effectus* | 1,098 · 94 | cause · **effect** | |
+| *participatio* · *particeps* · *participium* | 248 | **participation** · partaker · partaking | E8 § R2. μετοχή and μετουσία stay Greek at 0632B, where his own etymology of *participatio* is the point |
+| *ordo* · *ordinatio* · *dispositio* | 281 | order · ordering · disposition | E3 |
+
+## B. Being and the categories
+
+| Latin | count | PROPOSED | reason |
+|---|---|---|---|
+| *essentia* · οὐσία · *usia* | 573 · 134 · 13 | **essence** · οὐσία (kept) · ***usia*** italic, one note at first use | E4, E3, E24. He sets οὐσία beside *essentia* on purpose: never merge them |
+| *substantia* · *subsistentia, subsistere* · *existentia, existere* · *esse* | 654 · 394 · 259 | **substance · subsistence, subsist · existence, exist · being, to be** | E3 row 70; E8 "existing" for *existens*. *subsistere* (causes) against *esse* (effects) is his argument |
+| *ea quae sunt et ea quae non sunt* | 40+ | **the things which are and the things which are not** | Concord with shipped 9182 ("all things which are"). Not "being and non-being" |
+| *nihil, nihilum* · *de nihilo* · *non esse* | 373 · 81 | **nothing** · "out of nothing" (*de*), "from nothing" (*ex*) · not-being | Book III.5–23 turns on whether *nihil* names privation or excellence: one word throughout, article never supplied |
+| *superessentialis* and all *super-* · *plus quam* | 84 · 80 | **superessential**, calques · **more than** | E3. 0459–0462: he explains *super-* by *plus quam*, so they must differ |
+| *materia* · *informitas, informis* · *formare* | 336 · 33 | matter · **formlessness, formless** · to form | ⚑ E3's *deiformis* pattern would give "informity", which English reads as "infirmity" or not at all; "formless" keeps *forma* audible |
+| the ten: *substantia (essentia), quantitas, qualitas, ad aliquid / relatio, situs, habitus, locus, tempus, agere, pati* | 0463A | **essence, quantity, quality, towards something / relation, situation, habit, place, time, acting, suffering** | *ad aliquid* "towards something" (tier C, C12); *habitus* "habit" E6; *agere* also "to act", *pati* also "to suffer" (never "be affected"), since he argues from *amare / amari* |
+| *habitus* · *habitudo* · *relatio* | 90 · 56 · 31 | habit · **habitude** · relation | E8 § R8 and C13 "habitude" (not E6's "relation": here *relatio* is a category). In I.17–20 *habitus* is defined through *habitudo* |
+| *locus* · *loca* · *localis* | 705 | **place** · places · local | Place is definition (0474–0485): "place" even where English wants "position"; *positio* "position" |
+| *tempus* | 586 | **time**, times | *aevum* "age", *saeculum* "age, world" by sense: stint reports |
+| *motus* · *status* | 825 · 180 | **motion** · **rest** ⚑ or "standing" | E6 *motus*. *status* is the opposite of *motus*; but *quies* "repose", *requies* "rest" (E8 § R3): so propose **standing** for *status* |
+| *accidens* · *subjectum* · *proprietas* · *proprium* | 256 | accident · subject · **property** · proper | tier C |
+| *corpus* · *corporeus / corporalis* · *incorporeus* | 1,723 | body · corporeal / corporal · incorporeal | two adjectives, two words |
+| *terminus* · *definitio* · *finis* · *ambitus* | – · 152 · 258 | bound · definition · **end** · compass | *finis* is both "end" and "limit": "end" unless *definire* is played on |
+| *privatio* · *excellentia* · *negatio* | 62 · 63 | privation · excellence · negation | the two ways of naming *nihil* |
+
+## C. God and knowing God
+
+| Latin | count | PROPOSED | reason |
+|---|---|---|---|
+| *theophania* | 49 | **theophany** | E4 binds; his gloss *divina apparitio* "divine appearance". **→ Wilson 5** |
+| *theologia* · *Theologia* · *theologus* · *Theologus* | 135 | theology · Theology · theologian · the Theologian | capital as printed; "Gregory the Theologian" (E4) |
+| *theoria* · *contemplatio* · *speculatio* | 74 · part of 333 | ***theoria*** · contemplation · speculation | E4 |
+| *ratio, rationes* · *ratiocinatio* | 1,230 · 89 | **reason, reasons** · reasoning | E23, E7: never "principle", "idea" or "ground". *rationes rerum* "the reasons of things" |
+| *principium* | 341 | **beginning**; "principle" where it is a source and not a start | E8 § R2. ⚑ Books II–III play on both (*principium sine principio*, *In principio fecit*): "beginning" wherever Genesis or John 1 is in play, and one word within one argument |
+| *auctoritas* · *ratio* | 89 | authority · reason | E7 |
+| *intellectus* · *intelligere* · *intellectualis* · *intelligibilis* | 552 · 1,141 | intellect / understanding (E3's test) · understand · intellectual · intelligible | E3. The triad *intellectus, ratio, sensus interior* (II.23) and νοῦς, λόγος, διάνοια: "intellect, reason, inner sense" |
+| *notitia* · *cognitio* · *scientia* · *notio* | 84 · 129 · 149 · 41 | **notion** · cognition · knowledge · **conception** | ⚑ conflict 1 |
+| *ignorantia* · *ignotus* · *incognitus* | 164 · – · 42 | ignorance · unknown · **uncognised** | E8 § R2-c; conflict 4 |
+| *affirmatio / negatio* · καταφατική / ἀποφατική | 92 | affirmation / negation · Greek kept | E3; *catafatica, apofatica* in Latin letters: italic as he spells them |
+| *proprie* · *translative* · *metaphora* | 43 | properly · **by transfer** · metaphor | E7 |
+| *bonitas* · *optimus* | 692 | goodness · best | |
+| *caligo* · *tenebrae* | 37 · 128 | **gloom** · darkness | E8 |
+| *persona* · *substantia* (of the Trinity) · ὑπόστασις | – | person · substance · Greek kept | He uses *substantia* for ὑπόστασις and says so (0567, 0613): render literally, E4's doctrinal marker |
+| *eloquia* | 30 | **oracles** | E3 |
+| *Verbum* · *verbum* · *sermo* | 576 | the Word · word · speech / discourse | E23 |
+
+## D. Man, paradise, the end
+
+| Latin | count | PROPOSED | reason |
+|---|---|---|---|
+| *homo* | 1,595 (with *humanus*) | **man** | the argument is about one nature, *homo*; *vir* is "male" or "husband" beside *mulier* (IV) |
+| *anima* · *animus* · *mens* · *spiritus* | 908 · 263 · 209 · 682 | soul · **mind** · **mind** · spirit | E3 row 55 and E7's logged exception. ⚠ Here *animus* 263 and *mens* 209 stand close (IV.7–9, Augustine on *mens*): conflict 2 |
+| *imago* · *similitudo* | 437 · 183 | image · **likeness** | E3; *ad imaginem* "to the image" |
+| *sensus* · *sensibilis* · *phantasia* · *phantasma* | 1,013 · 170 | sense · sensible · **phantasy** · phantasm | E3 row 69 |
+| *rationabilis* · *rationalis* · *irrationabilis* · *irrationalis* | 212 · 82 · 198 | ⚑ see conflict 3 | |
+| *paradisus* · *lignum* · *omne lignum* (πᾶν ξύλον) · *lignum scientiae boni et mali* (γνωστόν) | 301 · 212 | paradise · **tree** · every tree · the tree of the knowledge of good and evil | IV.16–20 |
+| *peccatum* · *praevaricatio* · *delictum* · *lapsus / casus* | 301 | sin · **transgression** · offence · fall | E7 *delicta* "offences" |
+| *malum* · *malitia* · *nequitia* | 444 | evil · malice · wickedness | |
+| *poena* · *supplicium* · *tormentum* · *torquere* | 166 | punishment · torment · torture · rack | E7 §§ R1–R2 bind |
+| *gratia* · *donum* · *datum* · *donatio* · *munus* | 224 · 112 | grace · gift · **thing given** · gift ⚑ · boon | E3 row 78 (*donum* and *donatio* both "gift"), E7 *munus* "boon". III.3 and V.23 distinguish *datum* and *donum* |
+| *resurrectio* · *transitus* · *mors* | 205 · 108 · 369 | resurrection · **passing over** · death | *transitus* of body into soul, soul into cause (V.8): keep it a movement |
+| *deificatio* · θέωσις · *theosis* | 61 · 3 · 5 | deification · Greek kept · *theosis* italic | E4: "deification" for the Latin word only |
+| *beatitudo* · *felicitas* | 185 | beatitude · felicity | E7 |
+| *liberum arbitrium* · *voluntas* | 27 · 214 | free choice · will | E7 |
+| *incarnatio* · *inhumanatio* | 27 · 8 | incarnation · inhumanation | E4 |
+| *amor* · *dilectio, diligere* · *caritas* | 145 · 101 · 15 | love · dilection, cherish · charity | E7 § R1, E8 § R3 |
+| *concupiscentia* · *desiderium* | – | concupiscence · desire | E3 (E6 differs; conflict 6) |
+
+## E. Dialogue, connectives, names, formulas
+
+| Latin | PROPOSED | reason |
+|---|---|---|
+| MAGISTER. / MAG. · DISCIPULUS. / DISC. | **MASTER. / MAST.** · **DISCIPLE. / DISC.** at first / later uses, every turn its own paragraph ⚑ | `SETUP.md` § 2. "Disciple" keeps the Latin and its New Testament sound. **→ Wilson 3** |
+| *tu, te, tibi* (477) · *vos* (55) | **thou · you** | Pattern 17, by number only. **→ Wilson 2** |
+| *nos* | we, us | the two speakers together, or the author: never "I" |
+| *hoc est* 680 · *id est* 181 · *scilicet / videlicet* 352 | that is, · that is, · that is, / "namely" by E3's exceptions | E1 |
+| *ut opinor · ut arbitror · ut aestimo · ut video · ni fallor* | as I think · as I reckon · as I esteem · as I see · unless I am mistaken | *arbitrari* "reckon", *aestimare* "esteem" (E3). *opinor* needs its own word and gets the plain one. *existimare* (86): **deem** (E3's open question 2) |
+| *Dic, quaeso · Perge · Ingredere · Ita fiat · Age jam* | Say, I pray thee · Go on · Enter · So be it · Come now | short turns stay short |
+| *Videsne · Nonne · Num* | Dost thou see · … not …? · Surely … not? | *num* expects "no": keep the slant |
+| *Exemerum* (Basil, Augustine) | *Exemerum*, italic | E7's *Exemeron* ruling, in his spelling |
+| *Explicit liber primus* · *INCIPIT LIBER SECUNDUS* | *Here ends the first book* · HERE BEGINS THE SECOND BOOK | E3 *Explicit* "Here it ends" |
+| ΠΕΡΙ ΦΥΣΕΩΣ ΜΕΡΙΣΜΟΥ | Greek kept | E3. **→ Wilson 1** for the English title |
+| *Wulfade* (1022A) · *Pater Dionysius*, *sanctus / beatus* + name | Wulfad · as E4: "saint Dionysius", "blessed Augustine" | |
+| Floss: *Sic CDE* · *om.* · *addidi ex* · *finitur cod. D* · *ad marg. adscr. Glosa* | inside `[nt:]` only: So CDE · is omitted by · I have added from · codex D ends · writes in the margin the gloss | E3 formulas |
+
+## F. True conflicts between the shipped works (a ruling is needed before round 1; the coordinator can settle all of these)
+
+1. ***notitia*:** E3 and E6 "notion"; E7 "cognizance" (because *notio* stood beside it). Here both occur (84 and 41, mostly IV.7, where *notio* is a technical word: man's *notio* in the divine mind). **Propose "notion" for *notitia* and "conception" for *notio*, as E6 § 8 already rules.**
+2. ***animus / mens*:** both "mind" (E3, E7). At IV.7–9 the two may stand in one argument. **Propose keep "mind · mind", with a crux wherever both occur in one sentence.**
+3. ***rationabilis / rationalis*:** E3 "rational" for *rationabilis* (it had no *rationalis*); E7 "reasonable / rational". Here 212 and 82, used of the same creature within a page. **Propose E7's pair, but "reasonable" reads as "sensible" in modern English: the coordinator should look at five sites first.**
+4. ***incognitus*:** E3 "unknown", E8 "uncognised". **Propose E8.**
+5. ***universitas*:** E8 "totality". It is a leading word here (198) and "totality" is stiff at that density; "universe" is taken by *universum*. **Propose "totality" and look again after round 1.**
+6. ***concupiscentia*:** E3 "concupiscence", E6 "desire". **Propose E3.** ***habitudo*:** E6 "relation", E8 "habitude". **Propose E8.**
+7. ***hostia*:** no conflict left (E8 § R5 returned to "sacrifice").
+
+## G. For Wilson (five)
+
+1. **The English title.** The catalogue slug is *De divisione naturae*; the plate's head is Greek, *Peri physeōs merismou, id est De divisione naturae*. **Proposed page title: "Periphyseon: On the Division of Nature".**
+2. **Address.** "Thou" for the pair's singular *tu*, 477 times in a philosophical dialogue. Pattern 17 already rules it. **Proposed: thou, as ruled.** Asked because this is where readers will meet it most.
+3. **Speakers.** Floss prints *Magister* and *Discipulus* (Nutritor and Alumnus are not in this text at all). **Proposed: "Master" and "Disciple".** The other natural choice is "Teacher" and "Student".
+4. **The four divisions:** plain clauses ("that which creates and is not created"), as in table A. **Proposed: yes.**
+5. ***theophania*:** "theophany", already binding from E4. **Proposed: confirm.**

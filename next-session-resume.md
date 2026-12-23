@@ -1,4 +1,4 @@
-## ▶ 2026-12-23 — TWO THINGS RUNNING: (1) Boethius in PRINT (plan approved, `translate/BOETHIUS-PRINT-PLAN.md`): Vol. I proof building in `~/wroot-press/boethius/`; attribution check done. (2) Eriugena E9 *Periphyseon* (9177) SETUP on Opus (≈1M; `translate/eriugena-e9-periphyseon/RUN.md`). ⬜ The translation run itself needs its price + "which model, and go".
+## ▶ 2026-12-23 — TWO THINGS RUNNING: (1) Boethius in PRINT (plan approved, `translate/BOETHIUS-PRINT-PLAN.md`): Vol. I proof building in `~/wroot-press/boethius/`; attribution check done. (2) Eriugena E9 *Periphyseon* (9177) SETUP DONE (0.53M); price ≈27M (20–38M), Book I ≈3.9M; ⬜ Wilson's rulings + go listed in `translate/eriugena-e9-periphyseon/RUN.md`.
 
 ## ▶ 2026-12-23 — D3 7748 *De musica* LIVE (dpl_CzmDUhzqcCgrRRxESXjNJ44SFzNR), ours, pushed (≈6.1M). The Boethius queue is COMPLETE. Record `translate/boethius-d3/RUN.md`
 

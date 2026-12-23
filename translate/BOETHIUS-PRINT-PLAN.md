@@ -63,3 +63,5 @@ Proofs only: KDP is its own OK per volume.
   categoricos* 761C ff., then *De syllogismo categorico* from ≈793C): title both in Vol. V. 7774/7775/7772 are Boethius's versions in a revised
   printed text: say so in Vol. VI. 7773 = James of Venice. 7745/7764 "attributed, probably not his" (one source only; which is Geometry I / II
   UNRESOLVED: settle before Vol. II). 7790/7792 doubtful, no source (before Vol. V). Vol. I: 7749 Gundissalinus, 7783 anonymous 13th c., 7779 accepted.
+- 2026-12-23: **Vol. I PROOF BUILT** (≈0.29M; 193 pp, spine 0.48 in; all gates pass; coordinator viewed it and fixed the PL 63 year to 1847, the Contents, two wordings).
+  `~/wroot-press/boethius/out/vol1/`. ⬜ Wilson: read, preface, back cover. Vol. II build started (Sonnet, `BUILD-BRIEF-VOL2.md`, ≈0.8M).
