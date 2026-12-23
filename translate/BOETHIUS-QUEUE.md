@@ -25,7 +25,7 @@ Each row still needs its own "which model, and go?".
 | C11 | In De interpretatione, ed. minor | 43,776 | ≈ 5M | ✅ glossary RULED (Wilson 2026-12-19): *colligere* = "to infer" where it draws a conclusion (as 7772); *subalternus* = "subaltern" (as 7773/7789). Live outliers (7788 "collect"; 7787/7788 "subalternate") left as shipped. ✅ GO: Opus |
 | C12 | Commentaria in Topica Ciceronis | 57,270 | ≈ 6.5M | ✅ GO Opus 2026-12-19; BUILT LOCALLY ≈6.4M, preflight 13/13; awaits Wilson's About read + deploy/push/ours OKs |
 | C13 | In Categorias Aristotelis | 58,284 | ≈ 6.5M | |
-| C14 | In De interpretatione, ed. maior | 108,131 | ≈ 12M | ✅ GO Opus 2026-12-22 (Wilson: "Keep going with c14"); text 7770; brief `data/briefs/BOETHIUS-C14-BRIEF.md`, run `translate/boethius-c14/RUN.md` |
+| C14 | In De interpretatione, ed. maior | 108,131 | ≈ 12M | ✅ LIVE + ours 2026-12-22 (≈9.7M); text 7770; brief `data/briefs/BOETHIUS-C14-BRIEF.md`, run `translate/boethius-c14/RUN.md` |
 | D1 | De consolatione philosophiae | 26,419 (text tier) | ≈ 3.5M text tier; Interpretatio/Notae unestimated | ✅ **scope RULED (Wilson 2026-12-19): (a) text tier only**, Interpretatio as witness (LV7), Notae unrecovered and said so on the page; (b)/(c) kept for a print edition. Still owed: glossary rows *aevum*, *animus*; add 7747 to `data/pl-verse.json` |
 | D2 | De arithmetica | 28,432 | ≈ 3.5M | tables/figures: A8 machinery |
 | D3 | De musica | 34,158 | ≈ 4M | diagrams: A8 machinery |

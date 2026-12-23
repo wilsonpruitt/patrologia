@@ -1,8 +1,6 @@
-## ▶ 2026-12-22 — C14 7770 *In De int.* ed. maior BUILT LOCALLY, awaiting Wilson (DRAFT About → deploy OK → englishState ours on work 2777 → push)
-- All 95 chunks translated (29 Opus stints), 118 pending patches folded (patch-audit 201/0), plate reads merged (272; every page p202–p325 full), coverage full / 0 notes, 5 blind readers + fixer (12 negation-scope fixes of ours, 3 new `[cj:]`), glossary consolidated; preflight 13/13 (2d528fa8). Record: `translate/boethius-c14/RUN.md` "After the stints". Burn ≈9.7M.
-- ✅ Rulings settled 2026-12-22 (tier brief, "Tier rulings"): *placitum* "pleasure", *animus* "mind", five term clean-ups applied, About collation claim corrected (7770 + live 7769). Rebuilt pages waiting on the deploy: 7769, 7770, 7771, 7775, 7782, 7784, 7789.
-- ⬜ Wilson: deploy OK; *ambulabilis* (recommend "walkable", 2 sites in 0046); whether to correct "read alongside throughout" on eight live About pages.
-- C14 commits are NOT pushed yet.
+## ▶ 2026-12-22 — C14 7770 *In De int.* ed. maior LIVE (dpl_DkJYtj5a8Y9fCTPzSrVTHk5Ee6mL), englishState ours, pushed. C14 CLOSED
+- 95 chunks, 29 Opus stints, 5 blind readers + fixer, ≈9.7M. Record: `translate/boethius-c14/RUN.md`. Tier rulings (*placitum* "pleasure", *animus* "mind", About wording) in `data/briefs/BOETHIUS-TIER-C-BRIEF.md`.
+- Next: see `translate/BOETHIUS-QUEUE.md`; each new work still needs "which model, and go".
 
 ## ▶ 2026-12-21 — ⏸ C14 PAUSED before start (Wilson). Dark mode for migne.app LIVE (dpl_GGTBwLwuXtWAw4pHoCiEptzaMQ6C), f3660a84.
 - `prefers-color-scheme: dark` block at the END of the css template in `scripts/build-work-page.mjs` (site/styles.css is generated: sketch + that block). New role vars `--vert-texte` / `--maroquin-texte` in `sketch/styles.css`: green/red AS TEXT lighten, as BACKGROUND (spines, badges) keep their cloth. Plate figures inverted. Light mode byte-equivalent apart from the var renames. Follows the system setting; no manual toggle (that would mean a script in every builder + full rebuild).

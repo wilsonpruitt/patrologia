@@ -201,7 +201,7 @@ consolidation's brief).
 | *diffusio; diffundere; diffuse* | diffusion; to diffuse; diffusely | 518D | 15 |
 | *stylus* | style | 518D | 15; manner of writing |
 | *altitudo; subtilitas; prolixitas* | depth; subtlety; prolixity | 518D | 15, 17 |
-| *ambulabilis* | walkable | 519C (0046) | 23, 26 (7771's English); *visibilis* "visible". **CONFLICT:** 0046 ⟦p4⟧⟦s12⟧, ⟦s29⟧ "able to walk" (stint 15) against "walkable" 0073 ⟦p3⟧⟦s2⟧, ⟦p4⟧⟦s7⟧, 0084 ⟦p1⟧⟦s4⟧, ⟦p2⟧⟦s50⟧–⟦s52⟧; no reason stated |
+| *ambulabilis* | walkable | 519C (0046) | 23, 26 (7771's English); *visibilis* "visible". Wilson 2026-12-22: "walkable" throughout (0046 ⟦p4⟧⟦s12⟧, ⟦s29⟧ changed); Boethius glosses it *id est quod ambulare potest* |
 | *universalitas; particularitas* | universality; particularity | 0046 | 15, 18, 20, 29 |
 | *proprietas* | property | 0046 | 15 |
 | *subripere* | to steal away | 522D | 15 |
@@ -4633,7 +4633,7 @@ DONE: a consolidated table after the stint-1 additions in §0 (about 150 terms f
 rows amended with their stated departures (*contingere* four senses + the 0066/0067 departure; *medietas* "middle"/"half"; *colligere*
 literal sites; *sigillatim*/*singulatim* pointer). No chunk English changed for it. **Two renderings of one term in one sense, no
 stated reason (reported here; RESOLVED by Wilson 2026-12-22, see the §0 rows: 1, 2, 4, 6, 7 changed; 5 *speculari* stands, the sense
-varies; 3 *ambulabilis* still OPEN, because 7771 and Boethius's own gloss "walkable, that is, what can walk" support "walkable"):**
+varies; 3 *ambulabilis* "walkable", 0046 changed, because 7771 and Boethius's own gloss "walkable, that is, what can walk" support "walkable"):**
 1. *commentatio*: "commentation" (0014, 0035, 0046 ×2, 0062, 0077) vs "commentary" 0072 ⟦p1⟧⟦s63⟧.
 2. *caligo*: "fog" (0026, 0034, 0052) vs "darkness" 0064 ⟦p2⟧⟦s1⟧.
 3. *ambulabilis*: "able to walk" 0046 ⟦p4⟧⟦s12⟧, ⟦s29⟧ vs "walkable" (0073, 0084, 7771).
