@@ -17,7 +17,8 @@ Wilson 2026-12-23: "Yes and opus go" (≈4M; *18 [read 81]* for misprinted numbe
 | 7 | 0017–0019 (1121B–1132C, II.5–24) | 3,167 | cj 1124C *quinarium*→*ternarium* (both printings; 1+5 is no square, 1+3 stated) | 6 pages on 208 + witness; five generation series worked two terms on; f48–f70 placed and right; dots miscounted by the engraver in f51, f56, f62, f63 (crux only: the numbers are right); 1128D 16 (witness 19), f69 81 (base 83); P43 comma 1130D pending; 15 glossary rows; ≈291K |
 | 8 | 0020–0022 (1132D–1139D, II.25–32) | 2,677 | cj 1139B *hic*→*illic* (orchestrator: as printed the infinite falls to the odd, polarity by effect; both printings) | 5 pages on 208 + witness, no numeral differs; powers of 5 and 6 worked; f71–f77 right; P44 comma 1135A head, P45 stop 1137B head, P46 *formantur* 1139A pending; solids table in the cruces; stops mended 1134D, 1136D ×2, 1139C; 17 glossary rows; ≈352K |
 | 9 | 0023–0025 (1139D–1150A, II.33–43) | 3,200 | cj 1147C *has simul inferret*→*has non simul inferret* (POLARITY, by Boethius's own rule at 1082B–C; both printings); cj 1146B *si*→*sic* (orchestrator: does not construe) | 6 pages on 208 + witness, no prose numeral differs; f78–f95 right, f93's second arc ends at 7 (crux); f86.en label "set alternately"; P47 *quoque* 1142B, P48 point 1143C, P49 *complacitum* 1146D pending; 1142D *vel* crux only; 15 glossary rows; ≈283K |
-| 10 | 0026–0028 (1150B–1159B, II.44–49) | 2,623 | none | 6 pages on 208 + witness, no prose numeral differs; every property, product and symphony worked; f96–f112 right; f99 trace (witness) shows 156 beside the table's 256: crux; P50 *mutuatur* 1153C, P51 *quadrupla* 1158B pending; 12 glossary rows |
+| 10 | 0026–0028 (1150B–1159B, II.44–49) | 2,623 | none | 6 pages on 208 + witness, no prose numeral differs; every property, product and symphony worked; f96–f112 right; f99 trace (witness) shows 156 beside the table's 256: crux; P50 *mutuatur* 1153C, P51 *quadrupla* 1158B pending; 12 glossary rows; ≈295K |
+| 11 | 0029–0031 (1159C–1167A, II.50–54, end) | 2,332 | cj 1161A *5, 9, 4, 5*→*5, 9, 45*; cj 1161A *reperiri*→*reperire*; cj 1165B *esse*→*ipse* (each in both printings) | 5 pages on 208 + witness; the seven further means worked, every difference clause checked for direction; f113–f124 right; no *explicit* on the page; closing pass: captions uniform, 28 sentences cut by a stop joined in 0000–0019 (table in cruces), non-uniform terms listed; P52 *permutarique* 1159D; ≈401K |
 
 Stint table: 2 = 0001–0003 · 3 = 0004–0007 · 4 = 0008–0010 · 5 = 0011–0014 · 6 = 0015–0016 · 7 = 0017–0019 · 8 = 0020–0022 · 9 = 0023–0025 · 10 = 0026–0028 · 11 = 0029–0031.
 
@@ -43,3 +44,10 @@ Stint table: 2 = 0001–0003 · 3 = 0004–0007 · 4 = 0008–0010 · 5 = 0011�
 - 2026-12-23 1135B "[that is, on the *other*]": ACCEPTED, once only.
 - 2026-12-23 1142D *vel* for *et*: crux only (construes, the number is right). 1147C `[cj:]` STANDS.
 - 2026-12-23 f99: trace LEFT (neither printing is clean: 156 in one, 1638 in the other); the table has both numbers right; crux explains.
+- 2026-12-23 The `[cj:]` on *reperiri* and *esse* STAND (neither construes).
+- 2026-12-23 AT THE FIX STAGE: the slips of stint 11's table are conformed to §0; the cut sentences after 0019 (0024 p14 s23, 0026 p2 s3–4, 0027 p2 s2, 0028 p7 s1) are joined too.
+
+## After the stints (2026-12-23)
+- FOLDED by the orchestrator: P38–P52 (144 patches, audit clean; the paragraph splits relabelled "Split 1–92" to free the numbers); f47 anchor *sescupli*; f62, f63 notes. Regeneration from TEI + patches + figures: 32/32 bodies identical.
+- Blind read: 2 Opus readers (A 0000–0015, B 0016–0031), brief `data/briefs/7746-BLIND-READ-BRIEF.md`.
+- Burn: stints ≈3.64M (691+299+210+257+303+253+291+352+283+295+401K).
