@@ -196,6 +196,24 @@ trite / paranete / nete diezeugmenon, trite / paranete / nete hyperboleon*, with
 | *expers* | having no share in, without share in | 1195C, 1196B | D2 |
 | *elucubratus* | practised by lamplight | 1195D | S101 |
 
+### Added by stint 5 (0008–0010)
+| Latin | English | first | note |
+|---|---|---|---|
+| *metior; permetior; mensio, permensio* | measure; **measure through**; measuring, measuring-through | 1203B–1204A | II.9 sets the simple verb beside the compound |
+| *relinquo; derelinquo; retraho; aufero; addo* | leave; leave behind; draw back; take away; add | 1203C–1204A | D2 for all but the second |
+| *excedo, excessus; supervado; supercresco; praetereo* | exceed, excess; go above; **grow over**; pass by | 1203C–1204B | of numbers over the measure, or the measure over the numbers |
+| *supernus; inferus* | upper; lower | f36, f37 | *superior* stays "higher", and "above" of a description or a place in the page |
+| *sesquidecimus* | sesquideciman | 1203B | §0's pattern |
+| *praecedo; antecedo; antecello* | precede; go before; excel | 1201B; 1198C | D2 for the first two |
+| *discedo; recedo* | depart; withdraw | 1201B, 1202B | from unity |
+| *deputo* | assign | 1196D | as 1196C |
+| *acumen* (of the mind) | **keenness** | 1197A, 1202A | D2. "Acuteness" is of sound only |
+| *modus* (of size) | bound | 1197A | D2's row (1134A) |
+| *consimilis; similis* | altogether similar; similar | 1200C | |
+| *promiscue* | without distinction | 1206A | |
+| *supponere; praeponere* (of a term) | set under; set before | 1206B | |
+| *investigo; inquiro; exquiro; requiro* | investigate; seek out; seek out; require | 1201B–1202D | note *f* of p. 604 has *inquirendis* for *exquirendis* |
+
 ## §1. CONVENTIONS
 
 1. **Base: the 208 printing** (`raw/scans/pl063-w2/patrologiaecurs208unkngoog.pdf`; the 204 copy is the same printing), as in D2. Evidence that our TEI transcribes it: it repeats that printing's words against `pl063.pdf`
@@ -863,3 +881,67 @@ have 208's spelling. f12, f13, f16, f19: S76, S77, S80, S82.
 Counted sentence by sentence, Latin against English, in the three chunks (55 in the Latin, *non, nec, neque, nihil, nullus, nisi, haud, minime, neutrum, expers*): one for one, none dropped, none added. *neque … ullo modo* "not in any way"; *non potius … quam* "not so much … as".
 
 **For stint 5.** p. 601, from CAPUT III of Book II (1196D) on, is owed as running text; it has no notes.
+
+## Stint 5 (chunks 0008–0010, II.3–II.14, 1196D–1206C)
+
+Pages 601 (from CAPUT III) to 606 (to the end of II.14) collated on the 208 copy word by word and number by number, and read through in pl063 (pp. 603–608), every number in both. **No pending patch** (next P123). The 31 notes (*abcdef* of p. 602, *abcdef* of p. 603, *abcdef* of p. 604, *a–i* of p. 605, *abcd* of p. 606) and their keys are all in place.
+**One `[cj:]`:** 1199B *Continuum* (S107), both printings.
+
+**Printing variants (pl063 only; the base stands).** 1197A *ejusque rursus medietatis*, *prpriae* · 1197C *volueris compare* · 1199D *lateribus conventi* · 1200A *Ommem* · 1200C *duobus secundi* · **1201B *ne in casu*** · **1201C *non habet talium*** · 1202C *sesqualtera* · 1202D *lernarium*, *ducemns* · 1203C *si ei illud* · **1203D *33, 58*** and ***Metitur igitur 55 quinarius*** (wrong twice: 53) ·
+1204A *summae quae utrosque* · 1204C *si aliquid numeris* · 1204C head *multiplicitate fiunt* · 1205D *inter sex vero 4*. f40 6 for 9. Commas and stops lost or changed: 1198D *perficitur sed*, 1199D *perficiunt Atque*, 1200B *tertiae et est*, 1202D *proportiones* without its stop, 1203B *radices eademque*, 1204C *unitas : in*, 1205C *propor.tiones*, *est-*. f28 has its three names drawn by hand and shortened in pl063, in type in 208.
+In 208 *procreabuntur* (1201A) has lost its stop, *In* (1201D) its letters, and the end of *addita* (1204C) is gone: all clear in pl063, and our TEI has them.
+
+**The numbers, all worked; every one in the running text is right in the base.** The marked misprints of f34, f40 and f41 are the tables' only: the text has 9, 15, 25 and 27, and gives no number for f41.
+- *II.6.* 9 − 4 = 5 = 2 + 3. 16 − 9 = 7 = 3 + 4. One square omitted (9): 16 − 4 = 12, half 6 = 2 + 4. Two omitted (9, 16): 25 − 4 = 21, third part 7 = 2 + 5. The rule goes on: three omitted, 36 − 4 = 32, fourth part 8 = 2 + 6; four omitted, 49 − 4 = 45, fifth part 9 = 2 + 7.
+- *II.7.* 1, 1, 1 gives 1, 1 + 1 = 2, 1 + 2 + 1 = 4. 4, 2, 1 gives 4, 4 + 2 = 6, 4 + 4 + 1 = 9. 9, 6, 4 gives 9, 9 + 6 = 15, 9 + 12 + 4 = 25 (15 is 9 and two thirds of it). 16, 12, 9 gives 16, 28, 49, supertripartient. Not converted: 4, 6, 9 gives 4, 10, 25, double sesquialter; 9, 15, 25 gives 9, 24, 64, double superbipartient. As D2, 1111A–1113A.
+- *II.8.* f35: each row half as much again as the row above; 2 has one sesquialter, 4 two, 8 three. f36: rows triple, columns sesquitertian, diagonals quadruple (1, 4, 16, 64, 256). f37: quadruple, sesquiquartan, quintuple. Roots: 2 · 2, 3 · 2, 3 · 3 = 4, 6, 9; 4 · 2, 6 · 2, 9 · 2, 9 · 3 = 8, 12, 18, 27. For 3 and 4: 9, 12, 16; 27, 36, 48, 64.
+- *II.9.* S116. *II.11.* 3/2 with 4/3 is double (2, 3, 4); double with 3/2 triple (2, 4, 6); triple with 4/3 quadruple; quadruple with 5/4 quintuple. *II.12–13.* 1, 2, 3 · 1, 2, 4 · 3, 4, 6: 6 to 3 double, and 2 to 1 double. 1, 2, 3, 6: 2 to 1 as 6 to 3. 1, 2, 4, 8, 16: five terms, four proportions.
+
+**The figures f26–f44,** each trace or table beside both plates: placed at their words, numbers and captions right, the three English twins (f33, f34, f44) agree with the text and §0. f36 and f37 have no twin and need none. f28: the arch of the superquadripartient starts from 5 and runs to 9, crossing the end of the first, as it should. f31: S108.
+
+### Chunk 0008
+- **S102 · ⟦p1⟧ THE TWO DIRECTIONS,** as in I.6 (S41). Multitude: bounded at the least, without end in growing. Magnitude: bounded at the greatest, without end in decreasing. Right in both printings. ⟦s4⟧ *finis*, ⟦s6⟧, ⟦s8⟧ *terminus*: both "end" (D2 on *terminum facere*). *ad majorem modum terminata*: "bound … bounded", two words in Latin (*modus, terminata*). ⟦s8⟧ *cujuslibet alterius modi* "of any other manner": length is meant.
+- **⟦s6⟧ POLARITY** *nec ullus numerus, quo minus crescat, terminum facit*: *quominus* carried by "to keep it from growing"; one negation in English. **⟦s8⟧** note *b* *Bipedalis* "of two feet": the line of I.6 is of two feet. No change of sense. **⟦s11⟧** *Cum … tamen*: concessive.
+- **S103 · ⟦p1⟧⟦s14⟧–⟦s18⟧** *per se* "by themselves"; *ad aliud* "to something else", *ad aliquid* "to something". Four disciplines for four objects, as at 7746, 1081B. *auctor* "author": it is arithmetic that makes the subject its own. *obtinere peritiam* "hold the skill".
+- **S104 · ⟦p2⟧⟦s3⟧–⟦s5⟧** *duae aliae*: feminine after *genera*; "others". *ratus* "fixed". *Duo … duplus est*: singular for the number. **⟦p4⟧** *quatuor tribus, qui sesquitertius est*: the relative is loose, both. *naturalem sibi compara numerum*: each number to the one next before it.
+- **S105 · ⟦p6⟧, ⟦p8⟧** *intermiseris* "omit": the count is of the numbers passed over (3 : 5 omits 4). *in arithmeticis* (⟦p8⟧; 1206C): *libris* understood, "in the books of arithmetic"; *in arithmetica* "in arithmetic".
+- **S106 · ⟦p9⟧⟦s4⟧–⟦s5⟧** *intermissione. Sed nunc*: a stop inside the sentence, both; one in English. ⟦s7⟧ *quasi axiomata*: "as it were", of his calling them so. Note *a* *Intelligimus* does not suit *tum demum*.
+- **S107 · ⟦p12⟧⟦s2⟧ `[cj:]` *Continuum enim naturaliter sunt quadrati*** (both): a neuter singular with *sunt quadrati*. *Continui* gives the sense and is what he says from ⟦p14⟧ on (*continuum quadratum minorem*, *Quod si non sint continui quadrati*): squares are "continuous" when their sides are next each other. No note.
+- **S108 · f31 *tonus 16, tonus sedecimus, tonus novenarius*** (both): *totus* is meant, "the whole 16, the whole sixteen, the whole nine". As printed (ruled): "tone". The six pictures: 7 = 2 + 5; 25 = 4 + 21; six = 2 + 4; 16 = 4 + 12; 16 = 9 + 7; 9 = 4 + 5: every one a sum of ⟦p14⟧ or ⟦p16⟧, though ⟦p16⟧ stands after the figure.
+- **S109 · ⟦p16⟧** *fit ejus quod relinquitur medietas, id quod … efficitur*: the sum of the sides is the half; the English puts the subject first. ⟦s7⟧ *uno plus vocabulo*: the part is named by one more than the squares omitted. ⟦s5⟧ *7, qui sunt*: plural.
+- **S110 · ⟦p17⟧⟦s4⟧–⟦s5⟧** *constitutus. Secundus vero*: a stop inside the sentence, both. *duplex* is the double *proportio*. **⟦p21⟧** *proportionalitas ex multiplicitate nascetur*: three terms, so rightly not *proportio*. *ex superparticularitate vero conversa*.
+- **S111 · ⟦p23⟧ POLARITY.** *Ex non conversis … sed ita … manentibus*: converted gives the superpartient, left as they are gives the multiple superparticular. *non alii nisi*: "none others but". The negations are as in D2 (1110D). *caeterisque similibus vocabulis adaequatis*: superquadripartient from sesquiquartan and so on. *producit*: present beside *mirabitur*.
+
+### Chunk 0009
+- **S112 · ⟦p1⟧⟦s3⟧** *suae scilicet in contrariam partem denominationis*: the triple and the *third* part, named from one number on opposite sides. *facientes*: "us" is supplied by the English object. **⟦p3⟧⟦s3⟧** *qui medietate caret*: nine only.
+- **S113 · ⟦p5⟧⟦s1⟧, ⟦s3⟧** *pars tertia … claudatur*: the last number of each column has no third part (4, 16, 64). ***quoto loco ipsi a se unitate discesserint*** (both): *ab unitate* is what 1201B and 1202B say. It construes ("from each other by unity"), so crux only. Note *c* *Denominatione multiplices*, "the single ones multiple in denomination".
+- **S114 · ⟦p7⟧⟦s1⟧ POLARITY** *nullo errore … non ei numero … quaerat aptare, qui … non possit*: three, all carried: let him not begin from a number that has too few after it. ⟦s2⟧ *recesserit, ut est in superioribus descriptionibus, si tres*: the example begins without a stop, both; kept. ⟦s3⟧ *sed ut ab octonario … tentet*: *ut* hangs on nothing: "let it be that".
+- **S115 · ⟦p7⟧⟦s5⟧ *Radices … dicuntur … minimae proportionis*** (both): *minimae proportiones* is meant, as ⟦p9⟧ goes on (*Minimae igitur proportiones sunt*). The genitive construes with "[to be those]": crux only. "Least" is of the terms: 3 to 2 is no smaller a proportion than 6 to 4. ⟦s6⟧ *unitate multiplicatus*: the numbers taken as they are.
+- **⟦p11⟧⟦s3⟧** *ipsasque sesquialteras proportiones*: the row 4, 6, 9 itself. **⟦p15⟧** *Atque ad hunc modum multiplices*: the verb, "mayest thou multiply", not the noun "multiples". *quod si sesquiquartas, sesquiquartorum dispones*: *velis extendere* understood from ⟦p13⟧; without that *sesquiquartas* hangs on nothing. f41 has the root as 3, 4, the text *quaternarius atque ternarius*.
+- **S116 · ⟦p16⟧–⟦p20⟧ WHICH PAIR HAS THE GREATER PROPORTION.** Every *major* and *minor* is right in both printings.
+  | pair | difference | measured by 5 | then | proportion |
+  |---|---|---|---|---|
+  | 50, 55 | 5 | 10 and 11 times, wholly | – | 11 to 10, a tenth over |
+  | 53, 58 | 5 | 10 and 11 times, 3 left of each | 3 taken away: 50, 55 | **greater** after (5 is a tenth of 50, less than a tenth of 53) |
+  | 48, 53 | 5 | 10 and 11 times, 2 beyond each | 2 added: 50, 55 | **lesser** after (5 is more than a tenth of 48) |
+
+  Smaller numbers, same difference, greater proportion (⟦p18⟧⟦s2⟧, ⟦p20⟧⟦s8⟧, ⟦s14⟧). "Greater proportion" is never "greater numbers". ⟦p20⟧ closes with the rule for adding: greater before, lesser after.
+- **S117 · ⟦p16⟧⟦s4⟧** *si eis illud … retractum sit*: from the numbers. *quam fuerunt integri*: "than when they were whole": 53 and 58 before the 3 is taken. ***integra permensa*** (both): "their own whole difference"; note *d* *Integre*, "wholly", as in ⟦s1⟧, is the better sense. ⟦s3⟧ *secundum decem … atque 11 numeros 55 et 50*: 10 goes with 50 and 11 with 55; printed crosswise.
+- **S118 · ⟦p18⟧⟦s3⟧, ⟦p20⟧⟦s1⟧ *minores erunt proportiones numeri superius mensi; Minores … proportiones 50 ad 55 comparati … quam 48 et 53 numeri*:** nominatives side by side: the numbers are said to *be* lesser proportions. Kept. *superius mensi* "measured above", in the passive sense. *eademque utrosque numeri pluralitate praetereat*. *quae tamen in eis supercrevit*: the difference, ten and eleven times, comes out beyond them.
+- **⟦p16⟧⟦s8⟧ *qui disponatur*** (both): a singular verb after *50 et 55*; *disponantur*, as at 1204A. 208 has a mark over the *a* that could be the sign for *n*, but the page is full of such specks and pl063 has none. Translated as plural; no patch.
+- **⟦p18⟧⟦s5⟧–⟦s6⟧** *quinarius decies fiunt 50*: no stop or link, both. **⟦p20⟧⟦s8⟧** *et minoribus major*: *in* understood. ⟦s10⟧ the double is used for the example though the rule is of superparticulars. ⟦s14⟧ *apparet quod … majorem esse*: infinitive after *quod*, finite in English.
+- **S119 · ⟦p21⟧ POLARITY, THE FOUR RULES,** each tested. *binario multiplicatum* is an interval set to itself again (IV.1–2, f106, f109), not a number doubled. (1) Multiple twice is multiple: 1, 2, 4. (2) If the result is not multiple, neither was the interval. (3) Superparticular twice is neither: 4, 6, 9. (4) If the result is neither, the interval was superparticular *or of another kind*, only not multiple. All the negations stand as they should. **Notes *h, i* *Vel … Vel* would make (3) false**:
+  the base is right. ⟦s1⟧ *quod paulo post demonstrabitur* is taken up at IV.1 (1246–1249).
+- **Head X** *multiplicitates fiant*; note *g* *Multiplicatis*, "what comes about from multiples and superparticulars multiplied", is what the chapter does. The base construes.
+
+### Chunk 0010
+- **S120 · ⟦p2⟧⟦s1⟧** *addo, conjungo* of proportions: "added", "joined together". What is done is the setting of one after the other in continuous terms. ⟦s5⟧ *triplum sesquitertio addas*: either way about. Note *a* writes *3 ad 2* in words.
+- **S121 · ⟦p3⟧⟦s4⟧** *in tribus terminis minimis*: "in three terms at the least"; **⟦p7⟧⟦s5⟧** *in tribus et minimis terminis* "in three terms and the least": note *c* *Minimam*, "the least continuous proportionality", is D2's own phrase (1146A). ⟦s8⟧ *Has igitur proportiones medii termini conjungentis*: the accusative is governed by *conjungentis*.
+- **⟦s9⟧, ⟦s12⟧, ⟦s15⟧ POLARITY.** Arithmetic: differences equal, proportion **not**. Geometric: proportion equal, differences **not**. Harmonic: **neither … nor**. *medietas* is "mean" throughout; "half" does not occur in the chunk. *diversae* (f44) "diverse".
+- **S122 · ⟦p5⟧⟦s1⟧** *Non vero ignoramus*: two negatives in one, "not ignorant". ⟦s2⟧ *proportionalitas quidem proprie, et maxime geometrica nuncupatur*: the geometric is the subject, *proportionalitas* the name it has by right (D2, 1145C–1146). The comma after *proprie* hides it.
+- **⟦p7⟧⟦s2⟧** *Continua quidem, ut superius disposuimus*: no verb; note *b* supplies *In tribus constat terminis*, "consists in three terms". ⟦s3⟧ *majori supponitur … minori praeponitur*: the middle is under the greater and ahead of the lesser. **⟦p8⟧⟦s1⟧** *una eorum* (both): *medietates* are meant, note *d* *Earum*. "Them" serves both. **Head XIII** has no stop in 208; none in the English.
+
+### Negations
+Counted sentence by sentence, Latin against English, in the three chunks: one for one but for 0008 ⟦p1⟧⟦s6⟧ (*quo minus*: "to keep it from"). Not negations: *infinitus, interminabilis* "infinite, interminable", *inscitia* "unskilfulness", *expers* does not occur. None dropped, none added.
+
+**For stint 6.** On p. 606, from CAPUT XV (1206C–D) on, with note *e*, is owed as running text.

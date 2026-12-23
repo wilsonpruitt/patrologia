@@ -1,0 +1,77 @@
+{
+ "_note": "Stint-scoped plate-read record, D3 stint 5 for 7748, 2026-12-23. MERGE INTO data/plate-reads.json under works.7748, after 7748-PLATE-READS-e.json. Running text collated word by word and number by number with the base.",
+ "7748": {
+  "series": "pl",
+  "volume": 63,
+  "scan": "raw/scans/pl063-w2/patrologiaecurs208unkngoog.pdf; PDF page = (column + 7)/2",
+  "second_witness": "raw/scans/pl063/pl063.pdf: (column + 11)/2",
+  "reads": [
+   {
+    "page": "p601",
+    "from": "1196D",
+    "to": "1196D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1195 / 1196",
+    "second_witness_page": "p603",
+    "found": "running text collated with the 208 copy and read through in pl063; TEI = base with its patches, no new patch; from CAPUT III of Book II to the foot of the column; no note"
+   },
+   {
+    "page": "p602",
+    "from": "1197A",
+    "to": "1198D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1197 / 1198",
+    "second_witness_page": "p604",
+    "found": "running text collated with the 208 copy and read through in pl063; TEI = base with its patches, no new patch; notes a-f and keys read again; f26-f28 checked; pl063: medietatis, prpriae, compare"
+   },
+   {
+    "page": "p603",
+    "from": "1199A",
+    "to": "1200D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1199 / 1200",
+    "second_witness_page": "p605",
+    "found": "running text collated with the 208 copy and read through in pl063; TEI = base with its patches, no new patch; notes a-f and keys read again; f29-f34 checked, every sum worked; Continuum in both; f34 6, 5 in both, text 9, 15, 25; pl063: conventi, Ommem, secundi"
+   },
+   {
+    "page": "p604",
+    "from": "1201A",
+    "to": "1202D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1201 / 1202",
+    "second_witness_page": "p606",
+    "found": "running text collated with the 208 copy and read through in pl063; TEI = base with its patches, no new patch; notes a-f and keys read again; f35-f39 checked; a se unitate, minimae proportionis in both; pl063: ne in casu, talium, sesqualtera, lernarium, ducemns"
+   },
+   {
+    "page": "p605",
+    "from": "1203A",
+    "to": "1204D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1203 / 1204",
+    "second_witness_page": "p607",
+    "found": "running text collated with the 208 copy and read through in pl063; TEI = base with its patches, no new patch; notes a-i and keys read again; f40-f43 checked; 28 in f40 and second 27 in f41 in both, text 27; disponatur in both (600 dpi); pl063: 33 and 55 for 53 at 1203D, ei, quae, aliquid, multiplicitate fiunt"
+   },
+   {
+    "page": "p606",
+    "from": "1205A",
+    "to": "1206C",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1205 / 1206",
+    "second_witness_page": "p608",
+    "found": "running text collated with the 208 copy and read through in pl063; TEI = base with its patches, no new patch; to the end of II.14; notes a-d and keys read again; f44 checked; pl063: et lost at 1205D; from CAPUT XV on, with note e, owed to stint 6"
+   }
+  ]
+ }
+}
