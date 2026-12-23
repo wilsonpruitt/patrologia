@@ -1,0 +1,77 @@
+{
+ "_note": "Stint-scoped plate-read record, D2 stint 7 for 7746 (chunks 0017-0019, 1121B-1132C), 2026-12-23. MERGE INTO data/plate-reads.json under works.7746. 'page' and 'scan' are the BASE (208 copy of the second printing), as in file b; the witness is pl063.pdf, same page numbers here.",
+ "7746": {
+  "series": "pl",
+  "volume": 63,
+  "scan": "raw/scans/pl063-w2/patrologiaecurs208unkngoog.pdf; PDF page = (column + 7)/2",
+  "second_witness": "raw/scans/pl063/pl063.pdf; PDF page = (column + 7)/2 on these pages, corners read",
+  "reads": [
+   {
+    "page": "p564",
+    "from": "1121B",
+    "to": "1122D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1121 / 1122",
+    "second_witness_page": "p564",
+    "found": "Collated word by word and number by number on the base; every numeral read in the witness too. From CAPUT V to the foot; the page above is stint 6's (file f). No numeral differs. f48 the same in both, ij iij iiij iiiij. f51: dots agree with the numbers but for 36, thirty-five in both. Witness 1121C ud, 1121D in missing, 1122C nunc."
+   },
+   {
+    "page": "p565",
+    "from": "1123A",
+    "to": "1124D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1123 / 1124",
+    "second_witness_page": "p565",
+    "found": "Collated word by word and number by number on the base; every numeral read in the witness too. No numeral differs. 1124C quinarium in both, disproved by the text (1 + 3 = 4): [cj:]. 1123A primi anguli in both. f52-f54 right. Witness 1123C primos."
+   },
+   {
+    "page": "p566",
+    "from": "1125A",
+    "to": "1126D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1125 / 1126",
+    "second_witness_page": "p566",
+    "found": "Collated word by word and number by number on the base; every numeral read in the witness too. No numeral of the prose differs. f55-f61 right in both. f62: 2 over the first triangle in both; the triangle of 10 has fifteen dots in the base, fourteen in the witness. f56: the dots under 22, 35 and 51 do not match in either. Witness 1125C unitate."
+   },
+   {
+    "page": "p567",
+    "from": "1127A",
+    "to": "1128D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1127 / 1128",
+    "second_witness_page": "p567",
+    "found": "Collated word by word and number by number on the base; every numeral read in the witness too. One numeral differs: 1128D 16 ad 22 (base, right by the sum), 19 ad 22 (witness). f63: 15 has fifteen dots, 28 also fifteen, in both. f64 right in both. Witness 1128C question mark."
+   },
+   {
+    "page": "p568",
+    "from": "1129A",
+    "to": "1130D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1129 / 1130",
+    "second_witness_page": "p568",
+    "found": "Collated word by word and number by number on the base; every numeral read in the witness too. No numeral differs. f65-f67 right. 1130D comma after quatuor in both where the TEI has a stop: P43. Witness 1129C triangula, 1130C nescabantur, 1130D ocurreret."
+   },
+   {
+    "page": "p569",
+    "from": "1131A",
+    "to": "1132C",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1131 / 1132",
+    "second_witness_page": "p569",
+    "found": "Collated word by word and number by number on the base; every numeral read in the witness too. To the end of CAPUT XXIV; the rest of the page owed to stint 8. One numeral differs, in f69: 83 in the base, 81 in the witness (right). f68, f70 the same in both. Witness 1131B praesunam, 1131D ac, 1132A hujusmode, 1132B Haee."
+   }
+  ]
+ }
+}

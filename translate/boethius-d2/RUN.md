@@ -13,7 +13,8 @@ Wilson 2026-12-23: "Yes and opus go" (≈4M; *18 [read 81]* for misprinted numbe
 | 3 | 0004–0007 (1087D–1096A, I.10–17) | 3,441 | none | 5 pages on 208 + witness; every sum holds in the base; f03 rosette tested number by number (6272 = 28×224 confirmed; two squares not drawn: crux); witness-only slips 1092A 40, 1094D 13; P40 *a superioribus* 1090D pending; sieve worked skip by skip; *intermitto* "omit" → f92, f93 captions; ≈210K |
 | 4 | 0008–0010 (1096A–1103A, I.18–25) | 2,949 | none | 5 pages on 208 + witness; all part-lists and subtractions hold; 1101A 6 (witness 7); f04, f05 right; no patch (next P41); 1100C *sub propositione* and 1097B *8 vel 9* crux only; 20 glossary rows; ≈257K |
 | 5 | 0011–0014 (1103B–1114A, I.26–32, end of Book I) | 3,229 | none | 6 pages on 208 + witness; f06–f33 all right, f27 81 confirmed; all 13 uses of the three precepts worked; witness-only slips 1103C 8, 1108B clause lost, 1111B 4, f22 16; no patch (next P41); 14 glossary rows; ≈303K |
-| 6 | 0015–0016 (1113B–1121B, II.1–4) | 2,431 | none | 5 pages on 208 + witness, no numeral differs in the prose; f34–f47 right; the text disproves all four marked misprints of f38/f40; Greek 1115A = TEI in both, read at 600 dpi; P41 *sesquiquartus* 1118C, P42 *sescupli* 1118D pending (⚠ f47's `anchor_words` in the tsv change with P42); 1114B, 1113C crux only; 13 glossary rows |
+| 6 | 0015–0016 (1113B–1121B, II.1–4) | 2,431 | none | 5 pages on 208 + witness, no numeral differs in the prose; f34–f47 right; the text disproves all four marked misprints of f38/f40; Greek 1115A = TEI in both, read at 600 dpi; P41 *sesquiquartus* 1118C, P42 *sescupli* 1118D pending (⚠ f47's `anchor_words` in the tsv change with P42); 1114B, 1113C crux only; 13 glossary rows; ≈253K |
+| 7 | 0017–0019 (1121B–1132C, II.5–24) | 3,167 | cj 1124C *quinarium*→*ternarium* (both printings; 1+5 is no square, 1+3 stated) | 6 pages on 208 + witness; five generation series worked two terms on; f48–f70 placed and right; dots miscounted by the engraver in f51, f56, f62, f63 (crux only: the numbers are right); 1128D 16 (witness 19), f69 81 (base 83); P43 comma 1130D pending; 15 glossary rows |
 
 Stint table: 2 = 0001–0003 · 3 = 0004–0007 · 4 = 0008–0010 · 5 = 0011–0014 · 6 = 0015–0016 · 7 = 0017–0019 · 8 = 0020–0022 · 9 = 0023–0025 · 10 = 0026–0028 · 11 = 0029–0031.
 
@@ -32,3 +33,6 @@ Stint table: 2 = 0001–0003 · 3 = 0004–0007 · 4 = 0008–0010 · 5 = 0011�
 - 2026-12-23 1112A *paribus multiplicatis* "the equals multiplied": ACCEPTED, no marker (*par* "equal" is a sense of the word, and the chapter starts from *termini aequales*).
 - 2026-12-23 1115A *ἐννοιόφατον*: printed so in both, carried verbatim, crux only; no page note, since we cannot say what it should be.
 - 2026-12-23 1113C (four bodies, three named) and 1114B (the sesquiquartan's reduction): crux only, both construe.
+- 2026-12-23 1123A *primi anguli* (*trianguli* wanted): crux only.
+- 2026-12-23 AT THE FOLD: correct stint 1's notes on f62 (15 dots in the base, 14 in pl063, the copy traced) and f63 (15 is right, only 28 is wrong), cruces §3 and the tsv (seen by the orchestrator in the f62 trace: 14).
+- 2026-12-23 AT THE FIX STAGE: 1118A stop inside the clause (*qui ad 18. Subduplus est*, both printings): the English must read as one sentence, crux keeps the plate's stop; same for any other sentence cut by a printed stop.

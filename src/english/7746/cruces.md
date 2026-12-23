@@ -236,6 +236,26 @@ first occurrence. Never a modern word the Latin does not say (prime, square root
 | *insecabilis; atomon; expers* | uncuttable; *atomon*; having no share in | 1121A–B | |
 | *motus (sex)* | motion | 1120C | |
 
+### Added by stint 7 (0017–0019)
+| Latin | English | first | note |
+|---|---|---|---|
+| *triangulus numerus; triangulus; triangulus* (adj.: *figura, basis, forma*) | the triangular number; the triangle; triangular | 1121D, 1122D | "the triangle six", *senarius triangulus*, where the number is named. *tetragona, pentagona, hexagona (basis)* "tetragonal, pentagonal, hexagonal"; *quadrata diminutio* "square diminution" |
+| *figuratus (numerus)* | figured | 1127A | |
+| *multiangulus; sexangulus* | many-angled; six-angled | 1129C, 1126A | |
+| *medietas* (of a figure) | **midst** | 1122A | strained: neither "half" nor "mean". *medium punctum* "middle point" (1129B) |
+| *ductus* | drawing-out | 1121C | of one line of quantity |
+| *dissipo; segrego* | scatter; sever | 1122B, 1122D | |
+| *congrego; colligo; aggrego; coacervo; copulo, copulatio; compono* | gather together; collect; add together; pile up; couple, coupling; compose (1128D *componas* "set together") | 1123B–1130D | the summing verbs; *jungo* "join", *adjungo* "adjoin", *conjungo* "join together", *addo, adjicio* "add" |
+| *intermitto; relinquo; interpono; interjicio* | omit; leave; set between; cast between | 1124B–1126B | four words for the numbers passed over, beside stint 3's |
+| *texo* | weave | 1124C | *contexo* "weave together" |
+| *includo, concludo; claudo; contineo* | shut in; enclose; contain | 1121D, 1129B | |
+| *altrinsecus* (with one member) | on the other side | 1128A | strained: §0's "on either side" cannot be said of one triangle. *eminus* "at a distance" (1128B) |
+| *librata examinatio; cunctatio* | balanced examination; hesitation | 1128B, 1129A | |
+| *primordia; caput* | first beginnings; head | 1129B, 1121C | *principium* "beginning", *initium* "beginning" ("start" with *sumo*), *origo* "origin" |
+| *summitas* (of a curtailed pyramid) | **top** | 1132B | strained: *cacumen* "summit" stands in the same sentence, which stint 2's row had said does not happen |
+| *vertex; cacumen* | vertex; summit | 1129B | together at 1129B–C, 1132B |
+| *koluron, dikoluron, tricoluron* | italic, as spelled | 1132C | roman in both printings |
+
 ## §1. CONVENTIONS
 
 1. **Base.** Our TEI follows the **second printing** (`pl063-w2`: the 208 and 204 copies are one printing). Evidence: it repeats that printing's lost
@@ -314,6 +334,7 @@ sets the words after a figure flush, without an indent. Two of them fall inside 
 - P40. 1090C–D, 0005 ⟦p4⟧⟦s6⟧: TEI "si omnes inferiores duplices, in superioribus multiplicentur" → "si omnes inferiores duplices, a superioribus multiplicentur". Both printings, p. 548: *a su-* | *perioribus*, clear. The English has "by the higher".
 - P41. 1118C, 0016 ⟦p11⟧⟦s1⟧: TEI "sesquiquar us" → "sesquiquartus". The base has lost the t (208 p. 562, 204 p. 568); pl063 p. 562 has it (*qesquiquartus*, with a wrong first letter).
 - P42. 1118D, 0016 ⟦p13⟧⟦s1⟧: TEI "mox sescupla proportio" → "mox sescupli proportio". pl063 p. 562 *sescupli*, clear at 600 dpi; the base prints *sescupl* and has lost its last letter at the line end (208 p. 562, 204 p. 568), where the room to the margin is that of an i, not of an a. The English has "the proportion of the sextuple". ⚠ The anchor words of f47 in `7746.tsv` quote *sescupla*: change them with the patch.
+- P43. 1130D, 0019 ⟦p4⟧⟦s1⟧: TEI "heptagoni, relictis quatuor. nascebantur." → "heptagoni, relictis quatuor, nascebantur." Both printings, p. 568, have a comma, clear at 600 dpi. A stop would cut the verb from its four subjects. The English has the comma.
 
 **Leads for the stints** (seen in passing; the plates were NOT collated for text beyond p. 543, so these are not findings of a collation):
 - 1087B *supradictos extremitates* (both). 1119A *sine ulla rati ordinis permutatione* (both). 1123A *primi anguli* (for *trianguli*?). 1129B *ratarum … figurarum* (both).
@@ -894,3 +915,87 @@ Counted sentence by sentence by script, Latin against English, in both chunks; e
 sentence by sentence: identical.
 
 **For stint 7.** Chunk 0017 opens at 1121B, CAPUT V, on p. 564 of both printings; from there on the page is owed. Seen in passing, pl063 only: 1121C *ud est id* for *ut*; 1121D *latitudine, sequentium* without *in*; 1122C *post nunc* for *hunc*. The letter D of col. 1121 stands at the opening of CAPUT VI.
+
+## Stint 7 (chunks 0017–0019, II.5–II.24, 1121B–1132C)
+
+Pages 564 (from CAPUT V) to 569 (to the end of CAPUT XXIV) collated on the 208 copy, word by word and number by number, and read through in pl063, every numeral in both. **One marker: `[cj:]` at 1124C** (S152). The TEI differs from the
+base once (P43). Chunk 0017 opens where 0016 ends (*crassitudine solidatur.* | CAPUT V): nothing lost.
+
+**Printing variants (pl063 only; the base stands).** 1121C *ud est id* · 1121D *latitudine, sequentium* without *in* · 1122C *post nunc* for *hunc* · 1123C *primos mihi triangulus* · 1125C *Namque unitate* for *unitati* · 1128C *misceatur?* for *!* · **1128D *19 ad 22* for *16*** (S163) ·
+1129C *huic igitur triangula* · 1130C *nescabantur* · 1130D *ocurreret* · 1131B *praesunam* · 1131D *ac pyramidum* for *ad* · 1132A *hujusmode* · 1132B *Haee* · some stops and commas. At 1131B the 208 copy seems to have *est;*: the 204 copy of the same printing has a plain comma (p. 575), so the upper point is dirt. **f69: 83 for 81 in
+the base** (both copies); pl063 81; 9 × 9 = 81.
+
+### The working
+**The five generations.** Every number printed is right with 1124C mended. The last two terms in each row are ours, beyond the furthest any table prints, worked on the rule in the text.
+| figure | left out | each exceeds the last by | the numbers joined | sums | ours |
+|---|---|---|---|---|---|
+| triangle (1123B–D) | none | 1 | 1, 2, 3, 4, 5, 6, 7 … | 1, 3, 6, 10, 15, 21, 28, 36, 45, 55 | 66, 78 |
+| square (1124B–C) | one | 2 | 1, 3, 5, 7 … | 1, 4, 9, 16 … 100 | 121, 144 |
+| pentagon (1125C) | two | 3 | 1, 4, 7, 10, 13, 16, 19, 22, 25 | 1, 5, 12, 22, 35, 51, 70, 92, 117 | 145, 176 |
+| hexagon (1126A) | three | 4 | 1, 5, 9, 13, 17, 21 | 1, 6, 15, 28, 45, 66, 91 | 120, 153 |
+| heptagon (1126B) | four | 5 | 1, 6, 11, 16, 21 | 1, 7, 18, 34, 55, 81, 112 | 148, 189 |
+
+The text's own counts agree: *uno plus quam in sexangulorum figura numero intermisso* is four (1126B); by one, 2, 3, 4, 5 (1126C); one, two, three, four left (1130D). **The side** has as many unities as numbers joined: 1, 2, 3, 4, 5, 6 for 1, 3, 6, 10, 15 and the fifth (1123A–B); 1, 2, 3 for 1, 4, 9; 1, 2, 3, 4 for 1, 5, 12, 22.
+**II.18, each from the figure above it and a triangle.** 4 = 1 + 3; 9 = 3 + 6; 16 = 6 + 10; 25 = 10 + 15 · 5 = 4 + 1; 12 = 9 + 3; 22 = 16 + 6; 35 = 25 + 10 · 6 = 5 + 1; 15 = 12 + 3; 28 = 22 + 6 · 7 = 6 + 1; 18 = 15 + 3; 34 = 28 + 6. All right.
+**II.19, down the columns of f64.** 3, 4, 5, 6, 7 by 1; 6, 9, 12, 15, 18 by 3; 10, 16, 22, 28, 34 by 6. The next, 15, 25, 35, 45, 55, go by 10, and 21, 36, 51, 66, 81 by 15: *in aliis cunctis sequentibus* holds.
+**II.23, pyramids.** 1 + 3 = 4; + 6 = 10; + 10 = 20. 1 + 4 = 5; + 9 = 14; + 16 = 30. Pyramid 10 = 6 + 3 + 1. **II.24.** 16 + 9 + 4 lacks only unity (once curtailed); 16 + 9 lacks unity and 4 (twice). All right.
+
+### Figures
+All 23 stand at their words. The tables f52, f54, f55, f57–f61, f64, f67–f70 agree with both plates number for number, f69 as above; the English twins of f64, f68, f70 match §0. The base has lost the rule between 2 and 3 in f54.
+- **f48**, by hand in both printings: *ij, iij, iiij, iiiij*, that is 2, 3, 4, 5; it begins from two, as 0017 ⟦p1⟧⟦s5⟧ says.
+- **f49, f50**: hexagon in 6, pentagon in 5, square in 4, triangle in three, as stated. The heptagon the text names is not drawn.
+- **Unities counted against the numbers, both printings:**
+| fig. | agree | do not agree |
+|---|---|---|
+| f51 | 1, 3, 6, 10, 15, 21, 28 | 36: thirty-five drawn (the sixth row has five dots) |
+| f53 | 1, 4, 9, 16 | |
+| f56 | 1, 5, 12 | 22: about twenty-four, too smeared to be sure; 35: fifty-six, with six dots along the base, not five; 51: about seventy, with seven along the base, not six |
+| f62 | 3, 6; the squares 1, 4, 9, 16; one dot under *2 (read 1)* | **10: fifteen in the base, FOURTEEN in pl063** (its last row has four dots, not five) |
+| f63 | 1, 5, 12, 22; 1, 6, **15** | 28: fifteen; the lozenge with no number also has fifteen |
+
+  This corrects two records of stint 1 (§3 and the notes of the tsv): "both draw fifteen dots in the triangle of 10" (pl063, from which our trace is made, has fourteen), and "the dots of 15 and 28" in f63 (those of 15 are right). The *numbers* over the figures are all right but the 2, so nothing more is marked.
+- **f65**: A above, B and C below, D within: base a, b, c and the three sides a d b, b d c, c d a, as the text. **f66**: bases of 4, 5, 6, 8 and 7 sides, in that order; in the last three the lines to one or two of the angles are not drawn, in either printing.
+
+### Chunk 0017
+- **S146 · ⟦p1⟧⟦s2⟧** *in aliud tamen spatium latitudinis extenti numeri*: *latitudinis* may define *spatium* or go with *extenti*; "another space, of breadth". **⟦s5⟧** *Linearis numerus est a duobus inchoans*: from two here, *ab uno profecti* at 1130C (f48 from 2, f67 from 1). Both as printed.
+- **S147 · ⟦p3⟧⟦s1⟧** *ut sit primus triangulus numerus … quinque*: first of the plane numbers is the triangular. *augeant* subjunctive after the relative clause, as printed.
+- **S148 · ⟦p3⟧⟦s4⟧** *omnis triangularis figura, vel tetragoni … si …, tot eum dividunt trianguli*: the nominative hangs, in the English also; "[that]" is ours for the genitives. *eum*: "it". *a medietate* "from the midst" (§0 strained).
+- **S149 · ⟦p7⟧⟦s1⟧ POLARITY.** *nullis est principiis obnoxia, neque … sumpsit*: two for two. *obnoxius* "beholden", as S5.
+- **S150 · ⟦p8⟧⟦s1⟧** *quicunque aequalitatem laterum, in trina laterum spatia segregant*: *laterum* twice in both; "[numbers]" is ours.
+- **S151 · ⟦p11⟧⟦s1⟧, ⟦s4⟧ *primi anguli*. R?** *haec* is unity. Both printings *Vi enim et potestate primi anguli, id est unitatis*, against *trianguli primi* in the next clause: *trianguli* wanted. *anguli* is a word and construes (unity is all the angle there is), and no number is touched: "of the first angle", crux only. The lead in §2 is closed.
+  **⟦s1⟧** *primum omnium ponent*: the triangles are the subject, "they will set first of all".
+- **S152 · ⟦p20⟧⟦s3⟧ `[cj:]` *quinarium*.** *Nam si uni relicto binario quinarium apposuero, quaternarius mihi quadratus exoritur*: "quinarium" clear in BOTH printings (600 dpi). 1 + 5 = 6, not 4, and 6 is no square; five is joined only in the next sentence (*Unus enim et 3 et 5 novem*). ⟦s2⟧ has just said the *third* number is joined, one being left, and ⟦s10⟧ that four
+  is made *ex uno et tribus*. So *ternarium*: by the ruling of 2026-12-23. The lead in §2 is closed.
+- **S153 · ⟦p17⟧⟦s2⟧** *vi et potentia quadratus*: **potency**, where the triangle (1123A, C) and the pentagon (1125A) have *potestas* "power". Not levelled.
+- **S154 · ⟦p18⟧⟦s1⟧ POLARITY.** *non quemadmodum superiores trianguli, ut … congregentur*: the *non* takes in the whole comparison: triangles are gathered from numbers in unbroken order, squares are not.
+- **S155 · ⟦p23⟧⟦s6⟧** *secundum superiorem figurarum incrementa*: *superiorem* has no noun but *progressionem*; both printings. "according to the higher one".
+- **S156 · ⟦p26⟧⟦s1⟧** *vincens ternario eum cui jungendus est aggregetur*: a number three greater than the one it is joined after (4 after 1, 7 after 4), not three greater than the sum.
+
+### Chunk 0018
+- **S157 · ⟦p1⟧⟦s1⟧** *Hexagoni autem … eorum laterum augmenta*: the nominative hangs, in the English also. *quadrati vero numeri, id est tetragoni*: both words, "square … tetragon".
+- **S158 · ⟦p1⟧⟦s3⟧, ⟦p10⟧⟦s1⟧ THE FIGURE OF NINE.** 1126A passes from hexagon to octagon, *9 laterum* and *10*: only a list of examples. 1126C *Novem vero angulorum … forma procreatur* follows the heptagon, where the series wants *octo*; both printings. It is true of nine also (six left out, seven more each time), and the next sentences return to the
+  triangle, so nothing is disproved: crux only. The lead in §2 is closed.
+- **S159 · ⟦p3⟧⟦s1⟧** *Et ad eumdem ordinem consequentes, atque ab his …*: no verb for *consequentes*, in the English also.
+- **S160 · ⟦p6⟧⟦s1⟧ THE COUNT.** *uno plus quam in sexangulorum figura numero intermisso*: ablative absolute, one number **more omitted** than for the hexagon, so four, as ⟦s2⟧ says; not "one number omitted". "[one]" is the number joined.
+- **S161 · ⟦p15⟧⟦s7⟧, ⟦s17⟧** *super se* is the row above in f64; *altrinsecus, eminus* the triangle, which stands away from it in the first row and one column back. **⟦s18⟧** *conjungatur*: subjunctive between indicatives, "let … be joined together". **⟦s19⟧** the *!* is the base's.
+- **S162 · ⟦p15⟧⟦s13⟧–⟦s14⟧ POLARITY.** *Nec alia … nisi; nullos … nisi*: "nor … except; none except". Each kept.
+- **S163 · ⟦p16⟧⟦s4⟧ PRINTINGS DIFFER.** *et 16 ad 22* (base), *et 19 ad 22* (pl063). 22 − 16 = 6, the third triangle, as stated; 22 − 19 = 3. The base is right.
+- **S164 · ⟦p16⟧⟦s1⟧** *sine aliqua dubitatione triangulis, sese superabunt*: *triangulis* with *superabunt*, by triangles, as ⟦s2⟧–⟦s5⟧. The comma after it is the plate's.
+- **S165 · ⟦p19⟧⟦s2⟧ *ratarum in numeris figurarum*.** Not a misprint: *ratus* "fixed", as 1095A and 1119A. The lead in §2 is closed.
+- **S166 · ⟦p19⟧⟦s5⟧** *Sit a, b, c, triangulum, si huic igitur …*: the second clause runs on at a comma. *illae … lineae ad ipsum erectae verticem, et quodammodo cacumen d facient*: *ad ipsum* taken as d, *verticem et cacumen* as what they make it. "erected to the vertex itself, and will make d a kind of summit" is as good; the same figure.
+
+### Chunk 0019
+- **S167 · ⟦p2⟧⟦s3⟧** *Nam quoniam … ut sunt:* has no main clause; f67 falls there and *His autem* begins afresh. Left so.
+- **S168 · ⟦p4⟧⟦s1⟧** P43. *cum distantia junctis*: "with a distance": the gaps of II.12–II.16. The imperfects (*nascebantur … jungeres … occurreret*) are kept as past.
+- **S169 · ⟦p4⟧⟦s4⟧** *Primus … potestate triangulus … virtute pyramidem*: "power", then "virtue"; ⟦p8⟧⟦s1⟧ *potestate et vi*. **⟦s4⟧–⟦s5⟧** *quaternaria profunditas, denaria altitudo, tricenaria forma*: "of four, of ten, of thirty": the count of the whole pyramid, not of its height.
+- **S170 · ⟦p6⟧⟦s3⟧** *super sex additi sunt 3 atque unus, qui senarius*: *qui* belongs to *senarius*. **⟦s1⟧** *quasi quodammodo*: both kept.
+- **S171 · ⟦p6⟧⟦s6⟧–⟦p8⟧⟦s1⟧** One sentence round f69: *Descriptis enim cunctis tetragonis, id est:* | *si unitatem primam …*. The English opens the second half in lower case and runs across.
+- **S172 · ⟦p10⟧⟦s2⟧** *ab uno ingredientibus*: dative, "for those entering", as *progredientibus* (S100). *superposita* may go with *forma* or with *figura*; the English leaves it open.
+- **S173 · ⟦p11⟧⟦s5⟧** *Haec autem est, ut si quis … suspendat, pyramis quidem figura est*: the comparison is not closed, in the English also. *summitatem* "top" beside *cacumen* "summit" (§0 strained). **⟦s6⟧** *et si pentagona basis*: "[be]" is ours. Base and pl063 divide this differently (*basis, similiter et si* / *basis similiter, et si*): the TEI follows the base.
+- **S174 · ⟦s8⟧ POLARITY.** *non solum … non pervenit, sed nec*: "not only does not arrive …, but not even": three for three. *neque excrescat* is under *ut si*.
+- **S175 · ⟦s10⟧–⟦s12⟧** *duobus tetragonis, deficit*: the comma is the plate's. Thrice curtailed is not worked: from 16 it would leave 16 alone. *non solum a tetragono pyramidis*: *in* is wanting, "[in]".
+
+### Negations
+Counted sentence by sentence by script, Latin against English, in all three chunks. The one difference is *inoffensum* "without stumbling" (0018 ⟦p15⟧⟦s18⟧). None dropped, none added. Numerals and closing stops compared by script: identical.
+
+**For stint 8.** Chunk 0020 opens at 1132D, CAPUT XXV, on p. 569 of both printings; from there on the page is owed, with f71 at its foot. Seen in passing: 1132D *in ordinem tetragonis,* (base), *tetragonis.* (pl063), just before f71: the comma is right, since the sentence runs on.
