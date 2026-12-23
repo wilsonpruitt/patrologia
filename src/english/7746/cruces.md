@@ -360,7 +360,7 @@ first occurrence. Never a modern word the Latin does not say (prime, square root
 
 ## §2. PATCHES AND LEADS
 
-**Patched before chunking** (`data/tei-patches/7746.json`, 129: 33 words or stops, 4 column marks, 92 paragraph splits; `patch-audit` clean).
+**Patched before chunking** (`data/tei-patches/7746.json`, 129: 33 words or stops, 4 column marks, 92 paragraph splits; `patch-audit` clean). P38–P52 below are the stints' patches, folded 2026-12-23 (the splits are labelled "Split n" in the file.
 The splits: the TEI drops each figure and runs the text on, so a figure would have stood after the whole paragraph (chapter I.32 has twenty strips in one). Each split falls exactly where the plate
 sets the figure, so every table is met at the words that introduce it. The TEI itself already splits at some of its lost tables (1108D, 1109A). They are **not** Migne's paragraphs: he
 sets the words after a figure flush, without an indent. Two of them fall inside a sentence, as on the plate: 1131B *id est:* | *si unitatem primam …* and 1132D
@@ -501,8 +501,8 @@ before the next column mark, and f121–f124 stand after both `[1166C]` and `[11
 | f59 | 1126A | table | pl063 p. 566 | – | traced from the pl063.pdf printing |
 | f60 | 1126C | table | pl063 p. 566 | – | traced from the pl063.pdf printing |
 | f61 | 1126C | table | pl063 p. 566 | – | traced from the pl063.pdf printing |
-| f62 | 1126D | figure | pl063 p. 566 | 2 (read 1); 1.2. 3; 1.2.3. 6; 1.2.3.4. 10. 1; 1.3. 4; 1.3.5. 9; 1.3.5.7. 16. | traced from the pl063.pdf printing; at the foot of col. 1126: four triangular and four square numbers, over each the numbers it is made of and its sum; the unities are dots in the triangles, strokes in the squares; both printings set 2 over the first triangle, which holds one dot, and both draw fifteen dots in the triangle of 10 |
-| f63 | 1127A-C | figure | w2-208 p. 567 | 1; 1.4 5; 1. 4. 7. 12; 1. 4. 7. 10. 22. 1; 1.5. 6; 1. 5. 9 15; 1. 5. 9. 13 28. | traced from the 208 copy of the second printing; the same set carried over to the head of col. 1127: four pentagonal and four hexagonal numbers, and between the two last rows a narrow lozenge-like hexagon with no number over it; the dots of 15 and 28 are not drawn to the number in either printing |
+| f62 | 1126D | figure | pl063 p. 566 | 2 (read 1); 1.2. 3; 1.2.3. 6; 1.2.3.4. 10. 1; 1.3. 4; 1.3.5. 9; 1.3.5.7. 16. | traced from the pl063.pdf printing; at the foot of col. 1126: four triangular and four square numbers, over each the numbers it is made of and its sum; the unities are dots in the triangles, strokes in the squares; both printings set 2 over the first triangle, which holds one dot, the triangle of 10 holds fourteen dots in this copy (pl063), fifteen in the base |
+| f63 | 1127A-C | figure | w2-208 p. 567 | 1; 1.4 5; 1. 4. 7. 12; 1. 4. 7. 10. 22. 1; 1.5. 6; 1. 5. 9 15; 1. 5. 9. 13 28. | traced from the 208 copy of the second printing; the same set carried over to the head of col. 1127: four pentagonal and four hexagonal numbers, and between the two last rows a narrow lozenge-like hexagon with no number over it; the dots of 28 are fifteen in both printings (those of 15 are right); the lozenge has fifteen too |
 | f64 | 1127D | table | pl063 p. 567 | – | traced from the pl063.pdf printing |
 | f65 | 1129C | figure | w2-208 p. 568 | A, B, C, D. | traced from the 208 copy of the second printing; a pyramid on a triangular base: triangle A B C, the summit D joined to the three angles |
 | f66 | 1130B-C | figure | pl063 p. 568 | Pyramis ex tetragono: A, B, C, D. Pyramis ex pentagono: A, B, C, D, E. Pyramis ex hexagono. Pyramis ex ogdogono. Pyramis ex heptagono. | traced from the pl063.pdf printing; five pyramids in two rows, each under its title; only the first two are lettered; the octagon is printed before the heptagon |
@@ -589,7 +589,7 @@ f121–f124 hold. Two are odd and unmarked, because no single number is provably
 - **f106, 1157A.** *Duplex diapason* over 2, 4, 6, with *Diapason* over each half. 6 to 4 is sesquialter, not double, and the outer terms are triple. The words introduce the double (*quae fit ex
   duplici*), so 3, 4, 6 was meant with one arc, or the drawing is another's. Both printings.
 - **f118, 1164A.** The arc from 6 to 7 carries 2, which is the difference of 7 and 9; the difference of 6 and 7 is 1. The number is right, the arc is misplaced. Both printings.
-- f62 draws fifteen dots in the triangle of 10, and the dots of 15 and 28 in f63 do not match their numbers. Both printings.
+- f62 draws fourteen (pl063) or fifteen (base) dots in the triangle of 10, and f63 fifteen under 28, both printings. (Corrected after stint 7.)
 
 **Unreadable.** f03: eight tiny hand-lettered words, two at the foot of each lobe, apparently one word repeated. Not read at 1200 dpi in either printing (the block is a coarse grey scan in both PDFs): `(?)`.
 Nothing else in a table or diagram is in doubt. f47's last label is *Sesquiquinus* in both printings (for *Sesquiquintus*): the English caption writes "Sesquiquintan".
