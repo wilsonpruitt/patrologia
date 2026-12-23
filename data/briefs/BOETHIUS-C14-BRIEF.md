@@ -37,7 +37,7 @@ Scratch: `/private/tmp/claude-501/s/558897768654/scratchpad/c14-<stint>/` (stint
 - ***placitum* / *ad placitum*:** THE term of this book. Follow 7771's rendering, and **log EVERY site** in a running list in cruces
   (column, phrase, rendering, sense). Wilson's tier ruling on *placitum* ("pleasure" 7771/7787 vs "convention" 7784, "agreement" 7774)
   is still OPEN: the list exists so that a ruling, when it comes, is applied mechanically. Do not switch renderings mid-work on your own.
-- ***animus*:** log every site with its rendering (tier split pending: "mind" 7769 vs "spirit" 7775/7778).
+- ***animus*:** ⚑ RULED 2026-12-22, see the tier brief. (Was: log every site with its rendering; tier split pending: "mind" 7769 vs "spirit" 7775/7778).
 
 ## Additions for C14
 - **Aristotle in Boethius's Latin.** The lemmata are Boethius's own translation of *De interpretatione*: translate the Latin as Latin; no

@@ -84,7 +84,7 @@ Wilson's rulings are binding: *colligere* "to infer", *subalternus* "subaltern".
 | *littera; scriptio* | letter; writing | 297A | |
 | *natura; naturalis; naturaliter* | nature; natural; naturally | 296B | |
 | *positio; ponere* | positing; to posit | 297C | *secundum hominum positionem* "according to the positing of men" |
-| *placitum; secundum placitum* | pleasure; according to pleasure | 301C | **departure from 7784** ("by convention"); follows 7787. Literal, so that *secundum ponentium placitum* "according to the pleasure of those who posit" keeps its agent |
+| *placitum; secundum placitum* | pleasure; according to pleasure | 301C | tier ruling (Wilson 2026-12-22; 7784 conformed); follows 7787. Literal, so that *secundum ponentium placitum* "according to the pleasure of those who posit" keeps its agent |
 | *propositio; proponere* | proposition; to put forward | 293D | *proponere* "to put forward / propose" by sense |
 | *enuntiatio; enuntiativus; enuntiare* | enunciation; enunciative; to enunciate | 295B | |
 | *affirmatio; affirmativus; affirmare* | affirmation; affirmative; to affirm | 296A | |

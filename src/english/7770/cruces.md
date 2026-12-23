@@ -105,7 +105,7 @@ is B is A"; *tu* "thou". First column = 7771's unless marked 7770.
 | *littera; scriptio* | letter; writing | 297A | |
 | *natura; naturalis; naturaliter* | nature; natural; naturally | 296B | |
 | *positio; ponere* | positing; to posit | 297C | *secundum hominum positionem* "according to the positing of men" |
-| *placitum; secundum placitum* | pleasure; according to pleasure | 301C | **departure from 7784** ("by convention"); follows 7787. Literal, so that *secundum ponentium placitum* "according to the pleasure of those who posit" keeps its agent |
+| *placitum; secundum placitum* | pleasure; according to pleasure | 301C | tier ruling (Wilson 2026-12-22; 7784 conformed); follows 7787. Literal, so that *secundum ponentium placitum* "according to the pleasure of those who posit" keeps its agent |
 | *propositio; proponere* | proposition; to put forward | 293D | *proponere* "to put forward / propose" by sense |
 | *enuntiatio; enuntiativus; enuntiare* | enunciation; enunciative; to enunciate | 295B | |
 | *affirmatio; affirmativus; affirmare* | affirmation; affirmative; to affirm | 296A | |
@@ -197,7 +197,7 @@ consolidation's brief).
 | Latin | English | first (7770) | stint / note |
 |---|---|---|---|
 | *breviarium* | breviary | 518D (0046) | 15; the promised abridgement |
-| *commentatio* | commentation | 433C (0014) | 15, 20, 24; also 0035, 0046 ×2, 0062, 0077. **CONFLICT:** 589D 0072 ⟦p1⟧⟦s63⟧ *commentationis virtus* "commentary" (stint 23, no reason stated). *commentum* "commentary", *commentari* "to comment" (601B, stint 24); *commentarius* "commentary" (row above) |
+| *commentatio* | commentation | 433C (0014) | 15, 20, 24; also 0035, 0046 ×2, 0062, 0077. Wilson 2026-12-22: "commentation" throughout (0072 ⟦p1⟧⟦s63⟧ changed). *commentum* "commentary", *commentari* "to comment" (601B, stint 24); *commentarius* "commentary" (row above) |
 | *diffusio; diffundere; diffuse* | diffusion; to diffuse; diffusely | 518D | 15 |
 | *stylus* | style | 518D | 15; manner of writing |
 | *altitudo; subtilitas; prolixitas* | depth; subtlety; prolixity | 518D | 15, 17 |
@@ -209,7 +209,7 @@ consolidation's brief).
 | *perficere* | to effect | 522B | 15 |
 | *privare ac destruere* | to deprive and destroy | 524B | 15; *destruere* "destroy" (stint 2 row); **departure** "pull down" at the 622D doublet *destruat ac perimat* only (stint 27, logged) |
 | *perimere; interitus; auferre; subruere* | to destroy; destruction; to take away; to undermine | 0067–0070 | 22, 27, 28 |
-| *tollere* | to do away with | 400B (ruled) | 22 (*tollit* ⟦s30⟧ 0070 "does away with"); "take (up)" where a word or syllable is moved (0015, 637A 0093 ⟦p6⟧⟦s1⟧ "takes up", stint 29; 0063 ⟦p1⟧⟦s7⟧ *sublatis omnis et non omnis* "taken away", 0068 ⟦p4⟧⟦s8⟧, ⟦s10⟧, the predicate removed). **CONFLICT:** 0060 ⟦p2⟧⟦s42⟧ *tollit* "destroys" (stint 20); 0060 ⟦p2⟧⟦s14⟧ *ab omni homine sapientiam tollere* "take away", 0085 ⟦p5⟧⟦s3⟧ *tollit … possibile* "takes away" (no reason stated; the same split also stands at 0040 ⟦s13⟧, 0041 ⟦p2⟧⟦s19⟧ in stints 13–14) |
+| *tollere* | to do away with | 400B (ruled) | 22 (*tollit* ⟦s30⟧ 0070 "does away with"); "take (up)" where a word or syllable is moved (0015, 637A 0093 ⟦p6⟧⟦s1⟧ "takes up", stint 29; 0063 ⟦p1⟧⟦s7⟧ *sublatis omnis et non omnis* "taken away", 0068 ⟦p4⟧⟦s8⟧, ⟦s10⟧, the predicate removed). Wilson 2026-12-22: "do away with" where a thing is abolished (0019 ⟦s5⟧, 0040 ⟦s13⟧, 0041 ⟦p2⟧⟦s19⟧, 0060 ⟦p2⟧⟦s42⟧, 0085 ⟦p5⟧⟦s3⟧ changed); "take away" where something is taken FROM something (0048 ⟦s49⟧ ⟦s52⟧, 0060 ⟦p2⟧⟦s14⟧, 0040 ⟦s88⟧) |
 | *contrajacens* | contrajacent | 0047 | 15, 20 |
 | *extrinsecus* (of times) | outside | 0047 | 15 (7771) |
 | *ratio* (lemma 520C) | account | 520C | 15 (7771); *ratio substantiae* "the account of substance" (stint 19) |
@@ -225,7 +225,7 @@ consolidation's brief).
 | *discrepare; discrepantia* | to disagree; disagreement | 424B | 17, 24, 29 |
 | *dissidere; dissentire* | to dissent | 0052 / 0074 | 17, 24; two verbs one English, kept apart from *discrepare* |
 | *discordare* | to be at discord | 0052 | 17 |
-| *consentire; consentiens; consensus* | to consent (with); consenting; agreement | 0050 | 16–25 (§0 *consentiens*). **CONFLICT:** "agree" for propositions consenting at 0071 ⟦p6⟧⟦s28⟧ and 0073 ⟦p4⟧⟦s10⟧ ×3, ⟦s14⟧, ⟦s18⟧ (stint 23; noted by stint 24, not resolved). Of persons ("agreeing with Porphyry" 0050 ⟦s85⟧; 0070 ⟦s22⟧, 0072 ⟦s50⟧ a speaker conceding) "agree" is a second sense, stated here |
+| *consentire; consentiens; consensus* | to consent (with); consenting; agreement | 0050 | 16–25 (§0 *consentiens*). Wilson 2026-12-22: of PROPOSITIONS "consent", noun "consent" (0071, 0073, 0075 ⟦s8⟧ ⟦s9⟧, 0085 changed). Of persons, or of a speaker conceding (0050 ⟦s85⟧; 0070 ⟦s22⟧, 0072 ⟦s50⟧), "agree" is a second sense and stands |
 | *convenire; convenientia* | to agree; agreement | 514C | 18, 25 |
 | *angulariter respicere; angulares* | to look at angularly; the angulars | 0052 | 17, 18 (*angularis* row above) |
 | *secundum diametrum* | according to the diameter | 0055 | 18; the diagonal of the description |
@@ -233,7 +233,7 @@ consolidation's brief).
 | *conversio; convertere; econverso; conversim* | conversion; to convert (of propositions "to be converted with"); conversely; conversely | 0052 | 17, 23, 24, 25 |
 | *praeloqui* | to say beforehand | 0052 | 17 |
 | *latitudo* | breadth | 0052 | 17 |
-| *caligo* | fog | 486D | 11, 17 (0026, 0034, 0052 ⟦s100⟧). **CONFLICT:** 0064 ⟦p2⟧⟦s1⟧ "darkness" (stint 21, marked "new"; no reason) |
+| *caligo* | fog | 486D | 11, 17 (0026, 0034, 0052 ⟦s100⟧). Wilson 2026-12-22: "fog" throughout (0064 ⟦p2⟧⟦s1⟧ changed) |
 | *animadvertere* | to take notice | 0052 ⟦s94⟧ | 17 |
 | *definitus / diffinitus; indefinitus* | definite; indefinite | 0054 | 18, 20, 27, 29 (both spellings one English); *definito modo* "in a definite manner" |
 | *participes* | partakers | 0054 | 18 |
@@ -269,7 +269,7 @@ consolidation's brief).
 | *compositio orationis; mutatus ordo; ornamentum* | the composition of speech; the changed order; ornament | 0062 | 20 |
 | *quadrupes; Romanus* | four-footed; Roman | 0062 | 20 |
 | *extra* | apart | 0066 lemma | 21 (7771's row; 7771 prints *separatim* there) |
-| *singulatim* | one by one | 0066 ⟦p2⟧⟦s1⟧ | 21. **CONFLICT:** 0076 ⟦p11⟧⟦s2⟧ (602A) "singly" (stint 24, "beside *sigillatim* 'one by one' (601D)": a reason of nearness, but the two Latin words are not set against each other) |
+| *singulatim* | one by one | 0066 ⟦p2⟧⟦s1⟧ | 21. Wilson 2026-12-22: "one by one" (0076 ⟦p11⟧⟦s2⟧ changed) |
 | *complexio; complecti* (of propositions) | complexion; to be complexed | 406C / 0066 | 21, 23 (7771's English "combinations / combined") |
 | *citharoedus; simus; calvus / calvitium; latrabilis* | lyre-player; snub-nosed; bald / baldness; barking | 0066–0067 | 21 |
 | *coelestis / marinus / terrenus; mansuetus* | heavenly / marine / terrestrial; tame | 0067 | 21 |
@@ -343,7 +343,7 @@ consolidation's brief).
 
 **Running lists (binding to keep up, every stint):**
 
-- ***placitum*** (7771 "pleasure; according to pleasure"; tier ruling OPEN, do not switch): 39 hits in our Latin, first in chunk 0008.
+- ***placitum*** (7771 "pleasure; according to pleasure"; RULED by Wilson 2026-12-22: "pleasure" for the tier, 7784 conformed): 39 hits in our Latin, first in chunk 0008.
   Sites logged so far: none (chunks 0000–0002 have none).
   **Stint 4 (0008, 11 sites; all the *nomen* definition, sense "imposition by those who name", 7771's rendering kept):**
   1. 419C lemma ⟦p1⟧⟦s1⟧ *vox significativa, ad placitum, sine tempore* "an utterance significative, at pleasure, without time"
@@ -4632,7 +4632,8 @@ pre-fix copies). `verify-english 7770` OK (95 chunks); `plate-gate 7770` OK.
 DONE: a consolidated table after the stint-1 additions in §0 (about 150 terms from the "Terms" bullets of stints 15–29), plus four §0
 rows amended with their stated departures (*contingere* four senses + the 0066/0067 departure; *medietas* "middle"/"half"; *colligere*
 literal sites; *sigillatim*/*singulatim* pointer). No chunk English changed for it. **Two renderings of one term in one sense, no
-stated reason (REPORTED, not changed):**
+stated reason (reported here; RESOLVED by Wilson 2026-12-22, see the §0 rows: 1, 2, 4, 6, 7 changed; 5 *speculari* stands, the sense
+varies; 3 *ambulabilis* still OPEN, because 7771 and Boethius's own gloss "walkable, that is, what can walk" support "walkable"):**
 1. *commentatio*: "commentation" (0014, 0035, 0046 ×2, 0062, 0077) vs "commentary" 0072 ⟦p1⟧⟦s63⟧.
 2. *caligo*: "fog" (0026, 0034, 0052) vs "darkness" 0064 ⟦p2⟧⟦s1⟧.
 3. *ambulabilis*: "able to walk" 0046 ⟦p4⟧⟦s12⟧, ⟦s29⟧ vs "walkable" (0073, 0084, 7771).

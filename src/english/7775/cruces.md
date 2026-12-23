@@ -224,7 +224,7 @@ heavy; blunt; light" (one word each through every sense, voice, magnitude, angle
 the equivocation); *clarus; obscurus* "clear; obscure"; *candidus* "white"; *humor* "humour"; *medium* "intermediate"; *fuscum*
 "dusky"; *raucus* "hoarse"; *quotupliciter* "in how many ways" (*ipsum quotupliciter* "the 'in how many ways' itself"); *negotiari*
 "to deal with" (cf. §0 *negotium* "business"); *assuetudo* "habituation"; *disceptatio* "disputation" (as stint 1's head to cap. III);
-*descriptio* "description"; *subalternus; subalternatim* "subaltern; subalternately"; *anima* "soul", *animus* "spirit", *mens* "mind"
+*descriptio* "description"; *subalternus; subalternatim* "subaltern; subalternately"; *anima* "soul", *animus* "mind" (Wilson 2026-12-22, tier ruling; 0004 ⟦s27⟧ changed), "spirit" only for courage (*magnum animum* 0006 ⟦s70⟧), *mens* "mind"
 (the three kept apart); *peccatum; peccare* "fault; to be at fault"; *nominatio* "naming"; *locutio* "locution"; *sermo* "discourse";
 *ratiocinatio* "reasoning"; *rationes inductivae* "inductive reasons" (§0 *ratio* split by sense); *inesse* "to belong (to)"; *secundum
 quid* "in a certain respect".

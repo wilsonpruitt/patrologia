@@ -62,3 +62,8 @@ C1 0.75M · C2 ≈1.5M · C3 ≈1.9M · C4 ≈2.5M · C5 ≈2.6M · C6 ≈2.8M �
   C4's other logged reversals NOT yet ruled); (2) doubled negatives stay literal, with `[cj:]` where the English flips the sense (7773 726A);
   (3) 7772 1032B *negando non esse* literal + `[cj:]`; (4) line-break joins confirmed; (5) 7784 s316 "gender" kept as the one exception;
   (6) 7781 *ab effectibus* / *ab effectis* both "from effects".
+
+## Tier rulings, Wilson 2026-12-22
+- ***placitum*:** *secundum placitum* "according to pleasure", *ad placitum* "at pleasure" across the tier (7770, 7771, 7787; 7784 conformed from "by convention"). Other senses stand: 7774 *ad placitum concessi* "by agreement", 7769 198D "tenet".
+- ***animus*:** "mind". "Spirit" only for courage or temper (7775 0006 *magnum animum*, 7782 s236) or where *mens* "mind" stands beside it (7769 251D, 7778 1100A, 7782 s250–s251). *anima* is "soul". Changed: 7775 0004 s27, 7782 s246, 7789 0000 s53.
+- **About pages:** never say a page "was read against" another copy unless every page was. Ours is read in full; the other copies are consulted where a reading is in doubt.

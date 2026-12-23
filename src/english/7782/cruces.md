@@ -420,7 +420,7 @@ sentence's end, and s313 is translated to *duxi.*
   *consulenti respondendum putavit* "did anyone think that thou, consulting, must be answered?" Two `?` kept, with the lower-case
   continuation (*quisquam*).
 - **905D s236** *animo esse oportet consilio, fide, …* ablatives of quality: "he must be of spirit, of counsel, of faith, …".
-  *animus* is rendered "spirit" in this range (s236, s246, s250, s251) because *mens* "mind" stands beside it in s250–s251; stint
+  *animus* is rendered "spirit" at s236 (courage) and at s250, s251 because *mens* "mind" stands beside it; s246 is "mind" (Wilson 2026-12-22, tier ruling); stint
   1's s185 "the mind" for *animus* stands alone and is not touched. *superior oratio et consequens* "the earlier and the consequent
   speech".
 - **906A s237** *unde ἐννοηματική, haec erit diffinitio* "whence this definition will be ἐννοηματική".

@@ -103,7 +103,7 @@ One English rendering per term. Where a term is split, the test is stated; do no
 | *terminus* | term | 883C ff. *duobus terminis* "by two terms"; 885B *sicut terminus* "like a term" (= a definition), as printed |
 | *diffinitio / definitio; diffinire* | definition; to define | as 7782; both spellings as printed |
 | *individuum* | individual | 886A |
-| *placitum; positio* | convention; positing | *secundum placitum* "by convention"; *secundum positionem (hominum)* "according to (men's) positing"; *ad positionem consuetudinemque* "to positing and custom" |
+| *placitum; positio* | pleasure; positing | *secundum placitum* "according to pleasure", *ad placitum* "at pleasure" (Wilson 2026-12-22, tier ruling; was "by convention"); *secundum positionem (hominum)* "according to (men's) positing"; *ad positionem consuetudinemque* "to positing and custom" |
 | *consuetudo* | custom | |
 | *natura; naturaliter* | nature; naturally | |
 | *determinatio* | determination | 889A–B |
