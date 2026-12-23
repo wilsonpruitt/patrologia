@@ -73,3 +73,4 @@ Scratch: `/private/tmp/claude-501/s/558897768654/scratchpad/d1-<stint>/`. Do NOT
 ⛔ **Never run `chunk-work.mjs 7747` (even with `--out`) or `inject-plate-notes.mjs 7747` on the stamped chunks.** The injector writes to `src/latin/7747` whatever
 `--out` says, and the stamps break its head anchors: it strips the 39 metre notes and cannot put them back (happened 2026-12-22, restored). For a regeneration
 check: commit first, `chunk-work.mjs --out <scratch>`, then `inject-plate-notes.mjs 7747 --chunks-dir <scratch>`, then restore `src/latin/7747` from git.
+✅ FIXED 2026-12-23: `chunk-work.mjs --out <dir>` now passes `<dir>` to the note injector, so a scratch run no longer touches `src/latin`.

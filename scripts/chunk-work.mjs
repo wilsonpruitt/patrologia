@@ -95,7 +95,9 @@ console.log(`\nvalidation OK: ${manifest.sourcePbMarks} column marks, ${manifest
 const notesTsv = path.join(ROOT, 'data/plate-notes', `${idno}.tsv`);
 if (fs.existsSync(notesTsv)) {
   const { spawnSync } = await import('node:child_process');
-  const r = spawnSync(process.execPath, [path.join(ROOT, 'scripts/inject-plate-notes.mjs'), String(idno)], { stdio: 'inherit' });
+  const r = spawnSync(process.execPath, [path.join(ROOT, 'scripts/inject-plate-notes.mjs'), String(idno),
+    // ⛔ with --out, the injector must work on THAT directory: without this it rewrote src/latin/<idno>, stripping notes from stamped chunks (7747, 2026-12-22; 7748, 2026-12-23)
+    ...(argVal('--out', null) ? ['--chunks-dir', outDir] : [])], { stdio: 'inherit' });
   if (r.status !== 0) console.error('⛔ plate-note injection reported a problem — see above; the chunks are written, the notes are not all placed.');
 } else {
   // The plate spot check is part of chunking (Wilson, 2026-08-19). A work may not be
