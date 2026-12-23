@@ -252,6 +252,42 @@ count in the text; the column is the first occurrence. **R?** = a ruling is aske
 | *capti* | captives | 769A | |
 | *candidus* | white | 770A | "snow-white" is *niveus* |
 
+### Added by stint 6
+| Latin | English | first | note |
+|---|---|---|---|
+| *infirmitas; fragilitas* | infirmity; fragility | 793B; 791B | "infirmity" in IV pr.2 and m.2, where *imbecillitas* "weakness" stands beside it ("weakness" at 701A and 752A, alone); crux 18 |
+| *posse; possibilitas* | to be able, can; possibility | 792A; 795A | never "power" in IV pr.2: that is *potentia* and *potestas* |
+| *validus, valentior; valere* | strong, stronger; to avail | 792A; 779B | with *valentia* "strength" |
+| *officium* (naturale) | (natural) office | 792B | what the feet are for; "duty" of a person (737A) |
+| *propositum* | purpose; "set before" (*bonum … propositum*) | 792B; 793B | |
+| *scelestus* | heinous | 794A | kept from *sceleratus* "criminal", *improbus* "wicked" |
+| *probra* | shameful deeds | 796A | *dedecus* "disgrace" |
+| *velle; voluntas* | to will; will | 791B | "wish" beside *posse* in III pr.12 (*velit vel possit*) |
+| *manere; permanere; subsistere* | to remain; to abide; to subsist | 772A | |
+| *interire, interitus; pernicies; corruptio* | to perish, ruin; destruction; corruption | 772A | |
+| *appetere; appetentia* (III pr.11, IV pr.2) | to strive after; appetite | 771A | *desiderare* "to desire" stands beside it in both |
+| *efficientia* | efficacy | 771B | with *efficax* "effectual" |
+| *medulla* | marrow | 773B | of men and trees alike |
+| *caritas (sui)* | charity (for oneself) | 774A | *amor* "love" |
+| *dudum* | a while ago; "long since" (776A) | 774B | "just now" in the anchor (I m.7) |
+| *prospicere* | to see before one | 777B | as 731B; not "foresee" (*providere*) |
+| *clavus* | tiller | 779A | *gubernaculum* "helm" |
+| *insitus; domesticus* | implanted; of the house | 781A | |
+| *ludere* | to play | 780B | |
+| *fortitudo; fortiter; suaviter* | fortitude; strongly; sweetly | 780A | |
+| *omnium potens* | powerful over all things | 780A | |
+| *recordari; memini; immemor* | to recall; to remember; unmindful | 777A | |
+| *superi, superus; inferi, infernus* | those above, above; those below, below | 782A | *Tartara* "Tartarus" |
+| *modi* | measures | 782A | as the verse table |
+| *visere* | to view | 782A | |
+| *sontes* | the guilty | 784A | |
+| *pennae; volucris; velox* | wings; flying; swift | 788A | |
+| *coruscus* | flashing | 789A | |
+| *astrifer* | star-bearing | 789A | as *stellifer* |
+| *torvus* | grim | 791A | as 587A |
+| *infortunatus* | unfortunate | 787A | *felicia* "happy things" |
+| *perspicuum est; liquet; patet; manifestum* | it is evident; clear; plain ("lies open"); manifest | 792A | |
+
 ## §1. CONVENTIONS (binding on every stint)
 
 1. **The page.** Three tiers under the text, plus one: the TEXT (ours); INTERPRETATIO; NOTAE; and the asterisk notes. **The INTERPRETATIO is a
@@ -393,6 +429,12 @@ Each `from` string occurs once in the TEI.
 | P61 | 0769A | `esse substantiam\nNihil video` | `esse substantiam.\nNihil video` | a full stop in all three copies (208 p388, 204 p392, witness p390). Without it Boethius's answer runs into her sentence. The English has the stop. ⚠ The chunk is stamped: *Nihil video …* stays inside ⟦p2⟧⟦s67⟧, so patch the Latin chunk by hand and do not re-stamp |
 
 `\n` is a line break in the TEI. Each `from` string occurs once.
+
+### Pending (stint 6; not applied)
+
+| P | col | from | to | plate |
+|---|---|---|---|---|
+| P62 | 0781A | TEI `nemin em beatum fore` | `neminem beatum fore` | ⚠ **P45 went wrong when it was applied.** The TEI has *nemin em*, one word split; P45 replaced only `nemin ` and left *neminem em beatum* in the stamped Latin (0016 ⟦p2⟧⟦s43⟧). All three copies have the one word *neminem*, with a thin space after the *n* in the base (208 p394, 204 p398, witness p396, 600 dpi). Correct P45 to find `nemin em ` and replace `neminem `, and take the stray *em* out of the Latin chunk by hand (do not re-stamp). The English has "no one" and needs no change **APPLIED 2026-12-22 (P45 corrected, chunk fixed by hand).** |
 
 ### Leads for the translating stints (NOT readings)
 Places where our printing appears to differ from the TEI (= second printing) in a real word. The verse ones marked † were seen at the plate by stint 1; the others come from an OCR
@@ -692,6 +734,70 @@ Counted by machine per sentence, then every mismatch read. All of form: 0012 ⟦
 
 ### Owed to stint 6
 - 208 p389 (771/772): III pr.11 begins there, head **236**; its argument and text tier were read past, not collated.
+
+## Stint 6 (chunks 0015–0018; 771B–797A; 3,661 Latin words)
+
+Text tier collated word by word on 208 pp. 389–402 (771/772 to 797/798), corners read on each, from the head of III pr.11 to the end of IV m.2; INTERPRETATIO read for III m.11, m.12, IV m.1, m.2 and its lettered glosses under the prose; the four
+asterisk metre notes read in the NOTAE and checked against their `[cn:]`. All three copies compared by OCR over the range. NOTAE consulted only where a crux says so. **Markers fired: none.** `[nt:]`: 4. **Pending patches: P62.**
+Book IV opens on p396 under a full-width rule in the lower half of the page: the descent 0786A → 0785C is the plate's, and the heads are set as those of Books II and III. Bold **255** SEEN in the NOTAE of p396 (786B), as §1.4 says.
+
+### Readings
+1. **781A 0016 ⟦p2⟧⟦s43⟧ *neminem em***: P62, our own patch gone wrong, not the plate.
+2. **781B 0016 ⟦p2⟧⟦s46⟧ Greek**: *Πάντοθεν εὐκύκλου σφαίρας ἐναλίγκιον ὄγκῳ*, read at 600 dpi in all three copies, as our text has it. INTERPRETATIO: *Divinum numen est simile moli sphaerae undique rotundae*, "the divine godhead is like the mass of a sphere round on every side".
+3. **Leads settled; the base stands in each:** 771B *unam* (witness *unum*), 773A *abjiciat* (*adjiciat*, the opposite sense), 778B *restare* (*restaret*), 779A *quidam* (*quidem*), 790A *sceptrum* (*septrum*), 791A *tyrannos* (*tyrannus*), 795B *possent* (*possunt*), 797A *Fluctus* (*Fluctibus*).
+4. **772A 0015 ⟦p2⟧⟦s9⟧ *[15)***: the plate opens the line number with a square bracket. Kept, Latin and English.
+5. **793B 0018 ⟦p2⟧⟦s37⟧ *inquam nam***: no point in any copy, only the raised key e. None added.  **795B ⟦s68⟧ *Cum igitur,*** the base has a semicolon (208, 204), the TEI a comma: a point only, not patched. **792B ⟦s25⟧ *adipiscantur illi***: no point in the base, none added.
+   **774A 0015 ⟦s37⟧ *abscissa***: the base prints *abcissa*; P37 stands.
+6. **795A 0018 ⟦p2⟧⟦s58⟧ *malum nihil est, cum tantummodo possint***: so all three copies, with no object for *possint*; *mala* seems to have dropped out (compare ⟦s56⟧ *Possunt enim mala*). The clause is elliptical, and its object is the *malum* just named: "since that is all they are able to do". No word is
+   supplied that the Latin has not named, so no marker.
+7. **797A 0018 ⟦p23⟧ *Dominus pressus iniquis***: so all three copies. *Dominis* (with *iniquis*) is what the INTERPRETATIO paraphrases (*ipse vexatus dominis injustis*), and the argument has *dominis subditos*. The printed form construes, *ipse* / *Dominus*: "himself / The lord pressed by the unjust". Crux only.
+8. VARIAE LECTIONES that touch the sense: 236,13 *quo* / *quod*; 238,13 *tegitur* absent in several codices; 239,5 *cogitatione* / *cognitione*; 246,17 *concessimus* / *consensimus* (approved by the editor); 247,3 *voluntarie* / *voluntaria*;
+   247,16 *magna latrantem* / *magna lacerantem* (folly "tearing" great things); 248,8 the labyrinth sentence is Vallinus's text, *qua introieris* his conjecture for *quo introieris*; 249,9 *loquimur rebus* / *loquuntur rebus* ("all, rightly"); 254,3 *donamus* / *donemus*; 257,9 *locum facinorum* / *loco facinorum* ("far better");
+   258,8 *praemittere* / *praetermittere* ("badly"); 258,12 *revertaris* / *reveharis*; 266,19 *incessui* / *incessu*; 266,22 *scelesti, iidem* / *scelesti*. The printed text is rendered in each.
+
+### Construal: III pr.11 and m.11
+9. **772A ⟦s9⟧** *Quae igitur … nonne haec*: the relative clause runs up to the colon and *haec* takes it up. **772B ⟦s19⟧ *Ipsum quoque corpus***: left hanging before *humana visitur species*, and kept so. **773A ⟦s26⟧ *quid … consentiam***: said twice, "what … what".
+10. **773B ⟦s28⟧ *aliarum fecundae sunt steriles arenae***: "of others the barren sands are fruitful". **⟦s30⟧ *robur*** "strength" by the glossary, though the hard wood is meant. **⟦s31⟧ *mali patiens*** "enduring of evil"; gloss *Validius resistens*.
+11. **774A ⟦s40⟧ *transigimus***: "dispatch", of digestion. **⟦s43⟧ *sui caritas***: gloss *Amor erga semetipsum*. *animali motione* "the motion of the animal", set against nature's.
+    **774C ⟦s54⟧ *uno, veluti vertice destituta***: "destitute of one thing, as of a crown". **⟦s55⟧ *mediae veritatis***: "middle truth", literal; the gloss and the NOTAE (read here) make it *manifestae*.
+12. **III m.11.** l.2 *ille* is not carried: "him" stands in l.3. l.5 *molitur* "toils at", as 794A. l.6 *retrusum* "hidden back" (*reconditum*). l.8 *perspicacius* "more clear-sightedly", of a thing seen, as the Latin. l.10 *invehens* "When it brought in" (*quamvis machina oblivionis parens*). l.12 the comma after *doctrina* is the plate's.
+    l.14 *alto … corde* "deep in the heart" (*menti profundae*). l.15 no point after *verum* in the plate, and none added: "the true / What each man learns".
+
+### Construal: III pr.12 and m.12
+13. **777B 0016 ⟦s3⟧ *ne illud quidem longius aberit, quin recorderis***: "not even that will be much further off, that thou shouldst recall". **778A ⟦s8⟧ *Ne nunc quidem arbitror***: he does not think it to be doubted. **778B ⟦s12⟧ *tibi restare***: "remains to thee"; *mihi* would be expected, but every copy has *tibi* and it construes.
+    **779A–779B ⟦s16⟧** *Per se igitur …* is Philosophy's, though not marked. **⟦s28⟧ *jure beatitudinis***: "by right of beatitude" (gloss *Quia beatitudo est*).
+14. **780A ⟦s31⟧**: the INTERPRETATIO refers it to Wisdom VIII; the wording is not a quotation, and no locator is printed in the text. **780B ⟦s42⟧ *qui nihil non potest***: "for whom there is nothing that he cannot do": both negatives are carried.
+    **⟦s43⟧ *qua egrediaris, introeas … qua introieris, egrediare***: "by the way" for each *qua*. **781A ⟦s44⟧ *domesticis*** "of the house". **781B ⟦s47⟧ *sermones*** "words", the Timaeus being meant (gloss).
+15. **III m.12.** l.5 *gemens* comes up one row. ll.12–13 *visum* is the participle with *canem* (*neque lepus metuit canem aspectum*): "fear to see / The dog". ll.18–19 *superos* "ones above", unnamed. l.22 *deae Matris*: Calliope in the INTERPRETATIO, unnamed here. l.24 *impotens* "unbridled" (*effrenatus*), as 613A.
+    l.26 *Taenara* "Taenarus", the plural being dress (*aditum inferorum*). l.31 *Quae … Ultrices scelerum deae*: the Furies, unnamed. **ll.34–35** the active is turned ("is not / Hurled") to keep *Ixionium caput* in its row; *Ixionium* stays an epithet.
+    **l.45 *dum Tartara liquerit***: "until he has left". The INTERPRETATIO has *postquam egressus fuerit*, "after he has gone out", which contradicts the story and is not followed. **l.51 *occidit***: "perished". The metre wants a short *i* (*occido*, fall), not "slew"; the INTERPRETATIO makes it Eurydice's death
+    (*amisit exstinctam*). The three verbs have one subject, and the English leaves it as bare as the Latin. l.55 *Tartareum in specus* "cave"; l.56 *Victus* (*fatiscens*).
+
+### Construal: IV pr.1 and m.1
+16. **785C 0017 ⟦p3⟧⟦s1⟧ *oris gravitate***: "of her mouth", since *vultus* "face" stands beside it. *penitus* is with *insiti* (gloss *Interius*). **⟦s2⟧ *cum sui speculatione divina, tum tuis rationibus invicta***: *divina* and *invicta* are predicates of the things said (gloss *Et clara et certa*), not *divina* with *speculatione*.
+    **786C ⟦s5⟧ *in locum facinorum***: "in the place of misdeeds". **787A ⟦s6⟧ *potentis omnia*** "who has power over all things". **⟦s8⟧ *ipso … auctore*** "by the authorship of him".
+17. **IV m.1.** l.4 *perosa* "Loathing" (*odio habens*). ll.7–8 *ignis* comes up one row. l.11 the cold old man is Saturn and l.12 the star is Mars's in the INTERPRETATIO, both unnamed in the verse; *Miles* is in apposition, where the paraphrase makes it a second choice (*aut fiat veluti miles*).
+    l.15 *exhausti … satis* "enough has been drained" (*postquam suffecerit vidisse*). l.18 *Compos* "Master" by the glossary (*particeps*). l.20 *Orbis* "circle" by the glossary (*mundi*). l.24 *Quam* is the way; the INTERPRETATIO makes it the homeland. l.30 *exsules* predicative (*exsulare*).
+
+### Construal: IV pr.2 and m.2
+18. **The words of the proof, one English word each**: *potentia* and *potestas* "power" (*potestas* ⟦s5⟧, ⟦s6⟧ only, paired with *voluntas*; *potentia* ⟦s2⟧, ⟦s55⟧, ⟦s60⟧, ⟦s69⟧, ⟦s72⟧–⟦s74⟧; never together in one sentence); *potens* "powerful"; *impotens, impotentia* "powerless, powerlessness"; *imbecillitas, imbecillis* "weakness, weak";
+    *fragilitas* "fragility"; *infirmitas* "infirmity"; *valentia, vires* "strength"; *posse* "be able", "can"; *possibilitas* "possibility". *malus* "evil", *improbus* "wicked", *vitiosus* "vicious", *sceleratus* "criminal", *scelestus* "heinous". *igitur* "therefore" throughout; *Atqui* "But now" where it brings the second premise (⟦s66⟧, ⟦s72⟧; 779A III pr.12 ⟦s18⟧).
+19. **791B 0018 ⟦s1⟧ *quem excitaveris, ne moreris***: *moreris* is transitive (gloss *Retardes*). **⟦s5⟧ *explicari*** "unfolded", by the glossary; "accomplished" is meant. **792B ⟦s26⟧** *nec … nec* "neither … nor".
+    **793A ⟦s34⟧ *naturalis officii potens***: "who has power over the natural office". **793B ⟦s35⟧ *quod … officium non est***: the relative is the shifting desire, drawn into the gender of *officium*. **793C–794A ⟦s40⟧**: "there leads them, and almost compels them" holds the noun back to its anchor.
+20. **794A ⟦s45⟧ *quod huic objacet***: "what lies over against this" (gloss *Econtrario*). **794B ⟦s48⟧**: the one question runs over two verbs without a conjunction, as printed. **⟦s51⟧–⟦s52⟧ *eosdem non esse … eosdem esse***: "that the same are not", "that the same are": *esse* is existence.
+    **795A ⟦s54⟧ *esse etiam, quod in sua natura situm est, derelinquit***: *quod* is taken as the relative of *esse*. The gloss has *Quoad potest* ("as far as it can").
+21. **795B–796A ⟦s56⟧ *bonorum*; ⟦s68⟧, ⟦s73⟧ *malorum***: ⟦s56⟧ and ⟦s73⟧ may be persons or things. "the good" and "evils" are chosen by the clause beside each; ⟦s74⟧ *bonorum … malorum* are persons. *bonorum … potens* "powerful over".
+22. **IV m.2.** l.3 *claros* "Bright" (*splendidos*), not "renowned". l.4 *tristibus* "sad" by the table (*crudelibus*). ll.11, 13 *Hinc … Hinc* "on this side", twice. l.15 *captos* "captives" (*victos*). l.18 *Cernas* comes up one row.
+
+### *beatitudo*, *felicitas*, *animus*
+*felicitas* and *beatitudo* are never crossed. *felicitas* stands once, 778B 0016 ⟦s12⟧, next to *beatitudine* in ⟦s13⟧; *felix* twice in the argument of III m.12 and in ll.1, 3; *felicia* 787A beside *beatitudinis* in the next sentence. ***animus* once: 776A III m.11 l.5 "mind"**, with *mente* in l.1 and l.9 ("mind"), not set against it.
+
+### Negations
+Counted by machine per sentence, then every mismatch read. All of form: 0015 ⟦s21⟧ *procul dubio*, ⟦s45⟧ *indubitato* "without doubt"; ⟦s24⟧ *nolendi* "not willing", *nullis* "none"; ⟦s29⟧, ⟦s36⟧ *ne* "lest"; ⟦s32⟧ *nesciat* "would not know"; ⟦s34⟧ *nisi quod* "except that"; ⟦s40⟧ *nescientes*;
+⟦s54⟧ *nihilum*; ⟦p6⟧ *nullis*; 0016 ⟦s8⟧ *nec unquam* "nor ever"; ⟦s15⟧, ⟦s44⟧ *nullis, ullam* "no", "none"; ⟦s43⟧ *neminem*; ⟦p48⟧/⟦p49⟧ *Ne* crosses to the next line; 0017 ⟦p3⟧⟦s1⟧ *nondum*; ⟦s6⟧ *nemo … nec … nec* "no one … either … or"; ⟦s8⟧ *nec … unquam* "neither … ever"; 0018 ⟦s53⟧ *nequeam*.
+
+### Owed to stint 7
+- 208 p402 (797/798): IV pr.3 begins there, head **271**; its argument and text tier were read past, not collated.
 
 ## STINT TABLE (proposed; every stint ends at a section boundary)
 

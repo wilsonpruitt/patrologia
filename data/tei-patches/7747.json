@@ -255,9 +255,9 @@
   },
   {
    "col": "0781A",
-   "find": "nemin ",
+   "find": "nemin em ",
    "replace": "neminem ",
-   "why": "P45. Non-word; our p396 prints 'neminem'."
+   "why": "P45 (corrected by P62). The TEI splits the word, \"nemin em\"; all three copies print \"neminem\" (our p396; 208)."
   },
   {
    "col": "0863C",
