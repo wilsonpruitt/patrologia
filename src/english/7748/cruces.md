@@ -175,6 +175,27 @@ trite / paranete / nete diezeugmenon, trite / paranete / nete hyperboleon*, with
 | *semum* | *semum*, italic | 1181C | the word he explains |
 | *bisdiapason* | bisdiapason, one word | 1175D | *bis diapason* where our Latin has two |
 
+### Added by stint 4 (0005–0007)
+| Latin | English | first | note |
+|---|---|---|---|
+| *superior, inferior, infimus; super* (of strings and tetrachords) | **higher, lower, lowest; above** | 1185A–1187C | PLACE in the row of strings, never the sound, which is only *gravis / acutus*. The hypate is highest in place and gravest. *superior* of what was said before is "above-said". S75 |
+| *hypatas, netas, synemmenas, diezeugmenas, hyperboleas* | the hypatai, netai, synemmenai, diezeugmenai, hyperboleai | 1187A, 1192B | §0's rule carried through |
+| *enneachordum … instructio* | array | 1185B | beside *ordo* "order", *dispositio* "arrangement" |
+| *coapto (nervum)* | fit | 1184C, 1185C | *adjungo* "join on"; *magis coaptatum* "more fitted together" |
+| *medietas (termini, toni)* | mean | 1191A, D | S87 |
+| *lingo* | lick | 1184A | |
+| *(cantilenae) secundum diatonum* | according to the diatonum of song | 1188C | |
+| *exemplar; exemplum* | exemplar; example | 1192C | D2 |
+| *concitatus; excitatus* | hurried; stirred up | 1192D | kept from *incitatus* "roused" |
+| *permisceo; misceo* | commingle; mingle | 1193A, 1194A | |
+| *commensuratus; commensurabilis; commensuratio* | commensurate; commensurable; commensuration | 1193B, 1194B | |
+| *artificium; artifex* | craft; craftsman | 1195B | *artifex* as in D2; *ars* "art" |
+| *opus; opera, -ae* | work; **labour** | 1195B; 1196A–B | *in aedificiorum bellorumque opera*, *totam operam* |
+| *famulor, serviens; servitium; imperium; domina* | attend (as a servant), servant; servitude; command; mistress | 1195B–1196B | |
+| *carmen (poetarum)* | poem | 1196B | *cantilena* is "song", *carmen tubarum* "strain" |
+| *expers* | having no share in, without share in | 1195C, 1196B | D2 |
+| *elucubratus* | practised by lamplight | 1195D | S101 |
+
 ## §1. CONVENTIONS
 
 1. **Base: the 208 printing** (`raw/scans/pl063-w2/patrologiaecurs208unkngoog.pdf`; the 204 copy is the same printing), as in D2. Evidence that our TEI transcribes it: it repeats that printing's words against `pl063.pdf`
@@ -300,6 +321,9 @@ trite / paranete / nete diezeugmenon, trite / paranete / nete hyperboleon*, with
 - P120. 1298B: 208 has lost a letter ("divi orum"); pl063 "divisorum" (208 p. 652, pl063.pdf p. 654)
 - P121. 1299A: head: 208 has lost a letter ("Qu madmodum"); pl063 "Quemadmodum" (208 p. 653, pl063.pdf p. 655)
 - The other 32 (P53–P80, P89, P91–P94, less P61) put the signs s01–s28 and s30–s33 in the place of our blanks and bare T's.
+
+**Pending, not applied (stint 4):**
+- P122. 1190B: digitization: our TEI lacks the comma after *nete hyperboleon* (*paranete hyperboleon, nete hyperboleon, et quae est paranete*), which stands in both printings (208 p. 598, pl063.pdf p. 600). The English has it.
 
 **Paragraph splits (Split 1–51; stint 1b goes on from Split 52), each between the words that introduce the figure and the words after it:** 1 1182C f11 · 2 1183C f12 · 3 1184B f13 · 4 1184C f14 · 5 1186B f16 · 6 1186C f17 · 7 1187A f18 · 8 1191B f24 (with the mark 1191C) · 9 1197C f26 (with the mark 1197D) · 10 1198A f27 · 11 1198B f28 (with the mark 1198C) · 12 1199A f29 · 13 1199B f30 · 14 1199C f31 · 15 1200B f32 · 16 1200C f33 · 17 1200D f34 · 18 1201B f35 · 19 1201C f36 · 20 1202A f37 · 21 1202C f38 · 22 1202D f39 · 23 1203A f40 · 24 1203A f41 · 25 1203D f42 · 26 1204A f43 · 27 1206A f44 · 28 1207A f45 · 29 1207A f46 · 30 1207B f47 · 31 1207C f48 · 32 1207C f49 · 33 1207D f50 · 34 1208B f51 · 35 1208C f52 · 36 1208C f53 · 37 1208D f54 · 38 1209C f55 · 39 1212A f57 · 40 1212D f58 · 41 1217B f61 · 42 1218C f63 · 43 1219A f64 · 44 1219C f65 · 45 1220A f66 · 46 1220D f67 · 47 1221B f68 · 48 1221C f69 · 49 1222A f70 · 50 1222A f71 · 51 1222D f72.
 **Stint 1b (Split 52–81):** 52 1225A f74 · 53 1227D f78 · 54 1228C f80 · 55 1233B f85 · 56 1233C f86 · 57 1234A f88 · 58 1234B f89 · 59 1234C f90 · 60 1235A f91 · 61 1235A f92 · 62 1236B f94 · 63 1237B f95 · 64 1238B f96 · 65 1239B f97 · 66 1240D f99 · 67 1244B f103 · 68 1245A f104 · 69 1246A f105 · 70 1246D f106 · 71 1247B f107 · 72 1248A f108 · 73 1248C f109 · 74 1249A f110 · 75 1249B f111 · 76 1249D f112 · 77 1250B f113 · 78 1254D f116 · 79 1257C f120 · 80 1261B f125 · 81 1283B f138. The other figures of 1223–1300 fall at the end of a paragraph of the TEI.
@@ -759,3 +783,83 @@ the figures only. No table and no `.en.html` in the range. Abbreviations: *Diate
 Counted sentence by sentence, Latin against English, in both chunks. The differences: 0003 ⟦p4⟧⟦s6⟧ and ⟦p2⟧⟦s22⟧ are one for one ("unwilling" for *nolunt*, "by no means" for *minime*); 0003 ⟦p6⟧⟦s1⟧ has "from without" for *extrinsecus*, no negation. No negation dropped, none added.
 
 **For stint 4.** On p. 595, from CAPUT XIX (1183A) on, with notes *abcd*, is owed as running text.
+
+## Stint 4 (chunks 0005–0007, I.19–II.2, 1183A–1196D)
+
+Pages 595 (from CAPUT XIX) to 601 (to the end of II.2) collated on the 208 copy word by word and number by number, and read through in pl063 (pp. 597–603). **One pending patch, P122** (a comma, 1190B); next P123. The 39 notes (*abcd* of p. 595, *ab* of p. 596, *ab* of p. 597, *abcde* of p. 598, *abcd* of p. 599, *a–o* of p. 600, *a–f* and *a* of p. 601)
+and their keys are all in place. **Five `[cj:]`,** each in both printings: 1183B *credulitatis* (S73), 1188D *diatonum* (S83), 1192D *sui* (S91), 1193D *generis* (S94), 1195A *proportiones* (S98). Four of the five are mended by Glareanus's margin.
+
+**Printing variants (pl063 only; the base stands).** 1183D *Quinta vero chordam*, *Athylis filius*, *Hyágis*, *Inque bis* · 1185A *panarete* · 1189D *singula tetrachordo* · 1190D *imcompositus* · **1191A *diatono incomposito*** (wrong: *ditono*) · 1191D *duorum tetrachordum* · 1192C *inalieno* · 1194B *miseeatur* · **1195B CAPUT XXXXIV** · 1195B *quot sciat* · 1196B *intellilectu* ·
+1195D *cunctas digessit*, *perdocenda, sunt*. **f23: in the enharmonic column the rows of the trite and the paranete diezeugmenon change places** (wrong), *diezengmen.* f14 *Orthocordum* (so, not *Ortnocordum*: §3's query is settled). f17 and f19: *Lychanos hypaton*, *Lichanos* where 208 has the other. f18 *Nete diezungmenon*. f25 *Hyptea*. Column letters: a C for the B at 1186B and 1190B; some letters a line or more
+off 208's. Stops: 1191B *tetrachordo.*, 1192D *proslambanomenos. Mercurius*, 1193C *metitur; id*, *minime, id*, *simplum Triplum*, 1195A *commendamus. ut*, 1196A *sunt. non quorum*, 1196C *judicandi,*. The base has wrong for right only what 1a patched (P9, P12, P14).
+
+**The numbers, all worked.**
+- *I.19.* Two tones and a semitone, with three tones and a semitone: five tones and two semitones. Right. Each lesser semitone is less than half a tone, so the two are less than a tone and more than a half: both statements of ⟦s4⟧, ⟦s6⟧ hold.
+- *f12.* 12 to 6 double; 12 to 9 and 8 to 6 sesquitertian; 12 to 8 and 9 to 6 sesquialter; 9 to 8 the tone. As the text says of the four strings.
+- *I.20.* 4 + 1 + 1 + 1 = 7; 8 (Lichaon), 9 (Prophrastus), 10 (Hestiaeus), 11 (Timotheus), 14 (+ hyperboleon), 15 (+ proslambanomenos). Eighth, fourth, fifth, fifth, fourth in ⟦p17⟧: right on f19, counted inclusively.
+- *I.21.* Semitone, tone, tone; semitone, semitone, three semitones; *diesis*, *diesis*, ditone: each is two tones and a semitone. Right.
+- *I.22.* f23 has 18 strings in each kind; 13 are the same in all three, 5 change (4th, 7th, 10th, 14th, 17th): 13 + 3 × 5 = **28**, the text's *octo et viginti*. Right.
+- *I.29.* 2 and 4, 4 and 6, 6 and 8: the difference 2 measures both. 9 and 8: the difference 1. 5 and 3: 2 < 3 < 4, and 4 < 5 < 6: neither. **2 and 6: the difference is 4, which measures neither** (S93).
+
+**The figures f12–f25,** each trace beside both plates: placed at their words, captions right, names and numbers in the order of the text. f23 agrees row for row with 208; `f23.en.html` is right as it stands (names unchanged; heads "Diatonic. Chromatic. Enharmonic."). Reported, no fault of ours: the trace of f18 shows pl063's *diezungmenon* and that of f17 its *Lychanos hypaton*, where the captions rightly
+have 208's spelling. f12, f13, f16, f19: S76, S77, S80, S82.
+
+### Chunk 0005
+- **S72 · ⟦p1⟧⟦s2⟧, ⟦s4⟧, ⟦s6⟧** *diapente … simul juncta efficiunt*: the two consonances are the plural subject. *Sed medietatem quidem superat, ab integritate relinquitur*: "[and]" supplied. *integrum tonum … integrum semitonium*: "whole", §0.
+- **S73 · ⟦p1⟧⟦s8⟧ `[cj:]` *sub mediocri intelligentia credulitatis adhibenda est*** (both): *adhibenda est* has no subject. *credulitas*: **so Glareanus's margin** (note *a*). The reader is to believe for now, and to have *firma fides* when each thing is proved: the same bargain as I.33. Notes *b* *Proprie*, *c* *Sint*: no change of sense.
+- **S74 · ⟦p3⟧⟦s2⟧–⟦s4⟧** *resonarent. Medii vero … tonum. Nihil vero in eis esset*: stops inside the sentence, both; one sentence in English, all after *ut*. Of the verb only the first clause has one. *quadrichordi* "quadrichord" (§0).
+- **S75 · THE TWO DIRECTIONS OF THE STRINGS.** The row is told from the top: the hypate is first, *superior*, and gravest; the nete is last, *inferior* (⟦p5⟧⟦s13⟧), and most acute. So *super hypaten*, *ad graviorem partem* (⟦p9⟧⟦s10⟧–⟦s11⟧) are one direction, above in place and graver. **But ⟦p15⟧ *super neten diezeugmenon* and *netas superius collocatas*, and 1190B *Super has nete*, use *super* the other way:**
+  the hyperboleon tetrachord is lower in the row (12–14 on f18) and beyond the netai in acuteness. "Above" both times, as the Latin; *supervadebat acumine* tells the reader which is meant. The English "higher" never means "more acute".
+- **S76 · f12 and ⟦p3⟧; f13.** f12 fits the text: four strings, the outermost a diapason apart. It names them trite diezeugmenon, lichanos meson, parhypate meson, parhypate hypaton, with letters *c, G, F, C*, and puts the most acute at the top, against every other figure of the chapter. f13 gives Mercury the first four of the seven strings (hypate to mese), which are a diatessaron apart, not a diapason: figure
+  and text do not agree. Both printings. As printed.
+- **S77 · ⟦p5⟧⟦s1⟧–⟦s3⟧ and f13: who added what.** Chorebus the fifth, Hyagnis the sixth, Terpander the seventh: f13 sets the names beside 5, 6 and 7, with *Atis* for *Athys*. *Athys filius*: the form is nominative; taken as "son of Athys", as the figure has it. *qui fuit Lydorum rex* can be father or son. f13 calls the seven strings *Tetrachordum synemmenon junctum*, where *Heptachordum* is wanted. As printed.
+- **S78 · ⟦p5⟧⟦s4⟧–⟦s6⟧** *Hypaton*, accusative of the title of Jove and of the consul: "Hypatos", the nominative by §0's rule. *eaque Saturno est attributa*: *ea* is the hypate, as at 1192C. ⟦s9⟧ *Graecus … lichanon*: again the nominative. ⟦s10⟧ *in canendo* "in playing". ⟦s14⟧ *Inter quam neten*.
+- **S79 · ⟦p7⟧⟦s2⟧** *vocata est solum, quae post mediam collocabatur*: "was called paramese only": the string beside the mese keeps one of its two names. Note *d* *Sola*, "it alone was called", is as good. **⟦p9⟧⟦s1⟧–⟦s2⟧** *octochordi. Heptachordum*: a stop inside the sentence, both; so ⟦s2⟧–⟦s3⟧, ⟦s4⟧–⟦s5⟧, ⟦p11⟧⟦s14⟧–⟦s15⟧. **⟦s7⟧** *inchoat … et finitum ad neten*: "[another]", "[is]" supplied; note *a* *Finitur*
+  gives the verb. *Diezeuxis* here, *Diazeuxis* in note *b* and f16.
+- **S80 · ⟦p9⟧⟦s8⟧–⟦s9⟧ POLARITY** *tantum … nomen*: the mese keeps the name only, not the place; *Non enim est media … una media non potest inveniri*: two negations, both carried. **⟦s10⟧** *Prophrastus autem periotes* (both): Theophrastus of Pieria is meant; both words kept as printed, *periotes* small. **f14** *Ortochordum* as printed (ruled): "Ortochord". **f16** *En Decachordum*, in two words, is *Hendecachordum*: "En Decachord".
+  *Tetra, Tetraneta, Tetrameson, Tetrasyne* are the draughtsman's short forms (*tetrachordum, t. netarum, t. meson, t. synemmenon*) and stay.
+- **S81 · ⟦p11⟧⟦s2⟧, ⟦s5⟧ ⚠ *parhypaten*, *parhypate* (both, twice).** The two new strings were added *super hypaten atque parhypaten*, and the third of the eleven was *in enneachordo parhypate*. By the text itself (1185B: *hyperhypate … Nunc autem lichanos hypaton dicitur*) and by f15 it was the **hyperhypate**: the parhypate was the third string of the nine and is the fifth of the eleven (⟦s7⟧). *hyperhypaten*, *hyperhypate* are wanted. **RULED (orchestrator, 2026-12-23): `[cj:]` FIRED at both**, as for a number the text itself disproves.
+  A real name in a sentence that construes, and Glareanus has no note: crux only. **A ruling is asked:** the text disproves it as it would a number. ⟦s2⟧ *hypate quidem hypaton vocatae sunt*: a singular name with a plural verb. *quasi maximae magnarum*.
+- **⟦p11⟧⟦s17⟧–⟦s19⟧** *quod est hypate, parhypate. Lichanos, mese*: a stop inside the list, both; one sentence. *paramese, trite, paranete* wants *nete* (both): not supplied. *netarum* stays, by §0. "[the tetrachord]" supplied. **⟦p13⟧⟦s2⟧** *mese trite* without a comma, both; f17 calls 7 *Mese synemmen*.
+- **⟦p15⟧** *quae quoniam supervadebat*: *quae* has the gender of the nete, but the thing is the new tetrachord: "this". *distantiae … locum*.
+- **S82 · ⟦p17⟧ and f19.** ⟦s2⟧ *ad meson resonat* (both): *mesen*, the string, is meant (*meson* is "of the middle ones"); so again 1192C *Sol meson obtinuit*. Taken as another spelling of the accusative: "the mese". The clause *ad quartam scilicet quae lichanos hypaton* is cut wrong by its comma (both). ⚠ **f19 against the text.** Its great arcs are right: diapason and diapason; diatessaron and diapente, diapente and diatessaron, at the
+  strings ⟦s2⟧–⟦s4⟧ name; each diapason has five tones and two semitones. **Inside the arcs the order is wrong:** it runs tone, tone, semitone · tone, tone, semitone, tone · tone, tone, semitone, tone · tone, semitone, tone. By the text (I.21, f20: semitone, tone, tone in every tetrachord; a tone below the hypate hypaton; a tone from mese to paramese) it should run **tone, semitone, tone · tone, semitone, tone, tone · tone, semitone, tone, tone
+  · semitone, tone, tone.** The letters are right for that second order. Both printings. As printed.
+
+### Chunk 0006
+- **S83 · ⟦p2⟧⟦s11⟧ `[cj:]` *per diesin et diesin et diatonum*** (both): *diatonum* is the name of a kind, not an interval. Two *dieses* are a semitone, and the diatessaron (⟦s9⟧) is two tones and a semitone: what is left is a ditone. *ditonum*: **so Glareanus's margin** (note *b*), f22 (*Ditonus*) and 1191A (*ditono*). It construes, so the marker rests on the text's own sum.
+- **S84 · ⟦p2⟧⟦s1⟧** *De generibus melorum*: *melos*, §0, singular in English. **⟦s3⟧** *descendens*; note *a* *Discedens*, "departing from that natural stretching", is the better sense. "Going down" might be taken of the sound: it is of the kind, which softens. **⟦s8⟧** *quod dicitur color*: the Latin for the Greek. *sed non pleni*: the semitone. **⟦s11⟧** *diesis* is here the half of a semitone; ⚠ §0: not so at 1218B. f22 *Enarmonium*, without h, as printed.
+- **S85 · ⟦p6⟧ The names.** Each kept as printed; *diatonos chromaticae* (⟦s4⟧, both) wants *hypaton*. *atque hic* (⟦s6⟧): "here"; note *b* *Hinc* "then". ⟦s13⟧–⟦s20⟧ ***lichanos synemmenon, lichanos diezeugmenon***: f23 and ⟦s21⟧ call these *paranete*, and he says so himself. ⟦s7⟧–⟦s9⟧, ⟦s13⟧–⟦s15⟧: verbless, as the Latin.
+- **⟦s12⟧** *synemmenon est quod post mesen ponitur, id est trite synemmenon*: the tetrachord is named by its first string. **⟦s17⟧** one negation. **⟦s24⟧** *pernotabis*: *thou*.
+- **S86 · ⟦p8⟧⟦s2⟧–⟦s3⟧ POLARITY** *nec aliquod ei aliud intervallum adjungitur. Sed*: one negation; the stop is inside the sentence. **⟦s5⟧** *potest autem appellari trihemitonium … semitonium ac tonus; sed non est incompositum*: in the diatonum the same width is two intervals. *et in enharmonio genere idem est*: that the diatonum and the enharmonium are alike in this, or (with what follows) that the enharmonium has its incomposite interval as chroma has. The
+  second is the sense; the points of both printings give the first. As printed. ⟦s6⟧ note *a* *Diatono* is wrong and the base right: the reverse of 1188D.
+- **S87 · ⟦p9⟧⟦s2⟧, ⟦p12⟧ *medietas*.** *unius termini medietas*: one string standing between. *toni medietate separantur*: by a tone standing between, **not** "by half a tone" (⟦p14⟧ *pleno differunt tono*). D2's "mean" for both. *in hoc tetrachordo*: the figure has two. **⟦p9⟧⟦s1⟧–⟦s2⟧** *est. Quam*: one sentence.
+- **S88 · ⟦p11⟧** *Hoc igitur est unum tetrachordum*; notes *b, c* *Hic ergo … Tetrachordorum* ("here, then, of the tetrachords one is"): no change of sense. ⟦s4⟧ *posterioris*: "later" in the row. *acutissima / gravissima*: hypate meson is the last, and most acute, of the higher tetrachord.
+- **S89 · ⟦p15⟧⟦s1⟧** *earum nomina* though the head has *nervos*. **⟦s2⟧** *in alieno opere non erit immorandum*: one negation.
+- **S90 · ⟦p16⟧⟦s2⟧, ⟦s7⟧ THE TWO ORDERS.** First: Saturn hypate meson, Jupiter parhypate meson, Mars lichanos meson, Sun mese, Venus trite synemmenon, Mercury paranete synemmenon, Moon nete: the farthest is gravest (so 1184A). Cicero's: Moon proslambanomenos, Mercury hypate hypaton, Venus parhypate hypaton, Sun lichanos hypaton, Mars hypate meson, Jupiter parhypate meson, Saturn lichanos meson, Heaven mese: the nearest is gravest. Contrary,
+  as he says; seven strings and eight, the second a diapason. No planet is misplaced in either. *Sol meson*: S82. *disjunctionisque* (both): *distinctionis* would be easier.
+- **⟦s4⟧–⟦s6⟧ CICERO.** *De re publica* VI (the Dream of Scipio). Both printings put in italic only *Et natura fert … sonent*; the next words, to *semper haeret*, are Cicero's as well, in roman. Kept so. *VI lib.* "book VI". *conversio … concitatior acuto, et excitato*: the comma after *acuto* is misplaced. **⟦s6⟧** *silentium ponit*: the earth, unmoving, does not sound.
+- **S91 · ⟦s7⟧ `[cj:]` *Post hanc sui proximus a silentio est, dat Lunae*** (both): *sui* depends on nothing, and *est* stands without a link to *dat*. *qui*: **so Glareanus's margin** (note *d*): "after this, to that which is nearest from the silence, he gives". The masculine looks to *cursus* (*lunaris atque infimus*).
+- **⟦s8⟧** three classes: immovable, wholly movable, immovable and movable; IV.12–13 answers it. **⟦p17⟧⟦s3⟧** *pulsi, sibi quisque … nec permiscent*: from singular to plural.
+
+### Chunk 0007
+- **S92 · WHOSE VIEW.** I.28 and I.29: Boethius's own. **I.30, all of it, Plato's** (*inquit*, *ut ait Plato*; the *Timaeus*): the acute sound comes first, slows on turning back, and meets the grave when it has become like it; the consonance is of likes. **I.31, all of it, Nicomachus's** (*non arbitratur, putat, inquit*): not of likes but of unlikes; one string gives many strokes. ⟦p3⟧⟦s7⟧ is his conclusion, or Boethius's from it: *quas supra retulimus*
+  is Boethius's voice. I.32: the order of rank is Nicomachus's, the ground (⟦s2⟧–⟦s4⟧) Boethius's; Ptolemy differs.
+- **S93 · ⟦p1⟧⟦s1⟧** *duplum, quod est, illa pars metitur* (both): the commas are wrong; read *duplum quod est, illa pars metitur*. **2 and 6:** the rule is that the *difference* measures both; here it is 4, and does not. The number two does measure both, so the clause is true and the rule false for the triple. *inter novem atque octo* belongs with the superparticulars that follow. *eadem unitas*: difference and unity are the same.
+- **S94 · ⟦p1⟧⟦s7⟧** *primum*: taken as "first"; with *genus* it would call the superpartient the first kind, which it is not. *amplius quod*; note *c* *Amplius dicam* "I shall say further". **⟦s10⟧–⟦s11⟧** *Sesquialterum, bis medietas … ter pars tertia* (both): the *lesser* term is twice the half, thrice the third (2 is twice 1, 3 is thrice 1); the greater is three halves, four thirds. Not explained by him. **`[cj:]` *in caeteris inaequalitatum generis
+  invenitur*** (both; granted in RUN.md): a genitive between *caeteris* and *invenitur* with nothing to govern it. *generibus*, as in ⟦s3⟧.
+- **S95 · ⟦p2⟧⟦s3⟧–⟦s4⟧** *ostensaque extrema ejusdem corporis parte*: note *f* *Offensaque*, "the outermost part being struck against", is plainly the sense (it strikes and rebounds). The base is a real word and construes: crux only. *quasi pulsus*: participle, "as if struck"; it can be the noun, "as it were a pulse". *nec ita celeri*: *motu* understood; "[motion]", "[when]" supplied. *ejusdem corporis*: the body of the ear. ⟦s5⟧ note *g*: *ut ait Plato* is
+  wanting in Glareanus's other text.
+- **S96 · ⟦p3⟧⟦s2⟧ POLARITY** *Neque enim similium esse consonantiam*: hangs on *arbitratur*, which is itself denied in ⟦s1⟧: "[he judges]" supplied, the negation set with the infinitive. *in unum eamdemque*: two genders (both). *nullam facere*, *non efficit*: carried. ⟦s2⟧–⟦s3⟧ one sentence. **⟦s6⟧** note *k* *comprehendat distantia*: "that sound comprehends sound at a distance". **⟦s7⟧** *non est dubium quin*: one negation.
+- **S97 · ⟦p4⟧⟦s4⟧–⟦s5⟧** double, half, triple, third: diapason, diapente (the sesquialter: *medium* "the half"), diapente and diapason, diatessaron. *Quae ideo*: *quae* hangs loose. "[holds]", "[judge]" supplied.
+- **S98 · ⟦p6⟧⟦s2⟧** *quod erat Pythagoricis in morem, ut … audebat*: *ut* with an indicative. *quandiu … reperiret*: "until", not "as long as", which would reverse it; note *n* *Quoad*. *in quadrupla **propositione*** (both): *proportione* is meant; a real word, "proposition", crux only. ***nullam ejusdem generis proportiones* `[cj:]`** (both): a singular with a plural. *proportionem*: **so Glareanus's margin** (note *b*). Note *a*: "but afterwards the reason too will be
+  explained more diligently". *contineri. Diapason vero … expleri*: a stop inside the sentence, both.
+- **S99 · ⟦p7⟧ THE MUSICIAN. POLARITY.** Reason commands, the hand serves; reason does not need the act (⟦s6⟧), the works are nothing without reason (⟦s7⟧). ⟦s4⟧ *quam in opere efficiendi atque actu tantum, scilicet quantum*: *tantum* taken with *quantum* ("by so much"), the comma misplaced; "in act only" is possible. ⟦s5⟧ *Quod* the body, *illa* the mind or reason; *et expers … opus* "the work too". ⟦s1⟧ *habeat rationem honorabiliorem*. ⟦s9⟧ *citharoedus*
+  "singer to the cithara": the two words are one stem in Latin.
+- **S100 · ⟦s11⟧–⟦s14⟧** *in contraria … nuncupatione*: players are named from what they serve with; buildings and triumphs from the man who ordered them. *instituta sunt … perfecta*: neuter for both. *organo caeterisque musicae instrumentis*: "organ", since it is one instrument among others. ⟦s13⟧–⟦s16⟧ three kinds: players, poets, judges; only the third is the musician. *non potius speculatione … quam*: "not so much … as". *musicam agentium* "who practise".
+- **S101 · ⟦p9⟧** *Superius volumen*: "former". *elucubratior animus*: *elucubro* is to work at a thing by lamplight; of a mind only here. Note *a* *Demonstranda*. **⟦p10⟧** the opening of the *Arithmetic* again (1079D): D2's words, "stretching", "habitudes", "altered", "kinship".
+
+### Negations
+Counted sentence by sentence, Latin against English, in the three chunks (55 in the Latin, *non, nec, neque, nihil, nullus, nisi, haud, minime, neutrum, expers*): one for one, none dropped, none added. *neque … ullo modo* "not in any way"; *non potius … quam* "not so much … as".
+
+**For stint 5.** p. 601, from CAPUT III of Book II (1196D) on, is owed as running text; it has no notes.

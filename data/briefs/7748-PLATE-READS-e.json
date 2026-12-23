@@ -1,0 +1,88 @@
+{
+ "_note": "Stint-scoped plate-read record, D3 stint 4 for 7748, 2026-12-23. MERGE INTO data/plate-reads.json under works.7748, after 7748-PLATE-READS-d.json. Running text collated word by word and number by number with the base.",
+ "7748": {
+  "series": "pl",
+  "volume": 63,
+  "scan": "raw/scans/pl063-w2/patrologiaecurs208unkngoog.pdf; PDF page = (column + 7)/2",
+  "second_witness": "raw/scans/pl063/pl063.pdf: (column + 11)/2",
+  "reads": [
+   {
+    "page": "p595",
+    "from": "1183A",
+    "to": "1184D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1183 / 1184",
+    "second_witness_page": "p597",
+    "found": "running text collated with the 208 copy and read through in pl063; TEI = base, no patch; from CAPUT XIX; notes abcd and keys read again; f12-f14 checked; credulitatis in both; pl063: Quinta, Athylis, Hyágis, Orthocordum (f14, 600 dpi)"
+   },
+   {
+    "page": "p596",
+    "from": "1185A",
+    "to": "1186D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1185 / 1186",
+    "second_witness_page": "p598",
+    "found": "running text collated with the 208 copy and read through in pl063; TEI = base, no patch; notes ab and keys read again; f15-f17 checked; parhypaten, parhypate (for hyper-) in both; pl063: panarete, letter C for B at 1186B"
+   },
+   {
+    "page": "p597",
+    "from": "1187A",
+    "to": "1188D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1187 / 1188",
+    "second_witness_page": "p599",
+    "found": "running text collated with the 208 copy and read through in pl063; TEI = base, no patch; notes ab and keys read again; f18, f19 checked, f19 order of intervals wrong in both; meson for mesen, diatonum in both"
+   },
+   {
+    "page": "p598",
+    "from": "1189A",
+    "to": "1190D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1189 / 1190",
+    "second_witness_page": "p600",
+    "found": "running text collated with the 208 copy and read through in pl063; P122 pending (comma, 1190B); notes abcde and keys read again; f20-f23 checked, all 54 names; pl063: two rows of f23 transposed in the third column, tetrachordo, imcompositus"
+   },
+   {
+    "page": "p599",
+    "from": "1191A",
+    "to": "1192D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1191 / 1192",
+    "second_witness_page": "p601",
+    "found": "running text collated with the 208 copy and read through in pl063; TEI = base with its patches, no new patch; notes abcd and keys read again; f24, f25 checked; sui in both; pl063: diatono, tetrachordum, inalieno, key b for d"
+   },
+   {
+    "page": "p600",
+    "from": "1193A",
+    "to": "1194D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1193 / 1194",
+    "second_witness_page": "p602",
+    "found": "running text collated with the 208 copy and read through in pl063; TEI = base, no patch; notes a-o and keys read again; every number worked; generis, celeri in both; pl063: miseeatur"
+   },
+   {
+    "page": "p601",
+    "from": "1195A",
+    "to": "1196D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1195 / 1196",
+    "second_witness_page": "p603",
+    "found": "running text collated with the 208 copy and read through in pl063; TEI = base, no patch; to the end of II.2; notes a-f and a and keys read again; propositione, proportiones in both; pl063: CAPUT XXXXIV, quot, intellilectu, cunctas; from CAPUT III of Book II on, owed to stint 5"
+   }
+  ]
+ }
+}
