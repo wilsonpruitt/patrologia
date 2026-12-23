@@ -1,0 +1,99 @@
+{
+ "_note": "Stint-scoped plate-read record, D3 stint 7 for 7748, 2026-12-23. MERGE INTO data/plate-reads.json under works.7748, after 7748-PLATE-READS-g.json. Running text collated word by word and number by number with the base.",
+ "7748": {
+  "series": "pl",
+  "volume": 63,
+  "scan": "raw/scans/pl063-w2/patrologiaecurs208unkngoog.pdf; PDF page = (column + 7)/2",
+  "second_witness": "raw/scans/pl063/pl063.pdf: (column + 11)/2",
+  "reads": [
+   {
+    "page": "p612",
+    "from": "1218B",
+    "to": "1218D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1217 / 1218",
+    "second_witness_page": "p614",
+    "found": "running text collated with the 208 copy and read through in pl063; TEI = base; from CAPUT XXVII on; notes g, h and keys read; f63 checked; pl063: semitanio, Ad hoc, hi lost"
+   },
+   {
+    "page": "p613",
+    "from": "1219A",
+    "to": "1220D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1219 / 1220",
+    "second_witness_page": "p615",
+    "found": "running text collated with the 208 copy and read through in pl063; TEI = base with its patches; notes a-f and keys read; f64-f67 checked, every product worked; pl063: 253, 59040, 95536, 56049, f65 59849"
+   },
+   {
+    "page": "p614",
+    "from": "1221A",
+    "to": "1222D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1221 / 1222",
+    "second_witness_page": "p616",
+    "found": "running text collated with the 208 copy and read through in pl063; TEI = base with its patches; notes a-c and keys read; f68-f72 checked; secupla and 5242888 in both; pl063: 253, 541441, f71 59039, note a Retinet"
+   },
+   {
+    "page": "p615",
+    "from": "1223",
+    "to": "1224D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1223 / 1224",
+    "second_witness_page": "p617",
+    "found": "running text collated with the 208 copy and read through in pl063; TEI = base with its patches; notes a-f read, e keyed d in both printings (the key at naturaliter); f73 checked; insuperparticulari and eum tonum in both; pl063: diapentes, mulplico, inier"
+   },
+   {
+    "page": "p616",
+    "from": "1225A",
+    "to": "1226D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1225 / 1226",
+    "second_witness_page": "p618",
+    "found": "running text collated with the 208 copy and read through in pl063; TEI = base; notes a-d and keys read; f74-f77 checked, 8 1/16 in both; pl063: sesquiseptimamdeciam, e cujus"
+   },
+   {
+    "page": "p617",
+    "from": "1227A",
+    "to": "1228D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1227 / 1228",
+    "second_witness_page": "p619",
+    "found": "running text collated with the 208 copy and read through in pl063; TEI = base; note a and key read; f78-f80 checked; besse and C atque B in both; pl063: 242, octam decimam, tounm, toni"
+   },
+   {
+    "page": "p618",
+    "from": "1229A",
+    "to": "1230D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1229 / 1230",
+    "second_witness_page": "p620",
+    "found": "running text collated with the 208 copy and read through in pl063; TEI = base but for the accent of the head of III.4 (P123, 600 dpi); notes a, b and keys read; f81, f82 checked, every half and sum worked; pl063: riens, et lost, f81 2621444"
+   },
+   {
+    "page": "p619",
+    "from": "1231A",
+    "to": "1232D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1231 / 1232",
+    "second_witness_page": "p621",
+    "found": "running text collated with the 208 copy and read through in pl063; TEI = base with its patches; notes a-e and keys read; f83, f84 checked; semitonum and dimidium tonum in both; pl063: Herum, diachismata, schismatae"
+   }
+  ]
+ }
+}
