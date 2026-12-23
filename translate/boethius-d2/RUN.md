@@ -8,6 +8,16 @@ Wilson 2026-12-23: "Yes and opus go" (≈4M; *18 [read 81]* for misprinted numbe
 ## Stints
 | stint | chunks | words | markers | notes |
 |---|---|---|---|---|
+| 1 | setup + 0000 (1079A–1080C) | 564 | cj 1080B *in errato*→*inerrato* (reverses the sense; two words in both printings) | All 45 pages, both printings: 124 rows (74 tables, 50 diagrams), all traced and viewed, 0 skipped; 1,043 table numbers checked, 5 marked misprints (1112C, 1116A ×2, 1116D ×2) + 2 in diagrams (1126D, 1091B rosette), each wrong in both printings; 129 TEI patches (33 lost letters, 4 column marks, 92 paragraph splits so each table stands at its words); foot notes a checked zero; 32 chunks stamped; 8 tiny words of the rosette unreadable; ≈691K. Orchestrator re-ran the checks and saw f03, f43, f62, f110 and the 1116A table |
+
+Stint table: 2 = 0001–0003 · 3 = 0004–0007 · 4 = 0008–0010 · 5 = 0011–0014 · 6 = 0015–0016 · 7 = 0017–0019 · 8 = 0020–0022 · 9 = 0023–0025 · 10 = 0026–0028 · 11 = 0029–0031.
 
 ## Orchestrator rulings
 - 2026-12-23 Misprinted numbers: RULED, see the brief.
+- 2026-12-23 *thou* for every second person singular, the generic learner included: Pattern 17, as 7770 and 7747. 7745/7764's "you" is older and is not a precedent here.
+- 2026-12-23 *parte altera longior* "longer on one side" STANDS; the *alter* play (1135B) goes in a crux and, at that one place, a short `[ed:]`-free wording that keeps "other" for *alterum/alteritas*.
+- 2026-12-23 CONFIRMED: oddly even; leader / companion; fore-longer; of the same / of the other nature; in act and in work; epogdous; curtailed pyramid; *potestas* power, *potentia* potency (the tier's logic ruling; D1's levelling was for the *Consolatio* only).
+- 2026-12-23 1080B *facilis venire locus*: it construes, crux only.
+- 2026-12-23 f106 (1157A), f118 (1164A): crux only, no mark (no single number provably wrong).
+- 2026-12-23 A number in running prose wrong in BOTH printings and disproved by the text's own sum gets `[cj:]` (1124C *quinarium*→*ternarium*, 1161A *5, 9, 4, 5*→*5, 9, 45*: the stint that reaches each confirms at both plates).
+- ⛔ `pl063.pdf` is (col+7)/2 to p. 582, (col+11)/2 from p. 585 (1159 on); p. 583 repeats 1155/1156, p. 584 is damaged.

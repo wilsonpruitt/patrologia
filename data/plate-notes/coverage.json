@@ -1867,6 +1867,18 @@
    "result": "Checked zero: no foot-of-page apparatus of any layer (numbered, asterisk or letter) on any of the ten pages of either printing, and no raised key in the text. The work begins under its title on p451 (891B/892B) and ends at 910C on p460 above the double rule that opens the Topicorum Aristotelis libri octo. data/plate-notes/7782.tsv is header-only by design (injector dry-run: 0 notes, 0 injected, 0 skipped). Also: no paragraph break anywhere in the work on either printing (one run-on paragraph, one chunk)."
   },
   {
+   "idno": "7746",
+   "series": "pl",
+   "volume": 63,
+   "tier": 3,
+   "coverage": "full",
+   "notes_recovered": 0,
+   "notes_placed": 0,
+   "columns": "1079A-1168A (whole work, with the last diagram)",
+   "method": "Every page of the work opened in both printings by D2 stint 1, 2026-12-23, corners read on all of them and on the third copy: raw/scans/pl063/pl063.pdf pp. 543-582 ((column + 7)/2) and 585-589 ((column + 11)/2; p. 583 is a second scan of 1155/1156, p. 584 a damaged composite); raw/scans/pl063-w2/patrologiaecurs208unkngoog.pdf pp. 543-587 ((column + 7)/2). Whole pages viewed, and the foot strips of all pages of both printings side by side.",
+   "result": "A CHECKED ZERO, not a sample: no foot-of-page note, asterisk or letter key belongs to this work on any page 1079-1168, in either printing. The only notes in the range are the letter notes a-i at the foot of 1167/1168, keyed into De musica (the next work). The tables and diagrams are a separate plate layer: data/plate-figures/7746.tsv (124 rows)."
+  },
+  {
    "idno": "7764",
    "series": "pl",
    "volume": 63,

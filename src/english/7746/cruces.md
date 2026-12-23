@@ -1,0 +1,392 @@
+# *De arithmetica libri duo* (text 7746, work 2753; PL 63.1079A–1167A), cruces
+
+D2. Stint 1 (Opus, 2026-12-23): setup over all 45 pages, figures, tables, patches, chunk and stamp, then chunk 0000 (the Praefatio).
+Later stints append under "Stint N (chunks …)" and keep §0–§3. **The Latin is stamped: never re-chunk, never re-stamp, never run an injector.**
+
+## §0. GLOSSARY (whole work; read ahead in all 32 Latin chunks)
+
+`src/english/7745/cruces.md` §0 (lines ~170–200) is binding for the numbers and 7764's for *terminus, descriptio, formula, figura, forma, parte altera
+longius*; rows marked † are theirs. *habitudo* and *potentia* follow the tier's glossaries of record. The number is a count in the text, the column the
+first occurrence. Never a modern word the Latin does not say (prime, square root, ratio-notation, "times" for a sign).
+
+### Even and odd, and the kinds of number
+| Latin | English | count, first | note |
+|---|---|---|---|
+| *par; impar; paritas; imparitas* † | even; odd; evenness; oddness | 1083D | |
+| *pariter par* † | evenly even | 29, 1085C | |
+| *pariter impar* † | evenly odd | 15, 1085C | |
+| *impariter par* | **oddly even** | 9, 1085C | the third kind, made of both others. *pariter* "evenly" answers *par*, so *impariter* answers *impar*; "unevenly" would lose the pair |
+| *primus et incompositus* | **first and incomposite** | 8, 1092B | † *incompositus*. *primus* is "first" everywhere: 1099B plays on it (*quod et prima est et incomposita*) |
+| *secundus et compositus* | second and composite | 10, 1092B | |
+| *ad alterutrum primi; contra se primi* | first toward each other; first against each other | 1092B, 1096B | |
+| *superfluus* † | superfluous | 5, 1087B | the number whose parts exceed it |
+| *diminutus* † | **diminished** | 1097A | 7745 has *diminutivus* "diminished"; one word for both. *diminutio* "diminution" |
+| *imminutus; imminutio* | **lessened; lessening** | 1087B, 1160C | kept apart from *diminutus*, beside which Boethius sets it |
+| *perfectus; imperfectus* † | perfect; imperfect | 1087B, 1097A | |
+| *unitas; dualitas; dyada* | unity; duality; *dyad* | 163, 1083D; 9, 1098D; 1123B | *quam Graeci dyada vocant*: italic |
+| *binarius, ternarius … denarius (numerus)* † | two, three … ten; "the number two" where *numerus* stands | 1084C | number-words stay words, numerals stay numerals |
+| *superior; inferior; subterior* | higher; lower; lower still ("lower" where no contrast) | 1085B | of places in a row or table |
+
+### Relation: ratios and proportion
+| Latin | English | count, first | note |
+|---|---|---|---|
+| *habitudo* | **habitude** | 30, 1080D | tier word; never "ratio" or "relation" |
+| *proportio* | **proportion** | 124, 1082D | two terms |
+| *proportionalitas* | **proportionality** | 35, 1145C | two or more proportions gathered (defined at 1145D). *proportionaliter; proportionale* "proportionally; proportional" |
+| *comparatio; comparo* | **comparison; compare** | 30, 1099C | |
+| *collatio* | **collation** | 1, 1082D | *epitrita collatione*: kept apart from *comparatio* |
+| *ad aliquid; relatus ad aliquid* | to something; related to something | 1081B, 1099C | the category; "relative" would hide the preposition |
+| *dux; comes* | **leader; companion** | 1102A | the greater and the lesser term of a habitude (*Voco … majores numeros duces, minores comites*) |
+| *aequalitas; aequitas; parilitas* | equality; **equity**; **parity** | 1080D; 1110C, 1114C; 1147A | † *aequalitas*. 1110C *ipsa … aequitas, matris … vim* is the same thing under a warmer name: keep the word |
+| *inaequalitas; majus / minus* | inequality; greater / lesser | 1097A | |
+| *multiplex; submultiplex* † | multiple; submultiple | 1100A | |
+| *superparticularis; superpartiens*, with *sub-* and *multiplex* † | superparticular; superpartient; subsuperparticular; multiple superparticular … | 1100A | |
+| *sesquialter; sesquitertius; sesquiquartus* † | sesquialter; sesquitertian; sesquiquartan | 1081B | *sesquiquintus, sesquisextus* "sesquiquintan, sesquisextan" on the pattern |
+| *hemiolius (hemiolia); epitritus* | **hemiolian (hemiolia); epitrite** | 3, 1082D; 4, 1082D | the Greek names of the sesquialter and sesquitertian: 1102B *hemiolia, id est sesquialtera* |
+| *superbipartiens, supertripartiens, superquadripartiens* † | superbipartient, supertripartient, superquadripartient | 1106C | 1107C: *superbitertius, supertriquartus, superquadriquintus* "superbitertian, supertriquartan, superquadriquintan" |
+| *duplus, duplex; triplus … decuplus* † | double; triple … tenfold | 1081B | *subduplus* "subdouble", *subtriplus* "subtriple" |
+| *radix; fundamentum* | root; foundation | 8, 1107A; 1088D | the numbers a series grows from; never "square root". A square root is *latus tetragonicum* "the tetragonal side" (1161B) |
+| *medietas* (of one number) † | half | 151, 1082D | *Ergo 6 … medietas* |
+| *medietas* (between terms; the ten) † | **mean** | 1086C | a set of terms can itself be called a *medietas*: "mean" there too. Where one sentence uses both senses, a crux |
+| *medius (terminus); medium* | middle (term); the middle | 1085B | kept apart from *medietas* |
+| *terminus* † | term | 249, 1081A | "limit" only at 1097D *limitis* (that is *limes*); 1083–1085 *terminum facere* "make an end": crux when met |
+| *extremitas* | **extremity** (pl. extremities) | 59, 1081A | the outer terms. *extremus, extimus* "extreme, outermost" |
+| *differentia; distantia; intervallum; spatium* | difference; distance; **interval**; **space** | 125, 1088C; 4; 53, 1115B; 20, 1081D | four words, four renderings. *intervallum* is also a dimension (1120B–C): "interval" there too, since 1165A joins the senses |
+| *continuus; disjunctus* | continuous; disjoined | 1147D | the two forms of a mean |
+| *conversim; permixtim, permutatim* | conversely; mixedly; by permutation | 1146C | |
+| *altrinsecus; alternatim* | on either side †; alternately | 1085B; 1141D | |
+| *geminare; geminus* | to double, twin; twofold | 1144B | not *duplus* |
+
+### Heaps, sums, rows
+| Latin | English | count, first | note |
+|---|---|---|---|
+| *summa; summula; corpus; cumulus* † | sum; little sum; body; heap | 1084A | |
+| *acervus; coacervo, coacervatio; aggrego; congeries* | pile; pile up, piling up; add together; **mass** | 1081A; 1087A; 1098B; 1121C | *cumulus* has "heap" |
+| *quantitas; multitudo; pluralitas; numerositas; magnitudo* | quantity; multitude; plurality; numerousness; magnitude | 1080D; 1081A | *multitudo* and *magnitudo* are the two kinds of being at 1081A: hold them |
+| *ordo; versus; series* † | order; row; series | | *dispositio* "arrangement", *dispono* "arrange"; *naturalis dispositio* "natural arrangement" |
+| *descriptio; formula; figura; forma* † | description; formula; figure; form | 1080B | |
+| *exemplum; exemplar* | example; exemplar | 1082A | |
+| *pars; portio; membrum* | part; portion; member | | *denominatio* "denomination", *vocabulum* "name-word"; *nomen* "name" |
+| *metior; mensura; mensio; numero* | measure; measure; measuring; number (as verb, "count") | 1092D | 1100C *dico numerat quod metitur*. *commensurabilis* "commensurable" |
+| *sectio; divisio; partitio* | cutting; division; partition | 1081C | |
+| *cribrum* | sieve | 1094A | Eratosthenes |
+
+### Figures, plane and solid
+| Latin | English | count, first | note |
+|---|---|---|---|
+| *triangulus; pentagonus; hexagonus; heptagonus; ogdogonus* | triangle; pentagon; hexagon; heptagon; **octagon** | 1121D | nouns also of the numbers ("the triangle 6"). *sexangulum, septem angulorum* "six-angled, of seven angles" |
+| *tetragonus; quadratus* † | tetragon; square | 115, 1081B; 48, 1082B | never merged: 1136D *Tetragoni, id est quadrati* |
+| *latus; angulus; basis; vertex; cacumen* † | side; angle; base; vertex; **summit** | | in the 10 by 10 table *angulus* is "corner" (7745's ruling) |
+| *linea; superficies; planitudo; soliditas; corpus solidum* † | line; surface; planeness; solidity; solid body | | |
+| *longitudo; latitudo; altitudo; crassitudo; profunditas* † | length; breadth; **height**; **thickness**; **depth** | 1129A sets the last three side by side | 1161C *latitudo* of a division (the quotient): "breadth", with a crux |
+| *punctum; virgula; notula* † | point; stroke; little mark | 1119D | |
+| *parte altera longior* † | **longer on one side** | 58, 1134B | 7764's rendering of the same phrase. The Latin plays on *alter* at 1135B (*Alterum … nulli … nisi binario*): crux there, because the English cannot show it |
+| *antelongior* | **fore-longer** | 4, 1134B | sides differing by more than one |
+| *anteriore parte longior* | longer in the fore part | 1138D | Boethius's Latin for *promecas* |
+| *longilaterus* † | long-sided | 4, 1105C | the same number as *parte altera longior*, named in Book I: kept apart |
+| *cubus* (also spelled *cybus* in the tradition; our Latin has *cub-* only) | cube | 48, 1119C | |
+| *laterculus; asser; tignulus; cuneus, cuneolus* | **little brick; beam; little timber; wedge, little wedge** | 6, 1119C; 5, 1132C; 1119C; 6, 1119C | defined at 1137A: flat, tall, and of three unequal sides |
+| *sphaericus; cyclicus; circularis; sphaera* | spherical; cyclical; circular; sphere | 1119C; 1137B | |
+| *pyramis; pyramis curta; bis curta; ter curta* | pyramid; **curtailed pyramid**; twice curtailed; thrice curtailed | 43, 1119C; 14, 1132A | *curtatus membro* (1097D) "curtailed of a limb": the same word |
+| *koluron, dikoluron, tricoluron; scalenos; sperniscon, Sphenisci; bomiscos; arula; clocides; parallelepipedos; heteromikeis; promecas* | italic, spelled as our Latin prints them | 1132C–1138D | the Latin glosses each. *gradatus* "stepped"; *arula* "little altar" |
+
+### The Same and the Other
+| Latin | English | count, first | note |
+|---|---|---|---|
+| *ejusdem naturae / substantiae* | **of the same nature / substance** | 1135D | |
+| *alterius naturae / substantiae* | **of the other nature / substance** | 1135D | *Timaeus*'s pair (named at 1139C); not "another's" |
+| *alter; alteritas* | other; **otherness** | 8, 1135B | *alius* "another", *aliud* "something else" |
+| *immutabilis; variabilis, mutabilis* | immutable; variable, mutable | 1079D | |
+| *finitus, infinitus; definitus, indefinitus; terminatus* † | finite, infinite; definite, indefinite; bounded | | 1139 runs all of them |
+
+### Power and act
+| Latin | English | count, first | note |
+|---|---|---|---|
+| *potestas* | **power** | 15, 1105C | tier ruling |
+| *potentia* | **potency** | 7, 1081C | tier ruling. 1099B *virtute atque potentia, non etiam actu vel re*; *potentia solum … actu atque opere* |
+| *vis; virtus* | **force; virtue** | 1081C; 7, 1097D | *vi et potestate* "in force and power" (1123A, of unity as a triangle); *potestate et virtute* "in power and virtue" (1145B). At 1097D–1098A *virtus* is moral: the same word on purpose |
+| *actu; opere; re* | **in act; in work; in fact** | 1099B, 1123A | *actu et opere* "in act and in work": always both words |
+
+### Music (D3 inherits)
+| Latin | English | count, first | note |
+|---|---|---|---|
+| *symphonia; consonantia; harmonia* | **symphony; consonance; harmony** | 15, 1082D; 10, 1156A; 42, 1083A | 1156A *consonantiarum quas symphonicas nominant*. |
+| *diatessaron; diapente; diapason; bis diapason* | the same words, roman | 7, 12, 14, 1082C | never "fourth, fifth, octave" |
+| *epogdous; tonus* | **epogdous; tone** | 3, 1082D | |
+| *modulatio; modulamen; modulor* | modulation; **melody**; modulate | 1083A; 1081B | |
+| *(medietas) arithmetica, geometrica, harmonica, musica* | arithmetic, geometric, harmonic, **musical** (mean) | 1146D | 1152C calls the harmonic *Musicam*: keep it |
+| *sonus; nervus; chorda; calamus; foramen* | sound; string; chord; pipe; hole | 1159C | |
+
+### The rest
+| Latin | English | first | note |
+|---|---|---|---|
+| *mathesis* | *mathesis* | 1080B | italic; Boethius's Greek word for the four disciplines |
+| *quadrivium* | quadrivium | 1079D | his own coinage, a crossroads: crux when met |
+| *disciplina; scientia; doctrina; ars; peritia* | discipline; science / knowledge by sense; teaching; art; skill | 1079B | |
+| *speculatio; consideratio; perspicio; pernoto* | speculation; consideration; see through / perceive; mark out | 1081C | |
+| *ratio* | reason, account, method, by sense; "ratio" NEVER | 63 | a reader of arithmetic would take "ratio" for *proportio* |
+| *proprietas; proprium; proprie* | property; property (noun), own (adj.); properly | 1085D | |
+| *animus; mens; anima* | mind; mind; soul | | tier ruling |
+| *quoties, quotiens; quotus* | as often as; which in order | | |
+
+## §1. CONVENTIONS
+
+1. **Base.** Our TEI follows the **second printing** (`pl063-w2`: the 208 and 204 copies are one printing). Evidence: it repeats that printing's lost
+   letters one by one (1083D *alis est*, 1082C *nor*, 1118C *sesquiquar us*, 1125D *quadra i*, 1144D *aspicie*, 1159D *harmoni a*, 1163B head) and its
+   readings against `pl063.pdf` (1092A 48, not 40; 1101A 6, not 7; 1103C *ab 9*, not 8; 1108B–C the whole clause *Si vero 11 ad 5, duplex
+   sesquiquintus*, which pl063 lacks; 1111B 3, not 4; 1128D *16 ad 22*, not 19; 1141C a whole line, *secundum tetragonum ponas, qui in ordine
+   quidem*, which pl063 skips). E11: the base stands unless it does not construe and pl063 does. For a number, "construe" is the arithmetic.
+2. **Page maps** (corners read on every page of the range, all three copies):
+   208 = (col + 7)/2, pp. 543–587, no break. 204 = (col + 19)/2, pp. 549–593, no break.
+   **`pl063.pdf` = (col + 7)/2 for pp. 543–582 (1079–1158), then (col + 11)/2 for pp. 585–589 (1159–1168).** Between them p. 583 is a second,
+   poorer scan of 1155/1156 and p. 584 a damaged composite (left half torn, right half 1162). No leaf of the range is missing in any copy.
+3. **Notes: none.** Every page of both printings opened: no foot note, asterisk or letter key belongs to this work. The letter notes a–i at the foot of
+   1167/1168 are keyed into *De musica*.
+4. **Second person.** *thou* for every singular, the generic learner included (*si dividas* "if thou divide"), by Pattern 17; 7745 and 7764 are older and have
+   "you".
+5. **Numbers.** Numerals stay numerals and number-words words. Misprint in both printings: the printed number, then *[read N]* in a table,
+   `[cj:]` in prose, and in a caption round brackets, *2 (read 1)*, since a `]` would end the figure marker.
+6. **Figures.** Each `[fig: fNN | caption]` is its own ⟦p⟧. The English carries the same id with the caption in English; a caption that is only numbers is
+   copied. A table's caption repeats the heads that stand outside its number cells (as 7764's f101). An empty caption stays empty: `[fig: f14 | ]`.
+   Tables with Latin words already have an English twin `fNN.en.html`: do not retype them, but if a glossary row changes, tell the orchestrator.
+7. **Tables.** The blank half-cells at either end of a strip are frame, not content, and are not transcribed. Blank cells inside a stepped or staggered
+   table are kept, because the position means something.
+8. **Column marks.** The three descents (1080C→1079C, 1104B→1103C, 1114A→1113B) are the plate's: the columns start again under a full-width head or
+   table. Verdict on the bands with no mark: 1103D and 1104D are not printed (the page carries A, B, C only; the 10 by 10 square takes the room); 1122D, 1127B, 1127C, 1130B, 1166D stand beside
+   figures with no words left in the band; 1167B–D are *De musica*. **1133D, 1149B, 1151D and 1155D were missing in the TEI: patched** (each letter stands
+   beside a figure, and the words under it open the band).
+
+## §2. PATCHES AND LEADS
+
+**Patched before chunking** (`data/tei-patches/7746.json`, 129: 33 words or stops, 4 column marks, 92 paragraph splits; `patch-audit` clean).
+The splits: the TEI drops each figure and runs the text on, so a figure would have stood after the whole paragraph (chapter I.32 has twenty strips in one). Each split falls exactly where the plate
+sets the figure, so every table is met at the words that introduce it. The TEI itself already splits at some of its lost tables (1108D, 1109A). They are **not** Migne's paragraphs: he
+sets the words after a figure flush, without an indent. Two of them fall inside a sentence, as on the plate: 1131B *id est:* | *si unitatem primam …* and 1132D
+*tetragonis,* | *quoniam hi …*. Translate each half so that the English also runs across the table.
+- P1. 1082C: full stop lost at the line end; pl063 prints it (pl063.pdf p. 544, 208 p. 544)
+- P2. 1082C: 208 prints a broken "nor"; pl063 "non" (pl063.pdf p. 544, 208 p. 544). "non modo ... sed etiam" construes, "nor" is no word (E11)
+- P3. 1083D: 208 has lost the t at the line head; pl063 "talis" (pl063.pdf p. 545, 208 p. 545)
+- P4. 1084A: "latus" in pl063, broken in 208 (pl063.pdf p. 545, 208 p. 545). NOTE: latus is what the plate prints; whether it is meant is for the stint
+- P5. 1100A: digitization: both printings "speciebus" (pl063.pdf p. 553, 208 p. 553)
+- P6. 1101D: 208 broken "duc is"; pl063 "ductis" (pl063.pdf p. 554, 208 p. 554)
+- P7. 1110B: 208 broken; pl063 "animoque" in one word (pl063.pdf p. 558, 208 p. 558)
+- P8. 1112A: 208 prints "par ibus", pl063 "paribus" (pl063.pdf p. 559, 208 p. 559); "partibus" is in neither
+- P9. 1113C: 208 prints the non-word "aequalitem"; pl063 "aequalitatem" (pl063.pdf p. 560, 208 p. 560) (E11)
+- P10. 1114D: "summulae" in both, the u broken in 208 (pl063.pdf p. 560, 208 p. 560)
+- P11. 1123B: "quarti" in both, the r broken in 208 (pl063.pdf p. 565, 208 p. 565); the fourth triangle is 15
+- P12. 1125A: "tenduntur" in pl063; the t broken in 208 (pl063.pdf p. 566, 208 p. 566)
+- P13. 1125D: 208 has lost the t; pl063 "quadrati" (pl063.pdf p. 566, 208 p. 566)
+- P14. 1134D: "hi" in both (pl063.pdf p. 570, 208 p. 570)
+- P15. 1128D: full stop in pl063, lost in 208 (pl063.pdf p. 567, 208 p. 567)
+- P16. 1135C: full stop in pl063, lost in 208 (pl063.pdf p. 571, 208 p. 571)
+- P17. 1139A: full stop in pl063, lost in 208 (pl063.pdf p. 573, 208 p. 573)
+- P18. 1140A: 208 "procreantur" with a singular subject; pl063 "procreatur" (pl063.pdf p. 573, 208 p. 573) (E11)
+- P19. 1143B: full stop in pl063, lost in 208 (pl063.pdf p. 575, 208 p. 575)
+- P20. 1144C: one word over the line end; pl063 "nove-narii" (pl063.pdf p. 575, 208 p. 575)
+- P21. 1144D: 208 has lost the last letters; pl063 "aspicies." (pl063.pdf p. 575, 208 p. 575)
+- P22. 1145A: 208 "repexeris", no word; pl063 "respexeris" (pl063.pdf p. 576, 208 p. 576) (E11)
+- P23. 1149A: 208 broken "omn s"; pl063 "omnes termini" (pl063.pdf p. 578, 208 p. 578), with "sunt"
+- P24. 1152D: one word over the line end; pl063 "me-dietatibus ... collocantur." (pl063.pdf p. 579, 208 p. 579)
+- P25. 1152D: 208 "cosmopeia"; pl063 "cosmopoeia" (pl063.pdf p. 579, 208 p. 579) (E11: only pl063 is a word)
+- P26. 1153D: "illa" in both (pl063.pdf p. 580, 208 p. 580)
+- P27. 1155B: 208 has lost the r; pl063 "tertia" (pl063.pdf p. 581, 208 p. 581)
+- P28. 1158C: one word over the line end; pl063 "me-dietatem" (pl063.pdf p. 582, 208 p. 582)
+- P29. 1158C: 208 has lost the s; pl063 "proportionalitas" without a comma (pl063.pdf p. 582, 208 p. 582)
+- P30. 1158D: "vero" in both (pl063.pdf p. 582, 208 p. 582)
+- P31. 1159D: 208 has lost the c; pl063 "harmonica" (pl063.pdf p. 585, 208 p. 583)
+- P32. 1163B: head: 208 broken; pl063 "implendum" (pl063.pdf p. 587, 208 p. 585)
+- P33. 1147C: 208 "positi"; pl063 "positis" with "terminis" (pl063.pdf p. 577, 208 p. 577) (E11)
+- P34. 1133D: missing column anchor, both printings: the letter D stands beside the three strips between "provehuntur." and these words, so they are the first of the band
+- P35. 1149B: missing column anchor, both printings: B stands beside the diagram Discontinua just above these words, so they are the first of the band
+- P36. 1151D: missing column anchor, both printings: D stands beside the strips just above these words, so they are the first of the band
+- P37. 1155D: missing column anchor, both printings: D stands beside the last diagram above the chapter head, so they are the first of the band
+
+**Leads for the stints** (seen in passing; the plates were NOT collated for text beyond p. 543, so these are not findings of a collation):
+- 1087B *supradictos extremitates* (both). 1119A *sine ulla rati ordinis permutatione* (both). 1123A *primi anguli* (for *trianguli*?). 1129B *ratarum … figurarum* (both).
+- 1115A Greek *ἐννοιόφατον θεώρημα* (sic): stint 6 reads it on both printings. 1115B *inferaci* (both).
+- 1124C *Nam si uni relicto binario **quinarium** apposuero, quaternarius …*: 1 + 5 is not 4; *ternarium* wanted. Both printings: `[cj:]` (stint 7).
+- 1137A *Sphenisci* against 1134A *sperniscon*; *clocides* for *docides*: Greek names as printed. 1139C *totius modi substantiae* (*mundi*?); *Phyloaus*.
+- 1141B *super particulares* in two words, both printings. 1142D *Et ex binario **vel** quaternario*.
+- 1118A *qui ad 18. Subduplus est*: a full stop inside the clause in both.
+- **1161A *ut sint 5, 9, 4, 5*: both printings; the terms are 5, 9, 45.** `[cj:]` (stint 11).
+- 1126A *9 laterum figura* and 1126C *Novem vero angulorum*, where the series wants the next figure: read before marking.
+
+## §3. FIGURE INVENTORY (124 rows: 74 tables, 50 diagrams)
+
+The rows, boxes and anchors are in `data/plate-figures/7746.tsv`, whose head says how to re-trace each scan (never `--all`). "scan" = the copy traced. Every trace was viewed beside its
+table or caption. Orchestrator's count was 76 + 51 = 127: the difference is in blocks counted as one or as several.
+**Position limits of the machinery:** a figure can only follow words. So f81/f82 (foot of 1140, head of 1141) and f84/f85 (foot of 1141, head of 1142) stand together
+before the next column mark, and f121–f124 stand after both `[1166C]` and `[1167A]`.
+
+| id | col | kind | scan | caption (Latin) | note |
+|---|---|---|---|---|---|
+| f01 | 1090B | table | pl063 p. 548 | – | traced from the pl063.pdf printing |
+| f02 | 1091A | table | pl063 p. 549 | – | traced from the pl063.pdf printing |
+| f03 | 1091B | figure | pl063 p. 549 | Longitudo. Latitudo. Latitudo. Longitudo. 12, 24, 48, 96; 20, 40, 80, 160; 28, 56, 112, 224; 36, 72, 144, 288. 576, 1152, 2304, 1600, 6400, 3200; 80, 40, 48, 56, 112, 96; 160, 320, 384, 448, 224, 192; 2726 (read 6272), 5184, 20736, 10368. (?) (?) (?) (?) (?) (?) (?) (?) | traced from the pl063.pdf printing; --threshold 175 (the tracer's 150 breaks the pencil-thin lines); the hand-lettered rosette: a 4 by 4 square of numbers with an arched lobe on each side; Longitudo above and below, Latitudo at either side, set in type, the rest drawn by hand. Eight tiny words, two at the foot of each lobe (apparently one word repeated), cannot be read in either printing at 1200 dpi: (?). The block is the same in both printings. The numbers are sums (left, right) and products (above, below) of the square; 2726 in the lower lobe should be 6272 = 28 x 224 = 56 x 112 |
+| f04 | 1102A | table | pl063 p. 554 | – | traced from the pl063.pdf printing |
+| f05 | 1102C | table | pl063 p. 554 | – | traced from the pl063.pdf printing |
+| f06 | 1103B-1104B | table | pl063 p. 555 | Tetragona. Longitudo. Secunda unitas. Prima unitas. Latitudo. Latitudo. Tertia unitas. Secunda unitas. Longitudo. Tetragona. | traced from the pl063.pdf printing; heads above, at the left, at the right and below, in that order in the caption; set across the full width of the page; a small x at two corners of each diagonal cell 1, 4, 9 ... 100 marks the tetragons, and is not transcribed in the cells |
+| f07 | 1106D | table | pl063 p. 556 | – | traced from the pl063.pdf printing |
+| f08 | 1108C | table | pl063 p. 557 | – | traced from the pl063.pdf printing |
+| f09 | 1108C | table | pl063 p. 557 | – | traced from the pl063.pdf printing |
+| f10 | 1108D | table | pl063 p. 557 | – | traced from the pl063.pdf printing |
+| f11 | 1109A | table | pl063 p. 558 | – | traced from the pl063.pdf printing; printed at the head of col. 1109 |
+| f12 | 1109A | table | pl063 p. 558 | – | traced from the pl063.pdf printing |
+| f13 | 1109B | table | pl063 p. 558 | – | traced from the pl063.pdf printing |
+| f14 | 1111A | table | w2-208 p. 559 | – | traced from the 208 copy of the second printing |
+| f15 | 1111A | table | pl063 p. 559 | – | traced from the pl063.pdf printing |
+| f16 | 1111B | table | pl063 p. 559 | – | traced from the pl063.pdf printing |
+| f17 | 1111B | table | pl063 p. 559 | – | traced from the pl063.pdf printing |
+| f18 | 1111C | table | w2-208 p. 559 | – | traced from the 208 copy of the second printing |
+| f19 | 1111D | table | pl063 p. 559 | – | traced from the pl063.pdf printing |
+| f20 | 1111D | table | w2-208 p. 559 | – | traced from the 208 copy of the second printing |
+| f21 | 1111D | table | pl063 p. 559 | – | traced from the pl063.pdf printing |
+| f22 | 1112A | table | w2-208 p. 559 | – | traced from the 208 copy of the second printing; the last number is 25 in the 208 printing and 16 in pl063; 25 is transcribed (the rule) |
+| f23 | 1112B | table | pl063 p. 559 | – | traced from the pl063.pdf printing |
+| f24 | 1112B | table | pl063 p. 559 | – | traced from the pl063.pdf printing |
+| f25 | 1112B | table | pl063 p. 559 | – | traced from the pl063.pdf printing |
+| f26 | 1112C | table | pl063 p. 559 | – | traced from the pl063.pdf printing |
+| f27 | 1112C | table | pl063 p. 559 | – | traced from the pl063.pdf printing |
+| f28 | 1112D | table | pl063 p. 559 | – | traced from the pl063.pdf printing |
+| f29 | 1112D | table | pl063 p. 559 | – | traced from the pl063.pdf printing |
+| f30 | 1113A | table | pl063 p. 560 | – | traced from the pl063.pdf printing; printed at the head of col. 1113 |
+| f31 | 1113A | table | pl063 p. 560 | – | traced from the pl063.pdf printing |
+| f32 | 1113A | table | pl063 p. 560 | – | traced from the pl063.pdf printing |
+| f33 | 1114A | table | pl063 p. 560 | – | traced from the pl063.pdf printing |
+| f34 | 1114B | table | pl063 p. 560 | – | traced from the pl063.pdf printing; the last number is 128 in pl063; 208 has lost the 8 and shows 12 |
+| f35 | 1114C | table | pl063 p. 560 | – | traced from the pl063.pdf printing |
+| f36 | 1114D | table | pl063 p. 560 | – | traced from the pl063.pdf printing |
+| f37 | 1114D | table | pl063 p. 560 | – | traced from the pl063.pdf printing |
+| f38 | 1116A | table | pl063 p. 561 | Latitudo. | traced from the pl063.pdf printing; printed at the head of col. 1116; the word Angularis is set down the diagonal in four pieces, An gu la ris; both printings give 105 for 108 and 143 for 243 |
+| f39 | 1116C | table | pl063 p. 561 | Latitudo. | traced from the pl063.pdf printing; Angularis down the diagonal, as in the table before |
+| f40 | 1116D | table | pl063 p. 561 | Latitudo. | traced from the pl063.pdf printing; Angularis down the diagonal, as before; both printings give 1080 for 1280 and 2125 for 3125 |
+| f41 | 1117B | figure | w2-208 p. 562 | duplus. 2, 3, 4. Sesquialter. Sesquitertius. | traced from the 208 copy of the second printing; a bar of three terms, a large arc above it joining the outer two, two small arcs below joining neighbours; set in type and rule |
+| f42 | 1117D | figure | w2-208 p. 562 | duplus. 3, 4, 6. Sesquitertius. Sesquialter. | traced from the 208 copy of the second printing; a bar of three terms, a large arc above it joining the outer two, two small arcs below joining neighbours; set in type and rule |
+| f43 | 1118A | figure | w2-208 p. 562 | Triplus. 6, 12, 18. Duplus. Sesquialter. | traced from the 208 copy of the second printing; a bar of three terms, a large arc above it joining the outer two, two small arcs below joining neighbours; set in type and rule; printed at the head of col. 1118 |
+| f44 | 1118B | figure | w2-208 p. 562 | Triplus. 6, 9, 18. Sesquialter. Duplus. | traced from the 208 copy of the second printing; a bar of three terms, a large arc above it joining the outer two, two small arcs below joining neighbours; set in type and rule |
+| f45 | 1118C | figure | w2-208 p. 562 | Quadruplus. 3, 9, 12. Triplus. Sesquitertius. | traced from the 208 copy of the second printing; a bar of three terms, a large arc above it joining the outer two, two small arcs below joining neighbours; set in type and rule |
+| f46 | 1118D | figure | w2-208 p. 562 | Quincuplus. 4, 16, 20. Quadruplus. Sesquiquartus. | traced from the 208 copy of the second printing; a bar of three terms, a large arc above it joining the outer two, two small arcs below joining neighbours; set in type and rule |
+| f47 | 1119A | figure | w2-208 p. 563 | Sescuplus. 5, 25, 30. Quincuplus. Sesquiquinus. | traced from the 208 copy of the second printing; a bar of three terms, a large arc above it joining the outer two, two small arcs below joining neighbours; set in type and rule; printed at the head of col. 1119; the last label is Sesquiquinus in both printings (for Sesquiquintus) |
+| f48 | 1121C | table | pl063 p. 564 | – | traced from the pl063.pdf printing; the numbers are printed as strokes (lower-case i with final j), so the arithmetic check does not read them: 2, 3, 4, 5, each one unity more than the last (1121C: a duobus inchoans, adjecta semper unitate) |
+| f49 | 1122B | figure | w2-208 p. 564 | – | traced from the 208 copy of the second printing; a hexagon, a pentagon and a square side by side, each cut into triangles by lines from the centre; no letters or numbers |
+| f50 | 1122B | figure | w2-208 p. 564 | – | traced from the 208 copy of the second printing; a triangle cut into three triangles by lines from an inner point; no letters or numbers |
+| f51 | 1122D | figure | w2-208 p. 564 | 1, 3, 6; 10, 15; 21, 28, 36. | traced from the 208 copy of the second printing; eight triangular numbers in three rows, each number above its triangle; the unities inside are strokes in the first row, dots in the others |
+| f52 | 1123B | table | pl063 p. 565 | – | traced from the pl063.pdf printing |
+| f53 | 1124A | figure | w2-208 p. 565 | 1; 1, 1, 1, 1; 1, 1, 1, 1, 1, 1, 1, 1, 1; 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1. | traced from the 208 copy of the second printing; four squares of 1, 4, 9 and 16 cells, a stroke for a unity in each cell; no numbers printed above them |
+| f54 | 1124B | table | pl063 p. 565 | – | traced from the pl063.pdf printing |
+| f55 | 1125A | table | pl063 p. 566 | – | traced from the pl063.pdf printing |
+| f56 | 1125B | figure | w2-208 p. 566 | 1, 5, 12; 22, 35, 51. 4 basis, 5 basis, 6 basis. | traced from the 208 copy of the second printing; six pentagonal numbers in two rows, drawn by hand, the number above each, the count of the base under the last three |
+| f57 | 1125D | table | pl063 p. 566 | – | traced from the pl063.pdf printing |
+| f58 | 1126A | table | pl063 p. 566 | – | traced from the pl063.pdf printing |
+| f59 | 1126A | table | pl063 p. 566 | – | traced from the pl063.pdf printing |
+| f60 | 1126C | table | pl063 p. 566 | – | traced from the pl063.pdf printing |
+| f61 | 1126C | table | pl063 p. 566 | – | traced from the pl063.pdf printing |
+| f62 | 1126D | figure | pl063 p. 566 | 2 (read 1); 1.2. 3; 1.2.3. 6; 1.2.3.4. 10. 1; 1.3. 4; 1.3.5. 9; 1.3.5.7. 16. | traced from the pl063.pdf printing; at the foot of col. 1126: four triangular and four square numbers, over each the numbers it is made of and its sum; the unities are dots in the triangles, strokes in the squares; both printings set 2 over the first triangle, which holds one dot, and both draw fifteen dots in the triangle of 10 |
+| f63 | 1127A-C | figure | w2-208 p. 567 | 1; 1.4 5; 1. 4. 7. 12; 1. 4. 7. 10. 22. 1; 1.5. 6; 1. 5. 9 15; 1. 5. 9. 13 28. | traced from the 208 copy of the second printing; the same set carried over to the head of col. 1127: four pentagonal and four hexagonal numbers, and between the two last rows a narrow lozenge-like hexagon with no number over it; the dots of 15 and 28 are not drawn to the number in either printing |
+| f64 | 1127D | table | pl063 p. 567 | – | traced from the pl063.pdf printing |
+| f65 | 1129C | figure | w2-208 p. 568 | A, B, C, D. | traced from the 208 copy of the second printing; a pyramid on a triangular base: triangle A B C, the summit D joined to the three angles |
+| f66 | 1130B-C | figure | pl063 p. 568 | Pyramis ex tetragono: A, B, C, D. Pyramis ex pentagono: A, B, C, D, E. Pyramis ex hexagono. Pyramis ex ogdogono. Pyramis ex heptagono. | traced from the pl063.pdf printing; five pyramids in two rows, each under its title; only the first two are lettered; the octagon is printed before the heptagon |
+| f67 | 1130C | table | pl063 p. 568 | – | traced from the pl063.pdf printing |
+| f68 | 1131A | table | w2-208 p. 569 | Trianguli. Pyramides a triangulis. | traced from the 208 copy of the second printing |
+| f69 | 1131B | table | pl063 p. 569 | – | traced from the pl063.pdf printing; 208 prints 83 for 81; pl063 has 81 |
+| f70 | 1131D | table | pl063 p. 569 | Tetragoni. Pyramides a tetragonis. | traced from the pl063.pdf printing |
+| f71 | 1132D | table | pl063 p. 569 | – | traced from the pl063.pdf printing; printed at the foot of col. 1132, in the middle of the sentence, which runs on at the head of col. 1133: quoniam hi solam longitudinem ... |
+| f72 | 1133C | table | w2-208 p. 570 | Numerus naturalis. Tetragoni. Cubi. | traced from the 208 copy of the second printing |
+| f73 | 1134D | table | pl063 p. 570 | – | traced from the pl063.pdf printing |
+| f74 | 1135A | table | pl063 p. 571 | – | traced from the pl063.pdf printing; printed at the head of col. 1135; under each product its unities are set out in a rectangle (1 by 2, 3 by 2, 4 by 3, 5 by 4, 6 by 5) |
+| f75 | 1136A | table | pl063 p. 571 | – | traced from the pl063.pdf printing |
+| f76 | 1136D | table | pl063 p. 571 | Radices. Tetragoni, id est quadrati. Radices. Parte altera longiores. | traced from the pl063.pdf printing |
+| f77 | 1137D | table | pl063 p. 572 | – | traced from the pl063.pdf printing |
+| f78 | 1140A | table | pl063 p. 573 | – | traced from the pl063.pdf printing |
+| f79 | 1140B-C | figure | w2-208 p. 573 | Tetragonum. termini 1, 4, 9, 16; different. 1, 2, 3, 4; 2, 6, 12, 20 proportionum. dupla, sesquialtera, sesquitertia, sesquiquarta. Altera parte longiores. | traced from the 208 copy of the second printing; a long oval drawn like a double racecourse: twelve numbers in four columns, the names of the four proportions set upright between them; termini, different., proportionum stand at both ends |
+| f80 | 1140D | figure | w2-208 p. 573 | Tetragonum. termini 4, 9, 16, 25; different. 2, 3, 4, 5; 2, 6, 12, 20 proportionum. dupla, sesquialtera, sesquitertia, sesquiquarta. Altera parte longiores. | traced from the 208 copy of the second printing; a long oval drawn like a double racecourse: twelve numbers in four columns, the names of the four proportions set upright between them; termini, different., proportionum stand at both ends |
+| f81 | 1140D | table | pl063 p. 573 | Differentiae impares. Quadrati. | traced from the pl063.pdf printing |
+| f82 | 1141A | table | pl063 p. 574 | Differentiae pares. Parte altera longiores. | traced from the pl063.pdf printing; printed at the head of col. 1141 |
+| f83 | 1141B | table | pl063 p. 574 | – | traced from the pl063.pdf printing; the three column names are set in upright type |
+| f84 | 1141D | figure | w2-208 p. 574 | 5, 13, 25; 4, 12, 24; 1, 2, 4; 4, 6, 9; 9, 12, 16; 9, 25, 49. tetragonus a tribus. tetragonus a quinque. tetragonus a septem. | traced from the 208 copy of the second printing; three arcs over a bar of nine terms in threes; above them the sum of the outer two, in each arc twice the middle, below the bar the tetragon made of both |
+| f85 | 1142A | figure | pl063 p. 574 | 8, 18, 32; 8, 18, 32; 2, 4, 6; 6, 9, 12; 12, 16, 20; 16, 36, 64. tetragonus a quatuor. tetragonus a sex. tetragonus ab octo. | traced from the pl063.pdf printing; three arcs over a bar of nine terms in threes; above them the sum of the outer two, in each arc twice the middle, below the bar the tetragon made of both; printed at the head of col. 1142; under the third arc 208 prints 23 for 32; pl063 has 32 |
+| f86 | 1143A | table | w2-208 p. 575 | Tetragoni. Parte altera longiores. Tetragoni et altera parte longiores alternati. Trianguli. | traced from the 208 copy of the second printing; printed at the head of col. 1143 |
+| f87 | 1143D | table | pl063 p. 575 | – | traced from the pl063.pdf printing |
+| f88 | 1144B-C | figure | w2-208 p. 575 | duplus, sesquialter, sesquitertius, sesquiquartus, sesquiquintus. 1, 2, 4, 6, 9, 12, 16, 20, 25, 30, 36. 1, 2, 2, 3, 3, 4, 4, 5, 5, 6. Differentiae. | traced from the 208 copy of the second printing; two rows of numbers, the terms and under them their differences; ten small arcs over the terms, joined in pairs by five larger ones, each named in upright type |
+| f89 | 1145A | table | pl063 p. 576 | – | traced from the pl063.pdf printing; printed at the head of col. 1145 |
+| f90 | 1145B | table | pl063 p. 576 | – | traced from the pl063.pdf printing |
+| f91 | 1145C | table | pl063 p. 576 | – | traced from the pl063.pdf printing |
+| f92 | 1148A-B | figure | w2-208 p. 577 | Differentiae. 2, 2. 1, 2, 3, 4, 5. 2. Intermissi. | traced from the 208 copy of the second printing; a bar of five terms; an arc from 1 to 3 and one from 3 to 5 above, one from 2 to 4 below, each marked with the difference 2 |
+| f93 | 1148B-C | figure | w2-208 p. 577 | Differentiae. 2, 2. 1, 2, 3, 4, 5, 6, 7. Intermissi. | traced from the 208 copy of the second printing; a bar of seven terms; arcs from 1 to 3 and from 5 to 7 above, each marked 2; two arcs below, with no number |
+| f94 | 1149A-B | figure | w2-208 p. 578 | Continua. 4. 1, 2, 3. bis duo 4. Discontinua. 5. 1, 2, 3, 4. 5. | traced from the 208 copy of the second printing; two diagrams one above the other: three terms with the sum of the outer two in the large arc and twice the middle below; four terms with the sum of the outer two above and of the middle two below |
+| f95 | 1149C-D | figure | w2-208 p. 578 | 4. 2, 2. 1, 3, 5. 9. 5. 4. 2, 2. 3, 5, 7. 25. 21. | traced from the 208 copy of the second printing; two sets of three terms side by side; above each the two differences and their product, below the middle multiplied by itself, and lowest the product of the outer two |
+| f96 | 1150C | figure | pl063 p. 578 | 2, 4, 8. Dupla. Dupla. | traced from the pl063.pdf printing; a bar of three terms, an arc below joining each to the next; 208 prints 1 for the first 2; pl063 has 2 |
+| f97 | 1150D | figure | pl063 p. 578 | Dupla. Dupla. 2, 4, 8, 16. Quadrupla. Quadrupla. | traced from the pl063.pdf printing; a bar of four terms; arcs above from 2 to 4 and from 8 to 16, arcs below from 2 to 8 and from 4 to 16 |
+| f98 | 1151A | table | pl063 p. 579 | Differentiae duplae. Termini dupli. | traced from the pl063.pdf printing |
+| f99 | 1151C-D | table | pl063 p. 579 | Differentiae duplae. Termini dupli. Differentiae triplae. Termini tripli. Differentiae quadruplae. Termini quadrupli. | traced from the pl063.pdf printing; pl063 prints the last double term 156, 208 has 256, which is transcribed (the rule); the last quadruple term is 16384 in pl063, and 208 has lost its 4 |
+| f100 | 1152B | table | pl063 p. 579 | – | traced from the pl063.pdf printing |
+| f101 | 1154B | figure | w2-208 p. 580 | Differentiae duplae. 1, 2. 3, 4, 6. Termini dupli. Differentiae triplae. 1, 3. 2, 3, 6. Termini tripli. | traced from the 208 copy of the second printing; two sets side by side, the differences set over the terms, an arc above and one below joining the outer ones |
+| f102 | 1155C | figure | w2-208 p. 581 | 36. 3, 4, 6. 18. 24. 2, 3, 6. 12. | traced from the 208 copy of the second printing; two diagrams one above the other: a bar of three terms with an arc above and one below joining the outer two; above, the sum of the outer two multiplied by the middle, below, their product.; the 24 over the second diagram is in the 208 printing only |
+| f103 | 1156B | table | pl063 p. 581 | – | traced from the pl063.pdf printing |
+| f104 | 1156B-C | figure | w2-208 p. 581 | 3, 4, 6. differentia. diatessaron. 3, 4. sesquitertium. differentia. 2, 3, 6. | traced from the 208 copy of the second printing; two bars of three terms, an arc from the outer terms of each running to the middle strip, where the two differences 3 and 4 stand one over the other |
+| f105 | 1156D | figure | w2-208 p. 581 | diapente sesquialtera. 3, 4, 6. 2, 3, 6. sesquialtera diapente. | traced from the 208 copy of the second printing; two rows of three terms; an arc above from 4 to 6, an arc below from 2 to 3 |
+| f106 | 1157A | figure | pl063 p. 582 | Duplex diapason. Diapason, diapason. 2, 4, 6. | traced from the pl063.pdf printing; a bar of three terms under one large arc and two small; printed at the head of col. 1157 |
+| f107 | 1157A-B | figure | pl063 p. 582 | Sesquialtera diapente. Duplex diapason. 2, 3, 6. Triplex diapente et diapason. | traced from the pl063.pdf printing; a bar of three terms; an arc above from 2 to 3 and one from 3 to 6, a large arc below from 2 to 6 |
+| f108 | 1157B-C | figure | pl063 p. 582 | Triplus diapente et diapason. Differentiae. 1, 3. 2, 3, 6. Termini. | traced from the pl063.pdf printing; the differences 1 and 3 in a row over the terms 2, 3, 6, two arcs one inside the other; Differentiae is drawn by hand as Differetiae with a stroke for the n |
+| f109 | 1157C-D | figure | pl063 p. 582 | Differentiae. 1, 2. Triplus diapente et diapason. Triplus diapente et diapason. 3, 4, 6. Termini. | traced from the pl063.pdf printing; two narrow upright columns holding the differences 1 and 2 over the terms 3, 4, 6; the words set aslant at each side |
+| f110 | 1158A | figure | pl063 p. 582 | Differentia. 1. Quadruplus bis diapason. 3, 4, 6. Termini. | traced from the pl063.pdf printing; an upright column holding the difference 1 over the terms 3, 4, 6; the words set upright; printed at the head of col. 1158 |
+| f111 | 1158B | figure | pl063 p. 582 | Quadruplus bis diapason. 4. 1, 3. 2, 3, 6. | traced from the pl063.pdf printing; the terms 2, 3, 6 at the feet of two small arcs holding the differences 1 and 3, a large arc over both holding 4 |
+| f112 | 1158D | figure | pl063 p. 582 | Differentiae duplae. Superficies. Latera. 2, 4. 6, 8, 12. Dupli termini. | traced from the pl063.pdf printing; two rows, the differences 2 and 4 over the terms 6, 8, 12, an arc above joining the differences and one below joining 6 and 12; Superficies and Latera drawn by hand, the first with an abbreviation |
+| f113 | 1160A | figure | w2-208 p. 583 | 15, 15. 10, 25, 40. arith. 10, 20. 10, 20, 40. geom. 6, 24. 10, 16, 40. music. | traced from the 208 copy of the second printing; three sets side by side, the differences over the terms, an arc below each naming its mean |
+| f114 | 1162B | figure | pl063 p. 586 | Differentiae duplae. 2, 1. 3, 5, 6. Termini extremi dupli. | traced from the pl063.pdf printing; the differences over the terms; two small arcs and a larger one below |
+| f115 | 1162D | figure | w2-208 p. 584 | Differentiae duplae. 2, 1. 2, 4, 5. Numeri dupli. | traced from the 208 copy of the second printing; the differences over the terms, an arc below from 2 to 4 |
+| f116 | 1163A | figure | pl063 p. 587 | Differentiae sesquialterae. 3, 2. 1, 4, 6. | traced from the pl063.pdf printing; the differences over the terms, an arc below from 4 to 6 |
+| f117 | 1163D | figure | pl063 p. 587 | Differentia sesquialterae. 6, 8, 9. Terminus sesquialter. | traced from the pl063.pdf printing; a bar of three terms, one arc over 6 and 8 inside a larger one from 6 to 9 |
+| f118 | 1164A | figure | pl063 p. 587 | 2. 6, 7, 9. | traced from the pl063.pdf printing; a bar of three terms, an arc above from 6 to 7 marked 2 and one below from 6 to 9 |
+| f119 | 1164B-C | figure | pl063 p. 587 | 2. 4, 6, 7. 3. 5, 3. 3, 5, 8. | traced from the pl063.pdf printing; two sets of terms in one bar, the ninth mean at the left and the tenth, which the next words describe, at the right; the arcs hold the differences |
+| f120 | 1164D | table | w2-208 p. 585 | – | traced from the 208 copy of the second printing |
+| f121 | 1166B-D | figure | pl063 p. 588 | Proportionalitas geometrica. Sesquialterae proportiones. 6, 8, 9, 12. 72. 72. Extremorum mediorumque multiplicationes. | traced from the pl063.pdf printing; a bar of four terms; above, arcs from 6 to 9 and from 8 to 12, below, from 8 to 9 and from 6 to 12, each marked with the product |
+| f122 | 1166D | figure | pl063 p. 588 | Proportionalitas arithmetica. Differentiae aequales. 3, 3. 6, 8, 9, 12. 18. Extremitates junctae ad novenarium medium duplae sunt. | traced from the pl063.pdf printing; a bar of four terms; above, arcs from 6 to 9 and from 9 to 12, below, one from 6 to 12 |
+| f123 | 1167A | figure | pl063 p. 589 | Proportionalitas harmonica. Partes minoris majorisque terminorum. 2, 4. 6, 8, 9, 12. Extremitates multiplicatae 72. 144. Junctae extremitates et per medium multiplicatae. | traced from the pl063.pdf printing; a bar of four terms; above, arcs from 6 to 8 and from 8 to 12, below, two arcs one inside the other from 6 to 12; the inner words are drawn by hand |
+| f124 | 1168A | figure | pl063 p. 589 | Consonantiae musicae. Sesquitertia diatessaron. Epogdous. Sesquitertia diatessaron. 6, 8, 9, 12. Sesquialtera diapente. Dupla diapason. | traced from the pl063.pdf printing; a bar of four terms with three arcs above and three below; printed at the head of col. 1168 above the title of De musica, which begins on the same page; Sesquialtera diapente is drawn by hand with abbreviations |
+
+### The arithmetic
+`python3 scripts/check-arith-tables.py 7746`: 1043 numbers checked, 5 marked misprints, 0 problems. The rule of each row is in `7746.rules.tsv` with its words of the text.
+f48 (*ij, iij, iiij, iiiij*) is in strokes, which the script does not read: checked by hand, 2, 3, 4, 5.
+
+**Wrong in BOTH printings, marked:**
+| fig., col | printed | right | working |
+|---|---|---|---|
+| f27, 1112C | 18 | 81 | 25 + 2·20 + 16 = 81; and 25, 45, 81 keep one proportion |
+| f38, 1116A | 105 | 108 | 27, 54, 108: each row doubles (1116D *latitudinis duplices*); 72 and its sesquialter 108 |
+| f38, 1116A | 143 | 243 | 162 and its sesquialter 243; 3 five times multiplied |
+| f40, 1116D | 1080 | 1280 | 5, 20, 80, 320, 1280 by fours; 1024 and its sesquiquartan |
+| f40, 1116D | 2125 | 3125 | 2500 and its sesquiquartan 3125; 5 five times multiplied |
+| f62, 1126D (diagram) | 2 | 1 | over the first triangle, which holds one dot; the series is 1, 3, 6, 10. Caption *2 (read 1)* |
+| f03, 1091B (diagram) | 2726 | 6272 | 28 × 224 = 56 × 112 = 6272, as the lobe above has 20 × 160 = 40 × 80 = 3200. Hand-lettered; one block in both printings. Caption *2726 (read 6272)* |
+
+**Wrong in ONE printing, the good number taken:**
+f22 1112A 25 (pl063 16) · f34 1114B 128 (208: 12, the 8 lost) · f69 1131B 81 (208: 83) · f85 1142A 32 (208: 23) · f96 1150C 2 (208: 1) · f99 1151C 256 (pl063 156) and 1151D 16384 (208: 1638, the 4
+lost) · f102 1155C 24 (absent in pl063). f10 1108D: the 14 of the lead is a broken 4 in 208, not an 11.
+
+**Checked by hand in the diagrams:** all sums, products, differences and proportions of f41–f47, f51, f56, f63, f79, f80, f84, f85, f88, f92–f97, f101, f102, f104, f105, f107–f117, f119,
+f121–f124 hold. Two are odd and unmarked, because no single number is provably wrong:
+- **f106, 1157A.** *Duplex diapason* over 2, 4, 6, with *Diapason* over each half. 6 to 4 is sesquialter, not double, and the outer terms are triple. The words introduce the double (*quae fit ex
+  duplici*), so 3, 4, 6 was meant with one arc, or the drawing is another's. Both printings.
+- **f118, 1164A.** The arc from 6 to 7 carries 2, which is the difference of 7 and 9; the difference of 6 and 7 is 1. The number is right, the arc is misplaced. Both printings.
+- f62 draws fifteen dots in the triangle of 10, and the dots of 15 and 28 in f63 do not match their numbers. Both printings.
+
+**Unreadable.** f03: eight tiny hand-lettered words, two at the foot of each lobe, apparently one word repeated. Not read at 1200 dpi in either printing (the block is a coarse grey scan in both PDFs): `(?)`.
+Nothing else in a table or diagram is in doubt. f47's last label is *Sesquiquinus* in both printings (for *Sesquiquintus*): the English caption writes "Sesquiquintan".
+
+## Stint 1 (chunk 0000, Praefatio, 1079A–1080C; page 543 of both printings read word by word)
+
+Printings: no word differs. pl063 has lost the stop after *intelligebam* (1080B).
+
+- **S1 · ⟦s1⟧** *ita recte … aestimantur, si*: *ita … si* "on these terms: if". *hoc … illo*: the giver and the receiver.
+- **S2 · ⟦s3⟧** *Ad meritum nihil vilius, cum …, sed ea quae … conveximus*: *sed ea* depends on *attuli* of ⟦s2⟧ across the printed stop. "[I have brought]" is ours.
+- **S3 · ⟦s15⟧** *crudi umbonis tegmina, proprii laboris orbi infigenda*: rendered word for word; *umbo* the boss of a shield, *orbis* its round.
+- **S4 · ⟦s22⟧** *Graiae orationis expertibus*: *expers* "having no share", not *expertus*. The gain sought is another's judgment.
+- **S5 · ⟦s23⟧ POLARITY.** *At non alterius obnoxius institutis, arctissima memetipse translationis lege constringo*: one *non* over the whole; *obnoxius … institutis* is inside it. He does not
+  bind himself; the *sed* clause confirms. ⟦s23⟧'s second *non* ("not to his footprints") is separate.
+- **S6 · ⟦s27⟧ `[cj:]`** *eoque magis in errato opus esse intelligebam*: "in errato" in two words in BOTH printings. As divided it says he understood the work to be in error, the reverse of what the next
+  sentences argue (⟦s28⟧–⟦s29⟧: nothing should be offered that is not finished). *inerrato opus esse* "that there was need of the unerring". A word division that does
+  not construe takes `[cj:]` (7770, 529B), and it reverses the sense.
+- **S7 · ⟦s28⟧** *facilis venire locus esset*: *venire* in both printings. *veniae locus* "room for pardon" is what the clause wants, but *facilis venire* construes ("easy to come to"), so the print is
+  rendered and there is no marker. **R?**
+- **S8 · ⟦s32⟧** *Nimios*: "beyond measure". ⟦s34⟧ *quasi … sic*: two comparisons, one gift.

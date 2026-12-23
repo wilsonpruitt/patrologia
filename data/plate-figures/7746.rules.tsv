@@ -1,0 +1,183 @@
+id	row	rule	source
+f01	1	2*n+1	1090B: Disponantur igitur omnes in ordinem naturaliter impares (from the ternary)
+f01	2	2**(n+1)	1090B: et sub his a quatuor inchoantes omnes duplices
+f02	1	2*n+1	1090B: omnes in ordinem naturaliter impares
+f02	2	2**(n+1)	1090B: a quatuor inchoantes omnes duplices
+f04	1	n	1102A: Primus igitur versus continet numerum naturalem
+f04	2	3*n	1102B: secundus ejus triplicem
+f04	3	2*n	1102B: tertius vero duplicem
+f05	1	n	1102C: Sit enim in ordine hoc modo numerus naturalis
+f05	2	4*n	1102C: ut sub eo quadrupli
+f05	3	3*n	1102C: et sub eo tripli sint
+f06	1	1*n	1104A: ponatur in ordinem, usque ad denarium numerum, continui numeri ordo naturalis, et secundo versu, duplus ordo texatur, tertio triplus, quarto quadruplus, et hoc usque ad decuplum
+f06	2	2*n	1104A: ponatur in ordinem, usque ad denarium numerum, continui numeri ordo naturalis, et secundo versu, duplus ordo texatur, tertio triplus, quarto quadruplus, et hoc usque ad decuplum
+f06	3	3*n	1104A: ponatur in ordinem, usque ad denarium numerum, continui numeri ordo naturalis, et secundo versu, duplus ordo texatur, tertio triplus, quarto quadruplus, et hoc usque ad decuplum
+f06	4	4*n	1104A: ponatur in ordinem, usque ad denarium numerum, continui numeri ordo naturalis, et secundo versu, duplus ordo texatur, tertio triplus, quarto quadruplus, et hoc usque ad decuplum
+f06	5	5*n	1104A: ponatur in ordinem, usque ad denarium numerum, continui numeri ordo naturalis, et secundo versu, duplus ordo texatur, tertio triplus, quarto quadruplus, et hoc usque ad decuplum
+f06	6	6*n	1104A: ponatur in ordinem, usque ad denarium numerum, continui numeri ordo naturalis, et secundo versu, duplus ordo texatur, tertio triplus, quarto quadruplus, et hoc usque ad decuplum
+f06	7	7*n	1104A: ponatur in ordinem, usque ad denarium numerum, continui numeri ordo naturalis, et secundo versu, duplus ordo texatur, tertio triplus, quarto quadruplus, et hoc usque ad decuplum
+f06	8	8*n	1104A: ponatur in ordinem, usque ad denarium numerum, continui numeri ordo naturalis, et secundo versu, duplus ordo texatur, tertio triplus, quarto quadruplus, et hoc usque ad decuplum
+f06	9	9*n	1104A: ponatur in ordinem, usque ad denarium numerum, continui numeri ordo naturalis, et secundo versu, duplus ordo texatur, tertio triplus, quarto quadruplus, et hoc usque ad decuplum
+f06	10	10*n	1104A: ponatur in ordinem, usque ad denarium numerum, continui numeri ordo naturalis, et secundo versu, duplus ordo texatur, tertio triplus, quarto quadruplus, et hoc usque ad decuplum
+f07	1	n+2	1106C: a tribus omnes pares atque impares numeri naturaliter constituti
+f07	2	2*n+3	1106C: sub his aptantur alii qui sunt a quinario numero incipientes omnes impares
+f08	1	n+1	1108C: a binario numero omnibus naturaliter paribus imparibusque terminis
+f08	2	2*n+3	1108C: omnes a quinario numero impares
+f09	1	2*n	1108C: a duobus paribus omnibus dispositis terminis
+f09	2	5*n	1108C: a quinario numero inchoantes, quinario numero rursus sese transiliunt
+f10	1	3*n	1108D: a tribus inchoent dispositiones, et tribus sese transiliant
+f10	2	7*n	1108D: a septenario inchoantes, septenario sese numero transgrediuntur
+f11	1	4*n	1108D: omnes in ordinem quadrupli disponantur
+f11	2	9*n	1108D: a novenario numero inchoantes, semper sese novenario praecedentes
+f12	1	2*n	1109A: a binario numero omnes in ordinem pares
+f12	2	7*n	1109A: septenario numero inchoantes, septenario sese supergredientes
+f13	1	3*n	1109A: a ternario numero ingressi, cunctos naturalis numeri triplices disponamus
+f13	2	10*n	1109A: a denario numero denario sese supergredientes
+f14	1	1	1111A: Jaceant igitur 3 termini aequales; ... primo primus aequalis, id est unus
+f15	1	1	1111A: 3 termini aequales
+f15	2	[r(1,1), r(1,1)+r(1,2), r(1,1)+2*r(1,2)+r(1,3)][n-1]	1110D: ut primum numerum primo facias parem, secundum vero primo et secundo, tertium primo, duobus secundis et tertio
+f16	1	1	1111A: 3 termini aequales
+f16	2	[r(1,1), r(1,1)+r(1,2), r(1,1)+2*r(1,2)+r(1,3)][n-1]	1110D: ut primum numerum primo facias parem, secundum vero primo et secundo, tertium primo, duobus secundis et tertio
+f16	3	[r(2,1), r(2,1)+r(2,2), r(2,1)+2*r(2,2)+r(2,3)][n-1]	1111A-B: Fac rursus idem de duplicibus ... qui simul 9 fiunt
+f17	1	1	1111A: 3 termini aequales
+f17	2	[r(1,1), r(1,1)+r(1,2), r(1,1)+2*r(1,2)+r(1,3)][n-1]	1110D: ut primum numerum primo facias parem, secundum vero primo et secundo, tertium primo, duobus secundis et tertio
+f17	3	[r(2,1), r(2,1)+r(2,2), r(2,1)+2*r(2,2)+r(2,3)][n-1]	1110D: ut primum numerum primo facias parem, secundum vero primo et secundo, tertium primo, duobus secundis et tertio
+f17	4	[r(3,1), r(3,1)+r(3,2), r(3,1)+2*r(3,2)+r(3,3)][n-1]	1111B: Rursus, si de triplicibus idem feceris, continuus quadruplus procreabitur
+f18	1	2**(3-n)	1111C: 3 duplices termini ... qui ultimus est, primus ponatur
+f19	1	2**(3-n)	1111C: 3 duplices termini, converso ordine
+f19	2	[r(1,1), r(1,1)+r(1,2), r(1,1)+2*r(1,2)+r(1,3)][n-1]	1111C-D: primus par, id est 4, secundus ... 6, tertius ... 9
+f20	1	3**(3-n)	1111D: disponantur enim triplices superiores, converso scilicet ordine
+f21	1	3**(3-n)	1111D: triplices superiores, converso ordine
+f21	2	[r(1,1), r(1,1)+r(1,2), r(1,1)+2*r(1,2)+r(1,3)][n-1]	1111D: primus ... 9; secundus ... 12; tertius ... 16
+f22	1	4**(3-n)	1112A: Quod si idem de quadruplo quis facere velit
+f22	2	[r(1,1), r(1,1)+r(1,2), r(1,1)+2*r(1,2)+r(1,3)][n-1]	1112A: sesquiquartus continuo nascetur; 1110D: ut primum numerum primo facias parem, secundum vero primo et secundo, tertium primo, duobus secundis et tertio
+f23	1	9*2**(n-1)//3**(n-1)	1112A: conversos superparticulares ... ex sesquialtero (4, 6, 9 converted)
+f24	1	9*2**(n-1)//3**(n-1)	1112A: sesquialter converted
+f24	2	[r(1,1), r(1,1)+r(1,2), r(1,1)+2*r(1,2)+r(1,3)][n-1]	1112B: 9 ... 15 ... 25
+f25	1	16*3**(n-1)//4**(n-1)	1112B: sesquitertium eodem modo vertamus (9, 12, 16 converted)
+f26	1	16*3**(n-1)//4**(n-1)	1112B: sesquitertius converted
+f26	2	[r(1,1), r(1,1)+r(1,2), r(1,1)+2*r(1,2)+r(1,3)][n-1]	1112C: 16 ... 28 ... 49
+f27	1	25*4**(n-1)//5**(n-1)	1112C: sesquiquartum eodem modo verteris (16, 20, 25 converted)
+f27	2	[r(1,1), r(1,1)+r(1,2), r(1,1)+2*r(1,2)+r(1,3)][n-1]	1112C: superquadripartiens statim quantitas procreabitur; 1110D: ut primum numerum primo facias parem, secundum vero primo et secundo, tertium primo, duobus secundis et tertio
+f28	1	4*3**(n-1)//2**(n-1)	1112D: rectum et non conversum sesquialterum ponimus
+f29	1	4*3**(n-1)//2**(n-1)	1112D: rectum sesquialterum
+f29	2	[r(1,1), r(1,1)+r(1,2), r(1,1)+2*r(1,2)+r(1,3)][n-1]	1112D: 4 ... 10 ... 25
+f30	1	9*4**(n-1)//3**(n-1)	1112D: Si vero sesquitertium non conversum ponamus
+f30	2	[r(1,1), r(1,1)+r(1,2), r(1,1)+2*r(1,2)+r(1,3)][n-1]	1110D: ut primum numerum primo facias parem, secundum vero primo et secundo, tertium primo, duobus secundis et tertio
+f31	1	9*5**(n-1)//3**(n-1)	1113A: superpartientis haec formula (superbipartient, 1112B)
+f32	1	9*5**(n-1)//3**(n-1)	1113A: superpartientis haec formula
+f32	2	[r(1,1), r(1,1)+r(1,2), r(1,1)+2*r(1,2)+r(1,3)][n-1]	1113A: 9 ... 24 ... 64
+f33	1	16*7**(n-1)//4**(n-1)	1114A: si supertripartientem ponam (1112C: 16, 28, 49)
+f33	2	[r(1,1), r(1,1)+r(1,2), r(1,1)+2*r(1,2)+r(1,3)][n-1]	1110D: ut primum numerum primo facias parem, secundum vero primo et secundo, tertium primo, duobus secundis et tertio
+f34	1	8*4**(n-1)	1114B: tres ad se termini quadrupli
+f35	1	[8,24,72][n-1]	1114C: primum octonarium ... secundum 24 ... relinquuntur 72
+f36	1	[8,16,32][n-1]	1114C-D: primum 8 ... 16 relinquentur ... reliqua pars 32
+f37	1	8	1114D: prima nobis aequalitas cadit
+f38	2	1*2**(n-1)	1115C-D: dupli sesquialteros creet; ad 8: 12, 18, 27; primus unum solum habebit sesquialterum, secundus duos ... ; 1116D: secundum seriem latitudinis duplices erunt
+f38	3	3*2**(n-1)	1115C-D: dupli sesquialteros creet; ad 8: 12, 18, 27; primus unum solum habebit sesquialterum, secundus duos ... ; 1116D: secundum seriem latitudinis duplices erunt
+f38	4	9*2**(n-1)	1115C-D: dupli sesquialteros creet; ad 8: 12, 18, 27; primus unum solum habebit sesquialterum, secundus duos ... ; 1116D: secundum seriem latitudinis duplices erunt
+f38	5	27*2**(n-1)	1115C-D: dupli sesquialteros creet; ad 8: 12, 18, 27; primus unum solum habebit sesquialterum, secundus duos ... ; 1116D: secundum seriem latitudinis duplices erunt
+f38	6	81*2**(n-1)	1115C-D: dupli sesquialteros creet; ad 8: 12, 18, 27; primus unum solum habebit sesquialterum, secundus duos ... ; 1116D: secundum seriem latitudinis duplices erunt
+f38	7	243*2**(n-1)	1115C-D: dupli sesquialteros creet; ad 8: 12, 18, 27; primus unum solum habebit sesquialterum, secundus duos ... ; 1116D: secundum seriem latitudinis duplices erunt
+f39	2	1*3**(n-1)	1116A-B: primus triplex ... sesquitertium ... 27, 36, 48, 64; 1117A: tripla se in suis terminis multiplicatione superabunt
+f39	3	4*3**(n-1)	1116A-B: primus triplex ... sesquitertium ... 27, 36, 48, 64; 1117A: tripla se in suis terminis multiplicatione superabunt
+f39	4	16*3**(n-1)	1116A-B: primus triplex ... sesquitertium ... 27, 36, 48, 64; 1117A: tripla se in suis terminis multiplicatione superabunt
+f39	5	64*3**(n-1)	1116A-B: primus triplex ... sesquitertium ... 27, 36, 48, 64; 1117A: tripla se in suis terminis multiplicatione superabunt
+f39	6	256*3**(n-1)	1116A-B: primus triplex ... sesquitertium ... 27, 36, 48, 64; 1117A: tripla se in suis terminis multiplicatione superabunt
+f39	7	1024*3**(n-1)	1116A-B: primus triplex ... sesquitertium ... 27, 36, 48, 64; 1117A: tripla se in suis terminis multiplicatione superabunt
+f40	2	1*4**(n-1)	1116C: At quadrupli secundum hanc formam descriptio est; 1117A: in quadrupla, quadrupli
+f40	3	5*4**(n-1)	1116C: At quadrupli secundum hanc formam descriptio est; 1117A: in quadrupla, quadrupli
+f40	4	25*4**(n-1)	1116C: At quadrupli secundum hanc formam descriptio est; 1117A: in quadrupla, quadrupli
+f40	5	125*4**(n-1)	1116C: At quadrupli secundum hanc formam descriptio est; 1117A: in quadrupla, quadrupli
+f40	6	625*4**(n-1)	1116C: At quadrupli secundum hanc formam descriptio est; 1117A: in quadrupla, quadrupli
+f40	7	3125*4**(n-1)	1116C: At quadrupli secundum hanc formam descriptio est; 1117A: in quadrupla, quadrupli
+f52	1	n	1123B: naturalis numerus
+f54	1	n	1124B: naturalis numerus
+f55	1	n*(3*n-1)//2	1125C: duobus semper interjectis ... si quatuor jungas ... quinarius; 7 ... duodenarium
+f57	1	(n+3)*(3*n+8)//2	1125C: si 10, vel 13, vel 16, vel 19, vel 22, vel 25 superioribus cunctis adjunxeris
+f58	1	4*n-3	1126A: tribus intermissis eos jungemus qui se quaternario transeant
+f59	1	n*(2*n-1)	1126A: ex quibus junctis omnes hexagoni nascuntur
+f60	1	5*n-4	1126B: quatuor interpositis, qui sese quinario vincant
+f61	1	n*(5*n-3)//2	1126C: Qui vero ex his constant (sums of 1, 6, 11, 16, 21)
+f64	1	n*(n+1)//2	1123B-C: trianguli, prioribus semper multitudo sequentium congregetur
+f64	2	n**2	1124B: uno semper intermisso
+f64	3	n*(3*n-1)//2	1125C: duobus semper interjectis
+f64	4	n*(2*n-1)	1126A: tribus intermissis
+f64	5	n*(5*n-3)//2	1126B: quatuor interpositis
+f67	1	n	1130C: lineares numeros ... ab uno profecti
+f68	2	n*(n+1)//2	1130C-D: trianguli
+f68	4	n*(n+1)*(n+2)//6	1131A: si cum primo conjunxero ... quaternaria; senarium ... denaria; denarium ... 20
+f69	1	n**2	1131B: Descriptis enim cunctis tetragonis
+f70	2	n**2	1131B: tetragoni
+f70	4	n*(n+1)*(2*n+1)//6	1131C: 4, nascetur 5; 9, fiet 14; 16, tricenaria
+f71	1	n**2	1132D: Dispositis in ordinem tetragonis
+f72	2	n	1133C: ex naturaliter profuso numero
+f72	4	n**2	1133C: subjecti tetragoni nascuntur
+f72	6	n**3	1133C: ex his tetragonis ... cubi provehuntur
+f73	1	n	1134D: Disponatur enim numerus naturalis
+f74	1	n	1134D: ex quibus numeris multiplicati nascuntur ... supra ascripti sunt
+f74	2	n*(n+1)	1134D: unum bis, faciet duo ... bis tres 6, ter quater 12, quater 5 20
+f74	3	1	1119D: unitates ... virgulae: every stroke is a unity
+f75	1	2*n-1	1136A: omnes ab uno impares
+f75	2	2*n	1136A: sub his omnes a binario numero pares
+f76	2	lit 1 1 3 1 3 5 1 3 5 7 1 3 5 7 9	1136B-C: unum tribus coacervaveris, 4 ... quinarium, novenarius ... 7, 16
+f76	4	n**2	1136B-C: omnes tetragoni
+f76	6	lit 2 2 4 2 4 6 2 4 6 8 2 4 6 8 10	1136C: duobus sequentes 4 junxero ...
+f76	8	n*(n+1)	1136C: bis uno ... bis tribus ... quater tribus
+f77	1	[1,5,6][n-1]	1137D: Ex 5 igitur et 6
+f77	2	[1,5**2,6**2][n-1]	1137B: quinquies quinque 25 ... quinquies 25 fiunt 125 ... atque hoc usque in infinitum; Quod in senario quoque
+f77	3	[1,5**3,6**3][n-1]	1137B: quinquies quinque 25 ... quinquies 25 fiunt 125 ... atque hoc usque in infinitum; Quod in senario quoque
+f77	4	[1,5**4,6**4][n-1]	1137B: quinquies quinque 25 ... quinquies 25 fiunt 125 ... atque hoc usque in infinitum; Quod in senario quoque
+f77	5	[1,5**5,6**5][n-1]	1137B: quinquies quinque 25 ... quinquies 25 fiunt 125 ... atque hoc usque in infinitum; Quod in senario quoque
+f78	1	n**2	1140A: tetragonorum ab unitate omnium
+f78	2	n*(n+1)	1140A: a binario numero parte altera longiorum
+f81	2	2*n+1	1140D: quadrati invicem imparibus differunt
+f81	3	n**2	1140D: quadrati
+f82	2	2*n+2	1140D: parte altera longiores, paribus
+f82	3	n*(n+1)	1140D: parte altera longiores
+f83	1	[1,2,4][n-1]	1141A: inter primum et secundum tetragonum, primum parte altera longiorem ponimus ... dupli; secundum ... sesquialterae; tertium ... sesquitertia
+f83	2	[4,6,9][n-1]	1141A: inter primum et secundum tetragonum, primum parte altera longiorem ponimus ... dupli; secundum ... sesquialterae; tertium ... sesquitertia
+f83	3	[9,12,16][n-1]	1141A: inter primum et secundum tetragonum, primum parte altera longiorem ponimus ... dupli; secundum ... sesquialterae; tertium ... sesquitertia
+f83	4	[16,20,25][n-1]	1141A: inter primum et secundum tetragonum, primum parte altera longiorem ponimus ... dupli; secundum ... sesquialterae; tertium ... sesquitertia
+f86	2	n**2	1142D: tetragoni ... prius in duobus eos versibus disposuimus
+f86	4	n*(n+1)	1142D: parte altera longiores
+f86	6	((n+1)//2)*(n//2+1)	1142D: Disponantur enim alternatim inter se tetragoni et parte altera longiores
+f86	7	(n+1)*(n+2)//2	1142D: ex uno primo tetragono, et binario ... ternarius triangulus ... senarius ... denarius
+f87	1	((n+1)//2)*(n//2+1)	1143C-D: tetragoni et parte altera longiores ... alternatim ... ab uno
+f89	1	2**(n-1)	1144D: primo quidem duplos
+f89	2	3**(n-1)	1144D: deinde triplos
+f90	1	2*n-1	1145B: omnes ab unitate impares disponantur
+f91	1	2*n-1	1145B: impares ab unitate
+f91	2	n**3	1145B-C: primum cubum ... octonarius ... 27 ... quartum
+f98	2	2**(n-1)	1151A: dupli ... termini, duplae erunt etiam differentiae
+f98	3	2**(n-1)	1151A: Sive enim dupli contra se sint termini
+f99	2	2**(n-1)	1151A: duplae erunt etiam differentiae
+f99	3	2**(n-1)	1151A: dupli termini
+f99	6	2*3**(n-1)	1151B: Sin vero sint triplices ... duplicato minore termino differt
+f99	7	3**(n-1)	1151B: 1, 3, 9
+f99	10	3*4**(n-1)	1151C: Sin vero quadruplices sint, triplicato minore termino
+f99	11	4**(n-1)	1151C: quadruplices
+f100	1	1**2	1152A: ab unitate alternatim parte altera longioribus quadratisque dispositis
+f100	2	1*2	1152A: ab unitate alternatim parte altera longioribus quadratisque dispositis
+f100	3	2**2	1152A: ab unitate alternatim parte altera longioribus quadratisque dispositis
+f100	4	2*3	1152A: ab unitate alternatim parte altera longioribus quadratisque dispositis
+f100	5	3**2	1152A: ab unitate alternatim parte altera longioribus quadratisque dispositis
+f100	6	3*4	1152A: ab unitate alternatim parte altera longioribus quadratisque dispositis
+f100	7	4**2	1152A: ab unitate alternatim parte altera longioribus quadratisque dispositis
+f100	8	4*5	1152A: ab unitate alternatim parte altera longioribus quadratisque dispositis
+f100	9	5**2	1152A: ab unitate alternatim parte altera longioribus quadratisque dispositis
+f100	10	5*6	1152A: ab unitate alternatim parte altera longioribus quadratisque dispositis
+f100	11	6**2	1152A: ab unitate alternatim parte altera longioribus quadratisque dispositis
+f100	12	6*7	1152A: ab unitate alternatim parte altera longioribus quadratisque dispositis
+f100	13	7**2	1152A: ab unitate alternatim parte altera longioribus quadratisque dispositis
+f103	1	lit 3 4 6 2 3 6	1156B: termini quorum extimi dupli sint, et rursus alia ... quorum extimi tripli; the numbers 1154A: Ut si sint 3, 4, 6, vel si 2, 3, 6
+f120	1	lit 1 2 3	1147C-1148D: ut 1, 2, 3
+f120	2	lit 1 2 4	1150B: ut sunt 1, 2, 4, 8
+f120	3	lit 3 4 6	1154A: 3, 4, 6
+f120	4	lit 3 5 6	1162A: Ut sunt 3, 5, 6
+f120	5	lit 2 4 5	1162C: 2, 4, 5
+f120	6	lit 1 4 6	1163A: 1, 4, 6
+f120	7	lit 4 6 8 9	1163C: 6, 8, 9 (the first 4 is the label: 1163C, quatuor medietates)
+f120	8	lit 4 6 7 9	1164A: 6, 7, 9 (the first 4 is the label: 1163C, quatuor medietates)
+f120	9	lit 4 4 6 7	1164B: 4, 6, 7 (the first 4 is the label: 1163C, quatuor medietates)
+f120	10	lit 4 3 5 8	1164C: tres, quinque, octo (the first 4 is the label: 1163C, quatuor medietates)
