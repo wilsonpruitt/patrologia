@@ -256,6 +256,28 @@ first occurrence. Never a modern word the Latin does not say (prime, square root
 | *vertex; cacumen* | vertex; summit | 1129B | together at 1129B–C, 1132B |
 | *koluron, dikoluron, tricoluron* | italic, as spelled | 1132C | roman in both printings |
 
+### Added by stint 8 (0020–0022)
+| Latin | English | first | note |
+|---|---|---|---|
+| *alter; alterum* (as the word itself) | *other* | 1135B | italic where the word is discussed (1135B–C, 1136B). *alius* "another", plural "others"; *nulli alii nisi, nullam aliam nisi* "nothing else but, none else but" (never "no other") |
+| *idem, ejusdem; proprius; suus* | the same; its own; proper | 1135B, 1138A | |
+| *a se* (with *alter, differo*) | than each other | 1135D, 1138B | |
+| *compar* | matched with | 1133D | kept from *par* "on a par with", *aequalis, aequus* "equal" |
+| *modus* (of size) | bound | 1134A | *a minore modo*, as 1097B. *totius modi* (1139C) "of the whole manner" |
+| *gradatus; gradus* | stepped; step | 1134A | |
+| *protendo; porrigo; tendo* | stretch out (both); stretch | 1135A, 1136D, 1138B | |
+| *duco* | take (of numbers "by" a number); draw (of a figure or its height) | 1133A; 1137A | *produco* "produce", *proveho* "bring forth", *cresco* "grow up" |
+| *effectrix* | maker | 1136A, 1137C | |
+| *conglobo* | mass (verb) | 1136B | *congeries* "mass" |
+| *primaevus; ingeneratus* | primeval; unbegotten | 1135B | 1089B *ingenerata* is "inborn", another word |
+| *particeps; participo* | partaker; partake of | 1135C, 1138D | |
+| *circumductio; reversio* | leading round; turning back | 1137C | *redeo* "return" |
+| *medietas* (of a number's unities) | mean | 1135C | S189 |
+| *informo, informatio; regimentum* | inform, informing; governing | 1138C, 1139B | |
+| *determinatus; comprehensibilis; definitus; terminatus; finitus* | determinate; comprehensible; definite; bounded; finite | 1139A–B | five words, never crossed; *infinitus, indefinitus* "infinite, indefinite" |
+| *individuus; inconjunctus; divisibilis* | indivisible; unjoined; divisible | 1139C | |
+| *adunatio; consensio* | uniting; consent | 1139D | |
+
 ## §1. CONVENTIONS
 
 1. **Base.** Our TEI follows the **second printing** (`pl063-w2`: the 208 and 204 copies are one printing). Evidence: it repeats that printing's lost
@@ -335,6 +357,10 @@ sets the words after a figure flush, without an indent. Two of them fall inside 
 - P41. 1118C, 0016 ⟦p11⟧⟦s1⟧: TEI "sesquiquar us" → "sesquiquartus". The base has lost the t (208 p. 562, 204 p. 568); pl063 p. 562 has it (*qesquiquartus*, with a wrong first letter).
 - P42. 1118D, 0016 ⟦p13⟧⟦s1⟧: TEI "mox sescupla proportio" → "mox sescupli proportio". pl063 p. 562 *sescupli*, clear at 600 dpi; the base prints *sescupl* and has lost its last letter at the line end (208 p. 562, 204 p. 568), where the room to the margin is that of an i, not of an a. The English has "the proportion of the sextuple". ⚠ The anchor words of f47 in `7746.tsv` quote *sescupla*: change them with the patch.
 - P43. 1130D, 0019 ⟦p4⟧⟦s1⟧: TEI "heptagoni, relictis quatuor. nascebantur." → "heptagoni, relictis quatuor, nascebantur." Both printings, p. 568, have a comma, clear at 600 dpi. A stop would cut the verb from its four subjects. The English has the comma.
+
+- P44. 1135A, 0020 head XXVII: TEI "vocabulo numeri parte, altera longioris" → "vocabulo numeri parte altera longioris". No comma in either printing, p. 571. The head stands in the chunk's frontmatter too.
+- P45. 1137B, 0021 head XXX: TEI "sphaericis numeris" → "sphaericis numeris." Full stop in pl063 p. 572, clear; in the base (208 p. 572) a small point stands a little off the word. Frontmatter too.
+- P46. 1139A, 0022 ⟦p2⟧⟦s2⟧: TEI "et quae unitate formatur, comprehensibilis" → "et quae unitate formantur, comprehensibilis". pl063 p. 573 *formantur*, clear; the base (208 p. 573, 600 dpi) *formant r*, the *nt* whole and the u broken. *dicuntur* needs the plural. The English has "are formed".
 
 **Leads for the stints** (seen in passing; the plates were NOT collated for text beyond p. 543, so these are not findings of a collation):
 - 1087B *supradictos extremitates* (both). 1119A *sine ulla rati ordinis permutatione* (both). 1123A *primi anguli* (for *trianguli*?). 1129B *ratarum … figurarum* (both).
@@ -999,3 +1025,87 @@ All 23 stand at their words. The tables f52, f54, f55, f57–f61, f64, f67–f70
 Counted sentence by sentence by script, Latin against English, in all three chunks. The one difference is *inoffensum* "without stumbling" (0018 ⟦p15⟧⟦s18⟧). None dropped, none added. Numerals and closing stops compared by script: identical.
 
 **For stint 8.** Chunk 0020 opens at 1132D, CAPUT XXV, on p. 569 of both printings; from there on the page is owed, with f71 at its foot. Seen in passing: 1132D *in ordinem tetragonis,* (base), *tetragonis.* (pl063), just before f71: the comma is right, since the sentence runs on.
+
+## Stint 8 (chunks 0020–0022, II.25–II.32, 1132D–1139D)
+
+Pages 569 (from CAPUT XXV) to 573 (to the end of CAPUT XXXII) collated on the 208 copy, word by word and number by number, and read through in pl063, every numeral in both. **No marker fired.** No number is wrong, in the prose or in a table, and none differs
+between the printings. The TEI differs from the base three times (P44–P46). Chunk 0020 opens where 0019 ends (*speculari licet.* | CAPUT XXV): nothing lost.
+
+**Printing variants (pl063 only; the base stands).** 1132D *parallelipipedi.*, *tetragonis.* (S176) · 1133B *latere. duos* · 1135A *aliquando modo alio* for *aliquo* · 1135B *unitate dissimilis* for *unitati* · 1135D *ub et ab* · 1136B *multiplices* for *multiplicet* (S190), *tretragonus est,* ·
+1136C *novarius* · 1137A *quo cuneolos* · 1137B *desinit, Et* · 1137D CAPUT XXX for XXXI, *quinque in matheseos* for *quique* · 1138A *quo a prima* for *quod* · 1139D *videlice* · some commas. The first line of col. 1138 in the base stands at the foot of col. 1137 in pl063.
+
+### The working
+**II.25.** 2 × 2 = 4, × 2 = 8; 3 × 3 = 9, × 3 = 27; 4 × 4 = 16, × 4 = 64: sides 2, 3, 4 in the tetragon and in the cube, 1 in unity. A cube has 6 surfaces, 12 sides, 8 angles, each angle under three tetragons: all right. The stepped examples, 2 × 3 × 4 and 3 × 4 × 5, are not worked in the text (24, 60).
+**II.26.** 1 × 2 = 2, 2 × 3 = 6, 3 × 4 = 12, 4 × 5 = 20; f74 adds 5 × 6 = 30. **II.27.** 3 × 7 and 3 × 5: sides 4 and 2 apart, so fore-longer.
+**II.28.** 1; 1 + 3 = 4; 4 + 5 = 9; 9 + 7 = 16 (f76: + 9 = 25). 2 = 2 × 1; 2 + 4 = 6 = 2 × 3; 6 + 6 = 12 = 4 × 3 (f76: + 8 = 20, + 10 = 30). Unity: 1 × 1, 1 × 1 × 1, 2 × 1, 3 × 1, 4 × 1 leave the number as it was. Two: 2 × 2 = 4, 2 × 2 × 2 = 8, 2 × 3 = 6, 2 × 4 = 8, 2 × 5 = 10, always another.
+**II.29.** 3 × 3 × 2 = 18, as stated; 4 × 4 × 2 and 4 × 4 × 9 not worked (32, 144).
+**II.30, the cyclic numbers.** 5, 25, 125, 625, 3125, each five times the last, all ending in 5; 6, 36, 216, 1296, 7776, each six times the last, all ending in 6; 1 throughout. The text states 25 and 125; f77 has them and the rest, every one right. The first multiplication gives the plane number (25, 36, the circle), the second the solid (125, 216, the sphere).
+**II.31.** 6 = 2 × 3, 12 = 3 × 4, sides one apart; 3 × 5, 3 × 6, 4 × 7, sides 2, 3, 3 apart; 2 × 2, 3 × 3, 4 × 4.
+
+### Figures
+f71–f77: each table agrees with both plates number for number, and stands at the words that introduce it. The twins of f72 and f76 match §0 and the English. f74's unities were counted: 1 row of 2, 3 of 2, 4 of 3, 5 of 4, 6 of 5; its upper numbers stand over the joins, so that each product hangs from its two factors, as ⟦p10⟧⟦s5⟧–⟦s6⟧ say. f77 has no words.
+
+### The solids
+| Latin | English | what it is, by the text | where |
+|---|---|---|---|
+| *cubus* | cube | equals, equally, through equals | 1133D, 1137A |
+| *laterculus* | little brick | length = breadth, height less | 1136D |
+| *asser* (*clocides*) | beam | length = breadth, height greater | 1137A |
+| *cuneus, cuneolus* (*scalenos, sperniscon, Sphenisci; bomiscos, arula; gradata forma*) | wedge, little wedge (little altar; stepped) | all three unequal | 1134A, 1137A |
+| *parallelepipedos* | the same | between the cube and the wedge | 1134B |
+| *parte altera longior* (*heteromikeis*) | longer on one side | plane; sides one apart | 1134C, 1138D |
+| *antelongior, anteriore parte longior* (*promecas*) | fore-longer; longer in the fore part | plane; sides more than one apart | 1135B, 1138D |
+
+**The Greek names**, all in Latin letters and roman type, are spelled the same in both printings and are carried so. *sperniscon* (1134A) and *Sphenisci* (1137A) are one word spelled two ways: a slip for *spheniscon*. *clocides* is for *docides*, "little beams" (d read as cl). Both corrections are from my knowledge of the
+Greek words, not from a witness. No marker: a foreign name is carried, not translated.
+
+### Chunk 0020
+- **S176 · ⟦p2⟧⟦s3⟧–⟦p4⟧⟦s1⟧** One sentence across f71: comma in the base, stop in pl063. The English runs on in lower case.
+- **S177 · ⟦p2⟧⟦s2⟧** *quae sunt quotiens superficies contra se sunt, et … nunquam concurrent*: parallel faces, a definition of the parallelepiped set over the whole list, wedges and spheres too. *quae* is loose; "which are as often as" keeps it. **⟦s1⟧** *crescentibus … progredientibus* with *solidis*.
+- **S178 · ⟦p4⟧⟦s6⟧** *Novem vero tetragonus, quoniam … si enim …, rursus alius cubus … crescit*: the nominative hangs, in the English also.
+- **S179 · ⟦p4⟧⟦s12⟧** *vi et potestate cubi, quod est unitas*: *quod* for the whole phrase; unity is a cube in force and power, not in act. **⟦s14⟧–⟦s16⟧** *Latera … Angulos* depend on *habebit*. *singulis his quae*: to the single sides.
+- **S180 · ⟦p4⟧⟦s17⟧** *ex naturaliter profuso numero, qui … descripti sunt*: singular, then plural; "those which".
+- **S181 · ⟦p6⟧⟦s1⟧ POLARITY.** *neque longitudinem latitudini, neque haec duo profunditati gerat aequalia, sed cunctis inaequalibus*: two for two. *huic* is the cube.
+- **S182 · ⟦p6⟧⟦s5⟧** *Etenim quos … cuneos formant*: the noun is drawn into the relative clause. *altitudini minuitur, crassitudini … augetur*: datives, "for". The names compare it to a real wedge, cut as is convenient.
+- **S183 · ⟦p6⟧⟦s9⟧** *cubi aequalibus spatiis se porrigentibus et hujus formae … gradata distributione disposita*: two ablative absolutes, *cubi* and *hujus formae* genitives. *medietates*: means, things between two extremes. *quae … quos*: gender shifts. Two for two in *neque … neque*.
+- **S184 · ⟦p8⟧⟦s2⟧–⟦s3⟧** *sed semper minus uno*: always less by one: one pair of sides is shorter by one. *cum hinc altera pars major fuerit*: "the other part": *altera* already prepares II.27. **⟦p10⟧⟦s1⟧** *Et tunc quidem hactenus*: both printings; obscure, literal.
+- **S185 · ⟦p10⟧⟦s5⟧–⟦s6⟧ A STOP INSIDE THE SENTENCE.** *… supra ascripti sunt. Qui vero nascantur, subterius subnotati.* Stop in both printings; the second half has no verb and lives on *sunt*. By the ruling the English reads as one sentence, with a comma.
+- **S186 · THE PLAY ON *ALTER*, ⟦p12⟧⟦s2⟧–⟦s11⟧ and on to 1139D.** *parte altera longior* is, word for word, longer "on the other side", and the whole of II.27–32 hangs on that *altera*: *alter* is said only of two (⟦s8⟧), so two is the beginning of *alteritas*, "otherness" (⟦s4⟧), so numbers whose sides are one apart, as two is from one, are *parte altera longiores*
+  (⟦s7⟧) and *alterius naturae*, "of the other nature" (⟦s11⟧). English "longer on one side" hides it. By the ruling, *other* stands for *alterum* everywhere (italic where the word is meant), and at ⟦s7⟧, where he draws the conclusion, "[that is, on the *other*]" is supplied in brackets, once. *alius* is "another" and *nulli alii nisi* "nothing else but", so that the English
+  "other" is never *alius* in the singular.
+- **S187 · ⟦p12⟧⟦s3⟧–⟦s6⟧ POLARITY.** *nulli alii nisi tantum binario*: *other* belongs to two alone. *nullam aliam nisi … unitatem*: "[they said was]" from ⟦s4⟧. ⟦s6⟧ *sola tantum est unitate dissimilis*: by one only.
+- **S188 · ⟦p12⟧⟦s8⟧** *quod non dicitur alterum nisi e duobus ab his in quos bene loquendi ratio non negligitur*: two negatives and *nisi*, all kept. *in quos*: both printings; "toward whom". *ratio* "account" (S89).
+- **S189 · ⟦p12⟧⟦s10⟧ NOT THE HALF.** *cujuscunque medietas est unus, ille impar est, cujus vero 2 …*: were *medietas* "half", the number would be 2, and even. It is the middle of the number's unities: an odd number has one, an even number two (as 1085–1086, S38). "mean".
+
+### Chunk 0021
+- **S190 · ⟦p3⟧⟦s6⟧** *si facias … vel quemlibet alium multiplicet*: the person shifts (base, clear); pl063 *multiplices*. The base construes, duality being the subject, as ⟦s5⟧. **⟦s5⟧–⟦s6⟧** *alter exoritur*, then *alius quam primo fuerat*: "an *other*", then "another".
+- **S191 · ⟦p3⟧⟦s2⟧–⟦s3⟧ POLARITY.** *ejusdem nec mutabilis … non discrepet; non recedit … non potest inveniri*: each kept. *per seipsam* "by itself" goes with *multiplicet*.
+- **S192 · ⟦p1⟧⟦s2⟧** *participes* the second time without *esse*. **⟦s4⟧** *unus a duobus uno tantum alter est*: one is "other than two by one only".
+- **S193 · ⟦p3⟧⟦s12⟧** *iidem cuncti parte altera longiores*: *iidem* "those same", the ones of the figure above: not the philosophical *idem*.
+- **S194 · ⟦p5⟧⟦s1⟧–⟦s3⟧ TWO STOPS INSIDE THE SENTENCE.** *hoc modo fiunt. Quotiens … additur altitudo. Ut sunt …*: both printings. *Quotiens* and *Ut sunt* are dependent clauses. One sentence in the English, with commas. *aequalibus … porrectis* is taken with *spatiis*.
+- **S195 · ⟦p5⟧⟦s7⟧** *quos cuneolos superius appellavimus*: above he said *cuneus* (1119C, 1134A); the diminutive is used only here. "little wedges".
+- **S196 · ⟦p7⟧⟦s1⟧** *Ipsorum vero cuborum quanticunque fuerint*: the genitive hangs, in the English also. *in eumdem … terminetur*: the last digit is the side, as the examples show; the Latin says only that the extremity is bounded in the same number.
+- **S197 · ⟦p7⟧⟦s8⟧** *circulus posito quodam puncto …*: two points, the second carried round at an equal distance. *distans* goes with *circumductio*, by its grammar; the sense is the point's. **⟦s10⟧** *punctum in se multiplicaveris*: "the point" is unity.
+
+### Chunk 0022
+- **S198 · ⟦p1⟧⟦s2⟧** *de natura rerum propinquis investigantes rationibus*: "tracking the nature", *de* absorbed. *propinquis* "near", close to the thing. **⟦s3⟧** *ex ea …, et ea scilicet natura*: "[nature]" from the second member. *omnes omnium*: both kept. One negation, *nec ullo modo*.
+- **S199 · ⟦p1⟧⟦s4⟧** *illam primo immutabilem*: *primo* the adverb; "that first immutable nature". *prima sit altera*: "the first other".
+- **S200 · ⟦p1⟧⟦s6⟧** *formati sunt, quoque ex his coacervatis tetragoni fiunt*: both printings. *quique* is wanted, as ⟦s7⟧ has it (*quique ex his coacervati*); *quoque* "also" is a word and construes without a conjunction. Crux only.
+- **S201 · ⟦p1⟧⟦s9⟧** *Aut enim … substantiae est, quod Deus … est … aut … naturae*: God, soul and mind on the side of the same; bodies on the side of the mutable. Literal. **⟦s10⟧** *cunctas … species … informari* after *monstrandum est*; the verb comes after two long members, "[is joined together]" is ours in the comparison.
+- **S202 · ⟦p1⟧⟦s13⟧ POLARITY.** *quorum latera non possidet unitatis differentia, sed aliorum quorumcunque numerorum*: "of any other numbers": *alius* in the plural.
+- **S203 · ⟦p1⟧⟦s16⟧–⟦s17⟧** *propriae longitudinis vel ejusdem latitudinis … alterius quodammodo longitudinis*: the pair of the chapter, on the sides themselves.
+- **S204 · ⟦p2⟧⟦s1⟧ POLARITY.** *nulla … nunquam … nunquam … non fuit*: four for four. **⟦s2⟧** P46. *haec, unitas sola est*: "this is unity alone"; *haec* takes the gender of *unitas*.
+- **S205 · ⟦p2⟧⟦s6⟧ *hic definita soliditas, hic infinita congeries*. R?** Both printings (base at 600 dpi). The two pairs before have *hic … illic*, "here" the odd, "there" the even, and the infinite is the even's (⟦s4⟧): *illic* wanted. It construes, and the pairs before and the word *contraria* after leave no doubt whose each is: "here … here", crux only. If a marker is
+  wanted: "here [cj: *hic*; read *illic*, "there"] the infinite mass".
+  **RULED (orchestrator, 2026-12-23): `[cj:]` FIRED.** Read as printed, the sentence gives the infinite to the odd and the Same, the reverse of the
+  two pairs before it and of the whole chapter: polarity by effect.
+- **S206 · ⟦p2⟧⟦s8⟧ *totius modi substantiae*. R?** Both printings, clear. *mundi* "of the whole world" is what *de hoc mundo* before it and *quidquid in mundo est* after it want. *modi* is a word and construes, thinly: "of the substance of the whole manner". Crux only by the tier's limits. If a marker is wanted: "[cj: *modi*; read *mundi*, "of the world"]". POLARITY: *Non … inutiliter neque improvide*, all kept.
+- **S207 · ⟦p2⟧⟦s9⟧** *aliud … alterum*: the pair "one thing … the other": the one place where *aliud* is not "another". *individuum* "indivisible", against *divisibile*. The *Timaeus* is named, not quoted; no passage is given here.
+- **S208 · ⟦p2⟧⟦s10⟧ *Phyloaus*.** So in both printings: Philolaus, the Pythagorean, misspelled (*lo* lost, y for i). A name, carried as printed; no marker. *infinita vel finita*: his Greek is not cited here.
+- **S209 · ⟦p2⟧⟦s10⟧–⟦s11⟧ A STOP INSIDE THE SENTENCE.** *… vel finita esse. Demonstrare scilicet volens …*: both printings. *volens* agrees with the subject of *inquit*. One sentence in the English, with a comma. *ex infinita … ex finita*: feminine, "[substance]" from ⟦s4⟧.
+- **S210 · ⟦p2⟧⟦s14⟧ POLARITY.** *non sine causa*: both kept. *consisterent*: imperfect, kept as past.
+
+### Negations
+Counted sentence by sentence by script, Latin against English, in all three chunks. The only difference is lexical: *supervacuum* "needless" (0020 ⟦p6⟧⟦s8⟧). *nec ullo modo* is "and in no manner". None dropped, none added. Numerals compared by script: identical. Closing stops: identical but for the four of S185, S194 (two) and S209.
+
+**For stint 9.** Chunk 0023 opens at 1139D, CAPUT XXXIII, on p. 573 of both printings; from there on the page is owed. *ejusdem / alterius naturae* go on through it: S186 and the glossary rows of stint 8.

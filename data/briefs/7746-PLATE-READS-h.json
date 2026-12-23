@@ -1,0 +1,66 @@
+{
+ "_note": "Stint-scoped plate-read record, D2 stint 8 for 7746 (chunks 0020-0022, 1132D-1139D), 2026-12-23. MERGE INTO data/plate-reads.json under works.7746. 'page' and 'scan' are the BASE (208 copy of the second printing), as in file b; the witness is pl063.pdf, same page numbers here.",
+ "7746": {
+  "series": "pl",
+  "volume": 63,
+  "scan": "raw/scans/pl063-w2/patrologiaecurs208unkngoog.pdf; PDF page = (column + 7)/2",
+  "second_witness": "raw/scans/pl063/pl063.pdf; PDF page = (column + 7)/2 on these pages, corners read",
+  "reads": [
+   {
+    "page": "p569",
+    "from": "1132D",
+    "to": "1132D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1131 / 1132",
+    "second_witness_page": "p569",
+    "found": "Collated word by word and number by number on the base; every numeral read in the witness too. From CAPUT XXV to the foot; the page above is stint 7's (file g). No numeral differs. f71 right in both. 1132D tetragonis with a comma in the base, a stop in the witness."
+   },
+   {
+    "page": "p570",
+    "from": "1133A",
+    "to": "1134D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1133 / 1134",
+    "second_witness_page": "p570",
+    "found": "Collated word by word and number by number on the base; every numeral read in the witness too. No numeral differs. f72, f73 right in both. scalenos, sperniscon, bomiscos, parallelepipedos, heteromikeis the same in both. Witness 1133B latere. duos."
+   },
+   {
+    "page": "p571",
+    "from": "1135A",
+    "to": "1136D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1135 / 1136",
+    "second_witness_page": "p571",
+    "found": "Collated word by word and number by number on the base; every numeral read in the witness too. No numeral differs. f74 (unities counted), f75, f76 right in both. Head XXVII has no comma after parte in either: P44. Witness 1135A aliquando, 1135B unitate dissimilis, 1135D ub, 1136B multiplices, tretragonus, 1136C novarius."
+   },
+   {
+    "page": "p572",
+    "from": "1137A",
+    "to": "1138D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1137 / 1138",
+    "second_witness_page": "p572",
+    "found": "Collated word by word and number by number on the base; every numeral read in the witness too. No numeral differs. f77 right in both, every power worked. Head XXX has its stop: P45. clocides, Sphenisci, promecas, heteromikeis the same in both; 1138B quoque in both. Witness 1137A quo, 1137D CAPUT XXX for XXXI and quinque, 1138A quo."
+   },
+   {
+    "page": "p573",
+    "from": "1139A",
+    "to": "1139D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1139 / 1140",
+    "second_witness_page": "p573",
+    "found": "Collated word by word and number by number on the base; every numeral read in the witness too. To the end of CAPUT XXXII; the rest is owed by stint 9. No numeral differs. 1139A formantur in both: P46. 1139B hic infinita, 1139C totius modi and Phyloaus in both. Witness 1139D videlice."
+   }
+  ]
+ }
+}
