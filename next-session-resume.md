@@ -1,3 +1,5 @@
+## ▶ 2026-12-22 — D1 7747 *De consolatione* RUNNING (Wilson: "Opus go", ≈3.5M). Brief `data/briefs/BOETHIUS-D1-BRIEF.md`, record `translate/boethius-d1/RUN.md`
+
 ## ▶ 2026-12-22 — C14 7770 *In De int.* ed. maior LIVE (dpl_DkJYtj5a8Y9fCTPzSrVTHk5Ee6mL), englishState ours, pushed. C14 CLOSED
 - 95 chunks, 29 Opus stints, 5 blind readers + fixer, ≈9.7M. Record: `translate/boethius-c14/RUN.md`. Tier rulings (*placitum* "pleasure", *animus* "mind", About wording) in `data/briefs/BOETHIUS-TIER-C-BRIEF.md`.
 - Next: Tier D only. **D1 *Consolatio* (7747) is READY**: scope text-tier only, *aevum*/*animus* ruled, listed for verse mode (stint 1 confirms the lineation of 36 metra first). ⬜ Needs "which model, and go" (≈3.5M).
