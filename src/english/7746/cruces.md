@@ -219,6 +219,23 @@ first occurrence. Never a modern word the Latin does not say (prime, square root
 | *orior, exorior; accresco; excresco; concresco; gigno, progenitus; profundo* | arise; grow on; grow out; grow together; beget, begotten; pour forth | 1110C–1113A | *nascor* "be born", *procreo* "procreate" |
 | *malitia; dedecus; decor; effrenatio; cupiditas* | malice; disgrace; comeliness; unbridledness; desire | 1110B | |
 
+### Added by stint 6 (0015–0016)
+| Latin | English | first | note |
+|---|---|---|---|
+| *reduco; redigo; reverto(r); redeo; remeo; revoco* | reduce; bring back; turn back; return; go back; call back | 1113B–1114D, 1118B | six words for the road back to equality. *resolvo, resolutio* "resolve, resolution"; *solutio* "loosing" |
+| *eliquo* | strain out | 1114D | |
+| *margo; imperatio* | margin; command | 1113C | *imperatio* is the threefold rule that *praeceptum* "precept" names |
+| *angulares* (of the stepped triangles) | the angular ones | 1117A | as the label *An gu la ris*. "Corner" stays with I.27 |
+| *principes* (multiples over superparticulars) | princes | 1115B | *dux* "leader" stands beside it (1115B) |
+| *solutus sectione* | loosed from the cutting of | 1116B | not cut: as S46 |
+| *contexo; agglomero; conjugo* | weave together; mass together; pair | 1118B–D | |
+| *ratus ordo* | fixed order | 1119A | as 1095A |
+| *per se constans; speculor* | standing by itself; speculate upon | 1115A, 1119B | |
+| *signum; notula; virgula* | sign; little mark; stroke | 1119C–D | *punctum* "point" |
+| *spatium; prolixitas; distendo; porrigo* | space; extendedness; stretch out (both) | 1120A–C | *spatiis* "spaces" at 1121A is the same thing as *intervallum*, but keeps its word |
+| *insecabilis; atomon; expers* | uncuttable; *atomon*; having no share in | 1121A–B | |
+| *motus (sex)* | motion | 1120C | |
+
 ## §1. CONVENTIONS
 
 1. **Base.** Our TEI follows the **second printing** (`pl063-w2`: the 208 and 204 copies are one printing). Evidence: it repeats that printing's lost
@@ -295,6 +312,8 @@ sets the words after a figure flush, without an indent. Two of them fall inside 
 - P38. 1082B, 0001 ⟦p2⟧⟦s39⟧: TEI "secum aliud quolibet inferunt" → "secum aliud quodlibet inferunt". Both copies of the second printing have *quodlibet* (208 p. 544, 204 p. 550); *quolibet* is in pl063 only (p. 544). The base construes ("anything else whatever"), so it stands.
 - P39. 1082C, 0001 ⟦p2⟧⟦s49⟧: TEI "sed etiam et ipsa musica modulatio" → "sed etiam ea ipsa musica modulatio". pl063 p. 544 *ea* clear; 208 p. 544 and 204 p. 550 show *e* and the left of an *a* at the clipped line end (600 dpi), the same clipping that turns *non* to *nor* three lines above (P2).
 - P40. 1090C–D, 0005 ⟦p4⟧⟦s6⟧: TEI "si omnes inferiores duplices, in superioribus multiplicentur" → "si omnes inferiores duplices, a superioribus multiplicentur". Both printings, p. 548: *a su-* | *perioribus*, clear. The English has "by the higher".
+- P41. 1118C, 0016 ⟦p11⟧⟦s1⟧: TEI "sesquiquar us" → "sesquiquartus". The base has lost the t (208 p. 562, 204 p. 568); pl063 p. 562 has it (*qesquiquartus*, with a wrong first letter).
+- P42. 1118D, 0016 ⟦p13⟧⟦s1⟧: TEI "mox sescupla proportio" → "mox sescupli proportio". pl063 p. 562 *sescupli*, clear at 600 dpi; the base prints *sescupl* and has lost its last letter at the line end (208 p. 562, 204 p. 568), where the room to the margin is that of an i, not of an a. The English has "the proportion of the sextuple". ⚠ The anchor words of f47 in `7746.tsv` quote *sescupla*: change them with the patch.
 
 **Leads for the stints** (seen in passing; the plates were NOT collated for text beyond p. 543, so these are not findings of a collation):
 - 1087B *supradictos extremitates* (both). 1119A *sine ulla rati ordinis permutatione* (both). 1123A *primi anguli* (for *trianguli*?). 1129B *ratarum … figurarum* (both).
@@ -788,3 +807,90 @@ or 18** (⟦p27⟧ gives no numbers for the sesquiquartan), so there is nothing 
 Counted sentence by sentence by script, Latin against English, in all four chunks. The only differences are lexical: *inoffensa* "without stumbling" (0012 ⟦p3⟧⟦s10⟧), *ignota* "unknown" (0011 ⟦p6⟧⟦s32⟧), *ne* "lest". None dropped, none added.
 
 **For stint 6.** Chunk 0015 opens at 1113B, Book II, CAPUT PRIMUM, on p. 560 of both printings; from the title on, the page is owed, with f34–f37.
+
+## Stint 6 (chunks 0015–0016, II.1–II.4, 1113B–1121B)
+
+Pages 560 (from LIBER SECUNDUS) to 564 (to the end of II.4) collated on the 208 copy, word by word and number by number, and read through in pl063, every numeral in both. **No marker fired in the prose.** The TEI differs from the base twice
+(P41, P42). No number in the running text is disproved by its own working. Chunk 0015 opens where 0014 ends (LIBER SECUNDUS. | CAPUT PRIMUM): nothing lost.
+
+**Printing variants (pl063 only; the base stands).** 1114C *proporio* · 1117C *si fuerit medietas* for *fuerint* · 1117D *muliplicis* · 1118C *qesquiquartus* · **1118D *sescupli*** (P42) · 1119C *pyramidicis* for *pyramidis* · 1120A *quemodmodum* · 1120B *postestatem*, *id est unitate* for *id est ex unitate* · some stops
+and commas. No numeral of the prose differs. f34: 128 in pl063, *12* in the base.
+
+### The working
+**II.1, the reduction** (first = least; second = middle − first; third = greatest − first − two seconds):
+| from | second | third | gives | kind | strip |
+|---|---|---|---|---|---|
+| 8, 32, 128 | 32 − 8 = 24 | 128 − 8 − 48 = 72 | 8, 24, 72 | triple | f34 → f35 |
+| 8, 24, 72 | 24 − 8 = 16 | 72 − 8 − 32 = 32 | 8, 16, 32 | double | f36 |
+| 8, 16, 32 | 16 − 8 = 8 | 32 − 8 − 16 = 8 | 8, 8, 8 | equality | f37 |
+
+Every number stated is right, and the prose itself says *128* (⟦p4⟧⟦s2⟧), so the base's *12* in f34 is a lost 8.
+
+**II.2, the three stepped triangles, each statement tested on them.**
+| the text says | in the table | |
+|---|---|---|
+| first double 2 has one sesquialter, 3; 4 has 6 and 9; 8 has 12, 18, 27 | the columns of f38 under 2, 4, 8 | right; 16 has four, 32 five |
+| 3, 9 and 27 have no half | last of each column | right, all odd |
+| 3 has one sesquitertian, 4; nine has 12, 16; twenty-seven has 36, 48, 64 | the columns of f39 | right; 4, 16, 64 have no third part |
+| under the doubles each row doubles; under the triples each triples; under the quadruples each is fourfold | rows of f38, f39, f40 | right with 54 to **108**, and 320 to **1280** |
+| the angular ones are triples, quadruples, quintuples | 1, 3, 9, 27, 81, **243**; 1, 4, 16 … 1024; 1, 5, 25, 125, 625, **3125** | right with these |
+
+So the text itself disproves all four marked misprints: 105 and 1080 by ⟦p17⟧⟦s4⟧–⟦s6⟧, 143 and 2125 by ⟦p17⟧⟦s8⟧. The prose states none of the four numbers: nothing to mark there.
+
+**II.3.** 3 to 2 and 4 to 3 make 4 to 2; 4 to 3 and 6 to 4 make 6 to 3; 12 to 6 and 18 to 12, or 9 to 6 and 18 to 9, make 18 to 6. All as stated.
+
+### Figures
+- **f34–f37**: trace, table and pl063 agree; the base agrees but for f34. Each stands at its words.
+- **f38–f40**: trace, table and both plates agree, all 21 numbers in each, with *105 [read 108], 143 [read 243], 1080 [read 1280], 2125 [read 3125]*: both printings have the wrong figures. The base has lost pieces of several (f38 162; f40 20, 100, 2000, 2500), all whole in pl063. English twins: "Breadth", "An gu la r": they match.
+- **f41–f47**: every arc tested, and every term agrees with its sentence.
+| fig. | outer arc | first small arc | second small arc |
+|---|---|---|---|
+| f41 | 4 to 2 double | 3 to 2 sesquialter | 4 to 3 sesquitertian |
+| f42 | 6 to 3 double | 4 to 3 sesquitertian | 6 to 4 sesquialter |
+| f43 | 18 to 6 triple | 12 to 6 double | 18 to 12 sesquialter |
+| f44 | 18 to 6 triple | 9 to 6 sesquialter | 18 to 9 double |
+| f45 | 12 to 3 quadruple | 9 to 3 triple | 12 to 9 sesquitertian |
+| f46 | 20 to 4 quintuple | 16 to 4 quadruple | 20 to 16 sesquiquartan |
+| f47 | 30 to 5 sextuple | 25 to 5 quintuple | 30 to 25 sesquiquintan |
+
+  f47's *Sesquiquinus* is in both printings; the prose has *sesquiquinto* (1118D), so "Sesquiquintan". *duplus* has a small d in f41 and f42, "double".
+
+### Chunk 0015
+- **S119 · ⟦p2⟧⟦s4⟧–⟦s5⟧ *Namque (ut ait) ex imbri terraque omnia gignuntur et igni*. R?** Both printings, run on in the roman of the text, no italic, no line of its own, no name for *ait*. Rendered word for word. The sentence before promises 4 bodies and only three are named: rain, earth, fire. As printed the words do not scan; *ex imbri terra atque anima
+  gignuntur et igni* would, and would give the fourth, air. That is a conjecture from the metre alone. It recalls Lucretius I.715 (cited from memory, not checked), which names the four in one line but is not this line, so no source is claimed. It construes: no marker. *ejus* is the world's.
+- **S120 · ⟦s7⟧–⟦s8⟧** *trina … imperatione*: the three precepts of I.32, now run backward. ⟦s8⟧ *constabit* has no subject but the *ars* of ⟦s7⟧. *ratio* "account" (stint 4's ruling) twice.
+- **S121 · ⟦s9⟧ *ultimum semper medio detrahamus, et ipsum quidem ultimum, primum terminum collocemus*.** "The last" is the **least**, first in the row (⟦p4⟧⟦s1⟧ *Aufer … ex medio minorem*), though ⟦s8⟧ calls the greatest *extremus*. The greatest is *tertia summa*. Literal; no marker. **⟦s10⟧** *de medietate relicti*: the middle term, "mean".
+- **S122 · ⟦s12⟧ THE CLAIM DOES NOT FOLLOW FROM THE PRECEPTS.** The text says a sesquiquartan goes back first to the sesquitertian, then the sesquialter, then equality. Worked by its own rule, 16, 20, 25 gives 16, 4, 1 (20 − 16; 25 − 16 − 8): a *quadruple* in converted order, not a sesquitertian; turned about, it then goes 1, 3, 9 · 1, 2, 4 · 1, 1, 1. That is
+  I.32 undone, where the sesquiquartan was born from the quadruple. No number is stated and both printings agree: rendered as printed, crux only.
+- **S123 · ⟦s14⟧** *Solertem … experientem*: object, kept in front. **⟦p4⟧⟦s3⟧, ⟦p6⟧⟦s1⟧** *aequitati* "equity" (§0).
+- **S124 · ⟦p10⟧⟦s2⟧ POLARITY.** *nec ulla trepidatione dubitandum*: "with no trepidation to be doubted": *nec ulla* = "and with no". One for one.
+- **S125 · ⟦p11⟧⟦s1⟧ GREEK *ἐννοιόφατον θεώρημα*.** Read letter by letter at 600 dpi in both printings: ε with smooth breathing, ν, ν, ο, ι, ό, φ, α, τ, ο, ν; θ, ε, ώ, ρ, η, μ, α. The TEI is right; no patch. *ἐννοιόφατον* is no Greek word I know. Carried verbatim in the Latin and in the English, as the tier carries Greek. What Nicomachus wrote is not stated here, because
+  I am not sure of it: a question for the print edition. **R?** whether the site should say so in a note. *perficiens, et ad … et ad*: *proficiens* "profiting" may be wanted; both printings *perficiens*, a word: "perfecting, both toward … and toward".
+- **S126 · ⟦s2⟧** *eas quae … continuas jubemur extendere*: the construction shifts, *quae* for *quas*; "those which … we are bidden to extend continuous".
+- **S127 · ⟦s3⟧ *inferaci*.** Both printings. Not a misprint: the ablative of *inferax* "unfruitful", with *labore … maximo*. "[and]" is ours. The lead in §2 is closed.
+- **S128 · ⟦s5⟧, ⟦s7⟧** *dupli … multiplicitas … creet, triplex sit dux sesquitertiorum, quadruplus sesquiquartis*: genitive, then dative; "of", then "for". ⟦s7⟧ POLARITY: *Neque unquam … vel … vel*: one negation. *diminutior* "more diminished" is of size, not of the kind of number.
+- **S129 · ⟦s16⟧** *27 medio carent*: *medium* where ⟦s13⟧ has *medietas*: "a middle". **⟦s18⟧** *talis sit ut … non possit*: the *ut quotienscunque* clause has *invenitur* and *sit*; English indicative.
+- **S130 · ⟦p13⟧⟦s5⟧** *Duodenarius autem … comparatur ad eum*: the nominative hangs, in the English also. *sectione solutus*: 16 has **no** third part, so "loosed from the cutting" (S46). **⟦s10⟧** *Et qui … ejus pars … inveniri nequeat*: the relative before its *ejus*; one negation, "cannot".
+- **S131 · ⟦p17⟧⟦s1⟧** *superparticularium … primos esse multiplices*: "first" of the superparticulars, as *principes* and *dux* said. **⟦s7⟧** *Angulares*: the numbers down the slope, as the label.
+
+### Chunk 0016
+- **S132 · head III** *Quod … ex quibus*: two interrogatives, "Which … from which"; *Quod* is not "that". *superparticularibus* goes with *intervallis* over the ablative absolute.
+- **S133 · ⟦p3⟧⟦s2⟧–⟦s3⟧, both senses of *medietas* in one sentence.** *si fuerint medietas et duplus*: the **half** (3 of 6); *una medietas talis*: the **mean** (4); *duplici et medietate* the half again. *inter duplicem et medium*: *medium* is the half too, but the word is "the middle" and stands so. The base's *fuerint* construes better than pl063's *fuerit*.
+- **S134 · ⟦p7⟧⟦s1⟧–⟦s2⟧ *qui ad 18. Subduplus est*.** The stop falls inside the clause in both printings: 9 is subdouble to 18. The stop and the stamp stay; the English breaks at the same place.
+- **S135 · ⟦p5⟧⟦s2⟧** *continens … species*: "contiguous" (stint 4). **⟦p9⟧⟦s1⟧** *triplex ratio proportionis*: *ratio* beside *proportio* again, "account". *in eas*: "them", with no feminine noun before it; so both.
+- **S136 · ⟦p15⟧⟦s1⟧ *sine ulla rati ordinis permutatione*.** Not a misprint: *rati* is the genitive of *ratus*, "of the fixed order", as 1095A *ratus ordo*. The lead in §2 is closed.
+- **S137 · ⟦p16⟧⟦s4⟧** *nec non de inaequali*: the two negatives make "and also". **⟦s5⟧** *pyramidis* (base), *pyramidicis* (pl063): a first-declension ablative, "pyramids".
+- **S138 · ⟦s7⟧ POLARITY.** *haec interempta consumeret, quas minime constituta infirmaret*: *minime* with *infirmaret*: taken away, arithmetic takes the rest with it; set up, it weakens none of them. If *minime* went with *constituta* it would say the same thing twice.
+- **S139 · ⟦s8⟧ THE SIGNS.** Both printings set *v* and *x* in a small sort; the TEI has *V* and *X*, and so has the English: the signs are the same. *signant de*: "mark … of". **⟦s11⟧** The five strokes are printed as five figures 1 in both; kept. *et cum 10 nihilominus*: "none the less" is the adverb, no negation.
+- **S140 · ⟦s13⟧–⟦s14⟧** *nihil nulli … ex nullorum procreatione*: *nihil* "nothing", *nullus* "no thing", kept apart. **⟦s19⟧** *nihil interest*: "there is nothing between", the literal sense, which the next clause needs, not "it makes no difference".
+- **S141 · ⟦s21⟧, ⟦s24⟧** *quam ipsa est*: feminine, unity, though ⟦s24⟧ opens with *Id … quod*. *potestatem* "power".
+- **S142 · ⟦s25⟧** *ex unitate prima omnium longitudo succrescit*: *prima* may go with *unitate* or with *longitudo*. "from unity, first of all, length grows up" leaves it open.
+- **S143 · ⟦s28⟧** *supraque adeo nihil … ut*: "to such a degree … that"; the moods are mixed as printed. **⟦s29⟧** *sex sese motuum summa conficiat*: literal. *intervallum* "interval" is the dimension from here on, *dimensio* "measurement".
+- **S144 · ⟦s38⟧–⟦s40⟧** *duobus spatiis*: "spaces", though ⟦s40⟧ says *intervallo* of the same thing. *supergreditur* is passive: "is overstepped". The *si* clause is resumed by *constat*; "and" before "the same" is ours in place of the comma.
+- **S145 · ⟦s40⟧** *atomon*: in Latin letters and roman in both printings; italic by our convention for Greek words (§0, *dyada*).
+
+### Negations
+Counted sentence by sentence by script, Latin against English, in both chunks; each mismatch then read. The only differences are lexical: *nec non* "and also" (S137), *nihilominus* "none the less", *expers* "having no share in" (0016 ⟦s37⟧, ⟦s40⟧), *intitubanter* "unfalteringly". None dropped, none added. Numerals compared by script
+sentence by sentence: identical.
+
+**For stint 7.** Chunk 0017 opens at 1121B, CAPUT V, on p. 564 of both printings; from there on the page is owed. Seen in passing, pl063 only: 1121C *ud est id* for *ut*; 1121D *latitudine, sequentium* without *in*; 1122C *post nunc* for *hunc*. The letter D of col. 1121 stands at the opening of CAPUT VI.

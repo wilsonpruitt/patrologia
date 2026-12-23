@@ -1,0 +1,66 @@
+{
+ "_note": "Stint-scoped plate-read record, D2 stint 6 for 7746 (chunks 0015-0016, 1113B-1121B), 2026-12-23. MERGE INTO data/plate-reads.json under works.7746. 'page' and 'scan' are the BASE (208 copy of the second printing), as in file b; the witness is pl063.pdf, same page numbers here.",
+ "7746": {
+  "series": "pl",
+  "volume": 63,
+  "scan": "raw/scans/pl063-w2/patrologiaecurs208unkngoog.pdf; PDF page = (column + 7)/2",
+  "second_witness": "raw/scans/pl063/pl063.pdf; PDF page = (column + 7)/2 on these pages, corners read",
+  "reads": [
+   {
+    "page": "p560",
+    "from": "1113B",
+    "to": "1114D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1113 / 1114",
+    "second_witness_page": "p560",
+    "found": "Collated word by word and number by number on the base; every numeral read in the witness too. From LIBER SECUNDUS to the foot of the page. Every step of the reduction holds. One numeral differs, in f34: 128 in the witness, 12 in the base (its 8 lost; the prose has 128 in both). f35-f37 the same in both. Witness 1114C proporio. The page above LIBER SECUNDUS is stint 5's (file e)."
+   },
+   {
+    "page": "p561",
+    "from": "1115A",
+    "to": "1116D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1115 / 1116",
+    "second_witness_page": "p561",
+    "found": "Collated word by word and number by number on the base; every numeral read in the witness too. No numeral differs. Greek of 1115A read letter by letter at 600 dpi in both: as the TEI has it. Tables f38-f40 the same in both, with 105, 143, 1080, 2125 wrong in both; some figures broken in the base are whole in the witness."
+   },
+   {
+    "page": "p562",
+    "from": "1117A",
+    "to": "1118D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1117 / 1118",
+    "second_witness_page": "p562",
+    "found": "Collated word by word and number by number on the base; every numeral read in the witness too. No numeral differs. Diagrams f41-f46 the same in both, every arc tested. 1118C sesquiquar us (base), qesquiquartus (witness): P41. 1118D sescupl, last letter lost (base, also in the 204 copy p. 568), sescupli (witness): P42. Witness 1117C fuerit, 1117D muliplicis."
+   },
+   {
+    "page": "p563",
+    "from": "1119A",
+    "to": "1120D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1119 / 1120",
+    "second_witness_page": "p563",
+    "found": "Collated word by word and number by number on the base; every numeral read in the witness too. No numeral differs. f47 the same in both, last label Sesquiquinus. Witness 1119C pyramidicis, 1120A quemodmodum, 1120B postestatem and id est unitate without ex."
+   },
+   {
+    "page": "p564",
+    "from": "1121A",
+    "to": "1121B",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1121 / 1122",
+    "second_witness_page": "p564",
+    "found": "Collated word by word and number by number on the base; every numeral read in the witness too. To the end of CAPUT IV (crassitudine solidatur). No word or numeral differs. The rest of the page owed to stint 7."
+   }
+  ]
+ }
+}

@@ -12,7 +12,8 @@ Wilson 2026-12-23: "Yes and opus go" (≈4M; *18 [read 81]* for misprinted numbe
 | 2 | 0001–0003 (1079C–1087D, I.1–9) | 3,036 | none | 5 pages on 208 + witness; every stated sum holds; witness-only slips 1086D 33, 1087D 46; P38 *quodlibet* 1082B, P39 *ea ipsa musica* 1082C pending (by hand, no re-stamp); 22 glossary rows; ≈299K |
 | 3 | 0004–0007 (1087D–1096A, I.10–17) | 3,441 | none | 5 pages on 208 + witness; every sum holds in the base; f03 rosette tested number by number (6272 = 28×224 confirmed; two squares not drawn: crux); witness-only slips 1092A 40, 1094D 13; P40 *a superioribus* 1090D pending; sieve worked skip by skip; *intermitto* "omit" → f92, f93 captions; ≈210K |
 | 4 | 0008–0010 (1096A–1103A, I.18–25) | 2,949 | none | 5 pages on 208 + witness; all part-lists and subtractions hold; 1101A 6 (witness 7); f04, f05 right; no patch (next P41); 1100C *sub propositione* and 1097B *8 vel 9* crux only; 20 glossary rows; ≈257K |
-| 5 | 0011–0014 (1103B–1114A, I.26–32, end of Book I) | 3,229 | none | 6 pages on 208 + witness; f06–f33 all right, f27 81 confirmed; all 13 uses of the three precepts worked; witness-only slips 1103C 8, 1108B clause lost, 1111B 4, f22 16; no patch (next P41); 14 glossary rows |
+| 5 | 0011–0014 (1103B–1114A, I.26–32, end of Book I) | 3,229 | none | 6 pages on 208 + witness; f06–f33 all right, f27 81 confirmed; all 13 uses of the three precepts worked; witness-only slips 1103C 8, 1108B clause lost, 1111B 4, f22 16; no patch (next P41); 14 glossary rows; ≈303K |
+| 6 | 0015–0016 (1113B–1121B, II.1–4) | 2,431 | none | 5 pages on 208 + witness, no numeral differs in the prose; f34–f47 right; the text disproves all four marked misprints of f38/f40; Greek 1115A = TEI in both, read at 600 dpi; P41 *sesquiquartus* 1118C, P42 *sescupli* 1118D pending (⚠ f47's `anchor_words` in the tsv change with P42); 1114B, 1113C crux only; 13 glossary rows |
 
 Stint table: 2 = 0001–0003 · 3 = 0004–0007 · 4 = 0008–0010 · 5 = 0011–0014 · 6 = 0015–0016 · 7 = 0017–0019 · 8 = 0020–0022 · 9 = 0023–0025 · 10 = 0026–0028 · 11 = 0029–0031.
 
@@ -29,3 +30,5 @@ Stint table: 2 = 0001–0003 · 3 = 0004–0007 · 4 = 0008–0010 · 5 = 0011�
 - 2026-12-23 1097B *ut 8 vel 9*: crux only. 9 is truly diminished, so the text does not disprove it; 7745's "8, or 14" is cited there.
 - 2026-12-23 *ratio* beside *proportio* (1102C): "account" STANDS; "ratio" stays barred.
 - 2026-12-23 1112A *paribus multiplicatis* "the equals multiplied": ACCEPTED, no marker (*par* "equal" is a sense of the word, and the chapter starts from *termini aequales*).
+- 2026-12-23 1115A *ἐννοιόφατον*: printed so in both, carried verbatim, crux only; no page note, since we cannot say what it should be.
+- 2026-12-23 1113C (four bodies, three named) and 1114B (the sesquiquartan's reduction): crux only, both construe.
