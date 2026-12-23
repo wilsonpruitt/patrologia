@@ -74,7 +74,7 @@ const clLabel = (k, lang) => {
   return `<span class="cl-label">${lang === 'la' ? 'Vers.' : /-/.test(n) ? 'Verses' : 'Verse'} ${n}. \u2014</span> `;
 };
 const NOTE_SEQ = /\[(n|nt|cn|fn|vl|cl): ([^\]]*)\]/g;
-const inNoteSeq = (k, t) => k === 'vl' ? /^[0-9]+\*?\+\s*\|/.test(t) : (k !== 'cn' || /^(?:\*{1,3}|[a-z])\s*\|/.test(t));
+const inNoteSeq = (k, t) => k === 'vl' ? /^(?:[0-9]+\*?|[a-z]|†)\+\s*\|/.test(t) : (k !== 'cn' || /^(?:\*{1,3}|[a-z])\s*\|/.test(t));
 function labelClTwins(engRaw, latRaw) {
   if (!latRaw.includes('[cl: ')) return engRaw;
   const lat = [...latRaw.matchAll(NOTE_SEQ)].filter(m => inNoteSeq(m[1], m[2]));
@@ -350,6 +350,11 @@ function inlineHtml(s, { anchorIds, state }) {
     // "Floss, var. lect." / "Floss, notae", so no reader takes it for Migne's (ruling 2026-09-16).
     .replace(/\[vl: ([0-9]+\*?)\+? \| ([^\]]*)\]/g, (_, n, note) =>
       `<span class="${noteCls(note, 'floss')}" title="${esc(`Floss's variant reading (${n.replace(/\*/g, '\u2217')}) at the foot of this page — the codex's reading; his printed text stands`)}"><span class="floss-label">Floss, var. lect.</span> ${ital(note)}</span>`)
+    // [vl: a | …], letter or dagger key: the marginal readings of GLAREANUS's edition, which Migne sets at the foot (7748 De musica, 2026-12-23)
+    .replace(/\[vl: ([a-z]|†)\+? \| ([^\]]*)\]/g, (_, n, note) =>
+      `<span class="${noteCls(note, 'floss')}" title="${esc(`A note (${n}) from the margin of Glareanus's edition, set by Migne at the foot of this page; his printed text stands`)}"><span class="floss-label">Glareanus</span> ${ital(note)}</span>`)
+    // [sg: sNN]: a musical sign Migne prints in the sentence, as a tracing of his type (data/plate-figures/<idno>/sNN.svg)
+    .replace(/\[sg: (s\d{2,3})\]/g, (_, id) => signHtml(id))
     .replace(/\[fn: ([a-z]+|\*) \| ([^\]]*)\]/g, (_, n, note) =>
       `<span class="${noteCls(note, 'floss')}" title="${esc(`Floss's note (${n.replace(/\*/g, '\u2217')}) at the foot of this page — the editor's, not Migne's`)}"><span class="floss-label">Floss, notae</span> ${ital(note)}</span>`)
     // [fn: 28 | …]: a NUMBERED editor's note at the foot of the page (Victorine tier A, 2026-12-14: notes Migne reprints
@@ -377,6 +382,19 @@ function inlineHtml(s, { anchorIds, state }) {
 const FIG_LINE = /^((?:⟦[^⟧]*⟧ ?)*)\[fig: ([a-z0-9]+) \| ?([^\]]*)\]\s*$/;
 const figSrcDir = path.join(ROOT, 'data/plate-figures', String(idno));
 const usedFigs = new Set();
+// signs: id → what the text calls it (caption_la of <idno>.signs.tsv), used as the tooltip and for screen readers
+const signTsv = path.join(ROOT, 'data/plate-figures', `${idno}.signs.tsv`);
+const SIGNS = new Map(!fs.existsSync(signTsv) ? [] : fs.readFileSync(signTsv, 'utf8').split('\n').filter(l => l.trim() && !l.startsWith('#')).slice(1)
+  .map(l => l.split('\t')).map(c => [c[0].trim(), (c[6] || '').trim()]));
+function signHtml(id) {
+  if (!SIGNS.has(id) || !fs.existsSync(path.join(figSrcDir, `${id}.svg`))) {
+    console.error(`sign ${id}: no row in ${idno}.signs.tsv or no trace (python3 scripts/trace-figure.py ${idno} ${id} --signs)`);
+    process.exit(1);
+  }
+  usedFigs.add(id);
+  const what = esc(`Musical sign: ${SIGNS.get(id)}`);
+  return `<img class="plate-sign" src="fig/${id}.svg" alt="${what}" title="${what}">`;
+}
 function figureHtml(m, opts) {
   const [, stamps, id, cap] = m;
   const svg = path.join(figSrcDir, `${id}.svg`), twin = path.join(figSrcDir, `${id}.en.html`);
@@ -1056,6 +1074,7 @@ css += `
 .plate-fig table { margin: 0 auto; border-collapse: collapse; font-size: .8rem; line-height: 1.15; }
 .plate-fig td { border: 1px solid var(--encre); padding: 1px 4px; text-align: center; vertical-align: top; }
 .plate-fig .plate-link { font-size: .75rem; }
+.plate-sign { vertical-align: middle; margin: 0 .1em; }
 .plate-fig .fig-read { font-size: .85em; color: var(--maroquin-texte); white-space: nowrap; }
 .col-rules:has(.plate-fig) > div { min-width: 0; } /* a wide table scrolls inside its own column instead of widening the grid */
 /* PL verse mode (translation-style.md LV6): one printed line per row; the TEI's indent */
@@ -1096,7 +1115,7 @@ css += `
   ::highlight(sentence) { background-color: rgba(195,163,67,.30); }
   ::highlight(lookup) { background-color: rgba(156,196,168,.26); }
   /* plate figures are black potrace lines on transparent: turn them to toned-paper lines */
-  .plate-fig img { filter: invert(.88) sepia(.25); }
+  .plate-fig img, .plate-sign { filter: invert(.88) sepia(.25); }
 }
 `;
 fs.writeFileSync(path.join(SITE, 'styles.css'), css);

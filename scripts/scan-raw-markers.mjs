@@ -33,7 +33,7 @@ const SITE = sdi > 0 ? path.resolve(process.argv[sdi + 1]) : path.join(ROOT, 'si
 // Every inline marker in the vocabulary. Grown by attestation, like every other
 // list in this repo — add one here the same commit you add it to a builder.
 // cl = Clichtove's commentary (A7, 11514); ntcl = the builder's internal label form of its English [nt:] twin.
-const MARKERS = ['n', 'nt', 'f', 'sic', 'ed', 'var', 'lat', 'cj', 'gr', 'cn', 'vl', 'fn', 'b', 'bid', 'fig', 'cl', 'ntcl'];
+const MARKERS = ['n', 'nt', 'f', 'sic', 'ed', 'var', 'lat', 'cj', 'gr', 'cn', 'vl', 'fn', 'b', 'bid', 'fig', 'cl', 'ntcl', 'sg'];
 // ⟦pN⟧/⟦sN⟧ (Phase 0, V2-PLAN.md) carry no colon; the ⟦ glyph is the tell.
 const RAW = new RegExp(`\\[(?:${MARKERS.join('|')}):|⟦`, 'g');
 

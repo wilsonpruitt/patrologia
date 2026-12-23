@@ -3,7 +3,8 @@
 
 Usage: python3 scripts/trace-figure.py <textIdno> <id> [<id> ...]
        python3 scripts/trace-figure.py <textIdno> --all
-       options: --scan <pdf>       override the scan (default: raw/scans/plNNN/plNNN.pdf from the work's volume)
+       options: --signs           the inline musical signs of <idno>.signs.tsv (7748), bbox at 1200 dpi
+                --scan <pdf>       override the scan (default: raw/scans/plNNN/plNNN.pdf from the work's volume)
                 --threshold N      ink threshold, 0-255 (default 150, the value the 2026-12-02 figure test used)
 
 Reads data/plate-figures/<idno>.tsv (columns: id page col bbox kind anchor_words caption_la note), renders each
@@ -22,6 +23,7 @@ from PIL import Image, ImageOps
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DPI = 400
 MARGIN = 20
+SIGNS = {'on': False}   # --signs: read <idno>.signs.tsv (one printed sign per row); bbox in pixels at 1200 dpi, thin margin, fine detail kept
 DISPLAY_SCALE = 1.5   # SVG drawn at 1.5x the size Migne printed it
 
 
@@ -38,6 +40,7 @@ def parse_args(argv):
         if a == '--scan': scan = argv[i + 1]; i += 2; continue
         if a == '--threshold': thr = int(argv[i + 1]); i += 2; continue
         if a == '--all': want_all = True; i += 1; continue
+        if a == '--signs': SIGNS['on'] = True; i += 1; continue
         if idno is None: idno = a
         else: ids.append(a)
         i += 1
@@ -79,9 +82,10 @@ def trace(row, scan, thr, outdir):
     if x1 <= x0 or y1 <= y0:
         die(f"line {row['id']}: empty bbox {row['bbox']}")
     page = int(row['page'])
+    dpi, margin = (1200, 6) if SIGNS['on'] else (DPI, MARGIN)
     with tempfile.TemporaryDirectory() as tmp:
         prefix = os.path.join(tmp, 'crop')
-        subprocess.run(['pdftoppm', '-f', str(page), '-l', str(page), '-r', str(DPI),
+        subprocess.run(['pdftoppm', '-f', str(page), '-l', str(page), '-r', str(dpi),
                         '-x', str(x0), '-y', str(y0), '-W', str(x1 - x0), '-H', str(y1 - y0),
                         '-gray', '-png', '-singlefile', scan, prefix], check=True)
         im = Image.open(prefix + '.png').convert('L')
@@ -89,8 +93,8 @@ def trace(row, scan, thr, outdir):
         box = ImageOps.invert(bw.convert('L')).getbbox()
         if box is None:
             die(f"{row['id']}: the crop is blank (page {page}, bbox {row['bbox']}) - the bbox is wrong")
-        box = (max(0, box[0] - MARGIN), max(0, box[1] - MARGIN),
-               min(bw.width, box[2] + MARGIN), min(bw.height, box[3] + MARGIN))
+        box = (max(0, box[0] - margin), max(0, box[1] - margin),
+               min(bw.width, box[2] + margin), min(bw.height, box[3] + margin))
         bw = bw.crop(box)
         pbm = os.path.join(tmp, 'crop.pbm')
         bw.save(pbm)
@@ -101,13 +105,13 @@ def trace(row, scan, thr, outdir):
         # page rendered ~10x; caught in the first built A8 page, 2026-12-02). --resolution 267 = 400 dpi / 1.5, so the
         # SVG's width/height are 1.5x the PRINTED size: figure letters come out about the height of the body text.
         subprocess.run(['potrace', '-s', '--turdsize', '8', '--alphamax', '1.0', '--opttolerance', '0.4',
-                        '--resolution', str(round(DPI / DISPLAY_SCALE)), '-o', out, pbm], check=True)
+                        '--resolution', str(round(dpi / DISPLAY_SCALE)), '-o', out, pbm], check=True)
     return out, bw.size
 
 
 def main():
     idno, ids, scan, thr, want_all = parse_args(sys.argv[1:])
-    tsv = os.path.join(ROOT, 'data/plate-figures', f'{idno}.tsv')
+    tsv = os.path.join(ROOT, 'data/plate-figures', f"{idno}{'.signs' if SIGNS['on'] else ''}.tsv")
     if not os.path.exists(tsv): die(f'no figure rows for {idno} ({os.path.relpath(tsv, ROOT)})')
     rows = read_rows(tsv)
     by_id = {r['id']: r for r in rows}

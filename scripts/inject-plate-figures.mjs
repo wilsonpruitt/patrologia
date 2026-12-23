@@ -58,7 +58,7 @@ const fold = s => (PG ? s.normalize('NFC').replace(/ς/g, 'σ') : s).replace(/æ
   .replace(/[‘’]/g, "'").replace(/[“”]/g, '"').toLowerCase();
 const APPARATUS = PG
   ? /\[(?:[0-9]{3,5}[A-D]?|n: [^\]]*|nt: [^\]]*|f: [^\]]*|cn: [^\]]*|vl: [^\]]*|fn: [^\]]*|fig: [^\]]*|b: *[A-D]|bid:[a-z0-9]+|sic: [^\]]*|ed: [^\]]*|var: [^\]]*|lat: [^\]]*|cj: [^\]]*|d: [^\]]*)\]/g
-  : /\[(?:[0-9]{3,5}[A-D]?|n: [^\]]*|nt: [^\]]*|f: [^\]]*|cn: [^\]]*|vl: [^\]]*|fn: [^\]]*|fig: [^\]]*)\]/g;
+  : /\[(?:[0-9]{3,5}[A-D]?|n: [^\]]*|nt: [^\]]*|f: [^\]]*|cn: [^\]]*|vl: [^\]]*|fn: [^\]]*|fig: [^\]]*|sg: [^\]]*)\]/g;
 function searchView(body) {
   const skip = new Uint8Array(body.length);
   for (const m of body.matchAll(APPARATUS)) skip.fill(1, m.index, m.index + m[0].length);

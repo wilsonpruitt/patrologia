@@ -118,7 +118,7 @@ for (const c of manifest.chunks) {
   // So the split is by WHAT THE NOTE SAYS, not by which glyph keys it: numbered conjectures
   // stay Latin-only; the asterisk and letter layers get a translated [nt: …] twin.
   // A [vl:] joins only when its key carries `+` (a prose variant note, Wilson 2026-09-17); a bare reading stays Latin-only.
-  const inSequence = n => n.kind === 'vl' ? /^[0-9]+\*?\+\s*\|/.test(n.text) : (n.kind !== 'cn' || /^(?:\*{1,3}|[a-z])\s*\|/.test(n.text));
+  const inSequence = n => n.kind === 'vl' ? /^(?:[0-9]+\*?|[a-z]|†)\+\s*\|/.test(n.text) : (n.kind !== 'cn' || /^(?:\*{1,3}|[a-z])\s*\|/.test(n.text));
   const latNotes = [...lat.body.matchAll(anyNoteRe)].map(m => ({ kind: m[1], text: m[2].replace(/\s+/g, ' ').trim() })).filter(inSequence);
   const engNotes = [...eng.body.matchAll(anyNoteRe)].map(m => ({ kind: m[1], text: m[2].replace(/\s+/g, ' ').trim() })).filter(n => n.kind !== 'vl');
 
@@ -218,7 +218,7 @@ for (const c of manifest.chunks) {
   if (/\[(?:vl|fn): /.test(eng.body))
     errs.push(`${name}: [vl:]/[fn:] marker found in the ENGLISH chunk — Floss's apparatus belongs to the Latin only (a NOTAE's English is [nt: …])`);
   for (const m of [...lat.body.matchAll(vlRe)])
-    if (!/^[0-9]+\*?\+? \| \S/.test(m[1])) errs.push(`${name}: [vl: ${m[1]}] is malformed — the form is [vl: <Floss's raised number>[+ if prose] | <his note>]`);
+    if (!/^(?:[0-9]+\*?|[a-z]|†)\+? \| \S/.test(m[1])) errs.push(`${name}: [vl: ${m[1]}] is malformed — the form is [vl: <Floss's raised number>[+ if prose] | <his note>]`);
   for (const m of [...lat.body.matchAll(fnRe)])
     if (!/^(?:[a-z]+|[0-9]+|\*) \| \S/.test(m[1])) errs.push(`${name}: [fn: ${m[1]}] is malformed — the form is [fn: <Floss's raised letter, or * outside any sequence> | <his note>]`);
   // 9b′. Clichtove's commentary (A7): [cl: <prosa roman>:<VERS. key as printed> | …], LATIN-ONLY; its English is [nt:].
@@ -264,6 +264,13 @@ for (const c of manifest.chunks) {
       if (!f.cap && engFigs[i].cap) errs.push(`${name}: [fig: ${f.id}] has no caption in the Latin but the English supplies one ("${engFigs[i].cap}")`);
     });
   }
+
+  // 9d. [sg: sNN] — a musical SIGN Migne prints inside a sentence (7748; data/plate-figures/<idno>.signs.tsv), shown as a small
+  // tracing. Same ids, same order, in both languages: the reader of either column must see every sign the sentence points to.
+  const sgRe = / ?\[sg: ([^\]]*)\]/g;
+  const latSg = [...lat.body.matchAll(sgRe)].map(m => m[1].trim()), engSg = [...eng.body.matchAll(sgRe)].map(m => m[1].trim());
+  if (latSg.join(',') !== engSg.join(',')) errs.push(`${name}: musical signs differ — Latin [${latSg.join(', ')}], English [${engSg.join(', ')}]`);
+  for (const s of latSg) if (!/^s\d{2,3}$/.test(s)) errs.push(`${name}: [sg: ${s}] is malformed — the form is [sg: s01]`);
 
   // 10. Pattern-13 [ed: …] — the EDITION's own voice, used where the digitization
   // has lost text the plate carries. English-only, never empty, and its content must
@@ -335,7 +342,7 @@ for (const c of manifest.chunks) {
     // the English had lost words it never had.
     .replace(cnRe, '').replace(vlRe, '').replace(fnRe, '').replace(clRe, '')
     // a [fig:] caption is apparatus on both sides (the Latin's letters and the English's translation of them)
-    .replace(figRe, '')
+    .replace(figRe, '').replace(sgRe, '')
     // [gr: …] is our English-only apparatus (E19): not the author's word count, like [ed:]/[var:]
     .replace(/\[gr: [^\]]*\]/g, '');
   // The English twin of a [cn: …] is apparatus on both sides: the Latin's is stripped

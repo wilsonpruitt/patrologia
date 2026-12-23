@@ -124,7 +124,7 @@ const fold = s => s
 // Everything in brackets is apparatus that can fall in the MIDDLE of an anchor phrase
 // ([1148A] column marks, [n: …] citations, an earlier [cn: …]) — invisible to the plate
 // reader, so it must be invisible to the search too.
-const APPARATUS = /\[(?:[0-9]{3,5}[A-D]?|n: [^\]]*|nt: [^\]]*|f: [^\]]*|cn: [^\]]*|vl: [^\]]*|fn: [^\]]*|cl: [^\]]*)\]/g;
+const APPARATUS = /\[(?:[0-9]{3,5}[A-D]?|n: [^\]]*|nt: [^\]]*|f: [^\]]*|cn: [^\]]*|vl: [^\]]*|fn: [^\]]*|cl: [^\]]*|sg: [^\]]*)\]/g;
 // Whitespace is dropped from the view entirely, not merely collapsed: Migne sets French
 // spacing before ; : ? » and the TEI does not, and an anchor read off the plate carries
 // his spacing. Matching on letters alone removes a whole class of false misses that have
@@ -159,7 +159,7 @@ for (const [i, line] of lines.slice(1).entries()) {
   if (!LAYERS.has(layer)) layerErrors.push(`line ${i + 2}: layer "${layer}" is not cn / vl / fn / vl-prose / cl`);
   else if (layer === 'cl' && !CL_KEY.test(note_no)) layerErrors.push(`line ${i + 2}: a [cl:] key is <prosa roman>:<VERS. key as printed> (XVII:58, XI:38-39, XIII:end), not "${note_no}"`);
   else if (layer === 'cl' && !/\|/.test(anchor_words || '')) layerErrors.push(`line ${i + 2}: a [cl:] anchor is "<lemma> | <last words of its line>", not "${anchor_words}"`);
-  else if ((layer === 'vl' || layer === 'vl-prose') && !/^[0-9]+\*?$/.test(note_no)) layerErrors.push(`line ${i + 2}: a [vl:] key is Floss's raised number (optionally starred, e.g. 14*: outside any sequence), not "${note_no}"`);
+  else if ((layer === 'vl' || layer === 'vl-prose') && !/^(?:[0-9]+\*?|[a-z]|†)$/.test(note_no)) layerErrors.push(`line ${i + 2}: a [vl:] key is Floss's raised number (optionally starred, e.g. 14*: outside any sequence), or a raised letter / dagger (Glareanus in 7748), not "${note_no}"`);
   else if (layer === 'fn' && !/^(?:[a-z]+|[0-9]+|\*)$/.test(note_no)) layerErrors.push(`line ${i + 2}: an [fn:] key is Floss's raised letter(s) (or a lone * outside any sequence), not "${note_no}"`);
   rows.push({ line: i + 2, page, col, note_no, note_text, anchor: anchor_words || '', found: (anchor_in_our_latin || '').trim(), layer });
 }
@@ -211,6 +211,8 @@ for (const r of rows) {
   // ⭐ fn '*' (2026-12-08, 9174 0096A): a Floss NOTA keyed by an asterisk, outside any sequence; the anchor shows a bare raised *.
   const m = r.layer === 'fn' && r.note_no === '*' ? r.anchor.match(MARKER_ASTERISK)
           : r.layer === 'fn' || letterAbsent ? r.anchor.match(r.layer === 'fn' ? markerFnFor(r.note_no) : MARKER_FN)
+          // vl letters and daggers (7748 De musica, Glareanus's marginal readings, 2026-12-23): absent from our TEI, parenthesised in the anchor
+          : (r.layer === 'vl' || r.layer === 'vl-prose') && /^(?:[a-z]|†)$/.test(r.note_no) ? r.anchor.match(/\s*\(([a-z]|†)\)/)
           : /^\*{1,3}$/.test(r.note_no) ? r.anchor.match(MARKER_ASTERISK)
           : isLetterKey ? r.anchor.match(MARKER_LETTER)
           : r.anchor.match(MARKER_IN_ANCHOR);

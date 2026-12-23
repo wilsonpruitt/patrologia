@@ -897,6 +897,7 @@ a { color: inherit; }
 .plate-fig table { margin: 0 auto; border-collapse: collapse; font-size: .8rem; line-height: 1.15; }
 .plate-fig td { border: 1px solid var(--encre); padding: 1px 4px; text-align: center; vertical-align: top; }
 .plate-fig .plate-link { font-size: .75rem; }
+.plate-sign { vertical-align: middle; margin: 0 .1em; }
 .plate-fig .fig-read { font-size: .85em; color: var(--maroquin-texte); white-space: nowrap; }
 .col-rules:has(.plate-fig) > div { min-width: 0; } /* a wide table scrolls inside its own column instead of widening the grid */
 /* PL verse mode (translation-style.md LV6): one printed line per row; the TEI's indent */
@@ -937,5 +938,5 @@ a { color: inherit; }
   ::highlight(sentence) { background-color: rgba(195,163,67,.30); }
   ::highlight(lookup) { background-color: rgba(156,196,168,.26); }
   /* plate figures are black potrace lines on transparent: turn them to toned-paper lines */
-  .plate-fig img { filter: invert(.88) sepia(.25); }
+  .plate-fig img, .plate-sign { filter: invert(.88) sepia(.25); }
 }

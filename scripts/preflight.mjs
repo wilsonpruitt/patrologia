@@ -289,6 +289,12 @@ run('plate figures — every figure row is in its chunks, traced, and beside its
       const p = path.join(ROOT, 'site/pl', String(m.volume), slug);
       if (fs.existsSync(path.join(p, 'index.html'))) page = p;
     }
+    const sgf = path.join(dir, `${idno}.signs.tsv`);               // the inline musical signs of the same work
+    for (const id of !fs.existsSync(sgf) ? [] : fs.readFileSync(sgf, 'utf8').split('\n').filter(l => l.trim() && !l.startsWith('#')).slice(1).map(l => l.split('\t')[0].trim())) {
+      if (!latin.includes(`[sg: ${id}]`)) bad.push(`${idno} ${id} — a sign in ${idno}.signs.tsv that no Latin chunk carries`);
+      else if (!fs.existsSync(path.join(dir, idno, `${id}.svg`))) bad.push(`${idno} ${id} — sign without a trace`);
+      else if (page && !fs.existsSync(path.join(page, 'fig', `${id}.svg`))) bad.push(`${idno} ${id} — sign not beside its built page (rebuild)`);
+    }
     for (const id of ids) {
       figs++;
       if (!latin.includes(`[fig: ${id} |`)) { bad.push(`${idno} ${id} — in the tsv but not in the Latin chunks (the injector skipped it: re-chunk and read its warning)`); continue; }
@@ -320,7 +326,7 @@ run('plate figures (PG) — every figure row is in the Greek + English chunks, t
   const bad = []; let figs = 0, works = 0;
   const reg = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/pg-works.json'), 'utf8')).works;
   const kt = new Map([...fs.readFileSync(path.join(ROOT, 'scripts/kt-to-site.py'), 'utf8').matchAll(/^\s*'([a-z0-9-]+)':\s*dict\([^\n]*?\bkey='([^']+)'/gm)].map(m => [m[1], m[2]]));
-  for (const f of fs.readdirSync(dir).filter(f => f.endsWith('.tsv') && !f.endsWith('.rules.tsv') && !/^[0-9]+\.tsv$/.test(f))) {
+  for (const f of fs.readdirSync(dir).filter(f => f.endsWith('.tsv') && !/^[0-9]+\.[a-z]+\.tsv$/.test(f) && !/^[0-9]+\.tsv$/.test(f))) {
     const name = f.replace('.tsv', '');
     const ids = fs.readFileSync(path.join(dir, f), 'utf8').split('\n').filter(l => l.trim() && !l.startsWith('#')).slice(1)
       .map(l => l.split('\t')[0].trim()).filter(Boolean);

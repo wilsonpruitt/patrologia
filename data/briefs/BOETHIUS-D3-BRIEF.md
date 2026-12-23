@@ -1,7 +1,7 @@
 # Brief: Boethius Tier D, D3 *De musica libri quinque* (text 7748, work 2755), PL 63.1167C–1300B. THE LAST BOETHIUS WORK
 
-Written 2026-12-23 (Opus orchestrator) after all 67 pages were opened and every table, diagram and foot note counted. ⬜ **NOT STARTED: needs Wilson's "which model,
-and go" and the two rulings below.** 34,158 words (TEI), 35 chunks (dry chunk, 35,146 with heads, 476 column marks). Five books, 116 chapters.
+Written 2026-12-23 (Opus orchestrator) after all 67 pages were opened and every table, diagram and foot note counted. ✅ **Wilson 2026-12-23: "yes on all"** (rulings A and B as
+recommended; Opus, ≈6M). 34,158 words (TEI), 35 chunks (dry chunk, 35,146 with heads, 476 column marks). Five books, 116 chapters.
 It runs exactly as D2 did: `data/briefs/BOETHIUS-D2-BRIEF.md` and `translate/boethius-d2/{RUN,STINT}.md` are binding wherever this brief is silent.
 
 ## What the TEI lacks (orchestrator's count, 208 printing, 150 dpi; stint 1's inventory at 400 dpi is the authority)
@@ -26,7 +26,7 @@ a blank (or a bare *T*). The witness lacks some and misprints others: both print
 *Quae hic luto tribus figuris …* (1259), *Diapason totius distantiae …* (1265–1266) and *Henrici Glareani speculatio* (1271) are not: they go in as captions of their figures.
 ⚠ Two `<LACUNA>` tags in the TEI (1240D–1241C, 1259D): the words inside are kept by the chunker; stint 1 checks both places at the plate.
 
-## ⬜ RULINGS OWED (Wilson)
+## ✅ RULED (Wilson 2026-12-23, both as recommended)
 **A. The musical signs in the sentences.** Recommended: each is shown as a small tracing of the printed sign, in its place in both columns (new inline marker `[sg: sNN]`, one small addition to the page builder,
 verifier, raw-marker scan and lookup). Unicode has some ancient notation, but Migne's sorts are makeshift and a typed character would be our interpretation.
 **B. The two tables of signs (1279–1280, 18 strings × 8 modes, two signs each; 1281–1282, the stair of modes).** Recommended: tracings, with modes and string names given as text in both languages and the signs left to the
