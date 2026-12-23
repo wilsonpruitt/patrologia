@@ -1,0 +1,66 @@
+{
+ "_note": "Stint-scoped plate-read record, D2 stint 2 for 7746 (chunks 0001-0003, 1079C-1087D), 2026-12-23. MERGE INTO data/plate-reads.json under works.7746. Here 'page' and 'scan' are the BASE (208 copy of the second printing); the witness is pl063.pdf. In file a the scan is pl063.pdf: on pp. 543-547 the two page numbers are the same.",
+ "7746": {
+  "series": "pl",
+  "volume": 63,
+  "scan": "raw/scans/pl063-w2/patrologiaecurs208unkngoog.pdf; PDF page = (column + 7)/2",
+  "second_witness": "raw/scans/pl063/pl063.pdf; PDF page = (column + 7)/2 on these pages, corners read; third copy patrologiaecurs204unkngoog.pdf p550 (1081/1082) opened for 1082B and 1082C only",
+  "reads": [
+   {
+    "page": "p543",
+    "from": "1079C",
+    "to": "1080D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1079 / 1080",
+    "second_witness_page": "p543",
+    "found": "From LIBER PRIMUS to the foot (I.1, Inter omnes to incorporea sunt) collated word by word on the base, read through in the witness; no numeral; no printing difference. The Praefatio above is stint 1's (file a)."
+   },
+   {
+    "page": "p544",
+    "from": "1081A",
+    "to": "1082D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1081 / 1082",
+    "second_witness_page": "p544",
+    "found": "Collated word by word on the base, read through in the witness. No numeral. Base 1082B quodlibet, 1082C ea ipsa (clipped at the line end), against the TEI's quolibet and et ipsa: P38, P39 pending. Witness slips: 1081D infinitatum, 1082A rationcinationis, 1082B quolibet and videntur, 1082D quanta."
+   },
+   {
+    "page": "p545",
+    "from": "1083A",
+    "to": "1084D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1083 / 1084",
+    "second_witness_page": "p545",
+    "found": "Collated word by word and number by number on the base; every numeral (1084A-D: 8, 4, 4, 3, 7, 3, 7, 4, 4, 5, 3, 7, 3, 4) read in the witness too, none differs. Witness 1083C constant for constent. 1084A latus in both."
+   },
+   {
+    "page": "p546",
+    "from": "1085A",
+    "to": "1086D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1085 / 1086",
+    "second_witness_page": "p546",
+    "found": "Collated word by word and number by number on the base; every numeral read in the witness too. One differs: 1086D the row 1, 2, 4, 8, 16, 32, 64 has 33 for 32 in the witness; the base has 32, which is right. Witness 1085A gemmae, 1085C cunctarum."
+   },
+   {
+    "page": "p547",
+    "from": "1087A",
+    "to": "1087D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1087 / 1088",
+    "second_witness_page": "p547",
+    "found": "Col. 1087 to the end of I.9 collated word by word and number by number on the base; every numeral read in the witness too. One differs: 1087D quater 46 in the witness, 16 in the base (4 x 16 = 64). Witness 1087C octis for octies. 1087B supradictos extremitates in both. I.10 (from CAPUT X) and col. 1088 owed to stint 3."
+   }
+  ]
+ }
+}

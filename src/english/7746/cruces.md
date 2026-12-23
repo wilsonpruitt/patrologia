@@ -129,6 +129,35 @@ first occurrence. Never a modern word the Latin does not say (prime, square root
 | *animus; mens; anima* | mind; mind; soul | | tier ruling |
 | *quoties, quotiens; quotus* | as often as; which in order | | |
 
+### Added by stint 2 (0001–0003)
+| Latin | English | first | note |
+|---|---|---|---|
+| *essentia* | essence | 1081A | tier word |
+| *finis* | boundary | 1081A | kept from *terminus* "term", *limes* "limit". *termino* (verb) "bound" |
+| *modus* (of a stop set to division) | bound | 1081C | not "measure" (*mensura*), not "limit". Elsewhere *modus* "manner" (1084B) |
+| *dispositio* among the categories | disposition | 1080D | everywhere else "arrangement" |
+| *solertia* | shrewdness | 1079D | 7745. The Praefatio's *mercatorum solertia* is "skill of merchants" |
+| *dimensio* | measurement | 1081D | 7745, 7764 |
+| *pernosco; vestigo; indagatrix* | come to know; track; tracker | 1081B, 1079D, 1081D | |
+| *conditor* | founder | 1082A | 7747 |
+| *denominativus; denomino* | a denominative; denominate | 1082B, 1086B | with *denominatio* |
+| *antecedens (numerus); ratiocinatio* | antecedent; reasoning | 1082C; 1082A | |
+| *similis; dissimilis; dispar; diversus* | similar; dissimilar; unlike; diverse | 1083B–C | |
+| *diffinitio, definitio* | definition | 1083D | the plate has both spellings |
+| *intercido* | fall between | 1083D | |
+| *passio* | passion | 1084A | tier; what a kind undergoes |
+| *trina, gemina (divisio, partitio)* | threefold, twofold | 1084A | |
+| *princeps; principalis; principalitas* | prince; principal; principality | 1084C, 1083B, 1085A | |
+| *incrementum; augmentum; crementum* | increment; increase; increase | 1085A, 1081C, 1087A | |
+| *summitas* | summit | 1085C | 7745; the same English as *cacumen*. They never stand together |
+| *super* (of terms on either side of a middle) | beyond | 1085B | *supra* "above" (1085B, of a column). *superior* "higher" stands |
+| *respondeo; responsio; converto* | answer; answering; convert | 1086B–C | of parts that name each other's quantity |
+| *quota pars … tantam* | whichever part in order … so great | 1086B | |
+| *generatio; genitura; progenies; genitrix; procreo* | generation; begetting; offspring; parent; procreate | 1086A, 1083C, 1087A, 1085C, 1085A | |
+| *in se (semetipsum) multiplico* | multiply into each other; into itself | 1087B | *octies, bis* "eight times, twice": the Latin adverbs, no sign implied |
+| *contractior* | more contracted | 1087A | |
+| *limes* | limit | 1086C | first occurrence is here, not 1097D |
+
 ## §1. CONVENTIONS
 
 1. **Base.** Our TEI follows the **second printing** (`pl063-w2`: the 208 and 204 copies are one printing). Evidence: it repeats that printing's lost
@@ -200,6 +229,10 @@ sets the words after a figure flush, without an indent. Two of them fall inside 
 - P35. 1149B: missing column anchor, both printings: B stands beside the diagram Discontinua just above these words, so they are the first of the band
 - P36. 1151D: missing column anchor, both printings: D stands beside the strips just above these words, so they are the first of the band
 - P37. 1155D: missing column anchor, both printings: D stands beside the last diagram above the chapter head, so they are the first of the band
+
+**PENDING, for the fold** (found after the stamps; the Latin chunks are NOT edited; the English already renders the plate):
+- P38. 1082B, 0001 ⟦p2⟧⟦s39⟧: TEI "secum aliud quolibet inferunt" → "secum aliud quodlibet inferunt". Both copies of the second printing have *quodlibet* (208 p. 544, 204 p. 550); *quolibet* is in pl063 only (p. 544). The base construes ("anything else whatever"), so it stands.
+- P39. 1082C, 0001 ⟦p2⟧⟦s49⟧: TEI "sed etiam et ipsa musica modulatio" → "sed etiam ea ipsa musica modulatio". pl063 p. 544 *ea* clear; 208 p. 544 and 204 p. 550 show *e* and the left of an *a* at the clipped line end (600 dpi), the same clipping that turns *non* to *nor* three lines above (P2).
 
 **Leads for the stints** (seen in passing; the plates were NOT collated for text beyond p. 543, so these are not findings of a collation):
 - 1087B *supradictos extremitates* (both). 1119A *sine ulla rati ordinis permutatione* (both). 1123A *primi anguli* (for *trianguli*?). 1129B *ratarum … figurarum* (both).
@@ -390,3 +423,64 @@ Printings: no word differs. pl063 has lost the stop after *intelligebam* (1080B)
 - **S7 · ⟦s28⟧** *facilis venire locus esset*: *venire* in both printings. *veniae locus* "room for pardon" is what the clause wants, but *facilis venire* construes ("easy to come to"), so the print is
   rendered and there is no marker. **R?**
 - **S8 · ⟦s32⟧** *Nimios*: "beyond measure". ⟦s34⟧ *quasi … sic*: two comparisons, one gift.
+
+## Stint 2 (chunks 0001–0003, I.1–I.9, 1079C–1087D)
+
+Pages 543 (from LIBER PRIMUS) to 547 (to the end of I.9) collated on the 208 copy and read through in pl063. **No marker fired.** No number is wrong in the base.
+
+**Printing variants (pl063 only; the base stands).** 1081D *infinitatum* · 1082A *rationcinationis* · 1082B *quolibet* (P38), *videntur incurrere* · 1082D *quanta prior* ·
+1083C *quae constant* · 1085A *gemmae species* · 1085C *cunctarum* · **1086D 33 for 32** (the row doubles: 16, 32, 64) · 1087C *octis* · **1087D *quater 46* for 16** (4 × 16 = 64) · stops and commas lost at 1083D, 1085B, 1087C.
+
+**The sums, all worked, all right.** 1085B–C: 4 + 6 = 3 + 7 = 2 + 8 = 10 = 2 × 5. 1085D: 64, 32, 16, 8, 4, 2, 1 by halves. 1086C: 128 = 8 × 16 = 4 × 32 = 2 × 64 = 1 × 128.
+1086D: 64 = 8 × 8 = 4 × 16 = 2 × 32 = 1 × 64. 1087A: 1 + 2 = 3, + 4 = 7, + 8 = 15, each one less than 4, 8, 16. 1087B–D: the same products.
+
+### Chunk 0001
+- **S9 · ⟦p2⟧⟦s1⟧** *haud quemquam … nisi cui*: "no one … except him by whom" (*cui* agent with *vestigatur*). *duce* "leader", *cumulum* "heap": the glossary's words. *quadrivio*: Boethius's
+  coinage, a meeting of four roads; ⟦s30⟧ *quo iis viandum sit* keeps the road in it. The relative *quod … non latebit* has the whole clause for its antecedent.
+- **S10 · ⟦s4⟧** *qualitates, quantitates … dispositiones, loca, tempora*: a list like the categories, so *dispositiones* is "dispositions" here only.
+- **S11 · ⟦s8⟧–⟦s10⟧** *una continua … Alia vero disjuncta*: read as singular, answering *una (pars)*; *discretae sunt* belongs to *partes*, *His* to the examples.
+- **S12 · ⟦s18⟧, ⟦s20⟧ POLARITY.** *nulli recte sapiendum est* "no one can rightly be wise": one negation, with *sine* a second. *non recte philosophandum* "no rightly philosophizing".
+- **S13 · ⟦s23⟧** *modum … non recipit*: "a bound". Multitude grows without end from one term, magnitude is cut without end from a finite whole.
+- **S14 · ⟦s31⟧–⟦s32⟧** *ut animi illum oculum, qui …*: the clause has no verb before the printed stop; *Hunc, inquam, oculum … illuminent* resumes it. The stop stays, the English breaks as the Latin does.
+- **S15 · ⟦s39⟧** *quodlibet*: P38. *ut in eodem quoque homine* "as again in the same [example,] man".
+- **S16 · ⟦s44⟧** *in geometrica vel in arithmetica*: so both. The argument sets one against the other; nothing marked.
+- **S17 · ⟦s49⟧** *non modo … sed etiam*: P2 and P39. **⟦s51⟧** *ab antecedentis numeri nominibus*: *diatessaron* from four, *diapente* from five; the English adds nothing.
+- **S18 · ⟦s55⟧** *hemiolia medietate conjungitur*: *medietas* "half" (§0 lists this place): the hemiolia is the whole and its half.
+- **S19 · ⟦s62⟧** *quam superare natura arithmeticam*: *quam* is *musicae vim*, object; *arithmeticam* is the subject, as ⟦s65⟧ requires.
+- **S20 · ⟦p4⟧⟦s4⟧** *eumque compositum non ex diversis*: *esse* understood, "[should be]". **⟦s6⟧–⟦s7⟧** *nihil … nec*, *neque … neque*: every negation carried.
+- **S21 · ⟦p4⟧⟦s8⟧** *Erunt ergo, numeros, prima quae conjungant*: *numeros* object of *conjungant*; the commas are the plate's, not rendered.
+- **S22 · ⟦p4⟧⟦s9⟧** *et sunt ipsa dissimilia et potentia componendi*: *potentia* taken as the neuter plural of *potens* with its genitive, "capable of composing", beside *dissimilia*. It is
+  not the noun *potentia* "potency", which comes in ⟦s11⟧.
+
+### Chunk 0002
+- **S23 · ⟦p2⟧⟦s5⟧ POLARITY.** *quem nullus … dividit, quin … intercidat*: "no one … without". Two for two.
+- **S24 · ⟦p3⟧⟦s6⟧ *latus par numerus*. R?** Both printings (208 broken, pl063 clear). *latus* as an adjective construes, "any broad even number", but means nothing here; *datus* "given" is what the
+  sentence wants. By the tier's limits (odd, neither reversed nor broken) crux only, no `[cj:]`. If a marker is wanted: "broad [cj: *latus*; read *datus*, "given"]".
+- **S25 · ⟦p3⟧⟦s6⟧** *major … non invenietur quam discreta medietas*: the half is the greatest *part*, and two the fewest *parts*: *spatium* and *quantitas* are the two "kinds" of ⟦s3⟧.
+  *nulla minor sit, quam in gemina facta partitio*: *nulla* with *partitio*.
+- **S26 · ⟦p4⟧⟦s2⟧** *in neutra divisione, vel … vel*: one negation, "in neither … either … or". *praeter* "except" is not a negation in the count.
+- **S27 · ⟦p4⟧⟦s11⟧** *praeter se esse possunt*: "be without each other". *Neque* is the only Latin negation; "without" renders *praeter*.
+- **S28 · ⟦p5⟧⟦s3⟧** *et impar efficitur, vel si impari*: *et* "too"; it does not answer *vel*.
+- **S29 · ⟦p6⟧⟦s1⟧–⟦s4⟧, ⟦s11⟧** *medietas* "half" and *media portio, media pars* "middle portion, middle part" alternate for one thing, the half of the sum. The Latin crosses its two
+  words; the English follows word for word and does not cross ours. *medietas* is not yet the mean between terms here: 5 is *medietas* of 10.
+- **S30 · ⟦p6⟧⟦s2⟧, ⟦s9⟧** *unitas terminum fecerit* "makes an end"; *ad unitatis terminum* "the term of unity". One Latin word, two senses.
+- **S31 · ⟦p6⟧⟦s3⟧, ⟦s7⟧** *supra 4, inferius 6* sees the numbers in a column; *super 3 … super 7* goes outward on both sides, so "beyond". The colon-like semicolon of ⟦s5⟧ stands as printed.
+- **S32 · ⟦p6⟧⟦s6⟧** *istorum … si jungantur, etiam hi … dupli sunt*: the genitive is left hanging, in the English also.
+- **S33 · ⟦p7⟧** Head VIII has no stop in either printing: none supplied. ⟦s4⟧ *Medietas* "mean": the third kind stands between two contraries, which hold *summitatum loca*.
+
+### Chunk 0003
+- **S34 · ⟦s2⟧** *binarius unitatis medietate dividitur*: the genitive defines, "by the half that is unity". "By the half of unity" would halve the one, which the next clause denies.
+- **S35 · ⟦s7⟧** *pares pariter* in that order (as ⟦s4⟧): "evenly even".
+- **S36 · ⟦s12⟧** *non minima consideratione dignum*: "a consideration not the least". The rule: in 128, 16 is the *eighth* part, and 8 is the quantity of the part named from sixteen.
+- **S37 · ⟦s22⟧** *Donec extremitates limitem faciant*: a dependent clause between two stops, left so.
+- **S38 · ⟦s14⟧–⟦s17⟧, ⟦s43⟧, ⟦s50⟧** *medietas* is now the **mean**, a term in the middle of a row, beside *mediae partes, medii, medius terminus* "middle". ⟦s2⟧ in the same chapter is "half".
+  *pares, impares dispositiones*: rows even or odd in the count of their terms.
+- **S39 · ⟦s34⟧** *par 16 numeri existeret quantitati*: *par* "equal", not "even" (15 is neither): "on a par with". *minor unitas* "a lesser unity": the one that is lacking.
+- **S40 · ⟦s38⟧** *superfluos vel imminutos imperfectosque*: "lessened", kept from *diminutus* (§0).
+- **S41 · ⟦s41⟧** *supradictos extremitates*: masculine with a feminine noun, both printings. A slip of gender that does not touch the sense: crux only (tier ruling on case slips).
+- **S42 · ⟦s49⟧** *unitate multiplicata* is an ablative absolute; the stop before it is the plate's.
+
+### Negations
+Counted sentence by sentence, Latin against English, in all three chunks. The only differences: 0002 ⟦p4⟧⟦s2⟧ ("except" for *praeter*) and ⟦p4⟧⟦s11⟧ ("without" for *praeter*). No negation dropped, none added.
+
+**For stint 3.** p. 547 from CAPUT X (1087D) and all of col. 1088 are owed. Seen in passing: 1088A *id est media* (base), pl063 *medio*.
