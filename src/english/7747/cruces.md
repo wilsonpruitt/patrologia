@@ -408,6 +408,33 @@ count in the text; the column is the first occurrence. **R?** = a ruling is aske
 | *intemeratus; dissimulare; indictus* | inviolate; to dissemble; appointed | 862C | |
 | *Porticus* | the Porch | 850B | LV4; gloss *Atheniensis* |
 
+### Added by stint 10: the sigla and formulas of the VARIAE LECTIONES
+The third column says only what the page itself says of each. No manuscript is identified from outside it.
+
+| Latin | English | what the page says | note |
+|---|---|---|---|
+| *Th. primus, codex Thuanaeus primus* | the first Th.; the first Thuanaean codex | "from the library of that most distinguished man" (14,2), unnamed | abbreviated where the list abbreviates, written out where it writes out; so in every row |
+| *Th. secundus, codex Thuanaeus secundus* | the second Th.; the second Thuanaean codex | nothing | first cited at 157,2 |
+| *uterque Th., Th. uterque* | both Th. | | "each" would want a singular |
+| *Vict. primus, prior* | the first Vict. | a "Victorine codex", from the library of Saint Victor of Paris (11,1) | |
+| *Vict. secundus, codex Victorinus secundus* | the second Vict.; the second Victorine codex | nothing beyond the name | |
+| *uterque Vict.; Victorini* | both Vict.; the Victorines | two codices (11,1) | |
+| *ambo tam Th. quam Vict.* | both the Th. and the Vict. alike | | 319,3; 323,5 |
+| *Reg., Regius (codex)* | Reg.; the Regius; the codex Reg. | from the Royal library (32,2) | one codex |
+| *Flor., Florentinus, Florentina editio* | Flor.; the Florentine; the Florentine edition | called an edition at 17,2 and 55,4, a codex at 44,5 and 50,1, and an exception among "all the codices" at 24,3 | the page does not settle which |
+| *Planudes* | Planudes | cited once, on the side of "all the books" (306,2) | |
+| *Vallinus* | Vallinus | Renatus Vallinus, whose recension this is; "says Vallinus", so the compiler is another | |
+| *codices; libri; editi, impressi* | codices; books; printed books | | |
+| *Sic; Ita* | So; Thus | | |
+| *legit, legunt; habet* | read(s), is read by; has | | |
+| *deest; abest* | is lacking; is absent | | |
+| *male; bene; recte; optime; non male; minus bene; longe melius* | badly; well; rightly; excellently; not badly; less well; far better | | |
+| *forte, fortasse, forsan* | perhaps | | |
+| *ex conjectura; reposuit; restituit; emendavit* | from conjecture; put back ("restored" 99,1); restored; emended | | |
+| *ratio (versus, Scazonis)* | rule | 38,6; 99,1 | by sense, for "reason" |
+| *distinctio* | punctuation | 279,12 | |
+| *Ibid.* | Ibid. | | numbers as printed |
+
 ## §1. CONVENTIONS (binding on every stint)
 
 1. **The page.** Three tiers under the text, plus one: the TEXT (ours); INTERPRETATIO; NOTAE; and the asterisk notes. **The INTERPRETATIO is a
@@ -574,6 +601,16 @@ Each `from` string occurs once in the TEI. ⚠ The chunks are stamped (0024 ⟦p
 
 The `from` string occurs once in the TEI. ⚠ The chunk is stamped: *Quoniam vero …* stays inside 0028 ⟦p2⟧⟦s16⟧, so patch the Latin by hand and do not re-stamp.
 
+### Pending (stint 10; not applied)
+
+| P | col | from | to | plate |
+|---|---|---|---|---|
+| P67 | 0864B | `Vict. secundus. Th. primus,` | `Vict. secundus, Th. primus,` | a comma in all three copies (208 p435, 204 p439, witness p437). The TEI's stop cuts the second Vict. off from the reading *perfidiam* and seems to give it the lemma. The English has the comma |
+| P68 | 0869A | `<item>331, 11, <hi>aliquem` | `<item>351, 11, <hi>aliquem` | all three copies **351** (208 p438, 204 p442, witness p440, 600 dpi). A digitization fault, not the plate's; the four *Ibid.* entries after it are p. 351 too. The English has 351 |
+| P69 | 0867C | `<hi>delibare.</hi> Omnes. <hi>` | `<hi>delibare.</hi> Omnes, <hi>` | a comma, worn, in both copies of the base (208 p437, 204 p441), clean in the witness (p439). The English has the comma |
+
+Each `from` string occurs once in the TEI. ⚠ Stamped: 0029 ⟦p52⟧, 0030 ⟦p122⟧, 0030 ⟦p65⟧. The stops that go had opened a ⟦s⟧; patch by hand and leave the stamps where they are.
+
 ### Leads for the translating stints (NOT readings)
 Places where our printing appears to differ from the TEI (= second printing) in a real word. The verse ones marked † were seen at the plate by stint 1; the others come from an OCR
 comparison of the text tier and must be read. ⚑ By revised convention 7 the TEI reading (left) STANDS wherever it construes and the base printing has it; a change is a P-numbered pending patch. The list is not complete.
@@ -697,10 +734,12 @@ in the NOTAE and checked against their `[cn:]`. Both copies of the base and the 
 
 ### Readings
 1. **690A 0007 ⟦p2⟧⟦s9⟧ *reliquunt***: a non-word, clean in both copies of the base and in the witness; *relinquunt* is meant. No printing cures it: `[sic:]`, with the sense rendered ("leave").
+   **VARIAE LECTIONES (stint 10):** silent, though two entries stand on p. 131 and one on p. 132 beside it (131,4; 131,5; 132,1).
 2. **691A 0007 ⟦p2⟧⟦s20⟧ *pro tui***: both printings; *pro tuis* is wanted. A case slip, the sense not in doubt: "for thine own", crux only.
 3. **694A 0007 ⟦p2⟧⟦s41⟧ *submittitis quod quidem***: neither printing has a point, only the raised note key 10 between the words. None added in the English.
 4. **702A 0008 ⟦p2⟧⟦s2⟧ *quae flammis Aetnae eructantibus***: both printings. The VARIAE LECTIONES (146,1) call *Aetna* the reading of all the old codices and the true one. The printed form construes as a nominative plural with
    *quae* and *dederint* ("what Etnas, with flames belching out"), so no marker. The INTERPRETATIO takes *quae* as the dignities (*Igne voraciores*, *Aqua rapidiores*).
+   **(Stint 10, at the plate:)** the entry is Vallinus's own evidence that *Aetnae* is an error of the printed text: "only, for *Aetnae,* one must read *Aetna*". It names no codex with *Aetnae*. The printed form still construes, so it stays crux only.
 5. **Leads settled; the base stands in each:** 670A *maritus* (witness *maritatus*), 673A *curia* (*cura*), 675A *inrubuit* (*irrubuit*), 688A *Totis* (*Totius*), 696A *quam nos* (*quum*) and *aetas* (*aestas*). 685A: the base sets *amiitat*; P33 stands.
    VARIAE LECTIONES that touch the sense: 125,8 *caecitate* / *caecitati* (the editor half prefers the second); 126,4 *auferre* / *afferre*; 142,2 *arma* / *arva* (four codices: gore staining the fields); 118,2 *luis* / *luas*. The printed text is rendered in each.
    So too 678A *(3)* for *(5)* (convention 3), and the argument of II pr.6 has no point at its end.
@@ -751,8 +790,10 @@ under the prose; the six asterisk metre notes read in the NOTAE and checked agai
 
 ### Readings
 1. **708A 0009 ⟦p1⟧ *brevioribus eum loci, tum temporis angustiis***: all three copies print *eum*, which has no construction; *cum … tum* is meant. `[cj:]` ADDED by the orchestrator 2026-12-22: *eum* leaves the construction broken and the English renders *cum*, so the reader is told (691A *pro tui*, a case slip that still construes by sense, is not a precedent).
+   **VARIAE LECTIONES (stint 10):** silent; no entry falls between 154,2 and 157,2.
 2. **712B 0009 ⟦p2⟧⟦s23⟧ *superbiam gloriam***: P56. "for proud glory".
 3. **733A 0011 ⟦p2⟧⟦s25⟧ *nisi possiderat pecuniam***: all three copies. *possideret* is wanted with *egeret* and *posset*. The printed form is a real pluperfect ("had taken possession of") and is rendered: "unless he had possessed money".
+   **VARIAE LECTIONES (stint 10):** 188,8 takes the end of this very clause (*posset amittere*, both Vict. *possit*) and says nothing of *possiderat*.
 4. **Leads settled.** 726A *Atqui*: base; the witness has *Atque*; the base stands. 726A *vel potentiae*: the base's *vei* is worn type, the witness clean; P34 stands. **732A *aberat*: no difference.** The witness has *aberat* too, its *e* blurred: strike the lead.
 5. The number **159** stands twice (712B, 713A), and there is no point after *tacuisses* between them, in either printing: kept, none supplied. 736A prints *(5)* twice within a few lines, the first for Delphin p. 192 and the second for p. 193.
 6. VARIAE LECTIONES that touch the sense: 166,12 *nunc amissas* / *nunc et amissas* (the text has the second); 179,4 *bonum summum* / *bonum suum*; 191,2 *deserit* / *deseret*, *deserat*; 195,1 *praetura* / *praefectura*
@@ -888,7 +929,9 @@ Book IV opens on p396 under a full-width rule in the lower half of the page: the
    **774A 0015 ⟦s37⟧ *abscissa***: the base prints *abcissa*; P37 stands.
 6. **795A 0018 ⟦p2⟧⟦s58⟧ *malum nihil est, cum tantummodo possint***: so all three copies, with no object for *possint*; *mala* seems to have dropped out (compare ⟦s56⟧ *Possunt enim mala*). The clause is elliptical, and its object is the *malum* just named: "since that is all they are able to do". No word is
    supplied that the Latin has not named, so no marker.
+   **VARIAE LECTIONES (stint 10):** silent; p. 267 has entries at lines 5 and 15 only.
 7. **797A 0018 ⟦p23⟧ *Dominus pressus iniquis***: so all three copies. *Dominis* (with *iniquis*) is what the INTERPRETATIO paraphrases (*ipse vexatus dominis injustis*), and the argument has *dominis subditos*. The printed form construes, *ipse* / *Dominus*: "himself / The lord pressed by the unjust". Crux only.
+   **VARIAE LECTIONES (stint 10):** silent (no entry on p. 270).
 8. VARIAE LECTIONES that touch the sense: 236,13 *quo* / *quod*; 238,13 *tegitur* absent in several codices; 239,5 *cogitatione* / *cognitione*; 246,17 *concessimus* / *consensimus* (approved by the editor); 247,3 *voluntarie* / *voluntaria*;
    247,16 *magna latrantem* / *magna lacerantem* (folly "tearing" great things); 248,8 the labyrinth sentence is Vallinus's text, *qua introieris* his conjecture for *quo introieris*; 249,9 *loquimur rebus* / *loquuntur rebus* ("all, rightly"); 254,3 *donamus* / *donemus*; 257,9 *locum facinorum* / *loco facinorum* ("far better");
    258,8 *praemittere* / *praetermittere* ("badly"); 258,12 *revertaris* / *reveharis*; 266,19 *incessui* / *incessu*; 266,22 *scelesti, iidem* / *scelesti*. The printed text is rendered in each.
@@ -945,8 +988,10 @@ notes read in the NOTAE and checked against their `[cn:]`. All three copies comp
 
 ### Readings
 1. **806A 0020 ⟦p2⟧⟦s37⟧ *quis est ille est***: so all three copies. *est* is set twice; one of the two suffices, and they are identical, so the second is wrapped: "who is he [d: is]" (Pattern 11). A compositor's doubling.
+   **VARIAE LECTIONES (stint 10):** 282,2 quotes the end of this same sentence and says nothing of the doubled *est*.
 2. **817C 0022 ⟦p3⟧⟦s34⟧ *Atqui qui in hoc hominum judicia depugnant***: so all three copies. The stray *qui* repeats the end of *Atqui* and leaves the sentence without a main verb; *judicia* is the subject of *depugnant* (INTERPRETATIO *Inter se opponuntur*). "And yet [d: who] in this
    the judgments of men contend". The printed word is rendered and marked, nothing is replaced.
+   **VARIAE LECTIONES (stint 10):** 297,3 (*censuerit*, second Vict. *censuerunt*) is on the sentence before; of *Atqui qui* it says nothing.
 3. **808A 0020 ⟦p2⟧⟦s60⟧ *virtutem relictas***: so all three copies; *relictam* is meant. A number slip with the sense plain: "the virtue they have left", crux only (ruling of 2026-12-22).
 4. **819B 0022 ⟦p3⟧⟦s59⟧ *supplicia … emendat***: singular verb, plural subject, in all three copies, beside *deterrent*. "amend", crux only.
 5. **818C 0022 ⟦p3⟧⟦s48⟧ *hinc contingi***: so all three copies, where *hunc* would be expected. *hinc* construes ("hence"), with the man of the clause before as the subject of *contingi*: "hence that he be touched". No marker.
@@ -954,7 +999,7 @@ notes read in the NOTAE and checked against their `[cn:]`. All three copies comp
 7. **Leads settled; the base stands in each:** 806A *Tum ego* (witness *ergo*), 809A *miseresce* (*miserescere*) and *boni* (*bono*), 816A *subjecta sint* (*sunt*), *locatorum* (*locatarum*), *vicinius* (*vicinus*), 817B *censuerint* (*censuerit*, which is also the lemma of the VARIAE LECTIONES 297,3).
    **Greek, read at 600 dpi:** 819A *Ἀνδρὸς ἱεροῦ σῶμα δυνάμεις οἰκοδομοῦσι* and 820B *Ἀργαλέον δ' ἐμὲ ταῦτα θεὸν ὡς πάντ' ἀγορεύειν*, as our text has them (witness *οἰκροδομοῦσι*, *Ἀγαλέον*). INTERPRETATIO: *Viri sacri corpus virtutes aedificant*, "powers build up the body of a holy man";
    *Difficile autem est me haec omnia velut deum eloqui*, "but it is hard for me to utter all these things as a god". The speaker of the first is, for the gloss, *Forte Hermes Trismegistus*.
-   VARIAE LECTIONES that touch the sense: 273,3 *occultis* / *occultus*; 277,19 *ulcere* / *vulnere* (the editor prefers *vulnere*, for the metre); **282,2 *saltem non audienda* / *saltem audienda*** (crux 10); 283,23 *dicerent* / *ducerent* ("well"); 286,1 *apri*, a conjecture against the old books, which have *aper*;
+   VARIAE LECTIONES that touch the sense: 273,3 *occultis* / *occultus*; 277,19 *ulcere* / *vulnere* (the editor holds to *ulcere*, for the metre and by more than one codex: *Non, vulnere* is "not *vulnere*"; CORRECTED by stint 10); **282,2 *saltem non audienda* / *saltem audienda*** (crux 10); 283,23 *dicerent* / *ducerent* ("well"); 286,1 *apri*, a conjecture against the old books, which have *aper*;
    294,4 *in motum* / *in motu* ("rightly") / *immotum*; 296,3 *puncti medium* / *punctum medium*; 296,10 *ipsas … immutabiles* / *ipsam … immutabilem*; 296,19 *suo quemquam* / *suo quoquam* ("well"); 298,2 *gerenda* / *regenda*; 299,1 *acta* / *aucta*; 299,5 *quique* / *quisque*. The printed text is rendered in each.
 
 ### Construal: IV pr.3 and pr.4
@@ -1069,6 +1114,7 @@ vobis est necessitas*, from Basil), and a short centred rule. The VARIAE LECTION
 2. **862B 0028 ⟦p2⟧⟦s48⟧ *videatur***, the lead: base, both copies. The witness has *videantur*, whose subject could only be *vices*. *illa* (the knowledge) is the subject; the base stands.
 3. Also in the witness only: 860C *solum* for *solem*; 861C *profiscuntur*, a non-word; 862A **312** for **352**, set after *mea* (§1.4). **848A *aurigae*:** a semicolon in the base, a colon in the TEI and the witness: a point only, not patched.
 4. **859B 0028 ⟦p2⟧⟦s14⟧ *totam pariter complexam esse praesentiam***: *complexam* agrees with *praesentiam*, so the participle is passive: "that the whole presence … be embraced together". The active "to have embraced the whole presence" would want *complexum*. The printed form construes; no marker.
+   **VARIAE LECTIONES (stint 10):** 349,16 vouches for *praesentiam* alone ("emended from the consent of all the old codices"); of *complexam* it says nothing.
 5. VARIAE LECTIONES that touch the sense: 336,9 *quae incerti* / *quibus incerti*; 336,10 the lemma has *constat*, which our text lacks, as do the codices; 340,21 *desidit* / *decedit*; 344,7 the lemma has *quoddam*, our text *quiddam*, with the codices; 345,7 *possemus* / *possimus*; 349,16 *praesentiam*, Vallinus's restoration "by the consent of all the old codices" (crux 4);
    **350,24 the lemma is *necessaria, quam non necessaria*, our text *necessarie … non necessarie*, with the codices**; 351,15 *voluntarie gradientem* / *voluntate*, *eum tamen* / *eum tum*; 351,24 *quae prius* / *qua prius* ("by which nature they could also not have come about": as printed, *quae* is the things); **352,5 *divinam te praescientiam* / *praesentiam***; 352,8 *illud velim* / *aliud velim*. The printed text is
    rendered in each. ⚠ For stint 10: the entry after 350,24 is numbered **331,11** in our text, and belongs to p. **351** (*aliquem ambulare*, 861B): read it at the plate.
@@ -1126,6 +1172,56 @@ Counted by machine per sentence, Latin against English, then every mismatch read
 
 ### Owed to stint 10
 - 208 p435 (863/864): the VARIAE LECTIONES begin there, seen for the end of the work, not collated. The number 331,11 (crux 5).
+
+## Stint 10 (chunks 0029–0030; 863A–870A; the VARIAE LECTIONES; 2,992 Latin words)
+
+Collated character by character on 208 pp. 435–438 (863/864 to 869/870), corners read on each; 204 pp. 439–442 and the witness `pl063.pdf` pp. 437–440 opened and read on every page. **Markers fired: none.** `[nt:]`: none (no foot note on these pages).
+**Pending patches: P67–P69.** This is the last stint: no chunk is missing.
+
+### The page
+1. **Order.** The nine entries that P11–P26 restored (71,1; 94,3; 133,4; 146,1; 158,10; 266,22; 296,9; 350,24; 352,5) stand on the plate of all three copies where our text now has them, each running over its column or band as the anchors say.
+2. **What follows 870A.** The list ends at 352,26 *indita.*, at the head of col. 870, with no closing formula. Under it, across both columns: **APPENDIX AD LIBROS DE CONSOLATIONE PHILOSOPHIAE**; *VARIA MONUMENTA LITTERARIA QUAE LIBRIS DE CONSOLATIONE IN GLAREANI EDITIONE PRAEFIGUNTUR*, and three
+   pieces of other men: Joannes Murmellius to Rodolphus Langius (dated Alkmaar 1514), Joannes Caesarius to Murmellius, Nicolaus Crescius to Antonius Lanfredinus; then, in col. 871, a *Praelectio* of Jacobus of Bologna. None of it is Boethius's, nor in text 7747. The running head of 869/870 is already the Appendix's.
+3. **Two printings.** The witness was reset, and carelessly, in the numbers above all: **181,4** for 101,4, **149,6** for 149,7, **254,2** for 254,3, **332,5** for 331,5, *Ibid., a* for *Ibid., 3* (142), no line number at 93,11 *vernula*; it prints the entry 101,8 *habe gratiam* twice, drops *mores* from the lemma of 84,11, has
+   the lemma *regenda* at 298,2 (the same as its variant), *dixerit* for *dixerat* at 14,1, and *Leg.* for *Reg.* at 869A. The base is sound in each, and agrees with our text.
+
+### Readings and points
+4. **351,11 *aliquem ambulare***: P68. All copies have 351; the 331 was the digitization's.
+5. **94,8 *perfidam***: P67. So every witness but the first Vict. is cited for *perfidiam*.
+6. **Points set wrong in both printings, silently made right in the English**, since they would make the list say something false or nothing: **265,3** *Th. uterque, uterque. Vict. et Reg.* ("both Th., both Vict. and Reg."); **299,5** *Th., uterque Reg. et uterque Vict.* ("Both Th., Reg. and both Vict.": there is only one Regius, 32,2);
+   61,6 and (base only) 352,16, a stop for the comma before the reading; 83,4 *Vict,*. Closing stops lacking in the base at 40,1, 50,6 (*eo die*) and 351,27 are supplied. After *Th.* the stamps open a new ⟦s⟧ at *Reg.* in ten entries (163,1 and others): the stop is the abbreviation's, and *uterque Th. Reg. et Vict.* is one list of witnesses.
+   350,24 has no stop after *necessaria* in the base; the TEI and the witness have one.
+7. **246,19 *extrinsecus*** is set roman in all three copies, alone among the lemmas: italic in the English, so that it reads as one.
+8. **Greek, 231,2, read at 600 dpi in all three copies:** *πόρίσματα* (two acutes, so printed; P27 confirmed, the first *ό* under a blot in the base) and *πόρισμα*. Both have *πο-*, where our text prints *περίσματα* (767A): stint 5's crux 6 (*πορίσματα* is meant) has Migne's own support.
+
+### Entries whose number does not fit our text
+Every entry was looked up by machine at its Delphin page, and the misfits were read. In the metra the line is the verse's; in the prose the argument is not counted. All fit but these:
+9. **293,13 *delibare*** (so all copies): the word stands on p. **292**, line 13 (814A). A misprint of the list's.
+10. **93,11 *vernula***: on p. 93, line 9 (660A).
+11. **304,3 *qui? inquit***; first Th. and first Vict. *Et qui? inquit.* In our text *Qui? inquit* is at line 10 (824A); line 3 (823B) has ***Et qui, inquam, fieri potest?*** The number and the *Et* fit line 3, so the entry seems to be on that place, where our text has the codices' *Et* but *inquam*, and no question mark after *qui*.
+12. **238,9 *Quid, quod***; Flor. *quid dicam, quod.* Line 9 of p. 238 (773B) has *Quid dicam, quod omnes*, the reading of Flor.; *Quid, quod* is at line 11, the subject of the next entry.
+
+### Entries whose lemma is not what our text prints
+The list was made for a text that is not quite the one printed above it: page and line fit, but in these our text has something else.
+13. **Our text has the reading the list reports from a witness:** 84,11 *perturbationum* (652A; second Vict., "excellently"); 132,1 *congestae pecuniae* (690A; first Th., Reg., Flor.); 136,7 *existimatione* (694A; both Vict.); 166,12 *nunc et amissas* (717B; second Vict., Reg.); 230,2 *sed est ratione* (766A; Reg., second Vict.);
+    238,9 (crux 12; Flor.); 240,1 *Id est enim* (774C; first Th.); 267,15 *sua natura* (795A; second Vict.); 303,7 *queunt* (823A; second Vict.); 336,10 *opinionis id*, without *constat* (848B; both Th., Reg., second Vict.); 344,7 *quiddam universale* (855A; both Th., first Vict.); 350,24 *necessarie … non necessarie* (860C; both Th., Reg., second Vict.).
+14. **Our text has neither lemma nor variant:** 31,1 *observatus* (604A; lemma *obversatus*, Flor. *versatus*); 237,4 *atque unum* (772A; *postquam unum*, Reg. *cum unum*); 248,8 ***quo** nunc quidem* (780B; lemma *quae nunc quidem*); 297,3 *censuerint* (817B; *censuerit*, second Vict. *censuerunt*).
+    231,2 *περίσματα* (crux 8). 146,1: the lemma is already the corrected *Aetna*; our text has the *Aetnae* it condemns. 257,3 *antehac* is one word in our text.
+15. **157,2**: "Both Th. and Reg., *quae a nobis*" repeats the lemma, in all three copies: the variant has dropped out of the list, or the two agree with the printed text. Our text goes on *cognitis animantibus* (710A), where the second Vict. has *cognitis ab animalibus*.
+16. **87,3**: the list quotes III m.1 l.13 as *vera de hinc*, two words. **306,2**: "all the books", and then the Victorines apart: as printed.
+
+### What the list says to the earlier cruces
+17. **It discusses the place:** 604A (31,1), 658C (92,5: *exercet*, in the Regius only), 702A (146,1), 767A (231,2), 806A crux 10 (282,2), 803B (277,19). **Corrected at its place: stint 7 had the editor prefer *vulnere* at 277,19. He rejects it**: *mentis ulcere. Non, vulnere*, "Not *vulnere*". Our text (803B) has *ulcere* and the English "ulcer", as he wants.
+18. **It is silent, though it has entries at or beside the place:** 690A *reliquunt*, 733A *possiderat*, 795A *possint*, 806A *est … est*, 817C *Atqui qui*, 859B *complexam*. **It has no entry near:** 708A *eum*, 797A *Dominus*, 842B *disceptum* (328,2 is well above it), 786A *occidit* (254,3 likewise), 667A *Perses*. Silence is not evidence that Vallinus's text had the same word;
+    it gives no ground to change any marker. A line has been added at each of those cruces that needed one.
+19. **No earlier English is called into question.** Where our text already has the better witness's reading (crux 13) it is translated; where the list prefers another reading (45,5; 146,1; 233,3; 246,17; 249,9; 257,9; 296,19; 325,1; 326,12 and others) the printed text stands, by the rule of M2 and E11, and the stints have logged those that touch the sense.
+    One the logs had not named: **84,11**, where the editor's "excellently" approves exactly what we print.
+
+### Rendering
+20. The readings, lemmas and the phrases quoted as evidence for a word (14,1 Velleius, Apuleius, Pliny; 97,2 Mela; 87,3) stay Latin, italic (M2). Vallinus's own sentence at 99,1 is italic in the plate too, but it is prose: translated, italic kept. **18,6** *Id est in numerato habebat*: *quae lectio* is the lemma *in numeris*, or the gloss; "which reading" leaves it.
+21. **277,19 *non uno codice*** "more than one codex": litotes, not "not one". **286,1** *potius … quam … usus*: Boethius wrote *apri* rather than take the licence that *aper* would need. *retinueris*, and *legas* at **257,9**, address the reader: "you", the editor speaking, not Philosophy. **45,4** *gratia pollentem* "powerful by favour"; *apud Theodericum* "with Theoderic".
+    **125,8** *judicent docti* "let the learned judge". **188,17** *sententia* "meaning". **205,7** *editi* (*libri*) "the printed books". **97,2** *exaestuare* "to seethe", as 662B.
+22. **Negations:** all are carried: 4,2 *non*; 14,5, 336,9 *non male*; 188,17 (*non expletur*; *negativa dictione*); 277,19 twice; 286,1 *non admittunt*; 323,5 *nemo … non* "no one who does not"; and in *deest*, *abest*, *excepto*.
 
 ## STINT TABLE (proposed; every stint ends at a section boundary)
 

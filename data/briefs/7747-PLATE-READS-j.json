@@ -1,0 +1,51 @@
+{
+ "_note": "Stint-scoped plate-read record, D1 stint 10 (last) for 7747, 2026-12-22. MERGE INTO data/plate-reads.json under works.7747. The VARIAE LECTIONES, cols 863-870; there are no NOTAE on these pages. PAGE NUMBERS ARE THOSE OF THE BASE COPY (208), as in files b to i.",
+ "7747": {
+  "series": "pl",
+  "volume": 63,
+  "scan": "raw/scans/pl063-w2/patrologiaecurs208unkngoog.pdf (BASE); PDF page = (column + 7)/2, p435 = 863/864 to p438 = 869/870, no break",
+  "second_witness": "raw/scans/pl063-w2/patrologiaecurs204unkngoog.pdf, (column + 15)/2, pp. 439-442, and raw/scans/pl063/pl063.pdf, (column + 11)/2, pp. 437-440, the other printing: every page of both opened and read",
+  "reads": [
+   {
+    "page": "p435",
+    "from": "0863A",
+    "to": "0864D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "863 / 864",
+    "found": "208 (base), VARIAE LECTIONES collated character by character (chunks 0029-0030); title, (Ex recensione Renati Vallini.), and entries 4,2 to 133,4; order of 71,1, 94,3 and 133,4 as our text has it; 94,8 Vict. secundus, Th. primus: comma in all three copies (P67)"
+   },
+   {
+    "page": "p436",
+    "from": "0865A",
+    "to": "0866D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "865 / 866",
+    "found": "208 (base), VARIAE LECTIONES collated character by character (chunks 0029-0030); entries 133,4 (end) to 254,3; order of 146,1 and 158,10 as our text has it; Greek 231,2 read at 600 dpi in all three copies; no other difference from the TEI"
+   },
+   {
+    "page": "p437",
+    "from": "0867A",
+    "to": "0868D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "867 / 868",
+    "found": "208 (base), VARIAE LECTIONES collated character by character (chunks 0029-0030); entries 257,3 to 350,24; order of 266,22, 296,9 and 350,24 as our text has it; 293,13 Omnes, comma worn (P69); 265,3 and 299,5 mispointed in both printings"
+   },
+   {
+    "page": "p438",
+    "from": "0869A",
+    "to": "0870A",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "869 / 870",
+    "found": "208 (base), VARIAE LECTIONES collated character by character (chunks 0029-0030); entries 350,24 (end) to 352,26 indita, the end of the text; 351,11, not 331,11, in all three copies (P68); 352,5 as our text has it; below it the APPENDIX AD LIBROS DE CONSOLATIONE PHILOSOPHIAE begins (870A-871), not in 7747 and not collated"
+   }
+  ]
+ }
+}
