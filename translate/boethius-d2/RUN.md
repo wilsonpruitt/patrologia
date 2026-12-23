@@ -54,5 +54,5 @@ Stint table: 2 = 0001–0003 · 3 = 0004–0007 · 4 = 0008–0010 · 5 = 0011�
 - Plate reads merged (99); plate-gate OK; index, RECENT line, DRAFT About; preflight now ignores `*.rules.tsv`.
 - **Built locally**: /pl/63/de-arithmetica/, **preflight 13/13**; f02, f03, f06, f38, f62, f80, f86, f120 seen rendered in both columns. f06 now carries the diagonal x's.
 - Burn: **≈4.15M** all in (stints 3.64 + blind read 0.51), orchestrator apart, against ≈4M estimated.
-- ⬜ Wilson: read the DRAFT About → strip DRAFT → englishState ours on work 2753 → ONE deploy → push.
+- ✅ Wilson "Approve all". **LIVE 2026-12-23** (dpl_5s99fmUyhjRikddq9ECBHsavhoZr), englishState ours on work 2753; live page byte-identical to the build. D2 CLOSED.
 - Stint burn: stints ≈3.64M (691+299+210+257+303+253+291+352+283+295+401K).
