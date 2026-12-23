@@ -299,6 +299,22 @@ first occurrence. Never a modern word the Latin does not say (prime, square root
 | *quod continetur sub* | that which is contained under | 1149C | the product, as 1105C (S99) |
 | *discontinua* | discontinuous | f94 | the figure's word; the text says *disjuncta* "disjoined" |
 
+### Added by stint 10 (0026–0028)
+| Latin | English | first | note |
+|---|---|---|---|
+| *respublica; civitas; optimates; popularis* | commonwealth; state; the best men; popular | 1152C | 7747 for the first |
+| *paritas* (among citizens) | evenness | 1152C | strained: it is equality of right, but *aequalitas* and *parilitas* have their own words. S243 |
+| *relinquo* (passive, of a lesser number) | be left behind | 1154D | *relinquo* "leave" elsewhere |
+| *educo; exsupero; supervenio* | bring out; exceed; come over | 1151C, 1154A | beside *supero* "surpass", *vinco* "conquer", *transcendo* "transcend", *supervado* "go above", *transgredior* "go beyond", *praecedo* "precede", all in II.47 |
+| *mutuor* | borrow | 1153C | P50 |
+| *concludo; pando* (of a product) | shut in; unfold | 1153C | as stint 7 |
+| *parvissimus; postremus; ultimus; extimus* | smallest; last; ultimate; outermost | 1154A–1156B | *minor* "lesser" |
+| *relatio* | relation | 1158B | the noun, once; *habitudo* stays "habitude" |
+| *symphonicus* | symphonic | 1156A | |
+| *subjectus* | set beneath | 1151A | as stint 7 |
+| *compono; compositio* (of a symphony, of 12 to six) | compose; composition | 1156C, 1159A | |
+| *cosmopoeia* | italic | 1152D | Greek word in Latin letters |
+
 ## §1. CONVENTIONS
 
 1. **Base.** Our TEI follows the **second printing** (`pl063-w2`: the 208 and 204 copies are one printing). Evidence: it repeats that printing's lost
@@ -385,6 +401,8 @@ sets the words after a figure flush, without an indent. Two of them fall inside 
 - P47. 1142B, 0023 ⟦p15⟧⟦s6⟧: TEI "Et in sequenti quoquo eadem ratio est" → "Et in sequenti quoque eadem ratio est". pl063 p. 574 *quoque*, clear; in the base (208 p. 574, 204 p. 580) the last letter is a broken *e*, clipped at the line end. The English has "also".
 - P48. 1143C, 0023 ⟦p19⟧⟦s2⟧: TEI "ejusdem atque. immutabilis substantiae" → "ejusdem atque immutabilis substantiae". A point stands after *que*, a little above the line, in both copies of the second printing (208 p. 575, 204 p. 581); pl063 p. 575 has none. A stop there cuts *atque* from its adjective (E11). The English has none.
 - P49. 1146D, 0024 ⟦p15⟧⟦s4⟧: TEI "quod erat Pythagorae complacitus" → "quod erat Pythagorae complacitum". The base has *complacitus*, clear (208 p. 576, 204 p. 582), which agrees with nothing; pl063 p. 576 *complacitum*, with *quod* (E11). The English has "which had been pleasing".
+- P50. 1153C, 0027 ⟦p1⟧⟦s20⟧: TEI "id est 12, mutatur duo latera" → "id est 12, mutuatur duo latera". pl063 p. 580 *mutua-* | *tur*, clear at 600 dpi; the base prints *muta-* | *tur*, clear (208 p. 580, 204 p. 586). "Is changed two sides" does not construe with the accusative; "borrows two sides from the eight" does, and ⟦s22⟧ says the same with *colligit* (E11). The English has "borrows".
+- P51. 1158B, 0028 ⟦p17⟧⟦s2⟧: TEI "uno quadruplo major est relatione" → "uno quadrupla major est relatione". pl063 p. 582 *quadrupla*, clear. In the base the end of the word is broken at the line end (208 p. 582, 204 p. 588: *quadrup'* and a scrap of the last letter), so *quadruplo* is not what it shows. *quadrupla … relatione* go together. The English has "by the quadruple relation".
 
 **Leads for the stints** (seen in passing; the plates were NOT collated for text beyond p. 543, so these are not findings of a collation):
 - 1087B *supradictos extremitates* (both). 1119A *sine ulla rati ordinis permutatione* (both). 1123A *primi anguli* (for *trianguli*?). 1129B *ratarum … figurarum* (both).
@@ -1224,3 +1242,98 @@ Counted sentence by sentence by script, Latin against English, in all three chun
 three sentences (S216). Closing stops: identical but the one of S220.
 
 **For stint 10.** Chunk 0026 opens at 1150A, CAPUT XLIV, on p. 578 of both printings; from there on the page is owed, with f96 (the base has *1* for the first 2) and f97.
+
+## Stint 10 (chunks 0026–0028, II.44–II.49, 1150B–1159B)
+
+Pages 578 (from CAPUT XLIV) to 583 (to the end of CAPUT XLIX) collated on the 208 copy, word by word and number by number, and read through in pl063 (pp. 578–582, then p. 585 for 1159), every numeral in both. **No marker fired.** No number in the running text is wrong or differs between the
+printings; in the figures three do (f96, f99 twice), and f102 lacks one in pl063. The TEI needs two patches (P50, P51). Chunk 0026 opens where 0025 ends (*satis dictum est.* | CAPUT XLIV): nothing lost.
+
+**Printing variants (pl063 only; the base stands but at P50, P51).** 1151D *Vel si sint* · 1153A *poterit.* · **1153C *mutuatur*** (P50) · 1153C *octonario. et*, *longiorem cubum* for *longior* · 1154C *sesquitertium habitudinem* · 1155C *mædimidium* · 1156A *nominat* · 1156C *sesquialtero habitudo* · **1158B *quadrupla*** (P51) ·
+1158C *quemodmadum* · some stops and commas. Head XLIV has no stop after the number in either.
+
+### The working
+**II.44, the four properties.**
+| property | stated | worked |
+|---|---|---|
+| differences keep the proportion of the terms (1151A) | double, triple, any | f98, f99: 1, 2, 4 … 128 under 1 … 256; 2, 6, 18 … 1458 under 1 … 2187; 3, 12, 48 … 12288 under 1 … 16384: right, each row of differences one term shorter |
+| the greater differs from the lesser by the lesser itself, once less than the multiple (1151B–C) | 2 − 1 = 1, 4 − 2 = 2, 8 − 4 = 4; 3 − 1 = 2 × 1, 9 − 3 = 6 = 2 × 3 | right; quadruple 3 times, quintuple 4, sextuple 5: right |
+| the outer two contained = the mean by itself, or the two means (1151D) | 2 × 8 = 4 × 4 = 16; 2 × 16 = 4 × 8 = 32 | right |
+| equal proportions in greater and lesser terms (1152A) | 2, 4 … 64, all double | right |
+
+Also 8 to 4 as 4 to 2; 2 to 8 as 4 to 16, quadruple; 2 to 4 as 8 to 16; 4 to 2 as 16 to 8. f100: 2 to 1, 4 to 2 double; 6 to 4, 9 to 6 sesquialter; 12 to 9, 16 to 12; 20 to 16, 25 to 20; 30 to 25, 36 to 30; 42 to 36, 49 to 42: right, *in binis proportionibus*.
+**II.45, tested on II.43 and II.47.** 1, 2, 3: greater proportion in the lesser terms (arithmetic, the few). 3, 4, 6: greater proportion in the greater terms (musical, the best). 2, 4, 8: equal (geometric, the people). As printed.
+**II.46.** 4, 6, 9: 6 to 4 and 9 to 6 sesquialter; 2 × 3 = 6. 8, 12, 18, 27: 12 to 8, 18 to 12, 27 to 18 sesquialter; 12 = 2 × 2 × 3, 18 = 3 × 3 × 2; 8 = 2 × 2 × 2, 27 = 3 × 3 × 3.
+| multiplied | the text | tried |
+|---|---|---|
+| tetragon, tetragon | tetragon | 4 × 9 = 36 |
+| longer on one side, tetragon | *nunquam* a tetragon, *semper* fore-longer | 2 × 4 = 8, 6 × 4 = 24 = 4 × 6, 6 × 9 = 54 = 6 × 9; sides as far apart as the tetragon's side |
+| cube, cube | cube | 8 × 27 = 216 |
+| longer on one side, cube | *nunquam* a cube | 2 × 8 = 16, 6 × 8 = 48, 6 × 27 = 162 |
+| even, even; odd, odd; mixed | even; odd; even | right |
+
+**II.47, the parts.**
+| mean | middle over lesser | greater over middle | by its own part | by the part of the other |
+|---|---|---|---|---|
+| arithmetic 2, 3, 4 | 1 | 1 | a third of 3, a third of 3: the same | half of 2, a fourth of 4: not the same |
+| harmonic 2, 3, 6 | 1 | 3 | a third of 3, the whole of 3: not the same | half of 2, half of 6: the same |
+| geometric 4, 6, 9 | 2 | 3 | a third of 6, half of 6: not the same | half of 4, a third of 9: not the same; but the middle's own third and the greater's own third: the same |
+
+3, 4, 6: 6 − 4 = 2, a third of 6; 4 − 3 = 1, a fourth of 4; 6 to 3 double, 2 to 1 double. 2, 3, 6: 6 − 3 = 3, half of 6; 3 − 2 = 1, a third of 3; triple, 3 to 1 triple. A half is more than a third, so the sesquialter is more than the sesquitertian (1154C). (3 + 6) × 4 = 36, 3 × 6 = 18; f102 also (2 + 6) × 3 = 24, 2 × 6 = 12.
+**II.48, the symphonies in 3, 4, 6 and 2, 3, 6.**
+| symphony | proportion | from | figure |
+|---|---|---|---|
+| diatessaron | sesquitertian (epitrite) | 6 − 2 = 4 to 6 − 3 = 3 | f104 |
+| diapente | sesquialter | 6 to 4; 3 to 2 | f105 |
+| diapason | double | (no numbers in the text) | f106 |
+| diapente and diapason | triple | 6 to 2, through 3 to 2 and 6 to 3; 3 to 1; 6 to 2 and 3 to 1 of the double set | f107; f108; f109 |
+| bis diapason | quadruple | 4 to 4 − 3 = 1; 6 − 2 = 4 to 3 − 2 = 1 | f110; f111 |
+
+**II.49.** 12 sides, 8 angles, 6 surfaces (as 1133, S180). 12 to 6 double, 4 to 2 double. 8 − 6 = 2, a fourth of 8, a third of 6; 12 − 8 = 4, half of 8, a third of 12. (6 + 12) × 8 = 144, twice 72. 8 to 6; 12 to 8; 12 to 6; 6 to 2; 8 to 2. All right.
+
+### Figures
+f96–f112: each stands at its words; every trace and table was opened beside both plates; the captions and the English twins of f98, f99, f100 match §0; none changed.
+- **f96**: 1 for the first 2 in the base; pl063, traced, has 2. The text has 2 twice.
+- **f99, THE TRACE SHOWS A WRONG NUMBER.** It is made from pl063, which prints *156* for the last double term; the table beside it has the right 256 (208, and f98 in both). Neither printing is right throughout: 208 has lost the 4 of 16384. Table right, trace faithful to its copy: left.
+- **f102**: the 24 is in the base only, its 4 broken.
+- **f106**: S254. **f109, f110**: the strokes stand from the difference to the term it is compared with; no number wrong. **f108**: *Differetiae*, by hand.
+- **f112**: *Superficies* and *Latera* stand over the 6 and the 12 at the ends of the row; the angles, 8, have no label. *Supficies* by hand, with the stroke for *er*.
+
+### Chunk 0026
+- **S237 · ⟦p2⟧⟦s1⟧** *in ea eisdem proportionibus terminorum, vel in majoribus vel in minoribus*: the same proportions in greater and lesser terms alike. **⟦s2⟧** *contrarie quam* "contrariwise than". **⟦s5⟧** *ante* with *quemadmodum*: "as before".
+- **S238 · ⟦p6⟧⟦s2⟧** *duplae erunt etiam differentiae sive tripli triplae*: no comma before *sive* in either printing; the English has one. *dupli contra se* "double toward each other".
+- **S239 · ⟦p8⟧⟦s1⟧** *uno minus termino … omnes pene … superior ordo reddiderit*: the higher row repeats the lower but for its last term (f98: 128 against 256). **⟦s6⟧** *tres … differunt, 9 … differunt*: plural of the unities (S90).
+- **S240 · ⟦p8⟧⟦s8⟧–⟦s9⟧** *triplicato minore termino*: the quadruple is ahead by **three** times the lesser. *una minus multiplicatione*: one less than the name of the multiple. *minorem numerus major exsuperat*: the greater is the subject.
+- **S241 · ⟦p10⟧⟦s4⟧–⟦s5⟧** *Exemplar*: I.32, where every kind grows from equal terms, each set of three in one proportion. *caeteris conjunctis*: the multiple superparticulars and superpartients.
+- **S242 · ⟦p12⟧⟦s1⟧–⟦s3⟧ WHICH MEAN, WHICH STATE.** Arithmetic: the few, *in minoribus … major*. Musical: the best, *in majoribus … major*. Geometric: the people, equal in both. *optimatum* is the genitive plural of *optimates*, "of the best men". *major proportionalitas* (⟦s2⟧), where ⟦s1⟧ has *proportio*: kept.
+- **S243 · ⟦p12⟧⟦s4⟧** *paritas quaedam medietatis aequum jus in proportionibus conservantis*: *conservantis* agrees with *medietatis*, and *aequum jus* is its object. "evenness" (§0) for *paritas*, though no number is even here.
+
+### Chunk 0027
+- **S244 · ⟦p1⟧⟦s1⟧ POLARITY.** *haud facili cuiquam vel penetrabili ratione*: one *haud* over both adjectives: "not easy or penetrable to anyone". *Platonica quadam disputatione*: the *Timaeus* is named by the text; no passage is given here.
+- **S245 · ⟦s2⟧–⟦s3⟧ THE CLAIM IS WIDE.** *Omnes … planae figurae … una tantum medietate*; the cases he works are two tetragons and two cubes, and for these it holds. *ubi tertia inveniri non poterit*. No number is disproved: as printed. **head XLVI** *duabus medietatibus … collocantur*: "with two means".
+- **S246 · ⟦s6⟧** *Rectae igitur et planae figurae*: *rectae* "straight", not explained; both printings.
+- **S247 · ⟦s13⟧** *12 ad 8, et 18 ad 27, sesquialtera*: the second pair is turned about, since it is 27 that is sesquialter to 18. Both printings; the proportion is right, crux only.
+- **S248 · ⟦s15⟧** *ex alternatim vero posito, unum*: the cube set beyond the other mean; ⟦s20⟧, ⟦s22⟧ call it *altrinsecus posito*, "on the other side" (stint 7). **⟦s20⟧** P50.
+- **S249 · ⟦s25⟧–⟦s29⟧ POLARITY.** *nunquam tetragonus, sed semper antelongior; nunquam cubus*: worked above. *antelongior* "fore-longer", the exact word: the sides are as far apart as the tetragon's side is long. *similitudinem paris atque imparis*: a likeness only: two of a kind keep the kind, a mixture does not make the
+  tetragon, as odd by even does not make an odd. **⟦s27⟧** "[multiply]" from ⟦s25⟧. **⟦s30⟧** Plato's *Republic* is named, and the "nuptial" place; not cited further.
+- **S250 · ⟦p2⟧⟦s1⟧** *ponitur; sic*: a semicolon parts *quemadmodum* from *sic*, both printings; a comma in the English. **⟦s6⟧** *quae est, 3, 4, 6*: the comma kept.
+- **S251 · ⟦p4⟧⟦s4⟧** *medietas quaedam geometrica proprieque esse proportionalitas judicatur*: *geometrica* is the subject; it is the middle one of the three means. *et minoribus major*: *in* not repeated. **⟦s5⟧, ⟦s6⟧** *medietatis* "mean", *mediam* "middle".
+- **S252 · ⟦p4⟧⟦s10⟧, ⟦s12⟧, ⟦s14⟧, ⟦s18⟧ POLARITY.** *non eadem parte … vel*: one *non* over both members, "not … or"; *neque … vel … vel, neque … vel … vel* "neither … either … or, nor … either … or". Each worked in the table. ⟦s15⟧–⟦s17⟧: *tertia sui parte* and *tota sui quantitate* are the middle's own, *medietate minoris, medietate
+  majoris* the outer terms'. *medietas* is "half" at ⟦s3⟧, ⟦s11⟧, ⟦s16⟧, ⟦s17⟧, "mean" at ⟦s13⟧, ⟦s18⟧, ⟦s19⟧, ⟦s21⟧.
+- **S253 · ⟦p4⟧⟦s19⟧** *medietas atque extremitas, aequalibus medietatem et extremitatem reliquam suis partibus supervadant*: the objects are crossed. The mean (6) goes above the remaining extremity (4), the greater extremity (9) above the mean, each by a third of itself. Order kept. **⟦s21⟧** *dupla … quam si*: "double of what it is if".
+
+### Chunk 0028
+- **S254 · ⟦p7⟧, ⟦p8⟧ f106 (ruled: crux only).** ⟦p7⟧ has no main verb, in the English also. The double is 6 to 3 in the first set. The figure draws 2, 4, 6 with *Diapason* over each half and *Duplex Diapason* over the whole: 4 to 2 is double, 6 to 4 is not, and 6 to 2 is triple. *Duplex* is set over *Diapason* as in f107, so it probably means "double, [that is] diapason", not *bis diapason*, which
+  is the quadruple (1157D). The caption "Double diapason" keeps the words in their order.
+- **S255 · ⟦p1⟧⟦s3⟧ POLARITY.** *neque solum in terminis …, neque solum in differentiis, sed in utrisque*: "neither in the terms alone, nor in the differences alone". **⟦s5⟧** *in primi libri … divisione*: 1081B. **⟦s6⟧** *quas* is the *consonantiae*. *hac pene sola*: "almost alone".
+- **S256 · ⟦p3⟧⟦s3⟧–⟦s4⟧** the differences are those of the **outer** terms, 3 and 4. **⟦p5⟧⟦s2⟧** *in duplici, in triplici*: the sets whose outer terms are double, 3, 4, 6, and triple, 2, 3, 6.
+- **S257 · ⟦p9⟧⟦s1⟧, ⟦p22⟧⟦s1⟧, ⟦s8⟧** *rationem, ratione*: "account" beside *proportio* (S89). *simul diapente et diapason symphonia*: one symphony out of two.
+- **S258 · ⟦p13⟧⟦s1⟧** *major … triplus … minor … triplus*: 6 to 2 and 3 to 1, both triple, as f109 has it twice. *medii termini contra se differentiam*: of the middle against the greater.
+- **S259 · ⟦p15⟧⟦s1⟧** *maxima symphonia*: of those named here. *bis duplum* "twice double", that is, quadruple. **⟦s2⟧** *ad minoris suique differentiam*: *sui* is the middle term. **⟦p17⟧⟦s1⟧–⟦s2⟧** *major differentia*: that of the outermost, 4, not the 3 between 3 and 6. P51.
+- **S260 · ⟦p20⟧⟦s3⟧** *in omnibus cubis quae est geometrica harmonia*: *quae* takes the gender of *harmonia*, and stands for the cube (⟦s1⟧ *harmoniam … cubum dicunt*). The English "which" is as loose. **⟦s2⟧** the subject is the cube. **⟦s6⟧** *ad parvissimam*: *differentiam* understood, that of 8 and 6.
+- **S261 · ⟦p22⟧⟦s1⟧** *Perpensi namque 12 ad sex*: "weighed against six"; *distabunt* of the four, plural. **⟦s3⟧** *duplus erit*: the number so made, "it". **⟦s7⟧** *ex 12 ad sex compositione*: "composition" for a comparison; both printings. **⟦s10⟧** *Qui senarius … et … sonant*: the plural takes in six and two; *consonantia* read as what they sound. **⟦s11⟧** *ejus differentiae … quae
+  inter octonarium senariumque*: 8 to 2.
+
+### Negations
+Counted sentence by sentence by script, Latin against English, in all three chunks: identical. Numerals: identical, in number and in order. Closing stops: identical. No sentence of the range is cut by a printed stop.
+
+**For stint 11.** Chunk 0029 opens at 1159C, CAPUT L, on p. 583 of the base and **p. 585 of pl063**; from there on the page is owed, with f113. Seen in passing, pl063 only: 1159C head *inter eas* for *eos*, *medius foramen* for *medium*, *momen* for *nomen*.

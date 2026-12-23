@@ -1,0 +1,77 @@
+{
+ "_note": "Stint-scoped plate-read record, D2 stint 10 for 7746 (chunks 0026-0028, 1150B-1159B), 2026-12-23. MERGE INTO data/plate-reads.json under works.7746. 'page' and 'scan' are the BASE (208 copy of the second printing), as in file b; the witness is pl063.pdf.",
+ "7746": {
+  "series": "pl",
+  "volume": 63,
+  "scan": "raw/scans/pl063-w2/patrologiaecurs208unkngoog.pdf; PDF page = (column + 7)/2",
+  "second_witness": "raw/scans/pl063/pl063.pdf; PDF page = (column + 7)/2 to p. 582, (column + 11)/2 from p. 585, corners read",
+  "reads": [
+   {
+    "page": "p578",
+    "from": "1150B",
+    "to": "1150D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1149 / 1150",
+    "second_witness_page": "p578",
+    "found": "Collated word by word and number by number on the base; every numeral read in the witness too. From CAPUT XLIV on; the page above is stint 9's (file i). No numeral of the prose differs. f96: 1 for the first 2 in the base, 2 in the witness (2 right). f97 right in both."
+   },
+   {
+    "page": "p579",
+    "from": "1151A",
+    "to": "1152D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1151 / 1152",
+    "second_witness_page": "p579",
+    "found": "Collated word by word and number by number on the base; every numeral read in the witness too. No numeral of the prose differs. f98, f100 right in both. f99: last double term 256 in the base, 156 in the witness; last quadruple term 16384 in the witness, 1638 in the base (4 lost). 1152D cosmopeia in the base, cosmopoeia in the witness (P25, patched)."
+   },
+   {
+    "page": "p580",
+    "from": "1153A",
+    "to": "1154D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1153 / 1154",
+    "second_witness_page": "p580",
+    "found": "Collated word by word and number by number on the base; every numeral read in the witness too. No numeral differs. f101 right in both. 1153C mutatur in the base, mutuatur in the witness, 600 dpi: P50 (204 copy p586 also seen). Witness 1153C longiorem cubum, 1154C sesquitertium habitudinem."
+   },
+   {
+    "page": "p581",
+    "from": "1155A",
+    "to": "1156D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1155 / 1156",
+    "second_witness_page": "p581",
+    "found": "Collated word by word and number by number on the base; every numeral read in the witness too. No numeral of the prose differs. f103-f105 right in both; f102 the 24 in the base only. Witness 1156A nominat, 1156C sesquialtero habitudo."
+   },
+   {
+    "page": "p582",
+    "from": "1157A",
+    "to": "1158D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1157 / 1158",
+    "second_witness_page": "p582",
+    "found": "Collated word by word and number by number on the base; every numeral read in the witness too. No numeral differs. f106 the same in both (2, 4, 6: crux). f107-f112 right in both. 1158B quadrup- broken in the base, quadrupla in the witness: P51 (204 copy p588 also seen)."
+   },
+   {
+    "page": "p583",
+    "from": "1159A",
+    "to": "1159B",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1159 / 1160",
+    "second_witness_page": "p585",
+    "found": "Collated word by word and number by number on the base; every numeral read in the witness too. To the end of CAPUT XLIX; the rest is owed by stint 11. No numeral differs. Witness page is (col + 11)/2 here."
+   }
+  ]
+ }
+}
