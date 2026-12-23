@@ -11,6 +11,7 @@ Wilson 2026-12-22: "Opus go" (≈3.5M; text tier only). Brief `data/briefs/BOETH
 | 5 | 0012–0014 (740A–771A) | 3,468 | none | 17 pages on 208; 6 metre notes; P58–P61 pending (746A *nec*→*ne*, 757A stray stop, 764A *datura*→*natura* E11, 769A stop: patch by hand, no re-stamp); III m.9 anchor used unchanged, *ab aevo* note crux 20; *potestas*/*impotentia* "power"/"powerlessness"; *περίσματα/περίσμα* so in all copies; *felicitas*/*beatitudo* never crossed; bold 224 seen in the NOTAE; 31 glossary rows; 208 p389 from III pr.11 owed to 0015 |
 | 6 | 0015–0018 (771B–797A, Book IV opens) | 3,661 | none | 14 pages on 208; 4 metre notes; Parmenides line 781B read in all copies = text; eight leads: base stands in all; P62 (our own P45 left *neminem em*, 781A) APPLIED by the orchestrator, TEI patch and chunk; 795A ellipsis, 785A *liquerit* "until", 786A *occĭdit*: crux; *infirmitas* "infirmity" beside *imbecillitas* "weakness" in IV pr.2; 31 glossary rows; 208 p402 from IV pr.3 owed to 0019 |
 | 7 | 0019–0022 (797B–820B) | 3,764 | d 806A *est … est*; d 817C *Atqui qui* (dittography; both in all copies) | 12 pages on 208; 3 metre notes; Greek 819A, 820B = text; leads settled, base stands; no pending patch (next P63); 808A *relictas*, 819B *emendat*: number slips, crux; 818C *hinc* construes; 812A unidentified point: crux, no patch (ruled); *orbis* and *circulus* both "circle", *cardo* "hinge"; 37 glossary rows; 208 p413 from IV m.6 owed to 0023 |
+| 8 | 0023–0025 (820C–846A, Book V opens) | 2,798 | sic 842B *disceptum* (non-word, all copies) | 14 pages on 208; 5 metre notes; Greek 837A = text; P63 836A *divina*→*divinae speculatione*, P64 826A stop, P65 833A comma pending (by hand, no re-stamp); leads settled, base stands; 840A *opinio, quoniam sedet* "that he sits"; 826A *Foederat* "Covenants": crux; ~38 glossary rows; 208 p426 from V pr.4 owed to 0026 |
 
 ## Orchestrator rulings
 - 2026-12-22 *aevum*, *animus*: Wilson, see `translate/boethius-verse/GLOSSARY.md`.
@@ -23,6 +24,7 @@ Wilson 2026-12-22: "Opus go" (≈3.5M; text tier only). Brief `data/briefs/BOETH
 - 2026-12-22 WHERE THE ENGLISH RENDERS A WORD NO COPY PRINTS, IT CARRIES A MARKER: `[cj:]` for a real word, `[sic:]` for a non-word. "Crux only" is for readings the English renders as printed, and for case or number slips whose sense is plain.
 - 2026-12-22 770A *animos* "minds" STANDS (*mentes* is in the next sentence and not set against it). The *mens* exception is for pairs and contrasts.
 - 2026-12-22 795A *cum tantummodo possint* "since that is all they are able to do" STANDS unmarked (an ellipsis whose object, *malum*, is in the same sentence). *infirmitas* "infirmity" in IV pr.2 and m.2, "weakness" at 701A, 752A: STANDS, logged departure.
+- 2026-12-22 *necesse est* in Book V (pr.2 to pr.6) is "it is necessary that", with what it governs left where the Latin leaves it; Books I–IV keep "must needs". Logged departure, BINDING for V pr.4–6. *ab aeterno* "from eternity", kept from *ab aevo* "from everlasting": CONFIRMED.
 
 ## Stint table
 2: 0002–0004 (614A–670A, 3,577) · 3: 0005–0008 (671A–708A, 3,022) · 4: 0009–0011 (709A–739A, 3,179) · 5: 0012–0014 (740A–771A, 3,468) · 6: 0015–0018 (771B–797A, 3,661) · 7: 0019–0022 (797B–820B, 3,764) · 8: 0023–0025 (820C–846A, 2,798) · 9: 0026–0028 (847A–862C, 2,930) · 10: 0029–0030 (VARIAE LECTIONES, 863A–870A, 2,992)
@@ -32,3 +34,5 @@ Wilson 2026-12-22: "Opus go" (≈3.5M; text tier only). Brief `data/briefs/BOETH
 - At the build: check how `[nt:]` and `**N**` render inside heads.
 - ⚠ The injector strips the 39 metre notes if it touches the stamped chunks: see the end of the brief. Regeneration check 2026-12-22: 31/31 bodies identical.
 - About draft: one line on III m.9 *ab aevo* "from everlasting" ("from eternity" the other rendering).
+- Plate reads (files a–j) to merge into `data/plate-reads.json` after the stints; until then plate-gate fails on the `[sic:]` sites (690A, 842B), both read at the plate.
+- Fold: P55–P65 (P62 applied).

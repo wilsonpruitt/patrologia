@@ -331,6 +331,49 @@ count in the text; the column is the first occurrence. **R?** = a ruling is aske
 | *proditor* (naturarum) | bringer-forth | 820B | with *proferre*; gloss *Creator* |
 | *temeritas* | randomness | 820B | as 651A |
 
+### Added by stint 8
+| Latin | English | first | note |
+|---|---|---|---|
+| *evenire; eventurus* | to come about; that will come about | 838B | V pr.3 throughout ("befall", "it comes about" in IV pr.6 and pr.7). *eventus* "event"; *contingere* "to happen"; *fieri* "to come to be" |
+| *futura; futurum esse; ventura* | things to come; will be; things to come | 839A | "the future" for the singular *futurum* |
+| *necesse est; necessarius; necessitas* | it is necessary that; necessary; necessity | 836A | **departure in Book V:** "must needs", the rendering in Books I–IV, drops the word the argument turns on. The *that*-clause shows what is necessary; crux 11 |
+| *quoniam … ideo; idcirco* | because … for this reason; on this account | 839A | *propterea* "on that account" (829C). *quoniam* "since" where no *ideo* answers it |
+| *praevidere; praenoscere; praescire; praesentire; providere; prospicere* | to see beforehand; know beforehand; foreknow; perceive beforehand; foresee; see before one | 839A | six verbs, six renderings, all in V pr.3; *praesensio* "presentiment" |
+| *libertatis arbitrium* | choice of freedom | 839A | so printed, beside *arbitrii libertas* "freedom of choice" |
+| *decernere; censere; existimare; arbitrari* | to decide; judge; esteem; suppose | 824A; 841A | *judicare* "judge" |
+| *conjectare* | to conjecture | 839A | |
+| *scientia; opinio; mendacium; falsitas* | knowledge; opinion; lying; falsity | 841A | |
+| *scire; nosse, noscere; nescire* | to know (all three positive verbs); not to know | 840B; 843A | crux 13 |
+| *inopinabilis; inopinatus* | beyond opinion; unlooked for | 824A; 829C | the first plays on *opinio* (824B); gloss *Incredibiles* |
+| *concursus; concurrere; confluere* | concourse; to concur; to flow together | 832A | |
+| *compendium* | gain | 832A | gloss *Quaestus sive utilitatis* |
+| *existere* | to exist | 831A | |
+| *materiale subjectum; subjecta res; operans principium* | material subject; subject thing; operating beginning | 831A | |
+| *definire; vox; vocabulum* | to define; word; word | 830C | |
+| *rationalis; perspicax; incorruptus* | rational; clear-sighted; uncorrupted | 835A | |
+| *speculatio* | contemplation | 836A | as 786C |
+| *servitus; captivus; pernicies, perniciosus* | servitude; captive; destruction, pernicious | 836A | |
+| *praedestinatus* | predestined | 837A | with *praedestinatio* 813B |
+| *ab aeterno* | from eternity | 837A | *ab aevo* is "from everlasting" (ruled) |
+| *intuitus* (Providentiae) | gaze | 837A | |
+| *praeposterus* | inverted | 840B | as 634A; NOTAE *mutato rerum ordine* |
+| *aequus; iniquus* (V pr.3) | equitable; unjust | 842A | *aequum* "equity" (823A) |
+| *deprecari; supplicare; impetrare* | to entreat; to supplicate; to obtain | 842A | gloss *Rogandi* |
+| *indeflexus; irreflexus* | unbending; unbent | 842B; 828A | *indeclinabilis* is "unswerving" |
+| *commercium; vicis* (gratiae) | commerce; return | 842B | |
+| *fatiscere; dissepta (disceptum)* | to fall asunder; parted | 823A; 842B | V pr.3 cites IV m.6 l.43: one rendering for both |
+| *repugnare; adversari* | to be repugnant; to be adverse | 839A | |
+| *celsus; altus* | lofty; high | 820C; 822A | |
+| *temperies; vicissim, vicibus* | temper; by turns | 822A | *vices* "vicissitudes" (821A) |
+| *obitus; ortus; mergere* | setting; risen, rising; to sink | 822A | |
+| *annus florifer; setiger; mellifluus* | flower-bearing; bristle-bearer; honey-flowing | 822A; 828A; 837A | LV4 |
+| *Vesper; Lucifer; Atreides; Ithacus* | Vesper; Lucifer; Atreides; the Ithacan | 821A; 826A | names (LV4); *Hesperus* stays Hesperus |
+| *piare; foederare; rependere* | to atone for; to covenant; to pay back | 826A | crux 7 |
+| *celebrare* | to make renowned | 826A | |
+| *vadum; scopulus; fluitare* | shallow; cliff; to drift | 832A | *rupes* "crag"; *fluitans* of matter "fluctuating" |
+| *viscera (terrae)* | entrails | 837B | |
+| *summa; singula* | the sum; the single things | 845A | |
+
 ## §1. CONVENTIONS (binding on every stint)
 
 1. **The page.** Three tiers under the text, plus one: the TEXT (ours); INTERPRETATIO; NOTAE; and the asterisk notes. **The INTERPRETATIO is a
@@ -478,6 +521,16 @@ Each `from` string occurs once in the TEI.
 | P | col | from | to | plate |
 |---|---|---|---|---|
 | P62 | 0781A | TEI `nemin em beatum fore` | `neminem beatum fore` | ⚠ **P45 went wrong when it was applied.** The TEI has *nemin em*, one word split; P45 replaced only `nemin ` and left *neminem em beatum* in the stamped Latin (0016 ⟦p2⟧⟦s43⟧). All three copies have the one word *neminem*, with a thin space after the *n* in the base (208 p394, 204 p398, witness p396, 600 dpi). Correct P45 to find `nemin em ` and replace `neminem `, and take the stray *em* out of the Latin chunk by hand (do not re-stamp). The English has "no one" and needs no change **APPLIED 2026-12-22 (P45 corrected, chunk fixed by hand).** |
+
+### Pending (stint 8; not applied)
+
+| P | col | from | to | plate |
+|---|---|---|---|---|
+| P63 | 0836A | `in mentis divina speculatione` | `in mentis divinae speculatione` | all three copies *divinæ* (208 p421, 204 p425, witness p423, 600 dpi). A digitization fault that moves *divina* from the mind to the contemplation. The English has "of the divine mind" and needs no change |
+| P64 | 0826A | `moestis lacrymis rependit,` | `moestis lacrymis rependit.` | a full stop in all three copies (208 p416, 204 p420, witness p418, 600 dpi). The comma runs Ulysses into Hercules, a new sentence. The English has the stop |
+| P65 | 0833A | `revocentur in unum</l>` | `revocentur in unum,</l>` | a comma after the turnover *[unum* in both copies of the base (208 p420, 204 p424), none in the witness (p422). It closes the condition and keeps *in unum* from *Confluat*. The English has the comma |
+
+Each `from` string occurs once in the TEI. ⚠ The chunks are stamped (0024 ⟦p18⟧⟦s11⟧, 0023 ⟦p66⟧, 0024 ⟦p9⟧): patch the Latin by hand and do not re-stamp.
 
 ### Leads for the translating stints (NOT readings)
 Places where our printing appears to differ from the TEI (= second printing) in a real word. The verse ones marked † were seen at the plate by stint 1; the others come from an OCR
@@ -904,6 +957,60 @@ Counted by machine per sentence, Latin against English, then every mismatch read
 
 ### Owed to stint 8
 - 208 p413 (819/820): IV m.6 begins there, head **300**, argument and l.1; read past, not collated.
+
+## Stint 8 (chunks 0023–0025; 820C–846A; 2,798 Latin words)
+
+Text tier collated word by word on 208 pp. 413–426 (819/820 to 845/846), corners read on each, from the head of IV m.6 to the end of V m.3; INTERPRETATIO read for IV m.6, m.7, V m.1, m.2, m.3 and its lettered glosses under the prose; the five
+asterisk metre notes read in the NOTAE and checked against their `[cn:]`. All three copies compared by OCR over the range. NOTAE consulted only where a crux says so. **Markers fired: one**, `[sic: *disceptum*]` (crux 1). `[nt:]`: 5.
+**Pending patches: P63–P65.** Book V opens on p418 under a full-width rule in the lower half: the descent 0830A → 0829C is the plate's, and the heads are set as those of Books II, III and IV.
+
+### Readings
+1. **842B 0025 ⟦p2⟧⟦s43⟧ *disceptum***: so all three copies (600 dpi), a non-word. She is quoting her own *Dissepta suo fonte fatiscant* (IV m.6 l.43, 823A), so *disseptum* is meant, *sc* for *ss*; the gloss is *Separatum a suo principio*. The sense is rendered ("parted") with the marker. The VARIAE LECTIONES are silent.
+2. **836A 0024 ⟦p18⟧⟦s11⟧ *mentis divinae***: P63. **826A 0023 ⟦p66⟧ *rependit.***: P64. **833A 0024 ⟦p9⟧ *in unum,***: P65.
+3. **Leads settled; the base stands in each:** 820C *viventia* (witness *videntia*), 822A *Jungantque* (*Jungatque*), 823A *Quia* (*Qua*, "where they cannot endure otherwise"). Also in the witness: 822A *altum.* for *altum,*; 833A *truncti* for *trunci*; 840B *(1)* for *(10)*.
+4. **Greek, 837A**: *πάντ' ἐφορᾷ καὶ πάντ' ἐπακούει*, read at 600 dpi in all three copies, as our text has it. INTERPRETATIO: *Omnia cernit et omnia audit*, "he discerns all things and hears all things"; the NOTAE refer it to Iliad III, of the sun. No other Greek in the range: the definition of chance (831B) is given in Latin.
+5. **825A 0023 ⟦p52⟧⟦s31⟧ *In vestra enim situm manu***: no *est* in any copy; "it is set". **838A 0024 ⟦p27⟧ *resistunt***: no point in any copy before *Non nox*, and none added. **840A 0025 ⟦s13⟧** the point after *opinio,* in 208 is a speck.
+6. VARIAE LECTIONES that touch the sense: 305,24 *quidquid autem* / *quidquid aut* ("well"); 306,2 *aut damnat* added in two codices ("badly"); 314,11 *quo ille obruit* / *quod*; 316,5 *conveniant* / *convenient*; 320,2 *quibus inest ratio* / *quibus in ipsis inest ratio*; 323,5 the word order of m.2 l.10, defended;
+   325,1 *si res aliorsum* / *si aliorsum* ("well"); **325,12 *at nos* / *ac non***, where the codices have Boethius object "as if we were not striving to show"; 327,2 *humana opinione* / *humanae opinioni*. The printed text is rendered in each.
+
+### Construal: Book IV
+7. **IV m.6.** l.1 *jura* "rights" by the glossary (*providentiam*; the NOTAE, read here, "divine right, or law"); ll.1–2 the object stands first to keep both rows. l.7 *axem* "axle" (*currum*). ll.8–12 *Nec … Cupit*: the negative governs *Cupit*, with the INTERPRETATIO (*Neque Ursa … studet abluere*). ll.16–17 *aeternos cursus* and *amor* change rows. ll.19–24 *ut* governs all four verbs.
+   l.31 *orbe* "circle" by the glossary (*in mundo*). l.45 *boni fine* "by the end of the good", literal. l.48 *causae* dative.
+   **IV m.7.** l.3 *thalamos* the wife (*uxorem raptam*); the figure is kept. **l.7 *Foederat gnatae jugulum***: a real word in all copies, "Covenants the wretched throat of his daughter", the throat being what buys the winds; the INTERPRETATIO has only *jugulavit*. l.8 *Ithacus* is Ulysses (*Ulysses rex Ithacae*). ll.9–10 *Quos ferus* waits for *Polyphemus*.
+   **ll.11–12** the subject is Polyphemus, blinded, who thereby repays Ulysses (*restituit laetitiam pro fletibus tristibus eidem Ulyssi*). l.13 *celebrant* (*commendant*). l.17 *cernenti* "as it looked on" (*vigili*), not "discerning", which would be a quality of the dragon. ll.20–21 the master is Diomedes, unnamed. l.27 *Quosque* reaches forward to *humeros*. ll.29–31 the labour is the subject of *Sustulit* and *meruit*.
+   **IV pr.7.** *fortuna* is a lot, "it", though she "oppresses" (825A ⟦s29⟧). **823B argument *a Deo providente*** "from God providing". ⟦s8⟧ *Qui?* "Why?" (gloss *Quare*), but ⟦s4⟧ *qui* "how" (*Quomodo*). ⟦s22⟧ *Vide … ne* "whether … not". **825A ⟦s27⟧ *huic … illi***: "the latter" the brave man, "the former" the wise. ⟦s28⟧ the play *virtus / viribus* is lost.
+   **⟦s29⟧ *praelium … conseritis*** has no conjunction in the plate, and none is supplied.
+
+### Construal: V pr.1, m.1, pr.2, m.2
+8. **829C argument** *Quod … quodque … propterea*: "Because … because … on that account". **830C ⟦s8⟧ *latus*** "side" (gloss *Omnis circumspectio*). **831A ⟦s10⟧ *praeter subjectae rei significationem***: the word signifies no thing under it (*Quae nullam rem subjectam significet*). **⟦s12⟧ *de natura omnium rationum***: "about the nature of all reasons", literal.
+   The gloss hesitates (*quasi dixerint modum sive rationem non esse nihili*); the material subject is meant. ⟦s14⟧ the negative is *nec … quidem*, "neither … even".
+   **831B–832A ⟦s19⟧–⟦s26⟧, the definition of chance**: *casus* "chance", *eventus* "event", *inopinatus* "unlooked-for", *causa* "cause", *ob aliquid* "on account of something", *gratia* "for the sake of". ⟦s19⟧ "for the cause of tilling" keeps *causa*. ⟦s24⟧ *convenit* "came together" beside *concurrit*; the gloss has *Contingit*. ⟦s26⟧ *facit ordo* is turned to "is the work of that order".
+9. **V m.1.** l.1 *scopulis* "From the cliffs" (*ex saxis*). l.2 *versa* is with *spicula* (*sagittas conversas*), one row down: the Parthians, unnamed. **ll.5–8** a condition: *Confluat, Conveniant, implicet* are the consequence (*tum … coibit*), "would". l.6 *alterni … vadi* "either shallow" (*utriusque fluvii*). l.8 *modos* "modes" (*fluctus*). ll.11–12 *Fors* "Luck" (*casus*) keeps its row.
+   **V pr.2.** 835A ⟦s2⟧ the anchor stands before the verb. **836A ⟦s10⟧ *potestas*** "power"; *potentia* is not in the range. **837A ⟦s14⟧ *suis quaeque meritis praedestinata disponit***: *suis meritis* can go with *praedestinata* or with *disponit*; "each predestined thing by its own merits" leaves it open. *Quae tamen* "Yet these things".
+10. **V m.2.** l.1 *Phoebum* comes first, as object. **l.8 *Nulla terrae mole resistunt***: *terrae* is the subject and *Nulla … mole* the ablative, by the metre (long *-a*) and the INTERPRETATIO (*terrae etiam crassissimae non resistunt ei*): "The lands with no mass resist", not "nothing resists by the mass of the earth". l.13 the play *solus / solem* is lost.
+
+### The argument of V pr.3
+11. **What the necessity governs.** *necesse est* is "it is necessary that", and the English puts it where the Latin does: 839A ⟦s5⟧ the coming about of what is foreseen; 839B ⟦s10⟧ first denied of the happening, then affirmed of the being foreseen; 840A ⟦s11⟧ first that the opinion be true, then that he sit; 840A–B ⟦s16⟧ either half; ⟦s19⟧ that the thing be, that it will be; 841A ⟦s24⟧ that the thing so stand.
+    The necessity of the consequence and that of the consequent are not told apart by Boethius here, nor by the English (V pr.6 does it: stint 9).
+    **The causal pairs**: *ideo … quoniam* 839B ⟦s9⟧, 840B ⟦s16⟧, ⟦s18⟧; *idcirco … quoniam* 840A ⟦s13⟧, ⟦s16⟧. The denial stands before the reason, never before the fact: "it is not for this reason that anything will come about, because …". 840A ⟦s16⟧ *etiam si … non vero*: one concession with two halves.
+12. **839B ⟦s9⟧ *necessarium hoc in contrariam relabi partem***: "this necessary thing", the necessity passes over to the other side. **⟦s10⟧ *Neque enim necesse esse***: still *oratio obliqua* after *Aiunt*; "they say" is repeated once, lest Boethius seem to assert it. *Quasi vero … laboretur* "As if indeed it were the labour" (gloss *Sed hoc non solvit*).
+    **840A ⟦s11⟧ *si de quopiam vera sit opinio, quoniam sedet***: *quoniam* here gives the CONTENT of the opinion, "that he sits". "Because he sits" would assume what is to be proved. The NOTAE (read here) paraphrase it so: *ex eo quod vere judicem te sedere, sequitur necessario te vere sedere*. Every other *quoniam* in the section is causal.
+    **⟦s12⟧ *in hoc … in altero***: "in the latter … in the other". **⟦s16⟧ *ventura*** and *futura* are both "to come". **⟦s17⟧** the printed question mark is kept. **841A ⟦s23⟧ *aliter atque concipitur*** "otherwise, than it is conceived". **841B ⟦s29⟧ *quid hoc refert vaticinio*** "how does this differ from" (gloss *Differt a divinatione*). ⟦s30⟧ is Horace, *Sat.* II.5, by the gloss; no locator is printed.
+    **⟦s31⟧ *incerta judicat***: "judges things uncertain", as open as the Latin (about uncertain things, or that they are uncertain). ⟦s32⟧ *ille* "he", who is the fount. **842A ⟦s38⟧ *Quoque*** is *et quo*, "And than which"; *ex providentia rerum, omnis ordo*: the plate's comma gives *rerum* to *providentia*, and is followed. ⟦s39⟧ *deprecandi* "entreating" (gloss *Rogandi*), not "praying against".
+    **842B ⟦s42⟧ *ipsa supplicandi ratione*** "by the very way of supplicating": *ratio* "way" by sense, *modus* being "mode" in the same sentence. ⟦s42⟧ *Siquidem* "Since".
+13. **V m.3.** l.2 *Deus* capital in the plate; the INTERPRETATIO has *genius*. l.4 *constant* "stand constant". l.7 a question still. **ll.11–19** *noscere, nosse, scire* are all "know", *nescire* "not know", *nescius* "unknowing", *ignarus* "ignorant", *nescita* "not known": the paradox needs one word. l.13 *anxia* and l.15 *caeca* as adverbs. l.15 *quid* "what" (*quid ignara quaerit*).
+    l.18 *Quove* "where" (*quo modo* in the paraphrase, "how"). l.20 *altam* "high" (*supremam*), the divine mind. **l.27 *Nec penitus tamen omnia nescit***: both negatives are carried, as in the argument. ll.28–31: *summam* comes up within its row; *visa … alte* "seen on high" (*quae divinitus novit*); *servatis … oblitas* parts kept, parts forgotten.
+
+### *felicitas*, *animus*, *mens*
+*felicitas* once, 825A ⟦s30⟧ "happiness"; *beatitudo* does not occur. ***animus*: 834A 0024 ⟦p18⟧⟦s2⟧ *humanorum … animorum* "minds", 842A 0025 ⟦s35⟧ *motus animorum* "minds".** *mens* stands beside neither in one sentence (it is in the argument of V pr.2). *anima* 836A "soul".
+
+### Negations
+Counted by machine per sentence, Latin against English, then every mismatch read. All of form: 0023 ⟦p8⟧/⟦p9⟧ *Non* crosses to the next line; ⟦p52⟧⟦s19⟧ *Nequaquam* "By no means"; 0024 ⟦p3⟧⟦s10⟧ *nullaque* "and by no"; ⟦s12⟧, ⟦s13⟧, ⟦s20⟧ *nihilo* "nothing"; ⟦s24⟧ one *Neque* over two *vel*, "neither … nor"; ⟦p18⟧⟦s4⟧ *quin* "without";
+0025 ⟦p1⟧ *expers* "without share"; ⟦p2⟧⟦s6⟧ *neque … vel … vel* "neither … nor", *nescia falli* "knows not how to be deceived"; ⟦s33⟧ *sine* "without".
+
+### Owed to stint 9
+- 208 p426 (845/846): V pr.4 begins there, head **334**; its argument and text tier in col. 846 were read past, not collated.
+- V pr.4 and pr.6 take up this section's terms: the rows "Added by stint 8" (*evenire*, *necesse est*, the six verbs of foreseeing) bind them.
 
 ## STINT TABLE (proposed; every stint ends at a section boundary)
 
