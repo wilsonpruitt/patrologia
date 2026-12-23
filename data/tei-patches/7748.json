@@ -1212,6 +1212,48 @@
    "find": "semitonii\ndistantiam servet.\n\n<pb n=\"1283C\"/> \nEt si quinque sint mediae",
    "replace": "semitonii\ndistantiam servet.\n</p>\n<p><pb n=\"1283C\"/>Et si quinque sint mediae",
    "why": "Split 81. 1283B: paragraph split where the plate sets f138 (figure) between these words, both printings; the TEI drops it and runs the text on"
+  },
+  {
+   "col": "1190B",
+   "find": "nete hyperboleon et quae est\nparanete",
+   "replace": "nete hyperboleon, et quae est\nparanete",
+   "why": "P122. 1190B: comma after nete hyperboleon, both printings (cruces section 2). Folded 2026-12-23 into the stamped chunk by hand"
+  },
+  {
+   "col": "1229A",
+   "find": "consonantiam á 6 tonis",
+   "replace": "consonantiam a 6 tonis",
+   "why": "P123. 1229A: head III.4: plain a in both printings (cruces section 2). Folded 2026-12-23 into the stamped chunk by hand"
+  },
+  {
+   "col": "1269A",
+   "find": "fient 384; hanc adjicio",
+   "replace": "fient 384: hanc adjicio",
+   "why": "P124. 1269A: colon in both printings (cruces section 2). Folded 2026-12-23 into the stamped chunk by hand"
+  },
+  {
+   "col": "1274B",
+   "find": "esse dissimilis.\nNon in totum",
+   "replace": "esse dissimilis:\nNon in totum",
+   "why": "P125. 1274B: colon in the base (pl063 a stop) (cruces section 2). Folded 2026-12-23 into the stamped chunk by hand"
+  },
+  {
+   "col": "1284B",
+   "find": "myxolydii; id est <foreign xml:lang=\"greek\">Η</foreign> semitonio",
+   "replace": "myxolydii; id est <foreign xml:lang=\"greek\">Η,</foreign> semitonio",
+   "why": "P126. 1284B: comma after the sign, both printings (cruces section 2). Folded 2026-12-23 into the stamped chunk by hand"
+  },
+  {
+   "col": "1284B",
+   "find": "id est <foreign xml:lang=\"greek\">Γ</foreign> toni differentiam",
+   "replace": "id est <foreign xml:lang=\"greek\">Γ,</foreign> toni differentiam",
+   "why": "P127. 1284B: comma after the sign, both printings (cruces section 2). Folded 2026-12-23 into the stamped chunk by hand"
+  },
+  {
+   "col": "1295C",
+   "find": "3, autem chromatici",
+   "replace": "3 autem chromatici",
+   "why": "P128. 1295C: no comma after the numeral in either printing (cruces section 2). Folded 2026-12-23 into the stamped chunk by hand"
   }
  ]
 }
