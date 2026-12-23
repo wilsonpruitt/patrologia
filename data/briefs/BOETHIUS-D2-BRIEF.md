@@ -1,7 +1,7 @@
 # Brief: Boethius Tier D, D2 *De arithmetica libri duo* (text 7746, work 2753), PL 63.1079A–1167A
 
-Written 2026-12-23 (Opus orchestrator) after all 45 pages were opened and every table and diagram counted. ⬜ **NOT STARTED: needs Wilson's
-"which model, and go" and the ruling in "Misprinted numbers" below.** 28,432 words (TEI count), 32 chunks (dry chunk, 29,567 words with heads,
+Written 2026-12-23 (Opus orchestrator) after all 45 pages were opened and every table and diagram counted. ✅ **Wilson 2026-12-23: "Yes and opus go"** (≈4M, Opus; the misprinted-numbers
+ruling accepted). 28,432 words (TEI count), 32 chunks (dry chunk, 29,567 words with heads,
 344 column marks). Praefatio, Book I (32 chapters), Book II (54 chapters). Prose throughout; 1,135 numerals in the running text; one Greek phrase
 (1115B *ἐννοιόφατον θεώρημα*, sic, ⬜ stint 2 reads it). No foot notes of any kind were seen on the 45 pages (orchestrator, 150 dpi, one printing):
 stint 1 confirms it page by page and only then sets `coverage.json`.
@@ -51,12 +51,12 @@ Two additions, made by the orchestrator before stint 1, with the A8 regression t
 - Column marks: descents 1080C→1079C, 1104B→1103C, 1114A→1113B are the full-width heads and the 10×10 square (columns restart below them): correct, not
   defects. Bands with no mark at 1122, 1127, 1130, 1133, 1149, 1151, 1155, 1166–1167 fall inside diagrams or tables: stint 1 gives each a verdict.
 
-## Misprinted numbers ⬜ RULING OWED (Wilson)
+## Misprinted numbers ✅ RULED (Wilson 2026-12-23)
 Some numbers are wrong in BOTH printings and the text proves it: 1112C *18* for 81; 1116A *105* for 108 and *143* for 243; 1116D *1080* for 1280 and *2125* for
 3125. Candidates seen in 208 only, not yet read in the witness: 1108D *11* for 14, 1114B *12* for 128, 1131C *83* for 81, 1151D *1638* for 16384.
-- **Recommended:** the printed number stays in both columns, with a visible mark giving the right one, *18 [read 81]*, and a crux with the working. In running
+- **The rule:** the printed number stays in both columns, with a visible mark giving the right one, *18 [read 81]*, and a crux with the working. In running
   prose the same thing is the existing `[cj:]`. Where only one printing errs, take the good number silently into the text and record it as a printing variant.
-- Not recommended: silent correction (hides Migne), or leaving it unmarked (a reader checking the sum finds the page wrong).
+- Never a silent correction (it hides Migne), never unmarked (a reader checking the sum finds the page wrong).
 
 ## Register and vocabulary
 House literal register (`translation-style.md`). Numerals stay numerals and number-words stay words, exactly as printed.

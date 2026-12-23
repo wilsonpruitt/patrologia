@@ -379,7 +379,9 @@ const figSrcDir = path.join(ROOT, 'data/plate-figures', String(idno));
 const usedFigs = new Set();
 function figureHtml(m, opts) {
   const [, stamps, id, cap] = m;
-  const svg = path.join(figSrcDir, `${id}.svg`), tbl = path.join(figSrcDir, `${id}.html`);
+  const svg = path.join(figSrcDir, `${id}.svg`), twin = path.join(figSrcDir, `${id}.en.html`);
+  // a table with Latin labels may have an English twin (<id>.en.html: same cells, labels translated), shown in the English column
+  const tbl = opts.lang !== 'la' && fs.existsSync(twin) ? twin : path.join(figSrcDir, `${id}.html`);
   const hasSvg = fs.existsSync(svg), hasTbl = fs.existsSync(tbl);
   if (!hasSvg && !hasTbl) {
     console.error(`figure ${id}: neither data/plate-figures/${idno}/${id}.svg nor ${id}.html exists — run scripts/trace-figure.py ${idno} ${id}`);
@@ -1054,6 +1056,7 @@ css += `
 .plate-fig table { margin: 0 auto; border-collapse: collapse; font-size: .8rem; line-height: 1.15; }
 .plate-fig td { border: 1px solid var(--encre); padding: 1px 4px; text-align: center; vertical-align: top; }
 .plate-fig .plate-link { font-size: .75rem; }
+.plate-fig .fig-read { font-size: .85em; color: var(--maroquin-texte); white-space: nowrap; }
 .col-rules:has(.plate-fig) > div { min-width: 0; } /* a wide table scrolls inside its own column instead of widening the grid */
 /* PL verse mode (translation-style.md LV6): one printed line per row; the TEI's indent */
 .coltext p.verse .vin { display: inline-block; width: 1.5em; }

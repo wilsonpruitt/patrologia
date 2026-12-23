@@ -294,6 +294,14 @@ run('plate figures — every figure row is in its chunks, traced, and beside its
       if (!latin.includes(`[fig: ${id} |`)) { bad.push(`${idno} ${id} — in the tsv but not in the Latin chunks (the injector skipped it: re-chunk and read its warning)`); continue; }
       const svg = path.join(dir, idno, `${id}.svg`), tbl = path.join(dir, idno, `${id}.html`);
       if (!fs.existsSync(svg) && !fs.existsSync(tbl)) { bad.push(`${idno} ${id} — no trace (python3 scripts/trace-figure.py ${idno} ${id})`); continue; }
+      // an English twin (<id>.en.html) must hold the same rows, the same cells per row and the same numerals as the Latin table
+      const twin = path.join(dir, idno, `${id}.en.html`);
+      if (fs.existsSync(twin)) {
+        const shape = p => (fs.readFileSync(p, 'utf8').match(/<tr[\s\S]*?<\/tr>/g) || []).map(r => (r.match(/<t[dh][\s\S]*?<\/t[dh]>/g) || [])
+          .map(c => (c.replace(/<[^>]+>/g, '').match(/\d+/g) || []).join(' ')).join('|')).join('\n');
+        if (!fs.existsSync(tbl)) bad.push(`${idno} ${id} — has ${id}.en.html but no ${id}.html`);
+        else if (shape(tbl) !== shape(twin)) bad.push(`${idno} ${id} — ${id}.en.html and ${id}.html differ in rows, cells or numerals`);
+      }
       if (page && fs.existsSync(svg) && !fs.existsSync(path.join(page, 'fig', `${id}.svg`)))
         bad.push(`${idno} ${id} — its page is built but ${path.relative(ROOT, path.join(page, 'fig', `${id}.svg`))} is missing (rebuild: node scripts/build-work-page.mjs ${idno})`);
     }
