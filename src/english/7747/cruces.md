@@ -288,6 +288,49 @@ count in the text; the column is the first occurrence. **R?** = a ruling is aske
 | *infortunatus* | unfortunate | 787A | *felicia* "happy things" |
 | *perspicuum est; liquet; patet; manifestum* | it is evident; clear; plain ("lies open"); manifest | 792A | |
 
+### Added by stint 7
+| Latin | English | first | note |
+|---|---|---|---|
+| *infelix; miser, miseria* (IV pr.3–5) | unhappy, unhappier; wretched, more wretched, misery | 803B | never crossed; *infortunium* "misfortune" stands beside both |
+| *supplicium; poena; ultio, ultor* | punishment; penalty; vengeance, avenger | 797B; 799A; 805A | *punire* "to punish"; *poenalis* "penal" |
+| *impunitus; impunitas; licentia, licere* | unpunished; impunity; licence, to be allowed | 803B; 805B; 806A | *fas* "lawful" |
+| *malitia* | malice | 799B | with *malus* "evil", *nequitia* "villainy", *nequam* "villain" (804B) |
+| *accedere* (to a conclusion) | to assent | 804A | |
+| *illatio; collatio* (propositionum) | inference; putting together | 804B | |
+| *iniquus* | unjust; "iniquitous" at 806A | 806A | beside *injustum* in the next sentence; crux 9 |
+| *turpitudo* | baseness | 807C | |
+| *languor* | languor | 808B | *morbus* "disease" stands beside it |
+| *sordidus, sordes; foedus* | filthy, filth; foul | 807A; 800A | |
+| *herbipotens* | herb-powerful | 801A | LV4 |
+| *gramen; venenum* (Circe) | grass; poison | 803A | |
+| *pestis* | plague | 802A | as 615A |
+| *facies* | countenance | 801A | |
+| *arx* | citadel | 803A; 814A | as 609A |
+| *corus* | north-west wind | 812A | lower case |
+| *plaustra; flamen* | wagons; gust | 811A | |
+| *meta* | goal | 804A; 811A | the turning-post; *terminus* "limit", *limes* "bound" |
+| *stupere, stupor* | to stand in stupor, stupor | 810A | as 719C, 787A; *mirari* "to marvel" |
+| *miraculum* | marvel | 813A | with *mirari* |
+| *mobilis; immobilis; stabilis* | movable; immovable; stable | 815A | as 781B. *mobile vulgus* (812A) is "the movable crowd" |
+| *mutabilis; immutabilis; incommutabilitas* | mutable; immutable; unchangeableness | 814A; 817A; 817B | |
+| *dispositio, disponere* | disposition, to dispose | 814B | |
+| *modus* (rebus gerendis) | mode | 814A | "measure" where it is a limit (804B, 813B) or a proportion (818A) |
+| *digerere; explicare, explicatio* | to arrange; to unfold, unfolding | 815A | |
+| *adunare, adunatio* | to unite, union | 815A | |
+| *prospectus; prospicere* | prospect; to see before one | 815A | never "foresee" |
+| *praesentarie* | as present | 815A | the adjective in V pr.6 stays "present-abiding" |
+| *orbis; circulus* | circle | 816A; 817A | two words, one figure: crux 16 |
+| *cardo* | hinge | 811A; 816A | as 604A, 768B; *centrum* does not occur |
+| *medietas, medium; puncti … individuitas* | the middle; the indivisibility of the point | 816A | |
+| *ambitus* (of a circle) | circuit | 816A | |
+| *connectere, connexio; nexus; nectere* | to join, connection; bond; to link | 815A | |
+| *exordium* | starting-point | 817A | |
+| *temperies; temperamentum* | temper; temperament | 818A | |
+| *dispensatio, dispensare* | dispensation, to dispense | 818B | |
+| *agitare* (adversis) | to harry | 819A | |
+| *proditor* (naturarum) | bringer-forth | 820B | with *proferre*; gloss *Creator* |
+| *temeritas* | randomness | 820B | as 651A |
+
 ## §1. CONVENTIONS (binding on every stint)
 
 1. **The page.** Three tiers under the text, plus one: the TEXT (ours); INTERPRETATIO; NOTAE; and the asterisk notes. **The INTERPRETATIO is a
@@ -798,6 +841,69 @@ Counted by machine per sentence, then every mismatch read. All of form: 0015 ⟦
 
 ### Owed to stint 7
 - 208 p402 (797/798): IV pr.3 begins there, head **271**; its argument and text tier were read past, not collated.
+
+## Stint 7 (chunks 0019–0022; 797B–820B; 3,764 Latin words)
+
+Text tier collated word by word on 208 pp. 402–413 (797/798 to 819/820), corners read on each, from the head of IV pr.3 to the end of IV pr.6; INTERPRETATIO read for IV m.3, m.4, m.5 and its lettered glosses under the prose; the three asterisk metre
+notes read in the NOTAE and checked against their `[cn:]`. All three copies compared by OCR over the range. NOTAE consulted only where a crux says so. **Markers fired: two `[d:]`** (cruces 1, 2); no `[cj:]`, no `[sic:]`. `[nt:]`: 3.
+**Pending patches: none** (the next number is still P63). Bold **278** and **284**, absent from our text, SEEN inside the NOTAE (803D, 807D): §1.4 had 278 as inferred.
+
+### Readings
+1. **806A 0020 ⟦p2⟧⟦s37⟧ *quis est ille est***: so all three copies. *est* is set twice; one of the two suffices, and they are identical, so the second is wrapped: "who is he [d: is]" (Pattern 11). A compositor's doubling.
+2. **817C 0022 ⟦p3⟧⟦s34⟧ *Atqui qui in hoc hominum judicia depugnant***: so all three copies. The stray *qui* repeats the end of *Atqui* and leaves the sentence without a main verb; *judicia* is the subject of *depugnant* (INTERPRETATIO *Inter se opponuntur*). "And yet [d: who] in this
+   the judgments of men contend". The printed word is rendered and marked, nothing is replaced.
+3. **808A 0020 ⟦p2⟧⟦s60⟧ *virtutem relictas***: so all three copies; *relictam* is meant. A number slip with the sense plain: "the virtue they have left", crux only (ruling of 2026-12-22).
+4. **819B 0022 ⟦p3⟧⟦s59⟧ *supplicia … emendat***: singular verb, plural subject, in all three copies, beside *deterrent*. "amend", crux only.
+5. **818C 0022 ⟦p3⟧⟦s48⟧ *hinc contingi***: so all three copies, where *hunc* would be expected. *hinc* construes ("hence"), with the man of the clause before as the subject of *contingi*: "hence that he be touched". No marker.
+6. **812A 0021 ⟦p20⟧ *promptum est***: both copies of the base have a raised dot after *est* (600 dpi), the upper part of a colon or semicolon; the witness has nothing, nor has the TEI. The line-end parts the clauses. Neither patched nor supplied, since the point cannot be named.
+7. **Leads settled; the base stands in each:** 806A *Tum ego* (witness *ergo*), 809A *miseresce* (*miserescere*) and *boni* (*bono*), 816A *subjecta sint* (*sunt*), *locatorum* (*locatarum*), *vicinius* (*vicinus*), 817B *censuerint* (*censuerit*, which is also the lemma of the VARIAE LECTIONES 297,3).
+   **Greek, read at 600 dpi:** 819A *Ἀνδρὸς ἱεροῦ σῶμα δυνάμεις οἰκοδομοῦσι* and 820B *Ἀργαλέον δ' ἐμὲ ταῦτα θεὸν ὡς πάντ' ἀγορεύειν*, as our text has them (witness *οἰκροδομοῦσι*, *Ἀγαλέον*). INTERPRETATIO: *Viri sacri corpus virtutes aedificant*, "powers build up the body of a holy man";
+   *Difficile autem est me haec omnia velut deum eloqui*, "but it is hard for me to utter all these things as a god". The speaker of the first is, for the gloss, *Forte Hermes Trismegistus*.
+   VARIAE LECTIONES that touch the sense: 273,3 *occultis* / *occultus*; 277,19 *ulcere* / *vulnere* (the editor prefers *vulnere*, for the metre); **282,2 *saltem non audienda* / *saltem audienda*** (crux 10); 283,23 *dicerent* / *ducerent* ("well"); 286,1 *apri*, a conjecture against the old books, which have *aper*;
+   294,4 *in motum* / *in motu* ("rightly") / *immotum*; 296,3 *puncti medium* / *punctum medium*; 296,10 *ipsas … immutabiles* / *ipsam … immutabilem*; 296,19 *suo quemquam* / *suo quoquam* ("well"); 298,2 *gerenda* / *regenda*; 299,1 *acta* / *aucta*; 299,5 *quique* / *quisque*. The printed text is rendered in each.
+
+### Construal: IV pr.3 and pr.4
+8. **797B 0019 ⟦p2⟧⟦s6⟧ *probos mores sua praemia non relinquunt***: *praemia* is the subject. **798B ⟦s15⟧ *convenit*** "is agreed", as 807B; "it befits" is possible. **799A ⟦s18⟧ *boni praemio … mali poena***: neuter, after *bonum malumque*. **800A ⟦s34⟧ *asinum vivit***: "he lives the ass", literal; the NOTAE (read here) call it an
+   ellipse. **⟦s33⟧ *leonis animum*** "spirit".
+9. **The paradoxes, person by person.** 804A ⟦s4⟧ the evil are *infeliciores* when they succeed; ⟦s5⟧ *sine quo* is the having been able. ⟦s8⟧ *velis* "wouldst wish". 804B ⟦s10⟧ *diuturnior nequam* is a person, "the longer-lasting villain". **805A ⟦s15⟧ *Feliciores … supplicia luentes***: happier. **805A ⟦s16⟧ *ratio correctionis*** "account".
+   805B ⟦s22⟧ *eo … cujus* is the man of ⟦s20⟧, who has a good added; ⟦s24⟧ the good is the penalty, the evil the impunity. ⟦s26⟧, ⟦s34⟧ *infeliciores* and *miseriores* are both said of the unpunished, and are kept as printed. 807B ⟦s46⟧ *qui faciunt* are the unhappier.
+   806A ⟦s27⟧ *iniquum* "iniquitous", with *iniquitatis* (⟦s24⟧), since *injustum* follows; elsewhere "unjust".
+10. **806A ⟦s37⟧ *non credenda modo, sed saltem non audienda***: *non … modo* with *non* taken twice, "not merely not to be believed, but at least not to be listened to". "Not merely to be believed" would reverse it. The four codices without the second *non* say the same.
+    **807A ⟦s40⟧ *Vide … quid … sanciat?*** The printed question mark is kept by Pattern 8b's colon. **⟦s41⟧–⟦s42⟧ *conformaveris*, *deflexeris***: conditions without *si*, "Shouldst thou have", with the plate's semicolons. *ipsa cernendi ratione* "by the very way of discerning". *vicibus* "by turns" (*Alternis*).
+11. **807A–807B ⟦s45⟧ *num videntes eadem caecos putaremus***: *eadem* is taken with *videntes*, "those who see the same things", the things he can no longer see; an adverbial "in the same respects" is possible. **⟦s55⟧** Philosophy speaks again at *Miserior igitur*, without a mark in the text. **⟦s54⟧ *cognitor*** "judge" (gloss *Judex*).
+    **808A ⟦s58⟧ *oratores*** are the advocates (gloss). **⟦s59⟧ *resecarent***: the subject may be the accusers or the guilty; "they" leaves it. *habitum* "dress", as 607A. **⟦s60⟧ *nec … -que … ac***: "neither … and … and".
+    **808B ⟦s63⟧** *morbus animorum* and *quorum mentes* are both "minds": not set against each other (770A).
+12. ***potestas* and *potentia***: *potestas* 798B 0019 ⟦s16⟧, 806A 0020 ⟦s34⟧; *potentia* 809B 0021 ⟦s3⟧. Never in one sentence.
+
+### Construal: the metra
+13. **IV m.3.** *Circaeis carminibus* (argument) and *Tacta carmine* (l.7): "song" by the verse glossary; charms are meant (*calices incantatos*). l.8 *Quos ut*: "When … them". *modos* "modes" (*formas diversas*). l.13 *super additus* "added besides" (*annumeratus*). **ll.17–20** *Numen* comes up one row and *Obsitum … variis malis* goes down two:
+    the leader is beset, the godhead pities and looses. l.20 *hospitis* is his hostess, "host" (*suae hospitis*); l.6 *hospitibus* "guests". The Neritian leader is Ulysses, the goddess Circe, the winged Arcadian Mercury in the INTERPRETATIO, all unnamed in the verse. l.21 *traxerant* and l.24 *verterant* come up one row.
+    l.24 *Glande* ablative of exchange, "turned to the acorn" (*mutaverant glande panem*). **l.26 *perditis***: ablative absolute with *Voce, corpore* (*amissisque loquela et forma corporis*), not "for the lost men". l.31 *vertere* comes up one row, being shared. l.36 *sibi* "from himself" (*a semetipso*).
+14. **IV m.4.** l.1 *juvat* "help" (*prodest*). l.2 *propria … manu* "one's own", the number of *petitis* following. l.6 *se … petunt*: "seek themselves", as open as the Latin (*homines sese perimunt*); the two verbs *petunt* and *petitis* (l.3) keep one word. l.7 *An … quia* "Is it because". l.9 *Alternis* "alternate" (*reciprocis*). l.12 *jure* "rightly" (*ut aequum est*).
+    **IV m.5.** l.1 *nescit* governs an infinitive and then *Cur*, without a conjunction, as printed. ll.7–10 *Palleant … detegat*: concessive ("Let"). l.8 *metis* "goals", the shadow's turning-post (*terminis*). l.13 *flamina* subject of *tundere*. **ll.18–19 *pectora … Cuncta*** "the breasts / Of all" (*omnes mentes*).
+    ll.19–20 *quae rara* and *subitis* are both the objects of the crowd's wonder (*quae raro et subito eveniunt*). **l.21 *insciti*** genitive of the person, "of the unknowing" (*ignari vulgi*, and so the NOTAE, read here), not of *inscitia*. *Cedat … Cessent*: "Let … yield, … would cease".
+
+### Construal: IV pr.5 and pr.6
+15. **809B 0021 ⟦s2⟧ *non nihil***: both negatives are carried. *fortuna populari* is a lot, "it" (no personification in the range). **⟦s4⟧ *testatius*** "with better witness" (*Apertiusque*). *beatitudo* 810A is the rulers'; *felicitas* 809B ⟦s1⟧: not crossed, nor together. **810A ⟦s7⟧** the sentence changes course at *quid est quod*, and is left so.
+    **813A 0022 ⟦s2⟧ *hinc decernas*** "decide from this" (gloss *Ut hac de re dicas tuam sententiam*). **⟦s3⟧ *vix exhausti quidquam*** "scarcely any draining out". **814A ⟦s6⟧ *delibare*** "taste" (*Leviter attingere*). **⟦s11⟧ *Haec*** is the divine mind.
+16. **The figure of the circles (816A–817A ⟦s23⟧–⟦s26⟧), one word per term**: *orbis* and *circulus* "circle"; *cardo* "hinge" (the pivot of the whole, and the inmost circle as a hinge to the rest; so 817B and the "highest hinge" of m.5); *medietas, medium* "the middle"; *punctum* "point"; *intimus / extimus* "inmost / outermost"; *ambitus* "circuit";
+    *simplicitas* "simplicity"; *series* "series"; *ordo* "order"; *nexus* "bond"; *connexio* "connection"; *dispositio* "disposition"; *mobilis / immobilis / stabilis* "movable / immovable / stable". The nearer the centre, the freer from fate: *quanto … tanto* are kept in the Latin order. *puncti media individuitate* "the middle indivisibility of the point"; *ad puncti medium* "to the
+    middle of the point", as printed (the codices' *punctum medium* would be "the middle point"). *circa quem versentur*: the relative is the hinge.
+    The four terms of ⟦s26⟧ run lower to higher: reasoning, the begotten, time, the circle, fate; against understanding, being, eternity, the middle, Providence. *intellectum* "understanding" (gloss *Intelligentiam*).
+17. **816A ⟦s22⟧ *fatalis ordinem mobilitatis***: "the order of the mobility of fate". **817A ⟦s28⟧ *quae … ipsas***: the gloss makes *ipsas* the *Fortunas*; "these" can be the causes or the fortunes. **817B ⟦s30⟧ *suus modus***: *suus* looks to *cuncta*, "their own mode". **⟦s31⟧** the second *ne* only strengthens *Nihil* ("not even"); *ne dum*
+    "much less" (*Tantum abest ut*). *mali causa* "for the cause of evil", as 768B. **818A ⟦s37⟧** ends in a full stop, an indirect question hanging on ⟦s36⟧: kept. **⟦s40⟧ *servator bonorum … malorum depulsor***: persons or things; "the good" and "evils" by the clause beside each, as 796A.
+18. **818B ⟦s43⟧ *de hoc … diversum videtur***: gloss, "what thou thinkest just, God who knows best sees to be unjust". ⟦s44⟧ is Lucan I.128 in *oratio obliqua*, with no locator printed; *familiaris noster* "our familiar" (*Philosophiae peritus*). ⟦s45⟧ *citra spem* "beyond hope". **819A ⟦s54⟧ *saeculi nomen*** "a name of the age";
+    the gloss makes it fame with posterity. **819B ⟦s56⟧ *ex eorum bono*** "for the good". **⟦s60⟧** *illud … dispensari … quod est*: Providence dispenses even this. *Ideo fieri* (gloss). **820A ⟦s70⟧ *ordinis ratione*** "reason of its order". **820B ⟦s73⟧ *quae … abundare creduntur***: evils (*malum omne* in ⟦s72⟧); not named, not supplied. **⟦s74⟧ *rationis*** "reasoning".
+
+### *animus*
+"mind(s)": 798A, 803B, 804A (*immortalis … animus*), 807A, 808B, 818A twice, 818B, 819A twice. "spirit": 800A only, the lion's temper. *mens* stands beside it in one sentence only at 808B (crux 11).
+
+### Negations
+Counted by machine per sentence, Latin against English, then every mismatch read. All of form: 0019 ⟦p2⟧⟦s11⟧ *expertem* "without share"; 0020 ⟦s2⟧ *noluissem* "would not have willed"; ⟦s31⟧ *nullane* "no"; ⟦s34⟧ *nullam* "none"; ⟦s37⟧ crux 10; ⟦s44⟧ *his ne* is the question; ⟦s45⟧ *nihilque* "nothing"; ⟦s62⟧ *nisi* "but";
+0021 ⟦p4⟧ *nescit* "does not know"; 0022 ⟦s31⟧ crux 17; ⟦s36⟧ *nescienti*, ⟦s55⟧ *inexpugnabiles*, ⟦s66⟧ *Quidni* "Why should it not"; ⟦s47⟧, ⟦s51⟧, ⟦s61⟧, ⟦s70⟧ *ne* "lest"; ⟦s48⟧ *nefas* "an abomination".
+
+### Owed to stint 8
+- 208 p413 (819/820): IV m.6 begins there, head **300**, argument and l.1; read past, not collated.
 
 ## STINT TABLE (proposed; every stint ends at a section boundary)
 

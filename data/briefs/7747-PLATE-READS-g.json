@@ -1,0 +1,131 @@
+{
+ "_note": "Stint-scoped plate-read record, D1 stint 7 for 7747, 2026-12-22. MERGE INTO data/plate-reads.json under works.7747. TEXT TIER ONLY (Wilson 2026-12-19): the NOTAE were never collated. PAGE NUMBERS ARE THOSE OF THE BASE COPY (208), as in files b to f. p402 was also entered by stint 6 for IV m.2.",
+ "7747": {
+  "series": "pl",
+  "volume": 63,
+  "scan": "raw/scans/pl063-w2/patrologiaecurs208unkngoog.pdf (BASE); PDF page = (column + 7)/2, p402 = 797/798 to p413 = 819/820, no break",
+  "second_witness": "raw/scans/pl063-w2/patrologiaecurs204unkngoog.pdf, (column + 15)/2, and raw/scans/pl063/pl063.pdf, (column + 11)/2, the other printing: both compared by OCR over the whole range; crops of both seen at 806, 808, 812, 817, 818, 819, 820, and of pl063.pdf at 816 and 817",
+  "reads": [
+   {
+    "page": "p402",
+    "from": "0797A",
+    "to": "0798D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "797 / 798",
+    "found": "208 (base), text tier collated word by word (chunks 0019-0022); the NOTAE were not collated; IV pr.3 begins, bold 271, 272; lettered glosses read; no difference from the TEI (IV m.2 ll.12-20 on this page belong to stint 6)"
+   },
+   {
+    "page": "p403",
+    "from": "0799A",
+    "to": "0800D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "799 / 800",
+    "found": "208 (base), text tier collated word by word (chunks 0019-0022); the NOTAE were not collated; end of IV pr.3, bold 273; head and argument of IV m.3 (274), its asterisk metre note read and checked against the [cn:]; INTERPRETATIO begun; lettered glosses read; no difference from the TEI"
+   },
+   {
+    "page": "p404",
+    "from": "0801A",
+    "to": "0802D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "801 / 802",
+    "found": "208 (base), text tier collated word by word (chunks 0019-0022); the NOTAE were not collated; end of the argument of IV m.3 and ll.1-22, bold 275-277; INTERPRETATIO read; no difference from the TEI"
+   },
+   {
+    "page": "p405",
+    "from": "0803A",
+    "to": "0804D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "803 / 804",
+    "found": "208 (base), text tier collated word by word (chunks 0019-0022); the NOTAE were not collated; IV m.3 ll.23-39, end of its INTERPRETATIO read; bold 278 seen in the NOTAE (803D); IV pr.4 begins, bold 279, 280; lettered glosses read; no difference from the TEI"
+   },
+   {
+    "page": "p406",
+    "from": "0805A",
+    "to": "0806D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "805 / 806",
+    "found": "208 (base), text tier collated word by word (chunks 0019-0022); the NOTAE were not collated; IV pr.4, bold 281, 282; quis est ille est so printed, as in 204 p410 and the witness p408: [d:]; Tum ego (witness ergo); lettered glosses read; no difference from the TEI"
+   },
+   {
+    "page": "p407",
+    "from": "0807A",
+    "to": "0808D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "807 / 808",
+    "found": "208 (base), text tier collated word by word (chunks 0019-0022); the NOTAE were not collated; end of IV pr.4, bold 283 (284 seen in the NOTAE, 807D); relictas so printed, as in 204 p411 and the witness p409; IV m.4 head (285), argument and ll.1-4, its asterisk metre note read and checked against the [cn:]; INTERPRETATIO begun; lettered glosses read; no difference from the TEI"
+   },
+   {
+    "page": "p408",
+    "from": "0809A",
+    "to": "0810D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "809 / 810",
+    "found": "208 (base), text tier collated word by word (chunks 0019-0022); the NOTAE were not collated; IV m.4 ll.5-12, bold 286, end of its INTERPRETATIO read; IV pr.5, bold 287, 288; head and argument of IV m.5 (289), its asterisk metre note read and checked against the [cn:]; lettered glosses read; no difference from the TEI"
+   },
+   {
+    "page": "p409",
+    "from": "0811A",
+    "to": "0812D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "811 / 812",
+    "found": "208 (base), text tier collated word by word (chunks 0019-0022); the NOTAE were not collated; IV m.5 ll.1-22, bold 290, 291; INTERPRETATIO read; a raised dot after promptum est (600 dpi, also 204 p413), absent from the witness p411 and the TEI: crux, not patched; no other difference"
+   },
+   {
+    "page": "p410",
+    "from": "0813A",
+    "to": "0814D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "813 / 814",
+    "found": "208 (base), text tier collated word by word (chunks 0019-0022); the NOTAE were not collated; IV pr.6 begins, bold 292, 293; lettered glosses read; no difference from the TEI"
+   },
+   {
+    "page": "p411",
+    "from": "0815A",
+    "to": "0816D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "815 / 816",
+    "found": "208 (base), text tier collated word by word (chunks 0019-0022); the NOTAE were not collated; IV pr.6, bold 294, 295, 296; sint, locatorum, vicinius (witness p413 sunt, locatarum, vicinus); lettered glosses read; no difference from the TEI"
+   },
+   {
+    "page": "p412",
+    "from": "0817A",
+    "to": "0818D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "817 / 818",
+    "found": "208 (base), text tier collated word by word (chunks 0019-0022); the NOTAE were not collated; IV pr.6, bold 297; Atqui qui so printed, as in 204 p416 and the witness p414: [d:]; hinc contingi so in all three; censuerint (witness censuerit); lettered glosses read; no difference from the TEI"
+   },
+   {
+    "page": "p413",
+    "from": "0819A",
+    "to": "0820D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "819 / 820",
+    "found": "208 (base), text tier collated word by word (chunks 0019-0022); the NOTAE were not collated; end of IV pr.6, bold 298, 299; both Greek passages read at 600 dpi in 208, the second also in 204 p417, both in the witness p415; emendat so in all three copies; lettered glosses read; no difference from the TEI. IV m.6 begins on this page (head 300, argument, l.1): NOT collated, stint 8"
+   }
+  ]
+ }
+}
