@@ -1,0 +1,317 @@
+{
+ "note": "PL 63.580D-870A, Boethius De consolatione philosophiae (7747). D1 stint 1, 2026-12-22, pre-chunk patches P1-P53, applied in this order (the VARIAE LECTIONES patches depend on it). This TEI transcribes the SECOND printing (pl063-w2, both copies). Base: our printing where a clear reading construes, else the second (E11). Points: patched only where the construction turns on them. Reasoning: src/english/7747/cruces.md section 2.",
+ "patches": [
+  {
+   "col": "0581A",
+   "find": "<emph>2</emph> Carmina qui quondam studio florente peregi.</l>",
+   "replace": "<emph>2</emph> Carmina qui quondam studio florente peregi,</l>",
+   "why": "P1. I m.1 l.1: our printing (raw/scans/pl063/pl063.pdf) p296 (corners 581/582) prints 'peregi,' with a comma; the second printing (pl063-w2, both copies) prints a full stop (204 p298, 208 p294), which cuts the relative clause from 'cogor'. E11: the reading that construes."
+  },
+  {
+   "col": "0583A",
+   "find": "<l n=\"10\" indent=\"1\">Et dolor aetatem jussit inesse suam.</l>",
+   "replace": "<l n=\"10\" indent=\"1\">\n<pb n=\"0584A\"/>Et dolor aetatem jussit inesse suam.</l>",
+   "why": "P2. [Site 0584A; the match begins under anchor 0583A.] Missing column anchor: col 584 opens with this line in both printings (our p297, corners 583/584, band letter A beside it; second printing 208 p295). The TEI has no 0584 anchor at all."
+  },
+  {
+   "col": "0586A",
+   "find": "<l>Qui cecidit, stabili non erat ille gradu.</l>",
+   "replace": "<l rend=\"indent\">Qui cecidit, stabili non erat ille gradu.</l>",
+   "why": "P3. I m.1 l.22, pentameter: our printing (raw/scans/pl063/pl063.pdf) p298 (corners 585/586) indents it like the other ten; the second printing (pl063-w2, both copies) sets it flush. Layout only."
+  },
+  {
+   "col": "0592A",
+   "find": "<l>\n Heu, quam praecipiti mersa profundo</l>",
+   "replace": "<l>\n<pb n=\"0593A\"/>Heu, quam praecipiti mersa profundo</l>",
+   "why": "P4. [Site 0593A; the match begins under anchor 0592A.] Missing column anchor: col 593 opens with I m.2 l.1 in both printings (our p302, corners 593/594; second printing 208 p300). The ARGUMENTUM stands at the foot of col 592's text tier."
+  },
+  {
+   "col": "0658A",
+   "find": "Nec dolor adsit.</l>",
+   "replace": "Nec dolor adsit,</l>",
+   "why": "P5. I m.7 l.28: our printing (raw/scans/pl063/pl063.pdf) p334 (corners 657/658) prints 'adsit,' with a comma; the sentence runs to 'regnant.' (LV1). Verse pilot 2026-12-02; read again."
+  },
+  {
+   "col": "0686A",
+   "find": "<l>\n<pb n=\"0687A\"/> Cautus ponere sedem,</l>",
+   "replace": "<l rend=\"indent\">\n<pb n=\"0687A\"/> Cautus ponere sedem,</l>",
+   "why": "P6. [Site 0687A; the match begins under anchor 0686A.] II m.4 l.2: BOTH printings indent it (our p349, corners 687/688; second printing 208 p347), as every even line of this metrum. Layout only."
+  },
+  {
+   "col": "0745A",
+   "find": "οὐδὲν γεγῶσι",
+   "replace": "οὐδέν γεγῶσι",
+   "why": "P7. Greek, III pr.6: both printings set οὐδέν with an acute (our p378, corners 745/746, 600 dpi; second printing 208 p376). The TEI normalized the accent."
+  },
+  {
+   "col": "0825A",
+   "find": "<head> <emph>307</emph> METRUM VII.</head>",
+   "replace": "<head> <emph>307</emph> METRUM VII.</head>\n\n<pb n=\"0826A\"/>",
+   "why": "P8. [Site 0826A; the match begins under anchor 0825A.] Missing column anchor: col 826 opens with the head of IV m.7 in both printings (our p418, corners 825/826, band letter A beside the head; second printing 208 p416). Set after the head, where this TEI sets every anchor that opens a section (0587A, 0601A, 0657C)."
+  },
+  {
+   "col": "0862C",
+   "find": "<note>\n          <div2>\n            <head>VARIAE LECTIONES.<note>(Ex recensione Renati Vallini.)</note> <hi>Prior numerus paginam, posterior lineam notat.</hi> </head>\n            <p>\n\n<pb n=\"0863\"/>\n<list>\n<item>\n<pb n=\"0863A\"/>4, 2, ",
+   "replace": "<div2>\n            <head>VARIAE LECTIONES.</head>\n\n<pb n=\"0863A\"/>\n            <p>(Ex recensione Renati Vallini.)</p>\n            <p><hi>Prior numerus paginam, posterior lineam notat.</hi></p>\n            <p>\n<list>\n<item>4, 2, ",
+   "why": "P9. [Site 0863A; the match begins under anchor 0862C.] Markup only, no word changed. The TEI wraps the whole VARIAE LECTIONES in <note>, puts the source line in a nested <note> inside the head, and prints a second, bandless anchor 0863. Plate (our p437, corners 863/864): a section head, then '(Ex recensione Renati Vallini.)' and 'Prior numerus paginam, posterior lineam notat.' each on its own centred line, then the columns."
+  },
+  {
+   "col": "0870A",
+   "find": "</p>\n          </div2>\n        </note>",
+   "replace": "</p>\n          </div2>",
+   "why": "P10. Closes the wrapper removed by the 0863A patch."
+  },
+  {
+   "col": "0863D",
+   "find": "<pb n=\"0863D\"/>71, 1, <hi>deblateravi.</hi> Alii legunt <hi>delatravi,</hi> sive <hi>dilatravi:</hi> \n<list>",
+   "replace": "<pb n=\"0863D\"/>\n<list>",
+   "why": "P11. Order. The entry runs over a column break; the TEI put its first line at the head of the wrong band and left the rest at the head of the next. 71,1 is the LAST entry of col 863 and ends at the head of col 864 (our p437). Restored by the next patch."
+  },
+  {
+   "col": "0863D",
+   "find": "pertuli.</hi> </item>\n            </list>\n\n<pb n=\"0864A\"/>\n<list>\n<item>Ibid. 3, <hi>mores sunt, ista natura,</hi> Reg., <hi>mores, haec</hi>\n              </item>\n</list>\n<list>\n<item>\n<hi>sed minus bene.</hi>\n              </item>\n",
+   "replace": "pertuli.</hi> </item>\n<item>71, 1, <hi>deblateravi.</hi> Alii legunt <hi>delatravi,</hi> sive <hi>dilatravi:</hi>\n<pb n=\"0864A\"/> sed minus bene.</item>\n",
+   "why": "P12. [Site 0864A; the match begins under anchor 0863D.] Order. The entry runs over a column break; the TEI put its first line at the head of the wrong band and left the rest at the head of the next. 71,1 restored: '…sive dila-|travi : sed minus bene.' (our p437, foot of col 863 / head of col 864; 'sed minus bene' is roman). The stray 'Ibid. 3, mores sunt' goes to its place at 0864B (next patch)."
+  },
+  {
+   "col": "0864A",
+   "find": "<hi>tu si fortunam.</hi> </item>\n            </list>\n\n<pb n=\"0864B\"/>\nnatura est. \n",
+   "replace": "<hi>tu si fortunam.</hi> </item>\n<item>\n<pb n=\"0864B\"/>Ibid. 3, <hi>mores sunt, ista natura,</hi> Reg., <hi>mores, haec natura est.</hi> </item>\n",
+   "why": "P13. [Site 0864B; the match begins under anchor 0864A.] Order. The entry runs over a column break; the TEI put its first line at the head of the wrong band and left the rest at the head of the next. 'Ibid. 3, mores sunt … mores, haec | natura est.' follows 94,2, with the band letter B beside its first line (our p437, col 864)."
+  },
+  {
+   "col": "0864C",
+   "find": "<pb n=\"0864C\"/>\n<list>",
+   "replace": "<pb n=\"0864C\"/>",
+   "why": "P14. Markup only: a second <list> opened inside the open list."
+  },
+  {
+   "col": "0864D",
+   "find": "<pb n=\"0864D\"/>133, 4, <hi>atque membrorum compage.</hi> In Thuanaeo\n<list>",
+   "replace": "<pb n=\"0864D\"/>\n<list>",
+   "why": "P15. Order. The entry runs over a column break; the TEI put its first line at the head of the wrong band and left the rest at the head of the next. 133,4 is the last entry of col 864 (our p437) and ends at the head of col 865 (p438). Restored by the next patch."
+  },
+  {
+   "col": "0864D",
+   "find": "<hi>congestae pecuniae.</hi> </item>\n            </list>\n\n<pb n=\"0865A\"/>146, 1, <hi>Quae flammis Aetna eructantibus.</hi> Ea lectio\n<list>\n<item>\n",
+   "replace": "<hi>congestae pecuniae.</hi> </item>\n<item>133, 4, <hi>atque membrorum compage.</hi> In Thuanaeo\n<pb n=\"0865A\"/>",
+   "why": "P16. [Site 0865A; the match begins under anchor 0864D.] Order. The entry runs over a column break; the TEI put its first line at the head of the wrong band and left the rest at the head of the next. 133,4 restored: 'In Thuanaeo | primo et utroque Victorino deest membrorum.' (our p437 foot of col 864, p438 head of col 865). 146,1 goes to its place at 0865B."
+  },
+  {
+   "col": "0865A",
+   "find": "<hi>quis primus.</hi> </item>\n            </list>\n\n<pb n=\"0865B\"/>\n<list>\n<item>Ibid., 10. <hi>ne comparari.</hi> Uterque Th. et Flor., <hi>nec</hi>\n              </item>\n</list>\n<list>\n<item>\n",
+   "replace": "<hi>quis primus.</hi> </item>\n<item>\n<pb n=\"0865B\"/>146, 1, <hi>Quae flammis Aetna eructantibus.</hi> Ea lectio\n",
+   "why": "P17. [Site 0865B; the match begins under anchor 0865A.] Order. The entry runs over a column break; the TEI put its first line at the head of the wrong band and left the rest at the head of the next. 146,1 stands whole at band B of col 865: 'Ea lectio | fuit veterum omnium codicum' (our p438). The stray 'Ibid., 10. ne comparari' goes to 0865C."
+  },
+  {
+   "col": "0865B",
+   "find": "<hi>ejusque quamlibet.</hi> </item>\n            </list>\n\n<pb n=\"0865C\"/>\ncomparari. \n",
+   "replace": "<hi>ejusque quamlibet.</hi> </item>\n<item>\n<pb n=\"0865C\"/>Ibid., 10. <hi>ne comparari.</hi> Uterque Th. et Flor., <hi>nec comparari.</hi> </item>\n",
+   "why": "P18. [Site 0865C; the match begins under anchor 0865B.] Order. The entry runs over a column break; the TEI put its first line at the head of the wrong band and left the rest at the head of the next. 'Ibid., 10, ne comparari. … nec | comparari' follows 158,9, with the band letter C beside its first line (our p438)."
+  },
+  {
+   "col": "0865D",
+   "find": "<pb n=\"0865D\"/>\n<list>",
+   "replace": "<pb n=\"0865D\"/>",
+   "why": "P19. Markup only: a second <list> opened inside the open list."
+  },
+  {
+   "col": "0867A",
+   "find": "<pb n=\"0867A\"/>Ibid., 22, <hi>scelesti, iidem viribus.</hi> Vict. secundus et\n<list>",
+   "replace": "<pb n=\"0867A\"/>\n<list>",
+   "why": "P20. Order. The entry runs over a column break; the TEI put its first line at the head of the wrong band and left the rest at the head of the next. 'Ibid., 22, scelesti' follows 'Ibid., 19, incessui' at band B of col 867 (our p439). Restored by the next patch."
+  },
+  {
+   "col": "0867A",
+   "find": "<hi>incessu.</hi> </item>\n            </list>\n\n<pb n=\"0867B\"/>\n<list>\n<item>\n",
+   "replace": "<hi>incessu.</hi> </item>\n<item>\n<pb n=\"0867B\"/>Ibid., 22, <hi>scelesti, iidem viribus.</hi> Vict. secundus et\n",
+   "why": "P21. [Site 0867B; the match begins under anchor 0867A.] Order. The entry runs over a column break; the TEI put its first line at the head of the wrong band and left the rest at the head of the next. 'Ibid., 22, scelesti, iidem viribus. Vict. secundus et | Flor., scelesti, viribus.' (our p439, col 867, beside B)."
+  },
+  {
+   "col": "0867C",
+   "find": "<pb n=\"0867C\"/>Ibid., 9, <hi>proficiscantur.</hi> Vict. uterque et uterque\n<list>",
+   "replace": "<pb n=\"0867C\"/>\n<list>",
+   "why": "P22. Order. The entry runs over a column break; the TEI put its first line at the head of the wrong band and left the rest at the head of the next. 'Ibid., 9, proficiscantur' follows 296,3 at band D of col 867 (our p439). Restored by the next patch."
+  },
+  {
+   "col": "0867C",
+   "find": "<hi>punctum medium.</hi> </item>\n            </list>\n\n<pb n=\"0867D\"/>\n<list>\n<item>\n",
+   "replace": "<hi>punctum medium.</hi> </item>\n<item>\n<pb n=\"0867D\"/>Ibid., 9, <hi>proficiscantur.</hi> Vict. uterque et uterque\n",
+   "why": "P23. [Site 0867D; the match begins under anchor 0867C.] Order. The entry runs over a column break; the TEI put its first line at the head of the wrong band and left the rest at the head of the next. 'Ibid., 9, proficiscantur. Vict. uterque et uterque | Th., proficiscatur.' (our p439, col 867, at D)."
+  },
+  {
+   "col": "0868D",
+   "find": "<pb n=\"0868D\"/>350, 24, <hi>necessaria, quam non necessaria.</hi> Uterque\n<list>",
+   "replace": "<pb n=\"0868D\"/>\n<list>",
+   "why": "P24. Order. The entry runs over a column break; the TEI put its first line at the head of the wrong band and left the rest at the head of the next. 350,24 is the last entry of col 868 (our p439) and ends at the head of col 869 (p440). Restored by the next patch."
+  },
+  {
+   "col": "0868D",
+   "find": "omnium veterum codicum.</item>\n            </list>\n\n<pb n=\"0869A\"/>352, 5, <hi>divinam te praescientiam</hi> Th. secundus et\n<list>\n<item>\n",
+   "replace": "omnium veterum codicum.</item>\n<item>350, 24, <hi>necessaria, quam non necessaria.</hi> Uterque\n<pb n=\"0869A\"/>",
+   "why": "P25. [Site 0869A; the match begins under anchor 0868D.] Order. The entry runs over a column break; the TEI put its first line at the head of the wrong band and left the rest at the head of the next. 350,24 restored: 'Uterque | Th., Leg. [second printing Reg.] et Vict. secundus, necessarie quam non necessarie.' (our p439 foot of col 868, p440 head of col 869). 352,5 goes to the foot of col 869."
+  },
+  {
+   "col": "0869A",
+   "find": "<hi>posui</hi> </item>\n            </list>\n\n<pb n=\"0870A\"/>\n<list>\n<item>\n",
+   "replace": "<hi>posui</hi> </item>\n<item>352, 5, <hi>divinam te praescientiam</hi> Th. secundus et\n<pb n=\"0870A\"/>",
+   "why": "P26. [Site 0870A; the match begins under anchor 0869A.] Order. The entry runs over a column break; the TEI put its first line at the head of the wrong band and left the rest at the head of the next. 352,5 restored: 'Th. secundus et | Reg., divinam te praesentiam.' (our p440, foot of col 869 / head of col 870)."
+  },
+  {
+   "col": "0866B",
+   "find": "πορίσματα.",
+   "replace": "πόρίσματα.",
+   "why": "P27. Greek, VARIAE LECTIONES 231,2: both printings set πόρίσματα with two accents (our p438, 600 dpi; second printing 208 p436). The TEI normalized it."
+  },
+  {
+   "col": "0596A",
+   "find": "Quis volvat stabilem spiritus orbem.</l>",
+   "replace": "Quis volvat stabilem spiritus orbem,</l>",
+   "why": "P29. Digitization fault: BOTH printings print a comma (our p303, second 208 p301). The full stop would cut the chain of indirect questions (LV1)."
+  },
+  {
+   "col": "0599A",
+   "find": "Agnos isne me?",
+   "replace": "Agnoscisne me?",
+   "why": "P30. Digitization fault: BOTH printings print 'Agnoscisne me?' (our p305, second 208 p303)."
+  },
+  {
+   "col": "0609A",
+   "find": "At nos desuper irredimus,",
+   "replace": "At nos desuper irridemus,",
+   "why": "P32. Digitization fault: BOTH printings print 'irridemus' (our p310, second 208 p308)."
+  },
+  {
+   "col": "0685A",
+   "find": "ne amiitat quod",
+   "replace": "ne amittat quod",
+   "why": "P33. Non-word; our p348 (corners 685/686) prints 'amittat'."
+  },
+  {
+   "col": "0726A",
+   "find": "Reliquum vero vei potentiae",
+   "replace": "Reliquum vero vel potentiae",
+   "why": "P34. Non-word; our p368 (corners 725/726) prints 'vel'."
+  },
+  {
+   "col": "0749A",
+   "find": "festinat intenlio.",
+   "replace": "festinat intentio.",
+   "why": "P35. Non-word; our p380 (corners 749/750) prints 'inten-|tio'."
+  },
+  {
+   "col": "0768A",
+   "find": "audire desidere.",
+   "replace": "audire desidero.",
+   "why": "P36. Digitization fault: BOTH printings print 'desidero' (our p389)."
+  },
+  {
+   "col": "0774A",
+   "find": "sunt abcissa relabuntur",
+   "replace": "sunt abscissa relabuntur",
+   "why": "P37. Digitization fault: BOTH printings print 'abscissa' (our p392)."
+  },
+  {
+   "col": "0778B",
+   "find": "egeat, plemam (20)",
+   "replace": "egeat, plenam (20)",
+   "why": "P38. Digitization fault: BOTH printings print 'plenam' (our p394)."
+  },
+  {
+   "col": "0832A",
+   "find": "quarum inprovisus,",
+   "replace": "quarum improvisus,",
+   "why": "P39. Digitization fault: BOTH printings print 'improvisus' (our p421)."
+  },
+  {
+   "col": "0620A",
+   "find": "persulsi",
+   "replace": "perculsi",
+   "why": "P40. Non-word; our p315 (corners 619/620) prints 'perculsi'."
+  },
+  {
+   "col": "0706A",
+   "find": "senatres",
+   "replace": "senatores",
+   "why": "P41. Non-word; our p358 prints 'senato-|res'."
+  },
+  {
+   "col": "0712B",
+   "find": "tolerraset",
+   "replace": "tolerasset",
+   "why": "P42. Non-word; our p361 prints 'tole-|rasset'."
+  },
+  {
+   "col": "0719C",
+   "find": "aviilum",
+   "replace": "avidum",
+   "why": "P43. Non-word; our p365 prints 'avi-|dum'."
+  },
+  {
+   "col": "0763A",
+   "find": "coligit",
+   "replace": "colligit",
+   "why": "P44. Non-word; our p387 prints 'colligit'."
+  },
+  {
+   "col": "0781A",
+   "find": "nemin ",
+   "replace": "neminem ",
+   "why": "P45. Non-word; our p396 prints 'neminem'."
+  },
+  {
+   "col": "0863C",
+   "find": "<hi>viltas.</hi>",
+   "replace": "<hi>vilitas.</hi>",
+   "why": "P46. Non-word; our p437 (col 863) prints 'vili-|tas'."
+  },
+  {
+   "col": "0867C",
+   "find": "et Fior.,",
+   "replace": "et Flor.,",
+   "why": "P47. Siglum; our p439 (col 867) prints 'Flor.'"
+  },
+  {
+   "col": "0835A",
+   "find": "quin erdem libertas",
+   "replace": "quin eidem libertas",
+   "why": "P48. Non-word; our p423 (corners 835/836) prints 'eidem'."
+  },
+  {
+   "col": "0843A",
+   "find": "canit Boetius, praesentio divina,",
+   "replace": "canit Boetius, praesensio divina,",
+   "why": "P49. Digitization fault: BOTH printings print 'præsensio' (our p427)."
+  },
+  {
+   "col": "0658A",
+   "find": "<head>LIBER SECUNDUS.</head>\n<div2>\n          <head> <emph>91</emph>",
+   "replace": "<div2>\n          <head>LIBER SECUNDUS.</head>\n          <head> <emph>91</emph>",
+   "why": "P50. [Site 0657C; the match begins under anchor 0658A.] Markup only: the book head moves inside the first section of its book, so that it opens that section's chunk and is not left as the last line of the chunk before. Reading order unchanged (plate: rule, LIBER head full width, then PROSA PRIMA)."
+  },
+  {
+   "col": "0720A",
+   "find": "<head>LIBER TERTIUS.</head>\n<div2>\n          <head> <emph>170</emph>",
+   "replace": "<div2>\n          <head>LIBER TERTIUS.</head>\n          <head> <emph>170</emph>",
+   "why": "P51. [Site 0719B; the match begins under anchor 0720A.] Markup only: the book head moves inside the first section of its book, so that it opens that section's chunk and is not left as the last line of the chunk before. Reading order unchanged (plate: rule, LIBER head full width, then PROSA PRIMA)."
+  },
+  {
+   "col": "0786A",
+   "find": "<head>LIBER QUARTUS.</head>\n<div2>\n          <head> <emph>256</emph>",
+   "replace": "<div2>\n          <head>LIBER QUARTUS.</head>\n          <head> <emph>256</emph>",
+   "why": "P52. [Site 0785C; the match begins under anchor 0786A.] Markup only: the book head moves inside the first section of its book, so that it opens that section's chunk and is not left as the last line of the chunk before. Reading order unchanged (plate: rule, LIBER head full width, then PROSA PRIMA)."
+  },
+  {
+   "col": "0830A",
+   "find": "<head>LIBER QUINTUS.</head>\n<div2>\n          <head> <emph>312</emph>",
+   "replace": "<div2>\n          <head>LIBER QUINTUS.</head>\n          <head> <emph>312</emph>",
+   "why": "P53. [Site 0829C; the match begins under anchor 0830A.] Markup only: the book head moves inside the first section of its book, so that it opens that section's chunk and is not left as the last line of the chunk before. Reading order unchanged (plate: rule, LIBER head full width, then PROSA PRIMA)."
+  },
+  {
+   "col": null,
+   "find": "<p>ARGUMENTUM.-- <hi>Boetius observato discrimine, 1º inter",
+   "replace": "<p>\n<pb n=\"0579D\"/>ARGUMENTUM.-- <hi>Boetius observato discrimine, 1º inter",
+   "why": "P54. Missing column anchor: the work opens in the LEFT column of p295 (corners 579/580), level with band D, under the full-width title; the TEI's first anchor is 0580D, one line later. Orchestrator, read at the plate 2026-12-22."
+  }
+ ]
+}

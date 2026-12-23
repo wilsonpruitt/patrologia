@@ -1,0 +1,288 @@
+# *De consolatione philosophiae* (text 7747, work 2754; PL 63.580D–870A), cruces
+
+D1, text tier only (Wilson 2026-12-19). Stint 1 (Opus, 2026-12-22): setup over the whole work (pp. 295–440), then chunks 0000–0001.
+Later stints append under "Stint N (chunks …)" and keep §0–§1. The Latin is stamped: never re-chunk, never re-stamp.
+
+## §0. GLOSSARY (whole work; read ahead in all 31 Latin chunks)
+
+`translate/boethius-verse/GLOSSARY.md` binds verse and prose alike and is not repeated here except where the prose adds something.
+Then the *Opuscula sacra* (7780/7785/7791) for *substantia, natura, forma, participare, divinitas*; 7770 for logic. The number is the
+count in the text; the column is the first occurrence. **R?** = a ruling is asked for (stint 1 report).
+
+### Goods and happiness
+| Latin | English | count, first | note |
+|---|---|---|---|
+| *beatitudo; beatus* | beatitude; blessed | 63, 672A; 17, 615A | never "happiness" |
+| *felicitas; felix; infelix* | happiness; happy; unhappy | 34, 631A; 31, 581A; 12, 632A | *felix* is fixed by the anchor (I m.1). II pr.4 (685A) and III pr.2 (725A ff.) set the two families side by side |
+| *fortunatus* | fortunate | 673A | |
+| *fortuna* | fortune | 64, 580D | "it"; "she" and *Fortune* only where the plate capitalises her or she speaks (II pr.2) |
+| *infortunium; prosperus / prosperitas; adversus / adversitas* | misfortune; prosperous / prosperity; adverse / adversity | 677A; 580D | |
+| *bonum; summum bonum; bonitas* | the good, a good; the highest good; goodness | 585A; 685A; 706A | *bona* (pl.) "goods" |
+| *sufficientia; indigentia, indigere, egere* | sufficiency; need, to need | 727B; 692A | |
+| *potentia; potens* | power; powerful | 42, 701A | **R?** the worldly good (*opes, honores, potentia, gloria, voluptates*). The logic works have "potency"; that sense does not occur here |
+| *potestas* | authority; "power" where it is the power TO DO a thing | 21, 701A | **R?** "authority" of office or rule (II pr.6, III pr.5); "power" at IV pr.2 (*voluntas … ac potestas*) and V pr.6 (*de potestate facientium*), always with a crux where *potentia* stands beside it |
+| *dignitas; honor* | dignity (pl. dignities, the offices); honour | 628A; 665B | |
+| *gloria; fama* | glory; fame | 673A; 627A | |
+| *claritudo, claritas; clarus (of persons)* | renown; renowned | 725A | *clarus* of light "clear" (verse glossary) |
+| *celebritas; reverentia* | celebrity; reverence | 726A; 631A | |
+| *opes; divitiae; pecunia; census* | wealth; riches; money; estate | 619A; 689A; 689A; 621A | four words, four renderings |
+| *voluptas; laetitia; jucunditas; gaudium* | pleasure; gladness; delight; joy | 725A; 632A; 660A | |
+| *regnum; tyrannus* | kingdom (kingship by sense); tyrant | 667A; 610A | |
+
+### Good and wicked men
+| Latin | English | count, first | note |
+|---|---|---|---|
+| *improbus; improbitas* | wicked; wickedness | 41, 606A; 706A | |
+| *probus; probitas* | upright; uprightness | 692A | |
+| *malus; malum* | evil; the evil, an evil | 72, 583A | *mala* in I m.1 "ills" (anchor) |
+| *nequitia; nequam, nequissimus* | villainy; villainous, most villainous | 735A; 653A | |
+| *pravus; pravitas* | depraved; depravity | 756A | |
+| *vitium; vitiosus* | vice; vicious | 692A | |
+| *scelus; sceleratus* | crime; criminal | 625A | |
+| *impius; flagitiosus; perditus* | impious; flagitious; abandoned | 625A | |
+| *virtus* | virtue | 604A | |
+
+### Knowing
+| Latin | English | count, first | note |
+|---|---|---|---|
+| *ratio; ratiocinatio* | reason; reasoning | 590A; 756B | "account", "way" only by sense, with a line in the cruces |
+| *intelligentia; intellectus* | intelligence; understanding | 613A | as 7770; V pr.4 sets *sensus, imaginatio, ratio, intelligentia* in order |
+| *imaginatio; sensus* | imagination; sense | 849A; 625A | |
+| *scientia; notitia; cognitio* | knowledge; acquaintance; cognition | 592A | |
+| *notio; praenotio; praesensio* | notion; prenotion; presentiment | 719C; 777A; 843A | |
+| *praescientia; praescire; praenoscere* | foreknowledge; to foreknow; to know beforehand | 839A | |
+| *providentia; providere* | providence; to foresee | 49, 774B; 631A | capital where the plate has one. *providere* in the plain sense "to provide" |
+| *praevidentia; praevidere* | prevision; to see beforehand | 860B; 754A | V pr.6 sets *praevidentia* against *providentia*: never the same English |
+| *opinio; existimatio; error* | opinion; estimation; error | 645A; 631A; 608A | |
+| *acies (oculorum, mentis)* | eyesight; "keen sight" of the mind | 591A | kept from *visus* "sight" |
+| *lumina* (eyes) | eyes | 590A | the INTERPRETATIO glosses *Oculis* at 590A and 598A; *lumen* otherwise "light" |
+
+### Providence, fate, chance, freedom (V)
+| Latin | English | first | note |
+|---|---|---|---|
+| *fatum; fatalis* | fate; of fate | 583A | |
+| *casus; fortuitus; temerarius* | chance ("fall", "mishap" by sense); fortuitous; random | 650A | |
+| *liberum arbitrium; arbitrii libertas* | free choice; freedom of choice | 834A | Tier C. *arbitrium* alone "choice", "judgment" by sense |
+| *voluntas* | will | 662A | |
+| *necessitas; eventus; exitus* | necessity; event; outcome | 620A; 627A | |
+| *aeternus; aeternitas* | eternal; eternity | 676A; 711B | V pr.6 |
+| *perpetuus* | perpetual | 634A | never "eternal" |
+| *interminabilis* | interminable | 712A | kept from *perpetuus* and from *ab aevo* "from everlasting" (758A, ruled) |
+| *praesens; praesentia; praesentarius* | present; presence, the present; present-abiding | 859A | *praesentarius* 4×, 815A |
+| *simplicitas; series; ordo; nexus; connexio* | simplicity; series; order; bond; connection | 780B; 624A; 615A; 728A | |
+| *principium; exordium; causa; finis* | beginning; starting-point; cause; end | 652A | *finis* "limit" never (that is *terminus*) |
+
+### The sick man and his physician
+| Latin | English | first | note |
+|---|---|---|---|
+| *morbus; aeger; aegritudo* | disease; sick; sickness | 590A | |
+| *remedium; medicina; fomentum, fovere* | remedy; medicine; fomentation, to foment | 590A; 598A; 655A | |
+| *lethargus; stupor; caligo, caligare* | lethargy; stupor; fog, to fog over | 598A; 599A; 589A | *caligo* "fog" (Wilson 2026-12-22, tier) |
+| *perturbatio; affectus* | perturbation; affection | 587A; 590A | |
+| *moeror; luctus; tristitia; dolor* | sorrow; mourning; sadness; grief | 592A; 592A; 604A; 584A | with the verse table (*moestus* sorrowful, *tristis* sad) |
+| *querimonia; querela* | plaint; complaint | 587A; 598A | |
+| *exsilium; patria* | exile; homeland | 604A; 641A | |
+| *alumnus; nutrix; magistra; vernula* | fosterling; nurse; mistress; house-slave | 605A; 604A; 604A; 660A | |
+| *Lares, Lar* | the Lares, the Lar | 604A | a name, kept (LV4) |
+
+### Body, sky, sea, and small words
+| Latin | English | first | note |
+|---|---|---|---|
+| *vultus; facies; os/ora* | face; countenance; face | 581A; 604A; 582A | *vultus* "face" as the anchor's line 19 |
+| *vertex* | crown | 584A | |
+| *mare; pontus; aequor; fluctus; salum* | sea; main; level water(s); billow; swell | 610A; 595A; 609A | with *unda* wave, *aestus* surge |
+| *flatus; flamen; procella* | blast; gust; storm | 593A; 595A; 609A | |
+| *praeceps; profundum; relinquere* | headlong; the deep; to leave (behind) | 593A | |
+| *solitus; suetus* | wont; accustomed | 594A | |
+| *vulgus; multitudo* | crowd; multitude | 607A; 608A | |
+| *mores* | manners | 606A | |
+| *invidia* | ill will | 605A | *livor* is "envy" |
+| *criminatio; crimen; reus* | accusation; charge; arraigned | 605A | |
+| *stylus* | stylus | 587A | the tool; 7770's "style" is the manner of writing |
+| *inquit, ait; inquam* | she (he) said; I said | 590A; 604A | as 7789; at the place where the Latin has it, no quotation marks |
+| *papae* | marvellous! | 651A | an interjection is a word (LV3) |
+| *corollarium* | corollary | 767A | *περίσματα, περίσμα* stay Greek, as printed |
+| *METRUM; PROSA; ARGUMENTUM* | METRE; PROSE; ARGUMENT | 580D | |
+| *spondeus, dactylus, anapaestus, iambus, pyrrichius, tribrachus; trochaeus; coreus* | spondee, dactyl, anapaest, iamb, pyrrhic, tribrach; trochee; choree | notes | two words for one foot, kept apart as printed |
+| *trimeter, tetrameter, … ; endecasyllabus* | trimeter, tetrameter, …; hendecasyllable | notes | |
+
+## §1. CONVENTIONS (binding on every stint)
+
+1. **The page.** Three tiers under the text, plus one: the TEXT (ours); INTERPRETATIO; NOTAE; and the asterisk notes. **The INTERPRETATIO is a
+   running paraphrase under the verse and a list of lettered glosses (a, b, c …) under the prose.** Both are witnesses only. The raised
+   letters (to the INTERPRETATIO) and raised figures (to the NOTAE) stand in the plate's text and are not in our TEI: not added.
+2. **The asterisk notes are printed INSIDE the NOTAE**, each at the point where its metrum's commentary begins, not at the foot of the
+   page: 39 metre notes, one per metrum, NONE lacking. A 40th asterisk note, at 588A, is Migne's own: see 3. All are `[cn: * | …]` in the head
+   (between METRUM and its number, where the key stands), `[nt:]` opposite.
+3. **The parenthesised numerals *(5)*, *(10)*, … are TEXT and are kept verbatim where they stand, Latin and English alike.** Migne says what they are, in
+   the asterisk note at 588A: *Numeri intra parentheses inclusi lineas editionis ad usum Delphini repraesentant, quo facilius utiliusque
+   index alphabeticus consulatur. EDIT.* The plate sets them in roman, text size, in the prose only (376 in the TEI, 3/5 to 35). The VARIAE
+   LECTIONES are keyed to them. 678A prints *(3)* for *(5)* in both the TEI and our printing: kept.
+4. **Bold numerals** (LV10): the plate sets them in a heavy fat face, at the head of the verse line or in the prose line where the Delphin
+   page begins; before the raised keys. Kept in bold, same place. The TEI has 342 of 1–352: **15, 62, 81, 104, 116, 160, 224, 255, 278, 284, 341 are absent
+   because those pages began inside the NOTAE** (62, 255 and 284 seen there, pp. 322, 398, 409; the other eight inferred). 159 is printed twice (712B, 713A) in both
+   printings: kept. Where our printing misprints one (74 for 94, 168 for 118, 181 for 182, 556 for 256, 312 for 352; *I* for **1**) the second
+   printing's right number stands, no marker.
+5. **Verse:** one printed line = one line; indents from the manifest; the marginal line numbers are not carried. Section heads: "**1** THE FIRST METRE", "**16** METRE II.",
+   "**9** THE FIRST PROSE", "**23** PROSE II."; books "BOOK ONE." An argument is "ARGUMENT.-- *…*", *1º … 2º* "first … second", its semicolons kept.
+6. **Points** differ between the printings on almost every page. A point is patched, or cruxed, only where the construction turns on it.
+7. **Printings (⚑ REVISED by the orchestrator, 2026-12-22; A5's ruled convention, 7745 cruces).** Our Latin (the TEI) transcribes the printing of
+   `pl063-w2` (204 and 208, two copies of it). **That printing is the BASE**: the English translates the Latin twin, and pages are collated against it
+   (208; 204 where 208 is unclear). `pl063.pdf` is a different and worse-set printing, full of one-letter slips, and is the WITNESS, opened wherever the
+   base is in doubt. E11: where the base does not construe and the witness does, the witness is followed (a patch) and the crux records both. Where
+   both construe, the base stands; a witness reading worth knowing is crux only, no marker. A word both share against the TEI is a digitization fault (patch).
+8. Philosophy speaks to Boethius, and he to her, as *tu*: thou. *vos* (to the Muses, to men, to both) is you. The plural *noster* of Philosophy or Boethius stays "our".
+
+### Page maps (corners read on every page of the range; no break and no missing leaf in any copy)
+| copy | map | range read |
+|---|---|---|
+| ours, `pl063.pdf` | (col + 11)/2 | p294 = 577/578 to p441 = 871/872 |
+| `…204unkngoog` | (col + 15)/2 | p290 = 565/566 to p446 = 877/878 |
+| `…208unkngoog` | (col + 7)/2 | p288 = 569/570 to p446 = 885/886 |
+
+**Neither of the other two is our printing; they are two copies of one other printing.** Both print the corner *575* for 675 and *175* for 775, a large sans
+bold numeral, *Leg.*/*Reg.* right at 869A; ours has 675, 775, the fat-face numeral, and *Leg.* The lines break alike in the prose, so the second was reset line for line.
+
+### Anchors
+- **The four "descents" are the plate's.** At each of cols 657/658, 719/720, 785/786, 829/830 a book ends in the upper half of the page and the next book opens
+  under a full-width rule in the lower half: so 0658A (end of I m.7) is followed by 0657C (LIBER II), and so with the other three. Not patched.
+- **584, 593, 826** were lost by the TEI: supplied (P2, P4, P8). They open with *Et dolor aetatem*, *Heu, quam praecipiti*, and the head of IV m.7.
+- **579D:** the work begins in the LEFT column of p295 (LIBER PRIMUS, the head and the first ten words of the first argument stand in col 579, band D). The TEI's first anchor is
+  0580D. NOT patched (it would change the work's citation from 580D): see the stint report.
+- All 282 A-anchors 581A–862A checked by machine against the first words of their columns in the OCR of the two printings: all agree.
+
+### Figures and Greek
+- **Figures: none** in the text tier or the VARIAE LECTIONES. Every page's text tier and foot was viewed.
+- **Greek in the text tier, all read at 600 dpi on both printings** (17 `<foreign>`): 589A *Π*, *Θ*; 614A *ὄνος λύρας*, *Ἐξαύδα μὴ κεῦθε νόῳ*; 629A *ἕπου Θεῷ*; 642A *εἷς
+  κοίρανος ἔστιν, εἷς βασιλεὺς*; 667A *δύο τοὺς πίθους …*; 745A *Ὦ δόξα …* (*οὐδέν* with an acute: P7); 767A *περίσματα*, 767B *περίσμα* (so BOTH printings, for *πορίσματα*;
+  the VARIAE LECTIONES 231,2 have *πόρίσματα*, *πόρισμα*); 781B *Πάντοθεν εὐκύκλου …*; 819A *Ἀνδρὸς ἱεροῦ … οἰκοδομοῦσι* (ours *οἰ-κροδομοῦσι*); 820B
+  *Ἀργαλέον δ' ἐμὲ …* (ours *Ἀγαλέον*); 837A *πάντ' ἐφορᾷ …*. Plus *φάλαικος* in the metre note of I m.4 (both printings).
+
+## §2. TEI PATCHES (`data/tei-patches/7747.json`, P1–P54, P28 and P31 withdrawn, applied before chunking)
+
+`patch-audit.mjs`: every find unique and in its declared column. No synthetic heads were found (all 84 heads are the plate's).
+
+| P | col | from | to |
+|---|---|---|---|
+| P1 | 0581A | `<emph>2</emph> Carmina qui quondam studio florente peregi.</l>` | `<emph>2</emph> Carmina qui quondam studio florente peregi,</l>` |
+| P2 | 0583A | `<l n="10" indent="1">Et dolor aetatem jussit inesse suam.</l>` | `<l n="10" indent="1"> <pb n="0584A"/>Et dolor aetatem jussit inesse suam.</l>` |
+| P3 | 0586A | `<l>Qui cecidit, stabili non erat ille gradu.</l>` | `<l rend="indent">Qui cecidit, stabili non erat ille gradu.</l>` |
+| P4 | 0592A | `<l> Heu, quam praecipiti mersa profundo</l>` | `<l> <pb n="0593A"/>Heu, quam praecipiti mersa profundo</l>` |
+| P5 | 0658A | `Nec dolor adsit.</l>` | `Nec dolor adsit,</l>` |
+| P6 | 0686A | `<l> <pb n="0687A"/> Cautus ponere sedem,</l>` | `<l rend="indent"> <pb n="0687A"/> Cautus ponere sedem,</l>` |
+| P7 | 0745A | `οὐδὲν γεγῶσι` | `οὐδέν γεγῶσι` |
+| P8 | 0825A | `<head> <emph>307</emph> METRUM VII.</head>` | `<head> <emph>307</emph> METRUM VII.</head> <pb n="0826A"/>` |
+| P9 | 0862C | `<note> <div2> <head>VARIAE LECTIONES.<note>(Ex recensione Renati Vallini.)</note` | `<div2> <head>VARIAE LECTIONES.</head> <pb n="0863A"/> <p>(Ex recensione Renati V` |
+| P10 | 0870A | `</p> </div2> </note>` | `</p> </div2>` |
+| P11 | 0863D | `<pb n="0863D"/>71, 1, <hi>deblateravi.</hi> Alii legunt <hi>delatravi,</hi> sive` | `<pb n="0863D"/> <list>` |
+| P12 | 0863D | `pertuli.</hi> </item> </list> <pb n="0864A"/> <list> <item>Ibid. 3, <hi>mores su` | `pertuli.</hi> </item> <item>71, 1, <hi>deblateravi.</hi> Alii legunt <hi>delatra` |
+| P13 | 0864A | `<hi>tu si fortunam.</hi> </item> </list> <pb n="0864B"/> natura est.` | `<hi>tu si fortunam.</hi> </item> <item> <pb n="0864B"/>Ibid. 3, <hi>mores sunt, ` |
+| P14 | 0864C | `<pb n="0864C"/> <list>` | `<pb n="0864C"/>` |
+| P15 | 0864D | `<pb n="0864D"/>133, 4, <hi>atque membrorum compage.</hi> In Thuanaeo <list>` | `<pb n="0864D"/> <list>` |
+| P16 | 0864D | `<hi>congestae pecuniae.</hi> </item> </list> <pb n="0865A"/>146, 1, <hi>Quae fla` | `<hi>congestae pecuniae.</hi> </item> <item>133, 4, <hi>atque membrorum compage.<` |
+| P17 | 0865A | `<hi>quis primus.</hi> </item> </list> <pb n="0865B"/> <list> <item>Ibid., 10. <h` | `<hi>quis primus.</hi> </item> <item> <pb n="0865B"/>146, 1, <hi>Quae flammis Aet` |
+| P18 | 0865B | `<hi>ejusque quamlibet.</hi> </item> </list> <pb n="0865C"/> comparari.` | `<hi>ejusque quamlibet.</hi> </item> <item> <pb n="0865C"/>Ibid., 10. <hi>ne comp` |
+| P19 | 0865D | `<pb n="0865D"/> <list>` | `<pb n="0865D"/>` |
+| P20 | 0867A | `<pb n="0867A"/>Ibid., 22, <hi>scelesti, iidem viribus.</hi> Vict. secundus et <l` | `<pb n="0867A"/> <list>` |
+| P21 | 0867A | `<hi>incessu.</hi> </item> </list> <pb n="0867B"/> <list> <item>` | `<hi>incessu.</hi> </item> <item> <pb n="0867B"/>Ibid., 22, <hi>scelesti, iidem v` |
+| P22 | 0867C | `<pb n="0867C"/>Ibid., 9, <hi>proficiscantur.</hi> Vict. uterque et uterque <list` | `<pb n="0867C"/> <list>` |
+| P23 | 0867C | `<hi>punctum medium.</hi> </item> </list> <pb n="0867D"/> <list> <item>` | `<hi>punctum medium.</hi> </item> <item> <pb n="0867D"/>Ibid., 9, <hi>proficiscan` |
+| P24 | 0868D | `<pb n="0868D"/>350, 24, <hi>necessaria, quam non necessaria.</hi> Uterque <list>` | `<pb n="0868D"/> <list>` |
+| P25 | 0868D | `omnium veterum codicum.</item> </list> <pb n="0869A"/>352, 5, <hi>divinam te pra` | `omnium veterum codicum.</item> <item>350, 24, <hi>necessaria, quam non necessari` |
+| P26 | 0869A | `<hi>posui</hi> </item> </list> <pb n="0870A"/> <list> <item>` | `<hi>posui</hi> </item> <item>352, 5, <hi>divinam te praescientiam</hi> Th. secun` |
+| P27 | 0866B | `πορίσματα.` | `πόρίσματα.` |
+| P28 | 0588A | WITHDRAWN (orchestrator 2026-12-22): *cacumine* stands | |
+| P29 | 0596A | `Quis volvat stabilem spiritus orbem.</l>` | `Quis volvat stabilem spiritus orbem,</l>` |
+| P30 | 0599A | `Agnos isne me?` | `Agnoscisne me?` |
+| P31 | 0601A | WITHDRAWN (orchestrator 2026-12-22): *liquerunt* stands | |
+| P32 | 0609A | `At nos desuper irredimus,` | `At nos desuper irridemus,` |
+| P33 | 0685A | `ne amiitat quod` | `ne amittat quod` |
+| P34 | 0726A | `Reliquum vero vei potentiae` | `Reliquum vero vel potentiae` |
+| P35 | 0749A | `festinat intenlio.` | `festinat intentio.` |
+| P36 | 0768A | `audire desidere.` | `audire desidero.` |
+| P37 | 0774A | `sunt abcissa relabuntur` | `sunt abscissa relabuntur` |
+| P38 | 0778B | `egeat, plemam (20)` | `egeat, plenam (20)` |
+| P39 | 0832A | `quarum inprovisus,` | `quarum improvisus,` |
+| P40 | 0620A | `persulsi` | `perculsi` |
+| P41 | 0706A | `senatres` | `senatores` |
+| P42 | 0712B | `tolerraset` | `tolerasset` |
+| P43 | 0719C | `aviilum` | `avidum` |
+| P44 | 0763A | `coligit` | `colligit` |
+| P45 | 0781A | `nemin` | `neminem` |
+| P46 | 0863C | `<hi>viltas.</hi>` | `<hi>vilitas.</hi>` |
+| P47 | 0867C | `et Fior.,` | `et Flor.,` |
+| P48 | 0835A | `quin erdem libertas` | `quin eidem libertas` |
+| P49 | 0843A | `canit Boetius, praesentio divina,` | `canit Boetius, praesensio divina,` |
+| P50 | 0658A | `<head>LIBER SECUNDUS.</head> <div2> <head> <emph>91</emph>` | `<div2> <head>LIBER SECUNDUS.</head> <head> <emph>91</emph>` |
+| P51 | 0720A | `<head>LIBER TERTIUS.</head> <div2> <head> <emph>170</emph>` | `<div2> <head>LIBER TERTIUS.</head> <head> <emph>170</emph>` |
+| P52 | 0786A | `<head>LIBER QUARTUS.</head> <div2> <head> <emph>256</emph>` | `<div2> <head>LIBER QUARTUS.</head> <head> <emph>256</emph>` |
+| P53 | 0830A | `<head>LIBER QUINTUS.</head> <div2> <head> <emph>312</emph>` | `<div2> <head>LIBER QUINTUS.</head> <head> <emph>312</emph>` |
+| P54 | before 0580D | `<p>ARGUMENTUM.-- <hi>Boetius` | `<p> <pb n="0579D"/>ARGUMENTUM.-- <hi>Boetius` (the work opens in the left column, level with band D) |
+
+P11–P26 put the VARIAE LECTIONES back in order: nine entries that run over a column or band break had been cut in two and their first halves moved to the head of
+the wrong band. The plate order is restored; no word was added or lost.
+
+### Leads for the translating stints (NOT readings)
+Places where our printing appears to differ from the TEI (= second printing) in a real word. The verse ones marked † were seen at the plate by stint 1; the others come from an OCR
+comparison of the text tier and must be read. ⚑ By revised convention 7 the TEI reading (left) STANDS wherever it construes and the base printing has it; a change is a P-numbered pending patch. The list is not complete.
+
+- 639A I m.5 *gaudent* / ours *gaudet*† · 656A I m.7 *Unda* / *Una*† · 670A *maritus* / *maritatus* · 673A *curia* / *cura* · 675A II m.3 *inrubuit* / *irrubuit*† · 688A II m.4 *Totis* / *Totius*† ·
+  696A *quam* / *quum*; II m.5 *aetas* / *aestas*† · 726A *Atqui* / *Atque*
+- 732A *aberat* / *aberet* · 745A *maxima* / *maxime* · 749A head *PROSA VII.* / *VIII.*† (TEI right) · 750A III m.7 argument *similis* / *simili*; *Apiumque* / *Apiunque*† · 752A *bonorum* / *honorum*, *propriam* / *proprium* ·
+  771B *unam* / *unum* · 773A *abjiciat* / *adjiciat* · 778B *restare* / *restaret* · 779A *quidam* / *quidem*
+- 790A IV m.1 *sceptrum* / *septrum*† · 791A *tyrannos* / *tyrannus*† · 795B *possent* / *possunt* · 797A IV m.2 *Fluctus* / *Fluctibus*† · 806A *ego* / *ergo* · 809A IV m.4 *miseresce* / *miserescere*†; IV pr.5 *boni* / *bono* ·
+  816A *sint* / *sunt*, *locatorum* / *locatarum*, *vicinius* / *vicinus* · 817B *censuerint* / *censuerit* · 820C *viventia* / *videntia* · 822A IV m.6 *Jungantque* / *Jungatque*† · 823A *Quia* / *Qua*† · 862B *videatur* / *videantur*
+
+## Stint 1 (chunks 0000–0001; 580D–613A; 1,421 Latin words)
+
+Text tier collated word by word on pp. 295–311 and the head of p312; INTERPRETATIO read on all of them. The NOTAE were not consulted. **Markers fired: none.** `[nt:]`: 5 (four metre notes, and 588A).
+I m.1 follows `ANCHOR.en.md` line for line, unchanged in all 22 lines (a colon and points of the argument apart).
+
+### Readings
+1. **588A 0000 ⟦p26⟧⟦s3⟧ *summi verticis cacumine*** "with the summit of her topmost crown". The witness (`pl063.pdf`) prints *acumine* ("with the point"). Both construe: the base stands.
+2. **601A 0000 ⟦p59⟧ *liquerunt*** "left". The witness prints *liquerant*. The base stands; *rediit* in the next line, the INTERPRETATIO (*discesserunt*) and the metre (long *e*) agree with it.
+3. **604A 0001 ⟦p2⟧⟦s2⟧ *observatus fueram*.** Both printings. The VARIAE LECTIONES (31,1) have the lemma *obversatus* and report only *versatus*: the edition they were made for read "I had been about, had moved". The
+   printed word is real and construes; it is rendered ("I had been watched over"), no marker.
+4. **593A 0000 ⟦p31⟧ *Terrenis***: ours *Terreris*, which does not construe with *flatibus*; second printing followed. So too, same ground: 589A *gradus* (ours *gratus*), 591A *eum* (ours *cum*), 599A *firmitate* (ours
+   *firmate*), 609A *vero* (ours *vera*). 589A *intextum* is set *in extum* in both, a worn *t*. 606A *per horrescerem* in ours, one word.
+5. **594A–595A ⟦p37⟧–⟦p38⟧ *recursus / Exercet*.** Both printings set a full stop after *recursus*, at the foot of the column; it cuts the verb from its subject. The TEI omits it and is followed.
+6. **593A, 591A points.** Commas our printing lacks (587A *quae fugatis*, 599A *arma quae*) are the second printing's (§1.6).
+
+### Construal
+7. **590A ⟦s9⟧ *non modo nullis remediis foverent***: "not only with no remedies would foment". The negative sits in *nullis* and is kept there.
+8. **594A ⟦p33⟧ *coelo … aperto***: ablative absolute, "heaven lying open", as the INTERPRETATIO (*non impeditus coelo patente*), not "free in the open heaven".
+9. **594A–595A ⟦p37⟧–⟦p39⟧.** The relative *quaecunque … stella … exercet* is the object of *habebat*; *Comprensam* agrees with it. *in numeris* literal; the VARIAE LECTIONES (18,6) explain it *in numerato habebat*, "had at his
+   fingers' count". *victor* stays "a victor".
+10. **596A–597A ⟦p42⟧–⟦p50⟧.** The questions (*quis volvat, vel cur, quid temperet, quid dedit*) hang on *Rimari solitus* (*erat* understood): "He was wont to search out". "to render" (*reddere*) comes up one row, *latentis* goes down one.
+    ⟦p43⟧–⟦p44⟧: *sidus* stays in its row, *Casurum* in its own.
+11. **597A ⟦p48⟧ *influat***: "flow in", literal (INTERPRETATIO *instillet vinum*).
+12. **602A–603A ⟦p65⟧–⟦p66⟧ *Hanc … Verberet*.** *Hanc* can be *terram* (so the INTERPRETATIO: *flagellet hanc terram*) or *nox*, the nearer and the subject of the line before. The English "it" is left as open as the Latin.
+13. **602A ⟦p61⟧ *glomerantur***: "are rolled together" (INTERPRETATIO *involvuntur*). The anchor's "wound" (III m.9 l.15) is the active verb with *motum*; not contradicted.
+14. **604A–605A ⟦s3⟧ *supero cardine***: "from the upper hinge", literal (INTERPRETATIO *A coelo*). *venisti* waits for the column anchor.
+15. **605A ⟦s4⟧ *An, inquit illa; te, alumne***: the semicolon is in both printings, and is kept.
+16. **609A–610A ⟦s15⟧ *irridemus, vilissima rerum quaeque rapientes***: *rapientes* is taken as the object ("laugh at them seizing"); the comma, in both printings, allows the subject ("we … seizing"), which the sense refuses. *securi* and *muniti* are "we".
+17. **609A ⟦s14⟧ *nostra quidem dux***: feminine; the INTERPRETATIO glosses *Ratio*. The English keeps "leader … its", since the verse does not name her.
+18. **613A ⟦p17⟧ *impotentis iram***: "the unbridled", one without power over himself; the INTERPRETATIO gives both senses (*effrenati infirmique*), and l.12 *sine viribus furenteis* supports the pun.
+19. **613A ⟦p18⟧–⟦p19⟧ *Quod non sit stabilis***: "Because he is not stable", with the INTERPRETATIO (*quoniam non est constans et compos sui*), not the object of *optat*.
+20. **611A ⟦p10⟧–⟦p13⟧.** *Vesevus* comes up one row, *via* up one and *turreis* down one; *movebit* closes the sentence as in the Latin. *Vesevus* is the poet's form of the name (LV4).
+
+### Negations
+Every printed negative in 0000–0001 is carried: I m.1 ll. 5, 6, 13, 16, 22; pr.1 *nullo modo, non modo nullis, non liberant, nihil, ne*; pr.2 *non, nisi, non modo, nihil*; m.3 l.5 *nondum*; pr.3 *Haud, nec, non, Nonne, nec ×3, nec ×2, nihil aliud
+… nisi, nihil est quod, nullo, non sit*; m.4 *Non, Nec, sine, Nec … nec, non sit*. None added.
+
+## STINT TABLE (proposed; every stint ends at a section boundary)
+
+| stint | chunks | cols | our PDF pages | words | holds |
+|---|---|---|---|---|---|
+| 1 | 0000–0001 | 580D–613A | 295–312 | 1,421 | setup; I m.1 – I m.4 |
+| 2 | 0002–0004 | 614A–670A | 312–340 | 3,577 | I pr.4 – II m.2 |
+| 3 | 0005–0008 | 671A–708A | 340–359 | 3,022 | II pr.3 – II m.6 |
+| 4 | 0009–0011 | 709A–739A | 359–375 | 3,179 | II pr.7 – III m.4 |
+| 5 | 0012–0014 | 740A–771A | 375–391 | 3,468 | III pr.5 – III m.10 |
+| 6 | 0015–0018 | 771B–797A | 391–404 | 3,661 | III pr.11 – IV m.2 |
+| 7 | 0019–0022 | 797B–820B | 404–415 | 3,764 | IV pr.3 – IV pr.6 |
+| 8 | 0023–0025 | 820C–846A | 415–428 | 2,798 | IV m.6 – V m.3 |
+| 9 | 0026–0028 | 847A–862C | 428–436 | 2,930 | V pr.4 – V pr.6 |
+| 10 | 0029–0030 | 863A–870A | 437–440 | 2,992 | VARIAE LECTIONES |
+
+Words are the chunker's (numerals and signs counted). A section's opening lines can stand on the page before its first anchor: open the page the section begins on.

@@ -1,0 +1,1471 @@
+{
+ "_note": "Stint-scoped plate-read record, D1 stint 1 for 7747, 2026-12-22. MERGE INTO data/plate-reads.json under works.7747. TEXT TIER ONLY (Wilson 2026-12-19): the NOTAE were never collated, and the INTERPRETATIO was read only for pp. 296-312. p295 'full' covers the seven text-tier lines of this work at the foot of the page. p312 is 'read': only its first seven lines (I m.4 ll.13-18) were collated.",
+ "7747": {
+  "series": "pl",
+  "volume": 63,
+  "scan": "raw/scans/pl063/pl063.pdf; PDF page = (column + 11)/2 throughout, p295 = 579/580 to p441 = 871/872, no break",
+  "second_witness": "raw/scans/pl063-w2/patrologiaecurs204unkngoog.pdf: (column + 15)/2, p290 = 565/566 to p446 = 877/878, no break; patrologiaecurs208unkngoog.pdf: (column + 7)/2, p288 = 569/570 to p446 = 885/886, no break. Both are ONE printing, not ours, and the one the TEI transcribes.",
+  "reads": [
+   {
+    "page": "p295",
+    "from": "0579D",
+    "to": "0580D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "579 / 580",
+    "found": "text tier collated word by word (chunks 0000-0001), INTERPRETATIO read; the NOTAE were not collated; 1 asterisk note recovered; foot of page viewed"
+   },
+   {
+    "page": "p296",
+    "from": "0581A",
+    "to": "0582D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "581 / 582",
+    "found": "text tier collated word by word (chunks 0000-0001), INTERPRETATIO read; the NOTAE were not collated; peregi, and l.22 indent (patched); verse lines checked line for line with indents; foot of page viewed"
+   },
+   {
+    "page": "p297",
+    "from": "0583A",
+    "to": "0584D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "583 / 584",
+    "found": "text tier collated word by word (chunks 0000-0001), INTERPRETATIO read; the NOTAE were not collated; col 584 anchor supplied; verse lines checked line for line with indents; foot of page viewed"
+   },
+   {
+    "page": "p298",
+    "from": "0585A",
+    "to": "0586D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "585 / 586",
+    "found": "text tier collated word by word (chunks 0000-0001), INTERPRETATIO read; the NOTAE were not collated; verse lines checked line for line with indents; foot of page viewed"
+   },
+   {
+    "page": "p299",
+    "from": "0587A",
+    "to": "0588D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "587 / 588",
+    "found": "text tier collated word by word (chunks 0000-0001), INTERPRETATIO read; the NOTAE were not collated; acumine (patched); EDIT. asterisk note on the parenthesised numerals recovered; 1 asterisk note recovered; foot of page viewed"
+   },
+   {
+    "page": "p300",
+    "from": "0589A",
+    "to": "0590D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "589 / 590",
+    "found": "text tier collated word by word (chunks 0000-0001), INTERPRETATIO read; the NOTAE were not collated; worn: gratus, in extum; Greek Pi, Theta; foot of page viewed"
+   },
+   {
+    "page": "p301",
+    "from": "0591A",
+    "to": "0592D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "591 / 592",
+    "found": "text tier collated word by word (chunks 0000-0001), INTERPRETATIO read; the NOTAE were not collated; cum for eum (second printing followed); 1 asterisk note recovered; foot of page viewed"
+   },
+   {
+    "page": "p302",
+    "from": "0593A",
+    "to": "0594D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "593 / 594",
+    "found": "text tier collated word by word (chunks 0000-0001), INTERPRETATIO read; the NOTAE were not collated; col 593 anchor supplied; Terreris for Terrenis (second printing followed); verse lines checked line for line with indents; foot of page viewed"
+   },
+   {
+    "page": "p303",
+    "from": "0595A",
+    "to": "0596D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "595 / 596",
+    "found": "text tier collated word by word (chunks 0000-0001), INTERPRETATIO read; the NOTAE were not collated; orbem, (patched); verse lines checked line for line with indents; foot of page viewed"
+   },
+   {
+    "page": "p304",
+    "from": "0597A",
+    "to": "0598D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "597 / 598",
+    "found": "text tier collated word by word (chunks 0000-0001), INTERPRETATIO read; the NOTAE were not collated; verse lines checked line for line with indents; foot of page viewed"
+   },
+   {
+    "page": "p305",
+    "from": "0599A",
+    "to": "0600D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "599 / 600",
+    "found": "text tier collated word by word (chunks 0000-0001), INTERPRETATIO read; the NOTAE were not collated; Agnoscisne (patched); firmate (second printing followed); foot of page viewed"
+   },
+   {
+    "page": "p306",
+    "from": "0601A",
+    "to": "0602D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "601 / 602",
+    "found": "text tier collated word by word (chunks 0000-0001), INTERPRETATIO read; the NOTAE were not collated; liquerant (patched); verse lines checked line for line with indents; 1 asterisk note recovered; foot of page viewed"
+   },
+   {
+    "page": "p307",
+    "from": "0603A",
+    "to": "0604D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "603 / 604",
+    "found": "text tier collated word by word (chunks 0000-0001), INTERPRETATIO read; the NOTAE were not collated; verse lines checked line for line with indents; foot of page viewed"
+   },
+   {
+    "page": "p308",
+    "from": "0605A",
+    "to": "0606D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "605 / 606",
+    "found": "text tier collated word by word (chunks 0000-0001), INTERPRETATIO read; the NOTAE were not collated; per horrescerem, split (one word); foot of page viewed"
+   },
+   {
+    "page": "p309",
+    "from": "0607A",
+    "to": "0608D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "607 / 608",
+    "found": "text tier collated word by word (chunks 0000-0001), INTERPRETATIO read; the NOTAE were not collated; foot of page viewed"
+   },
+   {
+    "page": "p310",
+    "from": "0609A",
+    "to": "0610D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "609 / 610",
+    "found": "text tier collated word by word (chunks 0000-0001), INTERPRETATIO read; the NOTAE were not collated; irridemus (patched); vera for vero (second printing followed); verse lines checked line for line with indents; 1 asterisk note recovered; foot of page viewed"
+   },
+   {
+    "page": "p311",
+    "from": "0611A",
+    "to": "0612D",
+    "depth": "full",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "611 / 612",
+    "found": "text tier collated word by word (chunks 0000-0001), INTERPRETATIO read; the NOTAE were not collated; Torouet, worn (second printing followed); verse lines checked line for line with indents; foot of page viewed"
+   },
+   {
+    "page": "p312",
+    "from": "0613A",
+    "to": "0614D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "613 / 614",
+    "found": "text tier (cols 613-613 end of I m.4) collated word by word; col 614 onward owed to stint 2; verse lines checked line for line with indents; foot of page viewed"
+   },
+   {
+    "page": "p313",
+    "from": "0615A",
+    "to": "0616D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "615 / 616",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); foot of page viewed"
+   },
+   {
+    "page": "p314",
+    "from": "0617A",
+    "to": "0618D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "617 / 618",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); foot of page viewed"
+   },
+   {
+    "page": "p315",
+    "from": "0619A",
+    "to": "0620D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "619 / 620",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); foot of page viewed"
+   },
+   {
+    "page": "p316",
+    "from": "0621A",
+    "to": "0622D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "621 / 622",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); foot of page viewed"
+   },
+   {
+    "page": "p317",
+    "from": "0623A",
+    "to": "0624D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "623 / 624",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); foot of page viewed"
+   },
+   {
+    "page": "p318",
+    "from": "0625A",
+    "to": "0626D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "625 / 626",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); foot of page viewed"
+   },
+   {
+    "page": "p319",
+    "from": "0627A",
+    "to": "0628D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "627 / 628",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); foot of page viewed"
+   },
+   {
+    "page": "p320",
+    "from": "0629A",
+    "to": "0630D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "629 / 630",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); foot of page viewed"
+   },
+   {
+    "page": "p321",
+    "from": "0631A",
+    "to": "0632D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "631 / 632",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); foot of page viewed"
+   },
+   {
+    "page": "p322",
+    "from": "0633A",
+    "to": "0634D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "633 / 634",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; 1 asterisk note recovered; foot of page viewed"
+   },
+   {
+    "page": "p323",
+    "from": "0635A",
+    "to": "0636D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "635 / 636",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; foot of page viewed"
+   },
+   {
+    "page": "p324",
+    "from": "0637A",
+    "to": "0638D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "637 / 638",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; foot of page viewed"
+   },
+   {
+    "page": "p325",
+    "from": "0639A",
+    "to": "0640D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "639 / 640",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; foot of page viewed"
+   },
+   {
+    "page": "p326",
+    "from": "0641A",
+    "to": "0642D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "641 / 642",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); foot of page viewed"
+   },
+   {
+    "page": "p327",
+    "from": "0643A",
+    "to": "0644D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "643 / 644",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); foot of page viewed"
+   },
+   {
+    "page": "p328",
+    "from": "0645A",
+    "to": "0646D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "645 / 646",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; 1 asterisk note recovered; foot of page viewed"
+   },
+   {
+    "page": "p329",
+    "from": "0647A",
+    "to": "0648D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "647 / 648",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; foot of page viewed"
+   },
+   {
+    "page": "p330",
+    "from": "0649A",
+    "to": "0650D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "649 / 650",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; foot of page viewed"
+   },
+   {
+    "page": "p331",
+    "from": "0651A",
+    "to": "0652D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "651 / 652",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); foot of page viewed"
+   },
+   {
+    "page": "p332",
+    "from": "0653A",
+    "to": "0654D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "653 / 654",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); foot of page viewed"
+   },
+   {
+    "page": "p333",
+    "from": "0655A",
+    "to": "0656D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "655 / 656",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; 1 asterisk note recovered; foot of page viewed"
+   },
+   {
+    "page": "p334",
+    "from": "0657A",
+    "to": "0658D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "657 / 658",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; foot of page viewed"
+   },
+   {
+    "page": "p335",
+    "from": "0659A",
+    "to": "0660D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "659 / 660",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); foot of page viewed"
+   },
+   {
+    "page": "p336",
+    "from": "0661A",
+    "to": "0662D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "661 / 662",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; 1 asterisk note recovered; foot of page viewed"
+   },
+   {
+    "page": "p337",
+    "from": "0663A",
+    "to": "0664D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "663 / 664",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; foot of page viewed"
+   },
+   {
+    "page": "p338",
+    "from": "0665A",
+    "to": "0666D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "665 / 666",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); foot of page viewed"
+   },
+   {
+    "page": "p339",
+    "from": "0667A",
+    "to": "0668D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "667 / 668",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; 1 asterisk note recovered; foot of page viewed"
+   },
+   {
+    "page": "p340",
+    "from": "0669A",
+    "to": "0670D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "669 / 670",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; foot of page viewed"
+   },
+   {
+    "page": "p341",
+    "from": "0671A",
+    "to": "0672D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "671 / 672",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); foot of page viewed"
+   },
+   {
+    "page": "p342",
+    "from": "0673A",
+    "to": "0674D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "673 / 674",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; 1 asterisk note recovered; foot of page viewed"
+   },
+   {
+    "page": "p343",
+    "from": "0675A",
+    "to": "0676D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "675 / 676",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; foot of page viewed"
+   },
+   {
+    "page": "p344",
+    "from": "0677A",
+    "to": "0678D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "677 / 678",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); foot of page viewed"
+   },
+   {
+    "page": "p345",
+    "from": "0679A",
+    "to": "0680D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "679 / 680",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); foot of page viewed"
+   },
+   {
+    "page": "p346",
+    "from": "0681A",
+    "to": "0682D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "681 / 682",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); foot of page viewed"
+   },
+   {
+    "page": "p347",
+    "from": "0683A",
+    "to": "0684D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "683 / 684",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); foot of page viewed"
+   },
+   {
+    "page": "p348",
+    "from": "0685A",
+    "to": "0686D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "685 / 686",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; 1 asterisk note recovered; foot of page viewed"
+   },
+   {
+    "page": "p349",
+    "from": "0687A",
+    "to": "0688D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "687 / 688",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; foot of page viewed"
+   },
+   {
+    "page": "p350",
+    "from": "0689A",
+    "to": "0690D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "689 / 690",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; foot of page viewed"
+   },
+   {
+    "page": "p351",
+    "from": "0691A",
+    "to": "0692D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "691 / 692",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); foot of page viewed"
+   },
+   {
+    "page": "p352",
+    "from": "0693A",
+    "to": "0694D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "693 / 694",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); foot of page viewed"
+   },
+   {
+    "page": "p353",
+    "from": "0695A",
+    "to": "0696D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "695 / 696",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; 1 asterisk note recovered; foot of page viewed"
+   },
+   {
+    "page": "p354",
+    "from": "0697A",
+    "to": "0698D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "697 / 698",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; foot of page viewed"
+   },
+   {
+    "page": "p355",
+    "from": "0699A",
+    "to": "0700D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "699 / 700",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; foot of page viewed"
+   },
+   {
+    "page": "p356",
+    "from": "0701A",
+    "to": "0702D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "701 / 702",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; foot of page viewed"
+   },
+   {
+    "page": "p357",
+    "from": "0703A",
+    "to": "0704D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "703 / 704",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); foot of page viewed"
+   },
+   {
+    "page": "p358",
+    "from": "0705A",
+    "to": "0706D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "705 / 706",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; 1 asterisk note recovered; foot of page viewed"
+   },
+   {
+    "page": "p359",
+    "from": "0707A",
+    "to": "0708D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "707 / 708",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; foot of page viewed"
+   },
+   {
+    "page": "p360",
+    "from": "0709A",
+    "to": "0710D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "709 / 710",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); foot of page viewed"
+   },
+   {
+    "page": "p361",
+    "from": "0711A",
+    "to": "0712D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "711 / 712",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); foot of page viewed"
+   },
+   {
+    "page": "p362",
+    "from": "0713A",
+    "to": "0714D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "713 / 714",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; 1 asterisk note recovered; foot of page viewed"
+   },
+   {
+    "page": "p363",
+    "from": "0715A",
+    "to": "0716D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "715 / 716",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; foot of page viewed"
+   },
+   {
+    "page": "p364",
+    "from": "0717A",
+    "to": "0718D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "717 / 718",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; 1 asterisk note recovered; foot of page viewed"
+   },
+   {
+    "page": "p365",
+    "from": "0719A",
+    "to": "0720D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "719 / 720",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; foot of page viewed"
+   },
+   {
+    "page": "p366",
+    "from": "0721A",
+    "to": "0722D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "721 / 722",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; 1 asterisk note recovered; foot of page viewed"
+   },
+   {
+    "page": "p367",
+    "from": "0723A",
+    "to": "0724D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "723 / 724",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; foot of page viewed"
+   },
+   {
+    "page": "p368",
+    "from": "0725A",
+    "to": "0726D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "725 / 726",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); foot of page viewed"
+   },
+   {
+    "page": "p369",
+    "from": "0727A",
+    "to": "0728D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "727 / 728",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; 1 asterisk note recovered; foot of page viewed"
+   },
+   {
+    "page": "p370",
+    "from": "0729A",
+    "to": "0730D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "729 / 730",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; foot of page viewed"
+   },
+   {
+    "page": "p371",
+    "from": "0731A",
+    "to": "0732D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "731 / 732",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; foot of page viewed"
+   },
+   {
+    "page": "p372",
+    "from": "0733A",
+    "to": "0734D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "733 / 734",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; 1 asterisk note recovered; foot of page viewed"
+   },
+   {
+    "page": "p373",
+    "from": "0735A",
+    "to": "0736D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "735 / 736",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; foot of page viewed"
+   },
+   {
+    "page": "p374",
+    "from": "0737A",
+    "to": "0738D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "737 / 738",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; 1 asterisk note recovered; foot of page viewed"
+   },
+   {
+    "page": "p375",
+    "from": "0739A",
+    "to": "0740D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "739 / 740",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; foot of page viewed"
+   },
+   {
+    "page": "p376",
+    "from": "0741A",
+    "to": "0742D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "741 / 742",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); foot of page viewed"
+   },
+   {
+    "page": "p377",
+    "from": "0743A",
+    "to": "0744D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "743 / 744",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; 1 asterisk note recovered; foot of page viewed"
+   },
+   {
+    "page": "p378",
+    "from": "0745A",
+    "to": "0746D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "745 / 746",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; 1 asterisk note recovered; foot of page viewed"
+   },
+   {
+    "page": "p379",
+    "from": "0747A",
+    "to": "0748D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "747 / 748",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; foot of page viewed"
+   },
+   {
+    "page": "p380",
+    "from": "0749A",
+    "to": "0750D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "749 / 750",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; 1 asterisk note recovered; foot of page viewed"
+   },
+   {
+    "page": "p381",
+    "from": "0751A",
+    "to": "0752D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "751 / 752",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; 1 asterisk note recovered; foot of page viewed"
+   },
+   {
+    "page": "p382",
+    "from": "0753A",
+    "to": "0754D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "753 / 754",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; foot of page viewed"
+   },
+   {
+    "page": "p383",
+    "from": "0755A",
+    "to": "0756D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "755 / 756",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); foot of page viewed"
+   },
+   {
+    "page": "p384",
+    "from": "0757A",
+    "to": "0758D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "757 / 758",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; 1 asterisk note recovered; foot of page viewed"
+   },
+   {
+    "page": "p385",
+    "from": "0759A",
+    "to": "0760D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "759 / 760",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; foot of page viewed"
+   },
+   {
+    "page": "p386",
+    "from": "0761A",
+    "to": "0762D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "761 / 762",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; foot of page viewed"
+   },
+   {
+    "page": "p387",
+    "from": "0763A",
+    "to": "0764D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "763 / 764",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; foot of page viewed"
+   },
+   {
+    "page": "p388",
+    "from": "0765A",
+    "to": "0766D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "765 / 766",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); foot of page viewed"
+   },
+   {
+    "page": "p389",
+    "from": "0767A",
+    "to": "0768D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "767 / 768",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); foot of page viewed"
+   },
+   {
+    "page": "p390",
+    "from": "0769A",
+    "to": "0770D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "769 / 770",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; 1 asterisk note recovered; foot of page viewed"
+   },
+   {
+    "page": "p391",
+    "from": "0771A",
+    "to": "0772D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "771 / 772",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; foot of page viewed"
+   },
+   {
+    "page": "p392",
+    "from": "0773A",
+    "to": "0774D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "773 / 774",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); foot of page viewed"
+   },
+   {
+    "page": "p393",
+    "from": "0775A",
+    "to": "0776D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "775 / 776",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; 1 asterisk note recovered; foot of page viewed"
+   },
+   {
+    "page": "p394",
+    "from": "0777A",
+    "to": "0778D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "777 / 778",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; foot of page viewed"
+   },
+   {
+    "page": "p395",
+    "from": "0779A",
+    "to": "0780D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "779 / 780",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); foot of page viewed"
+   },
+   {
+    "page": "p396",
+    "from": "0781A",
+    "to": "0782D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "781 / 782",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; 1 asterisk note recovered; foot of page viewed"
+   },
+   {
+    "page": "p397",
+    "from": "0783A",
+    "to": "0784D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "783 / 784",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; foot of page viewed"
+   },
+   {
+    "page": "p398",
+    "from": "0785A",
+    "to": "0786D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "785 / 786",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; foot of page viewed"
+   },
+   {
+    "page": "p399",
+    "from": "0787A",
+    "to": "0788D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "787 / 788",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; 1 asterisk note recovered; foot of page viewed"
+   },
+   {
+    "page": "p400",
+    "from": "0789A",
+    "to": "0790D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "789 / 790",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; foot of page viewed"
+   },
+   {
+    "page": "p401",
+    "from": "0791A",
+    "to": "0792D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "791 / 792",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; foot of page viewed"
+   },
+   {
+    "page": "p402",
+    "from": "0793A",
+    "to": "0794D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "793 / 794",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); foot of page viewed"
+   },
+   {
+    "page": "p403",
+    "from": "0795A",
+    "to": "0796D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "795 / 796",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; 1 asterisk note recovered; foot of page viewed"
+   },
+   {
+    "page": "p404",
+    "from": "0797A",
+    "to": "0798D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "797 / 798",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; foot of page viewed"
+   },
+   {
+    "page": "p405",
+    "from": "0799A",
+    "to": "0800D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "799 / 800",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); 1 asterisk note recovered; foot of page viewed"
+   },
+   {
+    "page": "p406",
+    "from": "0801A",
+    "to": "0802D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "801 / 802",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; foot of page viewed"
+   },
+   {
+    "page": "p407",
+    "from": "0803A",
+    "to": "0804D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "803 / 804",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; foot of page viewed"
+   },
+   {
+    "page": "p408",
+    "from": "0805A",
+    "to": "0806D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "805 / 806",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); foot of page viewed"
+   },
+   {
+    "page": "p409",
+    "from": "0807A",
+    "to": "0808D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "807 / 808",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; 1 asterisk note recovered; foot of page viewed"
+   },
+   {
+    "page": "p410",
+    "from": "0809A",
+    "to": "0810D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "809 / 810",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; 1 asterisk note recovered; foot of page viewed"
+   },
+   {
+    "page": "p411",
+    "from": "0811A",
+    "to": "0812D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "811 / 812",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; foot of page viewed"
+   },
+   {
+    "page": "p412",
+    "from": "0813A",
+    "to": "0814D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "813 / 814",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); foot of page viewed"
+   },
+   {
+    "page": "p413",
+    "from": "0815A",
+    "to": "0816D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "815 / 816",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); foot of page viewed"
+   },
+   {
+    "page": "p414",
+    "from": "0817A",
+    "to": "0818D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "817 / 818",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); foot of page viewed"
+   },
+   {
+    "page": "p415",
+    "from": "0819A",
+    "to": "0820D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "819 / 820",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; 1 asterisk note recovered; foot of page viewed"
+   },
+   {
+    "page": "p416",
+    "from": "0821A",
+    "to": "0822D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "821 / 822",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; foot of page viewed"
+   },
+   {
+    "page": "p417",
+    "from": "0823A",
+    "to": "0824D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "823 / 824",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; foot of page viewed"
+   },
+   {
+    "page": "p418",
+    "from": "0825A",
+    "to": "0826D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "825 / 826",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; 1 asterisk note recovered; foot of page viewed"
+   },
+   {
+    "page": "p419",
+    "from": "0827A",
+    "to": "0828D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "827 / 828",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; foot of page viewed"
+   },
+   {
+    "page": "p420",
+    "from": "0829A",
+    "to": "0830D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "829 / 830",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; foot of page viewed"
+   },
+   {
+    "page": "p421",
+    "from": "0831A",
+    "to": "0832D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "831 / 832",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; 1 asterisk note recovered; foot of page viewed"
+   },
+   {
+    "page": "p422",
+    "from": "0833A",
+    "to": "0834D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "833 / 834",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; foot of page viewed"
+   },
+   {
+    "page": "p423",
+    "from": "0835A",
+    "to": "0836D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "835 / 836",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); foot of page viewed"
+   },
+   {
+    "page": "p424",
+    "from": "0837A",
+    "to": "0838D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "837 / 838",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; 1 asterisk note recovered; foot of page viewed"
+   },
+   {
+    "page": "p425",
+    "from": "0839A",
+    "to": "0840D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "839 / 840",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); foot of page viewed"
+   },
+   {
+    "page": "p426",
+    "from": "0841A",
+    "to": "0842D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "841 / 842",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); foot of page viewed"
+   },
+   {
+    "page": "p427",
+    "from": "0843A",
+    "to": "0844D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "843 / 844",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; 1 asterisk note recovered; foot of page viewed"
+   },
+   {
+    "page": "p428",
+    "from": "0845A",
+    "to": "0846D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "845 / 846",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; foot of page viewed"
+   },
+   {
+    "page": "p429",
+    "from": "0847A",
+    "to": "0848D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "847 / 848",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); foot of page viewed"
+   },
+   {
+    "page": "p430",
+    "from": "0849A",
+    "to": "0850D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "849 / 850",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; 1 asterisk note recovered; foot of page viewed"
+   },
+   {
+    "page": "p431",
+    "from": "0851A",
+    "to": "0852D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "851 / 852",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; foot of page viewed"
+   },
+   {
+    "page": "p432",
+    "from": "0853A",
+    "to": "0854D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "853 / 854",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; foot of page viewed"
+   },
+   {
+    "page": "p433",
+    "from": "0855A",
+    "to": "0856D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "855 / 856",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; 1 asterisk note recovered; foot of page viewed"
+   },
+   {
+    "page": "p434",
+    "from": "0857A",
+    "to": "0858D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "857 / 858",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); verse lines checked line for line with indents; foot of page viewed"
+   },
+   {
+    "page": "p435",
+    "from": "0859A",
+    "to": "0860D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "859 / 860",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); foot of page viewed"
+   },
+   {
+    "page": "p436",
+    "from": "0861A",
+    "to": "0862D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "861 / 862",
+    "found": "text tier viewed whole; not collated word by word (owed to the translating stint); foot of page viewed"
+   },
+   {
+    "page": "p437",
+    "from": "0863A",
+    "to": "0864D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "863 / 864",
+    "found": "VARIAE LECTIONES viewed whole; entries at the column breaks put in order (P11-P26); not collated word by word; foot of page viewed"
+   },
+   {
+    "page": "p438",
+    "from": "0865A",
+    "to": "0866D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "865 / 866",
+    "found": "VARIAE LECTIONES viewed whole; entries at the column breaks put in order (P11-P26); not collated word by word; foot of page viewed"
+   },
+   {
+    "page": "p439",
+    "from": "0867A",
+    "to": "0868D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "867 / 868",
+    "found": "VARIAE LECTIONES viewed whole; entries at the column breaks put in order (P11-P26); not collated word by word; foot of page viewed"
+   },
+   {
+    "page": "p440",
+    "from": "0869A",
+    "to": "0870D",
+    "depth": "read",
+    "date": "2026-12-22",
+    "corners_checked": true,
+    "corners_read": "869 / 870",
+    "found": "VARIAE LECTIONES viewed whole; entries at the column breaks put in order (P11-P26); not collated word by word; foot of page viewed"
+   }
+  ]
+ }
+}

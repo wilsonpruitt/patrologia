@@ -29,9 +29,10 @@ layer of project CLAUDE.md; recover ALL of them, one per metrum where printed).
   (865/866, orchestrator). The work runs ≈p295–p440. Calibrate at the corners on EVERY page. Second printing on disk
   `raw/scans/pl063-w2/`: `patrologiaecurs204unkngoog.pdf` and `patrologiaecurs208unkngoog.pdf` (A5 measured (col+15)/2 and (col+7)/2 near
   col 1350: maps DRIFT, calibrate for this range). A5 found OUR scan and the TEI's copy text to be DIFFERENT PRINTINGS of PL 63.
-- **Base text, as Tier C:** a clear reading of our printing that construes is the base and the TEI is patched toward it; where ours does not
-  construe and the other printing does, the other is followed (E11) and the crux records both. The other copies are opened at every doubtful
-  reading. Say "consulted where in doubt", never "read against throughout".
+- **⚑ BASE TEXT (revised 2026-12-22 after stint 1): the printing of `pl063-w2`** (208: (col+7)/2; 204: (col+15)/2), which our TEI transcribes.
+  COLLATE AGAINST 208. `pl063.pdf` ((col+11)/2) is a different, worse-set printing: the witness, opened wherever the base is in doubt and followed only
+  where the base does not construe and it does (E11). Both construe → the base stands, crux only if worth knowing. This is A5's ruled convention
+  (`src/english/7745/cruces.md`), not Tier C's. Full text: `src/english/7747/cruces.md` §1.7. Never say "read against throughout".
 - TEI descents at 0658A→0657C, 0720A→0719B, 0786A→0785C, 0830A→0829C (book openings?) and columns 584, 593, 826 with NO anchor: stint 1
   gives each a plate verdict. Hard rule 1: anchors are sacred; a missing one is a patch only with the plate behind it.
 - Known faults to patch: I m.1 l.1 *peregi.*→comma; I m.1 l.22 lacks the pentameter indent; I m.7 l.28 *adsit.*→comma.
@@ -68,3 +69,7 @@ record never claims the Notae were collated. Cruces under "Stint N (chunks …)"
 anchors; TEI patches applied BEFORE chunking; chunk (back up `data/plate-notes/coverage.json` and restore it after); glossary and
 conventions in cruces; then translate the first chunk or two.
 Scratch: `/private/tmp/claude-501/s/558897768654/scratchpad/d1-<stint>/`. Do NOT commit, touch other works, deploy, call any API, or use the web.
+
+⛔ **Never run `chunk-work.mjs 7747` (even with `--out`) or `inject-plate-notes.mjs 7747` on the stamped chunks.** The injector writes to `src/latin/7747` whatever
+`--out` says, and the stamps break its head anchors: it strips the 39 metre notes and cannot put them back (happened 2026-12-22, restored). For a regeneration
+check: commit first, `chunk-work.mjs --out <scratch>`, then `inject-plate-notes.mjs 7747 --chunks-dir <scratch>`, then restore `src/latin/7747` from git.

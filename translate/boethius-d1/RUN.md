@@ -4,6 +4,19 @@ Wilson 2026-12-22: "Opus go" (≈3.5M; text tier only). Brief `data/briefs/BOETH
 ## Stints
 | stint | chunks | words | markers | notes |
 |---|---|---|---|---|
+| 1 | 0000–0001 (579D–613A) + setup | 1,421 | none | SETUP: 31 chunks, 30,477 words; 39 metra / 908 lines confirmed at the plate; 40 asterisk notes recovered (39 metre notes + 588A EDIT.), printed inside the NOTAE; no other foot note; no figures; 17 Greek passages read; anchors 579D, 584, 593, 826 added, four descents = plate (book openings); VARIAE LECTIONES order restored (P11–P26); 11 bold numerals absent because those Delphin pages begin in the NOTAE; ≈639K |
 
 ## Orchestrator rulings
 - 2026-12-22 *aevum*, *animus*: Wilson, see `translate/boethius-verse/GLOSSARY.md`.
+- 2026-12-22 **BASE = the `pl063-w2` printing** (the TEI's copy text), `pl063.pdf` the witness: A5's ruled convention. The brief had it backwards. P28 *acumine* and P31 *liquerant* WITHDRAWN. P1, P5 (commas) and P3, P6 (indents) stand: the base stop cuts the construction, and the indents are layout.
+- 2026-12-22 579D added (P54), seen at p295 of the witness: the work opens in the left column.
+- 2026-12-22 *potentia* "power"; *potestas* "authority", but "power" where it is the power to do something; log every *potestas* site. *beatitudo* "beatitude", *beatus* "blessed", *felicitas* "happiness", *felix* "happy": CONFIRMED, never crossed.
+- 2026-12-22 Anchors standing between a head and its paragraph: left as the pipeline sets them.
+
+## Stint table
+2: 0002–0004 (614A–670A, 3,577) · 3: 0005–0008 (671A–708A, 3,022) · 4: 0009–0011 (709A–739A, 3,179) · 5: 0012–0014 (740A–771A, 3,468) · 6: 0015–0018 (771B–797A, 3,661) · 7: 0019–0022 (797B–820B, 3,764) · 8: 0023–0025 (820C–846A, 2,798) · 9: 0026–0028 (847A–862C, 2,930) · 10: 0029–0030 (VARIAE LECTIONES, 863A–870A, 2,992)
+
+## Owed
+- `coverage.json`: 7747 tier 3, full for the asterisk layer, 40 recovered / 40 placed; the note must say the NOTAE and INTERPRETATIO are out of scope by ruling.
+- At the build: check how `[nt:]` and `**N**` render inside heads.
+- ⚠ The injector strips the 39 metre notes if it touches the stamped chunks: see the end of the brief. Regeneration check 2026-12-22: 31/31 bodies identical.
