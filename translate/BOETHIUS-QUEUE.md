@@ -28,7 +28,7 @@ Each row still needs its own "which model, and go?".
 | C14 | In De interpretatione, ed. maior | 108,131 | ≈ 12M | ✅ LIVE + ours 2026-12-22 (≈9.7M); text 7770; brief `data/briefs/BOETHIUS-C14-BRIEF.md`, run `translate/boethius-c14/RUN.md` |
 | D1 | De consolatione philosophiae | 26,419 (text tier) | ≈ 3.5M text tier; Interpretatio/Notae unestimated | ✅ **scope RULED (Wilson 2026-12-19): (a) text tier only**, Interpretatio as witness (LV7), Notae unrecovered and said so on the page; (b)/(c) kept for a print edition. ✅ glossary rows *aevum*, *animus* RULED 2026-12-22 (`translate/boethius-verse/GLOSSARY.md`); ✅ 7747 listed in `data/pl-verse.json`. ✅ **LIVE 2026-12-23 + ours** (dpl_3ZFMTeya5TyNFjV3eeLNq9iUPFW5, ≈4.3M); run `translate/boethius-d1/RUN.md` |
 | D2 | De arithmetica | 28,432 | ≈ 4M (3.5–4.5M) | ✅ brief written 2026-12-23, `data/briefs/BOETHIUS-D2-BRIEF.md`: 76 tables + 51 diagrams counted, all absent from the TEI. ✅ **LIVE 2026-12-23 + ours** (dpl_5s99fmUyhjRikddq9ECBHsavhoZr, ≈4.15M), run `translate/boethius-d2/RUN.md` |
-| D3 | De musica | 34,158 | ≈ 4M, will rise | diagrams: A8 machinery; ⚠ also a LETTER-NOTE layer (seen 1167–1168: Glareanus's marginal variants, *a Idem quoque. b Sensibilibus.*, up to 9 on one page) to check against the TEI before estimating |
+| D3 | De musica | 34,158 | ≈ 6M (5.5–7M) | ✅ brief written 2026-12-23, `data/briefs/BOETHIUS-D3-BRIEF.md`: ≈390 lettered notes (Glareanus's readings), 39 tables + 112 diagrams, ≈30 inline musical signs, all absent from the TEI. ⬜ Wilson: rulings A (signs) and B (sign tables) + "which model, and go" |
 
 **Remaining ≈ 356K words ≈ 40–45M tokens** (more if D1 takes the Interpretatio or Notae).
 
