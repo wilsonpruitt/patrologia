@@ -175,6 +175,47 @@ count in the text; the column is the first occurrence. **R?** = a ruling is aske
 | *tyrannus; supplicium; cruciatus* | tyrant; punishment; torture | 703A | *supplicium* also "penalty" (678A) |
 | *Aetna; Poeni; triones* | Etna; Carthaginians; plough-oxen | 700A; 704A; 707A | |
 
+### Added by stint 4
+| Latin | English | first | note |
+|---|---|---|---|
+| *diuturnitas* | duration | 711B | with *interminabilis* "interminable"; *aeternitas* alone is "eternity" |
+| *inexhaustus; definitus; finitus; infinitus* | unexhausted; definite; finite; infinite | 712A | |
+| *vetustas* | antiquity | 711B | |
+| *aura* | breeze | 712A | "popular breezes"; "breeze of a mortal name" (715A). *spiritus* is "breath" |
+| *propagare; proferre nomen* | to propagate; to carry forth (his) name | 710A | 725A |
+| *exiguus; angustus* | scanty; narrow | 709A | *tenuis* "slender" (715A, 731A) |
+| *limes; terminus* | bound; limit | 710A | *angustiae* "narrow bounds" in the argument |
+| *spernere* | to scorn | 713A | as II m.4 |
+| *stricta oratio; soluta* | bound speech; loose | 713A | verse and prose, as 670A |
+| *aether; plaga; situs* | ether; tract; site | 714A | |
+| *fallax; mendax* | deceiving; lying | 716A | |
+| *species* (seeming) | appearance | 717A | as 587A; "look" of a garment (692A) |
+| *absolvere* (from bonds) | to set free | 717A | "complete" in the verse table |
+| *simulacrum; imago* | likeness; image | 717B | |
+| *pelagus* | ocean | 718B | kept from *mare* "sea", *pontus* "main" |
+| *frena; habenae* | bridles; reins | 718B; 728A | |
+| *machina* | machine | 719A | the world; *compages* "framework" |
+| *mulcedo* | sweetness | 719C | |
+| *studium, studia* | pursuits | 723A | "zeal" of a person (anchor; 729A) |
+| *adipisci* | to gain | 724A | |
+| *intentio* | intention | 725B | INTERPRETATIO *Summa* there; "natural intention" (731B) |
+| *delectatio* | delectation | 726A | kept from *jucunditas* "delight" |
+| *robur* (beside *valentia*) | robustness | 726A | crux 15; elsewhere "strength" |
+| *celebritas; claritas, claritudo* | celebrity; renown | 726A; 725A | |
+| *desiderare* | to desire | 724A | *desiderium* "longing" |
+| *assumptio; propositio* | assumption; proposition | 723A; 731A | the minor and the major of a syllogism |
+| *indoles* | bent | 728A | *ingenium* "disposition" |
+| *ira* (poetic plural) | anger | 729A | as II m.4 |
+| *trux; horridus* | grim; dread | 728A; 729A | |
+| *recursus; reditus* | course back; return | 731A | |
+| *anxietas, anxius; angere* | anxiety, anxious; to vex | 732A | |
+| *gurges* | flood | 734A | |
+| *reverendus; venerandus, verendus* | to be reverenced; to be venerated, revered | 725A; 737A | |
+| *dedecus* | disgrace | 736A | |
+| *contagio* | contagion | 737A | |
+| *munus; officium* | function; duty | 737A | *munus* "gift" of fortune (690A) |
+| *beare* | to make blessed | 738B | with *beatus* |
+
 ## §1. CONVENTIONS (binding on every stint)
 
 1. **The page.** Three tiers under the text, plus one: the TEXT (ours); INTERPRETATIO; NOTAE; and the asterisk notes. **The INTERPRETATIO is a
@@ -296,6 +337,15 @@ the wrong band. The plate order is restored; no word was added or lost.
 | P | col | from | to | plate |
 |---|---|---|---|---|
 | P55 | 0619A | `<emph>48</emph> Paullnum consularem` | `<emph>48</emph> Paulinum consularem` | base: 208 p313 at 600 dpi and 204 p317, *Paulinum*, the *i* worn but its dot and neck visible (*Paulino*, *Paulinus* clean in the NOTAE of 204 p317). The witness (p315) sets *Paullnum*. A non-word in the TEI. The English has "Paulinus" and needs no change |
+
+### Pending (stint 4; not applied)
+
+| P | col | from | to | plate |
+|---|---|---|---|---|
+| P56 | 0712B | `ad superbiam gloriam` | `ad superbam gloriam` | E11. The base has *superbiam* (208 p359, 204 p363), two accusatives that do not construe; the witness (`pl063.pdf` p361) has *superbam*, which does. The English has "for proud glory" and needs no change |
+| P57 | 0736A | `Minime, Inest` | `Minime. Inest` | a full stop in all three copies (208 p371, 204 p375, witness p373). The TEI's comma runs the answer into the next sentence. The English has the stop and needs no change |
+
+Each `from` string occurs once in the TEI.
 
 ### Leads for the translating stints (NOT readings)
 Places where our printing appears to differ from the TEI (= second printing) in a real word. The verse ones marked † were seen at the plate by stint 1; the others come from an OCR
@@ -465,6 +515,65 @@ doubt"; ⟦s38⟧ *non aliter … nisi* "not … otherwise than"; 0008 ⟦p1⟧ 
 
 ### Owed to stint 4
 - 208 p357 (707/708): II pr.7 begins there, head **155**, argument and first words; not collated.
+
+## Stint 4 (chunks 0009–0011; 708A–739A; 3,179 Latin words)
+
+Text tier collated word by word on 208 pp. 357–373 (707/708 to 739/740), corners read on each, from the head of II pr.7 to the end of III m.4; INTERPRETATIO read for II m.7, m.8, III m.1, m.2, m.3, m.4 and its lettered glosses
+under the prose; the six asterisk metre notes read in the NOTAE and checked against their `[cn:]`. All three copies compared by OCR over the range. NOTAE consulted only where a crux says so. **Markers fired: none.** `[nt:]`: 6.
+**Pending patches: P56, P57.** No Greek in the range. Book III opens on p363 under a full-width rule, in the lower half: the descent 0720A → 0719B is the plate's, and the heads are set as Book II's.
+
+### Readings
+1. **708A 0009 ⟦p1⟧ *brevioribus eum loci, tum temporis angustiis***: all three copies print *eum*, which has no construction; *cum … tum* is meant. `[cj:]` ADDED by the orchestrator 2026-12-22: *eum* leaves the construction broken and the English renders *cum*, so the reader is told (691A *pro tui*, a case slip that still construes by sense, is not a precedent).
+2. **712B 0009 ⟦p2⟧⟦s23⟧ *superbiam gloriam***: P56. "for proud glory".
+3. **733A 0011 ⟦p2⟧⟦s25⟧ *nisi possiderat pecuniam***: all three copies. *possideret* is wanted with *egeret* and *posset*. The printed form is a real pluperfect ("had taken possession of") and is rendered: "unless he had possessed money".
+4. **Leads settled.** 726A *Atqui*: base; the witness has *Atque*; the base stands. 726A *vel potentiae*: the base's *vei* is worn type, the witness clean; P34 stands. **732A *aberat*: no difference.** The witness has *aberat* too, its *e* blurred: strike the lead.
+5. The number **159** stands twice (712B, 713A), and there is no point after *tacuisses* between them, in either printing: kept, none supplied. 736A prints *(5)* twice within a few lines, the first for Delphin p. 192 and the second for p. 193.
+6. VARIAE LECTIONES that touch the sense: 166,12 *nunc amissas* / *nunc et amissas* (the text has the second); 179,4 *bonum summum* / *bonum suum*; 191,2 *deserit* / *deseret*, *deserat*; 195,1 *praetura* / *praefectura*
+   (one codex against all; the editor holds to *praetura*). The printed text is rendered in each.
+
+### Construal: II pr.7 and II m.7
+7. **709A 0009 ⟦p2⟧⟦s2⟧ *astrologicis demonstrationibus***: "the demonstrations of the astrologers", the ancient word for astronomers; not modernized. *rationem* "proportion". *extremam manum* "the last touch".
+   **⟦s1⟧ *nobis*** "over us", plural kept. **710A ⟦s4⟧ *area*** "floor", as 662A. **⟦s7⟧ *ratione*** "way of their whole life", as 615A.
+8. **711A ⟦s8⟧ *et erat tunc adulta***: the Roman commonwealth (INTERPRETATIO *Romana respublica*), not the fame. "it" leaves it as open as the Latin. *quodam loco* is the *Somnium Scipionis* (same).
+   **712A ⟦s22⟧ *in … levitate … illuserit***: "made sport of". **712B ⟦s25⟧ *intellexeram … si tacuisses***: the indicative is kept ("I had understood it"). **713A *resolutum*** "dissolved" of the body, *resoluta* "released" of the mind.
+9. **II m.7.** ll.5–6: *non valentis* is with *nominis* (*rumoris … qui non potest*), so the clause comes first and *Pudebit* second. ll.7–8 *gestiunt* is third person: "the proud", not a vocative. l.10 *linguas* the tongues of the peoples (*omnium istarum gentium*).
+   ll.17–18 *litteris* goes down with *nomen*. l.19 *decora vocabula* the names. l.24 *aura* ablative (*favore*), *mortalis* with *nominis*.
+
+### Construal: II pr.8 and II m.8
+10. **Fortune in II pr.8** is "she" throughout, both the prosperous and the adverse; *illa … haec* "the one … the other". 717A ⟦s6⟧ *mendacium* is the genitive plural of *mendax* ("lying goods"), not the noun.
+    ⟦s8⟧ *unco* "with a hook" (INTERPRETATIO *Pedo, sive baculo retorto*: a shepherd's crook). 717B ⟦s11⟧ the comma before *quod* is the plate's, and no conjunction is supplied.
+11. **II m.8.** ll.11–12 *Ne terris liceat vagis*: *vagis* could be the lands'. The INTERPRETATIO decides for the waves (*ne iisdem diffusis liceat per terras latius extendi*): "Lest, wandering, they be allowed upon the lands". l.15 *amor* comes up two rows, to govern *ligat*.
+    ll.16, 22, 24, 26 *Hic* is love: "This", four times (LV3, LV4). l.21 *machinam* comes up two rows. l.24 *sacrum* noun (*sacramentum conjugiale*): "the rite". l.27 *sua jura* "their own rights" (*reddit … quod suum est*). l.29 *regat* comes up one row.
+
+### Construal: Book III
+12. **721A 0010 ⟦p3⟧⟦s9⟧ *quae tibi causa notior est***: "the cause which is better known to thee", literal; false happiness is meant. *specimen* "pattern". **720C ⟦s4⟧ *perfeci*** "completed".
+13. **III m.1.** l.1 *ingenuum* "free-born" (*liberum*). l.4 *nova* can be with *fruge* ("heavy with new fruit"); the INTERPRETATIO decides for *Ceres* (*Ceres recens*), and the opening of the line does not scan cleanly either way. l.5 *Dulcior … mage* a doubled comparative, "Sweeter by more". l.6 *malus sapor* "ill savour", *malus* being "evil" of men and things only;
+    *edat* "gnaw" (*imbuatur*). l.13 *subierint* future perfect.
+14. **723A 0010 ⟦p19⟧⟦s1⟧ *in … sedem recepta***: "withdrawn into". 725A ⟦s9⟧ *At quibus … videtur; hi*: the plate's semicolon, kept. **⟦s10⟧ *diffluere*** "to be dissolved". **727A ⟦s32⟧ *sequestrari nequit, quin***: "it cannot be sequestered, that": the
+    INTERPRETATIO glosses *Negari*; the figure is kept.
+15. **726A ⟦s16⟧ *Robur … valentiam***: both are "strength" in §0, and stand here as cause and effect ("strength … provide strength"). *robur* is "robustness" at this one place.
+16. **III m.2.** ll.1–2 *Natura* comes up one row; she is "she" in l.3 (*provida*). l.4 *Stringat* "grips", as I m.6 l.12. l.6 *lentis* "slow" (*tardis*). ll.13–14 *Laxant* "free". ll.15–16 *imbuit* "steeps" (*satiat furores*): the tamer's blood is the first. l.18 *antro* "cave", literal (*veluti carcere*).
+    l.27 *quondam* "at times" (*olim*). ll.36–37 *Nec manet … Nisi quod*: "Except that" (*nisi haec conjunxerit*). ll.25–26 *Silvas … Silvas* anaphora kept, at the cost of the order (LV3).
+17. **731A–731B 0011 ⟦p2⟧⟦s1⟧ *eoque***: "and therefore", as gloss b at 716A. **734A ⟦s30⟧ *quae possit expleri***: "one which can be filled up": literal, the relative with *indigentia*. The sense is a need that wealth leaves over for filling.
+18. **III m.3.** l.1 *dives* the rich man, *avarus* (l.2) his predicate; *gurgite* with *cogat* (*auri flumine manante*). l.3 *baccis* "pearls" (*unionibus*), a sense the word has of its own.
+19. **735A 0011 ⟦p11⟧⟦s1⟧** is Boethius's objection (*Objicit Boetius*), and Philosophy answers at ⟦s2⟧ (*Reponit Philosophia*); neither is named in the text, and nothing is added.
+    **736A ⟦s3⟧ *strumam***: "a wen", as an insult. The NOTAE (read here) record that Scaliger and others took *Struma* for Nonius's surname and Boethius to be mistaken; the note defends him. The plate has lower case.
+20. **737A ⟦s11⟧ *cum … nequeat***: *dignitas* is the subject. **737A ⟦s12⟧ *vicem*** "return". **738A ⟦s17⟧ *potestas*** "power"; *potentia* is not in the sentence. **738A ⟦s20⟧ *ultro*** "of themselves".
+21. **III m.4.** l.1 *Comeret* comes up one row. l.4 *Luxuriae … saevientis* depends on *Nero*. **ll.7–8 *illos … beatos … honores***: the honours are called blessed; the INTERPRETATIO turns it (*afferre felicitatem*). *honores* comes up one row.
+
+### *beatitudo* and *felicitas*
+Never crossed. They stand together at: **720C–721A 0010 ⟦p3⟧⟦s7⟧, ⟦s9⟧** (*veram felicitatem* … *verae beatitudinis*, one thing under both names; the argument has *veram felicitatem*); **725A–726A ⟦p19⟧** (⟦s10⟧ *felicissimum*, ⟦s17⟧–⟦s20⟧ *beatitudinem*, *beatum*,
+⟦s21⟧ *felicitatis humanae*); **731B–732A 0011 ⟦p2⟧⟦s2⟧–⟦s4⟧** (*beatitudinem* / *felices* / *beatitudinis*). In no single sentence. The INTERPRETATIO crosses them (720A *beatos* for *felix*, 739A *felicitatem* for *beatos*): never follow it there.
+
+### *animus*
+"mind": 708A (argument), 719C, 720C, 726B twice, 732A twice (*libero … animo* "so free a mind": no *mens* beside it, so not 703A's "free spirit"), 720A II m.8 l.29, 723A III m.1 l.13. **"spirits": 729A III m.2 l.12 *Resides … animi***, the courage of lions (*spiritus … otiosi*).
+
+### Negations
+Counted by machine per sentence, then every mismatch read. All of form: 0009 ⟦p1⟧ *flocci* "of no account"; ⟦p3⟧ *non nisi* "only"; 0010 ⟦p4⟧ *nec non* "and also"; ⟦p19⟧⟦s32⟧ *nequit, quin* "cannot … that"; 0011 ⟦p2⟧⟦s20⟧ *Quidni* "Why … not", *invito* "unwilling";
+⟦p11⟧⟦s12⟧ *non impune* "not without punishment".
+
+### Owed to stint 5
+- 208 p373 (739/740): III pr.5 begins there, head **198**, argument and the whole text tier of col. 740; read past, not collated. It has *felicitas*, *potestas*, *beatitudo* together (740A).
 
 ## STINT TABLE (proposed; every stint ends at a section boundary)
 
