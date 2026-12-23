@@ -38,3 +38,10 @@ Wilson 2026-12-22: "Opus go" (≈3.5M; text tier only). Brief `data/briefs/BOETH
 - About draft: one line on III m.9 *ab aevo* "from everlasting" ("from eternity" the other rendering).
 - Plate reads (files a–j) to merge into `data/plate-reads.json` after the stints; until then plate-gate fails on the `[sic:]` sites (690A, 842B), both read at the plate.
 - Fold: P55–P66 (P62 applied).
+
+## After the stints (2026-12-22)
+- 14 pending TEI patches FOLDED (P55–P61, P63–P69; P62 earlier): 66 entries, patch-audit 0 failed; stamps unchanged; regeneration from TEI + patches + notes: 31/31 bodies identical, 40 notes placed.
+- Plate reads merged: 275; every column 579–870 has a full read of the TEXT TIER; plate-gate OK. coverage.json: 7747 full for the asterisk layer, 40/40; INTERPRETATIO and NOTAE out of scope, said so (37895060).
+- Head "VARIOUS READINGS" and Latin evidence phrases left Latin: ruled.
+- Blind read: 2 Opus readers (A 0000–0014, B 0015–0030), brief `data/briefs/7747-BLIND-READ-BRIEF.md`.
+- Burn: stints ≈3.73M (639+318+277+301+372+372+371+347+363+367K).
