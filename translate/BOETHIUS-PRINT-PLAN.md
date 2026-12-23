@@ -65,3 +65,7 @@ Proofs only: KDP is its own OK per volume.
   UNRESOLVED: settle before Vol. II). 7790/7792 doubtful, no source (before Vol. V). Vol. I: 7749 Gundissalinus, 7783 anonymous 13th c., 7779 accepted.
 - 2026-12-23: **Vol. I PROOF BUILT** (≈0.29M; 193 pp, spine 0.48 in; all gates pass; coordinator viewed it and fixed the PL 63 year to 1847, the Contents, two wordings).
   `~/wroot-press/boethius/out/vol1/`. ⬜ Wilson: read, preface, back cover. Vol. II build started (Sonnet, `BUILD-BRIEF-VOL2.md`, ≈0.8M).
+- 2026-12-23: **Vol. II PROOF, first build** (≈0.21M): 420 pp, spine 1.05 in, 412 figures, 116/116 tables match; F3 fails for one diagram (7748 f137, ≈5.1 pt), accepted by the
+  coordinator as legible. Second pass running: letter-only captions out, scan specks out of the print SVGs, geometries' note in ("thought to be medieval compilations, and probably neither is his").
+- 2026-12-23: **Vol. II PROOF DONE** (≈0.31M in all): 416 pp, spine 1.04 in. 118 label-only captions out, 52 specks out of 39 figures (coordinator overlaid all 39: every removed mark in blank space). Coordinator accepted f137.
+  Vols III–VI build started (Sonnet, `BUILD-BRIEF-VOLS3-6.md`, ≈0.8M). Posterior Analytics goes in an appendix of VI (not his: ruling 2). ⬜ Wilson: read II; tracings kept or redrawn?

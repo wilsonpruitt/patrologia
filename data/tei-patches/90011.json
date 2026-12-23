@@ -5,8 +5,8 @@
   {
    "col": "0439",
    "find": "<head>De divisione naturae</head>",
-   "replace": "<head>JOANNIS SCOTI ΠΕΡΙ ΦΥΣΕΩΣ ΜΕΡΙΣΜΟΥ ID EST DE DIVISIONE NATURAE LIBRI QUINQUE.</head>\n<pb n=\"0439\"/>",
-   "why": "PLACEHOLDER title block; the sweep reads the plate (n256) and corrects the wording. 0439 = the full-width page, as E7."
+   "replace": "<head>JOANNIS SCOTI ΠΕΡΙ ΦΥΣΕΩΣ ΜΕΡΙΣΜΟΥ ID EST DE DIVISIONE NATURAE LIBRI QUINQUE</head>\n<pb n=\"0439\"/>",
+   "why": "TITLE BLOCK read at the plate (n256, Google PA439): JOANNIS SCOTI / ΠΕΡΙ ΦΥΣΕΩΣ ΜΕΡΙΣΜΟΥ / ID EST / DE DIVISIONE NATURAE / LIBRI QUINQUE (no full stop; Greek in capitals, no accents). REPLACES the placeholder replace-text of the existing first patch in data/tei-patches/90011.json (same find): use this replace instead of that one; the placeholder carried a final full stop the plate does not print. Keeps the <pb n=\"0439\"/> of the existing patch."
   },
   {
    "col": "0439",
@@ -25,6 +25,180 @@
    "find": "D. Satis plane",
    "replace": "</p>\n<p>D. Satis plane",
    "why": "speaker turn given its own paragraph (irregular mark M./D., so on the TEI; layout only)"
+  },
+  {
+   "col": "0439",
+   "find": "prae se ferunt. Modo\nenim",
+   "replace": "prae se ferunt Modo\nenim",
+   "why": "439.r1: no full stop printed after ferunt (wide gap before Modo); archive and Michigan agree"
+  },
+  {
+   "col": "0441",
+   "find": "Anglus cum Scoto",
+   "replace": "Angelus cum Scoto",
+   "why": "441.r2: plate Angelus on both copies; the setup's TEXT-CHECK noted that the TEI Anglus construes (E11), so the editor may keep it as a variant; the plate reading is Angelus"
+  },
+  {
+   "col": "0444B",
+   "find": "ipse vero in\nsuprema sursum",
+   "replace": "ipse vero in\nsupra sursum",
+   "why": "443.532: plate supra"
+  },
+  {
+   "col": "0445B",
+   "find": "Tertius specialiter in his, quae partim",
+   "replace": "Tertius specialiter in his quae partim",
+   "why": "445.114: no comma printed after his (only a raised key)"
+  },
+  {
+   "col": "0446B",
+   "find": "quod ipse est, affirma\nesse",
+   "replace": "quod ipse est, affirmat\nesse",
+   "why": "445.522: plate affirmat esse (sense: the TEI drops the verb ending)"
+  },
+  {
+   "col": "0446B",
+   "find": "ac sanctae autoritatis",
+   "replace": "ac sanctae auctoritatis",
+   "why": "445.543: plate auctoritatis"
+  },
+  {
+   "col": "0447A",
+   "find": "intellectum exuberant,",
+   "replace": "intellectum exuperant,",
+   "why": "447.76: plate exuperant (also found in setup TEXT-CHECK)"
+  },
+  {
+   "col": "0449D",
+   "find": "Maximus ait: <hi>Quodcunque",
+   "replace": "Maximus ait: <hi>Quodcumque",
+   "why": "449.383: plate Quodcumque, clear at 2x"
+  },
+  {
+   "col": "0450A",
+   "find": "apparere, ita</hi>, <hi>ut in",
+   "replace": "apparere, ita</hi> <hi>ut in",
+   "why": "449.495: no comma after ita (only a raised key)"
+  },
+  {
+   "col": "0455C",
+   "find": "Spiritum Sanctum\nintelligi",
+   "replace": "Spiritum sanctum\nintelligi",
+   "why": "455.307: lowercase s on both copies"
+  },
+  {
+   "col": "0460A",
+   "find": ">Θέω,</foreign>",
+   "replace": ">θέω,</foreign>",
+   "why": "459.412: lowercase theta on both copies"
+  },
+  {
+   "col": "0460A",
+   "find": "scriptum est; <hi>Velociter",
+   "replace": "scriptum est: <hi>Velociter",
+   "why": "459.442: plate prints a colon (spaced), both copies"
+  },
+  {
+   "col": "0461B",
+   "find": "maluimus tranferre.\nDISC.",
+   "replace": "maluimus transferre.\nDISC.",
+   "why": "461.144: plate transferre (also setup TEXT-CHECK)"
+  },
+  {
+   "col": "0462B",
+   "find": "Proinde, ut arbitror,\nfateri",
+   "replace": "Proinde, ut arbitror.\nfateri",
+   "why": "461.523: plate full point, both copies (the sentence reads on)"
+  },
+  {
+   "col": "0464C",
+   "find": "justitia\nceteraque virtutes",
+   "replace": "justitia\nceteraeque virtutes",
+   "why": "463.582: plate ceteraeque, both copies"
+  },
+  {
+   "col": "0467C",
+   "find": "amantis et amati, siquidem",
+   "replace": "amantis et amati siquidem",
+   "why": "467.214: no comma printed after amati, both copies"
+  },
+  {
+   "col": "0471B",
+   "find": "dicitur solummodo, et aliud",
+   "replace": "dicitur solum modo, et aliud",
+   "why": "471.140: plate has a word gap solum modo, both copies (m of modo blotted)"
+  },
+  {
+   "col": "0472B",
+   "find": "vocatur, et numeros in species,",
+   "replace": "vocatur. numeros in species,",
+   "why": "471.541 + 471-11: plate prints a point after vocatur and no et (only a raised key stands there); both copies. Whether numeros begins with a capital was not decidable; the replace keeps lowercase"
+  },
+  {
+   "col": "0472B",
+   "find": "non quod ipse colligat;\nnatura",
+   "replace": "non quod ipse colligat,\nnatura",
+   "why": "471.559: plate comma, both copies"
+  },
+  {
+   "col": "0481D",
+   "find": "in quo comprehenditur comprehensum.\nSub",
+   "replace": "in quo comprehenditur comprehensum\nSub",
+   "why": "481.340: no point after comprehensum on either copy"
+  },
+  {
+   "col": "0486B",
+   "find": "ἐνέργειαν</foreign> que,",
+   "replace": "ἐνέργειαν</foreign>que,",
+   "why": "485.577: que printed joined to the Greek word, both copies (word division only; optional)"
+  },
+  {
+   "col": "0487C",
+   "find": "irrationabilitati propinquis,",
+   "replace": "irrationabilitati propinquius,",
+   "why": "487.310: plate propinquius, both copies"
+  },
+  {
+   "col": "0490A",
+   "find": "malitia disputat,, quod",
+   "replace": "malitia disputat, quod",
+   "why": "489.412: single comma after the key, both copies"
+  },
+  {
+   "col": "0490B",
+   "find": "meamque virtutem et\nactionem",
+   "replace": "meamque virtutem, et\nactionem",
+   "why": "489.540: comma after virtutem on both copies"
+  },
+  {
+   "col": "0492B",
+   "find": "ipsa clementa, ex",
+   "replace": "ipsa elementa, ex",
+   "why": "491.527: plate elementa, both copies"
+  },
+  {
+   "col": "0495B",
+   "find": "sed ut idipsum, ei,",
+   "replace": "sed ut idipsum ei,",
+   "why": "495.136: no comma after idipsum (raised key only), both copies"
+  },
+  {
+   "col": "0502D",
+   "find": "quoque notura\n",
+   "replace": "quoque natura\n",
+   "why": "501.733: plate na-|tura, both copies"
+  },
+  {
+   "col": "0508D",
+   "find": "quae, rerum veritatem",
+   "replace": "quae rerum veritatem",
+   "why": "507.696: no comma after quae (raised key), both copies"
+  },
+  {
+   "col": "0479B",
+   "find": "non parvum me movet\n</p>",
+   "replace": "non parvum me movet.\n</p>",
+   "why": "479.r1: period after movet on Michigan and Princeton (cols 479/480 are missing from the archive scan: a word-level, punctuation-only claim, no letter)"
   }
  ]
 }

@@ -155,3 +155,6 @@ manus … B*` / `— tertia — … B**` / `Cod. Brugensis n. 1, sec. XIV vel XV
 under a blackletter title *Ierarchias sancti Dionysii* carrying note key ¹. Floss's own foot-note
 layer (lettered, e.g. *(a) Nec dissimili ratione…*, *(b) Cf. praef. Schluet.*) also exists on n70
 in the *Commentatio* — prefatory matter, not an Eriugena work.
+
+## Addendum 2026-12-23 (E9 sweep): the right edge
+The archive copy AND Princeton `YkVOAAAAYAAJ` both lose the last 1–5 letters of right-column lines in cols 441–524; **Michigan `AXTYAAAAMAAJ` is clean to the edge** (43 pages fetched). Prefer Michigan there.

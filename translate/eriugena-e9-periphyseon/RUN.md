@@ -18,4 +18,5 @@ Books II–V: re-price from Book I's measured burn, then their own go.
 ## Scripts DONE (coordinator, 2026-12-23): the five Books are pieces 90011–90015 (`data/pl-pieces.json`, new `cut: "div"`; verbatim Book slice, `speakers` splits every turn; patches in `data/tei-patches/9001N.json`)
 Book I = **90011** (31 chunks, 330 marks). ⚠ 9177 itself is no longer chunked (`src/latin/9177` removed); setup's CHUNKS/STINTS are superseded for chunk numbers. 90012–90015 chunk when their Book opens.
 Turn counts equal the setup's (Book I 183 / 185, with M. 0494A, 0512B and D. 0494A). Title block in chunk 0000 is a PLACEHOLDER until the sweep reads n256.
-## Book I letter sweep (Sonnet), brief `data/briefs/E9-SWEEP-BRIEF.md`: RUNNING
+## Book I letter sweep (Sonnet), brief `data/briefs/E9-SWEEP-BRIEF.md`: ✅ DONE (0.30M + readers not metered): 29 letter/punctuation patches + title block, all applied (33 in `90011.json`); 170 `?` rows (40 never looked at) go to the stints as `SETTLE-S0N.tsv`
+## Book I round 1: stints S01–S03 (Opus) RUNNING; then harmonise, S04–S05, harmonise, merge, blind read, build

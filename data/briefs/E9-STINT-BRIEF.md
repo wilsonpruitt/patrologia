@@ -45,3 +45,12 @@ Latin → English as used, for every `GLOSSARY.md` row met in your range, plus a
 Chunks done · leaves with corners read · VL and NOTAE per leaf, highest key against rows written · `vl-prose` list · keys not found · negation counts per chunk, both sides · speaker turns per chunk, both sides · TEI differences · `[var:]`, `[cj:]`, `[sic:]` fired, each with its reason · seam leaves · TERMS ⚑ · cruces that need a person · **tokens used, if you can see them** (E3, E7 and E8 never recorded theirs).
 
 No sub-agents, commits or paid API. Scratchpad: your own folder only. Do not stop early: finish the range.
+
+## Added 2026-12-23 after the letter sweep (binds)
+- **Third copy: Google Michigan `AXTYAAAAMAAJ`, `pg=PA<odd column>`, same recipe. It is clean to the right edge**, where the archive scan AND Princeton both lose the last letters of right-column lines.
+  Use it as the second copy by default, for text edges and for the notes; Princeton where Michigan is poor.
+- **`SETTLE-<stint>.tsv`** holds every spot the sweep left open in your columns (`?` = undecided, some never looked at: note `not pictured`; `B` = plate's own broken type; `D` = copies disagree).
+  You are on those pages anyway: settle each `?` (reads as TEI / differs → pending patch / cannot be read) and say how in your report, as a table. `B` rows: E12.
+- 0441 *Angelus cum Scoto*: the plate prints *Angelus*; it means *Anglus* (William of Malmesbury): "The Englishman", crux, no marker (S01).
+- "(cont.)" heads are the chunker's, not Migne's: keep them verbatim in the English head as in the other works.
+- Record the tokens you can see. Final reply ≤ 40 lines.
