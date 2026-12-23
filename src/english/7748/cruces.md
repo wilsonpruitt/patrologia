@@ -273,6 +273,27 @@ trite / paranete / nete diezeugmenon, trite / paranete / nete hyperboleon*, with
 | *referor ad* | be referred to | 1242A | |
 | *ultimus* (of the comma) | last | 1236C, 1241C | the last thing the hearing can comprehend. Not "smallest" |
 
+### Added by stint 9 (0020–0022)
+The orchestrator's wording for IV.3 replaces three words of §0's rows for it: *conversus* "turned **about**" (for "round"), *inversus* "**inverted**" (for "turned over"), *virgula* "**little stroke**" (for "little rod"; so now the same as 1173B and D2). IV.6 (s28–s33) follows these.
+| Latin | English | first | note |
+|---|---|---|---|
+| *supinus; jacens; rectus; conversus; inversus; diductus* (of a letter) | **lying on its back; lying; upright; turned about; inverted; drawn apart** | 1251D–1252C | one English word (or phrase) each, whatever the drawing does |
+| *non integer; quadratus* | not whole; squared | 1251D; 1252B | |
+| *habens virgulam; lineam; lineam angularem; acutam* | having a little stroke; a line; a line at an angle; an acute | 1252A–D | *per medium* "through the middle"; *retro* "at the back" |
+| *deorsum / sursum respiciens; dexter, sinister; semi Α* | looking down / up; right, left; half Α | 1252C | |
+| *principales, mediae, conjunctae, disjunctae, excellentes* (genitive plural) | of **the principals, the middles, the conjoined, the disjoined, the excelling** | 1251D–1252D | used as nouns, with no "[strings]" supplied; 1192B's words |
+| *extenta; extensa* (f115) | extended | 1252A | the diatonic string of each tetrachord |
+| *dictio; percussio* | speech; percussion | 1251C | §0. The upper sign is for the words sung, the lower for the string struck |
+| *nuncupatio; compendium; explico* | naming; a short way; unfold | 1251B–C | |
+| *cieo (pulsum)* | stir | 1245C | |
+| *statio; taciturnitas; contiguus* | standing still; silence; contiguous | 1245D | |
+| *integerrimus (tonus)* | most whole | 1244A | §0's *integer* |
+| *creo (intervallum)* | create | 1248B, D | *efficio* "effect", *generor* "be generated" |
+| *demo* | remove | 1250A | D2 |
+| *amplior* | larger | 1250D | beside *major* "greater" |
+| *sesquioctavus* | sesquioctave | 1250A | as 1220B |
+| *premissus; praedictus* | premised; said before | 1244C, 1246C | |
+
 ## §1. CONVENTIONS
 
 1. **Base: the 208 printing** (`raw/scans/pl063-w2/patrologiaecurs208unkngoog.pdf`; the 204 copy is the same printing), as in D2. Evidence that our TEI transcribes it: it repeats that printing's words against `pl063.pdf`
@@ -1231,3 +1252,116 @@ tones off, 373248; + diatessaron 497664; + diatessaron 663552; two tones off, 52
 Few in this range: every *non, nec, nisi, nullus, nequeunt, frustra, diffugiendum* of 0017 one for one (eleven sentences and the head of XI); *non potest*, *non posse* are "cannot". 0018 and 0019 print none, and the English has none. *Greater* and *lesser* counted sentence by sentence against *major, minor*: they agree. Every numeral and every letter agrees sentence by sentence.
 
 **For stint 9.** III.16 begins at the head of col. 1244, p. 625, whose left column, f101 and f102 are finished. In III.16 the letters change again. The definitions of S182 and the bounds of S205 are taken up there (S207). A band *Coma* in a diagram is "Comma"; *(Ad calcem paginae:)* is "(At the foot of the page:)".
+
+## Stint 9 (chunks 0020–0022, III.16, the end of Book III, and IV.1–IV.3, 1244A–1253)
+
+Pages 625 (col. 1244) to 630 (the list of signs, f115) collated on the 208 copy word by word and number by number, and read through in pl063 (pp. 627–632), every number and letter in both; the descriptions and signs of IV.3 at 1200 dpi in 208, 600 dpi in pl063. **No patch (next is still P124).** The 16 notes (*a–d* of p. 625, *a* of p. 626, *a–e* of p. 627,
+*a–c* of p. 628, *a–c* of p. 629), and note *a* of p. 630 in the caption of f115, are all in place. The 27 signs are in their places, and each trace is the sort printed in 208.
+**Seven `[cj:]`,** each in both printings. Granted before: 1244A *531451*, *590049*, 1244B *900*, 1245A *70153*, 1248C *6 ad 6*. New, under the ruling on string names (1185D): 1252A *Hypate* and *extenta* (S224), **a ruling is asked**. Two `[nt:]`: 1248B *e*, 1250D *c*.
+
+**Printing variants (pl063 only; the base stands).** 1244C *prmissis* · 1246A *unitatem* · 1245C ***demonstranda erant*** (S212) · 1245D *stationis* · 1246C *permixtum* (no *que*) · 1246D *quaternarius ab binarium* · **1247A *ita ad D*** (B lost), ***D ejus quod est D multiplex*** · **1248B *Dico quoniam E*** · **1248C *Inter D vero et B est … id est B*** · 1249B *duobus C* ·
+IV.3: 1251D *potest, Z*, *L conversum* (Γ) · 1252A *Π Graecum C et C conversum*, *M Graecum Π Π Graecum* (no *et*) · 1252B *media. I*, *L et N* (Γ), *M quadratum* (Ω) · 1252C *um supinum et* and the sign (the letter Ζ lost), *semi Δ sinistrum* · 1252D *habens auctam* (*acutam*). Figures: f103 *5479, 7156*, *C* for G · f111 *6, 3, 2*.
+**One place where 208 is wrong and our TEI, with pl063, right:** 1252A, *meson enharmonios, Π Graecum*. The sort in 208 has a cross-bar and is an **Η**, the same as at 1252B; pl063 has Π, and so has the sign itself (s08) in both and in f115. The good letter stands; no patch.
+
+**III.16, THE NUMBERS.** The letters change again.
+| place | working | stated | verdict |
+|---|---|---|---|
+| ⟦p2⟧⟦s2⟧–⟦s3⟧ | A 262144; five tones: × (9/8)⁵ = B 472392; diapason C 524288; six tones: B × 9/8 = D **531441** | D *531451* | `[cj:]`, S208 |
+| ⟦s4⟧–⟦s5⟧ | D − C = 531441 − 524288 = 7153 = E, the comma | 7153 | right (and only from 531441) |
+| ⟦s6⟧ | D − B = 531441 − 472392 = **59049** = F, the tone | *590049* | `[cj:]`, S208 |
+| ⟦s6⟧–⟦s7⟧ | E × 9 = 64377 = H; E × 8 = 57224 = G; G < F < H | the same | right |
+| ⟦s9⟧ | the tone under **9** commas and over 8 | *900* and *octo* | `[cj:]`, S208 |
+| ⟦p4⟧ | A 497664 × 256/243 = B 524288; A × 2187/2048 = C 531441; C − B = **7153** = D | *70153* | `[cj:]`, S209 |
+| ⟦p6⟧ | A 472392, × 256/243 = B 497664, × 256/243 = C 524288; × 9/8 = D 531441; D − C = 7153 = E | the same | right |
+
+**IV.2, THE NINE THEOREMS.** Each worked on its letters, its numbers and its figure.
+| | claim | proof | numbers, figure | verdict |
+|---|---|---|---|---|
+| 1, 1246C | a multiple interval doubled is multiple | C : B = B : D; C measures B, B measures D, so C measures D | 1, 2, 4; f106 | right |
+| 2, 1247A | if the doubled interval is multiple, so is the interval | D multiple of C; the first of three proportionals that measures the last measures the middle | 1, 2, 4; f107 | right; S215 |
+| 3, 1247C | no middle number, one or more, falls proportionally in a superparticular | the least terms D F and G differ by D, which measures both and is unity; no number between; so none in the others of the proportion | 10, 15; 2, 3; f108 | right; S216 |
+| 4, 1248B | a non-multiple interval doubled is neither multiple nor superparticular | not multiple, by 2; not superparticular, by 3, since B is a middle | 4, 6, 9; f109 | right, once *6 ad 6* is *4 ad 6*; S217, S218 |
+| 5, 1248D | if the doubled interval is not multiple, neither is the interval | if B were multiple of C, D would be too (by 1) | 4, 6, 9; f110 | right; S219 |
+| 6, 1249B | sesquialter + sesquitertian = double | 2 A = 3 B = 4 C, so A = 2 C | 12, 8, 6; f111 | right |
+| 7, 1249C | double + sesquialter = triple | A = 2 B = 3 C | 6, 3, 2; f112 | right |
+| 8, 1250A | sesquialter − sesquitertian = sesquioctave | 8 A = 12 B = 9 C, so A = C and an eighth | 9, 8, 6; f113 (order A, C, B) | right |
+| 9, 1250C | six sesquioctaves exceed the double | × 9/8 six times: 294912, 331776, 373248, 419904, 472392, 531441; twice A is 524288, less by 7153 | f114 | right; S221 |
+
+**WHO IS MULTIPLE OF WHOM** was read one by one: *B ejus quod est C, D ejus quod est C*, never the other way; in 6–9 A is always the greatest term, and C lies between A and B only in 8. "Multiply an interval by two" is to set it twice in a row, not to double a number: 2 to 1 doubled is 4 to 1.
+
+**The figures f103–f115,** each trace beside both plates: placed at their words, no `en.html` among them, the numbers in them the numbers of the text but for the misprints §3 marks (f104 7135; f114 410904, 263144, 7151) and the letters: f103 *B* for E, f114 *E* for F. f108 writes F where the text says D F. None of the faults is ours.
+
+### The signs of IV.3 against their words
+"First" is the sign of the words sung (*dictio*), above; "second" that of the string struck (*percussio*), below. Every sort was seen at 1200 dpi in 208, and beside the list f115.
+| sign | string | words: first; second | drawing: above; below | fit |
+|---|---|---|---|---|
+| s01 | proslambanomenos | Ζ not whole; tau lying | the lying tau alone, stem to the left | second fits. The first is the letter printed in the sentence itself, whose sort is a Ζ **with a small lying tau joined at its foot**, the whole sign as f115 has it: S223 |
+| s02 | hypate hypaton | Γ turned about; Γ upright | Γ facing left; Γ | both fit |
+| s03 | parhypate hypaton | Β not whole; Γ on its back | a small Β, whole, standing inside a large L | second fits; the first is not broken |
+| s04 | (lichanos) hypaton enharmonios | V on its back; Γ turned about, a stroke at the back | **above** Γ facing left, a stroke at its back; **below** V, upright | letters fit, **order reversed**, and the V is not turned: S225 |
+| s05 | hypaton chromaticae | V on its back with a line; Γ turned about with two lines | V closed by a line at the top, upright; Γ facing **right**, one stroke beside it | first but for the posture; **second does not fit** (not turned, one line) |
+| ΦϜ | hypaton diatonos | Φ; digamma | two ordinary sorts side by side; the Ϝ worn in 208, whole in pl063 | both fit |
+| s06 | hypate meson | C; C | C; C | both fit |
+| s07 | parhypate meson | Ρ; C on its back | Ρ; C open upward | both fit |
+| s08 | meson enharmonios | Π; C turned about | Π; C open to the left | both fit |
+| s09 | meson chromaticae | Π with a stroke; C turned about with a stroke through the middle | Π with a stroke at the upper right; a worn hook to the left, crossed by a stroke, its tail and one end broken off | first fits; second as far as the wear lets one see |
+| s10 | meson diatonos | Μ; Π drawn apart | Μ; Π with the right leg cut short | first fits; second is a Π changed, "drawn apart" only in that its legs are unequal |
+| s11 | mese | Ι; Λ lying | Ι; Λ with its point to the left | both fit |
+| s12 | trite synemmenon | Φ; Λ on its back | Φ **lying**, its stem crosswise, filled with ink; Λ point down | second fits; the words do not say that the Φ lies |
+| s13 | synemmenon enharmonios | Η; Λ lying, turned about, a stroke through the middle | a letter filled with ink (Η in pl063); Λ point to the **left**, as s11, a loose stroke below it | first fits; second lies but is not turned, and its stroke is not in the middle |
+| s14 | synemmenon chromaticae | Η with a stroke; Λ turned about with a stroke | Η, its bar carried through both legs; Λ point down, no stroke | first fits; second lacks its stroke |
+| s15 | synemmenon diatonos | Γ; Ν | Γ; Ν | both fit; reversed once in f115: S226 |
+| s16 | nete synemmenon | Ω squared, on its back; Ζ | a filled shape open upward; Ζ | both fit, the first by its outline |
+| s17 | paramese | Ζ; Π lying | Ζ; Π open to the right | both fit |
+| s18 | trite diezeugmenon | Ε squared; Π on its back | Ε, over the right arm of the next; Π open upward | both fit |
+| s19 | diezeugmenon enharmonios | Δ; Π lying, turned about | Δ; Π open to the left, its opening closed by wear (open in f115) | both fit |
+| s20 | diezeugmenon chromaticae | Δ with a stroke; the same with a line at an angle | a small Δ, **no stroke**; a large Π open to the left with an oblique line from its lower corner | second fits; first lacks its stroke, unless the upper leg of the Π serves for it |
+| s21 | diezeugmenon diatonos | Ω squared, on its back; Ζ | the same open upward; Ζ | both fit |
+| s22 | nete diezeugmenon | Φ lying; Ν inverted, drawn apart | Φ, stem crosswise, filled; Ν, filled, not seen to be inverted (plain Ν in f115) | first fits; second does not show its posture |
+| s23 | trite hyperboleon | a right Γ looking down; a left half Α looking up | a stem on a level bar, **as a Τ on its back**; a pointed V | **first does not fit**: it is the sort of s24; second roughly |
+| s24 | hyperboleon enharmonios | Τ on its back; right half Α on its back | Τ on its back; V, its right limb short | both fit |
+| s25 | hyperboleon chromaticae | the same with a line; the same with a line at the back | Τ on its back, a line at the right; one oblique limb and a short stroke behind it | both fit |
+| s26 | hyperboleon diatonos | Μ with an acute; Π drawn apart with an acute | Μ and an acute; Π with the left leg cut short and a small acute | both fit, "drawn apart" as in s10 (there the right leg is short) |
+| s27 | nete hyperboleon | Ι with an acute; Λ lying with an acute | a bent Ι, no separate accent; Λ point to the left, crossed by a stroke | second fits; first only if the bend is the accent (f115 shows it no better) |
+
+**So:** every letter named is the letter drawn, but for s23's first sign; the postures fail in s05 (second), s13 (second), and are not shown in s04, s05 (the V), s22; strokes are wanting in s05, s14, s20. All these are Migne's makeshift sorts, the same in f115, and not of our tracing. Where 208 and pl063 differ in a sign, 208 is nearer the words, but in one: the first sign of s05 is in pl063 a Λ-shape with a line, that is, a V turned over, as *supinum* says.
+A check from within: the nete synemmenon (s16) and the diatonic paranete diezeugmenon (s21) have one and the same sound, a tone and a semitone and a tone above the mese, and have one and the same pair of signs, in the words and in the drawings.
+
+### Chunk 0020
+- **S208 · ⟦p2⟧ THREE NUMBERS, `[cj:]`** (all in both printings; the working is in the table). *531451*: 531441, as 1242A, 1243A, 1245A, f103; so Glareanus's margin (note *c*, *441*, the end of the number). *F 590049*: 59049, so Glareanus's margin (note *d*) and f103. ***minor quidem 900 esse commatibus***: 9, by *novies auxero* and *octo commatibus major* beside it, and by the title of chapter XV; no note. Granted.
+- **⟦s1⟧** *rationem*: "account"; note *a* *Ratiocinationem* "reasoning". *non est delassandum, quo minus … monstretur*: "the less shown", the Latin's own form. *per se*: from its own numbers and not from the sum of its parts, as in III.15 (S207). **⟦s3⟧** *C vero … D autem*: no verb; *Sit* carries on. Note *b* leaves out *numeris*: no. **⟦s6⟧** *6 toni scilicet quinque tonis*: six tones (stand off) from five, the sum of *tono distat*. *integerrimo*: the tone, not its number.
+  **⟦s9⟧** *eisdem vero octo commatibus major*: "greater than the same, eight commas"; the English keeps the odd *eisdem*. This is the proof that S207 wanted: 57224 < 59049 < 64377.
+- **S209 · ⟦p4⟧⟦s4⟧ `[cj:]` *Ea est 70153*** (both): 7153, "the number that a while ago showed the comma" (⟦p2⟧⟦s5⟧). f104 has 7135 for it, marked. Granted.
+- **S210 · ⟦s3⟧ *Apotome vero distat ab eo quod est A. Is numerus, qui colligitur*** (both): a stop inside the sentence; one in English. Note *a* *Hic* for *hoc*: gender only. **⟦s4⟧** *inter majus igitur semitonium ac minus comma differentiam facit*: *comma* is the subject. **⟦p6⟧⟦s3⟧** *et sit hoc D ab eo vero*: a stop is wanted after D, both. **⟦s1⟧** *demonstrandum propono tonum*.
+- **S211 · ⟦p8⟧, THE END OF BOOK III.** *regularis monochordi*: "the monochord of the ruler" (§0, 1193A). *in posterioris commentarii disputationem*: the partition comes in Book IV, from IV.4 on, so that "commentary" seems to mean the next book. In 208 the last stop is lost; pl063 has it.
+- **S212 · ⟦p10⟧⟦s1⟧ *Etsi omnia quae demonstranda erunt … digessimus*** (208; pl063 *erant*): "which will have to be demonstrated", of what is already set out. *erant* is the easier word, but *erunt* construes and the base stands. *poenitet … praestare*: "regret". *memoriae recolligenda*. **⟦s6⟧** *tum … tum etiam*: "both … also".
+- **S213 · ⟦s10⟧–⟦s11⟧ *quae gravis est, intensione decrescit ad medium. Quae vero acuta, remissione decrescit ad medium*** (both). The two verbs are the same, though stretching and slackening are contrary, and I.3 (1173C) says that by stretching motions are *added*. One looks for *crescit* in the first. But as printed it can be said: gravity lessens by stretching, acuteness by slackening, each toward the middle; and the next sentence needs only that both can lose or gain parts. It construes: crux only.
+- **⟦s15⟧–⟦s16⟧** *vel in superpartientibus … Secundum vero multiplices … vel superparticulares*: the superpartients are named and then left out, as at 1174D: they give no consonance.
+
+### Chunk 0021
+- **S214 · ⟦p1⟧⟦s2⟧ *Quoniam igitur B multiplex est, ejus quod est C metitur C terminus, id quod est B*** (both): the comma stands one phrase early; *multiplex est ejus quod est C, metitur*. *effectum ex composito bis copulatoque sibimet et per binarium multiplicato*: three ways of saying it once. **⟦s8⟧** *binario multiplicata medietas*: *medietas* is the half of the doubled **interval** ("half", of one thing), not a mean; ⟦p3⟧⟦s6⟧ has *dimidium* for it.
+- **S215 · ⟦p3⟧⟦s4⟧ *Ostensum est vero*:** a search of this work and of the *Arithmetica* finds no place where it is shown that a first term which measures the last measures the middle. It is true of whole numbers in continuous proportion. Note *a* *proportionaliter numeri*, for *termini*. **⟦s3⟧** *Dico quia*: "that". **⟦s5⟧** *ex duplicata proportione, B C sit quaternarius* (both): *ex duplicata proportione B C, sit*; the English follows the sense, for D and not B C is four.
+- **S216 · ⟦p5⟧, THE SUPERPARTICULAR HAS NO MIDDLE.** The firm proof that III.11 promised against Archytas (S193). **D F is one number,** made of D, by which it passes G, and F, equal to G; so ⟦s4⟧ *Auferatur G ab D F et relinquatur D*. In f108 F alone stands for it. *F D* and *D F* are the same. *neque unus, neque plures*: "neither one middle number, nor more". ⟦s3⟧ *Quo ᵇ circa*: the key splits the word in both printings; note *b* *Sola* "alone".
+  *primi*: "first", that is, toward each other. ⟦s4⟧ *hic est … haec igitur erit*: *numerus*, then *mensura*. **⟦s5⟧** *Sola enim interest unitas, quanti vero*: a stop is wanted before *quanti*. Note *c* *Incident*: it evens the two verbs. **⟦s10⟧** *qui talem ad 10 obtineat proportionem qualem ad eum tenent 15*: *eum* is the number looked for.
+  **POLARITY** *nullus incidet*, *nullus potest*, *Nullus cadet*, *Nullus erit*, *ne … quidem*: all carried.
+- **S217 · ⟦p7⟧ NOTE *e*, `[nt:]`** (*In vetusto codice non est*), keyed before *non multiplex*. It can mean that the old book has not the word *non*, or that the theorem is not in it. The proof needs *non*. The English is as open as the Latin. **⟦s3⟧–⟦s5⟧ *et quoniam cognitum est. Si intervallum … multiplex. Erit igitur*** (both): two stops inside the sentence; one in English, the three stamps kept. *primum* is an adverb: the first of the two members to be refuted. *sed non est positum*: "but it was not set [so]".
+  ⟦s6⟧ *nec vero superparticulare* (neuter, *intervallum*) beside *multiplex*.
+- **S218 · ⟦s9⟧ `[cj:]` *non multiplex intervallum 6 ad 6*** (both): **4 ad 6**, as the next clause and f109 have it; 6 to 6 is equality and no interval, and 9 is found from 4 and 6. Granted. *quemlibet*: "some other number", which the proportion then fixes.
+- **S219 · ⟦p9⟧⟦s4⟧ *Si enim est et D ejus quod est C, est multiplex*** (both): *Si enim est* (that is, B multiple), *et D ejus quod est C est multiplex*. The comma stands late; the English divides by the sense. *non fit* twice for *fiat*; ⟦p7⟧ ⟦p9⟧ are not one theorem: the fourth starts from the simple interval, the fifth from the doubled.
+- **S220 · ⟦p11⟧⟦s6⟧ *duobus CC*** (208): two C's, written twice; kept. ⟦s5⟧ *B igitur habet C*; note *a* *in se totum* fills it out as in ⟦p13⟧. *Duo A, tres B* with *aequi*: "Two A … equal". *maximis superparticularibus*: greatest as proportions, 3 to 2 and 4 to 3.
+- **S221 · ⟦p17⟧⟦s2⟧ *secundum descriptum in Arithmetica modum*:** the drawing of superparticulars out of multiples, *Arithmetica* II.2; 262144 is the sixth octuple, so that six sesquioctaves can follow it. *hujus … hujus*: each from the one before. **⟦s3⟧ *ad ducenta 60 duo millia 144*:** 262144, half in words and half in figures, kept so. *plus quam duplices ad*. **NOTE *c*, `[nt:]`:** the reading (*A ducentis …*) puts the ablative with *a* for *ad* with the accusative; the number is the same. The second sentence is an editor's, and speaks of Glareanus in the third person.
+- **f114.** *Numerus A … dimidius est ad hic subtus scriptum ergo diapason*: no number is written there; the double of A, 524288, is meant, and it is that which falls short of K by 7153. *hic* is cramped (*hiuc*?).
+
+### Chunk 0022
+- **S222 · ⟦p2⟧⟦s5⟧ *Graecis enim litteris fiunt in quamlibet partem imminutis, nunc etiam inflexis, tota haec notarum descriptio constituta est*** (both): two verbs and no link. Without *fiunt* (note *b*, *Non habetur*) it construes: "for of Greek letters, lessened … bent, this whole description has been constituted". As printed the English supplies "[and]". Crux only; `[cj:]` was considered and left, since the sense is not hurt.
+  **⟦s1⟧** *Restat … apponere*, with two *quoniam*. *quod unicuique sit nomen*. **⟦s2⟧** *super versum … distentum*: a verse of poetry; "row" (§0's *versus*) is for V and the tables. *ascribere* twice. *carmen* "poem" (1196B). **⟦s6⟧** *cavemus aliquid … transvertere*: "beware of turning"; no negation is printed or added. **⟦s3⟧** the other modes come later in Book IV.
+- **S223 · ⟦s8⟧ Ζ *non integrum*.** The sort in the sentence (208 and pl063) is a Ζ with a small lying tau at its foot, and f115 prints that same sort as the whole sign of the string. So the letter that we type as Ζ carries more than a Ζ, and §1.10's "cut or broken" is not right for it (it is for the Β of ⟦s10⟧, where nothing is seen to be wanting). Nothing changed. *Proslambanomenos qui*: masculine; all the rest *quae*, "string".
+- **S224 · ⟦s12⟧ `[cj:]` *Hypate chromaticae, quae est principalium extenta*** (both). The hypate is the string of ⟦s9⟧; this is the third of the tetrachord, *hypaton chromaticae*, as ⟦s11⟧ and ⟦s13⟧ name its fellows and as f115 has it. And *extenta* is the Latin for the diatonic one, given to ⟦s13⟧ in the next sentence and to the *diatonos* of every tetrachord but the *diezeugmenon* (⟦s29⟧); the chromatic is *chromatica* in ⟦s17⟧, ⟦s22⟧, ⟦s28⟧, ⟦s33⟧. Two names that the text's own account disproves (ruling on 1185D).
+  **⟦s11⟧** *principalium enharmonios*: note *c* *Principalis principalium*, wrong (that is ⟦s9⟧). The *lichanos, paranete* of f115 are left out in the text throughout. **⟦s29⟧** *divisarum diatonos*, where the others have *extenta*: as printed. *divisarum* here is Albinus's *disjunctae* of 1192B: both are "disjoined".
+- **S225 · POSTURES.** *V supinum* (⟦s11⟧, ⟦s12⟧) is drawn upright, as a V; *Λ supinum* (⟦s20⟧) is also drawn as a V. Either the words mean "the V which is a Λ on its back", or the sort was not turned. The English says "V lying on its back". *conversum* is a turning from right to left in Γ, C and Π, and from top to bottom in the Λ of ⟦s22⟧. *Ω quadratum supinum*: "Ω squared, lying on its back". *Γ … dextrum*, *semi Α sinistrum*: "a right Γ", "a left half Α". The s04 pair stands in the reverse order in both printings and in f115.
+- **S226 · f115, 29 NAMES FOR 28 STRINGS.** *Paranete synemmenon diatonos* (Ν above Γ) and *Nete synemmenon extensa* (Γ above Ν) are one string, the *synemmenon diatonos, conjunctarum extenta* of ⟦s23⟧, whose sign is Γ above Ν: the second is right in its sign and the first in its name. The sign of the hypate hypaton is printed twice, once by half. Note *a*, *Figura Henrici Glareani*, says that the list is his and not Boethius's. "Nete synemmenon extended", "last": the Latin words translated in the captions, the Greek names left.
+
+### Negations
+Counted sentence by sentence by script and by eye: every *non, nec, neque, nullus, nulla, nullae, ne* has its one word in English, and "impossible" its *impossibile*; no sentence differs. *Multiple* and *not multiple, superparticular* and *nor superparticular* agree one for one in IV.2. Every numeral agrees with the Latin, in order.
+
+**For stint 10.** IV.4 begins on p. 630 under f115 (Sed jam tempus est). The signs s28–s33 of IV.6 use the words of §0 as changed above. The strings are now *lychanos*. *regularis monochordi*: S211. *regula* "ruler".

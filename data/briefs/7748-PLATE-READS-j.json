@@ -1,0 +1,77 @@
+{
+ "_note": "Stint-scoped plate-read record, D3 stint 9 for 7748, 2026-12-23. MERGE INTO data/plate-reads.json under works.7748, after 7748-PLATE-READS-i.json. Running text collated word by word and number by number with the base.",
+ "7748": {
+  "series": "pl",
+  "volume": 63,
+  "scan": "raw/scans/pl063-w2/patrologiaecurs208unkngoog.pdf; PDF page = (column + 7)/2",
+  "second_witness": "raw/scans/pl063/pl063.pdf: (column + 11)/2",
+  "reads": [
+   {
+    "page": "p625",
+    "from": "1244A",
+    "to": "1244C",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1244",
+    "second_witness_page": "p627",
+    "found": "running text collated with the 208 copy and read through in pl063; TEI = base; III.16; notes a-d; f103; 531451, 590049, 900 in both; pl063: f103 5479, 7156, C for G; prmissis"
+   },
+   {
+    "page": "p626",
+    "from": "1245A",
+    "to": "1246D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1245 / 1246",
+    "second_witness_page": "p628",
+    "found": "running text collated with the 208 copy and read through in pl063; TEI = base; end of III.16, IV.1, first theorem of IV.2; note a; f104, f105; 70153 and f104 7135 in both; last stop of Book III lost in 208; pl063: unitatem, erant, stationis, permixtum, ab binarium"
+   },
+   {
+    "page": "p627",
+    "from": "1247A",
+    "to": "1248D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1247 / 1248",
+    "second_witness_page": "p629",
+    "found": "running text collated with the 208 copy and read through in pl063; TEI = base; theorems 2-5; notes a-e; f106-f109; 6 ad 6 in both; pl063: B lost 1247A, D for C 1247B, E for D 1248B, B for C 1248C"
+   },
+   {
+    "page": "p628",
+    "from": "1249A",
+    "to": "1250D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1249 / 1250",
+    "second_witness_page": "p630",
+    "found": "running text collated with the 208 copy and read through in pl063; TEI = base; theorems 5-9; notes a-c; f110-f113; every sesquioctave worked; pl063: duobus C, f111 6, 3, 2, nan"
+   },
+   {
+    "page": "p629",
+    "from": "1251A",
+    "to": "1252D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1251 / 1252",
+    "second_witness_page": "p631",
+    "found": "running text collated with the 208 copy and read through in pl063; TEI = base; IV.3, letters and signs at 1200 dpi (pl063 600 dpi); notes a-c; f114 (three wrong numbers in both); s01-s27 each beside its words; 1252A Pi of meson enharmonios is an Eta in 208, Pi in pl063 and in the sign: TEI Pi stands; Hypate chromaticae ... extenta in both; pl063: L for Gamma twice, M for Omega, Z lost, auctam, signs s09, s12, s18 wanting, s05, s07, s19, s25 other sorts"
+   },
+   {
+    "page": "p630",
+    "from": "1253",
+    "to": "1254",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1253 / 1254",
+    "second_witness_page": "p632",
+    "found": "running text collated with the 208 copy and read through in pl063; TEI = base; only the list of signs f115 and its note a; 29 names and their signs; IV.4 below it left to stint 10; pl063 lacks the second sign of hypate hypaton and that of parhypate hypaton"
+   }
+  ]
+ }
+}
