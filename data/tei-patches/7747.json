@@ -312,6 +312,90 @@
    "find": "<p>ARGUMENTUM.-- <hi>Boetius observato discrimine, 1º inter",
    "replace": "<p>\n<pb n=\"0579D\"/>ARGUMENTUM.-- <hi>Boetius observato discrimine, 1º inter",
    "why": "P54. Missing column anchor: the work opens in the LEFT column of p295 (corners 579/580), level with band D, under the full-width title; the TEI's first anchor is 0580D, one line later. Orchestrator, read at the plate 2026-12-22."
+  },
+  {
+   "col": "0619A",
+   "find": "</emph> Paullnum consularem",
+   "replace": "</emph> Paulinum consularem",
+   "why": "P55. Folded 2026-12-22; plate evidence in src/english/7747/cruces.md §2."
+  },
+  {
+   "col": "0712B",
+   "find": "sed ad superbiam gloriam",
+   "replace": "sed ad superbam gloriam",
+   "why": "P56. Folded 2026-12-22; plate evidence in src/english/7747/cruces.md §2."
+  },
+  {
+   "col": "0736A",
+   "find": "Minime, Inest",
+   "replace": "Minime. Inest",
+   "why": "P57. Folded 2026-12-22; plate evidence in src/english/7747/cruces.md §2."
+  },
+  {
+   "col": "0746A",
+   "find": "nec commemoratione quidem",
+   "replace": "ne commemoratione quidem",
+   "why": "P58. Folded 2026-12-22; plate evidence in src/english/7747/cruces.md §2."
+  },
+  {
+   "col": "0757A",
+   "find": "mortalibus.\ncaducisque",
+   "replace": "mortalibus\ncaducisque",
+   "why": "P59. Folded 2026-12-22; plate evidence in src/english/7747/cruces.md §2."
+  },
+  {
+   "col": "0764A",
+   "find": "rerum datura possit",
+   "replace": "rerum natura possit",
+   "why": "P60. Folded 2026-12-22; plate evidence in src/english/7747/cruces.md §2."
+  },
+  {
+   "col": "0769A",
+   "find": "substantiam\nNihil video",
+   "replace": "substantiam.\nNihil video",
+   "why": "P61. Folded 2026-12-22; plate evidence in src/english/7747/cruces.md §2."
+  },
+  {
+   "col": "0836A",
+   "find": "in mentis divina speculatione",
+   "replace": "in mentis divinae speculatione",
+   "why": "P63. Folded 2026-12-22; plate evidence in src/english/7747/cruces.md §2."
+  },
+  {
+   "col": "0826A",
+   "find": "moestis lacrymis rependit,",
+   "replace": "moestis lacrymis rependit.",
+   "why": "P64. Folded 2026-12-22; plate evidence in src/english/7747/cruces.md §2."
+  },
+  {
+   "col": "0833A",
+   "find": "iterum revocentur in unum</l>",
+   "replace": "iterum revocentur in unum,</l>",
+   "why": "P65. Folded 2026-12-22; plate evidence in src/english/7747/cruces.md §2."
+  },
+  {
+   "col": "0860A",
+   "find": "esse videantur, Quoniam",
+   "replace": "esse videantur. Quoniam",
+   "why": "P66. Folded 2026-12-22; plate evidence in src/english/7747/cruces.md §2."
+  },
+  {
+   "col": "0864B",
+   "find": "Vict. secundus. Th. primus",
+   "replace": "Vict. secundus, Th. primus",
+   "why": "P67. Folded 2026-12-22; plate evidence in src/english/7747/cruces.md §2."
+  },
+  {
+   "col": "0869A",
+   "find": "<item>331, 11, <hi>aliquem",
+   "replace": "<item>351, 11, <hi>aliquem",
+   "why": "P68. Folded 2026-12-22; plate evidence in src/english/7747/cruces.md §2."
+  },
+  {
+   "col": "0867C",
+   "find": "<hi>delibare.</hi> Omnes. <hi>",
+   "replace": "<hi>delibare.</hi> Omnes, <hi>",
+   "why": "P69. Folded 2026-12-22; plate evidence in src/english/7747/cruces.md §2."
   }
  ]
 }
