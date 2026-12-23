@@ -11,4 +11,11 @@ Price (estimate): 27M expected, 20–38M; Books I 3.9 · II 4.3 · III 5.8 · IV
 - Gale's text at 917–918, 931–933: translate the printed text; alternatives of a sentence or more = `vl-prose` with English `[nt:]`; say so in the About.
 - Before Book I: make `chunk-work.mjs` break at Book heads (chunks 0030, 0152), re-chunk, regenerate CHUNKS/STINTS; every speaker turn its own paragraph if Wilson agrees.
 - The six leaves seen only on the Google copy: no single-letter claims there.
-### ⬜ Wilson: (1) model + go for Book I (≈3.9M); (2) one page per Book; (3) each turn its own paragraph; (4) title, thou, Master/Disciple, four divisions, theophany
+### ✅ Wilson 2026-12-23, "Yes approve all": GO Opus Book I (≈3.9M), ends at a LOCAL build (deploy = own OK). One page per Book, shipped as done; every speaker
+turn its own paragraph; "Master" / "Disciple"; title *Periphyseon: On the Division of Nature*; thou; "theophany"; the four divisions as plain clauses.
+Books II–V: re-price from Book I's measured burn, then their own go.
+
+## Scripts DONE (coordinator, 2026-12-23): the five Books are pieces 90011–90015 (`data/pl-pieces.json`, new `cut: "div"`; verbatim Book slice, `speakers` splits every turn; patches in `data/tei-patches/9001N.json`)
+Book I = **90011** (31 chunks, 330 marks). ⚠ 9177 itself is no longer chunked (`src/latin/9177` removed); setup's CHUNKS/STINTS are superseded for chunk numbers. 90012–90015 chunk when their Book opens.
+Turn counts equal the setup's (Book I 183 / 185, with M. 0494A, 0512B and D. 0494A). Title block in chunk 0000 is a PLACEHOLDER until the sweep reads n256.
+## Book I letter sweep (Sonnet), brief `data/briefs/E9-SWEEP-BRIEF.md`: RUNNING

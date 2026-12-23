@@ -1,0 +1,14 @@
+# E9 letter sweep brief (Sonnet): one Book of *Periphyseon*, Latin only, BEFORE translation
+
+Method = `translate/eriugena-e7-praedestinatione/LETTER-SWEEP.md`, all of it (machine tier with archive AND Google passes; plate tier on every flagged token; recall pass
+against `~/latin-lm/data/wordfreq.pkl` with this text's own words, all of 9177, subtracted; your own spot check). Read it first, then
+`data/briefs/PL122-WITNESSES.md` (Google recipe), `translate/eriugena-e9-periphyseon/{RUN,SETUP}.md` §§ 2–3, `PAGE-MAP.tsv`, `TEXT-CHECK.tsv`.
+- Leaves come from `PAGE-MAP.tsv` ONLY (the old +73 formula fails from col. 473). Columns missing from the archive scan rest on Google: report word-level differences there, never a letter.
+- The body only: stop above the VARIAE LECTIONES rule. The stints recover the notes.
+- Compare against `src/latin/<idno>/` as chunked. Punctuation counts; I/l, u/v, æ/ae and bare Greek accents do not. Speaker marks (MAG./DISC.) do count: a missing, extra or swapped one is a P row even though it is small.
+- `finds` must match exactly once in the Book's slice of `sources/pl/tei/9177.xml` (line breaks and tags included): test every one.
+- A form the PLATE prints that does not construe is B (plate's own), never patched. Copies disagree: D. Cannot tell: ?.
+- One request at a time to archive.org and Google, a pause between, plain browser User-Agent, no personal or project details.
+- Sub-agents for reading strips: at most 3 at once, Sonnet; no other delegation. No commit, push, deploy or paid API; do not run chunk-work; touch nothing in `src/`, `data/`, `scripts/`.
+Deliver in `translate/eriugena-e9-periphyseon/`: `LETTER-SWEEP-<Book>.md` + `.tsv`, `reports/SWEEP-PATCHES-<Book>.json` (list of {col, find, replace, why}). Reply: counts per verdict, the
+sense-changing rows quoted, what the method cannot see, anything odd about the plate.

@@ -222744,6 +222744,216 @@
      "parentIdno": "9284"
     }
    ]
+  },
+  {
+   "workIdno": "90011",
+   "author": "Joannes Scotus Erigena",
+   "attributions": [
+    {
+     "author": "Joannes Scotus Erigena",
+     "authorIdno": "1572",
+     "authorYear": "877",
+     "authorStatus": "piece",
+     "authorStatusVerified": false
+    }
+   ],
+   "words": 30933,
+   "volumes": [
+    122
+   ],
+   "colFirst": "439",
+   "colLast": "524B",
+   "cpl": null,
+   "translation": {
+    "workStatus": null,
+    "englishState": null
+   },
+   "texts": [
+    {
+     "idno": "90011",
+     "title": "De divisione naturae, liber I",
+     "indexName": "De divisione naturae, liber I (piece of text 9177, cols 439-524B)",
+     "words": 30933,
+     "volume": 122,
+     "colFirst": "439",
+     "colLast": "524B",
+     "pbCount": null,
+     "pbMonotonic": null,
+     "ccCode": null,
+     "tei": false,
+     "bytes": null,
+     "sha256": null,
+     "parentIdno": "9177"
+    }
+   ]
+  },
+  {
+   "workIdno": "90012",
+   "author": "Joannes Scotus Erigena",
+   "attributions": [
+    {
+     "author": "Joannes Scotus Erigena",
+     "authorIdno": "1572",
+     "authorYear": "877",
+     "authorStatus": "piece",
+     "authorStatusVerified": false
+    }
+   ],
+   "words": 34139,
+   "volumes": [
+    122
+   ],
+   "colFirst": "523",
+   "colLast": "620A",
+   "cpl": null,
+   "translation": {
+    "workStatus": null,
+    "englishState": null
+   },
+   "texts": [
+    {
+     "idno": "90012",
+     "title": "De divisione naturae, liber II",
+     "indexName": "De divisione naturae, liber II (piece of text 9177, cols 523-620A)",
+     "words": 34139,
+     "volume": 122,
+     "colFirst": "523",
+     "colLast": "620A",
+     "pbCount": null,
+     "pbMonotonic": null,
+     "ccCode": null,
+     "tei": false,
+     "bytes": null,
+     "sha256": null,
+     "parentIdno": "9177"
+    }
+   ]
+  },
+  {
+   "workIdno": "90013",
+   "author": "Joannes Scotus Erigena",
+   "attributions": [
+    {
+     "author": "Joannes Scotus Erigena",
+     "authorIdno": "1572",
+     "authorYear": "877",
+     "authorStatus": "piece",
+     "authorStatusVerified": false
+    }
+   ],
+   "words": 45740,
+   "volumes": [
+    122
+   ],
+   "colFirst": "619",
+   "colLast": "742B",
+   "cpl": null,
+   "translation": {
+    "workStatus": null,
+    "englishState": null
+   },
+   "texts": [
+    {
+     "idno": "90013",
+     "title": "De divisione naturae, liber III",
+     "indexName": "De divisione naturae, liber III (piece of text 9177, cols 619-742B)",
+     "words": 45740,
+     "volume": 122,
+     "colFirst": "619",
+     "colLast": "742B",
+     "pbCount": null,
+     "pbMonotonic": null,
+     "ccCode": null,
+     "tei": false,
+     "bytes": null,
+     "sha256": null,
+     "parentIdno": "9177"
+    }
+   ]
+  },
+  {
+   "workIdno": "90014",
+   "author": "Joannes Scotus Erigena",
+   "attributions": [
+    {
+     "author": "Joannes Scotus Erigena",
+     "authorIdno": "1572",
+     "authorYear": "877",
+     "authorStatus": "piece",
+     "authorStatusVerified": false
+    }
+   ],
+   "words": 43861,
+   "volumes": [
+    122
+   ],
+   "colFirst": "741C",
+   "colLast": "860C",
+   "cpl": null,
+   "translation": {
+    "workStatus": null,
+    "englishState": null
+   },
+   "texts": [
+    {
+     "idno": "90014",
+     "title": "De divisione naturae, liber IV",
+     "indexName": "De divisione naturae, liber IV (piece of text 9177, cols 741C-860C)",
+     "words": 43861,
+     "volume": 122,
+     "colFirst": "741C",
+     "colLast": "860C",
+     "pbCount": null,
+     "pbMonotonic": null,
+     "ccCode": null,
+     "tei": false,
+     "bytes": null,
+     "sha256": null,
+     "parentIdno": "9177"
+    }
+   ]
+  },
+  {
+   "workIdno": "90015",
+   "author": "Joannes Scotus Erigena",
+   "attributions": [
+    {
+     "author": "Joannes Scotus Erigena",
+     "authorIdno": "1572",
+     "authorYear": "877",
+     "authorStatus": "piece",
+     "authorStatusVerified": false
+    }
+   ],
+   "words": 60277,
+   "volumes": [
+    122
+   ],
+   "colFirst": "859",
+   "colLast": "1022D",
+   "cpl": null,
+   "translation": {
+    "workStatus": null,
+    "englishState": null
+   },
+   "texts": [
+    {
+     "idno": "90015",
+     "title": "De divisione naturae, liber V",
+     "indexName": "De divisione naturae, liber V (piece of text 9177, cols 859-1022D)",
+     "words": 60277,
+     "volume": 122,
+     "colFirst": "859",
+     "colLast": "1022D",
+     "pbCount": null,
+     "pbMonotonic": null,
+     "ccCode": null,
+     "tei": false,
+     "bytes": null,
+     "sha256": null,
+     "parentIdno": "9177"
+    }
+   ]
   }
  ]
 }

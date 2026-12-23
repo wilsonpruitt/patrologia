@@ -48,7 +48,11 @@ if (piece) {
   // A PL piece (data/pl-pieces.json, idno >= 90000): a sub-range of a parent TEI shipped as its own work.
   // The piece record carries its own patches (applied to the PARENT, each find exactly once), the slice
   // bounds and the stray-pb drops; the result is a small self-contained TEI that chunks like any work.
-  try { xml = buildPieceXml(piece, fs.readFileSync(path.join(ROOT, 'sources/pl/tei', `${piece.parent}.xml`), 'utf8')); }
+  // A 'div' piece keeps its corrections in data/tei-patches/<idno>.json like any work (applied to the slice).
+  const pp = path.join(ROOT, 'data/tei-patches', `${idno}.json`);
+  const slicePatches = piece.cut === 'div' && fs.existsSync(pp) ? JSON.parse(fs.readFileSync(pp, 'utf8')).patches : [];
+  if (slicePatches.length) console.log(`applying ${slicePatches.length} TEI patch(es) from data/tei-patches/${idno}.json to the slice`);
+  try { xml = buildPieceXml(piece, fs.readFileSync(path.join(ROOT, 'sources/pl/tei', `${piece.parent}.xml`), 'utf8'), slicePatches); }
   catch (e) { console.error(e.message); process.exit(1); }
   console.log(`piece ${idno}: cut ${piece.from}-${piece.to} from parent TEI ${piece.parent}, ${piece.patches?.length ?? 0} patch(es) applied`);
 } else xml = fs.readFileSync(teiPath, 'utf8');

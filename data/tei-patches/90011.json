@@ -1,0 +1,30 @@
+{
+ "idno": "90011",
+ "note": "Book I of 9177 (piece, cut div): applied to the slice. Layout patches by the coordinator 2026-12-23; letter patches from the sweep follow.",
+ "patches": [
+  {
+   "col": "0439",
+   "find": "<head>De divisione naturae</head>",
+   "replace": "<head>JOANNIS SCOTI ΠΕΡΙ ΦΥΣΕΩΣ ΜΕΡΙΣΜΟΥ ID EST DE DIVISIONE NATURAE LIBRI QUINQUE.</head>\n<pb n=\"0439\"/>",
+   "why": "PLACEHOLDER title block; the sweep reads the plate (n256) and corrects the wording. 0439 = the full-width page, as E7."
+  },
+  {
+   "col": "0439",
+   "find": "<note>(lib. IV et V)</note>",
+   "replace": "(lib. IV et V)",
+   "why": "part of the sigla table, not a citation note"
+  },
+  {
+   "col": "0441",
+   "find": "LIBER PRIMUS</head>\n\n<pb n=\"0441\"/>",
+   "replace": "LIBER PRIMUS</head>\n",
+   "why": "second bare 0441 dropped; 0441A follows at once"
+  },
+  {
+   "col": "0494A",
+   "find": "D. Satis plane",
+   "replace": "</p>\n<p>D. Satis plane",
+   "why": "speaker turn given its own paragraph (irregular mark M./D., so on the TEI; layout only)"
+  }
+ ]
+}

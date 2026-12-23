@@ -113,7 +113,7 @@ function pieceRecord(p) {
   return {
     workIdno: id,
     author: p.author,
-    attributions: [{ author: p.author, authorIdno: null, authorYear: null, authorStatus: 'piece', authorStatusVerified: false }],
+    attributions: [{ author: p.author, authorIdno: p.authorIdno ?? null, authorYear: p.authorYear ?? null, authorStatus: 'piece', authorStatusVerified: false }],
     words: p.words,
     volumes: [p.volume],
     colFirst: normCol(p.from),
