@@ -145,7 +145,7 @@ translated, and say in the cruces how.
 | *trames* | path | |
 | *callis* | track | |
 | *auster* | south wind | |
-| *aestus* | surge | |
+| *aestus* | surge; heat | "surge" of the sea; "heat" of sun and wind (707A, 812A; ruled 2026-12-22) |
 | *unda* | wave | |
 | *amnis* | stream | |
 | *rupes* | crag | |

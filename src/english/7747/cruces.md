@@ -90,7 +90,7 @@ count in the text; the column is the first occurrence. **R?** = a ruling is aske
 |---|---|---|---|
 | *vultus; facies; os/ora* | face; countenance; face | 581A; 604A; 582A | *vultus* "face" as the anchor's line 19 |
 | *vertex* | crown | 584A | |
-| *mare; pontus; aequor; fluctus; salum* | sea; main; level water(s); billow; swell | 610A; 595A; 609A | with *unda* wave, *aestus* surge |
+| *mare; pontus; aequor; fluctus; salum* | sea; main; level water(s); billow; swell | 610A; 595A; 609A | with *unda* wave, *aestus* surge (of sun or wind "heat": 707A, 812A) |
 | *flatus; flamen; procella* | blast; gust; storm | 593A; 595A; 609A | |
 | *praeceps; profundum; relinquere* | headlong; the deep; to leave (behind) | 593A | |
 | *solitus; suetus* | wont; accustomed | 594A | |
@@ -939,7 +939,7 @@ Book IV opens on p396 under a full-width rule in the lower half of the page: the
 ### Construal: III pr.11 and m.11
 9. **772A ⟦s9⟧** *Quae igitur … nonne haec*: the relative clause runs up to the colon and *haec* takes it up. **772B ⟦s19⟧ *Ipsum quoque corpus***: left hanging before *humana visitur species*, and kept so. **773A ⟦s26⟧ *quid … consentiam***: said twice, "what … what".
 10. **773B ⟦s28⟧ *aliarum fecundae sunt steriles arenae***: "of others the barren sands are fruitful". **⟦s30⟧ *robur*** "strength" by the glossary, though the hard wood is meant. **⟦s31⟧ *mali patiens*** "enduring of evil"; gloss *Validius resistens*.
-11. **774A ⟦s40⟧ *transigimus***: "dispatch", of digestion. **⟦s43⟧ *sui caritas***: gloss *Amor erga semetipsum*. *animali motione* "the motion of the animal", set against nature's.
+11. **774A ⟦s40⟧ *transigimus***: "dispatch", of digestion. **⟦s43⟧ *sui caritas***: gloss *Amor erga semetipsum*. *animali motione* "the motion of the soul" (changed after the blind read: it answers *ex animae voluntatibus*, ⟦s41⟧), set against nature's.
     **774C ⟦s54⟧ *uno, veluti vertice destituta***: "destitute of one thing, as of a crown". **⟦s55⟧ *mediae veritatis***: "middle truth", literal; the gloss and the NOTAE (read here) make it *manifestae*.
 12. **III m.11.** l.2 *ille* is not carried: "him" stands in l.3. l.5 *molitur* "toils at", as 794A. l.6 *retrusum* "hidden back" (*reconditum*). l.8 *perspicacius* "more clear-sightedly", of a thing seen, as the Latin. l.10 *invehens* "When it brought in" (*quamvis machina oblivionis parens*). l.12 the comma after *doctrina* is the plate's.
     l.14 *alto … corde* "deep in the heart" (*menti profundae*). l.15 no point after *verum* in the plate, and none added: "the true / What each man learns".
@@ -1121,7 +1121,7 @@ vobis est necessitas*, from Basil), and a short centred rule. The VARIAE LECTION
 
 ### Construal: the ladder of knowing (V pr.4 – pr.5)
 6. **One English word per term.** *sensus* "sense" (pl. "the senses"), *imaginatio* "imagination", *ratio* "reason", *intelligentia* "intelligence" (⟦s35⟧–⟦s43⟧; 0027 ⟦s2⟧–⟦s4⟧); *intellectus* does not occur. *ratiocinatio* "reasoning". *comprehendere* "comprehend"; *capere* "take in". *materia* "matter"; *figura* "figure"; *species* "species"; *forma* "form".
-   **The nouns of knowing are five and are never crossed**: *cognitio* "cognition" 0027 ⟦s2⟧ twice, ⟦s6⟧ twice, 0028 ⟦p1⟧, ⟦s18⟧, ⟦s28⟧, ⟦s50⟧; *scientia* "knowledge"; *notitia* "acquaintance" 0027 ⟦s4⟧ twice, 0028 ⟦s43⟧; *notio* "notion" 0026 ⟦s46⟧, ⟦p20⟧, 0027 ⟦s6⟧, 0028 ⟦p1⟧, ⟦s30⟧, ⟦s38⟧, ⟦s54⟧; *praenotio* "prenotion".
+   **The nouns of knowing are five and are never crossed**: *cognitio* "cognition" 0027 ⟦s2⟧ twice, ⟦s6⟧ twice, 0028 ⟦p1⟧, ⟦s18⟧, ⟦s28⟧, ⟦s50⟧; *scientia* "knowledge"; *notitia* "knowing" 0027 ⟦s4⟧ twice, 0028 ⟦s43⟧; *notio* "notion" 0026 ⟦s46⟧, ⟦p20⟧, 0027 ⟦s6⟧, 0028 ⟦p1⟧, ⟦s30⟧, ⟦s38⟧, ⟦s54⟧; *praenotio* "prenotion".
    **The verbs** *cognoscere*, *scire*, *nosse* are all "know". Two of them meet in one sentence at 0026 ⟦s31⟧ (*novit … cognosci … sciuntur*) and 0028 ⟦s1⟧ (*scitur … cognoscitur*); 0028 ⟦s28⟧ has *cognoscit* and *nesciat*. Nothing in the argument turns on the difference: it turns on whose nature the knowing follows.
 7. ***universale*, *universum*, *universitas*.** *rationis universum* (849B) and *id universum esse non posse* (855A) are the universal, not the universe, beside *universale* in the same argument: "universal". *universitas* (849A, 855A twice) is what makes it so, "universality"; *universitatis ambitum* "the circuit of universality" could be the universe's, and the English follows 855A.
    **855A 0027 ⟦s6⟧ *in universitatis ratione***: "in the character of universality", the *ratio* of 749A, here in Boethius's own text.
@@ -1240,3 +1240,15 @@ The list was made for a text that is not quite the one printed above it: page an
 
 Words are the chunker's (numerals and signs counted). A section's opening lines can stand on the page before its first anchor: open the page the section begins on.
 - **Orchestrator rulings 2026-12-22, stint 9:** *notitia* "knowing" at 854B, 855A, 862A ("divine acquaintance" misled). 858A: the plate's comma after *est* is not carried ("Eternity therefore is the possession, …"): a point of the printer's, no turn of the construction. *mens* / *animus* both "mind" at 854A, 857A: CONFIRMED.
+
+## After the blind read (orchestrator, 2026-12-22)
+Two blind readers (`data/briefs/7747-BLIND-READ-A.md`, `-B.md`). No negation dropped, added or moved in the work; no ruled term crossed; no padding.
+**Fixed (ours):** 626A *nos … perditum ire voluisse* (the enemies go about to destroy; *nos* is the object) · 678D *vir totus … factus* "wholly made" · 690A *vox … tota* "a
+voice, whole, fills" · 590A *paulisper* "for a little" · 771A *maneant modo* "provided only that" · 774A *animali motione* "of the soul" · 811A *Cum … explicet* "Though" (the late
+setting against the swift rising) · 707A, 812A *aestus* "heat" · 795A ⟦s53⟧ and 782A ⟦s33⟧ commas.
+**New `[cj:]`:** 680A 0006 ⟦p3⟧⟦s14⟧ *utrumque res se habeant*: 208 and the witness print *utrumque*, which has no construction with *res se habeant*; *utcumque* is meant, and the English had
+rendered it unmarked.
+**P70** 628A *ab studium* → *ob studium* (all three copies; the English was right).
+**Noted:** 628A ⟦s68⟧ *si quidem* "indeed". VARIAE LECTIONES: closing stops supplied where an entry ends its line without one (0029 ⟦p19⟧, ⟦p30⟧; 0030 ⟦p126⟧,
+⟦p127⟧ 352,5) and the two points set right at 265,3 and 299,5 are the layout of a list, logged here and not marked: the marker rule is about WORDS.
+**Not changed:** 781–786 *notitiam* "acquaintance" (ruled); 795A ⟦s58⟧ (ruled).

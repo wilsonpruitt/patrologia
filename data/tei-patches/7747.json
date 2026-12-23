@@ -396,6 +396,12 @@
    "find": "<hi>delibare.</hi> Omnes. <hi>",
    "replace": "<hi>delibare.</hi> Omnes, <hi>",
    "why": "P69. Folded 2026-12-22; plate evidence in src/english/7747/cruces.md §2."
+  },
+  {
+   "col": "0628A",
+   "find": "indefensi, ab studium",
+   "replace": "indefensi, ob studium",
+   "why": "P70. All three copies print 'ob studium' (208 p317, 204, witness), read by blind reader A 2026-12-22. A digitization fault."
   }
  ]
 }
