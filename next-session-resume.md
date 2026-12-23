@@ -1,4 +1,4 @@
-## ▶ 2026-12-22 — D1 7747 *De consolatione* BUILT LOCALLY, preflight 13/13, awaiting Wilson (DRAFT About → ours on work 2754 → deploy → push). Record `translate/boethius-d1/RUN.md`
+## ▶ 2026-12-23 — D1 7747 *De consolatione* LIVE (dpl_3ZFMTeya5TyNFjV3eeLNq9iUPFW5), ours, pushed (≈4.3M). Next: D2 *De arithmetica* (7746), then D3 *De musica* (7748); each needs a brief, the A8 figure/table machinery and "which model, and go" (raise the 3.5M / 4M estimates: D1 overran by about a quarter). Record `translate/boethius-d1/RUN.md`
 
 ## ▶ 2026-12-22 — C14 7770 *In De int.* ed. maior LIVE (dpl_DkJYtj5a8Y9fCTPzSrVTHk5Ee6mL), englishState ours, pushed. C14 CLOSED
 - 95 chunks, 29 Opus stints, 5 blind readers + fixer, ≈9.7M. Record: `translate/boethius-c14/RUN.md`. Tier rulings (*placitum* "pleasure", *animus* "mind", About wording) in `data/briefs/BOETHIUS-TIER-C-BRIEF.md`.

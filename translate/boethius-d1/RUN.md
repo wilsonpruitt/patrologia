@@ -49,4 +49,4 @@ Wilson 2026-12-22: "Opus go" (≈3.5M; text tier only). Brief `data/briefs/BOETH
 - Layout: English metre notes stand after the whole head; `build-work-page.mjs` keeps a stamped bare column mark inside a list (also affects 9174 when next rebuilt: check it then); `index-work.mjs` strips apparatus from heads.
 - Built locally: /pl/63/de-consolatione-philosophiae/, DRAFT About, RECENT line; **preflight 13/13**; page seen at I m.1, I m.7, 863A.
 - Burn: ≈**4.3M** (stints 3.73 + blind read 0.58), against 3.5M estimated.
-- ⬜ Wilson: read the DRAFT About → strip DRAFT → englishState ours on work 2754 (texts.length 1) → ONE deploy → push.
+- ✅ Wilson approved the About, ours, deploy and push. **LIVE 2026-12-23** (dpl_3ZFMTeya5TyNFjV3eeLNq9iUPFW5), englishState ours on work 2754; live page byte-identical to the build. D1 CLOSED.
