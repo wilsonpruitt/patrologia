@@ -278,6 +278,27 @@ first occurrence. Never a modern word the Latin does not say (prime, square root
 | *individuus; inconjunctus; divisibilis* | indivisible; unjoined; divisible | 1139C | |
 | *adunatio; consensio* | uniting; consent | 1139D | |
 
+### Added by stint 9 (0023–0025)
+| Latin | English | first | note |
+|---|---|---|---|
+| *discrepo* | be at variance (with, of a number); disagree (in) | 1140B; 1143D | kept from *differo* "differ". *discrepantia* "discrepancy" (1147D); *indiscrepanter* "without disagreement" (1145A). Stint 8 has "differ" at 1136A |
+| *consensus; convenientia; communico* | consent; agreement; have communion with | 1139D, 1140C, 1143D | *consensio* is "consent" too (1139D) |
+| *alias … alias; nunc … nunc* | at one time … at another time; now … now | 1143D, 1144A | |
+| *disto; distantia* | be distant; distance | 1143D | kept from *differo, differentia* |
+| *intercedo; intersum* | come between; be between | 1144C, 1148A | |
+| *dimidium* | half | 1144C | the same English as *medietas* (of one number), which stands in the next sentence before it |
+| *cognatus; socius; consortium* | akin to; fellow; fellowship | 1144D, 1145B, 1143C | *comes* alone is "companion" |
+| *consero* | link together | 1144D | *contexo* "weave together" |
+| *assumptio; collectio; redactio* | taking up; collecting; bringing back | 1145D, 1146A | of proportions into a proportionality |
+| *continentia; proportionale* | a containing; a proportional | 1145D, 1146A | |
+| *continue, continuatim* | continuously | 1146A, 1147C | |
+| *refero ad* | relate to | 1146B | as *relatus ad aliquid* |
+| *praedicamentum* | category | 1146D | |
+| *posteri; antiquiores; antiqui* | those who came after; the more ancient; the ancients | 1146C–D | |
+| *compono* (of extremities) | compose | 1148D | their sum. The Latin says neither "add" nor "sum up" |
+| *quod continetur sub* | that which is contained under | 1149C | the product, as 1105C (S99) |
+| *discontinua* | discontinuous | f94 | the figure's word; the text says *disjuncta* "disjoined" |
+
 ## §1. CONVENTIONS
 
 1. **Base.** Our TEI follows the **second printing** (`pl063-w2`: the 208 and 204 copies are one printing). Evidence: it repeats that printing's lost
@@ -361,6 +382,9 @@ sets the words after a figure flush, without an indent. Two of them fall inside 
 - P44. 1135A, 0020 head XXVII: TEI "vocabulo numeri parte, altera longioris" → "vocabulo numeri parte altera longioris". No comma in either printing, p. 571. The head stands in the chunk's frontmatter too.
 - P45. 1137B, 0021 head XXX: TEI "sphaericis numeris" → "sphaericis numeris." Full stop in pl063 p. 572, clear; in the base (208 p. 572) a small point stands a little off the word. Frontmatter too.
 - P46. 1139A, 0022 ⟦p2⟧⟦s2⟧: TEI "et quae unitate formatur, comprehensibilis" → "et quae unitate formantur, comprehensibilis". pl063 p. 573 *formantur*, clear; the base (208 p. 573, 600 dpi) *formant r*, the *nt* whole and the u broken. *dicuntur* needs the plural. The English has "are formed".
+- P47. 1142B, 0023 ⟦p15⟧⟦s6⟧: TEI "Et in sequenti quoquo eadem ratio est" → "Et in sequenti quoque eadem ratio est". pl063 p. 574 *quoque*, clear; in the base (208 p. 574, 204 p. 580) the last letter is a broken *e*, clipped at the line end. The English has "also".
+- P48. 1143C, 0023 ⟦p19⟧⟦s2⟧: TEI "ejusdem atque. immutabilis substantiae" → "ejusdem atque immutabilis substantiae". A point stands after *que*, a little above the line, in both copies of the second printing (208 p. 575, 204 p. 581); pl063 p. 575 has none. A stop there cuts *atque* from its adjective (E11). The English has none.
+- P49. 1146D, 0024 ⟦p15⟧⟦s4⟧: TEI "quod erat Pythagorae complacitus" → "quod erat Pythagorae complacitum". The base has *complacitus*, clear (208 p. 576, 204 p. 582), which agrees with nothing; pl063 p. 576 *complacitum*, with *quod* (E11). The English has "which had been pleasing".
 
 **Leads for the stints** (seen in passing; the plates were NOT collated for text beyond p. 543, so these are not findings of a collation):
 - 1087B *supradictos extremitates* (both). 1119A *sine ulla rati ordinis permutatione* (both). 1123A *primi anguli* (for *trianguli*?). 1129B *ratarum … figurarum* (both).
@@ -1109,3 +1133,94 @@ Greek words, not from a witness. No marker: a foreign name is carried, not trans
 Counted sentence by sentence by script, Latin against English, in all three chunks. The only difference is lexical: *supervacuum* "needless" (0020 ⟦p6⟧⟦s8⟧). *nec ullo modo* is "and in no manner". None dropped, none added. Numerals compared by script: identical. Closing stops: identical but for the four of S185, S194 (two) and S209.
 
 **For stint 9.** Chunk 0023 opens at 1139D, CAPUT XXXIII, on p. 573 of both printings; from there on the page is owed. *ejusdem / alterius naturae* go on through it: S186 and the glossary rows of stint 8.
+
+## Stint 9 (chunks 0023–0025, II.33–II.43, 1139D–1150A)
+
+Pages 573 (from CAPUT XXXIII) to 578 (to the end of CAPUT XLIII) collated on the 208 copy, word by word and number by number, and read through in pl063, every numeral in both. **One marker: `[cj:]` at 1147C** (S228), a reversal of sense by effect. No number in the running text is wrong
+or differs between the printings; in the diagrams one does (f85). The TEI needs three patches (P47–P49). Chunk 0023 opens where 0022 ends (*dissentientium consensio.* | CAPUT XXXIII): nothing lost.
+
+**Printing variants (pl063 only; the base stands).** **1141C a line lost**, *secundum tetragonum ponas, qui in ordine quidem* (§1.1) · 1141C *numerum. qui sunt* · 1143A head XXXV *fiunt* for *fiant* · 1143D *eodem proportione* · 1144C *quae unitatis cui* for *unitati* (S219) · 1146A *duplus qui sequuntur* ·
+1146D *feruntur, vocantur* · 1147D *Si continua medietas* for *Sit* · some stops and commas. pl063 is right against the base at P47, P48, P49 and in f85.
+
+### The working
+**II.33, squares against those longer on one side** (f78: 1, 4, 9, 16, 25, 36, 49 over 2, 6, 12, 20, 30, 42, 56).
+| compared | pairs | proportion | difference | where |
+|---|---|---|---|---|
+| first to first, second to second … | 2 to 1, 6 to 4, 12 to 9, 20 to 16, 30 to 25 | double, sesquialter, sesquitertian, sesquiquartan, sesquiquintan | 1, 2, 3, 4 (5) | f79 |
+| second square to first longer … | 4 to 2, 9 to 6, 16 to 12, 25 to 20 | double, sesquialter, sesquitertian, sesquiquartan | 2, 3, 4, 5 | f80 |
+| squares among themselves | 1, 4, 9 … 49 | | 3, 5, 7, 9, 11, 13: odd | f81 |
+| those longer on one side among themselves | 2, 6, 12 … 56 | | 4, 6, 8, 10, 12, 14: even | f82 |
+| one longer between two squares | 1, 2, 4 · 4, 6, 9 · 9, 12, 16 · 16, 20, 25 | the same to both | | f83 |
+
+**The tetragons made of three terms** (outer two joined, and twice the middle). *par* and *impar* never cross:
+| terms | outer | twice the middle | tetragon | from |
+|---|---|---|---|---|
+| 1, 2, 4 | 5 | 4 | 9 | 3, odd |
+| 4, 6, 9 | 13 | 12 | 25 | 5, odd |
+| 9, 12, 16 | 25 | 24 | 49 | 7, odd |
+| 2, 4, 6 | 8 | 8 | 16 | 4, even |
+| 6, 9, 12 | 18 | 18 | 36 | 6, even |
+| 12, 16, 20 | 32 | 32 | 64 | 8, even |
+
+Squares outside: from the odd. Those longer on one side outside: from the even. As 1142A–C says, each time.
+**II.34.** 1 + 2 = 3, 2 + 4 = 6, 4 + 6 = 10; f86 to 36 + 42 = 78. **II.35.** 4 + 2 = 6, 4 − 2 = 2.
+**II.37, the row 1, 2, 4, 6, 9, 12, 16, 20, 25, 30, 36.** Same proportion, other differences: 1, 2, 4 (1, 2); 4, 6, 9 (2, 3). Same difference, other proportions: 2, 4, 6 (2 and 2; double, sesquialter). So on by turns in f88: 1 · 2, 2 · 3, 3 · 4, 4 · 5, 5 · 6. The parts: 1 is the whole of 1, half of 2; 2 the
+whole of 2, half of 4, a third of 6; 3 half of 6, a third of 9, a fourth of 12.
+**II.38.** Odd places: 1 and 1; 4 and 9 (from 2, 3); 16 and 81 (from 4, 9); 256 and 6561 (from 16, 81). The seventh, 64 and 729 (from 8, 27), is passed by in the text. In the even places of f89 no square stands. **II.39.** 1; 3 + 5 = 8; 7 + 9 + 11 = 27; 13 + 15 + 17 + 19 = 64; the next five, 21 to 29, 125 (not worked in the text).
+**II.40.** 2 to 1 as 4 to 2; 3 − 2 = 2 − 1. Disjoined: 2 to 1 as 8 to 4; 1 to 2 as 4 to 8; 4 to 1 as 8 to 2. By quantity, 1, 2, 3, 4: 2 − 1 = 4 − 3; 3 − 1 = 4 − 2. **II.41.** 3 + 3 + 4 = 10 means; 5 + 5 = 10 habitudes.
+**II.43.** One omitted, difference 2; two, 3; three, 4; four, 5. 1 + 3 = 4 = 2 × 2; 1 + 4 = 2 + 3 = 5. 3 × 7 = 21, 5 × 5 = 25, 25 − 21 = 4 = 2 × 2; f95 also 1 × 5 = 5, 3 × 3 = 9, 9 − 5 = 4. 2 to 1 double, 3 to 2 sesquialter: the greater proportion in the lesser terms.
+
+### Figures
+f78–f95: each stands at its words; every table and trace was opened beside both plates and every number agrees but one:
+- **f85**: under the third arc the base has *23*, pl063 *32*; 2 × 16 = 32, and the row above it has 32 in both. Traced from pl063: right.
+- **f79, f80**: *different.* is short for *differentiae*. *proportionum* stands at the ends of the lowest row: "of the proportions". *Tetragonum* is singular in both.
+- **f83**: the base prints *sesqtertius, sesqquartus* with a stroke of abbreviation, pl063 in full.
+- **f84, f85**: the captions run row by row: sums of the outer two, twice the middle, the nine terms, the tetragons.
+- **f92, f93**: the 2s are drawn by hand like z, the 5s like a long s: they are 2 and 5. **f93, the second lower arc runs from 4 to the 7, not to the 6**, in both printings; the omitted between 5 and 7 is 6. The two lower arcs carry no number. The drawing is loose, no number is wrong: nothing marked.
+- **f94** *Continua, Discontinua*: "Continuous, Discontinuous". The text's word is *disjuncta*. **f95** gives two sets where the text works only the second.
+- **One label changed:** `f86.en.html`, *alternati*, "by turns" → "set alternately": §0 has "alternately" for *alternatim*, and "by turns" is *vicissim*.
+
+### Chunk 0023
+- **S211 · ⟦p1⟧⟦s1⟧** *sed hi ipsi qui illis coacervatis in unumque redactis, et quadrati et parte altera longiores prodeunt*: *illis* the even and the odd, *hi ipsi* the numbers made of them. "both as squares and as longer on one side".
+- **S212 · ⟦p3⟧⟦s5⟧ A STOP INSIDE THE THOUGHT.** *reperies. Ita ut …*: the clause depends on *reperies*. "In such a way that" opens a sentence, as the plate has it, and reads. **⟦s7⟧** *crescit* has no subject: "it".
+- **S213 · ⟦p4⟧, ⟦p6⟧** *Altera parte longiores* in the figures, *parte altera longiores* in the text: one phrase, one English.
+- **S214 · ⟦p10⟧⟦s4⟧** *super particulares* in two words, both printings: "superparticular", no marker (the division hides nothing). The lead in §2 is closed.
+- **S215 · ⟦p12⟧⟦s3⟧, ⟦s5⟧–⟦s7⟧** *bis ducatur*, *bis multiplicetur*: twice the number, not the number by itself. *actu et opere primus*: 4 is the second tetragon in order; unity, the first, is one in power only. **⟦s6⟧** *inter 6 et binarium …, qui sunt primus et secundus*: the order is crossed (2 is the first, 6 the second), both printings;
+  loose, not wrong. **⟦s7⟧** *si bis ducantur medii, quatuor*: the comma parts *medii* from its number; read together, "the middle four".
+- **S216 · ⟦p15⟧⟦s1⟧ POLARITY.** *non oportet minore admiratione suscipere*: one *non*. **⟦s14⟧** *Nec minus … cadet*: "Nor less". **⟦s10⟧, ⟦s7⟧, ⟦s14⟧**: in the English the tetragon named stands before the numbers it is made of; nothing else moves.
+- **S217 · head XXXIV *ex quadratis ex parte altera longioribus*.** *et* is missing in both printings (⟦s1⟧ *ex his duobus*). It construes as two members side by side, and is left so. Crux only.
+- **S218 · ⟦p16⟧⟦s4⟧ *ex binario vel quaternario*. R?** Both printings. The triangle is made from both, 2 + 4 = 6, so *et* is wanted, as in ⟦s3⟧ and ⟦s5⟧. *vel* is a word and the number is right: "or", crux only. *id est ex secundo tetragono* explains the four. If a marker is wanted: "or [cj: *vel*; read *et*, "and"]". The lead in §2 is closed.
+- **⟦p18⟧⟦s2⟧** *at uterque figuram continet*: *at* in both printings; *et* would be easier. "each", the 6 and the 2. *quae, scilicet magna, est*: the commas are the plate's. *potentia* "potency" (⟦s3⟧).
+
+### Chunk 0024
+- **S219 · ⟦p5⟧⟦s2⟧ PRINTINGS DIFFER.** *quae unitati cui aequalis est totum est* (base), *unitatis* (pl063). Unity is a whole *to* unity: the base's dative construes, beside *binarii* genitive.
+- **S220 · ⟦p1⟧⟦s1⟧–⟦s2⟧ A STOP INSIDE THE SENTENCE.** *ut alias … discrepent autem differentiis. Alias vero … distent*: the second half still hangs on *ut*. One sentence in the English, with a comma. *idem* is *iidem*.
+- **S221 · ⟦p3⟧⟦s3⟧, ⟦s6⟧, ⟦s9⟧, ⟦s11⟧ POLARITY.** *eadem proportione, differentiis non iisdem*; *in proportionibus discrepant, in differentiis pares*; each worked on the row above. *pares* "on a par", never "even". *Hic* "here", the place in the row. **⟦s4⟧** *a quaternario solo binario relinquuntur*: two ablatives, by whom and by how much.
+- **S222 · ⟦s12⟧–⟦s13⟧** *geminatis summulis*: each number of the natural row comes twice among the differences, but the first. *geminamus ad primas secundasque proportiones*: each sum is used in two proportions, once as leader, once as companion.
+- **S223 · ⟦p6⟧⟦s1⟧, ⟦p8⟧⟦s1⟧ POLARITY.** *nunquam nisi secundum imparem locum*: "never except". It holds for the doubles and triples he sets out. *singulos quos invenis*: the single numbers at the head, 1 and 1. **⟦s2⟧** *hic … illum*: 4 from two, 9 from three; *qui* the two tetragons.
+- **S224 · ⟦p10⟧⟦s1⟧ POLARITY.** *non aliorum quam imparium … nunquam vero parium*: two for two, "no others than", "never". *sublati* "raised up".
+- **S225 · ⟦p14⟧⟦s2⟧–⟦s7⟧ THE DEFINITIONS.** *differentia* a quantity **between** numbers; *proportio* a habitude of **two** terms; *proportionalitas* a gathering of two or more *proportions*, so of three terms at least. *proportionale* (⟦s7⟧) is neuter and stands once. *quas … quae prodesse possint*: *quaedam* is object of *disputantes* and of *terminare*. *terminare* "bound", as §0.
+  *constitutae* agrees with *proportiones* understood. *veterum lectionum*: "of the readings of the ancients" or "of old readings".
+- **S226 · ⟦s21⟧ *si octo ad quatuor*. R?** Both printings, clear at 600 dpi. *sic* wanted, as in the other two members (*sic quatuor ad octo; sic octo ad binarium*). *si* is a word: "if eight to four", crux only. **RULED (orchestrator, 2026-12-23): `[cj:]` FIRED**, "if [cj: *si*; read *sic*, "so"]": *quemadmodum* is left with no *sic* and the sentence does not construe. **⟦s20⟧** *habitudinem disjunctam*: habitude, where ⟦s15⟧ has *proportionalitas continua*. **⟦s23⟧** no main verb.
+- **S227 · ⟦p15⟧** *Confessae … notae, quaeque … pervenerunt*: "those which came through" are the same three. **⟦s5⟧** *majoribus proportionibus, quos vocavimus duces*: gender by *numeros* (1102A); the comma falls late. **⟦s6⟧** *atque Archytae prius 10, praedicamentorum*: the base has a comma after 10, pl063 none; it parts the number from its noun and is not
+  rendered. *Aristotelica … descriptione*, *Archytae*: two owners of one *descriptio*. "before it" is *prius*. The names *Pythagoras, Plato, Aristoteles, Archytas* (and *Nicomachus*, 1149B) are clear in both. **⟦s7⟧** *secundum eam disputationem*: Boethius names no work, and none is supplied. **⟦s8⟧** *10 membrorum particulae*: fingers, no doubt; "small parts of the members".
+
+### Chunk 0025
+- **S228 · ⟦p1⟧⟦s9⟧ `[cj:]` *et quod illata, has simul inferret, sublata vero perimeret*.** Both printings, clear. As printed, arithmetic, once brought in, brings geometry and music in with it. He says he is repeating "the higher book", and that says the reverse: *ea semper posteriora sunt quae secum aliud quodlibet inferunt, ea priora quae, cum dicta sunt, nihil secum de posterioribus trahunt* (1082B), and *Cum
+  numeros dixero, nondum ullam formam geometricam nominavi* (1082C). By that rule the printed words would make arithmetic **later**, in the very clause that proves it more ancient. *vero* also wants a contrast: brought in, it does not bring them; taken away, it destroys them; and 1119C has the same pair (S138). So *non* is lost. Polarity by effect, both printings: `[cj:]`.
+  Where the *non* stood (*has non simul*, *has simul non*) cannot be told, and the sense does not turn on it. The conjecture is from the text's own argument; no edition was consulted. **R?** *vim … antiquiorem*, then *illata*: feminine, the *vis* or the *arithmetica*.
+- **S229 · ⟦s3⟧** *a seipsis termini differunt*: "from themselves", from one another. **⟦s7⟧** *opponit*: "sets over against us"; not "opposes". **⟦s10⟧** *progreditur, si … inchoandum sit*: moods mixed, as printed.
+- **S230 · ⟦p2⟧⟦s6⟧** *hic alius dux et alius comes, illic vero utrique sint alii*: in the disjoined mean no term serves twice. **⟦s7⟧** *tantum solis*: both kept.
+- **S231 · ⟦s13⟧** *si aequales terminos intermittas*: equal in count, not in size. *uno plus quam intermiseris*: one, 2; two, 3; three, 4. *intermitto* "omit" (so *Intermissi* "Omitted" in f92, f93), *praetereo* "pass by", *relinquo* "leave", *praetermitto* "let go by": four words in five sentences, as stint 3 fixed them.
+- **S232 · ⟦p4⟧⟦s1⟧** *Videsne …* ends with a stop in both printings; kept (S112). *Nec non* "And also" (S137): two negatives, none in the English.
+- **S233 · ⟦p6⟧⟦s4⟧ POLARITY.** *ut non eisdem differentiis eadem qualitas proportionis eveniat*: *non* belongs to *eisdem*: other differences, the same proportion, which is the geometric. "so that the same quality does not come about" would unmake the definition.
+- **S234 · ⟦p6⟧⟦s5⟧–⟦s10⟧ BOTH SENSES OF *MEDIETAS*.** ⟦s5⟧ *non loco tantum, verum etiam fit quantitate medietas*: it is the **mean** by place and becomes the **half** by quantity; one word for both, "the mean … also in quantity". ⟦s7⟧ *quaternarii medietas* "half". ⟦s8⟧, ⟦s10⟧ "mean, means": in the disjoined, two.
+- **S235 · ⟦p8⟧⟦s3⟧ THE CLAIM IS TOO WIDE.** *in omni dispositione, vel continua, vel disjuncta*: the rule (outer two contained, less than the middle by itself, by the two differences contained) holds for three terms, the only case he works. In four, 1, 2, 3, 4: 1 × 4 = 4, 2 × 3 = 6, short by 2, while the differences give 1. Both printings; no number is stated: rendered as printed, crux only. POLARITY: *nisi Nicomachus
+  nunquam*: "except … never". *in sese*: into each other.
+- **S236 · ⟦p10⟧⟦s1⟧** *Quartum proprium*: the fourth, after ⟦p6⟧⟦s5⟧, ⟦p8⟧⟦s1⟧ and ⟦s3⟧. **⟦s4⟧–⟦s5⟧** the harmonic the other way about, the geometric between: polarity checked on 3, 4, 6 (4 to 3 sesquitertian, 6 to 4 sesquialter). *aequas numerorum qualitates*: literal. ⟦s6⟧ *medietatis* "mean".
+
+### Negations
+Counted sentence by sentence by script, Latin against English, in all three chunks. The differences are lexical: *inoffensam* "without stumbling" (0023 ⟦p3⟧⟦s5⟧), *indiscrepanter* "without disagreement" (0024 ⟦p8⟧⟦s5⟧), *Nec non* "And also" (S232). None dropped; none added outside the marker of S228. Numerals: identical, but for the order in
+three sentences (S216). Closing stops: identical but the one of S220.
+
+**For stint 10.** Chunk 0026 opens at 1150A, CAPUT XLIV, on p. 578 of both printings; from there on the page is owed, with f96 (the base has *1* for the first 2) and f97.

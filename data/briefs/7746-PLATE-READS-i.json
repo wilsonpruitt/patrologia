@@ -1,0 +1,77 @@
+{
+ "_note": "Stint-scoped plate-read record, D2 stint 9 for 7746 (chunks 0023-0025, 1139D-1150A), 2026-12-23. MERGE INTO data/plate-reads.json under works.7746. 'page' and 'scan' are the BASE (208 copy of the second printing), as in file b; the witness is pl063.pdf, same page numbers here.",
+ "7746": {
+  "series": "pl",
+  "volume": 63,
+  "scan": "raw/scans/pl063-w2/patrologiaecurs208unkngoog.pdf; PDF page = (column + 7)/2",
+  "second_witness": "raw/scans/pl063/pl063.pdf; PDF page = (column + 7)/2 on these pages, corners read",
+  "reads": [
+   {
+    "page": "p573",
+    "from": "1139D",
+    "to": "1140D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1139 / 1140",
+    "second_witness_page": "p573",
+    "found": "Collated word by word and number by number on the base; every numeral read in the witness too. From CAPUT XXXIII to the foot; the page above is stint 8's (file h). No numeral differs. f78-f81 right in both."
+   },
+   {
+    "page": "p574",
+    "from": "1141A",
+    "to": "1142D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1141 / 1142",
+    "second_witness_page": "p574",
+    "found": "Collated word by word and number by number on the base; every numeral read in the witness too. No numeral of the prose differs. f82-f84 right in both; f85 third arc 23 in the base, 32 in the witness (32 right). 1142B quoque: P47 (204 copy p580 also seen). Head XXXIV without et, 1142D vel, 1141B super particulares in both. Witness: a line lost at 1141C; numerum. qui."
+   },
+   {
+    "page": "p575",
+    "from": "1143A",
+    "to": "1144D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1143 / 1144",
+    "second_witness_page": "p575",
+    "found": "Collated word by word and number by number on the base; every numeral read in the witness too. No numeral differs. f86-f88 right in both. 1143C point after atque in the base only: P48 (204 copy p581 also seen). Witness 1143A fiunt, 1143D eodem proportione, 1144C unitatis cui."
+   },
+   {
+    "page": "p576",
+    "from": "1145A",
+    "to": "1146D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1145 / 1146",
+    "second_witness_page": "p576",
+    "found": "Collated word by word and number by number on the base; every numeral read in the witness too. No numeral differs. f89-f91 right in both. 1146D complacitus in the base, complacitum in the witness: P49 (204 copy p582 also seen). 1146B si octo in both, 600 dpi. Witness 1146A duplus, 1146D feruntur, vocantur; 10 without a comma."
+   },
+   {
+    "page": "p577",
+    "from": "1147A",
+    "to": "1148D",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1147 / 1148",
+    "second_witness_page": "p577",
+    "found": "Collated word by word and number by number on the base; every numeral read in the witness too. No numeral differs. f92, f93 the same in both; second lower arc of f93 ends at the 7. 1147C illata, has simul inferret in both: cj. Witness 1147D Si continua."
+   },
+   {
+    "page": "p578",
+    "from": "1149A",
+    "to": "1150A",
+    "depth": "full",
+    "date": "2026-12-23",
+    "corners_checked": true,
+    "corners_read": "1149 / 1150",
+    "second_witness_page": "p578",
+    "found": "Collated word by word and number by number on the base; every numeral read in the witness too. To the end of CAPUT XLIII; the rest is owed by stint 10. No numeral differs. f94, f95 right in both."
+   }
+  ]
+ }
+}

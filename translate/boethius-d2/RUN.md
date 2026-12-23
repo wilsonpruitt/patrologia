@@ -16,6 +16,7 @@ Wilson 2026-12-23: "Yes and opus go" (≈4M; *18 [read 81]* for misprinted numbe
 | 6 | 0015–0016 (1113B–1121B, II.1–4) | 2,431 | none | 5 pages on 208 + witness, no numeral differs in the prose; f34–f47 right; the text disproves all four marked misprints of f38/f40; Greek 1115A = TEI in both, read at 600 dpi; P41 *sesquiquartus* 1118C, P42 *sescupli* 1118D pending (⚠ f47's `anchor_words` in the tsv change with P42); 1114B, 1113C crux only; 13 glossary rows; ≈253K |
 | 7 | 0017–0019 (1121B–1132C, II.5–24) | 3,167 | cj 1124C *quinarium*→*ternarium* (both printings; 1+5 is no square, 1+3 stated) | 6 pages on 208 + witness; five generation series worked two terms on; f48–f70 placed and right; dots miscounted by the engraver in f51, f56, f62, f63 (crux only: the numbers are right); 1128D 16 (witness 19), f69 81 (base 83); P43 comma 1130D pending; 15 glossary rows; ≈291K |
 | 8 | 0020–0022 (1132D–1139D, II.25–32) | 2,677 | cj 1139B *hic*→*illic* (orchestrator: as printed the infinite falls to the odd, polarity by effect; both printings) | 5 pages on 208 + witness, no numeral differs; powers of 5 and 6 worked; f71–f77 right; P44 comma 1135A head, P45 stop 1137B head, P46 *formantur* 1139A pending; solids table in the cruces; stops mended 1134D, 1136D ×2, 1139C; 17 glossary rows; ≈352K |
+| 9 | 0023–0025 (1139D–1150A, II.33–43) | 3,200 | cj 1147C *has simul inferret*→*has non simul inferret* (POLARITY, by Boethius's own rule at 1082B–C; both printings); cj 1146B *si*→*sic* (orchestrator: does not construe) | 6 pages on 208 + witness, no prose numeral differs; f78–f95 right, f93's second arc ends at 7 (crux); f86.en label "set alternately"; P47 *quoque* 1142B, P48 point 1143C, P49 *complacitum* 1146D pending; 1142D *vel* crux only; 15 glossary rows; ≈283K |
 
 Stint table: 2 = 0001–0003 · 3 = 0004–0007 · 4 = 0008–0010 · 5 = 0011–0014 · 6 = 0015–0016 · 7 = 0017–0019 · 8 = 0020–0022 · 9 = 0023–0025 · 10 = 0026–0028 · 11 = 0029–0031.
 
@@ -39,3 +40,4 @@ Stint table: 2 = 0001–0003 · 3 = 0004–0007 · 4 = 0008–0010 · 5 = 0011�
 - 2026-12-23 AT THE FIX STAGE: 1118A stop inside the clause (*qui ad 18. Subduplus est*, both printings): the English must read as one sentence, crux keeps the plate's stop; same for any other sentence cut by a printed stop.
 - 2026-12-23 1139C *totius modi substantiae* (*mundi* wanted): a real word that construes, crux only, as *latus* 1084A.
 - 2026-12-23 1135B "[that is, on the *other*]": ACCEPTED, once only.
+- 2026-12-23 1142D *vel* for *et*: crux only (construes, the number is right). 1147C `[cj:]` STANDS.
