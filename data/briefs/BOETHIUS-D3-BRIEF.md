@@ -5,7 +5,7 @@ and go" and the two rulings below.** 34,158 words (TEI), 35 chunks (dry chunk, 3
 It runs exactly as D2 did: `data/briefs/BOETHIUS-D2-BRIEF.md` and `translate/boethius-d2/{RUN,STINT}.md` are binding wherever this brief is silent.
 
 ## What the TEI lacks (orchestrator's count, 208 printing, 150 dpi; stint 1's inventory at 400 dpi is the authority)
-**1. ≈390 lettered foot notes** (*a, b, c …*, restarting on each page; 63 of 67 pages have them, up to 15 on one). They are the marginal readings of Glareanus's edition, as Migne
+**1. ≈390 lettered foot notes** (*a, b, c …*, restarting on each page; 65 of 67 pages have them, up to 15 on one). They are the marginal readings of Glareanus's edition, as Migne
 says at 1167 (*Quae in margine Glareani editionis e regione textus notata sunt, nos ad columnarum nostrarum calcem exscripsimus*): nearly all a word or two (*b Sensibilibus. d Est non
 legitur.*), a few in his own voice (1220 *f Henrici Glareani additio*; 1250 *c … Sed haec lectio non placet Glareano*; 1287 *f*, on *asciculum*). Daggers too at 1239–1242. Layer `vl` in
 `data/plate-notes/7748.tsv` (9180, 9184 are the models): raised key read in the text, note at the foot. ALL of them (project rule).
@@ -14,9 +14,9 @@ legitur.*), a few in his own voice (1220 *f Henrici Glareani additio*; 1250 *c �
 | cols | tables | diagrams | |
 |---|---|---|---|
 | 1167–1198 (Bk I–II.4) | 1 | 25 | hand-lettered arcs; the seven string diagrams 1183–1188 |
-| 1199–1222 (Bk II) | 26 | 17 | number strips, stepped triangles, six-figure numbers |
+| 1199–1222 (Bk II) | 26 | 18 | number strips, stepped triangles, six-figure numbers |
 | 1223–1246 (Bk III) | 1 | 32 | the densest: hand-lettered, up to 30 arcs in one (1236) |
-| 1247–1258 (IV.1–5) | 2 | 16 | |
+| 1247–1258 (IV.1–5) | 2 | 15 | |
 | 1259–1282 (IV.5–16) | 7 | 10 | **page-wide tables of the monochord** (1265–1266, 1267–1268, 1269–1272) and the **two tables of musical signs** (1279–1282) |
 | 1283–1300 (IV.17–V.18) | 2 | 12 | two music staves (1291), pipes and strings (1293–1294) |
 
