@@ -7,6 +7,72 @@
    "find": "inventiones humanis usibus manifestat. DISC\nHuic responsioni",
    "replace": "inventiones humanis usibus manifestat.</p>\n<p> DISC Huic responsioni",
    "why": "speaker turn given its own paragraph (DISC without its stop in our file: the stint checks the plate); layout only"
+  },
+  {
+   "col": "0873",
+   "find": "esse perditam vel mutatum, sed",
+   "replace": "esse perditam vel mutatam, sed",
+   "why": "Lyon, archive and Michigan agree"
+  },
+  {
+   "col": "0877",
+   "find": "quid de hoc sentiat,\nbreviter",
+   "replace": "quid de hoc sentiant,\nbreviter",
+   "why": "Lyon, archive and Michigan agree"
+  },
+  {
+   "col": "0879",
+   "find": "non aliter intellixisse",
+   "replace": "non aliter intellexisse",
+   "why": "Lyon, archive and Michigan agree"
+  },
+  {
+   "col": "0908C",
+   "find": "Ac si aperte praefatus Pater",
+   "replace": "Ac si aperte praelatus Pater",
+   "why": "Lyon, archive and Michigan agree (coordinator read the plate: l clear beside praefati at 0915; the stint judges the sense)"
+  },
+  {
+   "col": "0916A",
+   "find": "ratio sibit superiora",
+   "replace": "ratio sinit superiora",
+   "why": "Lyon, archive and Michigan agree"
+  },
+  {
+   "col": "0935D",
+   "find": "irrita ponitusque",
+   "replace": "irrita penitusque",
+   "why": "Lyon, archive and Michigan agree"
+  },
+  {
+   "col": "0943",
+   "find": "motus malarum voluntatem posse",
+   "replace": "motus malarum voluntatum posse",
+   "why": "Lyon, archive and Michigan agree"
+  },
+  {
+   "col": "0945",
+   "find": "in veris contemptationibus,",
+   "replace": "in veris contemplationibus,",
+   "why": "Lyon, archive and Michigan agree (l clear on the archive copy)"
+  },
+  {
+   "col": "0981",
+   "find": "hortatur\nomnes per virtutum",
+   "replace": "hortatur\nomnes homines per virtutum",
+   "why": "Lyon, archive and Michigan agree (dropped word)"
+  },
+  {
+   "col": "1003B",
+   "find": "jam peracta sit; ex",
+   "replace": "jam peracta sit, ex",
+   "why": "Lyon, archive and Michigan agree (stop)"
+  },
+  {
+   "col": "1015",
+   "find": "omnes\nacqualiter participes",
+   "replace": "omnes\naequaliter participes",
+   "why": "Lyon, archive and Michigan agree (e-bar not inked)"
   }
  ]
 }

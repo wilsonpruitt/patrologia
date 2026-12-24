@@ -195,3 +195,7 @@ Turn counts equal the setup's (Book I 183 / 185, with M. 0494A, 0512B and D. 049
 
 ## BOOK V (90015) OPENED 2026-12-24: GO (Wilson "Yes", ≈7M: Opus ≈6.9M + Sonnet ≈0.1M). 49 chunks, 60,277 words, 115 MAG. / 114 DISC. turns (0911D DISC. twice; 0870B *DISC* run in, given its paragraph), stints S28–S38 (`STINTS-V.tsv`), rounds 11–14. Ends at a LOCAL build.
 - Free scan sweep DONE: 4 copies, no page missing, 199 disputed words (23 batches), 215 SETTLE rows for S28–S38. Sonnet reader RUNNING.
+- **Sonnet reader DONE** (0.35M; 199 items, 23 batches): 155 ok, 19 broken type, 4 states. **11 patches** in `data/tei-patches/90015.json` (0873 *mutatam*, 0877 *sentiant*, 0879 *intellexisse*, 0908C *praelatus*, 0916A *sinit*, 0935D *penitusque*, 0943 *voluntatum*, 0945 *contemplationibus*, **0981 *omnes homines*, a dropped word**, 1003B stop, 1015 *aequaliter*); re-chunked, 60,278 words.
+- Refused: 0947 *solem* (coordinator saw the plate: a broken u; *solum* stands). Left: 0937 *a me*, 0885 *illa*, 0863 *his* (broken type); 0975 *occurit* is Lyon's own (E12). 1013 dash is already in our file.
+- ⬜ For the stints: 0883 stop after *igneum*, 0905 *se*, 0933 stop after *transmutatio*, 0949/0950 *est.* / *est,*, 0963 *praeter*.
+- Round 11 = S28, S29, S30: RUNNING (Opus).
