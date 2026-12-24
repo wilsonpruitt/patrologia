@@ -377,3 +377,40 @@ New or changed rows only. §§ R2, R3, R4 stand otherwise. These override the TE
 | *sibi, sibimet* of two things opposed | to one another |
 
 No em dashes in the English: parentheses.
+
+## R6. BOOK III, MIDDLE PART (round-6 harmoniser, 2026-12-24; chunks 0016–0032). S18–S19 and R7 follow this
+New or changed rows only. §§ R2–R5 stand otherwise. These override the TERMS tables in `cruces-S15`–`S17.md`. Reasons and counts: `HARMONISE-R6.md`.
+
+### God, the Word, and what is made
+| Latin | English |
+|---|---|
+| ***Verbum*** (pronouns) | **"it", "in which"** in his own prose; **"he", "in whom"** in Scripture and where the Son is named (the only-begotten Word, God the Word, the incarnate Word) |
+| *factor et factura* · *factura* (the act) | **maker and thing made** · making |
+| *omnia in omnibus esse* (1 Cor 15:28 and his own echo) · *fieri in omnibus omnia* | all things in all · be made all things in all things |
+| *neque est hoc, hoc autem non est* | neither is he this, **while he is not that** |
+| *faciendus* (what God sees) | to be made; "as to be made" |
+| *eo nomine, quod est nihilum* · *illud nihilum* | by that name, which is nothing · that nothing |
+| *claritas* · *tenebrositas* · *caligo* | clarity (never "brightness") · darksomeness · gloom |
+
+### The six days
+| Latin | English |
+|---|---|
+| *Fiat lux, et facta est lux* · *Fiat firmamentum* · *factum est ita* | Let light be made, and light was made · Let a firmament be made · it was so made |
+| *factum est vespere et mane dies unus* | **there was made evening and morning one day** |
+| *vidit Deus lucem, quod (quia) esset bona* | saw the light, **that** it was good |
+| ***germinare*** · *producere, proferre* | **put forth** · bring forth |
+| *herba virens* · *herba foeni* · *lignum pomiferum, fructiferum* | green herb · herb of grass · fruit-bearing tree |
+| *congregatio, collectio* (of waters) · *arida* | gathering · dry land |
+| ***jubere, jussio*** · ***praeceptum*** | **bid, bidding · command**, the whole Book |
+| *substantialis forma* · *qualitativa forma* | substantial form · qualitative form |
+| *mora, morula* · *senarius numerus* · *senaria quantitas* | delay, little delay · the number six · senary quantity |
+
+### Single words
+| Latin | English |
+|---|---|
+| ***sinere*** · *pati* | **allow** · suffer |
+| *autumare* · *perhibere* · *innuere* · *insinuare* | maintain · hold (that) · hint at · intimate |
+| ***diffundere*** · *superfusus* | **diffuse** · overflowed (with), poured over |
+| ***duplex, triplex*** · *trinus* · *quadripertitus* | **double, triple** · threefold · fourfold |
+| *praeconditus* · *speculatio, speculari* · *lustrare* | prefounded · speculation, view · survey |
+| *physica, physici* · *historia* | physics, those who study nature · the history |

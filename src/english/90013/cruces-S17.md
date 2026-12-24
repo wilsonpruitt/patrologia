@@ -99,3 +99,11 @@ Not marked: 0698C Gen 1:9 *Dixit autem … factumque est ita* (Vulg. *vero … E
 | animatum corpus | animate body | |
 | rationabilis motus | rational motion | § H |
 | pelagus · mare · abyssus · oceanus | open sea · sea · abyss · ocean | |
+
+## After harmonising (R6)
+Changed since the entries above were written; the English and this section stand where they differ.
+- **0707C**: read *infirmissimo omnium sablone*. Basil, *Hexaemeron* 4.3, calls the grain of sand the weakest thing of all; codex A has *infirmissimo* (Floss, note 9) and no *ne*, codex C *sablone* (note 8). The print has split *infirmissimo* in two. The English still renders the printed words, and the marker gives the reading.
+- **0703A** *est una in omnibus, et omnis in una*: *omnis* is the form itself, as it is subject before and after: "it is one in all, and all in one".
+- **0704C** *Non enim Deus vidit nisi seipsum*: "did not see anything except himself".
+- **0706B** *et caro verbum*: "and flesh the Word".
+- *germinet* "put forth" (0704C, 0704D; so S16 at 0685B) · *factum est vespere et mane dies unus* "there was made evening and morning one day" (as S16) · 0709B *usque nunc* "until now".

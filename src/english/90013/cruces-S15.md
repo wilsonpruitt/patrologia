@@ -101,3 +101,11 @@ Not marked: **0666D** John 1:3 ends at *nihil*, by his division; **0667B, 0671A*
 | manuductus | led by the hand | 9180 "manuduction" |
 | perpetrare (mysteria) | accomplish | |
 | intemporalis | untemporal | |
+
+## After harmonising (R6)
+Changed since the entries above were written; the English and this section stand where they differ.
+- **0676C** *et erit factor et factura*: "he will be both maker and thing made" (*factura* is the thing here; "making" at 0669A, where it is the act).
+- **0679B** *non aliunde accipientem … materiem, aut de nihilo facientem, in qua fit*: *in qua* is brought up to *materiem*, since in English it fell on "nothing".
+- **0669C–D** *cur sic vel sic, et quomodo sic vel sic, et non aliter debent*: "why and how they ought thus or thus, and not otherwise".
+- *Verbum*: the rule is now in GLOSSARY § R6 ("it" in his own prose, "whom" in Scripture and where the Son is named). Nothing had to be changed here.
+- *sinere* "allow" (*pati* "suffer") · *claritas* "clarity" · *diffundere* "diffuse" · *autumare* "maintain" · *duplex* "double" · 0675C *omnia in omnibus esse* "all things in all".

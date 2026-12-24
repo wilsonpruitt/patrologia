@@ -86,3 +86,4 @@ No sub-agents, commits or paid API. Scratchpad: your own folder only. Do not sto
 - DISC. / MAG. named twice running at 0652B and 0688A (so on the plate): keep; `[ed:]` in Book I's form (0467B) is approved in advance if your reading confirms a lost speaker. 0736C *M.* has its own paragraph.
 - S12 opens on n347 (Book II's end above "INCIPIT LIBER TERTIUS" is done; keys 2–21 are yours). S19 ends at 0742B: leave Book IV's notes.
 - **S15–S19: GLOSSARY § R5 (last word) and `HARMONISE-R5.md` bind**, the *nihil* and *erat / non erat, quando …* formulas above all. Read `src/english/90013/` 0005, 0011 and 0015 first. No em dashes in the English.
+- **S18, S19: GLOSSARY § R6 has the last word**; read `HARMONISE-R6.md` and chunks 0024, 0028, 0032 first ("put forth" for *germinare*, "bid" / "command", "there was made evening and morning one day", "allow").

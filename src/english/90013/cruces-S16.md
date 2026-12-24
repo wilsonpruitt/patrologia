@@ -94,3 +94,12 @@ Not marked: 0690A *Vestimenta … candida, sicut nix* (Matt 17:2 and Mark 9:2 ru
 | conditio (the act) · factura · creatio · procreatio | founding · making · creation · procreation | |
 | senarius numerus · senaria quantitas | the number six · senary quantity | R5 |
 | praeferre · praeponere | prefer · set before (0692A), prefer (0690C) | |
+
+## After harmonising (R6)
+Changed since the entries above were written; the English and this section stand where they differ.
+- **0682D, 0683A** *neque … est hoc, hoc autem non est*: "neither is he this, while he is not that". "Neither is he this, but is not that" denied both, against "but he is all things". Our 9184 still has the old wording.
+- **0684A** *prius lapsam, quam … revocaret*: *prius … quam* is one word: "receiving it, fallen, before he recalled it".
+- **0683D** *omnibus naturae operibus … non indigentes*: "needing none of all the works of nature".
+- **0680C**: no speaker is missing at the head of § 19. The Disciple has spoken since the head of § 18.
+- **0692D** *quia esset bona*: "that it was good", as 0691B.
+- *jubere* "bid" (0685C, 0692B) · *triplex* "triple" (0688B) · *praeconditae* "prefounded" (0690D) · *diffundere* "diffuse" (0680B).

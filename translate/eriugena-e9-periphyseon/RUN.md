@@ -132,3 +132,5 @@ Turn counts equal the setup's (Book I 183 / 185, with M. 0494A, 0512B and D. 049
   `[cj: *in firmissimo omnium sabulo, ne*; read *infirmissimo omnium sablone*, "by the weakest of all things, by sand, the violences of the sea borne in are curbed", as Basil has it; *sablone* is codex C's]`, one marker replacing S17's, English of the printed words as it stands.
   (aa) *jubere* "bid", *praeceptum* "command" in the whole Book.
 - **Harmonise R6** (Opus) opened: 0016–0032.
+- **Harmonise R6 DONE** (42 replacements; GLOSSARY § R6). All four decisions accepted: 0703A "all in one"; 0682D/0683A "neither is he this, while he is not that" (⚠ OWED on live 9184 chunk 0034, with its "nor indeed is he there, but there is not"); 0707C: codex A itself has *infirmissimo* (Floss n390 note 9), C *sablone*; 0692D "that it was good". (x): the Disciple speaks from the head of § 18, no lost name at 0680C.
+- **Round 7: S18, S19 (Opus) opened.**
