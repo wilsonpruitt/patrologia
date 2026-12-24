@@ -61,3 +61,4 @@ Turn counts equal the setup's (Book I 183 / 185, with M. 0494A, 0512B and D. 049
 **MEASURED COST, Book I (30.9K words): 3.93M** = sweep 0.30 (+ readers unmetered) · stints 2.11 (0.45 / 0.40 / 0.46 / 0.40 / 0.39) · harmonise 0.64 · Lyon check 0.23 (one-off) · blind reads 0.64. ≈ 127K per 1,000 words, ≈ 120K without the one-off. Coordinator's own tokens not counted.
 **Books II–V re-priced at 120K/1,000: II 4.1M · III 5.5M · IV 5.3M · V 7.2M = ≈ 22M.** Each needs its own go.
 - ⬜ Wilson: read the DRAFT About → strip DRAFT → `englishState: "ours"` on the PIECE entry 90011 in `data/pl-pieces.json` + `node scripts/build-works.mjs --pieces-only` (NOT in works.json) → rebuild → ONE deploy → push. The same deploy can carry 9175's flag.
+- ✅ **About APPROVED (Wilson 2026-12-23), DRAFT stripped, rebuilt.** ⬜ Still his to OK: ours on 90011, the deploy, the push, Book II.
