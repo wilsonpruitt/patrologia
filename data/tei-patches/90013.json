@@ -7,6 +7,126 @@
    "find": "ad alia transeundum.\n M. Vide itaque, quam pulchrae",
    "replace": "ad alia transeundum.</p>\n<p> M. Vide itaque, quam pulchrae",
    "why": "speaker turn given its own paragraph (irregular mark M., so on the TEI; layout only)"
+  },
+  {
+   "col": "0631",
+   "find": "adversus dignorantiam",
+   "replace": "adversus ignorantiam",
+   "why": "Lyon, archive and Michigan agree"
+  },
+  {
+   "col": "0639",
+   "find": "verum etiam omnia quibus",
+   "replace": "verum etiam omnia, quibus",
+   "why": "Lyon, archive and Michigan agree"
+  },
+  {
+   "col": "0660A",
+   "find": "imaginatione\nabsolu apparentes",
+   "replace": "imaginatione\nabsoluti apparentes",
+   "why": "archive and Michigan absoluti; Lyon worn after absol"
+  },
+  {
+   "col": "0663",
+   "find": "cuncta ex\nquatuor",
+   "replace": "cuncta ex\nquattuor",
+   "why": "Lyon, archive and Michigan agree"
+  },
+  {
+   "col": "0662",
+   "find": "recte philosaphantium",
+   "replace": "recte philosophantium",
+   "why": "Lyon = TEI, no word; later state philosophantium"
+  },
+  {
+   "col": "0673",
+   "find": "videlicet ad.\nCreatorem",
+   "replace": "videlicet ad\nCreatorem",
+   "why": "Lyon, archive and Michigan agree (a raised note key, no stop)"
+  },
+  {
+   "col": "0681",
+   "find": "volentibus cum contemplari",
+   "replace": "volentibus eum contemplari",
+   "why": "Lyon, archive and Michigan agree"
+  },
+  {
+   "col": "0682",
+   "find": "subsistens aute secula",
+   "replace": "subsistens ante secula",
+   "why": "Lyon = TEI, no word; later state ante"
+  },
+  {
+   "col": "0682",
+   "find": "<hi>et on ipse",
+   "replace": "<hi>et non ipse",
+   "why": "Lyon, archive and Michigan agree: \"ante essentiam ὌΝ, et non ipse esse\"; our file lost the n of the negative"
+  },
+  {
+   "col": "0685",
+   "find": "Producut:",
+   "replace": "Producat:",
+   "why": "archive and Michigan; Lyon probable"
+  },
+  {
+   "col": "0695",
+   "find": "recipit, unde proprie",
+   "replace": "recipit, unde, proprie",
+   "why": "Lyon, archive and Michigan agree"
+  },
+  {
+   "col": "0700",
+   "find": "ullum borum",
+   "replace": "ullum horum",
+   "why": "Lyon, archive and Michigan agree"
+  },
+  {
+   "col": "0701",
+   "find": "per se clementis",
+   "replace": "per se elementis",
+   "why": "Lyon, archive and Michigan agree"
+  },
+  {
+   "col": "0702D",
+   "find": "accidentium operimento Omnis",
+   "replace": "accidentium operimento. Omnis",
+   "why": "Lyon, archive and Michigan agree"
+  },
+  {
+   "col": "0703",
+   "find": "rerum discernentibus, clare",
+   "replace": "rerum discernentibus clare",
+   "why": "Lyon, archive and Michigan agree"
+  },
+  {
+   "col": "0725",
+   "find": "hoc est quinquies, unum",
+   "replace": "hoc est quinquies quinque quinquies, unum",
+   "why": "Lyon, archive and Michigan agree: our file dropped two words (5 x 5 x 5 = 125 paces)"
+  },
+  {
+   "col": "0727",
+   "find": "etiam, ceterisque.\nperturbationibus",
+   "replace": "etiam, ceterisque\nperturbationibus",
+   "why": "Lyon, archive and Michigan agree"
+  },
+  {
+   "col": "0735",
+   "find": "est, et sensualis;",
+   "replace": "est, et sensualis,",
+   "why": "Lyon, archive and Michigan agree"
+  },
+  {
+   "col": "0738",
+   "find": "quomodo carum genus",
+   "replace": "quomodo earum genus",
+   "why": "Lyon, archive and Michigan agree"
+  },
+  {
+   "col": "0740",
+   "find": "moribus cerrectis",
+   "replace": "moribus correctis",
+   "why": "Lyon, archive and Michigan agree"
   }
  ]
 }

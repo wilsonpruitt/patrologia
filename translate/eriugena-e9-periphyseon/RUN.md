@@ -110,3 +110,6 @@ Turn counts equal the setup's (Book I 183 / 185, with M. 0494A, 0512B and D. 049
 - **After Book III (Wilson 2026-12-24):** the missing Maximus passages, then rebuild Maximus Vol. I (see `translate/MAXIMUS-CANON.md` §§ 9, 10a). Comes BEFORE Book IV.
 - **Wilson 2026-12-24: missing Maximus passages = Letters B (Epifanovich 1917), C (CCSG 39: rights first), E (Gitlbauer 1878); D unedited.** After Book III.
 ## BOOK III (90013) OPENED 2026-12-24: GO (Wilson: "Let's get started on book 3"), Opus ≈4.9M + Sonnet ≈0.4M. Ends at a LOCAL build.
+- **Sweep III DONE by the new method** (Sonnet 0.27M; 152 items → 26 P). 20 patches + 1 layout in `data/tei-patches/90013.json`. Worst: **0682 *et non ipse esse*** (our file had lost the negative), **0725 *quinquies quinque quinquies*** (two words lost), *elementis*, *horum*, *earum*. Kept: 0655 *primo* (plate *prime*), 0677 *Ipsa* (plate *psa*), xii/xxiv. 212 unconfirmed words in `SETTLE-S12..S19.tsv`.
+  For S12: 0627 *et ecce valde sunt* (Gen 1:31 without *bona*): is the word on the plate?
+- **Round 5: S12–S14 (Opus) opened.**
