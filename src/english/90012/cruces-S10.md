@@ -82,3 +82,10 @@ Not marked: 0592B Ps 117:16 (= Vulg) · 0595A John 5:22 (word order) · 0595C Ac
 | expers · largitas · indagatio | without share of · bounty · investigation | |
 | virtus (0603D–0604A) | virtue | "power" elsewhere |
 | flagitare · deprecari | beg · entreat | |
+
+## Harmoniser, round 4 (overrides TERMS above)
+- **0598A** *in quantum se nescit in his, quae sunt, comprehendi*: "so far as he **does not know himself to be** comprehended", not "knows himself not to be". The *nescire* is the point: the next words are *nesciendo seipsum, a seipso melius scitur*.
+- **0597A** *Cui … subdividuntur*: "**Under** which … are subdivided". The dative goes with *sub-*; "To which … are subdivided" could not be read.
+- **0601A** *non secundum naturam de Filio dicitur Filius*: "it is not according to nature that he is called Son, or begotten cause" (coordinator, k).
+- **0604B** *probabiliter*: "credibly" (coordinator, l). **0595A**: the English now has the patched σοφῷ.
+- **0594D** *quaestiones … petunt*: "ask questions"; "beg questions" is an English idiom with another sense.

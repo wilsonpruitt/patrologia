@@ -82,3 +82,10 @@ Not marked: 0610A John 16:7 (*Si ego abiero*) · 0610B Matt 10:20 (*Patris* for 
 | simul et semel · semel et simul | at once and once for all · once for all and at once | order kept |
 | terminum imponere | set a bound | Book I, 0524A |
 | Explicit | Here ends | Book I |
+
+## Harmoniser, round 4 (overrides TERMS above)
+- *manere, permanere* "remain" (not "abide") · *erumpere* "break forth" · *computare* "count" · *approbare* with evidence "prove" (0610B, 0612C, 0612D).
+- **0611B** *ex corde, hoc est, ex secretis sinibus*: "from", as *ex* everywhere (§ R3); "bosoms", plural as elsewhere.
+- **0611C** *de Spiritu sancto*: "of" stands, and 0562D now agrees.
+- **0615B** *monas … usque in triade stat*: "stands at the triad"; "stands as far as in the triad" could not be read. The motion ends there.
+- **0617A** *probabilis auctoritas*: "credible".

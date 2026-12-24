@@ -295,3 +295,39 @@ It replaces § R1 and every stint's TERMS table. § H still binds. Tables A–E 
 | *sentire* (of opinion) · *incognite* | judge · in an uncognised way (coordinator; 9183's "unknowingly" owed at its rebuild) |
 
 *animus* and *mens* are both "mind"; in italics at 0574B only, where he lists the names of νοῦς.
+
+## R4. WHAT BOOKS III–V NEED BEYOND R2 AND R3 (round-4 harmoniser, 2026-12-23; checked over all 36 chunks of Book II)
+New or changed rows only. §§ R2 and R3 stand otherwise. These override the TERMS tables in `cruces-S09`–`S11.md`. Reasons and counts: `HARMONISE-R4.md`.
+
+### God's not knowing, and the categories
+| Latin | English |
+|---|---|
+| *nescire* · *ignorare, ignorantia* · *non intelligere* · *non cognoscere* | know not · be ignorant of, ignorance · not understand · not know. **Keep the denial on the verb he puts it on:** *se nescit comprehendi* "does not know himself to be comprehended", never "knows himself not to be" |
+| *quid est* (of God) · *quid* as a name · *quantum, quale* | what he is ("knows not of himself what he is") · **a what** · a quantum, a quale (asked: "how great? of what kind?") |
+| *finitus, finitas, finiri* · *definire* · *definitus* | finite, finitude, be made finite · define · defined |
+| *situs* · *categoria* · *praedicamentum* · *accidere alicui* | situation · category · predicament · be accidental to |
+| *caligo* · *caliginosus* | gloom · **full of gloom** (never "gloomy") |
+
+### The Trinity as cause
+| Latin | English |
+|---|---|
+| *gignens, genitus, procedens* (as names) · *paternitas, filiolitas* | the one begetting, the begotten, the one proceeding · paternity, filiality |
+| *causa praecedens · sequens · consequens* · *trinus* | preceding · following · consequent cause · threefold |
+| *de* (conception and birth from the Spirit) · (procession) | **of** · from |
+| *symbolum* (the creed; a sign) · *radius, splendor, ignis* | symbol · ray, splendour, fire |
+| *deitas · divinitas* · *inhumanatio · incarnatio* | deity · divinity · inhumanation · incarnation |
+| *caliditas, humiditas, frigiditas, siccitas* · *calor* | hotness, moisture, coldness, dryness · heat |
+
+### Formulas and single words
+| Latin | English |
+|---|---|
+| ***approbare, probare*** | **prove** (by reasons, examples, Scripture) · approve (assent to a view; the faith approving) |
+| ***probabiliter*** · *probabilis* | **credibly** (replaces § R2 "as probable") · credible (of an authority), probable (of a view, a reason) |
+| ***manere, permanere*** · *computare* · *stabilire* | **remain** · count · establish |
+| *erumpere* · *inchoare* with an infinitive · *versari circa* | break forth · begin to · be occupied about |
+| *continuo · confestim · mox* · *(se)cretus sinus* | at once · forthwith · soon, presently · secret **bosoms** (plural) |
+| ***supereminere*** · *distare* | stand supereminent over · be distant from |
+| *perspicax* · *perspicuus* · *ambigere* | penetrating · perspicuous · doubt |
+| *ut ita dicam* · *praecipere* | so to say · command |
+| *altitudo* of God set against "above all things" (0590B) | depth ("height" elsewhere) |
+| *vestigium* · *expers* · *obnoxius* · *subjectus* | footprint · without share of · liable to · subject to |

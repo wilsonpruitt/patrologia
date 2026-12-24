@@ -86,3 +86,7 @@ He does not argue from *ab* or *ex* here. 0587B *ex creatura … a se vero ipso*
 | ad purum · ad liquidum | to purity · to clearness | |
 | proprie data (0585C) | properly called things given | R3 |
 | primum exemplum: Πρωτότυπον | Greek kept; "the principal example" | |
+
+## Harmoniser, round 4 (overrides TERMS above)
+- *supereminere* "stand supereminent over" (as 0553C) · *caliginosus* "full of gloom" · *ut ita dicam* "so to say" · *continuo* "at once" · *versari* "be occupied" (Book I) · *perspicax* (0588A) "penetrating", since "perspicuous" is *perspicuus*.
+- **0586A** *approbant … nullam … posse definiri*: "prove", not "approve". **0589C** *seipsum autem non cognoscit aliquid esse*: "**and** does not know"; "but" made him oppose the two halves of one denial.

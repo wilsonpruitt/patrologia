@@ -87,3 +87,6 @@ Not marked: 0563B Col 1:15–16, in roman and in his own flow (*sedes* "seats" f
 | copula · conjunctio · internuncius · ostiarius | coupling · conjunction · go-between · doorkeeper | |
 | custodia (= τήρια) | guarding | |
 | genimen · interemptio · persecutio | offspring · slaying · persecution | |
+
+## Harmoniser, round 4
+- **0562D–0563A** *de Spiritu sancto est* (Matt 1:20): now "is **of** the Holy Spirit", as 0611C, where he sets *de* beside *per* for the conception. "From" stays for the procession.
