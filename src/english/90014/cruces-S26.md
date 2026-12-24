@@ -50,7 +50,7 @@ Plates: archive n451–n459; Google Lyon `LN69JIR37F8C` PA829–PA845, text and 
 - **0845A** *qua objurgatus … Adam culpam in eum*: no verb; "refers" taken from the next clause (*refert*). A gives another sentence: see the `[nt:]`.
 
 ## Who speaks
-- ⚑ ***vir … mulier*:** "male … woman" (§ R8) throughout, so "her male" at 0839A (*virum suum*), where English would say "husband".
+- ⚑ ***vir … mulier*:** "male … woman" (§ R8) where he argues from them ("the male, that is, the mind"). ***Virum suum*** 0839A is "her husband" (ruling, R10), as at 0849B, 0854D, 0855B, 0856A in S27. The word is *vir* throughout: the husband of Genesis is the "male" of his argument.
 - **0836C–D** Augustine, *Dormit … Ecclesia*: the italics stop at *Ecclesia*; the sentences on Eve and the side of Christ may be his too. Not marked by Migne.
 - **0844D–0845A** *ut ait sanctus Augustinus, idonea fuit …*: no italics; the quotation seems to end at *sanare se*.
 - **0839B–0840B, 0840B–0841A, 0841A–B** Ambrose, *On Paradise*, in three pieces; the italics mark each end. *hoc est* and *id est* inside them stand in the italics.
@@ -87,7 +87,7 @@ Plates: archive n451–n459; Google Lyon `LN69JIR37F8C` PA829–PA845, text and 
 | sinceritas · simplicitas · nuditas · integer | purity · simplicity · nakedness · entire | |
 | appetitio · appetitus | seeking · appetite | |
 | speculatio · theoria · contemplatio · contuitus | speculation · *theoria* · contemplation · gaze | |
-| ⚑ culpa · crimen · remotio · apologia | guilt · crime · removal · apology | S27 has them next |
+| culpa · crimen (of the pleas) · removere, remotio (in aliquem) · apologia | fault · charge · shift, shifting onto · apology | R10, with S27; "guilt" is *reatus* |
 | egestas · anxietas · tristitia · illecebra | want · anxiety · sadness · allurement | |
 | disputare · disceptare | dispute with · dispute of | |
 | ⚑ latere, latitare · abscondere · latibulum · secretum | lie hid · hide · hiding place · secret, secret place | |

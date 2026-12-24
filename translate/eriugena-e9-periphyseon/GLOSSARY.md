@@ -545,3 +545,42 @@ New or changed rows only. §§ R2–R8 stand otherwise. These override the TERMS
 
 ***Non ergo* / *Non igitur*** opening a sentence of a Greek Father: test the sense for "therefore" (οὐκοῦν). Known: 0742C (crux only), 0788D, 0819D, 0820C (`[cj:]`). Report any other; do not mend it silently.
 **Commas:** none before reported speech or an indirect question ("they say that", "it is asked whether"). Kept after "in this, that …".
+
+## R10. BOOK IV, LAST PART, AND THE WHOLE BOOK (round-10 harmoniser, 2026-12-24; checked over all 42 chunks). Book V follows this
+New or changed rows only. §§ R2–R9 stand otherwise. These override the TERMS tables in `cruces-S26.md` and `-S27.md`. Reasons and counts: `HARMONISE-R10.md`.
+
+### Fall, blame, the serpent
+| Latin | English |
+|---|---|
+| ***culpa*** · *reatus* · *crimen* (a plea) · *crimina* | **fault** · guilt · charge · crimes |
+| ***removere in, remotio*** · *refundere in* | **shift onto, shifting** · pour back upon |
+| ***si homo non peccaret*** (and like imperfects, contrary to past fact) | **if man had not sinned** |
+| ***astutia*** · *calliditas, callidus* · *versutia* · *subdolus* · *fallax* | **craft** · guile, guileful · cunning · crafty · deceitful |
+| *maledictio* · ***turpitudo*** · *venenum* · *draco* | curse · **baseness** · venom · dragon |
+| *repugnare* · *obtemperare* · *dissidium* · *divortium* | fight against · obey · dissension · divorce |
+
+### Man and woman, body and earth
+| Latin | English |
+|---|---|
+| ***vir ejus, tuus*** in Scripture · *vir* in his argument | **her, thy husband** · male ("the male, that is, the mind") |
+| *figmentum* · *figmentum Dei* expounded by *formatio* | figment · fashioning (0852B–0853A only) |
+| *sopor* · *dormitus* · *limus* · *scissura* | deep sleep · sleeping · slime · cutting |
+| *terra* (Gen 3; Matt 5:4) · *pulvis* · *terra viventium, repromissionis* | earth · dust · land |
+| *aerumna* · *tristitia* · *anxietas* · *egestas* | hardship · sadness · anxiety · want |
+| *imbecillitas* · *infirmitas* · *medietas* · *internuntius* | weakness · infirmity · mediacy · go-between |
+| *solutio, solvere* · *restitutio* · *reditus* · *reversio, reverti* · *regredi* | loosing, loose · restitution · return · reversion, revert · go back |
+
+### Scripture, one wording
+| Latin | English |
+|---|---|
+| Gen 3:19 | in the sweat of thy face shalt thou eat thy bread, until thou be turned into the earth …, because thou art earth, and into earth shalt thou go (*pulvis*: thou art dust, and into dust shalt thou revert) |
+| Gen 1:27 *ad imaginem* · *secundum imaginem* (Gregory) | to the image · according to the image |
+| Gen 2:15 · John 12:26 *minister meus* | to work and to keep · my servant |
+
+### Single words
+| Latin | English |
+|---|---|
+| ***cogitatio*** · *animadvertere* (imperative) · *Videsne* | **thought** · mark · Dost thou see |
+| ***indiscretus*** · *indiscrete* · *indistincte* | undistinguished · **without distinction** · indistinctly |
+| *anticipatio, praeposterum* · *tropus* · *progressio (libri)* | anticipation, the preposterous · trope · progression |
+| *perizomata, problema, anagoge, cenodoxus, theoria, sophia* | italic, as he spells them ("anagoge" roman where the print has it in italics) |

@@ -179,3 +179,6 @@ Turn counts equal the setup's (Book I 183 / 185, with M. 0494A, 0512B and D. 049
   - *removere in* "shift onto", *remotio* (criminis, culpae) "shifting": as S27 at 0846B, so at 0845A-B too ("removed the crime onto the woman" reads wrongly).
   - *virum suum* 0839A "her husband" where Scripture is quoted; "the male, that is, the mind" where he argues.
   - 0835B-C, 0842D (*innocui* / *innocue*): crux only. *culpa* one word: with S27 ("fault" 0848C / "guilt" 0845A).
+- **R10 HARMONISED** (`HARMONISE-R10.md`, GLOSSARY § R10); coordinator accepts 2–6; on 1, "fashioning of God" at 0812D too.
+- **INTEGRATED (coordinator):** 26 TEI patches; `data/plate-notes/90014.tsv` 1,183 rows, **1,183 placed** (column marks inside anchors had to come out: the injector hides them in the text, not in the anchor); reads spliced (67); verify OK, plate-gate OK; stamped (185 paragraphs, 1,828 sentences). 16 `[cj:]`, 41 `[var:]`, 14 `[nt:]`. ⛔ **THE LATIN IS STAMPED: do not re-chunk or re-inject 90014.**
+- **Blind reads A (0000–0013), B (0014–0027), C (0028–0041)** (Opus): RUNNING.

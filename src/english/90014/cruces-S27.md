@@ -11,7 +11,7 @@ Plates: archive n459–n466; Google Lyon `LN69JIR37F8C` PA845–PA859, text and 
 - **0845B** *mentis contuitum a contemplatione veritatis in amorem carnalis conjugii connivente*: *contuitum* taken as the object of *te … connivente*: "the gaze of thy mind was closing its eyes, away from … into". Codex A *convertente* ("turning") is easier.
 - **0845C** *si non in adjutorium*: "if it is not for the help", the one reason he offers.
 - **0846B** *non videtur homini … bonum esse solum … sed pronum proclivumque … ruere*: one denial, over the first half only.
-- **0846C–0848C** *removere, remotio criminis in aliquem* (the rhetoricians' term): "shift onto, shifting of the charge". ⚑ S26 has the same words at 0845A.
+- **0846C–0848C** *removere, remotio criminis in aliquem* (the rhetoricians' term): "shift onto, shifting of the charge"; so at 0845A too (R10).
 - ⚑ **0847A** *quos solum … baptisma … liberat*: *solum* with *baptisma*: "the baptism alone". A *secum*.
 - **0847C** *per insitam corporeo sensui … animi delectationem*: "the delight of the mind implanted in corporeal sense"; *virum animae* "the male of the soul".
 - **0848A** *contexuit* has no subject; "it" is the text of the divine words.
@@ -26,7 +26,7 @@ Plates: archive n459–n466; Google Lyon `LN69JIR37F8C` PA845–PA859, text and 
 - ⚑ **0851D** *translationis proprietate dicuntur*: "by the property of the translation", of the name out of Hebrew, not "transfer" (metaphor): *transtulit* is so used at 0853A.
 - **0852B** *merito utriusque … creaturae inobedientiae*: "by the desert of the disobedience of both creatures".
 - **0852C–D** *corpora illa naturalia* is the object of *possidebunt*; the English turns the order.
-- ⚑ **0853B** *nam si praesciret, fortassis sibi praevideret ne caderet*: imperfects, "if he foreknew … he would provide". The English puts the clause in parentheses.
+- ⚑ **0853B** *nam si praesciret, fortassis sibi praevideret ne caderet*: imperfects, contrary to past fact, "if he had foreknown … he would have provided" (R10: so *si non peccaret* "if he had not sinned" through the Book). The English puts the clause in parentheses.
 - **0853C** *malitiam bonitate discernens*: "discerning malice from goodness".
 - **0854C** *Animadverte itaque mulieris calcaneum, quinquepertitum sensum …*: *calcaneum* restored from the plate (Printing). The fivefold sense is in apposition to the heel.
 - **0855C** *talis ordo … talisque pax et unitas … perturbatus est*: singular verb; "has been disturbed". *cui adhaerere solum bonum est nostrae substitionis et non aliud*: "the only good … and not another".
@@ -69,14 +69,14 @@ Eriugena's own Latin version, translated from the Latin; the Greek was not opene
 
 | Latin | English | note |
 |---|---|---|
-| vir · mulier · femina · masculus | male · woman · female · male | § R8; so Gen 3:6, 3:16, "her male", "thy male" |
+| vir · mulier · femina · masculus | male · woman · female · male | § R8. In Scripture Gen 3:6, 3:16 (0849B, 0854D, 0855B, 0856A) "her husband, the husband, thy husband" (ruling, R10): the word is *vir*, the "male" of his argument in the lines beside it |
 | animus · mens | mind · mind | |
 | sensus corporeus · carnalis · exterior | corporeal · carnal · outer sense | |
 | ⚑ removere, remotio (criminis, culpae) in | shift, shifting onto | |
 | crimen · culpa · causa · occasio | charge · fault · cause · occasion | |
 | ⚑ maledicere, maledictus, maledictio | curse, cursed, curse | Book II "accursed" (Matt 25:41) |
 | ⚑ astutia · calliditas, callidus · versutia | craft · guile, guileful · cunning | |
-| ⚑ figmentum · formatio | fashioning · formation | "figment" (0662B, 0679D) would make it unreal; from *fingere* "fashion" |
+| ⚑ figmentum · formatio | fashioning · formation | only here, 0852B, 0853A, where he expounds *figmentum Dei* by *formatio* (ruling, R10). Elsewhere "figment": 0662B, 0679D, 0770A, 0789C, and *figmentum Dei* itself at 0812D |
 | draco · coluber · serpens | dragon · snake · serpent | |
 | ⚑ illudere, ad illudendum ei | mock, for the mocking of him | |
 | conjugium · connubium · copula | marriage · wedlock · coupling | |

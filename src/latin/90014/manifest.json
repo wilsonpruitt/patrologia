@@ -898,5 +898,20 @@
       "noteCount": 0,
       "incipit": "Divina itaque natura propterea creditur non creari, quoniam"
     }
-  ]
+  ],
+  "plateNotes": {
+    "source": "data/plate-notes/90014.tsv",
+    "rows": 1183,
+    "injected": 1183,
+    "byLayer": {
+      "cn": 0,
+      "vl": 1169,
+      "fn": 6,
+      "vl-prose": 8
+    },
+    "trimmedAnchor": 0,
+    "headAnchored": 0,
+    "skipped": 0,
+    "sequenceOk": true
+  }
 }
