@@ -139,6 +139,24 @@
    "find": "aut ex pluribus\naut ex pluribus\naut minoribus",
    "replace": "aut ex pluribus\naut minoribus",
    "why": "doubled in our file, printed once on the plate (S23)"
+  },
+  {
+   "col": "0814C",
+   "find": "invidebat, coluter in paradiso",
+   "replace": "invidebat, coluber in paradiso",
+   "why": "archive coluber; Lyon worn (S25)"
+  },
+  {
+   "col": "0824B",
+   "find": "πᾶν</foreign> omnino contrarium",
+   "replace": "πᾶν</foreign>, omnino contrarium",
+   "why": "comma on archive and Lyon (S25)"
+  },
+  {
+   "col": "0826B",
+   "find": "non valentem inter mantiam,",
+   "replace": "non valentem inter malitiam,",
+   "why": "broken type on all copies, l and i visible on the archive scan (S25)"
   }
  ]
 }

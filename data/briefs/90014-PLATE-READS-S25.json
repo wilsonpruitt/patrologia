@@ -1,0 +1,91 @@
+{
+  "_note": "Stint-scoped plate reads for 90014 chunks 0025-0029 (stint S25). Merge into data/plate-reads.json. Notes: data/briefs/90014-PLATE-NOTES-S25.tsv (157 rows: 154 vl, 3 vl-prose). Nothing injected.",
+  "series": "pl",
+  "volume": 122,
+  "scan": "archive.org patrologiaecurs113unkngoog, page/n<LEAF>.jpg",
+  "page_map": "PAGE-MAP.tsv; leaf = (odd column + 73)/2 throughout.",
+  "second_witness": "Google Books Lyon LN69JIR37F8C, every page, read by eye. Michigan AXTYAAAAMAAJ for the foot of PA815-PA829. Word level only.",
+  "reads": [
+    {
+      "from": "0814B",
+      "to": "0814D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n443",
+      "source": "archive n443, corners cut / 814; Google Lyon LN69JIR37F8C PA813",
+      "found": "Read from 16. MAG. Sanctus Augustinus on. Archive coluber (0814C), our Latin coluter: patch. VL 13-15 recovered; 1-12 left to S24. NOTAE: checked zero."
+    },
+    {
+      "from": "0815A",
+      "to": "0816D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n444",
+      "source": "archive n444, corners 815 / 816; Google Lyon LN69JIR37F8C PA815",
+      "found": "No word differs. VL 1-23 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0817A",
+      "to": "0818D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n445",
+      "source": "archive n445, corners cut / 818; Google Lyon LN69JIR37F8C PA817",
+      "found": "No word differs. VL 1-20 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0819A",
+      "to": "0820D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n446",
+      "source": "archive n446, corners 819 / 820; Google Lyon LN69JIR37F8C PA819",
+      "found": "No word differs. VL 1-39 recovered; right edge of the foot read on Lyon and Michigan. NOTAE: checked zero."
+    },
+    {
+      "from": "0821A",
+      "to": "0822D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n447",
+      "source": "archive n447, corners cut / 822; Google Lyon LN69JIR37F8C PA821",
+      "found": "No word differs. VL 1-29 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0823A",
+      "to": "0824D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n448",
+      "source": "archive n448, corners 823 / 824; Google Lyon LN69JIR37F8C PA823",
+      "found": "A comma after the Greek at 0824B is wanting in our Latin: patch. VL 1-14 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0825A",
+      "to": "0826D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n449",
+      "source": "archive n449, corners cut / 826; Google Lyon LN69JIR37F8C PA825",
+      "found": "malitiam with broken type (0826B), our Latin mantiam: patch. VL 1-9 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0827A",
+      "to": "0828D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n450",
+      "source": "archive n450, corners 827 / 828; Google Lyon LN69JIR37F8C PA827",
+      "found": "No word differs; right edge of 828 read on Lyon. VL 1-15 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0829A",
+      "to": "0829B",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n451",
+      "source": "archive n451, corners cut / 830; Google Lyon LN69JIR37F8C PA829",
+      "found": "Read as far as intentionis nostrae suppetunt. No word differs. VL 1-5 recovered; 6-15 (from 17. DISC. Habeo sane on) left to S26. NOTAE: checked zero."
+    }
+  ]
+}
