@@ -121,3 +121,5 @@ Turn counts equal the setup's (Book I 183 / 185, with M. 0494A, 0512B and D. 049
 - **S13 DONE** (0.41M; 171 rows, all placed; 4 `[cj:]`, 7 `[var:]`; patch 0636B *quis dicat*). **Round 5 = 1.21M for 17.4K words.** Coordinator read 0634B–0635B, 0640A–B, 0643C, 0645C–D, 0646D–0647C: all four `[cj:]` CONFIRMED (*unigenito, secula, Haec enim, mensura*). Rulings for R5:
   (r) 0634D *vocabulum est absentia totius essentiae*: `[cj: read *absentiae*, "the word for the absence"]` (parallel *privationis nomen*). (s) Wis 11:18 "out of formless matter" here (beside *de nihilo*): stands. (t) no em dashes in the English: parentheses, as Books I–II (0647B).
 - **Harmonise R5** (Opus) opened: 0000–0015.
+- **Harmonise R5 DONE** (64 replacements, 7 errors of sense; GLOSSARY § R5). Decisions: 1. ruling (n) for 0664B WITHDRAWN, S14's wording back ("just as for that Word, in which they were, there was not, when they were not": ours could be read as Arian); 2, 3, 5 as applied; 4 to the blind reader.
+- **Round 6: S15–S17 (Opus) opened.**

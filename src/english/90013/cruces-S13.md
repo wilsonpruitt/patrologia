@@ -103,3 +103,12 @@ Printed text on the archive n354–n362 and Google Lyon PA633–PA649. No existi
 | substituere · praesubstituere | establish · pre-establish | 9183 |
 | torquere | rack | |
 | idem ipse · id ipsum | the selfsame · the selfsame, the very same | |
+
+## After harmonising (R5)
+Changed since the entries above were written; the English and this section stand where they differ.
+- **0634D** *vocabulum est absentia*: now `[cj:]` (coordinator's ruling r). The English of the printed word stays.
+- **0638C** *aut ista … honorificetur*: singular, so *ista* is the question (*hac quaestione*, four lines up): "this question" (was "these things").
+- **0639A** *accidentibus absoluta*: "loosed from", as Books I–II and 0651D, 0658B. **0648B** *orbis absoluti* stays "perfect orb": the finished sphere; an exception.
+- **0643B** *dicatur, non quasi …*: one verb, "is spoken of not as though into things which already were, before …".
+- **0638B, 0647B–C** *sibimet*: "to one another".
+- **0641B, 0647B** the dashes of the print are parentheses in the English (ruling t).

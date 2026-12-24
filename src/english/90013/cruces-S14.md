@@ -100,3 +100,13 @@ Not marked: 0652A Wis 11:21, reported in indirect speech.
 | pedetentim · gradatim | foot by foot · step by step | |
 | praelibamen | foretaste | |
 | ratiocinabilius | with better reasoning | |
+
+## After harmonising (R5)
+Changed since the entries above were written; the English and this section stand where they differ.
+- **0650B** *quia ultra nihil est summum bonum superessentiale*: the apposition is now next to its noun, "because beyond it, the highest superessential good, there is nothing". The former order ("there is nothing, the highest superessential good") could be read as calling the good nothing, which he does not say here.
+- **0660B** ruling (o): "since through itself it is invisible, and in the forms draws its origin from …". It makes one subject of the two verbs, where the entry above gave *invisibilis* to matter.
+- **0662D** *incorporali* now stands by its noun: "in incorporal matter considered through itself, that is, without form and colour". A semicolon before *accordingly*; the print has a comma.
+- **0664B** ruling (n): *Verbum* is the subject of the second *non erat*, "just as that Word, in which they were, was not, when they were not". The sense is that there was no time when the Word was and they were not; it does not say that the Word once was not.
+- **0659C** *certo corpore*: "a definite body" ("fixed" would say that it did not move).
+- **0649D** *rudis jam*: "then untaught" (was "still untaught").
+- **0661B** dashes are parentheses (ruling t). *in infinitum* "to infinity" · *connumerare* "count" · *petere* "make for".

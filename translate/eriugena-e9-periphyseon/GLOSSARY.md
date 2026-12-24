@@ -331,3 +331,49 @@ New or changed rows only. §§ R2 and R3 stand otherwise. These override the TER
 | *ut ita dicam* · *praecipere* | so to say · command |
 | *altitudo* of God set against "above all things" (0590B) | depth ("height" elsewhere) |
 | *vestigium* · *expers* · *obnoxius* · *subjectus* | footprint · without share of · liable to · subject to |
+
+## R5. BOOK III, FIRST PART (round-5 harmoniser, 2026-12-24; chunks 0000–0015). S15–S19 and R6 follow this
+New or changed rows only. §§ R2, R3, R4 stand otherwise. These override the TERMS tables in `cruces-S12`–`S14.md`. Reasons and counts: `HARMONISE-R5.md`.
+
+### Nothing, and eternal and made
+| Latin | English |
+|---|---|
+| *nihil, nil, nihilum* | nothing: one word for the name, the subject and the denial; no article, no capital, never "nothingness" |
+| *de nihilo* · *de omnino nihilo* · *ad, in nihilum* · *ex non existentibus* | out of nothing · out of altogether nothing · to nothing · from things not existing |
+| *erat, quando non erant* · *non erat, quando non erant* | **there was, when they were not** · **there was not, when they were not**. No "time" added, comma kept. With an expressed subject (0664B *Verbum*): "that Word … was not, when they were not" |
+| *priusquam fierent, non erant* · *semper (non) erant* | before they were made, they were not · they always were (were not) |
+| *factus, facta* beside *aeternus* · *factura* | made · making |
+| *in infinitum* (with a verb of motion or extent) | **to infinity** ("infinite" for *infinitus*) |
+| *in omnibus fit, creatur* | is made, is created in all things |
+| *causativum* · *causalis* | thing caused · causal |
+
+### Participation, virtue
+| Latin | English |
+|---|---|
+| *participans* · *participatum* · *participatio* | partaking · partaken of · participation |
+| *assumptio* (in the definition of participation) · *mansio* · *permansio* | **assumption** · abiding · remaining |
+| *datio* · *datum* · *donatio, donum* · *dare* · *donare* | giving · thing given · gift · give · bestow |
+| *virtus* | power; "virtue" 0631B–0632B and of morals |
+
+### Numbers
+| Latin | English |
+|---|---|
+| *binarius, ternarius, quaternarius, senarius* | the number two, three, four, six ("the ternary" only of a triad, as Books I–II) |
+| *terminus* (of numbers) · otherwise | **term** · bound |
+| *numerare* · *computare, connumerare* | number · **count** |
+| *pariter par, pariter impar, impariter impar* | evenly even, evenly odd, oddly odd |
+| *vis · potestas · actus · opus* | force · might · act · work |
+| *duplex, triplex · multiplex* | double, triple · multiple (of numbers), manifold |
+
+### Single words, brought back to Books I–II
+| Latin | English |
+|---|---|
+| *penitus* · *omnino* | utterly · altogether |
+| *dignoscere* · *arbitrium* | discern · choice |
+| *absolutus (ab)* · *orbis absolutus* | loosed from · perfect orb |
+| *duce* (*Deo, theologia*) | being our (my, thy) guide |
+| *stultitia* · *excedere* · *sentio* (of what one sees in the other) | folly · exceed · perceive |
+| *petere* (of motion) · (of asking) | make for · beg |
+| *sibi, sibimet* of two things opposed | to one another |
+
+No em dashes in the English: parentheses.

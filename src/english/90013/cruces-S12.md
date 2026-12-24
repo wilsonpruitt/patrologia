@@ -62,3 +62,11 @@ Plates: archive n347, n349–n354; Google Lyon `LN69JIR37F8C` PA619–PA633, eve
 | diastemata | *diastemata* | his Greek in Latin letters |
 | largitas · alveus · porus · meatus | largess · channel · pore · course | |
 | Physica · morum disciplina | Physics · the discipline of morals | |
+
+## After harmonising (R5)
+Changed since the entries above were written; the English and this section stand where they differ.
+- **0632A** *Quae species in tantum patet, in quantum … intellectuali naturae porrigitur*: now "stretches as far as … is extended **to** the intellectual nature" (was "lies open so far as … for").
+- **0631B** *secundum suam proportionem* goes with *participationis*: "without share, according to its proportion, of the participation".
+- **0630C** *numerorum terminos*: "terms of numbers", as 0655A. **0631A** *assumptio*: "assumption", as 0644B–C, where he defines participation again by the same word.
+- **0633D** *de natura … excogitari*: "concerning the nature", not "out of" it.
+- *dignoscere* "discern" · *penitus* "utterly" · *arbitrium* "choice" · *Deo duce* "God being our guide" · *unum et id ipsum* "one and the very same": as Books I–II.
