@@ -150,3 +150,6 @@ Turn counts equal the setup's (Book I 183 / 185, with M. 0494A, 0512B and D. 049
 **MEASURED COST, Book III (45.7K words): 4.97M** = Opus 4.70 (stints 3.15 · harmonise 0.90 · blind reads 0.65) + Sonnet 0.27. Opus = 103K per 1,000 words. IV ≈ 4.8M, V ≈ 6.6M all in.
 - ⬜ Wilson: DRAFT About → strip → `englishState: "ours"` on 90013 in `data/pl-pieces.json` + `--pieces-only` → last lines of Books I and II's Abouts ("Book III is here too; Books IV and V are to follow", with links) → rebuild all three → ONE deploy → push.
 - NEXT after that (Wilson's order): Maximus Letters B, C (rights), E → rebuild Maximus Vol. I → then Book IV, own go.
+
+## ✅ BOOK III LIVE 2026-12-24 (Wilson: "Yes") — dpl_A3bgPqgSVyhaCV3vsj8CJ5Ji9aqU; live = local for I, II, III and the cruces page.
+- NEXT: Maximus Letters B, C, E + Vol. I rebuild (price first). Book IV (90014) after that, own go.
