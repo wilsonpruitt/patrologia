@@ -155,3 +155,8 @@ Turn counts equal the setup's (Book I 183 / 185, with M. 0494A, 0512B and D. 049
 - NEXT: Maximus Letters B, C, E + Vol. I rebuild (price first). Book IV (90014) after that, own go.
 
 ## BOOK IV (90014) OPENED 2026-12-24: GO (Wilson "Ok on both", ≈5.1M: Opus ≈4.7M + Sonnet ≈0.4M). 42 chunks, 43,861 words, 166 turns (83 / 83, no double names), stints S20–S27 (`STINTS-IV.tsv`). Ends at a LOCAL build.
+
+## Book IV letter check (2026-12-24)
+- Free sweep of 42 chunks, then ONE Sonnet reader on 174 disputed words (0.10M). 23 broken type, 20 differences; **15 patches** in `data/tei-patches/90014.json` (0767A *fateri*, 0777 *deserere*, 0783 *instabilitas*, 0792 *secundam*, 0798 *sine nuptiis*, 0806A *certa*, 0818 *Origenem*, 0858 *captivitate* …); re-chunked.
+- Left as our file has them, plate misprints in every copy (E12): 0751 *moretur* for *movetur*, *qni*, 0775 *vei*, 0791 *hobet*, 0841 *noc*. Stops left alone: 0805D *eam.*, 0840D *passionibus.*
+- ⬜ S24: 0812D/0813A *bono-|ram*? read the second half on the plate (*bonorum* expected).

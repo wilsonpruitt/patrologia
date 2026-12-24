@@ -1,0 +1,96 @@
+{
+ "idno": "90014",
+ "note": "Book IV of 9177 (piece, cut div): applied to the slice.",
+ "patches": [
+  {
+   "col": "0767A",
+   "find": "essentiae lateri. Sed quid",
+   "replace": "essentiae fateri. Sed quid",
+   "why": "Lyon, archive and Michigan agree: lateri construes with nothing"
+  },
+  {
+   "col": "0774",
+   "find": "quod <hi>V</hi> eritas dixit",
+   "replace": "quod Veritas dixit",
+   "why": "Lyon, archive and Michigan agree: one word"
+  },
+  {
+   "col": "0777",
+   "find": "insitam descrere, et",
+   "replace": "insitam deserere, et",
+   "why": "Lyon, archive and Michigan agree"
+  },
+  {
+   "col": "0781A",
+   "find": "fronte Genescos,",
+   "replace": "fronte Geneseos,",
+   "why": "Lyon, archive and Michigan agree (e and o broken)"
+  },
+  {
+   "col": "0781B",
+   "find": "descriptam\nincuntanter asserit",
+   "replace": "descriptam\nincunctanter asserit",
+   "why": "Lyon, archive and Michigan agree"
+  },
+  {
+   "col": "0783",
+   "find": "accidentium\ninstabilitatis, <hi>",
+   "replace": "accidentium\ninstabilitas, <hi>",
+   "why": "Lyon, archive and Michigan agree"
+  },
+  {
+   "col": "0792",
+   "find": "sine sensu, secundum vero nutritivam",
+   "replace": "sine sensu, secundam vero nutritivam",
+   "why": "Lyon, archive and Michigan agree"
+  },
+  {
+   "col": "0798",
+   "find": "quomodo esset fine\nnuptiis",
+   "replace": "quomodo esset sine\nnuptiis",
+   "why": "Lyon, archive and Michigan agree"
+  },
+  {
+   "col": "0806A",
+   "find": "jam esset certe\nsecuritas",
+   "replace": "jam esset certa\nsecuritas",
+   "why": "archive and Michigan certa; Lyon's last letter worn"
+  },
+  {
+   "col": "0818",
+   "find": "in hoc Originem reprehendat",
+   "replace": "in hoc Origenem reprehendat",
+   "why": "Lyon, archive and Michigan agree"
+  },
+  {
+   "col": "0820",
+   "find": "lignum vero vitae.</hi>",
+   "replace": "lignum vero vitae</hi>",
+   "why": "Lyon, archive and Michigan agree: the stop stands after the Greek"
+  },
+  {
+   "col": "0833A",
+   "find": "in ipso creatum;\nin quo",
+   "replace": "in ipso creatum,\nin quo",
+   "why": "Lyon and Michigan; archive clipped"
+  },
+  {
+   "col": "0847",
+   "find": "ex paccatricis\n",
+   "replace": "ex peccatricis\n",
+   "why": "Lyon, archive and Michigan agree"
+  },
+  {
+   "col": "0855",
+   "find": "omnisque mentis-conceptio, puraque",
+   "replace": "omnisque mentis conceptio, puraque",
+   "why": "archive and Michigan two words; Lyon only a stray tick"
+  },
+  {
+   "col": "0858",
+   "find": "Aegyptiaca\ncaptivate servituteque",
+   "replace": "Aegyptiaca\ncaptivitate servituteque",
+   "why": "Lyon = TEI, no word; later state captivitate"
+  }
+ ]
+}
