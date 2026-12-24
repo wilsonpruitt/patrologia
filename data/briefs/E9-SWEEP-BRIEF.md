@@ -16,3 +16,8 @@ sense-changing rows quoted, what the method cannot see, anything odd about the p
 ## Added after Book I (binds for Books II–V)
 **The base is Google Lyon `LN69JIR37F8C` (`pg=PA<odd col>`), the earlier state of the plates, which our TEI follows.** The archive scan, Michigan and Princeton share a later, corrected state. A difference counts as P only if Lyon differs from
 our file, or if Lyon = our file but the reading does not construe and the later state's does (say which). Where Lyon = our file and it construes: no patch, one row `state` in the TSV. Book I: 18 of 29 patches had to be withdrawn for want of this.
+
+## Book II (text 90012, opened 2026-12-23)
+Columns 0523D–0620A, `src/latin/90012/`, 36 chunks. Slice = `cut: "div"` record 90012 in `data/pl-pieces.json`. Leaves 601/602 and 613/614 are missing from the archive scan: Lyon only.
+Known, not a finding: DISC. named twice running at 0552C and 0554C (so on the plate). Outputs `LETTER-SWEEP-II.md` + `.tsv`, `reports/SWEEP-PATCHES-II.json`.
+Also write `SETTLE-S06.tsv` … `SETTLE-S11.tsv` (the `?`, `B` and `D` rows by stint, columns in `STINTS-II.tsv`), same columns as `SETTLE-S01.tsv`. Look at every flagged spot yourself or through a reader: "not pictured" is not a verdict.

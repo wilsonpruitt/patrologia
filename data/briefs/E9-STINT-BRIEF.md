@@ -60,3 +60,13 @@ No sub-agents, commits or paid API. Scratchpad: your own folder only. Do not sto
   Lyon = our file: keep our file, note it in one crux line, no patch. A mark missing on archive, Michigan and Princeton is ONE printing's fault, not three witnesses.
 - **`GLOSSARY.md` § R1 is the settled list**, over any TERMS block in `cruces-S01..S03.md`. Read `HARMONISE-R1.md` and the English of the two chunks before your range.
 - A double or missing negative that makes him deny his own argument is reported with a proposed `[cj:]`, not silently carried.
+
+## Book II (text 90012; stints S06–S11, `STINTS-II.tsv`; opened 2026-12-23). Overrides what stands above where they differ
+- **GO: Wilson 2026-12-23, Opus.** Files: `src/latin/90012/` → `src/english/90012/NNNN.md`, `cruces-S06.md` …, `data/briefs/90012-PLATE-NOTES-SNN.tsv`, `90012-PLATE-READS-SNN.json`, `90012-PENDING-TEI-PATCHES-SNN.md`.
+- `GLOSSARY.md` §§ H, R1 and **R2** bind (R2 last word). Read `HARMONISE-R2.md`, and in Book I (`src/english/90011/`) chunks 0000, 0014 and 0024 for the voice. Book I is live: its wording is the standard.
+- Letters: Lyon first, then the archive scan. The later state of the plates is one witness, however many scans show it. Note rows: copy the FORM of `data/briefs/90011-PLATE-NOTES-S05.tsv`.
+- **What Book I's blind readers caught:** *cui opponitur nihil* = "the opposite of which is nothing" (nothing IS its opposite), never "to which nothing is opposed"; *non mireris* governs every clause that hangs on it; *num* stays neutral when the answer turns out yes;
+  *Quid enim? …* may be one question; *atqui* "now" before a minor premise; a future (*non erit locus*) is a future; a qualifier (*aliquo modo*) dropped after a negative changes the doctrine. Re-read every negative sentence once more, after the chunk is done, against the Latin alone.
+- **`[cj:]`:** English renders the PRINTED words, marker right after. Propose, do not hold back, where the print makes him contradict his own argument; say why in the cruces.
+- S06 opens on n300, shared with Book I's end (0524B): notes keyed above "INCIPIT LIBER SECUNDUS" are done. S11 ends at 0620A on n347, where Book III opens: leave its notes.
+- **Trinity vocabulary (Book II's own): propose one English for each of** *processio, generatio, substantia* (= ὑπόστασις or οὐσία), *persona, principium, primordiales causae, intellectus / ratio / sensus* (νοῦς, λόγος, διάνοια), *imago / similitudo*, *Filioque* phrases: list them under TERMS with ⚑.
