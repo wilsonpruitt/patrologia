@@ -1,0 +1,12 @@
+{
+ "idno": "90015",
+ "note": "Book V of 9177 (piece, cut div): applied to the slice.",
+ "patches": [
+  {
+   "col": "0870B",
+   "find": "inventiones humanis usibus manifestat. DISC\nHuic responsioni",
+   "replace": "inventiones humanis usibus manifestat.</p>\n<p> DISC Huic responsioni",
+   "why": "speaker turn given its own paragraph (DISC without its stop in our file: the stint checks the plate); layout only"
+  }
+ ]
+}

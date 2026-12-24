@@ -192,3 +192,5 @@ Turn counts equal the setup's (Book I 183 / 185, with M. 0494A, 0512B and D. 049
 
 ## ✅ BOOK IV LIVE 2026-12-24 (Wilson: "Yea") — dpl_8KScUaigUzNX2gs46AZCQR6YZ5J2; ours; Abouts of I–III link to it; Book II 0575B "unwise". Live = local for I–IV.
 - NEXT: Book V (90015, 60.3K words, ≈7M), own go.
+
+## BOOK V (90015) OPENED 2026-12-24: GO (Wilson "Yes", ≈7M: Opus ≈6.9M + Sonnet ≈0.1M). 49 chunks, 60,277 words, 115 MAG. / 114 DISC. turns (0911D DISC. twice; 0870B *DISC* run in, given its paragraph), stints S28–S38 (`STINTS-V.tsv`), rounds 11–14. Ends at a LOCAL build.

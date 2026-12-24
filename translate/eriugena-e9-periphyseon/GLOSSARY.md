@@ -565,7 +565,7 @@ New or changed rows only. §§ R2–R9 stand otherwise. These override the TERMS
 | ***vir ejus, tuus*** in Scripture · *vir* in his argument | **her, thy husband** · male ("the male, that is, the mind") |
 | *figmentum* · *figmentum Dei* expounded by *formatio* | figment · fashioning (0852B–0853A only) |
 | *sopor* · *dormitus* · *limus* · *scissura* | deep sleep · sleeping · slime · cutting |
-| *terra* (Gen 3; Matt 5:4) · *pulvis* · *terra viventium, repromissionis* | earth · dust · land |
+| *terra* (Gen 3; Matt 5:4) · *pulvis* · *terra viventium, repromissionis* | earth · dust · **earth of the living, of promise** (blind read C: they are proof texts for *terra*) |
 | *aerumna* · *tristitia* · *anxietas* · *egestas* | hardship · sadness · anxiety · want |
 | *imbecillitas* · *infirmitas* · *medietas* · *internuntius* | weakness · infirmity · mediacy · go-between |
 | *solutio, solvere* · *restitutio* · *reditus* · *reversio, reverti* · *regredi* | loosing, loose · restitution · return · reversion, revert · go back |

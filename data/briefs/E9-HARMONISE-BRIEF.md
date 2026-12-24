@@ -29,3 +29,6 @@ Write `HARMONISE-R<n>.md` and GLOSSARY `## R<n>` (short: new or changed rows onl
 
 ## Rounds 8–10 (Book IV = text 90014). R8: chunks 0000–0015 (S20–S22) · R9: 0016–0029 (S23–S25) · R10: 0030–0041 (S26–S27), then the whole Book
 Same task, `src/english/90014/`. GLOSSARY §§ R2–R7 bind; Books I–III as published are the standard (do not edit them). Apply RUN.md's rulings under the stints of your round. Man, image and likeness, conception and cognition, Paradise first (R8). Write `HARMONISE-R<n>.md` and GLOSSARY `## R<n>` (short: new or changed rows only). R10 also ends with ten to fifteen passages of Book IV to test. Final reply: decisions needed first.
+
+## Rounds 11–14 (Book V = text 90015). R11: chunks 0000–0014 (S28–S30) · R12: 0015–0027 (S31–S33) · R13: 0028–0040 (S34–S36) · R14: 0041–0048 (S37–S38), then the whole Book
+Same task, `src/english/90015/`. GLOSSARY §§ R2–R10 bind; Books I–IV as published are the standard (do not edit them). Apply RUN.md's rulings under the stints of your round. R11 settles the words of the return first (stint brief, Book V). Write `HARMONISE-R<n>.md` and GLOSSARY `## R<n>` (short: new or changed rows only). R14 also ends with twelve to fifteen passages of Book V to test, and a list of any wording in live Books I–IV that Book V shows to be wrong. Final reply: decisions needed first.
