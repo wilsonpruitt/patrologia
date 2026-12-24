@@ -72,3 +72,5 @@ Proofs only: KDP is its own OK per volume.
 - 2026-12-23: **Vols III–VI PROOFS, first build** (≈0.20M for the four): III 359 pp, IV 426, V 429, VI 345; with I 193 and II 416 = **2,168 pp in all**. Coordinator viewed all 16 figure pages, 13 body pages per volume, the six covers. Fails accepted: 7789 f01 ≈4.9 pt (caption gives every label).
   `[cj:]` endnotes reworded in all six ("Migne prints *a*, translated here; the sense calls for *b*"): the first wording ("the translation reads") was the coordinator's error. Small fixes running: IV title, VI contents, three headings in III, 7781 f03 out.
   ⬜ Wilson: *On Division* and *On Definition* are each ONE paragraph of 25–35 pages, as Migne prints them: break them for readers?
+- 2026-12-23: **ALL SIX PROOFS DONE** (193 / 416 / 359 / 426 / 429 / 345 = 2,168 pp; `~/wroot-press/boethius/`, 1b622ed6). Small fixes in: IV title, VI contents, 22 all-caps headings in III styled, 7781 f03 out, bare-numeral notes shortened. Accepted fails: 7748 f137, 7789 f01.
+  Next is Wilson's: read; preface; back covers; tracings; paragraph breaks in *On Division* / *On Definition*. EPUBs not built. KDP = own OK per volume.

@@ -1,4 +1,4 @@
-## ▶ 2026-12-23 — (1) Eriugena E9 *Periphyseon* **BOOK I (90011) BUILT LOCALLY**, preflight 13/13, 3.93M; ⬜ Wilson: About + ours + deploy + push, then go for Book II (≈4.1M). Record `translate/eriugena-e9-periphyseon/RUN.md`. (2) Boethius in PRINT: Vols I + II proofs done, III–VI building (`~/wroot-press/boethius/`, log in `translate/BOETHIUS-PRINT-PLAN.md`).
+## ▶ 2026-12-23 — (1) Eriugena E9 *Periphyseon* **BOOK I (90011) BUILT LOCALLY**, preflight 13/13, 3.93M; ⬜ Wilson: About + ours + deploy + push, then go for Book II (≈4.1M). Record `translate/eriugena-e9-periphyseon/RUN.md`. (2) Boethius in PRINT: ALL SIX proofs done (`~/wroot-press/boethius/`, log in `translate/BOETHIUS-PRINT-PLAN.md`).
 
 ## ▶ 2026-12-23 — D3 7748 *De musica* LIVE (dpl_CzmDUhzqcCgrRRxESXjNJ44SFzNR), ours, pushed (≈6.1M). The Boethius queue is COMPLETE. Record `translate/boethius-d3/RUN.md`
 
