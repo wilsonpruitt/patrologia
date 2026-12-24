@@ -9,7 +9,7 @@
   "volume": 122,
   "colFirst": "0439",
   "colLast": "0524B",
-  "sourceWords": 30941,
+  "sourceWords": 30940,
   "sourceNotes": 0,
   "sourcePbMarks": 330,
   "chunkCount": 31,
@@ -124,7 +124,7 @@
         "10.",
         "11."
       ],
-      "words": 800,
+      "words": 799,
       "noteCount": 0,
       "incipit": "Horum autem exempla si quaeris, ab eodem Maximo"
     },
@@ -486,7 +486,7 @@
         "51.",
         "52."
       ],
-      "words": 730,
+      "words": 729,
       "noteCount": 0,
       "incipit": "Descripta igitur, inquit, οὐσία, quoniam definiri non potuit"
     },
@@ -716,5 +716,20 @@
       "noteCount": 0,
       "incipit": "Et haec est cauta et salutaris et catholica"
     }
-  ]
+  ],
+  "plateNotes": {
+    "source": "data/plate-notes/90011.tsv",
+    "rows": 974,
+    "injected": 973,
+    "byLayer": {
+      "cn": 0,
+      "vl": 958,
+      "fn": 6,
+      "vl-prose": 9
+    },
+    "trimmedAnchor": 6,
+    "headAnchored": 0,
+    "skipped": 1,
+    "sequenceOk": true
+  }
 }

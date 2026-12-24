@@ -130,7 +130,7 @@
   *rationabiliter* "rationally"; *rationabilitas* "rationality". If a sentence sets the two against each other, log a crux.
 - All other PROPOSED rows stand for round 1; the harmoniser may move one with a reason.
 
-## R1. SETTLED by the round-1 harmoniser (2026-12-23): follow this in S04–S05 and after
+## R1. SETTLED by the round-1 harmoniser (2026-12-23). SUPERSEDED by § R2 below, which repeats every row that still holds
 It overrides the stints' TERMS tables. Reasons and counts: `HARMONISE-R1.md`.
 
 | Latin | English |
@@ -168,3 +168,81 @@ It overrides the stints' TERMS tables. Reasons and counts: `HARMONISE-R1.md`.
 | *ad aliquid* · *ad* · *sursum, deorsum* | "towards something" (the category only) · toward · upward, downward |
 | *fieri* | be made (beside *facere, creare*); come to be, come about elsewhere |
 | *abdicatio, abdicativa* · *individuus* | disavowal, disavowing · individual |
+
+## R2. THE LIST for Books II–V (round-2 harmoniser, 2026-12-23; checked over all 31 chunks of Book I)
+It replaces § R1 and every stint's TERMS table. § H still binds. Tables A–E above hold where this list is silent. **Bold** = new or changed since § R1.
+
+### Connectives, questions, formulas
+| Latin | English |
+|---|---|
+| *ac per hoc* · *ideo, propterea* · *proinde* · *unde, hinc* | and through this · for this reason / therefore · accordingly · hence |
+| *igitur, ergo* · *itaque* | therefore, then · then, and so, therefore (free) |
+| *nihil aliud nisi / quam* · *nihil aliud praeter* · *non aliter, alibi, aliunde nisi* · *non aliam ob causam nisi* | nothing other than (never **"no other thing"**, "nothing else", "except") · nothing other besides · not otherwise / nowhere else / from no other source than · **for no other cause than** |
+| *non nisi* with a genitive (*accidentia non nisi essentiae esse*) | **do not belong except to** |
+| *nullo modo* · *nequaquam* | **in no way** (also alone, as an answer) · by no means |
+| *verbi gratia, exempli gratia* · *item, similiter* · *iterum* | for example · likewise (both; *similiter* "alike" beside a verb of being or doing) · again |
+| *hoc est, id est, scilicet, videlicet* · *hujusmodi* · *id genus* | that is · of this kind · of that kind |
+| *Num, Numquid* · *Nonne* · *Quid enim?* · *Quid igitur?* | Can it be that …? (a plain question where yes is expected or *an* follows; "whether" in an indirect one) · … not …? · For why? · What then? |
+| *velim, vellem* · *peto* · *quaeso* · *precor* · *posco* · *postulo* · *oro* · *supplico* | I would wish (thee to …) · I beg · I pray thee · I entreat · **call for · demand · implore · beseech** |
+| *sane* · *profecto* · *utique* · *imo* · *plane* · *Satis plane* | indeed ("Surely" alone) · assuredly · certainly · nay · plainly · **Plainly enough** |
+| *veluti, quasi* · *quodammodo* · *aliquo modo* | as it were, as though · in a certain way · in some way |
+| *in quantum … in tantum* | so far as (as far as) … so far |
+
+### Knowing, seeing, judging
+| Latin | English |
+|---|---|
+| *cognoscere* · *cognitio* · *notitia* · *agnoscere* · *incognitus* | know · cognition · notion · recognise · uncognised |
+| *perspicere* · *percipere* · *conspicere* · *inspicere* · *intueri* · *aspicere* · *respicere* · *contemplari* | see clearly ("see" beside *clare, plane*; **"acutely and clearly seen"**) · perceive · behold · observe, look into · look, look upon · look at · regard · contemplate |
+| *contuitus* · *intuitus* · *obtutus* · *aspectus* | gaze · look · beholding · aspect |
+| *clare, luculenter* · *perspicuus, perspicue* · *lucescere* · *(e)lucere* | clearly · **perspicuous, perspicuously** · **dawn on** · shine (out) |
+| *arbitror · aestimo · existimo · puto · opinor · reor · censeo · judico* | reckon · esteem · deem · suppose · think · take it · be of opinion · judge |
+| *sententia* (a view; a legal one) · *opinio* | judgement (sentence) · opinion |
+| *suadere* · *suasio* · *persuadere* · *insinuare* | urge (also in the passive: **"has been urged upon me"**) · **urging** · persuade · **intimate** |
+| *argumentum* · *argumentatio* · *ratiocinatio* · *disputatio* | **argument · argumentation · reasoning · disputation** |
+| *conficere* (argument; things) · *concludere* (argument; place) | make out · make up; conclude · enclose |
+| *probabiliter* · *verisimilis* · *ratus* · *inconcussus* | **as probable** (never "probably") · like the truth · valid · **unshaken** |
+| *ad purum (deducere, dignoscere)* | **to purity** (he plays on *puritas*, 0496–0499); at 0463D "clearly made out" |
+| *(non) incongrue* · *(non) absurde* | **(not) incongruously** · (not) absurdly |
+| *fallere* · *decipere* · *oblivio* | **deceive · beguile · oblivion** |
+| *resistere, obsistere* · *obstare* · *obstrepere* · *reluctari* | **resist · stand against · clamour against · struggle** |
+
+### Being, the categories, motion
+| Latin | English |
+|---|---|
+| *agere, agi* · *pati* (verb, gerund) · ***passio*** · *passibilis, impassibilis* | act, be acted upon · suffer, suffering · **passion, everywhere, the category included** · **passible, impassible** |
+| *facere, fieri* · *faciens, factum* · *factor* | make, be made (*fieri* "come to be, come about" away from *facere, creare*) · **the one making, the thing made** · maker |
+| *actus* · *actio* · *operatio* · *opus* | **act · action · operation · work** |
+| *virtus* · *vis* · *potentia* · *possibilitas* · *potestas* | **power** (virtue, of morals) · **force · potency · possibility · might** (*Potestates*, the order of angels, "Powers") |
+| *quantum, quale* · *quantitas, qualitas* | **a quantum, a quale** · quantity, quality |
+| *ousia* and its cases in Latin letters | ***ousia*, *ousiae*, *ousiades*, *ousias***, italic; Greek stays Greek |
+| *status, stare* · *statio* · *motus* · *quies* · *immobilis, mobilis* · *volvi, revolvi* | standing, stand · **station** · motion · repose · immobile, mobile · turn, **be revolved** |
+| *terminus, terminare* · *limes* · *finis* · *ambitus* · *extremus* · *novissimus, ultimus* | bound · **limit** · end ("limits" only for *fines circumpositi*, 0471C) · compass · extreme · last |
+| *certus* (bounds, places, times, modes, **formulas**) · (of knowledge, reasons) | fixed · certain. *quidam* is "a certain": never let *certus* read so |
+| *corporeus* · *corporalis* · *incorporeus* · *incorporalis* | corporeal · corporal · incorporeal · incorporal |
+| *conditio* (act; state) · *conditor, conditrix* · *creatrix* | founding (condition) · founder, foundress · creatrix |
+| *per se* · *in se* · *id ipsum, idipsum* | through itself · in itself · **the selfsame** (as a name of God or of the unchanging), that very thing |
+| *circa* (what stands around οὐσία) · otherwise | around · about |
+| *ad aliquid* · *ad* · *sursum, deorsum* | "towards something" (the category only) · toward, to · upward, downward |
+| *redire* · *reverti* · *progredi* · *procedere* · *manare, emanare* · *progressio* | **return** (never "go back") · revert · **go forward, go forth** · proceed · **flow, flow forth · progression** |
+| *separare* · *separatim* · *segregare* · *discernere, discretus* · *solvere* | **separate · separately · set apart · discern, discrete** · loose |
+| *coitus* · *concursus* · *conventus* · *copula, copulare* · *connexio* | **coming together · concourse · meeting** · coupling, couple · **connexion** |
+| *forma* · *species* · *ornatus* · *informitas* | form · species · **adornment** · formlessness |
+| *individuus* · *vertibilis* · *solubilis* | individual · **vertible · soluble** |
+
+### God, love, speech
+| Latin | English |
+|---|---|
+| *appetere* · *appetitus* · *desiderare* · *velle* | seek · appetite · desire · **will** |
+| *amare, amor, amabilis, amatorius* · *diligere, dilectio, dilectum* | **love, lovable, amatory · cherish, dilection, cherished** |
+| *superare* · *exuperare, excedere* · *supergredi* · *superascendere* | surpass · exceed · go beyond · **ascend above** |
+| *excessus (mentis)* | **"excess of mind"** (9180, 9184); "ecstasy" for *excessus* alone in Maximus (9183) |
+| *proprie* · *translative, translate* · *translatio* · *revera* | properly · by transfer · transfer · **in truth** |
+| *verbum* · *nomen* · *vocabulum* · *vox* · *sermo* · *significatio* | word (**"verb"** where he sorts verbs of acting and suffering) · name · **term** · voice · speech ("Discourse" as a title) · **signification** |
+| *affirmare, firmare* · *abdicatio, abdicativa* | **affirm** · disavowal, disavowing |
+| *catafatica, apofatica* · *theoria* · *sophia* | italic, as he spells them |
+| *opprimere* · *coartare* | **oppress · constrain, confine** |
+| *caelestis* · *herba* · *spatium* · *amplitudo / latitudo* · *futurus* · *mirari* · *pollere* · *merito · recte · jure* | heavenly · herb · space · amplitude / breadth · future · wonder · be strong in · deservedly · rightly · by right |
+
+**Shared quotations.** Dionysius and Maximus: take our 9182, 9183, 9184 where the Latin is the same, but this list decides any word he argues from in the next lines.
+**`[cj:]`:** the English renders the printed words, and the marker follows them at once.
+**Left free on purpose:** *dum* (while, when; "since" where it is causal and "while" would mislead) · *itaque* · *vires* "powers" of human strength.

@@ -136,7 +136,7 @@
   },
   {
    "col": "0495A",
-   "find": "In normes quoque eos",
+   "find": "In\nnormes quoque eos",
    "replace": "Innormes quoque eos",
    "why": "S04: one word broken at the line end, hyphen printed on neither copy (Innormes, quasi sine norma)"
   }

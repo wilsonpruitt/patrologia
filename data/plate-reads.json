@@ -48442,6 +48442,509 @@
     }
    ]
   },
+  "90011": {
+   "series": "pl",
+   "volume": 122,
+   "scan": "archive.org patrologiaecurs113unkngoog, https://archive.org/download/patrologiaecurs113unkngoog/page/n<LEAF>.jpg (4309x6684, bitonal)",
+   "page_map": "[S01] translate/eriugena-e9-periphyseon/PAGE-MAP.tsv; corners read on every leaf (even corner clipped on the archive copy of n258, n260, n262: read on Michigan) | [S02] PAGE-MAP.tsv; leaf = (odd column + 73) / 2 holds n264–n272, corners read on each leaf (damaged but unambiguous on n264, n266, n269, whose text and order fix them). | [S03] PAGE-MAP.tsv; 473/474 and 479/480 are not in the archive scan. | [S04] PAGE-MAP.tsv, leaf = (odd column + 73) / 2 for n281-n290, corners agree. | [S05] PAGE-MAP.tsv; +73 to n294, +77 from n297.",
+   "second_witness": "[S01] Google Michigan AXTYAAAAMAAJ PA439-PA453, every page, whole; Google Princeton YkVOAAAAYAAJ PA439-PA453, feet and doubtful places | [S02] Google Books Michigan AXTYAAAAMAAJ, whole page, every leaf. Word level only. | [S03] Google Books Lyon LN69JIR37F8C, every page whole: clean to both edges, and A DIFFERENT SETTING OF TYPE from the archive / Michigan / Princeton copies (line breaks differ at 0477A lines 2-3 and 0480B-C). Michigan AXTYAAAAMAAJ in addition where named. Word level only. | [S04] Google Books Lyon LN69JIR37F8C, every page whole, clean to both edges. Word level only. | [S05] Google Books Lyon LN69JIR37F8C, every page whole. Word level only. Michigan AXTYAAAAMAAJ fetched for every page and compared by OCR only.",
+   "reads": [
+    {
+     "stint": "S01",
+     "from": "0439",
+     "to": "0440",
+     "depth": "full",
+     "date": "2026-12-23",
+     "page": "n256",
+     "source": "archive n256 (columns and foot in enlarged crops) + Michigan PA439",
+     "found": "Title block, sigla, Monitum and NOTA a (the top three lines and their VL are 9179's: not taken). Agrees with the twin. NOTA a placed."
+    },
+    {
+     "stint": "S01",
+     "from": "0441",
+     "to": "0442D",
+     "depth": "full",
+     "date": "2026-12-23",
+     "page": "n257",
+     "source": "archive n257 (columns and foot in enlarged crops) + Michigan PA441",
+     "found": "End of the Monitum, Book title, § intro–2. Agrees. VL 1–9 placed (1 on the head, vl-prose)."
+    },
+    {
+     "stint": "S01",
+     "from": "0443A",
+     "to": "0444D",
+     "depth": "full",
+     "date": "2026-12-23",
+     "page": "n258",
+     "source": "archive n258 (columns and foot in enlarged crops) + Michigan PA443",
+     "found": "Agrees. Right column clipped on the archive copy: line-ends read on Michigan. VL 1–32 and NOTA a placed. Point after *negatio* 0444A not decidable."
+    },
+    {
+     "stint": "S01",
+     "from": "0445A",
+     "to": "0446D",
+     "depth": "full",
+     "date": "2026-12-23",
+     "page": "n259",
+     "source": "archive n259 (columns and foot in enlarged crops) + Michigan PA445",
+     "found": "Agrees. VL 1–32 and 22*; key 1 (*A nec.*) not visible in the text on three copies, unplaced."
+    },
+    {
+     "stint": "S01",
+     "from": "0447A",
+     "to": "0448D",
+     "depth": "full",
+     "date": "2026-12-23",
+     "page": "n260",
+     "source": "archive n260 (columns and foot in enlarged crops) + Michigan PA447",
+     "found": "Agrees. Right column clipped on the archive copy: line-ends read on Michigan. VL 1–30 placed (10 vl-prose)."
+    },
+    {
+     "stint": "S01",
+     "from": "0449A",
+     "to": "0450D",
+     "depth": "full",
+     "date": "2026-12-23",
+     "page": "n261",
+     "source": "archive n261 (columns and foot in enlarged crops) + Michigan PA449",
+     "found": "Agrees. VL 1–33 placed (22 prints as a lone raised 2). One layout patch (0450A)."
+    },
+    {
+     "stint": "S01",
+     "from": "0451A",
+     "to": "0452D",
+     "depth": "full",
+     "date": "2026-12-23",
+     "page": "n262",
+     "source": "archive n262 (columns and foot in enlarged crops) + Michigan PA451",
+     "found": "Agrees. Right column clipped on the archive copy: line-ends read on Michigan. VL 1–24 placed."
+    },
+    {
+     "stint": "S01",
+     "from": "0453A",
+     "to": "0454D",
+     "depth": "full",
+     "date": "2026-12-23",
+     "page": "n263",
+     "source": "archive n263 (columns and foot in enlarged crops) + Michigan PA453",
+     "found": "Agrees, including the first lines of § 13. VL 1–26 placed (26 falls in chunk 0006)."
+    },
+    {
+     "stint": "S02",
+     "from": "0455A",
+     "to": "0456D",
+     "depth": "full",
+     "date": "2026-12-23",
+     "page": "n264",
+     "source": "archive n264, corners 455 / 456; Google Michigan PA455, same corners",
+     "found": "Text collated word by word: right-hand line ends clipped on the archive, read on Michigan. No difference from our Latin; *contr.dicere* broken a. VARIAE LECTIONES 1–25 recovered. NOTAE: checked zero."
+    },
+    {
+     "stint": "S02",
+     "from": "0457A",
+     "to": "0458D",
+     "depth": "full",
+     "date": "2026-12-23",
+     "page": "n265",
+     "source": "archive n265, corners 457 / 458; Google Michigan PA457, same corners",
+     "found": "Text collated word by word: No word differs; accent of ἑτερούσιον (patch). VARIAE LECTIONES 1–20 recovered. NOTAE: checked zero."
+    },
+    {
+     "stint": "S02",
+     "from": "0459A",
+     "to": "0460D",
+     "depth": "full",
+     "date": "2026-12-23",
+     "page": "n266",
+     "source": "archive n266, corners 459 / 460; Google Michigan PA459, same corners",
+     "found": "Text collated word by word: *qualitates* (ours *qualitales*), three accents (patches); right line ends on Michigan. VARIAE LECTIONES 1–22 recovered. NOTAE: checked zero."
+    },
+    {
+     "stint": "S02",
+     "from": "0461A",
+     "to": "0462D",
+     "depth": "full",
+     "date": "2026-12-23",
+     "page": "n267",
+     "source": "archive n267, corners 461 / 462; Google Michigan PA461, same corners",
+     "found": "Text collated word by word: no word differs; *arbitror* comma worn (reverse the sweep's point); left edge inked on the archive, read on Michigan. VARIAE LECTIONES 1–25 recovered. NOTAE: checked zero."
+    },
+    {
+     "stint": "S02",
+     "from": "0463A",
+     "to": "0464D",
+     "depth": "full",
+     "date": "2026-12-23",
+     "page": "n268",
+     "source": "archive n268, corners 463 / 464; Google Michigan PA463, same corners; Princeton PA463 for single spots",
+     "found": "Text collated word by word: ἕξις for ἕζις (patch); line ends of 0464C–D on Michigan. VARIAE LECTIONES 1–24 recovered. NOTAE: checked zero."
+    },
+    {
+     "stint": "S02",
+     "from": "0465A",
+     "to": "0466D",
+     "depth": "full",
+     "date": "2026-12-23",
+     "page": "n269",
+     "source": "archive n269, corners 465 / 466; Google Michigan PA465, same corners",
+     "found": "Text collated word by word: no difference. VARIAE LECTIONES 1–26 recovered. NOTAE: checked zero."
+    },
+    {
+     "stint": "S02",
+     "from": "0467A",
+     "to": "0468D",
+     "depth": "full",
+     "date": "2026-12-23",
+     "page": "n270",
+     "source": "archive n270, corners 467 / 468; Google Michigan PA467, same corners",
+     "found": "Text collated word by word: no difference; the second DISC. at 0467B is on the plate. VARIAE LECTIONES 1–24 recovered. NOTAE: checked zero."
+    },
+    {
+     "stint": "S02",
+     "from": "0469A",
+     "to": "0470D",
+     "depth": "full",
+     "date": "2026-12-23",
+     "page": "n271",
+     "source": "archive n271, corners 469 / 470; Google Michigan PA469, same corners; Princeton PA469 for single spots",
+     "found": "Text collated word by word: no difference; left edge blotted on the archive, read on Michigan. VARIAE LECTIONES 1, 1*, 2–23 recovered. NOTAE: checked zero."
+    },
+    {
+     "stint": "S02",
+     "from": "0471A",
+     "to": "0472B",
+     "depth": "full",
+     "date": "2026-12-23",
+     "page": "n272",
+     "source": "archive n272, corners 471 / 472; Google Michigan PA471, same corners; Princeton PA471 for single spots",
+     "found": "Text collated word by word: SEAM leaf: read to *ea vero pati.* (end of § 25). 0472B *vocatur, et* and 0471B *solummodo*: see the patches file. Keys 16–18 stand in § 26 on and are left to S03. VARIAE LECTIONES 1–15 of 18 recovered. NOTAE: checked zero."
+    },
+    {
+     "stint": "S03",
+     "from": "0472C",
+     "to": "0472D",
+     "depth": "full",
+     "date": "2026-12-23",
+     "page": "n272",
+     "source": "archive n272, corners 471 / 472; Google Lyon LN69JIR37F8C PA471; Michigan PA471",
+     "found": "Right-hand line ends blotted on the archive, whole on Lyon. No difference from our Latin in 0472B (§ 26) to D. VL 16-18 recovered (1-15 are S02's). NOTAE: checked zero."
+    },
+    {
+     "stint": "S03",
+     "from": "0473A",
+     "to": "0474D",
+     "depth": "full",
+     "date": "2026-12-23",
+     "page": "PA473",
+     "source": "Google Lyon LN69JIR37F8C PA473, corners 473 / 474; Michigan PA473; Princeton PA473 (foot). NOT in the archive scan: word level only",
+     "found": "No difference. VL 1-27 recovered. NOTAE: checked zero."
+    },
+    {
+     "stint": "S03",
+     "from": "0475A",
+     "to": "0476D",
+     "depth": "full",
+     "date": "2026-12-23",
+     "page": "n274",
+     "source": "archive n274, corners 475 / 476 (475 damaged); Google Lyon LN69JIR37F8C PA475, corners whole",
+     "found": "No difference. VL 1-26, NOTA a recovered."
+    },
+    {
+     "stint": "S03",
+     "from": "0477A",
+     "to": "0478D",
+     "depth": "full",
+     "date": "2026-12-23",
+     "page": "n275",
+     "source": "archive n275, corners 477 / 478; Google Lyon LN69JIR37F8C PA477; Michigan PA477 (0478B)",
+     "found": "No difference. 0478B antem: turned letter on archive and Lyon, as in our Latin (E12). VL 1-26 recovered. NOTAE: checked zero."
+    },
+    {
+     "stint": "S03",
+     "from": "0479A",
+     "to": "0480D",
+     "depth": "full",
+     "date": "2026-12-23",
+     "page": "PA479",
+     "source": "Google Lyon LN69JIR37F8C PA479, corners 479 / 480; Michigan PA479 (whole). NOT in the archive scan: word level only",
+     "found": "No difference. VL 1-23 recovered. NOTAE: checked zero."
+    },
+    {
+     "stint": "S03",
+     "from": "0481A",
+     "to": "0482D",
+     "depth": "full",
+     "date": "2026-12-23",
+     "page": "n277",
+     "source": "archive n277, corners [clipped] / 482; Google Lyon LN69JIR37F8C PA481, corners 481 / 482",
+     "found": "ONE: 0481D comprehensum. — Lyon prints the full stop, archive and Michigan do not; the letter-sweep patch that removed it is to be withdrawn (E11). VL 1-22 recovered. NOTAE: checked zero."
+    },
+    {
+     "stint": "S03",
+     "from": "0483A",
+     "to": "0484D",
+     "depth": "full",
+     "date": "2026-12-23",
+     "page": "n278",
+     "source": "archive n278, corners 483 / [clipped]; Google Lyon LN69JIR37F8C PA483, corners 483 / 484; Michigan PA483 and Princeton PA483 (foot)",
+     "found": "No difference. The archive leaf loses the right edge of col. 484; read on Lyon. VL 1-29 recovered. NOTAE: checked zero."
+    },
+    {
+     "stint": "S03",
+     "from": "0485A",
+     "to": "0486D",
+     "depth": "full",
+     "date": "2026-12-23",
+     "page": "n279",
+     "source": "archive n279, corners [clipped] / 486; Google Lyon LN69JIR37F8C PA485, corners 485 / 486",
+     "found": "No difference. The archive leaf loses the left edge of col. 485; read on Lyon. ouod (0485D) on both: tail of q lost (E12). VL 1-24 recovered. NOTAE: checked zero."
+    },
+    {
+     "stint": "S03",
+     "from": "0487A",
+     "to": "0488D",
+     "depth": "full",
+     "date": "2026-12-23",
+     "page": "n280",
+     "source": "archive n280, corners 487 / [clipped]; Google Lyon LN69JIR37F8C PA487, corners 487 / 488",
+     "found": "No difference. The archive leaf loses the right edge of col. 488; read on Lyon. VL 1-21 recovered. NOTAE: checked zero."
+    },
+    {
+     "stint": "S03",
+     "from": "0489A",
+     "to": "0490A",
+     "depth": "full",
+     "date": "2026-12-23",
+     "page": "n281",
+     "source": "archive n281, corners [clipped] / 490; Google Lyon LN69JIR37F8C PA489, corners 489 / 490",
+     "found": "No difference to the end of § 47. The archive leaf loses the left edge of col. 489; read on Lyon. VL 1-11 recovered (12-22, from § 48 on, are S04's). NOTAE: checked zero."
+    },
+    {
+     "stint": "S04",
+     "from": "0490B",
+     "to": "0490D",
+     "depth": "full",
+     "date": "2026-12-23",
+     "page": "n281",
+     "source": "archive n281 + Google Lyon LN69JIR37F8C PA489; archive corners [clipped] / 490; Lyon 489 / 490",
+     "found": "No word differs from our Latin. VL 12-22 recovered (1-11 are S03's). atcue 0490D on both. NOTAE: checked zero."
+    },
+    {
+     "stint": "S04",
+     "from": "0491A",
+     "to": "0492D",
+     "depth": "full",
+     "date": "2026-12-23",
+     "page": "n282",
+     "source": "archive n282 + Google Lyon LN69JIR37F8C PA491; archive corners 491 / [clipped]; Lyon 491 / 492",
+     "found": "No word differs from our Latin. VL 1-24. Lost negative 0491D [cj:]. Right-hand line ends clipped on the archive, whole on Lyon. NOTAE: checked zero."
+    },
+    {
+     "stint": "S04",
+     "from": "0493A",
+     "to": "0494D",
+     "depth": "full",
+     "date": "2026-12-23",
+     "page": "n283",
+     "source": "archive n283 + Google Lyon LN69JIR37F8C PA493; archive corners [clipped] / 494; Lyon 493 / 494",
+     "found": "No word differs from our Latin. VL 1-19. Left edge clipped on the archive, whole on Lyon. NOTAE: checked zero."
+    },
+    {
+     "stint": "S04",
+     "from": "0495A",
+     "to": "0496D",
+     "depth": "full",
+     "date": "2026-12-23",
+     "page": "n284",
+     "source": "archive n284 + Google Lyon LN69JIR37F8C PA495; archive corners 495 / [clipped]; Lyon 495 / 496",
+     "found": "No word differs from our Latin. VL 1-15, NOTA a. In-/normes 0495A without its hyphen on both."
+    },
+    {
+     "stint": "S04",
+     "from": "0497A",
+     "to": "0498D",
+     "depth": "full",
+     "date": "2026-12-23",
+     "page": "n285",
+     "source": "archive n285 + Google Lyon LN69JIR37F8C PA497; archive corners 497 / 498; Lyon 497 / 498",
+     "found": "No word differs from our Latin. VL 1-18. contuitum 0498B [cj:]. Last foot line cut on the archive, whole on Lyon. NOTAE: checked zero."
+    },
+    {
+     "stint": "S04",
+     "from": "0499A",
+     "to": "0500D",
+     "depth": "full",
+     "date": "2026-12-23",
+     "page": "n286",
+     "source": "archive n286 + Google Lyon LN69JIR37F8C PA499; archive corners 499 / [clipped]; Lyon 499 / 500",
+     "found": "No word differs from our Latin. VL 1-27. NOTAE: checked zero."
+    },
+    {
+     "stint": "S04",
+     "from": "0501A",
+     "to": "0502D",
+     "depth": "full",
+     "date": "2026-12-23",
+     "page": "n287",
+     "source": "archive n287 + Google Lyon LN69JIR37F8C PA501; archive corners [clipped] / 502; Lyon 501 / 502",
+     "found": "No word differs from our Latin. VL 1-13. Gen 1:5 [var:] 0501C. NOTAE: checked zero."
+    },
+    {
+     "stint": "S04",
+     "from": "0503A",
+     "to": "0504D",
+     "depth": "full",
+     "date": "2026-12-23",
+     "page": "n288",
+     "source": "archive n288 + Google Lyon LN69JIR37F8C PA503; archive corners 503 / [clipped]; Lyon 503 / 504; Michigan PA503 (foot)",
+     "found": "No word differs from our Latin. VL 1-23. John 14:21 read, no marker. NOTAE: checked zero."
+    },
+    {
+     "stint": "S04",
+     "from": "0505A",
+     "to": "0506D",
+     "depth": "full",
+     "date": "2026-12-23",
+     "page": "n289",
+     "source": "archive n289 + Google Lyon LN69JIR37F8C PA505; archive corners [clipped] / 506; Lyon 505 / 506",
+     "found": "No word differs from our Latin. VL 1-15 with a starred 7*. NOTAE: checked zero."
+    },
+    {
+     "stint": "S04",
+     "from": "0507A",
+     "to": "0507A",
+     "depth": "full",
+     "date": "2026-12-23",
+     "page": "n290",
+     "source": "archive n290 + Google Lyon LN69JIR37F8C PA507; archive corners 507 / [clipped]; Lyon 507 / 508",
+     "found": "No word differs from our Latin. Only the five lines before section 63 are S04's: no key in them. VL 1-20 left to S05."
+    },
+    {
+     "stint": "S05",
+     "from": "0507B",
+     "to": "0508D",
+     "depth": "full",
+     "date": "2026-12-23",
+     "page": "n290",
+     "source": "archive n290, corners [broken] / clipped; Google Lyon LN69JIR37F8C PA507, corners 507 / 508",
+     "found": "No difference from our Latin. Right line ends clipped on the archive, whole on Lyon. VL 1-20 recovered (15 vl-prose). NOTAE: checked zero."
+    },
+    {
+     "stint": "S05",
+     "from": "0509A",
+     "to": "0510D",
+     "depth": "full",
+     "date": "2026-12-23",
+     "page": "n291",
+     "source": "archive n291, corners [clipped] / 510; Google Lyon LN69JIR37F8C PA509, corners 509 / 510",
+     "found": "No difference from our Latin. Left edge of col. 509 clipped on the archive, whole on Lyon. VL 1-22 recovered. NOTAE: checked zero."
+    },
+    {
+     "stint": "S05",
+     "from": "0511A",
+     "to": "0512D",
+     "depth": "full",
+     "date": "2026-12-23",
+     "page": "n292",
+     "source": "archive n292, corners 511 / [clipped]; Google Lyon LN69JIR37F8C PA511, corners 511 / 512",
+     "found": "No difference from our Latin. Right edge of col. 512 clipped on the archive, whole on Lyon. VL 1-24 and 6* recovered (15 vl-prose). NOTAE: checked zero."
+    },
+    {
+     "stint": "S05",
+     "from": "0513A",
+     "to": "0514D",
+     "depth": "full",
+     "date": "2026-12-23",
+     "page": "n293",
+     "source": "archive n293, corners [clipped] / 514; Google Lyon LN69JIR37F8C PA513, corners 513 / 514",
+     "found": "No difference from our Latin. Left edge of col. 513 clipped on the archive, whole on Lyon. VL 1-25 recovered. NOTAE: checked zero."
+    },
+    {
+     "stint": "S05",
+     "from": "0515A",
+     "to": "0516D",
+     "depth": "full",
+     "date": "2026-12-23",
+     "page": "n294",
+     "source": "archive n294, corners 515 / 516; Google Lyon LN69JIR37F8C PA515, corners 515 / 516",
+     "found": "No difference from our Latin. Right edge of col. 516 blotted on the archive, whole on Lyon. VL 1-16 recovered. NOTAE: checked zero."
+    },
+    {
+     "stint": "S05",
+     "from": "0517A",
+     "to": "0518D",
+     "depth": "full",
+     "date": "2026-12-23",
+     "page": "n297",
+     "source": "archive n297, corners 517 / [clipped]; Google Lyon LN69JIR37F8C PA517, corners 517 / 518",
+     "found": "No difference from our Latin. Left edge of col. 517 blotted, right edge of col. 518 clipped on the archive; whole on Lyon. VL 1-19 and NOTA a recovered."
+    },
+    {
+     "stint": "S05",
+     "from": "0519A",
+     "to": "0520D",
+     "depth": "full",
+     "date": "2026-12-23",
+     "page": "n298",
+     "source": "archive n298, corners 519 / 5[2]0 blotted; Google Lyon LN69JIR37F8C PA519, corners 519 / 520",
+     "found": "No difference from our Latin. VL 1-24 and 19* recovered. NOTAE: checked zero."
+    },
+    {
+     "stint": "S05",
+     "from": "0521A",
+     "to": "0522D",
+     "depth": "full",
+     "date": "2026-12-23",
+     "page": "n299",
+     "source": "archive n299, corners 521 / [clipped]; Google Lyon LN69JIR37F8C PA521, corners 521 / 522",
+     "found": "No difference from our Latin. Right edge of col. 522 clipped on the archive, whole on Lyon. VL 1-35 recovered (2-3 is one joined note, two rows). NOTAE: checked zero."
+    },
+    {
+     "stint": "S05",
+     "from": "0523A",
+     "to": "0524B",
+     "depth": "full",
+     "date": "2026-12-23",
+     "page": "n300",
+     "source": "archive n300, corners 523 / [clipped]; Google Lyon LN69JIR37F8C PA523, corners 523 / 524",
+     "found": "No difference from our Latin. Read to the end of Book I. VL 1-10 and 3*, NOTA a recovered. Keys 11-14 and NOTA b belong to Book II and are left."
+    }
+   ],
+   "notae_S01": [
+    {
+     "leaf": "n256",
+     "status": "1 NOTA (a), placed"
+    },
+    {
+     "leaf": "n257",
+     "status": "CHECKED ZERO: no NOTAE"
+    },
+    {
+     "leaf": "n258",
+     "status": "1 NOTA (a), placed"
+    },
+    {
+     "leaf": "n259",
+     "status": "CHECKED ZERO: no NOTAE"
+    },
+    {
+     "leaf": "n260",
+     "status": "CHECKED ZERO: no NOTAE"
+    },
+    {
+     "leaf": "n261",
+     "status": "CHECKED ZERO: no NOTAE"
+    },
+    {
+     "leaf": "n262",
+     "status": "CHECKED ZERO: no NOTAE"
+    },
+    {
+     "leaf": "n263",
+     "status": "CHECKED ZERO: no NOTAE"
+    }
+   ]
+  },
   "9179": {
    "series": "pl",
    "volume": 122,

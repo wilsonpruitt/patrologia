@@ -47,3 +47,7 @@ Turn counts equal the setup's (Book I 183 / 185, with M. 0494A, 0512B and D. 049
 - **S05 DONE** (0.39M; 200 rows, all placed; 1 `[var:]`). **Book I translated: 31 chunks, 974 note rows.** Coordinator read 0518A and 0519B: both as chosen (*Deum* carries on as subject; love = END and station of the motion, "beyond which no motion goes"), alternatives in the cruces.
   Shared quotations of Dionysius / Maximus: GLOSSARY § R1 decides the words he argues from. *passio* "passion"; S04's "suffering" at 0504A: harmoniser decides by sense, one word where he argues from it.
 - **Harmonise R2** (Opus) opened: 0019–0030, and the whole Book against § R1.
+- **Harmonise R2 DONE** (0.32M; 46 replacements; GLOSSARY § R2 = the list for Books II–V). Coordinator accepts all four of its decisions (*passio* "passion", *insinuare* "intimate", *certus* as is, 0518B–D to the About).
+- **INTEGRATED (coordinator):** `data/plate-notes/90011.tsv` 974 rows, **973 placed** (n259 key 1 has no visible key); plate-reads spliced (46 reads); 23 TEI patches; re-chunked, verify OK, plate-gate OK; stamped 429 paragraphs / 2,010 sentences,
+  100 % sentence-aligned. ⛔ **THE LATIN IS STAMPED: do not re-chunk or re-inject 90011.**
+- **Blind reads A (0000–0010), B (0011–0020), C (0021–0030)** (Opus), brief `data/briefs/E9-BLIND-READ-BRIEF.md`: RUNNING
