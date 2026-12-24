@@ -101,3 +101,14 @@ Basil, *Exemerum* (0715B, 0721C) · Augustine on the active and passive elements
 | litera · species sensibilis | letter · sensible species | |
 | virga geometrica · *radius* | geometric rod · *radius* | |
 Roman numerals of the print are in Arabic figures; numbers in words stay in words.
+
+## After harmonising (R7)
+Changed since the entries above were written; the English and this section stand where they differ.
+- **0719D** `[cj:]` added (coordinator, bb): 400 cubits and 100 ells, as the 600 feet require. 125 paces: crux only.
+- **0723D–0724A** `[cj:]` added (coordinator, cc): read *inquirere, et*, one sentence, governed by *non satis video*. The English still renders the pointing of the print.
+- **0717B** *hoc … efficere ratio probat*: "this, reason proves, the unceasing motion of the heavenly bodies effects"; "this reason" could be misread.
+- **0721C** *certam definitionem*: "any certain definition", so that *certam* does not read as *quandam*.
+- **0723C** *si homo non peccaret, inque similitudinem … caderet*: "had not sinned, nor fallen": the *non* governs both.
+- **0726A** *non jam stricta*: "no longer strait".
+- *Plinius Secundus* "Pliny Secundus": it is his name, not a number (0719A, 0721C; so S19 at 0735C).
+- *mundanus* "of the world" of bodies, sphere, constitution; "worldly" of wisdom and philosophy · *indubitanter* "undoubtingly" (Books I–II) · *participare* "partake of" · *fluenta* "streams" (0712D) · S. "saint".

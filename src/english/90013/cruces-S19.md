@@ -72,3 +72,11 @@ Not marked: 0726A Ps 135:7–9 (the refrain left out) · 0726C Gen 1:16 *duo mag
 | synaeresis · acutus, gravis, circumflexus | synaeresis · acute, grave, circumflex | |
 | fulica · gryphus · dorcas · turtur · ciconia · phoca | coot · griffin · gazelle · turtle-dove · stork · seal | |
 | *Explicit liber tertius* | *Here ends the third book* | Books I–II |
+
+## After harmonising (R7)
+Changed since the entries above were written; the English and this section stand where they differ.
+- **0729C** *Haec ejusdem namque regiminis est in cunctis*: *haec* is the life: "For it is of the same ruling in all things" (was "this ruling is the same").
+- **0734A–B** *Omne … quod potest …, sive agat, sive patiatur, extra corpus suum agere vel pati … cognoscitur*: "it is known … to act or to suffer outside its own body": the subject is the soul (was "to be an acting or a suffering").
+- **0726A** *Ac si plane diceretur*: "As if it were plainly said" · *et sint in signa* "for signs", *diem ac noctem* "the day and the night", as S18 at 0710C.
+- **0736B** *stabilita*: "established" (§ R4).
+- *humidus* "moist" (Books I–II; was "humid", 0740B–0741B) · *incunctanter* "without hesitation" · *Hactenus* "Thus far" · *sermo de Imagine* "Discourse on the Image".

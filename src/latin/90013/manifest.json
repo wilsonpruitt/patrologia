@@ -9,7 +9,7 @@
   "volume": 122,
   "colFirst": "0619",
   "colLast": "0742B",
-  "sourceWords": 45742,
+  "sourceWords": 45743,
   "sourceNotes": 0,
   "sourcePbMarks": 491,
   "chunkCount": 44,
@@ -137,7 +137,7 @@
       "heads": [
         "5."
       ],
-      "words": 1249,
+      "words": 1250,
       "noteCount": 0,
       "incipit": "Sed cum audio, vel dico, divinam bonitatem omnia"
     },
@@ -349,7 +349,7 @@
       "heads": [
         "14."
       ],
-      "words": 976,
+      "words": 975,
       "noteCount": 0,
       "incipit": "MAG. Formas rerum incorporeas esse sapientes dicunt. Eandem"
     },
@@ -603,7 +603,7 @@
       "heads": [
         "26."
       ],
-      "words": 1125,
+      "words": 1126,
       "noteCount": 0,
       "incipit": "MAG. Transeamus igitur ad secundi diei considerationem. Ac"
     },
@@ -946,5 +946,20 @@
       "noteCount": 0,
       "incipit": "MAG. Producant aquae reptile animae viventis, et volatile"
     }
-  ]
+  ],
+  "plateNotes": {
+    "source": "data/plate-notes/90013.tsv",
+    "rows": 1342,
+    "injected": 1341,
+    "byLayer": {
+      "cn": 0,
+      "vl": 1325,
+      "fn": 6,
+      "vl-prose": 10
+    },
+    "trimmedAnchor": 0,
+    "headAnchored": 0,
+    "skipped": 1,
+    "sequenceOk": true
+  }
 }

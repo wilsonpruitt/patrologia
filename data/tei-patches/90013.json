@@ -127,6 +127,66 @@
    "find": "moribus cerrectis",
    "replace": "moribus correctis",
    "why": "Lyon, archive and Michigan agree"
+  },
+  {
+   "col": "0632A",
+   "find": "descendeus a Patre",
+   "replace": "descendens a Patre",
+   "why": "S12: archive n353"
+  },
+  {
+   "col": "0634A",
+   "find": "noc est, per",
+   "replace": "hoc est, per",
+   "why": "S12: archive n354"
+  },
+  {
+   "col": "0636B",
+   "find": "forte quisdicat,",
+   "replace": "forte quis dicat,",
+   "why": "S13: two words on archive and Michigan"
+  },
+  {
+   "col": "0664B",
+   "find": "ipsis primordia\nlibus",
+   "replace": "ipsis primordialibus",
+   "why": "S14: one word, divided at the line end"
+  },
+  {
+   "col": "0655C",
+   "find": "inseparabiliter,\nsunt, non",
+   "replace": "inseparabiliter\nsunt, non",
+   "why": "S14: no comma on either copy"
+  },
+  {
+   "col": "0695C",
+   "find": "alterum alterisuperiori",
+   "replace": "alterum alteri superiori",
+   "why": "S17: a tight line"
+  },
+  {
+   "col": "0714C",
+   "find": "εἰδος",
+   "replace": "εἶδος",
+   "why": "S18: archive"
+  },
+  {
+   "col": "0715D",
+   "find": "prolixitas terminum",
+   "replace": "prolixitas terminos",
+   "why": "S18: archive and Michigan; Lyon has lost the syllable"
+  },
+  {
+   "col": "0736C",
+   "find": "quam pulchrae",
+   "replace": "quam pulchre",
+   "why": "S19: archive and Michigan; Lyon pulchrae does not construe"
+  },
+  {
+   "col": "0742B",
+   "find": "κῆτέα",
+   "replace": "κητέα",
+   "why": "S19: archive and Michigan"
   }
  ]
 }

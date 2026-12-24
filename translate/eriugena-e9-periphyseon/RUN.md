@@ -139,3 +139,6 @@ Turn counts equal the setup's (Book I 183 / 185, with M. 0494A, 0512B and D. 049
   (bb) 0719D *cubitos C … ulnas CCCC*: the two numbers have changed places. 600 feet = 6 jugera (100 ft) = 240 steps (2½ ft) = **400 cubits** (1½ ft) = **100 ells** (6 ft). `[cj: *cubitos C … ulnas CCCC*; read *cubitos CCCC … ulnas C*, "400 cubits … 100 ells", as the 600 feet require]`, once, after "400 ells". 125 paces: crux only.
   (cc) 0723D–0724A *prohibemur inquirere? Et quomodo, et quibus rationibus contextum sit, non satis video*: `[cj: *inquirere? Et*; read *inquirere, et*]`, the sentence running on: "but why … we are forbidden to inquire into the other, both how and by what reasons it has been woven, I do not see enough". English of the print stays, marker follows.
 - **Harmonise R7** (Opus) opened: 0033–0043, then the whole Book.
+- **Harmonise R7 DONE** (0.31M; 55 replacements; GLOSSARY § R7). Decisions: 1, 2 confirmed; 3 the alternative ("how much more, and not undeservedly, ought that soul … not to have been signified"); 4 "Twofold food" stays; 5 fine.
+- **INTEGRATED (coordinator):** 31 TEI patches; `data/plate-notes/90013.tsv` 1,342 rows, **1,341 placed**; reads spliced (69); verify OK, plate-gate OK; stamped. ⛔ **THE LATIN IS STAMPED: do not re-chunk or re-inject 90013.**
+- **Blind reads A (0000–0014), B (0015–0028), C (0029–0043)** (Opus): RUNNING.

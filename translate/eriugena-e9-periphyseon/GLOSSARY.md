@@ -414,3 +414,41 @@ New or changed rows only. §§ R2–R5 stand otherwise. These override the TERMS
 | ***duplex, triplex*** · *trinus* · *quadripertitus* | **double, triple** · threefold · fourfold |
 | *praeconditus* · *speculatio, speculari* · *lustrare* | prefounded · speculation, view · survey |
 | *physica, physici* · *historia* | physics, those who study nature · the history |
+
+## R7. BOOK III, LAST PART, AND THE WHOLE BOOK (round-7 harmoniser, 2026-12-24; checked over all 44 chunks). Books IV–V follow this
+New or changed rows only. §§ R2–R6 stand otherwise. These override the TERMS tables in `cruces-S18.md` and `-S19.md`. Reasons and counts: `HARMONISE-R7.md`.
+
+### Living things
+| Latin | English |
+|---|---|
+| *reptile* · ***volatile, volatilis*** · *avis* | creeping thing · **flying thing** · bird |
+| *anima viventis, anima vivens* · *animal* · *animans* · *animatus* | living soul · animal · living thing · animate |
+| *nutritivus* · *auctivus* · *nutritorius* · *germinalis* | nutritive · augmentative · nutritory · germinal |
+| *sensualis, insensualis* · *sensitivus* · *sensibilis* | sensual, insensual · sensitive · sensible |
+| *germen* (a thing) · *germinatio* · *herbae lignaque* | plant · putting forth · herbs and trees |
+| *bestia* · *pecus* · *jumentum* · *brutum* | beast · cattle · beast of burden ("beasts" in Ps 48:13 and its echo, 0723C) · brute |
+| ***interire, interitus*** · *perire* · *ruina* | **go to ruin, ruin** · perish · downfall |
+| *vivificare* · *vegetare* · *administrare* · *regimen* | vivify · enliven · administer · ruling |
+| *generalissima vita* · *illocalitas* · *compago* · *crassitudo* | the most general life · illocality · framework · crassness |
+
+### The world and its measures
+| Latin | English |
+|---|---|
+| ***mundanus*** (body, sphere, constitution) · (wisdom, philosophy) | **of the world** · worldly |
+| *luminare* · *claritas* · *refulgere* · *defectus* | luminary · clarity · shine back · failing |
+| ***humidus, humiditas*** · *humor* | **moist, moisture** · moisture (humours, of the body) |
+| *interstitium* · *intercapedo* · *intervallum* · *distantia* | interstice · intervening space · interval · distance |
+| *signifer* · *signa* · *horologium* · *pars* (1/360) | sign-bearer · signs · horologe · part (never "degree") |
+| *ambitus* · *amplitudo* · *spissitudo* · *gyrus* | compass · amplitude · thickness · gyre |
+| *tonus* · *diapason* · *epogdous* · *symphonia* · *harmonia* · *concentus* | tone · diapason · epogdous · symphony · harmony · concert |
+
+Roman numerals of the print are Arabic figures; numbers in words stay in words.
+
+### Single words
+| Latin | English |
+|---|---|
+| ***indubitanter*** · *incunctanter* | **undoubtingly** · without hesitation |
+| ***certus*** with *definitio, ratio, regula* | certain; "any certain", "no certain", never bare "a certain" (that is *quidam*) |
+| ***participare*** (verb) | **partake of** ("participation" for the noun) |
+| *sinere, diffundere, perhibere, duplex, operatio, stabilire* | as §§ R2, R4, R6, now in the whole Book |
+| *Hactenus* · *S.* before a name · *Plinius Secundus* · *sermo de Imagine* | Thus far ("hitherto" within a sentence) · saint · Pliny Secundus · Discourse on the Image |
