@@ -175,3 +175,7 @@ Turn counts equal the setup's (Book I 183 / 185, with M. 0494A, 0512B and D. 049
 - **S27 DONE** (0.41M; 110 rows; `[cj:]` 0856D, 4 `[var:]`; patch 0854C *calcaneum*, a DROPPED WORD; SETTLE-S27 row 853.569 pointed at the spot (*mulieris,* unconfirmed), the reader on the plate found it: the settle list works). Coordinator read 0845B, 0846B, 0848C, 0851C-0852D, 0853B, 0854C, 0855C, 0856D, 0857B-D, 0859B-0860A: right; `[cj:]` 0856D *es* CONFIRMED. Rulings for R10:
   - *vir ejus / vir tuus* in Scripture (Gen 3:6, 3:16): "her husband", "thy husband", with one crux line that the word is *vir*, "male" in his argument; never "thy male".
   - *figmentum*: one English through the Book as Books I-III have it ("figment"), unless the sentence cannot be understood; "fashioning" only where *figmentum Dei* is expounded with *formatio* (0852B), crux.
+- **S26 DONE** (0.53M; 161 rows, all placed; 2 `[cj:]`, 10 `[var:]`; no patch). **All 42 chunks of Book IV translated; stints 3.49M in all.** Coordinator read 0831C-D, 0834D-0835C, 0836D-0837A, 0838D, 0842D-0843C, 0844B, 0845A: right. `[cj:]` 0837A *intelligeretur* and 0838D *diligeret* CONFIRMED. Rulings for R10:
+  - *removere in* "shift onto", *remotio* (criminis, culpae) "shifting": as S27 at 0846B, so at 0845A-B too ("removed the crime onto the woman" reads wrongly).
+  - *virum suum* 0839A "her husband" where Scripture is quoted; "the male, that is, the mind" where he argues.
+  - 0835B-C, 0842D (*innocui* / *innocue*): crux only. *culpa* one word: with S27 ("fault" 0848C / "guilt" 0845A).

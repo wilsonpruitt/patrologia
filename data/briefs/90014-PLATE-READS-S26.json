@@ -1,0 +1,91 @@
+{
+  "_note": "Stint-scoped plate reads for 90014 chunks 0030-0035 (stint S26). Merge into data/plate-reads.json. Notes: data/briefs/90014-PLATE-NOTES-S26.tsv (161 rows: 158 vl, 2 vl-prose, 1 fn). Nothing injected.",
+  "series": "pl",
+  "volume": 122,
+  "scan": "archive.org patrologiaecurs113unkngoog, page/n<LEAF>.jpg",
+  "page_map": "PAGE-MAP.tsv; leaf = (odd column + 73)/2 throughout.",
+  "second_witness": "Google Books Lyon LN69JIR37F8C, every page, read by eye. Michigan AXTYAAAAMAAJ for the foot of PA829-PA843. Word level only.",
+  "reads": [
+    {
+      "from": "0829B",
+      "to": "0830D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n451",
+      "source": "archive n451, corners cut / 830; Google Lyon LN69JIR37F8C PA829",
+      "found": "Read from 17. DISC. on. No word differs. VL 6-15 recovered; 1-5 are S25's. NOTAE: checked zero."
+    },
+    {
+      "from": "0831A",
+      "to": "0832D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n452",
+      "source": "archive n452, corners 831 / 832; Google Lyon LN69JIR37F8C PA831",
+      "found": "No word differs. VL 1-30 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0833A",
+      "to": "0834D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n453",
+      "source": "archive n453, corners cut / 834; Google Lyon LN69JIR37F8C PA833",
+      "found": "No word differs. VL 1-25 recovered (1, 13, 17, 20, 24 completed on Lyon and Michigan). NOTAE: checked zero."
+    },
+    {
+      "from": "0835A",
+      "to": "0836D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n454",
+      "source": "archive n454, corners 835 / 836; Google Lyon LN69JIR37F8C PA835",
+      "found": "No word differs. VL 1-18 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0837A",
+      "to": "0838D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n455",
+      "source": "archive n455, corners cut / 838; Google Lyon LN69JIR37F8C PA837",
+      "found": "No word differs. 0837A second non, 0838A missing stop, 0838B cum creato, 0838D deligeret: so on both copies. VL 1-12 and NOTA a recovered."
+    },
+    {
+      "from": "0839A",
+      "to": "0840D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n456",
+      "source": "archive n456, corners 839 / 840; Google Lyon LN69JIR37F8C PA839",
+      "found": "No word differs. 0839C patientta so on both copies; 0840D stop after passionibus on both, our comma kept (E11). VL 1-30 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0841A",
+      "to": "0842D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n457",
+      "source": "archive n457, corners cut / 842; Google Lyon LN69JIR37F8C PA841",
+      "found": "No word differs. VL 1-15 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0843A",
+      "to": "0844D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n458",
+      "source": "archive n458, corners 843 / 844; Google Lyon LN69JIR37F8C PA843",
+      "found": "No word differs. VL 1-19 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0845A",
+      "to": "0845B",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n459",
+      "source": "archive n459, corners cut / 846; Google Lyon LN69JIR37F8C PA845",
+      "found": "Read to judicentur (end of chunk 0035). No word differs. VL 1 recovered; 2-14 left to S27."
+    }
+  ]
+}
