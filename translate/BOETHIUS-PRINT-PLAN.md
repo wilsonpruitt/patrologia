@@ -74,3 +74,5 @@ Proofs only: KDP is its own OK per volume.
   ⬜ Wilson: *On Division* and *On Definition* are each ONE paragraph of 25–35 pages, as Migne prints them: break them for readers?
 - 2026-12-23: **ALL SIX PROOFS DONE** (193 / 416 / 359 / 426 / 429 / 345 = 2,168 pp; `~/wroot-press/boethius/`, 1b622ed6). Small fixes in: IV title, VI contents, 22 all-caps headings in III styled, 7781 f03 out, bare-numeral notes shortened. Accepted fails: 7748 f137, 7789 f01.
   Next is Wilson's: read; preface; back covers; tracings; paragraph breaks in *On Division* / *On Definition*. EPUBs not built. KDP = own OK per volume.
+
+- **2026-12-23, Wilson:** "i like the covers a lot" = cover DESIGN liked, keep it as is (not a KDP go). The series preface is his: he has an idea and plans to write it 2026-12-24. ⬜ Still open: paragraphing of *On Division* / *On Definition*, diagrams, back cover copy, proofs read.
