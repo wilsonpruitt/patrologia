@@ -260,7 +260,7 @@ It replaces § R1 and every stint's TERMS table. § H still binds. Tables A–E 
 | *ingenitum, genitum, procedens lumen* · *Deitas genitrix* · *substantia filiata* | unbegotten, begotten, proceeding light · genitrix Deity (of Mary: mother) · filiated substance |
 | *coessentialis* · *coaeternus* · *superessentialitas* | coessential · coeternal · superessentiality |
 | νοῦς, λόγος, διάνοια = *intellectus, ratio, sensus* · *essentia, virtus, operatio* | intellect, reason, sense (**inner / outer**) · essence, power, operation |
-| *intellectus* (faculty) · (a reading; the gift of the Spirit; *intellectus omnium*) · *intelligentia* | intellect · understanding · intelligence (the faculty or its act), understanding (of something) |
+| *intellectus* (faculty) · (a reading; the gift of the Spirit; *intellectus omnium in Deo* 0559A; but Christ *est omnium intellectus* 0545A "the intellect of all things", E4) · *intelligentia* | intellect · understanding · intelligence (the faculty or its act), understanding (of something) |
 | *imago* · *similitudo* · *ad imaginem* | image · likeness · to the image |
 | *datum* · *donum, donatio* · *distribuere, dividere, partiri* · *partitio* | thing given · gift · distribute, divide, apportion · partition |
 | *superferri super* · *ferri super* · *fovere, fotus* · *fecundare* | be borne above over · be borne over · foster, fostering · make fecund |

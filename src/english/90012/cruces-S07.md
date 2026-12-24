@@ -19,10 +19,10 @@ Plates: archive n309–n318; Google Lyon `LN69JIR37F8C` PA541–PA559, every pag
 
 ## Places where the printed Latin is hard, or bears two readings
 - **0541C** *in seipso adunavit … non adunaret, hoc est, unum non faceret*: *adunare* "make one", his gloss *unum facere* "make a single thing".
-- **0542B** *juxta unam et simplam et indefinibilem ex eo, quod non est deductionis, et indifferentem notitiam*: *deductionis* needs *notitiam*, so *ex eo, quod non est* belongs to it: "notion of the leading forth out of that, which is not", creation out of nothing. The commas would allow "indefinable from this, that it is not of deduction". Maximus's Greek (PG 91, 1312) has τῆς ἐκ τοῦ μὴ ὄντος παραγωγῆς. **For a person.**
+- **0542B** *juxta unam et simplam et indefinibilem ex eo, quod non est deductionis, et indifferentem notitiam*: *deductionis* needs *notitiam*, so *ex eo, quod non est* belongs to it: "notion of the leading forth out of that, which is not", creation out of nothing. The commas would allow "indefinable from this, that it is not of deduction". Maximus's Greek (PG 91, 1312) has τῆς ἐκ τοῦ μὴ ὄντος παραγωγῆς.
 - **0542B** *per quam unam eandemque omnis creatura recipere potest causam penitus indiscretam*: *unam eandemque* taken with *causam* ("one and the same cause"); it could go with *quam*.
 - **0544A** *an solo contuitu animi … contemplantis?*: the return is in very fact, or only in the mind's gaze. The Disciple's question; answered at 0545A (*reipsa*).
-- **0545A** *omnia intelligit, immo est omnium intellectus*: "understands all things, nay, is the understanding of all things", to keep the pair; "intellect of all" is possible.
+- **0545A** *omnia intelligit, immo est omnium intellectus*: ruled "the intellect of all things" (E4); "intellect of all" is possible.
 - **0545B** *ex ea enim*: feminine singular after *divinis eloquiis*; Scripture is meant. "From it".
 - **0545D** *insinuari … intimari*: two verbs three lines apart: "intimated", "made known" (so *intimatam* 0555B). ⚑
 - **0546B** *inter eorum intellectum, qui dicunt, informitatem utriusque naturae …, et eorum, qui … descriptas esse judicant*: the first clause has no infinitive; "have been described" serves both.
@@ -42,14 +42,14 @@ Plates: archive n309–n318; Google Lyon `LN69JIR37F8C` PA541–PA559, every pag
 - **0553B** *universae creaturae a se inchoantis esse ordinem praecedit, et in eam desinit*: the subject changes: the cause precedes, the order ends in it.
 - **0553B** *sed quod ordine … produxit, quadam essentiali dignitate alia aliis praeferuntur*: two main verbs under one *quod*. "Since … brought forth …, some are preferred". Codex A smooths it (*quorum alia*, n315 ⁷).
 - **0553C** *a nullo alio, si de Spiritu sancto proprie intelligitur, nisi a Patre manat*: the Holy Spirit flows from the Father and from no other. Rendered without softening. **Doctrine: for the harmoniser with S08–S11.**
-- **0553C, 0554A, 0556C–D** *ab ipso … ex ipso*; *a Patre … ex Patre*: he varies *ab* and *ex*. Both are "from" by the coordinator's ruling, so the change is lost in English. *a Patre* with *creatio* is "by the Father". ⚑
+- **0553C, 0554A, 0556C–D** *ab ipso … ex ipso*; *a Patre … ex Patre*: he varies *ab* and *ex*. Both are "from" throughout, so the change is lost in English. *a Patre* with *creatio* is "by the Father". ⚑
 - **0554B** *verorum doctrinae*: "the doctrine of true things".
 - **0555B** *infinite abysso a se conditae … superfertur*: *infinite* taken with the verb, "is infinitely borne above".
 - **0555C** *divinam pietatem … his verbis insinuatum reperies*: *insinuatum* for *insinuatam* (the clause taken as neuter). "Has been intimated".
 - **0556A** *superlationis … symbolo*: from *superferebatur*; "bearing above", not "superlation".
 - **0556C** *Illud primum non omnino concesserim*: "not altogether"; he means that he would not concede it at all.
 - **0557A** *Verbo in eo nascente*: *in eo* is the secret of the substance; the next *in eo* is the Word.
-- **0557A–B** *principium* "beginning" throughout, as in *Tecum principium* and *In principio*. *nunquam erat et principium non erat*: "never was it that he was and the beginning was not". *Et quia non accidit ei principium esse, nunquam sine his … erat*: the subject is taken to be the beginning, the Word; it could be the Father. **For a person.**
+- **0557A–B** *principium* "beginning" throughout, as in *Tecum principium* and *In principio*. *nunquam erat et principium non erat*: "never was it that he was and the beginning was not". *Et quia non accidit ei principium esse, nunquam sine his … erat*: the subject is taken to be the beginning, the Word; it could be the Father.
 - **0557B** *nullique cognito infigit, ut de omnino … incognito*: "in a mode ineffable, and known to none".
 - **0558A** *Plus enim est quam persona, et plus est quam substantia*: as printed.
 - **0558B–C** *ante tempora secularia*: "before the times of the ages", because he sets it beside *tempora aeterna* and *ordine quodam seculorum*. ⚑

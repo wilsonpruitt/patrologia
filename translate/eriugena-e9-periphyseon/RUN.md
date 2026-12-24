@@ -92,3 +92,13 @@ Turn counts equal the setup's (Book I 183 / 185, with M. 0494A, 0512B and D. 049
 - **Harmonise R4 DONE** (0.36M; 71 replacements, 3 errors of sense: 0598A *se nescit … comprehendi*, 0597A, 0589C; GLOSSARY § R4). All five decisions accepted; *probabiliter* "credibly" for Books II–V, Book I (0–) at its next rebuild. ⚠ OWED Book I: "as probable" → "credibly".
 - **INTEGRATED (coordinator):** 22 TEI patches; `data/plate-notes/90012.tsv` 1,095 rows, **1,093 placed** (n306 key 2 and NOTA a: no visible key); reads spliced (54); verify OK, plate-gate OK; stamped. ⛔ **THE LATIN IS STAMPED: do not re-chunk or re-inject 90012.**
 - **Blind reads A (0000–0012), B (0013–0024), C (0025–0035)** (Opus): RUNNING. Nobody tells them who translated.
+- **Blind read C DONE** (0.19M; 9 findings, none in the cruces, all taken; both `[cj:]` confirmed). Worst: 0596B *ignorare alia praeter ea* read as its opposite. 0618B *signum* = the geometers' point: "the point". ⚠ OWED on live 9184 (chunk 0034): "the sign has in itself" → "the point has in itself".
+- **Blind read B DONE** (0.19M; 9 findings; 8 taken). 0569A *anima* → `[cj: animae]` (S08 and the reader independently); 0574A *a se* = God, subject of *procedere* = *quodcunque percipit*. NOT taken: 0556C *non omnino concesserim*, "not altogether" kept as at 0561C–0562A.
+- **Blind read A DONE** (0.21M; 8 findings, all taken; 4 `[cj:]` + `[ed:]` confirmed). 0541C "did not make into one thing"; 0539C relative on the wrong noun; past contrary-to-fact mood (0532D, 0537C, 0538B, 0540A). Ruling: 0545A *est omnium intellectus* "the intellect of all things" (E4); 0559A "the understanding of all things in God" stays.
+
+## BOOK II BUILT LOCALLY 2026-12-23 — `site/pl/122/de-divisione-naturae-liber-ii/`, preflight 13/13; DRAFT About `data/work-about.json` 90012; polarity record; RECENT line. Coordinator viewed the head and § 1.
+⚠ Preflight does NOT catch a page that was never built while `englishState` is null (first build had stopped on a starred key in a note text, "34—34*"): check that the page exists. ⚠ Use ∗, not *, inside note texts.
+`[cj:]` 0528D, 0530A, 0536A, 0536B, 0562B, 0569A, 0572A, 0592A, 0601A · `[ed:]` 0552C, 0554C.
+**MEASURED COST, Book II (34.1K words): 6.0M** = Opus 3.66 (stints 2.39 · harmonise 0.69 · blind reads 0.59) + Sonnet sweep 2.35 (0.32 + readers 2.03). Opus = 107K per 1,000 words.
+- ⬜ Wilson: DRAFT About → strip → `englishState: "ours"` on 90012 in `data/pl-pieces.json` + `--pieces-only` → also Book I's About, last sentence "Books II to V are to follow" → "Books III to V …" with a link → rebuild both → ONE deploy → push.
+- ⬜ Book III (90013): own go, after the sweep is redesigned (see ⚑ above).

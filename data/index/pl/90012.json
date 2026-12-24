@@ -1,0 +1,259 @@
+{
+  "generated": "scripts/index-work.mjs",
+  "workIdno": 90012,
+  "textIdno": 90012,
+  "title": "De divisione naturae, liber II",
+  "authors": [
+    "Joannes Scotus Erigena"
+  ],
+  "authorsDisplay": [
+    "John Scottus Eriugena"
+  ],
+  "series": "pl",
+  "volume": 122,
+  "colFirst": "523",
+  "colLast": "620a",
+  "counts": {
+    "scripture": 0,
+    "fontes": 0,
+    "heads": 37,
+    "headnotes": 1,
+    "unparsed": 0
+  },
+  "scripture": [],
+  "fontes": [],
+  "heads": [
+    {
+      "la": "INCIPIT LIBER SECUNDUS.",
+      "column": "523",
+      "chunk": 0,
+      "en": "HERE BEGINS THE SECOND BOOK ."
+    },
+    {
+      "la": "1.",
+      "column": "523",
+      "chunk": 0,
+      "en": "1."
+    },
+    {
+      "la": "2.",
+      "column": "526c",
+      "chunk": 1,
+      "en": "2."
+    },
+    {
+      "la": "3.",
+      "column": "529c",
+      "chunk": 2,
+      "en": "3."
+    },
+    {
+      "la": "4.",
+      "column": "530d",
+      "chunk": 2,
+      "en": "4."
+    },
+    {
+      "la": "5.",
+      "column": "531b",
+      "chunk": 2,
+      "en": "5."
+    },
+    {
+      "la": "6.",
+      "column": "532a",
+      "chunk": 3,
+      "en": "6."
+    },
+    {
+      "la": "7.",
+      "column": "533a",
+      "chunk": 3,
+      "en": "7."
+    },
+    {
+      "la": "8.",
+      "column": "533c",
+      "chunk": 4,
+      "en": "8."
+    },
+    {
+      "la": "9.",
+      "column": "536a",
+      "chunk": 5,
+      "en": "9."
+    },
+    {
+      "la": "10.",
+      "column": "537b",
+      "chunk": 5,
+      "en": "10."
+    },
+    {
+      "la": "11.",
+      "column": "538c",
+      "chunk": 6,
+      "en": "11."
+    },
+    {
+      "la": "12.",
+      "column": "540a",
+      "chunk": 6,
+      "en": "12."
+    },
+    {
+      "la": "13.",
+      "column": "541b",
+      "chunk": 7,
+      "en": "13."
+    },
+    {
+      "la": "14.",
+      "column": "542c",
+      "chunk": 8,
+      "en": "14."
+    },
+    {
+      "la": "15.",
+      "column": "545b",
+      "chunk": 9,
+      "en": "15."
+    },
+    {
+      "la": "16.",
+      "column": "548a",
+      "chunk": 10,
+      "en": "16."
+    },
+    {
+      "la": "17.",
+      "column": "550a",
+      "chunk": 10,
+      "en": "17."
+    },
+    {
+      "la": "18.",
+      "column": "551a",
+      "chunk": 11,
+      "en": "18."
+    },
+    {
+      "la": "19.",
+      "column": "552c",
+      "chunk": 12,
+      "en": "19."
+    },
+    {
+      "la": "20.",
+      "column": "554c",
+      "chunk": 13,
+      "en": "20."
+    },
+    {
+      "la": "21.",
+      "column": "560a",
+      "chunk": 15,
+      "en": "21."
+    },
+    {
+      "la": "22.",
+      "column": "562c",
+      "chunk": 16,
+      "en": "22."
+    },
+    {
+      "la": "23.",
+      "column": "566d",
+      "chunk": 17,
+      "en": "23."
+    },
+    {
+      "la": "24.",
+      "column": "579a",
+      "chunk": 21,
+      "en": "24."
+    },
+    {
+      "la": "25.",
+      "column": "582a",
+      "chunk": 22,
+      "en": "25."
+    },
+    {
+      "la": "26.",
+      "column": "583c",
+      "chunk": 22,
+      "en": "26."
+    },
+    {
+      "la": "27.",
+      "column": "584d",
+      "chunk": 23,
+      "en": "27."
+    },
+    {
+      "la": "28.",
+      "column": "586b",
+      "chunk": 24,
+      "en": "28."
+    },
+    {
+      "la": "29.",
+      "column": "596d",
+      "chunk": 28,
+      "en": "29."
+    },
+    {
+      "la": "30.",
+      "column": "599b",
+      "chunk": 29,
+      "en": "30."
+    },
+    {
+      "la": "31.",
+      "column": "601b",
+      "chunk": 30,
+      "en": "31."
+    },
+    {
+      "la": "32.",
+      "column": "608a",
+      "chunk": 32,
+      "en": "32."
+    },
+    {
+      "la": "33.",
+      "column": "611a",
+      "chunk": 33,
+      "en": "33."
+    },
+    {
+      "la": "34.",
+      "column": "612d",
+      "chunk": 34,
+      "en": "34."
+    },
+    {
+      "la": "35.",
+      "column": "614b",
+      "chunk": 34,
+      "en": "35."
+    },
+    {
+      "la": "36.",
+      "column": "615d",
+      "chunk": 35,
+      "en": "36."
+    }
+  ],
+  "headnotes": [
+    {
+      "la": "…lium ἐκ τοῦ πατρὸς γεννηθέντα, hoc est, ex Patre genitum, Spiritum vero ἐκ τοῦ πατρὸς πορευόμενον, id est, ex Patre procedentem. Sed si quis sanctos Patres, qui in latino symbolo addiderunt de Spiritu",
+      "en": "…otten from the Father, but the Spirit ἐκ τοῦ πατρὸς πορευόμενον, that is, proceeding from the Father. But if anyone were to consult the holy Fathers who in the Latin symbol added concerning the Spirit",
+      "column": "612b",
+      "chunk": 33
+    }
+  ],
+  "unparsed": [],
+  "proseNotes": []
+}

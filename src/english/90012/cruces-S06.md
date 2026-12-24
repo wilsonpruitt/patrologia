@@ -6,7 +6,7 @@ Expected `verify-english` mismatch until the merge (note markers, Latin 0, Engli
 ## Markers fired: four `[cj:]`, one `[var:]`
 - **0528D–0529A** *in diversa rerum genera diver-/humanus animus ad Deum perveniet, tum divinam/sasque formas numerosque in infinitum*. **Nothing is lost. A stray line has come in.** *humanus … divinam* is exactly the last line of col. 528, and the word it interrupts goes on at the head of col. 529: *diver-* + *-sasque* = *diversasque*. Take the line out and the sentence is whole: "into the diverse genera of things and the diverse forms and numbers to infinity". The line speaks of the mind's arrival at God, in the future tense, and belongs to some other page. It was searched for in every PL text file on disk and found nowhere else, so its home is unknown. Floss has no note. The English renders the printed words, the word broken as it is on the page, with `[cj:]`.
 - **0530A** *quanta autoritate divisionis quae originem commendat*: *quae* construes with nothing. Lyon has only *-uae* with a damaged first letter; the later state prints *quae*, which may be a wrong repair of *suae*. `[cj:]`.
-- **0536A** *totus homo toto universaliter ambitus Deo, et factus. Omne siquidem Deus, praeter similitudinem secundum essentiam*: as pointed, the page says "For everything [is] God", which the next words deny. Maximus (PG 91, 1308B) has "having become all that God is, without the identity according to essence". The stop has cut the sentence. `[cj: … read *factus omne, quicquid est Deus*]`. Floss's note 8: for *Deus* A has *dicitur*. **For a person.**
+- **0536A** *totus homo toto universaliter ambitus Deo, et factus. Omne siquidem Deus, praeter similitudinem secundum essentiam*: as pointed, the page says "For everything [is] God", which the next words deny. Maximus (PG 91, 1308B) has "having become all that God is, without the identity according to essence". The stop has cut the sentence. `[cj: … read *factus omne, quicquid est Deus*]`. Floss's note 8: for *Deus* A has *dicitur*.
 - **0536B** *ut in omnis creatura et intelligibilis et sensibilis, ex quibus … compositus unum inseparabile fieret*: *in* has no case after it. *in eo omnis creatura* suits the next lines, where *in eo* comes again and again. `[cj:]`.
 - **0536B** Rom 8:22 *congemiscit et dolet*: Vulg. *ingemiscit, et parturit*; Floss's note 12 says D has the Vulgate's. `[var:]`.
 
@@ -27,7 +27,7 @@ Expected `verify-english` mismatch until the merge (note markers, Latin 0, Engli
 - **0532D** *si eum peccaturum non praenosceret*: subject, the divine counsel ("it").
 - **0534A** *non autem quod melius est, in deterius transire …, vera sinit ratio*: *non* belongs to *sinit*, ten words on. "True reason does not allow". A reader who drops it reverses the rule of the return.
 - **0534B** *non segregatam in eo*: he has quoted it as *non divisam in eo* at 0533C. As printed.
-- **0534B** *omnia adunantur secundum partium suarum, terrae videlicet, differentiam*: "according to the difference of their parts, that is, of the earth"; one would expect a negative. As printed. **For a person.**
+- **0534B** *omnia adunantur secundum partium suarum, terrae videlicet, differentiam*: "according to the difference of their parts, that is, of the earth"; one would expect a negative. As printed.
 - **0534C** *exorbitatem*: his gloss on ἀορασία beside *caecitatem*; taken for *orbitas*, "bereavement".
 - **0534C** *per ipsam ad haec perfectam animi* ἀορασίαν: "through, toward these things, the mind's perfect ἀορασίαν": stiff, to keep his Greek last.
 - **0534D–0535A** *Dum enim … contemplans.* No main clause. As printed.
@@ -89,3 +89,8 @@ Acts 17:28, Gal 3:28, Mark 16:15, Matt 28:20: as the Vulgate. Heb 9:24 *vultui D
 | novissimus · officina · conjunctio · copula | last · workshop · conjunction · coupling | |
 | consummatio · clementia · dilectio | consummation · clemency · dilection | |
 | saeculum (Matt 28:20) | age | |
+
+## After the blind read (2026-12-23)
+- **0532C** *copula ubique naturae extenturus*: *naturae* taken with *copula* ("coupling of nature"). "From nature" would be the Greek (τῆς φύσεως ἐκτιναξάμενος), not his Latin; a dative ("everywhere for nature") is possible.
+- **0537B** *Cujus ut fieret … homo non omnino indigebat*: subject taken as Christ, with the Greek ("that he might be made man"). The Latin also allows "of which man, that he might come to be, had no need".
+- **0532D, 0537C, 0538B, 0540A**: his imperfect subjunctives are contrary to past fact: "had not foreseen", "could have remained".

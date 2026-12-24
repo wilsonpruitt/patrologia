@@ -2,7 +2,7 @@
 
 Plates: archive n334–n338, n340, n341; Google Lyon `LN69JIR37F8C` PA591–PA605, every page. 601/602 is not in the archive scan: Lyon and Michigan, word level only.
 
-## Conjectures proposed (for the coordinator)
+## Conjectures proposed
 - **0592A** *nullum accidentium definitae substantiae ei accidere rectum est dubitare*: so on every copy, no note at the foot. "It is right to doubt that none of the accidents is accidental to him" is the reverse of what he has just proved and of the next sentence (*Ubi enim deficit definitum subjectum, ibi nullum accidens intelligitur*). A *non* has dropped out, or *indubitare* / *non dubitare* stood there. *Dubitare* with accusative and infinitive is "doubt that" in this Book (0552B), so "suspect" does not save it. `[cj: *rectum est dubitare*; read *non rectum est dubitare*]`.
 - **0601A** *Ac per hoc id ipsum est Patri Patrem esse et causam Filii; nam secundum naturam, quae una atque eadem est in Patre et Filio*: *nam* on Lyon and Michigan. As printed the clause has no main verb and makes the Father be Father according to nature; the sentence before (*Non enim natura Patris causa est Filii*) and the sentence after (*Non enim juxta naturam haec omnia … praedicantur*) deny just that. Codex A has the denial at this very place (note 3: *Non enim secundum naturam, quae una atque eadem est in patre et filio*). `[cj: *nam secundum naturam*; read *non secundum naturam*]`.
 
@@ -10,7 +10,7 @@ Plates: archive n334–n338, n340, n341; Google Lyon `LN69JIR37F8C` PA591–PA60
 - **0595D** *Nescio, ait, in corpore*: our file lacks *in*. **0595C** *ignoro eum principem*: our file has *cum*. English follows the plate in both. **0595A** σοφῷ: the English still has our file's σόφῳ, to be changed with the patch.
 
 ## Passages where the sense is doubtful
-- **0594D** *et simul omnes supereminent divinas ordines angelicos illuminationes, et, ut mediatae, quaestiones reverenter petunt*: does not construe. His own version (9184, 1052B) has *et tantum simul omnes supereminentes thearchicis illuminationibus, ut mediatae quaestiones reverenter appetant*. Rendered "are supereminent over the divine illuminations, the angelic orders", the two accusatives side by side. **For a person.**
+- **0594D** *et simul omnes supereminent divinas ordines angelicos illuminationes, et, ut mediatae, quaestiones reverenter petunt*: does not construe. His own version (9184, 1052B) has *et tantum simul omnes supereminentes thearchicis illuminationibus, ut mediatae quaestiones reverenter appetant*. Rendered "are supereminent over the divine illuminations, the angelic orders", the two accusatives side by side.
 - **0594D–0595A** *Nonne inde interrogant*: a question expecting yes; 9184 and 9180 have the denial, *Etenim non inde interrogant*. As printed, no marker: the next words (*apud seipsas vero deliberant, ante interrogare*) fit the denial better.
 - **0602A** *Non tibi videtur rectae fidei convenire, ut credamus …?*: "It does not seem to thee …?", in the order of the Latin, because the Disciple's answer (0603A, *non convenire non satis video*) takes it as a doubt whether it agrees. "Does it not seem …?" would expect yes. A has *num*.
 - **0604B** *Non negandum est …?*: the same form, for the same reason ("It is not to be denied …?"). A has *num*.
@@ -86,6 +86,6 @@ Not marked: 0592B Ps 117:16 (= Vulg) · 0595A John 5:22 (word order) · 0595C Ac
 ## Harmoniser, round 4 (overrides TERMS above)
 - **0598A** *in quantum se nescit in his, quae sunt, comprehendi*: "so far as he **does not know himself to be** comprehended", not "knows himself not to be". The *nescire* is the point: the next words are *nesciendo seipsum, a seipso melius scitur*.
 - **0597A** *Cui … subdividuntur*: "**Under** which … are subdivided". The dative goes with *sub-*; "To which … are subdivided" could not be read.
-- **0601A** *non secundum naturam de Filio dicitur Filius*: "it is not according to nature that he is called Son, or begotten cause" (coordinator, k).
-- **0604B** *probabiliter*: "credibly" (coordinator, l). **0595A**: the English now has the patched σοφῷ.
+- **0601A** *non secundum naturam de Filio dicitur Filius*: "it is not according to nature that he is called Son, or begotten cause".
+- **0604B** *probabiliter*: "credibly". **0595A**: the English now has the patched σοφῷ.
 - **0594D** *quaestiones … petunt*: "ask questions"; "beg questions" is an English idiom with another sense.

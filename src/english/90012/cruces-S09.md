@@ -8,7 +8,7 @@ Plates: archive n326–n334; Google Lyon `LN69JIR37F8C` PA575–PA591, every pag
 - Not marked: 0584A Gen 3:21 (*suae* for *ejus*) · 0590D 1 Cor 1:25, in roman and in his own flow · 0589C Judges 13:18, which he has from Dionysius (below). 0583C Gen 3:7 and 0591A Ps 144:3 are the Vulgate's words.
 
 ## Passages where the sense is doubtful
-- **0578B** *infinitis numeris, qui, quanto … multiplices fiunt, tanto ratione considerata in suis formis … unum sunt*: *considerata* agrees with *ratione* ("when reason is considered", as *consulta ratione* seven lines up), or *considerati* was meant ("considered by reason"). No note at the foot. As printed. **For a person.**
+- **0578B** *infinitis numeris, qui, quanto … multiplices fiunt, tanto ratione considerata in suis formis … unum sunt*: *considerata* agrees with *ratione* ("when reason is considered", as *consulta ratione* seven lines up), or *considerati* was meant ("considered by reason"). No note at the foot. As printed.
 - **0578D** *per sensum in causarum effectibus multipliciter et uniformiter intelligit*: sense ought to see the effects manifoldly and *not* uniformly. A omits *et uniformiter* (n327, 18), C has *multiplex*. As printed.
 - **0578D** *multiplicationis momentum*: "the moment of their multiplication"; it may be the impulse.
 - **0579C** *condidit per Spiritum sanctum ex se Filioque procedentem, in … effectus dividit*: *per Spiritum* taken with *dividit* and not with *condidit*, as he says himself at 0579D (*in Filio … condidisse, et per Spiritum sanctum … distribuisse*). The same at 0579D *creat, et reponit per sensum animae interiorem … dividit*. The printed comma stands after, not before, in both. *ex se Filioque*: "from himself and from the Son"; the one *ex* serves both.
@@ -21,7 +21,7 @@ Plates: archive n326–n334; Google Lyon `LN69JIR37F8C` PA575–PA591, every pag
 - **0584B** *ne ad suum finem perveniat, certis spatiis constitutum*: *constitutum* taken with *finem*.
 - **0584C** *multis disputatum*: "by many"; "at length" is possible.
 - **0586D** *ipsa ratione subjecti substantia*: "the substance itself, by the reason of the subject".
-- **0587A** *Si nihil omnino est … cumulatio*: his Latin follows a Greek period word for word. Subject *nihil existentium*, predicate *ipsa cumulatio*; *circa* "around", because the things around God are the point. **For a person.**
+- **0587A** *Si nihil omnino est … cumulatio*: his Latin follows a Greek period word for word. Subject *nihil existentium*, predicate *ipsa cumulatio*; *circa* "around", because the things around God are the point.
 - **0587B–C** *si a sola creatura, non autem a seipso, non recipit definiri; aut omnino nec … nec … ullo modo definitionem percipit*: as printed; *percipit* "take", not "perceive".
 - **0589B–C** *omnino ignorare in se ipso, quod ipse non est, seipsum autem non cognoscit aliquid esse*: an infinitive, then an indicative. Left so.
 - **0589C** *Et hoc est genus mirabile*: 9184 (1117B) has the same sentence without *genus*, and C omits it here. "a wonderful kind", as printed.
