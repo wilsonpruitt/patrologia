@@ -109,3 +109,5 @@ Augustine, without a title (0759C; Book II, chunk 0002, quotes the same words fr
 | reseratio, reserare | unlocking, unlock | |
 | ⚑ capax (disciplinae) | capable of | |
 | figmentum · multiplex | figment · manifold | |
+
+- **0764A** (blind read A): the indicatives *sentit, vivit, incorporatur* could also open a new clause with *mundus* as subject, "it senses, lives, is incorporated"; the marker stands, since *non* governs all four by the sense.

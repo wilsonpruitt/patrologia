@@ -18,6 +18,8 @@ const read = f => fs.readFileSync(path.join(ROOT, f), 'utf8');
 
 // Recently Englished is editorial: newest first. Prepend when a work ships.
 const RECENT = [
+  // — 2026-12-24 session: Eriugena's Periphyseon, Book IV, PL 122.741C–860C (piece 90014 of 9177)
+  'pl/122/de-divisione-naturae-liber-iv',
   // — 2026-12-24 session: Eriugena's Periphyseon, Book III, PL 122.619–742B (piece 90013 of 9177)
   'pl/122/de-divisione-naturae-liber-iii',
   // — 2026-12-23 session: Eriugena's Periphyseon, Book II, PL 122.523D–620A (piece 90012 of 9177)
