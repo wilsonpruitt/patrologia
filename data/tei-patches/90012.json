@@ -1,0 +1,90 @@
+{
+ "idno": "90012",
+ "note": "Book II of 9177 (piece, cut div): applied to the slice. From the Book II letter sweep (base Google Lyon), 2026-12-23. Not taken: 0610D posse (Lyon) for nosse: the parallel 'nesciat seipsam amare, dum ... amat' needs nosse, our file has it; 0554C head point (indifferent).",
+ "patches": [
+  {
+   "col": "0529A",
+   "find": "una abosolute sine",
+   "replace": "una absolute sine",
+   "why": "529.44: Lyon and Michigan absolute (archive blotted); TEI abosolute"
+  },
+  {
+   "col": "0534C",
+   "find": "nulla\ngravilate corporali",
+   "replace": "nulla\ngravitate corporali",
+   "why": "533.584: Lyon prints gravilate (t without crossbar) = TEI, which does not construe; archive and Michigan print gravitate (later state construes)"
+  },
+  {
+   "col": "0546A",
+   "find": "discretos, suls\nmedietatibus",
+   "replace": "discretos, suis\nmedietatibus",
+   "why": "545.339: Lyon, archive, Michigan all suis; TEI suls"
+  },
+  {
+   "col": "0552A",
+   "find": "nosse velimutrum\nprincipia",
+   "replace": "nosse velim, utrum\nprincipia",
+   "why": "551.390: TEI velimutrum (two words joined at the line end); Lyon and Michigan print velim / utrum on two lines; the mark after velim is a comma on Michigan, a blot on Lyon"
+  },
+  {
+   "col": "0553B",
+   "find": "ea, quae-circa universalem",
+   "replace": "ea, quae circa universalem",
+   "why": "553.181: no hyphen printed in Lyon, archive or Michigan; TEI quae-circa"
+  },
+  {
+   "col": "0565A",
+   "find": "natura\nest, secundum",
+   "replace": "natura\nest secundum",
+   "why": "565.51: no comma after est in Lyon, archive, Michigan; the comma follows essentiam"
+  },
+  {
+   "col": "0567C",
+   "find": "solus corum intellectus",
+   "replace": "solus eorum intellectus",
+   "why": "567.279: all three copies print eorum; TEI corum"
+  },
+  {
+   "col": "0569C",
+   "find": "αἰσθήσεως Τήρια,</foreign> hoc",
+   "replace": "αἰσθήσεως τήρια,</foreign> hoc",
+   "why": "569.241: tiny lowercase tau in all three copies, TEI capital Τήρια"
+  },
+  {
+   "col": "0572C",
+   "find": "universales notus animae",
+   "replace": "universales motus animae",
+   "why": "571.610: Lyon, archive, Michigan all print motus (m clear); TEI notus. Sense: Tres universales motus animae sunt"
+  },
+  {
+   "col": "0580D",
+   "find": "cumulatur; in quibusdam",
+   "replace": "cumulatur; In quibusdam",
+   "why": "579.736: capital I in all three copies after the semicolon; TEI in"
+  },
+  {
+   "col": "0604C",
+   "find": "materialiter nutrius?</p>\n<p> DISC.",
+   "replace": "materialiter nutritus?</p>\n<p> DISC.",
+   "why": "603.710: all three copies print nutritus; TEI nutrius (a non-word)"
+  },
+  {
+   "col": "0606A",
+   "find": "aliorum effectum infra",
+   "replace": "aliorum effectuum infra",
+   "why": "605.474: Lyon, archive, Michigan print effectuum (aliorum effectuum ... causas); TEI effectum"
+  },
+  {
+   "col": "0606A",
+   "find": "ratione asseres. Jam",
+   "replace": "ratione assereres. Jam",
+   "why": "605.482: all three copies print assereres; TEI asseres"
+  },
+  {
+   "col": "0607C",
+   "find": "sumus,</hi> \n<pb n=\"0607D\"/>\ntrinitatem",
+   "replace": "sumus,</hi> \nnon aliter intelligeremus, nisi trium substantiarum\n<pb n=\"0607D\"/>\ntrinitatem",
+   "why": "Our file dropped a whole line. Plate (Lyon, archive n342, Michigan): \"Ego et Pater et Spiritus sanctus unum sumus, / non aliter intelligeremus, nisi trium substantiarum / trinitatem in ejusdem essentiae unitate subsisten-/tem\". D stands beside the line \"trinitatem\". Coordinator read n342."
+  }
+ ]
+}

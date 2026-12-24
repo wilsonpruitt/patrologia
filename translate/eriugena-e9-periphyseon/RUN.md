@@ -67,3 +67,6 @@ Turn counts equal the setup's (Book I 183 / 185, with M. 0494A, 0512B and D. 049
 90011 ours; 9175 `untranslated` → ours (work 4151); preflight 13/13; dpl_1EZnT1S6x2fUhqNJ1ia1FH6fxDkE; live = local for both pages, 13 links OK; pushed cea05599.
 ## BOOK II (90012) OPENED, Opus, est. 4.1M. 36 chunks, 34,139 words, stints S06–S11 (`STINTS-II.tsv`). Ends at a LOCAL build; deploy = own OK.
 - Letter sweep (Sonnet) RUNNING → coordinator applies patches, re-chunks → S06–S08 → harmonise R3 → S09–S11 → harmonise R4 → integrate → 3 blind reads → build.
+- **Letter sweep II DONE** (Sonnet 0.32M + **readers 2.03M, metered for the first time**; Book I's readers were never counted, so its 3.93M was low). 14 of 16 patches applied (`data/tei-patches/90012.json`), re-chunked. Worst: **a whole line missing at 0607C** (*non aliter intelligeremus, nisi trium substantiarum*), 0572C *motus*, 0606A *effectuum*, *assereres*. Refused: 0610D *posse*.
+  ⚑ Books III–V: the plate tier flagged 1,606 words to find 16. Cut it before Book III: readers only where OCR of Lyon AND a later copy both disagree with our file, strips at three to a view. State readers' cost in the price.
+- **Round 3: S06–S08 (Opus) opened.** 0528 *diverhumanus* (so on all copies: words lost before the plate) = S06's crux.
