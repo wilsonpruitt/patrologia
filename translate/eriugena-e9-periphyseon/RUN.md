@@ -189,3 +189,6 @@ Turn counts equal the setup's (Book I 183 / 185, with M. 0494A, 0512B and D. 049
 ## BOOK IV BUILT LOCALLY 2026-12-24 — `site/pl/122/de-divisione-naturae-liber-iv/`, preflight 13/13; DRAFT About `data/work-about.json` 90014; polarity record; RECENT line. 18 `[cj:]`, 42 `[var:]`. Coordinator viewed the head and 0796B–0797B.
 **MEASURED COST, Book IV (43.9K words): 5.16M** = Opus 5.06 (stints 3.49 · harmonise 0.88 · blind reads 0.69) + Sonnet 0.10, against 5.1M estimated. Opus = 115K per 1,000 words. V: use that rate.
 - ⬜ Wilson: DRAFT About → strip → `englishState: "ours"` on 90014 + `--pieces-only` → last lines of Books I–III's Abouts link to IV → rebuild all four → ONE deploy → push.
+
+## ✅ BOOK IV LIVE 2026-12-24 (Wilson: "Yea") — dpl_8KScUaigUzNX2gs46AZCQR6YZ5J2; ours; Abouts of I–III link to it; Book II 0575B "unwise". Live = local for I–IV.
+- NEXT: Book V (90015, 60.3K words, ≈7M), own go.
