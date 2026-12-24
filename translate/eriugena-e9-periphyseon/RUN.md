@@ -62,3 +62,8 @@ Turn counts equal the setup's (Book I 183 / 185, with M. 0494A, 0512B and D. 049
 **Books II–V re-priced at 120K/1,000: II 4.1M · III 5.5M · IV 5.3M · V 7.2M = ≈ 22M.** Each needs its own go.
 - ⬜ Wilson: read the DRAFT About → strip DRAFT → `englishState: "ours"` on the PIECE entry 90011 in `data/pl-pieces.json` + `node scripts/build-works.mjs --pieces-only` (NOT in works.json) → rebuild → ONE deploy → push. The same deploy can carry 9175's flag.
 - ✅ **About APPROVED (Wilson 2026-12-23), DRAFT stripped, rebuilt.** ⬜ Still his to OK: ours on 90011, the deploy, the push, Book II.
+
+## ✅ BOOK I LIVE 2026-12-23 (Wilson: "Book 1 looks good. Keep going", in answer to the question naming ours + deploy + push + Book II)
+90011 ours; 9175 `untranslated` → ours (work 4151); preflight 13/13; dpl_1EZnT1S6x2fUhqNJ1ia1FH6fxDkE; live = local for both pages, 13 links OK; pushed cea05599.
+## BOOK II (90012) OPENED, Opus, est. 4.1M. 36 chunks, 34,139 words, stints S06–S11 (`STINTS-II.tsv`). Ends at a LOCAL build; deploy = own OK.
+- Letter sweep (Sonnet) RUNNING → coordinator applies patches, re-chunks → S06–S08 → harmonise R3 → S09–S11 → harmonise R4 → integrate → 3 blind reads → build.
