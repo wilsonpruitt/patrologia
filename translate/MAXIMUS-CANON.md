@@ -390,3 +390,9 @@ Missing from the canon (table 2): Letters A–E and Ep. secunda ad Thomam are in
 
 ### 10f. What stayed unreached, so nobody has to repeat it
 Pinakes author page (timed out twice), the Booth CUP chapter and the lesetudesclassiques.be Computus article (PDF binary unreadable by the fetch tool; both saved by the harness under the tool-results folder, not opened further), the OUP chapter text, CPG III itself, Roosen 2001, the Oxford/Prassas TOC. Hymni CPG number: none found. De Ridder REB 73: not found.
+
+## 11. Letters B, C, D, E: where they stand (coordinator, 2026-12-24)
+- **B** (to Stephen, presbyter and abbot): Epifanovich 1917, no. XXX, pp. 84–85; ≈170 Greek words, on disk, public domain. Drafted: `translate/maximus-r8/LETTER-B-DRAFT.md`.
+- **C** (CCSG 39: 160–3, a. 658) = CPG 7701, to Anastasius the Monk = **PG 90.132**, already ours and live (`src/english/maximus-confessor-acta/0003.md`), and in Print Vol. IV's appendix. (Matched by date, pages and CPG number; CCSG 39 itself not opened.) No rights question. ⬜ Wilson: move or copy it into Vol. I?
+- **D**: unedited; cannot be printed.
+- **E**: M. Gitlbauer, *Die Ueberreste griechischer Tachygraphie im Codex Vaticanus Graecus 1809*, Denkschriften der phil.-hist. Classe der k. Akademie der Wiss. **28** (Vienna, 1878), p. 84 (public domain by age). **No scan found**: archive.org has other volumes, not 28; Google Books and HathiTrust refuse automated search. ⬜ Wilson looks by hand. (The manuscript, Vat. gr. 1809, is on digi.vatlib.it, but in shorthand.)
