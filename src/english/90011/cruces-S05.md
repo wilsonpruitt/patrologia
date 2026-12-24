@@ -59,6 +59,9 @@ Where the Latin is that of 9183 or 9184, the shipped English is used, changed wh
 - **n297 a**: codex E breaks off at *catagoriam faci-* and resumes in Book II.
 - **n300 a**: C's gloss on *stateralis*. *ponderalis* "of weight".
 
+- **0515A *Si ergo ea, quae genita sunt, rationabilia subsistunt*:** *rationabilia* taken as predicate, "subsist as rational"; Maximus's Greek has the rational beings as subject, "if rational beings are begotten". **0515B *excessum*:** "a going out"; the Greek is ἔκστασις.
+- **0518B (§ 73):** no speaker is printed on either copy. The matter is the Master's, and the Disciple answers next; said in an `[ed:]` note, no name supplied.
+
 ## TERMS
 ⚑ = may clash.
 

@@ -50,4 +50,14 @@ Turn counts equal the setup's (Book I 183 / 185, with M. 0494A, 0512B and D. 049
 - **Harmonise R2 DONE** (0.32M; 46 replacements; GLOSSARY § R2 = the list for Books II–V). Coordinator accepts all four of its decisions (*passio* "passion", *insinuare* "intimate", *certus* as is, 0518B–D to the About).
 - **INTEGRATED (coordinator):** `data/plate-notes/90011.tsv` 974 rows, **973 placed** (n259 key 1 has no visible key); plate-reads spliced (46 reads); 23 TEI patches; re-chunked, verify OK, plate-gate OK; stamped 429 paragraphs / 2,010 sentences,
   100 % sentence-aligned. ⛔ **THE LATIN IS STAMPED: do not re-chunk or re-inject 90011.**
-- **Blind reads A (0000–0010), B (0011–0020), C (0021–0030)** (Opus), brief `data/briefs/E9-BLIND-READ-BRIEF.md`: RUNNING
+- **Blind reads A (0000–0010), B (0011–0020), C (0021–0030)** (Opus), brief `data/briefs/E9-BLIND-READ-BRIEF.md`: ✅ DONE (A 0.21M, C 0.20M, B not yet metered): A 9, B 19, C 12 findings
+- **Blind-read fixes APPLIED (coordinator, by script, all 40 taken but C-12, a known misprint).** Worst: 0459D (*cui opponitur nihil*: essence's opposite IS nothing; ours said it had none), 0501D (*non mireris* governs all three clauses), 0488B (air, water, earth "will not be [the body's] place"; ours had
+  them cease to exist), 0482B (God above *being in some way*), 0494/0495A *Non ut opinor*. Coordinator had read past 0459D while checking 0459C. Rulings REVERSED on two independent readings each: 0443B and 0498B now `[cj:]`; 0470C needs none (one question, mark misplaced); 0439 stop moved.
+  `[cj:]` now: 0439, 0443B, 0459C, 0471B, 0491D, 0498B. `[ed:]` at 0467B and 0518B (lost speakers).
+  ⚠ OWED on the live 9183 (*Versio Ambiguorum*) and 9184 (0519C's source): same renderings of "rational beings … subsist", "ecstasy" for *excessum*, "conversion of the better": weigh at their next rebuild.
+  ⚑ For Books II–V, tell the stints: *cui opponitur nihil*; *non mireris … vero*; *num* neutral when the answer is yes; *Quid enim? …* may be one question; *atqui* "now" before a minor premise.
+
+## BOOK I BUILT LOCALLY 2026-12-23 — `site/pl/122/de-divisione-naturae-liber-i/`, preflight 13/13; DRAFT About `data/work-about.json` 90011; polarity record; RECENT line. Coordinator viewed the head and §§ 1–3.
+**MEASURED COST, Book I (30.9K words): 3.93M** = sweep 0.30 (+ readers unmetered) · stints 2.11 (0.45 / 0.40 / 0.46 / 0.40 / 0.39) · harmonise 0.64 · Lyon check 0.23 (one-off) · blind reads 0.64. ≈ 127K per 1,000 words, ≈ 120K without the one-off. Coordinator's own tokens not counted.
+**Books II–V re-priced at 120K/1,000: II 4.1M · III 5.5M · IV 5.3M · V 7.2M = ≈ 22M.** Each needs its own go.
+- ⬜ Wilson: read the DRAFT About → strip DRAFT → `englishState: "ours"` on the PIECE entry 90011 in `data/pl-pieces.json` + `node scripts/build-works.mjs --pieces-only` (NOT in works.json) → rebuild → ONE deploy → push. The same deploy can carry 9175's flag.

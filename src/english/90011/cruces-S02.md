@@ -10,7 +10,7 @@ Opus, 2026-12-23. Plates n264–n272 (archive) and Google Michigan PA455–PA471
 - **0471B *praedicitur*:** both copies. A real word ("is said beforehand"), but the argument is wholly about what is predicated of a subject. Rendered as printed, with `[cj: … read *praedicatur*]`. The whole period (*Non aliud igitur … subsistens de subjecto*) is loose: I take *subsistens* with *in subjecto*, and *propria alicujus disciplina* as the ablative glossing *de subjecto*.
 - **0464B length up and down, height before and behind:** as printed. Codex A (Floss's note 15) gives another arrangement. No marker.
 - **0465B *Non enim credendum est, eandem habitudinem in …*:** no infinitive in any witness; Floss says *supple esse* (`vl-prose`, `[nt:]`). The English "there is" does the same.
-- **0470C *nisi ut ad perfectam suam quantitatem … perveniat, appetit, ut in ea quiescat*:** one expects a *nihil* or *non* with *nisi*. None is printed on either copy or in the notes. Carried: "seeks, except that it may arrive …, that it may be at repose in it".
+- **0470C *Quid enim? Unumquodque … nisi ut … perveniat, appetit, ut in ea quiescat.*** One question, with its mark set too early: *Quid enim unumquodque … appetit, nisi ut …?* No word is missing. The English reads it so; no marker.
 
 ## Negations (the danger of this range)
 - **0459C *cui non … aliud … nomen non reperiatur*:** two *non* where the sense wants one ("none that has not another name opposed to it"). Both are carried: "for which there is not … another … name … not found". The next sentence and all of § 14 show what is meant.

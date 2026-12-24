@@ -18,6 +18,8 @@ const read = f => fs.readFileSync(path.join(ROOT, f), 'utf8');
 
 // Recently Englished is editorial: newest first. Prepend when a work ships.
 const RECENT = [
+  // — 2026-12-23 session (LOCAL BUILD, Wilson to read before any deploy): Eriugena's Periphyseon, Book I, PL 122.439–524B (piece 90011 of 9177)
+  'pl/122/de-divisione-naturae-liber-i',
   // — 2026-12-23 session: Boethius, On Music, PL 63.1167C–1300B (7748), five books, with Glareanus's readings, 151 tables and diagrams and the ancient musical signs.
   'pl/63/de-musica',
   // — 2026-12-23 session: Boethius, On Arithmetic, PL 63.1079A–1167A (7746), two books, with Migne's 74 tables and 50 diagrams.

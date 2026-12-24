@@ -1,0 +1,529 @@
+{
+  "generated": "scripts/index-work.mjs",
+  "workIdno": 90011,
+  "textIdno": 90011,
+  "title": "De divisione naturae, liber I",
+  "authors": [
+    "Joannes Scotus Erigena"
+  ],
+  "authorsDisplay": [
+    "John Scottus Eriugena"
+  ],
+  "series": "pl",
+  "volume": 122,
+  "colFirst": "439",
+  "colLast": "524b",
+  "counts": {
+    "scripture": 0,
+    "fontes": 0,
+    "heads": 81,
+    "headnotes": 2,
+    "unparsed": 0
+  },
+  "scripture": [],
+  "fontes": [],
+  "heads": [
+    {
+      "la": "JOANNIS SCOTI ΠΕΡΙ ΦΥΣΕΩΣ ΜΕΡΙΣΜΟΥ ID EST DE DIVISIONE NATURAE LIBRI QUINQUE",
+      "column": "439",
+      "chunk": 0,
+      "en": "FIVE BOOKS OF JOHN SCOTTUS ΠΕΡΙ ΦΥΣΕΩΣ ΜΕΡΙΣΜΟΥ THAT IS ON THE DIVISION OF NATURE"
+    },
+    {
+      "la": "MONITUM AD LECTOREM.",
+      "column": "439",
+      "chunk": 0,
+      "en": "NOTICE TO THE READER."
+    },
+    {
+      "la": "ΠΕΡΙ ΦΥΣΕΩΣ ΜΕΡΙΣΜΟΥ ID EST DE DIVISIONE NATURAE. LIBER PRIMUS",
+      "column": "441",
+      "chunk": 0,
+      "en": "ΠΕΡΙ ΦΥΣΕΩΣ ΜΕΡΙΣΜΟΥ THAT IS ON THE DIVISION OF NATURE. FIRST BOOK"
+    },
+    {
+      "la": "1.",
+      "column": "441b",
+      "chunk": 0,
+      "en": "1."
+    },
+    {
+      "la": "2.",
+      "column": "442b",
+      "chunk": 0,
+      "en": "2."
+    },
+    {
+      "la": "3.",
+      "column": "443a",
+      "chunk": 1,
+      "en": "3."
+    },
+    {
+      "la": "4.",
+      "column": "443d",
+      "chunk": 1,
+      "en": "4."
+    },
+    {
+      "la": "5.",
+      "column": "444c",
+      "chunk": 1,
+      "en": "5."
+    },
+    {
+      "la": "6.",
+      "column": "445b",
+      "chunk": 1,
+      "en": "6."
+    },
+    {
+      "la": "7.",
+      "column": "445c",
+      "chunk": 2,
+      "en": "7."
+    },
+    {
+      "la": "8.",
+      "column": "447a",
+      "chunk": 3,
+      "en": "8."
+    },
+    {
+      "la": "9.",
+      "column": "449a",
+      "chunk": 3,
+      "en": "9."
+    },
+    {
+      "la": "10.",
+      "column": "450a",
+      "chunk": 4,
+      "en": "10."
+    },
+    {
+      "la": "11.",
+      "column": "451c",
+      "chunk": 4,
+      "en": "11."
+    },
+    {
+      "la": "12.",
+      "column": "452a",
+      "chunk": 5,
+      "en": "12."
+    },
+    {
+      "la": "13.",
+      "column": "454d",
+      "chunk": 6,
+      "en": "13."
+    },
+    {
+      "la": "14.",
+      "column": "459b",
+      "chunk": 8,
+      "en": "14."
+    },
+    {
+      "la": "15.",
+      "column": "463b",
+      "chunk": 9,
+      "en": "15."
+    },
+    {
+      "la": "16.",
+      "column": "464c",
+      "chunk": 9,
+      "en": "16."
+    },
+    {
+      "la": "17.",
+      "column": "466a",
+      "chunk": 10,
+      "en": "17."
+    },
+    {
+      "la": "18.",
+      "column": "466c",
+      "chunk": 10,
+      "en": "18."
+    },
+    {
+      "la": "19.",
+      "column": "466d",
+      "chunk": 10,
+      "en": "19."
+    },
+    {
+      "la": "20.",
+      "column": "467a",
+      "chunk": 10,
+      "en": "20."
+    },
+    {
+      "la": "21.",
+      "column": "468b",
+      "chunk": 11,
+      "en": "21."
+    },
+    {
+      "la": "22.",
+      "column": "469a",
+      "chunk": 11,
+      "en": "22."
+    },
+    {
+      "la": "23.",
+      "column": "469b",
+      "chunk": 11,
+      "en": "23."
+    },
+    {
+      "la": "24.",
+      "column": "470b",
+      "chunk": 11,
+      "en": "24."
+    },
+    {
+      "la": "25.",
+      "column": "470d",
+      "chunk": 12,
+      "en": "25."
+    },
+    {
+      "la": "26.",
+      "column": "472b",
+      "chunk": 13,
+      "en": "26."
+    },
+    {
+      "la": "27.",
+      "column": "474b",
+      "chunk": 13,
+      "en": "27."
+    },
+    {
+      "la": "28.",
+      "column": "475b",
+      "chunk": 13,
+      "en": "28."
+    },
+    {
+      "la": "29.",
+      "column": "475b",
+      "chunk": 14,
+      "en": "29."
+    },
+    {
+      "la": "30.",
+      "column": "476a",
+      "chunk": 14,
+      "en": "30."
+    },
+    {
+      "la": "31.",
+      "column": "476c",
+      "chunk": 14,
+      "en": "31."
+    },
+    {
+      "la": "32.",
+      "column": "477d",
+      "chunk": 14,
+      "en": "32."
+    },
+    {
+      "la": "33.",
+      "column": "478a",
+      "chunk": 14,
+      "en": "33."
+    },
+    {
+      "la": "34.",
+      "column": "478d",
+      "chunk": 15,
+      "en": "34."
+    },
+    {
+      "la": "35.",
+      "column": "479c",
+      "chunk": 15,
+      "en": "35."
+    },
+    {
+      "la": "36.",
+      "column": "480a",
+      "chunk": 15,
+      "en": "36."
+    },
+    {
+      "la": "37.",
+      "column": "480b",
+      "chunk": 15,
+      "en": "37."
+    },
+    {
+      "la": "38.",
+      "column": "481a",
+      "chunk": 15,
+      "en": "38."
+    },
+    {
+      "la": "39.",
+      "column": "481b",
+      "chunk": 16,
+      "en": "39."
+    },
+    {
+      "la": "40.",
+      "column": "482d",
+      "chunk": 16,
+      "en": "40."
+    },
+    {
+      "la": "41.",
+      "column": "483c",
+      "chunk": 16,
+      "en": "41."
+    },
+    {
+      "la": "42.",
+      "column": "484b",
+      "chunk": 17,
+      "en": "42."
+    },
+    {
+      "la": "43.",
+      "column": "484d",
+      "chunk": 17,
+      "en": "43."
+    },
+    {
+      "la": "44.",
+      "column": "486a",
+      "chunk": 17,
+      "en": "44."
+    },
+    {
+      "la": "45.",
+      "column": "486d",
+      "chunk": 17,
+      "en": "45."
+    },
+    {
+      "la": "46.",
+      "column": "487b",
+      "chunk": 18,
+      "en": "46."
+    },
+    {
+      "la": "47.",
+      "column": "489b",
+      "chunk": 18,
+      "en": "47."
+    },
+    {
+      "la": "48.",
+      "column": "490a",
+      "chunk": 19,
+      "en": "48."
+    },
+    {
+      "la": "49.",
+      "column": "490d",
+      "chunk": 19,
+      "en": "49."
+    },
+    {
+      "la": "50.",
+      "column": "492d",
+      "chunk": 19,
+      "en": "50."
+    },
+    {
+      "la": "51.",
+      "column": "493a",
+      "chunk": 20,
+      "en": "51."
+    },
+    {
+      "la": "52.",
+      "column": "494a",
+      "chunk": 20,
+      "en": "52."
+    },
+    {
+      "la": "53.",
+      "column": "495a",
+      "chunk": 21,
+      "en": "53."
+    },
+    {
+      "la": "54.",
+      "column": "497c",
+      "chunk": 21,
+      "en": "54."
+    },
+    {
+      "la": "55.",
+      "column": "498b",
+      "chunk": 22,
+      "en": "55."
+    },
+    {
+      "la": "56.",
+      "column": "498c",
+      "chunk": 22,
+      "en": "56."
+    },
+    {
+      "la": "57.",
+      "column": "500c",
+      "chunk": 22,
+      "en": "57."
+    },
+    {
+      "la": "58.",
+      "column": "501b",
+      "chunk": 23,
+      "en": "58."
+    },
+    {
+      "la": "59.",
+      "column": "501d",
+      "chunk": 23,
+      "en": "59."
+    },
+    {
+      "la": "60.",
+      "column": "503a",
+      "chunk": 23,
+      "en": "60."
+    },
+    {
+      "la": "61.",
+      "column": "503b",
+      "chunk": 23,
+      "en": "61."
+    },
+    {
+      "la": "62.",
+      "column": "504a",
+      "chunk": 24,
+      "en": "62."
+    },
+    {
+      "la": "63.",
+      "column": "507a",
+      "chunk": 25,
+      "en": "63."
+    },
+    {
+      "la": "64.",
+      "column": "509a",
+      "chunk": 25,
+      "en": "64."
+    },
+    {
+      "la": "65.",
+      "column": "509c",
+      "chunk": 25,
+      "en": "65."
+    },
+    {
+      "la": "66.",
+      "column": "510b",
+      "chunk": 26,
+      "en": "66."
+    },
+    {
+      "la": "67.",
+      "column": "511c",
+      "chunk": 26,
+      "en": "67."
+    },
+    {
+      "la": "68.",
+      "column": "512b",
+      "chunk": 26,
+      "en": "68."
+    },
+    {
+      "la": "69.",
+      "column": "513a",
+      "chunk": 26,
+      "en": "69."
+    },
+    {
+      "la": "70.",
+      "column": "513c",
+      "chunk": 27,
+      "en": "70."
+    },
+    {
+      "la": "71.",
+      "column": "516a",
+      "chunk": 28,
+      "en": "71."
+    },
+    {
+      "la": "72.",
+      "column": "516d",
+      "chunk": 28,
+      "en": "72."
+    },
+    {
+      "la": "73.",
+      "column": "518b",
+      "chunk": 28,
+      "en": "73."
+    },
+    {
+      "la": "74.",
+      "column": "519a",
+      "chunk": 29,
+      "en": "74."
+    },
+    {
+      "la": "75.",
+      "column": "520b",
+      "chunk": 29,
+      "en": "75."
+    },
+    {
+      "la": "76.",
+      "column": "522a",
+      "chunk": 30,
+      "en": "76."
+    },
+    {
+      "la": "77.",
+      "column": "522d",
+      "chunk": 30,
+      "en": "77."
+    },
+    {
+      "la": "78.",
+      "column": "524a",
+      "chunk": 30,
+      "en": "78."
+    }
+  ],
+  "headnotes": [
+    {
+      "la": "Joannis Scoti",
+      "en": "The quite ample books of John Scotus",
+      "column": "439",
+      "chunk": 0
+    },
+    {
+      "la": "libri satis ampli omnino duplicem speciem prae se ferunt. Modo enim fidem Ecclesiae non migrant, et",
+      "en": "present altogether a double appearance. For at one time they do not go beyond the faith of the Church, and teach us that",
+      "column": "439",
+      "chunk": 0
+    }
+  ],
+  "unparsed": [],
+  "proseNotes": []
+}
