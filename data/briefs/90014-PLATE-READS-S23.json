@@ -1,0 +1,82 @@
+{
+  "_note": "Stint-scoped plate reads for 90014 chunks 0016-0018 (stint S23). Merge into data/plate-reads.json. Notes: data/briefs/90014-PLATE-NOTES-S23.tsv (189 rows, all vl). Nothing injected.",
+  "series": "pl",
+  "volume": 122,
+  "scan": "archive.org patrologiaecurs113unkngoog, page/n<LEAF>.jpg",
+  "page_map": "PAGE-MAP.tsv; leaf = (odd column + 73)/2 throughout.",
+  "second_witness": "Google Books Lyon LN69JIR37F8C, every page, read by eye. Michigan AXTYAAAAMAAJ for the foot of PA793. Word level only.",
+  "reads": [
+    {
+      "from": "0786C",
+      "to": "0786D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n429",
+      "source": "archive n429, corners cut / 786; Google Lyon LN69JIR37F8C PA785",
+      "found": "Read from 11. Sed quoniam on. No word differs. VL 7-10 recovered; 1-6 are S22's. NOTAE: checked zero."
+    },
+    {
+      "from": "0787A",
+      "to": "0788D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n430",
+      "source": "archive n430, corners 787 / 788; Google Lyon LN69JIR37F8C PA787",
+      "found": "0788D: the word breaks at no-/stram: archive stram whole, Lyon with the s lost; our Latin notram: patch. VL 1-29 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0789A",
+      "to": "0790D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n431",
+      "source": "archive n431, corners cut / 790; Google Lyon LN69JIR37F8C PA789",
+      "found": "No word differs. VL 1-36 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0791A",
+      "to": "0792D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n432",
+      "source": "archive n432, corners 791 / 792; Google Lyon LN69JIR37F8C PA791",
+      "found": "No word differs; 0792A hobet on both copies, our Latin habet. VL 1-32 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0793A",
+      "to": "0794D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n433",
+      "source": "archive n433, corners cut / 794; Google Lyon LN69JIR37F8C PA793",
+      "found": "0793A in-/intelligibilem, one word broken at the line end, our Latin two words: patch. 0793C aut ex plu-/ribus aut minoribus, once; our Latin has aut ex pluribus twice: patch. VL 1-32 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0795A",
+      "to": "0796D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n434",
+      "source": "archive n434, corners 795 / 796, worn; Google Lyon LN69JIR37F8C PA795",
+      "found": "No word differs. VL 1-28 recovered (key 3 has dropped out at the foot, stands in the text). NOTAE: checked zero."
+    },
+    {
+      "from": "0797A",
+      "to": "0798D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n435",
+      "source": "archive n435, corners cut / 798; Google Lyon LN69JIR37F8C PA797",
+      "found": "No word differs; 0798B fine nuptiis on both copies (patched already). VL 1-28 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0799A",
+      "to": "0799A",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n436",
+      "source": "archive n436, corners 799 / 800; Google Lyon LN69JIR37F8C PA799",
+      "found": "The two lines above MAG. only: hanc generationem, its h broken. No key stands in them. VL 1-18 and NOTA a left to S24."
+    }
+  ]
+}

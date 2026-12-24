@@ -115,6 +115,30 @@
    "find": "visio corum",
    "replace": "visio eorum",
    "why": "archive eorum; Lyon first letter broken (S22); changes the anchor of n425 key 16"
+  },
+  {
+   "col": "0810C",
+   "find": "aut nullo temporis inter\nvallo ante peccatum",
+   "replace": "aut nullo temporis\nintervallo ante peccatum",
+   "why": "one word, hyphen lost at the line end (S24)"
+  },
+  {
+   "col": "0788D",
+   "find": "similitudinem notram</hi>",
+   "replace": "similitudinem nostram</hi>",
+   "why": "archive whole; Lyon s lost at the line break (S23); changes the anchor of n430 key 28"
+  },
+  {
+   "col": "0793A",
+   "find": "ineffabilem et in intelligibilem",
+   "replace": "ineffabilem et inintelligibilem",
+   "why": "one word, broken at the line end (S23)"
+  },
+  {
+   "col": "0793C",
+   "find": "aut ex pluribus\naut ex pluribus\naut minoribus",
+   "replace": "aut ex pluribus\naut minoribus",
+   "why": "doubled in our file, printed once on the plate (S23)"
   }
  ]
 }
