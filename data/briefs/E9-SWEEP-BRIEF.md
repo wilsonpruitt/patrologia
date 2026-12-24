@@ -21,3 +21,10 @@ our file, or if Lyon = our file but the reading does not construe and the later 
 Columns 0523D–0620A, `src/latin/90012/`, 36 chunks. Slice = `cut: "div"` record 90012 in `data/pl-pieces.json`. Leaves 601/602 and 613/614 are missing from the archive scan: Lyon only.
 Known, not a finding: DISC. named twice running at 0552C and 0554C (so on the plate). Outputs `LETTER-SWEEP-II.md` + `.tsv`, `reports/SWEEP-PATCHES-II.json`.
 Also write `SETTLE-S06.tsv` … `SETTLE-S11.tsv` (the `?`, `B` and `D` rows by stint, columns in `STINTS-II.tsv`), same columns as `SETTLE-S01.tsv`. Look at every flagged spot yourself or through a reader: "not pictured" is not a verdict.
+
+## ⭐ METHOD FROM BOOK III ON (coordinator, 2026-12-24). Replaces the plate tier and the recall pass above
+Tools: `translate/eriugena-e9-periphyseon/sweep/` (dl → sweep2 → sweepL → `cons.py` → `rule.py`; local OCR, no tokens; change the column range, `CHDIR`, `IDS`). The COORDINATOR runs this part.
+`rule.py` sends a word to a reader only if two or more copies' OCR agree on the SAME other reading, that reading is a real Latin word, and it has at least as many passes as ours; plus words no pass confirms, and words the copies print that we lack.
+**Tested on Book II as it stood before any patch: 239 flags instead of 1,578; every sense-changing patch caught, and also 0528B *in*, 0595C *eum*, 0595D *in*, which the readers had missed.** Not caught: accents, 0554A *eadem que*, a point after a section number, a reading on Lyon alone. The stints see those.
+- **One Sonnet reader, one pass:** only the rows `letters`, `space`, `case`, `punct`, `insert` (Book II: 112), one line-strip each from Lyon, archive and Michigan side by side. Lyon first; verdicts P / B / D / ? / state as above. No round 1, no recall pass, no sub-agents.
+- `unconfirmed` rows with no rival reading (Book II: 127, mostly words cut at a column edge) go straight to the stints' `SETTLE-SNN.tsv`: they open every page anyway.

@@ -105,3 +105,6 @@ Turn counts equal the setup's (Book I 183 / 185, with M. 0494A, 0512B and D. 049
 
 ## ✅ BOOK II LIVE 2026-12-24 (Wilson: "Yes" to About, ours, both pages, deploy, push) — dpl_DSCY7x7Mn8d8bpa9k2NwMBBGQ9JW; live = local for I, II and the cruces page. Book I's About now links to Book II.
 - ⬜ NEXT: redesign the letter sweep, price Book III (90013) in full, then ask "which model, and go".
+- **SWEEP REDESIGNED 2026-12-24** (Wilson "yes"): `sweep/`, method in the sweep brief's last section. Tested on Book II: 239 flags for 1,578, nothing sense-changing lost, three more found. Sonnet per Book ≈ 0.3–0.5M (estimate, from 2.4K tokens an item) instead of 2.35M.
+**PRICES (estimates: Opus 107K per 1,000 words, Book II measured; + Sonnet check):** III 45.7K words = **4.9 + 0.4 = 5.3M** · IV 43.9K = 4.7 + 0.4 = 5.1M · V 60.3K = 6.5 + 0.5 = 7.0M. ⬜ Wilson's go for III (model: Opus, Sonnet for the check).
+- **After Book III (Wilson 2026-12-24):** the missing Maximus passages, then rebuild Maximus Vol. I (see `translate/MAXIMUS-CANON.md` §§ 9, 10a). Comes BEFORE Book IV.
