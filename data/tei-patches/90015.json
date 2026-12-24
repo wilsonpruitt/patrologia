@@ -103,6 +103,12 @@
    "find": "ἀτμίδὰς",
    "replace": "ἀτμίδας",
    "why": "one accent on archive and Lyon (S33)"
+  },
+  {
+   "col": "0934A",
+   "find": "et specialium in generalia transmutatio",
+   "replace": "et specialium in generalia transmutatio,",
+   "why": "worn comma on the archive copy and Lyon (S32)"
   }
  ]
 }
