@@ -73,6 +73,12 @@
    "find": "omnes\nacqualiter participes",
    "replace": "omnes\naequaliter participes",
    "why": "Lyon, archive and Michigan agree (e-bar not inked)"
+  },
+  {
+   "col": "0899D",
+   "find": "mortuorum imbuimur. \n modum;",
+   "replace": "mortuorum imbuimur \n modum;",
+   "why": "false stop: only note key 7 stands there on the archive, Lyon and Michigan copies (S30); the anchor of n486 key 7 needs it"
   }
  ]
 }
