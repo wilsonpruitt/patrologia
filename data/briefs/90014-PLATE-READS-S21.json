@@ -1,0 +1,64 @@
+{
+  "_note": "Stint-scoped plate reads for 90014 chunks 0006-0009 (stint S21). Merge into data/plate-reads.json. Notes: data/briefs/90014-PLATE-NOTES-S21.tsv (103 rows, all vl). Nothing injected.",
+  "series": "pl",
+  "volume": 122,
+  "scan": "archive.org patrologiaecurs113unkngoog, page/n<LEAF>.jpg",
+  "page_map": "PAGE-MAP.tsv; leaf = (odd column + 73)/2 throughout.",
+  "second_witness": "Google Books Lyon LN69JIR37F8C, every page, read by eye. Michigan AXTYAAAAMAAJ for the feet of PA763, PA765, PA767, Princeton YkVOAAAAYAAJ for the foot of PA765. Word level only.",
+  "reads": [
+    {
+      "from": "0759A",
+      "to": "0760D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n416",
+      "source": "archive n416, corners 759 / 760; Google Lyon LN69JIR37F8C PA759",
+      "found": "Read from MAG. Miror on. No word differs from our Latin. VL 4-26 recovered; 1-3 left to S20. NOTAE: checked zero."
+    },
+    {
+      "from": "0761A",
+      "to": "0762D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n417",
+      "source": "archive n417, corners 761 / 762; Google Lyon LN69JIR37F8C PA761",
+      "found": "No word differs from our Latin; amimalium (0761C) is so on both copies. VL 1-19 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0763A",
+      "to": "0764D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n418",
+      "source": "archive n418, corners 763 / 764; Google Lyon LN69JIR37F8C PA763",
+      "found": "No word differs from our Latin. VL 1-19 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0765A",
+      "to": "0766D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n419",
+      "source": "archive n419, corners 765 / 766; Google Lyon LN69JIR37F8C PA765",
+      "found": "No word differs. The stop after pronuntiarim (0766B) is on the archive scan, missing on Lyon and in our file. VL 1-15 recovered; of 15 only the siglum A is printed, on four copies. NOTAE: checked zero."
+    },
+    {
+      "from": "0767A",
+      "to": "0768D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n420",
+      "source": "archive n420, corners 767 / 768; Google Lyon LN69JIR37F8C PA767",
+      "found": "The archive scan is spoiled at the right edge of col. 768: read there on Lyon. aliud esse (0768A) set close, two words. VL 1-16 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0769A",
+      "to": "0770B",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n421",
+      "source": "archive n421, corners (cut off) / 770; Google Lyon LN69JIR37F8C PA769",
+      "found": "The archive cuts the left edge of col. 769: read there on Lyon. No word differs from our Latin. VL 1-11 recovered; 12-17 left to S22. NOTAE: checked zero."
+    }
+  ]
+}

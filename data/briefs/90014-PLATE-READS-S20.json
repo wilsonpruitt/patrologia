@@ -1,0 +1,100 @@
+{
+  "_note": "Stint-scoped plate reads for 90014 chunks 0000-0005 (stint S20). Merge into data/plate-reads.json. Notes: data/briefs/90014-PLATE-NOTES-S20.tsv (182 rows: 180 vl, 1 vl-prose, 1 fn). Nothing injected.",
+  "series": "pl",
+  "volume": 122,
+  "scan": "archive.org patrologiaecurs113unkngoog, page/n<LEAF>.jpg",
+  "page_map": "PAGE-MAP.tsv; leaf = (odd column + 73)/2 throughout.",
+  "second_witness": "Google Books Lyon LN69JIR37F8C, read by eye, whole pages. Word level only.",
+  "reads": [
+    {
+      "from": "0741C",
+      "to": "0742D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n407",
+      "source": "archive n407, corners (cut off) / 742; Google Lyon LN69JIR37F8C PA741",
+      "found": "From \"INCIPIT LIBER QUARTUS\" on. No word differs. VL 8-20 and NOTA b recovered; VL 1-7 and NOTA a (above) are Book III's, done by S19."
+    },
+    {
+      "from": "0743A",
+      "to": "0744D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n408",
+      "source": "archive n408, corners 743 / 744; Google Lyon LN69JIR37F8C PA743",
+      "found": "No word differs. VL 1-23. NOTAE: checked zero."
+    },
+    {
+      "from": "0745A",
+      "to": "0746D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n409",
+      "source": "archive n409, corners (cut off) / 746; Google Lyon LN69JIR37F8C PA745",
+      "found": "No word differs; left edge read on Lyon. VL 1-22. NOTAE: checked zero."
+    },
+    {
+      "from": "0747A",
+      "to": "0748D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n410",
+      "source": "archive n410, corners 747 / 748 (struck over); Google Lyon LN69JIR37F8C PA747",
+      "found": "No word differs; right edge of 748 read on Lyon. VL 1-17. 0748C in honore, CF in homine: [cj:]. NOTAE: checked zero."
+    },
+    {
+      "from": "0749A",
+      "to": "0750D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n411",
+      "source": "archive n411, corners (cut off) / 750; Google Lyon LN69JIR37F8C PA749",
+      "found": "No word differs; comtemplatio (0750B) on both copies. VL 1-15. NOTAE: checked zero."
+    },
+    {
+      "from": "0751A",
+      "to": "0752D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n412",
+      "source": "archive n412, corners 751 / 752 (struck over); Google Lyon LN69JIR37F8C PA751",
+      "found": "No word differs; moretur, qni (plate faults) on both copies. VL 1-24. NOTAE: checked zero."
+    },
+    {
+      "from": "0753A",
+      "to": "0754D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n413",
+      "source": "archive n413, corners (cut off) / 754; Google Lyon LN69JIR37F8C PA753",
+      "found": "No word differs. VL 1-18. NOTAE: checked zero."
+    },
+    {
+      "from": "0755A",
+      "to": "0756D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n414",
+      "source": "archive n414, corners 755 / 756; Google Lyon LN69JIR37F8C PA755",
+      "found": "No word differs; right edge of 756 read on Lyon. VL 1-20. NOTAE: checked zero."
+    },
+    {
+      "from": "0757A",
+      "to": "0758D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n415",
+      "source": "archive n415, corners (cut off) / 758; Google Lyon LN69JIR37F8C PA757",
+      "found": "No word differs. VL 1-26. NOTAE: checked zero."
+    },
+    {
+      "from": "0759A",
+      "to": "0759A",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n416",
+      "source": "archive n416, corners 759 / 760; Google Lyon LN69JIR37F8C PA759",
+      "found": "To \"per totum hominem subsistere\". No word differs. VL 1-3 recovered; 4-26 left to S21. NOTAE: checked zero."
+    }
+  ]
+}

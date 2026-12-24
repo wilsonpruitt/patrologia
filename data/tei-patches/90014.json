@@ -91,6 +91,30 @@
    "find": "Aegyptiaca\ncaptivate servituteque",
    "replace": "Aegyptiaca\ncaptivitate servituteque",
    "why": "Lyon = TEI, no word; later state captivitate"
+  },
+  {
+   "col": "0768A",
+   "find": "aliudesse",
+   "replace": "aliud esse",
+   "why": "two words, set close (S21)"
+  },
+  {
+   "col": "0766B",
+   "find": "non temere pronuntiarim Et si",
+   "replace": "non temere pronuntiarim. Et si",
+   "why": "stop on the archive scan; Lyon blank there (S21)"
+  },
+  {
+   "col": "0770D",
+   "find": "illa preducta est",
+   "replace": "illa producta est",
+   "why": "archive producta; Lyon vowel broken (S22)"
+  },
+  {
+   "col": "0778D",
+   "find": "visio corum",
+   "replace": "visio eorum",
+   "why": "archive eorum; Lyon first letter broken (S22); changes the anchor of n425 key 16"
   }
  ]
 }

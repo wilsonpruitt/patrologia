@@ -1,0 +1,91 @@
+{
+  "_note": "Stint-scoped plate reads for 90014 chunks 0010-0015 (stint S22). Merge into data/plate-reads.json. Notes: data/briefs/90014-PLATE-NOTES-S22.tsv (140 rows: 139 vl, 1 fn). Nothing injected.",
+  "series": "pl",
+  "volume": 122,
+  "scan": "archive.org patrologiaecurs113unkngoog, page/n<LEAF>.jpg",
+  "page_map": "PAGE-MAP.tsv; leaf = (odd column + 73)/2 throughout.",
+  "second_witness": "Google Books Lyon LN69JIR37F8C, every page, read by eye. Michigan AXTYAAAAMAAJ for PA785 and the foot of PA777, Princeton YkVOAAAAYAAJ for the foot of PA777. Word level only.",
+  "reads": [
+    {
+      "from": "0770B",
+      "to": "0770D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n421",
+      "source": "archive n421, corners cut / 770; Google Lyon LN69JIR37F8C PA769",
+      "found": "Read from MAG. Non temere on. Archive producta (0770D), our Latin preducta: patch. VL 12-17 recovered; 1-11 left to S21. NOTAE: checked zero."
+    },
+    {
+      "from": "0771A",
+      "to": "0772D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n422",
+      "source": "archive n422, corners 771 / 772; Google Lyon LN69JIR37F8C PA771",
+      "found": "No word differs. VL 1-17 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0773A",
+      "to": "0774D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n423",
+      "source": "archive n423, corners 773 / 774; Google Lyon LN69JIR37F8C PA773",
+      "found": "No word differs. VL 1-14 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0775A",
+      "to": "0776D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n424",
+      "source": "archive n424, corners 775 / 776; Google Lyon LN69JIR37F8C PA775",
+      "found": "No word differs. VL 1-13 and a second 11 (printed with a prime) recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0777A",
+      "to": "0778D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n425",
+      "source": "archive n425, corners 777 / 778; Google Lyon LN69JIR37F8C PA777",
+      "found": "eorum (0778D), our Latin corum: patch. VL 1-17 and NOTA a recovered. Column number in NOTA a worn on archive, Lyon, Michigan and Princeton; 309 by the shape of the 3 and by the note it cites."
+    },
+    {
+      "from": "0779A",
+      "to": "0780D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n426",
+      "source": "archive n426, corners 779 / 780; Google Lyon LN69JIR37F8C PA779",
+      "found": "No word differs. VL 1-17 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0781A",
+      "to": "0782D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n427",
+      "source": "archive n427, corners 781 / 782; Google Lyon LN69JIR37F8C PA781",
+      "found": "No word differs. VL 1-22 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0783A",
+      "to": "0784D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n428",
+      "source": "archive n428, corners 783 / 784; Google Lyon LN69JIR37F8C PA783",
+      "found": "No word differs. VL 1-26 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0785A",
+      "to": "0786C",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n429",
+      "source": "archive n429, corners cut / 786; Google Lyon LN69JIR37F8C PA785",
+      "found": "No word differs; a stop has dropped out after constituitur (0785A) on archive, Lyon and Michigan. VL 1-6 recovered; 7-10 (from \"11. Sed quoniam homo\" on) left to S23. NOTAE: checked zero."
+    }
+  ]
+}
