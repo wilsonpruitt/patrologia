@@ -1,0 +1,91 @@
+{
+  "_note": "Stint-scoped plate reads for 90013 chunks 0038-0043 (stint S19). Merge into data/plate-reads.json. Notes: data/briefs/90013-PLATE-NOTES-S19.tsv (106 rows: 101 vl, 2 vl-prose, 3 fn). Nothing injected.",
+  "series": "pl",
+  "volume": 122,
+  "scan": "archive.org patrologiaecurs113unkngoog, page/n<LEAF>.jpg",
+  "page_map": "PAGE-MAP.tsv; leaf = (odd column + 73)/2 throughout.",
+  "second_witness": "Google Books Lyon LN69JIR37F8C, read by eye, whole pages; Michigan AXTYAAAAMAAJ at the doubtful spots. Word level only.",
+  "reads": [
+    {
+      "from": "0726A",
+      "to": "0726D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n399",
+      "source": "archive n399, corners (cut off) / 726; Google Lyon LN69JIR37F8C PA725",
+      "found": "From \"35. MAG. Fiant\" on. No word differs. VL 9-11 recovered; 1-8 (above) left to S18. NOTAE: checked zero."
+    },
+    {
+      "from": "0727A",
+      "to": "0728D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n400",
+      "source": "archive n400, corners 727 / 728; Google Lyon LN69JIR37F8C PA727",
+      "found": "No word differs. VL 1-12 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0729A",
+      "to": "0730D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n401",
+      "source": "archive n401, corners (cut off) / 730; Google Lyon LN69JIR37F8C PA729",
+      "found": "No word differs (0729C ei simul on every copy, see the cruces). VL 1-11 and NOTA a recovered; key 7 stands on the archive scan, a gap on Lyon."
+    },
+    {
+      "from": "0731A",
+      "to": "0732D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n402",
+      "source": "archive n402, corners 731 / 732; Google Lyon LN69JIR37F8C PA731",
+      "found": "No word differs; occurrun with its t lost, 0732A, broken type on both. VL 1-6 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0733A",
+      "to": "0734D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n403",
+      "source": "archive n403, corners (cut off) / 734; Google Lyon LN69JIR37F8C PA733",
+      "found": "No word differs; ratio / nalis without its hyphen, 0733A. VL 1-9 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0735A",
+      "to": "0736D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n404",
+      "source": "archive n404, corners 735 / 736; Google Lyon LN69JIR37F8C PA735",
+      "found": "0736C: archive and Michigan pulchre, Lyon and our Latin pulchrae (patch filed). VL 1-18 and NOTA a recovered."
+    },
+    {
+      "from": "0737A",
+      "to": "0738D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n405",
+      "source": "archive n405, corners (cut off) / 738; Google Lyon LN69JIR37F8C PA737",
+      "found": "No word differs. VL 1-18 and the second 14 (printed 14 with a prime) recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0739A",
+      "to": "0740D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n406",
+      "source": "archive n406, corners 739 / 740; Google Lyon LN69JIR37F8C PA739",
+      "found": "No word differs. VL 1-18 recovered; note 15 is fuller on the archive and Michigan copies (Vid. Praef. p. XXVIII.) than on Lyon. NOTAE: checked zero."
+    },
+    {
+      "from": "0741A",
+      "to": "0742B",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n407",
+      "source": "archive n407, corners (cut off) / 742; Google Lyon LN69JIR37F8C PA741",
+      "found": "To \"Explicit liber tertius\". 0742B: archive and Michigan κητέα before enim in penultima, Lyon a blurred first eta, our Latin κῆτέα (patch filed). VL 1-7 and NOTA a recovered; VL 8-20 and NOTA b belong to Book IV."
+    }
+  ]
+}

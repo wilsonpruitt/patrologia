@@ -1,0 +1,91 @@
+{
+  "_note": "Stint-scoped plate reads for 90013 chunks 0033-0037 (stint S18). Merge into data/plate-reads.json. Notes: data/briefs/90013-PLATE-NOTES-S18.tsv (152 rows, 1 fn). Nothing injected.",
+  "series": "pl",
+  "volume": 122,
+  "scan": "archive.org patrologiaecurs113unkngoog, page/n<LEAF>.jpg",
+  "page_map": "PAGE-MAP.tsv; leaf = (odd column + 73)/2 throughout.",
+  "second_witness": "Google Books Lyon LN69JIR37F8C, read by eye. Word level only.",
+  "reads": [
+    {
+      "from": "0710C",
+      "to": "0710D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n391",
+      "source": "archive n391, corners (cut off) / 710; Google Lyon LN69JIR37F8C PA709",
+      "found": "No word differs from our Latin. VL 24-29 recovered; 1-23 left to S17. NOTAE: checked zero."
+    },
+    {
+      "from": "0711A",
+      "to": "0712D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n392",
+      "source": "archive n392, corners 711 / 712; Google Lyon LN69JIR37F8C PA711",
+      "found": "No word differs from our Latin. VL 1-21 and NOTA a recovered."
+    },
+    {
+      "from": "0713A",
+      "to": "0714D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n393",
+      "source": "archive n393, corners (cut off) / 714; Google Lyon LN69JIR37F8C PA713",
+      "found": "The archive cuts the left edge of col. 713: read there on Lyon. εἶδος 0714C (our file εἰδος). VL 1-20 and 6* recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0715A",
+      "to": "0716D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n394",
+      "source": "archive n394, corners 715 / 716; Google Lyon LN69JIR37F8C PA715; Google Michigan AXTYAAAAMAAJ PA715, 0715D",
+      "found": "0715D our file terminum; archive and Michigan terminos, Lyon has lost the syllable. VL 1-16 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0717A",
+      "to": "0718D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n395",
+      "source": "archive n395, corners (cut off) / 718; Google Lyon LN69JIR37F8C PA717",
+      "found": "No word differs from our Latin. The archive cuts the left edge of col. 717: read there on Lyon. All figures as in our Latin (0718D decem et novem, tonum minorem on both copies). VL 1-17 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0719A",
+      "to": "0720D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n396",
+      "source": "archive n396, corners 719 / 720; Google Lyon LN69JIR37F8C PA719",
+      "found": "No word differs from our Latin. All figures as in our Latin (cubitos C, ulnas CCCC; in in DCCLVI over a line turn). VL 1-22 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0721A",
+      "to": "0722D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n397",
+      "source": "archive n397, corners 721 / 722; Google Lyon LN69JIR37F8C PA721",
+      "found": "No word differs from our Latin. All figures as in our Latin. VL 1-22 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0723A",
+      "to": "0724D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n398",
+      "source": "archive n398, corners 723 / 724; Google Lyon LN69JIR37F8C PA723",
+      "found": "No word differs from our Latin. DCCXXXIV and CCLXVI so on both copies. VL 1-18 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0725A",
+      "to": "0726A",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n399",
+      "source": "archive n399, corners (cut off) / 726; Google Lyon LN69JIR37F8C PA725",
+      "found": "No word differs from our Latin. The archive cuts the left edge of col. 725: read there on Lyon. quinquies quinque quinquies 0725B confirmed. VL 1-8 recovered; 9-11 (below Tempus invitat) left to S19. NOTAE: checked zero."
+    }
+  ]
+}
