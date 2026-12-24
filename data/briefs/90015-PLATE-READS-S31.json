@@ -1,0 +1,100 @@
+{
+  "_note": "Stint-scoped plate reads for 90015 chunks 0015-0019 (stint S31). Merge into data/plate-reads.json. Notes: data/briefs/90015-PLATE-NOTES-S31.tsv (210 rows: 203 vl, 6 vl-prose, 1 fn). Nothing injected.",
+  "series": "pl",
+  "volume": 122,
+  "scan": "archive.org patrologiaecurs113unkngoog, page/n<LEAF>.jpg",
+  "page_map": "PAGE-MAP.tsv; leaf = (odd column + 73)/2 throughout.",
+  "second_witness": "Google Books Lyon LN69JIR37F8C, every page, read by eye. Michigan AXTYAAAAMAAJ by OCR for every page, by eye for the feet of PA917 and PA919. Word level only.",
+  "reads": [
+    {
+      "from": "0903A",
+      "to": "0904D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n488",
+      "source": "archive n488, corners 903 / 904; Google Lyon LN69JIR37F8C PA903",
+      "found": "No word differs. VL 1-21 and 16* recovered (S30 left all of them). Text from 0903A Imo magnam on is this stint's; differentiam. is S30's. NOTAE: checked zero."
+    },
+    {
+      "from": "0905A",
+      "to": "0906D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n489",
+      "source": "archive n489, corners cut / 906; Google Lyon LN69JIR37F8C PA905",
+      "found": "No word differs. Left edge of col. 905 clipped on the archive, read on Lyon. 0905D non ad se: se clear on both. VL 1-25. NOTAE: checked zero."
+    },
+    {
+      "from": "0907A",
+      "to": "0908D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n490",
+      "source": "archive n490, corners 907 / 908; Google Lyon LN69JIR37F8C PA907",
+      "found": "No word differs. 0908C praelatus Pater read on archive, Lyon and Michigan. VL 1-24. NOTAE: checked zero."
+    },
+    {
+      "from": "0909A",
+      "to": "0910D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n491",
+      "source": "archive n491, corners cut / 910; Google Lyon LN69JIR37F8C PA909",
+      "found": "No word differs. Left edge of col. 909 clipped on the archive, read on Lyon. VL 1-21. NOTAE: checked zero."
+    },
+    {
+      "from": "0911A",
+      "to": "0912D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n492",
+      "source": "archive n492, corners 911 / 912; Google Lyon LN69JIR37F8C PA911",
+      "found": "No word differs. 0911D DISC. twice running: no speaker mark between 0910C and 0911D. VL 1-15. NOTAE: checked zero."
+    },
+    {
+      "from": "0913A",
+      "to": "0914D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n493",
+      "source": "archive n493, corners 913 / 914; Google Lyon LN69JIR37F8C PA913",
+      "found": "No word differs. VL 1-25. NOTAE: checked zero."
+    },
+    {
+      "from": "0915A",
+      "to": "0916D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n494",
+      "source": "archive n494, corners 915 / 916; Google Lyon LN69JIR37F8C PA915",
+      "found": "No word differs. 0915C corruptilibus and 0916D dictum without a stop, on every copy as in our file. VL 1-26. NOTAE: checked zero."
+    },
+    {
+      "from": "0917A",
+      "to": "0918C",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n495",
+      "source": "archive n495, corners cut / 918; Google Lyon LN69JIR37F8C PA917",
+      "found": "No word differs. Left edge of col. 917 clipped on the archive, read on Lyon. VL 1-29; NOTAE: a. C and F carry another Latin of Gregory (keys 5-23)."
+    },
+    {
+      "from": "0919A",
+      "to": "0920D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n496",
+      "source": "archive n496, corners 919 / 920; Google Lyon LN69JIR37F8C PA919",
+      "found": "No word differs. VL 1-20. NOTAE: checked zero."
+    },
+    {
+      "from": "0921A",
+      "to": "0921B",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n497",
+      "source": "archive n497, corners cut / 922; Google Lyon LN69JIR37F8C PA921",
+      "found": "No word differs. Read to docuimus, the end of § 26 (the leaf is shared with S32). VL 1-2; keys 3-19 left to S32. NOTAE: checked zero."
+    }
+  ]
+}
