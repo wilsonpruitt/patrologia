@@ -194,3 +194,4 @@ Turn counts equal the setup's (Book I 183 / 185, with M. 0494A, 0512B and D. 049
 - NEXT: Book V (90015, 60.3K words, ≈7M), own go.
 
 ## BOOK V (90015) OPENED 2026-12-24: GO (Wilson "Yes", ≈7M: Opus ≈6.9M + Sonnet ≈0.1M). 49 chunks, 60,277 words, 115 MAG. / 114 DISC. turns (0911D DISC. twice; 0870B *DISC* run in, given its paragraph), stints S28–S38 (`STINTS-V.tsv`), rounds 11–14. Ends at a LOCAL build.
+- Free scan sweep DONE: 4 copies, no page missing, 199 disputed words (23 batches), 215 SETTLE rows for S28–S38. Sonnet reader RUNNING.
