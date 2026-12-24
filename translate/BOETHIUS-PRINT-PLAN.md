@@ -69,3 +69,6 @@ Proofs only: KDP is its own OK per volume.
   coordinator as legible. Second pass running: letter-only captions out, scan specks out of the print SVGs, geometries' note in ("thought to be medieval compilations, and probably neither is his").
 - 2026-12-23: **Vol. II PROOF DONE** (≈0.31M in all): 416 pp, spine 1.04 in. 118 label-only captions out, 52 specks out of 39 figures (coordinator overlaid all 39: every removed mark in blank space). Coordinator accepted f137.
   Vols III–VI build started (Sonnet, `BUILD-BRIEF-VOLS3-6.md`, ≈0.8M). Posterior Analytics goes in an appendix of VI (not his: ruling 2). ⬜ Wilson: read II; tracings kept or redrawn?
+- 2026-12-23: **Vols III–VI PROOFS, first build** (≈0.20M for the four): III 359 pp, IV 426, V 429, VI 345; with I 193 and II 416 = **2,168 pp in all**. Coordinator viewed all 16 figure pages, 13 body pages per volume, the six covers. Fails accepted: 7789 f01 ≈4.9 pt (caption gives every label).
+  `[cj:]` endnotes reworded in all six ("Migne prints *a*, translated here; the sense calls for *b*"): the first wording ("the translation reads") was the coordinator's error. Small fixes running: IV title, VI contents, three headings in III, 7781 f03 out.
+  ⬜ Wilson: *On Division* and *On Definition* are each ONE paragraph of 25–35 pages, as Migne prints them: break them for readers?
