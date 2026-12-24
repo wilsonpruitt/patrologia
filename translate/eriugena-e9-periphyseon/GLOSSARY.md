@@ -452,3 +452,47 @@ Roman numerals of the print are Arabic figures; numbers in words stay in words.
 | ***participare*** (verb) | **partake of** ("participation" for the noun) |
 | *sinere, diffundere, perhibere, duplex, operatio, stabilire* | as §§ R2, R4, R6, now in the whole Book |
 | *Hactenus* · *S.* before a name · *Plinius Secundus* · *sermo de Imagine* | Thus far ("hitherto" within a sentence) · saint · Pliny Secundus · Discourse on the Image |
+
+## R8. BOOK IV, FIRST PART (round-8 harmoniser, 2026-12-24; chunks 0000–0015). S23–S27, R9 and R10 follow this
+New or changed rows only. §§ R2–R7 stand otherwise. These override the TERMS tables in `cruces-S20`–`S22.md`. Reasons and counts: `HARMONISE-R8.md`.
+
+### Man, image, animal
+| Latin | English |
+|---|---|
+| *homo* · *vir* (of a person) · *vir* (beside *femina, mulier*) | man · man · male |
+| *animal* · *animalis* (adj.) · *animalis homo* · *animalitas* | an animal · animal · the animal man · animality |
+| *imago, similitudo, ad imaginem* · *principale exemplum* · *principale exemplar* · *prototypus* | as § R3 · principal example · principal exemplar · prototype |
+| ***universa creatura, tota creatura*** · *omnis creatura* · *universalis* | **the whole creature** · every creature · universal |
+| Gen 1:26 *praesit … universaeque creaturae, omnique reptili, quod movetur in terra* | let him preside over … and the whole creature, and every creeping thing, which is moved upon the earth |
+| ***praeesse*** · *dominari, dominatus* · *administrare* | **preside over** · have dominion, dominion · administer |
+| *jumentum* · in Ps 48:13 · *insipiens* | beast of burden · beast · unwise |
+
+### Conception and cognition
+| Latin | English |
+|---|---|
+| *notio* · *notitia* · *cognitio* · *scientia* | conception · notion · cognition · knowledge |
+| *intellectus* (of something) · (the faculty; *intellectus tuus efficior*) | understanding · intellect |
+| *quid esse, quid* (as a name) · *quid sit* | **to be a what, a what** · what it is |
+| *peritus, peritia* · ***solers, solertia*** · *imperitus* | skilled, skill · **skilful, skilfulness** · unskilled |
+| *disciplina* · *disciplinalis* · *disciplinabilis* | discipline · disciplinal · disciplinable |
+| *causalis, causaliter* · *causativus* · *effectivus* · *effectualiter* | causal, causally · caused · effective · effectually |
+| *signum* beside *punctum* | mark, point (*signum* alone, of geometry: point) |
+| *nescire* under a second negative (0776B) | "would not fail to know" |
+
+### Fall, desert, accident
+| Latin | English |
+|---|---|
+| *casus, lapsus, **labi*** (of man) | fall |
+| ***meritum, merito*** with a genitive · *merito* alone | **desert, by the desert of** · deservedly |
+| ***accidere*** (a substance) · (events) · *contingere* with a dative | be accidental to · **happen to** · **befall** |
+| *proloquium* · *propositio* · *contradictio* · *controversia* | enunciation · proposition · contradiction · controversy |
+| *abnuere* · *negare* | **reject** · deny |
+
+### Formulas
+| Latin | English |
+|---|---|
+| *alio modo, omni modo, eodem modo, duobus modis* · *modus* (the noun) | in another, every, the same **way**, in two **ways** · mode |
+| *non temere dixerim* | I would say, not rashly |
+| *Provide* · *S. Scriptura* · *spontaneus* · *stultus* | Providently · sacred Scripture · spontaneous · foolish |
+
+**Commas:** none before a defining relative, whatever the Latin prints ("all things which were made in it").
