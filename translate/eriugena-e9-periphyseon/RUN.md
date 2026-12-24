@@ -102,3 +102,6 @@ Turn counts equal the setup's (Book I 183 / 185, with M. 0494A, 0512B and D. 049
 **MEASURED COST, Book II (34.1K words): 6.0M** = Opus 3.66 (stints 2.39 · harmonise 0.69 · blind reads 0.59) + Sonnet sweep 2.35 (0.32 + readers 2.03). Opus = 107K per 1,000 words.
 - ⬜ Wilson: DRAFT About → strip → `englishState: "ours"` on 90012 in `data/pl-pieces.json` + `--pieces-only` → also Book I's About, last sentence "Books II to V are to follow" → "Books III to V …" with a link → rebuild both → ONE deploy → push.
 - ⬜ Book III (90013): own go, after the sweep is redesigned (see ⚑ above).
+
+## ✅ BOOK II LIVE 2026-12-24 (Wilson: "Yes" to About, ours, both pages, deploy, push) — dpl_DSCY7x7Mn8d8bpa9k2NwMBBGQ9JW; live = local for I, II and the cruces page. Book I's About now links to Book II.
+- ⬜ NEXT: redesign the letter sweep, price Book III (90013) in full, then ask "which model, and go".
