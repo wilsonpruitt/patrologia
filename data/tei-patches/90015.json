@@ -109,6 +109,24 @@
    "find": "et specialium in generalia transmutatio",
    "replace": "et specialium in generalia transmutatio,",
    "why": "worn comma on the archive copy and Lyon (S32)"
+  },
+  {
+   "col": "0992B",
+   "find": "Verbum caro factum nos,\namiserat",
+   "replace": "Verbum caro factum non\namiserat",
+   "why": "LOST NEGATIVE: non is clear on archive and Michigan, broken on Lyon; Hilary in Migne (6871, 0085B) Non amiserat quod erat (S36)"
+  },
+  {
+   "col": "0979D",
+   "find": "surgere, aliud redire. Nam ex mortuis",
+   "replace": "aliud redire. Nam ex mortuis",
+   "why": "word broken over the column mark was given twice (S36)"
+  },
+  {
+   "col": "0992A",
+   "find": "Ego, autem nulli derogans",
+   "replace": "Ego autem nulli derogans",
+   "why": "a risen space, not a comma (S36)"
   }
  ]
 }
