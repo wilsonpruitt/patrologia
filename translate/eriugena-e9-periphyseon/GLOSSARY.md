@@ -246,3 +246,52 @@ It replaces § R1 and every stint's TERMS table. § H still binds. Tables A–E 
 **Shared quotations.** Dionysius and Maximus: take our 9182, 9183, 9184 where the Latin is the same, but this list decides any word he argues from in the next lines.
 **`[cj:]`:** the English renders the printed words, and the marker follows them at once.
 **Left free on purpose:** *dum* (while, when; "since" where it is causal and "while" would mislead) · *itaque* · *vires* "powers" of human strength.
+
+## R3. BOOK II (round-3 harmoniser, 2026-12-23; chunks 0000–0019). S09–S11 follow this
+§ R2 stands whole. These rows add to it, and override the TERMS tables in `cruces-S06`–`S08.md`. Reasons and counts: `HARMONISE-R3.md`.
+
+### The Trinity
+| Latin | English |
+|---|---|
+| *essentia* · *substantia* (= ὑπόστασις) · *persona* | essence · substance, always · person (*substantiae vel personae* "substance or person") |
+| *processio, procedere* · *generatio, gignere, genitus* · *nasci, nativitas* · *praecessio* | procession, proceed (creatures too) · generation, beget, begotten · be born, nativity · preceding |
+| *ab* · *ex* · *per* · *de se* | from · from · through · of himself. *ab* "by" with *facere, creare, creatio*. If he ARGUES from the preposition: "from" / "out of" there only, and a crux |
+| *principium* | beginning (the Son; Gen 1:1; John 8:25; Ps 109; beside *finis*) · principle (the Father or God as source; the causes, *principia rerum*). One word within one argument |
+| *ingenitum, genitum, procedens lumen* · *Deitas genitrix* · *substantia filiata* | unbegotten, begotten, proceeding light · genitrix Deity (of Mary: mother) · filiated substance |
+| *coessentialis* · *coaeternus* · *superessentialitas* | coessential · coeternal · superessentiality |
+| νοῦς, λόγος, διάνοια = *intellectus, ratio, sensus* · *essentia, virtus, operatio* | intellect, reason, sense (**inner / outer**) · essence, power, operation |
+| *intellectus* (faculty) · (a reading; the gift of the Spirit; *intellectus omnium*) · *intelligentia* | intellect · understanding · intelligence (the faculty or its act), understanding (of something) |
+| *imago* · *similitudo* · *ad imaginem* | image · likeness · to the image |
+| *datum* · *donum, donatio* · *distribuere, dividere, partiri* · *partitio* | thing given · gift · distribute, divide, apportion · partition |
+| *superferri super* · *ferri super* · *fovere, fotus* · *fecundare* | be borne above over · be borne over · foster, fostering · make fecund |
+
+### The causes, the return, man
+| Latin | English |
+|---|---|
+| *primordiales, principales, primitivae causae* · *exemplum* · *exemplar* | primordial, principal, primitive causes · **example** (*primordialia exempla* too) · exemplar |
+| *collectio, colligere* · *recollectio, recolligere* · *adunare* · *unificare* · ***coadunare*** | gathering, gather · regathering, gather again · make one · unify · **co-unify** |
+| *medietas* · *extremitas* · *per media* | **mediacy, mediacies** · extremity · through the middles |
+| ***exordium*** · *primordium* · *initium* · *inchoatio, inchoamentum* | **opening** · starting point · beginning · inception |
+| *orbis terrarum* · *orbis* · *mundus* | orb of the earth · orb · world |
+| *masculus* · ***vir*** (of the sex) · ***femina*** · *mulier* · *homo* | male · **male** · **female** · woman · man |
+| *casus* · *ruina* · *interitus* · *praevaricatio* · *reatus* | fall · downfall · ruin · transgression · guilt |
+| *informitas* · *incompositus* · *inanis* · *vacuus, vacare* | formlessness · uncomposed · empty · void, be void of |
+| *altitudo* (of the abyss) · (of God, of measure) · *excelsitudo* | depth · **height** · loftiness |
+| *simul omnis creatura* · ***semel et simul*** · *unum atque id ipsum* | the whole creature at once · **once for all and at once** · one and the very same |
+| *numerositas* · *simplus* · *indiscretus* · *insolubilis* | **numerosity** · simple · **undistinguished** · insoluble |
+| *tempora secularia* · *tempora aeterna* · *lucifer* · *pietas* (of God) · *substitutio* | times of the ages · eternal times · daystar · loving-kindness · establishment |
+| *vindicta* · *ultio* · *poena* · *condignitas* | vengeance · avenging · punishment · equal worthiness |
+
+### Formulas (Book I's, where the stints had drifted)
+| Latin | English |
+|---|---|
+| ***propter*** · *prae* | **on account of** (never "because of") · for |
+| *solere, consuescere* · *exigere* · *flagitare* (of a person) · *obtinere* · *adhaerere* | **be wont · demand · beg · hold · adhere** |
+| *duo quidam, quaedam* | **some two** (never "certain two") |
+| *a summo usque deorsum* · *gradatim* · *indago, indagatio* · *acies (mentis)* · *fons* | from the highest down to the lowest · step by step · investigation · keen sight · fount |
+| *ac si aperte diceret* · *teste N.* · *ne mireris* · *edisserere, explanare* · *apparitio* | as if he openly said · on the witness of N. · wonder not · explain · appearance |
+| *perspicere* beside an adverb | "acutely **and clearly** see" (never "sees clearly" after another adverb) |
+| *Num … an* | a plain question ("Do … ? Or …?") |
+| *sentire* (of opinion) · *incognite* | judge · in an uncognised way (coordinator; 9183's "unknowingly" owed at its rebuild) |
+
+*animus* and *mens* are both "mind"; in italics at 0574B only, where he lists the names of νοῦς.

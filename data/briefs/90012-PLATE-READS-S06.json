@@ -1,0 +1,100 @@
+{
+  "_note": "Stint-scoped plate reads for 90012 chunks 0000-0006 (stint S06). Merge into data/plate-reads.json. Notes: data/briefs/90012-PLATE-NOTES-S06.tsv (155 rows: 147 vl, 1 vl-prose, 7 fn; 2 unplaced). Nothing injected.",
+  "series": "pl",
+  "volume": 122,
+  "scan": "archive.org patrologiaecurs113unkngoog, page/n<LEAF>.jpg",
+  "page_map": "PAGE-MAP.tsv; (odd col + 77) / 2.",
+  "second_witness": "Google Books Lyon LN69JIR37F8C, every page whole. Word level only. Michigan AXTYAAAAMAAJ compared by OCR on every page, read by eye at PA529 and PA535; Princeton at PA535.",
+  "reads": [
+    {
+      "from": "0523D",
+      "to": "0524D",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "n300",
+      "source": "archive n300, corners 523 / clipped; Google Lyon LN69JIR37F8C PA523, corners 523 / 524 as read by S05",
+      "found": "Book II part only, from INCIPIT LIBER SECUNDUS. No difference from our Latin. VL 11-14 and NOTA b recovered; keys 1-10, 3* and NOTA a are Book I (S05)."
+    },
+    {
+      "from": "0525A",
+      "to": "0526D",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "n301",
+      "source": "archive n301, corners clipped / 526; Lyon PA525, corners 525 / 526",
+      "found": "No difference. Left edge of col. 525 clipped on the archive, whole on Lyon. VL 1-25 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0527A",
+      "to": "0528D",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "n302",
+      "source": "archive n302, corners 527 / clipped; Lyon PA527, corners 527 / 528",
+      "found": "0528B: both copies (and OCR of Michigan) print \"nil aliud in ea intelligas\"; our Latin lacks \"in\" (pending patch). 0528D-0529A: a stray line, \"humanus animus ad Deum perveniet, tum divinam\", stands as the last line of col. 528 inside the word diver-/sasque. \"nop\" for non 0528A, broken type. VL 1-11, NOTA a recovered."
+    },
+    {
+      "from": "0529A",
+      "to": "0530D",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "n303",
+      "source": "archive n303, corners clipped / 530; Lyon PA529, corners 529 / 530",
+      "found": "0530A \"quae originem\": first letter damaged on Lyon (\"-uae\"), \"quae\" on the archive and Michigan. No difference from our Latin. VL 1-14 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0531A",
+      "to": "0532D",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "n304",
+      "source": "archive n304, corners 531 / 532; Lyon PA531, corners 531 / 532",
+      "found": "No difference. VL 1-18 recovered (13 vl-prose; the figure 4 is missing at the foot on both copies, its key stands in the text); NOTA a recovered."
+    },
+    {
+      "from": "0533A",
+      "to": "0534D",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "n305",
+      "source": "archive n305, corners clipped / 534; Lyon PA533, corners 533 / 534",
+      "found": "No difference. VL 1-18, NOTAE a, b recovered."
+    },
+    {
+      "from": "0535A",
+      "to": "0536D",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "n306",
+      "source": "archive n306, corners 535 / clipped; Lyon PA535, corners 535 / 536; Michigan and Princeton also read for the keys",
+      "found": "No difference. VL 1-14 and NOTA a recovered; key 2 and key a are not visible in the text on any of the four copies."
+    },
+    {
+      "from": "0537A",
+      "to": "0538D",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "n307",
+      "source": "archive n307, corners clipped / 538; Lyon PA537, corners 537 / 538",
+      "found": "No difference. 0538A: no point after \"omnia\" on either copy. VL 1-23, NOTA a recovered."
+    },
+    {
+      "from": "0539A",
+      "to": "0540D",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "n308",
+      "source": "archive n308, corners 539 / clipped; Lyon PA539, corners 539 / 540",
+      "found": "No difference. credi-/ur 0539C: t lost at the head of the line on both copies. VL 1-18 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0541A",
+      "to": "0541B",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "n309",
+      "source": "archive n309, corners clipped / 542; Lyon PA541, corners 541 / 542",
+      "found": "To \"recapitulavit\" only. No difference. VL 1-3 recovered; keys 4-22 and NOTA a are left to S07."
+    }
+  ]
+}

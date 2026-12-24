@@ -70,3 +70,15 @@ Turn counts equal the setup's (Book I 183 / 185, with M. 0494A, 0512B and D. 049
 - **Letter sweep II DONE** (Sonnet 0.32M + **readers 2.03M, metered for the first time**; Book I's readers were never counted, so its 3.93M was low). 14 of 16 patches applied (`data/tei-patches/90012.json`), re-chunked. Worst: **a whole line missing at 0607C** (*non aliter intelligeremus, nisi trium substantiarum*), 0572C *motus*, 0606A *effectuum*, *assereres*. Refused: 0610D *posse*.
   ⚑ Books III–V: the plate tier flagged 1,606 words to find 16. Cut it before Book III: readers only where OCR of Lyon AND a later copy both disagree with our file, strips at three to a view. State readers' cost in the price.
 - **Round 3: S06–S08 (Opus) opened.** 0528 *diverhumanus* (so on all copies: words lost before the plate) = S06's crux.
+- **S06 DONE** (0.56M; 155 rows, 153 placed; 4 `[cj:]`, 1 `[var:]`). Coordinator read 0528D, 0530A, 0534B, 0536A–B against the Latin: all four `[cj:]` CONFIRMED (0528D = a stray line inside *diversasque*, not a loss). 0534B *secundum … differentiam*: as printed, crux.
+  Harmonise R3: S06's TERMS (orb of the earth, mediacy, extremity, gathering / regathering, outset, starting point, *vir* "male") against S07 across 0541B and against shipped 9183 for Maximus.
+- **S07 DONE** (0.36M; 277 rows, all placed; 7 `[var:]`). Coordinator read 0542B, 0552C, 0553C–0554A, 0556C–0557B: right. Rulings for R3:
+  (a) *ab* and *ex* both "from": stands; if he ARGUES from the preposition itself (S09–S11), say so in the cruces and keep "from … / out of …" there only. (b) `[ed:]` at 0552C and 0554C as Book I's 0467B: APPLY.
+  (c) 0554A *quae intelligitur esse ex his quae sunt*: ours reads as if the Trinity came from the things which are → "which from the things which are is understood to be, and from the things which are wise is known to be wise, and from …". (d) *principium* "beginning" for the Son in 0556B–0557B (Gen 1:1, Ps 109): stands.
+  (e) 0557B subject = the beginning: stands. 0542B "out of that, which is not": stands (creation out of nothing).
+- **S08 DONE** (0.39M; 210 rows, all placed; 1 `[cj:]`, 8 `[var:]`). **Round 3: 1.31M for 17.9K words.** Coordinator read 0562B, 0564D–0565A, 0569A, 0572A, 0573D–0574B. Rulings for R3:
+  (f) 0562B *incommutabiliter* CONFIRMED. (g) 0572A *desuper adjectis*: the print has split *de superadjectis* (cf. *superaddita* two lines up) → `[cj:]`, English of the printed words literal, "out of the things superadded" in the marker.
+  (h) 0565A *ex quo* / *a quo et per quem*: he says *a Patre* and *ex Patre* alike, so "from" for both; crux only. (i) 0574A *a se distributis* and the subject of *procedere*: keep, crux; hand it to the blind reader. (j) *animus vel mens* italic at 0574B: stands.
+- **Harmonise R3** (Opus) opened: 0000–0019.
+- **Harmonise R3 DONE** (0.33M; 83 replacements, 6 errors of sense; GLOSSARY § R3). Coordinator: all five decisions accepted; *incognite* → "in an uncognised way" (0564B, 0570B–C), ⚠ OWED at 9183's rebuild.
+- **Round 4: S09–S11 (Opus) opened.** S10–S11 hold the discussion of the procession (*a Patre per Filium*, 0601–0612).
