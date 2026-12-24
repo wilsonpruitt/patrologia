@@ -153,3 +153,5 @@ Turn counts equal the setup's (Book I 183 / 185, with M. 0494A, 0512B and D. 049
 
 ## ✅ BOOK III LIVE 2026-12-24 (Wilson: "Yes") — dpl_A3bgPqgSVyhaCV3vsj8CJ5Ji9aqU; live = local for I, II, III and the cruces page.
 - NEXT: Maximus Letters B, C, E + Vol. I rebuild (price first). Book IV (90014) after that, own go.
+
+## BOOK IV (90014) OPENED 2026-12-24: GO (Wilson "Ok on both", ≈5.1M: Opus ≈4.7M + Sonnet ≈0.4M). 42 chunks, 43,861 words, 166 turns (83 / 83, no double names), stints S20–S27 (`STINTS-IV.tsv`). Ends at a LOCAL build.

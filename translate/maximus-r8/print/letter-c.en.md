@@ -12,7 +12,7 @@ use: Wroot Press print edition of Maximus, vol. I; English only
 
 ## Notes
 
-[^1]: T. Migne prints this letter among the records of Maximus’s trial (PG 90.132–133), and it stands there, in its setting, in the last volume of this edition. The Latin version of Anastasius the Librarian calls the recipient «his disciple». Anastasius had been exiled to Perberis. The letter is dated to 19 April 658.
+[^1]: T. Migne prints this letter among the records of Maximus’s trial (PG 90.132–133); the records themselves are in Volume IV. The Latin version of Anastasius the Librarian calls the recipient «his disciple». Anastasius had been exiled to Perberis. The letter is dated to 19 April 658.
 
 [^2]: T. Migne prints Πεντηκοστή, «holy Pentecost», and the English follows it. The Latin version has Mid-Pentecost, and Migne’s note prefers it: an address of this kind hardly fits the day of Pentecost itself.
 
