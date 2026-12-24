@@ -157,6 +157,12 @@
    "find": "non valentem inter mantiam,",
    "replace": "non valentem inter malitiam,",
    "why": "broken type on all copies, l and i visible on the archive scan (S25)"
+  },
+  {
+   "col": "0854C",
+   "find": "itaque mulieris, quinquepertitum",
+   "replace": "itaque mulieris calcaneum, quinquepertitum",
+   "why": "dropped word, on archive and Lyon and quoted in Floss note 15 (S27); the anchor of n463 key 15 needs it"
   }
  ]
 }

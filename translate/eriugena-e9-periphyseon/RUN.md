@@ -172,3 +172,6 @@ Turn counts equal the setup's (Book I 183 / 185, with M. 0494A, 0512B and D. 049
   - 0821B *solummodo non aperte* = "all but openly" (*tantum non*): FIXED.
   - 0824C *Si primum … intimanda fuerit*: make it readable, still literal.
 - **R9 HARMONISED** (`HARMONISE-R9.md`, GLOSSARY § R9). Coordinator accepts all: 0813A reordered; *imaginatur* "is imaged"; 0824C; words counts; the *Non ergo* sentences may be questions that lost their mark (0794C, 0796A are printed as questions): keep the three markers. 0795B *in humana comparatione* -> "in the human make-up" (coordinator). Round 10 = S26, S27, the last.
+- **S27 DONE** (0.41M; 110 rows; `[cj:]` 0856D, 4 `[var:]`; patch 0854C *calcaneum*, a DROPPED WORD the free sweep and the settle list missed). Coordinator read 0845B, 0846B, 0848C, 0851C-0852D, 0853B, 0854C, 0855C, 0856D, 0857B-D, 0859B-0860A: right; `[cj:]` 0856D *es* CONFIRMED. Rulings for R10:
+  - *vir ejus / vir tuus* in Scripture (Gen 3:6, 3:16): "her husband", "thy husband", with one crux line that the word is *vir*, "male" in his argument; never "thy male".
+  - *figmentum*: one English through the Book as Books I-III have it ("figment"), unless the sentence cannot be understood; "fashioning" only where *figmentum Dei* is expounded with *formatio* (0852B), crux.
