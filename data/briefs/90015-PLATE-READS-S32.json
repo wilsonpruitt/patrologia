@@ -1,0 +1,82 @@
+{
+  "_note": "Stint-scoped plate reads for 90015 chunks 0020-0023 (stint S32). Merge into data/plate-reads.json. Notes: data/briefs/90015-PLATE-NOTES-S32.tsv (139 rows: 137 vl, 1 vl-prose, 1 fn). Nothing injected.",
+  "series": "pl",
+  "volume": 122,
+  "scan": "archive.org patrologiaecurs113unkngoog, page/n<LEAF>.jpg",
+  "page_map": "PAGE-MAP.tsv; leaf = (odd column + 73)/2 throughout.",
+  "second_witness": "Google Books Lyon LN69JIR37F8C, every page, read by eye. Michigan AXTYAAAAMAAJ for every foot by eye, the text by OCR. Word level only.",
+  "reads": [
+    {
+      "from": "0921B",
+      "to": "0922D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n497",
+      "source": "archive n497, corners cut / 922; Google Lyon LN69JIR37F8C PA921, Michigan PA921 for the foot",
+      "found": "Read from § 27 (0921B, De exaltatione) on. Left edge of col. 921 clipped on the archive, read on Lyon. No word differs. VL 3-19 recovered; keys 1-2 left to S31. NOTAE: checked zero."
+    },
+    {
+      "from": "0923A",
+      "to": "0924D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n498",
+      "source": "archive n498, corners 923 / 924; Google Lyon LN69JIR37F8C PA923, Michigan PA923 for the foot",
+      "found": "No word differs. 0924B Lyon ad ducatur (our file), archive adducatur. VL 1-20 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0925A",
+      "to": "0926D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n499",
+      "source": "archive n499, corners cut / 926; Google Lyon LN69JIR37F8C PA925, Michigan PA925 for the foot",
+      "found": "Left edge of col. 925 clipped on the archive, read on Lyon. No word differs. VL 1-13 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0927A",
+      "to": "0928D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n500",
+      "source": "archive n500, corners 927 / 928; Google Lyon LN69JIR37F8C PA927, Michigan PA927 for the foot",
+      "found": "No word differs. VL 1-18 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0929A",
+      "to": "0930D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n501",
+      "source": "archive n501, corners cut / 930; Google Lyon LN69JIR37F8C PA929, Michigan PA929 for the foot",
+      "found": "Left edge of col. 929 clipped on the archive, read on Lyon. No word differs. VL 1-20 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0931A",
+      "to": "0932C",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n502",
+      "source": "archive n502, corners 931 / 932; Google Lyon LN69JIR37F8C PA931, Michigan PA931 for the foot",
+      "found": "No word differs. VL 1-24 recovered (24 is a passage of about 190 words from CF: vl-prose). NOTA a recovered."
+    },
+    {
+      "from": "0933A",
+      "to": "0934D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n503",
+      "source": "archive n503, corners cut / 934; Google Lyon LN69JIR37F8C PA933, Michigan PA933 for the foot",
+      "found": "Left edge of col. 933 clipped on the archive, read on Lyon. No word differs. 0934A: a worn comma after transmutatio, absent from our file: patch. VL 1-14 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0935A",
+      "to": "0935D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n504",
+      "source": "archive n504, corners 935 / 936; Google Lyon LN69JIR37F8C PA935, Michigan PA935 for the foot",
+      "found": "Read down to § 29 (0935D). No word differs. VL 1-12 recovered; keys 13-19 (col. 936) left to S33. NOTAE: checked zero."
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "_note": "Stint-scoped plate reads for 90015 chunks 0024-0027 (stint S33). Merge into data/plate-reads.json. Notes: data/briefs/90015-PLATE-NOTES-S33.tsv (89 rows, all vl). Nothing injected.",
+  "series": "pl",
+  "volume": 122,
+  "scan": "archive.org patrologiaecurs113unkngoog, page/n<LEAF>.jpg",
+  "page_map": "PAGE-MAP.tsv; leaf = (odd column + 73)/2 throughout.",
+  "second_witness": "Google Books Lyon LN69JIR37F8C, every page, read by eye. Michigan AXTYAAAAMAAJ for the head of PA945 by eye. Word level only.",
+  "reads": [
+    {
+      "from": "0935D",
+      "to": "0936D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n504",
+      "source": "archive n504, corners 935 / 936; Google Lyon LN69JIR37F8C PA935",
+      "found": "Read from § 29 (foot of 0935D) on. 0936D: moestitia clean here, the t not inked on Lyon: patch. No other word differs. VL 13-19 recovered; keys 1-12 left to S32. NOTAE: checked zero."
+    },
+    {
+      "from": "0937A",
+      "to": "0938D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n505",
+      "source": "archive n505, corners cut / 938; Google Lyon LN69JIR37F8C PA937",
+      "found": "Left edge of col. 937 clipped on the archive, read on Lyon. 0938A mysticeque archive, mysticaeque Lyon and our file. 0937D secundam on both. VL 1-14 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0939A",
+      "to": "0940D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n506",
+      "source": "archive n506, corners 939 / 940; Google Lyon LN69JIR37F8C PA939",
+      "found": "No word differs. VL 1-15 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0941A",
+      "to": "0942D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n507",
+      "source": "archive n507, corners cut / 942; Google Lyon LN69JIR37F8C PA941",
+      "found": "Left edge of col. 941 clipped on the archive, read on Lyon. No word differs. 0942A quis superat on both. VL 1-11 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0943A",
+      "to": "0944D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n508",
+      "source": "archive n508, corners 943 / 944; Google Lyon LN69JIR37F8C PA943",
+      "found": "0943D: no full stop after possunt, only the raised key 7: patch. No word differs. Right edge of 944C-D blotted on the archive, read on Lyon. VL 1-16 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0945A",
+      "to": "0946D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n509",
+      "source": "archive n509, corners cut / 946; Google Lyon LN69JIR37F8C PA945",
+      "found": "Left edge of col. 945 clipped on the archive, read on Lyon. 0946A: the d of de broken on archive, Lyon and Michigan: patch. VL 1-17 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0947A",
+      "to": "0948D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n510",
+      "source": "archive n510, corners 947 / cut; Google Lyon LN69JIR37F8C PA947",
+      "found": "Right edge of col. 948 bent on the archive, read on Lyon. 0947B: one accent on the Greek: patch. No word differs. VL 1-9 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0949A",
+      "to": "0949A",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n511",
+      "source": "archive n511, corners cut / 950; Google Lyon LN69JIR37F8C PA949",
+      "found": "First three lines only, the end of chunk 0027. No word differs. All keys are S34's (key 1 stands at Hinc, § 32). NOTAE: checked zero."
+    }
+  ]
+}

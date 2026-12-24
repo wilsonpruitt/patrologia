@@ -79,6 +79,30 @@
    "find": "mortuorum imbuimur. \n modum;",
    "replace": "mortuorum imbuimur \n modum;",
    "why": "false stop: only note key 7 stands there on the archive, Lyon and Michigan copies (S30); the anchor of n486 key 7 needs it"
+  },
+  {
+   "col": "0936D",
+   "find": "moes itia delictorum",
+   "replace": "moestitia delictorum",
+   "why": "archive copy clear; the t is not inked on Lyon (S33)"
+  },
+  {
+   "col": "0943D",
+   "find": "non possunt.,",
+   "replace": "non possunt,",
+   "why": "false stop: a speck beside the raised key (S33)"
+  },
+  {
+   "col": "0946A",
+   "find": "Ibunt sancti ae virtute",
+   "replace": "Ibunt sancti de virtute",
+   "why": "broken d on every copy; Ps 83:8 (S33)"
+  },
+  {
+   "col": "0947B",
+   "find": "ἀτμίδὰς",
+   "replace": "ἀτμίδας",
+   "why": "one accent on archive and Lyon (S33)"
   }
  ]
 }
