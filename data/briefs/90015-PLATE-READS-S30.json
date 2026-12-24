@@ -1,0 +1,82 @@
+{
+  "_note": "Stint-scoped plate reads for 90015 chunks 0011-0014 (stint S30). Merge into data/plate-reads.json. Notes: data/briefs/90015-PLATE-NOTES-S30.tsv (78 rows: 77 vl, 1 vl-prose). Nothing injected.",
+  "series": "pl",
+  "volume": 122,
+  "scan": "archive.org patrologiaecurs113unkngoog, page/n<LEAF>.jpg",
+  "page_map": "PAGE-MAP.tsv; leaf = (odd column + 73)/2 throughout.",
+  "second_witness": "Google Books Lyon LN69JIR37F8C, every page, read by eye. Michigan AXTYAAAAMAAJ for the feet of PA893, 897, 899, 901 by eye, elsewhere by OCR. Word level only.",
+  "reads": [
+    {
+      "from": "0890D",
+      "to": "0890D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n481",
+      "source": "archive n481, corners cut / 890; Google Lyon LN69JIR37F8C PA889",
+      "found": "Read from § 19 (0890C, Sana autem) on. No word differs. VL 12 recovered; keys 1-11 left to S29. NOTAE: checked zero."
+    },
+    {
+      "from": "0891A",
+      "to": "0892D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n482",
+      "source": "archive n482, corners 891 / 892; Google Lyon LN69JIR37F8C PA891",
+      "found": "No word differs. VL 1-14 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0893A",
+      "to": "0894D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n483",
+      "source": "archive n483, corners cut / 894; Google Lyon LN69JIR37F8C PA893, Michigan AXTYAAAAMAAJ PA893 for the foot",
+      "found": "Left edge of col. 893 clipped on the archive, read on Lyon. No word differs. 0894A: the stop our file has after totum floats before Dominus on both copies. VL 1-14 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0895A",
+      "to": "0896D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n484",
+      "source": "archive n484, corners 895 / 896; Google Lyon LN69JIR37F8C PA895",
+      "found": "Our Latin agrees with Lyon; the archive scan has postolorum for apostolorum (0895A), the later state. VL 1-11 recovered (key 11 has no number at the archive foot, plain on Lyon). NOTAE: checked zero."
+    },
+    {
+      "from": "0897A",
+      "to": "0898D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n485",
+      "source": "archive n485, corners cut / 898; Google Lyon LN69JIR37F8C PA897, Michigan PA897 for the foot",
+      "found": "Left edge of col. 897 clipped on the archive, read on Lyon. No word differs. VL 1-14 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0899A",
+      "to": "0900D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n486",
+      "source": "archive n486, corners 899 / 900; Google Lyon LN69JIR37F8C PA899, Michigan PA899 for the foot",
+      "found": "No word differs. 0899D: our file has a full stop after imbuimur where the plate has only the raised key 7: patch. VL 1-12 and 4* recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0901A",
+      "to": "0902D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n487",
+      "source": "archive n487, corners cut / 902; Google Lyon LN69JIR37F8C PA901, Michigan PA901 for the foot",
+      "found": "Left edge of col. 901 clipped on the archive, read on Lyon. No word differs. VL 1-10 and 3* recovered; key 2 (corpus, 0901B) has fallen out of the type on all three copies, a blank standing in its place. NOTAE: checked zero."
+    },
+    {
+      "from": "0903A",
+      "to": "0903A",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n488",
+      "source": "archive n488, corners 903 / 904; Google Lyon LN69JIR37F8C PA903",
+      "found": "First word only (differentiam), the end of chunk 0014. All 22 keys (1-21 and 16*) are S31's."
+    }
+  ]
+}

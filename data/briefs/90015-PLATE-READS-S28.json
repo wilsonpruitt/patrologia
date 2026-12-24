@@ -1,0 +1,82 @@
+{
+  "_note": "Stint-scoped plate reads for 90015 chunks 0000-0004 (stint S28). Merge into data/plate-reads.json. Notes: data/briefs/90015-PLATE-NOTES-S28.tsv (141 rows: 139 vl, 2 vl-prose). Nothing injected.",
+  "series": "pl",
+  "volume": 122,
+  "scan": "archive.org patrologiaecurs113unkngoog, page/n<LEAF>.jpg",
+  "page_map": "PAGE-MAP.tsv; leaf = (odd column + 73)/2 throughout.",
+  "second_witness": "Google Books Lyon LN69JIR37F8C, every page, read by eye. Michigan AXTYAAAAMAAJ at 0870B. Word level only.",
+  "reads": [
+    {
+      "from": "0859D",
+      "to": "0860D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n466",
+      "source": "archive n466, corners 859 / 860; Google Lyon LN69JIR37F8C PA859",
+      "found": "Read from INCIPIT LIBER QUINTUS down. No word differs. Right edge of 860D scratched on the archive, read on Lyon. VL 9, 10 recovered; 1-8 and NOTA a are Book IV's (S27)."
+    },
+    {
+      "from": "0861A",
+      "to": "0862D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n467",
+      "source": "archive n467, corners 861 / 862; Google Lyon LN69JIR37F8C PA861",
+      "found": "No word differs. VL 1-19 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0863A",
+      "to": "0864D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n468",
+      "source": "archive n468, corners 863 / 864; Google Lyon LN69JIR37F8C PA863",
+      "found": "No word differs. Right edge of 864 blotted on the archive, read on Lyon. VL 1-18 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0865A",
+      "to": "0866D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n469",
+      "source": "archive n469, corners cut / 866; Google Lyon LN69JIR37F8C PA865",
+      "found": "No word differs. Left edge of 865 cut on the archive, read on Lyon. VL 1-26 and 19* recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0867A",
+      "to": "0868D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n470",
+      "source": "archive n470, corners 867 / 868; Google Lyon LN69JIR37F8C PA867",
+      "found": "No word differs. VL 1-25 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0869A",
+      "to": "0870D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n471",
+      "source": "archive n471, corners 869 / 870; Google Lyon LN69JIR37F8C PA869",
+      "found": "No word differs; the stop of DISC. at 0870B stands on archive and Michigan, not on Lyon. VL 1-21 recovered (foot numbers the first note 2 and has lost the number 6). NOTAE: checked zero."
+    },
+    {
+      "from": "0871A",
+      "to": "0872D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n472",
+      "source": "archive n472, corners 871 / 872; Google Lyon LN69JIR37F8C PA871",
+      "found": "No word differs. Right edge of 872B-D blotted on the archive, read on Lyon. VL 1-24 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0873A",
+      "to": "0874B",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n473",
+      "source": "archive n473, corners cut / 874; Google Lyon LN69JIR37F8C PA873",
+      "found": "Read to contemplabitur (end of section 6). No word differs (mutatam already patched). Left edge of 873 cut on the archive, read on Lyon. VL 1-5 recovered; key 6 (0874C) left to S29. NOTAE: checked zero."
+    }
+  ]
+}

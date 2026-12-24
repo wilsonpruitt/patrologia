@@ -5,8 +5,8 @@
   {
    "col": "0870B",
    "find": "inventiones humanis usibus manifestat. DISC\nHuic responsioni",
-   "replace": "inventiones humanis usibus manifestat.</p>\n<p> DISC Huic responsioni",
-   "why": "speaker turn given its own paragraph (DISC without its stop in our file: the stint checks the plate); layout only"
+   "replace": "inventiones humanis usibus manifestat.</p>\n<p> DISC. Huic responsioni",
+   "why": "speaker turn given its own paragraph; the stop of DISC. stands in the archive and Michigan copies (Lyon lacks it): S28"
   },
   {
    "col": "0873",
