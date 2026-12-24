@@ -168,7 +168,7 @@ partes* "of a whole into parts"; *vocis in significationes (proprias)* "of an ut
   cannot be (every species establishes being), and 882A–B argues throughout that a negation makes no species. The sense needs a second
   negative (*Non enim [non] esse hominem species est* "for not-being-a-man is not a species"), or the *Non* read with *est*, which then
   denies that "to be a man" is a species against 882A *homo … species sunt*. Rendered word for word, "For not to be a man, is a species";
-  the comma is the plate's. No `[sic:]` (no defective type) and no `[cj:]` (more than one repair is possible).
+  the comma is the plate's. No `[sic:]` (no defective type). `[cj:]` added 2026-12-24: the repairs differ, but all give the sense "is not a species".
 - **882D *nihil ad me cognitionem facilem pollicentem*.** POLARITY. Both printings print *pollicentem* (our scan p446; second printing
   p436). Rendered "it is nothing to me, who promise easy knowledge"; the next sentence (*Neque enim rudibus … sed imbutis … legenda …
   proponimus*) needs "who do NOT promise easy knowledge". Either a lost *non* or an ironic concessive; the English carries what is printed.
