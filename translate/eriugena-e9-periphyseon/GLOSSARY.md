@@ -496,3 +496,52 @@ New or changed rows only. §§ R2–R7 stand otherwise. These override the TERMS
 | *Provide* · *S. Scriptura* · *spontaneus* · *stultus* | Providently · sacred Scripture · spontaneous · foolish |
 
 **Commas:** none before a defining relative, whatever the Latin prints ("all things which were made in it").
+
+## R9. BOOK IV, MIDDLE PART (round-9 harmoniser, 2026-12-24; chunks 0016–0029). S26–S27 and R10 follow this
+New or changed rows only. §§ R2–R8 stand otherwise. These override the TERMS tables in `cruces-S23`–`S25.md`. Reasons and counts: `HARMONISE-R9.md`.
+
+### Paradise and its trees
+| Latin | English |
+|---|---|
+| *paradisus* · *lignum* · *omne lignum, lignum vitae* · *arbor* | Paradise · tree · every tree, the tree of life · tree |
+| πᾶν, *omne* · γνωστόν · *mixtum* · *scibile* | Greek, "every" · Greek · *mixed* · knowable |
+| *lignum scientiae boni et mali* | the tree of the knowledge of good and evil |
+| *prohibere* · *vetitus, interdictus* | prohibit · **forbidden** |
+| *esca, cibus* · *alimenta* · *mortifer* | food · **nourishments** · deadly |
+| *serpens* · *coluber* · *flumen* · *fluvius* · *fluenta* · *fons* | serpent · snake · river · **stream** · floods · fount |
+| *plasmare* · *fingere* · *astruere* · *historialiter* | mould · fashion · uphold · historically |
+| *seducere* · *decipere* · *fallere* · *suadere* | lead astray · beguile · deceive · urge |
+| *philargyria* · *avaritia* · *cupiditas* · *libido* | *philargyria* · avarice · cupidity · lust |
+
+### Body and sex
+| Latin | English |
+|---|---|
+| *supermachinari* · *superadditus* | contrive over and above · superadded |
+| ***geminus*** (*sexus*) · *duplex* | **twin** · double |
+| *femina* · *mulier* · *vir, masculus* · *primi homines* · *primi parentes* | female · woman · male · the first men · the first parents |
+| *conjugium* · ***nuptiae*** · *conjuges* · *copula* · *nativitas* | marriage · **nuptials** · spouses · coupling · nativity |
+| ***aetas*** (of the body) · *signaculum* · *concretio* | **stage of life** · seal · concretion |
+| ***fluxilis*** · *vitalis motus* · *similiter habere* | **flowing** · vital motion · be in like manner |
+| *corpus animale* · *spirituale* · *interior, exterior* | animal body · spiritual body · inner, outer |
+| *numeri animales* · *resultare* · *excogitatio* | animal numbers · rebound · excogitation |
+
+### Sin and its consequences
+| Latin | English |
+|---|---|
+| *delictum* · *praevaricatio* · *consequentia peccati* · *merito peccati* | offence · transgression · the consequences of sin · by the desert of sin |
+| *concupiscentia* · *concupiscere* · *delectatio* · *voluptas* | concupiscence · covet · delight · pleasure |
+| ***laetitia, laetus*** · *gaudium* | **gladness, glad** · joy |
+| ***vivebat*** (0806B–0809B, 0814B–D) · *vixit* · *vixerat* | **was living** · lived · had lived |
+| *malitia* · *malum* · *phantasia boni* · ***imaginari*** (passive, of a form or likeness) | malice · evil · the phantasy of good · **be imaged** |
+| *discretio* · *dijudicare* | distinction · judge |
+
+### Single words
+| Latin | English |
+|---|---|
+| *sermo de Imagine* · *Exemerum* · *De Civitate Dei* | the Discourse on the Image (capital also alone, of this work) · *Exemerum*, italic · on the City of God |
+| *intimare* · *abnegare* · *formosus, speciosus* · *sinceritas* | make known · deny · fair · purity |
+| *insipientia jumenta* (echo of Ps 48:13) | unwise beasts |
+| Matt 5:28 *ad concupiscendum eam* | to covet her |
+
+***Non ergo* / *Non igitur*** opening a sentence of a Greek Father: test the sense for "therefore" (οὐκοῦν). Known: 0742C (crux only), 0788D, 0819D, 0820C (`[cj:]`). Report any other; do not mend it silently.
+**Commas:** none before reported speech or an indirect question ("they say that", "it is asked whether"). Kept after "in this, that …".

@@ -5,8 +5,8 @@ Plates: archive n429–n436; Google Lyon `LN69JIR37F8C` PA785–PA799, text and 
 Nearly all of the range is Gregory of Nyssa's *De imagine*, chapters 11–18, in Eriugena's Latin, spoken by the Disciple. His Latin is translated. Where it says something other than the Greek, that is noted here, not in the text.
 
 ## Markers proposed
-- ⚑ **0788D** `[cj:]` *Non ergo … necessarium erit*: "It will not therefore … be necessary that he who is allotted the image have every imitation toward the principal example". The argument needs the reverse: God is incomprehensible in essence, our mind too flees knowledge, *habet similitudinem eo, quod … est incognitus*; the Disciple cites the passage to show just that (0788A). Codex A has *Nonne* (Floss's note 29); C and F *Non*. Gregory's οὐκοῦν ("therefore") has been read as a negative. If the print is defended: "not every imitation is necessary", but then *Si enim* gives no reason for it.
-- ⚑ **0797A** `[cj:]` *immutabiliori possidet natura*: "possesses in a more immutable nature". So C, F and the print; A *irrationabiliori adhaeret naturae*. The verb has no object, and the difference of sex is given to the more immutable nature just after 0796B–C has said that the creature is mutable. *Sicut dictum est* looks back to 0795B, where it is given to the irrational life. A's reading construes and is Gregory's.
+- ⚑ **0788D** `[cj:]` *Non ergo … necessarium erit*: "It will not therefore … be necessary that he who is allotted the image have every imitation toward the principal example". The argument needs the reverse: God is incomprehensible in essence, our mind too flees knowledge, *habet similitudinem eo, quod … est incognitus*; the Disciple cites the passage to show just that (0788A). Codex A has *Nonne* (Floss's note 29); C and F *Non*. Gregory's οὐκοῦν ("therefore") has been read as a negative. If the print is defended: "not every imitation is necessary", but then *Si enim* gives no reason for it. CONFIRMED. **One of four (R9):** *Non ergo* opens a sentence where the sense wants "therefore" at 0742C (Epiphanius; `cruces-S20`), 0788D (Gregory; `cruces-S23`), 0819D and 0820C (Gregory; `cruces-S25`). Very likely a Greek οὐκοῦν ("therefore") read as οὔκουν ("not therefore") each time; the Greek was not opened. In the same Latin of Gregory the phrase stands twice in a printed question, 0794C *Non ergo ipsa nobis recipienda est sacra Scriptura?* and 0796A *Non ergo est in nobis omnis boni forma …?*, and there the sense comes out right; so A's *Nonne* here may be the same phrase taken as a question.
+- ⚑ **0797A** `[cj:]` *immutabiliori possidet natura*: "possesses in a more immutable nature". CONFIRMED. So C, F and the print; A *irrationabiliori adhaeret naturae*. The verb has no object, and the difference of sex is given to the more immutable nature just after 0796B–C has said that the creature is mutable. *Sicut dictum est* looks back to 0795B, where it is given to the irrational life. A's reading construes and is Gregory's.
 - **0788C** `[var:]` Rom 11:34 / 1 Cor 2:16: *animum Domini* for *sensum Domini*. The quotation argues from *animus*, set against *sensus*.
 
 No `[sic:]`, `[ed:]`, `[nt:]`. No NOTA in the range (the NOTA of n436 stands at 0799A, below *MAG.*: S24's).
@@ -28,7 +28,7 @@ No `[sic:]`, `[ed:]`, `[nt:]`. No NOTA in the range (the NOTA of n436 stands at 
 - **0789C** *ipsius deformati concorrumpitur pulchritudo naturae*: "the beauty of the nature of this deformed thing itself", matter. A *informitate corrumpitur*.
 - ⚑ **0789C** *veluti quoddam speculum retro bonorum formam, se animus faciens*: "making itself as it were a certain mirror behind the form of good things". The sense meant is that the mind turns its back on them.
 - **0790A** *etiam ipse habet bonus esse*: "it has itself also to be good".
-- **0790B** *fluxilem* "flowing".
+- **0790B** *fluxilem* "flowing", now the whole round (0801B, 0813C, 0819B).
 - **0790C** *resultat*: "rebounds", as in Book III; of a mirror.
 - ⚑ **0790C** *vitalis autem motus … cum ipsa materia forma sit animi*: *cum ipsa materia* "together with matter itself". "since matter itself is a form of the mind" would leave *motus* without a verb.
 - **0791C** *nihil aliud subsistit, nisi motus animi*: the vital motion is the subject: "it subsists as nothing other than the motion of the mind".
@@ -42,7 +42,7 @@ No `[sic:]`, `[ed:]`, `[nt:]`. No NOTA in the range (the NOTA of n436 stands at 
 - **0794A** *Multa enim medietas est illius animi … et illius*: "between".
 - ⚑ **0794C** *in talibus faciamus*, *in his, quae coram sunt*: "in such things", "in those things which are before us". He means the text just quoted; Gregory, what was said earlier.
 - **0795A** *secundum constitutionem sermonis*: "the constitution of the speech"; A *adjectionem*. *epanalepsin* stands in italics already.
-- ⚑ **0795B** *in humana comparatione*: "comparison". Man's make-up is meant (*comparare* "put together"); A *considerare*.
+- ⚑ **0795B** *in humana comparatione*: "comparison" (R9: left; it is his only word for it and "comparison" everywhere else). Man's make-up is meant (*comparare* "put together"); A *considerare*.
 - **0795C** *supergenitivam*: "begotten over and above".
 - **0795C** *longius sermonem producenti proposito intellectu*: ablative of comparison, "longer than the understanding proposed".
 - ⚑ **0795D** *quam quod bene esse talem oportet*: *bene esse* is "well-being" as in Books I–III. *talem* may be God or man's life: "such a one".
@@ -55,7 +55,7 @@ No `[sic:]`, `[ed:]`, `[nt:]`. No NOTA in the range (the NOTA of n436 stands at 
 - **0796C–D** *consecutus, magis autem praeintelligens*: "having followed, or rather foreunderstanding".
 - ⚑ **0797A** *veritatem silentes*: "being silent of the truth". C, F; A *opinantes*.
 - ⚑ **0797A** *sed nomen creato homini non aliud quoddam universaliter est*: "the name for the created man is universally not some other one". Gregory: not a certain man, but the universal one. The Latin does not say it.
-- ⚑ **0797A** *Non igitur universali naturae vocatione tale aliquid suspicari introducimur, quia …*: "We are not therefore … brought to suspect some such thing, because …". A omits *Non* (note 4), and Gregory affirms (οὐκοῦν again). The print makes sense if *tale aliquid* is the single man Adam: hence no marker, unlike 0788D.
+- ⚑ **0797A** *Non igitur universali naturae vocatione tale aliquid suspicari introducimur, quia …*: "We are not therefore … brought to suspect some such thing, because …". A omits *Non* (note 4), and Gregory affirms (οὐκοῦν again). The print makes sense if *tale aliquid* is the single man Adam: hence no marker, unlike 0788D. Kin to the four at 0788D, not one of them. 0798A *Non igitur per eundem* is the same opening; its negative belongs to the sentence ("should we … have been bound") and stands.
 - **0797B** *mensura sibi substantiae magnitudo est*: "the measure of substance for him is the magnitude".
 - **0797C** *aequaliter praesenti comprehensiva … operatione*: *praesenti* a dative with *aequaliter*.
 - **0797D** *spectanda gratia*: "the grace to be looked for"; A *exspectata*.
@@ -63,7 +63,7 @@ No `[sic:]`, `[ed:]`, `[nt:]`. No NOTA in the range (the NOTA of n436 stands at 
 - ⚑ **0798A** *Non igitur per eundem hominem*: "Not therefore through the same man". "In the same mode" (*modum*) is what the sentence wants and Gregory says; so on both copies, no variant in Floss. No marker: nothing in the text itself settles it.
 - **0798A** *in naturae angelorum multiplicationis modus*: *in* governs nothing (*natura* expected); "in the nature of the angels" (E12).
 - **0798B** *in illum iterum restitutio*: "into that again": the mode, or the man.
-- **0798C** *in peccatum annulatis*: "those brought to nothing into sin"; A *lapsis*. He quotes the clause again at 0812B, spelled *annullatis*.
+- **0798C** *in peccatum annulatis*: "those brought to nothing into sin"; A *lapsis*. He quotes the clause again at 0812B, spelled *annullatis*: one English in both places. The two Latin texts differ at three points, and so does the English: *per prognosticam operationem* / *prognostica operatione* ("through" / "by a prognostic operation"); *non recte euntem ad bonam voluntatem* / *ad bonum voluntatem* ("it going … toward the good will" / "the will going … toward the good"); *irrationalem* / *irrationabilem* (both "irrational").
 - **0798D** *dicens aequalem angelis reverentiam*: "meaning", what David calls honour.
 
 ## Where a quotation ends
@@ -83,7 +83,7 @@ Exact: Gen 1:26. Not marked, the sense being the same: Gen 1:27 *fecit … ad / 
 |---|---|---|
 | ⚑ supermachinari, supermachinatio | contrive over and above, contrivance over and above | S24 has the same |
 | ⚑ secundum imaginem · ad imaginem | according to the image · to the image | |
-| pulcherrimus · formosissimus | most beautiful · most comely | |
+| pulcherrimus · formosissimus | most beautiful · fairest | R9, with S25 and Book III |
 | concretio, concretus | concretion, concreted | |
 | ⚑ formificare · formare | formify · form | 0789C |
 | connaturalitas · corrationabiliter | connaturality · corrationally | |
@@ -106,7 +106,7 @@ Exact: Gen 1:26. Not marked, the sense being the same: Gen 1:27 *fecit … ad / 
 | restitutio · reditus | restitution · return | |
 | nuptiae | nuptials | |
 | praeintelligere · prognosticus | foreunderstand · prognostic | |
-| ⚑ excogitatio | excogitation | S24 "devising" at 0812B, the same sentence quoted |
+| ⚑ excogitatio | excogitation | S24 the same at 0812B |
 | ⚑ transitus | passing over | |
 | medietas · medium | mediacy · middle | |
 | delictum, delinquere · deficere | offence, offend · fail | 0793A–B |

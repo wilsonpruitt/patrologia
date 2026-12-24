@@ -42,8 +42,11 @@ No `[sic:]`, no `[ed:]`.
 - **0805B** *adunandi*: with *numeri*: the number is to be made one with the society of the angels.
 - **0805C** *non desistente, quod amabatur ad fruendum*: "to be there" supplied.
 - **0806A** *donec … compleretur, alia major daretur*: "until … was completed, another greater one would be given".
-- **0806B** *Idem in eodem vicesimo quinto capitulo*: "in the same" is the same book. *Vivebat* "was living", because he argues from the tense at 0808D–0809B. ⚑ S25 has "lived" for the same word of Augustine at 0814B.
+- **0806B** *Idem in eodem vicesimo quinto capitulo*: "in the same" is the same book. *Vivebat* "was living", because he argues from the tense at 0808D–0809B. S25's "lived" at 0814B and 0814D is now "was living" (R9).
 - **0806C** *sed eo voluntatis nutu moverentur*: loose after *absit ut suspicemur, non potuisse*; given as his own assertion.
+- **0801A** *veluti vestimenta quaedam consequentes aetates indutum*: *consequentes aetates* is the object of *indutum* (*corpus*), *veluti vestimenta quaedam* in apposition: "having put on, as it were certain garments, the stages of life which follow" (R9; it had been read as the garments following the stages of life).
+- **0802D** *partes signaculi … sparsas, et resurrectionis die … reformandas*: both participles with *partes*, object of *non ignorat* (R9).
+- **0811D** *corrupta* with *femina* is now plain in the English: "urged by a female corrupted by the venom of the serpent" (R9).
 - **0806D** *Num inter nos … confectum est … ?*: a plain question; the answer is yes.
 - **0807C–D** *Haec autem sunt consequentia peccati propter peccatum, … superaddita*: "superadded" brought forward.
 - **0808B** *Nondum enim … perpetratis, in ordine temporum eorum consequentia facta sunt*: *in ordine temporum* could go with either clause; the print's comma is kept.
@@ -60,9 +63,9 @@ No `[sic:]`, no `[ed:]`.
 - **0811D** *suadente femina serpentis veneno corrupta*: *corrupta* with *femina*. "female" (§ R6).
 - **0812A–B** the quotation stood at 0798B–D: S23's English of the same words is used.
 - ⚑ **0812B** *convenientem in peccatum annullatis incrementi excogitationem*: "suited to those brought to nothing into sin", *annullatis* a dative; A *lapsis*.
-- ⚑ **0812B–C** *quam, ut humana natura, nullis temporum morulis, nullis … effectibus, in paradiso … stetisse*: *ut* with infinitives. The two *nullis* deny how long and in what it stood: "stood … for no little delays of times, in no effects". *conditus* is man.
+- ⚑ **0812B–C** *quam, ut humana natura, nullis temporum morulis, nullis … effectibus, in paradiso … stetisse*: *ut* with infinitives. The two *nullis* deny how long and in what it stood: "stood … for no delays of times, however small, in no effects" (coordinator). *conditus* is man.
 - ⚑ **0812C–0813A** Maximus on Gregory's discourse on baptism. *per principia*: "through the beginnings". *spiritu, spiritum* have a small letter in the print, though the Holy Spirit is meant: "spirit". *nascentem spiritum*: "born spirit"; CF *spiritu*, "by the spirit".
-- **0813A** the long sentence *Quam deificam … copulationem*: *praeponentem* is the subject of *alienari* and *recipere*.
+- **0813A** the long sentence *Quam deificam … copulationem*: *praeponentem* is the subject of *alienari* and *recipere*. R9 puts "be alienated from the free … nativity" before "into a possible … generation"; the marker still follows the printed words.
 - **0813A** *bonoram*: "goods"; see Printing.
 - **0813C** *convenientem fructui vitam mutavit*: "changed his life to one fitting the fruit".
 - **0813D** *Quo vesci nolens*: *Quo* is the bread, that is, the Word.
@@ -91,7 +94,7 @@ Not marked: Rom 8:10 (*est* wanting) · 2 Cor 5:2–3 *habitaculum*, *induti* ·
 | Latin | English | note |
 |---|---|---|
 | supermachinari | contrive over and above | with S23 |
-| ⚑ geminus (sexus) · duplex | twin · double | |
+| ⚑ geminus (sexus) · duplex | twin · double | the whole round (R9) |
 | merito, merita | by the desert of, deserts | § R8 |
 | interior, exterior (corpus) | inner, outer | |
 | signaculum | seal | |

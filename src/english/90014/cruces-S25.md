@@ -3,8 +3,8 @@
 Plates: archive n443–n451; Google Lyon `LN69JIR37F8C` PA813–PA829, text and foot of every page; Michigan `AXTYAAAAMAAJ` for the foot of PA815–PA829. The archive scan cuts the left edge of cols. 817, 821, 825, 829 and blots the right edge of 820 and 828: read there on Lyon.
 
 ## Markers
-- ⚑ **0819D** `[cj:]` *Non ergo id ipsum est lignum vitae, et omne lignum*: "Not then is the tree of life the very same thing as every tree". So C and F; A has *Igitur*. It denies what he argues from this very passage at 0823A–B (*unum idipsumque lignum duobus modis … narrat et nominat*). Likely a misreading of Gregory's οὐκοῦν ("therefore") as οὔκουν ("not therefore"), so perhaps his own Latin and no fault of the print. **For a person: keep the marker, or a crux only.**
-- ⚑ **0820C** `[cj:]` *Non ergo lignum, ex quo mixta scientia fructificatur, prohibitum est*: "Not then was the tree … forbidden". The same, A again *Igitur*. The passage goes on to speak of the fruit of the forbidden tree (0821B, *interdicti ligni*), which is this mixed one.
+- ⚑ **0819D** `[cj:]` *Non ergo id ipsum est lignum vitae, et omne lignum*: "Not then is the tree of life the very same thing as every tree". So C and F; A has *Igitur*. It denies what he argues from this very passage at 0823A–B (*unum idipsumque lignum duobus modis … narrat et nominat*). Likely a misreading of Gregory's οὐκοῦν ("therefore") as οὔκουν ("not therefore"), so perhaps his own Latin and no fault of the print. KEPT (coordinator). **One of four (R9):** *Non ergo* opens a sentence where the sense wants "therefore" at 0742C (Epiphanius; `cruces-S20`), 0788D (Gregory; `cruces-S23`), 0819D and 0820C (Gregory; `cruces-S25`). Very likely a Greek οὐκοῦν ("therefore") read as οὔκουν ("not therefore") each time; the Greek was not opened.
+- ⚑ **0820C** `[cj:]` *Non ergo lignum, ex quo mixta scientia fructificatur, prohibitum est*: "Not then was the tree … forbidden". The same, A again *Igitur*. The passage goes on to speak of the fruit of the forbidden tree (0821B, *interdicti ligni*), which is this mixed one. KEPT (coordinator). One of the four listed under 0819D.
 - `[var:]` 7: **0816A** Prov 5:15 · **0816A** Gen 2:10–11 · **0816B** Gen 2:15 · **0819B** Gen 2:16 · **0820C** Exod 33:17 · **0821A** 1 Tim 6:10 (*philargyria* for *cupiditas*; it stands again at 0826C–D, not marked twice) · **0821C** Gen 3:6.
 - `[nt:]` 3, for notes of A that give another text of a whole sentence (`vl-prose`): 0819C (note 19), 0820B (note 31), 0821A (note 7). No NOTAE. No `[sic:]`, no `[ed:]`.
 
@@ -35,7 +35,7 @@ Plates: archive n443–n451; Google Lyon `LN69JIR37F8C` PA813–PA829, text and 
 - **0820B** *Propter etiam*: no object; "On account of this too", "this" supplied.
 - **0820C** *non nudum proponitur, id est, ostenditur*: the one *non* governs both verbs.
 - **0821A** *aestimaret eam, qui*: *eam* repeats *delectationem*; not rendered twice.
-- **0821B** *solummodo non aperte doctrinam clamans*: the Greek "all but"; "only not openly" keeps his negative.
+- **0821B** *solummodo non aperte doctrinam clamans*: the Greek "all but": "all but openly crying out" (coordinator); "only not openly" would say that Scripture does not do it.
 - ⚑ **0821B** *quia bonum, quod vere et simplum et uniforme natura est, … alienum*: the second *est* is wanting; "is" supplied before "alien also".
 - **0821B** *Malum … et alterum, per experimentum*: "and another thing, through experience".
 - **0821B** *esse assumptio mortis … efficitur*: nominative and infinitive, "is made to be".
@@ -44,12 +44,12 @@ Plates: archive n443–n451; Google Lyon `LN69JIR37F8C` PA813–PA829, text and 
 - **0822C** *aeterno et inerrabili motu immutabili et mutabili statu*: the adjectives parted two and two.
 - **0823B** *sylvam multis arboribus copiosam*: *arbor* "tree" here only, beside *lignum* "tree".
 - **0823C** *Verbum incarnatum, in quo et per quod …*: "in whom" (§ R6).
-- ⚑ **0824B** *in illo omne bonum imaginatur et omne bonum est*: *imaginatur* passive, "is imagined"; possible also "it is every good".
-- **0824C** *Si primum quidem …, quisquis itaque …*: no main clause to *Si* but the one with *itaque*. A *Sic … fuerat*. As printed.
+- ⚑ **0824B** *in illo omne bonum imaginatur et omne bonum est*: *imaginatur* passive, "is imaged" (R9: "imagined" would make the good of πᾶν unreal; so too 0797C); possible also "it is every good".
+- **0824C** *Si primum quidem …, quisquis itaque …*: no main clause to *Si* but the one with *itaque*. A *Sic … fuerat*. Now "If first indeed there shall have been need to make known the whole human nature …, then whoever …": *intimanda fuerit* turned to the active, *itaque* "then" (R9).
 - **0825D** *infra animum superius rationem, supra corpus inferius vitalem motum*: "on the higher side", "on the lower side".
 - **0826A** *nisi ubi falsitas possidet*: no object. As printed.
 - **0826D** *quae se latenter attrahit*: *se* taken as the man.
-- **0827A** *mali bono imaginati appetitus*: "evil imagined with good".
+- **0827A** *mali bono imaginati appetitus*: "evil imaged with good".
 - ⚑ **0828C–D** *in sapienti sensu simplex …; in avaro autem duplex*: "in the wise sense … in the avaricious".
 - **0828D** *cupiditatis, quae ei miscetur, et ab ea formatur*: *quae* is the cupidity, *ei* and *ea* the phantasy; the English is as open as the Latin.
 - **0829A** The view he sets out here is others'; *haberent, subirent*: "would have", "would undergo".
@@ -95,7 +95,7 @@ Plates: archive n443–n451; Google Lyon `LN69JIR37F8C` PA813–PA829, text and 
 | ⚑ affectus · affectio | affection · affection | |
 | concupiscere · concupiscentia · libido | covet · concupiscence · lust | |
 | ambire · configurare · colorare, circumcolorare | encompass · configure · colour, colour round about | |
-| imaginari (passive) · imaginatio | be imagined · imagination | |
+| imaginari (passive) · imaginatio | be imaged · imagination | R9 |
 | ⚑ mortiferus · letifer | deadly · deadly | chunk 0024 |
 | flumen · fluvius · fluenta · fons | river · stream · floods · fount | |
 | ⚑ pullulare (of a fount; of fruit) | spring; bring forth | |
