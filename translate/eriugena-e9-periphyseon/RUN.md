@@ -108,3 +108,5 @@ Turn counts equal the setup's (Book I 183 / 185, with M. 0494A, 0512B and D. 049
 - **SWEEP REDESIGNED 2026-12-24** (Wilson "yes"): `sweep/`, method in the sweep brief's last section. Tested on Book II: 239 flags for 1,578, nothing sense-changing lost, three more found. Sonnet per Book ≈ 0.3–0.5M (estimate, from 2.4K tokens an item) instead of 2.35M.
 **PRICES (estimates: Opus 107K per 1,000 words, Book II measured; + Sonnet check):** III 45.7K words = **4.9 + 0.4 = 5.3M** · IV 43.9K = 4.7 + 0.4 = 5.1M · V 60.3K = 6.5 + 0.5 = 7.0M. ⬜ Wilson's go for III (model: Opus, Sonnet for the check).
 - **After Book III (Wilson 2026-12-24):** the missing Maximus passages, then rebuild Maximus Vol. I (see `translate/MAXIMUS-CANON.md` §§ 9, 10a). Comes BEFORE Book IV.
+- **Wilson 2026-12-24: missing Maximus passages = Letters B (Epifanovich 1917), C (CCSG 39: rights first), E (Gitlbauer 1878); D unedited.** After Book III.
+## BOOK III (90013) OPENED 2026-12-24: GO (Wilson: "Let's get started on book 3"), Opus ≈4.9M + Sonnet ≈0.4M. Ends at a LOCAL build.

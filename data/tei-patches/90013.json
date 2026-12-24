@@ -1,0 +1,12 @@
+{
+ "idno": "90013",
+ "note": "Book III of 9177 (piece, cut div): applied to the slice.",
+ "patches": [
+  {
+   "col": "0736C",
+   "find": "ad alia transeundum.\n M. Vide itaque, quam pulchrae",
+   "replace": "ad alia transeundum.</p>\n<p> M. Vide itaque, quam pulchrae",
+   "why": "speaker turn given its own paragraph (irregular mark M., so on the TEI; layout only)"
+  }
+ ]
+}
