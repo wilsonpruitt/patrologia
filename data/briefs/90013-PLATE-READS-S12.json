@@ -1,0 +1,82 @@
+{
+  "_note": "Stint-scoped plate reads for 90013 chunks 0000-0004 (stint S12). Merge into data/plate-reads.json. Notes: data/briefs/90013-PLATE-NOTES-S12.tsv (148 rows, 1 vl-prose). Nothing injected.",
+  "series": "pl",
+  "volume": 122,
+  "scan": "archive.org patrologiaecurs113unkngoog, page/n<LEAF>.jpg",
+  "page_map": "PAGE-MAP.tsv; 621/622 missing from the archive scan.",
+  "second_witness": "Google Books Lyon LN69JIR37F8C, every page of the range, text and foot, by eye. Michigan AXTYAAAAMAAJ, every foot, by eye.",
+  "reads": [
+    {
+      "from": "0619A",
+      "to": "0620D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n347",
+      "source": "archive n347, corners 619 / 620; Google Lyon LN69JIR37F8C PA619, corners 619 / 620",
+      "found": "No word differs from our Latin. VL 2-21 recovered; key 1 is Book II (0620A), left. NOTAE: checked zero."
+    },
+    {
+      "from": "0621A",
+      "to": "0622D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "PA621",
+      "source": "Google Lyon LN69JIR37F8C PA621, corners 621 / 622; Google Michigan PA621",
+      "found": "Not in the archive scan: Lyon and Michigan, word level. No word differs. VL 1-18 recovered. conditor (0621B) printed; A omits it. NOTAE: checked zero."
+    },
+    {
+      "from": "0623A",
+      "to": "0624D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n349",
+      "source": "archive n349, corners 623 / 624; Google Lyon LN69JIR37F8C PA623, corners 623 / 624",
+      "found": "No word differs. VL 1-22 recovered; key 5 (A edita) has no visible key, a gap after condita (0623A). NOTAE: checked zero."
+    },
+    {
+      "from": "0625A",
+      "to": "0626D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n350",
+      "source": "archive n350, corner 626 (left corner clipped); Google Lyon LN69JIR37F8C PA625, corners 625 / 626",
+      "found": "No word differs. VL 1-24 recovered. Left edge clipped on the archive, read on Lyon. NOTAE: checked zero."
+    },
+    {
+      "from": "0627A",
+      "to": "0628D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n351",
+      "source": "archive n351, corners 627 / 628; Google Lyon LN69JIR37F8C PA627, corners 627 / 628",
+      "found": "No word differs. VL 1-26 recovered. 0628A: et ecce bona valde, then Non enim dicit ... et ecce valde sunt: nothing missing. NOTAE: checked zero."
+    },
+    {
+      "from": "0629A",
+      "to": "0630D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n352",
+      "source": "archive n352, corner 630 (left corner clipped); Google Lyon LN69JIR37F8C PA629, corners 629 / 630",
+      "found": "No word differs. VL 1-14 recovered. Left edge clipped on the archive, read on Lyon. sed non in eorum (0629D) printed; A omits non. NOTAE: checked zero."
+    },
+    {
+      "from": "0631A",
+      "to": "0632D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n353",
+      "source": "archive n353, corners 631 / 632; Google Lyon LN69JIR37F8C PA631, corners 631 / 632",
+      "found": "descendens for our descendeus (0632A), pending patch. participatior (0631A) so on every copy. VL 1-13 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0633A",
+      "to": "0634A",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n354",
+      "source": "archive n354, corners 633 / 634; Google Lyon LN69JIR37F8C PA633, corners 633 / 634",
+      "found": "hoc for our noc (0634A), pending patch. VL 1-11 recovered; 12-21 left to S13. NOTAE: checked zero."
+    }
+  ]
+}

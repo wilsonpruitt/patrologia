@@ -22,3 +22,7 @@ Write `HARMONISE-R3.md` and GLOSSARY `## R3` (short: what S09–S11 must follow)
 ## Round 4 (Book II, chunks 0020–0035, stints S09–S11; then the whole Book)
 Same task. GLOSSARY §§ R2 + R3 bind. Apply RUN.md's notes under S09, S10 (k)–(m) and S11. Then check every § R3 row over all 36 chunks by script and by eye at the hits: the Book must read as one hand.
 Close the glossary: `## R4` = the short list Books III–V need beyond R2 and R3 (new or changed rows only). Write `HARMONISE-R4.md`; end it with the ten passages of Book II you would most want tested (take in R3's § 7 list), and why.
+
+## Rounds 5–7 (Book III = text 90013). R5: chunks 0000–0015 (S12–S14) · R6: 0016–0032 (S15–S17) · R7: 0033–0043 (S18–S19), then the whole Book
+Same task, `src/english/90013/`. GLOSSARY §§ R2, R3, R4 bind; Books I and II as published are the standard (do not edit them). Apply RUN.md's rulings under the stints of your round. Settle the round's own words from the stints' TERMS; the nihil vocabulary first (R5).
+Write `HARMONISE-R<n>.md` and GLOSSARY `## R<n>` (short: new or changed rows only). R7 also ends with the ten passages of Book III you would most want tested. Final reply: decisions needed first.

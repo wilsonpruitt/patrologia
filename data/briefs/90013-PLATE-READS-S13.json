@@ -1,0 +1,91 @@
+{
+  "_note": "Stint-scoped plate reads for 90013 chunks 0005-0009 (stint S13). Merge into data/plate-reads.json. Notes: data/briefs/90013-PLATE-NOTES-S13.tsv (171 rows: 170 vl, 1 vl-prose). Nothing injected.",
+  "series": "pl",
+  "volume": 122,
+  "scan": "archive.org patrologiaecurs113unkngoog, page/n<LEAF>.jpg",
+  "page_map": "PAGE-MAP.tsv; (odd column + 75) / 2.",
+  "second_witness": "Google Books Lyon LN69JIR37F8C, every page whole. Michigan AXTYAAAAMAAJ for the foot of PA635 and three doubtful words.",
+  "reads": [
+    {
+      "from": "0634B",
+      "to": "0634D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n354",
+      "source": "archive n354, corners 633 / 634; Google Lyon LN69JIR37F8C PA633, corners 633 / 634",
+      "found": "No word differs. VL 12-21 recovered (1-11 are S12's). NOTAE: checked zero."
+    },
+    {
+      "from": "0635A",
+      "to": "0636D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n355",
+      "source": "archive n355, corners 635 / 636 (the right corner scored over on the archive, whole on Lyon); Google Lyon LN69JIR37F8C PA635, corners 635 / 636",
+      "found": "VL 1-23 recovered. The archive's right column is scored over at the line ends: read there on Lyon and Michigan. One spacing patch, 0636B. NOTAE: checked zero."
+    },
+    {
+      "from": "0637A",
+      "to": "0638D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n356",
+      "source": "archive n356, corners clipped / 638; Google Lyon LN69JIR37F8C PA637, corners 637 / 638",
+      "found": "No word differs. VL 1-21 recovered. Left edge clipped on the archive, whole on Lyon. 0637B: the archive prints Nam et for Lyon's Nam si. NOTAE: checked zero."
+    },
+    {
+      "from": "0639A",
+      "to": "0640D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n357",
+      "source": "archive n357, corners 639 / clipped; Google Lyon LN69JIR37F8C PA639, corners 639 / 640",
+      "found": "No word differs. VL 1-17 recovered. Right edge clipped on the archive, whole on Lyon. In note 14 the last letter of C's word is doubtful. NOTAE: checked zero."
+    },
+    {
+      "from": "0641A",
+      "to": "0642D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n358",
+      "source": "archive n358, corners 641 / 642; Google Lyon LN69JIR37F8C PA641, corners 641 / 642",
+      "found": "No word differs. VL 1-29 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0643A",
+      "to": "0644D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n359",
+      "source": "archive n359, corners 643 / 644; Google Lyon LN69JIR37F8C PA643, corners 643 / 644",
+      "found": "No word differs. VL 1-21 recovered. The archive's plate is reset in part from 0643D (ae ligatures); same words. NOTAE: checked zero."
+    },
+    {
+      "from": "0645A",
+      "to": "0646D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n360",
+      "source": "archive n360, corners clipped / 646; Google Lyon LN69JIR37F8C PA645, corners 645 / 646",
+      "found": "No word differs. VL 1-25 recovered. Left edge clipped on the archive, whole on Lyon. NOTAE: checked zero."
+    },
+    {
+      "from": "0647A",
+      "to": "0648D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n361",
+      "source": "archive n361, corners clipped / clipped; Google Lyon LN69JIR37F8C PA647, corners 647 / 648",
+      "found": "No word differs. VL 1-20 recovered. The archive is torn at the upper left and scored over at the right; Lyon is whole. NOTAE: checked zero."
+    },
+    {
+      "from": "0649A",
+      "to": "0649C",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n362",
+      "source": "archive n362, corners clipped / not read; Google Lyon LN69JIR37F8C PA649, corners 649 / 650",
+      "found": "No word differs. VL 1-5 recovered; 6-17 are S14's (from section 10). NOTAE: checked zero."
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "_note": "Stint-scoped plate reads for 90013 chunks 0010-0015 (stint S14). Merge into data/plate-reads.json. Notes: data/briefs/90013-PLATE-NOTES-S14.tsv (155 rows, 2 vl-prose). Nothing injected.",
+  "series": "pl",
+  "volume": 122,
+  "scan": "archive.org patrologiaecurs113unkngoog, page/n<LEAF>.jpg",
+  "page_map": "PAGE-MAP.tsv; leaf = (odd column + 75)/2 throughout.",
+  "second_witness": "Google Books Lyon LN69JIR37F8C: every page of the range, text and foot, read by eye. Word level only.",
+  "reads": [
+    {
+      "from": "0649C",
+      "to": "0650D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n362",
+      "source": "archive n362, corners (cut off) / 650; Google Lyon LN69JIR37F8C PA649",
+      "found": "No word differs from our Latin. VL 6-17 recovered; 1-5 (0649A-B) left to S13. NOTAE: checked zero."
+    },
+    {
+      "from": "0651A",
+      "to": "0652D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n363",
+      "source": "archive n363, corners 651 / 652; Lyon PA651",
+      "found": "No word differs. DISC. twice running at 0652B on both copies. VL 1-18 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0653A",
+      "to": "0654D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n364",
+      "source": "archive n364, corners 653 / 654; Lyon PA653",
+      "found": "No word differs. VL 1-24 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0655A",
+      "to": "0656D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n365",
+      "source": "archive n365, corners 655 / 656; Lyon PA655",
+      "found": "prime for our primo (0655C) on both; no comma after inseparabiliter (0655C, patch); suasio. Lyon, suasio, archive (0656D). VL 1-19 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0657A",
+      "to": "0658D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n366",
+      "source": "archive n366, corners 657 / 658; Lyon PA657",
+      "found": "No word differs. VL 1-22 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0659A",
+      "to": "0660D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n367",
+      "source": "archive n367, corners 659 / 660; Lyon PA659",
+      "found": "No word differs. VL 1-16 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0661A",
+      "to": "0662D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n368",
+      "source": "archive n368, corners (cut off) / 662; Lyon PA661, corners 661 / 662",
+      "found": "Left edge of col. 661 cut off on the archive, read on Lyon. No word differs. VL 1-26 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0663A",
+      "to": "0664D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n369",
+      "source": "archive n369, corners 663 / (cut off); Lyon PA663, corners 663 / 664; Michigan AXTYAAAAMAAJ PA663 at 0664C-D",
+      "found": "Right edge of col. 664 cut off on the archive, read on Lyon. primordialibus divided at a line end (0664B, patch); invisibium (0664D). VL 1-15 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0665A",
+      "to": "0665A",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n370",
+      "source": "archive n370, corners 665 / 666; Lyon PA665 (foot)",
+      "found": "Three lines above section 15. No word differs. VL 1-3 recovered; 4-21 left to S15. NOTAE: checked zero."
+    }
+  ]
+}
