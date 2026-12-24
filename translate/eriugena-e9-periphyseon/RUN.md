@@ -44,3 +44,6 @@ Turn counts equal the setup's (Book I 183 / 185, with M. 0494A, 0512B and D. 049
 - **S04 DONE** (0.40M; 167 rows, all anchor; 1 `[var:]`). Coordinator: 0491D `[cj:]` CONFIRMED (the major contradicts its conclusion; the same syllogism is right eight lines up). 0498B *contuitum*: marker REMOVED (all codices), crux only.
   0495A *Innormes*: join the Latin (S04 patches § C). 0506C *potestas* "might" stands. *ousia* in italics when he Latinises it: stands.
   ⚑ `[cj:]` form (Pattern 18): **the English renders the PRINTED words, the marker follows them** and says what to read. 0459C and 0470C corrected to that form.
+- **S05 DONE** (0.39M; 200 rows, all placed; 1 `[var:]`). **Book I translated: 31 chunks, 974 note rows.** Coordinator read 0518A and 0519B: both as chosen (*Deum* carries on as subject; love = END and station of the motion, "beyond which no motion goes"), alternatives in the cruces.
+  Shared quotations of Dionysius / Maximus: GLOSSARY § R1 decides the words he argues from. *passio* "passion"; S04's "suffering" at 0504A: harmoniser decides by sense, one word where he argues from it.
+- **Harmonise R2** (Opus) opened: 0019–0030, and the whole Book against § R1.

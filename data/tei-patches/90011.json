@@ -133,6 +133,12 @@
    "find": "esse [humana</hi> ] <hi>natura",
    "replace": "esse [humana] natura",
    "why": "S01: one italic run on the plate; layout only"
+  },
+  {
+   "col": "0495A",
+   "find": "In normes quoque eos",
+   "replace": "Innormes quoque eos",
+   "why": "S04: one word broken at the line end, hyphen printed on neither copy (Innormes, quasi sine norma)"
   }
  ]
 }

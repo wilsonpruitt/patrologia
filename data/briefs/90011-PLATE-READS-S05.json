@@ -1,0 +1,91 @@
+{
+  "_note": "Stint-scoped plate reads for 90011 chunks 0025-0030 (stint S05). Merge into data/plate-reads.json. Notes: data/briefs/90011-PLATE-NOTES-S05.tsv (200 rows: 196 vl, 2 vl-prose, 2 fn). Nothing injected.",
+  "series": "pl",
+  "volume": 122,
+  "scan": "archive.org patrologiaecurs113unkngoog, page/n<LEAF>.jpg",
+  "page_map": "PAGE-MAP.tsv; +73 to n294, +77 from n297.",
+  "second_witness": "Google Books Lyon LN69JIR37F8C, every page whole. Word level only. Michigan AXTYAAAAMAAJ fetched for every page and compared by OCR only.",
+  "reads": [
+    {
+      "from": "0507B",
+      "to": "0508D",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "n290",
+      "source": "archive n290, corners [broken] / clipped; Google Lyon LN69JIR37F8C PA507, corners 507 / 508",
+      "found": "No difference from our Latin. Right line ends clipped on the archive, whole on Lyon. VL 1-20 recovered (15 vl-prose). NOTAE: checked zero."
+    },
+    {
+      "from": "0509A",
+      "to": "0510D",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "n291",
+      "source": "archive n291, corners [clipped] / 510; Google Lyon LN69JIR37F8C PA509, corners 509 / 510",
+      "found": "No difference from our Latin. Left edge of col. 509 clipped on the archive, whole on Lyon. VL 1-22 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0511A",
+      "to": "0512D",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "n292",
+      "source": "archive n292, corners 511 / [clipped]; Google Lyon LN69JIR37F8C PA511, corners 511 / 512",
+      "found": "No difference from our Latin. Right edge of col. 512 clipped on the archive, whole on Lyon. VL 1-24 and 6* recovered (15 vl-prose). NOTAE: checked zero."
+    },
+    {
+      "from": "0513A",
+      "to": "0514D",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "n293",
+      "source": "archive n293, corners [clipped] / 514; Google Lyon LN69JIR37F8C PA513, corners 513 / 514",
+      "found": "No difference from our Latin. Left edge of col. 513 clipped on the archive, whole on Lyon. VL 1-25 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0515A",
+      "to": "0516D",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "n294",
+      "source": "archive n294, corners 515 / 516; Google Lyon LN69JIR37F8C PA515, corners 515 / 516",
+      "found": "No difference from our Latin. Right edge of col. 516 blotted on the archive, whole on Lyon. VL 1-16 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0517A",
+      "to": "0518D",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "n297",
+      "source": "archive n297, corners 517 / [clipped]; Google Lyon LN69JIR37F8C PA517, corners 517 / 518",
+      "found": "No difference from our Latin. Left edge of col. 517 blotted, right edge of col. 518 clipped on the archive; whole on Lyon. VL 1-19 and NOTA a recovered."
+    },
+    {
+      "from": "0519A",
+      "to": "0520D",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "n298",
+      "source": "archive n298, corners 519 / 5[2]0 blotted; Google Lyon LN69JIR37F8C PA519, corners 519 / 520",
+      "found": "No difference from our Latin. VL 1-24 and 19* recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0521A",
+      "to": "0522D",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "n299",
+      "source": "archive n299, corners 521 / [clipped]; Google Lyon LN69JIR37F8C PA521, corners 521 / 522",
+      "found": "No difference from our Latin. Right edge of col. 522 clipped on the archive, whole on Lyon. VL 1-35 recovered (2-3 is one joined note, two rows). NOTAE: checked zero."
+    },
+    {
+      "from": "0523A",
+      "to": "0524B",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "n300",
+      "source": "archive n300, corners 523 / [clipped]; Google Lyon LN69JIR37F8C PA523, corners 523 / 524",
+      "found": "No difference from our Latin. Read to the end of Book I. VL 1-10 and 3*, NOTA a recovered. Keys 11-14 and NOTA b belong to Book II and are left."
+    }
+  ]
+}

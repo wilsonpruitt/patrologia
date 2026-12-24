@@ -9,3 +9,8 @@ reports, then EVERY chunk of the round, Latin beside English. Not a sample.
 5. Coordinator ruling 5 (0470C) and the `nihil aliud nisi` ruling are yours to apply.
 Edit `src/english/90011/*.md` directly. Write `translate/eriugena-e9-periphyseon/HARMONISE-<round>.md` (every replacement class with counts; findings; open questions) and add `## R<n>` to `GLOSSARY.md`: the settled list the next stints follow, short.
 Do not run chunk-work or inject-plate-notes; do not touch `data/`, `src/latin/` or scripts. No sub-agents, commits, paid API; no existing English of this work, ever. Final reply ≤ 40 lines: decisions needed first.
+
+## Round 2 (Book I, chunks 0019–0030)
+All of the above, plus: the finished Book must read as one hand, so check every § R1 row over all 31 chunks by script and by eye at the hits. The coordinator's edits since R1 (RUN.md: 0439, 0444B, 0459C, 0467C, 0470C, 0491D, 0498B) stand.
+`[cj:]` form: the English renders the PRINTED words and the marker follows; check all of them. Close the glossary: write `## R2` as THE list for Books II–V (replacing § R1 row by row where it changes), short and complete.
+End with a list of the ten passages in Book I you would most want a second reader to test, and why.
