@@ -1,0 +1,18 @@
+{
+  "_note": "Stint-scoped plate reads for 90013 chunks 0021-0026 (stint S16). Merge into data/plate-reads.json. Notes: data/briefs/90013-PLATE-NOTES-S16.tsv (177 rows, 3 vl-prose). Nothing injected.",
+  "series": "pl",
+  "volume": 122,
+  "scan": "archive.org patrologiaecurs113unkngoog, page/n<LEAF>.jpg",
+  "page_map": "PAGE-MAP.tsv; leaf = (odd column + 75)/2 to 687, (odd column + 73)/2 from 691; 689/690 is not in the archive scan.",
+  "second_witness": "Google Books Lyon LN69JIR37F8C: every page of the range, text and foot, read by eye. Word level only.",
+  "reads": [
+    {"from": "0679C", "to": "0680D", "depth": "full", "date": "2026-12-24", "page": "n377", "source": "archive n377, corners (cut off) / 680; Google Lyon LN69JIR37F8C PA679", "found": "No word differs from our Latin. VL 12-30 recovered; 1-11 left to S15. NOTAE: checked zero."},
+    {"from": "0681A", "to": "0682D", "depth": "full", "date": "2026-12-24", "page": "n378", "source": "archive n378, corners 681 / 682; Lyon PA681", "found": "No word differs; 0682C et non ipse esse confirmed on both. VL 1-26 recovered; key 16 stands on the archive only. NOTAE: checked zero."},
+    {"from": "0683A", "to": "0684D", "depth": "full", "date": "2026-12-24", "page": "n379", "source": "archive n379, corners 683 / 684; Lyon PA683", "found": "No word differs. VL 1-22 recovered. NOTAE: checked zero."},
+    {"from": "0685A", "to": "0686D", "depth": "full", "date": "2026-12-24", "page": "n380", "source": "archive n380, corners (cut off) / 686; Lyon PA685; foot also on Michigan, Princeton, Barcelona QpILKAEcuo0C and Penn State L77UAAAAMAAJ", "found": "No word differs. VL 1-27 recovered; the text of 25 and 26 is broken off on the earlier state of the plate and dropped on the later. NOTAE: checked zero."},
+    {"from": "0687A", "to": "0688D", "depth": "full", "date": "2026-12-24", "page": "n381", "source": "archive n381, corners 687 / 688; Lyon PA687", "found": "No word differs. MAG. named twice running (0686A-0688A) on both copies. VL 1-24 recovered. NOTAE: checked zero."},
+    {"from": "0689A", "to": "0690D", "depth": "full", "date": "2026-12-24", "page": "PA689", "source": "Google Lyon LN69JIR37F8C PA689, corners 689 / 690 (not in the archive scan); lower half also on Michigan and Princeton. Word level only", "found": "No word differs. VL 1-26 recovered. NOTAE: checked zero."},
+    {"from": "0691A", "to": "0692D", "depth": "full", "date": "2026-12-24", "page": "n382", "source": "archive n382, corners 691 / 692; Lyon PA691", "found": "No word differs. VL 1-24 recovered. NOTAE: checked zero."},
+    {"from": "0693A", "to": "0693C", "depth": "full", "date": "2026-12-24", "page": "n383", "source": "archive n383, corners 693 / 694; Lyon PA693", "found": "No word differs. VL 1-9 recovered; 10-35 left to S17. NOTAE: checked zero."}
+  ]
+}
