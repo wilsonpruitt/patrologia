@@ -18,7 +18,7 @@ Queue E9, stint S01 (Opus), 2026-12-23. The editor's title, sigla and Monitum, t
 - **0439 bull, *ea nobis differant resignare*.** So printed on all three copies: the subjects are to "put off" handing the book over, though the bull demands it within fifteen days. Rendered as printed with `[cj: *differant*; read *non differant*]`. ⚑ needs a person: a one-word conjecture resting on the sense of the bull itself. The rest of the period (*in omnes, qui … incurrisse*) has no governing verb and is rendered as it stands.
 - **0439 *novi tamen forte plus quam expediat amatores*:** "lovers of the new, yet perhaps more than is expedient", word for word.
 - **0439 note (a).** A locator, but keyed as a NOTA, so `fn` with `[nt:]` as the brief rules. Year read *1225*; the first figure of the page (*514*) is worn on all copies and flagged in the TSV.
-- **0441 *Angelus cum Scoto*.** The plate prints *Angelus*; it means *Anglus*, William of Malmesbury. English "The Englishman" (E12, coordinator's ruling); no marker.
+- **0441 *Anglus cum Scoto*: E11.** Our file and the Lyon copy print *Anglus* (William of Malmesbury), which is right; the archive copy, in patched type, prints *Angelus*. English "The Englishman".
 - **0441A *intentionem ejus superant*:** "surpass its intention", the word shipped 9180 has for *meam et tuam superat intentionem*: the mind's straining, not its purpose. Again 0448D.
 - **0441B *per differentias in species*, 0442A *formarum*:** the four are "species", then "forms", as he changes the word.
 - **0441B *aut sicubi libet*:** "or, if it please thee anywhere". Codex A has *si*. As printed.
@@ -30,7 +30,7 @@ Queue E9, stint S01 (Opus), 2026-12-23. The editor's title, sigla and Monitum, t
 - **0443C *visus et orbitas*:** "sight and bereavement". CD have *orbatus*. "Blindness" would say what he means but is *caecitas*.
 - **0443C *nec prae eminentiae suae existentiae*:** *prae* needs *eminentia*; one letter, no variant given. Sense rendered, "on account of the eminence of its existence" (E12).
 - **0444A, 0444C *novissimus*:** "the final one", since *ultima* "last" stands in the same passage and *infimus* is "lowest". The versions (E8) have "newest" for it, which would mislead here. ⚑
-- **0444B *in supra sursum negatione terminatur*:** "terminated in the negation above upward", word for word.
+- **0444B *in suprema sursum negatione terminatur*: E11.** Our file and the Lyon copy (the earlier state of the plates) print *suprema*; the archive, Michigan and Princeton copies (the corrected state) print *supra*. *suprema* construes and is followed: "bounded in the highest negation upward".
 - **0446A *in Exemero suo*:** *Exemerum*, italic; Floss's note 22* says the codices have *Examero*. Augustine's words (*De Genesi ad litteram*) are not a word-for-word quotation; wording not checked further.
 - **0446B *super omne, quod dicitur et intelligitur*,** "the Apostle", italic: no verse has these words (cf. Eph 1:21, 3:20). Rendered as printed; no `[var:]`, since no single verse is quoted.
 - **0446B *intellectum Domini* and *omnem intellectum*:** "intellect" both times: his argument (*omnem intellectum exuperat*) is made from that word. `[var:]` on both.

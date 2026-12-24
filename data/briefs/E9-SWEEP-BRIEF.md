@@ -12,3 +12,7 @@ against `~/latin-lm/data/wordfreq.pkl` with this text's own words, all of 9177, 
 - Sub-agents for reading strips: at most 3 at once, Sonnet; no other delegation. No commit, push, deploy or paid API; do not run chunk-work; touch nothing in `src/`, `data/`, `scripts/`.
 Deliver in `translate/eriugena-e9-periphyseon/`: `LETTER-SWEEP-<Book>.md` + `.tsv`, `reports/SWEEP-PATCHES-<Book>.json` (list of {col, find, replace, why}). Reply: counts per verdict, the
 sense-changing rows quoted, what the method cannot see, anything odd about the plate.
+
+## Added after Book I (binds for Books II–V)
+**The base is Google Lyon `LN69JIR37F8C` (`pg=PA<odd col>`), the earlier state of the plates, which our TEI follows.** The archive scan, Michigan and Princeton share a later, corrected state. A difference counts as P only if Lyon differs from
+our file, or if Lyon = our file but the reading does not construe and the later state's does (say which). Where Lyon = our file and it construes: no patch, one row `state` in the TSV. Book I: 18 of 29 patches had to be withdrawn for want of this.

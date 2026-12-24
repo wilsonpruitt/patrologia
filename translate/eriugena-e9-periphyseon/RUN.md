@@ -37,3 +37,7 @@ Turn counts equal the setup's (Book I 183 / 185, with M. 0494A, 0512B and D. 049
 - **Harmonise R1 DONE** (`HARMONISE-R1.md`, GLOSSARY § R1: 181 replacements in 18 chunks). Coordinator: 0459C `[cj: non reperiatur; read reperiatur]` applied (the double *non* reverses the argument; both printings);
   *cognitio* "cognition" (E3 + 9179 bind; replaces ruling 7); *conditio* "founding" for the act, "condition" for a state; "last", "seek", "exceed", "other than", *universitas* "totality": as applied.
 - **Round 2 opened:** S04, S05 (Opus), bound by GLOSSARY § R1 and H; Lyon `LN69JIR37F8C` = default second copy.
+- **LYON CHECK DONE** (0.23M, `reports/LYON-CHECK-I.md`): NOT another typesetting (S03's guess corrected): **Lyon is an earlier state of the same 1853 plates; the archive scan, Michigan and Princeton are a later state with plate
+  corrections, some of them wrong** (*Anglus* → *Angelus*; *suprema* → *supra*). (Order of states = inference.) Our TEI follows Lyon at 21 of 21 differing spots. Lyon has all six leaves the archive lacks.
+  E11 applied: 18 sweep patches withdrawn, 22 stand (6 of S02's and S01's layout row included). English corrected at 0444B ("in the highest negation upward"), 0467C, 0439. ⬜ RE-CHUNK 90011 when S04 and S05 are both in.
+  ⚑ **Books II–V: sweep against LYON first** (base), the archive scan second, for letters; 575 px does not decide Greek accents, ξ/ζ, m/n or l/t.

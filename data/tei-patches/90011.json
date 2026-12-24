@@ -1,6 +1,6 @@
 {
  "idno": "90011",
- "note": "Book I of 9177 (piece, cut div): applied to the slice. Layout patches by the coordinator 2026-12-23; letter patches from the sweep follow.",
+ "note": "Book I of 9177 (piece, cut div): applied to the slice. Layout patches by the coordinator 2026-12-23; letter patches from the sweep follow. 2026-12-23 LYON CHECK (reports/LYON-CHECK-I.md): Lyon = the earlier state of the plates, which this TEI follows at 21 of 21 differing spots; 18 sweep patches toward the later state WITHDRAWN (E11: the earlier reading construes, or the point is indifferent); kept where the earlier state does not construe: affirmat, transferre, ceteraeque, qualitates, exuperant.",
  "patches": [
   {
    "col": "0439",
@@ -27,40 +27,10 @@
    "why": "speaker turn given its own paragraph (irregular mark M./D., so on the TEI; layout only)"
   },
   {
-   "col": "0439",
-   "find": "prae se ferunt. Modo\nenim",
-   "replace": "prae se ferunt Modo\nenim",
-   "why": "439.r1: no full stop printed after ferunt (wide gap before Modo); archive and Michigan agree"
-  },
-  {
-   "col": "0441",
-   "find": "Anglus cum Scoto",
-   "replace": "Angelus cum Scoto",
-   "why": "441.r2: plate Angelus on both copies; the setup's TEXT-CHECK noted that the TEI Anglus construes (E11), so the editor may keep it as a variant; the plate reading is Angelus"
-  },
-  {
-   "col": "0444B",
-   "find": "ipse vero in\nsuprema sursum",
-   "replace": "ipse vero in\nsupra sursum",
-   "why": "443.532: plate supra"
-  },
-  {
-   "col": "0445B",
-   "find": "Tertius specialiter in his, quae partim",
-   "replace": "Tertius specialiter in his quae partim",
-   "why": "445.114: no comma printed after his (only a raised key)"
-  },
-  {
    "col": "0446B",
    "find": "quod ipse est, affirma\nesse",
    "replace": "quod ipse est, affirmat\nesse",
    "why": "445.522: plate affirmat esse (sense: the TEI drops the verb ending)"
-  },
-  {
-   "col": "0446B",
-   "find": "ac sanctae autoritatis",
-   "replace": "ac sanctae auctoritatis",
-   "why": "445.543: plate auctoritatis"
   },
   {
    "col": "0447A",
@@ -69,82 +39,16 @@
    "why": "447.76: plate exuperant (also found in setup TEXT-CHECK)"
   },
   {
-   "col": "0449D",
-   "find": "Maximus ait: <hi>Quodcunque",
-   "replace": "Maximus ait: <hi>Quodcumque",
-   "why": "449.383: plate Quodcumque, clear at 2x"
-  },
-  {
-   "col": "0450A",
-   "find": "apparere, ita</hi>, <hi>ut in",
-   "replace": "apparere, ita</hi> <hi>ut in",
-   "why": "449.495: no comma after ita (only a raised key)"
-  },
-  {
-   "col": "0455C",
-   "find": "Spiritum Sanctum\nintelligi",
-   "replace": "Spiritum sanctum\nintelligi",
-   "why": "455.307: lowercase s on both copies"
-  },
-  {
-   "col": "0460A",
-   "find": ">Θέω,</foreign>",
-   "replace": ">θέω,</foreign>",
-   "why": "459.412: lowercase theta on both copies"
-  },
-  {
-   "col": "0460A",
-   "find": "scriptum est; <hi>Velociter",
-   "replace": "scriptum est: <hi>Velociter",
-   "why": "459.442: plate prints a colon (spaced), both copies"
-  },
-  {
    "col": "0461B",
    "find": "maluimus tranferre.\nDISC.",
    "replace": "maluimus transferre.\nDISC.",
    "why": "461.144: plate transferre (also setup TEXT-CHECK)"
   },
   {
-   "col": "0462B",
-   "find": "Proinde, ut arbitror,\nfateri",
-   "replace": "Proinde, ut arbitror.\nfateri",
-   "why": "461.523: plate full point, both copies (the sentence reads on)"
-  },
-  {
    "col": "0464C",
    "find": "justitia\nceteraque virtutes",
    "replace": "justitia\nceteraeque virtutes",
    "why": "463.582: plate ceteraeque, both copies"
-  },
-  {
-   "col": "0467C",
-   "find": "amantis et amati, siquidem",
-   "replace": "amantis et amati siquidem",
-   "why": "467.214: no comma printed after amati, both copies"
-  },
-  {
-   "col": "0471B",
-   "find": "dicitur solummodo, et aliud",
-   "replace": "dicitur solum modo, et aliud",
-   "why": "471.140: plate has a word gap solum modo, both copies (m of modo blotted)"
-  },
-  {
-   "col": "0472B",
-   "find": "vocatur, et numeros in species,",
-   "replace": "vocatur. numeros in species,",
-   "why": "471.541 + 471-11: plate prints a point after vocatur and no et (only a raised key stands there); both copies. Whether numeros begins with a capital was not decidable; the replace keeps lowercase"
-  },
-  {
-   "col": "0472B",
-   "find": "non quod ipse colligat;\nnatura",
-   "replace": "non quod ipse colligat,\nnatura",
-   "why": "471.559: plate comma, both copies"
-  },
-  {
-   "col": "0481D",
-   "find": "in quo comprehenditur comprehensum.\nSub",
-   "replace": "in quo comprehenditur comprehensum\nSub",
-   "why": "481.340: no point after comprehensum on either copy"
   },
   {
    "col": "0486B",
@@ -189,16 +93,46 @@
    "why": "501.733: plate na-|tura, both copies"
   },
   {
-   "col": "0508D",
-   "find": "quae, rerum veritatem",
-   "replace": "quae rerum veritatem",
-   "why": "507.696: no comma after quae (raised key), both copies"
+   "col": "0459A",
+   "find": "aut per qualitales naturales",
+   "replace": "aut per qualitates naturales",
+   "why": "n266 + Michigan PA459: qualitates, both copies; our file's own slip (l for t)"
   },
   {
-   "col": "0479B",
-   "find": "non parvum me movet\n</p>",
-   "replace": "non parvum me movet.\n</p>",
-   "why": "479.r1: period after movet on Michigan and Princeton (cols 479/480 are missing from the archive scan: a word-level, punctuation-only claim, no letter)"
+   "col": "0458D",
+   "find": ">ἑτέρουσιον,<",
+   "replace": ">ἑτερούσιον,<",
+   "why": "n265 (letters clear at 1200 px): accent on the second ου, not on ε; accent only, archive decides, Michigan too small. Low priority"
+  },
+  {
+   "col": "0460A",
+   "find": "non videns: igitur <foreign xml:lang=\"greek\">ὑπερθεός,<",
+   "replace": "non videns: igitur <foreign xml:lang=\"greek\">ὑπέρθεος,<",
+   "why": "n266: accent on ε, clear; Michigan agrees as far as it can be read. Accent only"
+  },
+  {
+   "col": "0460A",
+   "find": "Erit igitur <foreign xml:lang=\"greek\">ὑπερθεός,<",
+   "replace": "Erit igitur <foreign xml:lang=\"greek\">ὑπέρθεος,<",
+   "why": "as the last"
+  },
+  {
+   "col": "0460B",
+   "find": ">ὑπερσόφος,<",
+   "replace": ">ὑπέρσοφος,<",
+   "why": "n266: accent on ε, clear. Accent only"
+  },
+  {
+   "col": "0463A",
+   "find": "πρός τι, κεῖσθαι, ἕζις,",
+   "replace": "πρός τι, κεῖσθαι, ἕξις,",
+   "why": "n268: the third letter is a stack of three short strokes, the skeleton of ξ, not ζ; ἕζις is no word, ἕξις is *habitus*. Settles SETTLE row 463.60"
+  },
+  {
+   "col": "0450A",
+   "find": "esse [humana</hi> ] <hi>natura",
+   "replace": "esse [humana] natura",
+   "why": "S01: one italic run on the plate; layout only"
   }
  ]
 }

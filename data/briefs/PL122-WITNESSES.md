@@ -158,3 +158,6 @@ in the *Commentatio* — prefatory matter, not an Eriugena work.
 
 ## Addendum 2026-12-23 (E9 sweep): the right edge
 The archive copy AND Princeton `YkVOAAAAYAAJ` both lose the last 1–5 letters of right-column lines in cols 441–524; **Michigan `AXTYAAAAMAAJ` is clean to the edge** (43 pages fetched). Prefer Michigan there.
+
+## Addendum 2026-12-23 (later): two STATES of the plates
+**Lyon `LN69JIR37F8C` = an earlier, uncorrected state; archive, Michigan, Princeton = a later one** (13 pages compared, 12 line for line the same setting; 21 readings differ; the TEI follows Lyon at all 21). Three later-state copies agreeing are ONE witness. See `translate/eriugena-e9-periphyseon/reports/LYON-CHECK-I.md`.
