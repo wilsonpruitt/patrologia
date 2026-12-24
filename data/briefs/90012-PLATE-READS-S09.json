@@ -1,0 +1,91 @@
+{
+  "_note": "Stint-scoped plate reads for 90012 chunks 0020-0025 (stint S09). Merge into data/plate-reads.json. Notes: data/briefs/90012-PLATE-NOTES-S09.tsv (147 rows: 144 vl, 3 vl-prose). Nothing injected.",
+  "series": "pl",
+  "volume": 122,
+  "scan": "archive.org patrologiaecurs113unkngoog, page/n<LEAF>.jpg",
+  "page_map": "PAGE-MAP.tsv; +77.",
+  "second_witness": "Google Books Lyon LN69JIR37F8C, every page whole. Michigan AXTYAAAAMAAJ: the foot of PA577-PA591 by OCR.",
+  "reads": [
+    {
+      "from": "0576C",
+      "to": "0576D",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "n326",
+      "source": "archive n326, corners 575 / 576; Google Lyon LN69JIR37F8C PA575, corners 575 / 576",
+      "found": "No word differs. VL 18 only (after the seam); 1-17 and NOTA a are S08's."
+    },
+    {
+      "from": "0577A",
+      "to": "0578D",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "n327",
+      "source": "archive n327, corners clipped / 578; Google Lyon LN69JIR37F8C PA577, corners 577 / 578",
+      "found": "No word differs. VL 1-18 recovered. Left edge clipped on the archive, whole on Lyon. NOTAE: checked zero."
+    },
+    {
+      "from": "0579A",
+      "to": "0580D",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "n328",
+      "source": "archive n328, corners 579 / 580; Google Lyon LN69JIR37F8C PA579, corners 579 / 580",
+      "found": "No word differs. VL 1-13 recovered. End of 0579D worn on Lyon (esse ... similitudinem), clear on the archive, which has a colon after esse. NOTAE: checked zero."
+    },
+    {
+      "from": "0581A",
+      "to": "0582D",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "n329",
+      "source": "archive n329, corners clipped / 582; Google Lyon LN69JIR37F8C PA581, corners 581 / 582",
+      "found": "No word differs. VL 1-23 recovered. Left edge clipped on the archive, whole on Lyon. NOTAE: checked zero."
+    },
+    {
+      "from": "0583A",
+      "to": "0584D",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "n330",
+      "source": "archive n330, corners 583 / 584; Google Lyon LN69JIR37F8C PA583, corners 583 / 584",
+      "found": "One Greek accent differs from our Latin: 0584A periz- without circumflex (patch). VL 1-18 recovered. Right line-ends blotted on the archive, whole on Lyon. NOTAE: checked zero."
+    },
+    {
+      "from": "0585A",
+      "to": "0586D",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "n331",
+      "source": "archive n331, corners 585 / 586; Google Lyon LN69JIR37F8C PA585, corners 585 / 586",
+      "found": "One letter differs: 0585A illius (our Latin ilius; patch). VL 1-27 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0587A",
+      "to": "0588D",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "n332",
+      "source": "archive n332, corners 587 / 588; Google Lyon LN69JIR37F8C PA587, corners 587 / 588",
+      "found": "No word differs. VL 1-19 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0589A",
+      "to": "0590D",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "n333",
+      "source": "archive n333, corners clipped / 590; Google Lyon LN69JIR37F8C PA589, corners 589 / 590",
+      "found": "No word differs. VL 1-17 recovered. Left edge clipped on the archive, whole on Lyon. NOTAE: checked zero."
+    },
+    {
+      "from": "0591A",
+      "to": "0591D",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "n334",
+      "source": "archive n334, corners 591 / 592; Google Lyon LN69JIR37F8C PA591, corners 591 / 592",
+      "found": "No word differs. VL 1-11 recovered; 12-29 (col. 592) left to S10. NOTAE: checked zero."
+    }
+  ]
+}

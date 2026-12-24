@@ -1,0 +1,82 @@
+{
+  "_note": "Stint-scoped plate reads for 90012 chunks 0026-0030 (stint S10). Merge into data/plate-reads.json. Notes: data/briefs/90012-PLATE-NOTES-S10.tsv (149 rows: 148 vl, 1 vl-prose). Nothing injected.",
+  "series": "pl",
+  "volume": 122,
+  "scan": "archive.org patrologiaecurs113unkngoog, page/n<LEAF>.jpg",
+  "page_map": "PAGE-MAP.tsv; +77. 601/602 is missing from the scan.",
+  "second_witness": "Google Books Lyon LN69JIR37F8C, every page. Word level only. Michigan AXTYAAAAMAAJ compared by OCR for every page, read by eye at the feet of 593, 595, 601 and at 0601A.",
+  "reads": [
+    {
+      "from": "0592A",
+      "to": "0592D",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "n334",
+      "source": "archive n334, corners 591 / 592; Google Lyon LN69JIR37F8C PA591, corners 591 / 592",
+      "found": "No word differs from our Latin. VL 12-29 recovered; 1-11 left to S09. NOTAE: checked zero."
+    },
+    {
+      "from": "0593A",
+      "to": "0594D",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "n335",
+      "source": "archive n335, corners clipped / 594; Google Lyon LN69JIR37F8C PA593, corners 593 / 594",
+      "found": "0593A ets (for est) so on Lyon. 1-20 recovered. Left edge clipped on the archive, whole on Lyon. NOTAE: checked zero."
+    },
+    {
+      "from": "0595A",
+      "to": "0596D",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "n336",
+      "source": "archive n336, corners 595 / 596; Google Lyon LN69JIR37F8C PA595, corners 595 / 596",
+      "found": "Three differences, patches pending: 0595A σοφῷ (ours σόφῳ), 0595C eum (ours cum), 0595D in corpore (ours lacks in). VL 1-18 recovered; key 14 stands twice in the text. NOTAE: checked zero."
+    },
+    {
+      "from": "0597A",
+      "to": "0598D",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "n337",
+      "source": "archive n337, corners 597 / 598; Google Lyon LN69JIR37F8C PA597, corners 597 / 598",
+      "found": "No word differs from our Latin. VL 1-18 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0599A",
+      "to": "0600D",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "n338",
+      "source": "archive n338, corners 599 / 600; Google Lyon LN69JIR37F8C PA599, corners 599 / 600",
+      "found": "No word differs from our Latin. VL 1-20 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0601A",
+      "to": "0602D",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "PA601",
+      "source": "not in the archive scan; Google Lyon LN69JIR37F8C PA601, corners 601 / 602; Michigan AXTYAAAAMAAJ PA601 for the foot and 0601A. Word level only",
+      "found": "No word differs from our Latin. 0601A nam secundum naturam on both. VL 1-23 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0603A",
+      "to": "0604D",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "n340",
+      "source": "archive n340, corners 603 / 604; Google Lyon LN69JIR37F8C PA603, corners 603 / 604",
+      "found": "No word differs from our Latin. VL 1-26 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0605A",
+      "to": "0605B",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "n341",
+      "source": "archive n341, corners 605 / 606; Google Lyon LN69JIR37F8C PA605, corners 605 / 606",
+      "found": "No word differs from our Latin. VL 1-6 recovered; 7-21 left to S11. NOTAE: checked zero."
+    }
+  ]
+}

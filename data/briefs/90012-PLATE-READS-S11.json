@@ -1,0 +1,82 @@
+{
+  "_note": "Stint-scoped plate reads for 90012 chunks 0031-0035 (stint S11). Merge into data/plate-reads.json. Notes: data/briefs/90012-PLATE-NOTES-S11.tsv (157 rows, all vl). Nothing injected.",
+  "series": "pl",
+  "volume": 122,
+  "scan": "archive.org patrologiaecurs113unkngoog, page/n<LEAF>.jpg",
+  "page_map": "PAGE-MAP.tsv; +77 to 611/612, 613/614 missing, +75 after.",
+  "second_witness": "Google Books Lyon LN69JIR37F8C: every page of the range, text and foot, read by eye and run by OCR. Word level only. Michigan AXTYAAAAMAAJ by OCR for every page, by eye at 613/614.",
+  "reads": [
+    {
+      "from": "0605C",
+      "to": "0606D",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "n341",
+      "source": "archive n341, corners 605 / 606; Google Lyon LN69JIR37F8C PA605, corners 605 / 606",
+      "found": "No word differs from our Latin. VL 7-21 recovered; 1-6 (0605A-B) left to S10. The 6 of key 6 stands at ignis, 0605B. NOTAE: checked zero."
+    },
+    {
+      "from": "0607A",
+      "to": "0608D",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "n342",
+      "source": "archive n342, corners 607 / 608; Google Lyon PA607, corners 607 / 608",
+      "found": "No word differs. VL 1-25 recovered. The line restored at 0607C (non aliter intelligeremus, nisi trium substantiarum) seen on archive, Lyon and Michigan. NOTAE: checked zero."
+    },
+    {
+      "from": "0609A",
+      "to": "0610D",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "n343",
+      "source": "archive n343, corners 609 / 610; Google Lyon PA609",
+      "found": "No word differs except 0610D, where Lyon prints posse and the archive nosse as ours. VL 1-19 recovered. 0610A sumus. Lyon, sumus, archive. NOTAE: checked zero."
+    },
+    {
+      "from": "0611A",
+      "to": "0612D",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "n344",
+      "source": "archive n344, corners 611 / 612; Google Lyon PA611",
+      "found": "No word differs. VL 1-20 recovered. Section number 34 on the archive, 54 on Lyon. NOTAE: checked zero."
+    },
+    {
+      "from": "0613A",
+      "to": "0614D",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "PA613",
+      "source": "leaf not in the archive scan; Google Lyon LN69JIR37F8C PA613 and Michigan AXTYAAAAMAAJ PA613, corners 613 / 614 on both",
+      "found": "No word differs. VL 1-17 recovered. No letter-level claim. NOTAE: checked zero."
+    },
+    {
+      "from": "0615A",
+      "to": "0616D",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "n345",
+      "source": "archive n345, corners 615 / 616; Google Lyon PA615",
+      "found": "One word space: 0615B infecundum closed up on archive, Lyon and Michigan (ours: in fecundum). VL 1-30 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0617A",
+      "to": "0618D",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "n346",
+      "source": "archive n346, corners 617 / 618; Google Lyon PA617",
+      "found": "No word differs. VL 1-30 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0619A",
+      "to": "0620A",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "n347",
+      "source": "archive n347, corners 619 / 620; Google Lyon PA619, corners 619 / 620",
+      "found": "No word differs. VL 1 recovered; 2-21 (Book III) left. NOTAE: checked zero."
+    }
+  ]
+}

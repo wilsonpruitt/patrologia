@@ -18,3 +18,7 @@ End with a list of the ten passages in Book I you would most want a second reade
 ## Round 3 (Book II = text 90012, chunks 0000–0019, stints S06–S08)
 Same task, `src/english/90012/`. Bound by GLOSSARY § R2 and Book I as published (`src/english/90011/`, do not edit it). Apply RUN.md rulings (a)–(j) under S06–S08. Settle Book II's own words: the Trinity list in `E9-STINT-BRIEF.md` (Book II section), the stints' ⚑ TERMS, S06/S07 across 0541B, and Maximus against shipped 9183.
 Write `HARMONISE-R3.md` and GLOSSARY `## R3` (short: what S09–S11 must follow). Final reply: decisions needed first.
+
+## Round 4 (Book II, chunks 0020–0035, stints S09–S11; then the whole Book)
+Same task. GLOSSARY §§ R2 + R3 bind. Apply RUN.md's notes under S09, S10 (k)–(m) and S11. Then check every § R3 row over all 36 chunks by script and by eye at the hits: the Book must read as one hand.
+Close the glossary: `## R4` = the short list Books III–V need beyond R2 and R3 (new or changed rows only). Write `HARMONISE-R4.md`; end it with the ten passages of Book II you would most want tested (take in R3's § 7 list), and why.

@@ -82,3 +82,10 @@ Turn counts equal the setup's (Book I 183 / 185, with M. 0494A, 0512B and D. 049
 - **Harmonise R3** (Opus) opened: 0000–0019.
 - **Harmonise R3 DONE** (0.33M; 83 replacements, 6 errors of sense; GLOSSARY § R3). Coordinator: all five decisions accepted; *incognite* → "in an uncognised way" (0564B, 0570B–C), ⚠ OWED at 9183's rebuild.
 - **Round 4: S09–S11 (Opus) opened.** S10–S11 hold the discussion of the procession (*a Patre per Filium*, 0601–0612).
+- **S09 DONE** (0.33M; 147 rows, all placed; 3 `vl-prose`; 2 `[var:]`; patches 0585A *illius*, 0584A περιζώματα ⚠ the anchor of n330 8 changes with it). Coordinator read 0578D, 0581B, 0587A, 0589B–C, 0590C–D: negatives right. 0581B: printed text construes, NO `[cj:]`, A's order in the `[nt:]` is enough.
+  For R4: *supereminere* one word (0553C "stands supereminent", 0589B "stands out above"); *caliginosus* 0590C "gloomy" against *caligo* elsewhere.
+- **S10 DONE** (0.35M; 149 rows, all placed; 2 `[cj:]`, 3 `[var:]`; patches 0595D *in*, 0595C *eum principem*, 0595A σοφῷ). Coordinator read 0592A, 0594C–D, 0601A, 0602A, 0604A–B: both `[cj:]` CONFIRMED (0592A *non rectum est dubitare*; 0601A *non secundum naturam*, with A).
+  Rulings for R4: (k) 0601A end, *non secundum naturam de Filio dicitur Filius, aut causa genita*: ours "is he called, of the Son, Son" cannot be read → "as it is not according to nature that he is called Son, or begotten cause, but …". (l) *probabiliter videas* 0604B "as probable" → "credibly" or the like, one word for the Book. (m) 0602A, 0604B statements with a question mark: stand.
+- **S11 DONE** (0.39M; 157 rows, all placed; 3 `[var:]`; patch 0615B *infecundum*). **All 36 chunks of Book II translated; round 4 = 1.08M.** Coordinator read 0606D–0607D, 0610C–D, 0611C–0612A, 0615B–C, 0619–0620.
+  0607A–B: semicolon division right (the examples forbid saying "from two"). 0610D "is ignorant that it knows itself" right. 0615B–C *et non in eis subsistens*: for the blind reader. *de Spiritu sancto*: "of" for the conception (creed), "from" elsewhere unless he weighs *de*.
+- **Harmonise R4** (Opus) opened: 0020–0035, then the whole Book against § R3.
