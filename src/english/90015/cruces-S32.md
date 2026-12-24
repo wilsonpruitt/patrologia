@@ -19,7 +19,7 @@ Plates: archive n497–n504; Google Lyon `LN69JIR37F8C` PA921–PA935, text and 
 - ⚑ **0923D** *fortassis illorum erit aeterna damnatio suae malitiae … universalis abolitio*: *damnatio* as subject, *abolitio* as predicate: their damnation will be the abolition of their malice. *fortassis* kept.
 - **0924C** *aut … destruere, aut divinam bonitatem … non ubique … regnaturam*: the second member has no verb of its own: "or that the divine goodness … is not going to reign everywhere". As loose as the Latin.
 - **0925D–0926A** God knows no evil (*nullum malum novit*), knows not the impious (*nescit*), is ignorant of (*ignorat*) what is accidental to their nature. Kept on the verbs he puts them on (§ R4). *neque causa carerent*: "nor would they lack a cause".
-- ⚑ **0926B** *omne, quod eum participat, solummodo aeternum esse*: *solummodo* taken with the subject: "only everything which partakes of him is eternal". Or: "is merely eternal", against *singulariter aeternus*.
+- ⚑ **0926B** *omne, quod eum participat, solummodo aeternum esse*: *solummodo* taken with the subject: "everything which partakes of him, and that alone, is eternal". Or: "is merely eternal", against *singulariter aeternus*.
 - **0927B** The Disciple grants it for man, and doubts of the demons.
 - **0928D** *substantia* here is Ambrose's word as Eriugena glosses it: not the nature, but "the whole consequence of his apostasy". Without that gloss (om. CF) the sentence would say that he feared for the nature.
 - **0929A** *in parte creaturae interimentur, in parte permanebunt*: "will be slain"; the subject is death, sin and malice.
@@ -68,6 +68,15 @@ Plates: archive n497–n504; Google Lyon `LN69JIR37F8C` PA921–PA935, text and 
 
 ## Scripture not marked
 0921D Matt 25:41 *Ite* (Vulg. *Discedite a me*) · 0922A 2 Cor 5:4 / 1 Cor 15:54, an echo · 0922C–D (Origen) Ps 81:6–7, Gen 6:6–7, Is 44:22 in his old Latin · 0924B, 0927A Hos 13:14, order · 0926B Ps 115:15 exact · 0926C 1 Cor 13:12 with *et* · 0927C–D (Augustine) Job 40:14 LXX, Ps 103:26 · 0928C (Ambrose) Zach 13:2, Matt 8:29 · 0929D 2 Cor 5:1 · 0930B 1 Cor 2:9 *Quia* · 0935A–B Ps 103:29–30 exact, 31, 35, echoes; Ps 1:5 without *Ideo*.
+
+## Changed in round 12 (GLOSSARY § R12 stands over TERMS below)
+- ⚑ **0926B** *omne, quod eum participat, solummodo aeternum esse*: now "everything which partakes of him, and that alone, is eternal". *solummodo* still goes with the subject, as the next question asks for (*Quid enim aeternum esse potest praeter ipsum …?*).
+- **0927C–D** Job 40:14 *initium figmenti Domini* "the beginning of the fashioning of the Lord", as the same verse at 0852B, and because Augustine argues from *finxisset* "fashioned"; *ad illudendum ei* "for the mocking of him" (0852A).
+- **0928C** *perdere nos*: "destroy us", as *perdere* with a person at 0937C; "go to ruin" is *interire*.
+- **0934B** *quibus duobus mutabilia … manere non possunt*: "the two things by which mutable things cannot" ("by which two mutable things" read as two things that change). **0934C** *nolunt*: "do not will to" ("will not" read as a future). *ex connaturalium sibi optimorum*: "from what belongs to the best connatural to them".
+- **0928D–0929A** *non in omni … interitura sit*: "it is not in every rational creature that … will go to ruin"; the denial still falls on *in omni*. The clause *non enim alia consummatio …* is set in parentheses, so that *dicentem* is joined to Origen.
+- **0930C** *jam diversitas non erit*: "there will no longer be diversity". **0929C** *ita demum … si*: "only then, if". **0922A** *rationi reluctantia*: "such as struggle against true reason". **0925A** *titubare*: "waver".
+- Commas of the print before a defining relative taken out: 0929A, 0929D, 0933B, 0933D, 0934A (2), 0934C, 0934D, 0935C (2), 0935D.
 
 ## TERMS
 ⚑ = may clash.

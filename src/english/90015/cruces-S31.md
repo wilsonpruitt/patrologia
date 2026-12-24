@@ -68,6 +68,12 @@ Plates: archive n488–n497; Google Lyon `LN69JIR37F8C` PA903–PA921, text and 
 ## Scripture not marked
 0904B Rom 8:28, from memory · 0904C John 11:25 exact · 0904D James 1:17 *de sursum* · 0905B John 12:26 *Ubi ego fuero* (Vulg. *ubi sum ego*), without *erit* · 0905C 1 Tim 6:16 *habitat* (Vulg. *inhabitat*); 1 Thess 4:16 shortened (*in nubibus obviam Christo*, without *in aera*; *cum ipso* for *cum Domino*) · 0907B–C Ps 103:24 · 0910B 1 Cor 15:28 · 0910C Acts 17:28 · 0910D John 1:14, 16:28 · 0911A Phil 2:7, an echo · 0911C John 3:13, 10:30 · 0912A Mark 16:15 · 0913A Luke 2:14 *in excelsis*, the hymn · 0915B Ps 103:29 exact · 0916C Col 3:2 exact · 0917A 2 Cor 13:1, reworked (*duorum idoneorum testium*) · 0919D Ps 104:4 exact; 1 Pet 1:12 an echo · 0920A–B Ps 138:6; Rom 11:33; Phil 4:7, inside Dionysius · 0920B–D John 1:5, 1:18 exact; Matt 11:27, order only.
 
+## Changed in round 12 (GLOSSARY § R12 stands over TERMS below)
+- ⚑ **0919D** Ps 104:4 *Quaerite Dominum … quaerite faciem ejus semper*: "Seek the Lord … seek his face always" (coordinator), and the two sentences that take the verse up (*Deum suum quaerentes*, *semper quaerunt*) with it. In 0917B and 0919A–C *quaerere* stays "search for", because *appetere* "seek" stands beside it (0919A *nunquam malum appetit … quod semper quaerit*; 0919C *quaerit et appetit*). So the link of the verse with 0919C is in the Latin, not in the English word.
+- **0905D** *non ad se contemplandam*: "founded, not that they should contemplate it" ("not to contemplate itself" could be read as the truth contemplating itself).
+- **0905A** Rom 8:29 "predestined" (Books II–IV; 0939A). **0920D** Matt 11:27 "but", as 0742C.
+- **0903A** *largitur* "lavishes" kept: "bestow" (Books I–III) is here the word of the gift, *donare*, and this is said of the thing given.
+
 ## TERMS
 ⚑ = may clash.
 

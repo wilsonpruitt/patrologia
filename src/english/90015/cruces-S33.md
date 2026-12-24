@@ -71,6 +71,16 @@ Plates: archive n504–n511; Google Lyon `LN69JIR37F8C` PA935–PA949, text and 
 ## Printing
 - **0936D** our file *moes itia*; **0943D** *possunt.,*; **0946A** *ae virtute*; **0947B** *ἀτμίδὰς*: patches. **0938A** *mysticaeque* (Lyon, our file), *mysticeque* (archive): the English follows the second. **0937D** *secundam naturam*, both copies (E12).
 
+## Changed in round 12 (GLOSSARY § R12 stands over TERMS below)
+- ⚑ **0945A–C** *pati* of both kinds of *passio*, the deified and the impious: "undergo", five times of the impious or of souls in this life, once of the just. **0945C** *justi patientur, quibus*: "the just will undergo theirs, for whom": the verb has no object in the Latin; "theirs" (their *passio*, 0945B) is supplied so that no one reads that the just will suffer.
+- ⚑ **0946C** *obnoxii* "guilty": settled so, a logged exception to "liable" (§ R4). **0941A** *exorbitata* "driven from its orbit": kept.
+- **0941B** *neque … neque … certam … auctoritatem habemus*: "we have no certain authority about this, neither … nor" ("we have certain authority about this neither of" could be read as a claim). Same denial.
+- **0936A** *et neque nunc esse, et nusquam, et nunquam, sed in*: "and that they are not now either, and are nowhere, and never, but in". **0937B** *eos videlicet, qui*: "that is" set with the clause. **0937C** *hominem secundum subsistentiam immutabilem*: "immutable" beside "man".
+- **0939A** *super omnia tempora*: "above all times" (0669C). **0941C** *nolumus*: "do not will to".
+- **0942D** *neque purior in nitidis, quam in sordibus incontaminatus*: "nor is it purer in bright things than it is uncontaminated in defilements".
+- **0944B** *manatio*: "manation", as 0920A and 9184. *ipsa videlicet natura … permanente*: "that is, while nature itself remains". **0944D** *morum*: "manners" (0533B, 0544C). **0945A** *obcaecatae per malitiam animae*: "of a soul blinded through malice": now joined to the soul, as in the Latin.
+- **0947A** *semper* with *custodit*: "always keeps".
+
 ## TERMS
 ⚑ = may clash.
 

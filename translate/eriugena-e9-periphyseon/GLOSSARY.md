@@ -637,3 +637,40 @@ New or changed rows only. §§ R2–R10 stand otherwise. These override the TERM
 | *non erit nisi* + noun | there will not be anything other than |
 | *nusquam nunquam* · *quantum incunctanter* | nowhere, never · how entirely without hesitation |
 | *corporeus, corporalis, incorporeus, incorporalis* | as § R2, kept apart always (defined 0882C) |
+
+## R12. BOOK V, SECOND PART: EVIL AND ITS PUNISHMENT (round-12 harmoniser, 2026-12-24; chunks 0015–0027). S34–S38, R13 and R14 follow this
+New or changed rows only. §§ R2–R11 stand otherwise. These override the TERMS tables in `cruces-S31`–`S33.md`. Reasons and counts: `HARMONISE-R12.md`.
+
+### Punishment and evil (§ R11's rows hold: checked at every place)
+| Latin | English |
+|---|---|
+| *poenas luere, solvere, pati* · *poena* · *supplicium* · *tormentum* · *torquere* · *cruciatus* | pay, suffer punishments · punishment · torment · torture · rack · agony |
+| *damnatio aeterna* · *puniri sinit* · *impunitus, impunibilis* | eternal damnation · allows to be punished · unpunished, unpunishable |
+| ***pati*** beside *passio* of blessed and damned alike (0945) · of the damned alone | **undergo** · suffer |
+| ***perdere*** (a person) · (a good) · *interimere* · *destruere* · *extinguere* | **destroy** · lose · slay · destroy · extinguish |
+| *malitia* · *malum* · *malus* (of men) · *impietas, impius* · *nequitia* · *vitium* · *pravus* | malice · evil · evil, "he who is evil" · impiety, impious · wickedness · vice · depraved |
+| *perversa, mala, illicita voluntas* · *incausalis* · *refrenatio* | perverse, evil, illicit will · causeless · curbing |
+| ***obnoxius*** with a dative · alone (0946C) | liable to · **guilty** |
+| *daemon, daemonium* · *figmentum Domini* (Job 40:14) · *ad illudendum ei* | demon · **fashioning of the Lord** · for the mocking of him |
+
+### Goodness, gift, the soul's motion
+| Latin | English |
+|---|---|
+| *datum, dare* · *donum, donare* · *largiri* | thing given, give · gift, bestow · **lavish** where it stands beside *donare* (0903A); otherwise bestow |
+| ***quaerere*** beside *appetere* · otherwise; Ps 104:4 | **search for** beside **seek** · seek ("Seek the Lord … seek his face always"); inquire (*quaerere de*) |
+| *bene esse* · *aeternaliter esse* · *substitutio, substituere* | being well · eternally being · establishment, establish |
+| *inhumanatus* · *susceptor* · *assumere* · *accipere* | inhumanated · him who took it up · assume, take up · receive |
+| *integer* · *integritas* · *incontaminatus* · *sordes* | entire · integrity · uncontaminated · defilements |
+| *manatio* · *manare* | **manation** · flow |
+
+### Single words
+| Latin | English |
+|---|---|
+| ***nolle*** | **do not will to** (never "will not", which reads as a future) |
+| *titubare* · *nutare* · *liquide* · *liquidus* | **waver** · totter · limpidly · liquid |
+| *reluctari* · *ita demum si* · *jam non* | struggle against · only then, if · no longer |
+| *per speciem* (2 Cor 5:7), *species* there | through sight, the sight |
+| *mores* · *exorbitare* · *praelatus Pater* (0908C) | manners · drive from its orbit · brought before us |
+| Rom 8:29 · Matt 11:27 · 1 Cor 13:12 | foreknew and **predestined** · no one … **but** the Son · through a mirror and in an enigma |
+
+**Commas:** none before a defining relative, though the Latin prints them.
