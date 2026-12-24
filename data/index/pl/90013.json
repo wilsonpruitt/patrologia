@@ -1,0 +1,270 @@
+{
+  "generated": "scripts/index-work.mjs",
+  "workIdno": 90013,
+  "textIdno": 90013,
+  "title": "De divisione naturae, liber III",
+  "authors": [
+    "Joannes Scotus Erigena"
+  ],
+  "authorsDisplay": [
+    "John Scottus Eriugena"
+  ],
+  "series": "pl",
+  "volume": 122,
+  "colFirst": "619",
+  "colLast": "742b",
+  "counts": {
+    "scripture": 0,
+    "fontes": 0,
+    "heads": 40,
+    "headnotes": 0,
+    "unparsed": 0
+  },
+  "scripture": [],
+  "fontes": [],
+  "heads": [
+    {
+      "la": "INCIPIT LIBER TERTIUS.",
+      "column": "619",
+      "chunk": 0,
+      "en": "HERE BEGINS THE THIRD BOOK ."
+    },
+    {
+      "la": "2.",
+      "column": "627c",
+      "chunk": 2,
+      "en": "2."
+    },
+    {
+      "la": "3.",
+      "column": "628c",
+      "chunk": 3,
+      "en": "3."
+    },
+    {
+      "la": "4.",
+      "column": "632b",
+      "chunk": 4,
+      "en": "4."
+    },
+    {
+      "la": "5.",
+      "column": "634a",
+      "chunk": 5,
+      "en": "5."
+    },
+    {
+      "la": "6.",
+      "column": "637b",
+      "chunk": 6,
+      "en": "6."
+    },
+    {
+      "la": "7.",
+      "column": "638c",
+      "chunk": 6,
+      "en": "7."
+    },
+    {
+      "la": "8.",
+      "column": "638d",
+      "chunk": 7,
+      "en": "8."
+    },
+    {
+      "la": "9.",
+      "column": "642a",
+      "chunk": 8,
+      "en": "9."
+    },
+    {
+      "la": "10.",
+      "column": "649c",
+      "chunk": 10,
+      "en": "10."
+    },
+    {
+      "la": "11.",
+      "column": "651a",
+      "chunk": 11,
+      "en": "11."
+    },
+    {
+      "la": "12.",
+      "column": "657a",
+      "chunk": 13,
+      "en": "12."
+    },
+    {
+      "la": "13.",
+      "column": "661c",
+      "chunk": 14,
+      "en": "13."
+    },
+    {
+      "la": "14.",
+      "column": "662c",
+      "chunk": 15,
+      "en": "14."
+    },
+    {
+      "la": "15.",
+      "column": "665a",
+      "chunk": 16,
+      "en": "15."
+    },
+    {
+      "la": "16.",
+      "column": "666b",
+      "chunk": 17,
+      "en": "16."
+    },
+    {
+      "la": "17.",
+      "column": "672c",
+      "chunk": 19,
+      "en": "17."
+    },
+    {
+      "la": "18.",
+      "column": "679c",
+      "chunk": 21,
+      "en": "18."
+    },
+    {
+      "la": "19.",
+      "column": "680c",
+      "chunk": 22,
+      "en": "19."
+    },
+    {
+      "la": "20.",
+      "column": "682d",
+      "chunk": 23,
+      "en": "20."
+    },
+    {
+      "la": "21.",
+      "column": "685b",
+      "chunk": 23,
+      "en": "21."
+    },
+    {
+      "la": "22.",
+      "column": "686a",
+      "chunk": 24,
+      "en": "22."
+    },
+    {
+      "la": "23.",
+      "column": "688a",
+      "chunk": 25,
+      "en": "23."
+    },
+    {
+      "la": "24.",
+      "column": "690b",
+      "chunk": 26,
+      "en": "24."
+    },
+    {
+      "la": "25.",
+      "column": "692a",
+      "chunk": 26,
+      "en": "25."
+    },
+    {
+      "la": "26.",
+      "column": "693c",
+      "chunk": 27,
+      "en": "26."
+    },
+    {
+      "la": "27.",
+      "column": "696d",
+      "chunk": 28,
+      "en": "27."
+    },
+    {
+      "la": "28.",
+      "column": "703c",
+      "chunk": 30,
+      "en": "28."
+    },
+    {
+      "la": "29.",
+      "column": "705b",
+      "chunk": 31,
+      "en": "29."
+    },
+    {
+      "la": "30.",
+      "column": "708a",
+      "chunk": 31,
+      "en": "30."
+    },
+    {
+      "la": "31.",
+      "column": "708b",
+      "chunk": 32,
+      "en": "31."
+    },
+    {
+      "la": "32.",
+      "column": "710b",
+      "chunk": 33,
+      "en": "32."
+    },
+    {
+      "la": "33.",
+      "column": "715c",
+      "chunk": 34,
+      "en": "33."
+    },
+    {
+      "la": "34.",
+      "column": "722a",
+      "chunk": 36,
+      "en": "34."
+    },
+    {
+      "la": "35.",
+      "column": "723b",
+      "chunk": 37,
+      "en": "35."
+    },
+    {
+      "la": "36.",
+      "column": "727d",
+      "chunk": 39,
+      "en": "36."
+    },
+    {
+      "la": "37.",
+      "column": "732b",
+      "chunk": 40,
+      "en": "37."
+    },
+    {
+      "la": "38.",
+      "column": "734b",
+      "chunk": 41,
+      "en": "38."
+    },
+    {
+      "la": "39.",
+      "column": "736c",
+      "chunk": 42,
+      "en": "39."
+    },
+    {
+      "la": "40.",
+      "column": "739d",
+      "chunk": 43,
+      "en": "40."
+    }
+  ],
+  "headnotes": [],
+  "unparsed": [],
+  "proseNotes": []
+}

@@ -32,7 +32,7 @@ Plates: archive n383–n391; Google Lyon `LN69JIR37F8C` PA693–PA709, text and 
 - **0707B** *omnem contigua includeret Epirum*: Basil's Greek speaks of the mainland (ἤπειρος). He writes the country's name, and the English keeps it.
 - **0707C** *pelagos*, *pelagus*: "open sea", against *mare* "sea".
 - **0707C–D** *congregatio*, *collectio*: both "gathering"; one sentence has both.
-- **0708A** *cava omnia undarum tunc plana*: "all the hollows, then plains of waves". *plena* ("then full of waves") is what one expects, but he takes up the pair himself just below, *per cava et plana terrarum*. No marker.
+- **0708A** *cava omnia undarum tunc plana*: "all the hollows, then plains of waves". *plena* ("then full of waves") is what one expects, *undarum* asks for it, and hollows are not plains; `[cj:]`. The slip came from *per cava et plana terrarum* just below.
 - **0709A** *denudatam abysso illa, qua tegebatur, in congregationem unam collectam*: *collectam* agrees with *molem*; in sense it is the abyss that is gathered (*collecta*). As printed.
 - **0709B** *generum consequentias*: "sequences of the genera".
 - **0709C** *et nunc quodque animalium*: "and now each of the animals"; *unumquodque* may stand behind it. Both copies as printed.
@@ -107,3 +107,6 @@ Changed since the entries above were written; the English and this section stand
 - **0704C** *Non enim Deus vidit nisi seipsum*: "did not see anything except himself".
 - **0706B** *et caro verbum*: "and flesh the Word".
 - *germinet* "put forth" (0704C, 0704D; so S16 at 0685B) · *factum est vespere et mane dies unus* "there was made evening and morning one day" (as S16) · 0709B *usque nunc* "until now".
+
+## After the blind read (2026-12-24)
+- **0695C** *alterum alteri superiori quidem extremitate comparata*: the simple elements were compared with the lower extreme (bodies) just before, and are now compared with the higher (spirit). `[cj: extremitati]`; codex C lacks *alterum*, which would also go.

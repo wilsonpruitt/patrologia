@@ -110,3 +110,8 @@ Changed since the entries above were written; the English and this section stand
 - **0659C** *certo corpore*: "a definite body" ("fixed" would say that it did not move).
 - **0649D** *rudis jam*: "then untaught" (was "still untaught").
 - **0661B** dashes are parentheses (ruling t). *in infinitum* "to infinity" · *connumerare* "count" · *petere* "make for".
+
+## After the blind read (2026-12-24)
+- **0658A** *quia in seipsos contemplatur*: `[cj: in seipso eos]` (cf. *in seipso considerat* just before).
+- **0658B** *non tamen extra se, sed intra eas invenit*: *intra* is an adverb beside *extra se*; *eas* is the object of *invenit*. No emendation.
+- **0661D** *in spiritu* taken with *raptis*, as at 0662B.

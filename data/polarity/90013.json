@@ -1,0 +1,11 @@
+{
+  "idno": "90013",
+  "method": "blind-opus-read-of-pair",
+  "sweep": "ad-hoc",
+  "chunksRead": 44,
+  "sites": 4,
+  "ours": 0,
+  "units": [],
+  "date": "2026-12-24",
+  "note": "E9 blind reads A/B/C (Opus) 2026-12-24, all 44 chunks; reports data/briefs/90013-BLIND-READ-{A,B,C}.md: no reversed, lost or added negation. Negation-scope sites fixed at harmonise: 0682D and 0683A (neque est hoc, hoc autem non est), 0723C (non governs caderet). 0682 'et non ipse esse': the n lost in our TEI, restored from the plate. Marked [cj:] in the print: 0629D, 0643C, 0674C, 0705C, 0707C."
+}

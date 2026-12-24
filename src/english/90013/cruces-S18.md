@@ -104,8 +104,8 @@ Roman numerals of the print are in Arabic figures; numbers in words stay in word
 
 ## After harmonising (R7)
 Changed since the entries above were written; the English and this section stand where they differ.
-- **0719D** `[cj:]` added (coordinator, bb): 400 cubits and 100 ells, as the 600 feet require. 125 paces: crux only.
-- **0723D–0724A** `[cj:]` added (coordinator, cc): read *inquirere, et*, one sentence, governed by *non satis video*. The English still renders the pointing of the print.
+- **0719D** `[cj:]` added: 400 cubits and 100 ells, as the 600 feet require. 125 paces: crux only.
+- **0723D–0724A** `[cj:]` added: read *inquirere, et*, one sentence, governed by *non satis video*. The English still renders the pointing of the print.
 - **0717B** *hoc … efficere ratio probat*: "this, reason proves, the unceasing motion of the heavenly bodies effects"; "this reason" could be misread.
 - **0721C** *certam definitionem*: "any certain definition", so that *certam* does not read as *quandam*.
 - **0723C** *si homo non peccaret, inque similitudinem … caderet*: "had not sinned, nor fallen": the *non* governs both.

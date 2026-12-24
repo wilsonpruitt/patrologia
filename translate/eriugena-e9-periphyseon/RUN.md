@@ -142,3 +142,11 @@ Turn counts equal the setup's (Book I 183 / 185, with M. 0494A, 0512B and D. 049
 - **Harmonise R7 DONE** (0.31M; 55 replacements; GLOSSARY § R7). Decisions: 1, 2 confirmed; 3 the alternative ("how much more, and not undeservedly, ought that soul … not to have been signified"); 4 "Twofold food" stays; 5 fine.
 - **INTEGRATED (coordinator):** 31 TEI patches; `data/plate-notes/90013.tsv` 1,342 rows, **1,341 placed**; reads spliced (69); verify OK, plate-gate OK; stamped. ⛔ **THE LATIN IS STAMPED: do not re-chunk or re-inject 90013.**
 - **Blind reads A (0000–0014), B (0015–0028), C (0029–0043)** (Opus): RUNNING.
+- **Blind read C DONE** (4 findings, all taken; every sum right; all `[cj:]` confirmed). 0703A "one in all, and whole in one"; 0708A new `[cj: plena]`; 0730D *prius … quam* "sooner than"; 0729A *ministrans* with the accusative.
+- **Blind read B DONE** (6 findings, all taken; 0695C as a `[cj: extremitati]`). No polarity, speaker or lost clause. ⬜ Reader's point for the About: "there was, when they were not" = "there was a time when".
+- **Blind read A DONE** (8 findings, all taken; two new `[cj:]`: 0640B *nec tamen* (parallel 0559A), 0658A *in seipso eos*).
+
+## BOOK III BUILT LOCALLY 2026-12-24 — `site/pl/122/de-divisione-naturae-liber-iii/`, preflight 13/13; DRAFT About `data/work-about.json` 90013; polarity record; RECENT line. 27 `[cj:]`, 32 `[var:]`, 2 `[ed:]` (0652B, 0688A). Coordinator viewed the head and part of § 32.
+**MEASURED COST, Book III (45.7K words): 4.97M** = Opus 4.70 (stints 3.15 · harmonise 0.90 · blind reads 0.65) + Sonnet 0.27. Opus = 103K per 1,000 words. IV ≈ 4.8M, V ≈ 6.6M all in.
+- ⬜ Wilson: DRAFT About → strip → `englishState: "ours"` on 90013 in `data/pl-pieces.json` + `--pieces-only` → last lines of Books I and II's Abouts ("Book III is here too; Books IV and V are to follow", with links) → rebuild all three → ONE deploy → push.
+- NEXT after that (Wilson's order): Maximus Letters B, C (rights), E → rebuild Maximus Vol. I → then Book IV, own go.
