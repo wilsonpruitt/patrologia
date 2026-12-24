@@ -1,0 +1,100 @@
+{
+  "_note": "Stint-scoped plate reads for 90011 chunks 0019-0024 (stint S04). Merge into data/plate-reads.json. Notes: data/briefs/90011-PLATE-NOTES-S04.tsv (167 rows: 166 vl, 1 fn). Nothing injected.",
+  "series": "pl",
+  "volume": 122,
+  "scan": "archive.org patrologiaecurs113unkngoog, page/n<LEAF>.jpg",
+  "page_map": "PAGE-MAP.tsv, leaf = (odd column + 73) / 2 for n281-n290, corners agree.",
+  "second_witness": "Google Books Lyon LN69JIR37F8C, every page whole, clean to both edges. Word level only.",
+  "reads": [
+    {
+      "from": "0490B",
+      "to": "0490D",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "n281",
+      "source": "archive n281 + Google Lyon LN69JIR37F8C PA489; archive corners [clipped] / 490; Lyon 489 / 490",
+      "found": "No word differs from our Latin. VL 12-22 recovered (1-11 are S03's). atcue 0490D on both. NOTAE: checked zero."
+    },
+    {
+      "from": "0491A",
+      "to": "0492D",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "n282",
+      "source": "archive n282 + Google Lyon LN69JIR37F8C PA491; archive corners 491 / [clipped]; Lyon 491 / 492",
+      "found": "No word differs from our Latin. VL 1-24. Lost negative 0491D [cj:]. Right-hand line ends clipped on the archive, whole on Lyon. NOTAE: checked zero."
+    },
+    {
+      "from": "0493A",
+      "to": "0494D",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "n283",
+      "source": "archive n283 + Google Lyon LN69JIR37F8C PA493; archive corners [clipped] / 494; Lyon 493 / 494",
+      "found": "No word differs from our Latin. VL 1-19. Left edge clipped on the archive, whole on Lyon. NOTAE: checked zero."
+    },
+    {
+      "from": "0495A",
+      "to": "0496D",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "n284",
+      "source": "archive n284 + Google Lyon LN69JIR37F8C PA495; archive corners 495 / [clipped]; Lyon 495 / 496",
+      "found": "No word differs from our Latin. VL 1-15, NOTA a. In-/normes 0495A without its hyphen on both."
+    },
+    {
+      "from": "0497A",
+      "to": "0498D",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "n285",
+      "source": "archive n285 + Google Lyon LN69JIR37F8C PA497; archive corners 497 / 498; Lyon 497 / 498",
+      "found": "No word differs from our Latin. VL 1-18. contuitum 0498B [cj:]. Last foot line cut on the archive, whole on Lyon. NOTAE: checked zero."
+    },
+    {
+      "from": "0499A",
+      "to": "0500D",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "n286",
+      "source": "archive n286 + Google Lyon LN69JIR37F8C PA499; archive corners 499 / [clipped]; Lyon 499 / 500",
+      "found": "No word differs from our Latin. VL 1-27. NOTAE: checked zero."
+    },
+    {
+      "from": "0501A",
+      "to": "0502D",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "n287",
+      "source": "archive n287 + Google Lyon LN69JIR37F8C PA501; archive corners [clipped] / 502; Lyon 501 / 502",
+      "found": "No word differs from our Latin. VL 1-13. Gen 1:5 [var:] 0501C. NOTAE: checked zero."
+    },
+    {
+      "from": "0503A",
+      "to": "0504D",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "n288",
+      "source": "archive n288 + Google Lyon LN69JIR37F8C PA503; archive corners 503 / [clipped]; Lyon 503 / 504; Michigan PA503 (foot)",
+      "found": "No word differs from our Latin. VL 1-23. John 14:21 read, no marker. NOTAE: checked zero."
+    },
+    {
+      "from": "0505A",
+      "to": "0506D",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "n289",
+      "source": "archive n289 + Google Lyon LN69JIR37F8C PA505; archive corners [clipped] / 506; Lyon 505 / 506",
+      "found": "No word differs from our Latin. VL 1-15 with a starred 7*. NOTAE: checked zero."
+    },
+    {
+      "from": "0507A",
+      "to": "0507A",
+      "depth": "full",
+      "date": "2026-12-23",
+      "page": "n290",
+      "source": "archive n290 + Google Lyon LN69JIR37F8C PA507; archive corners 507 / [clipped]; Lyon 507 / 508",
+      "found": "No word differs from our Latin. Only the five lines before section 63 are S04's: no key in them. VL 1-20 left to S05."
+    }
+  ]
+}

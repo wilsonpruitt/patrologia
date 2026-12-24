@@ -41,3 +41,6 @@ Turn counts equal the setup's (Book I 183 / 185, with M. 0494A, 0512B and D. 049
   corrections, some of them wrong** (*Anglus* → *Angelus*; *suprema* → *supra*). (Order of states = inference.) Our TEI follows Lyon at 21 of 21 differing spots. Lyon has all six leaves the archive lacks.
   E11 applied: 18 sweep patches withdrawn, 22 stand (6 of S02's and S01's layout row included). English corrected at 0444B ("in the highest negation upward"), 0467C, 0439. ⬜ RE-CHUNK 90011 when S04 and S05 are both in.
   ⚑ **Books II–V: sweep against LYON first** (base), the archive scan second, for letters; 575 px does not decide Greek accents, ξ/ζ, m/n or l/t.
+- **S04 DONE** (0.40M; 167 rows, all anchor; 1 `[var:]`). Coordinator: 0491D `[cj:]` CONFIRMED (the major contradicts its conclusion; the same syllogism is right eight lines up). 0498B *contuitum*: marker REMOVED (all codices), crux only.
+  0495A *Innormes*: join the Latin (S04 patches § C). 0506C *potestas* "might" stands. *ousia* in italics when he Latinises it: stands.
+  ⚑ `[cj:]` form (Pattern 18): **the English renders the PRINTED words, the marker follows them** and says what to read. 0459C and 0470C corrected to that form.
