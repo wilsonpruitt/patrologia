@@ -85,6 +85,54 @@
    "find": "sumus,</hi> \n<pb n=\"0607D\"/>\ntrinitatem",
    "replace": "sumus,</hi> \nnon aliter intelligeremus, nisi trium substantiarum\n<pb n=\"0607D\"/>\ntrinitatem",
    "why": "Our file dropped a whole line. Plate (Lyon, archive n342, Michigan): \"Ego et Pater et Spiritus sanctus unum sumus, / non aliter intelligeremus, nisi trium substantiarum / trinitatem in ejusdem essentiae unitate subsisten-/tem\". D stands beside the line \"trinitatem\". Coordinator read n342."
+  },
+  {
+   "col": "0528B",
+   "find": "ita ut nil aliud ea intelligas, nisi",
+   "replace": "ita ut nil aliud in ea intelligas, nisi",
+   "why": "S06: Lyon and archive print \"in\"; our file dropped it"
+  },
+  {
+   "col": "0554A",
+   "find": "una eadem que\nvoluntas",
+   "replace": "una eademque\nvoluntas",
+   "why": "S07: one word on the plate"
+  },
+  {
+   "col": "0584A",
+   "find": "praeter <foreign xml:lang=\"greek\">περῖζώματα,</foreign>\nmortalia",
+   "replace": "praeter <foreign xml:lang=\"greek\">περιζώματα,</foreign>\nmortalia",
+   "why": "S09: no circumflex on either copy"
+  },
+  {
+   "col": "0585A",
+   "find": "ilius, cujus imago est, imitatur",
+   "replace": "illius, cujus imago est, imitatur",
+   "why": "S09: both l’s on archive n331 and Lyon"
+  },
+  {
+   "col": "0595A",
+   "find": "teste praedicto <foreign xml:lang=\"greek\">σόφῳ</foreign>,",
+   "replace": "teste praedicto <foreign xml:lang=\"greek\">σοφῷ</foreign>,",
+   "why": "S10: archive n336"
+  },
+  {
+   "col": "0595C",
+   "find": "ideoque ignoro cum\nprincipem sacerdotum",
+   "replace": "ideoque ignoro eum\nprincipem sacerdotum",
+   "why": "S10: eum on all copies"
+  },
+  {
+   "col": "0595D",
+   "find": "Nescio ait, corpore, quoniam scio",
+   "replace": "Nescio, ait, in corpore, quoniam scio",
+   "why": "S10: our file lost \"in\"; all copies have it"
+  },
+  {
+   "col": "0615B",
+   "find": "oportere in fecundum esse",
+   "replace": "oportere infecundum esse",
+   "why": "S11: one word on all copies"
   }
  ]
 }

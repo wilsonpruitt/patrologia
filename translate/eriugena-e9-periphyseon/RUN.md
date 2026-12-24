@@ -89,3 +89,6 @@ Turn counts equal the setup's (Book I 183 / 185, with M. 0494A, 0512B and D. 049
 - **S11 DONE** (0.39M; 157 rows, all placed; 3 `[var:]`; patch 0615B *infecundum*). **All 36 chunks of Book II translated; round 4 = 1.08M.** Coordinator read 0606D–0607D, 0610C–D, 0611C–0612A, 0615B–C, 0619–0620.
   0607A–B: semicolon division right (the examples forbid saying "from two"). 0610D "is ignorant that it knows itself" right. 0615B–C *et non in eis subsistens*: for the blind reader. *de Spiritu sancto*: "of" for the conception (creed), "from" elsewhere unless he weighs *de*.
 - **Harmonise R4** (Opus) opened: 0020–0035, then the whole Book against § R3.
+- **Harmonise R4 DONE** (0.36M; 71 replacements, 3 errors of sense: 0598A *se nescit … comprehendi*, 0597A, 0589C; GLOSSARY § R4). All five decisions accepted; *probabiliter* "credibly" for Books II–V, Book I (0–) at its next rebuild. ⚠ OWED Book I: "as probable" → "credibly".
+- **INTEGRATED (coordinator):** 22 TEI patches; `data/plate-notes/90012.tsv` 1,095 rows, **1,093 placed** (n306 key 2 and NOTA a: no visible key); reads spliced (54); verify OK, plate-gate OK; stamped. ⛔ **THE LATIN IS STAMPED: do not re-chunk or re-inject 90012.**
+- **Blind reads A (0000–0012), B (0013–0024), C (0025–0035)** (Opus): RUNNING. Nobody tells them who translated.

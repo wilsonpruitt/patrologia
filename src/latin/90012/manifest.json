@@ -53,7 +53,7 @@
       "heads": [
         "2."
       ],
-      "words": 1095,
+      "words": 1096,
       "noteCount": 0,
       "incipit": "MAG. Quaternarum itaque praedictarum formarum binis in unum"
     },
@@ -290,7 +290,7 @@
       "heads": [
         "19."
       ],
-      "words": 650,
+      "words": 649,
       "noteCount": 0,
       "incipit": "DISC. Quid ergo vult quod sequitur: Et Spiritus"
     },
@@ -606,7 +606,7 @@
       "heads": [
         "28. (cont.)"
       ],
-      "words": 1253,
+      "words": 1254,
       "noteCount": 0,
       "incipit": "MAG. Esto itaque intentus, et ea, quae dicta"
     },
@@ -754,7 +754,7 @@
         "34.",
         "35."
       ],
-      "words": 1126,
+      "words": 1125,
       "noteCount": 0,
       "incipit": "DISC. De hac quaestione non nimium haesito. Quoquo"
     },
@@ -779,5 +779,20 @@
       "noteCount": 0,
       "incipit": "MAG. Causae itaque primordiales sunt, quod et in"
     }
-  ]
+  ],
+  "plateNotes": {
+    "source": "data/plate-notes/90012.tsv",
+    "rows": 1095,
+    "injected": 1093,
+    "byLayer": {
+      "cn": 0,
+      "vl": 1077,
+      "fn": 10,
+      "vl-prose": 6
+    },
+    "trimmedAnchor": 0,
+    "headAnchored": 0,
+    "skipped": 2,
+    "sequenceOk": true
+  }
 }
