@@ -129,3 +129,42 @@
   (*aut rationabilia … aut irrationabilia. Ac per hoc una species vitae est rationalis, altera irrationalis*). "Reasonable" would invent a difference. A logged exception to E22.
   *rationabiliter* "rationally"; *rationabilitas* "rationality". If a sentence sets the two against each other, log a crux.
 - All other PROPOSED rows stand for round 1; the harmoniser may move one with a reason.
+
+## R1. SETTLED by the round-1 harmoniser (2026-12-23): follow this in S04–S05 and after
+It overrides the stints' TERMS tables. Reasons and counts: `HARMONISE-R1.md`.
+
+| Latin | English |
+|---|---|
+| *ac per hoc* · *ideo, propterea* · *proinde* · *unde, hinc* | and through this · for this reason / therefore · **accordingly** · hence |
+| *nihil aliud nisi / quam* · *nihil aliud praeter* · *non aliter, alibi, aliunde nisi* | nothing other **than** · nothing other **besides** · not otherwise / nowhere else / from no other source **than** (never "nothing else", "except", "but") |
+| *verbi gratia, exempli gratia* | for example |
+| *item, similiter* · *iterum* | likewise (both) · again |
+| *Num, Numquid* · *Nonne* · *Quid enim?* · *Quid igitur?* | **Can it be that …?** (no "surely … not"; a plain question where yes is expected or *an* follows) · … not …? · For why? · What then? |
+| *velim* (+ verb) · *peto* · *quaeso* · *precor* | I would wish (thee to …) · I beg · I pray thee · I entreat |
+| *sane* · *profecto* · *utique* · *imo* | indeed ("Surely" alone as an answer) · assuredly · certainly · nay |
+| *cognoscere* · *cognitio* · *notitia* · *agnoscere* | **know** · cognition · notion · recognise |
+| *perspicere* · *percipere* · *conspicere* · *inspicere* · *intueri* · *respicere* | **see clearly** (plain "see" beside *clare, plane*) · perceive · behold · **observe**, look into (of study) · look, look upon · regard |
+| *contuitus* · *intuitus* · *obtutus* · *aspectus* | gaze · look · beholding · aspect |
+| *appetere* · *appetitus* · *desiderare* | **seek** · appetite · desire |
+| *arbitror · aestimo · existimo · puto · opinor · reor · censeo · judico* | reckon · esteem · deem · **suppose** · think · take it · **be of opinion** · judge |
+| *sententia* (a view; a legal one) · *opinio* | judgement (sentence) · opinion |
+| *suadere* · *persuadere* | **urge** · persuade ("persuaded" only where the person is the subject, 0489C) |
+| *conficere* (of argument; of things) · *concludere* (of argument; of place) | **make out** · make up; conclude · enclose |
+| *superare* · *exuperare* · *supergredi* | surpass · exceed · go beyond |
+| *terminus* · *terminare* · *finis* · *ambitus* · *novissimus, ultimus* · *extremus* | bound · **bound** · end · compass · last · **extreme** |
+| *certus* (bounds, places, times, modes) · (of knowledge) | fixed · certain (*quidam* is "a certain") |
+| *status, stare* · *motus* · *quies* · *immobilis, mobilis* · *volvi* | standing, stand · motion · repose · **immobile**, mobile · turn |
+| *incorporalis* · *incorporeus* | incorporal · incorporeal |
+| *conditio* (the act) · *conditor, conditrix* | founding · founder, foundress |
+| *per se* | through itself (never "in itself") |
+| *quodammodo* · *aliquo modo* | in a certain way · in some way |
+| *merito* · *recte* · *jure* | deservedly · rightly · by right |
+| *sermo* · *vox* | speech ("His speech runs swiftly", Ps 147), "Discourse" as a title · voice ("words" where it means terms) |
+| *caelestis* · *herba* · *spatium* · *amplitudo* / *latitudo* | **heavenly** · herb · space · amplitude / breadth |
+| *translative* · *translatio* | by transfer · transfer |
+| *ratus* · *verisimilis* · *luculenter* · *mirari* · *copula* · *pollere* | valid · like the truth · clearly · wonder · coupling · be strong in |
+| *hujusmodi* · *id genus* · *futurus* | of this kind · of that kind · future |
+| *circa* (what stands around οὐσία) · otherwise | around · about |
+| *ad aliquid* · *ad* · *sursum, deorsum* | "towards something" (the category only) · toward · upward, downward |
+| *fieri* | be made (beside *facere, creare*); come to be, come about elsewhere |
+| *abdicatio, abdicativa* · *individuus* | disavowal, disavowing · individual |

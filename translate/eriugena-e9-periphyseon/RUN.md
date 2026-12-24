@@ -34,3 +34,6 @@ Turn counts equal the setup's (Book I 183 / 185, with M. 0494A, 0512B and D. 049
   Every sweep patch is being re-tested on Lyon before it stands (`reports/LYON-CHECK-I.md`).
 9. S03's flags: *certus* "fixed", *incorporalis* "incorporal" / *incorporeus* "incorporeal", *conditio* "founding", *Num* "Can it be that …?", *concludere* enclose/conclude: accepted unless E3/E7 bind otherwise.
    *verbi gratia* AND *exempli gratia* "for example". *perspicere* "see clearly"; *percipere* "perceive". *putare* "suppose". 0486C, 0481C, 0480C as printed, cruces.
+- **Harmonise R1 DONE** (`HARMONISE-R1.md`, GLOSSARY § R1: 181 replacements in 18 chunks). Coordinator: 0459C `[cj: non reperiatur; read reperiatur]` applied (the double *non* reverses the argument; both printings);
+  *cognitio* "cognition" (E3 + 9179 bind; replaces ruling 7); *conditio* "founding" for the act, "condition" for a state; "last", "seek", "exceed", "other than", *universitas* "totality": as applied.
+- **Round 2 opened:** S04, S05 (Opus), bound by GLOSSARY § R1 and H; Lyon `LN69JIR37F8C` = default second copy.

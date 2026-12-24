@@ -54,3 +54,9 @@ No sub-agents, commits or paid API. Scratchpad: your own folder only. Do not sto
 - 0441 *Angelus cum Scoto*: the plate prints *Angelus*; it means *Anglus* (William of Malmesbury): "The Englishman", crux, no marker (S01).
 - "(cont.)" heads are the chunker's, not Migne's: keep them verbatim in the English head as in the other works.
 - Record the tokens you can see. Final reply ≤ 40 lines.
+
+## Added after round 1 (binds from S04 on; overrides the lines above where they differ)
+- **Lyon `LN69JIR37F8C` (`pg=PA<odd col>`) is the default second copy.** It looks like another printing of the page, clean to both edges, and our Latin file seems to follow it. Where Lyon and the other scans differ and
+  Lyon = our file: keep our file, note it in one crux line, no patch. A mark missing on archive, Michigan and Princeton is ONE printing's fault, not three witnesses.
+- **`GLOSSARY.md` § R1 is the settled list**, over any TERMS block in `cruces-S01..S03.md`. Read `HARMONISE-R1.md` and the English of the two chunks before your range.
+- A double or missing negative that makes him deny his own argument is reported with a proposed `[cj:]`, not silently carried.
