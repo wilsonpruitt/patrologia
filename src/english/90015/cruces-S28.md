@@ -69,6 +69,10 @@ The wording follows Book IV where the Latin is the same. The Latin differs: a fi
 ## Scripture not marked
 0861A Gen 3:22 in the edition of the Seventy, which he names · 0862D the same verse without *etiam* · 0864C Col 2:3 (order) and Isa 9:6 LXX *Angelus magni consilii*, echoes · 0864D Heb 12:29 without *noster* · 0865B John 14:6 exact · 0865C Luke 12:49 exact · 0866D 1 Cor 7:31 exact · 0871A Rom 11:36 with *et ad ipsum* added, an echo · 0871D Acts 17:28 exact · 0873A–D 4 Kings 5, 0874B Luke 17:15–18, told in his own words.
 
+## Changed in round 11 (GLOSSARY § R11 stands over TERMS below)
+- **0873C** *caelum et terra transibunt*: "pass over", as in all of Book V: see S30, 0890D.
+- **0871A** Rom 11:36 *ad ipsum*: "toward him", as Book III (0679A) and 0893B. **0873A** *effigiem*: "effigy" (0762B). **0874B** *unitus*: "united" ("made one" is *adunatus*). **0861B** *ruerit*: "fallen down" (0810B). **0861C** *temporaliter* had been left out: "live on temporally".
+
 ## TERMS
 ⚑ = may clash.
 

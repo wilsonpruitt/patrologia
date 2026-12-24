@@ -34,7 +34,7 @@ Plates: archive n473–n481; Google Lyon `LN69JIR37F8C` PA873–PA889, text and 
 - **0885C–D** *procedunt … in locis temporibusque, diversorumque accidentium capacitatem*: ablatives, then an accusative after one *in*: "in places and times, and into the capacity".
 - **0886A** *in civilem animi conceptionem*: "the civil conception of the mind", what is common among men (Boethius' *communis animi conceptio*).
 - ⚑ **0886D** *Nec sic tamen … deserere, et in materiem … convenire arbitramur*: one denial over both infinitives.
-- **0887B** *nulla creatura et visibilis et invisibilis occasura sit*: "no creature, both visible and invisible".
+- **0887B** *nulla creatura et visibilis et invisibilis occasura sit*: "no creature, whether visible or invisible".
 - **0887B** *Quorsum igitur caelum et terram … transitura?*: an accusative with no verb of saying; "are … going to pass over".
 - **0888C–D** *non solum in ipsis, quicquid … generari … verum etiam omnibus … congenerari*: all hangs on *vera ratio cogit*. Place and time are the subject of *congenerari* and *prodire*.
 - **0889B** *Istaec credentibus*: *Istaec* taken as the object of believing and understanding.
@@ -67,6 +67,12 @@ Plates: archive n473–n481; Google Lyon `LN69JIR37F8C` PA873–PA889, text and 
 
 ## Scripture not marked
 0874C Ps 48:13 exact, Book IV's English · 0876B 1 Cor 15:28, 13:12, echoes · 0878C–D 1 John 3:2 *nondum revelatum est … cum revelatum fuerit* (Vulg. *apparuit, apparuerit*), so in Migne's Ambrose; 1 Cor 15:49 *illius, hujus* added there · 0884B 1 Cor 15:44 exact; 15:53–54 *Dum* for *Cum* · 0884A, 0877D 2 Cor 5:4, an echo · 0884D 1 Cor 15:54 *absorbebitur … in victoriam* (Vulg. *Absorpta est … in victoria*), an echo, future as in Book I; Phil 2:7 *accipiens* · 0887B Luke 21:33 exact (Matt 24:35 *praeteribunt*) · 0887D 2 Cor 12:4 · 0889C Ecclus 18:1 exact; *Omnia in momento oculi facta sunt*: "it is written", but not in the Clementine text (1 Cor 15:52 *in momento, in ictu oculi*, of the resurrection); so also in Book III, chunk 0028.
+
+## Changed in round 11 (GLOSSARY § R11 stands over TERMS below)
+- **0887B** Luke 21:33 *transibunt*: "pass over" stands: see S30, 0890D.
+- **0876A** *auspicium naturae restitutionis, et in antiquam incolumitatem reditus*: *reditus* taken as a second genitive, "the auspice of the restitution of nature, and of its return": he has just said that the return sets out from the loosing of the body (0875C). As a nominative it would make death itself the return.
+- **0887B** *nulla creatura et visibilis et invisibilis*: "no creature, whether visible or invisible" (one denial over both; "both visible and invisible" could be read as one creature that is both).
+- **0884B** *in melius mutabitur*: "changed for the better", as Books III and IV; "return into something better" (0876B) keeps the movement of *redire*. **0886C-D** *fabricatum, fabricator*: "fabricated, fabricator".
 
 ## TERMS
 ⚑ = may clash.

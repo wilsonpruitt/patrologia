@@ -584,3 +584,56 @@ New or changed rows only. §§ R2–R9 stand otherwise. These override the TERMS
 | ***indiscretus*** · *indiscrete* · *indistincte* | undistinguished · **without distinction** · indistinctly |
 | *anticipatio, praeposterum* · *tropus* · *progressio (libri)* | anticipation, the preposterous · trope · progression |
 | *perizomata, problema, anagoge, cenodoxus, theoria, sophia* | italic, as he spells them ("anagoge" roman where the print has it in italics) |
+
+## R11. BOOK V, FIRST PART: THE RETURN (round-11 harmoniser, 2026-12-24; chunks 0000–0014). S31–S38 and R12–R14 follow this
+New or changed rows only. §§ R2–R10 stand otherwise. These override the TERMS tables in `cruces-S28`–`S30.md`. Reasons and counts: `HARMONISE-R11.md`.
+
+### The words of the return
+| Latin | English |
+|---|---|
+| *reditus, redire* · *reversio, reverti* · *regredi* | return · reversion, revert · go back. *reversurus* "going to revert" |
+| *recursus, recursio, recurrere* · *revocare, revocatio* | **running back, run back** · **recall** (never "call back") |
+| *restitutio* · *restaurare, restauratio* · *redintegratio* | restitution (be restored) · restore, restoration · reintegration |
+| *solvere, solutio* · *resolvere, resolutio* | loose, loosing (the body; the world) · resolve, resolution |
+| ***transire, transitus*** | **pass over, passing over**: body into soul, saints into God, and **the verse *Caelum et terra transibunt* throughout Book V**, because he argues from the verb. *praeterire* "pass away" (1 Cor 7:31) |
+| *adunatio* · *adunare, adunari* · *coadunare* · *unire, unitus* · *unificare* | **unification** · make one, be made one (with) · co-unify · **unite, united** · unify |
+| *transmutatio* · *mutare, mutatio* · ***convertere, conversio*** · *vertere* | transmutation · change · **convert, conversion** (one thing into another) · turn |
+| *in melius mutari* · *in melius redire* | be changed for the better · return into something better |
+| ***absorbere*** · *consumere* · *refundere in* | **swallow up**, always · consume · pour back into (of blame: upon) |
+| *deificatio, deificare* · θέωσις · *theosis* | deification, deify · Greek kept · *theosis*, italic |
+| *generalis, specialis reditus* · *generaliter, specialiter* | general, special return · generally, specially |
+| *status* (*pristinus*) · *incolumitas* · *auspicium* | (pristine) standing · soundness · auspice |
+
+### What perishes and what remains
+| Latin | English |
+|---|---|
+| *perire* · *interire, interitus* · *obire* · *occidere* (*in nihilum*) | perish · go to ruin, ruin (*interitus sanctorum* "the ruin of the saints" too) · die · fall |
+| *perditio* · *perdere* | perdition; "loss" only for the *perditio* of a thing (felicity 0863B, goods) · lose |
+| *abolitio, abolere* · *finis* · *terminus, terminari* | abolition, abolish · end · bound, be bounded |
+| *manere, permanere, remanere* | remain |
+| *aeternus* · *perpetuus, perpetualiter* · *sempiternus* · *in aeternum* · *in seculum seculi* | eternal · perpetual, perpetually · **everlasting** · for ever · for ever and ever |
+
+### Punishment (from S31 on; not yet met in S28–S30 but for *poena*, *vindicta*)
+| Latin | English |
+|---|---|
+| *poena* · *supplicium* · *tormentum* · *torquere* | punishment · **torment** · **torture** · **rack** (E7 §§ R1–R2) |
+| *cruciatus, cruciari* | **agony, be in agony** (E7 has "torture"; in Book V *tormentum* needs that word) |
+| *punire* · *plectere* · *vindicta* · *ultio* · *damnare, damnatio* | punish · smite · vengeance · avenging · condemn, **damnation** (as Book IV; E7 has "damn") |
+
+### Single words
+| Latin | English |
+|---|---|
+| *principium* beside *finis* | beginning, through the whole argument, of God and the Word too |
+| Rom 11:36 *ad ipsum* | **toward him** (0679A) |
+| *exaggerare, exaggeratio* · *cumulus* | heap up, heaping up · heap |
+| *fabricare, fabricator, fabricatio* · *machina* | **fabricate, fabricator, fabrication** · contrivance |
+| *effigies* · *ruere* (of man) · *supervenire* | **effigy** · **fall down** · come upon |
+| *connumerare* · *astriger* · *signifer* | **count** · star-bearing · sign-bearer |
+| *clarificare* · *claritas* | clarify · clarity |
+| *caelestes virtutes* · *virtutes et potestates* (orders, in his prose or Scripture) | heavenly powers · virtues, and powers |
+| *fusio sapientiae* · *multitudo scientiae* | pouring of wisdom · multitude of knowledge |
+| *mundana universalitas* · *universalitas* · *universitas* | the universality of the world · universality · totality |
+| *quorsum? … Non aliorsum nisi* | whither? … **Nowhere else than** ("to no other end than" where it means "for what purpose") |
+| *non erit nisi* + noun | there will not be anything other than |
+| *nusquam nunquam* · *quantum incunctanter* | nowhere, never · how entirely without hesitation |
+| *corporeus, corporalis, incorporeus, incorporalis* | as § R2, kept apart always (defined 0882C) |

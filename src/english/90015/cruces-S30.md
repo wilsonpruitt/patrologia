@@ -8,7 +8,7 @@ Plates: archive n481–n488; Google Lyon `LN69JIR37F8C` PA889–PA903, text and 
 - No `[cj:]`, `[sic:]`, `[ed:]`. No NOTA in the range.
 
 ## Sense doubtful
-- ⚑ **0890D–0891C, 0900D** *transire, transitus*: "pass over, passing over", the saints' passing over into God (0897B) included, since he argues from the one word (*ut intelligas, quid sit transibunt*). So S29 at 0888. Book III (0648A, 0701C) has Matt 24:35 with "pass away": the harmoniser decides.
+- ⚑ **0890D–0891C, 0900D** *transire, transitus*: "pass over, passing over", the saints' passing over into God (0897B) included, since he argues from the one word (*ut intelligas, quid sit transibunt*). So S29 at 0888. Settled in round 11, below.
 - **0891A** *obire*: "die", said of the heavens. *ambitum ejus*: "the compass of it", though *caeli* is plural.
 - **0891B** *quando volatilia … tranare facta sunt*: "swim through", as Book III (0740A); "it" (the air) supplied.
 - **0891C** *nullam mundi partem remansuram esse, quae interitura non sit*: two denials: none will remain that is not to go to ruin.
@@ -31,7 +31,6 @@ Plates: archive n481–n488; Google Lyon `LN69JIR37F8C` PA889–PA903, text and 
 - ⚑ **0897C** *seipsos deificati … superantium*: *deificati* (om. A) stands in the nominative among genitives: "and, deified, … surpass both all things which are, and themselves".
 - ⚑ **0897D** *non ut totus deificetur, aut cum Deo unum efficiatur … sed ut …*: one denial over both verbs. The world as a whole is not deified; heavenly powers and perfected minds are.
 - **0898C** *non aliud esse mundo perire, quam*: "for the world to perish is not other than". The parting *commune … redire in causas; proprium … Deus fieri* rests on it.
-- **0899A** *fere paucos*: "as it were, but few".
 - **0899A** *non nisi sola … gratia futura sit*: "would not be except by the sole grace". He states the opinion he gave up.
 - **0899B** *si … non susciperet … nullus … haberet*: contrary to past fact in the condition ("had not taken up"), "would have" for the consequence, which is still to come.
 - **0901A** *resurrecturum deliberemus*: "determine that".
@@ -63,6 +62,12 @@ In Eriugena's own Latin; no page of the Greek here; none was opened. Two glosses
 
 ## Scripture not marked
 0890D Matt 24:35, Ps 101:27 exact · 0891B Rev 21:1 exact; Gen 1:20 an echo · 0891D Ps 103:5 exact · 0892A Col 3:5 without *ergo* · 0892B 2 Pet 3:7 *in die* (Vulg. *in diem*); Rev 21:1 without *Et* · 0892C 2 Pet 3:13 without *vero* · 0894B Gal 3:28, order only · 0894C Eph 1:21, an echo; the creed · 0896B Matt 22:30 *angeli in caelo* (Vulg. *angeli Dei*) · 0897B–C Ps 115:15, Matt 16:16, John 1:1, Gal 6:14 exact · 0899B John 11:25 exact · 0901C 1 Cor 15:53, inside Epiphanius · 0901D 1 Cor 15:44 exact, English as Book IV.
+
+## Changed in round 11 (GLOSSARY § R11 stands over TERMS below)
+- ⚑ **0890D-0891C, with 0873C, 0887B, 0888B-D and 0897B: *transire* settled as "pass over".** Book III quotes the same verse (Matt 24:35, Luke 21:33) with "pass away" (0648A, 0701C), where he does not argue from the verb. Here he does: he asks *whither* heaven and earth will pass (*quorsum … transibunt*, 0887B) and answers, into their causes; he denies that the passing is from place to place (0890D); and he uses the same verb for bodies into souls and saints into God. "Pass away" would say that they are gone.
+- **0896B** *absorpserit*, **0901C** *absorpta*: "swallowed up", as S29 and 2 Cor 5:4 in Book IV. **0895B, 0902A-B** *convertet, conversa*: "convert".
+- **0895D** *sermo Scripturae*: "the speech of Scripture". **0891A** *astrigerum*: "star-bearing" (0866A). **0901A** *cumulo et partium exaggeratione*: "heap and heaping up" (0881D).
+- **0899A** *fere paucos*: "on the whole, but few" ("as it were" is not in *fere*).
 
 ## TERMS
 ⚑ = may clash.
