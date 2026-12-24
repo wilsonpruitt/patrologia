@@ -1,0 +1,82 @@
+{
+  "_note": "Stint-scoped plate reads for 90015 chunks 0033-0036 (stint S35). Merge into data/plate-reads.json. Notes: data/briefs/90015-PLATE-NOTES-S35.tsv (129 rows, all vl). Nothing injected.",
+  "series": "pl",
+  "volume": 122,
+  "scan": "archive.org patrologiaecurs113unkngoog, page/n<LEAF>.jpg",
+  "page_map": "PAGE-MAP.tsv; leaf = (odd column + 73)/2 to n520 (967/968), (odd column + 77)/2 from n523 (969/970).",
+  "second_witness": "Google Books Lyon LN69JIR37F8C, every page, read by eye. Word level only.",
+  "reads": [
+    {
+      "from": "0964B",
+      "to": "0964D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n518",
+      "source": "archive n518, corners 963 / 964; Google Lyon LN69JIR37F8C PA963",
+      "found": "Read from DISC. Coartor undique on. No word differs. VL 11-17 recovered; keys 1-10 left to S34. NOTAE: checked zero."
+    },
+    {
+      "from": "0965A",
+      "to": "0966D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n519",
+      "source": "archive n519, corners cut / 966 (worn); Google Lyon LN69JIR37F8C PA965",
+      "found": "Left edge of col. 965 clipped on the archive, read on Lyon. 0965A absentia rerum sint on both. No word differs. VL 1-13 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0967A",
+      "to": "0968D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n520",
+      "source": "archive n520, corners 967 / 968; Google Lyon LN69JIR37F8C PA967",
+      "found": "Crease across the lower right of col. 968 on the archive, read on Lyon. No word differs. VL 1-20 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0969A",
+      "to": "0970D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n523",
+      "source": "archive n523, corners cut / 970; Google Lyon LN69JIR37F8C PA969",
+      "found": "Left edge of col. 969 clipped on the archive, read on Lyon. 0969C inordinate et inconfuse on both. No word differs. VL 1-16 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0971A",
+      "to": "0972D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n524",
+      "source": "archive n524, corners 971 / 972; Google Lyon LN69JIR37F8C PA971",
+      "found": "No word differs. VL 1-22 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0973A",
+      "to": "0974D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n525",
+      "source": "archive n525, corners cut / 974; Google Lyon LN69JIR37F8C PA973",
+      "found": "Left edge of col. 973 clipped on the archive, read on Lyon. No word differs. VL 1-16 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0975A",
+      "to": "0976D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n526",
+      "source": "archive n526, corners 975 / 976; Google Lyon LN69JIR37F8C PA975",
+      "found": "0975B occurrit archive, occurit Lyon and our file. 0975D acciperet verum: et ipso on both. VL 1-21 recovered, key 11 without a place in the text. NOTAE: checked zero."
+    },
+    {
+      "from": "0977A",
+      "to": "0978B",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n527",
+      "source": "archive n527, corners cut / 978; Google Lyon LN69JIR37F8C PA977",
+      "found": "Left edge of col. 977 clipped on the archive, read on Lyon. Read down to principaliter sermocinatio est, redeundum. No word differs. VL 1-14 recovered, all in these columns. NOTAE: checked zero."
+    }
+  ]
+}

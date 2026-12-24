@@ -1,0 +1,82 @@
+{
+  "_note": "Stint-scoped plate reads for 90015 chunks 0037-0040 (stint S36). Merge into data/plate-reads.json. Notes: data/briefs/90015-PLATE-NOTES-S36.tsv (115 rows, all vl). Nothing injected.",
+  "series": "pl",
+  "volume": 122,
+  "scan": "archive.org patrologiaecurs113unkngoog, page/n<LEAF>.jpg",
+  "page_map": "PAGE-MAP.tsv; leaf = (odd column + 77)/2 throughout.",
+  "second_witness": "Google Books Lyon LN69JIR37F8C, every page, read by eye. Michigan AXTYAAAAMAAJ, PA981, PA985, PA989, PA991 by eye; Princeton YkVOAAAAYAAJ, PA981. Word level only.",
+  "reads": [
+    {
+      "from": "0978B",
+      "to": "0978D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n527",
+      "source": "archive n527, corners cut / 978; Google Lyon LN69JIR37F8C PA977",
+      "found": "Read from DISC. Redeundum sane (foot of 0978B) on. No word differs. No key of this page stands in these columns: the highest, 14, is at 0978B and is S35's. NOTAE: checked zero."
+    },
+    {
+      "from": "0979A",
+      "to": "0980D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n528",
+      "source": "archive n528, corners 979 / 980; Google Lyon LN69JIR37F8C PA979",
+      "found": "0979C-D: the plate has re-|surgere across the lines at the D; our file has resurgere, surgere: patch. Right edge of the foot of 0980 smeared on the archive, read on Lyon. VL 1-19 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0981A",
+      "to": "0982D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n529",
+      "source": "archive n529, corners 981 / 982; Google Lyon LN69JIR37F8C PA981",
+      "found": "0981C: thymiamitis on Lyon and in our file, thymiamatis on archive, Michigan and Princeton. VL 1-19 recovered; key 8 not inked on any of the four copies (a blank after 'veluti in', 0981C). NOTAE: checked zero."
+    },
+    {
+      "from": "0983A",
+      "to": "0984D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n530",
+      "source": "archive n530, corners 983 / 984; Google Lyon LN69JIR37F8C PA983",
+      "found": "Right edge of the foot of 0984 smeared on the archive, read on Lyon. No word differs. VL 1-23 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0985A",
+      "to": "0986D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n531",
+      "source": "archive n531, corners 985 / 986; Google Lyon LN69JIR37F8C PA985",
+      "found": "0986B: a point after lego on Lyon and in our file, a comma on archive and Michigan. VL 1-16 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0987A",
+      "to": "0988D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n532",
+      "source": "archive n532, corners 987 / 988; Google Lyon LN69JIR37F8C PA987",
+      "found": "No word differs. VL 1-20 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0989A",
+      "to": "0990D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n533",
+      "source": "archive n533, corners cut / 990; Google Lyon LN69JIR37F8C PA989",
+      "found": "Left edge of col. 989 clipped on the archive, read on Lyon and Michigan. 0989C: Propheticus with a capital on Lyon and in our file, small on archive and Michigan. VL 1-9 recovered; notes 1 and 3 printed defectively. NOTAE: checked zero."
+    },
+    {
+      "from": "0991A",
+      "to": "0992C",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n534",
+      "source": "archive n534, corners 991 / 992; Google Lyon LN69JIR37F8C PA991",
+      "found": "Read to the head of section 38 (0992C). 0992B: factum non on archive and Michigan, the last n broken on Lyon; our file has nos: patch. 0992A: Ego.autem, a space risen between the words, no comma. VL 1-9 recovered; keys 10-15 are S37's. NOTAE: checked zero."
+    }
+  ]
+}

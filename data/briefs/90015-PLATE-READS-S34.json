@@ -1,0 +1,82 @@
+{
+  "_note": "Stint-scoped plate reads for 90015 chunks 0028-0032 (stint S34). Merge into data/plate-reads.json. Notes: data/briefs/90015-PLATE-NOTES-S34.tsv (111 rows, 109 vl, 2 vl-prose). Nothing injected.",
+  "series": "pl",
+  "volume": 122,
+  "scan": "archive.org patrologiaecurs113unkngoog, page/n<LEAF>.jpg",
+  "page_map": "PAGE-MAP.tsv; leaf = (odd column + 73)/2 throughout.",
+  "second_witness": "Google Books Lyon LN69JIR37F8C, every page, read by eye. Word level only.",
+  "reads": [
+    {
+      "from": "0949A",
+      "to": "0950D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n511",
+      "source": "archive n511, corners cut / 950; Google Lyon LN69JIR37F8C PA949",
+      "found": "§ 32 begins at the fourth line. 0949A quintuplex on both copies, our file quantuplex: patch. 0949D nihil est, with a comma on both. VL 1-15 recovered, all S34's. NOTAE: checked zero."
+    },
+    {
+      "from": "0951A",
+      "to": "0952D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n512",
+      "source": "archive n512, corners 951 / 952; Google Lyon LN69JIR37F8C PA951",
+      "found": "0952B stop after crearet on the archive, not on Lyon: patch. No word differs. VL 1-20 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0953A",
+      "to": "0954D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n513",
+      "source": "archive n513, corners cut / 954; Google Lyon LN69JIR37F8C PA953",
+      "found": "No word differs. VL 1-14 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0955A",
+      "to": "0956D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n514",
+      "source": "archive n514, corners 955 / 956; Google Lyon LN69JIR37F8C PA955",
+      "found": "0955D one et before a Deo facto, our file two: patch. VL 1-14 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0957A",
+      "to": "0958D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n515",
+      "source": "archive n515, corners cut / 958; Google Lyon LN69JIR37F8C PA957",
+      "found": "No word differs. VL 1-7 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0959A",
+      "to": "0960D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n516",
+      "source": "archive n516, corners 959 / 960; Google Lyon LN69JIR37F8C PA959",
+      "found": "0960D malefa- at the foot. VL 1-13 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0961A",
+      "to": "0962D",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n517",
+      "source": "archive n517, corners 961 / 962; Google Lyon LN69JIR37F8C PA961",
+      "found": "0961A -ctorum (malefactorum), our file malefacterum: patch. 0961C in extinguibili in two words on both copies. VL 1-18 recovered. NOTAE: checked zero."
+    },
+    {
+      "from": "0963A",
+      "to": "0964B",
+      "depth": "full",
+      "date": "2026-12-24",
+      "page": "n518",
+      "source": "archive n518, corners 963 / 964; Google Lyon LN69JIR37F8C PA963",
+      "found": "Read to the end of the Master's question, 0964B; the rest is S35's. 0963D praeter whole. VL 1-10 recovered; keys 11-17 left to S35. NOTAE: checked zero."
+    }
+  ]
+}
