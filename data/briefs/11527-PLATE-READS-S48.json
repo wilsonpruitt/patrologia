@@ -1,0 +1,82 @@
+{
+  "_note": "Stint S48, C1 Benjamin major, chunks 0000-0005. s262 = the 1855 printing, which our file follows; u0196 = the 1880 reprint.",
+  "series": "pl",
+  "volume": 196,
+  "scan": "raw/scans/victorine-c1/s262 (300 dpi)",
+  "second_witness": "raw/scans/victorine-c1/u0196",
+  "page_map": "translate/victorine-c1/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0063B",
+      "to": "0064D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0063",
+      "source": "s262 c0063.png read whole by eye, each column in two enlarged halves, corners read; doubtful words enlarged again; u0196 c0063.png (the text, not the title block) read by eye beside it",
+      "found": "Title block as SETUP ruling 1. Our file against the plate: cras (0063D; our eras), eum de arca (0064C; our cum). meriti (0063D) and incuriam (0063C) plain. No stop after dicitur arca sanctificationis (0063D). No foot note. 1880: the same readings; immunditis (0064B)."
+    },
+    {
+      "from": "0065A",
+      "to": "0066D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0065",
+      "source": "s262 c0065.png read whole by eye, each column in two enlarged halves, corners read; doubtful words enlarged again; u0196 c0065.png read by eye beside it",
+      "found": "Letter for letter with our file. per quem (0065B), dicit and Quod libenter (0065D), et si (0066A), Joan. XII (0066B) plain. No foot note; the signature PATROL. CXCVI. 1880: per quam."
+    },
+    {
+      "from": "0067A",
+      "to": "0068D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0067",
+      "source": "s262 c0067.png read whole by eye, each column in two enlarged halves, corners read; doubtful words enlarged again; u0196 c0067.png read by eye beside it",
+      "found": "Letter for letter with our file. in corporeis two words (0067B); qui se singulis (0068A) plain. No foot note. 1880: nullam horum, veritatam."
+    },
+    {
+      "from": "0069A",
+      "to": "0070D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0069",
+      "source": "s262 c0069.png read whole by eye, each column in two enlarged halves, corners read; doubtful words enlarged again; u0196 c0069.png read by eye beside it",
+      "found": "Letter for letter with our file; at 0070A the plate has a comma, oculos tuos, et vide (ours a semicolon). dummodo (0069B), illuc Habacuc, Isa. LIX (0070A) plain; the formulas of ch. VI (0070B) whole. No foot note. 1880: head Quod sint."
+    },
+    {
+      "from": "0071A",
+      "to": "0072D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0071",
+      "source": "s262 c0071.png read whole by eye, each column in two enlarged halves, corners read; doubtful words enlarged again; u0196 c0071.png read by eye beside it",
+      "found": "Letter for letter with our file. supremum bonorum (0071C), per semetipsum, meditante (0071D), numerum currunt (0072D) plain. The last letter of deputand- (0072D, last line) is a scrap at the height of an apostrophe: neither a nor o. No stop after CAPUT VII. No foot note. 1880: speculatione insistimus, deputanda."
+    },
+    {
+      "from": "0073A",
+      "to": "0074D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0073",
+      "source": "s262 c0073.png read whole by eye, each column in two enlarged halves, corners read; doubtful words enlarged again; u0196 c0073.png read by eye beside it",
+      "found": "Letter for letter with our file. ex invisibilibus ad invisibilia (0073B), contemplationem generibus and the doubled run in primo imaginatione non esse (0073D), quatuor, mediis and intelligentia. In sexto (0074A), novissimo duo (0074B), inter puram, infra simplicem infra illam (0074C), the repeated clause (0074D) all plain. No stop after subsistit (0073D). No foot note. 1880: drops in quarto autem ... cum ratione (0073B), the doubled run (0073D), officio rationis, puram vero quae est sine (0074C); contemplationum; novissima; infirmorum."
+    },
+    {
+      "from": "0075A",
+      "to": "0076D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0075",
+      "source": "s262 c0075.png read whole by eye, each column in two enlarged halves, corners read; doubtful words enlarged again; u0196 c0075.png read by eye beside it",
+      "found": "Letter for letter with our file. Circa perfectum, trium alarum, Psal. XLV. (0075B), contemplationem alis (0075D) plain. 0076D: iu coelestibus, the second letter open at the top like a u. No foot note. 1880: Sex iste; in coelestibus; contemplationem alis as 1855."
+    },
+    {
+      "from": "0077A",
+      "to": "0077D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c0077",
+      "source": "s262 c0077.png read whole by eye, each column in two enlarged halves, corners read; doubtful words enlarged again; u0196 c0077.png read by eye beside it",
+      "found": "Letter for letter with our file. Head of ch. XI below the A. alia protensione (0077C) plain. The right column (0078) is S49's, not read. No foot note. 1880: Quid enim aliud et, speculatione ascendere."
+    }
+  ]
+}

@@ -21,3 +21,51 @@
 193 done: no difference. Running head reads BENJAMIN MAJOR. - LIB. V. through the Nonnullae allegoriae to 202; no separate head or number for the 'recapitulatio' (plain running text under the NONNULLAE head). Signature PATROL. CXCVI. / 7.
 195 done: no difference found (heads at 195/196 plain text, running head RICHARDI S. VICTORIS OPP. PARS I. - EXEGETICA).
 191 done line by line (both columns, head and lower half): no difference; TEI = plate; sweep OCR cannot read 191/192 lines near the head (full-width block).
+101 done line by line (101-102, all four bands each, both columns, 300 dpi native crops): no difference. 101D/102 punctuation only: plate 'facit;' (102B) vs ours 'facit,' (not patched, no sense change).
+103 done line by line (103-104, all bands, native crops): one patch 104D end 'ignoscere debuerunt. Hic' -> 'ignescere debuerunt. Illic' (enlarged 2x; chunk 0016). Else no difference.
+105 done line by line (105-106, all bands): no difference.
+107 done line by line (107-108, all bands, LIBER TERTIUS block at foot of 107/108 read): no difference in letters. 107D 'de circulis et vestibus' printed so on the plate (enlarged), sense vectibus: flagged as crux, not patched.
+109 done line by line (109-110, all bands): no difference. 110A 'sipi' (sibi) printed so on the plate (enlarged): crux flagged, not patched.
+111 done line by line (111-112, all bands): no difference.
+113 done line by line (113-114, all bands): one patch 114C augustet -> angustet (enlarged 3x, chunk 0020). 113A 'areae' (arcae) printed so on plate: crux flagged. Else no difference.
+115 done line by line (115-116, all bands): no difference.
+117 done line by line (117-118, all bands): no difference. 118C 'omnino et corporea' (incorporea) printed so on plate (enlarged): crux flagged.
+119 done line by line (119-120, all bands): no difference.
+121 done line by line (121-122, all bands): no difference (rubric 122B 'mens' as already patched).
+123 done line by line (123-124, all bands): one patch 124D eras -> cras (enlarged 3x). Else no difference.
+125 done line by line (125-126, all bands): no difference.
+127 done line by line (127-128, all bands): no difference.
+129 done line by line (129-130, all bands): one patch 129C magnalis -> magnaliis (enlarged 3x; plate's own misprint, chunk 0026). Else no difference.
+131 done line by line (131-132, all bands): no difference.
+133 done line by line (133-134, all bands): no difference.
+135 done line by line (135-136, all bands, LIBER QUARTUS block read): no difference.
+137 done line by line (137-138, all bands): no difference.
+139 done line by line (139-140, all bands): no difference.
+141 done line by line (141-142, all bands): no difference.
+143 done line by line (143-144, all bands): one patch 143D rubric cuigue -> cuique (enlarged 2.5x; chunk 0031, both the heads: line and the ## head). Else no difference.
+143: second patch 144B claritatis -> claritas (enlarged 2.5x).
+145 (head check, left col): CAPUT X confirmed first line of col 145 under the running head: patch moves anchor 0145A above head (chunk 0032, chunk text swapped by exact replacement).
+145 done line by line (145-146, all bands): the head patch above (145A) only; no letter difference.
+147 done line by line (147-148, all bands): no difference. (Right edge of col 148 clipped by the scan, last letters of lines partly lost, read from sense and ours; no conflicting letter visible.)
+149 done line by line (149-150, all bands): no difference. (Heads at 149A XIII, 150D XIV sit inside the text on the plate, as in ours; left as ruled.)
+151 done line by line (151-152, all bands): no difference. (Gutter set by hand to 1130; right edge of col 152 clipped by the scan, a few line-end letters partly lost, none conflicting.)
+153 done line by line (153-154, all bands): one patch 153A vinhaerere -> inhaerere (chunk 0035). Else no difference.
+155 done line by line (155-156, all bands): no difference.
+157 done line by line (157-158, all bands): no difference.
+159 done line by line (159-160, all bands): no difference; 160D 'ad utroque' is the plate's own, flagged. (Gutter hand-set to 1128.)
+161 done line by line (161-162, all bands): no difference; 162D 'Flius' is the plate's own misprint, flagged. (Gutter by profile, 923.)
+163 done line by line (163-164, all bands): no difference.
+165 done line by line (165-166, all bands): no difference; 165A 'tunc tegit' prints as 'legit' on the plate (enlarged 4x), flagged not patched.
+167 done line by line (167-168, all bands): no letter difference. LIBER QUINTUS head is full-width across the foot of both columns on the plate (A-C of both columns above it, D of both below); ours keeps that order (167A-C, 168A-C, head, 167D, 168D). Left as is.
+169 done line by line (169-170, all bands): no difference; 169A 'domum' is the plate's own, flagged.
+171 done line by line (171-172, all bands): one patch 172C millite -> mittite (chunk 0043). Else no difference.
+173 done line by line (173-174, all bands): no difference.
+175 done line by line (175-176, all bands): no difference; 176A 'it saepe' is the plate's own, flagged.
+177 done line by line (177-178, all bands): no difference.
+179 done line by line (179-180, all bands): no difference.
+181 done line by line (181-182, all bands): no difference.
+183 done line by line (183-184, all bands): no difference apart from the open question on 184D last word 'desetor' (see 185).
+185 done line by line (185-186, all bands): one patch 186C superbie -> superbis (chunk see extra11527). 184D line-end 'desetor' flagged.
+187 done line by line (187-188, all bands): no difference.
+189 done line by line (189-190, all bands): no difference (190B 'saep' already a setup-flagged plate crux).
+197 done line by line (197-198, all bands): no difference; 197A 'sapentiam' plate's own, flagged. Heading NONNULLAE ALLEGORIAE ... in ours sits at end of 0198D: checked against sheet 199 next.

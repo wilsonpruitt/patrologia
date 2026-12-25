@@ -10,4 +10,4 @@ Sister work: *Benjamin minor* 11528 (live, ours), GLOSSARY § R6: its words for 
 
 - **SETUP, first pass DONE** (Sonnet, 0.295M; `SETUP.md`): 55 chunks, nine stints S48-S56, no foot notes or figures, 9 patches, 253 of 617 flags viewed; only 44 of 140 columns line by line. RULINGs YES. **Second pass (Sonnet, `SETUP2-BRIEF.md`; the other 96 columns): RUNNING.** Terms fixed in `WORK-NOTES.md`.
 - Plan: S48 alone (it settles the vocabulary); then S49, S50, S51; then S52, S53, S54; then S55, S56.
-- **S48 RUNNING.**
+- **S48 DONE** (0.66M, dear; 0000-0005; 6 `[sic:]`, 4 `[cj:]`, 3 `[d:]`; 5 pending patches, all accepted, at integration). Coordinator read 0000, 0001, 0003, 0004 against the Latin: right, the scheme plain, no negative lost. All markers CONFIRMED. For the harmoniser: 0070C "are amazed, how many"; 0067B crux. **S49, S50 RUNNING.** S51 when the second setup pass is done.

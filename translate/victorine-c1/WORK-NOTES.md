@@ -49,3 +49,11 @@ The love words: § A. A row may be changed only for a reason from the text, in t
 
 ## Who owns what
 S48 definitions, six kinds, title, Exodus 25 · S49, S50 the creatures, works of nature and art, the divine wisdom (*scientia, praescientia, dispositio, praedestinatio* knowledge, foreknowledge, arrangement, predestination) · S51, S52 the soul, its senses, consent, grace · S53, S54 the cherubim, the desire, the Trinity, Abraham and Elijah · S54, S55 the three manners, excess of mind · S56 the ending and the *Nonnullae allegoriae*, which sums up the whole: it takes the words of the books.
+
+## After S48 (coordinator, 2026-12-25): binds S49-S56
+- **The six tables at the head of `src/english/11527/cruces-S48.md` bind** (title and heads, definitions, six kinds, small verbs, Exodus 25 in one wording). I read chunks 0000, 0001, 0003, 0004 against the Latin: right, no negative lost. All 13 markers CONFIRMED.
+- RULED: *penna* "pinion", *pennatus* "winged"; *theoricus* "of beholding"; *consistere in* "stand in", *versari* "be engaged", *insistere* "press on", *alludere* "chime with": YES. *speculari* "speculate upon", but 2 Cor 3:18 *speculantes* "beholding in a mirror" (say so in the crux if the live Victorines differ). *mente excedere* "pass out in excess of mind" stands until S54 confirms. 72D patch YES; 67B crux only; 71D *meditante* stays `[cj:]`.
+- S48 found three faults that setup had not listed (73B, 74C *inter*, 75B *Circa*): each time ONE small word made the print say the reverse of his scheme. Expect more: after each chapter ask what he proves, and whether the printed words prove it.
+- **An indirect question after "wonder, consider, attend" needs its link** ("consider how great"; "are amazed at how many"): 0070C is to be mended by the harmoniser.
+- **Economy: about 0.45M tokens per stint.** Read what binds once; do not reopen the same page image at several sizes unless a letter is in doubt; do not re-read the glossary. The plate comparison and the second reading are not to be cut.
+- S49 and S50 run at the same time. S49 owns creatures, works of nature and of effort, *res, causa, modus, utilitas*; S50 owns God's knowledge, foreknowledge, arrangement, predestination, permission and working, and the measures of the ark. A word the other is likelier to own: flag it.
