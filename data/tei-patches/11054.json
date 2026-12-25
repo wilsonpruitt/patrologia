@@ -301,6 +301,20 @@
             "find": "itidems mancae",
             "replace": "itidem mancae",
             "why": "plate 86A head CAP. XV: itidem (iti-/dem); the s is a TEI slip"
+        },
+        {
+            "work": "11054",
+            "col": "54A",
+            "find": "A domino est sermo",
+            "replace": "A Domino est sermo",
+            "why": "plate 54A: capital D (stint S21)"
+        },
+        {
+            "work": "11054",
+            "col": "54C",
+            "find": "dilatavit me dominus",
+            "replace": "dilatavit me Dominus",
+            "why": "plate 54C: capital D (stint S21)"
         }
     ]
 }

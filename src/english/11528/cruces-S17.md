@@ -107,3 +107,7 @@ Gen 49:21 *Nephthali, cervus emissus, et dans* · Cant 2:5 *Fulcite in me*; Cant
 - ***notitia* "knowledge"** in all four places (0031B, 0038D, 0040C, 0060A), not "acquaintance". It shares the word with *scientia*, which never stands beside it; *cognitio* stays "cognition".
 - **0031C** *utilitas*, of persons: "profit" ("their profit, not his own"), and 0034C. "Usefulness" would say that they are to be made useful.
 - *hostis* is a foe, *non ad horam* "not for a moment" (0023C, 0029B); at 0060D-0061A "for an hour", against "all day long".
+
+## BLIND READ, 2026-12-25 (over the lines above where they differ)
+- **0019A** *patientiae rigorem*: probably *vigorem*, the word he gives to patience everywhere else. Not marked.
+- **0020D** *sub uno moderamine*: perhaps *suo*, reason's own. "One" construes. Not marked.

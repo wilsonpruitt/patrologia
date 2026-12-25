@@ -124,3 +124,7 @@ The table at the head, and:
 - **0010C** *quorum intelligentiam*: "the understanding of which". **0012A** *vel hoc est inter*: "or else that".
 - *speculatio* "speculation" and *imaginarius* "imaginary" stand: About. *oblectamentum* "amusement" at 0015C and 0018A (senses, world), "enjoyment" at 0054C-D (ruling b).
 - *cernere* "perceive", at 0053C too.
+
+## BLIND READ, 2026-12-25 (over the lines above where they differ)
+- **0005B** *carnalium delectationem cibos*: `[cj: delectationum]` set; two loose accusatives do not construe.
+- **0012A** *illud quod videmus, et illud quo videmus*: the proof is that an instrument and its ACTION have one name, so *quod videmus* is "the seeing that we do", not the thing seen.

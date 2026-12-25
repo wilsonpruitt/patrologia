@@ -1,0 +1,1331 @@
+{
+  "generated": "scripts/index-work.mjs",
+  "workIdno": 6480,
+  "textIdno": 11528,
+  "title": "Benjamin minor",
+  "authors": [
+    "Richardus S. Victoris"
+  ],
+  "authorsDisplay": [
+    "Richard of Saint Victor"
+  ],
+  "series": "pl",
+  "volume": 196,
+  "colFirst": "1a",
+  "colLast": "64a",
+  "counts": {
+    "scripture": 124,
+    "fontes": 0,
+    "heads": 88,
+    "headnotes": 0,
+    "unparsed": 0
+  },
+  "scripture": [
+    {
+      "refKey": "Ps.67",
+      "refDisplay": "Psal. LXVII",
+      "column": "1a",
+      "chunk": 0,
+      "inHead": true
+    },
+    {
+      "refKey": "Wis.7",
+      "refDisplay": "Sap. VII",
+      "column": "1c",
+      "chunk": 0
+    },
+    {
+      "refKey": "Wis.8",
+      "refDisplay": "Sap. VIII",
+      "column": "2a",
+      "chunk": 0
+    },
+    {
+      "refKey": "Wis.7",
+      "refDisplay": "Sap. VII.",
+      "column": "2a",
+      "chunk": 0
+    },
+    {
+      "refKey": "Wis.1",
+      "refDisplay": "Sap. I",
+      "column": "3c",
+      "chunk": 0
+    },
+    {
+      "refKey": "Rom.1",
+      "refDisplay": "Rom I",
+      "column": "4d",
+      "chunk": 1
+    },
+    {
+      "refKey": "Ps.13",
+      "refDisplay": "Psal. XIII",
+      "column": "6c",
+      "chunk": 1
+    },
+    {
+      "refKey": "Ps.18",
+      "refDisplay": "Psal. XVIII",
+      "column": "6c",
+      "chunk": 1
+    },
+    {
+      "refKey": "Deut.6",
+      "refDisplay": "Deut. VI",
+      "column": "6c",
+      "chunk": 1
+    },
+    {
+      "refKey": "1John.2.15",
+      "refDisplay": "Joan. II",
+      "refKeyPrinted": "John.2",
+      "corrected": true,
+      "correctionNote": "Migne prints (Joan. II); the locus is 1John.2.15 (Vulgate numbering). Victorine B15, 2026-12-25.",
+      "column": "6c",
+      "chunk": 1
+    },
+    {
+      "refKey": "Ps.110",
+      "refDisplay": "Psal. CX",
+      "column": "6d",
+      "chunk": 1
+    },
+    {
+      "refKey": "Gen.29",
+      "refDisplay": "Gen. XXIX",
+      "column": "7a",
+      "chunk": 1
+    },
+    {
+      "refKey": "Ps.50",
+      "refDisplay": "Psal. L",
+      "column": "7b",
+      "chunk": 1
+    },
+    {
+      "refKey": "Matt.5",
+      "refDisplay": "Matth. V",
+      "column": "7c",
+      "chunk": 1
+    },
+    {
+      "refKey": "Ps.93",
+      "refDisplay": "Psal. XCIII",
+      "column": "7d",
+      "chunk": 2
+    },
+    {
+      "refKey": "Gen.29",
+      "refDisplay": "Gen. XXIX",
+      "column": "8a",
+      "chunk": 2
+    },
+    {
+      "refKey": "Ps.108",
+      "refDisplay": "Psal. CVIII",
+      "column": "8d",
+      "chunk": 2
+    },
+    {
+      "refKey": "Ps.33",
+      "refDisplay": "Psal. XXXIII",
+      "column": "9a",
+      "chunk": 2
+    },
+    {
+      "refKey": "1John.5",
+      "refDisplay": "I Joan. V",
+      "column": "9c",
+      "chunk": 2
+    },
+    {
+      "refKey": "Prov.18",
+      "refDisplay": "Prov. XVIII",
+      "column": "9c",
+      "chunk": 2
+    },
+    {
+      "refKey": "Gen.30.1",
+      "refDisplay": "Gen. XXIX",
+      "refKeyPrinted": "Gen.29",
+      "corrected": true,
+      "correctionNote": "Migne prints (Gen. XXIX); the locus is Gen.30.1 (Vulgate numbering). Victorine B15, 2026-12-25.",
+      "column": "9d",
+      "chunk": 2
+    },
+    {
+      "refKey": "Mic.2.1",
+      "refDisplay": "Mich. I.",
+      "refKeyPrinted": "Mic.1",
+      "corrected": true,
+      "correctionNote": "Migne prints (Mich. I.); the locus is Mic.2.1 (Vulgate numbering). Victorine B15, 2026-12-25.",
+      "column": "14a",
+      "chunk": 4
+    },
+    {
+      "refKey": "Wis.1",
+      "refDisplay": "Sap. I",
+      "column": "14a",
+      "chunk": 4
+    },
+    {
+      "refKey": "Gen.49",
+      "refDisplay": "Gen. XLIX",
+      "column": "14b",
+      "chunk": 4
+    },
+    {
+      "refKey": "1Tim.6",
+      "refDisplay": "I Tim. VI",
+      "column": "15d",
+      "chunk": 4
+    },
+    {
+      "refKey": "Gen.49",
+      "refDisplay": "Gen. XLIX",
+      "column": "16b",
+      "chunk": 5
+    },
+    {
+      "refKey": "Song.1",
+      "refDisplay": "Cant. I",
+      "column": "16d",
+      "chunk": 5
+    },
+    {
+      "refKey": "Song.2",
+      "refDisplay": "Cant. II",
+      "column": "17a",
+      "chunk": 5
+    },
+    {
+      "refKey": "Song.4",
+      "refDisplay": "Cant. IV",
+      "column": "17a",
+      "chunk": 5
+    },
+    {
+      "refKey": "Song.4",
+      "refDisplay": "Cant. IV",
+      "column": "17b",
+      "chunk": 5
+    },
+    {
+      "refKey": "Song.7",
+      "refDisplay": "Cant. VII",
+      "column": "17b",
+      "chunk": 5
+    },
+    {
+      "refKey": "Gen.30",
+      "refDisplay": "Gen. XXX",
+      "column": "18a",
+      "chunk": 5
+    },
+    {
+      "refKey": "Acts.5",
+      "refDisplay": "Act. V",
+      "column": "18b",
+      "chunk": 5
+    },
+    {
+      "refKey": "Rom.12",
+      "refDisplay": "Rom. XII",
+      "column": "18b",
+      "chunk": 5
+    },
+    {
+      "refKey": "Sir.31",
+      "refDisplay": "Eccli. XXXI",
+      "column": "18d",
+      "chunk": 5
+    },
+    {
+      "refKey": "Jas.1",
+      "refDisplay": "Jac. I",
+      "column": "18d",
+      "chunk": 5
+    },
+    {
+      "refKey": "Gen.30",
+      "refDisplay": "Gen. XXX",
+      "column": "21a",
+      "chunk": 6
+    },
+    {
+      "refKey": "Gen.49",
+      "refDisplay": "Gen. XLIX",
+      "column": "22d",
+      "chunk": 7
+    },
+    {
+      "refKey": "Matt.5",
+      "refDisplay": "Matth. V.",
+      "column": "23d",
+      "chunk": 7
+    },
+    {
+      "refKey": "Luke.6",
+      "refDisplay": "Luc. VI",
+      "column": "23d",
+      "chunk": 7
+    },
+    {
+      "refKey": "Matt.5",
+      "refDisplay": "Matth. V",
+      "column": "24a",
+      "chunk": 7
+    },
+    {
+      "refKey": "Gen.49",
+      "refDisplay": "Gen. XLIX",
+      "column": "24b",
+      "chunk": 7
+    },
+    {
+      "refKey": "Ps.118",
+      "refDisplay": "Psal. CXVIII",
+      "column": "24b",
+      "chunk": 7
+    },
+    {
+      "refKey": "Luke.15",
+      "refDisplay": "Luc. XV",
+      "column": "24d",
+      "chunk": 8
+    },
+    {
+      "refKey": "Ps.111",
+      "refDisplay": "Psal. CXI",
+      "column": "25b",
+      "chunk": 8
+    },
+    {
+      "refKey": "2Cor.1",
+      "refDisplay": "II Cor. I",
+      "column": "25b",
+      "chunk": 8
+    },
+    {
+      "refKey": "Phil.4",
+      "refDisplay": "Philip. IV",
+      "column": "25c",
+      "chunk": 8
+    },
+    {
+      "refKey": "Ps.30",
+      "refDisplay": "Psal. XXX",
+      "column": "25c",
+      "chunk": 8
+    },
+    {
+      "refKey": "Ps.4",
+      "refDisplay": "Psal. IV",
+      "column": "25c",
+      "chunk": 8
+    },
+    {
+      "refKey": "Matt.25",
+      "refDisplay": "Matth. XXV",
+      "column": "25d",
+      "chunk": 8
+    },
+    {
+      "refKey": "Phil.4",
+      "refDisplay": "Philip. IV",
+      "column": "26a",
+      "chunk": 8
+    },
+    {
+      "refKey": "Ps.31",
+      "refDisplay": "Psal. XXXI",
+      "column": "26a",
+      "chunk": 8
+    },
+    {
+      "refKey": "Luke.6",
+      "refDisplay": "Luc. VI",
+      "column": "26b",
+      "chunk": 8
+    },
+    {
+      "refKey": "Matt.10",
+      "refDisplay": "Matth. X",
+      "column": "26b",
+      "chunk": 8
+    },
+    {
+      "refKey": "Ps.33",
+      "refDisplay": "Psal. XXXIII",
+      "column": "26d",
+      "chunk": 8
+    },
+    {
+      "refKey": "1Pet.2",
+      "refDisplay": "I Petr. II",
+      "column": "27a",
+      "chunk": 8
+    },
+    {
+      "refKey": "Ps.64",
+      "refDisplay": "Psal. LXIV",
+      "column": "27a",
+      "chunk": 8
+    },
+    {
+      "refKey": "2Cor.12.2-2Cor.12.3",
+      "refDisplay": "I Cor. XII",
+      "refKeyPrinted": "1Cor.12",
+      "corrected": true,
+      "correctionNote": "Migne prints (I Cor. XII); the locus is 2Cor.12.2-2Cor.12.3 (Vulgate numbering). Victorine B15, 2026-12-25.",
+      "column": "27a",
+      "chunk": 8
+    },
+    {
+      "refKey": "Ps.64",
+      "refDisplay": "Psal. LXIV",
+      "column": "27a",
+      "chunk": 9
+    },
+    {
+      "refKey": "Matt.5",
+      "refDisplay": "Matth. V",
+      "column": "27c",
+      "chunk": 9
+    },
+    {
+      "refKey": "Ps.36",
+      "refDisplay": "Psal. XXXVI",
+      "column": "27c",
+      "chunk": 9
+    },
+    {
+      "refKey": "Gen.49",
+      "refDisplay": "Gen. XLIX",
+      "column": "27c",
+      "chunk": 9
+    },
+    {
+      "refKey": "Isa.64",
+      "refDisplay": "Isa. LXIV",
+      "column": "28a",
+      "chunk": 9
+    },
+    {
+      "refKey": "Rom.8",
+      "refDisplay": "Rom. VIII",
+      "column": "28a",
+      "chunk": 9
+    },
+    {
+      "refKey": "Ps.72",
+      "refDisplay": "Psal. LXXII",
+      "column": "28a",
+      "chunk": 9
+    },
+    {
+      "refKey": "Ps.43",
+      "refDisplay": "Psal. XLIII",
+      "column": "28b",
+      "chunk": 9
+    },
+    {
+      "refKey": "Ps.36",
+      "refDisplay": "Psal. XXXVI",
+      "column": "28d",
+      "chunk": 9
+    },
+    {
+      "refKey": "Ps.142",
+      "refDisplay": "Psal. CXLII",
+      "column": "29b",
+      "chunk": 9
+    },
+    {
+      "refKey": "Ps.4",
+      "refDisplay": "Psal. IV",
+      "column": "29d",
+      "chunk": 10
+    },
+    {
+      "refKey": "Ps.138",
+      "refDisplay": "Psal. CXXXVIII",
+      "column": "30a",
+      "chunk": 10
+    },
+    {
+      "refKey": "Ps.118",
+      "refDisplay": "Psal. CXVIII",
+      "column": "30a",
+      "chunk": 10
+    },
+    {
+      "refKey": "Ps.68",
+      "refDisplay": "Psal. LXVIII",
+      "column": "30a",
+      "chunk": 10
+    },
+    {
+      "refKey": "Ps.118",
+      "refDisplay": "Psal. CXVIII",
+      "column": "30a",
+      "chunk": 10
+    },
+    {
+      "refKey": "1Kgs.19",
+      "refDisplay": "III Reg. XIX",
+      "column": "30a",
+      "chunk": 10
+    },
+    {
+      "refKey": "Num.25",
+      "refDisplay": "Num. XXV",
+      "column": "30b",
+      "chunk": 10
+    },
+    {
+      "refKey": "Exod.32",
+      "refDisplay": "Exod. XXXII",
+      "column": "30c",
+      "chunk": 10
+    },
+    {
+      "refKey": "Gen.49",
+      "refDisplay": "Gen. XLIX",
+      "column": "32b",
+      "chunk": 11
+    },
+    {
+      "refKey": "2Tim.2",
+      "refDisplay": "II Tim. II",
+      "column": "32c",
+      "chunk": 11
+    },
+    {
+      "refKey": "Gen.30",
+      "refDisplay": "Gen. XXX",
+      "column": "33c",
+      "chunk": 11
+    },
+    {
+      "refKey": "Ps.118",
+      "refDisplay": "Psal. CXVIII",
+      "column": "33c",
+      "chunk": 11
+    },
+    {
+      "refKey": "1John.1",
+      "refDisplay": "I Joan. I.",
+      "column": "33c",
+      "chunk": 11
+    },
+    {
+      "refKey": "Matt.11",
+      "refDisplay": "Matth. XI",
+      "column": "34b",
+      "chunk": 11
+    },
+    {
+      "refKey": "1Cor.4",
+      "refDisplay": "I Cor. IV.",
+      "column": "37a",
+      "chunk": 12
+    },
+    {
+      "refKey": "Gen.49",
+      "refDisplay": "Gen. XLIX",
+      "column": "37b",
+      "chunk": 12
+    },
+    {
+      "refKey": "Gen.34",
+      "refDisplay": "Gen. XXXIV.",
+      "column": "39a",
+      "chunk": 13
+    },
+    {
+      "refKey": "Gen.49",
+      "refDisplay": "Gen. XLIX",
+      "column": "42b",
+      "chunk": 14
+    },
+    {
+      "refKey": "Gen.49",
+      "refDisplay": "ibid.",
+      "antecedent": "Gen. XLIX",
+      "antecedentColumn": "42b",
+      "ibidResolved": true,
+      "column": "42c",
+      "chunk": 14
+    },
+    {
+      "refKey": "Gen.49",
+      "refDisplay": "Gen. XLIX",
+      "column": "42d",
+      "chunk": 14
+    },
+    {
+      "refKey": "Matt.5",
+      "refDisplay": "Matth. V",
+      "column": "43b",
+      "chunk": 14
+    },
+    {
+      "refKey": "Gen.49",
+      "refDisplay": "Gen. XLIX",
+      "column": "44a",
+      "chunk": 15
+    },
+    {
+      "refKey": "Gen.49",
+      "refDisplay": "Gen. XLIX",
+      "column": "44d",
+      "chunk": 15
+    },
+    {
+      "refKey": "Rom.1",
+      "refDisplay": "Rom. I",
+      "column": "45a",
+      "chunk": 15
+    },
+    {
+      "refKey": "Gen.49",
+      "refDisplay": "Gen. XLIX",
+      "column": "46a",
+      "chunk": 15
+    },
+    {
+      "refKey": "Gen.49",
+      "refDisplay": "Gen. XLIX",
+      "column": "47d",
+      "chunk": 16
+    },
+    {
+      "refKey": "Prov.16",
+      "refDisplay": "Prov. XVI",
+      "column": "48c",
+      "chunk": 16
+    },
+    {
+      "refKey": "Prov.21",
+      "refDisplay": "Prov. XXI",
+      "column": "48c",
+      "chunk": 16
+    },
+    {
+      "refKey": "Gen.49",
+      "refDisplay": "Gen. XLIX",
+      "column": "49c",
+      "chunk": 17
+    },
+    {
+      "refKey": "Gen.37",
+      "refDisplay": "Gen. XXXVII.",
+      "column": "49d",
+      "chunk": 17
+    },
+    {
+      "refKey": "Gen.37",
+      "refDisplay": "Ibid.",
+      "antecedent": "Gen. XXXVII.",
+      "antecedentColumn": "49d",
+      "ibidResolved": true,
+      "column": "50c",
+      "chunk": 17
+    },
+    {
+      "refKey": "Rom.1",
+      "refDisplay": "Rom. I",
+      "column": "51d",
+      "chunk": 18
+    },
+    {
+      "refKey": "Gen.1",
+      "refDisplay": "Gen. I",
+      "column": "51d",
+      "chunk": 18
+    },
+    {
+      "refKey": "2Cor.5",
+      "refDisplay": "II Cor. V",
+      "column": "51d",
+      "chunk": 18
+    },
+    {
+      "refKey": "1Cor.13",
+      "refDisplay": "I Cor. XIII",
+      "column": "51d",
+      "chunk": 18
+    },
+    {
+      "refKey": "Ps.4",
+      "refDisplay": "Psal. IV",
+      "column": "52a",
+      "chunk": 18
+    },
+    {
+      "refKey": "Prov.13",
+      "refDisplay": "Prov. XIII",
+      "column": "52b",
+      "chunk": 18
+    },
+    {
+      "refKey": "2Cor.12",
+      "refDisplay": "II Cor XII",
+      "column": "53a",
+      "chunk": 18
+    },
+    {
+      "refKey": "2Cor.12",
+      "refDisplay": "ibid.",
+      "antecedent": "II Cor XII",
+      "antecedentColumn": "53a",
+      "ibidResolved": true,
+      "column": "53a",
+      "chunk": 18
+    },
+    {
+      "refKey": "Ps.63",
+      "refDisplay": "Psal. LXIII",
+      "column": "54b",
+      "chunk": 18
+    },
+    {
+      "refKey": "Ps.23",
+      "refDisplay": "Psal. XXIII",
+      "column": "54c",
+      "chunk": 19
+    },
+    {
+      "refKey": "Matt.17",
+      "refDisplay": "Matth. XVII",
+      "column": "55a",
+      "chunk": 19
+    },
+    {
+      "refKey": "Ps.14",
+      "refDisplay": "Psal. XIV.",
+      "column": "55a",
+      "chunk": 19
+    },
+    {
+      "refKey": "Ps.23",
+      "refDisplay": "Psal. XXIII",
+      "column": "55a",
+      "chunk": 19
+    },
+    {
+      "refKey": "Ps.14",
+      "refDisplay": "Psal. XIV.",
+      "column": "55b",
+      "chunk": 19
+    },
+    {
+      "refKey": "Ps.42",
+      "refDisplay": "Psal. XLII",
+      "column": "55b",
+      "chunk": 19
+    },
+    {
+      "refKey": "John.14",
+      "refDisplay": "Joan. XIV",
+      "column": "55c",
+      "chunk": 19
+    },
+    {
+      "refKey": "Matt.17",
+      "refDisplay": "Matth. XVII",
+      "column": "55c",
+      "chunk": 19
+    },
+    {
+      "refKey": "John.3",
+      "refDisplay": "Joan. III.",
+      "column": "57a",
+      "chunk": 19
+    },
+    {
+      "refKey": "Matt.17.5",
+      "refDisplay": "Matth. XI",
+      "refKeyPrinted": "Matt.11",
+      "corrected": true,
+      "correctionNote": "Migne prints (Matth. XI); the locus is Matt.17.5 (Vulgate numbering). Victorine B15, 2026-12-25.",
+      "column": "58c",
+      "chunk": 20
+    },
+    {
+      "refKey": "Ps.67",
+      "refDisplay": "Psal. LXVII",
+      "column": "60a",
+      "chunk": 21
+    },
+    {
+      "refKey": "Ps.67",
+      "refDisplay": "ibid.",
+      "antecedent": "Psal. LXVII",
+      "antecedentColumn": "60a",
+      "ibidResolved": true,
+      "column": "60a",
+      "chunk": 21
+    },
+    {
+      "refKey": "Deut.33",
+      "refDisplay": "Deut. XXXIII",
+      "column": "60d",
+      "chunk": 21
+    },
+    {
+      "refKey": "Prov.7",
+      "refDisplay": "Prov. VII",
+      "column": "61a",
+      "chunk": 21
+    },
+    {
+      "refKey": "Wis.8",
+      "refDisplay": "Sap. VIII",
+      "column": "61b",
+      "chunk": 21
+    },
+    {
+      "refKey": "Luke.16",
+      "refDisplay": "Luc. XVI",
+      "column": "62d",
+      "chunk": 22
+    }
+  ],
+  "fontes": [],
+  "heads": [
+    {
+      "la": "DE PRAEPARATIONE ANIMI AD CONTEMPLATIONEM, LIBER DICTUS BENJAMIN MINOR.",
+      "column": "1a",
+      "chunk": 0,
+      "en": "ON THE PREPARATION OF THE SPIRIT FOR CONTEMPLATION, THE BOOK CALLED BENJAMIN MINOR."
+    },
+    {
+      "la": "CAPUT PRIMUM. De studio sapientiae, et ejus commendatione. Benjamin adolescentulus in mentis excessu.",
+      "column": "1a",
+      "chunk": 0,
+      "en": "CHAPTER I. On the endeavor after wisdom, and its commendation. Benjamin, a stripling, in excess of mind [n: (Psal. LXVII)]."
+    },
+    {
+      "la": "CAPUT II. De desiderio justitiae, et ejus proprietate.",
+      "column": "2a",
+      "chunk": 0,
+      "en": "CHAPTER II. On the desire of justice, and its property."
+    },
+    {
+      "la": "CAPUT III. De gemino totius boni fonte, ratione videlicet et affectione.",
+      "column": "3a",
+      "chunk": 0,
+      "en": "CHAPTER III. On the twin fountain of all good, namely reason and affection."
+    },
+    {
+      "la": "CAPUT IV. Quomodo per studium sapientiae animus latenter saepe inducitur ad exercitia justitiae.",
+      "column": "3d",
+      "chunk": 0,
+      "en": "CHAPTER IV. How through the endeavor after wisdom the spirit is often secretly led to the exercises of justice."
+    },
+    {
+      "la": "CAPUT V. Quomodo imaginatio subserviat rationi, sensualitas affectioni.",
+      "column": "4c",
+      "chunk": 1,
+      "en": "CHAPTER V. How imagination is subservient to reason, sensuality to affection."
+    },
+    {
+      "la": "CAPUT VI. De vitio imaginationis et sensualitatis.",
+      "column": "5c",
+      "chunk": 1,
+      "en": "CHAPTER VI. On the vice of imagination and of sensuality."
+    },
+    {
+      "la": "CAPUT VII. Qui sint affectus principales, et quo ordine vel modo redigantur in virtutes.",
+      "column": "6a",
+      "chunk": 1,
+      "en": "CHAPTER VII. What are the principal affections, and in what order or manner they are brought to be virtues."
+    },
+    {
+      "la": "CAPUT VIII. Quomodo, vel unde oriatur ordinatus timor.",
+      "column": "6d",
+      "chunk": 1,
+      "en": "CHAPTER VIII. How, or whence, ordered fear arises."
+    },
+    {
+      "la": "CAPUT IX. Quomodo oriatur vel ordinetur dolor.",
+      "column": "7a",
+      "chunk": 1,
+      "en": "CHAPTER IX. How pain arises or is ordered."
+    },
+    {
+      "la": "CAPUT X. Quomodo oriatur vel ordinetur spes.",
+      "column": "7c",
+      "chunk": 2,
+      "en": "CHAPTER X. How hope arises or is ordered."
+    },
+    {
+      "la": "CAPUT XI. Quando oriatur vel ordinetur amor.",
+      "column": "8a",
+      "chunk": 2,
+      "en": "CHAPTER XI. When love arises or is ordered."
+    },
+    {
+      "la": "CAPUT XII. Quid sit proprium amoris.",
+      "column": "8c",
+      "chunk": 2,
+      "en": "CHAPTER XII. What is proper to love."
+    },
+    {
+      "la": "CAPUT XIII. Quomodo per invisibilium amorem mens instigetur ad invisibilium investigationem.",
+      "column": "9d",
+      "chunk": 2,
+      "en": "CHAPTER XIII. How through the love of invisible things the mind is spurred on to the investigation of invisible things."
+    },
+    {
+      "la": "CAPUT XIV. Quae sit prima via omni ingredienti ad invisibilium contemplationem, videlicet per imaginationem.",
+      "column": "10b",
+      "chunk": 3,
+      "en": "CHAPTER XIV. What is the first way for everyone who enters upon the contemplation of invisible things, namely through imagination."
+    },
+    {
+      "la": "CAPUT XV. Quomodo infirmorum speculationi divinae Scripturae alludant.",
+      "column": "10d",
+      "chunk": 3,
+      "en": "CHAPTER XV. How the divine Scriptures allude to the speculation of the infirm."
+    },
+    {
+      "la": "CAPUT XVI. Quod imaginatio alia sit bestialis, alia rationalis.",
+      "column": "11b",
+      "chunk": 3,
+      "en": "CHAPTER XVI. That one imagination is bestial, another rational."
+    },
+    {
+      "la": "CAPUT XVII. Quod cum imaginationem, rationem, voluntatem dicimus, diversis modis id accipimus.",
+      "column": "11d",
+      "chunk": 3,
+      "en": "CHAPTER XVII. That when we say imagination, reason, will, we take it in diverse ways."
+    },
+    {
+      "la": "CAPUT XVIII. De gemina speculatione, quae surgit ex imaginatione.",
+      "column": "12b",
+      "chunk": 3,
+      "en": "CHAPTER XVIII. On the twin speculation, which rises from imagination."
+    },
+    {
+      "la": "CAPUT XIX. De prima speculatione, et ejus proprietate.",
+      "column": "13b",
+      "chunk": 4,
+      "en": "CHAPTER XIX. On the first speculation, and its property."
+    },
+    {
+      "la": "CAPUT XX. De officio primae speculationis.",
+      "column": "13d",
+      "chunk": 4,
+      "en": "CHAPTER XX. On the office of the first speculation."
+    },
+    {
+      "la": "CAPUT XXI. De utilitate primae speculationis.",
+      "column": "14c",
+      "chunk": 4,
+      "en": "CHAPTER XXI. On the usefulness of the first speculation."
+    },
+    {
+      "la": "CAPUT XXII. De secunda speculatione, et ejus proprietate.",
+      "column": "15a",
+      "chunk": 4,
+      "en": "CHAPTER XXII. On the second speculation, and its property."
+    },
+    {
+      "la": "CAPUT XXIII. Quid sit familiare, seu etiam speciale speculationi secundae.",
+      "column": "16a",
+      "chunk": 5,
+      "en": "CHAPTER XXIII. What is familiar, or even special, to the second speculation."
+    },
+    {
+      "la": "CAPUT XXIV. Quanta sit jucunditas speculationis secundae.",
+      "column": "16d",
+      "chunk": 5,
+      "en": "CHAPTER XXIV. How great is the joyousness of the second speculation."
+    },
+    {
+      "la": "CAPUT XXV. De gemina virtutum prole quae nascitur ex edomita sensualitate.",
+      "column": "17c",
+      "chunk": 5,
+      "en": "CHAPTER XXV. On the twin offspring of virtues which is born of sensuality when it is tamed."
+    },
+    {
+      "la": "CAPUT XXVI. De rigore abstinentiae, et vigore patientiae, et eorum proprietate.",
+      "column": "18a",
+      "chunk": 5,
+      "en": "CHAPTER XXVI. On the rigor of abstinence, and the vigor of patience, and their property."
+    },
+    {
+      "la": "CAPUT XXVII. Quod sensualitatis appetitus non temperatur, si imaginationis evagatio non restringitur.",
+      "column": "19a",
+      "chunk": 6,
+      "en": "CHAPTER XXVII. That the appetite of sensuality is not tempered, if the wandering of imagination is not restrained."
+    },
+    {
+      "la": "CAPUT XXVIII. Quomodo per abstinentiam et patientiam animus roboratur ad omnem obedientiam.",
+      "column": "19c",
+      "chunk": 6,
+      "en": "CHAPTER XXVIII. How through abstinence and patience the spirit is invigorated to all obedience."
+    },
+    {
+      "la": "CAPUT XXIX. Quomodo ex abstinentia, humana laus surgit, et quam caute ejus appetitus temperandus sit.",
+      "column": "20b",
+      "chunk": 6,
+      "en": "CHAPTER XXIX. How from abstinence human praise rises, and how cautiously the appetite for it is to be tempered."
+    },
+    {
+      "la": "CAPUT XXX. Unde maxime soleat laus surgere, et quod vera laus sit de recta voluntate.",
+      "column": "21b",
+      "chunk": 6,
+      "en": "CHAPTER XXX. Whence praise is most of all wont to rise, and that true praise is of a right will."
+    },
+    {
+      "la": "CAPUT XXXI. Quomodo virtutibus praedictis muniatur tam disciplina cordis, quam corporis.",
+      "column": "21d",
+      "chunk": 7,
+      "en": "CHAPTER XXXI. How by the aforesaid virtues the discipline both of the heart and of the body is fortified."
+    },
+    {
+      "la": "CAPUT XXXII. Quod disciplina cogitationum non possit custodiri sine disciplina sensuum.",
+      "column": "22b",
+      "chunk": 7,
+      "en": "CHAPTER XXXII. That the discipline of thoughts cannot be guarded without the discipline of the senses."
+    },
+    {
+      "la": "CAPUT XXXIII. Quomodo in cordis custodia vicissim sibi virtutes praedictae cooperentur.",
+      "column": "23a",
+      "chunk": 7,
+      "en": "CHAPTER XXXIII. How in the guarding of the heart the aforesaid virtues work together with one another by turns."
+    },
+    {
+      "la": "CAPUT XXXIV. Quod perfectam patientiam semper comitatur misericordia.",
+      "column": "23d",
+      "chunk": 7,
+      "en": "CHAPTER XXXIV. That mercy always accompanies perfect patience."
+    },
+    {
+      "la": "CAPUT XXXV. Commendatio perfectae patientiae.",
+      "column": "24b",
+      "chunk": 8,
+      "en": "CHAPTER XXXV. A commendation of perfect patience."
+    },
+    {
+      "la": "CAPUT XXXVI. Quomodo, vel quo ordine oriatur verum gaudium.",
+      "column": "25b",
+      "chunk": 8,
+      "en": "CHAPTER XXXVI. How, or in what order, true joy arises."
+    },
+    {
+      "la": "CAPUT XXXVII. Comparatio interioris et exterioris dulcedinis.",
+      "column": "26c",
+      "chunk": 8,
+      "en": "CHAPTER XXXVII. A comparison of inward and outward sweetness."
+    },
+    {
+      "la": "CAPUT XXXVIII. Quid soleat impedire illud internum gaudium.",
+      "column": "27a",
+      "chunk": 9,
+      "en": "CHAPTER XXXVIII. What is wont to hinder that inward joy."
+    },
+    {
+      "la": "CAPUT XXXIX. Quomodo interna dulcedo soleat animum et ad fortia roborare, et ad humilia inclinare.",
+      "column": "27d",
+      "chunk": 9,
+      "en": "CHAPTER XXXIX. How inward sweetness is wont both to invigorate the spirit to strong things, and to bow it to humble things."
+    },
+    {
+      "la": "CAPUT XL. Quomodo vel quo ordine oriatur in nobis odium vitiorum.",
+      "column": "29d",
+      "chunk": 10,
+      "en": "CHAPTER XL. How or in what order the hatred of vices arises in us."
+    },
+    {
+      "la": "CAPUT XLI. Quam sit rarum ex vero vitiorum odio, zelum rectitudinis habere.",
+      "column": "30c",
+      "chunk": 10,
+      "en": "CHAPTER XLI. How rare it is, from a true hatred of vices, to have the zeal for uprightness."
+    },
+    {
+      "la": "CAPUT XLII. Quod sit officium veri zelatoris.",
+      "column": "31c",
+      "chunk": 10,
+      "en": "CHAPTER XLII. What is the office of the truly zealous man."
+    },
+    {
+      "la": "CAPUT XLIII. Quod veri zelatoris sit vigilare, non solum contra saevitiam, sed etiam contra fraudulentiam.",
+      "column": "32a",
+      "chunk": 11,
+      "en": "CHAPTER XLIII. That it belongs to the truly zealous man to watch, not only against savagery, but also against fraud."
+    },
+    {
+      "la": "CAPUT XLIV. Quale sit, vel quantum habere perfectum zelum animarum.",
+      "column": "33a",
+      "chunk": 11,
+      "en": "CHAPTER XLIV. Of what kind it is, or how great a thing, to have perfect zeal for souls."
+    },
+    {
+      "la": "CAPUT XLV. Quomodo, vel unde oriatur ordinatus pudor.",
+      "column": "33c",
+      "chunk": 11,
+      "en": "CHAPTER XLV. How, or whence, ordered shame arises."
+    },
+    {
+      "la": "CAPUT XLVI. Quis, vel qualis sit ordinatus pudor.",
+      "column": "34a",
+      "chunk": 11,
+      "en": "CHAPTER XLVI. What, or of what kind, ordered shame is."
+    },
+    {
+      "la": "CAPUT XLVII. Quam sit rarum habere pudorem verum.",
+      "column": "34d",
+      "chunk": 11,
+      "en": "CHAPTER XLVII. How rare it is to have true shame."
+    },
+    {
+      "la": "CAPUT XLVIII. Quid sit proprium pudoris.",
+      "column": "35a",
+      "chunk": 12,
+      "en": "CHAPTER XLVIII. What is proper to shame."
+    },
+    {
+      "la": "CAPUT XLIX. De utilitate et venustate verecundiae.",
+      "column": "35d",
+      "chunk": 12,
+      "en": "CHAPTER XLIX. On the usefulness and loveliness of bashfulness."
+    },
+    {
+      "la": "CAPUT L. Quomodo verecunda mens modestiae metas transgreditur, cum per superbiam et vanam gloriam corrumpitur.",
+      "column": "36c",
+      "chunk": 12,
+      "en": "CHAPTER L. How the bashful mind transgresses the bounds of modesty, when it is corrupted by pride and vainglory."
+    },
+    {
+      "la": "CAPUT LI. Quomodo verecunda mens ab intentionis suae rectitudine dejicitur.",
+      "column": "37c",
+      "chunk": 13,
+      "en": "CHAPTER LI. How the bashful mind is cast down from the uprightness of its intention."
+    },
+    {
+      "la": "CAPUT LII Quomodo sub uno eodemque tempore unde una corrumpitur, inde aliae virtutes quandoque nutriuntur.",
+      "column": "38b",
+      "chunk": 13,
+      "en": "CHAPTER LII. How at one and the same time, by that whereby one virtue is corrupted, others are at times nourished."
+    },
+    {
+      "la": "CAPUT LIII. Cum quanta instantia, vel cautela corrigenda sit intentio depravata.",
+      "column": "39a",
+      "chunk": 13,
+      "en": "CHAPTER LIII. With how great urgency, or caution, a depraved intention is to be corrected."
+    },
+    {
+      "la": "CAPUT LIV. Quomodo, vel quam caute oporteat intentionem mutare, et morum honesta non deserere.",
+      "column": "39d",
+      "chunk": 13,
+      "en": "CHAPTER LIV. How, or how cautiously, one ought to change the intention, and not forsake what is seemly in conduct."
+    },
+    {
+      "la": "CAPUT LV. Qua maxime consideratione debeamus intentionis depravationem castigare.",
+      "column": "40b",
+      "chunk": 14,
+      "en": "CHAPTER LV. By what consideration most of all we ought to chastise the depraving of the intention."
+    },
+    {
+      "la": "CAPUT LVI. Quod mens in omni corruptione sua debeat et patienter dolere, et de sua correctione non desperare.",
+      "column": "41b",
+      "chunk": 14,
+      "en": "CHAPTER LVI. That the mind in every corruption of its own ought both to be in pain patiently, and not to despair of its correction."
+    },
+    {
+      "la": "CAPUT LVII. Quomodo, vel quam caute per exprobrationem peccati vel per exactionem debiti, debeat corrupta mens flagellari.",
+      "column": "41c",
+      "chunk": 14,
+      "en": "CHAPTER LVII. How, or how cautiously, by the reproaching of sin or by the exacting of the debt, the corrupted mind ought to be scourged."
+    },
+    {
+      "la": "CAPUT LVIII. Quomodo per nimiam afflictionem mens quandoque usque ad impudentiam effrenatur.",
+      "column": "42c",
+      "chunk": 14,
+      "en": "CHAPTER LVIII. How through excessive affliction the mind is at times unbridled as far as shamelessness."
+    },
+    {
+      "la": "CAPUT LIX. Quod nec ordinata verecundia sit bona, nisi sit et moderata.",
+      "column": "43a",
+      "chunk": 14,
+      "en": "CHAPTER LIX. That not even ordered bashfulness is good, unless it be also moderated."
+    },
+    {
+      "la": "CAPUT LX. De principalium affectuum numero, et ordinandi modo compendiosa recapitulatio.",
+      "column": "43c",
+      "chunk": 15,
+      "en": "CHAPTER LX. A compendious recapitulation of the number of the principal affections, and of the manner of ordering them."
+    },
+    {
+      "la": "CAPUT LXI. Quod affectus ordinati veraciter sunt boni, si sunt et moderati.",
+      "column": "44a",
+      "chunk": 15,
+      "en": "CHAPTER LXI. That ordered affections are truly good, if they are also moderated."
+    },
+    {
+      "la": "CAPUT LXII. Quibus modis timor mensuram aequitatis transgreditur.",
+      "column": "44b",
+      "chunk": 15,
+      "en": "CHAPTER LXII. In what manners fear transgresses the measure of equity."
+    },
+    {
+      "la": "CAPUT LXIII. Ad quam impudentem evagationem nimius timor mentem prostituit.",
+      "column": "45a",
+      "chunk": 15,
+      "en": "CHAPTER LXIII. To how shameless a wandering excessive fear prostitutes the mind."
+    },
+    {
+      "la": "CAPUT LXIV. De vi, vel efficacia timoris sine quo nec mala deserimus, nec bona inchoamus.",
+      "column": "45d",
+      "chunk": 15,
+      "en": "CHAPTER LXIV. On the force, or efficacy, of fear, without which we neither forsake evils, nor begin goods."
+    },
+    {
+      "la": "CAPUT LXV. De principalitate timoris, et aliis affectibus qui quibus principentur.",
+      "column": "46b",
+      "chunk": 16,
+      "en": "CHAPTER LXV. On the sovereignty of fear, and the other affections, which are sovereign over which."
+    },
+    {
+      "la": "CAPUT LXVI. Quomodo virtutes in vitia vertantur nisi per discretionem moderentur.",
+      "column": "47c",
+      "chunk": 16,
+      "en": "CHAPTER LXVI. How virtues are turned into vices unless they are moderated through discernment."
+    },
+    {
+      "la": "CAPUT LXVII. Quomodo, vel quam sero oriatur discretio cum sit prima proles rationis.",
+      "column": "48a",
+      "chunk": 16,
+      "en": "CHAPTER LXVII. How, or how late, discernment arises, although it is the first offspring of reason."
+    },
+    {
+      "la": "CAPUT LXVIII. De discretionis utilitate, vel ejus proprietate.",
+      "column": "48d",
+      "chunk": 17,
+      "en": "CHAPTER LXVIII. On the usefulness of discernment, or its property."
+    },
+    {
+      "la": "CAPUT LXIX. Quam sit utile et item quam sit difficile discretioni perfecte obtemperare.",
+      "column": "49c",
+      "chunk": 17,
+      "en": "CHAPTER LXIX. How useful it is, and likewise how difficult it is, perfectly to obey discernment."
+    },
+    {
+      "la": "CAPUT LXX. De multiplici officio verae discretionis.",
+      "column": "50c",
+      "chunk": 17,
+      "en": "CHAPTER LXX. On the manifold office of true discernment."
+    },
+    {
+      "la": "CAPUT LXXI. De gemina prole rationis, gratia videlicet discretionis, et gratia contemplationis.",
+      "column": "51b",
+      "chunk": 17,
+      "en": "CHAPTER LXXI. On the twin offspring of reason, namely the grace of discernment, and the grace of contemplation."
+    },
+    {
+      "la": "CAPUT LXXII. Quomodo per plenam cognitionem sui, sublevetur animus ad contemplationem Dei.",
+      "column": "51c",
+      "chunk": 18,
+      "en": "CHAPTER LXXII. How through full cognition of itself the spirit is lifted up to the contemplation of God."
+    },
+    {
+      "la": "CAPUT LXXIII. Quam sit arduum, vel difficile gratiam contemplationis obtinere.",
+      "column": "52b",
+      "chunk": 18,
+      "en": "CHAPTER LXXIII. How arduous, or difficult, it is to obtain the grace of contemplation."
+    },
+    {
+      "la": "CAPUT LXXIV. De illo contemplationis genere, quod est supra rationem.",
+      "column": "52d",
+      "chunk": 18,
+      "en": "CHAPTER LXXIV. On that kind of contemplation which is above reason."
+    },
+    {
+      "la": "CAPUT LXXV. De supereminentia spiritualium theoriarum.",
+      "column": "53d",
+      "chunk": 18,
+      "en": "CHAPTER LXXV. On the supereminence of spiritual beholdings."
+    },
+    {
+      "la": "CAPUT LXXVI. Quam sit rarum, vel quam jucundum, spirituales theorias in usum adducere et in oblectamentum vertere.",
+      "column": "54c",
+      "chunk": 19,
+      "en": "CHAPTER LXXVI. How rare it is, or how joyous, to bring spiritual beholdings into practice, and to turn them into enjoyment."
+    },
+    {
+      "la": "CAPUT LXXVII. Quod frustra nitimur ad summa sine praeveniente gratia.",
+      "column": "55b",
+      "chunk": 19,
+      "en": "CHAPTER LXXVII. That we strive in vain toward the highest things without grace going before us."
+    },
+    {
+      "la": "CAPUT LXXVIII. Quantum valeat plena cognitio sui.",
+      "column": "55d",
+      "chunk": 19,
+      "en": "CHAPTER LXXVIII. How much full cognition of oneself avails."
+    },
+    {
+      "la": "CAPUT LXXIX. Quibus modis ad scientiae altitudinem pertingimus.",
+      "column": "56a",
+      "chunk": 19,
+      "en": "CHAPTER LXXIX. In what manners we attain to the height of knowledge."
+    },
+    {
+      "la": "CAPUT LXXX. Quomodo summis conatibus nostris, divina revelatio occurrat.",
+      "column": "56d",
+      "chunk": 19,
+      "en": "CHAPTER LXXX. How divine revelation comes to meet our highest efforts."
+    },
+    {
+      "la": "CAPUT LXXXI. Quam suspecta debeat esse omnis revelatio, quam non comitatur Scripturarum attestatio.",
+      "column": "57b",
+      "chunk": 20,
+      "en": "CHAPTER LXXXI. How suspect every revelation ought to be, which the attestation of the Scriptures does not accompany."
+    },
+    {
+      "la": "CAPUT LXXXII. Quam sint incomprehensibilia, quae mens per excessum videt ex revelatione divina.",
+      "column": "58a",
+      "chunk": 20,
+      "en": "CHAPTER LXXXII. How incomprehensible are the things which the mind sees through excess from divine revelation."
+    },
+    {
+      "la": "CAPUT LXXXIII. Quod illa mens divinas revelationes percipit, quae in intimis stare consuevit.",
+      "column": "59b",
+      "chunk": 20,
+      "en": "CHAPTER LXXXIII. That that mind receives divine revelations, which has been accustomed to stand in its inmost things."
+    },
+    {
+      "la": "CAPUT LXXXIV. Quomodo mens se ad interiora colligere debeat, quae in coelestium contemplationem anhelat.",
+      "column": "59d",
+      "chunk": 21,
+      "en": "CHAPTER LXXXIV. How the mind which pants for the contemplation of heavenly things ought to gather itself to inward things."
+    },
+    {
+      "la": "CAPUT LXXXV. Quam sit jucundum, et dulce contemplationis gratiam familiare habere.",
+      "column": "60c",
+      "chunk": 21,
+      "en": "CHAPTER LXXXV. How joyous, and sweet, it is to have the grace of contemplation familiar."
+    },
+    {
+      "la": "CAPUT LXXXVI. De duobus generibus contemplationum.",
+      "column": "61c",
+      "chunk": 21,
+      "en": "CHAPTER LXXXVI. On two kinds of contemplations."
+    },
+    {
+      "la": "CAPUT LXXXVII. Quomodo contemplatio desinat in meditationem, vel quomodo meditatio surgat in contemplationem.",
+      "column": "62b",
+      "chunk": 22,
+      "en": "CHAPTER LXXXVII. How contemplation ends in meditation, or how meditation rises into contemplation."
+    }
+  ],
+  "headnotes": [],
+  "unparsed": [],
+  "proseNotes": []
+}

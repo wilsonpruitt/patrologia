@@ -1,0 +1,10 @@
+id	col	kind	ours	b54	note
+X1	0744D	migne-sort	sensnum	sensnum	zoom 3x: n for u; Migne's own; crux, not patched
+X2	0748B	migne-sort	claruissset	claruissset	zoom 3x; Migne's own; crux
+X3	0756D	migne-sort	oncupiscentia	oncupiscentia	zoom 3x; c missing, a space before; Migne's own; crux
+X4	0756B	migne-sort	numurus	numurus	Par numurus; Migne's own; crux
+X5	0755C	migne-sort	arithemeticam	arithemeticam	ari-/themeticam; Migne's own; crux
+X6	0762C	migne-sort	Qnae	Qnae	zoom 3x; Migne's own; crux
+P1	0761B	patch	latore	latere	zoom 3x; plate "luto, latere, lapide"
+P2	0762B	patch	bu t yrum	butyrum	spacing artefact of the TEI (plate "butyrum", y italic)
+P3	0772C	patch-to-plate	Quam si quis familiarius amare	Qnam si quis familiarius amare	zoom 4x: plate prints Qnam (n-shaped u sort); our TEI has Quam. RULING: the Latin follows the plate, so patch to Qnam; crux for the stint (same class as X6 Qnae)

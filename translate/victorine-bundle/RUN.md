@@ -17,7 +17,7 @@ Rules: at most 3 agents at once. Method per work: `translate/victorine-b4/RUN.md
 | work | setup | stints | harmonise | blind | total |
 |---|---|---|---|---|---|
 | B14 | 0.16 + 0.20 | | | | |
-| B15 | 0.23 | 2.00 | 0.35 | | |
+| B15 | 0.23 | 2.00 | 0.35 | 0.29 | **2.87** |
 | B16 | 0.16 | | | | |
 | B17 | 0.13 | | | | |
 
@@ -35,3 +35,6 @@ Rules: at most 3 agents at once. Method per work: `translate/victorine-b4/RUN.md
 - **B17 SETUP DONE** (Sonnet, 0.13M, a model of its kind): 28 chunks, all 33 pages line by line at native size, 173 speeches each its own paragraph, 2 foot notes, 15 letter and Hebrew patches, 4 wrong locators. Coordinator saw the garbled *bethula* at 605A himself. Title one head. RULINGs YES. Stints S29-S33; `translate/victorine-b8/WORK-NOTES.md`.
 - **B18 setup (Sonnet): RUNNING** (stints from S34).
 - **B15 HARMONISED** (0.35M; `translate/victorine-b6/HARMONISE.md`, GLOSSARY § R6; 98 edits, table read by the coordinator; 0060D "most beloved of the Lord" YES). **INTEGRATED** (`translate/victorine-bundle/integrate.py`): stamped, 105 paragraphs, 1,327 sentences; verify and plate-gate OK. ⛔ do not re-chunk 11528. **Blind read (Opus): RUNNING.**
+- **B15 blind read DONE** (0.29M): 15 findings, no negation of ours lost, none confused in the household. Twelve taken (seven new `[cj:]`, *noluerunt* 0036D among them); *rimari* 0038A, *suo* 0020D, *vigorem* 0019A cruxes only.
+- ✅ **B15 BUILT LOCALLY 2026-12-25** `site/pl/196/benjamin-minor/`: 2.87M against 2.9M; DRAFT About (Thomas's words checked in PL 206, 11703); five index corrections. Preflight 12/13: the one failure is polarity on 11054, still being translated.
+- **B14 S21 DONE** (0.41M; 0006-0009; 3 `[cj:]`, 1 `[var:]`; Gen. 4-43). Coordinator read 0009 (end) and 0006 (head): right. Starred notes re-keyed `*`; two capitals patched. **S22 RUNNING. B16 S24 RUNNING.**

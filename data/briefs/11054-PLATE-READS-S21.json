@@ -1,0 +1,82 @@
+{
+  "_note": "Stint S21, Victorine bundle B14, 11054, chunks 0006-0009. All copies on disk are the 1879 reprint; our file follows another printing. The second copy was opened by eye (crops) at the marker sites and at the places where our word and the reprint differ, those named in cruces-S21; it was not read whole.",
+  "series": "pl",
+  "volume": 175,
+  "scan": "raw/scans/victorine-b5/g135 (300 dpi)",
+  "second_witness": "raw/scans/victorine-b5/g37, u175 (crops at marker sites and variants; OCR for the rest)",
+  "page_map": "translate/victorine-b5/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0044A",
+      "to": "0044D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c43",
+      "source": "g135 c43.png read whole width by eye in six crops, corners read; every word also compared by script with the OCR of g135, g37, u175, uv175",
+      "found": "44A-44D (the right column of the page only; the left is S20's). Abel, frater tuus. Note (30)."
+    },
+    {
+      "from": "0045A",
+      "to": "0046D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c45",
+      "source": "g135 c45.png read whole width by eye in six crops, corners read; every word also compared by script with the OCR of g135, g37, u175, uv175",
+      "found": "45A-46D. opere tuo Noe (no stop); et si enim. Notes (31), (32), (33)."
+    },
+    {
+      "from": "0047A",
+      "to": "0048D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c47",
+      "source": "g135 c47.png read whole width by eye in six crops, corners read; every word also compared by script with the OCR of g135, g37, u175, uv175",
+      "found": "47A-48D. super coelestes; vicesimus dies noni mensis; decima octava noni mensis; primus in narrando; in substantia bestiae. Notes (34), (35), (36)."
+    },
+    {
+      "from": "0049A",
+      "to": "0050D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c49",
+      "source": "g135 c49.png read whole width by eye in six crops, corners read; every word also compared by script with the OCR of g135, g37, u175, uv175",
+      "found": "49A-50D. cupiditate; Heber; Chanaan; Capturim; simile est quid dicat; ligatus. Notes (37), (38)."
+    },
+    {
+      "from": "0051A",
+      "to": "0052D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c51",
+      "source": "g135 c51.png read whole width by eye in six crops, corners read; every word also compared by script with the OCR of g135, g37, u175, uv175",
+      "found": "51A-52D. praeberent et scilicet; Leva manum roman; sub tegminis; qualitatem : loquendi; surgit : videat. Notes (38*), (39), (40)."
+    },
+    {
+      "from": "0053A",
+      "to": "0054D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c53",
+      "source": "g135 c53.png read whole width by eye in six crops, corners read; every word also compared by script with the OCR of g135, g37, u175, uv175",
+      "found": "53A-54D. numquam; de scapulo; errat non sit pinguis; GEN. XXVI.) and GEN. XXVII.) without opening parenthesis. Notes (41)-(44)."
+    },
+    {
+      "from": "0055A",
+      "to": "0056D",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c55",
+      "source": "g135 c55.png read whole width by eye in six crops, corners read; every word also compared by script with the OCR of g135, g37, u175, uv175",
+      "found": "55A-56D. [si]; non imperfectionem; secundam certam; de facto; filios, etc. Notes (45), (46), (47)."
+    },
+    {
+      "from": "0057A",
+      "to": "0058B",
+      "depth": "full",
+      "date": "2026-12-25",
+      "pages": "c57",
+      "source": "g135 c57.png read whole width by eye in six crops, corners read; every word also compared by script with the OCR of g135, g37, u175, uv175",
+      "found": "57A-58B (the rest of col. 58 is S22's). tantam desirabat; Nam aliter; magnam ejus potestatem (no esse); a στολον Graeco; nunc fuerat; comedunt without a mark. Note (48)."
+    }
+  ]
+}

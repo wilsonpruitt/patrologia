@@ -110,3 +110,10 @@ Gen 37:10 *num ego* · Gen 37:4 *quidquam pacifice loqui* · Prov 13:12 *Spes ..
 - **0060A** *notitiam*: "knowledge".
 - **0060D** *amantissimus Domini* (Deut 33:12): "the most beloved of the Lord", not "most loving". The verse is the blessing of the tribe that the Lord loves, and a reader takes "most loving of the Lord" for a slip. ⚑ In address *amantissime* is "most loving" in the live 11544; if Richard hears the lover in the word here too, S19's wording was right.
 - Rulings (b), (e), (f), (h) stand as S19 had them.
+
+## BLIND READ, 2026-12-25 (over the lines above where they differ)
+- **0052A** *flammam desiderii conspicit*: `[cj: concipit]` set; *Benjamin concepisse* in the next line hangs on it.
+- **0055A** *habitavit*: `[cj: habitabit]` set (0055B).
+- **0056C** *qui ascendere non vult, nisi cum discipulis tribus*: of Christ; the English is reordered.
+- **0060A** *cognitionum*: `[cj: cogitationum]` set, as the next sentence shows.
+- **0062D** *secundum quam*: the prudence of the flesh, not the goods.

@@ -14,3 +14,7 @@
 - S20's table FOR THE LATER STINTS (`src/english/11054/cruces-S20.md`) binds. All five markers CONFIRMED (34C *coeli* too: his own gloss at 35D decides). Title now one head; note 24 moved to the head of CAP. VI, where the plate has it.
 - Read the control page whole AND a second copy at every place where our word and the reprint differ. Compare word by word and log "full".
 - A gloss may stay curt, but a reader must see what is glossed. S20's level is right.
+
+## After S21 (coordinator): binds S22, S23
+- S21's names and terms (`cruces-S21.md`, end) bind. Its four markers CONFIRMED. The starred notes (38*, 48*) stand now as `[fn: * | ...]` and take an `[nt:]` like the rest.
+- 53D, 55B, 50C, 55D: cruxes only, as S21 has them.

@@ -111,3 +111,11 @@ Head of ch. XLIII *erit zelatoris* · 0033A *medius*, *nitur* · 0033B *animan*,
 - **0042B, 0042D, 0045B** *se temperare a*: "hold itself back from"; *temperare* with an object is "temper".
 - **0043A** *nonnisi solo*: "by nothing but the sole bridle". **0043C** *si esset ... cohiberet, non incurrisset*: past in English.
 - **Head of ch. LX**: a nominative *recapitulatio* with *De*: "A compendious recapitulation of".
+
+## BLIND READ, 2026-12-25 (over the lines above where they differ)
+- **0036D** *quod pro Deo facere voluerunt*: `[cj: noluerunt]` set. For shame they do what they would not do for God. *voluerunt* could stand as "wished, and did not" (0039B *disponebamus*); so a marker only.
+- **0038A** *mirari incipimus*: perhaps *rimari*, "search out", for Dinah goes out to pry. It construes. Not marked.
+- **0038C** *suis saepe favoribus non favere*: "its own favors" again; the added words are withdrawn.
+- **0039B** the feminines go with *mens* (*mentis tumorem*): "his mind".
+- **0041C** *est ibi Levi*: `[cj: tibi]` set, the pair of *est tibi Simeon*.
+- **0043C** *quanto verius*: takes up *verum odium*: "the truer these are".
