@@ -31,6 +31,18 @@
    ]
   },
   {
+   "idno": "11530",
+   "series": "pl",
+   "volume": 196,
+   "tier": 3,
+   "coverage": "full",
+   "notes_recovered": 0,
+   "columns": "0887C-0992B, all 53 plate sheets (PDF p501-p555 of s262, with the 119 map from col 931) read whole at native size in half-page crops, 2026-12-25",
+   "method": "2026-12-25 Victorine bundle run 19 setup (translate/victorine-b10/SETUP.md, PASS-LOG.md, FOOT-INVENTORY.tsv): every sheet, both columns, read at 300 dpi against the TEI (control s262, 1855; u0196, g104, cur vote), corner numbers read first. No numbered notes, no asterisk or letter keys, no Forte, no al. variants, no Greek or Hebrew, no tables or figures on any of the 53 sheets; marginalia are band letters, sheet signatures (29 at 897, 30 at 929, 31 at 961) and the six book heads. A checked zero on the whole work, not a sample.",
+   "verified": "2026-12-25"
+  },
+
+  {
    "idno": "90001",
    "series": "pl",
    "volume": 129,

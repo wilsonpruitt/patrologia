@@ -1,0 +1,543 @@
+id	col	chunk	type	ours(TEI)	alt	u0196	g104	cur	s262	verdict	note
+F001	0887C	0000	letters	PROLOGUS.	prolem	prolem	prolem	prolem	PROL(	N noise	reprint OCR: heading PROLOGUS matched to body word; s262 prints PROLOGUS
+F002	0887C	0000	neg1	non	nou	non (=)	ubinon	non (=)	non (=)	N noise	OCR noise; s262 'non'
+F003	0888C	0000	letters	quo	quod	quod	quod	quod	quo (=)	V reprint-only variant (listed, not patched)	reprints 'quod'; s262 prints 'quo' (Clamet de quo nil boni): reprint-only variant, not patched
+F004	0888C	0000	letters	spe	speret	speret	speret	sperel	spc	M Migne's own (crux, not patched)	s262 prints 'spe et' (speret split, Migne's own gap); reprints print 'speret'; crux
+F005	0888C	0000	letters	ab	al.	al.	al.	ab (=)	ab (=)	N noise	OCR noise; s262 'ab ore'
+F006	0889A	0000	letters	sicuti	secuti	seculi	secuti	secuti	sicuti (=)	V reprint-only variant (listed, not patched)	reprints 'secuti'; s262 prints 'sicuti': reprint-only
+F007	0889A	0000	letters	pervenitur,	perveni-	perveni-	pervenitur, (=)	perveni-	pervenitur, (=)	N noise	hyphen/ligature; s262 'perveni-|tur'
+F008	0889A	0000	letters	XVII)	xvi)	xvi)	xvi):	xvi)	xvii): (=)	N noise	OCR noise; s262 = ours on the strip
+F009	0889B	0000	letters	accepimus?	accipimus	aceipimus	accipimus	accipimus	accepimus (=)	N noise	OCR noise; s262 = ours on the strip
+F010	0889C	0000	letters	possimus	possumus	possumus	pessumus	possumus	possimus (=)	N noise	OCR noise; s262 = ours on the strip
+F011	0890A	0000	neg1	non	noni	non (=)	non (=)	noni	non (=)	N noise	OCR noise; s262 = ours on the strip
+F012	0890C	0000	letters	(Isa.	(/sa.	(/sa.	(/sa.	([sa.	(Isa. (=)	N noise	OCR noise; s262 = ours on the strip
+F013	0890C	0000	neg1	non	nom	non (=)	(absent)	non (=)	non (=)	N noise	OCR noise; s262 = ours on the strip
+F014	0890D	0000	nonword	apprehendimus		(absent)	(absent)	(absent)	(absent)	N noise	OCR noise; s262 = ours on the strip
+F015	0889A	0000	insert	pervenitur,	tur,	perveni-	pervenitur, (=)	perveni-	pervenitur, (=)	N noise	OCR noise / band-letter or hyphen artefact; s262 = ours on the strip
+F016	0889D	0000	insert	ad	hoe	ad (=)	ad (=)	ad (=)	ad (=)	N noise	OCR noise / band-letter or hyphen artefact; s262 = ours on the strip
+F017	0890A	0000	insert	(Act.	1).	(Act. (=)	(Act. (=)	(Act. (=)	(Act. (=)	N noise	OCR noise / band-letter or hyphen artefact; s262 = ours on the strip
+F018	0890C	0000	insert	(Isa.	,vu),	(/sa.	(/sa.	([sa.	(Isa. (=)	N noise	OCR noise / band-letter or hyphen artefact; s262 = ours on the strip
+F019	0890D	0000	insert	et	hoe	et (=)	et (=)	et (=)	e&	N noise	OCR noise / band-letter or hyphen artefact; s262 = ours on the strip
+F020	0891A	0000	neg1	nisi	ursi	nisi (=)	ursi	nisi (=)	uisi	N noise	OCR noise / band-letter or hyphen artefact; s262 = ours on the strip
+F021	0891B	0000	neg1	Nisi	JVisi / Ni	JVisi	Ni	Nisi (=)	Nisi (=)	N noise	OCR noise / band-letter or hyphen artefact; s262 = ours on the strip
+F022	0891B	0000	neg1	non	ion	non (=)	ion	non (=)	non (=)	N noise	OCR noise
+F023	0891B	0000	del	VII)		(absent)	uelis	(absent)	(absent)	N noise	OCR noise; Isa. VII present on s262
+F024	0891B	0000	neg1	Nisi	Jis?	JVisi	Ni	Nisi (=)	Nisi (=)	N noise	OCR noise
+F025	0891D	0001	letters	possunt.	possent.	possent.	(absent)	possent.	possunt, (=)	V reprint-only variant (listed, not patched)	reprints a,b read "possent"; s262 prints "possunt" (891D, line "nonnisi per te fieri possunt"); reprint-only, not patched
+F026	0892B	0001	del	hac		(absent)	(absent)	(absent)	hac. (=)	N noise	band letter B interrupts the line; s262 = ours
+F027	0892B	0001	letters	Hae	Hec	Hec	Hiee	Hec	Hz	N noise	ae ligature OCR; s262 Hae
+F028	0892C	0001	del	hoc		(absent)	(absent)	hoec	hoc (=)	N noise	OCR noise; s262 = ours
+F029	0892C	0001	neg1	non	o. / no!	non (=)	(absent)	non (=)	non (=)	N noise	OCR noise (g mis-OCR / line mismatch); s262 = ours on the strip
+F030	0892C	0001	letters	tam	íam	íam	(absent)	iam	tam (=)	N noise	OCR noise (g mis-OCR / line mismatch); s262 = ours on the strip
+F031	0892C	0001	neg1	non	Lon	non (=)	(absent)	non (=)	non (=)	N noise	OCR noise (g mis-OCR / line mismatch); s262 = ours on the strip
+F032	0892C	0001	letters	nunquam	quam	quam	(absent)	quam	nunquam (=)	N noise	OCR noise (g mis-OCR / line mismatch); s262 = ours on the strip
+F033	0892C	0001	neg1	non	nom	non (=)	(absent)	non (=)	non (=)	N noise	OCR noise (g mis-OCR / line mismatch); s262 = ours on the strip
+F034	0892D	0001	neg1	non	o	non (=)	NEN	non (=)	non (=)	N noise	OCR noise (g mis-OCR / line mismatch); s262 = ours on the strip
+F035	0892D	0001	letters	cogitamus.	cogita-	cogita-	cogitas	cogita	cogita-	N noise	OCR noise (g mis-OCR / line mismatch); s262 = ours on the strip
+F036	0891B	0000	insert	(Isa.	vu).	(Isa. (=)	Isai.	(Isa. (=)	(Isa. (=)	N noise	OCR noise / line-break difference between printings / band letter; s262 = ours on the strip
+F037	0892A	0001	insert	vita	p	vita (=)	via	vita (=)	vita (=)	N noise	OCR noise / line-break difference between printings / band letter; s262 = ours on the strip
+F038	0892B	0001	insert	In	hae	In (=)	In (=)	Iu	jn (=)	N noise	OCR noise / line-break difference between printings / band letter; s262 = ours on the strip
+F039	0892B	0001	insert	insistere.	c	insistere. (=)	(absent)	insistere. (=)	insistere, (=)	N noise	OCR noise / line-break difference between printings / band letter; s262 = ours on the strip
+F040	0893A	0001	nonword	tepidas	lepidas / iepidas	lepidas	(absent)	iepidas	tepidas (=)	N noise	OCR noise / line-break difference between printings / band letter; s262 = ours on the strip
+F041	0893B	0001	del	haec		(absent)	hiec.	hiec.	hzc	N noise	OCR noise / line-break difference between printings / band letter; s262 = ours on the strip
+F042	0893C	0001	letters	factus,	faetus,	faetus,	factus, (=)	faetus,	factus, (=)	N noise	OCR noise / line-break difference between printings / band letter; s262 = ours on the strip
+F043	0893C	0001	neg1	non	nou / Fion	non (=)	non (=)	non (=)	non (=)	N noise	OCR noise
+F044	0893C	0001	nonword	logo,	lego,	(absent)	(absent)	lego,	lego,	P patched	s262 prints "lego" (893C "frequenter audio vel lego"); TEI "logo" is our file; reprints also lego: PATCH logo->lego
+F045	0893C	0001	neg1	non	n	non (=)	non (=)	non (=)	non (=)	N noise	OCR noise
+F046	0894B	0001	letters	quotidiana	diana	diana	diana	quotij;	quotidiana (=)	N noise	hyphen quoti-|diana
+F047	0894C	0001	letters	quae	qu»	que (=)	qu»	qu»	qux	N noise	ae ligature OCR
+F048	0894C	0001	letters	aeterno,	ceterno,	sterno,	sterno,	eterno, (=)	:terno,	N noise	ae ligature OCR
+F049	0894D	0002	nonword	supermundana,		(absent)	(absent)	(absent)	(absent)	N noise	hyphen super-|mundana split
+F050	0895A	0002	letters	quae	qua	qua	qua	qua	qua	N noise	OCR noise / ligature / line mismatch; s262 = ours on the strip
+F051	0895A	0002	nonword	coaevum,	cosevum, / coxvum, / cozvum,	cosevum,	coxvum,	cozvum,	coxvum,	N noise	OCR noise / ligature / line mismatch; s262 = ours on the strip
+F052	0895B	0002	letters	inaccessibilis	sibilis	sibilis	sibilis	sibilis	inaccessibilis (=)	N noise	OCR noise / ligature / line mismatch; s262 = ours on the strip
+F053	0895B	0002	neg1	nil	n	nil (=)	n	nil (=)	nil (=)	N noise	OCR noise / ligature / line mismatch; s262 = ours on the strip
+F054	0896B	0002	neg1	non	o	non (=)	non (=)	non (=)	non (=)	N noise	OCR noise / ligature / line mismatch; s262 = ours on the strip
+F055	0896C	0002	del	non		non (=)	(absent)	non (=)	non (=)	N noise	OCR noise / ligature / line mismatch; s262 = ours on the strip
+F056	0896D	0002	neg1	nisi	II / nisiipsa	nisi (=)	(absent)	(absent)	nisi (=)	N noise	OCR noise / ligature / line mismatch; s262 = ours on the strip
+F057	0895C	0002	insert	(Rom.	1).	(Rom. (=)	(absent)	(Rom. (=)	(lom,	N noise	OCR noise (numeral/ligature/line mismatch); s262 = ours on the strip
+F058	0896A	0002	insert	in	hae	in (=)	in (=)	in (=)	in (=)	N noise	OCR noise (numeral/ligature/line mismatch); s262 = ours on the strip
+F059	0897A	0002	letters	XIII.	XII.	XIII. (=)	XII.	XII.	Xil.	N noise	OCR noise (numeral/ligature/line mismatch); s262 = ours on the strip
+F060	0897B	0002	letters	quaelibet	qualibet	qualibet	quilibet	qualibet	quzelibet	N noise	OCR noise (numeral/ligature/line mismatch); s262 = ours on the strip
+F061	0897C	0003	del	una		una (=)	una (=)	una (=)	una (=)	N noise	OCR noise (numeral/ligature/line mismatch); s262 = ours on the strip
+F062	0897C	0003	neg1	non	ion	non (=)	non (=)	non (=)	non (=)	N noise	OCR noise (numeral/ligature/line mismatch); s262 = ours on the strip
+F063	0897D	0003	neg1	non	n	non (=)	non (=)	non (=)	(absent)	N noise	OCR noise (numeral/ligature/line mismatch); s262 = ours on the strip
+F064	0897D	0003	letters	naturae	natura	nalura	natura	natura	natura:	N noise	ae ligature OCR
+F065	0898C	0003	letters	parem	rem	rem	rem	rem	parem (=)	N noise	line mismatch; s262 "parem haberet"
+F066	0898C	0003	neg1	non	nou.	non. (=)	non. (=)	nou.	non (=)	M Migne's own (crux, not patched)	s262 prints "quoa non sit Deus nisi unus" in italics (898C; worn d); TEI "quod" = the evident type; no patch, noted as worn sort
+F067	0898C	0003	neg1	non	nom	non. (=)	non. (=)	nou.	non (=)	M Migne's own (crux, not patched)	same line as F066 (898C quoa/quod, worn d)
+F068	0898D	0003	neg1	nisi	misi	nisi (=)	nisi (=)	misi	nisi (=)	N noise	OCR noise
+F069	0897B	0002	insert	sapientia.	p	sapientia. (=)	sapientia. (=)	sapientia. (=)	sapientia. (=)	N noise	band letter B; s262 = ours
+F070	0898B	0003	insert	substantia	hoe	solasubstantia	solasubstantià	solasubstantia	substantia (=)	N noise	line mismatch; s262 = ours
+F071	0898C	0003	insert	vera	divi-	vera (=)	vera (=)	vera (=)	vera (=)	N noise	line mismatch; s262 = ours
+F072	0900A	0003	letters	sine	ne	ne	(absent)	ne	sine (=)	N noise	OCR noise; s262 = ours
+F073	0900C	0004	neg1	non	o	non (=)	(absent)	non (=)	non (=)	N noise	OCR noise; s262 = ours
+F074	0901A	0004	letters	consideraratione	consideratione	consideratione	considex	consideratione	consideraratione (=)	M Migne's own (crux, not patched)	901A: s262 line-end "considera-" + next line begins "ratione": TEI "consideraratione" is Migne's own dittography (reprints print the sound word); crux, not patched
+F075	0901A	0004	letters	considetione,	consideratione,	consideratione,	(absent)	consideratione,	consideáione,	M Migne's own (crux, not patched)	901A/B: TEI "considetione" = s262 prints "conside-|[..]tione" gap (Migne's own); reprints print consideratione; crux, not patched
+F076	0901B	0004	letters	aut	ut	aut (=)	(absent)	aut (=)	aut (=)	N noise	band letter B / line mismatch; s262 = ours
+F077	0901C	0004	nonword	frequentamus.		(absent)	(absent)	(absent)	(absent)	N noise	heading OCR (LIBER SECUNDUS); s262 = ours
+F078	0901C	0004	nonword	acceptet,		(absent)	(absent)	(absent)	(absent)	N noise	heading/line mismatch around LIBER SECUNDUS; s262 = ours
+F079	0901C	0004	letters	qua	quam	quam	quam	(absent)	(absent)	N noise	same
+F080	0901C	0004	nonword	inhaereret,		(absent)	(absent)	(absent)	(absent)	N noise	same
+F081	0901D	0004	nonword	immensos		(absent)	(absent)	(absent)	(absent)	N noise	same
+F082	0903B	0005	letters	enlm	enim	enim	enim	enim	enlm (=)	M Migne's own (crux, not patched)	903B s262 prints "enlm" (worn i) for enim; reprints enim; Migne's own type; not patched
+F083	0903C	0005	neg1	non	nom	nom	non (=)	non (=)	non (=)	N noise	OCR noise; s262 non ha-|buit
+F084	0903D	0005	letters	est	et	et	et	et	est (=)	V reprint-only variant (listed, not patched)	903D s262 prints "itaque est aeternitas quam"; reprints "itaque et aeternitas": reprint-only variant, not patched
+F085	0904B	0005	letters	Manifeste	Manifestate	Manifestate	Manifestate	Manifestate	Manifeste (=)	V reprint-only variant (listed, not patched)	904B s262 prints "Manifeste ita-|que"; reprints "Manifestate itaque": reprint-only variant, not patched
+F086	0904B	0005	neg1	non	nou.	non. (=)	nou.	non. (=)	non (=)	N noise	OCR noise; s262 = ours
+F087	0904C	0005	letters	alteri	teri	alteri (=)	teri	teri	alteri (=)	N noise	hyphen al-|teri / line split; s262 alteri in-
+F088	0904C	0005	letters	altero	tero	altero (=)	altero (=)	altero (=)	altero. (=)	N noise	line split
+F089	0904D	0005	letters	immensus	sus	immensus (=)	sus	sus	immensus (=)	N noise	hyphen immen-|sus
+F090	0904D	0005	neg1	non	on	non (=)	non (=)	non (=)	uon	N noise	OCR noise
+F091	0904D	0005	neg1	non	no	non (=)	non (=)	non (=)	uon	N noise	OCR noise
+F092	0904B	0005	insert	una,	et	una, (=)	una, (=)	una, (=)	una, (=)	N noise	line split
+F093	0904C	0005	insert	comprehenditur.	tur.	comprehenditur. (=)	compre	comprehen	comprehenditur. (=)	N noise	hyphen comprehendi-|tur
+F094	0905A	0005	neg1	non	on	non (=)	non (=)	non (=)	non (=)	N noise	OCR noise
+F095	0905A	0005	letters	habitudine	beatitudine	beatitudine	beatitudine	beatitudine	habitudine (=)	V reprint-only variant (listed, not patched)	905A s262 prints "mutua utriusque habitudine convincimus"; reprints "beatitudine con-|vincimus": reprint-only variant, not patched
+F096	0905B	0005	letters	sola	solo	solo	solo	solo	sola. (=)	V reprint-only variant (listed, not patched)	905B s262 prints "quod sola divina substantia sit"; reprints "solo divina substantia": reprint-only, not patched
+F097	0905C	0005	neg1	nisi	iis	nisi (=)	(absent)	iis	nisi (=)	N noise	line split; s262 nisi substan-|tialiter
+F098	0905C	0005	del	unica		(absent)	(absent)	nica	unica (=)	N noise	line split; s262 de unica illa et singulari
+F099	0905C	0005	del	Quae		Quse	(absent)	(absent)	Qux	N noise	line split; s262 = ours
+F100	0906B	0006	letters	nitio,	initio,	initio,	initio,	initio,	nitio, (=)	M Migne's own (crux, not patched)	906B s262 prints "nitio" (i fallen out of initio); reprints initio; Migne's own, crux, not patched
+F101	0906D	0006	letters	est	et	et	et	(absent)	est (=)	V reprint-only variant (listed, not patched)	906D s262 prints "hoc est ipsam participare"; reprints "hoc et ipsam": reprint-only, not patched (crux context 906D)
+F102	0906D	0006	insert	non	est aliud	non (=)	non (=)	non (=)	non (=)	N noise	line split; s262 = ours
+F103	0907A	0006	letters	est	S.	S.	S.	S.	est (=)	N noise	running head vs body text OCR; s262 = ours
+F104	0907A	0006	letters	tam	iam	iam	tam (=)	iam	tam (=)	N noise	OCR noise; s262 tam
+F105	0907C	0006	letters	nodum	modum	modum	modum	modum	nodum (=)	N noise	OCR noise
+F106	0908B	0006	letters	namque	que	namque (=)	que	que	namque (=)	N noise	band letter / hyphen / line split; s262 = ours (908C digessi-|mus is the plate's spelling)
+F107	0908B	0006	nonword	substantialitas	sub:iantialitas / sub-iantialiias / subslantialitas	sub:iantialitas	sub-iantialiias	subslantialitas	substantia'itas	N noise	band letter / hyphen / line split; s262 = ours (908C digessi-|mus is the plate's spelling)
+F108	0908C	0006	letters	digessimus,	simus,	digessimus, (=)	simus,	simus,	digessimus, (=)	N noise	band letter / hyphen / line split; s262 = ours (908C digessi-|mus is the plate's spelling)
+F109	0908C	0006	letters	atque	que	atque (=)	que	que	atque (=)	N noise	band letter / hyphen / line split; s262 = ours (908C digessi-|mus is the plate's spelling)
+F110	0908D	0007	neg1	non	mon	non (=)	non (=)	non (=)	nou	N noise	band letter / hyphen / line split; s262 = ours (908C digessi-|mus is the plate's spelling)
+F111	0907B	0006	insert	non	p	non (=)	non (=)	non (=)	non (=)	N noise	band letter / hyphen / line split; s262 = ours (908C digessi-|mus is the plate's spelling)
+F112	0908A	0006	insert	vero	om	vero (=)	vero (=)	vero (=)	vero (=)	N noise	band letter / hyphen / line split; s262 = ours (908C digessi-|mus is the plate's spelling)
+F113	0909C	0007	nonword	convincunt	convinecunt / convineunt / eonvincunt	convinecunt	convineunt	eonvincunt	convincunt (=)	N noise	OCR noise
+F114	0909C	0007	neg1	nisi	si	nisi (=)	nisi (=)	nisi (=)	nisi (=)	N noise	line split
+F115	0909C	0007	neg1	non	on	non (=)	non (=)	non (=)	non (=)	N noise	OCR noise
+F116	0910A	0007	letters	summum	mum	summum (=)	summum (=)	summum (=)	summum: (=)	N noise	italic OCR; s262 summum
+F117	0910B	0007	letters	desse	deesse	deesse	deesse	deesse	desse (=)	V reprint-only variant (listed, not patched)	910B s262 and TEI "perfectio desse potest"; reprints "deesse": reprint-only (normalised), not patched
+F118	0910C	0007	letters	universaliterque	universaliter-	universaliterque (=)	universaliterque (=)	universaliterque (=)	 universaliterque (=)	N noise	line split uni-|versaliterque
+F119	0911B	0007	del	hoc		hoc (=)	hoc (=)	(absent)	hoc (=)	N noise	OCR / line split; s262 hoc de ejus
+F120	0912A	0008	neg1	nisi	uisi / uisi	nisi (=)	nisi (=)	ni-i	nisi (=)	N noise	OCR noise
+F121	0912A	0008	letters	summae	summa	summa	summa	summo	summe (=)	N noise	ae ligature OCR; s262 summae
+F122	0911B	0007	insert	sit	g	sit (=)	iit	sit (=)	sit (=)	N noise	band letter B; s262 = ours
+F123	0911C	0007	insert	a	se-	a (=)	à (=)	a (=)	a (=)	N noise	line split / apostrophe; s262 = ours
+F124	0913A	0008	letters	terrae	terra	terra	terra	terra	terre (=)	V reprint-only variant (listed, not patched)	913A s262 and TEI "terrae"; reprints "terra": reprint-only, not patched
+F125	0913A	0008	letters	studui	studii	studii	studii	studii	studui (=)	N noise	line split
+F126	0913C	0008	letters	convencitur.	convincitur.	convincitur.	convincitur.	convincitur.	vencitur.	N noise	OCR noise; s262 convincitur
+F127	0914B	0008	letters	quae	qu:	qu:	quee	quie	qus	N noise	OCR noise
+F128	0914B	0008	letters	exibet.	exhibet.	exhibet.	exhibet.	exhibet.	exibet, (=)	V reprint-only variant (listed, not patched)	914B s262 prints "se exibet." (no h) = TEI; reprints "exhibet": reprint-only, not patched
+F129	0914B	0008	letters	potentiae,	potentis,	potentis,	potentis,	potentie, (=)	potenti,	N noise	line split
+F130	0914B	0008	letters	tamem	tamen	tamen	tamen	(absent)	tamem (=)	P patched	914B s262 prints "non tamen secundum participationem sapientiae"; TEI "tamem" is our file (reprints tamen): PATCH tamem->tamen
+F131	0914C	0008	letters	XXIV.	XXIII.	XXIII.	XXIII.	XXIII.	XXIV. (=)	N noise	rubric line mismatch (reprint crop shows XXIII, s262 XXIV = ours)
+F132	0915A	0009	neg1	ne	me	me	ne (=)	ne (=)	ne (=)	N noise	line split
+F133	0916A	0009	nonword	quantitative		(absent)	(absent)	(absent)	(absent)	N noise	OCR noise (rule/line)
+F134	0916A	0009	nonword	qualitative,		(absent)	(absent)	(absent)	(absent)	N noise	rare words (quantitative, qualitative, consessor, consessio, generator, succingere) in 916A; reprints repaginate at the LIBER TERTIUS head so strips do not cover them; words read on the s262 plate in the eye pass = ours
+F135	0916A	0009	nonword	consessor		(absent)	(absent)	(absent)	(absent)	N noise	rare words (quantitative, qualitative, consessor, consessio, generator, succingere) in 916A; reprints repaginate at the LIBER TERTIUS head so strips do not cover them; words read on the s262 plate in the eye pass = ours
+F136	0916A	0009	nonword	consessio,		(absent)	(absent)	(absent)	(absent)	N noise	rare words (quantitative, qualitative, consessor, consessio, generator, succingere) in 916A; reprints repaginate at the LIBER TERTIUS head so strips do not cover them; words read on the s262 plate in the eye pass = ours
+F137	0916A	0009	nonword	generator		(absent)	(absent)	(absent)	(absent)	N noise	rare words (quantitative, qualitative, consessor, consessio, generator, succingere) in 916A; reprints repaginate at the LIBER TERTIUS head so strips do not cover them; words read on the s262 plate in the eye pass = ours
+F138	0916A	0009	nonword	succingere.		(absent)	(absent)	(absent)	(absent)	N noise	rare words (quantitative, qualitative, consessor, consessio, generator, succingere) in 916A; reprints repaginate at the LIBER TERTIUS head so strips do not cover them; words read on the s262 plate in the eye pass = ours
+F139	0916B	0009	del	TERTIUS.		(absent)	(absent)	TER	(absent)	N noise	heading LIBER TERTIUS; s262 = ours
+F140	0915C	0009	letters	loco	loeo	loeo	loeo	loco (=)	loco (=)	N noise	OCR noise
+F141	0915C	0009	letters	ibi	ubi	ubi	ubi	ubi	ibi (=)	N noise	line split
+F142	0915D	0009	letters	attestatione	testatione	testatione	testatione	testatione	rationisatiestatione	N noise	hyphen at-|testatione
+F143	0916D	0009	neg1	nihil	il	nihil (=)	nihil (=)	il	nihil. (=)	N noise	OCR noise
+F144	0916D	0009	letters	impossibile	possibile	possibile	possibile	:sibile	impossibile (=)	V reprint-only variant (listed, not patched)	916D s262 prints "impossibile in illa summae sapientiae" (= TEI); reprints "possibile": reprint-only (negation-sense, listed), not patched
+F145	0915D	0009	insert	rationis	at-	rationis (=)	rationis (=)	rationis (=)	(absent)	N noise	hyphen at-|testatione
+F146	0916C	0009	insert	bonitatis	p	bonitatis (=)	bonitatis (=)	boniHx	bonitatis (=)	N noise	line split
+F147	0916D	0009	insert	autem	im-	autem (=)	autem. (=)	autem (=)	autem (=)	N noise	line split
+F148	0916D	0009	insert	bonitate	chari-	bonitate (=)	bonitate (=)	bonitate (=)	bonitate (=)	N noise	line split chari-|tas
+F149	0917C	0010	letters	contradictione	contradictionem	contradictionem	contradictionem	contradictionem	contradictione (=)	V reprint-only variant (listed, not patched)	917C s262 prints "absque contradictione inveniet" (= TEI); reprints "contradictionem": reprint-only, not patched
+F150	0918A	0010	letters	suae	su:	su:	su:	suc	suze	N noise	OCR / line split
+F151	0918D	0010	letters	insaniae	insani	insani	insani	insanicte	insanis	N noise	ae ligature OCR
+F152	0918D	0010	neg1	nil	ni!	nil (=)	nil (=)	nil (=)	nil (=)	N noise	OCR noise
+F153	0918A	0010	insert	juxta	hoe	juxta (=)	juxta (=)	juxta (=)	juxta (=)	N noise	line split
+F154	0919A	0010	letters	divinis	divi-	divi-	divinis (=)	divi-	divinis (=)	N noise	line split divi-|nis
+F155	0919B	0010	letters	aeterna	ceterna	ceterna	eterna (=)	ceterna	eterna (=)	N noise	ae ligature OCR
+F156	0919B	0010	neg1	nihil	ni-	nihil (=)	nihil (=)	nihil (=)	nihil (=)	N noise	OCR noise; s262 nihil
+F157	0919D	0010	letters	charitats	charitas	charitas	charitas	eharitas	charitas	P patched	919D s262 prints "sic charitas summa exigit" (hi-res viewed; reprints agree); TEI "charitats" is a misread: PATCH (an earlier N, wrong, corrected here)
+F158	0919D	0010	letters	cretionis	discretionis	discretionis	discretionis	diseretionis	eretionis	M Migne's own (crux, not patched)	919D s262 prints "cretionis regulam" (dis- fallen out of discretionis, Migne's own gap); reprints discretionis; crux, not patched
+F159	0920A	0010	letters	aeque	seque	zeque	eque (=)	eque (=)	zeque	N noise	ae OCR
+F160	0920B	0010	letters	substantiae.	substantia."	substantim.	substantia."	substantia.	substantia.	N noise	OCR noise
+F161	0920B	0010	letters	utrisque	utriusque	utriusque	utriusque	utriusque	utrisque (=)	V reprint-only variant (listed, not patched)	920B s262 prints "in utrisque plenitudo potentiae" (= TEI); reprints "utriusque": reprint-only, not patched
+F162	0920B	0010	letters	utrisque	utriusque	utriusque	utriusque	utriusque	utrisque (=)	V reprint-only variant (listed, not patched)	same line as F161 (920B utrisque/utriusque), s262 = TEI; reprint-only
+F163	0920C	0011	neg1	nisi	nix	nisi (=)	nisi (=)	nisi (=)	nisi (=)	N noise	OCR noise
+F164	0920A	0010	insert	nihil	p	nihil (=)	nihil (=)	nihil (=)	nihil (=)	N noise	line split
+F165	0920D	0011	insert	ad	hoe	ad (=)	ad (=)	ad (=)	ad (=)	N noise	OCR noise
+F166	0921A	0011	neg1	non	on	non (=)	non (=)	non (=)	non (=)	N noise	OCR noise
+F167	0921C	0011	letters	quae	qua	qua	qua	qua	que (=)	N noise	ae OCR
+F168	0921D	0011	nonword	incircumscriptibilis	incireumseriptibilis / ineirscriptibilis / incireumseriplibilis	incireumseriptibilis	ineirscriptibilis	incireumseriplibilis	incircumscriptibilis (=)	N noise	hyphen incir-|cumscriptibilis; s262 incircumscriptibilis = ours
+F169	0921D	0011	nonword	incircumscriptibilis	ineireumscriptibilis / incireumscriptibilis / incireumseriplibilis	incireumseriptibilis	ineirscriptibilis	incireumseriplibilis	incircumscriptibilis (=)	N noise	OCR noise / hyphen / band letter / ae; s262 = ours on the strip
+F170	0921D	0011	del	haec		(absent)	(absent)	liec	ha:c	N noise	OCR noise / hyphen / band letter / ae; s262 = ours on the strip
+F171	0921D	0011	nonword	condelectando,	condeleectando, / *ondelcetuedo, / eondeleetaegdo,	condeleectando,	*ondelcetuedo,	eondeleetaegdo,	coudelectanio,	N noise	OCR noise / hyphen / band letter / ae; s262 = ours on the strip
+F172	0922A	0011	letters	definire	finire	finire	finire	finire	definire (=)	N noise	OCR noise / hyphen / band letter / ae; s262 = ours on the strip
+F173	0922B	0011	letters	assertione	assertio-	assertioc;	assertio-	assertio;	assertione (=)	N noise	OCR noise / hyphen / band letter / ae; s262 = ours on the strip
+F174	0922C	0011	neg1	non	noh	non (=)	non (=)	non (=)	non (=)	N noise	OCR noise / hyphen / band letter / ae; s262 = ours on the strip
+F175	0922B	0011	insert	assertione	ne	assertioc;	assertio-	assertio;	assertione (=)	N noise	OCR noise / hyphen / band letter / ae; s262 = ours on the strip
+F176	0923C	0012	letters	nolte,	nolle,	nolle,	nolle,	nolle,quem-	nolie,	P patched	923C s262 prints "alterum nolle, quemcunque" (highres viewed: ll); TEI "nolte" is our file (reprints nolle): PATCH nolte->nolle
+F177	0923C	0012	letters	qui	quia	quia	quia	quia	qui (=)	M Migne's own (crux, not patched)	923C s262 prints "Scimus autem qui a summe sapientes" (split, Migne's own); reprints "quia"; crux, not patched (reprint-only repair)
+F178	0924C	0012	neg1	non	ion	non (=)	non (=)	non (=)	non (=)	N noise	OCR noise
+F179	0924D	0012	neg1	non	nou.	non (=)	non (=)	noi	non (=)	N noise	OCR noise
+F180	0925C	0012	letters	personae.	persona.	personz.	persona.	persona.	persone. (=)	N noise	ae OCR
+F181	0925D	0012	letters	sapientiae	sapientis	sapientie (=)	sapientie (=)	sapientie (=)	sapientie (=)	N noise	ae OCR
+F182	0926A	0012	letters	potentiae	potenti:	potenti:	potentis	potenti:	polentia	N noise	ae OCR / line split
+F183	0926B	0012	letters	subsistere	sistere	sistere	sistere	sistere	subais-	N noise	hyphen sub-|sistere
+F184	0926B	0012	del	quae,		(absent)	(absent)	(absent)	quae, (=)	V reprint-only variant (listed, not patched)	926B s262 prints "deliciae abundarent, quae, ut dictum est, non"; reprints omit "quae,": reprint-only, not patched
+F185	0926B	0012	letters	qua	quam	quam	quam	quam	qua. (=)	M Migne's own (crux, not patched)	926B s262 prints "tam de proprio qua de alieno corde" (m of quam wanting, Migne's own); reprints quam; crux, not patched
+F186	0926C	0012	letters	summae	summa	summa	summz	summa	summa	N noise	ae OCR
+F187	0925A	0012	insert	vero	hoe	vero (=)	vero (=)	vero. (=)	vero (=)	N noise	line split
+F188	0925C	0012	insert	XVI	I	XVI. (=)	XVI. (=)	XVI. (=)	XVI (=)	N noise	OCR noise; rubric XVI = ours
+F189	0926B	0012	insert	posse	sub-	posse (=)	posse (=)	posse (=)	posse (=)	N noise	hyphen sub-|sistere
+F190	0927A	0013	letters	multumque	tumque	mul-	tumque	tumque	multumque (=)	N noise	hyphen mul-|tumque
+F191	0927C	0013	letters	agitur,	igitur,	igitur,	igitur,	igitur,	agitur, (=)	V reprint-only variant (listed, not patched)	927C rubric XX: s262 prints "in illa Trinitate agitur, ut concordialis" (= TEI head); reprints "igitur": reprint-only, not patched
+F192	0927D	0013	letters	reliquae	reliquie	reliquie	reliquie	reliquie	reliqua	N noise	ae OCR
+F193	0928B	0013	neg1	nullus	pullus	pullus	nullus (=)	nullus (=)	nullus (=)	N noise	OCR noise
+F194	0928C	0013	letters	est	es	est (=)	est (=)	est (=)	est (=)	N noise	OCR noise
+F195	0928C	0013	letters	summa	sum.	summa (=)	summa (=)	summa (=)	summa (=)	N noise	OCR noise
+F196	0928D	0013	neg1	nisi	ni:	nisi (=)	nisi (=)	ni:	nisi (=)	N noise	OCR noise
+F197	0927A	0013	insert	itaque	ae	itaque (=)	itaque (=)	itaque (=)	itaque (=)	N noise	OCR noise / band letter / ae / line split; s262 = ours on the strip
+F198	0927B	0013	insert	alteri	p	alteri (=)	alteri (=)	alteri (=)	alteri (=)	N noise	OCR noise / band letter / ae / line split; s262 = ours on the strip
+F199	0928A	0013	insert	in	Trini	in (=)	in (=)	in (=)	in (=)	N noise	OCR noise / band letter / ae / line split; s262 = ours on the strip
+F200	0928D	0013	insert	vero	om.	vero (=)	vero (=)	vero (=)	vero (=)	N noise	OCR noise / band letter / ae / line split; s262 = ours on the strip
+F201	0929A	0013	del	si		si (=)	si (=)	si (=)	si (=)	N noise	OCR noise / band letter / ae / line split; s262 = ours on the strip
+F202	0929C	0013	letters	summae	summa	summa	summa	summa	summe (=)	N noise	OCR noise / band letter / ae / line split; s262 = ours on the strip
+F203	0929D	0013	letters	duae	duce	duce	duce	duc	dux:	N noise	OCR noise / band letter / ae / line split; s262 = ours on the strip
+F204	0930A	0013	letters	duae,	du,	du,	due, (=)	du,	duse,	N noise	ae OCR
+F205	0930A	0013	nonword	coaequalitas	coiequalitas / cozqualitas / eo;qualitas	coiequalitas	cozqualitas	eo;qualitas	coxqualitas	N noise	oe ligature OCR
+F206	0930B	0014	letters	intelligenti	intelligentia	intelligentia	intelligentia	intelligentia	intelligenti (=)	N noise	line split
+F207	0930B	0014	letters	apoterit	poterit	poterit	poterit	poterit	apoterit (=)	M Migne's own (crux, not patched)	930B s262 prints "intelligentia apoterit nunquam" (apoterit = poterit with stray a, Migne's own); reprints poterit; crux, not patched
+F208	0930D	0014	del	LIBER		(absent)	(absent)	(absent)	(absent)	N noise	LIBER QUARTUS head sits full-width below 930D on s262; reprint strips do not cover it; head read on plate
+F209	0929A	0013	insert	quaelibet	per-.	quelibet (=)	quaelibet (=)	quilibet	quzelibet	N noise	band letter A; s262 persona, A persona
+F210	0930B	0014	insert	Divinitatis	tis	DivinitaC	DivinitaC	Divinitatis (=)	Divinitatis (=)	N noise	hyphen Divinita-|tis
+F211	0931A	0014	neg1	nisi	misi	misi	nisi (=)	nisi (=)	nisi (=)	N noise	OCR noise
+F212	0931A	0014	letters	quidquid	quiquid	quiquid	quiquid	quiquid	quidquid (=)	V reprint-only variant (listed, not patched)	931A s262 prints "venit quidquid multiplex ratiocinatio" (= TEI); reprints "quiquid": reprint-only, not patched
+F213	0931A	0014	del	una		una (=)	una (=)	una (=)	una (=)	N noise	OCR noise
+F214	0931A	0014	letters	divinae	divin:	divin:	divinie	divin:	divinse	N noise	ae OCR
+F215	0931B	0014	letters	profundae	funde	funde	profunde (=)	fund:e	profundz	N noise	line split / band letter B
+F216	0931B	0014	letters	quae	qua	qua	que (=)	qua	que (=)	N noise	ae OCR
+F217	0931C	0014	neg1	non	n:	non (=)	non (=)	n:	non (=)	N noise	OCR noise
+F218	0931C	0014	neg1	non	n	non (=)	non (=)	n:	non (=)	N noise	OCR noise
+F219	0931D	0014	del	de		(absent)	(absent)	(absent)	de (=)	V reprint-only variant (listed, not patched)	931D s262 prints "Sed, si te dicis de expertis nullo modo"; reprints omit "de": reprint-only, not patched
+F220	0931D	0014	letters	quaedam	quadam	quadam	quadam	quaedam (=)	quedam (=)	N noise	ae OCR
+F221	0932A	0014	letters	Nunquid	quid	Nunquid (=)	Nunquid (=)	Nunquid (=)	Nunquid (=)	N noise	line split
+F222	0932B	0014	letters	subsistentias,	substantias,	substantias,	substantias,	substantias,	subsistentias, (=)	V reprint-only variant (listed, not patched)	932B s262 prints "aliquando subsistentias, aliquando personas" (= TEI); reprints "substantias": reprint-only, not patched; term-relevant (substantia/subsistentia)
+F223	0932B	0014	letters	Ad	Ab	Ab	Ab	Ab	Ad (=)	V reprint-only variant (listed, not patched)	932B s262 prints "Ad comprobandum autem" (= TEI); reprints "Ab": reprint-only, not patched
+F224	0932C	0014	letters	personae	persona:	persona:	persona	persone (=)	persona	N noise	ae OCR / line split
+F225	0932C	0014	letters	inquam,	quam,	inquam, (=)	quam,	quam,	quam,	N noise	hyphen in-|quam across the D band; s262 = ours
+F226	0932D	0014	neg1	non	no	non (=)	(absent)	no	non (=)	N noise	line split
+F227	0932D	0014	del	acsi		si	(absent)	(absent)	acsi (=)	V reprint-only variant (listed, not patched)	932D s262 and TEI "sine explanatione, acsi"; reprints "ac si": reprint-only (our file keeps s262's spacing), not patched
+F228	0932D	0014	letters	constet	constat	eonstat	constat	constat	constel	N noise	OCR noise
+F229	0932D	0014	letters	eorum	rum	eorum (=)	eorum (=)	eorum (=)	eorum (=)	N noise	OCR noise
+F230	0933A	0014	letters	Alioqui,	Alioquin,	Alioquin,	Alioquin,	Alioquin,	Alioqui, (=)	V reprint-only variant (listed, not patched)	933A s262 prints "Alioqui, quaeso" (= TEI "Alioqui"); reprints "Alioquin": reprint-only, Migne's own, crux, not patched
+F231	0933A	0014	letters	litteratis	litteralis	litteralis	litteralis	litteralis	litteratis (=)	N noise	OCR noise
+F232	0933D	0015	letters	quae	qui	qui	que (=)	qui	quz	N noise	OCR noise
+F233	0933D	0015	letters	substantiae,	substantia,	substantia,	substantia,	substantia,	substan	N noise	hyphen sub-|stantiae
+F234	0933D	0015	letters	personae.	persona.	persona.	persona.	persona.	persona.	N noise	ae OCR
+F235	0933D	0015	letters	inprimis	imprimis	imprimis	imprimis	imprimis	inprimis (=)	V reprint-only variant (listed, not patched)	933D s262 prints "inprimis" (= TEI, highres viewed); reprints "imprimis": reprint-only, not patched
+F236	0934A	0015	letters	sed	sedet	sedet	sedet	sedet	sed (=)	N noise	OCR noise
+F237	0934B	0015	letters	Nunquam	Numquam	Numquam	Numquam	Numquam	Nunquam (=)	V reprint-only variant (listed, not patched)	934B s262 prints "Nunquam autem dicitur" (= TEI "Nunquam"); reprints "Numquam": reprint-only orthography, not patched
+F238	0934B	0015	del	proprietas		proprietas (=)	proprietas (=)	proprietas (=)	proprietas (=)	N noise	hyphen pro-|prietas
+F239	0934C	0015	letters	personae.	persona.	personm.	persone. (=)	persone. (=)	personze.	N noise	ae OCR
+F240	0934C	0015	letters	aliquid	quid	aliquid (=)	aliquid (=)	aliquid (=)	aliquid (=)	N noise	OCR noise
+F241	0934A	0015	insert	rationale	p	rationale (=)	rationale (=)	rationale (=)	rationale (=)	N noise	line split
+F242	0935A	0015	nonword	aequipollens	sequipollens / zquipollens / eequipollens	sequipollens	zquipollens	eequipollens	xquipollens	N noise	ae ligature OCR
+F243	0935B	0015	letters	Quid	Quod	Quod	Quod	Quad	Quod	P patched	935B rubric VIII: s262 prints "Quod non sit necesse ubicunque sunt plures personae" (highres viewed); TEI head has "Quid" (our file; missed by the eye pass, caught here): PATCH head "Quid non sit necesse" -> "Quod non sit necesse"
+F244	0935D	0015	letters	ubicunque	ubique	ubique	ubique	ubique	ubicunque (=)	N noise	hyphen ubi-|cunque
+F245	0935D	0015	del	aliud		aliud (=)	aliud (=)	aliud (=)	aliud (=)	N noise	OCR noise; s262 aliud aliquid = ours
+F246	0936A	0015	letters	invicem	vicem	invicem (=)	vicem	vicem	invicem (=)	N noise	OCR noise / hyphen / line split; s262 = ours on the strip
+F247	0936A	0015	letters	plures	pluribus	plures (=)	plures (=)	plures (=)	plures (=)	N noise	OCR noise / hyphen / line split; s262 = ours on the strip
+F248	0936B	0015	letters	nec	ner	nec (=)	ner	ner	nec (=)	N noise	OCR noise / hyphen / line split; s262 = ours on the strip
+F249	0936B	0015	letters	substantiae	substantia	substantia	substantia	sulistuntia	substantie (=)	N noise	OCR noise / hyphen / line split; s262 = ours on the strip
+F250	0936B	0015	letters	tamen	men	tamen (=)	men	men	tamen (=)	N noise	OCR noise / hyphen / line split; s262 = ours on the strip
+F251	0936C	0016	neg1	nisi	ni	nisi (=)	ni	nisi (=)	nisi (=)	N noise	OCR noise / hyphen / line split; s262 = ours on the strip
+F252	0936C	0016	letters	pluralitate	pluralitatem	pluralitate (=)	pluralitate (=)	pluralitate (=)	pluralitate (=)	N noise	OCR noise / hyphen / line split; s262 = ours on the strip
+F253	0935B	0015	insert	intelligitur	p	intelligitur (=)	iniclhgitur	intelligitur (=)	intelligitur. (=)	N noise	two-column strip crosses the gutter / hyphen / ae OCR; s262 = ours
+F254	0935C	0015	insert	sit	sub-	sit (=)	sit (=)	sit (=)	sit (=)	N noise	two-column strip crosses the gutter / hyphen / ae OCR; s262 = ours
+F255	0937B	0016	letters	divinis.	divi-	divi-	diviSed	divi-	divinis. (=)	N noise	two-column strip crosses the gutter / hyphen / ae OCR; s262 = ours
+F256	0937C	0016	nonword	obtinentiae.	obtinentis. / inentiz. / obtinentim.	obtinentis.	inentiz.	obtinentim.	obtinenliv.	N noise	two-column strip crosses the gutter / hyphen / ae OCR; s262 = ours
+F257	0937C	0016	nonword	existentiae	existentia / existentire / existentize	existentie (=)	ezislentiz	existentio	existentie (=)	N noise	two-column strip crosses the gutter / hyphen / ae OCR; s262 = ours
+F258	0937C	0016	del	a		(absent)	(absent)	(absent)	a (=)	N noise	two-column strip crosses the gutter / hyphen / ae OCR; s262 = ours
+F259	0937D	0016	nonword	increatae	increatze / increatee / increatie	increatze	increatee	increatie	increate (=)	N noise	two-column strip crosses the gutter / hyphen / ae OCR; s262 = ours
+F260	0938A	0016	letters	existentiae,	existenti,	existentiie,	existenti,	existenti,	existentiz&	N noise	OCR noise / line split (ali-|quam) / ae OCR; s262 = ours on the strip
+F261	0938B	0016	neg1	non	nou	non (=)	non (=)	nou	non (=)	N noise	OCR noise / line split (ali-|quam) / ae OCR; s262 = ours on the strip
+F262	0937B	0016	insert	dico	hoe	dieo	dico (=)	dico (=)	dico (=)	N noise	OCR noise / line split (ali-|quam) / ae OCR; s262 = ours on the strip
+F263	0938A	0016	insert	esse.	Hoe	esse. (=)	esse. (=)	esse. (=)	esse. (=)	N noise	OCR noise / line split (ali-|quam) / ae OCR; s262 = ours on the strip
+F264	0939B	0016	letters	est	et	est (=)	(absent)	est (=)	est (=)	N noise	OCR noise / line split (ali-|quam) / ae OCR; s262 = ours on the strip
+F265	0939B	0016	letters	aliquam	quam	quam	(absent)	quam	aliquam (=)	N noise	OCR noise / line split (ali-|quam) / ae OCR; s262 = ours on the strip
+F266	0939C	0017	neg1	non	o.	non (=)	o.	non (=)	non (=)	N noise	OCR noise / line split (ali-|quam) / ae OCR; s262 = ours on the strip
+F267	0939D	0017	letters	proprietas	propria	proprietas (=)	(absent)	proprietas (=)	proprietas (=)	N noise	OCR noise
+F268	0939D	0017	letters	quaereret	quaerere	quaerere	(absent)	querere	qu:ererel	M Migne's own (crux, not patched)	939D s262 prints "oportet quaerere[t/l] tam personarum": a full extra glyph (l/t-like) fused to the final e, viewed at 300 dpi x3; TEI "quaereret" = what s262 prints; reprints quaerere; Migne's own, crux, not patched (resolves the open reading)
+F269	0939D	0017	letters	quae	qua	quc	(absent)	qux	que (=)	N noise	ae OCR
+F270	0940A	0017	nonword	existentiae,	existeniice, / exislenti:e,	existeniice,	(absent)	exislenti:e,	existentis,	N noise	ae OCR
+F271	0940C	0017	nonword	inhaerenti	inhzrenti / inbrenti	inhzrenti	(absent)	inbrenti	inlrerenti	N noise	ae OCR
+F272	0939B	0016	insert	juxta	ali-	juxta (=)	(absent)	juxía	juxta (=)	N noise	line split
+F273	0940B	0017	insert	communis,	id	communis, (=)	(absent)	communis, (=)	communis, (=)	N noise	OCR noise
+F274	0940D	0017	insert	existentiam	di-	existentiam (=)	(absent)	existentiam (=)	existentiam (=)	N noise	ae OCR / hyphen / line split; s262 = ours on the strip
+F275	0941A	0017	nonword	incommunicabili.	incommunieabili. / nunicabili. / incommunicahbili.	incommunieabili.	nunicabili.	incommunicahbili.	incommunicabili. (=)	N noise	ae OCR / hyphen / line split; s262 = ours on the strip
+F276	0941A	0017	nonword	existentiae,	existenti, / existentiz,	existenti,	(absent)	existentiz,	existentia,	N noise	ae OCR / hyphen / line split; s262 = ours on the strip
+F277	0941A	0017	letters	personae.	persona.	persona.	(absent)	persona.	persona.	N noise	ae OCR / hyphen / line split; s262 = ours on the strip
+F278	0941A	0017	letters	esse	necesse	esse (=)	esse (=)	esse (=)	esse (=)	N noise	ae OCR / hyphen / line split; s262 = ours on the strip
+F279	0941C	0017	nonword	existentiae.	existentite. / existenticve.	existentite.	(absent)	existenticve.	existens.	N noise	ae OCR / hyphen / line split; s262 = ours on the strip
+F280	0941C	0017	nonword	existentiae.	existentiee. / existentia. / existentize.	existentite.	(absent)	existenticve.	existens.	N noise	ae OCR / hyphen / line split; s262 = ours on the strip
+F281	0941D	0017	nonword	supersubstantiale	stantiale / supersubstanliale	stantiale	(absent)	supersubstanliale	Btantiale	N noise	ae OCR / hyphen / band letter / two-column strip; s262 = ours on the strip
+F282	0941D	0017	letters	personae,	persona,	persona,	persona,	persuui,	personm,	N noise	ae OCR / hyphen / band letter / two-column strip; s262 = ours on the strip
+F283	0941D	0017	letters	substantiae.	substantia.	substantio.	substantia.	substantia.	substantie. (=)	N noise	ae OCR / hyphen / band letter / two-column strip; s262 = ours on the strip
+F284	0942A	0018	nonword	existentiae,	existentice, / existentiw, / existenti,	existentice,	existentiw,	existenti,	existenti,	N noise	ae OCR / hyphen / band letter / two-column strip; s262 = ours on the strip
+F285	0942D	0018	nonword	existentiae,	existenlice, / existentis, / existenlie,	existenlice,	existentis,	existenlie,	existentiz:,	N noise	ae OCR / hyphen / band letter / two-column strip; s262 = ours on the strip
+F286	0942D	0018	letters	divinitate	divi»	divi»	divi-	divi-	divi-	N noise	ae OCR / hyphen / band letter / two-column strip; s262 = ours on the strip
+F287	0941A	0017	insert	unus	p	unus (=)	unus (=)	unus (=)	unus.est,	N noise	ae OCR / hyphen / band letter / two-column strip; s262 = ours on the strip
+F288	0943B	0018	letters	possint	sint	sint	sint	sint	possint (=)	N noise	ae OCR / hyphen / band letter / roman numeral OCR; s262 = ours on the strip
+F289	0943B	0018	nonword	existentiae.	existentis. / existentire. / existentice.	existentis.	existentire.	existentice.	existenti:e. (=)	N noise	ae OCR / hyphen / band letter / roman numeral OCR; s262 = ours on the strip
+F290	0943B	0018	letters	subsistentias	substantias	subsistentias (=)	subsistentias (=)	subsistentias (=)	subsistentias (=)	N noise	ae OCR / hyphen / band letter / roman numeral OCR; s262 = ours on the strip
+F291	0943D	0018	nonword	existentiae,	existenticw, / existentiw, / existenti,	existenticw,	existentiw,	existenti,	existentim,	N noise	ae OCR / hyphen / band letter / roman numeral OCR; s262 = ours on the strip
+F292	0944A	0018	letters	idcireo	idcirco	idcirco	circo	idcirco	idcireo (=)	N noise	ae OCR / hyphen / band letter / roman numeral OCR; s262 = ours on the strip
+F293	0944B	0018	letters	posui	posuit	posuit	posuit	posuit	posui (=)	N noise	ae OCR / hyphen / band letter / roman numeral OCR; s262 = ours on the strip
+F294	0944C	0018	letters	VII	vit.	vit.	vit	vit	(absent)	N noise	ae OCR / hyphen / band letter / roman numeral OCR; s262 = ours on the strip
+F295	0944C	0018	letters	personae,	persona,	persona,	persona,	personis,	persone, (=)	N noise	ae OCR / hyphen / band letter; s262 = ours on the strip
+F296	0944C	0018	letters	creatae.	creata.	creata.	creata.	erento.	creata.	N noise	ae OCR / hyphen / band letter; s262 = ours on the strip
+F297	0944A	0018	insert	sicut	pro--	sicut (=)	sicul	sicut (=)	sicut (=)	N noise	ae OCR / hyphen / band letter; s262 = ours on the strip
+F298	0945A	0019	neg1	non	on	non (=)	on	non (=)	non (=)	N noise	ae OCR / hyphen / band letter; s262 = ours on the strip
+F299	0945B	0019	neg1	non	on	non (=)	(absent)	non (=)	non (=)	N noise	ae OCR / hyphen / band letter; s262 = ours on the strip
+F300	0945B	0019	nonword	increatae.	increata.. / increatz. / inereato.	increata..	increatz.	inereato.	increata.	N noise	ae OCR / hyphen / band letter; s262 = ours on the strip
+F301	0945C	0019	letters	personae	per-	per-	per-	son:	per-	N noise	ae OCR / hyphen / band letter; s262 = ours on the strip
+F302	0945C	0019	nonword	existentiae	exislentie / tente	exislentie	(absent)	tente	existenti	N noise	hyphen exis-|tentiae / band letter / ae OCR; s262 = ours on the strip
+F303	0945C	0019	nonword	existentiae	existenti / existentis / existentize	exislentie	(absent)	tente	existenti	N noise	hyphen exis-|tentiae / band letter / ae OCR; s262 = ours on the strip
+F304	0946C	0019	nonword	existentiae	existente / existentiie / existenliie,	existente	existentiie	existenliie,	existentiz	N noise	hyphen exis-|tentiae / band letter / ae OCR; s262 = ours on the strip
+F305	0946D	0019	nonword	existentiae	existentiie / existente / existenti	existentiie	existente	existenti	existente	N noise	hyphen exis-|tentiae / band letter / ae OCR; s262 = ours on the strip
+F306	0946D	0019	letters	existentiae	existenti	existentiie	existente	existenti	existente	N noise	hyphen exis-|tentiae / band letter / ae OCR; s262 = ours on the strip
+F307	0945B	0019	insert	personae	p	person:e (=)	persone (=)	person:	person	N noise	hyphen exis-|tentiae / band letter / ae OCR; s262 = ours on the strip
+F308	0947A	0019	letters	existentiae	existentis	existentis	existentis	velexistentie	existentiz	N noise	hyphen exis-|tentiae / band letter / ae OCR; s262 = ours on the strip
+F309	0947C	0020	letters	putant	putent	putent	putent	putent	putant (=)	N noise	hyphen / line split / band letter A / ae OCR; s262 = ours on the strip (314: LIBER QUINTUS head full-width below 948D, read on plate)
+F310	0947D	0020	letters	inhaerere,	herere,	herere,	herere,	horere,	hzrere,	N noise	hyphen / line split / band letter A / ae OCR; s262 = ours on the strip (314: LIBER QUINTUS head full-width below 948D, read on plate)
+F311	0948B	0020	letters	tertia	tertie	tertie	terti:	tertie	tertia (=)	N noise	hyphen / line split / band letter A / ae OCR; s262 = ours on the strip (314: LIBER QUINTUS head full-width below 948D, read on plate)
+F312	0948B	0020	letters	daemonum	monum	monum	demonum (=)	monum	dzemonum	N noise	hyphen / line split / band letter A / ae OCR; s262 = ours on the strip (314: LIBER QUINTUS head full-width below 948D, read on plate)
+F313	0948B	0020	letters	millia	lia	millia (=)	lia	lia	millia (=)	N noise	hyphen / line split / band letter A / ae OCR; s262 = ours on the strip (314: LIBER QUINTUS head full-width below 948D, read on plate)
+F314	0948D	0020	del	LIBER		(absent)	(absent)	(absent)	(absent)	N noise	hyphen / line split / band letter A / ae OCR; s262 = ours on the strip (314: LIBER QUINTUS head full-width below 948D, read on plate)
+F315	0948D	0020	letters	sapere.	pere.	sapere. (=)	pere.	pere.	sapere. (=)	N noise	hyphen / line split / band letter A / ae OCR; s262 = ours on the strip (314: LIBER QUINTUS head full-width below 948D, read on plate)
+F316	0947B	0020	insert	vero	R	vero (=)	vero (=)	vero (=)	vero (=)	N noise	hyphen / line split / band letter / ae OCR; s262 = ours on the strip
+F317	0947C	0020	insert	personae,	com	personm,	persons,	personz,	personze,	N noise	hyphen / line split / band letter / ae OCR; s262 = ours on the strip
+F318	0948B	0020	insert	legionem	d:e-	legionem (=)	legionem (=)	legionem (=)	legionem (=)	N noise	hyphen / line split / band letter / ae OCR; s262 = ours on the strip
+F319	0949A	0020	letters	quam	tam	tam	tam	tam	quam (=)	N noise	hyphen / line split / band letter / ae OCR; s262 = ours on the strip
+F320	0949A	0020	neg1	nec	'c / nee	nec (=)	nec (=)	nee	nec (=)	N noise	hyphen / line split / band letter / ae OCR; s262 = ours on the strip
+F321	0949A	0020	nonword	existentiae.	existen. / existenti. / existentis.	existen.	existenti.	existentis.	existentiz.	N noise	hyphen / line split / band letter / ae OCR; s262 = ours on the strip
+F322	0949A	0020	letters	divina,	divi-	divi-	divi-	divi-	divina, (=)	N noise	hyphen / line split / band letter / ae OCR; s262 = ours on the strip
+F323	0949B	0020	letters	ut	uf	uf	(absent)	uf	ut (=)	N noise	OCR noise
+F324	0949D	0020	letters	profecto	perfecto	perfecto	perfecto.	perfecto	profecto (=)	V reprint-only variant (listed, not patched)	949D s262 prints "patet profecto quod personarum" (= TEI); reprints "perfecto": reprint-only, not patched
+F325	0949D	0020	letters	unaquaeque	unaquaque	unaquaque	unaqueque (=)	unaquaque	unaquzque	N noise	OCR noise
+F326	0950B	0020	letters	quae	qua	qua	qua	qu&	qua	N noise	ae OCR
+F327	0950B	0020	letters	sit	sita	sit (=)	sit (=)	sit (=)	sit (=)	N noise	OCR noise
+F328	0950C	0021	letters	ejusmodi	hujusmodi	hujusmodi	hujusmodi	hujusmodi	ejusmodi (=)	V reprint-only variant (listed, not patched)	950C s262 prints "et ejusmodi productionis" (= TEI); reprints "hujusmodi": reprint-only, not patched
+F329	0950C	0021	letters	ejusmodi	hujusmodi	hujusmodi	hujusmodi	hujusmodi	ejusmodi (=)	V reprint-only variant (listed, not patched)	950C same site as F328 (second flag)
+F330	0950D	0021	letters	sit	si	sit (=)	sit (=)	sit (=)	sit (=)	N noise	OCR noise
+F331	0950D	0021	letters	utrum	uirum	uirum	utrum (=)	uirum	utrum (=)	N noise	OCR noise/hyphen
+F332	0949B	0020	insert	singularum	pro-	singularum (=)	singularum (=)	singularum (=)	singularum (=)	N noise	hyphen perso-|narum
+F333	0951A	0021	del	si		(absent)	(absent)	(absent)	si (=)	V reprint-only variant (listed, not patched)	951A s262 prints "hoc est si sit solius unius ex semetipsa" (= TEI); reprints omit "si": reprint-only, not patched
+F334	0951A	0021	letters	quae	qua	qua	qua	que (=)	que (=)	N noise	ae OCR
+F335	0951D	0021	letters	ergo	erga	ergo (=)	ergo (=)	ergo (=)	ergo (=)	N noise	OCR noise
+F336	0951D	0021	letters	est	et	est (=)	est (=)	(absent)	est (=)	N noise	OCR noise / band letter D
+F337	0951D	0021	letters	est	et	est (=)	est (=)	(absent)	est (=)	N noise	repeat of F336 site
+F338	0952A	0021	letters	aliunde	unde	aliunde (=)	aliunde (=)	aliunde (=)	aliunde (=)	N noise	OCR noise
+F339	0952B	0021	del	hos		(absent)	hoc	(absent)	hos (=)	V reprint-only variant (listed, not patched)	952B s262 prints "et inter hos medius" (= TEI "hos"); reprints "hoc": reprint-only, not patched
+F340	0952C	0021	neg1	nec	ne	nec (=)	nec (=)	ne	nec (=)	N noise	OCR noise
+F341	0952C	0021	letters	mediatione	meditatione	meditatione	meditatione	melite	inediatione	N noise	hyphen medita-|tione
+F342	0952D	0021	letters	quas	qua	qua	qua	qua	(absent)	V reprint-only variant (listed, not patched)	952D s262 prints "Ex rebus quas per experientiam" (= TEI); reprints "qua": reprint-only, not patched
+F343	0952C	0021	insert	procedit.	dit.	procedit. (=)	 proce-	proce	procedit. (=)	N noise	hyphen proce-|dit
+F344	0953A	0022	letters	Adae	Ad	Ade, (=)	Adm,	Adie,	Ad:	N noise	ae OCR
+F345	0953B	0022	letters	multum	multa	multa	multa	multa	multum (=)	V reprint-only variant (listed, not patched)	953B s262 prints "quamvis ista videatur multum peregrina" (= TEI multum); reprints "multa": reprint-only, not patched
+F346	0953B	0022	letters	facta.	faeta.	faeta.	(absent)	faeta.	facta. (=)	N noise	OCR noise
+F347	0953C	0022	neg1	non	nou	non (=)	nou	non (=)	non (=)	N noise	OCR noise
+F348	0953D	0022	letters	sit	si	si	si	si	sit (=)	V reprint-only variant (listed, not patched)	953D s262 prints "ut sit tam ipsa" (= TEI sit); reprints "si": reprint-only, not patched
+F349	0953D	0022	letters	mediatio	meditatio	meditatio	tio	meditatio:	mediatio (=)	V reprint-only variant (listed, not patched)	953D s262 prints "in qua mediatio consistit" (= TEI mediatio); reprints "meditatio": reprint-only, not patched; same class as F341
+F350	0954B	0022	del	A		(absent)	(absent)	(absent)	(absent)	N noise	OCR noise
+F351	0954C	0022	letters	quae	qua	qua	qua	quee	que (=)	N noise	ae OCR
+F352	0954C	0022	letters	convinci	convincit	convincit	convincit	convincit	convinci (=)	V reprint-only variant (listed, not patched)	954C s262 prints "qua ratione convinci possit" (= TEI); reprints "convincit"+: reprint-only, not patched
+F353	0953A	0022	insert	utique	in	utique (=)	utique (=)	utique (=)	utique (=)	N noise	hyphen quan-|tum
+F354	0953B	0022	insert	ex	hae	ex (=)	ex (=)	ex (=)	ex (=)	N noise	hyphen na-|tura
+F355	0955D	0022	letters	ejusmodi	hujusmodi	hujusmodi	hujusmodi	hujusmodi	ejusmodi (=)	V reprint-only variant (listed, not patched)	955D s262 prints "utrum ejusmodi existentia" (= TEI); reprints "hujusmodi": reprint-only, not patched
+F356	0955D	0022	letters	quae	qua	qua	qua	qua	que (=)	N noise	ae OCR
+F357	0956C	0023	neg1	nihil	nil	nihil (=)	nihil (=)	nil	nihil (=)	N noise	OCR noise
+F358	0956D	0023	letters	quaesitum	situm	quesitum (=)	situm	situm	quzsitum	N noise	band letter D / ae OCR
+F359	0956D	0023	neg1	non	ion	non (=)	non (=)	non (=)	non (=)	N noise	OCR noise
+F360	0956D	0023	letters	quae	qua	quie	que (=)	quz	quz	N noise	ae OCR
+F361	0955A	0022	insert	et	om- p	et (=)	et (=)	et (=)	et (=)	N noise	line split
+F362	0955B	0022	insert	Ab	hae	Ab (=)	Ab (=)	Ab (=)	Ab (=)	N noise	OCR noise
+F363	0956D	0023	insert	possumus,	et	possumus,quoniam	possumus,quoniam	(absent)	possumus, (=)	V reprint-only variant (listed, not patched)	956D s262 prints "colligere possumus, quoniam si quarta" (= TEI); reprints "et quarta": reprint-only, not patched
+F364	0957A	0023	letters	videret.	vide-	vide-	vide-	videvet,	viderel,	N noise	hyphen vide-|retur
+F365	0957D	0023	neg1	nisi	si	nisi (=)	nisi (=)	nisi (=)	nisi (=)	N noise	OCR noise
+F366	0958A	0023	letters	quaelibet	quilibet	quilibet	quelibet (=)	quilibet	libet	N noise	ae OCR / line split
+F367	0958B	0023	letters	si	sia	si (=)	si (=)	si (=)	si (=)	N noise	OCR noise
+F368	0959A	0024	del	hac		(absent)	(absent)	bac	hac (=)	N noise	OCR noise; s262 = ours
+F369	0959C	0024	letters	quae	qua	qua	qux	qua	que (=)	N noise	ae OCR
+F370	0959D	0024	letters	Inprimis	Imprimis	Imprimis	imprimis	Imprimis	Inprimis (=)	V reprint-only variant (listed, not patched)	959D s262 prints "Inprimis" (= TEI); reprints "Imprimis": reprint-only orthography, not patched (cf. F235)
+F371	0960A	0024	letters	tam	íam	íam	tam (=)	iam	tam (=)	N noise	OCR noise
+F372	0960B	0024	letters	assertionem	assertio	assertionem (=)	assertio	assertio:	assertionem (=)	N noise	hyphen / line split / band letter; s262 = ours on the strip
+F373	0960B	0024	letters	considerationem	consideratio	considerationem (=)	consideratio	consideratio	considerationem (=)	N noise	hyphen / line split / band letter; s262 = ours on the strip
+F374	0960C	0024	nonword	harmonica	harmo| / harmoó| / nica	harmo|	harmoó|	nica	liarmonica	N noise	hyphen / line split / band letter; s262 = ours on the strip
+F375	0960D	0024	neg1	non	mon	mon	non (=)	non (=)	non. (=)	N noise	hyphen / line split / band letter; s262 = ours on the strip
+F376	0959A	0024	insert	personarum	pro-	personarum (=)	personarum (=)	personarum (=)	personarum (=)	N noise	hyphen / line split / band letter; s262 = ours on the strip
+F377	0959A	0024	insert	De	hae	De (=)	De (=)	De (=)	De (=)	N noise	hyphen / line split / band letter; s262 = ours on the strip
+F378	0959D	0024	insert	quam	neces-	quam (=)	quam (=)	quam (=)	quam (=)	N noise	hyphen / line split / band letter; s262 = ours on the strip
+F379	0960B	0024	insert	assertionem	nem	assertionem (=)	assertio	assertio:	assertionem (=)	N noise	hyphen assertio-|nem
+F380	0960B	0024	insert	considerationem	nem	considerationem (=)	consideratio	consideratio	considerationem (=)	N noise	hyphen
+F381	0961B	0024	letters	quae	qua	qua	qua	qua	que (=)	N noise	ae OCR
+F382	0961C	0025	neg1	non	mon	non (=)	non (=)	non (=)	non (=)	N noise	OCR noise
+F383	0961C	0025	nonword	praevaluisset,	prcvaluisset, / hatevaluisset, / preevaluisset,	prcvaluisset,	hatevaluisset,	preevaluisset,	pravaluis-	N noise	hyphen praevalu-|isset
+F384	0961D	0025	letters	patet,	potest,	potest,	potest,	potest,	patet (=)	V reprint-only variant (listed, not patched)	961D s262 prints "ex superioribus patet, adjuncta expositione" (= TEI patet); reprints "potest": reprint-only, not patched
+F385	0962D	0025	letters	sit	sitin.	sitin.	sit (=)	sitin	sit (=)	N noise	OCR noise
+F386	0961B	0024	insert	remaneret.	p	remaneret. (=)	remaneret. (=)	remaneret. (=)	remaneret, (=)	N noise	band letter B
+F387	0963A	0025	letters	jam,	tam,	tam,	tam,	tam,	iam, (=)	N noise	OCR noise
+F388	0963B	0025	letters	sit	sita	sit (=)	sit (=)	sit (=)	sit (=)	N noise	band letter B / hyphen de-|bitus
+F389	0963C	0025	letters	alicui	aliqui	aliqui	aliqui	aliqui	alicui (=)	V reprint-only variant (listed, not patched)	963C s262 prints "Nunquid eorum alicui aliud est" (= TEI "alicui"); reprints "aliqui": reprint-only, not patched
+F390	0963D	0025	letters	quaelibet	quilibet	quzelibet	quilibet	quilibet	quilibet	N noise	ae OCR
+F391	0964A	0025	letters	eapropter	propter	propter	(absent)	propter	eapropter (=)	V reprint-only variant (listed, not patched)	964A s262 prints "et eapropter inconsulte" fused (= TEI eapropter); reprints "ea propter": reprint-only spacing, not patched
+F392	0964C	0026	letters	Ex	Et	Ex (=)	Ex (=)	Ex (=)	Ex (=)	N noise	OCR noise
+F393	0964D	0026	nonword	perscrutatoribus	perserutatoribus /  perseruta! / perserutatorib	perserutatoribus	 perseruta!	perserutatorib	perserutatoribus	N noise	hyphen / ae OCR / band letter; s262 = ours on the strip
+F394	0964D	0026	neg1	non	n	non (=)	(absent)	n	non (=)	N noise	hyphen / ae OCR / band letter; s262 = ours on the strip
+F395	0964D	0026	letters	gratiae	gratia	gratia	gratia	grat&v	grati	N noise	hyphen / ae OCR / band letter; s262 = ours on the strip
+F396	0964D	0026	neg1	non	n	non (=)	(absent)	n	non (=)	N noise	hyphen / ae OCR / band letter; s262 = ours on the strip
+F397	0964D	0026	letters	naturae.	natura.	natura.	natura.	natio.	natura.	N noise	hyphen / ae OCR / band letter; s262 = ours on the strip
+F398	0963B	0025	insert	uno	de- p	uuo	uno (=)	uno (=)	uno (=)	N noise	hyphen / ae OCR / band letter; s262 = ours on the strip
+F399	0964A	0025	insert	et	ea	et (=)	ea	et (=)	et (=)	N noise	hyphen / ae OCR / band letter; s262 = ours on the strip
+F400	0965C	0026	neg1	non	on	non (=)	on	non (=)	non (=)	N noise	OCR noise
+F401	0966A	0026	del	vel		(absent)	(absent)	(absent)	vel (=)	V reprint-only variant (listed, not patched)	966A s262 prints "differentia amoris vel dignitatis" (= TEI); reprints omit "vel": reprint-only, not patched; love-word relevant
+F402	0966B	0026	letters	est	et	est (=)	est (=)	est (=)	est (=)	N noise	ae OCR / hyphen
+F403	0966C	0026	letters	suae	su:	su:	sue (=)	su:	sux	N noise	ae OCR
+F404	0966D	0026	letters	divina	di«	di«	di-	(absent)	di-	N noise	hyphen di-|vina
+F405	0965B	0026	insert	in	om-	in (=)	in (=)	in (=)	in (=)	N noise	hyphen / line split
+F406	0966D	0026	insert	praeeminentiam	excel lentiam	preeeminenliam	preeminentiam (=)	preeminentiam (=)	prseminentiam	N noise	hyphen excel-|lentiam
+F407	0967A	0026	letters	minus	nus	nus	nus	mi-	minus (=)	N noise	hyphen / ae OCR / band letter / reprints repaginate at LIBER SEXTUS (968B); s262 = ours on the strip
+F408	0967A	0026	letters	Quae	Qua	Qua	Qua	Quze	Que (=)	N noise	hyphen / ae OCR / band letter / reprints repaginate at LIBER SEXTUS (968B); s262 = ours on the strip
+F409	0967A	0026	letters	quae	qua	quee	quee	quee	qua	N noise	hyphen / ae OCR / band letter / reprints repaginate at LIBER SEXTUS (968B); s262 = ours on the strip
+F410	0967B	0027	del	omnem		omnem (=)	omnem (=)	omnem (=)	nem	N noise	hyphen / ae OCR / band letter / reprints repaginate at LIBER SEXTUS (968B); s262 = ours on the strip
+F411	0968A	0027	letters	procedere.	cedere.	cedere.	(absent)	cedere.	(absent)	N noise	hyphen / ae OCR / band letter / reprints repaginate at LIBER SEXTUS (968B); s262 = ours on the strip
+F412	0968B	0027	letters	quid	qui	qui	(absent)	qui	(absent)	N noise	hyphen / ae OCR / band letter / reprints repaginate at LIBER SEXTUS (968B); s262 = ours on the strip
+F413	0967D	0027	nonword	productio	produclio	(absent)	produclio	(absent)	productio (=)	N noise	hyphen / ae OCR / band letter / reprints repaginate at LIBER SEXTUS (968B); s262 = ours on the strip
+F414	0968C	0027	letters	ista	ita	ista (=)	(absent)	ist	ista (=)	N noise	OCR noise (reprints repaginate here; s262 = ours)
+F415	0968D	0027	letters	quae	qua	qua	qua	quie	que (=)	N noise	ae OCR
+F416	0968D	0027	letters	ordinem	nem	ordinem (=)	nem	nem	ordinem (=)	N noise	hyphen ordi-|nem
+F417	0968D	0027	letters	quid	qui	qui	qui	qui	quid (=)	V reprint-only variant (listed, not patched)	968D s262 prints "et quid divinum" (= TEI quid); reprints "et qui divinum": reprint-only, not patched
+F418	0968D	0027	nonword	theologicae	theologicze / theologicum / theologiece	theologicze	theologicum	theologiece	theologicze	N noise	ae OCR
+F419	0968D	0027	letters	divina	vina	divina (=)	vina	vina	divina (=)	N noise	hyphen di-|vina
+F420	0967A	0026	insert	et	mi-	et (=)	et (=)	et (=)	et (=)	N noise	hyphen mi-|nus / band letter A
+F421	0967A	0026	insert	in	hoe	in (=)	in (=)	in (=)	in (=)	N noise	OCR noise
+F422	0968A	0027	insert	aliunde	pro^	aliunde (=)	(absent)	aliunde (=)	(absent)	N noise	hyphen pro-|bare / line split
+F423	0969A	0027	nonword	utrolibet	libet / utro- / Ibet	libet	utro-	Ibet	libet	N noise	hyphen utro-|libet; s262 = ours
+F424	0969A	0027	nonword	Mediata	lediata	(absent)	(absent)	lediata	Mediata (=)	N noise	OCR noise
+F425	0969C	0027	letters	cedentem	procedentem	procedentem	procedentem	procedentem	cedentem (=)	M Migne's own (crux, not patched)	969C s262 prints "principaliter pro cedentem" with a gap in the word (Migne's own, confirms crux; TEI also pro cedentem); reprints "procedentem": crux, not patched
+F426	0969D	0027	letters	naturae.	natura.	natura.	natura.	natura.	nature. (=)	N noise	ae OCR
+F427	0970A	0027	letters	quiquid	quidquid	quidquid	quidquid	quidquid	quiquid (=)	V reprint-only variant (listed, not patched)	970A s262 prints "quiquid ibi esse voluerit" (= TEI); reprints "quidquid": reprint-only, not patched
+F428	0970A	0027	letters	dici	diei	diei	dici (=)	diei	diei	N noise	OCR noise
+F429	0970C	0028	letters	admonemur	admonetur	admonetur	admonetur	admonetur	admonemur (=)	V reprint-only variant (listed, not patched)	970C s262 prints "admonemur ex his vocabulis" (= TEI); reprints "admonetur": reprint-only, not patched
+F430	0970A	0027	insert	sexum	ger!	sexum (=)	sexum (=)	sexum (=)	sexum (=)	N noise	hyphen ger-|manitas
+F431	0970D	0028	insert	hujus	per-	hujus (=)	hujus (=)	hujus (=)	(absent)	N noise	hyphen per-|plexitatem
+F432	0972A	0028	letters	inter	ter	inter (=)	ter	ter	inter (=)	N noise	hyphen / two-column strip
+F433	0972A	0028	letters	condilectum.	lectum.	lectum.	leetum.	lectum.	condilee	N noise	hyphen condilec-|tum
+F434	0972B	0028	neg1	nisi	misi	misi	nisi (=)	nisi (=)	nisi (=)	N noise	OCR noise
+F435	0972B	0028	letters	condilectum,	lectum,	condilectum, (=)	lectum,	lectum,	condilectum (=)	N noise	hyphen condi-|lectum
+F436	0972B	0028	letters	secum	cum	secum (=)	secum (=)	secum (=)	secum (=)	N noise	hyphen se-|cum
+F437	0972C	0028	letters	illa	illi	illi	illi	illi	illa (=)	V reprint-only variant (listed, not patched)	972C s262 prints "processio illa cui inest principalior" (= TEI illa); reprints "illi": reprint-only, not patched
+F438	0972C	0028	letters	hominis	minis	(absent)	(absent)	(absent)	hominis (=)	N noise	hyphen ho-|minis
+F439	0971B	0028	insert	sine	simili- p	sine (=)	sine (=)	sine (=)	sine (=)	N noise	hyphen / band letter B
+F440	0972A	0028	insert	posterius	hoe	posterius (=)	posterius (=)	posterius (=)	posterius (=)	N noise	band letter B
+F441	0973A	0029	letters	qui	quid	quid	quid	quid	qui (=)	V reprint-only variant (listed, not patched)	973A s262 prints "dicitur qui ab innascibili" (= TEI qui); reprints "quid": reprint-only, not patched
+F442	0973B	0029	letters	illa	illam	illam	illam	illam	illa (=)	V reprint-only variant (listed, not patched)	973B s262 prints "germanitas illa quam habet" (= TEI illa); reprints "illam": reprint-only, not patched
+F443	0973C	0029	letters	est	quaest	est (=)	est (=)	est (=)	est (=)	N noise	ae OCR
+F444	0973C	0029	del	quae		quie	quee	que (=)	quz	N noise	ae OCR
+F445	0973D	0029	neg1	non	On	non (=)	non (=)	non (=)	non (=)	N noise	OCR noise
+F446	0973D	0029	letters	et	e£	(absent)	et (=)	(absent)	et (=)	N noise	OCR noise
+F447	0974A	0029	letters	oculum	oculorum	oculorum	oculorum	oculorum	oculum (=)	V reprint-only variant (listed, not patched)	974A s262 prints "ad oculum ostendere volumus" (= TEI oculum); reprints "oculorum": reprint-only, not patched
+F448	0974A	0029	letters	aeterna	&terna	&terna	&terna	terna	eterna (=)	N noise	hyphen / ae OCR / band letter B
+F449	0974C	0029	letters	cujuscunque	cujuscumque	cujuscumque	cujuscumque	cujuscumque	cujuscunque (=)	N noise	hyphen cujuscun-|que
+F450	0974D	0029	letters	dicuntur	dicitur	dieitur	dicitur	dicitur	dicuntur (=)	V reprint-only variant (listed, not patched)	974D s262 prints "illi quidem dicuntur unum spiritum habere" (= TEI dicuntur); reprints "dicitur habere, uno spiritu": reprint-only, not patched
+F451	0974D	0029	letters	itaque	ita-	(absent)	ita-	ita-	itaque. (=)	N noise	hyphen ita-|que
+F452	0974A	0029	insert	dicitur,	p	dicitur, (=)	dicitur, (=)	dicitur, (=)	dicitur, (=)	N noise	band letter / line split
+F453	0974C	0029	insert	est	cor	est (=)	est (=)	est (=)	est (=)	N noise	OCR noise
+F454	0974C	0029	insert	tepidius,	y	tepidius, (=)	tepidius, (=)	tepidius, (=)	tepidius, (=)	N noise	hyphen vocabu-|lis
+F455	0975A	0029	del	et		et (=)	et. (=)	et (=)	et (=)	N noise	OCR noise / band letter A
+F456	0975A	0029	letters	quod	quo	quod (=)	quod (=)	quod (=)	quod (=)	N noise	OCR noise
+F457	0975B	0030	letters	coaequalis.	qualis.	qualis.	qualis..	qualis.	cozqualis.	N noise	oe ligature OCR
+F458	0976A	0030	letters	statuae	statum	statue (=)	statum	statum	statuze	N noise	ae OCR
+F459	0976A	0030	letters	diximus	dixi-	dixi-	diximus (=)	dixi-.	diximus (=)	N noise	hyphen dixi-|mus
+F460	0976C	0030	letters	prosimilitudinis	similitudinis	similitudinis	similitudinis	similitudinis	similitudinis	P patched	976C s262 prints "pro" at the line end and "similitudinis" opening the next line; our TEI fuses them as "prosimilitudinis": PATCH 10 prosimilitudinis -> pro similitudinis (reprints also print two words)
+F461	0976D	0030	letters	eorum	eorumque	eorumque	eorumque	eorumque	eorum (=)	V reprint-only variant (listed, not patched)	976D s262 prints "neutrum eorum utramque dictarum" (= TEI eorum); reprints "eorumque": reprint-only, not patched
+F462	0975A	0029	insert	Patre	in	Patre (=)	Patre (=)	Patre (=)	Patre (=)	N noise	OCR noise
+F463	0976A	0030	insert	diximus	mus	dixi-	diximus (=)	dixi-.	diximus (=)	N noise	hyphen / OCR noise / running head in reprint strip / roman numeral case; s262 = ours on the strip
+F464	0976C	0030	insert	Juxta	hoe	Juxta (=)	Juxta (=)	Juxta (=)	Juxta (=)	N noise	hyphen / OCR noise / running head in reprint strip / roman numeral case; s262 = ours on the strip
+F465	0976C	0030	insert	Verbi	pro	Verbi (=)	Verbi (=)	Verbi (=)	Veibi	N noise	hyphen / OCR noise / running head in reprint strip / roman numeral case; s262 = ours on the strip
+F466	0977A	0030	letters	ad	DE	DE	DE	id	aid	N noise	hyphen / OCR noise / running head in reprint strip / roman numeral case; s262 = ours on the strip
+F467	0977C	0030	letters	divino,	divi-	divi-	divi*	divi,	divino, (=)	N noise	hyphen / OCR noise / running head in reprint strip / roman numeral case; s262 = ours on the strip
+F468	0977C	0030	letters	habes	habet	habes (=)	(absent)	bes	habes (=)	N noise	hyphen / OCR noise / running head in reprint strip / roman numeral case; s262 = ours on the strip
+F469	0977D	0031	letters	XVII)	xvi),	xvi),	xvi),	xvii), (=)	xvii), (=)	N noise	hyphen / OCR noise / running head in reprint strip / roman numeral case; s262 = ours on the strip
+F470	0978A	0031	letters	divitiis	divitis	divitis	diviUis	divitis	diwitiis	N noise	hyphen divi-|tiis
+F471	0978B	0031	letters	rarione	ratione	ralione	ratione	ratione	rarione (=)	M Migne's own (crux, not patched)	978B s262 prints "qua ra-|rione" (rarione = ratione/ra- repeated at line break; Migne's own sort), reprints repeat the same hyphen; crux, not patched
+F472	0978C	0031	letters	datur,	datus,	datus,	datus,	datus,	datur, (=)	N noise	OCR noise
+F473	0977B	0030	insert	In	hoe	In (=)	n	In (=)	In (=)	N noise	OCR noise
+F474	0978B	0031	insert	relucet	et	relucet (=)	relucet (=)	relucet (=)	relucet (=)	V reprint-only variant (listed, not patched)	978B s262 prints "quae relucet in Spiritu sancto" (= TEI); reprints "relucet et in": reprint-only, not patched
+F475	0979A	0031	letters	amorem	rem	amo-	rem	rem	amorem (=)	N noise	hyphen amo-|rem / band letter A
+F476	0979D	0031	letters	dictum	tum	tum	tum	tum	dictum (=)	N noise	OCR noise
+F477	0979D	0031	letters	potentiae,	potentis,	potentis,	potentie, (=)	potentis,	potentiz,	N noise	ae OCR
+F478	0980A	0031	letters	hujusmodi	hujus	hujusmodi (=)	hujus	hujus-	hujusmodi (=)	N noise	hyphen hujus-|modi
+F479	0980A	0031	letters	esse.	adesse.	adesse.	adesse.	adesse.	esse, (=)	V reprint-only variant (listed, not patched)	980A s262 prints "ad esse. Contrahit" (two words = TEI); reprints "adesse": reprint-only spacing, not patched
+F480	0979A	0031	insert	habet	amo-	habet (=)	habet (=)	habet (=)	liabet	N noise	hyphen amo-|rem
+F481	0979A	0031	insert	Ad	hoe	Ad (=)	Ad (=)	Ad (=)	Ad (=)	N noise	OCR noise
+F482	0979C	0031	insert	(Rom.	1).	(absent)	(Rom. (=)	(Atom.	(Rom. (=)	N noise	Rom. I locator; s262 = ours
+F483	0979D	0031	insert	superius	dic-	superius (=)	superius (=)	superius (=)	superius (=)	N noise	hyphen dic-|tum / band letter D
+F484	0980A	0031	insert	hujusmodi	modi	hujusmodi (=)	hujus	hujus-	hujusmodi (=)	N noise	hyphen / band letter / line split; s262 = ours on the strip
+F485	0980A	0031	insert	In	hae	In (=)	In (=)	In (=)	In (=)	N noise	hyphen / band letter / line split; s262 = ours on the strip
+F486	0981A	0032	letters	dici	diei	diei	dici (=)	diei	dici (=)	N noise	hyphen / band letter / line split; s262 = ours on the strip
+F487	0981A	0032	neg1	non	mon	non (=)	non (=)	mon	non (=)	N noise	hyphen / band letter / line split; s262 = ours on the strip
+F488	0981B	0032	neg1	non	geon	non (=)	(absent)	non (=)	non (=)	N noise	hyphen / band letter / line split; s262 = ours on the strip
+F489	0981C	0032	del	quam		(absent)	(absent)	(absent)	quam (=)	N noise	hyphen / band letter / line split; s262 = ours on the strip
+F490	0981D	0032	letters	producere?	ducere?	ducere?	ducere	ducere?	producere? (=)	N noise	hyphen / band letter / line split; s262 = ours on the strip
+F491	0982A	0032	letters	et	e£	et (=)	et (=)	et (=)	et (=)	N noise	hyphen / ae OCR / band letter; Rom. I locator ok; s262 = ours on the strip
+F492	0982C	0032	letters	humanae	humani	humani	humani	humanc	humana	N noise	hyphen / ae OCR / band letter; Rom. I locator ok; s262 = ours on the strip
+F493	0981A	0032	insert	generata.	Que-	generata. (=)	generata. (=)	generata. (=)	generata. (=)	N noise	hyphen / ae OCR / band letter; Rom. I locator ok; s262 = ours on the strip
+F494	0981D	0032	insert	(Rom.	1).	(Iom.	(Rom. (=)	(Rom. (=)	(ftom.	N noise	hyphen / ae OCR / band letter; Rom. I locator ok; s262 = ours on the strip
+F495	0982C	0032	insert	extendimus,	mus,	extendip	extendimus, (=)	extendij	 extendimus (=)	N noise	hyphen / ae OCR / band letter; Rom. I locator ok; s262 = ours on the strip
+F496	0982D	0033	insert	ille	qui gene-	ille (=)	ille (=)	ille (=)	ille (=)	N noise	hyphen / ae OCR / band letter; Rom. I locator ok; s262 = ours on the strip
+F497	0983A	0033	letters	dicere,	cere,	cere,	cere,	cere,	dicere, (=)	N noise	hyphen / ae OCR / band letter; Rom. I locator ok; s262 = ours on the strip
+F498	0983D	0033	letters	suae,	su,	suze,	sue, (=)	suce,	suxe,	N noise	ae OCR / hyphen
+F499	0984A	0033	letters	sicut,	sic	sic	sic	ut	sicut, (=)	V reprint-only variant (listed, not patched)	984A s262 prints "fortassis, sicut, com-" (= TEI sicut); reprints "sic ut": reprint-only spacing, not patched
+F500	0984D	0034	letters	ex	hae	hae	siex	hae	ex (=)	N noise	ae OCR
+F501	0984D	0034	neg1	non	nom	non (=)	non (=)	non (=)	non. (=)	N noise	OCR noise
+F502	0984D	0034	letters	et	est	et (=)	et (=)	et (=)	et (=)	N noise	band letter D
+F503	0983A	0033	insert	possumus	di-	possumus (=)	possumus (=)	possumus (=)	possumus (=)	N noise	hyphen / band letter A
+F504	0984A	0033	insert	sicut,	ut	sic	sic	ut	sicut, (=)	V reprint-only variant (listed, not patched)	same site as F499
+F505	0984C	0033	insert	similitudinem	nem	similitudinem (=)	similitudinem (=)	similitudinem (=)	similitudinem (=)	N noise	band letter C / hyphen
+F506	0986A	0034	letters	Formosam	mosam	mosam	Formosam (=)	mosam	Formosam (=)	N noise	band letter B / hyphen
+F507	0986C	0034	letters	quae	qua	qua	qua	qux	que (=)	N noise	hyphen / ae OCR
+F508	0986D	0035	letters	paternae	paterna	paterno	paternze	paterne (=)	paternz	N noise	ae OCR
+F509	0986A	0034	insert	substantia.	tia.	substan.	substan.	substan.	substantia, (=)	N noise	hyphen substan-|tia
+F510	0986D	0035	insert	(Hebr.	1),	(Hebr. (=)	(Hebr. (=)	(Hebr. (=)	(Hebr. (=)	P patched	986D s262 prints "paternae substantiae (Hebr. i), idem valet" with NO full stop before the locator; TEI has "substantiae." before the note: PATCH 11 (remove the stop)
+F511	0987A	0035	letters	attestationes	attestatio-	attestatio-	attestationes (=)	attestatio-	attestationes (=)	N noise	hyphen attestatio-|nes / band letter A
+F512	0987B	0035	letters	ibi	ubi	ubi	ubi	ubi	ibi (=)	N noise	OCR noise
+F513	0987C	0035	del	VII)		(absent)	(absent)	(absent)	(absent)	N noise	Isa. VII locator; s262 = ours
+F514	0987D	0035	letters	possit	sit	sit	possit (=)	sit	possit (=)	V reprint-only variant (listed, not patched)	987D s262 prints "unitas substantiae possit esse in personarum pluralitate" (= TEI possit); reprints "sit esse": reprint-only, not patched
+F515	0987B	0035	insert	quae	hoe	qute	que (=)	quse	qui	N noise	OCR noise
+F516	0987B	0035	insert	substantia	alte-	substantia (=)	substantia (=)	substantia (=)	substantia (=)	N noise	OCR noise
+F517	0987C	0035	insert	(Isa.	vn).	(Isa. (=)	(Isa. (=)	(Isa. (=)	(Isa. (=)	N noise	Isa. VII locator; s262 = ours
+F518	0988C	0035	insert	Ex	hae	Ex (=)	Ex (=)	Ex (=)	Ex (=)	N noise	OCR noise
+F519	0988D	0035	insert	accepta,	ta,	aecepta,	accepD	accepp	accepta, (=)	M Migne's own (crux, not patched)	988D s262 prints "quod sapienti Filii sit accepta" (known crux, Migne's own; reprints repeat it); not patched
+F520	0989A	0035	del	ejus		(absent)	(absent)	(absent)	ejus (=)	V reprint-only variant (listed, not patched)	989A s262 prints "aliud est ejus sapientia, quam ejus"; reprints omit first "ejus": reprint-only, not patched
+F521	0989B	0035	nonword	geminatio	gemnatio / natio / goninatio	gemnatio	natio	goninatio	geminatio (=)	N noise	ae OCR / hyphen
+F522	0989C	0036	letters	eademque	eadem-	eadem-	eadem-	eadem-	eademque (=)	N noise	hyphen / band letter C
+F523	0989D	0036	letters	si	Etsi	si (=)	si (=)	si (=)	si (=)	N noise	OCR noise
+F524	0989D	0036	letters	doctrina;	trina	trina	trina	trina	doctrina (=)	N noise	band letter A / OCR noise
+F525	0990A	0036	nonword	inaccepta,	inaenepta, / inacrepta, / inaceepta,	inaenepta,	inacrepta,	inaceepta,	inaccepta, (=)	N noise	hyphen in-|accepta
+F526	0990C	0036	letters	hahet	habet	habeta	habet	habet	haliet	P patched	990C TEI "hahet a semetipso" is a non-word; reprints (3 copies) all read "habet"; s262 at 300 dpi x3 does not plainly print an h (ambiguous b/h blob): PATCH hahet -> habet, flagged in SETUP as patched on reprint vote with s262 ambiguous
+F527	0990D	0036	del	substantia.		(absent)	(absent)	(absent)	substantia. (=)	N noise	hyphen ta-|men
+F528	0991A	0036	letters	si	S.	S.	S.	(absent)	si (=)	N noise	running head at 991; s262 = ours
+F529	0992A	0036	nonword	ompotentiae	omnipotenti: / omnipotentis / omnipotentie	omnipotenti:	omnipotentis	omnipotentie	ompotentie (=)	M Migne's own (crux, not patched)	992A s262 prints "quod om-|potentiae" (om- for omni-, Migne's own sort); reprints omnipotentiae; crux, not patched
+X01	0906D	0006	crux (eye pass)	magnitudinem ad mensuram, et eo ipso					(plate)	M Migne's own (crux, not patched)	s262 prints "magnitudinem ad mensuram, et eo ipso immensum esse deprehenditur"; the syntax wants "non habere"; all four copies agree
+X02	0913C	0008	crux (eye pass)	esse convencitur					(plate)	M Migne's own (crux, not patched)	s262 prints "convencitur"; all copies agree
+X03	0917C	0010	crux (eye pass)	deesse et qui					(plate)	M Migne's own (crux, not patched)	s262 prints "impossibile est eum deesse et qui cui exhibere"; the clause does not construe; all four agree
+X04	0926B	0012	crux (eye pass)	in illa vera dignitate					(plate)	M Migne's own (crux, not patched)	s262 prints "in illa vera dignitate" (sense wants divinitate?); all copies agree
+X05	0934B	0015	crux (eye pass)	Ad nomen					(plate)	M Migne's own (crux, not patched)	s262 prints "Ad nomen autem personae proprietas individualis, singularis, incommunicabilis" with no verb; all copies agree
+X06	0957C	0023	crux (eye pass)	geminae quaestionis solutionem habemus, quas					(plate)	M Migne's own (crux, not patched)	s262 prints "quas" (quae?); all copies agree
+X07	0965B	0026	crux (eye pass)	sic accipere quasi si hoc					(plate)	M Migne's own (crux, not patched)	s262 prints "quasi si hoc in illa indifferenti aequalitate sit"; all copies agree
+X08	0969C	0027	crux (eye pass)	transumere. possumus					(plate)	M Migne's own (crux, not patched)	s262 prints a full stop after "transumere" and lower-case "possumus"; all copies agree
+X09	0970C	0028	crux (eye pass)	Filius ab uno solo procedit					(plate)	M Migne's own (crux, not patched)	s262 prints "Filius ab uno solo procedit" (indicative where an infinitive is wanted); all copies agree
+X10	0979A	0031	crux (eye pass)	inspiratur. ut illi					(plate)	M Migne's own (crux, not patched)	s262 prints a full stop before "ut illi"; all copies agree
+X11	0982D	0033	crux (eye pass)	existens de existendi					(plate)	M Migne's own (crux, not patched)	s262 prints "existens de existendi secundum naturalem operationem produci"; all copies agree
+X12	0988A	0035	crux (eye pass)	unde a divinorum					(plate)	M Migne's own (crux, not patched)	s262 prints "unde a divinorum intelligentiam sublevari" (a for ad); all copies agree
+X13	0990B	0036	crux (eye pass)	una eademque sapientia Nam					(plate)	M Migne's own (crux, not patched)	s262 prints no stop before "Nam" at 990B; all copies agree

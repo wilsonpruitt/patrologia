@@ -1,0 +1,529 @@
+F001	N	reprint OCR: heading PROLOGUS matched to body word; s262 prints PROLOGUS
+F002	N	OCR noise; s262 'non'
+F003	V	reprints 'quod'; s262 prints 'quo' (Clamet de quo nil boni): reprint-only variant, not patched
+F004	M	s262 prints 'spe et' (speret split, Migne's own gap); reprints print 'speret'; crux
+F005	N	OCR noise; s262 'ab ore'
+F006	V	reprints 'secuti'; s262 prints 'sicuti': reprint-only
+F007	N	hyphen/ligature; s262 'perveni-|tur'
+F008	N	OCR noise; s262 = ours on the strip
+F009	N	OCR noise; s262 = ours on the strip
+F010	N	OCR noise; s262 = ours on the strip
+F011	N	OCR noise; s262 = ours on the strip
+F012	N	OCR noise; s262 = ours on the strip
+F013	N	OCR noise; s262 = ours on the strip
+F014	N	OCR noise; s262 = ours on the strip
+F015	N	OCR noise / band-letter or hyphen artefact; s262 = ours on the strip
+F016	N	OCR noise / band-letter or hyphen artefact; s262 = ours on the strip
+F017	N	OCR noise / band-letter or hyphen artefact; s262 = ours on the strip
+F018	N	OCR noise / band-letter or hyphen artefact; s262 = ours on the strip
+F019	N	OCR noise / band-letter or hyphen artefact; s262 = ours on the strip
+F020	N	OCR noise / band-letter or hyphen artefact; s262 = ours on the strip
+F021	N	OCR noise / band-letter or hyphen artefact; s262 = ours on the strip
+F022	N	OCR noise
+F023	N	OCR noise; Isa. VII present on s262
+F024	N	OCR noise
+F025	V	reprints a,b read "possent"; s262 prints "possunt" (891D, line "nonnisi per te fieri possunt"); reprint-only, not patched
+F026	N	band letter B interrupts the line; s262 = ours
+F027	N	ae ligature OCR; s262 Hae
+F028	N	OCR noise; s262 = ours
+F029	N	OCR noise (g mis-OCR / line mismatch); s262 = ours on the strip
+F030	N	OCR noise (g mis-OCR / line mismatch); s262 = ours on the strip
+F031	N	OCR noise (g mis-OCR / line mismatch); s262 = ours on the strip
+F032	N	OCR noise (g mis-OCR / line mismatch); s262 = ours on the strip
+F033	N	OCR noise (g mis-OCR / line mismatch); s262 = ours on the strip
+F034	N	OCR noise (g mis-OCR / line mismatch); s262 = ours on the strip
+F035	N	OCR noise (g mis-OCR / line mismatch); s262 = ours on the strip
+F036	N	OCR noise / line-break difference between printings / band letter; s262 = ours on the strip
+F037	N	OCR noise / line-break difference between printings / band letter; s262 = ours on the strip
+F038	N	OCR noise / line-break difference between printings / band letter; s262 = ours on the strip
+F039	N	OCR noise / line-break difference between printings / band letter; s262 = ours on the strip
+F040	N	OCR noise / line-break difference between printings / band letter; s262 = ours on the strip
+F041	N	OCR noise / line-break difference between printings / band letter; s262 = ours on the strip
+F042	N	OCR noise / line-break difference between printings / band letter; s262 = ours on the strip
+F043	N	OCR noise
+F044	P	s262 prints "lego" (893C "frequenter audio vel lego"); TEI "logo" is our file; reprints also lego: PATCH logo->lego
+F045	N	OCR noise
+F046	N	hyphen quoti-|diana
+F047	N	ae ligature OCR
+F048	N	ae ligature OCR
+F049	N	hyphen super-|mundana split
+F050	N	OCR noise / ligature / line mismatch; s262 = ours on the strip
+F051	N	OCR noise / ligature / line mismatch; s262 = ours on the strip
+F052	N	OCR noise / ligature / line mismatch; s262 = ours on the strip
+F053	N	OCR noise / ligature / line mismatch; s262 = ours on the strip
+F054	N	OCR noise / ligature / line mismatch; s262 = ours on the strip
+F055	N	OCR noise / ligature / line mismatch; s262 = ours on the strip
+F056	N	OCR noise / ligature / line mismatch; s262 = ours on the strip
+F057	N	OCR noise (numeral/ligature/line mismatch); s262 = ours on the strip
+F058	N	OCR noise (numeral/ligature/line mismatch); s262 = ours on the strip
+F059	N	OCR noise (numeral/ligature/line mismatch); s262 = ours on the strip
+F060	N	OCR noise (numeral/ligature/line mismatch); s262 = ours on the strip
+F061	N	OCR noise (numeral/ligature/line mismatch); s262 = ours on the strip
+F062	N	OCR noise (numeral/ligature/line mismatch); s262 = ours on the strip
+F063	N	OCR noise (numeral/ligature/line mismatch); s262 = ours on the strip
+F064	N	ae ligature OCR
+F065	N	line mismatch; s262 "parem haberet"
+F066	M	s262 prints "quoa non sit Deus nisi unus" in italics (898C; worn d); TEI "quod" = the evident type; no patch, noted as worn sort
+F067	M	same line as F066 (898C quoa/quod, worn d)
+F068	N	OCR noise
+F069	N	band letter B; s262 = ours
+F070	N	line mismatch; s262 = ours
+F071	N	line mismatch; s262 = ours
+F072	N	OCR noise; s262 = ours
+F073	N	OCR noise; s262 = ours
+F074	M	901A: s262 line-end "considera-" + next line begins "ratione": TEI "consideraratione" is Migne's own dittography (reprints print the sound word); crux, not patched
+F075	M	901A/B: TEI "considetione" = s262 prints "conside-|[..]tione" gap (Migne's own); reprints print consideratione; crux, not patched
+F076	N	band letter B / line mismatch; s262 = ours
+F077	N	heading OCR (LIBER SECUNDUS); s262 = ours
+F078	N	heading/line mismatch around LIBER SECUNDUS; s262 = ours
+F079	N	same
+F080	N	same
+F081	N	same
+F082	M	903B s262 prints "enlm" (worn i) for enim; reprints enim; Migne's own type; not patched
+F083	N	OCR noise; s262 non ha-|buit
+F084	V	903D s262 prints "itaque est aeternitas quam"; reprints "itaque et aeternitas": reprint-only variant, not patched
+F085	V	904B s262 prints "Manifeste ita-|que"; reprints "Manifestate itaque": reprint-only variant, not patched
+F086	N	OCR noise; s262 = ours
+F087	N	hyphen al-|teri / line split; s262 alteri in-
+F088	N	line split
+F089	N	hyphen immen-|sus
+F090	N	OCR noise
+F091	N	OCR noise
+F092	N	line split
+F093	N	hyphen comprehendi-|tur
+F094	N	OCR noise
+F095	V	905A s262 prints "mutua utriusque habitudine convincimus"; reprints "beatitudine con-|vincimus": reprint-only variant, not patched
+F096	V	905B s262 prints "quod sola divina substantia sit"; reprints "solo divina substantia": reprint-only, not patched
+F097	N	line split; s262 nisi substan-|tialiter
+F098	N	line split; s262 de unica illa et singulari
+F099	N	line split; s262 = ours
+F100	M	906B s262 prints "nitio" (i fallen out of initio); reprints initio; Migne's own, crux, not patched
+F101	V	906D s262 prints "hoc est ipsam participare"; reprints "hoc et ipsam": reprint-only, not patched (crux context 906D)
+F102	N	line split; s262 = ours
+F103	N	running head vs body text OCR; s262 = ours
+F104	N	OCR noise; s262 tam
+F105	N	OCR noise
+F106	N	band letter / hyphen / line split; s262 = ours (908C digessi-|mus is the plate's spelling)
+F107	N	band letter / hyphen / line split; s262 = ours (908C digessi-|mus is the plate's spelling)
+F108	N	band letter / hyphen / line split; s262 = ours (908C digessi-|mus is the plate's spelling)
+F109	N	band letter / hyphen / line split; s262 = ours (908C digessi-|mus is the plate's spelling)
+F110	N	band letter / hyphen / line split; s262 = ours (908C digessi-|mus is the plate's spelling)
+F111	N	band letter / hyphen / line split; s262 = ours (908C digessi-|mus is the plate's spelling)
+F112	N	band letter / hyphen / line split; s262 = ours (908C digessi-|mus is the plate's spelling)
+F113	N	OCR noise
+F114	N	line split
+F115	N	OCR noise
+F116	N	italic OCR; s262 summum
+F117	V	910B s262 and TEI "perfectio desse potest"; reprints "deesse": reprint-only (normalised), not patched
+F118	N	line split uni-|versaliterque
+F119	N	OCR / line split; s262 hoc de ejus
+F120	N	OCR noise
+F121	N	ae ligature OCR; s262 summae
+F122	N	band letter B; s262 = ours
+F123	N	line split / apostrophe; s262 = ours
+F124	V	913A s262 and TEI "terrae"; reprints "terra": reprint-only, not patched
+F125	N	line split
+F126	N	OCR noise; s262 convincitur
+F127	N	OCR noise
+F128	V	914B s262 prints "se exibet." (no h) = TEI; reprints "exhibet": reprint-only, not patched
+F129	N	line split
+F130	P	914B s262 prints "non tamen secundum participationem sapientiae"; TEI "tamem" is our file (reprints tamen): PATCH tamem->tamen
+F131	N	rubric line mismatch (reprint crop shows XXIII, s262 XXIV = ours)
+F132	N	line split
+F133	N	OCR noise (rule/line)
+F134	N	rare words (quantitative, qualitative, consessor, consessio, generator, succingere) in 916A; reprints repaginate at the LIBER TERTIUS head so strips do not cover them; words read on the s262 plate in the eye pass = ours
+F135	N	rare words (quantitative, qualitative, consessor, consessio, generator, succingere) in 916A; reprints repaginate at the LIBER TERTIUS head so strips do not cover them; words read on the s262 plate in the eye pass = ours
+F136	N	rare words (quantitative, qualitative, consessor, consessio, generator, succingere) in 916A; reprints repaginate at the LIBER TERTIUS head so strips do not cover them; words read on the s262 plate in the eye pass = ours
+F137	N	rare words (quantitative, qualitative, consessor, consessio, generator, succingere) in 916A; reprints repaginate at the LIBER TERTIUS head so strips do not cover them; words read on the s262 plate in the eye pass = ours
+F138	N	rare words (quantitative, qualitative, consessor, consessio, generator, succingere) in 916A; reprints repaginate at the LIBER TERTIUS head so strips do not cover them; words read on the s262 plate in the eye pass = ours
+F139	N	heading LIBER TERTIUS; s262 = ours
+F140	N	OCR noise
+F141	N	line split
+F142	N	hyphen at-|testatione
+F143	N	OCR noise
+F144	V	916D s262 prints "impossibile in illa summae sapientiae" (= TEI); reprints "possibile": reprint-only (negation-sense, listed), not patched
+F145	N	hyphen at-|testatione
+F146	N	line split
+F147	N	line split
+F148	N	line split chari-|tas
+F149	V	917C s262 prints "absque contradictione inveniet" (= TEI); reprints "contradictionem": reprint-only, not patched
+F150	N	OCR / line split
+F151	N	ae ligature OCR
+F152	N	OCR noise
+F153	N	line split
+F154	N	line split divi-|nis
+F155	N	ae ligature OCR
+F156	N	OCR noise; s262 nihil
+F157	P	919D s262 prints "sic charitas summa exigit" (hi-res viewed; reprints agree); TEI "charitats" is a misread: PATCH (an earlier N, wrong, corrected here)
+F158	M	919D s262 prints "cretionis regulam" (dis- fallen out of discretionis, Migne's own gap); reprints discretionis; crux, not patched
+F159	N	ae OCR
+F160	N	OCR noise
+F161	V	920B s262 prints "in utrisque plenitudo potentiae" (= TEI); reprints "utriusque": reprint-only, not patched
+F162	V	same line as F161 (920B utrisque/utriusque), s262 = TEI; reprint-only
+F163	N	OCR noise
+F164	N	line split
+F165	N	OCR noise
+F166	N	OCR noise
+F167	N	ae OCR
+F168	N	hyphen incir-|cumscriptibilis; s262 incircumscriptibilis = ours
+F169	N	OCR noise / hyphen / band letter / ae; s262 = ours on the strip
+F170	N	OCR noise / hyphen / band letter / ae; s262 = ours on the strip
+F171	N	OCR noise / hyphen / band letter / ae; s262 = ours on the strip
+F172	N	OCR noise / hyphen / band letter / ae; s262 = ours on the strip
+F173	N	OCR noise / hyphen / band letter / ae; s262 = ours on the strip
+F174	N	OCR noise / hyphen / band letter / ae; s262 = ours on the strip
+F175	N	OCR noise / hyphen / band letter / ae; s262 = ours on the strip
+F176	P	923C s262 prints "alterum nolle, quemcunque" (highres viewed: ll); TEI "nolte" is our file (reprints nolle): PATCH nolte->nolle
+F177	M	923C s262 prints "Scimus autem qui a summe sapientes" (split, Migne's own); reprints "quia"; crux, not patched (reprint-only repair)
+F178	N	OCR noise
+F179	N	OCR noise
+F180	N	ae OCR
+F181	N	ae OCR
+F182	N	ae OCR / line split
+F183	N	hyphen sub-|sistere
+F184	V	926B s262 prints "deliciae abundarent, quae, ut dictum est, non"; reprints omit "quae,": reprint-only, not patched
+F185	M	926B s262 prints "tam de proprio qua de alieno corde" (m of quam wanting, Migne's own); reprints quam; crux, not patched
+F186	N	ae OCR
+F187	N	line split
+F188	N	OCR noise; rubric XVI = ours
+F189	N	hyphen sub-|sistere
+F190	N	hyphen mul-|tumque
+F191	V	927C rubric XX: s262 prints "in illa Trinitate agitur, ut concordialis" (= TEI head); reprints "igitur": reprint-only, not patched
+F192	N	ae OCR
+F193	N	OCR noise
+F194	N	OCR noise
+F195	N	OCR noise
+F196	N	OCR noise
+F197	N	OCR noise / band letter / ae / line split; s262 = ours on the strip
+F198	N	OCR noise / band letter / ae / line split; s262 = ours on the strip
+F199	N	OCR noise / band letter / ae / line split; s262 = ours on the strip
+F200	N	OCR noise / band letter / ae / line split; s262 = ours on the strip
+F201	N	OCR noise / band letter / ae / line split; s262 = ours on the strip
+F202	N	OCR noise / band letter / ae / line split; s262 = ours on the strip
+F203	N	OCR noise / band letter / ae / line split; s262 = ours on the strip
+F204	N	ae OCR
+F205	N	oe ligature OCR
+F206	N	line split
+F207	M	930B s262 prints "intelligentia apoterit nunquam" (apoterit = poterit with stray a, Migne's own); reprints poterit; crux, not patched
+F208	N	LIBER QUARTUS head sits full-width below 930D on s262; reprint strips do not cover it; head read on plate
+F209	N	band letter A; s262 persona, A persona
+F210	N	hyphen Divinita-|tis
+F211	N	OCR noise
+F212	V	931A s262 prints "venit quidquid multiplex ratiocinatio" (= TEI); reprints "quiquid": reprint-only, not patched
+F213	N	OCR noise
+F214	N	ae OCR
+F215	N	line split / band letter B
+F216	N	ae OCR
+F217	N	OCR noise
+F218	N	OCR noise
+F219	V	931D s262 prints "Sed, si te dicis de expertis nullo modo"; reprints omit "de": reprint-only, not patched
+F220	N	ae OCR
+F221	N	line split
+F222	V	932B s262 prints "aliquando subsistentias, aliquando personas" (= TEI); reprints "substantias": reprint-only, not patched; term-relevant (substantia/subsistentia)
+F223	V	932B s262 prints "Ad comprobandum autem" (= TEI); reprints "Ab": reprint-only, not patched
+F224	N	ae OCR / line split
+F225	N	hyphen in-|quam across the D band; s262 = ours
+F226	N	line split
+F227	V	932D s262 and TEI "sine explanatione, acsi"; reprints "ac si": reprint-only (our file keeps s262's spacing), not patched
+F228	N	OCR noise
+F229	N	OCR noise
+F230	V	933A s262 prints "Alioqui, quaeso" (= TEI "Alioqui"); reprints "Alioquin": reprint-only, Migne's own, crux, not patched
+F231	N	OCR noise
+F232	N	OCR noise
+F233	N	hyphen sub-|stantiae
+F234	N	ae OCR
+F235	V	933D s262 prints "inprimis" (= TEI, highres viewed); reprints "imprimis": reprint-only, not patched
+F236	N	OCR noise
+F237	V	934B s262 prints "Nunquam autem dicitur" (= TEI "Nunquam"); reprints "Numquam": reprint-only orthography, not patched
+F238	N	hyphen pro-|prietas
+F239	N	ae OCR
+F240	N	OCR noise
+F241	N	line split
+F242	N	ae ligature OCR
+F243	P	935B rubric VIII: s262 prints "Quod non sit necesse ubicunque sunt plures personae" (highres viewed); TEI head has "Quid" (our file; missed by the eye pass, caught here): PATCH head "Quid non sit necesse" -> "Quod non sit necesse"
+F244	N	hyphen ubi-|cunque
+F245	N	OCR noise; s262 aliud aliquid = ours
+F246	N	OCR noise / hyphen / line split; s262 = ours on the strip
+F247	N	OCR noise / hyphen / line split; s262 = ours on the strip
+F248	N	OCR noise / hyphen / line split; s262 = ours on the strip
+F249	N	OCR noise / hyphen / line split; s262 = ours on the strip
+F250	N	OCR noise / hyphen / line split; s262 = ours on the strip
+F251	N	OCR noise / hyphen / line split; s262 = ours on the strip
+F252	N	OCR noise / hyphen / line split; s262 = ours on the strip
+F253	N	two-column strip crosses the gutter / hyphen / ae OCR; s262 = ours
+F254	N	two-column strip crosses the gutter / hyphen / ae OCR; s262 = ours
+F255	N	two-column strip crosses the gutter / hyphen / ae OCR; s262 = ours
+F256	N	two-column strip crosses the gutter / hyphen / ae OCR; s262 = ours
+F257	N	two-column strip crosses the gutter / hyphen / ae OCR; s262 = ours
+F258	N	two-column strip crosses the gutter / hyphen / ae OCR; s262 = ours
+F259	N	two-column strip crosses the gutter / hyphen / ae OCR; s262 = ours
+F260	N	OCR noise / line split (ali-|quam) / ae OCR; s262 = ours on the strip
+F261	N	OCR noise / line split (ali-|quam) / ae OCR; s262 = ours on the strip
+F262	N	OCR noise / line split (ali-|quam) / ae OCR; s262 = ours on the strip
+F263	N	OCR noise / line split (ali-|quam) / ae OCR; s262 = ours on the strip
+F264	N	OCR noise / line split (ali-|quam) / ae OCR; s262 = ours on the strip
+F265	N	OCR noise / line split (ali-|quam) / ae OCR; s262 = ours on the strip
+F266	N	OCR noise / line split (ali-|quam) / ae OCR; s262 = ours on the strip
+F267	N	OCR noise
+F268	M	939D s262 prints "oportet quaerere[t/l] tam personarum": a full extra glyph (l/t-like) fused to the final e, viewed at 300 dpi x3; TEI "quaereret" = what s262 prints; reprints quaerere; Migne's own, crux, not patched (resolves the open reading)
+F269	N	ae OCR
+F270	N	ae OCR
+F271	N	ae OCR
+F272	N	line split
+F273	N	OCR noise
+F274	N	ae OCR / hyphen / line split; s262 = ours on the strip
+F275	N	ae OCR / hyphen / line split; s262 = ours on the strip
+F276	N	ae OCR / hyphen / line split; s262 = ours on the strip
+F277	N	ae OCR / hyphen / line split; s262 = ours on the strip
+F278	N	ae OCR / hyphen / line split; s262 = ours on the strip
+F279	N	ae OCR / hyphen / line split; s262 = ours on the strip
+F280	N	ae OCR / hyphen / line split; s262 = ours on the strip
+F281	N	ae OCR / hyphen / band letter / two-column strip; s262 = ours on the strip
+F282	N	ae OCR / hyphen / band letter / two-column strip; s262 = ours on the strip
+F283	N	ae OCR / hyphen / band letter / two-column strip; s262 = ours on the strip
+F284	N	ae OCR / hyphen / band letter / two-column strip; s262 = ours on the strip
+F285	N	ae OCR / hyphen / band letter / two-column strip; s262 = ours on the strip
+F286	N	ae OCR / hyphen / band letter / two-column strip; s262 = ours on the strip
+F287	N	ae OCR / hyphen / band letter / two-column strip; s262 = ours on the strip
+F288	N	ae OCR / hyphen / band letter / roman numeral OCR; s262 = ours on the strip
+F289	N	ae OCR / hyphen / band letter / roman numeral OCR; s262 = ours on the strip
+F290	N	ae OCR / hyphen / band letter / roman numeral OCR; s262 = ours on the strip
+F291	N	ae OCR / hyphen / band letter / roman numeral OCR; s262 = ours on the strip
+F292	N	ae OCR / hyphen / band letter / roman numeral OCR; s262 = ours on the strip
+F293	N	ae OCR / hyphen / band letter / roman numeral OCR; s262 = ours on the strip
+F294	N	ae OCR / hyphen / band letter / roman numeral OCR; s262 = ours on the strip
+F295	N	ae OCR / hyphen / band letter; s262 = ours on the strip
+F296	N	ae OCR / hyphen / band letter; s262 = ours on the strip
+F297	N	ae OCR / hyphen / band letter; s262 = ours on the strip
+F298	N	ae OCR / hyphen / band letter; s262 = ours on the strip
+F299	N	ae OCR / hyphen / band letter; s262 = ours on the strip
+F300	N	ae OCR / hyphen / band letter; s262 = ours on the strip
+F301	N	ae OCR / hyphen / band letter; s262 = ours on the strip
+F302	N	hyphen exis-|tentiae / band letter / ae OCR; s262 = ours on the strip
+F303	N	hyphen exis-|tentiae / band letter / ae OCR; s262 = ours on the strip
+F304	N	hyphen exis-|tentiae / band letter / ae OCR; s262 = ours on the strip
+F305	N	hyphen exis-|tentiae / band letter / ae OCR; s262 = ours on the strip
+F306	N	hyphen exis-|tentiae / band letter / ae OCR; s262 = ours on the strip
+F307	N	hyphen exis-|tentiae / band letter / ae OCR; s262 = ours on the strip
+F308	N	hyphen exis-|tentiae / band letter / ae OCR; s262 = ours on the strip
+F309	N	hyphen / line split / band letter A / ae OCR; s262 = ours on the strip (314: LIBER QUINTUS head full-width below 948D, read on plate)
+F310	N	hyphen / line split / band letter A / ae OCR; s262 = ours on the strip (314: LIBER QUINTUS head full-width below 948D, read on plate)
+F311	N	hyphen / line split / band letter A / ae OCR; s262 = ours on the strip (314: LIBER QUINTUS head full-width below 948D, read on plate)
+F312	N	hyphen / line split / band letter A / ae OCR; s262 = ours on the strip (314: LIBER QUINTUS head full-width below 948D, read on plate)
+F313	N	hyphen / line split / band letter A / ae OCR; s262 = ours on the strip (314: LIBER QUINTUS head full-width below 948D, read on plate)
+F314	N	hyphen / line split / band letter A / ae OCR; s262 = ours on the strip (314: LIBER QUINTUS head full-width below 948D, read on plate)
+F315	N	hyphen / line split / band letter A / ae OCR; s262 = ours on the strip (314: LIBER QUINTUS head full-width below 948D, read on plate)
+F316	N	hyphen / line split / band letter / ae OCR; s262 = ours on the strip
+F317	N	hyphen / line split / band letter / ae OCR; s262 = ours on the strip
+F318	N	hyphen / line split / band letter / ae OCR; s262 = ours on the strip
+F319	N	hyphen / line split / band letter / ae OCR; s262 = ours on the strip
+F320	N	hyphen / line split / band letter / ae OCR; s262 = ours on the strip
+F321	N	hyphen / line split / band letter / ae OCR; s262 = ours on the strip
+F322	N	hyphen / line split / band letter / ae OCR; s262 = ours on the strip
+F323	N	OCR noise
+F324	V	949D s262 prints "patet profecto quod personarum" (= TEI); reprints "perfecto": reprint-only, not patched
+F325	N	OCR noise
+F326	N	ae OCR
+F327	N	OCR noise
+F328	V	950C s262 prints "et ejusmodi productionis" (= TEI); reprints "hujusmodi": reprint-only, not patched
+F329	V	950C same site as F328 (second flag)
+F330	N	OCR noise
+F331	N	OCR noise/hyphen
+F332	N	hyphen perso-|narum
+F333	V	951A s262 prints "hoc est si sit solius unius ex semetipsa" (= TEI); reprints omit "si": reprint-only, not patched
+F334	N	ae OCR
+F335	N	OCR noise
+F336	N	OCR noise / band letter D
+F337	N	repeat of F336 site
+F338	N	OCR noise
+F339	V	952B s262 prints "et inter hos medius" (= TEI "hos"); reprints "hoc": reprint-only, not patched
+F340	N	OCR noise
+F341	N	hyphen medita-|tione
+F342	V	952D s262 prints "Ex rebus quas per experientiam" (= TEI); reprints "qua": reprint-only, not patched
+F343	N	hyphen proce-|dit
+F344	N	ae OCR
+F345	V	953B s262 prints "quamvis ista videatur multum peregrina" (= TEI multum); reprints "multa": reprint-only, not patched
+F346	N	OCR noise
+F347	N	OCR noise
+F348	V	953D s262 prints "ut sit tam ipsa" (= TEI sit); reprints "si": reprint-only, not patched
+F349	V	953D s262 prints "in qua mediatio consistit" (= TEI mediatio); reprints "meditatio": reprint-only, not patched; same class as F341
+F350	N	OCR noise
+F351	N	ae OCR
+F352	V	954C s262 prints "qua ratione convinci possit" (= TEI); reprints "convincit"+: reprint-only, not patched
+F353	N	hyphen quan-|tum
+F354	N	hyphen na-|tura
+F355	V	955D s262 prints "utrum ejusmodi existentia" (= TEI); reprints "hujusmodi": reprint-only, not patched
+F356	N	ae OCR
+F357	N	OCR noise
+F358	N	band letter D / ae OCR
+F359	N	OCR noise
+F360	N	ae OCR
+F361	N	line split
+F362	N	OCR noise
+F363	V	956D s262 prints "colligere possumus, quoniam si quarta" (= TEI); reprints "et quarta": reprint-only, not patched
+F364	N	hyphen vide-|retur
+F365	N	OCR noise
+F366	N	ae OCR / line split
+F367	N	OCR noise
+F368	N	OCR noise; s262 = ours
+F369	N	ae OCR
+F370	V	959D s262 prints "Inprimis" (= TEI); reprints "Imprimis": reprint-only orthography, not patched (cf. F235)
+F371	N	OCR noise
+F372	N	hyphen / line split / band letter; s262 = ours on the strip
+F373	N	hyphen / line split / band letter; s262 = ours on the strip
+F374	N	hyphen / line split / band letter; s262 = ours on the strip
+F375	N	hyphen / line split / band letter; s262 = ours on the strip
+F376	N	hyphen / line split / band letter; s262 = ours on the strip
+F377	N	hyphen / line split / band letter; s262 = ours on the strip
+F378	N	hyphen / line split / band letter; s262 = ours on the strip
+F379	N	hyphen assertio-|nem
+F380	N	hyphen
+F381	N	ae OCR
+F382	N	OCR noise
+F383	N	hyphen praevalu-|isset
+F384	V	961D s262 prints "ex superioribus patet, adjuncta expositione" (= TEI patet); reprints "potest": reprint-only, not patched
+F385	N	OCR noise
+F386	N	band letter B
+F387	N	OCR noise
+F388	N	band letter B / hyphen de-|bitus
+F389	V	963C s262 prints "Nunquid eorum alicui aliud est" (= TEI "alicui"); reprints "aliqui": reprint-only, not patched
+F390	N	ae OCR
+F391	V	964A s262 prints "et eapropter inconsulte" fused (= TEI eapropter); reprints "ea propter": reprint-only spacing, not patched
+F392	N	OCR noise
+F393	N	hyphen / ae OCR / band letter; s262 = ours on the strip
+F394	N	hyphen / ae OCR / band letter; s262 = ours on the strip
+F395	N	hyphen / ae OCR / band letter; s262 = ours on the strip
+F396	N	hyphen / ae OCR / band letter; s262 = ours on the strip
+F397	N	hyphen / ae OCR / band letter; s262 = ours on the strip
+F398	N	hyphen / ae OCR / band letter; s262 = ours on the strip
+F399	N	hyphen / ae OCR / band letter; s262 = ours on the strip
+F400	N	OCR noise
+F401	V	966A s262 prints "differentia amoris vel dignitatis" (= TEI); reprints omit "vel": reprint-only, not patched; love-word relevant
+F402	N	ae OCR / hyphen
+F403	N	ae OCR
+F404	N	hyphen di-|vina
+F405	N	hyphen / line split
+F406	N	hyphen excel-|lentiam
+F407	N	hyphen / ae OCR / band letter / reprints repaginate at LIBER SEXTUS (968B); s262 = ours on the strip
+F408	N	hyphen / ae OCR / band letter / reprints repaginate at LIBER SEXTUS (968B); s262 = ours on the strip
+F409	N	hyphen / ae OCR / band letter / reprints repaginate at LIBER SEXTUS (968B); s262 = ours on the strip
+F410	N	hyphen / ae OCR / band letter / reprints repaginate at LIBER SEXTUS (968B); s262 = ours on the strip
+F411	N	hyphen / ae OCR / band letter / reprints repaginate at LIBER SEXTUS (968B); s262 = ours on the strip
+F412	N	hyphen / ae OCR / band letter / reprints repaginate at LIBER SEXTUS (968B); s262 = ours on the strip
+F413	N	hyphen / ae OCR / band letter / reprints repaginate at LIBER SEXTUS (968B); s262 = ours on the strip
+F414	N	OCR noise (reprints repaginate here; s262 = ours)
+F415	N	ae OCR
+F416	N	hyphen ordi-|nem
+F417	V	968D s262 prints "et quid divinum" (= TEI quid); reprints "et qui divinum": reprint-only, not patched
+F418	N	ae OCR
+F419	N	hyphen di-|vina
+F420	N	hyphen mi-|nus / band letter A
+F421	N	OCR noise
+F422	N	hyphen pro-|bare / line split
+F423	N	hyphen utro-|libet; s262 = ours
+F424	N	OCR noise
+F425	M	969C s262 prints "principaliter pro cedentem" with a gap in the word (Migne's own, confirms crux; TEI also pro cedentem); reprints "procedentem": crux, not patched
+F426	N	ae OCR
+F427	V	970A s262 prints "quiquid ibi esse voluerit" (= TEI); reprints "quidquid": reprint-only, not patched
+F428	N	OCR noise
+F429	V	970C s262 prints "admonemur ex his vocabulis" (= TEI); reprints "admonetur": reprint-only, not patched
+F430	N	hyphen ger-|manitas
+F431	N	hyphen per-|plexitatem
+F432	N	hyphen / two-column strip
+F433	N	hyphen condilec-|tum
+F434	N	OCR noise
+F435	N	hyphen condi-|lectum
+F436	N	hyphen se-|cum
+F437	V	972C s262 prints "processio illa cui inest principalior" (= TEI illa); reprints "illi": reprint-only, not patched
+F438	N	hyphen ho-|minis
+F439	N	hyphen / band letter B
+F440	N	band letter B
+F441	V	973A s262 prints "dicitur qui ab innascibili" (= TEI qui); reprints "quid": reprint-only, not patched
+F442	V	973B s262 prints "germanitas illa quam habet" (= TEI illa); reprints "illam": reprint-only, not patched
+F443	N	ae OCR
+F444	N	ae OCR
+F445	N	OCR noise
+F446	N	OCR noise
+F447	V	974A s262 prints "ad oculum ostendere volumus" (= TEI oculum); reprints "oculorum": reprint-only, not patched
+F448	N	hyphen / ae OCR / band letter B
+F449	N	hyphen cujuscun-|que
+F450	V	974D s262 prints "illi quidem dicuntur unum spiritum habere" (= TEI dicuntur); reprints "dicitur habere, uno spiritu": reprint-only, not patched
+F451	N	hyphen ita-|que
+F452	N	band letter / line split
+F453	N	OCR noise
+F454	N	hyphen vocabu-|lis
+F455	N	OCR noise / band letter A
+F456	N	OCR noise
+F457	N	oe ligature OCR
+F458	N	ae OCR
+F459	N	hyphen dixi-|mus
+F460	P	976C s262 prints "pro" at the line end and "similitudinis" opening the next line; our TEI fuses them as "prosimilitudinis": PATCH 10 prosimilitudinis -> pro similitudinis (reprints also print two words)
+F461	V	976D s262 prints "neutrum eorum utramque dictarum" (= TEI eorum); reprints "eorumque": reprint-only, not patched
+F462	N	OCR noise
+F463	N	hyphen / OCR noise / running head in reprint strip / roman numeral case; s262 = ours on the strip
+F464	N	hyphen / OCR noise / running head in reprint strip / roman numeral case; s262 = ours on the strip
+F465	N	hyphen / OCR noise / running head in reprint strip / roman numeral case; s262 = ours on the strip
+F466	N	hyphen / OCR noise / running head in reprint strip / roman numeral case; s262 = ours on the strip
+F467	N	hyphen / OCR noise / running head in reprint strip / roman numeral case; s262 = ours on the strip
+F468	N	hyphen / OCR noise / running head in reprint strip / roman numeral case; s262 = ours on the strip
+F469	N	hyphen / OCR noise / running head in reprint strip / roman numeral case; s262 = ours on the strip
+F470	N	hyphen divi-|tiis
+F471	M	978B s262 prints "qua ra-|rione" (rarione = ratione/ra- repeated at line break; Migne's own sort), reprints repeat the same hyphen; crux, not patched
+F472	N	OCR noise
+F473	N	OCR noise
+F474	V	978B s262 prints "quae relucet in Spiritu sancto" (= TEI); reprints "relucet et in": reprint-only, not patched
+F475	N	hyphen amo-|rem / band letter A
+F476	N	OCR noise
+F477	N	ae OCR
+F478	N	hyphen hujus-|modi
+F479	V	980A s262 prints "ad esse. Contrahit" (two words = TEI); reprints "adesse": reprint-only spacing, not patched
+F480	N	hyphen amo-|rem
+F481	N	OCR noise
+F482	N	Rom. I locator; s262 = ours
+F483	N	hyphen dic-|tum / band letter D
+F484	N	hyphen / band letter / line split; s262 = ours on the strip
+F485	N	hyphen / band letter / line split; s262 = ours on the strip
+F486	N	hyphen / band letter / line split; s262 = ours on the strip
+F487	N	hyphen / band letter / line split; s262 = ours on the strip
+F488	N	hyphen / band letter / line split; s262 = ours on the strip
+F489	N	hyphen / band letter / line split; s262 = ours on the strip
+F490	N	hyphen / band letter / line split; s262 = ours on the strip
+F491	N	hyphen / ae OCR / band letter; Rom. I locator ok; s262 = ours on the strip
+F492	N	hyphen / ae OCR / band letter; Rom. I locator ok; s262 = ours on the strip
+F493	N	hyphen / ae OCR / band letter; Rom. I locator ok; s262 = ours on the strip
+F494	N	hyphen / ae OCR / band letter; Rom. I locator ok; s262 = ours on the strip
+F495	N	hyphen / ae OCR / band letter; Rom. I locator ok; s262 = ours on the strip
+F496	N	hyphen / ae OCR / band letter; Rom. I locator ok; s262 = ours on the strip
+F497	N	hyphen / ae OCR / band letter; Rom. I locator ok; s262 = ours on the strip
+F498	N	ae OCR / hyphen
+F499	V	984A s262 prints "fortassis, sicut, com-" (= TEI sicut); reprints "sic ut": reprint-only spacing, not patched
+F500	N	ae OCR
+F501	N	OCR noise
+F502	N	band letter D
+F503	N	hyphen / band letter A
+F504	V	same site as F499
+F505	N	band letter C / hyphen
+F506	N	band letter B / hyphen
+F507	N	hyphen / ae OCR
+F508	N	ae OCR
+F509	N	hyphen substan-|tia
+F510	P	986D s262 prints "paternae substantiae (Hebr. i), idem valet" with NO full stop before the locator; TEI has "substantiae." before the note: PATCH 11 (remove the stop)
+F511	N	hyphen attestatio-|nes / band letter A
+F512	N	OCR noise
+F513	N	Isa. VII locator; s262 = ours
+F514	V	987D s262 prints "unitas substantiae possit esse in personarum pluralitate" (= TEI possit); reprints "sit esse": reprint-only, not patched
+F515	N	OCR noise
+F516	N	OCR noise
+F517	N	Isa. VII locator; s262 = ours
+F518	N	OCR noise
+F519	M	988D s262 prints "quod sapienti Filii sit accepta" (known crux, Migne's own; reprints repeat it); not patched
+F520	V	989A s262 prints "aliud est ejus sapientia, quam ejus"; reprints omit first "ejus": reprint-only, not patched
+F521	N	ae OCR / hyphen
+F522	N	hyphen / band letter C
+F523	N	OCR noise
+F524	N	band letter A / OCR noise
+F525	N	hyphen in-|accepta
+F526	P	990C TEI "hahet a semetipso" is a non-word; reprints (3 copies) all read "habet"; s262 at 300 dpi x3 does not plainly print an h (ambiguous b/h blob): PATCH hahet -> habet, flagged in SETUP as patched on reprint vote with s262 ambiguous
+F527	N	hyphen ta-|men
+F528	N	running head at 991; s262 = ours
+F529	M	992A s262 prints "quod om-|potentiae" (om- for omni-, Migne's own sort); reprints omnipotentiae; crux, not patched

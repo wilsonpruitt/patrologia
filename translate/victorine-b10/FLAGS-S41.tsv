@@ -1,0 +1,9 @@
+id	chunk	col	type	ours (in chunk)	other reading	status	instruction
+F003	0000	0888C	letters	quo	quod	open - reprints 'quod'; s262 prints 'quo' (Clamet de quo nil boni): reprint-only variant, not patched	translate ours (= s262); the reprint reading is a printing variant, no marker
+F004	0000	0888C	letters	spe	speret	open - s262 prints 'spe et' (speret split, Migne's own gap); reprints print 'speret'; crux	translate ours (= the plate); Pattern 7 crux; no marker without a plate read
+F006	0000	0889A	letters	sicuti	secuti	open - reprints 'secuti'; s262 prints 'sicuti': reprint-only	translate ours (= s262); the reprint reading is a printing variant, no marker
+F025	0001	0891D	letters	possunt.	possent.	open - reprints a,b read "possent"; s262 prints "possunt" (891D, line "nonnisi per te fieri possunt"); reprint-only, not patched	translate ours (= s262); the reprint reading is a printing variant, no marker
+F066	0003	0898C	neg1	non	nou.	open - s262 prints "quoa non sit Deus nisi unus" in italics (898C; worn d); TEI "quod" = the evident type; no patch, noted as worn sort	translate ours (= the plate); Pattern 7 crux; no marker without a plate read
+F067	0003	0898C	neg1	non	nom	open - same line as F066 (898C quoa/quod, worn d)	translate ours (= the plate); Pattern 7 crux; no marker without a plate read
+F074	0004	0901A	letters	consideraratione	consideratione	open - 901A: s262 line-end "considera-" + next line begins "ratione": TEI "consideraratione" is Migne's own dittography (reprints print the sound word); crux, not patched	translate ours (= the plate); Pattern 7 crux; no marker without a plate read
+F075	0004	0901A	letters	considetione,	consideratione,	open - 901A/B: TEI "considetione" = s262 prints "conside-|[..]tione" gap (Migne's own); reprints print consideratione; crux, not patched	translate ours (= the plate); Pattern 7 crux; no marker without a plate read
