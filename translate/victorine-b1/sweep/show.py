@@ -1,5 +1,4 @@
 import sys,json
-sys.path.insert(0,'/private/tmp/claude-501/s/826141793762/scratchpad/vicB-setup')
 from sweep import *
 from PIL import Image,ImageDraw
 def find(idno,phrase):

@@ -1,5 +1,4 @@
 import sys,json,re,difflib,os
-sys.path.insert(0,'/private/tmp/claude-501/s/826141793762/scratchpad/vicB-setup')
 from common import *
 VOC=json.load(open(S+'vocab.json'))
 NEG={'non','nec','ne','neque','nisi','nihil','nil','nullus','nulla','nullum','nunquam','numquam','haud','nemo','nullo','nulli','nullam','nullius','nulle'}

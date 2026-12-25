@@ -1,6 +1,6 @@
 import re,json,glob,html,unicodedata,os
 ROOT='/Users/wilsonpruitt/patrologia/'
-S='/private/tmp/claude-501/s/826141793762/scratchpad/vicB-setup/'
+S='/Users/wilsonpruitt/patrologia/raw/scans/victorine-b1/sweep-data/'
 WORKS={'11533':196,'11074':176,'11071':176,'11077':176,'11060':175,'11538':196,'11540':196,'11541':196,'11090':176}
 COPIES={196:['pl196-s262','pl196-u0196','pl196-g104','pl196-cur'],175:['pl175-g135','pl175-g37'],176:['pl176-u0176','pl176-g05','pl176-u176']}
 def fold(s):

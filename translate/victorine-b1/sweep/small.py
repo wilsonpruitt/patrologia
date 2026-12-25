@@ -1,5 +1,4 @@
 import sys,json,statistics
-sys.path.insert(0,'/private/tmp/claude-501/s/826141793762/scratchpad/vicB-setup')
 from common import *
 import glob
 def analyze(copy,odd):

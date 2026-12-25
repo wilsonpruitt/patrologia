@@ -148,7 +148,7 @@ def main():
     # (d)
     P('## (d) Passages shared between the nine works and the other Hugh/Richard (and Victorine-attributed) TEI on disk\n')
     P("Method: shared runs of 6 or more consecutive words (folded ae/e, j/i, u/v; punctuation and `<note>` text ignored) between each of the nine TEI and (1) each other of the nine, (2) every other TEI on disk whose author is a Victorine (Hugh, Richard, Achard, Adam, Gilduin, Walter, Odo, Gausselmus, Ervisius, Guarinus, plus the *auctor incertus (Hugo de S. Victore?)* items): 70 files. Overlapping 6-grams are merged into one run. The full run list with columns on both sides is in `CENSUS-SHARED.tsv`; here the totals and the longest runs per pair. A shared run can be (i) a Scripture or Fathers quotation both authors use (very common: look at the words), (ii) one work borrowing from or being excerpted in another (the *Miscellanea*, the *Sententiae*, *Allegoriae*), (iii) a real parallel passage that bears on attribution.\n")
-    sel=json.load(open('/private/tmp/claude-501/s/826141793762/scratchpad/vicB-setup/victor_tei.json'))
+    sel=json.load(open('/Users/wilsonpruitt/patrologia/raw/scans/victorine-b1/sweep-data/victor_tei.json'))
     nine=set(i for _,i in W)
     def tei_words(i):
         t=open(R+f'sources/pl/tei/{i}.xml',encoding='utf-8').read(); t=t[t.index('<body'):]

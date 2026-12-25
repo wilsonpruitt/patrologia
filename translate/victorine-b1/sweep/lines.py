@@ -1,5 +1,4 @@
 import sys,json,re,html
-sys.path.insert(0,'/private/tmp/claude-501/s/826141793762/scratchpad/vicB-setup')
 from sweep import *
 def tei_tokens_ln(idno):
     t=open(ROOT+f'sources/pl/tei/{idno}.xml',encoding='utf-8').read(); b=t[t.index('<body'):]
