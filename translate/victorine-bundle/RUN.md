@@ -16,7 +16,7 @@ Rules: at most 3 agents at once. Method per work: `translate/victorine-b4/RUN.md
 ## Log and spending
 | work | setup | stints | harmonise | blind | total |
 |---|---|---|---|---|---|
-| B14 | 0.16 + 0.20 | | | | |
+| B14 | 0.16 + 0.20 | 1.69 | 0.36 | | |
 | B15 | 0.23 | 2.00 | 0.35 | 0.29 | **2.87** |
 | B16 | 0.16 | | | | |
 | B17 | 0.13 | | | | |
@@ -44,3 +44,4 @@ Rules: at most 3 agents at once. Method per work: `translate/victorine-b4/RUN.md
 - **B14 S23 DONE** (0.43M; 0014-0020, to the end; 4 `[sic:]`, 3 `[cj:]`, 4 `[var:]`). **All 21 chunks translated; stints 1.69M.** Coordinator read 0016 (half) and the Hebrew of 78B on the plate (*mem*: S23 right, setup wrong). Markers CONFIRMED (*mundus* 81D, the letter *n* 85D); 75A *si de ovibus* probable. Rulings for the harmoniser: (a) sacrifice words as S23 has them, brought back into 0010-0013. (b) *primitivi* "first produce" against *primitiae* "firstfruits": YES. (c) 0065A, 0037A, 0038A, 0070C as noted above. (d) 81C, 78A, 84A: cruxes with the sums. (e) S20's roman lemmata stay roman. (f) A gloss that an English reader cannot attach to its lemma gets the Latin word shown or two supplied words, no more. (g) The Jewish matter ("in the Hebrew", the opinions of the Hebrews): exact, no comment in the text; a list with columns for the About.
 - **B14 harmonise (Opus): RUNNING.**
 - **B16 S25 DONE** (0.44M; 0005-0009; 1 `[sic:]`, 8 `[cj:]`, 1 `[var:]`; 6 patches, accepted, at integration; 0646B needs `[sic: *dediceritis*]` then). Coordinator read the first half of 0005 and part of 0008: right. 0633C-0634C is Cassian, *Conl.* IV 12, nearly word for word: for the About. **S26 (tree of wisdom) RUNNING.**
+- **B14 HARMONISED** (0.36M; `translate/victorine-b5/HARMONISE.md`, GLOSSARY § R7; 134 edits). New `[cj:]` 77D *tabernaculi* CONFIRMED; question marks on plain statements dropped: YES (as B13); the edition's brackets Englished: YES. Table of the Jewish matter there, § 5. **INTEGRATED**: 154 paragraphs, 1,491 sentences; verify and plate-gate OK. ⛔ do not re-chunk 11054. **Blind read (Opus): RUNNING.**

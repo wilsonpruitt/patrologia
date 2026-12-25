@@ -123,3 +123,24 @@ Roman lemmata (roman in English too): 64B Exod. 12:4 *Assumet vicinum* · 67A Ex
 | *merito, meritum* | by the desert; merit (the midwives, the Sabbath) | S21 |
 
 **Names:** Shiphrah, Puah, Pithom, Raamses, Goshen, Midian, Baal-zephon, Joshua, Abihu, Sinai, Zebulun, Naphtali, Asher, Manasseh, Shiloh, Deborah, Ishmael. As printed: Luza, Setim, nuchhar, miscenoth, el, eloym, anoth adonay, gomor.
+
+## HARMONISE R7 (2026-12-25). Where this section and the lines above differ, this section holds
+**Rulings.** Sacrifice words: S22's agree with S23's table already; nothing to bring back (checked by script, column by column). **70C** the marker *operatur / operitur* STAYS: Exod. 26:12 has *operies posteriora tabernaculi* of this very half cloth, and *protegentes* follows. It is still the weakest of the work.
+- **65A-B** *ut interponatur relativum ejus ad quod refertur, praeter consuetudinem*: "so that the relative is put in before that to which it is referred, beyond custom". In Exod. 14:2 *ejus* would point to Pharaoh, who is named only in the next verse; in Ps. 86:1 too *ejus* comes with nothing named before it. "before" is ours; the Latin has "is put in".
+
+**Construed again**
+- **62A-B** *quod futurum remotum erat*: "being itself to come and far off"; it belongs to the sign, not to the deed.
+- **63A** *Alterum vero Moyses, qui circumcisus erat*: "But Moses ... had circumcised the other"; "the other Moses" was misread.
+- **64C** *quod ibi notatur. In eadem enim die educam*: *ibi* points forward, as elsewhere in Hugh; the future *educam* is his proof that the thing was said beforehand. "as is marked there: *For on the same day I will lead out ...*"
+- **64D** *cum tali determinatione in qua scilicet esset primogenitus, non erat domus*: "there was not a house, in which namely there was a firstborn".
+- **65A** *ut se eis redimerent, qui*: "by those who served".
+- **66C** *ex quadam diffidentia*: moved to the asking, so that it cannot be God's distrust.
+- **66D** *et tunc tota illa interpositio sequi*: "ought then to follow" (*debet*).
+- **68A** *constat hoc ecce dictum*: "that this was said"; *ecce* is taken as the misprint for *esse* that the reprint has at 67A, and "see" is dropped.
+- **68C** *faciet istud unum*: "make this a single one".
+- **69B** *qui ... cum eo est in monte*: "when he is"; "the mountain, who" was misread.
+- **72A** *sonat*: "means". **63B, 69A** *potentia*: "power" (S20).
+
+**A gloss made to fit its lemma:** 59D "because he was the son of a handmaid" set beside "this man" · 63D "serving the magicians" (*illis*) · 65B "the same cloud" (*per eadem*).
+**Brackets of the edition:** 70C [auriphrygium] is now "[orphrey]".
+**Punctuation mended against the print:** 58C *scientia:* question mark · 59B *praelatio, Donec* stop · 61B *egressus est lapis* comma, twice · 62A *Crepidinem* comma · 63B *quod jurat, ita* semicolon · 64A *etc., quod dicit, Dominum* colon, no comma · 64B *Tolletis, et haedum* no comma · 64C above · 65D *ibi. Formatis* colon · 66A *dimiserunt, quaedam* no comma · 66D *hoc modo. Respondit* colon · 70B *circuli modo* colon · 70D, 71A *habetur. Facies* colon · 70D *Lebetas* small letter · 72B *tempore, Tunicam* stop.

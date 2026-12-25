@@ -102,3 +102,20 @@ Roman lemmata (roman in English too): 45B Gen. 4:26 *Iste coepit invocare* · 46
 | *causa itineris · negotium* | cause of the journey · affair | |
 
 **Names (for S22, S23).** The familiar English form where the print is only a spelling of it: Noah, Shem, Ham, Japheth, Seth, Lamech, Nimrod (*Nemroth*), Salah (*Sale*), Cainan (*Chaynam*), Arphaxad, Terah, Haran (*Aram* 50B, 52C), Lot, Sarah, Chedorlaomer, Melchizedek, Rebecca, Bethuel, Reuben, Judah (*Judas*), Tamar, Elisha, Ezra, Hezekiah, Adullamite, Midianites, Ishmaelites. As printed: Heber (11084), Assur, Capturim, Bale, Luxa.
+
+## HARMONISE R7 (2026-12-25). Where this section and the lines above differ, this section holds
+**Construed again**
+- **44B** *non potest celari, quin aliquando exeat*: "cannot be so hidden that it does not at some time go out". One negative more in the English.
+- **45A** *conqueritur cum uxoribus suis*: "complains to his wives"; "the killing of both with his wives" made them victims.
+- **45D** *redigit spiritum in animalitatem, qui*: the relative set beside "the spirit".
+- **50B** *Repetit communiter*: "speaks again in general".
+- **51C** *communiter excludit*: "shuts out all things alike".
+- **55A** *ideo firmum haberi non debet, quia*: "ought not to be held firm, for the reason that"; as it stood the "not" fell on the reason.
+- **56A** *tunc tantum*: "only then". *pervenit illuc*: "arrive there".
+- **57A** *adoraret, sicut pater et fratres*: "like his father and brothers"; the past tense "as did" was ours.
+- **58A** *Si etiam mentitus est*: "Even if he lied".
+
+**A gloss made to fit its lemma (ruling f):** 44A "Adam himself taught" (*et ipse docuit*; the pronoun fell to God) · 45D "the flesh presses down" (*scilicet deprimit*) · 51C "to receive circumcision" (*accipere*; Gen. 17:14) · 51D "with life accompanying you" (*comitante vos*) · 55B "Rebecca does not wish" · 57B "Judah sends". Each stands for a pronoun or an understood word.
+**Brackets of the edition:** 46B [amato] is now "[for a thing loved]". No Latin is left standing in an English sentence.
+**Punctuation mended against the print:** 45C *restaurabitur, quod* colon · 45C commas round "when he was five hundred years old" · 52A *praesens: a Domino* no colon · 56B *antiquos, licet* colon · 56C *quod modo dicit: Reges* full stop: *Reges* is the next lemma, and its gloss is the burning of the law.
+**Kept:** 47C and 57C, markers, confirmed. 47C counted again: the flooding begins on 17 or 18 of the second month, so its tenth month begins on 17 or 18 of the ELEVENTH. By the same count *vicesimus dies noni mensis* should be about the fourteenth. 55B, 53D, 50C, 55D cruxes only. *Luxa* 55B and *Luza* 58D are one city, as printed.

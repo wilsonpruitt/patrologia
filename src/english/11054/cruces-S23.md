@@ -120,3 +120,23 @@ Roman lemmata (roman in English too): 78B Lev. 2:5 *oblatio de sartagine* · 82D
 | *sceptrum · cognatio · familia* | scepter · kindred · household | |
 
 **Names:** Bezalel, Caleb, Hur, Horeb, Abihu, Moloch, Sihon (*Seon*), Heshbon (*Hesebon, Esebon*), Mattanah, Pisgah (*Phasga*), Chemosh (*Chamos*), Dibon, Ammon, Amorite, Amalekite, Canaanite, the Kenite, Ham, Gilead, Machir, Joshua, Paralipomenon. As printed: Vagethra, Jesboth, Jophe, Madaba, Caeni, Caeneus, Assur, marhesit, mahhebat, michar, hatrat.
+
+## HARMONISE R7 (2026-12-25). Where this section and the lines above differ, this section holds
+**New marker, for the coordinator to confirm. 77D `[cj:]`** *usque ad introitum atrii scilicet, et testimonii*: read *introitum tabernaculi*. As printed the fifty cubits run from the entrance of the court to the entrance of the court; the next sentence has *introitum tabernaculi*, and the lemma is *Ad ostium tabernaculi testimonii*. Read by eye in g135 and u175.
+**The sums (ruling d), all as printed**
+- **78A** one priest, then eight, then two: eleven, and he says twelve. He says himself that nine offered the members. No number in the sentence can be shown to be the false one.
+- **81C** Lev. 6:9, "all night until morning", is the evening offering. One expects him to say why the MORNING one is passed over; but Exod. 29:38-39 has both, so the Latin cannot be mended by exchanging two words with certainty.
+- **84A** Lev. 23:24 is the first day of the seventh month, and the gloss brings Moses down on that day. By 76D-77A (the sixth of the third month, three times forty days, two days between) he comes down on the tenth, and here too the Lord proclaims the feast of expiation on the last of the forty days. The gloss belongs in sense to Lev. 23:27, *Decimo die mensis hujus septimi dies expiationum*; the lemma has probably slipped.
+
+**Construed again**
+- **73C** *cum malo eorum*: "to their own harm", as 44C *Malo suo*. **73D** *significare habet*: "serves to signify".
+- **76C** *in segetem*: "into the standing grain" (*fruges* is "crops").
+- **77B** *quod duo ..., quod etiam*: two reasons, "because ..., and because".
+- **78A** *sed cum eo adhaerentia jecori, et pede, et intestina*: *cum* governs *eo* and *pede*: "but with it, and with the foot, the things adhering to the liver, and the intestines ... were joined". So the print construes and gives his four; *pedes* is not needed.
+- **82A** *instructus in sacerdotium*: "instructed" (R3), not "furnished". **80D, 86A** *sonat*: "means".
+- **86A** *Reliqua enim desideramus*: "For the rest we lack".
+
+**A gloss made to fit its lemma:** 80C "the soul is not properly said to have forgotten" (*oblita*).
+**Brackets of the edition,** now English: 80C "[ill]" · 84D "[father]" · 85D "[fallen]". The brackets that give another form of a name stay.
+**Punctuation mended against the print:** 72D *etc. et in ascensu* capital · 73A *permansisse? unde* colon · 84B *mensis fit? quia* comma: this replaces "the mark is kept" above · 84C *ad hominem, etiam si* and *redimi, etsi* semicolons · 84D *intelligenda est. In qua* comma.
+**78B** Latin chunk and English both have מימר now: closed.

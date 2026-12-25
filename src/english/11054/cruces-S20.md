@@ -96,3 +96,22 @@
 | *vates · propheta · interpres · syntagma, compositio* | seer · prophet · interpreter · *syntagma*, composition | |
 | *exemplaria · codices · inconveniens* | copies · books · unfitting | |
 | *sacramentum* (the trees) · *conditio* | sacrament · creation | |
+
+## HARMONISE R7 (2026-12-25). Where this section and the lines above differ, this section holds
+**Rulings.** 37A: the two tenses are shown, *produxerant*, *produxerunt*. 38A *in hoc quod Deus notet*: "in what God is marking". Still obscure; if *notetur* was meant, "in this, that God is named". The two roman lemmata of 37A and 38B stay roman.
+**Construed again**
+- **29A** the list: *Cap. II et totius libri X* is "Chap. II, and X of the whole book" (the chapter is numbered twice), not "the whole book X"; so *totius XI*. *De temporibus et causis in eis offerendi*: "On the times and the causes of offering in them", here and in the head at 76A.
+- **29A** *sortitus est nomen*: "was allotted a name with Daniel"; "drew by lot" told of a drawing.
+- **29B** *probantes*: "So they test talent": a finite verb, or the clause hangs.
+- **33C** *quae nulla est*: "of which there is none". *dedit esse, et postea pulchrum esse*: "gave things to be, and afterwards to be beautiful", as "to be rational", "to be blessed" follow.
+- **36B** *Tempus distinguitur per solem, quod modo necessarium est*: it is time that is necessary; the clause is moved to it.
+- **38C** *fons ascendit*, *Ascendit*: perfect, "went up", as the verse has a past.
+- **38D** *sicut historiographus de visibilibus intendit*: one clause, "as a historiographer attends to visible things".
+- **39D** *exsilium*: "a place of exile".
+- **41A** *et ideo retentum est signum, et sicut cicatrices Christi*: "like the scars of Christ too".
+- **43D** *ut in vita sancti Nicolai legitur, cujus natura*: the nature is the fire's; order changed.
+- **37C** Father and Son with capitals: the persons of the Trinity.
+- **43A** `[l. sunt]`, the editor's bracket, is Englished: "[read are]".
+
+**Punctuation mended against the print:** 38D *terram coleret? igitur* comma · 42B *boni et mali. Et quia Dominus* comma, one sentence · 42B *Ecce quanta est misericordia Dei?* "See: how great is the mercy of God?" (Pattern 8b) · 43D *legitur, cujus* no comma.
+**Supplied:** 41D "her" · 43A "as she conceives".

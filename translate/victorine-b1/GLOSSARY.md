@@ -308,3 +308,46 @@ Shared Scripture: John 15:5 "Without me you can do nothing"; Eccl 1:18 "he who a
 | *quandoque* | at times; "at length" where a course is run | |
 
 Shared Scripture: Ps 67:28 "Benjamin, a stripling, in excess of mind"; Wis 8:1 "reaches from end to end strongly, and arranges all things pleasantly"; Rom 1:20 "the invisible things of God, from the creature of the world, are seen, being understood through the things that have been made"; Matt 17:5 "in whom I have well pleased myself" (only here, where he argues from *complacui*). Gen 49 as in `src/english/11528/cruces-S17.md` and `-S18.md`.
+
+## R7. Settled by harmonise of the bundle, 2026-12-25 (B14 = 11054 Hugh, *Adnotationes elucidatoriae in Pentateuchon*). New or changed rows only; § R7 over § R6
+**The words of offering.** Checked by script: one English each through the 21 chunks.
+
+| Latin | English | limits |
+|---|---|---|
+| *sacrificium · oblatio · libatio* | sacrifice · oblation · libation | he defines the three at 74C-D |
+| *hostia · victima* | victim · sacrificial beast | *hostia pacifica* "peace victim" |
+| *holocaustum · pacifica* | burnt offering · peace offerings | ⚠ 11084, 11536 "holocaust" |
+| *immolare · mactare · laniare · occidere, interficere* | immolate · slaughter · cut up · kill | |
+| *cremare · comburere · adolere · consumere* | burn · burn up · offer by fire · consume | |
+| *primitiae · primitiva · nova* | firstfruits · first produce · new crops | *primitivi patres* "first fathers" |
+| *simila · farina · far · craticula · sartago · patella · clibanus · rete* | fine flour · flour · grain · gridiron · frying-pan · pan · oven · net | |
+
+**The words of the commentator**
+
+| Latin | English | limits |
+|---|---|---|
+| *id est · scilicet, videlicet · quasi dicat* | that is · namely · As if he said: | |
+| *recapitulatio · anticipatio · replicatio · repetitio · interpositio* | recapitulation · anticipation · doubling · repetition · insertion | |
+| *littera · sensus · sententia · historia, historiographus* | letter · sense · meaning, opinion, sentence · history, historiographer | |
+| *in Hebraeo est · habetur* | in the Hebrew it is · there stands, it stands | |
+| *sonat* | means, of a word translated | "sounds" where he speaks of the sound |
+| *innuitur · notat · inculcat · alludit* | it is hinted · marks · presses home · alludes | |
+| *distinguere, distinctio* | distinguish, distinction | R3 "mark off" is for the ark |
+| *relativum* | relative, the grammarian's word for a pronoun like *ejus* | |
+
+**Other rows**
+
+| Latin | English | limits |
+|---|---|---|
+| *solere · consuevisse, solitus* | be wont · be accustomed, accustomed | ⚠ 11540 "accustomed" for both |
+| *potentia · potestas · fortitudo · virtus* | power · power · strength · power, strength; "virtue" of herbs | |
+| *utilitas* | R6: "profit" of persons; "advantage" where it is gain or convenience | |
+| *mathematica · genethliaci* | astrology · casters of nativities | |
+| *status* | state | as R6 |
+| *seges · fruges · messis* | standing grain · crops · harvest | not "corn" |
+| *pudenda · femoralia, feminalia* | parts of shame · breeches | R6 "shameful parts" |
+| *poenitere*, of God | repent | R4 |
+| *inventor* | inventor | |
+| *Sabbatum · sabbatismus* | Sabbath · sabbath rest | |
+
+Shared matter: 35A, 37C-D, 40D are repeated in 11091 *Summa sententiarum*, to which this wording is offered; 68B, the four Sabbaths, stands also in 11089 and 11082. Names: the tables at the ends of `src/english/11054/cruces-S21.md`, `-S22.md`, `-S23.md`. An editor's bracket inside the text is Englished, unless it only gives another form of a name.
