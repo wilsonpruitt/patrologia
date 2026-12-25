@@ -102,3 +102,27 @@ From SETUP2: 0186C *superbis* right (a worn *s*, seen enlarged).
 
 ## NEGATIVES
 Read one by one against the Latin alone. Latin / English by script, on unlike word lists, "but" not counted, markers left out: 0044 25/27 · 0045 12/11 · 0046 24/22 · 0047 19/20 · 0048 24/25 · 0049 24/24. None lost, none added in sense. *supra, infra, sub, extra, intra, contra* at 0173A-D, 0176D, 0182B, 0184D, 0186B read again: they stand. *praeter* only in *praeter spem* (0178A, "beyond hope").
+
+## HARMONISE R12 (2026-12-25, Opus)
+Terms: `translate/victorine-b1/GLOSSARY.md` § R12. Report: `translate/victorine-c1/HARMONISE.md`. This section is over what stands above it.
+
+*nimietas* "overmuch" confirmed; *anagogicus* "anagogical" everywhere.
+
+| col | was | is | why |
+|---|---|---|---|
+| 0173C | give me pinions as of a dove, and I | give me pinions like a dove's, and I | Ps 54:7, one wording |
+| 0174C | what else ought we to feel about ourselves than what we have already said above, except that we are cherished less, except that we | what else than what we have already said above ought we to think of ourselves, if not that we are cherished less, if not that we | *sentire de nobis*; did not construe |
+| 0175B | the virtues: attend how all | the virtues: attend to how all | link |
+| 0180A | How it raises the human understanding above itself by the enlightening of its inpouring, attend; how this | To see how it raises the human understanding above itself by the enlightening of its inpouring, attend to how this | did not construe |
+| 0181C | how great, attend how wonderful | how great, attend to how wonderful | link |
+| 0184B-C | thou oughtest to feel, [0184C] or | thou oughtest to think, [0184C] or | *sentire de* |
+| 0178A | hope, and above our reckoning? | hope, and above reckoning? | *supra aestimationem*, one wording |
+| 0180C | inmost peace and tranquillity, | inmost peace and tranquility, | spelling |
+| 0182D | its security and tranquillity, | its security and tranquility, | spelling |
+
+**Markers taken out of the text and kept here only.** Each is a bare wrong ending (once a stray word) of a real Latin word; the English already gave the sense, and no reader could go wrong. The print is as recorded above.
+
+| col | printed | read |
+|---|---|---|
+| 0174D | *Hoc* | *Hos* |
+| 0176B | *per supernorum desideriorum* | *per supernorum desiderium* |

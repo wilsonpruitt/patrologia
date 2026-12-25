@@ -113,3 +113,34 @@ Wording fixed: Ps 54:14-15 "But thou, a man of one mind, my guide, and my acquai
 
 ## NEGATIVES
 Read one by one against the Latin alone. Latin / English by script, on word lists that do not match: 0012 16/20 · 0013 47/51 · 0014 24/27 · 0015 29/29 · 0016 30/30 · 0017 30/31. None lost, none added in sense. English has two where Latin has one compound (*nonnisi*, *nisi quod*); 0107A *neuter a neutro* has one for two; 0100C *non autem corriguntur*, 0103C *non autem correctionem*, 0103D *minime*, 0105B *nec purgantur* looked at once more, because the scheme of the corners hangs on them. *supra, sub* at 0095A, 0099B, 0110B stand.
+
+## HARMONISE R12 (2026-12-25, Opus)
+Terms: `translate/victorine-b1/GLOSSARY.md` § R12. Report: `translate/victorine-c1/HARMONISE.md`. This section is over what stands above it.
+
+*reparare, reparatrix* (0109B) "restore, restorer"; *artis industria* (0110A) "industry of art"; *providentia* (0102D) "foresight", as 0101C.
+
+| col | was | is | why |
+|---|---|---|---|
+| 0098C | For what is it that he | For what does it mean that he | *Quid est quod ... nisi quod* |
+| 0099A | while these hasten in [0099B] as far as the inner parts of the palace, those stop outside. | while the lords hasten in [0099B] as far as the inner parts of the palace, the servants stop outside. | *istis ... illi* named |
+| 0101D-0102A | each to a sure place, although for the carrying of the whole ark all work together alike. For any ring of this kind ought to have its seat there [0102A] where each, beyond the rest, appears to | each to a certain place, although for the carrying of the whole ark all work together alike. For any ring of this kind ought to have its seat there [0102A] where, beyond the rest, it appears to | plain; relative |
+| 0102D | the rings of providence and of | the rings of foresight and of | *providentia*, one word with 0101C |
+| 0104D-0105A | There, [0105A] on | In the other, [0105A] on | *Illic econtra*: "there" pointed the reader to the wrong corner |
+| 0108A | human things, or wholly despairs of it. | human things, or has no trust at all that he does. | *diffidat* |
+| 0109B | creator, moderator and repairer of bodily | creator, moderator and restorer of bodily | *reparatrix*, restore |
+| 0109B | repairs the old, | restores the old, | *reparat*, restore |
+| 0110A | of gold, nor effort of art, | of gold, nor industry of art, | *artis industria*, industry in works |
+| 0100C | or even advanced to better | or even moved forward to better | *promovere*, one word |
+| 0103A | the reparation, the advancement, the glorification | the reparation, the advance, the glorification | *promotio*, one word with 0121C |
+
+**Markers taken out of the text and kept here only.** Each is a bare wrong ending (once a stray word) of a real Latin word; the English already gave the sense, and no reader could go wrong. The print is as recorded above.
+
+| col | printed | read |
+|---|---|---|
+| 0095D | *ei* | a stray word (*enim*?) |
+| 0096A | *investigandi* | *investigandis* |
+| 0096C | *ipso* | *ipse* |
+| 0097B | *illam* | *illa* |
+| 0097C | *notitiam* | *notitia* |
+| 0099B | *expressae* | *expressa* |
+| 0110B | *intelligentia* | *intelligentiae* |

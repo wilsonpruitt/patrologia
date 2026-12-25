@@ -114,3 +114,22 @@ Wording fixed: Ps 118:18 "Unveil my eyes" · Ps 76:7 "I meditated in the night w
 
 ## NEGATIVES
 Read one by one against the Latin alone. Latin / English by script, on unlike word lists, markers left out: 0018 7/6 (*ne ... jungatur* "lest"; *absque ulla* one) · 0019 28/29 · 0020 19/20 · 0021 32/33 · 0022 16/16 · 0023 19/19 · 0024 34/34. None lost or added in sense. The print denies his own argument at 0118C and 0119A, and in effect at 0114C and 0119B: marked. *supra* (0114C, 0117A, 0124A) "above" each time; *praeter* does not occur.
+
+## HARMONISE R12 (2026-12-25, Opus)
+Terms: `translate/victorine-b1/GLOSSARY.md` § R12. Report: `translate/victorine-c1/HARMONISE.md`. This section is over what stands above it.
+
+*reparare* (III.VI) "restore"; *nimietas lucis* (0117D) "abundance" stands, see § R12; "outside the body" is now "out of the body" at 0144A, as 0192B.
+
+| col | was | is | why |
+|---|---|---|---|
+| 0112D | thou not attend that it | thou not attend to this, that it | link |
+| 0116D | when lost, is repaired. | when lost, is restored. | head: *reparare*, restore |
+| 0117C | lost understanding is repaired. | lost understanding is restored. | *reparare*, restore |
+| 0123D | Art thou ignorant how infinite | Art thou ignorant of how infinite | link |
+| 0124B | silent about the others which seem | silent about the other things which seem | plain |
+
+**Markers taken out of the text and kept here only.** Each is a bare wrong ending (once a stray word) of a real Latin word; the English already gave the sense, and no reader could go wrong. The print is as recorded above.
+
+| col | printed | read |
+|---|---|---|
+| 0124B | *experientia* | *experientiae* |

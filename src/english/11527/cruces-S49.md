@@ -113,3 +113,31 @@ Wording fixed: Ps 103:24 "How magnified are thy works, Lord! thou hast made all 
 
 ## NEGATIVES
 Latin / English by script, on word lists that do not match: 0006 17/16 · 0007 34/33 · 0008 15/16 · 0009 37/40 · 0010 16/16 · 0011 15/14. Each negative sentence read once more against the Latin alone: none lost, none added in sense (0009: *possibilitas nulla*, *deesse non poterit*, *nec ... nec* account for the difference). *supra, praeter, infra* in 0078C, 0089A, 0090A read again: they stand.
+
+## HARMONISE R12 (2026-12-25, Opus)
+Terms: `translate/victorine-b1/GLOSSARY.md` § R12. Report: `translate/victorine-c1/HARMONISE.md`. This section is over what stands above it.
+
+*quaeso* "I pray thee" at 0081B too. *reparare* "restore".
+
+| col | was | is | why |
+|---|---|---|---|
+| 0080A | return to the single kinds of contemplations, and speak | return to the kinds of contemplations one by one, and speak | plain |
+| 0079B | Any considerations of things, any reconsiderings of works, are unrotting wood, which [0079C] | Unrotting wood are any considerations of things, any reconsiderings of works, which [0079C] | relative on its noun |
+| 0079D-0080A | Any considerations, then, are rigid wood, robust wood, durable wood, which repair [0080A] the | Rigid wood, then, robust wood, durable wood, are any considerations which restore [0080A] the | relative on its noun; *reparare* restore |
+| 0081B | now, [0081B] I ask, the sects | now, [0081B] I pray thee, the sects | *quaeso*, ruled |
+| 0083B | as we attend how all things that have risen fall, and that have | as we attend to how all things that have risen fall, and all that have | link to the indirect question |
+| 0083C | and natural working advances from industry, that it may be better. | and natural working is advanced by industry, so as to be better. | *ex industria proficit* |
+| 0085B | and, understanding, we attend, how wonderfully | and, understanding, we attend to, how wonderfully | link to the indirect question |
+| 0087D | Let us attend how in | Let us attend to how in | link to the indirect question |
+| 0089C | through intentness or investigation: things which, as | through intentness or investigation, about things, that is, which, as | plain |
+| 0089D | this kind, then, it pertains as often as through the likeness of visible things we discover the quality of invisible things, as often as through the | this kind, then, pertains every time that through the likeness of visible things we discover the quality of invisible things, every time that through the | did not construe |
+| 0090A | so does this speculation, as far as to the tracking out of the properties of bodily things, bend itself of its own accord, that it | so does this speculation of its own accord bend itself down as far as the tracking out of the properties of bodily things, that it | order |
+| 0092C | the more their inventors thought of nothing of the | the less their inventors thought of anything of the | plain |
+| 0094A | This place needs a greater and more diligent inquiry, the more | So much the greater and more diligent an inquiry does this place need, the more | *tanto ... quanto* |
+| 0090D | that light which enlightens every man | that light which illuminates every man | John 1:9, one wording with 0122D |
+
+**Markers taken out of the text and kept here only.** Each is a bare wrong ending (once a stray word) of a real Latin word; the English already gave the sense, and no reader could go wrong. The print is as recorded above.
+
+| col | printed | read |
+|---|---|---|
+| 0091B | *contemplationum* | *contemplationem* |

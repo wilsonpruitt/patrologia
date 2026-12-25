@@ -120,3 +120,25 @@ Wording fixed: Cant 5:2 "Open to me, my sister, my friend, my dove, my undefiled
 
 ## NEGATIVES
 Read one by one against the Latin alone. Latin / English by script, on word lists that do not match (the English list counts every "but"), markers left out: 0031 29/42 · 0032 17/32 · 0033 24/29 · 0034 13/25 · 0035 13/17 · 0036 23/31 · 0037 38/45. None lost or added in sense. The print says the reverse of his argument at 0146B, 0150B and, in effect, 0147D: marked. *supra, infra, praeter, contra* at 0142D-0143C, 0148B-C, 0156A-B, 0157C, 0158A read again: they stand.
+
+## HARMONISE R12 (2026-12-25, Opus)
+Terms: `translate/victorine-b1/GLOSSARY.md` § R12. Report: `translate/victorine-c1/HARMONISE.md`. This section is over what stands above it.
+
+The line "Jas 1:17 ... nor shadow of alteration" (Wording fixed) is superseded: "no change, nor overshadowing of vicissitude". *aestimatio* "reckoning" is now the word of the whole work.
+
+| col | was | is | why |
+|---|---|---|---|
+| 0144C | in us that the excess or superfluity of both in us is repressed. | in us that what is overmuch, or superfluous, in both is repressed. | *nimietas*: "excess" is kept for *excessus* |
+| 0155B | into those anagogic strivings? | into those anagogical strivings? | *anagogicus*, one word |
+| 0157A | no change, nor shadow of alteration [n: | no change, nor overshadowing of vicissitude [n: | Jas 1:17, ruled |
+| 0157D | anyone be wretched, for whom the highest happiness can nowhere be absent, never be | anyone be wretched, from whom the highest happiness can nowhere be absent, to whom it can never be | *cui ... abesse, deesse* |
+| 0144A | or outside the body, | or out of the body, | 2 Cor 12:2, one wording with 0192B and the live works |
+| 0145A | how great an eagerness of spirit | how great an avidity of spirit | *aviditas*, one word |
+| 0147A | to a great tranquillity of spirit | to a great tranquility of spirit | spelling |
+| 0153D | highest peace and tranquillity, | highest peace and tranquility, | spelling |
+
+**Markers taken out of the text and kept here only.** Each is a bare wrong ending (once a stray word) of a real Latin word; the English already gave the sense, and no reader could go wrong. The print is as recorded above.
+
+| col | printed | read |
+|---|---|---|
+| 0155D | *hoc* | *hos* |

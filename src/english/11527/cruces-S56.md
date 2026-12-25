@@ -105,3 +105,20 @@ Wording fixed: Cant 8:5 as S55 · Isa 28:10 as S53 · Ps 76:3 "My soul refused t
 
 ## NEGATIVES
 Read one by one against the Latin alone. Latin / English by script, on word lists that do not match (the English counts every "but"), markers left out: 0050 44/60 · 0051 7/15 · 0052 19/33 · 0053 36/51 · 0054 19/27. None lost, none added in sense. No printed negative denies his argument in this range. *supra, praeter, contra, secundum, sub* at 0191B, 0192A-B, 0198A, 0200B, 0202B read once more: they stand.
+
+## HARMONISE R12 (2026-12-25, Opus)
+Terms: `translate/victorine-b1/GLOSSARY.md` § R12. Report: `translate/victorine-c1/HARMONISE.md`. This section is over what stands above it.
+
+*reparare, reparatio* confirmed for the whole work, *nimietas* (0192A) "overmuch".
+
+| col | was | is | why |
+|---|---|---|---|
+| 0189B | ## CHAPTER XVII. He who has advanced to this third degree of a grace of this kind, whence he can be | ## CHAPTER XVII. Whence he who has advanced to this third degree of a grace of this kind can be | head: order |
+| 0192A | and from the excess of its | and from the overmuch of its | *nimietas*: "excess" is kept for *excessus* |
+| 0192A | to hold itself aloft from the | to hold itself suspended away from the | *suspendere*, one word |
+| 0193C | have received pinions like an eagle's. | have received pinions as eagles. | Isa 40:31, one wording |
+| 0193C | Attend how rightly | Attend to how rightly | link |
+| 0193D | Attend how much | Attend to how much | link |
+| 0195D | there where they appear more wonderful, | there where it appears more wonderful, | number |
+| 0196A | every divine arrangement fights for the | every divine arrangement does battle for the | *militare*, as 0103A |
+| 0192A | By what degrees the excess of | By what degrees excess of | head: article, as in the other heads |

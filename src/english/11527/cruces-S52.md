@@ -114,3 +114,37 @@ Wording fixed: Exodus 25:18-20 as S48 · Jas 1:17 "no transmutation nor overshad
 
 ## NEGATIVES
 Read one by one against the Latin alone. Latin / English by script, on unlike word lists, markers left out: 0025 34/36 (*quam per se nihil boni*) · 0026 34/43 (*nonnihil* "somewhat" twice; "without delay", "wonder ... if not in his image", *necdum*, *imo* "nay") · 0027 13/13 · 0028 22/24 · 0029 37/39 · 0030 27/28. None lost or added in sense. No printed negative denies his argument in this range; what denies it are the small words marked at 0125B, 0138D, 0140A. *supra, infra, secundum, praeter, contra rationem* in 0136A-0138A read once more, each against the Latin: all stand.
+
+## HARMONISE R12 (2026-12-25, Opus)
+Terms: `translate/victorine-b1/GLOSSARY.md` § R12. Report: `translate/victorine-c1/HARMONISE.md`. This section is over what stands above it.
+
+The line "Jas 1:17 no transmutation" and "2 Cor 3:18 from brightness into brightness" (Wording fixed) are superseded: "no change, nor overshadowing of vicissitude"; "from brightness to brightness".
+
+| col | was | is | why |
+|---|---|---|---|
+| 0130C | Attend how many | Attend to how many | link |
+| 0134B | but the same Spirit [sic: Spirius]. To one indeed | but the same Spirit [sic: Spirius]. To one indeed | marker out of the italics |
+| 0135C | established, then, that they are above man, and exceed the manner, or the capacity, of human reason, [0135D] those things which seem | established, then, that those things are above man, and exceed the manner, or the capacity, of human reason, [0135D] which seem | relative on its noun |
+| 0137B | weighed by human appraising, seem to | weighed by human reckoning, seem to | *aestimatio*, one word |
+| 0138B | for far does it exceed every property of bodily likeness, whatever spectacle this twin watchtower of the last work sets before thee. | for whatever spectacle this twin watchtower of the last work sets before thee far exceeds every property of bodily likeness. | order |
+| 0138B-C | there is no transmutation nor overshadowing | there is no change, nor overshadowing | Jas 1:17, ruled |
+| 0138C | part is not lessened from the whole, | part is not made less than the whole, | *pars toto non minuitur* |
+| 0139B | there is nothing, but neither can there be, or be | there is nothing, nor can anything be there, or be | *sed nec* |
+| 0139D | and nothing so repairs the cleanness | and nothing so restores the cleanness | *reparare*, restore |
+| 0140C | could worthily describe with what art, or with what solicitude, there is need, until it transforms in itself the figure of the heavenly and winged living creatures, and the human spirit transfigures itself | could worthily describe what art, or what solicitude, is needed, until the human spirit transforms in itself the figure of the heavenly and winged living creatures, and transfigures itself | did not construe |
+| 0141C | image from brightness into brightness, | image from brightness to brightness, | 2 Cor 3:18, ruled |
+| 0141D | the images, not only not of men, but not even of | the images, not merely of men, nor even of | *non modo ... non demum* |
+| 0130A | he diligently attends what that | he diligently attends to what that | link |
+| 0138D | ones we are advanced to acquaintance | ones we are moved forward to acquaintance | *promovere*, as 0073B |
+| 0139C | these last speculations advance us little by | these last speculations move us forward little by | *promovere*, one word |
+| 0134D | many harpers harping upon their harps. | many harpers harping on their harps. | Rev 14:2, one wording with 0093C |
+| 0133C | bestows the presents of his grace | bestows the gifts of his grace | *munus gratiae*, one word |
+
+**Markers taken out of the text and kept here only.** Each is a bare wrong ending (once a stray word) of a real Latin word; the English already gave the sense, and no reader could go wrong. The print is as recorded above.
+
+| col | printed | read |
+|---|---|---|
+| 0128B | *dimensionem* | *dimensionum* |
+| 0130D | *temporis* | *tempora* |
+| 0134D | *citharoedo* | *citharoedus* |
+| 0141B | *operationem* | *operatione* |

@@ -166,3 +166,25 @@ Wording fixed: Ps 131:8 "Arise, Lord, into thy rest, thou and the ark of thy san
 
 ## NEGATIVES
 Read one by one against the Latin alone. Latin / English by script, on word lists that do not match (*vix, sine, absque* counted): 0000 29/28 (*nescientes ... non valentes*; *non dubito quod ... quin* one) · 0001 13/14 (*sine labore et fructu* twice "without") · 0002 6/6 · 0003 16/19 (*procul dubio* "without") · 0004 21/23 · 0005 23/26 (*soli*, *absque*, *nullum*). None lost, none added in sense. Every *supra, infra, sub, praeter* read once more against the Latin: all stand.
+
+## HARMONISE R12 (2026-12-25, Opus)
+Terms: `translate/victorine-b1/GLOSSARY.md` § R12. Report: `translate/victorine-c1/HARMONISE.md`. This section is over what stands above it.
+
+*promovere* is "move forward", *promotio* "advance", *proficere* "advance"; Jas 1:17 and Exodus as in § R12.
+
+| col | was | is | why |
+|---|---|---|---|
+| 0063C | the ark of sanctification, by you to whom | the ark of sanctification for you, to whom | "for you": the dative goes with the name; as it stood, "you" gave the ark its name |
+| 0067B | of the same that, under one view, in bodily things, it is enlarged to comprehend things so | of the same that it is enlarged, under one view, to comprehend in bodily things things so | order |
+| 0070C | and, attending, are amazed, how many these bodily things are which we draw in by bodily sense, how great, how diverse, how beautiful or joyous, and in all these we venerate by wondering, and wonder at by venerating, the | and, attending, are amazed at how many these bodily things are which we draw in by bodily sense, how great, how diverse, how beautiful or joyous, and when in all these we venerate in wondering, and wonder at in venerating, the | link to the indirect question |
+| 0073A | office of reason, wonder driving it. | office of reason, driven by wonder. | plain |
+| 0076C | middle kinds of contemplations not raise a man to heavenly and invisible things, which, as has been said, have to do with invisible things alone? | middle kinds of contemplations, which, as has been said, have to do with invisible things alone, not raise a man to heavenly and invisible things? | relative on its noun |
+
+**Markers taken out of the text and kept here only.** Each is a bare wrong ending (once a stray word) of a real Latin word; the English already gave the sense, and no reader could go wrong. The print is as recorded above.
+
+| col | printed | read |
+|---|---|---|
+| 0063D | *meriti* | *merito* |
+| 0073D | *contemplationem* | *contemplationum* |
+| 0074B | *novissimo* | *novissima* |
+| 0075C | *contemplationem* | *contemplationum* |

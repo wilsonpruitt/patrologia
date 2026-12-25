@@ -127,3 +127,24 @@ s262 = the 1855 printing, which our file follows; "1880" = the reprint u0196, lo
 
 ## NEGATIVES
 Read one by one against the Latin alone. Latin / English by script, on unlike word lists, markers left out: 0038 33/33 · 0039 21/26 · 0040 8/9 · 0041 14/16 · 0042 29/32 · 0043 16/15. None lost, none added in sense (*nolit* "unwilling"; *nisi* "but"). *supra*, *infra*, *contra* at 0158A, 0159D-0160A, 0163C, 0166C, 0167B, 0171A stand; *praeter* does not occur.
+
+## HARMONISE R12 (2026-12-25, Opus)
+Terms: `translate/victorine-b1/GLOSSARY.md` § R12. Report: `translate/victorine-c1/HARMONISE.md`. This section is over what stands above it.
+
+*aestimatio* (0158B, D) "reckoning"; *effigies* "semblance".
+
+| col | was | is | why |
+|---|---|---|---|
+| 0158B | according to human estimation, human reason | according to human reckoning, human reason | *aestimatio*, one word |
+| 0158D | according to human estimation, seem | according to human reckoning, seem | *aestimatio*, one word |
+| 0159D | then, thou attendest in how | then, thou attendest to this, in how | link |
+| 0160C | and again how many, in what | and many again, in what | one construction |
+| 0162A-B | whole, attend [0162B] that one | whole, attend [0162B] to this, that one | link |
+| 0164D | by a human likeness as by | by a human semblance as by | *effigies*, one word |
+| 0171A | attend how expressly | attend to how expressly | link |
+
+**Markers taken out of the text and kept here only.** Each is a bare wrong ending (once a stray word) of a real Latin word; the English already gave the sense, and no reader could go wrong. The print is as recorded above.
+
+| col | printed | read |
+|---|---|---|
+| 0161C | *ab illo* | *ab illis* |

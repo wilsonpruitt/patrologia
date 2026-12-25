@@ -511,3 +511,34 @@ Persons, substance, existence: `translate/victorine-b10/WORK-NOTES.md` and head 
 
 **Form.** No quotation marks of ours: "thou sayest", "they say", "he says" carry an opponent's words. A question that the print closes with a full stop has its mark in English, each listed in the cruces. *ingenitus, genitus* of the persons: small letters.
 Shared Scripture: Rom 1:20 without *a creatura mundi* "The invisible things of God are seen, being understood through the things that have been made"; Isa 7:9 (Old Latin) "Unless you believe you will not understand".
+
+## R12. Settled by harmonise of C1, 2026-12-25 (11527 Richard, *Benjamin major*). New or changed rows only; § R12 over § R11
+The definitions, the six kinds, the small verbs of the scheme, Exodus 25: head of `src/english/11527/cruces-S48.md`. The grid of the first three kinds: `cruces-S49.md`. Corners, rings, sides, poles: `cruces-S50.md`. The soul, its senses and three heavens: `cruces-S51.md`. Grace and the five degrees: `cruces-S52.md`. The two cherubim, waiting and desire: `cruces-S53.md`. Excess of mind, the three manners, the three degrees of enlargement: `cruces-S54.md`. The three causes: `cruces-S55.md`.
+
+| Latin | English | limits |
+|---|---|---|
+| *supra · praeter · contra · infra rationem* | above · beside · against · below reason | counted against the Latin: every *praeter rationem* is "beside", nothing else is |
+| *in imaginatione, in ratione* (*et*) *secundum ...* | in imagination, in reason, (and) according to ... | "and" only where the Latin has *et* |
+| *consistere in · constare in* | stand in · consist in | *constare* "stand" too in the formula of the third and fourth kinds (0095D, head II.XVIII, 0108D) |
+| *mente excedere · mentis excessus · semetipsum excedere* | pass out in excess of mind · excess of mind · exceed oneself | "excess" is kept for these; *nimietas* is never "excess" |
+| *dilatatio · sublevatio · alienatio* | enlargement of the mind · lifting up of the mind · alienation of mind | *abalienatio* "alienation" too |
+| *nimietas* | overmuch ("the overmuch of thy dilection", "what is overmuch") | "abundance" 0117D, of light, where nothing is too much |
+| *aestimatio · aestimare* | reckoning · appraise, of the worth of a spirit or a power; reckon about, of a judgment | "estimation" only 0076C, what a man thinks of himself; "estimate" a height 0091D |
+| *reparare, reparator · reparatio* | restore, restorer · reparation, beside creation and glorification; "restoring" of a grace lost | R4 "repair". ⚠ 11528, 11535, 11544 "repair" |
+| *promovere · promotio · proficere* | move forward · advance · advance | "advance" for *promovere* only of affections and exercises with no goal named (0127D, 0132C) |
+| *industria* | effort, beside grace, nature, reason; industry, in works, of craftsman and art | R5 |
+| *habitus* | dress, of priest and angel's likeness (0078B, 0168A-B) · bearing (0140A, 0141B) · habit, of religion, of the inner man, the category | R3 |
+| *anagogicus · anagogice* | anagogical · anagogically | |
+| *providentia* | foresight | God's and man's |
+| *munus · donum · praemium* | gift, of God or of grace · gift · reward | R4; R1 "present" for *munus* of men |
+| *corripere, correptio · corrigere, correctio* | reprove, reproof · correct, correction | he argues from the difference; R3, R5 "correct" for both |
+| *sentire de* | think of, hold of | not "feel about" |
+| *effigies* | semblance | |
+| *aviditas* | avidity | |
+| *militare* (with dative) | do battle for | |
+| *penna · pennatus* | pinion · winged | |
+| *theoria · theoricus* | beholding · of beholding | R6 |
+| *aspirare, aspiratio · inspiratio* | breathe upon, inbreathing · inspiration | |
+| *attendere quam, quomodo, quod* | attend to how; attend to this, that | an indirect question keeps its link |
+
+Shared Scripture: Jas 1:17 "with whom there is no change, nor overshadowing of vicissitude"; 2 Cor 3:18 "beholding the glory of the Lord in a mirror with unveiled face, are transformed into the same image from brightness to brightness, as by the Spirit of the Lord"; Ps 54:7 "Who will give me pinions like a dove's, and I will fly, and be at rest?"; Isa 40:31 "they shall take pinions as eagles"; 1 Cor 2:9 "what eye has not seen, nor ear heard, nor has it ascended into the heart of man"; 2 Cor 12:2 "whether in the body, or out of the body"; John 1:9 "that light which illuminates every man coming into this world"; Isa 28:10 "Send word, send word again; wait, wait again; a little there, a little there"; Cant 3:6, 6:9, 8:5 as in `cruces-S55.md`.
