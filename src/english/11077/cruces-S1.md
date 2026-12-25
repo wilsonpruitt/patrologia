@@ -19,6 +19,8 @@ Plate: PL 176, cols 969D-976D, read whole on `u0176` and `u176`, spots on `g05`.
 - **0974C** *illic ... hic*; *vel illa dignaretur, vel ista pateretur*: the play *indigna / dignaretur* is not carried ("unworthy things", "deigned").
 - **0974D** *Amplius ut puderet hominem ... cum te videret*: a clause without a main verb, in both printings; left so.
 - **0975A** *multis, enim sic a te superati sunt*: *multis* has no slot; read *multi enim*, no comma. Both printings. One letter, so sense and crux, no marker (R1, E12): "for many have thus been overcome".
+- **0971D** *viventes exstinguit*, **0972B-C** *inexstinguibiliter*, *exstinguere*: one word, "quench", so that death and charity can be heard against each other (harmonise R1).
+- **0976C** *adhuc de charitate dici potest*: "more" supplied for sense ("yet more can still be said").
 - **0975A** *ea* (*facilius ea sagittae tuae penetrarent*) = *corda*, though *affectus* stands between; "them" serves both.
 - **0975D** *Deus tecum est. et permanet*: full stop before a small letter. The reprint has a comma: patched, English follows.
 - **0972D-0973A**, **0973D**, **0974A**: sentences that turn on two of the three words: *dilectio / electio* (dilection, choice); *cor amore fervens, cor a charitate impletum* (love, charity); *charitas, per quam Deum diligimus* (charity, cherish). The rhyme *dilectio / electio* is lost.
@@ -50,15 +52,16 @@ Plate: PL 176, cols 969D-976D, read whole on `u0176` and `u176`, spots on `g05`.
 None on the plate (every foot seen); none missed.
 
 ## TERMS (S1, both works; ⚑ = may clash)
+**Settled in harmonise R1 (2026-12-24): GLOSSARY § R1 governs. The rows below are conformed to it.**
 | Latin | English | reason |
 |---|---|---|
 | *amor, amare, amantes · dilectio · charitas · diligere* | love · dilection · charity · cherish | § A; *diligere* always "cherish" (19 of 19), so *fovere* is "support" and never "cherish" |
 | *amator* | lover | |
 | *charissimus, charus, charior* | dearest, dear, dearer | |
 | *amicus* | friend | |
-| ⚑ *suavis, suaviter* | pleasant, pleasantly | § C kept: *dulcis et suavis charitas* needs two words. The live works mostly have "sweet". Ps. 33 too: "that the Lord is pleasant" |
+| *suavis, suaviter* | pleasant, pleasantly | RULED (b): *dulcis et suavis charitas* needs two words. The live works mostly have "sweet". Ps. 33 too: "that the Lord is pleasant" |
 | *dulcis, dulcedo* | sweet, sweetness | § B |
-| ⚑ *jucundus, jucunditas* | joyous, joy | the live works have "pleasant", which *suavis* now holds; here *suavior, jucundior, delectans* stand in one list |
+| *jucundus, jucunditas* | joyous, joyousness | RULED (b), (g), (p); "joy" is *gaudium*; here *suavior, jucundior, delectans* stand in one list |
 | *delectatio, delectare, delectabiliter* | delight, delightfully | |
 | *gaudium / laetus, laetificare* | joy / glad, gladden | |
 | *voluptas* | pleasure | |
@@ -67,7 +70,7 @@ None on the plate (every foot seen); none missed.
 | *cupere · cupiditas · concupiscentia* | long for · cupidity · concupiscence | *cupere* kept off "desire" |
 | *affectus* | affection | § B |
 | *mens · anima · cor* | mind · soul · heart | *animus* does not occur |
-| ⚑ *praecordia* | breast(s) | *cor* and *pectus* kept apart; ends B9 too (*totis praecordiis*, 0970D) |
+| *praecordia* | inmost heart(s) | R1: as B9 0962D, 0970D and B8 1217A |
 | *mentis sinus* | bosom of the mind | |
 | *poena* | punishment | § C kept, also for the martyrs; *tormenta* torments |
 | *culpa* | fault | § B |
@@ -80,15 +83,16 @@ None on the plate (every foot seen); none missed.
 | ⚑ *vulnerare · ligare, vinculum · trahere · penetrare* | wound · bind, bond · draw · penetrate | shared with Richard's degrees (B8) |
 | *languor* | languor | agrees with *languens* "that languishes" |
 | *insuperabilis · superare · vincere · praevalere* | insuperable · overcome · conquer · prevail | *ligasti insuperabilem* / *superasti* cannot chime in English |
+| *unicus* (0976D, *Redemptor noster unicus*) | only | the fixed title; elsewhere "unique" (R1) |
 | *singularis, singulariter* | singular, singularly | § C |
-| *defectus / deficere* | failing / fail | not "faint away": no rapture here |
+| *defectus / deficere* | of strength: failing (0991B); of the runner: faint (0973A) | R1: a person faints, a thing or a strength fails |
 | *vis · virtus · potentia · fortitudo · robur · roborare* | force · power or virtue · power · strength · vigor · invigorate | *fortis* strong, *debilis* weak |
 | *manere · permanere · mansio · mansor* | abide · remain · abode, abiding · one who abides | John 14 rests on it |
 | *saeculum · mundus* | age · world | they stand side by side at 0976B |
 | *contemnere · despicere · spernere · respuere · calcare* | hold in contempt · despise · scorn · reject · tread underfoot | |
 | *rectus · dirigere* | straight · direct | the image is the road |
 | *beatus, beatitudo · felix, feliciter* | blessed, beatitude · happily | |
-| ⚑ *aemulatio* (Cant. 8:6) | jealousy | with six live works; 11512 and Hugh's 11064 have "emulation". B8 quotes the verse (0002) |
+| *aemulatio* (Cant. 8:6) | jealousy | RULED (c), (f): with six live works; 11512 and Hugh's 11064 have "emulation" |
 | *avaritia · gula · luxuria · superbia · invidia · ira · tristitia* | avarice · gluttony · lust · pride · envy · anger · sadness | ⚑ for B5's seven vices |
 | *conversatio* | manner of life | |
-| *pius* | kind | *benignus* "benign" |
+| *pius* (of God) · *benignus* | tender · kind | R1, with B9; *pius* of men "pious" |

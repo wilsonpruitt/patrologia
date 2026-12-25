@@ -7,8 +7,8 @@ Plate: PL 176, cols 987B-994A, read whole on `u0176` and `u176`, spots and the c
 - **0987C** *quisnam sit ... ?* Indirect question with the mark: colon and direct form (Pattern 8b).
 - **0988C** *munditiam carnis* (Lebanon), then *per munditiam cordis* two lines on: one may be a slip; both printings agree, both construe. As printed.
 - **0988C** *non collis Myrrhae* where the accusative is expected: no English exponent.
-- **0989D** *[tota pulchra es, amica mea, etc.], etc, vel*, **0990A** *[de Libano]*, *[veni]*, **0992D** *[de motibus pardorum]*: the editor's bracketed Vulgate readings, left in Latin as printed (register rule).
-- ⚑ **0992D** in that last bracket our file has *motibus* (motions), the reprint *molibus* (masses); the Vulgate is *de montibus pardorum*. Neither printing is right. No patch and no marker (the reprint does not print our form); a person may prefer to patch to *montibus*.
+- **0989D** *[tota pulchra es, amica mea, etc.], etc, vel*, **0990A** *[de Libano]*, *[veni]*, **0992D** *[de motibus pardorum]*: the editor's bracketed Vulgate readings, left in Latin as printed (register rule; RULED (d)). In English: *tota pulchra es, amica mea* "thou art wholly beautiful, my friend"; *de Libano* "from Lebanon"; *veni* "come"; *de motibus pardorum* "from the motions of the pards", for *de montibus pardorum* "from the mountains of the pards".
+- **0992D** in that last bracket our file has *motibus* (motions), the reprint *molibus* (masses); the Vulgate is *de montibus pardorum*. *Montibus* is meant and both printings err. RULED (a): left as printed, no patch, no marker.
 - **0989D** *Sed illud gratius accipitur*: *illud* is the first way of taking the verse (words of wonder at the sight of her).
 - **0990B** *Veni foris intro ad te* is in italics, though it is Hugh's exposition. As printed.
 - **0990D** *quantum, ad super fluitatem pertinet*: *superfluitatem* set as two words, and a comma after *quantum*, in both printings. `[sic: *super fluitatem*]`, whole run, sense rendered; the comma crux only.
@@ -16,7 +16,7 @@ Plate: PL 176, cols 987B-994A, read whole on `u0176` and `u176`, spots and the c
 - **0991A** *Quare in valle debilis, quia*: a comma where the two questions before it have "?". Both printings: kept.
 - **0991B** *quasi Seir in monte exactiori obsequium reddit*: *exactiori* rendered as a comparative with *Seir* ("one more exacting"); *exactori* ("as to a tax-collector") may be meant.
 - **0991B** *Si vero legatur Seir, quod interpretatur nocturna avis, vel fetor*: at 0990B he gave *Savir* that meaning, and *Seir* "shaggy, hairy". The printed word makes him contradict himself: `[cj: ...; read *Savir* ...]`, settled by his own text. Both printings have *Seir*.
-- **0991C** *Cujus ejus; ipsius anathematis.* A semicolon for a question mark, both printings: kept; "Its, of what; of the anathema itself."
+- **0991C** *Cujus ejus; ipsius anathematis.* A semicolon for a question mark, both printings: kept; "Its, that is, whose; that of the anathema itself" ("that is", "that" supplied, harmonise R1).
 - **0991C-D** *si separatum esse malum sit, tum separatum esse a separato bonum erit*: the argument stands on *separare* in all its forms; "separate" throughout.
 - **0991D** *dum vero capitis membrum esse noluit*: *vero* taken as the particle, not with *capitis*.
 - **0991D** *nisi qui separati*: the reprint has *si qui*, which does not construe.
@@ -54,13 +54,15 @@ Plate: PL 176, cols 987B-994A, read whole on `u0176` and `u176`, spots and the c
 None on the plate; none missed. 993-994: the foot belongs to B2 (S6), and has none.
 
 ## SHARED PASSAGES
-- **0988B** *Arrha est forti fortitudo sua, qua roboratur, ut ad bonum opus convalescat. Arrha est debili ... ne malum perficiat ... insipienti simplicitas*: B9 (S2) has the same matter at 0967B. Here: "is invigorated, that he may grow able for good work"; "lest he carry evil through"; "simplicity". This stint's words bind.
+- **0988B** *Arrha est forti fortitudo sua, qua roboratur, ut ad bonum opus convalescat. Arrha est debili ... ne malum perficiat ... insipienti simplicitas*: B9 (S2) has the same matter at 0967B. Here: "is invigorated, that he may grow able for good work"; "lest he carry evil through"; "simplicity". This stint's words bind (RULED (e)); 11090/0005 conformed in R1: *convalescat* "grow able", *malum perficiat* "carry evil through", *roboratur* "invigorated", *tolerat* "bears".
 
 ## TERMS
 The table for both works stands in `src/english/11077/cruces-S1.md`. Only here:
 | Latin | English | reason |
 |---|---|---|
-| ⚑ *pulcher · speciosus, species* | beautiful · fair, fairness | the lemma has *speciosa* where the editor's Vulgate has *pulchra* |
+| *pulcher · speciosus, species* | beautiful · fair, fairness | the lemma has *speciosa* where the editor's Vulgate has *pulchra* |
+| *macula* | spot | R1: with B9 0969A; the pard is "spotted" here too |
+| *particeps · consors* | partaker · sharer | R1, with B9 |
 | *foedus · turpis, turpitudo* | foul · ugly, ugliness | |
 | *propinqua, proxima · remota, remotissima* | near, nearest · far, farthest | the argument stands on the superlatives |
 | *aversus · conversus* | turned away from · turned toward | |

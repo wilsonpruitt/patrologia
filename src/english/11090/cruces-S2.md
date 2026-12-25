@@ -19,19 +19,21 @@ Chunks 0000–0006, the whole work. Plates: three copies of the Garnier 1879/80 
 | 0958A | *additionem bonorum referendum sit* | `[cj: read ad ditionem bonorum]` | two words run into one; *meae potius ditioni esse assignanda* and *suae ditioni* at 0957C |
 | 0959D | *quasi quidam societati* | `[sic: quidam]`, sense "a certain" | nominative with no slot beside *societati* (*cuidam*) |
 | 0961D | *amisso vel immunito* | `[cj: read imminuto]` | pairs with *non accepto vel non perfecto*; *immunitus* "undefended" is a real word and was rendered |
-| 0963B | *non ad alia quoque … festinarem* | `[cj: read nisi]` ⚑ | *quoque* and the imperfect subjunctive want a condition. The weakest of the set: the printed words can be construed |
+| 0963B | *non ad alia quoque … festinarem* | `[cj: read nisi]`, confirmed (l) | *quoque* and the imperfect subjunctive want a condition. The weakest of the set: the printed words can be construed |
 | 0964C | *omnibus … suppletu* | `[sic:]`, sense "supplied" | does not agree with *omnibus* (*suppletis*) |
 | 0964C | *oleo myrtino* | `[var:]` | Est 2:12 *oleo … myrrhino* |
 | 0964C | *Ministri regis multas eligant* | `[cj: read eligunt]` | set against *Rex ipse unam eligit*; the next sentence says *Prima electio … facta est* |
 | 0965D | *per singula mihi ediscere* | `[cj: read edisserere]` | "to learn by heart for me" reverses teacher and pupil; she has just asked *ut mihi diligentius edisseras* |
 | 0966B | *ab mensam venis* | `[sic:]`, sense "to the table" | *ab* with an accusative |
-| 0967C | *quid non dereliquisti me* | `[cj: read quia]` ⚑ | as printed "why hast thou not forsaken me", with no question mark, in a thanksgiving |
+| 0967C | *quid non dereliquisti me* | `[cj: read quia]`, confirmed (l) | as printed "why hast thou not forsaken me", with no question mark, in a thanksgiving |
 | 0969C | *te nunc diligere dignatus est, quando … fuisti* | `[cj: read tunc]` | the argument is *then … how much more now*; *nunc* stands correctly in the second half |
 | 0970C | *(utquam dulcis sit agnoscas)* | `[sic:]`, sense "that … how" | two words run into one. PL 40.855 *ut quam dulcis sit agnoscas* |
 
+**Test of the three weaker `[sic:]` by R5 (ruling (m), harmonise R1): all three stand as `[sic:]`.** *quidam* (0959D) is a real word, but a nominative with no slot beside *societati*: it cannot be construed, so it is carried type and does not mislead (as *tractatui* in 11577). *suppletu* (0964C) is no form that agrees with *omnibus*. *ab mensam* (0966B) is marked as a phrase: *ab* cannot govern *mensam*. The letters are clear in our file and in all three copies, so none is a doubtful letter.
+
 ## Our file does not construe, the plate does: English follows the plate, patches filed
 0956B *unicum. sed* · 0959D *cummuniter* · 0962A *praecoma* (plate *praeconia*, "praises") · 0962C *Pulcrha* · 0964D *chararitate* · 0966B *perlusa* (plate *perfusa*, "suffused") · 0967A *vitutum* · **0968A *Et fecisti promo omnia saepe cum mihi consumptus videbar***.
-- ⚑ **0968A needs a person.** All three copies print *Et sæpe cum mihi consumptus videbar*, and PL 40.854 has *Et saepe mihi cum consumptus videbar*. Our file adds *fecisti promo omnia*, which does not construe (*promo* "I bring out"), and no witness on disk has it. If it was *fecisti pro me omnia*, "thou hast done all things for me", the older printing said more than the reprint. The English follows the plate and PL 40. The 1854/55 printing would settle it.
+- **0968A: patch ACCEPTED, ruling (k).** All three copies print *Et sæpe cum mihi consumptus videbar*, and PL 40.854 has *Et saepe mihi cum consumptus videbar*. Our file adds *fecisti promo omnia*, which does not construe (*promo* "I bring out"), and no witness on disk has it. Its likely older form is *fecisti pro me omnia*, "thou hast done all things for me"; compare *Haec omnia mihi fecisti* at the end of the same list. The English follows the plate and PL 40.
 
 ## Our file construes and is kept; the plate's reading recorded
 - **0954A *Ille magis sibi injuriam facit*: the plate prints *Hic*, clearly, in all three copies.** Both construe and mean the same. Kept "That man".
@@ -44,6 +46,7 @@ Chunks 0000–0006, the whole work. Plates: three copies of the Garnier 1879/80 
 - 0951 The letter is to several (*vos*, "you"), but *frater charissime … suscipias … tibi mittitur* is one man, G.: "thou".
 - 0953A *aliud habes quae … diligas*: number slips, no English exponent.
 - 0953A *nihil adhuc amare non potui*: two real negatives, kept: she has loved everything she saw.
+- 0953C *miserum esse constat, quod non diligit id quod est*: "that which he is" (harmonise R1). He who has no love at all does not love even himself; the next sentence takes up the man who loves himself alone. "that which is" is possible.
 - 0954B *pulchritudinis coaequare*: genitive where a dative is wanted, or a word lost (*verae*?). "equal to beauty".
 - 0958B *dicimus … discamus*: perhaps *discimus*. As printed.
 - 0958C *de quo illic agebatur atque igitur comprobandum*: disturbed in all printings. Rendered as closely as it allows.
@@ -51,7 +54,7 @@ Chunks 0000–0006, the whole work. Plates: three copies of the Garnier 1879/80 
 - 0960B *nihil dedisse poteris*: future as printed; *poteras* is expected.
 - 0960C *ab omnibus qui facti non sunt, amplius*: *ab* of comparison, "more than all".
 - 0960C *nisi hoc esset aliquid accipere; non poterat*: the semicolon splits the condition; carried.
-- 0960D *pulchrum esse, formosum esse … per formam*: *formosus* "fair" loses the echo of *forma* "form".
+- 0960D *pulchrum esse, formosum esse … per formam*: *formosus* "well-formed" keeps the echo of *forma* "form" (R1).
 - 0962D *desiderabam luce, clarius*: the comma has slipped; *luce clarius* "more clearly than light".
 - 0963D *si ut (asseris)*: the parenthesis opens one word late; carried.
 - 0963D *ut ab uncto sit unctus, qui a Christo dicitur Christianus*: *Christus* = "anointed"; the English cannot show it.
@@ -59,6 +62,7 @@ Chunks 0000–0006, the whole work. Plates: three copies of the Garnier 1879/80 
 - 0966A *triclinium dicitur propter tres ordines*: he plays on *tri-*, so "triclinium" is kept in English throughout.
 - 0966B *operibus, pietatis*: comma as printed.
 - 0967C CONFESSIO has no label. It continues the MAN's turn (*consumptus* is masculine; *Ecce habes, anima mea* closes it). Nothing added.
+- 0967B-C *Iste ut seipsum despicere, ille ut … agnoscere*: *iste* is the simple man, named last; *ille* the wise: "the latter … the former" (R1; "the one … the other" turned them round).
 - 0970A *benigne, ut suscipias, quaeso, quid est*: commas misplaced; the order eased by one step.
 - **Two or three love words in one sentence** (the Latin): 0954D *pignus amoris, signum dilectionis* · 0955C *tam diligentem non redamare* · 0955D *amantis affectum diligis* · 0956B *vel alter cum solo diligitur, vel qui summe diligendus non est, solus amatur* · 0956C *solum diligens sola non amor* · 0958D *affectus dilectionis … charitatis gaudium … Spiritualis namque amor* · 0962C *sincera charitate te diligit* · 0963A *Nulla dilectio major, nullus amor sincerior, nulla charitas sanctior, nullus affectus ardentior* · 0965D *charitatem … benignam et amorem … jucundum* · 0966D *quantum ille te diligat, a quo amaris*.
 
@@ -75,30 +79,31 @@ No foot-of-page note, key or editorial note on any of the 10 pages (three copies
 - Unmarked echoes: Ps 44:8 (*oleo laetitiae*, 0963D), Ps 44:12 (0965C), Ps 37:11 (*lumen oculorum meorum*, 0967C), Tit 3:5 (0966B).
 
 ## TERMS (as used; reasons; ⚑ = may clash)
+**Settled in harmonise R1 (2026-12-24): GLOSSARY § R1 governs. The rows below are conformed to it.**
 | Latin | English | reason |
 |---|---|---|
 | *amor · dilectio · charitas · diligere* | love · dilection · charity · cherish | § A; checked by count, sentence by sentence |
 | *dilectus* (noun) · *dilecto fratri* · *charissime* | beloved · beloved · dearest | as the live Victorines |
 | *dilector · amator · amabilis · amicus · redamare* | cherisher · lover · lovable · friend · to love in return | follow the root |
-| *arrha* ⚑ | earnest | the Bible's English word for a betrothal pledge that is part of the thing promised; free of *pignus* |
-| *pignus · donum · munus* ⚑ · *beneficium* | pledge · gift · present · benefit | all four stand together at 0954D–0955D |
+| *arrha* | earnest | the Bible's English word for a betrothal pledge that is part of the thing promised; free of *pignus* |
+| *pignus · donum · munus* · *beneficium* | pledge · gift · present · benefit | all four stand together at 0954D–0955D |
 | *dare · tribuere · concedere · largiri · largitor* | give · bestow · grant · lavish, bestow bounteously · (bounteous) giver | |
 | *affectus* · *effectus* | affection · effect | he pairs them at 0959C |
-| *desiderium, desiderare* · *concupiscere* ⚑ · *cupere* ⚑ · *optare* · *appetere* | desire · covet · long · wish · reach for | *Hoc opto, hoc desidero, hoc … concupisco* (0970D) needs three words; "covet" is the live rendering and keeps *concupiscentia* "concupiscence" near. *cupere* is "desire" in the live works: changed here |
+| *desiderium, desiderare* · *concupiscere* · *cupere* · *optare* · *appetere* | desire · covet · long · wish · reach for | *Hoc opto, hoc desidero, hoc … concupisco* (0970D) needs three words; "covet" is the live rendering and keeps *concupiscentia* "concupiscence" near. *cupere* is "desire" in the live works: changed here |
 | *animus · anima · mens* | spirit · soul · (absent) | § C *animus* works at all three places |
-| *dulcedo, dulcis · suavitas, suaviter · jucundus, jucunditas* ⚑ · *oblectamenta* | sweetness, sweet · pleasantness, pleasantly · delightful, delight · pleasures | 0956A has *dulcedine* and *suavitate* side by side |
-| *pietas, pie* (of God) ⚑ · *pius* (of men) · *benigne · misericordia · miserationes* | tenderness, tenderly · pious · kindly · mercy · compassions | *pietas* and *charitas* are paired at 0962C, so never "love" |
+| *dulcedo, dulcis · suavitas, suaviter · jucundus, jucunditas* · *oblectamenta* | sweetness, sweet · pleasantness, pleasantly · joyous, joyousness · amusements | 0956A has *dulcedine* and *suavitate* side by side |
+| *pietas, pie* (of God) · *pius* (of men) · *benigne · misericordia · miserationes* | tenderness, tenderly · pious · kindly · mercy · compassions | *pietas* and *charitas* are paired at 0962C, so never "love" |
 | *singularis · specialis · communis* | singular · special · common | the frame of 0956D–0961C; never "unique" or "particular" |
 | *unicus, unice · solus* | unique, uniquely · alone, sole | |
 | *in / cum / prae quibus dilecta es* | in · with · beyond | one set through 0959D–0961C |
-| *pulcher · decor, decorus · formosus · speciosus · species · forma* | beautiful · comeliness, comely · fair · goodly · appearance · form | six words he keeps apart |
-| *foedus · turpis · vilis · deformis* | foul · base · vile · misshapen (*deformitas* deformity) | |
-| *ornare, ornatus · cultus, excolere, colere* ⚑ | adorn, adornment · refinement, refine | must serve body and soul in the Esther allegory |
+| *pulcher · decor, decorus · formosus · speciosus · species · forma* | beautiful · comeliness, comely · well-formed · fair · appearance · form | six words he keeps apart |
+| *foedus · turpis · vilis · deformis* | foul · ugly (*turpiter* shamefully) · vile · misshapen (*deformitas* deformity) | |
+| *ornare, ornatus · cultus, excolere, colere* | adorn, adornment · refinement, refine | must serve body and soul in the Esther allegory |
 | *triclinium · cubiculum · thalamus* | triclinium · chamber · bridal chamber | |
 | *pigmenta · species* (0965A) *· aromata · unguenta* | perfumes · spices · aromatics · unguents | |
 | *felix, felicitas · beatus* | happy, happiness · blessed | *felix culpa* "happy fault" |
-| *praeferre · mereri · confusio · injuria · studium* | prefer · merit · confusion · wrong · zeal (*in studiis* "studies") | |
+| *praeferre · mereri · confusio · injuria · studium* | prefer · merit · confusion · wrong · endeavor (*in studiis* "studies") | |
 | *agnoscere · cognoscere* | recognize · know | |
 | *vicissitudinem dilectionis rependere* | repay the return of dilection | |
-| *sponsus · sponsa* | bridegroom · bride | § B |
+| *sponsus · sponsa · nuptiae* | bridegroom · bride · wedding | § B; R1 |
 | title, labels | SOLILOQUY ON THE EARNEST OF THE SOUL · MAN. / SOUL. | |

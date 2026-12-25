@@ -16,11 +16,12 @@ The print carries no polarity defect that I could find: every negative construes
 - **1224C `[sic: *praeumptionem*]`** s262 prints it so; 1880 *praesumptionem*. Sense rendered.
 - **`[var:]` x12:** see VULGATE.
 
+- **1208C `[cj:]`** (harmonise R1, ruling (h)) *Hi sunt gradus quibus interim toti intendere ad illam*: no finite verb, in both printings. Read *toti intendite*, "strain with your whole selves": one letter group, and the sentence goes on in imperatives (*audite de illa, et anhelate in illam*). *Intendite* is his (*Hic intendite*, TEI 11529); *debetis* or *debemus* with *intendere* is not found in the works of his on disk, and would add a word. The English of the printed words is eased with "you are to". "charity" is supplied for *illam*.
+
 ## Rendered as printed, conjecture here only
 
 - **1207D** *quae dilectionem parentum, nunc amorem prolis*: *nunc* answers nothing. Perhaps *tum* or *nec non*. "now".
 - **1208C** *alios deficientes, non tamen a charitate*: read as "not away from charity"; as a cause ("not by reason of charity") it would deny his next sentence, *charitas defectum adducit*.
-- **1208C** *Hi sunt gradus quibus interim toti intendere ad illam*: no finite verb. Perhaps *intendite*, or words lost after *interim* ("debetis"). The infinitive is kept: "the degrees by which, meanwhile, to strain". Both copies agree. **Wants a person.**
 - **1209D** *perennique memoria retinetur hoc; dormiens somniat*: the point belongs before *hoc* (*hoc dormiens somniat, hoc vigilans retractat*). Printed pointing kept.
 - **1211B** *omnem exercitum violenter opprimit quem*: "army" suits the tyrant and *militat* just before; *omne exercitium* (as 1216A *omne studium, omne desiderium, omne exercitium*) would suit *desiderium, studium*, but *quem* is masculine.
 - **1212A** *ad hujus tertii gradus vehementiam exercendo ascendit*: "by its exercise". *excrescendo* is likely (1211A *ad excrescendum*).
@@ -29,17 +30,27 @@ The print carries no polarity defect that I could find: every negative construes
 - **1217A** *In primo gradu anima sitit*: the parallel wants *Deum sitit*, as his own exposition has it. As printed.
 - **1217B** *Secundum Deum anima sitit, quae dicitur*: the three before it have *quae dicit*. "of which it is said"; both copies.
 - **1217D** *in tertio retroducitur in jubilatione*: "led back"; perhaps *introducitur*.
-- **1221C** *divinae lectionis igne succensam*: "reading" does follow on *aperiret nobis Scripturas*, but the fire elsewhere here is love's: *dilectionis*? Both copies *lectionis*. **Wants a person.**
+- **1221C** *divinae lectionis igne succensam*: "reading" does follow on *aperiret nobis Scripturas*, but the fire elsewhere here is love's: *dilectionis*? Both copies *lectionis*. RULED (i): stands, crux only.
 - **1221D** *incipit audire ... et intelligi incerta et occulta ... manifestari sibi*: *intelligi* with *manifestari* both hang on *incipit* ("to have ... understood and made manifest"). *intelligit* is possible.
 - **1223A** *sit igitur nova creatura*: "let him be"; *fit* or *si qua* (2 Cor. 5:17) possible.
 - **1223B** *si ab ea separari non potest, qui vita est*: *ea* for *eo*, drawn to *vita*. "from him who is life".
 - **1224B** *timentes ac morientes medius interstetit*: Num. 16:48 has *inter mortuos ac viventes*; *viventes* likely. "the fearing and the dying".
 
+- **1221A** *Etenim non credentes inhabitare Dominum Deum* (Ps. 67:19, exactly the Clementine): "For even those who do not believe, that the Lord God may dwell" (harmonise R1). Taken as "believe not that the Lord God dwells" the verse says nothing to a soul that passes over into God; what he proves is the indwelling.
+
 ## Meaning calls
 
+- *aemulatio* (RULED (f)): "zeal" for Richard's own *perfecta aemulatio* (1208C, twice), *supereminentia aemulationis* (1214A, twice) and *in sua aemulatione* (1224A); "jealousy" where Cant. 8:6 is quoted (1215A). **It is one Latin word:** the zeal that is the mark of the fourth degree at 1214A is the "jealousy" of the verse that proves the fourth degree at 1215A.
+- **1211A** *Unum amat, unum diligit ...*: no subject is expressed; "he", the lover, as in *corpore deficit* below (R1).
+- **1217C** *de propria voluntate ... nec in spiritualibus quidem ... aliquid de suo arbitrio relinquit*: "leaves nothing ... to its own choice" (R1; cf. 1222A *nihil omnino suo arbitrio relinquunt*).
+- **1219D** *In hoc gradu contemplationis suae alis animae sustolluntur*: *contemplationis suae* goes with *alis*: "on the wings of their contemplation" (R1).
+- **1224B-C** *totum ... quod praesumit, quod agit ... quod vivit*: relative, "what he presumes" (R1).
+
 - **1216D** *in secundo ducitur*: *ducere uxorem*. "led home" keeps the leading and the marriage.
+- *in hoc esse* (1222B, twice): "in this state of being" (R1).
 - **1218A** *lactabo eam* (Os. 2:14): "suckle", because he expounds it of milk (*lactatur, lactare et alere*); the verse is often taken as "allure".
 - **1222B** *exclusores ... excludunt*: founders' word (Ps. 67:31), "strike out"; elsewhere in the work *excludere* is "shut out".
+- **1215B** *charitas nunquam excidit*: "never falls away" (R1), so that *excidere* and *deficere* have each its own word.
 - **1221B** *a seipso plene deficiat*, *a priori statu penitus deficit*, and 1218B *cibos deficere*: "fail"; everywhere else *deficere, defectus* "faint (away), fainting".
 - **1212D-1213A** *solo spiritu anhelat, ultimum spiritum*: "breath", the dying man; elsewhere "spirit".
 - **1222A** *sauciat* and *vulnerat* are both "wounds"; the first degree is meant.
@@ -73,17 +84,18 @@ With B6 (S4; mine binds): Ps. 76:3-4 (1215B = 1199A), Ps. 115:3 (1215B = 1196C),
 No foot notes on 1207-1224. On page 1207/1208 the end of B6 (1207A-1208B) stands above my title; nothing there taken.
 
 ## TERMS
+**Settled in harmonise R1 (2026-12-24): GLOSSARY § R1 governs; American spelling, no -eth forms. The rows below are conformed to it.**
 
 | Latin | English | reason / flag |
 |---|---|---|
 | *violentus, violentia, violenter* | violent, violence, violently | the title word; 21 times, no exception |
 | *vehementia, vehementer* | vehemence, vehemently | must differ from *violentia*: he gives one to the 2nd and one to the 3rd degree |
 | *excellentia · supereminentia* | excellence · supereminence | 1st and 4th degree |
-| *aemulatio* | **zeal** ⚑ | "emulation" (11535) now means imitation; "jealousy" suggests a rival. It is Ct. 8:6's word here. B2 has *zelus* twice, and 11535 has "zeal" for *zelus*: other works, no clash in B8. **CLASH with S1**, whose TERMS have "jealousy" for Ct. 8:6, with six live works. If "jealousy" is ruled, it is changed here at 1208C x2, 1214A x2, 1215A, 1224A |
+| *aemulatio* | zeal; "jealousy" in Ct. 8:6 | RULED (f), see Meaning calls |
 | *vulnerans, vulnerare, vulnus* | that wounds, wound | "charity that wounds", not "wounding charity": he says *gradus qui vulnerat* too, and one English serves both |
 | *ligans, ligare · obligare · implicare · involvere* | that binds, bind · bind fast · entangle · wrap up, enwrap | |
 | *languens, languidus, languor, languescere* | that languishes, languid, languor, languish | |
-| *deficiens, deficere, defectus* | that faints away, faint (away), fainting ⚑ | "fail" collides with 1 Cor. 13:8 *charitas nunquam excidit*, "never faileth", which he quotes. "fail" only for iron, food and the soul's former state |
+| *deficiens, deficere, defectus* | that faints away, faint (away), fainting | the fourth degree, and any person overcome. "fail" only for iron, food and the soul's former state |
 | *insuperabilis · inseparabilis · singularis · insatiabilis* | insuperable · inseparable · singular · insatiable | *superare* itself is "overcome" |
 | *satiare · satisfacere* | sate · satisfy | *insatiabilis* goes with *satiare* |
 | *gradus* | degree | everywhere |
@@ -92,19 +104,19 @@ No foot notes on 1207-1224. On page 1207/1208 the end of B6 (1207A-1208B) stands
 | *animus · anima · mens · spiritus* | spirit · soul · mind · spirit | *animus* and *spiritus* never meet in one clause here |
 | *dilectus, dilecta* | beloved | *filii charissimi* "dearest children" |
 | *amantes* (1213B) | lovers | |
-| *dulcedo, dulcor · suavitas, suavis* | sweetness · pleasantness, pleasant ⚑ | they stand together at 1218A-C; so *gustare et videre quam suavis* is "how pleasant" |
-| *jucunditas, jucundus · delectatio, delectari · deliciae* | gladness, glad · delight, take delight · delights ⚑ | the live works split *jucunditas* (gladness, delight, pleasantness); **S1 has "joy, joyous"**: to be ruled |
+| *dulcedo, dulcor · suavitas, suavis* | sweetness · pleasantness, pleasant | they stand together at 1218A-C; so *gustare et videre quam suavis* is "how pleasant" |
+| *jucunditas, jucundus · delectatio, delectari · deliciae* | joyousness, joyous · delight, take delight · delights | RULED (g), (p) |
 | *decor · pulchritudo · species · claritas* | comeliness · beauty · appearance · brightness | |
 | *aestus, aestuare, exaestuare* | heat, seethe | |
 | *incalescere · incandescere · liquescere, liquefieri* | grow warm · grow white-hot · melt | the iron, and then the soul in the same words |
-| *incendium · rogus · ardor* | blaze · pyre · ardour | |
+| *incendium · rogus · ardor* | blaze · pyre · ardor | |
 | *medullitus* | to the very marrow | as 11535 |
 | *mentis excessus* | excess of mind | as 11535; *amoris nimietas* "excess of love" |
 | *totus transire in Deum* | pass over whole into God | |
 | *sitit Deum · ad Deum · in Deum · secundum Deum* | thirsts for · toward · into · according to God | *in* + acc. "into" throughout |
 | *arbitrium · nutus · voluntas · beneplacitum · dispositio* | choice · nod · will · good pleasure · disposition | |
-| *forma · formula* | form · mould | |
-| *studium · exercitium* | endeavour · exercise | |
+| *forma · formula* | form · mold | |
+| *studium · exercitium* | endeavor · exercise | |
 | *praesumere, praesumptio · fiducia* | presume, presumption · confidence | *praesumere ad* "take up as/for" (1212D, 1223C) |
 | *insania · amentia · furor* | insanity · madness · frenzy | |
 | *obnoxius · debitor* | beholden · debtor | |

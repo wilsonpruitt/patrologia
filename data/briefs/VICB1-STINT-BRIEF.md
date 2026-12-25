@@ -45,3 +45,10 @@ Never a shared file; never run `chunk-work`, `inject-plate-notes` or `mark-sente
 - No foot notes in your works, except the one in B5 (S6): `[cn: * | ...]` needs a translated `[nt: ...]`.
 - `## ` heads and the title line above them are translated too. The Latin is NOT stamped yet: no ⟦s⟧ or ⟦p⟧ ids; keep the paragraphs one for one.
 - B6 byline: Migne's (Richard). The doubt goes in the About, not in the text.
+
+## Round 2 (S4, S5, S6): binds, over the lines above where they differ
+- **`GLOSSARY.md` § R1 is binding**, over § C; read `HARMONISE-R1.md`, and for the voice as harmonised `src/english/11541/0000.md` (Richard) and `src/english/11090/0001.md` (Hugh).
+- American spelling; "has, does", never *hath, doth, -eth*; "thy" before every noun.
+- What round 1's readers had to mend: "the one ... the other" turned round; a subject that changed from "it" to "he" in mid-sentence; a negation an English reader could not follow; *quod* as "that" where it is "what".
+- After each chunk compare our whole Latin with the OCR of the copies, not only the flagged rows: round 1 found real faults the flags had missed (*praecoma*, three extra words, *pareantque* for *pereantque*). OCR of every page: `raw/scans/victorine-b1/sweep-data/ocr/<copy>/`.
+- S4, S5 settle *culpa · reatus · poena* and *ligare · solvere · absolvere · remittere · dimittere · indulgere · relaxare*: keep to § C unless the argument breaks; ⚑ under TERMS.
