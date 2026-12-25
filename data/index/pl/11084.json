@@ -1,0 +1,416 @@
+{
+  "generated": "scripts/index-work.mjs",
+  "workIdno": 6044,
+  "textIdno": 11084,
+  "title": "De vanitate mundi",
+  "authors": [
+    "Hugo de S. Victore"
+  ],
+  "authorsDisplay": [
+    "Hugh of Saint Victor"
+  ],
+  "series": "pl",
+  "volume": 176,
+  "colFirst": "703",
+  "colLast": "740c",
+  "counts": {
+    "scripture": 48,
+    "fontes": 0,
+    "heads": 5,
+    "headnotes": 1,
+    "unparsed": 1
+  },
+  "scripture": [
+    {
+      "refKey": "Eccl.1.4-Eccl.1.7",
+      "refDisplay": "Eccle. II",
+      "refKeyPrinted": "Eccl.2",
+      "corrected": true,
+      "correctionNote": "Migne prints (Eccle. II); the locus is Eccl.1.4-Eccl.1.7 (Vulgate numbering). Victorine B12, 2026-12-25.",
+      "column": "711a",
+      "chunk": 4
+    },
+    {
+      "refKey": "Song.2.4",
+      "refDisplay": "Cant. I",
+      "refKeyPrinted": "Song.1",
+      "corrected": true,
+      "correctionNote": "Migne prints (Cant. I); the locus is Song.2.4 (Vulgate numbering). Victorine B12, 2026-12-25.",
+      "column": "717d",
+      "chunk": 5
+    },
+    {
+      "refKey": "Matt.18.3",
+      "refDisplay": "Matth. XXVIII",
+      "refKeyPrinted": "Matt.28",
+      "corrected": true,
+      "correctionNote": "Migne prints (Matth. XXVIII); the locus is Matt.18.3 (Vulgate numbering). Victorine B12, 2026-12-25.",
+      "column": "718c",
+      "chunk": 5
+    },
+    {
+      "refKey": "Ps.118",
+      "refDisplay": "Psal. CXVIII",
+      "column": "719d",
+      "chunk": 6
+    },
+    {
+      "refKey": "Gen.5",
+      "refDisplay": "Gen. V",
+      "column": "724b",
+      "chunk": 7
+    },
+    {
+      "refKey": "Gen.4",
+      "refDisplay": "Gen. IV",
+      "column": "724b",
+      "chunk": 7
+    },
+    {
+      "refKey": "Gen.4",
+      "refDisplay": "ibid.",
+      "antecedent": "Gen. IV",
+      "antecedentColumn": "724b",
+      "ibidResolved": true,
+      "column": "724c",
+      "chunk": 7
+    },
+    {
+      "refKey": "Gen.4",
+      "refDisplay": "ibid.",
+      "antecedent": "Gen. IV",
+      "antecedentColumn": "724b",
+      "ibidResolved": true,
+      "column": "724c",
+      "chunk": 7
+    },
+    {
+      "refKey": "Gen.4",
+      "refDisplay": "ibid.",
+      "antecedent": "Gen. IV",
+      "antecedentColumn": "724b",
+      "ibidResolved": true,
+      "column": "724c",
+      "chunk": 7
+    },
+    {
+      "refKey": "Gen.4",
+      "refDisplay": "ibid.",
+      "antecedent": "Gen. IV",
+      "antecedentColumn": "724b",
+      "ibidResolved": true,
+      "column": "724d",
+      "chunk": 7
+    },
+    {
+      "refKey": "Gen.6",
+      "refDisplay": "Gen. VI",
+      "column": "725c",
+      "chunk": 8
+    },
+    {
+      "refKey": "Gen.6",
+      "refDisplay": "ibid.",
+      "antecedent": "Gen. VI",
+      "antecedentColumn": "725c",
+      "ibidResolved": true,
+      "column": "725d",
+      "chunk": 8
+    },
+    {
+      "refKey": "Gen.7",
+      "refDisplay": "Gen. VII",
+      "column": "726a",
+      "chunk": 8
+    },
+    {
+      "refKey": "Gen.7",
+      "refDisplay": "ibid.",
+      "antecedent": "Gen. VII",
+      "antecedentColumn": "726a",
+      "ibidResolved": true,
+      "column": "726a",
+      "chunk": 8
+    },
+    {
+      "refKey": "Gen.7-Gen.10",
+      "refDisplay": "Gen. VII-X",
+      "column": "726c",
+      "chunk": 8
+    },
+    {
+      "refKey": "Gen.11",
+      "refDisplay": "Gen. XI",
+      "column": "726d",
+      "chunk": 8
+    },
+    {
+      "refKey": "Gen.12.1-Gen.12.5",
+      "refDisplay": "Gen. XIII",
+      "refKeyPrinted": "Gen.13",
+      "corrected": true,
+      "correctionNote": "Migne prints (Gen. XIII); the locus is Gen.12.1-Gen.12.5 (Vulgate numbering). Victorine B12, 2026-12-25.",
+      "column": "726d",
+      "chunk": 8
+    },
+    {
+      "refKey": "Gen.22",
+      "refDisplay": "Gen. XXII",
+      "column": "727b",
+      "chunk": 8
+    },
+    {
+      "refKey": "Gen.37",
+      "refDisplay": "Gen. XXXVII",
+      "column": "727b",
+      "chunk": 8
+    },
+    {
+      "refKey": "Exod.3",
+      "refDisplay": "Exod. III",
+      "column": "729b",
+      "chunk": 10
+    },
+    {
+      "refKey": "Exod.14",
+      "refDisplay": "Exod. XIV",
+      "column": "729b",
+      "chunk": 10
+    },
+    {
+      "refKey": "Exod.13",
+      "refDisplay": "Exod. XIII",
+      "column": "729c",
+      "chunk": 10
+    },
+    {
+      "refKey": "Deut.34",
+      "refDisplay": "Deut. XXXIV",
+      "column": "729c",
+      "chunk": 10
+    },
+    {
+      "refKey": "Josh.3.14-Josh.3.17",
+      "refDisplay": "Josue. I",
+      "refKeyPrinted": "Josh.1",
+      "corrected": true,
+      "correctionNote": "Migne prints (Josue. I); the locus is Josh.3.14-Josh.3.17 (Vulgate numbering). Victorine B12, 2026-12-25.",
+      "column": "729d",
+      "chunk": 10
+    },
+    {
+      "refKey": "Josh.15",
+      "refDisplay": "Josue XV",
+      "column": "729d",
+      "chunk": 10
+    },
+    {
+      "refKey": "Jude.3",
+      "refDisplay": "Jud. III",
+      "column": "729d",
+      "chunk": 10
+    },
+    {
+      "refKey": "Jude.5",
+      "refDisplay": "Jud. V",
+      "column": "729d",
+      "chunk": 10
+    },
+    {
+      "refKey": "Judg.6.36-Judg.7.22",
+      "refDisplay": "Jud. IX",
+      "refKeyPrinted": "Jude.9",
+      "corrected": true,
+      "correctionNote": "Migne prints (Jud. IX); the locus is Judg.6.36-Judg.7.22 (Vulgate numbering). Victorine B12, 2026-12-25.",
+      "column": "729d",
+      "chunk": 10
+    },
+    {
+      "refKey": "Jude.9",
+      "refDisplay": "Jud. IX",
+      "column": "730a",
+      "chunk": 10
+    },
+    {
+      "refKey": "Jude.10",
+      "refDisplay": "Jud. X",
+      "column": "730b",
+      "chunk": 10
+    },
+    {
+      "refKey": "Jude.10",
+      "refDisplay": "Jud. X",
+      "column": "730b",
+      "chunk": 10
+    },
+    {
+      "refKey": "Jude.12",
+      "refDisplay": "Jud. XII",
+      "column": "730b",
+      "chunk": 10
+    },
+    {
+      "refKey": "Jude.13",
+      "refDisplay": "Jud. XIII",
+      "column": "730b",
+      "chunk": 10
+    },
+    {
+      "refKey": "Jude.15",
+      "refDisplay": "Jud. XV",
+      "column": "730b",
+      "chunk": 10
+    },
+    {
+      "refKey": "Jude.16",
+      "refDisplay": "Jud. XVI",
+      "column": "730c",
+      "chunk": 10
+    },
+    {
+      "refKey": "Jude.16",
+      "refDisplay": "ibid.",
+      "antecedent": "Jud. XVI",
+      "antecedentColumn": "730c",
+      "ibidResolved": true,
+      "column": "730c",
+      "chunk": 10
+    },
+    {
+      "refKey": "1Sam.4.11-1Sam.5.4",
+      "refDisplay": "I Reg. I",
+      "refKeyPrinted": "1Sam.1",
+      "corrected": true,
+      "correctionNote": "Migne prints (I Reg. I); the locus is 1Sam.4.11-1Sam.5.4 (Vulgate numbering). Victorine B12, 2026-12-25.",
+      "column": "730d",
+      "chunk": 10
+    },
+    {
+      "refKey": "1Sam.4.11-1Sam.5.4",
+      "refDisplay": "I Reg. I",
+      "refKeyPrinted": "1Sam.1",
+      "corrected": true,
+      "correctionNote": "Migne prints (I Reg. I); the locus is 1Sam.4.11-1Sam.5.4 (Vulgate numbering). Victorine B12, 2026-12-25.",
+      "column": "730d",
+      "chunk": 10
+    },
+    {
+      "refKey": "1Sam.10",
+      "openEnded": true,
+      "refDisplay": "I Reg. X et seq.",
+      "column": "730d",
+      "chunk": 10
+    },
+    {
+      "refKey": "2Sam.1",
+      "openEnded": true,
+      "refDisplay": "II Reg. I et seq.",
+      "column": "731a",
+      "chunk": 10
+    },
+    {
+      "refKey": "1Kgs.1",
+      "openEnded": true,
+      "refDisplay": "III Reg. I. et seq.",
+      "column": "731a",
+      "chunk": 10
+    },
+    {
+      "refKey": "1Kgs.17",
+      "refDisplay": "III Reg. XVII",
+      "column": "731c",
+      "chunk": 10
+    },
+    {
+      "refKey": "2Kgs.1",
+      "refDisplay": "IV Reg. I",
+      "column": "731c",
+      "chunk": 10
+    },
+    {
+      "refKey": "2Kgs.2",
+      "openEnded": true,
+      "refDisplay": "IV Reg. II et seq.",
+      "column": "731c",
+      "chunk": 10
+    },
+    {
+      "refKey": "1Kgs.22.19",
+      "refDisplay": "Michae. I",
+      "refKeyPrinted": "Mic.1",
+      "corrected": true,
+      "correctionNote": "Migne prints (Michae. I); the locus is 1Kgs.22.19 (Vulgate numbering). Victorine B12, 2026-12-25.",
+      "column": "731d",
+      "chunk": 10
+    },
+    {
+      "refKey": "Isa.1",
+      "openEnded": true,
+      "refDisplay": "Isa. I et seq.",
+      "column": "731d",
+      "chunk": 10
+    },
+    {
+      "refKey": "Matt.3",
+      "refDisplay": "Matth. III",
+      "column": "734b",
+      "chunk": 11
+    },
+    {
+      "refKey": "Eccl.3",
+      "refDisplay": "Eccles. III",
+      "column": "740a",
+      "chunk": 13
+    }
+  ],
+  "fontes": [],
+  "heads": [
+    {
+      "la": "DE VANITATE MUNDI ET RERUM TRANSEUNTIUM USU LIBRI QUATUOR,",
+      "column": "703",
+      "chunk": 0,
+      "en": "ON THE VANITY OF THE WORLD AND THE USE OF PASSING THINGS, FOUR BOOKS,"
+    },
+    {
+      "la": "LIBER PRIMUS",
+      "column": "703",
+      "chunk": 1,
+      "en": "BOOK ONE"
+    },
+    {
+      "la": "LIBER SECUNDUS.",
+      "column": "712a",
+      "chunk": 4,
+      "en": "BOOK TWO."
+    },
+    {
+      "la": "LIBER TERTIUS. Intermissis rebus transeuntibus, inquiritur de divinis. Interloquuntur autem A et R, id est, ut ego interpretor, Anima et Ratio.",
+      "column": "720d",
+      "chunk": 7,
+      "en": "BOOK THREE. Passing things being laid aside, inquiry is made into divine things. The speakers are A and R, that is, as I interpret it, the Soul and Reason."
+    },
+    {
+      "la": "LIBER QUARTUS. De inquisitione mysticae arcae, et de contextu historiae sacrae et profanae, per quam cognoscitur etiam regnorum instabilitas; concluditque, rebus transeuntibus prudenter utendum. Loquitur autem in exordio, ut opinor, Ratio significata per R.",
+      "column": "730a",
+      "chunk": 10,
+      "en": "BOOK FOUR. On the inquiry into the mystical ark, and on the thread of sacred and profane history, through which the instability of kingdoms also is known; and it concludes that passing things must be used prudently. There speaks at the beginning, as I think, Reason, signified by R."
+    }
+  ],
+  "headnotes": [
+    {
+      "la": "Arca autem in longitudine trecentorum cubitorum porrigitur, quia, sicut dictum est,",
+      "en": "Now the ark is stretched out in length to three hundred cubits, because, as has been said,",
+      "column": "717a",
+      "chunk": 5
+    }
+  ],
+  "unparsed": [
+    {
+      "raw": "(Jonae. I, II)",
+      "reason": "unknown-book",
+      "column": "731d",
+      "chunk": 10
+    }
+  ],
+  "proseNotes": []
+}

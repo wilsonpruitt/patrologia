@@ -69,6 +69,11 @@ Plate: PL 176, cols 703-715A, every page read whole on `b54` (1854, which our fi
 - The refrain is Eccl 1:2, 12:8 (*Vanitas vanitatum ... et omnia vanitas*), turned: no locator in print. 11065 has the same words, "vanity of vanities".
 - 0711C *Brevis est etiam vita hominis super terram*: cf. Job 14:1, 5; no locator.
 
+## After the blind read (2026-12-25)
+- **0703D** *etiam si intercurrat*: "by the length of the space ALONE" wants "even if nothing comes between"; the sentence before says it (*nullo etiam foris interveniente obstaculo*). `[cj: nihil]` fired.
+- **0714B** *imo* is itself "at the lowest" (*imum*), so no letter is wanting, only the commas; D. confirms the order at 0714D (*in imo … in medio … in supremo*). The `[cj:]` is withdrawn and the English follows the sense.
+- **0711B** *Quantum vanitas … Quantum mortalitas … tantum*: one sentence in the English. *vanitas* may be *nativitas* (birth, mortality, death), *insanabilis* perhaps *insatiabilis*. No marker.
+
 ## TERMS
 | Latin | English | note |
 |---|---|---|

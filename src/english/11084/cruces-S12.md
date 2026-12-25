@@ -111,6 +111,12 @@ Not taken over: *jucunditas* 0740C is "joyousness" (R1; 11065 "pleasantness", no
 Where the Latin differs, the English differs: 0740B *vanitatem despiciat* (11065 *varietatem*) · *declinare* (11065 *inclinare*, "bend") · *certum ac definitum* (*determinatum*).
 **0740C *felicitatem tamen conferre non possunt*. 11065 at 175.206C prints *facilitatem*, live as "confer ease": this page shows that it is a misprint for *felicitatem*, "happiness".** For whoever next opens 11065.
 
+## After the blind read (2026-12-25)
+- **0732A** *qui placere videbatur Chaldaeis, revelavit*: the comma stands one word late: he revealed his secrets TO the Chaldeans (4 Reg. 20). The English follows the sense; no letter changes.
+- **0733A-B** *Aegyptus reges suos armata tyrannide. Syria vero*: with a comma for the stop every letter stands: Egypt, armed with tyranny, tears (*dilacerant*) its own kings. The `[cj: armat]` is withdrawn.
+- **0738B** *mandaretur*: *mundaretur*, "cleansed": it is Constantine's baptism (*fontem vivum, purificationem, lavacro emundationis*). `[cj:]` fired.
+- **0738A** *dedit manus*: surrendered. **0736A** *viribus*: perhaps *visceribus*. No marker.
+
 ## TERMS
 | Latin | English | note |
 |---|---|---|

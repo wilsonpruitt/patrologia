@@ -21,3 +21,10 @@ Stints: S10, S11, S12, cut at book boundaries where the lengths allow. Then harm
 - **Harmonise (Opus): RUNNING.**
 - **HARMONISED** (0.30M; `HARMONISE.md`, GLOSSARY § R4; 81 changes, seen by the coordinator; two were errors of sense, 0723A and 0706A). 0737B marker set; 0738B none. Eight locator corrections entered (0730B's second *Jud. X* cannot be: the first one beside it is right).
 - **INTEGRATED:** 6 patches in, stamped, aligned, gates OK. ⛔ The Latin is stamped: do not re-chunk 11084. **Blind read (Opus): RUNNING.** Spent before it: 0.22 + 0.96 + 0.30 = 1.48M.
+- **Blind read DONE** (0.23M): 13 findings, all taken (11 with Migne's own variant as the reading); no negation of ours lost, added or reversed. Best: 0732A Hezekiah revealed his secrets TO the Chaldeans (comma); 0738B *mundaretur*, Constantine's baptism. `[cj:]` new 0703D, 0728C, 0738B; withdrawn 0714B, 0733A.
+
+## BUILT LOCALLY 2026-12-25: `site/pl/176/de-vanitate-mundi/`; preflight 13/13; DRAFT About; nine index corrections live. Coordinator viewed the head.
+**MEASURED COST: 1.71M** (setup 0.22 · stints 0.96 · harmonise 0.30 · blind read 0.23) against 1.5M quoted: 113K per 1,000 words. Price dialogues and dense work at 115K.
+- ⚠ Preflight does not run `verify-english`: run it last, after every edit (it caught a marker form here that preflight passed).
+- ⬜ Wilson: DRAFT About → strip → ours → rebuild → ONE deploy (carries 11065 0206C `[cj: felicitatem]`) → push.
+- NEXT: B13 Richard, *De statu interioris hominis* (11544, 17,094 words, PL 196.1115C-1160B; the 1855 printing is on disk): ≈2.0M, own go.

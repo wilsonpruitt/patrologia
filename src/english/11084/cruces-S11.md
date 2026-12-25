@@ -100,6 +100,10 @@ Plate: PL 176, cols 715-730A, every page read whole on `b54` (1854, which our fi
 - 0726A Gen 7:6, order; 7:13 *uxor illius, et tres uxores filiorum ejus*.
 - 0726D (Gen. XIII), of Abram's coming: Gen 11:31, 12:1.
 
+## After the blind read (2026-12-25)
+- **0722A** *quae copulanda illi fuerat*: the creature, not "nature" in *per naturam*. **0726A** *nec sine peccato*: "and yet he was not without sin". **0715D** *considerationem propriam*: of itself.
+- **0728C** *necaverat* [*al. polluerat*]: a slain son cannot kill his mother and reign after her; Migne's variant is the true reading. `[cj:]` fired beside it. **0721A** gloss of *sed*: "nor".
+
 ## TERMS
 | Latin | English | note |
 |---|---|---|
