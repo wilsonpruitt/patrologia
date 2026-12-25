@@ -95,3 +95,6 @@ The heaviest works on love go first, so that the glossary is made where the word
 ## BUILT LOCALLY 2026-12-24: nine pages under `site/pl/175`, `176`, `196`; preflight 13/13; DRAFT Abouts (`ABOUT-DRAFTS.md`); polarity records; RECENT lines; two entries in `citation-corrections.json`. Coordinator viewed 11090, 11541, 11060.
 **MEASURED COST: 3.66M** (setup Sonnet 0.19 · stints 2.29 · harmonise 0.69 · blind reads 0.49; coordinator not counted) against 4.6M estimated. Opus = 91K per 1,000 words. Use that rate for the note-free Victorines.
 - ⬜ Wilson: nine DRAFT Abouts; Hugh's bio sentence on the Magnificat (drop?) → strip DRAFT → rebuild → ONE deploy → push → `englishState: "ours"` ×9 (each its own OK).
+
+## ✅ B1–B9 LIVE 2026-12-24 (Wilson: "Yes to all") — dpl_2Lu5hVhFrdjT773sQzRa72mUtVw9; ours ×9; Abouts as drafted; Hugh's bio without the Magnificat sentence. Pushed.
+- NEXT: B10 on (`translate/VICTORINE-QUEUE.md`), own go; price at about 95K per 1,000 words.

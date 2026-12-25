@@ -1,6 +1,6 @@
-## ▶▶ START HERE — VICTORINES tier B, first run (B1–B9): ✅ BUILT LOCALLY 2026-12-24, preflight 13/13, 3.66M. Not deployed, not pushed
-Record `translate/victorine-b1/RUN.md`; glossary for the later Victorines `translate/victorine-b1/GLOSSARY.md` (§§ A, R1, R2). ⬜ Wilson: read the nine DRAFT Abouts (`translate/victorine-b1/ABOUT-DRAFTS.md`); drop the Magnificat sentence from Hugh's bio?; then strip DRAFT → rebuild → ONE deploy → push → ours ×9.
-NEXT in the queue: B10 on (`translate/VICTORINE-QUEUE.md`), own go. Boethius print proofs ⏸ paused until about 2026-12-31. *Periphyseon* complete and live.
+## ▶▶ START HERE — VICTORINES tier B, first run (B1–B9): ✅ LIVE 2026-12-24 (dpl_2Lu5hVhFrdjT773sQzRa72mUtVw9), ours, pushed. 3.66M
+Record `translate/victorine-b1/RUN.md`; glossary for the later Victorines `translate/victorine-b1/GLOSSARY.md` (§§ A, R1, R2). ⬜ NEXT: B10 on (`translate/VICTORINE-QUEUE.md`), needs its own "which model, and go".
+Boethius print proofs ⏸ paused until about 2026-12-31. *Periphyseon* complete and live.
 
 ## ▶ 2026-12-23 — (1) Eriugena E9 *Periphyseon*: **BOOK I (90011) LIVE** (dpl_1EZnT1S6x2fUhqNJ1ia1FH6fxDkE), ours, pushed cea05599. **BOOK II (90012) LIVE 2026-12-24** (dpl_DSCY7x7Mn8d8bpa9k2NwMBBGQ9JW), ours, pushed. **BOOK III (90013) LIVE 2026-12-24** (dpl_A3bgPqgSVyhaCV3vsj8CJ5Ji9aqU), ours, pushed. Maximus Letters B, C, E in revised Vol. I ✅. ✅ **BOOK IV (90014) LIVE 2026-12-24** (dpl_8KScUaigUzNX2gs46AZCQR6YZ5J2; 5.16M), ours, pushed. ✅ **BOOK V (90015) LIVE 2026-12-24** (dpl_51Uoj4FqcC3nwbYNA5RrwWWiGasa; 7.51M), ours, pushed: ***PERIPHYSEON* COMPLETE.** Record `translate/eriugena-e9-periphyseon/RUN.md`. (2) Boethius in PRINT: ALL SIX proofs done (`~/wroot-press/boethius/`, log in `translate/BOETHIUS-PRINT-PLAN.md`); ⬜ Wilson: read proofs, paragraphing of *On Division* / *On Definition*, diagrams, preface, back covers.
 
