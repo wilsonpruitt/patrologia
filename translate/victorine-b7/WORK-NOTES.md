@@ -12,3 +12,7 @@
 ## After S24 (coordinator, 2026-12-25): binds S25-S28
 - S24's table FOR THE LATER STINTS (`src/english/11072/cruces-S24.md`) binds: titles, heads, lists, the words of the ark. *solium* "throne" in this work: YES. All its markers CONFIRMED (*nec* lost 0624A; *angustum* 0627A; *tres* 0631D; 150½ at 0629B).
 - S26 may still change the fifteen verbs of Book III; S27 follows S26's cruces if they are there.
+
+## After S25 (coordinator): binds S27, S28
+- S25's cruces bind for Book II. All its markers CONFIRMED (*tepore*, *nolumus*, *evomere*: Cassian, Conl. IV 12, proves them). A long borrowed passage may stand elsewhere too: if the Latin suddenly changes its voice, search `sources/pl/tei/`.
+- 0636B *centum cubitorum*: crux only. No marker inside a heading.

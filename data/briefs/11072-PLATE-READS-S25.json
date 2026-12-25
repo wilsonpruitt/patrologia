@@ -1,0 +1,82 @@
+{
+ "_note": "Stint S25, Victorine bundle B16 De arca Noe morali, chunks 0005-0009. b54 = the 1854 printing, which our file follows, read whole by eye against our Latin word, letter and comma; u0176 = the 1879/80 reprint. A reader's pen strokes stand at 633, 637, 639, 641, 645; none was taken for type.",
+ "series": "pl",
+ "volume": 176,
+ "scan": "raw/scans/victorine-b7/b54 (300 dpi)",
+ "second_witness": "raw/scans/victorine-b7/u0176",
+ "page_map": "translate/victorine-b7/PAGE-MAP.tsv",
+ "reads": [
+  {
+   "from": "633A",
+   "to": "634D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c633",
+   "source": "b54 c633.png by eye in six enlarged crops covering the whole width, corners 633/634; u0176 c633.png by eye beside it, except the top of 633 and the foot of 634 (OCR)",
+   "found": "tempererare, in tempore quodam teterrimo, quod volumus, emovere plain in b54; the reprint has temperare, and the other three as b54. No stop after praesentia (the reprint has one). A low mark after concupiscentiae 633C looks like pen; the reprint has no comma. No foot note."
+  },
+  {
+   "from": "635",
+   "to": "636D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c635",
+   "source": "b54 c635.png by eye in six enlarged crops covering the whole width, corners 635/636; u0176 c635.png: 635C-D and 636A-B by eye, the rest by OCR",
+   "found": "Head, list and text as our file, save the italics of list items VIII-X. premit. sed; in nobis diximus without a stop; centum cubitorum; hujus arc ae without a stop. No foot note."
+  },
+  {
+   "from": "637A",
+   "to": "638D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c637",
+   "source": "b54 c637.png by eye in six enlarged crops covering the whole width, corners 637/638; u0176 c637.png read by eye beside it, except words cut at the crop edge",
+   "found": "qua pertinent, adesse, tempore veris, infirmitas in both. teas a battered letter, tuas in the reprint. Terra dicit. with a stop in both. No foot note."
+  },
+  {
+   "from": "639A",
+   "to": "640D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c639",
+   "source": "b54 c639.png by eye in six enlarged crops covering the whole width, corners 639/640; u0176 c639.png by eye beside it, except 639A and 640D (OCR)",
+   "found": "cognosco. with a stop in both (our file a comma: patch). Tres mansiones without a verb, habere opere in both. No foot note."
+  },
+  {
+   "from": "641A",
+   "to": "642D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c641",
+   "source": "b54 c641.png by eye in six enlarged crops covering the whole width, corners 641/642; u0176 c641.png read by eye beside it, except words cut at the crop edge",
+   "found": "red/duntur a line break with the hyphen lost (patch). nostram, et superbiam; supernae directos; ab uno sursum in both. No stop after festivi in either. CAP. IX. with its stop (patch). The reprint leaves out a line at 642C-D (unus liber est ... divina). No foot note."
+  },
+  {
+   "from": "643A",
+   "to": "644D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c643",
+   "source": "b54 c643.png by eye in six enlarged crops covering the whole width, corners 643/644; u0176 c643.png by eye, except the foot of 643 and the top of 644 (OCR)",
+   "found": "ab uno sursum, praestare remedium, quasi dubitationes, quadam sua more in both. repetisset with a broken e (our file repotisset: patch). The reprint leaves out a Deo, alii scripti 643C. No foot note."
+  },
+  {
+   "from": "645A",
+   "to": "646D",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c645",
+   "source": "b54 c645.png by eye in six enlarged crops covering the whole width, corners 643 (printed so, for 645)/646; u0176 c645.png: 645B-C, 646A-C by eye, the rest by OCR",
+   "found": "dediceritis (our file dediceretis: patch). trivus, In secundum (a reader has penned o), quamtumvis, nec minor twice. Book III head and list as our file. No foot note."
+  },
+  {
+   "from": "647A",
+   "to": "647A",
+   "depth": "full",
+   "date": "2026-12-25",
+   "pages": "c647",
+   "source": "b54 c647.png by eye in six enlarged crops covering the whole width, corners 647/648; u0176 by OCR only",
+   "found": "The end of the list (per virtutum plain) and the Prologue, the end of this stint: letter for letter. The rest of the page is S26's. No foot note."
+  }
+ ]
+}
