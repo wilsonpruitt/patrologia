@@ -80,6 +80,7 @@ Plates: archive n504–n511; Google Lyon `LN69JIR37F8C` PA935–PA949, text and 
 - **0942D** *neque purior in nitidis, quam in sordibus incontaminatus*: "nor is it purer in bright things than it is uncontaminated in defilements".
 - **0944B** *manatio*: "manation", as 0920A and 9184. *ipsa videlicet natura … permanente*: "that is, while nature itself remains". **0944D** *morum*: "manners" (0533B, 0544C). **0945A** *obcaecatae per malitiam animae*: "of a soul blinded through malice": now joined to the soul, as in the Latin.
 - **0947A** *semper* with *custodit*: "always keeps".
+- **0948C** (round 13) *ne ei perpetuo noceant*: "harm", as Book III (0684B); was "hurt".
 
 ## TERMS
 ⚑ = may clash.

@@ -20,7 +20,7 @@ Plates: archive n511–n518; Google Lyon `LN69JIR37F8C` PA949–PA963, text and 
 - **0955B** Sadness and pain are not evils: they happen by the most just providence, and punish evil desires.
 - **0955D, 0960A** God punishes in no nature what he made, but what he did not make. Same formula as 0923C, 0943C.
 - **0956B–0957B** No creature can begin to be corrupted. ⚑ **0956D** *nullum eorum … corruptionem nec recipere vel corrumpi posse*: *nullum … nec* is one denial ("none … can receive corruption, nor be corrupted"); A *nec* for *vel*. Not marked: English and Latin say the same.
-- **0957D** *quanto magis illa, quae ad imaginem Dei facta est*: "how much more" of a denial; left as loose as the Latin.
+- **0957D** *quanto magis illa, quae ad imaginem Dei facta est*: *quanto magis* after a denial: "how much less" (R13), as Book I has it (0516B "much less"); "how much more" would say that this substance can be punished.
 - **0959C** *Omne …, quod corrumpi non potest, puniri posse ratio non sinit*: "does not allow that anything … can be punished". "Everything" would say that only some of it cannot (as S33 at 0940B).
 - **0959D–0960A** ⚑ *phantasiae … non omnino non esse intelligendae sunt*: "are to be understood not altogether not to be": they have some being, from natural forms. The will is what is not.
 - **0960B–0961A** Malice, impiety, iniquity perish: the Disciple asks what is then left for torment. **0961B** The vain thoughts remain and burn, in souls whose nature is whole.
@@ -74,6 +74,12 @@ Plates: archive n511–n518; Google Lyon `LN69JIR37F8C` PA949–PA963, text and 
 ## Printing
 - **0952B** *crearet*: the stop stands on the archive copy, not on Lyon or in our file. **0955D** our file *et et a Deo*. **0960D** our file *malefacterum*; *malefactorum* clear on the archive. All in the pending patches.
 - **0954A** *comparant*: comma on Lyon, a point on the archive (worn).
+
+## Changed in round 13 (GLOSSARY § R13 stands over TERMS below)
+- One word for each term, as Books I–IV: *defectus* "failing" (0953D twice, 0955A twice, 0959C; was "defect") · *largitas* "largess" (0949B, 0951D; was "bounty") · *gratia largiente* "by the bestowing of grace" (0950C; "lavish" is for 0903A only, § R12) · *nocere, nocivus* "harm, harmful" (0950C, 0952C, 0960B twice; was "hurt"), the sentence *turpitudo turpis est, nec malitia nocet, nec error errat* being Book III's (0684B) · *plenitudo* "fullness" (0958C) · *exprimi* "be expressed" (0959D, as 0962C).
+- *rationalis (sensibilis) creatura* with the article, "the rational creature": 0949A, 0952A twice, 0958B, 0958C, 0959C; 0963D *totius … creaturae* "of the whole … creature".
+- **0952A** *in omnibus omnia* "all things in all" (§ R6). **0954B** *male meriti* "deserved ill". **0957C, 0962A** *negarit* "would deny". **0957D** "how much less". **0963D** *in omnibus* "in all", as 0970A.
+- *collatio* "collation" stands at 0953C–D only, beside *comparatio*; elsewhere "comparison". "iniquitous" stands: he argues from *iniquitas*.
 
 ## TERMS
 ⚑ = may clash.

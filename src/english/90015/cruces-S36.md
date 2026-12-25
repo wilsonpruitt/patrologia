@@ -8,7 +8,7 @@ Plates: archive n527–n534; Google Lyon `LN69JIR37F8C` PA977–PA991, text and 
 
 ## The negatives, and what remains
 - ⚑ **0992B** *Verbum caro factum non amiserat quod erat*: our file has *nos,* for *non*, so that the Word would have lost what it was. *non* on the archive and on Michigan, and in Hilary in Migne. Patch; the English has the denial.
-- **0979A** *si absque mora, postquam creatus est, non peccaret*: "if without delay … he had not sinned": the denial falls on "sinned without delay". Man was not long in Paradise; he sinned at once.
+- **0979A** *si absque mora, postquam creatus est, non peccaret*: "if he had not sinned without delay" (R13): the denial falls on "sinned without delay". Man was not long in Paradise; he sinned at once.
 - **0979D** *Non enim aliud est resurgere, aliud redire*: one denial over the pair. To rise again and to return are the same.
 - **0981D** *in nullo invenit, absque peccato, quod non acceperit, ita in nullo reliquit, quod non redemerit*: two denials in each half: he received everything he found, but sin; he redeemed everything he left. "Anything, sin apart, which he did not receive".
 - **0982C** *Extra quam quid esse posset, intra quam quid esse non valeret*: a question of two parts: nothing could be outside it, nothing would fail to be within it. *nec error errat*: he means that none of it harms the house.
@@ -63,6 +63,15 @@ Plates: archive n527–n534; Google Lyon `LN69JIR37F8C` PA977–PA991, text and 
 - **0979D** our file *resurgere, surgere*; **0992A** *Ego, autem*; **0992B** *nos,*: patches. **0981C** *thymiamitis*, **0986B** *lego.*, **0989C** *Propheticus*: Lyon and our file against the other copies; no patch, the English follows the sense.
 - **0981C** VL 8 (*in* om. A): the key is not inked on four copies; a blank of its width stands after *veluti in* (*interiora interiorum*). Not placed.
 - VL as printed, defective: n530 key 4 *Sic CF occidunt* (the text has *accedunt*: one expects *Sic A; CF*); n533 key 1 *Sic CF; efficitur* (the *A* is missing).
+
+## Changed in round 13 (GLOSSARY § R13 stands over TERMS below)
+- **0978D** *qui non solam ipsam restaurationem … perspicit*: "which sees clearly not only the restoration itself generally, but also the beatitude" ("not only" had stood before the verb).
+- **0979A** "if he had not sinned without delay"; "given to be understood". **0979C** *nunquid non … tractat? Profecto*: "does he not treat …? Assuredly he does". **0979D** *Expone* "Expound". **0980B** *videntur velle* "seem to mean", as *volunt* 0979D.
+- **0982C** as 0950C and Book III. **0983A** *conjicitur* "conjectured", as every Book. **0984A** *disparari* "be disparate", as 0972D.
+- **0985A** *largitas* "largess". **0986B** *caduca* "perishable", as Book II and 0969C.
+- **0987B** *neque ex tribus conjunctum* "not joined out of three". **0987C** *omnia in omnibus Deus erit* "all things in all"; *non silet* "is not silent" ("pass over" is the word of the return). **0988A** *communem eandemque gloriam et virtutem … futuram*: "is going to be common and the same".
+- ⚑ **0989B** *in novitatem quandam certa perhibetur restauratio*: "a restoration of them into a certain newness is held as certain" (*certus* is never bare "a certain", § R7). **0989C** *conditionis* "founding" ("foundation" is not in the list). **0992A** "of the great and most skilful inquirer …, and most copious expositor": "a man" and "at once" are not in the Latin.
+- Kept: *extremus* "outermost" of the porches, "extreme" elsewhere; *simul* "together" of persons, "at once" of time.
 
 ## TERMS
 ⚑ = may clash.

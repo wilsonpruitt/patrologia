@@ -69,6 +69,15 @@ Plates: archive n518, n519, n520, n523–n527 (the leaf numbers jump after n520,
 - **0975B** *occurit* (Lyon, our file), *occurrit* (archive): our file kept. **0969B** *dubitarit*: an *r* worn on Lyon, sound on the sense; col. 969 clipped on the archive there. **0972A** note 11 *posssent* with three *s* on both copies: copied so.
 - **0976A** note 11 (*A in eis*): no key in the text on either copy. The only *eis* between keys 10 and 12 is in *quod eis boni bene*. Not placed.
 
+## Changed in round 13 (GLOSSARY § R13 stands over TERMS below)
+- **0964C** *extra quam omne … egredi non potest*: "outside which nothing … can go out"; "everything … cannot go out" can be read as "not everything can". *ultra omnem intellectum* "beyond every intellect", as Books I–V.
+- **0965B** "unhurt by the powers of thy contemplation" read as though the powers might hurt: reordered ("by the powers of thy contemplation, unhurt and in no way held").
+- ⚑ **0976C** *in nullo eorum natura punietur, sed libido*: "in none of them will nature be punished, but lust" (*eorum* with *nullo*: pagans, Jews, other nations); was "in nothing will their nature be punished". So 0968D, 0923C.
+- **0976D** *quae sibi futura fingunt* "which they feign will be theirs", as 0949D, 0950A. "false gods" with a small letter, though the print has *Deorum*.
+- **0978B** "either in the whole or in the part": the third denial of the Latin (*ejusve … nec … nec*) only divides the first.
+- *dixerit, dubitarit* of what might be said: "would say" (0966D, 0974C, 0974D), "will doubt" (0969B), as Books I–III. **0967C** *quietus* "at repose". **0969A** "so is it of no baseness".
+- Kept: *titubare* "falter" at 0974C only, beside *vacillare* "waver" (Book III has "falter", 0677D); *ingenium* "wit" (0627A, 0717A); *securus* "free of care".
+
 ## TERMS
 ⚑ = may clash.
 

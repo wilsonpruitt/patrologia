@@ -674,3 +674,31 @@ New or changed rows only. §§ R2–R11 stand otherwise. These override the TERM
 | Rom 8:29 · Matt 11:27 · 1 Cor 13:12 | foreknew and **predestined** · no one … **but** the Son · through a mirror and in an enigma |
 
 **Commas:** none before a defining relative, though the Latin prints them.
+
+## R13. BOOK V, THIRD PART (round-13 harmoniser, 2026-12-24; chunks 0028–0040). S37–S38 and R14 follow this
+New or changed rows only. §§ R2–R12 stand otherwise. These override the TERMS tables in `cruces-S34`–`S36.md`. Reasons: `HARMONISE-R13.md`.
+
+| Latin | English |
+|---|---|
+| ***nocere, nocivus*** · *obesse* | **harm, harmful** (never "hurt"; Book III) · hurt |
+| *nullius turpitudo turpis est, nec malitia nocet, nec error errat* | no one's baseness is base, nor does malice harm, nor does error err |
+| ***defectus*** | **failing** (0931C–0934B, of Dionysius, keep "defect") |
+| ***largitas*** · *largiri, largitor* | **largess** · bestow, bestower |
+| *collatio* · beside *comparatio* (0953C–D only) | comparison · collation |
+| *plenitudo* · *caducus* · *conjicere* · *exprimi* (in memory, sense) | fullness · perishable · conjecture · be expressed |
+| ***rationalis, sensibilis, intellectualis creatura*** | **the** rational … creature, always with the article |
+| *titubare* beside *vacillare* · otherwise | falter, waver · waver |
+| *iniquus* (Ps 103:35 and where he argues from *iniquitas*) · otherwise | iniquitous · unjust |
+| *disparari* · *disgregare* · *coadunari* · *evacuare* | be disparate · sever · be co-unified · empty out |
+| *extremus* (the porches of the temple) · otherwise | outermost · extreme |
+| *simul* (of persons) · (of time, of sight) | together · at once |
+| *immutare* · *transitio* · *innovatio, novitas* · *antiquitas* | change · transition · renewal, newness · ancient state |
+| *securus* · *ingenium* · *redarguere* · *conversatio* · *vituperare* | free of care · wit · convict, "refute" a speaker · way of life · dispraise |
+| *quietus* · *requies* · *quies* | at repose · rest · repose |
+| *exponere* · *quid volunt (interpretationes)* · *non silere* | expound · what they mean · be not silent ("pass over" is only *transire*) |
+| *certa perhibetur* (0989B) · *conditio visibilis* | is held as certain · the visible founding |
+| *quanto magis* after a denial | how much less |
+| *dixerit, negarit, dubitarit* (what might be said) | would say, would deny, will doubt; *si quis dixerit* "if anyone shall have said" |
+| *in nullo … nihil … omne non potest* | "in no one / none of them", "nothing … can": never "everything … cannot" |
+| 1 Cor 2:9 (0972D) | neither eye has seen, nor ear heard, nor has it ascended into the heart of man |
+| 1 Cor 15:51 · 15:43–44 | We shall all indeed rise again, but we shall not all be changed · It is sown in contumely, it shall rise in glory … An animal body is sown, a spiritual body shall rise |
