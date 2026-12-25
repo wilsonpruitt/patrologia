@@ -1,0 +1,4 @@
+# 11528 *Benjamin minor*: pending TEI patches, stint S17 (2026-12-25), cols 0016B-0032A
+**None.** No word, letter or comma of our file was found to differ from the 1855 plate (`s262`) in this range.
+
+**Migne's own type, not to be patched** (s262 and 1880 alike): 0017C *filiis Balae dicta* · 0018C *patientiae. Aser* · 0019B *abstinentia, videlicet et* · 0019C *adversa formidare* · 0020A *imperfectionem* · 0020B *modestia* · 0020C *perversae*, *desideria* · 0021C *ad tumorem non ad timorem* · 0022C *exercitium*, *Gad ad civitatem* · 0023B *insidiatur, mundi ... persequitur, mundana* · 0024C *Quod enim putamus* · 0027A *(I Cor. XII)* · 0028B *ad bona necessitatem* · 0028C *poterat. Illam* · 0030B *centum quinquaginta* · 0030C *formidinis* · 0031A *(quos quasi*, *delinquentes, persequi* · 0032A *punire*.
