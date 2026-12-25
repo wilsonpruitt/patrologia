@@ -1,0 +1,748 @@
+{
+  "generated": "scripts/index-work.mjs",
+  "workIdno": 6014,
+  "textIdno": 11054,
+  "title": "Adnotationes in Pentateuchon",
+  "authors": [
+    "Hugo de S. Victore"
+  ],
+  "authorsDisplay": [
+    "Hugh of Saint Victor"
+  ],
+  "series": "pl",
+  "volume": 175,
+  "colFirst": "29a",
+  "colLast": "86d",
+  "counts": {
+    "scripture": 11,
+    "fontes": 107,
+    "heads": 17,
+    "headnotes": 1,
+    "unparsed": 0
+  },
+  "scripture": [
+    {
+      "refKey": "Eccl.18",
+      "refDisplay": "Eccl. XVIII",
+      "column": "33b",
+      "chunk": 1
+    },
+    {
+      "refKey": "Gen.2",
+      "refDisplay": "Gen. II",
+      "column": "33c",
+      "chunk": 1
+    },
+    {
+      "refKey": "Eccl.1",
+      "refDisplay": "Eccl. I, III.",
+      "column": "34b",
+      "chunk": 1
+    },
+    {
+      "refKey": "Eccl.3",
+      "refDisplay": "Eccl. I, III.",
+      "column": "34b",
+      "chunk": 1
+    },
+    {
+      "refKey": "Gen.1",
+      "refDisplay": "Gen. I",
+      "column": "34c",
+      "chunk": 1
+    },
+    {
+      "refKey": "Ps.148",
+      "refDisplay": "Psal. CXLVIII",
+      "column": "35a",
+      "chunk": 2
+    },
+    {
+      "refKey": "Gen.2",
+      "refDisplay": "Gen. II.",
+      "column": "38a",
+      "chunk": 3
+    },
+    {
+      "refKey": "John.1",
+      "refDisplay": "Joan. I",
+      "column": "42b",
+      "chunk": 5
+    },
+    {
+      "refKey": "Isa.38.1",
+      "refDisplay": "Isa. XXVIII",
+      "refKeyPrinted": "Isa.28",
+      "corrected": true,
+      "correctionNote": "Migne prints (Isa. XXVIII); the locus is Isa.38.1 (Vulgate numbering). Victorine B14, 2026-12-25.",
+      "column": "46a",
+      "chunk": 6
+    },
+    {
+      "refKey": "Ps.86.1",
+      "refDisplay": "Psal. LXVIII",
+      "refKeyPrinted": "Ps.68",
+      "corrected": true,
+      "correctionNote": "Migne prints (Psal. LXVIII); the locus is Ps.86.1 (Vulgate numbering). Victorine B14, 2026-12-25.",
+      "column": "65b",
+      "chunk": 12
+    },
+    {
+      "refKey": "Ps.147",
+      "refDisplay": "Psal. CXLVII",
+      "column": "86d",
+      "chunk": 20
+    }
+  ],
+  "fontes": [
+    {
+      "raw": "GEN. III.",
+      "column": "41b",
+      "chunk": 5
+    },
+    {
+      "raw": "GEN. IV.",
+      "column": "44a",
+      "chunk": 6
+    },
+    {
+      "raw": "GEN. V.",
+      "column": "45b",
+      "chunk": 6
+    },
+    {
+      "raw": "GEN. VI.",
+      "column": "45d",
+      "chunk": 6
+    },
+    {
+      "raw": "GEN. VII.",
+      "column": "47a",
+      "chunk": 6
+    },
+    {
+      "raw": "GEN. VIII.",
+      "column": "47b",
+      "chunk": 7
+    },
+    {
+      "raw": "GEN. IX.",
+      "column": "48a",
+      "chunk": 7
+    },
+    {
+      "raw": "GEN. X.",
+      "column": "48d",
+      "chunk": 7
+    },
+    {
+      "raw": "GEN. XI.",
+      "column": "49b",
+      "chunk": 7
+    },
+    {
+      "raw": "GEN. XII.",
+      "column": "50b",
+      "chunk": 7
+    },
+    {
+      "raw": "Luc. ult.",
+      "column": "50c",
+      "chunk": 7
+    },
+    {
+      "raw": "GEN. XIII.",
+      "column": "51a",
+      "chunk": 7
+    },
+    {
+      "raw": "GEN. XIV.",
+      "column": "51b",
+      "chunk": 8
+    },
+    {
+      "raw": "GEN. XV.",
+      "column": "51c",
+      "chunk": 8
+    },
+    {
+      "raw": "GEN. XVII.",
+      "column": "51c",
+      "chunk": 8
+    },
+    {
+      "raw": "GEN. XVIII.",
+      "column": "51d",
+      "chunk": 8
+    },
+    {
+      "raw": "GEN. XIX.",
+      "column": "52a",
+      "chunk": 8
+    },
+    {
+      "raw": "GEN. XX.",
+      "column": "52b",
+      "chunk": 8
+    },
+    {
+      "raw": "GEN. XXI.",
+      "column": "53a",
+      "chunk": 8
+    },
+    {
+      "raw": "GEN. XXII.",
+      "column": "53a",
+      "chunk": 8
+    },
+    {
+      "raw": "GEN. XXIII.",
+      "column": "53b",
+      "chunk": 8
+    },
+    {
+      "raw": "GEN. XXIV.",
+      "column": "53c",
+      "chunk": 8
+    },
+    {
+      "raw": "GEN. XXV.",
+      "column": "54b",
+      "chunk": 8
+    },
+    {
+      "raw": "GEN. XXVI.",
+      "column": "54c",
+      "chunk": 8
+    },
+    {
+      "raw": "GEN. XXVII.",
+      "column": "54c",
+      "chunk": 9
+    },
+    {
+      "raw": "GEN. XXVIII.",
+      "column": "55b",
+      "chunk": 9
+    },
+    {
+      "raw": "GEN. XXIX.",
+      "column": "55c",
+      "chunk": 9
+    },
+    {
+      "raw": "GEN. XXX.",
+      "column": "55d",
+      "chunk": 9
+    },
+    {
+      "raw": "GEN. XXXI.",
+      "column": "56a",
+      "chunk": 9
+    },
+    {
+      "raw": "GEN. XXXIII.",
+      "column": "56a",
+      "chunk": 9
+    },
+    {
+      "raw": "GEN. XXXIV.",
+      "column": "56b",
+      "chunk": 9
+    },
+    {
+      "raw": "GEN. XXXV.",
+      "column": "56b",
+      "chunk": 9
+    },
+    {
+      "raw": "GEN. XXXVI.",
+      "column": "56b",
+      "chunk": 9
+    },
+    {
+      "raw": "GEN. XXXVII.",
+      "column": "56d",
+      "chunk": 9
+    },
+    {
+      "raw": "GEN. XXXVIII.",
+      "column": "57b",
+      "chunk": 9
+    },
+    {
+      "raw": "GEN. XXXIX.",
+      "column": "57c",
+      "chunk": 9
+    },
+    {
+      "raw": "GEN. XL.",
+      "column": "57c",
+      "chunk": 9
+    },
+    {
+      "raw": "GEN. XLI.",
+      "column": "57d",
+      "chunk": 9
+    },
+    {
+      "raw": "GEN. XLII.",
+      "column": "58a",
+      "chunk": 9
+    },
+    {
+      "raw": "GEN. XLIII.",
+      "column": "58b",
+      "chunk": 9
+    },
+    {
+      "raw": "GEN. XLIV.",
+      "column": "58b",
+      "chunk": 10
+    },
+    {
+      "raw": "GEN. XLV.",
+      "column": "58c",
+      "chunk": 10
+    },
+    {
+      "raw": "GEN. XLVI.",
+      "column": "58c",
+      "chunk": 10
+    },
+    {
+      "raw": "GEN. XLVIII.",
+      "column": "58d",
+      "chunk": 10
+    },
+    {
+      "raw": "GEN. XLIX.",
+      "column": "59a",
+      "chunk": 10
+    },
+    {
+      "raw": "GEN. L.",
+      "column": "61a",
+      "chunk": 10
+    },
+    {
+      "raw": "EXOD. I.",
+      "column": "61c",
+      "chunk": 11
+    },
+    {
+      "raw": "EXOD. II.",
+      "column": "62a",
+      "chunk": 11
+    },
+    {
+      "raw": "EXOD. III.",
+      "column": "62a",
+      "chunk": 11
+    },
+    {
+      "raw": "EXOD. IV.",
+      "column": "62c",
+      "chunk": 11
+    },
+    {
+      "raw": "EXOD. V.",
+      "column": "63a",
+      "chunk": 11
+    },
+    {
+      "raw": "EXOD. VI.",
+      "column": "63a",
+      "chunk": 11
+    },
+    {
+      "raw": "EXOD. VII.",
+      "column": "63c",
+      "chunk": 11
+    },
+    {
+      "raw": "EXOD. VIII.",
+      "column": "63d",
+      "chunk": 11
+    },
+    {
+      "raw": "EXOD. X.",
+      "column": "63d",
+      "chunk": 11
+    },
+    {
+      "raw": "EXOD. XI.",
+      "column": "64a",
+      "chunk": 11
+    },
+    {
+      "raw": "EXOD. XII.",
+      "column": "64a",
+      "chunk": 11
+    },
+    {
+      "raw": "EXOD. XIII.",
+      "column": "65a",
+      "chunk": 11
+    },
+    {
+      "raw": "EXOD. XIV.",
+      "column": "65a",
+      "chunk": 12
+    },
+    {
+      "raw": "EXOD. XV.",
+      "column": "65c",
+      "chunk": 12
+    },
+    {
+      "raw": "EXOD. XVI.",
+      "column": "66a",
+      "chunk": 12
+    },
+    {
+      "raw": "EXOD. XVII.",
+      "column": "66b",
+      "chunk": 12
+    },
+    {
+      "raw": "EXOD. XVIII.",
+      "column": "66c",
+      "chunk": 12
+    },
+    {
+      "raw": "EXOD. XIX.",
+      "column": "66d",
+      "chunk": 12
+    },
+    {
+      "raw": "EXOD. XX.",
+      "column": "67d",
+      "chunk": 12
+    },
+    {
+      "raw": "EXOD. XXI.",
+      "column": "68d",
+      "chunk": 12
+    },
+    {
+      "raw": "EXOD. XXII.",
+      "column": "68d",
+      "chunk": 13
+    },
+    {
+      "raw": "EXOD. XXIII.",
+      "column": "69a",
+      "chunk": 13
+    },
+    {
+      "raw": "EXOD. XXIV.",
+      "column": "69a",
+      "chunk": 13
+    },
+    {
+      "raw": "EXOD. XXV.",
+      "column": "69d",
+      "chunk": 13
+    },
+    {
+      "raw": "EXOD. XXVI.",
+      "column": "70b",
+      "chunk": 13
+    },
+    {
+      "raw": "EXOD. XXVII.",
+      "column": "70d",
+      "chunk": 13
+    },
+    {
+      "raw": "Supra, cap. XX.",
+      "column": "71c",
+      "chunk": 13
+    },
+    {
+      "raw": "EXOD. XXVIII.",
+      "column": "71d",
+      "chunk": 13
+    },
+    {
+      "raw": "EXOD. XXIX.",
+      "column": "72b",
+      "chunk": 14
+    },
+    {
+      "raw": "EXOD. XXX.",
+      "column": "72c",
+      "chunk": 14
+    },
+    {
+      "raw": "EXOD. XXXI.",
+      "column": "72d",
+      "chunk": 14
+    },
+    {
+      "raw": "EXOD. XXXII.",
+      "column": "72d",
+      "chunk": 14
+    },
+    {
+      "raw": "EXOD. XXXIII.",
+      "column": "73c",
+      "chunk": 14
+    },
+    {
+      "raw": "LEVIT. I.",
+      "column": "77c",
+      "chunk": 17
+    },
+    {
+      "raw": "LEVIT. II.",
+      "column": "78a",
+      "chunk": 17
+    },
+    {
+      "raw": "LEVIT. III.",
+      "column": "78d",
+      "chunk": 17
+    },
+    {
+      "raw": "LEVIT. IV.",
+      "column": "79b",
+      "chunk": 17
+    },
+    {
+      "raw": "LEVIT. V.",
+      "column": "80a",
+      "chunk": 18
+    },
+    {
+      "raw": "LEVIT. VI.",
+      "column": "81c",
+      "chunk": 18
+    },
+    {
+      "raw": "LEVIT. VII.",
+      "column": "81c",
+      "chunk": 18
+    },
+    {
+      "raw": "LEVIT. VIII.",
+      "column": "82a",
+      "chunk": 18
+    },
+    {
+      "raw": "LEVIT. IX.",
+      "column": "82c",
+      "chunk": 18
+    },
+    {
+      "raw": "LEVIT. XI.",
+      "column": "82d",
+      "chunk": 18
+    },
+    {
+      "raw": "LEVIT. XIV.",
+      "column": "83a",
+      "chunk": 18
+    },
+    {
+      "raw": "LEVIT. XV.",
+      "column": "83a",
+      "chunk": 18
+    },
+    {
+      "raw": "LEVIT. XVI.",
+      "column": "83b",
+      "chunk": 18
+    },
+    {
+      "raw": "LEVIT. XVII.",
+      "column": "83b",
+      "chunk": 18
+    },
+    {
+      "raw": "LEVIT. XVIII.",
+      "column": "83c",
+      "chunk": 18
+    },
+    {
+      "raw": "LEVIT. XIX.",
+      "column": "83c",
+      "chunk": 18
+    },
+    {
+      "raw": "LEVIT. XX.",
+      "column": "83c",
+      "chunk": 19
+    },
+    {
+      "raw": "LEVIT. XXII.",
+      "column": "83d",
+      "chunk": 19
+    },
+    {
+      "raw": "LEVIT. XXIII.",
+      "column": "83d",
+      "chunk": 19
+    },
+    {
+      "raw": "LEVIT. XXVI. LEVIT. XXVII.",
+      "column": "84b",
+      "chunk": 19
+    },
+    {
+      "raw": "NUM. XIV.",
+      "column": "84c",
+      "chunk": 19
+    },
+    {
+      "raw": "NUM. XVIII.",
+      "column": "84d",
+      "chunk": 19
+    },
+    {
+      "raw": "NUM. XXI.",
+      "column": "84d",
+      "chunk": 19
+    },
+    {
+      "raw": "NUM. XXIV.",
+      "column": "85d",
+      "chunk": 19
+    },
+    {
+      "raw": "DEUT. III.",
+      "column": "86a",
+      "chunk": 20
+    },
+    {
+      "raw": "DEUT. XXII.",
+      "column": "86b",
+      "chunk": 20
+    },
+    {
+      "raw": "DEUT. XXVII.",
+      "column": "86b",
+      "chunk": 20
+    },
+    {
+      "raw": "DEUT. XXIX.",
+      "column": "86c",
+      "chunk": 20
+    }
+  ],
+  "heads": [
+    {
+      "la": "ADNOTATIONES ELUCIDATORIAE IN PENTATEUCHON, QUORUM HAEC SUNT CAPITA:",
+      "column": "29a",
+      "chunk": 0,
+      "en": "ELUCIDATORY NOTES ON THE PENTATEUCH, OF WHICH THESE ARE THE CHAPTERS:"
+    },
+    {
+      "la": "CAP. I.-- In Prologum divi Hieronymi in Pentateuchon adnotationes elucidatoriae.",
+      "column": "29a",
+      "chunk": 0,
+      "en": "CHAPTER I.-- Elucidatory notes on the Prologue of Saint Jerome to the Pentateuch."
+    },
+    {
+      "la": "CAP. II.-- De nomine primi libri Pentateuchi.",
+      "column": "32b",
+      "chunk": 1,
+      "en": "CHAPTER II.-- On the name of the first book of the Pentateuch."
+    },
+    {
+      "la": "CAP. III.-- Quod scribendo Genesim Moyses fuit historiographus et propheta; et quod duo sint in ea attendenda, utpote veritas rerum gestarum, et forma verborum.",
+      "column": "32c",
+      "chunk": 1,
+      "en": "CHAPTER III.-- That in writing Genesis Moses was a historiographer and a prophet; and that two things are to be attended to in it, namely the truth of the things done, and the form of the words."
+    },
+    {
+      "la": "CAP. IV.-- Quae sit intentio Moysi in Genesi, et an simul omnia creata sint.",
+      "column": "33a",
+      "chunk": 1,
+      "en": "CHAPTER IV.-- What the intention of Moses is in Genesis, and whether all things were created at once."
+    },
+    {
+      "la": "CAP. V.-- De materia prima, quando, et ubi, et qualis creata sit.",
+      "column": "34a",
+      "chunk": 1,
+      "en": "CHAPTER V.-- On the first matter, when, and where, and of what kind it was created ."
+    },
+    {
+      "la": "CAP. VI.-- De operibus sex dierum distinctis.",
+      "column": "34c",
+      "chunk": 2,
+      "en": "CHAPTER VI.-- On the works of the six days distinguished ."
+    },
+    {
+      "la": "CAP. VII.-- Adnotationes elucidatoriae tam verborum quam sententiarum Geneseos, per singula fere, uti ea adnotabimus, capita.",
+      "column": "35d",
+      "chunk": 3,
+      "en": "CHAPTER VII.-- Elucidatory notes both on the words and on the meanings of Genesis, through almost every chapter, as we shall note them ."
+    },
+    {
+      "la": "CAP. VIII. Sequuntur ejusdem Adnotatiunculae elucidatoriae in Exodum.",
+      "column": "61b",
+      "chunk": 11,
+      "en": "CHAPTER VIII. There follow the elucidatory little notes of the same author on Exodus."
+    },
+    {
+      "la": "SEQUUNTUR ADNOTATIUNCULAE EJUSDEM IN LEVITICUM, QUARUM HAEC SUNT CAPITA:",
+      "column": "74a",
+      "chunk": 14,
+      "en": "THERE FOLLOW THE LITTLE NOTES OF THE SAME AUTHOR ON LEVITICUS, OF WHICH THESE ARE THE CHAPTERS:"
+    },
+    {
+      "la": "CAP. I et IX.-- De nomine Levitici, et caeteris jam dictis.",
+      "column": "74b",
+      "chunk": 14,
+      "en": "CHAPTER I and IX.-- On the name of Leviticus, and the other things already said."
+    },
+    {
+      "la": "CAP. II et X.-- De sacrificiis, oblatione et libatione.",
+      "column": "74c",
+      "chunk": 15,
+      "en": "CHAPTER II and X.-- On sacrifices, oblation and libation."
+    },
+    {
+      "la": "CAP. III et XI.-- De personis a quibus fiunt praedicta.",
+      "column": "75d",
+      "chunk": 15,
+      "en": "CHAPTER III and XI.-- On the persons by whom the aforesaid are done."
+    },
+    {
+      "la": "CAP. IV et XII.-- De temporibus et causis in eis offerendi.",
+      "column": "76a",
+      "chunk": 16,
+      "en": "CHAPTER IV and XII.-- On the times and the causes of offering in them."
+    },
+    {
+      "la": "CAP. V et XIII.-- De locis, causis et expositione litterali Levitici.",
+      "column": "77c",
+      "chunk": 17,
+      "en": "CHAPTER V and XIII.-- On the places, the causes and the literal exposition of Leviticus."
+    },
+    {
+      "la": "CAP. XIV.-- Adnotatiunculae elucidatoriae in Numeros.",
+      "column": "84c",
+      "chunk": 19,
+      "en": "CHAPTER XIV.-- Elucidatory little notes on Numbers."
+    },
+    {
+      "la": "CAP. XV. Adnotatiunculae in Deuteronomion itidem mancae, et nescio quo pacto, interceptae.",
+      "column": "86a",
+      "chunk": 20,
+      "en": "CHAPTER XV. Little notes on Deuteronomy, maimed likewise, and, I know not how, cut off."
+    }
+  ],
+  "headnotes": [
+    {
+      "la": "*[n: (EXOD. XXVI.)] Opere plumario.* AUGUSTINUS",
+      "en": "*[n: (EXOD. XXVI.)] In feather-work, opere plumario.* AUGUSTINE",
+      "column": "70b",
+      "chunk": 13
+    }
+  ],
+  "unparsed": [],
+  "proseNotes": []
+}

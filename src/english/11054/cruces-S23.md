@@ -140,3 +140,10 @@ Roman lemmata (roman in English too): 78B Lev. 2:5 *oblatio de sartagine* · 82D
 **Brackets of the edition,** now English: 80C "[ill]" · 84D "[father]" · 85D "[fallen]". The brackets that give another form of a name stay.
 **Punctuation mended against the print:** 72D *etc. et in ascensu* capital · 73A *permansisse? unde* colon · 84B *mensis fit? quia* comma: this replaces "the mark is kept" above · 84C *ad hominem, etiam si* and *redimi, etsi* semicolons · 84D *intelligenda est. In qua* comma.
 **78B** Latin chunk and English both have מימר now: closed.
+
+## BLIND READ, 2026-12-25 (over the lines above where they differ)
+- **78A** *et pede*: `[cj: et pedes]` set, against R7: the four things joined to the head, and Lev. 1:9.
+- **81D** *Qui fuerit immundus*: now `[cj: mundus]`, like its twin.
+- **82C** the three offerings are kept apart by semicolons.
+- **83A** *Per contractum*: perhaps *contactum*. Not marked. **85C** *qui Seon*: *quia*, so in the English.
+- **86C** *in gravitate*: `[var:]` set (Vulg. *pravitate*).

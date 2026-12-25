@@ -119,3 +119,11 @@ Roman lemmata (roman in English too): 45B Gen. 4:26 *Iste coepit invocare* · 46
 **Brackets of the edition:** 46B [amato] is now "[for a thing loved]". No Latin is left standing in an English sentence.
 **Punctuation mended against the print:** 45C *restaurabitur, quod* colon · 45C commas round "when he was five hundred years old" · 52A *praesens: a Domino* no colon · 56B *antiquos, licet* colon · 56C *quod modo dicit: Reges* full stop: *Reges* is the next lemma, and its gloss is the burning of the law.
 **Kept:** 47C and 57C, markers, confirmed. 47C counted again: the flooding begins on 17 or 18 of the second month, so its tenth month begins on 17 or 18 of the ELEVENTH. By the same count *vicesimus dies noni mensis* should be about the fourteenth. 55B, 53D, 50C, 55D cruxes only. *Luxa* 55B and *Luza* 58D are one city, as printed.
+
+## BLIND READ, 2026-12-25 (over the lines above where they differ)
+- **44C** *septuplum puniatur*: Cain, in the first exposition; named.
+- **45B** *convenit eas*: "took them to task" (42B *convenire de culpa*).
+- **50C** *Eliseus ligatus*: `[cj: legatis]` set, "to the envoys". The blind reader proposed *legatus*, "as an envoy". Elisha was not bound.
+- **51C** *Leva manum*: `[cj: Levo]` set; Abram swears.
+- **52A** *Dominus judicans, a Domino imperante*: gloss, not Scripture; italics as printed.
+- **55B** *non imperfectionem*: `[cj: non in perfectionem]` set. **55D** *de facto*: `[cj: de furto]` set (Gen. 30:33).

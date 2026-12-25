@@ -144,3 +144,8 @@ Roman lemmata (roman in English too): 64B Exod. 12:4 *Assumet vicinum* · 67A Ex
 **A gloss made to fit its lemma:** 59D "because he was the son of a handmaid" set beside "this man" · 63D "serving the magicians" (*illis*) · 65B "the same cloud" (*per eadem*).
 **Brackets of the edition:** 70C [auriphrygium] is now "[orphrey]".
 **Punctuation mended against the print:** 58C *scientia:* question mark · 59B *praelatio, Donec* stop · 61B *egressus est lapis* comma, twice · 62A *Crepidinem* comma · 63B *quod jurat, ita* semicolon · 64A *etc., quod dicit, Dominum* colon, no comma · 64B *Tolletis, et haedum* no comma · 64C above · 65D *ibi. Formatis* colon · 66A *dimiserunt, quaedam* no comma · 66D *hoc modo. Respondit* colon · 70B *circuli modo* colon · 70D, 71A *habetur. Facies* colon · 70D *Lebetas* small letter · 72B *tempore, Tunicam* stop.
+
+## BLIND READ, 2026-12-25 (over the lines above where they differ)
+- **60C-D** *Confortatae benedictiones: patris tui benedictionibus praecedentium*: "those of thy father, by the blessings of those who went before".
+- **67A** *dicunt quidem*: `[cj: quidam]` set, against *Mihi autem*.
+- **71B-C** the verse ends at *mihi*; what follows in italics is the opinion of "some". Italics as printed.

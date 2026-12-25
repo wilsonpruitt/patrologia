@@ -115,3 +115,7 @@
 
 **Punctuation mended against the print:** 38D *terram coleret? igitur* comma · 42B *boni et mali. Et quia Dominus* comma, one sentence · 42B *Ecce quanta est misericordia Dei?* "See: how great is the mercy of God?" (Pattern 8b) · 43D *legitur, cujus* no comma.
 **Supplied:** 41D "her" · 43A "as she conceives".
+
+## BLIND READ, 2026-12-25 (over the lines above where they differ)
+- **33B** *quaecunque; alii distinguunt*: `[cj:]` set. With the semicolon the party of six days proves that all was made at once; without it one party says that God made at once what others distribute over six days.
+- **39B** *Factus est enim homo mortalis, et immortalis*: Hugh's own reason, printed as Scripture; italics kept.

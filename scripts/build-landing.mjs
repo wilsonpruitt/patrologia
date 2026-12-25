@@ -20,6 +20,7 @@ const read = f => fs.readFileSync(path.join(ROOT, f), 'utf8');
 const RECENT = [
   // — 2026-12-25 session: Victorine bundle B14-B18
   'pl/196/benjamin-minor',
+  'pl/175/adnotationes-in-pentateuchon',
   // — 2026-12-25 session: Victorine tier B, fourth run: Richard on the state of the inner man (PL 196)
   'pl/196/de-statu-interioris-hominis',
   // — 2026-12-25 session: Victorine tier B, third run: Hugh's dialogue on the vanity of the world (PL 176)

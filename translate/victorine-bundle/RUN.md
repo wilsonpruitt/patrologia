@@ -16,7 +16,7 @@ Rules: at most 3 agents at once. Method per work: `translate/victorine-b4/RUN.md
 ## Log and spending
 | work | setup | stints | harmonise | blind | total |
 |---|---|---|---|---|---|
-| B14 | 0.16 + 0.20 | 1.69 | 0.36 | | |
+| B14 | 0.16 + 0.20 | 1.69 | 0.36 | 0.29 | **2.70** |
 | B15 | 0.23 | 2.00 | 0.35 | 0.29 | **2.87** |
 | B16 | 0.16 | | | | |
 | B17 | 0.13 | | | | |
@@ -48,3 +48,6 @@ Rules: at most 3 agents at once. Method per work: `translate/victorine-b4/RUN.md
 - **B14 HARMONISED** (0.36M; `translate/victorine-b5/HARMONISE.md`, GLOSSARY § R7; 134 edits). New `[cj:]` 77D *tabernaculi* CONFIRMED; question marks on plain statements dropped: YES (as B13); the edition's brackets Englished: YES. Table of the Jewish matter there, § 5. **INTEGRATED**: 154 paragraphs, 1,491 sentences; verify and plate-gate OK. ⛔ do not re-chunk 11054. **Blind read (Opus): RUNNING.**
 - **B18 SETUP DONE** (Sonnet, 0.28M): 35 chunks, all 50 pages line by line, 42 patches (32 Hebrew strings restored), 576 flags all viewed, one foot note, no figure. Chunker `--target 1290`. RULINGs YES. Seven stints S34-S40; `translate/victorine-b9/WORK-NOTES.md`. Book VII: Migne's editor says it is not in the Didascalicon but a kind of appendix (for the About).
 - **B17 S29 RUNNING.** All five setups are done: 1.29M in all.
+- **B14 blind read DONE** (0.29M): 18 findings, no negation of ours lost. Fourteen taken (six new `[cj:]`), four cruxes only.
+- ✅ **B14 BUILT LOCALLY 2026-12-25** `site/pl/175/adnotationes-in-pentateuchon/`: 2.70M against 2.8M; DRAFT About; three index corrections. Preflight 12/13 (polarity on the works still in stints).
+- **B16 S26, B17 S29, B18 S34 RUNNING.**
