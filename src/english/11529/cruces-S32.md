@@ -115,3 +115,16 @@ X01: s262 *Chistianus* (0641B), seen; 1880 and our file *Christianus*. No marker
 | *versute · sciolus, fatuus* | craftily · knowing, foolish |
 | *perpendere* | perceive, as S30 |
 | *evestigio* | at once |
+
+## HARMONISE (2026-12-25, Opus)
+- **0650D, new `[cj:]`** *perfecit*: *profecit*, by the coordinator's ruling. s262 seen again: *perfecit*. "Completed" with the print. Four markers in this range now.
+- **0641C *a nobis*, 0648D *nostra*:** cruxes only, by the ruling. Hugo says "by us", "ours" of Richard's teaching.
+- **0650D** *proficiebat, profectu*: "advanced, advance". "Make progress" stands nowhere in the work now: he quotes Luke 2:52 with the same verb two chapters on.
+- **0642B** *colere debebat*: "was bound to worship".
+- **0643B** *altitudinem divini arcani*: "the height of the divine secret", as 0613B; *altitudo consilii divini* 0654D "height" too. 0641D *secreti sui arcanum* "the secret of his mystery" stays, so as not to say "secret" twice.
+- **0643C-D** *cum ... proponeret ... signum daret*: "when ... he would have given a sign". *quod principaliter intendit* "intended".
+- **0641A** *tergiversatione* "shuffling", as 0612B. *cum te ... conspicis* "when".
+- **0647C** *tales minas intentat*: "holds out such threats".
+- **0648B-C** *ille, iste*: "the patriarch, the prophet" for the pronouns. "The former, the latter" stood in the wrong order for an English reader.
+- **0649B** two questions the print closes with a stop have "?" (this replaces PUNCTUATION KEPT AS PRINTED); 0647A keeps its mark, since Richard asks.
+- **0651B** *non repetit quia antequam*: "does not resume it so: Because before he eats". **0651C** *potuisset* "could be known".

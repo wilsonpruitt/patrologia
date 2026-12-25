@@ -134,3 +134,16 @@ Better than ours: 0630C *ascensionem*. The rest worse: 0626D *fallacitor; praeci
 | *datio · donatio · munera* | giving (of gifts) · donation · presents |
 | *coitus* | intercourse (S29 has the same word for *concubitus*, 0609A) |
 | *simplicitas* | simplicity (0639B, dry; 0654D in earnest) |
+
+## HARMONISE (2026-12-25, Opus)
+- **0629C, new `[cj:]`** *Hujusmodi enim regnum malorum, malignorumque spirituum, alii dicuntur*: *regum*. *alii ... alii* needs a genitive plural, and the next sentence begins *Hujusmodi regum multi*. s262 seen again: *regnum*. The print is rendered as before.
+- **0640A, new `[cj:]`** *potuit*: *posuit*, by the coordinator's ruling. s262 seen again: *potuit*. "Which he could" with the print; "set down" in the marker. Seven markers in this range now.
+- **0626D** *de qua igitur intelligitur, quod ibi dicitur*: "of the one, therefore, of which what is said there is understood".
+- **0627D** *Utinam ... evigilent*: "O that at long last the Jews would awake!" Grammar only; no softer and no harder.
+- **0628B** *liberari oportere*: "had to be delivered".
+- **0633B** *per mulierem dejecisti*: "cast man down"; *man* supplied.
+- **0637A** *intelligenda non erit*: "is not to be understood"; "will not have to be" left a choice.
+- **0637C-D** *quae quamvis ... amittit*: "when ... she loses"; "who" stood next to "a man".
+- **0639C** *audiamus adhuc apertius*: a semicolon before it. A colon after *in sequentibus*, so that Andrew's words are fenced. *Emmanuele: Quid ergo, hic erit*: "of Emmanuel. What then? Will this be".
+- **Question marks against the print** (this replaces PUNCTUATION KEPT AS PRINTED): dropped 0630C *derelinquetur terra?*; set 0637C *multiplicis experientiae*, 0638D *et sibi ipsi!*, 0639D *apertissime vera est* and *justum non est*. 0637C *remanere virgo* is an indirect question and keeps its stop.
+- 0637C and the head of II ix: "diverse", one spelling through the work.

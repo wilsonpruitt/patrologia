@@ -90,3 +90,15 @@ Better than ours: 0623A *quotquot*. The rest worse: 0614D *nosse* · 0615A *desc
 | *inferi, infernus* | hell |
 
 ⚑ for the harmoniser: *perpendere* perceive · *humiliatio* humbling · *repromissio* promise.
+
+## HARMONISE (2026-12-25, Opus)
+- **0620C, new `[cj:]`** *Puritatis fuit, quam*: *quod*, as in *Honoris, quod* and *Gloriae, quod*, the next two of the three. s262 seen again: *quam*. Seven markers in this range now.
+- **0620C** *legitima nascendi tempora*: "due times", as *legitimam pariendi horam* 0609A.
+- **0621C** *peccare non timuit, peccare non timebit* (and 0632B): "had no fear of sinning, will have no fear of sinning". "She did not fear to sin" says in English that she sinned boldly.
+- **0616A** *ad gloriam vel ignominiam proficiebat*: "made for"; nothing "profits" to disgrace.
+- **0616A** the question *Nonne David erat* closes with a stop in print; "?" in English.
+- **0616D** *ex cujus commendatione, vel comparatione*: "by comparison with which".
+- **0618C-D** *perdidit ex culpa*: "lost through".
+- **0622C** *prae caeteris*: "than that of the rest".
+- **0624A** *usque ad muscarum participationem*: "to partaking with flies"; "the partaking of flies" would have him eat them.
+- 0619C, 0623C *animadvertere* "observe".

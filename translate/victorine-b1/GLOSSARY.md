@@ -402,3 +402,40 @@ Shared matter: 35A, 37C-D, 40D are repeated in 11091 *Summa sententiarum*, to wh
 | *mites · mansuetudo* | the gentle · meekness | |
 
 Shared Scripture: Matt 5:3-10 "Blessed are the poor in spirit, for theirs is the kingdom of heaven ... the gentle, for they shall possess the land ... they who mourn ... they who suffer persecution on account of justice"; Gal 5:16-17 "Walk in the spirit, and you shall not carry out the desires of the flesh. For the flesh covets against the spirit, and the spirit against the flesh"; Isa 6:1 "I saw the Lord sitting upon a throne high and lifted up"; Ps 72:28 "it is good to cleave to God, to put my hope in the Lord God"; Ps 75:3 "his place has been made in peace, and his habitation in Sion"; 1 Cor 7:31 "The figure of this world passes by"; Eph 4:13 "the measure of the age of the fullness of Christ".
+
+## R9. Settled by harmonise of the bundle, 2026-12-25 (B17 = 11529 Richard, *De Emmanuele*). New or changed rows only; § R9 over § R8
+Isaiah 7-8 and the kings: the tables at the head of `src/english/11529/cruces-S29.md`. "Behold, a virgin will conceive, and bear a son"; "before the child knows how to reject evil and choose good, the land which thou detestest will be forsaken from the face of its two kings". The dialogue (tone, *Ecce* "See," in the talk, thou and you): head of `cruces-S31.md`.
+
+| Latin | English | limits |
+|---|---|---|
+| *virgo · juvencula · adolescentula · puella · puerpera · abscondita · secreta · sequestrata* | virgin · young woman · damsel · girl · childbearer · hidden (woman) · secluded · set apart | *alma, becula* stay as words, italic |
+| *integritas* | integrity, of virginity | R5 "wholeness" of health |
+| *signum* | sign | *signum rei* the sign of the thing |
+| *littera · circumstantia litterae · historia, historicus · mystica intelligentia* | letter · context of the letter · history, historical · mystical understanding | |
+| *perfidia, perfidus · infidelitas, infideles · fidelitas* | faithlessness, faithless · unbelief, the unbelieving · faithfulness | never exchanged; no word against the Jews softened or sharpened |
+| *judaizantes* | judaizers | |
+| *cavillatio, cavillator* | cavil, caviling, caviler | |
+| *reclamare · acclamare* | cry out against · cry out in support | |
+| *liberatio, liberare* | deliverance, deliver | from kings, sin, the devil; R2 "free" for absolution |
+| *timor · metus · formidare · trepidare* | fear · dread · be afraid of · tremble | |
+| *cultus, cultura* (*Dei*) | worship | R5 "tilling" of a vineyard |
+| *terra* | land, of Isa 7:16 and of a country; earth, where Mary or Adam is earth | R6; the word shown at the turns, 0660A-B |
+| *proficere, profectus, provectus* | advance | "make for", "avail for" where the subject is a thing (0616A, 0647D); *prodesse* profit |
+| *animadvertere · advertere* | observe · notice | |
+| *perpendere* | perceive | |
+| *altitudo · profundum, profunditas* | height · depth | *altitudo arcani, consilii divini* |
+| *arcanum · mysterium · sacramentum* | secret · mystery · sacrament | |
+| *impugnare, impugnatio · expugnare* | assail, assault · take by assault | |
+| *tergiversatio* | shuffling | |
+| *peccare timere, mori timere* | have fear of sinning, of dying | never "fear to sin", which says another thing |
+| *praeter usum* | beyond use | R6 "beside" of *praeter rationem* |
+| *deformis* | unsightly, of an act | R1 "misshapen" of a body |
+| *humiliatio · exinanitio · exaltatio · dignatio* | humbling · emptying · exaltation · condescension | |
+| *incorruptio · incorruptibilitas · passibilitas* | incorruption · incorruptibility · passibility | |
+| *ad culpam · ad poenam · poenalitas* | for fault · for punishment · penalty | R2 |
+| *contritio, conterere, terere* | crushing, crush | from *terra a terendo*; R5 |
+| *obumbrare · umbraculum · umbra* | overshadow · shade · shadow | |
+| *legitimus* | due, of the hour of birth; lawful, of a king | *adulterinus* adulterine |
+| *pietas* | tenderness, of God, of Christ, and of Joseph (0612D) | R1; "piety" 0615A, against *impietas* |
+
+Shared Scripture: Ps 44:8 as R5; Ps 48:13 "Man, when he was in honor, did not understand; he was compared to senseless beasts, and was made like to them"; Gen 3:5 "you will be as gods, knowing good and evil"; Gen 3:22 "Behold, Adam has been made as one of us"; Gen 49:10 "The scepter will not be taken away from Judah, and a leader from his thigh, until he comes who is to be sent"; Luke 1:42 "Blessed art thou among women, and blessed is the fruit of thy womb"; John 1:14 "The Word was made flesh, and dwelt among us"; Ps 84:12-13 "Truth has sprung from the land ... our land will give its fruit"; 1 Cor 15:53 "This corruptible must put on incorruption".

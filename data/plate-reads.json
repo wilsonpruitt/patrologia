@@ -60491,6 +60491,348 @@
      "found": "boninitas and et / et praemiorum on b54 only; corpora unguntur, qui est alter mundus, (Matth. I) in both. Lacuna 0680C settled: praesen at the worn margin on b54, praesens plain in u0176. Ends at Quam, etc. with a rule in both. No foot note."
     }
    ]
+  },
+  "11529": {
+   "series": "pl",
+   "volume": 196,
+   "scan": "raw/scans/victorine-b8/s262 (300 dpi)",
+   "second_witness": "raw/scans/victorine-b8/u0196",
+   "page_map": "translate/victorine-b8/PAGE-MAP.tsv",
+   "reads": [
+    {
+     "from": "0601",
+     "to": "0602B",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0601",
+     "source": "s262 c0601.png read whole width by eye in six crops, corners checked; u0196 c0601.png read by eye beside it (whole height; my crop cut a few letters at the left edge of the page)",
+     "found": "No letter differs from our file. 0602B ducs. Points as ours, comma for comma. No foot note."
+    },
+    {
+     "from": "0603A",
+     "to": "0604D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0603",
+     "source": "s262 c0603.png read whole width by eye in six crops, corners checked; u0196 c0603.png read by eye beside it (whole height; my crop cut a few letters at the left edge of the page)",
+     "found": "Letter for letter and point for point with our file. Foot note (2) keyed at Quando autem dicitur, in the Latin as cn: 2."
+    },
+    {
+     "from": "0605A",
+     "to": "0606D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0605",
+     "source": "s262 c0605.png read whole width by eye in six crops, corners checked; u0196 c0605.png read by eye beside it (whole height; my crop cut a few letters at the left edge of the page)",
+     "found": "Words and points as our file. The first Hebrew word begins with what looks like bet, not kaf (enlarged x3): patches file no. 1. First letter of the second word at 0605B blotted. No foot note."
+    },
+    {
+     "from": "0607A",
+     "to": "0608D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0607",
+     "source": "s262 c0607.png read whole width by eye in six crops, corners checked; u0196 c0607.png read by eye beside it (whole height; my crop cut a few letters at the left edge of the page)",
+     "found": "Letter for letter with our file. 0608D universiculo one word. No foot note."
+    },
+    {
+     "from": "0609A",
+     "to": "0610D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0609",
+     "source": "s262 c0609.png read whole width by eye in six crops, corners checked; u0196 c0609.png read by eye beside it (whole height; my crop cut a few letters at the left edge of the page)",
+     "found": "Letter for letter with our file. No foot note."
+    },
+    {
+     "from": "0611A",
+     "to": "0612D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0611",
+     "source": "s262 c0611.png read whole width by eye in six crops, corners checked; u0196 c0611.png read by eye beside it (whole height; my crop cut a few letters at the left edge of the page)",
+     "found": "Words as our file; 0611D Sed with a broken d (looks like Sel). pareat 0612B plain. Guillemets open before Quantum, close after intacta. No foot note."
+    },
+    {
+     "from": "0613A",
+     "to": "0614B",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0613",
+     "source": "s262 c0613.png read whole width by eye in six crops, corners checked; u0196 c0613.png read by eye beside it (whole height; my crop cut a few letters at the left edge of the page)",
+     "found": "Letter for letter with our file to the end of ch. VII. absolvere 0614B plain, across the line end absol-|vere. The rest of the page is S30's."
+    },
+    {
+     "from": "0614B",
+     "to": "0614D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0613",
+     "source": "s262 c0613.png read whole height by eye in single-column crops, corners checked; u0196 c0613.png read by eye beside it",
+     "found": "Words and points as our file, from CAPUT VIII to the foot; the upper part and col. 613 are S29's. The point after concipiet (614D) is worn, a comma in 1880. No foot note."
+    },
+    {
+     "from": "0615A",
+     "to": "0616D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0615",
+     "source": "s262 c0615.png read whole height by eye in single-column crops, corners checked; u0196 c0615.png read by eye beside it",
+     "found": "Words and points as our file. 616B Dominus dabit, ipse. No foot note. 1880: simultatione, sigum, In quod."
+    },
+    {
+     "from": "0617A",
+     "to": "0618D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0617",
+     "source": "s262 c0617.png read whole height by eye in single-column crops, corners checked; u0196 c0617.png read by eye beside it",
+     "found": "Words and points as our file. 617A rei; 618A fragiliori fortior. No foot note. 1880: regi, dicitur, a converso."
+    },
+    {
+     "from": "0619A",
+     "to": "0620D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0619",
+     "source": "s262 c0619.png read whole height by eye in single-column crops, corners checked; u0196 c0619.png read by eye beside it",
+     "found": "Words and points as our file. 619D praecipitur; 620C concupiscientia, quam; 620D partes. No foot note. 1880 the same in all four."
+    },
+    {
+     "from": "0621A",
+     "to": "0622D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0621",
+     "source": "s262 c0621.png read whole height by eye in single-column crops, corners checked; u0196 c0621.png read by eye beside it",
+     "found": "Words and points as our file. 622C Verbum factum est, without caro, 1880 too. No foot note. 1880: cum for eum."
+    },
+    {
+     "from": "0623A",
+     "to": "0624D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0623",
+     "source": "s262 c0623.png read whole height by eye in single-column crops, corners checked; u0196 c0623.png read by eye beside it",
+     "found": "Words and points as our file. 623A quoquot; 623B locator Isa. LXXXVIII. No foot note. 1880: quotquot, cum puerum."
+    },
+    {
+     "from": "0625A",
+     "to": "0626B",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0625",
+     "source": "s262 c0625.png read whole height by eye in single-column crops, corners checked; u0196 c0625.png read by eye beside it",
+     "found": "Words and points as our file, to descendisse; the rest of col. 626 is S31's. 625A omnis; 626B primus. No foot note seen. 1880: omnia, prius, experentiam, cognoscitur comparatione."
+    },
+    {
+     "from": "0626B",
+     "to": "0626D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0625",
+     "source": "s262 c0625.png read by eye in single-column crops at native size, corners checked; u0196 c0625.png read by eye beside it",
+     "found": "Lower part of col. 626 only, from CAPUT XVI. Words and points as our file. 1880: praecipit, fallacitor. No foot note."
+    },
+    {
+     "from": "0627A",
+     "to": "0628D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0627",
+     "source": "s262 c0627.png read by eye in single-column crops at native size, corners checked; u0196 c0627.png read by eye beside it",
+     "found": "Words and points as our file. 627C sine alio quolibet; 628C profunditate, sic dicitur frivolum, tamen; 628D dictus et princeps. 1880: ad Hierosolymis, illis scientiae, et non accepit, hujusmodi. No foot note."
+    },
+    {
+     "from": "0629A",
+     "to": "0630D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0629",
+     "source": "s262 c0629.png read by eye in single-column crops at native size, corners checked; u0196 c0629.png read by eye beside it",
+     "found": "Words and points as our file. 629C regnum malorum; 629D Quid in signum; 630C assensionem, terra?; 630D rex Achab. 1880: ascensionem, Achab, Sen, ad lost at 629B, eitam. No foot note."
+    },
+    {
+     "from": "0631A",
+     "to": "0632D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0631",
+     "source": "s262 c0631.png read by eye in single-column crops at native size, corners checked; u0196 c0631.png read by eye beside it",
+     "found": "Words and points as our file. 631C qua homo; 632C de Adam primo; 632D exprobantis, glorificato. 1880: pietatem lost, prios, de lost, glorificatio; corner numbers exchanged. No foot note."
+    },
+    {
+     "from": "0633A",
+     "to": "0634D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0633",
+     "source": "s262 c0633.png read by eye in single-column crops at native size, corners checked; u0196 c0633.png read by eye beside it",
+     "found": "Words and points as our file; full-width rule and head LIBER SECUNDUS in mid page. 633A configuratus; 634C insolubililiter. 1880: configuratis, insolubililiter. No foot note."
+    },
+    {
+     "from": "0635A",
+     "to": "0636D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0635",
+     "source": "s262 c0635.png read by eye in single-column crops at native size, corners checked; u0196 c0635.png read by eye beside it",
+     "found": "Words and points as our file; every speech label seen. 636B Utque. 1880: Utque, tollenti. No foot note."
+    },
+    {
+     "from": "0637A",
+     "to": "0638D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0637",
+     "source": "s262 c0637.png read by eye in single-column crops at native size, corners checked; u0196 c0637.png read by eye beside it",
+     "found": "Words and points as our file; every speech label seen. 637A qua; 637C ille, quam si; 638D sibi ipsi! 1880: the same, and niso, potest, uno modo, neccessarium. No foot note."
+    },
+    {
+     "from": "0639A",
+     "to": "0640A",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0639",
+     "source": "s262 c0639.png read by eye in single-column crops at native size, corners checked; u0196 c0639.png read by eye beside it",
+     "found": "To ostendere, end of CAPUT V; the rest of col. 640 is S32's. Words and points as our file; every speech label seen. 640A Judeorum, potuit. 1880: the same, and sum lost, melis, sibi ipsa. No foot note."
+    },
+    {
+     "from": "0640A",
+     "to": "0640D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0639",
+     "source": "s262 c0639.png read by eye in single-column crops at native size, corners checked; u0196 c0639.png read by eye beside it",
+     "found": "Right column from CAPUT VI. Differs from our file once: 640D si eum haec (ours: si cum haec), patch 1. 640B Osce. 1880: Osee. No foot note."
+    },
+    {
+     "from": "0641A",
+     "to": "0642D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0641",
+     "source": "s262 c0641.png read by eye in single-column crops at native size, corners checked; u0196 c0641.png read by eye beside it",
+     "found": "Differs once, a point: 642D non erit istud; puto, patch 2. 641B Chistianus on s262 only. Specks beside many commas in this copy: 1880 used to tell comma from semicolon. 1880: modo for nodo, possnt, praemissam. No foot note."
+    },
+    {
+     "from": "0643A",
+     "to": "0644D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0643",
+     "source": "s262 c0643.png read by eye in single-column crops at native size, corners checked; u0196 c0643.png read by eye beside it",
+     "found": "As our file. 644D Nec non negamus on both. 1880: dignationis, signum, daret. No foot note."
+    },
+    {
+     "from": "0645A",
+     "to": "0646D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0645",
+     "source": "s262 c0645.png read by eye in single-column crops at native size, corners checked; u0196 c0645.png read by eye beside it",
+     "found": "As our file. 646B Achab on both; 646C detestarisa fused on s262, detestaris a in 1880; no stop after (Isa. VII) at 645D. 1880: secernerei, erubescant non, detestabantur, veltem, intelligantur. No foot note."
+    },
+    {
+     "from": "0647A",
+     "to": "0648D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0647",
+     "source": "s262 c0647.png read by eye in single-column crops at native size, corners checked; u0196 c0647.png read by eye beside it",
+     "found": "As our file. 648A possent. 1880: possunt, transacti eo quo. No foot note."
+    },
+    {
+     "from": "0649A",
+     "to": "0650D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0649",
+     "source": "s262 c0649.png read by eye in single-column crops at native size, corners checked; u0196 c0649.png read by eye beside it",
+     "found": "As our file. 649D malitiam, diceretur, sit; 650D perfecit on both. 1880: ultimo, dictat, quando populo, malitia, dicetur, si nobiscum, Haccine, negligentem. No foot note."
+    },
+    {
+     "from": "0651A",
+     "to": "0652C",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0651",
+     "source": "s262 c0651.png read by eye in single-column crops at native size, corners checked; u0196 c0651.png read by eye beside it",
+     "found": "As our file, to the end of ch. XVII. 652A nobis cum Deus on both. 1880: cunceptum, futurus esse, manifestum esse. No foot note."
+    },
+    {
+     "from": "0652C",
+     "to": "0652D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0651",
+     "source": "s262 c0651.png read by eye in single-column crops at native size, corners checked",
+     "found": "Lower part of col. 652 only, from CAPUT XVIII. s262 only by eye; u0196 not looked at for this part. Words and points as our file. No foot note."
+    },
+    {
+     "from": "0653A",
+     "to": "0654D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0653",
+     "source": "s262 c0653.png read by eye in single-column crops at native size, corners checked; u0196 c0653.png read by eye beside it",
+     "found": "Words and points as our file. 653C no stop after sufficere; proficit/profecit; 654A qualecunque; 654D blot after interrogare. 1880: tentationem; both stops present. No foot note."
+    },
+    {
+     "from": "0655A",
+     "to": "0656D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0655",
+     "source": "s262 c0655.png read by eye in single-column crops at native size, corners checked; u0196 c0655.png read by eye beside it",
+     "found": "Head of ch. XXII abundarit (our file abundavit): patch 1. 656C ver, 656D fagitatione on both. 1880: agnoces, abundavit. No foot note."
+    },
+    {
+     "from": "0657A",
+     "to": "0658D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0657",
+     "source": "s262 c0657.png read by eye in single-column crops at native size, corners checked; u0196 c0657.png read by eye beside it",
+     "found": "Words and points as our file. 657A Spititus (worn letter); 657C perigrinatione; 658D cum suavitatis. 1880: peregrinatione, et cibatus, Quid ab ista, ista autem, pertubatio, Quod ergo. No foot note."
+    },
+    {
+     "from": "0659A",
+     "to": "0660D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0659",
+     "source": "s262 c0659.png read by eye in single-column crops at native size, corners checked; u0196 c0659.png read by eye beside it",
+     "found": "Words and points as our file. Foot note (3*) Hic deest aliquid, key at 660B. 1880: sic ex, partem ipsius, generare non posse, terrendo, quolibet."
+    },
+    {
+     "from": "0661A",
+     "to": "0662D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0661",
+     "source": "s262 c0661.png read by eye in single-column crops at native size, corners checked; u0196 c0661.png read by eye beside it",
+     "found": "Words and points as our file. Locator Matth. VII. 1880: detorsit. No foot note."
+    },
+    {
+     "from": "0663A",
+     "to": "0664D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0663",
+     "source": "s262 c0663.png read by eye in single-column crops at native size, corners checked; u0196 c0663.png read by eye beside it",
+     "found": "664C semicolon after inhabitet (our file colon): patch 2. 1880: auferentur, de coelo, reliqua, excussit, Dominum tuum, pertinent culpam. No foot note."
+    },
+    {
+     "from": "0665A",
+     "to": "0666A",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c0665",
+     "source": "s262 c0665.png read by eye in single-column crops at native size, corners checked",
+     "found": "Six lines, end of the work. Words and points as our file. u0196 not looked at here. No foot note."
+    }
+   ]
   }
  }
 }

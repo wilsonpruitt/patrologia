@@ -95,3 +95,15 @@ Better than ours: the two lost stops; 0657C *peregrinatione*. The rest worse: 06
 | *suspensus, suspendere* | held suspended, hold suspended |
 
 ⚑ for the harmoniser: *terra* earth and land · *proficere* advance / make progress · *penalty* only for *poenalitas*.
+
+## HARMONISE (2026-12-25, Opus)
+- **0656A** *Vis ergo scire ... attende itaque*: "If thou wishest, then, to know ..., attend", by the ruling.
+- **0657B** *inspirando qui univit*: "the Holy Spirit, who united, dropped dew, by inspiring". Still the print, now a sentence.
+- **0665A** *eo ... quo*: "for that very reason ... because".
+- **0664B** *plenam pacem obtinuit, quantum ad ipsam*: a semicolon in English.
+- **0659D** *hominem veracem, quale*: an exclamation mark in English; the sentence turns there.
+- **Marks:** stops set at the end of 0653C and 0654D, where s262 has none; "?" dropped from the statements 0657A *irrigatum fuit?* and 0660A *non posset?*
+- *impugnare* "assail" (0664B, head of ch. XXXI), as in Books I and II; *impugnatio* "assault"; *expugnare* "take by assault".
+- **0652C** *quasi a latere*: "as it were by the way". **0655A** a semicolon before "we also do".
+- **0653C *proficit ... profecit*:** left as printed, crux only.
+- Rulings that stand as S33 had them: *terra* earth and land, the word shown at both turns; *proficere* "advance"; 0660B and 0656D markers.

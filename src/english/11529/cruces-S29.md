@@ -159,3 +159,15 @@ s262 = the 1855 printing, which our file follows; "1880" = u0196. Both were read
 
 ## TERMS
 The tables at the head. ⚑ for the harmoniser: *liberatio* deliverance · *pius, pietas* of Joseph tender, tenderness · *alma, becula* italic against roman print · *metus* dread · *adolescentula* damsel · *puerpera* childbearer.
+
+## HARMONISE (2026-12-25, Opus; GLOSSARY section of 11529, `translate/victorine-b8/HARMONISE.md`)
+- **0602B** *cujus nomen ... appellat*: "whose name he calls, at the Lord's command": order only.
+- **0605A** *transtulerunt pro adolescentula ... pro absconditis*: "translated as damsel ... interpreted as hidden things".
+- **0605D** *praesumat posse fieri peccatorem quem constat*: "that one who is known to be the Redeemer of all can become a sinner". The devil was the nearer subject before.
+- **0609B** *nimis deforme*: "exceedingly unsightly", not "misshapen" (R1): of an act, not a body.
+- **0610D** *prius liberanda erat*: the Latin names no subject; feminine, so *domus*. "The house of Judah" supplied (0604A, 0604D *domus Juda*). As it stood, "it" was the land.
+- **0611A** *Sed non potuit res*: the stop of the print is a semicolon in English, so that the sentence stays inside "they say".
+- **0611A** *pro signo esse potuisse* (and 0636D): "able to serve for a sign".
+- **0613B** *vocali sub hac ... acceptione*: "under this acceptation of the word".
+- **0612C-D guillemets:** left where the print has them (style, Pattern 6). Jerome's words end at "married woman"; "Willingly, brothers ... a virgin untouched" is Richard. Only this crux tells the reader.
+- *animadvertere* "observe", *advertere* "notice", through the work (0610D).
