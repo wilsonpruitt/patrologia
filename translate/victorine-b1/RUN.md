@@ -1,12 +1,10 @@
 # RUN — Victorine queue, tier B, first run (B1–B9): the nine short works of Hugh and Richard
-Set up 2026-12-24 (Opus coordinator). **NOT STARTED. Nothing is chunked, downloaded or translated.** Wilson, 2026-12-24: "let's set them up for the next session".
+Set up 2026-12-24 (Opus coordinator). **GO given 2026-12-24.** Wilson, 2026-12-24: "let's set them up for the next session".
 Score: `translate/VICTORINE-QUEUE.md`. Pipeline: `translation-runbook.md`, CLAUDE.md. Precedents: `translate/victorine-a/RUN.md` (PL 196, rulings R1–R5, all bind), `translate/eriugena-e9-periphyseon/RUN.md` (method: stints, harmonise, blind reads).
 
-## Owed by Wilson before anything starts
-1. **"Which model, and go?"** Recommended: **Opus; about 4.6M tokens, up to 5.7M if the notes are heavy; ends at a local build.** (38,297 words at 119K per 1,000, the *Periphyseon* V rate.)
-2. **The words for love.** Each of these books sets *amor*, *dilectio* and *charitas* side by side. The live Victorines say "love" for both *amor* and *dilectio* ("dilection" occurs 5 times in the 14 live works sampled); the live Eriugena says love / dilection / charity, and "cherish" for *diligere*.
-   **Recommended for these nine: *amor, amare* "love" · *dilectio* "dilection" · *charitas* "charity" · *diligere* "cherish".** Rule E22 (one Latin word, one English) asks for it, and *De quatuor gradibus* uses all three words dozens of times. Cost: it will read less easily than the live Victorines, which stay as they are.
-   Alternative: "love" for both, with a crux where the difference carries the argument.
+## Ruled by Wilson, 2026-12-24
+1. **GO, Opus** (Sonnet for setup). About 4.6M tokens, up to 5.7M; ends at a local build. Deploy, push and the "ours" flag each need their own OK.
+2. **The words for love: *amor, amare* "love" · *dilectio* "dilection" · *charitas* "charity" · *diligere* "cherish".** Binds these nine and the later Victorines (*Benjamin minor*, the Ark books, *Didascalicon*, *De Trinitate*). The live Victorine pages stay as they are.
 
 ## The works
 | # | idno | work | PL cols | words (TEI) | amor/amare · dilectio/diligere · charitas | negatives | structure |
@@ -57,3 +55,4 @@ The heaviest works on love go first, so that the glossary is made where the word
 
 ## Log
 - 2026-12-24: brief written; TEI for all nine checked on disk. Nothing started.
+- 2026-12-24: Wilson gave the go and ruled the love words. Setup opened.
