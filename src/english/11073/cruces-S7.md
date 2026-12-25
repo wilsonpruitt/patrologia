@@ -38,7 +38,7 @@ Plate: PL 176, cols 681-704, every page read whole on `b54` (the 1854 printing, 
 - **0681B** *pono c, quae est ultima in hoc nomine Christi* `[cn: 7 | Ductoris error.]`: Migne's note, "The guide's error" (*ductor*, the man who leads the reader through the drawing; perhaps a misprint for *doctoris*, "the teacher's error"). It refers to the *c*: in Latin the last letter of *Christi* or *Christus* is not c. Hugh means the Greek name written with the round sigma, XPC: X is ten (the Decalogue), C a hundred (*in centum*), so the note is itself mistaken.
 - **0681A-0682A** right and left of the cross: chosen people right, gentiles left. The letter at the right is printed as Greek χ, at the left as italic *c*.
 - **0682A** *Et qui ... Qui undique ... Qui stat*: a chain of relatives hanging on *Christus*; kept as "Who".
-- **0682A-B** *in purpura, sanguinem passionis Christi sanctificat*: "he sanctifies the blood". One expects "he signifies" or "by the blood he sanctifies"; both printings. Rendered as printed, no marker.
+- **0682A-B** *in purpura, sanguinem passionis Christi sanctificat*: "he sanctifies the blood", both printings. `[cj:]` *significat*, "he signifies": the pair (the blood in the purple, the water in the green) needs one verb of meaning. Ruled by the coordinator, 2026-12-24.
 - **0683A** *altrinsecus sese intersecante*: one letter short of *intersecantes* (reprint *esse intersecante*). Sense, no marker.
 - **0683A** *binis ac binis punctis* (reprint *binis punctis*): "two and two".
 - **0683B** *infra alias clauditur*: *infra* for *intra*, a common medieval use; on the flat the smallest lies inside. "within".
@@ -129,9 +129,20 @@ Cant 8:5 same · Matt 18:20 *Ubi enim sunt* · Eph 2:3 *eramus* for *sumus* · R
 | *mystice · significare · figurare · designare · exprimere · repraesentare · denotare* | mystically · signify · figure · designate · express · represent · denote | never exchanged |
 | *depingere, pingere · describere, descriptio · formare* | paint · draw, drawing (*per nominum descriptionem* "drawing out") · form | |
 | *maneries · genus · modus* | sort · kind · manner | |
-| *cognitio · scientia · cogitatio* | cognition · knowledge · thought | *scientia* and *cognitio* are both inscribed on one drawing, so two words ⚑ (the live works have "knowledge" for both) |
+| *cognitio · scientia · cogitatio* | cognition · knowledge · thought | *scientia* and *cognitio* are both inscribed on one drawing, so two words: confirmed (the live works have "knowledge" for both) |
 | *dolor* | grief | a virtue here (R2) |
-| *consummare, consummatio · perficere, perfectio* | finish, finishing · complete, perfection | |
+| *consummare, consummatio · perficere, perfectio* | finish; consummation (0697D *consummatio vitae perfectae*) · complete, perfection | |
 | *saeculum · mundus · aetas* | age · world · age | *aetas saeculi* "age of the world" |
 | *status · honestas · conversatio* | standing · seemliness · manner of life | |
 | *solium · thronus* | seat · throne | |
+
+## HARMONISE R3 (2026-12-24)
+- **0697B** *peregrini ambulantis*: "a pilgrim walking", the figure he paints for prudence; the adjective *peregrinus* is "strange" elsewhere (R2).
+- **0696B** *increpet, increpatio*: "upbraid", "upbraiding"; **0690B** *arguit* "rebuked".
+- **0699A** *per mediam arcam ... juxta latus columnae desuper ducitur*: "beside the side of the pillar, above". The river crosses the ark from wall to wall, on the upper (east) side of the pillar; "drawn from above" would mislead a draughtsman.
+- **0699C** *Animalia illa ... infirmos quosque*: no verb; "signify" is carried over from the sentence before.
+- **0698A** *utroque latere ... utroque ostio*: "by both sides one pillar, by both doors one door".
+- **0691C-0692A** a colon stands before each inscription where the Latin runs on, so that the words he writes can be told from the words that say where.
+- **0693A** *hoc de Isaia dicitur*: "said out of Isaiah" (the last verse of his book), not about him.
+- **0693D** *disperdas, et dissipes*: "lay waste, and scatter"; *dissipare* is "scatter" at 0695D and 0697A.
+- *mansio* is "dwelling" for the storeys of the ark, for the side chambers ("little dwelling") and for Israel's forty-two halts in Num 33, because he plays on the one word (0699C-D, 0700B).

@@ -136,3 +136,81 @@ Shared Scripture, worded once: Rom 8:35, 38-39 as in B4; Cant 8:6 "strong as dea
 | *virtus* | R1; "virtue" all through B6 1195C-1204B, where he plays on it | |
 
 Shared Scripture, added to R1: Ps 31:1-2 "Blessed are they whose iniquities have been remitted ... Blessed is the man to whom the Lord has not imputed sin"; Luke 7:47 "many sins are forgiven her, because she cherished much"; Matt 6:12 "Forgive us our debts, as we also forgive our debtors"; 1 Pet 4:8 "Charity covers a multitude of sins"; Eccl 4:12 "a threefold cord is broken with difficulty"; 1 John 4:10 "because he first cherished us"; Rom 8:37 "we overcome because of him who cherished us"; Matt 3:9 "to raise up sons to Abraham". *ad inferna, inferi, infernus* "hell".
+
+## R3. Settled by harmonise of the second run, 2026-12-24 (B10 = 11073 *De arca Noe mystica*, B11 = 11076 *De institutione novitiorum*). New or changed rows only; § R3 over § R2
+**The ark and its drawing. Binds *De arca Noe morali* (11072).** Counted in 11073 by script: each word below stands for its Latin every time.
+
+| Latin | English | limits |
+|---|---|---|
+| *arca* | ark | |
+| *columna* | pillar | the ark's, and the pillar of fire and cloud |
+| *zona · cingulus* | band · belt | the same two strips; *zona* a "girdle" only as clothing (Isa 3:24) |
+| *limbus · ora · eminentia* | border · rim · projection | |
+| *mansio · mansiuncula · statio* | dwelling · little dwelling · station | one word for the storeys and for Israel's forty-two halts (Num 33): he plays on it |
+| *tignum · trabs* | rafter · beam | |
+| *lignum (vitae)* | tree (of life) | *liber vitae* book of life |
+| *quadratura · quadratus* | quadrangle · square | |
+| *cubitus · planum, planities* | cubit · the flat, flat surface | |
+| *scala · passus · trames · stipes* | ladder · step · rung · upright | |
+| *gradus* | degree | the divisions of a verse, a sign, a virtue; "rank" of persons (11076) |
+| *ascensus, ascensio* | ascent | |
+| *latus · angulus · cornu* | side · corner · horn | *cornu*: the outermost tip of cross, band or ark |
+| *paries · fundus · tectum · imbrex* | wall · floor · roof · ridge tile | |
+| *summitas · caput · finis · frons* | summit ("top" of a ladder) · head · end · front | |
+| *ostium · porta · fenestra · valvae* | door · gate · window · leaves of the door | |
+| *frigus · calor · fervor · aestus* | cold · heat · fervor · burning | "the cold of the east", never "eastern cold" |
+| *rigor* | rigor | |
+| *spatium · linea · ductus · tractus* | space · line · stroke · stripe | *uno tractu* "in one stretch" |
+| *circulus · orbis · conus · rotula* | circle · orb · cone · little wheel | |
+| *versus · titulus · inscriptio · volumen* | verse · title · inscription · scroll | |
+| *thronus · solium* | throne · seat | |
+| *sursum · deorsum · superius · inferius · desuper* | upward, above · downward, below · above · below · above | *desuper* "from above" only where something comes down |
+| *hinc inde · utrinque · intrinsecus · interius · exterius · forinsecus, foris* | on this side and on that · on both sides · within · inside · on the outer side · on the outside, outside | |
+| *circumducere · circumscribere · superducere · vestire · induere · obducere* | draw around · trace around · overlay · clothe · dress · cover | |
+| *distinguere, distinctio* | mark off, marking off | "distinction" in a head or an argument |
+| *flammeus · sapphirinus · purpureus · viridis · croceus · caeruleus* | flame color · sapphire · purple · green · saffron · blue | |
+| *significare · figurare · designare · exprimere · repraesentare · denotare* | signify · figure · designate · express · represent · denote | never exchanged; *mystice* mystically |
+| *depingere, pingere · describere, descriptio · formare* | paint · draw, drawing · form | |
+| *cognitio · scientia · cogitatio* | cognition · knowledge · thought | in the ark works: the first two are inscribed on one drawing |
+| *timor, dolor, amor · patientia, misericordia, compunctio · cognitio, meditatio, contemplatio · temperantia, prudentia, fortitudo* | fear, grief, love · patience, mercy, compunction · cognition, meditation, contemplation · temperance, prudence, strength | the twelve ladders |
+| *maneries · genus · modus* | sort · kind · manner | |
+| *consummare · consummatio* | finish · consummation | *consummatio anni* "finishing of the year"; *perficere* complete, *perfectio* perfection |
+| *operatio · opus · actio · actus* | working · work · action · act | *exitus per operationem* "going out by working" |
+| *status* | standing | |
+| *acceptio* | acceptation | as 11540 |
+| *peregrinus* | pilgrim, of a man on the road; strange, as an adjective (R2) | |
+
+**Words of correction, one set** (coordinator's ruling b)
+
+| Latin | English | limits |
+|---|---|---|
+| *arguere · corripere · increpare · improperare · reprehendere* | rebuke · correct · upbraid · reproach · reprove | *corrigere* is "correct" too; *irreprehensibilis* beyond reproof. ⚠ B3, B4, B8, B9 print other words: see `translate/victorine-b2/HARMONISE.md` § 4 |
+| *castigare · coercere · emendare · animadversio* | chastise · curb · amend · chastisement | |
+
+**Conduct, dress, table (11076)**
+
+| Latin | English | limits |
+|---|---|---|
+| *disciplina · custodia, custodire · servare* | discipline · guarding, guard · keep | |
+| *conversatio* | manner of life | "converse" for company |
+| *habitus* | dress; bearing (of the body) | he defines the first in ch. XI, the second in ch. XVIII |
+| *gestus · motus, motio · incessus · incedere* | gesture · movement, motion · gait · go along | |
+| *turpitudo* | shame, shamefulness, of the body exposed; else ugliness (R1) | crux at 0936B |
+| *superstitio, superstitiosus* | fussiness, fussy, of clothes and food; "superstition" of false worship | crux at 0936D |
+| *circumspectio* | circumspection, the virtue; "looking about", of the eyes at table | crux at 0949D |
+| *pravus, pravitas · perversus, perversitas* | depraved, depravity · perverse, perversity | never "crooked" |
+| *alacer, alacritas* | brisk, briskness | |
+| *honestas, honestus · decens, decet · decor* | seemliness, seemly · becoming · comeliness | *inhonestus* unseemly, *indecorus* uncomely |
+| *modestia · verecundia · impudentia* | modesty · bashfulness · shamelessness | *inverecundus* unbashful |
+| *levitas · inconstantia · procacitas · protervia · petulantia* | fickleness · inconstancy · forwardness · brazenness · petulance | |
+| *elatio · tumor · typus (typhus) · jactantia · arrogantia* | elation · swelling · puffing up · boasting · arrogance | *elatus* lifted up, lofty |
+| *iracundia · ira · furor* | wrath · anger · fury | |
+| *membrum* | member | not "limb" |
+| *erudire, eruditio · instruere · institutio · doctrina, docere · informare* | instruct, instruction · instruct · instruction · teaching, teach · form | *doctrina* "teaching" in 11073 too; not "doctrine" |
+| *infirmitas* | infirmity | *infirmus* weak |
+| *vilis* | vile; cheap (of a garment) | |
+| *vecors · excors · insipiens · stultus* | witless · senseless · foolish · fool, foolish | |
+| *videlicet, scilicet · insinuare · ministerium · obsequium* | namely, that is · intimate · ministry · service | |
+
+**Form:** *Sion*, not Zion. Hugh's inscriptions on the drawing follow a colon, roman, without quotation marks. A full stop that the print sets inside a clause, before a small letter, is a comma in English, with a crux.
+Shared Scripture: Prov 6:12-14 "A man apostate, a useless man, walks with a perverse mouth, winks with the eyes, scrapes with the foot, speaks with the finger, with a depraved heart devises evil, and at every time sows quarrels"; Prov 10:19 "In much speaking sin will not be wanting"; Cant 3:7 "surround the little bed of Solomon"; Matt 18:20 "there I am in the midst of them".

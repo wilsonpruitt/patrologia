@@ -17,7 +17,7 @@ Plate: PL 176, cols 938B-952B, 8 pages (937-951), read whole on `b54` (the 1854 
 - **0938B** *corpus paralytici modum quidem habet*: "has indeed its manner", that is, its make and posture. *modus* is "manner" everywhere (R2); the clause is elliptical in the Latin too.
 - **0938D** *per Isaim*: b54 and our file; the reprint has *Isaiam*. Migne's own misprint: `[sic:]`.
 - **0938D, 0948D** *typo arrogantiae, typus elationis*: *typus* stands for *typhus*, swollen pride, a common medieval spelling: "the puffing up". At **0941D** *typum nescio quem figurantes* it is the other word: "figuring I know not what character".
-- **0938D, 0939A** *denuda turpitudinem tuam*: "thy shame"; *turpitudo* is "ugliness" elsewhere, but here the parts that are covered.
+- **0938D, 0939A** *denuda turpitudinem tuam*: "thy shame"; *turpitudo* is "ugliness" elsewhere, but here the parts that are covered (0936B "shamefulness").
 - **0938D, 0939A** *Sede,* tace, *intra*: *tace* is roman in both, set off as not Isaiah's word (Vulg. *tacens*). Kept.
 - **0939A** *lascivia et mollities amica est*: one verb and one adjective for two nouns, both printings: "is a friend".
 - **0939B** *plaudebant*: "clapped their hands"; "their hands" is only English idiom. The lemma is then cut in two: the neck and the eyes are arrogance, the clapping and the studied step wantonness.
@@ -36,10 +36,10 @@ Plate: PL 176, cols 938B-952B, 8 pages (937-951), read whole on `b54` (the 1854 
 - **0942B** *poeticae illius subsannationis elogio*: "the verdict of that poet's sneer". *Subsannatio* is "sneer" here and in 0942A.
 - **0942B** Horace, *Ars poetica* 1-4 and 7-9: four and three verse lines as printed, with the nine dots. *Cujus* has lost its antecedent (Horace's *librum*), as in the Latin. *turpiter* "shamefully" (R1). The reprint's *venae* is a slip. The locators say 1-5 and 7-10: as printed.
 - **0942D** *annuit oculus*: both, though *oculis* four times before: "his eye winks". It construes, so no marker.
-- **0942D** no colon after *Ecclesiastici* in our file; on b54 the point is worn, the reprint has one. Not patched, not supplied.
+- **0942D** no colon after *Ecclesiastici* in our file; on b54 the point is worn, the reprint has one. Not patched; the English supplies it.
 - **0943A** *utrumquodque*: both, for *unumquodque*: "each one". The sense does not change, no marker.
 - **0943B** *in eo ad quod creatum est officia se contineat*: both. It must be *officio*. `[sic:]`.
-- **0943B** *apertione dentium. videre*: a full stop inside the list on b54, a comma in the reprint. Kept.
+- **0943B** *apertione dentium. videre*: a full stop inside the list on b54, a comma in the reprint. The English has the comma.
 - **0943B** *intentatione digitorum*: "brandishing"; the reprint has *intentione*.
 - **0943C** *modulatione gressuum*: walking as if to a tune: "modulating of the steps".
 - **0944B-C** *Senes loqui debent de discretione*: a list of subjects, one clause to each, the verb once.
@@ -62,7 +62,7 @@ Plate: PL 176, cols 938B-952B, 8 pages (937-951), read whole on `b54` (the 1854 
 - **0949C** *prae augustia*: b54 (a turned *n*), *angustia* in the reprint and four lines on in b54. `[sic:]`; "straitness" both times, since he plays on it.
 - **0949D** *velut rex ... facturus, dubitant*: singular king, plural eaters, as printed.
 - **0950A** *obripilatio capitis* = *horripilatio*: "a bristling of the hair of the head".
-- **0950A, C, D** *superstitio, superstitiosus*: over-scrupulous fuss. "Superstition" is kept, as at 0936D and 0937D: the third of three named vices.
+- **0950A, C, D** *superstitio, superstitiosus*: "fussiness", "fussy", as at 0936D and 0937D: the third of three named vices. See cruces-S8, HARMONISE R3.
 - **0950B** *arbuta*: "arbutus berries", though he has them growing on brambles (*rubetis*).
 - **0950C** *ad omnem clepsydram eliciendi gustus gratia*: the *clepsydra* here is not a clock but the tube with which a taverner draws a taste from the cask: "sampling tube".
 - **0950C** the reprint drops *sunt, tantum merito dissimiles*, a line skipped from one *dissimiles* to the next. b54 is whole.
@@ -124,8 +124,11 @@ Prov 6:12-14 (0935C; here 0938B, 0940B-D, 0942C-D) is worded exactly as S8 has i
 **Binding list, as used:** *disciplina* discipline · *scientia* knowledge · *bonitas* goodness · *mores* conduct · *habitus* bearing (only sense here) · *gestus* gesture · *motus* movement, *motio* motion · *incessus, ingressus* gait · *locutio* speech · *mensa* table · *modestia* modesty · *honestas* seemliness, *inhonestus* unseemly · *decor* comeliness, *indecorus* uncomely, *decenter* becomingly · *turpis, turpitudo* ugly, ugliness · *levitas* fickleness · *superbia* pride · *custodia* guarding.
 ⚑ *circumspectio* (0949D, *oculos suos a circumspectione cohibeat*): "looking about". S8's ch. IX commends circumspection as a virtue; here the eyes are to be kept from it, so the ruled word will not do.
 ⚑ *turpitudo* "shame" in Isa 47:2 only.
-**Gesture and body:** *figuratio* shaping · *gesticulatio* gesticulation · *incedere* pace ⚑ (S8 0936B "go along") · *nutus, annuere* winking, wink · *terere pede* scrape with the foot · *supercilia* eyebrows · *subsannatio* sneer · *corrugatio* wrinkling · *contorsio* twisting · *jactatio* tossing · *divaricatio* straddling · *superjectio* throwing over · *agitatio* shaking · *crura, tibiae* legs, shins · *membra* members (S8 "limbs" once).
-**Vices and virtues:** *procax, procacitas* forward, forwardness · *protervia* brazenness · *petulantia* petulance · *insolentia* insolence · *impudentia* shamelessness · *verecundia* bashfulness · *elatio, tumor, typus* elation, swelling, puffing up · *arrogantia* arrogance · *jactantia* boasting · *iracundia, furor* wrath, fury · *inconstantia, constantia* inconstancy, constancy · *alacer* brisk ⚑, *alacritas* alacrity (S8) · *pravus, pravitas* crooked, crookedness (S8) · *luxus* luxury · *superstitio* superstition · *curiositas* curiosity · *edacitas* voracity · *temperantia* temperance · *rigor* rigor.
-**Speech:** *sermo* discourse · *verbum* word · *confabulatio* conversation · *colloquium* talk · *collatio* conference · *multiloquium* much speaking · *loquacitas* talkativeness · *discretio* discretion ("distinction" at 0941C, of the members' actions) · *arguere* rebuke · *corripere* reprimand ⚑ (S8 "rebuke") · *increpare* upbraid ⚑ (S8 has it for *improperare*) · *reprehendere, reprehensio* reprove, reproof · *corrigere* correct · *emendare* amend · *indulgentia* pardon (R2).
+**Gesture and body:** *figuratio* shaping · *gesticulatio* gesticulation · *incedere* go along · *nutus, annuere* winking, wink · *terere pede* scrape with the foot · *supercilia* eyebrows · *subsannatio* sneer · *corrugatio* wrinkling · *contorsio* twisting · *jactatio* tossing · *divaricatio* straddling · *superjectio* throwing over · *agitatio* shaking · *crura, tibiae* legs, shins · *membra* members.
+**Vices and virtues:** *procax, procacitas* forward, forwardness · *protervia* brazenness · *petulantia* petulance · *insolentia* insolence · *impudentia* shamelessness · *verecundia* bashfulness · *elatio, tumor, typus* elation, swelling, puffing up · *arrogantia* arrogance · *jactantia* boasting · *iracundia, furor* wrath, fury · *inconstantia, constantia* inconstancy, constancy · *alacer* brisk, *alacritas* briskness · *pravus, pravitas* depraved, depravity · *luxus* luxury · *superstitio* fussiness · *curiositas* curiosity · *edacitas* voracity · *temperantia* temperance · *rigor* rigor.
+**Speech:** *sermo* discourse · *verbum* word · *confabulatio* conversation · *colloquium* talk · *collatio* conference · *multiloquium* much speaking · *loquacitas* talkativeness · *discretio* discretion (0941C too, of the members' actions) · *arguere* rebuke · *corripere* correct (so is *corrigere*: 0945A has both) · *increpare* upbraid · *reprehendere, reprehensio* reprove, reproof · *corrigere* correct · *emendare* amend · *indulgentia* pardon (R2).
 **Table:** *epulae, epulum* feast · *cibus, cibaria* food, victuals · *scutella* bowl for food, *patera* bowl for wine ⚑ · *discus* platter · *calix, poculum* cup · *ferculum* dish · *mensale* tablecloth · *coclear* spoon · *jus* broth · *olera* greens · *crusta* crust · *collyrida* roll · *offa* sop · *adeps, sagina* fat, grease · *elixus, assus* boiled, roasted · *decoctio, frixura, condimentum* boiling, frying, seasoning · *crapula* surfeit · *fauces* gullet · *gula* gluttony · *venter* belly, *stomachus* stomach.
 **Love words:** *diliget* "will cherish" (0944C) · *dilectio* dilection (0948C). *Amor* and *charitas* do not occur.
+
+## HARMONISE R3 (2026-12-24)
+The words above are as settled for both halves; see `cruces-S8.md`, same heading, and GLOSSARY § R3. **0945A** *corripere* and *corrigere* are both "correct": he uses them of the same act and draws nothing from the difference.
