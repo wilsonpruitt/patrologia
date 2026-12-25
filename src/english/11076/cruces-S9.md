@@ -120,6 +120,10 @@ Differences that do not change the sense, no marker:
 ## SHARED WITH S8
 Prov 6:12-14 (0935C; here 0938B, 0940B-D, 0942C-D) is worded exactly as S8 has it; chapter heads as in S8's list of chapters.
 
+## After the blind read (2026-12-24)
+- **0948A** *Qualitas, id est motus loquendi*: gesture, sound and meaning are not parts of a movement; *modus* is meant. `[cj:]` fired.
+- **0941C-D** *buccis patentibus*: *bucca* is the mouth here (*per os*, *palatum aperiunt*).
+
 ## TERMS
 **Binding list, as used:** *disciplina* discipline · *scientia* knowledge · *bonitas* goodness · *mores* conduct · *habitus* bearing (only sense here) · *gestus* gesture · *motus* movement, *motio* motion · *incessus, ingressus* gait · *locutio* speech · *mensa* table · *modestia* modesty · *honestas* seemliness, *inhonestus* unseemly · *decor* comeliness, *indecorus* uncomely, *decenter* becomingly · *turpis, turpitudo* ugly, ugliness · *levitas* fickleness · *superbia* pride · *custodia* guarding.
 ⚑ *circumspectio* (0949D, *oculos suos a circumspectione cohibeat*): "looking about". S8's ch. IX commends circumspection as a virtue; here the eyes are to be kept from it, so the ruled word will not do.

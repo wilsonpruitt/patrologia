@@ -26,3 +26,4 @@ Stints: S7 = B10 · S8 = B11 first half · S9 = B11 second half (cut where setup
 - **Harmonise (Opus; both works): RUNNING.**
 - **HARMONISED** (0.31M; `HARMONISE.md`, GLOSSARY § R3 with the ark table for 11072; 158 changes, all seen by the coordinator). Decided: *superstitio* "fussiness, fussy" YES · *peregrinus* 0697B "pilgrim" YES · the five or six words of rebuke in the four live works stay as they are.
 - **INTEGRATED (coordinator):** 12 patches in, re-chunked, stamped, aligned; verify and plate-gate OK. ⛔ The Latin is stamped: do not re-chunk 11073, 11076. **Blind reads A (11073), B (11076) (Opus): RUNNING.** Spent before them: 0.19 setup + 0.16 check of the live works + 1.16 stints + 0.31 = 1.82M.
+- **Blind read B (11076) DONE** (0.16M): 8 findings, 6 taken, *percontumacia* and *vere discretionis* crux only; no negation lost, added or reversed; all lists complete.
