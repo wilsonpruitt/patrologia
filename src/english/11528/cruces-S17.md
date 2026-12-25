@@ -95,3 +95,15 @@ Gen 49:21 *Nephthali, cervus emissus, et dans* · Cant 2:5 *Fulcite in me*; Cant
 | *aestimo* (0026B) | deem |
 | *sensus* | sense |
 | *siquidem · nimirum · sane · profecto · nihilominus* | for, since indeed · assuredly · indeed · truly · none the less |
+
+## HARMONISE R6 (2026-12-25, Opus): 0005-0010. What stands here replaces the notes above
+- **0020B** (ruling) *Qui enim ... statuit, quae difficultas ejus obedientiam*: "For if a man has resolved with himself as well to suffer adversity as not to take delight in prosperity, what difficulty ...". *cur non magis*: "why do I not the more".
+- **0020C** *Mentem etenim quae ...*: the object stood first and hung; turned round. **0020D** *nec hoc rationem latet*: "not hidden from reason either".
+- **0018C** *cui undique obviat quod desiderat*: "since from every side what he desires comes to meet him".
+- **0026B** *superamus*: "overcome" (was "surpass"). **0026D** *Quomodo non magna? quae ... excedis.*: the question marks are moved to the end of the two sentences; *mundanam omnem*, "every worldly sweetness".
+- **0027A** *quid circa se agatur*: "around him". **0027C** *in ejus concupiscentias exarsit*: "caught fire with concupiscences for it"; the plural is Richard's.
+- **0030A** *bellavit zelum Domini*: "fought in the zeal of the Lord". **0030A-0031A** *virtutis hoc esse*: "belong to virtue".
+- **0030B** a hundred and fifty prophets: the crux above stands; Richard's number, not a slip of ours.
+- ***notitia* "knowledge"** in all four places (0031B, 0038D, 0040C, 0060A), not "acquaintance". It shares the word with *scientia*, which never stands beside it; *cognitio* stays "cognition".
+- **0031C** *utilitas*, of persons: "profit" ("their profit, not his own"), and 0034C. "Usefulness" would say that they are to be made useful.
+- *hostis* is a foe, *non ad horam* "not for a moment" (0023C, 0029B); at 0060D-0061A "for an hour", against "all day long".

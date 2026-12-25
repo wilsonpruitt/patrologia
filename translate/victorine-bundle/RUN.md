@@ -17,7 +17,7 @@ Rules: at most 3 agents at once. Method per work: `translate/victorine-b4/RUN.md
 | work | setup | stints | harmonise | blind | total |
 |---|---|---|---|---|---|
 | B14 | 0.16 + 0.20 | | | | |
-| B15 | 0.23 | | | | |
+| B15 | 0.23 | 2.00 | 0.35 | | |
 | B16 | 0.16 | | | | |
 | B17 | 0.13 | | | | |
 
@@ -34,3 +34,4 @@ Rules: at most 3 agents at once. Method per work: `translate/victorine-b4/RUN.md
 - **B14 S20 DONE** (0.42M; 0000-0005; 1 `[sic:]`, 4 `[cj:]`). Coordinator read 0003 and part of 0000 and 0005: right, the glosses short and plain. Title joined, note 24 moved to its head. For the harmoniser: 0037A "had brought forth, that is, brought forth" (*produxerant, id est produxerunt*): show the two tenses; 0038A *in hoc quod Deus notet*. **S21 RUNNING.**
 - **B17 SETUP DONE** (Sonnet, 0.13M, a model of its kind): 28 chunks, all 33 pages line by line at native size, 173 speeches each its own paragraph, 2 foot notes, 15 letter and Hebrew patches, 4 wrong locators. Coordinator saw the garbled *bethula* at 605A himself. Title one head. RULINGs YES. Stints S29-S33; `translate/victorine-b8/WORK-NOTES.md`.
 - **B18 setup (Sonnet): RUNNING** (stints from S34).
+- **B15 HARMONISED** (0.35M; `translate/victorine-b6/HARMONISE.md`, GLOSSARY § R6; 98 edits, table read by the coordinator; 0060D "most beloved of the Lord" YES). **INTEGRATED** (`translate/victorine-bundle/integrate.py`): stamped, 105 paragraphs, 1,327 sentences; verify and plate-gate OK. ⛔ do not re-chunk 11528. **Blind read (Opus): RUNNING.**

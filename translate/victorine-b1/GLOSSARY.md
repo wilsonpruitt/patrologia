@@ -281,3 +281,30 @@ Isa 1:5-6: "Every head is languid, and every heart sorrowing, from the sole of t
 | *quandiu* | so long as | |
 
 Shared Scripture: John 15:5 "Without me you can do nothing"; Eccl 1:18 "he who adds knowledge adds pain also"; Prov 14:13 "laughter shall be mingled with pain, and mourning takes hold of the last end of joy"; Luke 11:13 "how much more will your heavenly Father give the good spirit to those who ask him?".
+
+## R6. Settled by harmonise of the bundle, 2026-12-25 (B15 = 11528 Richard, *Benjamin minor*). New or changed rows only; § R6 over § R5
+**The household of the soul:** Rachel reason, Leah affection, Bilhah imagination, Zilpah sensuality · Reuben fear, Simeon pain, Levi hope, Judah love, Issachar joy, Zebulun hatred (of vices), Dinah shame · Dan, Naphtali the two speculations · Gad abstinence, Asher patience · Joseph discernment, Benjamin contemplation. The seven affections "ordered" and "moderated".
+
+| Latin | English | limits |
+|---|---|---|
+| *ratio · affectio · imaginatio · sensualitas* | reason · affection · imagination · sensuality | |
+| *speculatio · contemplatio · meditatio · consideratio · theoria* | speculation · contemplation · meditation · consideration · beholding | ⚠ live 11535 *theoriae*, "theories" |
+| *mentis excessus · extasis · excessus* (of conduct) | excess of mind · ecstasy · excess | |
+| *supra · praeter · infra · juxta rationem* | above · beside · below · according to reason | |
+| *intelligentia · intellectus · cognitio · scientia, notitia* | understanding · intellect (the gift: understanding) · cognition · knowledge | |
+| *detrimentum · damnum · lucrum* | damage · loss · gain | |
+| *status* | state; "standing" where one falls from it or is raised to it | R3, R4 "standing" |
+| *oblectamentum · delectamentum* | amusement, of the senses and the world; "enjoyment" of contemplation · enjoyment | R1 |
+| *moderari, moderatus, moderatio · temperare · se temperare a* | moderate, moderated, moderation · temper · hold oneself back from | R2 "tempering" for *moderatio* |
+| *pudor · verecundia · erubescere · pudenda* | shame · bashfulness · blush at · shameful parts, shameful things | |
+| *zelus, zelare, zelator* | zeal, be zealous, zealous man | |
+| *merces* | wage | *praemium* reward |
+| *utilitas* | usefulness, of things; profit, of persons | |
+| *os inhians* · *inveterata* · *judicium* · *comparatio, conversio* · *felicitas* · *beatus* · *augmentum* | a gaping mouth · aged · judgment · comparison, conversion · happiness · blessed · increase | the names Zilpah, Bilhah, Dan, Naphtali, Gad, Asher, Joseph |
+| *terra* | land (0027A-0029D, one word through the argument); else earth | |
+| *cernere · discernere* | perceive · discern | |
+| *superare* | surpass, of rank; else overcome | R1 |
+| *amantissimus Domini* (Deut 33:12) | most beloved of the Lord | in address "most loving" (11544) |
+| *quandoque* | at times; "at length" where a course is run | |
+
+Shared Scripture: Ps 67:28 "Benjamin, a stripling, in excess of mind"; Wis 8:1 "reaches from end to end strongly, and arranges all things pleasantly"; Rom 1:20 "the invisible things of God, from the creature of the world, are seen, being understood through the things that have been made"; Matt 17:5 "in whom I have well pleased myself" (only here, where he argues from *complacui*). Gen 49 as in `src/english/11528/cruces-S17.md` and `-S18.md`.

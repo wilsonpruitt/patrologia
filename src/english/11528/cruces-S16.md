@@ -113,3 +113,14 @@ The table at the head, and:
 | *mali* (persons) | the evil |
 | *utique · nimirum · profecto · absque dubio, procul dubio* | surely · assuredly · truly · without doubt |
 | *nisi fallor* | unless I am mistaken |
+
+## HARMONISE R6 (2026-12-25, Opus): 0000-0004. What stands here replaces the notes above
+- `CAPUT PRIMUM` "CHAPTER I.", as 11544 (0000 was already mended).
+- **0001A** *Qui ... potuit ..., illum satiare non poterit*: the print breaks off its construction; one plain sentence in English, no word lost.
+- **0004D** *ad illam ... similitudinem*: *illam* is *cognitionem*; "toward that cognition".
+- **0007B** *secundus nascitur*: "the second". **0007D** *hunc filium nec ... posse habere, nec ... posse deesse*: the two members untied; both negatives stand.
+- **0008B** *quem prius consueverat formidare*: the subject is *anima*, named in English, because *cor* stands nearer.
+- **0009C** *Habet quid agat*: "has something to do" (was "what he should do").
+- **0010C** *quorum intelligentiam*: "the understanding of which". **0012A** *vel hoc est inter*: "or else that".
+- *speculatio* "speculation" and *imaginarius* "imaginary" stand: About. *oblectamentum* "amusement" at 0015C and 0018A (senses, world), "enjoyment" at 0054C-D (ruling b).
+- *cernere* "perceive", at 0053C too.

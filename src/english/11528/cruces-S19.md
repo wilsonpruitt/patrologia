@@ -95,3 +95,18 @@ Gen 37:10 *num ego* · Gen 37:4 *quidquam pacifice loqui* · Prov 13:12 *Spes ..
 | *index* | anyone to point out |
 | *vestis integra, gloriosa* | whole, glorious garment |
 | *experimentum · experientia* | trial · experience |
+
+## HARMONISE R6 (2026-12-25, Opus): 0016-0022. What stands here replaces the notes above
+- ***theoriae* "beholdings"** (ruling a), heads of LXXV and LXXVI, the only places. It is the plain sense of the Greek word; *contemplatio*, *speculatio* and *visio* keep their own words. Live 11535 has *theoriae* in Latin (1282B) and "theories" (1315B).
+- *detrimentum* damage, *damnum* loss: as here, now in the whole work. 0049C "the damage that others suffer". *status*: the rule is in cruces-S18.
+- **0047A** *pro adversis dolemus*: "in pain over". *in partis suae partem*: "a share in his own part".
+- **0048A-B** *in singulis virtutibus*: "one by one" ("the single virtues" misleads).
+- **0053B** *spiritus ille qui fecit utrumque*: God; "Spirit". The marker *exigitur* stays.
+- **0053C** *secunda juxta rationem* (ruling g): the crux stands, no marker. "Beside reason" (*praeter*, 0061D) is another thing from *juxta rationem* "according to reason".
+- **0054D** "so that it is rather a punishment" (ruling j).
+- **0055D** *Tam non vult ... quam non valet*: "no more wills to deceive than she is able to be deceived".
+- **0056A** *cum dixit: ... illud*: "when he spoke that saying". Who speaks is not said; if Christ, then he "came down from heaven".
+- **0058D** *An potius totum hoc, quam unum*: "Or is rather the whole of this understood".
+- **0060A** *notitiam*: "knowledge".
+- **0060D** *amantissimus Domini* (Deut 33:12): "the most beloved of the Lord", not "most loving". The verse is the blessing of the tribe that the Lord loves, and a reader takes "most loving of the Lord" for a slip. ⚑ In address *amantissime* is "most loving" in the live 11544; if Richard hears the lover in the word here too, S19's wording was right.
+- Rulings (b), (e), (f), (h) stand as S19 had them.

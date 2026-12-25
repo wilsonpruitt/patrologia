@@ -96,3 +96,18 @@ Head of ch. XLIII *erit zelatoris* · 0033A *medius*, *nitur* · 0033B *animan*,
 | *evagatio* · *phantasia* | wandering · phantasm (S16) |
 | *secretarium cordis* | the secret chamber of the heart |
 | *praelatus* · *subjecti* | prelate · those subject to him |
+
+## HARMONISE R6 (2026-12-25, Opus): 0011-0015. What stands here replaces the notes above
+- ***detrimentum* damage · *damnum* loss** (ruling c), through the work: "damage to fame" (0034B), "to bashfulness" (0036D, 0039D), "through damage to the body it has come to losses of the mind" (0041A), "the losses of her corruption" (0037D). It follows S19, because *damna ... lucra* (0049B) must be loss and gain.
+- ***status*** (ruling d): "standing" where one falls from it or is raised to it (0032B, 0033D, 0045D), else "state" (0038A, 0051A, 0059C).
+- **0038C** *suis favoribus non favere* (ruling i): "cannot but look with favor on the gifts in which it is itself favored". "The gifts in which" is ours: the mind compares its own goods with its neighbors', and *favores* are what it enjoys. The word may be corrupt (*profectibus*).
+- **0040C** *notitia* as day: "knowledge" against ignorance as night.
+- **0034C** *unde constat eos ... disserere*: "of the very thing by which it is plain that". **0034D** *si cogeris ... posses*: "if thou wert forced".
+- **0035B** *sibi conscius*: "conscious within himself of guilt". **0035D** *virilem*: "male".
+- **0036D** *quod pro Deo facere voluerunt ...*: the two objects put after their verbs. **0040A** the same: "that a circumcision which ... displeased".
+- **0037B** *totum exercetur pro laetitia vana*: "too" is ours.
+- **0038D-0039A** *filios Liae, fratres autem Dinae*: "that is, the brothers" ("but" made two parties of them).
+- **0042A** *quae ... evacuant* has both the sadness and the abstinence for subject: "both of which".
+- **0042B, 0042D, 0045B** *se temperare a*: "hold itself back from"; *temperare* with an object is "temper".
+- **0043A** *nonnisi solo*: "by nothing but the sole bridle". **0043C** *si esset ... cohiberet, non incurrisset*: past in English.
+- **Head of ch. LX**: a nominative *recapitulatio* with *De*: "A compendious recapitulation of".
