@@ -81,5 +81,5 @@ Rules: at most 3 agents at once. Method per work: `translate/victorine-b4/RUN.md
 - **B18 HARMONISED** (`translate/victorine-b9/HARMONISE.md`, GLOSSARY § R10; about 105 edits). *investigare* "investigate" YES. **INTEGRATED**; ⛔ do not re-chunk 11087. **Two blind readers (Opus): A 0000-0017, B 0018-0034: RUNNING.**
 - **B18 both blind reads taken**: A 28 findings, B 16; no negation of ours lost. Four locator corrections (0807A, 0836D, 0837A, 0837D).
 - ✅ **B18 BUILT LOCALLY 2026-12-25** `site/pl/176/eruditio-didascalica/`: 4.54M against 4.6M; DRAFT About. **Preflight 13/13.** All five works verify OK and plate-gate OK.
-- ✅ **BUNDLE DONE: 16.18M against 16.5M (ceiling 20M).** ⬜ WAITING on Wilson: five Abouts, deploy, push, "ours". The deploy also carries two corrections to the live 11061 (*De scripturis*).
+- ✅ **BUNDLE DONE: 16.18M against 16.5M (ceiling 20M).** ✅ **ALL FIVE LIVE, ours 2026-12-25** (Wilson: "Yes"; dpl_EhB9tSuFhpfcjnvPPRkWHx68ECKb). The deploy also carried two corrections to the live 11061 (*De scripturis*).
 - Open, older than the bundle: 11061 is live with 8 `[sic:]` markers and no recorded plate read (inside the preflight backlog ceiling of 928).
