@@ -59312,6 +59312,240 @@
      "found": "Work ends 740C above a double rule. As our file. No foot note."
     }
    ]
+  },
+  "11544": {
+   "series": "pl",
+   "volume": 196,
+   "scan": "raw/scans/victorine-b4/s262 (300 dpi)",
+   "second_witness": "raw/scans/victorine-b4/u0196",
+   "page_map": "translate/victorine-b4/PAGE-MAP.tsv",
+   "reads": [
+    {
+     "from": "1115C",
+     "to": "1116D",
+     "depth": "read",
+     "date": "2026-12-25",
+     "pages": "s262 p621 | u0196 p580",
+     "source": "raw/scans/victorine-b4/s262/c1115.png and raw/scans/victorine-b4/u0196/c1115.png, whole width in overlapping strips, both copies",
+     "found": "Corners 1115/1116. Title, PROLOGUS. 'corru-/tionis' and 'per/lustrans' CONFIRMED. 1880 'praededientibus'. No foot notes."
+    },
+    {
+     "from": "1117A",
+     "to": "1118D",
+     "depth": "read",
+     "date": "2026-12-25",
+     "pages": "s262 p622 | u0196 p581",
+     "source": "raw/scans/victorine-b4/s262/c1117.png and raw/scans/victorine-b4/u0196/c1117.png, whole width in overlapping strips, both copies",
+     "found": "Corners 1117/1118. '(Isa. v)', 'imo est appetitui', 'impetrabis' CONFIRMED on both. 1880 'per carnale'. No foot notes."
+    },
+    {
+     "from": "1119A",
+     "to": "1120D",
+     "depth": "read",
+     "date": "2026-12-25",
+     "pages": "s262 p623 | u0196 p582",
+     "source": "raw/scans/victorine-b4/s262/c1119.png and raw/scans/victorine-b4/u0196/c1119.png, whole width in overlapping strips, both copies",
+     "found": "Corners 1119/1120. 'sensificatur et modificatur' CONFIRMED on both. 1880 'inhaerat'. No foot notes."
+    },
+    {
+     "from": "1121A",
+     "to": "1122D",
+     "depth": "read",
+     "date": "2026-12-25",
+     "pages": "s262 p624 | u0196 p583",
+     "source": "raw/scans/victorine-b4/s262/c1121.png and raw/scans/victorine-b4/u0196/c1121.png, whole width in overlapping strips, both copies",
+     "found": "Corners 1121/1122. 'sic tumor', 'monitionumque' CONFIRMED on both. 1880 'gratia', 'opera fortia opera'. Signature 36, no notes. No foot notes."
+    },
+    {
+     "from": "1123A",
+     "to": "1124D",
+     "depth": "read",
+     "date": "2026-12-25",
+     "pages": "s262 p625 | u0196 p584",
+     "source": "raw/scans/victorine-b4/s262/c1123.png and raw/scans/victorine-b4/u0196/c1123.png, whole width in overlapping strips, both copies",
+     "found": "Corners 1123/1124. 'alter nationi-/bus', 'invisibilem', 'insolitos', 'revocatur?' CONFIRMED on both. 1880 'alia', 'consuetudine', 'insolvi', 'desiderium'. No foot notes."
+    },
+    {
+     "from": "1125A",
+     "to": "1126D",
+     "depth": "read",
+     "date": "2026-12-25",
+     "pages": "s262 p626 | u0196 p585",
+     "source": "raw/scans/victorine-b4/s262/c1125.png and raw/scans/victorine-b4/u0196/c1125.png, whole width in overlapping strips, both copies",
+     "found": "Corners 1125/1126. 'nunquam non habuit ... nunquam non habebit' CONFIRMED on both. 1880 'omnia imperabat'. No foot notes."
+    },
+    {
+     "from": "1127A",
+     "to": "1128D",
+     "depth": "read",
+     "date": "2026-12-25",
+     "pages": "s262 p627 | u0196 p586",
+     "source": "raw/scans/victorine-b4/s262/c1127.png and raw/scans/victorine-b4/u0196/c1127.png, whole width in overlapping strips, both copies",
+     "found": "Corners 1127/1128. 'Rex regnum', 'a Deo', 'sublimium, investigationum' CONFIRMED on both. 1880 'quae debitae'. No foot notes."
+    },
+    {
+     "from": "1129A",
+     "to": "1130D",
+     "depth": "read",
+     "date": "2026-12-25",
+     "pages": "s262 p628 | u0196 p587",
+     "source": "raw/scans/victorine-b4/s262/c1129.png and raw/scans/victorine-b4/u0196/c1129.png, whole width in overlapping strips, both copies",
+     "found": "Corners 1129/1130. No difference in s262. 1880 'intestatur', 'Aegyptius', 'celabitur', 'inquit', 'quod alio', head of XIX lacks 'virtus'. No foot notes."
+    },
+    {
+     "from": "1131A",
+     "to": "1131C",
+     "depth": "read",
+     "date": "2026-12-25",
+     "pages": "s262 p629 | u0196 p588",
+     "source": "raw/scans/victorine-b4/s262/c1131.png and raw/scans/victorine-b4/u0196/c1131.png, whole width in overlapping strips, both copies",
+     "found": "Corners 1131/1132. 'integrans', 'gratiam sane in-/tegram' CONFIRMED. 1880 adds 'non' in 'totum non fecisse quod oportuit'; 1855 has none. No foot notes."
+    },
+    {
+     "from": "1131D",
+     "to": "1132D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c1131",
+     "source": "s262 c1131.png read whole width by eye, corners 1131/1132; u0196 c1131.png read by eye beside it",
+     "found": "1131D-1132D letter for letter with our file. modom (1132C) plain. Dominum with a capital. No question mark after privari potest (1132D). The upper part of 1131 is S13's. No foot note. 1880 (u0196): habuit for habebit, ut uno, donare, vel parte (ex out); modum."
+    },
+    {
+     "from": "1133A",
+     "to": "1134D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c1133",
+     "source": "s262 c1133.png read whole width by eye, corners 1133/1134; u0196 c1133.png read by eye beside it",
+     "found": "Letter for letter with our file. acumen habet (1133D) plain; recte discretionis (1134C) plain; a semicolon after cum dicitur (1134B). No foot note. 1880 (u0196): opponit scientiam, De gemina errore; habet and recte as 1855."
+    },
+    {
+     "from": "1135A",
+     "to": "1136D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c1135",
+     "source": "s262 c1135.png read whole width by eye, corners 1135/1136; u0196 c1135.png read by eye beside it",
+     "found": "Letter for letter with our file. Commas dare, judicium (1135A) and quartum, est, (1135A) as in our file. No foot note. 1880 (u0196): digno examinatione, qualitatatem, cumulos."
+    },
+    {
+     "from": "1137A",
+     "to": "1138D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c1137",
+     "source": "s262 c1137.png read whole width by eye, corners 1137/1138; u0196 c1137.png read by eye beside it",
+     "found": "Letter for letter with our file. nosce, quod minus (1137C), diliculo, Psalm. XI (1138D) plain. No foot note. 1880 (u0196): Quem multa, Quid enim neget; nosce, quod, diliculo as 1855."
+    },
+    {
+     "from": "1139A",
+     "to": "1140D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c1139",
+     "source": "s262 c1139.png read whole width by eye, corners 1139/1140; u0196 c1139.png read by eye beside it",
+     "found": "Letter for letter with our file. collocabantur (1139A), cui ... dictus est, ambigui caliginem (1139C) plain; full stop after deberet (1140A). No foot note. 1880 (u0196): ut vespere for fit, nihil quare, ab bonum; cui, ambigui, collocabantur as 1855."
+    },
+    {
+     "from": "1141A",
+     "to": "1142D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c1141",
+     "source": "s262 c1141.png read whole width by eye, corners 1141/1142; u0196 c1141.png read by eye beside it",
+     "found": "Letter for letter with our file. a capite usque ad verticem (1141A), Visus (1141C) plain. Commas after tribuitur, facit (1142C), vitiorum (1142D). No foot note. 1880 (u0196): no real difference; Visus, a capite as 1855."
+    },
+    {
+     "from": "1143A",
+     "to": "1144C",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c1143",
+     "source": "s262 c1143.png read whole width by eye, corners 1143/1144; u0196 c1143.png read by eye beside it",
+     "found": "To the end of ch. XXXVI (1144C) letter for letter with our file. Aestuationem, cupidatis (1143A), novam, donatur (1143B) plain; et nisi voluntate (1144A-B) present. No foot note. 1880 (u0196): et out before nisi voluntate; cupidatis, novam, donatur, Aestuationem as 1855."
+    },
+    {
+     "from": "1144C",
+     "to": "1144D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c1143",
+     "source": "s262 and u0196 c1143.png, corners 1143/1144 (corners read on s262)",
+     "found": "Lower right column only (ch. XXXVII); the rest of the page is S14. operariis mercedis, gratia; plenae affectioni. Foot: none."
+    },
+    {
+     "from": "1145A",
+     "to": "1146D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c1145",
+     "source": "s262 and u0196 c1145.png, corners 1145/1146",
+     "found": "Tract. II opens; retinens; vel incuriae; ad omnia, et sola vitia tria ista. 1880: redarguationis. Foot: none."
+    },
+    {
+     "from": "1147A",
+     "to": "1148D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c1147",
+     "source": "s262 and u0196 c1147.png, corners 1147/1148",
+     "found": "As our file. 1880: hoc for hunc 1148C. Foot: none."
+    },
+    {
+     "from": "1149A",
+     "to": "1150D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c1149",
+     "source": "s262 and u0196 c1149.png, corners 1149/1150",
+     "found": "confusione (1880 confessione) 1149B; deserimus per livorem, peccatum 1150D. Foot: none."
+    },
+    {
+     "from": "1151A",
+     "to": "1152D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c1151",
+     "source": "s262 and u0196 c1151.png, corners 1151/1152",
+     "found": "cum vulnere invidiae, cum livore iracundiae; Tract. III opens. 1880: imprudentiam 1151B. Foot: none."
+    },
+    {
+     "from": "1153A",
+     "to": "1154D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c1153",
+     "source": "s262 and u0196 c1153.png, corners 1153/1154",
+     "found": "dessiccandos 1154A (our file dessiccando: patch); efficassime 1154B; quo paulo superius; voluerint. Foot: none."
+    },
+    {
+     "from": "1155A",
+     "to": "1156D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c1155",
+     "source": "s262 and u0196 c1155.png, corners 1155/1156",
+     "found": "ei si 1155A; spiritate 1155C (setup patched it to spiritale); sine ejus ducatu; nominis, spem, gratiae 1156B; in poenitenti 1156D (1880 praesenti). Foot: none."
+    },
+    {
+     "from": "1157A",
+     "to": "1158D",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c1157",
+     "source": "s262 and u0196 c1157.png, corners 1157/1158",
+     "found": "laborovi 1157C; delibatus 1157D; eum veraciter 1158A (our file cum: patch). 1880 turns gloriae / gratiae round at 1158A. Foot: none."
+    },
+    {
+     "from": "1159A",
+     "to": "1160B",
+     "depth": "full",
+     "date": "2026-12-25",
+     "pages": "c1159",
+     "source": "s262 and u0196 c1159.png, corners 1159/1160",
+     "found": "utilitatisque, eleo 1160B; the work ends above the double rule and the title of 11540. Foot: none."
+    }
+   ]
   }
  }
 }

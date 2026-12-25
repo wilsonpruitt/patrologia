@@ -87,3 +87,13 @@ The whole range was brought to S13 (0000 while drafting, 0001-0004 at the end) a
 | *cultura · cultus · cultor* | tilling (as S15) · tending · tiller. ⚑ S15 has *cultus* "tilling" |
 | *quandiu* | so long as (S13). ⚑ S15 "as long as" |
 | *animus · affectus, affectio · voluntas · votum* | spirit · affection · will · wish |
+
+## HARMONISE R5 (2026-12-25)
+**New marker, 1143B** `[cj: *donatur*; read *domatur*, "tamed by"]` (ruling a); *donatur* read again on s262 and u0196. This replaces the entry under NOT MARKED. Markers are now eight.
+Words changed: *possibilitas* **capability**, *facultas* ability; *inquietudo* **disquiet**; *cultus* **tilling**; *incommodum* **trouble** (1141A); *industria* **effort**; *rationem reddere* "render an account".
+- **1140A** colon before the verse; "it ought not to be said" has the verse for its object (ruling b).
+- **1132C, 1132D** question marks in English; stops in print. "a lord".
+- **1132A** *non dicam immobilem, sed nec stabilem habere possumus*: "we cannot have it, I do not say immovable, but even stable".
+- **1142C-D** stops where print has commas; "is" and "are" supplied in four sentences without a verb.
+- **1136A** *An forte*: turned about, so that the reason follows the question.
+- **1139B** *plane evaderet*: "wholly", not "plainly".

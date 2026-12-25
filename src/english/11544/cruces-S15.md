@@ -138,3 +138,11 @@ Plate: PL 196, cols 1144C-1160B, every page read whole on `s262` (1855, which ou
 | *pietas* | piety (of the woman and the servant) |
 | *utique · sane · quandiu* | assuredly · to be sure · so long as |
 | *quaeso · obsecro* | I pray thee · I beseech thee |
+
+## HARMONISE R5 (2026-12-25)
+All fourteen `[cj:]` and five `[sic:]` stand (1155C *spiritate* included). Words changed: *cultus* **tilling**; *inquietudo* **disquiet**, *inquietus* **unquiet**; *industria* **effort** at 1146C, "design" elsewhere; "unction" at 1155C too. *iracundia* wrath, *ira* anger: by rule. *erudire* stays "instruct" (1159A needs the noun with it).
+- **1155A** *praestabilis super malitiam*: "gracious beyond all our malice"; "all our" is supplied.
+- **1146A-B** *nulla ... vel in qualicunque re*: "none, nor in any matter whatsoever". *in nulla hic nosse, vel posse, nisi praesumptuose, confidit*: "does not here trust, unless presumptuously, that he knows, or can keep, in any".
+- **1148C-D** *remissius agitur*: "is there more remission in the dealing with those", for the play on *remissio*.
+- **1156B-C** the voice of the Lord has no verb in print; joined to *Quae ... amaritudo* by a comma.
+- **1158D** a stop before the second *in peccatorum medelam*; a semicolon in print.

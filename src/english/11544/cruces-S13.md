@@ -83,3 +83,13 @@ Range 0000-0004: title, prologue, Tractate I ch. I-XXI. Every page opened whole 
 | *gratia praeveniens · subsequens · cooperans* | prevenient · subsequent · cooperating grace |
 | *orbis terrarum* | the round earth |
 | *quaeso · obsecro · ut arbitror* | I pray thee · I beseech thee · as I judge |
+
+## HARMONISE R5 (2026-12-25)
+All eight `[cj:]`, the `[sic:]` and both `[var:]` stand. Words changed: *possibilitas* **capability** (1131A-C); *industria* 1127B **effort**; *gratis* 1131B "as a free gift". The three ⚑ on *inquietudo*, *incommodum*, *curare* are settled as here.
+- **1121B-C** *intentio ... quasi de corde spiritus procedit*: the subject is the intention, *spiritus* the likeness: "it proceeds from it as the spirit from the heart".
+- **1123D** *revocatur?*: now a full stop in English; the sentence asks nothing. The mark is in print.
+- **1122D, 1126C, 1129A** (*Quis nescit*, *cur non recte*, *Quis nesciat*): question marks in English, stops in print. 1129A *Quam multa sunt* keeps its stop.
+- **1118D** *non dicam destrui, sed nec minui*: "I do not say destroyed, but even diminished", under one denial.
+- **1127A** *insensatos, jam leo ...*: a semicolon in English. *catuli leonum rugientes* has no verb of its own; it hangs on *circuit*.
+- **1127D** the sentence is turned (passive), so that "the King, the kingdom" and "the King of kings" both fit.
+- **1128A** colon before the verse *Absque imperio tuo* (Gen 41:44); a stop in print.

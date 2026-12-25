@@ -246,3 +246,38 @@ Shared Scripture: Prov 6:12-14 "A man apostate, a useless man, walks with a perv
 | *lignum* | wood, of the ark as saving wood (0715A, 0726A) | "tree" of life (R3) |
 
 Where this work repeats 11065 (closing page) it has its own words; 0721B-0723B is shared with 11082 (*De sacramentis*), to which this wording is offered. Names of kings and peoples: `cruces-S12.md`.
+
+## R5. Settled by harmonise of the fourth run, 2026-12-25 (B13 = 11544 *De statu interioris hominis*). New or changed rows only; § R5 over § R4
+**The grid of the treatise:** head = free choice, heart = counsel, foot = carnal desire · vices: powerlessness, ignorance, concupiscence (languor, sorrow, infirmity) · sins: wound, bruise, swelling sore · remedies: bandage, medicine, oil = instruction, threat, promise.
+Isa 1:5-6: "Every head is languid, and every heart sorrowing, from the sole of the foot to the crown there is no health in him. Wound, and bruise, and swelling sore, it is not bound up, nor treated with medicine, nor soothed with oil."
+
+| Latin | English | limits |
+|---|---|---|
+| *liberum arbitrium · arbitrium · consilium · deliberatio · consensus · assentatio* | free choice · choice · counsel · deliberation · consent · assent | |
+| *discretio* | discernment | ⚠ live 11535 "discretion" |
+| *impotentia · ignorantia · concupiscentia* | powerlessness · ignorance · concupiscence | |
+| *potestas · facultas · possibilitas* | power · ability · capability | ⚠ 11536 has capacity, possibility for the last two |
+| *libertas · necessitas · voluntas* | liberty · necessity · will | |
+| *languor, languidus · infirmitas, infirmus · debilitas · morbus · aegrotus* | languor, languid · infirmity, infirm (R3 "weak") · weakness · disease · sick | |
+| *moeror, moerere, moerens · luctus, lugere · plangere* | sorrow, sorrowing · mourning, mourn · bewail | |
+| *dolor, dolere* | pain, be in pain, of body and heart alike, and as the fourth affection beside joy | the bare verb "grieve" beside *deflere* (1117C, 1119C); else R2 |
+| *sanitas · integritas · corruptio* | health · wholeness · corruption | |
+| *vulnus · livor · plaga tumens · plaga · contritio* | wound · bruise · swelling sore · blow (the stroke) · crushing | "contrition" beside *poenitentia* |
+| *curare, curatio · mederi, medela · sanare · medicamen(tum) · fovere, fomentum · lenire* | treat, treatment · cure · heal · medicine · soothe, soothing · ease | *curare* "cure" only where the outcome is meant ("cured to the full") |
+| *ligamentum · vinculum · circumligare* | bandage · bond · bind up | |
+| *institutio: praeceptio, prohibitio, admonitio · mandatum* | instruction: precept, prohibition, admonition · commandment | *erudire* is "instruct" too (R3) |
+| *comminatio: correptio, reprobatio, damnatio · castigatio · obduratio* | threat: correction, reprobation, damnation · chastisement · hardening | |
+| *promissio; venia, gratia, gloria* | promise; pardon, grace, glory | the three oils |
+| *unctio, inungere · unguentum · confectio* | unction, anoint · ointment · compound | |
+| *inquietudo · inquietatio · inquietus* | disquiet · disquieting · unquiet | |
+| *incommodum · commodum* | trouble · advantage | "disadvantage" only where one sentence sets the two against each other |
+| *industria* | effort; "design" where it is set purpose (*ex industria* "by design") | *conatus* "effort" too |
+| *ira · iracundia* | anger · wrath | "wrath slays" Job 5:2 |
+| *cultura, cultus, cultor* | tilling, tiller | of the vineyard |
+| *ambiguitas · ambiguum · caligo, caligare · hebes, hebetare* | ambiguity · doubt · dimness, be dim · dull | |
+| *conditio* | creation (R4) | |
+| *virtus* | R1; "power" where it answers *impotentia*, and 1 Cor 15:43 | |
+| *gratis* | as a free gift, of grace recovered; "freely" Matt 10:8 and where it cannot be mistaken | *liber* is "free" |
+| *quandiu* | so long as | |
+
+Shared Scripture: John 15:5 "Without me you can do nothing"; Eccl 1:18 "he who adds knowledge adds pain also"; Prov 14:13 "laughter shall be mingled with pain, and mourning takes hold of the last end of joy"; Luke 11:13 "how much more will your heavenly Father give the good spirit to those who ask him?".
