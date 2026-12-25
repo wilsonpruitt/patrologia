@@ -1,0 +1,82 @@
+{
+  "_note": "Stint S47, B19 De Trinitate, chunks 0031-0036. s262 = the 1855 printing, which our file follows; u0196 = the 1880 reprint.",
+  "series": "pl",
+  "volume": 196,
+  "scan": "raw/scans/victorine-b10/s262 (300 dpi)",
+  "second_witness": "raw/scans/victorine-b10/u0196",
+  "page_map": "translate/victorine-b10/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0977D",
+      "to": "0978D",
+      "depth": "read",
+      "date": "2026-12-25",
+      "pages": "c0977",
+      "source": "s262 c0977.png read whole by eye from 977D, corners checked; u0196 c0977.png: OCR compared",
+      "found": "non solus (head of XIII), rarione (978B, line end), relucet in plain. No difference from our file. No foot note."
+    },
+    {
+      "from": "0979A",
+      "to": "0980D",
+      "depth": "read",
+      "date": "2026-12-25",
+      "pages": "c0979",
+      "source": "s262 c0979.png read whole by eye, corners checked; u0196 c0979.png: OCR compared",
+      "found": "quo habet, inspiratur. ut (979A), omne (979B), ad esse (980A) plain. No difference from our file. No foot note."
+    },
+    {
+      "from": "0981A",
+      "to": "0982D",
+      "depth": "read",
+      "date": "2026-12-25",
+      "pages": "c0981",
+      "source": "s262 c0981.png read whole by eye, corners checked; u0196 c0981.png: OCR compared",
+      "found": "item (981B, seen enlarged), Producendi (982B), existendi (982D) plain. No difference from our file. No foot note."
+    },
+    {
+      "from": "0983A",
+      "to": "0984D",
+      "depth": "read",
+      "date": "2026-12-25",
+      "pages": "c0983",
+      "source": "s262 c0983.png read whole by eye, corners checked; u0196 c0983.png: OCR compared",
+      "found": "sicut, (984A) plain; full stop after fateatur (983A). No difference from our file. No foot note."
+    },
+    {
+      "from": "0985A",
+      "to": "0986D",
+      "depth": "read",
+      "date": "2026-12-25",
+      "pages": "c0985",
+      "source": "s262 c0985.png read whole by eye, corners checked; u0196 c0985.png: OCR compared",
+      "found": "986C differentia sine quam maxima plain; 986D no stop before (Hebr. I), seen enlarged: setup's patch right. No difference from our file. No foot note."
+    },
+    {
+      "from": "0987A",
+      "to": "0988D",
+      "depth": "read",
+      "date": "2026-12-25",
+      "pages": "c0987",
+      "source": "s262 c0987.png read whole by eye, corners checked; u0196 c0987.png: OCR compared",
+      "found": "possit esse (987D), a divinorum (988A), sapienti Filii (988D) plain. No difference from our file. No foot note."
+    },
+    {
+      "from": "0989A",
+      "to": "0990D",
+      "depth": "read",
+      "date": "2026-12-25",
+      "pages": "c0989",
+      "source": "s262 c0989.png read whole by eye, corners checked; u0196 c0989.png: OCR compared, the lines round 990C by eye",
+      "found": "ejus sapientia (989A) plain; no stop at the worn line end after sapientia (990B); hahet/habet (990C) seen enlarged and not decided; 990D duobus est sapientia, vel plain. No other difference from our file. No foot note."
+    },
+    {
+      "from": "0991A",
+      "to": "0992B",
+      "depth": "read",
+      "date": "2026-12-25",
+      "pages": "c0991",
+      "source": "s262 c0991.png read whole by eye (our columns), corners checked; u0196 c0991.png: OCR compared",
+      "found": "Ecce hanc acceptionem, scientia? (991A), om-|potentiae (992A) plain. The work ends 992B, then a double rule and the next work. No difference from our file. No foot note."
+    }
+  ]
+}

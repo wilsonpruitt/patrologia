@@ -1,0 +1,82 @@
+{
+  "_note": "Stint S45, B19 De Trinitate, chunks 0021-0025. s262 = the 1855 printing, which our file follows; u0196 = the 1880 reprint.",
+  "series": "pl",
+  "volume": 196,
+  "scan": "raw/scans/victorine-b10/s262 (300 dpi)",
+  "second_witness": "raw/scans/victorine-b10/u0196",
+  "page_map": "translate/victorine-b10/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0949D",
+      "to": "0950D",
+      "depth": "read",
+      "date": "2026-12-25",
+      "pages": "c0949",
+      "source": "s262 c0949.png read whole by eye (lower two thirds; the head of the page is S44's); u0196 c0949.png: OCR compared",
+      "found": "From 0950C (ch. III) mine; the upper part is S44's. Letter for letter with our file. principium,inquam tight; no foot note."
+    },
+    {
+      "from": "0951A",
+      "to": "0952D",
+      "depth": "read",
+      "date": "2026-12-25",
+      "pages": "c0951",
+      "source": "s262 c0951.png read whole by eye, corners checked; u0196 c0951.png: OCR compared; first lines by eye enlarged (also g104)",
+      "found": "0951A hoc est (h worn at the top, first word of the page) against our file's non est: patch. All else as our file: inter hos medius, Ex rebus quas, sua mediatione. Rom. 1 locator plain. No foot note."
+    },
+    {
+      "from": "0953A",
+      "to": "0954D",
+      "depth": "read",
+      "date": "2026-12-25",
+      "pages": "c0953",
+      "source": "s262 c0953.png read whole by eye, corners checked; u0196 c0953.png: OCR compared",
+      "found": "0953A utique in quantum against our file's utique quantum: patch. ejusdem existentias, omnes sibi simul, eam solum remanere, mediatio, convinci as our file. No foot note."
+    },
+    {
+      "from": "0955A",
+      "to": "0956D",
+      "depth": "read",
+      "date": "2026-12-25",
+      "pages": "c0955",
+      "source": "s262 c0955.png read whole by eye, corners checked; u0196 c0955.png: OCR compared; 955B by eye enlarged",
+      "found": "0955B attestatur, quam illa quam (enlarged). semetipso. et (0955A) and esse, quod est (0955A) as our file. ejusmodi 0955D; si quarta 0956D. No foot note."
+    },
+    {
+      "from": "0957A",
+      "to": "0958D",
+      "depth": "read",
+      "date": "2026-12-25",
+      "pages": "c0957",
+      "source": "s262 c0957.png read whole by eye, corners checked; u0196 c0957.png: OCR compared",
+      "found": "No difference. quas 0957C; Nec nisi sola 0957D; CAPUT XII without a stop. No foot note."
+    },
+    {
+      "from": "0959A",
+      "to": "0960D",
+      "depth": "read",
+      "date": "2026-12-25",
+      "pages": "c0959",
+      "source": "s262 c0959.png read whole by eye, corners checked; u0196 c0959.png: OCR compared",
+      "found": "No difference. Inprimis 0959D; non in una tantum 0960C; no comma after arithmetica 0960C. No foot note."
+    },
+    {
+      "from": "0961A",
+      "to": "0962D",
+      "depth": "read",
+      "date": "2026-12-25",
+      "pages": "c0961",
+      "source": "s262 c0961.png read whole by eye, corners checked; u0196 c0961.png: OCR compared; 961C by eye enlarged",
+      "found": "No difference. animadverte 0961C (enlarged); patet 0961D; procedente 0962B; summae diligentibus 0962C. Foot: signature only. No foot note."
+    },
+    {
+      "from": "0963A",
+      "to": "0964D",
+      "depth": "read",
+      "date": "2026-12-25",
+      "pages": "c0963",
+      "source": "s262 c0963.png read whole by eye, corners checked; u0196 c0963.png: OCR compared; 963D by eye enlarged",
+      "found": "Read to the end of ch. XX (0964B) and beyond to the foot. alicui 0963C; habeant 0963D (enlarged); eapropter 0964A. No difference. No foot note."
+    }
+  ]
+}

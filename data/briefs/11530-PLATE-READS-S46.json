@@ -1,0 +1,82 @@
+{
+  "_note": "Stint S46, B19 De Trinitate, chunks 0026-0030 (0964B-0977C). s262 = the 1855 printing, which our file follows; u0196 = the 1880 reprint.",
+  "series": "pl",
+  "volume": 196,
+  "scan": "raw/scans/victorine-b10/s262 (300 dpi)",
+  "second_witness": "raw/scans/victorine-b10/u0196",
+  "page_map": "translate/victorine-b10/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0964B",
+      "to": "0964D",
+      "depth": "read",
+      "date": "2026-12-25",
+      "pages": "c0963",
+      "source": "s262 c0963.png read whole by eye in three crops (from 964B), corners checked; u0196 c0963 by script on its OCR, by eye only at the crops named in cruces-S46 as seen",
+      "found": "ch. XXI-XXII beginning; nothing. 1880 the same. No foot note."
+    },
+    {
+      "from": "0965A",
+      "to": "0966D",
+      "depth": "read",
+      "date": "2026-12-25",
+      "pages": "c0965",
+      "source": "s262 c0965.png read whole by eye in three crops, corners checked; u0196 c0965 by script on its OCR, by eye only at the crops named in cruces-S46 as seen",
+      "found": "nemo dicitur sic accipere quasi si hoc, deserti (965B), sive (966B), all seen enlarged in both; stop before etiam si (966A); dersonae, a turned p (966D). No foot note."
+    },
+    {
+      "from": "0967A",
+      "to": "0968D",
+      "depth": "read",
+      "date": "2026-12-25",
+      "pages": "c0967",
+      "source": "s262 c0967.png read whole by eye in three crops, corners checked; u0196 c0967 by script on its OCR, by eye only at the crops named in cruces-S46 as seen",
+      "found": "Non tantummodo (968A), seen enlarged in both; Rom. viii (967D); the head of Book VI cuts the page. No foot note."
+    },
+    {
+      "from": "0969A",
+      "to": "0970D",
+      "depth": "read",
+      "date": "2026-12-25",
+      "pages": "c0969",
+      "source": "s262 c0969.png read whole by eye in three crops, corners checked; u0196 c0969 by script on its OCR, by eye only at the crops named in cruces-S46 as seen",
+      "found": "transumere. possumus and pro cedentem with a gap (969C); quiquid (970A); Filius ab uno solo procedit (970C). 1880: quidquid, procedentem, admonetur; Filius ab uno solo procedit the same, seen. No foot note."
+    },
+    {
+      "from": "0971A",
+      "to": "0972D",
+      "depth": "read",
+      "date": "2026-12-25",
+      "pages": "c0971",
+      "source": "s262 c0971.png read whole by eye in three crops, corners checked; u0196 c0971 by script on its OCR, by eye only at the crops named in cruces-S46 as seen",
+      "found": "fruatur. (972B); illa cui (972C). 1880: illi. No foot note."
+    },
+    {
+      "from": "0973A",
+      "to": "0974D",
+      "depth": "read",
+      "date": "2026-12-25",
+      "pages": "c0973",
+      "source": "s262 c0973.png read whole by eye in three crops, corners checked; u0196 c0973 by script on its OCR, by eye only at the crops named in cruces-S46 as seen",
+      "found": "principalitas (973A) plain; quam, forti (973D), both seen enlarged in both. 1880: quid ab innascibili, illam quam, oculorum, dicitur. No foot note."
+    },
+    {
+      "from": "0975A",
+      "to": "0976D",
+      "depth": "read",
+      "date": "2026-12-25",
+      "pages": "c0975",
+      "source": "s262 c0975.png read whole by eye in three crops, corners checked; u0196 c0975 by script on its OCR, by eye only at the crops named in cruces-S46 as seen",
+      "found": "sine quo nul-|lus (975A), pro | similitudinis (976C) seen enlarged; ut si dicam (975D); penses idem verbum esse, invenies (976D). 1880: pendes, eorumque. No foot note."
+    },
+    {
+      "from": "0977A",
+      "to": "0977C",
+      "depth": "read",
+      "date": "2026-12-25",
+      "pages": "c0977",
+      "source": "s262 c0977.png read whole by eye in three crops, corners checked; u0196 c0977 by script on its OCR, by eye only at the crops named in cruces-S46 as seen",
+      "found": "veritatis corde concipitur (977A), seen enlarged in both. To the end of ch. XII. No foot note."
+    }
+  ]
+}

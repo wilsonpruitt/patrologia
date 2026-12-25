@@ -1,0 +1,91 @@
+{
+  "_note": "Stint S43, B19 De Trinitate, chunks 0010-0014 (0917C-0933B). s262 = the 1855 printing, which our file follows; u0196 = the 1880 reprint.",
+  "series": "pl",
+  "volume": 196,
+  "scan": "raw/scans/victorine-b10/s262 (300 dpi)",
+  "second_witness": "raw/scans/victorine-b10/u0196",
+  "page_map": "translate/victorine-b10/PAGE-MAP.tsv",
+  "reads": [
+    {
+      "from": "0917A",
+      "to": "0918D",
+      "depth": "read",
+      "date": "2026-12-25",
+      "pages": "c0917",
+      "source": "s262 c0917.png read whole by eye in two half-page crops, corners checked; u0196 c0917 by script on its OCR, by eye only at the crops named in cruces-S43 as seen",
+      "found": "eum deesse et qui cui exhibere (917C-D); comma before si sic esset (918B); stop after plenitudo gloriae (918C). 1880: contradictionem; the rest the same. No foot note."
+    },
+    {
+      "from": "0919A",
+      "to": "0920D",
+      "depth": "read",
+      "date": "2026-12-25",
+      "pages": "c0919",
+      "source": "s262 c0919.png read whole by eye in two half-page crops, corners checked; u0196 c0919 by script on its OCR, by eye only at the crops named in cruces-S43 as seen",
+      "found": "personae quae (919B), flagrat quod (919D), gap before cretionis (919D), pluritate (920D). 1880: discretionis, utriusque twice, eandemque; the rest the same. No foot note."
+    },
+    {
+      "from": "0921A",
+      "to": "0922D",
+      "depth": "read",
+      "date": "2026-12-25",
+      "pages": "c0921",
+      "source": "s262 c0921.png read whole by eye in two half-page crops, corners checked; u0196 c0921 by script on its OCR, by eye only at the crops named in cruces-S43 as seen",
+      "found": "Num (921C), aeque beata, In (921D), head XI quo diversa Trinitas (922B): the same in 1880. No foot note."
+    },
+    {
+      "from": "0923A",
+      "to": "0924D",
+      "depth": "read",
+      "date": "2026-12-25",
+      "pages": "c0923",
+      "source": "s262 c0923.png read whole by eye in two half-page crops, corners checked; u0196 c0923 by script on its OCR, by eye only at the crops named in cruces-S43 as seen",
+      "found": "qui a split (923C); erubescendi (924A) where our file has crubescendi, seen enlarged; summae felici (924A), in illam summa (924B). 1880: quia, erubescendi. No foot note."
+    },
+    {
+      "from": "0925A",
+      "to": "0926D",
+      "depth": "read",
+      "date": "2026-12-25",
+      "pages": "c0925",
+      "source": "s262 c0925.png read whole by eye in two half-page crops, corners checked; u0196 c0925 by script on its OCR, by eye only at the crops named in cruces-S43 as seen",
+      "found": "illius ... illius ... illius ... istius (925C), praecipue (925C), vere (926B), vera dignitate (926B), qua with a gap (926B, seen enlarged). 1880: quam, no quae after abundarent; the rest the same. No foot note."
+    },
+    {
+      "from": "0927A",
+      "to": "0928D",
+      "depth": "read",
+      "date": "2026-12-25",
+      "pages": "c0927",
+      "source": "s262 c0927.png read whole by eye in two half-page crops, corners checked; u0196 c0927 by script on its OCR, by eye only at the crops named in cruces-S43 as seen",
+      "found": "Head XX agitur (927C). 1880: igitur. No foot note."
+    },
+    {
+      "from": "0929A",
+      "to": "0930D",
+      "depth": "read",
+      "date": "2026-12-25",
+      "pages": "c0929",
+      "source": "s262 c0929.png read whole by eye in two half-page crops, corners checked; u0196 c0929 by script on its OCR, by eye only at the crops named in cruces-S43 as seen",
+      "found": "genti apoterit (930B). LIBER QUARTUS without stop. 1880: intelligentia poterit. No foot note."
+    },
+    {
+      "from": "0931A",
+      "to": "0932D",
+      "depth": "read",
+      "date": "2026-12-25",
+      "pages": "c0931",
+      "source": "s262 c0931.png read whole by eye in two half-page crops, corners checked; u0196 c0931 by script on its OCR, by eye only at the crops named in cruces-S43 as seen",
+      "found": "comprehendi non potest? idcirco (931B), tres substantias, et unam (932D). 1880: quiquid, no de before expertis, substantias for subsistentias (932B), Ab, ac si; the two cruxes the same. No foot note."
+    },
+    {
+      "from": "0933A",
+      "to": "0933B",
+      "depth": "read",
+      "date": "2026-12-25",
+      "pages": "c0933",
+      "source": "s262 c0933.png read whole by eye in two half-page crops, corners checked (933 to the end of ch. IV only); u0196 c0933 by script on its OCR, by eye only at the crops named in cruces-S43 as seen",
+      "found": "simpliciores, quique (933A). 1880: Alioquin. No foot note."
+    }
+  ]
+}

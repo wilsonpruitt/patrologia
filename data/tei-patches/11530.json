@@ -105,6 +105,34 @@
    "find": "sic charitats summa exigit",
    "replace": "sic charitas summa exigit",
    "why": "PLATE s262 919D (flag F157, enlarged): \"sic charitas summa exigit\"; TEI \"charitats\" is a misread. Reprints agree."
+  },
+  {
+   "work": "11530 Richard, De Trinitate (PL 196)",
+   "col": "0924A",
+   "find": "materia crubescendi",
+   "replace": "materia erubescendi",
+   "why": "PLATE s262 0924A, read by the translating stint (see 11530-PENDING-TEI-PATCHES); our file misread the page."
+  },
+  {
+   "work": "11530 Richard, De Trinitate (PL 196)",
+   "col": "0944A",
+   "find": "idcireo",
+   "replace": "idcirco",
+   "why": "PLATE s262 0944A, read by the translating stint (see 11530-PENDING-TEI-PATCHES); our file misread the page."
+  },
+  {
+   "work": "11530 Richard, De Trinitate (PL 196)",
+   "col": "0951A",
+   "find": "non est si sit solius",
+   "replace": "hoc est si sit solius",
+   "why": "PLATE s262 0951A, read by the translating stint (see 11530-PENDING-TEI-PATCHES); our file misread the page."
+  },
+  {
+   "work": "11530 Richard, De Trinitate (PL 196)",
+   "col": "0953A",
+   "find": "utique quantum",
+   "replace": "utique in quantum",
+   "why": "PLATE s262 0953A, read by the translating stint (see 11530-PENDING-TEI-PATCHES); our file misread the page."
   }
  ]
 }
